@@ -2,35 +2,39 @@
 # Subshifts of finite type
 
 A subshift of finite type is the set of all infinite sequences over a finite alphabet in which none of finitely many given words occurs.
-After a change of the alphabet such a set consists of the infinite paths in a finite directed graph, and its properties can be read off from
-a square matrix with entries $0$ and $1$.
+After a change of the alphabet such a set consists of the infinite paths in a finite directed graph. Many of its properties can then be read
+off from the matrix of this graph, a square matrix with entries $0$ and $1$.
 
 For example, the sequences of zeros and ones in which the word $11$ does not occur belong to the matrix
 $T=\begin{pmatrix}1&1\\1&0\end{pmatrix}$, whose rows and columns are indexed by $0$ and $1$. The entry $0$ says that $1$ is never followed
 by $1$. The number of the words of length $n+1$ that occur is the sum of the entries of $T^n$. It is $2,3,5,8,\dots$ for $n=0,1,2,3,\dots$.
-The number of the sequences that are periodic with the period $n$ is the trace of $T^n$.
+The number of the sequences that are periodic with the period $n\geq1$ is the trace of $T^n$.
 
-This page contains, as its main results, the characterisation of finite type by decreasing sequences of subshifts
-({prf:ref}`thm-finite-type-and-decreasing-sequences`); the criteria for a topological Markov shift to be nonempty
-({prf:ref}`thm-nonempty-markov-shifts`); the number of its periodic points ({prf:ref}`thm-periodic-points-and-traces`) and its zeta function
-({prf:ref}`thm-zeta-function-of-markov-shifts`); the theorem that every subshift of finite type of sequences is a topological Markov shift
-up to a change of the alphabet ({prf:ref}`thm-recoding-by-blocks`); and the theorem that the shift is topologically transitive if and only
-if the matrix is irreducible ({prf:ref}`thm-transitive-markov-shifts`).
+This page contains, as its main results, the theorem that a subshift over a countable monoid and a finite alphabet is of finite type if and
+only if every decreasing sequence of subshifts whose intersection is the given subshift reaches it after finitely many steps
+({prf:ref}`thm-finite-type-and-decreasing-sequences`); and, for the topological Markov shift of a finite square matrix with entries $0$ and
+$1$, which consists of the infinite paths in the digraph of the matrix, the criteria for it to be nonempty
+({prf:ref}`thm-nonempty-markov-shifts`), the number of its periodic points ({prf:ref}`thm-periodic-points-and-traces`), and its zeta
+function ({prf:ref}`thm-zeta-function-of-markov-shifts`). Every subshift of finite type of sequences is a topological Markov shift up to a
+change of the alphabet ({prf:ref}`thm-recoding-by-blocks`). If the matrix has no zero row and no zero column, then the shift is
+topologically transitive if and only if the matrix is irreducible ({prf:ref}`thm-transitive-markov-shifts`).
 
-It also contains subshifts of finite type over a monoid and their windows ({prf:ref}`def-subshift-of-finite-type` and
-{prf:ref}`prop-windows`); topological Markov shifts ({prf:ref}`def-topological-markov-shift` and
-{prf:ref}`prop-markov-shifts-are-subshifts`); the relation between admissible words and the words of a topological Markov shift
-({prf:ref}`prop-admissible-words`, {prf:ref}`prop-pruning`, and {prf:ref}`prop-numbers-of-words-and-admissible-words`,
-{prf:ref}`lem-closing-a-cycle`, and {prf:ref}`cor-words-of-two-sided-markov-shifts`); the two halves of a two-sided sequence
-({prf:ref}`prop-halves-of-two-sided-sequences`); the number of admissible words ({prf:ref}`prop-admissible-words-with-given-ends` and
-{prf:ref}`cor-number-of-admissible-words`); the zeta function of a map ({prf:ref}`def-dynamical-zeta-function`) and of a subshift of finite
-type ({prf:ref}`cor-zeta-functions-of-finite-type`); and examples ({prf:ref}`ex-markov-shifts`, {prf:ref}`ex-even-shift`, and
-{prf:ref}`ex-colourings-of-cayley-graphs`).
+It also contains subshifts of finite type over a monoid and the finite windows through which they are recognised
+({prf:ref}`def-subshift-of-finite-type` and {prf:ref}`prop-windows`); topological Markov shifts over a discrete alphabet, which are
+subshifts ({prf:ref}`def-topological-markov-shift` and {prf:ref}`prop-markov-shifts-are-subshifts`); the admissible words of a matrix and
+the question which of them occur in a one-sided or in a two-sided sequence ({prf:ref}`prop-admissible-words`, {prf:ref}`prop-pruning`, and
+{prf:ref}`prop-numbers-of-words-and-admissible-words`, {prf:ref}`lem-closing-a-cycle`, and {prf:ref}`cor-words-of-two-sided-markov-shifts`);
+the composition of a two-sided sequence from two halves ({prf:ref}`prop-halves-of-two-sided-sequences`); the number of admissible words,
+with given ends and in all ({prf:ref}`prop-admissible-words-with-given-ends` and {prf:ref}`cor-number-of-admissible-words`); the zeta
+function of a map ({prf:ref}`def-dynamical-zeta-function`); the zeta function and the existence of periodic points for subshifts of finite
+type ({prf:ref}`cor-zeta-functions-of-finite-type`); and examples: matrices with two rows, the even shift, which is not of finite type, and
+the colourings of a Cayley graph ({prf:ref}`ex-markov-shifts`, {prf:ref}`ex-even-shift`, and {prf:ref}`ex-colourings-of-cayley-graphs`).
 
 **Conventions.** The conventions and the notation are those of [](#sec-subshifts). In particular $\mathbb{N}=\{0,1,2,\dots\}$, $\sigma_g$ is
 the shift map with $(\sigma_gx)(h)=x(gh)$, $\sigma=\sigma_1$ is the shift of sequences, $L_U(X)$ is the set of the restrictions of the
 elements of $X$ to $U$, $W_n(X)$ is the set of the words of length $n$ of a set $X$ of sequences, and $\rho_c$ sends a two-sided sequence
-$x$ to the one-sided sequence $(x_{c+n})_{n\in\mathbb{N}}$. The index set of a matrix is never empty.
+$x$ to the one-sided sequence $(x_{c+n})_{n\in\mathbb{N}}$. The index set of a matrix is never empty, and $1$ also denotes an identity
+matrix.
 
 (sec-finite-type-over-a-monoid)=
 ## Finite type over a monoid
@@ -43,8 +47,7 @@ patterns over $M$ with letters in $A$ such that $X=X_P$. A *window* of a subshif
 following property: every $x\in A^M$ with $(\sigma_gx)|_U\in L_U(X)$ for all $g\in M$ belongs to $X$.
 :::
 
-A window $U$ has the property that one can decide whether $x$ belongs to $X$ by looking at $x$ through all translates of $U$. If $X$ has the
-window $U$, then
+If $U$ is a window of $X$, then one can decide whether $x$ belongs to $X$ by looking at $x$ through all translates of $U$. In this case
 
 $$
 X=\{x\in A^M:(\sigma_gx)|_U\in L_U(X)\text{ for all }g\in M\},
@@ -129,9 +132,9 @@ called a *successor* of $a$, and $a$ is called a *predecessor* of $b$.
 
 In the digraph $D(T)$ of the matrix ({prf:ref}`def-matrix-digraph`) there is an arrow $a\to b$ if and only if $t_{ab}=1$. So the admissible
 words of length $n+1$ are the sequences of the vertices of the paths of length $n$ in $D(T)$, and the elements of $X_T$ are the paths that
-are infinite in both directions. Topological Markov shifts are also called topological Markov chains, vertex shifts, or one-step shifts of
-finite type. Every letter has a successor if and only if no row of $T$ is zero, and every letter has a predecessor if and only if no column
-is zero.
+are infinite in both directions. If $A$ is finite, then topological Markov shifts are also called topological Markov chains, vertex shifts,
+or one-step shifts of finite type. Every letter has a successor if and only if no row of $T$ is zero, and every letter has a predecessor if
+and only if no column is zero.
 
 :::{prf:proposition} Topological Markov shifts are subshifts
 :label: prop-markov-shifts-are-subshifts
@@ -149,13 +152,17 @@ which no element of $P$ occurs. So they are subshifts by {prf:ref}`prop-forbidde
 then $P$ is empty. If $A$ is finite, then $P$ is finite.
 :::
 
-The entries of a transition matrix only say whether a letter may follow another one. A nonzero square matrix $(t_{ab})$ with arbitrary
-nonnegative integer entries describes a subshift of finite type as well. Its letters are the arrows of a digraph that has $t_{ab}$ arrows
-from $a$ to $b$, and an arrow may be followed by the arrows that begin where it ends. If all entries are $0$ or $1$, then the arrows
-correspond to the admissible words of length two.
+The entries of a transition matrix only say whether a letter may follow another one. A nonzero square matrix $(t_{ab})$ of finite size whose
+entries are arbitrary nonnegative integers describes a subshift of finite type as well. It belongs to a digraph with $t_{ab}$ arrows from
+$a$ to $b$, and its alphabet is the set of these arrows. The subshift consists of the two-sided sequences of arrows in which every arrow
+begins where the arrow before it ends. If all entries are $0$ or $1$, then the arrows are the admissible words of length two, and an element
+$x$ of $X_T$ corresponds to the sequence of the words $x_nx_{n+1}$.
 
 (sec-admissible-words)=
 ## Admissible words
+
+An admissible word satisfies the condition on neighbouring letters, but it occurs in an element of $X_T^+$ only if it can be continued
+without end. This is possible if every letter has a successor. For $X_T$ one needs predecessors as well.
 
 :::{prf:proposition} Words of one-sided topological Markov shifts
 :label: prop-admissible-words
@@ -205,13 +212,13 @@ $a_0\cdots a_n$ and every $c\in\mathbb{Z}$ there is $x\in X_T$ with $x_{c+i}=a_i
 :::
 
 :::{prf:proof}
-Nonempty words of $X_T$ are admissible by definition. For the second statement, which contains the converse, choose $y\in X_T^+$ with
-$y_i=a_i$ for $0\leq i\leq n$ by {prf:ref}`prop-admissible-words`(2), and $x\in X_T$ with $\rho_c(x)=y$ by
+Nonempty words of $X_T$ are admissible by definition. The second statement contains the converse. For it choose $y\in X_T^+$ with $y_i=a_i$
+for $0\leq i\leq n$ by {prf:ref}`prop-admissible-words`(2), and $x\in X_T$ with $\rho_c(x)=y$ by
 {prf:ref}`prop-halves-of-two-sided-sequences`(3).
 :::
 
-If the alphabet is finite, then one can say without a condition on $T$ which admissible words are words of the subshift. The reason is that
-a long admissible word contains a cycle.
+If the alphabet is finite, then no condition on $T$ is needed: an admissible word is a word of the subshift if it can be extended far enough
+in an admissible way. The reason is that a long admissible word contains a cycle.
 
 :::{prf:lemma} Closing a cycle
 :label: lem-closing-a-cycle
@@ -221,8 +228,9 @@ $a_0a_1\cdots a_q$ be an admissible word with $a_p=a_q$ for some $p<q$. Then the
 :::
 
 :::{prf:proof}
-Let $x$ begin with $a_0\cdots a_{p-1}$, and go on by repeating the word $a_pa_{p+1}\cdots a_{q-1}$. Since $a_{q-1}$ has the successor
-$a_q=a_p$, all pairs of consecutive terms of $x$ are pairs of consecutive terms of $a_0\cdots a_q$. So $x\in X_T^+$, and $x_q=a_p=a_q$.
+Let $x$ begin with $a_0\cdots a_{p-1}$ and continue with repetitions of the word $a_pa_{p+1}\cdots a_{q-1}$. Since $a_{q-1}$ has the
+successor $a_q=a_p$, all pairs of consecutive terms of $x$ are pairs of consecutive terms of $a_0\cdots a_q$. So $x\in X_T^+$, and
+$x_q=a_p=a_q$.
 :::
 
 :::{prf:proposition} Words that can be extended
@@ -340,6 +348,8 @@ the word $a_0\cdots a_{n-1}a_0$ is admissible. By {prf:ref}`prop-admissible-word
 $\sum_{a\in A}(T^n)_{aa}=\operatorname{tr}(T^n)$.
 :::
 
+The numbers of the periodic points of all periods are collected in one power series.
+
 :::{prf:definition} Zeta function of a map
 :label: def-dynamical-zeta-function
 
@@ -353,14 +363,14 @@ $$
 with rational coefficients. Here $\exp(h)=\sum_{k\geq0}\frac{h^k}{k!}$ for a formal power series $h$ without constant term.
 :::
 
-The zeta function determines all numbers $|\mathrm{Per}_n(f)|$, and it is the same for $f$ and for $\varphi\circ f\circ\varphi^{-1}$ if
+The zeta function determines all numbers $|\mathrm{Per}_n(f)|$. It is the same for $f$ and for $\varphi\circ f\circ\varphi^{-1}$ if
 $\varphi$ is a bijection of $X$ onto another set.
 
 :::{prf:theorem} Zeta function of a topological Markov shift
 :label: thm-zeta-function-of-markov-shifts
 
 Let $A$ be a finite nonempty set, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. The zeta
-function of the shift on $X_T$, and also the one of the shift on $X_T^+$, is
+function of the shift on $X_T$, and also that of the shift on $X_T^+$, is
 
 $$
 \zeta(z)=\frac1{\det(1-zT)},
@@ -397,6 +407,9 @@ computation with one term $\lambda_1=d$ gives $\frac1{1-dz}$.
 
 (sec-recoding-finite-type)=
 ## Recoding
+
+A condition on words of a fixed length becomes a condition on two neighbouring letters if these words are taken as the letters of a new
+alphabet. In this way every subshift of finite type of sequences becomes a topological Markov shift.
 
 :::{prf:theorem} Subshifts of finite type as topological Markov shifts
 :label: thm-recoding-by-blocks
@@ -447,6 +460,10 @@ both cases, and $\rho_0(x)$ is a periodic point in $X_T^+$.
 
 (sec-transitive-markov-shifts)=
 ## Transitivity
+
+A path in the digraph of $T$ leads from one letter to another one, and an orbit of the shift leads from one open set to another one. If
+every letter has a successor and a predecessor, then all pairs of letters are joined by paths if and only if all pairs of nonempty open sets
+are joined by orbits.
 
 :::{prf:theorem} Transitive topological Markov shifts
 :label: thm-transitive-markov-shifts
@@ -515,7 +532,7 @@ admissible words with $n+1$ letters.
 :::{prf:proof}
 (1) There are paths of positive length between any two letters, since $1\to0$, $0\to1$, and $0\to0$ are arrows. The matrix satisfies
 $T^2=T+1$, and so $T^{n+2}=T^{n+1}+T^n$. The sum of the entries is $2$ for $T^0$ and $3$ for $T$, and the traces of $T$ and $T^2$ are $1$
-and $3$. With {prf:ref}`cor-number-of-admissible-words` and {prf:ref}`thm-periodic-points-and-traces` we get the statements on the numbers.
+and $3$. The statements on the numbers follow with {prf:ref}`cor-number-of-admissible-words` and {prf:ref}`thm-periodic-points-and-traces`.
 The determinant of $1-zT$ is $(1-z)-z^2$.
 
 (2) After a $1$ only $1$ can follow, which gives the description of $X_T$. There is no path from $1$ to $0$. The sequences $\sigma_mx$
@@ -573,20 +590,32 @@ $2$. Both maps of this kind are colourings.
 
 % history
 
-Parry introduced the sequences of {prf:ref}`def-topological-markov-shift` in 1964, together with a measure, under the name intrinsic Markov
-chain. He considers one-sided sequences over a finite set and a probability measure on them. A matrix with entries $0$ and $1$ records which
-pairs of letters have positive probability (Definitions 1, 3, and 7, pp. 55–56 of {cite}`Parry1964`). If the measure is intrinsically
-Markovian and transitive of order one, then he obtains the number of the words of length $n$ with positive probability from the power of
-this matrix with the exponent $n-1$, and he computes its exponential growth rate (Theorem 7, p. 63 of {cite}`Parry1964`).
+The two-sided sequences by which Morse described geodesics on surfaces of negative curvature in 1921 form a subshift of finite type: they
+are sequences of finitely many symbols, and the only condition is that no symbol is followed by its inverse (p. 90 of
+{cite}`Morse1921Recurrent`). Morse and Hedlund's paper of 1938 calls this the restriction of inverses. It treats more generally the
+sequences all of whose blocks are admissible, for sets of blocks that satisfy four conditions (pp. 822–823 of {cite}`MorseHedlund1938`), and
+Coven and Nitecki remark that these rules appear to be of finite type (p. 233 of {cite}`CovenNitecki2008`). In 1948 Shannon described the
+sequences of symbols that can be sent through a channel by a graph, whose vertices are the finitely many states of the channel and whose
+lines are the symbols that are possible in a state. The symbols may have different durations. A theorem of this paper says that the
+exponential growth rate of the number of the possible sequences of a given duration is the logarithm of the largest real root of an equation
+with a determinant (Section 1 and Theorem 1, pp. 382–384 of {cite}`Shannon1948`).
 
-The term subshift of finite type is in Smale's paper of 1967 on differentiable dynamical systems. There it denotes the set of all two-sided
-sequences over a finite set that contain none of finitely many blocks; a subshift is required to have dense periodic points (pp. 786–787 of
-{cite}`Smale1967`). Smale's paper also contains the zeta function of a map, which it takes from Artin and Mazur (p. 764 of
-{cite}`Smale1967`), and the theorem of Lanford that the zeta function of a subshift of finite type is rational (Theorem 9.5, p. 787 of
-{cite}`Smale1967`). Bowen and Lanford described these subshifts by matrices with entries $0$ and $1$ and proved the formula of
-{prf:ref}`thm-zeta-function-of-markov-shifts` in 1970 {cite:p}`BowenLanford1970`, as Williams reports (p. 439 of
-{cite}`Williams1971Symbol`). We have not seen their paper, nor that of Artin and Mazur. Parry and Pollicott note that the name topological
-Markov chain was preferred in the Russian literature (p. 18 of {cite}`ParryPollicott1990`).
+Parry introduced the sequences of {prf:ref}`def-topological-markov-shift` in 1964, together with a measure, under the name intrinsic Markov
+chain. The paper considers one-sided sequences over a finite set and a probability measure on them. A matrix with entries $0$ and $1$
+records which pairs of letters have positive probability (Definitions 1, 3, and 7, pp. 55–56 of {cite}`Parry1964`). If the measure is
+intrinsically Markovian and transitive of order one, then the words of a given length with positive probability are counted by the powers of
+this matrix, and the exponential growth rate of their number is proved to be the logarithm of the greatest eigenvalue of the matrix (Theorem
+7, p. 63 of {cite}`Parry1964`). Parry and Pollicott refer to this paper for the introduction of shifts of finite type, and they note that
+the Russian school preferred the name topological Markov chain (p. 18 of {cite}`ParryPollicott1990`).
+
+The term subshift of finite type is in Smale's survey of 1967. There it denotes the set of all two-sided sequences over a finite set that
+contain none of finitely many blocks; a subshift is required to have dense periodic points (pp. 786–787 of {cite}`Smale1967`). The survey
+also contains the zeta function of a diffeomorphism (p. 764 of {cite}`Smale1967`). It follows a paper of Artin and Mazur of 1965, which
+counts the isolated periodic points of a map (pp. 3 and 5 of the Russian translation of {cite}`ArtinMazur1965`). Smale states the theorem of
+Lanford that the zeta function of a subshift of finite type is rational (Theorem 9.5, p. 787 of {cite}`Smale1967`). In a paper of 1970,
+which we have not seen, Bowen and Lanford described these subshifts by matrices with entries $0$ and $1$ and proved the formula of
+{prf:ref}`thm-zeta-function-of-markov-shifts` {cite:p}`BowenLanford1970`. This is reported by Williams, who adds that the idea of the matrix
+goes back to Parry (p. 439 of {cite}`Williams1971Symbol`).
 
 The space of the two-sided sequences of a matrix with entries $0$ and $1$ is defined in this form in Williams's paper of 1971, which studies
 when two such spaces are homeomorphic by a map that commutes with the shift (p. 440 of {cite}`Williams1971Symbol`). Marcus's survey contains
@@ -597,19 +626,24 @@ and periodic points in this form (pp. 436–437 of {cite}`Marcus2023`). It also 
 
 For arbitrary groups, subshifts of finite type and their windows are treated in the exercises of the book of Ceccherini-Silberstein and
 Coornaert, where a window is called a memory set (Exercise 1.24 of {cite}`CeccheriniSilbersteinCoornaert2010`). The characterisation by
-decreasing sequences is called well known in a paper of Ceccherini-Silberstein, Coornaert, and Phung, who prove an analogue for linear
-subshifts whose alphabet is a vector space of finite dimension (Introduction and Theorem 1.1 of
-{cite}`CeccheriniSilbersteinCoornaertPhung2022`). Over the group $\mathbb{Z}^2$ a nonempty subshift of finite type need not contain a
-configuration with a finite orbit, and no algorithm decides whether finitely many forbidden patterns define a nonempty subshift. Marcus's
-survey refers for these results to papers of Berger of 1966 and of Robinson of 1971 (pp. 448–449 of {cite}`Marcus2023`), which we have not
-seen.
+decreasing sequences is called well known for finite alphabets in a paper of Ceccherini-Silberstein, Coornaert, and Phung, who prove an
+analogue over countable groups for linear subshifts whose alphabet is a vector space of finite dimension (Introduction and Theorem 1.1 of
+{cite}`CeccheriniSilbersteinCoornaertPhung2022`).
+
+The tilings of the plane by translates of finitely many given unit squares with coloured edges, in which abutting edges have the same
+colour, form a subshift of finite type over the group $\mathbb{Z}^2$. Wang asked whether there is a method to decide which finite sets of
+squares admit such a tiling (p. 177 of {cite}`Robinson1971`). Berger proved in a paper of 1966, which we have not seen, that there is none,
+and found a finite set of squares that admits tilings of the plane but no periodic ones; Robinson reduced the number of the squares in such
+a set to $52$ (pp. 178 and 180 of {cite}`Robinson1971`). So {prf:ref}`cor-zeta-functions-of-finite-type`(2) fails over $\mathbb{Z}^2$: a
+nonempty subshift of finite type need not contain a configuration with a finite orbit. Moreover, no algorithm decides whether finitely many
+forbidden patterns define a nonempty subshift (pp. 448–449 of {cite}`Marcus2023`).
 
 % formalisation-note
 
-The topological Markov shifts of a relation on an arbitrary alphabet are defined in Tau Ceti, in the directory
-`TauCeti/Dynamics/SymbolicDynamics`. The one-sided ones are in `FiniteType.lean`, and the two-sided ones in `FiniteType/TwoSided.lean` (by
-the Tau Ceti contributors). These files contain the results on admissible words, on the extension of words, and on the two halves of a
-two-sided sequence. The sum of the path weights of a matrix, from which the number of admissible words follows, is in
+The formalisation links on this page point to Tau Ceti. The topological Markov shifts of a relation on an arbitrary alphabet are defined in
+the directory `TauCeti/Dynamics/SymbolicDynamics` (by the Tau Ceti contributors), the one-sided ones in `FiniteType.lean`, and the two-sided
+ones in `FiniteType/TwoSided.lean`. These files contain the results on admissible words, on the extension of words, on the two halves of a
+two-sided sequence, and on the number of admissible words. The last one rests on the sum of the path weights of a matrix in
 `TauCeti/LinearAlgebra/Matrix/PathWeight.lean`. Subshifts of finite type over a monoid are mentioned in the documentation of the file
 `Mathlib/Dynamics/SymbolicDynamics/Basic.lean` of Mathlib, but there is no declaration for them. The number of periodic points, the zeta
 function, the passage to topological Markov shifts, and the criterion for transitivity are not in these files.

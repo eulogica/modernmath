@@ -1,28 +1,40 @@
 (sec-subshifts)=
 # Full shifts and subshifts
 
-A subshift is a closed set of infinite sequences of letters that the shift, which moves every sequence one place to the left, maps into
-itself. More generally the letters are placed at the elements of a group or of a monoid, and there is one shift map for each of its
-elements.
+A subshift is a closed set of infinite sequences of letters that contains every translate of each of its elements. The sequences are
+infinite to the right or in both directions. The shift moves every letter one place to the left. The translates of a sequence arise from it
+by repeated application of the shift, and also of its inverse if the sequences are infinite in both directions. More generally, the letters
+are placed at the elements of a group or of a monoid, and there is one shift map for each of its elements. For a countable group and a
+finite alphabet with at least two letters, the subshifts of {prf:ref}`def-subshift` are the nonempty subshifts of this page. The empty set,
+which is excluded there, is a subshift here.
 
-For example, the sequences of zeros and ones in which no two consecutive terms are equal to $1$ form a subshift. It is given by one
-forbidden word, the word $11$. If the alphabet is finite, or only discrete, then every subshift of sequences can be described in this way by
-a set of forbidden words, which may be infinite, and it is determined by the words that occur in its elements.
+Subshifts record the orbits of other systems. If a space is divided into finitely many pieces, then a map of the space into itself assigns
+to each point the sequence of the pieces that the orbit of the point visits, and the passage from a point to its image becomes the shift. If
+the map sends no point of one piece into a certain other piece, then a word of two letters does not occur in these sequences. For example,
+the sequences of zeros and ones in which no two consecutive terms are equal to $1$ form a subshift with one forbidden word, the word $11$.
+If the alphabet is discrete, for instance finite, then every subshift of sequences is given by a set of forbidden words, which may be
+infinite, and it is determined by the words that occur in its elements.
 
 This page contains, as its main results, the theorem that the subshifts over a discrete alphabet are the sets that are given by forbidden
-patterns, and that a subshift is determined by its language ({prf:ref}`thm-subshifts-and-forbidden-patterns`); the description of the
-languages that belong to subshifts of sequences ({prf:ref}`thm-languages-of-sequences`); the correspondence between two-sided and one-sided
-subshifts ({prf:ref}`thm-one-sided-and-two-sided-subshifts`); and the periodic points of the full shift ({prf:ref}`thm-periodic-sequences`).
+patterns, and that such a subshift is determined by its language ({prf:ref}`thm-subshifts-and-forbidden-patterns`); the description of the
+languages of subshifts of sequences over a discrete alphabet ({prf:ref}`thm-languages-of-sequences`); the bijection between the two-sided
+subshifts and the one-sided subshifts that the shift maps onto themselves, over a compact Hausdorff alphabet
+({prf:ref}`thm-one-sided-and-two-sided-subshifts`); and the periodic points of the full shift, which correspond to words and form a dense
+set ({prf:ref}`thm-periodic-sequences`).
 
-It also contains the full shift over a monoid and its shift maps ({prf:ref}`def-full-shift` and {prf:ref}`prop-shift-maps`,
-{prf:ref}`prop-powers-of-shift-maps`, and {prf:ref}`prop-injective-and-surjective-shift-maps`); patterns, cylinders, and occurrences
-({prf:ref}`def-pattern` and {prf:ref}`prop-occurrences-of-patterns` and {prf:ref}`prop-cylinders-form-a-base`); subshifts and their first
-properties ({prf:ref}`def-subshift-over-monoid` and {prf:ref}`prop-invariant-sets-of-configurations`,
-{prf:ref}`prop-operations-on-subshifts`, {prf:ref}`prop-topology-of-subshifts`, and {prf:ref}`prop-forbidden-patterns-define-subshifts`);
-languages ({prf:ref}`def-language-of-subshift` and {prf:ref}`prop-rules-for-languages` and {prf:ref}`prop-number-of-patterns`); the map that
-forgets the left half of a two-sided sequence ({prf:ref}`prop-reading-from-a-coordinate`); the periodic points of the shift maps
-({prf:ref}`prop-periodic-points-of-shift-maps`); examples ({prf:ref}`ex-subshifts`); and subshifts whose positions are the elements of a set
-on which a group acts ({prf:ref}`def-subshift-of-an-action` and {prf:ref}`prop-subshifts-of-actions`).
+It also contains the full shift over a monoid and its shift maps, their composition and powers, and the conditions under which they are
+injective or surjective ({prf:ref}`def-full-shift` and {prf:ref}`prop-shift-maps`, {prf:ref}`prop-powers-of-shift-maps`, and
+{prf:ref}`prop-injective-and-surjective-shift-maps`); patterns, their cylinders, which form a base of the topology if the alphabet is
+discrete, and their occurrences ({prf:ref}`def-pattern` and {prf:ref}`prop-occurrences-of-patterns` and
+{prf:ref}`prop-cylinders-form-a-base`); subshifts, the invariance of a set of sequences, the lattice of subshifts, compact and Polish
+subshifts, and the subshift with given forbidden patterns ({prf:ref}`def-subshift-over-monoid` and
+{prf:ref}`prop-invariant-sets-of-configurations`, {prf:ref}`prop-operations-on-subshifts`, {prf:ref}`prop-topology-of-subshifts`, and
+{prf:ref}`prop-forbidden-patterns-define-subshifts`); the language of a subshift and the number of its patterns
+({prf:ref}`def-language-of-subshift` and {prf:ref}`prop-rules-for-languages` and {prf:ref}`prop-number-of-patterns`); the map that forgets
+the part of a two-sided sequence to the left of a coordinate ({prf:ref}`prop-reading-from-a-coordinate`); the periodic points of the shift
+maps ({prf:ref}`prop-periodic-points-of-shift-maps`); examples, among them the golden mean shift and the even shift
+({prf:ref}`ex-subshifts`); and subshifts whose positions are the elements of a set on which a group acts
+({prf:ref}`def-subshift-of-an-action` and {prf:ref}`prop-subshifts-of-actions`).
 
 **Conventions.** $M$ is a monoid, written multiplicatively, with the neutral element $1$. The sets $\mathbb{N}=\{0,1,2,\dots\}$ and
 $\mathbb{Z}$ are monoids under addition, and their neutral element is $0$. A map $x$ on a set $I$ has the restriction $x|_U$ to
@@ -49,8 +61,8 @@ sequences $x=(x_n)_{n\in\mathbb{Z}}$ with $x_n=x(n)$. In both cases $\sigma=\sig
 $(\sigma x)_n=x_{n+1}$.
 :::
 
-The alphabet is finite and discrete in most applications. The shift moves all letters one place to the left. On $A^{\mathbb{N}}$ the letter
-$x_0$ is lost, so that $\sigma(x_0,x_1,x_2,\dots)=(x_1,x_2,x_3,\dots)$.
+The alphabet is finite in most applications. The shift moves all letters one place to the left. On $A^{\mathbb{N}}$ the letter $x_0$ is
+lost, so that $\sigma(x_0,x_1,x_2,\dots)=(x_1,x_2,x_3,\dots)$.
 
 :::{prf:proposition} Rules for the shift maps
 :label: prop-shift-maps
@@ -70,8 +82,8 @@ So $\sigma_g$ is continuous by {prf:ref}`prop-product-continuity`(1).
 
 If $M$ is commutative, then the shift maps commute with each other, and $(g,x)\mapsto\sigma_gx$ is an action of $M$. In general the order of
 the factors is reversed in (1). For a group one passes to inverses to get an action, as in {prf:ref}`prop-powers-of-shift-maps`(2). Another
-convention uses the maps that send $x$ to the configuration $h\mapsto x(hg)$. They define an action of every monoid, and they are the shift
-maps of the opposite monoid, in which the order of the factors is reversed.
+convention uses the maps that send $x$ to the configuration $h\mapsto x(hg)$ instead. They define an action of every monoid, and they are
+the shift maps of the opposite monoid, in which the order of the factors is reversed.
 
 :::{prf:proposition} Powers of a shift map
 :label: prop-powers-of-shift-maps
@@ -86,8 +98,8 @@ Let $M$ be a monoid, let $A$ be a topological space, and let $g\in M$.
 :::
 
 :::{prf:proof}
-All three statements follow from {prf:ref}`prop-shift-maps`. (1) The claim holds for $n=0$. If it holds for $n$, then
-$(\sigma_g)^{n+1}=\sigma_g\circ\sigma_{g^n}=\sigma_{g^ng}=\sigma_{g^{n+1}}$.
+We use {prf:ref}`prop-shift-maps`(1) throughout. (1) The claim holds for $n=0$, because $\sigma_1$ is the identity. If it holds for $n$,
+then $(\sigma_g)^{n+1}=\sigma_g\circ\sigma_{g^n}=\sigma_{g^ng}=\sigma_{g^{n+1}}$.
 
 (2) We have $\sigma_g\circ\sigma_{g^{-1}}=\sigma_{g^{-1}g}=\sigma_1$ and in the same way $\sigma_{g^{-1}}\circ\sigma_g=\sigma_1$. Moreover
 $1\cdot x=x$ and $(gh)\cdot x=\sigma_{h^{-1}g^{-1}}x=\sigma_{g^{-1}}(\sigma_{h^{-1}}x)=g\cdot(h\cdot x)$.
@@ -97,7 +109,7 @@ bijective with the inverse $\sigma_{g^{-1}}$, we also have $\sigma_{g^{-1}}^{-1}
 for $k<0$ follows from the one for $-k$ and the element $g^{-1}$.
 :::
 
-If $M$ is a group, then every shift map is a homeomorphism of $A^M$, because its inverse is a shift map as well and all shift maps are
+If $M$ is a group, then every shift map is a homeomorphism of $A^M$, because its inverse is a shift map as well, and all shift maps are
 continuous.
 
 :::{prf:proposition} Injective and surjective shift maps
@@ -126,6 +138,9 @@ injective. The shift of $A^{\mathbb{Z}}$ is bijective.
 
 (sec-subshifts-patterns)=
 ## Patterns and cylinders
+
+A pattern is a configuration on a finite set of positions. Patterns describe the open sets of the full shift over a discrete alphabet, and a
+subshift can be given by the patterns that are forbidden in it.
 
 :::{prf:definition} Patterns, cylinders, and forbidden patterns
 :label: def-pattern
@@ -204,10 +219,10 @@ and for $M=\mathbb{Z}$ it is called *two-sided*.
 :::
 
 Subshifts are also called shift spaces. If $M$ is a group, then a set is invariant if and only if it is invariant under the action of
-{prf:ref}`prop-powers-of-shift-maps`(2), because $g^{-1}$ runs through $M$ with $g$. So for a countable group and an alphabet with $k\geq2$
-letters the nonempty subshifts are the subshifts of {prf:ref}`def-subshift`. The empty set, which is excluded there, is a subshift here.
+{prf:ref}`prop-powers-of-shift-maps`(2), because $g^{-1}$ runs through $M$ with $g$. For a countable group and a finite alphabet with at
+least two letters this is the invariance in {prf:ref}`def-subshift`. So the two definitions differ only in the empty set.
 
-:::{prf:proposition} Invariant sets
+:::{prf:proposition} Invariant sets of configurations
 :label: prop-invariant-sets-of-configurations
 
 Let $A$ be a topological space.
@@ -222,14 +237,14 @@ Let $A$ be a topological space.
 
 (2) This holds because $\sigma_n=\sigma^n$ for $n\in\mathbb{N}$ by {prf:ref}`prop-powers-of-shift-maps`(1).
 
-(3) An invariant set $S$ satisfies $\sigma(S)=S$ by (1). Conversely let $\sigma(S)=S$. Since $\sigma$ is bijective, $\sigma^{-1}(S)=S$. By
+(3) An invariant set $S$ satisfies $\sigma(S)=S$ by (1). Conversely, let $\sigma(S)=S$. Since $\sigma$ is bijective, $\sigma^{-1}(S)=S$. By
 {prf:ref}`prop-powers-of-shift-maps`(3) we get $\sigma_n^{-1}(S)=S$ for every $n\in\mathbb{Z}$, and so $\sigma_n(S)\subseteq S$.
 :::
 
-In (3) the inclusion $\sigma(S)\subseteq S$ is not enough. The set of all $x\in\{0,1\}^{\mathbb{Z}}$ with $x_n=0$ for every $n\geq0$ is
+In (3) the inclusion $\sigma(S)\subseteq S$ does not suffice. The set of all $x\in\{0,1\}^{\mathbb{Z}}$ with $x_n=0$ for every $n\geq0$ is
 closed, and $\sigma$ maps it into itself, but it is not invariant under $\sigma_{-1}$.
 
-:::{prf:proposition} Intersections, unions, and closures
+:::{prf:proposition} Intersections, unions, and closures of subshifts
 :label: prop-operations-on-subshifts
 
 Let $M$ be a monoid, and let $A$ be a topological space.
@@ -249,8 +264,8 @@ $\sigma_g(\overline S)\subseteq\overline{\sigma_g(S)}\subseteq\overline S$. So $
 contains $S$ contains $\overline S$. The orbit of $x$ is invariant, because $\sigma_h(\sigma_gx)=\sigma_{gh}x$, and it contains
 $x=\sigma_1x$. Every subshift that contains $x$ contains its orbit.
 
-(4) The greatest lower bound of a nonempty family of subshifts is the intersection by (2), and that of the empty family is $A^M$. The least
-upper bound of a family is the closure of its union, by (3), because the union of invariant sets is invariant.
+(4) The greatest lower bound of a nonempty family of subshifts is its intersection by (2), and that of the empty family is $A^M$. The least
+upper bound of a family is the closure of its union by (3), because the union of invariant sets is invariant.
 :::
 
 :::{prf:proposition} Compact and Polish subshifts
@@ -269,9 +284,9 @@ subsets ({prf:ref}`prop-compact-sets`(2)).
 (2) A countable product of Polish spaces and a closed subspace of a Polish space are Polish by {prf:ref}`prop-polish-operations`.
 :::
 
-Only the closedness of $X$ is used here. Both parts apply to a finite alphabet, and the second one also to a countable discrete alphabet. If
-$M$ is a group with the discrete topology, and if $A$ is a compact Hausdorff space, then every nonempty subshift is a flow of $M$ in the
-sense of {prf:ref}`def-flow`, with the action of {prf:ref}`prop-powers-of-shift-maps`(2).
+The proof uses only that $X$ is closed. Part (1) applies to every finite alphabet, and part (2) to every countable discrete alphabet if $M$
+is countable. If $M$ is a group with the discrete topology, and if $A$ is a compact Hausdorff space, then every nonempty subshift is a flow
+of $M$ in the sense of {prf:ref}`def-flow`, with the action of {prf:ref}`prop-powers-of-shift-maps`(2).
 
 :::{prf:proposition} Forbidden patterns define subshifts
 :label: prop-forbidden-patterns-define-subshifts
@@ -282,11 +297,14 @@ Let $M$ be a monoid, let $A$ be a discrete space, and let $P$ be a set of patter
 :::{prf:proof}
 By {prf:ref}`prop-occurrences-of-patterns`(3) the configurations in which a given pattern occurs at a given element form an open set. The
 complement of $X_P$ is a union of such sets, so $X_P$ is closed. Let $x\in X_P$ and $g\in M$. If some $p\in P$ occurred in $\sigma_gx$ at
-$h$, then it would occur in $x$ at $gh$ by {prf:ref}`prop-occurrences-of-patterns`(2). So $\sigma_gx\in X_P$.
+$h$, then it would occur in $x$ at $gh$, by {prf:ref}`prop-occurrences-of-patterns`(2). So $\sigma_gx\in X_P$.
 :::
 
 (sec-subshifts-language)=
 ## The language of a subshift
+
+The patterns that are seen in the elements of a subshift form its language. If the alphabet is discrete, then all other patterns can be
+taken as the forbidden ones, and so the language determines the subshift.
 
 :::{prf:definition} Language of a set of configurations
 :label: def-language-of-subshift
@@ -353,22 +371,23 @@ $p=(\sigma_gx)|_U$ and $\sigma_gx\in X$.
 and {prf:ref}`prop-topological-basis`(1) give a pattern $p$ with $x\in[p]$ and $[p]\cap X=\varnothing$. Let $U$ be its support. Then
 $p=x|_U$, and no element of $X$ has the restriction $p$ to $U$. So $x|_U\notin L_U(X)$.
 
-(3) If $x\in X$, then all patterns that occur in $x$ belong to $L(X)$ by (1), and so $x\in X_P$. Conversely let $x\in X_P$. For every finite
-set $U\subseteq M$ the pattern $x|_U$ occurs in $x$ at $1$. So it does not belong to $P$, and it is an element of $L(X)$ with the support
-$U$, that is, of $L_U(X)$. By (2) we get $x\in X$. The second statement follows with {prf:ref}`prop-forbidden-patterns-define-subshifts`.
+(3) If $x\in X$, then all patterns that occur in $x$ belong to $L(X)$ by (1), and so $x\in X_P$. Conversely, let $x\in X_P$. For every
+finite set $U\subseteq M$ the pattern $x|_U$ occurs in $x$ at $1$. So it does not belong to $P$, and it is an element of $L(X)$ with the
+support $U$, that is, of $L_U(X)$. By (2) we get $x\in X$. The second statement follows with
+{prf:ref}`prop-forbidden-patterns-define-subshifts`.
 
-(4) If $X\subseteq Y$, then $L(X)\subseteq L(Y)$ by {prf:ref}`prop-rules-for-languages`(1). Conversely let $L(X)\subseteq L(Y)$ and
+(4) If $X\subseteq Y$, then $L(X)\subseteq L(Y)$ by {prf:ref}`prop-rules-for-languages`(1). Conversely, let $L(X)\subseteq L(Y)$ and
 $x\in X$. For every finite $U$ the pattern $x|_U$ is an element of $L(Y)$ with the support $U$, and hence of $L_U(Y)$. By (2) we get
 $x\in Y$.
 :::
 
-Subshifts over $\mathbb{N}$ and $\mathbb{Z}$ are already determined by their words, and one can say which languages occur. A word $u$ is a
-*factor* of a word $w$ if $w=vuv'$ for some words $v$ and $v'$.
+Subshifts over $\mathbb{N}$ and $\mathbb{Z}$ are already determined by their words, and the sets of words that belong to them can be
+described. A word $u$ is a *factor* of a word $w$ if $w=vuv'$ for some words $v$ and $v'$.
 
 :::{prf:theorem} Languages of one-sided and two-sided subshifts
 :label: thm-languages-of-sequences
 
-Let $A$ be a discrete space, and let $L$ be a set of words over $A$ that contains every factor of each of its elements.
+Let $A$ be a discrete space. In (2) and (3) let $L$ be a set of words over $A$ that contains every factor of each of its elements.
 
 1. A subshift $X$ of $A^{\mathbb{N}}$ or of $A^{\mathbb{Z}}$ consists of all sequences $x$ such that every word that occurs in $x$ belongs
    to $W(X)$. In particular it is determined by $W(X)$.
@@ -377,31 +396,35 @@ Let $A$ be a discrete space, and let $L$ be a set of words over $A$ that contain
 :::
 
 :::{prf:proof}
-(1) Words that occur in elements of $X$ belong to $W(X)$ by {prf:ref}`thm-subshifts-and-forbidden-patterns`(1). Conversely let every word
+(1) Words that occur in elements of $X$ belong to $W(X)$ by {prf:ref}`thm-subshifts-and-forbidden-patterns`(1). Conversely, let every word
 that occurs in $x$ belong to $W(X)$, and let $U$ be a finite set of positions. Choose a position $m$ and $n\in\mathbb{N}$ with
 $U\subseteq\{m,\dots,m+n-1\}$, where $m=0$ for one-sided sequences. The word $x_mx_{m+1}\cdots x_{m+n-1}$ belongs to $W(X)$, so it is equal
 to $y_0y_1\cdots y_{n-1}$ for some $y\in X$. The sequence $z=\sigma_{-m}y$ belongs to $X$, and $z_{m+i}=y_i=x_{m+i}$ for $0\leq i<n$. So
 $x|_U=z|_U\in L_U(X)$, and $x\in X$ by {prf:ref}`thm-subshifts-and-forbidden-patterns`(2).
 
-(2) If $w=x_0\cdots x_{n-1}$ with $x\in X$, then $wx_n\in W(X)$. Conversely let the condition hold, and let $X$ be the set of all
+(2) If $w=x_0\cdots x_{n-1}$ with $x\in X$, then $wx_n\in W(X)$. Conversely, let the condition hold, and let $X$ be the set of all
 $x\in A^{\mathbb{N}}$ such that every word that occurs in $x$ belongs to $L$. This is a subshift by
 {prf:ref}`prop-forbidden-patterns-define-subshifts`, and $W(X)\subseteq L$. Let $w\in L$. By the condition we can choose letters
 $a_1,a_2,\dots$ one after the other such that $wa_1\cdots a_k\in L$ for every $k$. Let $x\in A^{\mathbb{N}}$ be the sequence that begins
-with $w$ and goes on with $a_1,a_2,\dots$. Every word that occurs in $x$ is a factor of $wa_1\cdots a_k$ for some $k$, and so it belongs to
-$L$. Hence $x\in X$ and $w\in W(X)$.
+with $w$ and continues with $a_1,a_2,\dots$. Every word that occurs in $x$ is a factor of $wa_1\cdots a_k$ for some $k$, and so it belongs
+to $L$. Hence $x\in X$ and $w\in W(X)$.
 
 (3) If $w=x_0\cdots x_{n-1}$ with $x\in X$, then $x_{-1}wx_n$ occurs in $x$, and it belongs to $W(X)$ by
-{prf:ref}`thm-subshifts-and-forbidden-patterns`(1). Conversely let the condition hold, and define $X\subseteq A^{\mathbb{Z}}$ as in (2). Let
-$w\in L$ have the length $n$. By the condition there are letters $a_1,a_2,\dots$ and $b_1,b_2,\dots$ such that
+{prf:ref}`thm-subshifts-and-forbidden-patterns`(1). Conversely, let the condition hold, and define $X\subseteq A^{\mathbb{Z}}$ as in (2).
+Let $w\in L$ have the length $n$. By the condition there are letters $a_1,a_2,\dots$ and $b_1,b_2,\dots$ such that
 $w_k=a_k\cdots a_1wb_1\cdots b_k$ belongs to $L$ for every $k$. Let $x\in A^{\mathbb{Z}}$ be the sequence with $x_0\cdots x_{n-1}=w$, with
 $x_{-k}=a_k$, and with $x_{n-1+k}=b_k$ for $k\geq1$. Every word that occurs in $x$ is a factor of some $w_k$. So $x\in X$ and $w\in W(X)$.
 :::
 
 The hypothesis that $L$ contains the factors of its elements is necessary, because every factor of a word of a subshift is a word of the
-subshift. The empty language belongs to the empty subshift. The language of a nonempty subshift contains the empty word, and it is infinite.
+subshift. The empty set of words belongs to the empty subshift. The set of the words of a nonempty subshift contains the empty word, and it
+is infinite.
 
 (sec-subshifts-sides)=
 ## One-sided and two-sided subshifts
+
+If a two-sided sequence is read from some coordinate on, then it gives a one-sided sequence. Over a compact Hausdorff alphabet a two-sided
+subshift can be recovered from the one-sided sequences that arise from its elements in this way.
 
 :::{prf:proposition} Reading a two-sided sequence from a coordinate on
 :label: prop-reading-from-a-coordinate
@@ -454,6 +477,8 @@ $\mathbb{N}$.
 
 (sec-subshifts-periodic)=
 ## Periodic points
+
+The periodic points of the shift are the periodic sequences. Such a sequence repeats one word, so that periodic points are counted by words.
 
 :::{prf:proposition} Periodic points of the shift maps
 :label: prop-periodic-points-of-shift-maps
@@ -514,17 +539,17 @@ periodic point of period $k$, and it belongs to $W$.
 
 :::{prf:proof}
 Parts (1) and (2) only rephrase the definitions. For (3) let $X$ be the set of all sequences with at most one term equal to $1$. It is the
-subshift with the given forbidden words. It consists of the shifts of $x$ and of the sequence $0$ of zeros. The sequences $\sigma_nx$
-converge to $0$ for $n\to\infty$, because $(\sigma_nx)_m=0$ for $n>-m$. So $X$ is the closure of the orbit of $x$. A periodic point with one
-term equal to $1$ would have infinitely many of them.
+subshift with the given forbidden words, and it consists of the sequences $\sigma_nx$ with $n\in\mathbb{Z}$ and of the sequence $0$ of
+zeros. The sequences $\sigma_nx$ converge to $0$ for $n\to\infty$, because $(\sigma_nx)_m=0$ for $n>-m$. So $X$ is the closure of the orbit
+of $x$. A periodic point with one term equal to $1$ would have infinitely many of them.
 
 (4) The set $X$ is invariant. Let $w\in\mathbb{N}^{\mathbb{Z}}$ be in its closure. For every $j\geq1$ there are $m_j\in\mathbb{Z}$ and
 $k_j\geq1$ such that $\sigma_{m_j}z^{(k_j)}$ and $w$ are equal at all positions between $-j$ and $j$. We have $z^{(k)}_n\geq|n|$ for all
 $n$, and so $|m_j|\leq w_0$ for all $j$. Hence some $m\in\mathbb{Z}$ is equal to $m_j$ for infinitely many $j$. For these $j$ with
 $j\geq|m|+1$ the value $w_{-m-1}$ is equal to $z^{(k_j)}_{-1}=k_j+1$. So $k_j$ has the same value $k$ for all these $j$, and
 $w=\sigma_mz^{(k)}\in X$. Thus $X$ is closed. The sequences $\rho_0(z^{(k)})$ converge to $(0,1,2,\dots)$ for $k\to\infty$. This limit is
-not in $\rho_0(X)$. For $\rho_0(\sigma_mz^{(k)})$ begins with $z^{(k)}_m$, which is $0$ only for $m=0$, and $\rho_0(z^{(k)})$ has the term
-$k+1$ at the position $k$.
+not in $\rho_0(X)$. Indeed, $\rho_0(\sigma_mz^{(k)})$ begins with $z^{(k)}_m$, which is $0$ only for $m=0$, and $\rho_0(z^{(k)})$ has the
+term $k+1$ at the position $k$.
 :::
 
 (sec-subshifts-actions)=
@@ -566,37 +591,56 @@ does $\gamma^{-1}$. Hence a set is invariant under the action if and only if it 
 
 % history
 
-Symbolic dynamics is often said to begin with Hadamard's paper of 1898 on surfaces of negative curvature, in which every closed geodesic
-corresponds to a finite word, up to cyclic permutation, in symbols for closed curves on the surface (§ 20 and § 37 of {cite}`Hadamard1898`).
-In papers of 1921 Morse described geodesics by the order in which they cross certain curves, and used a sequence of symbols, now called the
-Thue–Morse sequence, to find recurrent geodesics that are not periodic (p. 229 of {cite}`CovenNitecki2008`), (p. 27 of
-{cite}`CeccheriniSilbersteinCoornaert2010`). The paper of Morse and Hedlund with the title *Symbolic dynamics* appeared in 1938
-{cite:p}`MorseHedlund1938`. It studies a metric space of two-sided sequences that is homeomorphic to the Cantor set (p. 233 of
-{cite}`CovenNitecki2008`). Coven and Nitecki, who examined these papers, place the beginning of symbolic dynamics as it is known today in
-Hedlund's paper of 1944 on Sturmian minimal sets {cite:p}`Hedlund1944`, because the shift is studied there as a map of a space into itself,
-which is one-to-one and continuous (pp. 227 and 239 of {cite}`CovenNitecki2008`). We have not seen the papers of Morse and Hedlund
-themselves.
+Symbolic dynamics is often traced back to Hadamard's paper of 1898 on the geodesics of surfaces whose principal curvatures have opposite
+signs (pp. 227–228 of {cite}`CovenNitecki2008`). Hadamard writes a closed curve on such a surface as a product of symbols for certain
+elementary closed curves. After one superfluous elementary curve has been left out, the reduced product is determined by the class of the
+curve up to a cyclic permutation, where two curves belong to the same class if one can be deformed into the other (§ 20 and § 21, pp. 45–46
+of {cite}`Hadamard1898`). By a theorem of this paper each class of curves that cannot be contracted to a point contains exactly one closed
+geodesic, except for the classes of the curves around certain infinite ends of the surface (§ 37, pp. 54–55 of {cite}`Hadamard1898`).
 
-In 1967 Smale treated the shift of the two-sided sequences over a finite set as an example of a homeomorphism of a compact space. He proved
-that its periodic points are dense and that $\sigma^n$ has $N^n$ fixed points if there are $N$ letters (Proposition 5.1, p. 770 of
-{cite}`Smale1967`). In the same paper a subshift is a closed invariant set of such sequences in which the periodic points are dense (p. 786
-of {cite}`Smale1967`). The last condition is not part of the definition today. In the literature the set of the positions is often
-$\mathbb{Z}$, and the alphabet is finite. For this case Marcus's survey explains that forbidden words and closed invariant sets give the
-same notion, that the language determines the subshift, and which languages occur (pp. 431–432 of {cite}`Marcus2023`).
+Infinite sequences appear in two papers of Morse of 1921. On certain surfaces of negative curvature the geodesics that stay in a bounded
+part of the surface correspond to the two-sided sequences of finitely many symbols in which no symbol is followed by its inverse; two
+sequences are regarded as the same if one is a translate of the other (Theorem III, p. 48 of {cite}`Morse1921Representation`), (p. 90 of
+{cite}`Morse1921Recurrent`). A geodesic is closed if and only if its sequence is periodic. Each finite part of a sequence is also part of a
+periodic one, and so every geodesic of this kind is a limit of closed geodesics (Theorems 7 and 9, pp. 91–93 of {cite}`Morse1921Recurrent`).
+With the sequence in two symbols that is now called the Thue–Morse sequence, Morse finds geodesics that are recurrent without being closed
+(pp. 95–98 of {cite}`Morse1921Recurrent`).
+
+In 1938 Morse and Hedlund studied such sequences for their own sake, in a paper with the title *Symbolic dynamics*. They define a distance
+between two-sided sequences over a finite alphabet, each with a distinguished position, and prove that the space is compact, perfect, and
+totally disconnected, and so homeomorphic to the Cantor set (Theorem 3.2 and its corollary, pp. 819–820 of {cite}`MorseHedlund1938`). They
+also consider the sequences all of whose blocks belong to a given set of admissible blocks, under four conditions on this set, and show that
+these sequences form a compact subset (Theorem 5.1, pp. 822–823 of {cite}`MorseHedlund1938`). Coven and Nitecki remark that the shift is not
+treated there as a map that generates a dynamical system (p. 234 of {cite}`CovenNitecki2008`). This is done in Hedlund's paper of 1944 on
+Sturmian minimal sets. It proves that the shift is a one-to-one continuous map of the space of sequences onto itself with a continuous
+inverse (Theorem 3.1, p. 609 of {cite}`Hedlund1944`), and it states that the periodic orbits are dense (p. 610 of {cite}`Hedlund1944`). In
+this paper Coven and Nitecki see the beginning of symbolic dynamics as it is known today (p. 227 of {cite}`CovenNitecki2008`).
+
+Smale's survey of 1967 describes the shift of the two-sided sequences over a set of $N$ elements as a homeomorphism of a compact space. It
+proves that the periodic points are dense and that $N^k$ of them have the period $k$ (Proposition 5.1, p. 770 of {cite}`Smale1967`). A
+subshift is there a closed invariant set of such sequences in which the periodic points are dense (p. 786 of {cite}`Smale1967`). The last
+condition is not part of the definition today. Marcus's survey explains, for two-sided sequences over a finite alphabet, that forbidden
+words and closed invariant sets give the same notion, that the language determines the subshift, and which languages occur (pp. 431–432 of
+{cite}`Marcus2023`).
 
 Configurations on an arbitrary group, with an arbitrary set as the alphabet, are treated in the book of Ceccherini-Silberstein and Coornaert
-(Sections 1.1–1.3 of {cite}`CeccheriniSilbersteinCoornaert2010`). Subshifts are the subject of its exercises: the description by forbidden
-patterns (Exercise 1.23 of {cite}`CeccheriniSilbersteinCoornaert2010`), and, for the group $\mathbb{Z}$, the characterisation of the
-languages of subshifts (Exercise 1.36 of {cite}`CeccheriniSilbersteinCoornaert2010`). The relation between two-sided subshifts and the
-one-sided subshifts on which the shift is surjective is stated in Brix's survey (p. 23 of {cite}`Brix2024`).
+(Sections 1.1–1.3 of {cite}`CeccheriniSilbersteinCoornaert2010`). Subshifts are the subject of its exercises, among them the description by
+forbidden patterns (Exercise 1.23 of {cite}`CeccheriniSilbersteinCoornaert2010`) and, for the group $\mathbb{Z}$, the characterisation of
+the languages of subshifts (Exercise 1.36 of {cite}`CeccheriniSilbersteinCoornaert2010`). The relation between the two-sided subshifts and
+the one-sided subshifts on which the shift is surjective is stated, for finite alphabets, in Brix's survey (p. 23 of {cite}`Brix2024`).
 
 % formalisation-note
 
-The full shift over a monoid, cylinders, patterns, forbidden patterns, subshifts, and the language of a set of configurations are defined in
-Mathlib, in `Mathlib/Dynamics/SymbolicDynamics/Basic.lean` (by Silvère Gangloff). A pattern is there a configuration together with a finite
-support outside of which it has a default value. This is the same as a map on the support. Mathlib proves that forbidden patterns define a
-subshift if the monoid is left cancellative. The theorem that every subshift arises in this way, and that it is determined by its language,
-is not in this file. The base of cylinders, the iterates of the shift maps, the words of a set of one-sided sequences, and the
-correspondence between words and periodic sequences are in the directory `TauCeti/Dynamics/SymbolicDynamics` of Tau Ceti, in the files
-`Basic.lean`, `Shift.lean`, and `Language.lean`. The subshifts of an action on a set are in `Subshift.lean`, and `MulSubshift.lean` compares
-them with those of Mathlib.
+The formalisation links on this page point to Mathlib and to Tau Ceti. The full shift over a monoid, its shift maps, cylinders, patterns,
+forbidden patterns, subshifts, and the language of a set of configurations are in Mathlib, in the file
+`Mathlib/Dynamics/SymbolicDynamics/Basic.lean` (by Silvère Gangloff). A pattern is there a configuration together with a finite support
+outside of which it has a default value. This amounts to a map on the support. Mathlib proves that forbidden patterns define a subshift if
+the monoid is left cancellative; {prf:ref}`prop-forbidden-patterns-define-subshifts` does not need this hypothesis. The general fact behind
+{prf:ref}`prop-injective-and-surjective-shift-maps`, on the composition with a fixed map, is in `Mathlib/Logic/Function/Basic.lean` (by
+Johannes Hölzl and Mario Carneiro). The links to Tau Ceti lead to the directory `TauCeti/Dynamics/SymbolicDynamics` (by the Tau Ceti
+contributors). The base of cylinders and the map from two-sided to one-sided sequences are in `Basic.lean`, the iterates of the shift maps,
+their periodic points, and the correspondence between words and periodic points of the one-sided shift in `Shift.lean`, and the words of a
+set of one-sided sequences in `Language.lean`. The subshifts of an action on a set are in `Subshift.lean` and `Subshift/StandardBorel.lean`,
+and `MulSubshift.lean` compares them with the subshifts of Mathlib. The theorem that every subshift over a discrete alphabet is given by
+forbidden patterns and determined by its language, the description of the languages of subshifts of sequences, and the bijection between
+two-sided and one-sided subshifts are not in these files.
