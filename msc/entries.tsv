@@ -328,6 +328,9 @@ stem	primary	secondary	note
 18-category-theory/104-homotopy-category-of-complexes	18G35	18G80	homotopies, mapping cones, triangulated structure of the homotopy category
 18-category-theory/105-complexes-of-morphisms	18G35	18G80	Hom complexes, differential graded category of complexes
 18-category-theory/106-truncations-of-complexes	18G35	18G80	bounded complexes, stupid and canonical truncations
+18-category-theory/107-derived-categories	18G80	18G35	localisation at quasi-isomorphisms, triangulated structure, truncations, bounded derived categories
+18-category-theory/108-k-injective-complexes-and-derived-functors	18G80	18G05 18G10	K-injective resolutions, factorisations and liftings, right derived functors
+18-category-theory/109-ext-groups	18G15	18G80 18G05	Ext in abelian categories, classification of extensions, long exact sequences
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
