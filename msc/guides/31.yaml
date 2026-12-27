@@ -1,0 +1,76 @@
+# The reading guides of the area 31-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+31-XX:
+  title: Potential theory
+  topics: harmonic functions and the Dirichlet problem
+  description: >-
+    Potential theory: harmonic functions, the Poisson integral, Newtonian potentials and Green
+    functions, and Perron's method for the Dirichlet problem.
+  about:
+    - >-
+      A function is [harmonic](31-potential-theory/01-harmonic-functions) if its Laplacian,
+      the sum of its pure second derivatives, is zero. A function that is continuous on a
+      closed ball and harmonic inside is determined by its values on the sphere, through the
+      [Poisson integral](31-potential-theory/02-poisson-integral).
+    - >-
+      The Dirichlet problem asks for a harmonic function on an open set with given boundary
+      values. [Perron's method](31-potential-theory/04-perron-method) finds it as a supremum
+      of subharmonic functions, and
+      [Green functions](31-potential-theory/03-newtonian-potentials) express it by integrals.
+31Axx:
+  title: Two-dimensional potential theory
+  topics: MSC2020 subjects
+  description: >-
+    Two-dimensional potential theory: the sub-area 31Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for potential theory in the plane: harmonic and subharmonic functions
+      of two variables, integral representations, capacity and harmonic measure, boundary
+      behaviour, and boundary value problems.
+31Bxx:
+  title: Higher-dimensional potential theory
+  topics: harmonic functions, the Poisson integral, and Perron's method
+  description: >-
+    Potential theory in several dimensions: harmonic functions, the Poisson integral,
+    Newtonian potentials, Green functions, and Perron's method.
+  about:
+    - >-
+      A continuous function on an open set is
+      [harmonic](31-potential-theory/01-harmonic-functions) if and only if its value at the
+      centre of each closed ball in the set is its mean over the ball. The
+      [Poisson integral](31-potential-theory/02-poisson-integral) gives a harmonic function on
+      a ball with prescribed values on the sphere.
+    - >-
+      The [Newtonian potential](31-potential-theory/03-newtonian-potentials) of a density
+      solves Poisson's equation. [Perron's method](31-potential-theory/04-perron-method)
+      treats the Dirichlet problem on bounded open sets that need not be balls. The pages
+      build on each other in this order.
+    - >-
+      This sub-area is also for capacities, the boundary behaviour of harmonic functions, and
+      biharmonic and polyharmonic functions.
+31Cxx:
+  title: Generalizations of potential theory
+  topics: MSC2020 subjects
+  description: >-
+    Generalizations of potential theory: the sub-area 31Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for potential theory on other spaces: plurisubharmonic functions,
+      potential theory on manifolds and on graphs, Dirichlet forms, the Martin boundary, and
+      fine and nonlinear potential theory.
+31Dxx:
+  title: Axiomatic potential theory
+  topics: MSC2020 subjects
+  description: >-
+    Axiomatic potential theory: the sub-area 31Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for axiomatic potential theory.
+31Exx:
+  title: Potential theory on fractals and metric spaces
+  topics: MSC2020 subjects
+  description: >-
+    Potential theory on fractals and metric spaces: the sub-area 31Exx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for potential theory on fractals and metric spaces.

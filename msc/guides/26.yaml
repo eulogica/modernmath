@@ -1,0 +1,127 @@
+# The reading guides of the area 26-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+26-XX:
+  title: Real functions
+  topics: the real line, derivatives, and integrals over intervals
+  description: >-
+    An introduction to real functions: the real line, derivatives, Taylor's theorem, convex
+    functions, integrals, and the inverse function theorem.
+  about:
+    - >-
+      This area treats functions of one or several real variables. The
+      [derivative](26-real-functions/03-derivatives-one-variable) of a function at a point is
+      the limit of its difference quotients, and
+      [Taylor's theorem](26-real-functions/04-taylor-theorem) approximates a function with
+      several derivatives by a polynomial. The
+      [integral over an interval](26-real-functions/11-integrals-over-intervals) is linked
+      with the derivative by the fundamental theorem of calculus.
+    - >-
+      In several variables, and more generally between normed spaces, the
+      [derivative](26-real-functions/06-frechet-derivative) is a linear map. If the derivative
+      is continuous and is invertible at a point, then the function is invertible near this
+      point, by the
+      [inverse function theorem](26-real-functions/07-inverse-implicit-functions), and the
+      derivative also gives the factor in the
+      [change of variables](26-real-functions/10-change-of-variables) of an integral.
+26Axx:
+  title: Functions of one variable
+  topics: derivatives, Taylor's theorem, convexity, and integrals
+  description: >-
+    Functions of one real variable: the real line, derivatives, Taylor's theorem, convex
+    functions, bounded variation, and integrals, and where to start.
+  about:
+    - >-
+      The [derivative](26-real-functions/03-derivatives-one-variable) of a function of a real
+      variable is the slope of the line that best approximates its graph near a point, and
+      [Taylor's theorem](26-real-functions/04-taylor-theorem) describes the error of the
+      approximation by a polynomial of higher degree. A
+      [convex function](26-real-functions/05-convex-functions), whose graph lies on or below
+      its chords, is continuous in the interior of its interval.
+    - >-
+      A [monotone function](26-real-functions/09-derivatives-almost-everywhere) has a
+      derivative at almost every point, and so has every function of
+      [bounded variation](26-real-functions/08-functions-of-bounded-variation). An
+      [integral](26-real-functions/11-integrals-over-intervals) between two points of the line
+      has a sign, and it is a function of its end points; an
+      [improper integral](26-real-functions/12-improper-integrals) is a limit of integrals
+      over smaller intervals.
+  start:
+    - heading: The real line and derivatives
+      entries:
+        - entry: 26-real-functions/01-topology-of-the-line
+          text: The topology of the real line
+          about: What is particular to the line among topological spaces.
+        - entry: 26-real-functions/03-derivatives-one-variable
+          text: Derivatives
+          about: The definition, the mean value theorem, and their consequences.
+        - entry: 26-real-functions/04-taylor-theorem
+          text: Taylor's theorem
+          about: Approximation by polynomials, with the error.
+        - entry: 26-real-functions/05-convex-functions
+          text: Convex functions
+          about: Functions whose chords lie above the graph.
+    - heading: Variation and integrals
+      entries:
+        - entry: 26-real-functions/11-integrals-over-intervals
+          text: Integrals over intervals
+          about: The integral as a function of its end points.
+        - entry: 26-real-functions/12-improper-integrals
+          text: Improper integrals
+          about: Integrals as limits.
+        - entry: 26-real-functions/08-functions-of-bounded-variation
+          text: Functions of bounded variation
+          about: The total distance that a value covers.
+        - entry: 26-real-functions/09-derivatives-almost-everywhere
+          text: Derivatives almost everywhere
+          about: Where monotone functions are differentiable.
+26Bxx:
+  title: Functions of several variables
+  topics: the derivative, inverse functions, and change of variables
+  description: >-
+    Functions of several variables: the derivative as a linear map, the inverse function
+    theorem, change of variables, and curve integrals.
+  about:
+    - >-
+      The [derivative](26-real-functions/06-frechet-derivative) of a map between normed spaces
+      at a point is the bounded linear map that best approximates the increments of the map.
+      The [inverse function theorem](26-real-functions/07-inverse-implicit-functions) says
+      that a continuously differentiable map is invertible near every point at which its
+      derivative is invertible.
+    - >-
+      Near a point a differentiable map changes volumes by the absolute value of the
+      determinant of its derivative, which gives the formula for the
+      [change of variables](26-real-functions/10-change-of-variables) in integrals. The
+      [divergence theorem](26-real-functions/13-divergence-theorem-on-boxes) and the
+      [integrals of one-forms along curves](26-real-functions/14-curve-integrals) relate
+      integrals over a region or a curve to values on its boundary.
+    - >-
+      This sub-area is also for convexity and bounded variation in several variables, Hölder
+      conditions, and the representation of functions by superposition.
+26Cxx:
+  title: Polynomials, rational functions in real analysis
+  topics: MSC2020 subjects
+  description: >-
+    Polynomials and rational functions in real analysis: analytic properties, and the location
+    of zeros: the sub-area 26Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for polynomials and rational functions in real analysis: analytic
+      properties, and the location of zeros.
+26Dxx:
+  title: Inequalities in real analysis
+  topics: MSC2020 subjects
+  description: >-
+    Inequalities in real analysis: the sub-area 26Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for inequalities in real analysis: inequalities for trigonometric
+      functions, polynomials, derivatives, integral operators, sums, series, and integrals.
+26Exx:
+  title: Miscellaneous topics in real functions
+  topics: MSC2020 subjects
+  description: >-
+    Miscellaneous topics in real functions: the sub-area 26Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for other topics on real functions: real-analytic, smooth, and
+      set-valued functions, calculus in infinite dimensions, non-Archimedean, nonstandard, and
+      constructive analysis, means, and time scales.

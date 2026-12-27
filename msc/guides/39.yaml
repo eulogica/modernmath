@@ -1,0 +1,40 @@
+# The reading guides of the area 39-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+39-XX:
+  title: Difference and functional equations
+  topics: linear recurrence sequences
+  description: >-
+    Difference and functional equations in ModernMath: linear recurrence sequences, such as
+    the Fibonacci numbers, and their solutions.
+  about:
+    - >-
+      A difference equation relates the terms of a sequence, and a functional equation the
+      values of an unknown function at different points. In a
+      [linear recurrence sequence](39-difference-and-functional-equations/01-linear-recurrences)
+      each term is a linear combination, with fixed coefficients, of a fixed number of the
+      terms before it.
+39Axx:
+  title: Difference equations
+  topics: linear recurrence sequences
+  description: >-
+    Difference equations in ModernMath: linear recurrence sequences, in which each term is a
+    linear combination of the terms before it.
+  about:
+    - >-
+      In a
+      [linear recurrence sequence](39-difference-and-functional-equations/01-linear-recurrences)
+      each term, from some index onward, is a linear combination with fixed coefficients of a
+      fixed number of the terms before it.
+    - >-
+      This sub-area is also for \(q\)-difference and partial difference equations,
+      oscillation, growth, periodic solutions, boundary value problems, bifurcation,
+      stability, chaos, integrable lattice equations, and stochastic difference equations.
+39Bxx:
+  title: Functional equations and inequalities
+  topics: MSC2020 subjects
+  description: >-
+    Functional equations and inequalities: the sub-area 39Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for functional equations and inequalities: equations for real, complex,
+      matrix, and more general functions, iteration theory, orthogonal additivity, systems of
+      equations, and stability.
