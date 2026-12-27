@@ -57,6 +57,8 @@ On the pages on [Galois connections](#sec-galois-connections), [closure operator
 a map between partially ordered sets is monotone in the sense of
 {prf:ref}`def-monotone-map`, and the least and greatest elements of a complete lattice are written $0$ and $1$.
 
+For ordered sets with several partial automorphisms, [](#sec-partial-automorphisms-posets) asks how large an extension suffices for weak amalgamation.
+
 ```{toctree}
 :maxdepth: 1
 :glob:

@@ -311,6 +311,7 @@ Morrison) and `FiniteDimensional/Lemmas` (by Chris Hughes). In Mathlib the eigen
 over a commutative ring, as a case of the generalised eigenspaces. Some statements were not found in Mathlib, but they are in Tau Ceti, in
 the directory `TauCeti/LinearAlgebra` (by the Tau Ceti contributors): the characteristic polynomial on a stable subspace and on the quotient
 by it, in `Charpoly/Quotient.lean`; the statement that the characteristic and the minimal polynomial have the same zeros, in
-`Charpoly/CoprimeFactor.lean`; and the trace and the determinant for a factorisation over any commutative ring, in `Charpoly/Trace.lean` and
+`Charpoly/CoprimeFactor.lean`; a divisibility from which it follows that the characteristic polynomial divides a power of the
+minimal polynomial, in `Charpoly/Aeval/Comp.lean`; and the trace and the determinant for a factorisation over any commutative ring, in `Charpoly/Trace.lean` and
 `Eigenspace/DiagonalBasis.lean`. The rotation by a right angle is an example there, in the folder
 `TauCeti/Examples/Algebra/AlgebraicGroup/Solvable` (by the same authors).

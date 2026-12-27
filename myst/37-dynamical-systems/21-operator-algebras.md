@@ -446,8 +446,8 @@ replacement tends to zero. Right translations are isometries, so replacing a
 law within transport distance $\tau$ increases each invariance error by at
 most $2\tau$. Rational weights give equal weights after repetition. The
 coupling polytope for two equal-weight labelled laws is the polytope of
-doubly stochastic matrices. Its extreme points are permutation matrices,
-which proves the last assertion.
+doubly stochastic matrices. Its extreme points are permutation matrices
+({prf:ref}`thm-birkhoff-von-neumann`), which proves the last assertion.
 :::
 
 Amenability is in fact equivalent to finite matching criteria of this kind. The elementary
@@ -942,7 +942,7 @@ Finally apply {prf:ref}`lem-cu-transport`: compactly supported laws can be
 approximated in norm transport by equal-weight finite laws. Right
 translations are isometries, so an approximation within $t$ adds at most $2t$
 to every cost. For equal-weight atomic laws, a minimum-cost coupling is a
-permutation coupling by the doubly stochastic matrix theorem. All sampled
+permutation coupling by {prf:ref}`thm-birkhoff-von-neumann`. All sampled
 unitaries lie in the same finite corner used in the construction. This is
 exactly the assertion of {prf:ref}`thm-cu-finite-main`.
 :::

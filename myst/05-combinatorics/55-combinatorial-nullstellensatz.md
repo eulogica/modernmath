@@ -173,10 +173,10 @@ has a $3$-regular subgraph.
 :::{prf:theorem} Permanent lemma
 :label: thm-permanent-lemma
 
-Let $A=(a_{ij})$ be an $n\times n$ matrix over a field $K$ with $n\geq1$ whose *permanent*
+Let $A=(a_{ij})$ be an $n\times n$ matrix over a field $K$ with $n\geq1$ whose permanent ({prf:ref}`def-permanent`)
 
 $$
-\operatorname{Per}(A)=\sum_{\sigma}a_{1\sigma(1)}a_{2\sigma(2)}\cdots a_{n\sigma(n)}
+\operatorname{per}(A)=\sum_{\sigma}a_{1\sigma(1)}a_{2\sigma(2)}\cdots a_{n\sigma(n)}
 $$
 
 is not $0$, where $\sigma$ runs through the permutations of $\{1,\dots,n\}$. Let $b\in K^n$, and let $S_1,\dots,S_n$ be subsets of $K$
@@ -191,7 +191,7 @@ f=\prod_{i=1}^n\Bigl(\sum_{j=1}^na_{ij}x_j-b_i\Bigr).
 $$
 
 This is a polynomial of degree at most $n$. The coefficient of $x_1x_2\cdots x_n$ is the sum over all ways to choose one variable from
-each factor such that every variable is chosen once. So it is $\operatorname{Per}(A)\neq0$, and $\deg f=n$. By
+each factor such that every variable is chosen once. So it is $\operatorname{per}(A)\neq0$, and $\deg f=n$. By
 {prf:ref}`thm-combinatorial-nullstellensatz` with $t_i=1$ there is an $x\in S_1\times\dots\times S_n$ with $f(x)\neq0$. This means that
 $(Ax)_i\neq b_i$ for all $i$.
 :::
