@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17590 | 5576 | 0 | 23166 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17661 | 5576 | 0 | 23237 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -444,6 +444,25 @@ group.
 | `AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen` | Mathlib | instance | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 914 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
 | `AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk` | Mathlib | instance | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 906 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
 | `AlgebraicGeometry.StructureSheaf.globalSectionsIso` | Mathlib | def | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 926 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
+| `AlgebraicTopology.AlternatingFaceMapComplex.d_squared` | Mathlib | theorem | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 74 | `prop:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.HigherFacesVanish.of_P` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/Projections.lean`, line 94 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.PInfty` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/PInfty.lean`, line 54 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.PInfty_f_idem` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/PInfty.lean`, line 94 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.PInfty_f_naturality` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/PInfty.lean`, line 81 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.decomposition_Q` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean`, line 54 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.homotopyEquivNormalizedMooreComplexAlternatingFaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean`, line 82 | `thm:normalisation` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.homotopyPInftyToId` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean`, line 65 | `lem:normalisation-homotopy` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.splitMonoInclusionOfMooreComplexMap` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/Normalized.lean`, line 115 | `thm:normalisation` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 319 | `def:dold-kan-functor`, `prop:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀.Obj.Termwise.mapMono` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 91 | `def:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀.Obj.mapMono_on_summand_id` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 267 | `prop:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀.splitting` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 224 | `prop:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.σ_comp_PInfty` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean`, line 122 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.alternatingCofaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 341 | `def:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.alternatingFaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 160 | `def:alternating-face-map-complex`, `prop:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.inclusionOfMooreComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 294 | `def:normalised-chain-complex` | Mathlib |  |
+| `AlgebraicTopology.map_alternatingFaceMapComplex` | Mathlib | theorem | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 192 | `prop:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.normalizedMooreComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/MooreComplex.lean`, line 158 | `def:normalised-chain-complex` | Mathlib |  |
 | `AlgebraicTopology.singularChainComplexFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 39 | `def:singular-homology` | Mathlib |  |
 | `AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 107 | `prop:singular-homology-components` | Mathlib |  |
 | `AlgebraicTopology.singularHomologyFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 54 | `def:singular-homology` | Mathlib |  |
@@ -1237,6 +1256,7 @@ group.
 | `CategoryTheory.AB5` | Mathlib | abbrev | `Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Basic.lean`, line 151 | `def:grothendieck-axioms` | Mathlib |  |
 | `CategoryTheory.AB5Star` | Mathlib | abbrev | `Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Basic.lean`, line 185 | `def:grothendieck-axioms` | Mathlib |  |
 | `CategoryTheory.Abelian` | Mathlib | class | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 111 | `def:abelian-category` | Mathlib |  |
+| `CategoryTheory.Abelian.DoldKan.equivalence` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/Equivalence.lean`, line 166 | `thm:dold-kan` | Mathlib |  |
 | `CategoryTheory.Abelian.Ext` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 117 | `def:tor-ext` | Mathlib |  |
 | `CategoryTheory.Abelian.Ext.addEquiv₀` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 316 | `prop:tor-ext` | Mathlib |  |
 | `CategoryTheory.Abelian.Ext.covariantSequence_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 146 | `prop:tor-ext` | Mathlib |  |
@@ -1280,6 +1300,9 @@ group.
 | `CategoryTheory.Adjunction.toMonad` | Mathlib | def | `Mathlib/CategoryTheory/Monad/Adjunction.lean`, line 48 | `prop:monad-from-adjunction` | Mathlib |  |
 | `CategoryTheory.Adjunction.unit_leftAdjointUniq_hom` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 43 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Adjunction.unit_rightAdjointUniq_hom` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 116 | `prop:adjoints-unique` | Mathlib |  |
+| `CategoryTheory.Arrow.AugmentedCechNerve.extraDegeneracy` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 365 | `prop:cech-nerve-section` | Mathlib |  |
+| `CategoryTheory.Arrow.augmentedCechNerve` | Mathlib | def | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 69 | `def:cech-nerve` | Mathlib |  |
+| `CategoryTheory.Arrow.cechNerve` | Mathlib | def | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 52 | `def:cech-nerve` | Mathlib |  |
 | `CategoryTheory.Aut` | Mathlib | structure | `Mathlib/CategoryTheory/Endomorphism.lean`, line 122 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.CartesianMonoidalCategory.ofChosenFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 182 | `prop:cartesian-tensor-products` | Mathlib |  |
 | `CategoryTheory.CartesianMonoidalCategory.ofHasFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 221 | `prop:cartesian-tensor-products` | Mathlib |  |
@@ -1378,6 +1401,7 @@ group.
 | `CategoryTheory.HasLiftingProperty.iff_op` | Mathlib | theorem | `Mathlib/CategoryTheory/LiftingProperties/Basic.lean`, line 76 | `prop:lifting-galois` | Mathlib |  |
 | `CategoryTheory.HasSheafify` | Mathlib | class | `Mathlib/CategoryTheory/Sites/Sheafification.lean`, line 49 | `thm:associated-sheaf`, `thm:sheafification-space` | Mathlib |  |
 | `CategoryTheory.HasShift` | Mathlib | class | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 67 | `def:integer-shift-of-category` | Mathlib |  |
+| `CategoryTheory.Idempotents.DoldKan.equivalence` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/EquivalencePseudoabelian.lean`, line 95 | `thm:dold-kan` | Mathlib |  |
 | `CategoryTheory.Injective` | Mathlib | class | `Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean`, line 35 | `thm:grothendieck-injectives` | Mathlib |  |
 | `CategoryTheory.Injective.injective_iff_preservesEpimorphisms_preadditiveYoneda_obj` | Mathlib | theorem | `Mathlib/CategoryTheory/Preadditive/Yoneda/Injective.lean`, line 40 | `thm:grothendieck-injectives` | Mathlib |  |
 | `CategoryTheory.IsEffectiveEquivalenceRelation` | Mathlib | class | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 266 | `def:barr-exact-category` | Mathlib |  |
@@ -1661,11 +1685,30 @@ group.
 | `CategoryTheory.Sieve.sieveOfSubfunctor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 90 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.sieveOfSubfunctor_functorInclusion` | Mathlib | theorem | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 97 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.SimplicialObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 48 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 388 | `def:augmented-simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy` | Mathlib | structure | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 73 | `def:extra-degeneracy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 173 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopyEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 411 | `prop:extra-degeneracy-contraction` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.map` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 96 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 125 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_comp_hom` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 141 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.Homotopy` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 51 | `def:combinatorial-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy.map_homology_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean`, line 172 | `thm:simplicial-homotopy-chain-homotopy` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.Homotopy.postcomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 131 | `prop:simplicial-homotopy-composition` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.Homotopy.precomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 151 | `prop:simplicial-homotopy-composition` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.Homotopy.refl` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 80 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy.toChainHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean`, line 157 | `thm:simplicial-homotopy-chain-homotopy` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.IsCoskeletal` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean`, line 58 | `def:coskeletal-simplicial-set` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialObject/Split.lean`, line 211 | `def:split-simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.fromNondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 254 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.homotopyEquivNondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 295 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.map` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Split.lean`, line 300 | `prop:split-simplicial-objects` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.nondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 165 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.toNondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 246 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.augment` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 490 | `def:augmented-simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.cechNerveAdjunction` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 158 | `prop:cech-nerve-adjunction` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.cechNerveEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 142 | `prop:cech-nerve-adjunction` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.const` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 383 | `def:augmented-simplicial-object` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.isCoskeletal_iff_isIso` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean`, line 74 | `def:coskeletal-simplicial-set` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.δ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 87 | `def:simplicial-object` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.δ_comp_δ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 111 | `prop:simplicial-identities` | Mathlib |  |
@@ -12410,6 +12453,7 @@ group.
 | `RootPairing.zero_lt_pairingIn_iff'` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 393 | `thm:two-roots` | Mathlib |  |
 | `SMulMemClass.continuousSMul` | Mathlib | instance | `Mathlib/Topology/Algebra/MulAction.lean`, line 194 | `prop:module-constructions` | Mathlib |  |
 | `SSet` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Basic.lean`, line 35 | `def:simplicial-set` | Mathlib |  |
+| `SSet.Augmented.StandardSimplex.extraDegeneracy` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 274 | `prop:extra-degeneracy-nerve` | Mathlib |  |
 | `SSet.Finite` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 36 | `def:finite-simplicial-set` | Mathlib |  |
 | `SSet.Finite.exists_epi_from_isCardinalPresentable` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Presentable.lean`, line 41 | `prop:finite-simplicial-sets`, `thm:finite-simplicial-sets-compact` | Mathlib |  |
 | `SSet.FundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 234 | `def:simplicial-fundamental-groupoid` | Mathlib |  |
@@ -12423,9 +12467,12 @@ group.
 | `SSet.FundamentalGroupoid.homMk_surjective` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 141 | `thm:kan-fundamental-groupoid` | Mathlib |  |
 | `SSet.FundamentalGroupoid.hom_rec` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 272 | `prop:simplicial-fundamental-groupoid-morphisms` | Mathlib |  |
 | `SSet.FundamentalGroupoid.natIsoMk` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 327 | `prop:simplicial-fundamental-groupoid-morphisms` | Mathlib |  |
+| `SSet.FundamentalGroupoid.natTransMk` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 313 | `prop:simplicial-fundamental-groupoid-morphisms` | Mathlib |  |
 | `SSet.HasDimensionLE` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 38 | `def:simplicial-dimension` | Mathlib |  |
 | `SSet.HasDimensionLT` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 34 | `def:simplicial-dimension` | Mathlib |  |
 | `SSet.Homotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean`, line 52 | `def:simplicial-homotopy`, `def:simplicial-set` | Mathlib |  |
+| `SSet.Homotopy.chainComplexMap` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean`, line 90 | `thm:simplicial-set-homology-homotopy` | Mathlib |  |
+| `SSet.Homotopy.congr_homologyMap` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean`, line 100 | `thm:simplicial-set-homology-homotopy` | Mathlib |  |
 | `SSet.Homotopy.toSimplicialObjectHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean`, line 71 | `prop:combinatorial-homotopy-prism` | Mathlib |  |
 | `SSet.HomotopyCategory` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 536 | `def:homotopy-category-simplicial-set`, `prop:homotopy-category-skeleton` | Mathlib |  |
 | `SSet.HomotopyCategory.homMk` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 571 | `def:homotopy-category-simplicial-set` | Mathlib |  |
@@ -12433,6 +12480,7 @@ group.
 | `SSet.IsStrictSegal` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean`, line 276 | `def:simplicial-spine` | Mathlib |  |
 | `SSet.KanComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 39 | `def:simplicial-set` | Mathlib |  |
 | `SSet.KanComplex.hornFilling` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 44 | `def:simplicial-set`, `prop:kan-fibration-closure` | Mathlib |  |
+| `SSet.KanComplex.iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 83 | `prop:kan-fibration-closure` | Mathlib |  |
 | `SSet.KanComplex.isoCatFundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 108 | `thm:kan-fundamental-groupoid` | Mathlib |  |
 | `SSet.OneTruncation₂.HoRel₂` | Mathlib | inductive | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 224 | `def:homotopy-category-simplicial-set` | Mathlib |  |
 | `SSet.OneTruncation₂.nerve_hom_ext` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 127 | `prop:maps-to-nerve` | Mathlib |  |
@@ -12479,6 +12527,7 @@ group.
 | `SSet.Subcomplex.mem_ofSimplex_obj_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 165 | `def:simplicial-subset` | Mathlib |  |
 | `SSet.Subcomplex.ofSimplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 149 | `def:simplicial-subset` | Mathlib |  |
 | `SSet.Subcomplex.ofSimplex_le_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 161 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Truncated.Edge.CompStruct.nonempty_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 392 | `thm:homotopy-category-inner-horns` | Mathlib |  |
 | `SSet.Truncated.FundamentalGroupoid.isoCatFreeGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 70 | `def:simplicial-fundamental-groupoid` | Mathlib |  |
 | `SSet.Truncated.HomotopicL.refl` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 179 | `prop:homotopic-edges` | Mathlib |  |
 | `SSet.Truncated.HomotopicL.symm` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 184 | `prop:homotopic-edges` | Mathlib |  |
@@ -12509,6 +12558,7 @@ group.
 | `SSet.boundary` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 41 | `def:simplicial-set` | Mathlib |  |
 | `SSet.boundary.hom_ext` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 198 | `thm:boundary-horn-maps` | Mathlib |  |
 | `SSet.boundary_eq_iSup` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 48 | `prop:boundary-union-of-facets` | Mathlib |  |
+| `SSet.chainComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean`, line 69 | `def:simplicial-set-homology` | Mathlib |  |
 | `SSet.congrMapFundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean`, line 154 | `thm:simplicial-fundamental-groupoid-homotopy` | Mathlib |  |
 | `SSet.congrMapFundamentalGroupoid_hom_app_mk` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean`, line 158 | `thm:simplicial-fundamental-groupoid-homotopy` | Mathlib |  |
 | `SSet.degenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 40 | `def:degenerate-simplex` | Mathlib |  |
@@ -12530,17 +12580,21 @@ group.
 | `SSet.hasDimensionLT_of_mono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 91 | `prop:simplicial-dimension` | Mathlib |  |
 | `SSet.hasDimensionLT_prod` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean`, line 54 | `prop:simplicial-product-dimension` | Mathlib |  |
 | `SSet.hoFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 611 | `def:homotopy-category-simplicial-set` | Mathlib |  |
+| `SSet.homology` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean`, line 126 | `def:simplicial-set-homology` | Mathlib |  |
+| `SSet.homology₀Iso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomologyZero.lean`, line 102 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSet.homotopyEquivNormalizedChainComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 88 | `thm:nondegenerate-chains` | Mathlib |  |
 | `SSet.horn` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 32 | `def:simplicial-set` | Mathlib |  |
 | `SSet.horn.IsCompatible` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 168 | `thm:boundary-horn-maps` | Mathlib |  |
 | `SSet.horn.IsCompatible.exists_desc` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 230 | `thm:boundary-horn-maps` | Mathlib |  |
 | `SSet.horn.IsCompatible.exists_lift` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 149 | `prop:kan-fibration-closure` | Mathlib |  |
-| `SSet.horn.IsCompatible.exists_lift_of_kanComplex` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 55 | `prop:kan-fibration-closure` | Mathlib |  |
 | `SSet.horn.hom_ext'` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 159 | `thm:boundary-horn-maps` | Mathlib |  |
 | `SSet.horn.isCompatible_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 181 | `thm:boundary-horn-maps` | Mathlib |  |
 | `SSet.horn_eq_iSup` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 46 | `prop:boundary-union-of-facets` | Mathlib |  |
 | `SSet.iSup_skeletonOfMono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 147 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
 | `SSet.isColimitCoconeN` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NonDegenerateSimplicesColimit.lean`, line 97 | `prop:simplicial-set-colimit-of-simplices` | Mathlib |  |
+| `SSet.isColimitCofanNormalizedChainComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 169 | `thm:nondegenerate-chains` | Mathlib |  |
 | `SSet.isColimitCoforkπ₀` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 129 | `prop:simplicial-connected-components` | Mathlib |  |
+| `SSet.isZero_homology_of_hasDimensionLT` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 254 | `thm:nondegenerate-chains` | Mathlib |  |
 | `SSet.mapFundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 356 | `def:simplicial-fundamental-groupoid` | Mathlib |  |
 | `SSet.mapπ₀` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 92 | `prop:simplicial-connected-components` | Mathlib |  |
 | `SSet.mem_degenerate_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 74 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
@@ -12551,6 +12605,7 @@ group.
 | `SSet.modelCategoryQuillen.fibrations_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 83 | `def:kan-fibration` | Mathlib |  |
 | `SSet.nonDegenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 46 | `def:degenerate-simplex` | Mathlib |  |
 | `SSet.nonDegenerate_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 56 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.normalizedChainComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 45 | `thm:nondegenerate-chains` | Mathlib |  |
 | `SSet.opFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 43 | `def:opposite-simplicial-set` | Mathlib |  |
 | `SSet.opFunctorCompOpFunctorIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 82 | `prop:opposite-standard-simplices` | Mathlib |  |
 | `SSet.opObjEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 49 | `def:opposite-simplicial-set` | Mathlib |  |
@@ -12584,6 +12639,7 @@ group.
 | `SSet.skeletonOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 129 | `def:simplicial-skeleton` | Mathlib |  |
 | `SSet.skeletonOfMono_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 143 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
 | `SSet.spine` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Path.lean`, line 293 | `def:simplicial-spine` | Mathlib |  |
+| `SSet.splitting` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Splitting.lean`, line 37 | `prop:split-simplicial-objects` | Mathlib |  |
 | `SSet.stdSimplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 39 | `def:simplicial-set`, `prop:simplicial-yoneda` | Mathlib |  |
 | `SSet.stdSimplex.face` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 294 | `def:simplex-face` | Mathlib |  |
 | `SSet.stdSimplex.faceSingletonComplIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 540 | `prop:simplex-faces` | Mathlib |  |
@@ -12616,6 +12672,12 @@ group.
 | `SSet.π₀` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 48 | `def:simplicial-connected-components` | Mathlib |  |
 | `SSet.π₀.mk_eq_mk_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 67 | `def:simplicial-connected-components` | Mathlib |  |
 | `SSet.π₀Functor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 113 | `prop:simplicial-connected-components` | Mathlib |  |
+| `SSetPair.chainComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 200 | `def:simplicial-set-homology` | Mathlib |  |
+| `SSetPair.homology` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 299 | `def:simplicial-set-homology` | Mathlib |  |
+| `SSetPair.homology_exact₁` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 367 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSetPair.homology_exact₂` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 373 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSetPair.homology_exact₃` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 379 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSetPair.homologyδ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 351 | `prop:simplicial-set-homology-properties` | Mathlib |  |
 | `SameRay` | Mathlib | def | `Mathlib/LinearAlgebra/Ray.lean`, line 43 | `def:ray` | Mathlib |  |
 | `SameRay.exists_eq_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 654 | `prop:rays-over-an-ordered-field` | Mathlib |  |
 | `SameRay.exists_eq_smul_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 638 | `prop:rays-over-an-ordered-field` | Mathlib |  |
@@ -14007,6 +14069,15 @@ group.
 | `TopCat.toSSetObjEdgeEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean`, line 72 | `prop:singular-connected-components` | Mathlib |  |
 | `TopCat.toSSetObj₁Equiv` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean`, line 36 | `prop:singular-connected-components` | Mathlib |  |
 | `TopCat.zerothHomotopyEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean`, line 81 | `prop:singular-connected-components` | Mathlib |  |
+| `TopPair.HomologyPretheory` | Mathlib | structure | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 53 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.HasDimensionAxiom` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 337 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.HasExcisionIso` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 195 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.HasPairSequence` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 245 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.Hom` | Mathlib | structure | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 72 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsAdditive` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 217 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsEilenbergSteenrod` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 358 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsExtraordinaryEilenbergSteenrod` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 300 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsHomotopyInvariant` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 172 | `def:homology-theory` | Mathlib |  |
 | `TopologicalAbelianization` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 44 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAbelianization.commGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 50 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAddGroup.IsSES` | Mathlib | structure | `Mathlib/Topology/Algebra/Group/Extension.lean`, line 38 | `def:short-exact-sequence-topological-groups` | Mathlib |  |
@@ -22894,22 +22965,22 @@ group.
 | `TopCat.singularUniversalCoefficientEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean`, line 449 | `prop:singular-universal-coefficients` | Tau Ceti |  |
 | `TopCat.ιChainComplex_tensorHom_ιChainComplex_shuffle_f` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Shuffle.lean`, line 94 | `prop:fundamental-class-product` | Tau Ceti |  |
 | `TopPair.Homotopy.congr_singularCohomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 200 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.Homotopy.congr_singularHomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 123 | `prop:relative-homology` | Tau Ceti |  |
+| `TopPair.Homotopy.congr_singularHomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 123 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopPair.isIso_singularCohomologyMap_excisionMap` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Excision.lean`, line 153 | `thm:excision` | Tau Ceti |  |
 | `TopPair.isIso_singularCohomologyMap_excisionMap_compl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Excision.lean`, line 166 | `thm:excision` | Tau Ceti |  |
 | `TopPair.isIso_singularHomologyMap_excisionMap` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Excision.lean`, line 254 | `thm:excision` | Tau Ceti |  |
-| `TopPair.isIso_singularHomologyMap_excisionMap_compl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Excision.lean`, line 265 | `thm:excision` | Tau Ceti |  |
+| `TopPair.isIso_singularHomologyMap_excisionMap_compl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Excision.lean`, line 265 | `thm:excision`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopPair.singularChainComplex` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 201 | `def:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 251 | `def:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology_exact_relative` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 559 | `prop:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology_exact_space` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 587 | `prop:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology_exact_subspace` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 592 | `prop:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomologyδ_naturality` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 714 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomology_exact_relative` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 827 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomology_exact_space` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 822 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomology_exact_subspace` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 817 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomologyδ` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 800 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomologyδ_naturality` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 903 | `prop:relative-homology` | Tau Ceti |  |
+| `TopPair.singularHomology_exact_relative` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 827 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomology_exact_space` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 822 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomology_exact_subspace` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 817 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomologyδ` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 800 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomologyδ_naturality` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 903 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopologicalSpace.Opens.restrictVectorField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorBundle/Tangent/Restriction.lean`, line 370 | `prop:vector-field-components` | Tau Ceti |  |
 | `TwoSidedIdeal.IsClosedEssential` | Tau Ceti | def | `TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Essential.lean`, line 40 | `def:essential-ideal` | Tau Ceti |  |
 | `TwoSidedIdeal.IsClosedEssential.isometry_multiplierHom` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Multiplier/Ideal.lean`, line 94 | `prop:essential-embedding` | Tau Ceti |  |

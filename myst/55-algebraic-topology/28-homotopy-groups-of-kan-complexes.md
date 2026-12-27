@@ -25,9 +25,7 @@ Let $K$ be a Kan complex, $x$ a vertex of $K$, and $n\geq0$. A *pointed $n$-simp
 A family $(a_0,\dots,a_{n+1})$ in $P_n(K,x)$ *bounds* if there is $w\in K_{n+1}$ with $d_jw=a_j$ for all $j$. Let $0\leq i<n$ and $a,b,c\in P_n(K,x)$. We say that $c$ is an *$i$-product* of $a$ and $b$ if the family with $b$, $c$, $a$ in the places $i$, $i+1$, $i+2$ and with $x$ in all other places bounds.
 :::
 
-The order of $a$ and $b$ is chosen such that for $n=1$ the product belongs to the edge $a$ followed by the edge $b$. This agrees with the concatenation of loops in {prf:ref}`def-homotopy-groups`.
-
-For $n=1$ and $i=0$ this means that there is a $2$-simplex $w$ with $d_2w=a$, $d_0w=b$, and $d_1w=c$, so that $a$ is followed by $b$. The set $\pi_0(K,x)$ does not depend on $x$, and it is the set $\pi_0(K)$ of the connected components.
+For $n=1$ and $i=0$ the condition says that there is a $2$-simplex $w$ with $d_2w=a$, $d_0w=b$, and $d_1w=c$. So the edge $a$ is followed by the edge $b$, as in the concatenation of loops in {prf:ref}`def-homotopy-groups`. The set $\pi_0(K,x)$ does not depend on $x$, and it is the set $\pi_0(K)$ of the connected components.
 
 :::{prf:proposition} Filling horns with pointed simplices
 :label: prop-pointed-simplex-tuples
@@ -305,23 +303,24 @@ Similarly $(t_0,\dots,t_{n-2},2t_{n-1},t_n-t_{n-1})=q_n(2s_1-1,s_2,\dots,s_n)$ i
 
 % history
 
-Gabriel and Zisman define the homotopy groups of a pointed simplicial set by homotopy classes of
-maps from iterated suspensions, and give a second description by simplices with constant boundary
-(Sections VI.3.2–VI.3.4 of {cite}`GabrielZisman1967`). Goerss and Jardine use homotopy classes of
-simplices with constant boundary. They construct the product by filling a horn, prove that it is
-commutative in dimensions at least two, and let the fundamental groupoid act on the homotopy
-groups (Sections I.7 and I.8 of {cite}`GoerssJardine2009`). Weibel starts from the homotopy
-relation that is given by a single simplex with two nonconstant faces (Section 8.3.1 of
-{cite}`Weibel1994`).
+Gabriel and Zisman define the homotopy groups of a pointed simplicial set by the morphisms from
+iterated suspensions in a homotopy category, and give a second description by simplices with
+constant boundary (Sections VI.3.2–VI.3.4 of {cite}`GabrielZisman1967`). Goerss and Jardine use
+homotopy classes of simplices with constant boundary. They construct the product by filling a
+horn, prove that it is commutative in dimensions at least two, and let the fundamental groupoid
+act on the homotopy groups (Sections I.7 and I.8 of {cite}`GoerssJardine2009`). Weibel starts from
+the homotopy relation that is given by a single simplex with two nonconstant faces
+(Lemma/Definition 8.3.1, p. 263 of {cite}`Weibel1994`).
 
 Lurie characterises the group structure by the condition that decides when a family of simplices
 with constant boundary is the boundary of a simplex, and treats induced homomorphisms, the
 homotopy invariance, and the case of singular simplicial sets (Sections 3.2.2 and 3.2.3 of
 {cite}`Kerodon`). The criterion for contractible Kan complexes is in Section 3.2.4 of
-{cite}`Kerodon`. In both of these works the first factor of a product stands in the place $n-1$
-and the second in the place $n+1$. So for $n=1$ their groups are the opposite groups of the ones
-on this page, and they agree with the isotropy groups of the fundamental groupoid (Section I.7 of
-{cite}`GoerssJardine2009`; Example 3.2.2.12 of {cite}`Kerodon`).
+{cite}`Kerodon`. In the books of Goerss and Jardine and of Lurie the first factor of a product
+stands in the place $n-1$ and the second in the place $n+1$. So for $n=1$ their groups are the
+opposite groups of the ones on this page, and they agree with the isotropy groups of the
+fundamental groupoid (Sections I.7 and I.8 of {cite}`GoerssJardine2009`; Example 3.2.2.12 of
+{cite}`Kerodon`).
 
 % formalisation-note
 

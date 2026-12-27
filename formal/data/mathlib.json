@@ -2570,6 +2570,158 @@
    "start": 924,
    "kind": "def"
   },
+  "AlgebraicTopology.AlternatingFaceMapComplex.d_squared": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 74,
+   "end": 115,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.HigherFacesVanish.of_P": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Projections.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Projections",
+   "line": 94,
+   "end": 98,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.PInfty": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/PInfty.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.PInfty",
+   "line": 54,
+   "end": 57,
+   "start": 53,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.PInfty_f_idem": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/PInfty.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.PInfty",
+   "line": 94,
+   "end": 95,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.PInfty_f_naturality": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/PInfty.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.PInfty",
+   "line": 81,
+   "end": 83,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.decomposition_Q": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Decomposition",
+   "line": 54,
+   "end": 80,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.homotopyEquivNormalizedMooreComplexAlternatingFaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.HomotopyEquivalence",
+   "line": 82,
+   "end": 90,
+   "start": 79,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.homotopyPInftyToId": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.HomotopyEquivalence",
+   "line": 65,
+   "end": 76,
+   "start": 62,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.splitMonoInclusionOfMooreComplexMap": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Normalized.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Normalized",
+   "line": 115,
+   "end": 121,
+   "start": 114,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 319,
+   "end": 320,
+   "start": 315,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀.Obj.Termwise.mapMono": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 91,
+   "end": 97,
+   "start": 88,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀.Obj.mapMono_on_summand_id": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 267,
+   "end": 270,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀.splitting": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 224,
+   "end": 234,
+   "start": 223,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.σ_comp_PInfty": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Degeneracies",
+   "line": 122,
+   "end": 125,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.alternatingCofaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 341,
+   "end": 343,
+   "start": 339,
+   "kind": "def"
+  },
+  "AlgebraicTopology.alternatingFaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 160,
+   "end": 162,
+   "start": 158,
+   "kind": "def"
+  },
+  "AlgebraicTopology.inclusionOfMooreComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 294,
+   "end": 295,
+   "start": 291,
+   "kind": "def"
+  },
+  "AlgebraicTopology.map_alternatingFaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 192,
+   "end": 198,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.normalizedMooreComplex": {
+   "file": "Mathlib/AlgebraicTopology/MooreComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.MooreComplex",
+   "line": 158,
+   "end": 160,
+   "start": 149,
+   "kind": "def"
+  },
   "AlgebraicTopology.singularChainComplexFunctor": {
    "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
@@ -9008,6 +9160,14 @@
     "Q318737"
    ]
   },
+  "CategoryTheory.Abelian.DoldKan.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Equivalence.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Equivalence",
+   "line": 166,
+   "end": 167,
+   "start": 164,
+   "kind": "def"
+  },
   "CategoryTheory.Abelian.Ext": {
    "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
    "module": "Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic",
@@ -9379,6 +9539,30 @@
    "end": 119,
    "start": 115,
    "kind": "theorem"
+  },
+  "CategoryTheory.Arrow.AugmentedCechNerve.extraDegeneracy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 365,
+   "end": 387,
+   "start": 364,
+   "kind": "def"
+  },
+  "CategoryTheory.Arrow.augmentedCechNerve": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 69,
+   "end": 72,
+   "start": 67,
+   "kind": "def"
+  },
+  "CategoryTheory.Arrow.cechNerve": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 52,
+   "end": 55,
+   "start": 50,
+   "kind": "def"
   },
   "CategoryTheory.Aut": {
    "file": "Mathlib/CategoryTheory/Endomorphism.lean",
@@ -10211,6 +10395,14 @@
    "end": 71,
    "start": 65,
    "kind": "class"
+  },
+  "CategoryTheory.Idempotents.DoldKan.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/EquivalencePseudoabelian.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.EquivalencePseudoabelian",
+   "line": 95,
+   "end": 96,
+   "start": 92,
+   "kind": "def"
   },
   "CategoryTheory.Injective": {
    "file": "Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean",
@@ -12561,6 +12753,62 @@
    "start": 46,
    "kind": "abbrev"
   },
+  "CategoryTheory.SimplicialObject.Augmented": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 388,
+   "end": 389,
+   "start": 386,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 73,
+   "end": 84,
+   "start": 69,
+   "kind": "structure"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 173,
+   "end": 223,
+   "start": 170,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopyEquiv": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 411,
+   "end": 434,
+   "start": 408,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.map": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 96,
+   "end": 99,
+   "start": 93,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 125,
+   "end": 126,
+   "start": 124,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_comp_hom": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 141,
+   "end": 141,
+   "start": 140,
+   "kind": "lemma"
+  },
   "CategoryTheory.SimplicialObject.Homotopy": {
    "file": "Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialObject.Homotopy",
@@ -12568,6 +12816,14 @@
    "end": 66,
    "start": 47,
    "kind": "structure"
+  },
+  "CategoryTheory.SimplicialObject.Homotopy.map_homology_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy",
+   "line": 172,
+   "end": 175,
+   "start": 172,
+   "kind": "theorem"
   },
   "CategoryTheory.SimplicialObject.Homotopy.postcomp": {
    "file": "Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean",
@@ -12593,6 +12849,14 @@
    "start": 78,
    "kind": "def"
   },
+  "CategoryTheory.SimplicialObject.Homotopy.toChainHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy",
+   "line": 157,
+   "end": 170,
+   "start": 155,
+   "kind": "def"
+  },
   "CategoryTheory.SimplicialObject.IsCoskeletal": {
    "file": "Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialObject.Coskeletal",
@@ -12600,6 +12864,86 @@
    "end": 59,
    "start": 55,
    "kind": "class"
+  },
+  "CategoryTheory.SimplicialObject.Splitting": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Split.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Split",
+   "line": 211,
+   "end": 218,
+   "start": 207,
+   "kind": "structure"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.fromNondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 254,
+   "end": 256,
+   "start": 250,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.homotopyEquivNondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 295,
+   "end": 300,
+   "start": 291,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.map": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Split.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Split",
+   "line": 300,
+   "end": 306,
+   "start": 297,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.nondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 165,
+   "end": 182,
+   "start": 159,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.toNondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 246,
+   "end": 248,
+   "start": 242,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.augment": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 490,
+   "end": 502,
+   "start": 488,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.cechNerveAdjunction": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 158,
+   "end": 169,
+   "start": 157,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialObject.cechNerveEquiv": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 142,
+   "end": 153,
+   "start": 140,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.const": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 383,
+   "end": 384,
+   "start": 382,
+   "kind": "abbrev"
   },
   "CategoryTheory.SimplicialObject.isCoskeletal_iff_isIso": {
    "file": "Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean",
@@ -99964,6 +100308,14 @@
    "start": 32,
    "kind": "abbrev"
   },
+  "SSet.Augmented.StandardSimplex.extraDegeneracy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 274,
+   "end": 310,
+   "start": 273,
+   "kind": "def"
+  },
   "SSet.Finite": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Finite",
@@ -100068,6 +100420,14 @@
    "start": 324,
    "kind": "def"
   },
+  "SSet.FundamentalGroupoid.natTransMk": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 313,
+   "end": 322,
+   "start": 310,
+   "kind": "def"
+  },
   "SSet.HasDimensionLE": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Dimension",
@@ -100091,6 +100451,22 @@
    "end": 53,
    "start": 49,
    "kind": "def"
+  },
+  "SSet.Homotopy.chainComplexMap": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance",
+   "line": 90,
+   "end": 93,
+   "start": 86,
+   "kind": "def"
+  },
+  "SSet.Homotopy.congr_homologyMap": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance",
+   "line": 100,
+   "end": 103,
+   "start": 96,
+   "kind": "theorem"
   },
   "SSet.Homotopy.toSimplicialObjectHomotopy": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean",
@@ -100146,6 +100522,14 @@
    "line": 44,
    "end": 48,
    "start": 41,
+   "kind": "lemma"
+  },
+  "SSet.KanComplex.iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
+   "line": 83,
+   "end": 100,
+   "start": 78,
    "kind": "lemma"
   },
   "SSet.KanComplex.isoCatFundamentalGroupoid": {
@@ -100516,6 +100900,14 @@
    "start": 161,
    "kind": "lemma"
   },
+  "SSet.Truncated.Edge.CompStruct.nonempty_iff": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 392,
+   "end": 394,
+   "start": 387,
+   "kind": "lemma"
+  },
   "SSet.Truncated.FundamentalGroupoid.isoCatFreeGroupoid": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
@@ -100756,6 +101148,14 @@
    "start": 48,
    "kind": "lemma"
   },
+  "SSet.chainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic",
+   "line": 69,
+   "end": 70,
+   "start": 66,
+   "kind": "abbrev"
+  },
   "SSet.congrMapFundamentalGroupoid": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Homotopy",
@@ -100924,6 +101324,30 @@
    "start": 608,
    "kind": "def"
   },
+  "SSet.homology": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic",
+   "line": 126,
+   "end": 126,
+   "start": 124,
+   "kind": "abbrev"
+  },
+  "SSet.homology₀Iso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomologyZero.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero",
+   "line": 102,
+   "end": 105,
+   "start": 100,
+   "kind": "def"
+  },
+  "SSet.homotopyEquivNormalizedChainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 88,
+   "end": 90,
+   "start": 87,
+   "kind": "def"
+  },
   "SSet.horn": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Horn",
@@ -100954,14 +101378,6 @@
    "line": 149,
    "end": 155,
    "start": 149,
-   "kind": "lemma"
-  },
-  "SSet.horn.IsCompatible.exists_lift_of_kanComplex": {
-   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
-   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
-   "line": 55,
-   "end": 60,
-   "start": 55,
    "kind": "lemma"
   },
   "SSet.horn.hom_ext'": {
@@ -101004,6 +101420,14 @@
    "start": 94,
    "kind": "def"
   },
+  "SSet.isColimitCofanNormalizedChainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 169,
+   "end": 173,
+   "start": 166,
+   "kind": "def"
+  },
   "SSet.isColimitCoforkπ₀": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.PiZero",
@@ -101011,6 +101435,14 @@
    "end": 138,
    "start": 127,
    "kind": "def"
+  },
+  "SSet.isZero_homology_of_hasDimensionLT": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 254,
+   "end": 258,
+   "start": 254,
+   "kind": "lemma"
   },
   "SSet.mapFundamentalGroupoid": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
@@ -101091,6 +101523,14 @@
    "end": 57,
    "start": 55,
    "kind": "lemma"
+  },
+  "SSet.normalizedChainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 45,
+   "end": 46,
+   "start": 42,
+   "kind": "def"
   },
   "SSet.opFunctor": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Op.lean",
@@ -101356,6 +101796,14 @@
    "start": 291,
    "kind": "def"
   },
+  "SSet.splitting": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Splitting.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Splitting",
+   "line": 37,
+   "end": 49,
+   "start": 34,
+   "kind": "def"
+  },
   "SSet.stdSimplex": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
@@ -101610,6 +102058,54 @@
    "line": 113,
    "end": 115,
    "start": 111,
+   "kind": "def"
+  },
+  "SSetPair.chainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 200,
+   "end": 201,
+   "start": 195,
+   "kind": "abbrev"
+  },
+  "SSetPair.homology": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 299,
+   "end": 299,
+   "start": 297,
+   "kind": "abbrev"
+  },
+  "SSetPair.homology_exact₁": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 367,
+   "end": 369,
+   "start": 365,
+   "kind": "lemma"
+  },
+  "SSetPair.homology_exact₂": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 373,
+   "end": 375,
+   "start": 371,
+   "kind": "lemma"
+  },
+  "SSetPair.homology_exact₃": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 379,
+   "end": 381,
+   "start": 377,
+   "kind": "lemma"
+  },
+  "SSetPair.homologyδ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 351,
+   "end": 353,
+   "start": 349,
    "kind": "def"
   },
   "SameRay": {
@@ -112867,6 +113363,78 @@
    "end": 90,
    "start": 79,
    "kind": "def"
+  },
+  "TopPair.HomologyPretheory": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 53,
+   "end": 64,
+   "start": 51,
+   "kind": "structure"
+  },
+  "TopPair.HomologyPretheory.HasDimensionAxiom": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 337,
+   "end": 338,
+   "start": 335,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.HasExcisionIso": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 195,
+   "end": 197,
+   "start": 192,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.HasPairSequence": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 245,
+   "end": 258,
+   "start": 243,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.Hom": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 72,
+   "end": 83,
+   "start": 70,
+   "kind": "structure"
+  },
+  "TopPair.HomologyPretheory.IsAdditive": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 217,
+   "end": 219,
+   "start": 216,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.IsEilenbergSteenrod": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 358,
+   "end": 360,
+   "start": 356,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.IsExtraordinaryEilenbergSteenrod": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 300,
+   "end": 309,
+   "start": 298,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.IsHomotopyInvariant": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 172,
+   "end": 174,
+   "start": 170,
+   "kind": "class"
   },
   "TopologicalAbelianization": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",

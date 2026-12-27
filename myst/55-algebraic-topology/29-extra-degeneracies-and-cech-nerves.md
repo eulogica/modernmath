@@ -1,17 +1,17 @@
 (sec-cech-nerves)=
-# Extra degeneracies and \v{C}ech nerves
+# Extra degeneracies and Čech nerves
 
-An augmented simplicial object with an extra degeneracy is homotopy equivalent to the object that it is augmented to. The \v{C}ech nerve of a morphism consists of the iterated fibre products of its source, and it has an extra degeneracy if the morphism has a section.
+An augmented simplicial object with an extra degeneracy is homotopy equivalent to the object that it is augmented to. The Čech nerve of a morphism consists of the iterated fibre products of its source, and it has an extra degeneracy if the morphism has a section.
 
-For example, let $(U_i)_{i\in I}$ be an open cover of a topological space $S$, and let $X$ be the disjoint union of the sets $U_i$ with the map $X\to S$ that is the inclusion on each $U_i$. The fibre product $X\times_SX$ is the disjoint union of the intersections $U_i\cap U_j$, and $X\times_SX\times_SX$ is the disjoint union of the triple intersections. These spaces form a simplicial space, the \v{C}ech nerve of the cover. Its faces are inclusions of intersections, which forget one of the sets.
+For example, let $(U_i)_{i\in I}$ be an open cover of a topological space $S$, and let $X$ be the disjoint union of the sets $U_i$ with the map $X\to S$ that is the inclusion on each $U_i$. The fibre product $X\times_SX$ is the disjoint union of the intersections $U_i\cap U_j$, and $X\times_SX\times_SX$ is the disjoint union of the triple intersections. These spaces form a simplicial space, the Čech nerve of the cover. Its faces are inclusions of intersections, which forget one of the sets.
 
 This page contains the following statements.
 
 * {prf:ref}`def-augmented-simplicial-object` introduces augmented simplicial objects, and {prf:ref}`def-extra-degeneracy` introduces extra degeneracies.
 * {prf:ref}`thm-extra-degeneracy-homotopy` derives a homotopy equivalence from an extra degeneracy, and {prf:ref}`prop-extra-degeneracy-contraction` derives a contraction of the augmented chain complex.
 * {prf:ref}`prop-extra-degeneracy-nerve` gives extra degeneracies for nerves of categories with an initial object, in particular for the standard simplices.
-* {prf:ref}`def-cech-nerve` introduces the \v{C}ech nerve, and {prf:ref}`prop-cech-nerve-adjunction` gives its universal property.
-* {prf:ref}`prop-cech-nerve-section` constructs an extra degeneracy from a section, and {prf:ref}`cor-cech-complex-sets` proves that the \v{C}ech complexes of a surjective map of sets are exact.
+* {prf:ref}`def-cech-nerve` introduces the Čech nerve, and {prf:ref}`prop-cech-nerve-adjunction` gives its universal property.
+* {prf:ref}`prop-cech-nerve-section` constructs an extra degeneracy from a section, and {prf:ref}`cor-cech-complex-sets` proves that the Čech complexes of a surjective map of sets are exact.
 
 We use the notation of [](#sec-simplex-category-and-simplicial-operators) for simplicial objects, with the faces $d_i$ and the degeneracies $s_i$.
 
@@ -144,9 +144,9 @@ In particular for every $n\geq0$ the standard simplex $\Delta[n]$ has an extra d
 The $0$-th face of the $(n+1)$-simplex in question is $x_0\to\cdots\to x_n$. The $(i+1)$-st face or degeneracy of it is obtained if one applies the $i$-th face or degeneracy to $x_0\to\cdots\to x_n$ and then puts $c$ in front. For the first face with $n\geq1$ this holds because the composite $c\to x_0\to x_1$ is the unique morphism $c\to x_1$. For $n=0$ the first face of $c\to x_0$ is $c$. The standard simplex $\Delta[n]$ is the nerve of the ordered set $[n]$, in which $0$ is an initial object.
 :::
 
-## \v{C}ech nerves
+## Čech nerves
 
-:::{prf:definition} \v{C}ech nerve
+:::{prf:definition} Čech nerve
 :label: def-cech-nerve
 
 Let $f\colon X\to S$ be a morphism of a category $\mathcal C$ such that for every $n\geq0$ the fibre product
@@ -155,12 +155,12 @@ $$
 \check C(f)_n=X\times_SX\times_S\cdots\times_SX
 $$
 
-of $n+1$ copies of $X$ over $S$ exists. Let $p_0,\dots,p_n\colon\check C(f)_n\to X$ be the projections, so $fp_0=\dots=fp_n$. For a morphism $\theta\colon[m]\to[n]$ of $\Delta$ let $\theta^*\colon\check C(f)_n\to\check C(f)_m$ be the morphism with $p_i\theta^*=p_{\theta(i)}$ for $0\leq i\leq m$. These objects and morphisms form a simplicial object $\check C(f)$, and $f\colon\check C(f)_0=X\to S$ is an augmentation of it. The augmented simplicial object $\check C(f)\to S$ is the *\v{C}ech nerve* of $f$.
+of $n+1$ copies of $X$ over $S$ exists. Let $p_0,\dots,p_n\colon\check C(f)_n\to X$ be the projections, so $fp_0=\dots=fp_n$. For a morphism $\theta\colon[m]\to[n]$ of $\Delta$ let $\theta^*\colon\check C(f)_n\to\check C(f)_m$ be the morphism with $p_i\theta^*=p_{\theta(i)}$ for $0\leq i\leq m$. These objects and morphisms form a simplicial object $\check C(f)$, and $f\colon\check C(f)_0=X\to S$ is an augmentation of it. The augmented simplicial object $\check C(f)\to S$ is the *Čech nerve* of $f$.
 
 In the category of sets, $\check C(f)_n$ is the set of the families $(x_0,\dots,x_n)$ of elements of $X$ with $f(x_0)=\dots=f(x_n)$, and $\theta^*(x_0,\dots,x_n)=(x_{\theta(0)},\dots,x_{\theta(m)})$. So the face $d_i$ omits $x_i$, and the degeneracy $s_i$ repeats $x_i$.
 :::
 
-:::{prf:proposition} Universal property of the \v{C}ech nerve
+:::{prf:proposition} Universal property of the Čech nerve
 :label: prop-cech-nerve-adjunction
 
 Let $f\colon X\to S$ be a morphism as in {prf:ref}`def-cech-nerve`, and let $\varepsilon\colon Y\to Y_{-1}$ be an augmented simplicial object of $\mathcal C$. The rule $(g_n)_{n\geq-1}\mapsto(g_0,g_{-1})$ is a bijection from the set of the morphisms from $Y\to Y_{-1}$ to $\check C(f)\to S$ onto the set of the pairs of morphisms $g_0\colon Y_0\to X$ and $g_{-1}\colon Y_{-1}\to S$ with $fg_0=g_{-1}\varepsilon$.
@@ -192,7 +192,7 @@ In the category of sets this is $e_n(x_0,\dots,x_n)=(gf(x_0),x_0,\dots,x_n)$.
 If $(e_n)$ is an extra degeneracy, then $fe_{-1}=\mathrm{id}_S$. Conversely let $fg=\mathrm{id}_S$. Since $fgfp_0=fp_0$, there is a morphism $e_n$ as in the statement. We check the conditions by composition with the projections. We have $p_id_0e_n=p_{i+1}e_n=p_i$, so $d_0e_n=\mathrm{id}$. On $\check C(f)_0=X$ we have $d_1e_0=p_0e_0=gf$. Let $\theta\colon[m]\to[n]$ be a morphism of $\Delta$, and let $\theta'\colon[m+1]\to[n+1]$ be the map with $\theta'(0)=0$ and $\theta'(i+1)=\theta(i)+1$. Then $p_0\theta'^*e_n=p_0e_n=gfp_0$ and $p_{i+1}\theta'^*e_n=p_{\theta(i)+1}e_n=p_{\theta(i)}$, and also $p_0e_m\theta^*=gfp_0\theta^*=gfp_{\theta(0)}=gfp_0$ and $p_{i+1}e_m\theta^*=p_i\theta^*=p_{\theta(i)}$. So $\theta'^*e_n=e_m\theta^*$. For $\theta=\delta_i$ we have $\theta'=\delta_{i+1}$, and for $\theta=\sigma_i$ we have $\theta'=\sigma_{i+1}$. These are the remaining conditions.
 :::
 
-:::{prf:corollary} \v{C}ech complexes of a surjective map of sets
+:::{prf:corollary} Čech complexes of a surjective map of sets
 :label: cor-cech-complex-sets
 
 Let $f\colon X\to S$ be a surjective map of sets, let $X_n$ be the set of the families $(x_0,\dots,x_n)$ in $X$ with $f(x_0)=\dots=f(x_n)$, and let $M$ be an abelian group. For a set $T$ let $M[T]$ be the group of the finite formal sums of elements of $T$ with coefficients in $M$, and let $M^T$ be the group of all functions $T\to M$. The sequences
@@ -208,7 +208,7 @@ are exact. Here $M[X_n]\to M[X_{n-1}]$ is $\sum_{i=0}^n(-1)^id_i$, where $d_i$ o
 :::
 
 :::{prf:proof}
-A surjective map of sets has a section, so by {prf:ref}`prop-cech-nerve-section` the \v{C}ech nerve of $f$ has an extra degeneracy. The rule $T\mapsto M[T]$ is a functor from sets to abelian groups, and $T\mapsto M^T$ is a functor from sets to the opposite category of the category of abelian groups. By {prf:ref}`thm-extra-degeneracy-homotopy`(1) both functors preserve the extra degeneracy. By {prf:ref}`prop-extra-degeneracy-contraction` both sequences are exact.
+A surjective map of sets has a section, so by {prf:ref}`prop-cech-nerve-section` the Čech nerve of $f$ has an extra degeneracy. The rule $T\mapsto M[T]$ is a functor from sets to abelian groups, and $T\mapsto M^T$ is a functor from sets to the opposite category of the category of abelian groups. By {prf:ref}`thm-extra-degeneracy-homotopy`(1) both functors preserve the extra degeneracy. By {prf:ref}`prop-extra-degeneracy-contraction` both sequences are exact.
 :::
 
 For a nonempty set $X$ and the map from $X$ to a one-point set, {prf:ref}`cor-cech-complex-sets` with $M=\mathbb Z$ gives the exact sequence
@@ -231,11 +231,11 @@ objects with extra degeneracies in general categories (Section 4.5 of {cite}`Rie
 Stacks project the case of a morphism with a section is treated for cosimplicial objects (Tag 019Z
 of {cite}`StacksProject`).
 
-Lurie uses \v{C}ech nerves of morphisms in $\infty$-categories (Section 6.1.2 of
+Lurie uses Čech nerves of morphisms in $\infty$-categories (Section 6.1.2 of
 {cite}`Lurie2009`). In Kerodon an augmented simplicial object with an extra degeneracy is called
-split, and the \v{C}ech nerve of a morphism is characterised by its universal property (Sections
+split, and the Čech nerve of a morphism is characterised by its universal property (Sections
 10.1.5 and 10.1.6 of {cite}`Kerodon`).
 
 % formalisation-note
 
-In Mathlib, extra degeneracies are treated in the file `AlgebraicTopology/ExtraDegeneracy` by Joël Riou, together with the examples of the standard simplices and of the \v{C}ech nerve of a morphism with a section. \v{C}ech nerves and their universal property are in the file `AlgebraicTopology/CechNerve` by Adam Topaz.
+In Mathlib, extra degeneracies are treated in the file `AlgebraicTopology/ExtraDegeneracy` by Joël Riou, together with the examples of the standard simplices and of the Čech nerve of a morphism with a section. Čech nerves and their universal property are in the file `AlgebraicTopology/CechNerve` by Adam Topaz.

@@ -33,7 +33,7 @@ Let $u\colon A\to Y$ be a simplicial map. The *homotopy classes relative to $A$*
 :::{prf:definition} Combinatorial homotopy
 :label: def-combinatorial-homotopy
 
-Let $f,g\colon X\to Y$ be morphisms of simplicial objects in a category $\mathcal C$. A *combinatorial homotopy* from $f$ to $g$ is a family of morphisms $h_i\colon X_n\to Y_{n+1}$, for all $n\geq0$ and $0\leq i\leq n$, such that $d_0h_0=g$ and $d_{n+1}h_n=f$ on $X_n$ and, for $0\leq i\leq n+1$ and $0\leq j\leq n$,
+Let $f,g\colon X\to Y$ be morphisms of simplicial objects in a category $\mathcal C$. A *combinatorial homotopy* from $f$ to $g$ is a family of morphisms $h_i\colon X_n\to Y_{n+1}$, for all $n\geq0$ and $0\leq i\leq n$, such that $d_0h_0=g$ and $d_{n+1}h_n=f$ on $X_n$ and, for all $0\leq i\leq n+1$ and $0\leq j\leq n$ to which one of the cases applies,
 
 $$
 d_ih_j=\begin{cases}h_{j-1}d_i&\text{if }i<j,\\d_jh_{j-1}&\text{if }i=j\geq1,\\h_jd_{i-1}&\text{if }i>j+1,\end{cases}\qquad

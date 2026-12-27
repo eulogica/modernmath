@@ -86,9 +86,9 @@ By the claim the square in the theorem is defined and commutes, and the simplice
 
 *From a presentation to a pairing.* Let $A\to X$ be a strong anodyne extension. It is the composition of a $\lambda$-sequence whose maps are obtained by attaching $\mathcal J$-cells. For every $\alpha$ the map $X_\alpha\to X$ is the composition of the part of the sequence that begins with $X_\alpha$. So it is a strong anodyne extension, and it is a monomorphism by {prf:ref}`thm-anodyne-factorisation`(3). Therefore we may regard the terms $X_\alpha$ of the sequence as simplicial subsets of $X$ with $X_0=A$ and with union $X$. Let $X_{\alpha+1}$ be obtained from $X_\alpha$ by attaching the simplices $w_s\colon\Delta[n_s+1]\to X_{\alpha+1}$ along the horns $\Lambda_{k_s}[n_s+1]$, for $s$ in a set $S_\alpha$, and let $x_s=d_{k_s}w_s$. By the first paragraph and {prf:ref}`prop-simplicial-limits-colimits` every simplex of $X_{\alpha+1}$ outside $X_\alpha$ can be written in exactly one way as $\sigma^*w_s$ or $\sigma^*x_s$ with $s\in S_\alpha$ and a monotone surjection $\sigma$.
 
-It follows that the nondegenerate simplices of $X_{\alpha+1}$ outside $X_\alpha$ are the simplices $w_s$ and $x_s$. By {prf:ref}`prop-simplicial-subset-degeneracy` they are nondegenerate in $X$ as well. To prove this, let $z$ be one of the simplices $w_s$ and $x_s$, and let $z=\tau^*u$ with a monotone surjection $\tau$ and a nondegenerate simplex $u$. Then $u$ lies outside $X_\alpha$, and so $u$ is of the form $\sigma^*w_t$ or $\sigma^*x_t$. By uniqueness $\sigma\circ\tau$ is an identity map, and hence so is $\tau$. The other simplices outside $X_\alpha$ are of the form $\sigma^*w_s$ or $\sigma^*x_s$ with $\sigma$ not injective, and so they are degenerate.
+It follows that the nondegenerate simplices of $X_{\alpha+1}$ outside $X_\alpha$ are the simplices $w_s$ and $x_s$. To prove this, let $z$ be one of the simplices $w_s$ and $x_s$, and let $z=\tau^*u$ with a monotone surjection $\tau$ and a nondegenerate simplex $u$. Then $u$ lies outside $X_\alpha$, and so $u$ is of the form $\sigma^*w_t$ or $\sigma^*x_t$. By uniqueness $\sigma\circ\tau$ is an identity map, and hence so is $\tau$. The other simplices outside $X_\alpha$ are of the form $\sigma^*w_s$ or $\sigma^*x_s$ with $\sigma$ not injective, and so they are degenerate. By {prf:ref}`prop-simplicial-subset-degeneracy` the simplices $w_s$ and $x_s$ are nondegenerate in $X$ as well.
 
-Every nondegenerate simplex of $X$ outside $A$ lies in $X_{\alpha+1}$ but not in $X_\alpha$ for exactly one $\alpha$, since $X_\gamma$ is the union of the $X_\alpha$ with $\alpha<\gamma$ if $\gamma$ is a limit ordinal. So we obtain a pairing with $M_{\mathrm{II}}=\{x_s\}$ and $P(x_s)=w_s$. It is proper, because $d_jw_s$ belongs to $X_\alpha$ for $s\in S_\alpha$ and $j\neq k_s$. Now let $x_s\prec x_t$ with $s\in S_\alpha$ and $t\in S_\beta$. Then $x_s$ is a face of $w_t$. The nondegenerate faces of $w_t$ that lie outside $X_\beta$ are $w_t$ and $x_t$, by the first paragraph. So $x_s\in X_\beta$ and $\alpha<\beta$. By {prf:ref}`cor-ordinal-valued-well-founded` the ancestral relation is well-founded.
+Every nondegenerate simplex of $X$ outside $A$ lies in $X_{\alpha+1}$ but not in $X_\alpha$ for exactly one $\alpha$, since $X_\gamma$ is the union of the $X_\alpha$ with $\alpha<\gamma$ if $\gamma$ is a limit ordinal. So we obtain a pairing with $M_{\mathrm{II}}=\{x_s\}$ and $P(x_s)=w_s$. It is proper, because $d_jw_s$ belongs to $X_\alpha$ for $s\in S_\alpha$ and $j\neq k_s$. Now let $x_s\prec x_t$ with $s\in S_\alpha$ and $t\in S_\beta$. Then $x_s$ is a face of $w_t$. The nondegenerate faces of $w_t$ that lie outside $X_\beta$ are $w_t$ and $x_t$, by the first paragraph. Since $x_s\neq x_t$ and $x_s\neq w_t$, we have $x_s\in X_\beta$ and $\alpha<\beta$. By {prf:ref}`cor-ordinal-valued-well-founded` the ancestral relation is well-founded.
 :::
 
 ## Examples of pairings
@@ -145,9 +145,9 @@ is not strong (Remark 2.3 of {cite}`Moss2020`) and the pairing for the product o
 boundary (Lemma 2.17 of {cite}`Moss2020`). It uses pairings to show that a simplicial set is
 included into its image under a functor of Kan by a strong anodyne extension, and it derives the
 model category of simplicial sets from this (Sections 3 and 4 of {cite}`Moss2020`). Moss remarks
-that pairings are similar to Forman's discrete vector fields on CW complexes (Section 1 of
-{cite}`Moss2020`). Lurie shows that the inclusion of a vertex into a standard simplex is anodyne
-(Example 3.1.2.5 of {cite}`Kerodon`).
+that regular pairings are essentially a special case of Forman's discrete vector fields on CW
+complexes (Section 1 of {cite}`Moss2020`). Lurie shows that the inclusion of a vertex into a
+standard simplex is anodyne (Example 3.1.2.5 of {cite}`Kerodon`).
 
 % formalisation-note
 

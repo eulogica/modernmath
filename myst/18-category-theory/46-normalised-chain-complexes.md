@@ -233,7 +233,7 @@ $$
 with the components $\sigma^*\iota_m$ is an isomorphism. Here $\sigma$ runs through all monotone surjections from $[n]$ onto the sets $[m]$ with $0\leq m\leq n$. If $X$ has a splitting, it is called *split*.
 :::
 
-:::{prf:proposition} Splittings of simplicial sets and of additive simplicial objects
+:::{prf:proposition} Examples of split simplicial objects
 :label: prop-split-simplicial-objects
 
 1. Let $X$ be a simplicial set. The sets $N_m$ of the nondegenerate $m$-simplices of $X$ and their inclusions $N_m\to X_m$ form a splitting of $X$. Conversely, if $(N_m,\iota_m)$ is a splitting of $X$, then $\iota_m$ is injective, and its image is the set of the nondegenerate $m$-simplices.

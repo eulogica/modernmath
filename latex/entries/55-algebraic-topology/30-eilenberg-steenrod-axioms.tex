@@ -257,7 +257,10 @@ Let $h$ be an ordinary homology theory with the coefficient module $M$. Let $L$ 
 \[
 D_n(K,L)=h_n(K^n,K^{n-1}),
 \]
-and for $n\geq1$ let $\partial_n\colon D_n(K,L)\to D_{n-1}(K,L)$ be the composite of $\partial\colon h_n(K^n,K^{n-1})\to h_{n-1}(K^{n-1})$ and of $h_{n-1}(K^{n-1})\to h_{n-1}(K^{n-1},K^{n-2})$, where $K^{-1}=L$.
+where $K^{-1}=L$. For $n\geq1$ let $\partial_n\colon D_n(K,L)\to D_{n-1}(K,L)$ be the composite
+\[
+h_n(K^n,K^{n-1})\xrightarrow{\ \partial\ }h_{n-1}(K^{n-1})\to h_{n-1}(K^{n-1},K^{n-2}).
+\]
 \begin{enumerate}
 \item $D(K,L)$ is a chain complex. The characteristic maps give an isomorphism from the direct sum of copies of $M\cong h_n(D^n,S^{n-1})$, one for each $n$-cell of $K$ outside $L$, onto $D_n(K,L)$.
 \item There are isomorphisms $H_n(D(K,L))\cong h_n(K,L)$ for all $n\geq0$, and $h_n(K,L)=0$ for $n<0$. They are natural for the maps of pairs $f\colon(K,L)\to(K',L')$ with $f(K_n)\subseteq K'_n$ for all $n$.
@@ -302,4 +305,4 @@ Milnor added the additivity axiom, and extended the uniqueness theorem to all pa
 
 % formalisation-note
 
-In Mathlib, homology theories are defined in the file \texttt{AlgebraicTopology/EilenbergSteenrod} by Jakob Scharmberg, with values in any category that has zero morphisms and with more general sets of indices. The category of pairs of spaces and the excisive maps of pairs are defined in \texttt{Topology/Category/TopPair}. The consequences of the axioms and the theorem that singular homology satisfies them are not formalised in Mathlib.
+In Mathlib, homology theories are defined in the file \texttt{AlgebraicTopology/EilenbergSteenrod} by Jakob Scharmberg, with values in any category that has zero morphisms and with more general sets of indices. The category of pairs of spaces and the excisive maps of pairs are defined in \texttt{Topology/Category/TopPair}. The theorem that singular homology satisfies the axioms and the consequences of the axioms are not formalised in Mathlib. The exact sequence, homotopy invariance, and excision for singular homology are formalised in Tau Ceti, in the folder \texttt{TauCeti/AlgebraicTopology}.
