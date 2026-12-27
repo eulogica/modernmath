@@ -674,7 +674,7 @@ def add_chrome(soup, depth):
     elif toc:
         toc.insert(0, frag(f'<form class="mm-search" action="{p}../search/" role="search" '
                            'style="margin:.4em .6em .8em">'
-                           '<input type="search" name="q" placeholder="Search ModernMath (/)" '
+                           '<input type="search" placeholder="Search ModernMath (/)" '
                            'aria-label="Search ModernMath"/></form>')[0])
     if toc and not toc.find("ul", class_="extra-nav"):
         for a in toc.find_all("a", href=re.compile(r"dep_graph_document\.html$")):
@@ -690,6 +690,7 @@ def add_chrome(soup, depth):
             f'<li><a href="{p}formalisation.html"><span class="toc_entry">Formalisation</span></a></li>'
             f'<li><a href="{p}{layout.PDF}"><span class="toc_entry">PDF version</span></a></li>'
             f'<li><a href="{layout.SITE}/"><span class="toc_entry">MyST version</span></a></li>'
+            f'<li><a href="{layout.SITE}/privacy/"><span class="toc_entry">Privacy</span></a></li>'
             f'<li><a href="{REPO}"><span class="toc_entry">Source on GitHub</span></a></li>'
             f'<li><a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md"><span class="toc_entry">How to contribute</span></a></li>'
             f'</ul>', "html.parser")
