@@ -238,10 +238,11 @@ According to Bauer, Sen, and Zvengrowski, Lambek was the first to attribute the 
 Coxeter (Introduction of {cite}`BauerSenZvengrowski2015`). Caprace and de la Harpe refer to a book of Lambek for the statement on modules
 (Section 3 of {cite}`CapraceDeLaHarpe2020`).
 
-Anderson and Fuller call the isomorphism theorems Noether's isomorphism theorems (p. 46 of {cite}`AndersonFuller1992`); Knapp has the first two
-of them under the names first and second isomorphism theorem (Theorems 8.3 and 8.4 of {cite}`Knapp2016a`). The text on quotients and on
-projections follows Sections 2, 3, and 5 of the book of Anderson and Fuller, where endomorphisms of a left module are written on the
-right.
+The sections on quotients and on projections follow Knapp's book. For modules over any ring it has the first isomorphism of
+{prf:ref}`thm-isomorphism-theorems-for-modules` as a corollary of the factorisation of linear maps, the second one under the name
+second isomorphism theorem, and the third one together with the correspondence between submodules under the name first isomorphism theorem
+(Chapter VIII, Section 1, pp. 378–379 of {cite}`Knapp2016a`). Projections and the subspaces that are invariant under a linear map are treated
+for vector spaces (Chapter V, Section 4, pp. 226–228 of {cite}`Knapp2016a`), and the proofs need no change for modules.
 
 % formalisation-note
 

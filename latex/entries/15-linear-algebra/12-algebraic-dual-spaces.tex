@@ -24,7 +24,7 @@ space is treated on the page Dual spaces and adjoint operators (Page~\ref{sec:du
 
 \begin{definition}[Dual module, transpose, and evaluation]\label{def:dual-module}
 \source{\cite[Chapter~II, Section~4, pp.~50, 53, and~54]{Knapp2016a} (for vector spaces);
-  \cite[Chapter~III, Section~6, pp.~142--143]{Lang2002}}
+  \cite[Section~1, p.~1, and proof of Theorem~4.2, p.~7]{ConradDualModules}}
 A \emph{linear form} on $M$, also called a \emph{linear functional}, is a linear map $M\to R$. The linear forms on $M$ form a module over
 $R$ with the pointwise operations, the \emph{dual module} $M^*=\operatorname{Hom}_R(M,R)$. If $V$ is a vector space over $K$, then $V^*$
 is its \emph{dual space}.
@@ -39,7 +39,8 @@ The module $M$ is \emph{reflexive} if $\operatorname{ev}_M$ is bijective.
 
 \begin{proposition}[Properties of the transpose]\label{prop:transpose-of-linear-maps}
 \uses{def:dual-module}
-\source{\cite[Result~3.120]{Axler2024} (items (1) and~(2), for vector spaces); \cite[Section~20, p.~244]{AndersonFuller1992} (item (4));
+\source{\cite[Result~3.120]{Axler2024} (items (1) and~(2), for vector spaces);
+  \cite[Theorems~5.4, 5.8, and~5.12, Corollary~5.9, and Theorem~3.1]{ConradDualModules} (items (1), (2), (3), and~(5));
   \cite[Exercise~7 of Section~3F, p.~115]{Axler2024} (item (5), for vector spaces)}
 Let $f\colon M\to N$ and $g\colon N\to P$ be linear maps between modules over $R$.
 \begin{enumerate}
@@ -74,8 +75,7 @@ $y\mapsto\chi(0,y)$, since $\chi(x,y)=\chi(x,0)+\chi(0,y)$.
 \begin{proposition}[Linear forms on a free module and the dual basis]\label{prop:dual-basis}
 \uses{def:dual-module}
 \source{\cite[Chapter~I, Theorems~1.8 and~1.9, pp.~17--18]{Artin1957} (for vector spaces);
-  \cite[Results~3.112 to~3.116]{Axler2024} (item (3), for vector spaces);
-  \cite[Chapter~III, Theorem~6.1 and Corollary~6.2, p.~143]{Lang2002} (item (3))}
+  \cite[Results~3.112 to~3.116]{Axler2024} (item (3), for vector spaces)}
 Let $M$ have a basis $(e_i)_{i\in I}$, and let $e_i^*\in M^*$ be the $i$-th coordinate: the linear form with $e_i^*(e_i)=1$ and
 $e_i^*(e_j)=0$ for $j\neq i$.
 \begin{enumerate}
@@ -286,7 +286,7 @@ by Proposition~\ref{prop:dual-basis}(4).
 
 \begin{lemma}[Dimension of the space of sequences]\label{lem:dimension-of-sequence-space}
 \uses{def:dimension}
-\source{\cite[\S9, Section~5, proof of~(3), pp.~75--76]{Koethe1969}}
+\source{\cite[Proposition~1, p.~2]{Kuba2020}; \cite[Lemma~2.5, p.~6]{Kyriopoulos2024}}
 The dimension of the space $K^{\mathbb{N}}$ of all sequences in $K$ is at least $\max(\aleph_0,|K|)$.
 \end{lemma}
 
@@ -301,7 +301,7 @@ determinant $\prod_{i<j}(a_j-a_i)$ is not $0$ (Proposition~\ref{prop:vandermonde
 
 \begin{theorem}[Erdős--Kaplansky theorem]\label{thm:erdos-kaplansky}
 \uses{def:dimension, def:dual-module, def:cardinal-operations}
-\source{\cite[\S9, Section~5, (3), p.~75]{Koethe1969}}
+\source{\cite[Corollary~1, p.~1]{Kuba2020}; \cite[Theorem~2.9(i), p.~8]{Kyriopoulos2024}}
 Let $X$ be an infinite set. The space $K^X$ of all functions $X\to K$ has the dimension $|K|^{|X|}$, the number of its elements. So, if
 $V$ is a vector space over $K$ of infinite dimension $\kappa$, then
 \[
@@ -324,8 +324,7 @@ If $B$ is a basis of $V$, then $|B|=\kappa$, and $V^*$ is isomorphic to $K^B$ by
 
 \begin{corollary}[Dual spaces and finite dimension]\label{cor:infinite-dimensional-dual}
 \uses{def:dual-module, def:dimension}
-\source{\cite[\S9, Section~5, (2), p.~75]{Koethe1969} (for reflexive spaces);
-  \cite[Chapter~II, Section~4, remarks on Proposition~2.22, p.~54]{Knapp2016a}}
+\source{\cite[Chapter~II, Section~4, remarks on Proposition~2.22, p.~54]{Knapp2016a} (that (1) and~(3) are equivalent)}
 Let $V$ be a vector space over $K$. If $V$ has infinite dimension, then $\dim V<\dim V^*$. So the following are equivalent:
 \begin{enumerate}
 \item $V$ has finite dimension;
@@ -346,7 +345,8 @@ Proposition~\ref{prop:dual-basis} and Theorem~\ref{thm:classification-by-dimensi
 
 \begin{definition}[Perfect pairings]\label{def:perfect-pairing}
 \uses{def:dual-module, def:alternating-multilinear-map}
-\source{\cite[Chapter~I, Section~4, Definition~1.6, p.~16, and p.~21]{Artin1957} (for vector spaces, without the name)}
+\source{\cite[Definition~6.13, p.~19]{ConradDualModules};
+  \cite[Chapter~I, Section~4, Definition~1.6, p.~16, and p.~21]{Artin1957} (for vector spaces, without the name)}
 A map $B\colon M\times N\to R$ that is linear in each of the two variables is a \emph{perfect pairing} of $M$ and $N$ if both linear maps
 \[
 M\to N^*,\ x\mapsto B(x,\,\cdot\,)\qquad\text{and}\qquad N\to M^*,\ y\mapsto B(\,\cdot\,,y)
@@ -356,7 +356,8 @@ are bijective.
 
 So each of the two modules is identified with the dual module of the other. For $M=N$ the map $B$ is a bilinear form
 (Definition~\ref{def:bilinear-form}). A bilinear form on a finite-dimensional vector space is nondegenerate if and only if it is a perfect
-pairing; see item (3) and Theorem~\ref{thm:nondegenerate-bilinear-forms}, which gives criteria in terms of matrices.
+pairing; see Proposition~\ref{prop:perfect-pairings}(3), and Theorem~\ref{thm:nondegenerate-bilinear-forms}, which gives criteria in terms
+of matrices.
 
 \begin{proposition}[Properties of perfect pairings]\label{prop:perfect-pairings}
 \uses{def:perfect-pairing}
@@ -392,19 +393,19 @@ Proposition~\ref{prop:dimension-of-subspaces}(3). If $W$ has finite dimension, t
 
 \history
 
-The theorem on the dimension of the dual space is named after Erdős and Kaplansky in the book of Köthe \cite[\S9, Section~5,
-p.~75]{Koethe1969}. Köthe gives a proof by W.~Neumer. It shows that the dimension of $K^{\mathbb{N}}$ is not smaller than $|K|$ by
-adjoining to a small subfield one element of $K$ after another. The proof on this page uses the sequences $1,a,a^2,\dots$ in its place,
-which are linearly independent because $K$ is commutative. Köthe treats the dual space with its subspaces, transposed maps, and tensor
-products as a part of the infinite-dimensional linear algebra that comes before the theory of topological vector spaces.
+The theorem on the dimension of the dual space is known under the names of Erdős and Kaplansky. Kyriopoulos reports that the second volume
+of Jacobson's \emph{Lectures in abstract algebra}, of 1953, is the earliest reference for it; Jacobson proves it there over division
+rings, ascribes the lemma on spaces of sequences to Mackey, and gives no author for the theorem \cite[Remark~2.10, p.~8]{Kyriopoulos2024}.
+The proof of the lemma on this page is the one of Kuba, with the sequences $1,a,a^2,\dots$ and a Vandermonde determinant
+\cite[Proposition~1, p.~2]{Kuba2020}. It needs that $K$ is commutative.
 
 The sections on annihilators and pairings follow the first chapter of Artin's book \emph{Geometric algebra} \cite[Chapter~I,
 Section~4]{Artin1957}. Artin considers pairings of a left and a right vector space over a skew field, of which the evaluation of
 functionals on vectors is the main example. The correspondence between the subspaces of finite codimension and the finite-dimensional
 subspaces of the dual space is there. For spaces of finite dimension, the books of Knapp \cite[Chapter~II, Section~4]{Knapp2016a} and
-Axler \cite[Section~3F]{Axler2024} contain the same material with bases and with dimensions. For modules, Lang treats dual bases and dual
-modules over commutative rings \cite[Chapter~III, Section~6]{Lang2002}, and Anderson and Fuller define the evaluation maps for modules
-over rings that need not be commutative \cite[Section~20, p.~244]{AndersonFuller1992}.
+Axler \cite[Section~3F]{Axler2024} contain the same material with bases and with dimensions. Conrad's notes treat dual modules, transposed
+maps, and perfect pairings over commutative rings, with the dual basis of a free module of finite rank \cite[Theorems~2.4
+and~4.2]{ConradDualModules} and the first two items of Proposition~\ref{prop:perfect-pairings} \cite[Section~6, p.~19]{ConradDualModules}.
 
 % formalisation-note
 

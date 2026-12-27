@@ -341,7 +341,8 @@ are bijective.
 
 So each of the two modules is identified with the dual module of the other. For $M=N$ the map $B$ is a bilinear form
 ({prf:ref}`def-bilinear-form`). A bilinear form on a finite-dimensional vector space is nondegenerate if and only if it is a perfect
-pairing; see item (3) and {prf:ref}`thm-nondegenerate-bilinear-forms`, which gives criteria in terms of matrices.
+pairing; see {prf:ref}`prop-perfect-pairings`(3), and {prf:ref}`thm-nondegenerate-bilinear-forms`, which gives criteria in terms
+of matrices.
 
 :::{prf:proposition} Properties of perfect pairings
 :label: prop-perfect-pairings
@@ -376,19 +377,19 @@ $\dim V\leq\dim W^*=\dim W$. The dimensions are therefore equal, and the injecti
 
 % history
 
-The theorem on the dimension of the dual space is named after Erdős and Kaplansky in the book of Köthe (§9, Section 5,
-p. 75 of {cite}`Koethe1969`). Köthe gives a proof by W. Neumer. It shows that the dimension of $K^{\mathbb{N}}$ is not smaller than $|K|$ by
-adjoining to a small subfield one element of $K$ after another. The proof on this page uses the sequences $1,a,a^2,\dots$ in its place,
-which are linearly independent because $K$ is commutative. Köthe treats the dual space with its subspaces, transposed maps, and tensor
-products as a part of the infinite-dimensional linear algebra that comes before the theory of topological vector spaces.
+The theorem on the dimension of the dual space is known under the names of Erdős and Kaplansky. Kyriopoulos reports that the second volume
+of Jacobson's *Lectures in abstract algebra*, of 1953, is the earliest reference for it; Jacobson proves it there over division
+rings, ascribes the lemma on spaces of sequences to Mackey, and gives no author for the theorem (Remark 2.10, p. 8 of {cite}`Kyriopoulos2024`).
+The proof of the lemma on this page is the one of Kuba, with the sequences $1,a,a^2,\dots$ and a Vandermonde determinant
+(Proposition 1, p. 2 of {cite}`Kuba2020`). It needs that $K$ is commutative.
 
 The sections on annihilators and pairings follow the first chapter of Artin's book *Geometric algebra* (Chapter I,
 Section 4 of {cite}`Artin1957`). Artin considers pairings of a left and a right vector space over a skew field, of which the evaluation of
 functionals on vectors is the main example. The correspondence between the subspaces of finite codimension and the finite-dimensional
 subspaces of the dual space is there. For spaces of finite dimension, the books of Knapp (Chapter II, Section 4 of {cite}`Knapp2016a`) and
-Axler (Section 3F of {cite}`Axler2024`) contain the same material with bases and with dimensions. For modules, Lang treats dual bases and dual
-modules over commutative rings (Chapter III, Section 6 of {cite}`Lang2002`), and Anderson and Fuller define the evaluation maps for modules
-over rings that need not be commutative (Section 20, p. 244 of {cite}`AndersonFuller1992`).
+Axler (Section 3F of {cite}`Axler2024`) contain the same material with bases and with dimensions. Conrad's notes treat dual modules, transposed
+maps, and perfect pairings over commutative rings, with the dual basis of a free module of finite rank (Theorems 2.4
+and 4.2 of {cite}`ConradDualModules`) and the first two items of {prf:ref}`prop-perfect-pairings` (Section 6, p. 19 of {cite}`ConradDualModules`).
 
 % formalisation-note
 

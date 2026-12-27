@@ -101551,6 +101551,14 @@
    "start": 507,
    "kind": "def"
   },
+  "Subspace.quotDualCoannihilatorToDual_bijective": {
+   "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Lemmas",
+   "line": 989,
+   "end": 992,
+   "start": 989,
+   "kind": "theorem"
+  },
   "Subtype.dense_iff": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",

@@ -34,11 +34,11 @@ $A$ as its $i$-th row, and its other rows are $0$.
 :::{prf:definition} Elementary matrices
 :label: def-elementary-matrices
 
-Let $n\geq1$. The *elementary matrices* in $M_n(R)$ are the following matrices, where $i,j\in\{1,\dots,n\}$ and $i\neq j$.
+Let $n\geq1$. The *elementary matrices* in $M_n(R)$ are the following matrices, where $i,j\in\{1,\dots,n\}$.
 
-1. $E_{ij}(c)=1_n+c\,e_{ij}$ for $c\in R$. These matrices are called *transvections*.
+1. $E_{ij}(c)=1_n+c\,e_{ij}$ for $i\neq j$ and $c\in R$. These matrices are called *transvections*.
 1. $D_i(c)$ for a unit $c$ of $R$: the diagonal matrix with the entry $c$ in the $i$-th place and the entries $1$ in the other places.
-1. $S_{ij}$: the matrix that arises from $1_n$ by exchanging the $i$-th and the $j$-th row.
+1. $S_{ij}$ for $i\neq j$: the matrix that arises from $1_n$ by exchanging the $i$-th and the $j$-th row.
 
 The *elementary row operations* on matrices with $n$ rows are the addition of a multiple of one row to another row, the
 multiplication of a row by a unit of $R$, and the exchange of two rows.
@@ -327,20 +327,21 @@ the statements on the centres.
 
 % history
 
-Grcar has written the history of the method in Europe up to the invention of electronic computers {cite:p}`Grcar2011`. He finds elimination
-in the eighth chapter of the *Nine Chapters of the Mathematical Art*, a Chinese book by unknown authors, and independently of it in a
-few books of the sixteenth and seventeenth centuries. Notes of Newton described a process for the solution of simultaneous equations,
-which became a lesson of the textbooks of algebra. Gauss, who called the method the common one, devised a special notation for the
-elimination in his computations with least squares. Professional computers adopted this notation, and so his name became connected with
-the method (Abstract and Sections 1 and 2 of {cite}`Grcar2011`). Grcar also reports that the use of the method for the inversion of matrices,
-known as the Gauss–Jordan algorithm, is attributed to Wilhelm Jordan, the author of a reference work on geodesy.
+Grcar has written the history of the method in Europe up to the invention of electronic computers {cite:p}`Grcar2011`. Grcar finds
+elimination in the eighth chapter of the *Nine Chapters of the Mathematical Art*, a Chinese book by unknown authors, and
+independently of it in a few books of the sixteenth and seventeenth centuries. Notes of Newton described a process for the solution of
+simultaneous equations, which became a lesson of the textbooks of algebra. Gauss, who called the method the common one, devised a special
+notation for the elimination in his computations with least squares. Professional computers adopted this notation, and so the name of
+Gauss became connected with the method (Abstract and Sections 1 and 2 of {cite}`Grcar2011`). Grcar also reports that the use of the method for
+the inversion of matrices, known as the Gauss–Jordan algorithm, is attributed to Wilhelm Jordan, the author of a reference work on
+geodesy.
 
 Knapp develops the theory of vector spaces from row reduction (Chapters I and II of {cite}`Knapp2016a`). Artin derives the theorems on the
 solutions of linear equations from the duality of vector spaces, and remarks that an actual solution is still best found by successive
-elimination (pp. 23–26 of {cite}`Artin1957`). O'Meara, Clark, and Vinsonhaler present the reduced row echelon form as an example of a
-canonical form: it is unique, it can be computed, and two matrices are row equivalent if and only if they have the same one
-(Section 1.7, pp. 35–36 of {cite}`OMearaClarkVinsonhaler2011`). Lang treats the special linear group and its transvections after the fourth
-chapter of Artin's book (Chapter XIII, Section 9 of {cite}`Lang2002`).
+elimination (pp. 23–26 of {cite}`Artin1957`). In Weibel's book on algebraic $K$-theory only the transvections are called elementary matrices,
+over any ring $R$. The quotient of $\operatorname{GL}_n(R)$ by the subgroup that they generate measures the obstruction to the reduction
+of a matrix to the unit matrix by row operations of the first kind, and over a field this obstruction is the determinant
+(Chapter III, Definition 1.2 and 1.2.2 of {cite}`Weibel2013`).
 
 % formalisation-note
 

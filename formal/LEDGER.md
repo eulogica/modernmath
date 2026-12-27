@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16383 | 4913 | 0 | 21296 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16384 | 4913 | 0 | 21297 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -12603,6 +12603,7 @@ group.
 | `Subspace.orderIsoFiniteCodimDim` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 1032 | `thm:finite-codimension-duality` | Mathlib |  |
 | `Subspace.orderIsoFiniteDimensional` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 1046 | `thm:finite-codimension-duality` | Mathlib |  |
 | `Subspace.quotAnnihilatorEquiv` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 509 | `thm:duality-subspaces-quotients` | Mathlib |  |
+| `Subspace.quotDualCoannihilatorToDual_bijective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 989 | `thm:finite-codimension-duality` | Mathlib |  |
 | `Subtype.dense_iff` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 509 | `prop:subspace-closure` | Mathlib |  |
 | `Subtype.dist_eq` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean`, line 66 | `prop:induced-pseudometric` | Mathlib |  |
 | `Subtype.instFrechetUrysohnSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 168 | `prop:frechet-urysohn` | Mathlib |  |

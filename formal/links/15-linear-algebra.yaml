@@ -2004,22 +2004,24 @@ thm:kernel-image-transpose:
       LinearMap.range_dualMap_eq_dualAnnihilator_ker,
       LinearMap.dualMap_injective_iff, LinearMap.dualMap_surjective_iff,
       LinearMap.finrank_range_dualMap_eq_finrank_range]
-    match: same
+    match: partial
     note: >-
       The first two are (1), the next two are (2), and the last one is the claim
       on dimensions in (3). There finrank is 0 for spaces of infinite dimension.
-      The isomorphism of (3) follows from (1) and from the duals of quotients.
+      The isomorphism of (3) is not among the declarations.
     checked: 2026-12-27
 
 thm:finite-codimension-duality:
   - decl: [Subspace.finiteDimensional_quot_dualCoannihilator_iff,
+      Subspace.quotDualCoannihilatorToDual_bijective,
       Subspace.dualCoannihilator_dualAnnihilator_eq,
       Subspace.orderIsoFiniteCodimDim, Subspace.orderIsoFiniteDimensional]
     match: same
     note: >-
-      The first two are (1), without the equality of the dimensions, which
-      follows from the duality of subspaces and quotients. The last two are (2),
-      as isomorphisms of ordered sets onto the opposite order.
+      The first three are (1). The second one says that the map from the
+      quotient to the dual space of the given subspace, which has finite
+      dimension, is bijective, so the two dimensions are equal. The last two are
+      (2), as isomorphisms of ordered sets onto the opposite order.
     checked: 2026-12-27
 
 lem:dimension-of-sequence-space:

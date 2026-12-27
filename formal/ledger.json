@@ -164509,6 +164509,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subspace.quotDualCoannihilatorToDual_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 989,
+  "labels": [
+   "thm:finite-codimension-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subtype.dense_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
