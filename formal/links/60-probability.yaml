@@ -1593,6 +1593,17 @@ thm:martingale-convergence-in-lebesgue-spaces:
       the norms is not in Mathlib.
     checked: 2026-12-27
 
+thm:densities-along-partitions:
+  - decl: [ProbabilityTheory.Kernel.tendsto_m_density,
+      ProbabilityTheory.Kernel.setIntegral_density]
+    match: partial
+    note: >-
+      The first is the convergence almost everywhere in (2), for the partitions
+      that are made from a countable family of generators of the σ-algebra, and
+      for a measure that is at most μ. This measure is the section of a kernel
+      over a measurable set; the second says that the limit is its density.
+    checked: 2026-12-27
+
 thm:martingales-with-bounded-increments:
   - decl: [MeasureTheory.Submartingale.bddAbove_iff_exists_tendsto,
       MeasureTheory.Martingale.bddAbove_range_iff_bddBelow_range]

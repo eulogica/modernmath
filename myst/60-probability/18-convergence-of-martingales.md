@@ -353,4 +353,4 @@ The text follows Kallenberg (Chapter 9 of {cite}`Kallenberg2021`) and Williams (
 
 The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability`: the files
 `Martingale/Upcrossing.lean`, `Martingale/Convergence.lean`, and `Martingale/BorelCantelli.lean` (by Kexing
-Ying), and `Process/PartitionFiltration.lean` (by Rémy Degenne).
+Ying), and `Kernel/Disintegration/Density.lean` (by Rémy Degenne).
