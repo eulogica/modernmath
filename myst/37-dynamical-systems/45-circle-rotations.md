@@ -89,7 +89,7 @@ $d_p(g(w),0)=d_p(w,0)=|x|$, we have $g(w)=w$ or $g(w)=-w$.
 
 Let $c=\pi_p(\frac p4)$. Replacing $g$ by $-g$ if necessary, we may assume that $g(c)=c$, and we have to show that $g(w)=w$ for all $w$. If
 $w=-w$, this is clear. Otherwise $w=\pi_p(x)$ with $0<|x|<\frac p2$. If $x>0$, then $d_p(w,c)=|x-\frac p4|<\frac p4$, whereas $d_p(-w,c)$ is
-the smaller one of the numbers $x+\frac p4$ and $\frac{3p}4-x$, and both are greater than $\frac p4$. If $x<0$, then in the same way
+the smaller of the numbers $x+\frac p4$ and $\frac{3p}4-x$, and both are greater than $\frac p4$. If $x<0$, then in the same way
 $d_p(w,c)>\frac p4>d_p(-w,c)$. So $d_p(w,c)\neq d_p(-w,c)$. Since $d_p(g(w),c)=d_p(g(w),g(c))=d_p(w,c)$, it follows that $g(w)=w$.
 :::
 
@@ -99,8 +99,8 @@ and $\pi_p(\frac{b+p}2)$.
 (sec-cr-orbits)=
 ## Orbits
 
-Since $R_u^n(v)=v+nu$, all orbits of $R_u$ are translates of the orbit of $0$, which consists of the multiples of $u$. The behaviour of the
-orbits therefore depends only on the order of $u$.
+Since $R_u^n(v)=v+nu$, all orbits of $R_u$ are translates of the orbit of $0$, which consists of the multiples of $u$. So the number of
+points of the orbits, and whether they are dense, depend only on the order of $u$.
 
 :::{prf:theorem} Orbits of rational rotations
 :label: thm-orbits-of-rational-rotations
@@ -150,7 +150,9 @@ closed, because $\mathbb{T}_p$ is a Hausdorff space. Conversely, the preimage of
 itself, because $\nu(w+u)=nw+nu=\nu(w)$.
 :::
 
-The orbits of irrational rotations are of the opposite kind: they are dense.
+The orbits of irrational rotations are of the opposite kind: they are dense. This is known from [](#sec-circle-group). The second claim of
+the next theorem is the equivalence of the conditions (b), (d), and (e) in {prf:ref}`thm-circle-dense-subgroups`(2), in the language of
+rotations. The first claim adds that there is nothing between the finite and the dense orbits.
 
 :::{prf:theorem} Orbits are dense or finite
 :label: thm-dense-or-finite-orbits
@@ -171,7 +173,10 @@ has infinite order and finite if $u$ has finite order, and it is never both, whi
 
 The forward orbit of $v$ is the translate of the forward orbit of $0$ by $v$. So every forward orbit of a rotation is dense or finite, and
 never both. In contrast to {prf:ref}`prop-invariant-sets-of-rational-rotations`, the only closed sets that an irrational rotation maps into
-themselves are the empty set and the whole circle.
+themselves are the empty set and the whole circle. This is a case of a general fact. By {prf:ref}`thm-circle-dense-subgroups`(2) the powers
+of an irrational rotation $R_u$ form a minimal action of the monoid $\mathbb{N}$ on $\mathbb{T}_p$ ({prf:ref}`def-minimal-action`), and a
+minimal action has no other closed invariant sets ({prf:ref}`prop-minimal-action`(2)). The next theorem states this for rotations and gives
+the short proof.
 
 :::{prf:theorem} Closed invariant sets of irrational rotations
 :label: thm-closed-invariant-sets-of-irrational-rotations
@@ -184,9 +189,6 @@ then $F=\mathbb{T}_p$.
 Let $v\in F$. Then $F$ contains the forward orbit of $v$, which is dense by {prf:ref}`thm-dense-or-finite-orbits`. Since $F$ is closed,
 $F=\mathbb{T}_p$.
 :::
-
-In other words, the action of the monoid $\mathbb{N}$ on $\mathbb{T}_p$ by the powers of $R_u$ is minimal; compare
-{prf:ref}`def-minimal-action` and {prf:ref}`thm-circle-dense-subgroups`(2).
 
 (sec-cr-returns)=
 ## Times of return
@@ -313,8 +315,8 @@ orbits of both maps have five points.
    rotation by $\pi(\theta)$ with $\theta=\log_2\frac32$. The number $\theta$ is irrational: if $n\theta=m$ with integers $n\geq1$ and $m$,
    then $3^n=2^{m+n}$, which is impossible, because $3^n$ is odd and greater than $1$. So a sequence of perfect fifths never returns to its
    first note, but by {prf:ref}`thm-dense-or-finite-orbits` it comes arbitrarily close to every note. After twelve fifths it is close to the
-   first note, because $\bigl(\tfrac32\bigr)^{12}\approx129.7$ and $2^7=128$. In equal temperament the factor $\frac32$ is replaced by
-   $2^{7/12}$. This gives the rotation by $\pi(\frac7{12})$, whose forward orbits have twelve points.
+   first note, because $\bigl(\tfrac32\bigr)^{12}\approx129.7$ and $2^7=128$. In twelve-tone equal temperament the factor $\frac32$ is
+   replaced by $2^{7/12}$. This gives the rotation by $\pi(\frac7{12})$, whose forward orbits have twelve points.
 :::
 
 % history
@@ -328,20 +330,21 @@ $|x_1|,\dots,|x_m|$. The proof divides the interval from $0$ to $1$ into $(2n)^m
 modulo $1$, two of which must lie in the same part (p. 94 of {cite}`Dirichlet1842`). For $m=1$ this is the idea of
 {prf:ref}`prop-dirichlet-returns-of-rotations`. Hardy and Wright present it for one number. They add that it does not tell on which side of
 an integer the multiple lies, and that continued fractions give both sides, as in {prf:ref}`cor-approximation-from-below` (Section 11.3 of
-{cite}`HardyWright2008`).
+{cite}`HardyWright2008`). The bound of the proposition is proved in the same book by Farey series (Theorem 36 of {cite}`HardyWright2008`).
 
 That the orbit of an irrational rotation comes close to every point follows from a theorem that Chebyshev published in 1866. For an
 irrational number $a$ and a given number $b$ there are infinitely many pairs of integers $x$ and $y$ for which $y-ax$ differs from $b$ by
 less than $\frac2x$; for some of these pairs $y-ax$ is greater than $b$, and for others it is smaller (p. 679 of {cite}`Tchebychef1866`).
 Chebyshev restates this for the terms $ax+b$ of an arithmetic progression with irrational difference: the fractional part of $ax+b$ is less
 than $\frac2x$ for infinitely many positive integers $x$ (p. 680 of {cite}`Tchebychef1866`). In 1884 Kronecker studied the approximate
-solution of systems of linear equations in integers. The simplest case is that, for two real numbers $a$ and $a'$ with irrational ratio, the
-numbers $aw+a'w'$ with integers $w$ and $w'$ of either sign come arbitrarily close to every real number; Kronecker mentions that Chebyshev
-had already given certain approximate solutions (§1 of {cite}`Kronecker1884`). The density of the fractional parts of the multiples
-$n\vartheta$ with $n\geq1$ of an irrational number $\vartheta$ is called Kronecker's theorem in one dimension by Hardy and Wright, who give
-several proofs (Theorem 439 and Section 23.2 of {cite}`HardyWright2008`). One of them takes place on the circle: a longest open arc without
-points of the orbit would be carried by the rotations by $-u$, $-2u$, $-3u$, and so on to infinitely many arcs of the same length, no two of
-which overlap.
+solution of systems of linear equations in integers. The paper begins with the simplest cases, which, as its introduction says, Jacobi had
+treated half a century before, in a paper dated 14 February 1834. The first of them is that, for two real numbers $a$ and $a'$ with
+irrational ratio, the numbers $aw+a'w'$ with integers $w$ and $w'$ of either sign come arbitrarily close to every real number. Kronecker
+adds that certain approximate solutions had been given by Chebyshev and after that by Hermite (introduction and §1 of
+{cite}`Kronecker1884`). The density of the fractional parts of the multiples $n\vartheta$ with $n\geq1$ of an irrational number $\vartheta$
+is called Kronecker's theorem in one dimension by Hardy and Wright, who give several proofs (Theorem 439 and Section 23.2 of
+{cite}`HardyWright2008`). One of them takes place on the circle: a longest open arc without points of the orbit would be carried by the
+rotations by $-u$, $-2u$, $-3u$, and so on to infinitely many arcs of the same length, no two of which overlap.
 
 The history of minimal sets is told on [](#sec-minimal). Walters proves that the rotation of a compact metric group by an element $a$ is
 minimal if and only if the powers of $a$ are dense (Theorem 5.4 of {cite}`Walters1982`). The same book contains the theorem that two minimal
