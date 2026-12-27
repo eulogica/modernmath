@@ -31701,6 +31701,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.borel_eq_iSup_comap_eval",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousMap.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:processes-with-continuous-paths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.coev",
   "source": "mathlib",
   "file": "Mathlib/Topology/CompactOpen.lean",
@@ -32442,6 +32455,19 @@
   "line": 92,
   "labels": [
    "prop:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.measurable_iff_eval",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousMap.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "thm:processes-with-continuous-paths"
   ],
   "sha256": null,
   "group": 2,
@@ -94631,6 +94657,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Adapted",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Adapted.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:adapted-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Adapted.isStoppingTime_hittingAfter",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/HittingTime.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "thm:hitting-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.AddContent",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/AddContent.lean",
@@ -95029,6 +95081,84 @@
   "line": 174,
   "labels": [
    "def:dominated-set-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Filtration",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Filtration.lean",
+  "kind": "structure",
+  "line": 51,
+  "labels": [
+   "def:filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Filtration.IsComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Filtration.lean",
+  "kind": "class",
+  "line": 396,
+  "labels": [
+   "def:filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Filtration.IsRightContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Filtration.lean",
+  "kind": "class",
+  "line": 375,
+  "labels": [
+   "def:filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Filtration.natural",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Filtration.lean",
+  "kind": "def",
+  "line": 434,
+  "labels": [
+   "def:adapted-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Filtration.predictable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Predictable.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:adapted-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Filtration.rightCont",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Filtration.lean",
+  "kind": "def",
+  "line": 271,
+  "labels": [
+   "def:filtration"
   ],
   "sha256": null,
   "group": 2,
@@ -95492,6 +95622,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Integrable.tendsto_ae_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "cor:levy-zero-one-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Integrable.uniformIntegrable_condExp",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean",
@@ -95499,6 +95642,19 @@
   "line": 302,
   "labels": [
    "prop:uniform-integrability-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Integrable.uniformIntegrable_condExp_filtration",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Filtration.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:uniformly-integrable-martingales"
   ],
   "sha256": null,
   "group": 2,
@@ -95900,6 +96056,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.IsProgressive",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Adapted.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "def:adapted-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsProgressive.adapted",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Adapted.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:adapted-progressive-predictable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.IsProjectiveLimit",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Projective.lean",
@@ -96037,6 +96219,227 @@
   "line": 200,
   "labels": [
    "prop:generated-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:stopping-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.add",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 423,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "lemma",
+  "line": 387,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.max",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 647,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurableSet_eq_stopping_time_min",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 772,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurableSet_inter_le",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 706,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurableSet_stopping_time_le_min",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 759,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "def",
+  "line": 447,
+  "labels": [
+   "def:stopping-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurableSpace_const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 488,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurableSpace_min",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 678,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.measurableSpace_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStoppingTime.min",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStronglyPredictable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Predictable.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "def:adapted-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStronglyPredictable.iff_measurable_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Predictable.lean",
+  "kind": "lemma",
+  "line": 249,
+  "labels": [
+   "prop:adapted-progressive-predictable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStronglyPredictable.isStronglyProgressive",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Predictable.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "prop:adapted-progressive-predictable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsStronglyProgressive.stoppedProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 991,
+  "labels": [
+   "prop:measurability-of-stopped-processes"
   ],
   "sha256": null,
   "group": 2,
@@ -96709,6 +97112,71 @@
   "line": 170,
   "labels": [
    "prop:functions-tempered-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Martingale",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:martingale"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.ae_eq_condExp_limitProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "thm:uniformly-integrable-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.bddAbove_range_iff_bddBelow_range",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/BorelCantelli.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:martingales-with-bounded-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.eq_condExp_of_tendsto_eLpNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:uniformly-integrable-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Martingale.stoppedValue_min_ae_eq_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/OptionalSampling.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:optional-sampling"
   ],
   "sha256": null,
   "group": 2,
@@ -101379,6 +101847,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.StronglyAdapted.isStronglyProgressive_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Adapted.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:adapted-progressive-predictable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.StronglyAdapted.isStronglyProgressive_of_discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Adapted.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "prop:adapted-progressive-predictable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.StronglyMeasurable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
@@ -101478,6 +101972,254 @@
   "line": 290,
   "labels": [
    "prop:rules-for-measurable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:martingale"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.add",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:rules-for-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.ae_tendsto_limitProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:martingale-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.ae_tendsto_limitProcess_of_uniformIntegrable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "thm:uniformly-integrable-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.bddAbove_iff_exists_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/BorelCantelli.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:martingales-with-bounded-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.exists_ae_tendsto_of_bdd",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:martingale-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.expected_stoppedValue_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/OptionalStopping.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:optional-stopping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.integrable_stoppedValue",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 548,
+  "labels": [
+   "thm:optional-stopping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.memLp_limitProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:martingale-convergence",
+   "thm:martingale-convergence-in-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.monotone_predictablePart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.mul_integral_upcrossingsBefore_le_integral_pos_part",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Upcrossing.lean",
+  "kind": "theorem",
+  "line": 676,
+  "labels": [
+   "thm:upcrossing-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.mul_lintegral_upcrossings_le_lintegral_pos_part",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Upcrossing.lean",
+  "kind": "theorem",
+  "line": 784,
+  "labels": [
+   "thm:upcrossing-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.setIntegral_le",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "prop:rules-for-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.smul_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "prop:rules-for-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.stoppedProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/OptionalStopping.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:optional-stopping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.sum_smul_sub'",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 595,
+  "labels": [
+   "prop:martingale-transforms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.sup",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:rules-for-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Submartingale.tendsto_eLpNorm_one_limitProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:uniformly-integrable-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Supermartingale",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:martingale"
   ],
   "sha256": null,
   "group": 2,
@@ -102874,6 +103616,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.ae_mem_limsup_atTop_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/BorelCantelli.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "thm:conditional-borel-cantelli"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.ae_restrict_iff",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Restrict.lean",
@@ -103343,6 +104098,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.condExp_min_stopping_time_ae_eq_restrict_le",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 1445,
+  "labels": [
+   "prop:conditional-expectations-at-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.condExp_mono",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -103415,6 +104183,19 @@
   "line": 223,
   "labels": [
    "thm:pull-out-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.condExp_stopping_time_ae_eq_restrict_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 1437,
+  "labels": [
+   "prop:conditional-expectations-at-stopping-times"
   ],
   "sha256": null,
   "group": 2,
@@ -105566,6 +106347,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.isPredictable_predictablePart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isProbabilityMeasure_bind",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean",
@@ -105638,6 +106432,45 @@
   "line": 642,
   "labels": [
    "thm:countably-additive-contents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isStoppingTime_const",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isStoppingTime_of_measurableSet_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:rules-for-stopping-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.isStoppingTime_of_measurableSet_lt_of_isRightContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "lemma",
+  "line": 341,
+  "labels": [
+   "prop:rules-for-stopping-times"
   ],
   "sha256": null,
   "group": 2,
@@ -106581,6 +107414,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.martingalePart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.martingalePart_add_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.martingalePart_add_predictablePart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.martingale_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "ex:martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.martingale_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:rules-for-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.martingale_martingalePart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.martingale_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:rules-for-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.maximal_ineq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/OptionalStopping.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:doob-maximal-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.mconv_withDensity_eq_mlconvolution",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
@@ -106719,6 +107656,19 @@
   "line": 93,
   "labels": [
    "thm:convolution-of-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measurable_stoppedValue",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "theorem",
+  "line": 1041,
+  "labels": [
+   "prop:measurability-of-stopped-processes"
   ],
   "sha256": null,
   "group": 2,
@@ -107469,6 +108419,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.predictablePart",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.predictablePart_add_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Centering.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:doob-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.prod_withDensity",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/WithDensity.lean",
@@ -107756,6 +108732,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.stoppedProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "def",
+  "line": 840,
+  "labels": [
+   "def:stopped-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.stoppedValue",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Stopping.lean",
+  "kind": "def",
+  "line": 804,
+  "labels": [
+   "def:stopped-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.stronglyMeasurable_condExp",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean",
@@ -107776,6 +108778,32 @@
   "line": 1330,
   "labels": [
    "prop:caratheodory-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.submartingale_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Basic.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "prop:rules-for-martingales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.submartingale_of_expected_stoppedValue_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/OptionalStopping.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:optional-stopping"
   ],
   "sha256": null,
   "group": 2,
@@ -108083,6 +109111,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.tendsto_ae_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "thm:levy-convergence-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.tendsto_atTop_addContent_iUnion_of_addContent_iUnion_eq_tsum",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/AddContent.lean",
@@ -108103,6 +109144,19 @@
   "line": 422,
   "labels": [
    "thm:convergence-of-conditional-expectations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_eLpNorm_condExp",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "thm:levy-convergence-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -108261,6 +109315,19 @@
   "line": 866,
   "labels": [
    "prop:monotone-sequences-of-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_of_upcrossings_lt_top",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "lem:upcrossings-and-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -108482,6 +109549,45 @@
   "line": 725,
   "labels": [
    "thm:criteria-for-uniform-integrability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.upcrossings",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Upcrossing.lean",
+  "kind": "def",
+  "line": 758,
+  "labels": [
+   "def:upcrossings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.upcrossingsBefore",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Upcrossing.lean",
+  "kind": "def",
+  "line": 414,
+  "labels": [
+   "def:upcrossings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.upcrossings_eq_top_of_frequently_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "lem:upcrossings-and-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -136262,6 +137368,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.BrownianReal.posSemidef_covMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/GaussianProjectiveFamily.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "ex:covariance-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.CondIndep",
   "source": "mathlib",
   "file": "Mathlib/Probability/Independence/Conditional.lean",
@@ -136373,6 +137492,58 @@
   "line": 192,
   "labels": [
    "thm:independence-of-gaussian-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasIndepIncrements",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Process/HasIndepIncrements/Basic.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:independent-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasIndepIncrements.indepFun_eval_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Process/HasIndepIncrements/Basic.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:rules-for-independent-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasIndepIncrements.isGaussianProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/Process/HasIndepIncrements/IsGaussianProcess.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "thm:gaussian-processes-with-independent-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasIndepIncrements.isPreBrownianReal_of_hasLaw",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "def:brownian-motion"
   ],
   "sha256": null,
   "group": 2,
@@ -136503,6 +137674,19 @@
   "line": 771,
   "labels": [
    "thm:hoeffding-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.HasSubgaussianMGF.sum_of_hasCondSubgaussianMGF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 894,
+  "labels": [
+   "thm:azuma-hoeffding-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -136704,6 +137888,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.Indistinguishable",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Indistinguishable.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:finite-dimensional-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Indistinguishable.ae_eq_eval",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Indistinguishable.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:comparison-of-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsAEKolmogorovProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Kolmogorov.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:kolmogorov-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.IsArgminEstimator",
   "source": "mathlib",
   "file": "Mathlib/Probability/Decision/BayesEstimator.lean",
@@ -136750,6 +137973,58 @@
   "line": 105,
   "labels": [
    "def:decision-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBrownianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "structure",
+  "line": 301,
+  "labels": [
+   "def:brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBrownianReal.neg",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 305,
+  "labels": [
+   "prop:symmetries-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBrownianReal.shift",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 318,
+  "labels": [
+   "prop:symmetries-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsBrownianReal.smul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 311,
+  "labels": [
+   "prop:symmetries-of-brownian-motion"
   ],
   "sha256": null,
   "group": 2,
@@ -136899,6 +138174,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.IsGaussianProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Def.lean",
+  "kind": "structure",
+  "line": 30,
+  "labels": [
+   "def:gaussian-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussianProcess.comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "prop:rules-for-gaussian-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussianProcess.congr",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "prop:rules-for-gaussian-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussianProcess.iIndepFun_of_covariance_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Independence.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "thm:independence-in-gaussian-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussianProcess.indepFun_of_covariance_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Independence.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "thm:independence-in-gaussian-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussianProcess.isPreBrownianReal_of_covariance",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:brownian-motion-as-gaussian-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussianProcess.of_isGaussianProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:rules-for-gaussian-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsGaussianProcess.smul",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Distributions/Gaussian/IsGaussianProcess/Basic.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:rules-for-gaussian-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsKolmogorovProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/Kolmogorov.lean",
+  "kind": "structure",
+  "line": 58,
+  "labels": [
+   "def:kolmogorov-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.IsMarkovKernel",
   "source": "mathlib",
   "file": "Mathlib/Probability/Kernel/Defs.lean",
@@ -136906,6 +138298,123 @@
   "line": 138,
   "labels": [
    "def:transition-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "structure",
+  "line": 74,
+  "labels": [
+   "def:brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.covariance_eval",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "prop:brownian-motion-as-gaussian-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.eval_zero_ae_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "def:brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.hasIndepIncrements",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 168,
+  "labels": [
+   "def:brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.hasLaw_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "def:brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.indepFun_shift",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "thm:markov-property-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.integral_eval",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "prop:brownian-motion-as-gaussian-process"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.inv",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 276,
+  "labels": [
+   "prop:symmetries-of-brownian-motion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.IsPreBrownianReal.isGaussianProcess",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/BrownianMotion/Basic.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:brownian-motion-as-gaussian-process"
   ],
   "sha256": null,
   "group": 2,
@@ -137829,6 +139338,32 @@
   "line": 504,
   "labels": [
    "thm:radon-nikodym-for-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.setIntegral_density",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Density.lean",
+  "kind": "lemma",
+  "line": 528,
+  "labels": [
+   "thm:densities-along-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.tendsto_m_density",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Disintegration/Density.lean",
+  "kind": "lemma",
+  "line": 432,
+  "labels": [
+   "thm:densities-along-partitions"
   ],
   "sha256": null,
   "group": 2,
@@ -139571,6 +141106,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ProbabilityTheory.map_eq_iff_forall_finset_map_restrict_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/FiniteDimensionalLaws.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:comparison-of-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.map_eq_of_forall_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Process/FiniteDimensionalLaws.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:comparison-of-processes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProbabilityTheory.map_ncard_setBernoulli_real_singleton",
   "source": "mathlib",
   "file": "Mathlib/Probability/Distributions/SetBernoulli.lean",
@@ -139656,6 +141217,19 @@
   "line": 69,
   "labels": [
    "thm:borel-cantelli"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ProbabilityTheory.measure_sum_ge_le_of_hasCondSubgaussianMGF",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Moments/SubGaussian.lean",
+  "kind": "lemma",
+  "line": 914,
+  "labels": [
+   "thm:azuma-hoeffding-inequality"
   ],
   "sha256": null,
   "group": 2,

@@ -262,9 +262,10 @@ many of the events $B_n$ happen. If $B_n$ does not happen and $2^{n-1}<k\leq2^n$
 $\limsup_k\frac1k|S_k|\leq2\varepsilon$ almost surely. We take $\varepsilon=\frac1j$ with $j=1,2,\dots$.
 \end{proof}
 
-The condition holds, for example, if the variances are bounded. The convergence in mean square, and therefore in probability, needs only
-that the variables are uncorrelated and that $\frac1{n^2}\sum_{k\leq n}\operatorname{Var}(X_k)\to0$
-(Corollary~\ref{cor:means-of-uncorrelated-variables}).
+The condition holds, for example, if the variances are bounded. For convergence in mean square it suffices that the variables are
+uncorrelated and that $\frac1{n^2}\sum_{k\leq n}\operatorname{Var}(X_k)\to0$, because this is the variance of $\frac1nS_n$
+(Theorem~\ref{thm:variance-of-sums}(2)). Convergence in probability then follows from Chebyshev's inequality
+(Theorem~\ref{thm:chebyshev-inequality}).
 
 \history
 

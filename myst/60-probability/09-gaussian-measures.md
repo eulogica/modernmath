@@ -186,12 +186,20 @@ $e^{c\|x\|^2/2}$ is integrable. The last claim follows, because $t^pe^{-ct^2}$ i
 
 :::{prf:proof}
 (1) By {prf:ref}`thm-fernique` the functions $\|x\|$ and $\|x\|^2$ are integrable. So the Bochner integral exists, and
-$\ell(m)=\int\ell\,d\mu$ for $\ell\in E^{*}$. We have $|C(\ell,\ell')|\leq\|\ell\|\,\|\ell'\|\int\|x-m\|^2\,d\mu(x)$. Since
-$C(\ell,\ell)=\operatorname{Var}_\mu(\ell)$, the last formula is {prf:ref}`prop-rules-for-gaussian-measures`(1). (2) We have
-$\varphi_{\ell_{*}\mu}(s)=\varphi_\mu(s\ell)=e^{i\ell(m)s-C(\ell,\ell)s^2/2}$, so $\ell_{*}\mu=N(\ell(m),C(\ell,\ell))$. Hence $\mu$ is
-Gaussian. Let $m'$ and $C'$ be its mean and covariance. Then $\ell(m')=\ell(m)$ for all $\ell$, so $m'=m$ by the Hahn–Banach theorem, and
-$C'(\ell,\ell)=C(\ell,\ell)$ for all $\ell$. A symmetric bilinear form is determined by its values at the pairs $(\ell,\ell)$. (3) This
-follows from (1) and {prf:ref}`thm-uniqueness-characteristic-functions`.
+$\ell(m)=\int\ell\,d\mu$ for $\ell\in E^{*}$. We have
+
+$$
+|C(\ell,\ell')|\leq\|\ell\|\,\|\ell'\|\int\|x-m\|^2\,d\mu(x) .
+$$
+
+Since $C(\ell,\ell)=\operatorname{Var}_\mu(\ell)$, the last formula is {prf:ref}`prop-rules-for-gaussian-measures`(1).
+
+(2) We have $\varphi_{\ell_{*}\mu}(s)=\varphi_\mu(s\ell)=e^{i\ell(m)s-C(\ell,\ell)s^2/2}$. So $\ell_{*}\mu$ is the normal distribution
+$N(\ell(m),C(\ell,\ell))$, and $\mu$ is Gaussian. Let $m'$ and $C'$ be its mean and covariance. Then $\ell(m')=\ell(m)$ for all $\ell$,
+so $m'=m$ by the Hahn–Banach theorem ({prf:ref}`cor-norming-functionals`), and $C'(\ell,\ell)=C(\ell,\ell)$ for all $\ell$. A symmetric
+bilinear form is determined by its values at the pairs $(\ell,\ell)$.
+
+(3) This follows from (1) and {prf:ref}`thm-uniqueness-characteristic-functions`.
 :::
 
 :::{prf:example} Gaussian measures on the space of square summable sequences
@@ -206,8 +214,13 @@ measure on $\ell^2$ with the covariance $C(x,y)=\sum_na_n^2x_ny_n$ for $x,y\in\e
 Such random variables exist by {prf:ref}`thm-independent-variables-and-products`. We have
 $\mathbb{E}\big(\sum_na_n^2\xi_n^2\big)=\sum_na_n^2<\infty$, so $\sum_na_n^2\xi_n^2$ is finite almost surely. Let $x\in\ell^2$. The sum
 $\sum_{n\leq k}a_nx_n\xi_n$ converges to $\langle x,X\rangle$ almost surely for $k\to\infty$, and its characteristic function at $1$ is
-$\exp(-\frac12\sum_{n\leq k}a_n^2x_n^2)$. So $\mathbb{E}(e^{i\langle x,X\rangle})=\exp(-\frac12\sum_na_n^2x_n^2)$ by the dominated
-convergence theorem, and {prf:ref}`thm-mean-and-covariance-gaussian`(2) applies.
+$\exp(-\frac12\sum_{n\leq k}a_n^2x_n^2)$. So the dominated convergence theorem gives
+
+$$
+\mathbb{E}\big(e^{i\langle x,X\rangle}\big)=\exp\Big(-\frac12\sum_na_n^2x_n^2\Big),
+$$
+
+and {prf:ref}`thm-mean-and-covariance-gaussian`(2) applies.
 :::
 
 If all $a_n$ were equal to $1$, then the sequence would be almost surely unbounded. So the independent standard normal variables do not
