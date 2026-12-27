@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17209 | 5371 | 0 | 22580 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17211 | 5371 | 0 | 22582 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -4772,7 +4772,7 @@ group.
 | `Heyting.isRegular_bot` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 61 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.isRegular_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 71 | `thm:regular-boolean` | Mathlib |  |
 | `Heyting.isRegular_of_boolean` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 230 | `thm:boolean-heyting` | Mathlib |  |
-| `Heyting.isRegular_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 63 | `thm:regular-boolean` | Mathlib |  |
+| `Heyting.isRegular_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Regular.lean`, line 63 | `thm:boolean-heyting`, `thm:regular-boolean` | Mathlib |  |
 | `HeytingAlgebra` | Mathlib | class | `Mathlib/Order/Heyting/Basic.lean`, line 112 | `def:heyting-algebra` | Mathlib |  |
 | `HeytingHom` | Mathlib | structure | `Mathlib/Order/Heyting/Hom.lean`, line 41 | `def:heyting-homomorphism` | Mathlib |  |
 | `HeytingHomClass` | Mathlib | class | `Mathlib/Order/Heyting/Hom.lean`, line 69 | `def:heyting-homomorphism` | Mathlib |  |
@@ -15333,6 +15333,7 @@ group.
 | `compl_sup_compl_le` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 690 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_sup_le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 556 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 641 | `prop:pseudocomplement-rules` | Mathlib |  |
+| `compl_unique` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 621 | `thm:boolean-heyting` | Mathlib |  |
 | `completeBipartiteGraph` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 155 | `def:bipartite-graph` | Mathlib |  |
 | `completeSpace_coe_iff_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 317 | `def:cauchy-sequence`, `thm:complete-uniform-criteria` | Mathlib |  |
 | `completeSpace_extension` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 333 | `prop:complete-uniform-permanence` | Mathlib |  |
@@ -16185,6 +16186,7 @@ group.
 | `isCompact_setOfPred_finiteMeasure_mass_le_compl_isCompact_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Prokhorov.lean`, line 359 | `thm:compact-sets-of-measures` | Mathlib |  |
 | `isCompact_setOfPred_probabilityMeasure_mass_eq_compl_isCompact_le` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Prokhorov.lean`, line 528 | `thm:compact-sets-of-measures` | Mathlib |  |
 | `isCompact_univ_pi` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1174 | `thm:tychonoff` | Mathlib |  |
+| `isCompl_compl` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 425 | `thm:boolean-heyting` | Mathlib |  |
 | `isComplete_iff_clusterPt` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 323 | `thm:complete-uniform-criteria` | Mathlib |  |
 | `isComplete_iff_ultrafilter'` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 335 | `thm:complete-uniform-criteria` | Mathlib |  |
 | `isConjRoot_iff_exists_algEquiv` | Mathlib | theorem | `Mathlib/FieldTheory/Minpoly/IsConjRoot.lean`, line 197 | `cor:conjugate-elements` | Mathlib |  |

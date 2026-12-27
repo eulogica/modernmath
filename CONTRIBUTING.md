@@ -130,6 +130,34 @@ To change the codes of a page, change that line. A new page needs its line befor
 build passes. [AGENTS.md](AGENTS.md) ("The tree of ModernMath") gives the full
 specification and the programs that write the dropdown.
 
+### The pages of areas, sub-areas and subjects
+
+Every area, sub-area and subject of MSC2020 has a page at `https://modernmath.com/msc/<code>/`,
+and all of them have the same layout: what the class is, the pages to start with, what the class
+holds, each item in a bar that unfolds, and the cross-references of MSC2020. Examples are the area
+[46-XX](https://modernmath.com/msc/46-XX/), the sub-area
+[03Cxx](https://modernmath.com/msc/03Cxx/) and the subject
+[03C07](https://modernmath.com/msc/03C07/). The build writes these pages. If you add a page, or
+change what one treats, look at three things in the same pull request:
+
+* **the guide of its sub-area**, in `msc/guides/<NN>.yaml`, where `<NN>` is the two digits of the
+  area. It says in one to three short paragraphs what the sub-area is, with links to its pages.
+  From six pages on, it also lists the pages to start with. If the page is the first of its sub-area, the
+  guide still begins "This sub-area is for ...": write a new one that names the page. The guide says only what the
+  pages that it names state;
+* **the line of its sub-area in the introduction of the area**, in both versions
+  (`latex/entries/<area>/00-about.tex` and `myst/<area>/index.md`):
+  `* [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): theories and their models, ...`. The
+  page of the area shows it under the sub-area. It names the topics of the sub-area in a line or two,
+  and does not list single pages;
+* **the opening of the page**: its first sentences and its named theorems are what the page of
+  its subject shows of it, so they must make sense alone.
+
+To see the result, run `python3 msc/tools/pages.py _site`, then
+`python3 -m http.server -d _site`, and open <http://localhost:8000/msc/03Cxx/>.
+[AGENTS.md](AGENTS.md) ("The pages of areas, sub-areas and subjects") gives the full
+specification, with the fields of a guide and the form of an introduction.
+
 ## Proposing a change
 
 ### Small corrections, in the browser
@@ -150,7 +178,8 @@ git clone https://github.com/eulogica/modernmath.git
 cd modernmath
 git switch -c my-change          # one branch per topic
 # edit latex/entries/<area>/, myst/<area>/ and references/*.bib
-# (and, for a new entry, add its line to msc/entries.tsv)
+# (and, for a new page, add its line to msc/entries.tsv and see to the guide of its
+# sub-area in msc/guides/)
 python3 latex/tools/check_myst.py   # LaTeX outside formulas, text drawn into a list, and [ or * after \\ in formulas
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
 (cd myst && ./build.sh)          # quick check of the MyST files with Sphinx

@@ -6,19 +6,23 @@ description: "Lie algebras: ideals and modules, solvable and semisimple Lie alge
 # Nonassociative rings and algebras
 
 This area of [ModernMath](#sec-modernmath) is the area 17-XX of MSC2020, the Mathematics
-Subject Classification. Its pages treat Lie algebras over fields and over commutative rings, and root systems with their Weyl groups. Permanent
-tags assigned in this area begin with Q.
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/17-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Q.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/17-XX/) shows the area with its
-sub-areas and subjects. *17Bxx Lie algebras and Lie superalgebras* treats [Lie algebras
-with their ideals,
-modules, and derivations](#sec-lie-algebras), [solvable and nilpotent Lie algebras with
-Engel's theorem and Lie's theorem](#sec-solvable-lie-algebras), [the Killing form, Cartan's criteria,
-and semisimple Lie algebras](#sec-semisimple-lie-algebras), [universal enveloping algebras
-with the Poincaré–Birkhoff–Witt theorem](#sec-enveloping-algebras-lie), and then [root systems and their Weyl
-groups](#sec-root-systems-weyl-groups), [bases and positive roots](#sec-bases-of-root-systems), and [Cartan matrices and irreducible
-root systems](#sec-cartan-matrices-root-systems).
+* [17Axx General nonassociative rings](https://modernmath.com/msc/17Axx/):
+  power-associative, flexible, and Leibniz algebras, division and composition algebras,
+  free algebras, superalgebras, and algebras with ternary and other operations.
+* [17Bxx Lie algebras and Lie superalgebras](https://modernmath.com/msc/17Bxx/): Lie
+  algebras with their ideals, modules, and derivations, solvable and nilpotent Lie
+  algebras, the Killing form and semisimple Lie algebras, universal enveloping algebras,
+  and root systems with their Weyl groups, bases, and Cartan matrices.
+* [17Cxx Jordan algebras (algebras, triples and pairs)](https://modernmath.com/msc/17Cxx/):
+  identities, structure theory, simple and semisimple algebras, exceptional structures,
+  and applications.
+* [17Dxx Other nonassociative rings and algebras](https://modernmath.com/msc/17Dxx/):
+  other nonassociative rings and algebras, among them alternative and Mal'tsev algebras.
 
 A module over a Lie algebra is a module over its universal enveloping algebra, which is an associative
 algebra. So the pages use the area [Associative rings and algebras](#sec-about-associative-rings), above all [simple modules](#sec-semisimple-modules)

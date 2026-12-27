@@ -5,154 +5,44 @@ description: "General topology, including topological spaces, filters, subspaces
 (sec-about-general-topology)=
 # General topology
 
-This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat topological spaces, limits
-and cluster points of filters, the comparison of topologies, derived sets and discrete subsets, subspaces, products, sums and quotient spaces,
-gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, local
-homeomorphisms, separated maps, extension by continuity, bases, the countability
-axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
-Urysohn's lemma and Tietze's theorem, compact, countably compact, and sequentially
-compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-compact, and
-paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
-Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
-connected components, totally disconnected and locally connected spaces, path-connected
-spaces, locally constant maps, irreducible, sober, and Noetherian spaces, constructible sets, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, spectral spaces, zero-dimensional
-and extremally disconnected spaces, the small inductive dimension, indecomposable and chainable continua, the pseudo-arc, scattered spaces, metric spaces, bounded sets, proper, complete, and
-compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
-thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
-topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, uniform spaces
-and their completions, uniform convergence, equicontinuity and the Arzelà–Ascoli theorem, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, functions with locally finite support, set-valued maps and continuous selections, Baire
-category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
-reducibility, perfect sets and the Cantor set, Baire category and automatic
-continuity for Polish groups, and the topology of operator images. Permanent tags assigned
-in this area begin with J; items that already had a tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/54-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with J; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/54-XX/) shows the area with
-its sub-areas and subjects. *54Axx Generalities in topology* treats
-[topological spaces](#sec-topological-spaces): open and closed sets,
-neighbourhoods, interiors, closures, frontiers, and dense sets;
-[limits and cluster points of filters](#sec-filter-convergence), with the
-description of closures by ultrafilters; the
-[comparison of topologies](#sec-comparison-of-topologies): generated topologies and
-the complete lattice of the topologies on a set;
-[derived sets, discrete subsets, and codiscrete sets](#sec-derived-sets); and
-[uniform and locally uniform convergence of maps](#sec-uniform-convergence), with Dini's theorem. *54Bxx Basic constructions in
-general topology* treats [subspaces and embeddings](#sec-subspaces), with locally
-closed sets; [products and sums](#sec-products-and-sums);
-[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps;
-[coherent topologies, open covers, and gluing](#sec-gluing); and the Vietoris topology on spaces
-of compact sets ([](#sec-vietoris-topology)). *54Cxx Maps and general types of topological
-spaces defined by maps* treats [continuous maps](#sec-continuous-maps): the criteria for
-continuity, continuity relative to a set and pasting, and initial and final topologies;
-[homeomorphisms, open maps, and closed maps](#sec-open-closed-maps), with open and closed
-embeddings; [strict maps](#sec-strict-maps);
-[partial and local homeomorphisms](#sec-local-homeomorphisms);
-[separated and locally injective maps](#sec-separated-maps);
-[dense embeddings and extension by continuity](#sec-dense-embeddings);
-[proper maps](#sec-proper-maps); and spaces of maps: the
-[uniformities of uniform, compact, and pointwise convergence](#sec-function-space-uniformities),
-[equicontinuous sets of maps](#sec-equicontinuity), the
-[Arzelà–Ascoli theorem](#sec-arzela-ascoli), the
-[compact-open topology](#sec-compact-open-topology), the
-[exponential law](#sec-exponential-law),
-[bounded continuous maps and maps vanishing at infinity](#sec-bounded-continuous-maps), the
-[Stone–Weierstrass theorem](#sec-stone-weierstrass), and the
-[ideals of algebras of continuous functions](#sec-ideals-continuous-functions);
-[semicontinuous functions](#sec-semicontinuous-functions);
-[functions with locally finite support](#sec-locally-finite-support), such as divisors; and
-[set-valued maps](#sec-set-valued-maps), with Michael's selection theorem. *54Dxx Fairly general properties of topological spaces* treats
-[bases, first and second countable spaces, and separable spaces](#sec-bases-countability);
-[sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences converging to
-cluster points; [Lindelöf spaces](#sec-lindelof-spaces), with Lindelöf's theorem; the separation
-axioms:
-[inseparable points, $T_0$ and $T_1$ spaces, and the separation quotient](#sec-t0-t1-spaces),
-[Hausdorff spaces](#sec-hausdorff-spaces),
-[regular and completely regular spaces](#sec-regular-spaces),
-[normal, completely normal, and perfectly normal spaces](#sec-normal-spaces), and
-[Urysohn's lemma, Tietze's extension theorem, and the shrinking lemma](#sec-urysohn-tietze); and
-compactness: [compact spaces and Alexander's subbase theorem](#sec-compact-spaces),
-[products of compact spaces](#sec-products-of-compact-spaces), with Tychonoff's theorem,
-[compact sets in Hausdorff and regular spaces](#sec-compact-hausdorff-spaces),
-[countably compact and sequentially compact spaces](#sec-countably-compact-spaces),
-[locally compact spaces](#sec-locally-compact-spaces),
-[$\sigma$-compact spaces and exhaustions by compact sets](#sec-sigma-compact-spaces),
-[locally finite families and paracompact spaces](#sec-paracompact-spaces),
-[partitions of unity](#sec-partitions-of-unity),
-[compactly generated spaces and $k$-spaces](#sec-compactly-generated-spaces), the
-[one-point compactification](#sec-one-point-compactification),
-[spaces of ultrafilters](#sec-ultrafilter-spaces), and the
-[Stone–Čech compactification](#sec-stone-cech-compactification); and connectedness:
-[connected spaces](#sec-connected-spaces),
-[connected components and quasi-components](#sec-connected-components),
-[totally disconnected spaces](#sec-totally-disconnected-spaces),
-[locally connected spaces](#sec-locally-connected-spaces),
-[path-connected spaces](#sec-path-connected-spaces), and
-[locally constant maps and discrete quotients](#sec-locally-constant-maps); and spaces that are
-usually not Hausdorff spaces:
-[irreducible spaces and irreducible components](#sec-irreducible-spaces),
-[sober spaces and Jacobson spaces](#sec-sober-spaces),
-[Noetherian spaces and the Krull dimension](#sec-noetherian-spaces), and
-[quasi-separated spaces and constructible sets](#sec-constructible-sets).
-*54Exx Topological spaces with richer structures* treats
-[metric and pseudometric spaces](#sec-metric-spaces), with Stone's theorem that they are
-paracompact; [bounded sets and proper spaces](#sec-bounded-sets-proper-spaces);
-[complete metric spaces](#sec-complete-metric-spaces), with Cantor's intersection theorem;
-[totally bounded sets and compact metric spaces](#sec-compact-metric-spaces), with Lebesgue
-numbers; [Lipschitz and bi-Lipschitz maps](#sec-lipschitz-maps), with the extension of
-Lipschitz functions; [isometries, dilations, and similarities](#sec-isometries);
-[ultrametric spaces](#sec-ultrametric-spaces);
-[completions of metric spaces](#sec-metric-completion);
-[thickenings of sets](#sec-thickenings);
-[covering and packing numbers](#sec-covering-numbers);
-[Hölder maps and snowflakes](#sec-holder-maps);
-[the Hausdorff distance of sets](#sec-hausdorff-distance);
-[gluings, sums, and direct limits of metric spaces](#sec-gluing-metric-spaces);
-[the Gromov–Hausdorff distance](#sec-gromov-hausdorff);
-[metrizable spaces](#sec-metrizable-spaces), with Urysohn's metrisation theorem and the
-metrisation of uniformities; [uniform spaces](#sec-uniform-spaces), [complete
-and totally bounded uniform spaces](#sec-complete-uniform-spaces), [completions
-of uniform spaces](#sec-uniform-completion), [compact uniform spaces, and
-uniformisable spaces](#sec-compact-uniform-spaces), with the Heine–Cantor
-theorem, and [non-Archimedean uniformities](#sec-non-archimedean-uniformities);
-[Baire category](#sec-baire-category): $G_\delta$ sets,
-nowhere dense, meagre, and comeagre sets, and Baire spaces, with the second Baire
-theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
-metric of first differences on products of discrete spaces, retractions onto
-their closed sets, metrics on countable products, and trees and their bodies;
-[Polish spaces](#sec-polish-spaces), with the Baire category
-theorem; [completely metrizable spaces](#sec-completely-metrizable-spaces); and the
-[classification of compact metrizable spaces](#sec-compact-metrizable-classification),
-where homeomorphism is a complete orbit equivalence relation. *54Fxx Special properties of
-topological spaces* treats [linearly ordered spaces and their subspaces](#sec-order-topology),
-[topological spaces with a closed order](#sec-closed-orders),
-[compactness and connectedness of linearly ordered spaces](#sec-complete-linear-orders), with the
-intermediate value theorem, [monotone maps and limits](#sec-monotone-maps), the
-[upper and lower topologies of preordered sets](#sec-topologies-preordered-sets), the
-[Scott and Lawson topologies](#sec-scott-lawson-topologies),
-[Priestley spaces and the representation of distributive lattices](#sec-priestley-spaces),
-[Alexandrov-discrete spaces](#sec-alexandrov-discrete-spaces), which correspond to preordered sets,
-[zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
-partitions of compact ones into clopen sets, the
-[small inductive dimension](#sec-small-inductive-dimension), and continua:
-[indecomposable continua](#sec-indecomposable-continua) and their composants,
-[chainable continua](#sec-chainable-continua), which are inverse limits of intervals,
-[hereditarily indecomposable continua](#sec-hereditarily-indecomposable-continua), and
-[the pseudo-arc](#sec-pseudo-arc), with its uniqueness and homogeneity. *54Gxx Peculiar topological spaces* treats
-[extremally disconnected spaces](#sec-extremally-disconnected-spaces), which among the
-compact Hausdorff spaces are the projective ones, and
-[scattered spaces with the Cantor–Bendixson derivatives](#sec-cantor-bendixson). *54Hxx Connections of general topology with other structures,
-applications* treats [perfect sets](#sec-perfect-sets), with the
-Cantor–Bendixson theorem, the embedding of the Cantor space into nonempty perfect
-complete metric spaces, the ternary Cantor set, and the Hausdorff–Alexandroff theorem;
-[Baire category and automatic continuity](#sec-automatic-continuity) for
-Polish groups, with the open mapping theorem for Polish groups; the
-[topology of operator images](#sec-operator-image-topology): their absolute Borel classes,
-$Z$-sets, strong universality, and absorbing spaces, with universal operator images of $\ell^1$
-in every additive class; contractions of metric spaces ([](#sec-contracting-maps)), with
-Banach's fixed-point theorem; [topological lattices](#sec-topological-lattices), with the
-completeness of the compact Hausdorff ones; and [spectral spaces](#sec-spectral-spaces), which
-correspond to bounded distributive lattices and to Priestley spaces.
+* [54Axx Generalities in topology](https://modernmath.com/msc/54Axx/): topological
+  spaces and derived sets, the comparison of topologies, the convergence of filters, and
+  uniform convergence.
+* [54Bxx Basic constructions in general topology](https://modernmath.com/msc/54Bxx/):
+  subspaces, products and sums, quotient spaces, coherent topologies and gluing, and the
+  Vietoris topology on sets of subsets.
+* [54Cxx Maps and general types of topological spaces defined by maps](https://modernmath.com/msc/54Cxx/):
+  continuous, open, closed, strict, and proper maps, local homeomorphisms, the extension
+  of maps from dense subspaces, semicontinuous functions, function spaces with the
+  Arzelà–Ascoli theorem and the compact-open topology, the Stone–Weierstrass theorem,
+  and set-valued maps.
+* [54Dxx Fairly general properties of topological spaces](https://modernmath.com/msc/54Dxx/):
+  connected and locally connected spaces, the separation axioms with Urysohn's lemma and
+  Tietze's theorem, Lindelöf and paracompact spaces, compact and locally compact spaces
+  with Tychonoff's theorem, compactifications, compactly generated and sequential
+  spaces, countability axioms, and spaces of ultrafilters.
+* [54Exx Topological spaces with richer structures](https://modernmath.com/msc/54Exx/):
+  uniform spaces with their completions, metric spaces with their maps, compact and
+  complete metric spaces, the Hausdorff and the Gromov–Hausdorff distance, metrizable
+  and Polish spaces, and Baire category.
+* [54Fxx Special properties of topological spaces](https://modernmath.com/msc/54Fxx/):
+  order topologies, closed orders, monotone maps, topologies on preordered sets with the
+  Scott and Lawson topologies, Priestley spaces, chainable and indecomposable continua
+  with the pseudo-arc, and zero-dimensional spaces with the small inductive dimension.
+* [54Gxx Peculiar topological spaces](https://modernmath.com/msc/54Gxx/): extremally
+  disconnected spaces, and scattered spaces with the Cantor–Bendixson derivatives.
+* [54Hxx Connections of general topology with other structures, applications](https://modernmath.com/msc/54Hxx/):
+  perfect sets and the Cantor set, the topology of operator images, spectral spaces,
+  automatic continuity for Polish groups, topological lattices, and Banach's fixed-point
+  theorem.
+* [54Jxx Nonstandard topology](https://modernmath.com/msc/54Jxx/).
 
 The pages on convergence and compactness use the
 [filters and ultrafilters](#sec-ultraproducts-compactness) of the area Mathematical logic and

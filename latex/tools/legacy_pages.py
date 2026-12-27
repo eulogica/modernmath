@@ -363,6 +363,7 @@ wikis now name the same items in the LaTeX version.</p>
 <li><a href="/">The front page</a>, with the areas of ModernMath</li>
 <li><a href="/latex/">The LaTeX version</a>, and <a href="/latex/tags.html">the list of all tags</a>, where a tag can be looked up</li>
 <li><a href="/proof-tree/">The interactive proof tree</a></li>
+<li><a href="/privacy/">Privacy</a></li>
 </ul>
 <script>document.getElementById("address").textContent=location.pathname</script>
 </body></html>

@@ -1,0 +1,33 @@
+# The reading guides of the area 80-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+80-XX:
+  title: Classical thermodynamics, heat transfer
+  topics: thermodynamics, heat transfer, and combustion
+  description: >-
+    Classical thermodynamics and heat transfer: heat flow, radiation, phase changes, and
+    combustion: the area 80-XX of MSC2020.
+  about:
+    - >-
+      This area is for heat: the foundations of thermodynamics, heat transfer by diffusion,
+      convection, and radiation, phase changes, combustion and chemical reactions, and the
+      methods for these problems.
+80Axx:
+  title: Thermodynamics and heat transfer
+  topics: MSC2020 subjects
+  description: >-
+    Thermodynamics and heat transfer: the sub-area 80Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for thermodynamics and heat transfer in general: foundations, continua,
+      diffusive, convective, and radiative transfer, Stefan problems, inverse problems,
+      combustion, and chemical kinetics.
+80Mxx:
+  title: Basic methods in thermodynamics and heat transfer
+  topics: MSC2020 subjects
+  description: >-
+    Basic methods in thermodynamics and heat transfer: the sub-area 80Mxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for methods in thermodynamics and heat transfer: finite elements,
+      volumes, and differences, boundary elements, spectral, variational, and Monte Carlo
+      methods, asymptotic analysis, homogenization, and optimization.

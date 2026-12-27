@@ -1,0 +1,95 @@
+# The reading guides of the area 17-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+17-XX:
+  title: Nonassociative rings and algebras
+  topics: Lie algebras and root systems
+  description: >-
+    Nonassociative algebras in ModernMath: Lie algebras, semisimple Lie algebras, enveloping
+    algebras, and root systems with their Weyl groups.
+  about:
+    - >-
+      The algebras of this area have a product that need not be associative. In a
+      [Lie algebra](17-nonassociative-rings/01-lie-algebras) the product is a bracket
+      \([x,y]\) with \([x,x]=0\) that satisfies the Jacobi identity; the model is the
+      commutator \(xy-yx\) of an associative algebra.
+    - >-
+      A [root system](17-nonassociative-rings/05-root-systems) is a finite set of vectors with
+      a reflection for each of its elements. The reflections generate a finite group, the Weyl
+      group, and the [Cartan matrix](17-nonassociative-rings/07-cartan-matrices) of a root
+      system records its geometry.
+17Axx:
+  title: General nonassociative rings
+  topics: MSC2020 subjects
+  description: >-
+    General nonassociative rings: the sub-area 17Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonassociative algebras in general: power-associative, flexible,
+      and Leibniz algebras, division and composition algebras, free algebras, superalgebras,
+      and algebras with ternary and other operations.
+17Bxx:
+  title: Lie algebras and Lie superalgebras
+  topics: Lie algebras, root systems, and Weyl groups
+  description: >-
+    Lie algebras: ideals and modules, Engel's and Lie's theorems, the Killing form, enveloping
+    algebras, and root systems, and where to start.
+  about:
+    - >-
+      A [Lie algebra](17-nonassociative-rings/01-lie-algebras) is a module over a commutative
+      ring with a bracket. The
+      [Killing form](17-nonassociative-rings/03-killing-form-and-semisimple-lie-algebras) of a
+      finite-dimensional Lie algebra over a field is a symmetric bilinear form, and over a
+      field of characteristic zero it is nondegenerate exactly when the algebra is semisimple.
+      A module over a Lie algebra is the same as a module over its
+      [universal enveloping algebra](17-nonassociative-rings/04-universal-enveloping-algebras),
+      which is associative.
+    - >-
+      [Root systems](17-nonassociative-rings/05-root-systems) are studied here on their own:
+      the pages about them do not depend on those about Lie algebras. A
+      [base](17-nonassociative-rings/06-bases-of-root-systems) divides the roots into positive
+      and negative ones.
+  start:
+    - heading: Lie algebras
+      entries:
+        - entry: 17-nonassociative-rings/01-lie-algebras
+          text: Lie algebras
+          about: The bracket, ideals, modules, and derivations.
+        - entry: 17-nonassociative-rings/02-solvable-and-nilpotent-lie-algebras
+          text: Solvable and nilpotent Lie algebras
+          about: Engel's theorem and Lie's theorem.
+        - entry: 17-nonassociative-rings/03-killing-form-and-semisimple-lie-algebras
+          text: The Killing form
+          about: Cartan's criteria, and semisimple Lie algebras.
+        - entry: 17-nonassociative-rings/04-universal-enveloping-algebras
+          text: Universal enveloping algebras
+          about: The associative algebra of a Lie algebra, and the Poincaré–Birkhoff–Witt theorem.
+    - heading: Root systems
+      entries:
+        - entry: 17-nonassociative-rings/05-root-systems
+          text: Root systems and Weyl groups
+          about: Finite sets of vectors with their reflections.
+        - entry: 17-nonassociative-rings/06-bases-of-root-systems
+          text: Bases of root systems
+          about: Positive roots and simple reflections.
+        - entry: 17-nonassociative-rings/07-cartan-matrices
+          text: Cartan matrices
+          about: Root systems given by matrices of integers.
+17Cxx:
+  title: Jordan algebras (algebras, triples and pairs)
+  topics: MSC2020 subjects
+  description: >-
+    Jordan algebras (algebras, triples and pairs): the sub-area 17Cxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for Jordan algebras, triples, and pairs: identities, structure theory,
+      simple and semisimple algebras, exceptional structures, and applications.
+17Dxx:
+  title: Other nonassociative rings and algebras
+  topics: MSC2020 subjects
+  description: >-
+    Other nonassociative rings and algebras, among them alternative and Mal'tsev algebras: the
+    sub-area 17Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for other nonassociative rings and algebras, among them alternative and
+      Mal'tsev algebras.

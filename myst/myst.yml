@@ -193,6 +193,8 @@ site:
           url: https://modernmath.com/atlas/
     - title: LaTeX version
       url: https://modernmath.com/latex/
+    - title: Privacy
+      url: https://modernmath.com/privacy/
   options:
     # Each part is a folder: modernmath.com/<part>/<entry>.
     folders: true
