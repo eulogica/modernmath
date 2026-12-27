@@ -5,16 +5,64 @@ description: "Several complex variables: holomorphic functions on open subsets o
 (sec-about-several-complex-variables)=
 # Several complex variables and analytic spaces
 
-This area of [ModernMath](#sec-modernmath) is the area 32-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat holomorphic functions of $n$ complex variables. Permanent tags
-assigned in this area begin with Z1.
+This area of [ModernMath](#sec-modernmath) is the area 32-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/32-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z1.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/32-XX/) shows the area with its
-sub-areas and subjects.
-*32Axx Holomorphic functions of several complex variables* treats [the basic properties of these
-functions, and the theorems on extension that have no counterpart for one
-variable](#sec-holomorphic-functions-several-variables).
+* [32Axx Holomorphic functions of several complex variables](https://modernmath.com/msc/32Axx/):
+  holomorphic functions of several complex variables.
+* [32Bxx Local analytic geometry](https://modernmath.com/msc/32Bxx/): analytic algebras
+  and preparation theorems, germs of analytic sets, and semi-analytic and subanalytic
+  sets.
+* [32Cxx Analytic spaces](https://modernmath.com/msc/32Cxx/): real-analytic and complex
+  spaces, their topology and embeddings, analytic subsets, currents, analytic sheaves
+  and their cohomology, and $D$-modules.
+* [32Dxx Analytic continuation](https://modernmath.com/msc/32Dxx/): domains and
+  envelopes of holomorphy, removable singularities, and Riemann domains.
+* [32Exx Holomorphic convexity](https://modernmath.com/msc/32Exx/): Stein spaces,
+  polynomial and rational convexity, approximation and interpolation, and the Levi
+  problem.
+* [32Fxx Geometric convexity in several complex variables](https://modernmath.com/msc/32Fxx/):
+  $q$-convexity, finite-type conditions, consequences of convexity, and invariant
+  metrics.
+* [32Gxx Deformations of analytic structures](https://modernmath.com/msc/32Gxx/):
+  deformations of complex structures, bundles, and submanifolds, moduli of Riemann
+  surfaces and Teichmüller theory, and the variation of Hodge structures.
+* [32Hxx Holomorphic mappings and correspondences](https://modernmath.com/msc/32Hxx/):
+  embeddings, meromorphic mappings, Picard-type theorems, value distribution, proper
+  mappings, boundary regularity, and iteration.
+* [32Jxx Compact analytic spaces](https://modernmath.com/msc/32Jxx/): compactifications,
+  compact complex surfaces and manifolds of higher dimension, and compact Kähler
+  manifolds.
+* [32Kxx Generalizations of analytic spaces](https://modernmath.com/msc/32Kxx/): Banach
+  analytic manifolds, formal and graded complex spaces, and holomorphic maps in infinite
+  dimensions.
+* [32Lxx Holomorphic fiber spaces](https://modernmath.com/msc/32Lxx/): holomorphic
+  bundles and the cohomology of their sections, vanishing theorems, and twistor theory.
+* [32Mxx Complex spaces with a group of automorphisms](https://modernmath.com/msc/32Mxx/):
+  complex Lie groups, homogeneous complex manifolds, symmetric domains, automorphisms of
+  $\mathbb{C}^n$, and holomorphic foliations.
+* [32Nxx Automorphic functions](https://modernmath.com/msc/32Nxx/): automorphic
+  functions and automorphic forms in several complex variables.
+* [32Pxx Non-Archimedean analysis](https://modernmath.com/msc/32Pxx/): non-Archimedean
+  analysis in several variables.
+* [32Qxx Complex manifolds](https://modernmath.com/msc/32Qxx/): curvature, Kähler,
+  Calabi–Yau, and Stein manifolds, uniformization, embeddings, hyperbolicity, Oka
+  manifolds, almost complex manifolds, and pseudoholomorphic curves.
+* [32Sxx Complex singularities](https://modernmath.com/msc/32Sxx/): invariants,
+  equisingularity, deformations, resolution, mixed Hodge theory, monodromy, topology,
+  and Milnor fibrations.
+* [32Txx Pseudoconvex domains](https://modernmath.com/msc/32Txx/): strongly pseudoconvex
+  and finite-type domains, worm domains, exhaustion functions, and peak functions.
+* [32Uxx Pluripotential theory](https://modernmath.com/msc/32Uxx/): plurisubharmonic
+  functions, capacities, Lelong numbers, extremal functions, and currents.
+* [32Vxx CR manifolds](https://modernmath.com/msc/32Vxx/): CR structures and functions,
+  boundaries of domains, analysis, extension, and embeddings.
+* [32Wxx Differential operators in several variables](https://modernmath.com/msc/32Wxx/):
+  the operators $\overline\partial$ and $\overline\partial_b$, complex Monge–Ampère
+  operators, pseudodifferential operators, and heat kernels.
 
 The area rests on the area [Functions of a complex variable](#sec-about-complex-variable), and in
 particular on the pages on [holomorphic functions](#sec-holomorphic-functions) and on [Cauchy's

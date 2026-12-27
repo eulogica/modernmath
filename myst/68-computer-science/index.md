@@ -5,15 +5,40 @@ description: "Computer science, the area 68-XX of MSC2020 in ModernMath: quantum
 (sec-about-computer-science)=
 # Computer science
 
-This area of [ModernMath](#sec-modernmath) is the area 68-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZF.
+This area of [ModernMath](#sec-modernmath) is the area 68-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/68-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZF.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/68-XX/) shows the area with
-its sub-areas and subjects.
+* [68Mxx Computer system organization](https://modernmath.com/msc/68Mxx/): architecture,
+  networks and protocols, distributed systems, fault tolerance, performance, and
+  security.
+* [68Nxx Theory of software](https://modernmath.com/msc/68Nxx/): programming languages,
+  logic and functional programming, compilers, operating systems, and software
+  engineering.
+* [68Pxx Theory of data](https://modernmath.com/msc/68Pxx/): data structures, searching
+  and sorting, databases, information retrieval, encryption, privacy, and coding.
+* [68Qxx Theory of computing](https://modernmath.com/msc/68Qxx/): quantum query models
+  for Boolean functions, with successive and with parallel queries, and the number of
+  queries needed at small error.
+* [68Rxx Discrete mathematics in relation to computer science](https://modernmath.com/msc/68Rxx/):
+  combinatorics, satisfiability, graphs, metric embeddings, and combinatorics on words.
+* [68Txx Artificial intelligence](https://modernmath.com/msc/68Txx/): learning, neural
+  networks, pattern recognition, problem solving, knowledge representation, reasoning
+  under uncertainty, robotics, machine vision, and natural language processing.
+* [68Uxx Computing methodologies and applications](https://modernmath.com/msc/68Uxx/):
+  digital topology, computer graphics, computational geometry, computer-aided design,
+  and the processing of images and texts.
+* [68Vxx Computer science support for mathematical research and practice](https://modernmath.com/msc/68Vxx/):
+  computer-assisted proofs, theorem provers, the formalization of mathematics,
+  mathematical knowledge management, and digital libraries.
+* [68Wxx Algorithms in computer science](https://modernmath.com/msc/68Wxx/): parallel,
+  distributed, randomized, approximation, and online algorithms, symbolic computation,
+  algorithms on strings, and the analysis of algorithms.
 
-A quantum algorithm can query a superposition of input positions. [](#sec-quantum-query-models) compares parallel queries with queries made in succession. [](#sec-quantum-query-complexity) asks how the number of queries needed for the hardest Boolean function changes as the allowed error decreases.
+The folders and files of Mathlib on these
+subjects are listed at the foot of the page.
 
 ```{toctree}
 :maxdepth: 1

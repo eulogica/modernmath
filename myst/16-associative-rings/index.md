@@ -1,62 +1,56 @@
 ---
-description: "Noncommutative algebra and associative rings, including modules and their rank, radicals, simple algebras, rings of fractions, group rings, and semirings."
+description: "Noncommutative algebra and associative rings, including modules and their rank, radicals, simple algebras, rings of fractions, free products of algebras, group rings, and semirings."
 ---
 
 (sec-about-associative-rings)=
 # Associative rings and algebras
 
-This area of [ModernMath](#sec-modernmath) is the area 16-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat noncommutative rings and
-their modules: the structure of semisimple rings, von Neumann regular rings,
-division rings, and central simple algebras, the Jacobson radical and primitive
-rings, chain conditions and rings of fractions, group rings and topological
-rings, and two generalisations of rings, near-rings and semirings. Permanent
-tags assigned in this area begin with C; items that already had a tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 16-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/16-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with C; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/16-XX/) shows the area with its
-sub-areas and subjects. *16Dxx Modules, bimodules and ideals in associative algebras*
-treats [quotient modules, projections, and complements](#sec-quotient-modules-and-projections),
-and [the invariant basis number, the rank conditions, and the rank of a
-module](#sec-invariant-basis-number), runs from
-[simple and semisimple modules and Schur's lemma](#sec-semisimple-modules) to
-[semisimple rings and the Wedderburn–Artin theorem](#sec-wedderburn-artin), and proves
-[the Jacobson density theorem](#sec-density). *16Exx Homological methods in associative
-algebras* characterises [regular rings by idempotents and by flatness](#sec-regular-rings),
-treats
-[the lattice of principal right ideals, von Neumann's coordinatisation theorem,
-and rank functions](#sec-principal-right-ideals),
-and treats [unit-regular rings, cancellation, and the separativity
-problem](#sec-unit-regular), and
-[separative exchange rings, with the Extension Theorem](#sec-separative-exchange-rings).
-*16Kxx Division rings and semisimple Artin rings* proves that finite
-[division rings are commutative and determines the
-division algebras over the real numbers](#sec-division-rings),
-the double centraliser theorem and the theory of [maximal subfields](#sec-maximal-subfields),
-and treats
-[central simple algebras, the Skolem–Noether theorem, and the Brauer
-group](#sec-central-simple).
-*16Nxx Radicals and radical properties of associative rings* treats
-[the Jacobson radical and Nakayama's lemma](#sec-jacobson-radical) and
-[prime and primitive rings](#sec-primitive-rings). *16Pxx Chain conditions, growth conditions,
-and other forms of finiteness* treats
-[artinian rings and the Hopkins–Levitzki theorem](#sec-hopkins-levitzki) and
-[Goldie's theorem](#sec-goldie). *16Sxx Associative rings and algebras arising under various
-constructions* treats [group rings and Maschke's theorem](#sec-maschke), and
-[orders and zero divisors in group rings](#sec-group-rings). *16Txx Hopf algebras, quantum groups and related topics* treats [coalgebras](#sec-coalgebras),
-[bialgebras](#sec-bialgebras),
-[Hopf algebras](#sec-hopf-algebras),
-and [group-like elements](#sec-group-like-elements). *16Uxx Conditions on elements*
-treats [Ore localisation](#sec-ore). *16Wxx Associative rings and algebras with additional
-structure* treats [topological rings and modules and their completions](#sec-topological-rings).
-*16Yxx Generalizations* treats
-[near-rings and near-rings of maps on a group, their zero-symmetric and
-constant parts](#sec-near-rings),
-[N-groups and ideals, the simplicity of $M_0(\Gamma)$](#sec-n-groups),
-[distributively generated near-rings](#sec-dg-near-rings),
-[semirings and their conventions, idempotent and cancellative semirings, rings
-of differences](#sec-semirings),
-and [ideals, congruences, and semimodules](#sec-semiring-ideals).
+* [16Bxx General and miscellaneous](https://modernmath.com/msc/16Bxx/): methods of
+  category theory and of logic.
+* [16Dxx Modules, bimodules and ideals in associative algebras](https://modernmath.com/msc/16Dxx/):
+  quotient modules and projections, the invariant basis number, simple and semisimple
+  modules, the Wedderburn–Artin theorem, and the Jacobson density theorem.
+* [16Exx Homological methods in associative algebras](https://modernmath.com/msc/16Exx/):
+  von Neumann regular rings, the lattice of their principal right ideals with von
+  Neumann's coordinatisation theorem, unit-regular rings, and separative exchange rings.
+* [16Gxx Representation theory of associative rings and algebras](https://modernmath.com/msc/16Gxx/):
+  the representation theory of Artinian rings, quivers, partially ordered sets, and
+  orders, representation type, and Auslander–Reiten sequences.
+* [16Hxx Associative algebras and orders](https://modernmath.com/msc/16Hxx/): separable
+  algebras, such as quaternion and Azumaya algebras, and the orders in them.
+* [16Kxx Division rings and semisimple Artin rings](https://modernmath.com/msc/16Kxx/):
+  division rings with Wedderburn's little theorem, maximal subfields and the double
+  centraliser theorem, central simple algebras, and the Brauer group.
+* [16Lxx Local rings and generalizations](https://modernmath.com/msc/16Lxx/):
+  noncommutative local, semilocal, and perfect rings, and quasi-Frobenius rings.
+* [16Nxx Radicals and radical properties of associative rings](https://modernmath.com/msc/16Nxx/):
+  the Jacobson radical with Nakayama's lemma, and prime and primitive rings.
+* [16Pxx Chain conditions, growth conditions, and other forms of finiteness for associative rings and algebras](https://modernmath.com/msc/16Pxx/):
+  Artinian rings with the Hopkins–Levitzki theorem, and Goldie's theorem on rings of
+  quotients.
+* [16Rxx Rings with polynomial identity](https://modernmath.com/msc/16Rxx/): varieties
+  of algebras, rings of matrices over commutative rings, trace rings, and functional and
+  other identities.
+* [16Sxx Associative rings and algebras arising under various constructions](https://modernmath.com/msc/16Sxx/):
+  group rings with Maschke's theorem, orders and zero divisors in group rings, and free
+  algebras and free products of algebras.
+* [16Txx Hopf algebras, quantum groups and related topics](https://modernmath.com/msc/16Txx/):
+  coalgebras, bialgebras, Hopf algebras, and group-like elements.
+* [16Uxx Conditions on elements](https://modernmath.com/msc/16Uxx/): Ore localisation.
+* [16Wxx Associative rings and algebras with additional structure](https://modernmath.com/msc/16Wxx/):
+  topological rings and modules, and their completions.
+* [16Yxx Generalizations](https://modernmath.com/msc/16Yxx/): near-rings with their
+  N-groups and ideals, distributively generated near-rings, and semirings with their
+  ideals, congruences, and semimodules.
+* [16Zxx Computational aspects of associative rings](https://modernmath.com/msc/16Zxx/):
+  computation in associative rings, with Gröbner–Shirshov bases.
 
 The ring and module theory of this area is used in other areas, for instance
 for [Banach algebras](#sec-banach-algebras) and C\*-algebras, in the area

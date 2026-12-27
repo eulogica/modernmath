@@ -1,3 +1,7 @@
+---
+description: "Sobolev functions on a bounded Lipschitz domain extend to the whole space, so the Sobolev inequalities and compact embeddings hold on such domains."
+---
+
 (sec-sobolev-lipschitz-domains)=
 # Sobolev spaces on Lipschitz domains
 

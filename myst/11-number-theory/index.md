@@ -5,54 +5,79 @@ description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime
 (sec-about-number-theory)=
 # Number theory
 
-This area of [ModernMath](#sec-modernmath) is the area 11-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 11Axx Elementary number theory,
-[prime numbers](#sec-prime-numbers) with the factorisation of integers and Bertrand's postulate,
-[congruences and primitive roots](#sec-congruences-primitive-roots), quadratic residues with the law of
-[quadratic reciprocity](#sec-quadratic-reciprocity), [arithmetic functions](#sec-arithmetic-functions), and
-[Dirichlet characters](#sec-dirichlet-characters) with their conductors.
+This area of [ModernMath](#sec-modernmath) is the area 11-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/11-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with M.
 
-In the sub-area 11Bxx Sequences and sets the pages treat sums of sets with
-the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem), sums that are equal to zero with the
-[Erdős–Ginzburg–Ziv theorem](#sec-erdos-ginzburg-ziv-theorem), the [Schnirelmann density](#sec-schnirelmann-density) and
-additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
-[sets without arithmetic progressions](#sec-progression-free-sets) with three terms, with
-[Roth's theorem and the corners theorem](#sec-corners-and-roth-theorem) and with
-[Behrend's construction](#sec-behrend-construction). They also treat sets with few sums or products: the
-[Plünnecke–Ruzsa inequality](#sec-plunnecke-ruzsa-inequality), [small tripling and approximate groups](#sec-approximate-groups),
-the [additive energy](#sec-additive-energy), and [sets of very small doubling](#sec-very-small-doubling). Another page treats
-[subset sums and dissociated sets](#sec-subset-sums), the sets whose subset sums are all different. In the sub-area 11Exx Forms and linear algebraic groups the pages treat
-[sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
-treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
-quadratic field. In the sub-area 11Hxx Geometry of numbers they treat the [points of a lattice in a set of large volume](#sec-lattice-points-convex-sets), with
-Blichfeldt's theorem and Minkowski's theorem.
+* [11Axx Elementary number theory](https://modernmath.com/msc/11Axx/): prime numbers and
+  the factorisation of integers, congruences and primitive roots, quadratic reciprocity,
+  arithmetic functions, and Dirichlet characters.
+* [11Bxx Sequences and sets](https://modernmath.com/msc/11Bxx/): sums of sets with the
+  Cauchy–Davenport theorem and the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density,
+  sets without arithmetic progressions with Roth's theorem and Behrend's construction,
+  and sets of small doubling with the Plünnecke–Ruzsa inequality and approximate groups.
+* [11Cxx Polynomials and matrices](https://modernmath.com/msc/11Cxx/): reciprocal
+  polynomials and the autocorrelations of sequences, the rational conjugacy of integer
+  matrices, and the numbers of integer matrices of bounded size with a given or with a
+  reducible characteristic polynomial.
+* [11Dxx Diophantine equations](https://modernmath.com/msc/11Dxx/): linear, quadratic,
+  cubic, quartic, exponential, and norm form equations, Fermat's equation, Diophantine
+  inequalities, and equations over $p$-adic fields.
+* [11Exx Forms and linear algebraic groups](https://modernmath.com/msc/11Exx/): sums of
+  two and four squares.
+* [11Fxx Discontinuous groups and automorphic forms](https://modernmath.com/msc/11Fxx/):
+  the Bianchi groups, whose elements are given by matrices over the ring of integers of
+  an imaginary quadratic field.
+* [11Gxx Arithmetic algebraic geometry (Diophantine geometry)](https://modernmath.com/msc/11Gxx/):
+  elliptic curves, abelian varieties, curves, and varieties over number fields, local
+  fields, and finite fields, their $L$-functions, modular and Shimura varieties, and
+  heights.
+* [11Hxx Geometry of numbers](https://modernmath.com/msc/11Hxx/): the points of a
+  lattice in a set of large volume, with Blichfeldt's theorem and Minkowski's theorem.
+* [11Jxx Diophantine approximation, transcendental number theory](https://modernmath.com/msc/11Jxx/):
+  the approximation of numbers by rational and by algebraic numbers, continued
+  fractions, irrationality, and transcendence, with linear forms in logarithms and
+  algebraic independence.
+* [11Kxx Probabilistic theory: distribution modulo $1$; metric theory of algorithms](https://modernmath.com/msc/11Kxx/):
+  the distribution of sequences modulo $1$, normal numbers, discrepancy, pseudo-random
+  numbers, the metric theory of continued fractions, and probabilistic number theory.
+* [11Lxx Exponential sums and character sums](https://modernmath.com/msc/11Lxx/): Gauss
+  sums and Jacobi sums, with the Pólya–Vinogradov inequality.
+* [11Mxx Zeta and $L$-functions: analytic theory](https://modernmath.com/msc/11Mxx/):
+  Dirichlet series with their Euler products, and the Riemann zeta function and the
+  Dirichlet $L$-functions with their functional equations.
+* [11Nxx Multiplicative number theory](https://modernmath.com/msc/11Nxx/): Dirichlet's
+  theorem on prime numbers in arithmetic progressions.
+* [11Pxx Additive number theory; partitions](https://modernmath.com/msc/11Pxx/): the
+  representation of integers as sums of powers, of primes, and of elements of a given
+  set, and the arithmetic of partitions of integers.
+* [11Rxx Algebraic number theory: global fields](https://modernmath.com/msc/11Rxx/):
+  number fields: trace, norm, and discriminant, rings of integers, infinite places, the
+  finiteness of the class number, Dirichlet's unit theorem, and the irreducibility of
+  random polynomials with coefficients $\pm1$.
+* [11Sxx Algebraic number theory: local fields](https://modernmath.com/msc/11Sxx/):
+  ramification, extensions, Galois groups and their cohomology, class field theory, zeta
+  functions, $K$-theory, and $p$-adic integration.
+* [11Txx Finite fields and commutative rings (number-theoretic aspects)](https://modernmath.com/msc/11Txx/):
+  polynomials over them, exponential and character sums, cyclotomy, and applications to
+  codes and cryptography.
+* [11Uxx Connections of number theory and logic](https://modernmath.com/msc/11Uxx/):
+  decidability, ultraproducts, model theory, and nonstandard arithmetic.
+* [11Yxx Computational number theory](https://modernmath.com/msc/11Yxx/): factorization,
+  primality, algorithms, and the calculation of integer sequences, constants, and
+  tables.
+* [11Zxx Miscellaneous applications of number theory](https://modernmath.com/msc/11Zxx/):
+  applications of number theory that have no place in the other sub-areas.
 
-In the sub-area 11Lxx Exponential sums and character sums the pages treat [Gauss sums and Jacobi sums](#sec-gauss-sums), with the
-Pólya–Vinogradov inequality. In the sub-area 11Mxx Zeta and $L$-functions: analytic theory they treat
-[Dirichlet series](#sec-dirichlet-series), with Euler products for multiplicative coefficients, and the
-[Riemann zeta function and the Dirichlet $L$-functions](#sec-riemann-zeta-dirichlet-l-functions) with their functional equations. In the
-sub-area 11Nxx Multiplicative number theory they treat Dirichlet's theorem on
-[prime numbers in arithmetic progressions](#sec-primes-arithmetic-progressions).
-
-In the sub-area 11Rxx Algebraic number theory: global fields the pages treat number fields, that is, the finite extensions of the
-field of rational numbers. They begin with the
-[trace, the norm, and the discriminant](#sec-trace-norm-discriminant-field-extension) of a finite extension of fields. Then they treat the
-[ring of integers](#sec-ring-of-integers-number-field) of a number field with its integral bases, the
-[infinite places](#sec-infinite-places-number-field), the norm of an ideal and the finiteness of the
-[class number](#sec-class-number-of-number-fields), and [Dirichlet's unit theorem](#sec-dirichlet-unit-theorem). Quadratic fields are the
-main examples. Permanent tags assigned in this area begin with M.
-
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area with
-its sub-areas and subjects. Two theorems on sums and progressions in the colour classes
+Two theorems on sums and progressions in the colour classes
 of the natural
 numbers, [Hindman's theorem](#sec-hindman-theorem) and [van der Waerden's theorem](#sec-hales-jewett-theorem), are treated in the
 area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-removal-lemma), which is used for Roth's theorem. The Möbius inversion formula is a case
 of the inversion formula for [partially ordered sets](#sec-incidence-algebras). Pell equations are treated with the units of
 [quadratic fields](#sec-dirichlet-unit-theorem), and a special case of them with the
 [Diophantine sets](#sec-diophantine-sets) in the area of mathematical logic.
-
-The study of polynomials leads to two counting questions. How often does a random polynomial with independent signs factor ([](#sec-random-littlewood-polynomials))? How many integer matrices have a given characteristic polynomial ([](#sec-prescribed-characteristic-polynomial)) or a reducible one ([](#sec-reducible-characteristic-polynomial))?
 
 ```{toctree}
 :maxdepth: 1
