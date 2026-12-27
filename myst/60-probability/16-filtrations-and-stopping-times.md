@@ -287,5 +287,5 @@ The text follows Kallenberg (Chapter 9 of {cite}`Kallenberg2021`), who calls sto
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability/Process`: the files
-`Filtration.lean`, `Adapted.lean`, `Stopping.lean`, `HittingTime.lean`, and
-`Predictable.lean`.
+`Filtration.lean`, `Adapted.lean`, `Stopping.lean`, and `HittingTime.lean` (by Kexing Ying and
+Rémy Degenne), and `Predictable.lean` (by Kexing Ying).
