@@ -447,11 +447,11 @@ The support of $\mu$ is the set $K$ of {prf:ref}`prop-minimal-set-of-a-circle-ho
 :::
 
 :::{prf:proof}
-Let $F$ be a lift of $f$, let $\alpha=\tau(F)$, and let $H$ be as in the theorem. By {prf:ref}`cor-uniqueness-of-the-map-to-a-rotation` we
-have $H\circ F=T_\alpha\circ H$. Let $\mathcal{C}$ be the family of the sets $\pi((0,x])$ with $0\leq x\leq1$. It is closed under
-intersections, and it generates the $\sigma$-algebra of the Borel sets of $\mathbb{T}$: the restriction of $\pi$ to $(0,1)$ is an open
-embedding whose image is the complement of the point $0$ ({prf:ref}`thm-circle-topology`(1)), and every open subset of $(0,1)$ is a
-countable union of intervals $(x,y]$.
+Let $F$ be a lift of $f$, let $\alpha=\tau(F)$, and let $H$ be as in the theorem; such maps $h$ and $H$ exist by
+{prf:ref}`thm-poincare-classification`(1). By {prf:ref}`cor-uniqueness-of-the-map-to-a-rotation` we have $H\circ F=T_\alpha\circ H$. Let
+$\mathcal{C}$ be the family of the sets $\pi((0,x])$ with $0\leq x\leq1$. It is closed under intersections, and it generates the
+$\sigma$-algebra of the Borel sets of $\mathbb{T}$: the restriction of $\pi$ to $(0,1)$ is an open embedding whose image is the complement
+of the point $0$ ({prf:ref}`thm-circle-topology`(1)), and every open subset of $(0,1)$ is a countable union of intervals $(x,y]$.
 
 For a probability measure $\mu$ on $\mathbb{T}$ let $D_\mu\colon\mathbb{R}\to\mathbb{R}$ be the function with $D_\mu(x+m)=\mu(\pi((0,x]))+m$
 for $0\leq x<1$ and $m\in\mathbb{Z}$. Then $D_\mu\in\mathcal{M}$, and
@@ -579,8 +579,7 @@ So the homeomorphism $g$ that $G$ induces satisfies $g\circ f=R_u\circ g$, becau
 The proof that (a) implies (b) applies to every homeomorphism $g$ of $\mathbb{T}$ onto itself and to every rotation. So if
 $g\circ f=R_w\circ g$ for some $w\in\mathbb{T}$, where $g$ may reverse the orientation, then the three conditions hold.
 
-In contrast to the irrational case, a homeomorphism with a rational rotation number can have many invariant probability measures. The
-following one has the same rotation number as the identity, and it is not conjugate to a rotation.
+The following homeomorphism has the same rotation number as the identity, and it is not conjugate to a rotation.
 
 :::{prf:example} A homeomorphism with two fixed points
 :label: ex-circle-homeomorphism-with-two-fixed-points
