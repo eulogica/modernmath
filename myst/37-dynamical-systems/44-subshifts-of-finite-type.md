@@ -24,11 +24,13 @@ It also contains subshifts of finite type over a monoid and the finite windows t
 subshifts ({prf:ref}`def-topological-markov-shift` and {prf:ref}`prop-markov-shifts-are-subshifts`); the admissible words of a matrix and
 the question which of them occur in a one-sided or in a two-sided sequence ({prf:ref}`prop-admissible-words`, {prf:ref}`prop-pruning`, and
 {prf:ref}`prop-numbers-of-words-and-admissible-words`, {prf:ref}`lem-closing-a-cycle`, and {prf:ref}`cor-words-of-two-sided-markov-shifts`);
-the composition of a two-sided sequence from two halves ({prf:ref}`prop-halves-of-two-sided-sequences`); the number of admissible words,
-with given ends and in all ({prf:ref}`prop-admissible-words-with-given-ends` and {prf:ref}`cor-number-of-admissible-words`); the zeta
-function of a map ({prf:ref}`def-dynamical-zeta-function`); the zeta function and the existence of periodic points for subshifts of finite
-type ({prf:ref}`cor-zeta-functions-of-finite-type`); and examples: matrices with two rows, the even shift, which is not of finite type, and
-the colourings of a Cayley graph ({prf:ref}`ex-markov-shifts`, {prf:ref}`ex-even-shift`, and {prf:ref}`ex-colourings-of-cayley-graphs`).
+the composition of a two-sided sequence from two halves ({prf:ref}`prop-halves-of-two-sided-sequences`); the number of admissible words with
+given ends ({prf:ref}`prop-admissible-words-with-given-ends`), with equal ends ({prf:ref}`cor-admissible-words-with-equal-ends`), and in all
+({prf:ref}`cor-number-of-admissible-words`); the zeta function of a map ({prf:ref}`def-dynamical-zeta-function`); the relation between the
+traces of the powers of a matrix $T$ and the determinant of $1-zT$ ({prf:ref}`lem-traces-of-powers-and-determinant`); the zeta function and
+the existence of periodic points for subshifts of finite type ({prf:ref}`cor-zeta-functions-of-finite-type`); and examples: matrices with
+two rows, the even shift, which is not of finite type, and the colourings of a Cayley graph ({prf:ref}`ex-markov-shifts`,
+{prf:ref}`ex-even-shift`, and {prf:ref}`ex-colourings-of-cayley-graphs`).
 
 **Conventions.** The conventions and the notation are those of [](#sec-subshifts). In particular $\mathbb{N}=\{0,1,2,\dots\}$, $\sigma_g$ is
 the shift map with $(\sigma_gx)(h)=x(gh)$, $\sigma=\sigma_1$ is the shift of sequences, $L_U(X)$ is the set of the restrictions of the
@@ -319,6 +321,19 @@ $a_0=a$ and $a_{n+1}=b$ consist of an admissible word $a_0\cdots a_n$ with $a_0=
 holds for $n$, then their number is $\sum_{c\in A}(T^n)_{ac}t_{cb}=(T^{n+1})_{ab}$.
 :::
 
+:::{prf:corollary} Admissible words with equal ends
+:label: cor-admissible-words-with-equal-ends
+
+Let $A$ be a finite nonempty set, let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$, and let $n\geq1$.
+The number of the words $a_0a_1\cdots a_{n-1}$ over $A$ for which the word $a_0a_1\cdots a_{n-1}a_0$ is admissible is
+$\operatorname{tr}(T^n)$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-admissible-words-with-given-ends` the number of these words with the first letter $a$ is $(T^n)_{aa}$. The sum over all
+$a\in A$ is the trace of $T^n$.
+:::
+
 :::{prf:corollary} Number of admissible words
 :label: cor-number-of-admissible-words
 
@@ -344,8 +359,8 @@ The shift has exactly $\operatorname{tr}(T^n)$ periodic points of period $n$ in 
 By {prf:ref}`thm-periodic-sequences`(1) the periodic points of period $n$ of the full shift, one-sided or two-sided, are the sequences
 $w^\infty$ for the words $w=a_0\cdots a_{n-1}$ over $A$, and $w$ is determined by $w^\infty$. The pairs of consecutive terms of $w^\infty$
 are the pairs $(a_k,a_{k+1})$ with $0\leq k<n-1$ and the pair $(a_{n-1},a_0)$. So $w^\infty$ belongs to $X_T$, or to $X_T^+$, if and only if
-the word $a_0\cdots a_{n-1}a_0$ is admissible. By {prf:ref}`prop-admissible-words-with-given-ends` the number of these words is
-$\sum_{a\in A}(T^n)_{aa}=\operatorname{tr}(T^n)$.
+the word $a_0\cdots a_{n-1}a_0$ is admissible. By {prf:ref}`cor-admissible-words-with-equal-ends` there are $\operatorname{tr}(T^n)$ words
+$w$ with this property.
 :::
 
 The numbers of the periodic points of all periods are collected in one power series.
@@ -366,6 +381,42 @@ with rational coefficients. Here $\exp(h)=\sum_{k\geq0}\frac{h^k}{k!}$ for a for
 The zeta function determines all numbers $|\mathrm{Per}_n(f)|$. It is the same for $f$ and for $\varphi\circ f\circ\varphi^{-1}$ if
 $\varphi$ is a bijection of $X$ onto another set.
 
+If the numbers $|\mathrm{Per}_n(f)|$ are the traces of the powers of a matrix, then the following fact of linear algebra expresses the zeta
+function by a determinant.
+
+:::{prf:lemma} Traces of powers and a determinant
+:label: lem-traces-of-powers-and-determinant
+
+Let $K$ be a field of characteristic $0$, and let $T$ be a square matrix with entries in $K$. In the ring $K[[z]]$ of formal power series
+
+$$
+\exp\Bigl(\sum_{n\geq1}\frac{\operatorname{tr}(T^n)}{n}\,z^n\Bigr)\cdot\det(1-zT)=1,
+$$
+
+where $1-zT$ is formed with the identity matrix $1$, and where $\exp(h)=\sum_{k\geq0}\frac{h^k}{k!}$ for a formal power series $h$ without
+constant term.
+:::
+
+:::{prf:proof}
+The field $K$ is contained in an algebraically closed field ({prf:ref}`thm-algebraic-closure-existence`), and the equation does not change
+if $K$ is replaced by this field. So we assume that $K$ is algebraically closed. By {prf:ref}`thm-triangularisable-endomorphisms` there is
+an invertible matrix $P$ over $K$ such that $R=P^{-1}TP$ is upper triangular. Let $\lambda_1,\dots,\lambda_d$ be the diagonal entries of
+$R$. For $n\geq1$ the matrix $R^n=P^{-1}T^nP$ is upper triangular with the diagonal entries $\lambda_1^n,\dots,\lambda_d^n$, and so
+$\operatorname{tr}(T^n)=\operatorname{tr}(R^n)=\lambda_1^n+\dots+\lambda_d^n$ by {prf:ref}`prop-trace-of-a-product`. Moreover
+$1-zR=P^{-1}(1-zT)P$, and so $\det(1-zT)=\det(1-zR)=(1-\lambda_1z)\cdots(1-\lambda_dz)$ by {prf:ref}`thm-determinant-product` and
+{prf:ref}`prop-determinant-rules`(4).
+
+For $\lambda\in K$ let $F_\lambda=\exp\bigl(\sum_{n\geq1}\frac{\lambda^n}nz^n\bigr)$. The derivative of $\exp(h)$ is $\exp(h)\,h'$, and so
+$F_\lambda'=F_\lambda\sum_{n\geq1}\lambda^nz^{n-1}$. This gives $(1-\lambda z)F_\lambda'=\lambda F_\lambda$. Hence the derivative
+$-\lambda F_\lambda+(1-\lambda z)F_\lambda'$ of $(1-\lambda z)F_\lambda$ is $0$. Since $K$ has characteristic $0$, the series
+$(1-\lambda z)F_\lambda$ is equal to its constant term, which is $1$. By the binomial formula $\exp(h+k)=\exp(h)\exp(k)$ for formal power
+series $h$ and $k$ without constant term. Therefore
+
+$$
+\exp\Bigl(\sum_{n\geq1}\frac{\operatorname{tr}(T^n)}{n}\,z^n\Bigr)\cdot\det(1-zT)=\prod_{i=1}^dF_{\lambda_i}\,(1-\lambda_iz)=1.
+$$
+:::
+
 :::{prf:theorem} Zeta function of a topological Markov shift
 :label: thm-zeta-function-of-markov-shifts
 
@@ -381,28 +432,10 @@ $\frac1{1-dz}$.
 :::
 
 :::{prf:proof}
-Let $d=|A|$. By {prf:ref}`thm-triangularisable-endomorphisms` there is an invertible complex matrix $P$ such that $R=P^{-1}TP$ is upper
-triangular. Let $\lambda_1,\dots,\lambda_d$ be the diagonal entries of $R$. The matrix $R^n=P^{-1}T^nP$ is upper triangular with the
-diagonal entries $\lambda_1^n,\dots,\lambda_d^n$. By {prf:ref}`prop-trace-of-a-product` we get
-$\operatorname{tr}(T^n)=\lambda_1^n+\dots+\lambda_d^n$. Moreover $1-zR=P^{-1}(1-zT)P$, and so
-$\det(1-zT)=\det(1-zR)=(1-\lambda_1z)\cdots(1-\lambda_dz)$ by {prf:ref}`thm-determinant-product` and {prf:ref}`prop-determinant-rules`(4).
-
-In the ring of formal power series in $u$ with rational coefficients we have
-
-$$
-\exp\Bigl(\sum_{n\geq1}\frac{u^n}n\Bigr)=\frac1{1-u}.
-$$
-
-Indeed, let $F$ be the left side. Its derivative is $F'=F\sum_{n\geq1}u^{n-1}=\frac{F}{1-u}$. So $((1-u)F)'=-F+(1-u)F'=0$, and $(1-u)F$ is
-equal to its constant term $1$. We substitute $\lambda_iz$ for $u$. Since $\exp(h+k)=\exp(h)\exp(k)$,
-{prf:ref}`thm-periodic-points-and-traces` gives
-
-$$
-\zeta(z)=\exp\Bigl(\sum_{i=1}^d\sum_{n\geq1}\frac{(\lambda_iz)^n}n\Bigr)=\prod_{i=1}^d\frac1{1-\lambda_iz}=\frac1{\det(1-zT)}.
-$$
-
-The shift of all sequences over $d$ letters has $d^n$ periodic points of period $n$ ({prf:ref}`thm-periodic-sequences`(2)), and the same
-computation with one term $\lambda_1=d$ gives $\frac1{1-dz}$.
+By {prf:ref}`thm-periodic-points-and-traces` the shift has $\operatorname{tr}(T^n)$ periodic points of period $n$ for every $n\geq1$, both
+in $X_T$ and in $X_T^+$. So the formula is that of {prf:ref}`lem-traces-of-powers-and-determinant` for $K=\mathbb{Q}$. The shift of all
+sequences over $d$ letters has $d^n$ periodic points of period $n$ by {prf:ref}`thm-periodic-sequences`(2). This is the trace of the $n$-th
+power of the matrix with the single entry $d$, and the lemma gives $\frac1{1-dz}$.
 :::
 
 (sec-recoding-finite-type)=
@@ -645,9 +678,9 @@ the directory `TauCeti/Dynamics/SymbolicDynamics` (by the Tau Ceti contributors)
 ones in `FiniteType/TwoSided.lean`. These files contain the results on admissible words, on the extension of words, on the two halves of a
 two-sided sequence, and on the number of admissible words. The last one rests on the sum of the path weights of a matrix in
 `TauCeti/LinearAlgebra/Matrix/PathWeight.lean`. The entries and the traces of the powers of a matrix are written as sums over words in
-`TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean`. The formula for the exponential of the series of these traces, from which
-{prf:ref}`thm-zeta-function-of-markov-shifts` follows with {prf:ref}`thm-periodic-points-and-traces`, is in
-`TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`. The logarithm of the zeta function of the one-sided full shift is a special case of a
-result on weighted words in `TauCeti/RingTheory/NovikovSeries/OrbitZeta/ReturnWord.lean`. Subshifts of finite type over a monoid are defined
-neither in Mathlib nor in Tau Ceti. The number of periodic points of a topological Markov shift, its zeta function for an arbitrary matrix,
-the passage from subshifts of finite type to topological Markov shifts, and the criterion for transitivity are not in these files.
+`TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean`. {prf:ref}`lem-traces-of-powers-and-determinant` is in
+`TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`, where it is proved for matrices over any commutative algebra over the rational numbers.
+The logarithm of the zeta function of the one-sided full shift is a special case of a result on weighted words in
+`TauCeti/RingTheory/NovikovSeries/OrbitZeta/ReturnWord.lean`. Subshifts of finite type over a monoid are defined neither in Mathlib nor in
+Tau Ceti. The number of periodic points of a topological Markov shift, its zeta function for an arbitrary matrix, the passage from subshifts
+of finite type to topological Markov shifts, and the criterion for transitivity are not in these files.

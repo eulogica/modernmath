@@ -25,10 +25,10 @@ set ({prf:ref}`thm-periodic-sequences`).
 It also contains the full shift over a monoid and its shift maps, their composition and powers, and the conditions under which they are
 injective or surjective ({prf:ref}`def-full-shift` and {prf:ref}`prop-shift-maps`, {prf:ref}`prop-powers-of-shift-maps`, and
 {prf:ref}`prop-injective-and-surjective-shift-maps`); patterns, their cylinders, which form a base of the topology if the alphabet is
-discrete, and their occurrences ({prf:ref}`def-pattern` and {prf:ref}`prop-occurrences-of-patterns` and
-{prf:ref}`prop-cylinders-form-a-base`); subshifts, the invariance of a set of sequences, the lattice of subshifts, compact and Polish
-subshifts, and the subshift with given forbidden patterns ({prf:ref}`def-subshift-over-monoid` and
-{prf:ref}`prop-invariant-sets-of-configurations`, {prf:ref}`prop-operations-on-subshifts`, {prf:ref}`prop-topology-of-subshifts`, and
+discrete, and their occurrences ({prf:ref}`def-pattern` and {prf:ref}`prop-occurrences-of-patterns`,
+{prf:ref}`prop-occurrences-at-a-given-element`, and {prf:ref}`prop-cylinders-form-a-base`); subshifts, the invariance of a set of sequences,
+the lattice of subshifts, compact and Polish subshifts, and the subshift with given forbidden patterns ({prf:ref}`def-subshift-over-monoid`
+and {prf:ref}`prop-invariant-sets-of-configurations`, {prf:ref}`prop-operations-on-subshifts`, {prf:ref}`prop-topology-of-subshifts`, and
 {prf:ref}`prop-forbidden-patterns-define-subshifts`); the language of a subshift and the number of its patterns
 ({prf:ref}`def-language-of-subshift` and {prf:ref}`prop-rules-for-languages` and {prf:ref}`prop-number-of-patterns`); the map that forgets
 the part of a two-sided sequence to the left of a coordinate ({prf:ref}`prop-reading-from-a-coordinate`); the periodic points of the shift
@@ -171,11 +171,10 @@ the patterns with a support $\{0,\dots,n-1\}$.
 :::{prf:proposition} Cylinders and occurrences
 :label: prop-occurrences-of-patterns
 
-Let $M$ be a monoid, let $A$ be a topological space, let $p\colon U\to A$ be a pattern over $M$, and let $g,h\in M$.
+Let $M$ be a monoid, let $A$ be a topological space, let $p\colon U\to A$ be a pattern over $M$, let $g,h\in M$, and let $x\in A^M$.
 
 1. If $A$ is a $T_1$ space, then the cylinder $[p]$ is closed in $A^M$. If $A$ is discrete, then $[p]$ is open and closed.
 1. The pattern $p$ occurs in $\sigma_gx$ at $h$ if and only if it occurs in $x$ at $gh$.
-1. The set of all $x\in A^M$ in which $p$ occurs at $g$ is closed if $A$ is a $T_1$ space, and it is open and closed if $A$ is discrete.
 1. Let $M$ be left cancellative. Then $p$ occurs in $x$ at $g$ if and only if $x\in[gp]$, where $gp$ is the pattern with the support $gU$
    and $(gp)(gu)=p(u)$ for $u\in U$.
 :::
@@ -183,14 +182,23 @@ Let $M$ be a monoid, let $A$ be a topological space, let $p\colon U\to A$ be a p
 :::{prf:proof}
 (1) The cylinder is the intersection of the preimages of the sets $\{p(u)\}$ under the projections $x\mapsto x(u)$ with $u\in U$. These
 finitely many maps are continuous ({prf:ref}`prop-product-continuity`(1)). The sets $\{p(u)\}$ are closed in a $T_1$ space, and they are
-open and closed in a discrete space.
+open and closed in a discrete space. By {prf:ref}`thm-continuity-criteria` the same holds for their preimages.
 
 (2) By {prf:ref}`prop-shift-maps`(1) we have $\sigma_h(\sigma_gx)=\sigma_{gh}x$.
 
-(3) This set is the preimage of $[p]$ under $\sigma_g$, which is continuous by {prf:ref}`prop-shift-maps`(2). So the claim follows from (1)
-and {prf:ref}`thm-continuity-criteria`.
+(3) Since $M$ is left cancellative, $gp$ is well defined. Both conditions say that $x(gu)=p(u)$ for every $u\in U$.
+:::
 
-(4) Since $M$ is left cancellative, $gp$ is well defined. Both conditions say that $x(gu)=p(u)$ for every $u\in U$.
+:::{prf:proposition} Occurrences at a given element
+:label: prop-occurrences-at-a-given-element
+
+Let $M$ be a monoid, let $A$ be a topological space, let $p$ be a pattern over $M$ with letters in $A$, and let $g\in M$. The set of all
+configurations $x\in A^M$ in which $p$ occurs at $g$ is closed if $A$ is a $T_1$ space, and it is open and closed if $A$ is discrete.
+:::
+
+:::{prf:proof}
+This set is the preimage of the cylinder $[p]$ under $\sigma_g$, which is continuous by {prf:ref}`prop-shift-maps`(2). So the claim follows
+from {prf:ref}`prop-occurrences-of-patterns`(1) and {prf:ref}`thm-continuity-criteria`.
 :::
 
 :::{prf:proposition} Cylinders form a base
@@ -295,9 +303,9 @@ Let $M$ be a monoid, let $A$ be a discrete space, and let $P$ be a set of patter
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-occurrences-of-patterns`(3) the configurations in which a given pattern occurs at a given element form an open set. The
-complement of $X_P$ is a union of such sets, so $X_P$ is closed. Let $x\in X_P$ and $g\in M$. If some $p\in P$ occurred in $\sigma_gx$ at
-$h$, then it would occur in $x$ at $gh$, by {prf:ref}`prop-occurrences-of-patterns`(2). So $\sigma_gx\in X_P$.
+By {prf:ref}`prop-occurrences-at-a-given-element` the configurations in which a given pattern occurs at a given element form an open set.
+The complement of $X_P$ is a union of such sets, so $X_P$ is closed. Let $x\in X_P$ and $g\in M$. If some $p\in P$ occurred in $\sigma_gx$
+at $h$, then it would occur in $x$ at $gh$, by {prf:ref}`prop-occurrences-of-patterns`(2). So $\sigma_gx\in X_P$.
 :::
 
 (sec-subshifts-language)=
@@ -636,7 +644,7 @@ forbidden patterns, subshifts, and the language of a set of configurations are i
 `Mathlib/Dynamics/SymbolicDynamics/Basic.lean` (by Silvère Gangloff). A pattern is there a configuration together with a finite support
 outside of which it has a default value. This amounts to a map on the support. For a discrete alphabet Mathlib proves that the occurrence of
 a pattern at a given element is an open and closed condition, and that forbidden patterns define a subshift, if the monoid is left
-cancellative; {prf:ref}`prop-occurrences-of-patterns`(3) and {prf:ref}`prop-forbidden-patterns-define-subshifts` do not need this
+cancellative; {prf:ref}`prop-occurrences-at-a-given-element` and {prf:ref}`prop-forbidden-patterns-define-subshifts` do not need this
 hypothesis. The general fact behind {prf:ref}`prop-injective-and-surjective-shift-maps`, on the composition with a fixed map, is in
 `Mathlib/Logic/Function/Basic.lean` (by Johannes Hölzl and Mario Carneiro). The general facts on closures, compact spaces, products, and
 Polish spaces behind {prf:ref}`prop-operations-on-subshifts`, {prf:ref}`prop-topology-of-subshifts`, and
