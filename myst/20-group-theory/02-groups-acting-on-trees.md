@@ -179,3 +179,11 @@ which every edge comes with its inverse {cite:p}`Serre2003`. The Kurosh subgroup
 stated as in the paper of Ribes and Steinberg, who prove the theorems of Nielsen–Schreier and
 Kurosh by wreath products, for discrete and for profinite groups at the same time
 {cite:p}`RibesSteinberg2010`.
+
+% formalisation-note
+
+Mathlib has the amalgamated free product of a family of groups in `Mathlib/GroupTheory/PushoutI.lean` and
+the HNN extension in `Mathlib/GroupTheory/HNNExtension.lean` (both by Chris Hughes), and the free product of
+a family of monoids in `Mathlib/GroupTheory/CoprodI.lean` (by David Wärn and Joachim Breitner). That
+subgroups of free groups are free is in `Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean` (by David
+Wärn), with a proof by groupoids and spanning trees.

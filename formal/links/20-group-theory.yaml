@@ -1734,3 +1734,23 @@ ex:fg-abelian:
       The existence of the decomposition; the exponents may be 0. The uniqueness and the
       statement on Borel bireducibility are missing.
     checked: 2026-12-27
+
+def:amalgam-hnn:
+  - decl: [Monoid.PushoutI, Monoid.PushoutI.of, Monoid.PushoutI.base,
+      Monoid.PushoutI.of_apply_eq_base, Monoid.CoprodI]
+    match: definition
+    note: >-
+      The amalgamated product of a family of groups, for monoids and for any
+      homomorphisms from the amalgamated one, which need not be injective. The last
+      declaration is the free product of a family of monoids. If the homomorphisms of
+      groups are injective, then so are the maps from the factors, by
+      Monoid.PushoutI.of_injective.
+    checked: 2026-12-27
+  - decl: [HNNExtension, HNNExtension.of, HNNExtension.t, HNNExtension.t_mul_of,
+      HNNExtension.of_injective]
+    match: definition
+    note: >-
+      The HNN extension of a group G for an isomorphism φ from a subgroup A onto a
+      subgroup B. The subgroup B is the image of the homomorphism θ of the page, and the
+      relation is t a = φ(a) t. The last declaration is the embedding of the group.
+    checked: 2026-12-27
