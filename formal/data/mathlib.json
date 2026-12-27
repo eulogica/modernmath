@@ -491,6 +491,14 @@
    "start": 316,
    "kind": "def"
   },
+  "AddCircle.ergodic_add_right": {
+   "file": "Mathlib/Dynamics/Ergodic/AddCircleAdd.lean",
+   "module": "Mathlib.Dynamics.Ergodic.AddCircleAdd",
+   "line": 35,
+   "end": 36,
+   "start": 35,
+   "kind": "theorem"
+  },
   "AddCircle.exists_norm_eq_of_isOfFinAddOrder": {
    "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
    "module": "Mathlib.Analysis.Normed.Group.AddCircle",
@@ -21255,6 +21263,14 @@
    "start": 396,
    "kind": "theorem"
   },
+  "DenseRange.zpow_of_ergodic_mul_left": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 174,
+   "end": 203,
+   "start": 168,
+   "kind": "theorem"
+  },
   "DenselyOrdered": {
    "file": "Mathlib/Order/Basic.lean",
    "module": "Mathlib.Order.Basic",
@@ -24654,6 +24670,78 @@
    "line": 1036,
    "end": 1037,
    "start": 1036,
+   "kind": "theorem"
+  },
+  "Ergodic": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 51,
+   "end": 68,
+   "start": 49,
+   "kind": "structure"
+  },
+  "Ergodic.ae_empty_or_univ_of_ae_le_preimage'": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 232,
+   "end": 236,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "Ergodic.ae_empty_or_univ_of_image_ae_le'": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 239,
+   "end": 244,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Ergodic.ae_empty_or_univ_of_preimage_ae_le'": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 225,
+   "end": 229,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "Ergodic.eq_of_absolutelyContinuous_measure_univ_eq": {
+   "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Extreme",
+   "line": 85,
+   "end": 91,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "Ergodic.eq_smul_of_absolutelyContinuous": {
+   "file": "Mathlib/Dynamics/Ergodic/Extreme.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Extreme",
+   "line": 74,
+   "end": 83,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "Ergodic.of_preimage_eq": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 87,
+   "end": 90,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "Ergodic.smul_measure": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 254,
+   "end": 256,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "Ergodic.symm": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 247,
+   "end": 250,
+   "start": 246,
    "kind": "theorem"
   },
   "EuclideanGeometry.Concyclic": {
@@ -59136,6 +59224,101 @@
    "start": 442,
    "kind": "theorem"
   },
+  "MeasureTheory.Conservative": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 57,
+   "end": 60,
+   "start": 54,
+   "kind": "structure"
+  },
+  "MeasureTheory.Conservative.ae_forall_image_mem_imp_frequently_image_mem": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 177,
+   "end": 184,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.ae_frequently_mem_of_mem_nhds": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 196,
+   "end": 203,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 158,
+   "end": 164,
+   "start": 156,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q226014",
+     "Poincaré recurrence theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.Conservative.congr_ae": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 86,
+   "end": 89,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.frequently_measure_inter_ne_zero": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 107,
+   "end": 131,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.id": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 70,
+   "end": 73,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.iterate": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 206,
+   "end": 227,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.measureRestrict": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 81,
+   "end": 84,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.measure_mem_forall_ge_image_notMem_eq_zero": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 144,
+   "end": 154,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Conservative.of_absolutelyContinuous": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 75,
+   "end": 77,
+   "start": 75,
+   "kind": "theorem"
+  },
   "MeasureTheory.Content": {
    "file": "Mathlib/MeasureTheory/Measure/Content.lean",
    "module": "Mathlib.MeasureTheory.Measure.Content",
@@ -60378,6 +60561,22 @@
    "start": 46,
    "kind": "theorem"
   },
+  "MeasureTheory.Lp.compMeasurePreserving_iterate": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 692,
+   "end": 700,
+   "start": 692,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.compMeasurePreservingₗ": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 706,
+   "end": 709,
+   "start": 704,
+   "kind": "def"
+  },
   "MeasureTheory.Lp.compMeasurePreservingₗᵢ": {
    "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
    "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
@@ -60467,6 +60666,14 @@
    "line": 216,
    "end": 228,
    "start": 216,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.norm_compMeasurePreserving": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 658,
+   "end": 660,
+   "start": 657,
    "kind": "theorem"
   },
   "MeasureTheory.Lp.norm_fourier_eq": {
@@ -61366,6 +61573,14 @@
    "start": 408,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.ext_of_lintegral": {
+   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+   "line": 583,
+   "end": 585,
+   "start": 583,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.finiteSpanningSetsInOpen": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.Finite",
@@ -61989,6 +62204,14 @@
    "start": 140,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.measurePreserving_zpow": {
+   "file": "Mathlib/MeasureTheory/Measure/Haar/Unique.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Haar.Unique",
+   "line": 1031,
+   "end": 1034,
+   "start": 1030,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.measure_compl_support": {
    "file": "Mathlib/MeasureTheory/Measure/Support.lean",
    "module": "Mathlib.MeasureTheory.Measure.Support",
@@ -62259,6 +62482,14 @@
    "line": 710,
    "end": 722,
    "start": 710,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.quasiMeasurePreserving_smul": {
+   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean",
+   "module": "Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar",
+   "line": 345,
+   "end": 349,
+   "start": 345,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.regular_haarMeasure": {
@@ -62669,12 +62900,260 @@
    "start": 146,
    "kind": "theorem"
   },
+  "MeasureTheory.MeasurePreserving": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 44,
+   "end": 47,
+   "start": 42,
+   "kind": "structure"
+  },
+  "MeasureTheory.MeasurePreserving.add_measure": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 181,
+   "end": 184,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.aeconst_comp": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 169,
+   "end": 174,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.comp": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 98,
+   "end": 101,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.comp_left_iff": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 122,
+   "end": 126,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.comp_right_iff": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 128,
+   "end": 132,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.congr": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 61,
+   "end": 65,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.conservative": {
+   "file": "Mathlib/Dynamics/Ergodic/Conservative.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Conservative",
+   "line": 63,
+   "end": 65,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.ergodic_conjugate_iff": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 174,
+   "end": 180,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.ergodic_of_ergodic_semiconj": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 162,
+   "end": 165,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.exists_mem_iterate_mem_of_measure_univ_lt_mul_measure": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 213,
+   "end": 226,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.id": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 55,
+   "end": 56,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.iterate": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 193,
+   "end": 196,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.lintegral_comp": {
+   "file": "Mathlib/MeasureTheory/Integral/Lebesgue/Map.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Map",
+   "line": 126,
+   "end": 128,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.map_of_comp": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 103,
+   "end": 106,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.measure_preimage": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 143,
+   "end": 146,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.measure_preimage_emb": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 152,
+   "end": 154,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.measure_preimage_le": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 160,
+   "end": 163,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.measure_symmDiff_preimage_iterate_le": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 199,
+   "end": 209,
+   "start": 199,
+   "kind": "lemma"
+  },
+  "MeasureTheory.MeasurePreserving.of_semiconj": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 108,
+   "end": 112,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.preErgodic_conjugate_iff": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 167,
+   "end": 172,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.preErgodic_of_preErgodic_semiconj": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 154,
+   "end": 160,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.restrict_image_emb": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 86,
+   "end": 88,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.restrict_preimage": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 77,
+   "end": 79,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.rnDeriv_comp_aeEq": {
+   "file": "Mathlib/Dynamics/Ergodic/RadonNikodym.lean",
+   "module": "Mathlib.Dynamics.Ergodic.RadonNikodym",
+   "line": 75,
+   "end": 107,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.sfinite": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 138,
+   "end": 141,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.sigmaFinite": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 134,
+   "end": 136,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.singularPart": {
+   "file": "Mathlib/Dynamics/Ergodic/RadonNikodym.lean",
+   "module": "Mathlib.Dynamics.Ergodic.RadonNikodym",
+   "line": 41,
+   "end": 59,
+   "start": 39,
+   "kind": "theorem"
+  },
   "MeasureTheory.MeasurePreserving.skew_product": {
    "file": "Mathlib/MeasureTheory/Measure/Prod.lean",
    "module": "Mathlib.MeasureTheory.Measure.Prod",
    "line": 904,
    "end": 925,
    "start": 895,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.smul_measure": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 186,
+   "end": 189,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.symm": {
+   "file": "Mathlib/Dynamics/Ergodic/MeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+   "line": 72,
+   "end": 75,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.withDensity_rnDeriv": {
+   "file": "Mathlib/Dynamics/Ergodic/RadonNikodym.lean",
+   "module": "Mathlib.Dynamics.Ergodic.RadonNikodym",
+   "line": 63,
+   "end": 71,
+   "start": 61,
    "kind": "theorem"
   },
   "MeasureTheory.MeasuredSets": {
@@ -62811,6 +63290,14 @@
    "line": 199,
    "end": 205,
    "start": 199,
+   "kind": "theorem"
+  },
+  "MeasureTheory.NullMeasurableSet.preimage": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 141,
+   "end": 144,
+   "start": 139,
    "kind": "theorem"
   },
   "MeasureTheory.NullMeasurableSet.smul": {
@@ -63065,6 +63552,78 @@
    "line": 340,
    "end": 344,
    "start": 339,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 40,
+   "end": 44,
+   "start": 37,
+   "kind": "structure"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.ae_eq_comp": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 120,
+   "end": 122,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.comp": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 84,
+   "end": 90,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.iterate": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 92,
+   "end": 95,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.mono": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 79,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.preimage_ae_eq": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 135,
+   "end": 137,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.preimage_iterate_ae_eq": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 146,
+   "end": 152,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.preimage_mono_ae": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 130,
+   "end": 133,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.restrict": {
+   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 209,
+   "end": 218,
+   "start": 207,
    "kind": "theorem"
   },
   "MeasureTheory.QuotientMeasureEqMeasurePreimage.haarMeasure_quotient": {
@@ -67100,6 +67659,14 @@
    "line": 135,
    "end": 140,
    "start": 130,
+   "kind": "theorem"
+  },
+  "MeasureTheory.measurePreserving_mul_right": {
+   "file": "Mathlib/MeasureTheory/Group/Measure.lean",
+   "module": "Mathlib.MeasureTheory.Group.Measure",
+   "line": 102,
+   "end": 104,
+   "start": 101,
    "kind": "theorem"
   },
   "MeasureTheory.measurePreserving_piCongrLeft": {
@@ -84063,6 +84630,38 @@
    "start": 333,
    "kind": "def"
   },
+  "PreErgodic": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 46,
+   "end": 47,
+   "start": 44,
+   "kind": "structure"
+  },
+  "PreErgodic.measure_self_or_compl_eq_zero": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 118,
+   "end": 120,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "PreErgodic.of_iterate": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 131,
+   "end": 133,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "PreErgodic.prob_eq_zero_or_one": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 127,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
   "PreInnerProductSpace.Core": {
    "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Defs",
@@ -89122,6 +89721,46 @@
    "start": 567,
    "kind": "class"
   },
+  "QuasiErgodic": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 56,
+   "end": 68,
+   "start": 54,
+   "kind": "structure"
+  },
+  "QuasiErgodic.ae_eq_const_of_ae_eq_comp_ae": {
+   "file": "Mathlib/Dynamics/Ergodic/Function.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Function",
+   "line": 85,
+   "end": 90,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "QuasiErgodic.ae_eq_const_of_ae_eq_comp₀": {
+   "file": "Mathlib/Dynamics/Ergodic/Function.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Function",
+   "line": 63,
+   "end": 65,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "QuasiErgodic.of_preimage_eq_of_measurable": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 101,
+   "end": 105,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "QuasiErgodic.smul_measure": {
+   "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Ergodic",
+   "line": 207,
+   "end": 209,
+   "start": 207,
+   "kind": "theorem"
+  },
   "QuasiIso": {
    "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
    "module": "Mathlib.Algebra.Homology.QuasiIso",
@@ -91061,6 +91700,21 @@
    "end": 318,
    "start": 305,
    "kind": "theorem"
+  },
+  "Real.exists_int_int_abs_mul_sub_le": {
+   "file": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
+   "module": "Mathlib.NumberTheory.DiophantineApproximation.Basic",
+   "line": 97,
+   "end": 131,
+   "start": 92,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1227703",
+     "Dirichlet's approximation theorem"
+    ]
+   ]
   },
   "Real.exists_seq_rat_strictAnti_tendsto": {
    "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
