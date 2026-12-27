@@ -71,8 +71,8 @@ A generalised element is zero if and only if one of its refinements is zero.
 :::{prf:proposition} Exactness on generalised elements
 :label: prop-generalised-elements
 
-1. A morphism $f\colon X\to Y$ of $\mathcal A$ is a monomorphism if and only if the only generalised
-   element $x$ of $X$ with $fx=0$ over any object is $x=0$.
+1. A morphism $f$ of $\mathcal A$ with source $X$ is a monomorphism if and only if $fx=0$ implies $x=0$
+   for every generalised element $x$ of $X$.
 2. A morphism $f\colon X\to Y$ of $\mathcal A$ is an epimorphism if and only if for every generalised
    element $y\colon T\to Y$ there are an epimorphism $q\colon T'\to T$ and a generalised element
    $x\colon T'\to X$ with $yq=fx$.

@@ -95,9 +95,9 @@ assertions on exactness.
 :::{prf:proposition} The cohomology functors
 :label: prop-cohomology-functors
 
-1. A morphism $f\colon X\to Y$ of complexes in $\mathcal A$ induces for every $n$ a unique morphism
-   $H^n(f)\colon H^n(X)\to H^n(Y)$ with $H^n(f)[x]=[f^nx]$ for all generalised elements $x$ of $X^n$
-   with $dx=0$. So $H^n\colon\mathrm C(\mathcal A)\to\mathcal A$ is an additive functor.
+1. Let $f\colon X\to Y$ be a morphism of complexes in $\mathcal A$. For every $n$ there is a unique
+   morphism $H^n(f)$ from $H^n(X)$ to $H^n(Y)$ with $H^n(f)[x]=[f^nx]$ for all generalised elements $x$
+   of $X^n$ with $dx=0$. So $H^n$ is an additive functor from $\mathrm C(\mathcal A)$ to $\mathcal A$.
 2. Let $f\colon X\to Y$ and $g\colon Y\to Z$ be morphisms of complexes in $\mathcal A$. If two of the
    morphisms $f$, $g$, and $gf$ are quasi-isomorphisms, then so is the third.
 3. For every complex $X$ in $\mathcal A$ and every $n$ the differential $d^n$ induces a morphism
@@ -250,10 +250,10 @@ $\mathcal A$.
 
    then $dx'=0$ and $\delta^n[x'']=[x']$. For every $x''$ with $dx''=0$ such $x$ and $x'$ exist after a
    refinement.
-2. The sequence
+2. The sequence of the morphisms $H^n(f)$, $H^n(g)$, and $\delta^n$,
 
    $$
-   \cdots\to H^n(X')\xrightarrow{H^n(f)}H^n(X)\xrightarrow{H^n(g)}H^n(X'')\xrightarrow{\;\delta^n\;}H^{n+1}(X')\xrightarrow{H^{n+1}(f)}H^{n+1}(X)\to\cdots
+   \cdots\to H^n(X')\to H^n(X)\to H^n(X'')\xrightarrow{\;\delta^n\;}H^{n+1}(X')\to H^{n+1}(X)\to\cdots,
    $$
 
    is exact.
@@ -269,7 +269,10 @@ and $0\to X'^{m+1}\to X^{m+1}\to X''^{m+1}\to0$ are exact and form with the diff
 diagram. So
 
 $$
-0\to Z^m(X')\to Z^m(X)\to Z^m(X'')\qquad\text{and}\qquad Q^{m+1}(X')\to Q^{m+1}(X)\to Q^{m+1}(X'')\to0
+\begin{gathered}
+0\to Z^m(X')\to Z^m(X)\to Z^m(X''),\\
+Q^{m+1}(X')\to Q^{m+1}(X)\to Q^{m+1}(X'')\to0
+\end{gathered}
 $$
 
 are exact. The first sequence for $m=n+1$ and the second one for $m=n-1$ are the rows of a
@@ -347,7 +350,10 @@ The short exact sequence of zero objects gives $\lambda(0)=0$. So both sums have
 non-zero terms. Let $B^n$ be the image of $d^{n-1}$. The sequences
 
 $$
-0\to Z^n(X)\to X^n\to B^{n+1}\to0\qquad\text{and}\qquad0\to B^n\to Z^n(X)\to H^n(X)\to0
+\begin{gathered}
+0\to Z^n(X)\to X^n\to B^{n+1}\to0,\\
+0\to B^n\to Z^n(X)\to H^n(X)\to0
+\end{gathered}
 $$
 
 are exact. Hence $\lambda(X^n)=\lambda(H^n(X))+\lambda(B^n)+\lambda(B^{n+1})$. In the alternating
