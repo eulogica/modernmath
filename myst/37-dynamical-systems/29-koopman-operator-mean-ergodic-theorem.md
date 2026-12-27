@@ -75,6 +75,8 @@ By definition a function $f$ is fixed by $U_T$ if and only if $f\circ T=f$ almos
 (sec-ko-invariant-sets)=
 ## Invariant sets and invariant functions
 
+The limits in the ergodic theorems are invariant functions. These functions can be described by the invariant sets.
+
 :::{prf:definition} The sigma-algebra of invariant sets
 :label: def-invariant-sigma-algebra
 
@@ -103,6 +105,9 @@ and let $x\in X$. The set $A=g^{-1}(\{g(x)\})$ is in $\mathcal{I}_T$ and contain
 
 (3) We have $T^{-1}(h^{-1}(B))=h^{-1}(S^{-1}(B))=h^{-1}(B)$.
 :::
+
+For an element of $L^0(\mu)$ the equation $f\circ T=f$ has a meaning only up to a null set. By the following theorem every solution is the
+class of a function that satisfies the equation at every point.
 
 :::{prf:theorem} Functions that are invariant almost everywhere
 :label: thm-almost-invariant-functions
@@ -309,6 +314,8 @@ are finite measures as functions of $A$, and so the equation holds for every $A\
 The convergence in (c) is weaker than the convergence $\mu(T^{-k}(A)\cap B)\to\mu(A)\mu(B)$ of the single terms. For the exchange of two
 points with the uniform measure, the terms alternate between two values if $A$ and $B$ consist of one point each.
 
+Applied to the function $1_A$ and the set $A$ itself, the mean ergodic theorem gives a quantitative form of recurrence.
+
 :::{prf:theorem} Khintchine's recurrence theorem
 :label: thm-khintchine-recurrence
 
@@ -493,37 +500,53 @@ is a nonempty open set, and it has positive measure. On this set $A_n1_W=1$, and
 
 % history
 
-Koopman observed in 1931 that a flow which preserves a measure with a positive density acts on a Hilbert space of functions by unitary
-operators, through the formula $\varphi\mapsto\varphi\circ S_t$ (pp. 315–316 of {cite}`Koopman1931`). Von Neumann used this to prove the
-mean ergodic theorem, in a paper that was published in 1932: the averages $\frac1{t-s}\int_s^tU_\tau f\,d\tau$ for a one-parameter group of
-unitary operators $U_\tau$ converge, as $t-s\to\infty$, to the projection of $f$ onto the vectors that are fixed by all the operators (pp.
-72–74 of {cite}`vonNeumann1932Ergodic`). He also described the projection by integrals of $f$ over the sets on which a certain invariant
-function $G$ is at most $\lambda$ (pp. 74–77 of {cite}`vonNeumann1932Ergodic`), which is a conditional expectation in the present language.
-His proof used the spectral theorem. A proof without it, which splits the space into the fixed vectors and the closure of the vectors
-$f-Uf$, was found by F. Riesz; Halmos (pp. 15–17 of {cite}`Halmos1956`) and del Junco (p. 82 of {cite}`delJunco2023`) attribute it to him,
-and del Junco gives as its source Hopf's book of 1937 {cite:p}`Hopf1937`, which we have not seen.
+Koopman observed in 1931 that the maps $S_t$ of a flow which preserves a measure with a positive density act on a Hilbert space of functions
+by the unitary operators $U_t\varphi=\varphi\circ S_t$ (p. 316 of {cite}`Koopman1931`). He also noted that $U_t$ commutes with every
+function of several variables (pp. 317–318 of {cite}`Koopman1931`), which contains the rules for products and for the modulus in
+{prf:ref}`prop-rules-for-the-koopman-operator`(1).
 
-In 1938 Riesz proved that for a linear operator on $L^p(0,1)$, $p>1$, that does not increase the norm the averages converge in $L^p$, and
-that in $L^1$ this holds for every function for which the averages have uniformly absolutely continuous integrals; he remarked that this
-condition is satisfied for the operator $f\mapsto f\circ S$ of a measure-preserving map $S$ of the interval (Theorems 2 and 3, pp. 276–277
-of {cite}`Riesz1938`). This contains the convergence in {prf:ref}`thm-mean-ergodic-theorem-in-lebesgue-spaces` for scalar functions on the
-interval. The proof given here is that of the book of Eisner, Farkas, Haase, and Nagel, which also identifies the limit with the conditional
-expectation given the invariant sets, and contains the characterisation of ergodicity by averages, for probability measures (Theorems 8.8
-and 8.10 and Remark 8.9, pp. 140–142 of {cite}`EisnerFarkasHaaseNagel2015`).
+Von Neumann used these operators to prove the mean ergodic theorem. For a flow the averages $\frac1{t-s}\int_s^tU_\tau f\,d\tau$ converge in
+$L^2$, as $t-s\to\infty$, to the projection of $f$ onto the functions that are fixed by all the operators $U_\tau$ (pp. 72–74 of
+{cite}`vonNeumann1932Ergodic`). He described the projection by integrals of $f$ over the sets on which a certain invariant function $G$ is
+at most $\lambda$ (pp. 74–77 of {cite}`vonNeumann1932Ergodic`), which is a conditional expectation in the present language. The paper was
+communicated on 10 December 1931 and is in the volume of 1932 (p. 70 of {cite}`vonNeumann1932Ergodic`), so that Birkhoff's proof of the
+pointwise ergodic theorem, in the volume of 1931, came out first. The mean ergodic theorem is older all the same: Birkhoff and Koopman
+report that von Neumann told them of it on 22 October 1931, and that Birkhoff found his theorem shortly afterwards (p. 281 of
+{cite}`BirkhoffKoopman1932`). Von Neumann's proof uses the spectral theorem for one-parameter groups of unitary operators. In a paper
+communicated on 4 December 1931 Hopf gave a proof without it, and showed that for an ergodic flow on a space of finite measure the limit is
+the mean value of the function (pp. 94–98 of {cite}`Hopf1932TimeAverage`). The proof that splits the space into the fixed vectors and the
+closure of the vectors $f-Uf$ is attributed to F. Riesz by Halmos (pp. 15–17 of {cite}`Halmos1956`) and by del Junco (p. 82 of
+{cite}`delJunco2023`). Del Junco gives as its source Hopf's book of 1937 {cite:p}`Hopf1937`, which we have not seen.
+
+In 1938 Riesz proved that the averages converge for every linear operator of a Hilbert space that does not increase the norm (Theorem 1, pp.
+274–275 of {cite}`Riesz1938`), and for every such operator on $L^p(0,1)$ with $p>1$ (Theorem 2, p. 276 of {cite}`Riesz1938`). In $L^1$ this
+holds for every function for which the averages have uniformly absolutely continuous integrals, and Riesz remarked that this condition is
+satisfied for the operator $f\mapsto f\circ S$ of a measure-preserving map $S$ of the interval (Theorem 3, p. 277 of {cite}`Riesz1938`).
+This contains the convergence in {prf:ref}`thm-mean-ergodic-theorem-in-lebesgue-spaces` for scalar functions on the interval. The proof
+given here is that of the book of Eisner, Farkas, Haase, and Nagel. For scalar functions and probability measures this book also has the
+description of the fixed vectors in {prf:ref}`prop-fixed-space-of-the-koopman-operator`, the limit as a conditional expectation, and the
+characterisation of ergodicity by averages (Theorems 8.8 and 8.10 and Remark 8.9, pp. 140–142 of {cite}`EisnerFarkasHaaseNagel2015`).
 
 Khintchine published his sharpening of the recurrence theorem in 1935. He considers a flow on a set $V$ of finite measure, and proves for a
 measurable set $E$ with the measure $|E|$ that the measure of $E\cap E_t$, where $E_t$ is the image of $E$ at the time $t$, exceeds
 $\frac{|E|^2}{|V|}-\varepsilon$ for a relatively dense set of times $t$ (pp. 177–179 of {cite}`Khintchine1935`). As here, the proof shows
 that the averages of these measures over long intervals of time are close to a number that is at least $\frac{|E|^2}{|V|}$, uniformly in the
-position of the interval. Khintchine also notes that the bound cannot be improved.
+position of the interval. Khintchine also notes that the bound cannot be improved. For maps the theorem and its deduction from the mean
+ergodic theorem are in the book of Eisner and Farkas (Theorem 7.6, p. 141 of {cite}`EisnerFarkas2025`).
 
-That the eigenvalues of an ergodic map with pure point spectrum, that is, with an orthonormal basis of eigenfunctions, form a group is
-stated by Halmos and von Neumann in 1942 for spaces of measure one (p. 346 of {cite}`HalmosVonNeumann1942`). For the proof in the case of
-flows they refer to von Neumann's paper of 1932 on operators in classical mechanics {cite:p}`vonNeumann1932Operatorenmethode`, (footnote 14,
-p. 346 of {cite}`HalmosVonNeumann1942`), which we have not seen. Halmos's lectures contain {prf:ref}`thm-eigenfunctions-of-ergodic-maps` and
-{prf:ref}`thm-group-of-eigenvalues` for bijective maps of a space of finite measure and square integrable functions (p. 34 of
-{cite}`Halmos1956`), and the book of Eisner, Farkas, Haase, and Nagel has them for probability measures and maps that need not be bijective
-(Proposition 7.18, p. 127 of {cite}`EisnerFarkasHaaseNagel2015`).
+The results on eigenfunctions also go back to Koopman's paper. He shows that the modulus of an eigenfunction of a flow is invariant, that
+one may take it to be $1$ if there are no invariant functions but the constants, and that a product of powers of such eigenfunctions is an
+eigenfunction for the corresponding product of eigenvalues (p. 318 of {cite}`Koopman1931`). In a paper of 1932 von Neumann stated for
+ergodic flows on a space of finite measure that all eigenfunctions have constant modulus, that the eigenvalues are simple, and that the
+numbers $\lambda$ for which the functions $e^{i\lambda t}$ of the time occur as eigenvalues form an additive group (Satz 4 and the text
+after it, pp. 624–625 of {cite}`vonNeumann1932Operatorenmethode`). Halmos and von Neumann stated the last fact for maps with an orthonormal
+basis of eigenfunctions in 1942 (p. 346 of {cite}`HalmosVonNeumann1942`). Halmos's lectures contain
+{prf:ref}`thm-eigenfunctions-of-ergodic-maps` and {prf:ref}`thm-group-of-eigenvalues` for invertible maps of a space of finite measure and
+square integrable functions (p. 34 of {cite}`Halmos1956`), and the book of Eisner, Farkas, Haase, and Nagel has them, with items (1) and (2)
+of {prf:ref}`prop-eigenfunctions-of-measure-preserving-maps`, for probability measures and maps that need not be bijective (Proposition
+7.18, p. 127 of {cite}`EisnerFarkasHaaseNagel2015`). Fourier series were used by Hopf to show that certain linear flows on a torus are
+ergodic (p. 98 of {cite}`Hopf1932TimeAverage`), and by Halmos for the rotations in {prf:ref}`ex-eigenvalues-on-the-circle` (p. 26 of
+{cite}`Halmos1956`).
 
 % formalisation-note
 
@@ -534,4 +557,5 @@ measurable real functions, `FixedSpace.lean` and `InvariantSigma.lean` have its 
 `MeanErgodic.lean` has the mean ergodic theorem in $L^2$ for functions with values in a Hilbert space, `CondExpProjection.lean` has the
 limit as a conditional expectation, and `PointwiseErgodic.lean` has the convergence in $L^p$, which is deduced there from the pointwise
 theorem. The eigenfunctions of ergodic maps are in `TauCeti/Dynamics/Ergodic/Eigenfunction.lean`, for functions with values in a normed
-field.
+field. The recurrence theorem of Khintchine and the convergence of the averages with the factors $c^{-k}$ are not among the formalised
+results.

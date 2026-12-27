@@ -4,9 +4,10 @@
 The pointwise ergodic theorem, also called Birkhoff's ergodic theorem, says that for a map $T$ that preserves a finite measure and an
 integrable function $f$ the averages $\frac1n\big(f(x)+f(T(x))+\dots+f(T^{n-1}(x))\big)$ converge for almost every point $x$. The limit is
 the conditional expectation of $f$ given the invariant sets. If $T$ is ergodic, it is the mean value of $f$ over the whole space, so that
-the mean over the time is equal to the mean over the space. For example, let $T(x)=10x-\lfloor10x\rfloor$ for $x\in[0,1)$, and let $f(x)=1$
-if the first decimal digit of $x$ is a seven, and $f(x)=0$ otherwise. The map is ergodic for Lebesgue measure, and the theorem says that for
-almost every number $x$ the relative frequency of the sevens among its first $n$ decimal digits converges to $\frac1{10}$ as $n\to\infty$.
+the average over the time is equal to the average over the space. For example, let $T(x)=10x-\lfloor10x\rfloor$ for $x\in[0,1)$, and let
+$f(x)=1$ if the first decimal digit of $x$ is a seven, and $f(x)=0$ otherwise. The map is ergodic for Lebesgue measure, and the theorem says
+that for almost every number $x$ the relative frequency of the sevens among its first $n$ decimal digits converges to $\frac1{10}$ as
+$n\to\infty$.
 
 This page contains, as its main results, Birkhoff's theorem for finite measures ({prf:ref}`thm-birkhoff-ergodic-theorem`) and for ergodic
 maps ({prf:ref}`thm-birkhoff-theorem-for-ergodic-maps`), for functions with values in a Banach space; the convergence almost everywhere for
@@ -21,7 +22,9 @@ It also contains the lemma that the functions with convergent averages form a cl
 ({prf:ref}`prop-averages-in-both-directions`); nonnegative functions whose integral may be infinite
 ({prf:ref}`prop-averages-of-nonnegative-functions`); Maker's theorem in $L^p$ ({prf:ref}`thm-maker-theorem-in-lebesgue-spaces`) and for
 ergodic maps ({prf:ref}`cor-maker-theorem-for-ergodic-maps`); the averages of a convergent sequence of functions along an orbit
-({prf:ref}`prop-averages-of-a-sequence-of-functions`); and examples ({prf:ref}`ex-pointwise-ergodic-theorem`).
+({prf:ref}`prop-averages-of-a-sequence-of-functions`); examples with digits and rotations ({prf:ref}`ex-pointwise-ergodic-theorem`); and a
+function that is not integrable although its averages converge to $0$ at every point
+({prf:ref}`ex-convergent-averages-of-a-nonintegrable-function`).
 
 **Conventions.** The conventions are those of [](#sec-birkhoff-sums) and [](#sec-koopman-operator-mean-ergodic-theorem). In particular
 $\mathbb{N}=\{0,1,2,\dots\}$, $S_nf$ and $A_nf$ are the Birkhoff sums and averages of a function $f$ under the map $T$
@@ -34,6 +37,9 @@ and $\mu(A)$ is the measure of a set $A\in\mathcal{A}_\mu$ for the completion of
 
 (sec-pe-convergence)=
 ## Convergence almost everywhere
+
+The proof has two parts. For the functions in a dense set the averages converge for simple reasons, and the maximal inequality extends the
+convergence to all functions. The second part is the following lemma.
 
 :::{prf:lemma} Functions with convergent averages
 :label: lem-closedness-of-convergence-almost-everywhere
@@ -253,9 +259,10 @@ $(r,\infty]$ with rational $r\geq0$ separate its points. Since $c\,\mu(X)=\int h
 The first statement follows from (1), and it implies the second one.
 :::
 
-For functions that take both signs, the last statement of (2) is not true in general. For infinite measures it fails also for nonnegative
-functions: under the translation $x\mapsto x+1$ of the integers with counting measure, which is ergodic, the averages of every real function
-that vanishes on $\{0,1,2,\dots\}$ converge to $0$ at every point, whether or not it is integrable.
+For functions that take both signs, the last statement of (2) is not true in general: the averages can converge to $0$ at every point
+although the function is not integrable ({prf:ref}`ex-convergent-averages-of-a-nonintegrable-function`). For infinite measures the statement
+fails also for nonnegative functions: under the translation $x\mapsto x+1$ of the integers with counting measure, which is ergodic, the
+averages of every real function that vanishes on $\{0,1,2,\dots\}$ converge to $0$ at every point, whether or not it is integrable.
 
 (sec-pe-maker)=
 ## Functions that change with the time
@@ -410,38 +417,99 @@ $A_nf(u)\to\int f\,d\lambda$ is closed. Its complement is an open null set, and 
 Item (1) holds for almost every $x$ and all bases at the same time, because the bases are countable in number, and for blocks of digits as
 well; compare {prf:ref}`thm-borel-normal-numbers`.
 
+The next example shows that {prf:ref}`prop-averages-of-nonnegative-functions`(2) needs a function of one sign. The space consists of levels
+above the interval $[0,1)$, and a point climbs from level to level until it falls back to the interval. A large value of the function is
+taken at a high level only, and there it is cancelled by the next value.
+
+:::{prf:example} Convergent averages of a function that is not integrable
+:label: ex-convergent-averages-of-a-nonintegrable-function
+
+Let $\lambda$ be Lebesgue measure on $[0,1)$, and let $R\colon[0,1)\to[0,1)$ be ergodic for $\lambda$, such as the map
+$u\mapsto2u-\lfloor2u\rfloor$ ({prf:ref}`ex-pointwise-ergodic-theorem`(1) for $b=2$). Let $a_0=1$, and let $a_{2i-1}=a_{2i}=i^{-3/2}$ for
+every integer $i\geq1$. Let
+
+$$
+X=\{(u,j)\in[0,1)\times\mathbb{N}:u<a_j\}\qquad\text{and}\qquad
+T(u,j)=\begin{cases}(u,j+1)&\text{if }u<a_{j+1},\\(R(u),0)&\text{if }u\geq a_{j+1} .\end{cases}
+$$
+
+A set $A\subseteq X$ is measurable if the sets $A_j=\{u:(u,j)\in A\}$ are Borel sets for all $j\in\mathbb{N}$, and its measure is
+$\mu(A)=\sum_{j\in\mathbb{N}}\lambda(A_j)$. Let $f(u,0)=0$, $f(u,2i-1)=\sqrt i$, and $f(u,2i)=-\sqrt i$ for $i\geq1$. Then $\mu$ is finite,
+the map $T$ is ergodic for $\mu$, and $A_nf(x)\to0$ as $n\to\infty$ for every $x\in X$, but $f$ is not integrable.
+:::
+
+:::{prf:proof}
+We have $\mu(X)=\sum_ja_j=1+2\sum_{i\geq1}i^{-3/2}<\infty$ and $\int|f|\,d\mu=2\sum_{i\geq1}\sqrt i\,i^{-3/2}=2\sum_{i\geq1}\frac1i=\infty$.
+
+The sequence of the numbers $a_j$ is nonincreasing, it converges to $0$, and $a_0=1$. So the interval $(0,1)$ is the disjoint union of the
+intervals $[a_{j+1},a_j)$ with $j\in\mathbb{N}$. Let $A\subseteq X$ be measurable. The points $u$ with $(u,j)\in T^{-1}(A)$ form the set
+$A_{j+1}\cup\big(R^{-1}(A_0)\cap[a_{j+1},a_j)\big)$. So $T$ is measurable, and
+
+$$
+\mu(T^{-1}(A))=\sum_{j\in\mathbb{N}}\lambda(A_{j+1})+\lambda(R^{-1}(A_0))=\sum_{j\in\mathbb{N}}\lambda(A_{j+1})+\lambda(A_0)=\mu(A) .
+$$
+
+Let $T^{-1}(A)=A$. Since $(u,j)=T^j(u,0)$ for every $(u,j)\in X$, a point $(u,j)$ of $X$ belongs to $A$ if and only if $u\in A_0$. If
+$0<u<1$ and $j$ is the largest index with $u<a_j$, then $T^{j+1}(u,0)=(R(u),0)$, and so $u\in A_0$ if and only if $R(u)\in A_0$. Hence
+$R^{-1}(A_0)=A_0$ almost everywhere, and $A_0$ is null or conull for $\lambda$. Then $A$ is null or conull for $\mu$, and $T$ is ergodic by
+{prf:ref}`thm-ergodicity-and-invariant-sets`(1).
+
+Let $\psi(u,2i)=\sqrt i$ for $i\geq1$, and let $\psi(u,j)=0$ if $j$ is odd or $0$. Then $f=\psi\circ T-\psi$. Indeed, $T$ takes a point of
+the level $2i-1$ to the level $2i$, because $a_{2i}=a_{2i-1}$, and it takes a point of an even level to the next level or to the level $0$.
+By {prf:ref}`prop-birkhoff-sums-of-coboundaries`(1) we have $S_nf=\psi\circ T^n-\psi$. The point $T^n(u,j)$ lies at most at the level $j+n$,
+and so $0\leq\psi(T^n(u,j))\leq\sqrt{j+n}$. Therefore $|A_nf(u,j)|\leq\frac1n\big(\sqrt{j+n}+\sqrt j\big)\to0$.
+:::
+
 % history
 
-Birkhoff proved the ergodic theorem in 1931, for a flow on a closed analytic manifold that preserves a volume. He first shows that for
-almost every trajectory the mean time between two crossings of a given surface exists, and that it is the same in both directions of time,
-and he deduces that for almost every trajectory the share of the time that it spends in a given measurable set has a limit (pp. 656–660 of
-{cite}`Birkhoff1931`). For flows with a property that he calls strong transitivity the limit is the ratio of the volume of the set to the
-volume of the manifold (p. 660 of {cite}`Birkhoff1931`). He mentions that von Neumann had proved the convergence in the mean, and that this
-result was not published at the time (p. 656 of {cite}`Birkhoff1931`); it is the mean ergodic theorem of Page
-{prf:ref}`sec-koopman-operator-mean-ergodic-theorem`.
+Birkhoff proved the ergodic theorem in two notes of 1931, communicated on 27 November and on 1 December, on flows that preserve a volume on
+a closed analytic manifold. The first one is about strongly transitive flows, for which every measurable set of complete trajectories has
+measure zero or full measure. For almost every trajectory of such a flow the mean time between two crossings of a given surface exists, and
+it has the same value for all of them (pp. 650–651 of {cite}`Birkhoff1931Recurrence`). In the second note this hypothesis is dropped. The
+mean time exists for almost every trajectory, it is the same in both directions of time, and Birkhoff deduces that for almost every
+trajectory the share of the time that it spends in a given measurable set has a limit (pp. 656–660 of {cite}`Birkhoff1931`). For strongly
+transitive flows the limit is the ratio of the volume of the set to the volume of the manifold (p. 660 of {cite}`Birkhoff1931`).
 
-In 1933 Khintchine simplified the proof. He observed that the analytic character of the flow plays no role, so that the theorem holds for
-every stationary motion of a set of finite volume in itself that preserves the measure, and he stated it for every integrable function (pp.
-485–486 of {cite}`Khintchine1933`). F. Riesz stated the theorem for maps that need not be injective, for a finite or infinite measure, with
-an integrable limit function that is invariant almost everywhere. He was led to maps that are not injective by Borel's theorem on decimal
-digits (pp. 223–228 of {cite}`Riesz1944Ergodique`). The version with an arbitrary measure space is in the lectures of Halmos, with the
-remarks that the limit is the mean value for ergodic maps of a space of finite measure and zero for ergodic maps of a space of infinite
-measure, and that a nonnegative function is integrable if its averages under an ergodic map of a space of finite measure converge to finite
-limits almost everywhere (pp. 18–21 and 31–32 of {cite}`Halmos1956`). Halmos also gives an example, which he credits to Gerstenhaber, of a
-function with both signs for which this last statement fails (pp. 32–33 of {cite}`Halmos1956`).
+The mean ergodic theorem of [](#sec-koopman-operator-mean-ergodic-theorem) was proved before this theorem and published after it. Both notes
+refer to von Neumann's results on the convergence in the mean (p. 651 of {cite}`Birkhoff1931Recurrence`), which the second one calls not yet
+published (p. 656 of {cite}`Birkhoff1931`). Birkhoff and Koopman wrote in 1932 that von Neumann had told them his theorem on 22 October
+1931, together with the question whether the averages converge along almost every trajectory, and that Birkhoff obtained his result shortly
+afterwards, by new methods (p. 281 of {cite}`BirkhoffKoopman1932`). Von Neumann gives the same order of the two proofs (footnote 19, p. 591
+of {cite}`vonNeumann1932Operatorenmethode`).
+
+In a paper communicated on 4 December 1931 Hopf gave the theorem the form of a statement on the averages of a bounded measurable function
+under a one-to-one map that preserves a finite measure (p. 99 of {cite}`Hopf1932TimeAverage`). Khintchine extended it in 1933 to all
+integrable functions, for flows that preserve the measure of a set of finite volume and need not be analytic, with a simpler proof. He also
+showed that the limit is the mean value of the function if the set is not the union of two invariant parts of positive measure (pp. 485–488
+of {cite}`Khintchine1933`). Kolmogorov simplified the proof again in 1937, in the language of stationary sequences of random variables with
+finite expectation (pp. 367–368 of {cite}`Kolmogorov1937`).
+
+Infinite measures were treated soon afterwards. Stepanoff proved in 1936, for flows on a manifold that is not the union of two invariant
+sets of positive measure, that the share of the time that almost every trajectory spends in a measurable part of a compact set tends to zero
+if the invariant measure of the manifold is infinite (p. 241 of {cite}`Stepanoff1936`); this is
+{prf:ref}`cor-birkhoff-averages-for-infinite-measures` for flows and indicator functions. In 1939 Yosida and Kakutani proved, with
+Kolmogorov's argument, that the averages of an integrable function under a one-to-one map that preserves a finite or infinite measure
+converge almost everywhere, and that the limit is integrable (Theorem 1, pp. 165–168 of {cite}`YosidaKakutani1939`). F. Riesz allowed, in
+1944, maps that are not one-to-one, to which he was led by Borel's theorem on decimal digits (pp. 223–228 of {cite}`Riesz1944Ergodique`).
+Halmos's lectures contain this version, with the remarks that the limit is the mean value for ergodic maps of a space of finite measure and
+zero for ergodic maps of a space of infinite measure, and that a nonnegative function is integrable if its averages under an ergodic map of
+a space of finite measure converge to finite limits almost everywhere (pp. 18–21 and 31–32 of {cite}`Halmos1956`).
+{prf:ref}`ex-convergent-averages-of-a-nonintegrable-function` is taken from these lectures, where it is credited to Gerstenhaber (pp. 32–33
+of {cite}`Halmos1956`).
 
 In 1982 Katznelson and Weiss gave a short proof for probability measures that does not use a maximal inequality, and noted that it
 identifies the limit as a conditional expectation given the invariant sets (pp. 291–293 of {cite}`KatznelsonWeiss1982`). The proof of this
-page, with a dense set of functions for which the convergence is clear and a maximal inequality that extends it to the closure, is outlined
-in the survey of del Junco (pp. 82–84 of {cite}`delJunco2023`), and it is carried out in the book of Eisner, Farkas, Haase, and Nagel for a
-class of positive operators on an arbitrary measure space (Theorem 11.4 and Section 11.2, pp. 212–218 of
-{cite}`EisnerFarkasHaaseNagel2015`).
+page, with a dense set of functions and a maximal inequality, is outlined for finite measures in the survey of del Junco (pp. 82–84 of
+{cite}`delJunco2023`). The book of Eisner, Farkas, Haase, and Nagel carries it out for scalar functions, an arbitrary measure, and positive
+operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$; the analogue of
+{prf:ref}`lem-closedness-of-convergence-almost-everywhere` is called Banach's principle there (Theorem 11.4, p. 212, and Section 11.2, pp.
+214–218 of {cite}`EisnerFarkasHaaseNagel2015`).
 
-Maker's theorem is of 1940 {cite:p}`Maker1940`. We have not seen the paper. Kułaga-Przymus and Lemańczyk state the theorem under this name,
-for ergodic maps, functions $g_j$ with an integrable supremum, and the averages of {prf:ref}`thm-maker-ergodic-theorem` (Theorem 1.22 of
-{cite}`KulagaPrzymusLemanczyk2023`). {prf:ref}`prop-averages-of-a-sequence-of-functions` for ergodic maps of a probability space is
-attributed by O'Brien to Breiman's paper of 1957 on the entropy of stochastic processes {cite:p}`Breiman1957`, (Theorem 1.1 of
-{cite}`OBrien2026`), which we have not seen either; O'Brien's paper is a preprint.
+Eisner and Farkas (p. 171 of {cite}`EisnerFarkas2025`) name a paper of Maker of 1940 {cite:p}`Maker1940` and one of Breiman of 1957
+{cite:p}`Breiman1957` as generalisations of Birkhoff's theorem to sequences of functions. We have not seen these two papers. Kułaga-Przymus
+and Lemańczyk state {prf:ref}`thm-maker-ergodic-theorem` under Maker's name for ergodic maps of a probability space and scalar functions
+with an integrable supremum (Theorem 1.22 of {cite}`KulagaPrzymusLemanczyk2023`). Under the same hypotheses O'Brien credits
+{prf:ref}`prop-averages-of-a-sequence-of-functions` to Breiman (Theorem 1.1 of {cite}`OBrien2026`), in a preprint.
 
 % formalisation-note
 
@@ -449,4 +517,5 @@ The formalisation links on this page point to Tau Ceti, in the directory `TauCet
 Birkhoff's theorem, for functions with values in a Banach space and finite measures, the case of ergodic maps, and the frequency of visits
 are in `PointwiseErgodic.lean`, and Maker's theorem is in `Maker.lean`. The proof there follows the upper and lower limits of the averages
 of a real function, with the maximal inequality on invariant sets, and passes to functions with values in a Banach space at the end.
-Convergence almost everywhere for infinite measures is not among these results.
+Convergence almost everywhere for infinite measures, the averages of nonnegative functions that are not integrable, and
+{prf:ref}`prop-averages-of-a-sequence-of-functions` are not among these results.

@@ -3,15 +3,17 @@
 The Birkhoff sums of a function under a map are the sums of the values of the function at the first points of an orbit of the map, and the
 Birkhoff averages are these sums divided by the number of the points. For example, let $T(x)=10x-\lfloor10x\rfloor$ for $x\in[0,1)$, and let
 $f(x)=1$ if the first decimal digit of $x$ is a seven, and $f(x)=0$ otherwise. The Birkhoff sum
-$f(x)+f(T(x))+\dots+f(T^{n-1}(x))$ is then the number of the sevens among the first $n$ decimal digits of $x$, and the Birkhoff average is
-their relative frequency. If $T$ preserves a finite measure and $f$ is integrable, then the averages converge at almost every point; this
-is the pointwise ergodic theorem (Theorem~\ref{thm:birkhoff-ergodic-theorem}), whose proof rests on the inequalities of this page.
+$f(x)+f(T(x))+\dots+f(T^{n-1}(x))$ is then the number of sevens among the first $n$ decimal digits of $x$, and the Birkhoff average is
+their relative frequency. If a map preserves a finite measure, then the averages of every integrable function converge at almost every
+point. This is the pointwise ergodic theorem (Theorem~\ref{thm:birkhoff-ergodic-theorem}), whose proof rests on the inequalities of this
+page.
 
-This page contains, as its main results, the theorem that on a finite cycle every function is an invariant function up to a coboundary
-(Theorem~\ref{thm:cohomological-equation-on-cycles}); the maximal ergodic theorem (Theorem~\ref{thm:maximal-ergodic-theorem}); the maximal
+This page contains, as its main results, the theorem that, if the $m$th iterate of a map is the identity, every function with values in a
+real vector space differs from its $m$th Birkhoff average by a coboundary (Theorem~\ref{thm:cohomological-equation-on-cycles}); the maximal
+ergodic theorem for integrable functions and an arbitrary invariant measure (Theorem~\ref{thm:maximal-ergodic-theorem}); the maximal
 inequality for the set on which some average exceeds a given number (Theorem~\ref{thm:maximal-inequality}), with its consequence for
-functions with values in a normed space (Corollary~\ref{cor:weak-type-inequality-for-birkhoff-averages}); and the dominated ergodic
-theorem, which bounds the supremum of the averages in $L^p$ for $p>1$ (Theorem~\ref{thm:dominated-ergodic-theorem}).
+functions with values in a normed space (Corollary~\ref{cor:weak-type-inequality-for-birkhoff-averages}); and the dominated ergodic theorem,
+which bounds the supremum of the averages in $L^p$ for $p>1$ (Theorem~\ref{thm:dominated-ergodic-theorem}).
 
 It also contains the definition of the sums and averages (Definition~\ref{def:birkhoff-sum}); their rules
 (Proposition~\ref{prop:rules-for-birkhoff-sums}), with those for semiconjugate maps and iterates
@@ -52,7 +54,8 @@ function $A_nf=\frac1nS_nf$. If the map has to be named, we write $S_n^Tf$ and $
 \end{definition}
 
 The average $A_nf(x)$ is the only element $v$ of $M$ with $nv=S_nf(x)$. So it does not depend on the field if $M$ is a vector space over
-several fields.
+several fields. The most useful of the following rules is the third equation in (1): it says how a Birkhoff sum splits at an intermediate
+time.
 
 \begin{proposition}[Rules for Birkhoff sums and averages]\label{prop:rules-for-birkhoff-sums}
 \uses{def:birkhoff-sum}
@@ -100,6 +103,8 @@ $0\leq l<kn$ has exactly one representation $l=kj+i$ of this kind.
 
 \subsection{Coboundaries and periodic points}\label{sec:bs-coboundaries}
 
+The Birkhoff sums of a function of the form $\psi\circ T-\psi$ telescope, and so they are known explicitly.
+
 \begin{definition}[Coboundaries]\label{def:coboundary-of-a-map}
 Let $T\colon X\to X$ be a map of a set, and let $G$ be an abelian group. A function $f\colon X\to G$ is a \emph{coboundary} for $T$ if there
 is a function $\psi\colon X\to G$ with $f=\psi\circ T-\psi$. Every such function $\psi$ is a \emph{transfer function} of $f$. Two functions
@@ -127,8 +132,10 @@ Proposition~\ref{prop:rules-for-birkhoff-sums}(2), (3), and~(5). The converse is
 (2) The equation $\psi'\circ T-\psi'=\psi\circ T-\psi$ is another form of $(\psi'-\psi)\circ T=\psi'-\psi$.
 \end{proof}
 
-If $G$ is a normed space and $\|\psi(x)\|\leq C$ for every $x\in X$, then $\|S_nf(x)\|\leq2C$ for all $x$ and $n$. So the averages of a
-coboundary with a bounded transfer function converge to $0$ uniformly.
+Let $f=\psi\circ T-\psi$ have values in a normed space, and let $\|\psi(x)\|\leq C$ for every $x\in X$. Then $\|S_nf(x)\|\leq2C$ for all $x$
+and $n$. So the averages of a coboundary with a bounded transfer function converge to $0$ uniformly.
+
+At a periodic point the Birkhoff sums are determined by the values of the function on a finite set, and the averages converge.
 
 \begin{proposition}[Birkhoff sums at periodic points]\label{prop:birkhoff-sums-at-periodic-points}
 \uses{def:birkhoff-sum, def:periodic-point}
@@ -149,6 +156,9 @@ Proposition~\ref{prop:rules-for-birkhoff-sums}(4), and the second equation follo
 (2) Let $n=qp+r$ with $0\leq r<p$. By (1) we have $S_nf(x)-nA_pf(x)=S_rf(x)-rA_pf(x)$. The right side has only $p$ possible values, and so
 its quotient by $n$ converges to $0$.
 \end{proof}
+
+If all points are periodic with a common period, then every function with values in a real vector space is cohomologous to exactly one
+invariant function.
 
 \begin{theorem}[The cohomological equation on finite cycles]\label{thm:cohomological-equation-on-cycles}
 \uses{def:birkhoff-sum, def:coboundary-of-a-map, def:periodic-point}
@@ -243,7 +253,6 @@ $\underline Af=-\overline A(-f)$.
 
 \begin{proof}
 \uses{prop:rules-for-birkhoff-sums, thm:limsup-sums-products}
-\source{see also \cite[pp.~486--487]{Khintchine1933}}
 We first show that $\limsup_n(u_nt_n+v_n)=\limsup_nt_n$ if $(t_n)$, $(u_n)$, and $(v_n)$ are sequences of real numbers with $u_n\to1$ and
 $v_n\to0$. If $c'$ is a real number with $c'>\limsup_nt_n$, then $t_n<c'$ and $u_n>0$ for all large $n$, and so $u_nt_n+v_n<u_nc'+v_n$, where
 the right side converges to $c'$. Therefore $\limsup_n(u_nt_n+v_n)\leq c'$, and this proves $\limsup_n(u_nt_n+v_n)\leq\limsup_nt_n$. The
@@ -360,6 +369,10 @@ The measure $\frac1n\sum_{k=0}^{n-1}\delta_{T^k(x)}$ is called the \emph{empiric
 
 \subsection{The maximal ergodic theorem}\label{sec:bs-maximal}
 
+The theorems of this subsection bound the measure of the set on which the largest of the averages $A_1f,A_2f,\dots$ of a real function $f$
+is large. With such a bound, convergence almost everywhere passes from a dense set of functions to its closure
+(Lemma~\ref{lem:closedness-of-convergence-almost-everywhere}).
+
 \begin{definition}[Maxima of Birkhoff sums, and the maximal function]\label{def:maximal-function}
 \uses{def:birkhoff-sum, def:extended-real-numbers}
 Let $T\colon X\to X$ be a map of a set, and let $f\colon X\to\mathbb{R}$ be a function. For $n\in\mathbb{N}$ and $x\in X$ let
@@ -373,7 +386,7 @@ We have $M_nf\geq0$ because $S_0f=0$. The set $\{M_nf>0\}$ consists of the point
 
 \begin{lemma}[Recursion for the maxima]\label{lem:maxima-of-birkhoff-sums}
 \uses{def:maximal-function}
-\source{see also \cite[(2)--(4), pp.~381--382]{Garsia1965} (item (2), for positive contractions of $L^1(\mu)$)}
+\origin{\cite[(2)--(4), pp.~381--382]{Garsia1965} (item (2), for positive contractions of $L^1(\mu)$)}
 Let $T\colon X\to X$ be a map of a set, let $f\colon X\to\mathbb{R}$ be a function, and let $n\in\mathbb{N}$.
 \begin{enumerate}
 \item We have $M_{n+1}f=\max(0,f+(M_nf)\circ T)$.
@@ -392,8 +405,9 @@ $M_nf(x)\leq M_{n+1}f(x)=f(x)+M_nf(T(x))$ by (1).
 
 \begin{theorem}[Maximal ergodic theorem]\label{thm:maximal-ergodic-theorem}
 \uses{def:maximal-function, def:measure-preserving-map, def:integrable-function}
-\source{\cite[Theorem, p.~381]{Garsia1965} (the inequality for $E_n$, for positive contractions of $L^1(\mu)$ in place of
-  $f\mapsto f\circ T$); see also \cite[pp.~225--226]{Riesz1944Ergodique}, \cite[pp.~18--19]{Halmos1956}}
+\origin{\cite[Theorem~2, p.~165]{YosidaKakutani1939} (the inequality for $E$, for injective maps)}
+\source{\cite[pp.~225--226]{Riesz1944Ergodique}; \cite[Theorem, p.~381]{Garsia1965} (the inequality for $E_n$, for positive contractions of
+  $L^1(\mu)$ in place of $f\mapsto f\circ T$)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, and let $f\colon X\to\mathbb{R}$ be integrable. For
 $n\in\mathbb{N}$ let $E_n=\{M_nf>0\}$, and let $E=\bigcup_nE_n$ be the set of the points $x$ with $S_kf(x)>0$ for some $k\geq1$. Then
 \[
@@ -404,7 +418,7 @@ $n\in\mathbb{N}$ let $E_n=\{M_nf>0\}$, and let $E=\bigcup_nE_n$ be the set of th
 \begin{proof}
 \uses{lem:maxima-of-birkhoff-sums, prop:measurability-of-birkhoff-sums, prop:operations-on-measurable-functions,
   prop:invariant-measures-and-integrals, prop:rules-for-integrable-functions, thm:dominated-convergence}
-\source{see also \cite[pp.~381--382]{Garsia1965}}
+\source{\cite[pp.~381--382]{Garsia1965}}
 The functions $M_nf$ are measurable, and $0\leq M_nf\leq\sum_{k=0}^{n-1}|f|\circ T^k$. So $M_nf$ is integrable, and
 $\int(M_nf)\circ T\,d\mu=\int M_nf\,d\mu$ by Proposition~\ref{prop:invariant-measures-and-integrals}(1). We integrate the inequality of
 Lemma~\ref{lem:maxima-of-birkhoff-sums}(2) and obtain
@@ -420,7 +434,6 @@ an infinite measure the function $f-a$ is not integrable if $f$ is and $a\neq0$,
 
 \begin{theorem}[Maximal inequality]\label{thm:maximal-inequality}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space, def:integrable-function}
-\source{see also \cite[Theorem~11.11, p.~216]{EisnerFarkasHaaseNagel2015} (item (1) for nonnegative functions)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, let $f\colon X\to\mathbb{R}$ be measurable, and let
 $a\in\mathbb{R}$. For $N\geq1$ let $E_N$ be the set of the points $x$ with $A_nf(x)>a$ for some $n$ with $1\leq n\leq N$, and let
 $E=\{f^*>a\}=\bigcup_NE_N$.
@@ -458,7 +471,7 @@ $\mu(E)\leq a^{-p}\|f\|_p^p$. So $f$ is integrable on $E$, and the last inequali
 
 \begin{corollary}[Weak type inequality for Birkhoff averages]\label{cor:weak-type-inequality-for-birkhoff-averages}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space, def:almost-everywhere}
-\source{see also \cite[Corollary~11.12, p.~217]{EisnerFarkasHaaseNagel2015} (for scalar functions)}
+\source{\cite[Corollary~11.12, p.~217]{EisnerFarkasHaaseNagel2015} (the first inequality, for the nonnegative function $\|f\|$)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, let $V$ be a normed space, let $1\leq p<\infty$, and let
 $f\in L^p(\mu;V)$. Let $\|f\|^*$ be the maximal function of $\|f\|$. Then
 \[
@@ -476,7 +489,8 @@ contained in $\{\|f\|^*>a\}$ for every $a>0$, and so it is a null set.
 
 \begin{theorem}[Dominated ergodic theorem]\label{thm:dominated-ergodic-theorem}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space}
-\source{see also \cite[(10), p.~84]{delJunco2023}, \cite[Chapter~11, Exercise~6, p.~223]{EisnerFarkasHaaseNagel2015} (for scalar functions)}
+\origin{\cite[Theorem~I, pp.~150--151]{Fukamiya1940} (for real functions and finite measures)}
+\source{\cite[Chapter~11, Exercise~6, p.~223]{EisnerFarkasHaaseNagel2015} (the second inequality, for the function $\|f\|$ and $p<\infty$)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, let $V$ be a normed space, let $1<p\leq\infty$, and let
 $f\in L^p(\mu;V)$. Then
 \[
@@ -509,8 +523,8 @@ where the last step is Hölder's inequality for the exponents $p$ and $\frac p{p
 $\|G\|_p\leq\frac p{p-1}\|g\|_p$. For $N\to\infty$ the functions $G$ increase to $g^*$, and the claim follows by monotone convergence.
 \end{proof}
 
-For $p=1$ the inequality fails: the maximal function of an integrable function need not be integrable, as the second of the following
-examples shows.
+For $p=1$ there is no such inequality: the maximal function of an integrable function need not be integrable
+(Example~\ref{ex:birkhoff-averages}(2)).
 
 \begin{example}[Binary digits, and a translation]\label{ex:birkhoff-averages}
 \uses{def:birkhoff-sum, def:maximal-function, thm:lebesgue-measure, cor:weak-type-inequality-for-birkhoff-averages}
@@ -542,32 +556,42 @@ $\sum_{k\geq0}\frac1{k+1}=\infty$. For $0<a<1$ the measure of $\{f^*>a\}$ is the
 between $\frac1a-1$ and $\frac1a$.
 \end{proof}
 
-The first example does not contradict the pointwise ergodic theorem: the points at which the averages do not converge form a null set.
+The first example does not contradict the pointwise ergodic theorem, because the points at which the averages do not converge form a null
+set for Lebesgue measure.
 
 \history
 
-Sums of a function along the orbits of a map are the subject of Birkhoff's proof of the ergodic theorem, of 1931. For a flow and a surface
-that the trajectories cross he considers the time $t_n(P)$ that passes until the trajectory from the point $P$ crosses the surface for the
-$n$th time. This is the Birkhoff sum of the function $t_1$ under the map $T$ that takes a point to the next crossing, and Birkhoff writes down
-the functional equation $t_n(P)=t_1(T^{n-1}(P))+t_{n-1}(P)$ \cite[p.~659]{Birkhoff1931}. His proof rests on a lemma: if the upper limit of
-$\frac1nt_n$ is greater than $\lambda$ at every point of a measurable set $S$ that is invariant up to a null set, then the integral of $t_1$ over
-$S$ is at least $\lambda$ times the measure of $S$ \cite[pp.~656--657]{Birkhoff1931}. In 1933 Khintchine worked with the upper and the lower
-limit of the averages of an arbitrary integrable function, and noted that they do not change along an orbit
-\cite[pp.~485--487]{Khintchine1933}.
+Birkhoff used such sums in two notes of 1931 on flows that preserve a volume on a closed analytic manifold. For a surface that the
+trajectories cross he considers the time $t_n(P)$ that passes until the trajectory from the point $P$ crosses the surface for the $n$th time.
+If $T$ is the map that takes a point of the surface to the next crossing, then $t_n(P)=t_1(T^{n-1}(P))+t_{n-1}(P)$, and so $t_n$ is the
+Birkhoff sum of $t_1$ under $T$ \cite[(2) and (3), p.~652]{Birkhoff1931Recurrence}. His proof of the ergodic theorem rests on a lemma: if
+$\lambda>0$ and the upper limit of $\frac1nt_n$ is at least $\lambda$ at every point of a measurable set $S$ that is invariant up to a null
+set, then the integral of $t_1$ over $S$ is at least $\lambda$ times the measure of $S$ \cite[pp.~656--657]{Birkhoff1931}. Hopf stated the
+lemma in 1932 for the averages $\frac1n(f+f\circ T+\dots+f\circ T^{n-1})$ of a bounded measurable function under a one-to-one map $T$ that
+preserves a finite measure \cite[p.~99]{Hopf1932TimeAverage}. In 1933 Khintchine treated integrable functions and flows, and derived from an
+identity for the averages that the set of the points at which the upper limit is greater than one number and the lower limit is less than
+another is invariant \cite[pp.~486--487]{Khintchine1933}.
 
-F.~Riesz reports that Yosida and Kakutani replaced the upper limit in Birkhoff's lemma by the supremum, and called the result the maximal
-ergodic theorem \cite[p.~225]{Riesz1944Ergodique}. Their paper is of 1939 \cite{YosidaKakutani1939}. Eisner, Farkas, Haase, and Nagel add that
-Wiener obtained a slightly weaker form in the same year \cite{Wiener1939}, and that Hopf extended the theorem to operators in 1954
-\cite{Hopf1954}, \cite[Notes to Chapter~11, p.~222]{EisnerFarkasHaaseNagel2015}. We have not seen these three papers. Riesz deduced the theorem
-from a lemma on finite sequences of real numbers, for maps that need not be injective and for finite or infinite measures
-\cite[pp.~224--226]{Riesz1944Ergodique}, and Halmos's lectures of 1955 follow his proof \cite[pp.~18--19]{Halmos1956}. The short proof with the
-maxima $M_nf$ was published by Garsia in 1965, for a positive linear operator on $L^1(\mu)$ that does not increase the norm
-\cite[pp.~381--382]{Garsia1965}. This is the proof given here for the operator $f\mapsto f\circ T$.
+In 1939 Yosida and Kakutani replaced the upper limit in the lemma by the supremum, and called the result the maximal ergodic theorem. For a
+one-to-one map that preserves a finite or infinite measure, an integrable function $f$, and every real number $a$ they proved the inequality
+$a\,\mu(E)\leq\int_Ef\,d\mu$ for the set $E=\{f^*>a\}$ \cite[Theorem~2, pp.~165--167]{YosidaKakutani1939}. They report that the weaker
+inequality $a\,\mu(E)\leq\int f\,d\mu$ for nonnegative functions on a space of finite measure had been obtained by Wiener
+\cite[p.~166]{YosidaKakutani1939} in a paper of the same year \cite{Wiener1939}. The dominated ergodic theorem for real functions on a space
+of finite measure, with the constant $\frac p{p-1}$, is in a note of Fukamiya, who adds that it was already in Wiener's paper \cite[Theorem~I
+and the last note, pp.~150--151]{Fukamiya1940}. Yosida and Kakutani remark that Wiener's argument also shows for infinite measures that
+$f^*\in L^p(\mu)$ if $f\in L^p(\mu)$ and $p>1$ \cite[p.~168]{YosidaKakutani1939}. We have not seen Wiener's paper.
 
-The inequality for functions in $L^p(\mu)$ and an arbitrary measure, Theorem~\ref{thm:maximal-inequality}(1), is in the book of Eisner, Farkas,
-Haase, and Nagel for nonnegative functions and a class of positive operators \cite[Theorem~11.11 and Corollary~11.12,
-pp.~216--217]{EisnerFarkasHaaseNagel2015}. In the same book the dominated ergodic theorem is an exercise
-\cite[Chapter~11, Exercise~6, p.~223]{EisnerFarkasHaaseNagel2015}, and it is stated in the survey of del Junco \cite[(10), p.~84]{delJunco2023}.
+F.~Riesz deduced the maximal ergodic theorem in 1944 from a lemma on finite sequences of real numbers, for maps that need not be one-to-one
+and for finite or infinite measures \cite[pp.~224--226]{Riesz1944Ergodique}. Halmos's lectures follow his proof, for the set on which some
+sum is nonnegative in place of positive \cite[pp.~18--19]{Halmos1956}. Hopf extended the theorem to positive linear operators on $L^1(\mu)$
+that do not increase the norm, in a paper of 1954 \cite{Hopf1954} that we have not seen. Garsia states it in this form, and gives the short
+proof with the maxima $M_nf$, in a note of 1965 \cite[pp.~381--382]{Garsia1965}. This is the proof given here for the operator
+$f\mapsto f\circ T$.
+
+The book of Eisner, Farkas, Haase, and Nagel has the inequality of Theorem~\ref{thm:maximal-inequality}(1) for nonnegative functions in
+$L^p(\mu)$, an arbitrary measure, and positive operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$
+\cite[Theorem~11.11 and Corollary~11.12, pp.~216--217]{EisnerFarkasHaaseNagel2015}. The dominated ergodic theorem is an exercise there, also
+for an arbitrary measure \cite[Chapter~11, Exercise~6, p.~223]{EisnerFarkasHaaseNagel2015}.
 
 % formalisation-note
 
@@ -576,7 +600,9 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathli
 \nolinkurl{NormedSpace.lean} (by Yury Kudryashov), \nolinkurl{Average.lean} (by Yury Kudryashov, Lua Viana Reis, and Oliver Butterley),
 \nolinkurl{Integrable.lean} and \nolinkurl{Maximal.lean} (by Lua Viana Reis), and \nolinkurl{QuasiMeasurePreserving.lean} (by Oliver Butterley and
 Lua Viana Reis). The average for $n=0$ is defined there, with the value $0$, and the maximal function is the supremum over all
-$n\geq0$, that is, $\max(0,f^*)$. The maximal inequality is stated for finite measures. The files of the same names in
+$n\geq0$, that is, $\max(0,f^*)$. The maximal ergodic theorem is stated for arbitrary measures, and the maximal inequality for finite
+measures and integrable functions. The maximal inequality for infinite measures and for $L^p$ with $p>1$, and the dominated ergodic theorem,
+are not among the formalised results. The files of the same names in
 \nolinkurl{TauCeti/Dynamics/BirkhoffSum}, with \nolinkurl{Semiconj.lean}, \nolinkurl{Cyclic.lean}, and \nolinkurl{Limsup.lean} (by the Tau Ceti
 contributors), contain the rules for semiconjugate maps and iterates, the equation on finite cycles, and the invariance of the upper and
 lower limits. The contraction of the norms is in \nolinkurl{TauCeti/Probability/Ergodic/BirkhoffLp.lean}.
