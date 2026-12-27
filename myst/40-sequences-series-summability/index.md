@@ -5,15 +5,30 @@ description: "Sequences, series, and summability, the area 40-XX of MSC2020: sum
 (sec-about-sequences-series-summability)=
 # Sequences, series, summability
 
-This area of [ModernMath](#sec-modernmath) is the area 40-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with U.
+This area of [ModernMath](#sec-modernmath) is the area 40-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/40-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with U.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area with
-its sub-areas and subjects.
+* [40Axx Convergence and divergence of infinite limiting processes](https://modernmath.com/msc/40Axx/):
+  summable families in commutative topological monoids, geometric series, and the
+  $p$-series.
+* [40Bxx Multiple sequences and series](https://modernmath.com/msc/40Bxx/).
+* [40Cxx General summability methods](https://modernmath.com/msc/40Cxx/): matrix,
+  integral, and function-theoretic methods.
+* [40Dxx Direct theorems on summability](https://modernmath.com/msc/40Dxx/): summability
+  fields, Tauberian constants, convergence factors, and the comparison of methods.
+* [40Exx Inversion theorems](https://modernmath.com/msc/40Exx/): Tauberian theorems,
+  growth estimates, and lacunary series.
+* [40Fxx Absolute and strong summability](https://modernmath.com/msc/40Fxx/).
+* [40Gxx Special methods of summability](https://modernmath.com/msc/40Gxx/): the Cesàro
+  method, the Nörlund method, the Hausdorff method, the Abel method, the Borel method,
+  and statistical convergence.
+* [40Hxx Functional analytic methods in summability](https://modernmath.com/msc/40Hxx/).
+* [40Jxx Summability in abstract structures](https://modernmath.com/msc/40Jxx/).
 
-*40Axx Convergence and divergence of infinite limiting processes* treats [summable families in commutative monoids with a topology, and the comparison of families of nonnegative numbers](#sec-summable-families), [geometric series, the comparison with them, and the tests of Leibniz and Dirichlet](#sec-geometric-series), and [the series of the powers $n^{-p}$ with Cauchy's condensation test](#sec-p-series). Unconditional convergence in Banach spaces is on [](#sec-unconditional-bases).
+Unconditional convergence in Banach spaces is on [](#sec-unconditional-bases).
 
 **Conventions.** The set $\mathbb{N}$ of natural numbers contains $0$. The sum of a family is the limit of its
 sums over finite sets of indices, which are ordered by inclusion ({prf:ref}`def-has-sum`). The sum of a series is the

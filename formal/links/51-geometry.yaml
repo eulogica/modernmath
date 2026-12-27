@@ -109,14 +109,16 @@ thm:isometry-group-hyperbolic-plane:
     checked: 2026-12-25
 
 def:elliptic-parabolic-hyperbolic:
-  - decl: [Matrix.IsElliptic, Matrix.IsParabolic, Matrix.IsHyperbolic]
+  - decl: [Matrix.IsElliptic, Matrix.IsParabolic, Matrix.IsHyperbolic, Matrix.discr,
+      Matrix.discr_fin_two]
     match: definition
     note: >-
-      The three types are defined for 2 × 2 matrices by the sign of the
-      discriminant tr² - 4 det of the characteristic polynomial, with the
-      condition that a parabolic matrix is not scalar. Mathlib does not require a
-      positive determinant; a matrix with a negative determinant is hyperbolic there.
-    checked: 2026-12-25
+      The three types are defined for 2 × 2 matrices by the sign of the discriminant
+      of the characteristic polynomial, with the condition that a parabolic matrix
+      is not scalar. By the last declaration the discriminant is tr² - 4 det.
+      Mathlib does not require a positive determinant; a matrix with a negative
+      determinant is hyperbolic there.
+    checked: 2026-12-27
 
 thm:classification-half-plane-isometries:
   - decl: [UpperHalfPlane.isElliptic_of_exists_smul_eq_self, UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt]

@@ -5,15 +5,23 @@ description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex se
 (sec-about-convex-and-discrete-geometry)=
 # Convex and discrete geometry
 
-This area of [ModernMath](#sec-modernmath) is the area 52-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with W.
+This area of [ModernMath](#sec-modernmath) is the area 52-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/52-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with W.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area with
-its sub-areas and subjects.
+* [52Axx General convexity](https://modernmath.com/msc/52Axx/): convex sets and convex
+  hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, and convex functions
+  with Jensen's inequality.
+* [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): faces, symmetries,
+  and diagrams, lattice polytopes, shellability, dissections and valuations, and
+  isoperimetric problems.
+* [52Cxx Discrete geometry](https://modernmath.com/msc/52Cxx/): lattices and convex
+  bodies, packings and coverings, tilings and quasicrystals, rigidity, circle packings,
+  arrangements, and oriented matroids.
 
-*52Axx General convexity* treats [convex sets, convex hulls, and convex combinations](#sec-convex-sets), [Carathéodory's theorem, Radon's theorem, and Helly's theorem](#sec-caratheodory-radon-helly), and [convex functions with Jensen's inequality](#sec-convex-functions). The extreme points of compact convex sets in topological
+The extreme points of compact convex sets in topological
 vector spaces are on [](#sec-extreme-points).
 
 **Conventions.** Semirings and semimodules are those of {prf:ref}`def-semiring`

@@ -1,0 +1,65 @@
+# The reading guides of the area 94-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+94-XX:
+  title: Information and communication theory, circuits
+  topics: prefix-free codes and the Hamming distance
+  description: >-
+    Information theory in ModernMath: prefix-free and uniquely decodable codes, and the
+    Hamming distance of error-correcting codes.
+  about:
+    - >-
+      A message that is written in code words must be decoded in one way only. In a
+      [prefix-free code](94-information-and-communication-theory/01-prefix-free-codes) no word
+      is a prefix of another one, so that the end of every word is recognised at once. The
+      [Hamming distance](94-information-and-communication-theory/02-hamming-distance) of two
+      words counts the places at which they differ, and so measures how many errors change one
+      into the other.
+94Axx:
+  title: Communication, information
+  topics: prefix-free and uniquely decodable codes
+  description: >-
+    Communication and information in ModernMath: prefix-free codes, uniquely decodable codes,
+    and the inequality for the lengths of their words.
+  about:
+    - >-
+      A [prefix-free code](94-information-and-communication-theory/01-prefix-free-codes) is a
+      set of finite words on a finite alphabet in which no word is a prefix of a different
+      word. It is uniquely decodable: a sequence of its words can be divided into them in only
+      one way.
+    - >-
+      This sub-area is also for communication theory, image and signal processing, detection,
+      entropy and other measures of information, sampling, the coding theorems of Shannon
+      theory, channel models, shift registers, and cryptography.
+94Bxx:
+  title: Theory of error-correcting codes and error-detecting codes
+  topics: the Hamming distance
+  description: >-
+    Error-correcting codes in ModernMath: the Hamming distance, the number of places at which
+    two words differ.
+  about:
+    - >-
+      The [Hamming distance](94-information-and-communication-theory/02-hamming-distance)
+      between two tuples is the number of the indices at which their values differ. It is a
+      metric.
+    - >-
+      This sub-area is for linear, convolutional, cyclic, and other error-correcting codes,
+      geometric methods, decoding, bounds on codes, and the probability of errors.
+94Cxx:
+  title: Circuits, networks
+  topics: MSC2020 subjects
+  description: >-
+    Circuits, networks: the sub-area 94Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for circuits and networks: circuit theory, switching theory with
+      Boolean algebras, the detection of faults, and applications of graph theory and design
+      theory.
+94Dxx:
+  title: Miscellaneous topics in information and communication theory
+  topics: MSC2020 subjects
+  description: >-
+    Fuzzy sets and Boolean functions in information and communication theory: the sub-area
+    94Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for fuzzy sets and Boolean functions in information and communication
+      theory.

@@ -335,7 +335,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 @media(max-width:900px){main{grid-template-columns:1fr}.map{border-right:0;border-bottom:1px solid var(--rule);min-height:62vh}aside{position:static;max-height:none}.legend{max-width:calc(100% - 120px)}}
 @media(prefers-reduced-motion:no-preference){.n rect,.e{transition:opacity .15s,stroke .15s,fill .15s}}
 </style></head><body>
-<nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph of the areas</a></nav>
+<nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph of the areas</a><a href="../privacy/">Privacy</a></nav>
 <header><div><h1>Proof tree of the encyclopaedia</h1><p class="sub">The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.</p></div><div class="counts" id="counts"></div></header>
 <div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
@@ -509,7 +509,7 @@ let lastW=0;new ResizeObserver(()=>{const w=$('#map').getBoundingClientRect().wi
 const h0=location.hash;draw();below();try{if(h0)history.replaceState(null,'',h0)}catch(e){}if(!fromHash())panel();
 window.addEventListener('hashchange',fromHash);
 </script>
-<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
+<script src="../libraries/mathjax@3.2.2/es5/tex-svg.js" async></script>
 </body></html>'''
 
 
@@ -547,7 +547,7 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 .graph-wrap svg a{text-decoration:none}
 </style><script src="../../search/search.js" defer></script>
 </head><body>
-<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph of the areas</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" name="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
+<nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph of the areas</a><a href="../../privacy/">Privacy</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
 <div class="page">
 <h1>Proof trees of the main results</h1>
 <p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree, the part of the dependency graph of ModernMath that lies below it: everything it rests on, directly or through other statements and in whatever area, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>
@@ -569,6 +569,6 @@ for(const b of document.querySelectorAll('button.fit')){
   const w=b.closest('.result').querySelector('.graph-wrap'),on=w.classList.toggle('fit');
   b.textContent=on?'Actual size':'Fit to width';b.setAttribute('aria-pressed',on)}}
 }</script>
-<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
+<script src="../../libraries/mathjax@3.2.2/es5/tex-svg.js" async></script>
 </body></html>
 '''

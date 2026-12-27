@@ -1,0 +1,216 @@
+# The reading guides of the area 65-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+65-XX:
+  title: Numerical analysis
+  topics: approximation, linear systems, and differential equations
+  description: >-
+    Numerical analysis: algorithms for linear systems, equations, integrals, optimization, and
+    differential equations: the area 65-XX of MSC2020.
+  about:
+    - >-
+      Numerical analysis designs and studies algorithms for problems of continuous
+      mathematics. This area is for the approximation of functions and integrals, for
+      numerical linear algebra, for the solution of equations and of optimization problems,
+      for ordinary and partial differential equations and integral equations, and for the
+      errors, the stability, and the cost of the methods.
+    - >-
+      The [trapezoidal rule](41-approximations-and-expansions/03-trapezoidal-rule) and
+      [approximation by polynomials](41-approximations-and-expansions/01-approximation-by-polynomials)
+      are treated in the area [Approximations and expansions](41-XX), and
+      [Gaussian elimination](15-linear-algebra/14-gaussian-elimination) in the area
+      [Linear and multilinear algebra](15-XX).
+65Axx:
+  title: Tables in numerical analysis
+  topics: MSC2020 subjects
+  description: >-
+    Numerical tables: the sub-area 65Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical tables.
+65Bxx:
+  title: Acceleration of convergence in numerical analysis
+  topics: MSC2020 subjects
+  description: >-
+    Acceleration of convergence in numerical analysis: the sub-area 65Bxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for the acceleration of convergence: extrapolation, the numerical
+      summation of series, and the Euler–Maclaurin formula.
+65Cxx:
+  title: Probabilistic methods, stochastic differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Probabilistic methods, stochastic differential equations: the sub-area 65Cxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for probabilistic methods in numerical analysis: Monte Carlo methods,
+      random numbers, stochastic differential equations, particle methods, and Markov chains.
+65Dxx:
+  title: Numerical approximation and computational geometry (primarily algorithms)
+  topics: MSC2020 subjects
+  description: >-
+    Numerical approximation and computational geometry (primarily algorithms): the sub-area
+    65Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical approximation and computational geometry: interpolation,
+      splines, smoothing, computer-aided design, special functions, and numerical
+      differentiation and integration.
+65Exx:
+  title: Numerical methods in complex analysis (potential theory, etc.)
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods in complex analysis, potential theory, and conformal mapping: the
+    sub-area 65Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods in complex analysis, potential theory, and
+      conformal mapping.
+65Fxx:
+  title: Numerical linear algebra
+  topics: linear systems, eigenvalues, and matrix functions
+  description: >-
+    Numerical linear algebra: the sub-area 65Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical linear algebra: direct and iterative methods for linear
+      systems, eigenvalues, orthogonalization, conditioning, sparse and low-rank matrices, and
+      matrix functions.
+65Gxx:
+  title: Error analysis and interval analysis
+  topics: MSC2020 subjects
+  description: >-
+    Error analysis: roundoff errors, interval arithmetic, and algorithms that verify their
+    results: the sub-area 65Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for error analysis: roundoff errors, interval arithmetic, and
+      algorithms that verify their results.
+65Hxx:
+  title: Nonlinear algebraic or transcendental equations
+  topics: MSC2020 subjects
+  description: >-
+    Nonlinear algebraic or transcendental equations: the sub-area 65Hxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for the numerical solution of nonlinear equations: roots of
+      polynomials, systems of equations, nonlinear eigenvalue problems, and homotopy methods.
+65Jxx:
+  title: Numerical analysis in abstract spaces
+  topics: MSC2020 subjects
+  description: >-
+    Numerical analysis in abstract spaces: the sub-area 65Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical analysis in abstract spaces: evolution equations, linear
+      and nonlinear operator equations, and ill-posed and inverse problems.
+65Kxx:
+  title: Numerical methods for mathematical programming, optimization and variational techniques
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods for mathematical programming, optimization, and variational
+    inequalities: the sub-area 65Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods for mathematical programming, optimization, and
+      variational inequalities.
+65Lxx:
+  title: Numerical methods for ordinary differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods for ordinary differential equations: the sub-area 65Lxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods for ordinary differential equations: initial and
+      boundary value problems, stiff equations, multistep and Runge–Kutta methods, finite
+      elements, stability, and error bounds.
+65Mxx:
+  title: Numerical methods for partial differential equations, initial value and time-dependent initial-boundary value problems
+  topics: MSC2020 subjects
+  description: >-
+    Finite difference, volume, and element methods for time-dependent equations: the sub-area
+    65Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods for time-dependent partial differential
+      equations: finite differences, volumes, and elements, spectral methods, stability, error
+      bounds, and adaptive and multigrid methods.
+65Nxx:
+  title: Numerical methods for partial differential equations, boundary value problems
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods for partial differential equations, boundary value problems: the
+    sub-area 65Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods for boundary value problems of partial
+      differential equations: finite differences, volumes, and elements, spectral and boundary
+      element methods, error bounds, and multigrid methods.
+65Pxx:
+  title: Numerical problems in dynamical systems
+  topics: MSC2020 subjects
+  description: >-
+    Numerical problems in dynamical systems: symplectic integrators, chaos, bifurcation, and
+    nonlinear stability: the sub-area 65Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical problems in dynamical systems: symplectic integrators,
+      chaos, bifurcation, and nonlinear stability.
+65Qxx:
+  title: Numerical methods for difference and functional equations, recurrence relations
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods for difference equations, functional equations, and recurrence
+    relations: the sub-area 65Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods for difference equations, functional equations,
+      and recurrence relations.
+65Rxx:
+  title: Numerical methods for integral equations, integral transforms
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods for integral equations and integral transforms: the sub-area 65Rxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods for integral equations and integral transforms.
+65Sxx:
+  title: Graphical methods in numerical analysis
+  topics: MSC2020 subjects
+  description: >-
+    Graphical methods in numerical analysis: the sub-area 65Sxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for graphical methods in numerical analysis.
+65Txx:
+  title: Numerical methods in Fourier analysis
+  topics: MSC2020 subjects
+  description: >-
+    Numerical methods in Fourier analysis: trigonometric approximation, the fast Fourier
+    transform, and wavelets: the sub-area 65Txx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for numerical methods in Fourier analysis: trigonometric approximation,
+      the fast Fourier transform, and wavelets.
+65Yxx:
+  title: Computer aspects of numerical algorithms
+  topics: MSC2020 subjects
+  description: >-
+    Computer aspects of numerical algorithms: the sub-area 65Yxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for computer aspects of numerical algorithms: computer arithmetic,
+      parallel computation, architectures, software packages, and complexity.
+65Zxx:
+  title: Applications to the sciences
+  topics: MSC2020 subjects
+  description: >-
+    Applications of numerical analysis to the sciences: the sub-area 65Zxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for applications of numerical analysis to the sciences.

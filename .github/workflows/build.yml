@@ -10,6 +10,7 @@ name: Build and deploy ModernMath
 #                      Obsidian vaults of tools/obsidian/make_vaults.py to download
 #   /atlas/            every statement on one map, by how much of what it rests on
 #                      remains to be formalised (latex/tools/atlas.py), and its data
+#   /privacy/          the privacy notice (latex/tools/privacy.html)
 #   /<area>/<entry>.md each entry as Markdown, and /data/statements.json, the data of all
 #                      statements (latex/tools/copies.py)
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
@@ -23,10 +24,12 @@ on:
   pull_request:
   workflow_dispatch:
 
+# The build job runs the code of pull requests: it gets read-only scopes, with
+# attestations: read to authenticate the certificates it shows. Only the deploy job,
+# which runs no repository code, can write to Pages and request an OIDC token.
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  attestations: read
 
 # Builds are grouped by branch: a newer push to a pull request cancels its older
 # build, and builds of different branches never cancel each other. Builds of main are
@@ -82,12 +85,31 @@ jobs:
         # Written by certify.yml; both sites show them, the atlas counts them, and a result
         # with a reviewed certificate in full is flagged certified (formal/README.md,
         # "Certificates"). Read from _certificates by formal/tools/formal.py.
+        # Only files named <tag>.json are taken; verify_certificates.py then checks each
+        # one's signed provenance and writes _certificates.verification.json beside the
+        # folder. A certificate that cannot be authenticated is shown as such and counts
+        # for nothing; a failure to fetch leaves no certificate, which counts for nothing.
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          rm -rf _certificates _certificates.verification.json
           mkdir -p _certificates
-          if git fetch --depth=1 origin formal-data; then
-            git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1
+          data_commit=""
+          if git fetch --depth=1 origin refs/heads/formal-data; then
+            data_commit=$(git rev-parse FETCH_HEAD)
+            git archive FETCH_HEAD certificates | tar -x -C _certificates --strip-components=1 \
+              --wildcards 'certificates/[0-9A-Z][0-9A-Z][0-9A-Z][0-9A-Z].json' \
+              || echo "::warning::formal-data holds no certificate file."
+          else
+            echo "::warning::The branch formal-data could not be fetched: no certificate will count."
           fi
-          ls _certificates
+          echo "formal-data at ${data_commit:-<not fetched>}"
+          ls -la _certificates
+          python3 formal/tools/verify_certificates.py _certificates \
+            --formal-data-commit "$data_commit" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Test the certificate tools and the permissions of the workflows
+        run: python3 -m unittest discover -s formal/tools/tests -p 'test_*.py'
 
       - name: Count the flags of the results (certified, published, preprint)
         run: python3 latex/tools/status.py
@@ -124,9 +146,13 @@ jobs:
           # a minute instead. A build that fails all the same is repeated from nothing, twice
           # at most, so a real error still fails here. So does a site without our style sheet,
           # which the theme leaves out without a word when it cannot read it.
+          # Node gives a program about 4 GB of memory unless told otherwise. With some 900 pages
+          # mystmd needs nearly all of it, and on 27 December 2026 a build stopped in all three
+          # attempts ("JavaScript heap out of memory"): it may take 8 GB of the runner's 16.
           build() {
             rm -rf _build
-            NODE_OPTIONS=--network-family-autoselection-attempt-timeout=60000 myst build --html &&
+            NODE_OPTIONS="--network-family-autoselection-attempt-timeout=60000 --max-old-space-size=8192" \
+              myst build --html &&
               grep -qF "$(head -n 1 encyclopaedia.css)" _build/html/myst-theme.css
           }
           for attempt in 1 2 3; do
@@ -164,6 +190,9 @@ jobs:
                   raise SystemExit('robots.txt must point to the public sitemap')
               path.write_text(updated, encoding='utf-8')
           PY
+          # The scripts, style sheets and fonts of other projects, from the site itself: no page
+          # may load anything from another host (see latex/tools/libraries.py).
+          python3 ../latex/tools/libraries.py "$GITHUB_WORKSPACE/_site"
           # Link previews, canonical addresses, the home-screen icon and same-tab links
           # within modernmath.com on every MyST page (see tools/head_tags.py).
           python3 tools/head_tags.py "$GITHUB_WORKSPACE/_site"
@@ -204,6 +233,11 @@ jobs:
           python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
           node --test latex/tools/tests/search.test.mjs
 
+      - name: Write the privacy notice at /privacy/
+        run: |
+          mkdir -p _site/privacy
+          cp latex/tools/privacy.html _site/privacy/index.html
+
       - name: Link previews for the pages that are not MyST pages
         run: python3 myst/tools/head_tags.py --rest _site
 
@@ -212,6 +246,9 @@ jobs:
 
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
+
+      - name: Check that no page loads anything from another host
+        run: python3 latex/tools/libraries.py --check _site
 
       - name: Check that every internal link and anchor of the built site exists
         run: python3 latex/tools/check_links.py _site
@@ -233,6 +270,9 @@ jobs:
     needs: build
     if: github.ref == 'refs/heads/main' && !github.event.repository.private
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     concurrency:
       group: pages
       cancel-in-progress: false

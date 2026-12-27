@@ -64,7 +64,9 @@ An area owns these files, and only work on that area changes them:
 * `myst/<area>/`: the MyST twins, with `index.md` as the twin of `00-about.tex`;
 * the tags of its block in `latex/tags` (`tags.py assign` gives a new label the
   next tag of its area's block, so areas never assign the same tag);
-* `formal/links/<area>.yaml`: the links from its statements to formal proofs.
+* `formal/links/<area>.yaml`: the links from its statements to formal proofs;
+* `msc/guides/<NN>.yaml`: the guides of the area and of its sub-areas, by the two digits of
+  its code ("The pages of areas, sub-areas and subjects").
 
 Shared files change only with care, in a pull request of their own: the front
 matter (`latex/entries/00-modernmath.tex`, `myst/index.md`), `latex/modernmath.tex`,
@@ -77,12 +79,11 @@ list (`msc/MSC_2020.csv`): the primary code decides where it goes. Put its two
 files in the folder of the area of that code, give them the same name, numbered in
 the order of the area's `part.tex`, and add its `\input` line to `part.tex` in the
 strand of its sub-area (the strands are named `% strand: <first page> 46Bxx
-Normed linear spaces ...`). The sub-areas of an area come in the order of MSC2020;
+Normed linear spaces ...`, with the title that MSC2020 gives the sub-area). The sub-areas of an area come in the order of MSC2020;
 within a sub-area, put the page after the pages it relies on. If its sub-area
 has no strand yet, add one, in order. If its area has no folder yet, add the area:
-its folders, `part.tex`, an introduction in both versions (as the other areas'
-introductions: what its pages treat, the pages by sub-area, its relations to
-other areas and its conventions), a line in
+its folders, `part.tex`, an introduction in both versions (in the form that all
+introductions have: "The pages of areas, sub-areas and subjects"), a line in
 `layout.PARTS` with the first free tag block (the first of `ZL`-`ZZ` that `PARTS`
 does not give yet; the areas 00, 01 and 97 get none: see "Permanent tags"), and
 its `\input` line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`,
@@ -90,7 +91,10 @@ both in the order of MSC2020. Add the page's line to `msc/entries.tsv`: from it 
 writes the dropdown under the title, "Page 18A05.1 · subjects, graph, tag", in the same
 words on every page, so do not write it in the sources (see "The tree of ModernMath").
 `python3 msc/tools/msc.py check` fails when a page is not in the area and
-sub-area of its primary code.
+sub-area of its primary code. Then see to the page of its sub-area: if the guide of the
+sub-area in `msc/guides/<NN>.yaml`, or its line in the introduction of the area, does not
+cover the topic of the new page, change it ("The pages of areas, sub-areas and subjects").
+The guide of a sub-area that held no page must change: the tests fail until it names one.
 
 A result belongs to one page, the one whose subject it is; other pages cite it
 by its label instead of stating it again. Before adding a definition or theorem,
@@ -230,7 +234,10 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    (`def:ruc` / `def-ruc`).
 6. The editor of ModernMath is LogicArtificialis. Never call Martino Lupini
    "the editor": name him in the History of a page as its attributions do (Lupini, or
-   LogicArtificialis for the preprints whose results are credited to it).
+   LogicArtificialis for the preprints whose results are credited to it). The two roles are
+   kept apart: Martino Lupini is the controller of personal data, and the privacy notices
+   name him as that (`latex/tools/privacy.html`, `tools/logibot/privacy.html`);
+   LogicArtificialis is the editor everywhere else.
    The introductions of the areas carry no status notes on the pages.
 7. **Write every page so that it can become a roadmap for Tau Ceti** (LEAN-PLAN.md,
    "Exporting to Tau Ceti as roadmaps"): each statement unambiguous, with its
@@ -373,7 +380,7 @@ primary code decides the folder of the page's area and the strand of its sub-are
 (see "Areas and parallel work").
 `python3 msc/tools/msc.py build` writes the database (SQLite and JSON), and the
 workflow runs `msc/tools/pages.py`, which writes a page for every class at
-/msc/<code>/ (its children, its cross-references) and the interactive tree and
+/msc/<code>/ ("The pages of areas, sub-areas and subjects") and the interactive tree and
 cross-reference graph at /msc/. The root's page is the home page, which lists the
 areas (`% areas-of-modernmath` in `myst/index.md`), and the node of a
 page is the page itself: the build writes its place in the tree on both sites, so do not write it in
@@ -431,11 +438,10 @@ summary and no source writes it. Write none of this in the sources: to change th
 of a page, change its line in `msc/entries.tsv`; to change the dropdowns, change
 `pages.py` and the tests, for both versions at once.
 
-**The menu** is the same tree in both versions, in four levels: the areas (each opens its
-introduction; an area of `AREA_LAYOUT`, `03-XX` as a pilot, opens its page `/msc/03-XX/`, its
-introduction is the first line under it, and all its sub-areas follow, each opening its page
-`/msc/03Cxx/`), their sub-areas (`46Bxx Normed linear spaces ...`), under each of them every
-subject of MSC2020 in it (`46B20 Geometry and structure of normed linear spaces`), and under
+**The menu** is the same tree in both versions, in four levels: the areas that have an
+introduction (each opens its page, `/msc/46-XX/`, and its introduction is the first line under
+it), all their sub-areas (`46Bxx Normed linear spaces ...`, each opening its page
+`/msc/46Bxx/`), under each of them every subject of MSC2020 in it (`46B20 Geometry and structure of normed linear spaces`), and under
 each subject the pages whose primary code it is, by the titles of their pages; a subject
 that holds no page links to its page at `/msc/<code>/`. `menu()` in `msc/tools/pages.py`
 builds it from `part.tex` and `msc/entries.tsv`; `myst/tools/site_map.py` writes it into the
@@ -468,35 +474,95 @@ it open and close with the dropdown, and `myst/tools/head_tags.py` changes its h
 the History and then the note are the last paragraphs of the page. See `msc/README.md`, which
 also gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
-Search engines are told which pages to show. The sitemap lists the classes that hold a
-page, the areas and the subject hubs (`Tree.is_hub` and `SUBJECT_HUBS` in
-`msc/tools/pages.py`); the pages of the other classes are left out of it, but not marked
+Search engines are told which pages to show. The sitemap lists the areas, the
+sub-areas, the subjects that hold a page and the subject hubs (`Tree.is_hub` and `SUBJECT_HUBS`
+in `msc/tools/pages.py`); the pages of the other classes are left out of it, but not marked
 `noindex`, since readers arrive from search results at some of them. On the LaTeX site,
 each page, with the pages of the areas and of their introductions, names its twin in the MyST version
 as the canonical one and links to it. The tag page of a statement with a name has that name in
 its title; the other tag pages (unnamed statements, sections, equations, items, figures
 and tables) are marked `noindex`, and stay permanent addresses to cite.
 
-A class whose subject readers look for can have a
-reading guide in `msc/guides.yaml`: what the subject is and the pages to start with,
-shown on its page above its place in the tree. It says only what its pages state, and
-names them by their stems; the build fails on a stem that is not a page.
+## The pages of areas, sub-areas and subjects
 
-The page of an area in `AREA_LAYOUT` (`msc/tools/pages.py`; `03-XX`, as a pilot) and those of its
-sub-areas and subjects open with their guides, where they have one, and then list what they hold:
-the sub-areas, the subjects or the pages, each of which unfolds. The name of each is the link to its
-page, and the rest of its bar, with the arrow, unfolds it. On an area page, each sub-area
-unfolds to a list of links to its subjects, not to the individual pages of those subjects.
-A page unfolds to a highlight that `msc/tools/highlights.py` reads off its sources: the first
-sentences of its opening, up to those
-that say what the page contains, and its theorems with a name, or, if there are none, its
-definitions. So let the opening of a page begin with its subject, in sentences that can be read
-alone. The breadcrumb of the MyST pages links to the area and the sub-area (`link_breadcrumbs` in `myst/tools/head_tags.py`, which
-changes the pages and the scripts of the theme alike; the build warns if the theme has changed). The
-page of the area shows under each sub-area the text that the area's introduction has on it, in the list
-`* [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): ...` of `myst/<area>/index.md`. Keep
-that form, with no citation or reference in the text: the build fails on markup that the page
-cannot show.
+Every area, sub-area and subject of MSC2020, and every hyphen class, has a page at
+`/msc/<code>/`, and **all of them have the same layout**, whether or not they hold pages:
+[46-XX](https://modernmath.com/msc/46-XX/), [03Cxx](https://modernmath.com/msc/03Cxx/) and
+[03C07](https://modernmath.com/msc/03C07/) are examples. `page()` in `msc/tools/pages.py` writes
+it, in the style of the MyST pages. Do not give a class a layout of its own: to change the
+layout, change `page()`, for every class at once. From the top, a page has:
+
+1. the breadcrumb, the title, and a line with the code, what the class holds, and its place in
+   the atlas; then the note of MSC2020, if it has one, and on the page of an area its banner;
+2. the **guide** of the class: what it is and, where it helps, "Start here", the pages to begin
+   with. Every area and every sub-area has one; a subject has one only if readers look for it;
+3. what the class holds, each item in a bar that unfolds: an area its sub-areas, each with the
+   text that the introduction of the area has on it; a sub-area its subjects; a subject its
+   pages. The name is the link to the page of the item, and the rest of its bar unfolds it. A
+   sub-area unfolds to its subjects, and not to their pages; a subject to its pages; a page to
+   its highlight. The subjects that hold no page yet come last, in one list;
+4. "Related pages", the pages under other classes that have a secondary code there; the folders
+   and files of Mathlib on the class (`msc/mathlib.yaml`); and the cross-references.
+
+Three sources have text for these pages. The author of a page keeps them up to date, in the
+pull request that adds, moves or changes the page:
+
+**1. The guides**, `msc/guides/<NN>.yaml`, one file for each area, with its class first, then
+its sub-areas in the order of MSC2020, each followed by those of its subjects that have a
+guide. The build fails if an area or a sub-area has none. A guide has these fields:
+
+* `title`: the usual name of the subject, without its code; `topics`: a few of its main notions
+  or results, as in "structures, ultraproducts, and types". Together they are the title of the
+  page in search results.
+* `description`: what search engines show under it, in plain text of at most 160 characters.
+* `about`: one to three short paragraphs that say what the subject is, for a reader who has
+  read nothing else, with links `[words](<stem of a page>)` or `[words](<code of a class>)`.
+  The guide says only what the pages that it names state. It follows the rules for the text of
+  a page: people only in the names of mathematical objects, no works, no history.
+* `start`: the pages to begin with, in one to three groups (`heading`, then `entries`, each
+  with the stem of the page as `entry`, its name as `text`, and one line `about` it), in the
+  order in which to read them. The guide of an area has no `start`, since its page goes on to
+  its sub-areas. A sub-area has it once it holds six pages or more; with fewer, the list of
+  its subjects is enough.
+
+The guide of a sub-area that holds pages names at least one of them. So the first page of a
+sub-area needs a new guide for it, and a later page that is a better place to begin, or treats
+a topic that the guide leaves out, needs a change of the guide. The guide of a class that holds
+no page yet says what the class is for, in the words of its subjects in MSC2020 and with no
+mathematical claim beyond them: "This sub-area is for ...". In an area that has no folder yet,
+each sub-area must begin so, because the page of the area takes its text on the sub-area from there.
+
+**2. The introduction of the area**, `latex/entries/<area>/00-about.tex` and its twin
+`myst/<area>/index.md`. All introductions have the same form:
+
+* a first paragraph in the standard words: the area and its code, how its pages are grouped,
+  the link to its page in the tree, and the letter of its permanent tags;
+* **a list of all the sub-areas of the area**, in the order of MSC2020, with those that hold no
+  page yet. In MyST an item is
+  `* [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): theories and their models, ...`,
+  and in LaTeX `\item \href{https://modernmath.com/msc/03Cxx/}{03Cxx Model theory}: ...`: the code
+  and the official title, linked to the page of the sub-area, a colon, and the main topics of its
+  pages, or, if it holds none, of its subjects, in a line or two. If the title says it all, the
+  item is the link and a full stop. The page of the area shows this text under the sub-area, so
+  it has no citation, reference or other markup than formulas and links (the build fails on any
+  other), and it is not a list of single pages, which the page of the sub-area has;
+* the relations of the area to others, and its conventions;
+* its History, and the list of Mathlib, if it has them.
+
+**3. The opening of each page**, from which `msc/tools/highlights.py` reads the highlight that the
+page of the subject shows: the first sentences, up to those that say what the page contains,
+and the theorems with a name, or, if there are none, the definitions. So begin the opening with the
+subject of the page, in sentences that can be read alone: no reference to a numbered statement,
+and no "this page" in the first two. If the opening cannot be read so, the `description` in the
+front matter of the MyST file is shown in its place.
+
+The rest is written by the build: the numbers of pages, the lists, the menu, the breadcrumbs (that of
+the MyST pages links to the area and the sub-area: `link_breadcrumbs` in
+`myst/tools/head_tags.py`, which changes the pages and the scripts of the theme alike; the build
+warns if the theme has changed) and the banner of an area that has no folder. To see the pages,
+run `python3 msc/tools/pages.py _site`, which needs no other step of the build, and serve
+`_site` with `python3 -m http.server -d _site`. `test_area_pages.py` and `test_guides.py` in
+`latex/tools/tests` check the layout, the guides and the introductions.
 
 ## Flags of the results
 
@@ -823,8 +889,9 @@ way upstream").
   introduction at build time, and a social card (`<area>-card.jpg`, the emblem with
   the name of ModernMath and the area's title), the picture of links to the area's
   pages. `tools/art/area_art.py` draws both from `latex/tools/layout.py` (PARTS): run
-  it when an area is added or renamed; an area without them simply has no banner and
-  the card of the front page. The artwork illustrates nothing in the text, so it
+  it when an area is added or renamed; an area without them simply has no banner on its
+  introduction and the card of the front page. The page of the area in the tree (`/msc/46-XX/`)
+  has the same banner; for the areas that have no folder yet, `msc/tools/pages.py` draws it. The artwork illustrates nothing in the text, so it
   never goes into a page.
 * mystmd writes the `og:image` of a page only as a path within the site and no other
   tags for link previews, and it opens every full address in a new tab, including
@@ -857,6 +924,15 @@ way upstream").
   formulas, but never add or remove an element of the theme, which takes over the elements
   it finds. The build warns of a page whose content is still over 2 MB ("Pages that
   readers find").
+* **No page loads anything from another host**: no script, style sheet, font, picture, or
+  frame. The libraries that the pages use (MathJax, KaTeX, d3, dagre, and the style sheets that
+  the theme of mystmd asks for) are on the site itself, at `/libraries/<package>@<version>/`.
+  `latex/tools/libraries.py` gets them from npm in the version and with the hash that it lists,
+  and gives their address on the site to the pages and the scripts of mystmd; its first lines
+  say how to add one or change a version. The build fails on a page that loads anything from
+  elsewhere: right after mystmd for the MyST pages, and at the end for the whole site. A new
+  version of the theme can cause this, when it asks for a new version of a style sheet: add
+  that version to the list. Links to other sites are not concerned.
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
@@ -904,7 +980,8 @@ way upstream").
   LaTeX site has a command or an environment that MathJax does not know, or a command
   inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`; the
   names that it knows are in `latex/tools/mathjax_names.py`, and `mend_formulas` in
-  `latex/tools/postprocess.py` rewrites the ones that are right in the source).
+  `latex/tools/postprocess.py` rewrites the ones that are right in the source); or if a page
+  loads anything from another host (`latex/tools/libraries.py --check`).
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of
@@ -957,6 +1034,18 @@ way upstream").
   covers. Copy code from elsewhere only if its licence allows it, with its notice. `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
   and the data, `project.license` in `myst/myst.yml` for the theme. Do not bring in text or
   figures from works whose licence does not allow it.
+* **Privacy.** The notice at `/privacy/` is `latex/tools/privacy.html`, and every view links to
+  it. It must stay true: a change to what the site, its host or LogiBot does with personal data
+  changes the notice and its date in the same pull request. In particular:
+  * no page loads anything from another host, which would then know the network address of the
+    reader (`latex/tools/libraries.py`, above);
+  * the site sets no cookies and counts no readers, and the words of a search stay in the
+    browser: in an address they stand after `#`, as in `/search/#q=...`, never after `?`;
+  * pages say of living people only what their published work shows: name, work, date, result.
+    Nothing from private letters or messages without the consent of the people in them, and
+    nothing about health, beliefs, family or private life;
+  * a request about personal data goes to Martino Lupini the same day, since it must be answered
+    within one month.
 * `latex/tools/dates.py` reads from the history when the text of each page last changed
   (moves, front matter and spacing do not count), for the foot and the head of the page,
   the sitemap and the copies. The workflow checks out the whole history for it.

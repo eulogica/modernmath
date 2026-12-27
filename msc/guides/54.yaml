@@ -1,0 +1,359 @@
+# The reading guides of the area 54-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+54-XX:
+  title: General topology
+  topics: topological spaces, compactness, and metric spaces
+  description: >-
+    An introduction to general topology: topological spaces, continuous maps, compactness,
+    separation, connectedness, and uniform and metric spaces.
+  about:
+    - >-
+      A [topological space](54-general-topology/08-topological-spaces) is a set with a family
+      of open sets, which say what it means that points are near each other. A map is
+      [continuous](54-general-topology/11-continuous-maps) if the inverse images of open sets
+      are open. Subspaces, [products](54-general-topology/13-products-and-sums), and
+      [quotients](54-general-topology/14-quotient-spaces) of topological spaces are
+      topological spaces again.
+    - >-
+      The main properties of spaces are [compactness](54-general-topology/29-compact-spaces),
+      [connectedness](54-general-topology/44-connected-spaces), and the separation of points
+      and of closed sets, as in [Hausdorff](54-general-topology/20-hausdorff-spaces) and
+      [normal](54-general-topology/22-normal-spaces) spaces. In a
+      [metric space](54-general-topology/50-metric-spaces) nearness is measured by a distance,
+      and in a [uniform space](54-general-topology/70-uniform-spaces) by a uniformity, which
+      is enough for Cauchy filters and completions. The
+      [Polish spaces](54-general-topology/03-polish-spaces) are the separable spaces with a
+      complete metric.
+54Axx:
+  title: Generalities in topology
+  topics: topologies, filters, and convergence
+  description: >-
+    The basic notions of topology: open sets, neighbourhoods, closures, derived sets,
+    comparison of topologies, and convergence of filters.
+  about:
+    - >-
+      A [topology](54-general-topology/08-topological-spaces) on a set is a family of open
+      subsets that is closed under unions and under finite intersections. The topologies on a
+      set are [ordered by inclusion](54-general-topology/10-comparison-of-topologies). The
+      [derived set](54-general-topology/68-derived-sets) of a set consists of its accumulation
+      points.
+    - >-
+      A [filter](54-general-topology/09-filter-convergence) converges to a point if it
+      contains every neighbourhood of the point, and this notion replaces the convergence of
+      sequences, which is not enough in general. Continuity passes to limits if maps converge
+      [uniformly](54-general-topology/75-uniform-convergence), or locally uniformly.
+    - >-
+      This sub-area is also for cardinal functions, consistency results, and fuzzy topology.
+54Bxx:
+  title: Basic constructions in general topology
+  topics: subspaces, products, quotients, and gluing
+  description: >-
+    Constructions of topological spaces: subspaces, products and sums, quotients, coherent
+    topologies and gluing, and the Vietoris topology.
+  about:
+    - >-
+      A [subspace](54-general-topology/12-subspaces) carries the coarsest topology for which
+      its inclusion is continuous, and a [product](54-general-topology/13-products-and-sums)
+      the coarsest one for which the projections are continuous. A
+      [quotient space](54-general-topology/14-quotient-spaces) carries the finest topology for
+      which the canonical map is continuous, and a space can be
+      [glued](54-general-topology/28-gluing) from pieces along open sets.
+    - >-
+      The [Vietoris topology](54-general-topology/63-vietoris-topology) makes the compact
+      subsets of a space the points of another space.
+    - >-
+      This sub-area is also for categorical methods, spectra, and presheaves and sheaves in
+      general topology.
+54Cxx:
+  title: Maps and general types of topological spaces defined by maps
+  topics: continuous, proper, and extended maps, and function spaces
+  description: >-
+    Maps between topological spaces: continuous, open, closed, and proper maps, function
+    spaces, and the Arzelà–Ascoli and Stone–Weierstrass theorems.
+  about:
+    - >-
+      A map is [continuous](54-general-topology/11-continuous-maps) if it maps near points to
+      near points. A bijection that is continuous in both directions is a
+      [homeomorphism](54-general-topology/15-open-closed-maps), and a continuous map is
+      [proper](54-general-topology/32-proper-maps) if its products with all identity maps are
+      closed.
+    - >-
+      The continuous maps between two spaces are the points of a
+      [function space](54-general-topology/79-compact-open-topology). The
+      [Arzelà–Ascoli theorem](54-general-topology/78-arzela-ascoli) describes its compact sets
+      by [equicontinuity](54-general-topology/77-equicontinuity), and the
+      [Stone–Weierstrass theorem](54-general-topology/82-stone-weierstrass) says when an
+      algebra of continuous functions on a compact space is dense.
+  start:
+    - heading: Kinds of maps
+      entries:
+        - entry: 54-general-topology/11-continuous-maps
+          text: Continuous maps
+          about: The morphisms of topological spaces.
+        - entry: 54-general-topology/15-open-closed-maps
+          text: Homeomorphisms, open and closed maps
+          about: Maps that preserve open or closed sets.
+        - entry: 54-general-topology/32-proper-maps
+          text: Proper maps
+          about: Maps that are closed in a strong sense.
+        - entry: 54-general-topology/24-dense-embeddings
+          text: Extension by continuity
+          about: From a dense subspace to the whole space.
+    - heading: Spaces of maps
+      entries:
+        - entry: 54-general-topology/79-compact-open-topology
+          text: The compact-open topology
+          about: A topology on the set of continuous maps.
+        - entry: 54-general-topology/78-arzela-ascoli
+          text: The Arzelà–Ascoli theorem
+          about: Compact sets of continuous maps.
+        - entry: 54-general-topology/82-stone-weierstrass
+          text: The Stone–Weierstrass theorem
+          about: Dense algebras of continuous functions.
+54Dxx:
+  title: Fairly general properties of topological spaces
+  topics: compactness, connectedness, and separation
+  description: >-
+    Properties of topological spaces: separation axioms, compactness, connectedness,
+    paracompactness, and compactifications, and where to start.
+  about:
+    - >-
+      A space is [compact](54-general-topology/29-compact-spaces) if every open cover of it
+      has a finite subcover, and by
+      [Tychonoff's theorem](54-general-topology/30-products-of-compact-spaces) all products of
+      compact spaces are compact. A space is
+      [connected](54-general-topology/44-connected-spaces) if it cannot be divided into two
+      disjoint nonempty open sets.
+    - >-
+      The separation axioms say which points and sets have disjoint neighbourhoods: any two
+      points in a [Hausdorff space](54-general-topology/20-hausdorff-spaces), and any two
+      disjoint closed sets in a [normal space](54-general-topology/22-normal-spaces), where
+      they are also separated by continuous functions, by
+      [Urysohn's lemma](54-general-topology/23-urysohn-tietze). On
+      [paracompact](54-general-topology/36-paracompact-spaces) Hausdorff spaces there are
+      [partitions of unity](54-general-topology/37-partitions-of-unity), and a completely
+      regular space has a largest compactification, the
+      [Stone–Čech compactification](54-general-topology/41-stone-cech-compactification).
+  start:
+    - heading: Separation
+      entries:
+        - entry: 54-general-topology/20-hausdorff-spaces
+          text: Hausdorff spaces
+          about: Two points with disjoint neighbourhoods.
+        - entry: 54-general-topology/22-normal-spaces
+          text: Normal spaces
+          about: Two closed sets with disjoint neighbourhoods.
+        - entry: 54-general-topology/23-urysohn-tietze
+          text: Urysohn's lemma and Tietze's theorem
+          about: Continuous functions on normal spaces.
+    - heading: Compactness
+      entries:
+        - entry: 54-general-topology/29-compact-spaces
+          text: Compact spaces
+          about: Finite subcovers.
+        - entry: 54-general-topology/30-products-of-compact-spaces
+          text: Tychonoff's theorem
+          about: Products of compact spaces.
+        - entry: 54-general-topology/34-locally-compact-spaces
+          text: Locally compact spaces
+          about: Compact neighbourhoods.
+        - entry: 54-general-topology/36-paracompact-spaces
+          text: Paracompact spaces
+          about: Locally finite covers.
+        - entry: 54-general-topology/41-stone-cech-compactification
+          text: The Stone–Čech compactification
+          about: The largest compactification.
+    - heading: Connectedness
+      entries:
+        - entry: 54-general-topology/44-connected-spaces
+          text: Connected spaces
+          about: Spaces in one piece.
+        - entry: 54-general-topology/48-path-connected-spaces
+          text: Path-connected spaces
+          about: Points joined by paths.
+54Exx:
+  title: Topological spaces with richer structures
+  topics: uniform spaces, metric spaces, and Baire category
+  description: >-
+    Spaces with a richer structure: uniform spaces, metric spaces, completeness, the
+    Gromov–Hausdorff distance, Polish spaces, and Baire category.
+  about:
+    - >-
+      A [metric](54-general-topology/50-metric-spaces) assigns a distance to any two points,
+      and a [uniformity](54-general-topology/70-uniform-spaces) says when two points are close
+      to each other, in a way that can be compared at different places. Both give a topology
+      and a notion of [completeness](54-general-topology/52-complete-metric-spaces), and every
+      [uniform](54-general-topology/72-uniform-completion) and every
+      [metric space](54-general-topology/58-metric-completion) has a completion.
+    - >-
+      A set in a metric space is compact if and only if it is complete and totally bounded, as
+      the page about [compact metric spaces](54-general-topology/53-compact-metric-spaces)
+      shows. Compact metric spaces are themselves compared by the
+      [Gromov–Hausdorff distance](54-general-topology/65-gromov-hausdorff). A
+      [Polish space](54-general-topology/03-polish-spaces) is separable and has a compatible
+      complete metric, and by the Baire category theorem it is not a union of countably many
+      closed sets with empty interior, unless it is empty
+      ([Baire category](54-general-topology/01-baire-category)).
+  start:
+    - heading: Uniform spaces
+      entries:
+        - entry: 54-general-topology/70-uniform-spaces
+          text: Uniform spaces
+          about: Entourages, and uniform continuity.
+        - entry: 54-general-topology/71-complete-uniform-spaces
+          text: Completeness
+          about: Cauchy filters and total boundedness.
+    - heading: Metric spaces
+      entries:
+        - entry: 54-general-topology/50-metric-spaces
+          text: Metric spaces
+          about: Balls, and the topology of a metric.
+        - entry: 54-general-topology/54-lipschitz-maps
+          text: Lipschitz maps
+          about: Maps that multiply distances by a bounded factor.
+        - entry: 54-general-topology/52-complete-metric-spaces
+          text: Complete metric spaces
+          about: Cauchy sequences.
+        - entry: 54-general-topology/53-compact-metric-spaces
+          text: Compact metric spaces
+          about: Total boundedness.
+        - entry: 54-general-topology/65-gromov-hausdorff
+          text: The Gromov–Hausdorff distance
+          about: The distance of two metric spaces.
+    - heading: Metrizable spaces
+      entries:
+        - entry: 54-general-topology/66-metrizable-spaces
+          text: Metrizable spaces
+          about: Spaces whose topology comes from a metric.
+        - entry: 54-general-topology/03-polish-spaces
+          text: Polish spaces
+          about: Separable and completely metrizable spaces.
+        - entry: 54-general-topology/01-baire-category
+          text: Baire category
+          about: Meagre sets, and the Baire category theorem.
+54Fxx:
+  title: Special properties of topological spaces
+  topics: ordered spaces, continua, and dimension
+  description: >-
+    Special topological spaces: ordered spaces, Scott and Lawson topologies, Priestley spaces,
+    continua and the pseudo-arc, and dimension.
+  about:
+    - >-
+      Every linear order defines an [order topology](54-general-topology/84-order-topology),
+      whose [compactness and connectedness](54-general-topology/86-complete-linear-orders) are
+      properties of the order. On a partially ordered set there are several topologies, among
+      them the
+      [Scott and the Lawson topology](54-general-topology/91-scott-lawson-topologies), and a
+      [Priestley space](54-general-topology/92-priestley-spaces) is a compact space with an
+      order that is separated by clopen upper sets.
+    - >-
+      A continuum is a compact connected metrizable space. Some continua are
+      [indecomposable](54-general-topology/102-indecomposable-continua), that is, not the
+      union of two proper subcontinua, and the
+      [pseudo-arc](54-general-topology/105-pseudo-arc) has this property hereditarily. A space
+      is [zero-dimensional](54-general-topology/42-zero-dimensional-spaces) if its clopen sets
+      form a base, and the
+      [small inductive dimension](54-general-topology/100-small-inductive-dimension) is
+      defined from this case by recursion.
+    - >-
+      This sub-area is also for hyperspaces of continua, inverse limits, unicoherence, and
+      topological characterizations of particular spaces.
+  start:
+    - heading: Orders and topology
+      entries:
+        - entry: 54-general-topology/84-order-topology
+          text: Order topologies
+          about: The topology that a linear order defines.
+        - entry: 54-general-topology/86-complete-linear-orders
+          text: Compactness and connectedness
+          about: How the order decides them.
+        - entry: 54-general-topology/91-scott-lawson-topologies
+          text: Scott and Lawson topologies
+          about: Topologies on partially ordered sets.
+        - entry: 54-general-topology/92-priestley-spaces
+          text: Priestley spaces
+          about: Compact ordered spaces, and distributive lattices.
+    - heading: Continua
+      entries:
+        - entry: 54-general-topology/102-indecomposable-continua
+          text: Indecomposable continua
+          about: Continua that are not the union of two smaller ones.
+        - entry: 54-general-topology/103-chainable-continua
+          text: Chainable continua
+          about: Continua with coverings by arbitrarily fine chains.
+        - entry: 54-general-topology/105-pseudo-arc
+          text: The pseudo-arc
+          about: The continuum that is both chainable and hereditarily indecomposable.
+    - heading: Dimension
+      entries:
+        - entry: 54-general-topology/42-zero-dimensional-spaces
+          text: Zero-dimensional spaces
+          about: Spaces with a base of clopen sets.
+        - entry: 54-general-topology/100-small-inductive-dimension
+          text: Small inductive dimension
+          about: Dimension defined from the frontiers of open sets.
+54Gxx:
+  title: Peculiar topological spaces
+  topics: extremally disconnected and scattered spaces
+  description: >-
+    Peculiar topological spaces in ModernMath: extremally disconnected spaces, scattered
+    spaces, and Cantor–Bendixson derivatives.
+  about:
+    - >-
+      A space is
+      [extremally disconnected](54-general-topology/43-extremally-disconnected-spaces) if the
+      closure of every open set is open. If one removes the isolated points of a space, new
+      isolated points can appear; repeating this transfinitely gives the
+      [Cantor–Bendixson derivatives](54-general-topology/69-cantor-bendixson), and a space is
+      scattered if nothing remains in the end.
+    - >-
+      This sub-area is also for P-spaces, pathological spaces, and counterexamples.
+54Hxx:
+  title: Connections of general topology with other structures, applications
+  topics: spectral spaces, automatic continuity, and fixed points
+  description: >-
+    General topology and other structures: perfect sets, spectral spaces, automatic
+    continuity, topological lattices, and Banach's fixed-point theorem.
+  about:
+    - >-
+      A [perfect set](54-general-topology/05-perfect-sets) is a closed set without isolated
+      points, such as the Cantor set. The spectra of commutative rings are
+      [spectral spaces](54-general-topology/99-spectral-spaces), a class of compact spaces
+      that need not be Hausdorff and that is defined by topological conditions. For Polish
+      groups the Baire category theorem gives results of
+      [automatic continuity](54-general-topology/06-automatic-continuity).
+    - >-
+      A contraction of a nonempty complete metric space has exactly one fixed point, by
+      [Banach's fixed-point theorem](54-general-topology/56-contracting-maps). Other pages
+      treat [topological lattices](54-general-topology/93-topological-lattices) and the
+      [topology of operator images](54-general-topology/07-operator-image-topology).
+    - >-
+      This sub-area is also for topological fields and rings, transformation groups, and
+      applications of general topology to computer science.
+  start:
+    - heading: Sets and maps
+      entries:
+        - entry: 54-general-topology/05-perfect-sets
+          text: Perfect sets
+          about: Closed sets without isolated points, and the Cantor set.
+        - entry: 54-general-topology/56-contracting-maps
+          text: Banach's fixed-point theorem
+          about: The fixed point of a contraction, and how to reach it.
+    - heading: Algebra and topology
+      entries:
+        - entry: 54-general-topology/06-automatic-continuity
+          text: Automatic continuity
+          about: Borel homomorphisms between Polish groups are continuous.
+        - entry: 54-general-topology/93-topological-lattices
+          text: Topological lattices
+          about: Lattices whose operations are continuous.
+        - entry: 54-general-topology/99-spectral-spaces
+          text: Spectral spaces
+          about: The spaces of prime ideals of commutative rings.
+54Jxx:
+  title: Nonstandard topology
+  topics: MSC2020 subjects
+  description: >-
+    Nonstandard topology: the sub-area 54Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonstandard topology.

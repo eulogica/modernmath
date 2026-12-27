@@ -5,44 +5,46 @@ description: "Operator theory: invertible operators and the spectrum, Fredholm o
 (sec-about-operator-theory)=
 # Operator theory
 
-This area of [ModernMath](#sec-modernmath) is the area 47-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat bounded linear operators between
-Banach spaces: invertibility and one-sided inverses, Fredholm operators and their index,
-and compact operators with the Fredholm alternative; and operators on Hilbert spaces: the
-adjoint, self-adjoint, normal, unitary, and positive operators, projections, the spectral
-theorem in finite dimension and the mean ergodic theorem, and partially defined operators
-with their adjoints and closures. One page treats the functions that preserve the order
-of self-adjoint operators. Five pages treat singular values and ideals of operators, among them
-the Hilbert–Schmidt operators and the trace class. The pages on one-parameter semigroups and groups of operators treat
-their generators and the differential equations that they solve. Permanent tags assigned in this area
-begin with K.
+This area of [ModernMath](#sec-modernmath) is the area 47-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/47-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with K.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/47-XX/) shows the area with
-its sub-areas and subjects. *47Axx General theory of linear operators* treats
-[invertible operators, left and right inverses, and the spectrum of an operator](#sec-invertible-operators),
-and [Fredholm operators](#sec-fredholm-operators), with Atkinson's
-theorem, the openness of the set of Fredholm operators, and the stability and additivity
-of the index. It also treats [tensor products of operators](#sec-tensor-products-operators) and
-[operator monotone and operator convex functions](#sec-operator-monotone-functions), among them the
-powers and the logarithm. *47Bxx Special classes of linear
-operators* treats [compact operators](#sec-compact-operator-theory): the Riesz theory of
-$\lambda I-K$, the Fredholm alternative, and the spectrum of a compact operator;
-[bounded operators on Hilbert spaces, from the adjoint to the spectral theorem in finite
-dimension and the mean ergodic theorem](#sec-hilbert-space-operators); and
-[partially defined operators on Hilbert spaces, their adjoints and closures](#sec-unbounded-operators).
-It also treats singular values and ideals of operators:
-[approximation numbers, the Schmidt decomposition, and Ky Fan norms](#sec-approximation-numbers);
-[Hilbert–Schmidt operators and integral operators with square-integrable kernels](#sec-hilbert-schmidt-operators);
-[trace-class operators and the trace](#sec-trace-class-operators);
-[Schatten classes, symmetric gauge functions, and the Dixmier trace](#sec-schatten-classes); and
-[nuclear operators, absolutely summing operators, and $s$-numbers for Banach spaces](#sec-operator-ideals-banach-spaces).
-*47Dxx Groups and semigroups of linear operators, their generalizations and applications* treats
-[strongly continuous semigroups of bounded operators on a Banach space](#sec-strongly-continuous-semigroups),
-[their generators and resolvents](#sec-semigroup-generators),
-[the Hille–Yosida and Lumer–Phillips theorems on the generation of semigroups](#sec-generation-of-semigroups),
-[the differential equation $u'=Au$ and its approximation](#sec-abstract-cauchy-problem), and
-[one-parameter groups with Stone's theorem](#sec-one-parameter-operator-groups).
+* [47Axx General theory of linear operators](https://modernmath.com/msc/47Axx/):
+  invertible operators and one-sided inverses, Fredholm operators and their index,
+  tensor products of operators on Hilbert spaces, and operator monotone functions.
+* [47Bxx Special classes of linear operators](https://modernmath.com/msc/47Bxx/):
+  operators on Hilbert spaces, compact operators with the Fredholm alternative,
+  approximation numbers, Hilbert–Schmidt operators, trace-class operators, Schatten
+  classes, operator ideals on Banach spaces, and unbounded operators.
+* [47Cxx Individual linear operators as elements of algebraic systems](https://modernmath.com/msc/47Cxx/):
+  linear operators as elements of algebras, of algebras with involution, and of
+  C\*-algebras and von Neumann algebras.
+* [47Dxx Groups and semigroups of linear operators, their generalizations and applications](https://modernmath.com/msc/47Dxx/):
+  strongly continuous semigroups, their generators, generation theorems, the abstract
+  Cauchy problem, and one-parameter groups of operators.
+* [47Exx Ordinary differential operators](https://modernmath.com/msc/47Exx/): ordinary
+  differential operators and functional-differential operators.
+* [47Fxx Partial differential operators](https://modernmath.com/msc/47Fxx/): partial
+  differential operators, elliptic operators, and their generalizations.
+* [47Gxx Integral, integro-differential, and pseudodifferential operators](https://modernmath.com/msc/47Gxx/):
+  integral, integro-differential, pseudodifferential, and potential operators.
+* [47Hxx Nonlinear operators and their properties](https://modernmath.com/msc/47Hxx/):
+  set-valued, monotone, and accretive operators, nonexpansive mappings, fixed-point
+  theorems, degree theory, semigroups of nonlinear operators, and nonlinear ergodic
+  theorems.
+* [47Jxx Equations and inequalities involving nonlinear operators](https://modernmath.com/msc/47Jxx/):
+  inverse and implicit function theorems, nonlinear spectral theory, bifurcation,
+  variational inequalities, iterative methods, and evolution equations.
+* [47Lxx Linear spaces and algebras of operators](https://modernmath.com/msc/47Lxx/):
+  operator ideals, operator spaces, abstract and nonselfadjoint operator algebras, nest
+  algebras, dual algebras, and crossed products.
+* [47Nxx Miscellaneous applications of operator theory](https://modernmath.com/msc/47Nxx/):
+  applications of operator theory in optimization, differential equations, probability
+  theory, numerical analysis, the physical and life sciences, and systems theory.
+* [47Sxx Other (nonclassical) types of operator theory](https://modernmath.com/msc/47Sxx/):
+  quaternionic, non-Archimedean, nonstandard, constructive, and fuzzy operator theory.
 
 The area rests on the basic theory of Banach spaces in the area
 [Functional analysis](#sec-about-functional-analysis):

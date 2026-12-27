@@ -1,0 +1,51 @@
+# The reading guides of the area 42-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+42-XX:
+  title: Harmonic analysis on Euclidean spaces
+  topics: the Stockwell transform
+  description: >-
+    Harmonic analysis on Euclidean spaces in ModernMath: the Stockwell transform, which
+    represents a function by time and frequency.
+  about:
+    - >-
+      Harmonic analysis represents functions by waves. The
+      [Stockwell transform](42-harmonic-analysis/01-stockwell-transform) represents a function
+      on the real line as a function of time and frequency, by means of a window whose width
+      is inversely proportional to the frequency.
+    - >-
+      The [Fourier transform](46-functional-analysis/115-fourier-tempered-distributions), with
+      tempered distributions, is treated in the area [Functional analysis](46-XX), and
+      harmonic analysis on groups in the area [Abstract harmonic analysis](43-XX).
+42Axx:
+  title: Harmonic analysis in one variable
+  topics: the Stockwell transform
+  description: >-
+    Harmonic analysis in one variable in ModernMath: the Stockwell transform, its admissible
+    windows, and its Plancherel and inversion formulas.
+  about:
+    - >-
+      The [Stockwell transform](42-harmonic-analysis/01-stockwell-transform) modulates like
+      the short-time Fourier transform, and dilates its window like the wavelet transform. Its
+      page treats the admissible windows, the Plancherel formula, and the inversion formula.
+    - >-
+      This sub-area is also for trigonometric polynomials and series, the convergence and
+      summability of Fourier series, Fourier transforms, multipliers, conjugate functions,
+      uniqueness, and almost periodic functions.
+42Bxx:
+  title: Harmonic analysis in several variables
+  topics: MSC2020 subjects
+  description: >-
+    Harmonic analysis in several variables: the sub-area 42Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for harmonic analysis in several variables: Fourier series and
+      transforms, multipliers, singular integrals, maximal functions, Hardy spaces, and
+      relations with partial differential equations.
+42Cxx:
+  title: Nontrigonometric harmonic analysis
+  topics: MSC2020 subjects
+  description: >-
+    Nontrigonometric harmonic analysis: the sub-area 42Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for harmonic analysis with other systems than the trigonometric one:
+      orthogonal functions and polynomials, frames, completeness, and wavelets.

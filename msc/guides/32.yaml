@@ -1,0 +1,215 @@
+# The reading guides of the area 32-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+32-XX:
+  title: Several complex variables and analytic spaces
+  topics: holomorphic functions of several complex variables
+  description: >-
+    Several complex variables in ModernMath: holomorphic functions on open subsets of ℂⁿ,
+    their power series, and the complex-linear derivative.
+  about:
+    - >-
+      This area extends complex analysis to several variables, and to the spaces that are
+      described by holomorphic functions. A
+      [holomorphic function of several complex variables](32-several-complex-variables/01-holomorphic-functions-several-variables)
+      is a function on an open subset of \(\mathbb{C}^n\) that has a complex-linear derivative
+      at every point.
+    - >-
+      The theory for one variable is in the area [Functions of a complex variable](30-XX).
+32Axx:
+  title: Holomorphic functions of several complex variables
+  topics: holomorphic functions of several complex variables
+  description: >-
+    Holomorphic functions of several complex variables: the complex-linear derivative,
+    separate holomorphy, and power series.
+  about:
+    - >-
+      A
+      [holomorphic function](32-several-complex-variables/01-holomorphic-functions-several-variables)
+      of several complex variables has a complex-linear derivative at every point of an open
+      subset of \(\mathbb{C}^n\). Polynomials are examples.
+    - >-
+      This sub-area is also for meromorphic and entire functions, integral representations,
+      residues, growth and values, spaces and algebras of holomorphic functions, boundary
+      behaviour, and singular integrals.
+32Bxx:
+  title: Local analytic geometry
+  topics: MSC2020 subjects
+  description: >-
+    Local analytic geometry: the sub-area 32Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for local analytic geometry: analytic algebras and preparation
+      theorems, germs of analytic sets, and semi-analytic and subanalytic sets.
+32Cxx:
+  title: Analytic spaces
+  topics: MSC2020 subjects
+  description: >-
+    Analytic spaces: the sub-area 32Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for analytic spaces: real-analytic and complex spaces, their topology
+      and embeddings, analytic subsets, currents, analytic sheaves and their cohomology, and
+      \(D\)-modules.
+32Dxx:
+  title: Analytic continuation
+  topics: MSC2020 subjects
+  description: >-
+    Analytic continuation: the sub-area 32Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for analytic continuation in several variables: domains and envelopes
+      of holomorphy, removable singularities, and Riemann domains.
+32Exx:
+  title: Holomorphic convexity
+  topics: MSC2020 subjects
+  description: >-
+    Holomorphic convexity: the sub-area 32Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for holomorphic convexity: Stein spaces, polynomial and rational
+      convexity, approximation and interpolation, and the Levi problem.
+32Fxx:
+  title: Geometric convexity in several complex variables
+  topics: MSC2020 subjects
+  description: >-
+    Geometric convexity in several complex variables: the sub-area 32Fxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for geometric convexity in several complex variables: \(q\)-convexity,
+      finite-type conditions, consequences of convexity, and invariant metrics.
+32Gxx:
+  title: Deformations of analytic structures
+  topics: MSC2020 subjects
+  description: >-
+    Deformations of analytic structures: the sub-area 32Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for deformations of complex structures, bundles, and submanifolds,
+      moduli of Riemann surfaces and Teichmüller theory, and the variation of Hodge
+      structures.
+32Hxx:
+  title: Holomorphic mappings and correspondences
+  topics: MSC2020 subjects
+  description: >-
+    Holomorphic mappings and correspondences: the sub-area 32Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for holomorphic mappings: embeddings, meromorphic mappings, Picard-type
+      theorems, value distribution, proper mappings, boundary regularity, and iteration.
+32Jxx:
+  title: Compact analytic spaces
+  topics: MSC2020 subjects
+  description: >-
+    Compact analytic spaces: the sub-area 32Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for compact analytic spaces: compactifications, compact complex
+      surfaces and manifolds of higher dimension, and compact Kähler manifolds.
+32Kxx:
+  title: Generalizations of analytic spaces
+  topics: MSC2020 subjects
+  description: >-
+    Generalizations of analytic spaces: the sub-area 32Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for generalizations of analytic spaces: Banach analytic manifolds,
+      formal and graded complex spaces, and holomorphic maps in infinite dimensions.
+32Lxx:
+  title: Holomorphic fiber spaces
+  topics: MSC2020 subjects
+  description: >-
+    Holomorphic fiber spaces: the sub-area 32Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for holomorphic fibre spaces: holomorphic bundles and the cohomology of
+      their sections, vanishing theorems, and twistor theory.
+32Mxx:
+  title: Complex spaces with a group of automorphisms
+  topics: MSC2020 subjects
+  description: >-
+    Complex spaces with a group of automorphisms: the sub-area 32Mxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for complex spaces with a group of automorphisms: complex Lie groups,
+      homogeneous complex manifolds, symmetric domains, automorphisms of \(\mathbb{C}^n\), and
+      holomorphic foliations.
+32Nxx:
+  title: Automorphic functions
+  topics: MSC2020 subjects
+  description: >-
+    Automorphic functions and automorphic forms in several complex variables: the sub-area
+    32Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for automorphic functions and automorphic forms in several complex
+      variables.
+32Pxx:
+  title: Non-Archimedean analysis
+  topics: MSC2020 subjects
+  description: >-
+    Non-Archimedean analysis in several variables: the sub-area 32Pxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for non-Archimedean analysis in several variables.
+32Qxx:
+  title: Complex manifolds
+  topics: Kähler, Stein, and Calabi–Yau manifolds
+  description: >-
+    Kähler, Calabi–Yau, Stein, and hyperbolic complex manifolds: the sub-area 32Qxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for complex manifolds: curvature, Kähler, Calabi–Yau, and Stein
+      manifolds, uniformization, embeddings, hyperbolicity, Oka manifolds, almost complex
+      manifolds, and pseudoholomorphic curves.
+32Sxx:
+  title: Complex singularities
+  topics: complex singularities, monodromy, and Milnor fibrations
+  description: >-
+    Complex singularities: the sub-area 32Sxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for complex singularities: invariants, equisingularity, deformations,
+      resolution, mixed Hodge theory, monodromy, topology, and Milnor fibrations.
+32Txx:
+  title: Pseudoconvex domains
+  topics: MSC2020 subjects
+  description: >-
+    Pseudoconvex domains: the sub-area 32Txx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for pseudoconvex domains: strongly pseudoconvex and finite-type
+      domains, worm domains, exhaustion functions, and peak functions.
+32Uxx:
+  title: Pluripotential theory
+  topics: MSC2020 subjects
+  description: >-
+    Pluripotential theory: plurisubharmonic functions, capacities, Lelong numbers, extremal
+    functions, and currents: the sub-area 32Uxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for pluripotential theory: plurisubharmonic functions, capacities,
+      Lelong numbers, extremal functions, and currents.
+32Vxx:
+  title: CR manifolds
+  topics: MSC2020 subjects
+  description: >-
+    CR manifolds: CR structures and functions, boundaries of domains, analysis, extension, and
+    embeddings: the sub-area 32Vxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for CR manifolds: CR structures and functions, boundaries of domains,
+      analysis, extension, and embeddings.
+32Wxx:
+  title: Differential operators in several variables
+  topics: MSC2020 subjects
+  description: >-
+    Differential operators in several variables: the sub-area 32Wxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for differential operators in several complex variables: the operators
+      \(\overline\partial\) and \(\overline\partial_b\), complex Monge–Ampère operators,
+      pseudodifferential operators, and heat kernels.
