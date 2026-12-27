@@ -9216,6 +9216,38 @@
    "start": 296,
    "kind": "lemma"
   },
+  "CategoryTheory.Abelian.LeftResolution": {
+   "file": "Mathlib/Algebra/Homology/LeftResolution/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.LeftResolution.Basic",
+   "line": 37,
+   "end": 43,
+   "start": 34,
+   "kind": "structure"
+  },
+  "CategoryTheory.Abelian.LeftResolution.chainComplexFunctor": {
+   "file": "Mathlib/Algebra/Homology/LeftResolution/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.LeftResolution.Basic",
+   "line": 186,
+   "end": 188,
+   "start": 183,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.LeftResolution.exactAt_map_chainComplex_succ": {
+   "file": "Mathlib/Algebra/Homology/LeftResolution/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.LeftResolution.Basic",
+   "line": 99,
+   "end": 106,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.LeftResolution.reduced": {
+   "file": "Mathlib/Algebra/Homology/LeftResolution/Reduced.lean",
+   "module": "Mathlib.Algebra.Homology.LeftResolution.Reduced",
+   "line": 119,
+   "end": 121,
+   "start": 116,
+   "kind": "def"
+  },
   "CategoryTheory.Abelian.Pseudoelement": {
    "file": "Mathlib/CategoryTheory/Abelian/Pseudoelements.lean",
    "module": "Mathlib.CategoryTheory.Abelian.Pseudoelements",
@@ -9223,6 +9255,174 @@
    "end": 139,
    "start": 136,
    "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Basic",
+   "line": 41,
+   "end": 54,
+   "start": 35,
+   "kind": "structure"
+  },
+  "CategoryTheory.Abelian.SpectralObject.E": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Page.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Page",
+   "line": 66,
+   "end": 67,
+   "start": 63,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.EIsoH": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Page.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Page",
+   "line": 663,
+   "end": 666,
+   "start": 661,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.E₂SpectralSequence": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.SpectralSequence",
+   "line": 640,
+   "end": 641,
+   "start": 638,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.Abelian.SpectralObject.Hom": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Basic",
+   "line": 165,
+   "end": 170,
+   "start": 163,
+   "kind": "structure"
+  },
+  "CategoryTheory.Abelian.SpectralObject.coreE₂Cohomological": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/HasSpectralSequence.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.HasSpectralSequence",
+   "line": 142,
+   "end": 168,
+   "start": 139,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.d": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Differentials.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Differentials",
+   "line": 49,
+   "end": 57,
+   "start": 47,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.dCokernelSequence_exact": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Homology.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Homology",
+   "line": 59,
+   "end": 73,
+   "start": 59,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.dHomologyData": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Homology.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Homology",
+   "line": 136,
+   "end": 144,
+   "start": 130,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.dHomologyIso": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Homology.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Homology",
+   "line": 149,
+   "end": 154,
+   "start": 146,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.dKernelSequence_exact": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Homology.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Homology",
+   "line": 87,
+   "end": 101,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.d_d": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Differentials.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Differentials",
+   "line": 94,
+   "end": 102,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.d_ιE_fromOpcycles": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Differentials.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Differentials",
+   "line": 71,
+   "end": 83,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.isZero_H_obj_of_isIso": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Page.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Page",
+   "line": 160,
+   "end": 168,
+   "start": 160,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.spectralSequence": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.SpectralSequence",
+   "line": 471,
+   "end": 473,
+   "start": 469,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.spectralSequenceFirstPageXIso": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/FirstPage.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.FirstPage",
+   "line": 77,
+   "end": 84,
+   "start": 71,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.spectralSequencePageXIso": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.SpectralSequence",
+   "line": 480,
+   "end": 489,
+   "start": 478,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.SpectralObject.spectralSequence_first_page_d_eq": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/FirstPage.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.FirstPage",
+   "line": 113,
+   "end": 130,
+   "start": 112,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.spectralSequence_page_d_eq": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.SpectralSequence",
+   "line": 492,
+   "end": 507,
+   "start": 492,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.toCycles_πE_d": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Differentials.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Differentials",
+   "line": 60,
+   "end": 67,
+   "start": 59,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.SpectralObject.δ_δ": {
+   "file": "Mathlib/Algebra/Homology/SpectralObject/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralObject.Basic",
+   "line": 156,
+   "end": 161,
+   "start": 155,
+   "kind": "lemma"
   },
   "CategoryTheory.Abelian.coimageImageComparison": {
    "file": "Mathlib/CategoryTheory/Abelian/Images.lean",
@@ -9636,6 +9836,14 @@
    "stacks": [
     "001M"
    ]
+  },
+  "CategoryTheory.CohomologicalSpectralSequence": {
+   "file": "Mathlib/Algebra/Homology/SpectralSequence/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralSequence.Basic",
+   "line": 110,
+   "end": 111,
+   "start": 108,
+   "kind": "abbrev"
   },
   "CategoryTheory.CommSq.isColimitEquivIsColimitCokernelCofork": {
    "file": "Mathlib/Algebra/Homology/CommSq.lean",
@@ -10300,6 +10508,14 @@
    "line": 205,
    "end": 208,
    "start": 203,
+   "kind": "def"
+  },
+  "CategoryTheory.Functor.mapBifunctorHomologicalComplex": {
+   "file": "Mathlib/Algebra/Homology/Bifunctor.lean",
+   "module": "Mathlib.Algebra.Homology.Bifunctor",
+   "line": 65,
+   "end": 73,
+   "start": 61,
    "kind": "def"
   },
   "CategoryTheory.Functor.mapDerivedCategory": {
@@ -13396,6 +13612,22 @@
    "start": 51,
    "kind": "def"
   },
+  "CategoryTheory.SpectralSequence": {
+   "file": "Mathlib/Algebra/Homology/SpectralSequence/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralSequence.Basic",
+   "line": 38,
+   "end": 44,
+   "start": 35,
+   "kind": "structure"
+  },
+  "CategoryTheory.SpectralSequence.Hom": {
+   "file": "Mathlib/Algebra/Homology/SpectralSequence/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.SpectralSequence.Basic",
+   "line": 53,
+   "end": 58,
+   "start": 50,
+   "kind": "structure"
+  },
   "CategoryTheory.SplitEpi": {
    "file": "Mathlib/CategoryTheory/EpiMono.lean",
    "module": "Mathlib.CategoryTheory.EpiMono",
@@ -13471,6 +13703,14 @@
    "start": 123,
    "kind": "def"
   },
+  "CategoryTheory.Triangulated.SpectralObject.mapHomologicalFunctor": {
+   "file": "Mathlib/CategoryTheory/Triangulated/SpectralObject.lean",
+   "module": "Mathlib.CategoryTheory.Triangulated.SpectralObject",
+   "line": 246,
+   "end": 265,
+   "start": 242,
+   "kind": "def"
+  },
   "CategoryTheory.Triangulated.TStructure.from_truncGE_obj_ext": {
    "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
    "module": "Mathlib.CategoryTheory.Triangulated.TStructure.TruncLTGE",
@@ -13486,6 +13726,14 @@
    "end": 281,
    "start": 278,
    "kind": "lemma"
+  },
+  "CategoryTheory.Triangulated.TStructure.spectralObject": {
+   "file": "Mathlib/CategoryTheory/Triangulated/TStructure/SpectralObject.lean",
+   "module": "Mathlib.CategoryTheory.Triangulated.TStructure.SpectralObject",
+   "line": 131,
+   "end": 142,
+   "start": 128,
+   "kind": "def"
   },
   "CategoryTheory.Triangulated.TStructure.to_truncLE_obj_ext": {
    "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
@@ -15693,6 +15941,30 @@
    "end": 789,
    "start": 786,
    "kind": "abbrev"
+  },
+  "CochainComplex.mapBifunctorShift₁Iso": {
+   "file": "Mathlib/Algebra/Homology/BifunctorShift.lean",
+   "module": "Mathlib.Algebra.Homology.BifunctorShift",
+   "line": 92,
+   "end": 95,
+   "start": 90,
+   "kind": "def"
+  },
+  "CochainComplex.mapBifunctorShift₁Iso_trans_mapBifunctorShift₂Iso": {
+   "file": "Mathlib/Algebra/Homology/BifunctorShift.lean",
+   "module": "Mathlib.Algebra.Homology.BifunctorShift",
+   "line": 182,
+   "end": 202,
+   "start": 182,
+   "kind": "lemma"
+  },
+  "CochainComplex.mapBifunctorShift₂Iso": {
+   "file": "Mathlib/Algebra/Homology/BifunctorShift.lean",
+   "module": "Mathlib.Algebra.Homology.BifunctorShift",
+   "line": 144,
+   "end": 148,
+   "start": 141,
+   "kind": "def"
   },
   "CochainComplex.mappingCone": {
    "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
@@ -41234,6 +41506,14 @@
    "start": 128,
    "kind": "def"
   },
+  "HomologicalComplex.associator": {
+   "file": "Mathlib/Algebra/Homology/Monoidal.lean",
+   "module": "Mathlib.Algebra.Homology.Monoidal",
+   "line": 80,
+   "end": 85,
+   "start": 79,
+   "kind": "abbrev"
+  },
   "HomologicalComplex.cycles": {
    "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
    "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
@@ -41482,6 +41762,46 @@
    "start": 40,
    "kind": "lemma"
   },
+  "HomologicalComplex.leftUnitor": {
+   "file": "Mathlib/Algebra/Homology/Monoidal.lean",
+   "module": "Mathlib.Algebra.Homology.Monoidal",
+   "line": 212,
+   "end": 215,
+   "start": 211,
+   "kind": "def"
+  },
+  "HomologicalComplex.mapBifunctor": {
+   "file": "Mathlib/Algebra/Homology/Bifunctor.lean",
+   "module": "Mathlib.Algebra.Homology.Bifunctor",
+   "line": 108,
+   "end": 109,
+   "start": 103,
+   "kind": "def"
+  },
+  "HomologicalComplex.mapBifunctorMap": {
+   "file": "Mathlib/Algebra/Homology/Bifunctor.lean",
+   "module": "Mathlib.Algebra.Homology.Bifunctor",
+   "line": 257,
+   "end": 259,
+   "start": 255,
+   "kind": "def"
+  },
+  "HomologicalComplex.mapBifunctorMapHomotopy₁": {
+   "file": "Mathlib/Algebra/Homology/BifunctorHomotopy.lean",
+   "module": "Mathlib.Algebra.Homology.BifunctorHomotopy",
+   "line": 174,
+   "end": 178,
+   "start": 172,
+   "kind": "def"
+  },
+  "HomologicalComplex.mapBifunctorMapHomotopy₂": {
+   "file": "Mathlib/Algebra/Homology/BifunctorHomotopy.lean",
+   "module": "Mathlib.Algebra.Homology.BifunctorHomotopy",
+   "line": 184,
+   "end": 222,
+   "start": 182,
+   "kind": "def"
+  },
   "HomologicalComplex.mkHomFromSingle": {
    "file": "Mathlib/Algebra/Homology/Single.lean",
    "module": "Mathlib.Algebra.Homology.Single",
@@ -41497,6 +41817,14 @@
    "end": 157,
    "start": 143,
    "kind": "def"
+  },
+  "HomologicalComplex.monoidalCategory": {
+   "file": "Mathlib/Algebra/Homology/Monoidal.lean",
+   "module": "Mathlib.Algebra.Homology.Monoidal",
+   "line": 321,
+   "end": 322,
+   "start": 321,
+   "kind": "instance"
   },
   "HomologicalComplex.op": {
    "file": "Mathlib/Algebra/Homology/Opposite.lean",
@@ -41562,6 +41890,14 @@
    "start": 251,
    "kind": "lemma"
   },
+  "HomologicalComplex.rightUnitor": {
+   "file": "Mathlib/Algebra/Homology/Monoidal.lean",
+   "module": "Mathlib.Algebra.Homology.Monoidal",
+   "line": 253,
+   "end": 256,
+   "start": 252,
+   "kind": "def"
+  },
   "HomologicalComplex.shortExact_iff_degreewise_shortExact": {
    "file": "Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean",
    "module": "Mathlib.Algebra.Homology.HomologicalComplexAbelian",
@@ -41597,6 +41933,22 @@
     "0118"
    ]
   },
+  "HomologicalComplex.tensorHom": {
+   "file": "Mathlib/Algebra/Homology/Monoidal.lean",
+   "module": "Mathlib.Algebra.Homology.Monoidal",
+   "line": 62,
+   "end": 65,
+   "start": 61,
+   "kind": "abbrev"
+  },
+  "HomologicalComplex.tensorObj": {
+   "file": "Mathlib/Algebra/Homology/Monoidal.lean",
+   "module": "Mathlib.Algebra.Homology.Monoidal",
+   "line": 50,
+   "end": 52,
+   "start": 49,
+   "kind": "abbrev"
+  },
   "HomologicalComplex.ιStupidTrunc": {
    "file": "Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean",
    "module": "Mathlib.Algebra.Homology.Embedding.StupidTrunc",
@@ -41608,6 +41960,14 @@
     "0118"
    ]
   },
+  "HomologicalComplex.ιTensorObj": {
+   "file": "Mathlib/Algebra/Homology/Monoidal.lean",
+   "module": "Mathlib.Algebra.Homology.Monoidal",
+   "line": 56,
+   "end": 59,
+   "start": 54,
+   "kind": "abbrev"
+  },
   "HomologicalComplex.πStupidTrunc": {
    "file": "Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean",
    "module": "Mathlib.Algebra.Homology.Embedding.StupidTrunc",
@@ -41618,6 +41978,134 @@
    "stacks": [
     "0118"
    ]
+  },
+  "HomologicalComplex₂": {
+   "file": "Mathlib/Algebra/Homology/HomologicalBicomplex.lean",
+   "module": "Mathlib.Algebra.Homology.HomologicalBicomplex",
+   "line": 40,
+   "end": 41,
+   "start": 36,
+   "kind": "abbrev"
+  },
+  "HomologicalComplex₂.HasTotal": {
+   "file": "Mathlib/Algebra/Homology/TotalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplex",
+   "line": 48,
+   "end": 48,
+   "start": 46,
+   "kind": "abbrev"
+  },
+  "HomologicalComplex₂.flip": {
+   "file": "Mathlib/Algebra/Homology/HomologicalBicomplex.lean",
+   "module": "Mathlib.Algebra.Homology.HomologicalBicomplex",
+   "line": 153,
+   "end": 161,
+   "start": 149,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.shiftFunctor₁": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexShift.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexShift",
+   "line": 50,
+   "end": 52,
+   "start": 48,
+   "kind": "abbrev"
+  },
+  "HomologicalComplex₂.shiftFunctor₂": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexShift.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexShift",
+   "line": 56,
+   "end": 58,
+   "start": 54,
+   "kind": "abbrev"
+  },
+  "HomologicalComplex₂.total": {
+   "file": "Mathlib/Algebra/Homology/TotalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplex",
+   "line": 257,
+   "end": 261,
+   "start": 255,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.total.map": {
+   "file": "Mathlib/Algebra/Homology/TotalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplex",
+   "line": 398,
+   "end": 402,
+   "start": 396,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.totalFlipIso": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexSymmetry.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexSymmetry",
+   "line": 107,
+   "end": 111,
+   "start": 105,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.totalFunctor": {
+   "file": "Mathlib/Algebra/Homology/TotalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplex",
+   "line": 456,
+   "end": 459,
+   "start": 454,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.totalShift₁Iso": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexShift.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexShift",
+   "line": 180,
+   "end": 187,
+   "start": 177,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.totalShift₁Iso_hom_naturality": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexShift.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexShift",
+   "line": 212,
+   "end": 220,
+   "start": 211,
+   "kind": "lemma"
+  },
+  "HomologicalComplex₂.totalShift₁Iso_trans_totalShift₂Iso": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexShift.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexShift",
+   "line": 343,
+   "end": 365,
+   "start": 341,
+   "kind": "lemma"
+  },
+  "HomologicalComplex₂.totalShift₂Iso": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexShift.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexShift",
+   "line": 290,
+   "end": 297,
+   "start": 286,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.totalShift₂Iso_hom_naturality": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexShift.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexShift",
+   "line": 323,
+   "end": 332,
+   "start": 322,
+   "kind": "lemma"
+  },
+  "HomologicalComplex₂.ιTotal": {
+   "file": "Mathlib/Algebra/Homology/TotalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplex",
+   "line": 264,
+   "end": 267,
+   "start": 263,
+   "kind": "def"
+  },
+  "HomologicalComplex₂.ιTotal_totalFlipIso_f_hom": {
+   "file": "Mathlib/Algebra/Homology/TotalComplexSymmetry.lean",
+   "module": "Mathlib.Algebra.Homology.TotalComplexSymmetry",
+   "line": 126,
+   "end": 131,
+   "start": 125,
+   "kind": "lemma"
   },
   "Homotopy": {
    "file": "Mathlib/Algebra/Homology/Homotopy.lean",
@@ -43232,12 +43720,36 @@
    "start": 45,
    "kind": "def"
   },
+  "Ideal.primaryComponent.map": {
+   "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+   "module": "Mathlib.Algebra.Module.Torsion.PrimaryComponent",
+   "line": 73,
+   "end": 75,
+   "start": 70,
+   "kind": "def"
+  },
+  "Ideal.primaryComponent.map_ker_eq": {
+   "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+   "module": "Mathlib.Algebra.Module.Torsion.PrimaryComponent",
+   "line": 77,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
   "Ideal.primaryComponent_map_mem": {
    "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
    "module": "Mathlib.Algebra.Module.Torsion.PrimaryComponent",
    "line": 61,
    "end": 68,
    "start": 61,
+   "kind": "theorem"
+  },
+  "Ideal.primaryComponent_mem": {
+   "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+   "module": "Mathlib.Algebra.Module.Torsion.PrimaryComponent",
+   "line": 49,
+   "end": 59,
+   "start": 49,
    "kind": "theorem"
   },
   "Ideal.primaryComponent_torsionBySet_of_isCoprime": {
@@ -77953,6 +78465,22 @@
    "start": 46,
    "kind": "theorem"
   },
+  "Module.Baer": {
+   "file": "Mathlib/Algebra/Module/Injective.lean",
+   "module": "Mathlib.Algebra.Module.Injective",
+   "line": 70,
+   "end": 71,
+   "start": 68,
+   "kind": "def"
+  },
+  "Module.Baer.iff_injective": {
+   "file": "Mathlib/Algebra/Module/Injective.lean",
+   "module": "Mathlib.Algebra.Module.Injective",
+   "line": 415,
+   "end": 416,
+   "start": 415,
+   "kind": "theorem"
+  },
   "Module.Basis": {
    "file": "Mathlib/LinearAlgebra/Basis/Defs.lean",
    "module": "Mathlib.LinearAlgebra.Basis.Defs",
@@ -79700,6 +80228,14 @@
    "start": 103,
    "kind": "lemma"
   },
+  "ModuleCat.exists_isRegular_tfae": {
+   "file": "Mathlib/RingTheory/Depth/Rees.lean",
+   "module": "Mathlib.RingTheory.Depth.Rees",
+   "line": 158,
+   "end": 182,
+   "start": 147,
+   "kind": "lemma"
+  },
   "ModuleCat.extendRestrictScalarsAdj": {
    "file": "Mathlib/Algebra/Category/ModuleCat/ChangeOfRings.lean",
    "module": "Mathlib.Algebra.Category.ModuleCat.ChangeOfRings",
@@ -79714,6 +80250,14 @@
    "line": 32,
    "end": 40,
    "start": 29,
+   "kind": "def"
+  },
+  "ModuleCat.projectiveResolution": {
+   "file": "Mathlib/Algebra/Category/ModuleCat/LeftResolution.lean",
+   "module": "Mathlib.Algebra.Category.ModuleCat.LeftResolution",
+   "line": 44,
+   "end": 47,
+   "start": 42,
    "kind": "def"
   },
   "Monoid.CoprodI": {
@@ -101918,6 +102462,22 @@
    "end": 322,
    "start": 320,
    "kind": "theorem"
+  },
+  "RingTheory.Sequence.IsRegular": {
+   "file": "Mathlib/RingTheory/Regular/RegularSequence.lean",
+   "module": "Mathlib.RingTheory.Regular.RegularSequence",
+   "line": 149,
+   "end": 150,
+   "start": 147,
+   "kind": "structure"
+  },
+  "RingTheory.Sequence.IsWeaklyRegular": {
+   "file": "Mathlib/RingTheory/Regular/RegularSequence.lean",
+   "module": "Mathlib.RingTheory.Regular.RegularSequence",
+   "line": 136,
+   "end": 138,
+   "start": 133,
+   "kind": "structure"
   },
   "RootDatum": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
@@ -137580,6 +138140,46 @@
      "Wedderburn's little theorem"
     ]
    ]
+  },
+  "localCohomology": {
+   "file": "Mathlib/Algebra/Homology/LocalCohomology.lean",
+   "module": "Mathlib.Algebra.Homology.LocalCohomology",
+   "line": 175,
+   "end": 176,
+   "start": 172,
+   "kind": "def"
+  },
+  "localCohomology.isoOfFinal": {
+   "file": "Mathlib/Algebra/Homology/LocalCohomology.lean",
+   "module": "Mathlib.Algebra.Homology.LocalCohomology",
+   "line": 128,
+   "end": 131,
+   "start": 127,
+   "kind": "abbrev"
+  },
+  "localCohomology.isoOfSameRadical": {
+   "file": "Mathlib/Algebra/Homology/LocalCohomology.lean",
+   "module": "Mathlib.Algebra.Homology.LocalCohomology",
+   "line": 264,
+   "end": 266,
+   "start": 263,
+   "kind": "def"
+  },
+  "localCohomology.isoSelfLERadical": {
+   "file": "Mathlib/Algebra/Homology/LocalCohomology.lean",
+   "module": "Mathlib.Algebra.Homology.LocalCohomology",
+   "line": 230,
+   "end": 234,
+   "start": 228,
+   "kind": "def"
+  },
+  "localCohomology.ofSelfLERadical": {
+   "file": "Mathlib/Algebra/Homology/LocalCohomology.lean",
+   "module": "Mathlib.Algebra.Homology.LocalCohomology",
+   "line": 180,
+   "end": 181,
+   "start": 178,
+   "kind": "def"
   },
   "locallyCompact_of_proper": {
    "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
