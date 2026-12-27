@@ -273,8 +273,9 @@ class Context:
         if lean:
             rows.append(self.lean_row(label))
         cert = formal.certificates().get(label)
-        if cert and not cert["stale"]:
-            # ModernMath's own Lean proof, with its certificate (formal.read_certificates);
+        if cert and cert["current"]:
+            # ModernMath's own Lean proof, with its certificate, when it is current:
+            # authenticated at this build, not stale, consistent (formal.read_certificates);
             # the LaTeX site's tag page shows it in full.
             row = f"**Certificate** {formal.certificate_phrase(cert)}"
             if label in self.tags:

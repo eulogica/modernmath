@@ -24,9 +24,15 @@ import html
 import json
 import os
 import re
+import subprocess
+import sys
+import tomllib
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import certificate_checks  # noqa: E402  (stdlib only; shared with recheck.yml and certify.py)
 
 FORMAL = Path(__file__).resolve().parent.parent
 ROOT = FORMAL.parent
@@ -129,48 +135,161 @@ CERTIFICATES = Path(os.environ.get("MODERNMATH_CERTIFICATES") or ROOT / "_certif
 CERTIFICATE_URL = "https://github.com/eulogica/modernmath/blob/formal-data/certificates/{name}"
 
 
+def verification_manifest(folder):
+    """The manifest that formal/tools/verify_certificates.py wrote for a certificate
+    folder: beside it (never inside it, where formal-data could supply one), or where
+    MODERNMATH_CERTIFICATE_VERIFICATION says. {} when there is none or it is unreadable."""
+    folder = Path(folder)
+    path = Path(os.environ.get("MODERNMATH_CERTIFICATE_VERIFICATION")
+                or folder.parent / f"{folder.name}.verification.json")
+    if folder.resolve() in path.resolve().parents:
+        return {}
+    try:
+        m = certificate_checks.read_json(path)
+    except (OSError, ValueError):
+        return {}
+    return m.get("certificates", {}) if isinstance(m, dict) else {}
+
+
+def direct_pins(lakefile_text):
+    """name -> rev of the direct requirements of a lakefile.toml."""
+    return {p.get("name"): p.get("rev") for p in tomllib.loads(lakefile_text).get("require", [])}
+
+
+def issuance_pins(c):
+    """The direct dependency pins the certificate was issued with: from its dependency
+    lock if it records one, otherwise from lakefile.toml at its commit (git history).
+    None when they cannot be known."""
+    if isinstance(c.get("dependency_lock"), dict):
+        return {p.get("name"): p.get("rev") for p in c["dependency_lock"].get("packages", [])}
+    out = subprocess.run(["git", "-C", str(ROOT), "show",
+                          f"{c['modernmath']}:formal/lean/lakefile.toml"],
+                         capture_output=True, text=True, encoding="utf-8")
+    return direct_pins(out.stdout) if out.returncode == 0 else None
+
+
 def read_certificates(folder=None):
     """label -> certificate, as certify.py wrote it, with what the build reads off the
-    repository as it is now:
+    repository as it is now. Each property is decided on its own; none implies another:
 
-      changed   the Lean files the certificate read whose text has changed since;
-      stale     whether those files, or the Mathlib commit of formal/sources.yaml, have
-                changed: a stale certificate is shown for the record and counts for
-                nothing until the workflow issues a new one;
-      reviewed  whether a person has read every certified Lean statement as it is now
-                (formal/reviews.yaml, through ledger.py), which may have happened after
-                the certificate was issued;
-      counts    a certificate that is not stale, certifies every Lean statement of its
-                result and is reviewed: the result is then flagged certified (status.py);
-      url       where the certificate can be read and downloaded."""
+      authenticated  its signed provenance was verified at this build, for exactly these
+                     bytes and this tag (verification_manifest, verify_certificates.py);
+                     `provenance` then holds the verified run and commit;
+      changed        the Lean files the certificate read whose text has changed since,
+                     and the local definition files added since;
+      stale          whether those files, the Lean toolchain, the direct pins of Mathlib
+                     and Tau Ceti, or the Mathlib commit of formal/sources.yaml have
+                     changed since it was issued;
+      consistent     whether, when it is not stale, its tag, label, declarations,
+                     statements, coverage and comparator configuration reconcile with the
+                     repository (certificate_checks.reconcile);
+      coverage       as issued and reconciled: full or part (`not_yet_proved`);
+      reviewed       whether a person has read every certified Lean statement as it is
+                     now (formal/reviews.yaml, through ledger.py), which is never read
+                     off the certificate and is never written by any tool;
+      current        authenticated, not stale and consistent: shown under the statement;
+      counts         current, full and reviewed: the result is flagged certified
+                     (status.py);
+      problems       why it does not count, for the tag page and the build log;
+      url            where the certificate can be read and downloaded.
+
+    A file that is not a valid certificate for the tag of its name, or whose tag and
+    label do not name each other in latex/tags, or whose label another file also claims,
+    is left out (rejected_certificates() says why)."""
     folder = Path(folder) if folder else CERTIFICATES
-    out = {}
+    out, rejected, claims = {}, {}, {}
+    REJECTED.clear()
     if not folder.is_dir():
         return out
     mathlib = sources().get("mathlib", {}).get("commit")
+    toolchain = (FORMAL / "lean" / "lean-toolchain").read_text(encoding="utf-8").strip()
+    pins = direct_pins((FORMAL / "lean" / "lakefile.toml").read_text(encoding="utf-8"))
+    registry = (ROOT / "latex" / "tags").read_text(encoding="utf-8")
+    defs = sorted(p.relative_to(ROOT).as_posix()
+                  for p in (FORMAL / "lean" / "ModernMath" / "Defs").rglob("*.lean"))
+    verified = verification_manifest(folder)
     native = None
-    for path in sorted(folder.glob("*.json")):
+    for path in sorted(folder.iterdir()):
+        if not certificate_checks.CERTIFICATE_NAME.fullmatch(path.name):
+            if path.suffix == ".json":
+                rejected[path.name] = "not named <tag>.json"
+            continue
+        tag = path.name[:-5]
         try:
-            c = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
+            c = certificate_checks.validate_certificate(certificate_checks.read_json(path), tag)
+            certificate_checks.bind_tag(registry, tag, c["label"])
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            rejected[path.name] = str(exc)
             continue
-        if not isinstance(c, dict) or not c.get("label"):
-            continue
-        c["changed"] = [f for f, h in sorted((c.get("sources") or {}).items())
+        claims.setdefault(c["label"], []).append(path.name)
+        problems = []
+        record = verified.get(path.name) or {}
+        sha = certificate_checks.file_sha256(path)
+        c["authenticated"] = (record.get("authenticated") is True and record.get("sha256") == sha
+                              and record.get("tag") == tag)
+        c["provenance"] = record.get("attestation") if c["authenticated"] else None
+        if not c["authenticated"]:
+            problems.append("its signed provenance was not verified when the site was built"
+                            + (f" ({record['reason']})" if record.get("reason") else ""))
+        c["changed"] = [f for f, h in sorted(c["sources"].items())
                         if not (ROOT / f).is_file() or hashlib.sha256(
                             (ROOT / f).read_text(encoding="utf-8").encode("utf-8")).hexdigest() != h]
-        c["stale"] = bool(c["changed"]) or c.get("mathlib") != mathlib
+        c["changed"] += [f for f in defs if f not in c["sources"]]
+        drift = []
+        if c["toolchain"] != toolchain:
+            drift.append(f"the Lean toolchain ({c['toolchain']}, now {toolchain})")
+        if c.get("mathlib") != mathlib:
+            drift.append("the Mathlib commit of formal/sources.yaml")
+        then = issuance_pins(c)
+        if then is None:
+            drift.append("the dependency pins at issuance, which cannot be read")
+        else:
+            drift += [f"the pin of {name}" for name, rev in sorted(pins.items())
+                      if then.get(name) != rev]
+        c["drift"] = drift
+        c["stale"] = bool(c["changed"] or drift)
+        if c["changed"]:
+            problems.append("Lean files changed since issuance: " + ", ".join(c["changed"]))
+        problems += [f"{d} changed since issuance" for d in drift]
+        c["consistent"] = False
+        if not c["stale"]:
+            try:
+                certificate_checks.reconcile(c, ROOT)
+                c["consistent"] = True
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                problems.append(f"it does not reconcile with the repository: {exc}")
         if native is None:
             import ledger  # here, since ledger imports this module
             native = ledger.classify(ledger.native(), ledger.reviews())
-        stmt_file = (c.get("statement_file") or "").removeprefix("formal/lean/")
-        current = {it["decl"] for it in native if it["file"] == stmt_file and it["group"] == 2}
-        certified = c.get("certified") or []
-        c["reviewed"] = bool(certified) and all(d.get("decl") in current for d in certified)
-        c["counts"] = not c["stale"] and c.get("coverage") == "full" and c["reviewed"]
+        stmt_file = c["statement_file"].removeprefix("formal/lean/")
+        reviewed_now = {it["decl"] for it in native if it["file"] == stmt_file and it["group"] == 2}
+        c["reviewed"] = all(d["decl"] in reviewed_now for d in c["certified"])
+        c["current"] = c["authenticated"] and not c["stale"] and c["consistent"]
+        c["counts"] = c["current"] and c["coverage"] == "full" and c["reviewed"]
+        if c["coverage"] != "full":
+            problems.append("it covers part of the Lean statements of the result")
+        if not c["reviewed"]:
+            problems.append("no person has reviewed its Lean statements as they are now")
+        c["problems"] = problems
         c["url"] = CERTIFICATE_URL.format(name=path.name)
         out[c["label"]] = c
+    for label, files in claims.items():
+        if len(files) > 1:
+            out.pop(label, None)
+            for name in files:
+                rejected[name] = f"label {label} is claimed by several files: {', '.join(files)}"
+    REJECTED.update(rejected)
+    for name, why in sorted(rejected.items()):
+        print(f"certificate {name} left out: {why}", file=sys.stderr)
     return out
+
+
+REJECTED = {}
+
+
+def rejected_certificates():
+    """file name -> why read_certificates left it out, after the last call."""
+    return dict(REJECTED)
 
 
 def certificates():
