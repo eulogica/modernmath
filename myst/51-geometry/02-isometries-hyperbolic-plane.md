@@ -407,6 +407,7 @@ half-plane in the folder `Mathlib/Analysis/Complex`: the action itself in
 instance, that $\operatorname{SL}_2(\mathbb{R})$ preserves the distance in `Metric.lean` (Yury Kudryashov). The fixed points in
 the half-plane are in `FixedPoints.lean` (Yury Kudryashov), beside the action. The three types of
 matrices are in Mathlib's linear algebra, in the file `FinTwo.lean` (David Loeffler) on
-the general linear group of $2\times2$ matrices. The group of isometries, the normal form
+the general linear group of $2\times2$ matrices, and the discriminant of a matrix is in
+`Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean` (by the same author). The group of isometries, the normal form
 of hyperbolic matrices, and the formulas for the displacement are formalised in Tau Ceti (the Tau Ceti
 contributors), in its files on the upper half-plane in the folder `TauCeti/Analysis/Complex`.

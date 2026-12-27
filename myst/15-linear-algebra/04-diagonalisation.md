@@ -382,7 +382,8 @@ Ceti contributors, and the following ones by the Tau Ceti contributors: upper tr
 `Eigenspace/Triangularization.lean` and `Charpoly/Triangular.lean`; the conditions on the characteristic and the minimal
 polynomial in `Charpoly/CoprimeFactor.lean`, `Eigenspace/Minpoly.lean`, `Eigenspace/Split.lean`, and
 `Eigenspace/DiagonalBasis.lean`; matrices with distinct eigenvalues in `Matrix/Charpoly/Separable.lean`; the
-semisimplicity of diagonalisable endomorphisms in `Eigenspace/Semisimple.lean`; and the projections onto the kernels of two
-coprime polynomials in `End/Aeval.lean`. A definition of triangularisable and diagonalisable endomorphisms was not found in
+semisimplicity of diagonalisable endomorphisms in `Eigenspace/Semisimple.lean`; the projections onto the kernels of two
+coprime polynomials in `End/Aeval.lean`; and the stability of these kernels under commuting endomorphisms in
+`Eigenspace/Commute.lean`. A definition of triangularisable and diagonalisable endomorphisms was not found in
 Mathlib or in Tau Ceti; the linked theorems are stated with a basis or with the condition that the generalised eigenspaces or the
 eigenspaces span the space.

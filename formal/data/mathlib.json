@@ -427,6 +427,14 @@
    "start": 573,
    "kind": "theorem"
   },
+  "AddCircle.coe_fourierBasis": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 421,
+   "end": 422,
+   "start": 418,
+   "kind": "theorem"
+  },
   "AddCircle.compactSpace": {
    "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Real",
@@ -499,6 +507,14 @@
    "start": 35,
    "kind": "theorem"
   },
+  "AddCircle.ergodic_zsmul": {
+   "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
+   "module": "Mathlib.Dynamics.Ergodic.AddCircle",
+   "line": 143,
+   "end": 160,
+   "start": 143,
+   "kind": "theorem"
+  },
   "AddCircle.exists_norm_eq_of_isOfFinAddOrder": {
    "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
    "module": "Mathlib.Analysis.Normed.Group.AddCircle",
@@ -506,6 +522,29 @@
    "end": 205,
    "start": 199,
    "kind": "theorem"
+  },
+  "AddCircle.exists_norm_nsmul_le": {
+   "file": "Mathlib/NumberTheory/WellApproximable.lean",
+   "module": "Mathlib.NumberTheory.WellApproximable",
+   "line": 357,
+   "end": 362,
+   "start": 354,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q1227703",
+     "Dirichlet's approximation theorem"
+    ]
+   ]
+  },
+  "AddCircle.fourierBasis": {
+   "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircle",
+   "line": 415,
+   "end": 416,
+   "start": 413,
+   "kind": "def"
   },
   "AddCircle.homeoIccQuot": {
    "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
@@ -4350,6 +4389,30 @@
    "start": 74,
    "kind": "theorem"
   },
+  "BirdDet.birdDet": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Bird.Defs",
+   "line": 93,
+   "end": 96,
+   "start": 89,
+   "kind": "def"
+  },
+  "BirdDet.det_eq_birdDet": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Correctness.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Bird.Correctness",
+   "line": 303,
+   "end": 305,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "BirdDet.stepEntry": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Bird.Defs",
+   "line": 85,
+   "end": 87,
+   "start": 54,
+   "kind": "def"
+  },
   "BooleanAlgebra": {
    "file": "Mathlib/Order/BooleanAlgebra/Defs.lean",
    "module": "Mathlib.Order.BooleanAlgebra.Defs",
@@ -5777,6 +5840,14 @@
    "start": 543,
    "kind": "lemma"
   },
+  "CFC.isUnit_sqrt_iff_isStrictlyPositive": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 715,
+   "end": 724,
+   "start": 714,
+   "kind": "lemma"
+  },
   "CFC.log": {
    "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
@@ -6001,6 +6072,14 @@
    "start": 537,
    "kind": "lemma"
   },
+  "CFC.sq_sqrt": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 636,
+   "end": 637,
+   "start": 636,
+   "kind": "lemma"
+  },
   "CFC.sqrt": {
    "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
@@ -6184,6 +6263,14 @@
    "end": 214,
    "start": 211,
    "kind": "lemma"
+  },
+  "CStarAlgebra.isStrictlyPositive_iff_eq_star_mul_self": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 842,
+   "end": 844,
+   "start": 842,
+   "kind": "theorem"
   },
   "CStarAlgebra.isStrictlyPositive_tfae": {
    "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
@@ -12952,6 +13039,14 @@
    "start": 547,
    "kind": "def"
   },
+  "CircleDeg1Lift.translationNumber_eq_of_semiconj": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 623,
+   "end": 625,
+   "start": 623,
+   "kind": "theorem"
+  },
   "CircleDeg1Lift.translationNumber_of_eq_add_int": {
    "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
    "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
@@ -13914,6 +14009,14 @@
    "line": 161,
    "end": 165,
    "start": 156,
+   "kind": "theorem"
+  },
+  "Commute.cfcₙ_nnreal": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute",
+   "line": 199,
+   "end": 204,
+   "start": 196,
    "kind": "theorem"
   },
   "Commute.expUnitary": {
@@ -24846,6 +24949,14 @@
    "start": 360,
    "kind": "theorem"
   },
+  "Equiv.Perm.permMatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permutation",
+   "line": 36,
+   "end": 37,
+   "start": 33,
+   "kind": "abbrev"
+  },
   "Equiv.Perm.sign": {
    "file": "Mathlib/GroupTheory/Perm/Sign.lean",
    "module": "Mathlib.GroupTheory.Perm.Sign",
@@ -24920,6 +25031,30 @@
    "start": 814,
    "kind": "def"
   },
+  "Equiv.inv_mulRight": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 674,
+   "end": 674,
+   "start": 673,
+   "kind": "lemma"
+  },
+  "Equiv.mulRight_mul": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 667,
+   "end": 668,
+   "start": 666,
+   "kind": "lemma"
+  },
+  "Equiv.mulRight_one": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 660,
+   "end": 660,
+   "start": 659,
+   "kind": "lemma"
+  },
   "Equiv.polishSpace_induced": {
    "file": "Mathlib/Topology/MetricSpace/Polish.lean",
    "module": "Mathlib.Topology.MetricSpace.Polish",
@@ -24935,6 +25070,14 @@
    "end": 435,
    "start": 430,
    "kind": "def"
+  },
+  "Equiv.zpow_mulRight": {
+   "file": "Mathlib/Algebra/Group/End.lean",
+   "module": "Mathlib.Algebra.Group.End",
+   "line": 690,
+   "end": 692,
+   "start": 689,
+   "kind": "lemma"
   },
   "Equivalence.eqvGen_eq": {
    "file": "Mathlib/Logic/Relation.lean",
@@ -27141,6 +27284,22 @@
    "end": 411,
    "start": 406,
    "kind": "def"
+  },
+  "Filter.map_add_atTop_eq": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Archimedean.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Archimedean",
+   "line": 164,
+   "end": 166,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Filter.map_add_atTop_eq_nat": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Basic.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Basic",
+   "line": 332,
+   "end": 334,
+   "start": 332,
+   "kind": "theorem"
   },
   "Filter.mem_cofinite": {
    "file": "Mathlib/Order/Filter/Cofinite.lean",
@@ -33705,6 +33864,222 @@
    "start": 367,
    "kind": "theorem"
   },
+  "Flow": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 85,
+   "end": 90,
+   "start": 83,
+   "kind": "structure"
+  },
+  "Flow.IsFactorOf": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 282,
+   "end": 282,
+   "start": 281,
+   "kind": "def"
+  },
+  "Flow.IsFactorOf.self": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 292,
+   "end": 292,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "Flow.IsFactorOf.trans": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 288,
+   "end": 289,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "Flow.IsSemiconjugacy": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 267,
+   "end": 270,
+   "start": 264,
+   "kind": "structure"
+  },
+  "Flow.IsSemiconjugacy.comp": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 273,
+   "end": 275,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "Flow.continuous": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 124,
+   "end": 126,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "Flow.continuous_toFun": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 131,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "Flow.forwardOrbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 244,
+   "end": 244,
+   "start": 243,
+   "kind": "def"
+  },
+  "Flow.forwardOrbit_subset_orbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 254,
+   "end": 255,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "Flow.fromIter": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 143,
+   "end": 147,
+   "start": 141,
+   "kind": "def"
+  },
+  "Flow.id": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 104,
+   "end": 108,
+   "start": 103,
+   "kind": "def"
+  },
+  "Flow.isForwardInvariant_forwardOrbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 250,
+   "end": 251,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "Flow.isInvariant_iff_image_eq": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 318,
+   "end": 322,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "Flow.isInvariant_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 308,
+   "end": 312,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "Flow.isInvariant_orbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 231,
+   "end": 232,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "Flow.isSemiconjugacy_id_iff_eq": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 278,
+   "end": 279,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "Flow.mem_orbit_self": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 223,
+   "end": 223,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "Flow.omegaLimit_image_eq": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 333,
+   "end": 337,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "Flow.omegaLimit_image_subset": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 314,
+   "end": 317,
+   "start": 314,
+   "kind": "theorem"
+  },
+  "Flow.omegaLimit_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 339,
+   "end": 354,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "Flow.orbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 214,
+   "end": 214,
+   "start": 213,
+   "kind": "def"
+  },
+  "Flow.orbit_restrict": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 234,
+   "end": 236,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "Flow.restrict": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 178,
+   "end": 182,
+   "start": 177,
+   "kind": "def"
+  },
+  "Flow.restrictAddSubmonoid": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 202,
+   "end": 206,
+   "start": 201,
+   "kind": "def"
+  },
+  "Flow.reverse": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 335,
+   "end": 339,
+   "start": 333,
+   "kind": "def"
+  },
+  "Flow.toHomeomorph": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 301,
+   "end": 305,
+   "start": 300,
+   "kind": "def"
+  },
   "FormalMultilinearSeries.hasDerivAt_sum": {
    "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
    "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
@@ -34183,6 +34558,14 @@
    "start": 216,
    "kind": "def"
   },
+  "Function.IsFixedPt.birkhoffSum_eq": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 86,
+   "end": 88,
+   "start": 86,
+   "kind": "theorem"
+  },
   "Function.IsFixedPt.iterate": {
    "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
    "module": "Mathlib.Dynamics.FixedPoints.Basic",
@@ -34197,6 +34580,14 @@
    "line": 51,
    "end": 54,
    "start": 50,
+   "kind": "theorem"
+  },
+  "Function.IsFixedPt.tendsto_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 41,
+   "end": 47,
+   "start": 36,
    "kind": "theorem"
   },
   "Function.IsPeriodicPt": {
@@ -34359,12 +34750,28 @@
    "start": 109,
    "kind": "theorem"
   },
+  "Function.Semiconj.mapsTo_image": {
+   "file": "Mathlib/Data/Set/Function.lean",
+   "module": "Mathlib.Data.Set.Function",
+   "line": 1155,
+   "end": 1156,
+   "start": 1155,
+   "kind": "theorem"
+  },
   "Function.Semiconj.mapsTo_periodicPts": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Defs",
    "line": 237,
    "end": 238,
    "start": 237,
+   "kind": "theorem"
+  },
+  "Function.Semiconj.mapsTo_preimage": {
+   "file": "Mathlib/Data/Set/Function.lean",
+   "module": "Mathlib.Data.Set.Function",
+   "line": 1197,
+   "end": 1198,
+   "start": 1197,
    "kind": "theorem"
   },
   "Function.Semiconj.mapsTo_ptsOfPeriod": {
@@ -34513,6 +34920,14 @@
    "line": 56,
    "end": 57,
    "start": 56,
+   "kind": "theorem"
+  },
+  "Function.injective_comp_right_iff_surjective": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 311,
+   "end": 318,
+   "start": 311,
    "kind": "theorem"
   },
   "Function.injective_iff_iterate_factorial_card_eq_id": {
@@ -34979,6 +35394,14 @@
    "start": 179,
    "kind": "def"
   },
+  "Function.surjective_comp_right_iff_injective": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 940,
+   "end": 951,
+   "start": 940,
+   "kind": "theorem"
+  },
   "FundamentalGroup": {
    "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
    "module": "Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup",
@@ -35249,6 +35672,78 @@
    "line": 283,
    "end": 284,
    "start": 282,
+   "kind": "theorem"
+  },
+  "GenContFract.IntFractPair.stream": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Basic",
+   "line": 142,
+   "end": 146,
+   "start": 128,
+   "kind": "def"
+  },
+  "GenContFract.compExactValue_correctness_of_stream_eq_some": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.CorrectnessTerminating",
+   "line": 102,
+   "end": 184,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "GenContFract.contsAux": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Basic",
+   "line": 299,
+   "end": 305,
+   "start": 298,
+   "kind": "def"
+  },
+  "GenContFract.dens": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Basic",
+   "line": 316,
+   "end": 317,
+   "start": 315,
+   "kind": "def"
+  },
+  "GenContFract.nums": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Basic",
+   "line": 312,
+   "end": 313,
+   "start": 311,
+   "kind": "def"
+  },
+  "GenContFract.of": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Basic",
+   "line": 185,
+   "end": 189,
+   "start": 174,
+   "kind": "def"
+  },
+  "GenContFract.of_correctness_of_terminatedAt": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.CorrectnessTerminating",
+   "line": 216,
+   "end": 220,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "GenContFract.of_den_mono": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Approximations",
+   "line": 298,
+   "end": 312,
+   "start": 297,
+   "kind": "theorem"
+  },
+  "GenContFract.terminates_iff_rat": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.TerminatesIffRat",
+   "line": 312,
+   "end": 318,
+   "start": 311,
    "kind": "theorem"
   },
   "GenLoop": {
@@ -37994,6 +38489,14 @@
    "start": 611,
    "kind": "def"
   },
+  "Homeomorph.flow": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 154,
+   "end": 162,
+   "start": 153,
+   "kind": "def"
+  },
   "Homeomorph.image_closure": {
    "file": "Mathlib/Topology/Homeomorph/Defs.lean",
    "module": "Mathlib.Topology.Homeomorph.Defs",
@@ -38217,6 +38720,14 @@
    "end": 82,
    "start": 77,
    "kind": "def"
+  },
+  "Homeomorph.toHomeomorph_flow_eq": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 314,
+   "end": 316,
+   "start": 313,
+   "kind": "theorem"
   },
   "Homeomorph.toHomotopyEquiv": {
    "file": "Mathlib/Topology/Homotopy/Equiv.lean",
@@ -44697,6 +45208,14 @@
    "start": 102,
    "kind": "theorem"
   },
+  "IsForwardInvariant": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 58,
+   "end": 59,
+   "start": 57,
+   "kind": "def"
+  },
   "IsFractionRing.finrank_eq": {
    "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.Localization",
@@ -45370,6 +45889,14 @@
    "end": 67,
    "start": 64,
    "kind": "abbrev"
+  },
+  "IsInvariant": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "def"
   },
   "IsIrreducible": {
    "file": "Mathlib/Topology/Irreducible.lean",
@@ -50189,6 +50716,14 @@
    "end": 372,
    "start": 369,
    "kind": "structure"
+  },
+  "IsometryEquiv.mulRight": {
+   "file": "Mathlib/Topology/MetricSpace/IsometricSMul.lean",
+   "module": "Mathlib.Topology.MetricSpace.IsometricSMul",
+   "line": 157,
+   "end": 159,
+   "start": 155,
+   "kind": "def"
   },
   "IsometryEquiv.mul_apply": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -56264,12 +56799,44 @@
    "start": 758,
    "kind": "theorem"
   },
+  "MapClusterPt.of_comp": {
+   "file": "Mathlib/Topology/ClusterPt.lean",
+   "module": "Mathlib.Topology.ClusterPt",
+   "line": 178,
+   "end": 180,
+   "start": 178,
+   "kind": "theorem"
+  },
   "MapClusterPt.tendsto_subseq": {
    "file": "Mathlib/Topology/Bases.lean",
    "module": "Mathlib.Topology.Bases",
    "line": 765,
    "end": 767,
    "start": 763,
+   "kind": "theorem"
+  },
+  "Mathlib.Tactic.Hessenberg.charpoly_eq_hessCharpoly": {
+   "file": "Mathlib/Tactic/Hessenberg/Charpoly.lean",
+   "module": "Mathlib.Tactic.Hessenberg.Charpoly",
+   "line": 424,
+   "end": 427,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "Mathlib.Tactic.Hessenberg.hessP_succ": {
+   "file": "Mathlib/Tactic/Hessenberg/Charpoly.lean",
+   "module": "Mathlib.Tactic.Hessenberg.Charpoly",
+   "line": 139,
+   "end": 145,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "Mathlib.Tactic.Hessenberg.hessP_zero": {
+   "file": "Mathlib/Tactic/Hessenberg/Charpoly.lean",
+   "module": "Mathlib.Tactic.Hessenberg.Charpoly",
+   "line": 136,
+   "end": 137,
+   "start": 136,
    "kind": "theorem"
   },
   "Matrix.BlockTriangular": {
@@ -56304,6 +56871,14 @@
    "start": 365,
    "kind": "theorem"
   },
+  "Matrix.C_det_mul_charpoly_of_mul_eq_mul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic",
+   "line": 312,
+   "end": 315,
+   "start": 312,
+   "kind": "theorem"
+  },
   "Matrix.GeneralLinearGroup": {
    "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
@@ -56327,6 +56902,22 @@
    "end": 64,
    "start": 60,
    "kind": "lemma"
+  },
+  "Matrix.GeneralLinearGroup.kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+   "line": 377,
+   "end": 381,
+   "start": 376,
+   "kind": "def"
+  },
+  "Matrix.Hessenberg.Similarity.charpoly_eq": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Similarity.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hessenberg.Similarity",
+   "line": 53,
+   "end": 59,
+   "start": 52,
+   "kind": "theorem"
   },
   "Matrix.IsElliptic": {
    "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
@@ -56376,6 +56967,102 @@
    "start": 648,
    "kind": "def"
   },
+  "Matrix.IsHadamard": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 51,
+   "end": 54,
+   "start": 41,
+   "kind": "structure"
+  },
+  "Matrix.IsHadamard.card_eq_mul_star_of_const_col_sum": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 116,
+   "end": 133,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.card_eq_star_mul_of_const_row_sum": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 137,
+   "end": 142,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.conjTranspose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 63,
+   "end": 66,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.det_mul_star_det": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 186,
+   "end": 189,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.four_dvd_card": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 242,
+   "end": 259,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 86,
+   "end": 107,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.neg": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 172,
+   "end": 173,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.of_mul_conjTranspose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 214,
+   "end": 227,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.reindex": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 73,
+   "end": 77,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.star_det_mul_det": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 192,
+   "end": 194,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "Matrix.IsHadamard.transpose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 153,
+   "end": 160,
+   "start": 149,
+   "kind": "theorem"
+  },
   "Matrix.IsHermitian": {
    "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
@@ -56383,6 +57070,110 @@
    "end": 44,
    "start": 42,
    "kind": "def"
+  },
+  "Matrix.IsHermitian.add": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 216,
+   "end": 218,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.commute_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 311,
+   "end": 313,
+   "start": 311,
+   "kind": "lemma"
+  },
+  "Matrix.IsHermitian.det_eq_prod_eigenvalues": {
+   "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+   "module": "Mathlib.Analysis.Matrix.Spectrum",
+   "line": 193,
+   "end": 194,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.ext_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 65,
+   "end": 66,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.im_star_dotProduct_mulVec_self": {
+   "file": "Mathlib/Analysis/Matrix/Hermitian.lean",
+   "module": "Mathlib.Analysis.Matrix.Hermitian",
+   "line": 64,
+   "end": 67,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "Matrix.IsHermitian.inv": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 360,
+   "end": 361,
+   "start": 360,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.neg": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 239,
+   "end": 240,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.posDef_iff_eigenvalues_pos": {
+   "file": "Mathlib/Analysis/Matrix/PosDef.lean",
+   "module": "Mathlib.Analysis.Matrix.PosDef",
+   "line": 73,
+   "end": 76,
+   "start": 72,
+   "kind": "lemma"
+  },
+  "Matrix.IsHermitian.posSemidef_iff_eigenvalues_nonneg": {
+   "file": "Mathlib/Analysis/Matrix/PosDef.lean",
+   "module": "Mathlib.Analysis.Matrix.PosDef",
+   "line": 33,
+   "end": 36,
+   "start": 32,
+   "kind": "lemma"
+  },
+  "Matrix.IsHermitian.rank_eq_card_non_zero_eigs": {
+   "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+   "module": "Mathlib.Analysis.Matrix.Spectrum",
+   "line": 202,
+   "end": 203,
+   "start": 201,
+   "kind": "lemma"
+  },
+  "Matrix.IsHermitian.smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 259,
+   "end": 261,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.spectral_theorem": {
+   "file": "Mathlib/Analysis/Matrix/Spectrum.lean",
+   "module": "Mathlib.Analysis.Matrix.Spectrum",
+   "line": 143,
+   "end": 146,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "Matrix.IsHermitian.submatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 101,
+   "end": 102,
+   "start": 100,
+   "kind": "theorem"
   },
   "Matrix.IsHyperbolic": {
    "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
@@ -56480,6 +57271,94 @@
    "start": 42,
    "kind": "def"
   },
+  "Matrix.IsTotallyNonneg": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
+   "line": 48,
+   "end": 50,
+   "start": 46,
+   "kind": "def"
+  },
+  "Matrix.IsTotallyNonneg.diagonal": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
+   "line": 82,
+   "end": 92,
+   "start": 81,
+   "kind": "lemma"
+  },
+  "Matrix.IsTotallyNonneg.nonneg": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
+   "line": 56,
+   "end": 59,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "Matrix.IsTotallyNonneg.smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
+   "line": 102,
+   "end": 107,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "Matrix.IsTotallyNonneg.submatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
+   "line": 52,
+   "end": 54,
+   "start": 52,
+   "kind": "lemma"
+  },
+  "Matrix.IsTotallyNonneg.transpose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
+   "line": 61,
+   "end": 63,
+   "start": 61,
+   "kind": "lemma"
+  },
+  "Matrix.IsTotallyUnimodular": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 37,
+   "end": 39,
+   "start": 35,
+   "kind": "def"
+  },
+  "Matrix.IsTotallyUnimodular.apply": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 72,
+   "end": 75,
+   "start": 72,
+   "kind": "lemma"
+  },
+  "Matrix.IsTotallyUnimodular.submatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 77,
+   "end": 82,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "Matrix.IsUnit.kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+   "line": 383,
+   "end": 385,
+   "start": 383,
+   "kind": "theorem"
+  },
+  "Matrix.IsUpperHessenberg": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hessenberg.Defs",
+   "line": 36,
+   "end": 37,
+   "start": 35,
+   "kind": "def"
+  },
   "Matrix.IsUpperTriangular": {
    "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Block",
@@ -56494,6 +57373,118 @@
    "line": 677,
    "end": 687,
    "start": 675,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 177,
+   "end": 178,
+   "start": 175,
+   "kind": "def"
+  },
+  "Matrix.PosDef.add_posSemidef": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 260,
+   "end": 264,
+   "start": 260,
+   "kind": "lemma"
+  },
+  "Matrix.PosDef.conjTranspose_mul_mul_same": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 536,
+   "end": 541,
+   "start": 536,
+   "kind": "lemma"
+  },
+  "Matrix.PosDef.conjTranspose_mul_self": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 550,
+   "end": 554,
+   "start": 550,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.det_pos": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 611,
+   "end": 632,
+   "start": 611,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.diag_pos": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 299,
+   "end": 300,
+   "start": 299,
+   "kind": "lemma"
+  },
+  "Matrix.PosDef.fromBlocks₁₁": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 699,
+   "end": 718,
+   "start": 699,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.fromBlocks₂₂": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 721,
+   "end": 726,
+   "start": 721,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.hadamard": {
+   "file": "Mathlib/Analysis/Matrix/Order.lean",
+   "module": "Mathlib.Analysis.Matrix.Order",
+   "line": 230,
+   "end": 232,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.inv": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 640,
+   "end": 644,
+   "start": 640,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.kronecker": {
+   "file": "Mathlib/Analysis/Matrix/Order.lean",
+   "module": "Mathlib.Analysis.Matrix.Order",
+   "line": 202,
+   "end": 214,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 287,
+   "end": 291,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.star_dotProduct_mulVec_mul_le": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 731,
+   "end": 743,
+   "start": 730,
+   "kind": "lemma"
+  },
+  "Matrix.PosDef.submatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 188,
+   "end": 192,
+   "start": 188,
    "kind": "theorem"
   },
   "Matrix.PosSemidef": {
@@ -56511,6 +57502,78 @@
    "end": 109,
    "start": 106,
    "kind": "lemma"
+  },
+  "Matrix.PosSemidef.conjTranspose_mul_mul_same": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 350,
+   "end": 359,
+   "start": 350,
+   "kind": "lemma"
+  },
+  "Matrix.PosSemidef.diag_nonneg": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 142,
+   "end": 143,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "Matrix.PosSemidef.dotProduct_mulVec_zero_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 394,
+   "end": 412,
+   "start": 393,
+   "kind": "theorem"
+  },
+  "Matrix.PosSemidef.hadamard": {
+   "file": "Mathlib/Analysis/Matrix/Order.lean",
+   "module": "Mathlib.Analysis.Matrix.Order",
+   "line": 224,
+   "end": 226,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "Matrix.PosSemidef.kronecker": {
+   "file": "Mathlib/Analysis/Matrix/Order.lean",
+   "module": "Mathlib.Analysis.Matrix.Order",
+   "line": 185,
+   "end": 198,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "Matrix.PosSemidef.posDef_iff_det_ne_zero": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 659,
+   "end": 661,
+   "start": 659,
+   "kind": "lemma"
+  },
+  "Matrix.PosSemidef.posDef_iff_isUnit": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 655,
+   "end": 657,
+   "start": 653,
+   "kind": "theorem"
+  },
+  "Matrix.PosSemidef.smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 111,
+   "end": 115,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "Matrix.PosSemidef.submatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 84,
+   "end": 87,
+   "start": 84,
+   "kind": "theorem"
   },
   "Matrix.RowEquivalent": {
    "file": "Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean",
@@ -56574,6 +57637,22 @@
    "line": 369,
    "end": 377,
    "start": 367,
+   "kind": "theorem"
+  },
+  "Matrix.add_hadamard": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 70,
+   "end": 71,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "Matrix.add_kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 300,
+   "end": 302,
+   "start": 300,
    "kind": "theorem"
   },
   "Matrix.add_mul_mul_inv_eq_sub": {
@@ -56663,6 +57742,14 @@
    "start": 452,
    "kind": "theorem"
   },
+  "Matrix.charpoly_eq_of_mul_eq_mul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic",
+   "line": 317,
+   "end": 319,
+   "start": 317,
+   "kind": "theorem"
+  },
   "Matrix.charpoly_fromBlocks_zero₁₂": {
    "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic",
@@ -56734,6 +57821,142 @@
    "end": 180,
    "start": 178,
    "kind": "theorem"
+  },
+  "Matrix.circulant": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 51,
+   "end": 52,
+   "start": 48,
+   "kind": "def"
+  },
+  "Matrix.circulant_add": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 105,
+   "end": 107,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "Matrix.circulant_apply": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 56,
+   "end": 56,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "Matrix.circulant_injective": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 61,
+   "end": 65,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Matrix.circulant_isSymm_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 172,
+   "end": 174,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "Matrix.circulant_mul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 115,
+   "end": 121,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "Matrix.circulant_mul_comm": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 129,
+   "end": 138,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "Matrix.circulant_single_one": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 150,
+   "end": 153,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "Matrix.circulant_smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 146,
+   "end": 147,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "Matrix.colStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 125,
+   "end": 135,
+   "start": 123,
+   "kind": "def"
+  },
+  "Matrix.conjTranspose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+   "line": 42,
+   "end": 43,
+   "start": 34,
+   "kind": "def"
+  },
+  "Matrix.conjTranspose_add": {
+   "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+   "line": 263,
+   "end": 265,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "Matrix.conjTranspose_conjTranspose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+   "line": 144,
+   "end": 145,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "Matrix.conjTranspose_kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 406,
+   "end": 408,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "Matrix.conjTranspose_mul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+   "line": 348,
+   "end": 350,
+   "start": 347,
+   "kind": "theorem"
+  },
+  "Matrix.convex_colStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 200,
+   "end": 203,
+   "start": 199,
+   "kind": "lemma"
+  },
+  "Matrix.convex_rowStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 106,
+   "end": 109,
+   "start": 105,
+   "kind": "lemma"
   },
   "Matrix.cramer": {
    "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
@@ -56810,6 +58033,14 @@
    "start": 782,
    "kind": "theorem"
   },
+  "Matrix.det_conjTranspose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+   "line": 355,
+   "end": 356,
+   "start": 354,
+   "kind": "theorem"
+  },
   "Matrix.det_eq_prod_roots_charpoly": {
    "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs",
@@ -56866,6 +58097,22 @@
    "start": 380,
    "kind": "theorem"
   },
+  "Matrix.det_gram_ne_zero_iff_linearIndependent": {
+   "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+   "line": 120,
+   "end": 122,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "Matrix.det_kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 400,
+   "end": 404,
+   "start": 400,
+   "kind": "theorem"
+  },
   "Matrix.det_mul": {
    "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
@@ -56881,6 +58128,22 @@
    "end": 183,
    "start": 181,
    "kind": "theorem"
+  },
+  "Matrix.det_ne_zero_of_sum_col_pos": {
+   "file": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+   "line": 273,
+   "end": 297,
+   "start": 271,
+   "kind": "lemma"
+  },
+  "Matrix.det_ne_zero_of_sum_row_pos": {
+   "file": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+   "line": 301,
+   "end": 310,
+   "start": 299,
+   "kind": "lemma"
   },
   "Matrix.det_of_isLowerTriangular": {
    "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
@@ -56920,6 +58183,14 @@
      "Sylvester's determinant theorem"
     ]
    ]
+  },
+  "Matrix.det_permutation": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permutation",
+   "line": 62,
+   "end": 64,
+   "start": 60,
+   "kind": "theorem"
   },
   "Matrix.det_permute": {
    "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
@@ -57033,6 +58304,38 @@
    "start": 237,
    "kind": "theorem"
   },
+  "Matrix.discr": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Disc",
+   "line": 28,
+   "end": 28,
+   "start": 26,
+   "kind": "def"
+  },
+  "Matrix.discr_fin_two": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Disc",
+   "line": 44,
+   "end": 46,
+   "start": 44,
+   "kind": "lemma"
+  },
+  "Matrix.dotProduct_hadamard_mulVec_eq_kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 183,
+   "end": 186,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "Matrix.dotProduct_vecMul_hadamard": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 196,
+   "end": 199,
+   "start": 196,
+   "kind": "theorem"
+  },
   "Matrix.exists_mulVec_eq_zero_iff": {
    "file": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
@@ -57071,6 +58374,86 @@
    "line": 59,
    "end": 67,
    "start": 57,
+   "kind": "theorem"
+  },
+  "Matrix.fromCols_one_isTotallyUnimodular_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 179,
+   "end": 182,
+   "start": 179,
+   "kind": "lemma"
+  },
+  "Matrix.fromRows_isTotallyUnimodular_iff_rows": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 161,
+   "end": 164,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "Matrix.fromRows_one_isTotallyUnimodular_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 166,
+   "end": 169,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "Matrix.hadamard": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 43,
+   "end": 44,
+   "start": 41,
+   "kind": "def"
+  },
+  "Matrix.hadamard_add": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 67,
+   "end": 68,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "Matrix.hadamard_apply": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 48,
+   "end": 50,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "Matrix.hadamard_assoc": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 63,
+   "end": 64,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "Matrix.hadamard_comm": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 59,
+   "end": 60,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "Matrix.hadamard_kronecker_hadamard": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 114,
+   "end": 116,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "Matrix.hadamard_of_one": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 152,
+   "end": 153,
+   "start": 152,
    "kind": "theorem"
   },
   "Matrix.iSup_eigenspace_toLin_diagonal_eq_top": {
@@ -57121,6 +58504,62 @@
    "start": 170,
    "kind": "theorem"
   },
+  "Matrix.inv_kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+   "line": 750,
+   "end": 772,
+   "start": 750,
+   "kind": "theorem"
+  },
+  "Matrix.isHadamard_iff_mul_conjTranspose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.HadamardMatrix",
+   "line": 229,
+   "end": 235,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "Matrix.isHermitian_conjTranspose_mul_mul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 302,
+   "end": 304,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "Matrix.isHermitian_conjTranspose_mul_self": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 297,
+   "end": 299,
+   "start": 296,
+   "kind": "theorem"
+  },
+  "Matrix.isHermitian_iff_isSymm": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 68,
+   "end": 70,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "Matrix.isHermitian_mul_conjTranspose_self": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 293,
+   "end": 294,
+   "start": 292,
+   "kind": "theorem"
+  },
+  "Matrix.isHermitian_one": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
+   "line": 329,
+   "end": 330,
+   "start": 326,
+   "kind": "theorem"
+  },
   "Matrix.isIrreducible_iff_exists_pow_pos": {
    "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
@@ -57137,12 +58576,36 @@
    "start": 223,
    "kind": "theorem"
   },
+  "Matrix.isStrictlyPositive_iff_posDef": {
+   "file": "Mathlib/Analysis/Matrix/Order.lean",
+   "module": "Mathlib.Analysis.Matrix.Order",
+   "line": 170,
+   "end": 173,
+   "start": 170,
+   "kind": "theorem"
+  },
   "Matrix.isSymm_toBilin'_iff_isSymm": {
    "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.BilinearForm",
    "line": 304,
    "end": 305,
    "start": 303,
+   "kind": "lemma"
+  },
+  "Matrix.isSymmetric_toEuclideanLin_iff": {
+   "file": "Mathlib/Analysis/Matrix/Hermitian.lean",
+   "module": "Mathlib.Analysis.Matrix.Hermitian",
+   "line": 60,
+   "end": 62,
+   "start": 57,
+   "kind": "lemma"
+  },
+  "Matrix.isTotallyUnimodular_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 41,
+   "end": 58,
+   "start": 41,
    "kind": "lemma"
   },
   "Matrix.isUnit_det_of_left_inverse": {
@@ -57185,6 +58648,14 @@
    "start": 124,
    "kind": "theorem"
   },
+  "Matrix.isUpperHessenberg_fin_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hessenberg.Defs",
+   "line": 53,
+   "end": 55,
+   "start": 53,
+   "kind": "theorem"
+  },
   "Matrix.ker_mulVecLin_conjTranspose_mul_self": {
    "file": "Mathlib/LinearAlgebra/Matrix/Rank.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Rank",
@@ -57200,6 +58671,14 @@
    "end": 568,
    "start": 559,
    "kind": "theorem"
+  },
+  "Matrix.kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 273,
+   "end": 274,
+   "start": 270,
+   "kind": "def"
   },
   "Matrix.kroneckerAlgEquiv": {
    "file": "Mathlib/RingTheory/MatrixAlgebra.lean",
@@ -57217,6 +58696,62 @@
    "start": 57,
    "kind": "theorem"
   },
+  "Matrix.kroneckerMap_transpose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 63,
+   "end": 65,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Matrix.kronecker_add": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 304,
+   "end": 306,
+   "start": 304,
+   "kind": "theorem"
+  },
+  "Matrix.kronecker_apply": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 281,
+   "end": 283,
+   "start": 281,
+   "kind": "theorem"
+  },
+  "Matrix.kronecker_assoc'": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 391,
+   "end": 394,
+   "start": 390,
+   "kind": "theorem"
+  },
+  "Matrix.kronecker_mulVec_vec": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 151,
+   "end": 153,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "Matrix.kronecker_mulVec_vec_of_commute": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 129,
+   "end": 135,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "Matrix.kronecker_smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 312,
+   "end": 314,
+   "start": 312,
+   "kind": "theorem"
+  },
   "Matrix.l2_opNorm_conjTranspose_mul_self": {
    "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Matrix",
@@ -57231,6 +58766,30 @@
    "line": 196,
    "end": 197,
    "start": 196,
+   "kind": "lemma"
+  },
+  "Matrix.l2_opNorm_le_one_of_mem_doublyStochastic": {
+   "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+   "module": "Mathlib.Analysis.Convex.Birkhoff",
+   "line": 205,
+   "end": 210,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "Matrix.le_one_of_mem_colStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 160,
+   "end": 163,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "Matrix.le_one_of_mem_rowStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 73,
+   "end": 76,
+   "start": 72,
    "kind": "lemma"
   },
   "Matrix.linearIndependent_col_iff_isUnit": {
@@ -57352,12 +58911,52 @@
    "start": 263,
    "kind": "theorem"
   },
+  "Matrix.mul_kronecker_mul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 380,
+   "end": 383,
+   "start": 380,
+   "kind": "theorem"
+  },
   "Matrix.mul_transvection_apply_same": {
    "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Transvection",
    "line": 118,
    "end": 120,
    "start": 117,
+   "kind": "theorem"
+  },
+  "Matrix.nonneg_iff_posSemidef": {
+   "file": "Mathlib/Analysis/Matrix/Order.lean",
+   "module": "Mathlib.Analysis.Matrix.Order",
+   "line": 56,
+   "end": 56,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "Matrix.nonneg_vecMul_of_mem_rowStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 80,
+   "end": 87,
+   "start": 78,
+   "kind": "lemma"
+  },
+  "Matrix.of_one_hadamard": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 155,
+   "end": 156,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "Matrix.one_kronecker_one": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 366,
+   "end": 368,
+   "start": 366,
    "kind": "theorem"
   },
   "Matrix.orthogonalGroup": {
@@ -57367,6 +58966,126 @@
    "end": 319,
    "start": 317,
    "kind": "abbrev"
+  },
+  "Matrix.permMatrixHom": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permutation",
+   "line": 89,
+   "end": 92,
+   "start": 87,
+   "kind": "def"
+  },
+  "Matrix.permMatrix_mul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permutation",
+   "line": 83,
+   "end": 85,
+   "start": 82,
+   "kind": "lemma"
+  },
+  "Matrix.permMatrix_one": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permutation",
+   "line": 45,
+   "end": 46,
+   "start": 44,
+   "kind": "lemma"
+  },
+  "Matrix.permanent": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permanent",
+   "line": 35,
+   "end": 35,
+   "start": 33,
+   "kind": "def"
+  },
+  "Matrix.permanent_permute_cols": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permanent",
+   "line": 83,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Matrix.permanent_permute_rows": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permanent",
+   "line": 88,
+   "end": 90,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "Matrix.permanent_transpose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permanent",
+   "line": 76,
+   "end": 80,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Matrix.permanent_updateCol_smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permanent",
+   "line": 103,
+   "end": 109,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "Matrix.permanent_updateRow_smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permanent.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permanent",
+   "line": 112,
+   "end": 115,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "Matrix.posDef_gram_iff_linearIndependent": {
+   "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+   "line": 116,
+   "end": 118,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "Matrix.posDef_iff_dotProduct_mulVec": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 492,
+   "end": 497,
+   "start": 492,
+   "kind": "theorem"
+  },
+  "Matrix.posSemidef_conjTranspose_mul_self": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 424,
+   "end": 427,
+   "start": 423,
+   "kind": "theorem"
+  },
+  "Matrix.posSemidef_gram": {
+   "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "Matrix.posSemidef_iff_dotProduct_mulVec": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 312,
+   "end": 315,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "Matrix.posSemidef_iff_eq_sum_vecMulVec": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Positive",
+   "line": 592,
+   "end": 601,
+   "start": 592,
+   "kind": "theorem"
   },
   "Matrix.pow_apply_pos_iff_nonempty_path": {
    "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
@@ -57568,6 +59287,54 @@
    "start": 70,
    "kind": "lemma"
   },
+  "Matrix.rowStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 42,
+   "end": 49,
+   "start": 40,
+   "kind": "def"
+  },
+  "Matrix.smul_kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Kronecker.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Kronecker",
+   "line": 308,
+   "end": 310,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "Matrix.star_dotProduct_gram_mulVec": {
+   "file": "Mathlib/Analysis/InnerProductSpace/GramMatrix.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.GramMatrix",
+   "line": 72,
+   "end": 77,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "Matrix.star_dotProduct_hadamard_mulVec_eq_kronecker": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 190,
+   "end": 193,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "Matrix.sum_hadamard_eq": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 192,
+   "end": 193,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "Matrix.sum_mulVec_of_mem_colStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 193,
+   "end": 197,
+   "start": 192,
+   "kind": "lemma"
+  },
   "Matrix.swap": {
    "file": "Mathlib/LinearAlgebra/Matrix/Swap.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Swap",
@@ -57704,6 +59471,14 @@
    "start": 169,
    "kind": "theorem"
   },
+  "Matrix.trace_permutation": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permutation",
+   "line": 67,
+   "end": 70,
+   "start": 66,
+   "kind": "theorem"
+  },
   "Matrix.trace_units_conj'": {
    "file": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Trace",
@@ -57711,6 +59486,46 @@
    "end": 237,
    "start": 232,
    "kind": "theorem"
+  },
+  "Matrix.transpose_circulant": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Circulant.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Circulant",
+   "line": 79,
+   "end": 80,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "Matrix.transpose_hadamard": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hadamard.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hadamard",
+   "line": 165,
+   "end": 166,
+   "start": 165,
+   "kind": "theorem"
+  },
+  "Matrix.transpose_isTotallyUnimodular_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular",
+   "line": 90,
+   "end": 92,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "Matrix.transpose_mem_colStochastic_iff_mem_rowStochastic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Stochastic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Stochastic",
+   "line": 224,
+   "end": 228,
+   "start": 222,
+   "kind": "lemma"
+  },
+  "Matrix.transpose_permMatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Permutation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Permutation",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "lemma"
   },
   "Matrix.transvection": {
    "file": "Mathlib/LinearAlgebra/Matrix/Transvection.lean",
@@ -57759,6 +59574,46 @@
    "end": 88,
    "start": 87,
    "kind": "def"
+  },
+  "Matrix.vec": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 40,
+   "end": 41,
+   "start": 38,
+   "kind": "def"
+  },
+  "Matrix.vec_add": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 66,
+   "end": 67,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Matrix.vec_bijective": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 53,
+   "end": 54,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "Matrix.vec_mul_eq_mulVec": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 164,
+   "end": 168,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Matrix.vec_smul": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Vec.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Vec",
+   "line": 77,
+   "end": 78,
+   "start": 76,
+   "kind": "theorem"
   },
   "Matroid": {
    "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
@@ -59674,6 +61529,14 @@
    "start": 171,
    "kind": "theorem"
   },
+  "MeasurableSpace.comp_eq_of_measurable_invariants": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Invariants",
+   "line": 72,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
   "MeasurableSpace.countableGeneratingSet": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
    "module": "Mathlib.MeasureTheory.MeasurableSpace.CountablyGenerated",
@@ -59778,6 +61641,22 @@
    "start": 703,
    "kind": "theorem"
   },
+  "MeasurableSpace.invariants": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Invariants",
+   "line": 34,
+   "end": 36,
+   "start": 28,
+   "kind": "def"
+  },
+  "MeasurableSpace.le_invariants_iterate": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Invariants",
+   "line": 56,
+   "end": 60,
+   "start": 56,
+   "kind": "theorem"
+  },
   "MeasurableSpace.map": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Basic.lean",
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Basic",
@@ -59802,6 +61681,14 @@
    "start": 429,
    "kind": "theorem"
   },
+  "MeasurableSpace.measurableSet_invariants": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Invariants",
+   "line": 42,
+   "end": 44,
+   "start": 40,
+   "kind": "theorem"
+  },
   "MeasurableSpace.measurableSet_measurableAtom": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
    "module": "Mathlib.MeasureTheory.MeasurableSpace.CountablyGenerated",
@@ -59816,6 +61703,22 @@
    "line": 450,
    "end": 454,
    "start": 447,
+   "kind": "theorem"
+  },
+  "MeasurableSpace.measurable_invariants_dom": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Invariants",
+   "line": 64,
+   "end": 66,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "MeasurableSpace.measurable_invariants_of_semiconj": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Invariants",
+   "line": 68,
+   "end": 70,
+   "start": 68,
    "kind": "theorem"
   },
   "MeasurableSpace.pi": {
@@ -59905,6 +61808,54 @@
    "end": 104,
    "start": 100,
    "kind": "def"
+  },
+  "MeasureTheory.AEEqFun.coeFn_compQuasiMeasurePreserving": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqFun",
+   "line": 231,
+   "end": 234,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "MeasureTheory.AEEqFun.compQuasiMeasurePreserving": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqFun",
+   "line": 215,
+   "end": 218,
+   "start": 212,
+   "kind": "def"
+  },
+  "MeasureTheory.AEEqFun.compQuasiMeasurePreserving_comp": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqFun",
+   "line": 248,
+   "end": 255,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "MeasureTheory.AEEqFun.compQuasiMeasurePreserving_id": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqFun",
+   "line": 243,
+   "end": 246,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "MeasureTheory.AEEqFun.compQuasiMeasurePreserving_iterate": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqFun",
+   "line": 257,
+   "end": 265,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "MeasureTheory.AEEqFun.comp_compQuasiMeasurePreserving": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqFun",
+   "line": 351,
+   "end": 356,
+   "start": 351,
+   "kind": "theorem"
   },
   "MeasureTheory.AEFinStronglyMeasurable": {
    "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
@@ -64434,6 +66385,22 @@
    "start": 119,
    "kind": "theorem"
   },
+  "MeasureTheory.QuasiMeasurePreserving.birkhoffAverage_ae_eq_of_ae_eq": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.QuasiMeasurePreserving",
+   "line": 42,
+   "end": 45,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "MeasureTheory.QuasiMeasurePreserving.birkhoffSum_ae_eq_of_ae_eq": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/QuasiMeasurePreserving.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.QuasiMeasurePreserving",
+   "line": 34,
+   "end": 38,
+   "start": 32,
+   "kind": "theorem"
+  },
   "MeasureTheory.QuasiMeasurePreserving.comp": {
    "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
    "module": "Mathlib.MeasureTheory.Measure.QuasiMeasurePreserving",
@@ -67033,6 +69000,14 @@
    "start": 220,
    "kind": "theorem"
   },
+  "MeasureTheory.integrable_finsetSum_measure": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 333,
+   "end": 337,
+   "start": 333,
+   "kind": "theorem"
+  },
   "MeasureTheory.integrable_fun_norm_addHaar": {
    "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
    "module": "Mathlib.MeasureTheory.Constructions.HaarToSphere",
@@ -67265,6 +69240,14 @@
    "start": 1122,
    "kind": "theorem"
   },
+  "MeasureTheory.integral_dirac'": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 1144,
+   "end": 1150,
+   "start": 1143,
+   "kind": "theorem"
+  },
   "MeasureTheory.integral_div_left_eq_self": {
    "file": "Mathlib/MeasureTheory/Group/Integral.lean",
    "module": "Mathlib.MeasureTheory.Group.Integral",
@@ -67311,6 +69294,14 @@
    "end": 468,
    "start": 418,
    "kind": "theorem"
+  },
+  "MeasureTheory.integral_empiricalMeasure_eq_birkhoffaverage": {
+   "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+   "module": "Mathlib.Dynamics.Ergodic.EmpiricalMeasure",
+   "line": 71,
+   "end": 74,
+   "start": 71,
+   "kind": "lemma"
   },
   "MeasureTheory.integral_eq_lintegral_pos_part_sub_lintegral_neg_part": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -83454,6 +85445,30 @@
    "start": 88,
    "kind": "theorem"
   },
+  "PEquiv.mul_toMatrix_toPEquiv": {
+   "file": "Mathlib/Data/Matrix/PEquiv.lean",
+   "module": "Mathlib.Data.Matrix.PEquiv",
+   "line": 115,
+   "end": 120,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "PEquiv.toMatrix_injective": {
+   "file": "Mathlib/Data/Matrix/PEquiv.lean",
+   "module": "Mathlib.Data.Matrix.PEquiv",
+   "line": 147,
+   "end": 160,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "PEquiv.toMatrix_toPEquiv_mul": {
+   "file": "Mathlib/Data/Matrix/PEquiv.lean",
+   "module": "Mathlib.Data.Matrix.PEquiv",
+   "line": 109,
+   "end": 113,
+   "start": 109,
+   "kind": "theorem"
+  },
   "PFun.fix": {
    "file": "Mathlib/Data/PFun.lean",
    "module": "Mathlib.Data.PFun",
@@ -84990,6 +87005,14 @@
    "end": 114,
    "start": 108,
    "kind": "instance"
+  },
+  "Pi.continuous_precomp'": {
+   "file": "Mathlib/Topology/Constructions.lean",
+   "module": "Mathlib.Topology.Constructions",
+   "line": 861,
+   "end": 863,
+   "start": 861,
+   "kind": "theorem"
   },
   "Pi.exists_compact_superset_iff": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -93691,6 +95714,14 @@
    "start": 220,
    "kind": "theorem"
   },
+  "Real.convergent": {
+   "file": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
+   "module": "Mathlib.NumberTheory.DiophantineApproximation.Basic",
+   "line": 350,
+   "end": 352,
+   "start": 340,
+   "kind": "def"
+  },
   "Real.convexOn_log_Gamma": {
    "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
@@ -93937,6 +95968,14 @@
     ]
    ]
   },
+  "Real.goldenRatio_irrational": {
+   "file": "Mathlib/NumberTheory/Real/GoldenRatio.lean",
+   "module": "Mathlib.NumberTheory.Real.GoldenRatio",
+   "line": 119,
+   "end": 124,
+   "start": 118,
+   "kind": "theorem"
+  },
   "Real.harm_mean_le_geom_mean_weighted": {
    "file": "Mathlib/Analysis/MeanInequalities.lean",
    "module": "Mathlib.Analysis.MeanInequalities",
@@ -94048,6 +96087,14 @@
    "end": 337,
    "start": 331,
    "kind": "lemma"
+  },
+  "Real.inv_goldenRatio": {
+   "file": "Mathlib/NumberTheory/Real/GoldenRatio.lean",
+   "module": "Mathlib.NumberTheory.Real.GoldenRatio",
+   "line": 47,
+   "end": 48,
+   "start": 46,
+   "kind": "theorem"
   },
   "Real.isScalarTower": {
    "file": "Mathlib/Topology/Instances/RealVectorSpace.lean",
@@ -95374,6 +97421,14 @@
    "line": 132,
    "end": 133,
    "start": 132,
+   "kind": "theorem"
+  },
+  "Ring.jacobson_polynomial_eq_bot_of_jacobson_eq_bot": {
+   "file": "Mathlib/RingTheory/Jacobson/Polynomial.lean",
+   "module": "Mathlib.RingTheory.Jacobson.Polynomial",
+   "line": 46,
+   "end": 53,
+   "start": 46,
    "kind": "theorem"
   },
   "Ring.jacobson_quotient_jacobson": {
@@ -97998,6 +100053,14 @@
    "start": 160,
    "kind": "theorem"
   },
+  "Set.MapsTo.closure": {
+   "file": "Mathlib/Topology/Continuous.lean",
+   "module": "Mathlib.Topology.Continuous",
+   "line": 207,
+   "end": 210,
+   "start": 206,
+   "kind": "theorem"
+  },
   "Set.OrdConnected": {
    "file": "Mathlib/Order/Interval/Set/Defs.lean",
    "module": "Mathlib.Order.Interval.Set.Defs",
@@ -98317,6 +100380,22 @@
    "start": 162,
    "kind": "theorem"
   },
+  "Set.mapsTo_iInter_iInter": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 152,
+   "end": 154,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Set.mapsTo_iUnion_iUnion": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 130,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem"
+  },
   "Set.mul": {
    "file": "Mathlib/Algebra/Group/Pointwise/Set/Basic.lean",
    "module": "Mathlib.Algebra.Group.Pointwise.Set.Basic",
@@ -98524,6 +100603,14 @@
    "end": 101,
    "start": 98,
    "kind": "lemma"
+  },
+  "SimpContFract.determinant": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Determinant.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Determinant",
+   "line": 79,
+   "end": 89,
+   "start": 78,
+   "kind": "theorem"
   },
   "SimpleGraph": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -105338,6 +107425,214 @@
    "start": 864,
    "kind": "def"
   },
+  "SymbolicDynamics.FullShift.LanguageOn": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 621,
+   "end": 622,
+   "start": 617,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.MulSubshift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 253,
+   "end": 259,
+   "start": 245,
+   "kind": "structure"
+  },
+  "SymbolicDynamics.FullShift.MulSubshift.languageOn": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 649,
+   "end": 651,
+   "start": 648,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.MulSubshift.ofForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 575,
+   "end": 578,
+   "start": 555,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.Pattern": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 289,
+   "end": 295,
+   "start": 277,
+   "kind": "structure"
+  },
+  "SymbolicDynamics.FullShift.Pattern.mapsTo_mulShift_mulForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 457,
+   "end": 464,
+   "start": 448,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.Pattern.mulOccursInAt": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 321,
+   "end": 322,
+   "start": 301,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.Pattern.mulOccursInAt_mulShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 443,
+   "end": 446,
+   "start": 432,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.Subshift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 233,
+   "end": 239,
+   "start": 227,
+   "kind": "structure"
+  },
+  "SymbolicDynamics.FullShift.continuous_mulShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 171,
+   "end": 175,
+   "start": 168,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 198,
+   "end": 199,
+   "start": 185,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.finite_setOfPred_pattern_support_eq": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 588,
+   "end": 612,
+   "start": 587,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isClosed_cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 219,
+   "end": 221,
+   "start": 218,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isClosed_mulForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 534,
+   "end": 547,
+   "start": 523,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isClosed_mulOccursInAt": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 551,
+   "end": 553,
+   "start": 549,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isOpen_cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 214,
+   "end": 216,
+   "start": 213,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isOpen_mulOccursInAt": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 519,
+   "end": 521,
+   "start": 517,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.languageOn_inter_subset": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 643,
+   "end": 646,
+   "start": 640,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.languageOn_mono": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 626,
+   "end": 630,
+   "start": 624,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.languageOn_union": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 634,
+   "end": 638,
+   "start": 632,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.mulForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 341,
+   "end": 342,
+   "start": 324,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.mulFullShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 272,
+   "end": 275,
+   "start": 263,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.mulOccursInAt_eq_cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 491,
+   "end": 507,
+   "start": 469,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.mulShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 150,
+   "end": 151,
+   "start": 122,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.mulShift_mul": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 162,
+   "end": 164,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.mulShift_one": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 156,
+   "end": 157,
+   "start": 156,
+   "kind": "lemma"
+  },
   "SymmetricAlgebra": {
    "file": "Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean",
    "module": "Mathlib.LinearAlgebra.SymmetricAlgebra.Basic",
@@ -106933,6 +109228,14 @@
    "end": 135,
    "start": 132,
    "kind": "theorem"
+  },
+  "TensorProduct.map_injective_of_flat_flat": {
+   "file": "Mathlib/RingTheory/Flat/Basic.lean",
+   "module": "Mathlib.RingTheory.Flat.Basic",
+   "line": 485,
+   "end": 491,
+   "start": 482,
+   "kind": "lemma"
   },
   "TensorProduct.map_ker": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
@@ -112458,6 +114761,22 @@
    "end": 287,
    "start": 277,
    "kind": "def"
+  },
+  "TwoSidedIdeal.jacobson_matrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Ideal.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Ideal",
+   "line": 352,
+   "end": 357,
+   "start": 351,
+   "kind": "theorem"
+  },
+  "TwoSidedIdeal.matrix_jacobson_bot": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Ideal.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Ideal",
+   "line": 359,
+   "end": 361,
+   "start": 359,
+   "kind": "theorem"
   },
   "TwoSidedIdeal.orderIsoMatrix": {
    "file": "Mathlib/LinearAlgebra/Matrix/Ideal.lean",
@@ -119481,6 +121800,22 @@
    "start": 269,
    "kind": "theorem"
   },
+  "aestronglyMeasurable_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Integrable",
+   "line": 53,
+   "end": 56,
+   "start": 52,
+   "kind": "lemma"
+  },
+  "aestronglyMeasurable_birkhoffSum": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Integrable",
+   "line": 46,
+   "end": 50,
+   "start": 45,
+   "kind": "lemma"
+  },
   "aestronglyMeasurable_iUnion_iff": {
    "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
    "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
@@ -119831,6 +122166,14 @@
    "start": 144,
    "kind": "lemma"
   },
+  "arrowAction": {
+   "file": "Mathlib/Algebra/Group/Action/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Action.Basic",
+   "line": 103,
+   "end": 110,
+   "start": 100,
+   "kind": "def"
+  },
   "associatedPrimes": {
    "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
    "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Basic",
@@ -120172,6 +122515,166 @@
    "line": 333,
    "end": 337,
    "start": 332,
+   "kind": "theorem"
+  },
+  "birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Average",
+   "line": 46,
+   "end": 46,
+   "start": 36,
+   "kind": "def"
+  },
+  "birkhoffAverageSup": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 180,
+   "end": 181,
+   "start": 179,
+   "kind": "def"
+  },
+  "birkhoffAverage_add": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Average",
+   "line": 109,
+   "end": 111,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "birkhoffAverage_comp": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Average",
+   "line": 95,
+   "end": 97,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "birkhoffAverage_comp_sub_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Average",
+   "line": 165,
+   "end": 167,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "birkhoffAverage_congr_ring": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Average",
+   "line": 85,
+   "end": 87,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "birkhoffAverage_of_comp_eq": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Average",
+   "line": 123,
+   "end": 125,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "birkhoffMax": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 75,
+   "end": 77,
+   "start": 74,
+   "kind": "def"
+  },
+  "birkhoffMax_le_indicator_add_comp": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 114,
+   "end": 118,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "birkhoffMax_succ": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 93,
+   "end": 98,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "birkhoffSum": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 34,
+   "end": 34,
+   "start": 33,
+   "kind": "def"
+  },
+  "birkhoffSum_add": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 74,
+   "end": 76,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "birkhoffSum_add_right": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 82,
+   "end": 84,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "birkhoffSum_comp": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 104,
+   "end": 106,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "birkhoffSum_comp_sub_birkhoffSum": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 161,
+   "end": 163,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "birkhoffSum_of_comp_eq": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 118,
+   "end": 120,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "birkhoffSum_one": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "birkhoffSum_succ": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 58,
+   "end": 60,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "birkhoffSum_succ'": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 66,
+   "end": 68,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "birkhoffSum_zero": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 40,
+   "end": 41,
+   "start": 39,
    "kind": "theorem"
   },
   "blimsup_cthickening_ae_eq_blimsup_thickening": {
@@ -122735,6 +125238,14 @@
    "start": 55,
    "kind": "theorem"
   },
+  "convex_doublyStochastic": {
+   "file": "Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean",
+   "module": "Mathlib.Analysis.Convex.DoublyStochasticMatrix",
+   "line": 105,
+   "end": 108,
+   "start": 104,
+   "kind": "lemma"
+  },
   "convex_iInter": {
    "file": "Mathlib/Analysis/Convex/Basic.lean",
    "module": "Mathlib.Analysis.Convex.Basic",
@@ -123246,6 +125757,22 @@
    "start": 41,
    "kind": "lemma"
   },
+  "det_ne_zero_of_sum_col_lt_diag": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Gershgorin.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Gershgorin",
+   "line": 73,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "det_ne_zero_of_sum_row_lt_diag": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Gershgorin.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Gershgorin",
+   "line": 63,
+   "end": 70,
+   "start": 62,
+   "kind": "theorem"
+  },
   "differentiableAt_complex_iff_differentiableAt_real": {
    "file": "Mathlib/Analysis/Complex/Conformal.lean",
    "module": "Mathlib.Analysis.Complex.Conformal",
@@ -123430,6 +125957,38 @@
    "start": 92,
    "kind": "lemma"
   },
+  "dist_birkhoffAverage_apply_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 73,
+   "end": 76,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "dist_birkhoffAverage_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 62,
+   "end": 65,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "dist_birkhoffSum_apply_birkhoffSum": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 51,
+   "end": 53,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "dist_birkhoffSum_birkhoffSum_le": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 55,
+   "end": 58,
+   "start": 55,
+   "kind": "theorem"
+  },
   "dist_dist_dist_le": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -123478,6 +126037,14 @@
    "start": 226,
    "kind": "theorem"
   },
+  "dist_mul_left": {
+   "file": "Mathlib/Topology/MetricSpace/IsometricSMul.lean",
+   "module": "Mathlib.Topology.MetricSpace.IsometricSMul",
+   "line": 265,
+   "end": 267,
+   "start": 264,
+   "kind": "theorem"
+  },
   "dist_pi_def": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
@@ -123501,6 +126068,29 @@
    "end": 536,
    "start": 515,
    "kind": "theorem"
+  },
+  "doublyStochastic": {
+   "file": "Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean",
+   "module": "Mathlib.Analysis.Convex.DoublyStochasticMatrix",
+   "line": 45,
+   "end": 53,
+   "start": 41,
+   "kind": "def"
+  },
+  "doublyStochastic_eq_convexHull_permMatrix": {
+   "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+   "module": "Mathlib.Analysis.Convex.Birkhoff",
+   "line": 167,
+   "end": 175,
+   "start": 161,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1243340",
+     "Birkhoff–Von Neumann theorem"
+    ]
+   ]
   },
   "dslope": {
    "file": "Mathlib/Analysis/Calculus/DSlope.lean",
@@ -123661,6 +126251,21 @@
    "end": 88,
    "start": 55,
    "kind": "lemma"
+  },
+  "eigenvalue_mem_ball": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Gershgorin.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Gershgorin",
+   "line": 30,
+   "end": 60,
+   "start": 27,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q978688",
+     "Gershgorin circle theorem"
+    ]
+   ]
   },
   "eigenvalue_nonneg_of_nonneg": {
    "file": "Mathlib/Analysis/InnerProductSpace/Spectrum.lean",
@@ -123932,6 +126537,14 @@
    "line": 30,
    "end": 33,
    "start": 29,
+   "kind": "theorem"
+  },
+  "eventually_closure_subset_of_isCompact_absorbing_of_isOpen_of_omegaLimit_subset'": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 210,
+   "end": 242,
+   "start": 206,
    "kind": "theorem"
   },
   "eventually_mem_nhds_iff": {
@@ -124263,6 +126876,14 @@
    "end": 107,
    "start": 100,
    "kind": "theorem"
+  },
+  "exists_eq_sum_perm_of_mem_doublyStochastic": {
+   "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+   "module": "Mathlib.Analysis.Convex.Birkhoff",
+   "line": 149,
+   "end": 159,
+   "start": 143,
+   "kind": "lemma"
   },
   "exists_extension_norm_eq": {
    "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
@@ -125154,6 +127775,14 @@
    "line": 49,
    "end": 53,
    "start": 49,
+   "kind": "theorem"
+  },
+  "extremePoints_doublyStochastic": {
+   "file": "Mathlib/Analysis/Convex/Birkhoff.lean",
+   "module": "Mathlib.Analysis.Convex.Birkhoff",
+   "line": 180,
+   "end": 199,
+   "start": 177,
    "kind": "theorem"
   },
   "fderiv": {
@@ -127081,6 +129710,22 @@
    "start": 54,
    "kind": "theorem"
   },
+  "integrable_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Integrable",
+   "line": 69,
+   "end": 71,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "integrable_birkhoffSum": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Integrable",
+   "line": 64,
+   "end": 66,
+   "start": 63,
+   "kind": "lemma"
+  },
   "integrable_cfc": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral",
@@ -127119,6 +129764,22 @@
    "line": 707,
    "end": 711,
    "start": 707,
+   "kind": "theorem"
+  },
+  "integral_birkhoffAverage_measure": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 116,
+   "end": 120,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "integral_birkhoffSum_measure": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 111,
+   "end": 114,
+   "start": 111,
    "kind": "theorem"
   },
   "integral_comp_polarCoord_symm": {
@@ -128009,6 +130670,14 @@
    "start": 96,
    "kind": "theorem"
   },
+  "isClosed_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 84,
+   "end": 85,
+   "start": 84,
+   "kind": "theorem"
+  },
   "isClosed_preCantorSet": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
    "module": "Mathlib.Topology.Instances.CantorSet",
@@ -128079,6 +130748,14 @@
    "line": 413,
    "end": 447,
    "start": 411,
+   "kind": "theorem"
+  },
+  "isClosed_setOfPred_tendsto_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 156,
+   "end": 159,
+   "start": 151,
    "kind": "theorem"
   },
   "isClosed_set_pi": {
@@ -130769,6 +133446,14 @@
    "start": 34,
    "kind": "theorem"
   },
+  "linear_isometry_complex": {
+   "file": "Mathlib/Analysis/Complex/Isometry.lean",
+   "module": "Mathlib.Analysis.Complex.Isometry",
+   "line": 132,
+   "end": 139,
+   "start": 132,
+   "kind": "theorem"
+  },
   "lintegral_comp_polarCoord_symm": {
    "file": "Mathlib/Analysis/SpecialFunctions/PolarCoord.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.PolarCoord",
@@ -131424,6 +134109,22 @@
    "start": 34,
    "kind": "theorem"
   },
+  "map_comp_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Average",
+   "line": 74,
+   "end": 78,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "map_comp_birkhoffSum": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Basic",
+   "line": 95,
+   "end": 98,
+   "start": 95,
+   "kind": "theorem"
+  },
   "map_compl": {
    "file": "Mathlib/Order/Heyting/Hom.lean",
    "module": "Mathlib.Order.Heyting.Hom",
@@ -131454,6 +134155,22 @@
    "line": 28,
    "end": 33,
    "start": 27,
+   "kind": "theorem"
+  },
+  "mapsTo_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 98,
+   "end": 102,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "mapsTo_omegaLimit'": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 87,
+   "end": 96,
+   "start": 87,
    "kind": "theorem"
   },
   "matrixEquivTensor": {
@@ -131543,6 +134260,22 @@
    "end": 140,
    "start": 136,
    "kind": "instance"
+  },
+  "measurable_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Integrable",
+   "line": 35,
+   "end": 37,
+   "start": 34,
+   "kind": "lemma"
+  },
+  "measurable_birkhoffSum": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Integrable",
+   "line": 30,
+   "end": 32,
+   "start": 29,
+   "kind": "lemma"
   },
   "measurable_comap_iff": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Basic.lean",
@@ -131901,6 +134634,22 @@
    "line": 352,
    "end": 359,
    "start": 352,
+   "kind": "theorem"
+  },
+  "mem_omegaLimit_iff_frequently₂": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 133,
+   "end": 135,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "mem_omegaLimit_singleton_iff_mapClusterPt": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 139,
+   "end": 142,
+   "start": 137,
    "kind": "theorem"
   },
   "mem_residual": {
@@ -132313,12 +135062,36 @@
    "start": 45,
    "kind": "def"
   },
+  "mul_eq_left": {
+   "file": "Mathlib/Algebra/Group/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Basic",
+   "line": 239,
+   "end": 241,
+   "start": 238,
+   "kind": "theorem"
+  },
   "mul_kstar_le_self": {
    "file": "Mathlib/Algebra/Order/Kleene.lean",
    "module": "Mathlib.Algebra.Order.Kleene",
    "line": 181,
    "end": 182,
    "start": 181,
+   "kind": "theorem"
+  },
+  "mul_measureReal_lt_birkhoffAverageSup_le_integral": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 233,
+   "end": 246,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "mul_measureReal_lt_birkhoffAverageSup_le_norm": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 255,
+   "end": 268,
+   "start": 254,
    "kind": "theorem"
   },
   "multilinearCurryLeftEquiv": {
@@ -132699,6 +135472,14 @@
    "end": 353,
    "start": 350,
    "kind": "lemma"
+  },
+  "nonempty_omegaLimit_of_isCompact_absorbing": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 275,
+   "end": 291,
+   "start": 274,
+   "kind": "theorem"
   },
   "nonempty_oreSet_of_strongRankCondition": {
    "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
@@ -133133,6 +135914,86 @@
    "start": 369,
    "kind": "instance"
   },
+  "omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "def"
+  },
+  "omegaLimit_eq_biInter_inter": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 182,
+   "end": 185,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "omegaLimit_iUnion": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 169,
+   "end": 171,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "omegaLimit_image_eq": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 104,
+   "end": 105,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "omegaLimit_inter": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 148,
+   "end": 150,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "omegaLimit_mono_left": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 78,
+   "end": 79,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "omegaLimit_mono_right": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 81,
+   "end": 82,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "omegaLimit_subset_closure_image2": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 192,
+   "end": 197,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "omegaLimit_subset_of_tendsto": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 72,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "omegaLimit_union": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 155,
+   "end": 167,
+   "start": 155,
+   "kind": "theorem"
+  },
   "oneLePart_div_leOnePart": {
    "file": "Mathlib/Algebra/Order/Group/PosPart.lean",
    "module": "Mathlib.Algebra.Order.Group.PosPart",
@@ -133445,6 +136306,14 @@
    "start": 30,
    "kind": "theorem"
   },
+  "permMatrix_mem_doublyStochastic": {
+   "file": "Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean",
+   "module": "Mathlib.Analysis.Convex.DoublyStochasticMatrix",
+   "line": 112,
+   "end": 113,
+   "start": 110,
+   "kind": "lemma"
+  },
   "pi_le_borel_pi": {
    "file": "Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
@@ -133717,6 +136586,14 @@
    "start": 118,
    "kind": "def"
   },
+  "quadraticCharFun_mul": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+   "line": 93,
+   "end": 115,
+   "start": 92,
+   "kind": "theorem"
+  },
   "quadraticChar_isQuadratic": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
@@ -133731,6 +136608,14 @@
    "line": 207,
    "end": 210,
    "start": 205,
+   "kind": "theorem"
+  },
+  "quadraticChar_neg_one": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+   "line": 267,
+   "end": 274,
+   "start": 266,
    "kind": "theorem"
   },
   "quadraticChar_sum_zero": {
@@ -134738,6 +137623,22 @@
    "start": 82,
    "kind": "theorem"
   },
+  "setIntegral_birkhoffSumSup_nonneg": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 225,
+   "end": 229,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "setIntegral_support_birkhoffMax_nonneg": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.Maximal",
+   "line": 151,
+   "end": 164,
+   "start": 151,
+   "kind": "lemma"
+  },
   "setIntegral_withDensity_eq_setIntegral_toReal_smul": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
@@ -135380,6 +138281,14 @@
    "end": 292,
    "start": 290,
    "kind": "lemma"
+  },
+  "standardBorel_of_polish": {
+   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+   "line": 120,
+   "end": 121,
+   "start": 119,
+   "kind": "instance"
   },
   "star_left_conjugate_le_conjugate": {
    "file": "Mathlib/Algebra/Order/Star/Basic.lean",
@@ -136091,6 +139000,14 @@
    "line": 242,
    "end": 247,
    "start": 242,
+   "kind": "theorem"
+  },
+  "tendsto_birkhoffAverage_apply_sub_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 84,
+   "end": 93,
+   "start": 78,
    "kind": "theorem"
   },
   "tendsto_cofinite_cocompact_iff": {
@@ -137054,6 +139971,14 @@
    "line": 474,
    "end": 498,
    "start": 474,
+   "kind": "theorem"
+  },
+  "uniformEquicontinuous_birkhoffAverage": {
+   "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+   "module": "Mathlib.Dynamics.BirkhoffSum.NormedSpace",
+   "line": 133,
+   "end": 149,
+   "start": 130,
    "kind": "theorem"
   },
   "uniformEquicontinuous_finite": {
