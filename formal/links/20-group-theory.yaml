@@ -1726,3 +1726,11 @@ cor:irreducibility-character-norm-one:
       Over ℂ the summand is |χ(g)|². Dividing by the group order gives the
       criterion on this page.
     checked: 2026-12-26
+
+ex:fg-abelian:
+  - decl: AddCommGroup.equiv_free_prod_directSum_zmod
+    match: partial
+    note: >-
+      The existence of the decomposition; the exponents may be 0. The uniqueness and the
+      statement on Borel bireducibility are missing.
+    checked: 2026-12-27

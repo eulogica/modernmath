@@ -1152,3 +1152,272 @@ prop:kaehler-differentials-base-change:
       and its formula on generators. The last gives the S-linear version obtained
       by extending scalars on Ω(A/R) from R to S.
     checked: 2026-12-26
+
+def:torsion-submodule:
+  - decl: [Submodule.torsion, Submodule.mem_torsion_iff, Module.IsTorsion,
+      Module.IsTorsionFree, Module.isTorsionFree_iff_smul_eq_zero,
+      Submodule.isTorsionFree_iff_torsion_eq_bot]
+    match: definition
+    note: >-
+      Mathlib defines the torsion submodule over any commutative semiring, with
+      the elements that are not zero divisors as scalars; over an integral
+      domain these are the nonzero elements. IsTorsionFree says that regular
+      scalars act injectively. By the last two declarations this is, over an
+      integral domain, the definition of the page.
+    checked: 2026-12-27
+
+prop:properties-of-torsion-submodules:
+  - decl: [Submodule.torsion_isTorsion,
+      Submodule.QuotientTorsion.torsion_eq_bot,
+      Submodule.QuotientTorsion.instIsTorsionFree,
+      Function.Injective.moduleIsTorsionFree, Pi.instModuleIsTorsionFree,
+      Module.Flat.isTorsionFree, IsLocalization.tensorProduct_isLocalizedModule,
+      IsLocalizedModule.eq_zero_iff, IsLocalizedModule.subsingleton_iff]
+    match: partial
+    note: >-
+      The first three are (1). The next three are the statements of (3) on
+      submodules, products, and flat modules. The last three give (4): the map
+      x ↦ 1 ⊗ x is a localisation, x goes to 0 if and only if a denominator
+      takes it to 0, and the localised module is 0 if and only if this holds for
+      every x. Item (2) and the statements of (3) on direct sums, on torsion
+      modules, and on extensions are missing.
+    checked: 2026-12-27
+
+thm:rank-and-localisation:
+  - decl: [LinearIndependent.of_isLocalizedModule,
+      LinearIndependent.iff_fractionRing, exists_linearIndepOn_of_lt_rank,
+      exists_set_linearIndependent_of_isDomain, IsLocalizedModule.rank_eq,
+      IsLocalizedModule.lift_rank_eq, IsLocalization.rank_eq]
+    match: partial
+    note: >-
+      The first is (1) from left to right. The converse is stated only for the
+      field of fractions and a family in a vector space, by the second. The third says that
+      every independent set is contained in one whose cardinality is the rank;
+      its hypotheses hold over an integral domain by IsDomain.hasRankNullity.
+      The fourth says that the supremum is attained. The last three give (3): the
+      rank over R does not change under localisation of the module, and a module
+      over the localised ring has the same rank over both rings. They hold for
+      commutative rings and denominators that are not zero divisors. That
+      every independent family is contained in a maximal one, and the
+      description of the maximal families in (2), are missing.
+    checked: 2026-12-27
+
+cor:rank-and-extension-of-scalars:
+  - decl: [IsBaseChange.rank_eq, IsBaseChange.lift_rank_eq,
+      IsBaseChange.finrank_eq, Submodule.rank_span_eq_rank_of_linearIndepOn,
+      rank_tensorProduct]
+    match: partial
+    note: >-
+      The first three are (1), for any module with the universal property of
+      T ⊗ M. The fourth gives (3) with LinearIndependent.iff_fractionRing, which
+      supplies its hypothesis. The last one is (2) for free modules only.
+    checked: 2026-12-27
+
+thm:additivity-of-rank:
+  - decl: [rank_quotient_add_rank_of_isDomain, IsDomain.hasRankNullity,
+      LinearMap.rank_range_add_rank_ker, LinearMap.lift_rank_range_add_rank_ker,
+      Submodule.rank_sup_add_rank_inf_eq, Submodule.finrank_quotient_add_finrank,
+      rank_directSum]
+    match: partial
+    note: >-
+      The first is (1) for a submodule and its quotient. The second puts integral
+      domains into the class HasRankNullity, for which the next ones are stated:
+      (2) in two forms for universes, (3), and (1) for finrank, where M has to be
+      finitely generated. The last one is (4) for free modules only.
+    checked: 2026-12-27
+
+prop:rank-zero-and-torsion:
+  - decl: [Module.rank_eq_zero_iff_isTorsion,
+      Module.finrank_eq_zero_iff_isTorsion, rank_quotient_eq_of_le_torsion,
+      Submodule.exists_smul_notMem_of_rank_lt, Submodule.disjoint_ker_of_finrank_le]
+    match: partial
+    note: >-
+      The first is (1), and the second is its form for finrank and finitely
+      generated modules. The third is the statement of (2) on quotients by
+      submodules of T(M), over any commutative ring. The fourth says that M/L is
+      not a torsion module if L has a smaller rank than M, which is the statement
+      of (2) on submodules. The last one is (4) for a finitely generated
+      submodule of a torsion-free module. The general form of (2), the converses
+      in (3), and (4) for modules that are not finitely generated are missing.
+    checked: 2026-12-27
+
+prop:finitely-generated-torsion-free-modules:
+  - decl: Submodule.annihilator_top_inter_nonZeroDivisors
+    match: related
+    note: >-
+      A finitely generated torsion module is taken to 0 by one scalar that is not
+      a zero divisor. This is the step of the proof of (1) that gives a. No
+      declaration for the embedding into a free module was found.
+    checked: 2026-12-27
+
+thm:tower-law-for-ranks:
+  - decl: [Module.rank_mul_rank_of_field_isLocalization,
+      Module.lift_rank_mul_lift_rank_of_field_isLocalization,
+      Module.finrank_mul_finrank_of_field_isLocalization,
+      Module.rank_mul_rank_of_isFractionRing_isLocalization,
+      Algebra.IsAlgebraic.rank_mul_rank, Algebra.IsAlgebraic.lift_rank_mul_lift_rank,
+      Algebra.IsAlgebraic.finrank_mul_finrank, IsFractionRing.finrank_eq,
+      Algebra.IsAlgebraic.rank_of_isFractionRing,
+      Module.IsTorsionFree.erank_mul_erank, Module.IsTorsionFree.finrank_mul_finrank]
+    match: partial
+    note: >-
+      The first four are the second equation of (1). Their hypothesis is that the
+      nonzero elements of R, inverted in T, give a field or the field of
+      fractions of T, which is the hypothesis of the page. The next three are the
+      case of an algebraic extension, for every T-module. The next two are the
+      equation rank T = [L : K]: for finrank without any hypothesis on T, and as
+      an equation of cardinals for an algebraic extension. The last two are (3):
+      ranks in ℕ ∪ {∞}, and finrank, which is 0 for infinite ranks. That a finite
+      rank of T implies the hypothesis of (1) occurs only in the proof of
+      Module.IsTorsionFree.erank_mul_erank. The
+      homomorphism from R to T need not be injective there; if it is not, all
+      ranks over R are 0.
+    checked: 2026-12-27
+
+ex:ranks-in-infinite-extensions:
+  - decl: [Transcendental.linearIndependent_sub_inv, MvRatFunc.rank_eq_max_lift]
+    match: partial
+    note: >-
+      The first is the independence of the elements 1/(X - a) in (1), for any
+      transcendental element of an extension of k. By the second the field of
+      fractions of the polynomials over k in a nonempty set of variables has as
+      its rank over k the largest of the cardinality of k, the number of the
+      variables, and ℵ₀. The other ranks and (2) are not among these
+      declarations.
+    checked: 2026-12-27
+
+thm:submodules-of-free-modules-over-pid:
+  - decl: [Submodule.nonempty_basis_of_pid, Submodule.basisOfPid]
+    match: partial
+    note: >-
+      Statement (1) for a free module with a finite basis: the submodule has a
+      basis indexed by the numbers below some n. The case of an infinite basis
+      and (2) are missing. For finite I an index set inside I is part of the
+      Smith normal form linked at Theorem~\ref{thm:smith-normal-form}.
+    checked: 2026-12-27
+
+cor:torsion-free-and-projective-modules-over-pid:
+  - decl: [Module.free_iff_isTorsionFree,
+      Module.Flat.flat_iff_torsion_eq_bot_of_isBezout]
+    match: partial
+    note: >-
+      The first is (2). The second is (5), over the more general Bézout domains.
+      Items (1), (3), and (4) are not linked; for (4) see the declaration
+      Module.equiv_free_prod_directSum, which is linked at
+      Theorem~\ref{thm:structure-of-modules-over-pid}.
+    checked: 2026-12-27
+
+thm:smith-normal-form:
+  - decl: [Module.Basis.SmithNormalForm, Submodule.smithNormalForm,
+      Submodule.exists_smith_normal_form_of_le,
+      Submodule.exists_smith_normal_form_of_rank_eq]
+    match: partial
+    note: >-
+      Statement (1) without the divisibility: there are bases of F and N such
+      that the elements of the basis of N are multiples of different elements of
+      the basis of F. Mathlib does not say that the coefficients divide one
+      another. The form (2) for matrices is missing.
+    checked: 2026-12-27
+
+prop:trace-and-image-in-a-submodule:
+  - decl: [LinearMap.trace_restrict_eq_of_forall_mem, Submodule.nonempty_basis_of_pid]
+    match: same
+    note: >-
+      The first is the equation of the traces. The module is assumed to be
+      finitely generated and free, and the proof also uses the Smith normal form
+      of the submodule. The second says that N is free of finite rank.
+    checked: 2026-12-27
+
+thm:primary-decomposition-of-torsion-modules:
+  - decl: [Ideal.primaryComponent, Ideal.iSup_primaryComponent_eq_top,
+      Ideal.iSupIndep_primaryComponent, Ideal.primaryComponent_map_mem,
+      Submodule.torsionBy_isInternal,
+      Submodule.isInternal_prime_power_torsion_of_pid]
+    match: partial
+    note: >-
+      The first four give (2), over any Dedekind domain and with prime ideals in
+      place of prime elements, for a module that is a torsion module: it is the
+      sum of its primary components, the components are independent in every
+      module, and linear maps respect them. The last two are the direct sum in
+      (1): for pairwise coprime q_i whose product kills the module, and for the
+      powers of primes that occur in the annihilator of a finitely generated
+      torsion module. That these summands are the whole primary components, that
+      the other components are 0, and that the projections are multiplications by
+      elements of R is missing.
+    checked: 2026-12-27
+
+thm:structure-of-modules-over-pid:
+  - decl: [Module.equiv_free_prod_directSum, Module.equiv_directSum_of_isTorsion]
+    match: partial
+    note: >-
+      The existence in (2), for all finitely generated modules and for finitely
+      generated torsion modules. The exponents may be 0. The decomposition (1) with a chain of
+      divisors, the dimensions in (3), and the uniqueness in (4) are missing.
+    checked: 2026-12-27
+  - decl: [AddCommGroup.equiv_free_prod_directSum_zmod,
+      AddCommGroup.equiv_directSum_zmod_of_finite]
+    match: partial
+    note: >-
+      The existence in (2) for R = ℤ, that is, for finitely generated and for
+      finite abelian groups. The uniqueness is missing.
+    checked: 2026-12-27
+
+cor:annihilator-and-number-of-generators:
+  - decl: [Module.exists_ker_toSpanSingleton_eq_annihilator]
+    match: partial
+    note: >-
+      The last statement of (1): a finitely generated module has an element
+      whose annihilator is the annihilator of the module. The formula with the
+      invariant factors and (2) are missing.
+    checked: 2026-12-27
+
+thm:quotients-by-submodules-of-full-rank:
+  - decl: [Submodule.quotientEquivPiSpan, Submodule.finiteQuotient_iff,
+      Submodule.natAbs_det_basis_change, AddSubgroup.index_eq_natAbs_det,
+      Submodule.finrank_quotient_eq_sum]
+    match: partial
+    note: >-
+      The first is the first formula in (3), without the divisibility of the
+      a_i. The next three are (4) for R = ℤ: the quotient is finite if and only
+      if the ranks are equal, and then the index is |det C|. The last one says
+      that the dimension of F/N over a field is the sum of the dimensions of the
+      modules R/(a_i), if these have finite dimension. Items (1) and (2), the
+      equation of ideals (det C) = (a_1 ⋯ a_n), the comparison of F/N with
+      R/(det C), and the part of (4) on polynomials are not linked.
+    checked: 2026-12-27
+
+prop:ideals-of-finite-free-algebras:
+  - decl: [Ideal.exists_smith_normal_form, Ideal.quotientEquivPiSpan,
+      Ideal.finiteQuotientOfFreeOfNeBot, associated_norm_prod_smith,
+      finrank_quotient_span_eq_natDegree_norm, Ideal.absNorm_span_singleton,
+      Ideal.absNorm_eq_natCard]
+    match: partial
+    note: >-
+      For an integral domain S and nonzero I and f. The first two are (1),
+      without the divisibility of the a_i; the third is the finiteness of S/I
+      for R = ℤ. The fourth is the equation (N(f)) = (a_1 ⋯ a_n) in (2), and the
+      fifth is the dimension of S/fS for R = k[X]. The last two give the number
+      of the elements of S/fS for R = ℤ, if S is a Dedekind domain. The case of
+      an algebra with zero divisors, and the condition N(f) ≠ 0 for the property
+      in (1), are missing.
+    checked: 2026-12-27
+
+ex:computation-of-smith-normal-forms:
+  - decl: [ModN.basis, ModN.natCard_eq]
+    match: partial
+    note: >-
+      Item (4) for R = ℤ and an integer a > 0: the basis of G/aG for a free
+      abelian group G with any basis, and the number of the elements of G/aG for
+      a finitely generated G. The items (1) to (3) are not linked.
+    checked: 2026-12-27
+
+thm:rational-canonical-form:
+  - decl: [Module.AEval', Module.AEval.instFinitePolynomial,
+      Module.AEval.isTorsion_of_finiteDimensional]
+    match: partial
+    note: >-
+      The module V_f, and the statement in (1) that it is finitely generated and
+      a torsion module. The invariant factors, the companion matrices, the
+      canonical forms, and the items (2) to (5) are not among these
+      declarations.
+    checked: 2026-12-27

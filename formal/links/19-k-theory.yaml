@@ -87,6 +87,17 @@ prop:classes-of-free-modules:
       stably free; it gives the isomorphism in (4) once the modules are known to be
       free. The statement (3) is not among these declarations.
     checked: 2026-12-25
+  - decl: [IsNoetherianRing.strongRankCondition, invariantBasisNumber_of_nontrivial_of_commRing,
+      MulOpposite.invariantBasisNumber_iff]
+    match: partial
+    note: >-
+      The examples in (3): nonzero commutative rings have invariant basis number, and so
+      do nonzero Noetherian rings, for instance division rings, since the strong rank
+      condition implies it. Mathlib uses left modules, and by the last declaration a ring
+      has the property if and only if the opposite ring has it. The first sentence of
+      (3), on a homomorphism to a ring with the property, is not among these
+      declarations.
+    checked: 2026-12-27
 
 prop:functoriality-of-k0:
   - decl: [TauCeti.KZero.map, TauCeti.KZero.map_of, TauCeti.KZero.map_id,
