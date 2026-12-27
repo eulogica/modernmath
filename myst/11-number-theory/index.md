@@ -1,5 +1,5 @@
 ---
-description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Minkowski's theorem on lattice points in convex sets, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, sets of very small doubling, Gauss sums, Dirichlet series, the Riemann zeta function, and Dirichlet's theorem on prime numbers in arithmetic progressions."
+description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Minkowski's theorem on lattice points in convex sets, dual lattices, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, sets of very small doubling, Gauss sums, Dirichlet series, the Riemann zeta function, and Dirichlet's theorem on prime numbers in arithmetic progressions."
 ---
 
 (sec-about-number-theory)=
@@ -25,7 +25,7 @@ the [additive energy](#sec-additive-energy), and [sets of very small doubling](#
 [sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
 treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
 quadratic field. In the sub-area 11Hxx Geometry of numbers they treat the [points of a lattice in a set of large volume](#sec-lattice-points-convex-sets), with
-Blichfeldt's theorem and Minkowski's theorem.
+Blichfeldt's theorem and Minkowski's theorem, and the [dual lattices for a bilinear form](#sec-dual-lattices).
 
 In the sub-area 11Lxx Exponential sums and character sums the pages treat [Gauss sums and Jacobi sums](#sec-gauss-sums), with the
 Pólya–Vinogradov inequality. In the sub-area 11Mxx Zeta and $L$-functions: analytic theory they treat

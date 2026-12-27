@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, pin and spin groups, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
 ---
 
 (sec-about-linear-algebra)=
@@ -23,9 +23,11 @@ polynomial](#sec-eigenvalues); [Gershgorin's circle theorem and diagonally domin
 matrices](#sec-gershgorin-circle-theorem); [Hessenberg matrices and determinants without
 divisions](#sec-hessenberg-matrices-and-division-free-determinants); [diagonalisable and semisimple endomorphisms and the
 Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms);
+[sesquilinear and reflexive forms, adjoints, and isometries](#sec-sesquilinear-forms);
 and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Further pages of
 this sub-area treat [tensor products of modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
-products of algebras](#sec-tensor-products-of-algebras); [Kronecker products and Hadamard products
+products of algebras](#sec-tensor-products-of-algebras); [quadratic maps over commutative rings and
+tensor products of forms](#sec-tensor-products-of-forms); [Kronecker products and Hadamard products
 of matrices](#sec-kronecker-products); [direct limits and products of tensor products and
 the vanishing of tensors](#sec-vanishing-of-tensors); [linearly disjoint submodules and
 fields](#sec-linearly-disjoint-submodules); [tensor products of finite families of modules, with
@@ -34,8 +36,8 @@ algebras](#sec-tensor-and-symmetric-algebras); [symmetric powers, symmetric tens
 polarisation](#sec-symmetric-powers-of-modules); [the exterior algebra and its relation with
 determinants](#sec-exterior-algebra); [products of alternating
 maps](#sec-products-of-alternating-maps); [rays and orientations](#sec-rays-and-orientations);
-[volume forms and the Hodge star](#sec-volume-forms-and-the-hodge-star); and [the Clifford algebras of quadratic
-forms](#sec-clifford-algebras).
+[volume forms and the Hodge star](#sec-volume-forms-and-the-hodge-star); [the Clifford algebras of quadratic
+forms](#sec-clifford-algebras); and [Lipschitz, pin, and spin groups](#sec-lipschitz-pin-and-spin-groups).
 
 *15Bxx Special matrices* treats [Hermitian and positive definite
 matrices](#sec-positive-definite-matrices); [permutation matrices, stochastic matrices, and
@@ -52,7 +54,10 @@ and [Schauder bases](#sec-schauder-bases). That area also contains [tensor produ
 Banach spaces](#sec-projective-tensor-norm). These, the [tensor products of Hilbert
 spaces](#sec-tensor-products-operators), and those of [C*-algebras](#sec-tensor-products) are
 completions of the tensor products of this area. The [spectral theorem](#sec-hilbert-space-operators) for
-symmetric operators on a finite-dimensional inner product space is in the area Operator theory.
+symmetric operators on a finite-dimensional inner product space is in the area Operator theory. The
+[groups of matrices that preserve a form](#sec-unitary-orthogonal-and-symplectic-groups) are in the area
+Group theory and generalizations, and [lattices with a form](#sec-dual-lattices) are in the area Number
+theory.
 
 **Conventions.** Vector spaces are over an arbitrary field, usually written $K$, which is
 commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a

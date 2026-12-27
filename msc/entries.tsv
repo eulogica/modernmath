@@ -181,6 +181,7 @@ stem	primary	secondary	note
 11-number-theory/27-riemann-zeta-dirichlet-l-functions	11M06	11M20 11M26	the continuation to the point 1 (11M20); trivial zeros (11M26)
 11-number-theory/28-primes-arithmetic-progressions	11N13	11M20 11N05	the values of L-functions at 1 (11M20); the sum of the reciprocals of the primes (11N05)
 11-number-theory/29-lattice-points-in-convex-sets	11H06	52C07 11J13	lattices and convex bodies (52C07); simultaneous approximation of real numbers (11J13)
+11-number-theory/30-dual-lattices	11H06	11E12 11R29	quadratic forms over global rings (11E12); discriminants (11R29)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -223,9 +224,11 @@ stem	primary	secondary	note
 15-linear-algebra/29-hessenberg-matrices-and-determinants	15A15	15A18 65F40 68W30	characteristic polynomials (15A18); numerical computation of determinants (65F40); algebraic algorithms (68W30)
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
+15-linear-algebra/30-sesquilinear-forms	15A63	11E39	Hermitian forms (11E39)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
 15-linear-algebra/07-tensor-products-of-modules	15A69	13C05 16D10	modules over commutative rings (13C05); direct sums and bases (16D10)
 15-linear-algebra/08-tensor-products-of-algebras	15A69	16S10 13B02	algebras given by universal properties (16S10); extension of scalars (13B02)
+15-linear-algebra/31-tensor-products-of-forms	15A63	11E81 15A69	algebraic theory of quadratic forms (11E81); tensor products (15A69)
 15-linear-algebra/25-kronecker-products	15A69	15A15 15A24	determinants (15A15); matrix equations (15A24)
 15-linear-algebra/16-vanishing-of-tensors	15A69	13C11 18A30	flat modules (13C11); direct limits (18A30)
 15-linear-algebra/17-linearly-disjoint-submodules	15A69	12F05 16S99	algebraic field extensions (12F05); subalgebras (16S99)
@@ -237,6 +240,7 @@ stem	primary	secondary	note
 15-linear-algebra/21-rays-and-orientations	15A75	15A03 15A15	bases (15A03); determinants (15A15)
 15-linear-algebra/22-volume-forms-and-the-hodge-star	15A75	15A63 15A69	inner products (15A63); multilinear algebra (15A69)
 15-linear-algebra/11-clifford-algebras	15A66	11E88 15A63	algebras of quadratic forms (11E88); quadratic forms (15A63)
+15-linear-algebra/32-pin-and-spin-groups	15A66	20H20 11E88	groups of matrices over fields (20H20); Clifford algebras of quadratic spaces (11E88)
 15-linear-algebra/23-positive-definite-matrices	15B57	15A63 15B48	Hermitian forms (15A63); positive matrices (15B48)
 15-linear-algebra/26-stochastic-matrices	15B51	15A15 15B48	permanents (15A15); nonnegative matrices (15B48)
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
@@ -332,6 +336,9 @@ stem	primary	secondary	note
 20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
 20-group-theory/27-coxeter-groups	20F55	20F05 20F10	length, exchange property, braid moves, the word problem (20F10), parabolic subgroups
 20-group-theory/28-geometric-representation-of-coxeter-groups	20F55	51F15 20C15	the canonical bilinear form, roots, finite Coxeter groups, reflection groups (51F15)
+20-group-theory/32-projective-special-linear-groups	20G40	20E32 20H20	simple groups (20E32); groups of matrices over fields (20H20)
+20-group-theory/31-general-and-special-linear-groups	20H20	20G40 20G15	linear groups over finite fields (20G40) and over arbitrary fields (20G15)
+20-group-theory/33-unitary-orthogonal-and-symplectic-groups	20H20	15A63 11E57	bilinear and Hermitian forms (15A63); classical groups (11E57)
 20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
 20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
 22-topological-groups/01-topological-groups	22A05	54H11	

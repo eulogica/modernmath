@@ -1,5 +1,5 @@
 ---
-description: "Group theory and geometric group theory, including profinite, hyperbolic, and Coxeter groups, groups acting on trees, quasi-isometries, and classification."
+description: "Group theory and geometric group theory, including profinite, hyperbolic, Coxeter, linear, and classical groups, groups acting on trees, quasi-isometries, and classification."
 ---
 
 (sec-about-group-theory)=
@@ -10,7 +10,7 @@ Mathematics Subject Classification. Its pages treat group actions, Sylow's theor
 finite groups, solvable and nilpotent groups, the simplicity of the alternating groups, automorphism groups of
 countable structures, profinite groups, groups acting on trees, and one-sided orders on
 groups, generators and relations, the geometric group theory of small cancellation, quasi-isometries,
-hyperbolic groups, word metrics, and growth, Coxeter groups, the homology and cohomology of groups, their bounded cohomology, and the classification of finitely generated groups and of
+hyperbolic groups, word metrics, and growth, Coxeter groups, linear and classical groups, the homology and cohomology of groups, their bounded cohomology, and the classification of finitely generated groups and of
 countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
@@ -40,7 +40,12 @@ and with [nilpotent groups and the Frattini subgroup](#sec-nilpotent-groups). It
 [Cayley graphs and word metrics](#sec-cayley-graphs), the [growth of groups](#sec-growth-of-groups), and [Coxeter groups with the exchange property](#sec-coxeter-groups)
 and [their geometric representation](#sec-geometric-representation-coxeter-groups), and ends with the
 [classification of finitely generated groups](#sec-fg-groups-classification) up to isomorphism,
-commensurability, virtual isomorphism, and quasi-isometry. *20Jxx Connections of group theory with homological algebra and category theory* treats the
+commensurability, virtual isomorphism, and quasi-isometry.
+*20Gxx Linear algebraic groups and related topics* treats
+[transvections and the simplicity of the projective special linear groups](#sec-projective-special-linear-groups).
+*20Hxx Other groups of matrices* treats the [general and special linear groups](#sec-general-and-special-linear-groups) and the
+[unitary, orthogonal, and symplectic groups](#sec-unitary-orthogonal-and-symplectic-groups).
+*20Jxx Connections of group theory with homological algebra and category theory* treats the
 [homology and cohomology of groups](#sec-homology-of-groups), their [bounded cohomology](#sec-bounded-cohomology-of-groups) and
 [$\ell^1$-homology](#sec-l1-homology-of-groups), which rest on the [normed chain complexes](#sec-normed-chain-complexes) of the area
 Functional analysis, and [quasimorphisms](#sec-quasimorphisms). *20Kxx Abelian groups* treats the
