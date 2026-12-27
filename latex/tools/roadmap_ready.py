@@ -31,7 +31,8 @@ left to the reader.
   * theory: a definition that no result or example uses, directly: a definition
     without its basic theory.
   * scope words: "optional", "deferred", "for later", "to be added", "upstream",
-    "TODO" and the like, which a roadmap never uses.
+    "TODO" and the like, which a roadmap never uses. Optional stopping, optional
+    sampling, and optional times are terms of probability theory, and not meant.
   * cycles: a statement that depends on itself, through the \\uses of statements and
     proofs. A roadmap is built in layers, each resting on the ones before, so its
     dependencies have no cycles. A proof never lists its own statement; where two
@@ -69,7 +70,8 @@ CONTEXT_START = re.compile(r"^\s*(Then|Moreover|Furthermore|In addition|Converse
 CONTEXT_ANY = re.compile(r"\b(as above|the above|above notation|the same hypotheses|"
                          r"the previous (result|theorem|lemma|proposition)|the preceding (result|theorem|"
                          r"lemma|proposition))\b", re.I)
-SCOPE = re.compile(r"\b(optional(ly)?|deferred|for later(?! (use|reference))|to be added|will be added|"
+SCOPE = re.compile(r"\b(optionally|optional(?!\s+(stopping|sampling|times?)\b)|deferred|"
+                   r"for later(?! (use|reference))|to be added|will be added|"
                    r"upstream(ed|ing)?|future work|TODO|blocked)\b", re.I)
 KINDS_RE = "|".join(site_map.KINDS)
 ENV = re.compile(r"\\begin\{(%s|proof)\}" % KINDS_RE)

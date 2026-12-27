@@ -4,13 +4,13 @@
 A martingale with bounded expected absolute values converges almost surely. The reason is that a sequence which does not converge crosses
 some interval upwards infinitely often, while a player in a fair game who buys below the interval and sells above it would gain an amount
 that is proportional to the number of crossings. Conditional expectations given more and more information therefore converge, and this has
-consequences for zero-one laws, for the lemma of Borel and Cantelli, and for the densities of measures.
+consequences for zero-one laws, for the Borel–Cantelli lemma, and for the densities of measures.
 
-This page contains, as its main results, the bound for the number of upcrossings ({prf:ref}`thm-upcrossing-inequality`); the theorem of
-Doob on the convergence of submartingales ({prf:ref}`thm-martingale-convergence`); the description of the uniformly integrable
-martingales ({prf:ref}`thm-uniformly-integrable-martingales`); the convergence of conditional expectations along increasing and
-decreasing sequences of $\sigma$-algebras ({prf:ref}`thm-levy-convergence-theorem`); and the conditional form of the Borel–Cantelli
-lemma ({prf:ref}`thm-conditional-borel-cantelli`).
+This page contains, as its main results, the bound for the number of upcrossings ({prf:ref}`thm-upcrossing-inequality`); Doob's theorem
+on the convergence of submartingales ({prf:ref}`thm-martingale-convergence`); the description of the uniformly integrable martingales
+({prf:ref}`thm-uniformly-integrable-martingales`); the convergence of conditional expectations along increasing and decreasing
+sequences of $\sigma$-algebras ({prf:ref}`thm-levy-convergence-theorem`); and the conditional form of the Borel–Cantelli lemma
+({prf:ref}`thm-conditional-borel-cantelli`).
 
 It also contains the definition of upcrossings ({prf:ref}`def-upcrossings`) and their role for convergence
 ({prf:ref}`lem-upcrossings-and-limits`); a martingale that converges almost surely but not in the mean
