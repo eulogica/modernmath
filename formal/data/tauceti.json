@@ -1598,6 +1598,14 @@
    "start": 228,
    "kind": "theorem"
   },
+  "Continuous.mapsTo_nonwanderingSet": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 140,
+   "end": 142,
+   "start": 139,
+   "kind": "theorem"
+  },
   "ContinuousAlternatingMap.alternatizeUncurryFin_smulRight_apply": {
    "file": "TauCeti/Analysis/Normed/Module/Alternating/Wedge/Uncurry.lean",
    "module": "TauCeti.Analysis.Normed.Module.Alternating.Wedge.Uncurry",
@@ -3910,6 +3918,14 @@
    "start": 150,
    "kind": "theorem"
   },
+  "Dense.nonwanderingSet_eq_univ": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 106,
+   "end": 108,
+   "start": 105,
+   "kind": "theorem"
+  },
   "Derivation.vectorField_lie": {
    "file": "TauCeti/Geometry/Manifold/VectorField/Derivation.lean",
    "module": "TauCeti.Geometry.Manifold.VectorField.Derivation",
@@ -5150,6 +5166,46 @@
    "start": 30,
    "kind": "inductive"
   },
+  "Flow.IsTopologicallyMixing": {
+   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.Flow.TopologicalMixing",
+   "line": 57,
+   "end": 59,
+   "start": 55,
+   "kind": "def"
+  },
+  "Flow.IsTopologicallyMixing.isTopologicallyTransitive": {
+   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.Flow.TopologicalMixing",
+   "line": 78,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "Flow.IsTopologicallyMixing.isTopologicallyTransitive_restrictNonneg": {
+   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.Flow.TopologicalMixing",
+   "line": 71,
+   "end": 75,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "Flow.IsTopologicallyMixing.of_isSemiconjugacy": {
+   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.Flow.TopologicalMixing",
+   "line": 83,
+   "end": 88,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Flow.IsTopologicallyTransitive": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 61,
+   "end": 62,
+   "start": 59,
+   "kind": "def"
+  },
   "Flow.abs_sub_intervalIntegral_phase_le": {
    "file": "TauCeti/Dynamics/Flow/OrbitIntegral.lean",
    "module": "TauCeti.Dynamics.Flow.OrbitIntegral",
@@ -5206,12 +5262,44 @@
    "start": 171,
    "kind": "theorem"
   },
+  "Flow.exists_dense_forwardOrbit_of_isTopologicallyTransitive_restrictNonneg": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 149,
+   "end": 152,
+   "start": 147,
+   "kind": "theorem"
+  },
   "Flow.exists_forall_exists_mem_Ioo_apply_mem": {
    "file": "TauCeti/Dynamics/Flow/Basic.lean",
    "module": "TauCeti.Dynamics.Flow.Basic",
    "line": 253,
    "end": 266,
    "start": 250,
+   "kind": "theorem"
+  },
+  "Flow.exists_ge_and_apply_mem_of_dense_forwardOrbit": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 171,
+   "end": 179,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "Flow.exists_ge_and_image_inter_nonempty_of_isTopologicallyTransitive_restrictNonneg": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 162,
+   "end": 168,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "Flow.exists_nhds_isOpen_mapsTo": {
+   "file": "TauCeti/Dynamics/Flow/Basic.lean",
+   "module": "TauCeti.Dynamics.Flow.Basic",
+   "line": 172,
+   "end": 181,
+   "start": 169,
    "kind": "theorem"
   },
   "Flow.generator": {
@@ -5302,6 +5390,46 @@
    "start": 78,
    "kind": "theorem"
   },
+  "Flow.isTopologicallyMixing_iff_apply": {
+   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.Flow.TopologicalMixing",
+   "line": 134,
+   "end": 136,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "Flow.isTopologicallyTransitive_iff": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 72,
+   "end": 78,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "Flow.isTopologicallyTransitive_iff_exists_dense_orbit": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 119,
+   "end": 122,
+   "start": 117,
+   "kind": "theorem"
+  },
+  "Flow.isTopologicallyTransitive_of_iterateMulAct": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 82,
+   "end": 89,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "Flow.isTopologicallyTransitive_restrictNonneg_iff": {
+   "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Dynamics.Flow.Transitive",
+   "line": 132,
+   "end": 145,
+   "start": 130,
+   "kind": "theorem"
+  },
   "Flow.lpKoopman": {
    "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
    "module": "TauCeti.Dynamics.Flow.LpKoopman",
@@ -5324,6 +5452,14 @@
    "line": 79,
    "end": 82,
    "start": 77,
+   "kind": "theorem"
+  },
+  "Flow.not_isTopologicallyMixing_of_apply_eq_id": {
+   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.Flow.TopologicalMixing",
+   "line": 140,
+   "end": 142,
+   "start": 138,
    "kind": "theorem"
   },
   "Flow.omegaLimit_atBot_subset_omegaLimit_atTop_of_mem_omegaLimit": {
@@ -5470,6 +5606,22 @@
    "start": 33,
    "kind": "theorem"
   },
+  "Function.IsPeriodicPt.mem_nonwanderingSet": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 111,
+   "end": 113,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "Function.LeftInverse.nonwanderingSet_subset": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 145,
+   "end": 151,
+   "start": 144,
+   "kind": "theorem"
+  },
   "Function.Semiconj.birkhoffSum_comp": {
    "file": "TauCeti/Dynamics/BirkhoffSum/Semiconj.lean",
    "module": "TauCeti.Dynamics.BirkhoffSum.Semiconj",
@@ -5484,6 +5636,22 @@
    "line": 151,
    "end": 153,
    "start": 149,
+   "kind": "theorem"
+  },
+  "Function.Semiconj.mapsTo_nonwanderingSet": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 122,
+   "end": 129,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "Function.Semiconj.nonwanderingSet_eq_univ": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 133,
+   "end": 137,
+   "start": 131,
    "kind": "theorem"
   },
   "Function.forwardOrbit": {
@@ -5870,6 +6038,22 @@
    "start": 171,
    "kind": "theorem"
   },
+  "Homeomorph.image_nonwanderingSet": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 176,
+   "end": 180,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "Homeomorph.isGδ_setOf_dense_range_iterate_and_symm": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 285,
+   "end": 290,
+   "start": 283,
+   "kind": "theorem"
+  },
   "Homeomorph.isSemiconjugacy_conjFlow": {
    "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
    "module": "TauCeti.Dynamics.Flow.Conjugacy",
@@ -5878,12 +6062,76 @@
    "start": 76,
    "kind": "theorem"
   },
+  "Homeomorph.isTopologicallyMixing_conjFlow_iff": {
+   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.Flow.TopologicalMixing",
+   "line": 156,
+   "end": 160,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "Homeomorph.isTopologicallyTransitive_iterateMulAct_of_not_bddAbove": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 201,
+   "end": 209,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "Homeomorph.isTopologicallyTransitive_iterateMulAct_of_zpowers": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 266,
+   "end": 281,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "Homeomorph.isTopologicallyTransitive_iterateMulAct_of_zpowers_of_baire": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 297,
+   "end": 326,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "Homeomorph.isTopologicallyTransitive_iterateMulAct_symm_iff": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 191,
+   "end": 197,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "Homeomorph.isTopologicallyTransitive_zpowers_iff_exists_dense_range_iterate_and_symm": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 347,
+   "end": 352,
+   "start": 343,
+   "kind": "theorem"
+  },
   "Homeomorph.map_flow_symm": {
    "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
    "module": "TauCeti.Dynamics.Flow.Conjugacy",
    "line": 89,
    "end": 91,
    "start": 87,
+   "kind": "theorem"
+  },
+  "Homeomorph.nonwanderingSet_symm_comp_comp": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 191,
+   "end": 197,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "Homeomorph.preimage_nonwanderingSet": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 184,
+   "end": 187,
+   "start": 182,
    "kind": "theorem"
   },
   "Homeomorph.pullbackChartedSpace": {
@@ -5908,6 +6156,14 @@
    "line": 186,
    "end": 192,
    "start": 185,
+   "kind": "theorem"
+  },
+  "Homeomorph.setOf_dense_range_iterate_and_symm_mem_residual": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 332,
+   "end": 341,
+   "start": 328,
    "kind": "theorem"
   },
   "HomologicalComplex.Acyclic.nonempty_homotopy_id_zero_of_projective_cycles": {
@@ -8921,6 +9177,14 @@
    "start": 51,
    "kind": "theorem"
   },
+  "MeasureTheory.Conservative.nonwanderingSet_eq_univ": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 207,
+   "end": 212,
+   "start": 205,
+   "kind": "theorem"
+  },
   "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero": {
    "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
    "module": "TauCeti.Analysis.Fourier.IntegrableUniqueness",
@@ -9247,6 +9511,14 @@
    "line": 138,
    "end": 146,
    "start": 136,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MeasurePreserving.nonwanderingSet_eq_univ": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 216,
+   "end": 218,
+   "start": 214,
    "kind": "theorem"
   },
   "MeasureTheory.MeasurePreserving.piecewise": {
@@ -9780,6 +10052,62 @@
    "start": 49,
    "kind": "instance"
   },
+  "MulAction.exists_bounded_iterate_transitions": {
+   "file": "TauCeti/Dynamics/Transitions.lean",
+   "module": "TauCeti.Dynamics.Transitions",
+   "line": 59,
+   "end": 66,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "MulAction.exists_bounded_iterate_transitions_of_metric": {
+   "file": "TauCeti/Dynamics/Transitions.lean",
+   "module": "TauCeti.Dynamics.Transitions",
+   "line": 85,
+   "end": 88,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "MulAction.exists_dense_orbit": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 138,
+   "end": 140,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "MulAction.exists_finite_transitions": {
+   "file": "TauCeti/Dynamics/Transitions.lean",
+   "module": "TauCeti.Dynamics.Transitions",
+   "line": 38,
+   "end": 55,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "MulAction.exists_finite_transitions_of_metric": {
+   "file": "TauCeti/Dynamics/Transitions.lean",
+   "module": "TauCeti.Dynamics.Transitions",
+   "line": 78,
+   "end": 81,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "MulAction.isGδ_setOf_dense_orbit": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 109,
+   "end": 114,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "MulAction.isTopologicallyTransitive_of_dense_orbit": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 144,
+   "end": 149,
+   "start": 142,
+   "kind": "theorem"
+  },
   "MulAction.orbitRel.Quotient.ball_mk": {
    "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
    "module": "TauCeti.Topology.MetricSpace.Orbit.Quotient",
@@ -9811,6 +10139,14 @@
    "end": 174,
    "start": 153,
    "kind": "instance"
+  },
+  "MulAction.setOf_dense_orbit_mem_residual": {
+   "file": "TauCeti/Dynamics/Transitive.lean",
+   "module": "TauCeti.Dynamics.Transitive",
+   "line": 126,
+   "end": 132,
+   "start": 122,
+   "kind": "theorem"
   },
   "MulChar.gauss_zmod": {
    "file": "TauCeti/NumberTheory/GaussSum/Canonical.lean",
@@ -16828,6 +17164,46 @@
    "start": 244,
    "kind": "theorem"
   },
+  "TauCeti.Examples.FlowMixing.not_isTopologicallyMixing_translationFlow": {
+   "file": "TauCeti/Examples/Dynamics/Flow/TopologicalMixing.lean",
+   "module": "TauCeti.Examples.Dynamics.Flow.TopologicalMixing",
+   "line": 27,
+   "end": 30,
+   "start": 25,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.FlowTransitive.isTopologicallyTransitive_erealTranslationFlow": {
+   "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Examples.Dynamics.Flow.Transitive",
+   "line": 82,
+   "end": 89,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.FlowTransitive.isTopologicallyTransitive_translationFlow": {
+   "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Examples.Dynamics.Flow.Transitive",
+   "line": 39,
+   "end": 46,
+   "start": 36,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.FlowTransitive.not_dense_forwardOrbit_erealTranslationFlow": {
+   "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Examples.Dynamics.Flow.Transitive",
+   "line": 99,
+   "end": 111,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.FlowTransitive.not_isTopologicallyTransitive_translationFlow_one": {
+   "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+   "module": "TauCeti.Examples.Dynamics.Flow.Transitive",
+   "line": 51,
+   "end": 57,
+   "start": 48,
+   "kind": "theorem"
+  },
   "TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul": {
    "file": "TauCeti/Examples/Algebra/AlgebraicGroup/Solvable/LieKolchinSpecialOrthogonalTwo.lean",
    "module": "TauCeti.Examples.Algebra.AlgebraicGroup.Solvable.LieKolchinSpecialOrthogonalTwo",
@@ -16842,6 +17218,22 @@
    "line": 216,
    "end": 222,
    "start": 214,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.NonwanderingSet.nonwanderingSet_add_one": {
+   "file": "TauCeti/Examples/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Examples.Dynamics.NonwanderingSet",
+   "line": 32,
+   "end": 38,
+   "start": 31,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.NonwanderingSet.nonwanderingSet_sqMap": {
+   "file": "TauCeti/Examples/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Examples.Dynamics.NonwanderingSet",
+   "line": 55,
+   "end": 89,
+   "start": 53,
    "kind": "theorem"
   },
   "TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower": {
@@ -22083,6 +22475,70 @@
    "end": 45,
    "start": 41,
    "kind": "def"
+  },
+  "TauCeti.IsTopologicallyMixing": {
+   "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing",
+   "line": 48,
+   "end": 50,
+   "start": 46,
+   "kind": "def"
+  },
+  "TauCeti.IsTopologicallyMixing.eventually_orbit_transitions": {
+   "file": "TauCeti/Dynamics/TopologicalMixing/Transitions.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing.Transitions",
+   "line": 58,
+   "end": 62,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTopologicallyMixing.eventually_orbit_transitions_of_totallyBounded": {
+   "file": "TauCeti/Dynamics/TopologicalMixing/Transitions.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing.Transitions",
+   "line": 36,
+   "end": 54,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTopologicallyMixing.isTopologicallyTransitive": {
+   "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing",
+   "line": 61,
+   "end": 66,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTopologicallyMixing.iterate": {
+   "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing.Iterate",
+   "line": 62,
+   "end": 68,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTopologicallyMixing.of_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing.Iterate",
+   "line": 85,
+   "end": 89,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTopologicallyMixing.of_iterate_of_continuous": {
+   "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing.Iterate",
+   "line": 93,
+   "end": 105,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTopologicallyMixing.of_semiconj": {
+   "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing.Iterate",
+   "line": 45,
+   "end": 51,
+   "start": 43,
+   "kind": "theorem"
   },
   "TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div": {
    "file": "TauCeti/Analysis/Convex/Uniform/TwoUniform.lean",
@@ -35839,6 +36295,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.isClosed_nonwanderingSet": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 87,
+   "end": 94,
+   "start": 86,
+   "kind": "theorem"
+  },
   "TauCeti.isClosed_thickPart": {
    "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
    "module": "TauCeti.Topology.MetricSpace.ThickPart",
@@ -36589,6 +37053,22 @@
    "line": 365,
    "end": 379,
    "start": 362,
+   "kind": "theorem"
+  },
+  "TauCeti.isTopologicallyMixing_conj_iff": {
+   "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing.Iterate",
+   "line": 55,
+   "end": 58,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "TauCeti.isTopologicallyTransitive_not": {
+   "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing",
+   "line": 92,
+   "end": 100,
+   "start": 91,
    "kind": "theorem"
   },
   "TauCeti.isTorsionFreeKleinian_bianchiGamma": {
@@ -37703,6 +38183,14 @@
    "start": 632,
    "kind": "theorem"
   },
+  "TauCeti.nonwanderingSet": {
+   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+   "module": "TauCeti.Dynamics.NonwanderingSet",
+   "line": 61,
+   "end": 62,
+   "start": 59,
+   "kind": "def"
+  },
   "TauCeti.norm_apply_eq_minTensorNorm_of_injective": {
    "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.Basic",
@@ -38061,6 +38549,30 @@
    "line": 207,
    "end": 208,
    "start": 205,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isTopologicallyMixing_id": {
+   "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing",
+   "line": 83,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isTopologicallyMixing_not": {
+   "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing",
+   "line": 104,
+   "end": 110,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isTopologicallyTransitive_id": {
+   "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+   "module": "TauCeti.Dynamics.TopologicalMixing",
+   "line": 72,
+   "end": 80,
+   "start": 70,
    "kind": "theorem"
   },
   "TauCeti.not_memLp_top_log_norm": {

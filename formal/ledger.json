@@ -124022,7 +124022,8 @@
   "kind": "class",
   "line": 40,
   "labels": [
-   "def:minimal-action"
+   "def:minimal-action",
+   "def:topologically-transitive-map"
   ],
   "sha256": null,
   "group": 2,
@@ -229854,6 +229855,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Continuous.mapsTo_nonwanderingSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:invariance-of-the-non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousAlternatingMap.alternatizeUncurryFin_smulRight_apply",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Alternating/Wedge/Uncurry.lean",
@@ -233639,6 +233653,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Dense.nonwanderingSet_eq_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Derivation.vectorField_lie",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorField/Derivation.lean",
@@ -235661,6 +235688,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.IsTopologicallyMixing",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:topological-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.IsTopologicallyMixing.isTopologicallyTransitive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:mixing-implies-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.IsTopologicallyMixing.isTopologicallyTransitive_restrictNonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:mixing-implies-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.IsTopologicallyMixing.of_isSemiconjugacy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:factors-of-mixing-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.IsTopologicallyTransitive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:topologically-transitive-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.abs_sub_intervalIntegral_phase_le",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/OrbitIntegral.lean",
@@ -235752,6 +235844,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.exists_dense_forwardOrbit_of_isTopologicallyTransitive_restrictNonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:dense-forward-orbits-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.exists_forall_exists_mem_Ioo_apply_mem",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Basic.lean",
@@ -235759,6 +235864,45 @@
   "line": 253,
   "labels": [
    "prop:uniform-hitting-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_ge_and_apply_mem_of_dense_forwardOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:late-visits-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_ge_and_image_inter_nonempty_of_isTopologicallyTransitive_restrictNonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:late-visits-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_nhds_isOpen_mapsTo",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:mixing-flows-and-time-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -235911,6 +236055,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.isTopologicallyMixing_iff_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:mixing-flows-and-time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isTopologicallyTransitive_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "def:topologically-transitive-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isTopologicallyTransitive_iff_exists_dense_orbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:dense-orbits-of-group-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isTopologicallyTransitive_of_iterateMulAct",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:flows-with-transitive-time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isTopologicallyTransitive_restrictNonneg_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "def:topologically-transitive-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.lpKoopman",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
@@ -235945,6 +236154,19 @@
   "line": 79,
   "labels": [
    "ex:translation-semigroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.not_isTopologicallyMixing_of_apply_eq_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "ex:topologically-mixing-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -236188,6 +236410,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.IsPeriodicPt.mem_nonwanderingSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.LeftInverse.nonwanderingSet_subset",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:invariance-of-the-non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.Semiconj.birkhoffSum_comp",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/BirkhoffSum/Semiconj.lean",
@@ -236208,6 +236456,32 @@
   "line": 151,
   "labels": [
    "prop:orbits-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_nonwanderingSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:non-wandering-points-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Semiconj.nonwanderingSet_eq_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:non-wandering-points-under-semiconjugacies"
   ],
   "sha256": null,
   "group": 2,
@@ -236842,6 +237116,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Homeomorph.image_nonwanderingSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:invariance-of-the-non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.isGδ_setOf_dense_range_iterate_and_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "cor:dense-forward-and-backward-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Homeomorph.isSemiconjugacy_conjFlow",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
@@ -236855,6 +237155,85 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Homeomorph.isTopologicallyMixing_conjFlow_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:factors-of-mixing-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.isTopologicallyTransitive_iterateMulAct_of_not_bddAbove",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "thm:dense-forward-orbits-of-flows",
+   "thm:dense-forward-orbits-of-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.isTopologicallyTransitive_iterateMulAct_of_zpowers",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:two-sided-and-forward-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.isTopologicallyTransitive_iterateMulAct_of_zpowers_of_baire",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:two-sided-transitivity-in-baire-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.isTopologicallyTransitive_iterateMulAct_symm_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:rules-for-transitive-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.isTopologicallyTransitive_zpowers_iff_exists_dense_range_iterate_and_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "cor:dense-forward-and-backward-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Homeomorph.map_flow_symm",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
@@ -236862,6 +237241,32 @@
   "line": 89,
   "labels": [
    "prop:semiconjugacies-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.nonwanderingSet_symm_comp_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:non-wandering-points-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.preimage_nonwanderingSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:invariance-of-the-non-wandering-set"
   ],
   "sha256": null,
   "group": 2,
@@ -236901,6 +237306,19 @@
   "line": 186,
   "labels": [
    "prop:diffeomorphisms-charts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.setOf_dense_range_iterate_and_symm_mem_residual",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "cor:dense-forward-and-backward-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -241821,6 +242239,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Conservative.nonwanderingSet_eq_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:non-wandering-points-and-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
@@ -242352,6 +242783,19 @@
   "line": 138,
   "labels": [
    "thm:monotone-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.nonwanderingSet_eq_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:non-wandering-points-and-invariant-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -243220,6 +243664,101 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MulAction.exists_bounded_iterate_transitions",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitions.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:finitely-many-transition-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.exists_bounded_iterate_transitions_of_metric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitions.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:finitely-many-transition-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.exists_dense_orbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:dense-forward-orbits-of-maps",
+   "thm:dense-orbits-of-group-actions",
+   "thm:points-with-dense-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.exists_finite_transitions",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitions.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:finitely-many-transition-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.exists_finite_transitions_of_metric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitions.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:finitely-many-transition-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.isGδ_setOf_dense_orbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "lem:dense-orbits-gdelta",
+   "thm:points-with-dense-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.isTopologicallyTransitive_of_dense_orbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "lem:dense-orbits-gdelta",
+   "thm:dense-orbits-of-group-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MulAction.orbitRel.Quotient.ball_mk",
   "source": "tauceti",
   "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
@@ -243266,6 +243805,22 @@
   "line": 159,
   "labels": [
    "thm:kleinian-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MulAction.setOf_dense_orbit_mem_residual",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Transitive.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "lem:dense-orbits-gdelta",
+   "thm:dense-forward-orbits-of-maps",
+   "thm:dense-orbits-of-group-actions",
+   "thm:points-with-dense-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -254725,6 +255280,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Examples.FlowMixing.not_isTopologicallyMixing_translationFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Flow/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "ex:topologically-mixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.FlowTransitive.isTopologicallyTransitive_erealTranslationFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "ex:topologically-transitive-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.FlowTransitive.isTopologicallyTransitive_translationFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "ex:topologically-transitive-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.FlowTransitive.not_dense_forwardOrbit_erealTranslationFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "ex:topologically-transitive-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.FlowTransitive.not_isTopologicallyTransitive_translationFlow_one",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Flow/Transitive.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "ex:topologically-transitive-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul",
   "source": "tauceti",
   "file": "TauCeti/Examples/Algebra/AlgebraicGroup/Solvable/LieKolchinSpecialOrthogonalTwo.lean",
@@ -254745,6 +255365,32 @@
   "line": 216,
   "labels": [
    "ex:measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.NonwanderingSet.nonwanderingSet_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "ex:non-wandering-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.NonwanderingSet.nonwanderingSet_sqMap",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "ex:non-wandering-points"
   ],
   "sha256": null,
   "group": 2,
@@ -263301,6 +263947,110 @@
   "line": 43,
   "labels": [
    "def:one-step-scheme"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:topological-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing.eventually_orbit_transitions",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing/Transitions.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:common-times-for-transitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing.eventually_orbit_transitions_of_totallyBounded",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing/Transitions.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "prop:common-times-for-transitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing.isTopologicallyTransitive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:mixing-implies-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing.iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:iterates-of-mixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing.of_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:iterates-of-mixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing.of_iterate_of_continuous",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:iterates-of-mixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTopologicallyMixing.of_semiconj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:factors-of-mixing-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -285779,6 +286529,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isClosed_nonwanderingSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isClosed_thickPart",
   "source": "tauceti",
   "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
@@ -287004,6 +287767,32 @@
   "line": 365,
   "labels": [
    "thm:squares-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isTopologicallyMixing_conj_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing/Iterate.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:factors-of-mixing-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isTopologicallyTransitive_not",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "ex:topologically-transitive-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -288824,6 +289613,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.nonwanderingSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/NonwanderingSet.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:non-wandering-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_apply_eq_minTensorNorm_of_injective",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean",
@@ -289404,6 +290206,45 @@
   "line": 207,
   "labels": [
    "prop:e0-not-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isTopologicallyMixing_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "ex:topologically-mixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isTopologicallyMixing_not",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "ex:topologically-mixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isTopologicallyTransitive_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TopologicalMixing.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "ex:topologically-transitive-maps"
   ],
   "sha256": null,
   "group": 2,

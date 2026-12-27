@@ -105,11 +105,16 @@
       automorphism group of a countable homogeneous structure is extremely amenable exactly
       when its finite substructures have the Ramsey property.
     - >-
-      Other pages treat the [limit sets](37-dynamical-systems/42-omega-limit-sets) of maps and
-      flows, which describe the orbits for large times,
-      [subshifts](37-dynamical-systems/43-subshifts), the closed invariant sets of sequences
-      of symbols, those [of finite type](37-dynamical-systems/44-subshifts-of-finite-type),
-      which are given by finitely many forbidden words,
+      The [limit sets](37-dynamical-systems/42-omega-limit-sets) and the
+      [non-wandering points](37-dynamical-systems/47-non-wandering-points) of a map or a flow
+      describe its orbits for large times. A map is
+      [topologically transitive](37-dynamical-systems/48-topological-transitivity) if every
+      nonempty open set meets every other one after some number of steps, and
+      [mixing](37-dynamical-systems/49-topological-mixing) if it does so after every large
+      number of steps. Other pages treat [subshifts](37-dynamical-systems/43-subshifts), the
+      closed invariant sets of sequences of symbols, those
+      [of finite type](37-dynamical-systems/44-subshifts-of-finite-type), which are given by
+      finitely many forbidden words,
       [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of
       matrices, continuous [tilings](37-dynamical-systems/37-rectangular-lattice-tilings) of
       the orbits of lattice actions, sets of
@@ -144,8 +149,14 @@
         - entry: 37-dynamical-systems/19-ea-catalogue
           text: Extremely amenable groups
           about: A catalogue.
-    - heading: Symbolic dynamics and entropy
+    - heading: Orbits, symbolic dynamics, and entropy
       entries:
+        - entry: 37-dynamical-systems/42-omega-limit-sets
+          text: Omega-limit sets
+          about: Where an orbit goes for large times.
+        - entry: 37-dynamical-systems/48-topological-transitivity
+          text: Topological transitivity
+          about: Open sets that meet after some time, and dense orbits.
         - entry: 37-dynamical-systems/43-subshifts
           text: Full shifts and subshifts
           about: Closed invariant sets of sequences of symbols.
