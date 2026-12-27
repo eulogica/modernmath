@@ -26,7 +26,12 @@ with X.
 
 *55Uxx Applied homological algebra and category theory in algebraic topology* treats
 [the simplex category and simplicial operators](#sec-simplex-category-and-simplicial-operators),
-and [nondegenerate simplices and skeleta](#sec-nondegenerate-simplices-and-skeleta).
+[nondegenerate simplices and skeleta](#sec-nondegenerate-simplices-and-skeleta),
+[boundaries and horns](#sec-boundaries-and-horns-of-standard-simplices),
+[finite simplicial sets, products, and function complexes](#sec-finite-simplicial-sets-and-products),
+[the nerve of a category](#sec-nerve-of-a-category),
+[the homotopy category and the connected components of a simplicial set](#sec-homotopy-category-of-a-simplicial-set),
+and [the geometric realisation](#sec-geometric-realisation-of-simplicial-sets).
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the [tree of ModernMath](https://modernmath.com/msc/55-XX/) shows the area with
