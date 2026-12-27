@@ -1,0 +1,405 @@
+(sec-topological-mixing)=
+# Topological mixing
+
+A map of a topological space into itself is topologically mixing if for every two nonempty open sets the images of the first set under the
+iterates of the map meet the second one from some time on. So every open set, however small, is spread over the whole space and stays
+spread. For example doubling the angle is a mixing map of the circle, because every arc covers the circle after finitely many doublings. A
+rotation of the circle is not mixing, because it moves a short arc around without stretching it. A mixing map is topologically transitive.
+The two notions differ, as the rotations by irrational multiples of a full turn show, and weak mixing lies between them.
+
+This page contains, as its main results, the theorem that a continuous or open map is topologically mixing if and only if one of its
+iterates is ({prf:ref}`thm-iterates-of-mixing-maps`); the theorem that a flow of the real line is topologically mixing if and only if one of
+its time maps for positive times is ({prf:ref}`thm-mixing-flows-and-time-maps`); and the theorem that for a weakly mixing map all finite
+products of the map with itself are topologically transitive, and that on Hausdorff spaces all iterates of the map are weakly mixing
+({prf:ref}`thm-weakly-mixing-maps`).
+
+It also contains the definition of topologically mixing maps and flows and of weakly mixing maps ({prf:ref}`def-topological-mixing`); the
+transitivity of mixing maps and flows ({prf:ref}`prop-mixing-implies-transitivity`); the behaviour under semiconjugacies
+({prf:ref}`prop-factors-of-mixing-systems`) and products ({prf:ref}`prop-products-of-mixing-maps`); common times for the transitions between
+the points of totally bounded sets ({prf:ref}`prop-common-times-for-transitions`); a criterion for mixing
+({prf:ref}`prop-topologically-exact-maps`); the fact that isometric maps are not weakly mixing
+({prf:ref}`prop-isometric-maps-are-not-weakly-mixing`); and examples, among them multiplications on the circle, shifts, and maps that are
+weakly mixing but not mixing ({prf:ref}`ex-topologically-mixing-maps`).
+
+**Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. For a map $f\colon X\to X$ the map $f^n$ is the $n$th iterate, and $f^{-n}(A)$ is the
+preimage of $A$ under $f^n$. The set $N_f(U,V)$ of the transition times from $U$ to $V$ consists of the $n\in\mathbb{N}$ with
+$f^n(U)\cap V\neq\emptyset$ ({prf:ref}`def-topologically-transitive-map`). A set of natural numbers contains arbitrarily long intervals if
+for every $l\in\mathbb{N}$ it contains $l+1$ consecutive numbers. A map is assumed to be continuous only where this is said. Flows and
+ordered topological monoids are as on [](#sec-flows-and-semiflows).
+
+(sec-mixing-maps-and-flows)=
+## Mixing maps and flows
+
+:::{prf:definition} Topologically mixing, weakly mixing
+:label: def-topological-mixing
+
+Let $X$ be a topological space, and let $f\colon X\to X$ be a map. The map $f$ is *topologically mixing* if for all nonempty open sets
+$U,V\subseteq X$ there is $m\in\mathbb{N}$ with
+
+$$
+f^n(U)\cap V\neq\emptyset\qquad\text{for all }n\geq m .
+$$
+
+It is *weakly mixing* if the map $f\times f\colon X\times X\to X\times X$, $(x,y)\mapsto(f(x),f(y))$, is topologically transitive.
+
+Let $T$ be an ordered topological monoid in which every two elements have a common upper bound. A flow $\varphi$ of $T$ on $X$ is
+*topologically mixing* if for all nonempty open sets $U,V\subseteq X$ there is $s\in T$ with $\varphi_t(U)\cap V\neq\emptyset$ for all
+$t\geq s$.
+:::
+
+So $f$ is topologically mixing if and only if for all nonempty open sets $U,V\subseteq X$ only finitely many natural numbers are missing in
+$N_f(U,V)$. A continuous map $f$ is topologically mixing if and only if the flow of $\mathbb{N}$ by its iterates is, and for a homeomorphism
+the same holds for the flow of $\mathbb{Z}$ with the time maps $f^n$. For a flow $\varphi$ of $\mathbb{Z}$ or $\mathbb{R}$ the sets
+$\varphi_t(U)\cap V$ and $U\cap\varphi_{-t}(V)$ are both empty or both nonempty. Hence $\varphi$ is topologically mixing if and only if the
+reversed flow is, and if and only if for all nonempty open sets $U$ and $V$ there is $s$ with $\varphi_t(U)\cap V\neq\emptyset$ for all $t$
+with $|t|\geq s$.
+
+:::{prf:proposition} Mixing and transitivity
+:label: prop-mixing-implies-transitivity
+
+1. Every topologically mixing map is topologically transitive.
+1. Let $T$ be an ordered topological monoid in which every two elements have a common upper bound. Every topologically mixing flow of $T$ is
+   forward transitive, and so it is topologically transitive.
+:::
+
+:::{prf:proof}
+Let $U$ and $V$ be nonempty open sets. In (1) the number $m$ in {prf:ref}`def-topological-mixing` belongs to $N_f(U,V)$. In (2) let $s\in T$
+be as in the definition, and let $t$ be a common upper bound of $s$ and $0$. Then $t\geq0$ and $\varphi_t(U)\cap V\neq\emptyset$.
+:::
+
+:::{prf:proposition} Factors of mixing systems
+:label: prop-factors-of-mixing-systems
+
+Let $X$ and $Y$ be topological spaces.
+
+1. Let $f\colon X\to X$ and $g\colon Y\to Y$ be maps, and let $\pi\colon X\to Y$ be a continuous map with $\pi\circ f=g\circ\pi$ such that
+   $\pi(X)$ is dense in $Y$. If $f$ is topologically mixing, then so is $g$.
+1. Let $k\colon X\to Y$ be a homeomorphism. A map $f\colon X\to X$ is topologically mixing if and only if $k\circ f\circ k^{-1}$ is.
+1. Let $T$ be an ordered topological monoid in which every two elements have a common upper bound. Every factor of a topologically mixing
+   flow of $T$ is topologically mixing. If two flows of $T$ are conjugate and one of them is topologically mixing, then so is the other one.
+:::
+
+:::{prf:proof}
+(1) Let $U,V\subseteq Y$ be nonempty open sets. The sets $\pi^{-1}(U)$ and $\pi^{-1}(V)$ are open, and they are not empty, because $\pi(X)$
+is dense. If $x\in\pi^{-1}(U)$ and $f^n(x)\in\pi^{-1}(V)$, then $\pi(x)\in U$ and $g^n(\pi(x))=\pi(f^n(x))\in V$. So
+$N_f(\pi^{-1}(U),\pi^{-1}(V))\subseteq N_g(U,V)$, and if only finitely many numbers are missing in the first set, then the same is true for
+the second one.
+
+(2) We apply (1) to $k$ and to $k^{-1}$.
+
+(3) Let $\pi$ be a semiconjugacy from $\varphi$ to $\psi$, and let $U,V\subseteq Y$ be nonempty open sets. As in (1), if
+$\varphi_t(\pi^{-1}(U))$ meets $\pi^{-1}(V)$, then $\psi_t(U)$ meets $V$. A conjugacy and its inverse are semiconjugacies.
+:::
+
+:::{prf:proposition} Products
+:label: prop-products-of-mixing-maps
+
+Let $f\colon X\to X$ and $g\colon Y\to Y$ be maps of nonempty topological spaces, and let $f\times g$ be the map $(x,y)\mapsto(f(x),g(y))$
+of $X\times Y$ into itself.
+
+1. The map $f\times g$ is topologically mixing if and only if $f$ and $g$ are topologically mixing.
+1. If $f$ is topologically mixing and $N_g(U,V)$ is infinite for all nonempty open sets $U,V\subseteq Y$, then $f\times g$ is topologically
+   transitive. In particular this holds if $f$ is topologically mixing and $g$ is a continuous topologically transitive map of a Hausdorff
+   space.
+1. If $f$ is topologically mixing, then $f$ is weakly mixing. If $f$ is weakly mixing, then $f$ is topologically transitive.
+1. Let $\pi\colon X\to Y$ be a continuous map with $\pi\circ f=g\circ\pi$ such that $\pi(X)$ is dense in $Y$. If $f$ is weakly mixing, then
+   so is $g$.
+:::
+
+:::{prf:proof}
+For $U,V\subseteq X$ and $U',V'\subseteq Y$ we have
+
+$$
+N_{f\times g}(U\times U',V\times V')=N_f(U,V)\cap N_g(U',V'),
+$$
+
+because $(f\times g)^n(x,y)=(f^n(x),g^n(y))$. By {prf:ref}`prop-product-topology`(2) every nonempty open subset of $X\times Y$ contains a
+set $U\times U'$ with nonempty open sets $U\subseteq X$ and $U'\subseteq Y$. So it suffices to consider such sets.
+
+(1) If only finitely many numbers are missing in $N_f(U,V)$ and in $N_g(U',V')$, then only finitely many are missing in the intersection.
+Conversely the projections of $X\times Y$ to $X$ and to $Y$ are continuous ({prf:ref}`prop-product-continuity`(1)) and surjective, because
+$X$ and $Y$ are not empty. They commute with the maps, and we can apply {prf:ref}`prop-factors-of-mixing-systems`(1).
+
+(2) An infinite set of natural numbers meets every set in which only finitely many numbers are missing. The second claim follows from
+{prf:ref}`prop-late-visits-of-maps`.
+
+(3) If $f$ is topologically mixing, then so is $f\times f$ by (1), and it is topologically transitive by
+{prf:ref}`prop-mixing-implies-transitivity`(1). If $f\times f$ is topologically transitive, then so is $f$ by
+{prf:ref}`prop-rules-for-transitive-maps`(1), applied to a projection.
+
+(4) The map $\pi\times\pi$ is continuous ({prf:ref}`prop-product-continuity`(2)), and it satisfies
+$(\pi\times\pi)\circ(f\times f)=(g\times g)\circ(\pi\times\pi)$. Its image is dense in $Y\times Y$, because it meets every set $U\times V$
+with nonempty open sets $U,V\subseteq Y$. So the claim is {prf:ref}`prop-rules-for-transitive-maps`(1) for $\pi\times\pi$.
+:::
+
+(sec-weakly-mixing-maps)=
+## Weakly mixing maps
+
+If $f\times f$ is topologically transitive, then one time serves two pairs of open sets. The commutation of $f$ with its iterates allows one
+to replace two pairs by one, and so one time serves any finite number of pairs.
+
+:::{prf:theorem} Weakly mixing maps
+:label: thm-weakly-mixing-maps
+
+Let $f\colon X\to X$ be a continuous and weakly mixing map of a topological space $X$.
+
+1. Let $r\geq1$, and let $U_1,\dots,U_r$ and $V_1,\dots,V_r$ be nonempty open subsets of $X$. Then there are nonempty open sets
+   $A,B\subseteq X$ with $N_f(A,B)\subseteq N_f(U_i,V_i)$ for $1\leq i\leq r$. In particular the map $f\times\dots\times f$ of $X^r$ into
+   itself is topologically transitive for every $r\geq1$.
+1. Let $X$ be a Hausdorff space. Then $N_f(U,V)$ contains arbitrarily long intervals for all nonempty open sets $U,V\subseteq X$, and the
+   map $f^k$ is weakly mixing for every $k\geq1$.
+:::
+
+:::{prf:proof}
+(1) For $r=1$ we take $A=U_1$ and $B=V_1$. Let $r=2$. Since $f\times f$ is topologically transitive, there is $n\in\mathbb{N}$ with
+$f^n(U_1)\cap U_2\neq\emptyset$ and $f^n(V_1)\cap V_2\neq\emptyset$. The sets $A=U_1\cap f^{-n}(U_2)$ and $B=V_1\cap f^{-n}(V_2)$ are open
+and not empty. Let $l\in N_f(A,B)$, and let $x\in A$ with $f^l(x)\in B$. Then $x\in U_1$ and $f^l(x)\in V_1$. Moreover $f^n(x)\in U_2$ and
+$f^l(f^n(x))=f^n(f^l(x))\in V_2$. So $l$ belongs to $N_f(U_1,V_1)$ and to $N_f(U_2,V_2)$. If $r\geq3$ and $A'$ and $B'$ are sets for the
+first $r-1$ pairs, then the sets for the two pairs $A',B'$ and $U_r,V_r$ have the required property.
+
+The set $N_f(A,B)$ is not empty, since $f$ is topologically transitive by {prf:ref}`prop-products-of-mixing-maps`(3). Every nonempty open
+subset of $X^r$ contains a product of nonempty open subsets of $X$ ({prf:ref}`prop-product-topology`(2)). Hence the map
+$f\times\dots\times f$ is topologically transitive.
+
+(2) The map $f$ is topologically transitive by {prf:ref}`prop-products-of-mixing-maps`(3), and so the set $N_f(U,V)$ is infinite for all
+nonempty open sets $U$ and $V$ by {prf:ref}`prop-late-visits-of-maps`. In particular $f^{-j}(V)\neq\emptyset$ for all $j\in\mathbb{N}$,
+because $f^n(X)$ meets $V$ for some $n\geq j$. Let $U$ and $V$ be nonempty open sets, and let $l\in\mathbb{N}$. By (1) there are nonempty
+open sets $A$ and $B$ with $N_f(A,B)\subseteq N_f(U,f^{-j}(V))$ for $0\leq j\leq l$. Let $n\in N_f(A,B)$. For $0\leq j\leq l$ there is
+$x\in U$ with $f^n(x)\in f^{-j}(V)$, and so $n+j\in N_f(U,V)$. Therefore $N_f(U,V)$ contains the numbers $n,n+1,\dots,n+l$.
+
+Let $k\geq1$, and let $U,U',V,V'\subseteq X$ be nonempty open sets. By (1) there are nonempty open sets $A$ and $B$ with
+$N_f(A,B)\subseteq N_f(U,V)\cap N_f(U',V')$. The set $N_f(A,B)$ contains $k$ consecutive numbers, and one of them is a multiple $kn$ of $k$.
+Then $(f^k)^n(U)$ meets $V$, and $(f^k)^n(U')$ meets $V'$. So $f^k\times f^k$ is topologically transitive.
+:::
+
+In (2) the hypothesis that $X$ is a Hausdorff space cannot be omitted. For the constant map $f$ in
+{prf:ref}`ex-topologically-transitive-maps`(7) all nonempty open subsets of $X$ contain the point $a$. So $f$ is weakly mixing, but
+$N_f(\{a\},\{a\})=\{0\}$.
+
+(sec-iterates-and-time-maps)=
+## Iterates and time maps
+
+A transitive map can have iterates that are not transitive. For mixing this does not happen, and conversely one mixing iterate suffices.
+
+:::{prf:theorem} Iterates of mixing maps
+:label: thm-iterates-of-mixing-maps
+
+Let $f\colon X\to X$ be a map of a topological space $X$, and let $k\geq1$.
+
+1. If $f$ is topologically mixing, then so is $f^k$.
+1. Let $f$ be continuous, or let $f$ be an open map. If $f^k$ is topologically mixing, then so is $f$.
+:::
+
+:::{prf:proof}
+Let $U,V\subseteq X$ be nonempty open sets.
+
+(1) If $f^n(U)\cap V\neq\emptyset$ for all $n\geq m$, then $(f^k)^n(U)=f^{kn}(U)$ meets $V$ for all $n\geq m$.
+
+(2) Suppose first that $f$ is continuous. Let $0\leq r<k$. Since $f^k$ is topologically mixing, there are $n\geq1$ and $x\in X$ with
+$f^{kn}(x)\in V$. Then $f^{kn-r}(x)\in f^{-r}(V)$, and so the open set $f^{-r}(V)$ is not empty. Hence there is $m$ such that $f^{kq}(U)$
+meets $f^{-r}(V)$ for all $q\geq m$ and all $r$ with $0\leq r<k$. Let $n\geq km$. We write $n=kq+r$ with $0\leq r<k$. Then $q\geq m$, and
+there is $x\in U$ with $f^{kq}(x)\in f^{-r}(V)$, that is, $f^n(x)\in V$.
+
+Now suppose that $f$ is an open map. The sets $f^r(U)$ with $0\leq r<k$ are open and not empty. So there is $m$ such that
+$f^{kq}(f^r(U))=f^{kq+r}(U)$ meets $V$ for all $q\geq m$ and all these $r$. Hence $f^n(U)$ meets $V$ for all $n\geq km$.
+:::
+
+Without a hypothesis on $f$ the second part is false ({prf:ref}`ex-topologically-mixing-maps`(7)).
+
+:::{prf:theorem} Mixing flows and their time maps
+:label: thm-mixing-flows-and-time-maps
+
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, and let $t>0$. Then $\varphi$ is topologically mixing if and only if the
+time map $\varphi_t$ is topologically mixing.
+:::
+
+:::{prf:proof}
+Let $U,V\subseteq X$ be nonempty open sets. If $\varphi_{t'}(U)\cap V\neq\emptyset$ for all $t'\geq s$, then
+$(\varphi_t)^n(U)=\varphi_{nt}(U)$ ({prf:ref}`prop-time-maps`(1)) meets $V$ for all $n\in\mathbb{N}$ with $nt\geq s$.
+
+Conversely let $\varphi_t$ be topologically mixing, and let $v\in V$. Let $r\in[0,t]$, and let $w=\varphi_{-r}(v)$. The map
+$(r',x)\mapsto\varphi_{r'}(x)$ is continuous and carries $(r,w)$ to $v$. So there are an open interval $I_r$ that contains $r$ and an open
+neighbourhood $W_r$ of $w$ with $\varphi_{r'}(W_r)\subseteq V$ for all $r'\in I_r$. The compact interval $[0,t]$ is covered by finitely many
+intervals $I_{r_1},\dots,I_{r_k}$. Since $\varphi_t$ is topologically mixing, there is $m\in\mathbb{N}$ such that $\varphi_{nt}(U)$ meets
+$W_{r_i}$ for all $n\geq m$ and $1\leq i\leq k$. Let $s\geq mt$. We write $s=nt+r'$ with $n\in\mathbb{N}$ and $0\leq r'<t$. Then $n\geq m$,
+and $r'\in I_{r_i}$ for some $i$. There is $x\in U$ with $\varphi_{nt}(x)\in W_{r_i}$. It follows that
+$\varphi_s(x)=\varphi_{r'}(\varphi_{nt}(x))\in V$. Hence $\varphi_s(U)\cap V\neq\emptyset$ for all $s\geq mt$.
+:::
+
+The theorem also holds for semiflows, with nearly the same proof. In the second part one needs for every $r\in[0,t]$ a point $w$ with
+$\varphi_r(w)\in V$. If $\varphi_t$ is topologically mixing, then there are $n\geq1$ and $x\in X$ with $\varphi_{nt}(x)\in V$, and
+$w=\varphi_{nt-r}(x)$ is such a point.
+
+(sec-common-times-for-transitions)=
+## Common times
+
+By definition the time after which the images of $U$ meet $V$ depends on $U$ and $V$. On a totally bounded set it depends only on the size
+of the sets.
+
+:::{prf:proposition} Common times for transitions
+:label: prop-common-times-for-transitions
+
+Let $(X,d)$ be a pseudometric space, let $f\colon X\to X$ be a topologically mixing map, let $K,L\subseteq X$ be totally bounded, and let
+$\varepsilon>0$. Then there is $m\in\mathbb{N}$ such that for all $n\geq m$, $x\in K$, and $z\in L$ there is $y\in X$ with
+
+$$
+d(y,x)<\varepsilon\qquad\text{and}\qquad d(f^n(y),z)<\varepsilon .
+$$
+
+If $X$ is compact, this holds for $K=L=X$.
+:::
+
+:::{prf:proof}
+There are points $x_1,\dots,x_p$ and $z_1,\dots,z_q$ of $X$ such that the balls $B(x_i,\frac\varepsilon2)$ cover $K$ and the balls
+$B(z_j,\frac\varepsilon2)$ cover $L$. Since $f$ is topologically mixing, there is $m$ such that $f^n(B(x_i,\frac\varepsilon2))$ meets
+$B(z_j,\frac\varepsilon2)$ for all $n\geq m$, $1\leq i\leq p$, and $1\leq j\leq q$. Let $n\geq m$, $x\in K$, and $z\in L$. There are $i$ and
+$j$ with $d(x,x_i)<\frac\varepsilon2$ and $d(z,z_j)<\frac\varepsilon2$, and there is $y\in B(x_i,\frac\varepsilon2)$ with
+$f^n(y)\in B(z_j,\frac\varepsilon2)$. The claim follows from the triangle inequality. Compact spaces are totally bounded by
+{prf:ref}`prop-totally-bounded-sets`(3).
+:::
+
+(sec-criteria-for-mixing)=
+## Criteria and examples
+
+:::{prf:proposition} Topologically exact maps
+:label: prop-topologically-exact-maps
+
+Let $f\colon X\to X$ be a map of a topological space such that for every nonempty open set $U\subseteq X$ there is $n\geq1$ with $f^n(U)=X$.
+Then $f$ is topologically mixing.
+:::
+
+:::{prf:proof}
+Let $U,V\subseteq X$ be nonempty open sets, and let $n\geq1$ with $f^n(U)=X$. Then $X=f(f^{n-1}(U))$, and so $f$ is surjective. Hence
+$f^l(U)=f^{l-n}(X)=X$ meets $V$ for all $l\geq n$.
+:::
+
+A map with the property in {prf:ref}`prop-topologically-exact-maps` is called *topologically exact*.
+
+:::{prf:proposition} Isometric maps
+:label: prop-isometric-maps-are-not-weakly-mixing
+
+Let $(X,d)$ be a metric space with at least two points, and let $f\colon X\to X$ be an isometric map. Then $f$ is not weakly mixing, and so
+it is not topologically mixing.
+:::
+
+:::{prf:proof}
+Let $a$ and $b$ be two different points of $X$, and let $\delta=\frac14d(a,b)$. If $x,y\in B(a,\delta)$, then
+$d(f^n(x),f^n(y))=d(x,y)<2\delta$ for all $n\in\mathbb{N}$. If $x'\in B(a,\delta)$ and $y'\in B(b,\delta)$, then
+$d(x',y')>4\delta-2\delta=2\delta$. So $(f\times f)^n$ does not carry any point of the open set $B(a,\delta)\times B(a,\delta)$ into the
+open set $B(a,\delta)\times B(b,\delta)$, and $f$ is not weakly mixing. The second claim follows from
+{prf:ref}`prop-products-of-mixing-maps`(3).
+:::
+
+:::{prf:example} Topologically mixing maps
+:label: ex-topologically-mixing-maps
+
+1. For every integer $q$ with $|q|\geq2$ the map $u\mapsto qu$ of the circle $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ into itself is topologically
+   exact, and so it is topologically mixing.
+1. Let $A$ be a nonempty topological space. The shift $\sigma(x)_i=x_{i+1}$ on $A^{\mathbb{N}}$ is topologically exact, and the shift
+   $\sigma(x)_i=x_{i+1}$ on $A^{\mathbb{Z}}$ is topologically mixing.
+1. Let $X$ be a Hausdorff space with at least two points. The identity of $X$ is not topologically mixing. More generally a map
+   $f\colon X\to X$ with $f^k=\mathrm{id}$ for some $k\geq1$ and a flow $\varphi$ of $\mathbb{R}$ on $X$ with $\varphi_t=\mathrm{id}$ for
+   some $t>0$ are not topologically mixing. In particular the flow $\varphi_t(z)=e^{it}z$ of $\mathbb{R}$ on the circle
+   $\{z\in\mathbb{C}:|z|=1\}$ is topologically transitive, but not topologically mixing.
+1. Let $\theta\in\mathbb{R}$ be irrational. The rotation $u\mapsto u+\pi_1(\theta)$ of $\mathbb{T}$ is minimal and topologically transitive,
+   but not weakly mixing.
+1. Let $P$ be a set of positive integers, and let $X_P$ be the subspace of $\{0,1\}^{\mathbb{N}}$ that consists of the sequences $x$ such
+   that $j-i\in P$ for all $i<j$ with $x_i=x_j=1$. The map $\sigma(x)_i=x_{i+1}$ of $X_P$ into itself is a continuous map of a compact
+   metrizable space. It is topologically mixing if and only if only finitely many positive integers do not belong to $P$. It is weakly
+   mixing if and only if $P$ contains arbitrarily long intervals.
+1. If $P$ is the set of the positive integers that are not powers of $2$, then the map $\sigma$ in (5) is weakly mixing, but not
+   topologically mixing.
+1. Let $A=\pi_1(\mathbb{Q})\subseteq\mathbb{T}$, let $B$ be a countably infinite set of points $\pi_1(s)$ with irrational $s\in(0,\frac12)$,
+   let $b\colon A\to B$ be a bijection, and let $X$ be the subspace $A\cup B$ of $\mathbb{T}$. We define $f\colon X\to X$ by $f(a)=b(a)$ and
+   $f(b(a))=2a$ for $a\in A$. Then $f^2$ is topologically mixing, but $f$ is not.
+:::
+
+:::{prf:proof}
+(1) Let $U\subseteq\mathbb{T}$ be a nonempty open set. Its preimage in $\mathbb{R}$ is open and contains an interval $(\alpha,\beta)$ with
+$\alpha<\beta$. Let $n\geq1$ with $|q|^n(\beta-\alpha)>1$. The $n$th iterate of the map is $u\mapsto q^nu$, and it maps $U$ onto a set that
+contains the image of an interval of length greater than $1$ under $\pi_1$, that is, onto $\mathbb{T}$.
+
+(2) Let $U$ and $V$ be nonempty open sets. By {prf:ref}`prop-product-topology`(2) there is $k\in\mathbb{N}$ such that $U$ contains a
+nonempty set that is defined by conditions $x_i\in U_i$ with open sets $U_i\subseteq A$ for finitely many $i$ with $|i|\leq k$, and such
+that $V$ contains a nonempty set that is defined by conditions $x_i\in V_i$ for finitely many $i$ with $|i|\leq k$. In the space
+$A^{\mathbb{N}}$ every sequence $y$ is the image under $\sigma^{k+1}$ of a sequence $x\in U$. We choose $x_i$ for $i\leq k$ according to the
+conditions and put $x_{k+1+i}=y_i$ for $i\in\mathbb{N}$. So $\sigma^{k+1}(U)=A^{\mathbb{N}}$. In the space $A^{\mathbb{Z}}$ let $n>2k$. The
+conditions $x_i\in U_i$ and $x_{n+i}\in V_i$ concern different members of the sequence $x$, and so there is a point $x\in U$ with
+$\sigma^n(x)\in V$.
+
+(3) The identity of $X$ is not topologically transitive by {prf:ref}`ex-topologically-transitive-maps`(1), and so it is not topologically
+mixing by {prf:ref}`prop-mixing-implies-transitivity`(1). If $f$ is topologically mixing, then so is $f^k$ by
+{prf:ref}`thm-iterates-of-mixing-maps`(1), and if $\varphi$ is topologically mixing, then so is $\varphi_t$ by
+{prf:ref}`thm-mixing-flows-and-time-maps`. The flow $\varphi_t(z)=e^{it}z$ is topologically transitive by
+{prf:ref}`ex-topologically-transitive-maps`(3), and $\varphi_{2\pi}=\mathrm{id}$.
+
+(4) The first claim is {prf:ref}`ex-topologically-transitive-maps`(2). The rotation is an isometric map for the metric of
+{prf:ref}`prop-circle-metric`, and so it is not weakly mixing by {prf:ref}`prop-isometric-maps-are-not-weakly-mixing`.
+
+(5) The product $\{0,1\}^{\mathbb{N}}$ of discrete spaces is a compact Hausdorff space with a countable base ({prf:ref}`thm-tychonoff`,
+{prf:ref}`prop-hausdorff-permanence`, and {prf:ref}`prop-second-countable`). The conditions $x_i=x_j=1$ for given $i$ and $j$ define an open
+set. So $X_P$ is closed, and it is compact and metrizable by {prf:ref}`thm-compact-metrizable`(1). We have $\sigma(X_P)\subseteq X_P$, and
+$\sigma$ is continuous. For the nonempty open set $U_0=\{x\in X_P:x_0=1\}$ we have
+
+$$
+N_\sigma(U_0,U_0)=\{0\}\cup P .
+$$
+
+Indeed, if $x_0=1$ and $x_n=\sigma^n(x)_0=1$ with $n\geq1$, then $n\in P$, and if $n\in P$, then the sequence that has the value $1$ exactly
+at $0$ and $n$ belongs to $X_P$. If $\sigma$ is topologically mixing, then only finitely many numbers are missing in this set. If $\sigma$
+is weakly mixing, then the set contains arbitrarily long intervals by {prf:ref}`thm-weakly-mixing-maps`(2), and then so does $P$.
+
+For the converse let $U$ and $V$ be nonempty open subsets of $X_P$. There are points $x\in U$ and $y\in V$ and an integer $l\geq1$ such that
+$U$ contains all points of $X_P$ that agree with $x$ at the places $0,\dots,l-1$ and $V$ contains all points of $X_P$ that agree with $y$ at
+these places. Let $n$ be an integer such that the $2l-1$ integers $n-l+1,\dots,n+l-1$ belong to $P$. Then $n\geq l$. Let $z$ be the sequence
+with $z_i=x_i$ and $z_{n+i}=y_i$ for $0\leq i<l$ and with the value $0$ at all other places. Let $i<j$ with $z_i=z_j=1$. If both places are
+smaller than $l$ or both are at least $n$, then $j-i\in P$, because $x$ and $y$ belong to $X_P$. Otherwise $i<l$ and $n\leq j<n+l$, and so
+$n-l+1\leq j-i\leq n+l-1$ and $j-i\in P$. Hence $z\in X_P$, and so $z\in U$ and $\sigma^n(z)\in V$. We have shown that $n\in N_\sigma(U,V)$
+for every integer $n$ with $\{n-l+1,\dots,n+l-1\}\subseteq P$, and here $l$ can be replaced by any greater number. If only finitely many
+positive integers do not belong to $P$, then all large $n$ have this property, and $\sigma$ is topologically mixing. If $P$ contains
+arbitrarily long intervals and $U'$ and $V'$ are two further nonempty open sets, then we choose $l$ for both pairs, and there is a number
+$n$ in $N_\sigma(U,V)\cap N_\sigma(U',V')$. So $\sigma$ is weakly mixing.
+
+(6) The numbers $2^k+1,\dots,2^{k+1}-1$ belong to $P$ for every $k\geq1$, and infinitely many positive integers do not belong to $P$.
+
+(7) Let $U$ and $V$ be nonempty open subsets of $X$. There are nonempty open sets $U',V'\subseteq\mathbb{T}$ with $U=U'\cap X$ and
+$V=V'\cap X$. The points of $A$ are dense in $\mathbb{T}$, and so there is a point $a\in A\cap V'$. By (1) with $q=2$ there is $m$ such that
+for every $n\geq m$ there is $u\in U'$ with $2^nu=a$. The set $A$ consists of the elements of finite order of $\mathbb{T}$
+({prf:ref}`prop-circle-torsion`(1)). Since $a$ has finite order, so does $u$, and hence $u\in A\cap U'\subseteq U$. By definition
+$f^2(u')=2u'$ for $u'\in A$, and so $f^{2n}(u)=a\in V$. Therefore $f^2$ is topologically mixing. Now let $U=V$ be the set of the points of
+$X$ in $\pi_1((\frac12,1))$. It is open and not empty, and it is contained in $A$. For $n\in\mathbb{N}$ and $u\in U$ we have
+$f^{2n+1}(u)=b(2^nu)\in B$, and $B$ does not meet $U$. So $f^{2n+1}(U)\cap U=\emptyset$ for all $n\in\mathbb{N}$, and $f$ is not
+topologically mixing.
+:::
+
+% history
+
+In 1936 Hedlund considered the geodesic flow of a surface of constant negative curvature. The article calls this flow asymptotically
+transitive if for any two open sets $N$ and $N^*$ the images of $N$ meet $N^*$ at all sufficiently late times, and proves that it has this
+property if the Fuchsian group that defines the surface is of the first kind (Definition 3.1 and Theorem 3.1, p. 539 of
+{cite}`Hedlund1936`). This is topological mixing. Hedlund's survey of 1939 considers flows with an invariant measure on complete separable
+metric spaces. It calls such a flow permanently regionally transitive if the condition holds for all times $t$ of sufficiently large
+absolute value, and gives a flow on the torus that is metrically transitive but does not have this property (pp. 243–244 of
+{cite}`Hedlund1939`). In their book of 1955 Gottschalk and Hedlund call an action of a topological group on a topological space mixing, or
+regionally mixing, if for any two nonempty open sets $U$ and $V$ the images of $U$ meet $V$ for all times outside a compact set (9.02, p. 73
+of {cite}`GottschalkHedlund1955`). The book remarks that the shift on the sequences indexed by the integers with finitely many symbols is
+mixing (12.24, p. 105 of {cite}`GottschalkHedlund1955`).
+
+Furstenberg introduced weak mixing for continuous maps of compact metric spaces in 1967, by analogy with measure-preserving maps. The
+topologically transitive maps are called ergodic there, and a map $f$ is weakly mixing if $f\times f$ is ergodic. The article proves that
+then all products $f\times\dots\times f$ are ergodic, with the inclusion between sets of transition times that is used in the proof of
+{prf:ref}`thm-weakly-mixing-maps`(1) (Proposition II.3, p. 26 of {cite}`Furstenberg1967`).
+
+The maps in {prf:ref}`ex-topologically-mixing-maps`(5) are called spacing shifts. According to Kwietniak (Section 1 of
+{cite}`Kwietniak2013`) they were introduced by Lau and Zame, whose article {cite:p}`LauZame1972` we have not seen. The criterion for weak
+mixing in this example is recalled in Kwietniak's article (Section 3 of {cite}`Kwietniak2013`), which we cite in the version on arXiv.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti. The files are in the folder `TauCeti/Dynamics` and are by the Tau Ceti contributors.
+The definition for maps and the first examples are in `TopologicalMixing.lean`, the statements on factors and iterates in
+`TopologicalMixing/Iterate.lean`, the common times for transitions in `TopologicalMixing/Transitions.lean`, and mixing flows and their time
+maps in `Flow/TopologicalMixing.lean`. The existence of the intervals $I_r$ and the sets $W_r$ in the proof of
+{prf:ref}`thm-mixing-flows-and-time-maps` is a statement of its own in `Flow/Basic.lean`. The flow on the circle in
+{prf:ref}`ex-topologically-mixing-maps`(3) is treated in the folder `TauCeti/Examples/Dynamics/Flow`. Weak mixing and products of mixing
+maps have no links.
