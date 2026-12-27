@@ -22,14 +22,13 @@ operations on flows, such as restriction and reversal ({prf:ref}`def-operations-
 spaces ({prf:ref}`prop-uniform-convergence-of-time-maps`); the flows of $\mathbb{N}$ and $\mathbb{Z}$ ({prf:ref}`prop-discrete-time-flows`)
 and of connected monoids ({prf:ref}`prop-flows-of-connected-monoids`); examples ({prf:ref}`ex-topological-flows`); the invariant sets and
 the orbits after a change of time ({prf:ref}`prop-invariance-and-change-of-time`); the rules for semiconjugacies
-({prf:ref}`prop-semiconjugacies-of-flows`) and their effect on orbits and on convergence ({prf:ref}`prop-orbits-under-semiconjugacies` and
-{prf:ref}`prop-convergence-of-trajectories-under-inducing-maps`); consequences of compactness for the times at which points and open sets
-are reached ({prf:ref}`lem-points-joined-by-compact-times`, {prf:ref}`prop-divergence-of-times`, and {prf:ref}`prop-uniform-hitting-time`);
-homotopies along trajectories ({prf:ref}`prop-homotopy-along-trajectories` and
-{prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`); the properness of flows with a time coordinate
-({prf:ref}`prop-flows-with-a-time-coordinate-are-proper`); the time skew map ({prf:ref}`prop-time-skew-map`); and integrals and time
-averages along orbits ({prf:ref}`prop-phase-shift-of-orbit-integrals` and {prf:ref}`cor-time-averages-along-an-orbit`). Limit sets are the
-subject of [](#sec-omega-limit-sets).
+({prf:ref}`prop-semiconjugacies-of-flows`) and their effect on orbits and invariant sets ({prf:ref}`prop-orbits-under-semiconjugacies`);
+consequences of compactness for the times at which points and open sets are reached ({prf:ref}`lem-points-joined-by-compact-times`,
+{prf:ref}`prop-divergence-of-times`, and {prf:ref}`prop-uniform-hitting-time`); homotopies along trajectories
+({prf:ref}`prop-homotopy-along-trajectories` and {prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`); the properness of flows
+with a time coordinate ({prf:ref}`prop-flows-with-a-time-coordinate-are-proper`); and integrals and time averages along orbits
+({prf:ref}`prop-phase-shift-of-orbit-integrals` and {prf:ref}`cor-time-averages-along-an-orbit`). Limit sets are the subject of Page
+{prf:ref}`sec-omega-limit-sets`.
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. A topological monoid ({prf:ref}`def-unit-topology`) whose elements are regarded as times is
 written additively, with the neutral element $0$, also if its addition is not commutative. The monoids $\mathbb{N}$ and $\mathbb{Z}$ carry
@@ -143,10 +142,7 @@ $(\varphi_s(x),\varphi_r(x))\in V$ for all $r\in U$ and $x\in X$.
 :::
 
 :::{prf:proof}
-The map $(r,x)\mapsto(\varphi_s(x),\varphi_r(x))$ from $T\times X$ to $X\times X$ is continuous, and it sends the points $(s,x)$ into the
-diagonal. The entourage $V$ is a neighbourhood of the diagonal ({prf:ref}`prop-uniform-topology`(3)). So the set of the pairs $(r,x)$ with
-$(\varphi_s(x),\varphi_r(x))\in V$ is a neighbourhood of $\{s\}\times X$. By the tube lemma ({prf:ref}`thm-tube-lemma`) it contains
-$U\times X$ for a neighbourhood $U$ of $s$.
+This is {prf:ref}`prop-uniform-continuity-compact`(3) for the continuous map $\varphi\colon T\times X\to X$ and the point $s$ of $T$.
 :::
 
 :::{prf:example} Flows and semiflows
@@ -346,10 +342,7 @@ Let $f\colon X\to X$ be a map of a set $X$, and let $x\in X$.
    - (a) the forward orbit $O^+_f(x)$ is finite;
    - (b) there are integers $0\leq m<n$ with $f^m(x)=f^n(x)$;
    - (c) $f^m(x)$ is a periodic point of $f$ for some $m\in\mathbb{N}$.
-1. If $O^+_f(x)$ is finite and $N$ is the number of its points, then the points $x,f(x),\dots,f^{N-1}(x)$ are distinct, and
-   $O^+_f(x)=\{x,f(x),\dots,f^{N-1}(x)\}$.
-1. Let $y\in X$ be a point with $y\in O^+_f(z)$ for all $z\in X$, and let $d(z)$ be the least $n\in\mathbb{N}$ with $f^n(z)=y$. Then
-   $d(f(z))=d(z)-1$ for all $z\in X$ with $z\neq y$.
+1. If $O^+_f(x)$ is finite and $N$ is the number of its points, then $O^+_f(x)=\{x,f(x),\dots,f^{N-1}(x)\}$.
 :::
 
 :::{prf:proof}
@@ -362,13 +355,10 @@ we get $f^k(x)=f^{k-m-p}(f^{m+p}(x))=f^{k-p}(x)$. By induction every point of th
 (3) Since the orbit is finite, there is a greatest integer $n\geq1$ such that the points $f^k(x)$ with $0\leq k<n$ are distinct. Then
 $f^n(x)=f^m(x)$ for some $m<n$. By the argument in (2), with $p=n-m$, every point of the forward orbit is one of the points $f^k(x)$ with
 $k<n$. So the forward orbit has exactly $n$ points, and $n=N$.
-
-(4) We have $d(z)\geq1$, since $z\neq y$. The equation $f^{d(z)-1}(f(z))=y$ gives $d(f(z))\leq d(z)-1$, and the equation
-$f^{d(f(z))+1}(z)=f^{d(f(z))}(f(z))=y$ gives $d(z)\leq d(f(z))+1$.
 :::
 
-A point with a finite forward orbit is also called *preperiodic*, or eventually periodic. By (3) every point of a finite forward orbit with
-$N$ points is reached after fewer than $N$ steps.
+The points $x,f(x),\dots,f^{N-1}(x)$ in (3) are distinct, since the set that they form has $N$ elements. A point with a finite forward orbit
+is also called *preperiodic*, or eventually periodic.
 
 (sec-flow-semiconjugacies)=
 ## Semiconjugacies
@@ -435,22 +425,6 @@ Let $\pi\colon X\to Y$ be an equivariant map from a flow $\varphi$ of a topologi
 $\pi(\varphi_t(x))=\psi_t(\pi(x))\in B$.
 
 (3) This is {prf:ref}`prop-time-maps`(2), together with (1) and (2).
-:::
-
-:::{prf:proposition} Convergence of trajectories under inducing maps
-:label: prop-convergence-of-trajectories-under-inducing-maps
-
-Let $\pi\colon X\to Y$ be an inducing map that is equivariant from a flow $\varphi$ of a topological monoid $T$ on $X$ to a flow $\psi$ of
-$T$ on $Y$, for instance a conjugacy or the inclusion of an invariant subspace. Let $\mathcal{F}$ be a filter on $T$, and let $x,y\in X$.
-Then $\varphi_t(y)$ tends to $x$ as $t$ tends along $\mathcal{F}$ if and only if $\psi_t(\pi(y))$ tends to $\pi(x)$ as $t$ tends along
-$\mathcal{F}$.
-:::
-
-:::{prf:proof}
-By {prf:ref}`prop-embeddings`(1) the sets $\pi^{-1}(W)$, where $W$ runs through the neighbourhoods of $\pi(x)$, are neighbourhoods of $x$,
-and every neighbourhood of $x$ contains one of them. The set of the times $t$ with $\varphi_t(y)\in\pi^{-1}(W)$ is the set of the times $t$
-with $\psi_t(\pi(y))\in W$. So all these sets belong to $\mathcal{F}$ if and only if $\varphi_t(y)$ tends to $x$, and if and only if
-$\psi_t(\pi(y))$ tends to $\pi(x)$. Homeomorphisms and inclusions of subspaces are inducing by {prf:ref}`prop-embeddings`(3).
 :::
 
 (sec-flow-compactness)=
@@ -521,7 +495,8 @@ $$
 \varphi_{(1-u)\tau_0(y)+u\tau_1(y)}(p(y))\in Z\qquad\text{for all }y\in Y\text{ and }u\in[0,1].
 $$
 
-Then the maps $y\mapsto\varphi_{\tau_0(y)}(p(y))$ and $y\mapsto\varphi_{\tau_1(y)}(p(y))$ from $Y$ to $Z$ are continuous and homotopic.
+Then the maps $y\mapsto\varphi_{\tau_0(y)}(p(y))$ and $y\mapsto\varphi_{\tau_1(y)}(p(y))$ from $Y$ to $Z$, which are continuous, are
+homotopic.
 :::
 
 :::{prf:proof}
@@ -583,23 +558,20 @@ $c(\varphi_t(x))=t+c(x)$ for all $t\in T$ and $x\in X$.
 :label: thm-time-coordinates
 
 Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, let $c\colon X\to\mathbb{R}$ be a time coordinate of $\varphi$, and let
-$S=\{x\in X:c(x)=0\}$.
-
-1. Every orbit of $\varphi$ meets $S$ in exactly one point.
-1. The map $\Phi\colon X\to\mathbb{R}\times S$ with $\Phi(x)=\big(c(x),\varphi_{-c(x)}(x)\big)$ is a conjugacy from $\varphi$ to the
-   translation flow on $\mathbb{R}\times S$. Its inverse is $(s,y)\mapsto\varphi_s(y)$.
+$S=\{x\in X:c(x)=0\}$. Then the map $\Phi\colon X\to\mathbb{R}\times S$ with $\Phi(x)=\big(c(x),\varphi_{-c(x)}(x)\big)$ is a conjugacy from
+$\varphi$ to the translation flow on $\mathbb{R}\times S$, and its inverse is $(s,y)\mapsto\varphi_s(y)$.
 :::
 
 :::{prf:proof}
-(1) For $x\in X$ and $t\in\mathbb{R}$ we have $c(\varphi_t(x))=t+c(x)$. This is $0$ if and only if $t=-c(x)$. So the orbit of $x$ meets $S$
-in the point $\varphi_{-c(x)}(x)$ and in no other point.
-
-(2) By (1) the second component of $\Phi(x)$ belongs to $S$. The maps $\Phi$ and $\Psi(s,y)=\varphi_s(y)$ are continuous, because $c$ and
-$\varphi$ are. For $x\in X$ we have $\Psi(\Phi(x))=\varphi_{c(x)}(\varphi_{-c(x)}(x))=x$. For $s\in\mathbb{R}$ and $y\in S$ we have
-$c(\varphi_s(y))=s+c(y)=s$, and so $\Phi(\Psi(s,y))=(s,\varphi_{-s}(\varphi_s(y)))=(s,y)$. Hence $\Phi$ is a homeomorphism with the inverse
-$\Psi$. Since $\Psi(t+s,y)=\varphi_t(\Psi(s,y))$, the map $\Psi$ is equivariant from the translation flow to $\varphi$. So $\Phi$ is a
-conjugacy.
+For $x\in X$ we have $c(\varphi_{-c(x)}(x))=-c(x)+c(x)=0$. So the second component of $\Phi(x)$ belongs to $S$. The maps $\Phi$ and
+$\Psi(s,y)=\varphi_s(y)$ are continuous, because $c$ and $\varphi$ are. For $x\in X$ we have
+$\Psi(\Phi(x))=\varphi_{c(x)}(\varphi_{-c(x)}(x))=x$. For $s\in\mathbb{R}$ and $y\in S$ we have $c(\varphi_s(y))=s+c(y)=s$, and so
+$\Phi(\Psi(s,y))=(s,\varphi_{-s}(\varphi_s(y)))=(s,y)$. Hence $\Phi$ is a homeomorphism with the inverse $\Psi$. Since
+$\Psi(t+s,y)=\varphi_t(\Psi(s,y))$, the map $\Psi$ is equivariant from the translation flow to $\varphi$. So $\Phi$ is a conjugacy.
 :::
+
+So every orbit of $\varphi$ meets $S$ in exactly one point: for $x\in X$ and $t\in\mathbb{R}$ we have $c(\varphi_t(x))=t+c(x)$, and this is
+$0$ if and only if $t=-c(x)$. The common point of $S$ and the orbit of $x$ is the second component of $\Phi(x)$.
 
 :::{prf:corollary} Parallelisable flows
 :label: cor-parallelisable-flows
@@ -640,37 +612,6 @@ translation flow in {prf:ref}`ex-topological-flows`(2) the identity map is a tim
 $E\setminus\{0\}$, where $E$ is a real normed space, has the time coordinate $c(x)=-\log\|x\|$, and $S$ is the unit sphere. So
 $E\setminus\{0\}$ is homeomorphic to the product of $\mathbb{R}$ and the unit sphere. The flow on the circle in
 {prf:ref}`ex-topological-flows`(4) has no time coordinate, since $\varphi_{2\pi}(z)=z$, whereas $2\pi+c(z)\neq c(z)$.
-
-The product of the translation flow of a group on itself and an arbitrary flow is always parallelisable. The conjugacy is explicit.
-
-:::{prf:proposition} Time skew map
-:label: prop-time-skew-map
-
-Let $\varphi$ be a flow of a topological group $T$, written additively, on a topological space $X$, and let
-$\Theta\colon T\times X\to T\times X$ be the map $\Theta(s,x)=(s,\varphi_s(x))$.
-
-1. The map $\Theta$ is a homeomorphism with the inverse $(s,x)\mapsto(s,\varphi_{-s}(x))$. It is a conjugacy from the translation flow on
-   $T\times X$, with the time maps $(s,x)\mapsto(t+s,x)$, to the flow with the time maps $(s,x)\mapsto(t+s,\varphi_t(x))$.
-1. If $T$ is commutative, then $\Theta(s,\varphi_t(x))=(s,\varphi_t(\varphi_s(x)))$ for all $s,t\in T$ and $x\in X$. So $\Theta$ commutes
-   with the maps $(s,x)\mapsto(s,\varphi_t(x))$.
-1. If $T$ is second countable, then $\Theta$ and $\Theta^{-1}$ are measurable for the product of the $\sigma$-algebras of the Borel sets of
-   $T$ and of $X$.
-:::
-
-:::{prf:proof}
-(1) Both maps are continuous, and they are inverse to each other. The second flow is the product of the translation flow of $T$ on itself
-and $\varphi$. The equation $\Theta(t+s,x)=(t+s,\varphi_t(\varphi_s(x)))$ says that $\Theta$ is equivariant.
-
-(2) We have $\varphi_s\circ\varphi_t=\varphi_t\circ\varphi_s$ by {prf:ref}`prop-time-maps`(2).
-
-(3) Let $\mathcal{B}(T)$, $\mathcal{B}(X)$, and $\mathcal{B}(T\times X)$ be the $\sigma$-algebras of the Borel sets. We show that
-$\mathcal{B}(T)\otimes\mathcal{B}(X)=\mathcal{B}(T\times X)$. The inclusion $\subseteq$ is {prf:ref}`prop-borel-sets-of-products`(1). Let
-$B_1,B_2,\dots$ be a base of the topology of $T$, and let $W\subseteq T\times X$ be open. For every $n$ let $V_n$ be the union of the open
-sets $V\subseteq X$ with $B_n\times V\subseteq W$. For every point $(s,x)\in W$ there are $n$ and an open set $V$ with
-$(s,x)\in B_n\times V\subseteq W$. So $W=\bigcup_nB_n\times V_n$ belongs to $\mathcal{B}(T)\otimes\mathcal{B}(X)$, and the inclusion
-$\supseteq$ follows. A homeomorphism of $T\times X$ and its inverse are measurable for $\mathcal{B}(T\times X)$, because the preimages of
-open sets are open ({prf:ref}`prop-induced-sigma-algebras`).
-:::
 
 (sec-flow-orbit-integrals)=
 ## Integrals along orbits
@@ -769,10 +710,10 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. Flows, in
 semiconjugacies, and factors are in `Mathlib/Dynamics/Flow.lean` (by Jean Lo). In the definition of a flow there the times form a set with a
 topology, an addition, and an element $0$, and the addition need not be associative or continuous. Orbits and semiconjugacies are defined
 for monoids of times. The files of Tau Ceti (by the Tau Ceti contributors) are in `TauCeti/Dynamics/Flow`: the rules for time maps, the
-statements on compact sets and on homotopies, products, and changes of time in `Basic.lean`, transported flows and the convergence under
-inducing maps in `Conjugacy.lean`, time coordinates in `TimeSlice.lean`, the time skew map in `TimeSkew.lean`, maximal invariant subsets in
-`OmegaLimit.lean`, integrals along orbits in `OrbitIntegral.lean`, and the translation flow in `ConstantVelocity.lean`. The forward orbits
-of a map of a set are in `TauCeti/Dynamics/ForwardOrbit.lean`, and the criterion for a finite forward orbit is in
-`TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`. Time coordinates and parallelisable flows have no names there: a time coordinate is given
-by its two properties. {prf:ref}`def-parallelisable-flow`, {prf:ref}`lem-points-joined-by-compact-times`,
-{prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`, and {prf:ref}`cor-time-averages-along-an-orbit` have no links.
+statements on compact sets and on homotopies, products, and changes of time in `Basic.lean`, transported flows in `Conjugacy.lean`, time
+coordinates in `TimeSlice.lean`, maximal invariant subsets in `OmegaLimit.lean`, integrals along orbits in `OrbitIntegral.lean`, and the
+translation flow in `ConstantVelocity.lean`. The forward orbits of a map of a set are in `TauCeti/Dynamics/ForwardOrbit.lean`, and the
+criterion for a finite forward orbit is in `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`. Time coordinates and parallelisable flows have
+no names there: a time coordinate is given by its two properties. {prf:ref}`def-parallelisable-flow`,
+{prf:ref}`lem-points-joined-by-compact-times`, {prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`, and
+{prf:ref}`cor-time-averages-along-an-orbit` have no links.

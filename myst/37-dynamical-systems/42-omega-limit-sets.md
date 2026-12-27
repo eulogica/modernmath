@@ -10,9 +10,11 @@ the circle is the centre. More generally, limit sets are defined for sets in the
 
 This page contains, as its main results, the properties of the omega-limit set of a trajectory of a flow of the real line or a semiflow on a
 Hausdorff space that stays in a compact set from some time on: this set is not empty, compact, connected, and invariant, and it attracts the
-trajectory ({prf:ref}`thm-limit-set-of-a-trajectory-in-a-compact-set`); the separate statements for limit sets of sets along filters, on
-compactness and attraction ({prf:ref}`thm-limit-sets-and-compactness`), on connectedness ({prf:ref}`thm-connected-limit-sets`), on
-continuous images ({prf:ref}`thm-continuous-images-of-limit-sets`), and on invariance ({prf:ref}`thm-invariance-of-limit-sets` and
+trajectory ({prf:ref}`thm-limit-set-of-a-trajectory-in-a-compact-set`); the convergence of such a trajectory to a rest point if its
+omega-limit set is contained in a totally disconnected set, for instance in a finite set
+({prf:ref}`cor-convergence-to-a-totally-disconnected-set`); the separate statements for limit sets of sets along filters, on compactness and
+attraction ({prf:ref}`thm-limit-sets-and-compactness`), on connectedness ({prf:ref}`thm-connected-limit-sets`), on continuous images
+({prf:ref}`thm-continuous-images-of-limit-sets`), and on invariance ({prf:ref}`thm-invariance-of-limit-sets` and
 {prf:ref}`thm-time-maps-on-limit-sets`); and the attraction to the maximal invariant subset of a compact set
 ({prf:ref}`thm-attraction-to-the-maximal-invariant-subset`).
 
@@ -427,6 +429,36 @@ are connected and every set of $\mathcal{F}$ contains one of them. So (1) and (3
 If $X$ is a metric space with the metric $d$, then (3) implies that $d(\varphi_t(x),\omega(x))\to0$ as $t\to\infty$, because for every
 $\varepsilon>0$ the set of the points $y\in X$ with $d(y,\omega(x))<\varepsilon$ is an open set that contains $\omega(x)$.
 
+Since its limit set is connected, a trajectory as in the theorem cannot oscillate between finitely many limit points. More generally it
+converges if its limit set is contained in a totally disconnected set.
+
+:::{prf:corollary} Convergence to a point of a totally disconnected set
+:label: cor-convergence-to-a-totally-disconnected-set
+
+Let $\varphi$ be a semiflow or a flow of $\mathbb{R}$ on a Hausdorff space $X$, let $x\in X$, and suppose that there are a compact set
+$K\subseteq X$ and a time $t_0\geq0$ with $\varphi_t(x)\in K$ for all $t\geq t_0$. If $\omega(x)$ is contained in a totally disconnected set
+$C\subseteq X$, for instance in a finite set, then $\varphi_t(x)$ tends to a point $p$ of $C$ as $t\to\infty$, and $p$ is a rest point of
+$\varphi$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-limit-set-of-a-trajectory-in-a-compact-set`(1) the set $\omega(x)$ is connected and not empty. As a connected subset of the
+totally disconnected set $C$ it consists of one point $p$. By {prf:ref}`prop-limit-set-of-a-convergent-trajectory`(2) the point
+$\varphi_t(x)$ tends to $p$ as $t\to\infty$. The filter of sections of the monoid of times is proper and translation invariant
+({prf:ref}`lem-translation-invariant-filters`(2)), and so $p$ is a rest point by {prf:ref}`prop-limits-of-trajectories-are-rest-points`. A
+finite subset of $X$ is a discrete subspace ({prf:ref}`prop-hausdorff-finite-sets`(1)), and so it is totally disconnected
+({prf:ref}`prop-totally-separated-spaces`).
+:::
+
+If $\varphi$ is a flow of $\mathbb{R}$, and if $\varphi_t(x)\in K$ for all $t\leq-t_0$ and $\alpha(x)\subseteq C$, then the corollary for
+the reversed flow, which has the same rest points ({prf:ref}`prop-invariance-and-change-of-time`(2)), says that $\varphi_t(x)$ tends to a
+rest point in $C$ as $t\to-\infty$. The corollary does not hold for flows of $\mathbb{N}$ and $\mathbb{Z}$: for the map $x\mapsto-x$ of
+$\mathbb{R}$ the limit set $\omega(1)=\{1,-1\}$ is finite, but the trajectory of $1$ does not converge ({prf:ref}`ex-omega-limit-sets`(4)).
+The convergence, without the claim on rest points, holds for every continuous map $u\colon[a,\infty)\to K$ with $a\in\mathbb{R}$ in the
+place of a trajectory if the cluster points of $u(t)$ as $t\to\infty$ lie in $C$. The proof is the same, with
+{prf:ref}`thm-limit-sets-and-compactness` and {prf:ref}`thm-connected-limit-sets` for the family of the maps $z\mapsto u(t)$, $t\geq a$, on
+a set $Z$ with one point.
+
 In a Hausdorff space all sets whose images stay in the same compact set $P$ from some time on are attracted by one invariant set, the
 maximal invariant subset of $P$.
 
@@ -678,9 +710,11 @@ compactness and attraction, and their invariance are in `Mathlib/Dynamics/OmegaL
 arbitrary families of maps, and only the statements on invariance and on the images of a set under time maps assume a flow. The
 connectedness of limit sets, the behaviour of time maps on them, the limits of trajectories, and the attraction to the maximal invariant
 subset are in `TauCeti/Dynamics/Flow/OmegaLimit.lean`, and the compactness of limit sets and the limit sets of convergent trajectories are
-in `TauCeti/Dynamics/OmegaLimit.lean` (both by the Tau Ceti contributors). The statement on continuous images is in
-`TauCeti/Topology/MapClusterPt.lean`, as a statement on the cluster points of a map. This statement and those on connectedness and on the
-time maps that map a limit set onto itself concern the limit set of a point, and so do the statements of Mathlib that give the description
-by sequences. Translation invariant filters have no name there: the condition is a hypothesis of the statements that use it.
-{prf:ref}`def-translation-invariant-filter`, {prf:ref}`prop-smallest-attracting-set`,
-{prf:ref}`prop-limit-set-of-a-forward-invariant-compact-set`, and {prf:ref}`prop-closure-of-a-forward-orbit` have no links.
+in `TauCeti/Dynamics/OmegaLimit.lean`. The convergence in {prf:ref}`cor-convergence-to-a-totally-disconnected-set` is in
+`TauCeti/Topology/OmegaLimit.lean`, for the maps of $\mathbb{R}$ that are continuous on a half-line, and the statement on continuous images
+is in `TauCeti/Topology/MapClusterPt.lean`, as a statement on the cluster points of a map. These files are by the Tau Ceti contributors. The
+statement on continuous images and those on connectedness and on the time maps that map a limit set onto itself concern the limit set of a
+point, and so do the statements of Mathlib that give the description by sequences. Translation invariant filters have no name there: the
+condition is a hypothesis of the statements that use it. {prf:ref}`def-translation-invariant-filter`,
+{prf:ref}`prop-smallest-attracting-set`, {prf:ref}`prop-limit-set-of-a-forward-invariant-compact-set`, and
+{prf:ref}`prop-closure-of-a-forward-orbit` have no links.
