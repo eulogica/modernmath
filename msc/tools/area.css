@@ -99,7 +99,7 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .sub .held>li{margin:0 0 6px}
 .area .sub .held>li>a{color:var(--ink);font-weight:600;text-decoration:none}
 .area .sub .held>li>a:hover{text-decoration:underline}
-.sub .pages,.sub .named{columns:2 18rem;column-gap:28px}
+.sub .named{columns:2 18rem;column-gap:28px}
 .sub .pages li,.sub .named li{break-inside:avoid;padding:2px 0;line-height:24px}
 .sub h4{font-size:14px;line-height:20px;font-weight:500;color:var(--mute);margin:4px 0 6px}
 .sub .empty{columns:2 18rem;column-gap:28px;font-size:14px;line-height:20px}
