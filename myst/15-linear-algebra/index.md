@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, and tensor, symmetric, exterior, and Clifford algebras."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, symmetric powers, orientations, and volume forms."
 ---
 
 (sec-about-linear-algebra)=
@@ -25,9 +25,13 @@ and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Fu
 this sub-area treat [tensor products of modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
 products of algebras](#sec-tensor-products-of-algebras); [direct limits and products of tensor products and
 the vanishing of tensors](#sec-vanishing-of-tensors); [linearly disjoint submodules and
-fields](#sec-linearly-disjoint-submodules); [tensor algebras and symmetric
-algebras](#sec-tensor-and-symmetric-algebras); [the exterior algebra and its relation with
-determinants](#sec-exterior-algebra); and [the Clifford algebras of quadratic
+fields](#sec-linearly-disjoint-submodules); [tensor products of finite families of modules, with
+multilinear maps](#sec-tensor-products-of-families); [tensor algebras and symmetric
+algebras](#sec-tensor-and-symmetric-algebras); [symmetric powers, symmetric tensors, and
+polarisation](#sec-symmetric-powers-of-modules); [the exterior algebra and its relation with
+determinants](#sec-exterior-algebra); [products of alternating
+maps](#sec-products-of-alternating-maps); [rays and orientations](#sec-rays-and-orientations);
+[volume forms and the Hodge star](#sec-volume-forms-and-the-hodge-star); and [the Clifford algebras of quadratic
 forms](#sec-clifford-algebras).
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
