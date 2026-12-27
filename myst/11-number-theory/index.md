@@ -1,5 +1,5 @@
 ---
-description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Minkowski's theorem on lattice points in convex sets, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, sets of very small doubling, Gauss sums, Dirichlet series, the Riemann zeta function, and Dirichlet's theorem on prime numbers in arithmetic progressions."
+description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Minkowski's theorem on lattice points in convex sets, dual lattices, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, sets of very small doubling, Gauss sums, Dirichlet series, the Riemann zeta function, and Dirichlet's theorem on prime numbers in arithmetic progressions."
 ---
 
 (sec-about-number-theory)=
@@ -35,7 +35,8 @@ in it. Permanent tags assigned in this area begin with M.
   fields, and finite fields, their $L$-functions, modular and Shimura varieties, and
   heights.
 * [11Hxx Geometry of numbers](https://modernmath.com/msc/11Hxx/): the points of a
-  lattice in a set of large volume, with Blichfeldt's theorem and Minkowski's theorem.
+  lattice in a set of large volume, with Blichfeldt's theorem and Minkowski's theorem, and
+  the dual of a lattice for a bilinear form.
 * [11Jxx Diophantine approximation, transcendental number theory](https://modernmath.com/msc/11Jxx/):
   the approximation of numbers by rational and by algebraic numbers, continued
   fractions, irrationality, and transcendence, with linear forms in logarithms and

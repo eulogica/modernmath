@@ -1,5 +1,5 @@
 ---
-description: "Group theory and geometric group theory, including profinite, hyperbolic, and Coxeter groups, groups acting on trees, quasi-isometries, and classification."
+description: "Group theory and geometric group theory, including profinite, hyperbolic, Coxeter, linear, and classical groups, groups acting on trees, quasi-isometries, and classification."
 ---
 
 (sec-about-group-theory)=
@@ -28,11 +28,11 @@ keep it.
   groups, left-orderable groups and their spaces of orders, and geometric group theory
   with Cayley graphs, quasi-isometries, growth, and hyperbolic groups.
 * [20Gxx Linear algebraic groups and related topics](https://modernmath.com/msc/20Gxx/):
-  structure, representations, and cohomology, over the real, local, global, and finite
-  fields, and exceptional, quantum, and Kac–Moody groups.
-* [20Hxx Other groups of matrices](https://modernmath.com/msc/20Hxx/): unimodular and
-  congruence subgroups, Fuchsian groups, crystallographic groups, and matrix groups over
-  fields and rings.
+  transvections, and the simplicity of the projective special linear groups over fields,
+  with its two exceptions.
+* [20Hxx Other groups of matrices](https://modernmath.com/msc/20Hxx/): general, special, and
+  projective linear groups, with their orders over finite fields, and unitary, orthogonal,
+  and symplectic groups.
 * [20Jxx Connections of group theory with homological algebra and category theory](https://modernmath.com/msc/20Jxx/):
   homology and cohomology of groups, bounded cohomology, $\ell^1$-homology,
   quasimorphisms, and groups with prescribed homology and prescribed seminorms on it.

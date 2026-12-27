@@ -112,18 +112,18 @@
   about:
     - >-
       A finite sequence of integers gives a polynomial, and its
-      [autocorrelations](11-number-theory/33-reciprocal-polynomials), which compare the
+      [autocorrelations](11-number-theory/34-reciprocal-polynomials), which compare the
       sequence with its translates, are the coefficients of a product of this polynomial with
       the reversed one. They do not change if one factor of the polynomial is reversed, so
       that different sequences can have the same autocorrelations.
     - >-
       Integer matrices with entries of bounded size can be counted by their characteristic
       polynomials. This polynomial can be
-      [given](11-number-theory/31-prescribed-characteristic-polynomial), or one asks how often
-      it is [reducible](11-number-theory/32-reducible-characteristic-polynomial) over the
+      [given](11-number-theory/32-prescribed-characteristic-polynomial), or one asks how often
+      it is [reducible](11-number-theory/33-reducible-characteristic-polynomial) over the
       rational numbers; in almost every reducible case the matrix has an integer eigenvalue.
       Matrices with the same characteristic polynomial need not be
-      [conjugate](11-number-theory/30-integer-matrices-and-rational-conjugacy) over the
+      [conjugate](11-number-theory/31-integer-matrices-and-rational-conjugacy) over the
       rational numbers.
     - >-
       This sub-area is also for the determinants of number theory.
@@ -191,10 +191,10 @@
       field are treated in the area [Algebraic geometry](14-XX).
 11Hxx:
   title: Geometry of numbers
-  topics: Minkowski's and Blichfeldt's theorems
+  topics: Minkowski's theorem and dual lattices
   description: >-
-    Geometry of numbers in ModernMath: Blichfeldt's theorem and Minkowski's theorem on the
-    points of a lattice in sets of large volume.
+    Geometry of numbers: Blichfeldt's theorem and Minkowski's theorem on the points of a
+    lattice in sets of large volume, and the dual of a lattice.
   about:
     - >-
       This sub-area is for lattices in Euclidean spaces: their points in convex and other
@@ -206,6 +206,12 @@
       [convex set](11-number-theory/29-lattice-points-in-convex-sets) that is symmetric about
       the origin and has large volume contains a point with integral coordinates other than
       the origin.
+    - >-
+      The [dual of a lattice](11-number-theory/30-dual-lattices) for a bilinear form consists
+      of the vectors whose pairing with every vector of the lattice is an integer. If the form
+      is nondegenerate and has integral values on the lattice, then the dual contains the
+      lattice, and the index is the absolute value of the determinant of the Gram matrix of a
+      basis of the lattice.
 11Jxx:
   title: Diophantine approximation, transcendental number theory
   topics: Diophantine approximation, irrationality, and transcendence
@@ -310,7 +316,7 @@
     - >-
       A polynomial that is irreducible over the rational numbers defines a number field. A
       random monic polynomial whose other coefficients are independent signs is
-      [irreducible](11-number-theory/34-random-littlewood-polynomials) with a probability that
+      [irreducible](11-number-theory/35-random-littlewood-polynomials) with a probability that
       tends to \(1\) as the degree grows.
 11Sxx:
   title: "Algebraic number theory: local fields"
