@@ -124,9 +124,13 @@ jobs:
           # a minute instead. A build that fails all the same is repeated from nothing, twice
           # at most, so a real error still fails here. So does a site without our style sheet,
           # which the theme leaves out without a word when it cannot read it.
+          # Node gives a program about 4 GB of memory unless told otherwise. With some 900 pages
+          # mystmd needs nearly all of it, and on 27 December 2026 a build stopped in all three
+          # attempts ("JavaScript heap out of memory"): it may take 8 GB of the runner's 16.
           build() {
             rm -rf _build
-            NODE_OPTIONS=--network-family-autoselection-attempt-timeout=60000 myst build --html &&
+            NODE_OPTIONS="--network-family-autoselection-attempt-timeout=60000 --max-old-space-size=8192" \
+              myst build --html &&
               grep -qF "$(head -n 1 encyclopaedia.css)" _build/html/myst-theme.css
           }
           for attempt in 1 2 3; do
@@ -164,6 +168,9 @@ jobs:
                   raise SystemExit('robots.txt must point to the public sitemap')
               path.write_text(updated, encoding='utf-8')
           PY
+          # The scripts, style sheets and fonts of other projects, from the site itself: no page
+          # may load anything from another host (see latex/tools/libraries.py).
+          python3 ../latex/tools/libraries.py "$GITHUB_WORKSPACE/_site"
           # Link previews, canonical addresses, the home-screen icon and same-tab links
           # within modernmath.com on every MyST page (see tools/head_tags.py).
           python3 tools/head_tags.py "$GITHUB_WORKSPACE/_site"
@@ -212,6 +219,9 @@ jobs:
 
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
+
+      - name: Check that no page loads anything from another host
+        run: python3 latex/tools/libraries.py --check _site
 
       - name: Check that every internal link and anchor of the built site exists
         run: python3 latex/tools/check_links.py _site

@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
@@ -8,10 +8,10 @@ description: "Dynamical systems and ergodic theory, including measure-preserving
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat measure-preserving,
 conservative, and ergodic maps and the classification of measure-preserving
-actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the topological dynamics of topological
+actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
 groups, with an emphasis on universal minimal flows, and the topological entropy
-of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, the
-fixed points and periodic points of maps. Permanent tags assigned in this area
+of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
+semiflows and the fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -24,8 +24,10 @@ by which almost every point of a set returns to it infinitely often if the measu
 finite, and with [ergodic maps](#sec-ergodic-maps), whose invariant sets are null or
 conull. It also treats the
 [classification of measure-preserving actions](#sec-measure-preserving-classification)
-up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* introduces
-[flows](#sec-flows), [minimal flows](#sec-minimal),
+up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* begins with
+the [omega-limit sets of maps and flows](#sec-omega-limit-sets), which describe where the orbits
+go in the long run. It introduces
+the [flows of topological groups on compact spaces](#sec-flows), [minimal flows](#sec-minimal),
 [the greatest ambit](#sec-ambit), [the universal minimal flow](#sec-umf),
 [extremely amenable groups](#sec-ea), whose universal minimal flow is a point,
 and [Veech's theorem](#sec-veech) for locally compact groups. It turns to
@@ -56,7 +58,9 @@ Three more pages treat the
 [fixed points of elements of finite order](#sec-torsion-fixed-points) in flows, with groups that have no free
 action on a compact space, minimal flows with [meagre orbits](#sec-meagre-orbits) and what they say on the
 universal minimal flow, and [topological and Bohr recurrence](#sec-bohr-recurrence) of sets of integers.
-*37Cxx Smooth dynamical systems: general theory* treats the
+*37Cxx Smooth dynamical systems: general theory* treats
+[flows and semiflows on topological spaces](#sec-flows-and-semiflows), their orbits, invariant sets, and
+semiconjugacies, and the
 [fixed points and periodic points of maps of sets](#sec-periodic-points).
 
 Many of the groups studied here are Polish groups, the subject of pages of
@@ -78,8 +82,11 @@ area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#s
 [Algebraic topology](#sec-about-algebraic-topology).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except on the pages about topological entropy and on fixed points and periodic
-points, which say so. Measures, measurable maps, and the words almost everywhere are
+except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, and
+on fixed points and periodic points, which say so. A flow is a continuous action of a topological
+group on a compact space ({prf:ref}`def-flow`); on the pages about flows and semiflows and about
+omega-limit sets it is, more generally, a continuous action of a topological monoid of times
+on a topological space ({prf:ref}`def-topological-flow`). Measures, measurable maps, and the words almost everywhere are
 those of the area [Measure and integration](#sec-about-measure-and-integration);
 the pages on single maps fix the rest of their notation on the page on
 [measure-preserving maps](#sec-measure-preserving-maps). Actions

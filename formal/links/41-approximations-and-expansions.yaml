@@ -46,6 +46,17 @@ thm:lagrange-interpolation:
       and the given values there if and only if it is the polynomial of the first one.
     checked: 2026-12-26
 
+thm:interpolation-error:
+  - decl: TauCeti.exists_sub_eval_interpolate_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for distinct nodes in [a, b], where s.card is the number n + 1 of
+      the nodes and nodal s v is the product of the x − xᵢ. The declaration gives a
+      point ξ in the closed interval [a, b], and the page gives one in (a, b). The
+      derivatives are those within [a, b], so they are one-sided at the ends.
+    checked: 2026-12-27
+
 thm:best-approximation-existence:
   - decl: [IsClosed.exists_infDist_eq_dist]
     match: partial
