@@ -550,12 +550,17 @@ ergodic (p. 98 of {cite}`Hopf1932TimeAverage`), and by Halmos for the rotations 
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. The $\sigma$-algebra of the invariant sets is
-`MeasurableSpace.invariants` in `Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean` (by Yury Kudryashov). The other files are in the
-directory `TauCeti/Probability/Ergodic` (by the Tau Ceti contributors): `KoopmanMarkov.lean` has the Koopman operator on classes of
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the composition of a class of functions with a nonsingular
+map is in `Mathlib/MeasureTheory/Function/AEEqFun.lean` (by Johannes Hölzl and Zhouhang Zhou), and the isometry of $L^p$ in
+`Mathlib/MeasureTheory/Function/LpSpace/Basic.lean` (by Rémy Degenne and Sébastien Gouëzel). The $\sigma$-algebra of the invariant sets is
+`MeasurableSpace.invariants` in `Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean` (by Yury Kudryashov). The files of Tau Ceti are by
+the Tau Ceti contributors. In the directory `TauCeti/Probability/Ergodic`, `KoopmanMarkov.lean` has the Koopman operator on classes of
 measurable real functions, `FixedSpace.lean` and `InvariantSigma.lean` have its fixed vectors and the invariant functions,
 `MeanErgodic.lean` has the mean ergodic theorem in $L^2$ for functions with values in a Hilbert space, `CondExpProjection.lean` has the
 limit as a conditional expectation, and `PointwiseErgodic.lean` has the convergence in $L^p$, which is deduced there from the pointwise
 theorem. The eigenfunctions of ergodic maps are in `TauCeti/Dynamics/Ergodic/Eigenfunction.lean`, for functions with values in a normed
-field. The recurrence theorem of Khintchine and the convergence of the averages with the factors $c^{-k}$ are not among the formalised
-results.
+field. The convergence of the averages with the factors $c^{-k}$ is in `TauCeti/Analysis/InnerProductSpace/MeanErgodic/Basic.lean`, for
+operators on a Hilbert space that do not increase the norm. The recurrence theorem of Khintchine and the characterisation of ergodicity by
+the averages of the numbers $\mu(T^{-k}(A)\cap B)$ are not among the formalised results. The maps of {prf:ref}`ex-eigenvalues-on-the-circle`
+are ergodic by `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean` (by Yury Kudryashov) and `Mathlib/Dynamics/Ergodic/AddCircle.lean` (by Oliver
+Nash).

@@ -513,9 +513,12 @@ with an integrable supremum (Theorem 1.22 of {cite}`KulagaPrzymusLemanczyk2023`)
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Probability/Ergodic` (by the Tau Ceti contributors).
+The formalisation links on this page point to Tau Ceti, and to Mathlib for the integrability of the limit function in
+{prf:ref}`thm-maker-ergodic-theorem`. The main files are in the directory `TauCeti/Probability/Ergodic` (by the Tau Ceti contributors).
 Birkhoff's theorem, for functions with values in a Banach space and finite measures, the case of ergodic maps, and the frequency of visits
-are in `PointwiseErgodic.lean`, and Maker's theorem is in `Maker.lean`. The proof there follows the upper and lower limits of the averages
-of a real function, with the maximal inequality on invariant sets, and passes to functions with values in a Banach space at the end.
-Convergence almost everywhere for infinite measures, the averages of nonnegative functions that are not integrable, and
-{prf:ref}`prop-averages-of-a-sequence-of-functions` are not among these results.
+are in `PointwiseErgodic.lean`, and Maker's theorem is in `Maker.lean`. The proof of Birkhoff's theorem there follows the upper and lower
+limits of the averages of a real function, with the maximal inequality on invariant sets, and passes to functions with values in a Banach
+space at the end. Convergence almost everywhere for infinite measures, the averages of nonnegative functions that are not integrable, and
+{prf:ref}`prop-averages-of-a-sequence-of-functions` are not among these results. The uniform convergence of the averages of a continuous
+real function under a rotation of the circle, as in {prf:ref}`ex-pointwise-ergodic-theorem`(2), follows from
+`TauCeti/Dynamics/Ergodic/RotationUniquelyErgodic.lean` and `TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean` (by the Tau Ceti contributors).

@@ -606,8 +606,11 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathli
 `Average.lean` (by Yury Kudryashov, Lua Viana Reis, and Oliver Butterley), `Integrable.lean` and `Maximal.lean` (by Lua Viana Reis), and
 `QuasiMeasurePreserving.lean` (by Oliver Butterley and Lua Viana Reis). The average for $n=0$ is defined there, with the value $0$, and the
 maximal function is the supremum over all $n\geq0$, that is, $\max(0,f^*)$. The maximal ergodic theorem is stated for arbitrary measures,
-and the maximal inequality for finite measures and integrable functions. The maximal inequality for infinite measures and for $L^p$ with
-$p>1$, and the dominated ergodic theorem, are not among the formalised results. The files of the same names in
-`TauCeti/Dynamics/BirkhoffSum`, with `Semiconj.lean`, `Cyclic.lean`, and `Limsup.lean` (by the Tau Ceti contributors), contain the rules for
-semiconjugate maps and iterates, the equation on finite cycles, and the invariance of the upper and lower limits. The contraction of the
-norms is in `TauCeti/Probability/Ergodic/BirkhoffLp.lean`.
+and the maximal inequality for finite measures, integrable functions, and numbers $a\geq0$. The maximal inequality for infinite measures and
+for $L^p$ with $p>1$, the dominated ergodic theorem, and the convergence of the averages at periodic points that are not fixed are not among
+the formalised results. The directory `TauCeti/Dynamics/BirkhoffSum` has files with the same names, except for
+`QuasiMeasurePreserving.lean`, and the files `Semiconj.lean`, `Cyclic.lean`, and `Limsup.lean` (by the Tau Ceti contributors; the author
+named in `Basic.lean` and `Semiconj.lean` is Claude). They contain the rules for semiconjugate maps, iterates, and coboundaries, the
+equation on finite cycles, and the invariance of the upper and lower limits. The contraction of the norms is in
+`TauCeti/Probability/Ergodic/BirkhoffLp.lean` (by the Tau Ceti contributors). Empirical measures are in
+`Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean` (by Jeremy Parker and Lua Viana Reis).
