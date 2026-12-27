@@ -15,16 +15,20 @@ transitivity and the existence of a dense orbit for actions of groups by continu
 ({prf:ref}`thm-dense-forward-orbits-of-maps`) and for flows of $\mathbb{Z}$ and of $\mathbb{R}$
 ({prf:ref}`thm-dense-forward-orbits-of-flows`); and the theorem that a homeomorphism of a Hausdorff space without isolated points is
 topologically transitive if any two nonempty open sets are joined by one of its positive or negative powers
-({prf:ref}`thm-two-sided-and-forward-transitivity`).
+({prf:ref}`thm-two-sided-and-forward-transitivity`), and the same statement for $T_1$ spaces that are second countable Baire spaces
+({prf:ref}`thm-two-sided-transitivity-in-baire-spaces`).
 
 It also contains the definition of topologically transitive maps and flows ({prf:ref}`def-topologically-transitive-map`); the behaviour
 under semiconjugacies, inverses, and iterates ({prf:ref}`prop-rules-for-transitive-maps`); flows with a topologically transitive time map
 ({prf:ref}`prop-flows-with-transitive-time-maps`); transitive maps of spaces with isolated points
 ({prf:ref}`prop-isolated-points-of-transitive-maps`); visits at late times for flows of groups ({prf:ref}`prop-late-visits-of-flows`) and
-for continuous maps of Hausdorff spaces ({prf:ref}`prop-late-visits-of-maps`); points with a dense forward orbit and a dense backward orbit
-under a homeomorphism ({prf:ref}`cor-dense-forward-and-backward-orbits`); a finite set of times that suffices for all transitions on a
-compact space up to a given error ({prf:ref}`prop-finitely-many-transition-times`); minimal maps of compact spaces
-({prf:ref}`prop-minimal-maps-of-compact-spaces`); and examples ({prf:ref}`ex-topologically-transitive-maps`).
+for continuous maps with a dense image ({prf:ref}`prop-late-visits-of-maps`); three lemmas for these results, on disjoint open subsets
+({prf:ref}`lem-disjoint-open-subsets`), on the image of a transitive map ({prf:ref}`lem-image-of-a-transitive-map`), and on transitivity by
+positive and negative powers ({prf:ref}`lem-transitivity-by-two-sided-powers`); transitive flows of $\mathbb{R}$ with meagre orbits
+({prf:ref}`thm-transitive-flows-with-meagre-orbits`); points with a dense forward orbit and a dense backward orbit under a homeomorphism
+({prf:ref}`cor-dense-forward-and-backward-orbits`); a finite set of times that suffices for all transitions on a compact space up to a given
+error ({prf:ref}`prop-finitely-many-transition-times`); minimal maps of compact spaces ({prf:ref}`prop-minimal-maps-of-compact-spaces`); and
+examples ({prf:ref}`ex-topologically-transitive-maps`).
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. For a map $f\colon X\to X$ the map $f^n$ is the $n$th iterate, and $f^{-n}(A)$ is the
 preimage of $A$ under $f^n$. If $f$ is bijective, then $f^{-n}$ is also the $n$th iterate of the inverse map. A map is assumed to be
@@ -87,7 +91,10 @@ comeagre subsets of a nonempty Baire space are not empty ({prf:ref}`prop-baire-c
 :::
 
 In a Baire space the comeagre sets are dense ({prf:ref}`prop-baire-space-equivalences`). So in the case (3) the points with a dense orbit
-are dense in $X$. For groups a single dense orbit conversely implies transitivity, and this holds on every topological space.
+are dense in $X$. The hypothesis that $X$ is a Baire space cannot be omitted there, even for the iterates of a homeomorphism of a countable
+metrizable space ({prf:ref}`ex-topologically-transitive-maps`(9)).
+
+For groups a single dense orbit conversely implies transitivity, and this holds on every topological space.
 
 :::{prf:theorem} Dense orbits of group actions
 :label: thm-dense-orbits-of-group-actions
@@ -173,6 +180,9 @@ open and not empty, and so it contains $f^m(p)$ for some $m\in\mathbb{N}$. Hence
 forward orbit is finite, and so it is closed in the $T_1$ space $X$. Since it is dense, it is equal to $X$.
 :::
 
+Without the hypothesis that $X$ is a $T_1$ space this is false. In {prf:ref}`ex-topologically-transitive-maps`(7) the point $a$ is isolated
+and the map is topologically transitive, but the space is not a periodic orbit.
+
 If the times of a flow form a group and every nonempty open set can be reached from every nonempty open set in forward time, then it can
 also be reached at arbitrarily late times.
 
@@ -193,27 +203,61 @@ are $r\geq0$ and $y\in U$ with $\varphi_r(y)\in V'$, and in (2) there is $r\geq0
 and $\varphi_{s+r}(x)\in V$, respectively, and $s+r\geq s$.
 :::
 
-For a map that is not invertible this argument fails. The statement remains true on Hausdorff spaces, but not on all spaces
-({prf:ref}`ex-topologically-transitive-maps`(7)).
+For a map that is not invertible this argument fails, because the preimage of a nonempty open set can be empty. This does not happen if the
+image of the map is dense. The image of a topologically transitive map is dense in every Hausdorff space, and also in many $T_1$ spaces. To
+show this we separate points by open sets.
+
+:::{prf:lemma} Disjoint open subsets
+:label: lem-disjoint-open-subsets
+
+Let $X$ be a Hausdorff space, or a $T_1$ space that is a second countable Baire space. Then every open set $W\subseteq X$ with at least two
+points contains two disjoint nonempty open sets.
+:::
+
+:::{prf:proof}
+The claim is clear if $X$ is a Hausdorff space. Let $X$ be a $T_1$ space that is a second countable Baire space, and suppose that every two
+nonempty open subsets of $W$ meet. The open subspace $W$ is a Baire space ({prf:ref}`prop-baire-subspaces`(1)). It has a countable base
+$\mathcal{B}$ of nonempty sets ({prf:ref}`prop-second-countable`(1) and (3)), and by assumption every $B\in\mathcal{B}$ is dense in $W$. So
+the intersection of the sets of $\mathcal{B}$ is comeagre in $W$ ({prf:ref}`prop-comeagre`(1)), and hence it contains a point $x$
+({prf:ref}`prop-baire-comeagre`(2)). Let $y\in W$ be a point different from $x$. Since $X$ is a $T_1$ space, $W\setminus\{x\}$ is an open
+set that contains $y$. So there is $B\in\mathcal{B}$ with $y\in B\subseteq W\setminus\{x\}$, in contradiction to $x\in B$.
+:::
+
+:::{prf:lemma} The image of a transitive map
+:label: lem-image-of-a-transitive-map
+
+Let $f\colon X\to X$ be a topologically transitive map of a topological space $X$.
+
+1. If $f(X)$ is not dense in $X$, then every two nonempty open subsets of $X$ have a common point.
+1. If $X$ is a Hausdorff space, or a $T_1$ space that is a second countable Baire space, then $f(X)$ is dense in $X$.
+:::
+
+:::{prf:proof}
+(1) The set $V_0=X\setminus\overline{f(X)}$ is open and not empty, and $f^n(X)$ does not meet it for $n\geq1$. So for all nonempty open sets
+$U\subseteq X$ and $V'\subseteq V_0$ we have $N_f(U,V')=\{0\}$, and hence $U$ meets $V'$. Let $U$ and $V$ be nonempty open sets. Then $V$
+meets $V_0$, and so $V'=V\cap V_0$ is open and not empty. Therefore $U$ meets $V'\subseteq V$.
+
+(2) If $f(X)$ is not dense, then $X$ has at most one point by (1) and {prf:ref}`lem-disjoint-open-subsets`. But then $f(X)=X$, a
+contradiction.
+:::
 
 :::{prf:proposition} Late visits for maps
 :label: prop-late-visits-of-maps
 
-Let $f\colon X\to X$ be a continuous and topologically transitive map of a Hausdorff space $X$. Then every point of $X$ is non-wandering for
-$f$, and the set $N_f(U,V)$ is infinite for all nonempty open sets $U,V\subseteq X$.
+Let $f\colon X\to X$ be a continuous and topologically transitive map of a topological space $X$ such that $f(X)$ is dense in $X$, for
+instance a continuous and topologically transitive map of a Hausdorff space ({prf:ref}`lem-image-of-a-transitive-map`(2)). Then the set
+$N_f(U,V)$ is infinite for all nonempty open sets $U,V\subseteq X$, and every point of $X$ is non-wandering for $f$.
 :::
 
 :::{prf:proof}
-A Hausdorff space is a $T_1$ space. If $X$ has an isolated point, then $X$ is one periodic orbit by
-{prf:ref}`prop-isolated-points-of-transitive-maps`. Let $p\geq1$ be a period of its points. Then all points are non-wandering, and
-$n\in N_f(U,V)$ implies $n+p\in N_f(U,V)$.
-
-Suppose that $X$ has no isolated point, and let $W\subseteq X$ be a nonempty open set. It contains two different points, and since $X$ is a
-Hausdorff space, $W$ contains two disjoint nonempty open sets $A$ and $B$. There is $n\in N_f(A,B)$, and $n\geq1$, because $A$ and $B$ are
-disjoint. So $f^n(W)\cap W\neq\emptyset$. Hence $\Omega(f)=X$. Now let $U$ and $V$ be nonempty open sets, let $n\in N_f(U,V)$, and let
-$m\in\mathbb{N}$. The set $O=U\cap f^{-n}(V)$ is open and not empty. By {prf:ref}`lem-repeated-returns` there are $z\in O$ and $s\geq m$
-with $f^s(z)\in O$. Then $z\in U$ and $f^{n+s}(z)\in V$. So $N_f(U,V)$ contains the number $n+s\geq m$.
+Let $V$ be a nonempty open set. It meets $f(X)$, and so $f^{-1}(V)$ is not empty. This set is open, because $f$ is continuous. By induction
+$f^{-m}(V)$ is open and not empty for every $m\in\mathbb{N}$. Let $U$ be a further nonempty open set, and let $n\in N_f(U,f^{-m}(V))$. Then
+there is $x\in U$ with $f^{n+m}(x)\in V$, and so $N_f(U,V)$ contains the number $n+m\geq m$. Since $m$ was arbitrary, $N_f(U,V)$ is
+infinite. For $U=V$ we get an integer $n\geq1$ with $f^n(U)\cap U\neq\emptyset$. So all points of $X$ are non-wandering.
 :::
+
+The density of $f(X)$ is also necessary for the first claim, because $f(X)$ meets $V$ if $N_f(X,V)$ contains a positive number. In
+{prf:ref}`ex-topologically-transitive-maps`(7) it is not satisfied.
 
 A forward orbit can be dense although the map is not topologically transitive. The orbit then visits some nonempty open set only finitely
 often. The right condition is that the orbit comes near every point at arbitrarily late times, that is, that its omega-limit set is the
@@ -222,42 +266,45 @@ whole space.
 :::{prf:theorem} Transitive maps and dense forward orbits
 :label: thm-dense-forward-orbits-of-maps
 
-Let $X$ be a nonempty $T_1$ space that is a second countable Baire space, for instance a nonempty Polish space, and let $f\colon X\to X$ be
-a continuous map. The following are equivalent:
+Let $X$ be a nonempty second countable Baire space, and let $f\colon X\to X$ be a continuous map. The following are equivalent:
 
-- (a) $f$ is topologically transitive;
+- (a) $f$ is topologically transitive, and $f(X)$ is dense in $X$;
 - (b) there is a point $x\in X$ with $\omega(x)=X$;
 - (c) the set of the points $x\in X$ with $\omega(x)=X$ is comeagre.
 
-If $X$ has no isolated points, then these conditions are also equivalent to the following one:
+If $X$ is a $T_1$ space, for instance a nonempty Polish space, then (a) holds if and only if $f$ is topologically transitive. If $X$ is a
+$T_1$ space without isolated points, then these conditions are also equivalent to the following one:
 
 - (d) some point of $X$ has a dense forward orbit.
 :::
 
 :::{prf:proof}
-A Polish space is a metrizable space, and so it is a Hausdorff space and a $T_1$ space. It is a Baire space by {prf:ref}`thm-baire-category`
-and second countable by {prf:ref}`thm-separable-metric-spaces`. By {prf:ref}`prop-points-of-a-limit-set`(1) we have $\omega(x)=X$ if and
-only if for every nonempty open set $V$ and every $m\in\mathbb{N}$ there is $n\geq m$ with $f^n(x)\in V$.
+By {prf:ref}`prop-points-of-a-limit-set`(1) we have $\omega(x)=X$ if and only if for every nonempty open set $V$ and every $m\in\mathbb{N}$
+there is $n\geq m$ with $f^n(x)\in V$. It suffices to consider the sets $V$ of a base.
 
-Let $\omega(x)=X$, and let $U$ and $V$ be nonempty open sets. There are $m\in\mathbb{N}$ with $f^m(x)\in U$ and $n\geq m$ with
-$f^n(x)\in V$. Then $n-m\in N_f(U,V)$. So (b) implies (a).
+Let (a) hold, and let $\mathcal{B}$ be a countable base of $X$ that consists of nonempty sets. For $B\in\mathcal{B}$ and $m\in\mathbb{N}$
+let $W_{B,m}$ be the union of the sets $f^{-n}(B)$ with $n\geq m$. This set is open. It is dense, because $N_f(U,B)$ is infinite for every
+nonempty open set $U$ ({prf:ref}`prop-late-visits-of-maps`). So the intersection of the countably many sets $W_{B,m}$ is comeagre
+({prf:ref}`prop-comeagre`(1)). It is the set of the points $x$ with $\omega(x)=X$, and (c) holds. By {prf:ref}`prop-baire-comeagre`(2) a
+comeagre subset of the nonempty Baire space $X$ is not empty. Hence (c) implies (b).
 
-Suppose first that $X$ has an isolated point, and let (a) hold. By {prf:ref}`prop-isolated-points-of-transitive-maps` the space $X$ consists
-of the points of a periodic orbit. So $\omega(x)=X$ for every $x\in X$, and (c) holds.
+Let $\omega(x)=X$, and let $U$ and $V$ be nonempty open sets. There are $m\in\mathbb{N}$ with $f^m(x)\in U$ and $n\geq m+1$ with
+$f^n(x)\in V$. Then $n-m\in N_f(U,V)$, and $V$ meets $f(X)$. So (b) implies (a).
 
-Now suppose that $X$ has no isolated points. If the forward orbit of $x$ is dense, then $\omega(x)=X$. Indeed let $V$ be a nonempty open set
-and $m\in\mathbb{N}$. By {prf:ref}`prop-t1-spaces`(2) the forward orbit of $x$ remains dense if the points $x,f(x),\dots,f^m(x)$ are removed
-from it. So there is $n>m$ with $f^n(x)\in V$. Conversely, if $\omega(x)=X$, then the forward orbit of $x$ is dense, since its closure
-contains $\omega(x)$ ({prf:ref}`prop-rules-for-limit-sets`(1)). In particular (b) and (d) are equivalent. If (a) holds, then the points with
-a dense forward orbit form a comeagre set by {prf:ref}`thm-points-with-dense-orbits`(2), applied to the action of $\mathbb{N}$ by the
-iterates of $f$. So (c) holds.
+If $X$ is a $T_1$ space and $f$ is topologically transitive, then $f(X)$ is dense in $X$ by {prf:ref}`lem-image-of-a-transitive-map`(2). A
+Polish space is metrizable, and so it is a Hausdorff space and a $T_1$ space ({prf:ref}`prop-metrizable-spaces`(1) and
+{prf:ref}`prop-hausdorff-hierarchy`). It is a Baire space by {prf:ref}`thm-baire-category` and second countable by
+{prf:ref}`thm-separable-metric-spaces`.
 
-By {prf:ref}`prop-baire-comeagre`(2) a comeagre subset of the nonempty Baire space $X$ is not empty. Hence (c) implies (b).
+If $\omega(x)=X$, then the forward orbit of $x$ is dense, since its closure contains $\omega(x)$ ({prf:ref}`prop-rules-for-limit-sets`(1)).
+Conversely let $X$ be a $T_1$ space without isolated points, let the forward orbit of $x$ be dense, let $V$ be a nonempty open set, and let
+$m\in\mathbb{N}$. By {prf:ref}`prop-t1-spaces`(2) the forward orbit of $x$ remains dense if the points $x,f(x),\dots,f^m(x)$ are removed
+from it. So there is $n>m$ with $f^n(x)\in V$. Hence $\omega(x)=X$, and (b) and (d) are equivalent.
 :::
 
-If $X$ has isolated points, then (d) does not imply the other conditions ({prf:ref}`ex-topologically-transitive-maps`(5)). Without the
-hypothesis that $X$ is a $T_1$ space, (a) does not imply (b) ({prf:ref}`ex-topologically-transitive-maps`(7)). For flows of the integers and
-of the real line neither isolated points nor the separation of points matter.
+If $X$ has isolated points, then (d) does not imply the other conditions ({prf:ref}`ex-topologically-transitive-maps`(5)). In (a) the
+density of $f(X)$ cannot be omitted if $X$ is not a $T_1$ space ({prf:ref}`ex-topologically-transitive-maps`(7)). For flows of the integers
+and of the real line neither isolated points nor the separation of points matter.
 
 :::{prf:theorem} Forward transitive flows and dense forward orbits
 :label: thm-dense-forward-orbits-of-flows
@@ -290,24 +337,16 @@ $n\in\mathbb{N}$. The translation $n\mapsto n+1$ of the discrete space $\mathbb{
 shift of the two-sided topological Markov shift in {prf:ref}`ex-markov-shifts`(2), which is a compact metrizable space. But in Hausdorff
 spaces only isolated points are responsible for it.
 
-:::{prf:theorem} Two-sided transitivity implies forward transitivity
-:label: thm-two-sided-and-forward-transitivity
+:::{prf:lemma} Transitivity by positive and negative powers
+:label: lem-transitivity-by-two-sided-powers
 
-Let $X$ be a topological space without isolated points that is a Hausdorff space, or a $T_1$ space that is a second countable Baire space.
-Let $f\colon X\to X$ be a homeomorphism such that for all nonempty open sets $U,V\subseteq X$ there is $n\in\mathbb{Z}$ with
-$f^n(U)\cap V\neq\emptyset$. Then $f$ is topologically transitive.
+Let $X$ be a topological space in which every nonempty open set contains two disjoint nonempty open sets. Let $f\colon X\to X$ be a
+homeomorphism such that for all nonempty open sets $U,V\subseteq X$ there is $n\in\mathbb{Z}$ with $f^n(U)\cap V\neq\emptyset$. Then $f$ is
+topologically transitive.
 :::
 
 :::{prf:proof}
-We first show that every nonempty open set $W\subseteq X$ contains two disjoint nonempty open sets. Since no point is isolated, $W$ contains
-two different points, and the claim is clear if $X$ is a Hausdorff space. Let $X$ be a $T_1$ space that is a second countable Baire space,
-and suppose that every two nonempty open subsets of $W$ meet. The open subspace $W$ is a Baire space ({prf:ref}`prop-baire-subspaces`(1)).
-It has a countable base $\mathcal{B}$ of nonempty sets, and by assumption every $B\in\mathcal{B}$ is dense in $W$. So the intersection of
-the sets of $\mathcal{B}$ is comeagre in $W$ ({prf:ref}`prop-comeagre`(1)), and hence it contains a point $x$
-({prf:ref}`prop-baire-comeagre`(2)). Let $y\in W$ be a point different from $x$. Since $X$ is a $T_1$ space, $W\setminus\{x\}$ is an open
-set that contains $y$. So there is $B\in\mathcal{B}$ with $y\in B\subseteq W\setminus\{x\}$, in contradiction to $x\in B$.
-
-Next we show that $\Omega(f)=X$. Let $W$ be a nonempty open set, and let $A,B\subseteq W$ be disjoint nonempty open sets. There are
+We first show that $\Omega(f)=X$. Let $W$ be a nonempty open set, and let $A,B\subseteq W$ be disjoint nonempty open sets. There are
 $n\in\mathbb{Z}$ and $a\in A$ with $b=f^n(a)\in B$, and $n\neq0$. If $n\geq1$, then $a\in W$ and $f^n(a)\in W$. If $n\leq-1$, then $b\in W$
 and $f^{-n}(b)=a\in W$. In both cases $W$ meets its image under an iterate $f^k$ with $k\geq1$.
 
@@ -316,9 +355,60 @@ Let $U$ and $V$ be nonempty open sets. There is $n\in\mathbb{Z}$ such that the o
 So $f$ is topologically transitive.
 :::
 
+:::{prf:theorem} Two-sided transitivity in Hausdorff spaces
+:label: thm-two-sided-and-forward-transitivity
+
+Let $X$ be a Hausdorff space without isolated points, and let $f\colon X\to X$ be a homeomorphism such that for all nonempty open sets
+$U,V\subseteq X$ there is $n\in\mathbb{Z}$ with $f^n(U)\cap V\neq\emptyset$. Then $f$ is topologically transitive.
+:::
+
+:::{prf:proof}
+Since no point is isolated, every nonempty open set has at least two points. So the claim follows from {prf:ref}`lem-disjoint-open-subsets`
+and {prf:ref}`lem-transitivity-by-two-sided-powers`.
+:::
+
+:::{prf:theorem} Two-sided transitivity in Baire spaces
+:label: thm-two-sided-transitivity-in-baire-spaces
+
+Let $X$ be a $T_1$ space without isolated points that is a second countable Baire space, and let $f\colon X\to X$ be a homeomorphism such
+that for all nonempty open sets $U,V\subseteq X$ there is $n\in\mathbb{Z}$ with $f^n(U)\cap V\neq\emptyset$. Then $f$ is topologically
+transitive.
+:::
+
+:::{prf:proof}
+Every nonempty open set has at least two points. So this follows from {prf:ref}`lem-disjoint-open-subsets` and
+{prf:ref}`lem-transitivity-by-two-sided-powers` as well.
+:::
+
+For $T_1$ spaces in general the statement is false, and neither the second axiom of countability nor the Baire property suffices alone
+({prf:ref}`ex-topologically-transitive-maps`(8)).
+
 For flows of the real line the corresponding statement is false, even on a compact metrizable space without isolated points
-({prf:ref}`ex-topologically-transitive-maps`(4)). There the argument with the disjoint sets $A$ and $B$ gives a return to $W$ after some
-positive time, but this time can be short, and the later steps need returns after arbitrarily long times.
+({prf:ref}`ex-topologically-transitive-maps`(4)). For a flow the argument with two disjoint open sets in the proof of
+{prf:ref}`lem-transitivity-by-two-sided-powers` gives a return after some positive time, but this time can be short, and the later steps
+need returns after arbitrarily long times. In the example one orbit is open. If all orbits are meagre, then there are such late returns.
+
+:::{prf:theorem} Transitive flows with meagre orbits
+:label: thm-transitive-flows-with-meagre-orbits
+
+Let $X$ be a second countable Hausdorff space that is a Baire space, and let $\varphi$ be a topologically transitive flow of $\mathbb{R}$ on
+$X$ such that every orbit is meagre in $X$. Then $\varphi$ is forward transitive.
+:::
+
+:::{prf:proof}
+We can assume that $X$ is not empty. Let $W$ be a nonempty open set, and let $s>0$. We show that there is $t\geq s$ with
+$\varphi_t(W)\cap W\neq\emptyset$. Suppose that there is no such $t$. Since $\varphi_t(W)\cap W=\varphi_t(W\cap\varphi_{-t}(W))$, this set
+is empty for $t\leq-s$ as well. By {prf:ref}`thm-dense-orbits-of-group-actions`(2) the points with a dense orbit form a comeagre set, which
+is dense by {prf:ref}`prop-baire-space-equivalences`. So $W$ contains a point $x$ with a dense orbit. If $\varphi_t(x)\in W$, then $|t|<s$.
+So the intersection of $W$ and the orbit of $x$ is contained in the set $K=\{\varphi_t(x):-s\leq t\leq s\}$. This set is compact as a
+continuous image of a compact interval, and so it is closed ({prf:ref}`thm-compact-sets-hausdorff`(2)). Since the orbit is dense and $W$ is
+open, $W$ is contained in the closure of its intersection with the orbit, and hence in $K$. So $W$ is meagre, as a subset of the orbit of
+$x$. But a nonempty open subset of a Baire space is not meagre ({prf:ref}`prop-baire-space-equivalences`).
+
+Now let $U$ and $V$ be nonempty open sets. There is $t\in\mathbb{R}$ such that the open set $O=U\cap\varphi_t^{-1}(V)$ is not empty. By the
+first part, applied to $W=O$, there are $z\in O$ and $r\geq|t|+1$ with $\varphi_r(z)\in O$. Then $z\in U$ and
+$\varphi_{t+r}(z)=\varphi_t(\varphi_r(z))\in V$ with $t+r\geq0$. So $\varphi$ is forward transitive.
+:::
 
 :::{prf:corollary} Dense forward and backward orbits
 :label: cor-dense-forward-and-backward-orbits
@@ -337,7 +427,7 @@ The set $D$ is the intersection of the set of the points with a dense forward or
 $G_\delta$ sets by {prf:ref}`thm-points-with-dense-orbits`(1), applied to the actions of $\mathbb{N}$ by the iterates of $f$ and of
 $f^{-1}$. So (1) holds, because the intersection of two $G_\delta$ sets is a $G_\delta$ set ({prf:ref}`prop-gdelta-operations`(2)).
 
-In (2) the map $f$ is topologically transitive by {prf:ref}`thm-two-sided-and-forward-transitivity`, and so is $f^{-1}$ by
+In (2) the map $f$ is topologically transitive by {prf:ref}`thm-two-sided-transitivity-in-baire-spaces`, and so is $f^{-1}$ by
 {prf:ref}`prop-rules-for-transitive-maps`(2). By {prf:ref}`thm-points-with-dense-orbits`(2) the set $D$ is the intersection of two comeagre
 sets, and so it is comeagre ({prf:ref}`prop-comeagre`(2)).
 
@@ -378,10 +468,10 @@ uniformity is given by the pseudometric $d$, then the set of the pairs $(x,y)$ w
 set for $W$.
 :::
 
-A continuous map $f\colon X\to X$ is called *minimal* if every forward orbit of $f$ is dense in $X$, that is, if the action of $\mathbb{N}$
-by the iterates of $f$ is minimal. Minimal maps are topologically transitive by {prf:ref}`prop-topologically-transitive`(3). A continuous
-map of a compact space is minimal if and only if, for every nonempty open set, the gaps between the visits of the forward orbits to this set
-are bounded by a common number.
+A continuous map $f\colon X\to X$ is called minimal if the action of $\mathbb{N}$ by its iterates is minimal in the sense of
+{prf:ref}`def-minimal-action`, that is, if every forward orbit of $f$ is dense in $X$. Minimal maps are topologically transitive by
+{prf:ref}`prop-topologically-transitive`(3). A continuous map of a compact space is minimal if and only if, for every nonempty open set, the
+gaps between the visits of the forward orbits to this set are bounded by a common number.
 
 :::{prf:proposition} Minimal maps of compact spaces
 :label: prop-minimal-maps-of-compact-spaces
@@ -433,6 +523,13 @@ role of the hypotheses on this page.
 1. The flow $\varphi_n(m)=m+n$ of $\mathbb{Z}$ on the discrete space $\mathbb{Z}$ is topologically transitive, but not forward transitive.
 1. Let $X=\{a,b\}$ be the space with the open sets $\emptyset$, $\{a\}$, and $X$, and let $f$ be the constant map with the value $b$. Then
    $X$ is a second countable Baire space, and $f$ is continuous and topologically transitive, but $\omega(x)=\{b\}$ for every $x\in X$.
+1. Let $C$ be an infinite set with the topology whose closed sets are $C$ and the finite subsets of $C$, and let $X=\mathbb{Z}\times C$,
+   where $\mathbb{Z}$ is discrete. Then $X$ is a $T_1$ space without isolated points, and $f(n,c)=(n+1,c)$ is a homeomorphism of $X$ onto
+   itself. For all nonempty open sets $U,V\subseteq X$ there is $n\in\mathbb{Z}$ with $f^n(U)\cap V\neq\emptyset$, but $f$ is not
+   topologically transitive. If $C$ is countable, then $X$ is second countable, but not a Baire space. If $C$ is uncountable, then $X$ is a
+   Baire space, but not second countable.
+1. The shift $\sigma$ of the countable metrizable space $E$ in {prf:ref}`ex-non-wandering-points`(6) is topologically transitive, but no
+   point of $E$ has a dense orbit $\{\sigma^n(x):n\in\mathbb{Z}\}$.
 :::
 
 :::{prf:proof}
@@ -463,20 +560,38 @@ and $V=\{1\}$ are open, and $f^n(\frac12)=\frac1{n+2}\neq1$ for all $n\in\mathbb
 (7) Finite spaces are second countable ({prf:ref}`prop-second-countable`(2)) and Baire spaces ({prf:ref}`lem-finite-dense-open`(2)).
 Constant maps are continuous. Every nonempty open set contains $a$, and so $0\in N_f(U,V)$ for all nonempty open sets $U$ and $V$. We have
 $f^n(x)=b$ for all $n\geq1$, and $\{b\}$ is closed.
+
+(8) A set $W\subseteq X$ is open if and only if for every $n\in\mathbb{Z}$ the set $W_n=\{c\in C:(n,c)\in W\}$ is empty or has a finite
+complement in $C$. So points are closed, no point is isolated, and $f$ is a homeomorphism. Let $U$ and $V$ be nonempty open sets, and let
+$i,j\in\mathbb{Z}$ with $U_i\neq\emptyset$ and $V_j\neq\emptyset$. The sets $U_i$ and $V_j$ have a common element $c$, because $C$ is
+infinite, and $f^{j-i}$ carries the point $(i,c)$ of $U$ to the point $(j,c)$ of $V$. For $n\geq0$ the set $f^n(\{1\}\times C)$ does not
+meet $\{0\}\times C$, and so $f$ is not topologically transitive. If $C$ is countable, then $C$ has only countably many finite subsets, and
+so $X$ is second countable. The space $X$ is then a countable union of sets with one point, which are closed and have an empty interior. So
+$X$ is meagre in itself, and it is not a Baire space ({prf:ref}`prop-baire-space-equivalences`). Let $C$ be uncountable, let
+$(D_k)_{k\in\mathbb{N}}$ be a sequence of dense open subsets of $X$, and let $U$ be a nonempty open set with $U_i\neq\emptyset$. Each $D_k$
+meets the open set $\{i\}\times C$, and so the complements in $C$ of the sets $(D_k)_i$ and of $U_i$ are finite. The union of these
+complements is countable, and so there is $c\in C$ with $(i,c)\in U\cap\bigcap_{k\in\mathbb{N}}D_k$. Hence $X$ is a Baire space. It is not
+second countable by {prf:ref}`thm-two-sided-transitivity-in-baire-spaces`.
+
+(9) By {prf:ref}`ex-non-wandering-points`(6) the set $N_\sigma(U,V)$ is not empty for all nonempty open sets $U,V\subseteq E$. Let $x\in E$,
+and let $k$ be the number of the integers $i$ with $x_i=1$. All sequences $\sigma^n(x)$ have the value $1$ at exactly $k$ places. So none of
+them belongs to the nonempty open set $\{y\in E:y_i=1\text{ for }0\leq i\leq k\}$.
 :::
 
 % history
 
 According to the notes in the book of Gottschalk and Hedlund, Birkhoff used the word transitive for the property of
 {prf:ref}`def-topologically-transitive-map` in 1920 (9.39, p. 80 of {cite}`GottschalkHedlund1955`). A footnote in Birkhoff's book of 1927
-says that the seventh chapter, from its fifth section on, is closely related to two of his earlier papers. One of them is the memoir of 1920
-on the transformations of surfaces {cite:p}`Birkhoff1920`, of which it names Sections 54 to 57 (p. 189 of {cite}`Birkhoff1927`). We report
-this after the two books and have not seen the memoir. The chapter considers the flow of a system of differential equations with analytic
-right-hand sides on a closed manifold. A connected part of the set of its central motions is called transitive if every small neighbourhood
-in it sweeps out a dense subset of this part as the time increases. The book shows that this fails if and only if there is an invariant
-closed region that is only a part of it. In the transitive case it constructs a motion that comes arbitrarily near to all points in both
-directions of time (Chapter VII, § 11, pp. 205–207 of {cite}`Birkhoff1927`). The construction chooses smaller and smaller neighbourhoods,
-whereas the proof of {prf:ref}`thm-points-with-dense-orbits` uses comeagre sets.
+says that the seventh chapter, from its fifth section on, is closely related to two of his earlier papers. One of them is the memoir on the
+transformations of surfaces in volume 43 of Acta Mathematica {cite:p}`Birkhoff1920`, of which it names Sections 54 to 57 (p. 189 of
+{cite}`Birkhoff1927`). We report this after the two books and have not seen the memoir. The chapter considers the flow of a system of
+differential equations with analytic right-hand sides on a closed manifold. A connected part of the set of its central motions is called
+transitive if every small neighbourhood in it sweeps out a dense subset of this part as the time increases. The book shows that this fails
+if and only if there is an invariant closed region that is only a part of it. In the transitive case it constructs a motion that comes
+arbitrarily near to all points in both directions of time, and says that the alpha-limit set and the omega-limit set of this motion consist
+of all points (Chapter VII, § 11, pp. 205–207 of {cite}`Birkhoff1927`). This is condition (c) of
+{prf:ref}`thm-dense-forward-orbits-of-flows`, for both directions. The construction chooses smaller and smaller neighbourhoods, whereas the
+proof of {prf:ref}`thm-points-with-dense-orbits` uses comeagre sets.
 
 Hedlund's survey of 1939 on geodesic flows distinguishes several kinds of transitivity for flows with an invariant measure on complete
 separable metric spaces. It uses the term regional transitivity for the condition on open sets, and says, with reference to Birkhoff's book,
@@ -489,22 +604,27 @@ compares transitivity with a condition on late times, for commutative groups tha
 element. The condition requires transitions between any two nonempty open sets at times in every subsemigroup of $T$ that contains a
 translate of each compact set. On a complete separable metric space it holds if and only if the action is transitive and all points are
 non-wandering (9.17 and 9.22, pp. 76–77 of {cite}`GottschalkHedlund1955`). For homeomorphisms and flows of the real line on such a space
-transitivity alone suffices if all orbits are of the first category (9.23, p. 77 of {cite}`GottschalkHedlund1955`). The proof of
-{prf:ref}`thm-two-sided-and-forward-transitivity` also passes through the absence of wandering points. For a flow of $\mathbb{R}^n$ on a
-second countable space that satisfies the condition on late times, the vectors $t$ for which the powers of the map $\varphi_t$ satisfy it as
-well form a residual set (9.24, pp. 77–78 of {cite}`GottschalkHedlund1955`). In 1967 Furstenberg considered continuous maps of compact
-metric spaces and called the topologically transitive ones ergodic, by analogy with measure-preserving maps (Part II, Section 3, p. 26 of
-{cite}`Furstenberg1967`).
+transitivity alone suffices if all orbits are of the first category (9.23, p. 77 of {cite}`GottschalkHedlund1955`). In a metric space
+without isolated points every orbit of a homeomorphism is of the first category, because it is countable. So for complete separable metric
+spaces this result of 1955 contains {prf:ref}`thm-two-sided-and-forward-transitivity` and
+{prf:ref}`thm-transitive-flows-with-meagre-orbits`. The proofs on this page also pass through the absence of wandering points. For a flow of
+$\mathbb{R}^n$ on a second countable space that satisfies the condition on late times, the vectors $t$ for which the powers of the map
+$\varphi_t$ satisfy it as well form a residual set (9.24, pp. 77–78 of {cite}`GottschalkHedlund1955`). In 1967 Furstenberg considered
+continuous maps of compact metric spaces and called the topologically transitive ones ergodic, by analogy with measure-preserving maps (Part
+II, Section 3, p. 26 of {cite}`Furstenberg1967`).
 
 The definitions of topological transitivity in the literature are not all equivalent, because of isolated points, of the direction of time,
 and of the number $0$ as a transition time. Akin and Carlson compared seven conditions in 2012, for continuous maps. For Hausdorff spaces
-without isolated points they prove that two-sided transitivity implies that every set $N_f(U,V)$ of transition times between nonempty open
-sets is infinite (Proposition 4.2 of {cite}`AkinCarlson2012`). A Hausdorff space with an isolated point and a topologically transitive map
-is a single periodic orbit (Theorem 5.1(a) of {cite}`AkinCarlson2012`). For Hausdorff spaces without isolated points that are second
-countable and not of the first category all seven conditions are equivalent, among them topological transitivity, the existence of a dense
-forward orbit, and the existence of a point $x$ with $\omega(x)=X$ (Theorem 1.4 of {cite}`AkinCarlson2012`). They also show that on a $T_1$
-space without isolated points a map is topologically transitive if there is a dense orbit that is infinite in both directions or begins at a
-point without preimages (Proposition 9.1(a) of {cite}`AkinCarlson2012`). We cite their article in the version on arXiv.
+without isolated points, and without a condition of countability, they prove that two-sided transitivity implies that every set $N_f(U,V)$
+of transition times between nonempty open sets is infinite (Proposition 4.2 of {cite}`AkinCarlson2012`). A Hausdorff space with an isolated
+point and a topologically transitive map is a single periodic orbit (Theorem 5.1(a) of {cite}`AkinCarlson2012`). For Hausdorff spaces
+without isolated points that are second countable and not of the first category all seven conditions are equivalent, among them topological
+transitivity, the existence of a dense forward orbit, and the existence of a point $x$ with $\omega(x)=X$ (Theorem 1.4 of
+{cite}`AkinCarlson2012`). They also show that on a $T_1$ space without isolated points a map is topologically transitive if there is a dense
+orbit that is infinite in both directions or begins at a point without preimages (Proposition 9.1(a) of {cite}`AkinCarlson2012`).
+{prf:ref}`thm-two-sided-transitivity-in-baire-spaces` can be deduced from this, because the residual set in (9.19(5), p. 77 of
+{cite}`GottschalkHedlund1955`) contains a point with a dense two-sided orbit. We cite the article of Akin and Carlson in the version on
+arXiv.
 
 % formalisation-note
 
@@ -516,6 +636,7 @@ groups, and the statements on homeomorphisms. The finite sets of transition time
 transitive and forward transitive flows are in `Flow/Transitive.lean`. Some of the examples are in `TopologicalMixing.lean` (by Claude) and
 in the folder `TauCeti/Examples/Dynamics/Flow`. Of {prf:ref}`thm-dense-forward-orbits-of-maps` and
 {prf:ref}`thm-dense-forward-orbits-of-flows` only parts are there: transitivity in forward time gives a comeagre set of points with a dense
-forward orbit, and a homeomorphism is topologically transitive if some orbit visits every nonempty open set at arbitrarily late times.
-{prf:ref}`prop-isolated-points-of-transitive-maps`, {prf:ref}`prop-late-visits-of-maps`, and {prf:ref}`prop-minimal-maps-of-compact-spaces`
+forward orbit, and a homeomorphism is topologically transitive if some orbit visits every nonempty open set at arbitrarily late times. The
+two theorems on two-sided transitivity have links, but not the three lemmas. {prf:ref}`prop-isolated-points-of-transitive-maps`,
+{prf:ref}`prop-late-visits-of-maps`, {prf:ref}`thm-transitive-flows-with-meagre-orbits`, and {prf:ref}`prop-minimal-maps-of-compact-spaces`
 have no links.
