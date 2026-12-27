@@ -191,7 +191,7 @@
       [Gromov–Hausdorff distance](54-general-topology/65-gromov-hausdorff). A
       [Polish space](54-general-topology/03-polish-spaces) is separable and has a compatible
       complete metric, and by the Baire category theorem it is not a union of countably many
-      closed sets with empty interior
+      closed sets with empty interior, unless it is empty
       ([Baire category](54-general-topology/01-baire-category)).
   start:
     - heading: Uniform spaces
@@ -322,7 +322,7 @@
       groups the Baire category theorem gives results of
       [automatic continuity](54-general-topology/06-automatic-continuity).
     - >-
-      A contraction of a complete metric space has exactly one fixed point, by
+      A contraction of a nonempty complete metric space has exactly one fixed point, by
       [Banach's fixed-point theorem](54-general-topology/56-contracting-maps). Other pages
       treat [topological lattices](54-general-topology/93-topological-lattices) and the
       [topology of operator images](54-general-topology/07-operator-image-topology).

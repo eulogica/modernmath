@@ -19,8 +19,9 @@
       A [Riemann surface](30-complex-variable/01-riemann-surfaces) is a connected complex
       manifold of dimension one. Many of them are quotients of the hyperbolic plane by
       [Fuchsian groups](30-complex-variable/06-fuchsian-riemann-surfaces), the discrete groups
-      of its isometries, and [Kleinian groups](30-complex-variable/12-kleinian-groups) act in
-      the same way on hyperbolic three-space.
+      of its isometries that preserve the orientation, and
+      [Kleinian groups](30-complex-variable/12-kleinian-groups) act in the same way on
+      hyperbolic three-space.
 30Axx:
   title: General properties of functions of one complex variable
   topics: holomorphic functions

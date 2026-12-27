@@ -51,8 +51,8 @@
       [Hölder continuous](35-partial-differential-equations/09-holder-continuity-weak-solutions),
       even if the coefficients are only bounded and measurable, and by
       [Harnack's inequality](35-partial-differential-equations/10-harnack-inequality-weak-solutions)
-      the values of a nonnegative solution at two points of a ball are comparable. If the
-      coefficients are Hölder continuous, the
+      the values of a solution at two points of a ball are comparable if it is nonnegative on
+      a larger ball. If the coefficients are Hölder continuous, the
       [Schauder estimates](35-partial-differential-equations/13-schauder-estimates) bound the
       second derivatives.
     - >-

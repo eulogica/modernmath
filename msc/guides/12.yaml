@@ -29,8 +29,8 @@
   about:
     - >-
       A [real closed field](12-field-theory/01-real-closed-fields) is a real field with no
-      proper real algebraic extension. Its positive elements are the squares, and it becomes
-      algebraically closed when a square root of \(-1\) is adjoined.
+      proper real algebraic extension. Its positive elements are the squares of its nonzero
+      elements, and it becomes algebraically closed when a square root of \(-1\) is adjoined.
     - >-
       This sub-area is for polynomials with real and complex coefficients, their
       factorization, and the location of their zeros, and for fields related to sums of

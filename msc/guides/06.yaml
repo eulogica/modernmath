@@ -16,8 +16,8 @@
       A [partially ordered group](06-order/01-partially-ordered-groups) has an order that both
       multiplications preserve. If the order is total, the group is
       [bi-orderable](06-order/02-bi-orderable-groups), and by Hölder's theorem the
-      [Archimedean](06-order/03-archimedean-groups) ordered groups are exactly the subgroups
-      of the additive group of the real numbers. In a
+      [Archimedean](06-order/03-archimedean-groups) ordered groups are, up to isomorphism,
+      exactly the subgroups of the additive group of the real numbers. In a
       [lattice-ordered group](06-order/05-lattice-ordered-groups) the order is a lattice.
       [Ordered rings](06-order/06-ordered-rings) and
       [lattice-ordered rings](06-order/07-lattice-ordered-rings) have an order that
@@ -99,11 +99,11 @@
   about:
     - >-
       A [partially ordered group](06-order/01-partially-ordered-groups) is a group with a
-      partial order that both multiplications preserve, and it is determined by its positive
-      elements. A group is [bi-orderable](06-order/02-bi-orderable-groups) if it has a total
-      order of this kind; such a group has no torsion and unique roots. By Hölder's theorem
-      the [Archimedean](06-order/03-archimedean-groups) ordered groups are exactly the
-      subgroups of the additive group of the real numbers, and the
+      partial order that both multiplications preserve, and the order is determined by the
+      positive elements. A group is [bi-orderable](06-order/02-bi-orderable-groups) if it has
+      a total order of this kind; such a group has no torsion and unique roots. By Hölder's
+      theorem the [Archimedean](06-order/03-archimedean-groups) ordered groups are, up to
+      isomorphism, exactly the subgroups of the additive group of the real numbers, and the
       [convex subgroups](06-order/04-convex-subgroups) of an ordered group form a chain whose
       steps are Archimedean.
     - >-

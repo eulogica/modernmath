@@ -17,11 +17,12 @@
       over a product by integrating twice.
     - >-
       By the [Radon–Nikodym theorem](28-measure-and-integration/18-radon-nikodym-theorem) a
-      measure that vanishes on the null sets of another one is given by a density. On a
-      locally compact space the positive functionals on the continuous functions with compact
-      support are [integrals](28-measure-and-integration/22-riesz-markov-kakutani), and every
-      locally compact group has a [Haar measure](28-measure-and-integration/23-haar-measure),
-      which translations preserve.
+      σ-finite measure that vanishes on the null sets of another σ-finite measure is given by
+      a density. On a locally compact space the positive functionals on the continuous
+      functions with compact support are
+      [integrals](28-measure-and-integration/22-riesz-markov-kakutani), and every locally
+      compact group has a [Haar measure](28-measure-and-integration/23-haar-measure), which
+      translations from one side preserve.
 28Axx:
   title: Classical measure theory
   topics: measures, the Lebesgue integral, and product measures
@@ -42,8 +43,8 @@
       The [product](28-measure-and-integration/10-product-measures) of two measures measures
       sets by the integral of the sizes of their sections. The
       [Lebesgue decomposition](28-measure-and-integration/18-radon-nikodym-theorem) splits a
-      measure into a part that has a density with respect to another measure and a part that
-      is singular to it. Measures on a topological space
+      σ-finite measure into a part that has a density with respect to another σ-finite measure
+      and a part that is singular to it. Measures on a topological space
       [converge weakly](28-measure-and-integration/29-weak-convergence-of-measures) if the
       integrals of all bounded continuous functions converge, and by
       [Prokhorov's theorem](28-measure-and-integration/30-tight-sets-of-measures) tight sets

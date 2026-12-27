@@ -16,7 +16,7 @@
       self-adjoint, unitary, and normal operators are defined.
     - >-
       The operators of differential equations are often
-      [unbounded](47-operator-theory/05-unbounded-operators). They generate
+      [unbounded](47-operator-theory/05-unbounded-operators). Many of them generate
       [strongly continuous semigroups](47-operator-theory/08-strongly-continuous-semigroups)
       of bounded operators, which solve the
       [abstract Cauchy problem](47-operator-theory/11-abstract-cauchy-problem) \(u'=Au\) with

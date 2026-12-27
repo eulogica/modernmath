@@ -181,10 +181,11 @@
       consists of the functions in \(L^p(\Omega)\) whose weak derivatives are in
       \(L^p(\Omega)\). By the
       [Sobolev inequalities](46-functional-analysis/98-sobolev-inequalities) such a function
-      is integrable to a greater power if \(p<n\), and by
+      on the whole space \(\mathbb{R}^n\) is integrable to a greater power if \(p<n\), and by
       [Morrey's inequality](46-functional-analysis/99-morrey-inequality) it is continuous if
-      \(p>n\). On a [Lipschitz domain](46-functional-analysis/101-sobolev-lipschitz-domains)
-      these results hold up to the boundary, where the functions have
+      \(p>n\). On a bounded
+      [Lipschitz domain](46-functional-analysis/101-sobolev-lipschitz-domains) the same is
+      true, and the functions have
       [traces](46-functional-analysis/102-traces-sobolev-functions).
     - >-
       The [Bochner integral](46-functional-analysis/118-bochner-integral) extends the Lebesgue

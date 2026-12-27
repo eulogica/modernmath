@@ -15,7 +15,7 @@
       An [elliptic curve](14-algebraic-geometry/02-weierstrass-equations) over a field is
       given by a cubic equation of a particular form. Its points form an
       [abelian group](14-algebraic-geometry/04-group-law), in which the sum of three points is
-      the neutral element if and only if they lie on a line.
+      the neutral element if and only if they lie on a line, counted with multiplicity.
 14Axx:
   title: Foundations of algebraic geometry
   topics: the prime spectrum of a commutative ring

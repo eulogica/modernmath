@@ -45,7 +45,7 @@
       distribution into the
       [posterior distribution](62-statistics/01-posterior-distributions-and-decisions), which
       Bayes's formula gives by densities. The Bayes risk is the smallest mean loss of a
-      decision, and the minimax risk the smallest loss in the worst case.
+      decision, and the minimax risk the smallest mean loss in the worst case.
     - >-
       This sub-area is also for complete classes, empirical Bayes procedures, admissibility,
       and compound decision problems.

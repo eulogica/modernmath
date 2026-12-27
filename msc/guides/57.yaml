@@ -30,9 +30,9 @@
     dimension at least three, and their volumes.
   about:
     - >-
-      In dimension at least three a manifold of finite volume has at most one
-      [hyperbolic metric](57-manifolds-and-cell-complexes/08-rigidity-and-volume), so that its
-      volume is an invariant of its topology.
+      In dimension at least three a manifold has, up to isometry, at most one complete
+      [hyperbolic metric](57-manifolds-and-cell-complexes/08-rigidity-and-volume) of finite
+      volume, so that this volume is an invariant of its topology.
     - >-
       This sub-area is for knots and their invariants, surfaces and their mapping class
       groups, 3-manifolds and 4-manifolds with their invariants and structures, and knots in

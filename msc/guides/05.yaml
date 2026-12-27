@@ -145,7 +145,7 @@
       Extremal graph theory asks how many edges a graph can have if it does not contain a
       given graph. [Turán's theorem](05-combinatorics/19-turan-theorem) answers this for
       complete graphs, and the [Erdős–Stone theorem](05-combinatorics/21-erdos-stone-theorem)
-      gives the order of growth for other graphs.
+      gives the order of growth for the other graphs that are not bipartite.
       [Szemerédi's regularity lemma](05-combinatorics/23-szemeredi-regularity-lemma) divides
       every large graph into a bounded number of parts whose pairs mostly look like random
       graphs.
@@ -180,7 +180,7 @@
           about: The largest number of edges of a graph without a given complete subgraph.
         - entry: 05-combinatorics/21-erdos-stone-theorem
           text: The Erdős–Stone theorem
-          about: The order of growth of that number for other forbidden graphs.
+          about: The order of growth of that number for forbidden graphs that are not bipartite.
         - entry: 05-combinatorics/23-szemeredi-regularity-lemma
           text: Szemerédi's regularity lemma
           about: The division of every large graph into parts that look random.

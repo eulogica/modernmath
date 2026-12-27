@@ -34,7 +34,7 @@
       itself.
     - >-
       With [smooth partitions of unity](58-global-analysis/04-smooth-partitions-of-unity)
-      every compact smooth manifold is embedded in a Euclidean space. Through every point
+      every compact smooth manifold can be embedded in a Euclidean space. Through every point
       there is an [integral curve](58-global-analysis/05-vector-fields-integral-curves) of a
       given vector field. The pages build on each other in this order.
     - >-

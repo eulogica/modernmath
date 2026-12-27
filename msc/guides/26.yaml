@@ -16,8 +16,9 @@
       with the derivative by the fundamental theorem of calculus.
     - >-
       In several variables, and more generally between normed spaces, the
-      [derivative](26-real-functions/06-frechet-derivative) is a linear map. If it is
-      invertible at a point, then the function is invertible near this point, by the
+      [derivative](26-real-functions/06-frechet-derivative) is a linear map. If the derivative
+      is continuous and is invertible at a point, then the function is invertible near this
+      point, by the
       [inverse function theorem](26-real-functions/07-inverse-implicit-functions), and the
       derivative also gives the factor in the
       [change of variables](26-real-functions/10-change-of-variables) of an integral.

@@ -56,7 +56,7 @@
       an element of the first and an element of the second. The
       [Cauchy–Davenport theorem](11-number-theory/01-cauchy-davenport-theorem) says that
       sumsets modulo a prime number are large. The sets whose sumset is not much larger than
-      the set itself have a structure close to that of a subgroup: by the
+      the set itself are special: by the
       [Plünnecke–Ruzsa inequality](11-number-theory/08-plunnecke-ruzsa-inequality) their
       longer sums are small too, and in groups that need not be abelian they lead to
       [approximate groups](11-number-theory/09-approximate-groups).
@@ -281,9 +281,9 @@
   about:
     - >-
       A number field is a finite extension of the field of rational numbers. Its
-      [ring of integers](11-number-theory/20-ring-of-integers) consists of the roots of monic
-      polynomials with coefficients in \(\mathbb{Z}\), and has the place in the number field
-      that \(\mathbb{Z}\) has in \(\mathbb{Q}\). The
+      [ring of integers](11-number-theory/20-ring-of-integers) consists of its elements that
+      are roots of monic polynomials with coefficients in \(\mathbb{Z}\), and has the place in
+      the number field that \(\mathbb{Z}\) has in \(\mathbb{Q}\). The
       [trace, the norm, and the discriminant](11-number-theory/19-trace-norm-discriminant)
       turn questions about an extension into questions about the smaller field.
     - >-
