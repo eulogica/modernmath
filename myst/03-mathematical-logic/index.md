@@ -60,6 +60,8 @@ the identity of a group $G$ is $1_G$, and for a closed subgroup $H$ of $G$,
 $G/H$ is the space of left cosets $gH$. In
 [](#sec-polish-subgroups) to [](#sec-operator-ranges) other conventions apply: $\mathbb{N}=\{1,2,\dots\}$ and $\omega=\{0,1,\dots\}$.
 
+[](#sec-borel-upper-bounds) asks whether all $F_\sigma$ equivalence relations have a common Borel upper bound. [](#sec-reductions-on-conull-sets) asks what changes if one can discard null sets. Two sources of examples are shifts on a quadrant ([](#sec-quadrant-shifts)) and actions of solvable groups ([](#sec-hyperfinite-solvable-actions)). Other pages treat graphings ([](#sec-borel-graphings)), cones of degrees ([](#sec-splitting-game)) and countable families of analytic sets ([](#sec-analytic-generators)).
+
 ```{toctree}
 :maxdepth: 1
 :glob:

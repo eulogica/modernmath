@@ -86,6 +86,8 @@ the pages on single maps fix the rest of their notation on the page on
 are left actions. Which uniform structure of a group is called left and which right is
 a matter of convention; the names used here are fixed in {prf:ref}`def-ruc`.
 
+A lattice action can be studied through tilings chosen continuously on its orbits ([](#sec-rectangular-lattice-tilings)). The graph of a monoid action also has a dimension at large scales ([](#sec-asymptotic-dimension-monoids)). For shifts presented by finite matrices, [](#sec-strong-shift-equivalence) treats the decision problem for conjugacy.
+
 ```{toctree}
 :maxdepth: 1
 :glob:

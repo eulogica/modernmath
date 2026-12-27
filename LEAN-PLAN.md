@@ -723,12 +723,12 @@ actions and Borel reducibility is not in Mathlib yet, so for these the first goa
 
 Decided on 6 December 2026:
 
-* **Who is named in the headers.** The editor, Martino Lupini, is the copyright holder
-  and the author named in the header of every Lean file written for ModernMath; the
-  module docstring of each file says that it was written with the assistance of an AI
-  model, and names it. Pull requests to Mathlib are opened, and the discussions on the
-  Lean Zulip written, by the editor or by a Lean collaborator he names, after reworking
-  the code, as Mathlib's rules require.
+* **Who is named in the headers.** Martino Lupini is the copyright holder and the author
+  named in the header of every Lean file written for ModernMath; the module docstring of
+  each file says that it was written with the assistance of an AI model, and names it.
+  Pull requests to Mathlib are opened, and the discussions on the Lean Zulip written, by
+  him or by a Lean collaborator he names, after reworking the code, as Mathlib's rules
+  require.
 * **One repository.** The Lean library stays in this repository, in `formal/lean/`, so
   that a statement and its Lean code change in one pull request; its workflow runs only
   when `formal/lean/` changes. A folder ready for Mathlib can be split off later if
