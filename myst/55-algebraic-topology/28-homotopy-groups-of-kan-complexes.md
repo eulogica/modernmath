@@ -156,7 +156,10 @@ So the operations $\cdot_i$ and $\cdot_{i+1}$ are equal, and $[a]\cdot_i[b]=[b]\
 (3) We write the group additively. Let $0\leq i<n$ and $e\in P_n(K,x)$, and let $a_i',a_{i+1}'\in P_n(K,x)$ with $[a_i']=[a_i]-[e]$ and $[a_{i+1}']=[a_{i+1}]-[e]$. We put $a_j'=a_j$ for $j\notin\{i,i+1\}$, and we show that $(a_j)$ bounds if and only if $(a_j')$ bounds. Let $q=i+2$. We apply {prf:ref}`prop-pointed-simplex-tuples`(3) with
 
 $$
-m_{jq}=a_j,\quad m_{j,q+1}=a_j'\quad(j<q),\qquad m_{q,j+1}=a_j\quad(j\geq q),\qquad m_{q+1,j+1}=a_j\quad(j>q),
+\begin{aligned}
+m_{jq}&=a_j,\quad m_{j,q+1}=a_j'\quad(j<q),\\
+m_{q,j+1}&=a_j\quad(j\geq q),\qquad m_{q+1,j+1}=a_j\quad(j>q),
+\end{aligned}
 $$
 
 $m_{i,i+1}=e$, and $m_{pp'}=x$ for all other pairs $p<p'$. Then $R_q=(a_j)$ and $R_{q+1}=(a_j')$. For $j<i$ the family $R_j$ has $a_j$ in the places $q-1$ and $q$. For $j\in\{i,i+1\}$ it has $e$, $a_j$, $a_j'$ in the places $i$, $i+1$, $i+2$, and it bounds by (2), because $[a_j']+[e]=[a_j]$. For $j>q+1$ the family $R_j$ has $a_{j-1}$ in the places $q$ and $q+1$. All other members of these families are $x$. So all families except $R_q$ and $R_{q+1}$ bound, and the assertion follows.
@@ -284,13 +287,17 @@ is a homotopy from $c$ to $a\odot b$. If $t_j=0$ for some $j\leq n-2$, then its 
 *Cubes.* Let $q_0$ be the map from the point $[0,1]^0$ to the point $\Delta^0$. For $n\geq1$ let
 
 $$
-q_n(s_1,\dots,s_n)=\bigl(u_0,\dots,u_{n-2},(1-s_1)u_{n-1},s_1u_{n-1}\bigr)\quad\text{with }u=q_{n-1}(s_2,\dots,s_n)\in\Delta^{n-1}.
+q_n(s_1,\dots,s_n)=\bigl(u_0,\dots,u_{n-2},(1-s_1)u_{n-1},s_1u_{n-1}\bigr),
 $$
 
+where $u=q_{n-1}(s_2,\dots,s_n)\in\Delta^{n-1}$.
 A point $t\in\Delta^n$ determines $u=(t_0,\dots,t_{n-2},t_{n-1}+t_n)$, and it determines $s_1=t_n/(t_{n-1}+t_n)$ if $t_{n-1}+t_n>0$. The point $t$ belongs to $\partial\Delta^n$ if and only if $u\in\partial\Delta^{n-1}$ or $s_1\in\{0,1\}$. So by induction $q_n\colon[0,1]^n\to\Delta^n$ is surjective, $q_n^{-1}(\partial\Delta^n)=\partial[0,1]^n$, and $q_n$ is injective on the interior of the cube. The maps $q_n$ and $q_n\times\mathrm{id}_{[0,1]}$ are continuous surjective maps of compact Hausdorff spaces, and hence quotient maps. Therefore $a\mapsto a\circ q_n$ is a bijection of $P_n(\operatorname{Sing}T,y)$ onto the set of the $n$-dimensional loops at $y$, and two elements of $P_n(\operatorname{Sing}T,y)$ are homotopic relative to $\partial\Delta^n$ if and only if their images are homotopic relative to $\partial[0,1]^n$. If $t=q_n(s)$, then $t_{n-1}=(1-s_1)u_{n-1}$ and $t_n=s_1u_{n-1}$. So $t_{n-1}\geq t_n$ if $s_1\leq\tfrac12$, and then
 
 $$
-(t_0,\dots,t_{n-2},t_{n-1}-t_n,2t_n)=\bigl(u_0,\dots,u_{n-2},(1-2s_1)u_{n-1},2s_1u_{n-1}\bigr)=q_n(2s_1,s_2,\dots,s_n).
+\begin{aligned}
+(t_0,\dots,t_{n-2},t_{n-1}-t_n,2t_n)&=\bigl(u_0,\dots,u_{n-2},(1-2s_1)u_{n-1},2s_1u_{n-1}\bigr)\\
+&=q_n(2s_1,s_2,\dots,s_n).
+\end{aligned}
 $$
 
 Similarly $(t_0,\dots,t_{n-2},2t_{n-1},t_n-t_{n-1})=q_n(2s_1-1,s_2,\dots,s_n)$ if $s_1\geq\tfrac12$. Hence $(a\odot b)\circ q_n=(a\circ q_n)\cdot(b\circ q_n)$, with the product of {prf:ref}`def-homotopy-groups`. So $[a]\mapsto[a\circ q_n]$ is an isomorphism of groups. It is natural because $f\circ(a\circ q_n)=(f\circ a)\circ q_n$ for every continuous map $f$.

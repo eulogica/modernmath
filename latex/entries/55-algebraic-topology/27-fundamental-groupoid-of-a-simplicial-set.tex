@@ -137,7 +137,10 @@ If they hold, then the edges $e$ and $e'$ are called \emph{homotopic}. This is a
 \uses{def:simplicial-set, def:simplicial-homotopy, thm:boundary-horn-maps, thm:prism-filtration, prop:simplicial-identities}
 We write $(a_0,a_1,a_2)$ for a $2$-simplex $w$ with $d_iw=a_i$. Let $z$ be a $3$-simplex with the vertices $0,\dots,3$, and let $a_{ij}$ be its edge from $i$ to $j$. By Proposition~\ref{prop:simplicial-identities} its faces are
 \[
-d_0=(a_{23},a_{13},a_{12}),\quad d_1=(a_{23},a_{03},a_{02}),\quad d_2=(a_{13},a_{03},a_{01}),\quad d_3=(a_{12},a_{02},a_{01}).
+\begin{aligned}
+d_0z&=(a_{23},a_{13},a_{12}),&\quad d_1z&=(a_{23},a_{03},a_{02}),\\
+d_2z&=(a_{13},a_{03},a_{01}),&\quad d_3z&=(a_{12},a_{02},a_{01}).
+\end{aligned}
 \]
 By Theorem~\ref{thm:boundary-horn-maps} three $2$-simplices with matching edges in the places $d_i$ with $i\neq k$ define a simplicial map $\Lambda_k[3]\to X$. If $k\in\{1,2\}$, then there is a $3$-simplex with these faces, and $d_k$ is a fourth $2$-simplex. For an edge $e$ from $x$ to $y$ we have $s_0e=(e,e,s_0x)$ and $s_1e=(s_0y,e,e)$. We write $e\,L\,e'$ if (1) holds and $e\,R\,e'$ if (2) holds.
 

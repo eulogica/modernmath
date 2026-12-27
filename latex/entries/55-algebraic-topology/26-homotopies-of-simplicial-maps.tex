@@ -49,7 +49,10 @@ h_i\colon X_n\to Y_{n+1},\qquad h_i(x)=h(s_ix,\chi_{i+1})\quad(0\leq i\leq n)
 \]
 are a combinatorial homotopy from $f$ to $g$, where $\chi_{i+1}\in\Delta[1]_{n+1}$. This is a bijection between the homotopies and the combinatorial homotopies from $f$ to $g$. The homotopy that belongs to a combinatorial homotopy $(h_i)$ is given on $x\in X_n$ by
 \[
-h(x,\chi_0)=g(x),\qquad h(x,\chi_{n+1})=f(x),\qquad h(x,\chi_k)=d_kh_k(x)=d_kh_{k-1}(x)\quad(1\leq k\leq n).
+\begin{aligned}
+h(x,\chi_0)&=g(x),\qquad h(x,\chi_{n+1})=f(x),\\
+h(x,\chi_k)&=d_kh_k(x)=d_kh_{k-1}(x)\quad(1\leq k\leq n).
+\end{aligned}
 \]
 \end{proposition}
 
@@ -76,7 +79,10 @@ We show that $h$ is a simplicial map. By Proposition~\ref{prop:simplex-category-
 
 Let $i<k$. We use the second formula for $h(x,\chi_k)$, and we have to compare $d_ih(x,\chi_k)=d_id_kh_{k-1}(x)=d_{k-1}d_ih_{k-1}(x)$ with $h(d_ix,\chi_{k-1})$. If $i<k-1$, then $d_ih_{k-1}=h_{k-2}d_i$, and $d_{k-1}h_{k-2}(d_ix)=h(d_ix,\chi_{k-1})$. If $i=k-1\geq1$, then
 \[
-d_{k-1}d_{k-1}h_{k-1}(x)=d_{k-1}d_{k-1}h_{k-2}(x)=d_{k-1}d_kh_{k-2}(x)=d_{k-1}h_{k-2}(d_{k-1}x)=h(d_{k-1}x,\chi_{k-1}).
+\begin{aligned}
+d_{k-1}d_{k-1}h_{k-1}(x)&=d_{k-1}d_{k-1}h_{k-2}(x)=d_{k-1}d_kh_{k-2}(x)\\
+&=d_{k-1}h_{k-2}(d_{k-1}x)=h(d_{k-1}x,\chi_{k-1}).
+\end{aligned}
 \]
 If $i=k-1=0$, then $d_0d_0h_0(x)=d_0g(x)=g(d_0x)=h(d_0x,\chi_0)$.
 
