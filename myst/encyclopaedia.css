@@ -137,6 +137,15 @@ img.mm-area-banner-dark { display: none; }
   details:has(iframe[src*="/depgraph/"]) > summary { font-size: 1rem; }
 }
 
+/* Room for the five items of the top menu (site.nav in myst.yml) on one line, where the
+   window is just wide enough for the theme to show them; the search box gives way.
+   msc/tools/area.css does the same for the pages of the classes of MSC2020. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .myst-top-nav-bar > div:first-child { margin-right: 12px; }
+  .myst-top-nav-bar div:has(> .myst-top-nav-item) { flex-shrink: 0; padding-right: 16px; }
+  .myst-top-nav-bar .myst-top-nav-item, .myst-top-nav-bar .myst-top-nav-dropdown { margin-left: 0; margin-right: 0; }
+}
+
 /* The foot of every page is folded (tools/source_links.py): the note on the formalisation
    of the entry, its source, date, copies for programs and licence. The Bibliography, which
    the theme writes after the page (in the section "references"), opens and closes with it; it
