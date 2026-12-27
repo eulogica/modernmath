@@ -164,6 +164,9 @@ jobs:
                   raise SystemExit('robots.txt must point to the public sitemap')
               path.write_text(updated, encoding='utf-8')
           PY
+          # The scripts, style sheets and fonts of other projects, from the site itself: no page
+          # may load anything from another host (see latex/tools/libraries.py).
+          python3 ../latex/tools/libraries.py "$GITHUB_WORKSPACE/_site"
           # Link previews, canonical addresses, the home-screen icon and same-tab links
           # within modernmath.com on every MyST page (see tools/head_tags.py).
           python3 tools/head_tags.py "$GITHUB_WORKSPACE/_site"
@@ -212,6 +215,9 @@ jobs:
 
       - name: Check that no raw TeX shows on the built site
         run: python3 latex/tools/check_site.py _site
+
+      - name: Check that no page loads anything from another host
+        run: python3 latex/tools/libraries.py --check _site
 
       - name: Check that every internal link and anchor of the built site exists
         run: python3 latex/tools/check_links.py _site
