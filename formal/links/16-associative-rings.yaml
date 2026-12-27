@@ -468,6 +468,13 @@ def:central-simple:
     checked: 2026-12-25
 
 thm:skolem-noether:
+  - decl: [AlgEquiv.eq_linearEquivConjAlgEquiv, LinearEquiv.conjAlgEquiv_ext_iff']
+    match: partial
+    note: >-
+      The case of the algebra of all endomorphisms of a vector space V over k: every isomorphism from End(V) to End(W) is the conjugation
+      by a linear isomorphism from V to W, which is unique up to a unit of k. V may have infinite dimension. This gives the statement on
+      the automorphisms of Mₙ(k), in terms of linear maps. Other central simple algebras are not covered.
+    checked: 2026-12-27
   - decl: [TauCeti.exists_unit_conj_of_algEquiv, TauCeti.skolemNoether, Matrix.ProjGenLinGroup.innerAut_bijective]
     source: tauceti
     match: partial

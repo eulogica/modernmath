@@ -147,6 +147,11 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
   .side{display:none;position:fixed;z-index:29;left:0;top:60px;bottom:0;height:auto;width:min(75vw,350px);padding:16px;background:var(--bg);box-shadow:4px 0 18px var(--shadow)}
   .menu-open .side{display:block}
 }
+/* Room for the five items of the top menu, which would run into the search box. */
+@media(min-width:1024px) and (max-width:1279px){
+  header.site nav{gap:0 16px;margin-left:12px}
+  header.site form.mm-search{width:14rem}
+}
 @media(max-width:1023px){
   header.site nav{display:none}
   .side .links{display:block}
