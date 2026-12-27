@@ -516,7 +516,7 @@ SUN = ("M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-
 SITE_NAV = [("Guide", "/guide/"), ("Search", "/search/"),
             ("Explore", [("Tree of subjects", BASE), ("Dependency graphs", "/depgraph/"),
                          ("Proof trees", "/proof-tree/"), ("Atlas", "/atlas/")]),
-            ("LaTeX version", "/latex/")]
+            ("LaTeX version", "/latex/"), ("Privacy", "/privacy/")]
 # The theme that the reader chose on a MyST page holds here too, and the other way round.
 THEME = ('<script>document.documentElement.classList.add(localStorage.getItem("myst:theme")??'
          '(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"))</script>')
