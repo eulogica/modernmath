@@ -1,25 +1,29 @@
 (sec-unique-ergodicity)=
 # Unique ergodicity
 
-A map is uniquely ergodic if it has exactly one invariant probability measure. For such a continuous map of a compact metrizable space the
-averages of every continuous function along the orbits converge uniformly to the integral of the function. For example, the rotation of the
-circle by an irrational multiple $\alpha$ of the full turn is uniquely ergodic, and its invariant measure is the normalised arc length. It
-follows that the fractional parts of the numbers $0,\alpha,2\alpha,3\alpha,\dots$ are uniformly distributed: the share of the first $n$ of
-them that lie in a given interval of $[0,1)$ converges to the length of the interval as $n\to\infty$.
+A measurable map of a space into itself is uniquely ergodic if it has exactly one invariant probability measure. If moreover the space is
+compact and metrizable and the map is continuous, then the averages of every continuous function along the orbits converge uniformly to the
+integral of the function for this measure. For example, let $\alpha$ be an irrational number. The rotation of the circle by $\alpha$ full
+turns is uniquely ergodic, and its invariant measure is the normalised arc length. It follows that the fractional parts of the numbers
+$0,\alpha,2\alpha,3\alpha,\dots$ are uniformly distributed: the share of the first $n$ of them that lie in a given interval of $[0,1)$
+converges to the length of the interval as $n\to\infty$.
 
-This page contains, as its main results, the theorem that the averages of a continuous function converge uniformly to a constant if and only
-if all invariant measures give it the same integral ({prf:ref}`thm-averages-with-a-constant-limit`); the characterisation of unique
-ergodicity by uniform convergence ({prf:ref}`thm-unique-ergodicity-and-uniform-convergence`); the theorem that a uniquely ergodic map is
-minimal on the support of its measure ({prf:ref}`thm-minimality-of-uniquely-ergodic-maps`); the unique ergodicity of the rotations of
-compact groups by elements with dense powers ({prf:ref}`thm-rotations-with-dense-powers`), with the equidistribution theorem for irrational
-rotations ({prf:ref}`thm-equidistribution-of-multiples` and {prf:ref}`cor-equidistribution-in-arcs`); and Furstenberg's theorem on group
-extensions ({prf:ref}`thm-furstenberg-group-extensions`), with the equidistribution of the numbers $k^2\alpha+k\beta+\gamma$ for irrational
-$\alpha$ ({prf:ref}`thm-equidistribution-of-squares`).
+This page contains, as its main results, the theorem that the averages of a continuous function along the orbits of a continuous map of a
+compact Hausdorff space converge uniformly to a constant if and only if all invariant regular probability measures give the function the
+same integral ({prf:ref}`thm-averages-with-a-constant-limit`); the characterisation of the uniquely ergodic continuous maps of compact
+metrizable spaces by uniform convergence ({prf:ref}`thm-unique-ergodicity-and-uniform-convergence`); the theorem that such a map is minimal
+on the support of its measure ({prf:ref}`thm-minimality-of-uniquely-ergodic-maps`); the unique ergodicity of the rotation of a compact
+metrizable group by an element with dense powers ({prf:ref}`thm-rotations-with-dense-powers`), with the equidistribution theorem for
+irrational rotations of the circle ({prf:ref}`thm-equidistribution-of-multiples` and {prf:ref}`cor-equidistribution-in-arcs`); and
+Furstenberg's theorem that a group extension of a uniquely ergodic map is uniquely ergodic if the product of the invariant measure and the
+Haar measure is ergodic for it ({prf:ref}`thm-furstenberg-group-extensions`), with the equidistribution of the numbers
+$k^2\alpha+k\beta+\gamma$ for irrational $\alpha$ ({prf:ref}`thm-equidistribution-of-squares`).
 
-It also contains the definition of uniquely and strictly ergodic maps ({prf:ref}`def-uniquely-ergodic-map`); the ergodicity of the unique
-invariant measure ({prf:ref}`prop-unique-invariant-measure-is-ergodic`); a characterisation by generic points
-({prf:ref}`cor-unique-ergodicity-and-generic-points`); the visits of the orbits to open sets, closed sets, and sets with a null frontier
-({prf:ref}`prop-visits-of-uniquely-ergodic-maps`); and examples of maps that are uniquely ergodic and not minimal, or not uniquely ergodic
+It also contains the definition of uniquely ergodic, minimal, and strictly ergodic maps ({prf:ref}`def-uniquely-ergodic-map`); the
+ergodicity of the unique invariant measure ({prf:ref}`prop-unique-invariant-measure-is-ergodic`); and, for continuous maps of compact
+metrizable spaces, a characterisation of unique ergodicity by generic points ({prf:ref}`cor-unique-ergodicity-and-generic-points`), the
+frequencies of the visits of the orbits to open sets, closed sets, and sets with a null frontier
+({prf:ref}`prop-visits-of-uniquely-ergodic-maps`), and examples of maps that are uniquely ergodic and not minimal, or not uniquely ergodic
 ({prf:ref}`ex-uniquely-ergodic-maps`).
 
 **Conventions.** The conventions are those of [](#sec-invariant-measures-of-continuous-maps) and
@@ -27,14 +31,19 @@ invariant measure ({prf:ref}`prop-unique-invariant-measure-is-ergodic`); a chara
 measures on $X$, $\mathcal{P}_T(X)$ is the set of the invariant ones for a measurable map $T$, and $\mathcal{P}^{\mathrm{r}}_T(X)$ is the
 set of the regular invariant ones for a continuous map $T$ of a compact Hausdorff space. The Birkhoff averages of a function $f$ are written
 $A_nf$, and $A_n1_A(x)=\frac1n\big|\{k\in\mathbb{N}:k<n,\ T^k(x)\in A\}\big|$ is the share of the first $n$ points of the orbit of $x$ that
-lie in $A$. The frontier of a set $A$ is $\partial A$. The notation for the circle is that of [](#sec-circle-group):
-$\pi_p\colon\mathbb{R}\to\mathbb{T}_p$ is the projection onto $\mathbb{T}_p=\mathbb{R}/p\mathbb{Z}$, and $\pi\colon\mathbb{R}\to\mathbb{T}$
-is the one for $p=1$.
+lie in $A$. The frontier of a set $A$ is $\partial A$. If $X$ and $Y$ are compact metrizable spaces, then the Borel sets of $X\times Y$ are
+the members of the product of the two $\sigma$-algebras of Borel sets ({prf:ref}`prop-borel-sets-of-products`(2)). The notation for the
+circle is that of [](#sec-circle-group): $\pi_p\colon\mathbb{R}\to\mathbb{T}_p$ is the projection onto
+$\mathbb{T}_p=\mathbb{R}/p\mathbb{Z}$, and $\pi\colon\mathbb{R}\to\mathbb{T}$ is the one for $p=1$. The rotation $v\mapsto v+u$ of
+$\mathbb{T}_p$ is $R_u$; it is irrational if $u$ has infinite order, and rational otherwise ({prf:ref}`def-circle-rotation`).
 
 (sec-ue-uniform-convergence)=
 ## Uniform convergence of averages
 
-:::{prf:definition} Uniquely ergodic and strictly ergodic maps
+For an invariant probability measure the averages of an integrable function along the orbits converge at almost every point. If a continuous
+map of a compact metrizable space has only one such measure, then the averages of every continuous function converge at every point.
+
+:::{prf:definition} Uniquely ergodic, minimal, and strictly ergodic maps
 :label: def-uniquely-ergodic-map
 
 1. A measurable map $T\colon X\to X$ of a measurable space $X$ is *uniquely ergodic* if it has exactly one invariant probability measure,
@@ -100,11 +109,13 @@ theorem $\int f\,d\mu=\int f\,d\nu$ for every continuous $f$, and so $\mu=\nu$
 ({prf:ref}`thm-measures-determined-by-continuous-functions`(1)).
 :::
 
-The proof also shows that a continuous map of a nonempty compact Hausdorff space has exactly one regular invariant probability measure if
-and only if the averages of every continuous function converge uniformly to a constant. It is enough to have the convergence for the
-functions in a set whose linear span is dense in $C(X,\mathbb{R})$, since $|A_nf-A_ng|\leq\sup|f-g|$ for all $f$ and $g$.
+With the Riesz–Markov–Kakutani theorem ({prf:ref}`thm-riesz-markov-kakutani`) in the place of
+{prf:ref}`thm-measures-determined-by-continuous-functions` the same argument shows that a continuous map of a nonempty compact Hausdorff
+space has exactly one regular invariant probability measure if and only if the averages of every continuous function converge uniformly to a
+constant. It is enough to have the uniform convergence to constants for the functions in a set whose linear span is dense in
+$C(X,\mathbb{R})$, since $|A_nf-A_ng|\leq\sup|f-g|$ for all $f$ and $g$.
 
-If the limits at the single points are constant, then the convergence is uniform.
+Convergence at every point to a constant is also enough, if it holds for every continuous function.
 
 :::{prf:corollary} Unique ergodicity and generic points
 :label: cor-unique-ergodicity-and-generic-points
@@ -162,11 +173,14 @@ closed set $F$ follows from the one for $X\setminus F$, since $A_n1_F=1-A_n1_{X\
 follows from (1).
 :::
 
-The condition on the frontier cannot be omitted. The orbit of a point under an irrational rotation is a countable set and hence a null set,
-but its own points stay in it all the time ({prf:ref}`ex-pointwise-ergodic-theorem`(3)).
+The condition on the frontier cannot be omitted. The forward orbit of a point under an irrational rotation is a countable set and hence a
+null set, but the point stays in it all the time ({prf:ref}`ex-pointwise-ergodic-theorem`(3)).
 
 (sec-ue-minimality)=
 ## Unique ergodicity and minimality
+
+A uniquely ergodic continuous map need not be minimal, but every orbit comes arbitrarily close to every point of the support of the
+invariant measure.
 
 :::{prf:theorem} Minimality of uniquely ergodic maps
 :label: thm-minimality-of-uniquely-ergodic-maps
@@ -202,6 +216,9 @@ orbits.
 (sec-ue-rotations)=
 ## Rotations of compact groups
 
+A topological group is called monothetic if the powers of one of its elements are dense in it, and such an element is called a topological
+generator of the group. The rotation of a compact metrizable group by a topological generator has only one invariant probability measure.
+
 :::{prf:theorem} Rotations with dense powers
 :label: thm-rotations-with-dense-powers
 
@@ -224,13 +241,18 @@ $\lambda_G$ by {prf:ref}`prop-haar-measure-compact-abelian`(2).
 The map is even strictly ergodic, since $\lambda_G$ is strictly positive ({prf:ref}`prop-haar-measure-properties`(1) and
 {prf:ref}`thm-minimality-of-uniquely-ergodic-maps`(2)). Conversely, let the map $x\mapsto ax$ of a compact metrizable group $G$ be uniquely
 ergodic. Its invariant measure is $\lambda_G$, and so the map is minimal for the same reason. In particular $\{a^n:n\in\mathbb{N}\}$, the
-orbit of the neutral element, is dense in $G$, and $G$ is abelian.
+orbit of the neutral element, is dense in $G$. So $a$ is a topological generator of $G$, and $G$ is abelian.
+
+The topological generators of the circle are its elements of infinite order. The forward orbits of an irrational rotation are dense
+({prf:ref}`thm-dense-or-finite-orbits`), and no closed set other than the empty set and the whole circle is mapped into itself
+({prf:ref}`thm-closed-invariant-sets-of-irrational-rotations`). Unique ergodicity says more: it gives the frequencies with which the orbits
+visit the arcs.
 
 :::{prf:theorem} Equidistribution of multiples
 :label: thm-equidistribution-of-multiples
 
 Let $p>0$, let $u\in\mathbb{T}_p$ be an element of infinite order, and let $\lambda_p$ be the Haar measure on $\mathbb{T}_p$ with
-$\lambda_p(\mathbb{T}_p)=1$. The rotation $v\mapsto v+u$ of $\mathbb{T}_p$ is uniquely ergodic, and its invariant probability measure is
+$\lambda_p(\mathbb{T}_p)=1$. The irrational rotation $R_u$ of $\mathbb{T}_p$ is uniquely ergodic, and its invariant probability measure is
 $\lambda_p$. Moreover
 
 $$
@@ -240,13 +262,13 @@ $$
 
 :::{prf:proof}
 The group $\mathbb{T}_p$ is compact and metrizable ({prf:ref}`thm-circle-topology`(2) and {prf:ref}`prop-circle-metric`(1)), and the
-multiples of $u$ are dense in it ({prf:ref}`thm-circle-dense-subgroups`(2)). So the first claim is
-{prf:ref}`thm-rotations-with-dense-powers`. By {prf:ref}`thm-unique-ergodicity-and-uniform-convergence` every point is generic for
-$\lambda_p$, and the measures on the left side are the empirical measures of the orbit of $0$.
+multiples of $u$ are dense in it ({prf:ref}`thm-dense-or-finite-orbits`). So the first claim is {prf:ref}`thm-rotations-with-dense-powers`.
+By {prf:ref}`thm-unique-ergodicity-and-uniform-convergence` every point is generic for $\lambda_p$, and the measures on the left side are
+the empirical measures of the orbit of $0$.
 :::
 
-In terms of real numbers and intervals the theorem has the following form. The convergence is uniform with respect to the point at which the
-sequence begins.
+Since an irrational rotation is also minimal, it is strictly ergodic. In terms of real numbers and intervals the theorem has the following
+form. The convergence is uniform with respect to the point at which the sequence begins.
 
 :::{prf:corollary} Equidistribution theorem
 :label: cor-equidistribution-in-arcs
@@ -263,11 +285,12 @@ uniformly for $x\in\mathbb{R}$.
 
 :::{prf:proof}
 Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. The element $\pi(\alpha)$ has infinite order
-({prf:ref}`prop-circle-torsion`(1)), and so the rotation $R(v)=v+\pi(\alpha)$ is uniquely ergodic with the invariant measure $\lambda$
+({prf:ref}`prop-circle-torsion`(1)), and so the rotation $R=R_{\pi(\alpha)}$ is uniquely ergodic with the invariant measure $\lambda$
 ({prf:ref}`thm-equidistribution-of-multiples`). The set $A=\pi(J)$ has the measure $\ell$
 ({prf:ref}`prop-integrals-of-periodic-functions`(3)), and its frontier consists of at most two points. A point is a null set of $\lambda$,
-because all points have the same measure and $\mathbb{T}$ is infinite. The number $x_k-\lfloor x_k\rfloor$ lies in $J$ if and only if
-$R^k(\pi(x))=\pi(x_k)$ lies in $A$. So the claim is {prf:ref}`prop-visits-of-uniquely-ergodic-maps`(2).
+because all points have the same measure and $\mathbb{T}$ is infinite. We have $R^k(\pi(x))=\pi(x_k)$
+({prf:ref}`prop-rules-for-circle-rotations`(1)), and this point lies in $A$ if and only if $x_k-\lfloor x_k\rfloor$ lies in $J$. So the
+claim is {prf:ref}`prop-visits-of-uniquely-ergodic-maps`(2).
 :::
 
 (sec-ue-group-extensions)=
@@ -334,11 +357,11 @@ Let $\alpha$ be an irrational number, and let $\lambda$ be the Haar measure on $
 :::
 
 :::{prf:proof}
-(1) Let $a=\pi(\alpha)$. It has infinite order ({prf:ref}`prop-circle-torsion`(1)). So the rotation $u\mapsto u+a$ is uniquely ergodic with
-the invariant measure $\lambda$ ({prf:ref}`thm-equidistribution-of-multiples`), and $T$ is its group extension by the map $\varphi(u)=2u+a$.
-By {prf:ref}`thm-furstenberg-group-extensions` the measure $\lambda\otimes\lambda$ is invariant, and it is enough to show that it is
-ergodic. So let $F$ be a bounded measurable real function on $\mathbb{T}\times\mathbb{T}$ with $F\circ T=F$; we show that it is constant
-almost everywhere ({prf:ref}`thm-ergodicity-and-invariant-functions`(3)).
+(1) Let $a=\pi(\alpha)$. It has infinite order ({prf:ref}`prop-circle-torsion`(1)). So the rotation $R_a$ is uniquely ergodic with the
+invariant measure $\lambda$ ({prf:ref}`thm-equidistribution-of-multiples`), and $T$ is its group extension by the map $\varphi(u)=2u+a$. By
+{prf:ref}`thm-furstenberg-group-extensions` the measure $\lambda\otimes\lambda$ is invariant, and it is enough to show that it is ergodic.
+So let $F$ be a bounded measurable real function on $\mathbb{T}\times\mathbb{T}$ with $F\circ T=F$; we show that it is constant almost
+everywhere ({prf:ref}`thm-ergodicity-and-invariant-functions`(3)).
 
 For $n\in\mathbb{Z}$ let $e_n(\pi(x))=e^{2\pi inx}$. The functions $e_n$ form an orthonormal basis of $L^2(\lambda)$
 ({prf:ref}`ex-eigenvalues-on-the-circle`). The function $F_n(u)=\int F(u,v)\overline{e_n(v)}\,d\lambda(v)$ is bounded and measurable. Since
@@ -385,10 +408,10 @@ In particular the fractional parts of the numbers $k^2\alpha$ are uniformly dist
 1. Let $X=\mathbb{Z}\cup\{\infty\}$ be the one-point compactification of the discrete space $\mathbb{Z}$, and let $T(k)=k+1$ for
    $k\in\mathbb{Z}$ and $T(\infty)=\infty$. This homeomorphism is uniquely ergodic with the invariant measure $\delta_\infty$, and it is not
    minimal.
-1. Let $u\in\mathbb{T}$ be an element of finite order. The rotation $v\mapsto v+u$ is not uniquely ergodic.
+1. Let $u\in\mathbb{T}$ be an element of finite order. The rational rotation $R_u$ is not uniquely ergodic.
 1. Let $b$ be an integer with $|b|\geq2$. The map $v\mapsto bv$ of $\mathbb{T}$ is not uniquely ergodic.
-1. Let $a\in\mathbb{T}$ be an element of infinite order. The rotation $R(v)=v+a$ is uniquely ergodic, but the map $(u,v)\mapsto(R(u),R(v))$
-   of $\mathbb{T}\times\mathbb{T}$ is not.
+1. Let $a\in\mathbb{T}$ be an element of infinite order. The irrational rotation $R=R_a$ is uniquely ergodic, but the map $R\times R$,
+   $(u,v)\mapsto(R(u),R(v))$, of $\mathbb{T}\times\mathbb{T}$ is not.
 :::
 
 :::{prf:proof}
@@ -398,10 +421,10 @@ Let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$. 
 sets have the same measure, which is $0$ because $\mu$ is finite, and $\mu(\{\infty\})=1$. The point $\infty$ is fixed, and so
 $\delta_\infty$ is invariant, and the orbit of $\infty$ is not dense.
 
-(2) The measure $\lambda$ is invariant, and so is the uniform measure on the finite orbit of $0$
-({prf:ref}`prop-ergodic-measures-with-atoms`(1)).
+(2) The measure $\lambda$ is invariant. The point $0$ is periodic ({prf:ref}`thm-orbits-of-rational-rotations`(1)), and so the uniform
+measure on its finite orbit is invariant as well ({prf:ref}`prop-ergodic-measures-with-atoms`(1)). It is different from $\lambda$.
 
-(3) The measure $\lambda$ is invariant ({prf:ref}`ex-measure-preserving-maps`(2)), and so is $\delta_0$.
+(3) The measure $\lambda$ is invariant ({prf:ref}`ex-measure-preserving-maps`(2)), and so is $\delta_0$, because $0$ is a fixed point.
 
 (4) The rotation $R$ is uniquely ergodic by {prf:ref}`thm-equidistribution-of-multiples`. The map $R\times R$ preserves
 $\lambda\otimes\lambda$. It also preserves the image $\varrho$ of $\lambda$ under the map $v\mapsto(v,v)$, which takes $R$ to $R\times R$
@@ -415,43 +438,52 @@ measure $\lambda\otimes\lambda$ is not ergodic for it.
 % history
 
 The theorem on the uniform distribution of the multiples of an irrational number is older than the notion of an invariant measure of a map.
-Weyl reports that it was proved in 1909 and 1910 by Bohl, by Sierpiński, and by himself (p. 316 of {cite}`Weyl1916`). Bohl came to it from
-the theory of secular perturbations in astronomy. He winds a thread with equidistant knots around a circle of circumference one, and shows
-that the share of the first $n$ knots that fall on a given arc converges to the length of the arc if the distance of the knots is
-irrational, uniformly for all positions of the arc and of the thread (§ 8, p. 222 of {cite}`Bohl1909`). This is
-{prf:ref}`cor-equidistribution-in-arcs`. The page of his own paper of 1910 to which Weyl refers has a theorem on the approximation of a real
-number $\alpha$ by fractions $\frac{a_n}{c_n}$ with $n\big(\alpha-\frac{a_n}{c_n}\big)\to0$ and $\frac{c_n}n\to0$, by which he passes from
-rational to irrational numbers in a limit formula for a series; the uniform distribution is not stated there (pp. 406–407 of
-{cite}`Weyl1910`). We have not seen Sierpiński's paper. In 1916 Weyl gave the proof with trigonometric sums, and characterised the uniformly
-distributed sequences by such sums (Satz 1 and Satz 2, pp. 315–316 of {cite}`Weyl1916`). He also treated the values
-$\varphi(1),\varphi(2),\dots$ of a real polynomial with an irrational coefficient other than the constant term. The estimate for the sums is
-uniform in the coefficients of lower degree than the highest irrational one (Satz 9 with its supplement, p. 326 of {cite}`Weyl1916`), which
-for quadratic polynomials gives the uniformity in {prf:ref}`thm-equidistribution-of-squares`(2).
+Weyl reports in 1916 that Bohl, Sierpiński, and he himself proved it in 1909 and 1910, and that these proofs approximate the irrational
+number by fractions (p. 316 of {cite}`Weyl1916`). We have not seen Sierpiński's paper. Bohl came to the theorem from the theory of secular
+perturbations in astronomy. He winds a thread with equidistant knots around a circle of circumference one, and shows that the share of the
+first $n$ knots that fall on a given arc converges to the length of the arc if the distance of the knots is irrational, uniformly for all
+positions of the arc and of the thread (§ 8, p. 222 of {cite}`Bohl1909`). This is {prf:ref}`cor-equidistribution-in-arcs`. Weyl's own paper
+of 1910 uses the approximation by fractions to pass from rational to irrational numbers in a limit formula for a series (pp. 406–407 of
+{cite}`Weyl1910`).
 
-Kryloff and Bogoliouboff assigned to each ergodic set of a flow on a compact metric space a single invariant measure (p. 710 of
-{cite}`KryloffBogoliouboff1936`); see [](#sec-ergodic-measures-ergodic-decomposition). Oxtoby's survey of 1952 calls a homeomorphism of a
-compact metric space uniquely ergodic if there is only one normalised invariant measure. He proves that the averages of the continuous
-functions then converge uniformly, that this property characterises these systems, and that there is only one minimal set ((5.1) to (5.3),
-pp. 123–124 of {cite}`Oxtoby1952`). A system is called strictly ergodic there if the whole space is a single ergodic set (p. 123 of
-{cite}`Oxtoby1952`).
+In 1916 Weyl gave the proof with trigonometric sums, and characterised the uniformly distributed sequences by such sums (Satz 1 and Satz 2,
+pp. 315–316 of {cite}`Weyl1916`). He proved in this way that the values $\varphi(1),\varphi(2),\dots$ of a real polynomial are uniformly
+distributed modulo one if a coefficient other than the constant term is irrational. The estimate for the sums is uniform in the coefficients
+of lower degree than the highest irrational one (Satz 9 with its supplement, p. 326 of {cite}`Weyl1916`), which for quadratic polynomials
+gives the uniformity in {prf:ref}`thm-equidistribution-of-squares`(2). For the numbers $k^q\alpha$ he credits the statement on the sums to a
+lecture of Hardy and Littlewood of 1912, and a proof for $q=2$ to a paper of theirs (p. 326 of {cite}`Weyl1916`). We have not seen this
+paper, which is of 1914 {cite:p}`HardyLittlewood1914`.
 
-Furstenberg's paper on the transformations of the torus is of 1961 {cite:p}`Furstenberg1961`, and we have not seen it. The book of Eisner,
-Farkas, Haase, and Nagel credits to Furstenberg the theorem on group extensions (Corollary 10.16, p. 201 of
-{cite}`EisnerFarkasHaaseNagel2015`), and Walters names the paper for a minimal homeomorphism of the torus that is not uniquely ergodic (p.
-160 of {cite}`Walters1982`). In his book of 1981 Furstenberg proves {prf:ref}`thm-furstenberg-group-extensions` with generic points, as
-here, and deduces from it, by induction on the degree, Weyl's theorem for all real polynomials with an irrational coefficient other than the
-constant term (Theorems 3.12 and 3.13, pp. 68–69 of {cite}`Furstenberg1981`). {prf:ref}`thm-equidistribution-of-squares` is the case of
-degree two.
+The case of a single invariant measure was isolated by Kryloff and Bogoliouboff in their memoir of 1937. They speak of the strictly ergodic
+case if a flow on a compact metric space has only one normalised invariant measure. They prove that the time averages of every continuous
+function then converge at every point to its integral, and that the support of the measure is a minimal set (§ 2, Theorems XV and XVI, pp.
+107–108 of {cite}`KryloffBogoliouboff1937`). As an example they give flows on the two-dimensional torus with an irrational rotation number
+(p. 109 of {cite}`KryloffBogoliouboff1937`). Oxtoby's survey of 1952 calls a homeomorphism of a compact metric space uniquely ergodic if
+there is only one normalised invariant measure. He proves that the averages of the continuous functions then converge uniformly, that this
+property characterises these systems, and that there is only one minimal set ((5.1) to (5.3), pp. 123–124 of {cite}`Oxtoby1952`). A system
+is called strictly ergodic there if the whole space is a single ergodic set (p. 123 of {cite}`Oxtoby1952`), that is, if it is uniquely
+ergodic and minimal.
 
-The statements of this page on continuous maps of compact metrizable spaces follow the book of Walters, which proves
-{prf:ref}`thm-unique-ergodicity-and-uniform-convergence` with a limit of empirical measures (Theorem 6.19, pp. 160–161 of
-{cite}`Walters1982`), and {prf:ref}`thm-minimality-of-uniquely-ergodic-maps`(2) for homeomorphisms (Theorem 6.17, p. 159 of
-{cite}`Walters1982`). That the support of the measure of a uniquely ergodic map is a minimal set is in the book of Furstenberg (Proposition
-3.6, pp. 63–64 of {cite}`Furstenberg1981`). The book of Eisner, Farkas, Haase, and Nagel treats continuous maps of compact Hausdorff spaces
-by means of operators, and proves that for a rotation of a compact group the density of the powers, minimality, unique ergodicity, and the
-ergodicity of the Haar measure are equivalent (Theorem 10.6, p. 195, and Theorem 10.13, pp. 198–199 of {cite}`EisnerFarkasHaaseNagel2015`).
-Unique ergodicity is not a rare property. Krieger proved in 1972 that every ergodic invertible map that preserves the measure of a Lebesgue
-space is isomorphic to a uniquely ergodic homeomorphism of the Cantor set, which Jewett had shown for weakly mixing maps (p. 327 of
+Furstenberg's paper of 1961 on the transformations of the torus calls strictly ergodic what is called uniquely ergodic here (pp. 574–575 of
+{cite}`Furstenberg1961`). For a homeomorphism of a compact metric space it proves that the uniqueness of the invariant measure, the uniform
+convergence of the averages of the continuous functions, and the genericity of every point are equivalent (Theorem 1.1, pp. 575–576 of
+{cite}`Furstenberg1961`). It has {prf:ref}`thm-furstenberg-group-extensions` for extensions by the circle group, with the proof by generic
+points that is given here (Lemma 2.1, pp. 578–579 of {cite}`Furstenberg1961`), and it obtains from it uniquely ergodic maps of tori and a
+proof of Weyl's theorem on polynomials (Theorem 2.1, p. 581, and § 2.4, p. 583 of {cite}`Furstenberg1961`). In his book of 1981 Furstenberg
+proves the theorem for all compact metrizable groups (Proposition 3.10, pp. 66–67 of {cite}`Furstenberg1981`), and he deduces Weyl's theorem
+by induction on the dimension of a torus (Theorems 3.12 and 3.13, pp. 68–69 of {cite}`Furstenberg1981`). The proof of
+{prf:ref}`thm-equidistribution-of-squares` follows this method for polynomials of degree two. Walters names the paper of 1961 for a minimal
+homeomorphism of the torus that is not uniquely ergodic (p. 160 of {cite}`Walters1982`).
+
+For continuous maps of compact metrizable spaces, which need not be invertible, the book of Walters has
+{prf:ref}`thm-unique-ergodicity-and-uniform-convergence` and {prf:ref}`cor-unique-ergodicity-and-generic-points` (Theorem 6.19, pp. 160–161
+of {cite}`Walters1982`). It has {prf:ref}`thm-minimality-of-uniquely-ergodic-maps`(2) for homeomorphisms (Theorem 6.17, p. 159 of
+{cite}`Walters1982`). That the support of the measure of a uniquely ergodic map is a minimal set is also in the book of Furstenberg
+(Proposition 3.6, pp. 63–64 of {cite}`Furstenberg1981`). The book of Eisner, Farkas, Haase, and Nagel treats continuous maps of compact
+Hausdorff spaces by means of operators, and proves that for a rotation of a compact group the density of the powers, minimality, unique
+ergodicity, and the ergodicity of the Haar measure are equivalent (Theorem 10.6, p. 195, and Theorem 10.13, pp. 198–199 of
+{cite}`EisnerFarkasHaaseNagel2015`). In 1972 Krieger proved that every ergodic invertible map that preserves the measure of a Lebesgue space
+is isomorphic to a uniquely ergodic homeomorphism of the Cantor set. He reports that Jewett had shown this for weakly mixing maps (p. 327 of
 {cite}`Krieger1972Unique`). We have not seen Jewett's paper.
 
 % formalisation-note

@@ -2,28 +2,32 @@
 # Invariant measures of continuous maps
 
 A probability measure is invariant under a map if every measurable set has the same measure as its preimage, and every continuous map of a
-nonempty compact Hausdorff space into itself has such a measure. This is the Krylov–Bogolyubov theorem. For example, the rotations of the
-circle preserve the normalised arc length, and the map $x\mapsto x^2$ of the interval $[0,1]$ preserves the point masses at $0$ and at $1$
-and their mixtures, but no other probability measure. An invariant measure is found as a limit: one distributes the mass one evenly over the
-first $n$ points of an orbit and lets $n$ tend to infinity.
+nonempty compact Hausdorff space into itself has such a measure. The existence statement is the Krylov–Bogolyubov theorem. For example, the
+rotations of the circle preserve the normalised arc length, and the map $x\mapsto x^2$ of the interval $[0,1]$ preserves the point masses at
+$0$ and at $1$ and their mixtures, but no other probability measure. The translation $x\mapsto x+1$ of the real line has no invariant
+probability measure at all. On a compact metrizable space an invariant measure is found as a limit: one distributes the mass one evenly over
+the first $n$ points of an orbit, and every cluster point of these measures as $n$ tends to infinity is invariant.
 
-This page contains, as its main results, the theorem that the limits of the averages of a measure along the orbits are invariant
-({prf:ref}`thm-limits-of-orbit-averages`); the Krylov–Bogolyubov theorem ({prf:ref}`thm-krylov-bogolyubov`); the theorem that the invariant
-regular probability measures of a continuous map of a compact Hausdorff space form a nonempty compact convex set
+This page contains, as its main results, the theorem that for a continuous map of a metrizable space the averages of probability measures
+along the orbits have only invariant cluster points ({prf:ref}`thm-limits-of-orbit-averages`); the Krylov–Bogolyubov theorem, by which a
+continuous map of a nonempty compact Hausdorff space into itself has an invariant regular probability measure
+({prf:ref}`thm-krylov-bogolyubov`); the theorem that these measures form a compact convex set
 ({prf:ref}`thm-set-of-regular-invariant-measures`); the formula by which the largest integral of a continuous function for these measures is
-the limit of the maxima of its averages ({prf:ref}`thm-maximal-orbit-averages`); and the theorem that a continuous map of a Polish space has
-an invariant probability measure if and only if some orbit spends a positive share of the time in a compact set
-({prf:ref}`thm-invariant-measures-on-polish-spaces`).
+the limit of the maxima of its Birkhoff averages ({prf:ref}`thm-maximal-orbit-averages`); and the theorem that a continuous map of a Polish
+space into itself has an invariant probability measure if and only if some orbit spends a positive share of the time, in the sense of an
+upper limit, in a compact set ({prf:ref}`thm-invariant-measures-on-polish-spaces`).
 
-It also contains the definition of the set of invariant probability measures and of orbit averages and empirical measures
-({prf:ref}`def-invariant-probability-measures`); the convexity and the measurability of this set
-({prf:ref}`prop-set-of-invariant-probability-measures`) and its compactness ({prf:ref}`thm-compactness-of-invariant-probability-measures`);
-the rules for orbit averages ({prf:ref}`prop-orbit-averages-of-measures`) and the integrals for their limits
-({prf:ref}`lem-integrals-for-limits-of-orbit-averages`); images of regular measures under continuous maps
-({prf:ref}`prop-regular-measures-and-continuous-maps`); compact sets that a map sends into themselves
-({prf:ref}`cor-invariant-measures-on-compact-invariant-sets`); the support of an invariant measure
-({prf:ref}`prop-support-of-invariant-measures`); the invariant measures of a factor ({prf:ref}`thm-invariant-measures-of-factors`); and
-examples ({prf:ref}`ex-invariant-probability-measures`).
+It also contains the definition of invariant probability measures, orbit averages, and empirical measures
+({prf:ref}`def-invariant-probability-measures`); the convexity of the set of the invariant probability measures of a measurable map, and its
+measurability if the $\sigma$-algebra is countably generated ({prf:ref}`prop-set-of-invariant-probability-measures`); the closedness of this
+set for a continuous map of a metrizable space, and its compactness if the space is compact
+({prf:ref}`thm-compactness-of-invariant-probability-measures`); the rules for orbit averages ({prf:ref}`prop-orbit-averages-of-measures`)
+and the integrals for their limits ({prf:ref}`lem-integrals-for-limits-of-orbit-averages`); the images of regular measures under continuous
+maps ({prf:ref}`prop-regular-measures-and-continuous-maps`); invariant measures on a compact set that a map sends into itself
+({prf:ref}`cor-invariant-measures-on-compact-invariant-sets`); the support of an invariant regular measure
+({prf:ref}`prop-support-of-invariant-measures`); the theorem that, for compact Hausdorff spaces, every invariant regular measure of a factor
+is the image of an invariant regular measure of the original map ({prf:ref}`thm-invariant-measures-of-factors`); and maps with many, with
+few, and with no invariant measures ({prf:ref}`ex-invariant-probability-measures`).
 
 **Conventions.** We have $\mathbb{N}=\{0,1,2,\dots\}$, and $T^n$ is the $n$th iterate of a map $T\colon X\to X$. The set of the probability
 measures on a measurable space $X$ is $\mathcal{P}(X)$, with the $\sigma$-algebra of {prf:ref}`def-measurable-space-of-measures`, and
@@ -34,11 +38,14 @@ measurable for the Borel sets. For a compact Hausdorff space $X$ the set of the 
 and by {prf:ref}`prop-weak-topology-on-measures`(5) its topology as a subspace of $\mathcal{P}(X)$ is the weak* topology of the dual of
 $C(X,\mathbb{R})$, the Banach space of the continuous functions $X\to\mathbb{R}$. If $X$ is a compact metrizable space, then
 $\mathcal{P}^{\mathrm{r}}(X)=\mathcal{P}(X)$ by {prf:ref}`thm-regularity-metrizable`(2). Birkhoff averages are written $A_nf$
-({prf:ref}`def-birkhoff-sum`). A sequence is a net, and a cluster point of a sequence is a point every neighbourhood of which contains
-infinitely many terms of the sequence ({prf:ref}`def-cluster-point`).
+({prf:ref}`def-birkhoff-sum`). A sequence is a net, and a point is a cluster point of a sequence if each of its neighbourhoods contains the
+$n$th term for infinitely many $n$ ({prf:ref}`def-cluster-point`).
 
 (sec-im-set)=
 ## The set of invariant probability measures
+
+A measure-preserving map is given together with its measure. Here only the map is given, and all probability measures that it preserves are
+considered together, as points of the space of the probability measures.
 
 :::{prf:definition} Invariant probability measures and orbit averages
 :label: def-invariant-probability-measures
@@ -68,7 +75,7 @@ So $\mathcal{P}_T(X)$ consists of the probability measures that are preserved by
 measurable map $\varphi\colon X\to Y$ with $\varphi\circ T=S\circ\varphi$ for a measurable map $S\colon Y\to Y$ takes the measures in
 $\mathcal{P}_T(X)$ to measures in $\mathcal{P}_S(Y)$.
 
-:::{prf:proposition} Convexity and measurability
+:::{prf:proposition} Convexity and measurability of the set of invariant measures
 :label: prop-set-of-invariant-probability-measures
 
 Let $X$ be a measurable space, and let $T\colon X\to X$ be a measurable map.
@@ -90,7 +97,7 @@ $\mathcal{P}(X)$ are measurable, and so the set on which they are equal is measu
 
 For a standard Borel space $X$ the hypothesis of (2) holds ({prf:ref}`prop-countably-generated`(3)).
 
-:::{prf:theorem} Closedness and compactness
+:::{prf:theorem} Closedness and compactness of the set of invariant measures
 :label: thm-compactness-of-invariant-probability-measures
 
 Let $X$ be a perfectly normal space, for example a metrizable space, and let $T\colon X\to X$ be continuous. Then $\mathcal{P}_T(X)$ is a
@@ -140,7 +147,7 @@ $\mu=\delta_x$.
 {prf:ref}`prop-rules-for-birkhoff-sums`(6).
 :::
 
-So for large $n$ the measure $A_n^{*}\mu$ is almost invariant, for every $\mu$. This is made exact by a passage to the limit.
+So for large $n$ the measure $A_n^{*}\mu$ is almost invariant, whatever the measure $\mu$ is. In the limit the error disappears.
 
 :::{prf:lemma} Integrals for limits of orbit averages
 :label: lem-integrals-for-limits-of-orbit-averages
@@ -261,8 +268,9 @@ by {prf:ref}`thm-krylov-bogolyubov`. If $X$ is metrizable, every measure in $\ma
 (sec-im-maxima)=
 ## Invariant measures and averages of functions
 
-A continuous function has a largest integral for the invariant measures, since the integral depends continuously on the measure. This number
-can be computed without invariant measures.
+On a compact Hausdorff space the invariant regular probability measures form a compact set, and the integral of a continuous function
+depends continuously on the measure. So the function has a largest integral for these measures. This number can be computed without knowing
+any invariant measure.
 
 :::{prf:theorem} Maxima of the averages of a function
 :label: thm-maximal-orbit-averages
@@ -300,6 +308,12 @@ For the function $-f$ the theorem says that the minimum of $\int f\,d\mu$ is the
 averages $A_nf$ converge uniformly to a constant if and only if all invariant regular probability measures give the same integral to $f$;
 this is {prf:ref}`thm-averages-with-a-constant-limit`.
 
+(sec-im-factors-polish)=
+## Supports, factors, and Polish spaces
+
+A regular measure that is invariant under a continuous map is concentrated on a closed set that the map sends into itself, namely on its
+support.
+
 :::{prf:proposition} The support of an invariant measure
 :label: prop-support-of-invariant-measures
 
@@ -320,10 +334,9 @@ $\mu(F)=\mu(T^{-1}(F))=1$. By (1) the set $S$ is contained in $F$, and so $T(S)$
 and hence closed.
 :::
 
-(sec-im-factors-polish)=
-## Factors and Polish spaces
-
-Orbit averages also show that invariant measures can be lifted.
+If $\varphi\circ T=S\circ\varphi$, then $\varphi_{*}$ takes invariant measures of $T$ to invariant measures of $S$. For a continuous map
+$\varphi$ of a compact Hausdorff space onto another one, every invariant regular measure of $S$ arises in this way. Orbit averages show this
+as well.
 
 :::{prf:theorem} Invariant measures of factors
 :label: thm-invariant-measures-of-factors
@@ -410,10 +423,11 @@ Since $H$ is a homeomorphism of $X$ onto the Borel set $Z$, the equation $\mu(A)
 $\mu$ on $X$. For a Borel set $A\subseteq X$ we have $H(T^{-1}(A))=Z\cap\sigma^{-1}(H(A))$, and hence $\mu(T^{-1}(A))=\mu(A)$.
 :::
 
-The number in (b) is $\limsup_nA_n1_K(x)$, the upper limit of the measures of $K$ for the empirical measures of $x$. If (b) holds, the
-measure $\nu$ in the proof may have mass outside $X$, but the part of it that lies in $X$ is invariant.
+The number in (b) is $\limsup_nA_n1_K(x)$, the upper limit of the measures of $K$ for the empirical measures of $x$. If $X$ is compact and
+not empty, then (b) holds for $K=X$ and every point $x$. In general the measure $\nu$ in the proof can have mass outside $H(X)$, but its
+restriction to $H(X)$ is invariant.
 
-:::{prf:example} Maps with few invariant measures, and with none
+:::{prf:example} Maps with many, few, and no invariant measures
 :label: ex-invariant-probability-measures
 
 1. If $T$ is the identity map of a measurable space $X$, then $\mathcal{P}_T(X)=\mathcal{P}(X)$. If $T$ is the constant map with the value
@@ -443,24 +457,28 @@ preimage of $J_0$ is $\{0\}$, and the preimage of $J_{k+1}$ is $J_k$. So $\mu(J_
 Kryloff and Bogoliouboff announced the theory in a note of 1936 on the motions of nonlinear mechanics, whose general part is about
 one-parameter groups of homeomorphisms of a compact metric space. They form the time averages of an arbitrary normed measure along the
 motion and obtain an invariant measure as a limit; they observe that the invariant normed measures form a compact convex set in the space of
-all normed measures (pp. 708–709 of {cite}`KryloffBogoliouboff1936`). The proofs are promised for a memoir, which appeared in 1937
-{cite:p}`KryloffBogoliouboff1937` and which we have not seen. Oxtoby's survey of 1952 gives the theory for a homeomorphism of a compact
-metric space and its iterates, and names the memoir as its origin (pp. 116–117 of {cite}`Oxtoby1952`).
+all normed measures (pp. 708–709 of {cite}`KryloffBogoliouboff1936`). The note refers to three earlier notes of the authors in the *Comptes
+rendus* of Paris, which we have not seen (p. 710 of {cite}`KryloffBogoliouboff1936`). The proofs are in a memoir of 1937: on a compact
+metric space every limit of the time averages of a normalised measure is a normalised measure that is invariant under the flow (§ 2, Theorem
+I, p. 92 of {cite}`KryloffBogoliouboff1937`).
 
-Spaces that are not compact came next. In 1943 Fomin studied continuous flows on a complete separable metric space. He shows that the limits
-of the averages are invariant, and that a flow has a finite invariant measure if and only if there is a point whose trajectory spends, for
-every $\varepsilon>0$, a share of the time greater than $1-\varepsilon$ in some compact set. He calls the second statement the main result
-of a paper of Oxtoby and Ulam (Theorems 4 to 6, pp. 102–104 of {cite}`Fomin1943`). This paper is of 1939 {cite:p}`OxtobyUlam1939`, and we
-have not seen it. Oxtoby's survey has the statement for a homeomorphism of a Borel subset of a complete separable metric space, with a
-positive share of the time as in {prf:ref}`thm-invariant-measures-on-polish-spaces`, and it embeds such a system in the shift on a product
-of Hilbert cubes ((7.1) and (7.2), pp. 127–128 of {cite}`Oxtoby1952`). The proof given here uses this embedding.
+Single maps, and spaces that are not compact, came next. In 1939 Oxtoby and Ulam observed that the result on compact spaces holds for a
+single homeomorphism (pp. 560–561 of {cite}`OxtobyUlam1939`). They proved that a homeomorphism of a complete separable metric space onto
+itself has a finite invariant measure if and only if there are a point and a compact set such that the share of the time that the orbit of
+the point spends in the compact set has a positive limit, and that a positive upper limit is already sufficient (Theorem 1, p. 561 of
+{cite}`OxtobyUlam1939`). This is {prf:ref}`thm-invariant-measures-on-polish-spaces` for homeomorphisms. In 1943 Fomin studied continuous
+flows on a complete separable metric space. He showed that the limits of the averages are invariant, and that a flow has a finite invariant
+measure if and only if there is a point whose trajectory spends, for every $\varepsilon>0$, a share of the time greater than $1-\varepsilon$
+in some compact set (Theorems 4 to 6, pp. 102–104 of {cite}`Fomin1943`). Oxtoby's survey of 1952 has the theorem of 1939 for a homeomorphism
+of a Borel subset of a complete separable metric space, and it embeds such a system in the shift on a product of Hilbert cubes ((7.1) and
+(7.2), p. 128 of {cite}`Oxtoby1952`). The proof of {prf:ref}`thm-invariant-measures-on-polish-spaces` uses this embedding.
 
-{prf:ref}`thm-limits-of-orbit-averages` is stated in the book of Walters for continuous maps of compact metrizable spaces (Theorem 6.9, p.
-151 of {cite}`Walters1982`), with the compactness and the convexity of the set of invariant measures (Theorem 6.10, p. 152 of
-{cite}`Walters1982`). The proof of {prf:ref}`thm-krylov-bogolyubov` given here is the one of this book. In the book of Eisner, Farkas,
-Haase, and Nagel the space is a compact Hausdorff space, and the theorem follows from the Markov–Kakutani fixed point theorem (Theorems 10.1
-and 10.2, pp. 192–193 of {cite}`EisnerFarkasHaaseNagel2015`); the book also shows that the support of an invariant measure is mapped onto
-itself (Lemma 10.7, p. 195 of {cite}`EisnerFarkasHaaseNagel2015`).
+For a continuous map of a compact metrizable space, which need not be invertible, the book of Walters shows that the limits of the averages
+are invariant, deduces the existence of an invariant measure, and proves that the set of the invariant measures is compact and convex
+(Theorem 6.9, Corollary 6.9.1, and Theorem 6.10, pp. 151–152 of {cite}`Walters1982`). In the book of Eisner, Farkas, Haase, and Nagel the
+space is a compact Hausdorff space, and the existence follows from the Markov–Kakutani fixed point theorem (Theorems 10.1 and 10.2, pp.
+192–193 of {cite}`EisnerFarkasHaaseNagel2015`); the book also shows that the support of an invariant measure is mapped onto itself (Lemma
+10.7, p. 195 of {cite}`EisnerFarkasHaaseNagel2015`).
 
 % formalisation-note
 
@@ -472,5 +490,5 @@ The set of invariant probability measures, its topology, and the averages of an 
 regular probability measures on a compact Hausdorff space and their images under continuous maps are in
 `TauCeti/MeasureTheory/Measure/RadonProbability`. Where this page assumes that a space is perfectly normal, the files assume the class
 `HasOuterApproxClosed`, which says that the indicator function of every closed set is the pointwise limit of a sequence of bounded
-continuous functions that are at least as large. {prf:ref}`thm-maximal-orbit-averages`, {prf:ref}`thm-invariant-measures-of-factors`, and
-{prf:ref}`thm-invariant-measures-on-polish-spaces` are not in these files.
+continuous functions that are at least as large. {prf:ref}`prop-support-of-invariant-measures` and {prf:ref}`thm-maximal-orbit-averages`,
+{prf:ref}`thm-invariant-measures-of-factors`, and {prf:ref}`thm-invariant-measures-on-polish-spaces` are not in these files.

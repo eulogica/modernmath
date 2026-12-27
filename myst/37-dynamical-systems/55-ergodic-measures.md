@@ -1,25 +1,29 @@
 (sec-ergodic-measures-ergodic-decomposition)=
 # Ergodic measures and the ergodic decomposition
 
-An invariant probability measure of a map is ergodic if every invariant measurable set has measure zero or one, and by the ergodic
-decomposition every invariant probability measure on a standard Borel space is a mixture of ergodic ones. For example, let $\mathbb{S}$ be
-the circle of the complex numbers of absolute value one. The map $(r,u)\mapsto(r,ru)$ of $\mathbb{S}\times\mathbb{S}$ rotates each of the
-circles $\{r\}\times\mathbb{S}$ by its own angle. It preserves the product of the normalised arc lengths, which is not ergodic. This measure
-is the mixture of the normalised arc lengths of the circles $\{r\}\times\mathbb{S}$, and these are ergodic for almost every $r$.
+An invariant probability measure of a map is ergodic if every invariant measurable set has measure zero or one, and on a standard Borel
+space every invariant probability measure is a mixture of ergodic ones. The second statement is the ergodic decomposition. For example, let
+$\mathbb{S}$ be the circle of the complex numbers of absolute value one. The map $(r,u)\mapsto(r,ru)$ of $\mathbb{S}\times\mathbb{S}$
+rotates each of the circles $\{r\}\times\mathbb{S}$ by its own angle, and it preserves the product of the normalised arc lengths. This
+measure is not ergodic. It is the mixture of the normalised arc lengths of the circles $\{r\}\times\mathbb{S}$, and these are ergodic for
+almost every $r$.
 
-This page contains, as its main results, the theorem that the ergodic measures are the extreme points of the set of the invariant
-probability measures ({prf:ref}`thm-ergodic-measures-are-extreme-points`); the existence of ergodic measures for continuous maps of compact
-Hausdorff spaces ({prf:ref}`thm-existence-of-ergodic-measures`); the ergodic decomposition of an invariant measure by its conditional
-probabilities given the invariant sets ({prf:ref}`thm-ergodic-decomposition`); and the theorems that one decomposition of the space serves
-for all invariant measures at the same time ({prf:ref}`thm-simultaneous-ergodic-decomposition`) and that every invariant probability measure
-is the mixture of the ergodic ones for exactly one probability measure on their set ({prf:ref}`thm-mixtures-of-ergodic-measures`).
+This page contains, as its main results, the theorem that the ergodic measures of a measurable map are the extreme points of the set of its
+invariant probability measures ({prf:ref}`thm-ergodic-measures-are-extreme-points`); the existence of ergodic measures for continuous maps
+of nonempty compact Hausdorff spaces ({prf:ref}`thm-existence-of-ergodic-measures`); and, for a measurable map of a standard Borel space,
+the ergodic decomposition of an invariant measure by its conditional probabilities given the invariant sets
+({prf:ref}`thm-ergodic-decomposition`), the theorem that one decomposition of the space serves for all invariant measures at the same time
+({prf:ref}`thm-simultaneous-ergodic-decomposition`), and the theorem that every invariant probability measure is the mixture of the ergodic
+ones for exactly one probability measure on their set ({prf:ref}`thm-mixtures-of-ergodic-measures`).
 
-It also contains the ergodic measures with points of positive measure ({prf:ref}`prop-ergodic-measures-with-atoms`); ergodic measures for
-which a given function has the largest integral ({prf:ref}`cor-maximising-ergodic-measures`); generic points ({prf:ref}`def-generic-point`
-and {prf:ref}`thm-generic-points-of-ergodic-measures`); the theorem that the invariant measures of a continuous map of a compact metrizable
-space form a Choquet simplex ({prf:ref}`cor-simplex-of-invariant-measures`); and an example of a map whose ergodic measures do not form a
-closed set ({prf:ref}`ex-rotations-by-varying-angles`). Two different ergodic probability measures of a map are mutually singular; this is
-{prf:ref}`cor-ergodic-measures-are-mutually-singular`.
+It also contains the ergodic measures for which some point has positive measure ({prf:ref}`prop-ergodic-measures-with-atoms`); ergodic
+measures for which a given continuous function on a compact Hausdorff space has the largest integral
+({prf:ref}`cor-maximising-ergodic-measures`); generic points ({prf:ref}`def-generic-point`) and the theorem that an invariant measure on a
+separable metrizable space is ergodic if and only if almost every point is generic for it
+({prf:ref}`thm-generic-points-of-ergodic-measures`); the theorem that the invariant probability measures of a continuous map of a compact
+metrizable space form a Choquet simplex ({prf:ref}`cor-simplex-of-invariant-measures`); and an example of a map whose ergodic measures do
+not form a closed set ({prf:ref}`ex-rotations-by-varying-angles`). Two different ergodic probability measures of a map are mutually
+singular; this is {prf:ref}`cor-ergodic-measures-are-mutually-singular`.
 
 **Conventions.** The conventions are those of [](#sec-invariant-measures-of-continuous-maps). In particular $\mathcal{P}(X)$ is the
 measurable space of the probability measures on a measurable space $X$, $\mathcal{P}_T(X)$ is the set of the invariant probability measures
@@ -32,8 +36,8 @@ $\mathbb{E}_\mu(f\mid\mathcal{I}_T)$ is the conditional expectation for the meas
 ## Ergodic measures as extreme points
 
 The set $\mathcal{P}_T(X)$ is a convex subset of the vector space of the signed measures on $X$
-({prf:ref}`prop-set-of-invariant-probability-measures`(1)). Its extreme points are the invariant measures that are not mixtures of two
-others.
+({prf:ref}`prop-set-of-invariant-probability-measures`(1)). Its extreme points are the invariant probability measures that are not proper
+mixtures of two different ones.
 
 :::{prf:theorem} Ergodic measures are the extreme points
 :label: thm-ergodic-measures-are-extreme-points
@@ -54,7 +58,8 @@ $\nu_2=\mu(X\setminus A)^{-1}\mu|_{X\setminus A}$ ({prf:ref}`prop-rules-for-meas
 have $\mu=\mu(A)\nu_1+(1-\mu(A))\nu_2$, and $\nu_1\neq\nu_2$, because $\nu_1(A)=1$ and $\nu_2(A)=0$. So $\mu$ is not an extreme point.
 :::
 
-The simplest ergodic measures belong to periodic orbits. They are the only ones for which a point has positive measure.
+The simplest ergodic measures belong to periodic orbits. If every set with one element is measurable, these are the only ergodic probability
+measures for which some point has positive measure.
 
 :::{prf:proposition} Ergodic measures and periodic orbits
 :label: prop-ergodic-measures-with-atoms
@@ -84,6 +89,9 @@ it is a permutation of $F$, and $x$ is a periodic point. Let $C\subseteq F$ be i
 invariant. Since $\mu(C)>0$, we get $\mu(C)=1$ and $C=F$. Hence $\mu$ is the measure $A_p^{*}\delta_x$ with $p=|F|$.
 :::
 
+For a continuous map of a nonempty compact Hausdorff space the invariant regular probability measures form a nonempty compact convex set. So
+this set has extreme points, and there are ergodic measures.
+
 :::{prf:theorem} Existence of ergodic measures
 :label: thm-existence-of-ergodic-measures
 
@@ -106,6 +114,8 @@ of $\mathcal{P}^{\mathrm{r}}_T(X)$.
 it is the closed convex hull of its extreme points by the Krein–Milman theorem ({prf:ref}`thm-krein-milman`), and these are the ergodic
 measures by (1). In particular there is an extreme point.
 :::
+
+Among the invariant measures for which a continuous function has its largest integral there is always an ergodic one.
 
 :::{prf:corollary} Ergodic measures with the largest integral
 :label: cor-maximising-ergodic-measures
@@ -132,7 +142,7 @@ and $\nu_1=\nu_2=\mu$. Hence $\mu$ is an extreme point of $\mathcal{P}^{\mathrm{
 (sec-ed-generic-points)=
 ## Generic points
 
-An ergodic measure can be recovered from the orbit of a single point, and almost every point will do.
+On a separable metrizable space an ergodic measure can be recovered from the orbit of a single point, and almost every point will do.
 
 :::{prf:definition} Generic points
 :label: def-generic-point
@@ -153,6 +163,7 @@ is ergodic for $T$ if and only if almost every point of $X$ for $\mu$ is generic
 :::
 
 :::{prf:proof}
+
 Let $\mu$ be ergodic. The space $X$ has a countable base ({prf:ref}`thm-separable-metric-spaces`), and the finite intersections of its
 members form a countable base $\mathcal{S}$ that is a $\pi$-system. By {prf:ref}`cor-frequency-of-visits` we have
 $A_n^{*}\delta_x(S)=A_n1_S(x)\to\mu(S)$ for almost every $x$, for every $S\in\mathcal{S}$. Since $\mathcal{S}$ is countable, this holds for
@@ -179,7 +190,8 @@ Let $X$ be a standard Borel space, let $T\colon X\to X$ be measurable, and let $
 of $\mu$ given $\mathcal{I}_T$ is a map $x\mapsto\mu_x$ from $X$ to $\mathcal{P}(X)$ such that, for every measurable set $A$, the function
 $x\mapsto\mu_x(A)$ is measurable for $\mathcal{I}_T$ and equal to $\mathbb{E}_\mu(1_A\mid\mathcal{I}_T)$ almost everywhere
 ({prf:ref}`def-regular-conditional-distribution`). It exists, and two of them are equal at almost every $x$
-({prf:ref}`thm-existence-of-conditional-distributions`(2)). The measures $\mu_x$ are the *ergodic components* of $\mu$.
+({prf:ref}`thm-existence-of-conditional-distributions`(2)). The measures $\mu_x$ are the *ergodic components* of $\mu$. The next theorem
+says that $\mu$ is their mixture, and that almost all of them are invariant and ergodic.
 
 :::{prf:theorem} Ergodic decomposition
 :label: thm-ergodic-decomposition
@@ -224,8 +236,8 @@ every $A\in\mathcal{C}$, and $\mu_x$ is ergodic by {prf:ref}`thm-ergodicity-and-
 :::
 
 The converse of (3) follows from (2). Hence $\mu$ is ergodic if and only if its components are equal to $\mu$ at almost every point. The
-components were defined by means of $\mu$. But they can be chosen for all invariant measures at once, because the component of a point is
-the limit of its empirical measures.
+components were defined by means of $\mu$. They can nevertheless be chosen for all invariant measures at once, because in a suitable
+topology the component of almost every point is the limit of the empirical measures of the point.
 
 :::{prf:theorem} One decomposition for all invariant measures
 :label: thm-simultaneous-ergodic-decomposition
@@ -286,9 +298,10 @@ $\varepsilon$ is a regular conditional probability of $\mu$ given $\mathcal{I}_T
 :::
 
 By (3) the sets $X_e=\{x\in X:\varepsilon(x)=e\}$ with $e\in\mathcal{E}_T(X)$ form a partition of $X$ into measurable sets with
-$T^{-1}(X_e)=X_e$, and $e(X_e)=1$. So the ergodic measures, which are mutually singular in pairs, live on disjoint invariant sets all at the
-same time, although they can be uncountable in number. The set $X_e$ is often called the ergodic set of $e$. If $e'\in\mathcal{P}_T(X)$
-satisfies $e'(X_e)=1$, then $e'=\int\varepsilon(x)\,de'(x)=e$. So $e$ is the only invariant probability measure on its set.
+$T^{-1}(X_e)=X_e$, and $e(X_e)=1$. So the ergodic measures, which are pairwise mutually singular, are concentrated on pairwise disjoint
+invariant sets, all at the same time, although there can be uncountably many of them. Such a set $X_e$ is called an ergodic set of $e$. If
+$e'\in\mathcal{P}_T(X)$ satisfies $e'(X_e)=1$, then $e'=\int\varepsilon(x)\,de'(x)=e$. So $e$ is the only invariant probability measure on
+its set.
 
 The next theorem describes all invariant probability measures. For a probability measure $m$ on the measurable subset $\mathcal{E}_T(X)$ of
 $\mathcal{P}(X)$ the mixture $\int e\,dm(e)$ is the measure $A\mapsto\int e(A)\,dm(e)$ on $X$
@@ -358,8 +371,8 @@ consists of the Borel sets of the weak topology ({prf:ref}`thm-borel-sets-of-spa
 simplex.
 :::
 
-The set of the ergodic measures need not be closed, and a limit of ergodic measures need not be ergodic. In the following example the
-ergodic decomposition can be seen directly.
+The set of the ergodic measures need not be closed: a limit of ergodic measures need not be ergodic. This happens in the following example,
+where the ergodic decomposition can be seen directly.
 
 :::{prf:example} Rotations by varying angles
 :label: ex-rotations-by-varying-angles
@@ -367,18 +380,17 @@ ergodic decomposition can be seen directly.
 Let $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, let $\lambda$ be the Haar measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$, and let
 $T\colon\mathbb{T}\times\mathbb{T}\to\mathbb{T}\times\mathbb{T}$ be the continuous map $T(r,u)=(r,u+r)$.
 
-1. For every $r\in\mathbb{T}$ the measure $\delta_r\otimes\lambda$ is invariant under $T$. It is ergodic for $T$ if and only if $r$ is the
-   class of an irrational number.
+1. For every $r\in\mathbb{T}$ the measure $\delta_r\otimes\lambda$ is invariant under $T$. It is ergodic for $T$ if and only if the rotation
+   $R_r$ of $\mathbb{T}$ by $r$ is irrational ({prf:ref}`def-circle-rotation`).
 1. The set of the ergodic measures of $T$ is not closed in $\mathcal{P}_T(\mathbb{T}\times\mathbb{T})$ for the weak topology.
 1. The measure $\lambda\otimes\lambda$ is invariant under $T$, and it is not ergodic. The map $(r,u)\mapsto\delta_r\otimes\lambda$ is a
    regular conditional probability of $\lambda\otimes\lambda$ given $\mathcal{I}_T$.
 :::
 
 :::{prf:proof}
-(1) Let $R_r$ be the rotation $u\mapsto u+r$, which preserves $\lambda$. The map $\varphi(u)=(r,u)$ takes $\lambda$ to
-$\delta_r\otimes\lambda$, and $\varphi\circ R_r=T\circ\varphi$. So $\delta_r\otimes\lambda$ is invariant
-({prf:ref}`prop-images-of-invariant-measures`), and it is ergodic if $R_r$ is ergodic for $\lambda$
-({prf:ref}`prop-factors-of-ergodic-maps`(1)). This is the case if $r$ is the class of an irrational number
+(1) The rotation $R_r$, $u\mapsto u+r$, preserves $\lambda$. The map $\varphi(u)=(r,u)$ takes $\lambda$ to $\delta_r\otimes\lambda$, and
+$\varphi\circ R_r=T\circ\varphi$. So $\delta_r\otimes\lambda$ is invariant ({prf:ref}`prop-images-of-invariant-measures`), and it is ergodic
+if $R_r$ is ergodic for $\lambda$ ({prf:ref}`prop-factors-of-ergodic-maps`(1)). This is the case if $R_r$ is irrational
 ({prf:ref}`ex-eigenvalues-on-the-circle`(1)). Otherwise $r$ has finite order ({prf:ref}`prop-circle-torsion`(1)), $R_r$ is not ergodic
 ({prf:ref}`ex-ergodic-maps`(4)), and there is a Borel set $A$ with $R_r^{-1}(A)=A$ and $0<\lambda(A)<1$
 ({prf:ref}`thm-ergodicity-and-invariant-sets`(2)). The set $\{r\}\times A$ and its complement have positive measure for
@@ -393,12 +405,13 @@ $$
 
 by dominated convergence. So these measures converge weakly to $\delta_0\otimes\lambda$, which is not ergodic by (1).
 
-(3) The measure is invariant by {prf:ref}`prop-skew-products`. Let $\kappa(r,u)=\delta_r\otimes\lambda$. For a Borel set
+(3) The measure is invariant by {prf:ref}`prop-skew-products`. The Borel sets of $\mathbb{T}\times\mathbb{T}$ are the members of the product
+$\sigma$-algebra ({prf:ref}`prop-borel-sets-of-products`(2)). Let $\kappa(r,u)=\delta_r\otimes\lambda$. For a Borel set
 $C\subseteq\mathbb{T}\times\mathbb{T}$ with the sections $C_r=\{u:(r,u)\in C\}$ we have $\kappa(r,u)(C)=\lambda(C_r)$. This is a measurable
 function of $(r,u)$, and it is constant on the orbits of $T$. So it is measurable for $\mathcal{I}_T$
 ({prf:ref}`prop-functions-measurable-for-invariant-sets`(2)). Let $G\in\mathcal{I}_T$. Then $R_r^{-1}(G_r)=G_r$ for every $r$, and so
-$\lambda(G_r)\in\{0,1\}$ if $r$ is the class of an irrational number, by the ergodicity of $R_r$. The classes of the rational numbers form a
-countable null set of $\lambda$. For all other $r$ we have $\lambda(G_r\cap C_r)=\lambda(G_r)\lambda(C_r)$. Hence
+$\lambda(G_r)\in\{0,1\}$ if $R_r$ is irrational, by the ergodicity of $R_r$. The classes $r$ of the rational numbers form a countable set,
+which is a null set of $\lambda$. For all other $r$ we have $\lambda(G_r\cap C_r)=\lambda(G_r)\lambda(C_r)$. Hence
 
 $$
 \begin{aligned}
@@ -416,48 +429,56 @@ $(r,u)$.
 
 % history
 
-Von Neumann proved the first decomposition theorem in 1932, for a flow that preserves a measure on a complete separable metric space. If the
-measure is finite, the flow, or an equivalent one, is decomposed into ergodic flows on disjoint sets $M(x)$ that depend on a real parameter
-$x$, and the measure is the integral of probability measures on these sets (Satz 2, pp. 617–618 of {cite}`vonNeumann1932Operatorenmethode`).
-He adds that the decomposition is essentially unique, without a proof (p. 618 of {cite}`vonNeumann1932Operatorenmethode`).
+Von Neumann decomposed a single invariant measure in 1932, for a flow on a complete separable metric space. If the measure is finite, the
+flow, or an equivalent one, is decomposed into ergodic flows on disjoint sets $M(x)$ that depend on a real parameter $x$, and the measure is
+the integral of probability measures on these sets (Satz 2, pp. 617–618 of {cite}`vonNeumann1932Operatorenmethode`). He adds that the
+decomposition could be shown to be essentially unique, but he does not carry this out (p. 618 of {cite}`vonNeumann1932Operatorenmethode`).
 
-Kryloff and Bogoliouboff considered all invariant measures of a flow on a compact metric space at the same time. Their note of 1936 states
-that the extreme points of the set of the normed invariant measures are the transitive ones, that every invariant normed measure can be
-approximated by convex combinations of them, and that there is a set which splits into ergodic sets: each of them carries exactly one
-transitive measure, and the time averages of the continuous functions along the motions in it converge to the integrals for this measure
-(pp. 709–710 of {cite}`KryloffBogoliouboff1936`). The memoir with the proofs is of 1937 {cite:p}`KryloffBogoliouboff1937`; we have not seen
-it. Fomin extended the theory in 1943 to continuous flows on complete separable metric spaces. He proved that almost every point for every
-invariant measure has a transitive limit measure, that every invariant measure is the average of these, and that the transitive measures are
-the extreme points, and he compared this with the theorem of Krein and Milman (Theorems 8 to 10 and 13, pp. 105–108 of {cite}`Fomin1943`).
-Oxtoby's survey of 1952 treats homeomorphisms of compact metric spaces by means of the pointwise ergodic theorem. A point is called
-quasi-regular there if the averages of all continuous functions converge at it, and an ergodic measure is assigned to almost every point for
-every invariant measure ((2.2) to (2.6), pp. 119–120 of {cite}`Oxtoby1952`). The proof of {prf:ref}`thm-simultaneous-ergodic-decomposition`
-uses the same idea, with a compact topology for which the map need not be continuous.
+Kryloff and Bogoliouboff considered all invariant measures of a flow on a compact metric space at the same time. Their note of 1936 calls
+the extreme points of the set of the invariant normed measures transitive, and it announces the results (pp. 709–710 of
+{cite}`KryloffBogoliouboff1936`). The proofs are in their memoir of 1937. A point is called quasi-regular there if the time averages of
+every continuous function converge along its motion; the limits define an invariant measure that belongs to the point. The regular points,
+for which this measure is transitive and gives positive measure to every neighbourhood of the point, form a set of measure one for every
+normalised invariant measure (§ 2, Theorem VII, p. 101 of {cite}`KryloffBogoliouboff1937`). They fall into ergodic sets, the classes of the
+points with the same measure. Each ergodic set carries exactly one normalised invariant measure, these measures are the transitive ones, and
+every invariant measure is the integral of the measures that belong to the regular points (§ 2, Theorems IX, XI, XIII, and XIV, pp. 103–106
+of {cite}`KryloffBogoliouboff1937`). This is the content of {prf:ref}`thm-simultaneous-ergodic-decomposition` for these flows.
 
-The measurable form came with the next papers. Blum and Hanson proved in 1960, for a bijective map of a measurable space that is measurable
-in both directions, that the ergodic measures are the extreme points of the set of the invariant probability measures, and under a further
-assumption that every invariant probability measure is the average of the ergodic ones for a unique probability measure on their set
-(Theorem 2, p. 1126, and Theorem 7, p. 1128 of {cite}`BlumHanson1960`). Varadarajan considered in 1963 a locally compact group with a
-countable base that acts on a standard Borel space with an invariant probability measure. He obtained one decomposition map for all
-invariant measures, with invariant Borel sets that carry the ergodic ones, and the representation of every invariant measure by a unique
-measure on the set of the ergodic ones (Theorem 4.2, p. 208, and Theorem 4.4, p. 211 of {cite}`Varadarajan1963`). For the group of the
-integers these are the statements of {prf:ref}`thm-simultaneous-ergodic-decomposition` and {prf:ref}`thm-mixtures-of-ergodic-measures` for a
-Borel isomorphism. According to Varadarajan, Farrell had reached results that are close to some of his (pp. 191–192 of
-{cite}`Varadarajan1963`); Farrell's paper is of 1962 {cite:p}`Farrell1962`, and we have not seen it. Kallenberg credits to both of them the
-insight that the $\sigma$-algebra of the invariant sets is the basis of the decomposition (p. 877 of {cite}`Kallenberg2021`), and proves it
-for measurable actions of $\mathbb{R}^d$ (Proposition 25.22 and Theorem 25.24, pp. 573–575 of {cite}`Kallenberg2021`). Moss and Perrone have
-shown, with the language of category theory, that an invariant probability measure on a standard Borel space is a mixture of ergodic ones
-for every monoid of measurable maps, without any condition on its size (Corollary 3.16 and the text after it, pp. 4187–4188 of
-{cite}`MossPerrone2023`).
+Fomin extended the theory in 1943 to continuous flows on complete separable metric spaces. He proved that almost every point for every
+invariant measure has a transitive limit measure, and that every invariant measure is the average of these (Theorems 8 to 10, pp. 105–106 of
+{cite}`Fomin1943`). He also states that the transitive measures are the extreme points, and compares this, for compact spaces, with the
+theorem of Krein and Milman (pp. 107–108 of {cite}`Fomin1943`). Oxtoby's survey of 1952 treats homeomorphisms of compact metric spaces and
+derives the theory from the representation of functionals by measures and the pointwise ergodic theorem ((2.1) to (2.8), pp. 118–120 of
+{cite}`Oxtoby1952`). The proof of {prf:ref}`thm-simultaneous-ergodic-decomposition` uses the same idea, with a compact topology for which
+the map need not be continuous.
 
-The proof of {prf:ref}`thm-ergodic-measures-are-extreme-points` is the usual one; for continuous maps of compact metrizable spaces it is in
-the book of Walters, who also mentions the unique representation of {prf:ref}`cor-simplex-of-invariant-measures` as a consequence of
-Choquet's theorem (Theorem 6.10 and Remark 2 after it, pp. 152–153 of {cite}`Walters1982`). The book of Eisner, Farkas, Haase, and Nagel has
-the corresponding theorem for compact Hausdorff spaces, which is {prf:ref}`thm-existence-of-ergodic-measures`, with a proof by the Koopman
-operators (Proposition 10.4 and (10.1), pp. 193–194 of {cite}`EisnerFarkasHaaseNagel2015`). Generic points of a continuous map of a compact
-metric space are defined in the book of Furstenberg, with the theorem that almost every point is generic for an ergodic measure (Definition
-3.4 and Proposition 3.7, p. 64 of {cite}`Furstenberg1981`). The ergodic decomposition for measurable maps that need not be bijective is in
-the lecture notes of Hochman (Theorem 3.8.1, p. 29 of {cite}`Hochman2013`).
+The measurable form came next. Blum and Hanson considered in 1960 a bijective map of a measurable space that is measurable in both
+directions. They proved that the ergodic measures are the extreme points of the set of the invariant probability measures. If moreover every
+invariant set that is a null set of all ergodic measures is a null set of all invariant ones, then every invariant probability measure is
+the average of the ergodic ones for a unique probability measure on their set (Theorem 2, p. 1126, and Theorem 7, p. 1128 of
+{cite}`BlumHanson1960`). Varadarajan considered in 1963 a locally compact group with a countable base that acts on a standard Borel space
+with an invariant probability measure. He obtained one decomposition map for all invariant measures, with disjoint invariant Borel sets that
+carry the ergodic ones (p. 203 and Theorem 4.2, p. 208 of {cite}`Varadarajan1963`), and the representation of every invariant measure by a
+unique measure on the set of the ergodic ones (Theorem 4.4, p. 211 of {cite}`Varadarajan1963`). For the group of the integers these are the
+statements of {prf:ref}`thm-simultaneous-ergodic-decomposition` and {prf:ref}`thm-mixtures-of-ergodic-measures` for a Borel isomorphism.
+According to Varadarajan, Farrell had reached results that are close to some of his (pp. 191–192 of {cite}`Varadarajan1963`); Farrell's
+paper is of 1962 {cite:p}`Farrell1962`, and we have not seen it. Kallenberg credits to both of them the insight that the $\sigma$-algebra of
+the invariant sets is the basis of the decomposition (p. 877 of {cite}`Kallenberg2021`), and proves it for measurable actions of
+$\mathbb{R}^d$ (Proposition 25.22 and Theorem 25.24, pp. 573–575 of {cite}`Kallenberg2021`). The ergodic decomposition for measurable maps
+that need not be bijective is in the lecture notes of Hochman (Theorem 3.8.1, p. 29 of {cite}`Hochman2013`). In 2023 Moss and Perrone gave a
+proof in the language of category theory, which applies to the actions of countable monoids on standard Borel spaces (Corollary 3.16, p.
+4187 of {cite}`MossPerrone2023`).
+
+For a continuous map of a compact metrizable space the book of Walters shows that the ergodic measures are the extreme points of the set of
+the invariant ones, and mentions the unique representation of {prf:ref}`cor-simplex-of-invariant-measures` as a consequence of Choquet's
+theorem (Theorem 6.10 and Remark 2 after it, pp. 152–153 of {cite}`Walters1982`). It also has
+{prf:ref}`thm-generic-points-of-ergodic-measures` for these maps (Theorem 6.14, p. 156 of {cite}`Walters1982`), and it shows that an
+invariant measure which is a sum of multiples of point masses is a finite or countable convex combination of the measures of periodic orbits
+(Theorem 6.16, pp. 157–158 of {cite}`Walters1982`). The book of Eisner, Farkas, Haase, and Nagel has the theorem on extreme points for
+compact Hausdorff spaces, which is {prf:ref}`thm-existence-of-ergodic-measures`, with a proof by the Koopman operators (Proposition 10.4 and
+(10.1), pp. 193–194 of {cite}`EisnerFarkasHaaseNagel2015`). Generic points of a continuous map of a compact metric space are defined in the
+book of Furstenberg, with the theorem that almost every point is generic for an ergodic measure (Definition 3.4 and Proposition 3.7, p. 64
+of {cite}`Furstenberg1981`).
 
 % formalisation-note
 
