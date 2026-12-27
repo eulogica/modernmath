@@ -2662,6 +2662,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCommGroup.equiv_directSum_zmod_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Basic.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCommGroup.equiv_free_prod_directSum_zmod",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Basic.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "ex:fg-abelian",
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddDissociated.randomisation",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/Randomisation.lean",
@@ -2734,7 +2761,8 @@
   "kind": "theorem",
   "line": 98,
   "labels": [
-   "lem:subgroups-free-abelian-group"
+   "lem:subgroups-free-abelian-group",
+   "thm:quotients-by-submodules-of-full-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -4408,6 +4436,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Algebra.IsAlgebraic.finrank_mul_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "thm:tower-law-for-ranks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Algebra.IsAlgebraic.isNormalClosure_normalClosure",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
@@ -4435,6 +4476,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Algebra.IsAlgebraic.lift_rank_mul_lift_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:tower-law-for-ranks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Algebra.IsAlgebraic.of_finite",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Algebraic/Integral.lean",
@@ -4455,6 +4509,32 @@
   "line": 343,
   "labels": [
    "thm:perfect-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.IsAlgebraic.rank_mul_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "thm:tower-law-for-ranks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.IsAlgebraic.rank_of_isFractionRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Algebraic/Integral.lean",
+  "kind": "theorem",
+  "line": 564,
+  "labels": [
+   "thm:tower-law-for-ranks"
   ],
   "sha256": null,
   "group": 2,
@@ -4689,6 +4769,32 @@
   "line": 403,
   "labels": [
    "def:tensor-product-of-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.TensorProduct.isAlgebraic_of_isField",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.TensorProduct.isField_of_isAlgebraic",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 697,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -23107,6 +23213,19 @@
   "line": 151,
   "labels": [
    "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CommRing.orzechProperty",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FiniteType.lean",
+  "kind": "instance",
+  "line": 627,
+  "labels": [
+   "thm:commutative-rings-orzech-property"
   ],
   "sha256": null,
   "group": 2,
@@ -55497,6 +55616,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Injective.moduleIsTorsionFree",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Free.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Injective.wellFounded_map_iff",
   "source": "mathlib",
   "file": "Mathlib/Order/WellFounded.lean",
@@ -63675,7 +63807,8 @@
   "kind": "theorem",
   "line": 295,
   "labels": [
-   "def:ideal-norm"
+   "def:ideal-norm",
+   "prop:ideals-of-finite-free-algebras"
   ],
   "sha256": null,
   "group": 2,
@@ -63702,6 +63835,19 @@
   "line": 361,
   "labels": [
    "prop:ideal-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.absNorm_span_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras"
   ],
   "sha256": null,
   "group": 2,
@@ -63930,12 +64076,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.exists_smith_normal_form",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 659,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.finiteQuotientOfFreeOfNeBot",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean",
   "kind": "theorem",
   "line": 45,
   "labels": [
+   "prop:ideals-of-finite-free-algebras",
    "thm:integral-bases"
   ],
   "sha256": null,
@@ -64054,6 +64214,32 @@
   "line": 414,
   "labels": [
    "thm:krull-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.iSupIndep_primaryComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.iSup_primaryComponent_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -64307,6 +64493,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.primaryComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.primaryComponent_map_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.primaryComponent_torsionBySet_of_isCoprime",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.prod_eq_iInf_of_pairwise_isCoprime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Operations.lean",
@@ -64314,6 +64539,19 @@
   "line": 779,
   "labels": [
    "thm:chinese-remainder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.quotientEquivPiSpan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras"
   ],
   "sha256": null,
   "group": 2,
@@ -66552,6 +66790,266 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IntermediateField.LinearDisjoint",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "abbrev",
+  "line": 156,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.adjoin_rank_eq_rank_left_of_isAlgebraic",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 473,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.adjoin_rank_eq_rank_right_of_isAlgebraic",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 569,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.algEquiv_of_isAlgebraic",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 730,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.exists_field_of_isDomain",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 655,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.finrank_sup",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.iff_inf_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.inf_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.isDomain'",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 622,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.isField_of_forall",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.isField_of_isAlgebraic'",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 722,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.linearIndependent_left",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.linearIndependent_right",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.of_basis_left",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.of_basis_right",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.of_finrank_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 607,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.of_finrank_sup",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 417,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.of_inf_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.of_isField'",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 643,
+  "labels": [
+   "thm:tensor-products-of-two-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.LinearDisjoint.rank_sup",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IntermediateField.adjoin",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Defs.lean",
@@ -66786,6 +67284,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IntermediateField.linearDisjoint_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IntermediateField.normalClosure_le_iff_of_normal",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
@@ -66929,6 +67440,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IntermediateField.sup_toSubalgebra_of_isAlgebraic",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Algebra.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IntervalIntegrable",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
@@ -66963,6 +67487,19 @@
   "line": 67,
   "labels": [
    "thm:derivatives-of-indefinite-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InvariantBasisNumber",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "class",
+  "line": 201,
+  "labels": [
+   "def:rank-conditions"
   ],
   "sha256": null,
   "group": 2,
@@ -67746,6 +68283,45 @@
   "line": 261,
   "labels": [
    "def:boolean-atom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsBaseChange.finrank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "cor:rank-and-extension-of-scalars"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsBaseChange.lift_rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "cor:rank-and-extension-of-scalars"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsBaseChange.rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "cor:rank-and-extension-of-scalars"
   ],
   "sha256": null,
   "group": 2,
@@ -71696,6 +72272,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDomain.hasRankNullity",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "instance",
+  "line": 177,
+  "labels": [
+   "thm:additivity-of-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsEllipticSequence.normEDS",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/EllipticDivisibilitySequence.lean",
@@ -71886,6 +72475,19 @@
   "line": 104,
   "labels": [
    "prop:folner-sequences-invariant-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFractionRing.finrank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:tower-law-for-ranks"
   ],
   "sha256": null,
   "group": 2,
@@ -74175,6 +74777,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLocalization.rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "thm:rank-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLocalization.subsingleton_iff",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Localization/Defs.lean",
@@ -74195,7 +74810,8 @@
   "line": 101,
   "labels": [
    "ex:extension-of-scalars",
-   "prop:localisation-flat"
+   "prop:localisation-flat",
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -74209,7 +74825,21 @@
   "line": 1132,
   "labels": [
    "ex:extension-of-scalars",
-   "prop:localisation-flat"
+   "prop:localisation-flat",
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalizedModule.lift_rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "thm:rank-and-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -74223,6 +74853,32 @@
   "line": 1135,
   "labels": [
    "prop:localisation-flat"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalizedModule.rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "thm:rank-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalizedModule.subsingleton_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+  "kind": "lemma",
+  "line": 1373,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -75170,6 +75826,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsNoetherian.injective_of_surjective_of_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Noetherian/Orzech.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:commutative-rings-orzech-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsNoetherianRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Noetherian/Defs.lean",
@@ -75222,12 +75891,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsNoetherianRing.orzechProperty",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Noetherian/Orzech.lean",
+  "kind": "instance",
+  "line": 84,
+  "labels": [
+   "thm:commutative-rings-orzech-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsNoetherianRing.strongRankCondition",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
   "kind": "instance",
   "line": 249,
   "labels": [
+   "prop:classes-of-free-modules",
    "prop:non-ore"
   ],
   "sha256": null,
@@ -84045,6 +84728,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearIndependent.iff_fractionRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Module.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:rank-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIndependent.of_isLocalizedModule",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Module.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:rank-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearIndependent.tmul_of_flat_left",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Flat/Basic.lean",
@@ -84052,6 +84761,19 @@
   "line": 511,
   "labels": [
    "cor:tensor-product-vector-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIndependent.tmul_of_isDomain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/Domain.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "prop:vanishing-of-pure-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -86326,6 +87048,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.ker_tensorProductMk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
+  "kind": "lemma",
+  "line": 416,
+  "labels": [
+   "prop:vanishing-of-pure-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.lTensor_surjective",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean",
@@ -86373,6 +87108,20 @@
   "line": 42,
   "labels": [
    "thm:extension-of-scalars-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.lift_rank_range_add_rank_ker",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:additivity-of-rank",
+   "thm:rank-nullity"
   ],
   "sha256": null,
   "group": 2,
@@ -86678,12 +87427,39 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.rank_le_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Basic.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.rank_le_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Basic.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.rank_range_add_rank_ker",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
   "kind": "theorem",
   "line": 81,
   "labels": [
+   "thm:additivity-of-rank",
    "thm:rank-nullity"
   ],
   "sha256": null,
@@ -86985,6 +87761,19 @@
   "line": 28,
   "labels": [
    "cor:spectral-invariants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.trace_restrict_eq_of_forall_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/PID.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "prop:trace-and-image-in-a-submodule"
   ],
   "sha256": null,
   "group": 2,
@@ -115357,6 +116146,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ModN.basis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/ModN.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "ex:computation-of-smith-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ModN.natCard_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/ModN.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "ex:computation-of-smith-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ModularGroup.eq_smul_self_of_mem_fdo_mem_fdo",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/Modular.lean",
@@ -115409,6 +116224,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.AEval'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Module/AEval.lean",
+  "kind": "abbrev",
+  "line": 195,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.AEval.instFinitePolynomial",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Module/AEval.lean",
+  "kind": "instance",
+  "line": 91,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.AEval.isTorsion_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Module/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Basis/Defs.lean",
@@ -115429,6 +116283,19 @@
   "line": 35,
   "labels": [
    "thm:exterior-power-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.SmithNormalForm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "structure",
+  "line": 382,
+  "labels": [
+   "thm:smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -115736,6 +116603,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.le_span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:cardinality-of-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.maximal",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Basis/Basic.lean",
@@ -115743,6 +116623,19 @@
   "line": 219,
   "labels": [
    "prop:basis-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.mk_eq_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "prop:rank-of-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -115768,6 +116661,7 @@
   "kind": "def",
   "line": 125,
   "labels": [
+   "prop:rank-of-free-modules",
    "thm:tower-law"
   ],
   "sha256": null,
@@ -115926,6 +116820,123 @@
   "line": 559,
   "labels": [
    "prop:trace-dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:direct-limit-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.exists_of",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.hom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.lift_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.lift_of",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.of",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:direct-limit-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.of.zero_exact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.DirectLimit.of_f",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "def:direct-limit-of-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -116839,6 +117850,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.FinitePresentation",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/FinitePresentation.lean",
+  "kind": "class",
+  "line": 69,
+  "labels": [
+   "def:finitely-presented-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.FinitePresentation.exists_fin'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/FinitePresentation.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "def:finitely-presented-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Flat",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Flat/Basic.lean",
@@ -116878,6 +117915,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Flat.flat_iff_torsion_eq_bot_of_isBezout",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/TorsionFree.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "cor:torsion-free-and-projective-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Flat.iff_forall_isTrivialRelation",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Flat/EquationalCriterion.lean",
@@ -116891,6 +117941,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Flat.iff_lift_lsmul_comp_subtype_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/Tensor.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:trivial-vanishing-and-injectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Flat.iff_rTensor_exact",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Flat/Basic.lean",
@@ -116898,6 +117961,19 @@
   "line": 401,
   "labels": [
    "prop:flat-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Flat.iff_rTensor_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/Tensor.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:trivial-vanishing-and-injectivity"
   ],
   "sha256": null,
   "group": 2,
@@ -116936,7 +118012,8 @@
   "kind": "instance",
   "line": 69,
   "labels": [
-   "ex:non-flat-modules"
+   "ex:non-flat-modules",
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -116982,6 +118059,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Flat.tfae_equational_criterion",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/EquationalCriterion.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:trivial-vanishing-and-injectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.IsReflexive",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dual/Defs.lean",
@@ -117002,6 +118092,58 @@
   "line": 81,
   "labels": [
    "prop:perfect-pairings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.IsTorsion",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "abbrev",
+  "line": 226,
+  "labels": [
+   "def:torsion-submodule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.IsTorsionFree",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Free.lean",
+  "kind": "class",
+  "line": 48,
+  "labels": [
+   "def:torsion-submodule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.IsTorsionFree.erank_mul_erank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:tower-law-for-ranks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.IsTorsionFree.finrank_mul_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:tower-law-for-ranks"
   ],
   "sha256": null,
   "group": 2,
@@ -117125,6 +118267,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.equiv_directSum_of_isTorsion",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/PID.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.equiv_free_prod_directSum",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/PID.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.exists_dual_forall_apply_ne_zero",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/Submodule/Union.lean",
@@ -117132,6 +118300,45 @@
   "line": 114,
   "labels": [
    "thm:root-system-bases-exist"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.exists_ker_toSpanSingleton_eq_annihilator",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/PID.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "cor:annihilator-and-number-of-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.fgSystem.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/Finiteness.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.finitePresentation_of_free_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/FinitePresentation.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "def:finitely-presented-module"
   ],
   "sha256": null,
   "group": 2,
@@ -117152,13 +118359,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.finrank_eq_card_basis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "prop:spanning-families-of-rank-many-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.finrank_eq_zero_iff_isTorsion",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Torsion/Finite.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:rank-zero-and-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.finrank_fin_fun",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
   "kind": "theorem",
   "line": 325,
   "labels": [
-   "ex:vector-space-examples"
+   "ex:vector-space-examples",
+   "prop:rank-of-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -117172,6 +118406,19 @@
   "line": 77,
   "labels": [
    "thm:tower-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.finrank_mul_finrank_of_field_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:tower-law-for-ranks"
   ],
   "sha256": null,
   "group": 2,
@@ -117198,6 +118445,19 @@
   "line": 202,
   "labels": [
    "prop:extension-of-linear-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.free_iff_isTorsionFree",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "cor:torsion-free-and-projective-modules-over-pid"
   ],
   "sha256": null,
   "group": 2,
@@ -117256,12 +118516,39 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.isTorsionFree_iff_smul_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Free.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "def:torsion-submodule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.lift_rank_mul_lift_rank_of_field_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:tower-law-for-ranks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.nonempty_linearEquiv_iff_rank_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
   "kind": "theorem",
   "line": 240,
   "labels": [
+   "prop:rank-of-free-modules",
    "thm:classification-by-dimension"
   ],
   "sha256": null,
@@ -117315,7 +118602,8 @@
   "line": 68,
   "labels": [
    "def:dimension",
-   "def:field-extension"
+   "def:field-extension",
+   "def:rank-of-a-module"
   ],
   "sha256": null,
   "group": 2,
@@ -117328,7 +118616,73 @@
   "kind": "theorem",
   "line": 366,
   "labels": [
-   "ex:extension-of-scalars"
+   "ex:extension-of-scalars",
+   "prop:rank-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.rank_eq_zero_iff_isTorsion",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Torsion/Finite.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "prop:rank-zero-and-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.rank_linearMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:rank-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.rank_lt_aleph0",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+  "kind": "theorem",
+  "line": 494,
+  "labels": [
+   "prop:independent-and-spanning-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.rank_mul_rank_of_field_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "thm:tower-law-for-ranks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.rank_mul_rank_of_isFractionRing_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Domain.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:tower-law-for-ranks"
   ],
   "sha256": null,
   "group": 2,
@@ -119096,6 +120450,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulOpposite.invariantBasisNumber_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:classes-of-free-modules",
+   "prop:relations-between-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulOpposite.rankCondition_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:relations-between-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MultilinearMap",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Multilinear/Basic.lean",
@@ -119496,6 +120877,19 @@
   "line": 86,
   "labels": [
    "cor:nullstellensatz-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvRatFunc.rank_eq_max_lift",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/MvRatFunc/Rank.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "ex:ranks-in-infinite-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -132316,13 +133710,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrzechProperty",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/OrzechProperty.lean",
+  "kind": "class",
+  "line": 60,
+  "labels": [
+   "def:orzech-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrzechProperty.bijective_of_surjective_endomorphism",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/OrzechProperty.lean",
   "kind": "theorem",
   "line": 102,
   "labels": [
+   "prop:consequences-of-the-orzech-property",
    "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrzechProperty.bijective_of_surjective_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/OrzechProperty.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:consequences-of-the-orzech-property"
   ],
   "sha256": null,
   "group": 2,
@@ -134865,6 +136286,19 @@
   "line": 26,
   "labels": [
    "prop:ultrametric-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.instModuleIsTorsionFree",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Pi.lean",
+  "kind": "instance",
+  "line": 28,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -147761,6 +149195,19 @@
   "line": 263,
   "labels": [
    "prop:rkhs-uniform-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RankCondition",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "class",
+  "line": 163,
+  "labels": [
+   "def:rank-conditions"
   ],
   "sha256": null,
   "group": 2,
@@ -161978,6 +163425,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrongRankCondition",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "class",
+  "line": 118,
+  "labels": [
+   "def:rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StronglyLocallyContractibleSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
@@ -161998,6 +163458,227 @@
   "line": 171,
   "labels": [
    "prop:locally-contractible-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "abbrev",
+  "line": 154,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.basisOfBasisLeft",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "def",
+  "line": 299,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.basisOfBasisRight",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "def",
+  "line": 269,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.eq_bot_of_commute_of_self",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 842,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.finrank_sup_of_free",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 709,
+  "labels": [
+   "thm:products-of-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.include_range",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.inf_eq_bot_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 838,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.linearIndependent_left_op_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.linearIndependent_right_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.mulMap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "def",
+  "line": 242,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.of_basis_left_op",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.of_basis_right",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.of_finrank_sup_of_free",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 716,
+  "labels": [
+   "thm:products-of-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.rank_eq_one_of_commute_of_flat_of_self_of_inj",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.rank_inf_eq_one_of_commute_of_flat_of_inj",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.rank_sup_of_free",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 701,
+  "labels": [
+   "thm:products-of-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.LinearDisjoint.sup_free_of_free",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:products-of-independent-families"
   ],
   "sha256": null,
   "group": 2,
@@ -162077,6 +163758,32 @@
   "line": 585,
   "labels": [
    "lem:inverse-in-closed-subalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.linearDisjoint_iff_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.mulMap_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Subalgebra.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:linearly-disjoint-subalgebras"
   ],
   "sha256": null,
   "group": 2,
@@ -163351,6 +165058,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.FG.directLimit",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/TensorProduct/DirectLimitFG.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "prop:direct-limits-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.FG.eq_bot_of_le_jacobson_smul",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Jacobson/Radical.lean",
@@ -163358,6 +165078,19 @@
   "line": 205,
   "labels": [
    "thm:nakayama"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.FG.exists_rTensor_fg_inclusion_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Colimit/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "prop:finitely-generated-submodules-and-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -163520,6 +165253,409 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.LinearDisjoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "structure",
+  "line": 150,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.bot_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.bot_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.linearIndependent_left_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.linearIndependent_mul_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "thm:products-of-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.linearIndependent_mul_of_flat_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "thm:products-of-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.linearIndependent_mul_of_flat_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "thm:products-of-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.linearIndependent_right_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.mulMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.not_linearIndependent_pair_of_commute_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 521,
+  "labels": [
+   "thm:intersection-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.not_linearIndependent_pair_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 610,
+  "labels": [
+   "thm:intersection-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_basis_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_basis_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:products-of-independent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_basis_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:linear-disjointness-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_le_left_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 432,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_le_of_flat_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_le_of_flat_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_le_right_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_left_le_one_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_linearDisjoint_fg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_linearDisjoint_fg_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_linearDisjoint_fg_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.of_right_le_one_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "prop:submodules-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.one_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.one_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.rank_inf_le_one_of_commute_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 531,
+  "labels": [
+   "thm:intersection-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.rank_inf_le_one_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 618,
+  "labels": [
+   "thm:intersection-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.rank_le_one_of_commute_of_flat_of_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "thm:intersection-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.rank_le_one_of_flat_of_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 636,
+  "labels": [
+   "thm:intersection-of-linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.LinearDisjoint.symm_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.Quotient.completeSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
@@ -163573,6 +165709,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.QuotientTorsion.instIsTorsionFree",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "instance",
+  "line": 857,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.QuotientTorsion.torsion_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 849,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.adjoint",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/LinearPMap.lean",
@@ -163580,6 +165742,19 @@
   "line": 265,
   "labels": [
    "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.annihilator_top_inter_nonZeroDivisors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 803,
+  "labels": [
+   "prop:finitely-generated-torsion-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -163606,6 +165781,19 @@
   "line": 859,
   "labels": [
    "prop:extension-of-scalars"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.basisOfPid",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "def",
+  "line": 297,
+  "labels": [
+   "thm:submodules-of-free-modules-over-pid"
   ],
   "sha256": null,
   "group": 2,
@@ -163697,6 +165885,19 @@
   "line": 350,
   "labels": [
    "prop:module-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.disjoint_ker_of_finrank_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
+  "kind": "lemma",
+  "line": 270,
+  "labels": [
+   "prop:rank-zero-and-torsion"
   ],
   "sha256": null,
   "group": 2,
@@ -163924,6 +166125,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.exists_smith_normal_form_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "thm:smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.exists_smith_normal_form_of_rank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 550,
+  "labels": [
+   "thm:smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.exists_smul_notMem_of_rank_lt",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:rank-zero-and-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.finiteQuotientOfFreeOfRankEq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean",
@@ -163943,7 +166183,8 @@
   "kind": "theorem",
   "line": 104,
   "labels": [
-   "lem:subgroups-free-abelian-group"
+   "lem:subgroups-free-abelian-group",
+   "thm:quotients-by-submodules-of-full-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -163957,6 +166198,32 @@
   "line": 110,
   "labels": [
    "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.finrank_quotient_add_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
+  "kind": "lemma",
+  "line": 258,
+  "labels": [
+   "thm:additivity-of-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.finrank_quotient_eq_sum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -164187,6 +166454,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.isInternal_prime_power_torsion_of_pid",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/PID.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.isLasker",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Lasker.lean",
@@ -164246,6 +166526,19 @@
   "line": 110,
   "labels": [
    "ex:complemented-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isTorsionFree_iff_torsion_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "lemma",
+  "line": 836,
+  "labels": [
+   "def:torsion-submodule"
   ],
   "sha256": null,
   "group": 2,
@@ -164370,6 +166663,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.linearDisjoint_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.linearDisjoint_comm_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.linearDisjoint_op",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearDisjoint.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:properties-of-linear-disjointness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.linearMap_qext",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Quotient/Defs.lean",
@@ -164422,6 +166754,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.mem_torsion_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 748,
+  "labels": [
+   "def:torsion-submodule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.mkQ",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Quotient/Defs.lean",
@@ -164448,13 +166793,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.mulMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Submodule.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.mulMap_range",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Submodule.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "def:linearly-disjoint-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.natAbs_det_basis_change",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
   "kind": "theorem",
   "line": 85,
   "labels": [
-   "lem:subgroups-free-abelian-group"
+   "lem:subgroups-free-abelian-group",
+   "thm:quotients-by-submodules-of-full-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -164468,7 +166840,9 @@
   "line": 277,
   "labels": [
    "lem:subgroups-free-abelian-group",
-   "thm:projective-modules-over-principal-ideal-domains"
+   "prop:trace-and-image-in-a-submodule",
+   "thm:projective-modules-over-principal-ideal-domains",
+   "thm:submodules-of-free-modules-over-pid"
   ],
   "sha256": null,
   "group": 2,
@@ -164739,6 +167113,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.quotientEquivPiSpan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.quotientQuotientEquivQuotient",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Isomorphisms.lean",
@@ -164818,13 +167205,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.rank_span_eq_rank_of_linearIndepOn",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/DivisionRing.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "cor:rank-and-extension-of-scalars"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.rank_sup_add_rank_inf_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
   "kind": "theorem",
   "line": 214,
   "labels": [
-   "cor:dimension-formulas"
+   "cor:dimension-formulas",
+   "thm:additivity-of-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -164941,7 +167342,8 @@
   "kind": "def",
   "line": 507,
   "labels": [
-   "lem:subgroups-free-abelian-group"
+   "lem:subgroups-free-abelian-group",
+   "thm:smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -165233,6 +167635,45 @@
   "line": 182,
   "labels": [
    "prop:orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.torsion",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "abbrev",
+  "line": 203,
+  "labels": [
+   "def:torsion-submodule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.torsionBy_isInternal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 535,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.torsion_isTorsion",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 786,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -167665,6 +170106,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.VanishesTrivially",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean",
+  "kind": "abbrev",
+  "line": 81,
+  "labels": [
+   "def:trivially-vanishing-tensor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.adjoint_map",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
@@ -167860,6 +170314,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.directLimitLeft",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.directLimitLeft_symm_of_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.directLimitLeft_tmul_of",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.directLimitRight",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.directLimitRight_tmul_of",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/DirectLimit.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.directSumLeft",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean",
@@ -167938,6 +170457,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.eq_zero_of_fg_of_subtype_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/TensorProduct/DirectLimitFG.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:finitely-generated-submodules-and-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.equivFinsuppOfBasisLeft",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/Basis.lean",
@@ -167960,6 +170492,19 @@
   "labels": [
    "ex:extension-of-scalars",
    "thm:tensor-product-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.exists_finite_submodule_of_setFinite",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Finiteness.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:finitely-generated-submodules-and-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -168013,6 +170558,32 @@
   "line": 181,
   "labels": [
    "prop:elementary-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.forall_vanishesTrivially_iff_forall_fg_rTensor_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "prop:trivial-vanishing-and-injectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.forall_vanishesTrivially_iff_forall_rTensor_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:trivial-vanishing-and-injectivity"
   ],
   "sha256": null,
   "group": 2,
@@ -168530,6 +171101,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.piRight",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Pi.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "thm:tensor-products-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.piRightHom",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Pi.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "thm:tensor-products-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.piRightHom_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Pi.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "thm:tensor-products-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.piScalarRightHom",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Pi.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "thm:tensor-products-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.quotTensorEquivQuotSMul",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/Quotient.lean",
@@ -168551,6 +171174,19 @@
   "line": 168,
   "labels": [
    "prop:tensor-product-with-quotient-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.rTensor_injective_of_forall_fg_rTensor_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "prop:finitely-generated-submodules-and-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -168596,6 +171232,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.sum_tmul_eq_zero_of_vanishesTrivially",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:equational-criterion-for-vanishing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.symm_congrL",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
@@ -168630,6 +171279,32 @@
   "labels": [
    "cor:kronecker-product",
    "prop:kronecker-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.vanishesTrivially_iff_sum_tmul_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:equational-criterion-for-vanishing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.vanishesTrivially_iff_sum_tmul_eq_zero_of_rTensor_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Vanishing.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:equational-criterion-for-vanishing"
   ],
   "sha256": null,
   "group": 2,
@@ -176115,6 +178790,19 @@
   "line": 52,
   "labels": [
    "def:algebraic-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Transcendental.linearIndependent_sub_inv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Algebraic/LinearIndependent.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "ex:ranks-in-infinite-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -189350,6 +192038,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "associated_norm_prod_smith",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Norm.lean",
+  "kind": "theorem",
+  "line": 28,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ax_grothendieck_of_definable",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/AxGrothendieck.lean",
@@ -189591,7 +192292,21 @@
   "line": 56,
   "labels": [
    "prop:bases-of-free-modules",
-   "prop:dimension-of-subspaces"
+   "prop:dimension-of-subspaces",
+   "prop:spanning-families-of-rank-many-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "basis_finite_of_finite_spans",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Basis/Cardinality.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "thm:cardinality-of-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -191534,6 +194249,19 @@
   "line": 105,
   "labels": [
    "thm:commuting-pairs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "commRing_strongRankCondition",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean",
+  "kind": "instance",
+  "line": 39,
+  "labels": [
+   "thm:commutative-rings-orzech-property"
   ],
   "sha256": null,
   "group": 2,
@@ -196618,6 +199346,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_linearIndepOn_of_lt_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:rank-and-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_linearIndepOn_smul_mem_span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/LinearIndependent/Lemmas.lean",
+  "kind": "theorem",
+  "line": 541,
+  "labels": [
+   "prop:finitely-generated-torsion-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_lt_ack_of_nat_primrec",
   "source": "mathlib",
   "file": "Mathlib/Computability/Ackermann.lean",
@@ -196977,6 +199731,19 @@
   "line": 108,
   "labels": [
    "cor:koenig-inverse-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_set_linearIndependent_of_isDomain",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:rank-and-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -197537,6 +200304,32 @@
   "line": 228,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finrank_le_of_span_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
+  "kind": "lemma",
+  "line": 504,
+  "labels": [
+   "prop:spanning-families-of-rank-many-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finrank_quotient_span_eq_natDegree_norm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Norm.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras"
   ],
   "sha256": null,
   "group": 2,
@@ -199778,6 +202571,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "iSupIndep.subtype_ne_bot_le_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Finite.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "iSup_eq_essSup",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/EssSup.lean",
@@ -199980,6 +202786,20 @@
   "line": 88,
   "labels": [
    "thm:frame-heyting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "infinite_basis_le_maximal_linearIndependent'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Basis/Cardinality.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:independent-and-spanning-families",
+   "thm:cardinality-of-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -201260,6 +204080,45 @@
   "line": 1070,
   "labels": [
    "lem:increments-bounded-by-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "invariantBasisNumber_iff_matrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:reformulations-of-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "invariantBasisNumber_of_nontrivial_of_commRing",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "instance",
+  "line": 313,
+  "labels": [
+   "prop:classes-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "invariantBasisNumber_of_rankCondition",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "instance",
+  "line": 205,
+  "labels": [
+   "prop:relations-between-the-rank-conditions"
   ],
   "sha256": null,
   "group": 2,
@@ -205027,6 +207886,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isStablyFiniteRing_iff_injective_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLin.lean",
+  "kind": "theorem",
+  "line": 1289,
+  "labels": [
+   "prop:relations-between-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isStarNormal_iff_forall_exp_mul_exp_mem_unitary",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
@@ -206119,6 +208991,7 @@
   "kind": "theorem",
   "line": 48,
   "labels": [
+   "prop:rank-of-free-modules",
    "thm:tower-law"
   ],
   "sha256": null,
@@ -206178,6 +209051,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "linearIndependent_iff_card_eq_finrank_span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/OrzechProperty.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:spanning-families-of-rank-many-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "linearIndependent_le_span",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
@@ -206191,6 +209077,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "linearIndependent_le_span''",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:independent-and-spanning-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "linearIndependent_of_ne_zero_of_inner_eq_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
@@ -206198,6 +209097,19 @@
   "line": 351,
   "labels": [
    "prop:orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "linearIndependent_of_top_le_span_of_card_eq_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/OrzechProperty.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "prop:spanning-families-of-rank-many-elements"
   ],
   "sha256": null,
   "group": 2,
@@ -207380,6 +210292,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "maximal_linearIndependent_eq_infinite_basis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:independent-and-spanning-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "maximal_orthonormal_iff_orthogonalComplement_eq_bot",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
@@ -208526,6 +211451,7 @@
   "line": 64,
   "labels": [
    "prop:bases-of-free-modules",
+   "thm:cardinality-of-bases",
    "thm:invariance-of-dimension"
   ],
   "sha256": null,
@@ -211197,6 +214123,59 @@
   "review": "Mathlib"
  },
  {
+  "decl": "rankCondition_iff_matrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:reformulations-of-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rankCondition_of_strongRankCondition",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "instance",
+  "line": 193,
+  "labels": [
+   "prop:relations-between-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_add_rank_le_rank_prod",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_directSum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:rank-of-free-modules",
+   "thm:additivity-of-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "rank_dual_eq_card_dual_of_aleph0_le_rank",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean",
@@ -211236,13 +214215,119 @@
   "review": "Mathlib"
  },
  {
+  "decl": "rank_le_iff_exists_linearMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:rank-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_matrix''",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:rank-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_mul_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:rank-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_prod'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:rank-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_quotient_add_rank_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_quotient_add_rank_of_isDomain",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:additivity-of-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_quotient_eq_of_le_torsion",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 26,
+  "labels": [
+   "prop:rank-zero-and-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "rank_span_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "prop:independent-and-spanning-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "rank_tensorProduct",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
   "kind": "theorem",
   "line": 354,
   "labels": [
-   "cor:tensor-product-vector-spaces"
+   "cor:rank-and-extension-of-scalars",
+   "cor:tensor-product-vector-spaces",
+   "prop:rank-of-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -213566,6 +216651,58 @@
   "labels": [
    "thm:darboux",
    "thm:derivative-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strongRankCondition_iff_forall_not_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:reformulations-of-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strongRankCondition_iff_forall_rank_lt_aleph0",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
+  "kind": "theorem",
+  "line": 583,
+  "labels": [
+   "prop:independent-and-spanning-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strongRankCondition_iff_succ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:reformulations-of-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "strongRankCondition_of_orzechProperty",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "instance",
+  "line": 139,
+  "labels": [
+   "prop:consequences-of-the-orzech-property"
   ],
   "sha256": null,
   "group": 2,
@@ -216829,6 +219966,19 @@
   "line": 54,
   "labels": [
    "prop:path-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.isAddTorsion_rat",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AddCircle.lean",
+  "kind": "theorem",
+  "line": 694,
+  "labels": [
+   "ex:torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -225388,6 +228538,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.mem_primaryComponent_span_singleton_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/PrimaryComponent.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "thm:primary-decomposition-of-torsion-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.nonempty_linearEquiv_of_quotient_smul_top",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Module/Projective/Reduction/Basic.lean",
@@ -226997,6 +230160,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.baseChange_bijective_iff_isTorsion",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Localization.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:rank-zero-and-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.card_quotient_range_eq_card_quotient_span_det",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/CardQuotient.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras",
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.cbNorm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean",
@@ -227096,6 +230286,19 @@
   "labels": [
    "cor:trace-determinant-eigenvalues",
    "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.comap_torsion_of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -227258,6 +230461,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.exists_smul_mem_range_of_rank_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/LinearMap.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:rank-zero-and-torsion",
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.index_range_eq_natAbs_det_toMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/Int.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:ideals-of-finite-free-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.isBaseChange_complex_iff",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Complex/RealForm.lean",
@@ -227291,6 +230521,32 @@
   "line": 402,
   "labels": [
    "thm:ky-fan-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.le_comap_torsion",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.minorsIdeal_range_finrank_eq_span_det",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Determinant.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
   ],
   "sha256": null,
   "group": 2,
@@ -227950,6 +231206,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.associated_invariant_factor_zero_gcd",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
+  "kind": "theorem",
+  "line": 814,
+  "labels": [
+   "ex:computation-of-smith-normal-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.compound_mul",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Compound.lean",
@@ -227989,6 +231258,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.dvd_prod_of_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.eq_of_mul_mul_eq_diagonal_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_gl_mul_eq_mul_of_map",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Conjugacy/Descent.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean",
@@ -228002,6 +231310,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.exists_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Diagonal.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.exists_ne_zero_int_abs_sum_mul_le",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/GeometryOfNumbers/LinearForms.lean",
@@ -228009,6 +231330,32 @@
   "line": 50,
   "labels": [
    "thm:minkowski-linear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_smith_normal_form_of_det_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
+  "kind": "theorem",
+  "line": 685,
+  "labels": [
+   "thm:smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_smith_normal_form_of_preValuationRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Basic.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -228185,6 +231532,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.minorsIdeal_range_eq_span_det_submatrix",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Matrix.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.natCard_quotient_range_mulVecLin_eq_natAbs_det",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/Int.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.norm_sum_sum_mul_inner_le_sixteen_mul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Matrix/Grothendieck.lean",
@@ -228192,6 +231565,32 @@
   "line": 212,
   "labels": [
    "thm:grothendieck-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.smith_normal_form_unique",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean",
+  "kind": "theorem",
+  "line": 735,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -228877,6 +232276,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.AEval'.nonempty_linearEquiv_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Polynomial/Module/AEval.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean",
@@ -229046,6 +232458,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.DirectLimit.exists_lTensor_eq_of_lTensor_of_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.DirectLimit.exists_lTensor_of_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.DirectLimit.exists_rTensor_eq_of_rTensor_of_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Colimit/Module.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.JordanChainBasis.exists_equiv_len_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.End.exists_basis_apply_eq_smul",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
@@ -229053,6 +232517,32 @@
   "line": 111,
   "labels": [
    "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.exists_jordanChainBasis",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Basic.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.exists_linearEquiv_conj_eq_iff_jordanPartition_parts_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/JordanChain/Partition.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:rational-canonical-form"
   ],
   "sha256": null,
   "group": 2,
@@ -229105,6 +232595,97 @@
   "line": 148,
   "labels": [
    "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Finite.exists_injective_linearMap_pi_of_isTorsionFree",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:finitely-generated-torsion-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Flat.of_isColimit",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Colimit.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:tensor-products-and-direct-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Free.of_injective_of_projective_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "cor:torsion-free-and-projective-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.pi",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.IsTorsion.prod",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -230758,6 +234339,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.charpoly_companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.companion_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.existsUnique_isRoot_addVal_lt",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean",
@@ -230826,6 +234446,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.leftMulMatrix_root_eq_companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/Finite/Irreducible.lean",
@@ -230833,6 +234466,19 @@
   "line": 56,
   "labels": [
    "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.minpoly_companion",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:rational-canonical-form"
   ],
   "sha256": null,
   "group": 2,
@@ -231392,6 +235038,19 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RankCondition.of_ringHom",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/InvariantBasisNumber.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:relations-between-the-rank-conditions"
   ],
   "sha256": null,
   "group": 2,
@@ -235223,6 +238882,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.free_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:submodules-of-free-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.free_of_projective_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "cor:torsion-free-and-projective-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.isClosed_iff_isClosed_inter_closedBall_zero_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean",
@@ -235310,6 +238995,71 @@
   "labels": [
    "prop:annihilators",
    "prop:weak-star-closed-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_eq_span_smithNormalForm_products",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/SmithNormalForm.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_map_equiv",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_map_le",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.minorsIdeal_mono",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FittingIdeal/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:minors-and-smith-normal-form"
   ],
   "sha256": null,
   "group": 2,
@@ -235623,6 +239373,59 @@
   "line": 86,
   "labels": [
    "thm:symmetric-algebra-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.existsUnique_invariantFactors",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "def:invariant-factors",
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.getLast_invariantFactors",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "cor:annihilator-and-number-of-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.invariantFactors",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "def",
+  "line": 273,
+  "labels": [
+   "def:invariant-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCommGroup.nonempty_addEquiv_iff_invariantFactors_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
   ],
   "sha256": null,
   "group": 2,
@@ -246673,6 +250476,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsDiscreteValuationRing.exists_equiv_of_linearEquiv_pi_quotient_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/DiscreteValuationRing/ElementaryDivisors.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsDiscreteValuationRing.finrank_pow_maximalIdeal_smul_top_quotient_smul_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/DiscreteValuationRing/ElementaryDivisors.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsEndHomogeneousOn",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Cardinal/Partition/Basic.lean",
@@ -248280,6 +252109,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.LocallyFree.not_free_of_not_isPrincipal",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/DedekindDomain/LocallyFree/Basic.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "ex:limits-of-the-structure-theory",
+   "thm:submodules-of-free-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Sobolev/Regularity.lean",
@@ -249301,6 +253144,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Module.equiv_pi_prod_pi_quotient_span_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/DiscreteValuationRing/Basic.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:structure-of-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.isTorsion_iff_subsingleton_tensorProduct",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Localization.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MonoidAlgebra.subsingleton_of_infinite_group",
   "source": "tauceti",
   "file": "TauCeti/Algebra/MonoidAlgebra/CosetBasis.lean",
@@ -249658,7 +253527,8 @@
   "kind": "theorem",
   "line": 107,
   "labels": [
-   "ex:dedekind-domains"
+   "ex:dedekind-domains",
+   "ex:limits-of-the-structure-theory"
   ],
   "sha256": null,
   "group": 2,
@@ -264250,6 +268120,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.constantCompositum",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/GeometricDegree.lean",
+  "kind": "def",
+  "line": 130,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contDiffOn_one_of_hasDerivAt_single",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
@@ -264888,6 +268771,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.element_annihilator_flat_baseChange",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Annihilator.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:vanishing-of-pure-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
@@ -265385,6 +269281,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_det_ne_zero_mul_eq_mul_companionFinTwo",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/RationalCanonicalFormFinTwo.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean",
@@ -265808,6 +269717,19 @@
   "line": 119,
   "labels": [
    "lem:decay-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_linearIndependent_smul_mem_span",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/Localization.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:finitely-generated-torsion-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -266363,6 +270285,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.finrank_biSup_eq_sum_finrank_of_iSupIndep",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/DirectSum.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finrank_constantCompositum_eq_finrank_of_linearDisjoint",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/GeometricDegree.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.finrank_eq_sum_sq_finrank",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Matrix/Pi.lean",
@@ -266370,6 +270318,19 @@
   "line": 211,
   "labels": [
    "thm:group-algebra-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finrank_iSup_eq_sum_finrank_of_iSupIndep",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/DirectSum.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:rank-of-submodules-and-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -269888,6 +273849,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.jordanBlock",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jordanBlock_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.kZero_of_isLocalRing",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
@@ -270265,6 +274252,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.linearDisjoint_fieldRange_of_finrank_constantCompositum_eq",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/ConstantExtension/Basis.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.linearDixmierTrace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean",
@@ -270272,6 +274272,19 @@
   "line": 451,
   "labels": [
    "thm:dixmier-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.linearIndependent_algebraMap_comp_iff_of_flat",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/LinearIndependent/BaseChange.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:rank-and-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -270715,6 +274728,19 @@
   "line": 413,
   "labels": [
    "def:state"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_torsion_int_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Int.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "ex:torsion-submodules"
   ],
   "sha256": null,
   "group": 2,
@@ -272306,6 +276332,19 @@
   "line": 331,
   "labels": [
    "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.productMap_bijective_of_constantCompositum_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/ConstantExtension/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:linearly-disjoint-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -275350,6 +279389,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TensorProduct.piRightHom_bijective_of_finitePresentation",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Pi/Basic.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "thm:tensor-products-and-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TensorProduct.projectiveSeminorm_eq_zero_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/TensorProduct/InjectiveSeminorm.lean",
@@ -275370,7 +279422,8 @@
   "line": 158,
   "labels": [
    "ex:tensor-products-of-cyclic-groups",
-   "prop:tensor-product-with-quotient-ring"
+   "prop:tensor-product-with-quotient-ring",
+   "prop:vanishing-of-pure-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -275384,7 +279437,8 @@
   "line": 170,
   "labels": [
    "ex:tensor-products-of-cyclic-groups",
-   "prop:tensor-product-with-quotient-ring"
+   "prop:tensor-product-with-quotient-ring",
+   "prop:vanishing-of-pure-tensors"
   ],
   "sha256": null,
   "group": 2,
@@ -280143,6 +284197,19 @@
   "line": 39,
   "labels": [
    "lem:thue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZMod.nonempty_ringEquiv_gcd_lcm",
+  "source": "tauceti",
+  "file": "TauCeti/Data/ZMod/ChineseRemainder.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "ex:computation-of-smith-normal-forms"
   ],
   "sha256": null,
   "group": 2,

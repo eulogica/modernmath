@@ -360,7 +360,7 @@ Let $R$ be a principal ideal domain, $C$ a chain complex of free $R$-modules, $M
 :::
 
 :::{prf:proof}
-(1) Submodules of free modules over a principal ideal domain are free. So $Z_k(C)$ and $B_k(C)$ are free for all $k$. The differential induces an isomorphism from $C_k/Z_k(C)$ onto the free module $B_{k-1}(C)$. Hence $Z_k(C)$ is a direct summand of $C_k$, and every homomorphism from $Z_k(C)$ to $M$ extends to $C_k$.
+(1) Submodules of free modules over a principal ideal domain are free, by {prf:ref}`thm-submodules-of-free-modules-over-pid`. So $Z_k(C)$ and $B_k(C)$ are free for all $k$. The differential induces an isomorphism from $C_k/Z_k(C)$ onto the free module $B_{k-1}(C)$. Hence $Z_k(C)$ is a direct summand of $C_k$, and every homomorphism from $Z_k(C)$ to $M$ extends to $C_k$.
 
 A homomorphism $H_n(C)\to M$ is the same as a homomorphism $Z_n(C)\to M$ that vanishes on $B_n(C)$. It extends to a homomorphism $\varphi\colon C_n\to M$, which is a cocycle. So $\kappa$ is surjective.
 
