@@ -453,6 +453,9 @@ stem	primary	secondary	note
 37-dynamical-systems/25-measure-preserving-maps	37A05	28D05 28A35	measure-preserving transformations (28D05); products of measures (28A35)
 37-dynamical-systems/26-conservative-maps	37A40	37A05 37B20	measure-preserving maps (37A05); recurrent points of maps of topological spaces (37B20)
 37-dynamical-systems/27-ergodic-maps	37A25	37A05 37A40 28D05	measure-preserving maps (37A05); nonsingular maps (37A40)
+37-dynamical-systems/28-birkhoff-sums	37A30	28D05	measure-preserving transformations (28D05)
+37-dynamical-systems/29-koopman-operator-mean-ergodic-theorem	37A30	47A35 28D05	ergodic theory of linear operators (47A35)
+37-dynamical-systems/40-pointwise-ergodic-theorem	37A30	28D05 37A05	measure-preserving transformations (28D05)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -476,6 +479,8 @@ stem	primary	secondary	note
 37-dynamical-systems/20-maps-and-transformations	37B05	22A05	
 37-dynamical-systems/21-operator-algebras	37B05	46L40 43A07 46L05 46L80 46L35	
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/43-subshifts	37B10	54H15	actions of groups and semigroups on topological spaces (54H15)
+37-dynamical-systems/44-subshifts-of-finite-type	37B10	15B48 05C20 37C30	nonnegative matrices (15B48); directed graphs (05C20); zeta functions (37C30)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
@@ -486,6 +491,8 @@ stem	primary	secondary	note
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/41-flows-and-semiflows	37C10	37B02 54H15 37C15	flows of topological monoids (37B02); continuous actions (54H15); conjugacies and parallelisable flows (37C15)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
+37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)
 39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series

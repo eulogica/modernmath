@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
 ---
 
 (sec-about-dynamical-systems)=
@@ -7,11 +7,12 @@ description: "Dynamical systems and ergodic theory, including measure-preserving
 
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat measure-preserving,
-conservative, and ergodic maps and the classification of measure-preserving
-actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
-groups, with an emphasis on universal minimal flows, and the topological entropy
-of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
-semiflows and the fixed points and periodic points of maps. Permanent tags assigned in this area
+conservative, and ergodic maps, the ergodic theorems, and the classification of measure-preserving
+actions, in the sub-area 37Axx Ergodic theory; in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
+groups, with an emphasis on universal minimal flows, subshifts, and the topological entropy
+of maps; in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
+semiflows and the fixed points and periodic points of maps; and, in the sub-area 37Exx Low-dimensional dynamical
+systems, the rotations of the circle. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -22,7 +23,11 @@ them, their invariant measures, and the first examples. It continues with
 [conservative maps and the Poincaré recurrence theorem](#sec-conservative-maps-recurrence),
 by which almost every point of a set returns to it infinitely often if the measure is
 finite, and with [ergodic maps](#sec-ergodic-maps), whose invariant sets are null or
-conull. It also treats the
+conull. Then it turns to the averages of a function along the orbits:
+[Birkhoff sums and the maximal ergodic theorem](#sec-birkhoff-sums), the
+[mean ergodic theorem](#sec-koopman-operator-mean-ergodic-theorem) for the operator that
+composes a function with the map, and the convergence at almost every point,
+[Birkhoff's pointwise ergodic theorem](#sec-pointwise-ergodic-theorem). It also treats the
 [classification of measure-preserving actions](#sec-measure-preserving-classification)
 up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* begins with
 the [omega-limit sets of maps and flows](#sec-omega-limit-sets), which describe where the orbits
@@ -48,10 +53,11 @@ groups of [zero-dimensional spaces](#sec-zero-dim) and of
 operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue),
 [groups of continuous maps](#sec-maps-transformations),
 [automorphism groups of C\*-algebras](#sec-operator-algebras), and
-[inductive limits of compact Lie groups](#sec-inductive-limits), and closes
-with the Borel complexity of
-[topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
-[the topological entropy of maps of uniform spaces](#sec-topological-entropy), followed by the universal minimal
+[inductive limits of compact Lie groups](#sec-inductive-limits). The next pages are on symbolic
+dynamics: [full shifts and subshifts](#sec-subshifts),
+[subshifts of finite type](#sec-subshifts-of-finite-type) with the numbers of their periodic points,
+and the Borel complexity of [topological conjugacy of subshifts](#sec-subshift-conjugacy). They are followed by
+[the topological entropy of maps of uniform spaces](#sec-topological-entropy), and by the universal minimal
 flows of [groups of measurable maps and of measure-space transformations](#sec-measurable-umf)
 and of [wreath products](#sec-wreath-umf).
 Three more pages treat the
@@ -61,7 +67,9 @@ universal minimal flow, and [topological and Bohr recurrence](#sec-bohr-recurren
 *37Cxx Smooth dynamical systems: general theory* treats
 [flows and semiflows on topological spaces](#sec-flows-and-semiflows), their orbits, invariant sets, and
 semiconjugacies, and the
-[fixed points and periodic points of maps of sets](#sec-periodic-points).
+[fixed points and periodic points of maps of sets](#sec-periodic-points). *37Exx Low-dimensional dynamical systems* treats the
+[rotations of the circle](#sec-circle-rotations), whose orbits are either finite or dense, and
+[the three gap theorem](#sec-three-gap-theorem) on the arcs between the first points of an orbit.
 
 Many of the groups studied here are Polish groups, the subject of pages of
 the area [Topological groups, Lie groups](#sec-about-topological-groups),
@@ -82,7 +90,7 @@ area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#s
 [Algebraic topology](#sec-about-algebraic-topology).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, and
+except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, on full shifts and subshifts, and
 on fixed points and periodic points, which say so. A flow is a continuous action of a topological
 group on a compact space ({prf:ref}`def-flow`); on the pages about flows and semiflows and about
 omega-limit sets it is, more generally, a continuous action of a topological monoid of times
@@ -123,7 +131,9 @@ has a comeagre orbit {cite:p}`BYMT2017`.
 Ergodic theory grew out of mechanics as well. Poincaré proved the recurrence theorem in 1890, for
 solutions of differential equations that preserve a volume (§ 8, pp. 69–73 of {cite}`Poincare1890TroisCorps`), and
 Birkhoff and Smith introduced ergodic transformations in 1928, under the name metrically transitive
-(p. 365 of {cite}`BirkhoffSmith1928`). Halmos asked in 1956 when two measure-preserving transformations are conjugate
+(p. 365 of {cite}`BirkhoffSmith1928`). In 1931 von Neumann proved the mean ergodic theorem
+{cite:p}`vonNeumann1932Ergodic`, and Birkhoff, shortly afterwards, the pointwise ergodic theorem
+{cite:p}`Birkhoff1931`. Halmos asked in 1956 when two measure-preserving transformations are conjugate
 {cite:p}`Halmos1956`. Foreman, Rudolph, and Weiss showed in 2011 that conjugacy of ergodic
 transformations is not Borel {cite:p}`ForemanRudolphWeiss2011`. The coarser relation of orbit
 equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy was defined in
