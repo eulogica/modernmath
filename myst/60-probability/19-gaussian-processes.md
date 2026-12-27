@@ -363,7 +363,7 @@ kernels.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability`. The files of its subdirectory
-`Distributions/Gaussian/IsGaussianProcess` are by Etienne Marion, and so is `Process/Indistinguishable.lean`. The
-files of `Independence/Process/HasIndepIncrements` are by Etienne Marion and Joris van Winden. Rémy Degenne and Jonas Bayer
-wrote the file `Process/FiniteDimensionalLaws.lean`.
+The formalisation links on this page point to Mathlib, to files of the directory `Mathlib/Probability`. Etienne Marion wrote the
+files of `Distributions/Gaussian/IsGaussianProcess` and the file `Process/Indistinguishable.lean`, and, with Joris van
+Winden, the files of `Independence/Process/HasIndepIncrements`. The file `Process/FiniteDimensionalLaws.lean` is by
+Rémy Degenne and Jonas Bayer.
