@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
@@ -7,7 +7,7 @@ description: "Dynamical systems and ergodic theory, including measure-preserving
 
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat measure-preserving,
-conservative, and ergodic maps and the classification of measure-preserving
+conservative, and ergodic maps, the ergodic theorems, and the classification of measure-preserving
 actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
 groups, with an emphasis on universal minimal flows, and the topological entropy
 of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
@@ -22,7 +22,11 @@ them, their invariant measures, and the first examples. It continues with
 [conservative maps and the Poincaré recurrence theorem](#sec-conservative-maps-recurrence),
 by which almost every point of a set returns to it infinitely often if the measure is
 finite, and with [ergodic maps](#sec-ergodic-maps), whose invariant sets are null or
-conull. It also treats the
+conull. Then it turns to the averages of a function along the orbits:
+[Birkhoff sums and the maximal ergodic theorem](#sec-birkhoff-sums), the
+[mean ergodic theorem](#sec-koopman-operator-mean-ergodic-theorem) for the operator that
+composes a function with the map, and the convergence at almost every point,
+[Birkhoff's pointwise ergodic theorem](#sec-pointwise-ergodic-theorem). It also treats the
 [classification of measure-preserving actions](#sec-measure-preserving-classification)
 up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* begins with
 the [omega-limit sets of maps and flows](#sec-omega-limit-sets), which describe where the orbits
@@ -123,7 +127,9 @@ has a comeagre orbit {cite:p}`BYMT2017`.
 Ergodic theory grew out of mechanics as well. Poincaré proved the recurrence theorem in 1890, for
 solutions of differential equations that preserve a volume (§ 8, pp. 69–73 of {cite}`Poincare1890TroisCorps`), and
 Birkhoff and Smith introduced ergodic transformations in 1928, under the name metrically transitive
-(p. 365 of {cite}`BirkhoffSmith1928`). Halmos asked in 1956 when two measure-preserving transformations are conjugate
+(p. 365 of {cite}`BirkhoffSmith1928`). In 1931 von Neumann proved the mean ergodic theorem
+{cite:p}`vonNeumann1932Ergodic`, and Birkhoff, shortly afterwards, the pointwise ergodic theorem
+{cite:p}`Birkhoff1931`. Halmos asked in 1956 when two measure-preserving transformations are conjugate
 {cite:p}`Halmos1956`. Foreman, Rudolph, and Weiss showed in 2011 that conjugacy of ergodic
 transformations is not Borel {cite:p}`ForemanRudolphWeiss2011`. The coarser relation of orbit
 equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy was defined in

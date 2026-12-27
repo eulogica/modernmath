@@ -1181,3 +1181,523 @@ cor:limit-sets-under-semiconjugacies:
       of a Hausdorff space follows from the link of
       Theorem~\ref{thm:continuous-images-of-limit-sets} to Tau Ceti.
     checked: 2026-12-27
+
+# Birkhoff sums, the Koopman operator, and the ergodic theorems (pages 28, 29, and 40, 27 December 2026).
+
+# Birkhoff sums and the ergodic theorems (pages 28, 29, and 40, 27 December 2026).
+
+# 28-birkhoff-sums
+
+def:birkhoff-sum:
+  - decl: [birkhoffSum, birkhoffAverage]
+    match: definition
+    note: >-
+      birkhoffSum f g n x is S_n g(x) for the map f. The average is defined for a module over a
+      division semiring R and for every n, as (n : R)⁻¹ times the sum, so that it is 0 if n is 0 in R.
+    checked: 2026-12-27
+
+prop:rules-for-birkhoff-sums:
+  - decl: [birkhoffSum_zero, birkhoffSum_one, birkhoffSum_add_right, birkhoffSum_succ,
+      birkhoffSum_succ', birkhoffSum_add, map_comp_birkhoffSum, birkhoffSum_comp,
+      birkhoffSum_of_comp_eq, Function.IsFixedPt.birkhoffSum_eq, birkhoffSum_comp_sub_birkhoffSum,
+      birkhoffAverage_add, map_comp_birkhoffAverage, birkhoffAverage_comp,
+      birkhoffAverage_comp_sub_birkhoffAverage, birkhoffAverage_of_comp_eq,
+      birkhoffAverage_congr_ring]
+    match: same
+    note: >-
+      The first five are (1), and the next two are (2). Then come (3), the two claims of (4), and (5).
+      The following five are (6), over a division semiring; the scalar multiples are the case of
+      map_comp_birkhoffAverage in which the homomorphism is the multiplication by a scalar. The last
+      declaration is the remark after Definition~\ref{def:birkhoff-sum} that the average does not
+      depend on the field.
+    checked: 2026-12-27
+
+prop:birkhoff-sums-semiconjugacies-iterates:
+  - decl: [Function.Semiconj.birkhoffSum_comp, TauCeti.birkhoffSum_iterate_birkhoffSum]
+    source: tauceti
+    match: same
+    note: The first is (1), and the second is (2).
+    checked: 2026-12-27
+
+prop:birkhoff-sums-of-coboundaries:
+  - decl: [TauCeti.birkhoffSum_comp_sub_self_apply, TauCeti.add_apply_sub_eq_iff_sub_comp_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the formula for S_n(ψ ∘ T − ψ), which is one implication of (1); the other one is the
+      case n = 1 of the condition, because S_1 f = f. The second says that if b + c ∘ T − c = a, then
+      b + d ∘ T − d = a holds if and only if d − c is invariant; (2) is the case b = 0 and a = f.
+    checked: 2026-12-27
+
+prop:birkhoff-sums-at-periodic-points:
+  - decl: Function.IsPeriodicPt.birkhoffSum_apply_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The first equation of (1), for values in a commutative monoid. The formula for the sum of qp + r
+      terms is not stated.
+    checked: 2026-12-27
+  - decl: Function.IsFixedPt.tendsto_birkhoffAverage
+    match: partial
+    note: Statement (2) for a fixed point, that is, for the period 1.
+    checked: 2026-12-27
+
+thm:cohomological-equation-on-cycles:
+  - decl: [TauCeti.cyclicCorrection, TauCeti.cyclicCorrection_apply_sub_cyclicCorrection,
+      Function.IsPeriodicPt.birkhoffSum_apply_eq, TauCeti.exists_add_apply_sub_eq_iff,
+      TauCeti.birkhoffAverage_eq_of_birkhoffSum_eq_nsmul]
+    source: tauceti
+    match: same
+    note: >-
+      cyclicCorrection is the function c of (1). The second declaration is the equation for c, and the
+      third the invariance of S_m b, both at a point x with T^m(x) = x; so they give the last statement
+      of the theorem, and (1) if every point is of this kind. The fourth says that an invariant function
+      a is cohomologous to b if and only if S_m b = m a, and by the last one a is then the average; this
+      is (2). The scalars form a division ring.
+    checked: 2026-12-27
+
+prop:birkhoff-averages-in-normed-spaces:
+  - decl: [dist_birkhoffSum_birkhoffSum_le, dist_birkhoffAverage_birkhoffAverage,
+      dist_birkhoffSum_apply_birkhoffSum, dist_birkhoffAverage_apply_birkhoffAverage,
+      tendsto_birkhoffAverage_apply_sub_birkhoffAverage]
+    match: same
+    note: The first two are (1), and the others are (2), with distances in place of norms.
+    checked: 2026-12-27
+
+prop:convergence-of-birkhoff-averages:
+  - decl: [TauCeti.norm_birkhoffAverage_le, TauCeti.tendsto_inv_add_smul_birkhoffSum]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1). The second is the first claim of (2), for values in a topological module over ℝ.
+      The limit of (1/n) f(T^n(x)) and statement (3) are not among them.
+    checked: 2026-12-27
+
+prop:upper-and-lower-limits-of-birkhoff-averages:
+  - decl: [TauCeti.limsup_birkhoffAverage_apply_eq_limsup_birkhoffAverage,
+      TauCeti.liminf_birkhoffAverage_apply_eq_liminf_birkhoffAverage]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equation for the upper limit and the second that for the lower limit, at every
+      point x. The limits are taken in EReal.
+    checked: 2026-12-27
+
+prop:birkhoff-averages-of-nonexpansive-maps:
+  - decl: [uniformEquicontinuous_birkhoffAverage, isClosed_setOfPred_tendsto_birkhoffAverage]
+    match: same
+    note: >-
+      LipschitzWith 1 is the hypothesis on T. The distance may take the value ∞ and may be 0 for two
+      different points. The family in (1) contains also the average for n = 0, which is 0 in Mathlib.
+    checked: 2026-12-27
+
+prop:measurability-of-birkhoff-sums:
+  - decl: [measurable_birkhoffSum, measurable_birkhoffAverage,
+      MeasureTheory.QuasiMeasurePreserving.birkhoffSum_ae_eq_of_ae_eq,
+      MeasureTheory.QuasiMeasurePreserving.birkhoffAverage_ae_eq_of_ae_eq,
+      aestronglyMeasurable_birkhoffSum, aestronglyMeasurable_birkhoffAverage,
+      integrable_birkhoffSum, integrable_birkhoffAverage]
+    match: same
+    note: >-
+      The first two are (1), for values in a measurable monoid; the next four are (2); and the last two
+      are (3). The equality almost everywhere is stated for each n; that almost every point satisfies
+      all of them follows because the numbers n are countable.
+    checked: 2026-12-27
+
+prop:integrals-of-birkhoff-averages:
+  - decl: [MeasureTheory.MeasurePreserving.integral_birkhoffSum,
+      MeasureTheory.MeasurePreserving.integral_birkhoffAverage,
+      MeasureTheory.Lp.coe_compMeasurePreservingₗᵢ,
+      MeasureTheory.Lp.coeFn_birkhoffAverage_compMeasurePreserving,
+      MeasureTheory.MeasurePreserving.eLpNorm_birkhoffAverage_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the others are (2). The third says that the composition with T on L^p is
+      the function that underlies Mathlib's linear isometry MeasureTheory.Lp.compMeasurePreservingₗᵢ, for
+      1 ≤ p ≤ ∞. The fourth says that the average of the
+      elements U^k g of L^p is represented by the average of a function that represents g, so that this
+      average belongs to L^p. The last is the bound on the norm; it is stated without a hypothesis on
+      the measurability of f, because eLpNorm is ∞ for a function that is not almost everywhere
+      strongly measurable.
+    checked: 2026-12-27
+
+prop:birkhoff-sums-of-measures:
+  - decl: [MeasureTheory.integrable_finsetSum_measure, integral_birkhoffSum_measure,
+      integral_birkhoffAverage_measure, MeasureTheory.integral_dirac',
+      MeasureTheory.integral_empiricalMeasure_eq_birkhoffaverage]
+    match: same
+    note: >-
+      The measures form a commutative monoid and a module over ℝ≥0, so that σ is birkhoffSum f μ n x and
+      σ/n is birkhoffAverage ℝ≥0 f μ n x for the map f and the family μ. The functions have values in a
+      normed space. The last claim is the case in which μ y is Measure.dirac y, by the fourth
+      declaration. The last declaration states it for n + 1 points and every function g, if the sets
+      with one element are measurable.
+    checked: 2026-12-27
+
+def:maximal-function:
+  - decl: [birkhoffMax, birkhoffAverageSup]
+    match: definition
+    note: >-
+      birkhoffMax f g n is the function M_n g for the map f, also for values in an ordered monoid.
+      birkhoffAverageSup f g is the supremum in EReal of the averages for all n ≥ 0, where the average
+      for n = 0 is 0, and so it is max(0, g*). For a ≥ 0 it is greater than a at the same points as g*.
+    checked: 2026-12-27
+
+lem:maxima-of-birkhoff-sums:
+  - decl: [birkhoffMax_succ, birkhoffMax_le_indicator_add_comp]
+    match: same
+    note: >-
+      The first is (1), for values in a lattice-ordered abelian group, and the second is (2), for values
+      in a linearly ordered one. The support of birkhoffMax f g n is the set on which M_n g > 0, since
+      M_n g ≥ 0.
+    checked: 2026-12-27
+
+thm:maximal-ergodic-theorem:
+  - decl: [setIntegral_support_birkhoffMax_nonneg, setIntegral_birkhoffSumSup_nonneg]
+    match: same
+    note: >-
+      The first is the inequality for E_n and the second that for E, for an arbitrary measure. The
+      support of birkhoffMax f g n is E_n, and E is the set on which birkhoffSumSup f g > 0; the sum for
+      n = 0, which is 0, does not change this set.
+    checked: 2026-12-27
+
+thm:maximal-inequality:
+  - decl: mul_measureReal_lt_birkhoffAverageSup_le_integral
+    match: partial
+    note: >-
+      The inequality for the set E, for a finite measure, an integrable function, and a ≥ 0. The sets
+      E_N, negative numbers a, infinite measures, and functions in L^p with p > 1 are not among the
+      cases.
+    checked: 2026-12-27
+
+cor:weak-type-inequality-for-birkhoff-averages:
+  - decl: mul_measureReal_lt_birkhoffAverageSup_le_norm
+    match: partial
+    note: The inequality for a finite measure and p = 1.
+    checked: 2026-12-27
+  - decl: [MeasureTheory.MeasurePreserving.ae_birkhoffAverageSup_norm_lt_top,
+      TauCeti.norm_birkhoffAverage_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim for a finite measure and p = 1: the first says that the maximal function of ‖f‖ is
+      finite almost everywhere, and the second that the averages of ‖f‖ bound the norms of those of f.
+    checked: 2026-12-27
+
+# 29-koopman-operator-mean-ergodic-theorem
+
+def:koopman-operator:
+  - decl: [MeasureTheory.AEEqFun.compQuasiMeasurePreserving,
+      MeasureTheory.AEEqFun.coeFn_compQuasiMeasurePreserving, MeasureTheory.Lp.compMeasurePreservingₗ,
+      MeasureTheory.Lp.compMeasurePreservingₗᵢ]
+    match: definition
+    note: >-
+      The first is the map g ↦ g ∘ T on the classes of almost everywhere strongly measurable functions,
+      for a nonsingular map T and values in any topological space, and the second is its description by
+      representatives. The third is the linear map on L^p for every p, if T preserves the measure, and
+      the last is the linear isometry for 1 ≤ p ≤ ∞.
+    checked: 2026-12-27
+  - decl: [TauCeti.Probability.koopmanMarkov, TauCeti.Probability.coeFn_koopmanMarkov]
+    source: tauceti
+    match: definition
+    note: >-
+      The same map as a linear map on the classes of measurable real functions, for a map T that
+      preserves the measure.
+    checked: 2026-12-27
+
+prop:rules-for-the-koopman-operator:
+  - decl: [MeasureTheory.AEEqFun.compQuasiMeasurePreserving_id,
+      MeasureTheory.AEEqFun.compQuasiMeasurePreserving_comp,
+      MeasureTheory.AEEqFun.compQuasiMeasurePreserving_iterate,
+      MeasureTheory.AEEqFun.comp_compQuasiMeasurePreserving]
+    match: partial
+    note: >-
+      For nonsingular maps. The first three are (2). The last says that U_T commutes with the composition
+      with a continuous function; the complex conjugate and the absolute value in (1) are cases of it.
+    checked: 2026-12-27
+  - decl: [TauCeti.Probability.koopmanMarkov, TauCeti.Probability.koopmanMarkov_one,
+      TauCeti.Probability.koopmanMarkov_mul, TauCeti.Probability.koopmanMarkov_monotone]
+    source: tauceti
+    match: partial
+    note: >-
+      The other rules of (1), for real functions and maps that preserve the measure: koopmanMarkov is a
+      linear map, and the next three are the rules for the function 1, for products, and for
+      inequalities. They are not stated for complex functions or for nonsingular maps.
+    checked: 2026-12-27
+
+def:invariant-sigma-algebra:
+  - decl: [MeasurableSpace.invariants, MeasurableSpace.measurableSet_invariants]
+    match: definition
+    note: >-
+      The σ-algebra invariants f consists of the measurable sets s with f⁻¹(s) = s. It is defined for
+      every map f.
+    checked: 2026-12-27
+
+prop:functions-measurable-for-invariant-sets:
+  - decl: [MeasurableSpace.invariants, MeasurableSpace.le_invariants_iterate,
+      MeasurableSpace.measurable_invariants_dom, MeasurableSpace.comp_eq_of_measurable_invariants,
+      MeasurableSpace.measurable_invariants_of_semiconj]
+    match: same
+    note: >-
+      The first two are (1); that the invariant sets form a σ-algebra is part of the definition of
+      invariants. The next two are (2): a map g is measurable for the invariant sets if and only if it
+      is measurable and (g ∘ T)⁻¹(s) = g⁻¹(s) for every measurable set s, and if the sets with one
+      element are measurable, then g ∘ T = g. The last one is (3).
+    checked: 2026-12-27
+
+thm:almost-invariant-functions:
+  - decl: [TauCeti.Probability.aestronglyMeasurable_invariants_iff_comp_ae_eq,
+      TauCeti.Probability.AEStronglyMeasurable.comp_ae_eq_of_invariants]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (2) for real functions. The second is the implication from right to left in (2), for
+      values in a pseudometrizable space in which the sets with one element are measurable. Statement (1)
+      and the other implication of (2) for values in a metric space are not among them.
+    checked: 2026-12-27
+  - decl: TauCeti.aestronglyMeasurable_aeSMulInvariants_iff
+    source: tauceti
+    match: related
+    note: >-
+      The equivalence for values in every metrizable space, but with the measurable sets that are almost
+      invariant in place of the invariant sets. It is stated for actions; a map acts by its iterates.
+      Theorem~\ref{thm:almost-invariant-sets} compares the two kinds of sets.
+    checked: 2026-12-27
+
+prop:fixed-space-of-the-koopman-operator:
+  - decl: [TauCeti.Probability.fixedSpace, TauCeti.Probability.compMeasurePreserving_eq_self_iff,
+      TauCeti.Probability.isClosed_fixedSpace, TauCeti.Probability.mem_fixedSpace_iterate,
+      TauCeti.Probability.mem_fixedSpace_iff_aestronglyMeasurable_invariants,
+      TauCeti.Probability.fixedSpace_eq_lpMeas_invariants]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are the first and the last statement, for values in a normed space: fixedSpace is
+      the linear subspace F, it is closed, and its elements are fixed by the iterates. The last two are
+      the description by functions that are measurable for the invariant sets, for real functions only.
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-for-maps:
+  - decl: [TauCeti.Probability.metProjection, TauCeti.Probability.birkhoffAverage_tendsto_metProjection]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a Hilbert space and an arbitrary invariant measure; the theorem is the
+      case in which this space is the field of the scalars. metProjection is the orthogonal projection of
+      L² onto fixedSpace, the space of the g with g ∘ T = g almost everywhere, and the averages are those
+      of the isometry g ↦ g ∘ T of L².
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-conditional-expectation:
+  - decl: [TauCeti.Probability.metProjection_ae_eq_condExp,
+      TauCeti.Probability.tendsto_eLpNorm_birkhoffAverage_sub_condExp]
+    source: tauceti
+    match: same
+    note: >-
+      The hypotheses are those of the theorem: the restriction of the measure to the invariant sets
+      (Measure.trim) is σ-finite, and f is a real function that is integrable and square integrable. The
+      first is the statement on the projection, for metProjection as in
+      Theorem~\ref{thm:mean-ergodic-theorem-for-maps}, and the second is the convergence.
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-in-lebesgue-spaces:
+  - decl: MeasureTheory.MeasurePreserving.tendsto_eLpNorm_birkhoffAverage_sub_condExp
+    source: tauceti
+    match: same
+    note: >-
+      For a finite measure, values in a Banach space, and 1 ≤ p < ∞. The declaration has the same short
+      name as the one for L² in the namespace TauCeti.Probability.
+    checked: 2026-12-27
+
+thm:mean-ergodic-theorem-for-ergodic-maps:
+  - decl: [PreErgodic.condExp_invariants_ae_eq_average,
+      Ergodic.tendsto_eLpNorm_birkhoffAverage_sub_average]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), for a map whose almost invariant sets are null or conull. It needs no hypothesis
+      on f, because both sides are 0 in Lean if f is not integrable. The second is (2). The average
+      ⨍ f ∂μ is the mean value m(f). The measure 0, for which both statements are trivial, is allowed.
+    checked: 2026-12-27
+
+thm:ergodicity-and-averages:
+  - decl: [PreErgodic.condExp_invariants_ae_eq_integral,
+      MeasureTheory.MeasurePreserving.ergodic_of_condExp_indicator,
+      Ergodic.tendsto_eLpNorm_birkhoffAverage_sub_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      The first contains the implication from (a) to (b), and the second is the one from (b) to (a), for
+      a π-system that contains the whole space X. If X is not in 𝒞, one can add it, because
+      E(1 | I_T) = 1 = μ(X). The third, for p = 1, is the implication from (a) to (d). Condition (c) and
+      the implication from (d) to (a) are not among them.
+    checked: 2026-12-27
+
+def:eigenfunction-of-a-map:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢ, Module.End.HasEigenvalue,
+      Module.End.HasEigenvector]
+    match: definition
+    note: >-
+      Eigenvalues and eigenvectors are defined for the endomorphisms of a module, here for the linear map
+      g ↦ g ∘ T of L^p that compMeasurePreservingₗᵢ gives.
+    checked: 2026-12-27
+  - decl: MeasureTheory.Lp.mem_eigenspace_compMeasurePreservingₗᵢ_iff
+    source: tauceti
+    match: related
+    note: >-
+      An element f of L^p is in the eigenspace of g ↦ g ∘ T for c if and only if f ∘ T = c f almost
+      everywhere.
+    checked: 2026-12-27
+
+prop:eigenfunctions-of-measure-preserving-maps:
+  - decl: [LinearIsometry.norm_eq_one_of_hasEigenvalue,
+      MeasureTheory.Lp.hasEigenvector_compMeasurePreservingₗᵢ_star]
+    source: tauceti
+    match: partial
+    note: >-
+      Two claims of (1): |c| = 1 for every eigenvalue c of a linear isometry, and the complex conjugate
+      of an eigenfunction for c is one for the conjugate of c. The invariance of |f| and the statements
+      (2) and (3) are not among them.
+    checked: 2026-12-27
+
+prop:averages-with-a-factor:
+  - decl: ContinuousLinearMap.tendsto_twistedAverage_starProjection_eigenspace
+    source: tauceti
+    match: general
+    note: >-
+      For every operator on a real or complex Hilbert space whose norm is at most 1, and every scalar c
+      with |c| = 1. The limit is the orthogonal projection onto the eigenspace for c. The proposition is
+      the case of the isometry g ↦ g ∘ T of L², whose eigenspace for c consists of the functions g with
+      g ∘ T = c g almost everywhere (MeasureTheory.Lp.mem_eigenspace_compMeasurePreservingₗᵢ_iff).
+    checked: 2026-12-27
+
+thm:eigenfunctions-of-ergodic-maps:
+  - decl: [Ergodic.exists_ae_eq_const_norm_of_hasEigenvector, Ergodic.ae_ne_zero_of_hasEigenvector,
+      Ergodic.eigenspace_eq_span_singleton, Ergodic.finrank_eigenspace_eq_one,
+      Ergodic.eigenspace_one_eq_span_const]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a normed field, an arbitrary measure, and 1 ≤ p ≤ ∞. The first two are
+      (1), and the next two are (2). The last is the case c = 1 of (2) for a finite measure, where the
+      eigenspace consists of the constant functions.
+    checked: 2026-12-27
+
+thm:group-of-eigenvalues:
+  - decl: [Ergodic.koopmanEigenvalues, Ergodic.mem_koopmanEigenvalues_iff,
+      Ergodic.image_coe_koopmanEigenvalues]
+    source: tauceti
+    match: same
+    note: >-
+      For a finite measure that is not 0. koopmanEigenvalues h p is a subgroup of the circle, which
+      consists of the eigenvalues on L^p of modulus 1; the last declaration says that these are all the
+      eigenvalues in ℂ.
+    checked: 2026-12-27
+
+ex:eigenvalues-on-the-circle:
+  - decl: [AddCircle.fourierBasis, AddCircle.coe_fourierBasis, AddCircle.ergodic_add_right,
+      AddCircle.ergodic_zsmul]
+    match: partial
+    note: >-
+      The first two say that the functions e_n form an orthonormal basis of L², on a circle of any
+      length. The third contains the ergodicity of the rotation in (1): it is ergodic if and only if α
+      has infinite order. The last is the ergodicity in (2). The claims on eigenvalues are not among
+      them.
+    checked: 2026-12-27
+
+# 40-pointwise-ergodic-theorem
+
+thm:convergence-of-birkhoff-averages-almost-everywhere:
+  - decl: [MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp,
+      MeasureTheory.MeasurePreserving.tendsto_eLpNorm_birkhoffAverage_sub_condExp]
+    source: tauceti
+    match: partial
+    note: >-
+      For a finite measure, where every function in L^p is integrable and the limit is the conditional
+      expectation. The first is the convergence almost everywhere, and the second the convergence in
+      L^p, for p = 1 as well. Infinite measures are not treated.
+    checked: 2026-12-27
+
+thm:birkhoff-ergodic-theorem:
+  - decl: MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp
+    source: tauceti
+    match: same
+    note: >-
+      For a finite measure and an integrable function with values in a Banach space, as here. The
+      σ-algebra of the invariant sets is MeasurableSpace.invariants T.
+    checked: 2026-12-27
+
+thm:birkhoff-theorem-for-ergodic-maps:
+  - decl: [Ergodic.ae_tendsto_birkhoffAverage_average, Ergodic.ae_tendsto_birkhoffAverage_integral]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the theorem, where the average ⨍ f ∂μ is the integral of f divided by μ(X). The second
+      is its case of a probability measure.
+    checked: 2026-12-27
+
+cor:frequency-of-visits:
+  - decl: [Ergodic.ae_tendsto_card_filter_iterate_mem_div,
+      Ergodic.ae_eventually_card_filter_iterate_mem_le_floor]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the convergence, for a finite measure and a set that is measurable for the completion
+      (NullMeasurableSet). The last statement follows from it, because the frequencies are less than a
+      for all large n if their limit is; the second declaration states it for a probability measure,
+      with the integer part of a n as the bound.
+    checked: 2026-12-27
+
+prop:averages-in-both-directions:
+  - decl: MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp
+    source: tauceti
+    match: partial
+    note: >-
+      Applied to T and to the inverse map, the declaration gives the convergence of the two averages to
+      the conditional expectations given the invariant sets of T and of the inverse map. That these are
+      the same sets is not stated.
+    checked: 2026-12-27
+
+thm:maker-ergodic-theorem:
+  - decl: MeasureTheory.MeasurePreserving.ae_tendsto_inv_smul_sum_comp_iterate_condExp
+    source: tauceti
+    match: same
+    note: >-
+      The hypotheses are those of the theorem: a finite measure, values in a Banach space, functions g_j
+      that are almost everywhere strongly measurable and dominated by one integrable function, and
+      convergence to f almost everywhere.
+    checked: 2026-12-27
+
+thm:maker-theorem-in-lebesgue-spaces:
+  - decl: MeasureTheory.MeasurePreserving.tendsto_eLpNorm_inv_smul_sum_comp_iterate_sub_condExp
+    source: tauceti
+    match: same
+    note: >-
+      The hypotheses are those of the theorem: a finite measure, values in a Banach space, 1 ≤ p < ∞, and
+      convergence of the functions g_j to f in L^p.
+    checked: 2026-12-27
+
+cor:maker-theorem-for-ergodic-maps:
+  - decl: [Ergodic.ae_tendsto_inv_smul_sum_comp_iterate_average,
+      Ergodic.ae_tendsto_inv_smul_sum_comp_iterate_integral]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the corollary, where the average ⨍ f ∂μ is the integral of f divided by μ(X). The
+      second is its case of a probability measure.
+    checked: 2026-12-27
+
+ex:pointwise-ergodic-theorem:
+  - decl: [TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow,
+      TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage]
+    source: tauceti
+    match: partial
+    note: >-
+      Together they contain (2) for real functions, and the convergence is even uniform. The first is
+      stated for groups written multiplicatively, and the attribute to_additive derives the additive
+      version from it: a translation of a compact metrizable group by an element whose integer multiples
+      are dense has only one invariant probability measure. The second says that for such a map the
+      averages of a continuous real function converge uniformly to its integral. The statements (1) and
+      (3) are not among them.
+    checked: 2026-12-27

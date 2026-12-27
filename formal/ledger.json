@@ -2154,6 +2154,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCircle.coe_fourierBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "ex:eigenvalues-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle.compactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
@@ -2264,7 +2277,21 @@
   "kind": "theorem",
   "line": 35,
   "labels": [
+   "ex:eigenvalues-on-the-circle",
    "ex:ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.ergodic_zsmul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "ex:eigenvalues-on-the-circle"
   ],
   "sha256": null,
   "group": 2,
@@ -2278,6 +2305,19 @@
   "line": 199,
   "labels": [
    "prop:circle-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.fourierBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+  "kind": "def",
+  "line": 415,
+  "labels": [
+   "ex:eigenvalues-on-the-circle"
   ],
   "sha256": null,
   "group": 2,
@@ -56574,6 +56614,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.IsFixedPt.birkhoffSum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.IsFixedPt.iterate",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
@@ -56594,6 +56647,19 @@
   "line": 51,
   "labels": [
    "prop:fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsFixedPt.tendsto_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:birkhoff-sums-at-periodic-points"
   ],
   "sha256": null,
   "group": 2,
@@ -99881,6 +99947,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSpace.comp_eq_of_measurable_invariants",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:functions-measurable-for-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSpace.countableGeneratingSet",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
@@ -100050,6 +100129,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSpace.invariants",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "def:invariant-sigma-algebra",
+   "prop:functions-measurable-for-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.le_invariants_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:functions-measurable-for-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSpace.map",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/Basic.lean",
@@ -100089,6 +100195,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSpace.measurableSet_invariants",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "def:invariant-sigma-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSpace.measurableSet_measurableAtom",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean",
@@ -100109,6 +100228,32 @@
   "line": 450,
   "labels": [
    "prop:countably-generated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.measurable_invariants_dom",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:functions-measurable-for-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.measurable_invariants_of_semiconj",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:functions-measurable-for-invariant-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -100252,6 +100397,84 @@
   "line": 103,
   "labels": [
    "def:space-of-measurable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEEqFun.coeFn_compQuasiMeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "def:koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEEqFun.compQuasiMeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+  "kind": "def",
+  "line": 215,
+  "labels": [
+   "def:koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEEqFun.compQuasiMeasurePreserving_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEEqFun.compQuasiMeasurePreserving_id",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEEqFun.compQuasiMeasurePreserving_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.AEEqFun.comp_compQuasiMeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/AEEqFun.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "prop:rules-for-the-koopman-operator"
   ],
   "sha256": null,
   "group": 2,
@@ -102710,6 +102933,7 @@
   "kind": "def",
   "line": 706,
   "labels": [
+   "def:koopman-operator",
    "prop:invariant-measures-and-integrals"
   ],
   "sha256": null,
@@ -102723,6 +102947,8 @@
   "kind": "def",
   "line": 713,
   "labels": [
+   "def:eigenfunction-of-a-map",
+   "def:koopman-operator",
    "prop:lebesgue-spaces-and-maps"
   ],
   "sha256": null,
@@ -107538,6 +107764,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.birkhoffAverage_ae_eq_of_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.birkhoffSum_ae_eq_of_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.QuasiMeasurePreserving.comp",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
@@ -111725,6 +111977,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integrable_finsetSum_measure",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:birkhoff-sums-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integrable_fun_norm_addHaar",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/HaarToSphere.lean",
@@ -112105,6 +112370,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_dirac'",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+  "kind": "theorem",
+  "line": 1144,
+  "labels": [
+   "prop:birkhoff-sums-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_div_left_eq_self",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Group/Integral.lean",
@@ -112164,6 +112442,19 @@
   "line": 428,
   "labels": [
    "cor:green-theorem-for-rectangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.integral_empiricalMeasure_eq_birkhoffaverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/EmpiricalMeasure.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "prop:birkhoff-sums-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -120643,6 +120934,7 @@
   "kind": "abbrev",
   "line": 443,
   "labels": [
+   "def:eigenfunction-of-a-map",
    "def:eigenvalue",
    "def:operator-spectrum"
   ],
@@ -120670,6 +120962,7 @@
   "kind": "abbrev",
   "line": 435,
   "labels": [
+   "def:eigenfunction-of-a-map",
    "def:eigenvalue"
   ],
   "sha256": null,
@@ -196455,6 +196748,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "aestronglyMeasurable_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "aestronglyMeasurable_birkhoffSum",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "aestronglyMeasurable_iUnion_iff",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
@@ -197534,6 +197853,266 @@
   "line": 333,
   "labels": [
    "prop:path-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:birkhoff-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffAverageSup",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "def:maximal-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffAverage_add",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffAverage_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffAverage_comp_sub_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffAverage_congr_ring",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffAverage_of_comp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffMax",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:maximal-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffMax_le_indicator_add_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "lem:maxima-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffMax_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "lem:maxima-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "def:birkhoff-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_add",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_add_right",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_comp_sub_birkhoffSum",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_of_comp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_one",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_succ'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "birkhoffSum_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -202797,6 +203376,58 @@
   "line": 94,
   "labels": [
    "prop:betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_birkhoffAverage_apply_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:birkhoff-averages-in-normed-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_birkhoffAverage_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:birkhoff-averages-in-normed-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_birkhoffSum_apply_birkhoffSum",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:birkhoff-averages-in-normed-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_birkhoffSum_birkhoffSum_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:birkhoff-averages-in-normed-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -208642,6 +209273,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "integrable_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integrable_birkhoffSum",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "integrable_cfc",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
@@ -208702,6 +209359,32 @@
   "line": 707,
   "labels": [
    "cor:integral-closure-is-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_birkhoffAverage_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:birkhoff-sums-of-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integral_birkhoffSum_measure",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:birkhoff-sums-of-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -210242,6 +210925,19 @@
   "labels": [
    "prop:compact-operator-ideal",
    "prop:compact-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_setOfPred_tendsto_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:birkhoff-averages-of-nonexpansive-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -215606,6 +216302,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "map_comp_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "map_comp_birkhoffSum",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:rules-for-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "map_compl",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Hom.lean",
@@ -215822,6 +216544,32 @@
   "line": 137,
   "labels": [
    "prop:countably-generated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "measurable_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "lemma",
+  "line": 35,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "measurable_birkhoffSum",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "lemma",
+  "line": 30,
+  "labels": [
+   "prop:measurability-of-birkhoff-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -217096,6 +217844,32 @@
   "line": 181,
   "labels": [
    "prop:language-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_measureReal_lt_birkhoffAverageSup_le_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:maximal-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_measureReal_lt_birkhoffAverageSup_le_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "cor:weak-type-inequality-for-birkhoff-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -221170,6 +221944,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "setIntegral_birkhoffSumSup_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:maximal-ergodic-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "setIntegral_support_birkhoffMax_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "thm:maximal-ergodic-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "setIntegral_withDensity_eq_setIntegral_toReal_smul",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean",
@@ -223344,6 +224144,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_birkhoffAverage_apply_sub_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:birkhoff-averages-in-normed-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_cofinite_cocompact_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/DiscreteSubset.lean",
@@ -224863,6 +225676,19 @@
   "labels": [
    "thm:uniform-extension",
    "thm:uniform-space-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformEquicontinuous_birkhoffAverage",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:birkhoff-averages-of-nonexpansive-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -230618,6 +231444,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.tendsto_twistedAverage_starProjection_eigenspace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/MeanErgodic/Basic.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:averages-with-a-factor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.topologicalClosure_range_eq_orthogonalBilin_ker_precomp",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/Adjoint.lean",
@@ -233512,6 +234351,175 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ergodic.ae_eventually_card_filter_iterate_mem_le_floor",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "cor:frequency-of-visits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.ae_ne_zero_of_hasEigenvector",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:eigenfunctions-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.ae_tendsto_birkhoffAverage_average",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "thm:birkhoff-theorem-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.ae_tendsto_birkhoffAverage_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "thm:birkhoff-theorem-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.ae_tendsto_card_filter_iterate_mem_div",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "cor:frequency-of-visits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.ae_tendsto_inv_smul_sum_comp_iterate_average",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Maker.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "cor:maker-theorem-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.ae_tendsto_inv_smul_sum_comp_iterate_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Maker.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "cor:maker-theorem-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.eigenspace_eq_span_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:eigenfunctions-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.eigenspace_one_eq_span_const",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:eigenfunctions-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.exists_ae_eq_const_norm_of_hasEigenvector",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:eigenfunctions-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.finrank_eigenspace_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:eigenfunctions-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.image_coe_koopmanEigenvalues",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "thm:group-of-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.koopmanEigenvalues",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "def",
+  "line": 231,
+  "labels": [
+   "thm:group-of-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ergodic.measure_iUnion_preimage_iterate_eq_measure_univ",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
@@ -233519,6 +234527,45 @@
   "line": 75,
   "labels": [
    "thm:orbits-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.mem_koopmanEigenvalues_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "thm:group-of-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.tendsto_eLpNorm_birkhoffAverage_sub_average",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "thm:mean-ergodic-theorem-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ergodic.tendsto_eLpNorm_birkhoffAverage_sub_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 509,
+  "labels": [
+   "thm:ergodicity-and-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -234279,6 +235326,33 @@
   "line": 115,
   "labels": [
    "prop:dedekind-two-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.birkhoffSum_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "prop:birkhoff-sums-at-periodic-points",
+   "thm:cohomological-equation-on-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Semiconj.birkhoffSum_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Semiconj.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:birkhoff-sums-semiconjugacies-iterates"
   ],
   "sha256": null,
   "group": 2,
@@ -236833,6 +237907,19 @@
   "labels": [
    "thm:primitive-structure",
    "thm:two-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearIsometry.norm_eq_one_of_hasEigenvalue",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/LinearIsometry/Eigenspace.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:eigenfunctions-of-measure-preserving-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -239957,6 +241044,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Lp.coeFn_birkhoffAverage_compMeasurePreserving",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/BirkhoffLp.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:integrals-of-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.coeFn_fourierInv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
@@ -239964,6 +241064,19 @@
   "line": 183,
   "labels": [
    "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.coe_compMeasurePreservingₗᵢ",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:integrals-of-birkhoff-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -240035,6 +241148,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Lp.hasEigenvector_compMeasurePreservingₗᵢ_star",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:eigenfunctions-of-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.leftInverse_compMeasurePreserving",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
@@ -240056,6 +241182,19 @@
   "labels": [
    "thm:bessel-potential-fourier",
    "thm:bessel-potential-integer-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.mem_eigenspace_compMeasurePreservingₗᵢ_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "def:eigenfunction-of-a-map"
   ],
   "sha256": null,
   "group": 2,
@@ -240180,6 +241319,47 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.MeasurePreserving.ae_birkhoffAverageSup_norm_lt_top",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Maximal.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "cor:weak-type-inequality-for-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ae_tendsto_birkhoffAverage_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "prop:averages-in-both-directions",
+   "thm:birkhoff-ergodic-theorem",
+   "thm:convergence-of-birkhoff-averages-almost-everywhere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ae_tendsto_inv_smul_sum_comp_iterate_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Maker.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:maker-ergodic-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.MeasurePreserving.apply_le_self_of_strictMono",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasurePreserving.lean",
@@ -240187,6 +241367,58 @@
   "line": 112,
   "labels": [
    "thm:monotone-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.eLpNorm_birkhoffAverage_le",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/BirkhoffLp.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:integrals-of-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ergodic_of_condExp_indicator",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:ergodicity-and-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.integral_birkhoffAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:integrals-of-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.integral_birkhoffSum",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Integrable.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "prop:integrals-of-birkhoff-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -240226,6 +241458,33 @@
   "line": 78,
   "labels": [
    "prop:measures-of-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.tendsto_eLpNorm_birkhoffAverage_sub_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/PointwiseErgodic.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "thm:convergence-of-birkhoff-averages-almost-everywhere",
+   "thm:mean-ergodic-theorem-in-lebesgue-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.tendsto_eLpNorm_inv_smul_sum_comp_iterate_sub_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Maker.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:maker-theorem-in-lebesgue-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -243597,6 +244856,32 @@
   "line": 382,
   "labels": [
    "prop:p-adic-integers-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PreErgodic.condExp_invariants_ae_eq_average",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:mean-ergodic-theorem-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PreErgodic.condExp_invariants_ae_eq_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "thm:ergodicity-and-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -266870,6 +268155,228 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.AEStronglyMeasurable.comp_ae_eq_of_invariants",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "thm:almost-invariant-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.aestronglyMeasurable_invariants_iff_comp_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:almost-invariant-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.birkhoffAverage_tendsto_metProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/MeanErgodic.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:mean-ergodic-theorem-for-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.coeFn_koopmanMarkov",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "def:koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.compMeasurePreserving_eq_self_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/FixedSpace.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:fixed-space-of-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.fixedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/FixedSpace.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "prop:fixed-space-of-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.fixedSpace_eq_lpMeas_invariants",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:fixed-space-of-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.isClosed_fixedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/FixedSpace.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:fixed-space-of-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.koopmanMarkov",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:koopman-operator",
+   "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.koopmanMarkov_monotone",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.koopmanMarkov_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.koopmanMarkov_one",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/KoopmanMarkov.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.mem_fixedSpace_iff_aestronglyMeasurable_invariants",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:fixed-space-of-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.mem_fixedSpace_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/FixedSpace.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:fixed-space-of-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.metProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/MeanErgodic.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "thm:mean-ergodic-theorem-for-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.metProjection_ae_eq_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/CondExpProjection.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:mean-ergodic-theorem-conditional-expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.tendsto_eLpNorm_birkhoffAverage_sub_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/CondExpProjection.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:mean-ergodic-theorem-conditional-expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ProjValMeasure",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean",
@@ -270157,6 +271664,19 @@
   "line": 38,
   "labels": [
    "thm:triangle-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "ex:pointwise-ergodic-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -276266,6 +277786,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.add_apply_sub_eq_iff_sub_comp_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:birkhoff-sums-of-coboundaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_eq_of_separating_tests",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
@@ -276325,6 +277858,19 @@
   "line": 167,
   "labels": [
    "thm:pettis-measurability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.aestronglyMeasurable_aeSMulInvariants_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:almost-invariant-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -276794,6 +278340,45 @@
   "line": 304,
   "labels": [
    "thm:cayley-transform-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.birkhoffAverage_eq_of_birkhoffSum_eq_nsmul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:cohomological-equation-on-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.birkhoffSum_comp_sub_self_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:birkhoff-sums-of-coboundaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.birkhoffSum_iterate_birkhoffSum",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Basic.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:birkhoff-sums-semiconjugacies-iterates"
   ],
   "sha256": null,
   "group": 2,
@@ -277856,6 +279441,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.cyclicCorrection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "thm:cohomological-equation-on-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cyclicCorrection_apply_sub_cyclicCorrection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:cohomological-equation-on-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.degree_toHomologicalOrientation_zpow_circle",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/Shriek/Circle.lean",
@@ -278623,6 +280234,19 @@
   "line": 114,
   "labels": [
    "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_add_apply_sub_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:cohomological-equation-on-cycles"
   ],
   "sha256": null,
   "group": 2,
@@ -283822,6 +285446,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.liminf_birkhoffAverage_apply_eq_liminf_birkhoffAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Limsup.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:upper-and-lower-limits-of-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.limsup_birkhoffAverage_apply_eq_limsup_birkhoffAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Limsup.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:upper-and-lower-limits-of-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.linearDisjoint_fieldRange_of_finrank_constantCompositum_eq",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/ConstantExtension/Basis.lean",
@@ -284898,6 +286548,20 @@
   "line": 208,
   "labels": [
    "thm:min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_birkhoffAverage_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/NormedSpace.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "cor:weak-type-inequality-for-birkhoff-averages",
+   "prop:convergence-of-birkhoff-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -287638,6 +289302,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_inv_add_smul_birkhoffSum",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/BirkhoffSum/Average.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:convergence-of-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_logLogInterior",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
@@ -287959,6 +289636,19 @@
   "line": 107,
   "labels": [
    "cor:trace-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/RotationUniquelyErgodic.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "ex:pointwise-ergodic-theorem"
   ],
   "sha256": null,
   "group": 2,

@@ -453,6 +453,9 @@ stem	primary	secondary	note
 37-dynamical-systems/25-measure-preserving-maps	37A05	28D05 28A35	measure-preserving transformations (28D05); products of measures (28A35)
 37-dynamical-systems/26-conservative-maps	37A40	37A05 37B20	measure-preserving maps (37A05); recurrent points of maps of topological spaces (37B20)
 37-dynamical-systems/27-ergodic-maps	37A25	37A05 37A40 28D05	measure-preserving maps (37A05); nonsingular maps (37A40)
+37-dynamical-systems/28-birkhoff-sums	37A30	28D05	measure-preserving transformations (28D05)
+37-dynamical-systems/29-koopman-operator-mean-ergodic-theorem	37A30	47A35 28D05	ergodic theory of linear operators (47A35)
+37-dynamical-systems/40-pointwise-ergodic-theorem	37A30	28D05 37A05	measure-preserving transformations (28D05)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
