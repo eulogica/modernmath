@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 16900 | 5139 | 0 | 22039 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17090 | 5245 | 0 | 22335 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -661,6 +661,9 @@ group.
 | `BinaryTree.numNodes` | Mathlib | def | `Mathlib/Data/Tree/Basic.lean`, line 108 | `def:binary-tree` | Mathlib |  |
 | `BinaryTree.treesOfNumNodesEq` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 34 | `thm:catalan-binary-trees` | Mathlib |  |
 | `BinaryTree.treesOfNumNodesEq_card_eq_catalan` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 74 | `thm:catalan-binary-trees` | Mathlib |  |
+| `BirdDet.birdDet` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Defs.lean`, line 93 | `thm:bird-algorithm` | Mathlib |  |
+| `BirdDet.det_eq_birdDet` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Correctness.lean`, line 303 | `thm:bird-algorithm` | Mathlib |  |
+| `BirdDet.stepEntry` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Determinant/Bird/Defs.lean`, line 85 | `thm:bird-algorithm` | Mathlib |  |
 | `BooleanAlgebra` | Mathlib | class | `Mathlib/Order/BooleanAlgebra/Defs.lean`, line 101 | `def:lattice` | Mathlib |  |
 | `BooleanAlgebra.eq_iff_atom_le_iff` | Mathlib | theorem | `Mathlib/Order/Atoms.lean`, line 422 | `prop:boolean-atoms` | Mathlib |  |
 | `BooleanAlgebra.le_iff_atom_le_imp` | Mathlib | theorem | `Mathlib/Order/Atoms.lean`, line 411 | `prop:boolean-atoms` | Mathlib |  |
@@ -837,6 +840,7 @@ group.
 | `CFC.exp_eq_normedSpace_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 68 | `prop:functional-calculus-power-series` | Mathlib |  |
 | `CFC.exp_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 170 | `thm:logarithm-exponential` | Mathlib |  |
 | `CFC.isUnit_rpow_iff` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 544 | `thm:powers-rules` | Mathlib |  |
+| `CFC.isUnit_sqrt_iff_isStrictlyPositive` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 715 | `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
 | `CFC.log` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 120 | `def:logarithm-positive` | Mathlib |  |
 | `CFC.log_algebraMap` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 130 | `prop:logarithm-rules` | Mathlib |  |
 | `CFC.log_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 163 | `thm:logarithm-exponential` | Mathlib |  |
@@ -865,11 +869,12 @@ group.
 | `CFC.rpow_neg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 510 | `thm:powers-rules` | Mathlib |  |
 | `CFC.rpow_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 460 | `thm:powers-rules` | Mathlib |  |
 | `CFC.spectrum_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 537 | `thm:powers-rules` | Mathlib |  |
-| `CFC.sqrt` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 229 | `cor:square-root` | Mathlib |  |
+| `CFC.sq_sqrt` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 636 | `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
+| `CFC.sqrt` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 229 | `cor:square-root`, `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
 | `CFC.sqrt_le_sqrt` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean`, line 90 | `rem:squares-not-monotone` | Mathlib |  |
 | `CFC.sqrt_mul_sqrt_self` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 258 | `cor:square-root` | Mathlib |  |
-| `CFC.sqrt_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 232 | `cor:square-root` | Mathlib |  |
-| `CFC.sqrt_unique` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 276 | `cor:square-root`, `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.sqrt_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 232 | `cor:square-root`, `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
+| `CFC.sqrt_unique` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 276 | `cor:square-root`, `prop:absolute-value-cstar-rules`, `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
 | `CFC.tendsto_cfc_rpow_sub_one_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean`, line 44 | `prop:logarithm-limit` | Mathlib |  |
 | `CSA` | Mathlib | structure | `Mathlib/Algebra/BrauerGroup/Defs.lean`, line 44 | `def:central-simple` | Mathlib |  |
 | `CStarAlgebra` | Mathlib | class | `Mathlib/Analysis/CStarAlgebra/Classes.lean`, line 37 | `def:cstar-algebra` | Mathlib |  |
@@ -888,10 +893,11 @@ group.
 | `CStarAlgebra.isClosed_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 522 | `prop:positive-cone-closed` | Mathlib |  |
 | `CStarAlgebra.isMulCommutative_nonUnital_adjoin` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 206 | `thm:commuting-normal-elements` | Mathlib |  |
 | `CStarAlgebra.isMulCommutative_nonUnital_adjoin_pair` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 211 | `thm:commuting-normal-elements` | Mathlib |  |
+| `CStarAlgebra.isStrictlyPositive_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 842 | `thm:characterisations-of-positive-definite-matrices` | Mathlib |  |
 | `CStarAlgebra.isStrictlyPositive_tfae` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 804 | `thm:positive-invertible` | Mathlib |  |
 | `CStarAlgebra.mul_self_le_of_nonneg_of_norm_le_one` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 613 | `prop:powers-contraction` | Mathlib |  |
 | `CStarAlgebra.nnrpow_le_nnrpow_of_nonneg_of_norm_le_one` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 596 | `prop:powers-contraction` | Mathlib |  |
-| `CStarAlgebra.nonneg_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 375 | `prop:positive-spectrum` | Mathlib |  |
+| `CStarAlgebra.nonneg_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 375 | `prop:positive-spectrum`, `thm:characterisations-of-positive-semidefinite-matrices` | Mathlib |  |
 | `CStarAlgebra.nonneg_iff_exists_isSelfAdjoint_and_eq_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 373 | `lem:positivity-criteria` | Mathlib |  |
 | `CStarAlgebra.norm_le_iff_le_algebraMap` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 208 | `cor:spectral-bounds` | Mathlib |  |
 | `CStarAlgebra.norm_le_norm_of_le_of_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 440 | `prop:order-norm` | Mathlib |  |
@@ -1826,6 +1832,7 @@ group.
 | `Commute.cfcAbs_cfcAbs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 86 | `prop:absolute-value-normal` | Mathlib |  |
 | `Commute.cfcAbs_mul_eq` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 95 | `prop:absolute-value-normal` | Mathlib |  |
 | `Commute.cfcₙ` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 161 | `prop:functional-calculus-commutation` | Mathlib |  |
+| `Commute.cfcₙ_nnreal` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 199 | `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
 | `Commute.expUnitary` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 61 | `lem:exponential-self-adjoint` | Mathlib |  |
 | `Commute.expUnitary_add` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 55 | `lem:exponential-self-adjoint` | Mathlib |  |
 | `Commute.exp_right` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 229 | `prop:exponential-homomorphisms` | Mathlib |  |
@@ -3172,6 +3179,7 @@ group.
 | `Equiv.Perm.isMultiplyPretransitive` | Mathlib | theorem | `Mathlib/GroupTheory/GroupAction/MultipleTransitivity.lean`, line 520 | `prop:alternating-generators` | Mathlib |  |
 | `Equiv.Perm.isSolvable` | Mathlib | theorem | `Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean`, line 220 | `cor:symmetric-group-solvable`, `ex:solvable-groups` | Mathlib |  |
 | `Equiv.Perm.not_isSolvable` | Mathlib | theorem | `Mathlib/GroupTheory/Solvable.lean`, line 360 | `cor:symmetric-group-solvable` | Mathlib |  |
+| `Equiv.Perm.permMatrix` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Matrix/Permutation.lean`, line 36 | `def:permutation-matrix` | Mathlib |  |
 | `Equiv.Perm.sign` | Mathlib | def | `Mathlib/GroupTheory/Perm/Sign.lean`, line 358 | `def:alternating-group` | Mathlib |  |
 | `Equiv.Perm.signAux` | Mathlib | def | `Mathlib/GroupTheory/Perm/Sign.lean`, line 176 | `def:alternating-group` | Mathlib |  |
 | `Equiv.Perm.signAux_eq_signAux2` | Mathlib | theorem | `Mathlib/GroupTheory/Perm/Sign.lean`, line 292 | `def:alternating-group` | Mathlib |  |
@@ -6700,7 +6708,7 @@ group.
 | `LinearMap.eq_adjoint_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 615 | `prop:adjoint-finite-dimensional` | Mathlib |  |
 | `LinearMap.exists_leftInverse_of_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Basis/VectorSpace.lean`, line 240 | `cor:linear-complements` | Mathlib |  |
 | `LinearMap.exists_rightInverse_of_surjective` | Mathlib | theorem | `Mathlib/Algebra/Module/Projective.lean`, line 106 | `cor:linear-complements` | Mathlib |  |
-| `LinearMap.finrank_maxGenEigenspace_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Zero.lean`, line 204 | `prop:generalised-eigenspaces` | Mathlib |  |
+| `LinearMap.finrank_maxGenEigenspace_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Zero.lean`, line 204 | `prop:decomposition-triangularisable`, `prop:generalised-eigenspaces`, `thm:triangularisable-endomorphisms` | Mathlib |  |
 | `LinearMap.finrank_range_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 680 | `prop:adjoint-finite-dimensional` | Mathlib |  |
 | `LinearMap.finrank_range_dualMap_eq_finrank_range` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 932 | `thm:kernel-image-transpose` | Mathlib |  |
 | `LinearMap.hasBasis_weakBilin` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 221 | `prop:weak-topology` | Mathlib |  |
@@ -6721,7 +6729,7 @@ group.
 | `LinearMap.isPositive_one` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 109 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.isPositive_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 106 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.isSymmetricProjection_iff_eq_coe_starProjection_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 684 | `prop:orthogonal-projection` | Mathlib |  |
-| `LinearMap.isSymmetric_iff_inner_map_self_real` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Symmetric.lean`, line 179 | `prop:quadratic-form` | Mathlib |  |
+| `LinearMap.isSymmetric_iff_inner_map_self_real` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Symmetric.lean`, line 179 | `prop:quadratic-form`, `prop:rules-for-hermitian-matrices` | Mathlib |  |
 | `LinearMap.isUnit_iff_isUnit_det` | Mathlib | lemma | `Mathlib/LinearAlgebra/Determinant.lean`, line 321 | `prop:determinant-endomorphism` | Mathlib |  |
 | `LinearMap.isometryOfOrthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 334 | `prop:matrices-of-isometries` | Mathlib |  |
 | `LinearMap.ker_dualMap_eq_dualAnnihilator_range` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 470 | `thm:kernel-image-transpose` | Mathlib |  |
@@ -7030,20 +7038,51 @@ group.
 | `MapClusterPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 284 | `def:cluster-point` | Mathlib |  |
 | `MapClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 758 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `MapClusterPt.tendsto_subseq` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 765 | `thm:cluster-point-subsequence` | Mathlib |  |
+| `Mathlib.Tactic.Hessenberg.charpoly_eq_hessCharpoly` | Mathlib | theorem | `Mathlib/Tactic/Hessenberg/Charpoly.lean`, line 424 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
+| `Mathlib.Tactic.Hessenberg.hessP_succ` | Mathlib | theorem | `Mathlib/Tactic/Hessenberg/Charpoly.lean`, line 139 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
+| `Mathlib.Tactic.Hessenberg.hessP_zero` | Mathlib | theorem | `Mathlib/Tactic/Hessenberg/Charpoly.lean`, line 136 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
 | `Matrix.BlockTriangular` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Block.lean`, line 66 | `def:block-triangular-matrix` | Mathlib |  |
 | `Matrix.BlockTriangular.add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Block.lean`, line 124 | `prop:block-triangular-matrices` | Mathlib |  |
 | `Matrix.BlockTriangular.det_fintype` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Block.lean`, line 596 | `prop:block-triangular-matrices` | Mathlib |  |
 | `Matrix.BlockTriangular.mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Block.lean`, line 365 | `prop:block-triangular-matrices` | Mathlib |  |
+| `Matrix.C_det_mul_charpoly_of_mul_eq_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 312 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
 | `Matrix.GeneralLinearGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean`, line 43 | `def:matrix-groups` | Mathlib |  |
 | `Matrix.GeneralLinearGroup.center_eq_range_scalar` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Basic.lean`, line 52 | `prop:commuting-with-transvections` | Mathlib |  |
 | `Matrix.GeneralLinearGroup.continuous_det` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 61 | `prop:general-linear-groups` | Mathlib |  |
+| `Matrix.GeneralLinearGroup.kronecker` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean`, line 377 | `prop:properties-of-kronecker-products` | Mathlib |  |
+| `Matrix.Hessenberg.Similarity.charpoly_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hessenberg/Similarity.lean`, line 53 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
 | `Matrix.IsElliptic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean`, line 138 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
 | `Matrix.IsFiniteCartan.det_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean`, line 700 | `prop:root-system-cartan-matrix` | Mathlib |  |
 | `Matrix.IsFiniteCartan.mul_lt_four` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean`, line 747 | `prop:root-system-cartan-matrix` | Mathlib |  |
 | `Matrix.IsFiniteCartan.rootPairingBase` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, line 667 | `ex:classical-cartan-matrices` | Mathlib |  |
 | `Matrix.IsFiniteCartan.rootPairingBase_cartanMatrix_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, line 675 | `ex:classical-cartan-matrices` | Mathlib |  |
 | `Matrix.IsFiniteCartan.toRootPairing` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, line 650 | `ex:classical-cartan-matrices` | Mathlib |  |
-| `Matrix.IsHermitian` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 44 | `def:positive-semidefinite-kernel` | Mathlib |  |
+| `Matrix.IsHadamard` | Mathlib | structure | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 51 | `def:hadamard-matrix` | Mathlib |  |
+| `Matrix.IsHadamard.card_eq_mul_star_of_const_col_sum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 116 | `thm:orders-of-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.card_eq_star_mul_of_const_row_sum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 137 | `thm:orders-of-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.conjTranspose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 63 | `prop:operations-on-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.det_mul_star_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 186 | `thm:determinant-of-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.four_dvd_card` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 242 | `thm:orders-of-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 86 | `prop:operations-on-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.neg` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 172 | `prop:operations-on-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.of_mul_conjTranspose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 214 | `prop:operations-on-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.reindex` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 73 | `prop:operations-on-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.star_det_mul_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 192 | `thm:determinant-of-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHadamard.transpose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 153 | `prop:operations-on-hadamard-matrices` | Mathlib |  |
+| `Matrix.IsHermitian` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 44 | `def:hermitian-matrix`, `def:positive-semidefinite-kernel` | Mathlib |  |
+| `Matrix.IsHermitian.add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 216 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.commute_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 311 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.det_eq_prod_eigenvalues` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Spectrum.lean`, line 193 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.ext_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 65 | `def:hermitian-matrix` | Mathlib |  |
+| `Matrix.IsHermitian.im_star_dotProduct_mulVec_self` | Mathlib | lemma | `Mathlib/Analysis/Matrix/Hermitian.lean`, line 64 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.inv` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 360 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.neg` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 239 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.posDef_iff_eigenvalues_pos` | Mathlib | lemma | `Mathlib/Analysis/Matrix/PosDef.lean`, line 73 | `thm:characterisations-of-positive-definite-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.posSemidef_iff_eigenvalues_nonneg` | Mathlib | lemma | `Mathlib/Analysis/Matrix/PosDef.lean`, line 33 | `thm:characterisations-of-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.rank_eq_card_non_zero_eigs` | Mathlib | lemma | `Mathlib/Analysis/Matrix/Spectrum.lean`, line 202 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 259 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.spectral_theorem` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Spectrum.lean`, line 143 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.IsHermitian.submatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 101 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
 | `Matrix.IsHyperbolic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean`, line 135 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
 | `Matrix.IsIrreducible` | Mathlib | structure | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 83 | `def:irreducible-matrix` | Mathlib |  |
 | `Matrix.IsIrreducible.exists_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 96 | `prop:irreducible-matrix-transpose` | Mathlib |  |
@@ -7056,10 +7095,44 @@ group.
 | `Matrix.IsPrimitive.isIrreducible` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 183 | `prop:primitive-irreducible` | Mathlib |  |
 | `Matrix.IsReducedRowEchelon` | Mathlib | structure | `Mathlib/LinearAlgebra/Matrix/Echelon/Basic.lean`, line 85 | `def:row-echelon-form` | Mathlib |  |
 | `Matrix.IsRowEchelon` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Echelon/Basic.lean`, line 44 | `def:row-echelon-form` | Mathlib |  |
+| `Matrix.IsTotallyNonneg` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean`, line 48 | `def:totally-nonnegative-matrix` | Mathlib |  |
+| `Matrix.IsTotallyNonneg.diagonal` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean`, line 82 | `prop:operations-on-totally-nonnegative-matrices` | Mathlib |  |
+| `Matrix.IsTotallyNonneg.nonneg` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean`, line 56 | `prop:operations-on-totally-nonnegative-matrices` | Mathlib |  |
+| `Matrix.IsTotallyNonneg.smul` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean`, line 102 | `prop:operations-on-totally-nonnegative-matrices` | Mathlib |  |
+| `Matrix.IsTotallyNonneg.submatrix` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean`, line 52 | `prop:operations-on-totally-nonnegative-matrices` | Mathlib |  |
+| `Matrix.IsTotallyNonneg.transpose` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyNonneg.lean`, line 61 | `prop:operations-on-totally-nonnegative-matrices` | Mathlib |  |
+| `Matrix.IsTotallyUnimodular` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 37 | `def:totally-unimodular-matrix` | Mathlib |  |
+| `Matrix.IsTotallyUnimodular.apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 72 | `prop:operations-on-totally-unimodular-matrices` | Mathlib |  |
+| `Matrix.IsTotallyUnimodular.submatrix` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 77 | `prop:operations-on-totally-unimodular-matrices` | Mathlib |  |
+| `Matrix.IsUnit.kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean`, line 383 | `thm:determinant-and-rank-of-kronecker-products` | Mathlib |  |
+| `Matrix.IsUpperHessenberg` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Hessenberg/Defs.lean`, line 36 | `def:hessenberg-matrix` | Mathlib |  |
 | `Matrix.IsUpperTriangular` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Matrix/Block.lean`, line 70 | `def:block-triangular-matrix` | Mathlib |  |
 | `Matrix.Pivot.exists_list_transvec_mul_diagonal_mul_list_transvec` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Transvection.lean`, line 677 | `thm:reduction-by-transvections` | Mathlib |  |
-| `Matrix.PosSemidef` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 63 | `def:positive-semidefinite-kernel`, `prop:positive-semidefinite-kernel-forms` | Mathlib |  |
-| `Matrix.PosSemidef.add` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 106 | `cor:rkhs-kernel-sum` | Mathlib |  |
+| `Matrix.PosDef` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 177 | `def:positive-definite-matrix` | Mathlib |  |
+| `Matrix.PosDef.add_posSemidef` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 260 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosDef.conjTranspose_mul_mul_same` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 536 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosDef.conjTranspose_mul_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 550 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosDef.det_pos` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 611 | `thm:characterisations-of-positive-definite-matrices` | Mathlib |  |
+| `Matrix.PosDef.diag_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 299 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosDef.fromBlocks₁₁` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 699 | `thm:positive-semidefinite-block-matrices` | Mathlib |  |
+| `Matrix.PosDef.fromBlocks₂₂` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 721 | `thm:positive-semidefinite-block-matrices` | Mathlib |  |
+| `Matrix.PosDef.hadamard` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Order.lean`, line 230 | `thm:schur-product-theorem` | Mathlib |  |
+| `Matrix.PosDef.inv` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 640 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosDef.kronecker` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Order.lean`, line 202 | `thm:schur-product-theorem` | Mathlib |  |
+| `Matrix.PosDef.smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 287 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosDef.star_dotProduct_mulVec_mul_le` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 731 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosDef.submatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 188 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 63 | `def:positive-definite-matrix`, `def:positive-semidefinite-kernel`, `prop:positive-semidefinite-kernel-forms` | Mathlib |  |
+| `Matrix.PosSemidef.add` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 106 | `cor:rkhs-kernel-sum`, `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef.conjTranspose_mul_mul_same` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 350 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef.diag_nonneg` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 142 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef.dotProduct_mulVec_zero_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 394 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef.hadamard` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Order.lean`, line 224 | `thm:schur-product-theorem` | Mathlib |  |
+| `Matrix.PosSemidef.kronecker` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Order.lean`, line 185 | `thm:schur-product-theorem` | Mathlib |  |
+| `Matrix.PosSemidef.posDef_iff_det_ne_zero` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 659 | `thm:characterisations-of-positive-definite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef.posDef_iff_isUnit` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 655 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef.smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 111 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.PosSemidef.submatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 84 | `prop:rules-for-positive-semidefinite-matrices` | Mathlib |  |
 | `Matrix.RowEquivalent` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean`, line 113 | `def:row-echelon-form` | Mathlib |  |
 | `Matrix.SpecialLinearGroup` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean`, line 71 | `def:matrix-groups` | Mathlib |  |
 | `Matrix.SpecialLinearGroup.exists_list_transvec_mul_diagonal_mul_list_transvec` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean`, line 810 | `thm:special-linear-group-transvections` | Mathlib |  |
@@ -7068,6 +7141,8 @@ group.
 | `Matrix.SpecialLinearGroup.isEmbedding_toGL` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 155 | `prop:special-linear-groups` | Mathlib |  |
 | `Matrix.SpecialLinearGroup.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 129 | `prop:special-linear-groups` | Mathlib |  |
 | `Matrix.SpecialLinearGroup.mem_center_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean`, line 369 | `prop:commuting-with-transvections` | Mathlib |  |
+| `Matrix.add_hadamard` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 70 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.add_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 300 | `prop:properties-of-kronecker-products` | Mathlib |  |
 | `Matrix.add_mul_mul_inv_eq_sub` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 616 | `thm:woodbury-identity` | Mathlib |  |
 | `Matrix.adjugate` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 187 | `def:adjugate` | Mathlib |  |
 | `Matrix.adjugate_fin_succ_eq_det_submatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 366 | `def:adjugate` | Mathlib |  |
@@ -7077,6 +7152,7 @@ group.
 | `Matrix.center_eq_range` | Mathlib | theorem | `Mathlib/Data/Matrix/Basis.lean`, line 436 | `prop:commuting-with-transvections` | Mathlib |  |
 | `Matrix.charpoly` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 146 | `def:characteristic-polynomial-endomorphism` | Mathlib |  |
 | `Matrix.charpoly_coeff_eq_sum_minors` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean`, line 455 | `prop:characteristic-polynomial` | Mathlib |  |
+| `Matrix.charpoly_eq_of_mul_eq_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 317 | `thm:hessenberg-form-and-characteristic-polynomial` | Mathlib |  |
 | `Matrix.charpoly_fromBlocks_zero₁₂` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 193 | `prop:characteristic-polynomial` | Mathlib |  |
 | `Matrix.charpoly_fromBlocks_zero₂₁` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 199 | `prop:characteristic-polynomial` | Mathlib |  |
 | `Matrix.charpoly_map` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 187 | `prop:characteristic-polynomial` | Mathlib |  |
@@ -7086,6 +7162,23 @@ group.
 | `Matrix.charpoly_natDegree_eq_dim` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean`, line 115 | `prop:characteristic-polynomial` | Mathlib |  |
 | `Matrix.charpoly_of_isUpperTriangular` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 218 | `prop:characteristic-polynomial` | Mathlib |  |
 | `Matrix.charpoly_transpose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 179 | `prop:characteristic-polynomial` | Mathlib |  |
+| `Matrix.circulant` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 51 | `def:circulant-matrix` | Mathlib |  |
+| `Matrix.circulant_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 105 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.circulant_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 56 | `def:circulant-matrix` | Mathlib |  |
+| `Matrix.circulant_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 61 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.circulant_isSymm_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 172 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.circulant_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 115 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.circulant_mul_comm` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 129 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.circulant_single_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 150 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.circulant_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 146 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.colStochastic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 125 | `def:stochastic-matrix`, `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `Matrix.conjTranspose` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean`, line 42 | `def:hermitian-matrix` | Mathlib |  |
+| `Matrix.conjTranspose_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean`, line 263 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.conjTranspose_conjTranspose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean`, line 144 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.conjTranspose_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 406 | `prop:properties-of-kronecker-products` | Mathlib |  |
+| `Matrix.conjTranspose_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/ConjTranspose.lean`, line 348 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.convex_colStochastic` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 200 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `Matrix.convex_rowStochastic` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 106 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
 | `Matrix.cramer` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 93 | `thm:cramers-rule` | Mathlib |  |
 | `Matrix.cramer_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 96 | `thm:cramers-rule` | Mathlib |  |
 | `Matrix.cramer_eq_adjugate_mulVec` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 244 | `thm:cramers-rule` | Mathlib |  |
@@ -7095,6 +7188,7 @@ group.
 | `Matrix.det_add_replicateCol_mul_replicateRow` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 426 | `thm:matrix-determinant-lemma` | Mathlib |  |
 | `Matrix.det_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 65 | `def:determinant`, `prop:products-of-linear-maps-and-determinants` | Mathlib |  |
 | `Matrix.det_conj` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 783 | `thm:determinant-product` | Mathlib |  |
+| `Matrix.det_conjTranspose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 355 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
 | `Matrix.det_eq_prod_roots_charpoly` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean`, line 108 | `cor:trace-determinant-eigenvalues` | Mathlib |  |
 | `Matrix.det_eq_prod_roots_charpoly_of_splits` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean`, line 93 | `cor:trace-determinant-eigenvalues` | Mathlib |  |
 | `Matrix.det_eq_sign_charpoly_coeff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean`, line 150 | `prop:characteristic-polynomial` | Mathlib |  |
@@ -7102,12 +7196,17 @@ group.
 | `Matrix.det_fromBlocks_zero₂₁` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 702 | `prop:determinant-rules` | Mathlib |  |
 | `Matrix.det_fromBlocks₁₁` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 368 | `thm:schur-determinant-formula` | Mathlib |  |
 | `Matrix.det_fromBlocks₂₂` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 382 | `thm:schur-determinant-formula` | Mathlib |  |
+| `Matrix.det_gram_ne_zero_iff_linearIndependent` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/GramMatrix.lean`, line 120 | `thm:characterisations-of-positive-definite-matrices` | Mathlib |  |
+| `Matrix.det_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 400 | `thm:determinant-and-rank-of-kronecker-products` | Mathlib |  |
 | `Matrix.det_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 140 | `thm:determinant-product` | Mathlib |  |
 | `Matrix.det_mul_comm` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 182 | `thm:determinant-product` | Mathlib |  |
+| `Matrix.det_ne_zero_of_sum_col_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean`, line 273 | `thm:nonpositive-entries-off-the-diagonal` | Mathlib |  |
+| `Matrix.det_ne_zero_of_sum_row_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean`, line 301 | `thm:nonpositive-entries-off-the-diagonal` | Mathlib |  |
 | `Matrix.det_of_isLowerTriangular` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Block.lean`, line 614 | `prop:determinant-rules` | Mathlib |  |
 | `Matrix.det_of_isUpperTriangular` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Block.lean`, line 607 | `prop:determinant-rules` | Mathlib |  |
 | `Matrix.det_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 94 | `thm:determinant-alternating-form` | Mathlib |  |
 | `Matrix.det_one_add_mul_comm` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 399 | `prop:characteristic-polynomials-of-products` | Mathlib |  |
+| `Matrix.det_permutation` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Permutation.lean`, line 62 | `prop:properties-of-permutation-matrices` | Mathlib |  |
 | `Matrix.det_permute` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 215 | `prop:determinant-rules` | Mathlib |  |
 | `Matrix.det_permute'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 220 | `prop:determinant-rules` | Mathlib |  |
 | `Matrix.det_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 274 | `prop:determinant-rules` | Mathlib |  |
@@ -7122,31 +7221,67 @@ group.
 | `Matrix.det_updateRow_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 425 | `prop:determinant-rules` | Mathlib |  |
 | `Matrix.det_vandermonde` | Mathlib | theorem | `Mathlib/LinearAlgebra/Vandermonde.lean`, line 223 | `prop:vandermonde-determinant` | Mathlib |  |
 | `Matrix.det_vandermonde_ne_zero_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Vandermonde.lean`, line 237 | `prop:vandermonde-determinant` | Mathlib |  |
+| `Matrix.discr` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean`, line 28 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
+| `Matrix.discr_fin_two` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean`, line 44 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
+| `Matrix.dotProduct_hadamard_mulVec_eq_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 183 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.dotProduct_vecMul_hadamard` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 196 | `prop:properties-of-hadamard-products` | Mathlib |  |
 | `Matrix.exists_mulVec_eq_zero_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean`, line 180 | `cor:invertible-matrices` | Mathlib |  |
 | `Matrix.exists_rank_normal_form` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Rank.lean`, line 444 | `thm:rank-normal-form` | Mathlib |  |
 | `Matrix.finrank_span_range_col` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Rank.lean`, line 143 | `def:rank-of-a-matrix` | Mathlib |  |
 | `Matrix.fromBlocks_eq_of_invertible₁₁` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 48 | `thm:block-factorisation` | Mathlib |  |
 | `Matrix.fromBlocks_eq_of_invertible₂₂` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 59 | `thm:block-factorisation` | Mathlib |  |
+| `Matrix.fromCols_one_isTotallyUnimodular_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 179 | `prop:operations-on-totally-unimodular-matrices` | Mathlib |  |
+| `Matrix.fromRows_isTotallyUnimodular_iff_rows` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 161 | `prop:operations-on-totally-unimodular-matrices` | Mathlib |  |
+| `Matrix.fromRows_one_isTotallyUnimodular_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 166 | `prop:operations-on-totally-unimodular-matrices` | Mathlib |  |
+| `Matrix.hadamard` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 43 | `def:hadamard-product` | Mathlib |  |
+| `Matrix.hadamard_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 67 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.hadamard_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 48 | `def:hadamard-product` | Mathlib |  |
+| `Matrix.hadamard_assoc` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 63 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.hadamard_comm` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 59 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.hadamard_kronecker_hadamard` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 114 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.hadamard_of_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 152 | `prop:properties-of-hadamard-products` | Mathlib |  |
 | `Matrix.iSup_eigenspace_toLin_diagonal_eq_top` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Matrix.lean`, line 106 | `thm:diagonalisable-endomorphisms` | Mathlib |  |
 | `Matrix.instCStarAlgebra` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 307 | `ex:cstar-algebras` | Mathlib |  |
 | `Matrix.invOf_add_mul_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Invertible.lean`, line 200 | `thm:woodbury-identity` | Mathlib |  |
 | `Matrix.invOf_fromBlocks₁₁_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 284 | `thm:inverse-of-a-block-matrix` | Mathlib |  |
 | `Matrix.invOf_fromBlocks₂₂_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 275 | `thm:inverse-of-a-block-matrix` | Mathlib |  |
 | `Matrix.inv_def` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 170 | `cor:invertible-matrices` | Mathlib |  |
+| `Matrix.inv_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 750 | `prop:properties-of-kronecker-products` | Mathlib |  |
+| `Matrix.isHadamard_iff_mul_conjTranspose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/HadamardMatrix.lean`, line 229 | `prop:operations-on-hadamard-matrices` | Mathlib |  |
+| `Matrix.isHermitian_conjTranspose_mul_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 302 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.isHermitian_conjTranspose_mul_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 297 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.isHermitian_iff_isSymm` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 68 | `def:hermitian-matrix` | Mathlib |  |
+| `Matrix.isHermitian_mul_conjTranspose_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 293 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.isHermitian_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 329 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
 | `Matrix.isIrreducible_iff_exists_pow_pos` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 160 | `thm:irreducible-matrix-powers` | Mathlib |  |
 | `Matrix.isIrreducible_transpose_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 224 | `prop:irreducible-matrix-transpose` | Mathlib |  |
+| `Matrix.isStrictlyPositive_iff_posDef` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Order.lean`, line 170 | `thm:characterisations-of-positive-definite-matrices`, `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
 | `Matrix.isSymm_toBilin'_iff_isSymm` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/BilinearForm.lean`, line 304 | `thm:orthogonal-bases` | Mathlib |  |
+| `Matrix.isSymmetric_toEuclideanLin_iff` | Mathlib | lemma | `Mathlib/Analysis/Matrix/Hermitian.lean`, line 60 | `prop:rules-for-hermitian-matrices` | Mathlib |  |
+| `Matrix.isTotallyUnimodular_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 41 | `prop:operations-on-totally-unimodular-matrices` | Mathlib |  |
 | `Matrix.isUnit_det_of_left_inverse` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 140 | `cor:invertible-matrices` | Mathlib |  |
 | `Matrix.isUnit_det_of_right_inverse` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 143 | `cor:invertible-matrices` | Mathlib |  |
 | `Matrix.isUnit_fromBlocks_iff_of_invertible₁₁` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 353 | `thm:inverse-of-a-block-matrix` | Mathlib |  |
 | `Matrix.isUnit_fromBlocks_iff_of_invertible₂₂` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/SchurComplement.lean`, line 345 | `thm:inverse-of-a-block-matrix` | Mathlib |  |
 | `Matrix.isUnit_iff_isUnit_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 125 | `cor:invertible-matrices` | Mathlib |  |
+| `Matrix.isUpperHessenberg_fin_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hessenberg/Defs.lean`, line 53 | `def:hessenberg-matrix` | Mathlib |  |
 | `Matrix.ker_mulVecLin_conjTranspose_mul_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Rank.lean`, line 522 | `prop:rank-of-gram-matrices` | Mathlib |  |
 | `Matrix.ker_mulVecLin_transpose_mul_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Rank.lean`, line 559 | `prop:rank-of-gram-matrices` | Mathlib |  |
+| `Matrix.kronecker` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 273 | `def:kronecker-product` | Mathlib |  |
 | `Matrix.kroneckerAlgEquiv` | Mathlib | def | `Mathlib/RingTheory/MatrixAlgebra.lean`, line 282 | `prop:tensor-products-of-standard-algebras` | Mathlib |  |
 | `Matrix.kroneckerMap_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 59 | `prop:kronecker-product` | Mathlib |  |
+| `Matrix.kroneckerMap_transpose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 63 | `prop:properties-of-kronecker-products` | Mathlib |  |
+| `Matrix.kronecker_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 304 | `prop:properties-of-kronecker-products` | Mathlib |  |
+| `Matrix.kronecker_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 281 | `def:kronecker-product` | Mathlib |  |
+| `Matrix.kronecker_assoc'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 391 | `prop:properties-of-kronecker-products` | Mathlib |  |
+| `Matrix.kronecker_mulVec_vec` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 151 | `prop:vectorisation-of-matrix-equations` | Mathlib |  |
+| `Matrix.kronecker_mulVec_vec_of_commute` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 129 | `prop:vectorisation-of-matrix-equations` | Mathlib |  |
+| `Matrix.kronecker_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 312 | `prop:properties-of-kronecker-products` | Mathlib |  |
 | `Matrix.l2_opNorm_conjTranspose_mul_self` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 210 | `ex:cstar-algebras` | Mathlib |  |
 | `Matrix.l2_opNorm_def` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 196 | `ex:cstar-algebras` | Mathlib |  |
+| `Matrix.l2_opNorm_le_one_of_mem_doublyStochastic` | Mathlib | theorem | `Mathlib/Analysis/Convex/Birkhoff.lean`, line 205 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `Matrix.le_one_of_mem_colStochastic` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 160 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `Matrix.le_one_of_mem_rowStochastic` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 73 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
 | `Matrix.linearIndependent_col_iff_isUnit` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 371 | `prop:rank-and-surjectivity` | Mathlib |  |
 | `Matrix.linearIndependent_cols_of_det_ne_zero` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 520 | `lem:subgroups-free-abelian-group` | Mathlib |  |
 | `Matrix.linfty_opNorm_def` | Mathlib | theorem | `Mathlib/Analysis/Matrix/Normed.lean`, line 311 | `thm:matrix-column-row-norms` | Mathlib |  |
@@ -7161,8 +7296,28 @@ group.
 | `Matrix.mulVec_surjective_iff_isUnit` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 347 | `cor:invertible-matrices`, `prop:rank-and-surjectivity` | Mathlib |  |
 | `Matrix.mulVec_surjective_iff_rank_eq_card` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Rank.lean`, line 611 | `prop:rank-and-surjectivity` | Mathlib |  |
 | `Matrix.mul_adjugate` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 263 | `thm:adjugate-inverse` | Mathlib |  |
+| `Matrix.mul_kronecker_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 380 | `prop:properties-of-kronecker-products` | Mathlib |  |
 | `Matrix.mul_transvection_apply_same` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Transvection.lean`, line 118 | `prop:elementary-row-operations` | Mathlib |  |
+| `Matrix.nonneg_iff_posSemidef` | Mathlib | lemma | `Mathlib/Analysis/Matrix/Order.lean`, line 56 | `thm:characterisations-of-positive-semidefinite-matrices`, `thm:square-root-of-a-positive-semidefinite-matrix` | Mathlib |  |
+| `Matrix.nonneg_vecMul_of_mem_rowStochastic` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 80 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `Matrix.of_one_hadamard` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 155 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.one_kronecker_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 366 | `prop:properties-of-kronecker-products` | Mathlib |  |
 | `Matrix.orthogonalGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 319 | `def:unitary-matrix` | Mathlib |  |
+| `Matrix.permMatrixHom` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Permutation.lean`, line 89 | `def:permutation-matrix`, `prop:properties-of-permutation-matrices` | Mathlib |  |
+| `Matrix.permMatrix_mul` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Permutation.lean`, line 83 | `prop:properties-of-permutation-matrices` | Mathlib |  |
+| `Matrix.permMatrix_one` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Permutation.lean`, line 45 | `prop:properties-of-permutation-matrices` | Mathlib |  |
+| `Matrix.permanent` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Permanent.lean`, line 35 | `def:permanent` | Mathlib |  |
+| `Matrix.permanent_permute_cols` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Permanent.lean`, line 83 | `prop:rules-for-permanents` | Mathlib |  |
+| `Matrix.permanent_permute_rows` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Permanent.lean`, line 88 | `prop:rules-for-permanents` | Mathlib |  |
+| `Matrix.permanent_transpose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Permanent.lean`, line 76 | `prop:rules-for-permanents` | Mathlib |  |
+| `Matrix.permanent_updateCol_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Permanent.lean`, line 103 | `prop:rules-for-permanents` | Mathlib |  |
+| `Matrix.permanent_updateRow_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Permanent.lean`, line 112 | `prop:rules-for-permanents` | Mathlib |  |
+| `Matrix.posDef_gram_iff_linearIndependent` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/GramMatrix.lean`, line 116 | `thm:characterisations-of-positive-definite-matrices` | Mathlib |  |
+| `Matrix.posDef_iff_dotProduct_mulVec` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 492 | `def:positive-definite-matrix` | Mathlib |  |
+| `Matrix.posSemidef_conjTranspose_mul_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 424 | `prop:rules-for-positive-semidefinite-matrices`, `thm:characterisations-of-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.posSemidef_gram` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/GramMatrix.lean`, line 88 | `thm:characterisations-of-positive-semidefinite-matrices` | Mathlib |  |
+| `Matrix.posSemidef_iff_dotProduct_mulVec` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 312 | `def:positive-definite-matrix` | Mathlib |  |
+| `Matrix.posSemidef_iff_eq_sum_vecMulVec` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 592 | `thm:characterisations-of-positive-semidefinite-matrices` | Mathlib |  |
 | `Matrix.pow_apply_pos_iff_nonempty_path` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 116 | `thm:matrix-powers-paths` | Mathlib |  |
 | `Matrix.rank` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Rank.lean`, line 132 | `def:rank-of-a-matrix` | Mathlib |  |
 | `Matrix.rank_add_rank_le_card_of_mul_eq_zero` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Rank.lean`, line 638 | `thm:sylvester-rank-inequality` | Mathlib |  |
@@ -7188,6 +7343,12 @@ group.
 | `Matrix.rowScale` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean`, line 35 | `def:elementary-matrices` | Mathlib |  |
 | `Matrix.rowScale_mul` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean`, line 62 | `prop:elementary-row-operations` | Mathlib |  |
 | `Matrix.rowScale_mul_rowScale` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/ElementaryRowOperations.lean`, line 71 | `prop:elementary-row-operations` | Mathlib |  |
+| `Matrix.rowStochastic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 42 | `def:stochastic-matrix`, `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `Matrix.smul_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 308 | `prop:properties-of-kronecker-products` | Mathlib |  |
+| `Matrix.star_dotProduct_gram_mulVec` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/GramMatrix.lean`, line 72 | `thm:characterisations-of-positive-definite-matrices` | Mathlib |  |
+| `Matrix.star_dotProduct_hadamard_mulVec_eq_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 190 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.sum_hadamard_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 192 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.sum_mulVec_of_mem_colStochastic` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 193 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
 | `Matrix.swap` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Swap.lean`, line 36 | `def:elementary-matrices` | Mathlib |  |
 | `Matrix.swap_mul_apply_left` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Swap.lean`, line 87 | `prop:elementary-row-operations` | Mathlib |  |
 | `Matrix.swap_mul_apply_right` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Swap.lean`, line 93 | `prop:elementary-row-operations` | Mathlib |  |
@@ -7205,13 +7366,24 @@ group.
 | `Matrix.trace_eq_sum_roots_charpoly_of_splits` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean`, line 99 | `cor:trace-determinant-eigenvalues` | Mathlib |  |
 | `Matrix.trace_kronecker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Kronecker.lean`, line 396 | `prop:kronecker-product` | Mathlib |  |
 | `Matrix.trace_mul_comm` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Trace.lean`, line 169 | `prop:trace-of-a-product` | Mathlib |  |
+| `Matrix.trace_permutation` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Permutation.lean`, line 67 | `prop:properties-of-permutation-matrices` | Mathlib |  |
 | `Matrix.trace_units_conj'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Trace.lean`, line 235 | `prop:trace-of-a-product` | Mathlib |  |
+| `Matrix.transpose_circulant` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Circulant.lean`, line 79 | `prop:properties-of-circulant-matrices` | Mathlib |  |
+| `Matrix.transpose_hadamard` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Hadamard.lean`, line 165 | `prop:properties-of-hadamard-products` | Mathlib |  |
+| `Matrix.transpose_isTotallyUnimodular_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 90 | `prop:operations-on-totally-unimodular-matrices` | Mathlib |  |
+| `Matrix.transpose_mem_colStochastic_iff_mem_rowStochastic` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Stochastic.lean`, line 224 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `Matrix.transpose_permMatrix` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Permutation.lean`, line 49 | `prop:properties-of-permutation-matrices` | Mathlib |  |
 | `Matrix.transvection` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Transvection.lean`, line 81 | `def:elementary-matrices` | Mathlib |  |
 | `Matrix.transvection_mul_apply_of_ne` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Transvection.lean`, line 123 | `prop:elementary-row-operations` | Mathlib |  |
 | `Matrix.transvection_mul_apply_same` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Transvection.lean`, line 114 | `prop:elementary-row-operations` | Mathlib |  |
 | `Matrix.transvection_mul_transvection_same` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Transvection.lean`, line 108 | `prop:elementary-row-operations` | Mathlib |  |
 | `Matrix.unitaryGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 105 | `def:unitary-matrix` | Mathlib |  |
 | `Matrix.vandermonde` | Mathlib | def | `Mathlib/LinearAlgebra/Vandermonde.lean`, line 88 | `prop:vandermonde-determinant` | Mathlib |  |
+| `Matrix.vec` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 40 | `prop:vectorisation-of-matrix-equations` | Mathlib |  |
+| `Matrix.vec_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 66 | `prop:vectorisation-of-matrix-equations` | Mathlib |  |
+| `Matrix.vec_bijective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 53 | `prop:vectorisation-of-matrix-equations` | Mathlib |  |
+| `Matrix.vec_mul_eq_mulVec` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 164 | `prop:vectorisation-of-matrix-equations` | Mathlib |  |
+| `Matrix.vec_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Vec.lean`, line 77 | `prop:vectorisation-of-matrix-equations` | Mathlib |  |
 | `Matroid` | Mathlib | structure | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 192 | `def:matroid` | Mathlib |  |
 | `Matroid.Coindep` | Mathlib | abbrev | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 220 | `def:matroid-dual` | Mathlib |  |
 | `Matroid.Dep` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 529 | `def:matroid` | Mathlib |  |
@@ -10371,6 +10543,9 @@ group.
 | `OrzechProperty` | Mathlib | class | `Mathlib/RingTheory/OrzechProperty.lean`, line 60 | `def:orzech-property` | Mathlib |  |
 | `OrzechProperty.bijective_of_surjective_endomorphism` | Mathlib | theorem | `Mathlib/RingTheory/OrzechProperty.lean`, line 102 | `prop:consequences-of-the-orzech-property`, `prop:determinant-endomorphism` | Mathlib |  |
 | `OrzechProperty.bijective_of_surjective_of_injective` | Mathlib | theorem | `Mathlib/RingTheory/OrzechProperty.lean`, line 88 | `prop:consequences-of-the-orzech-property` | Mathlib |  |
+| `PEquiv.mul_toMatrix_toPEquiv` | Mathlib | theorem | `Mathlib/Data/Matrix/PEquiv.lean`, line 115 | `prop:properties-of-permutation-matrices` | Mathlib |  |
+| `PEquiv.toMatrix_injective` | Mathlib | theorem | `Mathlib/Data/Matrix/PEquiv.lean`, line 147 | `prop:properties-of-permutation-matrices` | Mathlib |  |
+| `PEquiv.toMatrix_toPEquiv_mul` | Mathlib | theorem | `Mathlib/Data/Matrix/PEquiv.lean`, line 109 | `prop:properties-of-permutation-matrices` | Mathlib |  |
 | `PFun.fix` | Mathlib | def | `Mathlib/Data/PFun.lean`, line 257 | `prop:partial-recursive-closure` | Mathlib |  |
 | `PMF` | Mathlib | def | `Mathlib/Probability/ProbabilityMassFunction/Basic.lean`, line 48 | `def:probability-mass-function` | Mathlib |  |
 | `PMF.integral_eq_tsum` | Mathlib | theorem | `Mathlib/Probability/ProbabilityMassFunction/Integrals.lean`, line 33 | `prop:probability-mass-functions` | Mathlib |  |
@@ -11838,6 +12013,7 @@ group.
 | `Ring.HasFiniteQuotients.finite_absNorm_le` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean`, line 304 | `prop:prime-ideal-norms` | Mathlib |  |
 | `Ring.jacobson` | Mathlib | abbrev | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 130 | `def:jacobson-radical` | Mathlib |  |
 | `Ring.jacobson_eq_sInf_isMaximal` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 132 | `def:jacobson-radical` | Mathlib |  |
+| `Ring.jacobson_polynomial_eq_bot_of_jacobson_eq_bot` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Polynomial.lean`, line 46 | `ex:radicals` | Mathlib |  |
 | `Ring.jacobson_quotient_jacobson` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 176 | `def:j-semisimple` | Mathlib |  |
 | `Ring.jacobson_quotient_of_le` | Mathlib | theorem | `Mathlib/RingTheory/Jacobson/Radical.lean`, line 162 | `def:j-semisimple` | Mathlib |  |
 | `Ring.krullDimLE_iff` | Mathlib | lemma | `Mathlib/RingTheory/KrullDimension/Basic.lean`, line 38 | `prop:ring-krull-dimension-at-most-zero` | Mathlib |  |
@@ -13266,9 +13442,10 @@ group.
 | `TensorProduct.mapL_tmul` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 636 | `thm:tensor-product-operators` | Mathlib |  |
 | `TensorProduct.map_comp` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Map.lean`, line 107 | `prop:tensor-product-of-maps` | Mathlib |  |
 | `TensorProduct.map_id` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Map.lean`, line 133 | `prop:tensor-product-of-maps` | Mathlib |  |
+| `TensorProduct.map_injective_of_flat_flat` | Mathlib | lemma | `Mathlib/RingTheory/Flat/Basic.lean`, line 485 | `thm:determinant-and-rank-of-kronecker-products` | Mathlib |  |
 | `TensorProduct.map_ker` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean`, line 432 | `thm:tensor-product-right-exact` | Mathlib |  |
 | `TensorProduct.map_map_assoc` | Mathlib | lemma | `Mathlib/LinearAlgebra/TensorProduct/Associator.lean`, line 171 | `prop:tensor-product-isomorphisms` | Mathlib |  |
-| `TensorProduct.map_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean`, line 192 | `prop:tensor-product-of-maps` | Mathlib |  |
+| `TensorProduct.map_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/RightExactness.lean`, line 192 | `prop:tensor-product-of-maps`, `thm:determinant-and-rank-of-kronecker-products` | Mathlib |  |
 | `TensorProduct.map_tmul` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Map.lean`, line 62 | `prop:tensor-product-of-maps` | Mathlib |  |
 | `TensorProduct.map₂_mk_top_top_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Defs.lean`, line 428 | `thm:tensor-product-universal-property` | Mathlib |  |
 | `TensorProduct.mk` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Defs.lean`, line 373 | `def:tensor-product-of-modules`, `thm:tensor-product-universal-property` | Mathlib |  |
@@ -13952,6 +14129,8 @@ group.
 | `TuringReducible.refl` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 72 | `thm:turing-preorder` | Mathlib |  |
 | `TuringReducible.trans` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 75 | `thm:turing-preorder` | Mathlib |  |
 | `TwoSidedIdeal.equivMatrix` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Ideal.lean`, line 283 | `lem:matrix-ideals` | Mathlib |  |
+| `TwoSidedIdeal.jacobson_matrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Ideal.lean`, line 352 | `ex:radicals` | Mathlib |  |
+| `TwoSidedIdeal.matrix_jacobson_bot` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Ideal.lean`, line 359 | `ex:radicals` | Mathlib |  |
 | `TwoSidedIdeal.orderIsoMatrix` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Ideal.lean`, line 305 | `lem:matrix-ideals` | Mathlib |  |
 | `TwoUniqueProds.of_covariant_right` | Mathlib | instance | `Mathlib/Algebra/Group/UniqueProds/Basic.lean`, line 577 | `thm:left-orderable-group-rings` | Mathlib |  |
 | `TwoUniqueProds.toUniqueProds` | Mathlib | instance | `Mathlib/Algebra/Group/UniqueProds/Basic.lean`, line 270 | `thm:left-orderable-group-rings` | Mathlib |  |
@@ -15221,6 +15400,7 @@ group.
 | `convexOn_of_deriv2_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Convex/Deriv.lean`, line 215 | `thm:convex-derivative` | Mathlib |  |
 | `convexOn_univ_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Convex.lean`, line 55 | `ex:convex-functions` | Mathlib |  |
 | `convex_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/Hull.lean`, line 55 | `def:convex-hull` | Mathlib |  |
+| `convex_doublyStochastic` | Mathlib | lemma | `Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean`, line 105 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
 | `convex_iInter` | Mathlib | theorem | `Mathlib/Analysis/Convex/Basic.lean`, line 97 | `prop:intersection-convex` | Mathlib |  |
 | `convex_iff_add_mem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Basic.lean`, line 72 | `def:convex-set` | Mathlib |  |
 | `convex_sInter` | Mathlib | theorem | `Mathlib/Analysis/Convex/Basic.lean`, line 94 | `prop:intersection-convex` | Mathlib |  |
@@ -15284,6 +15464,8 @@ group.
 | `derivedSet_mono` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 45 | `prop:derived-sets` | Mathlib |  |
 | `derivedSet_subset_closure` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 67 | `prop:derived-sets` | Mathlib |  |
 | `derivedSet_union` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 41 | `prop:derived-sets` | Mathlib |  |
+| `det_ne_zero_of_sum_col_lt_diag` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Gershgorin.lean`, line 73 | `thm:strictly-diagonally-dominant-matrices` | Mathlib |  |
+| `det_ne_zero_of_sum_row_lt_diag` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Gershgorin.lean`, line 63 | `thm:strictly-diagonally-dominant-matrices` | Mathlib |  |
 | `differentiableAt_complex_iff_differentiableAt_real` | Mathlib | theorem | `Mathlib/Analysis/Complex/Conformal.lean`, line 286 | `thm:cauchy-riemann` | Mathlib |  |
 | `differentiableAt_riemannZeta` | Mathlib | theorem | `Mathlib/NumberTheory/LSeries/RiemannZeta.lean`, line 139 | `ex:zeta-half-plane`, `thm:dirichlet-l-function-continuation`, `thm:l-function-functional-equation` | Mathlib |  |
 | `differentiableOn_pi` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 451 | `prop:holomorphic-several-variables-rules` | Mathlib |  |
@@ -15316,6 +15498,8 @@ group.
 | `dist_pi_def` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Pi.lean`, line 55 | `prop:finite-product-metric` | Mathlib |  |
 | `dist_vadd_cancel_left` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddTorsor.lean`, line 101 | `prop:euclidean-distance` | Mathlib |  |
 | `domain_mvt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/MeanValue.lean`, line 516 | `thm:mean-value-inequality-normed` | Mathlib |  |
+| `doublyStochastic` | Mathlib | def | `Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean`, line 45 | `def:stochastic-matrix`, `prop:properties-of-stochastic-matrices` | Mathlib |  |
+| `doublyStochastic_eq_convexHull_permMatrix` | Mathlib | theorem | `Mathlib/Analysis/Convex/Birkhoff.lean`, line 167 | `thm:birkhoff-von-neumann` | Mathlib |  |
 | `dslope` | Mathlib | def | `Mathlib/Analysis/Calculus/DSlope.lean`, line 41 | `prop:differentiable-continuous` | Mathlib |  |
 | `dslope_same` | Mathlib | theorem | `Mathlib/Analysis/Calculus/DSlope.lean`, line 45 | `prop:differentiable-continuous` | Mathlib |  |
 | `dualTensorHom` | Mathlib | def | `Mathlib/LinearAlgebra/Contraction.lean`, line 61 | `prop:linear-maps-as-tensors` | Mathlib |  |
@@ -15336,6 +15520,7 @@ group.
 | `eVariationOn.mono` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 159 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `eVariationOn.union` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/BoundedVariation.lean`, line 393 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `eVariationOn_bilinear_comp_le` | Mathlib | lemma | `Mathlib/Analysis/BoundedVariation.lean`, line 55 | `prop:products-of-functions-of-bounded-variation` | Mathlib |  |
+| `eigenvalue_mem_ball` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Gershgorin.lean`, line 30 | `thm:gershgorin-circle-theorem` | Mathlib |  |
 | `eigenvalue_nonneg_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Spectrum.lean`, line 401 | `prop:self-adjoint-eigenvalues` | Mathlib |  |
 | `eigenvalue_pos_of_pos` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Spectrum.lean`, line 410 | `prop:self-adjoint-eigenvalues` | Mathlib |  |
 | `eq_affineCombination_of_mem_affineSpan_of_fintype` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 838 | `prop:affine-combinations` | Mathlib |  |
@@ -15410,6 +15595,7 @@ group.
 | `exists_eq_const_mul_setIntegral_of_ae_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/MeanValue.lean`, line 38 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_eq_const_mul_setIntegral_of_nonneg` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/MeanValue.lean`, line 116 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
 | `exists_eq_interval_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalAverage.lean`, line 103 | `thm:first-mean-value-theorem-for-integrals` | Mathlib |  |
+| `exists_eq_sum_perm_of_mem_doublyStochastic` | Mathlib | lemma | `Mathlib/Analysis/Convex/Birkhoff.lean`, line 149 | `thm:birkhoff-von-neumann`, `thm:decomposition-into-permutation-matrices` | Mathlib |  |
 | `exists_extension_norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 43 | `thm:hahn-banach` | Mathlib |  |
 | `exists_extension_of_le_sublinear` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Extension.lean`, line 158 | `thm:hahn-banach-sublinear` | Mathlib |  |
 | `exists_finite_inj_algHom_of_fg` | Mathlib | theorem | `Mathlib/RingTheory/NoetherNormalization.lean`, line 295 | `thm:noether-normalisation` | Mathlib |  |
@@ -15516,6 +15702,7 @@ group.
 | `exteriorPower.ιMulti_family_linearIndependent_field` | Mathlib | lemma | `Mathlib/LinearAlgebra/ExteriorPower/Basis.lean`, line 203 | `thm:exterior-product-linear-independence` | Mathlib |  |
 | `exteriorPower.ιMulti_span` | Mathlib | lemma | `Mathlib/LinearAlgebra/ExteriorPower/Basic.lean`, line 108 | `def:exterior-algebra` | Mathlib |  |
 | `extremallyDisconnected_of_homeo` | Mathlib | theorem | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 49 | `prop:extremally-disconnected-spaces` | Mathlib |  |
+| `extremePoints_doublyStochastic` | Mathlib | theorem | `Mathlib/Analysis/Convex/Birkhoff.lean`, line 180 | `thm:birkhoff-von-neumann` | Mathlib |  |
 | `fderiv` | Mathlib | def | `Mathlib/Analysis/Calculus/FDeriv/Defs.lean`, line 161 | `def:differentiability-normed-spaces` | Mathlib |  |
 | `fderiv_comp` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Comp.lean`, line 167 | `prop:holomorphic-several-variables-rules` | Mathlib |  |
 | `fg_adjoin_of_finite` | Mathlib | theorem | `Mathlib/RingTheory/IntegralClosure/IsIntegral/Basic.lean`, line 223 | `cor:integral-closure-is-a-ring` | Mathlib |  |
@@ -16323,7 +16510,7 @@ group.
 | `mem_codiscrete_accPt` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 467 | `def:codiscrete-set` | Mathlib |  |
 | `mem_codiscrete_subtype_iff_mem_codiscreteWithin` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 492 | `prop:codiscrete-sets` | Mathlib |  |
 | `mem_convexHull_iff_exists_fintype` | Mathlib | lemma | `Mathlib/Analysis/Convex/Combination.lean`, line 381 | `thm:convex-hull-combinations` | Mathlib |  |
-| `mem_convexHull_of_exists_fintype` | Mathlib | lemma | `Mathlib/Analysis/Convex/Combination.lean`, line 370 | `thm:convex-hull-combinations` | Mathlib |  |
+| `mem_convexHull_of_exists_fintype` | Mathlib | lemma | `Mathlib/Analysis/Convex/Combination.lean`, line 370 | `thm:birkhoff-von-neumann`, `thm:convex-hull-combinations` | Mathlib |  |
 | `mem_derivedSet` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 39 | `def:derived-set` | Mathlib |  |
 | `mem_interior_iff_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 78 | `prop:interior` | Mathlib |  |
 | `mem_nhdsKer_iff_specializes` | Mathlib | theorem | `Mathlib/Topology/NhdsKer.lean`, line 71 | `prop:neighbourhood-kernel` | Mathlib |  |
@@ -16526,6 +16713,7 @@ group.
 | `perfectSpace_iff_forall_not_isolated` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 279 | `def:perfect-set` | Mathlib |  |
 | `perfect_iff_eq_derivedSet` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 113 | `prop:derived-sets` | Mathlib |  |
 | `perfectlyNormalSpace_iff_forall_isClosed_preimage_zero` | Mathlib | theorem | `Mathlib/Topology/Separation/PerfectlyNormal.lean`, line 32 | `thm:perfectly-normal-zero-sets` | Mathlib |  |
+| `permMatrix_mem_doublyStochastic` | Mathlib | lemma | `Mathlib/Analysis/Convex/DoublyStochasticMatrix.lean`, line 112 | `prop:properties-of-stochastic-matrices` | Mathlib |  |
 | `pi_le_borel_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 631 | `prop:borel-sets-of-products` | Mathlib |  |
 | `pi_properSpace` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 132 | `prop:proper-metric-spaces` | Mathlib |  |
 | `poissonKernel` | Mathlib | def | `Mathlib/Analysis/Complex/Poisson.lean`, line 54 | `def:poisson-kernel` | Mathlib |  |
@@ -16560,9 +16748,11 @@ group.
 | `pseudoMetricSpacePi` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Pseudo/Pi.lean`, line 34 | `prop:finite-product-metric` | Mathlib |  |
 | `pure_le_nhds` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 203 | `prop:filter-convergence` | Mathlib |  |
 | `quadraticChar` | Mathlib | def | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 120 | `def:legendre-symbol`, `ex:dirichlet-characters-small`, `prop:jacobi-dirichlet-character` | Mathlib |  |
+| `quadraticCharFun_mul` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 93 | `thm:paley-construction-of-hadamard-matrices` | Mathlib |  |
 | `quadraticChar_isQuadratic` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 199 | `prop:jacobi-dirichlet-character` | Mathlib |  |
 | `quadraticChar_ne_one` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 207 | `prop:jacobi-dirichlet-character` | Mathlib |  |
-| `quadraticChar_sum_zero` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 239 | `prop:legendre-symbol-properties` | Mathlib |  |
+| `quadraticChar_neg_one` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 267 | `thm:paley-construction-of-hadamard-matrices` | Mathlib |  |
+| `quadraticChar_sum_zero` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 239 | `prop:legendre-symbol-properties`, `thm:paley-construction-of-hadamard-matrices` | Mathlib |  |
 | `quarter_mem_cantorSet` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 80 | `prop:cantor-set-basic` | Mathlib |  |
 | `quasiIsoAt_iff_isIso_homologyMap` | Mathlib | lemma | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 68 | `def:chain-map` | Mathlib |  |
 | `quasispectrum` | Mathlib | def | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 255 | `def:quasi-spectrum` | Mathlib |  |
@@ -17153,6 +17343,7 @@ group.
 | `Cardinal.partitionRel_one_of_lt_cof` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean`, line 58 | `prop:partition-relation-pigeonhole` | Tau Ceti |  |
 | `Cardinal.partitionRel_succ_one` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean`, line 75 | `prop:partition-relation-pigeonhole` | Tau Ceti |  |
 | `Cardinal.partitionRel_zero` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 237 | `prop:partition-relation-basic` | Tau Ceti |  |
+| `CartanMatrix.A_det` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Cartan/Classical.lean`, line 135 | `ex:gershgorin-discs` | Tau Ceti |  |
 | `CategoryTheory.Adjunction.fullyFaithfulKleisliComparison` | Tau Ceti | def | `TauCeti/CategoryTheory/Monad/KleisliComparison.lean`, line 93 | `prop:comparison-functor` | Tau Ceti |  |
 | `CategoryTheory.Adjunction.kleisliComparison` | Tau Ceti | def | `TauCeti/CategoryTheory/Monad/KleisliComparison.lean`, line 47 | `prop:comparison-functor` | Tau Ceti |  |
 | `CategoryTheory.Adjunction.kleisliComparison_comp_right` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Monad/KleisliComparison.lean`, line 82 | `prop:comparison-functor` | Tau Ceti |  |
@@ -17659,6 +17850,7 @@ group.
 | `GeneralSchauderBasis.forall_hasSum_iff_exists_signed_multiplier_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Bases/Unconditional.lean`, line 166 | `def:unconditional-basis` | Tau Ceti |  |
 | `GeneralSchauderBasis.perturb` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Bases/Perturbation/Basic.lean`, line 134 | `thm:small-perturbations` | Tau Ceti |  |
 | `GeneralSchauderBasis.smallPerturbationEquiv` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Bases/Perturbation/Basic.lean`, line 45 | `thm:small-perturbations` | Tau Ceti |  |
+| `Graph.IsBipartition.exists_perfectMatching_decomposition` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Matching/Regular.lean`, line 140 | `thm:decomposition-into-permutation-matrices` | Tau Ceti |  |
 | `HasFDerivAt.clm_inverse_of_completeSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean`, line 311 | `prop:inversion-differentiable` | Tau Ceti |  |
 | `HasFPowerSeriesAt.iterate_dslope_apply_eq_coeff` | Tau Ceti | theorem | `TauCeti/Analysis/Analytic/ExtractZeros.lean`, line 68 | `prop:zero-factorisation` | Tau Ceti |  |
 | `HasStrictFDerivAt.continuousAt_of_eventually_hasFDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ContDiff/Differentiable.lean`, line 114 | `thm:continuous-derivatives` | Tau Ceti |  |
@@ -17851,6 +18043,10 @@ group.
 | `LinearMap.IsCompletelyBounded` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean`, line 76 | `def:completely-bounded` | Tau Ceti |  |
 | `LinearMap.IsOrthoᵢ.sesqExteriorPower_exteriorPower` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean`, line 216 | `prop:bilinear-form-on-exterior-powers` | Tau Ceti |  |
 | `LinearMap.IsOrthoᵢ.smul_exteriorStar_exteriorPower` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/ExteriorStar.lean`, line 191 | `prop:hodge-star-on-bases` | Tau Ceti |  |
+| `LinearMap.IsPositive.commute_sqrt` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean`, line 174 | `thm:square-root-of-a-positive-semidefinite-matrix` | Tau Ceti |  |
+| `LinearMap.IsPositive.ker_sqrt` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean`, line 117 | `thm:square-root-of-a-positive-semidefinite-matrix` | Tau Ceti |  |
+| `LinearMap.IsPositive.sqrt_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean`, line 154 | `thm:square-root-of-a-positive-semidefinite-matrix` | Tau Ceti |  |
+| `LinearMap.IsPositive.sqrt_isUnit_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean`, line 140 | `thm:square-root-of-a-positive-semidefinite-matrix` | Tau Ceti |  |
 | `LinearMap.IsSymm.sesqExteriorPower` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean`, line 185 | `prop:bilinear-form-on-exterior-powers` | Tau Ceti |  |
 | `LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean`, line 124 | `thm:classification-of-quadratic-forms` | Tau Ceti |  |
 | `LinearMap.IsSymmetric.sigPos_eq_finrank_pointSpectralSubspace` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean`, line 133 | `thm:classification-of-quadratic-forms` | Tau Ceti |  |
@@ -17863,8 +18059,10 @@ group.
 | `LinearMap.cbNorm_eq_opNorm_level` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Smith.lean`, line 155 | `thm:smith-completely-bounded` | Tau Ceti |  |
 | `LinearMap.cbNorm_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean`, line 163 | `prop:cb-norm` | Tau Ceti |  |
 | `LinearMap.cbNorm_smul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Basic.lean`, line 209 | `prop:cb-norm` | Tau Ceti |  |
+| `LinearMap.charpoly_dvd_charpoly_aeval_comp` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Aeval/Comp.lean`, line 73 | `prop:minimal-polynomial-endomorphism` | Tau Ceti |  |
 | `LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Quotient.lean`, line 111 | `prop:characteristic-polynomial` | Tau Ceti |  |
 | `LinearMap.charpoly_eq_prod_of_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean`, line 332 | `cor:trace-determinant-eigenvalues`, `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
+| `LinearMap.charpoly_tensorProduct_of_splits` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/TensorProduct.lean`, line 67 | `thm:eigenvalues-of-kronecker-products` | Tau Ceti |  |
 | `LinearMap.comap_torsion_of_injective` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Torsion/Basic.lean`, line 405 | `prop:properties-of-torsion-submodules` | Tau Ceti |  |
 | `LinearMap.completelyBounded.instCompleteSpace` | Tau Ceti | instance | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Maps.lean`, line 108 | `prop:cb-norm` | Tau Ceti |  |
 | `LinearMap.completelyBounded.toSpanSingletonLIE` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Isometry.lean`, line 210 | `ex:maps-from-scalars` | Tau Ceti |  |
@@ -17872,6 +18070,7 @@ group.
 | `LinearMap.continuous_of_derivation_of_nonUnitalJacobson_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/SeparatingIdeal/Derivation.lean`, line 121 | `thm:sakai-bounded` | Tau Ceti |  |
 | `LinearMap.continuous_uncurry_of_barrelledSpace` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Barrelled.lean`, line 106 | `thm:separately-continuous-multilinear` | Tau Ceti |  |
 | `LinearMap.det_eq_of_charpoly_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/Trace.lean`, line 75 | `cor:trace-determinant-eigenvalues` | Tau Ceti |  |
+| `LinearMap.det_tensorProductMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Determinant/TensorProduct.lean`, line 38 | `thm:determinant-and-rank-of-kronecker-products` | Tau Ceti |  |
 | `LinearMap.eq_sesqExteriorPower_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean`, line 139 | `prop:bilinear-form-on-exterior-powers` | Tau Ceti |  |
 | `LinearMap.eq_zero_of_derivation_of_nonUnitalJacobson_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Derivation/SingerWermer.lean`, line 126 | `thm:derivations-centre` | Tau Ceti |  |
 | `LinearMap.existsUnique_schwartzKernel_distribution_of_continuous` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 600 | `thm:schwartz-kernel` | Tau Ceti |  |
@@ -17929,6 +18128,10 @@ group.
 | `Matrix.GeneralLinearGroup.mem_connectedComponent_iff_det_mul_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/GeneralLinearGroup/Components.lean`, line 109 | `thm:deformation-of-oriented-bases` | Tau Ceti |  |
 | `Matrix.GeneralLinearGroup.natCard_connectedComponents_real` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/GeneralLinearGroup/Components.lean`, line 159 | `thm:deformation-of-oriented-bases` | Tau Ceti |  |
 | `Matrix.IdempotentEquivalent.isMurrayVonNeumannEquivalent` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/ProjectiveModule.lean`, line 73 | `thm:idempotents-projections` | Tau Ceti |  |
+| `Matrix.IsHermitian.posSemidef_iff_trace_nonneg_and_det_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PosSemidef/FinTwo.lean`, line 46 | `thm:sylvester-criterion` | Tau Ceti |  |
+| `Matrix.IsIrreducible.arborescenceSum_pos` | Tau Ceti | theorem | `TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean`, line 49 | `thm:stationary-distributions` | Tau Ceti |  |
+| `Matrix.IsIrreduciblyDiagDominant` | Tau Ceti | structure | `TauCeti/LinearAlgebra/Matrix/IrreduciblyDiagDominant.lean`, line 40 | `thm:weakly-diagonally-dominant-matrices` | Tau Ceti |  |
+| `Matrix.IsLowerTriangular.inv_apply_nonneg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MMatrix.lean`, line 71 | `thm:nonpositive-entries-off-the-diagonal` | Tau Ceti |  |
 | `Matrix.IsMurrayVonNeumannEquivalent` | Tau Ceti | structure | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 109 | `def:matrix-projections`, `def:mvn-equivalence` | Tau Ceti |  |
 | `Matrix.IsMurrayVonNeumannEquivalent.exists_path_fromBlocks` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 264 | `thm:paths-projections` | Tau Ceti |  |
 | `Matrix.IsMurrayVonNeumannEquivalent.fromBlocks` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 230 | `prop:matrix-projections-sum` | Tau Ceti |  |
@@ -17936,6 +18139,23 @@ group.
 | `Matrix.IsMurrayVonNeumannEquivalent.symm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 131 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Matrix.IsMurrayVonNeumannEquivalent.trans` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 144 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean`, line 360 | `thm:orthogonal-bases` | Tau Ceti |  |
+| `Matrix.IsTotallyUnimodular.exists_integral_isMaxOn` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/IntegralVertex.lean`, line 138 | `thm:hoffman-kruskal-theorem` | Tau Ceti |  |
+| `Matrix.IsTotallyUnimodular.integral_of_mem_extremePoints` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/IntegralVertex.lean`, line 99 | `thm:hoffman-kruskal-theorem` | Tau Ceti |  |
+| `Matrix.IsTotallyUnimodular.integral_of_mem_extremePoints_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/HoffmanKruskal.lean`, line 76 | `thm:hoffman-kruskal-theorem` | Tau Ceti |  |
+| `Matrix.IsTotallyUnimodular.signType_mul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 234 | `prop:operations-on-totally-unimodular-matrices` | Tau Ceti |  |
+| `Matrix.IsUpperTriangular.kronecker` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean`, line 68 | `thm:eigenvalues-of-kronecker-products` | Tau Ceti |  |
+| `Matrix.PosDef.map_ofReal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/OfReal.lean`, line 261 | `prop:rules-for-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.PosDef.map_re` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/OfReal.lean`, line 244 | `prop:rules-for-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.PosDef.mul_mul_conjTranspose_same_iff_vecMul_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PosDef/Rank.lean`, line 48 | `prop:rules-for-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.PosSemidef.det_le_prod_diag` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean`, line 412 | `thm:hadamard-determinant-inequality` | Tau Ceti |  |
+| `Matrix.PosSemidef.det_mul_prod_diag_le_det_hadamard` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PosSemidef/Oppenheim.lean`, line 87 | `thm:schur-product-theorem` | Tau Ceti |  |
+| `Matrix.PosSemidef.eq_zero_of_apply_self_eq_zero_left` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PosSemidef/Basic.lean`, line 96 | `prop:rules-for-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.PosSemidef.eq_zero_of_apply_self_eq_zero_right` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PosSemidef/Basic.lean`, line 105 | `prop:rules-for-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.PosSemidef.map_re` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/OfReal.lean`, line 310 | `prop:rules-for-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.PosSemidef.normSq_le` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PosSemidef/Basic.lean`, line 76 | `prop:rules-for-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.PosSemidef.range_toEuclideanLin_toBlocks₁₂_le` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PosSemidef/Block.lean`, line 71 | `thm:positive-semidefinite-block-matrices` | Tau Ceti |  |
+| `Matrix.PosSemidef.rank_sqrt` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/Sqrt.lean`, line 106 | `thm:square-root-of-a-positive-semidefinite-matrix` | Tau Ceti |  |
+| `Matrix.PosSemidef.schur_complement₁₁` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SchurComplement.lean`, line 140 | `thm:positive-semidefinite-block-matrices` | Tau Ceti |  |
 | `Matrix.ProjGenLinGroup.innerAut_bijective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/InnerAut.lean`, line 305 | `thm:skolem-noether` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 344 | `prop:hyperbolic-displacement` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.abs_trace_commutatorElement_sub_two_le` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 316 | `lem:displacement-traces` | Tau Ceti |  |
@@ -17948,37 +18168,80 @@ group.
 | `Matrix.UnitaryGroup.instPathConnectedSpace` | Tau Ceti | instance | `TauCeti/Analysis/Matrix/UnitaryGroup/Connected.lean`, line 106 | `ex:unitary-components` | Tau Ceti |  |
 | `Matrix.abs_sum_sum_mul_inner_le_eight_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/Grothendieck.lean`, line 174 | `thm:grothendieck-inequality` | Tau Ceti |  |
 | `Matrix.associated_invariant_factor_zero_gcd` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean`, line 814 | `ex:computation-of-smith-normal-forms` | Tau Ceti |  |
+| `Matrix.bijective_sylvesterMap_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean`, line 148 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
+| `Matrix.brauerSet_subset_iUnion_closedBall` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BrauerOvals.lean`, line 100 | `thm:gershgorin-circle-theorem` | Tau Ceti |  |
+| `Matrix.charpoly_kronecker_eq_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean`, line 149 | `thm:eigenvalues-of-kronecker-products` | Tau Ceti |  |
+| `Matrix.charpoly_kronecker_of_isUpperTriangular` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean`, line 82 | `thm:eigenvalues-of-kronecker-products` | Tau Ceti |  |
+| `Matrix.charpoly_kronecker_of_splits` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean`, line 93 | `thm:eigenvalues-of-kronecker-products` | Tau Ceti |  |
+| `Matrix.commute_circulant_single_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Circulant.lean`, line 136 | `prop:properties-of-circulant-matrices` | Tau Ceti |  |
+| `Matrix.commute_circulant_single_iff_of_zmultiples_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Circulant.lean`, line 120 | `prop:properties-of-circulant-matrices` | Tau Ceti |  |
 | `Matrix.compound_mul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Compound.lean`, line 169 | `prop:minors-exterior-power` | Tau Ceti |  |
+| `Matrix.det_gram_eq_prod_norm_sq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean`, line 276 | `thm:hadamard-determinant-inequality` | Tau Ceti |  |
+| `Matrix.det_ne_zero_of_isIrreduciblyDiagDominant` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/IrreduciblyDiagDominant.lean`, line 85 | `thm:weakly-diagonally-dominant-matrices` | Tau Ceti |  |
 | `Matrix.det_submatrix_mul_eq_sum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Plucker.lean`, line 257 | `prop:minors-exterior-power` | Tau Ceti |  |
 | `Matrix.diag_eq_zero_of_transpose_eq_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Alternating/Basic.lean`, line 92 | `prop:gram-matrix` | Tau Ceti |  |
+| `Matrix.disjoint_spectrum_of_bijective_sylvesterMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean`, line 115 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `Matrix.dvd_prod_of_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean`, line 130 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
 | `Matrix.eq_of_mul_mul_eq_diagonal_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean`, line 199 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Matrix.existsUnique_mul_sub_mul_eq_of_isAlgClosed` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Sylvester.lean`, line 92 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
+| `Matrix.existsUnique_mul_sub_mul_eq_of_isCoprime` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Sylvester.lean`, line 85 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `Matrix.exists_contDiff_det_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PositiveDeterminant.lean`, line 87 | `thm:deformation-of-oriented-bases` | Tau Ceti |  |
+| `Matrix.exists_eq_circulant_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Circulant.lean`, line 92 | `prop:properties-of-circulant-matrices` | Tau Ceti |  |
 | `Matrix.exists_gl_mul_eq_mul_of_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Conjugacy/Descent.lean`, line 51 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean`, line 60 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `Matrix.exists_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Diagonal.lean`, line 44 | `thm:smith-normal-form` | Tau Ceti |  |
+| `Matrix.exists_natCast_mulVec_eq_of_nonneg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/NonnegSolution.lean`, line 161 | `thm:hoffman-kruskal-theorem` | Tau Ceti |  |
 | `Matrix.exists_ne_zero_int_abs_sum_mul_le` | Tau Ceti | theorem | `TauCeti/NumberTheory/GeometryOfNumbers/LinearForms.lean`, line 50 | `thm:minkowski-linear-forms` | Tau Ceti |  |
 | `Matrix.exists_smith_normal_form_of_det_ne_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean`, line 685 | `thm:smith-normal-form` | Tau Ceti |  |
 | `Matrix.exists_smith_normal_form_of_preValuationRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Basic.lean`, line 124 | `thm:smith-normal-form` | Tau Ceti |  |
+| `Matrix.forall_reflTransGen_ne_and_pos_iff` | Tau Ceti | lemma | `TauCeti/LinearAlgebra/Matrix/Connected.lean`, line 53 | `prop:irreducible-matrix-partition` | Tau Ceti |  |
+| `Matrix.gram_mulVec_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rank.lean`, line 44 | `thm:characterisations-of-positive-definite-matrices` | Tau Ceti |  |
+| `Matrix.image2_sub_subset_spectrum_sylvesterMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean`, line 95 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `Matrix.isAlt_toBilin'_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BilinearForm.lean`, line 275 | `prop:gram-matrix` | Tau Ceti |  |
+| `Matrix.isIrreducibleGenerator_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Communication.lean`, line 102 | `prop:irreducible-matrix-partition` | Tau Ceti |  |
+| `Matrix.isIrreducible_iff_isIrreducibleGenerator` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Communication.lean`, line 256 | `prop:irreducible-matrix-partition` | Tau Ceti |  |
 | `Matrix.isMurrayVonNeumannEquivalent_fromBlocks_comm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 283 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Matrix.isMurrayVonNeumannEquivalent_iff_exists_isPartialIsometry` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 330 | `def:mvn-equivalence` | Tau Ceti |  |
 | `Matrix.isMurrayVonNeumannEquivalent_iff_exists_mem_unitary_mul_fromBlocks_mul_star` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 470 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Determinant/Skew.lean`, line 69 | `thm:alternating-bilinear-forms` | Tau Ceti |  |
+| `Matrix.isTotallyUnimodular_iff_forall_extremePoints` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Polyhedron/HoffmanKruskal.lean`, line 192 | `thm:hoffman-kruskal-theorem` | Tau Ceti |  |
+| `Matrix.isTotallyUnimodular_of_col_eq_indicator_ordConnected` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 211 | `thm:total-unimodularity-of-incidence-matrices` | Tau Ceti |  |
+| `Matrix.isTotallyUnimodular_of_col_eq_indicator_sub_indicator` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Determinant/TotallyUnimodular.lean`, line 150 | `thm:total-unimodularity-of-incidence-matrices` | Tau Ceti |  |
+| `Matrix.isUnit_mulLeft_sub_mulRight_of_isCoprime` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Sylvester.lean`, line 71 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `Matrix.killingForm_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Killing.lean`, line 48 | `ex:lie-semisimple-characteristic-p`, `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `Matrix.krausMap` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 82 | `thm:choi-matrix` | Tau Ceti |  |
 | `Matrix.krausMap_apply_eq_of_isometry` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 212 | `prop:kraus-maps` | Tau Ceti |  |
 | `Matrix.krausMap_unital_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 149 | `prop:kraus-maps` | Tau Ceti |  |
 | `Matrix.krausTraceDual_trace_preserving_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 186 | `prop:kraus-maps` | Tau Ceti |  |
 | `Matrix.krausTraceDual_trace_preserving_iff_unital` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 206 | `prop:kraus-maps` | Tau Ceti |  |
+| `Matrix.leadsTo_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Communication.lean`, line 99 | `prop:irreducible-matrix-partition` | Tau Ceti |  |
 | `Matrix.lie_single_lie_single_of_ne` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 81 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `Matrix.lie_single_single` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 43 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `Matrix.map_charpoly_kronecker` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Kronecker/Charpoly.lean`, line 114 | `thm:eigenvalues-of-kronecker-products` | Tau Ceti |  |
 | `Matrix.minorsIdeal_range_eq_span_det_submatrix` | Tau Ceti | theorem | `TauCeti/RingTheory/FittingIdeal/Matrix.lean`, line 62 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
 | `Matrix.mulVec_cross_mulVec_of_mem_orthogonalGroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 75 | `prop:hodge-star-in-dimensions-two-and-three` | Tau Ceti |  |
+| `Matrix.mulVec_dotProduct_mulVec_le_of_mem_doublyStochastic` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean`, line 109 | `prop:properties-of-stochastic-matrices` | Tau Ceti |  |
+| `Matrix.mul_permMatrixHom_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Permutation.lean`, line 75 | `prop:properties-of-permutation-matrices` | Tau Ceti |  |
 | `Matrix.natCard_quotient_range_mulVecLin_eq_natAbs_det` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/Int.lean`, line 153 | `thm:quotients-by-submodules-of-full-rank` | Tau Ceti |  |
+| `Matrix.norm_det_eq_prod_norm_toLp_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean`, line 394 | `thm:determinant-of-hadamard-matrices`, `thm:hadamard-determinant-inequality` | Tau Ceti |  |
+| `Matrix.norm_det_le_prod_norm_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean`, line 380 | `thm:determinant-of-hadamard-matrices`, `thm:hadamard-determinant-inequality` | Tau Ceti |  |
 | `Matrix.norm_sum_sum_mul_inner_le_sixteen_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/Grothendieck.lean`, line 212 | `thm:grothendieck-inequality` | Tau Ceti |  |
+| `Matrix.permMatrixHom_mul_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Permutation.lean`, line 62 | `prop:properties-of-permutation-matrices` | Tau Ceti |  |
+| `Matrix.permanent_eq_sum_powerset` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Permanent/Ryser.lean`, line 64 | `prop:rules-for-permanents` | Tau Ceti |  |
+| `Matrix.permanent_submatrix_equiv` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Permanent/Basic.lean`, line 30 | `prop:rules-for-permanents` | Tau Ceti |  |
+| `Matrix.permanent_succ_column` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Permanent/Basic.lean`, line 40 | `prop:rules-for-permanents` | Tau Ceti |  |
+| `Matrix.posDef_iff_forall_det_leadingMinor_pos` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PosDef/Sylvester.lean`, line 71 | `thm:sylvester-criterion` | Tau Ceti |  |
+| `Matrix.posSemidef_and_rank_le_iff_eq_conjTranspose_mul_self` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/GramFactorization.lean`, line 87 | `thm:characterisations-of-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.posSemidef_iff_eq_conjTranspose_mul_self` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/GramFactorization.lean`, line 58 | `thm:characterisations-of-positive-semidefinite-matrices` | Tau Ceti |  |
+| `Matrix.posSemidef_iff_exists_eq_gram` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/GramFactorization.lean`, line 105 | `thm:characterisations-of-positive-semidefinite-matrices` | Tau Ceti |  |
 | `Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean`, line 116 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Matrix.rank_gram` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rank.lean`, line 71 | `thm:characterisations-of-positive-definite-matrices` | Tau Ceti |  |
+| `Matrix.rank_hadamard_le` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Rank/Hadamard.lean`, line 50 | `prop:properties-of-hadamard-products` | Tau Ceti |  |
 | `Matrix.smith_normal_form_unique` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean`, line 735 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
+| `Matrix.spectrum_subset_brauerSet` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BrauerOvals.lean`, line 143 | `thm:gershgorin-circle-theorem` | Tau Ceti |  |
+| `Matrix.spectrum_sylvesterMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean`, line 128 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
+| `Matrix.sum_smul_permMatrix_mem_doublyStochastic` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean`, line 67 | `thm:birkhoff-von-neumann` | Tau Ceti |  |
+| `Matrix.sylvesterMap` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean`, line 73 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `Matrix.toEuclideanLinearIsometry` | Tau Ceti | def | `TauCeti/Analysis/Matrix/EuclideanLin.lean`, line 372 | `prop:matrices-of-isometries` | Tau Ceti |  |
 | `Matrix.trace_krausTraceDual_mul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Kraus.lean`, line 172 | `prop:kraus-maps` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
@@ -18053,12 +18316,14 @@ group.
 | `Module.DirectLimit.exists_lTensor_eq_of_lTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 185 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
 | `Module.DirectLimit.exists_lTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 162 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
 | `Module.DirectLimit.exists_rTensor_eq_of_rTensor_of_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Colimit/Module.lean`, line 194 | `thm:tensor-products-and-direct-limits` | Tau Ceti |  |
+| `Module.End.IsFinitelySemisimple.rootMultiplicity_charpoly` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean`, line 116 | `prop:decomposition-triangularisable` | Tau Ceti |  |
 | `Module.End.JordanChainBasis.exists_equiv_len_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 279 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.End.exists_basis_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Split.lean`, line 111 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `Module.End.exists_jordanChainBasis` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Basic.lean`, line 454 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.End.exists_linearEquiv_conj_eq_iff_jordanPartition_parts_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/JordanChain/Partition.lean`, line 163 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Split.lean`, line 79 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `Module.End.isCompl_ker_aeval_of_isCoprime` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/Aeval.lean`, line 159 | `prop:kernels-of-coprime-polynomials` | Tau Ceti |  |
+| `Module.End.mapsTo_genEigenspace_aeval_of_comm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Commute.lean`, line 45 | `prop:kernels-of-coprime-polynomials` | Tau Ceti |  |
 | `Module.End.minpoly_dvd_prod_X_sub_C_pow_of_iSup_maxGenEigenspace_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Minpoly.lean`, line 40 | `thm:triangularisable-endomorphisms` | Tau Ceti |  |
 | `Module.End.range_aeval_mul_eq_ker_aeval` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/Aeval.lean`, line 148 | `prop:kernels-of-coprime-polynomials` | Tau Ceti |  |
 | `Module.Finite.exists_injective_linearMap_pi_of_isTorsionFree` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/Localization.lean`, line 181 | `prop:finitely-generated-torsion-free-modules` | Tau Ceti |  |
@@ -18240,6 +18505,8 @@ group.
 | `PiTensorProduct.sum_neg_one_pow_card_smul_tprod_sum_compl` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Multilinear/Polarization.lean`, line 160 | `prop:polarisation-over-commutative-rings` | Tau Ceti |  |
 | `PointDerivation.congr_of_eventuallyEq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/DerivationBundle.lean`, line 215 | `prop:smooth-bump-functions`, `thm:tangent-vectors-derivations` | Tau Ceti |  |
 | `PointwiseConvergenceCLM.exists_finset_sum_eq` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/PointwiseConvergence.lean`, line 46 | `prop:wot-sot-functionals` | Tau Ceti |  |
+| `Polynomial.Monic.exists_countP_roots_mem_ball_eq_rootMultiplicity` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean`, line 228 | `thm:eigenvalues-in-separated-gershgorin-discs` | Tau Ceti |  |
+| `Polynomial.Monic.exists_rel_roots_norm_sub_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean`, line 243 | `thm:eigenvalues-in-separated-gershgorin-discs` | Tau Ceti |  |
 | `Polynomial.addGaussValuation` | Tau Ceti | def | `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`, line 54 | `thm:gauss-extension` | Tau Ceti |  |
 | `Polynomial.charpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 187 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.companion` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 102 | `thm:rational-canonical-form` | Tau Ceti |  |
@@ -18459,6 +18726,11 @@ group.
 | `Setoid.not_countablySeparated_quotient_of_isMeagre_or_mem_residual` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/GenericErgodicity.lean`, line 129 | `prop:generically-ergodic-not-smooth` | Tau Ceti |  |
 | `Setoid.silver_dichotomy` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 134 | `thm:silver` | Tau Ceti |  |
 | `Setoid.silver_dichotomy_standardBorel` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 146 | `thm:silver` | Tau Ceti |  |
+| `SimpleGraph.IsBipartite.isTotallyUnimodular_incMatrix` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean`, line 57 | `thm:total-unimodularity-of-incidence-matrices` | Tau Ceti |  |
+| `SimpleGraph.IsBipartiteWith.exists_isMatching_verts_superset_iff_forall_ncard_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Konig.lean`, line 233 | `cor:hall-matchings` | Tau Ceti |  |
+| `SimpleGraph.IsBipartiteWith.exists_isPerfectMatching_iff_ncard_eq_and_forall_ncard_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Konig.lean`, line 262 | `thm:frobenius-koenig-theorem` | Tau Ceti |  |
+| `SimpleGraph.Subgraph.IsMatching.ncard_le_ncard_biUnion_neighborSet` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean`, line 340 | `cor:hall-matchings` | Tau Ceti |  |
+| `SimpleGraph.isTotallyUnimodular_incMatrix_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean`, line 84 | `thm:total-unimodularity-of-incidence-matrices` | Tau Ceti |  |
 | `StarAlgHom.cstarMatrixConditionalExpectation` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Matrix.lean`, line 209 | `prop:trace-conditional-expectation` | Tau Ceti |  |
 | `StarAlgHom.cstarMatrixConditionalExpectation_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/ConditionalExpectation/Matrix.lean`, line 235 | `prop:trace-conditional-expectation` | Tau Ceti |  |
 | `StarAlgHom.exists_unitary_conj_iff_multiplicityMatrix_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Classification.lean`, line 608 | `thm:finite-dimensional` | Tau Ceti |  |
@@ -18591,6 +18863,7 @@ group.
 | `Submodule.discr_eq_cardQuot_sq_mul_discr` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Discriminant/OfIntegralBasis.lean`, line 178 | `prop:discriminant-index` | Tau Ceti |  |
 | `Submodule.exists_dual_eq_infDist` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 89 | `cor:distance-functional` | Tau Ceti |  |
 | `Submodule.exists_infDist_eq_dist_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/FiniteDimension/InfDist.lean`, line 40 | `lem:riesz-lemma` | Tau Ceti |  |
+| `Submodule.finrank_map₂_tensorProductMk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/TensorProduct.lean`, line 32 | `thm:determinant-and-rank-of-kronecker-products` | Tau Ceti |  |
 | `Submodule.free_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 56 | `thm:submodules-of-free-modules-over-pid` | Tau Ceti |  |
 | `Submodule.free_of_projective_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 124 | `cor:torsion-free-and-projective-modules-over-pid` | Tau Ceti |  |
 | `Submodule.isClosed_iff_isClosed_inter_closedBall_zero_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean`, line 284 | `thm:krein-smulian` | Tau Ceti |  |
@@ -19668,6 +19941,8 @@ group.
 | `TauCeti.Matrix.isSimpleModule_pi` | Tau Ceti | instance | `TauCeti/RingTheory/Semisimple/MatrixDivisionRing.lean`, line 214 | `prop:matrix-division-ring` | Tau Ceti |  |
 | `TauCeti.Matrix.linearEquivPi` | Tau Ceti | def | `TauCeti/RingTheory/Semisimple/MatrixDivisionRing.lean`, line 159 | `prop:matrix-division-ring` | Tau Ceti |  |
 | `TauCeti.Matrix.mulOppositeRingEquivEnd` | Tau Ceti | def | `TauCeti/RingTheory/Semisimple/MatrixDivisionRing.lean`, line 229 | `prop:matrix-division-ring` | Tau Ceti |  |
+| `TauCeti.Matrix.of_div_mulVec_monoidHom` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GroupMatrix.lean`, line 47 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
+| `TauCeti.Matrix.sum_mul_dvd_det_of_div` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GroupMatrix.lean`, line 59 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.MaxTensorProduct` | Tau Ceti | abbrev | `TauCeti/Analysis/CStarAlgebra/MaxTensor/Product.lean`, line 75 | `def:tensor-norms` | Tau Ceti |  |
 | `TauCeti.Mean` | Tau Ceti | structure | `TauCeti/GroupTheory/Amenable/Mean.lean`, line 80 | `def:mean` | Tau Ceti |  |
 | `TauCeti.Mean.IsLeftInvariant` | Tau Ceti | def | `TauCeti/GroupTheory/Amenable/Basic.lean`, line 103 | `def:amenable-discrete-group` | Tau Ceti |  |
@@ -20116,6 +20391,7 @@ group.
 | `TauCeti.RiemannianIsometry.symm` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean`, line 128 | `prop:local-isometry-properties`, `prop:riemannian-isometry-distance` | Tau Ceti |  |
 | `TauCeti.RiemannianIsometry.trans` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean`, line 198 | `prop:riemannian-isometry-distance` | Tau Ceti |  |
 | `TauCeti.Ring.coe_jacobson_mulOpposite` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/MulOpposite.lean`, line 85 | `cor:jacobson-radical` | Tau Ceti |  |
+| `TauCeti.Ring.jacobson_eq_bot_of_infinite_setOf_isMaximal` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/DimensionLEOne.lean`, line 36 | `ex:radicals` | Tau Ceti |  |
 | `TauCeti.Ring.mem_jacobson_iff_isUnit_one_add_mul_left` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/Basic.lean`, line 86 | `cor:jacobson-radical`, `lem:jacobson-radical` | Tau Ceti |  |
 | `TauCeti.Ring.mem_jacobson_iff_isUnit_one_add_mul_right` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/Basic.lean`, line 113 | `lem:jacobson-radical` | Tau Ceti |  |
 | `TauCeti.Ring.mem_jacobson_mulOpposite_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/MulOpposite.lean`, line 79 | `lem:nil-radical`, `thm:artinian-radical-nilpotent` | Tau Ceti |  |
@@ -20823,6 +21099,7 @@ group.
 | `TauCeti.card_weylGroup_of_hasCartanType_B_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean`, line 147 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.card_weylGroup_of_hasCartanType_G2` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean`, line 153 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.centralizerAlgEquivEnd` | Tau Ceti | def | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 250 | `thm:double-centraliser` | Tau Ceti |  |
+| `TauCeti.charpoly_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 154 | `prop:fourier-matrices-of-finite-abelian-groups`, `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.charpoly_lsmul_eq_minpoly_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/End/MulGenerator.lean`, line 131 | `thm:trace-norm-minimal-polynomial` | Tau Ceti |  |
 | `TauCeti.chartVolumeDensity` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Basic.lean`, line 59 | `def:riemannian-volume` | Tau Ceti |  |
 | `TauCeti.choiMatrix` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/Choi.lean`, line 39 | `thm:choi-matrix` | Tau Ceti |  |
@@ -20830,6 +21107,7 @@ group.
 | `TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean`, line 113 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.circleAverage_planarNewtonianKernel_sub_of_norm_sub_le_abs` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean`, line 122 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.circleRotationField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Circle.lean`, line 87 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
+| `TauCeti.circulant_eq_inv_dftMatrix_mul_diagonal_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 145 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.classifyingSpaceFundamentalGroupMulEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/ClassifyingSpace/EilenbergMacLane.lean`, line 67 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `TauCeti.closedAddSubgroupPadicIntSubmoduleOrderIso` | Tau Ceti | def | `TauCeti/NumberTheory/Padics/Module.lean`, line 155 | `thm:topology-of-p-adic-numbers` | Tau Ceti |  |
 | `TauCeti.closure_finite_support_eq_tendsto_cofinite` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Lp/VanishingAtInfinity.lean`, line 49 | `prop:lp-sum-finite-support`, `prop:product-normed-algebras` | Tau Ceti |  |
@@ -20854,6 +21132,7 @@ group.
 | `TauCeti.complexDixmierTrace_comp_comm` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 469 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.complexDixmierTrace_eq_zero_of_mem_traceClass` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 301 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.complexDixmierTrace_of_isPositive` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 220 | `thm:dixmier-trace` | Tau Ceti |  |
+| `TauCeti.conjTranspose_dftMatrix_mul_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 217 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.constantCompositum` | Tau Ceti | def | `TauCeti/FieldTheory/FunctionField/GeometricDegree.lean`, line 130 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.contDiffOn_one_of_hasDerivAt_single` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 279 | `thm:partial-derivatives` | Tau Ceti |  |
 | `TauCeti.contDiff_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 94 | `thm:newtonian-potential` | Tau Ceti |  |
@@ -20887,6 +21166,11 @@ group.
 | `TauCeti.derivedLength` | Tau Ceti | def | `TauCeti/GroupTheory/Solvable/DerivedLength.lean`, line 62 | `def:solvable-group` | Tau Ceti |  |
 | `TauCeti.derivedSeries_le_nilradical_of_isSolvable` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Solvable/Derived.lean`, line 118 | `cor:lie-derived-nilpotent` | Tau Ceti |  |
 | `TauCeti.derivedSeries_one_eq_top_of_isKilling` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Killing/Perfect.lean`, line 62 | `prop:semisimple-lie-ideals` | Tau Ceti |  |
+| `TauCeti.det_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 179 | `prop:fourier-matrices-of-finite-abelian-groups`, `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
+| `TauCeti.det_of_div_eq_prod` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GroupDeterminant.lean`, line 92 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
+| `TauCeti.det_of_div_ne_zero_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GroupDeterminant.lean`, line 130 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
+| `TauCeti.dftMatrix_mul_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 99 | `prop:fourier-matrices-of-finite-abelian-groups`, `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
+| `TauCeti.dftMatrix_mul_conjTranspose_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 225 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Subgradient/Image.lean`, line 295 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.differentiableOn_of_hasLaplace_re_gt` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Basic.lean`, line 564 | `thm:laplace-holomorphic` | Tau Ceti |  |
 | `TauCeti.differentiable_partialDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PartialDeriv.lean`, line 189 | `thm:cauchy-inequalities-polydisc` | Tau Ceti |  |
@@ -20912,6 +21196,7 @@ group.
 | `TauCeti.eqOn_closure_of_laplacian_eq_of_eqOn_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean`, line 269 | `cor:poisson-dirichlet-holder` | Tau Ceti |  |
 | `TauCeti.eqOn_closure_perronSolution_of_continuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 272 | `prop:perron-solution-properties`, `thm:dirichlet-problem-barriers` | Tau Ceti |  |
 | `TauCeti.eqOn_id_of_isFixedPt_of_isFixedPt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/FixedPoint.lean`, line 57 | `cor:disc-fixed-points` | Tau Ceti |  |
+| `TauCeti.eq_arborescenceSum_div_of_vecMul_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean`, line 64 | `thm:stationary-distributions` | Tau Ceti |  |
 | `TauCeti.eq_bot_or_eq_compactOperatorIdeal_or_eq_top_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Calkin.lean`, line 71 | `prop:calkin` | Tau Ceti |  |
 | `TauCeti.eq_frobeniusFixedSubfield_of_natCard` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 100 | `ex:frobenius-not-closed`, `thm:finite-field-subfields` | Tau Ceti |  |
 | `TauCeti.eq_inner_circleRotationField_smul` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Circle.lean`, line 143 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
@@ -20933,6 +21218,7 @@ group.
 | `TauCeti.existsUnique_eq_unitDiscStandardAutomorphismEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Parametrization.lean`, line 138 | `thm:disc-automorphisms`, `thm:poincare-disc-isometries` | Tau Ceti |  |
 | `TauCeti.existsUnique_localHomologyRestriction_eq_of_isCompact` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 383 | `lem:homology-compact-subset-manifold` | Tau Ceti |  |
 | `TauCeti.existsUnique_mem_orbit_inter_dominantChamber` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean`, line 241 | `thm:dominant-vectors` | Tau Ceti |  |
+| `TauCeti.existsUnique_mul_sub_mul_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Algebra/Sylvester.lean`, line 114 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `TauCeti.exists_algEquiv_pi_matrix` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Wedderburn.lean`, line 135 | `cor:group-algebra-closed` | Tau Ceti |  |
 | `TauCeti.exists_analyticOnNhd_eqOn_sdiff_setOf_forall_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/RiemannExtension.lean`, line 221 | `thm:riemann-extension-several-variables` | Tau Ceti |  |
 | `TauCeti.exists_analyticOnNhd_eqOn_sdiff_singleton` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Hartogs.lean`, line 328 | `cor:isolated-singularities-several-variables` | Tau Ceti |  |
@@ -20998,6 +21284,7 @@ group.
 | `TauCeti.exists_setLIntegral_exp_mul_norm_sub_setAverage_ball_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/JohnNirenberg.lean`, line 1034 | `lem:exponential-integrability` | Tau Ceti |  |
 | `TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean`, line 696 | `thm:finite-dimensional` | Tau Ceti |  |
 | `TauCeti.exists_strictMono_norm_sum_range_le_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Bases/WeaklyNull.lean`, line 108 | `thm:basic-sequences-exist` | Tau Ceti |  |
+| `TauCeti.exists_sub_eval_interpolate_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/InterpolationError.lean`, line 42 | `thm:interpolation-error` | Tau Ceti |  |
 | `TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/AubinLions/WholeSpace.lean`, line 193 | `thm:aubin-lions-whole-space` | Tau Ceti |  |
 | `TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 136 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_sum_smul_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Mazur.lean`, line 97 | `cor:weak-convex-combinations`, `thm:mazur` | Tau Ceti |  |
@@ -21169,6 +21456,7 @@ group.
 | `TauCeti.integral_toSphere_le_integral_toSphere_of_laplacian_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean`, line 498 | `thm:mean-value-property` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_lt_norm` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 126 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_norm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 141 | `prop:potential-sphere-ball` | Tau Ceti |  |
+| `TauCeti.inv_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 232 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.inv_smul_dirichletFace` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 129 | `prop:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.inversions` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Inversions/Basic.lean`, line 73 | `thm:weyl-group-length` | Tau Ceti |  |
 | `TauCeti.inversions_longestElement` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 205 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
@@ -21272,13 +21560,14 @@ group.
 | `TauCeti.isQuotientCoveringMap_classifyingSpaceProj` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/ClassifyingSpace/Basic.lean`, line 143 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `TauCeti.isQuotient_toNormedAddGroupHom_unitBallSummation` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Lp/Summation.lean`, line 415 | `cor:quotients-ell1-sums`, `thm:quotient-ell1` | Tau Ceti |  |
 | `TauCeti.isSemisimpleRing_of_forall_isMaximal_projective_quotient` | Tau Ceti | theorem | `TauCeti/RingTheory/SimpleModule/InjectiveProjective.lean`, line 54 | `thm:semisimple-ring` | Tau Ceti |  |
-| `TauCeti.isSemisimple_of_iSup_eigenspace_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean`, line 56 | `thm:diagonalisable-endomorphisms`, `thm:semisimple-endomorphisms` | Tau Ceti |  |
+| `TauCeti.isSemisimple_of_iSup_eigenspace_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean`, line 56 | `prop:decomposition-triangularisable`, `thm:diagonalisable-endomorphisms`, `thm:semisimple-endomorphisms` | Tau Ceti |  |
 | `TauCeti.isSolvable_upperTriangular` | Tau Ceti | instance | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 557 | `ex:triangular-lie-algebras` | Tau Ceti |  |
 | `TauCeti.isSquare_unitsMap_subtype_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/PowerSubgroup/Basic.lean`, line 198 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.isSquare_zpow_mul_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/Squares.lean`, line 365 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.isTorsionFreeKleinian_bianchiGamma` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Kleinian.lean`, line 37 | `cor:bianchi-congruence-kleinian` | Tau Ceti |  |
 | `TauCeti.isTracialState_groupVonNeumannTrace` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean`, line 534 | `def:group-von-neumann-algebra`, `thm:icc-factor` | Tau Ceti |  |
 | `TauCeti.isTwoUniformlySmooth_strongDual_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Uniform/TwoUniform.lean`, line 288 | `def:uniformly-smooth` | Tau Ceti |  |
+| `TauCeti.isUnit_circulant_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 184 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.isUnitary_phaseGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/PhaseGroup.lean`, line 373 | `ex:multiplication-group` | Tau Ceti |  |
 | `TauCeti.isVonNeumannRegularCategory_singleObj_mulOpposite_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/VonNeumannRegular.lean`, line 61 | `thm:regular-characterisations` | Tau Ceti |  |
 | `TauCeti.isZero_groupHomology_freeGroup` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/ClassifyingSpace/WedgeCircles.lean`, line 264 | `prop:homology-free-groups` | Tau Ceti |  |
@@ -21461,6 +21750,7 @@ group.
 | `TauCeti.orthogonalCircleCenter` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean`, line 189 | `thm:poincare-disc-lines` | Tau Ceti |  |
 | `TauCeti.orthogonalCircleRadius` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean`, line 202 | `thm:poincare-disc-lines` | Tau Ceti |  |
 | `TauCeti.padicTwoSquareClassRep` | Tau Ceti | def | `TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`, line 415 | `thm:squares-p-adic` | Tau Ceti |  |
+| `TauCeti.paleyGraph_isSRGWith` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Paley/Basic.lean`, line 275 | `thm:paley-construction-of-hadamard-matrices` | Tau Ceti |  |
 | `TauCeti.partialDeriv_comm` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PartialDeriv.lean`, line 195 | `thm:cauchy-inequalities-polydisc` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem` | Tau Ceti | def | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 220 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_eq_card_inversion` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 318 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
@@ -21496,6 +21786,7 @@ group.
 | `TauCeti.pseudoHyperbolicExpr_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Triangle.lean`, line 403 | `prop:pseudo-hyperbolic-distance` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicExpr_unitDiscStandardAutomorphismEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/Isometry.lean`, line 89 | `prop:pseudo-hyperbolic-distance`, `thm:schwarz-pick-equality` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicRadius` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean`, line 180 | `thm:poincare-disc-discs` | Tau Ceti |  |
+| `TauCeti.quadraticChar_sub_comm` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 147 | `thm:paley-construction-of-hadamard-matrices` | Tau Ceti |  |
 | `TauCeti.quadraticExpSum_one_eq_gaussSum` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean`, line 89 | `thm:quadratic-gauss-sum` | Tau Ceti |  |
 | `TauCeti.rademacherMoment_le_kahaneConst_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/RademacherSum/Kahane.lean`, line 291 | `lem:moment-comparison` | Tau Ceti |  |
 | `TauCeti.rademacherSecondMoment` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/RademacherSum/Basic.lean`, line 70 | `def:rademacher-type-cotype` | Tau Ceti |  |
@@ -21515,6 +21806,7 @@ group.
 | `TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul` | Tau Ceti | theorem | `TauCeti/RingTheory/KrullDimension/Integral.lean`, line 189 | `cor:integral-chains` | Tau Ceti |  |
 | `TauCeti.roomsAndPassages` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 111 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.rootsOfUnityMulEquivUnitsResidueField` | Tau Ceti | def | `TauCeti/RingTheory/Henselian/Teichmuller/Basic.lean`, line 82 | `thm:roots-of-unity-p-adic` | Tau Ceti |  |
+| `TauCeti.roots_charpoly_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 161 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.schattenGauge` | Tau Ceti | def | `TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean`, line 85 | `def:schatten-class` | Tau Ceti |  |
 | `TauCeti.schattenGauge_add_le` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean`, line 154 | `thm:schatten-classes` | Tau Ceti |  |
 | `TauCeti.schattenGauge_adjoint` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/Schatten/Invariance.lean`, line 133 | `thm:schatten-classes` | Tau Ceti |  |
@@ -21571,6 +21863,7 @@ group.
 | `TauCeti.spatialTensorLinearMap_injective` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/SpatialNorm.lean`, line 161 | `prop:tensor-operators-independent` | Tau Ceti |  |
 | `TauCeti.spatialTensorLinearMap_tmul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/SpatialNorm.lean`, line 120 | `prop:tensor-operators-independent` | Tau Ceti |  |
 | `TauCeti.spectralRadius_eq_gelfandRadius_toLp_inr` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/GelfandRadius.lean`, line 285 | `thm:spectral-radius-gelfand-radius` | Tau Ceti |  |
+| `TauCeti.spectrum_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 170 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.sphereTangentEquiv` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Basic.lean`, line 146 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
 | `TauCeti.spinAction` | Tau Ceti | def | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 256 | `cor:clifford-algebra-hyperbolic-ring` | Tau Ceti |  |
 | `TauCeti.spinAction_surjective` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Representation.lean`, line 111 | `cor:clifford-algebra-hyperbolic-ring` | Tau Ceti |  |
@@ -21579,6 +21872,7 @@ group.
 | `TauCeti.squareClass_padicTwoSquareClassRep_bijective` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`, line 435 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.stabilizer_eq_closure_wallReflections` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean`, line 195 | `thm:dominant-vectors` | Tau Ceti |  |
 | `TauCeti.stateSpace` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 83 | `def:pure-state`, `def:state` | Tau Ceti |  |
+| `TauCeti.stationary_iff_eq_arborescenceSum_div` | Tau Ceti | theorem | `TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean`, line 80 | `thm:stationary-distributions` | Tau Ceti |  |
 | `TauCeti.stereographic'_mem_maximalAtlas` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/Sphere.lean`, line 391 | `prop:sphere-smooth-structure` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangular` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 199 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangularIdeal` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 294 | `ex:linear-lie-algebras` | Tau Ceti |  |
@@ -21587,6 +21881,7 @@ group.
 | `TauCeti.subsingleton_tensorProduct_zmod_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZMod/TensorProduct.lean`, line 60 | `ex:tensor-products-of-cyclic-groups` | Tau Ceti |  |
 | `TauCeti.subsingleton_zmod_tensorProduct_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Module/ZMod/TensorProduct.lean`, line 45 | `ex:tensor-products-of-cyclic-groups` | Tau Ceti |  |
 | `TauCeti.sum_fderiv_chartFlux_eq_chartVolumeDensity_mul_divergence` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Divergence.lean`, line 171 | `prop:laplace-beltrami-properties` | Tau Ceti |  |
+| `TauCeti.sum_quadraticChar_add_mul_add` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 100 | `thm:paley-construction-of-hadamard-matrices` | Tau Ceti |  |
 | `TauCeti.sum_walshCoeff_mul_walsh` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/BooleanCube/Walsh.lean`, line 296 | `lem:noise-basic` | Tau Ceti |  |
 | `TauCeti.summable_norm_apply_of_forall_norm_sum_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/BoundedCoefficients.lean`, line 317 | `thm:bessaga-pelczynski-c0` | Tau Ceti |  |
 | `TauCeti.summable_of_forall_hasSum_strongDual_indicator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/OrliczPettis.lean`, line 207 | `thm:orlicz-pettis` | Tau Ceti |  |
@@ -21859,6 +22154,7 @@ group.
 | `Valuation.isNontrivial_comap_algebraMap` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NontrivialComap.lean`, line 51 | `thm:algebraic-extensions-of-valuations` | Tau Ceti |  |
 | `Valuation.linearIndependent_of_quotient_valueGroup` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/LinearIndependent.lean`, line 133 | `thm:ramification-residue-inequality` | Tau Ceti |  |
 | `Valuation.map_eq_one_of_pow_eq_one` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/Basic.lean`, line 109 | `prop:elementary-valuation-rules` | Tau Ceti |  |
+| `Valuation.map_mulVec_of_forall_lt_diag` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Valuation/Dominant.lean`, line 58 | `thm:strictly-diagonally-dominant-matrices` | Tau Ceti |  |
 | `Valuation.ramificationIdx` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/Ramification/Idx.lean`, line 57 | `def:ramification-index-residue-degree` | Tau Ceti |  |
 | `Valuation.ramificationIdx_def` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/Ramification/Idx.lean`, line 62 | `def:ramification-index-residue-degree` | Tau Ceti |  |
 | `Valuation.ramificationIdx_le_finrank` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/Ramification/Idx.lean`, line 179 | `thm:ramification-residue-inequality` | Tau Ceti |  |

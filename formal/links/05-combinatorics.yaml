@@ -229,13 +229,26 @@ cor:hall-relations:
     checked: 2026-12-23
 
 cor:hall-matchings:
-  - decl: [SimpleGraph.exists_isMatching_of_forall_ncard_le, SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le]
+  - decl: [SimpleGraph.exists_isMatching_of_forall_ncard_le,
+      SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le]
     match: partial
     note: >-
-      The declarations say that the conditions are sufficient. They compare the numbers of elements of
-      arbitrary sets of vertices through Set.ncard, which is 0 for infinite sets, so only finite sets
-      matter in the hypothesis. That the conditions are necessary is not stated.
-    checked: 2026-12-23
+      The declarations say that the conditions are sufficient. They compare the
+      numbers of elements of arbitrary sets of vertices through Set.ncard, which is
+      0 for infinite sets, so only finite sets matter in the hypothesis. That the
+      conditions are necessary is not among these declarations.
+    checked: 2026-12-27
+  - decl: [SimpleGraph.IsBipartiteWith.exists_isMatching_verts_superset_iff_forall_ncard_le,
+      SimpleGraph.Subgraph.IsMatching.ncard_le_ncard_biUnion_neighborSet]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), with both directions. By the second one, a set F
+      of vertices that a matching covers has at most as many elements as N(F), if
+      N(F) is finite. For a perfect matching this is the condition in (2) for every
+      finite F, so it is necessary. That it is sufficient is the second declaration
+      of Mathlib above.
+    checked: 2026-12-27
 
 # 05 The pigeonhole principle
 
@@ -3446,3 +3459,18 @@ thm:existence-of-ends:
       The last sentence: an infinite, connected, and locally finite graph has an end. In Mathlib the
       vertices form a type in the lowest universe.
     checked: 2026-12-24
+
+prop:irreducible-matrix-partition:
+  - decl: [Matrix.isIrreducible_iff_isIrreducibleGenerator, Matrix.isIrreducibleGenerator_iff,
+      Matrix.leadsTo_iff, Matrix.forall_reflTransGen_ne_and_pos_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The statement follows from two of the declarations, but none of them states
+      it by itself. By the first three, a nonnegative
+      matrix with at least two indices is irreducible if and only if for all i and j
+      there is a chain from i to j, possibly of length 0, whose steps a → b have a ≠
+      b and a positive entry (a, b). By the last one, this holds if and only if
+      there is no set K as on the page. The set of the indices can be infinite. The
+      entries are in a linearly ordered ring.
+    checked: 2026-12-27
