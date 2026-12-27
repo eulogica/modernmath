@@ -1701,3 +1701,434 @@ ex:pointwise-ergodic-theorem:
       averages of a continuous real function converge uniformly to its integral. The statements (1) and
       (3) are not among them.
     checked: 2026-12-27
+
+# Full shifts, subshifts, and subshifts of finite type (pages 43 and 44, 27 December 2026).
+
+# Links of batch C1 (pages 43-subshifts and 44-subshifts-of-finite-type), for formal/links/37-dynamical-systems.yaml.
+# Each declaration was read at Mathlib 9a422c5b and Tau Ceti f98bd9c3 against the statement on 27 December 2026.
+
+# 43-subshifts
+
+def:full-shift:
+  - decl: [SymbolicDynamics.FullShift.mulShift, SymbolicDynamics.FullShift.mulFullShift]
+    match: definition
+    note: >-
+      mulShift g x is the configuration h ↦ x (g * h), that is, σ_g x, for a monoid G. The attribute
+      to_additive derives from it the additive version h ↦ x (g + h), whose name is shift; for ℕ and ℤ
+      the map σ is shift 1. The second is the full shift as a subshift, whose carrier is the set of all
+      maps G → A.
+    checked: 2026-12-27
+
+prop:shift-maps:
+  - decl: [SymbolicDynamics.FullShift.mulShift_one, SymbolicDynamics.FullShift.mulShift_mul,
+      SymbolicDynamics.FullShift.continuous_mulShift]
+    match: same
+    note: >-
+      The first two are (1), and the third is (2). The attribute to_additive derives the additive
+      versions, for example for ℕ and ℤ.
+    checked: 2026-12-27
+
+prop:powers-of-shift-maps:
+  - decl: [SymbolicDynamics.FullShift.mulShift_iterate, SymbolicDynamics.FullShift.mulShiftEquiv,
+      SymbolicDynamics.FullShift.arrowAction_smul_eq_mulShift,
+      SymbolicDynamics.FullShift.preimage_mulShift_zpow_eq_of_preimage_mulShift_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last is (3). mulShiftEquiv g is mulShift g as a
+      bijection whose inverse is mulShift g⁻¹, and which is measurable in both directions for any
+      σ-algebra on A. The third says that mulShift g⁻¹ x is g • x for Mathlib's action arrowAction of a
+      group on the maps G → A, so that this formula defines an action. All but the third have additive
+      versions.
+    checked: 2026-12-27
+
+prop:injective-and-surjective-shift-maps:
+  - decl: [Function.surjective_comp_right_iff_injective, Function.injective_comp_right_iff_surjective]
+    match: general
+    note: >-
+      For any map f between two types and a type γ with two different elements, the map x ↦ x ∘ f on
+      the maps with values in γ is surjective if and only if f is injective, and it is injective if and
+      only if f is surjective. With f the map h ↦ g h of the monoid these are (1) and (2).
+    checked: 2026-12-27
+
+def:pattern:
+  - decl: [SymbolicDynamics.FullShift.Pattern, SymbolicDynamics.FullShift.cylinder,
+      SymbolicDynamics.FullShift.Pattern.mulOccursInAt, SymbolicDynamics.FullShift.mulForbidden]
+    match: definition
+    note: >-
+      A Pattern A G is a configuration together with a finite set, its support, outside of which the
+      configuration has the default value of A; so A has a chosen element. This is the same as a map on
+      the support. cylinder U x is the cylinder of the restriction of x to U. The other two are
+      occurrence at an element of the monoid, and the set X_P for a set P of patterns.
+    checked: 2026-12-27
+
+prop:occurrences-of-patterns:
+  - decl: [SymbolicDynamics.FullShift.isClosed_cylinder, SymbolicDynamics.FullShift.isOpen_cylinder,
+      SymbolicDynamics.FullShift.Pattern.mulOccursInAt_mulShift,
+      SymbolicDynamics.FullShift.mulOccursInAt_eq_cylinder]
+    match: same
+    note: >-
+      The first two are (1), the third is (2), and the last is (3), as an equation between the set of all x
+      in which p occurs at g and a cylinder. The alphabet has a chosen element there for (2) and (3), so
+      that only the trivial case of an empty alphabet is left out.
+    checked: 2026-12-27
+
+prop:occurrences-at-a-given-element:
+  - decl: [SymbolicDynamics.FullShift.isClosed_mulOccursInAt,
+      SymbolicDynamics.FullShift.isOpen_mulOccursInAt]
+    match: partial
+    note: >-
+      The set is closed for a T₁ space A, and it is open for a discrete A. Mathlib assumes that the monoid
+      is left cancellative, which is not needed.
+    checked: 2026-12-27
+
+prop:cylinders-form-a-base:
+  - decl: SymbolicDynamics.FullShift.isTopologicalBasis_cylinders
+    source: tauceti
+    match: same
+    note: >-
+      The sets cylinder U x for finite U and x : G → A form a basis of the topology, for a discrete
+      space A and any index type G.
+    checked: 2026-12-27
+
+def:subshift-over-monoid:
+  - decl: [SymbolicDynamics.FullShift.MulSubshift, SymbolicDynamics.FullShift.Subshift]
+    match: definition
+    note: >-
+      A structure that consists of a set of configurations, a proof that it is closed, and a proof that
+      every shift map sends it into itself. The second is the additive version. The empty set is allowed.
+    checked: 2026-12-27
+
+prop:invariant-sets-of-configurations:
+  - decl: SymbolicDynamics.FullShift.preimage_mulShift_zpow_eq_of_preimage_mulShift_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The additive version, for ℤ and the element 1, says that a set S with σ⁻¹(S) = S satisfies
+      σ_n⁻¹(S) = S for every integer n. This is one direction of (3). The other parts are not in it.
+    checked: 2026-12-27
+
+prop:operations-on-subshifts:
+  - decl: [SymbolicDynamics.FullShift.mulFullShift, Set.MapsTo.closure, closure_minimal]
+    match: partial
+    note: >-
+      The first says that the set of all configurations is a subshift, which is a part of (1). The others
+      are general facts of topology: a continuous map that sends S into itself sends the closure of S
+      into itself, and every closed set that contains S contains the closure of S. For the maps σ_g they
+      give the first claim of (3). The statements on intersections, unions, and orbits, and (4), are not
+      among them.
+    checked: 2026-12-27
+
+prop:topology-of-subshifts:
+  - decl: [Pi.compactSpace, IsClosed.isCompact,
+      TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable,
+      TopologicalSpace.secondCountableTopology_iInf,
+      TopologicalSpace.secondCountableTopology_induced, IsClosed.polishSpace,
+      standardBorel_of_polish]
+    match: general
+    note: >-
+      These are facts on all closed subsets of a product, and a subshift is closed by definition. The
+      first two are (1): a product of compact spaces is compact, and so is a closed subset of a compact
+      space. The others are (2). A Polish space is there a second countable completely metrizable space.
+      By the third a product of countably many completely metrizable spaces is completely metrizable. By
+      the next two it is second countable if the factors are, because the topology of the product is the
+      infimum of the topologies that the projections induce. By the last two a closed subset of a Polish
+      space is Polish, and a Polish space with its Borel σ-algebra is a standard Borel space.
+    checked: 2026-12-27
+
+prop:forbidden-patterns-define-subshifts:
+  - decl: [SymbolicDynamics.FullShift.MulSubshift.ofForbidden,
+      SymbolicDynamics.FullShift.isClosed_mulForbidden,
+      SymbolicDynamics.FullShift.Pattern.mapsTo_mulShift_mulForbidden]
+    match: partial
+    note: >-
+      The first is the subshift X_P, and its two proofs are the other declarations. Mathlib assumes that
+      the monoid is left cancellative for the closedness, which is not needed. The invariance is proved
+      for all monoids.
+    checked: 2026-12-27
+
+def:language-of-subshift:
+  - decl: [SymbolicDynamics.FullShift.LanguageOn, SymbolicDynamics.FullShift.MulSubshift.languageOn]
+    match: definition
+    note: >-
+      LanguageOn X U is the set L_U(X), where a restriction is a Pattern, that is, a configuration with
+      the default value outside of U. The second is the case of a subshift. The union L(X) of these sets
+      has no name.
+    checked: 2026-12-27
+  - decl: [TauCeti.wordsOf, TauCeti.languageCount]
+    source: tauceti
+    match: definition
+    note: >-
+      For a set F of one-sided sequences wordsOf F n is the set W_n(F), as a set of maps from Fin n, and
+      languageCount F n is the number of its elements (0 if the set is infinite). The words of a set of
+      two-sided sequences are those of the set of the restrictions of its elements to ℕ.
+    checked: 2026-12-27
+
+prop:rules-for-languages:
+  - decl: [SymbolicDynamics.FullShift.languageOn_mono, SymbolicDynamics.FullShift.languageOn_union,
+      SymbolicDynamics.FullShift.languageOn_inter_subset,
+      SymbolicDynamics.FullShift.finite_setOfPred_pattern_support_eq]
+    match: same
+    note: >-
+      The first three are (1), and the last is (2). The alphabet has a chosen element there, so that only
+      the trivial case of an empty alphabet is left out.
+    checked: 2026-12-27
+
+prop:number-of-patterns:
+  - decl: TauCeti.languageCount_mono
+    source: tauceti
+    match: partial
+    note: >-
+      The last statement, for one-sided sequences over a finite alphabet: the number of the words of
+      length n is monotone in n. For two-sided sequences one applies it to the restrictions to ℕ, which
+      have the same words. The statements on patterns with other supports, and the bound by the number
+      of all patterns, are not in it.
+    checked: 2026-12-27
+
+prop:reading-from-a-coordinate:
+  - decl: Pi.continuous_precomp'
+    match: partial
+    note: >-
+      The continuity: for any map φ of index sets the map x ↦ x ∘ φ between the products is continuous,
+      and for φ(n) = c + n this map is ρ_c.
+    checked: 2026-12-27
+  - decl: [TauCeti.restrictNat, TauCeti.semiconj_restrictNat]
+    source: tauceti
+    match: partial
+    note: >-
+      restrictNat c is the map ρ_c, and the second is the equation ρ_c ∘ σ = σ ∘ ρ_c.
+    checked: 2026-12-27
+
+prop:periodic-points-of-shift-maps:
+  - decl: [SymbolicDynamics.FullShift.isPeriodicPt_shift_iff,
+      SymbolicDynamics.FullShift.isPeriodicPt_shift_one_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the statement for a commutative monoid, written additively, which contains the
+      two-sided shift; Function.Periodic x c says that x(h + c) = x(h) for every h. The second is the
+      case of the one-sided shift. Monoids that are not commutative are not included; for them the
+      statement follows from Proposition~\ref{prop:powers-of-shift-maps}(1).
+    checked: 2026-12-27
+
+thm:periodic-sequences:
+  - decl: [SymbolicDynamics.FullShift.wordEquivPeriodicPair,
+      SymbolicDynamics.FullShift.coe_wordEquivPeriodicPair_apply,
+      SymbolicDynamics.FullShift.wordEquivPeriodicPair_symm_apply,
+      SymbolicDynamics.FullShift.finite_setOf_periodicPair_fst_lt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are (1) for the one-sided shift, for all n ≥ 1 together: a bijection from the words
+      of positive length onto the pairs of a number n > 0 and a periodic point of period n, its value,
+      which is the sequence with the term w(m mod n) at m, and its inverse, which reads the first n
+      letters. The last says that only finitely many of these pairs have n below a given bound if the
+      alphabet is finite. The two-sided shift, the number in (2), and (3) are not among them.
+    checked: 2026-12-27
+
+def:subshift-of-an-action:
+  - decl: arrowAction
+    match: definition
+    note: >-
+      The action of the group on the maps I → A by the formula of the definition, (γ • x)(i) = x(γ⁻¹ • i).
+    checked: 2026-12-27
+  - decl: TauCeti.Subshift
+    source: tauceti
+    match: definition
+    note: >-
+      Subshift Γ I S is the structure of the subshifts of the maps I → S for an action of a group Γ on
+      I. The condition of invariance is the one for the maps i ↦ ω(g⁻¹ • i).
+    checked: 2026-12-27
+
+prop:subshifts-of-actions:
+  - decl: [TauCeti.Subshift.coe_smul_eq_mulShift, TauCeti.Subshift.equivMulSubshift]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equation for γ · x, for the elements of any subshift, and so for all
+      configurations. The second is the bijection between the subshifts of Γ acting on itself and
+      Mathlib's subshifts over Γ. It does not change the set of configurations
+      (TauCeti.Subshift.toMulSubshift_carrier).
+    checked: 2026-12-27
+
+# 44-subshifts-of-finite-type
+
+def:topological-markov-shift:
+  - decl: [TauCeti.sftTransitionMatrix, TauCeti.sftOneSided, TauCeti.sftTwoSided,
+      TauCeti.sftAdmissibleWords]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti starts from a relation A : α → α → Bool on a type α, which may be empty. The first is its
+      matrix with the entries 0 and 1. The next two are the sets X_T⁺ and X_T. sftAdmissibleWords A n is
+      the finite set of the admissible words with n + 1 letters, for a finite alphabet.
+    checked: 2026-12-27
+
+prop:markov-shifts-are-subshifts:
+  - decl: [TauCeti.mapsTo_shift_sftOneSided, TauCeti.mapsTo_shift_sftTwoSided,
+      TauCeti.sftOneSided_true, TauCeti.sftTwoSided_true]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the invariance in (1): of X_T⁺ under σ, which is enough by
+      Proposition~\ref{prop:invariant-sets-of-configurations}(2), and of X_T under σ_n for every integer
+      n. The others are the last statement of (1). That the sets are closed, and (2), are not among them.
+    checked: 2026-12-27
+
+prop:admissible-words:
+  - decl: [TauCeti.admissible_of_mem_wordsOf_sftOneSided,
+      TauCeti.exists_mem_sftOneSided_of_admissible, TauCeti.mem_wordsOf_sftOneSided]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1). The others are the two statements of (2), where the hypothesis says that every
+      letter i has some j with A i j.
+    checked: 2026-12-27
+
+prop:halves-of-two-sided-sequences:
+  - decl: [TauCeti.restrictNat_mem_sftOneSided,
+      TauCeti.exists_mem_sftTwoSided_restrictNat_zero_eq_of_flip,
+      TauCeti.image_restrictNat_sftTwoSided]
+    source: tauceti
+    match: same
+    note: >-
+      In order (1), (2), and (3). The relation flip A belongs to the transposed matrix.
+    checked: 2026-12-27
+
+cor:words-of-two-sided-markov-shifts:
+  - decl: [TauCeti.exists_mem_sftOneSided_of_admissible,
+      TauCeti.exists_mem_sftTwoSided_restrictNat_eq, TauCeti.mem_wordsOf_sftOneSided,
+      TauCeti.image_restrictNat_sftTwoSided]
+    source: tauceti
+    match: partial
+    note: >-
+      The corollary is not stated, but it follows from these declarations. By the first an admissible word
+      begins a sequence y in X_T⁺, and by the second y = ρ_c(x) for some x in X_T; this is the last
+      statement. By the third the nonempty words of X_T⁺ are the admissible words, and by the last X_T⁺
+      is ρ₀(X_T), which has the same words as X_T.
+    checked: 2026-12-27
+
+lem:closing-a-cycle:
+  - decl: TauCeti.exists_mem_sftOneSided_of_cycle
+    source: tauceti
+    match: same
+    note: >-
+      The word is given by the first q + 1 terms of a sequence v.
+    checked: 2026-12-27
+
+prop:pruning:
+  - decl: [TauCeti.comp_castLE_mem_wordsOf_sftOneSided_of_admissible,
+      TauCeti.mem_wordsOf_image_restrictNat_sftTwoSided_of_admissible]
+    source: tauceti
+    match: same
+    note: >-
+      In order (1) and (2). The second says that the word in the middle is read from the coordinate 0 on
+      in an element of X_T. The hypothesis d ≥ 1 is not needed, because an admissible word has a letter.
+    checked: 2026-12-27
+
+prop:numbers-of-words-and-admissible-words:
+  - decl: [TauCeti.languageCount_sftOneSided_le, TauCeti.card_sftAdmissibleWords_le_mul_languageCount,
+      TauCeti.card_sftAdmissibleWords_le_mul_languageCount_sftTwoSided]
+    source: tauceti
+    match: same
+    note: >-
+      The three inequalities in order. In the last one the words of X_T are read from the coordinate 0 on,
+      as words of the set of the restrictions of its elements to ℕ.
+    checked: 2026-12-27
+
+thm:nonempty-markov-shifts:
+  - decl: [TauCeti.restrictNat_mem_sftOneSided, TauCeti.admissible_of_mem_wordsOf_sftOneSided,
+      TauCeti.comp_castLE_mem_wordsOf_sftOneSided_of_admissible,
+      TauCeti.mem_wordsOf_image_restrictNat_sftTwoSided_of_admissible,
+      TauCeti.exists_mem_sftOneSided_of_cycle]
+    source: tauceti
+    match: partial
+    note: >-
+      The first gives that (a) implies (b). By the second, for n = d, (b) implies (c), and by the third,
+      for n = 0, (c) implies (b). The fourth, for n = 0, gives an element of X_T if there is an admissible
+      word with 2d + 1 letters, and so (b) implies (a), again by the second. The last gives that (d)
+      implies (b). That the other conditions imply (d), and the conditions (e) and (f), are not among
+      them.
+    checked: 2026-12-27
+
+prop:admissible-words-with-given-ends:
+  - decl: Matrix.pow_succ_apply_eq_sum_prod
+    source: tauceti
+    match: partial
+    note: >-
+      For n ≥ 1 and any square matrix over a commutative semiring, the entry of the n-th power at (a, b)
+      is the sum, over the words a₁…aₙ₋₁, of the products of the entries at (a₀, a₁), …, (aₙ₋₁, aₙ), where
+      a₀ = a and aₙ = b. If the entries are 0 and 1, then such a product is 1 for an admissible word and 0
+      otherwise. The case n = 0, in which the power is the identity matrix, is not in it.
+    checked: 2026-12-27
+
+cor:admissible-words-with-equal-ends:
+  - decl: Matrix.trace_pow_eq_sum_prod
+    source: tauceti
+    match: general
+    note: >-
+      For n ≥ 1 and any square matrix over a commutative semiring, the trace of the n-th power is the sum,
+      over all words a₀…aₙ₋₁, of the products of the entries at (a₀, a₁), …, (aₙ₋₁, a₀). If the entries are
+      0 and 1, then such a product is 1 if the word a₀…aₙ₋₁a₀ is admissible, and it is 0 otherwise. So the
+      sum, in ℕ, is the number of these words.
+    checked: 2026-12-27
+
+cor:number-of-admissible-words:
+  - decl: TauCeti.card_sftAdmissibleWords
+    source: tauceti
+    match: same
+    note: >-
+      The number is the image in a commutative semiring R, for example in ℕ, and the sum of the entries
+      of the power is written as the sum of the entries of its product with the vector of ones.
+    checked: 2026-12-27
+
+def:dynamical-zeta-function:
+  - decl: [TauCeti.NovikovSeries.orbitZeta, TauCeti.NovikovSeries.hasSum_single_div_orbitLog]
+    source: tauceti
+    match: related
+    note: >-
+      orbitZeta is defined for a family of exponents γ, one for each periodic orbit, and of signs, as the
+      exponential of the sum of the terms (sign/k)·e^(kγ) over all orbits and all k ≥ 1. The second
+      declaration rewrites this sum as a sum over all pairs of a number n ≥ 1 and a periodic point of
+      period n of a map f. If γ is the least period of the orbit, in ℤ, and if all signs are 1, then this
+      is the sum of |Per_n(f)| zⁿ/n with z = e¹, and orbitZeta is the zeta function of f.
+    checked: 2026-12-27
+
+lem:traces-of-powers-and-determinant:
+  - decl: Matrix.subst_exp_eq_inv_charpolyRev
+    source: tauceti
+    match: same
+    note: >-
+      For a square matrix T over a field that is a ℚ-algebra, that is, over a field of characteristic 0,
+      the series exp(∑ tr(Tⁿ) zⁿ/n) is the inverse of det(1 − zT), which is charpolyRev T. The series in
+      the exponent has the constant term 0.
+    checked: 2026-12-27
+  - decl: Matrix.subst_exp_mul_charpolyRev
+    source: tauceti
+    match: general
+    note: >-
+      The equation in the form of the lemma, for a square matrix over any commutative ℚ-algebra.
+    checked: 2026-12-27
+
+thm:zeta-function-of-markov-shifts:
+  - decl: TauCeti.NovikovSeries.hasSum_single_div_neg_zsmul_log_one_sub
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim, for the one-sided shift over an alphabet with d letters, in the form of a logarithm.
+      If all letters have the exponent 1 in ℤ and the weight 1, and if c = 1, then the terms zⁿ/n with
+      z = e¹, for all pairs of a number n ≥ 1 and a periodic point of period n, add up to −log(1 − dz).
+      Other matrices, and two-sided sequences, are not in it.
+    checked: 2026-12-27
+
+ex:markov-shifts:
+  - decl: [TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_goldenMean,
+      TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_deadEnd,
+      TauCeti.FiniteTypeEntropyExamples.sftOneSided_deadEnd]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the matrix in (1) belongs to the relation "i = 0 or j = 0", and the second that
+      the matrix in (3) belongs to the relation "i = 0". The third is the statement of (3) on the
+      one-sided shift. The other claims are not among them.
+    checked: 2026-12-27

@@ -8681,6 +8681,14 @@
    "start": 103,
    "kind": "theorem"
   },
+  "Matrix.pow_succ_apply_eq_sum_prod": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Trace.Pow",
+   "line": 61,
+   "end": 73,
+   "start": 58,
+   "kind": "theorem"
+  },
   "Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal": {
    "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.InvariantFactor",
@@ -8729,6 +8737,22 @@
    "start": 125,
    "kind": "theorem"
   },
+  "Matrix.subst_exp_eq_inv_charpolyRev": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta",
+   "line": 135,
+   "end": 138,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "Matrix.subst_exp_mul_charpolyRev": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta",
+   "line": 123,
+   "end": 131,
+   "start": 121,
+   "kind": "theorem"
+  },
   "Matrix.sum_smul_permMatrix_mem_doublyStochastic": {
    "file": "TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean",
    "module": "TauCeti.Analysis.Convex.DoublyStochasticMatrix",
@@ -8759,6 +8783,14 @@
    "line": 172,
    "end": 181,
    "start": 171,
+   "kind": "theorem"
+  },
+  "Matrix.trace_pow_eq_sum_prod": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Trace.Pow",
+   "line": 79,
+   "end": 84,
+   "start": 75,
    "kind": "theorem"
   },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
@@ -14060,6 +14092,94 @@
    "start": 118,
    "kind": "theorem"
   },
+  "SymbolicDynamics.FullShift.arrowAction_smul_eq_mulShift": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 168,
+   "end": 171,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.coe_wordEquivPeriodicPair_apply": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 114,
+   "end": 117,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.finite_setOf_periodicPair_fst_lt": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 135,
+   "end": 143,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.isPeriodicPt_shift_iff": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 82,
+   "end": 85,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.isPeriodicPt_shift_one_iff": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 89,
+   "end": 91,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.isTopologicalBasis_cylinders": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Basic",
+   "line": 46,
+   "end": 55,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.mulShiftEquiv": {
+   "file": "TauCeti/MeasureTheory/Constructions/FullShift/Shift.lean",
+   "module": "TauCeti.MeasureTheory.Constructions.FullShift.Shift",
+   "line": 96,
+   "end": 106,
+   "start": 92,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.mulShift_iterate": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 64,
+   "end": 67,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.preimage_mulShift_zpow_eq_of_preimage_mulShift_eq": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 153,
+   "end": 164,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "SymbolicDynamics.FullShift.wordEquivPeriodicPair": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 97,
+   "end": 109,
+   "start": 93,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.wordEquivPeriodicPair_symm_apply": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Shift",
+   "line": 128,
+   "end": 131,
+   "start": 125,
+   "kind": "theorem"
+  },
   "SymmetricAlgebra.ker_map_of_surjective": {
    "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/Functoriality.lean",
    "module": "TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality",
@@ -16650,6 +16770,30 @@
    "line": 192,
    "end": 196,
    "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteTypeEntropyExamples.sftOneSided_deadEnd": {
+   "file": "TauCeti/Examples/Dynamics/Entropy/FiniteType.lean",
+   "module": "TauCeti.Examples.Dynamics.Entropy.FiniteType",
+   "line": 84,
+   "end": 86,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_deadEnd": {
+   "file": "TauCeti/Examples/Dynamics/Entropy/FiniteType.lean",
+   "module": "TauCeti.Examples.Dynamics.Entropy.FiniteType",
+   "line": 89,
+   "end": 91,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_goldenMean": {
+   "file": "TauCeti/Examples/Dynamics/Entropy/FiniteType.lean",
+   "module": "TauCeti.Examples.Dynamics.Entropy.FiniteType",
+   "line": 46,
+   "end": 48,
+   "start": 45,
    "kind": "theorem"
   },
   "TauCeti.FinitelyRepresentable": {
@@ -22876,6 +23020,30 @@
    "start": 40,
    "kind": "theorem"
   },
+  "TauCeti.NovikovSeries.hasSum_single_div_neg_zsmul_log_one_sub": {
+   "file": "TauCeti/RingTheory/NovikovSeries/OrbitZeta/ReturnWord.lean",
+   "module": "TauCeti.RingTheory.NovikovSeries.OrbitZeta.ReturnWord",
+   "line": 188,
+   "end": 215,
+   "start": 183,
+   "kind": "theorem"
+  },
+  "TauCeti.NovikovSeries.hasSum_single_div_orbitLog": {
+   "file": "TauCeti/RingTheory/NovikovSeries/OrbitZeta/FixedPoint.lean",
+   "module": "TauCeti.RingTheory.NovikovSeries.OrbitZeta.FixedPoint",
+   "line": 62,
+   "end": 81,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "TauCeti.NovikovSeries.orbitZeta": {
+   "file": "TauCeti/RingTheory/NovikovSeries/OrbitZeta/Basic.lean",
+   "module": "TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic",
+   "line": 140,
+   "end": 142,
+   "start": 138,
+   "kind": "def"
+  },
   "TauCeti.NuclearOperator.quotKerEquiv": {
    "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Nuclear",
@@ -27428,6 +27596,30 @@
    "start": 186,
    "kind": "theorem"
   },
+  "TauCeti.Subshift": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Subshift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Subshift",
+   "line": 54,
+   "end": 60,
+   "start": 50,
+   "kind": "structure"
+  },
+  "TauCeti.Subshift.coe_smul_eq_mulShift": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/MulSubshift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.MulSubshift",
+   "line": 42,
+   "end": 44,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "TauCeti.Subshift.equivMulSubshift": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/MulSubshift.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.MulSubshift",
+   "line": 93,
+   "end": 97,
+   "start": 90,
+   "kind": "def"
+  },
   "TauCeti.Supernatural.ofNat_le_supernaturalOfSizes": {
    "file": "TauCeti/Analysis/CStarAlgebra/UHF/Supernatural.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.UHF.Supernatural",
@@ -31404,6 +31596,14 @@
    "start": 152,
    "kind": "theorem"
   },
+  "TauCeti.admissible_of_mem_wordsOf_sftOneSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 181,
+   "end": 186,
+   "start": 180,
+   "kind": "theorem"
+  },
   "TauCeti.ae_eq_of_separating_tests": {
    "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
    "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
@@ -31876,6 +32076,30 @@
    "start": 160,
    "kind": "theorem"
   },
+  "TauCeti.card_sftAdmissibleWords": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 265,
+   "end": 270,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "TauCeti.card_sftAdmissibleWords_le_mul_languageCount": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 309,
+   "end": 315,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "TauCeti.card_sftAdmissibleWords_le_mul_languageCount_sftTwoSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 178,
+   "end": 184,
+   "start": 174,
+   "kind": "theorem"
+  },
   "TauCeti.card_squareClasses_of_isUnit": {
    "file": "TauCeti/NumberTheory/LocalField/PowerSubgroup/Basic.lean",
    "module": "TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic",
@@ -32098,6 +32322,14 @@
    "line": 312,
    "end": 325,
    "start": 308,
+   "kind": "theorem"
+  },
+  "TauCeti.comp_castLE_mem_wordsOf_sftOneSided_of_admissible": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 227,
+   "end": 245,
+   "start": 224,
    "kind": "theorem"
   },
   "TauCeti.compactOperatorIdeal_ne_bot": {
@@ -33314,6 +33546,38 @@
    "line": 684,
    "end": 692,
    "start": 679,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_mem_sftOneSided_of_admissible": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 160,
+   "end": 178,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_mem_sftOneSided_of_cycle": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 198,
+   "end": 222,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_mem_sftTwoSided_restrictNat_eq": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 117,
+   "end": 127,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_mem_sftTwoSided_restrictNat_zero_eq_of_flip": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 98,
+   "end": 113,
+   "start": 95,
    "kind": "theorem"
   },
   "TauCeti.exists_mem_stateSpace_norm_apply_eq_norm_of_isStarNormal": {
@@ -34613,6 +34877,14 @@
    "line": 287,
    "end": 290,
    "start": 286,
+   "kind": "theorem"
+  },
+  "TauCeti.image_restrictNat_sftTwoSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 131,
+   "end": 135,
+   "start": 129,
    "kind": "theorem"
   },
   "TauCeti.index_toeplitz_toLp": {
@@ -35943,6 +36215,30 @@
    "start": 328,
    "kind": "theorem"
   },
+  "TauCeti.languageCount": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Language",
+   "line": 46,
+   "end": 47,
+   "start": 45,
+   "kind": "def"
+  },
+  "TauCeti.languageCount_mono": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Language",
+   "line": 56,
+   "end": 62,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "TauCeti.languageCount_sftOneSided_le": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 273,
+   "end": 277,
+   "start": 272,
+   "kind": "theorem"
+  },
   "TauCeti.laplaceTransform": {
    "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
    "module": "TauCeti.Analysis.CompletelyMonotone.Laplace.Representation",
@@ -36223,6 +36519,22 @@
    "start": 84,
    "kind": "theorem"
   },
+  "TauCeti.mapsTo_shift_sftOneSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 151,
+   "end": 156,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.mapsTo_shift_sftTwoSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 83,
+   "end": 88,
+   "start": 82,
+   "kind": "theorem"
+  },
   "TauCeti.matsumoto": {
    "file": "TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
    "module": "TauCeti.GroupTheory.Coxeter.Matsumoto",
@@ -36453,6 +36765,22 @@
    "line": 124,
    "end": 127,
    "start": 123,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_wordsOf_image_restrictNat_sftTwoSided_of_admissible": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 146,
+   "end": 172,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_wordsOf_sftOneSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 190,
+   "end": 194,
+   "start": 188,
    "kind": "theorem"
   },
   "TauCeti.metricProj": {
@@ -37639,6 +37967,22 @@
    "start": 491,
    "kind": "def"
   },
+  "TauCeti.restrictNat": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Basic",
+   "line": 99,
+   "end": 99,
+   "start": 97,
+   "kind": "def"
+  },
+  "TauCeti.restrictNat_mem_sftOneSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 91,
+   "end": 93,
+   "start": 90,
+   "kind": "theorem"
+  },
   "TauCeti.riemannZeta_eq_one_add_inv_sub_integral_fract": {
    "file": "TauCeti/NumberTheory/LSeries/RiemannZeta/EulerMaclaurin.lean",
    "module": "TauCeti.NumberTheory.LSeries.RiemannZeta.EulerMaclaurin",
@@ -37847,6 +38191,14 @@
    "start": 90,
    "kind": "theorem"
   },
+  "TauCeti.semiconj_restrictNat": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Basic",
+   "line": 106,
+   "end": 112,
+   "start": 105,
+   "kind": "theorem"
+  },
   "TauCeti.sep_ball_hyperbolicDist_eq_eq_sphere": {
    "file": "TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Poincare.Ball",
@@ -37933,6 +38285,54 @@
    "line": 104,
    "end": 136,
    "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.sftAdmissibleWords": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 255,
+   "end": 256,
+   "start": 253,
+   "kind": "def"
+  },
+  "TauCeti.sftOneSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 118,
+   "end": 119,
+   "start": 116,
+   "kind": "def"
+  },
+  "TauCeti.sftOneSided_true": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 146,
+   "end": 148,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "TauCeti.sftTransitionMatrix": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
+   "line": 85,
+   "end": 86,
+   "start": 83,
+   "kind": "def"
+  },
+  "TauCeti.sftTwoSided": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 62,
+   "end": 63,
+   "start": 60,
+   "kind": "def"
+  },
+  "TauCeti.sftTwoSided_true": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided",
+   "line": 78,
+   "end": 80,
+   "start": 76,
    "kind": "theorem"
   },
   "TauCeti.simultaneous_dirichlet": {
@@ -38966,6 +39366,14 @@
    "end": 150,
    "start": 137,
    "kind": "theorem"
+  },
+  "TauCeti.wordsOf": {
+   "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
+   "module": "TauCeti.Dynamics.SymbolicDynamics.Language",
+   "line": 37,
+   "end": 38,
+   "start": 36,
+   "kind": "def"
   },
   "TauCeti.zero_mem_closure_toWeakSpace_setOf_norm_eq": {
    "file": "TauCeti/Analysis/Normed/Module/WeakSpace/Sphere.lean",

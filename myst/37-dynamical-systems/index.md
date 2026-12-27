@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
@@ -9,7 +9,7 @@ This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat measure-preserving,
 conservative, and ergodic maps, the ergodic theorems, and the classification of measure-preserving
 actions, in the sub-area 37Axx Ergodic theory, and, in the sub-area 37Bxx Topological dynamics, the limit sets of maps and flows, the topological dynamics of topological
-groups, with an emphasis on universal minimal flows, and the topological entropy
+groups, with an emphasis on universal minimal flows, subshifts, and the topological entropy
 of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, flows and
 semiflows and the fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
@@ -52,10 +52,11 @@ groups of [zero-dimensional spaces](#sec-zero-dim) and of
 operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue),
 [groups of continuous maps](#sec-maps-transformations),
 [automorphism groups of C\*-algebras](#sec-operator-algebras), and
-[inductive limits of compact Lie groups](#sec-inductive-limits), and closes
-with the Borel complexity of
-[topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
-[the topological entropy of maps of uniform spaces](#sec-topological-entropy), followed by the universal minimal
+[inductive limits of compact Lie groups](#sec-inductive-limits). The next pages are on symbolic
+dynamics: [full shifts and subshifts](#sec-subshifts),
+[subshifts of finite type](#sec-subshifts-of-finite-type) with the numbers of their periodic points,
+and the Borel complexity of [topological conjugacy of subshifts](#sec-subshift-conjugacy). They are followed by
+[the topological entropy of maps of uniform spaces](#sec-topological-entropy), and by the universal minimal
 flows of [groups of measurable maps and of measure-space transformations](#sec-measurable-umf)
 and of [wreath products](#sec-wreath-umf).
 Three more pages treat the
@@ -86,7 +87,7 @@ area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#s
 [Algebraic topology](#sec-about-algebraic-topology).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, and
+except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, on full shifts and subshifts, and
 on fixed points and periodic points, which say so. A flow is a continuous action of a topological
 group on a compact space ({prf:ref}`def-flow`); on the pages about flows and semiflows and about
 omega-limit sets it is, more generally, a continuous action of a topological monoid of times

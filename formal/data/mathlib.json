@@ -34867,6 +34867,14 @@
    "start": 56,
    "kind": "theorem"
   },
+  "Function.injective_comp_right_iff_surjective": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 311,
+   "end": 318,
+   "start": 311,
+   "kind": "theorem"
+  },
   "Function.injective_iff_iterate_factorial_card_eq_id": {
    "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
@@ -35330,6 +35338,14 @@
    "end": 181,
    "start": 179,
    "kind": "def"
+  },
+  "Function.surjective_comp_right_iff_injective": {
+   "file": "Mathlib/Logic/Function/Basic.lean",
+   "module": "Mathlib.Logic.Function.Basic",
+   "line": 940,
+   "end": 951,
+   "start": 940,
+   "kind": "theorem"
   },
   "FundamentalGroup": {
    "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
@@ -86855,6 +86871,14 @@
    "start": 108,
    "kind": "instance"
   },
+  "Pi.continuous_precomp'": {
+   "file": "Mathlib/Topology/Constructions.lean",
+   "module": "Mathlib.Topology.Constructions",
+   "line": 861,
+   "end": 863,
+   "start": 861,
+   "kind": "theorem"
+  },
   "Pi.exists_compact_superset_iff": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -107234,6 +107258,214 @@
    "start": 864,
    "kind": "def"
   },
+  "SymbolicDynamics.FullShift.LanguageOn": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 621,
+   "end": 622,
+   "start": 617,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.MulSubshift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 253,
+   "end": 259,
+   "start": 245,
+   "kind": "structure"
+  },
+  "SymbolicDynamics.FullShift.MulSubshift.languageOn": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 649,
+   "end": 651,
+   "start": 648,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.MulSubshift.ofForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 575,
+   "end": 578,
+   "start": 555,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.Pattern": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 289,
+   "end": 295,
+   "start": 277,
+   "kind": "structure"
+  },
+  "SymbolicDynamics.FullShift.Pattern.mapsTo_mulShift_mulForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 457,
+   "end": 464,
+   "start": 448,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.Pattern.mulOccursInAt": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 321,
+   "end": 322,
+   "start": 301,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.Pattern.mulOccursInAt_mulShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 443,
+   "end": 446,
+   "start": 432,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.Subshift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 233,
+   "end": 239,
+   "start": 227,
+   "kind": "structure"
+  },
+  "SymbolicDynamics.FullShift.continuous_mulShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 171,
+   "end": 175,
+   "start": 168,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 198,
+   "end": 199,
+   "start": 185,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.finite_setOfPred_pattern_support_eq": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 588,
+   "end": 612,
+   "start": 587,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isClosed_cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 219,
+   "end": 221,
+   "start": 218,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isClosed_mulForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 534,
+   "end": 547,
+   "start": 523,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isClosed_mulOccursInAt": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 551,
+   "end": 553,
+   "start": 549,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isOpen_cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 214,
+   "end": 216,
+   "start": 213,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.isOpen_mulOccursInAt": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 519,
+   "end": 521,
+   "start": 517,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.languageOn_inter_subset": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 643,
+   "end": 646,
+   "start": 640,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.languageOn_mono": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 626,
+   "end": 630,
+   "start": 624,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.languageOn_union": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 634,
+   "end": 638,
+   "start": 632,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.mulForbidden": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 341,
+   "end": 342,
+   "start": 324,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.mulFullShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 272,
+   "end": 275,
+   "start": 263,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.mulOccursInAt_eq_cylinder": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 491,
+   "end": 507,
+   "start": 469,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.mulShift": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 150,
+   "end": 151,
+   "start": 122,
+   "kind": "def"
+  },
+  "SymbolicDynamics.FullShift.mulShift_mul": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 162,
+   "end": 164,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "SymbolicDynamics.FullShift.mulShift_one": {
+   "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+   "module": "Mathlib.Dynamics.SymbolicDynamics.Basic",
+   "line": 156,
+   "end": 157,
+   "start": 156,
+   "kind": "lemma"
+  },
   "SymmetricAlgebra": {
    "file": "Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean",
    "module": "Mathlib.LinearAlgebra.SymmetricAlgebra.Basic",
@@ -121766,6 +121998,14 @@
    "end": 169,
    "start": 144,
    "kind": "lemma"
+  },
+  "arrowAction": {
+   "file": "Mathlib/Algebra/Group/Action/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Action.Basic",
+   "line": 103,
+   "end": 110,
+   "start": 100,
+   "kind": "def"
   },
   "associatedPrimes": {
    "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
@@ -137850,6 +138090,14 @@
    "end": 292,
    "start": 290,
    "kind": "lemma"
+  },
+  "standardBorel_of_polish": {
+   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+   "line": 120,
+   "end": 121,
+   "start": 119,
+   "kind": "instance"
   },
   "star_left_conjugate_le_conjugate": {
    "file": "Mathlib/Algebra/Order/Star/Basic.lean",

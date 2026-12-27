@@ -479,6 +479,8 @@ stem	primary	secondary	note
 37-dynamical-systems/20-maps-and-transformations	37B05	22A05	
 37-dynamical-systems/21-operator-algebras	37B05	46L40 43A07 46L05 46L80 46L35	
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
+37-dynamical-systems/43-subshifts	37B10	54H15	actions of groups and semigroups on topological spaces (54H15)
+37-dynamical-systems/44-subshifts-of-finite-type	37B10	15B48 05C20 37C30	nonnegative matrices (15B48); directed graphs (05C20); zeta functions (37C30)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus

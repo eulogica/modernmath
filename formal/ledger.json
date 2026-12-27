@@ -57186,6 +57186,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.injective_comp_right_iff_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Logic/Function/Basic.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:injective-and-surjective-shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.injective_iff_iterate_factorial_card_eq_id",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
@@ -57935,6 +57948,19 @@
   "line": 180,
   "labels": [
    "def:periodic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.surjective_comp_right_iff_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Logic/Function/Basic.lean",
+  "kind": "theorem",
+  "line": 940,
+  "labels": [
+   "prop:injective-and-surjective-shift-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -69803,7 +69829,8 @@
   "kind": "theorem",
   "line": 861,
   "labels": [
-   "prop:compact-sets"
+   "prop:compact-sets",
+   "prop:topology-of-subshifts"
   ],
   "sha256": null,
   "group": 2,
@@ -70040,7 +70067,8 @@
   "kind": "theorem",
   "line": 100,
   "labels": [
-   "prop:polish-operations"
+   "prop:polish-operations",
+   "prop:topology-of-subshifts"
   ],
   "sha256": null,
   "group": 2,
@@ -140833,6 +140861,7 @@
   "kind": "instance",
   "line": 1177,
   "labels": [
+   "prop:topology-of-subshifts",
    "thm:tychonoff"
   ],
   "sha256": null,
@@ -140848,6 +140877,19 @@
   "labels": [
    "prop:complete-subspaces",
    "prop:complete-uniform-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.continuous_precomp'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Constructions.lean",
+  "kind": "theorem",
+  "line": 861,
+  "labels": [
+   "prop:reading-from-a-coordinate"
   ],
   "sha256": null,
   "group": 2,
@@ -161871,7 +161913,8 @@
   "kind": "theorem",
   "line": 207,
   "labels": [
-   "prop:flow-invariant-sets"
+   "prop:flow-invariant-sets",
+   "prop:operations-on-subshifts"
   ],
   "sha256": null,
   "group": 2,
@@ -173704,6 +173747,345 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SymbolicDynamics.FullShift.LanguageOn",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 621,
+  "labels": [
+   "def:language-of-subshift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.MulSubshift",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "structure",
+  "line": 253,
+  "labels": [
+   "def:subshift-over-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.MulSubshift.languageOn",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 649,
+  "labels": [
+   "def:language-of-subshift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.MulSubshift.ofForbidden",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 575,
+  "labels": [
+   "prop:forbidden-patterns-define-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.Pattern",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "structure",
+  "line": 289,
+  "labels": [
+   "def:pattern"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.Pattern.mapsTo_mulShift_mulForbidden",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 457,
+  "labels": [
+   "prop:forbidden-patterns-define-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.Pattern.mulOccursInAt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 321,
+  "labels": [
+   "def:pattern"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.Pattern.mulOccursInAt_mulShift",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 443,
+  "labels": [
+   "prop:occurrences-of-patterns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.Subshift",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "structure",
+  "line": 233,
+  "labels": [
+   "def:subshift-over-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.continuous_mulShift",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "prop:shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 198,
+  "labels": [
+   "def:pattern"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.finite_setOfPred_pattern_support_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 588,
+  "labels": [
+   "prop:rules-for-languages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isClosed_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 219,
+  "labels": [
+   "prop:occurrences-of-patterns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isClosed_mulForbidden",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 534,
+  "labels": [
+   "prop:forbidden-patterns-define-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isClosed_mulOccursInAt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 551,
+  "labels": [
+   "prop:occurrences-at-a-given-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isOpen_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "prop:occurrences-of-patterns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isOpen_mulOccursInAt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 519,
+  "labels": [
+   "prop:occurrences-at-a-given-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.languageOn_inter_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 643,
+  "labels": [
+   "prop:rules-for-languages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.languageOn_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 626,
+  "labels": [
+   "prop:rules-for-languages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.languageOn_union",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 634,
+  "labels": [
+   "prop:rules-for-languages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulForbidden",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 341,
+  "labels": [
+   "def:pattern"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulFullShift",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 272,
+  "labels": [
+   "def:full-shift",
+   "prop:operations-on-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulOccursInAt_eq_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 491,
+  "labels": [
+   "prop:occurrences-of-patterns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulShift",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "def:full-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulShift_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "prop:shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulShift_one",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "prop:shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SymmetricAlgebra",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/SymmetricAlgebra/Basic.lean",
@@ -177774,7 +178156,8 @@
   "line": 225,
   "labels": [
    "prop:completely-metrizable-permanence",
-   "prop:polish-operations"
+   "prop:polish-operations",
+   "prop:topology-of-subshifts"
   ],
   "sha256": null,
   "group": 2,
@@ -179999,7 +180382,8 @@
   "kind": "lemma",
   "line": 903,
   "labels": [
-   "prop:second-countable"
+   "prop:second-countable",
+   "prop:topology-of-subshifts"
   ],
   "sha256": null,
   "group": 2,
@@ -180012,7 +180396,8 @@
   "kind": "theorem",
   "line": 882,
   "labels": [
-   "prop:second-countable"
+   "prop:second-countable",
+   "prop:topology-of-subshifts"
   ],
   "sha256": null,
   "group": 2,
@@ -197337,6 +197722,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "arrowAction",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Action/Basic.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:subshift-of-an-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "associatedPrimes",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
@@ -199600,6 +199998,7 @@
   "line": 202,
   "labels": [
    "prop:closure",
+   "prop:operations-on-subshifts",
    "prop:rules-for-limit-sets"
   ],
   "sha256": null,
@@ -223020,6 +223419,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "standardBorel_of_polish",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
+  "kind": "instance",
+  "line": 120,
+  "labels": [
+   "prop:topology-of-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "star_left_conjugate_le_conjugate",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Star/Basic.lean",
@@ -240680,6 +241092,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.pow_succ_apply_eq_sum_prod",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:admissible-words-with-given-ends"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.prod_dvd_det_submatrix_of_mul_mul_eq_diagonal",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/InvariantFactor.lean",
@@ -240758,6 +241183,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.subst_exp_eq_inv_charpolyRev",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "lem:traces-of-powers-and-determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.subst_exp_mul_charpolyRev",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "lem:traces-of-powers-and-determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.sum_smul_permMatrix_mem_doublyStochastic",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/DoublyStochasticMatrix.lean",
@@ -240804,6 +241255,19 @@
   "line": 172,
   "labels": [
    "prop:kraus-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.trace_pow_eq_sum_prod",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Trace/Pow.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "cor:admissible-words-with-equal-ends"
   ],
   "sha256": null,
   "group": 2,
@@ -249457,6 +249921,150 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SymbolicDynamics.FullShift.arrowAction_smul_eq_mulShift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:powers-of-shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.coe_wordEquivPeriodicPair_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:periodic-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.finite_setOf_periodicPair_fst_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:periodic-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isPeriodicPt_shift_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:periodic-points-of-shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isPeriodicPt_shift_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:periodic-points-of-shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.isTopologicalBasis_cylinders",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:cylinders-form-a-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulShiftEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Constructions/FullShift/Shift.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "prop:powers-of-shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.mulShift_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:powers-of-shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.preimage_mulShift_zpow_eq_of_preimage_mulShift_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:invariant-sets-of-configurations",
+   "prop:powers-of-shift-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.wordEquivPeriodicPair",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "thm:periodic-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SymbolicDynamics.FullShift.wordEquivPeriodicPair_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Shift.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:periodic-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SymmetricAlgebra.ker_map_of_surjective",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/Functoriality.lean",
@@ -253682,6 +254290,45 @@
   "line": 192,
   "labels": [
    "prop:classes-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteTypeEntropyExamples.sftOneSided_deadEnd",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Entropy/FiniteType.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "ex:markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_deadEnd",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Entropy/FiniteType.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "ex:markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteTypeEntropyExamples.sftTransitionMatrix_goldenMean",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Entropy/FiniteType.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "ex:markov-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -263851,6 +264498,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.NovikovSeries.hasSum_single_div_neg_zsmul_log_one_sub",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/NovikovSeries/OrbitZeta/ReturnWord.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:zeta-function-of-markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NovikovSeries.hasSum_single_div_orbitLog",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/NovikovSeries/OrbitZeta/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "def:dynamical-zeta-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NovikovSeries.orbitZeta",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/NovikovSeries/OrbitZeta/Basic.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "def:dynamical-zeta-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.NuclearOperator.quotKerEquiv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
@@ -271305,6 +271991,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Subshift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Subshift.lean",
+  "kind": "structure",
+  "line": 54,
+  "labels": [
+   "def:subshift-of-an-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Subshift.coe_smul_eq_mulShift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/MulSubshift.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:subshifts-of-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Subshift.equivMulSubshift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/MulSubshift.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "prop:subshifts-of-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Supernatural.ofNat_le_supernaturalOfSizes",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/UHF/Supernatural.lean",
@@ -277799,6 +278524,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.admissible_of_mem_wordsOf_sftOneSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:admissible-words",
+   "thm:nonempty-markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_eq_of_separating_tests",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
@@ -278568,6 +279307,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.card_sftAdmissibleWords",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "cor:number-of-admissible-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_sftAdmissibleWords_le_mul_languageCount",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "prop:numbers-of-words-and-admissible-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_sftAdmissibleWords_le_mul_languageCount_sftTwoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:numbers-of-words-and-admissible-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.card_squareClasses_of_isUnit",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LocalField/PowerSubgroup/Basic.lean",
@@ -278928,6 +279706,20 @@
   "line": 312,
   "labels": [
    "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.comp_castLE_mem_wordsOf_sftOneSided_of_admissible",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:pruning",
+   "thm:nonempty-markov-shifts"
   ],
   "sha256": null,
   "group": 2,
@@ -280910,6 +281702,60 @@
   "line": 684,
   "labels": [
    "ex:lebesgue-spine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_sftOneSided_of_admissible",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "cor:words-of-two-sided-markov-shifts",
+   "prop:admissible-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_sftOneSided_of_cycle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "lem:closing-a-cycle",
+   "thm:nonempty-markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_sftTwoSided_restrictNat_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "cor:words-of-two-sided-markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_sftTwoSided_restrictNat_zero_eq_of_flip",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:halves-of-two-sided-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -283022,6 +283868,20 @@
   "labels": [
    "thm:dirichlet-fundamental-domain",
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.image_restrictNat_sftTwoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "cor:words-of-two-sided-markov-shifts",
+   "prop:halves-of-two-sided-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -285199,6 +286059,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.languageCount",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:language-of-subshift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.languageCount_mono",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:number-of-patterns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.languageCount_sftOneSided_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:numbers-of-words-and-admissible-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.laplaceTransform",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean",
@@ -285655,6 +286554,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mapsTo_shift_sftOneSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:markov-shifts-are-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mapsTo_shift_sftTwoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:markov-shifts-are-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.matsumoto",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
@@ -286026,6 +286951,34 @@
   "line": 124,
   "labels": [
    "prop:p-adic-unit-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_wordsOf_image_restrictNat_sftTwoSided_of_admissible",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:pruning",
+   "thm:nonempty-markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_wordsOf_sftOneSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "cor:words-of-two-sided-markov-shifts",
+   "prop:admissible-words"
   ],
   "sha256": null,
   "group": 2,
@@ -287964,6 +288917,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.restrictNat",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "prop:reading-from-a-coordinate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.restrictNat_mem_sftOneSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:halves-of-two-sided-sequences",
+   "thm:nonempty-markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.riemannZeta_eq_one_add_inv_sub_integral_fract",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LSeries/RiemannZeta/EulerMaclaurin.lean",
@@ -288307,6 +289287,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.semiconj_restrictNat",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:reading-from-a-coordinate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sep_ball_hyperbolicDist_eq_eq_sphere",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean",
@@ -288444,6 +289437,84 @@
   "line": 104,
   "labels": [
    "lem:riesz-potential-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sftAdmissibleWords",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "def",
+  "line": 255,
+  "labels": [
+   "def:topological-markov-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sftOneSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "def:topological-markov-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sftOneSided_true",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:markov-shifts-are-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sftTransitionMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:topological-markov-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sftTwoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:topological-markov-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sftTwoSided_true",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:markov-shifts-are-subshifts"
   ],
   "sha256": null,
   "group": 2,
@@ -290135,6 +291206,19 @@
   "line": 139,
   "labels": [
    "prop:sobolev-zero-higher-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.wordsOf",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Language.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:language-of-subshift"
   ],
   "sha256": null,
   "group": 2,
