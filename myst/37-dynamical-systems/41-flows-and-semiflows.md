@@ -26,9 +26,9 @@ the orbits after a change of time ({prf:ref}`prop-invariance-and-change-of-time`
 consequences of compactness for the times at which points and open sets are reached ({prf:ref}`lem-points-joined-by-compact-times`,
 {prf:ref}`prop-divergence-of-times`, and {prf:ref}`prop-uniform-hitting-time`); homotopies along trajectories
 ({prf:ref}`prop-homotopy-along-trajectories` and {prf:ref}`cor-homotopy-equivalence-of-forward-invariant-sets`); the properness of flows
-with a time coordinate ({prf:ref}`prop-flows-with-a-time-coordinate-are-proper`); and integrals and time averages along orbits
-({prf:ref}`prop-phase-shift-of-orbit-integrals` and {prf:ref}`cor-time-averages-along-an-orbit`). Limit sets are the subject of Page
-{prf:ref}`sec-omega-limit-sets`.
+with a time coordinate on Hausdorff spaces ({prf:ref}`prop-flows-with-a-time-coordinate-are-proper`); and integrals and time averages along
+orbits ({prf:ref}`prop-phase-shift-of-orbit-integrals` and {prf:ref}`cor-time-averages-along-an-orbit`). Limit sets are the subject of
+[](#sec-omega-limit-sets).
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. A topological monoid ({prf:ref}`def-unit-topology`) whose elements are regarded as times is
 written additively, with the neutral element $0$, also if its addition is not commutative. The monoids $\mathbb{N}$ and $\mathbb{Z}$ carry
@@ -128,7 +128,7 @@ The monoids $[0,\infty)$ and $\mathbb{R}$ are connected by {prf:ref}`thm-connect
 contains $\varphi_0(x)=x$. Hence it is contained in the connected component of $x$ ({prf:ref}`prop-connected-components`(1)).
 
 (2) By (1) and the definition of a totally disconnected space the set consists of the point $x$ alone. Discrete spaces are totally
-disconnected by {prf:ref}`prop-totally-separated-spaces`.
+disconnected by {prf:ref}`prop-totally-separated-spaces`(1) and (2).
 :::
 
 On a compact space the time maps depend continuously on the time, uniformly in the point.
@@ -269,8 +269,8 @@ topological space and $f$ is continuous, then this is the orbit, and also the fo
 consists of the iterates of $f$.
 :::
 
-For a group $T$ the orbits are those of {prf:ref}`def-orbits`, and the forward orbit of $x$ is the orbit of $x$ for the restriction of
-$\varphi$ to $T_+$. Rest points are also called fixed points, stationary points, or equilibria.
+For a group $T$ the orbits are those of {prf:ref}`def-orbits`. For an ordered topological monoid $T$ the forward orbit of $x$ is the orbit
+of $x$ for the restriction of $\varphi$ to $T_+$. Rest points are also called fixed points, stationary points, or equilibria.
 
 :::{prf:proposition} Orbits
 :label: prop-flow-orbits
@@ -374,9 +374,8 @@ a continuous, surjective, and equivariant map $X\to Y$. If there is one, then $\
 $\varphi$ to $\psi$ is an equivariant homeomorphism $X\to Y$. If there is one, then $\varphi$ and $\psi$ are *conjugate*.
 :::
 
-A map is equivariant if and only if it semiconjugates $\varphi_t$ to $\psi_t$ for every $t\in T$, in the sense of Page
-{prf:ref}`sec-periodic-points`. For the flows of {prf:ref}`def-flow` the continuous equivariant maps are the $G$-maps, and the factors are
-the same as there.
+A map is equivariant if and only if it semiconjugates $\varphi_t$ to $\psi_t$ for every $t\in T$, in the sense of [](#sec-periodic-points).
+For the flows of {prf:ref}`def-flow` the continuous equivariant maps are the $G$-maps, and the factors are the same as there.
 
 :::{prf:proposition} Rules for semiconjugacies
 :label: prop-semiconjugacies-of-flows
@@ -445,8 +444,8 @@ $\{(t,(x,y)):\varphi_t(x)=y\}$ is closed in $K\times(X\times X)$ ({prf:ref}`prop
 under the projection to $X\times X$, and this projection is a closed map, because $K$ is a compact space ({prf:ref}`thm-closed-projection`).
 :::
 
-So a limit of points $(y_i,\varphi_{t_i}(y_i))$ with bounded times $t_i$ consists again of a point and of a point of its orbit. If the limit
-is not of this kind, then the times are unbounded.
+So for a flow of $\mathbb{R}$ on a Hausdorff space a limit of points $(y_i,\varphi_{t_i}(y_i))$ with bounded times $t_i$ consists again of a
+point and of a point of its orbit. If the limit is not of this kind, then the times are unbounded.
 
 :::{prf:proposition} Times between points that no time joins
 :label: prop-divergence-of-times
@@ -464,13 +463,13 @@ $U\times V$ does not meet $R$. The set of the $i\in I$ with $y_i\in U$ and $\var
 $i$ we have $|t_i|>c$.
 :::
 
-:::{prf:proposition} A common bound for the times of the first visits
+:::{prf:proposition} A common bound for the times of visits to an open set
 :label: prop-uniform-hitting-time
 
-Let $T$ be a topological monoid with a preorder such that for all $s,t\in T$ there is $u\in T$ with $s<u$ and $t<u$, for instance
-$\mathbb{N}$, $\mathbb{Z}$, $[0,\infty)$, or $\mathbb{R}$. Let $\varphi$ be a flow of $T$ on a topological space $X$, let $C\subseteq X$ be
-compact, and let $W\subseteq X$ be open. Suppose that for every $x\in C$ there is $t>0$ with $\varphi_t(x)\in W$. Then there is $u\in T$
-such that for every $x\in C$ there is $t\in T$ with $0<t<u$ and $\varphi_t(x)\in W$.
+Let $T$ be a topological monoid with a preorder, where $s<u$ means that $s\leq u$ but not $u\leq s$. Suppose that for all $s,t\in T$ there
+is $u\in T$ with $s<u$ and $t<u$, for instance $\mathbb{N}$, $\mathbb{Z}$, $[0,\infty)$, or $\mathbb{R}$. Let $\varphi$ be a flow of $T$ on
+a topological space $X$, let $C\subseteq X$ be compact, and let $W\subseteq X$ be open. Suppose that for every $x\in C$ there is $t>0$ with
+$\varphi_t(x)\in W$. Then there is $u\in T$ such that for every $x\in C$ there is $t\in T$ with $0<t<u$ and $\varphi_t(x)\in W$.
 :::
 
 :::{prf:proof}
@@ -631,9 +630,9 @@ $$
 :::
 
 :::{prf:proof}
-The function $f(t)=F(\varphi_t(x))$ is continuous, and $F(\varphi_t(\varphi_v(x)))=f(t+v)$. By the substitution $t\mapsto t+v$
-({prf:ref}`thm-substitution-rule-for-integrals`, for $b<0$ after exchanging the limits) the first integral is $\int_v^{b+v}f(t)\,dt$. By
-{prf:ref}`prop-rules-for-integrals-between-two-points`(2) the difference of the two integrals is
+The function $f(t)=F(\varphi_t(x))$ is continuous, and $F(\varphi_t(\varphi_v(x)))=f(t+v)$. By
+{prf:ref}`prop-rules-for-integrals-between-two-points`(6) the first integral is $\int_v^{b+v}f(t)\,dt$. By item (2) of the same proposition
+the difference of the two integrals is
 
 $$
 \int_v^{b+v}f(t)\,dt-\int_0^bf(t)\,dt=\int_b^{b+v}f(t)\,dt-\int_0^vf(t)\,dt .
@@ -661,10 +660,15 @@ For Birkhoff in 1912 a dynamical system is given by a system of ordinary differe
 sides (p. 306 of {cite}`Birkhoff1912`). Nemytskii's survey of 1949 discusses how the abstract notion arose, and says that its introduction
 cannot be ascribed to one person (p. 102 of {cite}`Nemytskii1949`). It quotes Birkhoff's recollection of lectures of 1920 in which it was
 pointed out that the theory extends to abstract spaces, and it reports that Markov spoke on abstract dynamical systems in Moscow in 1930,
-that a note of Markov of 1931 on minimal sets contains the first published definition, and that at about the same time two notes of Whitney
-of 1932 on regular families of curves list all the conditions of a dynamical system (p. 102 of {cite}`Nemytskii1949`). We have not seen the
-notes of Markov and Whitney. In the survey itself a dynamical system is a one-parameter group of transformations of a complete separable
-metric space, continuous in the time and the point together. It defines trajectories and half-trajectories (Chapter I, § 1, p. 92 of
+that a note of Markov of 1931 contains the first published definition, and that at about the same time two notes of Whitney of 1932 on
+regular families of curves list all the conditions of a dynamical system (p. 102 of {cite}`Nemytskii1949`). Markov's note considers a
+one-parameter group of homeomorphisms $\varphi_t$ of a regular space with a countable base, such that $\varphi_t(x)$ is continuous in $t$
+and $x$ together, and calls a set invariant if every $\varphi_t$ transforms it into itself (p. 823 of {cite}`Markoff1931`). Its result is
+that a minimal set of finite positive dimension is a Cantor manifold (p. 824 of {cite}`Markoff1931`). The second note of Whitney considers
+an orientable regular family of curves, each the image of an open segment or of a circle, that fills an open subset of a compact metric
+space. It states that these curves and the remaining points are the orbits of a flow of $\mathbb{R}$, and indicates the proof (pp. 341–342
+of {cite}`Whitney1932b`). In the survey itself a dynamical system is a one-parameter group of transformations of a complete separable metric
+space, continuous in the time and the point together. It defines trajectories and half-trajectories (Chapter I, § 1, p. 92 of
 {cite}`Nemytskii1949`), and it calls a set invariant if every map of the group maps it onto itself (Definition 3, p. 93 of
 {cite}`Nemytskii1949`).
 
@@ -686,13 +690,20 @@ and Vandervorst use the word dynamical system for the flows of $\mathbb{N}$ and 
 require $\varphi_t(A)=A$ for an invariant set (Section 1 of {cite}`KaliesMischaikowVandervorst2014`). Teschl's book is cited in the
 preliminary version that its author has posted, and the article in the version on arXiv.
 
-The sets $S$ of {prf:ref}`thm-time-coordinates` are global versions of local sections. Nemytskii's survey ascribes the notion of a local
-section, and the statement that there is one through every point that is not a rest point, to Whitney, and the proof of the statement to
-Bebutov (pp. 99–100 and 102–103 of {cite}`Nemytskii1949`). According to the survey a dynamical system on a locally compact space with a
-countable base can be mapped homeomorphically to a system of parallel straight lines in a Hilbert space if and only if any two points $p$
-and $q$ have neighbourhoods $U$ and $V$ such that $\varphi_t(U)$ does not meet $V$ for all $t$ with sufficiently large $|t|$ (pp. 121–122 of
-{cite}`Nemytskii1949`). Nemytskii had proved such theorems for the $n$-dimensional space in papers of the years 1934 to 1936, and Bebutov
-extended them to locally compact spaces in 1939, as the survey reports (p. 125 of {cite}`Nemytskii1949`).
+The sets $S$ of {prf:ref}`thm-time-coordinates` are global versions of local sections. Whitney's first note of 1932 considers a regular
+family of curves that forms a totally bounded metric space, and a point in the interior of one of the curves. It proves that there is a
+closed set near this point, called a cross-section, that contains the point and meets every short arc near it in exactly one point (pp.
+277–278 of {cite}`Whitney1932a`). For dynamical systems Nemytskii's survey ascribes the notion of a local section, and the statement that
+there is one through every point that is not a rest point, to Whitney, and the proof of the statement to Bebutov (pp. 99–100 and 102–103 of
+{cite}`Nemytskii1949`). A note of Nemytskii of 1934 considers a system of differential equations $\frac{dx_i}{dt}=X_i(x_1,\dots,x_n)$ on
+$\mathbb{R}^n$, where the functions $X_i$ satisfy Lipschitz conditions on bounded sets. It states, with the main steps of a proof, that
+there is a homeomorphism that maps the trajectories to parallel lines in $\mathbb{R}^{n+1}$ if and only if no half of a trajectory stays in
+a bounded set and there is no saddle at infinity. The latter means that no ball contains, for every $r>0$, two points of one trajectory
+between which the trajectory leaves the ball of radius $r$ around $0$ (pp. 18–20 of {cite}`Niemytski1934`). A second paper of Nemytskii
+followed in 1935/36, and Bebutov extended the theorems to locally compact spaces in 1939, as the survey reports (p. 125 of
+{cite}`Nemytskii1949`). According to the survey a dynamical system on a locally compact space with a countable base can be mapped
+homeomorphically to a system of parallel straight lines in a Hilbert space if and only if any two points $p$ and $q$ have neighbourhoods $U$
+and $V$ such that $\varphi_t(U)$ does not meet $V$ for all $t$ with sufficiently large $|t|$ (pp. 121–122 of {cite}`Nemytskii1949`).
 
 For flows of the plane without fixed points Leśniak calls in 2007 an invariant region parallelisable if the flow on it is conjugate to the
 translation flow on $\mathbb{R}\times\mathbb{R}$. With a reference to the book of Bhatia and Szegő of 1970 the article states that this
@@ -702,7 +713,7 @@ for $T=\mathbb{R}$ and for locally compact, $\sigma$-compact Hausdorff spaces, a
 of 1961, with a reference also to one of Markus of 1969 (Section 6, pp. 94–96 of {cite}`AkinAuslander2010`). The condition on the
 neighbourhoods $U$ and $V$ for large times characterises the parallelisable flows on these spaces as well (Theorem 6.3(b) of
 {cite}`AkinAuslander2010`). The preprint has not been refereed. We have not seen the works of Bebutov, Antosiewicz and Dugundji, Markus, and
-Bhatia and Szegő, nor the papers of Nemytskii of the 1930s.
+Bhatia and Szegő, nor the second paper of Nemytskii.
 
 % formalisation-note
 

@@ -2,10 +2,11 @@
 
 The omega-limit set of a point under a flow is the set of the points to which its trajectory comes arbitrarily close at arbitrarily late
 times. The alpha-limit set is defined in the same way with times that tend to minus infinity. These sets describe the behaviour of a
-trajectory for large times also if the trajectory does not converge. For example, there is a flow on the closed unit disc of the plane whose
-trajectories spiral from the centre to the boundary (Example~\ref{ex:omega-limit-sets}(1)). The omega-limit set of every point other than
-the centre is the unit circle, although no trajectory that starts inside the circle reaches it, and the alpha-limit set of every point
-inside the circle is the centre. More generally, limit sets are defined for sets in the place of points, and for every filter on the times.
+trajectory for large times also if the trajectory does not converge. For example, there is a flow on the closed unit disc of the plane in
+which the centre is a rest point and the trajectory of every other point inside the unit circle spirals from the centre towards the circle
+(Example~\ref{ex:omega-limit-sets}(1)). The omega-limit set of every point other than the centre is the unit circle, although no trajectory
+that starts inside the circle reaches it, and the alpha-limit set of every point inside the circle is the centre. More generally, limit sets
+are defined for sets in the place of points, and for every filter on the times.
 
 This page contains, as its main results, the properties of the omega-limit set of a trajectory of a flow of the real line or a semiflow on a
 Hausdorff space that stays in a compact set from some time on: this set is not empty, compact, connected, and invariant, and it attracts the
@@ -175,7 +176,6 @@ the images of the set.
 
 \begin{theorem}[Limit sets and compactness]\label{thm:limit-sets-and-compactness}
 \uses{def:limit-set, def:compact-space, def:hausdorff-space}
-\origin{\cite[Lemma~3.13]{Nishiguchi2021} (with $\varphi_M(A)$ in the place of its closure in item (3))}
 Let $\varphi$ be a family of maps $\varphi_t\colon Z\to X$, $t\in T$, from a set $Z$ to a topological space $X$, let $\mathcal{F}$ be a
 filter on $T$, and let $A\subseteq Z$. Suppose that there are a compact set $K\subseteq X$ and a set $N\in\mathcal{F}$ with
 $\overline{\varphi_N(A)}\subseteq K$; if $X$ is a Hausdorff space, then this follows from $\varphi_N(A)\subseteq K$.
@@ -267,9 +267,9 @@ a contradiction.
 \end{proof}
 
 The hypothesis on $\mathcal{F}$ is satisfied for the filters of sections of $[0,\infty)$ and of $\mathbb{R}$, because the intervals
-$[s,\infty)$ are connected, but not for those of $\mathbb{N}$ and $\mathbb{Z}$. The omega-limit sets of maps are often finite sets with more
-than one point (Example~\ref{ex:omega-limit-sets}(4)). Without the hypothesis on the compact set $K$ the omega-limit set of a point under a
-semiflow need not be connected (Example~\ref{ex:omega-limit-sets}(5)).
+$[s,\infty)$ are connected, but not for those of $\mathbb{N}$ and $\mathbb{Z}$. The omega-limit set of a point under a map can be a finite
+set with more than one point (Example~\ref{ex:omega-limit-sets}(4)). Without the hypothesis on the compact set $K$ the omega-limit set of a
+point under a semiflow need not be connected (Example~\ref{ex:omega-limit-sets}(5)).
 
 By Lemma~\ref{lem:limit-sets-and-maps}(1) a continuous map sends limit points to limit points. Compactness ensures that all limit points of
 the composed family arise in this way.
@@ -463,7 +463,8 @@ the totally disconnected set $C$ it consists of one point $p$. By Proposition~\r
 $\varphi_t(x)$ tends to $p$ as $t\to\infty$. The filter of sections of the monoid of times is proper and translation invariant
 (Lemma~\ref{lem:translation-invariant-filters}(2)), and so $p$ is a rest point by
 Proposition~\ref{prop:limits-of-trajectories-are-rest-points}. A finite subset of $X$ is a discrete subspace
-(Proposition~\ref{prop:hausdorff-finite-sets}(1)), and so it is totally disconnected (Proposition~\ref{prop:totally-separated-spaces}).
+(Proposition~\ref{prop:hausdorff-finite-sets}(1)), and so it is totally disconnected (Proposition~\ref{prop:totally-separated-spaces}(1)
+and~(2)).
 \end{proof}
 
 If $\varphi$ is a flow of $\mathbb{R}$, and if $\varphi_t(x)\in K$ for all $t\leq-t_0$ and $\alpha(x)\subseteq C$, then the corollary for
@@ -597,16 +598,16 @@ under $\psi_t\circ\pi$.
 \item Let $f\colon X\to X$ be a continuous map of a Hausdorff space, and let $x\in X$ be a point with a finite forward orbit. Then
   $\omega(x)$ is the set of the periodic points of $f$ in the forward orbit of $x$. For example the map $x\mapsto-x$ of $\mathbb{R}$ has the
   limit set $\omega(1)=\{1,-1\}$.
-\item There are a closed set $X\subseteq\mathbb{R}^2$, a semiflow on $X$, and a point $x\in X$ such that $\omega(x)$ is the union of the two
-  lines $\{-1\}\times\mathbb{R}$ and $\{1\}\times\mathbb{R}$. This set is neither compact nor connected. The set of the points $(a,b)\in X$
-  with $a\neq0$ is a neighbourhood of $\omega(x)$, but there are arbitrarily large times $t$ for which $\varphi_t(x)$ does not belong to it.
+\item There are a closed set $X\subseteq\mathbb{R}^3$, a semiflow on $X$, and a point $x\in X$ such that $\omega(x)$ is the union of the two
+  lines $L_-=\{-1\}\times\mathbb{R}\times\{0\}$ and $L_+=\{1\}\times\mathbb{R}\times\{0\}$. This set is neither compact nor connected. The
+  set of the points $(a,b,c)\in X$ with $a\neq0$ is a neighbourhood of $\omega(x)$, but there are arbitrarily large times $t$ for which
+  $\varphi_t(x)$ does not belong to it.
 \end{enumerate}
 \end{example}
 
 \begin{proof}
 \uses{prop:points-of-a-limit-set, prop:limit-set-of-a-convergent-trajectory, prop:finite-forward-orbits, prop:rules-for-limit-sets,
-  prop:limit-sets-by-sequences, prop:metric-convergence, prop:pasting, thm:heine-borel, thm:compact-to-hausdorff, prop:compact-sets,
-  lem:continuous-real-functions, def:parallelisable-flow, prop:limit-sets-of-time-images, thm:minimal-period, prop:time-maps}
+  prop:limit-sets-by-sequences, prop:metric-convergence, prop:pasting, prop:hausdorff-hierarchy, prop:t1-spaces, lem:continuous-real-functions, def:parallelisable-flow, prop:limit-sets-of-time-images, thm:minimal-period, prop:time-maps}
 (1) For $|z|=r\leq1$ the denominator is $1-r+re^t>0$, and so the map $(t,z)\mapsto\varphi_t(z)$ is continuous. The number $\varphi_t(z)$ has
 the absolute value $r_t=\frac{re^t}{1-r+re^t}\leq1$. We have
 \[
@@ -631,53 +632,51 @@ $\{f^n(x'):n\geq s\}$ is $C=\{x',f(x'),\dots,f^{p-1}(x')\}$. It is finite, and s
 periodic. If $y=f^k(x)$ is a periodic point with $f^q(y)=y$ and $q\geq1$, then $y=f^{k+jq}(x)$ for all $j\in\mathbb{N}$, and for large $j$
 this point belongs to $C$. The point $1$ has the period $2$ for the map $x\mapsto-x$.
 
-(5) For $n\geq1$ let $a_n=1-\frac1{n+1}$. Let $V_n$ be the segment $\{(-1)^na_n\}\times[-n,n]$, traversed upwards if $n$ is even and
-downwards if $n$ is odd. Let $S_n$ be the segment from the end of $V_n$ to the beginning of $V_{n+1}$. The end of $V_n$ is
-$((-1)^na_n,(-1)^nn)$, and the beginning of $V_{n+1}$ is $((-1)^{n+1}a_{n+1},(-1)^n(n+1))$. So the points $(a,b)$ of $S_n$ satisfy
-$n\leq|b|\leq n+1$, and $b$ has the sign $(-1)^n$. We go through the segments $V_1,S_1,V_2,S_2,\dots$ one after the other, through $V_n$
-with speed $1$ and through $S_n$ with constant speed in the time $1$. This is a continuous curve
-$\gamma\colon[0,\infty)\to(-1,1)\times\mathbb{R}$.
-
-The curve is injective. The segments $V_n$ lie on different vertical lines, and the segments $S_n$ lie in different strips, up to the common
-lines $|b|=n+1$ of $S_n$ and $S_{n+1}$, which lie on different sides of the line $b=0$. If $S_n$ meets $V_m$, then $m\geq n$, because the
-points $(a,b)$ of $S_n$ satisfy $|b|\geq n$. The numbers $a$ for the points of $S_n$ lie between $(-1)^na_n$ and $(-1)^{n+1}a_{n+1}$. Since
-the sequence $(a_n)$ is strictly increasing, it follows that $m=n$ or $m=n+1$, and $S_n$ and $V_m$ have only the common end point.
-
-Every compact subset of $(-1,1)\times\mathbb{R}$ meets only finitely many of the segments, because $a_n\to1$ and because $|b|\geq n$ on
-$S_n$. So the image $C$ of $\gamma$ is closed in $(-1,1)\times\mathbb{R}$, and $\gamma$ is a homeomorphism onto $C$: if
-$\gamma(s_k)\to\gamma(s)$ as $k\to\infty$, then the points $\gamma(s_k)$ and $\gamma(s)$ lie in a compact subset of
-$(-1,1)\times\mathbb{R}$, so that the sequence $(s_k)$ is bounded, and $\gamma$ is a homeomorphism of every interval $[0,c]$ onto its image,
-by Theorem~\ref{thm:compact-to-hausdorff}(2). Let $L_-=\{-1\}\times\mathbb{R}$ and $L_+=\{1\}\times\mathbb{R}$. The set
-$X=C\cup L_-\cup L_+$ is closed in $\mathbb{R}^2$. For $t\geq0$ let
+(5) For $n\in\mathbb{N}$ and $n^2\leq s\leq(n+1)^2$ let
 \[
-\varphi_t(\gamma(s))=\gamma(s+t),\qquad\varphi_t(1,b)=(1,b+t),\qquad\varphi_t(-1,b)=(-1,b-t).
+a(s)=(-1)^n\min\big(1,\,s-n^2,\,(n+1)^2-s\big)\qquad\text{and}\qquad b(s)=(-1)^n(s-n^2-n) .
 \]
-The two equations for a flow are clear. We show that $\varphi$ is continuous. The set $C$ is open in $X$, and on $[0,\infty)\times C$ the
-map is continuous, because $\gamma$ is a homeomorphism onto $C$. Let $t_k\to t$ in $[0,\infty)$ and $x_k\to(1,b)$ in $X$ as $k\to\infty$. We
-have to show that $\varphi_{t_k}(x_k)\to(1,b+t)$. This is clear for points $x_k$ of $L_+$, and only finitely many $x_k$ lie in $L_-$. So let
-all $x_k$ belong to $C$. Every single segment is a compact subset of $(-1,1)\times\mathbb{R}$, and so it contains only finitely many of the
-points $x_k$. The second coordinates of the points $x_k$ are bounded, and their first coordinates tend to $1$. Hence for all large $k$ the
-point $x_k$ lies on a segment $V_{m(k)}$ with an even number $m(k)$, and $m(k)\to\infty$. For all large $k$ the sum of $t_k$ and the second
-coordinate of $x_k$ is at most $m(k)$. Then $\varphi_{t_k}(x_k)$ is the point $x_k+(0,t_k)$ of $V_{m(k)}$. So these points tend to
-$(1,b+t)$. The points of $L_-$ are treated in the same way.
+At $s=(n+1)^2$ the formulas for $n$ and for $n+1$ both give $a(s)=0$ and $b(s)=(-1)^n(n+1)$. So $a$ and $b$ are continuous functions on
+$[0,\infty)$. Let $\gamma(s)=\big(a(s),b(s),\frac1{1+s}\big)$ and $C=\gamma([0,\infty))$. The third coordinate of $\gamma(s)$ determines
+$s$, and $s$ depends continuously on it. So $\gamma$ is a homeomorphism of $[0,\infty)$ onto $C$.
 
-Let $x=\gamma(0)$. For $b\in\mathbb{R}$ the points $(a_n,b)$ with even $n\geq|b|$ lie on the curve, at times that tend to infinity with $n$,
-and they tend to $(1,b)$. In the same way we get the points of $L_-$. A point $\gamma(s)$ has the neighbourhood $\gamma([0,s+1))$ in $X$,
-which the trajectory $t\mapsto\gamma(t)$ of $x$ leaves for ever at the time $s+1$. So $\omega(x)=L_-\cup L_+$. Every segment $S_n$ contains
-a point with the first coordinate $0$, and the curve reaches it at a time that tends to infinity with $n$.
+For $n^2\leq s\leq(n+1)^2$ we have $s-n^2=n+(-1)^nb(s)$ and $(n+1)^2-s=n+1-(-1)^nb(s)$. Let $s_k\to\infty$ as $k\to\infty$ with
+$n_k^2\leq s_k\leq(n_k+1)^2$, and let the sequence $(b(s_k))$ be bounded. Then $s_k-n_k^2$ and $(n_k+1)^2-s_k$ tend to infinity. So for
+every $c\geq0$ and all large $k$ we have
+\[
+a(s_k+t)=(-1)^{n_k}\quad\text{and}\quad b(s_k+t)=b(s_k)+(-1)^{n_k}t\qquad\text{for }0\leq t\leq c .
+\]
+By these equations with $t=0$ the limit of every convergent sequence $\gamma(s_k)$ with $s_k\to\infty$ lies in $L_-\cup L_+$. So the set
+$X=C\cup L_-\cup L_+$ is closed in $\mathbb{R}^3$. For $t\geq0$ let
+\[
+\varphi_t(\gamma(s))=\gamma(s+t)\qquad\text{and}\qquad\varphi_t(\pm1,b,0)=(\pm1,b\pm t,0) .
+\]
+The two equations for a flow are clear. The set $C$ is open in $X$, since it consists of the points of $X$ with a positive third coordinate,
+and $\varphi$ is continuous on $[0,\infty)\times C$, because $\gamma$ is a homeomorphism onto $C$. Let $t_k\to t$ in $[0,\infty)$ and
+$x_k\to(\pm1,b,0)$ in $X$ as $k\to\infty$. We have to show that $\varphi_{t_k}(x_k)\to(\pm1,b\pm t,0)$. This is clear if all $x_k$ belong to
+$L_-\cup L_+$. If $x_k=\gamma(s_k)$ for all $k$, then $s_k\to\infty$, $b(s_k)\to b$, and $a(s_k)\to\pm1$, and the claim follows from the
+equations for $a(s_k+t)$ and $b(s_k+t)$ with $t=t_k$, where $c$ is an upper bound of the numbers $t_k$. The general case follows from these
+two.
+
+Let $x=\gamma(0)$. The third coordinate of $\varphi_t(x)=\gamma(t)$ tends to $0$ as $t\to\infty$, and so $\omega(x)\subseteq L_-\cup L_+$.
+Let $b\in\mathbb{R}$. For $n\geq|b|+1$ the time $s=n^2+n+(-1)^nb$ satisfies $a(s)=(-1)^n$ and $b(s)=b$. So the points $\gamma(s)$ for these
+times tend to $(1,b,0)$ along the even $n$ and to $(-1,b,0)$ along the odd $n$. Hence $\omega(x)=L_-\cup L_+$. Finally $a(n^2)=0$ for all
+$n\in\mathbb{N}$.
 \end{proof}
 
 \history
 
 Poincaré's memoir of 1881 and 1882 studies the curves that are defined by an equation $\frac{dx}{X}=\frac{dy}{Y}$ with polynomials $X$ and
-$Y$ in $x$ and $y$ \cite[p.~377]{Poincare1881Courbes}. The memoir shows that such a curve, followed in one direction without end, has a
-limit cycle if it neither ends in a node, nor winds around a focus, nor returns to its starting point. This is a cycle to every point of
-which the curve comes as close as one wishes \cite[Chapitre~VI, pp.~261--263]{Poincare1882Courbes}. Hadamard's paper of 1897 considers the
-set of the points to which a trajectory of a mechanical system comes arbitrarily close for arbitrarily large values of the time. The paper
-calls it the domain of the trajectory, compares it with Cantor's derived set, and observes that it is closed
-\cite[\S~50, p.~382]{Hadamard1897}. It shows that the domain is composed of whole trajectories \cite[\S~51, pp.~382--383]{Hadamard1897}, and
-that it contains the domain of each of its points \cite[\S~52, p.~383]{Hadamard1897}. These are the statements of
-Theorem~\ref{thm:invariance-of-limit-sets} and Proposition~\ref{prop:limit-sets-of-limit-points} in this case.
+$Y$ in $x$ and $y$, after a projection of the plane from the centre of a sphere onto the sphere \cite[pp.~377--378]{Poincare1881Courbes}. In
+the general case it supposes that all singular points on the sphere are nodes, saddles, and foci \cite[p.~397]{Poincare1881Courbes}. It
+shows that such a curve on the sphere has a limit cycle if it can be followed in one direction along an infinite arc and neither arrives at
+a node or a focus nor returns to its starting point. This is a cycle to every point of which the curve comes as close as one wishes
+\cite[Chapitre~VI, pp.~261--263]{Poincare1882Courbes}. Hadamard's paper of 1897 considers the set of the points to which a trajectory of a
+mechanical system comes arbitrarily close for arbitrarily large values of the time. The paper calls it the domain of the trajectory,
+compares it with Cantor's derived set, and observes that it is closed \cite[\S~50, p.~382]{Hadamard1897}. It shows that the domain is
+composed of whole trajectories \cite[\S~51, pp.~382--383]{Hadamard1897}, and that it contains the domain of each of its points
+\cite[\S~52, p.~383]{Hadamard1897}. These are the statements of Theorem~\ref{thm:invariance-of-limit-sets} and
+Proposition~\ref{prop:limit-sets-of-limit-points} in this case.
 
 The names go back to Birkhoff's paper of 1912, which speaks of the limit points omega and alpha of a motion, for the times that tend to
 $+\infty$ and to $-\infty$, and refers to Hadamard \cite[p.~308]{Birkhoff1912}. The motions are the solutions of a system of ordinary
@@ -702,11 +701,16 @@ Proposition~\ref{prop:closure-of-a-forward-orbit} \cite[10.17 and~10.20, pp.~83-
 Theorem~\ref{thm:limit-set-of-a-trajectory-in-a-compact-set} is proved in Teschl's textbook for the flows of vector fields on open subsets
 of $\mathbb{R}^n$ \cite[Lemmas~6.5--6.7]{Teschl2012}. The book shows by a vector field in the plane, for which the omega-limit set of a
 point consists of two parallel lines as in Example~\ref{ex:omega-limit-sets}(5), that the compactness is needed
-\cite[Section~6.3, pp.~194--195]{Teschl2012}. Omega-limit sets of sets, in the form of an intersection of closures as in
-Definition~\ref{def:limit-set}, are used by Kalies, Mischaikow, and Vandervorst for the flows of $\mathbb{N}$ and of $[0,\infty)$ on compact
-metric spaces. They state without proofs that these sets are compact, that the time maps map them onto themselves, and that a set and its
-closure have the same omega-limit set, together with the rules of Proposition~\ref{prop:rules-for-limit-sets} for two sets and a form of
-Proposition~\ref{prop:limit-set-of-a-forward-invariant-compact-set} \cite[Section~2.2, Proposition~2.11]{KaliesMischaikowVandervorst2014}.
+\cite[Section~6.3, pp.~194--195]{Teschl2012}. The book of Haraux and Jendoubi of 2015 considers semigroups of continuous maps $\varphi_t$,
+$t\geq0$, of a complete metric space whose trajectories are continuous. For a trajectory with a compact closure it proves the statements of
+Theorem~\ref{thm:limit-set-of-a-trajectory-in-a-compact-set}, with the distance to the omega-limit set in item (3), and the convergence of
+Corollary~\ref{cor:convergence-to-a-totally-disconnected-set} if the omega-limit set is discrete. It also shows that the limit of a
+convergent trajectory is a rest point \cite[Theorem~4.1.8 and Propositions~4.2.1 and~4.3.3]{HarauxJendoubi2015}. Omega-limit sets of sets,
+in the form of an intersection of closures as in Definition~\ref{def:limit-set}, are used by Kalies, Mischaikow, and Vandervorst for the
+flows of $\mathbb{N}$ and of $[0,\infty)$ on compact metric spaces. They state without proofs that these sets are compact, that the time
+maps map them onto themselves, and that a set and its closure have the same omega-limit set, together with the rules of
+Proposition~\ref{prop:rules-for-limit-sets} for two sets and a form of Proposition~\ref{prop:limit-set-of-a-forward-invariant-compact-set}
+\cite[Section~2.2, Proposition~2.11]{KaliesMischaikowVandervorst2014}.
 
 In an article of 2021 Nishiguchi defines the limit set of a net of subsets of a topological space, with the omega-limit sets of semiflows as
 a special case \cite[Definition~2.13 and Remark~2.14]{Nishiguchi2021}, and describes its points by convergent nets
@@ -722,7 +726,8 @@ condition on the family under which this set is invariant \cite[Lemma~2.3]{Garci
 condition of Definition~\ref{def:translation-invariant-filter}, which they find in Akin's book of 1997 on recurrence
 \cite[p.~3 and Lemma~2.4]{GarciaFerreiraRodriguezLopez2026}. We have not seen the paper of 2010 and the book of 1997. The article of
 García-Ferreira and Rodríguez-López is a preprint that has not been refereed. Teschl's book is cited in the preliminary version that its
-author has posted, and the articles of Kalies, Mischaikow, and Vandervorst and of Nishiguchi in the versions on arXiv.
+author has posted, and the book of Haraux and Jendoubi and the articles of Kalies, Mischaikow, and Vandervorst and of Nishiguchi in the
+versions on arXiv.
 
 % formalisation-note
 
