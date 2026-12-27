@@ -1,32 +1,33 @@
 \section{Non-wandering points and the Birkhoff centre}\label{sec:non-wandering-points}
 
 A point of a topological space is non-wandering for a map of the space into itself if every neighbourhood of the point contains a point that
-comes back to this neighbourhood under the iterates of the map. The other points are called wandering. For example let $f(x)=x^2$ on the
-interval $[0,1]$. The points $0$ and $1$ are fixed, and so they are non-wandering. A point $x$ with $0<x<1$ is wandering: all iterates carry
-a small interval around $x$ to the left of itself. The periodic points, the recurrent points, and all limit points of orbits are
-non-wandering. In a compact space the number of the times at which an orbit is outside a given neighbourhood of the set of the non-wandering
-points is bounded, and the bound is the same for all orbits. So this set describes where the orbits stay in the long run.
+comes back to this neighbourhood under the iterates of the map. The other points are called wandering. For example, let $f(x)=x^2$ on the
+interval $[0,1]$. The points $0$ and $1$ are fixed, and so they are non-wandering. Every point $x$ with $0<x<1$ is wandering, because every
+iterate $f^n$ with $n\geq1$ carries a small interval around $x$ to the left of itself. The periodic points, the recurrent points, and all
+limit points of forward orbits are non-wandering. In a compact space every forward orbit is outside a given neighbourhood of the set of the
+non-wandering points only a bounded number of times, and the bound is the same for all orbits. So every orbit is near this set at all but
+boundedly many times.
 
 This page contains, as its main results, the theorem that on a second countable Baire space all points are non-wandering for a continuous
 map if and only if the recurrent points form a comeagre set (Theorem~\ref{thm:recurrent-points-are-comeagre}); a bound for the number of
-visits of an orbit to a compact set of wandering points (Theorem~\ref{thm:visits-far-from-the-non-wandering-set}); and the description of
-the Birkhoff centre of a continuous map of a Polish space as the closure of the set of the recurrent points
+visits of a forward orbit to a compact set of wandering points (Theorem~\ref{thm:visits-far-from-the-non-wandering-set}); and the
+description of the Birkhoff centre of a continuous map of a Polish space as the closure of the set of the recurrent points
 (Theorem~\ref{thm:birkhoff-centre}).
 
 It also contains the definition of non-wandering points for maps (Definition~\ref{def:non-wandering-point}) and for flows
 (Definition~\ref{def:non-wandering-point-of-a-flow}); the first properties of the set that they form
-(Proposition~\ref{prop:non-wandering-set}); the statement that recurrent points and limit points are non-wandering
+(Proposition~\ref{prop:non-wandering-set}); the fact that recurrent points and limit points are non-wandering
 (Proposition~\ref{prop:limit-points-are-non-wandering}); the behaviour under semiconjugacies
 (Proposition~\ref{prop:non-wandering-points-under-semiconjugacies}) and under the map itself
 (Proposition~\ref{prop:invariance-of-the-non-wandering-set}); repeated returns to an open set (Lemma~\ref{lem:repeated-returns}); the
-iterates of a map without wandering points (Theorem~\ref{thm:iterates-of-maps-without-wandering-points}); maps with a strictly positive
-invariant measure (Proposition~\ref{prop:non-wandering-points-and-invariant-measures}); the definition of the Birkhoff centre
+iterates of a continuous map without wandering points (Theorem~\ref{thm:iterates-of-maps-without-wandering-points}); conservative maps for a
+strictly positive measure (Proposition~\ref{prop:non-wandering-points-and-invariant-measures}); the definition of the Birkhoff centre
 (Definition~\ref{def:birkhoff-centre}); the non-wandering points of a flow (Proposition~\ref{prop:non-wandering-points-of-a-flow}) and of
 its time maps (Proposition~\ref{prop:non-wandering-points-of-time-maps}); and examples (Example~\ref{ex:non-wandering-points}).
 
 \paragraph{Conventions.} $\mathbb{N}=\{0,1,2,\dots\}$. For a map $f\colon X\to X$ and $n\in\mathbb{N}$ the map $f^n$ is the $n$th iterate of
-$f$, and $f^{-n}(A)$ is the preimage of a set $A\subseteq X$ under $f^n$. A map is assumed to be continuous only where this is said. Compact
-spaces need not be Hausdorff spaces, and flows are as in Definition~\ref{def:topological-flow}.
+$f$, so that $f^0$ is the identity, and $f^{-n}(A)$ is the preimage of a set $A\subseteq X$ under $f^n$. A map is assumed to be continuous
+only where this is said. Compact spaces need not be Hausdorff spaces, and flows are as in Definition~\ref{def:topological-flow}.
 
 \subsection{Non-wandering points of a map}\label{sec:non-wandering-points-of-a-map}
 
@@ -38,12 +39,17 @@ neighbourhood $U$ of $x$ there is an integer $n\geq1$ with $f^n(U)\cap U\neq\emp
 non-wandering points of $f$ is the \emph{non-wandering set} $\Omega(f)$ of $f$.
 \end{definition}
 
-We have $f^n(U)\cap U\neq\emptyset$ if and only if $U\cap f^{-n}(U)\neq\emptyset$, that is, if and only if there is a point $y\in U$ with
-$f^n(y)\in U$. We say that such a point $y$ \emph{returns} to $U$ if $n\geq1$. So $x$ is wandering if and only if it has an open
-neighbourhood $U$ to which no point of $U$ returns. This is the case if and only if the sets $U,f^{-1}(U),f^{-2}(U),\dots$ are pairwise
-disjoint, because a point $z\in f^{-i}(U)\cap f^{-j}(U)$ with $i<j$ gives the point $f^i(z)\in U$, which returns to $U$ after $j-i$ steps.
-In another definition infinitely many integers $n$ with $f^n(U)\cap U\neq\emptyset$ are required. For continuous maps of Hausdorff spaces
-the two definitions agree (Proposition~\ref{prop:non-wandering-points-of-a-flow}(4)).
+We have $f^n(U)\cap U\neq\emptyset$ if and only if there is a point $y\in U$ with $f^n(y)\in U$, that is, if and only if
+$U\cap f^{-n}(U)\neq\emptyset$. If $n\geq1$, then we say that such a point $y$ \emph{returns} to $U$, as in
+Definition~\ref{def:conservative-map}(3). So $x$ is wandering if and only if it has an open neighbourhood $U$ to which no point of $U$
+returns. Equivalently, the sets $U,f^{-1}(U),f^{-2}(U),\dots$ are pairwise disjoint. Indeed a point $z\in f^{-i}(U)\cap f^{-j}(U)$ with
+$i<j$ gives the point $f^i(z)\in U$, which returns to $U$ after $j-i$ steps, and a point of $U$ that returns to $U$ after $n$ steps lies in
+$U\cap f^{-n}(U)$.
+
+A stronger condition is also used as a definition: for every neighbourhood $U$ of $x$ there are infinitely many integers $n$ with
+$f^n(U)\cap U\neq\emptyset$. For continuous maps of Hausdorff spaces the two definitions agree
+(Proposition~\ref{prop:non-wandering-points-of-a-flow}(4)), but not for continuous maps of arbitrary spaces
+(Example~\ref{ex:non-wandering-points}(5)).
 
 \begin{proposition}[The non-wandering set]\label{prop:non-wandering-set}
 \uses{def:non-wandering-point, def:periodic-point, def:dense, def:interior-closure}
@@ -127,15 +133,17 @@ Let $X$ be a topological space, and let $f\colon X\to X$ be a map.
 (2) Let $U\subseteq X$ and $n\geq1$. The bijection $f^{-n}$ maps $f^n(U)\cap U$ onto $U\cap f^{-n}(U)$. So one of the two sets is empty if
 and only if the other one is.
 
-(3) This is Proposition~\ref{prop:non-wandering-points-under-semiconjugacies}(3) with $Y=X$ and $\pi=g=f$.
+(3) Proposition~\ref{prop:non-wandering-points-under-semiconjugacies}(3) with $Y=X$ and $\pi=g=f$ gives $f(\Omega(f))=\Omega(f)$, and the
+other equation follows, because $f$ is bijective.
 \end{proof}
 
-For a continuous map that is not injective the inclusion in (1) can be strict, also on a compact metrizable space
+For a continuous map that is not injective the inclusion in (1) can be strict, even on a compact metrizable space
 (Example~\ref{ex:non-wandering-points}(4)).
 
 \subsection{Maps without wandering points}\label{sec:maps-without-wandering-points}
 
-If all points are non-wandering for a continuous map, then every open set contains points that return to it as often as we wish.
+If all points are non-wandering for a continuous map, then every nonempty open set contains points that return to it any given number of
+times.
 
 \begin{lemma}[Repeated returns]\label{lem:repeated-returns}
 \uses{def:non-wandering-point, def:continuous-map}
@@ -149,12 +157,13 @@ $0\leq i\leq r$. In particular for every $m\in\mathbb{N}$ there are a point $z\i
 For $r=0$ we take $V=U$. Let integers $s_0,\dots,s_r$ and a set $V$ be given as in the claim for $r$. Since the points of $V$ are
 non-wandering and $V$ is a neighbourhood of them, there is $n\geq1$ such that $V'=V\cap f^{-n}(V)$ is not empty. This set is open, because
 $f^n$ is continuous. For $z\in V'$ we have $z\in U$, and $f^n(z)\in V$ gives $f^{n+s_i}(z)\in U$ for $0\leq i\leq r$. So the integers
-$0<n+s_0<n+s_1<\dots<n+s_r$ and the set $V'$ satisfy the claim for $r+1$. The last statement follows with $r=m$, since $s_m\geq m$.
+$0<n+s_0<n+s_1<\dots<n+s_r$ and the set $V'$ satisfy the claim for $r+1$. For the last statement we take $r=m$, a point $z\in V$, and
+$s=s_m$, which is at least $m$.
 \end{proof}
 
 Recurrent points are non-wandering, and so a dense set of recurrent points leaves no room for wandering points. On a Baire space with a
-countable base there is a converse. It is a counterpart, for Baire category, of the theorem on the recurrence of almost every point
-(Theorem~\ref{thm:almost-every-point-is-recurrent}).
+countable base the converse holds in a strong form. It is the counterpart, for Baire category, of the theorem that almost every point is
+recurrent for a conservative map of a second countable space (Theorem~\ref{thm:almost-every-point-is-recurrent}).
 
 \begin{theorem}[Recurrence in the absence of wandering points]\label{thm:recurrent-points-are-comeagre}
 \uses{def:non-wandering-point, def:recurrent-point, def:continuous-map, def:countability-axioms, def:baire-space, def:baire-property, def:dense}
@@ -176,24 +185,23 @@ Suppose that (a) holds, and let $(U_i)_{i\in I}$ be a countable base of $X$. For
 \[
 W_{i,m}=(X\setminus\overline{U_i})\cup\bigcup_{s\geq m}\big(U_i\cap f^{-s}(U_i)\big) .
 \]
-This set is open. We show that it is dense. Let $V\subseteq X$ be a nonempty open set. If $V$ does not meet $X\setminus\overline{U_i}$, then
-$V\subseteq\overline{U_i}$, and so $V\cap U_i$ is a nonempty open set. By Lemma~\ref{lem:repeated-returns} there are $z\in V\cap U_i$ and
-$s\geq m$ with $f^s(z)\in V\cap U_i$. Then $z\in V\cap W_{i,m}$. By Proposition~\ref{prop:comeagre}(1) the intersection of the sets
-$W_{i,m}$ is comeagre. Let $x$ be a point of this intersection, and let $U$ be a neighbourhood of $x$. There is $i\in I$ with
-$x\in U_i\subseteq U$. For every $m$ we have $x\in W_{i,m}$, and so there is $s\geq m$ with $f^s(x)\in U_i\subseteq U$. So $x$ is recurrent,
-and (c) follows.
+This set is open, because the maps $f^s$ are continuous. We show that it is dense. Let $V\subseteq X$ be a nonempty open set. If $V$ meets
+$X\setminus\overline{U_i}$, then it meets $W_{i,m}$. Otherwise $V\subseteq\overline{U_i}$, and so $V\cap U_i$ is a nonempty open set. By
+Lemma~\ref{lem:repeated-returns} there are $z\in V\cap U_i$ and $s\geq m$ with $f^s(z)\in V\cap U_i$. Then $z\in V\cap W_{i,m}$. By
+Proposition~\ref{prop:comeagre}(1) the intersection of the countably many sets $W_{i,m}$ is comeagre. Let $x$ be a point of this
+intersection, and let $U$ be a neighbourhood of $x$. There is $i\in I$ with $x\in U_i\subseteq U$. For every $m$ we have $x\in W_{i,m}$, and
+so there is $s\geq m$ with $f^s(x)\in U_i\subseteq U$. So $x$ is recurrent, and (c) follows.
 
 By Proposition~\ref{prop:baire-space-equivalences} comeagre subsets of a Baire space are dense. So (c) implies (b). If (b) holds, then
 $\Omega(f)$ contains a dense set by Proposition~\ref{prop:limit-points-are-non-wandering}(1), and (a) follows from
 Proposition~\ref{prop:non-wandering-set}(3).
 \end{proof}
 
-Let $k\geq1$ be an integer. Since $(f^k)^n=f^{kn}$, every point that is non-wandering for $f^k$ is non-wandering for $f$. If no point
-wanders, then there is a converse.
+Let $k\geq1$ be an integer. Since $(f^k)^n=f^{kn}$, every point that is non-wandering for $f^k$ is non-wandering for $f$. If $f$ is
+continuous and has no wandering points, then the converse holds as well.
 
 \begin{theorem}[Iterates of maps without wandering points]\label{thm:iterates-of-maps-without-wandering-points}
 \uses{def:non-wandering-point, def:continuous-map}
-\origin{\cite[Theorem~1, p.~488]{Gottschalk1946}}
 Let $X$ be a topological space, let $f\colon X\to X$ be a continuous map with $\Omega(f)=X$, and let $k\geq1$ be an integer. Then
 $\Omega(f^k)=X$.
 \end{theorem}
@@ -206,10 +214,10 @@ $f^{s_j-s_i}(w)=f^{s_j}(z)\in U$. Here $s_j-s_i$ is a positive multiple of $k$. 
 for $f^k$.
 \end{proof}
 
-Without the hypothesis $\Omega(f)=X$ the sets $\Omega(f^2)$ and $\Omega(f)$ can be different, also for a homeomorphism of a compact
+Without the hypothesis $\Omega(f)=X$ the sets $\Omega(f^2)$ and $\Omega(f)$ can be different, even for a homeomorphism of a compact
 metrizable space (Example~\ref{ex:non-wandering-points}(3)).
 
-An invariant measure can exclude wandering points.
+A measure can also exclude wandering points.
 
 \begin{proposition}[Strictly positive invariant measures]\label{prop:non-wandering-points-and-invariant-measures}
 \uses{def:non-wandering-point, def:conservative-map, def:measure-preserving-map, def:strictly-positive-measure}
@@ -224,9 +232,13 @@ $n\geq1$ with $f^n(y)\in U$. So $x\in\Omega(f)$. A map that preserves a finite m
 Theorem~\ref{thm:finite-invariant-measures-are-conservative}(2).
 \end{proof}
 
+If $X$ is second countable as well, then even the recurrent points are dense in $X$
+(Corollary~\ref{cor:recurrence-under-strictly-positive-measures}(2)).
+
 \subsection{Orbits near the non-wandering set}\label{sec:orbits-near-the-non-wandering-set}
 
-A compact set of wandering points is covered by finitely many open sets to which no point returns. So no orbit can visit it often.
+A compact set of wandering points is covered by finitely many open sets to which none of their points returns. An orbit visits each of these
+sets at most once, and so it cannot visit the compact set often.
 
 \begin{theorem}[Visits to compact sets of wandering points]\label{thm:visits-far-from-the-non-wandering-set}
 \uses{def:non-wandering-point, def:compact-space, def:neighbourhood}
@@ -251,11 +263,12 @@ is closed, and so it is compact, and it does not meet $\Omega(f)$. Now (1) gives
 take $U=\emptyset$, and for a point $x\in X$ all numbers $n\in\mathbb{N}$ would satisfy $f^n(x)\notin U$, a contradiction.
 \end{proof}
 
-The number of the visits is bounded, but the times at which they take place are not bounded in general. For $f(x)=x^2$ on $[0,1]$ a point
-$x<1$ near $1$ reaches the interval $[\frac14,\frac12]$ late.
+The number of the visits is bounded, but the times at which they take place are not bounded in general. For $f(x)=x^2$ on $[0,1]$ the orbit
+of a point $x<1$ reaches the compact interval $[\frac14,\frac12]$ of wandering points the later, the closer $x$ is to $1$.
 
-A non-wandering point of $f$ need not be non-wandering for the restriction of $f$ to $\Omega(f)$, because the points that return to its
-neighbourhoods may themselves be wandering. If we pass to the restriction again and again, we arrive at the Birkhoff centre.
+A non-wandering point of a continuous map $f$ need not be non-wandering for the restriction of $f$ to $\Omega(f)$, because the points that
+return to its neighbourhoods may themselves be wandering. If we pass to the non-wandering set of the restriction again and again, we arrive
+at the Birkhoff centre.
 
 \begin{definition}[Birkhoff centre]\label{def:birkhoff-centre}
 \uses{def:non-wandering-point, def:ordinal, def:subspace, prop:non-wandering-set, prop:invariance-of-the-non-wandering-set}
@@ -310,23 +323,23 @@ $U_{n(\alpha)}$ meets $\Omega_\alpha$ but not $\Omega_{\alpha+1}$. For $\alpha<\
 and so $U_{n(\beta)}$ meets $\Omega_{\alpha+1}$, whereas $U_{n(\alpha)}$ does not. So the map $\alpha\mapsto n(\alpha)$ is injective, and
 $\rho$ is countable.
 
-(4) A closed subspace of a Polish space is a Polish space (Proposition~\ref{prop:polish-operations}(2)). Hence it is a Baire space by
-Theorem~\ref{thm:baire-category}, and Polish spaces are second countable by Theorem~\ref{thm:separable-metric-spaces}. In general the closed
-subspace $C=C(f)$ is a Baire space by hypothesis, and it is second countable by Proposition~\ref{prop:second-countable}(3). By (1) and
-Theorem~\ref{thm:recurrent-points-are-comeagre} the recurrent points of $f|_C$ are dense in $C$. The neighbourhoods in $C$ of a point of $C$
-are the intersections of its neighbourhoods in $X$ with $C$, and so these points are recurrent for $f$. Therefore $C$ is contained in the
-closure of the set of the recurrent points of $f$. The other inclusion follows from (2), because $C$ is closed.
+(4) A Polish space satisfies the hypothesis. It is second countable by Theorem~\ref{thm:separable-metric-spaces}, and its closed subspaces
+are Polish spaces (Proposition~\ref{prop:polish-operations}(2)) and hence Baire spaces (Theorem~\ref{thm:baire-category}). In general the
+closed subspace $C=C(f)$ is a Baire space by hypothesis, and it is second countable by Proposition~\ref{prop:second-countable}(3). By (1)
+and Theorem~\ref{thm:recurrent-points-are-comeagre} the recurrent points of $f|_C$ are dense in $C$. The neighbourhoods in $C$ of a point of
+$C$ are the intersections of its neighbourhoods in $X$ with $C$, and so these points are recurrent for $f$. Therefore $C$ is contained in
+the closure of the set of the recurrent points of $f$. The other inclusion follows from (2), because $C$ is closed.
 
-(5) We show by induction that every $\Omega_\alpha$ is not empty. For $\alpha=0$ this is the hypothesis. The set $\Omega_\alpha$ is closed
-in $X$, and so it is compact. If it is not empty, then so is $\Omega_{\alpha+1}$ by
+(5) We show by induction that no $\Omega_\alpha$ is empty. For $\alpha=0$ this is the hypothesis. The set $\Omega_\alpha$ is closed in $X$,
+and so it is compact. If it is not empty, then $\Omega_{\alpha+1}$ is not empty either, by
 Theorem~\ref{thm:visits-far-from-the-non-wandering-set}(2). For a limit ordinal the claim follows from
 Proposition~\ref{prop:compact-intersections}(1).
 \end{proof}
 
 \subsection{Non-wandering points of a flow}\label{sec:non-wandering-points-of-a-flow}
 
-For a flow whose times form a line it would be useless to ask only for a return after some positive time, because a point is still near its
-starting point after a short time. So we ask for returns after arbitrarily long times.
+For a flow of the real line it would be useless to ask only for a return after some positive time, because after a short time every point is
+still near its starting point. So the definition asks for returns after arbitrarily long times.
 
 \begin{definition}[Non-wandering points of a flow]\label{def:non-wandering-point-of-a-flow}
 \uses{def:topological-flow, def:neighbourhood}
@@ -379,7 +392,10 @@ $\varphi_t(V)\cap V\neq\emptyset$. Then $t>s$, and $\varphi_t(U)\cap U\neq\empty
 $\varphi_n=(\varphi_1)^n$ for $n\in\mathbb{N}$ (Proposition~\ref{prop:time-maps}(1)).
 \end{proof}
 
-In (4) the hypothesis on $X$ cannot be omitted (Example~\ref{ex:non-wandering-points}(5)).
+In (4) the hypothesis that $X$ is a Hausdorff space cannot be omitted (Example~\ref{ex:non-wandering-points}(5)).
+
+The iterates of a time map are themselves time maps. So in a Hausdorff space the non-wandering points of a time map are non-wandering for
+the flow. If the flow has no wandering points at all, then its time maps have none either.
 
 \begin{proposition}[Non-wandering points of the time maps]\label{prop:non-wandering-points-of-time-maps}
 \uses{def:non-wandering-point-of-a-flow, def:non-wandering-point, def:hausdorff-space}
@@ -418,23 +434,25 @@ under $\varphi_{nt}=(\varphi_t)^n$. Since $U$ was arbitrary, $\Omega(\varphi_t)=
 \subsection{Examples}\label{sec:non-wandering-points-examples}
 
 \begin{example}[Non-wandering sets]\label{ex:non-wandering-points}
-\uses{def:non-wandering-point, def:birkhoff-centre, def:non-wandering-point-of-a-flow, def:product-topology, def:periodic-point}
+\uses{def:non-wandering-point, def:birkhoff-centre, def:non-wandering-point-of-a-flow, def:product-topology, def:full-shift, def:subshift-over-monoid}
 \begin{enumerate}
 \item The translation $x\mapsto x+1$ of $\mathbb{R}$ has no non-wandering point.
 \item Let $Y$ be a topological space. The map $f(u,y)=(u,y^2)$ of $Y\times[0,1]$ into itself has the non-wandering set
   $\Omega(f)=Y\times\{0,1\}$. For a circle $Y$ the space is a closed cylinder, and $\Omega(f)$ consists of its two boundary circles.
 \item For a set $D$ of positive integers let $X_D$ be the set of the sequences $x\in\{0,1\}^{\mathbb{Z}}$ such that $x_i=1$ for at most two
-  integers $i$ and such that $j-i\in D$ if $i<j$ are two integers with $x_i=x_j=1$. The shift $\sigma(x)_i=x_{i+1}$ is a homeomorphism of
-  the compact metrizable space $X_D$ onto itself. Let $o\in X_D$ be the sequence with $o_i=0$ for all $i$, and let $e\in X_D$ be the
-  sequence with $e_0=1$ and $e_i=0$ for $i\neq0$. Let $k\geq1$. If $D$ contains infinitely many multiples of $k$, then
+  integers $i$ and such that $j-i\in D$ if $i<j$ are two integers with $x_i=x_j=1$. This set is a two-sided subshift
+  (Definition~\ref{def:subshift-over-monoid}). It is a compact metrizable space, and the shift $\sigma$, for which $\sigma(x)_i=x_{i+1}$, is
+  a homeomorphism of $X_D$ onto itself. Let $o\in X_D$ be the sequence with $o_i=0$ for all $i$, and let $e\in X_D$ be the sequence with
+  $e_0=1$ and $e_i=0$ for $i\neq0$. Let $k\geq1$. If $D$ contains infinitely many multiples of $k$, then
   $\Omega(\sigma^k)=\{o\}\cup\{\sigma^n(e):n\in\mathbb{Z}\}$. Otherwise $\Omega(\sigma^k)=\{o\}$. If $D$ is the set of the odd positive
   integers, then $\Omega(\sigma^2)=\{o\}\neq\Omega(\sigma)$. If $D$ is the set of all positive integers, then the restriction of $\sigma$ to
-  $\Omega(\sigma)$ has the non-wandering set $\{o\}$. So $\{o\}$ is the Birkhoff centre, and its depth is $2$. For this set $D$ there are
-  also a compact metrizable space $Y$, a homeomorphism $g$ of $Y$ onto itself, and a continuous surjective map $\pi\colon Y\to X_D$ with
-  $\pi\circ g=\sigma\circ\pi$ and $\pi(\Omega(g))=\{o\}\neq\Omega(\sigma)$.
+  $\Omega(\sigma)$ has the non-wandering set $\{o\}$. So $\{o\}$ is the Birkhoff centre of $\sigma$, and its depth is $2$. For this set $D$
+  there are also a compact metrizable space $Y$, a homeomorphism $g$ of $Y$ onto itself, and a continuous surjective map
+  $\pi\colon Y\to X_D$ with $\pi\circ g=\sigma\circ\pi$ and $\pi(\Omega(g))=\{o\}\neq\Omega(\sigma)$.
 \item Let $Z$ be the set of the sequences $z\in\{0,1\}^{\mathbb{N}}$ such that $z_i=1$ for at most two $i\in\mathbb{N}$ and such that
-  $z_0=1$ if there are two. The map $\tau(z)_i=z_{i+1}$ of the compact metrizable space $Z$ into itself is continuous. The sequence
-  $(1,0,0,\dots)$ is a non-wandering point of $\tau$, but it is not the image of a non-wandering point.
+  $z_0=1$ if there are two. This set is a one-sided subshift. It is a compact metrizable space, and the shift, for which
+  $\tau(z)_i=z_{i+1}$, is a continuous map $\tau$ of $Z$ into itself. The sequence $(1,0,0,\dots)$ is a non-wandering point of $\tau$, but
+  it is not the image of a non-wandering point.
 \item Let $X=\{x,y,p\}$ be the space with the open sets $\emptyset$, $\{y\}$, $\{x,y\}$, and $X$, and let $f(y)=x$ and $f(x)=f(p)=p$. The
   map $f$ is continuous, and $x$ is a non-wandering point of $f$, but not a non-wandering point of the flow of $\mathbb{N}$ that consists of
   the iterates of $f$.
@@ -442,17 +460,19 @@ under $\varphi_{nt}=(\varphi_t)^n$. Since $U$ was arbitrary, $\Omega(\varphi_t)=
 \end{example}
 
 \begin{proof}
-\uses{prop:non-wandering-set, prop:non-wandering-points-under-semiconjugacies, def:birkhoff-centre, thm:tychonoff, prop:compact-sets, prop:product-topology, prop:product-continuity, thm:compact-metrizable, prop:second-countable, prop:hausdorff-permanence, prop:discrete-time-flows, def:non-wandering-point}
+\uses{prop:non-wandering-set, prop:non-wandering-points-under-semiconjugacies, def:birkhoff-centre, def:pattern, prop:forbidden-patterns-define-subshifts, prop:invariant-sets-of-configurations, prop:topology-of-subshifts, prop:shift-maps, prop:powers-of-shift-maps, prop:product-topology, prop:product-continuity, prop:discrete-time-flows, def:non-wandering-point}
 (1) If $U$ is an open interval of length $1$, then $U+n$ does not meet $U$ for $n\geq1$.
 
 (2) The points of $Y\times\{0,1\}$ are fixed. Let $u\in Y$ and $0<y<1$. Since $y^2<y$, there is $b$ with $y<b\leq1$ and $b^2<y$, and then
 there is $a$ with $b^2<a<y$. Let $U=Y\times(a,b)$. The $n$th iterate of $f$ maps a point $(u',y')\in U$ to $(u',y'^{2^n})$, and
 $y'^{2^n}\leq y'^2<b^2<a$ for $n\geq1$. So no point of $U$ returns to $U$, and $(u,y)$ is wandering.
 
-(3) The product $\{0,1\}^{\mathbb{Z}}$ of discrete spaces is a compact Hausdorff space (Theorem~\ref{thm:tychonoff}) with a countable base,
-and the shift is a homeomorphism of it onto itself. Whether a sequence violates one of the conditions can be seen from finitely many of its
-members. So $X_D$ is closed. The conditions are invariant under $\sigma$ and $\sigma^{-1}$. Hence $\sigma$ is a homeomorphism of $X_D$ onto
-itself, and $X_D$ is compact and metrizable by Theorem~\ref{thm:compact-metrizable}(1).
+(3) The set $X_D$ consists of the sequences in which no pattern of the following two kinds occurs: the patterns with a support $\{0,n\}$ and
+the constant value $1$, where $n\geq1$ and $n\notin D$, and the patterns with a support $\{0,m,n\}$ and the constant value $1$, where
+$1\leq m<n$. So it is a subshift by Proposition~\ref{prop:forbidden-patterns-define-subshifts}. It is compact and metrizable by
+Proposition~\ref{prop:topology-of-subshifts}, because the discrete space $\{0,1\}$ is compact and Polish. The shift maps $\sigma=\sigma_1$
+and $\sigma_{-1}$ are continuous and inverse to each other (Propositions~\ref{prop:shift-maps}(2) and~\ref{prop:powers-of-shift-maps}(2)),
+and they map $X_D$ into itself. Hence $\sigma$ is a homeomorphism of $X_D$ onto itself.
 
 The point $o$ is fixed. Let $x\in X_D$ be a sequence with $x_i=x_j=1$ for two integers $i<j$. The set $\{x'\in X_D:x'_i=x'_j=1\}$ is open,
 and $x$ is its only point. For $n\geq1$ the sequence $\sigma^n(x)$ has the value $1$ at $i-n$ and $j-n$, and so $\sigma^n(x)\neq x$. Hence
@@ -469,16 +489,20 @@ $\{\sigma^n(e)\}$ is open for every $n\in\mathbb{Z}$, since $\sigma^n(e)$ is the
 Its images under the iterates $\sigma^m$ with $m\geq1$ are different from it. So these points are wandering for the restriction of $\sigma$
 to $\Omega(\sigma)$, and $o$ is a fixed point. Let $Y$ be the set of the sequences $y\in\{0,1,2\}^{\mathbb{Z}}$ that have the value $1$ at
 most once and the value $2$ at most once, let $g$ be the shift of $Y$, and let $\pi(y)$ be the sequence that arises from $y$ if the value
-$2$ is replaced by $1$. As before $Y$ is compact and metrizable, and $g$ is a homeomorphism. The map $\pi$ is continuous and surjective, and
-it commutes with the shifts. If $y\in Y$ is not the sequence $0$, then $y_i=a\neq0$ for some $i$. For $y'\in Y$ with $y'_i=a$ and $n\geq1$
-we have $g^n(y')_i=y'_{i+n}\neq a$. So $y$ is wandering, and $\Omega(g)$ consists of the sequence $0$.
+$2$ is replaced by $1$. As before $Y$ is a subshift, because it is given by the forbidden patterns with a support $\{0,n\}$, $n\geq1$, and
+the constant value $1$ or $2$. So it is compact and metrizable, and $g$ is a homeomorphism. The map $\pi$ is continuous
+(Proposition~\ref{prop:product-continuity}) and surjective, and it commutes with the shifts. If $y\in Y$ is not the constant sequence $0$,
+then $y_i=a\neq0$ for some $i$. For $y'\in Y$ with $y'_i=a$ and $n\geq1$ we have $g^n(y')_i=y'_{i+n}\neq a$. So $y$ is wandering, and
+$\Omega(g)$ consists of the constant sequence $0$, which is fixed and has the image $o$ under $\pi$.
 
-(4) As in (3) the space $Z$ is compact and metrizable, and $\tau$ is continuous on $\{0,1\}^{\mathbb{N}}$. If $z\in Z$ has the value $1$
-twice, then one of the two places is $0$, and so $\tau(z)$ has the value $1$ only once. Hence $\tau(Z)\subseteq Z$. Let $e=(1,0,0,\dots)$
-and $m\in\mathbb{N}$. For $n>m$ the sequence $z$ with the value $1$ at the places $0$ and $n$ agrees with $e$ at the places $0,\dots,m$, and
-$\tau^n(z)=e$. So $e\in\Omega(\tau)$. Let $\tau(z)=e$. Then $z_1=1$ and $z_i=0$ for $i\geq2$. The set of the $z'\in Z$ with $z'_0=z_0$ and
-$z'_1=1$ is open. If $z_0=1$, then its elements have the value $1$ already twice, and if $z_0=0$, then they have this value at most once. In
-both cases $z$ is the only element of this set. Moreover $\tau^n(z)\neq z$ for $n\geq1$, since $\tau^n(z)_1=z_{n+1}=0$. So $z$ is wandering.
+(4) If a sequence violates one of the conditions, then so does every sequence that has the same values at a suitable finite set of places.
+So $Z$ is closed. If $z\in Z$ has the value $1$ twice, then one of the two places is $0$, and so $\tau(z)$ has the value $1$ only once.
+Hence $\tau(Z)\subseteq Z$, and $Z$ is a subshift by Proposition~\ref{prop:invariant-sets-of-configurations}(2). As in (3) it is compact and
+metrizable, and $\tau$ is continuous. Let $e=(1,0,0,\dots)$ and $m\in\mathbb{N}$. For $n>m$ the sequence $z$ with the value $1$ at the
+places $0$ and $n$ agrees with $e$ at the places $0,\dots,m$, and $\tau^n(z)=e$. So $e\in\Omega(\tau)$. Let $\tau(z)=e$. Then $z_1=1$ and
+$z_i=0$ for $i\geq2$. The set of the $z'\in Z$ with $z'_0=z_0$ and $z'_1=1$ is open. If $z_0=1$, then its elements have the value $1$ at the
+places $0$ and $1$ and nowhere else. If $z_0=0$, then they have this value at most once, and so only at the place $1$. In both cases $z$ is
+the only element of this set. Moreover $\tau^n(z)\neq z$ for $n\geq1$, since $\tau^n(z)_1=z_{n+1}=0$. So $z$ is wandering.
 
 (5) The preimages of $\{y\}$ and of $\{x,y\}$ are $\emptyset$ and $\{y\}$, and so $f$ is continuous. Every neighbourhood of $x$ contains
 $U=\{x,y\}$. We have $f(U)=\{x,p\}$ and $f^n(U)=\{p\}$ for $n\geq2$. So $f^n(U)$ meets $U$ for $n=1$, but not for $n\geq2$.
@@ -487,52 +511,58 @@ $U=\{x,y\}$. We have $f(U)=\{x,p\}$ and $f^n(U)=\{p\}$ for $n\geq2$. So $f^n(U)$
 \history
 
 Wandering and non-wandering points are defined in a paper of Birkhoff of 1926, for the flow of a system of differential equations with
-analytic right-hand sides on a closed manifold. A point that is not a rest point is called wandering there if a small neighbourhood never
+analytic right-hand sides on a closed manifold. The paper first recalls that, if the system has an invariant integral with a finite total
+value, then every small region overlaps its first position again, by the argument of Poincaré's recurrence theorem
+\cite[p.~82]{Birkhoff1926}. For an arbitrary system it calls a point that is not a rest point wandering if a small neighbourhood never
 overlaps its first position again, once it has left it \cite[Section~2, pp.~82--83]{Birkhoff1926}. The paper shows that the wandering points
-form an open set \cite[p.~83]{Birkhoff1926}, that every wandering point tends to the set of the non-wandering points in both directions of
-time \cite[p.~84]{Birkhoff1926}, and that the total time that a wandering point spends outside a given neighbourhood of this set is bounded
-by a number that does not depend on the point \cite[Section~3, p.~85]{Birkhoff1926}. The proof covers the complement of the neighbourhood by
-finitely many sets that never return, as in Theorem~\ref{thm:visits-far-from-the-non-wandering-set}. The paper then repeats the passage to
-the non-wandering points along the ordinals. This process ends after countably many steps with a set of motions that it calls central
-\cite[Section~4, pp.~86--88]{Birkhoff1926}. The seventh chapter of Birkhoff's book of 1927 contains the same theory. It begins with the
-remark that for a system with a finite invariant volume every small neighbourhood overlaps its first position again, by the argument of
-Poincaré's recurrence theorem \cite[Chapter~VII, \S\S~1--4, pp.~189--197]{Birkhoff1927}.
+form an open set \cite[p.~83]{Birkhoff1926} and that every wandering point tends to the set of the non-wandering points in both directions
+of time. The proof covers the complement of a neighbourhood of this set by finitely many sets that never return, as in
+Theorem~\ref{thm:visits-far-from-the-non-wandering-set} \cite[p.~84]{Birkhoff1926}. It follows that the total time that a wandering point
+spends outside the neighbourhood is bounded by a number that does not depend on the point \cite[Section~3, p.~85]{Birkhoff1926}. The paper
+then repeats the passage to the non-wandering points along the ordinals. This process ends after countably many steps with a set of motions
+that it calls central \cite[Section~4, pp.~86--88]{Birkhoff1926}. The first four sections of the seventh chapter of Birkhoff's book of 1927
+are taken from this paper, as a footnote there says \cite[Chapter~VII, \S\S~1--4, pp.~189--197]{Birkhoff1927}.
 
-In 1928 Birkhoff and Smith transferred the theory to homeomorphisms of a closed orientable surface that preserve the orientation. They show
-that the limit points of all orbits are non-wandering, and that at most $k$ points of an orbit of wandering points lie outside a given
-neighbourhood of the non-wandering set, where $k$ does not depend on the orbit \cite[\S~2, pp.~350--352]{BirkhoffSmith1928}. The centre is
-the largest closed invariant set all of whose points are non-wandering for the restriction of the map to this set
-\cite[\S~2, p.~353]{BirkhoffSmith1928}. They prove that it is the closure of the set of the points that return infinitely often to each of
-their neighbourhoods in both directions of time \cite[Theorem~2, pp.~353--355]{BirkhoffSmith1928}. This is the statement of
-Theorem~\ref{thm:birkhoff-centre}(4) for these maps, with recurrence in both directions.
+In 1928 Birkhoff and Smith transferred the theory to homeomorphisms of a closed orientable surface that preserve the orientation
+\cite[p.~346]{BirkhoffSmith1928}. They show that the limit points of all orbits are non-wandering, and that at most $k$ points of a
+two-sided orbit of wandering points lie outside a given neighbourhood of the non-wandering set, where $k$ depends only on the neighbourhood
+\cite[\S~2 and Theorem~1, p.~351]{BirkhoffSmith1928}. The centre is the largest closed invariant set all of whose points are non-wandering
+for the restriction of the map to this set \cite[\S~2, p.~353]{BirkhoffSmith1928}. They prove that it is the closure of the set of the
+points that return infinitely often to each of their neighbourhoods in both directions of time
+\cite[Theorem~2, pp.~353--355]{BirkhoffSmith1928}. This is the statement of Theorem~\ref{thm:birkhoff-centre}(4) for these maps, with
+recurrence in both directions.
 
-In 1939 Hilmy considered flows of the real line on a complete separable metric space with a measure that is positive on nonempty open sets.
-If every nonempty open set meets its images at arbitrarily late times, then all points outside a set of the first category return
-arbitrarily near to their initial position at arbitrarily late times, in both directions of time \cite[Theorem~IV, p.~158]{Hilmy1939}. This
-is a part of Theorem~\ref{thm:recurrent-points-are-comeagre} for these flows. Hilmy presents it as a sharper form of a theorem of Birkhoff,
-and as the dual of Poincaré's recurrence theorem, with sets of the first category in place of sets of measure zero
-\cite[pp.~149 and~157]{Hilmy1939}.
+In 1939 Hilmy considered flows of the real line on a complete separable metric space with a measure that is positive on nonempty open sets
+\cite[p.~149]{Hilmy1939}. If every nonempty open set meets its images at arbitrarily late times, then all points outside a set of the first
+category return arbitrarily near to their initial position at arbitrarily late times, in both directions of time
+\cite[Theorem~IV, p.~158]{Hilmy1939}. This is a part of Theorem~\ref{thm:recurrent-points-are-comeagre} for these flows. Hilmy presents it
+as a sharper form of a theorem of Birkhoff, in which the recurrent points are dense, and as the dual of Poincaré's recurrence theorem, with
+sets of the first category in the place of sets of measure zero \cite[pp.~149, 157, and~158]{Hilmy1939}.
 
-For continuous maps of arbitrary topological spaces Gottschalk's note of 1946 calls a point non-wandering if every neighbourhood of it meets
-infinitely many of its images, and proves Theorem~\ref{thm:iterates-of-maps-without-wandering-points}
+In 1945 Erdős and Stone proved that a point of a topological space that is recurrent for a continuous map $f$ is recurrent for every iterate
+$f^k$ with $k\geq1$ \cite[Theorem~I, p.~126]{ErdosStone1945}. The proof adds $k$ return times that are congruent to each other modulo $k$.
+Gottschalk's note of 1946 has the corresponding result for non-wandering points, which is
+Theorem~\ref{thm:iterates-of-maps-without-wandering-points} for continuous maps of spaces that satisfy a separation axiom. A point is called
+non-wandering there if every neighbourhood $U$ of it meets the images $f^n(U)$ for infinitely many $n$
 \cite[Theorem~1, p.~488]{Gottschalk1946}. The book of Gottschalk and Hedlund of 1955 treats these notions for actions of commutative
 topological groups that are generated by a compact neighbourhood of the neutral element. A non-wandering point is called regionally
 recurrent there, and these points form a closed invariant set \cite[7.13, p.~66]{GottschalkHedlund1955}. If all points are regionally
 recurrent and the space is metrizable, then the recurrent points form a residual $G_\delta$ set \cite[7.15, p.~66]{GottschalkHedlund1955}.
-The book deduces that on a complete metric space all points are regionally recurrent if and only if the recurrent points are dense, and that
-the centre is the closure of the set of the recurrent points \cite[7.16 and~7.20, pp.~66--67]{GottschalkHedlund1955}. It calls the statement
-on residual sets the topological analogue of Poincaré's recurrence theorem, and refers to Hilmy \cite[7.25, p.~68]{GottschalkHedlund1955}.
-It also proves that all points are regionally recurrent for the group if and only if they are so for a given closed subgroup $S$ with $T=SK$
-for a compact set $K$, where $T$ is the group \cite[7.21, p.~67]{GottschalkHedlund1955}. For flows of the real line this gives
-Proposition~\ref{prop:non-wandering-points-of-time-maps}(2). For continuous maps of a compact metric space Furstenberg's book of 1981 shows
-that the recurrent points contain a residual set if no nonempty open set is wandering
-\cite[Theorem~1.27 and its proof, p.~38]{Furstenberg1981}.
+The book deduces for complete metric spaces that all points are regionally recurrent if and only if the recurrent points are dense, and that
+the centre is the closure of the set of the recurrent points \cite[7.16 and~7.20, pp.~66--67]{GottschalkHedlund1955}. It credits the
+transfinite construction of the centre to Birkhoff, calls the statement on residual sets the topological analogue of Poincaré's recurrence
+theorem, and refers for it to Hilmy \cite[7.25, p.~68]{GottschalkHedlund1955}. It also proves that all points are regionally recurrent for
+the group $T$ if and only if they are so for a given closed subgroup $S$ with $T=SK$ for a compact set $K$
+\cite[7.21, p.~67]{GottschalkHedlund1955}. For flows of the real line this gives
+Proposition~\ref{prop:non-wandering-points-of-time-maps}(2).
 
 In 1967 Smale proposed to compare diffeomorphisms of a manifold up to topological conjugacy on their non-wandering sets, and credited the
-non-wandering points to Birkhoff. The notation $\Omega(f)$ is used there \cite[Section~1.1, p.~749]{Smale1967}. Coven and Nitecki proved in
-1981 that $\Omega(f^n)=\Omega(f)$ for every odd $n$ if $f$ is a continuous map of a compact interval into itself
-\cite[Main Theorem, p.~10]{CovenNitecki1981}. They also gave a differentiable map $f$ of the interval with $\Omega(f^2)\neq\Omega(f)$
-\cite[Proposition~1.1, pp.~10--11]{CovenNitecki1981}.
+non-wandering points to Birkhoff. The notation $\Omega(f)$ is used there \cite[Section~1.1, p.~749]{Smale1967}. For continuous maps of a
+compact metric space Furstenberg's book of 1981 shows that the recurrent points contain a residual set if no nonempty open set is wandering
+\cite[Theorem~1.27 and its proof, p.~38]{Furstenberg1981}. In the same year Coven and Nitecki proved that $\Omega(f^n)=\Omega(f)$ for every
+odd $n\geq1$ if $f$ is a continuous map of a compact interval into itself. They recall that the two sets can differ even for diffeomorphisms
+of surfaces \cite[Main Theorem, p.~9]{CovenNitecki1981}, and they give a differentiable map $f$ of the interval with
+$\Omega(f^2)\neq\Omega(f)$ \cite[Proposition~1.1, pp.~10--11]{CovenNitecki1981}.
 
 % formalisation-note
 
