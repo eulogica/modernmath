@@ -107,6 +107,9 @@ jobs:
           python3 formal/tools/verify_certificates.py _certificates \
             --formal-data-commit "$data_commit" | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Test the certificate tools and the permissions of the workflows
+        run: python3 -m unittest discover -s formal/tools/tests -p 'test_*.py'
+
       - name: Count the flags of the results (certified, published, preprint)
         run: python3 latex/tools/status.py
 

@@ -13,9 +13,11 @@ reviewed. A file that is not a valid certificate for the tag of its name, or who
 and label do not name each other in latex/tags, is left out.
 
 The fixture is the exact certificate of tag 9300 issued at commit 92450a2 (run
-51836222911; its Lean files, toolchain and pins are unchanged on main when these tests
-were written). The older 9300 at formal-data 087607f, issued at 6ccbeda, is kept to show
-that a certificate whose files have since changed is stale. No test here verifies a signature: verification manifests are
+51836222911), read against the files of that commit that it depends on
+(tree-9300-92450a2.json), not against the repository as it is now: a later change of the
+Lean library makes the certificate stale on the site, and must not make these tests fail.
+The older 9300 at formal-data 087607f, issued at 6ccbeda from other files, is stale there.
+No test here verifies a signature: verification manifests are
 written by the tests.
 
   python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
@@ -39,6 +41,7 @@ import ledger  # noqa: E402
 
 REAL = ROOT / "formal" / "tools" / "tests" / "data" / "9300-92450a2.json"
 OLD = ROOT / "formal" / "tools" / "tests" / "data" / "9300.json"
+TREE = ROOT / "formal" / "tools" / "tests" / "data" / "tree-9300-92450a2.json"
 LABEL = "prop:generically-ergodic-not-smooth"
 DECL = "ModernMath.not_isSmooth_of_isGenericallyErgodic"
 STATEMENTS = "ModernMath/Statements/MathematicalLogic/BorelReducibility.lean"
@@ -54,6 +57,13 @@ class CertificatesTest(unittest.TestCase):
         self.folder = Path(self.temp.name) / "certs"
         self.folder.mkdir()
         self.manifest = Path(self.temp.name) / "certs.verification.json"
+        self.root = Path(self.temp.name) / "repository"
+        tree = json.loads(TREE.read_text(encoding="utf-8"))["files"]
+        for name, text in tree.items():
+            path = self.root / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8", newline="\n")
+        self.pins = formal.direct_pins(tree["formal/lean/lakefile.toml"])
 
     def put(self, name="9300.json", cert=None, raw=None):
         path = self.folder / name
@@ -70,10 +80,16 @@ class CertificatesTest(unittest.TestCase):
                            tag=n[:-5], attestation=ATTESTED) for n in names}
         (where or self.manifest).write_text(json.dumps(dict(certificates=records)), encoding="utf-8")
 
-    def read(self, reviewed=()):
+    def read(self, reviewed=(), pins=()):
+        """The certificates as read against the frozen files. pins: the dependency pins at
+        issuance, None when they cannot be read, by default those of the frozen files."""
+        pins = self.pins if pins == () else pins
         items = [dict(decl=d, file=STATEMENTS, group=2) for d in reviewed]
         with mock.patch.object(ledger, "native", return_value=[]), \
                 mock.patch.object(ledger, "classify", return_value=items), \
+                mock.patch.object(formal, "ROOT", self.root), \
+                mock.patch.object(formal, "FORMAL", self.root / "formal"), \
+                mock.patch.object(formal, "issuance_pins", return_value=pins), \
                 mock.patch.dict("os.environ", {"MODERNMATH_CERTIFICATE_VERIFICATION": ""}):
             return formal.read_certificates(self.folder)
 
@@ -82,7 +98,7 @@ class CertificatesTest(unittest.TestCase):
 
     # ---- the real certificates
 
-    def test_older_issuance_is_stale_now(self):
+    def test_older_issuance_is_stale(self):
         self.put(raw=OLD.read_bytes())
         self.authenticate("9300.json")
         c = self.read(reviewed=[DECL])[LABEL]
@@ -92,6 +108,17 @@ class CertificatesTest(unittest.TestCase):
         self.assertFalse(c["current"])
         self.assertFalse(c["counts"])
 
+    def test_later_changes_of_the_library_make_it_stale(self):
+        self.put()
+        self.authenticate("9300.json")
+        new = self.root / "formal/lean/ModernMath/Defs/Other/New.lean"
+        new.parent.mkdir(parents=True)
+        new.write_text("module\n", encoding="utf-8")
+        c = self.read(reviewed=[DECL])[LABEL]
+        self.assertEqual(c["changed"], ["formal/lean/ModernMath/Defs/Other/New.lean"])
+        self.assertTrue(c["authenticated"])
+        self.assertFalse(c["current"])
+        self.assertFalse(c["counts"])
 
     def test_authenticated_current_not_reviewed(self):
         self.put()
@@ -247,19 +274,25 @@ class CertificatesTest(unittest.TestCase):
     def test_other_tau_ceti_pin_is_stale(self):
         self.put()
         self.authenticate("9300.json")
-        pins = formal.issuance_pins(self.real())
-        self.assertIsNotNone(pins, "lakefile.toml at the issuance commit must be readable")
-        moved = dict(pins, TauCeti="2" * 40)
-        with mock.patch.object(formal, "issuance_pins", return_value=moved):
-            c = self.read(reviewed=[DECL])[LABEL]
+        c = self.read(reviewed=[DECL], pins=dict(self.pins, TauCeti="2" * 40))[LABEL]
         self.assertTrue(c["stale"])
         self.assertIn("the pin of TauCeti", c["drift"])
 
     def test_unknown_issuance_pins_are_stale(self):
         self.put()
         self.authenticate("9300.json")
-        with mock.patch.object(formal, "issuance_pins", return_value=None):
-            self.assertTrue(self.read(reviewed=[DECL])[LABEL]["stale"])
+        self.assertTrue(self.read(reviewed=[DECL], pins=None)[LABEL]["stale"])
+
+    def test_issuance_pins(self):
+        # From the lock when there is one; else from git, and None when git cannot say.
+        lock = dict(packages=[dict(name="mathlib", rev="3" * 40)])
+        self.assertEqual(formal.issuance_pins(dict(dependency_lock=lock)), {"mathlib": "3" * 40})
+        shown = mock.Mock(returncode=0, stdout=(self.root / "formal/lean/lakefile.toml")
+                          .read_text(encoding="utf-8"))
+        with mock.patch.object(formal.subprocess, "run", return_value=shown):
+            self.assertEqual(formal.issuance_pins(self.real()), self.pins)
+        with mock.patch.object(formal.subprocess, "run", return_value=mock.Mock(returncode=128)):
+            self.assertIsNone(formal.issuance_pins(self.real()))
 
     def test_coverage_claim_that_does_not_reconcile(self):
         cert = self.real()
