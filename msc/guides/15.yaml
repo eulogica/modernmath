@@ -46,12 +46,18 @@
       eigenvalues of a matrix lie in discs that are read off its entries.
     - >-
       A [bilinear form](15-linear-algebra/05-bilinear-forms) is a scalar-valued function of
-      two vectors that is linear in each of them, and the
+      two vectors that is linear in each of them. A
+      [sesquilinear form](15-linear-algebra/30-sesquilinear-forms), such as the inner product
+      of a complex Hilbert space, is linear in one of the two vectors and, up to an
+      automorphism of the ring of scalars, linear in the other. The
       [tensor product](15-linear-algebra/07-tensor-products-of-modules) of two modules over a
       commutative ring turns all bilinear maps on them into linear maps. The
       [exterior algebra](15-linear-algebra/10-exterior-algebra) does the same for alternating
       maps, and [Clifford algebras](15-linear-algebra/11-clifford-algebras) are attached to
-      [quadratic forms](15-linear-algebra/06-quadratic-forms).
+      [quadratic forms](15-linear-algebra/06-quadratic-forms). The
+      [pin and spin groups](15-linear-algebra/32-pin-and-spin-groups) consist of invertible
+      elements of a Clifford algebra, and they act on the underlying space by isometries of
+      the quadratic form.
   start:
     - heading: Vector spaces and matrices
       entries:
