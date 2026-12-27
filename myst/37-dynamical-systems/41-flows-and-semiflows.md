@@ -693,11 +693,11 @@ The sets $S$ of {prf:ref}`thm-time-coordinates` are global versions of local sec
 section, and the statement that there is one through every point that is not a rest point, to Whitney, and the proof of the statement to
 Bebutov (pp. 99–100 and 102–103 of {cite}`Nemytskii1949`). The survey characterises the dynamical systems on a locally compact space with a
 countable base that can be mapped homeomorphically to a system of parallel straight lines in a Hilbert space: these are the ones for which
-all pairs of points are wandering (p. 122 of {cite}`Nemytskii1949`). It says that Nemytskii proved results of this kind for regions of
-$\mathbb{R}^n$ in the 1930s, and that Bebutov extended them to locally compact spaces in 1939 (p. 125 of {cite}`Nemytskii1949`). In a
-preprint of 2010 Akin and Auslander define parallelisable flows as in {prf:ref}`def-parallelisable-flow`, for $T=\mathbb{R}$, and credit the
-theory to a paper of Antosiewicz and Dugundji of 1961 and to one of Markus of 1969 (Section 6 of {cite}`AkinAuslander2010`). The preprint
-has not been refereed, and we have not seen these two papers, nor those of Whitney and Bebutov. For flows of the plane without rest points
+all pairs of points are wandering (p. 122 of {cite}`Nemytskii1949`). It says that Nemytskii had proved such theorems for the $n$-dimensional
+space in the 1930s, and that Bebutov extended them to locally compact spaces in 1939 (p. 125 of {cite}`Nemytskii1949`). In a preprint of
+2010 Akin and Auslander define parallelisable flows as in {prf:ref}`def-parallelisable-flow`, for $T=\mathbb{R}$, and credit the theory to a
+paper of Antosiewicz and Dugundji of 1961 and to one of Markus of 1969 (Section 6 of {cite}`AkinAuslander2010`). The preprint has not been
+refereed. We have not seen the papers of Antosiewicz and Dugundji, Markus, Whitney, and Bebutov. For flows of the plane without rest points
 Leśniak uses the same notion (p. 2 of {cite}`Lesniak2007`).
 
 % formalisation-note

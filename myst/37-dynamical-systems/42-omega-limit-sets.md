@@ -596,9 +596,10 @@ equations of the first order with analytic right-hand sides. For a motion that s
 positive distance from the singularities of the system he proved that the omega-limit points form a set of motions that have the same
 property in both directions of the time, and that the distance of the moving point to this set tends to zero (Théorème I, pp. 309–310 of
 {cite}`Birkhoff1912`). He used the limit sets to define minimal sets and recurrent motions, which are the subject of Page
-{prf:ref}`sec-minimal`. Nemytskii's survey of 1949 gives the definitions for one-parameter groups of homeomorphisms of a complete separable
-metric space, credits them to Birkhoff, and classifies the trajectories by their limit sets (Chapter I, § 1, p. 93 of
-{cite}`Nemytskii1949`).
+{prf:ref}`sec-minimal`. Every point of a recurrent motion is an omega-limit point of the motion, and he remarks that this property, which is
+the one of {prf:ref}`prop-closure-of-a-forward-orbit`(2), does not characterise the recurrent motions (p. 311 of {cite}`Birkhoff1912`).
+Nemytskii's survey of 1949 gives the definitions for one-parameter groups of homeomorphisms of a complete separable metric space, credits
+them to Birkhoff, and classifies the trajectories by their limit sets (Chapter I, § 1, p. 93 of {cite}`Nemytskii1949`).
 
 {prf:ref}`thm-limit-set-of-a-trajectory-in-a-compact-set` is proved in Teschl's textbook for the flows of vector fields on open subsets of
 $\mathbb{R}^n$, with the connectedness of the limit set, which Birkhoff's theorem does not mention (Lemmas 6.5–6.7 of {cite}`Teschl2012`).
