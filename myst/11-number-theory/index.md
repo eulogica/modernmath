@@ -52,6 +52,8 @@ of the inversion formula for [partially ordered sets](#sec-incidence-algebras). 
 [quadratic fields](#sec-dirichlet-unit-theorem), and a special case of them with the
 [Diophantine sets](#sec-diophantine-sets) in the area of mathematical logic.
 
+The study of polynomials leads to two counting questions. How often does a random polynomial with independent signs factor ([](#sec-random-littlewood-polynomials))? How many integer matrices have a given characteristic polynomial ([](#sec-prescribed-characteristic-polynomial)) or a reducible one ([](#sec-reducible-characteristic-polynomial))?
+
 ```{toctree}
 :maxdepth: 1
 :glob:

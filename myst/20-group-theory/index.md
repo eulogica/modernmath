@@ -94,6 +94,8 @@ the set of generators of a Coxeter group may be infinite. On the pages on [repre
 groups act from the left, with composition from right to left. Modules are unital.
 The inner product of characters is linear in the first variable.
 
+An enumeration of cycles gives upper bounds for their seminorms ([](#sec-effective-homology-seminorms)). The converse problem asks which seminorms can be realised ([](#sec-prescribing-group-homology)). For bounded cohomology one can also ask for an embedding preserving the seminorm ([](#sec-universal-embeddings-bounded-cohomology)).
+
 ```{toctree}
 :maxdepth: 1
 :glob:

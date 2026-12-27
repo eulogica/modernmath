@@ -31,6 +31,8 @@ Homotopies of maps on CW complexes are treated [in the same area](#sec-homotopy-
 Differential geometry.
 [Properly discontinuous actions](#sec-properly-discontinuous-actions) are treated in the area of topological groups.
 
+Fixing the fundamental group still allows a wide range of simplicial volumes. [](#sec-fixed-group-volume-spectrum) relates this range to effective upper bounds on the cost of integral homology classes.
+
 ```{toctree}
 :maxdepth: 1
 :glob:

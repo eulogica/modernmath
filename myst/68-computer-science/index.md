@@ -1,5 +1,5 @@
 ---
-description: "Computer science, the area 68-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Computer science, the area 68-XX of MSC2020 in ModernMath: quantum query models and worst-case bounds for Boolean functions."
 ---
 
 (sec-about-computer-science)=
@@ -11,8 +11,9 @@ with ZF.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the [tree of ModernMath](https://modernmath.com/msc/68-XX/) shows the area with
-its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+its sub-areas and subjects.
+
+A quantum algorithm can query a superposition of input positions. [](#sec-quantum-query-models) compares parallel queries with queries made in succession. [](#sec-quantum-query-complexity) asks how the number of queries needed for the hardest Boolean function changes as the allowed error decreases.
 
 ```{toctree}
 :maxdepth: 1
@@ -20,6 +21,10 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The two pages follow the unrefereed preprint of Luca Blanchi {cite}`BlanchiQuantum2026`.
 
 % formalisation-note
 
