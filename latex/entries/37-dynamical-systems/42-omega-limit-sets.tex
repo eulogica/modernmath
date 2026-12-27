@@ -606,8 +606,9 @@ under $\psi_t\circ\pi$.
 \end{example}
 
 \begin{proof}
-\uses{prop:points-of-a-limit-set, prop:limit-set-of-a-convergent-trajectory, prop:finite-forward-orbits, prop:rules-for-limit-sets,
-  prop:limit-sets-by-sequences, prop:metric-convergence, prop:pasting, prop:hausdorff-hierarchy, prop:t1-spaces, lem:continuous-real-functions, def:parallelisable-flow, prop:limit-sets-of-time-images, thm:minimal-period, prop:time-maps}
+\uses{prop:points-of-a-limit-set, prop:limit-set-of-a-convergent-trajectory, prop:finite-forward-orbits, prop:limit-sets-by-sequences,
+  prop:metric-convergence, prop:pasting, prop:hausdorff-hierarchy, prop:t1-spaces, lem:continuous-real-functions, def:parallelisable-flow,
+  prop:limit-sets-of-time-images, thm:minimal-period, prop:time-maps}
 (1) For $|z|=r\leq1$ the denominator is $1-r+re^t>0$, and so the map $(t,z)\mapsto\varphi_t(z)$ is continuous. The number $\varphi_t(z)$ has
 the absolute value $r_t=\frac{re^t}{1-r+re^t}\leq1$. We have
 \[
@@ -646,8 +647,9 @@ every $c\geq0$ and all large $k$ we have
 \[
 a(s_k+t)=(-1)^{n_k}\quad\text{and}\quad b(s_k+t)=b(s_k)+(-1)^{n_k}t\qquad\text{for }0\leq t\leq c .
 \]
-By these equations with $t=0$ the limit of every convergent sequence $\gamma(s_k)$ with $s_k\to\infty$ lies in $L_-\cup L_+$. So the set
-$X=C\cup L_-\cup L_+$ is closed in $\mathbb{R}^3$. For $t\geq0$ let
+By these equations with $t=0$ the limit of every convergent sequence $\gamma(s_k)$ with $s_k\to\infty$ lies in $L_-\cup L_+$. If $(s_k)$ has
+a bounded subsequence, then the limit lies in $C$, because $\gamma$ is continuous. So the set $X=C\cup L_-\cup L_+$ is closed in
+$\mathbb{R}^3$. For $t\geq0$ let
 \[
 \varphi_t(\gamma(s))=\gamma(s+t)\qquad\text{and}\qquad\varphi_t(\pm1,b,0)=(\pm1,b\pm t,0) .
 \]

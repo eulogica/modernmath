@@ -627,8 +627,9 @@ $$
 a(s_k+t)=(-1)^{n_k}\quad\text{and}\quad b(s_k+t)=b(s_k)+(-1)^{n_k}t\qquad\text{for }0\leq t\leq c .
 $$
 
-By these equations with $t=0$ the limit of every convergent sequence $\gamma(s_k)$ with $s_k\to\infty$ lies in $L_-\cup L_+$. So the set
-$X=C\cup L_-\cup L_+$ is closed in $\mathbb{R}^3$. For $t\geq0$ let
+By these equations with $t=0$ the limit of every convergent sequence $\gamma(s_k)$ with $s_k\to\infty$ lies in $L_-\cup L_+$. If $(s_k)$ has
+a bounded subsequence, then the limit lies in $C$, because $\gamma$ is continuous. So the set $X=C\cup L_-\cup L_+$ is closed in
+$\mathbb{R}^3$. For $t\geq0$ let
 
 $$
 \varphi_t(\gamma(s))=\gamma(s+t)\qquad\text{and}\qquad\varphi_t(\pm1,b,0)=(\pm1,b\pm t,0) .
