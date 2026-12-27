@@ -1,5 +1,5 @@
 ---
-description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations and distributions, transition kernels, Markov chains, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the law of large numbers, and the central limit theorem."
+description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, zero-one laws, conditional expectations and distributions, transition kernels, Markov chains, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the law of large numbers, the central limit theorem, filtrations, stopping times, martingales, Gaussian processes, and Brownian motion."
 ---
 
 (sec-about-probability)=
@@ -7,8 +7,9 @@ description: "Probability theory: probability spaces, random variables and their
 
 This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics Subject
 Classification. Its pages treat probability spaces, random variables, independence, conditional
-expectations and distributions, transition kernels, the usual distributions, moments, characteristic functions, Gaussian measures, convergence in distribution, the
-law of large numbers, and the central limit theorem. Permanent tags assigned in this area begin with Y.
+expectations and distributions, transition kernels, the usual distributions, moments, characteristic functions, Gaussian
+measures, convergence in distribution, the law of large numbers, the central limit theorem, martingales,
+Gaussian processes, and Brownian motion. Permanent tags assigned in this area begin with Y.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
 [tree of ModernMath](https://modernmath.com/msc/60-XX/) shows the area with its
@@ -27,7 +28,11 @@ theory* treats the [variance and the covariance, with Chebyshev's inequality](#s
 distributions](#sec-usual-distributions); [characteristic functions, with Lévy's continuity
 theorem](#sec-characteristic-functions); and [moment generating functions, with exponential
 inequalities](#sec-moment-generating-functions). *60Fxx Limit theorems in probability theory* treats the [strong law of
-large numbers](#sec-strong-law-of-large-numbers) and the [central limit theorem](#sec-central-limit-theorem).
+large numbers](#sec-strong-law-of-large-numbers) and the [central limit theorem](#sec-central-limit-theorem). *60Gxx Stochastic
+processes* treats [filtrations and stopping times](#sec-filtrations-and-stopping-times); [martingales, with optional
+stopping and Doob's inequalities](#sec-martingales), and their [convergence](#sec-martingale-convergence); [Gaussian processes
+and processes with independent increments](#sec-gaussian-processes); and [Kolmogorov's theorem on the continuity of the
+paths](#sec-kolmogorov-continuity-theorem). *60Jxx Markov processes* treats [Brownian motion](#sec-brownian-motion).
 
 The area rests on the area [Measure and integration](#sec-about-measure-and-integration), and in
 particular on the pages on [measures and their extension](#sec-measures-and-extension), on the

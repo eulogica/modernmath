@@ -1312,3 +1312,448 @@ prop:conditional-expectations-of-trajectories:
       given initial part. The second is the last claim of the page, for standard
       Borel spaces.
     checked: 2026-12-27
+
+# 16-filtrations-and-stopping-times
+
+def:filtration:
+  - decl: [MeasureTheory.Filtration, MeasureTheory.Filtration.rightCont,
+      MeasureTheory.Filtration.IsRightContinuous,
+      MeasureTheory.Filtration.IsComplete]
+    match: definition
+    note: >-
+      In Mathlib the times can be the elements of any preordered set. The
+      right-continuous filtration is defined such that it is the given one at
+      the times that are not limits of later times, as for the natural numbers.
+    checked: 2026-12-27
+
+def:adapted-process:
+  - decl: [MeasureTheory.Adapted, MeasureTheory.Filtration.natural,
+      MeasureTheory.IsProgressive, MeasureTheory.Filtration.predictable,
+      MeasureTheory.IsStronglyPredictable]
+    match: definition
+    note: >-
+      In this order: adapted processes, the natural filtration, progressive
+      processes, the predictable σ-algebra, and predictable processes. The
+      natural filtration and predictable processes are defined for strongly
+      measurable functions with values in topological spaces.
+    checked: 2026-12-27
+
+prop:adapted-progressive-predictable:
+  - decl: [MeasureTheory.IsProgressive.adapted,
+      MeasureTheory.StronglyAdapted.isStronglyProgressive_of_discrete,
+      MeasureTheory.IsStronglyPredictable.isStronglyProgressive,
+      MeasureTheory.IsStronglyPredictable.iff_measurable_add_one,
+      MeasureTheory.StronglyAdapted.isStronglyProgressive_of_continuous]
+    match: partial
+    note: >-
+      In this order: the two claims of (1), (2), (3), and (4) for processes with
+      continuous paths. Paths that are continuous from one side only are not
+      treated. From the second declaration on, the processes are strongly
+      measurable.
+    checked: 2026-12-27
+
+def:stopping-time:
+  - decl: [MeasureTheory.IsStoppingTime,
+      MeasureTheory.IsStoppingTime.measurableSpace]
+    match: definition
+    note: >-
+      The two definitions are the same as on the page, for times in any
+      preordered set.
+    checked: 2026-12-27
+
+prop:rules-for-stopping-times:
+  - decl: [MeasureTheory.isStoppingTime_of_measurableSet_eq,
+      MeasureTheory.isStoppingTime_of_measurableSet_lt_of_isRightContinuous,
+      MeasureTheory.isStoppingTime_const,
+      MeasureTheory.IsStoppingTime.measurableSpace_const,
+      MeasureTheory.IsStoppingTime.max, MeasureTheory.IsStoppingTime.min,
+      MeasureTheory.IsStoppingTime.add, MeasureTheory.IsStoppingTime.iInf,
+      MeasureTheory.IsStoppingTime.measurable,
+      MeasureTheory.IsStoppingTime.measurableSet_stopping_time_le_min,
+      MeasureTheory.IsStoppingTime.measurableSet_eq_stopping_time_min,
+      MeasureTheory.IsStoppingTime.measurableSpace_min,
+      MeasureTheory.IsStoppingTime.measurableSpace_mono,
+      MeasureTheory.IsStoppingTime.measurableSet_inter_le]
+    match: partial
+    note: >-
+      The first two are (1), the next six are (2), the next three are (3), and
+      the last three are (4). The sum of two stopping times is treated for
+      countable sets of times only. The supremum of a sequence is not among the
+      declarations.
+    checked: 2026-12-27
+
+thm:hitting-times:
+  - decl: MeasureTheory.Adapted.isStoppingTime_hittingAfter
+    match: partial
+    note: >-
+      This is (1), for the first time after a fixed time. Items (2) and (3), for
+      the times in [0, ∞), are not in Mathlib.
+    checked: 2026-12-27
+
+def:stopped-process:
+  - decl: [MeasureTheory.stoppedProcess, MeasureTheory.stoppedValue]
+    match: definition
+    note: >-
+      The value of the process at the time τ is defined everywhere there: where
+      τ is infinite, it is the value at an arbitrary time.
+    checked: 2026-12-27
+
+prop:measurability-of-stopped-processes:
+  - decl: [MeasureTheory.IsStronglyProgressive.stoppedProcess,
+      MeasureTheory.measurable_stoppedValue]
+    match: partial
+    note: >-
+      The two claims, for processes with values in a metrizable space. Processes
+      with values in a metrizable space are strongly measurable there.
+    checked: 2026-12-27
+
+prop:conditional-expectations-at-stopping-times:
+  - decl: [MeasureTheory.condExp_min_stopping_time_ae_eq_restrict_le,
+      MeasureTheory.condExp_stopping_time_ae_eq_restrict_eq]
+    match: general
+    note: >-
+      These are (1) and (2), for measures that need not be finite and for more
+      general sets of times.
+    checked: 2026-12-27
+
+# 17-martingales
+
+def:martingale:
+  - decl: [MeasureTheory.Martingale, MeasureTheory.Submartingale,
+      MeasureTheory.Supermartingale]
+    match: definition
+    note: >-
+      Supermartingales are defined directly there. The set of times can be any
+      preordered set, and the values of a submartingale can lie in an ordered
+      Banach space.
+    checked: 2026-12-27
+
+prop:rules-for-martingales:
+  - decl: [MeasureTheory.martingale_nat, MeasureTheory.submartingale_nat,
+      MeasureTheory.Submartingale.add,
+      MeasureTheory.Submartingale.smul_nonneg,
+      MeasureTheory.Submartingale.sup,
+      MeasureTheory.Submartingale.setIntegral_le, MeasureTheory.martingale_iff]
+    match: partial
+    note: >-
+      The first two are (1), and the others are (2), where the inequality for
+      the expectations holds on every event of the earlier σ-algebra. Items (3)
+      and (4) are not among the declarations.
+    checked: 2026-12-27
+
+ex:martingales:
+  - decl: MeasureTheory.martingale_condExp
+    match: partial
+    note: >-
+      This is (3).
+    checked: 2026-12-27
+
+thm:doob-decomposition:
+  - decl: [MeasureTheory.predictablePart, MeasureTheory.martingalePart,
+      MeasureTheory.isPredictable_predictablePart,
+      MeasureTheory.martingale_martingalePart,
+      MeasureTheory.martingalePart_add_predictablePart,
+      MeasureTheory.martingalePart_add_ae_eq,
+      MeasureTheory.predictablePart_add_ae_eq,
+      MeasureTheory.Submartingale.monotone_predictablePart]
+    match: partial
+    note: >-
+      The first two define the processes by the formula of the page, the next
+      three are the existence, the next two are the uniqueness, and the last one
+      is one direction of the last sentence. The other direction is not among
+      the declarations.
+    checked: 2026-12-27
+
+prop:martingale-transforms:
+  - decl: MeasureTheory.Submartingale.sum_smul_sub'
+    match: partial
+    note: >-
+      This is the claim for submartingales, with one bound for all the variables
+      of the predictable process. The claim for martingales is not stated there.
+    checked: 2026-12-27
+
+thm:optional-stopping:
+  - decl: [MeasureTheory.Submartingale.stoppedProcess,
+      MeasureTheory.Submartingale.integrable_stoppedValue,
+      MeasureTheory.Submartingale.expected_stoppedValue_mono,
+      MeasureTheory.submartingale_of_expected_stoppedValue_mono]
+    match: partial
+    note: >-
+      The first is (1) for submartingales, the next two are (2) for
+      submartingales, and the last one is (3). Item (4) is not in Mathlib.
+    checked: 2026-12-27
+
+thm:optional-sampling:
+  - decl: MeasureTheory.Martingale.stoppedValue_min_ae_eq_condExp
+    match: partial
+    note: >-
+      This is the theorem for martingales, for more general sets of times. The
+      inequality for submartingales is not in Mathlib.
+    checked: 2026-12-27
+
+thm:doob-maximal-inequality:
+  - decl: MeasureTheory.maximal_ineq
+    match: partial
+    note: >-
+      This is the first inequality of (1), for submartingales with nonnegative
+      values. Items (2) and (3) are not among the declarations.
+    checked: 2026-12-27
+
+thm:azuma-hoeffding-inequality:
+  - decl: [ProbabilityTheory.HasSubgaussianMGF.sum_of_hasCondSubgaussianMGF,
+      ProbabilityTheory.measure_sum_ge_le_of_hasCondSubgaussianMGF]
+    match: partial
+    note: >-
+      The first gives the parameter of the sum, and the second the bound for the
+      last partial sum. They are stated for adapted variables that are
+      conditionally sub-Gaussian; by Hoeffding’s lemma this holds for the
+      bounded differences of the page. The maximum of the partial sums is not
+      treated.
+    checked: 2026-12-27
+
+# 18-convergence-of-martingales
+
+def:upcrossings:
+  - decl: [MeasureTheory.upcrossingsBefore, MeasureTheory.upcrossings]
+    match: definition
+    note: >-
+      The numbers are defined there by the successive times at which the
+      sequence passes a and b, and the first one counts the upcrossings that are
+      complete before the time N.
+    checked: 2026-12-27
+
+lem:upcrossings-and-limits:
+  - decl: [MeasureTheory.tendsto_of_upcrossings_lt_top,
+      MeasureTheory.upcrossings_eq_top_of_frequently_lt]
+    match: partial
+    note: >-
+      The first is one direction, for a finite limit, under the additional
+      assumption that the lower limit of the absolute values is finite. The
+      second contains the other direction.
+    checked: 2026-12-27
+
+thm:upcrossing-inequality:
+  - decl: [MeasureTheory.Submartingale.mul_integral_upcrossingsBefore_le_integral_pos_part,
+      MeasureTheory.Submartingale.mul_lintegral_upcrossings_le_lintegral_pos_part]
+    match: partial
+    note: >-
+      The first is the inequality without the second term on the right-hand
+      side. The second is the inequality for the number of all upcrossings.
+    checked: 2026-12-27
+
+thm:martingale-convergence:
+  - decl: [MeasureTheory.Submartingale.exists_ae_tendsto_of_bdd,
+      MeasureTheory.Submartingale.ae_tendsto_limitProcess,
+      MeasureTheory.Submartingale.memLp_limitProcess]
+    match: partial
+    note: >-
+      The hypothesis there is that the norms in L¹ are bounded, which is
+      equivalent for submartingales, as the proof on the page shows. The last
+      declaration contains the integrability of the limit. Nonnegative
+      supermartingales are not mentioned.
+    checked: 2026-12-27
+
+thm:uniformly-integrable-martingales:
+  - decl: [MeasureTheory.Submartingale.tendsto_eLpNorm_one_limitProcess,
+      MeasureTheory.Submartingale.ae_tendsto_limitProcess_of_uniformIntegrable,
+      MeasureTheory.Martingale.eq_condExp_of_tendsto_eLpNorm,
+      MeasureTheory.Martingale.ae_eq_condExp_limitProcess,
+      MeasureTheory.Integrable.uniformIntegrable_condExp_filtration]
+    match: partial
+    note: >-
+      In this order: (a) implies (b), for submartingales; the convergence almost
+      everywhere; (b) implies (c); the formula for the members of the
+      martingale; and (c) implies (a). The converse in the last sentence is not
+      among the declarations.
+    checked: 2026-12-27
+
+thm:levy-convergence-theorem:
+  - decl: [MeasureTheory.tendsto_ae_condExp,
+      MeasureTheory.tendsto_eLpNorm_condExp]
+    match: partial
+    note: >-
+      The two claims of (1), for real functions. Item (2), for decreasing
+      sequences, is not in Mathlib.
+    checked: 2026-12-27
+
+cor:levy-zero-one-law:
+  - decl: MeasureTheory.Integrable.tendsto_ae_condExp
+    match: general
+    note: >-
+      This is the convergence for every integrable function that is measurable
+      with respect to the σ-algebra generated by the filtration. The page has
+      the case of an indicator function.
+    checked: 2026-12-27
+
+thm:martingale-convergence-in-lebesgue-spaces:
+  - decl: MeasureTheory.Submartingale.memLp_limitProcess
+    match: partial
+    note: >-
+      This says that the limit belongs to the Lebesgue space. The convergence of
+      the norms is not in Mathlib.
+    checked: 2026-12-27
+
+thm:martingales-with-bounded-increments:
+  - decl: [MeasureTheory.Submartingale.bddAbove_iff_exists_tendsto,
+      MeasureTheory.Martingale.bddAbove_range_iff_bddBelow_range]
+    match: partial
+    note: >-
+      The first is (1), for submartingales whose increments have bounded
+      absolute values. With the second it gives (2).
+    checked: 2026-12-27
+
+thm:conditional-borel-cantelli:
+  - decl: MeasureTheory.ae_mem_limsup_atTop_iff
+    match: same
+    note: >-
+      The events are numbered from 0 there, and the conditional probabilities
+      are written as conditional expectations of indicator functions.
+    checked: 2026-12-27
+
+# 19-gaussian-processes
+
+def:finite-dimensional-distributions:
+  - decl: ProbabilityTheory.Indistinguishable
+    match: definition
+    note: >-
+      This is the last definition of the page. Modifications have no name there,
+      and the law of a process is written as an image measure.
+    checked: 2026-12-27
+
+prop:comparison-of-processes:
+  - decl: [ProbabilityTheory.map_eq_iff_forall_finset_map_restrict_eq,
+      ProbabilityTheory.Indistinguishable.ae_eq_eval,
+      ProbabilityTheory.map_eq_of_forall_ae_eq]
+    match: partial
+    note: >-
+      The first is (1), and the other two are the claims of (2). Item (3) is not
+      among the declarations.
+    checked: 2026-12-27
+
+def:gaussian-process:
+  - decl: ProbabilityTheory.IsGaussianProcess
+    match: definition
+    note: >-
+      The definition there asks that the restriction to every finite set of
+      indices has a Gaussian distribution. The values can lie in a topological
+      vector space.
+    checked: 2026-12-27
+
+prop:rules-for-gaussian-processes:
+  - decl: [ProbabilityTheory.IsGaussianProcess.congr,
+      ProbabilityTheory.IsGaussianProcess.of_isGaussianProcess,
+      ProbabilityTheory.IsGaussianProcess.comp_right,
+      ProbabilityTheory.IsGaussianProcess.smul]
+    match: partial
+    note: >-
+      The first is the claim of (2) on modifications. The others are (3) without
+      the constants. Items (1) and (4) are not among the declarations.
+    checked: 2026-12-27
+
+thm:independence-in-gaussian-processes:
+  - decl: [ProbabilityTheory.IsGaussianProcess.iIndepFun_of_covariance_eq_zero,
+      ProbabilityTheory.IsGaussianProcess.indepFun_of_covariance_eq_zero]
+    match: partial
+    note: >-
+      These are the sufficiency of the condition, for a family of processes and
+      for two processes. The other direction holds for all square integrable
+      variables.
+    checked: 2026-12-27
+
+ex:covariance-functions:
+  - decl: ProbabilityTheory.BrownianReal.posSemidef_covMatrix
+    match: partial
+    note: >-
+      This is the positive semidefiniteness of the function in (3).
+    checked: 2026-12-27
+
+def:independent-increments:
+  - decl: ProbabilityTheory.HasIndepIncrements
+    match: definition
+    note: >-
+      The set of times can be any preordered set. Stationary increments are not
+      defined there.
+    checked: 2026-12-27
+
+prop:rules-for-independent-increments:
+  - decl: ProbabilityTheory.HasIndepIncrements.indepFun_eval_sub
+    match: partial
+    note: >-
+      This is the part of (1) that concerns one earlier value of the process.
+    checked: 2026-12-27
+
+thm:gaussian-processes-with-independent-increments:
+  - decl: ProbabilityTheory.HasIndepIncrements.isGaussianProcess
+    match: partial
+    note: >-
+      This is (1), also for processes with values in a separable Banach space.
+      Item (2) is proved in Mathlib only for Brownian motion.
+    checked: 2026-12-27
+
+# 20-kolmogorov-continuity-theorem
+
+def:kolmogorov-condition:
+  - decl: [ProbabilityTheory.IsKolmogorovProcess,
+      ProbabilityTheory.IsAEKolmogorovProcess]
+    match: definition
+    note: >-
+      The first asks also that the pairs of values are measurable, which holds
+      for separable spaces. The second is the condition up to modification.
+    checked: 2026-12-27
+
+thm:processes-with-continuous-paths:
+  - decl: [ContinuousMap.borel_eq_iSup_comap_eval,
+      ContinuousMap.measurable_iff_eval]
+    match: partial
+    note: >-
+      The first is (1), for the compact-open topology on the continuous maps
+      between more general spaces, and the second is the first claim of (2). The
+      other claims are not among the declarations.
+    checked: 2026-12-27
+
+# 21-brownian-motion
+
+def:brownian-motion:
+  - decl: [ProbabilityTheory.IsPreBrownianReal,
+      ProbabilityTheory.IsBrownianReal,
+      ProbabilityTheory.IsPreBrownianReal.eval_zero_ae_eq_zero,
+      ProbabilityTheory.IsPreBrownianReal.hasIndepIncrements,
+      ProbabilityTheory.IsPreBrownianReal.hasLaw_sub,
+      ProbabilityTheory.HasIndepIncrements.isPreBrownianReal_of_hasLaw]
+    match: definition
+    note: >-
+      The first declaration describes the processes with the properties (1) and
+      (2) by their finite-dimensional distributions, and the second one adds
+      (3). The others show that the first is equivalent to (1) and (2).
+    checked: 2026-12-27
+
+prop:brownian-motion-as-gaussian-process:
+  - decl: [ProbabilityTheory.IsPreBrownianReal.isGaussianProcess,
+      ProbabilityTheory.IsPreBrownianReal.integral_eval,
+      ProbabilityTheory.IsPreBrownianReal.covariance_eval,
+      ProbabilityTheory.IsGaussianProcess.isPreBrownianReal_of_covariance]
+    match: same
+    note: >-
+      The first three are one direction, and the last one is the other. The last
+      sentence is part of the definition in Mathlib.
+    checked: 2026-12-27
+
+prop:symmetries-of-brownian-motion:
+  - decl: [ProbabilityTheory.IsBrownianReal.neg,
+      ProbabilityTheory.IsBrownianReal.smul,
+      ProbabilityTheory.IsBrownianReal.shift,
+      ProbabilityTheory.IsPreBrownianReal.inv]
+    match: partial
+    note: >-
+      In this order: (1), (2), (3), and (4), where the last one concerns only
+      the finite-dimensional distributions. The two last claims are not among
+      the declarations.
+    checked: 2026-12-27
+
+thm:markov-property-of-brownian-motion:
+  - decl: ProbabilityTheory.IsPreBrownianReal.indepFun_shift
+    match: partial
+    note: >-
+      This is the independence in (1), with the σ-algebra of the values up to
+      the time a. Items (2) and (3) are not in Mathlib.
+    checked: 2026-12-27

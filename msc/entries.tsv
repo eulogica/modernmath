@@ -810,6 +810,12 @@ stem	primary	secondary	note
 60-probability/06-moment-generating-functions	60E10	60E15 44A10	exponential inequalities (60E15); Laplace transforms of measures (44A10)
 60-probability/10-strong-law-of-large-numbers	60F15	60F25 11K16	convergence in mean (60F25); normal numbers (11K16)
 60-probability/11-central-limit-theorem	60F05	60E10 60B12	characteristic functions (60E10); limit theorems for random vectors (60B12)
+60-probability/16-filtrations-and-stopping-times	60G40	60G05 60G07	filtrations and adapted processes (60G05); progressive and predictable processes (60G07)
+60-probability/17-martingales	60G42	60E15 60G40	exponential inequalities (60E15); optional stopping (60G40)
+60-probability/18-convergence-of-martingales	60G42	60F15 60F25 28A15	almost sure convergence (60F15); convergence in mean (60F25); densities of measures (28A15)
+60-probability/19-gaussian-processes	60G15	60G51 60G05	processes with independent increments (60G51); finite-dimensional distributions (60G05)
+60-probability/20-kolmogorov-continuity-theorem	60G17	60G05	finite-dimensional distributions (60G05)
+60-probability/21-brownian-motion	60J65	60G15 60G17	Gaussian processes (60G15); properties of the paths (60G17)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
