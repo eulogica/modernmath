@@ -579,10 +579,10 @@ Haase, and Nagel for nonnegative functions and a class of positive operators (Th
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the sums and averages are `birkhoffSum` and
-`birkhoffAverage`, in the directory `Mathlib/Dynamics/BirkhoffSum`, in the files `Basic.lean` (by Yury Kudryashov), `Average.lean` (by Yury
-Kudryashov, Lua Viana Reis, and Oliver Butterley), `NormedSpace.lean` (by Yury Kudryashov), `QuasiMeasurePreserving.lean` (by Oliver
-Butterley and Lua Viana Reis), `Integrable.lean`, and `Maximal.lean` (both by Lua Viana Reis). The average for $n=0$ is defined there, with
-the value $0$, and the maximal function is the supremum over all $n\geq0$, that is, $\max(0,f^*)$. The maximal inequality is stated for
-finite measures. The files of the same names in `TauCeti/Dynamics/BirkhoffSum`, with `Semiconj.lean`, `Cyclic.lean`, and `Limsup.lean` (by
-the Tau Ceti contributors), contain the rules for semiconjugate maps and iterates, the equation on finite cycles, and the invariance of the
-upper and lower limits. The contraction of the norms is in `TauCeti/Probability/Ergodic/BirkhoffLp.lean`.
+`birkhoffAverage`, in the directory `Mathlib/Dynamics/BirkhoffSum`. Its files are `Basic.lean` and `NormedSpace.lean` (by Yury Kudryashov),
+`Average.lean` (by Yury Kudryashov, Lua Viana Reis, and Oliver Butterley), `Integrable.lean` and `Maximal.lean` (by Lua Viana Reis), and
+`QuasiMeasurePreserving.lean` (by Oliver Butterley and Lua Viana Reis). The average for $n=0$ is defined there, with the value $0$, and the
+maximal function is the supremum over all $n\geq0$, that is, $\max(0,f^*)$. The maximal inequality is stated for finite measures. The files
+of the same names in `TauCeti/Dynamics/BirkhoffSum`, with `Semiconj.lean`, `Cyclic.lean`, and `Limsup.lean` (by the Tau Ceti contributors),
+contain the rules for semiconjugate maps and iterates, the equation on finite cycles, and the invariance of the upper and lower limits. The
+contraction of the norms is in `TauCeti/Probability/Ergodic/BirkhoffLp.lean`.
