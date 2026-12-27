@@ -258,8 +258,7 @@ $$
 \overline Af(x)=\limsup_{n\to\infty}A_nf(x)\qquad\text{and}\qquad\underline Af(x)=\liminf_{n\to\infty}A_nf(x),
 $$
 
-as elements of $[-\infty,\infty]$. Then $\overline Af\circ T=\overline Af$, $\underline Af\circ T=\underline Af$, and
-$\underline Af=-\overline A(-f)$.
+as elements of $[-\infty,\infty]$. Then $\overline Af\circ T=\overline Af$ and $\underline Af\circ T=\underline Af$.
 :::
 
 :::{prf:proof}
@@ -269,12 +268,13 @@ where the right side converges to $c'$. Therefore $\limsup_n(u_nt_n+v_n)\leq c'$
 The opposite inequality is the same statement for the sequence $u_nt_n+v_n$, since $t_n=u_n^{-1}(u_nt_n+v_n)-u_n^{-1}v_n$ for all large $n$.
 
 By {prf:ref}`prop-rules-for-birkhoff-sums`(1) we have $A_nf(T(x))=\frac{n+1}nA_{n+1}f(x)-\frac1nf(x)$, and so
-$\overline Af(T(x))=\overline Af(x)$. The last equation of the proposition is {prf:ref}`thm-limsup-sums-products`(1), because
-$A_n(-f)=-A_nf$, and it gives the statement for $\underline Af$.
+$\overline Af(T(x))=\overline Af(x)$. Since $A_n(-f)=-A_nf$, we have $\underline Af=-\overline A(-f)$
+({prf:ref}`thm-limsup-sums-products`(1)), and the statement for $\underline Af$ follows from that for the function $-f$.
 :::
 
-No hypothesis on $f$ is needed. If $f$ is not bounded on the orbit of $x$, then the difference $A_nf(T(x))-A_nf(x)$ need not converge to
-$0$, but the upper limits of the two sequences are the same.
+By the equation $\underline Af=-\overline A(-f)$ every statement on upper limits gives one on lower limits. No hypothesis on $f$ is needed.
+If $f$ is not bounded on the orbit of $x$, then the difference $A_nf(T(x))-A_nf(x)$ need not converge to $0$, but the upper limits of the
+two sequences are the same.
 
 :::{prf:proposition} Birkhoff averages of maps that do not increase distances
 :label: prop-birkhoff-averages-of-nonexpansive-maps
@@ -588,11 +588,11 @@ the last note, pp. 150–151 of {cite}`Fukamiya1940`). Yosida and Kakutani remar
 $f^*\in L^p(\mu)$ if $f\in L^p(\mu)$ and $p>1$ (p. 168 of {cite}`YosidaKakutani1939`). We have not seen Wiener's paper.
 
 F. Riesz deduced the maximal ergodic theorem in 1944 from a lemma on finite sequences of real numbers, for maps that need not be one-to-one
-and for finite or infinite measures (pp. 224–226 of {cite}`Riesz1944Ergodique`). Halmos's lectures follow his proof, for the set on which
-some sum is nonnegative in place of positive (pp. 18–19 of {cite}`Halmos1956`). Hopf extended the theorem to positive linear operators on
-$L^1(\mu)$ that do not increase the norm, in a paper of 1954 {cite:p}`Hopf1954` that we have not seen. Garsia states it in this form, and
-gives the short proof with the maxima $M_nf$, in a note of 1965 (pp. 381–382 of {cite}`Garsia1965`). This is the proof given here for the
-operator $f\mapsto f\circ T$.
+and for Lebesgue measure or the measure of a distribution of positive masses, on a set of finite or infinite measure (pp. 224–226 of
+{cite}`Riesz1944Ergodique`). Halmos's lectures follow his proof, for the set on which some sum is nonnegative in place of positive (pp.
+18–19 of {cite}`Halmos1956`). Hopf extended the theorem to positive linear operators on $L^1(\mu)$ that do not increase the norm, in a paper
+of 1954 {cite:p}`Hopf1954` that we have not seen. Garsia states it in this form, and gives the short proof with the maxima $M_nf$, in a note
+of 1965 (pp. 381–382 of {cite}`Garsia1965`). This is the proof given here for the operator $f\mapsto f\circ T$.
 
 The book of Eisner, Farkas, Haase, and Nagel has the inequality of {prf:ref}`thm-maximal-inequality`(1) for nonnegative functions in
 $L^p(\mu)$, an arbitrary measure, and positive operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$ (Theorem 11.11 and

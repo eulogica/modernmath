@@ -247,8 +247,7 @@ Let $T\colon X\to X$ be a map of a set, and let $f\colon X\to\mathbb{R}$ be a fu
 \[
 \overline Af(x)=\limsup_{n\to\infty}A_nf(x)\qquad\text{and}\qquad\underline Af(x)=\liminf_{n\to\infty}A_nf(x),
 \]
-as elements of $[-\infty,\infty]$. Then $\overline Af\circ T=\overline Af$, $\underline Af\circ T=\underline Af$, and
-$\underline Af=-\overline A(-f)$.
+as elements of $[-\infty,\infty]$. Then $\overline Af\circ T=\overline Af$ and $\underline Af\circ T=\underline Af$.
 \end{proposition}
 
 \begin{proof}
@@ -259,12 +258,13 @@ the right side converges to $c'$. Therefore $\limsup_n(u_nt_n+v_n)\leq c'$, and 
 opposite inequality is the same statement for the sequence $u_nt_n+v_n$, since $t_n=u_n^{-1}(u_nt_n+v_n)-u_n^{-1}v_n$ for all large $n$.
 
 By Proposition~\ref{prop:rules-for-birkhoff-sums}(1) we have $A_nf(T(x))=\frac{n+1}nA_{n+1}f(x)-\frac1nf(x)$, and so
-$\overline Af(T(x))=\overline Af(x)$. The last equation of the proposition is Theorem~\ref{thm:limsup-sums-products}(1), because
-$A_n(-f)=-A_nf$, and it gives the statement for $\underline Af$.
+$\overline Af(T(x))=\overline Af(x)$. Since $A_n(-f)=-A_nf$, we have $\underline Af=-\overline A(-f)$
+(Theorem~\ref{thm:limsup-sums-products}(1)), and the statement for $\underline Af$ follows from that for the function $-f$.
 \end{proof}
 
-No hypothesis on $f$ is needed. If $f$ is not bounded on the orbit of $x$, then the difference $A_nf(T(x))-A_nf(x)$ need not converge to
-$0$, but the upper limits of the two sequences are the same.
+By the equation $\underline Af=-\overline A(-f)$ every statement on upper limits gives one on lower limits. No hypothesis on $f$ is needed.
+If $f$ is not bounded on the orbit of $x$, then the difference $A_nf(T(x))-A_nf(x)$ need not converge to $0$, but the upper limits of the
+two sequences are the same.
 
 \begin{proposition}[Birkhoff averages of maps that do not increase distances]\label{prop:birkhoff-averages-of-nonexpansive-maps}
 \uses{def:birkhoff-sum, def:equicontinuous, def:continuous-map}
@@ -386,7 +386,6 @@ We have $M_nf\geq0$ because $S_0f=0$. The set $\{M_nf>0\}$ consists of the point
 
 \begin{lemma}[Recursion for the maxima]\label{lem:maxima-of-birkhoff-sums}
 \uses{def:maximal-function}
-\origin{\cite[(2)--(4), pp.~381--382]{Garsia1965} (item (2), for positive contractions of $L^1(\mu)$)}
 Let $T\colon X\to X$ be a map of a set, let $f\colon X\to\mathbb{R}$ be a function, and let $n\in\mathbb{N}$.
 \begin{enumerate}
 \item We have $M_{n+1}f=\max(0,f+(M_nf)\circ T)$.
@@ -405,9 +404,8 @@ $M_nf(x)\leq M_{n+1}f(x)=f(x)+M_nf(T(x))$ by (1).
 
 \begin{theorem}[Maximal ergodic theorem]\label{thm:maximal-ergodic-theorem}
 \uses{def:maximal-function, def:measure-preserving-map, def:integrable-function}
-\origin{\cite[Theorem~2, p.~165]{YosidaKakutani1939} (the inequality for $E$, for injective maps)}
-\source{\cite[pp.~225--226]{Riesz1944Ergodique}; \cite[Theorem, p.~381]{Garsia1965} (the inequality for $E_n$, for positive contractions of
-  $L^1(\mu)$ in place of $f\mapsto f\circ T$)}
+\source{\cite[Theorem, p.~381]{Garsia1965} (the inequality for all sets $E_n$, for positive contractions of $L^1(\mu)$ in place of
+  $f\mapsto f\circ T$)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, and let $f\colon X\to\mathbb{R}$ be integrable. For
 $n\in\mathbb{N}$ let $E_n=\{M_nf>0\}$, and let $E=\bigcup_nE_n$ be the set of the points $x$ with $S_kf(x)>0$ for some $k\geq1$. Then
 \[
@@ -489,7 +487,6 @@ contained in $\{\|f\|^*>a\}$ for every $a>0$, and so it is a null set.
 
 \begin{theorem}[Dominated ergodic theorem]\label{thm:dominated-ergodic-theorem}
 \uses{def:maximal-function, def:measure-preserving-map, def:lebesgue-space}
-\origin{\cite[Theorem~I, pp.~150--151]{Fukamiya1940} (for real functions and finite measures)}
 \source{\cite[Chapter~11, Exercise~6, p.~223]{EisnerFarkasHaaseNagel2015} (the second inequality, for the function $\|f\|$ and $p<\infty$)}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T\colon X\to X$ preserve $\mu$, let $V$ be a normed space, let $1<p\leq\infty$, and let
 $f\in L^p(\mu;V)$. Then
@@ -582,7 +579,8 @@ and the last note, pp.~150--151]{Fukamiya1940}. Yosida and Kakutani remark that 
 $f^*\in L^p(\mu)$ if $f\in L^p(\mu)$ and $p>1$ \cite[p.~168]{YosidaKakutani1939}. We have not seen Wiener's paper.
 
 F.~Riesz deduced the maximal ergodic theorem in 1944 from a lemma on finite sequences of real numbers, for maps that need not be one-to-one
-and for finite or infinite measures \cite[pp.~224--226]{Riesz1944Ergodique}. Halmos's lectures follow his proof, for the set on which some
+and for Lebesgue measure or the measure of a distribution of positive masses, on a set of finite or infinite measure
+\cite[pp.~224--226]{Riesz1944Ergodique}. Halmos's lectures follow his proof, for the set on which some
 sum is nonnegative in place of positive \cite[pp.~18--19]{Halmos1956}. Hopf extended the theorem to positive linear operators on $L^1(\mu)$
 that do not increase the norm, in a paper of 1954 \cite{Hopf1954} that we have not seen. Garsia states it in this form, and gives the short
 proof with the maxima $M_nf$, in a note of 1965 \cite[pp.~381--382]{Garsia1965}. This is the proof given here for the operator

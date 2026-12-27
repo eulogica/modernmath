@@ -23,8 +23,10 @@ It also contains the definition of the Koopman operator ({prf:ref}`def-koopman-o
 the functions that are measurable for it ({prf:ref}`prop-functions-measurable-for-invariant-sets`); the theorem that a function which is
 invariant almost everywhere is equal almost everywhere to an invariant function ({prf:ref}`thm-almost-invariant-functions`); the fixed
 vectors of the Koopman operator ({prf:ref}`prop-fixed-space-of-the-koopman-operator`); eigenvalues and eigenfunctions
-({prf:ref}`def-eigenfunction-of-a-map` and {prf:ref}`prop-eigenfunctions-of-measure-preserving-maps`); and examples on the circle and on the
-line ({prf:ref}`ex-eigenvalues-on-the-circle` and {prf:ref}`ex-limits-of-the-mean-ergodic-theorem`).
+({prf:ref}`def-eigenfunction-of-a-map` and {prf:ref}`prop-eigenfunctions-of-measure-preserving-maps`); the averages
+$\frac1n\sum_{k<n}c^{-k}\,f\circ T^k$ of a square integrable function $f$, where $c$ is a number of modulus $1$
+({prf:ref}`prop-averages-with-a-factor`); and examples on the circle and on the line ({prf:ref}`ex-eigenvalues-on-the-circle` and
+{prf:ref}`ex-limits-of-the-mean-ergodic-theorem`).
 
 **Conventions.** The conventions are those of [](#sec-birkhoff-sums). In particular $\mathbb{N}=\{0,1,2,\dots\}$, $\mathbb{K}$ is
 $\mathbb{R}$ or $\mathbb{C}$, and $S_nf$ and $A_nf$ are the Birkhoff sums and averages of a function $f$ under the map that is considered
@@ -375,9 +377,6 @@ Let $T\colon X\to X$ preserve the measure $\mu$ of a measure space $(X,\mathcal{
    is a bounded eigenfunction.
 1. Two eigenfunctions in $L^2(\mu)$ for different eigenvalues are orthogonal. In particular, if $L^2(\mu)$ is separable, then $T$ has only
    countably many eigenvalues on $L^2(\mu)$.
-1. Let $c\in\mathbb{C}$ with $|c|=1$, let $f\in L^2(\mu)$, and let $P_c$ be the orthogonal projection of $L^2(\mu)$ onto the closed subspace
-   of the functions $g$ with $g\circ T=cg$ almost everywhere. Then $\frac1n\sum_{k=0}^{n-1}c^{-k}f\circ T^k\to P_cf$ in $L^2(\mu)$ as
-   $n\to\infty$.
 :::
 
 :::{prf:proof}
@@ -393,10 +392,32 @@ $f\overline g$, we have $\langle f,g\rangle=\int(f\overline g)\circ T\,d\mu=c\,\
 $c\,\overline d=cd^{-1}\neq1$, and so $\langle f,g\rangle=0$. If we choose an eigenfunction of norm $1$ for each eigenvalue, then any two of
 them have the distance $\sqrt2$. So the open balls of radius $\frac12$ around them are disjoint. Each of them contains a point of a given
 countable dense set.
-
-(4) The operator $c^{-1}U$ is an isometry of $L^2(\mu)$. Its fixed vectors are the functions $g$ with $g\circ T=cg$ almost everywhere, and
-$(c^{-1}U)^kf=c^{-k}f\circ T^k$. So the claim is {prf:ref}`thm-mean-ergodic-hilbert` for this operator.
 :::
+
+The averages of the mean ergodic theorem converge to the invariant part of a function. With the factor $c^{-k}$ in the $k$th term they
+single out, in the same way, the part that is multiplied by $c$ under the composition with $T$.
+
+:::{prf:proposition} Averages with a factor
+:label: prop-averages-with-a-factor
+
+Let $T\colon X\to X$ preserve the measure $\mu$ of a measure space $(X,\mathcal{A},\mu)$, let $c\in\mathbb{C}$ with $|c|=1$, and let $P_c$
+be the orthogonal projection of the Hilbert space $L^2(\mu)$ onto the closed subspace of the functions $g$ with $g\circ T=cg$ almost
+everywhere. For every $f\in L^2(\mu)$ we have
+
+$$
+\Big\|\frac1n\sum_{k=0}^{n-1}c^{-k}\,f\circ T^k-P_cf\Big\|_2\to0\qquad\text{as }n\to\infty .
+$$
+:::
+
+:::{prf:proof}
+Let $U$ be the Koopman operator of $T$ on $L^2(\mu)$. It is a linear isometry ({prf:ref}`prop-integrals-of-birkhoff-averages`(2)), and so is
+$c^{-1}U$. The fixed vectors of $c^{-1}U$ are the functions $g$ with $g\circ T=cg$ almost everywhere, and $(c^{-1}U)^kf=c^{-k}\,f\circ T^k$
+by {prf:ref}`prop-rules-for-the-koopman-operator`(2). So the claim is the mean ergodic theorem for contractions of a Hilbert space
+({prf:ref}`thm-mean-ergodic-hilbert`), applied to $c^{-1}U$.
+:::
+
+For $c=1$ this is {prf:ref}`thm-mean-ergodic-theorem-for-maps`. If $c$ is not an eigenvalue of $T$ on $L^2(\mu)$, then $P_c=0$, and the
+averages converge to $0$.
 
 :::{prf:theorem} Eigenfunctions of ergodic maps
 :label: thm-eigenfunctions-of-ergodic-maps
@@ -524,8 +545,11 @@ holds for every function for which the averages have uniformly absolutely contin
 satisfied for the operator $f\mapsto f\circ S$ of a measure-preserving map $S$ of the interval (Theorem 3, p. 277 of {cite}`Riesz1938`).
 This contains the convergence in {prf:ref}`thm-mean-ergodic-theorem-in-lebesgue-spaces` for scalar functions on the interval. The proof
 given here is that of the book of Eisner, Farkas, Haase, and Nagel. For scalar functions and probability measures this book also has the
-description of the fixed vectors in {prf:ref}`prop-fixed-space-of-the-koopman-operator`, the limit as a conditional expectation, and the
-characterisation of ergodicity by averages (Theorems 8.8 and 8.10 and Remark 8.9, pp. 140–142 of {cite}`EisnerFarkasHaaseNagel2015`).
+description of the fixed vectors in {prf:ref}`prop-fixed-space-of-the-koopman-operator` and the limit as a conditional expectation, with the
+$\sigma$-algebra of the sets that are invariant up to a null set (Theorem 8.8 and Remark 8.9, pp. 140–141 of
+{cite}`EisnerFarkasHaaseNagel2015`). It has the equivalence of the conditions (a), (c), and (d) of {prf:ref}`thm-ergodicity-and-averages`
+(Theorem 8.10 and Remark 8.11(4), pp. 141–143 of {cite}`EisnerFarkasHaaseNagel2015`), and the translation of the line as an example for
+which the averages need not converge in $L^1$ (Example 8.25, p. 150 of {cite}`EisnerFarkasHaaseNagel2015`).
 
 Khintchine published his sharpening of the recurrence theorem in 1935. He considers a flow on a set $V$ of finite measure, and proves for a
 measurable set $E$ with the measure $|E|$ that the measure of $E\cap E_t$, where $E_t$ is the image of $E$ at the time $t$, exceeds
@@ -546,21 +570,20 @@ square integrable functions (p. 34 of {cite}`Halmos1956`), and the book of Eisne
 of {prf:ref}`prop-eigenfunctions-of-measure-preserving-maps`, for probability measures and maps that need not be bijective (Proposition
 7.18, p. 127 of {cite}`EisnerFarkasHaaseNagel2015`). Fourier series were used by Hopf to show that certain linear flows on a torus are
 ergodic (p. 98 of {cite}`Hopf1932TimeAverage`), and by Halmos for the rotations in {prf:ref}`ex-eigenvalues-on-the-circle` (p. 26 of
-{cite}`Halmos1956`).
+{cite}`Halmos1956`). Halmos deduces the ergodicity of the map $u\mapsto2u$ from that of a shift (p. 29 of {cite}`Halmos1956`).
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the composition of a class of functions with a nonsingular
 map is in `Mathlib/MeasureTheory/Function/AEEqFun.lean` (by Johannes Hölzl and Zhouhang Zhou), and the isometry of $L^p$ in
 `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean` (by Rémy Degenne and Sébastien Gouëzel). The $\sigma$-algebra of the invariant sets is
-`MeasurableSpace.invariants` in `Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean` (by Yury Kudryashov). The files of Tau Ceti are by
-the Tau Ceti contributors. In the directory `TauCeti/Probability/Ergodic`, `KoopmanMarkov.lean` has the Koopman operator on classes of
-measurable real functions, `FixedSpace.lean` and `InvariantSigma.lean` have its fixed vectors and the invariant functions,
-`MeanErgodic.lean` has the mean ergodic theorem in $L^2$ for functions with values in a Hilbert space, `CondExpProjection.lean` has the
-limit as a conditional expectation, and `PointwiseErgodic.lean` has the convergence in $L^p$, which is deduced there from the pointwise
-theorem. The eigenfunctions of ergodic maps are in `TauCeti/Dynamics/Ergodic/Eigenfunction.lean`, for functions with values in a normed
-field. The convergence of the averages with the factors $c^{-k}$ is in `TauCeti/Analysis/InnerProductSpace/MeanErgodic/Basic.lean`, for
-operators on a Hilbert space that do not increase the norm. The recurrence theorem of Khintchine and the characterisation of ergodicity by
-the averages of the numbers $\mu(T^{-k}(A)\cap B)$ are not among the formalised results. The maps of {prf:ref}`ex-eigenvalues-on-the-circle`
-are ergodic by `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean` (by Yury Kudryashov) and `Mathlib/Dynamics/Ergodic/AddCircle.lean` (by Oliver
-Nash).
+defined in `Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean` (by Yury Kudryashov). The files of Tau Ceti are by the Tau Ceti
+contributors. In the directory `TauCeti/Probability/Ergodic`, `KoopmanMarkov.lean` has the Koopman operator on classes of measurable real
+functions, its fixed vectors and the invariant functions are in `FixedSpace.lean` and `InvariantSigma.lean`, `MeanErgodic.lean` has the mean
+ergodic theorem in $L^2$ for functions with values in a Hilbert space, `CondExpProjection.lean` has the limit as a conditional expectation,
+and `PointwiseErgodic.lean` has the convergence in $L^p$, which is deduced there from the pointwise theorem. The eigenfunctions of ergodic
+maps are in `TauCeti/Dynamics/Ergodic/Eigenfunction.lean`, for functions with values in a normed field. The convergence of the averages with
+the factors $c^{-k}$ is in `TauCeti/Analysis/InnerProductSpace/MeanErgodic/Basic.lean`, for operators on a Hilbert space that do not
+increase the norm. The recurrence theorem of Khintchine and the characterisation of ergodicity by the averages of the numbers
+$\mu(T^{-k}(A)\cap B)$ are not among the formalised results. The maps of {prf:ref}`ex-eigenvalues-on-the-circle` are ergodic by
+`Mathlib/Dynamics/Ergodic/AddCircleAdd.lean` (by Yury Kudryashov) and `Mathlib/Dynamics/Ergodic/AddCircle.lean` (by Oliver Nash).

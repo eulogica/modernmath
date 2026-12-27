@@ -276,7 +276,7 @@ $n-1-k$ that remains.
 Let $\mu$ be a finite measure on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ preserve $\mu$, and let $V$ be a Banach space.
 Let $f,g_0,g_1,g_2,\dots$ be functions from $X$ to $V$ and $G\colon X\to[0,\infty)$ an integrable function such that the functions $g_j$ are
 almost everywhere strongly measurable, $\|g_j\|\leq G$ almost everywhere for every $j\in\mathbb{N}$, and $g_j\to f$ almost everywhere as
-$j\to\infty$. Then $f\in L^1(\mu;V)$, and
+$j\to\infty$. So $f$ is integrable, because $\|f\|\leq G$ almost everywhere. Then
 
 $$
 \frac1n\sum_{k=0}^{n-1}g_{n-1-k}(T^k(x))\to\mathbb{E}(f\mid\mathcal{I}_T)(x)\quad\text{as }n\to\infty,\text{ for almost every }x\in X .
@@ -341,7 +341,7 @@ The right side is the mean of the first $n$ terms of a sequence that converges t
 Let $\mu$ be a finite measure with $\mu(X)>0$ on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ be ergodic for $\mu$, and let
 $V$ be a Banach space. Let $f,g_0,g_1,g_2,\dots$ be functions from $X$ to $V$ and $G\colon X\to[0,\infty)$ an integrable function such that
 the functions $g_j$ are almost everywhere strongly measurable, $\|g_j\|\leq G$ almost everywhere for every $j\in\mathbb{N}$, and $g_j\to f$
-almost everywhere as $j\to\infty$. Then
+almost everywhere as $j\to\infty$. So $f$ is integrable, because $\|f\|\leq G$ almost everywhere. Then
 
 $$
 \frac1n\sum_{k=0}^{n-1}g_{n-1-k}(T^k(x))\to\frac1{\mu(X)}\int f\,d\mu\quad\text{as }n\to\infty,\text{ for almost every }x\in X .
@@ -360,7 +360,7 @@ The same argument applies if the function at the time $k$ is $g_k$.
 Let $\mu$ be a finite measure on a measurable space $(X,\mathcal{A})$, let $T\colon X\to X$ preserve $\mu$, and let $V$ be a Banach space.
 Let $f,g_0,g_1,g_2,\dots$ be functions from $X$ to $V$ and $G\colon X\to[0,\infty)$ an integrable function such that the functions $g_j$ are
 almost everywhere strongly measurable, $\|g_j\|\leq G$ almost everywhere for every $j\in\mathbb{N}$, and $g_j\to f$ almost everywhere as
-$j\to\infty$. Then
+$j\to\infty$. So $f$ is integrable, because $\|f\|\leq G$ almost everywhere. Then
 
 $$
 \frac1n\sum_{k=0}^{n-1}g_k(T^k(x))\to\mathbb{E}(f\mid\mathcal{I}_T)(x)\quad\text{as }n\to\infty,\text{ for almost every }x\in X .
@@ -426,10 +426,9 @@ taken at a high level only, and there it is cancelled by the next value.
 
 Let $\lambda$ be Lebesgue measure on $[0,1)$, and let $R\colon[0,1)\to[0,1)$ be ergodic for $\lambda$, such as the map
 $u\mapsto2u-\lfloor2u\rfloor$ ({prf:ref}`ex-pointwise-ergodic-theorem`(1) for $b=2$). Let $a_0=1$, and let $a_{2i-1}=a_{2i}=i^{-3/2}$ for
-every integer $i\geq1$. Let
+every integer $i\geq1$. Let $X=\{(u,j)\in[0,1)\times\mathbb{N}:u<a_j\}$, and let $T\colon X\to X$ be the map with
 
 $$
-X=\{(u,j)\in[0,1)\times\mathbb{N}:u<a_j\}\qquad\text{and}\qquad
 T(u,j)=\begin{cases}(u,j+1)&\text{if }u<a_{j+1},\\(R(u),0)&\text{if }u\geq a_{j+1} .\end{cases}
 $$
 
@@ -493,9 +492,10 @@ converge almost everywhere, and that the limit is integrable (Theorem 1, pp. 165
 1944, maps that are not one-to-one, to which he was led by Borel's theorem on decimal digits (pp. 223–228 of {cite}`Riesz1944Ergodique`).
 Halmos's lectures contain this version, with the remarks that the limit is the mean value for ergodic maps of a space of finite measure and
 zero for ergodic maps of a space of infinite measure, and that a nonnegative function is integrable if its averages under an ergodic map of
-a space of finite measure converge to finite limits almost everywhere (pp. 18–21 and 31–32 of {cite}`Halmos1956`).
-{prf:ref}`ex-convergent-averages-of-a-nonintegrable-function` is taken from these lectures, where it is credited to Gerstenhaber (pp. 32–33
-of {cite}`Halmos1956`).
+a space of finite measure converge to finite limits almost everywhere (pp. 18–21 and 31–32 of {cite}`Halmos1956`). They also contain the
+convergence in {prf:ref}`cor-frequency-of-visits` (p. 33 of {cite}`Halmos1956`).
+{prf:ref}`ex-convergent-averages-of-a-nonintegrable-function` is taken from these lectures, where the map $R$ is invertible and the example
+is credited to Gerstenhaber (pp. 32–33 of {cite}`Halmos1956`).
 
 In 1982 Katznelson and Weiss gave a short proof for probability measures that does not use a maximal inequality, and noted that it
 identifies the limit as a conditional expectation given the invariant sets (pp. 291–293 of {cite}`KatznelsonWeiss1982`). The proof of this
@@ -503,7 +503,8 @@ page, with a dense set of functions and a maximal inequality, is outlined for fi
 {cite}`delJunco2023`). The book of Eisner, Farkas, Haase, and Nagel carries it out for scalar functions, an arbitrary measure, and positive
 operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$; the analogue of
 {prf:ref}`lem-closedness-of-convergence-almost-everywhere` is called Banach's principle there (Theorem 11.4, p. 212, and Section 11.2, pp.
-214–218 of {cite}`EisnerFarkasHaaseNagel2015`).
+214–218 of {cite}`EisnerFarkasHaaseNagel2015`). It also deduces Borel's theorem on decimal digits, which is
+{prf:ref}`ex-pointwise-ergodic-theorem`(1) for $b=10$ (Theorem 11.15, p. 219 of {cite}`EisnerFarkasHaaseNagel2015`).
 
 Eisner and Farkas (p. 171 of {cite}`EisnerFarkas2025`) name a paper of Maker of 1940 {cite:p}`Maker1940` and one of Breiman of 1957
 {cite:p}`Breiman1957` as generalisations of Birkhoff's theorem to sequences of functions. We have not seen these two papers. Kułaga-Przymus
@@ -513,12 +514,11 @@ with an integrable supremum (Theorem 1.22 of {cite}`KulagaPrzymusLemanczyk2023`)
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, and to Mathlib for the integrability of the limit function in
-{prf:ref}`thm-maker-ergodic-theorem`. The main files are in the directory `TauCeti/Probability/Ergodic` (by the Tau Ceti contributors).
-Birkhoff's theorem, for functions with values in a Banach space and finite measures, the case of ergodic maps, and the frequency of visits
-are in `PointwiseErgodic.lean`, and Maker's theorem is in `Maker.lean`. The proof of Birkhoff's theorem there follows the upper and lower
-limits of the averages of a real function, with the maximal inequality on invariant sets, and passes to functions with values in a Banach
-space at the end. Convergence almost everywhere for infinite measures, the averages of nonnegative functions that are not integrable, and
-{prf:ref}`prop-averages-of-a-sequence-of-functions` are not among these results. The uniform convergence of the averages of a continuous
-real function under a rotation of the circle, as in {prf:ref}`ex-pointwise-ergodic-theorem`(2), follows from
+The formalisation links on this page point to Tau Ceti. The main files are in the directory `TauCeti/Probability/Ergodic` (by the Tau Ceti
+contributors). Birkhoff's theorem, for functions with values in a Banach space and finite measures, the case of ergodic maps, and the
+frequency of visits are in `PointwiseErgodic.lean`, and Maker's theorem is in `Maker.lean`. The proof of Birkhoff's theorem there follows
+the upper and lower limits of the averages of a real function, with the maximal inequality on invariant sets, and passes to functions with
+values in a Banach space at the end. Convergence almost everywhere for infinite measures, the averages of nonnegative functions that are not
+integrable, and {prf:ref}`prop-averages-of-a-sequence-of-functions` are not among these results. The uniform convergence of the averages of
+a continuous real function under a rotation of the circle, as in {prf:ref}`ex-pointwise-ergodic-theorem`(2), follows from
 `TauCeti/Dynamics/Ergodic/RotationUniquelyErgodic.lean` and `TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean` (by the Tau Ceti contributors).
