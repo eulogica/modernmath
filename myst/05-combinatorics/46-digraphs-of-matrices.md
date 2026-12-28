@@ -174,4 +174,6 @@ to every point by a directed path (Definition 9 and Theorem of correspondence, p
 
 The results of this page are formalised in Mathlib by Matteo Cipollina in the file
 `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, for matrices over ordered rings. The formula in the proof of
-{prf:ref}`thm-matrix-powers-paths` and {prf:ref}`prop-irreducible-matrix-partition` are not contained in this file.
+{prf:ref}`thm-matrix-powers-paths` and {prf:ref}`prop-irreducible-matrix-partition` are not contained in this file. The
+proposition follows from two results in Tau Ceti, in the files `Communication.lean` and `Connected.lean` of the folder
+`TauCeti/LinearAlgebra/Matrix` (by the Tau Ceti contributors).

@@ -5,34 +5,37 @@ description: "Probability theory: probability spaces, random variables and their
 (sec-about-probability)=
 # Probability theory and stochastic processes
 
-This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat probability spaces, random variables, independence, conditional
-expectations and distributions, transition kernels, the usual distributions, moments, characteristic functions, Gaussian
-measures, convergence in distribution, the law of large numbers, the central limit theorem, martingales,
-Gaussian processes, and Brownian motion. Permanent tags assigned in this area begin with Y.
+This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/60-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Y.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/60-XX/) shows the area with its
-sub-areas and subjects.
-*60Axx Foundations of probability theory* treats [probability spaces, distributions, conditional
-probability, independence, the Borel–Cantelli lemma, and Kolmogorov's zero-one
-law](#sec-probability-spaces-and-independence); the [conditional expectation given a
-$\sigma$-algebra, with Jensen's inequality](#sec-conditional-expectation); [infinite products of probability spaces,
-with the existence of independent random variables](#sec-independent-variables-infinite-products); [transition kernels, which
-describe the steps of Markov chains](#sec-transition-kernels); the [Ionescu Tulcea theorem on random sequences, with the
-existence of Markov chains](#sec-ionescu-tulcea-theorem); [regular conditional
-distributions](#sec-regular-conditional-distributions); and [conditional independence](#sec-conditional-independence). *60Bxx Probability theory on
-algebraic and topological structures* treats the [convergence of random variables in
-distribution](#sec-convergence-in-distribution) and [Gaussian measures](#sec-gaussian-measures). *60Exx Distribution
-theory* treats the [variance and the covariance, with Chebyshev's inequality](#sec-variance-and-covariance); the [usual
-distributions](#sec-usual-distributions); [characteristic functions, with Lévy's continuity
-theorem](#sec-characteristic-functions); and [moment generating functions, with exponential
-inequalities](#sec-moment-generating-functions). *60Fxx Limit theorems in probability theory* treats the [strong law of
-large numbers](#sec-strong-law-of-large-numbers) and the [central limit theorem](#sec-central-limit-theorem). *60Gxx Stochastic
-processes* treats [filtrations and stopping times](#sec-filtrations-and-stopping-times); [martingales, with optional
-stopping and Doob's inequalities](#sec-martingales), and their [convergence](#sec-martingale-convergence); [Gaussian processes
-and processes with independent increments](#sec-gaussian-processes); and [Kolmogorov's theorem on the continuity of the
-paths](#sec-kolmogorov-continuity-theorem). *60Jxx Markov processes* treats [Brownian motion](#sec-brownian-motion).
+* [60Axx Foundations of probability theory](https://modernmath.com/msc/60Axx/):
+  probability spaces and independence, conditional expectation, infinite products and
+  sequences of independent variables, transition kernels, the Ionescu Tulcea theorem,
+  regular conditional distributions, and conditional independence.
+* [60Bxx Probability theory on algebraic and topological structures](https://modernmath.com/msc/60Bxx/):
+  convergence in distribution, and Gaussian measures on Banach spaces.
+* [60Cxx Combinatorial probability](https://modernmath.com/msc/60Cxx/).
+* [60Dxx Geometric probability and stochastic geometry](https://modernmath.com/msc/60Dxx/).
+* [60Exx Distribution theory](https://modernmath.com/msc/60Exx/): the usual probability
+  distributions, characteristic functions, moment generating functions with exponential
+  inequalities, and variance and covariance.
+* [60Fxx Limit theorems in probability theory](https://modernmath.com/msc/60Fxx/): the
+  strong law of large numbers, and the central limit theorem.
+* [60Gxx Stochastic processes](https://modernmath.com/msc/60Gxx/): filtrations and
+  stopping times, martingales and their convergence, Gaussian processes, and
+  Kolmogorov's continuity theorem.
+* [60Hxx Stochastic analysis](https://modernmath.com/msc/60Hxx/): stochastic integrals,
+  Malliavin calculus, stochastic differential, integral, and partial differential
+  equations, white noise, and numerical methods.
+* [60Jxx Markov processes](https://modernmath.com/msc/60Jxx/): Brownian motion.
+* [60Kxx Special processes](https://modernmath.com/msc/60Kxx/): renewal processes,
+  queues, interacting particle systems and percolation, processes in random
+  environments, and anomalous diffusion.
+* [60Lxx Rough analysis](https://modernmath.com/msc/60Lxx/): signatures, rough paths,
+  regularity structures, and rough partial differential equations.
 
 The area rests on the area [Measure and integration](#sec-about-measure-and-integration), and in
 particular on the pages on [measures and their extension](#sec-measures-and-extension), on the

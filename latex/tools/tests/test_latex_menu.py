@@ -61,11 +61,9 @@ class LatexMenuTest(unittest.TestCase):
         # After the front page and the guide, and its own front pages and Bibliography.
         self.assertEqual(list(map(latex, self.menu.nodes[2:-1])), list(map(myst, toc[2:])))
 
-    def test_an_area_that_opens_its_page_in_the_tree_has_its_introduction_first(self):
+    def test_an_area_opens_its_page_in_the_tree_and_has_its_introduction_first(self):
         for slug, title, _ in layout.PARTS:
             code = pages.menu_page(slug)
-            if not code:
-                continue
             intro = self.page[f"{slug}/00-about"]
             area = next(n for n in self.menu.nodes if n["t"] == title)
             self.assertEqual((area["c"], area["k"][0]), (code, {"t": "Introduction", "p": intro}))
@@ -84,10 +82,10 @@ class LatexMenuTest(unittest.TestCase):
         found = {}
         for area in self.menu.nodes:
             for sub in area.get("k", []):
-                if "p" in sub:  # the introduction of an area that opens its page in the tree
+                if "p" in sub:  # the introduction of the area
                     continue
                 self.assertRegex(sub["t"], r"^\d\d[A-Z]xx \S")
-                self.assertTrue("k" in sub or "c" in sub)
+                self.assertIn("c", sub)
                 for subject in sub.get("k", []):
                     self.assertRegex(subject["t"], r"^\d\d[A-Z]\d\d \S")
                     self.assertNotEqual("k" in subject, "c" in subject)
@@ -139,7 +137,9 @@ class LatexMenuTest(unittest.TestCase):
     def test_the_page_of_an_area_is_open_at_its_introduction(self):
         page = BeautifulSoup('<html><head></head><body><nav class="toc"></nav></body></html>', "html.parser")
         self.menu.put(page, "part-functional-analysis.html")
-        self.assertEqual(page.select_one("[aria-current]").get_text(), "Functional analysis")
+        here = page.select_one("[aria-current]")
+        self.assertEqual(here.get_text(), "Introduction")
+        self.assertEqual(here.find_parents("li")[1].a.get_text(), "Functional analysis")
 
     def test_the_script_holds_the_whole_tree(self):
         line = re.search(r"^const MENU = (.*);$", self.menu.script(), re.M).group(1)

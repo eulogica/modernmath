@@ -11,7 +11,9 @@ For each area of latex/tools/layout.py (PARTS) this writes, in images/modernmath
 
 myst/tools/site_map.py puts the banners under the titles at build time and
 myst/tools/head_tags.py gives the cards to the area's pages; an area without these
-files simply has no banner and the card of the front page. Run this script again
+files simply has no banner on its introduction and the card of the front page. The page of
+each area in the tree of ModernMath (/msc/46-XX/) has the same banner; msc/tools/pages.py draws
+that of an area that is not in PARTS yet with banner(). Run this script again
 when an area is added or renamed. The banners need only Python; the cards are drawn
 in Chrome through Playwright (pip install playwright; set CHROME to use an installed
 Chrome) with the fonts Crimson Text and Inter, from images/modernmath/art/emblem.jpg (the uncropped picture of the banner of

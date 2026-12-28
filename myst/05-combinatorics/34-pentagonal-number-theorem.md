@@ -1,3 +1,7 @@
+---
+description: "Euler's pentagonal number theorem expands the product of all 1 − xⁱ as a power series with pentagonal exponents, and gives a recurrence for partition numbers."
+---
+
 (sec-pentagonal-number-theorem)=
 # Euler's pentagonal number theorem
 

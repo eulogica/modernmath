@@ -5,24 +5,36 @@ description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernM
 (sec-about-manifolds-and-cell-complexes)=
 # Manifolds and cell complexes
 
-This area of [ModernMath](#sec-modernmath) is the area 57-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 57Mxx General low-dimensional
-topology, [covering maps](#sec-covering-maps), [the lifting of paths, homotopies, and maps](#sec-covering-lifts) through
-covering maps, with the action of the fundamental group on the fibres, and the
-[covering maps that come from group actions](#sec-deck-transformations), with deck transformations and the fundamental
-groups of orbit spaces. In the sub-area 57Nxx Topological manifolds they treat [orientations, fundamental classes, degrees of maps, and
-connected sums](#sec-orientations-and-fundamental-classes), the [simplicial volume](#sec-simplicial-volume) of closed manifolds, and
-[hyperbolic manifolds](#sec-hyperbolic-manifolds) as quotients of hyperbolic space by discrete groups of isometries that
-act freely.
-In the sub-area 57Kxx Low-dimensional topology in specific dimensions they treat the [rigidity and the volume of hyperbolic
-manifolds](#sec-hyperbolic-rigidity-volume).
-In the sub-area 57Qxx PL-topology they treat [relative CW complexes](#sec-relative-cw-complexes), with their
-cells, subcomplexes, and skeletons, and the attaching of cells.
-Permanent tags assigned in this area begin with ZB.
+This area of [ModernMath](#sec-modernmath) is the area 57-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/57-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZB.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/57-XX/) shows the area with
-its sub-areas and subjects.
+* [57Kxx Low-dimensional topology in specific dimensions](https://modernmath.com/msc/57Kxx/):
+  the rigidity and the volume of hyperbolic manifolds.
+* [57Mxx General low-dimensional topology](https://modernmath.com/msc/57Mxx/): covering
+  maps, the lifting of paths and homotopies, and group actions with deck
+  transformations.
+* [57Nxx Topological manifolds](https://modernmath.com/msc/57Nxx/): orientations and
+  fundamental classes, simplicial volume, also with a fixed fundamental group, and
+  hyperbolic manifolds.
+* [57Pxx Generalized manifolds](https://modernmath.com/msc/57Pxx/): local properties,
+  and Poincaré duality spaces.
+* [57Qxx PL-topology](https://modernmath.com/msc/57Qxx/): relative CW complexes.
+* [57Rxx Differential topology](https://modernmath.com/msc/57Rxx/): smoothing and
+  triangulation, characteristic classes, vector fields, foliations, embeddings and
+  immersions, singularities of maps, diffeomorphisms, exotic structures, Morse theory,
+  surgery, and cobordism.
+* [57Sxx Topological transformation groups](https://modernmath.com/msc/57Sxx/): groups
+  of homeomorphisms and diffeomorphisms, toric topology, actions of compact Lie groups,
+  finite groups, and noncompact Lie groups, and discontinuous groups.
+* [57Txx Homology and homotopy of topological groups and related structures](https://modernmath.com/msc/57Txx/):
+  the homology and the homotopy of topological groups, Lie groups, homogeneous spaces,
+  and H-spaces, with Hopf algebras and bar constructions.
+* [57Zxx Relations of manifolds and cell complexes with science and engineering](https://modernmath.com/msc/57Zxx/):
+  relations of manifolds and cell complexes with physics, biology, chemistry,
+  engineering, and computer and data science.
 
 Homotopies, the fundamental group, and the higher homotopy groups are treated in the area of
 [algebraic topology](#sec-about-algebraic-topology), which has a page on [the fundamental group of the circle](#sec-fundamental-group-circle).

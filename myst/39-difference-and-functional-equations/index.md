@@ -5,17 +5,19 @@ description: "Difference and functional equations, the area 39-XX of MSC2020 in 
 (sec-about-difference-and-functional-equations)=
 # Difference and functional equations
 
-This area of [ModernMath](#sec-modernmath) is the area 39-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Z4.
+This area of [ModernMath](#sec-modernmath) is the area 39-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/39-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z4.
 
-Its pages treat linear recurrence sequences. In the sub-area 39Axx, a linear recurrence over a commutative semiring has a unique solution for each tuple of initial values, and the solutions form a free semimodule of rank equal to the order; when the coefficients lie in a field, this rank is the dimension of the solution space ([linear recurrence sequences](#sec-linear-recurrences)).
+* [39Axx Difference equations](https://modernmath.com/msc/39Axx/): linear recurrence
+  sequences.
+* [39Bxx Functional equations and inequalities](https://modernmath.com/msc/39Bxx/):
+  equations for real, complex, matrix, and more general functions, iteration theory,
+  orthogonal additivity, systems of equations, and stability.
 
 **Conventions.** A commutative semiring is a semiring, in the sense of {prf:ref}`def-semiring`, whose multiplication is commutative. A commutative ring is a commutative semiring in which every element has an additive inverse. Sequences are indexed by the natural numbers, beginning at $0$. The dimension of a vector space is that of {prf:ref}`def-dimension`.
-
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/39-XX/) shows the area with
-its sub-areas and subjects.
 
 ```{toctree}
 :maxdepth: 1

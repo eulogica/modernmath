@@ -1,0 +1,250 @@
+# The reading guides of the area 51-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+51-XX:
+  title: Geometry
+  topics: affine, projective, Euclidean, and hyperbolic geometry
+  description: >-
+    An introduction to geometry: affine and projective spaces, Euclidean triangles and circles,
+    and the hyperbolic plane with its lines, triangles, and isometries.
+  about:
+    - >-
+      An [affine space](51-geometry/18-affine-spaces) consists of points on which the vectors
+      of a vector space act as translations. The points of a
+      [projective space](51-geometry/22-projective-spaces) are the one-dimensional subspaces of
+      a vector space, and any two lines of a projective plane meet.
+    - >-
+      In a [Euclidean affine space](51-geometry/13-euclidean-affine-spaces) the difference of
+      any two points is a vector of an inner product space, which gives lengths and angles.
+      The angles of a [Euclidean triangle](51-geometry/14-euclidean-triangles) add up to two
+      right angles.
+    - >-
+      The [hyperbolic plane](51-geometry/01-hyperbolic-plane) is a plane in which all points
+      are alike, as in the Euclidean plane, but in which many lines through a point off a
+      given line do not meet this line. The angles of a
+      [hyperbolic triangle](51-geometry/04-hyperbolic-triangles) add up to less than two right
+      angles, and the difference is the area of the triangle. The discrete groups of its
+      isometries lead to [polygons with paired sides](51-geometry/12-side-pairings).
+51Axx:
+  title: Linear incidence geometry
+  topics: projective spaces
+  description: >-
+    The projective spaces of vector spaces: points, lines, and other subspaces, the dimension
+    formula, frames, and the numbers of subspaces over finite fields.
+  about:
+    - >-
+      The points of a [projective space](51-geometry/22-projective-spaces) are the
+      one-dimensional subspaces of a vector space, and the linear subspaces of higher dimension
+      give its lines, planes, and other subspaces. The dimension formula shows that any two
+      lines of a projective plane meet. A frame of a projective space of dimension \(n\) is a
+      list of \(n+2\) points such that any \(n+1\) of them are independent. For any two frames
+      exactly one projective linear map takes the first to the second.
+    - >-
+      This sub-area is also for affine geometries, automorphisms and dualities, configuration
+      theorems, Desarguesian and other planes, translation planes, and polar geometry.
+      [Projective planes](05-combinatorics/51-projective-planes) that are given by points and
+      lines without a vector space are treated in the area [Combinatorics](05-XX).
+51Bxx:
+  title: Nonlinear incidence geometry
+  topics: MSC2020 subjects
+  description: >-
+    Nonlinear incidence geometry: Möbius geometries, Laguerre geometries, Minkowski
+    geometries, and Lie geometries: the sub-area 51Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonlinear incidence geometry: Möbius geometries, Laguerre
+      geometries, Minkowski geometries, and Lie geometries.
+51Cxx:
+  title: Ring geometry (Hjelmslev, Barbilian, etc.)
+  topics: MSC2020 subjects
+  description: >-
+    Ring geometry, that is, geometry over rings that need not be fields: the sub-area 51Cxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for ring geometry, that is, geometry over rings that need not be
+      fields.
+51Dxx:
+  title: Geometric closure systems
+  topics: MSC2020 subjects
+  description: >-
+    Geometric closure systems: the sub-area 51Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for geometric closure systems: abstract geometries with exchange or
+      with parallelism, combinatorial geometries, lattices of subspaces, and continuous
+      geometries.
+51Exx:
+  title: Finite geometry and special incidence structures
+  topics: MSC2020 subjects
+  description: >-
+    Finite geometry and special incidence structures: the sub-area 51Exx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for finite geometries: block designs and Steiner systems, generalized
+      polygons, nets, finite affine and projective planes, blocking sets, codes and caps,
+      spreads, and buildings.
+51Fxx:
+  title: Metric geometry
+  topics: MSC2020 subjects
+  description: >-
+    Metric geometry: the sub-area 51Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for metric geometry: absolute planes and spaces, reflection groups,
+      congruence and orthogonality, orthogonal and unitary groups, and the Lipschitz and
+      coarse geometry of metric spaces.
+    - >-
+      [Quasi-isometries](20-group-theory/10-quasi-isometries) of finitely generated groups are
+      treated in the area [Group theory and generalizations](20-XX), and
+      [Lipschitz maps](54-general-topology/54-lipschitz-maps) in the area
+      [General topology](54-XX).
+51Gxx:
+  title: Ordered geometries (ordered incidence structures, etc.)
+  topics: MSC2020 subjects
+  description: >-
+    Ordered geometries and ordered incidence structures: the sub-area 51Gxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for ordered geometries and ordered incidence structures.
+51Hxx:
+  title: Topological geometry
+  topics: MSC2020 subjects
+  description: >-
+    Topological geometry: the sub-area 51Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for topological geometry: topological incidence structures, and
+      geometries on manifolds with a differentiable or an algebraic structure.
+51Jxx:
+  title: Incidence groups
+  topics: MSC2020 subjects
+  description: >-
+    Incidence groups, kinematic spaces, and their representation by near-fields: the sub-area
+    51Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for incidence groups, kinematic spaces, and their representation by
+      near-fields.
+51Kxx:
+  title: Distance geometry
+  topics: MSC2020 subjects
+  description: >-
+    Distance geometry and synthetic differential geometry: the sub-area 51Kxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for distance geometry and synthetic differential geometry.
+51Lxx:
+  title: Geometric order structures
+  topics: MSC2020 subjects
+  description: >-
+    Geometric order structures: the sub-area 51Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for geometric order structures: curves and surfaces described by the
+      number of their points on lines or other figures.
+51Mxx:
+  title: Real and complex geometry
+  topics: Euclidean geometry, hyperbolic plane, and Poincaré's polygon theorem
+  description: >-
+    Euclidean and hyperbolic geometry: triangles, circles, inversion, the hyperbolic plane and
+    its isometries, and hyperbolic space, and where to start.
+  about:
+    - >-
+      The pages about Euclidean geometry begin with
+      [Euclidean affine spaces](51-geometry/13-euclidean-affine-spaces). They treat the angles
+      of [triangles](51-geometry/14-euclidean-triangles) with the laws of cosines and sines,
+      [circles and spheres](51-geometry/15-euclidean-spheres), the
+      [centres of a triangle](51-geometry/16-triangle-centres) with the Euler line, and
+      [inversion](51-geometry/17-inversion-ptolemy) with Ptolemy's theorem.
+    - >-
+      The pages about the [hyperbolic plane](51-geometry/01-hyperbolic-plane) use the upper
+      half-plane, whose [isometries](51-geometry/02-isometries-hyperbolic-plane) are Möbius
+      transformations with real coefficients and reflections, and the
+      [Poincaré disc](51-geometry/05-poincare-disc). The
+      [lines](51-geometry/03-geodesics-hyperbolic-plane) of the upper half-plane are the
+      vertical half-lines and the semicircles with their centre on the boundary.
+      [Hyperbolic space](51-geometry/07-hyperbolic-space) is the analogue in any dimension,
+      and in dimension three the [complex matrices](51-geometry/09-hyperbolic-three-space) of
+      determinant \(1\) act on it.
+    - >-
+      A discrete group of isometries is studied through a region that its images cover without
+      overlap: a [Dirichlet domain](51-geometry/11-dirichlet-domains), or a polygon whose
+      [sides are paired](51-geometry/12-side-pairings) by isometries.
+  start:
+    - heading: Euclidean geometry
+      entries:
+        - entry: 51-geometry/13-euclidean-affine-spaces
+          text: Euclidean affine spaces
+          about: Points, vectors, lengths, and angles.
+        - entry: 51-geometry/14-euclidean-triangles
+          text: Angles and triangles
+          about: The sum of the angles, and the laws of cosines and sines.
+        - entry: 51-geometry/15-euclidean-spheres
+          text: Spheres and circles
+          about: Tangents, and angles in a circle.
+        - entry: 51-geometry/17-inversion-ptolemy
+          text: Inversion
+          about: Ptolemy's theorem.
+    - heading: The hyperbolic plane
+      entries:
+        - entry: 51-geometry/01-hyperbolic-plane
+          text: The hyperbolic plane
+          about: The upper half-plane with its distance.
+        - entry: 51-geometry/02-isometries-hyperbolic-plane
+          text: Isometries
+          about: Möbius transformations with real coefficients.
+        - entry: 51-geometry/03-geodesics-hyperbolic-plane
+          text: Lines
+          about: The shortest paths.
+        - entry: 51-geometry/04-hyperbolic-triangles
+          text: Triangles and area
+          about: The area as the defect of the angles.
+    - heading: Space and discrete groups
+      entries:
+        - entry: 51-geometry/07-hyperbolic-space
+          text: Hyperbolic space
+          about: The analogue in any dimension.
+        - entry: 51-geometry/11-dirichlet-domains
+          text: Dirichlet domains
+          about: The points nearest to one point of an orbit.
+        - entry: 51-geometry/12-side-pairings
+          text: Poincaré's polygon theorem
+          about: Groups from polygons.
+51Nxx:
+  title: Analytic and descriptive geometry
+  topics: affine spaces and barycentric coordinates
+  description: >-
+    Affine spaces: affine maps and subspaces, barycentric coordinates, midpoints and centroids,
+    the theorems of Ceva and Varignon, and the homogenisation.
+  about:
+    - >-
+      An [affine space](51-geometry/18-affine-spaces) is a set of points on which the vectors
+      of a vector space act as translations, so that for any two points exactly one vector
+      takes the first to the second. No point is distinguished. More generally, the pages
+      treat affine spaces over modules over a ring, and say where a field is needed.
+    - >-
+      An affine combination of points is a sum of multiples of the points whose coefficients
+      have the sum \(1\). If every point is an affine combination of given points in exactly one
+      way, the coefficients are its
+      [barycentric coordinates](51-geometry/19-affine-independence-and-barycentric-coordinates).
+      [Ceva's theorem](51-geometry/20-ceva-and-varignon) says when three lines that join the
+      vertices of a triangle to points on the opposite sides, which may be extended, have a
+      common point or are parallel. The
+      [homogenisation](51-geometry/21-homogenisation-of-affine-spaces) of an affine space is a
+      module that contains its points and its vectors, and affine maps become linear maps of
+      this module.
+    - >-
+      This sub-area is also for projective and Euclidean analytic geometry, the geometry of
+      classical groups, and questions of classical algebraic geometry. Euclidean affine spaces
+      are treated in the sub-area [Real and complex geometry](51Mxx).
+51Pxx:
+  title: Classical or axiomatic geometry and physics
+  topics: MSC2020 subjects
+  description: >-
+    The relations of classical and axiomatic geometry with physics: the sub-area 51Pxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the relations of classical and axiomatic geometry with physics.

@@ -1,0 +1,143 @@
+# The reading guides of the area 70-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+70-XX:
+  title: Mechanics of particles and systems
+  topics: rigid bodies, celestial mechanics, and Hamiltonian systems
+  description: >-
+    Mechanics of particles and systems: kinematics, rigid bodies, celestial mechanics, and
+    Hamiltonian mechanics: the area 70-XX of MSC2020.
+  about:
+    - >-
+      This area is for the motion of particles, of rigid bodies, and of systems of them:
+      kinematics and statics, the two-body and the three-body problem, Lagrange's and
+      Hamilton's equations, vibrations, stability, the control of mechanical systems, and
+      classical field theories.
+70Axx:
+  title: Axiomatics, foundations
+  topics: MSC2020 subjects
+  description: >-
+    The axioms and foundations of mechanics: the sub-area 70Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the axioms and foundations of mechanics.
+70Bxx:
+  title: Kinematics
+  topics: MSC2020 subjects
+  description: >-
+    The kinematics of particles, rigid bodies, mechanisms, and robots: the sub-area 70Bxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the kinematics of particles, rigid bodies, mechanisms, and robots.
+70Cxx:
+  title: Statics
+  topics: MSC2020 subjects
+  description: >-
+    Statics: the sub-area 70Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for statics.
+70Exx:
+  title: Dynamics of a rigid body and of multibody systems
+  topics: MSC2020 subjects
+  description: >-
+    Dynamics of a rigid body and of multibody systems: the sub-area 70Exx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for the dynamics of rigid bodies and of systems of several bodies:
+      gyroscopes, free motion, motion with a fixed point or in contact with a surface,
+      integrable cases, stability, and robots.
+70Fxx:
+  title: Dynamics of a system of particles, including celestial mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Dynamics of a system of particles, including celestial mechanics: the sub-area 70Fxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the dynamics of systems of particles: two-body, three-body, and
+      \(n\)-body problems, celestial mechanics, collisions, holonomic and nonholonomic
+      systems, friction, and infinite systems.
+70Gxx:
+  title: General models, approaches, and methods in mechanics of particles and systems
+  topics: MSC2020 subjects
+  description: >-
+    General models, approaches, and methods in mechanics of particles and systems: the
+    sub-area 70Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for general methods in mechanics: generalized coordinates, and
+      geometric, topological, algebraic, functional analytic, and variational methods.
+70Hxx:
+  title: Hamiltonian and Lagrangian mechanics
+  topics: Lagrange's and Hamilton's equations, and KAM theory
+  description: >-
+    Lagrange's and Hamilton's equations, integrable systems, and KAM theory: the sub-area
+    70Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Hamiltonian and Lagrangian mechanics: Lagrange's and Hamilton's
+      equations, integrable and nearly integrable systems, perturbation theory, stability,
+      canonical transformations, variational principles, and symmetries.
+70Jxx:
+  title: Linear vibration theory
+  topics: MSC2020 subjects
+  description: >-
+    Linear vibrations: modal analysis, stability, free and forced motions, and parametric
+    resonance: the sub-area 70Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for linear vibrations: modal analysis, stability, free and forced
+      motions, and parametric resonance.
+70Kxx:
+  title: Nonlinear dynamics in mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Nonlinear dynamics in mechanics: the sub-area 70Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonlinear dynamics in mechanics: limit cycles, stability,
+      resonance, periodic and quasi-periodic motions, normal forms, bifurcation, chaotic
+      behaviour, and averaging.
+70Lxx:
+  title: Random and stochastic aspects of the mechanics of particles and systems
+  topics: MSC2020 subjects
+  description: >-
+    Random vibrations and stochastic mechanics: the sub-area 70Lxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for random vibrations and stochastic mechanics.
+70Mxx:
+  title: Orbital mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Orbital mechanics: the sub-area 70Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for orbital mechanics.
+70Pxx:
+  title: Variable mass, rockets
+  topics: MSC2020 subjects
+  description: >-
+    Bodies of variable mass, and rockets: the sub-area 70Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for bodies of variable mass, and rockets.
+70Qxx:
+  title: Control of mechanical systems
+  topics: MSC2020 subjects
+  description: >-
+    The control of mechanical systems: the sub-area 70Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the control of mechanical systems.
+70Sxx:
+  title: Classical field theories
+  topics: MSC2020 subjects
+  description: >-
+    Classical field theories: the sub-area 70Sxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for classical field theories: the Lagrangian and Hamiltonian formalism,
+      symmetries and conservation laws, and Yang–Mills and other gauge theories.

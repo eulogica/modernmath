@@ -1,0 +1,26 @@
+# The reading guides of the area 01-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+01-XX:
+  title: History and biography
+  topics: the history of mathematics and of mathematicians
+  description: >-
+    History and biography: the history of mathematics by culture and by century, and the lives
+    of mathematicians: the area 01-XX of MSC2020.
+  about:
+    - >-
+      This area is for the history of mathematics, from prehistoric times to the present and
+      in the cultures of the world, and for the lives of mathematicians, their schools, and
+      their institutions.
+    - >-
+      No page of ModernMath is placed in this area: a page is placed by its mathematics, and
+      the codes of this area can only be its secondary codes. Every page ends with a history
+      of its topic.
+01Axx:
+  title: History of mathematics and mathematicians
+  topics: MSC2020 subjects
+  description: >-
+    History of mathematics and mathematicians: the sub-area 01Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the history of mathematics and mathematicians: ethnomathematics,
+      the mathematics of ancient, medieval, and modern times in the cultures of the world,
+      biographies, schools, and institutions.
