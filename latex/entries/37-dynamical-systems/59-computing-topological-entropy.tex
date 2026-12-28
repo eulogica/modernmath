@@ -26,7 +26,8 @@ minimal dynamical covers have bounded cardinalities (Proposition~\ref{prop:entro
 (Corollary~\ref{cor:entropy-of-a-point}), of maps that do not increase distances, on nonempty totally bounded sets
 (Corollary~\ref{cor:entropy-of-nonexpansive-maps}), and of monotone maps of bounded sets of real numbers
 (Proposition~\ref{prop:entropy-of-monotone-maps}); the dynamical pseudometrics (Definition~\ref{def:dynamical-pseudometric} and
-Proposition~\ref{prop:dynamical-pseudometrics}) and the definition of spanning and separated sets
+Proposition~\ref{prop:dynamical-pseudometrics}), the formula for the entropy by the nets of a fundamental system of entourages
+(Proposition~\ref{prop:nets-and-fundamental-systems}), and the definition of spanning and separated sets
 (Definition~\ref{def:spanning-and-separated-sets}); the definition of the entropy by open covers (Definition~\ref{def:open-cover-entropy}),
 the rules for the numbers of sets in joined covers (Propositions~\ref{prop:numbers-of-joined-covers} and~\ref{prop:refinements-and-limits}),
 their comparison with dynamical covers (Proposition~\ref{prop:open-covers-and-entourages}), and the topological invariance of the entropy on
@@ -240,6 +241,26 @@ $d^T_n\geq d$. If $T$ is continuous and $n\geq1$, then $d^T_n$ has the topology 
 radius $\varepsilon$ is contained in the ball of $d$ with the same centre and radius, and it is the intersection of the neighbourhoods
 $\{y:d(T^k(x),T^k(y))<\varepsilon\}$ of $x$ with $0\leq k<n$.
 
+By Proposition~\ref{prop:entropy-basic}(4) the entropy is the supremum of the growth rates of the numbers of covers for the members of a
+fundamental system of entourages. The same holds for nets.
+
+\begin{proposition}[Nets and fundamental systems of entourages]\label{prop:nets-and-fundamental-systems}
+\uses{def:topological-entropy, def:entourage-base}
+Let $X$ be a uniform space, let $T\colon X\to X$ be a map, let $F\subseteq X$, and let $\mathcal{B}$ be a fundamental system of entourages
+of $X$. Then
+\[
+h(T,F)=\sup_{U\in\mathcal{B}}h_{\mathrm{net}}(T,F,U)\qquad\text{and}\qquad h^-(T,F)=\sup_{U\in\mathcal{B}}h^-_{\mathrm{net}}(T,F,U).
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{thm:entropy-nets, prop:cover-numbers}
+By Theorem~\ref{thm:entropy-nets} the numbers $h(T,F)$ and $h^-(T,F)$ are the suprema over all entourages $U$ of $X$, and so they are at
+least the suprema over $\mathcal{B}$. Conversely, every entourage $U$ contains some $V\in\mathcal{B}$. By
+Proposition~\ref{prop:cover-numbers}(1) we have $\mathrm{net}_n(T,F,U)\leq\mathrm{net}_n(T,F,V)$ for all $n\in\mathbb{N}$. Hence
+$h_{\mathrm{net}}(T,F,U)\leq h_{\mathrm{net}}(T,F,V)$ and $h^-_{\mathrm{net}}(T,F,U)\leq h^-_{\mathrm{net}}(T,F,V)$.
+\end{proof}
+
 In a pseudometric space it is enough to consider the entourages given by one parameter, the radius of a ball, and the entropy is the limit
 of their growth rates if the radius tends to $0$. It does not matter whether the balls are open or closed, or whether one counts covers or
 nets.
@@ -260,16 +281,13 @@ $h^-_{\mathrm{net}}(T,F,\overline U_\varepsilon)$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:cover-numbers, prop:entropy-basic, thm:entropy-nets, prop:metric-balls}
+\uses{prop:cover-numbers, prop:entropy-basic, prop:nets-and-fundamental-systems, prop:metric-balls}
 By Proposition~\ref{prop:cover-numbers}(1) the numbers $\mathrm{cov}_n(T,F,U)$ and $\mathrm{net}_n(T,F,U)$, and hence all their growth
 rates, do not decrease if $U$ is replaced by a smaller relation. So each of the eight numbers is a nonincreasing function of $\varepsilon$,
 and its limit for $\varepsilon\to0$ exists and is its supremum over all $\varepsilon>0$. The sets $U_\varepsilon$ form a fundamental system
 of entourages (Proposition~\ref{prop:metric-balls}(5)), and so do the sets $\overline U_\varepsilon$, because
-$U_\varepsilon\subseteq\overline U_\varepsilon\subseteq U_{2\varepsilon}$. For the covers the claims now follow from
-Proposition~\ref{prop:entropy-basic}(4). For the nets let $\mathcal{B}$ be one of the two fundamental systems. Every entourage $U$ contains
-some $V\in\mathcal{B}$, and $h_{\mathrm{net}}(T,F,U)\leq h_{\mathrm{net}}(T,F,V)$. So the supremum of $h_{\mathrm{net}}(T,F,V)$ over
-$V\in\mathcal{B}$ is the supremum over all entourages, which is $h(T,F)$ by Theorem~\ref{thm:entropy-nets}. The same argument applies to the
-lower limits.
+$U_\varepsilon\subseteq\overline U_\varepsilon\subseteq U_{2\varepsilon}$. So the claims follow from
+Proposition~\ref{prop:entropy-basic}(4) for the covers and from Proposition~\ref{prop:nets-and-fundamental-systems} for the nets.
 \end{proof}
 
 The nets in this theorem are sets of points whose balls for $d^T_n$ are pairwise disjoint. Usually one counts instead points that have large
@@ -490,7 +508,7 @@ without a finite subcover. So $N(\mathcal{U}^T_1)=\infty$, and $N(\mathcal{U}^T_
 Proposition~\ref{prop:numbers-of-joined-covers}(2). By contrast, the identity map of the interval $(0,1)$ with the metric $|x-y|$ has the
 topological entropy $h(\mathrm{id},(0,1))=0$ (Corollary~\ref{cor:entropy-of-nonexpansive-maps}(2)).
 
-The right-hand side in the definition of $h_{\mathrm{open}}(T)$ depends only on the topology. So on compact spaces the topological entropy
+The number $h_{\mathrm{open}}(T)$ is defined by the map $T$ and the topology of $X$ alone. So on compact spaces the topological entropy
 is an invariant of topological conjugacy. This holds for the entropy on subsets as well.
 
 \begin{corollary}[Topological invariance]\label{cor:topological-invariance-of-entropy}
@@ -554,15 +572,15 @@ $\mathrm{net}_n(T,F,U)\leq\mathrm{net}_{n+N}(T,F,V)$ for all $n\in\mathbb{N}$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:entropy-nets, lem:growth-rates-along-sequences, prop:cover-numbers, prop:covers-nets, prop:entropy-compact}
-(1) By Theorem~\ref{thm:entropy-nets} the number $h(T,F)$ is the supremum of the numbers $h_{\mathrm{net}}(T,F,U)$ over all entourages $U$.
-In particular $h_{\mathrm{net}}(T,F,V)\leq h(T,F)$. Conversely, let $U'$ be an entourage. It contains some $U\in\mathcal{B}$. Let $N$ belong
-to $U$. The numbers $\mathrm{net}_n(T,F,V)$ do not decrease with $n$ (Proposition~\ref{prop:cover-numbers}(1)). So by the same proposition
-and by Lemma~\ref{lem:growth-rates-along-sequences}, applied to $m_n=n+N$,
+\uses{thm:entropy-nets, prop:nets-and-fundamental-systems, lem:growth-rates-along-sequences, prop:cover-numbers, prop:covers-nets,
+  prop:entropy-compact}
+(1) By Theorem~\ref{thm:entropy-nets} we have $h_{\mathrm{net}}(T,F,V)\leq h(T,F)$. Conversely, let $U\in\mathcal{B}$, and let $N$ be the
+number that belongs to $U$ by assumption. The numbers $\mathrm{net}_n(T,F,V)$ do not decrease with $n$
+(Proposition~\ref{prop:cover-numbers}(1)). So by Lemma~\ref{lem:growth-rates-along-sequences}, applied to $m_n=n+N$, we have
 \[
-h_{\mathrm{net}}(T,F,U')\leq h_{\mathrm{net}}(T,F,U)\leq\limsup_{n\to\infty}\frac1n\log\mathrm{net}_{n+N}(T,F,V)=h_{\mathrm{net}}(T,F,V).
+h_{\mathrm{net}}(T,F,U)\leq\limsup_{n\to\infty}\frac1n\log\mathrm{net}_{n+N}(T,F,V)=h_{\mathrm{net}}(T,F,V).
 \]
-Take the supremum over $U'$.
+Take the supremum over $U\in\mathcal{B}$. It is $h(T,F)$ by Proposition~\ref{prop:nets-and-fundamental-systems}.
 
 (2) By Propositions~\ref{prop:covers-nets}(1) and~\ref{prop:entropy-compact}(2) we have
 $h_{\mathrm{net}}(T,F,V)\leq h_{\mathrm{cov}}(T,F,V)<+\infty$.
@@ -607,7 +625,7 @@ h(T,X)=\lim_{n\to\infty}\frac1n\log r_n(\varepsilon,X)=\lim_{n\to\infty}\frac1n\
 \end{corollary}
 
 \begin{proof}
-\uses{thm:entropy-inf-sup, thm:entropy-nets, prop:nets-and-windows, cor:finite-windows-for-maps, prop:expansive-constants,
+\uses{thm:entropy-inf-sup, prop:nets-and-fundamental-systems, prop:nets-and-windows, cor:finite-windows-for-maps, prop:expansive-constants,
   lem:growth-rates-along-sequences, prop:cover-numbers, prop:covers-nets, thm:covering-packing, prop:dynamical-pseudometrics,
   prop:metric-balls}
 Let $\overline U_\varepsilon=\{(x,y):d(x,y)\leq\varepsilon\}$. The map $T$ is expansive, or positively expansive, with the constant
@@ -615,9 +633,9 @@ $\varepsilon$ (Proposition~\ref{prop:expansive-constants}(2)). So by Corollary~\
 Proposition~\ref{prop:nets-and-windows} there is for every $\eta>0$ a number $M\in\mathbb{N}$ such that
 $\mathrm{net}_n(T,X,U)\leq\mathrm{net}_{n+M}(T,X,\overline U_\varepsilon)$ for all $n$, where $U=\{(x,y):d(x,y)<\eta\}$. By
 Lemma~\ref{lem:growth-rates-along-sequences} and Proposition~\ref{prop:cover-numbers}(1) we get
-$h^-_{\mathrm{net}}(T,X,U)\leq h^-_{\mathrm{net}}(T,X,\overline U_\varepsilon)$. Every entourage contains such a set $U$
+$h^-_{\mathrm{net}}(T,X,U)\leq h^-_{\mathrm{net}}(T,X,\overline U_\varepsilon)$. These sets $U$ form a fundamental system of entourages
 (Proposition~\ref{prop:metric-balls}(5)). So $h^-(T,X)\leq h^-_{\mathrm{net}}(T,X,\overline U_\varepsilon)$ by
-Theorem~\ref{thm:entropy-nets}. By Theorem~\ref{thm:entropy-inf-sup} the left-hand side is $h(T,X)$.
+Proposition~\ref{prop:nets-and-fundamental-systems}. By Theorem~\ref{thm:entropy-inf-sup} the left-hand side is $h(T,X)$.
 
 By Proposition~\ref{prop:covers-nets}(1), Proposition~\ref{prop:dynamical-pseudometrics}(2), and Theorem~\ref{thm:covering-packing} for the
 metric $d^T_n$ we have
@@ -798,15 +816,18 @@ Kushnirenko \cite[Section~5, remark after Corollary~5.2]{Sun2012}. We have not s
 
 The formalisation links on this page point to Tau Ceti, in the directory \nolinkurl{TauCeti/Dynamics} (by the Tau Ceti contributors; the
 author named in the headers of \nolinkurl{Equicontinuous.lean}, \nolinkurl{Lipschitz.lean}, and \nolinkurl{Metric.lean} is Claude), and to
-Mathlib for the growth rates. Mathlib defines the topological entropy by dynamical covers and nets in uniform spaces, in the directory
-\nolinkurl{Mathlib/Dynamics/TopologicalEntropy} (by Damien Thomine and Pietro Monticone); it has neither the versions for metrics nor the
-definition by open covers. The growth rates along sequences are in \nolinkurl{Mathlib/Analysis/Asymptotics/ExpGrowth.lean} (by Damien
-Thomine). In Tau Ceti bounded covers and points are in \nolinkurl{TopologicalEntropy/Basic.lean}, equicontinuous iterates, $1$-Lipschitz
-maps, the identity, and rotations in \nolinkurl{Entropy/Equicontinuous.lean}, the dynamical pseudometrics in
+Mathlib for the growth rates and for the nets of a fundamental system of entourages. Mathlib defines the topological entropy by dynamical
+covers and nets in uniform spaces, in the directory \nolinkurl{Mathlib/Dynamics/TopologicalEntropy} (by Damien Thomine and Pietro
+Monticone); it has neither the versions for metrics nor the definition by open covers. The suprema of the net entropies are in
+\nolinkurl{NetEntropy.lean} there. The growth rates along sequences are in \nolinkurl{Mathlib/Analysis/Asymptotics/ExpGrowth.lean} (by
+Damien Thomine). In Tau Ceti bounded covers and points are in \nolinkurl{TopologicalEntropy/Basic.lean}, equicontinuous iterates,
+$1$-Lipschitz maps, the identity, and rotations in \nolinkurl{Entropy/Equicontinuous.lean}, the dynamical pseudometrics in
 \nolinkurl{TopologicalEntropy/DynamicalDistance.lean}, the limits over small radii in \nolinkurl{Entropy/Topological/Metric.lean}, open
 covers in \nolinkurl{Entropy/Topological/OpenCover.lean}, windows of times and the entropy at one scale in
 \nolinkurl{TopologicalEntropy/Window.lean}, expansive maps in \nolinkurl{Expansive/Entropy.lean}, and the bound for Lipschitz maps in
 \nolinkurl{Entropy/Lipschitz.lean}. There separated sets are sets of points whose dynamical balls are pairwise disjoint. Separated sets in
-the sense of Definition~\ref{def:spanning-and-separated-sets}, monotone maps, the dependence on the metric, the limits for joined covers,
-the corollary on expansive maps by spanning sets, periodic points, and the bounds by the metric dimension and in $\mathbb{R}^m$ are not in
-these files.
+the sense of Definition~\ref{def:spanning-and-separated-sets}, monotone maps, the dependence on the metric, refinements of covers and the
+limits for joined covers, the topological invariance, the corollary on expansive maps by spanning sets, periodic points, maps whose
+distances grow at most exponentially, and the bounds by the metric dimension and in $\mathbb{R}^m$ are not in these files. The inequality
+from which Corollary~\ref{cor:topological-invariance-of-entropy} follows is in Mathlib, and it is linked at
+Corollary~\ref{cor:entropy-semiconjugacy}.
