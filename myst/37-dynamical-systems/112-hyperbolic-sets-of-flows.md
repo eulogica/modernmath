@@ -17,19 +17,22 @@ This page contains, as its main results, the characterisation of the stable and 
 ({prf:ref}`thm-stable-and-unstable-vectors-of-a-flow`), from which it follows that they are uniquely determined
 ({prf:ref}`cor-uniqueness-of-the-splitting-of-a-flow`); the theorem that a $C^1$ diffeomorphism that conjugates one flow to another carries
 hyperbolic sets to hyperbolic sets ({prf:ref}`thm-conjugacy-of-hyperbolic-sets-of-flows`); the criterion for a closed orbit to be a
-hyperbolic set, by the eigenvalues of the derivative along the orbit ({prf:ref}`thm-hyperbolic-closed-orbits`); the continuity of the
-splitting ({prf:ref}`thm-continuity-of-the-splitting-of-a-flow`); and the theorem that a hyperbolic set remains hyperbolic if the generator
-is multiplied by a bounded positive function of class $C^1$ ({prf:ref}`thm-hyperbolic-sets-and-time-changes`).
+hyperbolic set, by the eigenvalues of the derivative along the orbit ({prf:ref}`lem-derivative-at-a-periodic-point-of-a-flow` and
+{prf:ref}`thm-hyperbolic-closed-orbits`); the continuity of the splitting ({prf:ref}`thm-continuity-of-the-splitting-of-a-flow`); and the
+theorem that a hyperbolic set remains hyperbolic if the generator is multiplied by a bounded positive function of class $C^1$
+({prf:ref}`thm-hyperbolic-sets-and-time-changes`).
 
 It also contains $C^1$ flows and their generators ({prf:ref}`def-continuously-differentiable-flow`), with rules for the derivatives of the
-time maps ({prf:ref}`prop-derivatives-of-the-time-maps`) and for the generators
-({prf:ref}`prop-generators-of-rescaled-and-transported-flows`); hyperbolic splittings ({prf:ref}`def-hyperbolic-splitting-of-a-flow`) and
-hyperbolic sets ({prf:ref}`def-hyperbolic-set-of-a-flow`); bounds for the generator ({prf:ref}`lem-bounds-for-the-generator`) and lower
-bounds for the derivatives ({prf:ref}`prop-lower-bounds-for-hyperbolic-flows`); reversed and rescaled flows
-({prf:ref}`prop-hyperbolic-sets-of-rescaled-flows`); tangent vectors with bounded orbits ({prf:ref}`cor-bounded-tangent-orbits-of-a-flow`)
-and points at which no tangent vector is contracted ({prf:ref}`cor-points-without-contraction`); closed invariant subsets
-({prf:ref}`prop-closed-subsets-of-hyperbolic-sets-of-flows`) and finite unions ({prf:ref}`prop-finite-unions-of-hyperbolic-sets-of-flows`);
-the independence of the metric ({prf:ref}`cor-hyperbolic-sets-of-flows-and-the-metric`); bounds for the projections onto the three parts
+time maps ({prf:ref}`prop-derivatives-of-the-time-maps`), for the generator along the orbits and at the rest points
+({prf:ref}`prop-generator-along-the-orbits` and {prf:ref}`cor-rest-points-and-the-generator`), and for the generators of rescaled and
+transported flows ({prf:ref}`prop-generators-of-rescaled-and-transported-flows`); hyperbolic splittings
+({prf:ref}`def-hyperbolic-splitting-of-a-flow`) and hyperbolic sets ({prf:ref}`def-hyperbolic-set-of-a-flow`); bounds for the generator
+({prf:ref}`lem-bounds-for-the-generator`) and lower bounds for the derivatives ({prf:ref}`prop-lower-bounds-for-hyperbolic-flows`); reversed
+and rescaled flows ({prf:ref}`prop-hyperbolic-sets-of-rescaled-flows`); tangent vectors with bounded orbits
+({prf:ref}`cor-bounded-tangent-orbits-of-a-flow`) and points at which no tangent vector is contracted
+({prf:ref}`cor-points-without-contraction`); closed invariant subsets ({prf:ref}`prop-closed-subsets-of-hyperbolic-sets-of-flows`) and
+finite unions ({prf:ref}`prop-finite-unions-of-hyperbolic-sets-of-flows`); the independence of the metric
+({prf:ref}`cor-hyperbolic-sets-of-flows-and-the-metric`); bounds for the projections onto the three parts
 ({prf:ref}`thm-bounded-projections-of-a-flow`); the stable and the unstable bundle ({prf:ref}`def-stable-and-unstable-bundles-of-a-flow`),
 their closedness ({prf:ref}`thm-closed-bundles-of-a-flow`), and the dimensions of their fibres
 ({prf:ref}`cor-dimensions-of-the-splitting-of-a-flow`); time changes of a flow by a positive function
@@ -66,7 +69,7 @@ vector field on a compact smooth manifold is the generator of a smooth action ({
 :::{prf:proposition} Derivatives of the time maps
 :label: prop-derivatives-of-the-time-maps
 
-Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with the generator $X$.
+Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$.
 
 1. Every time map $\varphi_t$ is a $C^1$ diffeomorphism with the inverse $\varphi_{-t}$, and
 
@@ -75,9 +78,7 @@ Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with the generator $X$.
    $$
 
    In particular $D\varphi_{-t}(\varphi_t(x))$ is the inverse of $D\varphi_t(x)\colon T_xM\to T_{\varphi_t(x)}M$.
-1. The maps $\mathbb{R}\times TM\to TM$, $(t,(x,v))\mapsto(\varphi_t(x),D\varphi_t(x)v)$, and $M\to TM$, $x\mapsto(x,X(x))$, are continuous.
-1. For $t\in\mathbb{R}$ and $x\in M$ the velocity of the curve $s\mapsto\varphi_s(x)$ at $s=t$ is $X(\varphi_t(x))=D\varphi_t(x)X(x)$.
-1. A point $x\in M$ is a rest point of $\varphi$ if and only if $X(x)=0$.
+1. The map $\mathbb{R}\times TM\to TM$, $(t,(x,v))\mapsto(\varphi_t(x),D\varphi_t(x)v)$, is continuous.
 :::
 
 :::{prf:proof}
@@ -88,18 +89,46 @@ $\varphi_{-t}$ ({prf:ref}`prop-time-maps`(3)). The formula is the chain rule for
 the last claim.
 
 (2) We identify $T_{(t,x)}(\mathbb{R}\times M)$ with $\mathbb{R}\times T_xM$ ({prf:ref}`prop-tangent-space-identifications`(3)). With this
-identification the maps $(t,(x,v))\mapsto((t,x),(0,v))$ from $\mathbb{R}\times TM$ to $T(\mathbb{R}\times M)$ and $x\mapsto((0,x),(1,0))$
-from $M$ to $T(\mathbb{R}\times M)$ are continuous ({prf:ref}`prop-tangent-map-smooth`(3) and {prf:ref}`thm-tangent-bundle-manifold`(3)). We
-compose them with the tangent map of $\Phi$, which is continuous ({prf:ref}`lem-continuity-of-the-tangent-map`). By the chain rule
-$D\Phi(t,x)(0,v)=D\varphi_t(x)v$ and $D\Phi(0,x)(1,0)=X(x)$. So the composites are the two maps in (2).
+identification the map $(t,(x,v))\mapsto((t,x),(0,v))$ from $\mathbb{R}\times TM$ to $T(\mathbb{R}\times M)$ is continuous
+({prf:ref}`prop-tangent-map-smooth`(3) and {prf:ref}`thm-tangent-bundle-manifold`(3)). We compose it with the tangent map of $\Phi$, which
+is continuous ({prf:ref}`lem-continuity-of-the-tangent-map`). By the chain rule $D\Phi(t,x)(0,v)=D\varphi_t(x)v$. So the composite is the
+map in (2).
+:::
 
-(3) We have $\varphi_{t+s}(x)=\varphi_s(\varphi_t(x))=\varphi_t(\varphi_s(x))$ for $s\in\mathbb{R}$. As functions of $s$ these are three
+The generator depends continuously on the point, and the derivatives of the time maps carry it along the orbits.
+
+:::{prf:proposition} The generator along the orbits
+:label: prop-generator-along-the-orbits
+
+Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with the generator $X$.
+
+1. The map $M\to TM$, $x\mapsto(x,X(x))$, is continuous.
+1. For $t\in\mathbb{R}$ and $x\in M$ the velocity of the curve $s\mapsto\varphi_s(x)$ at $s=t$ is $X(\varphi_t(x))=D\varphi_t(x)X(x)$.
+:::
+
+:::{prf:proof}
+(1) Let $\Phi\colon\mathbb{R}\times M\to M$ be the map $(t,x)\mapsto\varphi_t(x)$. We identify $T_{(t,x)}(\mathbb{R}\times M)$ with
+$\mathbb{R}\times T_xM$ ({prf:ref}`prop-tangent-space-identifications`(3)). With this identification the map $x\mapsto((0,x),(1,0))$ from
+$M$ to $T(\mathbb{R}\times M)$ is continuous ({prf:ref}`prop-tangent-map-smooth`(3) and {prf:ref}`thm-tangent-bundle-manifold`(3)), and so
+is the tangent map of $\Phi$ ({prf:ref}`lem-continuity-of-the-tangent-map`). By the chain rule $D\Phi(0,x)(1,0)=X(x)$. So the composite is
+the map $x\mapsto(x,X(x))$.
+
+(2) We have $\varphi_{t+s}(x)=\varphi_s(\varphi_t(x))=\varphi_t(\varphi_s(x))$ for $s\in\mathbb{R}$. As functions of $s$ these are three
 expressions for one curve. Its velocity at $s=0$ is $X(\varphi_t(x))$ by the second expression and $D\varphi_t(x)X(x)$ by the third.
+:::
 
-(4) If $x$ is a rest point, then the curve $t\mapsto\varphi_t(x)$ is constant, and $X(x)=0$. Conversely let $X(x)=0$. By (3) the velocity of
-this curve is $0$ at all times. In a chart this says that its derivative is $0$, and so the curve is locally constant
-({prf:ref}`cor-zero-derivative`(2)). It is constant, because $\mathbb{R}$ is connected ({prf:ref}`thm-connected-subsets-line` and
-{prf:ref}`prop-locally-constant-connected`(1)).
+:::{prf:corollary} Rest points
+:label: cor-rest-points-and-the-generator
+
+Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with the generator $X$. A point $x\in M$ is a rest point of $\varphi$ if and only if
+$X(x)=0$.
+:::
+
+:::{prf:proof}
+If $x$ is a rest point, then the curve $t\mapsto\varphi_t(x)$ is constant, and $X(x)=0$. Conversely let $X(x)=0$. By
+{prf:ref}`prop-generator-along-the-orbits`(2) the velocity of this curve is $0$ at all times. In a chart this says that its derivative is
+$0$, and so the curve is locally constant ({prf:ref}`cor-zero-derivative`(2)). It is constant, because $\mathbb{R}$ is connected
+({prf:ref}`thm-connected-subsets-line` and {prf:ref}`prop-locally-constant-connected`(1)).
 :::
 
 The operations on flows in {prf:ref}`def-operations-on-flows` lead from $C^1$ flows to $C^1$ flows.
@@ -189,10 +218,10 @@ $$
 
 :::{prf:proof}
 If $\Lambda=\varnothing$, we take $a=b=1$. Let $\Lambda\neq\varnothing$. The function $x\mapsto\|X(x)\|$ is continuous
-({prf:ref}`prop-derivatives-of-the-time-maps`(2) and {prf:ref}`prop-riemannian-metric-continuity`(2)), and it has no zero on $\Lambda$
-({prf:ref}`prop-derivatives-of-the-time-maps`(4)). So it has a positive minimum $a$ and a maximum $b$ on $\Lambda$
-({prf:ref}`thm-extreme-values`). For $w=cX(x)$ we have $D\varphi_t(x)w=cX(\varphi_t(x))$ ({prf:ref}`prop-derivatives-of-the-time-maps`(3)).
-If $\Lambda$ is invariant, then the norm of this vector lies between $|c|a$ and $|c|b$, and so does the norm of $w$.
+({prf:ref}`prop-generator-along-the-orbits`(1) and {prf:ref}`prop-riemannian-metric-continuity`(2)), and it has no zero on $\Lambda$
+({prf:ref}`cor-rest-points-and-the-generator`). So it has a positive minimum $a$ and a maximum $b$ on $\Lambda$
+({prf:ref}`thm-extreme-values`). For $w=cX(x)$ we have $D\varphi_t(x)w=cX(\varphi_t(x))$ ({prf:ref}`prop-generator-along-the-orbits`(2)). If
+$\Lambda$ is invariant, then the norm of this vector lies between $|c|a$ and $|c|b$, and so does the norm of $w$.
 :::
 
 For times of the other sign, condition (iii) of {prf:ref}`def-hyperbolic-splitting-of-a-flow` gives lower bounds, by which the vectors grow
@@ -331,19 +360,25 @@ $\mathbb{R}X(x)$.
 :::{prf:corollary} Points without contraction
 :label: cor-points-without-contraction
 
-Let $\Lambda$ be a hyperbolic set of a $C^1$ flow $\varphi$ on a smooth manifold $M$ with a continuous Riemannian metric, let $X$ be the
-generator of $\varphi$, and let $x\in\Lambda$. Suppose that there is no vector $v\neq0$ in $T_xM$ for which $\|D\varphi_t(x)v\|$ tends to
-$0$ as $t\to\infty$ or as $t\to-\infty$. This is the case, for example, if $\|D\varphi_t(x)v\|\geq\|v\|$ for all $t\in\mathbb{R}$ and
-$v\in T_xM$. Then $T_xM=\mathbb{R}X(x)$, and $M$ has dimension $1$.
+Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with a continuous Riemannian metric, let $X$ be its generator, and let $x\in M$ be a
+point with $\|D\varphi_t(x)v\|\geq\|v\|$ for all $t\in\mathbb{R}$ and $v\in T_xM$.
+
+1. If $x$ belongs to a hyperbolic set of $\varphi$, then $T_xM=\mathbb{R}X(x)$.
+1. If the dimension of $M$ is not $1$, then $x$ belongs to no hyperbolic set of $\varphi$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-stable-and-unstable-vectors-of-a-flow`(1) and (3) the hypothesis says that $E^s_x=E^u_x=0$. So $T_xM=\mathbb{R}X(x)$, and
-$X(x)\neq0$ because $x$ is not a rest point ({prf:ref}`prop-derivatives-of-the-time-maps`(4)).
+Let $x$ belong to a hyperbolic set of $\varphi$. There is no vector $v\neq0$ in $T_xM$ for which $\|D\varphi_t(x)v\|$ tends to $0$ as
+$t\to\infty$ or as $t\to-\infty$. So $E^s_x=E^u_x=0$ by {prf:ref}`thm-stable-and-unstable-vectors-of-a-flow`(1) and (3), and
+$T_xM=\mathbb{R}X(x)$. This is (1). Moreover $X(x)\neq0$, because $x$ is not a rest point ({prf:ref}`cor-rest-points-and-the-generator`). So
+the dimension of $M$ is $1$, and this proves (2).
 :::
 
-By this corollary a flow of isometries on a manifold of dimension at least $2$ has no hyperbolic set other than the empty set (see
-{prf:ref}`ex-hyperbolic-sets-of-flows`(2)).
+The proof uses the hypothesis only to see that no tangent vector other than $0$ is contracted. So $T_xM=\mathbb{R}X(x)$ holds at every point
+$x$ of a hyperbolic set for which $\|D\varphi_t(x)v\|$ tends to $0$ neither as $t\to\infty$ nor as $t\to-\infty$ for any $v\neq0$ in $T_xM$.
+
+By {prf:ref}`cor-points-without-contraction`(2) a flow of isometries on a manifold of dimension at least $2$ has no hyperbolic set other
+than the empty set (see {prf:ref}`ex-hyperbolic-sets-of-flows`(2)).
 
 A closed invariant subset of a hyperbolic set inherits the splitting. For a union of hyperbolic sets the uniqueness of the splitting shows
 that the splittings of the parts fit together.
@@ -396,7 +431,7 @@ Every rate of the splitting over $\Lambda$ is also a rate of the splitting over 
 By {prf:ref}`prop-generators-of-rescaled-and-transported-flows`(2) the flow $\psi$ is a $C^1$ flow with the generator $Y$ that satisfies
 $Y(h(x))=Dh(x)X(x)$, where $X$ is the generator of $\varphi$. The set $h(\Lambda)$ is compact ({prf:ref}`prop-compact-sets`(3)), and it is
 invariant under $\psi$ ({prf:ref}`prop-orbits-under-semiconjugacies`(2)). It contains no rest point
-({prf:ref}`prop-derivatives-of-the-time-maps`(4)), because $Dh(x)$ is injective and $X(x)\neq0$ for $x\in\Lambda$. The chain rule gives
+({prf:ref}`cor-rest-points-and-the-generator`), because $Dh(x)$ is injective and $X(x)\neq0$ for $x\in\Lambda$. The chain rule gives
 
 $$
 D\psi_t(h(x))\,Dh(x)=Dh(\varphi_t(x))\,D\varphi_t(x)\qquad(x\in\Lambda,\ t\in\mathbb{R}).
@@ -440,17 +475,39 @@ The number $T$ is a *period* of $p$. The orbit of $p$ is the compact set $\{\var
 orbit* or a *closed orbit*. The derivative of $\varphi_T$ maps the tangent space at $p$ to itself and fixes the velocity $X(p)$. So $1$ is
 always one of its eigenvalues, and the condition for hyperbolicity concerns the others.
 
+:::{prf:lemma} The derivative at a periodic point
+:label: lem-derivative-at-a-periodic-point-of-a-flow
+
+Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with the generator $X$, let $p\in M$ be a point that is not a rest point, and let
+$T\in\mathbb{R}$ be a number with $\varphi_T(p)=p$. Let $V=T_pM$ and $L=D\varphi_T(p)\colon V\to V$. Then $LX(p)=X(p)$, and the
+characteristic polynomials in $\mathbb{R}[t]$ satisfy
+
+$$
+\chi_L=(t-1)\,\chi_{\bar L}
+$$
+
+for the linear map $\bar L$ of $V/\mathbb{R}X(p)$ with $\bar L(v+\mathbb{R}X(p))=Lv+\mathbb{R}X(p)$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-generator-along-the-orbits`(2) we have $LX(p)=X(\varphi_T(p))=X(p)$, and $X(p)\neq0$
+({prf:ref}`cor-rest-points-and-the-generator`). We choose a basis of $V$ that begins with $X(p)$. The first column of the matrix of $L$ is
+$(1,0,\dots,0)$, and if we delete the first row and the first column, we get a matrix of $\bar L$. The expansion of the determinant by the
+first column ({prf:ref}`thm-laplace-expansion`) gives the equation.
+:::
+
 :::{prf:theorem} Hyperbolic closed orbits
 :label: thm-hyperbolic-closed-orbits
 
 Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with a continuous Riemannian metric, and let $X$ be its generator. Let $p\in M$ be a
 point that is not a rest point, let $T>0$ be a number with $\varphi_T(p)=p$, and let $\gamma=\{\varphi_t(p):t\in\mathbb{R}\}$. Let $V=T_pM$
-and $L=D\varphi_T(p)\colon V\to V$. Then $LX(p)=X(p)$, and the following conditions are equivalent.
+and $L=D\varphi_T(p)\colon V\to V$, and let $\bar L$ be the linear map of $V/\mathbb{R}X(p)$ in
+{prf:ref}`lem-derivative-at-a-periodic-point-of-a-flow`. The following conditions are equivalent.
 
 - (a) The orbit $\gamma$ is a hyperbolic set of $\varphi$.
 - (b) The number $1$ is a simple zero of the characteristic polynomial of $L$, and no other complex zero of this polynomial has absolute
   value $1$.
-- (c) The linear map $\bar L$ of $V/\mathbb{R}X(p)$ with $\bar L(v+\mathbb{R}X(p))=Lv+\mathbb{R}X(p)$ is hyperbolic.
+- (c) The linear map $\bar L$ is hyperbolic.
 
 In this case
 
@@ -463,13 +520,11 @@ $$
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-derivatives-of-the-time-maps`(3) we have $LX(p)=X(\varphi_T(p))=X(p)$, and $X(p)\neq0$. The map $L$ is bijective, and so
-is $\bar L$. For $n\in\mathbb{Z}$ we have $\varphi_{nT}(p)=p$ and $L^n=D\varphi_{nT}(p)$.
+By {prf:ref}`lem-derivative-at-a-periodic-point-of-a-flow` we have $LX(p)=X(p)$. The map $L$ is bijective, and so is $\bar L$. For
+$n\in\mathbb{Z}$ we have $\varphi_{nT}(p)=p$ and $L^n=D\varphi_{nT}(p)$.
 
-*(b) and (c) are equivalent.* We choose a basis of $V$ that begins with $X(p)$. The first column of the matrix of $L$ is $(1,0,\dots,0)$,
-and if we delete the first row and the first column, we get a matrix of $\bar L$. The expansion of the determinant by the first column
-({prf:ref}`thm-laplace-expansion`) shows that $\chi_L=(t-1)\chi_{\bar L}$. So (b) says that $\chi_{\bar L}$ has no complex zero of absolute
-value $1$, and this is (c).
+*(b) and (c) are equivalent.* We have $\chi_L=(t-1)\chi_{\bar L}$ by {prf:ref}`lem-derivative-at-a-periodic-point-of-a-flow`. So (b) says
+that $\chi_{\bar L}$ has no complex zero of absolute value $1$, and this is (c).
 
 *(a) implies (c).* Let $C$ be the constant and $\kappa$ the rate of the splitting over $\gamma$. The map $L$ sends $E^s_p$ and $E^u_p$ onto
 themselves. So it restricts to a linear bijection $L_0$ of $V_0=E^s_p\oplus E^u_p$, which satisfies condition (b) of
@@ -496,8 +551,8 @@ E^s_q=D\varphi_t(p)S\qquad\text{and}\qquad E^u_q=D\varphi_t(p)U
 $$
 
 of $T_qM$ depend only on $q$ and not on the choice of $t$. We show that they form a hyperbolic splitting over $\gamma$. Conditions (i) and
-(ii) of {prf:ref}`def-hyperbolic-splitting-of-a-flow` follow from {prf:ref}`prop-derivatives-of-the-time-maps`(1) and (3). For (iii) we use
-that there is $A\geq1$ with
+(ii) of {prf:ref}`def-hyperbolic-splitting-of-a-flow` follow from {prf:ref}`prop-derivatives-of-the-time-maps`(1) and
+{prf:ref}`prop-generator-along-the-orbits`(2). For (iii) we use that there is $A\geq1$ with
 
 $$
 A^{-1}\|w\|\leq\|D\varphi_r(p)w\|\leq A\|w\|\qquad(0\leq r\leq T,\ w\in V).
@@ -516,8 +571,8 @@ $$
 This is the first estimate, with the rate $\kappa=-\frac1T\log\lambda$. For $v=D\varphi_r(p)w$ with $w\in U$ we write $r-t=-nT+r'$ with an
 integer $n\geq0$ and $0\leq r'<T$. Again $n>\frac tT-1$, and $D\varphi_{-t}(q)v=D\varphi_{r'}(p)L^{-n}w$ gives the second estimate. The set
 $\gamma$ is invariant ({prf:ref}`prop-flow-orbits`(1)). It is the image of $[0,T]$ under the continuous map $t\mapsto\varphi_t(p)$, and so
-it is compact ({prf:ref}`prop-compact-sets`(3)). It contains no rest point, because $X(\varphi_t(p))=D\varphi_t(p)X(p)\neq0$ for all
-$t\in\mathbb{R}$. So (a) holds.
+it is compact ({prf:ref}`prop-compact-sets`(3)). It contains no rest point ({prf:ref}`cor-rest-points-and-the-generator`), because
+$X(\varphi_t(p))=D\varphi_t(p)X(p)\neq0$ for all $t\in\mathbb{R}$. So (a) holds.
 
 By {prf:ref}`cor-uniqueness-of-the-splitting-of-a-flow` the splitting that we have constructed is the only one, and its subspaces at $p$ are
 $S$ and $U$. This is the last claim.
@@ -679,10 +734,10 @@ $\Lambda$. In particular they are constant if $\Lambda$ is connected.
 :::
 
 :::{prf:proof}
-The first claim holds because $X(x)\neq0$ for the generator $X$. By {prf:ref}`thm-closed-bundles-of-a-flow`(2) and
-{prf:ref}`thm-continuity-of-the-splitting-of-a-flow`(1) we may apply {prf:ref}`cor-dimensions-of-complementary-families` to the vector
-bundle $TM|_\Lambda\to\Lambda$ with the subspaces $E^s_x$ and $E^{0u}_x$. So $\dim E^s_x$ is locally constant, and so is $\dim E^u_x$. The
-last claim is {prf:ref}`prop-locally-constant-connected`(1).
+The first claim holds because $X(x)\neq0$ for the generator $X$ ({prf:ref}`cor-rest-points-and-the-generator`). By
+{prf:ref}`thm-closed-bundles-of-a-flow`(2) and {prf:ref}`thm-continuity-of-the-splitting-of-a-flow`(1) we may apply
+{prf:ref}`cor-dimensions-of-complementary-families` to the vector bundle $TM|_\Lambda\to\Lambda$ with the subspaces $E^s_x$ and $E^{0u}_x$.
+So $\dim E^s_x$ is locally constant, and so is $\dim E^u_x$. The last claim is {prf:ref}`prop-locally-constant-connected`(1).
 :::
 
 The dimensions are also constant along every orbit, because the time maps carry the subspaces at a point to those at the image of the point.
@@ -751,7 +806,7 @@ of $t\mapsto\varphi_{\tau(t,x)}(x)$ at $t=0$ is $\partial_t\tau(0,x)X(x)=f(x)X(x
 the orbit of $x$ is the same for both flows, and $x$ is a rest point of both or of none. A set is invariant under a flow if and only if it
 contains the orbit of each of its points ({prf:ref}`prop-flow-orbits`(1)). So the invariant sets are the same as well.
 
-(2) By the chain rule and {prf:ref}`prop-derivatives-of-the-time-maps`(3) we have
+(2) By the chain rule and {prf:ref}`prop-generator-along-the-orbits`(2) we have
 $D\psi_t(x)v=D\varphi_s(x)v+(D_x\tau(t,x)v)\,X(\varphi_s(x))$, and we insert the formula for $D_x\tau$.
 :::
 
@@ -817,7 +872,7 @@ and $E^u_x$. So $J$ is surjective, and hence bijective, and it follows that $T_x
 that $F^s_x\oplus\mathbb{R}Y(x)=E^s_x\oplus\mathbb{R}X(x)$, and the same for the unstable subspaces.
 
 *The invariance.* Let $x\in\Lambda$, $v\in E^s_x$, $t\in\mathbb{R}$, $s=\tau(t,x)$, and $w=D\varphi_s(x)v$, so that $w\in E^s_{\psi_t(x)}$.
-By {prf:ref}`prop-derivatives-of-the-time-maps`(3) for $\psi$ we have $D\psi_t(x)Y(x)=Y(\psi_t(x))$. With
+By {prf:ref}`prop-generator-along-the-orbits`(2) for $\psi$ we have $D\psi_t(x)Y(x)=Y(\psi_t(x))$. With
 {prf:ref}`prop-time-change-of-a-flow`(2) we get
 
 $$
