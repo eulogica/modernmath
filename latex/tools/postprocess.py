@@ -2048,6 +2048,8 @@ def main():
         'has reviewed. Otherwise the works its statement cites decide: if any of them is a preprint or '
         'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
         'if they are all journal articles, books, or chapters of books, it is flagged as published. '
+        'The Stacks Project, which is only online, is passed over where a published work is cited '
+        'beside it, and counts as a preprint where none is. '
         'A result whose statement cites nothing takes the flag of the works its proof cites. A few '
         'short consequences proved here and attributed to no work have no flag. When a preprint is '
         'published, its bibliography entry becomes a journal article, and the results that rest on '

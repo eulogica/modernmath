@@ -20,6 +20,9 @@ measure-preserving bijection carries one to the other, and *orbit equivalent* if
 measure-preserving bijection carries orbits to orbits almost everywhere. The conjugacy classes
 in $\mathrm{FE}_\Gamma(X,\mu)$ are the orbits of the Polish group
 $\mathrm{Aut}(X,\mu)$ of measure-preserving transformations, acting by conjugation.
+Transformations and actions that are equal almost everywhere are identified, so that conjugacy is
+meant up to null sets; for $\Gamma=\mathbb{Z}$ it is isomorphism modulo null sets (compare
+{prf:ref}`prop-isomorphisms-given-by-borel-isomorphisms`).
 :::
 
 :::{prf:theorem} Ornstein isomorphism theorem
@@ -30,6 +33,9 @@ same entropy. Since the entropy is a real
 number, isomorphism of Bernoulli shifts is therefore smooth. More generally, Bernoulli
 shifts of a sofic group are classified up to conjugacy by their sofic entropy.
 :::
+
+The entropy of a measure-preserving map is defined in {prf:ref}`def-kolmogorov-sinai-entropy`, and isomorphic maps have the same entropy
+({prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`).
 
 :::{prf:remark} Discrete spectrum
 :label: rem-halmos-von-neumann
@@ -99,8 +105,11 @@ not Borel, and their conjugacy is a complete analytic set.
 :::{prf:remark} Kakutani equivalence
 :label: rem-kakutani
 
-Kakutani equivalence of ergodic measure-preserving transformations is a complete
-analytic set, and hence not Borel. Where it lies among the analytic equivalence
+Two ergodic measure-preserving transformations of probability spaces are *Kakutani equivalent* if
+they induce isomorphic transformations on two sets of positive measure, for the normalised measures
+({prf:ref}`def-kakutani-equivalence`). Kakutani equivalence of ergodic measure-preserving
+transformations is a complete analytic set, and hence not Borel. Where it lies among the analytic
+equivalence
 relations, and whether it is Borel reducible to an orbit equivalence relation of
 $S_\infty$, are open.
 :::

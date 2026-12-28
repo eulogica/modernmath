@@ -76,15 +76,22 @@
       modules, class groups, complete intersections, and module categories.
 13Dxx:
   title: Homological methods in commutative ring theory
-  topics: MSC2020 subjects
+  topics: local cohomology and regular sequences
   description: >-
-    Homological methods in commutative ring theory: the sub-area 13Dxx of MSC2020 and its
-    subjects.
+    Homological methods for commutative rings: local cohomology modules, their computation,
+    and their relation to regular sequences.
   about:
     - >-
-      This sub-area is for homological methods for commutative rings: resolutions, homological
-      dimension, Tor and Ext, derived categories, deformations, \(K\)-theory, Hilbert
-      functions, and local cohomology.
+      The [local cohomology](13-commutative-algebra/101-local-cohomology) of a module with
+      respect to an ideal consists of the derived functors of the functor that takes the
+      elements killed by a power of the ideal. The number of the first nonzero local
+      cohomology module is the largest length of a regular sequence in the ideal, for finitely
+      generated modules over a Noetherian ring. The page uses
+      [Ext groups](18-category-theory/109-ext-groups) and
+      [derived functors](18-category-theory/108-k-injective-complexes-and-derived-functors).
+    - >-
+      This sub-area is also for resolutions, homological dimension, Tor and Ext, derived
+      categories, deformations, \(K\)-theory, and Hilbert functions.
 13Exx:
   title: Chain conditions, finiteness conditions in commutative ring theory
   topics: commutative Noetherian and Artinian rings
