@@ -26,7 +26,7 @@
   topics: functors, limits, adjunctions, and the Yoneda lemma
   description: >-
     The general theory of categories: functors, natural transformations, the Yoneda lemma,
-    limits, adjunctions, and Kan extensions, and where to start.
+    limits, adjunctions, Kan extensions, and subobjects, and where to start.
   about:
     - >-
       A [category](18-category-theory/01-categories) consists of objects and morphisms, such
@@ -48,6 +48,9 @@
       functors are special cases. The natural transformations between two functors form an
       [end](18-category-theory/29-ends-and-coends), and every presheaf on a small category is
       a [colimit of representable presheaves](18-category-theory/31-dense-functors-and-presheaves).
+      The [subobjects](18-category-theory/34-subobjects) of an object generalise the subsets of a
+      set, and the [image](18-category-theory/33-images) of a morphism is the smallest subobject
+      through which it factors.
   start:
     - heading: The basic notions
       entries:
