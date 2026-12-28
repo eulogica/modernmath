@@ -597,6 +597,8 @@ stem	primary	secondary	note
 37-dynamical-systems/100-time-dependent-vector-fields	37C60	34A12 34C25	initial value problems and continuous dependence (34A12); periodic solutions (34C25)
 37-dynamical-systems/101-flow-of-a-lipschitz-vector-field	37C10	34A12 34C40	existence and uniqueness of integral curves (34A12); equations and systems on manifolds (34C40)
 37-dynamical-systems/102-variational-equation	37C10	34A30 34D10	linear equations and systems (34A30); dependence on parameters and perturbations (34D10)
+37-dynamical-systems/103-lie-brackets-and-commuting-flows	37C10	58A30 17B66	vector distributions and commuting fields (58A30); Lie algebras of vector fields (17B66)
+37-dynamical-systems/126-log-lipschitz-vector-fields	37C60	34A12 26A16	uniqueness without a Lipschitz condition (34A12); moduli of continuity (26A16)
 37-dynamical-systems/125-liouvilles-formula-and-volume	37C10	37A05 35Q49	measure-preserving transformations (37A05); transport equations (35Q49)
 37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
 37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)

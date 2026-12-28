@@ -32,8 +32,8 @@ keep it.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   flows and semiflows on topological spaces, flows of vector fields, time-dependent
   fields and return maps, the variational equation, Liouville's formula and volume,
-  fixed, periodic, and preperiodic points of maps, Newton's map of a polynomial, and the
-  periodic points of toral automorphisms.
+  commuting flows, log-Lipschitz fields, fixed, periodic, and preperiodic points of
+  maps, Newton's map of a polynomial, and the periodic points of toral automorphisms.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
   hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.

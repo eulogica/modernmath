@@ -234,7 +234,10 @@
       [variational equation](37-dynamical-systems/102-variational-equation), and on a space of
       finite dimension the flow preserves the
       [volume](37-dynamical-systems/125-liouvilles-formula-and-volume) if and only if the
-      divergence of the field is zero.
+      divergence of the field is zero. The flows of two vector fields
+      [commute](37-dynamical-systems/103-lie-brackets-and-commuting-flows) if and only if
+      their Lie bracket is zero, for complete smooth fields on a manifold and under mild
+      conditions on a Banach space.
     - >-
       A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
       iterate of the map returns it to itself, and fixed when the map itself does; it is

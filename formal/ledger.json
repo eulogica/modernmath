@@ -219140,6 +219140,7 @@
   "kind": "def",
   "line": 58,
   "labels": [
+   "def:lie-bracket-of-differentiable-fields",
    "def:lie-bracket-vector-fields"
   ],
   "sha256": null,
@@ -272509,6 +272510,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsIntegralCurveOn.dist_add_le_exp_mul_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "lem:log-lipschitz-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.dist_le_exp_mul_rpow_of_dist_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:stability-of-log-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsIntegralCurveOn.dist_le_mul_exp_add_integral",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Gronwall/Forcing.lean",
@@ -272516,6 +272543,19 @@
   "line": 131,
   "labels": [
    "prop:comparison-with-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.eqOn_Icc_of_logLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:integral-curves-of-log-lipschitz-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -275709,6 +275749,19 @@
   "line": 43,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LipschitzWith.logLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:log-lipschitz-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -303568,6 +303621,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFlowOn.continuousOn_of_logLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "cor:homeomorphisms-of-log-lipschitz-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFlowOn.det_fderiv",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Volume.lean",
@@ -303594,6 +303660,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFlowOn.dist_le_exp_mul_dist_apply_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:hoelder-estimate-log-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.dist_le_exp_mul_dist_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:hoelder-estimate-log-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.dist_le_exp_mul_rpow_of_dist_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:stability-of-log-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFlowOn.dist_le_integral",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Interval.lean",
@@ -303607,6 +303712,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFlowOn.eqOn_of_logLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:integral-curves-of-log-lipschitz-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFlowOn.exists_homeomorph",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Interval.lean",
@@ -303614,6 +303732,19 @@
   "line": 344,
   "labels": [
    "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.exists_homeomorph_of_logLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "cor:homeomorphisms-of-log-lipschitz-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -303705,6 +303836,19 @@
   "line": 149,
   "labels": [
    "thm:volume-under-evolution-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.tendstoUniformlyOn_of_logLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:stability-of-log-lipschitz-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -305782,6 +305926,58 @@
   "labels": [
    "ex:limits-of-the-structure-theory",
    "thm:submodules-of-free-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LogLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/LogLipschitz.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:log-lipschitz-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LogLipschitzWith.dist_le_mul_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:log-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LogLipschitzWith.dist_le_of_dist_le",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:log-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LogLipschitzWith.uniformContinuous",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:log-lipschitz-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -315957,6 +316153,19 @@
   "line": 133,
   "labels": [
    "ex:geck-type-a"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothTwoForm.IsSymplectic.commute_globalFlowDiffeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CommutingFlow.lean",
+  "kind": "theorem",
+  "line": 556,
+  "labels": [
+   "thm:commuting-flows-on-manifolds"
   ],
   "sha256": null,
   "group": 2,
@@ -327619,6 +327828,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eqOn_zero_of_le_integral_mul_one_add_posLog_inv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "lem:log-lipschitz-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_arborescenceSum_div_of_vecMul_eq",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean",
@@ -328073,6 +328295,19 @@
   "labels": [
    "thm:ergodic-affine-maps-of-tori",
    "thm:ergodic-toral-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "cor:commutation-near-a-point"
   ],
   "sha256": null,
   "group": 2,
@@ -328711,6 +328946,32 @@
   "line": 124,
   "labels": [
    "thm:hyperbolic-toral-automorphisms-are-expansive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isFlowOn_of_logLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:integral-curves-of-log-lipschitz-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isIntegralCurveOn_of_logLipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/LogLipschitz.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "thm:integral-curves-of-log-lipschitz-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -329610,6 +329871,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.fderiv_flowOfLipschitz_apply_of_forall_lieBracket_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:fields-preserved-by-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.fderiv_halfSpaceGreenKernel_normal",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
@@ -329929,6 +330203,19 @@
   "line": 202,
   "labels": [
    "prop:rest-points-and-agreeing-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowOfLipschitz_comm_of_forall_lieBracket_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:local-commutation-of-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -331153,6 +331440,19 @@
   "line": 568,
   "labels": [
    "thm:linear-time-dependent-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_pullback_flowOfLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:pullback-along-a-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -335441,6 +335741,32 @@
   "line": 196,
   "labels": [
    "thm:weyl-group-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lieBracket_eq_zero_iff_flowOfLipschitz_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:commuting-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lieBracket_eq_zero_iff_pullback_flowOfLipschitz_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:fields-preserved-by-a-flow"
   ],
   "sha256": null,
   "group": 2,

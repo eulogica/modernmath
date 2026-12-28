@@ -8918,3 +8918,158 @@ thm:weak-transport-equation:
       The equation for the functions ω_t with values in a Banach space, if all maps X(t, a) preserve the measure ν_a,
       so that ν_t = ν_a. The hypotheses on ω_a and ψ are those of the first link.
     checked: 2026-12-28
+
+# Lie brackets and commuting flows, and log-Lipschitz vector fields (pages 103 and 126, 28 December 2026).
+
+# 103-lie-brackets-and-commuting-flows
+
+def:lie-bracket-of-differentiable-fields:
+  - decl: VectorField.lieBracket
+    match: definition
+    note: >-
+      The bracket with the same sign, Dw(x)v(x) − Dv(x)w(x), over any nontrivially normed field, with derivatives that
+      are 0 where the fields are not differentiable.
+    checked: 2026-12-28
+
+prop:pullback-along-a-flow:
+  - decl: TauCeti.hasDerivAt_pullback_flowOfLipschitz
+    source: tauceti
+    match: same
+    note: >-
+      The pullback is VectorField.pullback of Mathlib, x ↦ (Dφ_t(x))⁻¹ w(φ_t(x)). flowOfLipschitz v hv is the flow φ
+      of the K-Lipschitz field v.
+    checked: 2026-12-28
+
+prop:fields-preserved-by-a-flow:
+  - decl: [TauCeti.fderiv_flowOfLipschitz_apply_of_forall_lieBracket_eq_zero,
+      TauCeti.lieBracket_eq_zero_iff_pullback_flowOfLipschitz_eq]
+    source: tauceti
+    match: same
+    note: >-
+      Item (1), and the equivalence of (2) with the pullback. Its form with Dφ_t(x)w(x) is the same equation, because
+      Dφ_t(x) is invertible. flowOfLipschitz v hv is the flow φ of the K-Lipschitz field v.
+    checked: 2026-12-28
+
+thm:local-commutation-of-flows:
+  - decl: TauCeti.flowOfLipschitz_comm_of_forall_lieBracket_eq_zero
+    source: tauceti
+    match: same
+    note: >-
+      flowOfLipschitz v hv is the flow φ of the K-Lipschitz field v.
+    checked: 2026-12-28
+
+cor:commutation-near-a-point:
+  - decl: TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero
+    source: tauceti
+    match: same
+    note: >-
+      The conclusion is written for all (s, t, x) in a neighbourhood of (0, 0, a). flowOfLipschitz v hv is the flow φ
+      of the K-Lipschitz field v.
+    checked: 2026-12-28
+
+thm:commuting-flows:
+  - decl: TauCeti.lieBracket_eq_zero_iff_flowOfLipschitz_comm
+    source: tauceti
+    match: same
+    note: >-
+      flowOfLipschitz v hv is the flow φ of the K-Lipschitz field v.
+    checked: 2026-12-28
+
+thm:commuting-flows-on-manifolds:
+  - decl: TauCeti.SmoothTwoForm.IsSymplectic.commute_globalFlowDiffeomorph
+    source: tauceti
+    match: related
+    note: >-
+      A result of the same kind for Hamiltonian vector fields on a symplectic manifold: if the Poisson bracket of two
+      smooth functions is 0 and their Hamiltonian vector fields are complete, then the time maps of the two flows
+      commute. In this case the Lie bracket of the two fields is 0.
+    checked: 2026-12-28
+
+
+# 126-log-lipschitz-vector-fields
+
+def:log-lipschitz-map:
+  - decl: TauCeti.LogLipschitzWith
+    source: tauceti
+    match: definition
+    note: >-
+      The same condition, for pseudometric spaces and a constant C ≥ 0. The function ℓ has no name of its own: C ℓ(r)
+      is written C (r (1 − log r)), and the value at r = 0 is 0.
+    checked: 2026-12-28
+
+prop:log-lipschitz-maps:
+  - decl: [LipschitzWith.logLipschitzWith, TauCeti.LogLipschitzWith.uniformContinuous,
+      TauCeti.LogLipschitzWith.dist_le_of_dist_le, TauCeti.LogLipschitzWith.dist_le_mul_add_one]
+    source: tauceti
+    match: same
+    note: >-
+      Item (1), the two statements of (2), and (3), the last one for maps from a seminormed space to a pseudometric
+      space.
+    checked: 2026-12-28
+
+lem:log-lipschitz-comparison:
+  - decl: IsIntegralCurveOn.dist_add_le_exp_mul_rpow
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate for u(t) = ‖γ₁(t) − γ₂(t)‖ + δ with a number δ ≥ 0, where γ₁ and γ₂ are integral curves of two
+      fields, and where the velocities differ at most by C ℓ(u) at the times at which u ≤ 1. The number r is the value
+      of u at the time a. The page has every nonnegative continuous function with the bound for its upper right
+      derivative.
+    checked: 2026-12-28
+  - decl: TauCeti.eqOn_zero_of_le_integral_mul_one_add_posLog_inv
+    source: tauceti
+    match: related
+    note: >-
+      The last assertion for an integral inequality: if a nonnegative continuous function D on [a, b] satisfies D(t) ≤
+      ∫ C ℓ(D(τ)) dτ, with the integral from a to t, then D = 0. There ℓ(r) = r for r ≥ 1.
+    checked: 2026-12-28
+
+thm:integral-curves-of-log-lipschitz-fields:
+  - decl: [TauCeti.exists_isIntegralCurveOn_of_logLipschitzWith, IsIntegralCurveOn.eqOn_Icc_of_logLipschitz,
+      TauCeti.exists_isFlowOn_of_logLipschitzWith, TauCeti.IsFlowOn.eqOn_of_logLipschitzWith]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence and uniqueness on a compact interval [a, b], for a value that is given at any of its points; and the
+      same for the family of the maps X(t, a) with t in [a, b] (TauCeti.IsFlowOn). Every interval J is the union of an
+      increasing sequence of such intervals. The composition rule is not stated.
+    checked: 2026-12-28
+
+thm:hoelder-estimate-log-lipschitz:
+  - decl: [TauCeti.IsFlowOn.dist_le_exp_mul_dist_rpow, TauCeti.IsFlowOn.dist_le_exp_mul_dist_apply_rpow]
+    source: tauceti
+    match: same
+    note: >-
+      The estimates for the map X(t, a) and for its inverse X(a, t), where t lies in [a, b] and the maps φ_t = X(t, a)
+      are given by TauCeti.IsFlowOn. The first one with a = s is the theorem for s ≤ t. The second one, for the map
+      from the smaller time t to s, is the theorem for t < s. The field need not be continuous in the time.
+    checked: 2026-12-28
+
+cor:homeomorphisms-of-log-lipschitz-fields:
+  - decl: [TauCeti.IsFlowOn.continuousOn_of_logLipschitzWith, TauCeti.IsFlowOn.exists_homeomorph_of_logLipschitzWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The continuity in (t, x) for a fixed initial time a and t in [a, b], and the homeomorphisms X(t, a). The page
+      has the continuity in (t, s, x).
+    checked: 2026-12-28
+
+prop:stability-of-log-lipschitz-flows:
+  - decl: [IsIntegralCurveOn.dist_le_exp_mul_rpow_of_dist_le, TauCeti.IsFlowOn.dist_le_exp_mul_rpow_of_dist_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate (1) for s ≤ t, with s = a. In the first declaration γ₁ and γ₂ are curves whose velocities differ
+      from the field along them by at most ε₁ and ε₂, and r = ‖γ₁(a) − γ₂(a)‖ + ε₁ + ε₂. For (1) one takes γ and the
+      integral curve X(·, s)x, with ε₂ = 0. The second declaration compares the maps X(t, a) of two fields whose
+      distance is at most ε. The case t < s is not stated.
+    checked: 2026-12-28
+  - decl: TauCeti.IsFlowOn.tendstoUniformlyOn_of_logLipschitzWith
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence (2) for the fixed initial time s = a, uniformly for t in [a, b] and x in E, along any filter.
+      The approximating fields need no regularity, as long as they have integral curves on [a, b] through all points
+      at the time a.
+    checked: 2026-12-28
