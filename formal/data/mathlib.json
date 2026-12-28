@@ -68185,6 +68185,14 @@
    "start": 260,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.map_infinitePi_infinitePi_of_inj": {
+   "file": "Mathlib/Probability/Independence/InfinitePi.lean",
+   "module": "Mathlib.Probability.Independence.InfinitePi",
+   "line": 141,
+   "end": 147,
+   "start": 141,
+   "kind": "lemma"
+  },
   "MeasureTheory.Measure.map_map": {
    "file": "Mathlib/MeasureTheory/Measure/Map.lean",
    "module": "Mathlib.MeasureTheory.Measure.Map",
@@ -108693,6 +108701,14 @@
    "end": 74,
    "start": 69,
    "kind": "lemma"
+  },
+  "Subgroup.exists_finiteIndex_of_leftCoset_cover": {
+   "file": "Mathlib/GroupTheory/CosetCover.lean",
+   "module": "Mathlib.GroupTheory.CosetCover",
+   "line": 204,
+   "end": 215,
+   "start": 200,
+   "kind": "theorem"
   },
   "Subgroup.exists_finset_card_le_mul": {
    "file": "Mathlib/GroupTheory/Schreier.lean",
