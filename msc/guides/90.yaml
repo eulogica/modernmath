@@ -1,0 +1,38 @@
+# The reading guides of the area 90-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+90-XX:
+  title: Operations research, mathematical programming
+  topics: optimization, networks, scheduling, and programming
+  description: >-
+    Operations research and mathematical programming: networks, scheduling, and linear and
+    convex optimization: the area 90-XX of MSC2020.
+  about:
+    - >-
+      This area is for the search for the best decision under given conditions. Operations
+      research models inventories, transport, queues, production, and schedules, and
+      mathematical programming finds the minimum or the maximum of a function under
+      constraints, as in linear, integer, and convex programming.
+    - >-
+      [Convex functions](52-convex-and-discrete-geometry/03-convex-functions) are treated in
+      the area [Convex and discrete geometry](52-XX).
+90Bxx:
+  title: Operations research and management science
+  topics: MSC2020 subjects
+  description: >-
+    Operations research and management science: the sub-area 90Bxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for operations research and management science: inventories, transport
+      and logistics, networks, traffic, queues, reliability, production, scheduling, decision
+      making, marketing, and location problems.
+90Cxx:
+  title: Mathematical programming
+  topics: linear, integer, convex, and nonlinear programming
+  description: >-
+    Linear, integer, convex, and nonlinear programming, and duality: the sub-area 90Cxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for mathematical programming: linear, integer, stochastic, quadratic,
+      semidefinite, convex, and nonlinear programming, combinatorial optimization, dynamic
+      programming, optimality conditions, and duality.

@@ -1,0 +1,148 @@
+# The reading guides of the area 97-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+97-XX:
+  title: Mathematics education
+  topics: the teaching and learning of mathematics
+  description: >-
+    Mathematics education: policy, psychology, teaching methods, and the teaching of each
+    branch of mathematics: the area 97-XX of MSC2020.
+  about:
+    - >-
+      This area is for the teaching and the learning of mathematics: its history and its place
+      in society, educational policy, psychology, methods of instruction, the teaching of the
+      branches of mathematics, and educational material.
+    - >-
+      No page of ModernMath is placed in this area: a page is placed by its mathematics, and
+      the codes of this area can only be its secondary codes.
+97Axx:
+  title: History and society (aspects of mathematics education)
+  topics: MSC2020 subjects
+  description: >-
+    The history of mathematics in education, and mathematics education in society: the
+    sub-area 97Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the history of mathematics in education, and mathematics education
+      in society.
+97Bxx:
+  title: Educational policy and systems
+  topics: MSC2020 subjects
+  description: >-
+    Educational policy and systems: the sub-area 97Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for educational policy and systems: planning, general, vocational, and
+      higher education, the education of teachers, adult education, and syllabuses.
+97Cxx:
+  title: Psychology of mathematics education, research in mathematics education
+  topics: MSC2020 subjects
+  description: >-
+    Psychology of mathematics education, research in mathematics education: the sub-area 97Cxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the psychology of mathematics education: affective behaviour,
+      cognitive processes, aptitudes, language, and sociological aspects of learning.
+97Dxx:
+  title: Education and instruction in mathematics
+  topics: MSC2020 subjects
+  description: >-
+    Education and instruction in mathematics: the sub-area 97Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for instruction in mathematics: didactics, objectives, teaching
+      methods, problem solving, assessment, learning difficulties, and teaching units.
+97Exx:
+  title: Education of foundations of mathematics
+  topics: MSC2020 subjects
+  description: >-
+    Education of foundations of mathematics: the sub-area 97Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of the foundations of mathematics: philosophy, logic,
+      mathematical language, reasoning and proving, and sets.
+97Fxx:
+  title: Education of arithmetic and number theory
+  topics: MSC2020 subjects
+  description: >-
+    Education of arithmetic and number theory: the sub-area 97Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of arithmetic and number theory: numbers from the
+      natural to the complex ones, measures and units, percentages, and practical arithmetic.
+97Gxx:
+  title: Geometry education
+  topics: MSC2020 subjects
+  description: >-
+    Geometry education: the sub-area 97Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of geometry: area and volume, plane and solid
+      geometry, transformations, trigonometry, analytic geometry, and descriptive geometry.
+97Hxx:
+  title: Algebra education
+  topics: MSC2020 subjects
+  description: >-
+    Algebra education: the sub-area 97Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of algebra: elementary algebra, equations and
+      inequalities, groups, rings, and fields, and linear algebra.
+97Ixx:
+  title: Analysis education
+  topics: MSC2020 subjects
+  description: >-
+    Analysis education: the sub-area 97Ixx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of analysis: functions, sequences and series,
+      differential and integral calculus, functions of several variables, and complex
+      analysis.
+97Kxx:
+  title: Education of combinatorics, graph theory, probability theory, and statistics
+  topics: MSC2020 subjects
+  description: >-
+    The teaching of combinatorics, graph theory, probability theory, and statistics: the
+    sub-area 97Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of combinatorics, graph theory, probability theory,
+      and statistics.
+97Mxx:
+  title: Education of mathematical modeling and applications of mathematics
+  topics: MSC2020 subjects
+  description: >-
+    The teaching of mathematical modelling and of the applications of mathematics in other
+    subjects and professions: the sub-area 97Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of mathematical modelling and of the applications of
+      mathematics in other subjects and professions.
+97Nxx:
+  title: Education of numerical mathematics
+  topics: MSC2020 subjects
+  description: >-
+    Education of numerical mathematics: the sub-area 97Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the teaching of numerical mathematics: rounding and errors,
+      numerical algebra and analysis, interpolation, mathematical programming, and software.
+97Pxx:
+  title: Computer science (educational aspects)
+  topics: MSC2020 subjects
+  description: >-
+    Computer science (educational aspects): the sub-area 97Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for computer science in education: theoretical computer science,
+      databases, programming, and artificial intelligence.
+97Uxx:
+  title: Educational material and media and educational technology in mathematics education
+  topics: MSC2020 subjects
+  description: >-
+    Educational material and media and educational technology in mathematics education: the
+    sub-area 97Uxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for educational material and media: textbooks, manuals, problem books
+      and competitions, computer-assisted instruction, manipulative materials, and
+      calculators.

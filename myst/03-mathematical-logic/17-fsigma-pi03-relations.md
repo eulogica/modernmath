@@ -166,7 +166,7 @@ $K_\sigma$ relations (Definition 18 and Proposition 19 of {cite}`Rosendal2005`).
 isomorphism of compact metric spaces is another complete $K_\sigma$ relation in that paper.
 Complete relations in this class were also studied by Louveau and Rosendal
 {cite:p}`LouveauRosendal2005`. In 2009 Gao recorded as open whether $E_{\ell^\infty}$ is
-universal for all $F_\sigma$ relations (Section 8.4 of {cite}`Gao2009`).
+universal for all $F_\sigma$ relations (Section 8.4 of {cite}`Gao2009`). {prf:ref}`thm-wang-no-upper-bound` gives a negative answer.
 
 The relation $E_0^{\mathbb{N}}$ is written $E_3$ by Hjorth and Kechris. Up to an identification
 it is the relation of an ideal of sets of pairs of natural numbers, and Solecki proved in 1996

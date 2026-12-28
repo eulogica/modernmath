@@ -5,17 +5,67 @@ description: "Partial differential equations, the area 35-XX of MSC2020 in Moder
 (sec-about-partial-differential-equations)=
 # Partial differential equations
 
-This area of [ModernMath](#sec-modernmath) is the area 35-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the
-sub-area 35Bxx Qualitative properties of solutions to partial differential equations, maximum principles for elliptic equations of second order, for [classical solutions](#sec-classical-maximum-principles),
-for [weak solutions](#sec-maximum-principle-weak-solutions), and for [functions with weak derivatives of second order in $L^n$](#sec-aleksandrov-bakelman-pucci), the Hölder continuity of weak solutions [in the interior](#sec-holder-continuity-weak-solutions) and [up to the boundary](#sec-holder-continuity-boundary), [Harnack's inequality](#sec-harnack-inequality-weak-solutions), [the Hölder continuity of the gradient](#sec-holder-continuity-gradient), and [Schauder estimates](#sec-schauder-estimates) for the second derivatives, and in the sub-area 35Jxx Elliptic equations and elliptic systems, [the Dirichlet problem](#sec-dirichlet-problem) for elliptic equations of second order, with weak solutions
-and Dirichlet's principle, the regularity of the weak solutions [in the interior](#sec-interior-regularity) and [up to
-the boundary](#sec-boundary-regularity), [the Neumann problem](#sec-neumann-problem) and mixed boundary conditions, [the Fredholm alternative](#sec-elliptic-fredholm-alternative), and [the Dirichlet problem in Hölder spaces](#sec-dirichlet-problem-holder-spaces). Permanent tags assigned in this area begin
-with Z3.
+This area of [ModernMath](#sec-modernmath) is the area 35-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/35-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z3.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/35-XX/) shows the area with
-its sub-areas and subjects. Solutions are sought in [Sobolev
+* [35Axx General topics in partial differential equations](https://modernmath.com/msc/35Axx/):
+  existence and uniqueness, fundamental solutions, variational and topological methods,
+  characteristics, transforms, inequalities, and microlocal analysis.
+* [35Bxx Qualitative properties of solutions to partial differential equations](https://modernmath.com/msc/35Bxx/):
+  maximum principles for classical and weak solutions, the Aleksandrov–Bakelman–Pucci
+  estimate, Harnack's inequality, the Hölder continuity of weak solutions and of their
+  gradients, and Schauder estimates.
+* [35Cxx Representations of solutions to partial differential equations](https://modernmath.com/msc/35Cxx/):
+  solutions in closed form, self-similar solutions, travelling waves and solitons,
+  series, integral representations, and asymptotic expansions.
+* [35Dxx Generalized solutions to partial differential equations](https://modernmath.com/msc/35Dxx/):
+  weak, strong, and viscosity solutions.
+* [35Exx Partial differential equations and systems of partial differential equations with constant coefficients](https://modernmath.com/msc/35Exx/):
+  fundamental solutions, convexity, and initial value problems.
+* [35Fxx General first-order partial differential equations and systems of first-order partial differential equations](https://modernmath.com/msc/35Fxx/):
+  first-order partial differential equations and systems, linear and nonlinear, with
+  their initial and boundary value problems, and Hamilton–Jacobi equations.
+* [35Gxx General higher-order partial differential equations and systems of higher-order partial differential equations](https://modernmath.com/msc/35Gxx/):
+  partial differential equations and systems of higher order, linear and nonlinear, with
+  their initial and boundary value problems.
+* [35Hxx Close-to-elliptic equations](https://modernmath.com/msc/35Hxx/): hypoelliptic,
+  subelliptic, and quasielliptic equations.
+* [35Jxx Elliptic equations and elliptic systems](https://modernmath.com/msc/35Jxx/):
+  the Dirichlet problem and the Neumann problem for elliptic equations, the interior and
+  boundary regularity of weak solutions, the Fredholm alternative, and the Dirichlet
+  problem in Hölder spaces.
+* [35Kxx Parabolic equations and parabolic systems](https://modernmath.com/msc/35Kxx/):
+  the heat equation and its kernel, initial and boundary value problems, and semilinear,
+  quasilinear, degenerate, and reaction–diffusion equations.
+* [35Lxx Hyperbolic equations and hyperbolic systems](https://modernmath.com/msc/35Lxx/):
+  the wave equation, initial and boundary value problems, conservation laws, shocks, and
+  nonlinear hyperbolic equations.
+* [35Mxx Partial differential equations of mixed type and mixed-type systems of partial differential equations](https://modernmath.com/msc/35Mxx/):
+  partial differential equations of mixed type, with their initial and boundary value
+  problems.
+* [35Nxx Overdetermined problems for partial differential equations and systems of partial differential equations](https://modernmath.com/msc/35Nxx/):
+  overdetermined systems of partial differential equations, and
+  $\overline\partial$-Neumann problems.
+* [35Pxx Spectral theory and eigenvalue problems for partial differential equations](https://modernmath.com/msc/35Pxx/):
+  eigenvalues and eigenfunctions, their estimates and distribution, scattering, and
+  nonlinear eigenvalue problems.
+* [35Qxx Partial differential equations of mathematical physics and other areas of application](https://modernmath.com/msc/35Qxx/):
+  the partial differential equations of mathematical physics and of other sciences,
+  among them the Navier–Stokes equations, the Boltzmann equation, the Schrödinger
+  equation, the Korteweg–de Vries equation, the Maxwell equations, and the Einstein
+  equations.
+* [35Rxx Miscellaneous topics in partial differential equations](https://modernmath.com/msc/35Rxx/):
+  equations on manifolds, graphs, and groups, with measures, with delay, or of
+  fractional order, inverse and ill-posed problems, free boundary problems, and
+  stochastic equations.
+* [35Sxx Pseudodifferential operators and other generalizations of partial differential operators](https://modernmath.com/msc/35Sxx/):
+  pseudodifferential, Fourier integral, and paradifferential operators applied to
+  partial differential equations.
+
+Solutions are sought in [Sobolev
 spaces](#sec-sobolev-spaces),
 in the area of functional analysis, and they are found by the methods of the calculus of variations, in [](#sec-direct-method) and
 [](#sec-variational-inequalities).
