@@ -954,6 +954,22 @@
    "start": 51,
    "kind": "class"
   },
+  "AddTorsor.iConvexComb_eq_affineCombination": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineSpace",
+   "line": 152,
+   "end": 162,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "AddTorsor.sConvexComb_eq_affineCombination": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineSpace",
+   "line": 145,
+   "end": 147,
+   "start": 144,
+   "kind": "theorem"
+  },
   "AddValuation": {
    "file": "Mathlib/RingTheory/Valuation/Basic.lean",
    "module": "Mathlib.RingTheory.Valuation.Basic",
@@ -1219,6 +1235,30 @@
    "start": 40,
    "kind": "def"
   },
+  "Affine.Simplex.affineCombination_mem_closedInterior_face_iff_nonneg": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 589,
+   "end": 597,
+   "start": 589,
+   "kind": "lemma"
+  },
+  "Affine.Simplex.affineCombination_mem_interior_face_iff_pos": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 578,
+   "end": 587,
+   "start": 578,
+   "kind": "lemma"
+  },
+  "Affine.Simplex.affineSpan_range_medial": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 566,
+   "end": 585,
+   "start": 565,
+   "kind": "theorem"
+  },
   "Affine.Simplex.altitude": {
    "file": "Mathlib/Geometry/Euclidean/Altitude.lean",
    "module": "Mathlib.Geometry.Euclidean.Altitude",
@@ -1235,12 +1275,28 @@
    "start": 58,
    "kind": "abbrev"
   },
+  "Affine.Simplex.centroid_map": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 202,
+   "end": 209,
+   "start": 202,
+   "kind": "theorem"
+  },
   "Affine.Simplex.centroid_mem_median": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
    "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
    "line": 460,
    "end": 469,
    "start": 459,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.centroid_vsub_eq": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 93,
+   "end": 97,
+   "start": 92,
    "kind": "theorem"
   },
   "Affine.Simplex.circumcenter": {
@@ -1275,12 +1331,52 @@
    "start": 194,
    "kind": "theorem"
   },
+  "Affine.Simplex.closedInterior": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 474,
+   "end": 475,
+   "start": 471,
+   "kind": "def"
+  },
+  "Affine.Simplex.closedInterior_map": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 603,
+   "end": 605,
+   "start": 603,
+   "kind": "lemma"
+  },
+  "Affine.Simplex.closedInterior_sdiff_interior": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 714,
+   "end": 718,
+   "start": 714,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.convexHull_eq_closedInterior": {
+   "file": "Mathlib/Analysis/Convex/Combination.lean",
+   "module": "Mathlib.Analysis.Convex.Combination",
+   "line": 619,
+   "end": 639,
+   "start": 618,
+   "kind": "theorem"
+  },
   "Affine.Simplex.dist_point_centroid": {
    "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
    "module": "Mathlib.Geometry.Euclidean.Simplex",
    "line": 73,
    "end": 75,
    "start": 71,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.eq_centroid_iff_sum_vsub_eq_zero": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 123,
+   "end": 138,
+   "start": 122,
    "kind": "theorem"
   },
   "Affine.Simplex.eq_centroid_of_forall_mem_median": {
@@ -1323,6 +1419,14 @@
    "start": 214,
    "kind": "theorem"
   },
+  "Affine.Simplex.face": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "def"
+  },
   "Affine.Simplex.faceOpposite": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
    "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
@@ -1347,6 +1451,14 @@
    "start": 107,
    "kind": "theorem"
   },
+  "Affine.Simplex.faceOppositeCentroid_vsub_faceOppositeCentroid": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 302,
+   "end": 321,
+   "start": 300,
+   "kind": "theorem"
+  },
   "Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub": {
    "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
    "module": "Mathlib.Geometry.Euclidean.MongePoint",
@@ -1355,6 +1467,22 @@
    "start": 223,
    "kind": "theorem"
   },
+  "Affine.Simplex.interior": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 459,
+   "end": 460,
+   "start": 456,
+   "kind": "def"
+  },
+  "Affine.Simplex.interior_map": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 599,
+   "end": 601,
+   "start": 599,
+   "kind": "lemma"
+  },
   "Affine.Simplex.isDiameter_ninePointCircle": {
    "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
    "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
@@ -1362,6 +1490,22 @@
    "end": 212,
    "start": 208,
    "kind": "theorem"
+  },
+  "Affine.Simplex.medial": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 539,
+   "end": 546,
+   "start": 538,
+   "kind": "def"
+  },
+  "Affine.Simplex.median": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 427,
+   "end": 428,
+   "start": 424,
+   "kind": "def"
   },
   "Affine.Simplex.mongePoint": {
    "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
@@ -1562,6 +1706,234 @@
    "start": 385,
    "kind": "theorem"
   },
+  "Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line": {
+   "file": "Mathlib/Analysis/Normed/Affine/Ceva.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.Ceva",
+   "line": 44,
+   "end": 57,
+   "start": 43,
+   "kind": "lemma",
+   "lists": [
+    [
+     "100",
+     "61",
+     "Theorem of Ceva"
+    ],
+    [
+     "1000",
+     "Q213603",
+     "Ceva's theorem"
+    ]
+   ]
+  },
+  "Affine.Triangle.prod_dist_eq_prod_dist_of_mem_line_of_mem_line": {
+   "file": "Mathlib/Analysis/Normed/Affine/Ceva.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.Ceva",
+   "line": 32,
+   "end": 40,
+   "start": 31,
+   "kind": "lemma"
+  },
+  "Affine.Triangle.prod_div_one_sub_eq_one_of_mem_line_point_lineMap": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Ceva",
+   "line": 203,
+   "end": 208,
+   "start": 202,
+   "kind": "lemma"
+  },
+  "Affine.Triangle.prod_eq_prod_one_sub_of_mem_line_point_lineMap": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Ceva",
+   "line": 134,
+   "end": 194,
+   "start": 133,
+   "kind": "lemma"
+  },
+  "AffineBasis": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 91,
+   "end": 98,
+   "start": 90,
+   "kind": "structure"
+  },
+  "AffineBasis.affineCombination_coord_eq_self": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 232,
+   "end": 240,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "AffineBasis.affineIndependent_of_toMatrix_right_inv": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 64,
+   "end": 77,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "AffineBasis.affineSpan_eq_top_of_toMatrix_left_inv": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 81,
+   "end": 105,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "AffineBasis.basisOf": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 155,
+   "end": 165,
+   "start": 150,
+   "kind": "def"
+  },
+  "AffineBasis.basisOf_apply": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 168,
+   "end": 169,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "AffineBasis.card_eq_finrank_add_one": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 946,
+   "end": 949,
+   "start": 946,
+   "kind": "theorem"
+  },
+  "AffineBasis.coord": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 179,
+   "end": 184,
+   "start": 178,
+   "kind": "def"
+  },
+  "AffineBasis.coord_apply": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 205,
+   "end": 206,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "AffineBasis.det_smul_coords_eq_cramer_coords": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 164,
+   "end": 168,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "AffineBasis.exists_affineBasis": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 391,
+   "end": 393,
+   "start": 391,
+   "kind": "theorem"
+  },
+  "AffineBasis.exists_affine_subbasis": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 383,
+   "end": 387,
+   "start": 383,
+   "kind": "theorem"
+  },
+  "AffineBasis.isUnit_toMatrix_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 133,
+   "end": 142,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "AffineBasis.sum_coord_apply_eq_one": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Basis",
+   "line": 223,
+   "end": 229,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "AffineBasis.toMatrix": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 45,
+   "end": 46,
+   "start": 41,
+   "kind": "def"
+  },
+  "AffineBasis.toMatrix_mul_toMatrix": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 119,
+   "end": 123,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "AffineBasis.toMatrix_row_sum_one": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 59,
+   "end": 60,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "AffineBasis.toMatrix_vecMul_coords": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Matrix",
+   "line": 111,
+   "end": 117,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "AffineEquiv": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineEquiv",
+   "line": 47,
+   "end": 51,
+   "start": 42,
+   "kind": "structure"
+  },
+  "AffineEquiv.constVAddHom": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineEquiv",
+   "line": 485,
+   "end": 488,
+   "start": 483,
+   "kind": "def"
+  },
+  "AffineEquiv.linearHom": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineEquiv",
+   "line": 356,
+   "end": 359,
+   "start": 354,
+   "kind": "def"
+  },
+  "AffineEquiv.linear_symm": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineEquiv",
+   "line": 179,
+   "end": 180,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "AffineEquiv.ofBijective": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineEquiv",
+   "line": 204,
+   "end": 207,
+   "start": 202,
+   "kind": "def"
+  },
   "AffineIndependent": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
    "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
@@ -1569,6 +1941,14 @@
    "end": 51,
    "start": 47,
    "kind": "def"
+  },
+  "AffineIndependent.affineSpan_eq_top_iff_card_eq_finrank_add_one": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 446,
+   "end": 458,
+   "start": 444,
+   "kind": "theorem"
   },
   "AffineIndependent.card_le_finrank_succ": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
@@ -1578,12 +1958,84 @@
    "start": 349,
    "kind": "lemma"
   },
+  "AffineIndependent.comp_embedding": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 343,
+   "end": 361,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "AffineIndependent.eq_zero_of_affineCombination_mem_affineSpan": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 506,
+   "end": 515,
+   "start": 504,
+   "kind": "lemma"
+  },
   "AffineIndependent.existsUnique_dist_eq": {
    "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
    "module": "Mathlib.Geometry.Euclidean.Circumcenter",
    "line": 131,
    "end": 177,
    "start": 128,
+   "kind": "theorem"
+  },
+  "AffineIndependent.exists_affineCombination_eq_smul_eq": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Ceva",
+   "line": 72,
+   "end": 98,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "AffineIndependent.exists_affineCombination_eq_smul_eq_of_fintype": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Ceva",
+   "line": 104,
+   "end": 123,
+   "start": 100,
+   "kind": "lemma"
+  },
+  "AffineIndependent.inf_affineSpan_eq_affineSpan_inter": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 622,
+   "end": 648,
+   "start": 619,
+   "kind": "lemma"
+  },
+  "AffineIndependent.injective": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 328,
+   "end": 334,
+   "start": 326,
+   "kind": "theorem"
+  },
+  "AffineIndependent.map'": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 567,
+   "end": 576,
+   "start": 565,
+   "kind": "theorem"
+  },
+  "AffineIndependent.mem_affineSpan_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 679,
+   "end": 687,
+   "start": 674,
+   "kind": "theorem"
+  },
+  "AffineIndependent.of_comp": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 549,
+   "end": 557,
+   "start": 547,
    "kind": "theorem"
   },
   "AffineIsometry.angle_map": {
@@ -1610,6 +2062,134 @@
    "start": 739,
    "kind": "def"
   },
+  "AffineMap": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 61,
+   "end": 69,
+   "start": 59,
+   "kind": "structure"
+  },
+  "AffineMap.affineIndependent_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 585,
+   "end": 587,
+   "start": 584,
+   "kind": "theorem"
+  },
+  "AffineMap.comp": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 391,
+   "end": 397,
+   "start": 389,
+   "kind": "def"
+  },
+  "AffineMap.eqOn_affineSpan": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 671,
+   "end": 676,
+   "start": 670,
+   "kind": "theorem"
+  },
+  "AffineMap.ext_linear": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 158,
+   "end": 164,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "AffineMap.ext_on": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 679,
+   "end": 683,
+   "start": 678,
+   "kind": "theorem"
+  },
+  "AffineMap.isAffineMap": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineSpace",
+   "line": 203,
+   "end": 207,
+   "start": 203,
+   "kind": "lemma"
+  },
+  "AffineMap.linear_apply_vsub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 138,
+   "end": 139,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "AffineMap.linear_bijective_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 483,
+   "end": 485,
+   "start": 482,
+   "kind": "theorem"
+  },
+  "AffineMap.linear_eq_zero_iff_exists_const": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 194,
+   "end": 202,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "AffineMap.linear_injective_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 465,
+   "end": 471,
+   "start": 464,
+   "kind": "theorem"
+  },
+  "AffineMap.linear_surjective_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 474,
+   "end": 480,
+   "start": 473,
+   "kind": "theorem"
+  },
+  "AffineMap.map_midpoint": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 54,
+   "end": 56,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "AffineMap.map_vadd": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 131,
+   "end": 132,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "AffineMap.mk'": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 210,
+   "end": 214,
+   "start": 207,
+   "kind": "def"
+  },
+  "AffineMap.vsub_linear": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineMap",
+   "line": 331,
+   "end": 332,
+   "start": 330,
+   "kind": "theorem"
+  },
   "AffineSubspace": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
    "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
@@ -1617,6 +2197,25 @@
    "end": 158,
    "start": 151,
    "kind": "structure"
+  },
+  "AffineSubspace.Parallel": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 919,
+   "end": 920,
+   "start": 916,
+   "kind": "def",
+   "wikidata": [
+    "Q53875"
+   ]
+  },
+  "AffineSubspace.Parallel.equivalence": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 956,
+   "end": 957,
+   "start": 956,
+   "kind": "theorem"
   },
   "AffineSubspace.SOppSide": {
    "file": "Mathlib/Analysis/Convex/Side.lean",
@@ -1642,6 +2241,54 @@
    "start": 887,
    "kind": "theorem"
   },
+  "AffineSubspace.affineSpan_coe": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 1005,
+   "end": 1008,
+   "start": 1003,
+   "kind": "theorem"
+  },
+  "AffineSubspace.affineSpan_eq_sInf": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 684,
+   "end": 687,
+   "start": 683,
+   "kind": "theorem"
+  },
+  "AffineSubspace.coe_direction_eq_vsub_set_right": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 390,
+   "end": 398,
+   "start": 388,
+   "kind": "theorem"
+  },
+  "AffineSubspace.coe_iInf": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 918,
+   "end": 920,
+   "start": 917,
+   "kind": "theorem"
+  },
+  "AffineSubspace.comap": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 736,
+   "end": 741,
+   "start": 735,
+   "kind": "def"
+  },
+  "AffineSubspace.dim": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Dimension.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Dimension",
+   "line": 44,
+   "end": 46,
+   "start": 42,
+   "kind": "def"
+  },
   "AffineSubspace.direction": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
    "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
@@ -1650,12 +2297,124 @@
    "start": 293,
    "kind": "def"
   },
+  "AffineSubspace.direction_comap": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 774,
+   "end": 779,
+   "start": 774,
+   "kind": "theorem"
+  },
+  "AffineSubspace.direction_iInf_of_mem": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 930,
+   "end": 933,
+   "start": 930,
+   "kind": "theorem"
+  },
+  "AffineSubspace.direction_inf_of_mem": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 878,
+   "end": 882,
+   "start": 876,
+   "kind": "theorem"
+  },
+  "AffineSubspace.direction_le": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 941,
+   "end": 943,
+   "start": 939,
+   "kind": "theorem"
+  },
+  "AffineSubspace.direction_mk'": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 491,
+   "end": 498,
+   "start": 489,
+   "kind": "theorem"
+  },
   "AffineSubspace.direction_perpBisector": {
    "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
    "module": "Mathlib.Geometry.Euclidean.PerpBisector",
    "line": 80,
    "end": 84,
    "start": 79,
+   "kind": "theorem"
+  },
+  "AffineSubspace.direction_sup": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 444,
+   "end": 470,
+   "start": 442,
+   "kind": "theorem"
+  },
+  "AffineSubspace.direction_sup_eq_sup_direction": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 474,
+   "end": 477,
+   "start": 472,
+   "kind": "lemma"
+  },
+  "AffineSubspace.eq_iff_direction_eq_of_mem": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 455,
+   "end": 457,
+   "start": 453,
+   "kind": "theorem"
+  },
+  "AffineSubspace.inter_eq_singleton_of_nonempty_of_isCompl": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 989,
+   "end": 1001,
+   "start": 987,
+   "kind": "theorem"
+  },
+  "AffineSubspace.inter_nonempty_of_nonempty_of_sup_direction_eq_top": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 978,
+   "end": 985,
+   "start": 976,
+   "kind": "theorem"
+  },
+  "AffineSubspace.le_of_direction_le": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 438,
+   "end": 446,
+   "start": 438,
+   "kind": "theorem"
+  },
+  "AffineSubspace.map": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 543,
+   "end": 551,
+   "start": 542,
+   "kind": "def"
+  },
+  "AffineSubspace.map_direction": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 589,
+   "end": 591,
+   "start": 588,
+   "kind": "theorem"
+  },
+  "AffineSubspace.map_span": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 593,
+   "end": 599,
+   "start": 593,
    "kind": "theorem"
   },
   "AffineSubspace.mem_perpBisector_iff_dist_eq": {
@@ -1674,6 +2433,22 @@
    "start": 52,
    "kind": "theorem"
   },
+  "AffineSubspace.mk'_eq": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 503,
+   "end": 504,
+   "start": 500,
+   "kind": "theorem"
+  },
+  "AffineSubspace.parallel_iff_direction_eq_and_eq_bot_iff_eq_bot": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 974,
+   "end": 992,
+   "start": 974,
+   "kind": "theorem"
+  },
   "AffineSubspace.perpBisector": {
    "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
    "module": "Mathlib.Geometry.Euclidean.PerpBisector",
@@ -1681,6 +2456,46 @@
    "end": 44,
    "start": 42,
    "kind": "def"
+  },
+  "AffineSubspace.span_empty": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 701,
+   "end": 702,
+   "start": 699,
+   "kind": "theorem"
+  },
+  "AffineSubspace.span_iUnion": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 722,
+   "end": 724,
+   "start": 721,
+   "kind": "theorem"
+  },
+  "AffineSubspace.sup_direction_lt_of_nonempty_of_inter_empty": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 957,
+   "end": 974,
+   "start": 955,
+   "kind": "theorem"
+  },
+  "AffineSubspace.toAddTorsor": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 66,
+   "end": 80,
+   "start": 66,
+   "kind": "instance"
+  },
+  "AffineSubspace.toNormedAddTorsor": {
+   "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddTorsor",
+   "line": 62,
+   "end": 65,
+   "start": 61,
+   "kind": "instance"
   },
   "AhlswedeZhang.IsAntichain.le_infSum": {
    "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -21029,6 +21844,14 @@
    "start": 507,
    "kind": "def"
   },
+  "Collinear.affineSpan_eq_of_ne": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 694,
+   "end": 697,
+   "start": 692,
+   "kind": "theorem"
+  },
   "Combinatorics.Line": {
    "file": "Mathlib/Combinatorics/HalesJewett.lean",
    "module": "Mathlib.Combinatorics.HalesJewett",
@@ -28363,6 +29186,142 @@
    "start": 654,
    "kind": "lemma"
   },
+  "Convexity.ConvexSpace": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 382,
+   "end": 397,
+   "start": 378,
+   "kind": "class"
+  },
+  "Convexity.ConvexSpace.ofAddTorsor": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineSpace",
+   "line": 107,
+   "end": 110,
+   "start": 102,
+   "kind": "def"
+  },
+  "Convexity.ConvexSpace.ofModule": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Module",
+   "line": 46,
+   "end": 51,
+   "start": 39,
+   "kind": "def"
+  },
+  "Convexity.ConvexSpace.subtype": {
+   "file": "Mathlib/Geometry/Convex/Set.lean",
+   "module": "Mathlib.Geometry.Convex.Set",
+   "line": 138,
+   "end": 141,
+   "start": 136,
+   "kind": "def"
+  },
+  "Convexity.IsAffineMap": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 491,
+   "end": 492,
+   "start": 485,
+   "kind": "structure"
+  },
+  "Convexity.IsAffineMap.comp": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 499,
+   "end": 502,
+   "start": 498,
+   "kind": "lemma"
+  },
+  "Convexity.IsAffineMap.id": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 495,
+   "end": 496,
+   "start": 494,
+   "kind": "lemma"
+  },
+  "Convexity.IsAffineMap.linearMap": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Module",
+   "line": 145,
+   "end": 147,
+   "start": 144,
+   "kind": "lemma"
+  },
+  "Convexity.IsAffineMap.map_iConvexComb": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 639,
+   "end": 641,
+   "start": 639,
+   "kind": "lemma"
+  },
+  "Convexity.IsConvexCombComm.instSelf": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 628,
+   "end": 637,
+   "start": 627,
+   "kind": "instance"
+  },
+  "Convexity.IsConvexSet": {
+   "file": "Mathlib/Geometry/Convex/Set.lean",
+   "module": "Mathlib.Geometry.Convex.Set",
+   "line": 46,
+   "end": 46,
+   "start": 41,
+   "kind": "def"
+  },
+  "Convexity.IsConvexSet.convexCombPair_mem": {
+   "file": "Mathlib/Geometry/Convex/Set.lean",
+   "module": "Mathlib.Geometry.Convex.Set",
+   "line": 62,
+   "end": 67,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "Convexity.IsConvexSet.image": {
+   "file": "Mathlib/Geometry/Convex/Set.lean",
+   "module": "Mathlib.Geometry.Convex.Set",
+   "line": 111,
+   "end": 134,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "Convexity.IsConvexSet.of_convexCombPair_mem": {
+   "file": "Mathlib/Geometry/Convex/Set.lean",
+   "module": "Mathlib.Geometry.Convex.Set",
+   "line": 191,
+   "end": 210,
+   "start": 189,
+   "kind": "lemma"
+  },
+  "Convexity.IsConvexSet.preimage": {
+   "file": "Mathlib/Geometry/Convex/Set.lean",
+   "module": "Mathlib.Geometry.Convex.Set",
+   "line": 105,
+   "end": 109,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "Convexity.IsModuleConvexSpace": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Module",
+   "line": 65,
+   "end": 66,
+   "start": 64,
+   "kind": "class"
+  },
+  "Convexity.IsModuleConvexSpace.of_module": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Module",
+   "line": 72,
+   "end": 73,
+   "start": 72,
+   "kind": "instance"
+  },
   "Convexity.StdSimplex": {
    "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
    "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
@@ -28370,6 +29329,230 @@
    "end": 65,
    "start": 51,
    "kind": "structure"
+  },
+  "Convexity.StdSimplex.affineMapMk": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 112,
+   "end": 115,
+   "start": 110,
+   "kind": "def"
+  },
+  "Convexity.StdSimplex.affineMapMk_apply": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 117,
+   "end": 119,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.affineMapMk_single": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 122,
+   "end": 124,
+   "start": 121,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.affineMap_ext": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.AffineMap",
+   "line": 88,
+   "end": 95,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.iConvexComb_single": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 450,
+   "end": 452,
+   "start": 449,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.join": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 311,
+   "end": 314,
+   "start": 304,
+   "kind": "def"
+  },
+  "Convexity.StdSimplex.map": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 190,
+   "end": 193,
+   "start": 185,
+   "kind": "def"
+  },
+  "Convexity.StdSimplex.map_comp": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 214,
+   "end": 216,
+   "start": 214,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.map_id": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 209,
+   "end": 210,
+   "start": 208,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.map_sConvexComb": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 445,
+   "end": 447,
+   "start": 445,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.map_single": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 200,
+   "end": 201,
+   "start": 199,
+   "kind": "lemma"
+  },
+  "Convexity.StdSimplex.single": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 137,
+   "end": 140,
+   "start": 135,
+   "kind": "def"
+  },
+  "Convexity.convexCombPair": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 417,
+   "end": 418,
+   "start": 416,
+   "kind": "def"
+  },
+  "Convexity.convexCombPair_convexCombPair_assoc_left": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 753,
+   "end": 765,
+   "start": 753,
+   "kind": "lemma"
+  },
+  "Convexity.convexCombPair_convexCombPair_assoc_right": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 767,
+   "end": 776,
+   "start": 767,
+   "kind": "lemma"
+  },
+  "Convexity.convexCombPair_eq_sum": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Module",
+   "line": 101,
+   "end": 103,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "Convexity.convexCombPair_one": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 676,
+   "end": 678,
+   "start": 674,
+   "kind": "theorem"
+  },
+  "Convexity.convexCombPair_same": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 684,
+   "end": 688,
+   "start": 682,
+   "kind": "theorem"
+  },
+  "Convexity.convexCombPair_symm": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 692,
+   "end": 697,
+   "start": 692,
+   "kind": "theorem"
+  },
+  "Convexity.convexCombPair_zero": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 668,
+   "end": 670,
+   "start": 666,
+   "kind": "theorem"
+  },
+  "Convexity.iConvexComb": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 414,
+   "end": 414,
+   "start": 413,
+   "kind": "def"
+  },
+  "Convexity.iConvexComb_assoc": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 579,
+   "end": 584,
+   "start": 576,
+   "kind": "lemma"
+  },
+  "Convexity.iConvexComb_comm": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 604,
+   "end": 614,
+   "start": 603,
+   "kind": "lemma"
+  },
+  "Convexity.iConvexComb_eq_sum": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Module",
+   "line": 84,
+   "end": 86,
+   "start": 82,
+   "kind": "lemma"
+  },
+  "Convexity.isAffineMap_convexCombPair": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 801,
+   "end": 803,
+   "start": 801,
+   "kind": "lemma"
+  },
+  "Convexity.isAffineMap_subtypeVal": {
+   "file": "Mathlib/Geometry/Convex/Set.lean",
+   "module": "Mathlib.Geometry.Convex.Set",
+   "line": 143,
+   "end": 147,
+   "start": 143,
+   "kind": "lemma"
+  },
+  "Convexity.sConvexComb_sConvexComb": {
+   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+   "module": "Mathlib.Geometry.Convex.ConvexSpace.Defs",
+   "line": 468,
+   "end": 470,
+   "start": 468,
+   "kind": "lemma"
+  },
+  "Coplanar": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 781,
+   "end": 782,
+   "start": 780,
+   "kind": "def"
   },
   "Countable.LindelofSpace": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -35687,6 +36870,14 @@
    "start": 380,
    "kind": "theorem"
   },
+  "Finset.affineCombination_vsub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 393,
+   "end": 395,
+   "start": 392,
+   "kind": "theorem"
+  },
   "Finset.all_card_le_biUnion_card_iff_existsInjective'": {
    "file": "Mathlib/Combinatorics/Hall/Finite.lean",
    "module": "Mathlib.Combinatorics.Hall.Finite",
@@ -35981,6 +37172,14 @@
    "end": 87,
    "start": 85,
    "kind": "theorem"
+  },
+  "Finset.centroid": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Centroid",
+   "line": 78,
+   "end": 79,
+   "start": 75,
+   "kind": "def"
   },
   "Finset.compl_truncatedSup": {
    "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -37087,6 +38286,38 @@
    "end": 188,
    "start": 188,
    "kind": "lemma"
+  },
+  "Finset.weightedVSub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 225,
+   "end": 226,
+   "start": 221,
+   "kind": "def"
+  },
+  "Finset.weightedVSub_const_smul": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 328,
+   "end": 330,
+   "start": 327,
+   "kind": "theorem"
+  },
+  "Finset.weightedVSub_eq_weightedVSubOfPoint_of_sum_eq_zero": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 240,
+   "end": 242,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Finset.weightedVSub_vadd_affineCombination": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 388,
+   "end": 390,
+   "start": 387,
+   "kind": "theorem"
   },
   "Finset.zero_mem_subsetSum": {
    "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
@@ -46624,6 +47855,238 @@
    "end": 117,
    "start": 112,
    "kind": "def"
+  },
+  "Homogenization": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 55,
+   "end": 57,
+   "start": 54,
+   "kind": "def"
+  },
+  "Homogenization.congr": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 364,
+   "end": 365,
+   "start": 361,
+   "kind": "def"
+  },
+  "Homogenization.hom_ext": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 168,
+   "end": 171,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "Homogenization.induction_of_point": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 138,
+   "end": 143,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "Homogenization.lift": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 192,
+   "end": 203,
+   "start": 187,
+   "kind": "def"
+  },
+  "Homogenization.lift_apply_ofPoint": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 206,
+   "end": 207,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "Homogenization.lift_apply_ofVector": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 210,
+   "end": 214,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "Homogenization.liftₗ": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 247,
+   "end": 248,
+   "start": 245,
+   "kind": "def"
+  },
+  "Homogenization.map": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 295,
+   "end": 296,
+   "start": 292,
+   "kind": "def"
+  },
+  "Homogenization.map_apply_ofPoint": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 299,
+   "end": 300,
+   "start": 298,
+   "kind": "theorem"
+  },
+  "Homogenization.map_apply_ofVector": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 303,
+   "end": 305,
+   "start": 302,
+   "kind": "theorem"
+  },
+  "Homogenization.map_comp": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 320,
+   "end": 321,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "Homogenization.map_id": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 308,
+   "end": 309,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "Homogenization.map_injective": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 332,
+   "end": 345,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "Homogenization.map_injective'": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 311,
+   "end": 314,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "Homogenization.map_surjective": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 348,
+   "end": 359,
+   "start": 347,
+   "kind": "theorem"
+  },
+  "Homogenization.ofPoint": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 99,
+   "end": 100,
+   "start": 98,
+   "kind": "def"
+  },
+  "Homogenization.ofPoint_injective": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 123,
+   "end": 124,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "Homogenization.ofPoint_linear": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 108,
+   "end": 109,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "Homogenization.ofVector": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 104,
+   "end": 105,
+   "start": 102,
+   "kind": "def"
+  },
+  "Homogenization.ofVector_injective": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 120,
+   "end": 121,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "Homogenization.ofVector_ofPoint_cases": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 147,
+   "end": 155,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "Homogenization.ofVector_vsub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 112,
+   "end": 113,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "Homogenization.span_range_ofPoint": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 157,
+   "end": 162,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "Homogenization.toProd": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 393,
+   "end": 399,
+   "start": 391,
+   "kind": "def"
+  },
+  "Homogenization.weight": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 262,
+   "end": 263,
+   "start": 260,
+   "kind": "def"
+  },
+  "Homogenization.weight_eq_one_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 277,
+   "end": 282,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "Homogenization.weight_eq_zero_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 273,
+   "end": 275,
+   "start": 273,
+   "kind": "theorem"
+  },
+  "Homogenization.weight_map": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Homogenization",
+   "line": 324,
+   "end": 325,
+   "start": 323,
+   "kind": "theorem"
   },
   "HomologicalComplex": {
    "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
@@ -61368,6 +62831,78 @@
    "start": 72,
    "kind": "class"
   },
+  "LieAlgebra.Basis": {
+   "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Basic",
+   "line": 51,
+   "end": 69,
+   "start": 48,
+   "kind": "structure"
+  },
+  "LieAlgebra.Basis.borelUpper_le_biSup": {
+   "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Basic",
+   "line": 333,
+   "end": 374,
+   "start": 332,
+   "kind": "lemma"
+  },
+  "LieAlgebra.Basis.cartanMatrix_base_eq": {
+   "file": "Mathlib/Algebra/Lie/Basis/Base.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Base",
+   "line": 122,
+   "end": 129,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "LieAlgebra.Basis.cartan_eq": {
+   "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Basic",
+   "line": 469,
+   "end": 473,
+   "start": 469,
+   "kind": "lemma"
+  },
+  "LieAlgebra.Basis.coroot_eq_h'": {
+   "file": "Mathlib/Algebra/Lie/Basis/Base.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Base",
+   "line": 104,
+   "end": 120,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "LieAlgebra.Basis.equivOfReindex": {
+   "file": "Mathlib/Algebra/Lie/Basis/Prod.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Prod",
+   "line": 306,
+   "end": 308,
+   "start": 305,
+   "kind": "def"
+  },
+  "LieAlgebra.Basis.iSupIndep_rootSpace": {
+   "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Basic",
+   "line": 396,
+   "end": 466,
+   "start": 396,
+   "kind": "lemma"
+  },
+  "LieAlgebra.Basis.iSup_cartan_borelLower_borelUpper_eq_top": {
+   "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Basic",
+   "line": 219,
+   "end": 254,
+   "start": 218,
+   "kind": "lemma"
+  },
+  "LieAlgebra.Basis.isCartanSubalgebra": {
+   "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basis.Basic",
+   "line": 489,
+   "end": 491,
+   "start": 489,
+   "kind": "lemma"
+  },
   "LieAlgebra.ExtendScalars.bracket_tmul": {
    "file": "Mathlib/Algebra/Lie/BaseChange.lean",
    "module": "Mathlib.Algebra.Lie.BaseChange",
@@ -61799,6 +63334,14 @@
    "end": 373,
    "start": 366,
    "kind": "instance"
+  },
+  "LieAlgebra.rootSpace": {
+   "file": "Mathlib/Algebra/Lie/Weights/Cartan.lean",
+   "module": "Mathlib.Algebra.Lie.Weights.Cartan",
+   "line": 45,
+   "end": 46,
+   "start": 43,
+   "kind": "abbrev"
   },
   "LieAlgebra.self_module_ker_eq_center": {
    "file": "Mathlib/Algebra/Lie/Abelian.lean",
@@ -62335,6 +63878,14 @@
    "start": 44,
    "kind": "structure"
   },
+  "LieSubalgebra.IsCartanSubalgebra": {
+   "file": "Mathlib/Algebra/Lie/CartanSubalgebra.lean",
+   "module": "Mathlib.Algebra.Lie.CartanSubalgebra",
+   "line": 49,
+   "end": 51,
+   "start": 46,
+   "kind": "class"
+  },
   "LieSubalgebra.lieSpan": {
    "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
    "module": "Mathlib.Algebra.Lie.Subalgebra",
@@ -62342,6 +63893,14 @@
    "end": 621,
    "start": 619,
    "kind": "def"
+  },
+  "LieSubalgebra.root": {
+   "file": "Mathlib/Algebra/Lie/Weights/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Weights.Killing",
+   "line": 748,
+   "end": 748,
+   "start": 747,
+   "kind": "abbrev"
   },
   "LieSubmodule": {
    "file": "Mathlib/Algebra/Lie/Submodule.lean",
@@ -92172,6 +93731,30 @@
    "start": 613,
    "kind": "lemma"
   },
+  "OnePoint.equivProjectivization": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.ProjectiveLine",
+   "line": 64,
+   "end": 81,
+   "start": 62,
+   "kind": "def"
+  },
+  "OnePoint.equivProjectivization_apply_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.ProjectiveLine",
+   "line": 89,
+   "end": 91,
+   "start": 88,
+   "kind": "lemma"
+  },
+  "OnePoint.equivProjectivization_apply_infinity": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.ProjectiveLine",
+   "line": 84,
+   "end": 86,
+   "start": 83,
+   "kind": "lemma"
+  },
   "OnePoint.hasBasis_nhds_infty": {
    "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
    "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
@@ -92331,6 +93914,22 @@
    "end": 467,
    "start": 466,
    "kind": "theorem"
+  },
+  "OnePoint.smul_infty_eq_ite": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.ProjectiveLine",
+   "line": 120,
+   "end": 123,
+   "start": 120,
+   "kind": "lemma"
+  },
+  "OnePoint.smul_some_eq_ite": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.ProjectiveLine",
+   "line": 129,
+   "end": 132,
+   "start": 129,
+   "kind": "lemma"
   },
   "OpenNormalSubgroup.instSemilatticeInfOpenNormalSubgroup": {
    "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -104547,12 +106146,116 @@
    "start": 45,
    "kind": "def"
   },
+  "Projectivization.Independent": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Independence",
+   "line": 42,
+   "end": 44,
+   "start": 40,
+   "kind": "inductive"
+  },
+  "Projectivization.IsCollinear": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Collinear.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Collinear",
+   "line": 43,
+   "end": 44,
+   "start": 40,
+   "kind": "def"
+  },
+  "Projectivization.PGL.mk_smul_mk": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Action",
+   "line": 255,
+   "end": 256,
+   "start": 254,
+   "kind": "lemma"
+  },
   "Projectivization.SL_mulAction_ker": {
    "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
    "module": "Mathlib.LinearAlgebra.Projectivization.Action",
    "line": 191,
    "end": 213,
    "start": 191,
+   "kind": "lemma"
+  },
+  "Projectivization.Subspace": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 45,
+   "end": 50,
+   "start": 41,
+   "kind": "structure"
+  },
+  "Projectivization.Subspace.gi": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 109,
+   "end": 118,
+   "start": 107,
+   "kind": "def"
+  },
+  "Projectivization.Subspace.mem_span": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 199,
+   "end": 202,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "Projectivization.Subspace.mem_submodule_iff": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 262,
+   "end": 264,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "Projectivization.Subspace.span": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 85,
+   "end": 87,
+   "start": 83,
+   "kind": "def"
+  },
+  "Projectivization.Subspace.span_coe": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 122,
+   "end": 123,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "Projectivization.Subspace.span_eq_sInf": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 206,
+   "end": 212,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "Projectivization.Subspace.span_union": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 181,
+   "end": 182,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "Projectivization.Subspace.submodule": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 229,
+   "end": 259,
+   "start": 227,
+   "kind": "def"
+  },
+  "Projectivization.card": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Cardinality.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Cardinality",
+   "line": 67,
+   "end": 87,
+   "start": 64,
    "kind": "lemma"
   },
   "Projectivization.card''": {
@@ -104571,6 +106274,110 @@
    "start": 107,
    "kind": "lemma"
   },
+  "Projectivization.card_of_finrank_two": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Cardinality.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Cardinality",
+   "line": 128,
+   "end": 130,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "Projectivization.cross": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 72,
+   "end": 80,
+   "start": 71,
+   "kind": "def"
+  },
+  "Projectivization.cross_mk_of_ne": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 103,
+   "end": 106,
+   "start": 103,
+   "kind": "lemma"
+  },
+  "Projectivization.cross_orthogonal_left": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 116,
+   "end": 120,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "Projectivization.cross_orthogonal_right": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 122,
+   "end": 125,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "Projectivization.dependent_pair_iff_eq": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Independence",
+   "line": 102,
+   "end": 107,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "Projectivization.equivSubmodule": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 179,
+   "end": 187,
+   "start": 177,
+   "kind": "def"
+  },
+  "Projectivization.exists_not_self_orthogonal": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 50,
+   "end": 54,
+   "start": 50,
+   "kind": "lemma"
+  },
+  "Projectivization.generalLinearGroup_is_two_pretransitive": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Action",
+   "line": 98,
+   "end": 106,
+   "start": 98,
+   "kind": "instance"
+  },
+  "Projectivization.generalLinearGroup_smul_def": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Action",
+   "line": 54,
+   "end": 56,
+   "start": 54,
+   "kind": "lemma"
+  },
+  "Projectivization.independent_iff": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Independence",
+   "line": 48,
+   "end": 58,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "Projectivization.independent_iff_iSupIndep": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Independence",
+   "line": 62,
+   "end": 70,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "Projectivization.independent_pair_iff_ne": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Independence",
+   "line": 111,
+   "end": 112,
+   "start": 109,
+   "kind": "theorem"
+  },
   "Projectivization.instTopologicalSpace": {
    "file": "Mathlib/Topology/Algebra/Projectivization.lean",
    "module": "Mathlib.Topology.Algebra.Projectivization",
@@ -104578,6 +106385,14 @@
    "end": 48,
    "start": 46,
    "kind": "instance"
+  },
+  "Projectivization.isCollinear_pair": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Collinear.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Collinear",
+   "line": 85,
+   "end": 95,
+   "start": 85,
+   "kind": "lemma"
   },
   "Projectivization.isOpenQuotientMap_mk'": {
    "file": "Mathlib/Topology/Algebra/Projectivization.lean",
@@ -104587,6 +106402,14 @@
    "start": 86,
    "kind": "theorem"
   },
+  "Projectivization.line_unique": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Collinear.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Collinear",
+   "line": 114,
+   "end": 120,
+   "start": 114,
+   "kind": "lemma"
+  },
   "Projectivization.linearEquiv_is_two_pretransitive": {
    "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
    "module": "Mathlib.LinearAlgebra.Projectivization.Action",
@@ -104595,6 +106418,94 @@
    "start": 73,
    "kind": "instance"
   },
+  "Projectivization.map": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 208,
+   "end": 214,
+   "start": 207,
+   "kind": "def"
+  },
+  "Projectivization.map_comp": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 236,
+   "end": 242,
+   "start": 235,
+   "kind": "theorem"
+  },
+  "Projectivization.map_id": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 231,
+   "end": 233,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "Projectivization.map_injective": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 222,
+   "end": 228,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "Projectivization.map_mk": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 216,
+   "end": 218,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "Projectivization.mk": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 59,
+   "end": 60,
+   "start": 58,
+   "kind": "def"
+  },
+  "Projectivization.mk_eq_mk_iff'": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 117,
+   "end": 125,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "Projectivization.mk_eq_mk_iff_crossProduct_eq_zero": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 64,
+   "end": 67,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "Projectivization.orthogonal": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 37,
+   "end": 40,
+   "start": 36,
+   "kind": "def"
+  },
+  "Projectivization.orthogonal_comm": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 46,
+   "end": 48,
+   "start": 46,
+   "kind": "lemma"
+  },
+  "Projectivization.orthogonal_mk": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Constructions",
+   "line": 42,
+   "end": 44,
+   "start": 42,
+   "kind": "lemma"
+  },
   "Projectivization.prePrimitive_SL": {
    "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
    "module": "Mathlib.LinearAlgebra.Projectivization.Action",
@@ -104602,6 +106513,14 @@
    "end": 189,
    "start": 188,
    "kind": "instance"
+  },
+  "Projectivization.smul_mk": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Action",
+   "line": 64,
+   "end": 66,
+   "start": 63,
+   "kind": "lemma"
   },
   "Projectivization.specialLinearGroup_is_two_pretransitive": {
    "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
@@ -109294,6 +111213,30 @@
    "start": 416,
    "kind": "lemma"
   },
+  "RootPairing.Base.root_add_root_mem_of_mem_of_mem": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Lemmas",
+   "line": 83,
+   "end": 97,
+   "start": 82,
+   "kind": "lemma"
+  },
+  "RootPairing.Base.root_sub_mem_iff_root_add_mem": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Lemmas",
+   "line": 99,
+   "end": 102,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "RootPairing.Base.root_sub_root_mem_of_mem_of_mem": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Lemmas",
+   "line": 34,
+   "end": 80,
+   "start": 33,
+   "kind": "lemma"
+  },
   "RootPairing.Base.sub_notMem_range_root": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
    "module": "Mathlib.LinearAlgebra.RootSystem.Base",
@@ -109309,6 +111252,54 @@
    "end": 445,
    "start": 440,
    "kind": "def"
+  },
+  "RootPairing.EmbeddedG2": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.G2",
+   "line": 60,
+   "end": 65,
+   "start": 58,
+   "kind": "class"
+  },
+  "RootPairing.EmbeddedG2.allRoots_eq_map_allCoeffs": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.G2",
+   "line": 311,
+   "end": 315,
+   "start": 311,
+   "kind": "lemma"
+  },
+  "RootPairing.EmbeddedG2.card_index_eq_twelve": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.G2",
+   "line": 580,
+   "end": 587,
+   "start": 580,
+   "kind": "lemma"
+  },
+  "RootPairing.EmbeddedG2.mem_allRoots": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.G2",
+   "line": 549,
+   "end": 566,
+   "start": 549,
+   "kind": "lemma"
+  },
+  "RootPairing.EmbeddedG2.pairingIn_short_long": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.G2",
+   "line": 270,
+   "end": 273,
+   "start": 269,
+   "kind": "lemma"
+  },
+  "RootPairing.EmbeddedG2.span_eq_top": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.G2",
+   "line": 527,
+   "end": 535,
+   "start": 527,
+   "kind": "lemma"
   },
   "RootPairing.Equiv": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Hom.lean",
@@ -109340,6 +111331,206 @@
    "line": 551,
    "end": 555,
    "start": 551,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.basis": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basis",
+   "line": 51,
+   "end": 93,
+   "start": 50,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.e": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 139,
+   "end": 146,
+   "start": 138,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.equivLieAlgebra": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basis",
+   "line": 125,
+   "end": 127,
+   "start": 123,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.equivRootSystem": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basis",
+   "line": 105,
+   "end": 107,
+   "start": 103,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.f": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 149,
+   "end": 156,
+   "start": 148,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.h": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 69,
+   "end": 72,
+   "start": 68,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.instHasTrivialRadical": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Semisimple",
+   "line": 392,
+   "end": 395,
+   "start": 391,
+   "kind": "instance"
+  },
+  "RootPairing.GeckConstruction.instIsIrreducible": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Semisimple",
+   "line": 359,
+   "end": 389,
+   "start": 358,
+   "kind": "instance"
+  },
+  "RootPairing.GeckConstruction.isNilpotent_e": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Semisimple",
+   "line": 97,
+   "end": 137,
+   "start": 97,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.isNilpotent_f": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Semisimple",
+   "line": 139,
+   "end": 147,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.isSl2Triple": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Relations",
+   "line": 188,
+   "end": 193,
+   "start": 188,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.lieAlgebra": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 175,
+   "end": 177,
+   "start": 170,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.lie_e_f_ne": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Relations",
+   "line": 264,
+   "end": 335,
+   "start": 263,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.lie_e_f_same": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Relations",
+   "line": 139,
+   "end": 184,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.lie_h_e": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Relations",
+   "line": 44,
+   "end": 68,
+   "start": 43,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.lie_h_f": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Relations",
+   "line": 71,
+   "end": 86,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.lie_h_h": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 131,
+   "end": 134,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.trace_toEnd_eq_zero": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Semisimple",
+   "line": 167,
+   "end": 175,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.ω": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 162,
+   "end": 166,
+   "start": 160,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.ωConj": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 376,
+   "end": 393,
+   "start": 375,
+   "kind": "def"
+  },
+  "RootPairing.GeckConstruction.ωConj_mem_of_mem": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 395,
+   "end": 411,
+   "start": 395,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.ω_mul_e": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 261,
+   "end": 275,
+   "start": 261,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.ω_mul_f": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 277,
+   "end": 282,
+   "start": 277,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.ω_mul_h": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 251,
+   "end": 259,
+   "start": 251,
+   "kind": "lemma"
+  },
+  "RootPairing.GeckConstruction.ω_mul_ω": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basic",
+   "line": 245,
+   "end": 248,
+   "start": 245,
    "kind": "lemma"
   },
   "RootPairing.InvariantForm.apply_eq_or": {
@@ -109389,6 +111580,14 @@
    "end": 58,
    "start": 56,
    "kind": "abbrev"
+  },
+  "RootPairing.IsG2.card_base_support_eq_two": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.G2",
+   "line": 610,
+   "end": 615,
+   "start": 610,
+   "kind": "lemma"
   },
   "RootPairing.IsIrreducible": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Irreducible.lean",
@@ -109471,6 +111670,14 @@
    "line": 475,
    "end": 482,
    "start": 475,
+   "kind": "lemma"
+  },
+  "RootPairing.chainBotCoeff_mul_chainTopCoeff": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Lemmas",
+   "line": 335,
+   "end": 377,
+   "start": 334,
    "kind": "lemma"
   },
   "RootPairing.chainBotCoeff_sub_chainTopCoeff": {
@@ -109591,6 +111798,14 @@
    "line": 138,
    "end": 139,
    "start": 137,
+   "kind": "lemma"
+  },
+  "RootPairing.four_smul_rootForm_sq_eq_coxeterWeight_smul": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.CanonicalBilinear",
+   "line": 311,
+   "end": 326,
+   "start": 311,
    "kind": "lemma"
   },
   "RootPairing.instFlipIsReduced": {
@@ -119953,6 +122168,14 @@
    "start": 125,
    "kind": "theorem"
   },
+  "Submodule.finrank_sup_add_finrank_inf_eq": {
+   "file": "Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+   "line": 53,
+   "end": 59,
+   "start": 52,
+   "kind": "theorem"
+  },
   "Submodule.goursat": {
    "file": "Mathlib/LinearAlgebra/Goursat.lean",
    "module": "Mathlib.LinearAlgebra.Goursat",
@@ -120297,6 +122520,14 @@
    "start": 47,
    "kind": "def"
   },
+  "Submodule.mk_mem_projectivization_iff": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 286,
+   "end": 287,
+   "start": 285,
+   "kind": "theorem"
+  },
   "Submodule.mulMap": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/Submodule.lean",
    "module": "Mathlib.LinearAlgebra.TensorProduct.Submodule",
@@ -120456,6 +122687,14 @@
    "end": 273,
    "start": 270,
    "kind": "lemma"
+  },
+  "Submodule.projectivization": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Subspace",
+   "line": 282,
+   "end": 283,
+   "start": 280,
+   "kind": "abbrev"
   },
   "Submodule.quotientEquivOfIsCompl": {
    "file": "Mathlib/LinearAlgebra/Projection.lean",
@@ -136415,6 +138654,14 @@
    "start": 726,
    "kind": "theorem"
   },
+  "affineCombination_mem_affineSpan_image": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 862,
+   "end": 879,
+   "start": 862,
+   "kind": "lemma"
+  },
   "affineIndependent_iff": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
    "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
@@ -136429,6 +138676,22 @@
    "line": 265,
    "end": 279,
    "start": 263,
+   "kind": "theorem"
+  },
+  "affineIndependent_iff_finrank_vectorSpan_eq": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 292,
+   "end": 303,
+   "start": 290,
+   "kind": "theorem"
+  },
+  "affineIndependent_iff_indicator_eq_of_affineCombination_eq": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 222,
+   "end": 261,
+   "start": 219,
    "kind": "theorem"
   },
   "affineIndependent_iff_linearIndependent_vsub": {
@@ -136469,6 +138732,22 @@
    "line": 711,
    "end": 713,
    "start": 711,
+   "kind": "theorem"
+  },
+  "affineSpan_mono": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 1162,
+   "end": 1163,
+   "start": 1160,
+   "kind": "theorem"
+  },
+  "affineSpan_singleton_union_vadd_eq_top_of_span_eq_top": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 343,
+   "end": 355,
+   "start": 341,
    "kind": "theorem"
   },
   "aleph0_le_rank_of_isEmpty_oreSet": {
@@ -138385,6 +140664,14 @@
    "line": 441,
    "end": 443,
    "start": 441,
+   "kind": "theorem"
+  },
+  "collinear_iff_not_affineIndependent": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 629,
+   "end": 632,
+   "start": 627,
    "kind": "theorem"
   },
   "commProb_def'": {
@@ -140460,6 +142747,14 @@
    "start": 146,
    "kind": "theorem"
   },
+  "direction_affineSpan": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 558,
+   "end": 566,
+   "start": 557,
+   "kind": "theorem"
+  },
   "discreteTopology_bot": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -141250,6 +143545,14 @@
    "start": 40,
    "kind": "theorem"
   },
+  "exists_affineIndependent": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 931,
+   "end": 949,
+   "start": 931,
+   "kind": "theorem"
+  },
   "exists_bounded_mem_Icc_of_closed_of_le": {
    "file": "Mathlib/Topology/UrysohnsBounded.lean",
    "module": "Mathlib.Topology.UrysohnsBounded",
@@ -142025,6 +144328,14 @@
    "start": 154,
    "kind": "theorem"
   },
+  "exists_subset_affineIndependent_affineSpan_eq_top": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 897,
+   "end": 927,
+   "start": 895,
+   "kind": "theorem"
+  },
   "exists_subset_iUnion_closed_subset": {
    "file": "Mathlib/Topology/ShrinkingLemma.lean",
    "module": "Mathlib.Topology.ShrinkingLemma",
@@ -142500,6 +144811,22 @@
    "line": 60,
    "end": 69,
    "start": 58,
+   "kind": "theorem"
+  },
+  "finrank_vectorSpan_le_iff_not_affineIndependent": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 325,
+   "end": 328,
+   "start": 323,
+   "kind": "theorem"
+  },
+  "finrank_vectorSpan_range_le": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 277,
+   "end": 282,
+   "start": 275,
    "kind": "theorem"
   },
   "fixedPoints.completeLattice": {
@@ -149139,6 +151466,14 @@
    "start": 129,
    "kind": "lemma"
   },
+  "mem_affineSpan_iff_eq_affineCombination": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 886,
+   "end": 892,
+   "start": 883,
+   "kind": "theorem"
+  },
   "mem_algebraicClosure_iff": {
    "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
    "module": "Mathlib.FieldTheory.AlgebraicClosure",
@@ -149403,6 +151738,14 @@
    "start": 398,
    "kind": "theorem"
   },
+  "mem_vectorSpan_iff_eq_weightedVSub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 765,
+   "end": 802,
+   "start": 763,
+   "kind": "theorem"
+  },
   "memℓp_gen_iff": {
    "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
    "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
@@ -149538,6 +151881,69 @@
    "end": 49,
    "start": 47,
    "kind": "def"
+  },
+  "midpoint_eq_iff": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 94,
+   "end": 97,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "midpoint_eq_midpoint_iff_vsub_eq_vsub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 178,
+   "end": 181,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "midpoint_midpoint_midpoint_comm": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 233,
+   "end": 237,
+   "start": 231,
+   "kind": "lemma"
+  },
+  "midpoint_midpoint_midpoint_rotate": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 243,
+   "end": 246,
+   "start": 239,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1896455",
+     "Varignon's theorem"
+    ]
+   ]
+  },
+  "midpoint_vsub_midpoint": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 86,
+   "end": 88,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "midpoint_vsub_midpoint_same_left": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 223,
+   "end": 225,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "midpoint_vsub_midpoint_same_right": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 227,
+   "end": 229,
+   "start": 227,
+   "kind": "theorem"
   },
   "minimalPrimes": {
    "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
@@ -155058,6 +157464,14 @@
    "line": 248,
    "end": 260,
    "start": 246,
+   "kind": "theorem"
+  },
+  "vectorSpan_eq_span_vsub_set_right": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+   "line": 234,
+   "end": 244,
+   "start": 233,
    "kind": "theorem"
   },
   "volume_regionBetween_eq_lintegral": {
