@@ -512,14 +512,13 @@ Misiurewicz, in which some iterate of $0$, but not $0$ itself, is periodic (Expo
 In a paper of 1993 on morphisms of a variety into itself Call and Silverman recall that a point is called pre-periodic if its forward orbit
 is finite, and that this means that some iterate is periodic. To a morphism over a number field that multiplies the class of an ample
 divisor by a number greater than $1$ they attach a height function that vanishes exactly at these points, and they deduce that only finitely
-many of them are defined over the number field (Corollary 1.1.1, p. 168 of {cite}`CallSilverman1993`). For affine and projective spaces they
-ascribe this finiteness to Narkiewicz and to Lewis, whose papers were not seen, and in a note added in proof they name Northcott's paper
-(pp. 168 and 205 of {cite}`CallSilverman1993`). A conjecture of Morton and Silverman says that the number of the preperiodic points over a
-number field $K$ of a morphism of the projective space of dimension $n\geq1$ into itself of degree $d\geq2$, defined over $K$, is bounded by
-a constant that depends only on $n$, $d$, and the degree of $K$ (Conjecture 20, p. 16 of {cite}`Silverman2010`). Their paper of 1994, to
-which Silverman's notes refer, was not seen. The notes set as exercises that the preperiodic points of $x\mapsto x^d$ with $d\geq2$ on a
-group are the elements of finite order, and that the periodic points of a map of a finite set form the image of each sufficiently high
-iterate (Exercises A and B, p. 4 of {cite}`Silverman2010`).
+many of them are defined over the number field (Corollary 1.1.1, p. 168 of {cite}`CallSilverman1993`). In a note added in proof they say
+that the finiteness is proved in Northcott's paper of 1950 (p. 205 of {cite}`CallSilverman1993`). A conjecture of Morton and Silverman says
+that the number of the preperiodic points over a number field $K$ of a morphism of the projective space of dimension $n\geq1$ into itself of
+degree $d\geq2$, defined over $K$, is bounded by a constant that depends only on $n$, $d$, and the degree of $K$ (Conjecture 20, p. 16 of
+{cite}`Silverman2010`). Their paper of 1994, to which Silverman's notes refer, was not seen. The notes set as exercises that the preperiodic
+points of $x\mapsto x^d$ with $d\geq2$ on a group are the elements of finite order, and that the periodic points of a map of a finite set
+form the image of each sufficiently high iterate (Exercises A and B, p. 4 of {cite}`Silverman2010`).
 
 The preperiod and the eventual period have a counterpart in the theory of semigroups. If an element $a$ of a semigroup has only finitely
 many powers, then the least $m\geq1$ such that $a^m=a^{m+r}$ for some $r\geq1$ is called the index of $a$, and the least such $r$ its period
