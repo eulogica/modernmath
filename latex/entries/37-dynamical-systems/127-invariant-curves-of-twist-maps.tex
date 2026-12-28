@@ -1,0 +1,548 @@
+\section{Invariant curves of twist maps}\label{sec:invariant-curves-of-twist-maps}
+
+Birkhoff's theorem says that a simple closed curve in an open annulus that is not contractible in the annulus and is invariant under an
+area-preserving twist map meets every radial segment in exactly one point. So the curve is the graph of a continuous function of the angular
+coordinate. For example, the twist map $(x,y)\mapsto(x+y,y)$, where the angular coordinate $x$ is taken modulo $1$, leaves every circle on
+which $y$ is constant invariant. The map $(x,y)\mapsto(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$ preserves the area as well,
+and for $|\varepsilon|>\frac1\pi$ it has no invariant curve that goes around the annulus.
+
+An invariant curve that goes around an annulus divides it into two invariant parts, and so it is an obstacle that no orbit can cross. On an
+invariant graph the twist map acts like a homeomorphism of a circle, and it has a rotation number there. If the points are moved further the
+higher they lie, then the rotation number of a graph is at least as large as that of every invariant graph below it. If the twist map and
+its inverse are continuously differentiable and the twist is positive at every point, then the functions whose graphs are invariant are
+Lipschitz.
+
+This page contains, as its main results, the theorem that invariant graphs of monotone twist maps are Lipschitz
+(Theorem~\ref{thm:invariant-graphs-are-lipschitz}); Birkhoff's theorem for invariant domains
+(Theorem~\ref{thm:invariant-domains-of-twist-maps}); and Birkhoff's theorem for invariant curves
+(Theorem~\ref{thm:birkhoff-invariant-curve-theorem}).
+
+It also contains the definition of rotational invariant curves of a map of an annulus, their parametrisations, and their behaviour under
+conjugation (Definition~\ref{def:rotational-invariant-curve} and Propositions~\ref{prop:parametrisations-of-rotational-invariant-curves}
+and~\ref{prop:conjugation-of-rotational-invariant-curves}); invariant graphs and the maps of the line that they carry
+(Definition~\ref{def:invariant-graph} and Proposition~\ref{prop:dynamics-on-an-invariant-graph}); the rotation number of an invariant graph
+and the rules for it (Definition~\ref{def:rotation-number-of-an-invariant-graph} and
+Proposition~\ref{prop:rules-for-rotation-numbers-of-invariant-graphs}); two lemmas on open sets in the plane that are used for Birkhoff's
+theorem (Lemmas~\ref{lem:vertical-segments-that-separate} and~\ref{lem:points-accessible-from-below}); and the example of the standard map,
+which has no rotational invariant curve if its parameter is large (Example~\ref{ex:standard-map-without-invariant-curves}).
+
+\paragraph{Conventions.} The conventions are those of Page~\ref{sec:twist-maps}. In particular $\ell>0$ is the period, $T(x,y)=(x+\ell,y)$
+is the deck translation of a strip $\mathbb{R}\times Y$, and $p\colon\mathbb{R}\times Y\to\mathbb{T}_\ell\times Y$ is the projection onto
+the annulus over $Y$. An open interval is not empty, and it can be unbounded. We write $\mathbb{S}$ for the unit circle
+$\{z\in\mathbb{C}:|z|=1\}$, and we identify $\mathbb{C}$ with $\mathbb{R}^2$. The second coordinate of a point of a strip is called its
+height.
+
+\subsection{Rotational invariant curves}\label{sec:ic-rotational}
+
+\begin{definition}[Rotational invariant curves]\label{def:rotational-invariant-curve}
+\uses{def:strip-and-annulus, def:homeomorphism, def:homotopy}
+Let $\ell>0$, let $Y$ be a topological space, and let $f$ be a map of the annulus $\mathbb{T}_\ell\times Y$ to itself. A \emph{rotational
+invariant curve} of $f$ is a set $C\subseteq\mathbb{T}_\ell\times Y$ with $f(C)=C$ for which there is a homeomorphism of $\mathbb{S}$ onto
+$C$ that is not null-homotopic as a map from $\mathbb{S}$ to $\mathbb{T}_\ell\times Y$.
+\end{definition}
+
+So $C$ is a simple closed curve, and in particular it is compact and not empty. The condition on the homotopy excludes curves such as small
+invariant circles around a fixed point of $f$. If $Y$ is an interval, then the curves that satisfy it are those that go around the annulus.
+
+\begin{proposition}[Parametrisations]\label{prop:parametrisations-of-rotational-invariant-curves}
+\uses{def:rotational-invariant-curve}
+Let $f$ be a map of the annulus $\mathbb{T}_\ell\times Y$ to itself, and let $C\subseteq\mathbb{T}_\ell\times Y$ be a set.
+\begin{enumerate}
+\item If $C$ is a rotational invariant curve of $f$, then no homeomorphism of $\mathbb{S}$ onto $C$ is null-homotopic as a map from
+  $\mathbb{S}$ to $\mathbb{T}_\ell\times Y$.
+\item Let $Y$ be a Hausdorff space. Then $C$ is a rotational invariant curve of $f$ if and only if $f(C)=C$ and $C$ is the image of an
+  injective continuous map $\mathbb{S}\to\mathbb{T}_\ell\times Y$ that is not null-homotopic.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:null-homotopic-maps, thm:compact-to-hausdorff, thm:circle-topology}
+(1) Let $e$ and $e'$ be homeomorphisms of $\mathbb{S}$ onto $C$. Then $e=e'\circ(e'^{-1}\circ e)$. If $e'$ is null-homotopic as a map to
+$\mathbb{T}_\ell\times Y$, then so is $e$, by Proposition~\ref{prop:null-homotopic-maps}(1).
+
+(2) The space $\mathbb{T}_\ell\times Y$ is a Hausdorff space, and $\mathbb{S}$ is compact. So an injective continuous map from $\mathbb{S}$
+to $\mathbb{T}_\ell\times Y$ is a homeomorphism onto its image (Theorem~\ref{thm:compact-to-hausdorff}(2)).
+\end{proof}
+
+\begin{proposition}[Conjugation]\label{prop:conjugation-of-rotational-invariant-curves}
+\uses{def:rotational-invariant-curve}
+Let $f$ be a map of the annulus $\mathbb{T}_\ell\times Y$ to itself, let $e$ be a homeomorphism of $\mathbb{T}_\ell\times Y$ onto itself,
+and let $C\subseteq\mathbb{T}_\ell\times Y$. Then $C$ is a rotational invariant curve of $f$ if and only if $e(C)$ is a rotational invariant
+curve of $e\circ f\circ e^{-1}$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:null-homotopic-maps}
+We have $(e\circ f\circ e^{-1})(e(C))=e(f(C))$, and so $f(C)=C$ if and only if $e(C)$ is invariant under $e\circ f\circ e^{-1}$. If $k$ is a
+homeomorphism of $\mathbb{S}$ onto $C$, then $e\circ k$ is a homeomorphism of $\mathbb{S}$ onto $e(C)$, and every homeomorphism of
+$\mathbb{S}$ onto $e(C)$ has this form. By Proposition~\ref{prop:null-homotopic-maps}(1), applied with $e$ and with $e^{-1}$, the map $k$ is
+null-homotopic if and only if $e\circ k$ is.
+\end{proof}
+
+\subsection{Invariant graphs and rotation numbers}\label{sec:ic-graphs}
+
+\begin{definition}[Invariant graphs]\label{def:invariant-graph}
+\uses{def:strip-and-annulus}
+Let $J$ be an open interval, and let $F$ be a homeomorphism of the strip $\mathbb{R}\times J$ onto itself that commutes with the deck
+translation $T$. An \emph{invariant graph} of $F$ is a continuous function $\psi\colon\mathbb{R}\to J$ with $\psi(x+\ell)=\psi(x)$ for all
+$x\in\mathbb{R}$ such that $F$ maps the graph $\Gamma_\psi=\{(x,\psi(x)):x\in\mathbb{R}\}$ into itself.
+\end{definition}
+
+\begin{proposition}[The map on an invariant graph]\label{prop:dynamics-on-an-invariant-graph}
+\uses{def:invariant-graph, def:rotational-invariant-curve, prop:homeomorphisms-induced-on-the-annulus}
+Let $J$ be an open interval, let $F$ be a homeomorphism of $\mathbb{R}\times J$ onto itself that commutes with $T$, let $f$ be the
+homeomorphism of the annulus $\mathbb{T}_\ell\times J$ that it induces, and let $\psi$ be an invariant graph of $F$. Let
+$G(x)=F_1(x,\psi(x))$ for $x\in\mathbb{R}$.
+\begin{enumerate}
+\item The map $G$ is a strictly increasing homeomorphism of $\mathbb{R}$ onto itself with $G(x+\ell)=G(x)+\ell$, and
+\[
+F^n(x,\psi(x))=\bigl(G^n(x),\psi(G^n(x))\bigr)\qquad\text{for all }x\in\mathbb{R}\text{ and }n\in\mathbb{Z}.
+\]
+  In particular $F(\Gamma_\psi)=\Gamma_\psi$.
+\item The set $p(\Gamma_\psi)$ is a rotational invariant curve of $f$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:injective-continuous-maps-of-degree-one, def:monotone-degree-one-map, prop:periodic-maps,
+  prop:parametrisations-of-rotational-invariant-curves, prop:null-homotopic-maps, thm:circle-isomorphism, cor:punctured-plane,
+  def:contractible-space}
+(1) Since $F(x,\psi(x))$ belongs to $\Gamma_\psi$, we have $F(x,\psi(x))=(G(x),\psi(G(x)))$. The map $G$ is continuous, and
+$G(x+\ell)=G(x)+\ell$, because $F$ commutes with $T$ and $\psi$ has the period $\ell$. It is injective, because $F$ is. So
+$x\mapsto\frac1\ell G(\ell x)$ is a strictly increasing homeomorphism of $\mathbb{R}$ onto itself by
+Proposition~\ref{prop:injective-continuous-maps-of-degree-one}, and so is $G$. Hence $F(\Gamma_\psi)=\Gamma_\psi$, and the formula for $F^n$
+follows by induction for $n\geq0$ and, since $F^{-1}(G(x),\psi(G(x)))=(x,\psi(x))$, also for $n<0$.
+
+(2) We have $f(p(\Gamma_\psi))=p(F(\Gamma_\psi))=p(\Gamma_\psi)$. By Proposition~\ref{prop:periodic-maps}(1) there is a continuous map
+$k\colon\mathbb{T}_\ell\to\mathbb{T}_\ell\times J$ with $k(\pi_\ell(x))=(\pi_\ell(x),\psi(x))$. It is injective, and its image is
+$p(\Gamma_\psi)$. Its composition with the projection $\mathbb{T}_\ell\times J\to\mathbb{T}_\ell$ is the identity map of $\mathbb{T}_\ell$.
+This map is not null-homotopic, because $\mathbb{T}_\ell$ is homeomorphic to $\mathbb{S}$ (Theorem~\ref{thm:circle-isomorphism}), which is
+not contractible (Corollary~\ref{cor:punctured-plane}(3)). So $k$ is not null-homotopic (Proposition~\ref{prop:null-homotopic-maps}(1)), and
+neither is its composition with a homeomorphism $\mathbb{S}\to\mathbb{T}_\ell$. The claim follows from
+Proposition~\ref{prop:parametrisations-of-rotational-invariant-curves}(2).
+\end{proof}
+
+By (1) the map $x\mapsto\frac1\ell G(\ell x)$ is a homeomorphism of the line that is a monotone map of degree one. Its translation number
+measures the average displacement along the orbits on the graph, in multiples of the period.
+
+\begin{definition}[Rotation number of an invariant graph]\label{def:rotation-number-of-an-invariant-graph}
+\uses{prop:dynamics-on-an-invariant-graph, def:translation-number}
+In the situation of Proposition~\ref{prop:dynamics-on-an-invariant-graph}, the \emph{rotation number} $\varrho(\psi)$ of the invariant graph
+$\psi$ of $F$ is the translation number of the map $x\mapsto\frac1\ell G(\ell x)$.
+\end{definition}
+
+If $F$ is replaced by the lift $T^m\circ F$ of the same homeomorphism of the annulus, then $\psi$ is still an invariant graph, and its
+rotation number increases by $m$. So the class of $\varrho(\psi)$ modulo $1$ depends only on $f$ and the curve $p(\Gamma_\psi)$.
+
+\begin{proposition}[Rules for rotation numbers of invariant graphs]\label{prop:rules-for-rotation-numbers-of-invariant-graphs}
+\uses{def:rotation-number-of-an-invariant-graph, def:twist-lift-of-an-open-strip}
+Let $J$ be an open interval, let $F$ be a homeomorphism of $\mathbb{R}\times J$ onto itself that commutes with $T$, and let $\psi$ be an
+invariant graph of $F$.
+\begin{enumerate}
+\item For $x\in\mathbb{R}$ and $n\in\mathbb{N}$ let $x_n$ be the first coordinate of $F^n(x,\psi(x))$. Then
+  $|x_n-x-n\ell\,\varrho(\psi)|<\ell$. In particular $\frac1n(x_n-x)$ converges to $\ell\,\varrho(\psi)$ as $n\to\infty$.
+\item Let $m\in\mathbb{Z}$ and $q\geq1$ be integers. We have $\varrho(\psi)=\frac mq$ if and only if there is $x\in\mathbb{R}$ with
+  $F^q(x,\psi(x))=(x+m\ell,\psi(x))$.
+\item Let $\psi'$ be another invariant graph of $F$. If $\psi(x)=\psi'(x)$ for some $x\in\mathbb{R}$, then $\varrho(\psi)=\varrho(\psi')$.
+\item Let $F$ be a positive twist lift of $\mathbb{R}\times J$, and let $\psi'$ be another invariant graph of $F$. If $\psi(x)\leq\psi'(x)$
+  for all $x\in\mathbb{R}$, then $\varrho(\psi)\leq\varrho(\psi')$. If $\psi(x)<\psi'(x)$ for all $x\in\mathbb{R}$ and one of the numbers
+  $\varrho(\psi)$ and $\varrho(\psi')$ is irrational, then $\varrho(\psi)<\varrho(\psi')$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:dynamics-on-an-invariant-graph, prop:displacement-bound, thm:rational-translation-numbers, prop:rules-for-translation-numbers,
+  thm:strict-comparison-of-translation-numbers}
+Let $E(x)=\frac1\ell G(\ell x)$, so that $E^n(x)=\frac1\ell G^n(\ell x)$, and $\varrho(\psi)$ is the translation number of $E$.
+
+(1) We have $x_n=G^n(x)=\ell E^n(\frac x\ell)$ by Proposition~\ref{prop:dynamics-on-an-invariant-graph}(1), and
+$|E^n(z)-z-n\,\varrho(\psi)|<1$ for all $z\in\mathbb{R}$ by Proposition~\ref{prop:displacement-bound}(2).
+
+(2) By Theorem~\ref{thm:rational-translation-numbers} we have $\varrho(\psi)=\frac mq$ if and only if $E^q(z)=z+m$ for some $z$, that is,
+$G^q(x)=x+m\ell$ for some $x$. By Proposition~\ref{prop:dynamics-on-an-invariant-graph}(1) and the periodicity of $\psi$ this is equivalent
+to $F^q(x,\psi(x))=(x+m\ell,\psi(x))$.
+
+(3) This follows from (1), because the point $(x,\psi(x))$ lies on both graphs.
+
+(4) Let $G'(x)=F_1(x,\psi'(x))$. If $\psi\leq\psi'$, then $G\leq G'$, because $F_1(x,\,\cdot\,)$ is increasing, and the claim follows from
+Proposition~\ref{prop:rules-for-translation-numbers}(4). If $\psi(x)<\psi'(x)$ for all $x$, then $G(x)<G'(x)$ for all $x$, and the claim
+follows from Theorem~\ref{thm:strict-comparison-of-translation-numbers}.
+\end{proof}
+
+A point $(x,y)$ with $F^q(x,y)=(x+m\ell,y)$ is called periodic of type $(m,q)$. So an invariant graph with an irrational rotation number
+contains no periodic points of $f$, and one with the rotation number $\frac mq$ contains a periodic point of type $(m,q)$.
+
+\begin{theorem}[Invariant graphs are Lipschitz]\label{thm:invariant-graphs-are-lipschitz}
+\uses{def:invariant-graph, def:monotone-twist-map, def:lipschitz-map}
+Let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$, let $\psi$ be an invariant graph of $F$, and let $m$ and $M$
+be the least and the greatest value of $\psi$. Let $K$ be the first coordinate of $F^{-1}$. There are positive numbers $a$, $a'$, $b$, and
+$b'$ such that
+\[
+\partial_yF_1\geq a,\quad|\partial_xF_1|\leq b,\quad-\partial_yK\geq a',\quad|\partial_xK|\leq b'\quad\text{on }\mathbb{R}\times[m,M],
+\]
+and for all such numbers the function $\psi$ is Lipschitz with the constant $\max(\frac ba,\frac{b'}{a'})$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:dynamics-on-an-invariant-graph, prop:inverse-of-a-twist-lift-of-an-open-strip, thm:heine-borel, thm:extreme-values,
+  thm:mean-value}
+The function $\psi$ is continuous and periodic, so $m$ and $M$ exist and belong to $J$. The four partial derivatives are continuous and have
+the period $\ell$ in $x$, because $F$ and $F^{-1}$ commute with $T$. We have $\partial_yF_1>0$ by definition and $\partial_yK<0$ by
+Proposition~\ref{prop:inverse-of-a-twist-lift-of-an-open-strip}(2). So the four numbers exist, because the rectangle $[0,\ell]\times[m,M]$
+is compact.
+
+Let $x<x'$, $y=\psi(x)$, and $y'=\psi(x')$, and let $G$ be as in Proposition~\ref{prop:dynamics-on-an-invariant-graph}. Suppose first that
+$y>y'$. By the mean value theorem $F_1(x',y)-F_1(x',y')\geq a(y-y')$ and $F_1(x',y)-F_1(x,y)\leq b(x'-x)$. Since $G$ is strictly increasing,
+$F_1(x',y')=G(x')>G(x)=F_1(x,y)$. Together this gives
+\[
+a(y-y')\leq F_1(x',y)-F_1(x',y')<F_1(x',y)-F_1(x,y)\leq b(x'-x).
+\]
+Now let $y<y'$. The function $\psi$ is an invariant graph of $F^{-1}$, and $K(x,\psi(x))=G^{-1}(x)$ is strictly increasing in $x$. In the
+same way
+\[
+a'(y'-y)\leq K(x',y)-K(x',y')<K(x',y)-K(x,y)\leq b'(x'-x).
+\]
+So $|\psi(x)-\psi(x')|\leq\max(\frac ba,\frac{b'}{a'})\,|x-x'|$ in all cases.
+\end{proof}
+
+The theorem needs no invariant area. The bounds depend only on $F$ and on the band $\mathbb{R}\times[m,M]$, so that all invariant graphs in
+a compact band have a common Lipschitz constant.
+
+\subsection{Birkhoff's theorem}\label{sec:ic-birkhoff}
+
+An invariant curve that goes around the annulus is the common boundary of two invariant domains. In the strip the lower one of them contains
+all points of small height. Birkhoff's theorem is first proved for such domains. The proof considers the points of the domain that can be
+reached from below on a vertical line. The rest of the domain consists of pieces that are attached to this set along vertical segments, on
+the left or on the right. A twist map moves the pieces on one side strictly into each other, and this is impossible if it preserves an area.
+
+The first lemma is about the topology of the plane.
+
+\begin{lemma}[Vertical segments that separate]\label{lem:vertical-segments-that-separate}
+\uses{def:connected-space, def:path}
+Let $K\subseteq\mathbb{R}^2$ be connected, and let $U\subseteq\mathbb{R}^2\setminus K$ be open. Let $x\in\mathbb{R}$ and $t_1<t_2$ be such
+that $(x,t_1)$ and $(x,t_2)$ belong to $K$ and the segment $\sigma=\{x\}\times(t_1,t_2)$ is contained in $U$. Let
+$B=(x-\delta,x+\delta)\times(s_1,s_2)$ with $\delta>0$ and $t_1\leq s_1<s_2\leq t_2$ be a rectangle that is contained in $U$. Then no path
+in $U\setminus\sigma$ joins a point of $B$ whose first coordinate is less than $x$ to a point of $B$ whose first coordinate is greater than
+$x$.
+\end{lemma}
+
+\begin{proof}
+\uses{def:winding-number, prop:winding-number-properties, prop:locally-constant-connected}
+Suppose that there is such a path. The two halves of $B\setminus\sigma$ are convex. So there are $s_1<s<s'<s_2$ and $0<\delta'<\delta$ and a
+path $\alpha$ in $U\setminus\sigma$ from $z_+=(x+\delta',s)$ to $z_-=(x-\delta',s)$. Let $\beta$ be the straight path from $z_-$ to $z_+$,
+and let $\beta'$ be the path that goes straight from $z_-$ to $(x,s')$ and then straight to $z_+$. Then $\gamma=\beta\cdot\alpha$ and
+$\gamma'=\beta'\cdot\alpha$ are loops in $U$. Let $\tau=\{x\}\times[t_1,t_2]$. The loop $\gamma$ meets $\tau$ only at $(x,s)$, and $\gamma'$
+meets $\tau$ only at $(x,s')$, because $\alpha$ avoids $\sigma$ and the end points of $\tau$ are not in $U$. Let $e_1=(x,t_1)$ and
+$e_2=(x,t_2)$, and let $c=(x,t)$ with $s<t<s'$.
+
+The winding number of a loop about a point is locally constant outside the loop (Proposition~\ref{prop:winding-number-properties}(5)), and
+so it is constant on connected sets that do not meet the loop (Proposition~\ref{prop:locally-constant-connected}(1)). For the set $K$ this
+gives $w(\gamma,e_1)=w(\gamma,e_2)$. For the segment from $c$ to $e_2$ it gives $w(\gamma,c)=w(\gamma,e_2)$, and for the segment from $e_1$
+to $c$ it gives $w(\gamma',c)=w(\gamma',e_1)$.
+
+Let $\delta_0=\beta'\cdot\overline{\beta}$, where $\overline{\beta}$ is the reversed path. This is a loop around the triangle with the
+vertices $z_-$, $(x,s')$, and $z_+$. If $z$ is a point outside the three loops, then $\gamma'$ and $\delta_0\cdot\gamma$ are homotopic as
+loops at $z_-$ in $\mathbb{R}^2\setminus\{z\}$, and so $w(\gamma',z)=w(\delta_0,z)+w(\gamma,z)$ by
+Proposition~\ref{prop:winding-number-properties}(1) and~(3). For $z=e_1$ we have $w(\delta_0,e_1)=0$, because the vertical half-line below
+$e_1$ does not meet the triangle. Hence
+\[
+w(\delta_0,c)=w(\gamma',c)-w(\gamma,c)=w(\gamma',e_1)-w(\gamma,e_2)=w(\gamma,e_1)-w(\gamma,e_2)=0.
+\]
+But $c$ is an interior point of the triangle. Every half-line from $c$ meets the boundary of the triangle in exactly one point, and so the
+direction from $c$ to $\delta_0(r)$ runs through the circle exactly once as $r$ increases from $0$ to $1$. So $w(\delta_0,c)$ is $1$ or
+$-1$, a contradiction.
+\end{proof}
+
+\begin{lemma}[Points accessible from below]\label{lem:points-accessible-from-below}
+\uses{def:connected-space, def:connected-component}
+Let $J$ be an open interval, and let $U\subseteq\mathbb{R}\times J$ be an open set such that $U$ and $K=(\mathbb{R}\times J)\setminus U$ are
+connected. Suppose that there are $c_0,c_1\in J$ such that $U$ contains all points of $\mathbb{R}\times J$ of height less than $c_0$ and no
+point of height at least $c_1$. Let $V$ be the set of the points $(x,y)\in U$ with $(x,t)\in U$ for all $t\in J$ with $t\leq y$. Then $V$ is
+open and connected. Let $L$ be a connected component of $U\setminus V$. Then $L$ is closed in $U$, and there are a vertical segment
+$\sigma=\{x\}\times(t_1,t_2)$ with $t_1<t_2$ and an open set $H$ such that $L$ is the disjoint union of $\sigma$ and $H$ and one of the
+following two statements holds.
+\begin{enumerate}
+\item Every point of $\sigma$ has a neighbourhood $B\subseteq U$ such that the points of $B$ whose first coordinate is less than $x$ belong
+  to $V$ and the other points of $B$ belong to $L$. In this case we say that $L$ lies to the right of $V$.
+\item Every point of $\sigma$ has a neighbourhood $B\subseteq U$ such that the points of $B$ whose first coordinate is greater than $x$
+  belong to $V$ and the other points of $B$ belong to $L$. In this case we say that $L$ lies to the left of $V$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:vertical-segments-that-separate, prop:connected-frontier, thm:tube-lemma, prop:connected-unions, prop:connected-chains,
+  prop:connected-closure, thm:locally-path-connected-components, prop:components-clopen-partitions, prop:connected-components}
+\emph{The set $V$.} Let $(x,y)\in V$, and let $c\in J$ be less than $c_0$ and $y$. The compact segment $\{x\}\times[c,y]$ is contained in
+the open set $U$. By the tube lemma (Theorem~\ref{thm:tube-lemma}) there is $\delta>0$ such that $(x-\delta,x+\delta)\times[c,y+\delta)$ is
+contained in $U$. The points of height less than $c$ belong to $U$ as well. So all points of $\mathbb{R}\times J$ with a first coordinate in
+$(x-\delta,x+\delta)$ and a height less than $y+\delta$ belong to $V$, and $V$ is open. The points of height less than $c_0$ form a
+connected subset of $V$, and every point of $V$ is joined to this subset by a vertical segment in $V$. So $V$ is connected.
+
+\emph{Trapezoids.} Let $z=(x_1,y_1)$ and $z'=(x_2,y_2)$ be points of $V$ with $x_1<x_2$ for which the segment $[z,z']$ is contained in $U$.
+Then all points of $\mathbb{R}\times J$ on or below the segment, with a first coordinate in $[x_1,x_2]$, belong to $V$. For let $c\in J$ be
+less than $c_0$, $y_1$, and $y_2$, and let $P$ be the closed trapezoid that is bounded by $[z,z']$, by the vertical segments from $z$ and
+from $z'$ down to the height $c$, and by a horizontal segment at the height $c$. The frontier of $P$ is contained in $U$. The connected set
+$K$ contains the point $(x_2+1,c_1)$, which is not in $P$. If $K$ met $P$, it would meet the frontier of $P$
+(Proposition~\ref{prop:connected-frontier}). So $P\subseteq U$, and the claim follows.
+
+\emph{Doors.} Let $z=(x,y)\in U\setminus V$ be a point of the closure of $V$. There is $t_0\in J$ with $t_0<y$ and $(x,t_0)\in K$. Let
+$\delta>0$ be such that $B'=(x-\delta,x+\delta)\times(y-\delta,y+\delta)$ is contained in $U$. Then $t_0\leq y-\delta$, and so no point of
+$B'$ with the first coordinate $x$ belongs to $V$. If $B'$ contained a point of $V$ on each side of the vertical line through $x$, then the
+segment between these two points would be contained in $B'\subseteq U$, and its point on this line would belong to $V$. So the points of
+$V\cap B'$ lie on one side of the line, say on the left. Choose one of them, with the first coordinate $x'$. There are points of $V\cap B'$
+with first coordinates arbitrarily close to $x$. We apply the claim on trapezoids to the first point and to these points. It follows that
+for every $x''\in[x',x)$ some point of $B'$ with the first coordinate $x''$ belongs to $V$, and then all points of $B'$ with the first
+coordinate $x''$ belong to $V$. Let $B$ be the set of the points of $B'$ whose first coordinate differs from $x$ by less than $x-x'$. The
+points of $B$ on the left of the vertical line through $x$ belong to $V$, and the other points of $B$ do not.
+
+Let $\sigma$ be the connected component of $(\{x\}\times J)\cap U$ that contains $z$. We have $\sigma=\{x\}\times(t_1,t_2)$ with
+$t_0\leq t_1<t_2\leq c_1$, and the two end points $(x,t_1)$ and $(x,t_2)$ belong to $K$. So $\sigma\cap V=\emptyset$. The points of $\sigma$
+in the closure of $V$ form a closed subset of $\sigma$, and by the preceding paragraph this subset is open in $\sigma$, and so are its
+subsets of the points for which $V$ lies on the left and on the right. Since $\sigma$ is connected, it is contained in the closure of $V$,
+and $V$ lies on the same side for all points of $\sigma$. We call $\sigma$ a door. Different doors are disjoint, and the union of the doors
+is the set of the points of $U\setminus V$ that belong to the closure of $V$.
+
+\emph{The set behind a door.} Let $\sigma$ be a door with $V$ on the left. The case with $V$ on the right is symmetric. For $z\in\sigma$ let
+$B_z$ be a rectangle as above, so that its left half $B_z^-$ is contained in $V$ and its right half $B_z^+$ is disjoint from $V$. The
+connected components of the open set $U\setminus\sigma$ are open and path-connected (Theorem~\ref{thm:locally-path-connected-components}).
+Let $W$ be the one that contains the connected set $V$. By Lemma~\ref{lem:vertical-segments-that-separate} it does not meet the sets
+$B_z^+$. Let $H=U\setminus(\sigma\cup W)$. The sets $B_z^+$ with $z\in\sigma$ are contained in $H$. Their union is connected, because
+$\sigma$ is connected and $B_z^+$ and $B_{z'}^+$ have a common point if $B_z$ and $B_{z'}$ have a common point on $\sigma$. Let $H'$ be a
+component of $U\setminus\sigma$. Since $U$ is connected and $H'$ is open and not equal to $U$, the closure of $H'$ contains a point of
+$U\setminus H'$. This point does not belong to another component, and so it is a point $z\in\sigma$. Then $H'$ meets $B_z\setminus\sigma$,
+and it contains $B_z^-$ or $B_z^+$. In the first case $H'=W$, and in the second case $H'$ contains all the sets $B_{z'}^+$ with
+$z'\in\sigma$. So there is exactly one component different from $W$, and this is $H$. Let $L_\sigma=\sigma\cup H$. It is connected, because
+$\sigma$ is contained in the closure of $H$. It is closed in $U$, because $W$ is open. It is disjoint from $V$, and it contains all points
+of $B_z$ that do not belong to $V$.
+
+\emph{The components of $U\setminus V$.} The closure of $V$ does not meet $H$, because $H$ is open and disjoint from $V$. Let $\sigma'$ be
+another door, and let $W'$ and $H'$ be the sets that belong to it. Since $\sigma'$ is contained in the closure of $V$, it does not meet $H$,
+and in the same way $\sigma$ does not meet $H'$. So the connected set $H$ is contained in $W'$ or in $H'$. If $H\subseteq H'$, then $\sigma$
+is contained in the closure of $H'$, and hence in $H'\cup\sigma'$, which is impossible. So $H\subseteq W'$, and
+$L_\sigma\cap L_{\sigma'}=\emptyset$.
+
+Every point of $U\setminus V$ belongs to one of the sets $L_\sigma$. This is clear for the points of the doors. Let $z\in U\setminus V$ not
+belong to a door. Then $z$ is not in the closure of $V$. Let $\alpha\colon[0,1]\to U$ be a path from a point of $V$ to $z$, and let $r$ be
+the greatest number for which $\alpha(r)$ is in the closure of $V$. Then $\alpha(r)\notin V$, because $V$ is open, and so $\alpha(r)$
+belongs to a door $\sigma$. For $r'>r$ the point $\alpha(r')$ belongs neither to $V$ nor to $\sigma$, and for $r'$ close to $r$ it lies in
+$B_{\alpha(r)}$, and therefore in $H$. Since $\alpha((r,1])$ is a connected subset of $U\setminus\sigma$, it is contained in $H$. So
+$z\in L_\sigma$.
+
+Hence $U\setminus V$ is the disjoint union of the connected sets $L_\sigma$. These are open in $U\setminus V$, because $H$ is open and
+$L_\sigma$ contains the points of $B_z$ that do not belong to $V$, for $z\in\sigma$. So they are the connected components of $U\setminus V$
+(Proposition~\ref{prop:components-clopen-partitions}), and they have the properties that are claimed for $L$.
+\end{proof}
+
+\begin{theorem}[Birkhoff's theorem for invariant domains]\label{thm:invariant-domains-of-twist-maps}
+\uses{def:twist-lift-of-an-open-strip, prop:homeomorphisms-induced-on-the-annulus, def:measure-preserving-map, def:non-wandering-point}
+Let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$, and let $f$ be the homeomorphism of the
+annulus $\mathbb{T}_\ell\times J$ that it induces. Let $U\subseteq\mathbb{R}\times J$ be an open set with $T(U)=U$ and $F(U)=U$ such that
+$U$ and $(\mathbb{R}\times J)\setminus U$ are connected. Suppose that there are $c_0,c_1\in J$ such that $U$ contains all points of height
+less than $c_0$ and no point of height at least $c_1$. Suppose further that one of the following two conditions holds.
+\begin{enumerate}
+\item[(a)] The map $f$ preserves a measure on the Borel sets of $\mathbb{T}_\ell\times J$ that is finite on compact sets and positive on
+  nonempty open sets.
+\item[(b)] Every point of $p(U)$ is non-wandering for $f$.
+\end{enumerate}
+Then there is a continuous function $\varphi\colon\mathbb{R}\to J$ with $\varphi(x+\ell)=\varphi(x)$ for all $x\in\mathbb{R}$ and
+$U=\{(x,y)\in\mathbb{R}\times J:y<\varphi(x)\}$.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:points-accessible-from-below, prop:inverse-of-a-twist-lift-of-an-open-strip, prop:connected-components, thm:connected-image,
+  thm:intermediate-value-order, thm:circle-topology, prop:rules-for-measure-preserving-maps}
+Let $K=(\mathbb{R}\times J)\setminus U$, and let $V$ be as in Lemma~\ref{lem:points-accessible-from-below}. Let $\Lambda_-$ be the union of
+the components of $U\setminus V$ that lie to the left of $V$, and let $\Lambda_+$ be the union of those that lie to the right. So $U$ is the
+disjoint union of $V$, $\Lambda_-$, and $\Lambda_+$. Since $T(U)=U$, these three sets are invariant under $T$, and their images under $p$
+are disjoint.
+
+\emph{Symmetry.} Let $R(x,y)=(-x,y)$ and $F'=R\circ F^{-1}\circ R$. This is a positive twist lift by
+Proposition~\ref{prop:inverse-of-a-twist-lift-of-an-open-strip}(1), and it induces $r\circ f^{-1}\circ r$, where $r(u,y)=(-u,y)$ on the
+annulus. The hypotheses hold for $F'$ and $R(U)$ as well: in (a) one takes the image of the measure under $r$, and in (b) one uses that a
+point is non-wandering for $f$ if and only if it is non-wandering for $f^{-1}$. The map $R$ takes $V$ to the corresponding set for $R(U)$,
+and it exchanges left and right. So every statement that is proved for all $F$ and $U$ remains true if $F$ is replaced by $F^{-1}$ and left
+and right are exchanged.
+
+\emph{Step 1: we have $F(V)\cap\Lambda_-=\emptyset$ and $F^{-1}(V)\cap\Lambda_+=\emptyset$.} By symmetry it suffices to prove the first
+equation. Suppose that $(u,v)\in V$ and that $F(u,v)$ belongs to a component $L$ of $U\setminus V$ to the left of $V$, with
+$\sigma=\{x\}\times(t_1,t_2)$ and $H$ as in the lemma. The points $\eta(y)=F(u,y)$ with $y\in J$ and $y\leq v$ belong to $F(V)\subseteq U$.
+If $y$ is close to the lower end of $J$, then the height of $\eta(y)$ is less than $c_0$, and $\eta(y)\in V$. Since $L$ is closed in $U$,
+there is a least number $y_1$ with $\eta(y_1)\in L$. The set $H$ is open, and $\eta(y)\notin L$ for $y<y_1$. So $\eta(y_1)\in\sigma$, that
+is, $F_1(u,y_1)=x$. For $y<y_1$ close to $y_1$ the point $\eta(y)$ lies in a neighbourhood $B$ of $\eta(y_1)$ as in statement (2) of the
+lemma, and it does not belong to $L$. So its first coordinate is greater than $x$. But $F_1(u,y)<F_1(u,y_1)=x$, a contradiction.
+
+\emph{Step 2: we have $U=V$.} By symmetry it suffices to show that $\Lambda_-=\emptyset$. Let $L$ be a component of $U\setminus V$ to the
+left of $V$, with $\sigma$ and $H$ as in the lemma. The set $F^{-1}(L)$ is a connected subset of $U$, and it is disjoint from $V$ by Step 1.
+So it is contained in a component $L'$ of $U\setminus V$. Let $\sigma'$ and $H'$ be the sets that belong to $L'$. By
+Proposition~\ref{prop:inverse-of-a-twist-lift-of-an-open-strip}(1) the first coordinate of $F^{-1}$ is strictly decreasing along $\sigma$.
+So $F^{-1}(\sigma)$ is not contained in the vertical segment $\sigma'$, and there is a point $z\in\sigma$ with $F^{-1}(z)\in H'$. The set
+$F(H')$ is an open neighbourhood of $z$, and $z$ belongs to the closure of $V$. So $O=V\cap F(H')$ is a nonempty open set. We have
+$F^{-1}(O)\subseteq H'\cap F^{-1}(V)$, and by Step 1 this shows that $L'$ does not lie to the right of $V$. So $L'\subseteq\Lambda_-$.
+
+This holds for every component to the left of $V$, and therefore $F^{-1}(\Lambda_-)\subseteq\Lambda_-$. It follows that
+$F^{-n}(O)\subseteq\Lambda_-$ for all $n\geq1$, whereas $O\subseteq V$. Let $C=p(O)$. This is a nonempty open subset of $p(U)$
+(Theorem~\ref{thm:circle-topology}(1)). The set $f^{-n}(C)$ is contained in $p(\Lambda_-)$ for $n\geq1$, and it is disjoint from $C$,
+because $p(V)\cap p(\Lambda_-)=\emptyset$. So the points of $C$ are wandering, in contradiction to (b). For (a) we observe that the sets
+$f^{-n}(C)$ with $n\geq1$ are pairwise disjoint. They all have the same positive measure, and they are contained in the compact set
+$\mathbb{T}_\ell\times[c_0,c_1]$, because the points of $U$ of height less than $c_0$ belong to $V$. This contradicts the finiteness of the
+measure on compact sets. So there is no component to the left of $V$.
+
+\emph{Step 3: the function $\varphi$.} For $x\in\mathbb{R}$ let $\varphi(x)$ be the supremum of the numbers $y$ with $(x,y)\in U$. Then
+$c_0\leq\varphi(x)\leq c_1$, and so $\varphi(x)\in J$. Since $U$ is open and $U=V$, we have $U=\{(x,y):y<\varphi(x)\}$. The period of
+$\varphi$ is $\ell$, because $T(U)=U$. Let $x\in\mathbb{R}$. If $t<\varphi(x)$ and $t\in J$, then $(x,t)\in U$, and since $U$ is open,
+$\varphi(x')>t$ for all $x'$ close to $x$. Suppose that $\varphi$ is not continuous at $x$. Then there are $b\in J$ with $b>\varphi(x)$ and
+a sequence $(x_n)$ that converges to $x$ such that $\varphi(x_n)\geq b$ for all $n$. We may assume that all the $x_n$ are greater than $x$
+or that all are less than $x$, and by symmetry it suffices to consider the first case.
+
+Let $\varphi(x)<t<b$. Then $(x_n,t)\in U$, and $(x,s)\in K$ for all $s\in[\varphi(x),b]$. Let $k(s)$ be the first coordinate of
+$F^{-1}(x,s)$. This is a strictly decreasing continuous function of $s$ by
+Proposition~\ref{prop:inverse-of-a-twist-lift-of-an-open-strip}(1), and so $k(t)$ is an interior point of the interval $k([\varphi(x),b])$.
+Let $(u_n,v_n)=F^{-1}(x_n,t)$. These points converge to $F^{-1}(x,t)$. So for some $n$ there is $s\in[\varphi(x),b]$ with $u_n=k(s)$. Let
+$(u_n,w)=F^{-1}(x,s)$. This point belongs to $F^{-1}(K)=K$, and therefore $w\geq\varphi(u_n)$. Since $F_1(u_n,v_n)=x_n>x=F_1(u_n,w)$ and
+$F_1(u_n,\,\cdot\,)$ is increasing, we have $v_n>w\geq\varphi(u_n)$. So $(u_n,v_n)$ belongs to $K$. But $(u_n,v_n)=F^{-1}(x_n,t)$ belongs to
+$F^{-1}(U)=U$, a contradiction.
+\end{proof}
+
+The passage from curves to domains uses the \emph{Jordan curve theorem}: the complement of a simple closed curve $\Gamma$ in the plane has
+exactly two connected components, one of them is bounded and the other one is unbounded, and $\Gamma$ is the frontier of each of them.
+
+\begin{theorem}[Birkhoff's theorem on invariant curves]\label{thm:birkhoff-invariant-curve-theorem}
+\uses{def:twist-lift-of-an-open-strip, def:monotone-twist-map, def:rotational-invariant-curve, def:invariant-graph,
+  def:measure-preserving-map, def:non-wandering-point, def:lipschitz-map}
+Let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$, and let $f$ be the homeomorphism of the
+annulus $\mathbb{T}_\ell\times J$ that it induces. Suppose that $f$ preserves a measure on the Borel sets of the annulus that is finite on
+compact sets and positive on nonempty open sets, or that every point of the annulus is non-wandering for $f$. Then the rotational invariant
+curves of $f$ are exactly the sets $p(\Gamma_\psi)$, where $\psi$ is an invariant graph of $F$. If $F$ is a monotone twist map, then every
+such function $\psi$ is Lipschitz.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:invariant-domains-of-twist-maps, prop:dynamics-on-an-invariant-graph, thm:invariant-graphs-are-lipschitz,
+  prop:null-homotopic-maps, thm:star-convex-contractible, prop:homotopy-operations, ex:quotient-covering-maps,
+  prop:covering-map-constructions, thm:path-lifting, thm:circle-topology, thm:circle-isomorphism, thm:locally-path-connected-components,
+  prop:connected-closure, prop:connected-unions, thm:extreme-values}
+\source{\cite[Theorem~63.4, p.~390]{Munkres2000}}
+If $\psi$ is an invariant graph, then $p(\Gamma_\psi)$ is a rotational invariant curve by
+Proposition~\ref{prop:dynamics-on-an-invariant-graph}(2), and $\psi$ is Lipschitz for a monotone twist map by
+Theorem~\ref{thm:invariant-graphs-are-lipschitz}. Let $C$ be a rotational invariant curve of $f$. Let $\lambda$ be a strictly increasing
+homeomorphism of $J$ onto $(0,\infty)$. The map
+\[
+\kappa(\pi_\ell(x),y)=\lambda(y)\,e^{2\pi ix/\ell}
+\]
+is a homeomorphism of the annulus $\mathbb{A}=\mathbb{T}_\ell\times J$ onto $\mathbb{C}\setminus\{0\}$. So $\Gamma=\kappa(C)$ is a simple
+closed curve in the plane. Let $W_0$ and $W_\infty$ be the bounded and the unbounded component of its complement.
+
+\emph{We have $0\in W_0$.} Suppose that $0\in W_\infty$. Let $k$ be a homeomorphism of $\mathbb{S}$ onto $C$, and let $s$ be the greatest
+value of $|\kappa(k(z))|$ for $z\in\mathbb{S}$. The set $W_\infty$ is open, connected, and unbounded. So it contains a path $\alpha$ from
+$0$ to a point $q$ with $|q|>s$. Then $(z,t)\mapsto\kappa(k(z))-\alpha(t)$ is a homotopy in $\mathbb{C}\setminus\{0\}$ from $\kappa\circ k$
+to the map $z\mapsto\kappa(k(z))-q$. The values of the latter lie in the open disc with the centre $-q$ and the radius $|q|$. This disc is
+convex and does not contain $0$, and so the map is null-homotopic in $\mathbb{C}\setminus\{0\}$
+(Theorem~\ref{thm:star-convex-contractible}(2)). Hence $k=\kappa^{-1}\circ(\kappa\circ k)$ is null-homotopic in $\mathbb{A}$, a
+contradiction.
+
+\emph{The two domains.} Let $A_-=\kappa^{-1}(W_0)$ and $A_+=\kappa^{-1}(W_\infty)$. Since $0\in W_0$ and $W_0\cup\Gamma$ is bounded, there
+are $c_0,c_1\in J$ such that $A_-$ contains all points of height less than $c_0$ and $A_+$ contains all points of height at least $c_1$.
+Every point of $A_-$ is joined in $A_-$ to a point of height less than $c_0$: take a path in $W_0$ to $0$, and stop it at a point close to
+$0$ before it reaches $0$. Every point of $A_+$ is joined in $A_+$ to a point of height greater than $c_1$, because $W_\infty$ is
+path-connected and unbounded. So $A_-$ and $A_+$ are connected, and they are the components of $\mathbb{A}\setminus C$. The homeomorphism
+$f$ takes $\mathbb{A}\setminus C$ onto itself. Since $F$ preserves the ends, $f$ maps some points of $A_-$ into $A_-$. So $f(A_-)=A_-$.
+
+Let $U=p^{-1}(A_-)$. The projection $p$ is a covering map (Example~\ref{ex:quotient-covering-maps}(1) and
+Proposition~\ref{prop:covering-map-constructions}(5)). So every point of $U$ is joined in $U$ to a point of height less than $c_0$, by the
+lift of a path in $A_-$ (Theorem~\ref{thm:path-lifting}(1)), and the points of height less than $c_0$ form a connected set. Hence $U$ is
+connected. In the same way $p^{-1}(A_+)$ is connected. By the Jordan curve theorem $C$ is contained in the closure of $A_+$. Since $p$ is
+open and continuous, $p^{-1}(C)$ is contained in the closure of $p^{-1}(A_+)$. So
+$(\mathbb{R}\times J)\setminus U=p^{-1}(C)\cup p^{-1}(A_+)$ is connected (Proposition~\ref{prop:connected-closure}). Moreover $U$ is open,
+$T(U)=U$, and $F(U)=U$, because $f(A_-)=A_-$. By Theorem~\ref{thm:invariant-domains-of-twist-maps} there is a continuous function $\varphi$
+with the period $\ell$ such that $U$ is the set of the points below the graph of $\varphi$. The frontier of $U$ in $\mathbb{R}\times J$ is
+the graph $\Gamma_\varphi$. Since $C$ is the frontier of $A_-$ in $\mathbb{A}$ and $p$ is open and continuous, $p^{-1}(C)$ is the frontier
+of $U$. So $C=p(\Gamma_\varphi)$, and $F(\Gamma_\varphi)=\Gamma_\varphi$, because $F(U)=U$.
+\end{proof}
+
+By Corollary~\ref{cor:invariant-measure-on-the-annulus} the theorem applies to every monotone twist map that is exact for a form $g\,dx$
+whose coefficient $g$ is of class $C^1$ and has a positive derivative $\partial_yg$ with the period $\ell$ in $x$. For these maps it gives a
+simple criterion for the absence of rotational invariant curves.
+
+\begin{example}[The standard map without rotational invariant curves]\label{ex:standard-map-without-invariant-curves}
+\uses{thm:birkhoff-invariant-curve-theorem, ex:shears-and-the-standard-map, ex:exact-twist-maps, ex:generating-function-of-the-standard-map,
+  cor:invariant-measure-on-the-annulus, prop:dynamics-on-an-invariant-graph, thm:derivative-monotone, thm:circle-dense-subgroups}
+Let $f_\varepsilon$ be the homeomorphism of the annulus $\mathbb{T}_1\times\mathbb{R}$ that is induced by the standard map
+$S_\varepsilon(x,y)=(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$.
+\begin{enumerate}
+\item For $\varepsilon=0$ the rotational invariant curves of $f_0$ are the circles $\mathbb{T}_1\times\{y\}$ with $y\in\mathbb{R}$. By
+  Theorem~\ref{thm:birkhoff-invariant-curve-theorem} they are given by the invariant graphs of $S_0$, because $S_0$ is exact for $y\,dx$
+  (Example~\ref{ex:exact-twist-maps}(2)) and $f_0$ preserves a measure as in the theorem
+  (Corollary~\ref{cor:invariant-measure-on-the-annulus}). The constant functions are invariant graphs. Let $\psi$ be an invariant graph, and
+  let $x\in\mathbb{R}$ and $y=\psi(x)$. The points $S_0^n(x,y)=(x+ny,y)$ lie on the graph. If $y$ is irrational, then the numbers $x+ny$ are
+  dense modulo $1$ (Theorem~\ref{thm:circle-dense-subgroups}(2)), and so $\psi$ is constant. If no value of $\psi$ is irrational, then
+  $\psi$ is constant as well, because its values form an interval.
+\item If $|\varepsilon|>\frac1\pi$, then $f_\varepsilon$ has no rotational invariant curve. Suppose that there is one. As in (1)
+  Theorem~\ref{thm:birkhoff-invariant-curve-theorem} applies to $S_\varepsilon$, and so $S_\varepsilon$ has an invariant graph $\psi$. Let
+  $G$ be the increasing homeomorphism of Proposition~\ref{prop:dynamics-on-an-invariant-graph}. For $x\in\mathbb{R}$ the numbers
+  $G^{-1}(x)$, $x$, and $G(x)$ are the first coordinates of three successive points of an orbit, and by
+  Example~\ref{ex:generating-function-of-the-standard-map}
+  \[
+  G(x)+G^{-1}(x)=2x+\varepsilon\sin(2\pi x).
+  \]
+  The left-hand side is strictly increasing in $x$. The derivative of the right-hand side is $2+2\pi\varepsilon\cos(2\pi x)$, and this is
+  negative at $x=0$ or at $x=\frac12$, because $\pi|\varepsilon|>1$. This is a contradiction.
+\item Let $c\neq0$. The homeomorphism of $\mathbb{T}_1\times\mathbb{R}$ that is induced by the monotone twist map $(x,y)\mapsto(x+y,y+c)$
+  preserves the area, and it has no rotational invariant curve, since it has no nonempty compact invariant set.
+\end{enumerate}
+\end{example}
+
+\history
+
+Birkhoff treated the curves of this page in Section 44 of a memoir in volume 43 of the \emph{Acta Mathematica} \cite{Birkhoff1920},
+according to the paper of 1932 that is described next \cite[p.~5]{Birkhoff1932Curves}. We have not seen the memoir. Herman refers to it for
+the Lipschitz condition, for the comparison of the rotation numbers of two curves, and for the theorem on invariant domains
+\cite[Chapter~I, Introduction, p.~3]{Herman1983}.
+
+The paper of 1932 considers one-to-one analytic transformations of a closed annulus onto itself that preserve areas and turn every radial
+direction to its left, except possibly on the two boundary circles. It proves that an invariant curve that divides the annulus into two
+parts and is not one of the boundary circles meets every radius exactly once, and so has an equation $r=f(\theta)$ with a continuous
+function $f$ of period $2\pi$ \cite[Sections~2 and~3, pp.~4--9]{Birkhoff1932Curves}. The word curve has a wide meaning there. It stands for
+a closed set that divides the plane into two simply connected domains such that each of its points is on the frontier of one of them
+\cite[p.~2]{Birkhoff1932Curves}. The proof looks at the points of the inner domain that are accessible from the inner circle along a radius,
+and then at the points that are accessible along curves which turn to one side only \cite[pp.~6--9]{Birkhoff1932Curves}. A second paper of
+the same year states for the neighbourhood of an invariant point of general stable type that the difference quotients of the function $f$
+are bounded, that of two invariant curves the outer one has the larger rotation number if the transformation turns the radial directions to
+the left, and that two different invariant curves can have the same rotation number only if it is rational
+\cite[p.~372]{Birkhoff1932Regions}.
+
+Herman's volume of 1983 begins with an account of this theory. It has the Lipschitz condition for the invariant graphs of diffeomorphisms of
+class $C^1$ that turn the vertical by an angle with a positive lower bound, without an invariant area
+\cite[Chapter~I, 2.2, pp.~7--9]{Herman1983}, and the comparison of the rotation numbers of two disjoint invariant graphs, with a strict
+inequality if one of them is irrational or if the diffeomorphism preserves Lebesgue measure
+\cite[Chapter~I, 2.4.1--2.4.4, pp.~10--11]{Herman1983}. The theorem on invariant domains is proved for diffeomorphisms of
+$\mathbb{T}\times[0,\infty)$ that preserve a Radon measure whose support is the whole annulus. The domain is supposed to be the interior of
+its closure \cite[Chapter~I, 3.1, p.~12]{Herman1983}. The theorem on curves in $\mathbb{T}\times\mathbb{R}$ is derived from it under a
+condition that allows one to change the diffeomorphism far below the curve \cite[Chapter~I, 4.2, p.~25]{Herman1983}.
+
+In an appendix to this chapter Fathi proves the theorem on invariant domains for homeomorphisms of $\mathbb{T}\times[0,\infty)$ that
+preserve the orientation and deviate the verticals, for a domain that consists of non-wandering points and is homeomorphic to
+$\mathbb{T}\times[0,\infty)$, with compact closure \cite[p.~41]{Fathi1983}. The proof of Theorem~\ref{thm:invariant-domains-of-twist-maps}
+is Fathi's, adapted to open strips. The decomposition of the domain in Lemma~\ref{lem:points-accessible-from-below} is the content of the
+first five lemmas there, and the two steps that exclude the pieces on the two sides, and the proof that $\varphi$ is continuous, are in the
+rest of the appendix \cite[pp.~42--46]{Fathi1983}. For the separation of the domain by a vertical segment Fathi refers to general facts on
+surfaces, and Herman to the theorem of Jordan and Schoenflies \cite[Chapter~I, 3.5.2, p.~18]{Herman1983}.
+
+Chenciner's report of 1985 states the theorem for monotone twist maps of $\mathbb{T}\times[0,1]$ and domains of non-wandering points, and
+adds that by Poincaré's recurrence theorem it applies to all invariant domains if the map preserves the area
+\cite[\S~2, Remark~2, p.~152]{Chenciner1985}. The report also has the short proof of the Lipschitz condition that is given here for
+Theorem~\ref{thm:invariant-graphs-are-lipschitz}. It is given there for sets on which the map preserves the order of the first coordinates,
+with references to Birkhoff and to Katok \cite[pp.~150--151]{Chenciner1985}. An equation for $\frac12(G+G^{-1})$ like the one in
+Example~\ref{ex:standard-map-without-invariant-curves}(2) is used there to estimate the Lipschitz constant for a map that is close to a
+shear \cite[p.~152]{Chenciner1985}. The Jordan curve theorem, which is quoted here without proof, is in the textbook of Munkres
+\cite[Theorem~63.4, p.~390]{Munkres2000}.
+
+% formalisation-note
+
+Rotational invariant curves are formalised in Tau Ceti, by the Tau Ceti contributors, in the file
+\nolinkurl{TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean}, with the notion of a Jordan curve from
+\nolinkurl{TauCeti/Topology/JordanCurve/Basic.lean}. This covers Definition~\ref{def:rotational-invariant-curve} and
+Propositions~\ref{prop:parametrisations-of-rotational-invariant-curves} and~\ref{prop:conjugation-of-rotational-invariant-curves}.
+
+Invariant graphs, their rotation numbers, and the Lipschitz condition are formalised in Tau Ceti for the billiard map of a strictly convex
+table, in the files \nolinkurl{RotationNumber.lean} and \nolinkurl{InvariantGraph/Lipschitz.lean} of the folder
+\nolinkurl{TauCeti/Dynamics/Billiard}. No formal proof of Birkhoff's theorem was found in Tau Ceti or in Mathlib.
