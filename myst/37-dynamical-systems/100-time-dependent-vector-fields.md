@@ -454,6 +454,9 @@ $P_s$, so $\eta(s)=\gamma(s)$, and $\eta=\gamma$.
    but $X(t,s)$ does not map it into itself if $t<s$.
 :::
 
+Existence and uniqueness of the integral curves hold also for log-Lipschitz fields, which satisfy a weaker condition
+({prf:ref}`thm-integral-curves-of-log-lipschitz-fields`).
+
 % history
 
 The history of the theorems on existence and uniqueness that are used here is on [](#sec-picard-lindelof). In 1882 Poincaré considers the

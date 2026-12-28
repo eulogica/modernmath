@@ -148,6 +148,9 @@ rest point.
 (3) The curve $s\mapsto x+su$ on $I$ has the derivative $u=v(x+su)$, so it is an integral curve of $v$ with the value $x$ at $0$.
 \end{proof}
 
+If the field is Lipschitz with the constant $K>0$, then the minimal period of a periodic orbit is at least $\frac6K$, and at least
+$\frac{2\pi}K$ if $E$ is a Hilbert space (Corollary~\ref{cor:periods-of-lipschitz-flows}).
+
 \subsection{Derivatives along orbits}\label{sec:lf-derivatives-along-orbits}
 
 The derivative of a differentiable function along the orbits of a Lipschitz field is its derivative in the direction of the field.
@@ -194,6 +197,9 @@ the derivatives at $t=0$ are equal, which are $Dg(x)v(x)$ and $w(g(x))$.
 
 (2) The field $cv$ is Lipschitz, and $\frac{d}{dt}\varphi_{ct}(x)=c\,v(\varphi_{ct}(x))$.
 \end{proof}
+
+Let two Lipschitz fields on $E$ be given, one of class $C^1$ and the other differentiable. Their flows commute if and only if the Lie
+bracket of the fields is zero (Theorem~\ref{thm:commuting-flows}).
 
 \begin{example}[Sharp constants, and fields that are not Lipschitz]\label{ex:flows-of-lipschitz-fields}
 \uses{thm:flow-of-a-lipschitz-field, prop:estimates-for-lipschitz-flows, prop:rest-points-and-agreeing-fields, def:generator-of-a-flow,

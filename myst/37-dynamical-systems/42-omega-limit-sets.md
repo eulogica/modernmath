@@ -427,6 +427,9 @@ are connected and every set of $\mathcal{F}$ contains one of them. So (1) and (3
 {prf:ref}`lem-translation-invariant-filters`(2).
 :::
 
+In a Hausdorff space the limit set of a point on a periodic orbit is this orbit, which is compact
+({prf:ref}`thm-compact-orbits-are-periodic`).
+
 If $X$ is a metric space with the metric $d$, then (3) implies that $d(\varphi_t(x),\omega(x))\to0$ as $t\to\infty$, because for every
 $\varepsilon>0$ the set of the points $y\in X$ with $d(y,\omega(x))<\varepsilon$ is an open set that contains $\omega(x)$.
 

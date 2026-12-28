@@ -447,6 +447,10 @@ $0<q\beta-p<\varepsilon$. There is $x$ with $G^q(x)=x+q\beta$. Then $F^q(x)\leq 
 The theorem holds for all maps in $\mathcal{M}$. The proof is different, because the lower bound of $G-F$ can be $0$, and it uses the
 semiconjugacy with a translation; see {prf:ref}`prop-strict-comparison-without-continuity`.
 
+The theorem compares the rotation numbers of two disjoint invariant graphs of a twist map
+({prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4)). If the map preserves an area, then the inequality is strict without the
+hypothesis on irrational numbers ({prf:ref}`thm-rotation-numbers-with-an-invariant-area`).
+
 Suppose that a constant $t$ is added to a continuous map $F$, and that $t$ grows. Then the translation number grows from $-\infty$ to
 $\infty$ without jumps. It passes through every irrational value without a stop, but it can stop for a while at a rational value.
 

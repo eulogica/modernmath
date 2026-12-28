@@ -319,7 +319,7 @@ $A_nf(x)\to\mathbb{E}(f\mid\mathcal{I}_T)(x)$, the theorem follows.
 :::
 
 If all the functions $g_j$ are equal to $f$, this is {prf:ref}`thm-birkhoff-ergodic-theorem`. For the convergence in $L^p$ no common bound
-is needed.
+is needed. The theorem is used in the proof of the Shannon–McMillan–Breiman theorem ([](#sec-shannon-mcmillan-breiman-theorem)).
 
 :::{prf:theorem} Maker's theorem in Lebesgue spaces
 :label: thm-maker-theorem-in-lebesgue-spaces
@@ -520,10 +520,12 @@ uniform distribution. Riesz reports that several authors proved this theorem abo
 polynomials and holds for all Riemann integrable functions (pp. 222–223 of {cite}`Riesz1944Ergodique`).
 
 Eisner and Farkas (p. 171 of {cite}`EisnerFarkas2025`) name a paper of Maker of 1940 {cite:p}`Maker1940` and one of Breiman of 1957
-{cite:p}`Breiman1957` as generalisations of Birkhoff's theorem to sequences of functions. We have not seen these two papers. Kułaga-Przymus
-and Lemańczyk state {prf:ref}`thm-maker-ergodic-theorem` under Maker's name for ergodic maps of a probability space and scalar functions
-with an integrable supremum, and call the ergodicity an extra assumption (Theorem 1.22 and the text before it of
-{cite}`KulagaPrzymusLemanczyk2023`). For ergodic maps, and under the same hypotheses on the functions, O'Brien credits
+{cite:p}`Breiman1957` as generalisations of Birkhoff's theorem to sequences of functions. We have not seen Maker's paper. Breiman's theorem
+says for an ergodic invertible map $T$ of a probability space that the averages $\frac1n\sum_{k=0}^{n-1}g_k\circ T^k$ converge almost
+everywhere to the integral of $g$ if $g_k\to g$ almost everywhere and $\sup_k|g_k|$ is integrable (Theorem 1, p. 810 of
+{cite}`Breiman1957`). Kułaga-Przymus and Lemańczyk state {prf:ref}`thm-maker-ergodic-theorem` under Maker's name for ergodic maps of a
+probability space and scalar functions with an integrable supremum, and call the ergodicity an extra assumption (Theorem 1.22 and the text
+before it of {cite}`KulagaPrzymusLemanczyk2023`). For ergodic maps, and under the same hypotheses on the functions, O'Brien credits
 {prf:ref}`prop-averages-of-a-sequence-of-functions` to Breiman (Theorem 1.1 of {cite}`OBrien2026`), in a preprint.
 
 % formalisation-note

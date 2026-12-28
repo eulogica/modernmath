@@ -133,7 +133,8 @@ $\rho(f)=\pi(\tau(F))$ of $\mathbb{T}$, where $F\in\mathcal{H}$ is a lift of $f$
 $\mathbb{T}$, that is, if $\tau(F)$ is a rational number, and *irrational* otherwise.
 :::
 
-The translation number of a lift of $f$ is also called the rotation number of the lift.
+The translation number of a lift of $f$ is also called the rotation number of the lift. An invariant curve of a twist map of an annulus has
+a rotation number as well, if it is a graph ({prf:ref}`def-rotation-number-of-an-invariant-graph`).
 
 :::{prf:proposition} Rules for rotation numbers
 :label: prop-rules-for-rotation-numbers

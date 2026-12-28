@@ -63,6 +63,8 @@ $f(x_{n+1})=f(x_n)+f'(x_n)h+h^2t=h^2t$ with some $t\in A$, so $f(x_{n+1})\in I^{
 Let also $f(b+h)=0$ with $h\in I$. Then $0=f(b+h)-f(b)=h(f'(b)+ht)$ with some $t\in A$. The second factor is congruent to $f'(a)$ modulo $I$, so it is invertible, and $h=0$.
 \end{proof}
 
+The sequence in the proof is Newton's iteration. It converges faster than the proof says: $x_{n+1}\equiv b$ modulo $I^{2^n}$ (Theorem~\ref{thm:newton-iteration-in-complete-rings}).
+
 \begin{definition}[Henselian local ring]\label{def:henselian-local-ring}
 \uses{def:local-ring, def:valuation-ring}
 \source{\cite[Definition~5.1]{AlonsoLombardiPerdry2008}; \cite[Theorem~4.1.3, pp.~87--88]{EnglerPrestel2005} and \cite[Chapter~II, Section~6, p.~152]{Neukirch1999} for equivalent conditions}

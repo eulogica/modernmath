@@ -87,6 +87,9 @@ under the constant map with the value $x_0$ is $\mathbb{R}$.
 a permutation, then $|T^{-1}(A)|=|A|$ for every $A\subseteq X$.
 :::
 
+The flow of a continuously differentiable Lipschitz vector field on a finite-dimensional space preserves the volume if and only if the
+divergence of the field is zero ({prf:ref}`thm-volume-under-evolution-maps`).
+
 :::{prf:proposition} Rules for nonsingular maps
 :label: prop-nonsingular-maps
 

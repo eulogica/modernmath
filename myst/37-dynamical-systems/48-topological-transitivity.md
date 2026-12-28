@@ -584,16 +584,18 @@ them belongs to the nonempty open set $\{y\in E:y_i=1\text{ for }0\leq i\leq k\}
 
 % history
 
-According to the notes in the book of Gottschalk and Hedlund, Birkhoff used the word transitive for the property of
-{prf:ref}`def-topologically-transitive-map` in 1920 (9.39, p. 80 of {cite}`GottschalkHedlund1955`). A footnote in Birkhoff's book of 1927
-says that the seventh chapter, from its fifth section on, is closely related to two of his earlier papers. One of them is the memoir on the
-transformations of surfaces in volume 43 of Acta Mathematica {cite:p}`Birkhoff1920`, of which it names Sections 54 to 57 (p. 189 of
-{cite}`Birkhoff1927`). We report this after the two books and have not seen the memoir. The chapter considers the flow of a system of
-differential equations with analytic right-hand sides on a closed manifold. A connected part of the set of its central motions is called
-transitive if every small neighbourhood in it sweeps out a dense subset of this part as the time increases. The book shows that this fails
-if and only if there is an invariant closed region that is only a part of it. In the transitive case it constructs a motion that comes
-arbitrarily near to all points in both directions of time, and says that the alpha-limit set and the omega-limit set of this motion consist
-of all points (Chapter VII, § 11, pp. 205–207 of {cite}`Birkhoff1927`). This is condition (c) of
+In his memoir of 1920 on the transformations of surfaces Birkhoff considers one-to-one analytic transformations $T$ of a closed analytic
+surface that preserve the orientation. He calls $T$ transitive if for any two points $P$ and $Q$ of the surface there are points $P'$ near
+$P$ and $Q'$ near $Q$ such that a power of $T$, with a positive or a negative exponent, takes $P'$ to $Q'$ (Section 54, p. 100, and Section
+61, p. 111 of {cite}`Birkhoff1920`). By {prf:ref}`lem-transitivity-by-two-sided-powers` this is the property of
+{prf:ref}`def-topologically-transitive-map` for these maps. The notes in the book of Gottschalk and Hedlund refer to it (9.39, p. 80 of
+{cite}`GottschalkHedlund1955`). A footnote in Birkhoff's book of 1927 says that the seventh chapter, from its fifth section on, is closely
+related to two of his earlier papers. One of them is this memoir, of which it names Sections 54 to 57 (p. 189 of {cite}`Birkhoff1927`). The
+chapter considers the flow of a system of differential equations with analytic right-hand sides on a closed manifold. A connected part of
+the set of its central motions is called transitive if every small neighbourhood in it sweeps out a dense subset of this part as the time
+increases. The book shows that this fails if and only if there is an invariant closed region that is only a part of it. In the transitive
+case it constructs a motion that comes arbitrarily near to all points in both directions of time, and says that the alpha-limit set and the
+omega-limit set of this motion consist of all points (Chapter VII, § 11, pp. 205–207 of {cite}`Birkhoff1927`). This is condition (c) of
 {prf:ref}`thm-dense-forward-orbits-of-flows`, for both directions. The construction chooses smaller and smaller neighbourhoods, whereas the
 proof of {prf:ref}`thm-points-with-dense-orbits` uses comeagre sets.
 

@@ -36,6 +36,8 @@ $n\geq1$. The *minimal period* $p_f(x)$ of $x$ is the least $n\geq1$ with
 $f^n(x)=x$ if $x\in\mathrm{Per}(f)$, and $0$ otherwise.
 :::
 
+For flows of the real line see {prf:ref}`def-periods-of-a-flow`; there the minimal period of a rest point is $0$.
+
 :::{prf:proposition}
 :label: prop-fixed-points
 
@@ -250,6 +252,12 @@ $f^{N!}$ is the identity by (2). If $f^{N!}=f^{N!-1}\circ f$ is the identity, th
 is injective.
 :::
 
+For the question which periodic points of a differentiable map persist if the map is changed slightly, see
+{prf:ref}`thm-persistence-of-periodic-points`.
+
+For the points that are not periodic, and for the images of the iterates of $f$, see {prf:ref}`thm-images-of-iterates-on-finite-sets` and
+{prf:ref}`thm-factorial-iterates-on-finite-sets`.
+
 :::{prf:proposition}
 :label: prop-action-period
 
@@ -293,7 +301,7 @@ volume of Poincaré's treatise on the three-body problem, of 1892, treats period
 a map of an annulus onto itself which preserves area and moves the two boundary circles in
 opposite directions has fixed points {cite:p}`Poincare1912`. Birkhoff proved it in the following
 year {cite:p}`Birkhoff1913`, and derived from it in 1927 that a ball on a convex billiard table
-has infinitely many periodic paths {cite:p}`Birkhoff1927Periodic`.
+has infinitely many periodic paths {cite:p}`Birkhoff1927Periodic`. Twist maps of an annulus are the subject of [](#sec-twist-maps).
 
 The periods that occur together were studied by Sharkovskii for continuous maps of the line. A
 paper of 1964 determines for which numbers $m$ and $n$ the existence of an orbit with $m$ points

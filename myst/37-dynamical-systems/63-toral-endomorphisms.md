@@ -699,6 +699,8 @@ We have $\det P=1$ and $\operatorname{tr}P=3$. The matrix with the rows $(1,-1)$
 {prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`.
 :::
 
+The directions that the cat map stretches and compresses are described in {prf:ref}`ex-hyperbolic-sets`(1).
+
 :::{prf:example} Toral endomorphisms
 :label: ex-toral-endomorphisms
 
