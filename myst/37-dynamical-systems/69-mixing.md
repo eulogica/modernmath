@@ -13,24 +13,25 @@ This page contains, as its main results, the theorems that mixing can be tested 
 ({prf:ref}`thm-mixing-on-a-generating-pi-system`) and on square integrable functions
 ({prf:ref}`thm-mixing-and-square-integrable-functions`); the theorem that for many filters it is enough to compare every set with its own
 preimages ({prf:ref}`thm-mixing-of-a-set-with-itself`), in particular for maps ({prf:ref}`cor-mixing-maps-and-single-sets`); the theorems
-that mixing actions are ergodic ({prf:ref}`thm-mixing-implies-ergodicity`) and that mixing passes to factors
+that an action that is mixing along a proper filter is ergodic ({prf:ref}`thm-mixing-implies-ergodicity`) and that mixing passes to factors
 ({prf:ref}`thm-factors-of-mixing-actions`) and to products ({prf:ref}`thm-products-of-mixing-actions`); the comparison of a group with its
-closed subgroups ({prf:ref}`thm-mixing-and-closed-subgroups`); the theorem that an equicontinuous action, for example an action by isometric
-maps, is mixing only for a point mass ({prf:ref}`thm-equicontinuous-actions-are-not-mixing`); the theorems that ergodic toral endomorphisms
-are mixing ({prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing`), and even mixing of every order
+closed subgroups ({prf:ref}`thm-mixing-and-closed-subgroups`); the theorem that an equicontinuous action on a separable metric space, for
+example an action by isometric maps, is mixing along a proper filter only if the measure is a point mass
+({prf:ref}`thm-equicontinuous-actions-are-not-mixing`); the theorems that the toral endomorphisms that are ergodic for the Haar measure are
+mixing ({prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing`), and even mixing of every order
 ({prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing-of-every-order`); and Ledrappier's example of an action of $\mathbb{Z}^2$ that is
 mixing, but not mixing of order $2$ ({prf:ref}`thm-ledrappier-example`).
 
 It also contains the definition of mixing ({prf:ref}`def-mixing-action`); the rules for a change of the filter
-({prf:ref}`prop-mixing-along-other-filters` and {prf:ref}`prop-mixing-in-both-directions`); the degenerate cases
-({prf:ref}`prop-mixing-and-measures-with-two-values`); two statements on limits of correlations, for sets
+({prf:ref}`prop-mixing-along-other-filters` and {prf:ref}`prop-mixing-in-both-directions`); the measures that have only the values $0$ and
+$1$ ({prf:ref}`prop-mixing-and-measures-with-two-values`); two statements on limits of correlations, for sets
 ({prf:ref}`lem-correlations-on-a-pi-system`) and for functions ({prf:ref}`prop-correlations-of-functions`); the ergodicity of the diagonal
-action on the square of the space ({prf:ref}`cor-diagonal-action-of-a-mixing-action`); the powers of a mixing map
-({prf:ref}`prop-powers-of-mixing-maps`); the images of open sets ({prf:ref}`prop-mixing-and-open-sets`); the definitions of mixing of higher
-order for maps ({prf:ref}`def-mixing-of-higher-order`) and for actions of topological groups
+action of a mixing action on the square of the space ({prf:ref}`cor-diagonal-action-of-a-mixing-action`); the powers of a mixing map
+({prf:ref}`prop-powers-of-mixing-maps`); the consequence of mixing for the images of open sets ({prf:ref}`prop-mixing-and-open-sets`); the
+definitions of mixing of higher order for maps ({prf:ref}`def-mixing-of-higher-order`) and for actions of topological groups
 ({prf:ref}`def-mixing-of-higher-order-for-actions`), with the orders $0$ and $1$ ({prf:ref}`prop-mixing-of-order-zero-and-one`), the
 implications between the orders ({prf:ref}`thm-lower-orders-of-mixing` and {prf:ref}`thm-lower-orders-of-mixing-for-actions`), the
-comparison of a bijective map with an action of $\mathbb{Z}$ ({prf:ref}`prop-higher-order-mixing-and-the-integers`), and factors
+comparison of a bijective map with an action of $\mathbb{Z}$ ({prf:ref}`prop-higher-order-mixing-and-the-integers`), and the factors
 ({prf:ref}`thm-factors-and-higher-order-mixing`); and examples ({prf:ref}`ex-mixing-and-nonmixing-maps`).
 
 **Conventions.** Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, almost invariant sets, and ergodic
@@ -70,11 +71,12 @@ $\mathbb{R}$, that is, for a flow $(\varphi_t)_{t\in\mathbb{R}}$, (3) says that 
 $|t|\to\infty$. If $G$ is compact, for example finite, then the filter in (3) contains the empty set, and every action of $G$ that preserves
 $\mu$ is mixing. So (3) is of interest only for groups that are not compact.
 
-For a finite measure $\mu$ the limits in (1), along a proper filter and for $A=B=X$, would give $\mu(X)=\mu(X)^2$. So a finite measure that
-is not $0$ is divided by $\mu(X)$ first. In (2) it is not necessary to assume that $T$ preserves $\mu$. If the limits exist as stated for a
-measurable map $T$, then $\mu(T^{-n}(B))\to\mu(B)$ for every $B\in\mathcal{A}$, as we see for $A=X$, and for the set $T^{-1}(B)$ this says
-that $\mu(T^{-n-1}(B))\to\mu(T^{-1}(B))$. Hence $\mu(T^{-1}(B))=\mu(B)$. A change of $A$ and $B$ by null sets does not change the numbers in
-the definition, and so the limits hold also for sets in the domain of the completion of $\mu$.
+The definition is for probability measures, because for a finite measure $\mu$ and a proper filter the limit in (1) for $A=B=X$ would give
+$\mu(X)=\mu(X)^2$. A finite measure that is not $0$ is divided by $\mu(X)$ first. In (2) it is not necessary to assume that $T$ preserves
+$\mu$. If the limits exist as stated for a measurable map $T$, then $\mu(T^{-n}(B))\to\mu(B)$ for every $B\in\mathcal{A}$, as we see for
+$A=X$, and for the set $T^{-1}(B)$ this says that $\mu(T^{-n-1}(B))\to\mu(T^{-1}(B))$. Hence $\mu(T^{-1}(B))=\mu(B)$. A change of $A$ and
+$B$ by null sets does not change the numbers in the definition, and so the limits hold also for sets in the domain of the completion of
+$\mu$.
 
 :::{prf:proposition} Finer filters and changes of the parameter
 :label: prop-mixing-along-other-filters
@@ -122,7 +124,7 @@ $$
 $$
 
 If the right-hand side tends to $\mu(B)\mu(A)$ as $r$ tends along $\mathcal{F}$, then the left-hand side tends to $\mu(A)\mu(B)$ as $s$
-tends along the filter of the sets of the inverses.
+tends along the filter of the sets of the inverses. The converse follows in the same way, since every element is the inverse of its inverse.
 
 (3) The map $T^{-1}$ preserves $\mu$ ({prf:ref}`prop-rules-for-measure-preserving-maps`(4)), and so $\mathbb{Z}$ acts by maps that preserve
 $\mu$. Let $\mathcal{F}$ be the filter of the subsets of $\mathbb{Z}$ that contain $\{n\in\mathbb{Z}:n\geq m\}$ for some $m$. It is the
@@ -134,7 +136,8 @@ $\mathcal{F}\cap\mathcal{G}$ is the cofinite filter on $\mathbb{Z}$, and so the 
 interval $(-\infty,-t']$ if and only if its complement is contained in a compact set.
 :::
 
-Mixing along a proper filter is a strong property, and some filters and some measures leave no room for it.
+If a proper filter contains a finite set, or if the measure has an atom, then an action can be mixing along the filter only in a trivial
+way.
 
 :::{prf:proposition} Measures with the values zero and one
 :label: prop-mixing-and-measures-with-two-values
@@ -165,15 +168,15 @@ Now let $A$ be an atom of $\mu$, and let $a=\mu(A)$. For every $s\in S$ the numb
 Since $a>0$, we have $a=1$. For $B\in\mathcal{A}$ it follows that $\mu(B)=\mu(A\cap B)\in\{0,1\}$.
 :::
 
-In particular a mixing map of a nonempty finite set, all of whose subsets are measurable, fixes a point that carries the whole measure. More
-generally, if $\mu$ is mixing along a proper filter and all points of $X$ can be separated by countably many measurable sets, then $\mu$ has
-no atoms, or it is a point mass ({prf:ref}`prop-atoms-of-measures`(3)).
+In particular, if a map of a finite set, all of whose subsets are measurable, is mixing for a probability measure, then it fixes a point
+that carries the whole measure. More generally let the points of $X$ be separated by countably many measurable sets. If an action is mixing
+for $\mu$ along a proper filter, then $\mu$ has no atoms, or it is a point mass ({prf:ref}`prop-atoms-of-measures`(3)).
 
 (sec-mi-criteria)=
 ## Criteria
 
-The numbers $\mu(A\cap s^{-1}(B))$ are called correlations of $A$ and $B$. They cannot be computed for arbitrary measurable sets, but often
-for the sets of a generating family. The next lemma shows that this is enough. It concerns the intersections of several preimages, since
+The numbers $\mu(A\cap s^{-1}(B))$ are called correlations of $A$ and $B$. They can seldom be computed for arbitrary measurable sets, but
+often for the sets of a generating family. The next lemma shows that this is enough. It is about intersections of several preimages, since
 these are needed for mixing of higher order.
 
 :::{prf:lemma} Limits of correlations on a generating family
@@ -231,15 +234,17 @@ and so the hypothesis holds for the sets in $\mathcal{C}\cup\{X\}$ as well. We a
 and $\Lambda=S$ to the identity map $T_{s,0}$ and to the map $T_{s,1}(x)=sx$.
 :::
 
-For example, for a map of an interval it is enough to consider intervals. Correlations can also be formed for functions. For $k=1$ the next
-proposition concerns pairs of functions in $L^2(\mu)$.
+For example, for a map of an interval it is enough to consider intervals.
+
+Correlations can be formed for functions as well: the product of the functions $f$ and $g\circ T$ takes the place of the intersection
+$A\cap T^{-1}(B)$, and the integral that of the measure. For $k=1$ the next proposition is about pairs of functions in $L^2(\mu)$.
 
 :::{prf:proposition} Limits of correlations of functions
 :label: prop-correlations-of-functions
 
 Let $(X,\mathcal{A},\mu)$ be a probability space, let $k\in\mathbb{N}$, let $\Lambda$ be a set with a filter $\mathcal{F}$, and for
-$\lambda\in\Lambda$ and $0\leq i\leq k$ let $T_{\lambda,i}\colon X\to X$ be a map that preserves $\mu$. Let $E_0,\dots,E_k$ be sets of
-functions whose linear combinations are dense in $L^{k+1}(\mu)$. The following are equivalent:
+$\lambda\in\Lambda$ and $0\leq i\leq k$ let $T_{\lambda,i}\colon X\to X$ be a map that preserves $\mu$. For $0\leq i\leq k$ let
+$E_i\subseteq L^{k+1}(\mu)$ be a set whose linear combinations are dense in $L^{k+1}(\mu)$. The following are equivalent:
 
 - (a) for all $A_0,\dots,A_k\in\mathcal{A}$ the numbers $\mu\big(\bigcap_iT_{\lambda,i}^{-1}(A_i)\big)$ have the limit $\prod_i\mu(A_i)$
   along $\mathcal{F}$;
@@ -261,9 +266,9 @@ Since $\mu$ is a probability measure, $\big|\prod_i\int f_i\,d\mu\big|\leq\prod_
 
 Clearly (b) implies (c). Let (c) hold, let $0\leq j\leq k$, and suppose that the limits are right whenever $f_i\in L^p(\mu)$ for $i<j$ and
 $f_i\in E_i$ for $i\geq j$. Fix the functions $f_i$ with $i\neq j$, and let $V$ be the set of all $f_j\in L^p(\mu)$ for which the limit is
-right. It is a linear subspace that contains $E_j$. It is closed: if $f_j$ is replaced by a function $g$, then the integrals for all
-$\lambda$ and the product of the integrals change by at most $\|f_j-g\|_p\prod_{i\neq j}\|f_i\|_p$. So $V=L^p(\mu)$, and after $k+1$ steps
-we obtain (b).
+right. It is a linear subspace that contains $E_j$. It is closed, because the integrals for all $\lambda$ and the product of the integrals
+change by at most $\|f_j-g\|_p\prod_{i\neq j}\|f_i\|_p$ if $f_j$ is replaced by a function $g$. So $V=L^p(\mu)$, and after $k+1$ steps we
+obtain (b).
 
 For $f_i=1_{A_i}$ the condition in (b) is the one in (a), since the product of the functions $1_{A_i}\circ T_{\lambda,i}$ is the indicator
 function of $\bigcap_iT_{\lambda,i}^{-1}(A_i)$. So (b) implies (a), and (a) implies (c) for the sets $E_i=\{1_A:A\in\mathcal{A}\}$, whose
@@ -292,8 +297,8 @@ and $E_1$ are sets whose linear combinations are dense in $L^2(\mu)$. If $U_s$ i
 theorem says that the action is mixing along $\mathcal{F}$ if and only if $U_sg$ converges weakly in $L^2(\mu)$ along $\mathcal{F}$ to the
 constant function $\int g\,d\mu$, for every $g\in L^2(\mu)$.
 
-By definition one has to consider all pairs of sets. The pairs $A=B$ are enough if the filter is compatible with the multiplication of the
-semigroup in the following sense.
+The definition of mixing is about all pairs of sets. The pairs with $A=B$ are enough if the filter is compatible with the multiplication of
+the semigroup in the following sense.
 
 :::{prf:theorem} Mixing of a set with itself
 :label: thm-mixing-of-a-set-with-itself
@@ -359,7 +364,7 @@ ergodic by {prf:ref}`prop-criteria-for-ergodic-actions`(3).
 
 In particular a mixing map is ergodic ({prf:ref}`thm-ergodic-maps-as-actions`), and so is a mixing action of a topological group that is not
 compact, for example of an infinite discrete group. For a compact group this is false, since all its actions that preserve a probability
-measure are mixing in the sense of {prf:ref}`def-mixing-action`(3).
+measure, even the trivial ones, are mixing in the sense of {prf:ref}`def-mixing-action`(3).
 
 :::{prf:theorem} Factors of mixing actions
 :label: thm-factors-of-mixing-actions
@@ -409,7 +414,7 @@ and this has the limit $\mu(A)\mu(A')\nu(B)\nu(B')$ along $\mathcal{F}$. So the 
 By induction the same holds for finitely many actions. Conversely, if the action on the product is mixing along $\mathcal{F}$, then so are
 the two actions, by {prf:ref}`thm-factors-of-mixing-actions` for the projections. For ergodicity there is no such theorem: if $T$ is a
 rotation of the circle $\mathbb{R}/\mathbb{Z}$ by an element of infinite order, then $T$ is ergodic, but $T\times T$ is not, because the
-difference of the two coordinates is an invariant function.
+difference of the two coordinates is an invariant function that is not constant almost everywhere.
 
 :::{prf:corollary} The diagonal action of a mixing action
 :label: cor-diagonal-action-of-a-mixing-action
@@ -422,8 +427,8 @@ filter. Then the action $s(x,y)=(sx,sy)$ of $S$ on $X\times X$ is ergodic for $\
 This follows from {prf:ref}`thm-products-of-mixing-actions` and {prf:ref}`thm-mixing-implies-ergodicity`.
 :::
 
-An action with the property in the corollary is called weakly mixing. So mixing along a proper filter implies weak mixing, and weak mixing
-implies ergodicity, by {prf:ref}`prop-factors-of-ergodic-actions`(1) for a projection.
+An action whose diagonal action on $X\times X$ is ergodic for $\mu\otimes\mu$ is called weakly mixing. So mixing along a proper filter
+implies weak mixing, and weak mixing implies ergodicity, by {prf:ref}`prop-factors-of-ergodic-actions`(1) for a projection.
 
 (sec-mi-subgroups)=
 ## Powers, subgroups, and equicontinuous actions
@@ -448,8 +453,8 @@ $$
 This holds for each of the finitely many remainders $r$, and so $\mu(A\cap T^{-n}(B))\to\mu(A)\mu(B)$ as $n\to\infty$.
 :::
 
-In particular all powers $T^k$ with $k\geq1$ of a mixing map are ergodic. The analogous statement for groups compares a group with its
-subgroups.
+In particular all powers $T^k$ with $k\geq1$ of a mixing map are ergodic. The powers of a bijective map form an action of $\mathbb{Z}$, and
+those of $T^k$ belong to the subgroup $k\mathbb{Z}$. For a topological group and its closed subgroups there is a similar statement.
 
 :::{prf:theorem} Mixing and closed subgroups
 :label: thm-mixing-and-closed-subgroups
@@ -490,7 +495,8 @@ in (2) holds, then the flow is mixing if and only if the map $\varphi_t$ is mixi
 continuous actions on Hausdorff spaces and inner regular measures the first hypothesis in (2) is satisfied by
 {prf:ref}`lem-continuity-of-preimages-in-measure`.
 
-A mixing action spreads small sets over the whole space. So its maps cannot be equicontinuous, unless the measure is a point mass.
+A mixing action spreads the points of a small set over the whole space. The maps of an equicontinuous family do not do this, since they take
+nearby points to nearby points.
 
 :::{prf:theorem} Equicontinuous actions are not mixing
 :label: thm-equicontinuous-actions-are-not-mixing
@@ -537,8 +543,9 @@ We have $\mu(U)\mu(V)>0$. So the set of the elements $s$ with $\mu(U\cap s^{-1}(
 $U\cap s^{-1}(V)$ is not empty. For a map $T$ we take $S=\mathbb{N}$ and the cofinite filter.
 :::
 
-A map with the last property is called topologically mixing. This property does not mention a measure, and it does not imply that a given
-strictly positive invariant measure is mixing, or even ergodic ({prf:ref}`ex-mixing-and-nonmixing-maps`(4)).
+A map with the last property is called topologically mixing ({prf:ref}`def-topological-mixing`). This property does not involve a measure. A
+topologically mixing map can have a strictly positive invariant probability measure for which it is not mixing, and not even ergodic
+({prf:ref}`ex-mixing-and-nonmixing-maps`(4)).
 
 (sec-mi-higher-order)=
 ## Mixing of higher order
@@ -562,7 +569,9 @@ $n_{i+1}-n_i\geq N$ for $1\leq i<k$. It is mixing of *every order* if it is mixi
 :::
 
 Here $k$ is the number of the gaps between the times $0,n_1,\dots,n_k$, and there are $k+1$ sets. Mixing of order $k$ is also called
-$(k+1)$-fold mixing, after the number of the sets, or $k$-fold mixing, after the number of the gaps.
+$k$-fold mixing, after the number of the gaps, or $(k+1)$-fold mixing, after the number of the sets.
+
+For a group the times are replaced by elements of the group, and the gaps between them by the quotients of two elements.
 
 :::{prf:definition} Mixing of higher order for actions of groups
 :label: def-mixing-of-higher-order-for-actions
@@ -579,9 +588,11 @@ for all $g_0,\dots,g_k\in G$ with $g_ig_j^{-1}\notin K$ for all $i\neq j$. It is
 $k\in\mathbb{N}$.
 :::
 
-If $h$ is an element of $G$, then $\bigcap_i(g_ih)^{-1}(A_i)$ is the preimage of $\bigcap_ig_i^{-1}(A_i)$ under $h$ and has the same
-measure. So the condition can only involve the elements $g_ig_j^{-1}$, which do not change if all $g_i$ are multiplied by $h$ from the
-right. For $k=0$ there is no condition on $g_0$, and every action that preserves $\mu$ is mixing of order $0$. Since
+The condition is about the elements $g_ig_j^{-1}$ for the following reason. If $h$ is an element of $G$, then $\bigcap_i(g_ih)^{-1}(A_i)$ is
+the preimage of $\bigcap_ig_i^{-1}(A_i)$ under $h$ and has the same measure, and the elements $g_ig_j^{-1}$ do not change if all $g_i$ are
+multiplied by $h$ from the right.
+
+For $k=0$ there is no condition on $g_0$, and every action that preserves $\mu$ is mixing of order $0$. Since
 $\mu(g_0^{-1}(A_0)\cap g_1^{-1}(A_1))=\mu(A_0\cap(g_1g_0^{-1})^{-1}(A_1))$, an action is mixing of order $1$ if and only if it is mixing;
 for if $K$ is compact, then so is the set of the elements $c$ with $c\in K$ or $c^{-1}\in K$. If $G$ is compact, then every action that
 preserves $\mu$ is mixing of every order, because no elements satisfy the condition for $K=G$ and $k\geq1$.
@@ -690,7 +701,8 @@ the analogous question has a negative answer ({prf:ref}`thm-ledrappier-example`)
 Let $d\in\mathbb{N}$, let $A\in M_d(\mathbb{Z})$ be a square matrix with integer entries, and let $T_A$ be the toral endomorphism of $A$,
 the map $x+\mathbb{Z}^d\mapsto Ax+\mathbb{Z}^d$ of the torus $\mathbb{T}^d=\mathbb{R}^d/\mathbb{Z}^d$ ({prf:ref}`def-toral-endomorphism`).
 It is ergodic for the Haar measure $\lambda$ if and only if $\det A\neq0$ and no eigenvalue of $A$ is a root of unity
-({prf:ref}`thm-ergodic-toral-endomorphisms`). In this case it is mixing.
+({prf:ref}`thm-ergodic-toral-endomorphisms`). In this case it is mixing, because then every nontrivial character of the torus runs through
+infinitely many characters.
 
 :::{prf:theorem} Ergodic toral endomorphisms are mixing
 :label: thm-ergodic-toral-endomorphisms-are-mixing
@@ -707,15 +719,17 @@ $$
 \int e_m\,(e_n\circ T^j)\,d\lambda\to\int e_m\,d\lambda\int e_n\,d\lambda\qquad\text{as }j\to\infty
 $$
 
-for all $m,n\in\mathbb{Z}^d$. By {prf:ref}`prop-rules-for-the-characters-of-the-torus` the product on the left is the character
-$e_{m+B^jn}$, and the integral of a character $e_l$ is $1$ if $l=0$ and $0$ otherwise. If $n=0$, then both sides are $\int e_m\,d\lambda$
-for all $j$. If $n\neq0$, then the right-hand side is $0$, and the set $\{B^jn:j\in\mathbb{N}\}$ is infinite by
-{prf:ref}`thm-ergodicity-and-orbits-of-characters`. So the points $B^jn$ with $j\in\mathbb{N}$ are pairwise different, and $B^jn=-m$ for at
-most one $j$. Hence the left-hand side is $0$ for all large $j$.
+for all $m,n\in\mathbb{Z}^d$. By {prf:ref}`prop-rules-for-the-characters-of-the-torus` and
+{prf:ref}`prop-characters-and-homomorphisms-of-tori` the product on the left is the character $e_{m+B^jn}$, and the integral of a character
+$e_l$ is $1$ if $l=0$ and $0$ otherwise. If $n=0$, then both sides are $\int e_m\,d\lambda$ for all $j$. If $n\neq0$, then the right-hand
+side is $0$, and the set $\{B^jn:j\in\mathbb{N}\}$ is infinite by {prf:ref}`thm-ergodicity-and-orbits-of-characters`. So the points $B^jn$
+with $j\in\mathbb{N}$ are pairwise different, and $B^jn=-m$ for at most one $j$. Hence the left-hand side is $0$ for all large $j$.
 :::
 
-For the maps $u\mapsto nu$ of the circle this shows that they are mixing if $|n|\geq2$. For mixing of higher order one has to exclude longer
-relations between the characters. This is possible, because some coordinates grow at an exponential rate.
+In particular the maps $u\mapsto nu$ of the circle with $|n|\geq2$ are mixing. For $n=2$, the doubling map, this can also be seen from the
+binary expansion ({prf:ref}`cor-doubling-map-and-bernoulli-shift` and {prf:ref}`thm-bernoulli-shifts-are-mixing`). For mixing of higher
+order one has to exclude longer relations between the characters. This is possible, because some coordinates of the vectors
+$(A^{\mathsf T})^jn$ grow at an exponential rate.
 
 :::{prf:theorem} Ergodic toral endomorphisms are mixing of every order
 :label: thm-ergodic-toral-endomorphisms-are-mixing-of-every-order
@@ -726,13 +740,14 @@ Every toral endomorphism that is ergodic for the Haar measure is mixing of every
 :::{prf:proof}
 Let $T=T_A$ be ergodic, let $B=A^{\mathsf T}$, and let $k\geq1$; every map that preserves $\lambda$ is mixing of order $0$. The linear
 combinations of the characters $e_n$ form a subalgebra of the space of the continuous functions on $\mathbb{T}^d$ that contains the
-constants and the complex conjugates of its elements and separates the points. So it is dense for the supremum norm
-({prf:ref}`thm-stone-weierstrass-complex`). The torus is compact and metrizable ({prf:ref}`prop-properties-of-the-torus`), and $\lambda$ is
-strictly positive ({prf:ref}`prop-haar-measure-properties`(1)). So the linear combinations of the characters are dense in $L^{k+1}(\lambda)$
-({prf:ref}`thm-density-continuous-functions`(1) and (3) and {prf:ref}`prop-continuous-functions-lebesgue-spaces`(1)). By
-{prf:ref}`prop-correlations-of-functions`, for the set of the sequences $(n_1,\dots,n_k)$ with the filter that is generated by the
-conditions $n_1\geq N$ and $n_{i+1}-n_i\geq N$, it is enough to consider characters. Let $m_0,\dots,m_k\in\mathbb{Z}^d$, and let $n_0=0$. By
-{prf:ref}`prop-rules-for-the-characters-of-the-torus` we have
+constants and the complex conjugates of its elements. It separates the points, since the characters of the unit vectors of $\mathbb{Z}^d$
+determine the coordinates of a point. So it is dense for the supremum norm ({prf:ref}`thm-stone-weierstrass-complex`). The torus is compact
+and metrizable ({prf:ref}`prop-properties-of-the-torus`), and $\lambda$ is strictly positive ({prf:ref}`prop-haar-measure-properties`(1)).
+So the linear combinations of the characters are dense in $L^{k+1}(\lambda)$ ({prf:ref}`thm-density-continuous-functions`(1) and (3) and
+{prf:ref}`prop-continuous-functions-lebesgue-spaces`(1)). By {prf:ref}`prop-correlations-of-functions`, for the set of the sequences
+$(n_1,\dots,n_k)$ with the filter that is generated by the conditions $n_1\geq N$ and $n_{i+1}-n_i\geq N$, it is enough to consider
+characters. Let $m_0,\dots,m_k\in\mathbb{Z}^d$, and let $n_0=0$. By {prf:ref}`prop-rules-for-the-characters-of-the-torus` and
+{prf:ref}`prop-characters-and-homomorphisms-of-tori` we have
 
 $$
 \int\prod_{i=0}^k(e_{m_i}\circ T^{n_i})\,d\lambda=\int e_l\,d\lambda\qquad\text{with}\qquad l=\sum_{i=0}^kB^{n_i}m_i,
@@ -768,9 +783,10 @@ if the gaps are large enough.
 (sec-mi-ledrappier)=
 ## Mixing without mixing of order two
 
-The next theorem concerns the families of zeros and ones on the lattice $\mathbb{Z}^2$ such that among the three numbers at the points
-$(a,b)$, $(a+1,b)$, and $(a,b+1)$ there is always an even number of ones. Let $\mathbb{F}_2=\{0,1\}$ be the field with two elements, with
-the discrete topology. The product $\mathbb{F}_2^{\mathbb{Z}^2}$ is a compact group.
+An action of $\mathbb{Z}^2$ can be mixing without being mixing of order $2$. The example is the set of the families of zeros and ones on the
+lattice $\mathbb{Z}^2$ such that among the three numbers at the points $(a,b)$, $(a+1,b)$, and $(a,b+1)$ there is always an even number of
+ones. Let $\mathbb{F}_2=\{0,1\}$ be the field with two elements, with the discrete topology. The product $\mathbb{F}_2^{\mathbb{Z}^2}$ is a
+compact group.
 
 :::{prf:theorem} Ledrappier's example
 :label: thm-ledrappier-example
@@ -781,7 +797,7 @@ $$
 X=\big\{x\in\mathbb{F}_2^{\mathbb{Z}^2}:x_{a,b}+x_{a+1,b}+x_{a,b+1}=0\text{ for all }(a,b)\in\mathbb{Z}^2\big\},
 $$
 
-let $\mu$ be its Haar measure with $\mu(X)=1$, and let $\mathbb{Z}^2$ act on $X$ by the shifts $(wx)_v=x_{v+w}$ for $v,w\in\mathbb{Z}^2$.
+let $\mu$ be its Haar measure with $\mu(X)=1$, and let $\mathbb{Z}^2$ act on $X$ by the shifts $(wx)_p=x_{p+w}$ for $p,w\in\mathbb{Z}^2$.
 This action preserves $\mu$. It is mixing, but it is not mixing of order $2$.
 :::
 
@@ -846,8 +862,8 @@ By {prf:ref}`thm-lower-orders-of-mixing-for-actions` the action in this example 
 :label: ex-mixing-and-nonmixing-maps
 
 1. Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space, and let $T^k$ be the identity map for some $k\geq1$. Then $T$ is
-   mixing if and only if $\mu(A)\in\{0,1\}$ for every measurable set $A$. In particular the exchange of the two points of a space with the
-   uniform measure is ergodic, but not mixing.
+   mixing if and only if $\mu(A)\in\{0,1\}$ for every measurable set $A$. In particular the exchange of the two elements of a set with two
+   elements is ergodic for the uniform measure, but not mixing.
 1. Let $\lambda$ be the Haar measure of $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$. No rotation $u\mapsto u+\alpha$ of
    $\mathbb{T}$ is mixing for $\lambda$, although the rotations by elements $\alpha$ of infinite order are ergodic.
 1. For $n\in\mathbb{Z}$ with $|n|\geq2$ and $b\in\mathbb{T}$ the map $u\mapsto nu+b$ of $\mathbb{T}$ is mixing of every order for $\lambda$.
@@ -879,47 +895,57 @@ of the set of the invariant probability measures, and it is not ergodic by {prf:
 {prf:ref}`thm-mixing-implies-ergodicity` it is not mixing.
 :::
 
+That the shift in (4) and the maps $u\mapsto nu$ in (3) are topologically mixing is shown in {prf:ref}`ex-topologically-mixing-maps` without
+a measure.
+
 % history
 
-A paper of Hopf of 1932 treats the condition, for a flow $(\varphi_t)$ that preserves a finite measure $m$ on a space $\Omega$, that the
-integral of $f(\varphi_t(x))\,g(x)$ tends to $\int f\,dm\int g\,dm/m(\Omega)$ as $|t|\to\infty$, for all square integrable functions $f$ and
-$g$. It goes back there to a problem of Poincaré, and it is explained by a coloured part of a liquid that is finally spread uniformly over
-the whole (p. 205 of {cite}`Hopf1932Transitivity`). Hopf remarks that the flows on the torus with constant velocity do not have this
-property, even if they are metrically transitive, that is, ergodic, and that the property implies that $\varphi_t$ is metrically transitive
-for every $t\neq0$. He could not decide whether the converse holds (p. 206 of {cite}`Hopf1932Transitivity`). In the same year Koopman and
-von Neumann proved, for flows without angle variables, that is, without nonconstant eigenfunctions, that $m(\varphi_t(M)\cap N)$ tends to
+Hopf considered in 1932 a flow $(\varphi_t)$ that preserves a finite measure $m$ on a space $\Omega$, and the condition that the integral of
+$f(\varphi_t(x))\,g(x)$ tends to $\int f\,dm\int g\,dm/m(\Omega)$ as $|t|\to\infty$ for all square integrable functions $f$ and $g$. He
+relates it to a problem of Poincaré on the mixing of liquids: if a part of a liquid in a vessel is coloured, then in general the colour is
+after a long time distributed nearly uniformly (p. 205 of {cite}`Hopf1932Transitivity`). The linear flows on the two-dimensional torus with
+an irrational quotient of the two velocities do not satisfy the condition, although they are metrically transitive, that is, ergodic; Hopf
+credits this remark to Poincaré. The condition implies that all maps $\varphi_t$ with $t\neq0$ are metrically transitive. Hopf could not
+decide whether the converse holds. He proved that these maps are all metrically transitive if and only if the condition holds in the mean,
+that is, if the absolute value of the difference between the integral and its expected limit has a mean over the times from $0$ to $T$ that
+tends to $0$ as $|T|\to\infty$ (Theorem 1 and the text before it, p. 206 of {cite}`Hopf1932Transitivity`). In the same year Koopman and von
+Neumann proved, for flows without angle variables, that is, without nonconstant eigenfunctions, that $m(\varphi_t(M)\cap N)$ tends to
 $m(M)\,m(N)/m(\Omega)$ if $t$ tends to infinity outside a set of times of density zero (Theorem I, p. 256 of {cite}`KoopmanVonNeumann1932`).
-This is the property that is now called weak mixing.
+For a map that preserves the measure of a probability space with a countable basis, the analogous property is equivalent to weak mixing
+(Theorem 1.22, p. 45 of {cite}`Walters1982`).
 
 Halmos's lectures of 1956 define mixing for bijective maps that preserve a measure of total mass $1$, prove the equivalence with the
 convergence of the integrals for pairs of functions in $L^2$, and show that the rotations of the circle are not mixing (pp. 36–37 of
 {cite}`Halmos1956`). They also prove that the ergodic automorphisms of compact abelian groups are mixing (pp. 53–54 of {cite}`Halmos1956`).
-Walters has these results for maps that need not be bijective. A theorem of his book says that ergodicity and the two kinds of mixing can be
-tested on a semi-algebra that generates the $\sigma$-algebra (Theorem 1.17, p. 41 of {cite}`Walters1982`), and another one that it is enough
-to consider the integrals with $f=g$ (Theorem 1.23, pp. 45–46 of {cite}`Walters1982`). By a third one ergodicity and mixing are equivalent
-for the endomorphisms of every compact group; the proof is given for abelian groups (Theorem 1.28, p. 50 of {cite}`Walters1982`). The
-criterion with single sets of {prf:ref}`cor-mixing-maps-and-single-sets` is in the book of Eisner, Farkas, Haase, and Nagel (Theorem 9.4, p.
-164 of {cite}`EisnerFarkasHaaseNagel2015`).
+Walters's book has these results for maps that need not be bijective. It shows that ergodicity and the two kinds of mixing can be tested on
+a semi-algebra that generates the $\sigma$-algebra (Theorem 1.17, p. 41 of {cite}`Walters1982`), and that it is enough to consider the
+integrals with $f=g$ (Theorem 1.23, pp. 45–46 of {cite}`Walters1982`). For the endomorphisms of a compact group ergodicity and mixing are
+equivalent; the proof is given for abelian groups (Theorem 1.28, p. 50 of {cite}`Walters1982`). The criterion with single sets of
+{prf:ref}`cor-mixing-maps-and-single-sets` is in the book of Eisner, Farkas, Haase, and Nagel (Theorem 9.4, p. 164 of
+{cite}`EisnerFarkasHaaseNagel2015`).
 
-For groups, Kerr and Li define mixing for countable infinite groups by the condition that $\mu(sA\cap B)-\mu(A)\mu(B)$ vanishes at infinity
-on the group, and prove that this is a property of the unitary representation on the orthogonal complement of the constant functions
-(Definition 2.11 and Proposition 2.14, pp. 26–27 of {cite}`KerrLi2016`). Bergelson and Rosenblatt call a continuous unitary representation
-of a $\sigma$-compact locally compact group strongly mixing if its coefficient functions vanish at infinity (Definition 1.1, p. 66 of
-{cite}`BergelsonRosenblatt1988`). For the representation on the orthogonal complement of the constant functions this corresponds to
-{prf:ref}`def-mixing-action`(3).
+For groups the notion was also studied by means of unitary representations. Bergelson and Rosenblatt call a continuous unitary
+representation of a $\sigma$-compact locally compact group on a separable Hilbert space of infinite dimension strongly mixing if its
+coefficient functions vanish at infinity (Definition 1.1, p. 66 of {cite}`BergelsonRosenblatt1988`). Kerr and Li define mixing for the
+actions of countable infinite groups by the condition that $\mu(sA\cap B)-\mu(A)\mu(B)$ vanishes at infinity on the group for all measurable
+sets $A$ and $B$. They prove that it is equivalent to the same condition on the coefficient functions of the unitary representation on the
+orthogonal complement of the constant functions (Definitions 2.11 and 2.12 and Proposition 2.14, pp. 26–27 of {cite}`KerrLi2016`).
 
-Mixing of higher order was introduced by Rokhlin in 1949. His paper proves that every ergodic endomorphism of a compact commutative group
-onto itself is mixing of all orders (p. 334 of {cite}`Rokhlin1949`). A list of unsolved problems in Halmos's lectures reports the
-definition, with $k+1$ sets for the order $k$, and asks whether every mixing map is mixing of order $2$ (no. 10, pp. 98–99 of
-{cite}`Halmos1956`). According to a survey by de la Rue this question is Rokhlin's own. The survey adds that Rokhlin numbers the orders as
-it is done here, while most authors count the sets, so that the usual mixing property is called twofold mixing (p. 162 of
-{cite}`delaRue2023`). For actions of $\mathbb{Z}^2$ the question was answered by Ledrappier in 1978 with the example of
-{prf:ref}`thm-ledrappier-example`. His paper was not seen here; the example, with a proof, is in a paper of de la Rue (Section 1.2 of
-{cite}`delaRue2006`). For a single map the question is called open in a survey of 2024 (pp. 1–2 of {cite}`Ryzhikov2024`). A preprint of
-OpenAI of September 2026 states that the answer is positive: every bijective mixing map with a measurable inverse, on every probability
-space, is mixing of every order (Theorem 1.1, p. 2 of {cite}`OpenAI2026Rokhlin`), and the same holds for the maps that are not bijective
-(Corollary 8.1, p. 38 of {cite}`OpenAI2026Rokhlin`). {prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing-of-every-order` does not depend on
-it.
+Mixing of higher order was introduced by Rokhlin in 1949, in the search for invariants that distinguish maps with the same spectrum (p. 1 of
+{cite}`Ryzhikov2024`). His paper proves that every ergodic endomorphism of a compact commutative group onto itself is mixing of all orders
+(p. 334 of {cite}`Rokhlin1949`). A list of unsolved problems in Halmos's lectures repeats the definition, with $k+1$ sets for the order $k$,
+and asks whether every mixing map is mixing of order $2$; the maps are bijective there (no. 10, pp. 98–99 of {cite}`Halmos1956`). According
+to a survey by de la Rue the question is Rokhlin's own. The survey adds that Rokhlin numbers the orders as it is done here, while most
+authors count the sets, so that they call the usual mixing property twofold mixing (p. 162 of {cite}`delaRue2023`). For actions of
+$\mathbb{Z}^2$ the answer is negative. Ledrappier found the example of {prf:ref}`thm-ledrappier-example` in 1978 {cite:p}`Ledrappier1978`.
+We have not seen this paper; the example is described, with the sketch of a proof, in a paper of de la Rue (Section 1.2 of
+{cite}`delaRue2006`).
+
+For a single map the question is called open in the survey of de la Rue, which appeared in 2023 (p. 162 of {cite}`delaRue2023`), and in one
+by Ryzhikov of 2024 (p. 1 of {cite}`Ryzhikov2024`). A preprint of OpenAI of September 2026 claims that the answer is positive: every
+bijective mixing map with a measurable inverse, on every probability space, is mixing of every order (Theorem 1.1, p. 2 of
+{cite}`OpenAI2026Rokhlin`), and so is every mixing map that is not bijective (Corollary 8.1, p. 38 of {cite}`OpenAI2026Rokhlin`). The
+preprint has not been refereed, its proof was not checked for this page, and nothing on this page depends on it.
 
 % formalisation-note
 
