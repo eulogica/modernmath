@@ -219,6 +219,8 @@ The morphisms $f\times1_Y$ and $1_B\times g$ are monomorphisms. A morphism to $B
 pullback of these two morphisms. Now the first part of {prf:ref}`thm-adhesive-unions` applies.
 :::
 
+This morphism is the pushout-product of $f$ and $g$ for the functor of products. {prf:ref}`def-pushout-product` introduces pushout-products for other functors of two variables.
+
 :::{prf:proposition} Adhesive and extensive categories
 :label: prop-adhesive-extensive
 
