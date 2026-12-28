@@ -428,7 +428,7 @@ isomorphic modulo null sets, for the probability measures $\mu_1(A_1)^{-1}(\mu_1
 :::
 
 The numbers $\mu_1(A_1)$ and $\mu_2(A_2)$ need not be equal. The classification of ergodic maps up to this equivalence is the subject of
-Remark {prf:ref}`rem-kakutani`.
+{prf:ref}`rem-kakutani`.
 
 :::{prf:corollary} Kakutani equivalence and towers
 :label: cor-kakutani-equivalence-and-towers
