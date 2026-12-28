@@ -16,10 +16,13 @@ the uniqueness of the Gauss measure, up to a constant factor, among the absolute
 (Theorem~\ref{thm:levy-constant}).
 
 It also contains the definitions of the Gauss map (Definition~\ref{def:gauss-map}) and of the Gauss measure
-(Definition~\ref{def:gauss-measure}); the inverse branches of the Gauss map (Proposition~\ref{prop:inverse-branches-of-the-gauss-map}); its
-relation to continued fractions (Proposition~\ref{prop:gauss-map-and-continued-fractions}); the values of the Gauss measure on intervals and
-its comparison with Lebesgue measure (Proposition~\ref{prop:values-of-the-gauss-measure}); the sets of the numbers whose first partial
-quotients are given (Proposition~\ref{prop:cylinders-of-the-gauss-map}), and the estimate for them on which the proof of ergodicity rests
+(Definition~\ref{def:gauss-measure}); the inverse branches of the Gauss map (Proposition~\ref{prop:inverse-branches-of-the-gauss-map}) and
+its measurability (Proposition~\ref{prop:measurability-of-the-gauss-map}); its relation to continued fractions
+(Proposition~\ref{prop:gauss-map-and-continued-fractions}); the values of the Gauss measure on intervals
+(Proposition~\ref{prop:values-of-the-gauss-measure}) and on the set of the numbers with a given first partial quotient
+(Corollary~\ref{cor:gauss-measure-and-the-first-partial-quotient}), and its null sets
+(Proposition~\ref{prop:null-sets-of-the-gauss-measure}); the sets of the numbers whose first partial quotients are given
+(Proposition~\ref{prop:cylinders-of-the-gauss-map}), and the estimate for them on which the proof of ergodicity rests
 (Proposition~\ref{prop:distortion-of-the-gauss-map}); the arithmetic means of the partial quotients, which tend to infinity for almost every
 number (Proposition~\ref{prop:arithmetic-means-of-partial-quotients}); and the Farey map, which induces the Gauss map on the interval
 $(\frac12,1]$ and preserves an infinite measure (Example~\ref{ex:farey-map}).
@@ -48,24 +51,33 @@ For $0<x<1$ the integer part of $\frac1x$ is the partial quotient $a_1(x)$, and 
 set of the points $x$ with a given value $a_1(x)=a$ the Gauss map is therefore injective, and $y\mapsto\frac1{a+y}$ is the inverse map.
 
 \begin{proposition}[Inverse branches]\label{prop:inverse-branches-of-the-gauss-map}
-\uses{def:gauss-map, def:borel-sets, def:measurable-map}
+\uses{def:gauss-map}
 \begin{enumerate}
 \item Let $a\geq1$ be an integer, and let $y\in[0,1)$ with $a+y>1$. Then $x=\frac1{a+y}$ is in $(0,1)$, $\lfloor\frac1x\rfloor=a$, and
-  $G(x)=y$.
+  $G(x)=y$. If $y$ is irrational, then so is $x$.
 \item Let $y\in(0,1)$. The points $x\in[0,1)$ with $G(x)=y$ are the numbers $\frac1{a+y}$ with integers $a\geq1$. The points $x\in[0,1)$
   with $G(x)=0$ are $0$ and the numbers $\frac1a$ with integers $a\geq2$. In particular $G$ is surjective.
-\item The map $G$ is Borel measurable, and for every $x\in[0,1)$ the number $G(x)$ is irrational if and only if $x$ is irrational.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
+\uses{def:gauss-map}
+(1) We have $\frac1x=a+y>1$ and $0\leq y<1$, and $\frac1x$ is irrational if $y$ is. (2) If $0<x<1$ and $a=\lfloor\frac1x\rfloor$, then
+$a\geq1$ and $\frac1x=a+G(x)$. So the points $x\in(0,1)$ with $G(x)=y$ are of the form $\frac1{a+y}$, and by (1) all these numbers have the
+property, except $\frac11=1$ in the case $y=0$. Moreover $G(0)=0$.
+\end{proof}
+
+\begin{proposition}[Measurability of the Gauss map]\label{prop:measurability-of-the-gauss-map}
+\uses{def:gauss-map, def:borel-sets, def:measurable-map}
+The map $G$ is Borel measurable, and for every irrational number $x\in[0,1)$ the number $G(x)$ is irrational.
+\end{proposition}
+
+\begin{proof}
 \uses{def:gauss-map, prop:measurable-in-pieces, prop:measurable-maps}
-(1) We have $\frac1x=a+y>1$ and $0\leq y<1$. (2) If $0<x<1$ and $a=\lfloor\frac1x\rfloor$, then $a\geq1$ and $\frac1x=a+G(x)$. So the points
-$x\in(0,1)$ with $G(x)=y$ are of the form $\frac1{a+y}$, and by (1) all these numbers have the property, except $\frac11=1$ in the case
-$y=0$. Moreover $G(0)=0$. (3) For every integer $a\geq1$ the map $G$ is equal to the continuous function $x\mapsto\frac1x-a$ on the interval
+For every integer $a\geq1$ the map $G$ is equal to the continuous function $x\mapsto\frac1x-a$ on the interval
 $(\frac1{a+1},\frac1a]\cap(0,1)$, and these intervals and $\{0\}$ cover $[0,1)$. So $G$ is measurable by
-Proposition~\ref{prop:measurable-in-pieces}(1). If $x\neq0$, then $\frac1x$ and $G(x)$ differ by an integer, and so $G(x)$ is rational if
-and only if $x$ is.
+Proposition~\ref{prop:measurable-in-pieces}(1). If $x$ is irrational, then so is $\frac1x$, and $G(x)$ differs from this number by an
+integer.
 \end{proof}
 
 \begin{proposition}[The Gauss map and continued fractions]\label{prop:gauss-map-and-continued-fractions}
@@ -122,44 +134,59 @@ $\lambda$, that is,
 \end{definition}
 
 \begin{proposition}[Values of the Gauss measure]\label{prop:values-of-the-gauss-measure}
-\uses{def:gauss-measure, def:absolute-continuity}
-\begin{enumerate}
-\item For $0\leq s\leq t\leq1$ the intervals in $[0,1)$ with the endpoints $s$ and $t$ have the Gauss measure $\log_2\frac{1+t}{1+s}$. In
-  particular $\gamma$ is a probability measure.
-\item We have $\frac1{2\log2}\lambda(B)\leq\gamma(B)\leq\frac1{\log2}\lambda(B)$ for every Borel set $B\subseteq[0,1)$. So $\gamma$ and
-  $\lambda$ have the same null sets.
-\item For every integer $r\geq1$ the set $I_r=\{y\in(0,1):\lfloor\frac1y\rfloor=r\}$ has the Gauss measure
-  $\gamma(I_r)=\log_2\big(1+\frac1{r(r+2)}\big)$.
-\end{enumerate}
+\uses{def:gauss-measure}
+For $0\leq s\leq t\leq1$ the intervals in $[0,1)$ with the endpoints $s$ and $t$ have the Gauss measure $\log_2\frac{1+t}{1+s}$. In
+particular $\gamma$ is a probability measure.
 \end{proposition}
 
 \begin{proof}
-\uses{def:gauss-measure, thm:second-fundamental-theorem-of-calculus, prop:rules-for-densities}
-(1) The function $x\mapsto\log(1+x)$ has the derivative $\frac1{1+x}$, and Theorem~\ref{thm:second-fundamental-theorem-of-calculus}(1)
-applies. For $s=0$ and $t=1$ the value is $1$. (2) The density has values between $\frac1{2\log2}$ and $\frac1{\log2}$, and
-Proposition~\ref{prop:rules-for-densities}(1) applies. (3) The set $I_r$ consists of the points $y\in(0,1)$ with $\frac1{r+1}<y\leq\frac1r$.
-So by (1)
+\uses{def:gauss-measure, thm:second-fundamental-theorem-of-calculus}
+The function $x\mapsto\log(1+x)$ has the derivative $\frac1{1+x}$, and Theorem~\ref{thm:second-fundamental-theorem-of-calculus}(1) applies.
+For $s=0$ and $t=1$ the value is $1$.
+\end{proof}
+
+\begin{corollary}[Numbers with a given first partial quotient]\label{cor:gauss-measure-and-the-first-partial-quotient}
+\uses{def:gauss-measure}
+For every integer $r\geq1$ the set $I_r=\{y\in(0,1):\lfloor\frac1y\rfloor=r\}$ has the Gauss measure
+$\gamma(I_r)=\log_2\big(1+\frac1{r(r+2)}\big)$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:values-of-the-gauss-measure}
+The set $I_r$ consists of the points $y\in(0,1)$ with $\frac1{r+1}<y\leq\frac1r$. So by Proposition~\ref{prop:values-of-the-gauss-measure}
 \[
 \gamma(I_r)=\log_2\frac{1+\frac1r}{1+\frac1{r+1}}=\log_2\frac{(r+1)^2}{r(r+2)},
 \]
 and $(r+1)^2=r(r+2)+1$.
 \end{proof}
 
-By (2) a statement holds for almost every number with respect to $\gamma$ if and only if it does so with respect to Lebesgue measure.
+\begin{proposition}[Null sets of the Gauss measure]\label{prop:null-sets-of-the-gauss-measure}
+\uses{def:gauss-measure, thm:lebesgue-measure}
+The Gauss measure $\gamma$ and Lebesgue measure $\lambda$ on $[0,1)$ have the same null sets.
+\end{proposition}
+
+\begin{proof}
+\uses{def:gauss-measure, prop:rules-for-densities}
+The density of $\gamma$ has values between $\frac1{2\log2}$ and $\frac1{\log2}$. So
+$\frac1{2\log2}\lambda(B)\leq\gamma(B)\leq\frac1{\log2}\lambda(B)$ for every Borel set $B\subseteq[0,1)$, by
+Proposition~\ref{prop:rules-for-densities}(1).
+\end{proof}
+
+So a statement holds for almost every number with respect to $\gamma$ if and only if it does so with respect to Lebesgue measure.
 
 \begin{theorem}[Invariance of the Gauss measure]\label{thm:invariance-of-the-gauss-measure}
 \uses{def:gauss-map, def:gauss-measure, def:measure-preserving-map}
-\origin{\cite[p.~84]{Kuzmin1932} (in terms of the density, as a remark); \cite[Theorem~2, p.~76]{RyllNardzewski1951}}
+\origin{\cite[Theorem~2, p.~76]{RyllNardzewski1951}}
 \source{\cite[pp.~321--322]{Billingsley1995}}
 The Gauss map $G$ preserves the Gauss measure $\gamma$.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:inverse-branches-of-the-gauss-map, prop:values-of-the-gauss-measure, prop:measure-preserving-on-generators,
-  prop:measure-properties}
+  prop:measure-properties, prop:measurability-of-the-gauss-map}
 Let $0<t<1$. By Proposition~\ref{prop:inverse-branches-of-the-gauss-map}(1) and~(2) the set $G^{-1}([0,t))$ consists of $0$ and of the
 points of $(0,1)$ that lie in one of the disjoint intervals $(\frac1{a+t},\frac1a]$ with integers $a\geq1$. By
-Proposition~\ref{prop:values-of-the-gauss-measure}(1) the interval that belongs to $a$ has the Gauss measure
+Proposition~\ref{prop:values-of-the-gauss-measure} the interval that belongs to $a$ has the Gauss measure
 \[
 \log_2\frac{1+\frac1a}{1+\frac1{a+t}}=\log_2\Big(\frac{a+1}a\cdot\frac{a+t}{a+1+t}\Big).
 \]
@@ -191,11 +218,11 @@ for $1\leq k\leq n$.
 
 \begin{proof}
 \uses{prop:gauss-map-and-continued-fractions, prop:inverse-branches-of-the-gauss-map, prop:convergents-of-continued-fractions,
-  thm:lebesgue-measure}
+  thm:lebesgue-measure, prop:measurability-of-the-gauss-map}
 (1) Let $x\in\Delta$. Then $p_k=p_k(x)$ and $q_k=q_k(x)$ for $k\leq n$, and so $\psi(G^n(x))=x$ by
-Proposition~\ref{prop:gauss-map-and-continued-fractions}(2). By Proposition~\ref{prop:inverse-branches-of-the-gauss-map}(3) we have
-$G^n(x)\in J$. So $G^n$ is injective on $\Delta$. Conversely let $y\in J$. We define $x_n=y$ and $x_{k-1}=\frac1{a_k+x_k}$ for
-$k=n,\dots,1$. By Proposition~\ref{prop:inverse-branches-of-the-gauss-map} these numbers are in $J$, and $G(x_{k-1})=x_k$ and
+Proposition~\ref{prop:gauss-map-and-continued-fractions}(2). By Proposition~\ref{prop:measurability-of-the-gauss-map} we have $G^n(x)\in J$.
+So $G^n$ is injective on $\Delta$. Conversely let $y\in J$. We define $x_n=y$ and $x_{k-1}=\frac1{a_k+x_k}$ for $k=n,\dots,1$. By
+Proposition~\ref{prop:inverse-branches-of-the-gauss-map}(1) these numbers are in $J$, and $G(x_{k-1})=x_k$ and
 $\lfloor\frac1{x_{k-1}}\rfloor=a_k$. So $x=x_0$ satisfies $G^{k-1}(x)=x_{k-1}$, hence $a_k(x)=a_k$ for $1\leq k\leq n$ by
 Proposition~\ref{prop:gauss-map-and-continued-fractions}(1), and $G^n(x)=y$. In particular $\Delta$ is not empty, and
 Proposition~\ref{prop:convergents-of-continued-fractions} applies to the numbers $p_k$ and $q_k$.
@@ -221,7 +248,6 @@ $n$ and of the cylinder.
 
 \begin{proposition}[Bounded distortion]\label{prop:distortion-of-the-gauss-map}
 \uses{def:gauss-map, prop:cylinders-of-the-gauss-map, def:borel-sets, thm:lebesgue-measure}
-\origin{\cite[p.~367]{Khintchine1935Kettenbruch} (for the density of the measure $B\mapsto\lambda(\Delta\cap G^{-n}(B))$)}
 Let $n\in\mathbb{N}$, let $a_1,\dots,a_n\geq1$ be integers, and let $\Delta$ be the set of the numbers $x\in J$ with $a_k(x)=a_k$ for
 $1\leq k\leq n$. For every Borel set $B\subseteq[0,1)$
 \[
@@ -256,7 +282,7 @@ $0$ or $1$.
 
 \begin{proof}
 \uses{prop:distortion-of-the-gauss-map, prop:cylinders-of-the-gauss-map, thm:regularity-metrizable, prop:measure-properties,
-  thm:invariance-of-the-gauss-measure, prop:values-of-the-gauss-measure, thm:ergodicity-and-invariant-sets}
+  thm:invariance-of-the-gauss-measure, prop:null-sets-of-the-gauss-measure, thm:ergodicity-and-invariant-sets}
 Let $B\subseteq[0,1)$ be a Borel set with $G^{-1}(B)=B$, and let $E=[0,1)\setminus B$. We show that $\lambda(E)\lambda(B)=0$. By
 Proposition~\ref{prop:distortion-of-the-gauss-map} every cylinder $\Delta$, with $n$ given partial quotients, satisfies
 \[
@@ -279,7 +305,7 @@ two members are equal. Hence
 Since $U\cap B=U\setminus E$, the left-hand side is less than $\varepsilon$. As $\varepsilon$ was arbitrary, $\lambda(E)\lambda(B)=0$.
 
 So $\lambda(B)$ is $0$ or $1$, and therefore $\gamma(B)=0$ or $\gamma([0,1)\setminus B)=0$ by
-Proposition~\ref{prop:values-of-the-gauss-measure}(2). By Theorem~\ref{thm:invariance-of-the-gauss-measure} the map $G$ preserves $\gamma$,
+Proposition~\ref{prop:null-sets-of-the-gauss-measure}. By Theorem~\ref{thm:invariance-of-the-gauss-measure} the map $G$ preserves $\gamma$,
 and by Theorem~\ref{thm:ergodicity-and-invariant-sets}(1) it is ergodic.
 \end{proof}
 
@@ -291,8 +317,8 @@ measure of $G$.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:ergodicity-of-the-gauss-map, prop:values-of-the-gauss-measure, thm:invariant-measures-absolutely-continuous-to-ergodic}
-By Proposition~\ref{prop:values-of-the-gauss-measure}(2) the measure $\nu$ is absolutely continuous with respect to $\gamma$, and
+\uses{thm:ergodicity-of-the-gauss-map, prop:null-sets-of-the-gauss-measure, thm:invariant-measures-absolutely-continuous-to-ergodic}
+By Proposition~\ref{prop:null-sets-of-the-gauss-measure} the measure $\nu$ is absolutely continuous with respect to $\gamma$, and
 Theorem~\ref{thm:invariant-measures-absolutely-continuous-to-ergodic} applies.
 \end{proof}
 
@@ -316,13 +342,13 @@ For almost every $x\in(0,1)$ the following holds: for every integer $r\geq1$
 \end{theorem}
 
 \begin{proof}
-\uses{prop:gauss-map-and-continued-fractions, thm:ergodicity-of-the-gauss-map, cor:frequency-of-visits, prop:values-of-the-gauss-measure,
-  prop:measure-properties}
+\uses{prop:gauss-map-and-continued-fractions, thm:ergodicity-of-the-gauss-map, cor:frequency-of-visits,
+  cor:gauss-measure-and-the-first-partial-quotient, prop:null-sets-of-the-gauss-measure, prop:measure-properties}
 Let $x\in J$ and $r\geq1$. By Proposition~\ref{prop:gauss-map-and-continued-fractions}(1) we have $a_k(x)=r$ if and only if $G^{k-1}(x)$ is
-in the set $I_r$ of Proposition~\ref{prop:values-of-the-gauss-measure}(3). The numbers $k-1$ run through $0,\dots,n-1$. So by
+in the set $I_r$ of Corollary~\ref{cor:gauss-measure-and-the-first-partial-quotient}. The numbers $k-1$ run through $0,\dots,n-1$. So by
 Theorem~\ref{thm:ergodicity-of-the-gauss-map} and Corollary~\ref{cor:frequency-of-visits} the frequency converges to
 $\gamma(I_r)=\log_2\big(1+\frac1{r(r+2)}\big)$ for all $x$ outside a null set of $\gamma$, which is a null set for Lebesgue measure as well
-(Proposition~\ref{prop:values-of-the-gauss-measure}(2)). The union of the exceptional sets for all $r$ is a null set.
+(Proposition~\ref{prop:null-sets-of-the-gauss-measure}). The union of the exceptional sets for all $r$ is a null set.
 \end{proof}
 
 So about $41.5$ per cent of the partial quotients of almost every number are equal to $1$, about $17$ per cent are equal to $2$, and about
@@ -340,9 +366,9 @@ and the infinite product converges to a finite number.
 
 \begin{proof}
 \uses{prop:gauss-map-and-continued-fractions, thm:ergodicity-of-the-gauss-map, thm:birkhoff-theorem-for-ergodic-maps,
-  prop:values-of-the-gauss-measure, prop:integral-of-nonnegative-functions}
+  cor:gauss-measure-and-the-first-partial-quotient, prop:null-sets-of-the-gauss-measure, prop:integral-of-nonnegative-functions}
 Let $f(y)=\log\lfloor\frac1y\rfloor$ for $0<y<1$ and $f(0)=0$. This function is nonnegative and has the value $\log r$ on the set $I_r$ of
-Proposition~\ref{prop:values-of-the-gauss-measure}(3). So
+Corollary~\ref{cor:gauss-measure-and-the-first-partial-quotient}. So
 \[
 \int f\,d\gamma=\sum_{r\geq1}\log r\,\log_2\Big(1+\frac1{r(r+2)}\Big)\leq\frac1{\log2}\sum_{r\geq1}\frac{\log r}{r^2}<\infty ,
 \]
@@ -362,9 +388,9 @@ For almost every $x\in(0,1)$ we have $\frac1n\big(a_1(x)+\dots+a_n(x)\big)\to\in
 
 \begin{proof}
 \uses{prop:gauss-map-and-continued-fractions, thm:ergodicity-of-the-gauss-map, prop:averages-of-nonnegative-functions,
-  prop:values-of-the-gauss-measure, prop:integral-of-nonnegative-functions}
+  cor:gauss-measure-and-the-first-partial-quotient, prop:null-sets-of-the-gauss-measure, prop:integral-of-nonnegative-functions}
 Let $g(y)=\lfloor\frac1y\rfloor$ for $0<y<1$ and $g(0)=0$. Since $\log_2$ is concave, $\log_2(1+u)\geq u$ for $0\leq u\leq1$. With the
-values $\gamma(I_r)$ of Proposition~\ref{prop:values-of-the-gauss-measure}(3) we obtain
+values $\gamma(I_r)$ of Corollary~\ref{cor:gauss-measure-and-the-first-partial-quotient} we obtain
 \[
 \int g\,d\gamma=\sum_{r\geq1}r\,\log_2\Big(1+\frac1{r(r+2)}\Big)\geq\sum_{r\geq1}\frac1{r+2}=\infty .
 \]
@@ -385,7 +411,7 @@ as $n\to\infty$.
 
 \begin{proof}
 \uses{prop:gauss-map-and-continued-fractions, prop:convergents-of-continued-fractions, thm:ergodicity-of-the-gauss-map,
-  thm:birkhoff-theorem-for-ergodic-maps, prop:values-of-the-gauss-measure, thm:integration-with-density, thm:dominated-convergence,
+  thm:birkhoff-theorem-for-ergodic-maps, prop:null-sets-of-the-gauss-measure, thm:integration-with-density, thm:dominated-convergence,
   thm:fundamental-theorem-for-improper-integrals, ex:zeta-at-two, def:continued-fraction-expansion, def:gauss-measure}
 Let $f(y)=-\log y$ for $0<y<1$ and $f(0)=0$. We compute $c=\int f\,d\gamma$, apply the ergodic theorem to $f$, whose averages along the
 orbit of $x$ are the numbers $-\frac1n\log\delta_{n-1}(x)$, and compare $\delta_{n-1}(x)$ with $\frac1{q_n(x)}$.
