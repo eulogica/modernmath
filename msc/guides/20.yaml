@@ -238,6 +238,32 @@
       presented group can
       [contain many groups](20-group-theory/36-universal-embeddings-bounded-cohomology) in
       such a way that the seminorms are preserved.
+  start:
+    - heading: Homology of groups
+      entries:
+        - entry: 20-group-theory/18-homology-of-groups
+          text: Homology and cohomology
+          about: Their definition by complexes of functions.
+        - entry: 20-group-theory/19-bounded-cohomology-of-groups
+          text: Bounded cohomology
+          about: The same complex with bounded functions.
+        - entry: 20-group-theory/20-l1-homology-of-groups
+          text: ℓ¹-homology
+          about: The homology theory whose dual is bounded cohomology.
+        - entry: 20-group-theory/21-quasimorphisms
+          text: Quasimorphisms
+          about: Homomorphisms up to a bounded error.
+    - heading: Seminorms on homology
+      entries:
+        - entry: 20-group-theory/34-effective-homology-seminorms
+          text: Upper bounds for seminorms
+          about: How to approximate them from above in a finitely presented group.
+        - entry: 20-group-theory/35-prescribing-group-homology
+          text: Prescribed homology
+          about: Which homology groups and which seminorms occur.
+        - entry: 20-group-theory/36-universal-embeddings-bounded-cohomology
+          text: Universal embeddings
+          about: One group that contains many, with the same seminorms from degree three on.
 20Kxx:
   title: Abelian groups
   topics: classification of countable abelian groups
