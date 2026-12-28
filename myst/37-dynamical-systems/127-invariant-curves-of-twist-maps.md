@@ -42,8 +42,10 @@ invariant curve* of $f$ is a set $C\subseteq\mathbb{T}_\ell\times Y$ with $f(C)=
 $C$ that is not null-homotopic as a map from $\mathbb{S}$ to $\mathbb{T}_\ell\times Y$.
 :::
 
-So $C$ is a simple closed curve, and in particular it is compact and not empty. If $Y$ is an interval, then the condition on the homotopy
-says that $C$ goes around the annulus. It excludes, for example, a small invariant circle around a fixed point of $f$.
+So $C$ is a simple closed curve, and in particular it is compact and not empty. If $Y$ is an open interval, then there are $c,c'\in Y$ with
+$C\subseteq\mathbb{T}_\ell\times[c,c']$, because the height is a continuous function on the compact set $C$. If $Y$ is an interval, then the
+condition on the homotopy says that $C$ goes around the annulus. It excludes, for example, a small invariant circle around a fixed point of
+$f$.
 
 :::{prf:proposition} Parametrisations
 :label: prop-parametrisations-of-rotational-invariant-curves
@@ -150,6 +152,8 @@ invariant graph of $F$.
 1. Let $F$ be a positive twist lift of $\mathbb{R}\times J$, and let $\psi'$ be another invariant graph of $F$. If $\psi(x)\leq\psi'(x)$ for
    all $x\in\mathbb{R}$, then $\varrho(\psi)\leq\varrho(\psi')$. If $\psi(x)<\psi'(x)$ for all $x\in\mathbb{R}$ and one of the numbers
    $\varrho(\psi)$ and $\varrho(\psi')$ is irrational, then $\varrho(\psi)<\varrho(\psi')$.
+1. The function $\psi$ is also an invariant graph of $F^{-1}$, and its rotation number as an invariant graph of $F^{-1}$ is
+   $-\varrho(\psi)$.
 :::
 
 :::{prf:proof}
@@ -167,7 +171,14 @@ $F^q(x,\psi(x))=(x+m\ell,\psi(x))$.
 (4) Let $G'(x)=F_1(x,\psi'(x))$. If $\psi\leq\psi'$, then $G\leq G'$, because $F_1(x,\,\cdot\,)$ is increasing, and the claim follows from
 {prf:ref}`prop-rules-for-translation-numbers`(4). If $\psi(x)<\psi'(x)$ for all $x$, then $G(x)<G'(x)$ for all $x$, and the claim follows
 from {prf:ref}`thm-strict-comparison-of-translation-numbers`.
+
+(5) By {prf:ref}`prop-dynamics-on-an-invariant-graph`(1) the map $F^{-1}$ takes $\Gamma_\psi$ onto itself, and the first coordinate of
+$F^{-1}(x,\psi(x))$ is $G^{-1}(x)$. Since $\frac1\ell G^{-1}(\ell x)=E^{-1}(x)$, the rotation number is the translation number of $E^{-1}$,
+which is $-\varrho(\psi)$ by {prf:ref}`prop-rules-for-translation-numbers`(3).
 :::
+
+If $F$ is a negative twist lift of $\mathbb{R}\times J$, then the inequalities between the rotation numbers in (4) are reversed. The proof
+is the same, because $F_1(x,\,\cdot\,)$ is then decreasing.
 
 A point $(x,y)$ with $F^q(x,y)=(x+m\ell,y)$ is called periodic of type $(m,q)$. So an invariant graph with an irrational rotation number
 contains no periodic points of $f$, and one with the rotation number $\frac mq$ contains a periodic point of type $(m,q)$.
@@ -175,43 +186,60 @@ contains no periodic points of $f$, and one with the rotation number $\frac mq$ 
 :::{prf:theorem} Invariant graphs are Lipschitz
 :label: thm-invariant-graphs-are-lipschitz
 
-Let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$, let $\psi$ be an invariant graph of $F$, and let $m$ and $M$
-be the least and the greatest value of $\psi$. Let $K$ be the first coordinate of $F^{-1}$. There are positive numbers $a$, $a'$, $b$, and
-$b'$ such that
+Let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$, let $K$ be the first coordinate of $F^{-1}$, and let $\psi$
+be an invariant graph of $F$. Let $\kappa\geq0$ be a number such that
 
 $$
-\partial_yF_1\geq a,\quad|\partial_xF_1|\leq b,\quad-\partial_yK\geq a',\quad|\partial_xK|\leq b'\quad\text{on }\mathbb{R}\times[m,M],
+\partial_xF_1(p)\leq\kappa\,\partial_yF_1(p)\quad\text{and}\quad\partial_xK(p)\leq-\kappa\,\partial_yK(p)\qquad\text{for all }p\in\Gamma_\psi .
 $$
 
-and for all such numbers the function $\psi$ is Lipschitz with the constant $\max(\frac ba,\frac{b'}{a'})$.
+Then the function $\psi$ is Lipschitz with the constant $\kappa$. Such a number $\kappa$ exists for every invariant graph of $F$.
 :::
 
 :::{prf:proof}
-The function $\psi$ is continuous and periodic, so $m$ and $M$ exist and belong to $J$. The four partial derivatives are continuous and have
-the period $\ell$ in $x$, because $F$ and $F^{-1}$ commute with $T$. We have $\partial_yF_1>0$ by definition and $\partial_yK<0$ by
-{prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`(2). So the four numbers exist, because the rectangle $[0,\ell]\times[m,M]$ is
-compact.
+We have $\partial_yF_1>0$ by definition and $\partial_yK<0$ by {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`(2). The four partial
+derivatives are continuous, and they have the period $\ell$ in $x$, because $F$ and $F^{-1}$ commute with $T$. So the quotients
+$\partial_xF_1/\partial_yF_1$ and $-\partial_xK/\partial_yK$ at the point $(x,\psi(x))$ are continuous functions of $x$ with the period
+$\ell$. They are bounded, because $[0,\ell]$ is compact, and so a number $\kappa$ exists.
 
-Let $x<x'$, $y=\psi(x)$, and $y'=\psi(x')$, and let $G$ be as in {prf:ref}`prop-dynamics-on-an-invariant-graph`. Suppose first that $y>y'$.
-By the mean value theorem $F_1(x',y)-F_1(x',y')\geq a(y-y')$ and $F_1(x',y)-F_1(x,y)\leq b(x'-x)$. Since $G$ is strictly increasing,
-$F_1(x',y')=G(x')>G(x)=F_1(x,y)$. Together this gives
+Let $\kappa$ be such a number, and let $x\in\mathbb{R}$ and $p=(x,\psi(x))$. We claim that
 
 $$
-a(y-y')\leq F_1(x',y)-F_1(x',y')<F_1(x',y)-F_1(x,y)\leq b(x'-x).
+\limsup_{t\downarrow0}\frac{\psi(x)-\psi(x+t)}t\leq\kappa .
 $$
 
-Now let $y<y'$. The function $\psi$ is an invariant graph of $F^{-1}$, and $K(x,\psi(x))=G^{-1}(x)$ is strictly increasing in $x$. In the
-same way
+Suppose that this is false. Then there are $\kappa'>\kappa$ and positive numbers $t_n$ that converge to $0$ such that
+$d_n=\psi(x)-\psi(x+t_n)\geq\kappa't_n$ for all $n$. The numbers $d_n$ are positive and converge to $0$. The map $G(x)=F_1(x,\psi(x))$ is
+strictly increasing ({prf:ref}`prop-dynamics-on-an-invariant-graph`(1)), and $F_1$ is differentiable at $p$. Hence
 
 $$
-a'(y'-y)\leq K(x',y)-K(x',y')<K(x',y)-K(x,y)\leq b'(x'-x).
+0<G(x+t_n)-G(x)=\partial_xF_1(p)\,t_n-\partial_yF_1(p)\,d_n+o(t_n+d_n).
 $$
 
-So $|\psi(x)-\psi(x')|\leq\max(\frac ba,\frac{b'}{a'})\,|x-x'|$ in all cases.
+Here $\partial_xF_1(p)\,t_n\leq\kappa\,\partial_yF_1(p)\,t_n\leq\frac{\kappa}{\kappa'}\,\partial_yF_1(p)\,d_n$, and
+$t_n\leq\frac1{\kappa'}d_n$. We divide by $d_n$ and obtain $0<\bigl(\frac\kappa{\kappa'}-1\bigr)\,\partial_yF_1(p)+o(1)$. This is false for
+large $n$, because $\kappa<\kappa'$. So the claim holds. By {prf:ref}`lem-right-derivative-sign`, applied to the function
+$x\mapsto-\psi(x)-\kappa x$, we have $\psi(x)-\psi(x')\leq\kappa(x'-x)$ for all $x<x'$.
+
+The function $\psi$ is also an invariant graph of $F^{-1}$, and $K(x,\psi(x))=G^{-1}(x)$ is strictly increasing in $x$
+({prf:ref}`prop-dynamics-on-an-invariant-graph`(1)). Suppose that the upper limit of $\frac1t(\psi(x+t)-\psi(x))$ for $t\downarrow0$ is
+greater than $\kappa$. Then there are $\kappa'>\kappa$ and positive numbers $t_n$ that converge to $0$ such that
+$d_n=\psi(x+t_n)-\psi(x)\geq\kappa't_n$, and
+
+$$
+0<G^{-1}(x+t_n)-G^{-1}(x)=\partial_xK(p)\,t_n+\partial_yK(p)\,d_n+o(t_n+d_n).
+$$
+
+Here $\partial_xK(p)\,t_n\leq-\frac\kappa{\kappa'}\,\partial_yK(p)\,d_n$, and the division by $d_n$ gives
+$0<\bigl(1-\frac\kappa{\kappa'}\bigr)\,\partial_yK(p)+o(1)$. This is false for large $n$, because $\partial_yK(p)<0$. So
+$\psi(x')-\psi(x)\leq\kappa(x'-x)$ for all $x<x'$, by the same lemma. Together this is the claim.
 :::
 
-The theorem needs no invariant area. The bounds depend only on $F$ and on the band $\mathbb{R}\times[m,M]$, so that all invariant graphs in
-a compact band have a common Lipschitz constant.
+The theorem needs no invariant area. The two conditions compare the graph at each of its points with two curves. The curve through $p$ that
+$F$ maps into a vertical line has the slope $-\partial_xF_1(p)/\partial_yF_1(p)$ at $p$, and this has to be at least $-\kappa$. The image
+under $F$ of the vertical line through $F^{-1}(p)$ has the slope $-\partial_xK(p)/\partial_yK(p)$ at $p$, and this has to be at most
+$\kappa$. On a band $\mathbb{R}\times[c,c']$ with $c,c'\in J$ these slopes are bounded, by the periodicity. So all invariant graphs in the
+band have a common Lipschitz constant.
 
 (sec-ic-birkhoff)=
 ## Birkhoff's theorem
@@ -472,11 +500,11 @@ $S_\varepsilon(x,y)=(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$.
 
 1. For $\varepsilon=0$ the rotational invariant curves of $f_0$ are the circles $\mathbb{T}_1\times\{y\}$ with $y\in\mathbb{R}$. By
    {prf:ref}`thm-birkhoff-invariant-curve-theorem` they are given by the invariant graphs of $S_0$, because $S_0$ is exact for $y\,dx$
-   ({prf:ref}`ex-exact-twist-maps`(2)) and $f_0$ preserves a measure as in the theorem ({prf:ref}`cor-invariant-measure-on-the-annulus`).
-   The constant functions are invariant graphs. Let $\psi$ be an invariant graph, and let $x\in\mathbb{R}$ and $y=\psi(x)$. The points
-   $S_0^n(x,y)=(x+ny,y)$ lie on the graph. If $y$ is irrational, then the numbers $x+ny$ are dense modulo $1$
-   ({prf:ref}`thm-circle-dense-subgroups`(2)), and so $\psi$ is constant. If no value of $\psi$ is irrational, then $\psi$ is constant as
-   well, because its values form an interval.
+   ({prf:ref}`ex-exactness-of-the-standard-map`) and $f_0$ preserves a measure as in the theorem
+   ({prf:ref}`cor-invariant-measure-on-the-annulus`). The constant functions are invariant graphs. Let $\psi$ be an invariant graph, and let
+   $x\in\mathbb{R}$ and $y=\psi(x)$. The points $S_0^n(x,y)=(x+ny,y)$ lie on the graph. If $y$ is irrational, then the numbers $x+ny$ are
+   dense modulo $1$ ({prf:ref}`thm-circle-dense-subgroups`(2)), and so $\psi$ is constant. If no value of $\psi$ is irrational, then $\psi$
+   is constant as well, because its values form an interval.
 1. If $|\varepsilon|>\frac1\pi$, then $f_\varepsilon$ has no rotational invariant curve. Suppose that there is one. As in (1)
    {prf:ref}`thm-birkhoff-invariant-curve-theorem` applies to $S_\varepsilon$, and so $S_\varepsilon$ has an invariant graph $\psi$. Let $G$
    be the increasing homeomorphism of {prf:ref}`prop-dynamics-on-an-invariant-graph`. For $x\in\mathbb{R}$ the numbers $G^{-1}(x)$, $x$, and
@@ -523,7 +551,7 @@ Katok's paper of 1982 has the Lipschitz condition without an invariant area. It 
 closed invariant sets that are graphs of continuous functions on closed subsets of the circle, if a lift of the map preserves the order of
 the first coordinates of their points. These functions have a common modulus of continuity, and they have a common Lipschitz constant if the
 map is a diffeomorphism of class $C^1$ with $\partial F_1/\partial y>0$ (Propositions 1 and 2, pp. 186–187 of {cite}`Katok1982`). The proof
-of {prf:ref}`thm-invariant-graphs-are-lipschitz` uses the same inequalities.
+of {prf:ref}`thm-invariant-graphs-are-lipschitz` uses the same comparison for neighbouring points of a graph.
 
 Herman's volume of 1983 begins with an account of Birkhoff's theory. It has the Lipschitz condition for the invariant graphs of
 diffeomorphisms of class $C^1$ that turn the vertical by an angle with a positive lower bound (Chapter I, 2.2, pp. 7–9 of

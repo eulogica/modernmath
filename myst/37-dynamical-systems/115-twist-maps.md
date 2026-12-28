@@ -25,21 +25,21 @@ It also contains the homeomorphisms of an annulus that are induced by homeomorph
 {prf:ref}`prop-homeomorphisms-induced-on-the-annulus`), and their restrictions to invariant circles
 ({prf:ref}`prop-invariant-horizontal-lines`). It defines twist lifts of closed and of open strips and monotone twist maps, with shears and
 the standard map as examples ({prf:ref}`def-twist-lift`, {prf:ref}`def-twist-lift-of-an-open-strip`, and {prf:ref}`def-monotone-twist-map`,
-and {prf:ref}`ex-shears-and-the-standard-map`), and it treats their restriction to the open strip, their composition with deck translations,
-and increasing changes of the height ({prf:ref}`prop-twist-lifts-restrict-to-the-open-strip`,
+and {prf:ref}`ex-shears` and {prf:ref}`ex-standard-map`), and it treats their restriction to the open strip, their composition with deck
+translations, and increasing changes of the height ({prf:ref}`prop-twist-lifts-restrict-to-the-open-strip`,
 {prf:ref}`prop-deck-translates-of-twist-lifts`, and {prf:ref}`prop-change-of-the-height`). To the inverse belong a lemma on the position of
 a point relative to the image of a vertical line ({prf:ref}`lem-image-of-a-vertical-line`), a characterisation of the negative twist lifts
-({prf:ref}`cor-negative-twist-lifts`), and the conjugation by a reversal of the height
-({prf:ref}`prop-conjugation-by-a-reversal-of-the-height`).
+({prf:ref}`cor-negative-twist-lifts`), and the conjugation by decreasing changes of the height
+({prf:ref}`prop-conjugation-by-a-reversal-of-the-height` and {prf:ref}`prop-decreasing-changes-of-the-height`).
 
 The part on exact maps contains their definition ({prf:ref}`def-exact-map-of-the-strip`), their flux ({prf:ref}`prop-flux-of-an-exact-map`),
 their behaviour under changes of the height ({prf:ref}`prop-exact-maps-and-changes-of-the-height`), the invariant measure on the annulus
 ({prf:ref}`cor-invariant-measure-on-the-annulus`), a characterisation by area and flux
-({prf:ref}`prop-area-preserving-maps-with-zero-flux`), and examples ({prf:ref}`ex-exact-twist-maps`). The last part contains the twist
-coordinates $x$ and $X$ ({prf:ref}`prop-twist-coordinates`), the periodicity of the generating function
-({prf:ref}`prop-periodicity-of-the-generating-function`), and the generating function of the standard map
-({prf:ref}`ex-generating-function-of-the-standard-map`). The curves that are invariant under a twist map are the subject of
-[](#sec-invariant-curves-of-twist-maps).
+({prf:ref}`prop-area-preserving-maps-with-zero-flux`), and examples ({prf:ref}`ex-exact-twist-maps` and
+{prf:ref}`ex-exactness-of-the-standard-map`). The last part contains the twist coordinates $x$ and $X$ ({prf:ref}`prop-twist-coordinates`),
+the periodicity of the generating function ({prf:ref}`prop-periodicity-of-the-generating-function`), and the generating functions of shears
+and of the standard map ({prf:ref}`ex-generating-function-of-a-shear` and {prf:ref}`ex-generating-function-of-the-standard-map`). The curves
+that are invariant under a twist map are the subject of [](#sec-invariant-curves-of-twist-maps).
 
 **Conventions.** On this page $\ell>0$ is a real number, the *period*, and
 $\pi_\ell\colon\mathbb{R}\to\mathbb{T}_\ell=\mathbb{R}/\ell\mathbb{Z}$ is the projection ({prf:ref}`def-circle-group`). The two coordinates
@@ -169,40 +169,46 @@ $\partial_yF_1(x,y)>0$ for all $(x,y)\in\mathbb{R}\times J$.
 
 A map of class $C^1$ can be a positive twist lift although $\partial_yF_1$ vanishes at some points, as the example $F(x,y)=(x+y^3,y)$ shows.
 
-:::{prf:example} Shears and the standard map
-:label: ex-shears-and-the-standard-map
+:::{prf:example} Shears
+:label: ex-shears
 
 1. Let $h\colon[a,b]\to\mathbb{R}$ be continuous and strictly increasing. The *shear* $F(x,y)=(x+h(y),y)$ is a positive twist lift of
    $\mathbb{R}\times[a,b]$ with every period, and its inverse $(x,y)\mapsto(x-h(y),y)$ is a negative one. If $J$ is an open interval and
    $h\colon J\to\mathbb{R}$ is a function of class $C^1$ with $h'(y)>0$ for all $y\in J$, then $(x,y)\mapsto(x+h(y),y)$ is a monotone twist
    map of $\mathbb{R}\times J$ with every period. On each circle where $y$ is constant the shear induces a rotation. The rotation
    $(x,y)\mapsto(x+c,y)$ by the same amount $c$ at every height is not a twist lift.
-1. Let $\varepsilon\in\mathbb{R}$. The *standard map*
-
-   $$
-   S_\varepsilon(x,y)=\bigl(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x)\bigr)
-   $$
-
-   is a monotone twist map of the plane $\mathbb{R}\times\mathbb{R}$ with the period $1$. It commutes with $T$, its inverse is
-   $(x,y)\mapsto(x-y,\ y-\varepsilon\sin(2\pi(x-y)))$, the second coordinates of $S_\varepsilon(x,y)$ and of $(x,y)$ differ by at most
-   $|\varepsilon|$, so that $S_\varepsilon$ preserves the ends, and the derivative of the first coordinate with respect to $y$ is $1$.
 1. Let $c\in\mathbb{R}$. The map $(x,y)\mapsto(x+y,y+c)$ is a monotone twist map of $\mathbb{R}\times\mathbb{R}$ with every period. Every
    step changes the height by $c$. So for $c\neq0$ every orbit leaves every band $\mathbb{R}\times[a,b]$.
+:::
+
+:::{prf:example} The standard map
+:label: ex-standard-map
+
+Let $\varepsilon\in\mathbb{R}$. The *standard map*
+
+$$
+S_\varepsilon(x,y)=\bigl(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x)\bigr)
+$$
+
+is a monotone twist map of the plane $\mathbb{R}\times\mathbb{R}$ with the period $1$. It commutes with $T$, its inverse is
+$(x,y)\mapsto(x-y,\ y-\varepsilon\sin(2\pi(x-y)))$, the second coordinates of $S_\varepsilon(x,y)$ and of $(x,y)$ differ by at most
+$|\varepsilon|$, so that $S_\varepsilon$ preserves the ends, and the derivative of the first coordinate with respect to $y$ is $1$.
 :::
 
 :::{prf:proposition} Restriction to the open strip
 :label: prop-twist-lifts-restrict-to-the-open-strip
 
-Let $F$ be a positive twist lift of the closed strip $\mathbb{R}\times[a,b]$ with the period $\ell$. Then $F$ maps $\mathbb{R}\times(a,b)$
-onto itself, and the restriction of $F$ is a positive twist lift of the open strip $\mathbb{R}\times(a,b)$ with the period $\ell$.
+Let $F$ be a positive twist lift of the closed strip $\mathbb{R}\times[a,b]$ with the period $\ell$. It maps each of the two boundary lines
+onto itself ({prf:ref}`prop-invariant-horizontal-lines`), and so it restricts to a homeomorphism of $\mathbb{R}\times(a,b)$ onto itself.
+This restriction is a positive twist lift of the open strip $\mathbb{R}\times(a,b)$ with the period $\ell$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-invariant-horizontal-lines` the map $F$ takes each boundary line onto itself, and so it takes the rest of the strip onto
-itself. Only the condition on the ends remains to be proved. Let $c\in(a,b)$. The set of the points $(x,y)$ of the closed strip with
-$F_2(x,y)<c$ is open, and it contains $[0,\ell]\times\{a\}$. By the tube lemma ({prf:ref}`thm-tube-lemma`) there is $d\in(a,b)$ such that it
-contains $[0,\ell]\times[a,d)$. Since $F_2(x+\ell,y)=F_2(x,y)$, it contains $\mathbb{R}\times[a,d)$. The number $d'$ for the upper end is
-found in the same way.
+The restriction commutes with the deck translation, and its first coordinate is a strictly increasing function of the height. Only the
+condition on the ends remains to be proved. Let $c\in(a,b)$. The set of the points $(x,y)$ of the closed strip with $F_2(x,y)<c$ is open,
+and it contains $[0,\ell]\times\{a\}$. By the tube lemma ({prf:ref}`thm-tube-lemma`) there is $d\in(a,b)$ such that it contains
+$[0,\ell]\times[a,d)$. Since $F_2(x+\ell,y)=F_2(x,y)$, it contains $\mathbb{R}\times[a,d)$. The number $d'$ for the upper end is found in
+the same way.
 :::
 
 :::{prf:proposition} Deck translates of twist lifts
@@ -368,6 +374,47 @@ $a$ and $b$. So $G$ commutes with $T$ if $F$ does, and $G$ preserves the two bou
 the composition of $F_1(x,\,\cdot\,)$ with a strictly decreasing bijection of $[a,b]$. This proves the implications from $F$ to $G$. The
 converse implications follow, because $F=I_{r}^{-1}\circ G\circ I_{r}$, and $I_r^{-1}=I_{r^{-1}}$ with the strictly decreasing homeomorphism
 $r^{-1}$.
+:::
+
+In an open strip a decreasing change of the height reverses the twist as well, and the inverse map then has a positive twist. For example,
+let the height be an angle in $(0,\pi)$ that is replaced by its cosine.
+
+:::{prf:proposition} Decreasing changes of the height
+:label: prop-decreasing-changes-of-the-height
+
+Let $J$ and $J'$ be open intervals, let $\varphi\colon J\to J'$ be a strictly decreasing bijection, and let
+$\Phi\colon\mathbb{R}\times J\to\mathbb{R}\times J'$ be the map $\Phi(x,y)=(x,\varphi(y))$. Let $F$ be a positive twist lift of
+$\mathbb{R}\times J$ with the period $\ell$, and let $G=\Phi\circ F\circ\Phi^{-1}$.
+
+1. The map $G$ is a negative twist lift of $\mathbb{R}\times J'$ with the period $\ell$, and $G^{-1}$ is a positive one.
+1. If $F$ is a monotone twist map, and if $\varphi$ is of class $C^1$ with $\varphi'(y)<0$ for all $y\in J$, then $G^{-1}$ is a monotone
+   twist map of $\mathbb{R}\times J'$ with the period $\ell$.
+:::
+
+:::{prf:proof}
+(1) The function $-\varphi$ is a strictly increasing bijection of $J$ onto an open interval. So $-\varphi$ and $\varphi$ are homeomorphisms
+({prf:ref}`prop-monotone-dense-image`(2)), and so is $\Phi$. Let $H$ be a homeomorphism of $\mathbb{R}\times J$ onto itself that commutes
+with the deck translation and preserves the ends, and let $H'=\Phi\circ H\circ\Phi^{-1}$. Then
+
+$$
+H'(x,y)=\bigl(H_1(x,\varphi^{-1}(y)),\ \varphi(H_2(x,\varphi^{-1}(y)))\bigr),
+$$
+
+and $H'$ commutes with the deck translation. Let $c\in J'$, and let $d$ and $d'$ be the numbers that belong to $\varphi^{-1}(c)$ and $H$. If
+$y\in J'$ and $y<\varphi(d')$, then $\varphi^{-1}(y)>d'$, and so $H_2(x,\varphi^{-1}(y))>\varphi^{-1}(c)$ and $H'_2(x,y)<c$ for all
+$x\in\mathbb{R}$. In the same way $H'_2(x,y)>c$ if $y>\varphi(d)$. So $H'$ preserves the ends.
+
+This applies to $H=F$, and also to $H=F^{-1}$, which is a negative twist lift by
+{prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`(1). The function $G_1(x,y)=F_1(x,\varphi^{-1}(y))$ is strictly decreasing in $y$.
+So $G$ is a negative twist lift. Let $K$ be the first coordinate of $F^{-1}$. The first coordinate of
+$G^{-1}=\Phi\circ F^{-1}\circ\Phi^{-1}$ at $(x,y)$ is $K(x,\varphi^{-1}(y))$. It is strictly increasing in $y$, because $K(x,\,\cdot\,)$ and
+$\varphi^{-1}$ are strictly decreasing. So $G^{-1}$ is a positive twist lift.
+
+(2) By {prf:ref}`thm-derivative-inverse-function` the function $\varphi^{-1}$ is differentiable, and its derivative at $y$ is
+$1/\varphi'(\varphi^{-1}(y))$, which is negative and depends continuously on $y$. So $\Phi$, $\Phi^{-1}$, $G$, and $G^{-1}$ are of class
+$C^1$, by the chain rule ({prf:ref}`thm-chain-rule-normed`). The derivative of the first coordinate of $G^{-1}$ with respect to $y$ is
+$\partial_yK(x,\varphi^{-1}(y))\,(\varphi^{-1})'(y)$. Both factors are negative, the first one by
+{prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`(2), and so the product is positive.
 :::
 
 (sec-tw-exact)=
@@ -598,17 +645,22 @@ We take $g(x,y)=y$.
 
 1. Let $h\colon J\to\mathbb{R}$ be of class $C^1$. The map $F(x,y)=(x+h(y),y)$ is exact with every period. Here $\partial_xF_1=1$ and
    $\partial_yF_1=h'(y)$, and so $S(x,y)$ is a primitive of the function $y\,h'(y)$ of $y$. For $h(y)=y$ it is $\frac12y^2$.
-1. The standard map $S_\varepsilon$ of {prf:ref}`ex-shears-and-the-standard-map`(2) is exact with the period $1$. Let
-   $Y=y+\varepsilon\sin(2\pi x)$ be its second coordinate. Its first coordinate is $x+Y$, and
-
-   $$
-   Y\,d(x+Y)-y\,dx=\varepsilon\sin(2\pi x)\,dx+Y\,dY=d\Bigl(\tfrac12Y^2-\tfrac{\varepsilon}{2\pi}\cos(2\pi x)\Bigr).
-   $$
-
-   So $S(x,y)=\frac12(y+\varepsilon\sin(2\pi x))^2-\frac{\varepsilon}{2\pi}\cos(2\pi x)$. In particular the standard map preserves Lebesgue
-   measure of the plane, by {prf:ref}`thm-exact-maps-preserve-a-measure`.
 1. Let $c\neq0$. The map $F(x,y)=(x+y,y+c)$ preserves Lebesgue measure, since it is the composition of a linear map with the determinant $1$
    and a translation. But it is not exact with any period, because the integrand in {prf:ref}`prop-flux-of-an-exact-map` is $(y+c)-y=c$.
+:::
+
+:::{prf:example} The exactness of the standard map
+:label: ex-exactness-of-the-standard-map
+
+The standard map $S_\varepsilon$ of {prf:ref}`ex-standard-map` is exact for $y\,dx$ with the period $1$, and it preserves Lebesgue measure
+of the plane. For let $Y=y+\varepsilon\sin(2\pi x)$ be its second coordinate. Its first coordinate is $x+Y$, and
+
+$$
+Y\,d(x+Y)-y\,dx=\varepsilon\sin(2\pi x)\,dx+Y\,dY=d\Bigl(\tfrac12Y^2-\tfrac{\varepsilon}{2\pi}\cos(2\pi x)\Bigr).
+$$
+
+So the function $S(x,y)=\frac12(y+\varepsilon\sin(2\pi x))^2-\frac{\varepsilon}{2\pi}\cos(2\pi x)$ has the properties in
+{prf:ref}`def-exact-map-of-the-strip`, and Lebesgue measure is preserved by {prf:ref}`thm-exact-maps-preserve-a-measure`.
 :::
 
 (sec-tw-generating-function)=
@@ -702,19 +754,31 @@ $\sum_{n=k}^{m-1}h(x_n,x_{n+1})$ is a function of $x_{k+1},\dots,x_{m-1}$, which
 Its partial derivative with respect to $x_n$ is $\partial_2h(x_{n-1},x_n)+\partial_1h(x_n,x_{n+1})$. So, under the hypotheses of the
 corollary, the critical points of this function are the finite pieces of orbits whose first coordinates begin with $x_k$ and end with $x_m$.
 
+:::{prf:example} The generating function of a shear
+:label: ex-generating-function-of-a-shear
+
+Let $a\in\mathbb{R}$ and $c>0$. The shear $(x,y)\mapsto(x+a+cy,y)$ of the plane is a monotone twist map with every period
+({prf:ref}`ex-shears`(1)), and it is exact for $y\,dx$ with the function $S(x,y)=\frac12cy^2$ ({prf:ref}`ex-exact-twist-maps`(1)). Here
+$X=x+a+cy$, so that $D=\mathbb{R}^2$ and $y=\frac1c(X-x-a)$. So the generating function of the shear is
+
+$$
+h(x,X)=\frac{(X-x-a)^2}{2c}.
+$$
+:::
+
 :::{prf:example} The generating function of the standard map
 :label: ex-generating-function-of-the-standard-map
 
 Let $g(x,y)=y$, and let $S_\varepsilon$ be the standard map. Then $X=x+y+\varepsilon\sin(2\pi x)$, so that $D=\mathbb{R}^2$ and
-$y+\varepsilon\sin(2\pi x)=X-x$. By {prf:ref}`ex-exact-twist-maps`(2) the generating function is
+$y+\varepsilon\sin(2\pi x)=X-x$. By {prf:ref}`ex-exactness-of-the-standard-map` the generating function is
 
 $$
 h(x,X)=\tfrac12(X-x)^2-\tfrac{\varepsilon}{2\pi}\cos(2\pi x).
 $$
 
-For $\varepsilon=0$ this is the generating function $\frac12(X-x)^2$ of the shear $(x,y)\mapsto(x+y,y)$. By
-{prf:ref}`cor-orbits-and-the-generating-function` a sequence $(x_n)_{n\in\mathbb{Z}}$ of real numbers consists of the first coordinates of
-the points of an orbit of $S_\varepsilon$ if and only if
+For $\varepsilon=0$ this is the generating function $\frac12(X-x)^2$ of the shear $(x,y)\mapsto(x+y,y)$
+({prf:ref}`ex-generating-function-of-a-shear`). By {prf:ref}`cor-orbits-and-the-generating-function` a sequence $(x_n)_{n\in\mathbb{Z}}$ of
+real numbers consists of the first coordinates of the points of an orbit of $S_\varepsilon$ if and only if
 
 $$
 x_{n+1}-2x_n+x_{n-1}=\varepsilon\sin(2\pi x_n)\qquad\text{for all }n\in\mathbb{Z}.
@@ -737,15 +801,15 @@ The condition that all radial directions are turned to the same side is in Birkh
 printed in March 1920, in a volume of the *Acta Mathematica* with the date 1922. It considers an analytic transformation of the plane near a
 fixed point that has an invariant integral. In one of the cases that are distinguished there, it has in polar coordinates the form
 $r_1=r+R$, $\varphi_1=\varphi+\theta+cr^2+S$ with a number $c\neq0$ and terms $R$ and $S$ of higher order in $r$ (Sections 1, 2, and 43, pp.
-2–4 and 80–81 of {cite}`Birkhoff1920`). For $R=S=0$ this is a shear as in {prf:ref}`ex-shears-and-the-standard-map`(1). Near the fixed point
-the transformation turns every radial direction to one side, and the inverse transformation turns it to the other side. A neighbourhood with
-this property is called regular (Section 44, p. 85 of {cite}`Birkhoff1920`). Birkhoff's book of 1927 describes the motion of a ball on a
-convex table by a transformation of a ring, whose coordinates are the position $\varphi$ of a point of reflection and the angle $\theta$
-between the path and the tangent. The image of a radial segment winds once around the ring. The angles at two successive points of
-reflection are written as functions of the two positions, and this leads to the invariant integral $\iint\sin\theta\,d\theta\,d\varphi$
-(Chapter VI, Sections 7 and 8, pp. 171–176 of {cite}`Birkhoff1927`). A paper of 1932 states the condition for a whole annulus. It considers
-analytic transformations that preserve areas and turn every radial direction to its left, except possibly on the two circles, such as
-$r_1=r$, $\theta_1=\theta+\lambda+cr^2$ with $c>0$ (Section 2, pp. 4–5 of {cite}`Birkhoff1932Curves`).
+2–4 and 80–81 of {cite}`Birkhoff1920`). For $R=S=0$ this is a shear as in {prf:ref}`ex-shears`(1). Near the fixed point the transformation
+turns every radial direction to one side, and the inverse transformation turns it to the other side. A neighbourhood with this property is
+called regular (Section 44, p. 85 of {cite}`Birkhoff1920`). Birkhoff's book of 1927 describes the motion of a ball on a convex table by a
+transformation of a ring, whose coordinates are the position $\varphi$ of a point of reflection and the angle $\theta$ between the path and
+the tangent. The image of a radial segment winds once around the ring. The angles at two successive points of reflection are written as
+functions of the two positions, and this leads to the invariant integral $\iint\sin\theta\,d\theta\,d\varphi$ (Chapter VI, Sections 7 and 8,
+pp. 171–176 of {cite}`Birkhoff1927`). A paper of 1932 states the condition for a whole annulus. It considers analytic transformations that
+preserve areas and turn every radial direction to its left, except possibly on the two circles, such as $r_1=r$,
+$\theta_1=\theta+\lambda+cr^2$ with $c>0$ (Section 2, pp. 4–5 of {cite}`Birkhoff1932Curves`).
 
 Twist homeomorphisms are defined, as in {prf:ref}`def-twist-lift`, in a paper of Katok of 1982. They are the homeomorphisms of
 $\mathbb{T}\times[0,1]$ that preserve the orientation and each of the two boundary circles and for which the first coordinate of a lift is a
@@ -801,10 +865,10 @@ monotone twist map are in the file `GeneratingFunction.lean` of the first folder
 `TauCeti/Examples/Dynamics/TwistMap`. A homeomorphism of an open strip is described there as a homeomorphism between open subsets of the
 plane, Mathlib's `OpenPartialHomeomorph`, whose source and target are the strip.
 
-Not formalised are {prf:ref}`lem-image-of-a-vertical-line`, {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`,
-{prf:ref}`cor-invariant-measure-on-the-annulus`, and {prf:ref}`prop-area-preserving-maps-with-zero-flux`. Some statements are formalised in
-part. In {prf:ref}`prop-twist-lifts-restrict-to-the-open-strip` it is a hypothesis there that the twist lift restricts to a homeomorphism of
-the open strip onto itself. {prf:ref}`cor-orbits-and-the-generating-function` is covered for periodic sequences and the form $y\,dx$, by a
-theorem on closed chains of maps of a strip in `TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean`. The examples treat the standard map
-for every $\varepsilon$, but its generating function only for $\varepsilon=0$, and shears only for single functions $h$. The formal proof of
+Not formalised are {prf:ref}`lem-image-of-a-vertical-line`, {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip` and
+{prf:ref}`prop-decreasing-changes-of-the-height`, {prf:ref}`cor-invariant-measure-on-the-annulus`, and
+{prf:ref}`prop-area-preserving-maps-with-zero-flux`. Some statements are formalised in part.
+{prf:ref}`cor-orbits-and-the-generating-function` is covered for periodic sequences and the form $y\,dx$, by a theorem on closed chains of
+maps of a strip in `TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean`. The examples treat the standard map for every $\varepsilon$, but
+its generating function only for $\varepsilon=0$, and shears only for single functions $h$. The formal proof of
 {prf:ref}`thm-inverse-of-a-twist-lift` is different from the one given here: it uses the intermediate value theorem on a horizontal line.
