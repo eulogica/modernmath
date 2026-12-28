@@ -4,7 +4,9 @@ The topological entropy of a map is a growth rate per unit of time, and so it fo
 combined with another map. If $k\geq1$ steps of a uniformly continuous map are taken as one step, then the entropy is multiplied by $k$. A
 bijective map, for example a homeomorphism, has the same entropy as its inverse. If two maps act side by side on a product space, then their
 entropies are added. For a flow of the real line on a nonempty compact space the first two rules extend to all real times: the entropy of
-the time-$t$ map is $|t|$ times the entropy of the time-one map.
+the time-$t$ map is $|t|$ times the entropy of the time-one map. On a space that is not compact these are rules for the entropy on the whole
+space. For the supremum of the entropies on the compact subsets, which is often called the entropy of the map as well, the rule for the
+inverse can fail.
 
 For example, the maps $\varphi_t(x)=e^tx$ form a flow on the real line. For $t>0$ the map $\varphi_t$ moves two points of the interval
 $[0,1]$ apart by the factor $e^{nt}$ in $n$ steps, and its entropy on this interval is $t$. For $t\leq0$ the maps do not increase distances,
@@ -37,10 +39,11 @@ on compact pieces of orbits (Theorem~\ref{thm:entropy-of-orbit-segments}).
 Page~\ref{sec:topological-entropy}, as on Page~\ref{sec:computing-topological-entropy}. In particular
 $U\circ V=\{(x,z):(x,y)\in U\text{ and }(y,z)\in V\text{ for some }y\}$ for relations $U$ and $V$, the numbers $h(T,F)$ and $h^-(T,F)$
 belong to $[-\infty,+\infty]$, and $h(T,X)$ is the topological entropy of $T\colon X\to X$. In $[-\infty,+\infty]$ we put
-$-\infty+(+\infty)=-\infty$, $0\cdot(\pm\infty)=0$, and $c\cdot(\pm\infty)=\pm\infty$ for real numbers $c>0$; in $\mathbb{N}\cup\{\infty\}$
-we put $0\cdot\infty=0$. Uniform spaces and compact spaces need not be Hausdorff spaces, and maps need not be continuous unless this is
-said. Products of uniform spaces carry the product uniformity (Definition~\ref{def:initial-uniformity}). A flow is a flow in the sense of
-Definition~\ref{def:topological-flow}, and the time maps of a flow $\varphi$ are written $\varphi_t$.
+$-\infty+(+\infty)=-\infty$, $0\cdot(\pm\infty)=0$, and $c\cdot(\pm\infty)=\pm\infty$ for real numbers $c>0$; the supremum of the empty set
+is $-\infty$; in $\mathbb{N}\cup\{\infty\}$ we put $0\cdot\infty=0$. Uniform spaces and compact spaces need not be Hausdorff spaces, and
+maps need not be continuous unless this is said. Products of uniform spaces carry the product uniformity
+(Definition~\ref{def:initial-uniformity}). A flow is a flow in the sense of Definition~\ref{def:topological-flow}, and the time maps of a
+flow $\varphi$ are written $\varphi_t$.
 
 \subsection{Iterates and inverses}\label{sec:entropy-of-iterates-and-inverses}
 
@@ -105,14 +108,14 @@ By the Heine--Cantor theorem (Theorem~\ref{thm:heine-cantor}(1)) the equalities 
 space. Without uniform continuity it can happen, even on a compact set, that the entropy of $T$ is infinite and that of $T^2$ is $0$.
 
 \begin{example}[Iterates of a discontinuous map]\label{ex:iterates-of-a-discontinuous-map}
-\uses{def:topological-entropy, def:metric-space}
+\uses{def:topological-entropy, def:metric-space, def:compact-space, prop:metric-balls}
 Let $X$ consist of the points $(s,0)$ and $(s,1)$ with $s\in[0,1]$ and of a further point $c$. Let the distance of $(s,0)$ and $(t,0)$ be
 $|s-t|$, and let any other two different points have the distance $1$. This is a metric. Let $T(s,0)=(s,1)$, $T(s,1)=c$, and $T(c)=c$. For
 the compact set $F=\{(s,0):s\in[0,1]\}$ we have $h(T^2,F)=0$ and $h(T,F)=+\infty$.
 \end{example}
 
 \begin{proof}
-\uses{prop:entropy-of-bounded-covers, prop:entropy-compact, def:dynamical-cover, def:dynamical-entourage, prop:metric-balls}
+\uses{prop:entropy-of-bounded-covers, prop:entropy-compact, def:dynamical-cover, def:dynamical-entourage}
 The triangle inequality holds because the distance of two points $(s,0)$ and $(t,0)$ is at most $1$. The map $T^2$ is constant. So for every
 entourage $U$ and $n\geq1$ we have $U^{T^2}_n=U$, and $\mathrm{cov}_n(T^2,F,U)=\mathrm{cov}_1(T^2,F,U)$ is finite by
 Proposition~\ref{prop:entropy-compact}(1), since $T^2$ is uniformly continuous. By Proposition~\ref{prop:entropy-of-bounded-covers} we get
@@ -159,6 +162,13 @@ $T^{-1}$ have the same cover entropies on $F$ for every entourage $U$, with uppe
 
 The condition $T(F)=F$ cannot be replaced by $T(F)\subseteq F$. For the map $T(x)=\frac x2$ of $\mathbb{R}$ with the metric $|x-y|$ and for
 $F=[0,1]$ we have $T(F)\subseteq F$, $h(T,F)=0$, and $h(T^{-1},F)=\log2$ by Example~\ref{ex:entropy-depends-on-the-metric}(1).
+
+On a space $X$ that is not compact the theorem speaks of the number $h(T,X)$ and not of the Bowen entropy, the supremum of the entropies on
+the compact subsets (Proposition~\ref{prop:entropy-metric}). For the map $T(x)=2x$ of $\mathbb{R}$ with the metric $|x-y|$ the Bowen entropy
+is at least $\log2$ by the same example. The Bowen entropy of $T^{-1}$ is $0$, because $T^{-1}$ is $1$-Lipschitz and compact sets are
+totally bounded (Corollary~\ref{cor:entropy-of-nonexpansive-maps}(1) and Proposition~\ref{prop:totally-bounded-sets}(3)). But
+$h(T,\mathbb{R})=h(T^{-1},\mathbb{R})=+\infty$, because $\mathbb{R}$ is not totally bounded
+(Proposition~\ref{prop:entropy-on-sets-that-are-not-totally-bounded}).
 
 \begin{corollary}[Entropy of integer powers]\label{cor:entropy-of-integer-powers}
 \uses{def:topological-entropy, def:totally-bounded-uniform}
@@ -261,7 +271,7 @@ h(\sigma,F)=h(\sigma,G)=h(\sigma\times\sigma,F\times G)=\log2\quad\text{and}\qua
 
 \begin{proof}
 \uses{prop:entropy-basic, prop:covers-and-nets-of-products, lem:growth-rates-along-sequences, def:dynamical-cover, def:dynamical-entourage,
-  def:uniform-structure}
+  def:uniform-structure, def:initial-uniformity}
 For $m\in\mathbb{N}$ let $E_m$ be the set of the pairs $(x,y)$ with $x_i=y_i$ for all $i<m$. By Definition~\ref{def:initial-uniformity} the
 sets $E_m$ with $m\geq1$ form a fundamental system of entourages of $X$. Let $m,n\geq1$. Then $(E_m)^\sigma_n=E_{m+n-1}$. This is an
 equivalence relation, whose classes are given by the first $m+n-1$ letters. A dynamical cover of a set contains a point of every class that
@@ -286,6 +296,11 @@ Proposition~\ref{prop:entropy-basic}(4).
 
 The example shows also that $h^-(T,F)$ can be less than $h(T,F)$ if $T(F)$ is not contained in $F$.
 
+The equation $h(S\times T,X\times Y)=h(S,X)+h(T,Y)$ is again about the entropies on the whole spaces. For uniformly continuous maps of
+metric spaces the Bowen entropy of $S\times T$ is at most the sum of the Bowen entropies of $S$ and $T$, by
+Theorem~\ref{thm:entropy-of-products}(1), because a compact subset of $X\times Y$ is contained in the product of its two projections, which
+are compact. On spaces that are not compact it can be less than the sum, as examples show that are named in the History.
+
 For numbers $t_i\in[0,+\infty]$ with $i\in I$ let $\sum_{i\in I}t_i$ be the supremum of the sums $\sum_{i\in J}t_i$ over all finite sets
 $J\subseteq I$. The entropy of an infinite product is the sum of the entropies in this sense, because every entourage of the product
 contains one that restricts only finitely many coordinates.
@@ -300,8 +315,8 @@ h(T,X)=\sum_{i\in I}h(T_i,X_i).
 \end{theorem}
 
 \begin{proof}
-\uses{thm:entropy-of-products, cor:entropy-semiconjugacy, thm:entropy-semiconjugacy, prop:initial-uniformity, prop:cover-numbers,
-  cor:entropy-of-a-point, prop:entropy-basic}
+\uses{thm:entropy-of-products, cor:entropy-semiconjugacy, thm:entropy-semiconjugacy, prop:initial-uniformity, def:initial-uniformity,
+  prop:cover-numbers, cor:entropy-of-a-point, prop:entropy-basic}
 If $I=\emptyset$, then $X$ has exactly one point, and both sides are $0$ by Corollary~\ref{cor:entropy-of-a-point}. Let $I\neq\emptyset$.
 For a nonempty finite set $J\subseteq I$ let $X_J=\prod_{i\in J}X_i$, let $T_J$ be the product of the maps $T_i$ with $i\in J$, and let
 $\pi_J\colon X\to X_J$ be the projection. We have
@@ -362,7 +377,7 @@ but it is mapped into another fibre.
 
 \begin{theorem}[Entropy and fibres]\label{thm:entropy-and-fibres}
 \uses{def:topological-entropy, def:compact-space, def:hausdorff-space, def:continuous-map}
-Let $X$ be a nonempty compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and
+Let $X$ be a compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and
 $\varphi\colon X\to Y$ be continuous maps, and let $R\colon Y\to Y$ be a map with $\varphi\circ S=R\circ\varphi$. Then
 \[
 h(S,X)\leq h(R,\varphi(X))+\sup_{y\in\varphi(X)}h(S,\varphi^{-1}(y)).
@@ -373,7 +388,8 @@ h(S,X)\leq h(R,\varphi(X))+\sup_{y\in\varphi(X)}h(S,\varphi^{-1}(y)).
 \uses{cor:entropy-semiconjugacy, prop:entropy-basic, prop:entropy-compact, prop:uniform-topology, prop:entourage-bases, prop:compact-sets,
   thm:compact-sets-hausdorff, thm:lebesgue-uniform, def:dynamical-cover, def:dynamical-entourage, def:uniform-structure,
   prop:product-sections, prop:hausdorff-permanence}
-We have $R(\varphi(X))=\varphi(S(X))\subseteq\varphi(X)$. By Corollary~\ref{cor:entropy-semiconjugacy}(2) the number $h(R,\varphi(X))$ is
+If $X$ is empty, then all terms are $-\infty$ (Proposition~\ref{prop:entropy-basic}(1)). Let $X$ be nonempty. We have
+$R(\varphi(X))=\varphi(S(X))\subseteq\varphi(X)$. By Corollary~\ref{cor:entropy-semiconjugacy}(2) the number $h(R,\varphi(X))$ is
 the entropy of the restriction of $R$ to the uniform subspace $\varphi(X)$. So we may replace $Y$ by $\varphi(X)$ and assume that $\varphi$
 is surjective. Then $Y$ is a compact Hausdorff space (Propositions~\ref{prop:compact-sets}(3) and~\ref{prop:hausdorff-permanence}). Let
 $a=\sup_{y\in Y}h(S,\varphi^{-1}(y))$. We may assume that $a<+\infty$. Since the fibres are nonempty, $a\geq0$ by
@@ -423,12 +439,17 @@ $h_{\mathrm{cov}}(S,X,U)\leq h_{\mathrm{cov}}(R,Y,Q^{-1})+a+\gamma\leq h(R,Y)+a+
 follows.
 \end{proof}
 
-The space $Y$ has to be a Hausdorff space. If $Y$ is the set $X$ with the coarsest uniformity $\{X\times X\}$, $\varphi$ the identity map,
-and $R=S$, then $h(R,Y)=0$, and all fibres have one point, whatever the entropy of $S$ is.
+The space $Y$ has to be a Hausdorff space. If $X$ is nonempty, $Y$ is the set $X$ with the coarsest uniformity $\{X\times X\}$, $\varphi$ is
+the identity map, and $R=S$, then $h(R,Y)=0$, and all fibres have one point, whatever the entropy of $S$ is. The space $X$ has to be
+compact. Let $X=\mathbb{N}$ with the discrete uniformity, let $Y=\{\frac1{n+1}:n\in\mathbb{N}\}$ with the metric $|x-y|$, let
+$\varphi(n)=\frac1{n+1}$, and let $S$ and $R$ be the identity maps. The fibres have one point, and $h(R,Y)=0$ by
+Corollary~\ref{cor:entropy-of-nonexpansive-maps}(2), because $Y$ is a subset of $[0,1]$ and so totally bounded
+(Proposition~\ref{prop:totally-bounded-sets}(1) to~(3)). But $h(S,X)=+\infty$ by
+Proposition~\ref{prop:entropy-on-sets-that-are-not-totally-bounded}.
 
 \begin{corollary}[Factors with small fibres]\label{cor:entropy-of-factors-with-small-fibres}
-\uses{def:topological-entropy, def:compact-space, def:hausdorff-space, def:continuous-map, def:metric-space}
-Let $X$ be a nonempty compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and
+\uses{def:topological-entropy, def:compact-space, def:hausdorff-space, def:continuous-map, def:metric-space, prop:metric-balls}
+Let $X$ be a compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and
 $\varphi\colon X\to Y$ be continuous maps, let $\varphi$ be surjective, and let $R\colon Y\to Y$ be a map with
 $\varphi\circ S=R\circ\varphi$. In each of the following cases $h(S,X)=h(R,Y)$.
 \begin{enumerate}
@@ -441,7 +462,8 @@ $\varphi\circ S=R\circ\varphi$. In each of the following cases $h(S,X)=h(R,Y)$.
 \uses{thm:entropy-and-fibres, cor:entropy-semiconjugacy, thm:heine-cantor, cor:entropy-of-a-point, prop:entropy-basic,
   prop:entropy-of-bounded-covers, prop:totally-bounded-sets, prop:metric-balls, prop:cover-numbers, def:dynamical-cover,
   def:dynamical-entourage}
-The map $\varphi$ is uniformly continuous (Theorem~\ref{thm:heine-cantor}(1)). So $h(R,Y)\leq h(S,X)$ by
+If $X$ is empty, then so is $Y$, and both numbers are $-\infty$ (Proposition~\ref{prop:entropy-basic}(1)). Let $X$ be nonempty. The map
+$\varphi$ is uniformly continuous (Theorem~\ref{thm:heine-cantor}(1)). So $h(R,Y)\leq h(S,X)$ by
 Corollary~\ref{cor:entropy-semiconjugacy}(1). By Theorem~\ref{thm:entropy-and-fibres} it is enough to show that $h(S,\varphi^{-1}(y))=0$ for
 every $y\in Y$. In the case (1) this follows from Corollary~\ref{cor:entropy-of-a-point} and Proposition~\ref{prop:entropy-basic}(3).
 
@@ -529,7 +551,7 @@ $h(\varphi)=h(\varphi_1,X)$.
 \end{definition}
 
 \begin{theorem}[Entropy of flows]\label{thm:entropy-of-flows}
-\uses{def:entropy-of-a-flow, def:compact-space}
+\uses{def:entropy-of-a-flow, def:topological-entropy, def:topological-flow, def:compact-space}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a nonempty compact uniform space $X$. Then $h(\varphi_t,X)=|t|\,h(\varphi)$ for every
 $t\in\mathbb{R}$, where $0\cdot(+\infty)=0$. The same holds for the lower limits: $h^-(\varphi_t,X)=|t|\,h^-(\varphi_1,X)$.
 \end{theorem}
@@ -544,12 +566,13 @@ Theorem~\ref{thm:entropy-of-the-inverse}. The map $\varphi_0$ is the identity, a
 follows from the first one, because $h^-(\varphi_t,X)=h(\varphi_t,X)$ for every $t$ by Theorem~\ref{thm:entropy-inf-sup}.
 \end{proof}
 
-So the entropy of a flow depends on the unit of time. For $c\in\mathbb{R}$ the flow $t\mapsto\varphi_{ct}$ has the entropy
-$h(\varphi_c,X)=|c|\,h(\varphi)$, and the reversed flow $t\mapsto\varphi_{-t}$ has the same entropy as $\varphi$. Whether the entropy is
-$0$, positive and finite, or infinite does not depend on the unit of time.
+So the entropy of a flow depends on the unit of time. Let $\varphi$ be a flow of $\mathbb{R}$ on a nonempty compact uniform space $X$. For
+$c\in\mathbb{R}$ the change of time $t\mapsto\varphi_{ct}$ (Definition~\ref{def:operations-on-flows}(1)) has the entropy
+$h(\varphi_c,X)=|c|\,h(\varphi)$. The reversed flow $t\mapsto\varphi_{-t}$ (Definition~\ref{def:operations-on-flows}(2)) has the same
+entropy as $\varphi$. A change of time with $c\neq0$ preserves whether the entropy is $0$, positive and finite, or infinite.
 
 \begin{example}[A linear flow]\label{ex:entropy-of-a-linear-flow}
-\uses{def:topological-flow, def:topological-entropy}
+\uses{def:topological-flow, def:topological-entropy, prop:metric-balls}
 Let $\mathbb{R}$ carry the metric $|x-y|$, and let $\varphi_t(x)=e^tx$. This is a flow of $\mathbb{R}$ on $\mathbb{R}$, and
 $h(\varphi_t,[0,1])=\max(t,0)$ for every $t\in\mathbb{R}$.
 \end{example}
@@ -577,14 +600,14 @@ U^\varphi_t=\{(x,y)\in X\times X:(\varphi_s(x),\varphi_s(y))\in U\text{ for }0\l
 \end{definition}
 
 \begin{proposition}[Dynamical entourages of flows]\label{prop:flow-dynamical-entourages}
-\uses{def:flow-dynamical-entourage, def:dynamical-entourage}
+\uses{def:flow-dynamical-entourage, def:dynamical-entourage, def:operations-on-flows}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, let $U$ and $V$ be relations on $X$, let $a,b,t\geq0$ be real numbers,
 and let $n\in\mathbb{N}$.
 \begin{enumerate}
 \item If $(x,y)\in U^\varphi_a$ and $(\varphi_a(x),\varphi_a(y))\in U^\varphi_b$, then $(x,y)\in U^\varphi_{a+b}$.
 \item We have $U^\varphi_t\circ V^\varphi_t\subseteq(U\circ V)^\varphi_t$ and $(U^\varphi_t)^{-1}=(U^{-1})^\varphi_t$.
 \item We have $U^\varphi_n\subseteq U^{\varphi_1}_n$. If $V\subseteq U^\varphi_1$ and $n\geq1$, then $V^{\varphi_1}_n\subseteq U^\varphi_n$.
-\item Let $c>0$, and let $\psi$ be the flow $t\mapsto\varphi_{ct}$. Then $U^\psi_t=U^\varphi_{ct}$.
+\item Let $c>0$, and let $\psi$ be the change of time $t\mapsto\varphi_{ct}$ of $\varphi$. Then $U^\psi_t=U^\varphi_{ct}$.
 \end{enumerate}
 \end{proposition}
 
@@ -604,8 +627,10 @@ $(\varphi_s(x),\varphi_s(y))\in U$.
 (4) If $s$ runs through the interval $[0,t]$, then $cs$ runs through the interval $[0,ct]$.
 \end{proof}
 
+The equation in (4) holds for $c=0$ too, because then both sides are equal to $U$.
+
 \begin{theorem}[Entropy of flows in continuous time]\label{thm:entropy-of-flows-in-continuous-time}
-\uses{def:flow-dynamical-entourage, def:topological-entropy, def:compact-space}
+\uses{def:flow-dynamical-entourage, def:topological-entropy, def:entropy-of-a-flow, def:compact-space}
 Let $\varphi$ be a flow of $\mathbb{R}$ on a compact uniform space $X$, and let $F\subseteq X$. For an entourage $U$ and a real number
 $t\geq0$ let $\mathrm{cov}_t(\varphi,F,U)\in\mathbb{N}\cup\{\infty\}$ be the least number of elements of a finite set $G\subseteq X$ such
 that for every $x\in F$ there is $y\in G$ with $(x,y)\in U^\varphi_t$. Then
@@ -619,7 +644,7 @@ where $U$ runs through the entourages of $X$. In particular the first formula wi
 \end{theorem}
 
 \begin{proof}
-\uses{prop:flow-dynamical-entourages, lem:compact-sets-of-times, def:dynamical-cover, prop:entropy-basic, def:entropy-of-a-flow}
+\uses{prop:flow-dynamical-entourages, lem:compact-sets-of-times, def:dynamical-cover, prop:entropy-basic}
 If $F$ is empty, then all terms are $-\infty$ (Proposition~\ref{prop:entropy-basic}(1)). Let $F$ be nonempty. Then all numbers of covers are
 at least $1$. For $s\leq t$ we have $U^\varphi_t\subseteq U^\varphi_s$, and so $\mathrm{cov}_s(\varphi,F,U)\leq\mathrm{cov}_t(\varphi,F,U)$.
 
@@ -682,17 +707,19 @@ for all integer powers of a homeomorphism \cite[Property~11, p.~310, and Theorem
 pp.~311--312]{AdlerKonheimMcAndrew1965}. It also states the sum formula for products \cite[Theorem~3, p.~312]{AdlerKonheimMcAndrew1965}.
 Goodwyn remarked in 1971 that one half of the proof uses an equation for the numbers of sets in products of open covers that does not hold
 in general, and proved the formula for continuous maps of compact Hausdorff spaces \cite[p.~445 and Theorem~2]{Goodwyn1971}, and for
-arbitrary families of such maps \cite[Theorem~3, p.~451]{Goodwyn1971}.
+arbitrary families of such maps \cite[Theorem~3, p.~450]{Goodwyn1971}.
 
-Bowen proved the power rule in 1971 for uniformly continuous maps of metric spaces, for the entropy that is the supremum over the compact
-subsets \cite[Proposition~4, p.~403]{Bowen1971}. Hood gave a shorter proof of the product formula for compact Hausdorff spaces in 1974, by
-means of uniformities and with limits in place of upper limits. Hood also reports a remark of Walters: since upper limits are not additive,
-the proof of the formula for uniformly continuous maps of metric spaces in Bowen's paper has a gap \cite[p.~635]{Hood1974}. Walters's book
-proves the inequality for uniformly continuous maps of metric spaces and the equality if one of the two spaces is compact, with an upper
-limit for one map and a lower limit for the other one as in Theorem~\ref{thm:entropy-of-products}. It mentions examples of Hulse,
-translations of the real line with special metrics, for which the inequality is strict, and it notes that for the usual metric of
-$\mathbb{R}$ the maps $x\mapsto2x$ and $x\mapsto\frac x2$ have different entropies \cite[Theorem~7.10, pp.~174--176, and Remark~16,
-p.~176]{Walters1982}.
+For maps of metric spaces that need not be compact Bowen and Walters mean by the entropy the Bowen entropy, the supremum of the entropies on
+the compact subsets (Proposition~\ref{prop:entropy-metric}). In 1971 Bowen proved the power rule for the Bowen entropy of uniformly
+continuous maps of metric spaces \cite[Proposition~4, p.~403]{Bowen1971}. Hood gave a shorter proof of the product formula for compact
+Hausdorff spaces in 1974, by means of uniformities and with limits in place of upper limits. Hood also reports a remark of Walters: since
+upper limits are not additive, Bowen's proof of the product formula for the Bowen entropy of uniformly continuous maps of metric spaces has
+a gap \cite[p.~635]{Hood1974}. Walters's book proves that the Bowen entropy of a product of two uniformly continuous maps of metric spaces
+is at most the sum of the two Bowen entropies, with equality if one of the two spaces is compact. The proof takes an upper limit for one map
+and a lower limit for the other one, as the proof of Theorem~\ref{thm:entropy-of-products} does. The book mentions examples of Hulse,
+translations of the real line with special metrics, for which the Bowen entropy of the product is less than the sum, and it notes that for
+the usual metric of $\mathbb{R}$ the maps $x\mapsto2x$ and $x\mapsto\frac x2$ have different Bowen entropies \cite[Theorem~7.10,
+pp.~174--176, and Remark~16, p.~176]{Walters1982}.
 
 Adler, Konheim, and McAndrew asked about continuous maps of a product of two compact spaces that map every fibre over the first factor
 homeomorphically onto itself: is the entropy the largest entropy on a fibre \cite[Conjecture~5, pp.~318--319]{AdlerKonheimMcAndrew1965}?
@@ -713,8 +740,8 @@ deduced the equation in 1970 for compact metric spaces of finite dimension from 
 it before, without publishing the proof \cite[Corollary~2, p.~21]{Dinaburg1970}. In 1971 Dinaburg proved it for flows on all compact metric
 spaces, as a corollary of the formula for the entropy by the distances of orbits during time intervals \cite[Theorem~1.3 and Corollary~1.4,
 pp.~345--346]{Dinaburg1971}. This formula is Theorem~\ref{thm:entropy-of-flows-in-continuous-time} for compact metric spaces and $F=X$. In
-the same year Bowen published the short proof that is followed here, for $t>0$ and for semiflows of maps of a metric space that are
-uniformly equicontinuous on bounded intervals of time \cite[Proposition~21, p.~413]{Bowen1971}.
+the same year Bowen published the short proof that is followed here, for the Bowen entropy, for $t>0$, and for semiflows of maps of a metric
+space that are uniformly equicontinuous on bounded intervals of time \cite[Proposition~21, p.~413]{Bowen1971}.
 
 That the entropy of the time maps is $0$ on a compact piece of an orbit was used by Bowen in 1972 for flows on compact metric spaces, in the
 proof that the time maps of certain flows are entropy-expansive \cite[Example~1.6, pp.~325--326]{Bowen1972EntropyExpansive}. The rules for
