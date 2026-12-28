@@ -1,0 +1,489 @@
+\section{Preperiodic points}\label{sec:preperiodic-points}
+
+A point is preperiodic under a map if some iterate of the map sends it to a periodic point. This means that its forward orbit is finite:
+after a number of steps, the preperiod, the orbit runs round a cycle. For example, the multiplication by $2$ of the residue classes modulo
+$12$ sends $1$ to $2$, then to $4$ and $8$, and then to $4$ again. So the class of $1$ is not periodic, but it is preperiodic with preperiod
+$2$, and its orbit ends in a cycle with two points.
+
+This page contains, as its main results, the theorem that the preperiod and the eventual period describe a finite orbit completely
+(Theorem~\ref{thm:shape-of-a-finite-orbit}); for a map of a finite set, the theorems that the images of its high iterates are the set of the
+periodic points (Theorem~\ref{thm:images-of-iterates-on-finite-sets}) and that its iterates with the exponents $n!$ are finally constant and
+idempotent (Theorem~\ref{thm:factorial-iterates-on-finite-sets}); the theorem that the preperiodic points of the map $x\mapsto x^d$ with
+$d\geq2$ on a group, or on a monoid with left cancellation, are the elements of finite order
+(Theorem~\ref{thm:preperiodic-points-of-power-maps}); the theorem that the fixed points of the iterates of a map are sorted by the periodic
+orbits (Theorem~\ref{thm:fixed-points-of-iterates-by-orbits}), which gives a formula for the number of the periodic orbits of a given length
+(Corollary~\ref{cor:number-of-periodic-orbits}); and the product formula for the zeta function of a map
+(Theorem~\ref{thm:product-formula-for-zeta-functions}).
+
+It also contains the definition of preperiodic points (Definition~\ref{def:preperiodic-point}); their behaviour under iteration
+(Proposition~\ref{prop:preperiodic-points-under-iteration}) and under semiconjugacies
+(Proposition~\ref{prop:preperiodic-points-under-semiconjugacies}); the preperiods and eventual periods for iterates, images, and products
+(Proposition~\ref{prop:rules-for-preperiods}); the preperiods and eventual periods for the maps $x\mapsto x^d$
+(Proposition~\ref{prop:preperiods-of-power-maps}); the definition of periodic orbits (Definition~\ref{def:periodic-orbit}) and their
+properties (Proposition~\ref{prop:periodic-orbits}); the description of periodic points by cyclic chains
+(Proposition~\ref{prop:cyclic-chains}); and examples (Example~\ref{ex:preperiodic-points}).
+
+\paragraph{Conventions.} The notation is that of Page~\ref{sec:periodic-points}. In particular $\mathbb{N}=\{0,1,2,\dots\}$, $f^0$ is the
+identity, $\mathrm{Per}_n(f)$ is the set of the points $x$ with $f^n(x)=x$, $\mathrm{Per}(f)$ is the union of the sets $\mathrm{Per}_n(f)$
+with $n\geq1$, and $p_f(x)$ is the minimal period of $x$, which is $0$ if $x$ is not periodic. A map $\varphi\colon X\to Y$ semiconjugates
+$f\colon X\to X$ to $g\colon Y\to Y$ if $\varphi\circ f=g\circ\varphi$. The forward orbit of $x$ is $O^+_f(x)=\{f^n(x):n\in\mathbb{N}\}$.
+The number of elements of a finite set $A$ is $|A|$.
+
+\subsection{Definition and first properties}\label{sec:pre-definition}
+
+\begin{definition}[Preperiodic points, preperiod, eventual period]\label{def:preperiodic-point}
+\uses{def:periodic-point}
+\source{see also \cite[p.~168]{CallSilverman1993} (points of a variety with a finite forward orbit);
+  \cite[Expos\'e~IV, \S~4, p.~29]{DouadyHubbard2007} (for strictly preperiodic points)}
+Let $f\colon X\to X$ be a map of a set $X$. A point $x\in X$ is a \emph{preperiodic point} of $f$ if $f^m(x)\in\mathrm{Per}(f)$ for some
+$m\in\mathbb{N}$. The least such $m$ is the \emph{preperiod} of $x$, and the minimal period of $f^m(x)$ for this $m$ is the \emph{eventual
+period} of $x$. The set of the preperiodic points of $f$ is denoted by $\mathrm{PrePer}(f)$. A preperiodic point is \emph{strictly
+preperiodic} if it is not periodic, that is, if its preperiod is not $0$.
+\end{definition}
+
+By Proposition~\ref{prop:finite-forward-orbits}(2) a point $x$ is preperiodic if and only if its forward orbit is finite, and if and only if
+$f^m(x)=f^n(x)$ for some $m<n$. A periodic point has the preperiod $0$, and its eventual period is its minimal period. Preperiodic points
+are also called eventually periodic. Points with an infinite forward orbit are sometimes called wandering. This is a different notion from
+the wandering points of a continuous map on Page~\ref{sec:non-wandering-points}.
+
+\begin{proposition}[Preperiodic points and iteration]\label{prop:preperiodic-points-under-iteration}
+\uses{def:preperiodic-point}
+Let $f\colon X\to X$ be a map of a set $X$, and let $x\in X$.
+\begin{enumerate}
+\item Every periodic point of $f$ is preperiodic. If $X$ is finite, then $\mathrm{PrePer}(f)=X$.
+\item For $k\in\mathbb{N}$ the point $f^k(x)$ is preperiodic if and only if $x$ is preperiodic. So
+  $f^{-1}(\mathrm{PrePer}(f))=\mathrm{PrePer}(f)$ and $f(\mathrm{PrePer}(f))\subseteq\mathrm{PrePer}(f)$.
+\item If $k\geq1$, then $\mathrm{PrePer}(f^k)=\mathrm{PrePer}(f)$.
+\item If $x$ is not preperiodic and $F\subseteq X$ is a finite set, then $f^n(x)\in F$ for only finitely many $n\in\mathbb{N}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:preperiodic-point, prop:finite-forward-orbits, prop:periodic-points}
+(1) If $x\in\mathrm{Per}(f)$, then $m=0$ satisfies the condition in Definition~\ref{def:preperiodic-point}. If $X$ is finite, then every
+forward orbit is finite, and the claim follows from Proposition~\ref{prop:finite-forward-orbits}(2).
+
+(2) If $f^m(f^k(x))$ is periodic, then so is $f^{m+k}(x)$, which is the same point. Conversely let $f^m(x)$ be periodic. Then
+$f^m(f^k(x))=f^k(f^m(x))$ is periodic by Proposition~\ref{prop:periodic-points}(1). The case $k=1$ gives the two claims on sets.
+
+(3) By Proposition~\ref{prop:finite-forward-orbits}(2) a point $x$ is preperiodic for $f^k$ if and only if $f^{ki}(x)=f^{kj}(x)$ for some
+$i<j$. This implies that $x$ is preperiodic for $f$, because $ki<kj$. Conversely, if $x$ is preperiodic for $f$, then the set $O^+_f(x)$ is
+finite. It contains $O^+_{f^k}(x)$, and so $x$ is preperiodic for $f^k$.
+
+(4) By Proposition~\ref{prop:finite-forward-orbits}(2) the points $f^n(x)$ with $n\in\mathbb{N}$ are distinct. So each element of $F$ is
+$f^n(x)$ for at most one $n$.
+\end{proof}
+
+In (3) the condition $k\geq1$ is necessary, since every point is fixed by $f^0$.
+
+\begin{proposition}[Preperiodic points and semiconjugacies]\label{prop:preperiodic-points-under-semiconjugacies}
+\uses{def:preperiodic-point}
+Let $\varphi\colon X\to Y$ be a map of sets that semiconjugates $f\colon X\to X$ to $g\colon Y\to Y$.
+\begin{enumerate}
+\item If $x\in X$ is a preperiodic point of $f$, then $\varphi(x)$ is a preperiodic point of $g$.
+\item If $\varphi$ is injective, then $\varphi^{-1}(\mathrm{PrePer}(g))=\mathrm{PrePer}(f)$.
+\item If $\varphi$ is bijective, then $\varphi(\mathrm{PrePer}(f))=\mathrm{PrePer}(g)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:finite-forward-orbits}
+We have $g^n(\varphi(x))=\varphi(f^n(x))$ for all $n\in\mathbb{N}$. Hence $\varphi(O^+_f(x))=O^+_g(\varphi(x))$. If the first orbit is
+finite, then so is the second one, and the converse holds if $\varphi$ is injective. By Proposition~\ref{prop:finite-forward-orbits}(2) this
+proves (1) and (2). If $\varphi$ is bijective, then $\varphi(\varphi^{-1}(B))=B$ for every $B\subseteq Y$, and (3) follows from (2).
+\end{proof}
+
+In (3) it is not enough that $\varphi$ is surjective. The map $n\mapsto n+1$ of $\mathbb{N}$ has no preperiodic points, and the map from
+$\mathbb{N}$ onto a set with one point semiconjugates it to the identity.
+
+\subsection{The shape of a finite orbit}\label{sec:pre-shape}
+
+The iterates of a preperiodic point form a path that leads into a cycle, like the Greek letter $\rho$.
+
+\begin{theorem}[Shape of a finite orbit]\label{thm:shape-of-a-finite-orbit}
+\uses{def:preperiodic-point}
+Let $f\colon X\to X$ be a map of a set $X$, and let $x$ be a preperiodic point of $f$ with preperiod $m$ and eventual period $p$. Let
+$i,j,k,n\in\mathbb{N}$.
+\begin{enumerate}
+\item The point $f^k(x)$ is periodic if and only if $k\geq m$. In this case its minimal period is $p$.
+\item If $i\leq j$, then $f^i(x)=f^j(x)$ if and only if $i=j$, or $i\geq m$ and $p$ divides $j-i$.
+\item The forward orbit of $x$ has exactly $m+p$ points, and these are $x,f(x),\dots,f^{m+p-1}(x)$. The last $p$ of them are periodic, and
+  the first $m$ are not.
+\item Let $N$ be the number of points of the forward orbit of $x$. If $k\geq N-1$ and $n\geq N$, then $f^k(x)$ is fixed by $f^{n!}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:periodic-points, thm:minimal-period}
+(1) Let $y=f^m(x)$. By definition, $y$ is periodic with minimal period $p$, and $f^k(x)$ is not periodic for $k<m$. For $k\geq m$ we have
+$f^k(x)=f^{k-m}(y)$. This point is periodic by Proposition~\ref{prop:periodic-points}(1), with minimal period $p$ by
+Theorem~\ref{thm:minimal-period}(3).
+
+(2) Let $i<j$, and let $z=f^i(x)$. Then $f^j(x)=f^{j-i}(z)$. If this point is $z$, then $z$ is periodic, and so $i\geq m$ by (1). If
+$i\geq m$, then $z$ has the minimal period $p$ by (1), and $f^{j-i}(z)=z$ if and only if $p$ divides $j-i$ by
+Theorem~\ref{thm:minimal-period}(1).
+
+(3) If $i<j<m+p$ and $i\geq m$, then $0<j-i<p$. So the points $f^k(x)$ with $k<m+p$ are distinct by (2). For $k\geq m+p$ we have
+$f^k(x)=f^{k-p}(x)$ by (2), because $k-p\geq m$. By induction on $k$ every point of the forward orbit is one of the points
+$x,\dots,f^{m+p-1}(x)$. The last claim is (1).
+
+(4) By (3) we have $N=m+p$, where $p\geq1$. So $k\geq m$, and $p\leq n$ divides $n!$. Then $f^{k+n!}(x)=f^k(x)$ by (2).
+\end{proof}
+
+By (1), the eventual period of $x$ is the minimal period of each periodic point in the forward orbit of $x$.
+
+\begin{proposition}[Rules for preperiods and eventual periods]\label{prop:rules-for-preperiods}
+\uses{def:preperiodic-point}
+Let $f\colon X\to X$ and $g\colon Y\to Y$ be maps of sets, and let $x$ be a preperiodic point of $f$ with preperiod $m$ and eventual period
+$p$.
+\begin{enumerate}
+\item The point $f(x)$ has the preperiod $\max(m-1,0)$ and the eventual period $p$.
+\item For $k\geq1$ the point $x$ has, as a preperiodic point of $f^k$, the preperiod $\lceil\frac mk\rceil$ and the eventual period
+  $\frac p{\gcd(p,k)}$.
+\item Let $\varphi\colon X\to Y$ be a map that semiconjugates $f$ to $g$. Then the preperiod of $\varphi(x)$ is at most $m$, and its
+  eventual period divides $p$. If $\varphi$ is injective, then $\varphi(x)$ has the preperiod $m$ and the eventual period $p$.
+\item A point $(x',y)$ of $X\times Y$ is preperiodic for the map $f\times g\colon(x',y)\mapsto(f(x'),g(y))$ if and only if $x'$ is
+  preperiodic for $f$ and $y$ is preperiodic for $g$. If $y$ has the preperiod $n$ and the eventual period $q$, then $(x,y)$ has the
+  preperiod $\max(m,n)$ and the eventual period $\operatorname{lcm}(p,q)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:shape-of-a-finite-orbit, prop:minimal-period-operations, prop:periodic-points, thm:minimal-period,
+  prop:preperiodic-points-under-semiconjugacies}
+We use Theorem~\ref{thm:shape-of-a-finite-orbit}(1) without mention: $p_f(f^k(x))$ is $p$ for $k\geq m$ and $0$ for $k<m$.
+
+(1) The point $f^k(f(x))=f^{k+1}(x)$ is periodic if and only if $k\geq m-1$, and then it has the minimal period $p$.
+
+(2) For $i\in\mathbb{N}$ let $z=(f^k)^i(x)=f^{ki}(x)$. By Proposition~\ref{prop:minimal-period-operations}(1) the minimal period of $z$ for
+$f^k$ is the quotient of $p_f(z)$ by $\gcd(p_f(z),k)$. So $z$ is periodic for $f^k$ if and only if $ki\geq m$, that is,
+$i\geq\lceil\frac mk\rceil$, and then its minimal period for $f^k$ is $\frac p{\gcd(p,k)}$.
+
+(3) Let $z=f^k(x)$, so that $g^k(\varphi(x))=\varphi(z)$. If $k\geq m$, then $z\in\mathrm{Per}_p(f)$, and $\varphi(z)\in\mathrm{Per}_p(g)$
+by Proposition~\ref{prop:periodic-points}(3). So the preperiod of $\varphi(x)$ is at most $m$, and its eventual period divides $p$ by
+Theorem~\ref{thm:minimal-period}(1). If $\varphi$ is injective, then $g^n(\varphi(z))=\varphi(f^n(z))$ is equal to $\varphi(z)$ if and only
+if $f^n(z)=z$. So $\varphi(z)$ has the same minimal period as $z$, for every $k$.
+
+(4) If $x'$ and $y$ are preperiodic, then $(f\times g)^k(x',y)=(f^k(x'),g^k(y))$ is periodic for large $k$, because its minimal period is
+$\operatorname{lcm}\bigl(p_f(f^k(x')),p_g(g^k(y))\bigr)$ by Proposition~\ref{prop:minimal-period-operations}(3). Conversely, the projections
+of $X\times Y$ to $X$ and $Y$ semiconjugate $f\times g$ to $f$ and to $g$, and
+Proposition~\ref{prop:preperiodic-points-under-semiconjugacies}(1) applies. For $x'=x$ the least common multiple is not $0$ if and only if
+$k\geq m$ and $k\geq n$, and then it is $\operatorname{lcm}(p,q)$.
+\end{proof}
+
+\subsection{Maps of finite sets}\label{sec:pre-finite-sets}
+
+Every point is preperiodic under a map of a finite set, and the number of the points bounds all preperiods and periods.
+
+\begin{theorem}[Images of the iterates]\label{thm:images-of-iterates-on-finite-sets}
+\uses{def:periodic-point}
+Let $X$ be a finite set with $N$ elements, and let $f\colon X\to X$ be a map. Then $f^n(X)=\mathrm{Per}(f)$ for all $n\geq N$, and
+\[
+\bigcap_{k\in\mathbb{N}}f^k(X)=\mathrm{Per}(f).
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{prop:preperiodic-points-under-iteration, thm:shape-of-a-finite-orbit, prop:periodic-points}
+Let $y\in\mathrm{Per}(f)$, so that $f^p(y)=y$ for some $p\geq1$, and let $k\in\mathbb{N}$. Then $f^{pk}(y)=y$ by
+Proposition~\ref{prop:periodic-points}(1), and so $y=f^k(f^{pk-k}(y))\in f^k(X)$. Hence $\mathrm{Per}(f)\subseteq f^k(X)$ for every $k$.
+
+Let $n\geq N$ and $x\in X$. By Proposition~\ref{prop:preperiodic-points-under-iteration}(1) the point $x$ is preperiodic. Let $m$ be its
+preperiod. By Theorem~\ref{thm:shape-of-a-finite-orbit}(3) the forward orbit of $x$ has more than $m$ points, and so $m<N\leq n$. Then
+$f^n(x)$ is periodic by Theorem~\ref{thm:shape-of-a-finite-orbit}(1). Hence $f^n(X)\subseteq\mathrm{Per}(f)$. This proves the first claim,
+and the second one follows, because the intersection is contained in $f^N(X)$.
+\end{proof}
+
+If $N\geq1$, then the proof shows that $f^{N-1}(X)=\mathrm{Per}(f)$. The exponent $N-1$ cannot be replaced by a smaller one, as the map of
+$\{0,1,\dots,N-1\}$ with $0\mapsto0$ and $i\mapsto i-1$ for $i\geq1$ shows. For the map $n\mapsto n+1$ of $\mathbb{N}$ the intersection of
+the images and the set of the periodic points are both empty, but no iterate has an empty image. For the map $n\mapsto n+1$ of $\mathbb{Z}$
+the intersection is $\mathbb{Z}$, and there are no periodic points.
+
+\begin{theorem}[Iterates with factorial exponents]\label{thm:factorial-iterates-on-finite-sets}
+\uses{def:periodic-point}
+Let $X$ be a finite set with $N$ elements, let $f\colon X\to X$ be a map, and let $m\geq N$ be an integer.
+\begin{enumerate}
+\item $f^{n!}=f^{m!}$ for all $n\geq m$.
+\item The map $f^{m!}$ is idempotent, that is, $f^{m!}\circ f^{m!}=f^{m!}$, and its image is $\mathrm{Per}(f)$.
+\item The map $f^{m!-1}$ sends $\mathrm{Per}(f)$ into itself, and its restriction to $\mathrm{Per}(f)$ is the inverse of the restriction of
+  $f$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:preperiodic-points-under-iteration, thm:shape-of-a-finite-orbit, thm:images-of-iterates-on-finite-sets, prop:periodic-points}
+Let $x\in X$. By Proposition~\ref{prop:preperiodic-points-under-iteration}(1) the point $x$ is preperiodic. Let $l$ be its preperiod and $p$
+its eventual period. The forward orbit of $x$ has $l+p$ points by Theorem~\ref{thm:shape-of-a-finite-orbit}(3), so that $l+p\leq N\leq m$.
+Hence $m!\geq m\geq l$, and $p$ divides $m!$ and $n!$ for $n\geq m$. By Theorem~\ref{thm:shape-of-a-finite-orbit}(2) we get
+$f^{n!}(x)=f^{m!}(x)$ and $f^{2\cdot m!}(x)=f^{m!}(x)$. This proves (1) and the first claim in (2). The second one is
+Theorem~\ref{thm:images-of-iterates-on-finite-sets}, because $m!\geq m\geq N$.
+
+(3) By Proposition~\ref{prop:periodic-points}(1) the map $f$ and its iterates send $\mathrm{Per}(f)$ into itself. Let $y\in\mathrm{Per}(f)$.
+By (2) we have $y=f^{m!}(x)$ for some $x\in X$, and so $f^{m!}(y)=y$. Since $m!\geq1$, this says that $f(f^{m!-1}(y))=y$ and
+$f^{m!-1}(f(y))=y$.
+\end{proof}
+
+The map $f^{m!}$ is the only idempotent map among the iterates $f^n$ with $n\geq1$. For if $a,b\geq1$ and $f^a$ and $f^b$ are idempotent,
+then $f^a=(f^a)^b=f^{ab}=(f^b)^a=f^b$.
+
+\subsection{Power maps}\label{sec:pre-power-maps}
+
+An element $g$ of a monoid has \emph{finite order} if $g^n=1$ for some $n\geq1$, and the least such $n$ is its \emph{order}.
+
+\begin{theorem}[Preperiodic points of power maps]\label{thm:preperiodic-points-of-power-maps}
+\uses{def:preperiodic-point}
+Let $M$ be a monoid with left cancellation: if $a,b,c\in M$ and $ab=ac$, then $b=c$. Let $d\geq2$ be an integer. An element $g\in M$ is a
+preperiodic point of the map $x\mapsto x^d$ of $M$ if and only if $g$ has finite order.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:finite-forward-orbits}
+The $k$-th iterate of the map sends $g$ to $g^{d^k}$. If $g$ is preperiodic, then $g^{d^i}=g^{d^j}$ for some $i<j$ by
+Proposition~\ref{prop:finite-forward-orbits}(2). We cancel $g^{d^i}$ and obtain $g^n=1$ with $n=d^j-d^i$. Here $n\geq1$, because $d\geq2$.
+Conversely let $g^n=1$ with $n\geq1$. Then every power of $g$ is one of the elements $1,g,\dots,g^{n-1}$. So the forward orbit of $g$ is
+finite, and $g$ is preperiodic by Proposition~\ref{prop:finite-forward-orbits}(2).
+\end{proof}
+
+For $d=1$ every element is a fixed point, and for $d=0$ every element is sent to the fixed point $1$. So the condition $d\geq2$ is
+necessary. Without cancellation an element $e\neq1$ with $e^2=e$ is a fixed point of the map, but it does not have finite order. For an
+element $g$ of an arbitrary semigroup, and $d\geq2$, the same argument shows that $g$ is a preperiodic point of $x\mapsto x^d$ if and only
+if $g$ has only finitely many powers: if $g^a=g^b$ with $1\leq a<b$, then $g^k=g^{k-(b-a)}$ for all $k\geq b$, and so every power of $g$ is
+one of the elements $g,g^2,\dots,g^{b-1}$. For the group $\mathbb{R}/\mathbb{Z}$ and $d=2$ the theorem is
+Proposition~\ref{prop:finite-orbits-of-the-doubling-map}.
+
+\begin{proposition}[Preperiods and periods of power maps]\label{prop:preperiods-of-power-maps}
+\uses{def:preperiodic-point, def:multiplicative-order}
+Let $G$ be a group, $d\in\mathbb{N}$, and let $g\in G$ be an element of finite order $n$. Let $n'$ be the greatest divisor of $n$ that is
+coprime to $d$. Then $g$ is a preperiodic point of the map $x\mapsto x^d$ of $G$. Its preperiod is the least $k\in\mathbb{N}$ such that $n$
+divides $d^kn'$, and its eventual period is the order of $d$ modulo $n'$. In particular $g$ is periodic if and only if $n$ and $d$ are
+coprime.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:action-period, prop:coprime-divisibility, def:multiplicative-order}
+Let $f(x)=x^d$, so that $f^k(g)=g^{d^k}$, where $d^0=1$. The number $n$ is the minimal period of the point $1$ for the map $x\mapsto gx$ of
+$G$. So $g^j=1$ for $j\in\mathbb{Z}$ if and only if $n$ divides $j$, by Proposition~\ref{prop:action-period}.
+
+Let $n=n'n''$. Every prime divisor $q$ of $n''$ divides $d$, because otherwise $n'q$ would be a greater divisor of $n$ that is coprime to
+$d$ (Proposition~\ref{prop:coprime-divisibility}(4)). It follows that $n'$ and $n''$ are coprime, that $n''$ is coprime to $d^l-1$ for every
+$l\geq1$, and that $n''$ divides $d^k$ for large $k$. Moreover $n'$ is coprime to every power of $d$.
+
+Let $k\in\mathbb{N}$ and $l\geq1$. Then $f^{k+l}(g)=f^k(g)$ if and only if $n'n''$ divides $d^k(d^l-1)$. By
+Proposition~\ref{prop:coprime-divisibility}(2) and~(3) this holds if and only if $n'$ divides $d^l-1$ and $n''$ divides $d^k$. The first
+condition holds exactly for the multiples $l$ of the order of $d$ modulo $n'$. So $f^k(g)$ is periodic if and only if $n''$ divides $d^k$,
+and then its minimal period is this order. The condition that $n''$ divides $d^k$ means that $n$ divides $d^kn'$, and it holds for large
+$k$. For $k=0$ it means that $n=n'$, that is, that $n$ and $d$ are coprime.
+\end{proof}
+
+\subsection{Periodic orbits}\label{sec:pre-periodic-orbits}
+
+The periodic points of a map are divided into cycles, which the map permutes cyclically.
+
+\begin{definition}[Periodic orbit]\label{def:periodic-orbit}
+\uses{def:periodic-point, def:flow-orbit}
+Let $f\colon X\to X$ be a map of a set $X$. A \emph{periodic orbit} or \emph{cycle} of $f$ is the forward orbit $O^+_f(x)$ of a periodic
+point $x$ of $f$. The number of its points is its \emph{length}.
+\end{definition}
+
+\begin{proposition}[Properties of periodic orbits]\label{prop:periodic-orbits}
+\uses{def:periodic-orbit}
+Let $f\colon X\to X$ be a map of a set $X$.
+\begin{enumerate}
+\item Let $x$ be a periodic point with minimal period $p$. Then its periodic orbit has the length $p$. It consists of the points
+  $x,f(x),\dots,f^{p-1}(x)$, which all have the minimal period $p$, and $f$ permutes these points cyclically.
+\item Two periodic orbits of $f$ are equal or disjoint. So the periodic orbits form a partition of $\mathrm{Per}(f)$.
+\item Let $x_i$, $i\in I$, be a family of points that contains exactly one point of each periodic orbit, and let $d_i$ be the minimal period
+  of $x_i$. Then for every $y\in\mathrm{Per}(f)$ there are exactly one $i\in I$ and exactly one $j\in\{0,\dots,d_i-1\}$ with $y=f^j(x_i)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:minimal-period, prop:periodic-points}
+(1) By Theorem~\ref{thm:minimal-period}(3) the points $x,\dots,f^{p-1}(x)$ are distinct, they have the minimal period $p$, and each point
+$f^k(x)$ is one of them. The map $f$ sends $f^j(x)$ to $f^{j+1}(x)$, and $f^p(x)=x$.
+
+(2) Let $z=f^i(x)$ be a point of the orbit of $x\in\mathrm{Per}(f)$, and let $p$ be the minimal period of $x$. Then
+$O^+_f(z)\subseteq O^+_f(x)$. Since $f^{pi}(x)=x$ by Proposition~\ref{prop:periodic-points}(1), we have $x=f^{pi-i}(z)\in O^+_f(z)$, and so
+$O^+_f(x)\subseteq O^+_f(z)$. Hence a periodic orbit is the forward orbit of each of its points, and two periodic orbits with a common point
+are equal. Every periodic point lies in its own forward orbit, and all points of a periodic orbit are periodic by (1).
+
+(3) By (2) the point $y$ lies in exactly one periodic orbit, and this is the orbit of $x_i$ for exactly one $i$. By (1) it is $f^j(x_i)$ for
+exactly one $j<d_i$.
+\end{proof}
+
+\begin{theorem}[Fixed points of the iterates, sorted by orbits]\label{thm:fixed-points-of-iterates-by-orbits}
+\uses{def:periodic-orbit}
+Let $f\colon X\to X$ be a map of a set $X$, let $x_i$, $i\in I$, be a family of points that contains exactly one point of each periodic
+orbit of $f$, and let $d_i$ be the minimal period of $x_i$. Then
+\[
+(i,k,j)\mapsto\bigl(d_ik,\,f^j(x_i)\bigr)
+\]
+is a bijection from the set of all triples $(i,k,j)$ with $i\in I$, $k\geq1$, and $0\leq j<d_i$ onto the set of all pairs $(n,y)$ with
+$n\geq1$ and $y\in\mathrm{Per}_n(f)$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:periodic-orbits, thm:minimal-period}
+Let $n\geq1$ and $y\in\mathrm{Per}_n(f)$. By Proposition~\ref{prop:periodic-orbits}(3) we have $y=f^j(x_i)$ for exactly one $i$ and exactly
+one $j<d_i$. By Proposition~\ref{prop:periodic-orbits}(1) the point $y$ has the minimal period $d_i$, which divides $n$ by
+Theorem~\ref{thm:minimal-period}(1). So $n=d_ik$ for exactly one $k\geq1$. Conversely, for each triple $(i,k,j)$ the point $f^j(x_i)$ has
+the minimal period $d_i$, and so it belongs to $\mathrm{Per}_{d_ik}(f)$.
+\end{proof}
+
+\begin{corollary}[Number of periodic orbits]\label{cor:number-of-periodic-orbits}
+\uses{def:periodic-orbit, def:number-theoretic-moebius}
+Let $f\colon X\to X$ be a map of a set $X$, and let $n\geq1$ be such that $\mathrm{Per}_n(f)$ is finite. For a divisor $d$ of $n$ let $c_d$
+be the number of the periodic orbits of $f$ of length $d$. Then
+\[
+|\mathrm{Per}_n(f)|=\sum_{d\mid n}d\,c_d
+\qquad\text{and}\qquad
+c_n=\frac1n\sum_{d\mid n}\mu\Bigl(\frac nd\Bigr)\,|\mathrm{Per}_d(f)|,
+\]
+where the sums are over the positive divisors of $n$, and $\mu$ is the Möbius function.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:fixed-points-of-iterates-by-orbits, prop:periodic-orbits, prop:periodic-points, thm:moebius-convolution}
+Choose the points $x_i$ as in Theorem~\ref{thm:fixed-points-of-iterates-by-orbits}. The points of $\mathrm{Per}_n(f)$ correspond to the
+pairs $(i,j)$ such that $d_i$ divides $n$ and $0\leq j<d_i$. By Proposition~\ref{prop:periodic-orbits}(1) there are $c_d$ indices $i$ with
+$d_i=d$. This gives the first formula. If $d$ divides $n$, then $\mathrm{Per}_d(f)\subseteq\mathrm{Per}_n(f)$ by
+Proposition~\ref{prop:periodic-points}(1). So the first formula holds for $d$ as well, and
+\[
+\sum_{d\mid n}\mu\Bigl(\frac nd\Bigr)|\mathrm{Per}_d(f)|=\sum_{d\mid n}\mu\Bigl(\frac nd\Bigr)\sum_{e\mid d}e\,c_e
+=\sum_{e\mid n}e\,c_e\sum_{t\mid\frac ne}\mu(t),
+\]
+where $t=\frac nd$ in the last sum. By Theorem~\ref{thm:moebius-convolution}(1) the inner sum is $1$ for $e=n$ and $0$ for all other $e$. So
+the right-hand side is $n\,c_n$.
+\end{proof}
+
+In particular $n$ divides $\sum_{d\mid n}\mu(\frac nd)|\mathrm{Per}_d(f)|$, and this sum is not negative. The doubling map of the circle has
+$2^d-1$ periodic points of period $d$ (Theorem~\ref{thm:periodic-points-of-the-doubling-map}(1)). So it has
+$\frac1n\sum_{d\mid n}\mu(\frac nd)(2^d-1)$ periodic orbits of length $n$, for example $2$ of length $3$ and $3$ of length $4$.
+
+\begin{theorem}[Product formula for the zeta function]\label{thm:product-formula-for-zeta-functions}
+\uses{def:dynamical-zeta-function, def:periodic-orbit}
+Let $f\colon X\to X$ be a map of a set $X$ such that $\mathrm{Per}_n(f)$ is finite for every $n\geq1$. Then $f$ has only finitely many
+periodic orbits of each length. If $c_n$ is the number of those of length $n$, then the zeta function of $f$ is
+\[
+\zeta_f(z)=\prod_{n\geq1}\frac1{(1-z^n)^{c_n}}=\prod_\gamma\frac1{1-z^{|\gamma|}},
+\]
+where $\gamma$ runs through the periodic orbits of $f$. In particular the coefficients of $\zeta_f$ are natural numbers.
+\end{theorem}
+
+\begin{proof}
+\uses{cor:number-of-periodic-orbits, prop:periodic-orbits, def:dynamical-zeta-function}
+The products are infinite in general. They are defined in the ring of formal power series because, for each $r$, only the finitely many
+factors with $n\leq r$, or with $|\gamma|\leq r$, have a non-zero coefficient at one of the powers $z,z^2,\dots,z^r$. The periodic orbits of
+length $n$ are contained in $\mathrm{Per}_n(f)$ by Proposition~\ref{prop:periodic-orbits}(1), and so $c_n$ is finite.
+
+Let $L(t)=\sum_{k\geq1}\frac{t^k}k$ and $E(t)=\exp(L(t))$, as formal power series with rational coefficients. Since
+$L'(t)=\sum_{k\geq1}t^{k-1}=\frac1{1-t}$, we have $(1-t)E'(t)=E(t)$. So the derivative of $(1-t)E(t)$ is $0$, and this series is equal to
+its constant term $1$. Hence $E(t)=\frac1{1-t}$.
+
+By Corollary~\ref{cor:number-of-periodic-orbits} the exponent in the definition of $\zeta_f$ is
+\[
+\sum_{n\geq1}\frac{z^n}n\sum_{d\mid n}d\,c_d=\sum_{d\geq1}c_d\sum_{k\geq1}\frac{z^{dk}}k=\sum_{d\geq1}c_d\,L(z^d),
+\]
+where $n=dk$. Let $r\geq1$. Up to terms of degree greater than $r$ this is the finite sum $\sum_{d\leq r}c_dL(z^d)$. For formal power series
+$h$ and $h'$ without constant term we have $\exp(h+h')=\exp(h)\exp(h')$ by the binomial formula, and the coefficients of $\exp(h)$ up to
+degree $r$ depend only on those of $h$. So up to terms of degree greater than $r$ the series $\zeta_f(z)$ is
+\[
+\prod_{d\leq r}\exp\bigl(L(z^d)\bigr)^{c_d}=\prod_{d\leq r}\frac1{(1-z^d)^{c_d}}.
+\]
+This holds for every $r$, and the first formula follows. The second product contains the factor $\frac1{1-z^n}$ exactly $c_n$ times. Finally
+$\frac1{1-z^n}=\sum_{k\geq0}z^{nk}$ has coefficients in $\mathbb{N}$.
+\end{proof}
+
+The coefficient of $z^n$ in $\zeta_f(z)$ is therefore the number of ways to choose a finite collection of periodic orbits, with repetitions
+allowed, whose lengths have the sum $n$. For subshifts of finite type the zeta function is given by a determinant
+(Theorem~\ref{thm:zeta-function-of-markov-shifts}).
+
+\begin{proposition}[Periodic points and cyclic chains]\label{prop:cyclic-chains}
+\uses{def:periodic-point}
+Let $f\colon X\to X$ be a map of a set $X$, let $D\subseteq X$, and let $n\geq1$. Let $C$ be the set of the families
+$z=(z_i)_{i\in\mathbb{Z}/n\mathbb{Z}}$ of points of $D$ with $f(z_i)=z_{i+1}$ for all $i\in\mathbb{Z}/n\mathbb{Z}$.
+\begin{enumerate}
+\item The map $z\mapsto z_0$ is a bijection from $C$ onto the set of the points $x\in\mathrm{Per}_n(f)$ with $x,f(x),\dots,f^{n-1}(x)\in D$.
+  The inverse map sends $x$ to the family with $z_i=f^k(x)$ if $i$ is the class of $k\in\{0,\dots,n-1\}$.
+\item Let $z,z'\in C$. Then $z'_0=f(z_0)$ if and only if $z'_i=z_{i+1}$ for all $i$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:periodic-points}
+(1) Let $z\in C$. By induction on $k$, the value of $z$ at the class of $k\in\mathbb{N}$ is $f^k(z_0)$. For $k=n$ this gives $f^n(z_0)=z_0$,
+and for $k<n$ it shows that $f^k(z_0)\in D$ and that $z$ is determined by $z_0$. Conversely let $x\in\mathrm{Per}_n(f)$ with $f^k(x)\in D$
+for $k<n$. By Proposition~\ref{prop:periodic-points}(2) the point $f^k(x)$ depends only on the class of $k$ modulo $n$. So there is a family
+$z$ whose value at the class of $k$ is $f^k(x)$ for all $k\in\mathbb{N}$. It belongs to $C$, and $z_0=x$.
+
+(2) The family $(z_{i+1})_i$ belongs to $C$, and its value at $0$ is $z_1=f(z_0)$. By (1) an element of $C$ is determined by its value at
+$0$.
+\end{proof}
+
+For $D=X$ this says that the periodic points of period $n$ correspond to the fixed points of the map
+$(z_1,\dots,z_n)\mapsto(f(z_n),f(z_1),\dots,f(z_{n-1}))$ of $X^n$.
+
+\begin{example}[Preperiodic points]\label{ex:preperiodic-points}
+\uses{def:preperiodic-point, thm:factorial-iterates-on-finite-sets, thm:preperiodic-points-of-power-maps, prop:preperiods-of-power-maps,
+  prop:rules-for-preperiods}
+\begin{enumerate}
+\item Let $X=\mathbb{Z}/12\mathbb{Z}$ and $f(x)=2x$. The orbits are
+  \[
+  \begin{gathered}
+  1\to2\to4\to8\to4,\qquad5\to10\to8,\qquad7\to2,\qquad11\to10,\\
+  3\to6\to0\to0,\qquad9\to6.
+  \end{gathered}
+  \]
+  So $\mathrm{Per}(f)=\{0,4,8\}$, with the fixed point $0$ and a periodic orbit of length $2$. The odd classes have the preperiod $2$, and
+  the classes of $2$, $6$, and $10$ have the preperiod $1$. The map $f^2(x)=4x$ is idempotent, because $16\equiv4$ modulo $12$. The class of
+  $1$ has the order $12$ in the group $X$. In the notation of Proposition~\ref{prop:preperiods-of-power-maps} we have $d=2$, $n=12$, and
+  $n'=3$. The order of $2$ modulo $3$ is $2$, and $k=2$ is the least number such that $12$ divides $2^k\cdot3$.
+\item Let $K$ be a field and $d\geq2$. The preperiodic points of the map $x\mapsto x^d$ of $K$ are $0$ and the roots of unity in $K$, by
+  Theorem~\ref{thm:preperiodic-points-of-power-maps} for the group $K\setminus\{0\}$. The periodic points are $0$ and the roots of unity
+  whose order is coprime to $d$, by Proposition~\ref{prop:preperiods-of-power-maps}.
+\item Let $X$ be the union of two disjoint sets $A$ and $B$, and let $f\colon X\to X$ be a map with $f(A)\subseteq B$ and $f(B)\subseteq A$.
+  Then the eventual period of every preperiodic point is even. For the map $\varphi\colon X\to\{0,1\}$ with the value $0$ on $A$ and $1$ on
+  $B$ semiconjugates $f$ to the map $t\mapsto1-t$ of $\{0,1\}$, for which both points have the minimal period $2$, and
+  Proposition~\ref{prop:rules-for-preperiods}(3) applies.
+\end{enumerate}
+\end{example}
+
+\history
+
+The word pr\'ep\'eriodique occurs in the notes of a course that Douady gave in Orsay in the first semester of the year 1983--84, written
+with Hubbard. In the study of the polynomials $z^2+c$ they distinguish the parameters $c$ for which the critical point $0$ is periodic from
+those of the strictly preperiodic case, also named after Misiurewicz, for which some iterate of $0$, but not $0$ itself, is periodic
+\cite[Expos\'e~IV, \S~4, p.~29]{DouadyHubbard2007}.
+
+In arithmetic, one asks whether a map has only finitely many preperiodic points. Silverman's lecture notes of 2010 attribute to a paper of
+Northcott of 1950 the theorem that a rational function of degree at least $2$ with coefficients in a number field $K$ has only finitely many
+preperiodic points in the projective line over $K$ \cite[Theorem~15, p.~12]{Silverman2010}. Northcott's paper was not seen. Call and
+Silverman defined pre-periodic points as the points with a finite forward orbit, and noted that this means that some iterate is periodic. To
+a morphism of a variety over a number field that multiplies the class of an ample divisor by a number greater than $1$ they attached a
+height function that vanishes exactly at these points \cite[Corollary~1.1.1, p.~168]{CallSilverman1993}. A conjecture of Morton and
+Silverman says that the number of the preperiodic points over a number field $K$ of a morphism of the projective space of dimension $n$ into
+itself of degree $d\geq2$, defined over $K$, is bounded by a constant that depends only on $n$, $d$, and the degree of $K$
+\cite[Conjecture~20, p.~16]{Silverman2010}. Their paper of 1994, to which the notes refer, was not seen. The notes set as exercises that the
+preperiodic points of $x\mapsto x^d$ with $d\geq2$ on a group are the elements of finite order, and that the periodic points of a map of a
+finite set form the image of each sufficiently high iterate \cite[Exercises~A and~B, p.~4]{Silverman2010}.
+
+The preperiod and the eventual period have a counterpart in algebra. If an element $a$ of a semigroup has only finitely many powers, then
+the least $m\geq1$ such that $a^m=a^{m+r}$ for some $r\geq1$ is called the index of $a$, and the least such $r$ its period
+\cite[pp.~9--12]{Howie1995}. For the map $x\mapsto ax$ of the semigroup, the point $a$ has the preperiod $m-1$ and the eventual period $r$.
+Some power of $a$ is then idempotent \cite[Proposition~1.2.3, p.~12]{Howie1995}. Theorem~\ref{thm:factorial-iterates-on-finite-sets}(2) is a
+case of this, for the semigroup of all maps of a finite set into itself.
+
+Smale's survey of 1967 of differentiable dynamical systems counts the periodic points of a diffeomorphism by their minimal periods, with the
+Möbius function \cite[Propositions~(4.1) and~(4.2), pp.~764--765]{Smale1967}. It writes the zeta function as a product over the periodic
+orbits if the set of the non-wandering points is finite \cite[Theorem~(4.9), p.~766]{Smale1967}. The history of the zeta function is told on
+Page~\ref{sec:subshifts-of-finite-type}.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti and, for periodic orbits, to Mathlib. In Tau Ceti the files are
+\nolinkurl{Preperiodic.lean}, \nolinkurl{Finite.lean}, \nolinkurl{PeriodicPair.lean}, \nolinkurl{Chain.lean}, and \nolinkurl{Bool.lean} of
+the directory \nolinkurl{TauCeti/Dynamics/PeriodicPts} (all by the Tau Ceti contributors), and in Mathlib the file is
+\nolinkurl{Mathlib/Dynamics/PeriodicPts/Defs.lean}, where the periodic orbit of a point is a cyclic list. Tau Ceti has no name for the
+preperiod and the eventual period. So Theorem~\ref{thm:shape-of-a-finite-orbit} and Proposition~\ref{prop:rules-for-preperiods} have no
+complete counterparts there. For the theorems on finite sets and on power maps, the proofs on this page use
+Theorem~\ref{thm:shape-of-a-finite-orbit} where Tau Ceti argues directly.
