@@ -156,13 +156,13 @@ continuous. It is called the *tangent map* of $h$.
 
 :::{prf:proof}
 Let $m$ and $n$ be the dimensions of $M$ and $N$, and let $\varphi\colon W\to\varphi(W)$ and $\psi\colon W'\to\psi(W')$ be charts of $M$ and
-$N$ with $h(W)\subseteq W'$. Since $h$ is continuous, the domains $W$ of such charts cover $M$. By {prf:ref}`thm-tangent-bundle-manifold`(1)
-the maps $(x,v)\mapsto(\varphi(x),v_\varphi)$ and $(y,w)\mapsto(\psi(y),w_\psi)$ are charts of $TM$ and $TN$. Their domains are the sets of
-the tangent vectors at the points of $W$ and of $W'$, and the images are $\varphi(W)\times\mathbb{R}^m$ and $\psi(W')\times\mathbb{R}^n$.
-Let $G=\psi\circ h\circ\varphi^{-1}$. By {prf:ref}`def-continuously-differentiable-manifolds` the map $G$ is continuously differentiable,
-and $(Dh(x)v)_\psi=DG(\varphi(x))v_\varphi$ for $x\in W$ and $v\in T_xM$. So in these charts the map $(x,v)\mapsto(h(x),Dh(x)v)$ is
-$(a,u)\mapsto(G(a),DG(a)u)$, and this is continuous, because $G$ and $DG$ are. The domains of the charts of $TM$ that we have used are open
-and cover $TM$.
+$N$ with $h(W)\subseteq W'$. Since $h$ is continuous, the domains $W$ of such charts cover $M$ ({prf:ref}`prop-maximal-smooth-atlas`(4)). By
+{prf:ref}`thm-tangent-bundle-manifold`(1) the maps $(x,v)\mapsto(\varphi(x),v_\varphi)$ and $(y,w)\mapsto(\psi(y),w_\psi)$ are charts of
+$TM$ and $TN$. Their domains are the sets of the tangent vectors at the points of $W$ and of $W'$, and the images are
+$\varphi(W)\times\mathbb{R}^m$ and $\psi(W')\times\mathbb{R}^n$. Let $G=\psi\circ h\circ\varphi^{-1}$. By
+{prf:ref}`def-continuously-differentiable-manifolds` the map $G$ is continuously differentiable, and $(Dh(x)v)_\psi=DG(\varphi(x))v_\varphi$
+for $x\in W$ and $v\in T_xM$. So in these charts the map $(x,v)\mapsto(h(x),Dh(x)v)$ is $(a,u)\mapsto(G(a),DG(a)u)$, and this is continuous,
+because $G$ and $DG$ are. The domains of the charts of $TM$ that we have used are open and cover $TM$.
 :::
 
 If $h$ is smooth, then its tangent map is smooth as well ({prf:ref}`prop-tangent-map-smooth`(1)).
@@ -230,8 +230,9 @@ Riemannian metric.
 1. Every point of $\Lambda$ belongs to a set $O$ that is open in $\Lambda$ and for which there are a number $k\in\{0,\dots,m\}$ and sections
    $e_1,\dots,e_m$ of $TM|_\Lambda$ over $O$ such that for every $x\in O$ the vectors $e_1(x),\dots,e_k(x)$ are a basis of $E^s_x$ and the
    vectors $e_{k+1}(x),\dots,e_m(x)$ are a basis of $E^u_x$.
-1. If $\dim E^s_x$ is the same number $k$ for all $x\in\Lambda$, then the projections $E^s_\Lambda\to\Lambda$ and $E^u_\Lambda\to\Lambda$
-   are real vector bundles of the ranks $k$ and $m-k$, where $E^s_\Lambda$ and $E^u_\Lambda$ have the subspace topologies of $TM$.
+1. If there is a number $k\in\{0,\dots,m\}$ with $\dim E^s_x=k$ for all $x\in\Lambda$, then the projections $E^s_\Lambda\to\Lambda$ and
+   $E^u_\Lambda\to\Lambda$ are real vector bundles of the ranks $k$ and $m-k$, where $E^s_\Lambda$ and $E^u_\Lambda$ have the subspace
+   topologies of $TM$.
 :::
 
 :::{prf:proof}
@@ -515,8 +516,8 @@ dimension the closedness is proved there as well. The results on complementary s
 `TauCeti/Topology/VectorBundle`. In `Complementary/Projection.lean` it is proved that, if both families are closed, the projections are
 continuous in every linear local trivialisation and the dimensions are locally constant. In `ConstantRank.lean` it is proved that the images
 and the kernels of a homomorphism of constant rank have local bases that depend continuously on the point, and in `Subbundle.lean` that a
-family of subspaces with such local bases, all with the same number of elements, is a vector bundle with the subspace topology. The
-continuity of the tangent map is in Mathlib, in `Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean` (by Sébastien Gouëzel and Floris van
-Doorn). That families with such local bases are closed, the continuity of the splitting of a hyperbolic set and the existence of its local
-bases as statements of their own, the extension to the closure, adapted metrics, and
-{prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms` were not found in these files.
+family of subspaces with such local bases, all with the same number of elements, is a vector bundle with the subspace topology. That
+families with such local bases are closed, the continuity of the splitting of a hyperbolic set and the existence of its local bases as
+statements of their own, the extension to the closure, adapted metrics, and
+{prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms` were not found in these files. The continuity of the tangent map is
+in Mathlib, in `Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean` (by Sébastien Gouëzel and Floris van Doorn).

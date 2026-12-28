@@ -39,15 +39,16 @@ the topic of [](#sec-splitting-of-a-hyperbolic-set).
 
 **Conventions.** Smooth manifolds and their tangent bundles are those of [](#sec-smooth-manifolds) and
 [](#sec-tangent-bundle-smooth-manifold), and continuously differentiable maps and their derivatives are those of
-{prf:ref}`def-continuously-differentiable-manifolds`. A *$C^1$ diffeomorphism* is a bijection $f\colon M\to N$ of smooth manifolds such that
-$f$ and $f^{-1}$ are continuously differentiable. If $M=N$, then $f^n$ is a $C^1$ diffeomorphism for every $n\in\mathbb{Z}$. By the chain
-rule $Df^{k+n}(x)=Df^k(f^n(x))\,Df^n(x)$ for $k,n\in\mathbb{Z}$ and $x\in M$, and in particular $Df^{-n}(f^n(x))$ is the inverse of
-$Df^n(x)\colon T_xM\to T_{f^n(x)}M$. A *continuous Riemannian metric* on a smooth manifold $M$ is a Riemannian metric on the real vector
-bundle $TM\to M$ in the sense of {prf:ref}`def-riemannian-metric-vector-bundle`, that is, a family of inner products on the tangent spaces
-that depends continuously on the point. Its norms are denoted by $\|v\|$. The Riemannian metrics of {prf:ref}`def-riemannian-manifold` are
-continuous Riemannian metrics that are moreover smooth. Every smooth manifold has a continuous Riemannian metric
-({prf:ref}`thm-existence-riemannian-metric`), because it is paracompact ({prf:ref}`prop-smooth-manifold-topology`(4)). The eigenvalues of an
-endomorphism of a real vector space of finite dimension are the complex zeros of its characteristic polynomial.
+{prf:ref}`def-continuously-differentiable-manifolds`. They are used here for manifolds of dimension $0$ and for the empty manifold as well.
+A *$C^1$ diffeomorphism* is a bijection $f\colon M\to N$ of smooth manifolds such that $f$ and $f^{-1}$ are continuously differentiable. If
+$M=N$, then $f^n$ is a $C^1$ diffeomorphism for every $n\in\mathbb{Z}$. By the chain rule $Df^{k+n}(x)=Df^k(f^n(x))\,Df^n(x)$ for
+$k,n\in\mathbb{Z}$ and $x\in M$, and in particular $Df^{-n}(f^n(x))$ is the inverse of $Df^n(x)\colon T_xM\to T_{f^n(x)}M$. A *continuous
+Riemannian metric* on a smooth manifold $M$ is a Riemannian metric on the real vector bundle $TM\to M$ in the sense of
+{prf:ref}`def-riemannian-metric-vector-bundle`, that is, a family of inner products on the tangent spaces that depends continuously on the
+point. Its norms are denoted by $\|v\|$. The Riemannian metrics of {prf:ref}`def-riemannian-manifold` are continuous Riemannian metrics that
+are moreover smooth. Every smooth manifold has a continuous Riemannian metric ({prf:ref}`thm-existence-riemannian-metric`), because it is
+paracompact ({prf:ref}`prop-smooth-manifold-topology`(4)). The eigenvalues of an endomorphism of a real vector space of finite dimension are
+the complex zeros of its characteristic polynomial.
 
 (sec-hs-linear-maps)=
 ## Hyperbolic linear maps
@@ -592,12 +593,12 @@ pp. 758–760 of {cite}`Smale1967`).
 The book of Arnold and Avez of 1968 calls these diffeomorphisms, for maps of class $C^2$ of compact connected manifolds,
 $C$-diffeomorphisms, a terminology that it ascribes to Anosov (p. 53 and Definition 13.3, p. 55 of {cite}`ArnoldAvez1968`). The French
 edition of the book {cite:p}`ArnoldAvez1967`, which we have not seen, is listed in the bibliography of Smale's survey (p. 813 of
-{cite}`Smale1967`). The definition requires that the two subspaces have positive dimensions, but not that they depend continuously on the
-point, and the book notes that they are uniquely determined (Remark 13.4, p. 56 of {cite}`ArnoldAvez1968`). Godbillon's report of November
-1968 on the work of Anosov and Smale says that the notion was inspired by the geodesic flow of a Riemannian manifold of negative curvature
-(Section 3, p. 28 of {cite}`Godbillon1971`). It calls an automorphism of a vector bundle with a Riemannian metric hyperbolic if the bundle
-is the direct sum of two invariant subbundles, one contracted by the automorphism and one contracted by its inverse, and it states that the
-two subbundles are then uniquely determined (Definitions 2 and 3, p. 25 of {cite}`Godbillon1971`).
+{cite}`Smale1967`). The definition in the edition of 1968 requires that the two subspaces have positive dimensions, but not that they depend
+continuously on the point, and the book notes that they are uniquely determined (Remark 13.4, p. 56 of {cite}`ArnoldAvez1968`). Godbillon's
+report of November 1968 on the work of Anosov and Smale says that the notion was inspired by the geodesic flow of a Riemannian manifold of
+negative curvature (Section 3, p. 28 of {cite}`Godbillon1971`). It calls an automorphism of a vector bundle with a Riemannian metric
+hyperbolic if the bundle is the direct sum of two invariant subbundles, one contracted by the automorphism and one contracted by its
+inverse, and it states that the two subbundles are then uniquely determined (Definitions 2 and 3, p. 25 of {cite}`Godbillon1971`).
 
 Hyperbolic sets are defined in Smale's survey, which looks for one class of diffeomorphisms that contains its earlier examples. There they
 are closed invariant sets over which the tangent bundle has a continuous invariant splitting of this kind, and the first examples are the
