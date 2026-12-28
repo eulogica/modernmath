@@ -17,15 +17,16 @@ are finite (Corollary~\ref{cor:orbits-stabilisers-and-bernoulli-actions}).
 It also contains the definition of Bernoulli shifts and Bernoulli actions (Definition~\ref{def:bernoulli-shift}); the invariance of the
 product measures (Proposition~\ref{prop:reindexing-and-product-measures}); a condition on the reindexing maps under which an action is
 mixing along a filter (Theorem~\ref{thm:mixing-of-reindexing-actions}), and its necessity for laws that are not trivial
-(Proposition~\ref{prop:reindexing-actions-that-are-not-mixing}); the ergodicity of the shift for every invariant measure with independent
-coordinates (Proposition~\ref{prop:shifts-with-independent-coordinates}); mixing of every order for the maps $x\mapsto x\circ\vartheta$ with
-an injective map $\vartheta$ without periodic points (Theorem~\ref{thm:reindexing-maps-are-mixing-of-every-order}) and for actions of
+(Proposition~\ref{prop:reindexing-actions-that-are-not-mixing}); a condition under which such an action is ergodic
+(Theorem~\ref{thm:ergodicity-of-reindexing-actions}); the ergodicity of the shift for every invariant measure with independent coordinates
+(Proposition~\ref{prop:shifts-with-independent-coordinates}); mixing of every order for the maps $x\mapsto x\circ\vartheta$ with an
+injective map $\vartheta$ without periodic points (Theorem~\ref{thm:reindexing-maps-are-mixing-of-every-order}) and for actions of
 topological groups (Theorem~\ref{thm:reindexing-actions-are-mixing-of-every-order}); generalised Bernoulli actions with finite stabilisers
 (Theorem~\ref{thm:generalised-bernoulli-actions-with-finite-stabilisers}); Neumann's lemma on groups that move finite sets
 (Lemma~\ref{lem:moving-finite-sets}) and the ergodicity that follows from this property
 (Theorem~\ref{thm:ergodic-generalised-bernoulli-actions}); the powers of a Bernoulli shift (Proposition~\ref{prop:blocks-of-letters}); the
 shift of sequences with independent blocks (Theorem~\ref{thm:independent-blocks-and-the-shift}); and examples
-(Examples~\ref{ex:paired-letters} and~\ref{ex:generalised-bernoulli-actions}).
+(Examples~\ref{ex:paired-letters}, \ref{ex:paired-letters-and-mixing}, and~\ref{ex:generalised-bernoulli-actions}).
 
 \paragraph{Conventions.} On this page $(A,\mathcal{A},\nu)$ is a probability space, whose elements are called letters. For a set $I$ let
 $A^I$ be the set of all families $x=(x_i)_{i\in I}$ of letters, with the product $\sigma$-algebra
@@ -138,6 +139,25 @@ Let $b=\nu(B)$, let $i,j\in I$, and let $C_l=\{x\in A^I:x_l\in B\}$ for $l\in I$
 $\vartheta_s(j)=i$, then $\nu^I(C_i\cap s^{-1}(C_j))=b$, and this differs from $\nu^I(C_i)\,\nu^I(C_j)=b^2$ by the positive number
 $\delta=b-b^2$. By hypothesis the set of the elements $s$ for which the difference has an absolute value less than $\delta$ belongs to
 $\mathcal{F}$. It is contained in $\{s:\vartheta_s(j)\neq i\}$.
+\end{proof}
+
+For ergodicity it is enough that every finite set of indices is moved off every other one by some element of $S$.
+
+\begin{theorem}[Ergodicity of actions by reindexing maps]\label{thm:ergodicity-of-reindexing-actions}
+\uses{def:bernoulli-shift, def:ergodic-action, def:product-measure}
+Let a semigroup $S$ act on $A^I$ by injective reindexing maps $\vartheta_s\colon I\to I$ such that for all finite sets $J,L\subseteq I$
+there is $s\in S$ with $\vartheta_s(J)\cap L=\varnothing$. Then the action of $S$ on $A^I$ is ergodic for $\nu^I$, and the action
+$s(x,y)=(sx,sy)$ of $S$ on $A^I\times A^I$ is ergodic for $\nu^I\otimes\nu^I$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:mixing-of-reindexing-actions, thm:mixing-implies-ergodicity, cor:diagonal-action-of-a-mixing-action, def:ultrafilter,
+  def:bernoulli-shift}
+For finite sets $J,L\subseteq I$ let $M_{J,L}=\{s\in S:\vartheta_s(J)\cap L=\varnothing\}$. By hypothesis these sets are not empty. The
+intersection $M_{J,L}\cap M_{J',L'}$ contains $M_{J\cup J',L\cup L'}$. So the sets that contain a set $M_{J,L}$ form a proper filter
+$\mathcal{F}$ on $S$. For $i,j\in I$ the set $\{s:\vartheta_s(j)\neq i\}=M_{\{j\},\{i\}}$ belongs to $\mathcal{F}$. By
+Theorem~\ref{thm:mixing-of-reindexing-actions} the action is mixing along $\mathcal{F}$, and the claims follow from
+Theorem~\ref{thm:mixing-implies-ergodicity} and Corollary~\ref{cor:diagonal-action-of-a-mixing-action}.
 \end{proof}
 
 \begin{theorem}[Bernoulli shifts are mixing]\label{thm:bernoulli-shifts-are-mixing}
@@ -270,8 +290,8 @@ Let $i,j\in I$. The set of the elements $g$ with $g^{-1}j=i$, that is, $gi=j$, i
 finite, and Theorem~\ref{thm:mixing-of-reindexing-actions} applies to the cofinite filter.
 \end{proof}
 
-For ergodicity less is needed. It is enough that for every two finite sets of indices some element moves the first set off the second one,
-and this is a condition on the orbits.
+For ergodicity less is needed. By Theorem~\ref{thm:ergodicity-of-reindexing-actions} it is enough that for every two finite sets of indices
+some element moves the first set off the second one, and for a group this is a condition on the orbits.
 
 \begin{lemma}[Neumann's lemma on moving finite sets]\label{lem:moving-finite-sets}
 \uses{def:orbits}
@@ -304,13 +324,9 @@ is ergodic for $\nu^I\otimes\nu^I$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:mixing-of-reindexing-actions, thm:mixing-implies-ergodicity, cor:diagonal-action-of-a-mixing-action, def:ultrafilter,
-  def:bernoulli-shift}
-For finite sets $J,L\subseteq I$ let $M_{J,L}=\{g\in\Gamma:g^{-1}L\cap J=\varnothing\}$. Since $g^{-1}L\cap J=\varnothing$ if and only if
-$gJ\cap L=\varnothing$, these sets are not empty. The intersection $M_{J,L}\cap M_{J',L'}$ contains $M_{J\cup J',L\cup L'}$. So the sets
-that contain a set $M_{J,L}$ form a proper filter $\mathcal{F}$ on $\Gamma$. For $i,j\in I$ the set $\{g:g^{-1}j\neq i\}=M_{\{i\},\{j\}}$
-belongs to $\mathcal{F}$. By Theorem~\ref{thm:mixing-of-reindexing-actions} the action is mixing along $\mathcal{F}$, and the claims follow
-from Theorem~\ref{thm:mixing-implies-ergodicity} and Corollary~\ref{cor:diagonal-action-of-a-mixing-action}.
+\uses{thm:ergodicity-of-reindexing-actions, def:bernoulli-shift}
+This is Theorem~\ref{thm:ergodicity-of-reindexing-actions} for the maps $\vartheta_g(i)=g^{-1}i$: for finite sets $J,L\subseteq I$ there is
+$g\in\Gamma$ with $gL\cap J=\varnothing$, and this is equivalent to $g^{-1}J\cap L=\varnothing$.
 \end{proof}
 
 \begin{corollary}[Orbits, stabilisers, and generalised Bernoulli actions]\label{cor:orbits-stabilisers-and-bernoulli-actions}
@@ -449,23 +465,18 @@ $\frac1k$, and independently of the letters, and the sequence is read from this 
 letters.
 
 \begin{example}[Paired letters]\label{ex:paired-letters}
-\uses{def:ergodic-map, def:mixing-action, thm:independent-blocks-and-the-shift, thm:infinite-product-measures}
+\uses{def:ergodic-map, thm:independent-blocks-and-the-shift, thm:infinite-product-measures}
 Let $A=\{0,1\}$ and $0<s<1$. Let $\varrho$ be the measure on $\{0,1\}^2$ with $\varrho(\{(1,1)\})=s$ and $\varrho(\{(0,0)\})=1-s$, let
 $\beta$ and $m=\frac12(\beta+\sigma_{*}\beta)$ be the measures on $\{0,1\}^{\mathbb{Z}}$ of
 Theorem~\ref{thm:independent-blocks-and-the-shift} for $k=2$, and let $\nu$ be the measure on $\{0,1\}$ with $\nu(\{1\})=s$.
 \begin{enumerate}
 \item The shift $\sigma$ is ergodic for $m$ and for $\nu^{\mathbb{Z}}$. For both measures every coordinate is $1$ with the probability $s$.
 \item We have $m(\{x_0=x_1=1\})=\frac12(s+s^2)$ and $\nu^{\mathbb{Z}}(\{x_0=x_1=1\})=s^2$. So the two measures are different.
-\item The shift is not mixing for $m$. For the set $E=\{x:x_0=x_1\}$ and the number $q=s^2+(1-s)^2$ we have
-  \[
-  m\big(E\cap\sigma^{-n}(E)\big)=\begin{cases}\frac12(1+q^2)&\text{for even }n\geq4,\\q&\text{for odd }n\geq1,\end{cases}
-  \]
-  and these two numbers are different.
 \end{enumerate}
 \end{example}
 
 \begin{proof}
-\uses{thm:independent-blocks-and-the-shift, cor:bernoulli-shifts-are-ergodic, def:image-measure, def:independence, def:mixing-action,
+\uses{thm:independent-blocks-and-the-shift, cor:bernoulli-shifts-are-ergodic, def:image-measure, def:independence,
   thm:infinite-product-measures}
 Under $\beta$ the pairs $(x_{2n},x_{2n+1})$ with $n\in\mathbb{Z}$ are independent, and each of them is $(1,1)$ with the probability $s$ and
 $(0,0)$ with the probability $1-s$. For a measurable set $F$ we have $m(F)=\frac12\big(\beta(F)+\beta(\sigma^{-1}(F))\big)$.
@@ -474,10 +485,27 @@ $(0,0)$ with the probability $1-s$. For a measurable set $F$ we have $m(F)=\frac
 $\beta$ every coordinate is $1$ with the probability $s$, and so the same holds for $m$.
 
 (2) We have $\beta(\{x_0=x_1=1\})=s$ and $\beta(\{x_1=x_2=1\})=s^2$, and $s\neq s^2$.
+\end{proof}
 
-(3) The set $\sigma^{-n}(E)$ is $\{x_n=x_{n+1}\}$. Almost surely for $\beta$ we have $x_l=x_{l+1}$ for all even $l$. For odd $l$ the
-equation $x_l=x_{l+1}$ has the probability $q$, and for two odd numbers $l$ and $l'$ with $|l-l'|\geq4$ the two equations are independent,
-because they concern four different pairs. So for even $n\geq4$
+By Theorem~\ref{thm:independent-blocks-and-the-shift}(3) the shift is not mixing for $m$. This can be seen from one set.
+
+\begin{example}[Paired letters and mixing]\label{ex:paired-letters-and-mixing}
+\uses{ex:paired-letters, def:mixing-action}
+The shift $\sigma$ is not mixing for the measure $m$ of Example~\ref{ex:paired-letters}. For the set $E=\{x:x_0=x_1\}$ and the number
+$q=s^2+(1-s)^2$ we have
+\[
+m\big(E\cap\sigma^{-n}(E)\big)=\begin{cases}\frac12(1+q^2)&\text{for even }n\geq4,\\q&\text{for odd }n\geq1,\end{cases}
+\]
+and these two numbers are different.
+\end{example}
+
+\begin{proof}
+\uses{ex:paired-letters, thm:independent-blocks-and-the-shift, def:image-measure, def:independence, def:mixing-action}
+Let $\beta$ be as in Example~\ref{ex:paired-letters}. Under $\beta$ the pairs $(x_{2n},x_{2n+1})$ with $n\in\mathbb{Z}$ are independent, and
+each of them is $(1,1)$ with the probability $s$ and $(0,0)$ with the probability $1-s$. For a measurable set $F$ we have
+$m(F)=\frac12\big(\beta(F)+\beta(\sigma^{-1}(F))\big)$. The set $\sigma^{-n}(E)$ is $\{x_n=x_{n+1}\}$. Almost surely for $\beta$ we have
+$x_l=x_{l+1}$ for all even $l$. For odd $l$ the equation $x_l=x_{l+1}$ has the probability $q$, and for two odd numbers $l$ and $l'$ with
+$|l-l'|\geq4$ the two equations are independent, because they concern four different pairs. So for even $n\geq4$
 \[
 \beta(\{x_0=x_1,\ x_n=x_{n+1}\})=1\qquad\text{and}\qquad\beta(\{x_1=x_2,\ x_{n+1}=x_{n+2}\})=q^2,
 \]
@@ -559,12 +587,21 @@ elements of a Polish space, Kerr and Li prove mixing with cylinder sets \cite[Se
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. The files are in the directory \nolinkurl{TauCeti/Probability/Ergodic/Bernoulli}:
-actions by reindexing maps and mixing in \nolinkurl{Mixing/Basic.lean}, mixing of every order in \nolinkurl{Mixing/Order.lean} for groups
-and in \nolinkurl{Mixing/ShiftOrder.lean} for maps, ergodicity in \nolinkurl{Shift.lean}, \nolinkurl{TwoSided.lean}, and
-\nolinkurl{Action.lean}, and the measure of Example~\ref{ex:paired-letters} in \nolinkurl{Block.lean}; the invariance of the product
-measures is in \nolinkurl{TauCeti/Probability/ProductMeasure.lean} (all by the Tau Ceti contributors). The proofs on this page follow the
-same line, with cylinder sets whose sets of indices are disjoint. The conditions on the reindexing maps are stated there for pairs of finite
-sets of indices, which is equivalent to the conditions for pairs of indices on this page. Neumann's lemma, the converse statements in
-Proposition~\ref{prop:reindexing-actions-that-are-not-mixing} and Corollary~\ref{cor:orbits-stabilisers-and-bernoulli-actions}, and the
-general case of Theorem~\ref{thm:independent-blocks-and-the-shift} are not in these files.
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the infinite products of probability measures are defined
+in \nolinkurl{Mathlib/Probability/ProductMeasure.lean}, and their images under injective maps of the indices are in
+\nolinkurl{Mathlib/Probability/Independence/InfinitePi.lean} (both by Etienne Marion). The two-sided shift is a case of the shift maps of
+\nolinkurl{Mathlib/Dynamics/SymbolicDynamics/Basic.lean} (by Silvère Gangloff), and the action of a group on the families of letters is in
+\nolinkurl{Mathlib/Algebra/Group/Action/Basic.lean} (by Chris Hughes). The theorems on mixing and ergodicity are in the directory
+\nolinkurl{TauCeti/Probability/Ergodic/Bernoulli}: actions by reindexing maps and mixing in \nolinkurl{Mixing/Basic.lean}, mixing of every
+order in \nolinkurl{Mixing/Order.lean} for groups and in \nolinkurl{Mixing/ShiftOrder.lean} for maps, ergodicity in \nolinkurl{Shift.lean},
+\nolinkurl{TwoSided.lean}, and \nolinkurl{Action.lean}, and the measure of Example~\ref{ex:paired-letters} in \nolinkurl{Block.lean}. The
+ergodicity in Example~\ref{ex:generalised-bernoulli-actions}(4) is in
+\nolinkurl{TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Ergodic.lean} (all by the Tau Ceti contributors). The proofs of mixing
+on this page follow the same line as those in Tau Ceti, with cylinder sets whose sets of indices are disjoint; the ergodicity of the
+one-sided shift is deduced there from Kolmogorov's zero-one law. The conditions on the reindexing maps are stated there for pairs of finite
+sets of indices, which is equivalent to the conditions for pairs of indices on this page. The lemma of Mathlib on the coverings of a group
+by finitely many cosets, from which the implication from (a) to (b) in Lemma~\ref{lem:moving-finite-sets} follows, is in
+\nolinkurl{Mathlib/GroupTheory/CosetCover.lean} (by Antoine Chambert-Loir and Richard Copley). Lemma~\ref{lem:moving-finite-sets} itself,
+the converse statements in Proposition~\ref{prop:reindexing-actions-that-are-not-mixing} and
+Corollary~\ref{cor:orbits-stabilisers-and-bernoulli-actions}, and the general case of Theorem~\ref{thm:independent-blocks-and-the-shift} are
+not in these files.
