@@ -15154,3 +15154,6 @@ H6Q8 cor:gram-minor-width
 H6Q9 sec:hst-perturbation
 H6QA lem:bounded-remainder-perturbation
 H6QB cor:many-transforms-first-gap
+H6QC lem:one-vector-finitely-many-maps
+H6QD lem:combining-two-witnesses
+H6QE lem:one-witness-basic-pieces
