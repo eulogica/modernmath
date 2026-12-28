@@ -1,21 +1,22 @@
 (sec-rokhlin-lemma)=
 # The Rokhlin lemma
 
-The Rokhlin lemma represents a measure-preserving map for which almost no point is periodic as a tower: up to a set of small measure, the
-space consists of $n$ disjoint sets of the same measure, and each of them except the last is mapped onto the next one. More precisely, let
-$T$ be a bijective map of a standard Borel space with a measurable inverse that preserves a probability measure, and let the periodic points
-of $T$ form a null set. Then for every $n\geq1$ and $\varepsilon>0$ there is a measurable set $B$ such that $B,T(B),\dots,T^{n-1}(B)$ are
-disjoint and cover the space up to a set of measure less than $\varepsilon$. For example, let $T$ be the rotation of a circle by an angle
-that is an irrational multiple of the full angle. A single short arc and its first $n-1$ images leave out a large part of the circle in
-general, but for a suitable union $B$ of many short arcs almost nothing is left out. Maps that are not bijective have towers of the same
-kind, which consist of the preimages of a set. By the lemma every bijective map $T$ as above is close to maps for which all points are
-periodic.
+By the Rokhlin lemma, if a bijective map of a standard Borel space preserves a probability measure and almost no point is periodic, then for
+every $n$ the space consists, up to a set of small measure, of $n$ disjoint sets, each but the last mapped onto the next one. More
+precisely, let $T$ be such a map. Then for every $n\geq1$ and $\varepsilon>0$ there is a measurable set $B$ such that
+$B,T(B),\dots,T^{n-1}(B)$ are disjoint and cover the space up to a set of measure less than $\varepsilon$. For example, let $T$ be the
+rotation of a circle by an angle that is an irrational multiple of the full angle. A single arc whose length is less than $\frac1{2n}$ of
+the circle covers, together with its first $n-1$ images, less than half of the circle, but for a suitable union $B$ of short arcs almost
+nothing is left out. If $T$ is not bijective, the lemma holds with preimages in the place of images. For bijective maps it has the
+consequence that $T$ is equal, outside a set of small measure, to a map for which every point is periodic.
 
 This page contains, as its main results, the construction of a tower over a set that almost every orbit visits, with a bound for the part of
-the space that is left out ({prf:ref}`thm-towers-over-a-visited-set`); the existence of measurable sets that meet every orbit and to which
-no point returns before a given time ({prf:ref}`thm-separated-sets-that-meet-every-orbit`); the Rokhlin lemma for maps that need not be
-bijective ({prf:ref}`thm-rokhlin-lemma-without-invertibility`) and for bijective maps ({prf:ref}`thm-rokhlin-lemma`); its converse
-({prf:ref}`thm-towers-and-aperiodic-maps`); and the approximation by periodic maps ({prf:ref}`cor-approximation-by-periodic-maps`).
+the space that is left out ({prf:ref}`thm-towers-over-a-visited-set`); the existence, for a bijective map without periodic points, of
+measurable sets that meet every orbit and to which no point returns before a given time
+({prf:ref}`thm-separated-sets-that-meet-every-orbit`); the Rokhlin lemma for conservative maps, bijective or not, that preserve a
+$\sigma$-finite measure ({prf:ref}`thm-rokhlin-lemma-without-invertibility`), and for bijective maps that preserve a finite measure
+({prf:ref}`thm-rokhlin-lemma`); its converse ({prf:ref}`thm-towers-and-aperiodic-maps`); and the approximation by periodic maps
+({prf:ref}`cor-approximation-by-periodic-maps`).
 
 It also contains the definitions of Rokhlin towers and aperiodic maps ({prf:ref}`def-rokhlin-tower`); the first properties of aperiodic maps
 ({prf:ref}`prop-aperiodic-maps`); the towers for bijective maps and for ergodic maps (Corollaries {prf:ref}`cor-towers-for-bijective-maps`
@@ -56,26 +57,23 @@ formed with preimages or with images. If $T$ preserves $\mu$, then all levels ha
 Let $T\colon X\to X$ be a measurable map.
 
 1. If $T$ is nonsingular and aperiodic for $\mu$, then for almost every $x\in X$ the points $x,T(x),T^2(x),\dots$ are pairwise different.
-1. If $\mu$ is $\sigma$-finite and atomless, and if $T$ is conservative and ergodic for $\mu$, then $T$ is aperiodic for $\mu$. In
-   particular every map that is ergodic for a finite atomless measure is aperiodic for it.
+1. If $\mu$ is $\sigma$-finite and atomless, and if $T$ is ergodic for $\mu$, then $T$ is aperiodic for $\mu$.
 :::
 
 :::{prf:proof}
 (1) For $i\geq0$ and $j\geq1$ the set of the points $x$ with $T^{i+j}(x)=T^i(x)$ is the preimage under $T^i$ of the set $\{y:T^j(y)=y\}$. So
 it is negligible by {prf:ref}`prop-nonsingular-maps`(2), and there are only countably many pairs $(i,j)$.
 
-(2) Let $j\geq1$, and let $P=\{x\in X:T^j(x)=x\}$. By {prf:ref}`thm-measurable-hulls`(2) this set has a measurable hull $H$. We have
-$T(P)\subseteq P$, and so $P\subseteq H\cap T^{-1}(H)$. By part (3) of the same theorem $H\subseteq T^{-1}(H)$ almost everywhere. Since $T$
-is conservative and ergodic, $H$ is null or conull ({prf:ref}`prop-subinvariant-sets-of-ergodic-maps`). If $H$ is a null set, then $P$ is
-negligible.
+(2) Let $j\geq1$, and suppose that the set $P=\{x\in X:T^j(x)=x\}$ is not negligible. By {prf:ref}`thm-measurable-hulls`(2) it has a
+measurable hull $H$, that is, a measurable set $H\supseteq P$ with $\mu(H\cap A)=\mu^*(P\cap A)$ for every $A\in\mathcal{A}$, and we have
+$\mu(H)>0$. Since $\mu$ is $\sigma$-finite and atomless, there is a set $E\in\mathcal{A}$ with $E\subseteq H$, $0<\mu(E)<\infty$, and
+$j\,\mu(E)<\mu(X)$ ({prf:ref}`thm-values-of-atomless-measures`(1)). The set $E\setminus T^{-j}(E)$ is contained in $H$ and contains no point
+of $P$, and so it is a null set. Since $T$ preserves $\mu$, the sets $E$ and $T^{-j}(E)$ have the same finite measure, and hence
+$T^{-j}(E)=E$ almost everywhere.
 
-Suppose that $H$ is conull and that $\mu(X)>0$. For $E\in\mathcal{A}$ the measurable set $E\mathbin{\triangle}T^{-j}(E)$ contains no point
-of $P$, and so $H\subseteq X\setminus(E\mathbin{\triangle}T^{-j}(E))$ almost everywhere. Hence $T^{-j}(E)=E$ almost everywhere. Since $\mu$
-is $\sigma$-finite and atomless, there is $E\in\mathcal{A}$ with $0<\mu(E)<\infty$ and $j\,\mu(E)<\mu(X)$
-({prf:ref}`thm-values-of-atomless-measures`(1)). Let $F=\bigcup_{i=0}^{j-1}T^{-i}(E)$. Then $T^{-1}(F)=\bigcup_{i=1}^jT^{-i}(E)=F$ almost
-everywhere, and $0<\mu(E)\leq\mu(F)\leq j\,\mu(E)<\mu(X)$. So $F$ is an almost invariant set that is neither null nor conull, and $T$ is not
-ergodic, which is a contradiction. If $\mu(X)=0$, then every set is negligible. The last claim follows from
-{prf:ref}`thm-finite-invariant-measures-are-conservative`(2).
+Let $F=\bigcup_{i=0}^{j-1}T^{-i}(E)$. Then $T^{-1}(F)=\bigcup_{i=1}^jT^{-i}(E)=F$ almost everywhere, and
+$0<\mu(E)\leq\mu(F)\leq j\,\mu(E)<\mu(X)$. So $F$ is an almost invariant set that is neither null nor conull, and $T$ is not ergodic, which
+is a contradiction.
 :::
 
 :::{prf:theorem} Towers over a set that almost every orbit visits
@@ -345,7 +343,7 @@ is a limit of periodic ones in this topology.
 (sec-rl-examples)=
 ## Examples
 
-:::{prf:example} Towers and the lack of them
+:::{prf:example} Towers for maps of the circle, and a space without towers
 :label: ex-rokhlin-towers
 
 Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, and let
