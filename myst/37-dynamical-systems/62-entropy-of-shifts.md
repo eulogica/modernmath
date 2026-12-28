@@ -671,17 +671,20 @@ identity (Corollary 16, p. 409 of {cite}`Bowen1971`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, and for the definition of the spectral radius to Mathlib. The entropy of shifts is
-in the directory `TauCeti/Dynamics/Entropy` (by the Tau Ceti contributors): the formula for sets of one-sided sequences in `Language.lean`,
-the full shifts in `FullShift.lean`, one-sided topological Markov shifts in `FiniteType.lean`, two-sided ones in `FiniteType/TwoSided.lean`,
-and the doubling map in `Doubling.lean`. These files use the relations of agreement in `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, the
-basis of the uniformity in `TauCeti/Topology/UniformSpace/DiscreteUniformity.lean` (by Chris Birkbeck), and the definition of the
-topological entropy in Mathlib, in the directory `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone). The powers
-of nonnegative matrices are in the directory `TauCeti/LinearAlgebra/Matrix/PerronFrobenius`: their growth in `Growth.lean`, the
-Perron–Frobenius theorem for nonnegative matrices in `Nonnegative.lean`, and positive eigenvectors in `Positive.lean`. The author named in
-the headers of `Language.lean`, `FullShift.lean`, `FiniteType.lean`, and `Growth.lean` is Claude. The proof of the Perron–Frobenius theorem
-in Tau Ceti approximates a nonnegative matrix by positive ones. The entropy of a topological Markov shift is expressed there by the spectral
-radius over the real numbers, that is, by the real eigenvalues only; by {prf:ref}`thm-perron-frobenius-nonnegative` this is the same number.
-The golden mean shift and a letter without a successor are examples in `TauCeti/Examples/Dynamics/Entropy/FiniteType.lean`. The entropy of
-arbitrary sets of two-sided sequences, the infimum formula, proper subshifts, the shift maps over groups, the traces of the powers, edge
-shifts, the algebraic integers, the periodic points, and the even shift are not in these files.
+The formalisation links on this page point to Tau Ceti, and to Mathlib for the definition of the spectral radius and for general facts on
+the entropy of a set that the map sends into itself. The entropy of shifts is in the directory `TauCeti/Dynamics/Entropy` (by the Tau Ceti
+contributors): the formula for sets of one-sided sequences in `Language.lean`, the full shifts in `FullShift.lean`, one-sided topological
+Markov shifts in `FiniteType.lean`, two-sided ones in `FiniteType/TwoSided.lean`, and the doubling map in `Doubling.lean`. These files use
+the relations of agreement in `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, the basis of the uniformity in
+`TauCeti/Topology/UniformSpace/DiscreteUniformity.lean` (by Chris Birkbeck), and the definition of the topological entropy in Mathlib, in
+the directory `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone). The powers of nonnegative matrices are in the
+directory `TauCeti/LinearAlgebra/Matrix/PerronFrobenius`: their growth in `Growth.lean`, the Perron–Frobenius theorem for nonnegative
+matrices in `Nonnegative.lean`, and positive eigenvectors in `Positive.lean`. Mathlib has irreducible and primitive matrices, but not the
+Perron–Frobenius theorem. The author named in the headers of `Language.lean`, `FullShift.lean`, `FiniteType.lean`, and `Growth.lean` is
+Claude. The proof of the Perron–Frobenius theorem in Tau Ceti approximates a nonnegative matrix by positive ones. The entropy of a
+topological Markov shift is expressed there by the spectral radius over the real numbers, that is, by the real eigenvalues only; by
+{prf:ref}`thm-perron-frobenius-nonnegative` this is the same number. The golden mean shift and matrices with a letter that has no successor
+or no predecessor are examples in `TauCeti/Examples/Dynamics/Entropy`, in the files `FiniteType.lean` and `FiniteType/TwoSided.lean`. The
+numbers of covers for arbitrary monoids, the lower limits for sets that the shift does not map into themselves, the entropy of arbitrary
+sets of two-sided sequences, the infimum formula, proper subshifts, the shift maps over groups, the traces of the powers, edge shifts, the
+algebraic integers, the periodic points, and the even shift are not in these files.
