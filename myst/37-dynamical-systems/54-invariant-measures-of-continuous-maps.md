@@ -235,7 +235,8 @@ $\int f\circ T\,d\mu=\int f\,d\mu$ for all these $f$, and so $\mu$ is invariant 
 :::
 
 The compactness of $X$ and the continuity of $T$ cannot be omitted ({prf:ref}`ex-invariant-probability-measures`(3) and (4)). But it is
-enough that $T$ is continuous on a compact set that it maps into itself.
+enough that $T$ is continuous on a compact set that it maps into itself. Every family of commuting continuous maps of $X$ has a common
+invariant probability measure ({prf:ref}`thm-invariant-measures-of-commuting-maps`).
 
 :::{prf:corollary} Compact sets that are mapped into themselves
 :label: cor-invariant-measures-on-compact-invariant-sets

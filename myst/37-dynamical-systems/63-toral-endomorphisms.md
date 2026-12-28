@@ -416,10 +416,10 @@ $A^{\mathsf T}$ has an eigenvalue in $K$ that is a root of unity. The matrices $
 polynomial ({prf:ref}`prop-characteristic-polynomial`(2)), and so they have the same eigenvalues ({prf:ref}`thm-eigenvalues-as-zeros`(1)).
 :::
 
-The eigenvalues may have absolute value $1$, as long as they are not roots of unity
-({prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`). If $|\mu|>1$ for all eigenvalues $\mu$ of $A$, the ergodicity follows also from
-{prf:ref}`thm-endomorphisms-with-dense-iterated-kernels`: the matrices $A^{-n}$ tend to $0$, and so the union of the kernels
-$\pi(A^{-n}\mathbb{Z}^d)$ of the maps $T_A^n$ is dense in the torus.
+An ergodic toral endomorphism is mixing of every order ({prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing-of-every-order`). The
+eigenvalues may have absolute value $1$, as long as they are not roots of unity ({prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`).
+If $|\mu|>1$ for all eigenvalues $\mu$ of $A$, the ergodicity follows also from {prf:ref}`thm-endomorphisms-with-dense-iterated-kernels`:
+the matrices $A^{-n}$ tend to $0$, and so the union of the kernels $\pi(A^{-n}\mathbb{Z}^d)$ of the maps $T_A^n$ is dense in the torus.
 
 :::{prf:corollary} Ergodicity and determinants
 :label: cor-ergodicity-and-determinants
