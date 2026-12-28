@@ -520,6 +520,8 @@ stem	primary	secondary	note
 37-dynamical-systems/49-topological-mixing	37B02	37B05 37B10 37C10	transitive maps (37B05); topological Markov shifts and spacing shifts (37B10); flows (37C10)
 37-dynamical-systems/50-expansive-maps	37B05	37B10 37C10 54E15	subshifts and factors of subshifts (37B10); expansive flows (37C10); actions on uniform spaces (54E15)
 37-dynamical-systems/51-specification-property	37B65	37B05 37B10 37B40 37C10	isometries and transitivity (37B05); topological Markov shifts (37B10); positive topological entropy (37B40); specification of flows (37C10)
+37-dynamical-systems/59-computing-topological-entropy	37B40	37B05 54E15	expansive and equicontinuous maps (37B05); entropy in uniform spaces (54E15)
+37-dynamical-systems/60-entropy-of-iterates-products-and-flows	37B40	37C10 54E15	entropy of flows (37C10); entropy in uniform spaces (54E15)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus

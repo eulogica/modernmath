@@ -5614,12 +5614,76 @@
    "start": 261,
    "kind": "theorem"
   },
+  "Dynamics.IsDynCoverOf.prodMap": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 69,
+   "end": 78,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "Dynamics.IsDynNetIn.image_of_semiconj": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Semiconj.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Semiconj",
+   "line": 32,
+   "end": 45,
+   "start": 29,
+   "kind": "theorem"
+  },
+  "Dynamics.IsDynNetIn.prodMap": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 82,
+   "end": 91,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "Dynamics.dynEntourage_add_of_mem": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalEntourage.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalEntourage",
+   "line": 27,
+   "end": 36,
+   "start": 25,
+   "kind": "theorem"
+  },
   "Equiv.Perm.center_eq_bot": {
    "file": "TauCeti/GroupTheory/Perm/Centralizer/Basic.lean",
    "module": "TauCeti.GroupTheory.Perm.Centralizer.Basic",
    "line": 114,
    "end": 122,
    "start": 112,
+   "kind": "theorem"
+  },
+  "Equiv.coverEntropyInf_symm_univ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 135,
+   "end": 137,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "Equiv.coverEntropy_symm_univ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 130,
+   "end": 131,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "Equiv.coverMincard_symm": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 63,
+   "end": 82,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Equiv.dynEntourage_symm": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 47,
+   "end": 59,
+   "start": 45,
    "kind": "theorem"
   },
   "Equiv.exists_conj_permutationRepresentation_quotient_iff": {
@@ -6174,6 +6238,22 @@
    "start": 106,
    "kind": "theorem"
   },
+  "Flow.coverEntropy_image_eq_zero": {
+   "file": "TauCeti/Dynamics/Entropy/FlowOrbitSegment.lean",
+   "module": "TauCeti.Dynamics.Entropy.FlowOrbitSegment",
+   "line": 55,
+   "end": 58,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "Flow.dynEntourage_subset_flowBowenEntourage": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 312,
+   "end": 334,
+   "start": 310,
+   "kind": "theorem"
+  },
   "Flow.eq_id_of_discreteTopology": {
    "file": "TauCeti/Dynamics/Flow/Basic.lean",
    "module": "TauCeti.Dynamics.Flow.Basic",
@@ -6228,6 +6308,62 @@
    "line": 172,
    "end": 181,
    "start": 169,
+   "kind": "theorem"
+  },
+  "Flow.flowBowenEntourage": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 265,
+   "end": 266,
+   "start": 264,
+   "kind": "def"
+  },
+  "Flow.flowBowenEntourage_comp_subset": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 289,
+   "end": 292,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "Flow.flowBowenEntourage_inv": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 296,
+   "end": 299,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "Flow.flowBowenEntourage_subset_dynEntourage": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 302,
+   "end": 308,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "Flow.flowBowenEntourage_timeChange": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 338,
+   "end": 346,
+   "start": 336,
+   "kind": "theorem"
+  },
+  "Flow.flowTopologicalPressure_eq_iSup_liminf_flowPressureNetSum": {
+   "file": "TauCeti/Dynamics/Entropy/Pressure/Flow/LowerGrowth.lean",
+   "module": "TauCeti.Dynamics.Entropy.Pressure.Flow.LowerGrowth",
+   "line": 100,
+   "end": 106,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "Flow.flowTopologicalPressure_eq_iSup_limsup_flowPressureNetSum": {
+   "file": "TauCeti/Dynamics/Entropy/Pressure/Flow/Bowen.lean",
+   "module": "TauCeti.Dynamics.Entropy.Pressure.Flow.Bowen",
+   "line": 179,
+   "end": 185,
+   "start": 177,
    "kind": "theorem"
   },
   "Flow.generator": {
@@ -6404,6 +6540,14 @@
    "line": 191,
    "end": 196,
    "start": 190,
+   "kind": "theorem"
+  },
+  "Flow.mem_flowBowenEntourage_add": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 277,
+   "end": 285,
+   "start": 274,
    "kind": "theorem"
   },
   "Flow.norm_lpKoopman_apply": {
@@ -6997,6 +7141,22 @@
    "end": 65,
    "start": 60,
    "kind": "def"
+  },
+  "Homeomorph.coverEntropyInf_symm_univ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 152,
+   "end": 154,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "Homeomorph.coverEntropy_symm_univ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 147,
+   "end": 148,
+   "start": 145,
+   "kind": "theorem"
   },
   "Homeomorph.finrank_eq_of_chartedSpace": {
    "file": "TauCeti/Geometry/Manifold/InvarianceOfDomain.lean",
@@ -24492,6 +24652,22 @@
    "start": 123,
    "kind": "def"
   },
+  "TauCeti.IsExpansive.coverEntropy_eq_netEntropyEntourage": {
+   "file": "TauCeti/Dynamics/Expansive/Entropy.lean",
+   "module": "TauCeti.Dynamics.Expansive.Entropy",
+   "line": 58,
+   "end": 65,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "TauCeti.IsExpansive.coverEntropy_lt_top": {
+   "file": "TauCeti/Dynamics/Expansive/Entropy.lean",
+   "module": "TauCeti.Dynamics.Expansive.Entropy",
+   "line": 69,
+   "end": 77,
+   "start": 67,
+   "kind": "theorem"
+  },
   "TauCeti.IsExpansive.exists_window": {
    "file": "TauCeti/Dynamics/Expansive/FiniteWindow.lean",
    "module": "TauCeti.Dynamics.Expansive.FiniteWindow",
@@ -25115,6 +25291,22 @@
    "end": 133,
    "start": 129,
    "kind": "def"
+  },
+  "TauCeti.IsPositivelyExpansive.coverEntropy_eq_netEntropyEntourage": {
+   "file": "TauCeti/Dynamics/Expansive/Entropy.lean",
+   "module": "TauCeti.Dynamics.Expansive.Entropy",
+   "line": 83,
+   "end": 89,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.IsPositivelyExpansive.coverEntropy_lt_top": {
+   "file": "TauCeti/Dynamics/Expansive/Entropy.lean",
+   "module": "TauCeti.Dynamics.Expansive.Entropy",
+   "line": 93,
+   "end": 101,
+   "start": 91,
+   "kind": "theorem"
   },
   "TauCeti.IsPositivelyExpansive.exists_window": {
    "file": "TauCeti/Dynamics/Expansive/FiniteWindow.lean",
@@ -37068,6 +37260,262 @@
    "start": 394,
    "kind": "theorem"
   },
+  "TauCeti.coverEntropyEntourage_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 82,
+   "end": 86,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInfEntourage_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 90,
+   "end": 96,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInf_eq_zero_of_uniformEquicontinuous": {
+   "file": "TauCeti/Dynamics/Entropy/Equicontinuous.lean",
+   "module": "TauCeti.Dynamics.Entropy.Equicontinuous",
+   "line": 90,
+   "end": 94,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInf_flow_eq_div_mul": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 207,
+   "end": 211,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInf_flow_univ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 240,
+   "end": 251,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInf_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 139,
+   "end": 146,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInf_iterate_le": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 114,
+   "end": 124,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInf_singleton": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Basic.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Basic",
+   "line": 82,
+   "end": 84,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropyInf_symm": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 118,
+   "end": 120,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_addCircle_add_right_eq_zero": {
+   "file": "TauCeti/Dynamics/Entropy/Equicontinuous.lean",
+   "module": "TauCeti.Dynamics.Entropy.Equicontinuous",
+   "line": 122,
+   "end": 124,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_eq_netEntropyEntourage_of_window": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Window.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Window",
+   "line": 126,
+   "end": 139,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_eq_zero_of_forall_exists_coverMincard_le": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Basic.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Basic",
+   "line": 66,
+   "end": 70,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_eq_zero_of_lipschitzWith_one": {
+   "file": "TauCeti/Dynamics/Entropy/Equicontinuous.lean",
+   "module": "TauCeti.Dynamics.Entropy.Equicontinuous",
+   "line": 97,
+   "end": 100,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_eq_zero_of_uniformEquicontinuous": {
+   "file": "TauCeti/Dynamics/Entropy/Equicontinuous.lean",
+   "module": "TauCeti.Dynamics.Entropy.Equicontinuous",
+   "line": 83,
+   "end": 86,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_flow_eq_div_mul": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 199,
+   "end": 203,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_flow_univ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 227,
+   "end": 236,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_id_eq_zero": {
+   "file": "TauCeti/Dynamics/Entropy/Equicontinuous.lean",
+   "module": "TauCeti.Dynamics.Entropy.Equicontinuous",
+   "line": 114,
+   "end": 118,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 128,
+   "end": 135,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_iterate_le": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 101,
+   "end": 111,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_le_of_lipschitzOnWith": {
+   "file": "TauCeti/Dynamics/Entropy/Lipschitz.lean",
+   "module": "TauCeti.Dynamics.Entropy.Lipschitz",
+   "line": 111,
+   "end": 128,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_le_openCoverEntropy": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 265,
+   "end": 280,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_lt_top_of_window": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Window.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Window",
+   "line": 144,
+   "end": 151,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_prodMap": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 196,
+   "end": 199,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_prodMap_le": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 150,
+   "end": 173,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_prodMap_univ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 203,
+   "end": 206,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_singleton": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Basic.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Basic",
+   "line": 74,
+   "end": 78,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_symm": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Inverse.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Inverse",
+   "line": 112,
+   "end": 114,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_univ_eq_zero_of_isometry": {
+   "file": "TauCeti/Dynamics/Entropy/Equicontinuous.lean",
+   "module": "TauCeti.Dynamics.Entropy.Equicontinuous",
+   "line": 109,
+   "end": 111,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "TauCeti.coverEntropy_univ_eq_zero_of_lipschitzWith_one": {
+   "file": "TauCeti/Dynamics/Entropy/Equicontinuous.lean",
+   "module": "TauCeti.Dynamics.Entropy.Equicontinuous",
+   "line": 103,
+   "end": 106,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.coverMincard_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 76,
+   "end": 78,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "TauCeti.coverMincard_le_openCoverMincard": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 227,
+   "end": 251,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "TauCeti.coverMincard_prodMap_le": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 96,
+   "end": 120,
+   "start": 93,
+   "kind": "theorem"
+  },
   "TauCeti.coxeterMatrixOfBase": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.Coxeter.Matrix",
@@ -37403,6 +37851,102 @@
    "end": 73,
    "start": 58,
    "kind": "def"
+  },
+  "TauCeti.dynEntourage_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 54,
+   "end": 64,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "TauCeti.dynEntourage_prodMap": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 59,
+   "end": 65,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 33,
+   "end": 34,
+   "start": 31,
+   "kind": "def"
+  },
+  "TauCeti.dynamicalDistance_comm": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 72,
+   "end": 75,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_le_iff": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 99,
+   "end": 104,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_lt_iff": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 87,
+   "end": 93,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_monotone": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 56,
+   "end": 60,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_nonneg": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 51,
+   "end": 53,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_one": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 149,
+   "end": 151,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_self": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 107,
+   "end": 112,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_succ": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 129,
+   "end": 146,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "TauCeti.dynamicalDistance_triangle": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 115,
+   "end": 125,
+   "start": 114,
+   "kind": "theorem"
   },
   "TauCeti.eLpNorm_normed_convolution_le": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -38212,6 +38756,14 @@
    "start": 58,
    "kind": "theorem"
   },
+  "TauCeti.exists_mem_uniformity_forall_mem_flow_mem_of_isCompact": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Flow",
+   "line": 159,
+   "end": 173,
+   "start": 156,
+   "kind": "theorem"
+  },
   "TauCeti.exists_mem_unitDiscAut_apply_eq": {
    "file": "TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Group",
@@ -38602,6 +39154,14 @@
    "line": 135,
    "end": 142,
    "start": 133,
+   "kind": "theorem"
+  },
+  "TauCeti.flowTopologicalPressure_zero": {
+   "file": "TauCeti/Dynamics/Entropy/Pressure/Flow.lean",
+   "module": "TauCeti.Dynamics.Entropy.Pressure.Flow",
+   "line": 141,
+   "end": 145,
+   "start": 138,
    "kind": "theorem"
   },
   "TauCeti.forall_mem_frontier_exists_isBarrier_iff": {
@@ -40159,6 +40719,14 @@
    "start": 83,
    "kind": "theorem"
   },
+  "TauCeti.isDynNetIn_iterate": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Iterate.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Iterate",
+   "line": 69,
+   "end": 71,
+   "start": 66,
+   "kind": "theorem"
+  },
   "TauCeti.isEmpty_equiv_blockRepresentation": {
    "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
    "module": "TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation",
@@ -41487,6 +42055,22 @@
    "start": 208,
    "kind": "theorem"
   },
+  "TauCeti.mem_ball_dynEntourage_iff_dynamicalDistance_le": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 166,
+   "end": 171,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_ball_dynEntourage_iff_dynamicalDistance_lt": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.DynamicalDistance",
+   "line": 156,
+   "end": 161,
+   "start": 153,
+   "kind": "theorem"
+  },
   "TauCeti.mem_bianchiGamma_iff_exists_forall_sub_mem": {
    "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
    "module": "TauCeti.NumberTheory.Bianchi.Basic",
@@ -41989,6 +42573,30 @@
    "line": 108,
    "end": 120,
    "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.netMaxcard_le_netMaxcard_add_of_forward_window": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Window.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Window",
+   "line": 104,
+   "end": 118,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.netMaxcard_le_netMaxcard_add_of_window": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Window.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Window",
+   "line": 55,
+   "end": 98,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "TauCeti.netMaxcard_mul_le_netMaxcard_prodMap": {
+   "file": "TauCeti/Dynamics/TopologicalEntropy/Prod.lean",
+   "module": "TauCeti.Dynamics.TopologicalEntropy.Prod",
+   "line": 125,
+   "end": 144,
+   "start": 122,
    "kind": "theorem"
   },
   "TauCeti.newtonianKernel": {
@@ -42621,6 +43229,94 @@
    "line": 229,
    "end": 238,
    "start": 226,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverEntropy": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 77,
+   "end": 79,
+   "start": 75,
+   "kind": "def"
+  },
+  "TauCeti.openCoverEntropy_eq_coverEntropy": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 284,
+   "end": 286,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 71,
+   "end": 73,
+   "start": 68,
+   "kind": "def"
+  },
+  "TauCeti.openCoverMincard_antitone": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 155,
+   "end": 157,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard_eq_zero_iff": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 119,
+   "end": 120,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard_finite_of_compactSpace": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 182,
+   "end": 191,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard_le_coverMincard": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 208,
+   "end": 223,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard_le_pow": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 141,
+   "end": 152,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard_monotone_time": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 161,
+   "end": 173,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard_of_univ_mem": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 133,
+   "end": 137,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.openCoverMincard_zero": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/OpenCover.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.OpenCover",
+   "line": 127,
+   "end": 129,
+   "start": 126,
    "kind": "theorem"
   },
   "TauCeti.orthogonalCircleCenter": {
@@ -44039,6 +44735,38 @@
    "start": 321,
    "kind": "theorem"
   },
+  "TauCeti.tendsto_coverEntropyEntourage_dist_le": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 77,
+   "end": 82,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_coverEntropyEntourage_dist_lt": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 68,
+   "end": 73,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_coverEntropyInfEntourage_dist_le": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 115,
+   "end": 120,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_coverEntropyInfEntourage_dist_lt": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 106,
+   "end": 111,
+   "start": 104,
+   "kind": "theorem"
+  },
   "TauCeti.tendsto_eLpNorm_normed_convolution_sub": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
@@ -44085,6 +44813,38 @@
    "line": 136,
    "end": 138,
    "start": 135,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_netEntropyEntourage_dist_le": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 59,
+   "end": 64,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_netEntropyEntourage_dist_lt": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 49,
+   "end": 54,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_netEntropyInfEntourage_dist_le": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 97,
+   "end": 102,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_netEntropyInfEntourage_dist_lt": {
+   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
+   "module": "TauCeti.Dynamics.Entropy.Topological.Metric",
+   "line": 87,
+   "end": 92,
+   "start": 84,
    "kind": "theorem"
   },
   "TauCeti.tendsto_newtonianKernel_convolution_cocompact": {

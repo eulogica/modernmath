@@ -8,7 +8,7 @@ For example, the matrix with the rows $(2,1)$ and $(1,1)$ gives the cat map of t
 that return after two steps, $16$ that return after three steps, and $45$ that return after four steps. The numbers grow like the powers of
 $\frac{3+\sqrt5}2$, the eigenvalue of the matrix outside the unit disc. The cat map is also expansive: there is a distance $r>0$ such that
 any two different points are at some time, in the past or in the future, further apart than $r$. The reason is that no eigenvalue of the
-matrix has the absolute value $1$. Toral automorphisms with this property are called hyperbolic.
+matrix has absolute value $1$. Toral automorphisms with this property are called hyperbolic.
 
 This page contains, as its main results, the number of the periodic points of a toral endomorphism
 (Theorem~\ref{thm:number-of-periodic-points-of-toral-endomorphisms}); the theorem that the periodic points of a toral automorphism with only
@@ -34,8 +34,7 @@ on small orbits in the torus (Lemma~\ref{lem:small-orbits-in-the-torus}); the de
 (Definition~\ref{def:class-of-a-periodic-point}), with their rules (Proposition~\ref{prop:rules-for-classes-of-periodic-points}), their
 equidistribution (Theorem~\ref{thm:equidistribution-of-classes}), and the signed zeta function with classes
 (Theorem~\ref{thm:zeta-function-with-classes}); and examples (Examples~\ref{ex:periodic-points-of-the-cat-map}
-and~\ref{ex:periodic-points-of-toral-endomorphisms}). The entropy of toral endomorphisms is the topic of
-Page~\ref{sec:entropy-of-toral-endomorphisms}.
+and~\ref{ex:periodic-points-of-toral-endomorphisms}).
 
 \paragraph{Conventions.} The notation is that of Page~\ref{sec:toral-endomorphisms}: the torus $\mathbb{T}^d$ with $d\in\mathbb{N}$, the
 projection $\pi\colon\mathbb{R}^d\to\mathbb{T}^d$, the function $\|u\|$ on $\mathbb{T}^d$ and the maximum norm $\|x\|$ on $\mathbb{R}^d$,
@@ -96,7 +95,7 @@ Conversely, a point of finite order need not be a periodic point, but its orbit 
 
 \begin{proposition}[Orbits of the points of finite order]\label{prop:orbits-of-points-of-finite-order}
 \uses{def:toral-endomorphism, def:periodic-point, def:determinant}
-Let $A\in M_d(\mathbb{Z})$, and let $u\in\mathbb{T}^d$ be an element of the finite order $N$.
+Let $A\in M_d(\mathbb{Z})$, and let $u\in\mathbb{T}^d$ be an element of finite order $N$.
 \begin{enumerate}
 \item The set $\{T_A^k(u):k\in\mathbb{N}\}$ is finite.
 \item If $N$ and $\det A$ are coprime, then $u$ is a periodic point of $T_A$.
@@ -139,7 +138,8 @@ only if its coordinates have (Proposition~\ref{prop:circle-torsion}(1)).
 
 By Corollary~\ref{cor:ergodicity-and-determinants} the hypotheses say that $T_A$ is a toral automorphism that is ergodic for the Haar
 measure. Both of them are needed. If $A$ is the identity matrix and $d\geq1$, all points are periodic points. For the map $u\mapsto2u$ of
-$\mathbb{T}$ the point $\frac12+\mathbb{Z}$ has the order $2$, but it is not a periodic point, because its image $0$ is a fixed point.
+$\mathbb{T}$ the point $\frac12+\mathbb{Z}$ has order $2$, but it is not a periodic point, because its image $0$ is a fixed point. The
+periodic points of this map are the points of odd order (Theorem~\ref{thm:periodic-points-of-the-doubling-map}(2)).
 
 \begin{corollary}[Density of the periodic points]\label{cor:density-of-periodic-points-of-toral-endomorphisms}
 \uses{def:toral-endomorphism, def:periodic-point, def:determinant, def:dense}
@@ -156,9 +156,12 @@ periodic point $u=T_A^n(u)$ with $n\geq1$ lies in the image of $T_A$. This image
 equal to $\mathbb{T}^d$ by Proposition~\ref{prop:surjective-toral-endomorphisms}, and so the periodic points are not dense.
 \end{proof}
 
-If no eigenvalue of $A$ has the absolute value $1$, then the numbers $\frac1n\log|\det(1-A^n)|$ converge for $n\to\infty$. So the number of
-the periodic points of period $n$ has an exponential growth rate, and this rate is the topological entropy of $T_A$ (see
-Corollary~\ref{cor:entropy-and-periodic-points-of-toral-endomorphisms}).
+If no eigenvalue of $A$ has absolute value $1$, then the number of the periodic points of period $n$ has an exponential growth rate:
+\[
+\lim_{n\to\infty}\frac1n\log|\det(1-A^n)|=\sum_{|\mu_i|>1}\log|\mu_i| ,
+\]
+where $\mu_1,\dots,\mu_d$ are the eigenvalues of $A$ with multiplicities. For if $|\mu|<1$, then $\log|1-\mu^n|\to0$, and if $|\mu|>1$, then
+$\frac1n\log|1-\mu^n|=\log|\mu|+\frac1n\log|1-\mu^{-n}|\to\log|\mu|$.
 
 \subsection{The zeta function}\label{sec:pt-zeta}
 
@@ -277,7 +280,7 @@ In (2) the matrix $A$ enters only through the number $\det(1-A)$. If $1$ is an e
 \begin{corollary}[Zeta function in dimension two]\label{cor:zeta-function-in-dimension-two}
 \uses{def:toral-endomorphism, def:dynamical-zeta-function, def:matrix-trace, def:eigenvalue}
 \source{\cite[Proposition~1]{BaakeRobertsWeiss2008}}
-Let $A\in M_2(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$, and let no eigenvalue of $A$ have the absolute value $1$. Then
+Let $A\in M_2(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$, and let no eigenvalue of $A$ have absolute value $1$. Then
 $\operatorname{tr}A\neq0$. Let $\sigma\in\{1,-1\}$ be the sign of $\operatorname{tr}A$. The zeta function of $T_A$ is
 \[
 \zeta_{T_A}(z)=\frac{(1-\sigma z)(1-\sigma\det(A)\,z)}{1-|\operatorname{tr}A|\,z+\det(A)\,z^2} .
@@ -297,8 +300,7 @@ $\sigma\operatorname{tr}A=|\operatorname{tr}A|$.
 
 \subsection{Matrices with eigenvalues inside and outside the unit disc}\label{sec:pt-matrices}
 
-The following lemmas on linear maps are used below for the expansiveness, and on Page~\ref{sec:entropy-of-toral-endomorphisms} for the
-entropy.
+The following lemmas on linear maps are used below for the expansiveness.
 
 \begin{lemma}[Splitting by the eigenvalues]\label{lem:splitting-by-the-eigenvalues}
 \uses{def:eigenvalue, def:characteristic-polynomial-endomorphism}
@@ -399,8 +401,8 @@ eigenvalues of the matrix decide whether there is such a point other than $0$.
 
 \begin{definition}[Hyperbolic toral automorphism]\label{def:hyperbolic-toral-automorphism}
 \uses{def:toral-endomorphism, def:eigenvalue, prop:toral-automorphisms}
-A real square matrix is \emph{hyperbolic} if none of its eigenvalues has the absolute value $1$. A \emph{hyperbolic toral automorphism} is a
-map $T_A$ for a hyperbolic matrix $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$.
+A real square matrix is \emph{hyperbolic} if none of its eigenvalues has absolute value $1$. A \emph{hyperbolic toral automorphism} is a map
+$T_A$ for a hyperbolic matrix $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$.
 \end{definition}
 
 A hyperbolic toral automorphism is ergodic for the Haar measure (Theorem~\ref{thm:ergodic-toral-endomorphisms}). For $d\leq1$ the only one
@@ -487,7 +489,7 @@ If $x$ is replaced by $x+w$ with $w\in\mathbb{Z}^d$, then the vector changes by 
 the class is well defined. This does not use the condition $\det(1-A^n)\neq0$, and neither do the proofs of (2) and (3) in the next
 proposition. The condition is needed for the surjectivity in (1) and for the number of points in
 Theorem~\ref{thm:equidistribution-of-classes}. Without it the set $\mathrm{Per}_n(T_A)$ is infinite, and there may be elements of the group
-that are not the class of a point: for the identity matrix and $d\geq1$ all points have the class $0$, while the group is $\mathbb{Z}^d$.
+that are not the class of a point: for the identity matrix and $d\geq1$ all points have class $0$, while the group is $\mathbb{Z}^d$.
 
 \begin{proposition}[Rules for the classes]\label{prop:rules-for-classes-of-periodic-points}
 \uses{def:class-of-a-periodic-point}
@@ -566,7 +568,7 @@ Let $T_P$ be the cat map $(u,v)\mapsto(2u+v,u+v)$ of $\mathbb{T}^2$.
 \item For $n\geq1$ we have $\det(1-P^n)=2-\operatorname{tr}(P^n)<0$, and $T_P$ has exactly $\operatorname{tr}(P^n)-2$ periodic points of
   period $n$. For $n=1,2,3,4$ these are $1$, $5$, $16$, and $45$ points.
 \item The point $0$ is the only fixed point of $T_P$. The four other points $u$ with $T_P^2(u)=u$ are the points $\pi(\frac j5,\frac{2j}5)$
-  with $j=1,2,3,4$. They have the minimal period $2$.
+  with $j=1,2,3,4$. They have minimal period $2$.
 \item The zeta function of $T_P$ is $\frac{(1-z)^2}{1-3z+z^2}$, and the signed zeta function of $P$ is $1-\sum_{n\geq1}nz^n$.
 \item The periodic points of $T_P$ are the points of finite order, that is, the points with rational coordinates. The map $T_P$ is
   expansive, but not positively expansive.
@@ -578,8 +580,7 @@ Let $T_P$ be the cat map $(u,v)\mapsto(2u+v,u+v)$ of $\mathbb{T}^2$.
   thm:minimal-period, cor:zeta-function-in-dimension-two, prop:signed-zeta-function-in-dimension-two,
   thm:periodic-points-of-toral-automorphisms, prop:circle-torsion, thm:hyperbolic-toral-automorphisms-are-expansive,
   prop:eigenvalues-of-expansive-toral-maps}
-By Example~\ref{ex:cat-map} the matrix $P$ has the determinant $1$, the trace $3$, and the eigenvalues $\mu=\frac{3+\sqrt5}2$ and
-$\mu^{-1}$.
+By Example~\ref{ex:cat-map} the matrix $P$ has determinant $1$, trace $3$, and the eigenvalues $\mu=\frac{3+\sqrt5}2$ and $\mu^{-1}$.
 
 (1) For a matrix $B$ with $2$ rows and $\det B=1$ we have $\det(1-B)=2-\operatorname{tr}B$
 (Proposition~\ref{prop:characteristic-polynomial}(1)). For $B=P^n$ the trace is $\mu^n+\mu^{-n}>2$. The numbers $t_n=\mu^n+\mu^{-n}$ satisfy
@@ -616,7 +617,7 @@ Theorem~\ref{thm:hyperbolic-toral-automorphisms-are-expansive}. It is not positi
 \begin{proof}
 \uses{thm:number-of-periodic-points-of-toral-endomorphisms, thm:expanding-toral-endomorphisms, prop:eigenvalues-of-expansive-toral-maps,
   ex:ergodic-automorphism-with-unit-eigenvalues, cor:ergodicity-and-determinants, prop:toral-automorphisms}
-(1) The matrix is $A=m1$, and $\det(1-A^n)=(1-m^n)^d$. The only eigenvalue is $m$, with the multiplicity $d$. So the claims follow from
+(1) The matrix is $A=m1$, and $\det(1-A^n)=(1-m^n)^d$. The only eigenvalue is $m$, with multiplicity $d$. So the claims follow from
 Theorems~\ref{thm:number-of-periodic-points-of-toral-endomorphisms} and~\ref{thm:expanding-toral-endomorphisms}.
 
 (2) The equation $(u+v,v)=(u,v)$ means that $v=0$. The only eigenvalue of the matrix is $1$, and so the map is not expansive by
@@ -639,7 +640,8 @@ periodic points are dense, and counts them with the trace formula of Lefschetz \
 had been communicated to Smale by Thom \cite[p.~764]{Smale1967}. For these diffeomorphisms Smale gives the zeta function in which every
 fixed point of an iterate is counted with its index. It is the product of Proposition~\ref{prop:signed-zeta-function}, written with the
 eigenvalues. The zeta function itself is obtained from it by a change of the sign of the variable or by taking the inverse, where this is
-necessary \cite[Propositions~4.14 and~4.15, pp.~768--769]{Smale1967}.
+necessary \cite[Propositions~4.14 and~4.15, pp.~768--769]{Smale1967}. For every integer matrix the product formula of
+Proposition~\ref{prop:signed-zeta-function} is a proposition of Baake, Lau, and Paskunas \cite[Proposition~1]{BaakeLauPaskunas2010}.
 
 Baake, Roberts, and Weiss have the zeta function of Corollary~\ref{cor:zeta-function-in-dimension-two} for hyperbolic matrices in
 $GL(2,\mathbb{Z})$, as a generalisation of a result of a paper of Degli Esposti and Isola \cite{DegliEspostiIsola1995}, which we have not
@@ -653,17 +655,23 @@ for every integer matrix, also if there are roots of unity among the eigenvalues
 the monograph are cited in the versions that their authors have posted.
 
 Eisenberg proved in 1966 that an automorphism of a real or complex vector space of finite dimension is expansive if and only if no
-eigenvalue has the absolute value $1$ \cite[Theorem~1, p.~307]{Eisenberg1966Automorphisms}, and in a second paper that for $n>1$ the
-expansive automorphisms of the $n$-dimensional torus are those given by the matrices with this property
-\cite[Theorem~4, p.~319]{Eisenberg1966}. This paper mentions an earlier result of Reddy on matrices with $n$ distinct real eigenvalues
-\cite[p.~318]{Eisenberg1966}; Reddy's paper we have not seen \cite{Reddy1965}. For an integer $k$ with $|k|\geq2$ Eisenberg also proved that
-the map $x\mapsto x^k$ of a compact connected group is positively expansive if and only if the group is a torus
+eigenvalue has absolute value $1$ \cite[Theorem~1, p.~307]{Eisenberg1966Automorphisms}, and in a second paper that for $n>1$ the expansive
+automorphisms of the $n$-dimensional torus are those given by the matrices with this property \cite[Theorem~4, p.~319]{Eisenberg1966}. This
+paper mentions an earlier result of Reddy on matrices with $n$ distinct real eigenvalues different from $1$ \cite[p.~318]{Eisenberg1966};
+Reddy's paper we have not seen \cite{Reddy1965}. Theorem~\ref{thm:expanding-toral-endomorphisms} is not stated there, but it follows at once
+from two results of the paper. A continuous endomorphism of a topological group $G$ that maps a discrete normal subgroup $H$ into itself is
+positively expansive if and only if the induced endomorphism of $G/H$ is \cite[Corollary to Theorem~2, p.~317]{Eisenberg1966}, and an
+automorphism of a real vector space of finite dimension is positively expansive if and only if all its complex eigenvalues have an absolute
+value greater than $1$ \cite[Lemma~2, p.~319]{Eisenberg1966}. For an integer $k$ with $|k|\geq2$ Eisenberg also proved that the map
+$x\mapsto x^k$ of a compact connected group is positively expansive if and only if the group is a torus
 \cite[Theorem~6, p.~320]{Eisenberg1966}. The book of Walters has the criterion for the automorphisms of tori, with the sketch of a proof
 \cite[Section~5.6, Example~(2), pp.~143--144]{Walters1982}.
 
 That the periodic points of an ergodic toral automorphism are the points with rational coordinates is a theorem in the book of Walters,
-which adds that the points with rational coordinates are periodic points of every toral automorphism
-\cite[Theorem~5.11 and its proof, pp.~129--130]{Walters1982}. The proofs of Propositions~\ref{prop:order-of-periodic-points}
+which adds that the points with rational coordinates are periodic points of every toral automorphism, so that its periodic points are dense
+\cite[Theorem~5.11 and its proof, pp.~129--130]{Walters1982}. The book also counts the points in the kernel of a surjective toral
+endomorphism by the determinant, and in this way the periodic points of an expansive toral automorphism
+\cite[proof of Theorem~8.18, p.~205]{Walters1982}. The proofs of Propositions~\ref{prop:order-of-periodic-points}
 and~\ref{prop:orbits-of-points-of-finite-order} on this page also give statements on endomorphisms.
 
 % formalisation-note

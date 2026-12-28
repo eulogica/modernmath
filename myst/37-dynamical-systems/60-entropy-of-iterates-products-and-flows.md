@@ -5,7 +5,9 @@ The topological entropy of a map is a growth rate per unit of time, and so it fo
 combined with another map. If $k\geq1$ steps of a uniformly continuous map are taken as one step, then the entropy is multiplied by $k$. A
 bijective map, for example a homeomorphism, has the same entropy as its inverse. If two maps act side by side on a product space, then their
 entropies are added. For a flow of the real line on a nonempty compact space the first two rules extend to all real times: the entropy of
-the time-$t$ map is $|t|$ times the entropy of the time-one map.
+the time-$t$ map is $|t|$ times the entropy of the time-one map. On a space that is not compact the rules for the inverse and for products
+are rules for the entropy on the whole space. For the supremum of the entropies on the compact subsets, which is often called the entropy of
+the map as well, the rule for the inverse can fail.
 
 For example, the maps $\varphi_t(x)=e^tx$ form a flow on the real line. For $t>0$ the map $\varphi_t$ moves two points of the interval
 $[0,1]$ apart by the factor $e^{nt}$ in $n$ steps, and its entropy on this interval is $t$. For $t\leq0$ the maps do not increase distances,
@@ -36,9 +38,10 @@ pieces of orbits ({prf:ref}`thm-entropy-of-orbit-segments`).
 [](#sec-computing-topological-entropy). In particular $U\circ V=\{(x,z):(x,y)\in U\text{ and }(y,z)\in V\text{ for some }y\}$ for relations
 $U$ and $V$, the numbers $h(T,F)$ and $h^-(T,F)$ belong to $[-\infty,+\infty]$, and $h(T,X)$ is the topological entropy of $T\colon X\to X$.
 In $[-\infty,+\infty]$ we put $-\infty+(+\infty)=-\infty$, $0\cdot(\pm\infty)=0$, and $c\cdot(\pm\infty)=\pm\infty$ for real numbers $c>0$;
-in $\mathbb{N}\cup\{\infty\}$ we put $0\cdot\infty=0$. Uniform spaces and compact spaces need not be Hausdorff spaces, and maps need not be
-continuous unless this is said. Products of uniform spaces carry the product uniformity ({prf:ref}`def-initial-uniformity`). A flow is a
-flow in the sense of {prf:ref}`def-topological-flow`, and the time maps of a flow $\varphi$ are written $\varphi_t$.
+the supremum of the empty set is $-\infty$; in $\mathbb{N}\cup\{\infty\}$ we put $0\cdot\infty=0$. Uniform spaces and compact spaces need
+not be Hausdorff spaces, and maps need not be continuous unless this is said. Products of uniform spaces carry the product uniformity
+({prf:ref}`def-initial-uniformity`). A flow is a flow in the sense of {prf:ref}`def-topological-flow`, and the time maps of a flow $\varphi$
+are written $\varphi_t$.
 
 (sec-entropy-of-iterates-and-inverses)=
 ## Iterates and inverses
@@ -157,6 +160,13 @@ have the same cover entropies on $F$ for every entourage $U$, with upper and wit
 
 The condition $T(F)=F$ cannot be replaced by $T(F)\subseteq F$. For the map $T(x)=\frac x2$ of $\mathbb{R}$ with the metric $|x-y|$ and for
 $F=[0,1]$ we have $T(F)\subseteq F$, $h(T,F)=0$, and $h(T^{-1},F)=\log2$ by {prf:ref}`ex-entropy-depends-on-the-metric`(1).
+
+On a space $X$ that is not compact the theorem speaks of the number $h(T,X)$ and not of the Bowen entropy, the supremum of the entropies on
+the compact subsets ({prf:ref}`prop-entropy-metric`). For the map $T(x)=2x$ of $\mathbb{R}$ with the metric $|x-y|$ the Bowen entropy is at
+least $\log2$ by the same example. The Bowen entropy of $T^{-1}$ is $0$, because $T^{-1}$ is $1$-Lipschitz and compact sets are totally
+bounded ({prf:ref}`cor-entropy-of-nonexpansive-maps`(1) and {prf:ref}`prop-totally-bounded-sets`(3)). But
+$h(T,\mathbb{R})=h(T^{-1},\mathbb{R})=+\infty$, because $\mathbb{R}$ is not totally bounded
+({prf:ref}`prop-entropy-on-sets-that-are-not-totally-bounded`).
 
 :::{prf:corollary} Entropy of integer powers
 :label: cor-entropy-of-integer-powers
@@ -287,6 +297,11 @@ $h^-_{\mathrm{cov}}(\sigma,F,E_m)=h^-_{\mathrm{cov}}(\sigma,G,E_m)=0$ for every 
 
 The example shows also that $h^-(T,F)$ can be less than $h(T,F)$ if $T(F)$ is not contained in $F$.
 
+The equation $h(S\times T,X\times Y)=h(S,X)+h(T,Y)$ is again about the entropies on the whole spaces. For uniformly continuous maps of
+metric spaces, and for the maximum of the two metrics on $X\times Y$, the Bowen entropy of $S\times T$ is at most the sum of the Bowen
+entropies of $S$ and $T$, by {prf:ref}`thm-entropy-of-products`(1), because a compact subset of $X\times Y$ is contained in the product of
+its two projections, which are compact.
+
 For numbers $t_i\in[0,+\infty]$ with $i\in I$ let $\sum_{i\in I}t_i$ be the supremum of the sums $\sum_{i\in J}t_i$ over all finite sets
 $J\subseteq I$. The entropy of an infinite product is the sum of the entropies in this sense, because every entourage of the product
 contains one that restricts only finitely many coordinates.
@@ -368,8 +383,8 @@ but it is mapped into another fibre.
 :::{prf:theorem} Entropy and fibres
 :label: thm-entropy-and-fibres
 
-Let $X$ be a nonempty compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and
-$\varphi\colon X\to Y$ be continuous maps, and let $R\colon Y\to Y$ be a map with $\varphi\circ S=R\circ\varphi$. Then
+Let $X$ be a compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and $\varphi\colon X\to Y$ be
+continuous maps, and let $R\colon Y\to Y$ be a map with $\varphi\circ S=R\circ\varphi$. Then
 
 $$
 h(S,X)\leq h(R,\varphi(X))+\sup_{y\in\varphi(X)}h(S,\varphi^{-1}(y)).
@@ -377,9 +392,10 @@ $$
 :::
 
 :::{prf:proof}
-We have $R(\varphi(X))=\varphi(S(X))\subseteq\varphi(X)$. By {prf:ref}`cor-entropy-semiconjugacy`(2) the number $h(R,\varphi(X))$ is the
-entropy of the restriction of $R$ to the uniform subspace $\varphi(X)$. So we may replace $Y$ by $\varphi(X)$ and assume that $\varphi$ is
-surjective. Then $Y$ is a compact Hausdorff space ({prf:ref}`prop-compact-sets`(3) and {prf:ref}`prop-hausdorff-permanence`). Let
+If $X$ is empty, then all terms are $-\infty$ ({prf:ref}`prop-entropy-basic`(1)). Let $X$ be nonempty. We have
+$R(\varphi(X))=\varphi(S(X))\subseteq\varphi(X)$. By {prf:ref}`cor-entropy-semiconjugacy`(2) the number $h(R,\varphi(X))$ is the entropy of
+the restriction of $R$ to the uniform subspace $\varphi(X)$. So we may replace $Y$ by $\varphi(X)$ and assume that $\varphi$ is surjective.
+Then $Y$ is a compact Hausdorff space ({prf:ref}`prop-compact-sets`(3) and {prf:ref}`prop-hausdorff-permanence`). Let
 $a=\sup_{y\in Y}h(S,\varphi^{-1}(y))$. We may assume that $a<+\infty$. Since the fibres are nonempty, $a\geq0$ by
 {prf:ref}`prop-entropy-basic`(1).
 
@@ -433,24 +449,29 @@ $h_{\mathrm{cov}}(S,X,U)\leq h_{\mathrm{cov}}(R,Y,Q^{-1})+a+\gamma\leq h(R,Y)+a+
 follows.
 :::
 
-The space $Y$ has to be a Hausdorff space. If $Y$ is the set $X$ with the coarsest uniformity $\{X\times X\}$, $\varphi$ the identity map,
-and $R=S$, then $h(R,Y)=0$, and all fibres have one point, whatever the entropy of $S$ is.
+The space $Y$ has to be a Hausdorff space. If $X$ is nonempty, $Y$ is the set $X$ with the coarsest uniformity $\{X\times X\}$, $\varphi$ is
+the identity map, and $R=S$, then $h(R,Y)=0$, and all fibres have one point, whatever the entropy of $S$ is. The space $X$ has to be
+compact. Let $X=\mathbb{N}$ with the discrete uniformity, let $Y=\{\frac1{n+1}:n\in\mathbb{N}\}$ with the metric $|x-y|$, let
+$\varphi(n)=\frac1{n+1}$, and let $S$ and $R$ be the identity maps. The fibres have one point, and $h(R,Y)=0$ by
+{prf:ref}`cor-entropy-of-nonexpansive-maps`(2), because $Y$ is a subset of $[0,1]$ and so totally bounded
+({prf:ref}`prop-totally-bounded-sets`(1) to (3)). But $h(S,X)=+\infty$ by {prf:ref}`prop-entropy-on-sets-that-are-not-totally-bounded`.
 
 :::{prf:corollary} Factors with small fibres
 :label: cor-entropy-of-factors-with-small-fibres
 
-Let $X$ be a nonempty compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and
-$\varphi\colon X\to Y$ be continuous maps, let $\varphi$ be surjective, and let $R\colon Y\to Y$ be a map with
-$\varphi\circ S=R\circ\varphi$. In each of the following cases $h(S,X)=h(R,Y)$.
+Let $X$ be a compact uniform space, let $Y$ be a uniform space that is a Hausdorff space, let $S\colon X\to X$ and $\varphi\colon X\to Y$ be
+continuous maps, let $\varphi$ be surjective, and let $R\colon Y\to Y$ be a map with $\varphi\circ S=R\circ\varphi$. In each of the
+following cases $h(S,X)=h(R,Y)$.
 
 1. All sets $\varphi^{-1}(y)$ with $y\in Y$ are finite.
 1. The uniformity of $X$ is that of a pseudometric $d$, and $d(S(u),S(v))\leq d(u,v)$ for all $u,v\in X$ with $\varphi(u)=\varphi(v)$.
 :::
 
 :::{prf:proof}
-The map $\varphi$ is uniformly continuous ({prf:ref}`thm-heine-cantor`(1)). So $h(R,Y)\leq h(S,X)$ by
-{prf:ref}`cor-entropy-semiconjugacy`(1). By {prf:ref}`thm-entropy-and-fibres` it is enough to show that $h(S,\varphi^{-1}(y))=0$ for every
-$y\in Y$. In the case (1) this follows from {prf:ref}`cor-entropy-of-a-point` and {prf:ref}`prop-entropy-basic`(3).
+If $X$ is empty, then so is $Y$, and both numbers are $-\infty$ ({prf:ref}`prop-entropy-basic`(1)). Let $X$ be nonempty. The map $\varphi$
+is uniformly continuous ({prf:ref}`thm-heine-cantor`(1)). So $h(R,Y)\leq h(S,X)$ by {prf:ref}`cor-entropy-semiconjugacy`(1). By
+{prf:ref}`thm-entropy-and-fibres` it is enough to show that $h(S,\varphi^{-1}(y))=0$ for every $y\in Y$. In the case (1) this follows from
+{prf:ref}`cor-entropy-of-a-point` and {prf:ref}`prop-entropy-basic`(3).
 
 In the case (2) let $L=\varphi^{-1}(y)$. If $u,v\in L$, then $\varphi(S^k(u))=R^k(y)=\varphi(S^k(v))$ for all $k\in\mathbb{N}$, and by
 induction $d(S^k(u),S^k(v))\leq d(u,v)$. Let $\varepsilon>0$. The compact pseudometric space $X$ is totally bounded, and so is its subset
@@ -554,9 +575,10 @@ $\varphi_{-t}$ ({prf:ref}`prop-time-maps`(3)), and so $h(\varphi_t,X)=h(\varphi_
 the first one, because $h^-(\varphi_t,X)=h(\varphi_t,X)$ for every $t$ by {prf:ref}`thm-entropy-inf-sup`.
 :::
 
-So the entropy of a flow depends on the unit of time. For $c\in\mathbb{R}$ the flow $t\mapsto\varphi_{ct}$ has the entropy
-$h(\varphi_c,X)=|c|\,h(\varphi)$, and the reversed flow $t\mapsto\varphi_{-t}$ has the same entropy as $\varphi$. Whether the entropy is
-$0$, positive and finite, or infinite does not depend on the unit of time.
+So the entropy of a flow depends on the unit of time. Let $\varphi$ be a flow of $\mathbb{R}$ on a nonempty compact uniform space $X$. For
+$c\in\mathbb{R}$ the change of time $t\mapsto\varphi_{ct}$ ({prf:ref}`def-operations-on-flows`(1)) has the entropy
+$h(\varphi_c,X)=|c|\,h(\varphi)$. The reversed flow $t\mapsto\varphi_{-t}$ ({prf:ref}`def-operations-on-flows`(2)) has the same entropy as
+$\varphi$. A change of time with $c\neq0$ preserves whether the entropy is $0$, positive and finite, or infinite.
 
 :::{prf:example} A linear flow
 :label: ex-entropy-of-a-linear-flow
@@ -596,7 +618,7 @@ and let $n\in\mathbb{N}$.
 1. If $(x,y)\in U^\varphi_a$ and $(\varphi_a(x),\varphi_a(y))\in U^\varphi_b$, then $(x,y)\in U^\varphi_{a+b}$.
 1. We have $U^\varphi_t\circ V^\varphi_t\subseteq(U\circ V)^\varphi_t$ and $(U^\varphi_t)^{-1}=(U^{-1})^\varphi_t$.
 1. We have $U^\varphi_n\subseteq U^{\varphi_1}_n$. If $V\subseteq U^\varphi_1$ and $n\geq1$, then $V^{\varphi_1}_n\subseteq U^\varphi_n$.
-1. Let $c>0$, and let $\psi$ be the flow $t\mapsto\varphi_{ct}$. Then $U^\psi_t=U^\varphi_{ct}$.
+1. Let $c>0$, and let $\psi$ be the change of time $t\mapsto\varphi_{ct}$ of $\varphi$. Then $U^\psi_t=U^\varphi_{ct}$.
 :::
 
 :::{prf:proof}
@@ -613,6 +635,8 @@ $(\varphi_s(x),\varphi_s(y))\in U$.
 
 (4) If $s$ runs through the interval $[0,t]$, then $cs$ runs through the interval $[0,ct]$.
 :::
+
+The equation in (4) holds for $c=0$ too, because then both sides are equal to $U$.
 
 :::{prf:theorem} Entropy of flows in continuous time
 :label: thm-entropy-of-flows-in-continuous-time
@@ -699,17 +723,19 @@ for all integer powers of a homeomorphism (Property 11, p. 310, and Theorem 2 wi
 {cite}`AdlerKonheimMcAndrew1965`). It also states the sum formula for products (Theorem 3, p. 312 of {cite}`AdlerKonheimMcAndrew1965`).
 Goodwyn remarked in 1971 that one half of the proof uses an equation for the numbers of sets in products of open covers that does not hold
 in general, and proved the formula for continuous maps of compact Hausdorff spaces (p. 445 and Theorem 2 of {cite}`Goodwyn1971`), and for
-arbitrary families of such maps (Theorem 3, p. 451 of {cite}`Goodwyn1971`).
+arbitrary families of such maps (Theorem 3, p. 450 of {cite}`Goodwyn1971`).
 
-Bowen proved the power rule in 1971 for uniformly continuous maps of metric spaces, for the entropy that is the supremum over the compact
-subsets (Proposition 4, p. 403 of {cite}`Bowen1971`). Hood gave a shorter proof of the product formula for compact Hausdorff spaces in 1974,
-by means of uniformities and with limits in place of upper limits. Hood also reports a remark of Walters: since upper limits are not
-additive, the proof of the formula for uniformly continuous maps of metric spaces in Bowen's paper has a gap (p. 635 of {cite}`Hood1974`).
-Walters's book proves the inequality for uniformly continuous maps of metric spaces and the equality if one of the two spaces is compact,
-with an upper limit for one map and a lower limit for the other one as in {prf:ref}`thm-entropy-of-products`. It mentions examples of Hulse,
-translations of the real line with special metrics, for which the inequality is strict, and it notes that for the usual metric of
-$\mathbb{R}$ the maps $x\mapsto2x$ and $x\mapsto\frac x2$ have different entropies (Theorem 7.10, pp. 174–176, and Remark 16, p. 176 of
-{cite}`Walters1982`).
+For maps of metric spaces that need not be compact Bowen and Walters mean by the entropy the Bowen entropy, the supremum of the entropies on
+the compact subsets ({prf:ref}`prop-entropy-metric`). In 1971 Bowen proved the power rule for the Bowen entropy of uniformly continuous maps
+of metric spaces (Proposition 4, p. 403 of {cite}`Bowen1971`). Hood gave a shorter proof of the product formula for compact Hausdorff spaces
+in 1974, by means of uniformities and with limits in place of upper limits. Hood also reports a remark of Walters: since upper limits are
+not additive, Bowen's proof of the product formula for the Bowen entropy of uniformly continuous maps of metric spaces has a gap (p. 635 of
+{cite}`Hood1974`). Walters's book proves that the Bowen entropy of a product of two uniformly continuous maps of metric spaces is at most
+the sum of the two Bowen entropies, with equality if one of the two spaces is compact. The proof takes an upper limit for one map and a
+lower limit for the other one, as the proof of {prf:ref}`thm-entropy-of-products` does. The book mentions examples of Hulse, translations of
+the real line with special metrics, for which the Bowen entropy of the product is less than the sum, and it notes that for the usual metric
+of $\mathbb{R}$ the maps $x\mapsto2x$ and $x\mapsto\frac x2$ have different Bowen entropies (Theorem 7.10, pp. 174–176, and Remark 16, p.
+176 of {cite}`Walters1982`).
 
 Adler, Konheim, and McAndrew asked about continuous maps of a product of two compact spaces that map every fibre over the first factor
 homeomorphically onto itself: is the entropy the largest entropy on a fibre (Conjecture 5, pp. 318–319 of {cite}`AdlerKonheimMcAndrew1965`)?
@@ -730,8 +756,9 @@ Dinaburg deduced the equation in 1970 for compact metric spaces of finite dimens
 had proved it before, without publishing the proof (Corollary 2, p. 21 of {cite}`Dinaburg1970`). In 1971 Dinaburg proved it for flows on all
 compact metric spaces, as a corollary of the formula for the entropy by the distances of orbits during time intervals (Theorem 1.3 and
 Corollary 1.4, pp. 345–346 of {cite}`Dinaburg1971`). This formula is {prf:ref}`thm-entropy-of-flows-in-continuous-time` for compact metric
-spaces and $F=X$. In the same year Bowen published the short proof that is followed here, for $t>0$ and for semiflows of maps of a metric
-space that are uniformly equicontinuous on bounded intervals of time (Proposition 21, p. 413 of {cite}`Bowen1971`).
+spaces and $F=X$. In the same year Bowen published the short proof that is followed here, for the Bowen entropy, for $t>0$, and for
+semiflows of maps of a metric space that are uniformly equicontinuous on bounded intervals of time (Proposition 21, p. 413 of
+{cite}`Bowen1971`).
 
 That the entropy of the time maps is $0$ on a compact piece of an orbit was used by Bowen in 1972 for flows on compact metric spaces, in the
 proof that the time maps of certain flows are entropy-expansive (Example 1.6, pp. 325–326 of {cite}`Bowen1972EntropyExpansive`). The rules
