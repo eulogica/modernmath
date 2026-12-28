@@ -45427,6 +45427,678 @@
    "start": 42,
    "kind": "structure"
   },
+  "HomotopicalAlgebra.BifibrantObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Bifibrant",
+   "line": 172,
+   "end": 172,
+   "start": 171,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.BifibrantObject.HoCat": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 68,
+   "end": 68,
+   "start": 67,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.BifibrantObject.homRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 44,
+   "end": 45,
+   "start": 43,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.inverts_iff_factors": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 97,
+   "end": 117,
+   "start": 97,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.BifibrantObject.localizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 484,
+   "end": 487,
+   "start": 483,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.strictUniversalPropertyFixedTargetToHoCat": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 122,
+   "end": 132,
+   "start": 119,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.toHoCat": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 73,
+   "end": 73,
+   "start": 70,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.ιCofibrantObjectLocalizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 492,
+   "end": 496,
+   "start": 490,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.ιFibrantObjectLocalizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 501,
+   "end": 505,
+   "start": 499,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.CofibrantBrownFactorization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 48,
+   "end": 53,
+   "start": 42,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.CofibrantBrownFactorization.mk'": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 72,
+   "end": 80,
+   "start": 68,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.CofibrantObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Bifibrant",
+   "line": 45,
+   "end": 45,
+   "start": 44,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.adj": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 431,
+   "end": 446,
+   "start": 430,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 127,
+   "end": 133,
+   "start": 127,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution_map": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 157,
+   "end": 162,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.weakEquivalence_resolutionMap_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 177,
+   "end": 180,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.exists_bifibrant": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 239,
+   "end": 249,
+   "start": 239,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 104,
+   "end": 116,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.localizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 281,
+   "end": 284,
+   "start": 279,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.Cylinder": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 132,
+   "end": 133,
+   "start": 130,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.Cylinder.IsGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 169,
+   "end": 170,
+   "start": 167,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.Cylinder.IsVeryGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 173,
+   "end": 175,
+   "start": 172,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.Cylinder.LeftHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 113,
+   "end": 114,
+   "start": 110,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.Cylinder.LeftHomotopy.covering_homotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 177,
+   "end": 183,
+   "start": 172,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.Cylinder.LeftHomotopy.weakEquivalence_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 137,
+   "end": 142,
+   "start": 137,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.Cylinder.exists_very_good": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 253,
+   "end": 256,
+   "start": 253,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.Cylinder.symm": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 145,
+   "end": 147,
+   "start": 143,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.Cylinder.trans": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 262,
+   "end": 272,
+   "start": 260,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.FibrantBrownFactorization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 96,
+   "end": 101,
+   "start": 90,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.FibrantBrownFactorization.mk'": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 120,
+   "end": 128,
+   "start": 116,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.FibrantObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Bifibrant",
+   "line": 102,
+   "end": 102,
+   "start": 101,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 129,
+   "end": 135,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution_map": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 159,
+   "end": 164,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.HoCat.weakEquivalence_resolutionMap_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 179,
+   "end": 182,
+   "start": 178,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 106,
+   "end": 118,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.localizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 282,
+   "end": 285,
+   "start": 280,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.IsCofibrant": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 35,
+   "end": 35,
+   "start": 34,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.IsFibrant": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 82,
+   "end": 82,
+   "start": 81,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 289,
+   "end": 290,
+   "start": 287,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_fibration_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 126,
+   "end": 148,
+   "start": 126,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 150,
+   "end": 164,
+   "start": 150,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass.whitehead": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 227,
+   "end": 231,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 192,
+   "end": 193,
+   "start": 191,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 261,
+   "end": 265,
+   "start": 261,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.exists_good_cylinder": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 227,
+   "end": 230,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.exists_very_good_cylinder": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 232,
+   "end": 247,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 204,
+   "end": 214,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.iff_map_eq": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 129,
+   "end": 134,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.leftHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 107,
+   "end": 110,
+   "start": 104,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.postcomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 221,
+   "end": 225,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.precomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 267,
+   "end": 281,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.rightHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 46,
+   "end": 60,
+   "start": 44,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ModelCategory": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Basic",
+   "line": 43,
+   "end": 60,
+   "start": 40,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrick": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.JoyalTrick",
+   "line": 42,
+   "end": 64,
+   "start": 38,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrickDual": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.JoyalTrick",
+   "line": 70,
+   "end": 91,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ModelCategory.mk'": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Basic",
+   "line": 118,
+   "end": 149,
+   "start": 115,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ModelCategory.over": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Over.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Over",
+   "line": 223,
+   "end": 225,
+   "start": 223,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.ModelCategory.transport": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Transport.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Transport",
+   "line": 41,
+   "end": 73,
+   "start": 34,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ModelCategory.under": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Over.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Over",
+   "line": 227,
+   "end": 229,
+   "start": 227,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.PathObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 134,
+   "end": 135,
+   "start": 132,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.PathObject.IsGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 171,
+   "end": 172,
+   "start": 169,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.PathObject.IsVeryGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 175,
+   "end": 177,
+   "start": 174,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.PathObject.RightHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 115,
+   "end": 116,
+   "start": 112,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.PathObject.RightHomotopy.homotopy_extension": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 179,
+   "end": 185,
+   "start": 174,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.PathObject.RightHomotopy.weakEquivalence_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 139,
+   "end": 144,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.PathObject.exists_very_good": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 255,
+   "end": 258,
+   "start": 255,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.PathObject.symm": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 147,
+   "end": 149,
+   "start": 145,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.PathObject.trans": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 264,
+   "end": 273,
+   "start": 262,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ReedyStructure": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 46,
+   "end": 54,
+   "start": 39,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 129,
+   "end": 129,
+   "start": 125,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 161,
+   "end": 165,
+   "start": 161,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 167,
+   "end": 171,
+   "start": 167,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_eq": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 131,
+   "end": 135,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_le": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 142,
+   "end": 151,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 153,
+   "end": 155,
+   "start": 153,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 157,
+   "end": 159,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.deg_eq_of_iso": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 201,
+   "end": 205,
+   "start": 201,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.identities_of_prop₁_of_eq": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 87,
+   "end": 90,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.op": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 65,
+   "end": 73,
+   "start": 63,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₁_of_degHom_eq_deg_right": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 180,
+   "end": 185,
+   "start": 180,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₁_of_iso": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 208,
+   "end": 212,
+   "start": 208,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₂_of_degHom_eq_deg_left": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 173,
+   "end": 178,
+   "start": 173,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₂_of_iso": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 215,
+   "end": 216,
+   "start": 215,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.skeletal": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 219,
+   "end": 223,
+   "start": 219,
+   "kind": "lemma"
+  },
   "HomotopicalAlgebra.RelativeCellComplex": {
    "file": "Mathlib/AlgebraicTopology/RelativeCellComplex/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.RelativeCellComplex.Basic",
@@ -45434,6 +46106,278 @@
    "end": 56,
    "start": 47,
    "kind": "structure"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 292,
+   "end": 293,
+   "start": 290,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_cofibration_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 172,
+   "end": 194,
+   "start": 172,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 196,
+   "end": 210,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass.whitehead": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 212,
+   "end": 223,
+   "start": 212,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 194,
+   "end": 195,
+   "start": 193,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 263,
+   "end": 267,
+   "start": 263,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.exists_good_pathObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 229,
+   "end": 232,
+   "start": 229,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.exists_very_good_pathObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 234,
+   "end": 249,
+   "start": 234,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 206,
+   "end": 216,
+   "start": 206,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.iff_map_eq": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 122,
+   "end": 127,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.leftHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 74,
+   "end": 88,
+   "start": 72,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.postcomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 269,
+   "end": 284,
+   "start": 269,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.precomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 223,
+   "end": 227,
+   "start": 223,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.rightHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 115,
+   "end": 118,
+   "start": 112,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.bijective_leftHomotopyClassToHom": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 111,
+   "end": 114,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.bijective_rightHomotopyClassToHom": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 69,
+   "end": 109,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.cofibrations_op": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 195,
+   "end": 195,
+   "start": 195,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.cofibrations_rlp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 159,
+   "end": 161,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.fibrations_llp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 113,
+   "end": 115,
+   "start": 113,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.fibrations_op": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 168,
+   "end": 168,
+   "start": 168,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.isCofibrant_of_cofibration": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 47,
+   "end": 52,
+   "start": 47,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.isFibrant_of_fibration": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 95,
+   "end": 100,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 182,
+   "end": 185,
+   "start": 182,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 139,
+   "end": 142,
+   "start": 139,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 144,
+   "end": 147,
+   "start": 144,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 187,
+   "end": 190,
+   "start": 187,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.leftHomotopyRel_iff_rightHomotopyRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 100,
+   "end": 102,
+   "start": 100,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.locallySmall_of_isLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 547,
+   "end": 551,
+   "start": 547,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.map_surjective_of_isLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 116,
+   "end": 120,
+   "start": 116,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.trivialCofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 139,
+   "end": 139,
+   "start": 138,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.trivialCofibrations_rlp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 117,
+   "end": 119,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.trivialFibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 113,
+   "end": 113,
+   "start": 112,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.trivialFibrations_llp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 155,
+   "end": 157,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.weakEquivalences_op": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 222,
+   "end": 222,
+   "start": 222,
+   "kind": "lemma"
   },
   "Homotopy": {
    "file": "Mathlib/Algebra/Homology/Homotopy.lean",
@@ -113252,6 +114196,14 @@
    "end": 130,
    "start": 117,
    "kind": "lemma"
+  },
+  "SimplexCategory.reedyStructure": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/SimplexCategory.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.SimplexCategory",
+   "line": 42,
+   "end": 57,
+   "start": 40,
+   "kind": "def"
   },
   "SimplexCategory.smallCategory": {
    "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",

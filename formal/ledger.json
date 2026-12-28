@@ -74377,6 +74377,1099 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomotopicalAlgebra.BifibrantObject",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+  "kind": "abbrev",
+  "line": 172,
+  "labels": [
+   "def:cofibrant-fibrant-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.HoCat",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "abbrev",
+  "line": 68,
+  "labels": [
+   "def:bifibrant-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.homRel",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:bifibrant-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.inverts_iff_factors",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "prop:homotopic-morphisms-localisation",
+   "thm:bifibrant-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.localizerMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 484,
+  "labels": [
+   "thm:homotopy-category-replacements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.strictUniversalPropertyFixedTargetToHoCat",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "thm:bifibrant-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.toHoCat",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:bifibrant-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.ιCofibrantObjectLocalizerMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 492,
+  "labels": [
+   "thm:homotopy-category-replacements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.BifibrantObject.ιFibrantObjectLocalizerMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 501,
+  "labels": [
+   "thm:homotopy-category-replacements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantBrownFactorization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+  "kind": "structure",
+  "line": 48,
+  "labels": [
+   "prop:brown-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantBrownFactorization.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "prop:brown-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+  "kind": "abbrev",
+  "line": 45,
+  "labels": [
+   "def:cofibrant-fibrant-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject.HoCat.adj",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 431,
+  "labels": [
+   "thm:homotopy-category-replacements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution_map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject.HoCat.weakEquivalence_resolutionMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject.exists_bifibrant",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 239,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject.factorsThroughLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:homotopic-morphisms-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.CofibrantObject.localizerMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 281,
+  "labels": [
+   "thm:homotopy-category-replacements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+  "kind": "structure",
+  "line": 132,
+  "labels": [
+   "def:cylinder-path-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.IsGood",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+  "kind": "class",
+  "line": 169,
+  "labels": [
+   "def:cylinder-path-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.IsVeryGood",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+  "kind": "class",
+  "line": 173,
+  "labels": [
+   "def:cylinder-path-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.LeftHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "abbrev",
+  "line": 113,
+  "labels": [
+   "def:homotopy-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.LeftHomotopy.covering_homotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "prop:covering-homotopy-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.LeftHomotopy.weakEquivalence_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.exists_very_good",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+  "kind": "lemma",
+  "line": 253,
+  "labels": [
+   "prop:cylinder-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.symm",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+  "kind": "def",
+  "line": 145,
+  "labels": [
+   "prop:cylinder-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.Cylinder.trans",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+  "kind": "def",
+  "line": 262,
+  "labels": [
+   "prop:cylinder-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantBrownFactorization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+  "kind": "structure",
+  "line": 96,
+  "labels": [
+   "prop:brown-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantBrownFactorization.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "prop:brown-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantObject",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+  "kind": "abbrev",
+  "line": 102,
+  "labels": [
+   "def:cofibrant-fibrant-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution_map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 159,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantObject.HoCat.weakEquivalence_resolutionMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantObject.factorsThroughLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:homotopic-morphisms-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.FibrantObject.localizerMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+  "kind": "def",
+  "line": 282,
+  "labels": [
+   "thm:homotopy-category-replacements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.IsCofibrant",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+  "kind": "abbrev",
+  "line": 35,
+  "labels": [
+   "def:cofibrant-fibrant-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.IsFibrant",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+  "kind": "abbrev",
+  "line": 82,
+  "labels": [
+   "def:cofibrant-fibrant-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyClass",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "def:homotopy-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_fibration_of_weakEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:weak-equivalences-homotopy-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_weakEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "lemma",
+  "line": 150,
+  "labels": [
+   "prop:weak-equivalences-homotopy-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyClass.whitehead",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "lemma",
+  "line": 227,
+  "labels": [
+   "thm:whitehead-model-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "def:homotopy-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 261,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.exists_good_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 227,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.exists_very_good_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 232,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.factorsThroughLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:homotopic-morphisms-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.iff_map_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "thm:homotopy-category-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.leftHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "prop:left-right-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.postcomp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.precomp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+  "kind": "lemma",
+  "line": 267,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.LeftHomotopyRel.rightHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:left-right-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ModelCategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Basic.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrick",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:joyal-trick"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrickDual",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:joyal-trick"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ModelCategory.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Basic.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "prop:model-structure-factorisation-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ModelCategory.over",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Over.lean",
+  "kind": "instance",
+  "line": 223,
+  "labels": [
+   "prop:slice-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ModelCategory.transport",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Transport.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "prop:transport-model-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ModelCategory.under",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Over.lean",
+  "kind": "instance",
+  "line": 227,
+  "labels": [
+   "prop:slice-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+  "kind": "structure",
+  "line": 134,
+  "labels": [
+   "def:cylinder-path-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.IsGood",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+  "kind": "class",
+  "line": 171,
+  "labels": [
+   "def:cylinder-path-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.IsVeryGood",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+  "kind": "class",
+  "line": 175,
+  "labels": [
+   "def:cylinder-path-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.RightHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "abbrev",
+  "line": 115,
+  "labels": [
+   "def:homotopy-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.RightHomotopy.homotopy_extension",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:covering-homotopy-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.RightHomotopy.weakEquivalence_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.exists_very_good",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+  "kind": "lemma",
+  "line": 255,
+  "labels": [
+   "prop:cylinder-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.symm",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "prop:cylinder-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.PathObject.trans",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "prop:cylinder-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "structure",
+  "line": 46,
+  "labels": [
+   "def:reedy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "def:reedy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 167,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.deg_eq_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 201,
+  "labels": [
+   "prop:reedy-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.identities_of_prop₁_of_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:reedy-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.op",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "prop:reedy-opposite-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.prop₁_of_degHom_eq_deg_right",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.prop₁_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 208,
+  "labels": [
+   "prop:reedy-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.prop₂_of_degHom_eq_deg_left",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.prop₂_of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 215,
+  "labels": [
+   "prop:reedy-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.ReedyStructure.skeletal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 219,
+  "labels": [
+   "prop:reedy-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomotopicalAlgebra.RelativeCellComplex",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/RelativeCellComplex/Basic.lean",
@@ -74384,6 +75477,448 @@
   "line": 51,
   "labels": [
    "def:relative-cell-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyClass",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "def",
+  "line": 292,
+  "labels": [
+   "def:homotopy-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_cofibration_of_weakEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "prop:weak-equivalences-homotopy-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_weakEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "prop:weak-equivalences-homotopy-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyClass.whitehead",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "thm:whitehead-model-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "def",
+  "line": 194,
+  "labels": [
+   "def:homotopy-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 263,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.exists_good_pathObject",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 229,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.exists_very_good_pathObject",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 234,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.factorsThroughLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 206,
+  "labels": [
+   "prop:homotopic-morphisms-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.iff_map_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:homotopy-category-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.leftHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "prop:left-right-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.postcomp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 269,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.precomp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+  "kind": "lemma",
+  "line": 223,
+  "labels": [
+   "prop:homotopy-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.RightHomotopyRel.rightHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "prop:left-right-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.bijective_leftHomotopyClassToHom",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "thm:homotopy-category-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.bijective_rightHomotopyClassToHom",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "thm:homotopy-category-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.cofibrations_op",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "prop:opposite-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.cofibrations_rlp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "lemma",
+  "line": 159,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.fibrations_llp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.fibrations_op",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+  "kind": "lemma",
+  "line": 168,
+  "labels": [
+   "prop:opposite-model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isCofibrant_of_cofibration",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+  "kind": "lemma",
+  "line": 47,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isFibrant_of_fibration",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 182,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 139,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 144,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 187,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.leftHomotopyRel_iff_rightHomotopyRel",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "prop:left-right-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.locallySmall_of_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+  "kind": "lemma",
+  "line": 547,
+  "labels": [
+   "cor:homotopy-category-locally-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.map_surjective_of_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "thm:homotopy-category-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.trivialCofibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.trivialCofibrations_rlp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.trivialFibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "def:model-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.trivialFibrations_llp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.weakEquivalences_op",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+  "kind": "lemma",
+  "line": 222,
+  "labels": [
+   "prop:opposite-model-category"
   ],
   "sha256": null,
   "group": 2,
@@ -183619,6 +185154,19 @@
   "line": 118,
   "labels": [
    "prop:simplex-category-generated-by-cofaces-and-codegeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.reedyStructure",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/SimplexCategory.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "prop:simplex-category-reedy"
   ],
   "sha256": null,
   "group": 2,
