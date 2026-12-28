@@ -562,6 +562,8 @@ the measure of {prf:ref}`ex-paired-letters` in `Block.lean`. The ergodicity in {
 `TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Ergodic.lean` (all by the Tau Ceti contributors). The proofs of mixing on this
 page follow the same line as those in Tau Ceti, with cylinder sets whose sets of indices are disjoint; the ergodicity of the one-sided shift
 is deduced there from Kolmogorov's zero-one law. The conditions on the reindexing maps are stated there for pairs of finite sets of indices,
-which is equivalent to the conditions for pairs of indices on this page. Neumann's lemma, the converse statements in
+which is equivalent to the conditions for pairs of indices on this page. The lemma of Mathlib on the coverings of a group by finitely many
+cosets, from which the implication from (a) to (b) in {prf:ref}`lem-moving-finite-sets` follows, is in `Mathlib/GroupTheory/CosetCover.lean`
+(by Antoine Chambert-Loir and Richard Copley). {prf:ref}`lem-moving-finite-sets` itself, the converse statements in
 {prf:ref}`prop-reindexing-actions-that-are-not-mixing` and {prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions`, and the general case of
 {prf:ref}`thm-independent-blocks-and-the-shift` are not in these files.
