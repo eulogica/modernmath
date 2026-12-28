@@ -46,7 +46,9 @@
       independent letters, are mixing. Maps are compared by
       [factor maps and isomorphisms](37-dynamical-systems/65-factors-and-isomorphisms) modulo
       null sets. The first return to a set gives an
-      [induced map](37-dynamical-systems/66-return-times-and-induced-maps) of the set, and the
+      [induced map](37-dynamical-systems/66-return-times-and-induced-maps) of the set, from
+      which the map can be built again as a
+      [Kakutani tower](37-dynamical-systems/71-kakutani-towers), and the
       [Rokhlin lemma](37-dynamical-systems/67-rokhlin-lemma) divides almost the whole space
       into a tower of disjoint preimages of one set, if almost no point is periodic.
     - >-
@@ -55,7 +57,12 @@
       [mean ergodic theorem](37-dynamical-systems/29-koopman-operator-mean-ergodic-theorem)
       and at almost every point by the
       [pointwise ergodic theorem](37-dynamical-systems/40-pointwise-ergodic-theorem). If the
-      map is ergodic, the limit is the mean value of the function over the space.
+      map is ergodic, the limit is the mean value of the function over the space. For the
+      [Gauss map](37-dynamical-systems/72-gauss-map) this gives the frequencies of the partial
+      quotients in the continued fraction of almost every number. The products of matrices
+      along the orbits of an ergodic map form a
+      [multiplicative cocycle](37-dynamical-systems/73-multiplicative-cocycles), and their
+      norms grow at the same exponential rate at almost every point.
     - >-
       A continuous map of a nonempty compact Hausdorff space into itself has an
       [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).
@@ -75,9 +82,9 @@
       over a common factor, and by [joinings](37-dynamical-systems/76-joinings), the invariant
       measures on the product with the given marginals. The actions that preserve a measure
       are [classified](37-dynamical-systems/01-measure-preserving-classification) up to
-      conjugacy or orbit equivalence. This sub-area is also for homogeneous flows, cocycles,
-      entropy, and the relations of ergodic theory with number theory, probability theory, and
-      operator algebras.
+      conjugacy or orbit equivalence. This sub-area is also for homogeneous flows, entropy,
+      and the relations of ergodic theory with number theory, probability theory, and operator
+      algebras.
   start:
     - heading: Measure-preserving maps
       entries:

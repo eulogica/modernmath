@@ -6739,3 +6739,323 @@ thm:space-of-joinings:
       Lemma~\ref{lem:convergence-of-couplings}. The compactness for other actions by measurable maps and the
       metrizability are not among the declarations.
     checked: 2026-12-28
+
+# Kakutani towers, the Gauss map, and multiplicative cocycles (pages 71, 72, and 73, 28 December 2026).
+
+# Kakutani towers, the Gauss map, and multiplicative cocycles (pages 71, 72, and 73, 28 December 2026).
+
+# 71-kakutani-towers
+
+def:kakutani-tower:
+  - decl: [TauCeti.kakutaniTowerSet, TauCeti.kakutaniTowerBase, TauCeti.kakutaniTowerMap, TauCeti.kakutaniTowerMeasure,
+      TauCeti.kakutaniTowerMeasure_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      The height function is a map h : Y → ℕ+ into the positive integers. The tower is the subset {(y, k) | k < h y}
+      of Y × ℕ, not a space of its own, and the base is the set of all points (y, 0). The tower map is defined on all
+      of Y × ℕ; it takes (y, k) to (S y, 0) also if k ≥ h y, and it maps the tower into itself
+      (mapsTo_kakutaniTowerMap). Neither S nor h need be measurable in these definitions. The measure is the product
+      of ν and the counting measure on ℕ, restricted to the tower, for an arbitrary measure ν. The last declaration is
+      the formula of the page for the measure, a sum over the levels, for s-finite ν and measurable h.
+    checked: 2026-12-28
+
+prop:mass-of-a-kakutani-tower:
+  - decl: TauCeti.kakutaniTowerMeasure_univ
+    source: tauceti
+    match: partial
+    note: >-
+      The same formula, for s-finite ν; the page has no condition on ν. The integral is the lower Lebesgue integral of
+      h as a function with values in ℝ≥0∞, and h is measurable as a function into ℕ.
+    checked: 2026-12-28
+
+prop:preimages-under-tower-maps:
+  - decl: [TauCeti.slice_preimage_kakutaniTowerMap, TauCeti.measurable_kakutaniTowerMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the formula, for a subset E of Y × ℕ; the condition k < h y, which the page has in the definition
+      of the tower, is written out there. The second is the measurability of the tower map on Y × ℕ.
+    checked: 2026-12-28
+
+prop:iterates-of-tower-maps:
+  - decl: [TauCeti.iterate_kakutaniTowerMap_of_lt, TauCeti.iterate_kakutaniTowerMap_height]
+    source: tauceti
+    match: partial
+    note: >-
+      The two cases k = 0, n < h(y) and k = 0, n = h(y), for arbitrary maps S and h, which are in
+      Corollary~\ref{cor:return-to-the-base-of-a-tower}. The general formula with the sums h_j(y) is not in the code.
+    checked: 2026-12-28
+
+cor:return-to-the-base-of-a-tower:
+  - decl: [TauCeti.iterate_kakutaniTowerMap_of_lt, TauCeti.iterate_kakutaniTowerMap_height,
+      TauCeti.positiveReturnTime_kakutaniTowerMap, TauCeti.inducedMap_kakutaniTowerMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the equations for the iterates. The return time positiveReturnTime has values in ℕ∞, and
+      inducedMap is the induced map of Definition~\ref{def:return-time-and-induced-map}. Both are taken for the tower
+      map on all of Y × ℕ and the set of all points (y, 0). The maps S and h are arbitrary.
+    checked: 2026-12-28
+
+thm:invariant-measures-of-kakutani-towers:
+  - decl: TauCeti.measurePreserving_kakutaniTowerMap
+    source: tauceti
+    match: partial
+    note: >-
+      One implication, for s-finite ν: if S preserves ν, then the tower map preserves the measure of the tower. The
+      converse is not in the code. As on the page, S need not be invertible.
+    checked: 2026-12-28
+
+cor:normalised-measure-of-a-kakutani-tower:
+  - decl: [TauCeti.isProbabilityMeasure_kakutaniTowerNormalizedMeasure,
+      TauCeti.measurePreserving_kakutaniTowerMap_normalizedMeasure, TauCeti.kakutaniTowerNormalizedMeasure_smul]
+    source: tauceti
+    match: same
+    note: >-
+      The normalised measure is defined as the product measure conditioned on the tower, and
+      kakutaniTowerNormalizedMeasure_eq_inv_smul says that it is ν_h divided by its total mass. The first two
+      declarations assume that ν is s-finite, which holds here, because h ≥ 1 and the finite integral of h make ν
+      finite. The second is stated without a condition on the integral, and the third for every measure ν, every h,
+      and every c in ℝ≥0∞ other than 0 and ∞.
+    checked: 2026-12-28
+
+thm:tower-over-the-induced-map:
+  - decl: TauCeti.isFactorMap_kakutaniTowerProjection
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a finite measure μ, which is Corollary~\ref{cor:tower-over-the-induced-map-for-finite-measures}. The
+      page has conservative maps and arbitrary measures.
+    checked: 2026-12-28
+
+cor:tower-over-the-induced-map-for-finite-measures:
+  - decl: [TauCeti.isFactorMap_kakutaniTowerProjection, TauCeti.kakutaniTowerMeasure_univ_returnHeight,
+      TauCeti.isFactorMap_kakutaniTowerProjection_normalized]
+    source: tauceti
+    match: same
+    note: >-
+      The base is all of X with the restriction of μ to A, and the tower stands over inducedMap T A, a map of X; on
+      the page the base is A with the subspace measure. The height function is returnHeight T A, the return time where
+      it is finite and 1 elsewhere, as on the page. The projection (x, k) ↦ Tᵏ(x) is defined on X × ℕ. The second
+      declaration is the total mass, and the third has the normalised measures; there the case μ = 0 is not excluded.
+      The version with the base measure μ(A)⁻¹ μ|_A is isFactorMap_kakutaniTowerProjection_normalized_smul.
+    checked: 2026-12-28
+
+thm:bijective-maps-as-kakutani-towers:
+  - decl: [TauCeti.exists_isomorphismModNull_kakutaniTowerProjection,
+      TauCeti.isIsomorphicModNull_kakutaniTower_of_isCompleteSection]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a finite measure μ, which is
+      Corollary~\ref{cor:bijective-maps-as-kakutani-towers-for-finite-measures}. The page has conservative maps and
+      arbitrary measures. T is a measurable equivalence X ≃ᵐ X, and the base is X with the restriction of μ to A. In
+      the first declaration almost every forward orbit visits A, and there is an isomorphism whose map is the
+      projection and whose inverse is kakutaniTowerSection. This takes x to (T⁻ᵏ(x), k) for the least k with T⁻ᵏ(x) ∈
+      A, and to (x, 0) if there is none. In the second one almost every point has a point of A in its two-sided orbit
+      (IsCompleteSection), as on the page, and the conclusion is that the two maps are isomorphic modulo null sets.
+    checked: 2026-12-28
+
+cor:bijective-maps-as-kakutani-towers-for-finite-measures:
+  - decl: [TauCeti.exists_isomorphismModNull_kakutaniTowerProjection,
+      TauCeti.isIsomorphicModNull_kakutaniTower_of_isCompleteSection,
+      MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection]
+    source: tauceti
+    match: same
+    note: >-
+      T is a measurable equivalence X ≃ᵐ X, and the base is X with the restriction of μ to A. The first declaration
+      gives an isomorphism whose map is the projection and whose inverse is kakutaniTowerSection, which is described
+      as on the page. It assumes that almost every forward orbit visits A. By the third declaration this holds if
+      almost every point has a point of A in its two-sided orbit (IsCompleteSection), which is the condition of the
+      page. The second declaration has this condition, and concludes that the two maps are isomorphic modulo null
+      sets.
+    checked: 2026-12-28
+
+cor:ergodic-maps-as-kakutani-towers:
+  - decl: TauCeti.isIsomorphicModNull_kakutaniTower_of_ergodic
+    source: tauceti
+    match: same
+    note: >-
+      T is a measurable equivalence X ≃ᵐ X, and the condition on A is μ(A) ≠ 0. The base is X with the restriction of
+      μ to A, the tower stands over inducedMap T A, a map of X, and the height function is returnHeight T A.
+    checked: 2026-12-28
+
+# 72-gauss-map
+
+def:gauss-map:
+  - decl: TauCeti.gaussMap
+    source: tauceti
+    match: definition
+    note: >-
+      The map x ↦ Int.fract x⁻¹ on all of ℝ. The value at 0 is 0 (gaussMap_zero), because Lean puts 0⁻¹ = 0. All
+      values are in [0, 1) (gaussMap_mem_Ico). The page restricts the map to [0, 1).
+    checked: 2026-12-28
+
+prop:inverse-branches-of-the-gauss-map:
+  - decl: [TauCeti.gaussMap_inv_intCast_add, TauCeti.range_gaussMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the equation G(1/(a + y)) = y of (1), for every integer a and every y ∈ [0, 1). The second says
+      that the image of ℝ is [0, 1); that already [0, 1) has this image, as stated in (2), follows from the first with
+      a = 2. The integer part and the irrationality in (1), and the description of all preimages in (2), are not in
+      the code.
+    checked: 2026-12-28
+
+prop:measurability-of-the-gauss-map:
+  - decl: [TauCeti.measurable_gaussMap, Irrational.gaussMap]
+    source: tauceti
+    match: same
+    note: >-
+      For the Gauss map on all of ℝ.
+    checked: 2026-12-28
+
+prop:gauss-map-and-continued-fractions:
+  - decl: [GenContFract.IntFractPair.succ_nth_stream_eq_some_iff,
+      GenContFract.compExactValue_correctness_of_stream_eq_some]
+    match: partial
+    note: >-
+      The Gauss map has no name in Mathlib. The entry of IntFractPair.stream x at k is the pair of aₖ and αₖ − aₖ, as
+      long as they are defined. The first declaration says that there is an entry at k + 1 if and only if αₖ − aₖ is
+      defined and not 0, and that it is then the pair of the integer part and the fractional part of 1/(αₖ − aₖ). This
+      is the step from k to k + 1 in (1), since G(y) is the fractional part of 1/y. The second is the last formula of
+      (2), with αₙ − aₙ in the place of Gⁿ(x); if this number is not 0, then the formula is written with its
+      reciprocal. The product formula for δₙ is not in the code.
+    checked: 2026-12-28
+
+def:gauss-measure:
+  - decl: TauCeti.gaussMeasure
+    source: tauceti
+    match: definition
+    note: >-
+      A measure on ℝ, with the density 1/((1 + x) log 2) with respect to Lebesgue measure on (0, 1]. The page has a
+      measure on [0, 1). The two agree on the Borel sets of [0, 1), because the point 0 is a null set for both.
+    checked: 2026-12-28
+
+prop:values-of-the-gauss-measure:
+  - decl: [TauCeti.gaussMeasure_Ioc, TauCeti.gaussMeasure_Icc, TauCeti.nullSingletonClass_gaussMeasure,
+      TauCeti.isProbabilityMeasure_gaussMeasure]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the formula for the intervals (s, t] and [s, t], with the value written as (log(1 + t) − log(1
+      + s))/log 2. The third says that points are null sets, which gives the other intervals, and the fourth that the
+      total mass is 1.
+    checked: 2026-12-28
+
+prop:null-sets-of-the-gauss-measure:
+  - decl: [TauCeti.gaussMeasure_absolutelyContinuous, TauCeti.absolutelyContinuous_gaussMeasure]
+    source: tauceti
+    match: same
+    note: >-
+      Each of the two measures is absolutely continuous with respect to the other, where Lebesgue measure is
+      restricted to (0, 1]. The inequalities in the proof are not in the code.
+    checked: 2026-12-28
+
+thm:invariance-of-the-gauss-measure:
+  - decl: TauCeti.measurePreserving_gaussMap
+    source: tauceti
+    match: same
+    note: >-
+      For the Gauss map on ℝ and the Gauss measure on ℝ, which is concentrated on (0, 1]. The point 0 is a null set,
+      so this is the statement for [0, 1).
+    checked: 2026-12-28
+
+# 73-multiplicative-cocycles
+
+def:multiplicative-cocycle:
+  - decl: TauCeti.cocycle
+    source: tauceti
+    match: definition
+    note: >-
+      The value cocycle A T n x is A⁽ⁿ⁾(x). It is defined by recursion, with the value 1 for n = 0 and cocycle A T (n
+      + 1) x = A(Tⁿ(x)) * cocycle A T n x, so that the latest factor is on the left, as on the page. A is a function
+      with values in any monoid, and T is any map of its domain. Linear cocycles have no name of their own.
+    checked: 2026-12-28
+
+prop:cocycle-identity:
+  - decl: TauCeti.cocycle_add
+    source: tauceti
+    match: same
+    note: >-
+      The factors have the same order as on the page: the later one, with the starting point Tᵐ(x), is on the left.
+    checked: 2026-12-28
+
+prop:rules-for-multiplicative-cocycles:
+  - decl: TauCeti.cocycle_const
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of (1): a constant generator a gives the powers aⁿ. The other rules are not in the code.
+    checked: 2026-12-28
+
+cor:almost-everywhere-invertible-cocycles:
+  - decl: MeasureTheory.QuasiMeasurePreserving.ae_isUnit_cocycle
+    source: tauceti
+    match: same
+    note: >-
+      T satisfies QuasiMeasurePreserving T μ μ, which asks for measurability only up to a null set. Invertible
+      elements are those with IsUnit.
+    checked: 2026-12-28
+
+prop:strong-measurability-of-cocycles:
+  - decl: MeasureTheory.AEStronglyMeasurable.cocycle
+    source: tauceti
+    match: general
+    note: >-
+      M is a monoid with any topology for which the multiplication is continuous; the page has a metric, since
+      strongly measurable functions are defined there for metric spaces. T satisfies QuasiMeasurePreserving T μ μ,
+      which asks for measurability only up to a null set.
+    checked: 2026-12-28
+
+prop:norms-of-exterior-powers:
+  - decl: [ContinuousLinearMap.wedgeNorm_eq_prod_singularValues, ContinuousLinearMap.wedgeNorm_le_norm_pow,
+      ContinuousLinearMap.wedgeNorm_zero_left, ContinuousLinearMap.wedgeNorm_one, ContinuousLinearMap.wedgeNorm_finrank,
+      ContinuousLinearMap.wedgeNorm_comp_le, ContinuousLinearMap.wedgeNorm_pos_iff, ContinuousLinearMap.continuous_wedgeNorm]
+    source: tauceti
+    match: general
+    note: >-
+      wedgeNorm k B is the operator norm of the k-th exterior power of B, for Mathlib's inner product on the exterior
+      powers, which is the one of the page. The first five are (1), the sixth is (2), the seventh is (3), and the last
+      is (4). They are stated for maps between two finite-dimensional real inner product spaces, except for the
+      determinant, and for every k. The singular values are numbered from 0, and they are 0 from the dimension on. In
+      (3) Lean has 0 < wedgeNorm k B, which says that the k-th exterior power of B is not 0.
+    checked: 2026-12-28
+
+prop:subadditivity-of-volume-growth:
+  - decl: MeasureTheory.QuasiMeasurePreserving.ae_log_wedgeNorm_cocycle_add_le
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for almost every x, if T satisfies QuasiMeasurePreserving T μ μ and A(x) is invertible for almost
+      every x, which is in Corollary~\ref{cor:volume-growth-of-cocycles-with-invertible-values}. Lean's logarithm is
+      real and has the value 0 at 0, and with this value the inequality can fail for other generators. The page has
+      log 0 = −∞ and proves the inequality at every point, for every map and every generator, and equality for k = d.
+    checked: 2026-12-28
+
+cor:measurability-of-volume-growth:
+  - decl: MeasureTheory.AEStronglyMeasurable.log_wedgeNorm_cocycle
+    source: tauceti
+    match: partial
+    note: >-
+      Lean's logarithm is real and has the value 0 at 0, while the function of the page has the value −∞ at the points
+      where the norm is 0. So the two statements are the same if A(x) is invertible for almost every x
+      (Corollary~\ref{cor:volume-growth-of-cocycles-with-invertible-values}). In general the declaration does not say
+      that these points form a set that is measurable up to a null set; this follows from AEStronglyMeasurable.cocycle
+      and continuous_wedgeNorm, which give the measurability of the norm itself. The declaration has every k, also
+      above the dimension.
+    checked: 2026-12-28
+
+cor:volume-growth-of-cocycles-with-invertible-values:
+  - decl: [MeasureTheory.AEStronglyMeasurable.log_wedgeNorm_cocycle,
+      MeasureTheory.QuasiMeasurePreserving.ae_log_wedgeNorm_cocycle_add_le,
+      MeasureTheory.QuasiMeasurePreserving.ae_isUnit_cocycle, ContinuousLinearMap.wedgeNorm_pos_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the measurability in (1), and the second is (2), where A need not be measurable. They have every k,
+      also above the dimension. Lean's logarithm is real and has the value 0 at 0. By the last two declarations the
+      norms are positive for almost every x, so that this value matters only on a null set. T satisfies
+      QuasiMeasurePreserving T μ μ, which asks for measurability only up to a null set.
+    checked: 2026-12-28

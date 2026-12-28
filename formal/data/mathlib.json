@@ -37818,6 +37818,14 @@
    "start": 128,
    "kind": "def"
   },
+  "GenContFract.IntFractPair.succ_nth_stream_eq_some_iff": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Translations",
+   "line": 87,
+   "end": 92,
+   "start": 84,
+   "kind": "theorem"
+  },
   "GenContFract.compExactValue_correctness_of_stream_eq_some": {
    "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
    "module": "Mathlib.Algebra.ContinuedFractions.Computation.CorrectnessTerminating",

@@ -102,8 +102,11 @@ not Borel, and their conjugacy is a complete analytic set.
 :::{prf:remark} Kakutani equivalence
 :label: rem-kakutani
 
-Kakutani equivalence of ergodic measure-preserving transformations is a complete
-analytic set, and hence not Borel. Where it lies among the analytic equivalence
+Two ergodic measure-preserving transformations of probability spaces are *Kakutani equivalent* if
+they induce isomorphic transformations on two sets of positive measure, for the normalised measures
+({prf:ref}`def-kakutani-equivalence`). Kakutani equivalence of ergodic measure-preserving
+transformations is a complete analytic set, and hence not Borel. Where it lies among the analytic
+equivalence
 relations, and whether it is Borel reducible to an orbit equivalence relation of
 $S_\infty$, are open.
 :::

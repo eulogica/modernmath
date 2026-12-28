@@ -61981,13 +61981,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GenContFract.IntFractPair.succ_nth_stream_eq_some_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:gauss-map-and-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GenContFract.compExactValue_correctness_of_stream_eq_some",
   "source": "mathlib",
   "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
   "kind": "theorem",
   "line": 102,
   "labels": [
-   "prop:convergents-of-continued-fractions"
+   "prop:convergents-of-continued-fractions",
+   "prop:gauss-map-and-continued-fractions"
   ],
   "sha256": null,
   "group": 2,
@@ -238839,6 +238853,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.continuous_wedgeNorm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:norms-of-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.convexOn_quadraticEnergy_of_sub_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
@@ -240926,6 +240953,98 @@
   "line": 197,
   "labels": [
    "thm:hilbert-schmidt-singular-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.wedgeNorm_comp_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:norms-of-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.wedgeNorm_eq_prod_singularValues",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:norms-of-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.wedgeNorm_finrank",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:norms-of-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.wedgeNorm_le_norm_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:norms-of-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.wedgeNorm_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:norms-of-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.wedgeNorm_pos_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "cor:volume-growth-of-cocycles-with-invertible-values",
+   "prop:norms-of-exterior-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.wedgeNorm_zero_left",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:norms-of-exterior-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -247009,6 +247128,19 @@
   "line": 109,
   "labels": [
    "cor:approximation-from-below"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Irrational.gaussMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:measurability-of-the-gauss-map"
   ],
   "sha256": null,
   "group": 2,
@@ -253364,6 +253496,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.AEStronglyMeasurable.cocycle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Cocycle/Measure.lean",
+  "kind": "theorem",
+  "line": 26,
+  "labels": [
+   "prop:strong-measurability-of-cocycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.AEStronglyMeasurable.log_wedgeNorm_cocycle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Cocycle/VolumeGrowth.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "cor:measurability-of-volume-growth",
+   "cor:volume-growth-of-cocycles-with-invertible-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.AnalyticSet.exists_measurable_uniformization",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/MeasurableSpace/Uniformization.lean",
@@ -254422,6 +254581,7 @@
   "kind": "theorem",
   "line": 380,
   "labels": [
+   "cor:bijective-maps-as-kakutani-towers-for-finite-measures",
    "cor:visits-in-both-directions-for-finite-measures"
   ],
   "sha256": null,
@@ -254528,6 +254688,34 @@
   "line": 436,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.ae_isUnit_cocycle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Cocycle/Measure.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "cor:almost-everywhere-invertible-cocycles",
+   "cor:volume-growth-of-cocycles-with-invertible-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.QuasiMeasurePreserving.ae_log_wedgeNorm_cocycle_add_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Cocycle/VolumeGrowth.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "cor:volume-growth-of-cocycles-with-invertible-values",
+   "prop:subadditivity-of-volume-growth"
   ],
   "sha256": null,
   "group": 2,
@@ -295568,6 +295756,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.absolutelyContinuous_gaussMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:null-sets-of-the-gauss-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.absolutelySummingOperators",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
@@ -297104,6 +297305,45 @@
   "line": 95,
   "labels": [
    "thm:convex-subgroups-and-prime-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cocycle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Cocycle/Basic.lean",
+  "kind": "def",
+  "line": 31,
+  "labels": [
+   "def:multiplicative-cocycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cocycle_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Cocycle/Basic.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:cocycle-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.cocycle_const",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Cocycle/Basic.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:rules-for-multiplicative-cocycles"
   ],
   "sha256": null,
   "group": 2,
@@ -300336,6 +300576,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_isomorphismModNull_kakutaniTowerProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower/Invertible.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "cor:bijective-maps-as-kakutani-towers-for-finite-measures",
+   "thm:bijective-maps-as-kakutani-towers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_isomorphismModNull_of_ae",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
@@ -301480,6 +301734,84 @@
   "line": 370,
   "labels": [
    "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:gauss-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussMap_inv_intCast_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:inverse-branches-of-the-gauss-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "def:gauss-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussMeasure_Icc",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:values-of-the-gauss-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussMeasure_Ioc",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:values-of-the-gauss-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussMeasure_absolutelyContinuous",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:null-sets-of-the-gauss-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -302960,6 +303292,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.inducedMap_kakutaniTowerMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "cor:return-to-the-base-of-a-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.infinitePi_bernoulli_real_apply_zero_one",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
@@ -304263,6 +304608,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isFactorMap_kakutaniTowerProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower/Induced.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "cor:tower-over-the-induced-map-for-finite-measures",
+   "thm:tower-over-the-induced-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isFactorMap_kakutaniTowerProjection_normalized",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower/Induced.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "cor:tower-over-the-induced-map-for-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFactor_groupVonNeumannAlgebra_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean",
@@ -304533,6 +304905,33 @@
   "line": 463,
   "labels": [
    "thm:isomorphism-by-almost-inverse-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isIsomorphicModNull_kakutaniTower_of_ergodic",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower/Invertible.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "cor:ergodic-maps-as-kakutani-towers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isIsomorphicModNull_kakutaniTower_of_isCompleteSection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower/Invertible.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "cor:bijective-maps-as-kakutani-towers-for-finite-measures",
+   "thm:bijective-maps-as-kakutani-towers"
   ],
   "sha256": null,
   "group": 2,
@@ -305206,6 +305605,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isProbabilityMeasure_gaussMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "instance",
+  "line": 169,
+  "labels": [
+   "prop:values-of-the-gauss-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isProbabilityMeasure_kakutaniTowerNormalizedMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "cor:normalised-measure-of-a-kakutani-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isProbabilityMeasure_measureOrbitAverage",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
@@ -305549,6 +305974,34 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iterate_kakutaniTowerMap_height",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "cor:return-to-the-base-of-a-tower",
+   "prop:iterates-of-tower-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.iterate_kakutaniTowerMap_of_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "cor:return-to-the-base-of-a-tower",
+   "prop:iterates-of-tower-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.iterate_toralEndomorphism",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean",
@@ -305647,6 +306100,110 @@
   "line": 231,
   "labels": [
    "cor:kac-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerBase",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:kakutani-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:kakutani-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "def:kakutani-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerMeasure_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "def:kakutani-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerMeasure_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:mass-of-a-kakutani-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerMeasure_univ_returnHeight",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower/Induced.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "cor:tower-over-the-induced-map-for-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerNormalizedMeasure_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "cor:normalised-measure-of-a-kakutani-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kakutaniTowerSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:kakutani-tower"
   ],
   "sha256": null,
   "group": 2,
@@ -306527,6 +307084,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurable_gaussMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:measurability-of-the-gauss-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measurable_inducedMap",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
@@ -306547,6 +307117,19 @@
   "line": 86,
   "labels": [
    "prop:blocks-of-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurable_kakutaniTowerMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:preimages-under-tower-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -306619,6 +307202,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurePreserving_gaussMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:invariance-of-the-gauss-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measurePreserving_inducedMap",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
@@ -306640,6 +307236,32 @@
   "line": 304,
   "labels": [
    "cor:induced-maps-for-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_kakutaniTowerMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:invariant-measures-of-kakutani-towers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_kakutaniTowerMap_normalizedMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "cor:normalised-measure-of-a-kakutani-tower"
   ],
   "sha256": null,
   "group": 2,
@@ -308891,6 +309513,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.nullSingletonClass_gaussMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "instance",
+  "line": 114,
+  "labels": [
+   "prop:values-of-the-gauss-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.numClasses_alternatingGroupFourClassData",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
@@ -309505,6 +310140,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.positiveReturnTime_kakutaniTowerMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "cor:return-to-the-base-of-a-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.powerMean",
   "source": "tauceti",
   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
@@ -309773,6 +310421,19 @@
   "line": 316,
   "labels": [
    "lem:moment-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.range_gaussMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:inverse-branches-of-the-gauss-map"
   ],
   "sha256": null,
   "group": 2,
@@ -310938,6 +311599,19 @@
   "line": 120,
   "labels": [
    "ex:enveloping-sl2"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slice_preimage_kakutaniTowerMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/KakutaniTower.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:preimages-under-tower-maps"
   ],
   "sha256": null,
   "group": 2,
