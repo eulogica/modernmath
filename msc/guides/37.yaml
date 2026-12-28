@@ -150,6 +150,10 @@
       be [computed](37-dynamical-systems/59-computing-topological-entropy) by open covers or
       by metrics, and there are rules for the entropy of
       [iterates, products, and flows](37-dynamical-systems/60-entropy-of-iterates-products-and-flows).
+      For a [subshift](37-dynamical-systems/62-entropy-of-shifts) it is the growth rate of the
+      number of words, and for a
+      [toral endomorphism](37-dynamical-systems/68-entropy-of-toral-endomorphisms) the sum of
+      the logarithms of the absolute values greater than 1 of the eigenvalues.
   start:
     - heading: Flows and minimal flows
       entries:
@@ -202,6 +206,9 @@
         - entry: 37-dynamical-systems/59-computing-topological-entropy
           text: Computing topological entropy
           about: Open covers, spanning sets, and separated sets.
+        - entry: 37-dynamical-systems/62-entropy-of-shifts
+          text: Topological entropy of shifts
+          about: The growth of the number of words, and eigenvalues of nonnegative matrices.
 37Cxx:
   title: "Smooth dynamical systems: general theory"
   topics: flows, fixed points, and periodic points

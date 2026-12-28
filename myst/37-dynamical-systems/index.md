@@ -24,7 +24,8 @@ keep it.
   Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
   subshifts and subshifts of finite type, strong shift equivalence, tilings of lattice
   actions, asymptotic dimension, recurrence, and topological entropy, its computation by
-  open covers and by metrics, and its rules for iterates, products, and flows.
+  open covers and by metrics, its rules for iterates, products, and flows, and the
+  entropy of shifts and of toral endomorphisms.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   flows and semiflows on topological spaces, fixed points and periodic points of maps,
   and the periodic points of toral automorphisms.

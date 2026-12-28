@@ -5173,3 +5173,318 @@ ex:periodic-points-of-the-cat-map:
       function without signs, and the expansiveness, which is a case of
       Theorem~\ref{thm:hyperbolic-toral-automorphisms-are-expansive}, are not among them.
     checked: 2026-12-28
+
+# The entropy of shifts and of toral endomorphisms (pages 62 and 68, 28 December 2026).
+
+# Links of batch C4 (page 62-entropy-of-shifts), for formal/links/37-dynamical-systems.yaml. Each declaration was read at Tau Ceti f98bd9c3 and
+# Mathlib 9a422c5b against the statement on 28 December 2026. The last entry is for page 44: its label has an entry already, to which it is added.
+# In all of them coverEntropy T F is h(T, F) and coverEntropyInf T F is h⁻(T, F), with values in EReal; SymbolicDynamics.FullShift.shift g is σ_g in
+# additive notation, (shift g x) h = x (g + h); the alphabet α carries DiscreteUniformity; ENNReal.log 0 = ⊥.
+# The entries of links-with-proposals.yaml are taken over here; that file is not to be integrated again.
+
+# 62-entropy-of-shifts
+
+def:agreement-relation:
+  - decl: TauCeti.agreeOn
+    source: tauceti
+    match: definition
+    note: >-
+      agreeOn S is E_S, for an arbitrary set S of indices, as a set of pairs of functions G → α.
+    checked: 2026-12-28
+
+prop:agreement-relations:
+  - decl: [TauCeti.agreeOn_anti, TauCeti.isSymm_agreeOn, TauCeti.extendWord, TauCeti.extendWord_of_mem,
+      TauCeti.extendWord_mem_agreeOn_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the last claim of (1) and the symmetry of E_S. The others are (2) for a finite set S and a
+      nonempty alphabet: extendWord S w extends a map w on S by a fixed letter, its restriction to S is w, and two
+      such extensions agree on S exactly when the maps are equal. Transitivity, the formula for the union of two sets,
+      and (2) for an infinite set S are not stated.
+    checked: 2026-12-28
+
+prop:agreement-and-product-uniformity:
+  - decl: Pi.hasBasis_uniformity_of_discreteUniformity
+    source: tauceti
+    match: same
+    note: >-
+      The spaces may depend on the index, as in the proposition. The statement is that the relations E_S, for the finite sets S of
+      indices, are a basis of the filter of the entourages of the product.
+    checked: 2026-12-28
+
+prop:agreement-and-shift-maps:
+  - decl: TauCeti.dynEntourage_shift_agreeOn
+    source: tauceti
+    match: same
+    note: >-
+      The index type is an AddMonoidWithOne, that is, an additive monoid with a distinguished element 1, which need not be commutative.
+      This element is g, and the multiple (k : G) of it is g^k in the multiplicative notation of the page. S is any set.
+    checked: 2026-12-28
+  - decl: [TauCeti.dynEntourage_shift_agreeOn_singleton_zero, TauCeti.agreeOn_window_subset_dynEntourage_shift]
+    source: tauceti
+    match: partial
+    note: >-
+      The case S = {0}, and an inclusion for a set S that is contained in an interval of c consecutive positions, for which agreement on
+      n + c consecutive positions suffices. The text after the proposition has the equation for an interval, with n + c − 1 positions.
+    checked: 2026-12-28
+
+prop:covers-and-numbers-of-patterns:
+  - decl: [TauCeti.coverMincard_shift_le_languageCount, TauCeti.languageCount_le_coverMincard_shift]
+    source: tauceti
+    match: partial
+    note: >-
+      Two inequalities for a set F of one-sided sequences and the shift. If S ⊆ {0, …, c − 1} and the alphabet is
+      finite, then the least number of elements of a dynamical cover is at most the number of the words of length n +
+      c. For S = {0} and any alphabet it is at least the number of the words of length n, where languageCount F n is 0
+      if there are infinitely many of them. The equality with the number of patterns, nets, and other monoids are not
+      stated.
+    checked: 2026-12-28
+
+thm:entropy-and-numbers-of-words:
+  - decl: TauCeti.coverEntropy_shift_nat_eq_expGrowthSup
+    source: tauceti
+    match: same
+    note: >-
+      F is any set of functions ℕ → α, and α is finite and may be empty. languageCount F n is the number of the words of length n, and
+      expGrowthSup u is the upper limit of log(u n)/n in EReal.
+    checked: 2026-12-28
+
+prop:entropy-of-two-sided-sequences:
+  - decl: [TauCeti.uniformContinuous_restrictNat, TauCeti.semiconj_restrictNat]
+    source: tauceti
+    match: related
+    note: >-
+      restrictNat c is the map ρ_c from two-sided to one-sided sequences. That it is uniformly continuous and commutes with the shifts
+      gives the inequality h(σ, ρ_0(F)) ≤ h(σ, F). The equality and the lower limits are not stated for arbitrary sets.
+    checked: 2026-12-28
+
+thm:entropy-of-subshifts:
+  - decl: [Dynamics.coverEntropyInf_eq_coverEntropy, Dynamics.coverEntropy_nonneg, Dynamics.coverEntropy_empty]
+    match: partial
+    note: >-
+      General facts on a map T of a uniform space: h⁻(T, F) = h(T, F) for every set F that T maps into itself, h(T, F)
+      ≥ 0 if F is not empty, and h(T, ∅) = ⊥. They apply to one-sided and to two-sided sequences.
+    checked: 2026-12-28
+  - decl: TauCeti.coverEntropy_shift_nat_eq_expGrowthSup
+    source: tauceti
+    match: partial
+    note: >-
+      For one-sided sequences the entropy is the upper limit of the numbers log|W_n(X)|/n. That they converge to their
+      infimum, the bound log|A|, and the case of two-sided sequences are not stated.
+    checked: 2026-12-28
+
+thm:entropy-of-full-shifts:
+  - decl: [TauCeti.coverEntropy_shift_nat, TauCeti.coverEntropyInf_shift_nat, TauCeti.coverEntropy_shift_int,
+      TauCeti.coverEntropyInf_shift_int]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are for ℕ → α and the others for ℤ → α, with upper and with lower limits. The alphabet is a Fintype and
+      may be empty; then both sides are ⊥.
+    checked: 2026-12-28
+
+prop:entropy-of-shift-maps-of-groups:
+  - decl: TauCeti.coverEntropy_shift_int
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the group ℤ and of its element 1, whose index is 1.
+    checked: 2026-12-28
+
+def:spectral-radius-of-a-matrix:
+  - decl: spectralRadius
+    match: definition
+    note: >-
+      Mathlib defines the spectral radius of an element of an algebra over a normed field 𝕜 as the supremum of ‖k‖
+      over its quasi-spectrum, a number in [0, ∞]. For a complex square matrix and 𝕜 = ℂ the quasi-spectrum consists
+      of the eigenvalues and of 0, so that this number is r(T); it is 0 for an empty index set. For 𝕜 = ℝ only the
+      real eigenvalues of a real matrix count.
+    checked: 2026-12-28
+
+thm:growth-of-powers-of-nonnegative-matrices:
+  - decl: [Matrix.expGrowthSup_sum_pow_mulVec_le, Matrix.log_le_expGrowthInf_sum_pow_mulVec]
+    source: tauceti
+    match: same
+    note: >-
+      The first bounds the upper growth rate of the sums from above by the logarithm of the spectral radius over ℂ,
+      for every real matrix, where a negative sum is replaced by 0. The second bounds the lower growth rate from below
+      by the same number, for nonnegative matrices. Together they say that the limit exists and has this value. The
+      sum of the entries of a power is written as the sum of the entries of its product with the vector of ones. The
+      index set may be empty.
+    checked: 2026-12-28
+  - decl: Matrix.expGrowthSup_sum_pow_mulVec_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The equation for the upper limit, with the spectral radius over ℝ, which has the same value by
+      Theorem~\ref{thm:perron-frobenius-nonnegative}.
+    checked: 2026-12-28
+
+thm:perron-frobenius-nonnegative:
+  - decl: Matrix.exists_mulVec_eq_smul_of_nonneg
+    source: tauceti
+    match: same
+    note: >-
+      There is a real number r ≥ 0 such that spectralRadius ℂ, for T as a complex matrix, is r, and such that Tv = rv
+      for some v ≠ 0 with nonnegative entries. The index type is nonempty. The last sentence of the theorem follows at
+      once.
+    checked: 2026-12-28
+  - decl: Matrix.spectralRadius_real_eq_of_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral radius over ℝ, that is, the largest absolute value of a real eigenvalue, is the spectral radius
+      over ℂ.
+    checked: 2026-12-28
+
+cor:positive-eigenvectors:
+  - decl: Matrix.spectralRadius_eq_of_mulVec_eq_smul
+    source: tauceti
+    match: same
+    note: >-
+      The conclusion is spectralRadius ℂ = ENNReal.ofReal r, where r is the number μ. It is not negative, because the
+      entries of Tv are not, and so this is r(T) = μ. For equal sums of the rows take the vector of ones.
+    checked: 2026-12-28
+
+thm:entropy-of-markov-shifts:
+  - decl: [TauCeti.coverEntropy_shift_sftOneSided, TauCeti.coverEntropyInf_shift_sftOneSided,
+      TauCeti.coverEntropy_shift_sftTwoSided, TauCeti.coverEntropyInf_shift_sftTwoSided,
+      Matrix.spectralRadius_real_eq_of_nonneg]
+    source: tauceti
+    match: same
+    note: >-
+      The matrix is given by a relation A : α → α → Bool, and the alphabet may be empty. The first four are the
+      entropies with upper and with lower limits. They have on the right-hand side the logarithm of the spectral radius
+      over ℝ, that is, of the largest absolute value of a real eigenvalue. By the last one this is the spectral radius
+      over ℂ, which is r(T).
+    checked: 2026-12-28
+
+ex:entropy-of-subshifts:
+  - decl: [TauCeti.FiniteTypeEntropyExamples.spectralRadius_goldenMean,
+      TauCeti.FiniteTypeEntropyExamples.sftOneSided_deadEnd]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is r(T) = (1 + √5)/2 in (1), for the spectral radius over ℝ. With
+      Theorem~\ref{thm:entropy-of-markov-shifts} it gives the entropies in (1). The second says that X_T⁺ has only one
+      element for the first matrix in (4). The other claims are not among them.
+    checked: 2026-12-28
+
+thm:entropy-of-the-doubling-map:
+  - decl: TauCeti.coverEntropy_two_nsmul_unitAddCircle
+    source: tauceti
+    match: same
+    note: >-
+      The circle is UnitAddCircle, ℝ/ℤ with its quotient norm, whose metric is that of Proposition~\ref{prop:circle-metric}. The lower
+      bound is proved with the points j/2ⁿ as dynamical nets instead of periodic points.
+    checked: 2026-12-28
+  - decl: TauCeti.coverEntropyInf_two_nsmul_unitAddCircle
+    source: tauceti
+    match: related
+    note: >-
+      The same value for the entropy with lower limits, which is in the text after the theorem.
+    checked: 2026-12-28
+
+cor:number-of-admissible-words:
+  - decl: TauCeti.languageCount_sftOneSided
+    source: tauceti
+    match: related
+    note: >-
+      If every letter has a successor, then the sum of the entries of Tⁿ is the number of the words of length n + 1 of the one-sided
+      topological Markov shift, as the text after the corollary says.
+    checked: 2026-12-28
+
+
+# 68-entropy-of-toral-endomorphisms
+
+prop:bowen-balls-of-endomorphisms:
+  - decl: [AddMonoidHom.dynEntourage_dist_lt_ball_eq_preimage_add,
+      MeasureTheory.Measure.measure_dynEntourage_dist_lt_ball, Dynamics.dynEntourage_dist_lt_ball_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The group is commutative, with the pseudometric ‖x − y‖ of a seminorm; every invariant pseudometric
+      on a commutative group has this form. The first says that y is in the Bowen ball of x if and only if
+      y − x is in that of 0, and the second one that the measures are equal; it does not need the
+      continuity of T. The last one describes the Bowen ball of 0. Groups that are not commutative, and
+      the openness, are not among them.
+    checked: 2026-12-28
+
+prop:nets-covers-and-bowen-balls:
+  - decl: [MeasureTheory.Measure.netMaxcard_dist_lt_toENNReal_le_inv_measure_dynEntourage_ball,
+      MeasureTheory.Measure.coverMincard_dist_lt_two_mul_toENNReal_le_inv_measure_dynEntourage_ball]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the first two inequalities, for commutative groups with the pseudometric ‖x − y‖ of a
+      seminorm. The inequality for the cover with the same radius is not among them.
+    checked: 2026-12-28
+
+prop:entropy-by-bowen-balls:
+  - decl: MeasureTheory.Measure.coverEntropy_le_iSup_expGrowthSup_inv_measure_dynEntourage_ball
+    source: tauceti
+    match: partial
+    note: >-
+      This is the inequality ≤, for commutative groups with the pseudometric ‖x − y‖ of a seminorm.
+      expGrowthSup u is the upper limit of the numbers (1/n) log u(n).
+    checked: 2026-12-28
+
+lem:lower-bound-for-volumes-of-bowen-balls:
+  - decl: [MeasureTheory.Measure.log_inv_det_restrict_le_expGrowthInf_measure_linearBowenBall,
+      LinearMap.exists_isCompl_restrict_aroots_norm_le_one,
+      LinearMap.algebraMap_det_eq_prod_aroots_charpoly,
+      MeasureTheory.Measure.log_inv_det_le_expGrowthInf_measure_linearBowenBall,
+      MeasureTheory.Measure.exists_mul_pow_le_measure_linearBowenBall]
+    source: tauceti
+    match: general
+    note: >-
+      The first three together give the lemma. The first is for any Haar measure on a real normed space of
+      finite dimension: if the space is the direct sum of two invariant subspaces, one with all
+      eigenvalues in the closed unit disc and one with all eigenvalues outside, then the lower limit of
+      the numbers (1/n) log vol(Bₙ) is at least −log |δ|, where δ is the determinant on the second
+      subspace. The second one says that there are such subspaces, and that the eigenvalues on the second
+      one are those outside the closed unit disc, with their multiplicities. By the third one the
+      determinant of an endomorphism is the product of the zeros of its characteristic polynomial, and so
+      |δ| is the number D of the lemma. The fourth one is the same as the first for a map in block form,
+      and the last one is the lower bound for each n, in terms of bounds for the powers on the two
+      summands.
+    checked: 2026-12-28
+
+lem:volumes-of-bowen-balls-of-matrices:
+  - decl: MeasureTheory.Measure.log_inv_det_restrict_le_expGrowthInf_measure_linearBowenBall
+    source: tauceti
+    match: partial
+    note: >-
+      This is the lower bound for the lower limit; see
+      Lemma~\ref{lem:lower-bound-for-volumes-of-bowen-balls}. The upper bound for the volumes is not in
+      it.
+    checked: 2026-12-28
+
+prop:bowen-balls-of-the-torus:
+  - decl: TauCeti.volume_bowenBall_mulVec_le_toralEndomorphism
+    source: tauceti
+    match: same
+    note: >-
+      The two sets are written as the Bowen balls of the point 0, for the metrics ‖x − y‖ on ℝ^d and on
+      the torus; see Dynamics.dynEntourage_dist_lt_ball_zero.
+    checked: 2026-12-28
+
+thm:spectral-bound-for-the-entropy:
+  - decl: TauCeti.coverEntropy_toralEndomorphism_le_sum_log_norm_aroots
+    source: tauceti
+    match: same
+    note: >-
+      coverEntropy, for the whole torus, is the topological entropy of
+      Definition~\ref{def:topological-entropy}, with values in [−∞, ∞]. The sum runs over the complex
+      zeros of the characteristic polynomial of A outside the closed unit disc, with their multiplicities.
+    checked: 2026-12-28
+
+thm:entropy-of-toral-endomorphisms:
+  - decl: TauCeti.coverEntropy_toralEndomorphism_le_sum_log_norm_aroots
+    source: tauceti
+    match: partial
+    note: >-
+      This is the inequality ≤; see Theorem~\ref{thm:spectral-bound-for-the-entropy}. The other one is not
+      in it.
+    checked: 2026-12-28

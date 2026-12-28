@@ -524,6 +524,8 @@ stem	primary	secondary	note
 37-dynamical-systems/51-specification-property	37B65	37B05 37B10 37B40 37C10	isometries and transitivity (37B05); topological Markov shifts (37B10); positive topological entropy (37B40); specification of flows (37C10)
 37-dynamical-systems/59-computing-topological-entropy	37B40	37B05 54E15	expansive and equicontinuous maps (37B05); entropy in uniform spaces (54E15)
 37-dynamical-systems/60-entropy-of-iterates-products-and-flows	37B40	37C10 54E15	entropy of flows (37C10); entropy in uniform spaces (54E15)
+37-dynamical-systems/62-entropy-of-shifts	37B40	37B10 15B48 37E10	subshifts and subshifts of finite type (37B10); powers of nonnegative matrices and the Perron-Frobenius theorem (15B48); the doubling map of the circle (37E10)
+37-dynamical-systems/68-entropy-of-toral-endomorphisms	37B40	22D40 37C25 37D20	Bowen balls of endomorphisms of groups (22D40); the number of periodic points (37C25); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus

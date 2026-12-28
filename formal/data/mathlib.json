@@ -26058,6 +26058,14 @@
    "start": 89,
    "kind": "lemma"
   },
+  "Dynamics.coverEntropy_nonneg": {
+   "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+   "module": "Mathlib.Dynamics.TopologicalEntropy.CoverEntropy",
+   "line": 503,
+   "end": 504,
+   "start": 503,
+   "kind": "lemma"
+  },
   "Dynamics.coverEntropy_restrict": {
    "file": "Mathlib/Dynamics/TopologicalEntropy/Semiconj.lean",
    "module": "Mathlib.Dynamics.TopologicalEntropy.Semiconj",
