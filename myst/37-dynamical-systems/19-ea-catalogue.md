@@ -551,7 +551,7 @@ extreme amenability passes along it.
 :::
 
 The kernel argument of {prf:ref}`prop-ea-normal` turns
-Corollaries {prf:ref}`cor-wlp-ea` and {prf:ref}`cor-wlp-products` into computations of
+{prf:ref}`cor-wlp-ea` and {prf:ref}`cor-wlp-products` into computations of
 universal minimal flows of semidirect products.
 
 :::{prf:lemma}
