@@ -20,7 +20,7 @@ example an action by isometric maps, is mixing along a proper filter only if the
 ({prf:ref}`thm-equicontinuous-actions-are-not-mixing`); the theorems that the toral endomorphisms that are ergodic for the Haar measure are
 mixing ({prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing`), and even mixing of every order
 ({prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing-of-every-order`); and Ledrappier's example of an action of $\mathbb{Z}^2$ that is
-mixing, but not mixing of order $2$ ({prf:ref}`thm-ledrappier-example`).
+mixing ({prf:ref}`thm-ledrappier-example-is-mixing`), but not mixing of order $2$ ({prf:ref}`thm-ledrappier-example`).
 
 It also contains the definition of mixing ({prf:ref}`def-mixing-action`); the rules for a change of the filter
 ({prf:ref}`prop-mixing-along-other-filters` and {prf:ref}`prop-mixing-in-both-directions`); the measures that have only the values $0$ and
@@ -29,9 +29,10 @@ $1$ ({prf:ref}`prop-mixing-and-measures-with-two-values`); two statements on lim
 action of a mixing action on the square of the space ({prf:ref}`cor-diagonal-action-of-a-mixing-action`); the powers of a mixing map
 ({prf:ref}`prop-powers-of-mixing-maps`); the consequence of mixing for the images of open sets ({prf:ref}`prop-mixing-and-open-sets`); the
 definitions of mixing of higher order for maps ({prf:ref}`def-mixing-of-higher-order`) and for actions of topological groups
-({prf:ref}`def-mixing-of-higher-order-for-actions`), with the orders $0$ and $1$ ({prf:ref}`prop-mixing-of-order-zero-and-one`), the
-implications between the orders ({prf:ref}`thm-lower-orders-of-mixing` and {prf:ref}`thm-lower-orders-of-mixing-for-actions`), the
-comparison of a bijective map with an action of $\mathbb{Z}$ ({prf:ref}`prop-higher-order-mixing-and-the-integers`), and the factors
+({prf:ref}`def-mixing-of-higher-order-for-actions`), with the orders $0$ and $1$ for maps ({prf:ref}`prop-mixing-of-order-zero-and-one`) and
+for actions ({prf:ref}`prop-order-zero-and-compact-groups` and {prf:ref}`prop-order-one-for-actions`), the implications between the orders
+({prf:ref}`thm-lower-orders-of-mixing` and {prf:ref}`thm-lower-orders-of-mixing-for-actions`), the comparison of a bijective map with an
+action of $\mathbb{Z}$ ({prf:ref}`prop-higher-order-mixing-and-the-integers`), and the factors
 ({prf:ref}`thm-factors-and-higher-order-mixing`); and examples ({prf:ref}`ex-mixing-and-nonmixing-maps`).
 
 **Conventions.** Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, almost invariant sets, and ergodic
@@ -495,15 +496,25 @@ in (2) holds, then the flow is mixing if and only if the map $\varphi_t$ is mixi
 continuous actions on Hausdorff spaces and inner regular measures the first hypothesis in (2) is satisfied by
 {prf:ref}`lem-continuity-of-preimages-in-measure`.
 
+In (1) the subgroup has to be closed; the proof of (2) does not use this. For example, let $\mathbb{Z}\times\mathbb{T}$, where
+$\mathbb{T}=\mathbb{R}/\mathbb{Z}$, act on $\{0,1\}^{\mathbb{Z}}$ by the shifts of the first component. This action is mixing for the
+product of the uniform measures (compare {prf:ref}`thm-bernoulli-actions-are-mixing`). Let $D$ be the group of the elements of finite order
+in $\mathbb{T}$. The subgroup $\{0\}\times D$ is not compact, and all its elements act as the identity map, and so its action is not mixing.
+The two hypotheses in (2) cannot be omitted. The action of $H=\{e\}$ is mixing for every $G$, and so the set $K$ is needed. For the first
+hypothesis let $\theta\colon\mathbb{R}\to\mathbb{Q}$ be a map that is linear over $\mathbb{Q}$ with $\theta(1)=1$ and $\theta(\sqrt2)=0$,
+and let $t\in\mathbb{R}$ act on $\{0,1\}^{\mathbb{Q}}$ as $\theta(t)$ does in the Bernoulli action of the discrete group $\mathbb{Q}$. The
+action of the subgroup $\mathbb{Z}$ is mixing by (1), and $\mathbb{R}=[0,1]+\mathbb{Z}$, but the action of $\mathbb{R}$ is not mixing,
+because the numbers $n\sqrt2$ with $n\in\mathbb{Z}$ act as the identity map.
+
 A mixing action spreads the points of a small set over the whole space. The maps of an equicontinuous family do not do this, since they take
 nearby points to nearby points.
 
 :::{prf:theorem} Equicontinuous actions are not mixing
 :label: thm-equicontinuous-actions-are-not-mixing
 
-Let $X$ be a separable metric space, let $\mu$ be a Borel probability measure on $X$, and let a semigroup $S$ act on $X$ by Borel maps such
-that the action preserves $\mu$. Suppose that the maps $x\mapsto sx$ with $s\in S$ form an equicontinuous family, for example that all of
-them are isometric. If the action is mixing along a proper filter, then $\mu$ is a point mass.
+Let $X$ be a separable metric space, let $\mu$ be a Borel probability measure on $X$, and let a semigroup $S$ act on $X$ such that the
+action preserves $\mu$. Suppose that the maps $x\mapsto sx$ with $s\in S$ form an equicontinuous family, for example that all of them are
+isometric. If the action is mixing along a proper filter, then $\mu$ is a point mass.
 :::
 
 :::{prf:proof}
@@ -592,10 +603,39 @@ The condition is about the elements $g_ig_j^{-1}$ for the following reason. If $
 the preimage of $\bigcap_ig_i^{-1}(A_i)$ under $h$ and has the same measure, and the elements $g_ig_j^{-1}$ do not change if all $g_i$ are
 multiplied by $h$ from the right.
 
-For $k=0$ there is no condition on $g_0$, and every action that preserves $\mu$ is mixing of order $0$. Since
-$\mu(g_0^{-1}(A_0)\cap g_1^{-1}(A_1))=\mu(A_0\cap(g_1g_0^{-1})^{-1}(A_1))$, an action is mixing of order $1$ if and only if it is mixing;
-for if $K$ is compact, then so is the set of the elements $c$ with $c\in K$ or $c^{-1}\in K$. If $G$ is compact, then every action that
-preserves $\mu$ is mixing of every order, because no elements satisfy the condition for $K=G$ and $k\geq1$.
+:::{prf:proposition} Order zero, and compact groups
+:label: prop-order-zero-and-compact-groups
+
+Let a topological group $G$ act on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$. The action is mixing of
+order $0$. If $G$ is compact, then it is mixing of every order.
+:::
+
+:::{prf:proof}
+For $k=0$ both sides of the condition are $\mu(A_0)$, since $\mu(g_0^{-1}(A_0))=\mu(A_0)$. If $G$ is compact and $k\geq1$, then no elements
+satisfy the condition $g_ig_j^{-1}\notin K$ for the compact set $K=G$.
+:::
+
+:::{prf:proposition} Order one for actions
+:label: prop-order-one-for-actions
+
+Let a topological group $G$ act on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$. The action is mixing of
+order $1$ if and only if it is mixing.
+:::
+
+:::{prf:proof}
+Let $A_0,A_1\in\mathcal{A}$ and $\varepsilon>0$. For $g_0,g_1\in G$ and $c=g_1g_0^{-1}$ the set $g_0^{-1}(A_0)\cap g_1^{-1}(A_1)$ is the
+preimage of $A_0\cap c^{-1}(A_1)$ under $g_0$, and so the two sets have the same measure.
+
+Let the action be mixing. There is a compact set $K\subseteq G$ such that $\mu(A_0\cap c^{-1}(A_1))$ differs from $\mu(A_0)\mu(A_1)$ by less
+than $\varepsilon$ for all $c\in G\setminus K$. So the condition in {prf:ref}`def-mixing-of-higher-order-for-actions` holds with this set
+$K$, since $g_1g_0^{-1}\notin K$ there.
+
+Conversely let the action be mixing of order $1$, and let $K$ be the compact set in {prf:ref}`def-mixing-of-higher-order-for-actions` for
+$A_0$, $A_1$, and $\varepsilon$. The set $C$ of the elements $c$ with $c\in K$ or $c^{-1}\in K$ is compact, because it is the union of $K$
+and its image under the continuous map $g\mapsto g^{-1}$ ({prf:ref}`prop-compact-sets`(1) and (3)). For $c\in G\setminus C$ we take $g_0=e$
+and $g_1=c$. The elements $g_1g_0^{-1}=c$ and $g_0g_1^{-1}=c^{-1}$ are not in $K$, and so $\mu(A_0\cap c^{-1}(A_1))$ differs from
+$\mu(A_0)\mu(A_1)$ by less than $\varepsilon$.
+:::
 
 :::{prf:proposition} Mixing of the orders zero and one
 :label: prop-mixing-of-order-zero-and-one
@@ -625,12 +665,13 @@ So the condition for $A_0,\dots,A_m$ is the one for $A_0,\dots,A_k$.
 :::{prf:theorem} Lower orders of mixing for actions
 :label: thm-lower-orders-of-mixing-for-actions
 
-Let $G$ be a topological group that is not compact and acts on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves
-$\mu$, and let $k\in\mathbb{N}$. If the action is mixing of order $k+1$, then it is mixing of order $k$.
+Let $G$ be a topological group that acts on a probability space $(X,\mathcal{A},\mu)$ such that the action preserves $\mu$, and let
+$k\in\mathbb{N}$. If the action is mixing of order $k+1$, then it is mixing of order $k$.
 :::
 
 :::{prf:proof}
-Let $A_0,\dots,A_k\in\mathcal{A}$ and $\varepsilon>0$, let $A_{k+1}=X$, and let $K$ be the compact set of
+If $G$ is compact, then the action is mixing of every order ({prf:ref}`prop-order-zero-and-compact-groups`). Let $G$ not be compact. Let
+$A_0,\dots,A_k\in\mathcal{A}$ and $\varepsilon>0$, let $A_{k+1}=X$, and let $K$ be the compact set of
 {prf:ref}`def-mixing-of-higher-order-for-actions` for $A_0,\dots,A_{k+1}$. Let $g_0,\dots,g_k\in G$ with $g_ig_j^{-1}\notin K$ for all
 $i\neq j$. The union of the sets $Kg_i$ and $\{c^{-1}g_i:c\in K\}$ with $i\leq k$ is compact ({prf:ref}`prop-compact-sets`(1) and (3)), and
 so there is an element $g_{k+1}\in G$ outside this union. We have $g_{k+1}g_i^{-1}\notin K$ and $g_ig_{k+1}^{-1}\notin K$ for all $i\leq k$.
@@ -693,7 +734,7 @@ in place of the iterates.
 :::
 
 Rokhlin's problem asks whether every mixing map is mixing of order $2$, and of every order; see the History. For actions of $\mathbb{Z}^2$
-the analogous question has a negative answer ({prf:ref}`thm-ledrappier-example`).
+the analogous question has a negative answer ({prf:ref}`thm-ledrappier-example` and {prf:ref}`thm-ledrappier-example-is-mixing`).
 
 (sec-mi-tori)=
 ## Endomorphisms of tori
@@ -762,11 +803,13 @@ $P\colon\mathbb{R}^d\to U$ be the projection with the kernel $S$. We have $PB=BP
 $W$ be the subspace of $\mathbb{Q}^d$ that is spanned by the vectors $B^im_j$ with $i\in\mathbb{N}$. Then $BW\subseteq W\subseteq S$. The
 group $W\cap\mathbb{Z}^d$ is not $0$, and it has a basis with $r\geq1$ elements ({prf:ref}`lem-subgroups-free-abelian-group`(1)). It is
 mapped into itself by $B$. Let $C\in M_r(\mathbb{Z})$ be the matrix of this map for the basis. The basis is linearly independent over
-$\mathbb{R}$ and spans a subspace of $S$. So the eigenvalues of $C$ are eigenvalues of the restriction of $B$ to $S$, and their absolute
-values are at most $1$. On the other hand they are eigenvalues of $A$, which has the same characteristic polynomial as $B$
-({prf:ref}`prop-determinant-transpose`). So none of them is $0$ or a root of unity, and the toral endomorphism $T_C$ is ergodic by
-{prf:ref}`thm-ergodic-toral-endomorphisms`. By {prf:ref}`prop-eigenvalue-outside-the-unit-disc` the matrix $C$ has an eigenvalue of absolute
-value greater than $1$, a contradiction.
+$\mathbb{Z}$, and so over $\mathbb{Q}$. Hence its vectors form a matrix that has an $r\times r$ submatrix with a determinant different from
+$0$ ({prf:ref}`prop-rank-and-minors`), and so the basis is linearly independent over $\mathbb{R}$ as well. It spans a subspace of $S$. So
+the eigenvalues of $C$ are eigenvalues of the restriction of $B$ to $S$, and their absolute values are at most $1$. On the other hand they
+are eigenvalues of $B$, and $A$ has the same characteristic polynomial as $B$ and hence the same eigenvalues
+({prf:ref}`prop-characteristic-polynomial`(2) and {prf:ref}`thm-eigenvalues-as-zeros`(1)). So none of them is $0$ or a root of unity, and
+the toral endomorphism $T_C$ is ergodic by {prf:ref}`thm-ergodic-toral-endomorphisms`. By {prf:ref}`prop-eigenvalue-outside-the-unit-disc`
+the matrix $C$ has an eigenvalue of absolute value greater than $1$, a contradiction.
 
 The restriction $B_U$ of $B$ to $U$ is invertible, and all eigenvalues of $B_U^{-1}$ have an absolute value less than some $\varrho<1$. By
 {prf:ref}`lem-growth-of-powers` there is a constant $c$ with $\|B_U^{-n}u\|\leq c\varrho^n\|u\|$ for all $n\in\mathbb{N}$ and $u\in U$. If
@@ -798,13 +841,53 @@ X=\big\{x\in\mathbb{F}_2^{\mathbb{Z}^2}:x_{a,b}+x_{a+1,b}+x_{a,b+1}=0\text{ for 
 $$
 
 let $\mu$ be its Haar measure with $\mu(X)=1$, and let $\mathbb{Z}^2$ act on $X$ by the shifts $(wx)_p=x_{p+w}$ for $p,w\in\mathbb{Z}^2$.
-This action preserves $\mu$. It is mixing, but it is not mixing of order $2$.
+This action preserves $\mu$, and it is not mixing of order $2$.
 :::
 
 :::{prf:proof}
-The equations define a closed subgroup of the product, and so $X$ is compact ({prf:ref}`prop-compact-sets`(2)). It is metrizable
-({prf:ref}`prop-countable-product-metric`). The shifts are continuous automorphisms of the group $X$, and so they preserve $\mu$
-({prf:ref}`prop-haar-measure-compact-abelian`(3)).
+The equations define a closed subgroup of the product, and so $X$ is compact ({prf:ref}`prop-compact-sets`(2)). The shifts are continuous
+automorphisms of the group $X$, and so they preserve $\mu$ ({prf:ref}`prop-haar-measure-compact-abelian`(3)).
+
+Let $x\in X$. For every $n\in\mathbb{N}$ and $q=2^n$ we have
+
+$$
+x_{a,b}+x_{a+q,b}+x_{a,b+q}=0\qquad\text{for all }(a,b)\in\mathbb{Z}^2 .
+$$
+
+For $n=0$ this is the definition of $X$. If it holds for $q$, then the sum of the equations at the points $(a,b)$, $(a+q,b)$, and $(a,b+q)$
+is the equation for $2q$ at the point $(a,b)$, because each of the numbers $x_{a+q,b}$, $x_{a,b+q}$, and $x_{a+q,b+q}$ occurs twice in this
+sum.
+
+Let $n\in\mathbb{N}$ and $q=2^n$. The map $\psi\colon X\to\mathbb{F}_2^2$ with $\psi(x)=(x_{0,0},x_{q,0})$ is a continuous homomorphism. We
+show that it is surjective. For $c\in\{0,1,2\}$ let $y^c_{a,b}=0$ if $a+2b-c$ is divisible by $3$, and $y^c_{a,b}=1$ otherwise. The numbers
+$a+2b$, $(a+1)+2b$, and $a+2(b+1)$ have three different remainders modulo $3$. So exactly one of the three values of $y^c$ at $(a,b)$,
+$(a+1,b)$, and $(a,b+1)$ is $0$, and $y^c\in X$. Since $q$ is not divisible by $3$, there is $c\in\{1,2\}$ such that $q-c$ is divisible by
+$3$. Then $\psi(y^0)=(0,1)$ and $\psi(y^c)=(1,0)$, and these two elements generate $\mathbb{F}_2^2$. By
+{prf:ref}`prop-haar-measure-compact-abelian`(3) the image of $\mu$ under $\psi$ is the Haar measure of $\mathbb{F}_2^2$ with total mass $1$,
+which has the value $\frac14$ at each of the four elements.
+
+Let $A=\{x\in X:x_{0,0}=0\}$. This is the preimage of two elements under $\psi$, and so $\mu(A)=\frac12$. For $g_0=(0,0)$, $g_1=(q,0)$, and
+$g_2=(0,q)$ the set $\bigcap_ig_i^{-1}(A)$ consists of the points $x\in X$ with $x_{0,0}=x_{q,0}=x_{0,q}=0$, and here the third equation
+follows from the other two. So this set is $\psi^{-1}(\{(0,0)\})$, and
+
+$$
+\mu\Big(\bigcap_{i=0}^2g_i^{-1}(A)\Big)=\tfrac14\neq\tfrac18=\mu(A)^3 .
+$$
+
+The differences $g_i-g_j$ with $i\neq j$ lie outside every given finite subset of $\mathbb{Z}^2$ if $n$ is large. So the action is not
+mixing of order $2$.
+:::
+
+That the action is mixing can be seen from the characters of the group $X$.
+
+:::{prf:theorem} Ledrappier's example is mixing
+:label: thm-ledrappier-example-is-mixing
+
+The action of $\mathbb{Z}^2$ on the compact group $X$ of {prf:ref}`thm-ledrappier-example` is mixing for the Haar measure $\mu$.
+:::
+
+:::{prf:proof}
+The compact group $X$ is metrizable ({prf:ref}`prop-countable-product-metric`).
 
 Let $L=\mathbb{F}_2[u,u^{-1},v,v^{-1}]$ be the ring of the Laurent polynomials in two variables. The monomials $u^av^b$ with
 $(a,b)\in\mathbb{Z}^2$ form a basis of $L$ over $\mathbb{F}_2$. So every $x\in\mathbb{F}_2^{\mathbb{Z}^2}$ defines a linear map
@@ -838,19 +921,6 @@ $\int\chi_f\,d\mu$. Let $g\notin I$. The product of the integrals is $0$. For $w
 function $\chi_h$ with $h=f+u^av^bg$. It is different from $0$ only if $\varphi(h)=0$, that is, if $t^a(1+t)^b=\varphi(f)/\varphi(g)$. This
 holds for at most one pair $(a,b)$, because $t$ and $1+t$ are two different irreducible polynomials, and so $t^a(1+t)^b=1$ only for $a=b=0$.
 Hence the action is mixing.
-
-*No mixing of order $2$.* Let $n\in\mathbb{N}$ and $q=2^n$. Since squaring is additive in characteristic $2$, we have $(1+u+v)^q=1+u^q+v^q$,
-and this element belongs to $I$. So $x_{0,0}+x_{q,0}+x_{0,q}=0$ for every $x\in X$. Let $A=\{x\in X:x_{0,0}=0\}$. For $g_0=(0,0)$,
-$g_1=(q,0)$, and $g_2=(0,q)$ the set $\bigcap_ig_i^{-1}(A)$ consists of the points $x\in X$ with $x_{0,0}=x_{q,0}=x_{0,q}=0$, and here the
-third equation follows from the other two. The indicator function of $A$ is $\frac12(1+\chi_1)$, and that of $\bigcap_ig_i^{-1}(A)$ is
-$\frac14(1+\chi_1)(1+\chi_{u^q})$. The images of $1$, $u^q$, and $1+u^q$ under $\varphi$ are not $0$. So
-
-$$
-\mu(A)=\tfrac12\qquad\text{and}\qquad\mu\Big(\bigcap_{i=0}^2g_i^{-1}(A)\Big)=\tfrac14\neq\tfrac18=\mu(A)^3 .
-$$
-
-The differences $g_i-g_j$ with $i\neq j$ lie outside every given finite subset of $\mathbb{Z}^2$ if $n$ is large. So the action is not
-mixing of order $2$.
 :::
 
 By {prf:ref}`thm-lower-orders-of-mixing-for-actions` the action in this example is not mixing of any order $k\geq2$.
@@ -868,9 +938,9 @@ By {prf:ref}`thm-lower-orders-of-mixing-for-actions` the action in this example 
    $\mathbb{T}$ is mixing for $\lambda$, although the rotations by elements $\alpha$ of infinite order are ergodic.
 1. For $n\in\mathbb{Z}$ with $|n|\geq2$ and $b\in\mathbb{T}$ the map $u\mapsto nu+b$ of $\mathbb{T}$ is mixing of every order for $\lambda$.
 1. Let $\sigma$ be the shift on $\{0,1\}^{\mathbb{N}}$, let $0<p<q<1$, and let $\beta_p$ and $\beta_q$ be the product measures for which
-   every coordinate is $1$ with the probability $p$ and $q$. The measure $\mu=\frac12(\beta_p+\beta_q)$ is invariant under $\sigma$ and
-   strictly positive. For all nonempty open sets $U$ and $V$ there is $m$ with $\sigma^n(U)\cap V\neq\emptyset$ for all $n\geq m$. But
-   $\sigma$ is not ergodic for $\mu$, and so it is not mixing.
+   every coordinate is $1$ with the probability $p$ and with the probability $q$, respectively. The measure $\mu=\frac12(\beta_p+\beta_q)$
+   is invariant under $\sigma$ and strictly positive. For all nonempty open sets $U$ and $V$ there is $m$ with
+   $\sigma^n(U)\cap V\neq\emptyset$ for all $n\geq m$. But $\sigma$ is not ergodic for $\mu$, and so it is not mixing.
 :::
 
 :::{prf:proof}
@@ -909,10 +979,10 @@ credits this remark to Poincaré. The condition implies that all maps $\varphi_t
 decide whether the converse holds. He proved that these maps are all metrically transitive if and only if the condition holds in the mean,
 that is, if the absolute value of the difference between the integral and its expected limit has a mean over the times from $0$ to $T$ that
 tends to $0$ as $|T|\to\infty$ (Theorem 1 and the text before it, p. 206 of {cite}`Hopf1932Transitivity`). In the same year Koopman and von
-Neumann proved, for flows without angle variables, that is, without nonconstant eigenfunctions, that $m(\varphi_t(M)\cap N)$ tends to
-$m(M)\,m(N)/m(\Omega)$ if $t$ tends to infinity outside a set of times of density zero (Theorem I, p. 256 of {cite}`KoopmanVonNeumann1932`).
-For a map that preserves the measure of a probability space with a countable basis, the analogous property is equivalent to weak mixing
-(Theorem 1.22, p. 45 of {cite}`Walters1982`).
+Neumann proved, for ergodic flows without angle variables, that is, for flows without nonconstant eigenfunctions, that
+$m(\varphi_t(M)\cap N)$ tends to $m(M)\,m(N)/m(\Omega)$ if $t$ tends to infinity outside a set of times of density zero (Theorem I, p. 256
+of {cite}`KoopmanVonNeumann1932`). For a map that preserves the measure of a probability space with a countable basis, the analogous
+property is equivalent to weak mixing (Theorems 1.22 and 1.24, pp. 45–46 of {cite}`Walters1982`).
 
 Halmos's lectures of 1956 define mixing for bijective maps that preserve a measure of total mass $1$, prove the equivalence with the
 convergence of the integrals for pairs of functions in $L^2$, and show that the rotations of the circle are not mixing (pp. 36–37 of
@@ -932,30 +1002,38 @@ sets $A$ and $B$. They prove that it is equivalent to the same condition on the 
 orthogonal complement of the constant functions (Definitions 2.11 and 2.12 and Proposition 2.14, pp. 26–27 of {cite}`KerrLi2016`).
 
 Mixing of higher order was introduced by Rokhlin in 1949, in the search for invariants that distinguish maps with the same spectrum (p. 1 of
-{cite}`Ryzhikov2024`). His paper proves that every ergodic endomorphism of a compact commutative group onto itself is mixing of all orders
-(p. 334 of {cite}`Rokhlin1949`). A list of unsolved problems in Halmos's lectures repeats the definition, with $k+1$ sets for the order $k$,
-and asks whether every mixing map is mixing of order $2$; the maps are bijective there (no. 10, pp. 98–99 of {cite}`Halmos1956`). According
-to a survey by de la Rue the question is Rokhlin's own. The survey adds that Rokhlin numbers the orders as it is done here, while most
-authors count the sets, so that they call the usual mixing property twofold mixing (p. 162 of {cite}`delaRue2023`). For actions of
+{cite}`Ryzhikov2024`). His paper proves that every continuous ergodic endomorphism of a compact commutative group onto itself is mixing of
+all orders (p. 334 of {cite}`Rokhlin1949`). A list of unsolved problems in Halmos's lectures repeats the definition, with $k+1$ sets for the
+order $k$, and asks whether every mixing map is mixing of order $2$; the maps are bijective there (no. 10, pp. 98–99 of {cite}`Halmos1956`).
+According to a survey by de la Rue the question is Rokhlin's own. The survey adds that Rokhlin numbers the orders as it is done here, while
+most authors count the sets, so that they call the usual mixing property twofold mixing (p. 162 of {cite}`delaRue2023`). For actions of
 $\mathbb{Z}^2$ the answer is negative. Ledrappier found the example of {prf:ref}`thm-ledrappier-example` in 1978 {cite:p}`Ledrappier1978`.
 We have not seen this paper; the example is described, with the sketch of a proof, in a paper of de la Rue (Section 1.2 of
-{cite}`delaRue2006`).
+{cite}`delaRue2006`). Bergelson and Zelada report it as well, and define mixing of higher order for the actions of countable abelian groups
+(p. 2 of {cite}`BergelsonZelada2024`).
 
-For a single map the question is called open in the survey of de la Rue, which appeared in 2023 (p. 162 of {cite}`delaRue2023`), and in one
-by Ryzhikov of 2024 (p. 1 of {cite}`Ryzhikov2024`). A preprint of OpenAI of September 2026 claims that the answer is positive: every
-bijective mixing map with a measurable inverse, on every probability space, is mixing of every order (Theorem 1.1, p. 2 of
-{cite}`OpenAI2026Rokhlin`), and so is every mixing map that is not bijective (Corollary 8.1, p. 38 of {cite}`OpenAI2026Rokhlin`). The
-preprint has not been refereed, its proof was not checked for this page, and nothing on this page depends on it.
+For a single map the question is called open in the survey of de la Rue, which was published in 2019 and again in 2023 (pp. 149 and 162 of
+{cite}`delaRue2023`), and in one by Ryzhikov of 2024 (p. 1 of {cite}`Ryzhikov2024`). For some classes of bijective maps mixing is known to
+imply mixing of every order. One class consists of the maps with purely singular spectrum, by a theorem of Host (Theorem 1, p. 290 of
+{cite}`Host1991`). Another one consists of the maps of finite rank: de la Rue reports that Kalikow treated the maps of rank one in 1984 and
+that Ryzhikov extended his result in 1993 (Theorem 14 and Corollary 2, p. 163 of {cite}`delaRue2023`). A preprint of OpenAI dated 23
+September 2026 claims that the answer is positive for every mixing map of a probability space, bijective or not (Theorem 1.1, p. 2, and
+Corollary 8.1, p. 38 of {cite}`OpenAI2026Rokhlin`). The proof in this preprint was not checked for this page, and nothing on this page
+depends on it.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti; Mathlib has no definition of mixing. The definitions and most of the theorems are in
-the directory `TauCeti/Dynamics/Ergodic`: mixing along a filter in `Action/Mixing.lean`, its form for square integrable functions in
-`Action/Mixing/L2.lean`, mixing of higher order for maps in `MixingOfOrder.lean` and for groups in `Action/Mixing/Order.lean`, factors in
-`Factor/Mixing.lean`, and the endomorphisms of tori in `ToralEndomorphism/Mixing.lean`. The limits of correlations of several sets are in
+The formalisation links on this page point to Tau Ceti, except the one for the ergodicity of the rotations in
+{prf:ref}`ex-mixing-and-nonmixing-maps`(2), which leads to the file `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean` of Mathlib (by Yury
+Kudryashov). Mathlib has no definition of mixing. The definitions and most of the theorems are in the directory `TauCeti/Dynamics/Ergodic`:
+mixing along a filter in `Action/Mixing.lean`, its form for square integrable functions in `Action/Mixing/L2.lean`, mixing of higher order
+for maps in `MixingOfOrder.lean` and for groups in `Action/Mixing/Order.lean`, factors in `Factor/Mixing.lean`, and the endomorphisms of
+tori in `ToralEndomorphism/Mixing.lean`. The limits of correlations of several sets are in
 `TauCeti/MeasureTheory/Measure/CorrelationApproximation.lean` (all by the Tau Ceti contributors). There the generating family is a ring of
 sets, and {prf:ref}`lem-correlations-on-a-pi-system` has a $\pi$-system. Mixing along a filter is defined there for every type that acts,
-without a multiplication, and for every measure, and the invariance of the measure is not a part of the definition. The criterion with
-single sets, the theorems on closed subgroups and on equicontinuous actions, and the mixing of every order of the ergodic toral
-endomorphisms are not in these files. Of {prf:ref}`thm-ledrappier-example` the second half, that the action is not mixing of order $2$, is
-in `TauCeti/Examples/Dynamics/Ergodic/Mixing/Ledrappier.lean`.
+without a multiplication, and for every measure, and the invariance of the measure is not a part of the definition. Mixing along the inverse
+elements, the criterion with single sets, the powers of mixing maps, the theorems on closed subgroups and on equicontinuous actions, the
+consequence for open sets, the equivalence of mixing and mixing of order $1$ for actions, the comparison of a map with an action of
+$\mathbb{Z}$ for the higher orders, and the mixing of every order of the ergodic toral endomorphisms are not in these files. Examples are in
+the directory `TauCeti/Examples/Dynamics/Ergodic/Mixing`. Its file `Ledrappier.lean` has {prf:ref}`thm-ledrappier-example`, and the proof of
+this theorem here, with the points of period $3$, is the one in that file. {prf:ref}`thm-ledrappier-example-is-mixing` is not there.

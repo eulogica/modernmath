@@ -347,8 +347,8 @@ the sums are defined.
 :::
 
 So continuous maps of compact metrizable spaces can have infinite entropy. For example, the map $x\mapsto2x$ of the circle
-$\mathbb{R}/\mathbb{Z}$ has positive entropy by {prf:ref}`thm-specification-and-entropy`, because it has strong specification
-({prf:ref}`ex-specification-property`(3)). Hence the product of countably infinitely many copies of this map has the entropy $+\infty$.
+$\mathbb{R}/\mathbb{Z}$ has the entropy $\log2$ ({prf:ref}`thm-entropy-of-the-doubling-map`). Hence the product of countably infinitely many
+copies of this map has the entropy $+\infty$.
 
 (sec-entropy-and-fibres)=
 ## Factors and fibres

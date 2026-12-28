@@ -248,7 +248,8 @@ In {prf:ref}`thm-periodic-points-of-the-doubling-map`(1) both words $00\cdots0$ 
 since $k_w=2^n-1$ for the second one. This is the only coincidence. So $D$ has one periodic point of period $n$ less than the shift, which
 has $2^n$ of them ({prf:ref}`thm-periodic-sequences`). A point has the period $n$ if and only if its minimal period divides $n$
 ({prf:ref}`thm-minimal-period`(1)). So $2^n-1$ is the sum of the numbers of the points with the minimal period $m$ for the divisors $m$ of
-$n$. For $m=1,2,3,4,5,6$ there are $1$, $2$, $6$, $12$, $30$, and $54$ such points.
+$n$. For $m=1,2,3,4,5,6$ there are $1$, $2$, $6$, $12$, $30$, and $54$ such points. The growth rate $\log2$ of the number $2^n-1$ is the
+topological entropy of the doubling map ({prf:ref}`thm-entropy-of-the-doubling-map`).
 
 The points of even order are not periodic. But an even order is halved in every step of the orbit, until it is odd. So the orbit reaches a
 periodic point.
