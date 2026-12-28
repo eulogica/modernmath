@@ -662,11 +662,14 @@ on this page also give statements on endomorphisms.
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The periodic points, their number, and their orders
 are in `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`. The file `TauCeti/Dynamics/TorusAutomorphism.lean` treats invertible integer
 matrices on a power of a circle of any length, with the signed count of the periodic points and the signed zeta function in dimension $2$.
-The signed zeta function of a matrix with two rows is in `TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`. The expansive toral maps are in
-`TauCeti/Dynamics/Expansive/Toral.lean`, and the lemmas on real matrices in `TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean` and in the
-files `SpectralPower.lean` and `BoundedOrbit.lean` of the directory `TauCeti/Analysis/Normed/Operator`. The files `Basic.lean` and
-`Zeta.lean` of the directory `TauCeti/Dynamics/TorusAutomorphism/Torsion` have the classes of the periodic points. The zeta function with
-classes is given there for invertible integer matrices, as a product over the periodic orbits in a Novikov ring. The cat map is in
+For matrices over a field the signed zeta function is contained in two files of the directory `TauCeti/LinearAlgebra`:
+`ExteriorPower/Trace.lean` has the formula with the traces of the exterior powers, and `Matrix/Charpoly/Zeta.lean` has the product formula
+for exponentials of alternating sums of traces, and the case of matrices with two rows. The expansive toral maps are in
+`TauCeti/Dynamics/Expansive/Toral.lean`, and the definition of expansive maps is in `TauCeti/Dynamics/Expansive.lean` (the author named
+there is Claude). The lemmas on real matrices are in `TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean` and in the files
+`SpectralPower.lean` and `BoundedOrbit.lean` of the directory `TauCeti/Analysis/Normed/Operator`. The files `Basic.lean` and `Zeta.lean` of
+the directory `TauCeti/Dynamics/TorusAutomorphism/Torsion` have the classes of the periodic points. The zeta function with classes is given
+there for invertible integer matrices, as the exponential of a sum over the periodic orbits in a Novikov ring. The cat map is in
 `TauCeti/Dynamics/CatMap.lean`, and some of its periodic points are in `TauCeti/Examples/Dynamics/PeriodicPts/ToralEndomorphism.lean`. These
 files do not contain the zeta function of a toral endomorphism without signs, the necessity of the conditions on the eigenvalues in
 {prf:ref}`prop-eigenvalues-of-expansive-toral-maps`, and the statements on the density of the periodic points and on the growth of their

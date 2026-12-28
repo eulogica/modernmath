@@ -768,13 +768,19 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathli
 factor of absolute value at least $2$ is in `Mathlib/Dynamics/Ergodic/AddCircle.lean` (by Oliver Nash). It is deduced there from the theorem
 on sets that are almost invariant under rotations of finite order, whose proof uses Lebesgue's density theorem in place of Fourier series.
 The ergodic rotations are in `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean` (by Yury Kudryashov), and the characters of the torus and their
-orthonormal basis are in `Mathlib/Analysis/Fourier/AddCircleMulti.lean` (by David Loeffler). The other links point to Tau Ceti (by the Tau
+orthonormal basis are in `Mathlib/Analysis/Fourier/AddCircleMulti.lean` (by David Loeffler). The other results are in Tau Ceti (by the Tau
 Ceti contributors). The toral endomorphisms, their iterates, kernels, and inverses, and the invariance of the Haar measure for $\det A\neq0$
 are in `TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean`. In the directory of the same name `Ergodic.lean` has the converse of this
 invariance, the Fourier coefficients, and the criterion by the orbits of the characters, and `RootOfUnity.lean` has the two criteria by
-eigenvalues and by determinants. The isomorphism of {prf:ref}`thm-kernel-of-a-toral-endomorphism` is in
-`TauCeti/Topology/Instances/AddCircle/Torus.lean`, for a power of a circle of any length. The lemma on finite orbits is in
-`TauCeti/LinearAlgebra/Matrix/FiniteOrbit.lean`, for matrices over an integral domain, and the matrix of the cat map with its determinant
-and its eigenvalues is in `TauCeti/Dynamics/CatMap.lean`; that the cat map is ergodic is in
-`TauCeti/Examples/Dynamics/Ergodic/CatMapErgodic.lean`. These files do not contain the classification of the continuous homomorphisms
-between tori, the ergodic affine maps of the torus, and the examples in dimensions $2$ and $4$ other than the first one and the cat map.
+eigenvalues and by determinants. The homomorphisms of tori given by rectangular matrices are defined in
+`TauCeti/Topology/Algebra/Module/Matrix.lean`, and the isomorphism of {prf:ref}`thm-kernel-of-a-toral-endomorphism` is in
+`TauCeti/Topology/Instances/AddCircle/Torus.lean`, for a power of a circle of any length. The composition of a character with such a
+homomorphism is in `TauCeti/Analysis/Fourier/Monomial.lean`. The file `TauCeti/Analysis/Fourier/Pontryagin/Torus.lean` determines the
+characters of the torus, which is the case $m=1$ of {prf:ref}`thm-continuous-homomorphisms-of-tori`. The projection of $\mathbb{R}^d$ onto
+the torus and the function $\|u\|$ are in `TauCeti/Topology/Instances/AddCircle/UnitAddTorus.lean` and in
+`TauCeti/Analysis/Normed/Group/AddCircle/Basic.lean`, and the criterion for ergodic rotations by the irrationality of $\frac ap$ is in
+`TauCeti/Dynamics/Ergodic/AddCircleAdd.lean`. The lemma on finite orbits is in `TauCeti/LinearAlgebra/Matrix/FiniteOrbit.lean`, for matrices
+over an integral domain, and the matrix of the cat map with its determinant and its characteristic polynomial is in
+`TauCeti/Dynamics/CatMap.lean`; that the cat map is ergodic is in `TauCeti/Examples/Dynamics/Ergodic/CatMapErgodic.lean`. These files do not
+contain the ergodic affine maps of the torus in general, the statement on the eigenvalues outside the unit disc, the classification of the
+ergodic automorphisms in dimension $2$, and the examples in dimensions $2$ and $4$ other than the first one and the cat map.

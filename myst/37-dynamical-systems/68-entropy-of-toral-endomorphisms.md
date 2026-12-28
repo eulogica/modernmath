@@ -337,10 +337,11 @@ such eigenvalue $\mu$ and every $\varepsilon>0$ there is a constant $C>0$ with $
 
 The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics/TopologicalEntropy` (by the Tau Ceti
 contributors). The file `AdditiveBowen.lean` treats the Bowen balls of an endomorphism of a commutative group with a seminorm, and bounds
-the numbers of points in nets and covers and the entropy from above by their measure. The file `LinearBowenVolume.lean` has the lower bound
-for the volumes of the Bowen balls of a linear map. The files `ToralEndomorphism.lean` and `ToralEndomorphism/Spectral.lean` have the
-inequality between the volumes on $\mathbb{R}^d$ and the measures on the torus, and the upper bound for the entropy by the eigenvalues. The
-definition of topological entropy by covers and nets is that of Mathlib, in the directory `Mathlib/Dynamics/TopologicalEntropy` (by Damien
-Thomine and Pietro Monticone). These files do not contain the estimates in the other direction, that is, the inequality between the measure
-of a Bowen ball and the number of points in a cover with the same radius, and the upper bound for the volumes. So they contain neither the
-equality of {prf:ref}`thm-entropy-of-toral-endomorphisms` nor the relation with the periodic points.
+the numbers of points in nets and covers and the entropy from above by the reciprocals of their measures. The file `LinearBowenVolume.lean`
+has lower bounds for the volumes of the Bowen balls of a linear map. The files `ToralEndomorphism.lean` and
+`ToralEndomorphism/Spectral.lean` have the inequality between the volumes on $\mathbb{R}^d$ and the measures on the torus, and the upper
+bound for the entropy by the eigenvalues. The definition of topological entropy by covers and nets is that of Mathlib, in the directory
+`Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone). These files do not contain the estimates in the other
+direction, that is, the inequality between the measure of a Bowen ball and the number of points in a cover with the same radius, and the
+upper bound for the volumes. So they contain neither the equality of {prf:ref}`thm-entropy-of-toral-endomorphisms` nor the relation with the
+periodic points.
