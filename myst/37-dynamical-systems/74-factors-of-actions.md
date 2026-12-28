@@ -609,9 +609,11 @@ spaces. Kerr and Li require the equations at every point of an invariant conull 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti, to the directory `TauCeti/Dynamics/Ergodic/Action`. Factor maps are in
-`Factor.lean`, the test on generators is in `Factor/Generators.lean`, the almost invariant sets of a factor are in `Factor/Descent.lean`,
-and the fibre measures are in `Factor/Disintegration.lean`. Isomorphisms are in `IsomorphicModNull.lean`, and their comparison with the
-isomorphisms of single maps is in `IsomorphicModNull/Generators.lean`. {prf:ref}`lem-conull-sets-mapped-into-themselves-by-a-monoid` is in
+`Factor.lean`, the identity element that is adjoined to a semigroup is in `WithOne.lean`, the test on generators is in
+`Factor/Generators.lean`, the almost invariant sets of a factor are in `Factor/Descent.lean`, and the fibre measures are in
+`Factor/Disintegration.lean`. Isomorphisms are in `IsomorphicModNull.lean`, and their comparison with the isomorphisms of single maps is in
+`IsomorphicModNull/Generators.lean`. {prf:ref}`lem-conull-sets-mapped-into-themselves-by-a-monoid` is in
 `TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean`. All these files are by the Tau Ceti contributors. The fibre measures are
-defined there as Mathlib's conditional distribution of the identity map given $\pi$. The theorems on $\sigma$-algebras, on factor maps that
-are isomorphisms, and on the fibres of ergodic extensions have no links here.
+defined there as Mathlib's conditional distribution of the identity map given $\pi$. This notion, and the fibre measures over the identity
+map, are in `Mathlib/Probability/Kernel/CondDistrib.lean` (by Rémy Degenne). The theorems on $\sigma$-algebras, on factor maps that are
+isomorphisms, and on the fibres of ergodic extensions have no links here.

@@ -523,8 +523,11 @@ actions of a countable group (p. 65 of {cite}`Kechris2010`).
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti, to the files `Joining.lean`, `Joining/Compact.lean`, and
-`Factor/RelativeProduct.lean` of the directory `TauCeti/Dynamics/Ergodic/Action` (by the Tau Ceti contributors). A joining is defined there
+`Factor/RelativeProduct.lean` of the directory `TauCeti/Dynamics/Ergodic/Action` and to the files `GraphPlan/Basic.lean` and
+`Compactness.lean` of the directory `TauCeti/MeasureTheory/OptimalTransport` (all by the Tau Ceti contributors). A joining is defined there
 as a coupling that is invariant under the action. The first file has the rules for joinings and the graph joinings, the second one the
-convexity and the compactness for continuous actions, and the third one the relatively independent joinings. The characterisation of the
-graph joinings, the theorems on disjointness, the space of the joinings of actions that are only measurable, and the theorems on ergodic
-joinings have no links here.
+convexity and the compactness for continuous actions, and the third one the relatively independent joinings. The last two files are on
+measures with given marginals, without an action: when such a measure is given by the graph of a map, and the compactness of the set of
+these measures. So the characterisation of the graph joinings and the theorem on the space of the joinings of actions that are only
+measurable are formalised only in part. The proposition on common extensions, the definition of disjoint actions and the theorems on them,
+the lemma on convergence, the theorems on ergodic joinings, and the examples have no links here.
