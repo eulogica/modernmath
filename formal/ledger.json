@@ -2324,6 +2324,7 @@
    "cor:ergodic-rotations-of-circles",
    "ex:eigenvalues-on-the-circle",
    "ex:ergodic-maps",
+   "ex:mixing-and-nonmixing-maps",
    "thm:ergodic-affine-maps-of-tori"
   ],
   "sha256": null,
@@ -110433,6 +110434,7 @@
   "kind": "def",
   "line": 354,
   "labels": [
+   "def:bernoulli-shift",
    "thm:infinite-product-measures"
   ],
   "sha256": null,
@@ -110959,6 +110961,19 @@
   "line": 260,
   "labels": [
    "prop:rules-for-product-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.map_infinitePi_infinitePi_of_inj",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Independence/InfinitePi.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:reindexing-and-product-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -176163,6 +176178,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.exists_finiteIndex_of_leftCoset_cover",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/CosetCover.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "lem:moving-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.exists_finset_card_le_mul",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Schreier.lean",
@@ -180778,6 +180806,7 @@
   "kind": "def",
   "line": 150,
   "labels": [
+   "def:bernoulli-shift",
    "def:full-shift"
   ],
   "sha256": null,
@@ -204778,6 +204807,7 @@
   "kind": "def",
   "line": 103,
   "labels": [
+   "def:bernoulli-shift",
    "def:subshift-of-an-action"
   ],
   "sha256": null,
@@ -253834,7 +253864,48 @@
   "kind": "theorem",
   "line": 64,
   "labels": [
+   "cor:bernoulli-shifts-are-ergodic",
    "cor:doubling-map-and-bernoulli-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.ergodic_shift_neg_one_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/TwoSided.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "cor:bernoulli-shifts-are-ergodic",
+   "ex:paired-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.ergodic_shift_of_iIndepFun",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Shift.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:shifts-with-independent-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.ergodic_shift_one_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/TwoSided.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "cor:bernoulli-shifts-are-ergodic"
   ],
   "sha256": null,
   "group": 2,
@@ -253881,6 +253952,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.infinitePi_bernoulli_real_apply_eq_true",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/TwoSided.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "ex:paired-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.isClosed_setOf_map_smul_eq_self",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/TranslationStabilizer.lean",
@@ -253888,6 +253972,32 @@
   "line": 51,
   "labels": [
    "prop:elements-that-preserve-a-finite-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isMixingOfOrder_shift_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/ShiftOrder.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "cor:bernoulli-shifts-are-mixing-of-every-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isMixingOfOrder_shift_one_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/ShiftOrder.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "cor:bernoulli-shifts-are-mixing-of-every-order"
   ],
   "sha256": null,
   "group": 2,
@@ -253961,6 +254071,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.mixingAlong_iterateMulAct_shift_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "thm:bernoulli-shifts-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.mixingAlong_iterateMulAct_shift_one_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "thm:bernoulli-shifts-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.netMaxcard_dist_lt_toENNReal_le_inv_measure_dynEntourage_ball",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/TopologicalEntropy/AdditiveBowen.lean",
@@ -253981,6 +254117,45 @@
   "line": 80,
   "labels": [
    "thm:atomless-measures-on-standard-borel-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.prod.instSMulInvariantMeasure",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/Action.lean",
+  "kind": "instance",
+  "line": 199,
+  "labels": [
+   "thm:products-of-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.tendsto_measureReal_inter_preimage_iterate_shift_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:bernoulli-shifts-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.tendsto_measureReal_inter_preimage_iterate_shift_one_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 338,
+  "labels": [
+   "thm:bernoulli-shifts-are-mixing"
   ],
   "sha256": null,
   "group": 2,
@@ -267320,6 +267495,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Examples.Ledrappier.instVAddInvariantMeasureHaar",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/Mixing/Ledrappier.lean",
+  "kind": "instance",
+  "line": 170,
+  "labels": [
+   "thm:ledrappier-example"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.Ledrappier.ledrappier",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/Mixing/Ledrappier.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "thm:ledrappier-example"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.Ledrappier.not_isMixingOfOrderVAdd_two",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/Mixing/Ledrappier.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "thm:ledrappier-example"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul",
   "source": "tauceti",
   "file": "TauCeti/Examples/Algebra/AlgebraicGroup/Solvable/LieKolchinSpecialOrthogonalTwo.lean",
@@ -267340,6 +267554,58 @@
   "line": 216,
   "labels": [
    "ex:measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.MarkovSwitch.ergodic_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/Mixing/MarkovSwitch.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "ex:mixing-and-nonmixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.MarkovSwitch.not_isMixingOfOrder_one_shift",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/Mixing/MarkovSwitch.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "ex:mixing-and-nonmixing-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.Mixing.measureReal_eq_zero_or_one_of_mixingAlong_pure",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:mixing-and-measures-with-two-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.Mixing.not_isMixingOfOrder_one_id_fairBit",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/Mixing/OfOrder.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "ex:mixing-and-nonmixing-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -275780,6 +276046,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFactorMap.isMixingOfOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor/Mixing.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:factors-and-higher-order-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFactorMap.measurePreserving_target",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
@@ -275871,6 +276150,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFactorMapSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+  "kind": "structure",
+  "line": 85,
+  "labels": [
+   "thm:factors-of-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFactorMapSMul.ergodicSMul",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
@@ -275884,13 +276176,41 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFactorMapSMul.isMixingOfOrderSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "thm:factors-and-higher-order-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMapSMul.mixingAlong",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:factors-of-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFactorMapSMul.smulInvariantMeasure",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
   "kind": "theorem",
   "line": 166,
   "labels": [
-   "prop:factors-of-ergodic-actions"
+   "prop:factors-of-ergodic-actions",
+   "thm:factors-and-higher-order-mixing",
+   "thm:factors-of-mixing-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -276390,6 +276710,71 @@
   "line": 175,
   "labels": [
    "prop:p-adic-unit-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMixingOfOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
+  "kind": "structure",
+  "line": 56,
+  "labels": [
+   "def:mixing-of-higher-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMixingOfOrder.mono",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:lower-orders-of-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMixingOfOrder.of_succ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:lower-orders-of-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMixingOfOrderSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:mixing-of-higher-order-for-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMixingOfOrderSMul.of_succ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:lower-orders-of-mixing-for-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -278691,6 +279076,110 @@
   "line": 320,
   "labels": [
    "cor:cp-tensor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:mixing-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong.ergodicSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:mixing-implies-ergodicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong.measureReal_eq_zero_or_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:mixing-implies-ergodicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong.mono",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:mixing-along-other-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong.of_isPiSystem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "thm:mixing-on-a-generating-pi-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong.prod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:products-of-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong.tendsto_integral_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/L2.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:mixing-and-square-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MixingAlong.weakMixingSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "cor:diagonal-action-of-a-mixing-action"
   ],
   "sha256": null,
   "group": 2,
@@ -283490,7 +283979,34 @@
   "kind": "theorem",
   "line": 93,
   "labels": [
-   "ex:ergodic-components"
+   "ex:ergodic-components",
+   "thm:ergodic-generalised-bernoulli-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.ergodicSMul_arrowAction_self_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Action.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:bernoulli-actions-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.ergodicSMul_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Ergodic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "ex:generalised-bernoulli-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -283530,6 +284046,59 @@
   "line": 93,
   "labels": [
    "prop:fixed-space-of-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.isMixingOfOrderSMul_arrowAction_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:reindexing-actions-are-mixing-of-every-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.isMixingOfOrderSMul_arrowAction_infinitePi_const_of_proper",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:reindexing-actions-are-mixing-of-every-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.isMixingOfOrderSMul_arrowAction_self_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:reindexing-actions-are-mixing-of-every-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.isMixingOfOrder_comp_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/ShiftOrder.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "cor:reindexing-maps-and-periodic-points",
+   "thm:reindexing-maps-are-mixing-of-every-order"
   ],
   "sha256": null,
   "group": 2,
@@ -283641,6 +284210,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.mixingAlong_arrowAction_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:mixing-of-reindexing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.mixingAlong_arrowAction_infinitePi_const_of_proper",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "thm:generalised-bernoulli-actions-with-finite-stabilisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.mixingAlong_arrowAction_self_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:bernoulli-actions-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.mixingAlong_infinitePi_const_of_reindex",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:mixing-of-reindexing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.smulInvariantMeasure_infinitePi_const_of_reindex",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:mixing-of-reindexing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.tendsto_eLpNorm_birkhoffAverage_sub_condExp",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/CondExpProjection.lean",
@@ -283648,6 +284282,32 @@
   "line": 134,
   "labels": [
    "thm:mean-ergodic-theorem-conditional-expectation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.weakMixingSMul_arrowAction_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:ergodic-generalised-bernoulli-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.weakMixingSMul_infinitePi_const_of_reindex",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:ergodicity-of-reindexing-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -293357,6 +294017,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.WeakMixingSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "cor:diagonal-action-of-a-mixing-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.WeakMixingSMul.ergodicSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:ergodicity-of-reindexing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.WeaklyHarmonicOn.exists_harmonicOnNhd_ae_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Weyl.lean",
@@ -295396,6 +296082,19 @@
   "line": 38,
   "labels": [
    "prop:birkhoff-sums-semiconjugacies-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.blockBernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "ex:paired-letters"
   ],
   "sha256": null,
   "group": 2,
@@ -298361,6 +299060,33 @@
   "line": 564,
   "labels": [
    "ex:ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ergodic_shift_neg_one_phaseBlockBernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "ex:paired-letters",
+   "thm:independent-blocks-and-the-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ergodic_shift_two_blockBernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:independent-blocks-and-the-shift"
   ],
   "sha256": null,
   "group": 2,
@@ -301682,6 +302408,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.infinitePi_bernoulli_real_apply_zero_one",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "ex:paired-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instContractibleSpaceUniversalGSpace",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean",
@@ -302041,6 +302780,32 @@
   "line": 141,
   "labels": [
    "prop:potential-sphere-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.interleavePairs",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "prop:blocks-of-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.interleavePairs_shift_one",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:blocks-of-letters"
   ],
   "sha256": null,
   "group": 2,
@@ -303333,6 +304098,86 @@
   "line": 53,
   "labels": [
    "ex:classical-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMixingOfOrderSMul_iff_preimage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "def:mixing-of-higher-order-for-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMixingOfOrderSMul_succ_of_compactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:order-zero-and-compact-groups",
+   "thm:lower-orders-of-mixing-for-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMixingOfOrderSMul_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:order-zero-and-compact-groups",
+   "thm:lower-orders-of-mixing-for-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMixingOfOrder_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:mixing-of-order-zero-and-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMixingOfOrder_one_toralEndomorphism",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/ToralEndomorphism/Mixing.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:ergodic-toral-endomorphisms-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMixingOfOrder_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:mixing-of-order-zero-and-one"
   ],
   "sha256": null,
   "group": 2,
@@ -304961,6 +305806,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurable_interleavePairs",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:blocks-of-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measurable_positiveReturnTime",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
@@ -305061,6 +305919,19 @@
   "line": 539,
   "labels": [
    "prop:restriction-to-a-conull-invariant-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_shift_neg_one_phaseBlockBernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:independent-blocks-and-the-shift"
   ],
   "sha256": null,
   "group": 2,
@@ -305768,6 +306639,84 @@
   "line": 174,
   "labels": [
    "thm:min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mixingAlong_bot",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:mixing-along-other-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mixingAlong_iff_tendsto_integral_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/L2.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:mixing-and-square-integrable-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mixingAlong_iterateMulAct_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "def:mixing-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mixingAlong_iterateMulAct_toralEndomorphism",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/ToralEndomorphism/Mixing.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:ergodic-toral-endomorphisms-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mixingAlong_map_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:mixing-along-other-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mixingConfigurations",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:mixing-of-higher-order-for-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -307569,6 +308518,58 @@
   "line": 243,
   "labels": [
    "prop:perron-solution-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.phaseBlockBernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "ex:paired-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.phaseBlockBernoulli_ne_infinitePi_bernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "ex:paired-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.phaseBlockBernoulli_real_apply_eq_true",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "ex:paired-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.phaseBlockBernoulli_real_apply_zero_one",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Block.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "ex:paired-letters"
   ],
   "sha256": null,
   "group": 2,
@@ -309889,6 +310890,19 @@
   "line": 136,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_measureReal_iInter_preimage_of_isSetRing",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/CorrelationApproximation.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "lem:correlations-on-a-pi-system"
   ],
   "sha256": null,
   "group": 2,
