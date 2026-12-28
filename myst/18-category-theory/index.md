@@ -27,14 +27,17 @@ keep it.
   fibred, and internal categories, actions of monoidal categories, profunctors, and
   formal category theory.
 * [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
-  categories, exact and quasi-abelian categories, regular and Barr-exact categories, the
+  categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
   left heart of abelian Polish groups, the exact completion of the category of Polish
   groups, and localisation with the calculus of fractions.
 * [18Fxx Categories in geometry and topology](https://modernmath.com/msc/18Fxx/):
   presheaves and sheaves on a space, sheafification, Grothendieck topologies and sites,
   and Grothendieck toposes.
 * [18Gxx Homological algebra in category theory, derived categories and functors](https://modernmath.com/msc/18Gxx/):
-  chain complexes and their homology, and triangulated categories.
+  chain complexes and their homology, complexes in an abelian category and the long exact
+  cohomology sequence, the homotopy category of complexes with its mapping cones,
+  complexes of morphisms, truncations, triangulated categories, derived categories,
+  derived functors, and Ext groups.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
   categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):

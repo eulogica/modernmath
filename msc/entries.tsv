@@ -328,12 +328,21 @@ stem	primary	secondary	note
 18-category-theory/16-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
 18-category-theory/22-localisation-of-categories	18E35		categorical localisation and its universal property
 18-category-theory/23-calculus-of-fractions	18E35		left and right calculi of fractions
+18-category-theory/101-short-complexes	18E10	18G35	homology of a pair of composable morphisms, generalised elements, splittings
+18-category-theory/102-snake-lemma	18E10	18G35	five lemma, snake lemma, nine lemma, pullbacks and pushouts of exact sequences
 18-category-theory/17-sheaves-on-spaces	18F20	54B40	
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+18-category-theory/103-complexes-in-abelian-categories	18G35	18E10	long exact cohomology sequence, quasi-isomorphisms, Euler-Poincaré formula
 18-category-theory/24-triangulated-categories	18G80		distinguished triangles and the octahedral axiom
+18-category-theory/104-homotopy-category-of-complexes	18G35	18G80	homotopies, mapping cones, triangulated structure of the homotopy category
+18-category-theory/105-complexes-of-morphisms	18G35	18G80	Hom complexes, differential graded category of complexes
+18-category-theory/106-truncations-of-complexes	18G35	18G80	bounded complexes, stupid and canonical truncations
+18-category-theory/107-derived-categories	18G80	18G35	localisation at quasi-isomorphisms, triangulated structure, truncations, bounded derived categories
+18-category-theory/108-k-injective-complexes-and-derived-functors	18G80	18G05 18G10	K-injective resolutions, factorisations and liftings, right derived functors
+18-category-theory/109-ext-groups	18G15	18G80 18G05	Ext in abelian categories, classification of extensions, long exact sequences
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
@@ -847,6 +856,11 @@ stem	primary	secondary	note
 55-algebraic-topology/16-bounded-cohomology-of-spaces	55N35	55U10 20J05 57N65	simplicial sets (55U10); bounded cohomology of groups (20J05); mapping theorem for the simplicial volume (57N65)
 55-algebraic-topology/17-simplex-category-and-simplicial-operators	55U10		finite ordinals and simplicial operators
 55-algebraic-topology/18-nondegenerate-simplices-and-skeleta	55U10		nondegenerate decomposition and skeletal attachments
+55-algebraic-topology/19-boundaries-and-horns-of-standard-simplices	55U10	18A25	faces of standard simplices and maps out of boundaries and horns; presheaves on the simplex category (18A25)
+55-algebraic-topology/20-finite-simplicial-sets-and-products	55U10	18D15	dimension, finiteness, and products; function complexes (18D15)
+55-algebraic-topology/21-nerve-of-a-category	55U10	18N50 18A05	nerves and the Segal condition (18N50)
+55-algebraic-topology/22-homotopy-category-of-a-simplicial-set	55U10	18A40 18N50	left adjoint of the nerve (18A40); connected components
+55-algebraic-topology/23-geometric-realisation-of-simplicial-sets	55U10	57Q05 18A40	realisation as a CW complex (57Q05) and as a left adjoint (18A40)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)

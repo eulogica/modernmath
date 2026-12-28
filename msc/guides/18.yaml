@@ -137,7 +137,10 @@
     - >-
       In an additive category the morphisms between two objects form an abelian group, and
       [abelian categories](18-category-theory/11-abelian-categories) are the additive
-      categories with well-behaved kernels and cokernels. Other additive categories, such as
+      categories with well-behaved kernels and cokernels. In them a
+      [short complex](18-category-theory/101-short-complexes) has a homology object, and the
+      [snake lemma](18-category-theory/102-snake-lemma) joins the kernels and cokernels of a
+      diagram with exact rows into one exact sequence. Other additive categories, such as
       that of finitely generated projective modules, are
       [exact](18-category-theory/12-exact-categories) or
       [quasi-abelian](18-category-theory/13-quasi-abelian-categories).
@@ -158,6 +161,12 @@
         - entry: 18-category-theory/11-abelian-categories
           text: Additive and abelian categories
           about: Kernels, cokernels, and exact sequences.
+        - entry: 18-category-theory/101-short-complexes
+          text: Short complexes
+          about: Homology, exactness, and splittings in an abelian category.
+        - entry: 18-category-theory/102-snake-lemma
+          text: The snake lemma
+          about: The snake lemma, the five lemma, and the nine lemma.
         - entry: 18-category-theory/12-exact-categories
           text: Exact categories
           about: Short exact sequences in additive categories that need not be abelian.
@@ -198,21 +207,67 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes and triangulated categories
+  topics: chain complexes, triangulated and derived categories, derived functors, and Ext
   description: >-
-    Homological algebra in ModernMath: chain complexes, their homology and long exact
-    sequences, and triangulated categories.
+    Homological algebra: chain complexes, long exact sequences, triangulated categories,
+    derived categories, derived functors, and Ext groups.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
       consecutive homomorphisms is zero, and its homology measures how far it is from being
-      exact. In a [triangulated category](18-category-theory/24-triangulated-categories)
+      exact. An exact sequence of
+      [complexes in an abelian category](18-category-theory/103-complexes-in-abelian-categories)
+      gives a long exact sequence of their cohomology objects. In a [triangulated category](18-category-theory/24-triangulated-categories)
       distinguished triangles take the place of short exact sequences, and representable
       functors turn them into long exact sequences.
     - >-
-      This sub-area is also for projective and injective objects, derived functors, Ext and
-      Tor, homological dimension, simplicial modules, spectral sequences, nonabelian
-      homological algebra, and derived categories.
+      The [homotopy category of complexes](18-category-theory/104-homotopy-category-of-complexes)
+      identifies homotopic morphisms, and it is triangulated by the mapping cones. Its
+      morphisms are the cohomology of
+      [complexes of morphisms](18-category-theory/105-complexes-of-morphisms), and
+      [truncations](18-category-theory/106-truncations-of-complexes) reduce a complex to a
+      bounded one. The [derived category](18-category-theory/107-derived-categories) also
+      inverts the quasi-isomorphisms.
+      [K-injective complexes](18-category-theory/108-k-injective-complexes-and-derived-functors)
+      compute its morphisms and the derived functors, and its morphisms between shifted
+      objects are the [Ext groups](18-category-theory/109-ext-groups).
+    - >-
+      This sub-area is also for homological dimension, simplicial modules, spectral
+      sequences, and nonabelian homological algebra.
+  start:
+    - heading: Complexes and their cohomology
+      entries:
+        - entry: 18-category-theory/21-chain-complexes
+          text: Chain complexes
+          about: Homology, chain homotopies, resolutions, Tor, and Ext for modules.
+        - entry: 18-category-theory/103-complexes-in-abelian-categories
+          text: Complexes in abelian categories
+          about: The long exact cohomology sequence.
+        - entry: 18-category-theory/106-truncations-of-complexes
+          text: Truncations of complexes
+          about: Bounded complexes, and stupid and canonical truncations.
+    - heading: Triangulated categories
+      entries:
+        - entry: 18-category-theory/24-triangulated-categories
+          text: Triangulated categories
+          about: Shifts, distinguished triangles, and the octahedron axiom.
+        - entry: 18-category-theory/104-homotopy-category-of-complexes
+          text: The homotopy category of complexes
+          about: Homotopies, mapping cones, and the triangulated structure.
+        - entry: 18-category-theory/105-complexes-of-morphisms
+          text: Complexes of morphisms
+          about: Morphisms up to homotopy as the cohomology of a complex.
+    - heading: Derived categories and derived functors
+      entries:
+        - entry: 18-category-theory/107-derived-categories
+          text: Derived categories
+          about: Fractions, triangles of short exact sequences, and bounded complexes.
+        - entry: 18-category-theory/108-k-injective-complexes-and-derived-functors
+          text: K-injective complexes and derived functors
+          about: Injective resolutions, and right derived functors with their composites.
+        - entry: 18-category-theory/109-ext-groups
+          text: Ext groups
+          about: Extensions, long exact sequences, and computation by resolutions.
 18Mxx:
   title: Monoidal categories and operads
   topics: monoidal categories
