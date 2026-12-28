@@ -1,46 +1,49 @@
 (sec-kolmogorov-sinai-entropy)=
 # Kolmogorov–Sinai entropy
 
-The Kolmogorov–Sinai entropy of a map that preserves a probability measure is the largest amount of new information per unit of time that
-can be gained by observing, again and again, in which set of a partition the moving point lies. It is a number in $[0,\infty]$, and it is
-the same for maps that are isomorphic modulo null sets. For example, the rotations of a circle have entropy $0$: if one knows for a long
-time in which half of the circle the point lies, then the next observations bring almost nothing new. The map that doubles the angles has
-the entropy $\log2$, because every observation of the half circle yields one new binary digit of the angle. So the doubling map is not
-isomorphic to a rotation.
+The Kolmogorov–Sinai entropy of a map that preserves a probability measure is the supremum of the mean information per step that is gained
+by observing in which set of a finite partition the moving point lies. It is a number in $[0,\infty]$, and it is the same for maps that are
+isomorphic modulo null sets. For example, the rotations of a circle have the entropy $0$: if one has observed for a long time in which half
+of the circle the point lies, then the next observations bring almost nothing new. The map that multiplies the angles by an integer $k\geq2$
+has the entropy $\log k$, because each step can reveal one new digit of the angle to the base $k$. So the maps for different numbers $k$ are
+not isomorphic modulo null sets, and none of them is isomorphic to a rotation.
 
 This page contains, as its main results, the theorem that the mean entropy of the iterated partitions converges
-({prf:ref}`thm-entropy-of-a-partition-as-a-limit`) and its value as the conditional entropy given the future
-({prf:ref}`thm-entropy-and-the-future`); the theorem that finite partitions suffice for the entropy of a map
+({prf:ref}`thm-entropy-of-a-partition-as-a-limit`), and its value, for partitions of finite entropy, as the conditional entropy given the
+future ({prf:ref}`thm-entropy-and-the-future`); the theorem that finite partitions suffice for the entropy of a map
 ({prf:ref}`thm-entropy-by-finite-partitions`); the inequality for factors ({prf:ref}`thm-measure-entropy-of-factors`) and the invariance
-under isomorphisms ({prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`); the entropy of powers and inverses
+under isomorphisms modulo null sets ({prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`); the entropy of powers and inverses
 ({prf:ref}`thm-measure-entropy-of-powers` and {prf:ref}`thm-measure-entropy-of-the-inverse`); and the computation of the entropy by the
-partitions into sets of a generating algebra ({prf:ref}`thm-entropy-by-partitions-in-an-algebra`) and by partitions with small atoms
-({prf:ref}`thm-entropy-by-small-partitions`).
+partitions into sets of a generating algebra ({prf:ref}`thm-entropy-by-partitions-in-an-algebra`) and, on metric spaces, by partitions with
+small atoms ({prf:ref}`thm-entropy-by-small-partitions`).
 
 It also contains the definition of the entropy with respect to a partition ({prf:ref}`def-entropy-with-respect-to-a-partition`), a formula
-for the entropies of the iterated partitions ({prf:ref}`lem-entropy-of-iterated-partitions`), the rules for this entropy
-({prf:ref}`prop-rules-for-the-entropy-of-a-partition`), the case in which it is as large as possible
+for the entropies of the iterated partitions ({prf:ref}`lem-entropy-of-iterated-partitions`), the rules for the entropy with respect to a
+partition ({prf:ref}`prop-rules-for-the-entropy-of-a-partition`), the case in which it is as large as possible
 ({prf:ref}`prop-partitions-with-maximal-entropy-rate`), and its change with the partition ({prf:ref}`thm-entropy-and-conditional-entropy`
 and {prf:ref}`cor-continuity-of-the-entropy-of-a-partition`); the definition of the entropy of a map
-({prf:ref}`def-kolmogorov-sinai-entropy`); a lower bound by the conditional entropy given the preimages
-({prf:ref}`thm-entropy-given-the-preimages`) and what it means for maps of entropy $0$ ({prf:ref}`cor-zero-entropy-and-the-future`); the
-entropy of periodic maps ({prf:ref}`cor-measure-entropy-of-periodic-maps`); increasing sequences of $\sigma$-algebras and of partitions
-(Corollaries {prf:ref}`cor-entropy-along-increasing-sigma-algebras` and {prf:ref}`cor-entropy-along-increasing-partitions`), and one
-sequence of partitions that serves for all invariant measures ({prf:ref}`cor-one-sequence-of-partitions-for-all-measures`); a lower bound
-for maps with uniformly distributed fibres ({prf:ref}`thm-entropy-and-uniform-fibres`); and the entropy of the maps $u\mapsto ku+a$ of the
-circle ({prf:ref}`ex-entropy-of-affine-circle-maps`).
+({prf:ref}`def-kolmogorov-sinai-entropy`); the entropy of periodic maps ({prf:ref}`cor-measure-entropy-of-periodic-maps`); increasing
+sequences of $\sigma$-algebras and of partitions (Corollaries {prf:ref}`cor-entropy-along-increasing-sigma-algebras` and
+{prf:ref}`cor-entropy-along-increasing-partitions`), and one sequence of partitions that serves for all invariant measures
+({prf:ref}`cor-one-sequence-of-partitions-for-all-measures`); a lower bound by the conditional entropy given the image of a point
+({prf:ref}`thm-entropy-given-the-preimages`), what it means for maps of entropy $0$ ({prf:ref}`cor-zero-entropy-and-the-future`), and a
+lower bound for maps with uniformly distributed fibres ({prf:ref}`thm-entropy-and-uniform-fibres`); and the entropy of the maps
+$u\mapsto ku+a$ of the circle ({prf:ref}`ex-entropy-of-affine-circle-maps`).
 
 **Conventions.** The conventions are those of [](#sec-entropy-of-partitions) and
 [](#sec-factors-and-isomorphisms-of-measure-preserving-maps). In particular countable partitions are identified with measurable maps to a
 countable set, $\xi\leq\eta$ means that $\eta$ refines $\xi$, $H_\mu(\xi)$ and $H_\mu(\xi\mid\mathcal{G})$ are the entropy and the
 conditional entropy of a countable partition, $\{\xi\neq\eta\}$ is the set of the points at which the maps $\xi$ and $\eta$ differ, and all
 entropies are elements of $[0,\infty]$. Unless something else is said, $(X,\mathcal{A},\mu)$ is a probability space, and $T\colon X\to X$ is
-a measurable map that preserves $\mu$. For a $\sigma$-algebra $\mathcal{G}\subseteq\mathcal{A}$ let
+a measurable map that preserves $\mu$. It need not be bijective. For a $\sigma$-algebra $\mathcal{G}\subseteq\mathcal{A}$ let
 $T^{-1}(\mathcal{G})=\{T^{-1}(G):G\in\mathcal{G}\}$. Further, $\mathbb{N}=\{0,1,2,\dots\}$, $0\cdot\infty=0$, and logarithms are natural
 logarithms.
 
 (sec-ks-partitions)=
 ## The entropy with respect to a partition
+
+Suppose that one sees at each of the times $0,1,\dots,n-1$ only in which atom of a partition $\xi$ the moving point lies. Together, these
+observations tell in which atom of a finer partition the starting point lies.
 
 :::{prf:definition} Entropy with respect to a partition
 :label: def-entropy-with-respect-to-a-partition
@@ -62,9 +65,20 @@ Let $\xi$ be a countable partition of $X$, indexed by $I$.
    $$
 :::
 
-The atom of $\xi^T_n$ that contains $x$ tells in which atoms of $\xi$ the points $x,T(x),\dots,T^{n-1}(x)$ lie. Up to the names of the
-indices we have $\xi^T_{m+n}=\xi^T_m\vee T^{-m}\xi^T_n$, and $(\xi^T_m)^T_n$ generates the same $\sigma$-algebra as $\xi^T_{m+n-1}$ if
-$m,n\geq1$.
+Up to the names of the indices we have $\xi^T_{m+n}=\xi^T_m\vee T^{-m}\xi^T_n$, and $(\xi^T_m)^T_n$ generates the same $\sigma$-algebra as
+$\xi^T_{m+n-1}$ if $m,n\geq1$.
+
+For example, let $T(u)=2u$ on the circle $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with the Haar measure $\lambda$ for which
+$\lambda(\mathbb{T})=1$, and let $\xi$ be the partition into the images of the intervals $[0,\frac12)$ and $[\frac12,1)$. If the number
+$x\in[0,1)$ represents $u$, then the atoms that contain $u,T(u),\dots,T^{n-1}(u)$ tell the first $n$ binary digits of $x$. So $\xi^T_n$ has
+$2^n$ atoms of the measure $2^{-n}$, and $H_\lambda(\xi^T_n)=n\log2$. Hence $h_\lambda(T,\xi)=\log2$. Now let $R$ be a rotation of the
+circle, and take the same partition. The preimages of the points $0$ and $\frac12$ of the circle under the maps $R^k$ with $0\leq k<n$ are
+at most $2n$ points. An open arc between two neighbouring ones of them is contained in one atom of $\xi^R_n$, because its images under these
+maps contain neither $0$ nor $\frac12$. So $H_\lambda(\xi^R_n)\leq\log(2n)$ by {prf:ref}`thm-largest-entropy-of-a-partition`, and
+$h_\lambda(R,\xi)=0$. By {prf:ref}`ex-entropy-of-affine-circle-maps` no other partition of finite entropy gives a larger value for these
+maps.
+
+The increments of the entropies $H_\mu(\xi^T_n)$ are conditional entropies.
 
 :::{prf:lemma} Entropy of iterated partitions
 :label: lem-entropy-of-iterated-partitions
@@ -102,8 +116,7 @@ $a_0,\dots,a_{n-1}$. A sequence in $[0,\infty]$ that does not increase converges
 
 The proof shows that the numbers $\frac1nH_\mu(\xi^T_n)$ with $n\geq1$ do not increase with $n$. By {prf:ref}`cor-subadditivity-of-entropy`
 we also have $H_\mu(\xi^T_{m+n})\leq H_\mu(\xi^T_m)+H_\mu(\xi^T_n)$ for all $m,n\in\mathbb{N}$. If $H_\mu(\xi)<\infty$, this inequality
-alone gives the convergence as well, by Fekete's lemma ({prf:ref}`lem-fekete`) for the numbers $\exp H_\mu(\xi^T_n)$, but not the
-monotonicity.
+alone gives the convergence, by Fekete's lemma ({prf:ref}`lem-fekete`) for the numbers $\exp H_\mu(\xi^T_n)$, but not the monotonicity.
 
 The next theorem says that, for partitions of finite entropy, $h_\mu(T,\xi)$ is the uncertainty about the present observation if all future
 observations are known.
@@ -129,6 +142,8 @@ $\mathcal{G}$. So the sequence $(a_n)$ does not increase and converges to $H_\mu
 
 The condition $H_\mu(\xi)<\infty$ cannot be omitted. If $H_\mu(\xi)=\infty$, then $h_\mu(T,\xi)=\infty$ for every $T$, since $\xi^T_n$
 refines $\xi$ for $n\geq1$. For the identity map of $X$ we have $\mathcal{G}=\sigma(\xi)$ and hence $H_\mu(\xi\mid\mathcal{G})=0$.
+
+The rules for the entropy of partitions give rules for the entropy of $T$ with respect to them.
 
 :::{prf:proposition} Rules for the entropy with respect to a partition
 :label: prop-rules-for-the-entropy-of-a-partition
@@ -176,6 +191,9 @@ sides are $0$.
 By {prf:ref}`cor-entropy-of-independent-partitions` the equations hold for all $n$ if, for every $n\geq1$, the partitions $\xi^T_n$ and
 $T^{-n}\xi$ are independent. If $H_\mu(\xi)<\infty$, then the converse holds as well.
 
+If a partition $\eta$ leaves little uncertainty about $\xi$, then the entropy with respect to $\eta$ is not much smaller than the one with
+respect to $\xi$. This inequality is the main tool for the computation of the entropy of a map.
+
 :::{prf:theorem} Comparison of two partitions
 :label: thm-entropy-and-conditional-entropy
 
@@ -214,6 +232,9 @@ inequality is {prf:ref}`thm-entropy-and-conditional-entropy` for $(\xi,\eta)$ an
 (sec-ks-maps)=
 ## The entropy of a map
 
+The entropy with respect to a partition depends on the choice of the partition. A quantity that belongs to the map and the measure alone is
+the supremum over the partitions.
+
 :::{prf:definition} Kolmogorov–Sinai entropy
 :label: def-kolmogorov-sinai-entropy
 
@@ -226,8 +247,9 @@ $$
 where $\xi$ runs through the countable partitions of $X$ with $H_\mu(\xi)<\infty$.
 :::
 
-The condition $H_\mu(\xi)<\infty$ is necessary for a useful notion, since $h_\mu(T,\xi)=\infty$ for all other partitions. The identity map
-has the entropy $h_\mu(\mathrm{id})=0$, because $\inf_{n\geq1}\frac1nH_\mu(\xi)=0$ for the partitions $\xi$ of finite entropy. If
+Without the condition $H_\mu(\xi)<\infty$ the notion would be useless: we have $h_\mu(T,\xi)=\infty$ for every partition $\xi$ of infinite
+entropy, and such partitions exist on the interval $[0,1]$ with Lebesgue measure ({prf:ref}`ex-entropies-of-partitions`(3)). The identity
+map has the entropy $h_\mu(\mathrm{id})=0$, because $\inf_{n\geq1}\frac1nH_\mu(\xi)=0$ for the partitions $\xi$ of finite entropy. If
 $\mu(A)\in\{0,1\}$ for every $A\in\mathcal{A}$, for example if $\mu$ is a point mass, then every countable partition has the entropy $0$,
 and $h_\mu(T)=0$ for every map $T$ that preserves $\mu$.
 
@@ -245,44 +267,11 @@ $h_\mu(T,\xi)\leq h_\mu(T,\xi^{(N)})+H_\mu(\xi\mid\xi^{(N)})\leq s+H_\mu(\xi\mid
 {prf:ref}`thm-entropy-and-conditional-entropy`, and the last term tends to $0$ for $N\to\infty$. So $h_\mu(T,\xi)\leq s$.
 :::
 
-A map that is far from being injective has positive entropy. The $\sigma$-algebra $T^{-1}(\mathcal{A})$ contains the information on a point
-$x$ that is given by its image $T(x)$.
-
-:::{prf:theorem} Entropy given the image of a point
-:label: thm-entropy-given-the-preimages
-
-Let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. Then
-
-$$
-H_\mu(\xi\mid T^{-1}(\mathcal{A}))\leq h_\mu(T,\xi)\leq h_\mu(T) .
-$$
-:::
-
-:::{prf:proof}
-Let $\mathcal{G}$ be the $\sigma$-algebra of {prf:ref}`thm-entropy-and-the-future`. For $k\geq1$ and $A\in\sigma(\xi)$ we have
-$T^{-k}(A)=T^{-1}(T^{-(k-1)}(A))\in T^{-1}(\mathcal{A})$. So $\mathcal{G}\subseteq T^{-1}(\mathcal{A})$, and
-$H_\mu(\xi\mid T^{-1}(\mathcal{A}))\leq H_\mu(\xi\mid\mathcal{G})=h_\mu(T,\xi)$ by {prf:ref}`thm-conditional-entropy-decreases`.
-:::
-
-:::{prf:corollary} Entropy zero and the future
-:label: cor-zero-entropy-and-the-future
-
-1. Let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. Then $h_\mu(T,\xi)=0$ if and only if every atom of $\xi$ is equal
-   almost everywhere to a set in the $\sigma$-algebra that is generated by the sets $T^{-k}(A)$ with $k\geq1$ and $A\in\sigma(\xi)$.
-1. If $h_\mu(T)=0$, then every set in $\mathcal{A}$ is equal almost everywhere to a set in $T^{-1}(\mathcal{A})$.
-:::
-
-:::{prf:proof}
-(1) This is {prf:ref}`thm-conditional-entropy-zero` for the $\sigma$-algebra $\mathcal{G}$ of {prf:ref}`thm-entropy-and-the-future`. (2) Let
-$A\in\mathcal{A}$, and let $\xi$ be the partition with the atoms $A$ and $X\setminus A$. By {prf:ref}`thm-entropy-given-the-preimages` we
-have $H_\mu(\xi\mid T^{-1}(\mathcal{A}))=0$, and the claim follows from {prf:ref}`thm-conditional-entropy-zero`.
-:::
-
-If $X$ is a standard Borel space, then (2) says that $T$ is invertible modulo null sets: the map $T$ is a factor map from $T$ to itself, and
-by {prf:ref}`thm-factor-maps-that-are-isomorphisms` it restricts to an isomorphism modulo null sets.
-
 (sec-ks-factors-and-powers)=
 ## Factors, powers, and inverses
+
+A partition of a factor can be pulled back, and then it describes the same observations. So a factor has at most the entropy of the map, and
+isomorphic maps have the same entropy.
 
 :::{prf:theorem} Entropy of factors
 :label: thm-measure-entropy-of-factors
@@ -321,6 +310,8 @@ same entropy need not be isomorphic: all rotations of the circle have the entrop
 of them, by $\alpha$ and by $\beta\neq\pm\alpha$, are not isomorphic modulo null sets if $\alpha$ is the class of an irrational number
 ({prf:ref}`ex-isomorphic-and-nonisomorphic-maps`(5)).
 
+One step of $T^k$ consists of $k$ steps of $T$, and so it brings $k$ times as much information.
+
 :::{prf:theorem} Entropy of powers
 :label: thm-measure-entropy-of-powers
 
@@ -353,6 +344,8 @@ The map $T^p$ is equal to the identity map almost everywhere, and so the two map
 ({prf:ref}`thm-isomorphism-by-almost-inverse-maps`, where $\varphi$ and $\psi$ are the identity map). By
 {prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant` and {prf:ref}`thm-measure-entropy-of-powers` we have $p\,h_\mu(T)=h_\mu(T^p)=0$.
 :::
+
+For a bijective map it does not matter whether one observes forwards or backwards in time.
 
 :::{prf:theorem} Entropy of the inverse
 :label: thm-measure-entropy-of-the-inverse
@@ -399,13 +392,16 @@ The algebra need not be mapped into itself by $T$.
 
 Let $\mathcal{G}_1\subseteq\mathcal{G}_2\subseteq\cdots$ be $\sigma$-algebras contained in $\mathcal{A}$ such that every set in
 $\mathcal{A}$ is equal almost everywhere to a set in the $\sigma$-algebra that is generated by their union. Then $h_\mu(T)$ is the supremum
-of the numbers $h_\mu(T,\xi)$ for those finite partitions $\xi$ of $X$ whose atoms all belong to $\mathcal{G}_n$ for some $n$.
+of the numbers $h_\mu(T,\xi)$ for those finite partitions $\xi$ of $X$ for which there is an $n$ such that all atoms of $\xi$ belong to
+$\mathcal{G}_n$.
 :::
 
 :::{prf:proof}
 The union of the $\sigma$-algebras $\mathcal{G}_n$ is an algebra of sets, and finitely many of its members belong to one $\mathcal{G}_n$. So
 this is {prf:ref}`thm-entropy-by-partitions-in-an-algebra`.
 :::
+
+If the $\sigma$-algebras come from partitions, then the entropy of $T$ is a limit.
 
 :::{prf:corollary} Increasing sequences of partitions
 :label: cor-entropy-along-increasing-partitions
@@ -420,6 +416,8 @@ The sequence does not decrease by {prf:ref}`prop-rules-for-the-entropy-of-a-part
 partition $\xi$ whose atoms belong to $\sigma(\xi_n)$ satisfies $\xi\leq\xi_n$ and so $h_\mu(T,\xi)\leq h_\mu(T,\xi_n)$. Hence the claim
 follows from {prf:ref}`cor-entropy-along-increasing-sigma-algebras` for the $\sigma$-algebras $\sigma(\xi_n)$.
 :::
+
+The condition of the corollary holds for all measures at once if the partitions generate the $\sigma$-algebra itself.
 
 :::{prf:corollary} One sequence of partitions for all measures
 :label: cor-one-sequence-of-partitions-for-all-measures
@@ -471,11 +469,48 @@ Such partitions exist, and they can be chosen finite, if $X$ is totally bounded,
 $U_1,\dots,U_N$ of radius $\varepsilon$ cover $X$, and the sets $U_i\setminus(U_1\cup\dots\cup U_{i-1})$ are the atoms of a partition whose
 diameters are at most $2\varepsilon$.
 
-(sec-ks-uniform-fibres)=
-## Uniformly distributed fibres
+(sec-ks-preimages)=
+## Entropy and the preimages of a point
 
-{prf:ref}`thm-entropy-given-the-preimages` gives a lower bound for the entropy if one knows how a point is distributed when its image is
-given.
+If $T$ is not injective, then the image $T(x)$ does not determine the point $x$. What remains uncertain about $x$ is a lower bound for the
+entropy. The $\sigma$-algebra $T^{-1}(\mathcal{A})$ contains the information on $x$ that is given by $T(x)$.
+
+:::{prf:theorem} Entropy given the image of a point
+:label: thm-entropy-given-the-preimages
+
+Let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. Then
+
+$$
+H_\mu(\xi\mid T^{-1}(\mathcal{A}))\leq h_\mu(T,\xi)\leq h_\mu(T) .
+$$
+:::
+
+:::{prf:proof}
+Let $\mathcal{G}$ be the $\sigma$-algebra of {prf:ref}`thm-entropy-and-the-future`. For $k\geq1$ and $A\in\sigma(\xi)$ we have
+$T^{-k}(A)=T^{-1}(T^{-(k-1)}(A))\in T^{-1}(\mathcal{A})$. So $\mathcal{G}\subseteq T^{-1}(\mathcal{A})$, and
+$H_\mu(\xi\mid T^{-1}(\mathcal{A}))\leq H_\mu(\xi\mid\mathcal{G})=h_\mu(T,\xi)$ by {prf:ref}`thm-conditional-entropy-decreases`.
+:::
+
+If the entropy is $0$, then nothing remains uncertain: the future determines the present, and the image of a point determines the point.
+
+:::{prf:corollary} Entropy zero and the future
+:label: cor-zero-entropy-and-the-future
+
+1. Let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. Then $h_\mu(T,\xi)=0$ if and only if every atom of $\xi$ is equal
+   almost everywhere to a set in the $\sigma$-algebra that is generated by the sets $T^{-k}(A)$ with $k\geq1$ and $A\in\sigma(\xi)$.
+1. If $h_\mu(T)=0$, then every set in $\mathcal{A}$ is equal almost everywhere to a set in $T^{-1}(\mathcal{A})$.
+:::
+
+:::{prf:proof}
+(1) This is {prf:ref}`thm-conditional-entropy-zero` for the $\sigma$-algebra $\mathcal{G}$ of {prf:ref}`thm-entropy-and-the-future`. (2) Let
+$A\in\mathcal{A}$, and let $\xi$ be the partition with the atoms $A$ and $X\setminus A$. By {prf:ref}`thm-entropy-given-the-preimages` we
+have $H_\mu(\xi\mid T^{-1}(\mathcal{A}))=0$, and the claim follows from {prf:ref}`thm-conditional-entropy-zero`.
+:::
+
+If $X$ is a standard Borel space, then (2) says that $T$ is invertible modulo null sets: the map $T$ is a factor map from $T$ to itself, and
+by {prf:ref}`thm-factor-maps-that-are-isomorphisms` it restricts to an isomorphism modulo null sets.
+
+If one knows how a point is distributed when its image is given, then {prf:ref}`thm-entropy-given-the-preimages` gives an explicit bound.
 
 :::{prf:theorem} Entropy and uniform fibres
 :label: thm-entropy-and-uniform-fibres
@@ -487,10 +522,10 @@ $h_\mu(T)\geq\log m$.
 
 :::{prf:proof}
 By {prf:ref}`prop-countably-generated` there is a sequence $A_1,A_2,\dots$ of measurable sets that separates the points of $X$. Let $\xi_n$
-be the join of the partitions with the atoms $A_k$ and $X\setminus A_k$ for $1\leq k\leq n$. Let $\mu_x$ be the uniform distribution on the
-set $S$ with $m$ elements. For large $n$ the points of $S$ lie in different atoms of $\xi_n$, and then $H_{\mu_x}(\xi_n)=\log m$. So
-$H_{\mu_x}(\xi_n)\to\log m$ for almost every $x$. By Fatou's lemma, {prf:ref}`thm-conditional-entropy-as-an-integral`, and
-{prf:ref}`thm-entropy-given-the-preimages`
+be the join of the partitions with the atoms $A_k$ and $X\setminus A_k$ for $1\leq k\leq n$. Let $x$ be a point for which $\mu_x$ is the
+uniform distribution on a set $S$ with $m$ elements. For large $n$ the points of $S$ lie in different atoms of $\xi_n$, and then
+$H_{\mu_x}(\xi_n)=\log m$. So $H_{\mu_x}(\xi_n)\to\log m$ for almost every $x$. By Fatou's lemma,
+{prf:ref}`thm-conditional-entropy-as-an-integral`, and {prf:ref}`thm-entropy-given-the-preimages`
 
 $$
 \log m\leq\liminf_{n\to\infty}\int H_{\mu_x}(\xi_n)\,d\mu(x)=\liminf_{n\to\infty}H_\mu(\xi_n\mid T^{-1}(\mathcal{A}))\leq h_\mu(T) .
@@ -538,30 +573,46 @@ The topological entropy of the doubling map is $\log2$ as well ({prf:ref}`thm-en
 
 % history
 
-In 1948 Shannon considered a source of letters that is described by a Markov process with finitely many states. He proved that the mean
-entropies per letter of the blocks of $N$ letters decrease to the entropy of the source for $N\to\infty$, and so do the conditional
-entropies of a letter given the $N-1$ letters before it (Theorems 5 and 6, p. 398 of {cite}`Shannon1948`). These are the two limits of
+In 1948 Shannon considered a source of letters that is described by a Markov process with finitely many states. The mean entropies per
+letter of the blocks of $N$ letters decrease to the entropy of the source for $N\to\infty$, and so do the conditional entropies of a letter
+given the $N-1$ letters before it (Theorems 5 and 6, p. 398 of {cite}`Shannon1948`). These are the two limits of
 {prf:ref}`thm-entropy-of-a-partition-as-a-limit` and {prf:ref}`thm-entropy-and-the-future`.
 
-Kolmogorov introduced the entropy into ergodic theory in 1958 {cite:p}`Kolmogorov1958`, and the notion used now is due to an improvement
-that Sinai made in 1959 {cite:p}`Sinai1959`, as Walters writes (p. 75 of {cite}`Walters1982`). We have not seen these two papers. In a note
-of 2007 Sinai recalls that Kolmogorov first explained in a lecture an invariant that distinguishes the Bernoulli shifts with two and with
-three equally probable letters, that the published paper defined the entropy only for a class of systems that were called quasi-regular, and
-that Rokhlin found an example which shows that the entropy as defined in that paper is not an invariant; his own paper of 1959 has the
-general definition, by a supremum over finite partitions, the theorem on generating partitions, and the formula for the entropy of the
-automorphisms of the two-dimensional torus (pp. 1–3 of {cite}`Sinai2007`). Kerr and Li describe the first definition as one that needs a
-generating partition of finite entropy, and credit Sinai with the definition that has become the standard one (p. 228 of
-{cite}`KerrLi2016`).
+Kolmogorov introduced the entropy into ergodic theory in a note of 1958. Its purpose was to distinguish automorphisms of Lebesgue spaces
+with a countable Lebesgue spectrum, of which it was not known whether they are all isomorphic modulo null sets (p. 861 of
+{cite}`Kolmogorov1958`). The definition concerned automorphisms and flows that are called quasi-regular in the note. These have a
+$\sigma$-algebra that becomes larger with the time, that generates together with its images all measurable sets, and that has with all of
+its images only the null sets and their complements in common. The invariant was to be the conditional entropy of this $\sigma$-algebra at
+the time $1$ given the one at the time $0$ (§ 2, pp. 862–863 of {cite}`Kolmogorov1958`). For the shift on the sequences of independent
+trials with the probabilities $p_i$ it is $-\sum p_i\log p_i$ (§ 3, pp. 863–864 of {cite}`Kolmogorov1958`). Rokhlin noticed that the proof
+of the independence from the choice of the $\sigma$-algebra was not complete, and found an example in which the number depends on the
+choice. Kolmogorov published this example in 1959. The same note proves that two $\sigma$-algebras whose images generate all measurable sets
+give the same limit of the mean entropies if both limits are finite, so that the number remains an invariant for the shifts (pp. 754–755 of
+{cite}`Kolmogorov1959`).
 
-In 1961 Rokhlin extended the notion from automorphisms to endomorphisms of a Lebesgue space. He proved for partitions of finite entropy the
-formula by the conditional entropy given the future and the continuity in the partition, and he defined the entropy of a map as the supremum
-over these partitions, as in {prf:ref}`def-kolmogorov-sinai-entropy` (Sections 2.7 and 2.8, pp. 514–516 of {cite}`Rokhlin1961`). He also
-proved that the entropy is at least the conditional entropy of the partition into points given its preimage, and that a map with entropy $0$
-is an automorphism modulo null sets (p. 516 of {cite}`Rokhlin1961`); compare {prf:ref}`thm-entropy-given-the-preimages` and
-{prf:ref}`cor-zero-entropy-and-the-future`.
+In the same issue of the journal Sinai defined the entropy for all automorphisms of Lebesgue spaces, as the supremum over the finite
+partitions of the limits in {prf:ref}`thm-entropy-of-a-partition-as-a-limit` (p. 768 of {cite}`Sinai1959`). By the theorems of this note a
+finite partition gives the entropy of the automorphism if its images generate the $\sigma$-algebra (Theorem 1 with its corollary, pp.
+768–769 of {cite}`Sinai1959`), and the entropy of the power $T^k$ is $|k|$ times the entropy of $T$ for every integer $k$ (Theorem 3, p. 769
+of {cite}`Sinai1959`). The note also derives the formula for the entropy of the ergodic automorphisms of the two-dimensional torus (§ 3, pp.
+769–771 of {cite}`Sinai1959`).
 
-Walters treats arbitrary probability spaces and defines the entropy by finite partitions. His book has, for them, the convergence by the
-subadditivity and the monotonicity by the chain rule (Corollary 4.9.1 and Theorem 4.10, p. 88 of {cite}`Walters1982`), the rules of
+Also in 1959, Rokhlin replaced the finite partitions by the countable partitions of finite entropy and remarked that the supremum is the
+same. For automorphisms of Lebesgue spaces without atoms the note proves the formula by the conditional entropy given the past, the
+continuity in the partition, and {prf:ref}`cor-entropy-along-increasing-partitions` for sequences of partitions that generate the
+$\sigma$-algebra (Sections 3 and 4, p. 981 of {cite}`Rokhlin1959`). It lists the inequality for factors among the properties of the entropy,
+and it proves that automorphisms with pure point spectrum have the entropy $0$ (Sections 4 and 6, p. 982 of {cite}`Rokhlin1959`); the
+rotations of the circle by irrational angles are of this kind. Rokhlin's paper of 1961 extends the theory to endomorphisms, with the formula
+of {prf:ref}`thm-entropy-and-the-future` (Section 2.7, pp. 514–516 of {cite}`Rokhlin1961`). It proves that the entropy is at least the
+conditional entropy of the partition into points given its preimage, and that a map with entropy $0$ is an automorphism modulo null sets
+(Section 2.8, p. 516 of {cite}`Rokhlin1961`); compare {prf:ref}`thm-entropy-given-the-preimages` and
+{prf:ref}`cor-zero-entropy-and-the-future`. It also computes the entropy of maps of the interval of the form $x\mapsto\varphi(x)$ modulo
+$1$, under conditions of Rényi, as the integral of $\log|\varphi'|$ for the invariant measure, if this integral is finite (Section 4.4, p.
+526 of {cite}`Rokhlin1961`). The functions $\varphi(x)=rx$ with integers $r\geq2$ are the first example of such maps there (Section 4.1, p.
+523 of {cite}`Rokhlin1961`).
+
+The book of Walters treats arbitrary probability spaces and defines the entropy by finite partitions. It has, for them, the convergence by
+the subadditivity and the monotonicity by the chain rule (Corollary 4.9.1 and Theorem 4.10, p. 88 of {cite}`Walters1982`), the rules of
 {prf:ref}`prop-rules-for-the-entropy-of-a-partition` and {prf:ref}`thm-entropy-and-conditional-entropy` (Theorem 4.12, pp. 89–91 of
 {cite}`Walters1982`), the continuity in the partition (Corollary 4.12.1, p. 91 of {cite}`Walters1982`), the formula by the future with its
 consequences for the entropy $0$ (Theorem 4.14 and its corollaries, pp. 92–93 of {cite}`Walters1982`), the inequality for factors (p. 89 of
@@ -580,4 +631,7 @@ $h_\mu(T,\xi)$ is the infimum `partitionEntropyRate`, and `measureEntropy` is th
 finite entropy; every countable partition can be indexed by a subset of $\mathbb{N}$. The definitions are made for all measures and all
 maps, and the theorems assume that the map preserves a probability measure or the zero measure. The other results are in the files
 `Future.lean`, `Join.lean`, `FinitePartition.lean`, `Factor.lean`, `Iterate.lean`, `IncreasingSigmaAlgebras.lean`,
-`CountablyGenerated.lean`, `SmallPartitions.lean`, and `Predecessor.lean`. The theorem on small partitions is formalised for compact spaces.
+`CountablyGenerated.lean`, `SmallPartitions.lean`, and `Predecessor.lean`. The theorem on small partitions is formalised for compact spaces,
+and the one on partitions into sets of an algebra for the union of an increasing sequence of $\sigma$-algebras. The file
+`TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean` proves that the rotations of the circle have the entropy $0$; the entropy
+of the maps $u\mapsto ku+a$ with $k\geq2$ is not in these files.

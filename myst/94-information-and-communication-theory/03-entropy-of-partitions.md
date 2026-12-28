@@ -1,33 +1,39 @@
 (sec-entropy-of-partitions)=
 # Entropy and conditional entropy of partitions
 
-The entropy of a partition of a probability space into countably many sets measures how uncertain it is in which of the sets a random point
-lies. It is the sum of the numbers $-p\log p$, where $p$ runs through the probabilities of the sets. For example, the entropy of a partition
-into two sets of probability $\frac12$ is $\log2$, and this is the largest possible value for two sets. If one of the sets has probability
-$1$, then nothing is uncertain, and the entropy is $0$. The conditional entropy is the uncertainty that remains if one knows of every set in
-a given $\sigma$-algebra whether it contains the point. By the chain rule the entropy of two partitions together is the sum of the entropy
-of the first one and of the conditional entropy of the second one if the first one is known.
+The entropy of a partition of a probability space into countably many sets, also called its Shannon entropy, measures how uncertain it is in
+which of the sets a random point lies. It is the sum of the numbers $-p\log p$, where $p$ runs through the probabilities of the sets. A
+partition is the same as a random variable with countably many values, and its entropy is also called the entropy of this random variable.
+For example, the toss of a fair coin has the entropy $\log2$, the largest possible value for a partition into two sets. If one of the sets
+has probability $1$, then nothing is uncertain, and the entropy is $0$.
+
+The conditional entropy is the uncertainty that remains if one knows of every set in a given $\sigma$-algebra whether it contains the point.
+For a fair die the entropy of the number that is thrown is $\log6$. The entropy of its parity is $\log2$, and if the parity is known, then
+three equally probable numbers remain, with the entropy $\log3$. The equation $\log6=\log2+\log3$ is a case of the chain rule: the entropy
+of two partitions together is the sum of the entropy of the first one and of the conditional entropy of the second one given the first one.
 
 This page contains, as its main results, the formula for the conditional entropy given a partition
 ({prf:ref}`thm-conditional-entropy-given-a-partition`); the theorem that the conditional entropy does not increase if the $\sigma$-algebra
-becomes larger ({prf:ref}`thm-conditional-entropy-decreases`); the chain rule ({prf:ref}`thm-chain-rule-for-entropy`); the characterisation
-of independence ({prf:ref}`thm-entropy-and-independence`) and of the conditional entropy $0$ ({prf:ref}`thm-conditional-entropy-zero`); the
-convergence of conditional entropies along increasing and along decreasing sequences of $\sigma$-algebras
-({prf:ref}`thm-conditional-entropy-along-increasing-sigma-algebras` and {prf:ref}`thm-conditional-entropy-along-decreasing-sigma-algebras`);
-and Fano's inequality ({prf:ref}`thm-fano-inequality`).
+becomes larger ({prf:ref}`thm-conditional-entropy-decreases`); the chain rule ({prf:ref}`thm-chain-rule-for-entropy`); the theorems that,
+for a partition of finite entropy, the conditional entropy is as large as the entropy only in the case of independence
+({prf:ref}`thm-entropy-and-independence`), and that it is $0$ if and only if the $\sigma$-algebra determines the partition up to null sets
+({prf:ref}`thm-conditional-entropy-zero`); the convergence of conditional entropies along increasing sequences of $\sigma$-algebras, for
+partitions of finite entropy, and along decreasing sequences ({prf:ref}`thm-conditional-entropy-along-increasing-sigma-algebras` and
+{prf:ref}`thm-conditional-entropy-along-decreasing-sigma-algebras`); and Fano's inequality ({prf:ref}`thm-fano-inequality`).
 
 It also contains the definition of countable partitions ({prf:ref}`def-countable-partition`) and their rules
 ({prf:ref}`prop-rules-for-partitions`); the properties of the function $-t\log t$ ({prf:ref}`lem-entropy-function`); the definition of the
 entropy ({prf:ref}`def-entropy-of-a-partition`), the partitions of entropy $0$ ({prf:ref}`prop-partitions-of-entropy-zero`), the largest
-entropy of a finite partition ({prf:ref}`thm-largest-entropy-of-a-partition`), and examples ({prf:ref}`ex-entropies-of-partitions`); the
-definition of the conditional entropy ({prf:ref}`def-conditional-entropy-of-a-partition`) and its invariance under measure-preserving maps
-({prf:ref}`prop-entropy-under-measure-preserving-maps`); a lemma on conditional probabilities
-({prf:ref}`lem-conditional-probabilities-given-a-refined-sigma-algebra`); the entropy of refinements
+entropy of a finite partition ({prf:ref}`thm-largest-entropy-of-a-partition`), and partitions of finite and of infinite entropy
+({prf:ref}`ex-entropies-of-partitions`); the definition of the conditional entropy ({prf:ref}`def-conditional-entropy-of-a-partition`) and
+its invariance under measure-preserving maps ({prf:ref}`prop-entropy-under-measure-preserving-maps`); a formula for conditional
+probabilities given a further partition ({prf:ref}`lem-conditional-probabilities-given-a-refined-sigma-algebra`); the entropy of refinements
 ({prf:ref}`cor-entropy-of-refinements`), of joins ({prf:ref}`cor-subadditivity-of-entropy`), and of independent partitions
-({prf:ref}`cor-entropy-of-independent-partitions`); the approximation of partitions by finite ones ({prf:ref}`cor-truncated-partitions`) and
-by partitions into sets of a given algebra ({prf:ref}`prop-partitions-in-an-algebra`); the entropy for a mixture of two measures
-({prf:ref}`thm-entropy-of-a-mixture-of-two-measures`) and for the measures of a kernel ({prf:ref}`prop-entropy-under-a-kernel` and
-{prf:ref}`thm-conditional-entropy-as-an-integral`); and the Rokhlin distance of two partitions ({prf:ref}`def-rokhlin-distance` and
+({prf:ref}`cor-entropy-of-independent-partitions`); the approximation of partitions of finite entropy by finite ones
+({prf:ref}`cor-truncated-partitions`) and of finite partitions by partitions into sets of a given algebra
+({prf:ref}`prop-partitions-in-an-algebra`); the entropy for a mixture of two measures ({prf:ref}`thm-entropy-of-a-mixture-of-two-measures`)
+and for the measures of a kernel ({prf:ref}`prop-entropy-under-a-kernel`); the conditional entropy as a mean value over conditional measures
+({prf:ref}`thm-conditional-entropy-as-an-integral`); and the Rokhlin distance of two partitions ({prf:ref}`def-rokhlin-distance` and
 {prf:ref}`prop-rokhlin-distance`).
 
 **Conventions.** Unless something else is said, $(X,\mathcal{A},\mu)$ is a probability space, and the letters $\mathcal{G}$ and
@@ -35,10 +41,15 @@ $\mathcal{H}$ stand for $\sigma$-algebras on $X$ that are contained in $\mathcal
 $\mathcal{G}\cup\mathcal{H}$ is written $\mathcal{G}\vee\mathcal{H}$. The conditional probability of a set $A\in\mathcal{A}$ given
 $\mathcal{G}$ is the function $\mu(A\mid\mathcal{G})=\mathbb{E}(1_A\mid\mathcal{G})$
 ({prf:ref}`def-conditional-expectation-random-variable`). It is determined up to equality almost everywhere, and its values lie in $[0,1]$
-almost everywhere. Logarithms are natural logarithms, $\mathbb{N}=\{0,1,2,\dots\}$, and $0\cdot\infty=0$. Entropies are elements of
-$[0,\infty]$, and an equation between them says that both sides are equal, also if they are infinite. The function
-$\varphi\colon[0,\infty)\to\mathbb{R}$ is defined by $\varphi(0)=0$ and $\varphi(t)=-t\log t$ for $t>0$. Probability kernels are those of
-{prf:ref}`def-transition-kernel`, and regular conditional probabilities those of {prf:ref}`def-regular-conditional-distribution`.
+almost everywhere. Probability kernels are those of {prf:ref}`def-transition-kernel`, and regular conditional probabilities those of
+{prf:ref}`def-regular-conditional-distribution`. We have $\mathbb{N}=\{0,1,2,\dots\}$.
+
+Partitions are families of sets, and not classes of families modulo null sets. If a condition is only required up to null sets, this is
+said. Entropies are elements of $[0,\infty]$, with $0\cdot\infty=0$, and an equation between them says that both sides are equal, also if
+they are infinite. The function $\varphi\colon[0,\infty)\to\mathbb{R}$ is defined by $\varphi(0)=0$ and $\varphi(t)=-t\log t$ for $t>0$.
+Logarithms are natural logarithms. Another base changes all entropies by the same constant factor. In information theory the base $2$ is
+usual, with the bit as the unit, and the numbers $H_\mu(\xi)$, $H_\mu(\xi\vee\eta)$, and $H_\mu(\xi\mid\eta)$ of this page are written
+$H(\xi)$, $H(\xi,\eta)$, and $H(\xi\mid\eta)$ for random variables $\xi$ and $\eta$.
 
 (sec-ep-partitions)=
 ## Countable partitions
@@ -62,8 +73,8 @@ partition and for the map. Let $\xi=(A_i)_{i\in I}$ and $\eta=(B_j)_{j\in J}$ be
 
 The set $\sigma(\xi)$ is the $\sigma$-algebra that is generated by the atoms of $\xi$, and also the one that is generated by the map $\xi$.
 The word atom is used here in another sense than for measures: an atom of a partition may have subsets of smaller positive measure. The
-partition with the only atom $X$ is called trivial. The join of finitely many partitions is defined in the same way, and it does not depend
-on their order, except for the names of the indices.
+partition with the only atom $X$ is called *trivial*. The join of finitely many partitions is defined in the same way, and it does not
+depend on their order, except for the names of the indices.
 
 :::{prf:proposition} Rules for partitions
 :label: prop-rules-for-partitions
@@ -88,7 +99,7 @@ every $K\subseteq I$, and so $\xi\leq\eta$.
 (2) The sets $A_i\cap B_j$ belong to $\sigma(\xi)\vee\sigma(\eta)$, and so do their countable unions. Conversely
 $A_i=\bigcup_j(A_i\cap B_j)$ and $B_j=\bigcup_i(A_i\cap B_j)$ belong to $\sigma(\xi\vee\eta)$.
 
-(3) This holds because taking the preimage commutes with unions and intersections.
+(3) Taking preimages commutes with unions and intersections, and this gives all three claims.
 :::
 
 All properties of entropy on this page rest on the following properties of the function $\varphi$.
@@ -134,7 +145,7 @@ where the terms with $\mu(A_i)=0$ are $0$.
 :::
 
 The entropy depends only on the measures of the atoms. So partitions that are equal almost everywhere as maps have the same entropy, and
-atoms of measure $0$ do not matter. A logarithm to another base changes all entropies by the same constant factor.
+atoms of measure $0$ do not matter.
 
 :::{prf:proposition} Partitions of entropy zero
 :label: prop-partitions-of-entropy-zero
@@ -164,7 +175,8 @@ $$
 :::
 
 Since $\varphi$ is strictly concave, equality holds in Jensen's inequality only if all $p_k$ are equal. So $H_\mu(\xi)=\log N$ if and only
-if each of the $N$ atoms has the measure $\frac1N$.
+if each of the $N$ given atoms has the measure $\frac1N$. A partition into infinitely many sets of positive measure can have finite or
+infinite entropy.
 
 :::{prf:example} Finite and infinite entropy
 :label: ex-entropies-of-partitions
@@ -204,8 +216,8 @@ The integrand has values in $[0,\infty]$ almost everywhere, and another choice o
 set, because $I$ is countable. Integration term by term ({prf:ref}`prop-integral-of-nonnegative-functions`(2)) shows that
 $H_\mu(\xi\mid\mathcal{G})$ is also the sum of the integrals $\int\varphi(\mu(A_i\mid\mathcal{G}))\,d\mu$ over $i\in I$.
 
-If $\mathcal{G}$ comes from a partition, then the conditional entropy is the mean value of the entropies of $\xi$ for the conditional
-measures on its atoms.
+If $\mathcal{G}$ is the $\sigma$-algebra of a partition $\eta$, then no conditional expectations are needed: the conditional entropy is the
+mean value of the entropies of $\xi$ for the conditional measures on the atoms of $\eta$.
 
 :::{prf:theorem} Conditional entropy given a partition
 :label: thm-conditional-entropy-given-a-partition
@@ -233,6 +245,8 @@ $$
 
 and the left-hand side is $0$ if $\mu(A_i\cap B_j)=0$.
 :::
+
+Entropies are not changed by measure-preserving maps, if the $\sigma$-algebra is transported as well.
 
 :::{prf:proposition} Entropy under measure-preserving maps
 :label: prop-entropy-under-measure-preserving-maps
@@ -262,7 +276,7 @@ by the same proposition, and it contains the third one, since $T^{-1}(\sigma(\et
 ({prf:ref}`prop-rules-for-partitions`(3)).
 :::
 
-The more is known, the less uncertainty remains.
+The more is known, the less uncertainty remains. This follows from the concavity of $\varphi$.
 
 :::{prf:theorem} Conditional entropy decreases
 :label: thm-conditional-entropy-decreases
@@ -289,8 +303,8 @@ then the second inequality is a case of the first one.
 (sec-ep-chain-rule)=
 ## The chain rule
 
-If a partition $\xi$ becomes known in addition to $\mathcal{G}$, then the conditional probabilities are divided by the conditional
-probabilities of the atoms of $\xi$.
+The chain rule rests on a formula for conditional probabilities. If the atom of a partition $\xi$ that contains the point becomes known in
+addition to $\mathcal{G}$, then the conditional probabilities are divided by the conditional probability of this atom.
 
 :::{prf:lemma} Conditional probabilities given a further partition
 :label: lem-conditional-probabilities-given-a-refined-sigma-algebra
@@ -353,6 +367,8 @@ almost everywhere; where $p_i=0$, all terms are $0$. All these numbers are nonne
 is the first equation. The second one is the case $\mathcal{G}=\{\varnothing,X\}$, by {prf:ref}`thm-conditional-entropy-decreases`.
 :::
 
+Since conditional entropies are not negative, a finer partition has a larger entropy.
+
 :::{prf:corollary} Entropy of refinements
 :label: cor-entropy-of-refinements
 
@@ -383,12 +399,14 @@ claim follows from {prf:ref}`thm-chain-rule-for-entropy`, and the last claim is 
 :::
 
 (sec-ep-independence)=
-## Independence and the extreme values
+## The extreme values of the conditional entropy
 
-A partition $\xi$ is called independent of $\mathcal{G}$ if $\mu(A\cap G)=\mu(A)\mu(G)$ for every atom $A$ of $\xi$ and every
-$G\in\mathcal{G}$. By countable additivity this holds then for every $A\in\sigma(\xi)$, and so $\sigma(\xi)$ and $\mathcal{G}$ are
-independent in the sense of {prf:ref}`def-independence`. Two partitions $\xi$ and $\eta$ are independent if $\xi$ is independent of
-$\sigma(\eta)$.
+By {prf:ref}`thm-conditional-entropy-decreases` the conditional entropy $H_\mu(\xi\mid\mathcal{G})$ lies between $0$ and $H_\mu(\xi)$. The
+largest value occurs if $\mathcal{G}$ gives no information on $\xi$. A partition $\xi$ is called *independent* of $\mathcal{G}$ if
+$\mu(A\cap G)=\mu(A)\mu(G)$ for every atom $A$ of $\xi$ and every $G\in\mathcal{G}$. By countable additivity this holds then for every
+$A\in\sigma(\xi)$, and so $\sigma(\xi)$ and $\mathcal{G}$ are independent in the sense of {prf:ref}`def-independence`. Two partitions $\xi$
+and $\eta$ are independent if $\xi$ is independent of $\sigma(\eta)$, that is, if $\mu(A\cap B)=\mu(A)\mu(B)$ for all atoms $A$ of $\xi$ and
+$B$ of $\eta$.
 
 :::{prf:theorem} Entropy and independence
 :label: thm-entropy-and-independence
@@ -433,7 +451,7 @@ By {prf:ref}`thm-chain-rule-for-entropy` the left-hand side is $H_\mu(\eta)+H_\m
 Conversely, if the equation holds and both entropies are finite, then the chain rule gives $H_\mu(\xi\mid\eta)=H_\mu(\xi)$, and $\xi$ and
 $\eta$ are independent by {prf:ref}`thm-entropy-and-independence`.
 
-The other extreme value of the conditional entropy is $0$.
+The smallest value $0$ occurs if $\mathcal{G}$ determines $\xi$ up to null sets.
 
 :::{prf:theorem} Conditional entropy zero
 :label: thm-conditional-entropy-zero
@@ -457,6 +475,9 @@ $H_\mu(\xi\mid\eta)=0$ if $\xi\leq\eta$.
 
 (sec-ep-sequences)=
 ## Sequences of sigma-algebras
+
+The conditional entropy is continuous along monotone sequences of $\sigma$-algebras. For increasing sequences this needs a condition of
+finiteness.
 
 :::{prf:theorem} Increasing sigma-algebras
 :label: thm-conditional-entropy-along-increasing-sigma-algebras
@@ -525,7 +546,8 @@ $H_\mu(\xi\mid\xi^{(N)})\to H_\mu(\xi\mid\xi)=0$ by {prf:ref}`thm-conditional-en
 ## Partitions that are close to each other
 
 For two partitions $\xi$ and $\eta$ with the same index set we write $\{\xi\neq\eta\}$ for the set of the points $x$ with
-$\xi(x)\neq\eta(x)$. If this set is small, then $\eta$ almost determines $\xi$.
+$\xi(x)\neq\eta(x)$. If this set has small measure, then $\eta$ almost determines $\xi$, and the conditional entropy of $\xi$ given $\eta$
+is small.
 
 :::{prf:theorem} Fano's inequality
 :label: thm-fano-inequality
@@ -557,6 +579,9 @@ On $B_j\cap D$ it has at most the $N-1$ values different from $j$, and so the en
 For fixed $N$ the right-hand side tends to $0$ for $\delta\to0$. Since $\{\xi\neq\eta\}$ is symmetric in $\xi$ and $\eta$, the same bound
 holds for $H_\mu(\eta\mid\xi)$.
 
+It follows that every finite partition can be approximated by partitions whose atoms belong to a given generating algebra of sets, for
+example by partitions of a product space into finite unions of rectangles.
+
 :::{prf:proposition} Partitions into sets of an algebra
 :label: prop-partitions-in-an-algebra
 
@@ -582,6 +607,9 @@ $A_i\mathbin{\triangle}R_i$, then $x\in R_i$ if and only if $x\in A_i$, and henc
 (sec-ep-measures)=
 ## Entropy as a function of the measure
 
+For a fixed partition the entropy is a concave function of the measure, and it is nearly affine, with an error that does not depend on the
+partition.
+
 :::{prf:theorem} Entropy for a mixture of two measures
 :label: thm-entropy-of-a-mixture-of-two-measures
 
@@ -604,8 +632,9 @@ $$
 The claim is the sum of these inequalities over all atoms, because the sums of the numbers $p$ and of the numbers $q$ are $1$.
 :::
 
-For the larger mixtures that are given by a kernel, the first inequality holds in the same form. In {prf:ref}`def-composition-of-kernels`
-the mixture is written $\kappa\bullet\varrho$, and $\varrho\otimes\kappa$ is the measure of the pairs of a parameter and a point.
+The error $\varphi(t)+\varphi(1-t)$ is at most $\log2$ ({prf:ref}`ex-entropies-of-partitions`(1)). For mixtures of infinitely many measures,
+which are given by a kernel, the first inequality holds in the same form. In {prf:ref}`def-composition-of-kernels` the mixture is written
+$\kappa\bullet\varrho$, and $\varrho\otimes\kappa$ is the measure of the pairs of a parameter and a point.
 
 :::{prf:proposition} Entropy for the measures of a kernel
 :label: prop-entropy-under-a-kernel
@@ -655,6 +684,9 @@ everywhere, and this function is measurable by {prf:ref}`prop-entropy-under-a-ke
 (sec-ep-rokhlin-distance)=
 ## The Rokhlin distance
 
+Two partitions determine each other up to null sets if both conditional entropies are $0$. In general the sum of the two conditional
+entropies measures how far they are from this.
+
 :::{prf:definition} Rokhlin distance
 :label: def-rokhlin-distance
 
@@ -701,44 +733,59 @@ function.
 
 % history
 
-Shannon defined the entropy $-\sum p_i\log p_i$ of finitely many probabilities in 1948 as a measure of choice and uncertainty, and he noted
-that the same form is known as the entropy in statistical mechanics (pp. 392–394 of {cite}`Shannon1948`). He showed that it is determined,
-up to a constant factor, by three properties (Theorem 2, p. 393 of {cite}`Shannon1948`). For finitely many values he stated that it is $0$
-only in the case of certainty, that it is largest for equal probabilities, that the entropy of a joint event is at most the sum of the
-entropies, with equality only for independent events, and that the uncertainty of one event is not increased by the knowledge of another
-one. He defined the conditional entropy, and he gave the formula that is called the chain rule here (pp. 394–396 of {cite}`Shannon1948`).
-Kerr and Li write that Khinchin gave the theory a rigorous treatment (p. 228 of {cite}`KerrLi2016`). Rokhlin's bibliography of 1961 has an
-article of Khinchin of 1953 on the notion of entropy in probability theory {cite:p}`Khinchin1953` (p. 530 of {cite}`Rokhlin1961`), which we
-have not seen.
+Shannon's paper of 1948 defines the entropy $-\sum p_i\log p_i$ of finitely many probabilities as a measure of choice and uncertainty, and
+notes that the expression is known as the entropy in statistical mechanics (Section 6, pp. 392–394 of {cite}`Shannon1948`). Three properties
+determine it up to a constant factor: the continuity, the growth with the number of the cases if these are equally probable, and the rule
+for a choice that is made in two steps (Theorem 2, p. 393 of {cite}`Shannon1948`). The paper states that the entropy is $0$ only in the case
+of certainty, that it is largest for equal probabilities, and that the entropy of a joint event is at most the sum of the two entropies,
+with equality only for independent events (pp. 394–395 of {cite}`Shannon1948`). The conditional entropy is defined there as the mean value
+of the entropies of one variable for the values of the other one. The formula that is called the chain rule here follows, and with it the
+statement that the uncertainty of one variable is never increased by the knowledge of the other one (pp. 395–396 of {cite}`Shannon1948`).
 
-In 1961 Rokhlin considered the measurable partitions of a Lebesgue space, with logarithms to the base $2$. If the atoms of positive measure
-do not cover almost all of the space, then the entropy is $\infty$ by definition. His conditional entropy is given with respect to a
-measurable partition, as the integral of the entropies on its elements. He listed its properties, among them the monotonicity in both
-arguments, the convergence along increasing sequences, and the chain rule for two partitions of finite entropy (Section 1.6, pp. 504–505 of
-{cite}`Rokhlin1961`), and he showed that $H(\xi\mid\eta)+H(\eta\mid\xi)$ is a metric on the set of the partitions of finite entropy, in
-which the finite partitions are dense (Section 1.7, pp. 505–506 of {cite}`Rokhlin1961`). Cornfeld and Sinai state the chain rule, the cases
-of equality, and the convergence theorems for decreasing sequences for measurable partitions of Lebesgue spaces (pp. 37–38 of
+Kerr and Li write that Khinchin gave the theory a rigorous treatment, and refer to an article of 1956 {cite:p}`Khinchin1956` (p. 228 of
+{cite}`KerrLi2016`). For the properties of the conditional entropy of partitions of finite entropy Rokhlin referred in 1959 to this article
+and to an earlier one of 1953 {cite:p}`Khinchin1953` (p. 980 of {cite}`Rokhlin1959`). We have not seen the two articles.
+
+The conditional entropy given a $\sigma$-algebra is in the note of 1958 in which Kolmogorov introduced the entropy into ergodic theory. The
+note considers closed algebras of measurable sets of a Lebesgue space, modulo null sets, and defines the conditional entropy of one of them
+given another one as the integral of the entropies for the conditional measures. It states that the conditional entropy does not increase if
+the condition becomes finer (§ 1, pp. 861–862 of {cite}`Kolmogorov1958`). A note of Rokhlin of 1959 studies the partitions of a Lebesgue
+space without atoms into countably many sets that have finite entropy. It introduces the distance $H(\xi\mid\eta)+H(\eta\mid\xi)$, for which
+these partitions form a complete separable metric space, and states that the finite partitions are dense, and that, for an increasing
+sequence of partitions which generates the $\sigma$-algebra, the partitions that are refined by a member of the sequence are dense (Sections
+1 and 2, p. 980 of {cite}`Rokhlin1959`). Rokhlin's paper of 1961 proves for all Lebesgue spaces, with logarithms to the base $2$, that this
+is a distance and that the two sets are dense (Section 1.7, pp. 505–506 of {cite}`Rokhlin1961`). It allows arbitrary measurable partitions,
+whose entropy is $\infty$ by definition if the atoms of positive measure do not cover almost all of the space, and it lists the properties
+of the conditional entropy, among them the monotonicity in both arguments, the convergence along increasing sequences, and the chain rule
+for two partitions of finite entropy (Section 1.6, pp. 504–505 of {cite}`Rokhlin1961`). Cornfeld and Sinai state, for measurable partitions
+of Lebesgue spaces, the chain rule, the cases of equality, and the convergence along increasing and along decreasing sequences of
+conditions; only for the increasing sequences they suppose that one of the conditional entropies is finite (pp. 37–38 of
 {cite}`CornfeldSinai1989Entropy`).
 
-Walters defines the conditional entropy given a $\sigma$-algebra by the formula of {prf:ref}`def-conditional-entropy-of-a-partition`, for
-finite partitions of an arbitrary probability space (Definition 4.8, p. 84 of {cite}`Walters1982`). His book contains, for finite
-partitions, the case of equality in {prf:ref}`thm-largest-entropy-of-a-partition`, the rules for the conditional entropy given a finite
-algebra (Theorems 4.3 and 4.4, pp. 81–83 of {cite}`Walters1982`), the convergence along increasing and decreasing $\sigma$-algebras and the
-characterisations of the values $0$ and $H_\mu(\xi)$ (Theorems 4.7 and 4.8, pp. 85–86 of {cite}`Walters1982`), a lemma that says that the
-conditional entropy of two partitions with the same number of atoms is small if their atoms are close to each other (Lemma 4.15, p. 94 of
-{cite}`Walters1982`), the approximation by partitions into sets of an algebra that generates the $\sigma$-algebra (Theorem 4.16, pp. 94–95
-of {cite}`Walters1982`), and, for Borel probability measures on compact metric spaces, both inequalities of
-{prf:ref}`thm-entropy-of-a-mixture-of-two-measures` (proof of Theorem 8.1, p. 183 of {cite}`Walters1982`). This page treats countable
-partitions of arbitrary probability spaces and allows infinite entropies.
+The book of Walters defines the conditional entropy given a $\sigma$-algebra by the formula of
+{prf:ref}`def-conditional-entropy-of-a-partition`, for finite partitions of an arbitrary probability space (Definition 4.8, p. 84 of
+{cite}`Walters1982`). It contains, for finite partitions, the case of equality in {prf:ref}`thm-largest-entropy-of-a-partition` (Corollary
+4.2.1, p. 80 of {cite}`Walters1982`), the rules for the conditional entropy given a finite algebra (Theorems 4.3 and 4.4, pp. 81–83 of
+{cite}`Walters1982`), the convergence along increasing and decreasing $\sigma$-algebras and the characterisations of the values $0$ and
+$H_\mu(\xi)$ (Theorems 4.7 and 4.8, pp. 85–86 of {cite}`Walters1982`), a lemma that says that the conditional entropies of two partitions
+with the same number of atoms are small if corresponding atoms are close to each other (Lemma 4.15, p. 94 of {cite}`Walters1982`), the
+approximation by partitions into sets of an algebra that generates the $\sigma$-algebra (Theorem 4.16, pp. 94–95 of {cite}`Walters1982`),
+and, for Borel probability measures on compact metric spaces, both inequalities of {prf:ref}`thm-entropy-of-a-mixture-of-two-measures`
+(proof of Theorem 8.1, p. 183 of {cite}`Walters1982`). This page treats countable partitions of arbitrary probability spaces and allows
+infinite entropies.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, for the function $-t\log t$, and to Tau Ceti (by the Tau Ceti contributors), in the
+The formalisation links on this page point to Mathlib, for the function $-t\log t$, in
+`Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean` (by Rémy Degenne), and to Tau Ceti (by the Tau Ceti contributors), mostly in the
 directory `TauCeti/InformationTheory`. There a partition is given by a map to a countable set, called a label. The file
 `PartitionEntropy.lean` defines the entropy of a label and the conditional entropy of two labels, the latter by the double sum of
 {prf:ref}`thm-conditional-entropy-given-a-partition`, and `CondExpPartitionEntropy/Countable.lean` defines the conditional entropy given a
 $\sigma$-algebra. The values are extended nonnegative real numbers. There are also versions with real values for maps to a finite set, in
-`LabelEntropy.lean` and `CondExpPartitionEntropy.lean`. Many of these results are stated for a probability measure or the zero measure, some
-for all finite measures. Neither library has Fano's inequality or the Rokhlin distance. Where this page uses Fano's inequality, Tau Ceti
+`LabelEntropy.lean` and `CondExpPartitionEntropy.lean`. The chain rule is in `CondExpPartitionEntropy/ChainRule/Countable.lean`, the
+convergence along sequences of $\sigma$-algebras is in `CondExpPartitionEntropy/Filtration.lean` and
+`CondExpPartitionEntropy/ReverseFiltration.lean`, and the entropy for mixtures of measures is in `PartitionEntropy/Mixture.lean` and
+`PartitionEntropy/Kernel.lean`. Many of these results are stated for a probability measure or the zero measure, some for all finite
+measures. Neither library has Fano's inequality or a definition of the Rokhlin distance. Where this page uses Fano's inequality, Tau Ceti
 uses, in `PartitionEntropy/Mismatch.lean`, the entropy of the map that shows whether two labels differ, and the value of the first one if
 they do.

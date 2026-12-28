@@ -1,18 +1,20 @@
 (sec-entropy-of-products-and-mixtures)=
 # Entropy of products and mixtures
 
-The Kolmogorov–Sinai entropy of the product of two measure-preserving maps is the sum of their entropies, and as a function of the invariant
-measure the entropy is affine. More generally, if an invariant probability measure is a mixture of invariant probability measures, then its
-entropy is the mean value of their entropies, also if there are infinitely many of them. So the entropy of an invariant probability measure
-on a standard Borel space is the mean value of the entropies of its ergodic components. For example, choose a number $k\geq2$ at random,
-with the probabilities $p_k$, and then a point of the circle, and multiply its angle by $k$ again and again. This map has the entropy
-$\sum_kp_k\log k$. The sum can be infinite, although for each single $k$ the entropy is the finite number $\log k$.
+The Kolmogorov–Sinai entropy of the product of two maps that preserve probability measures is the sum of their entropies, and for a fixed
+map the entropy is an affine function of the invariant probability measure. More generally, if an invariant probability measure is a mixture
+of invariant probability measures, then its entropy is the mean value of their entropies, also if there are infinitely many of them. So the
+entropy of an invariant probability measure on a standard Borel space is the mean value of the entropies of its ergodic components. For
+example, choose a number $k\geq2$ at random, with the probabilities $p_k$, and then a point of the circle with the uniform distribution, and
+multiply its angle by $k$ again and again. This map has the entropy $\sum_kp_k\log k$. The sum can be infinite, although for each single $k$
+the entropy is the finite number $\log k$.
 
 This page contains, as its main results, the bound for the entropy of an arbitrary invariant probability measure on a product by the sum of
 the entropies of its marginals ({prf:ref}`thm-entropy-of-joinings`); the formula for the entropy of a product
 ({prf:ref}`thm-measure-entropy-of-products`); the theorem that the entropy is affine in the measure
-({prf:ref}`thm-entropy-is-affine-in-the-measure`); Jacobs' formula for mixtures of invariant measures ({prf:ref}`thm-entropy-of-mixtures`);
-and its consequence for the ergodic components ({prf:ref}`cor-entropy-of-ergodic-components`).
+({prf:ref}`thm-entropy-is-affine-in-the-measure`); Jacobs' formula for mixtures of invariant probability measures on a countably generated
+space ({prf:ref}`thm-entropy-of-mixtures`); and its consequence for the ergodic components on a standard Borel space
+({prf:ref}`cor-entropy-of-ergodic-components`).
 
 It also contains the entropy of a product with respect to a product of partitions ({prf:ref}`prop-entropy-of-product-partitions`); an
 estimate that compares the entropy of long blocks for an arbitrary probability measure with the entropy of short blocks for its orbit
@@ -29,8 +31,9 @@ are its images under $\pi_X$ and $\pi_Y$. The function $\varphi$ with $\varphi(0
 (sec-pm-products)=
 ## Products
 
-If $\xi=(A_i)_{i\in I}$ and $\eta=(B_j)_{j\in J}$ are countable partitions of $X$ and $Y$, then $\xi\times\eta$ is the partition of
-$X\times Y$ with the atoms $A_i\times B_j$. It is the join of $\pi_X^{-1}\xi$ and $\pi_Y^{-1}\eta$.
+Two maps that are observed side by side and do not influence each other bring together the sum of what each of them brings. If
+$\xi=(A_i)_{i\in I}$ and $\eta=(B_j)_{j\in J}$ are countable partitions of $X$ and $Y$, then $\xi\times\eta$ is the partition of $X\times Y$
+with the atoms $A_i\times B_j$. It is the join of $\pi_X^{-1}\xi$ and $\pi_Y^{-1}\eta$.
 
 :::{prf:proposition} Products of partitions
 :label: prop-entropy-of-product-partitions
@@ -53,7 +56,8 @@ first equation follows from {prf:ref}`cor-entropy-of-independent-partitions` and
 $n\to\infty$, since $T\times S$ preserves $\mu\otimes\nu$.
 :::
 
-The next theorem holds for every invariant probability measure on the product. The two coordinates may depend on each other.
+The next theorem holds for every invariant probability measure on the product, and not only for product measures. If the two coordinates
+depend on each other, then the entropy can be smaller than the sum.
 
 :::{prf:theorem} Entropy of an invariant measure on a product
 :label: thm-entropy-of-joinings
@@ -154,8 +158,8 @@ where the equation is item (1) of the theorem. The supremum over $\xi$ and $\eta
 
 By induction the same holds for every convex combination of finitely many invariant probability measures.
 
-The following estimate concerns a probability measure that need not be invariant. Its orbit averages are nearly invariant, and the entropy
-of a long block for the measure itself is controlled by the entropy of a short block for the orbit average.
+The following estimate concerns a probability measure that need not be invariant. The entropy of a long block for this measure is controlled
+by the entropy of a short block for its orbit average. It is useful because the averages over long orbits are nearly invariant.
 
 :::{prf:theorem} Entropy of blocks for orbit averages
 :label: thm-entropy-of-orbit-averages
@@ -312,21 +316,30 @@ sum is $\frac1c\sum_{k\geq2}\frac1{k\log k}=\infty$, by comparison with $\int_2^
 
 % history
 
-In 1962 Jacobs studied the mean entropy for the shift on the two-sided sequences over a finite alphabet. He noted that it is linear in the
-invariant probability measure, and he proved that it is the integral of the entropies of ergodic measures $m_\omega$, which are given by the
-averages along the orbit of the sequence $\omega$ (p. 34 and Satz 1, p. 40 of {cite}`Jacobs1962`). In his proof the integral is computed
-with finite partitions of the space on which the integrand is nearly constant (p. 38 of {cite}`Jacobs1962`), as in the proof of
-{prf:ref}`thm-entropy-of-mixtures`.
+Rokhlin's note of 1959 on the automorphisms of Lebesgue spaces without atoms lists properties of the entropy, without proofs. Among them are
+the formula for the direct product of two automorphisms, and the statement that the entropy is the mean value of the entropies of the
+components if a measurable partition decomposes the automorphism into components, which may be ergodic or not (Section 4, p. 982 of
+{cite}`Rokhlin1959`).
 
-Walters proves the formula for products (Theorem 4.23, pp. 99–100 of {cite}`Walters1982`). For a continuous map of a compact metrisable
-space and its invariant Borel probability measures he shows that the entropy is affine (Theorem 8.1, p. 183 of {cite}`Walters1982`) and that
-it is the integral of the entropies over the ergodic decomposition, both for a finite partition and for the map; he calls this Jacobs'
-theorem and derives it from the case of a shift (Theorem 8.4, pp. 186–187 of {cite}`Walters1982`). For Lebesgue spaces Cornfeld and Sinai
-state the formulas for products and for the partition into ergodic components without proof (p. 39 of {cite}`CornfeldSinai1989Entropy`). In
-{prf:ref}`thm-entropy-of-mixtures` neither a topology nor a standard Borel space is needed.
+For the shift on the two-sided sequences over a finite alphabet the same question came from information theory. Jacobs reports that Breiman
+showed in 1960 {cite:p}`Breiman1960` that the mean entropy is a linear and upper semicontinuous function of the invariant probability
+measure, and that Parthasarathy {cite:p}`Parthasarathy1961` proved independently that it is the mean value of the entropies of ergodic
+measures (p. 35 of {cite}`Jacobs1962`). We have not seen these two papers. In the form of Jacobs, published in 1962, the mean entropy of an
+invariant probability measure $p$ is the integral over the sequences $\omega$, with respect to $p$, of the entropies of ergodic measures
+$m_\omega$, which are given by the averages along the orbit of $\omega$ (Satz 1, p. 40 of {cite}`Jacobs1962`). The proof uses the linearity
+and the upper semicontinuity, and it computes the integral with finite partitions of the space on which the integrand is nearly constant
+(Lemma, p. 38 of {cite}`Jacobs1962`). Such partitions also occur in the proof of {prf:ref}`thm-entropy-of-mixtures`.
 
-The estimate of {prf:ref}`thm-entropy-of-orbit-averages` is a step in proofs of the variational principle. Kerr and Li use it in this way
-for continuous actions of amenable groups on compact metrisable spaces (pp. 227–228 of {cite}`KerrLi2016`).
+The book of Walters proves the formula for products on arbitrary probability spaces (Theorem 4.23, pp. 99–100 of {cite}`Walters1982`). For a
+continuous map of a compact metrisable space and its invariant Borel probability measures it shows that the entropy is affine (Theorem 8.1,
+p. 183 of {cite}`Walters1982`) and that it is the integral of the entropies over the ergodic decomposition, both for a finite partition and
+for the map; the second statement is called Jacobs' theorem there and is derived from the case of a shift (Theorem 8.4, pp. 186–187 of
+{cite}`Walters1982`). In {prf:ref}`thm-entropy-of-mixtures` neither a topology nor a standard Borel space is needed.
+
+The estimate of {prf:ref}`thm-entropy-of-orbit-averages` is a step in proofs of the variational principle. It is contained, for the measures
+that occur there, in the proof for continuous maps of compact metric spaces that Walters gives and credits to Misiurewicz (p. 187, and
+Theorem 8.6, pp. 188–190 of {cite}`Walters1982`). Kerr and Li have the corresponding step for continuous actions of amenable groups on
+compact metrisable spaces (pp. 227–228 of {cite}`KerrLi2016`).
 
 % formalisation-note
 
@@ -334,4 +347,4 @@ The formalisation links on this page point to Tau Ceti (by the Tau Ceti contribu
 `TauCeti/Dynamics/Ergodic/MeasureEntropy`. The file `Prod.lean` has the entropy of products and of invariant measures on products,
 `Mixture.lean` the affinity, `FiniteBlock.lean` the estimate for orbit averages, `KernelMixture.lean` Jacobs' formula, and
 `Decomposition.lean` the formula for the ergodic components. Jacobs' formula is formalised for standard Borel spaces, and its proof there
-uses the joint law of the parameter and the point.
+uses the joint law of the parameter and the point. {prf:ref}`ex-mixture-of-multiplications` is not in these files.
