@@ -47,7 +47,10 @@ The objects and the $1$-morphisms form the *underlying category* of $\mathcal K$
 1. In a $2$-category let $\alpha\colon f\Rightarrow f'$ and $\alpha'\colon f'\Rightarrow f''$ be $2$-morphisms between $1$-morphisms $x\to y$, and let $\beta\colon g\Rightarrow g'$ and $\beta'\colon g'\Rightarrow g''$ be $2$-morphisms between $1$-morphisms $y\to z$. Then
 
    $$
-     (\beta'\beta)*(\alpha'\alpha)=(\beta'*\alpha')(\beta*\alpha),\qquad\beta*\alpha=(\beta f')(g\alpha)=(g'\alpha)(\beta f).
+     \begin{aligned}
+     (\beta'\beta)*(\alpha'\alpha)&=(\beta'*\alpha')(\beta*\alpha),\\
+     \beta*\alpha&=(\beta f')(g\alpha)=(g'\alpha)(\beta f).
+     \end{aligned}
    $$
 
    If $\alpha$ and $\beta$ are isomorphisms, then so is $\beta*\alpha$.
@@ -167,7 +170,7 @@ A simplicial map $f\colon X\to Y$ between quasicategories is an *equivalence of 
    $$
 
    where $\delta_j\colon\Delta[1]\to\Delta[2]$ is the inclusion of the face opposite to $j$.
-1. For small categories $\mathcal C$ and $\mathcal D$ there is an isomorphism $N(\mathcal D^{\mathcal C})\cong\mathbf{Hom}(N\mathcal C,N\mathcal D)$ that sends a functor $F$ to $NF$ and a natural transformation $\alpha$ to the homotopy $h_\alpha$ of {prf:ref}`prop-natural-transformation-homotopy`(1). The rules $\mathcal C\mapsto N\mathcal C$, $F\mapsto NF$, and $\alpha\mapsto[h_\alpha]$ define a $2$-functor $\mathbf{Cat}\to\mathbf{QCat}_2$, and the functors $\mathbf{Cat}(\mathcal C,\mathcal D)\to\mathbf{QCat}_2(N\mathcal C,N\mathcal D)$ are isomorphisms.
+1. Let $\mathcal C$ and $\mathcal D$ be small categories. There is an isomorphism from $N(\mathcal D^{\mathcal C})$ to $\mathbf{Hom}(N\mathcal C,N\mathcal D)$ that sends a functor $F$ to $NF$ and a natural transformation $\alpha$ to the homotopy $h_\alpha$ of {prf:ref}`prop-natural-transformation-homotopy`(1). The rules $\mathcal C\mapsto N\mathcal C$, $F\mapsto NF$, and $\alpha\mapsto[h_\alpha]$ define a $2$-functor $\mathbf{Cat}\to\mathbf{QCat}_2$, and the functors $\mathbf{Cat}(\mathcal C,\mathcal D)\to\mathbf{QCat}_2(N\mathcal C,N\mathcal D)$ are isomorphisms.
 1. The rules $X\mapsto hX$ and $f\mapsto hf$ and the rule that sends the class of a homotopy $h$ from $f$ to $g$ to the natural transformation $hf\Rightarrow hg$ with the components $[h(s_0x,\mathrm{id}_{[1]})]$, for $x\in X_0$, define a $2$-functor $\mathbf{QCat}_2\to\mathbf{Cat}$.
 
 :::
