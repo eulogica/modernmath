@@ -420,7 +420,8 @@ a hyperbolic matrix $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$.
 A hyperbolic toral automorphism is ergodic for the Haar measure ({prf:ref}`thm-ergodic-toral-endomorphisms`). For $d\leq1$ the only one is
 the map of the torus with one point. For $d=2$ the hyperbolic toral automorphisms are the ergodic ones
 ({prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`), and for $d=4$ there are ergodic toral automorphisms that are not hyperbolic
-({prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`).
+({prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`). For $d\geq1$ the hyperbolic toral automorphisms are the toral automorphisms that
+are Anosov diffeomorphisms ({prf:ref}`thm-hyperbolic-toral-automorphisms-are-anosov`).
 
 :::{prf:theorem} Expanding toral endomorphisms
 :label: thm-expanding-toral-endomorphisms

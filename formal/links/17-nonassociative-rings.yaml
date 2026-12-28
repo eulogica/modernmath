@@ -801,12 +801,16 @@ prop:root-pairings-root-systems:
     checked: 2026-12-25
 
 thm:two-roots:
-  - decl: [RootPairing.coxeterWeightIn_mem_set_of_isCrystallographic, RootPairing.linearIndependent_iff_coxeterWeightIn_ne_four, RootPairing.pairingIn_pairingIn_mem_set_of_isCrystallographic, RootPairing.pairing_eq_zero_iff, RootPairing.zero_lt_pairingIn_iff', RootPairing.InvariantForm.pairing_mul_eq_pairing_mul_swap]
+  - decl: [RootPairing.coxeterWeightIn_mem_set_of_isCrystallographic, RootPairing.linearIndependent_iff_coxeterWeightIn_ne_four, RootPairing.pairingIn_pairingIn_mem_set_of_isCrystallographic, RootPairing.pairing_eq_zero_iff, RootPairing.zero_lt_pairingIn_iff', RootPairing.InvariantForm.two_mul_apply_root_root, RootPairing.InvariantForm.pairing_mul_eq_pairing_mul_swap, RootPairing.four_smul_rootForm_sq_eq_coxeterWeight_smul]
     match: partial
     note: >-
-      Part (1), with the list of all pairs, also for proportional roots, and the quotient of the
-      lengths in part (3). The angles are not stated.
-    checked: 2026-12-25
+      Part (1), with the list of all pairs, also for proportional roots. For part (3), let
+      B be an invariant form, and let a and b be the integers of the page. The two
+      declarations on invariant forms are 2B(α, β) = a · B(β, β) and b · B(α, α) = a ·
+      B(β, β). They give the sign of cos θ, the equation 4 cos² θ = ab, and the quotient
+      of the lengths. The last declaration is 4 · B(α, β)² = ab · B(α, α) · B(β, β) for
+      the canonical form B. The values of the angle θ are not stated.
+    checked: 2026-12-27
   - decl: [Module.orderOf_reflection_mul_reflection_eq_two, Module.orderOf_reflection_mul_reflection_eq_three, Module.orderOf_reflection_mul_reflection_eq_four, Module.orderOf_reflection_mul_reflection_eq_six]
     source: tauceti
     match: partial
@@ -1077,13 +1081,26 @@ thm:root-lengths:
     checked: 2026-12-25
 
 ex:rank-two-root-systems:
-  - decl: [TauCeti.hasCartanType_of_card_support_eq_two, TauCeti.card_weylGroup_of_hasCartanType_A_two, TauCeti.card_weylGroup_of_hasCartanType_B_two, TauCeti.card_weylGroup_of_hasCartanType_G2, TauCeti.nonempty_dihedralGroup_mulEquiv_weylGroup, TauCeti.DynkinType.g2SimplyConnectedRootDatum, TauCeti.DynkinType.g2SimplyConnectedBase]
+  - decl: [RootPairing.EmbeddedG2, RootPairing.EmbeddedG2.pairingIn_short_long, RootPairing.EmbeddedG2.allRoots_eq_map_allCoeffs, RootPairing.EmbeddedG2.mem_allRoots, RootPairing.EmbeddedG2.card_index_eq_twelve, RootPairing.EmbeddedG2.span_eq_top, RootPairing.IsG2.card_base_support_eq_two]
+    match: partial
+    note: >-
+      The root system G₂ without its existence. Let α₁ be the short and α₂ the long one of
+      two roots with ⟨α₂, α₁^∨⟩ = −3 in an irreducible reduced finite root pairing. Then
+      ⟨α₁, α₂^∨⟩ = −1, the two roots span the module, and the twelve roots are the six
+      combinations of α₁ and α₂ on the page and their negatives. Every base has two
+      elements. That α₁ and α₂ form a base is not stated. The other cases are not in this
+      file.
+    checked: 2026-12-27
+  - decl: [TauCeti.hasCartanType_of_card_support_eq_two, TauCeti.hasCartanType_G2_iff_isG2, TauCeti.card_weylGroup_of_hasCartanType_A_two, TauCeti.card_weylGroup_of_hasCartanType_B_two, TauCeti.card_weylGroup_of_hasCartanType_G2, TauCeti.nonempty_dihedralGroup_mulEquiv_weylGroup, TauCeti.DynkinType.g2SimplyConnectedRootDatum, TauCeti.DynkinType.g2SimplyConnectedBase]
     source: tauceti
     match: partial
     note: >-
-      The three irreducible cases with their Weyl groups, and a root datum of type G₂ over ℤ. The
-      case A₁ × A₁ is contained in the declaration on dihedral groups only.
-    checked: 2026-12-25
+      The three irreducible cases with their Weyl groups, and a root datum of type G₂ over
+      ℤ. By the second declaration, a base of an irreducible reduced root pairing has the
+      Cartan matrix of G₂ if and only if there are two roots with ⟨β, α^∨⟩ = −3, the
+      condition used in Mathlib. The case A₁ × A₁ is contained in the declaration on
+      dihedral groups only.
+    checked: 2026-12-27
 
 ex:classical-cartan-matrices:
   - decl: [CartanMatrix.A, CartanMatrix.B, CartanMatrix.C, CartanMatrix.D, CartanMatrix.B_transpose, CartanMatrix.B_two, CartanMatrix.C_two, CartanMatrix.D_two, CartanMatrix.D_three', Matrix.IsFiniteCartan.toRootPairing, Matrix.IsFiniteCartan.rootPairingBase, Matrix.IsFiniteCartan.rootPairingBase_cartanMatrix_eq]
@@ -1104,3 +1121,133 @@ ex:classical-cartan-matrices:
       isomorphic if and only if they have the same type; so B_n and C_n are not isomorphic for n ≥
       3. The numbers of the short and long roots, and the type BC, are not covered.
     checked: 2026-12-25
+
+lem:root-strings-two-simple-roots:
+  - decl: [RootPairing.chainBotCoeff_mul_chainTopCoeff, RootPairing.Base.root_sub_root_mem_of_mem_of_mem, RootPairing.Base.root_add_root_mem_of_mem_of_mem, RootPairing.Base.root_sub_mem_iff_root_add_mem]
+    match: partial
+    note: >-
+      Item (1) in Mathlib assumes that one of the two vectors is a root and gives
+      the other one. Item (2) is chainBotCoeff_mul_chainTopCoeff, for reduced
+      irreducible crystallographic root pairings, with the assumption that all four
+      vectors are roots. The page treats all reduced root systems and assumes only
+      that δ and δ + α - β are roots.
+    checked: 2026-12-27
+
+def:geck-lie-algebra:
+  - decl: [RootPairing.GeckConstruction.h, RootPairing.GeckConstruction.e, RootPairing.GeckConstruction.f, RootPairing.GeckConstruction.ω, RootPairing.GeckConstruction.lieAlgebra]
+    match: definition
+    note: >-
+      The matrices are indexed by the sum of the support of the base and the index
+      type of the roots. The Cartan matrix has the convention of the page. The
+      coefficients are chainBotCoeff + 1 for q_i(β) + 1 and chainTopCoeff + 1 for
+      p_i(β) + 1. The entries lie in a commutative domain of characteristic 0, and the
+      root system need not be reduced in the definition.
+    checked: 2026-12-27
+
+prop:geck-relations:
+  - decl: [RootPairing.GeckConstruction.ω_mul_ω, RootPairing.GeckConstruction.ω_mul_h, RootPairing.GeckConstruction.ω_mul_e, RootPairing.GeckConstruction.ω_mul_f, RootPairing.GeckConstruction.ωConj, RootPairing.GeckConstruction.ωConj_mem_of_mem, RootPairing.GeckConstruction.lie_h_h, RootPairing.GeckConstruction.lie_h_e, RootPairing.GeckConstruction.lie_h_f, RootPairing.GeckConstruction.lie_e_f_same, RootPairing.GeckConstruction.lie_e_f_ne, RootPairing.GeckConstruction.isSl2Triple, RootPairing.GeckConstruction.isNilpotent_e, RootPairing.GeckConstruction.isNilpotent_f]
+    match: partial
+    note: >-
+      The relation [e_i, f_j] = 0 for i ≠ j (lie_e_f_ne) is proved for reduced
+      irreducible root pairings, the relation [e_i, f_i] = h_i and the nilpotency of
+      e_i and f_i for reduced ones, and the relations with h_j and with ω without this
+      assumption, over commutative domains of characteristic 0. That e_i and f_i are
+      nilpotent is proved without the exponent 4. ωConj is the automorphism x ↦ ωxω of
+      the matrices, and it maps the Lie algebra to itself (ωConj_mem_of_mem).
+    checked: 2026-12-27
+  - decl: [TauCeti.geckChevalleyInvolution, TauCeti.geckChevalleyInvolution_h, TauCeti.geckChevalleyInvolution_e, TauCeti.geckChevalleyInvolution_f]
+    source: tauceti
+    match: related
+    note: >-
+      The automorphism of the Lie algebra with h_i ↦ -h_i, e_i ↦ -f_i, and f_i ↦ -e_i.
+      Item (1) gives the automorphism x ↦ ωxω, which has the same values without the
+      signs of e_i and f_i.
+    checked: 2026-12-27
+
+prop:geck-module:
+  - decl: [RootPairing.GeckConstruction.trace_toEnd_eq_zero, RootPairing.GeckConstruction.instIsIrreducible]
+    match: partial
+    note: >-
+      The trace, and the irreducibility of the module for a non-empty irreducible
+      reduced root system over a field of characteristic 0. The decomposition for a
+      root system with several components, and the converse, are not stated.
+    checked: 2026-12-27
+
+def:lie-cartan-subalgebra:
+  - decl: [LieSubalgebra.IsCartanSubalgebra, LieAlgebra.rootSpace, LieSubalgebra.root]
+    match: definition
+    note: >-
+      rootSpace H χ is the generalised weight space of χ for a nilpotent subalgebra H,
+      which is equal to L_λ of the page if the maps ad h are diagonalisable.
+      LieSubalgebra.root is the finite set of the weights different from 0.
+    checked: 2026-12-27
+
+thm:lie-algebra-cartan-matrix-relations:
+  - decl: [LieAlgebra.Basis, LieAlgebra.Basis.iSup_cartan_borelLower_borelUpper_eq_top, LieAlgebra.Basis.borelUpper_le_biSup, LieAlgebra.Basis.iSupIndep_rootSpace, LieAlgebra.Basis.cartan_eq, LieAlgebra.Basis.isCartanSubalgebra, LieAlgebra.Basis.coroot_eq_h', LieAlgebra.Basis.cartanMatrix_base_eq, LieAlgebra.Basis.equivOfReindex]
+    match: partial
+    note: >-
+      LieAlgebra.Basis is the structure of generators with the relations of the
+      theorem, for any integral matrix A that is non-degenerate, and with the linear
+      independence of the h_i as a part of the structure. Proved are the decomposition
+      of L, L_0 = H, and that H is a Cartan subalgebra. That A is the Cartan matrix of
+      the root system of L, and that the h_i are the simple coroots, are proved under
+      the assumption that the Killing form is non-degenerate and the action of H is
+      triangularisable. The isomorphism of item (5) is proved for simple Lie algebras.
+      Semisimplicity is not derived from the relations.
+    checked: 2026-12-27
+  - decl: [LieAlgebra.Basis.lieEquivOfCartanMatrixEq, LieAlgebra.Basis.lieEquivOfCartanMatrixEq_h, LieAlgebra.Basis.lieEquivOfCartanMatrixEq_e, LieAlgebra.Basis.lieEquivOfCartanMatrixEq_f, LieAlgebra.Basis.serreLiftEquiv, LieAlgebra.Basis.isTriangularizable, LieAlgebra.Basis.finrank_cartan]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of item (5), for two Lie algebras of finite dimension with a
+      non-degenerate Killing form over a field of characteristic 0 that have a
+      LieAlgebra.Basis with the same index type and the same matrix. It has the values
+      of the page on h_i, e_i, and f_i. That the Killing form is non-degenerate is
+      assumed and not derived from the relations, and the uniqueness of the isomorphism
+      is not stated. The proof uses the presentation of Serre (serreLiftEquiv). In
+      addition the action of H is triangularisable, which Mathlib assumes in the results
+      on the root system of L, and the dimension of H is the number of the elements h_i.
+    checked: 2026-12-27
+
+thm:lie-algebra-of-root-system:
+  - decl: [RootPairing.GeckConstruction.basis, RootPairing.GeckConstruction.instHasTrivialRadical, RootPairing.GeckConstruction.equivRootSystem, RootPairing.GeckConstruction.equivLieAlgebra]
+    match: partial
+    note: >-
+      For reduced irreducible root systems. basis holds over every field of
+      characteristic 0. The vanishing of the radical and the isomorphism of Φ with the
+      root system of the Lie algebra are proved over algebraically closed fields. In
+      addition equivLieAlgebra says that every simple Lie algebra of finite dimension
+      over such a field arises from its root system. That the Lie algebra is simple and
+      that H is a Cartan subalgebra are unnamed instances in the file Basis.lean. Item
+      (2), the isomorphism of M with the adjoint module, was not found.
+    checked: 2026-12-27
+  - decl: [TauCeti.DynkinType.lieAlgebra, TauCeti.DynkinType.instIsKillingLieAlgebra, TauCeti.DynkinType.instIsKillingLieAlgebraBaseChange, TauCeti.DynkinType.rationalRootSystemEquiv, TauCeti.DynkinType.finrank_lieAlgebra]
+    source: tauceti
+    match: partial
+    note: >-
+      For the root systems of the Dynkin types over the field of rational numbers, which
+      is not algebraically closed: the Killing form is non-degenerate, the root system of
+      the Lie algebra is the given one, and the dimension is the rank plus the number of
+      roots. The Killing form is non-degenerate also over every commutative domain that
+      contains the rational numbers. Item (2) was not found.
+    checked: 2026-12-27
+
+cor:geck-independence:
+  - decl: [RootPairing.Equiv.geckLieEquivOfEquiv, RootPairing.Equiv.geckLieEquivOfEquiv_h, RootPairing.Equiv.geckLieEquivOfEquiv_e, RootPairing.Equiv.geckLieEquivOfEquiv_f]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for equivalences of crystallographic root pairings over a commutative
+      domain of characteristic 0 that map the base to the base. The isomorphism is given
+      by the permutation of the coordinates, as on the page. Item (2), for arbitrary
+      bases, is not stated.
+    checked: 2026-12-27
+
+ex:geck-type-a:
+  - decl: [TauCeti.SlStd.pinnedLieEquiv, TauCeti.SlStd.pinnedLieEquiv_lieBasis_h, TauCeti.SlStd.pinnedLieEquiv_lieBasis_e, TauCeti.SlStd.pinnedLieEquiv_lieBasis_f]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of item (2) over the field of rational numbers, with the same values
+      on the generators. Items (1) and (3) are not stated.
+    checked: 2026-12-27

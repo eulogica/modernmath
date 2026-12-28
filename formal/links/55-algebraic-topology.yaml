@@ -1195,3 +1195,974 @@ thm:simplicial-skeletal-attachment:
       For a monomorphism the second declaration assembles these squares into a relative
       cell complex with the boundary inclusions as its basic cells.
     checked: 2026-12-26
+
+# Batch 1 of the import of algebraic topology from Mathlib (issue 577): simplicial sets,
+# nerves, and geometric realisation.
+
+prop:simplicial-yoneda:
+  - decl: [SSet.yonedaEquiv, SSet.yonedaEquiv_symm_naturality_left, SSet.stdSimplex, SSet.stdSimplex.fullyFaithful]
+    match: same
+    note: >-
+      Simplicial sets are functors on the opposite of the simplex category with values in the types of
+      a fixed universe, and the first declaration is the Yoneda lemma for them. The last one says that
+      the functor that sends [n] to Δ[n] is fully faithful.
+    checked: 2026-12-27
+
+prop:simplicial-limits-colimits:
+  - decl: [CategoryTheory.NatTrans.mono_iff_mono_app, CategoryTheory.NatTrans.epi_iff_epi_app, CategoryTheory.NatTrans.isIso_iff_isIso_app]
+    match: partial
+    note: >-
+      Part (2), for functors with values in any category that has the pullbacks or pushouts in question. The
+      limits and colimits of simplicial sets and part (3) are instances without names in Mathlib.
+    checked: 2026-12-27
+
+def:simplex-face:
+  - decl: [SSet.stdSimplex.face, SSet.stdSimplex.mem_face_iff]
+    match: definition
+    note: >-
+      The set S is a finite set of elements of Fin (n + 1). The k-th facet is the face of the complement
+      of k.
+    checked: 2026-12-27
+
+prop:simplex-faces:
+  - decl: [SSet.stdSimplex.face_inter_face, SSet.stdSimplex.face_le_face_iff]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-27
+  - decl: [SSet.stdSimplex.face_eq_ofSimplex, SSet.stdSimplex.isoOfRepresentableBy, SSet.stdSimplex.faceSingletonComplIso]
+    match: partial
+    note: >-
+      Part (2). The first declaration takes an order isomorphism from Fin (m + 1) to S. The last one is the
+      isomorphism for the facets.
+    checked: 2026-12-27
+  - decl: "SSet.stdSimplex.nonDegenerateEquiv'_symm_mem_iff_face_le"
+    match: partial
+    note: >-
+      The first claim of part (3) for nondegenerate simplices, which correspond to their sets of vertices. For
+      arbitrary simplices it is not stated in Mathlib.
+    checked: 2026-12-27
+
+prop:boundary-union-of-facets:
+  - decl: [SSet.boundary_eq_iSup, SSet.stdSimplex.le_boundary_iff, SSet.horn_eq_iSup, SSet.subcomplex_le_horn_iff]
+    match: same
+    note: >-
+      The declarations correspond to the statement on the boundary in part (1), to part (2), to the statement on horns in part (1), and to
+      part (3). Mathlib defines the horn for n = 0 as well. The last declaration is stated for Δ[n + 1].
+    checked: 2026-12-27
+
+def:opposite-simplicial-set:
+  - decl: [SSet.opFunctor, SSet.opObjEquiv]
+    match: definition
+    note: >-
+      The opposite is the composition with the functor that reverses the finite ordinals. The second declaration
+      identifies the simplices of the opposite with those of X.
+    checked: 2026-12-27
+
+prop:opposite-standard-simplices:
+  - decl: [SSet.opFunctorCompOpFunctorIso, SSet.op_δ, SSet.op_σ, SSet.stdSimplex.opIso, SSet.op_boundary, SSet.op_horn]
+    match: same
+    note: >-
+      The first three declarations are part (1), with an isomorphism in place of the equality. The index n − i is Fin.rev i. The others are part (2),
+      with an isomorphism from the opposite to Δ[n]. The last two say that its inverse pulls the opposites of the boundary and
+      of the i-th horn back to the boundary and to the (n − i)-th horn.
+    checked: 2026-12-27
+
+prop:simplicial-union-colimit:
+  - decl: [SSet.Subcomplex.BicartSq.isPushout, SSet.Subcomplex.MulticoequalizerDiagram.isColimit, "SSet.Subcomplex.MulticoequalizerDiagram.isColimit'"]
+    match: same
+    note: >-
+      The first declaration is part (1). The other two are part (2), as the statement that the union is a multicoequaliser, for an
+      arbitrary and for a linearly ordered index set.
+    checked: 2026-12-27
+
+thm:boundary-horn-maps:
+  - decl: [SSet.boundary.hom_ext]
+    match: partial
+    note: >-
+      Part (1), only the uniqueness. The existence is not stated for boundaries at the commit used here.
+    checked: 2026-12-27
+  - decl: ["SSet.horn.hom_ext'", SSet.horn.IsCompatible, SSet.horn.isCompatible_iff, SSet.horn.IsCompatible.exists_desc]
+    match: partial
+    note: >-
+      Part (2), for the horns in Δ[n + 1]. The families consist of simplicial maps Δ[n] → X instead of
+      n-simplices of X.
+    checked: 2026-12-27
+
+prop:simplicial-set-colimit-of-simplices:
+  - decl: [CategoryTheory.Presheaf.colimitOfRepresentable]
+    match: partial
+    note: >-
+      Part (1) for presheaves on any small category. The diagram is indexed by the opposite of the category of
+      elements, which for a simplicial set is the category of simplices.
+    checked: 2026-12-27
+  - decl: [SSet.isColimitCoconeN]
+    match: partial
+    note: >-
+      Part (2). The type SSet.N of the nondegenerate simplices of all dimensions carries the partial order of the
+      statement.
+    checked: 2026-12-27
+
+def:simplicial-dimension:
+  - decl: [SSet.HasDimensionLT, SSet.HasDimensionLE]
+    match: definition
+    note: >-
+      The first class says that the dimension is less than a natural number d, so d = 0 describes the empty simplicial
+      set. The dimension itself is not defined as a number.
+    checked: 2026-12-27
+
+prop:simplicial-dimension:
+  - decl: [SSet.stdSimplex.not_hasDimensionLT, SSet.stdSimplex.subcomplex_hasDimensionLT_of_neq_top]
+    match: partial
+    note: >-
+      Part (2). The statement that Δ[n] has dimension at most n is an instance without a name.
+    checked: 2026-12-27
+  - decl: [SSet.hasDimensionLT_of_mono, SSet.hasDimensionLT_of_epi]
+    match: partial
+    note: >-
+      Part (3).
+    checked: 2026-12-27
+  - decl: [SSet.hasDimensionLT_of_isColimit, SSet.hasDimensionLT_iSup_iff]
+    match: partial
+    note: >-
+      Part (4). Part (1), on skeletons, is not stated in Mathlib.
+    checked: 2026-12-27
+
+def:finite-simplicial-set:
+  - decl: [SSet.Finite]
+    match: definition
+    note: >-
+      The class says that the type of all nondegenerate simplices is finite.
+    checked: 2026-12-27
+
+prop:finite-simplicial-sets:
+  - decl: [SSet.finite_of_hasDimensionLT, SSet.hasDimensionLT_of_finite]
+    match: partial
+    note: >-
+      The equivalence of (1) and (2). In the first declaration only the sets of nondegenerate simplices are
+      assumed to be finite.
+    checked: 2026-12-27
+  - decl: [SSet.Finite.exists_epi_from_isCardinalPresentable, SSet.finite_of_mono, SSet.finite_of_epi, SSet.finite_iSup_iff, SSet.finite_of_isColimit]
+    match: partial
+    note: >-
+      The statements after the list, and a form of the implication from (1) to (3). It gives an epimorphism from
+      some finite and finitely presentable simplicial set. The proof takes a coproduct of standard simplices.
+    checked: 2026-12-27
+
+prop:nondegenerate-product-simplices:
+  - decl: [SSet.prodStdSimplex.objEquiv, SSet.prodStdSimplex.nonDegenerate_iff_injective_objEquiv, SSet.prodStdSimplex.nonDegenerate_iff_strictMono_objEquiv, SSet.prodStdSimplex.ofSimplex_le_ofSimplex_iff]
+    match: partial
+    note: >-
+      Part (1) and the first statement of part (2).
+    checked: 2026-12-27
+  - decl: [SSet.prodStdSimplex.nonDegenerate_max_dim_iff, SSet.prodStdSimplex.exists_nonDegenerate_max_dim]
+    match: partial
+    note: >-
+      Part (3). In the second declaration the given simplex is nondegenerate. The bound p + q for the dimension is an
+      instance without a name.
+    checked: 2026-12-27
+
+prop:simplicial-product-dimension:
+  - decl: [SSet.hasDimensionLT_prod, SSet.hasDimensionLE_prod]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-27
+  - decl: [SSet.finite_of_isPullback]
+    match: partial
+    note: >-
+      Part (2), for fibre products. The statement for products is an instance without a name.
+    checked: 2026-12-27
+
+thm:prism-filtration:
+  - decl: [SSet.prodStdSimplex₁.nonDegenerateEquiv, SSet.prodStdSimplex₁.filtration, SSet.prodStdSimplex₁.filtration_zero, SSet.prodStdSimplex₁.filtration_monotone, SSet.prodStdSimplex₁.filtration_last, SSet.prodStdSimplex₁.δ_succ_nonDegenerateEquiv, SSet.prodStdSimplex₁.δ_castSucc_nonDegenerateEquiv, SSet.prodStdSimplex₁.filtration.bicartSq, SSet.prodStdSimplex₁.filtration.isPushout]
+    match: same
+    note: >-
+      The first declaration is part (1). The nondegenerate simplices of the top dimension are indexed by Fin (p + 1). The next four are
+      part (2), and the last four are part (3). The bicartesian square contains the statement on the intersection.
+    checked: 2026-12-27
+
+def:simplicial-function-complex:
+  - decl: [CategoryTheory.Functor.functorHom, CategoryTheory.FunctorToTypes.rightAdj]
+    match: definition
+    note: >-
+      The construction for functors from any category to types. An n-simplex is a compatible family of maps that
+      are indexed by the simplices of Δ[n], which is the same as a simplicial map X × Δ[n] → Y.
+    checked: 2026-12-27
+
+thm:simplicial-exponential-law:
+  - decl: [CategoryTheory.FunctorToTypes.functorHomEquiv, CategoryTheory.FunctorToTypes.adj]
+    match: general
+    note: >-
+      The adjunction for functors from any category to types. The isomorphism of function complexes at the end of
+      the theorem is a general consequence in Mathlib, because simplicial sets form a closed monoidal category.
+    checked: 2026-12-27
+
+thm:finite-simplicial-sets-compact:
+  - decl: [SSet.Finite.exists_epi_from_isCardinalPresentable]
+    match: partial
+    note: >-
+      A step of the proof that a finite simplicial set is finitely presentable. The conclusion itself, which is the
+      implication from left to right, is an instance without a name in the same file. The converse is not stated in Mathlib.
+    checked: 2026-12-27
+
+def:nerve-category:
+  - decl: [CategoryTheory.nerve, CategoryTheory.nerveMap, CategoryTheory.nerveFunctor]
+    match: definition
+    note: >-
+      The n-simplices are the functors from Fin (n + 1) to the category, which Mathlib calls composable arrows. The
+      objects and the morphisms may belong to different universes.
+    checked: 2026-12-27
+
+prop:nerve-faces-degeneracies:
+  - decl: [CategoryTheory.nerveEquiv, CategoryTheory.nerve.homEquiv, CategoryTheory.nerve.σ₀_mk₀_eq]
+    match: partial
+    note: >-
+      Part (1), as bijections of the vertices with the objects and of the edges with the morphisms.
+    checked: 2026-12-27
+  - decl: [CategoryTheory.nerve.δ_obj, CategoryTheory.nerve.σ_obj, CategoryTheory.nerve.δ₂_mk₂_eq, CategoryTheory.nerve.δ₀_mk₂_eq, CategoryTheory.nerve.δ₁_mk₂_eq]
+    match: partial
+    note: >-
+      Part (2). The first two declarations describe the objects of faces and degeneracies. The others give the
+      faces in full for n = 2.
+    checked: 2026-12-27
+  - decl: [CategoryTheory.nerve.nonempty_compStruct_iff]
+    match: partial
+    note: >-
+      The existence in part (3). Parts (4) and (5) are not stated in Mathlib for general categories.
+    checked: 2026-12-27
+
+prop:nerve-preorders:
+  - decl: [PartialOrder.mem_nerve_nonDegenerate_iff_strictMono, PartialOrder.mem_nerve_nonDegenerate_iff_injective]
+    match: partial
+    note: >-
+      The criterion in part (1).
+    checked: 2026-12-27
+  - decl: [CategoryTheory.Codiscrete.equivFun]
+    match: partial
+    note: >-
+      Part (2). The category Codiscrete X has exactly one morphism between any two objects.
+    checked: 2026-12-27
+  - decl: [SSet.stdSimplex.isoNerve, SSet.prodStdSimplex.isoNerve]
+    match: partial
+    note: >-
+      Part (4). Part (3) is not stated in Mathlib.
+    checked: 2026-12-27
+
+def:simplicial-spine:
+  - decl: [SSet.Path, SSet.spine, SSet.IsStrictSegal]
+    match: definition
+    note: >-
+      Paths, the path of a simplex, and the Segal condition. A path contains its vertices as well as its edges, so
+      it is defined for n = 0. The Segal condition is stated for all n, and it holds automatically for n ≤ 1. The spine as a simplicial subset is not
+      defined.
+    checked: 2026-12-27
+
+thm:nerve-segal-condition:
+  - decl: [CategoryTheory.Nerve.strictSegal, SSet.StrictSegal.spineEquiv]
+    match: partial
+    note: >-
+      Part (1). The construction of a category from a simplicial set with the Segal condition is not in Mathlib at the
+      commit used here.
+    checked: 2026-12-27
+
+prop:maps-to-nerve:
+  - decl: [SSet.Truncated.liftOfStrictSegal, SSet.OneTruncation₂.nerve_hom_ext]
+    match: partial
+    note: >-
+      The existence and the uniqueness for simplicial sets that are truncated in dimension 2. The first
+      declaration takes any truncated simplicial set with the Segal condition as the target. The passage to simplicial sets
+      rests on Theorem~\ref{thm:segal-coskeletal}.
+    checked: 2026-12-27
+
+thm:nerve-fully-faithful:
+  - decl: [CategoryTheory.nerveFunctor.fullyfaithful]
+    match: same
+    note: >-
+      For categories whose objects and morphisms belong to the same universe.
+    checked: 2026-12-27
+
+def:coskeletal-simplicial-set:
+  - decl: [CategoryTheory.SimplicialObject.IsCoskeletal, CategoryTheory.SimplicialObject.isCoskeletal_iff_isIso]
+    match: related
+    note: >-
+      Mathlib defines coskeletal simplicial objects of a category by a right Kan extension from the ordinals [m] with m ≤ n. For
+      simplicial sets this is the condition (2) of Proposition~\ref{prop:coskeletal-criteria}. The equivalence with the
+      condition on boundaries is not stated in Mathlib.
+    checked: 2026-12-27
+
+thm:segal-coskeletal:
+  - decl: [SSet.StrictSegal.isCoskeletal, CategoryTheory.Nerve.cosk₂Iso]
+    match: same
+    note: >-
+      Coskeletal simplicial sets are defined by a right Kan extension. The second declaration is the statement for
+      nerves.
+    checked: 2026-12-27
+
+def:homotopy-category-simplicial-set:
+  - decl: [SSet.HomotopyCategory, SSet.Truncated.HomotopyCategory, SSet.OneTruncation₂.HoRel₂, SSet.HomotopyCategory.homMk, SSet.hoFunctor]
+    match: definition
+    note: >-
+      The construction starts from the simplicial set that is truncated in dimension 2. It is a quotient of the free
+      category on the edges, in which the degenerate edges are identities, by the relations of the 2-simplices.
+    checked: 2026-12-27
+
+thm:homotopy-category-nerve-adjunction:
+  - decl: [CategoryTheory.nerveAdjunction, SSet.Truncated.HomotopyCategory.functorEquiv]
+    match: same
+    note: >-
+      The second declaration is the bijection for simplicial sets that are truncated in dimension 2. The objects and the
+      morphisms of the categories belong to the same universe.
+    checked: 2026-12-27
+
+cor:categories-reflective-in-simplicial-sets:
+  - decl: [CategoryTheory.nerveFunctorCompHoFunctorIso, CategoryTheory.nerveAdjunction.isIso_counit]
+    match: partial
+    note: >-
+      Part (1). That the nerve functor is reflective, and that the category of small categories has colimits, are
+      instances without names.
+    checked: 2026-12-27
+
+prop:homotopy-category-skeleton:
+  - decl: [SSet.HomotopyCategory]
+    match: related
+    note: >-
+      Mathlib defines the homotopy category by the simplices of dimension at most 2, so the first statement
+      is part of the definition.
+    checked: 2026-12-27
+
+thm:homotopy-category-products:
+  - decl: [CategoryTheory.hoFunctor.isIso_prodComparison, CategoryTheory.hoFunctor.preservesFiniteProducts]
+    match: same
+    note: >-
+      The proof of these declarations reduces the statement to standard simplices, where it follows from the full
+      faithfulness of the nerve.
+    checked: 2026-12-27
+  - decl: [SSet.Truncated.HomotopyCategory.BinaryProduct.functor, SSet.Truncated.HomotopyCategory.BinaryProduct.inverse, SSet.Truncated.HomotopyCategory.BinaryProduct.square, SSet.Truncated.HomotopyCategory.BinaryProduct.functorCompInverseIso, SSet.Truncated.HomotopyCategory.BinaryProduct.inverseCompFunctorIso]
+    match: related
+    note: >-
+      The proof of this page, for simplicial sets that are truncated in dimension 2. The third declaration is the
+      equality of the two composites.
+    checked: 2026-12-27
+
+def:simplicial-connected-components:
+  - decl: [SSet.π₀, SSet.π₀.mk_eq_mk_iff, SSet.IsConnected]
+    match: definition
+    note: >-
+      The quotient of the set of vertices by the relation that there is an edge between two vertices.
+    checked: 2026-12-27
+
+prop:simplicial-connected-components:
+  - decl: [SSet.isColimitCoforkπ₀, SSet.mapπ₀, SSet.π₀Functor]
+    match: partial
+    note: >-
+      Part (1). The other parts are not stated in Mathlib at the commit used here.
+    checked: 2026-12-27
+
+prop:singular-connected-components:
+  - decl: [TopCat.toSSetObj₁Equiv, TopCat.toSSetObjEdgeEquiv, TopCat.zerothHomotopyEquiv]
+    match: same
+    note: >-
+      The first two declarations identify the edges with paths. In the last one ZerothHomotopy X is the set of the path
+      components of X.
+    checked: 2026-12-27
+
+prop:realisation-standard-simplex:
+  - decl: [SimplexCategory.toTop₀, SimplexCategory.toTop, SSet.toTopSimplex, SimplexCategory.toTopHomeo, SSet.stdSimplex.toTopObjIsoI]
+    match: same
+    note: >-
+      The first two declarations are part (1). The topological simplex is the convex space StdSimplex ℝ (Fin (n + 1)), and the map
+      of a monotone map is an affine map of convex spaces. The others are part (2), and SSet.toTopSimplex is the natural isomorphism.
+    checked: 2026-12-27
+
+thm:realisation-singular-adjunction:
+  - decl: [sSetTopAdj, TopCat.toSSet, SSet.toTop, sSetTopAdj_unit_app_app_down]
+    match: same
+    note: >-
+      The realisation is defined as the left Kan extension of the functor that sends [n] to the topological simplex, so the
+      adjunction is a case of a general theorem on presheaves. The last declaration is the formula for the unit.
+    checked: 2026-12-27
+
+prop:singular-set-totally-disconnected:
+  - decl: [TopCat.toSSetIsoConst]
+    match: same
+    note: >-
+      The isomorphism with the constant functor.
+    checked: 2026-12-27
+
+def:kan-fibration:
+  - decl: [SSet.modelCategoryQuillen.J, SSet.modelCategoryQuillen.fibrations_eq, SSet.modelCategoryQuillen.fibration_iff, SSet.modelCategoryQuillen.I]
+    match: definition
+    note: >-
+      J is the family of the horn inclusions, and the fibrations are the morphisms with the right lifting property with respect to J.
+      Mathlib has no name for the trivial fibrations. They are the class rlp(I) for the family I of the boundary inclusions.
+    checked: 2026-12-27
+
+prop:kan-fibration-closure:
+  - decl: [SSet.horn.IsCompatible.exists_lift, SSet.KanComplex.iff, SSet.KanComplex.hornFilling]
+    match: partial
+    note: >-
+      Part (1), in the direction from Kan fibrations to the condition on families of simplices, and in both directions for Kan
+      complexes. The properties in part (2), except for filtered colimits, are those of any class of morphisms with a right lifting
+      property. The last sentence of part (4) is an instance without a name.
+    checked: 2026-12-27
+
+prop:simplicial-monomorphisms-saturated:
+  - decl: [SSet.relativeCellComplexOfMono, SSet.rlp_monomorphisms]
+    match: partial
+    note: >-
+      The last sentence of part (1), and the first sentence of part (2).
+    checked: 2026-12-27
+
+def:anodyne-extension:
+  - decl: [SSet.anodyneExtensions, SSet.anodyneExtensions_eq_llp_rlp]
+    match: definition
+    note: >-
+      The class of the morphisms with the left lifting property with respect to the fibrations.
+    checked: 2026-12-27
+
+thm:anodyne-factorisation:
+  - decl: [SSet.anodyneExtensions_eq_retracts_transfiniteCompositions, SSet.anodyneExtensions_eq_retracts_transfiniteCompositionsOfShape, SSet.anodyneExtensions.horn_ι]
+    match: partial
+    note: >-
+      Part (2), without the statement on the domains. The second declaration says that transfinite compositions of length ω suffice. The
+      factorisation in part (1) follows from the small object argument, whose hypotheses are instances without a name.
+    checked: 2026-12-27
+
+prop:prism-horn-filtration:
+  - decl: [SSet.prodStdSimplex.anodyneExtensions_unionProd_ι]
+    match: partial
+    note: >-
+      The last sentence, for m = 0, since the horns of the 1-simplex are its two vertices. The factors are in the other order. The
+      proof in Mathlib uses a pairing, as in Proposition "Product of a horn and a boundary".
+    checked: 2026-12-27
+
+thm:anodyne-pushout-product:
+  - decl: [SSet.anodyneExtensions_unionProd_ι, SSet.anodyneExtensions_unionProd_ι', SSet.anodyneExtensions_pushoutObjObjι, SSet.anodyneExtensions_pushoutObjObjι', SSet.anodyneExtensions.whiskerRight, SSet.anodyneExtensions.whiskerLeft]
+    match: same
+    note: >-
+      The first two declarations are the statement, for each of the two factors. The next two are the same result for a pushout-product of
+      morphisms, and the last two are the products with a simplicial set.
+    checked: 2026-12-27
+
+thm:function-complex-fibrations:
+  - decl: [SSet.fibration_pullbackObjObjπ]
+    match: partial
+    note: >-
+      Part (1), for a monomorphism in place of the inclusion of a simplicial subset. Parts (3) and (4), except for the last clause, are
+      instances without a name in the same file.
+    checked: 2026-12-27
+
+def:strong-anodyne-extension:
+  - decl: [SSet.strongAnodyneExtensions, SSet.strongAnodyneExtensions_le_anodyneExtensions]
+    match: definition
+    note: >-
+      Mathlib defines strong anodyne extensions as the monomorphisms with a regular pairing for the image. By Theorem "Strong anodyne
+      extensions and regular pairings" this is an equivalent definition. The second declaration says that they are anodyne extensions.
+    checked: 2026-12-27
+
+def:simplicial-pairing:
+  - decl: [SSet.Subcomplex.Pairing, SSet.Subcomplex.Pairing.IsProper, SSet.S.IsUniquelyCodimOneFace, SSet.Subcomplex.Pairing.AncestralRel, SSet.Subcomplex.Pairing.IsRegular]
+    match: definition
+    note: >-
+      In the order of the statement. The third declaration is the condition that there is exactly one index.
+    checked: 2026-12-27
+
+prop:pairing-rank:
+  - decl: [SSet.Subcomplex.Pairing.isRegular_iff_nonempty_rankFunction, SSet.Subcomplex.Pairing.isRegular_iff_nonempty_weakRankFunction]
+    match: same
+    note: >-
+      The functions in (2) and (3) are the rank functions and the weak rank functions with values in the natural numbers.
+    checked: 2026-12-27
+
+thm:pairing-strong-anodyne:
+  - decl: [SSet.Subcomplex.Pairing.RankFunction.filtration, SSet.Subcomplex.Pairing.RankFunction.isPushout, SSet.Subcomplex.Pairing.RankFunction.relativeCellComplex]
+    match: partial
+    note: >-
+      The second part and one direction of the first part, for rank functions with values in a well-ordered set with successors and
+      without a largest element. The other direction, that every relative cell complex has a regular pairing, is not formalised, since Mathlib takes the pairings as the definition.
+    checked: 2026-12-27
+
+prop:horn-boundary-pairing:
+  - decl: [SSet.prodStdSimplex.pairing, SSet.prodStdSimplex.strongAnodyneExtensions_unionProd_ι]
+    match: same
+    note: >-
+      The last sentence is an instance without a name.
+    checked: 2026-12-27
+
+def:simplicial-homotopy:
+  - decl: [SSet.Homotopy, SSet.RelativeMorphism, SSet.RelativeMorphism.Homotopy, SSet.RelativeMorphism.HomotopyClass]
+    match: definition
+    note: >-
+      In Mathlib a relative morphism from X to Y sends a simplicial subset A of X to a simplicial subset B of Y by a given map. The case
+      of this page is B = Y.
+    checked: 2026-12-27
+
+def:combinatorial-homotopy:
+  - decl: [CategoryTheory.SimplicialObject.Homotopy]
+    match: definition
+    checked: 2026-12-27
+
+prop:combinatorial-homotopy-prism:
+  - decl: [SSet.Homotopy.toSimplicialObjectHomotopy]
+    match: partial
+    note: >-
+      The combinatorial homotopy that belongs to a homotopy. That this is a bijection is not formalised.
+    checked: 2026-12-27
+
+prop:simplicial-homotopy-composition:
+  - decl: [SSet.RelativeMorphism.Homotopy.refl, SSet.RelativeMorphism.Homotopy.postcomp, SSet.RelativeMorphism.Homotopy.precomp, SSet.RelativeMorphism.HomotopyClass.postcomp, SSet.RelativeMorphism.HomotopyClass.precomp]
+    match: partial
+    note: >-
+      Parts (1) and (2), and the first sentence of part (3).
+    checked: 2026-12-27
+  - decl: [CategoryTheory.SimplicialObject.Homotopy.refl, CategoryTheory.SimplicialObject.Homotopy.postcomp, CategoryTheory.SimplicialObject.Homotopy.precomp]
+    match: related
+    note: >-
+      The same operations for combinatorial homotopies in an arbitrary category.
+    checked: 2026-12-27
+
+prop:topological-simplicial-homotopies:
+  - decl: [TopCat.Homotopy.toSSet]
+    match: partial
+    note: >-
+      Part (1), without the statement on subspaces.
+    checked: 2026-12-27
+
+def:simplicial-fundamental-groupoid:
+  - decl: [SSet.FundamentalGroupoid, SSet.FundamentalGroupoid.homMk, SSet.mapFundamentalGroupoid, SSet.Truncated.FundamentalGroupoid.isoCatFreeGroupoid]
+    match: definition
+    note: >-
+      The last declaration is the isomorphism with the free groupoid on the homotopy category of the truncation in dimension 2, which is the
+      localisation at all morphisms.
+    checked: 2026-12-27
+
+thm:simplicial-fundamental-groupoid-universal:
+  - decl: [SSet.FundamentalGroupoid.desc, SSet.FundamentalGroupoid.desc_map_homMk, SSet.FundamentalGroupoid.functor_ext]
+    match: partial
+    note: >-
+      Part (1). The last declaration gives the uniqueness.
+    checked: 2026-12-27
+
+prop:simplicial-fundamental-groupoid-morphisms:
+  - decl: [SSet.FundamentalGroupoid.hom_rec, SSet.FundamentalGroupoid.natTransMk, SSet.FundamentalGroupoid.natIsoMk]
+    match: partial
+    note: >-
+      Part (1), as an induction principle, and part (2), with its case of isomorphisms of functors.
+    checked: 2026-12-27
+
+thm:simplicial-fundamental-groupoid-homotopy:
+  - decl: [SSet.congrMapFundamentalGroupoid, SSet.congrMapFundamentalGroupoid_hom_app_mk]
+    match: partial
+    note: >-
+      Part (1) without its last sentence.
+    checked: 2026-12-27
+
+prop:homotopic-edges:
+  - decl: [SSet.Truncated.homotopicL_iff_homotopicR, SSet.Truncated.HomotopicL.refl, SSet.Truncated.HomotopicL.symm, SSet.Truncated.HomotopicL.trans, SSet.Edge.HomotopyL.homotopyR, SSet.Edge.HomotopyR.homotopyL]
+    match: partial
+    note: >-
+      The equivalence of (1) and (2), and the last sentence, for simplicial sets that are truncated in dimension 2 and satisfy the same three
+      conditions, SSet.Truncated.Quasicategory₂. The last two declarations are the equivalence of (1) and (2) for quasicategories. Condition
+      (3) does not occur.
+    checked: 2026-12-28
+
+thm:homotopy-category-inner-horns:
+  - decl: [SSet.Truncated.HomotopyCategory₂, SSet.Truncated.HomotopyCategory₂.homMk_surjective, SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL, SSet.Truncated.Edge.CompStruct.nonempty_iff, SSet.Edge.comp, SSet.Edge.compStruct, SSet.Edge.assoc, SSet.Edge.assoc', SSet.Edge.CompStruct.unique, SSet.Edge.CompStruct.unique']
+    match: partial
+    note: >-
+      Parts (1) and (2), for simplicial sets that are truncated in dimension 2. Here the category is defined by the classes of homotopic
+      edges. The last six declarations are the composition of edges in a quasicategory, its associativity, and its uniqueness up to homotopy.
+    checked: 2026-12-28
+
+thm:kan-fundamental-groupoid:
+  - decl: [SSet.KanComplex.isoCatFundamentalGroupoid, SSet.FundamentalGroupoid.homMk_surjective, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyL, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyR, SSet.FundamentalGroupoid.homMk_comp_iff]
+    match: partial
+    note: >-
+      The first declaration is part (1) for the category whose morphisms are the classes of homotopic edges. That this category is hK is not
+      formalised. The next three are part (2), with the two descriptions of homotopic edges, and the last one is part (3).
+    checked: 2026-12-27
+
+def:simplicial-homotopy-groups:
+  - decl: [SSet.PtSimplex, SSet.PtSimplex.MulStruct]
+    match: definition
+    note: >-
+      The pointed simplices, and the relation that a simplex is an i-product of two others. Mathlib does not define the set of homotopy
+      classes at the commit used here.
+    checked: 2026-12-27
+
+prop:pointed-simplex-tuples:
+  - decl: [SSet.PtSimplex.RelStruct.refl, SSet.PtSimplex.MulStruct.nonempty, SSet.PtSimplex.MulStruct.exists_left_inverse, SSet.PtSimplex.MulStruct.assoc, SSet.PtSimplex.MulStruct.assoc']
+    match: partial
+    note: >-
+      Part (1), two cases of part (2), and two of the four cases of part (4).
+    checked: 2026-12-27
+
+prop:homotopic-pointed-simplices:
+  - decl: [SSet.PtSimplex.RelStruct, SSet.PtSimplex.relStructCastSuccEquivMulStruct, SSet.PtSimplex.relStructSuccEquivMulStruct, SSet.PtSimplex.MulStruct.oneMulEqSymm, SSet.PtSimplex.MulStruct.oneMulEqTrans, SSet.PtSimplex.MulStruct.oneMulEqOfMulOneEq, SSet.PtSimplex.MulStruct.mulOneEqOfOneMulEq]
+    match: partial
+    note: >-
+      The relation in (2), its description by products with the constant simplex, and the steps in the proof that it is an equivalence
+      relation that does not depend on k. The equivalence with (1) is not formalised.
+    checked: 2026-12-27
+
+prop:singular-kan:
+  - decl: TopCat.kanComplex_toSSet_obj
+    source: tauceti
+    match: same
+    checked: 2026-12-27
+
+def:augmented-simplicial-object:
+  - decl: [CategoryTheory.SimplicialObject.Augmented, CategoryTheory.SimplicialObject.const, CategoryTheory.SimplicialObject.augment]
+    match: definition
+    note: >-
+      An augmented simplicial object is a morphism from a simplicial object to a constant one. The last declaration constructs it
+      from a morphism in degree 0 that has the same composite with all operators from [0] to [n].
+    checked: 2026-12-28
+
+def:extra-degeneracy:
+  - decl: [CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy]
+    match: definition
+    note: >-
+      The morphism in degree −1 is called s′.
+    checked: 2026-12-28
+
+thm:extra-degeneracy-homotopy:
+  - decl: [CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.map, CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_, CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_comp_hom, CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopy]
+    match: partial
+    note: >-
+      Parts (1), (2), and (3).
+    checked: 2026-12-28
+
+prop:extra-degeneracy-contraction:
+  - decl: [CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopyEquiv]
+    match: partial
+    note: >-
+      The homotopy equivalence from the alternating face map complex to the complex in degree 0. The exactness of the augmented
+      complex is not stated.
+    checked: 2026-12-28
+
+prop:extra-degeneracy-nerve:
+  - decl: [SSet.Augmented.StandardSimplex.extraDegeneracy]
+    match: partial
+    note: >-
+      The case of the standard simplices.
+    checked: 2026-12-28
+
+def:cech-nerve:
+  - decl: [CategoryTheory.Arrow.cechNerve, CategoryTheory.Arrow.augmentedCechNerve]
+    match: definition
+    note: >-
+      The iterated fibre products are wide pullbacks.
+    checked: 2026-12-28
+
+prop:cech-nerve-adjunction:
+  - decl: [CategoryTheory.SimplicialObject.cechNerveEquiv, CategoryTheory.SimplicialObject.cechNerveAdjunction]
+    match: partial
+    note: >-
+      Both are stated for categories in which the iterated fibre products of all morphisms exist, and not for a single morphism.
+    checked: 2026-12-28
+
+prop:cech-nerve-section:
+  - decl: [CategoryTheory.Arrow.AugmentedCechNerve.extraDegeneracy]
+    match: partial
+    note: >-
+      The construction of the extra degeneracy from a section. The converse is contained in the definition of an extra degeneracy.
+    checked: 2026-12-28
+
+def:homology-theory:
+  - decl: [TopPair.HomologyPretheory, TopPair.HomologyPretheory.Hom, TopPair.HomologyPretheory.IsHomotopyInvariant, TopPair.HomologyPretheory.HasPairSequence, TopPair.HomologyPretheory.HasExcisionIso, TopPair.HomologyPretheory.IsAdditive, TopPair.HomologyPretheory.IsExtraordinaryEilenbergSteenrod, TopPair.HomologyPretheory.HasDimensionAxiom, TopPair.HomologyPretheory.IsEilenbergSteenrod]
+    match: definition
+    note: >-
+      The first two declarations are the functors with the boundary maps and their morphisms, with values in any category with
+      zero morphisms and with any shape of complexes as indices. The following ones are the axioms. A pair of spaces is an
+      embedding. The dimension axiom is stated for theories that are indexed by the natural numbers.
+    checked: 2026-12-28
+
+thm:singular-homology-axioms:
+  - decl: [TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor, AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace, AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace]
+    match: partial
+    note: >-
+      The homotopy axiom for maps of spaces, without the case of pairs, and the homology of a point, as the case of a totally
+      disconnected space.
+    checked: 2026-12-28
+  - decl: [TopPair.singularHomologyδ, TopPair.singularHomology_exact_subspace, TopPair.singularHomology_exact_space, TopPair.singularHomology_exact_relative, TopPair.singularHomologyδ_naturality, TopPair.Homotopy.congr_singularHomologyMap, TopPair.isIso_singularHomologyMap_excisionMap_compl]
+    source: tauceti
+    match: partial
+    note: >-
+      The exactness, homotopy, and excision axioms.
+    checked: 2026-12-28
+
+def:simplicial-set-homology:
+  - decl: [SSet.chainComplex, SSet.homology, SSetPair.chainComplex, SSetPair.homology]
+    match: definition
+    note: >-
+      Homology only, with coefficients in an object of a preadditive category with coproducts. A pair is a monomorphism of
+      simplicial sets. Mathlib defines the singular chain complex of a space by the singular simplicial set.
+    checked: 2026-12-28
+
+prop:simplicial-set-homology-properties:
+  - decl: [SSet.homology₀Iso, SSetPair.homologyδ, SSetPair.homology_exact₁, SSetPair.homology_exact₂, SSetPair.homology_exact₃]
+    match: partial
+    note: >-
+      The first isomorphism in part (1), and the exact sequence for homology in part (3), for coefficients in an abelian
+      category. That the sequence is natural is not stated.
+    checked: 2026-12-28
+
+thm:simplicial-set-homology-homotopy:
+  - decl: [SSet.Homotopy.chainComplexMap, SSet.Homotopy.congr_homologyMap]
+    match: partial
+    note: >-
+      Part (1), for homology.
+    checked: 2026-12-28
+
+thm:nondegenerate-chains:
+  - decl: [SSet.normalizedChainComplex, SSet.isColimitCofanNormalizedChainComplex, SSet.homotopyEquivNormalizedChainComplex, SSet.isZero_homology_of_hasDimensionLT]
+    match: partial
+    note: >-
+      For homology and without a simplicial subset. The first three declarations are part (1), and the last one is the last
+      statement in part (3).
+    checked: 2026-12-28
+
+def:test-space-topology:
+  - decl: [TopologicalSpace.generatedBy, Topology.WithGeneratedByTopology, Topology.IsGeneratedBy]
+    match: definition
+    note: >-
+      The test spaces are given as a family X of spaces, and not as a class. The second declaration is the set Y with the
+      generated topology, and the third one says that Y is generated. Topologies are ordered by inclusion in the reverse way
+      in Mathlib.
+    checked: 2026-12-28
+
+prop:test-space-topology:
+  - decl: [Topology.WithGeneratedByTopology.isOpen_iff, Topology.WithGeneratedByTopology.isClosed_iff, Topology.WithGeneratedByTopology.continuous_from_iff, Topology.WithGeneratedByTopology.continuous_equiv, TopologicalSpace.generatedBy_le, TopologicalSpace.generatedBy_mono, TopologicalSpace.generatedBy_generatedBy, Topology.IsGeneratedBy.isOpen_iff, Topology.IsGeneratedBy.isClosed_iff, Topology.IsGeneratedBy.continuous_iff, Topology.IsGeneratedBy.homeomorph, Topology.IsGeneratedBy.equiv_symm_comp_continuous_iff]
+    match: partial
+    note: >-
+      All parts except part (3), which is stated by instances without a name.
+    checked: 2026-12-28
+
+prop:generated-spaces-constructions:
+  - decl: [Topology.IsGeneratedBy.coinduced, Topology.IsQuotientMap.isGeneratedBy, Quot.isGeneratedBy, Quotient.isGeneratedBy, Sum.isGeneratedBy, Sigma.isGeneratedBy, Topology.IsGeneratedBy.iSup, Topology.IsGeneratedBy.sup, IsOpen.isGeneratedBy, IsClosed.isGeneratedBy, Topology.IsOpenEmbedding.isGeneratedBy, Topology.IsClosedEmbedding.isGeneratedBy]
+    match: same
+    note: >-
+      Parts (1) to (5) in this order. The sums are the sum of two spaces and the sum of a family. The least upper bound of
+      topologies in the order of Mathlib is their intersection. The last two declarations are parts (4) and (5) for
+      embeddings.
+    checked: 2026-12-28
+
+def:generated-continuity:
+  - decl: [Topology.ContinuousGeneratedBy, Topology.ContinuousMapGeneratedBy]
+    match: definition
+    note: >-
+      The second declaration is the type of these maps.
+    checked: 2026-12-28
+
+prop:generated-continuity:
+  - decl: [Continuous.continuousGeneratedBy, Topology.ContinuousGeneratedBy.id, Topology.ContinuousGeneratedBy.comp, Topology.continuousGeneratedBy_iff, Topology.ContinuousGeneratedBy.continuousMap]
+    match: partial
+    note: >-
+      Part (1), the equivalence of the first two conditions in part (2), and part (3).
+    checked: 2026-12-28
+
+thm:generated-spaces-coreflective:
+  - decl: [GeneratedByTopCat, TopCat.toGeneratedByTopCat, GeneratedByTopCat.adj, DeltaGenerated, TopCat.toDeltaGenerated, DeltaGenerated.coreflectorAdjunction]
+    match: partial
+    note: >-
+      The category of the generated spaces, the functor in part (1), and the adjunction. The last three declarations are the
+      case of the delta-generated spaces, where the test spaces are the spaces of the maps from a finite set to the real
+      numbers. That the subcategory is coreflective and that it has limits and colimits are instances without a name.
+    checked: 2026-12-28
+
+thm:generated-spaces-localisation:
+  - decl: [ContinuousGeneratedByCat, ContinuousGeneratedByCat.equivalence, ContinuousGeneratedByCat.adj, TopCat.morphismPropertyWithGeneratedByTopologyEquiv]
+    match: partial
+    note: >-
+      The category of all spaces with the maps that are continuous on test spaces, its equivalence with the category of
+      generated spaces, and the class of the maps from Y with the generated topology to Y. That the functors are
+      localisations is stated by instances without a name.
+    checked: 2026-12-28
+
+def:cartesian-closed-category:
+  - decl: [CategoryTheory.MonoidalClosed]
+    match: general
+    note: >-
+      A monoidal category in which every functor A ⊗ - has a right adjoint. For a CartesianMonoidalCategory, where the
+      tensor product is the product, this is the definition here, with the factors in the opposite order.
+    checked: 2026-12-28
+
+prop:cartesian-closed-categories:
+  - decl: [CategoryTheory.cartesianClosedOfEquiv]
+    match: partial
+    note: >-
+      The first assertion of part (3).
+    checked: 2026-12-28
+  - decl: [CategoryTheory.strict_initial]
+    match: related
+    note: >-
+      Every morphism to an initial object of a Cartesian closed category is an isomorphism. This follows from the last
+      statement of part (1).
+    checked: 2026-12-28
+
+def:generated-mapping-space:
+  - decl: [Topology.ContinuousMapGeneratedBy, Topology.ContinuousMapGeneratedBy.precomp, Topology.ContinuousMapGeneratedBy.continuous_precomp, Topology.ContinuousMapGeneratedBy.continuous_iff]
+    match: partial
+    note: >-
+      The set of the maps, the maps f*, and their continuity. The topology is an instance without a name. The last
+      declaration is its universal property.
+    checked: 2026-12-28
+
+lem:generated-currying:
+  - decl: [Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_iff_uncurry, Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_dom_prod_iff, Topology.ContinuousMapGeneratedBy.curryEquiv]
+    match: partial
+    note: >-
+      Parts (2) to (4). The factors of the products are in the opposite order. The test spaces are assumed to be locally
+      compact, and their products are assumed to be generated.
+    checked: 2026-12-28
+
+thm:generated-spaces-cartesian-closed:
+  - decl: [Topology.ContinuousMapGeneratedBy.ev, Topology.ContinuousMapGeneratedBy.postcomp, Topology.ContinuousMapGeneratedBy.curryEquiv]
+    match: partial
+    note: >-
+      The evaluation, the functoriality in Z, and the bijection that shows part (1). That the two categories are Cartesian
+      closed is not stated.
+    checked: 2026-12-28
+
+def:abstract-simplicial-complex:
+  - decl: [PreAbstractSimplicialComplex, AbstractSimplicialComplex]
+    match: partial
+    note: >-
+      Complexes with vertices in a set V and complexes on V. Simplicial maps are not defined. The vertices and the facets
+      are defined for geometric simplicial complexes only.
+    checked: 2026-12-28
+
+ex:abstract-simplicial-complexes:
+  - decl: [Geometry.AbstractSimplicialComplex.ofSimpleGraph]
+    match: partial
+    note: >-
+      The complex of a graph in part (2).
+    checked: 2026-12-28
+
+prop:lattice-simplicial-complexes:
+  - decl: [PreAbstractSimplicialComplex.addSingletons, PreAbstractSimplicialComplex.map, PreAbstractSimplicialComplex.toAbstractSimplicialComplex, AbstractSimplicialComplex.toPreAbstractSimplicialComplex_injective, AbstractSimplicialComplex.toPreAbstractSimplicialComplex_le_iff, AbstractSimplicialComplex.top_toPreAbstractSimplicialComplex]
+    match: partial
+    note: >-
+      The complex with all singletons in part (2), the image of a complex in part (3), and the comparison of the two orders.
+      That the two ordered sets are complete lattices is stated by instances without a name. The remaining statements are
+      not in Mathlib.
+    checked: 2026-12-28
+
+def:geometric-simplicial-complex:
+  - decl: [Geometry.SimplicialComplex, Geometry.SimplicialComplex.space, Geometry.SimplicialComplex.vertices, Geometry.SimplicialComplex.facets]
+    match: definition
+    note: >-
+      The vector space may be a module over any ordered ring.
+    checked: 2026-12-28
+
+prop:geometric-simplicial-complexes:
+  - decl: [Geometry.SimplicialComplex.convexHull_inter_convexHull, Geometry.SimplicialComplex.disjoint_or_exists_inter_eq_convexHull, Geometry.SimplicialComplex.face_subset_face_iff, Geometry.SimplicialComplex.ofAffineIndependent, Geometry.SimplicialComplex.onFinsupp, Geometry.SimplicialComplex.ofSimpleGraph]
+    match: partial
+    note: >-
+      Parts (1), (3), and (4). The last declaration is part (4) for the complex of a graph. The realisation of an abstract
+      complex as a topological space is not defined, and part (2) is not stated.
+    checked: 2026-12-28
+
+def:nonsingular-simplicial-set:
+  - decl: [SSet.Nonsingular]
+    match: definition
+    checked: 2026-12-28
+
+prop:nonsingular-criteria:
+  - decl: [SSet.nonDegenerate_δ, SSet.Nonsingular.δ_injective, SSet.Nonsingular.injective_map, SSet.Nonsingular.iso, SSet.N.existsUnique_of_le]
+    match: partial
+    note: >-
+      Parts (2) and (3), where part (2) is stated for faces and not for all injective maps.
+    checked: 2026-12-28
+
+prop:nonsingular-permanence:
+  - decl: [SSet.Nonsingular.of_mono, SSet.Nonsingular.of_iso]
+    match: partial
+    note: >-
+      Part (1). The last statement of part (1), and part (4) for nerves, standard simplices, and products of two standard
+      simplices, are instances without a name.
+    checked: 2026-12-28
+
+prop:nonsingular-colimit:
+  - decl: [SSet.N.monoOfLE, SSet.N.map_monoOfLE, SSet.N.monoOfLE_eq_iff, SSet.N.monoOfLE_comp, SSet.N.toSemiSimplexCategory, SSet.functorN', SSet.functorN'Iso, SSet.coconeN', SSet.isColimitCoconeN']
+    match: same
+    note: >-
+      The maps θ, the functor, and the colimit cocone.
+    checked: 2026-12-28
+
+def:simplicial-subdivision:
+  - decl: [SimplexCategory.sd, SSet.sd, SSet.ex]
+    match: partial
+    note: >-
+      The subdivision of the standard simplices, the subdivision functor, and its right adjoint. The subdivision functor is
+      defined as a left Kan extension, and not by classes of pairs. The last vertex map is not defined.
+    checked: 2026-12-28
+
+thm:subdivision-adjunction:
+  - decl: [SSet.sdExAdjunction, SSet.stdSimplex.sdIso]
+    match: partial
+    note: >-
+      The adjunction in part (1), and part (2).
+    checked: 2026-12-28
+
+thm:simplex-category-presentation:
+  - decl: [SimplexCategoryGenRel, SimplexCategoryGenRel.toSimplexCategory, SimplexCategoryGenRel.exists_P_σ_P_δ_factorization, SimplexCategoryGenRel.exists_normal_form_P_σ, SimplexCategoryGenRel.IsAdmissible, SimplexCategoryGenRel.standardσ]
+    match: partial
+    note: >-
+      The category that is presented by the cofaces, the codegeneracies, and the simplicial identities, and its functor to
+      the simplex category. In this category every morphism is a composite of codegeneracies followed by cofaces, and every
+      composite of codegeneracies has a normal form. That the functor is an equivalence is not stated.
+    checked: 2026-12-28
+
+prop:monotone-maps-to-the-interval:
+  - decl: [SimplexCategory.toMk₁, SimplexCategory.toMk₁_injective, SimplexCategory.toMk₁_surjective, SimplexCategory.toMk₁Equiv, SimplexCategory.δ_comp_toMk₁_of_le, SimplexCategory.δ_comp_toMk₁_of_lt, SimplexCategory.σ_comp_toMk₁_of_le, SimplexCategory.σ_comp_toMk₁_of_lt]
+    match: same
+    note: >-
+      The map called κ_i here is toMk₁ i.
+    checked: 2026-12-28
+
+def:semisimplicial-object:
+  - decl: [SemiSimplexCategory, SemiSimplexCategory.toSimplexCategory, SemiSimplexCategory.homOfMono]
+    match: partial
+    note: >-
+      The category of the injective monotone maps, its functor to the simplex category, and the morphisms that belong to
+      monomorphisms. Semisimplicial objects are not defined.
+    checked: 2026-12-28
+
+def:augmented-simplex-category:
+  - decl: [AugmentedSimplexCategory, AugmentedSimplexCategory.inclusion]
+    match: definition
+    note: >-
+      The category is obtained from the simplex category by adding an initial object.
+    checked: 2026-12-28
+
+prop:augmented-objects-as-functors:
+  - decl: [AugmentedSimplexCategory.equivAugmentedSimplicialObject, AugmentedSimplexCategory.equivAugmentedCosimplicialObject]
+    match: same
+    note: >-
+      Stated as an equivalence of categories. The second declaration is the dual result.
+    checked: 2026-12-28
+
+def:ordinal-sum:
+  - decl: [AugmentedSimplexCategory.tensorObj, AugmentedSimplexCategory.tensorHom, AugmentedSimplexCategory.inl, AugmentedSimplexCategory.inr]
+    match: definition
+    note: >-
+      The maps called λ and ρ here are inl and inr.
+    checked: 2026-12-28
+
+prop:ordinal-sum:
+  - decl: [AugmentedSimplexCategory.tensorObj_hom_ext, AugmentedSimplexCategory.tensorHom_comp_tensorHom, AugmentedSimplexCategory.tensor_id, AugmentedSimplexCategory.inl_comp_tensorHom, AugmentedSimplexCategory.inr_comp_tensorHom, AugmentedSimplexCategory.associator]
+    match: partial
+    note: >-
+      The functoriality in part (1), and the first statement of part (2). The monoidal structure is an instance without a
+      name. Its associativity isomorphisms are given explicitly, and it is not stated that they are identities.
+    checked: 2026-12-28
+
+prop:colimit-of-a-simplicial-object:
+  - decl: [SimplexCategory.Truncated.initial_inclusion, SimplexCategory.Truncated.initial_incl]
+    match: partial
+    note: >-
+      The first statement of part (1).
+    checked: 2026-12-28

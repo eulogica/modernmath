@@ -546,7 +546,7 @@ Theorem~\ref{thm:conditional-entropy-as-an-integral}, and Theorem~\ref{thm:entro
 \end{proof}
 
 \begin{example}[Affine maps of the circle]\label{ex:entropy-of-affine-circle-maps}
-\uses{def:kolmogorov-sinai-entropy, def:circle-group}
+\uses{def:kolmogorov-sinai-entropy, def:circle-group, def:haar-measure}
 Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, let $k\neq0$ be an integer, and let
 $a\in\mathbb{T}$. The map $T(u)=ku+a$ preserves $\lambda$, and $h_\lambda(T)=\log|k|$. In particular all rotations $u\mapsto u+a$ and all
 reflections $u\mapsto-u+a$ have the entropy $0$, and the doubling map $u\mapsto2u$ has the entropy $\log2$.
@@ -608,11 +608,11 @@ the same limit of the mean entropies if both limits are finite, so that the numb
 invariants of automorphisms and flows is also contained, without definite results, in a diploma thesis of D. Z. Arov, which was defended at
 the University of Odessa in the spring of 1957 \cite[p.~755, remark~2]{Kolmogorov1959}. We have not seen this thesis.
 
-In the same issue of the journal Sinai defined the entropy for all automorphisms of Lebesgue spaces, as the supremum over the finite
-partitions of the limits in Theorem~\ref{thm:entropy-of-a-partition-as-a-limit} \cite[p.~768]{Sinai1959}. For the existence of these limits
-Sinai and, in the same year, Rokhlin refer to an article of Khinchin of 1956 on information theory \cite{Khinchin1956}
-\cite[p.~768]{Sinai1959} \cite[Section~3, p.~981]{Rokhlin1959}, which we have not seen. By the theorems of Sinai's note a finite partition
-gives the entropy of the automorphism if its images generate the $\sigma$-algebra
+In the issue of the journal that contains this note Sinai defined the entropy for all automorphisms of Lebesgue spaces, as the supremum over
+the finite partitions of the limits in Theorem~\ref{thm:entropy-of-a-partition-as-a-limit} \cite[p.~768]{Sinai1959}. For the existence of
+these limits Sinai \cite[p.~768]{Sinai1959} and, in the same year, Rokhlin \cite[Section~3, p.~981]{Rokhlin1959} refer to an article of
+Khinchin of 1956 on information theory \cite{Khinchin1956}. We have not seen this article. By the theorems of Sinai's note a finite
+partition gives the entropy of the automorphism if its images generate the $\sigma$-algebra
 \cite[Theorem~1 with its corollary, pp.~768--769]{Sinai1959}, and the entropy of the power $T^k$ is $|k|$ times the entropy of $T$ for every
 integer $k$ \cite[Theorem~3, p.~769]{Sinai1959}. The note also derives the formula for the entropy of the ergodic automorphisms of the
 two-dimensional torus \cite[\S~3, pp.~769--771]{Sinai1959}.

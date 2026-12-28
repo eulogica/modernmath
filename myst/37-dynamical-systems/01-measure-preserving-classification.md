@@ -34,6 +34,9 @@ number, isomorphism of Bernoulli shifts is therefore smooth. More generally, Ber
 shifts of a sofic group are classified up to conjugacy by their sofic entropy.
 :::
 
+The entropy of a measure-preserving map is defined in {prf:ref}`def-kolmogorov-sinai-entropy`, and isomorphic maps have the same entropy
+({prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`).
+
 :::{prf:remark} Discrete spectrum
 :label: rem-halmos-von-neumann
 

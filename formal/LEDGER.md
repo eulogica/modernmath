@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17803 | 6563 | 0 | 24366 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19496 | 7259 | 0 | 26755 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -133,6 +133,7 @@ group.
 | `AEMeasurable.nullMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/NullMeasurable.lean`, line 429 | `prop:almost-everywhere-equal-maps` | Mathlib |  |
 | `AbsConvex` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 54 | `def:balanced-absorbent` | Mathlib |  |
 | `AbsoluteValue.denseRange_algebraMap_pi` | Mathlib | theorem | `Mathlib/Analysis/AbsoluteValue/Equivalence.lean`, line 413 | `prop:simultaneous-approximation-rational-numbers` | Mathlib |  |
+| `AbsoluteValue.eval_mvPolynomial_le` | Mathlib | lemma | `Mathlib/NumberTheory/Height/MvPolynomial.lean`, line 190 | `thm:growth-of-homogeneous-lifts` | Mathlib |  |
 | `AbsoluteValue.isEquiv_iff_exists_rpow_eq` | Mathlib | theorem | `Mathlib/Analysis/AbsoluteValue/Equivalence.lean`, line 337 | `prop:absolute-values-and-valuations`, `thm:ostrowski-rational-numbers` | Mathlib |  |
 | `AbsoluteValue.isEquiv_iff_isHomeomorph` | Mathlib | theorem | `Mathlib/Analysis/AbsoluteValue/Equivalence.lean`, line 383 | `prop:absolute-values-and-valuations`, `thm:ostrowski-rational-numbers` | Mathlib |  |
 | `AbsoluteValue.uniformSpace` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbsoluteValue.lean`, line 42 | `ex:uniformities` | Mathlib |  |
@@ -168,6 +169,10 @@ group.
 | `AbstractCompletion.uniformContinuous_extend` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 143 | `thm:uniform-completion` | Mathlib |  |
 | `AbstractCompletion.uniformContinuous_extension₂` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 385 | `prop:uniform-completion-maps` | Mathlib |  |
 | `AbstractCompletion.uniformContinuous_map` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 192 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractSimplicialComplex` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 157 | `def:abstract-simplicial-complex` | Mathlib |  |
+| `AbstractSimplicialComplex.toPreAbstractSimplicialComplex_injective` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 217 | `prop:lattice-simplicial-complexes` | Mathlib |  |
+| `AbstractSimplicialComplex.toPreAbstractSimplicialComplex_le_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 222 | `prop:lattice-simplicial-complexes` | Mathlib |  |
+| `AbstractSimplicialComplex.top_toPreAbstractSimplicialComplex` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 259 | `prop:lattice-simplicial-complexes` | Mathlib |  |
 | `Acc.cutExpand` | Mathlib | theorem | `Mathlib/Logic/Hydra.lean`, line 168 | `thm:hydra` | Mathlib |  |
 | `Acc.of_fibration` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 200 | `prop:accessible-points` | Mathlib |  |
 | `AccPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 289 | `def:accumulation-point` | Mathlib |  |
@@ -243,7 +248,9 @@ group.
 | `AddSubgroup.relIndex_eq_abs_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean`, line 114 | `prop:discriminant-index` | Mathlib |  |
 | `AddSubgroup.tendsto_zmultiples_subtype_cofinite` | Mathlib | theorem | `Mathlib/Topology/Instances/ZMultiples.lean`, line 72 | `prop:integers-in-line` | Mathlib |  |
 | `AddSubgroup.torsionBy` | Mathlib | def | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 971 | `def:torsion-points-elliptic-curve` | Mathlib |  |
-| `AddTorsor` | Mathlib | class | `Mathlib/Algebra/Torsor/Defs.lean`, line 56 | `def:euclidean-space` | Mathlib |  |
+| `AddTorsor` | Mathlib | class | `Mathlib/Algebra/Torsor/Defs.lean`, line 56 | `def:affine-space`, `def:euclidean-space` | Mathlib |  |
+| `AddTorsor.iConvexComb_eq_affineCombination` | Mathlib | theorem | `Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean`, line 152 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `AddTorsor.sConvexComb_eq_affineCombination` | Mathlib | theorem | `Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean`, line 145 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
 | `AddValuation` | Mathlib | def | `Mathlib/RingTheory/Valuation/Basic.lean`, line 1072 | `def:valuation` | Mathlib |  |
 | `AdicCompletion` | Mathlib | def | `Mathlib/RingTheory/AdicCompletion/Basic.lean`, line 172 | `def:adic-completion` | Mathlib |  |
 | `AdicCompletion.algebraMap_isLocalHom_of_fg` | Mathlib | lemma | `Mathlib/RingTheory/AdicCompletion/LocalRing.lean`, line 109 | `cor:noetherian-local-completion-faithfully-flat` | Mathlib |  |
@@ -272,28 +279,44 @@ group.
 | `AdjoinRoot.instField` | Mathlib | instance | `Mathlib/RingTheory/AdjoinRoot.lean`, line 620 | `thm:adjoining-root` | Mathlib |  |
 | `AdjoinRoot.isRoot_root` | Mathlib | theorem | `Mathlib/RingTheory/AdjoinRoot.lean`, line 257 | `thm:adjoining-root` | Mathlib |  |
 | `AdjoinRoot.powerBasis` | Mathlib | def | `Mathlib/RingTheory/AdjoinRoot.lean`, line 819 | `thm:adjoining-root` | Mathlib |  |
-| `Affine.Simplex` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 47 | `def:euclidean-simplex` | Mathlib |  |
+| `Affine.Simplex` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 47 | `def:euclidean-simplex`, `def:simplices-in-affine-spaces` | Mathlib |  |
 | `Affine.Simplex.Equilateral` | Mathlib | def | `Mathlib/Analysis/Normed/Affine/Simplex.lean`, line 85 | `def:euclidean-triangle` | Mathlib |  |
 | `Affine.Simplex.Equilateral.angle_eq_pi_div_three` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Simplex.lean`, line 39 | `thm:isosceles-triangles` | Mathlib |  |
 | `Affine.Simplex.Scalene` | Mathlib | def | `Mathlib/Analysis/Normed/Affine/Simplex.lean`, line 41 | `def:euclidean-triangle` | Mathlib |  |
+| `Affine.Simplex.affineCombination_mem_closedInterior_face_iff_nonneg` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 589 | `prop:closed-and-open-simplices` | Mathlib |  |
+| `Affine.Simplex.affineCombination_mem_interior_face_iff_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 578 | `prop:closed-and-open-simplices` | Mathlib |  |
+| `Affine.Simplex.affineSpan_range_medial` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 566 | `thm:medians-of-a-simplex` | Mathlib |  |
 | `Affine.Simplex.altitude` | Mathlib | def | `Mathlib/Geometry/Euclidean/Altitude.lean`, line 50 | `thm:orthocentre` | Mathlib |  |
 | `Affine.Simplex.centroid` | Mathlib | abbrev | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 59 | `thm:centroid` | Mathlib |  |
-| `Affine.Simplex.centroid_mem_median` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 460 | `thm:centroid` | Mathlib |  |
+| `Affine.Simplex.centroid_map` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 202 | `prop:properties-of-centroids` | Mathlib |  |
+| `Affine.Simplex.centroid_mem_median` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 460 | `thm:centroid`, `thm:medians-of-a-simplex` | Mathlib |  |
+| `Affine.Simplex.centroid_vsub_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 93 | `prop:properties-of-centroids` | Mathlib |  |
 | `Affine.Simplex.circumcenter` | Mathlib | def | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 204 | `thm:circumsphere` | Mathlib |  |
 | `Affine.Simplex.circumradius` | Mathlib | def | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 208 | `thm:circumsphere` | Mathlib |  |
 | `Affine.Simplex.circumsphere` | Mathlib | def | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 191 | `thm:circumsphere` | Mathlib |  |
 | `Affine.Simplex.circumsphere_unique_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 195 | `thm:circumsphere` | Mathlib |  |
+| `Affine.Simplex.closedInterior` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 474 | `def:simplices-in-affine-spaces` | Mathlib |  |
+| `Affine.Simplex.closedInterior_map` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 603 | `prop:closed-and-open-simplices` | Mathlib |  |
+| `Affine.Simplex.closedInterior_sdiff_interior` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 714 | `prop:closed-and-open-simplices` | Mathlib |  |
+| `Affine.Simplex.convexHull_eq_closedInterior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Combination.lean`, line 619 | `prop:closed-and-open-simplices` | Mathlib |  |
 | `Affine.Simplex.dist_point_centroid` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Simplex.lean`, line 73 | `thm:centroid` | Mathlib |  |
-| `Affine.Simplex.eq_centroid_of_forall_mem_median` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 494 | `thm:centroid` | Mathlib |  |
+| `Affine.Simplex.eq_centroid_iff_sum_vsub_eq_zero` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 123 | `prop:properties-of-centroids` | Mathlib |  |
+| `Affine.Simplex.eq_centroid_of_forall_mem_median` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 494 | `thm:centroid`, `thm:medians-of-a-simplex` | Mathlib |  |
 | `Affine.Simplex.eq_circumcenter_of_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 249 | `thm:circumsphere` | Mathlib |  |
 | `Affine.Simplex.eq_mongePoint_of_forall_mem_mongePlane` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 322 | `thm:monge-point` | Mathlib |  |
 | `Affine.Simplex.eulerPoint` | Mathlib | def | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 142 | `thm:feuerbach-sphere` | Mathlib |  |
 | `Affine.Simplex.eulerPoint_mem_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 214 | `cor:nine-point-circle`, `thm:feuerbach-sphere` | Mathlib |  |
-| `Affine.Simplex.faceOpposite` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 138 | `def:euclidean-simplex` | Mathlib |  |
+| `Affine.Simplex.face` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 97 | `def:simplices-in-affine-spaces` | Mathlib |  |
+| `Affine.Simplex.faceOpposite` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 138 | `def:euclidean-simplex`, `def:simplices-in-affine-spaces` | Mathlib |  |
 | `Affine.Simplex.faceOppositeCentroid` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 234 | `thm:centroid` | Mathlib |  |
 | `Affine.Simplex.faceOppositeCentroid_mem_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 107 | `cor:nine-point-circle`, `thm:feuerbach-sphere` | Mathlib |  |
+| `Affine.Simplex.faceOppositeCentroid_vsub_faceOppositeCentroid` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 302 | `thm:medians-of-a-simplex` | Mathlib |  |
 | `Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 226 | `thm:monge-point` | Mathlib |  |
+| `Affine.Simplex.interior` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 459 | `def:simplices-in-affine-spaces` | Mathlib |  |
+| `Affine.Simplex.interior_map` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 599 | `prop:closed-and-open-simplices` | Mathlib |  |
 | `Affine.Simplex.isDiameter_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 208 | `thm:feuerbach-sphere` | Mathlib |  |
+| `Affine.Simplex.medial` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 539 | `thm:medians-of-a-simplex` | Mathlib |  |
+| `Affine.Simplex.median` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 427 | `thm:medians-of-a-simplex` | Mathlib |  |
 | `Affine.Simplex.mongePoint` | Mathlib | def | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 74 | `thm:monge-point` | Mathlib |  |
 | `Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 81 | `thm:euler-line`, `thm:feuerbach-sphere`, `thm:monge-point` | Mathlib |  |
 | `Affine.Simplex.mongePoint_mem_affineSpan` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 119 | `thm:monge-point` | Mathlib |  |
@@ -303,7 +326,7 @@ group.
 | `Affine.Simplex.ninePointCircle_radius` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 76 | `thm:feuerbach-sphere` | Mathlib |  |
 | `Affine.Simplex.orthogonalProjectionSpan_eulerPoint_mem_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 218 | `thm:feuerbach-sphere` | Mathlib |  |
 | `Affine.Simplex.orthogonalProjection_eq_circumcenter_of_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 395 | `thm:circumsphere` | Mathlib |  |
-| `Affine.Simplex.point_vsub_centroid_eq_smul_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 346 | `thm:centroid` | Mathlib |  |
+| `Affine.Simplex.point_vsub_centroid_eq_smul_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 346 | `thm:centroid`, `thm:medians-of-a-simplex` | Mathlib |  |
 | `Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 106 | `thm:feuerbach-sphere`, `thm:monge-point` | Mathlib |  |
 | `Affine.Triangle` | Mathlib | abbrev | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 52 | `def:euclidean-triangle` | Mathlib |  |
 | `Affine.Triangle.altitudeFoot_mem_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 234 | `cor:nine-point-circle` | Mathlib |  |
@@ -318,21 +341,103 @@ group.
 | `Affine.Triangle.orthocenter_mem_altitude` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 412 | `thm:orthocentre` | Mathlib |  |
 | `Affine.Triangle.orthocenter_replace_orthocenter_eq_point` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 540 | `prop:orthocentric-systems` | Mathlib |  |
 | `Affine.Triangle.orthocenter_vsub_circumcenter_eq_sum_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 386 | `thm:euler-line`, `thm:orthocentre` | Mathlib |  |
-| `AffineIndependent` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 49 | `def:affine-independent`, `def:euclidean-lines` | Mathlib |  |
+| `Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line` | Mathlib | lemma | `Mathlib/Analysis/Normed/Affine/Ceva.lean`, line 44 | `thm:concurrent-lines-in-a-triangle` | Mathlib |  |
+| `Affine.Triangle.prod_dist_eq_prod_dist_of_mem_line_of_mem_line` | Mathlib | lemma | `Mathlib/Analysis/Normed/Affine/Ceva.lean`, line 32 | `thm:concurrent-lines-in-a-triangle` | Mathlib |  |
+| `Affine.Triangle.prod_div_one_sub_eq_one_of_mem_line_point_lineMap` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Ceva.lean`, line 203 | `thm:concurrent-lines-in-a-triangle` | Mathlib |  |
+| `Affine.Triangle.prod_eq_prod_one_sub_of_mem_line_point_lineMap` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Ceva.lean`, line 134 | `thm:concurrent-lines-in-a-triangle` | Mathlib |  |
+| `AffineBasis` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 91 | `def:affine-basis` | Mathlib |  |
+| `AffineBasis.affineCombination_coord_eq_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 232 | `def:affine-basis` | Mathlib |  |
+| `AffineBasis.affineIndependent_of_toMatrix_right_inv` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 64 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.affineSpan_eq_top_of_toMatrix_left_inv` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 81 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.basisOf` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 155 | `thm:barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.basisOf_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 168 | `thm:barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.card_eq_finrank_add_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 946 | `prop:affine-independence-and-dimension` | Mathlib |  |
+| `AffineBasis.coord` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 179 | `def:affine-basis`, `thm:barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.coord_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 205 | `thm:barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.det_smul_coords_eq_cramer_coords` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 164 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.exists_affineBasis` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 391 | `prop:affine-independence-and-dimension` | Mathlib |  |
+| `AffineBasis.exists_affine_subbasis` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 383 | `prop:affine-independence-and-dimension` | Mathlib |  |
+| `AffineBasis.isUnit_toMatrix_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 133 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.sum_coord_apply_eq_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Basis.lean`, line 223 | `def:affine-basis` | Mathlib |  |
+| `AffineBasis.toMatrix` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 45 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.toMatrix_mul_toMatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 119 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.toMatrix_row_sum_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 59 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineBasis.toMatrix_vecMul_coords` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Matrix.lean`, line 111 | `thm:matrices-of-barycentric-coordinates` | Mathlib |  |
+| `AffineEquiv` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 47 | `def:affine-map` | Mathlib |  |
+| `AffineEquiv.constVAddHom` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 485 | `thm:affine-group` | Mathlib |  |
+| `AffineEquiv.linearHom` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 356 | `thm:affine-group` | Mathlib |  |
+| `AffineEquiv.linear_symm` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 179 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineEquiv.ofBijective` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 204 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineIndependent` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 49 | `def:affine-independent`, `def:affinely-independent-family`, `def:euclidean-lines` | Mathlib |  |
+| `AffineIndependent.affineSpan_eq_top_iff_card_eq_finrank_add_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 446 | `prop:affine-independence-and-dimension` | Mathlib |  |
 | `AffineIndependent.card_le_finrank_succ` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 349 | `lem:affine-independent-card` | Mathlib |  |
+| `AffineIndependent.comp_embedding` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 343 | `prop:criteria-for-affine-independence` | Mathlib |  |
+| `AffineIndependent.eq_zero_of_affineCombination_mem_affineSpan` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 506 | `prop:criteria-for-affine-independence` | Mathlib |  |
 | `AffineIndependent.existsUnique_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 131 | `thm:circumsphere` | Mathlib |  |
+| `AffineIndependent.exists_affineCombination_eq_smul_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Ceva.lean`, line 72 | `prop:lines-through-the-vertices-of-a-simplex` | Mathlib |  |
+| `AffineIndependent.exists_affineCombination_eq_smul_eq_of_fintype` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Ceva.lean`, line 104 | `prop:lines-through-the-vertices-of-a-simplex` | Mathlib |  |
+| `AffineIndependent.inf_affineSpan_eq_affineSpan_inter` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 622 | `prop:criteria-for-affine-independence` | Mathlib |  |
+| `AffineIndependent.injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 328 | `prop:criteria-for-affine-independence` | Mathlib |  |
+| `AffineIndependent.map'` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 567 | `thm:barycentric-coordinates` | Mathlib |  |
+| `AffineIndependent.mem_affineSpan_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 679 | `prop:criteria-for-affine-independence` | Mathlib |  |
+| `AffineIndependent.of_comp` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 549 | `prop:criteria-for-affine-independence` | Mathlib |  |
 | `AffineIsometry.angle_map` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 57 | `prop:euclidean-angle-properties` | Mathlib |  |
 | `AffineIsometry.map_vadd` | Mathlib | theorem | `Mathlib/Analysis/Normed/Affine/Isometry.lean`, line 122 | `thm:isometric-maps-affine` | Mathlib |  |
 | `AffineIsometryEquiv.vaddConst` | Mathlib | def | `Mathlib/Analysis/Normed/Affine/Isometry.lean`, line 740 | `prop:cartesian-coordinates` | Mathlib |  |
-| `AffineSubspace` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 153 | `def:euclidean-lines` | Mathlib |  |
+| `AffineMap` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 61 | `def:affine-map` | Mathlib |  |
+| `AffineMap.affineIndependent_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 585 | `prop:criteria-for-affine-independence` | Mathlib |  |
+| `AffineMap.comp` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 391 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineMap.eqOn_affineSpan` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 671 | `prop:affine-span` | Mathlib |  |
+| `AffineMap.ext_linear` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 158 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineMap.ext_on` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 679 | `thm:barycentric-coordinates` | Mathlib |  |
+| `AffineMap.isAffineMap` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean`, line 203 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `AffineMap.linear_apply_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 138 | `def:affine-map` | Mathlib |  |
+| `AffineMap.linear_bijective_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 483 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineMap.linear_eq_zero_iff_exists_const` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 194 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineMap.linear_injective_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 465 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineMap.linear_surjective_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 474 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineMap.map_midpoint` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 54 | `prop:properties-of-centroids` | Mathlib |  |
+| `AffineMap.map_vadd` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 131 | `def:affine-map` | Mathlib |  |
+| `AffineMap.mk'` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 210 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineMap.vsub_linear` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean`, line 331 | `prop:linear-parts-of-affine-maps` | Mathlib |  |
+| `AffineSubspace` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 153 | `def:affine-subspace`, `def:euclidean-lines` | Mathlib |  |
+| `AffineSubspace.Parallel` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 919 | `def:affine-subspace` | Mathlib |  |
+| `AffineSubspace.Parallel.equivalence` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 956 | `prop:affine-subspaces-and-directions` | Mathlib |  |
 | `AffineSubspace.SOppSide` | Mathlib | def | `Mathlib/Analysis/Convex/Side.lean`, line 60 | `def:euclidean-lines` | Mathlib |  |
 | `AffineSubspace.SSameSide` | Mathlib | def | `Mathlib/Analysis/Convex/Side.lean`, line 52 | `def:euclidean-lines` | Mathlib |  |
 | `AffineSubspace.SSameSide.oangle_sign_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean`, line 889 | `thm:inscribed-angles` | Mathlib |  |
-| `AffineSubspace.direction` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 302 | `def:euclidean-lines` | Mathlib |  |
+| `AffineSubspace.affineSpan_coe` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 1005 | `prop:affine-span` | Mathlib |  |
+| `AffineSubspace.affineSpan_eq_sInf` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 684 | `prop:affine-span` | Mathlib |  |
+| `AffineSubspace.coe_direction_eq_vsub_set_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 390 | `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.coe_iInf` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 918 | `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.comap` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 736 | `prop:images-of-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.dim` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Dimension.lean`, line 44 | `def:affine-subspace` | Mathlib |  |
+| `AffineSubspace.direction` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 302 | `def:affine-subspace`, `def:euclidean-lines` | Mathlib |  |
+| `AffineSubspace.direction_comap` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 774 | `prop:images-of-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.direction_iInf_of_mem` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 930 | `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.direction_inf_of_mem` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 878 | `thm:two-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.direction_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 941 | `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.direction_mk'` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 491 | `prop:affine-subspaces-and-directions` | Mathlib |  |
 | `AffineSubspace.direction_perpBisector` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/PerpBisector.lean`, line 80 | `prop:perpendicular-bisector` | Mathlib |  |
+| `AffineSubspace.direction_sup` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 444 | `thm:two-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.direction_sup_eq_sup_direction` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 474 | `thm:two-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.eq_iff_direction_eq_of_mem` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 455 | `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.inter_eq_singleton_of_nonempty_of_isCompl` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 989 | `thm:two-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.inter_nonempty_of_nonempty_of_sup_direction_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 978 | `thm:two-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.le_of_direction_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 438 | `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.map` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 543 | `prop:images-of-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.map_direction` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 589 | `prop:images-of-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.map_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 593 | `prop:images-of-affine-subspaces` | Mathlib |  |
 | `AffineSubspace.mem_perpBisector_iff_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/PerpBisector.lean`, line 98 | `prop:perpendicular-bisector` | Mathlib |  |
 | `AffineSubspace.mem_perpBisector_iff_inner_eq_zero` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/PerpBisector.lean`, line 54 | `prop:perpendicular-bisector` | Mathlib |  |
+| `AffineSubspace.mk'_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 503 | `prop:affine-span`, `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.parallel_iff_direction_eq_and_eq_bot_iff_eq_bot` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 974 | `prop:affine-subspaces-and-directions` | Mathlib |  |
 | `AffineSubspace.perpBisector` | Mathlib | def | `Mathlib/Geometry/Euclidean/PerpBisector.lean`, line 43 | `prop:perpendicular-bisector` | Mathlib |  |
+| `AffineSubspace.span_empty` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 701 | `prop:affine-span` | Mathlib |  |
+| `AffineSubspace.span_iUnion` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 722 | `prop:affine-span` | Mathlib |  |
+| `AffineSubspace.sup_direction_lt_of_nonempty_of_inter_empty` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 957 | `thm:two-affine-subspaces` | Mathlib |  |
+| `AffineSubspace.toAddTorsor` | Mathlib | instance | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 66 | `prop:affine-subspaces-and-directions` | Mathlib |  |
+| `AffineSubspace.toNormedAddTorsor` | Mathlib | instance | `Mathlib/Analysis/Normed/Group/AddTorsor.lean`, line 62 | `def:euclidean-lines` | Mathlib |  |
 | `AhlswedeZhang.IsAntichain.le_infSum` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 370 | `cor:lym-deficiency` | Mathlib |  |
 | `AhlswedeZhang.infSum` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 348 | `thm:ahlswede-zhang` | Mathlib |  |
 | `AhlswedeZhang.infSum_compls_add_supSum` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 399 | `cor:ahlswede-zhang-dual` | Mathlib |  |
@@ -454,9 +559,30 @@ group.
 | `AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen` | Mathlib | instance | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 914 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
 | `AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk` | Mathlib | instance | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 906 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
 | `AlgebraicGeometry.StructureSheaf.globalSectionsIso` | Mathlib | def | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 926 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
+| `AlgebraicTopology.AlternatingFaceMapComplex.d_squared` | Mathlib | theorem | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 74 | `prop:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.HigherFacesVanish.of_P` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/Projections.lean`, line 94 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.PInfty` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/PInfty.lean`, line 54 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.PInfty_f_idem` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/PInfty.lean`, line 94 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.PInfty_f_naturality` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/PInfty.lean`, line 81 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.decomposition_Q` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean`, line 54 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.homotopyEquivNormalizedMooreComplexAlternatingFaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean`, line 82 | `thm:normalisation` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.homotopyPInftyToId` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean`, line 65 | `lem:normalisation-homotopy` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.splitMonoInclusionOfMooreComplexMap` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/Normalized.lean`, line 115 | `thm:normalisation` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 319 | `def:dold-kan-functor`, `prop:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀.Obj.Termwise.mapMono` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 91 | `def:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀.Obj.mapMono_on_summand_id` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 267 | `prop:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.Γ₀.splitting` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean`, line 224 | `prop:dold-kan-functor` | Mathlib |  |
+| `AlgebraicTopology.DoldKan.σ_comp_PInfty` | Mathlib | theorem | `Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean`, line 122 | `lem:normalisation-projector` | Mathlib |  |
+| `AlgebraicTopology.alternatingCofaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 341 | `def:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.alternatingFaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 160 | `def:alternating-face-map-complex`, `prop:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.inclusionOfMooreComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 294 | `def:normalised-chain-complex` | Mathlib |  |
+| `AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 123 | `thm:singular-homology-axioms` | Mathlib |  |
+| `AlgebraicTopology.map_alternatingFaceMapComplex` | Mathlib | theorem | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 192 | `prop:alternating-face-map-complex` | Mathlib |  |
+| `AlgebraicTopology.normalizedMooreComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/MooreComplex.lean`, line 158 | `def:normalised-chain-complex` | Mathlib |  |
 | `AlgebraicTopology.singularChainComplexFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 39 | `def:singular-homology` | Mathlib |  |
 | `AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 107 | `prop:singular-homology-components` | Mathlib |  |
 | `AlgebraicTopology.singularHomologyFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 54 | `def:singular-homology` | Mathlib |  |
+| `AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 133 | `thm:singular-homology-axioms` | Mathlib |  |
 | `AlternatingMap` | Mathlib | structure | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 71 | `def:alternating-map`, `def:alternating-multilinear-map`, `def:alternatisation-of-a-multilinear-map` | Mathlib |  |
 | `AlternatingMap.alternatizeUncurryFin` | Mathlib | def | `Mathlib/LinearAlgebra/Alternating/Uncurry/Fin.lean`, line 101 | `prop:alternating-sums-of-alternating-maps` | Mathlib |  |
 | `AlternatingMap.alternatizeUncurryFinLM` | Mathlib | def | `Mathlib/LinearAlgebra/Alternating/Uncurry/Fin.lean`, line 143 | `prop:alternating-sums-of-alternating-maps` | Mathlib |  |
@@ -588,6 +714,7 @@ group.
 | `ArithmeticFunction.sigma` | Mathlib | def | `Mathlib/NumberTheory/ArithmeticFunction/Misc.lean`, line 145 | `def:divisor-functions` | Mathlib |  |
 | `ArithmeticFunction.sigma_apply_prime_pow` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/Misc.lean`, line 167 | `prop:divisor-functions` | Mathlib |  |
 | `ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean`, line 265 | `ex:moebius-inversion` | Mathlib |  |
+| `ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq_on` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean`, line 344 | `cor:number-of-periodic-orbits` | Mathlib |  |
 | `ArithmeticFunction.sum_moebius_mul_log_eq` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean`, line 133 | `prop:von-mangoldt-sum` | Mathlib |  |
 | `ArithmeticFunction.vonMangoldt` | Mathlib | def | `Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean`, line 65 | `def:von-mangoldt-function` | Mathlib |  |
 | `ArithmeticFunction.vonMangoldt.LFunctionResidueClassAux` | Mathlib | abbrev | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 260 | `prop:von-mangoldt-progression` | Mathlib |  |
@@ -604,6 +731,20 @@ group.
 | `ArzelaAscoli.compactSpace_of_isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 456 | `thm:arzela-ascoli` | Mathlib |  |
 | `ArzelaAscoli.isCompact_closure_of_isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 474 | `thm:arzela-ascoli` | Mathlib |  |
 | `ArzelaAscoli.isCompact_of_equicontinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 499 | `thm:arzela-ascoli` | Mathlib |  |
+| `AugmentedSimplexCategory` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean`, line 35 | `def:augmented-simplex-category` | Mathlib |  |
+| `AugmentedSimplexCategory.associator` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 99 | `prop:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.equivAugmentedCosimplicialObject` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean`, line 54 | `prop:augmented-objects-as-functors` | Mathlib |  |
+| `AugmentedSimplexCategory.equivAugmentedSimplicialObject` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean`, line 97 | `prop:augmented-objects-as-functors` | Mathlib |  |
+| `AugmentedSimplexCategory.inclusion` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean`, line 43 | `def:augmented-simplex-category` | Mathlib |  |
+| `AugmentedSimplexCategory.inl` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 159 | `def:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.inl_comp_tensorHom` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 227 | `prop:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.inr` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 164 | `def:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.inr_comp_tensorHom` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 253 | `prop:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.tensorHom` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 81 | `def:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.tensorHom_comp_tensorHom` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 342 | `prop:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.tensorObj` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 55 | `def:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.tensorObj_hom_ext` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 195 | `prop:ordinal-sum` | Mathlib |  |
+| `AugmentedSimplexCategory.tensor_id` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean`, line 347 | `prop:ordinal-sum` | Mathlib |  |
 | `BaireMeasurableSet` | Mathlib | def | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 88 | `def:baire-property` | Mathlib |  |
 | `BaireMeasurableSet.compl` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 107 | `prop:baire-property` | Mathlib |  |
 | `BaireMeasurableSet.iUnion` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 114 | `prop:baire-property` | Mathlib |  |
@@ -1247,30 +1388,84 @@ group.
 | `CategoryTheory.AB5` | Mathlib | abbrev | `Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Basic.lean`, line 151 | `def:grothendieck-axioms` | Mathlib |  |
 | `CategoryTheory.AB5Star` | Mathlib | abbrev | `Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Basic.lean`, line 185 | `def:grothendieck-axioms` | Mathlib |  |
 | `CategoryTheory.Abelian` | Mathlib | class | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 111 | `def:abelian-category` | Mathlib |  |
-| `CategoryTheory.Abelian.Ext` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 117 | `def:tor-ext` | Mathlib |  |
-| `CategoryTheory.Abelian.Ext.addEquiv₀` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 316 | `prop:tor-ext` | Mathlib |  |
-| `CategoryTheory.Abelian.Ext.covariantSequence_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 146 | `prop:tor-ext` | Mathlib |  |
-| `CategoryTheory.Abelian.Ext.eq_zero_of_projective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/EnoughProjectives.lean`, line 98 | `prop:tor-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.DoldKan.equivalence` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/Equivalence.lean`, line 166 | `thm:dold-kan` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 117 | `def:ext-groups`, `def:tor-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.addEquivBiproduct` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 489 | `prop:composition-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.addEquiv₀` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 316 | `prop:ext-in-low-degrees`, `prop:tor-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.add_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 266 | `prop:composition-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.biproductAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 472 | `prop:composition-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.comp` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 127 | `def:ext-groups` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.comp_add` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 271 | `prop:composition-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.comp_assoc` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 131 | `prop:composition-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.comp_mk₀_id` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 302 | `prop:composition-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.contravariantSequence_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 285 | `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.contravariant_sequence_exact₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 294 | `cor:dimension-shifting`, `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.contravariant_sequence_exact₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 302 | `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.contravariant_sequence_exact₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 309 | `cor:dimension-shifting`, `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.covariantSequence_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 146 | `prop:tor-ext`, `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.covariant_sequence_exact₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 155 | `cor:dimension-shifting`, `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.covariant_sequence_exact₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 163 | `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.covariant_sequence_exact₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean`, line 170 | `cor:dimension-shifting`, `thm:long-exact-sequences-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.eq_zero_of_injective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/EnoughInjectives.lean`, line 100 | `cor:dimension-shifting`, `thm:projective-objects-and-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.eq_zero_of_projective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/EnoughProjectives.lean`, line 98 | `cor:dimension-shifting`, `prop:tor-ext`, `thm:projective-objects-and-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.homEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 159 | `def:ext-groups` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.mapExactFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean`, line 125 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.mapExactFunctor_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean`, line 218 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.mapExactFunctor_comp_mk₀_natTransApp` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean`, line 260 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.mapExactFunctor_extClass` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean`, line 225 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.mk₀_bijective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 203 | `prop:ext-in-low-degrees` | Mathlib |  |
+| `CategoryTheory.Abelian.Ext.mk₀_id_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 297 | `prop:composition-of-ext` | Mathlib |  |
+| `CategoryTheory.Abelian.LeftResolution` | Mathlib | structure | `Mathlib/Algebra/Homology/LeftResolution/Basic.lean`, line 37 | `thm:functorial-left-resolutions` | Mathlib |  |
+| `CategoryTheory.Abelian.LeftResolution.chainComplexFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/LeftResolution/Basic.lean`, line 186 | `thm:functorial-left-resolutions` | Mathlib |  |
+| `CategoryTheory.Abelian.LeftResolution.exactAt_map_chainComplex_succ` | Mathlib | lemma | `Mathlib/Algebra/Homology/LeftResolution/Basic.lean`, line 99 | `thm:functorial-left-resolutions` | Mathlib |  |
+| `CategoryTheory.Abelian.LeftResolution.reduced` | Mathlib | def | `Mathlib/Algebra/Homology/LeftResolution/Reduced.lean`, line 119 | `thm:functorial-left-resolutions` | Mathlib |  |
 | `CategoryTheory.Abelian.Pseudoelement` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Pseudoelements.lean`, line 138 | `thm:diagram-lemmas` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject` | Mathlib | structure | `Mathlib/Algebra/Homology/SpectralObject/Basic.lean`, line 41 | `def:spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.E` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/Page.lean`, line 66 | `def:terms-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.EIsoH` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/Page.lean`, line 663 | `prop:terms-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.E₂SpectralSequence` | Mathlib | abbrev | `Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean`, line 640 | `thm:spectral-sequence-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.Hom` | Mathlib | structure | `Mathlib/Algebra/Homology/SpectralObject/Basic.lean`, line 165 | `def:spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.coreE₂Cohomological` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/HasSpectralSequence.lean`, line 142 | `thm:spectral-sequence-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.d` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/Differentials.lean`, line 49 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.dCokernelSequence_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/Homology.lean`, line 59 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.dHomologyData` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/Homology.lean`, line 136 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.dHomologyIso` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/Homology.lean`, line 149 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.dKernelSequence_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/Homology.lean`, line 87 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.d_d` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/Differentials.lean`, line 94 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.d_ιE_fromOpcycles` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/Differentials.lean`, line 71 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.isZero_H_obj_of_isIso` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/Page.lean`, line 160 | `prop:terms-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequence` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean`, line 471 | `thm:spectral-sequence-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequenceFirstPageXIso` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/FirstPage.lean`, line 77 | `thm:spectral-sequence-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequencePageXIso` | Mathlib | def | `Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean`, line 480 | `thm:spectral-sequence-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequence_first_page_d_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/FirstPage.lean`, line 113 | `thm:spectral-sequence-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequence_page_d_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/SpectralSequence.lean`, line 492 | `thm:spectral-sequence-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.toCycles_πE_d` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/Differentials.lean`, line 60 | `thm:differentials-of-a-spectral-object` | Mathlib |  |
+| `CategoryTheory.Abelian.SpectralObject.δ_δ` | Mathlib | lemma | `Mathlib/Algebra/Homology/SpectralObject/Basic.lean`, line 156 | `prop:terms-of-a-spectral-object` | Mathlib |  |
 | `CategoryTheory.Abelian.coimageImageComparison` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Images.lean`, line 84 | `def:strict-morphism` | Mathlib |  |
 | `CategoryTheory.Abelian.coimage_image_factorisation` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/Images.lean`, line 93 | `def:strict-morphism` | Mathlib |  |
 | `CategoryTheory.Abelian.epiIsCokernelOfKernel` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 474 | `thm:abelian-properties` | Mathlib |  |
+| `CategoryTheory.Abelian.epi_kernel_map_of_isPushout` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/CommSq.lean`, line 147 | `thm:squares-and-exact-sequences` | Mathlib |  |
+| `CategoryTheory.Abelian.epi_of_epi_of_epi_of_mono` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`, line 122 | `thm:five-lemma` | Mathlib |  |
+| `CategoryTheory.Abelian.extFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean`, line 433 | `prop:composition-of-ext` | Mathlib |  |
 | `CategoryTheory.Abelian.freyd_mitchell` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/FreydMitchell.lean`, line 168 | `thm:freyd-mitchell` | Mathlib |  |
 | `CategoryTheory.Abelian.hasFiniteColimits` | Mathlib | instance | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 571 | `thm:abelian-properties` | Mathlib |  |
 | `CategoryTheory.Abelian.hasFiniteLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 568 | `thm:abelian-properties` | Mathlib |  |
 | `CategoryTheory.Abelian.image` | Mathlib | abbrev | `Mathlib/CategoryTheory/Abelian/Images.lean`, line 48 | `def:strict-morphism` | Mathlib |  |
 | `CategoryTheory.Abelian.image.fac` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/Images.lean`, line 63 | `thm:abelian-properties` | Mathlib |  |
 | `CategoryTheory.Abelian.imageStrongEpiMonoFactorisation` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 345 | `thm:abelian-properties` | Mathlib |  |
-| `CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`, line 137 | `thm:diagram-lemmas` | Mathlib |  |
+| `CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`, line 137 | `thm:diagram-lemmas`, `thm:five-lemma` | Mathlib |  |
 | `CategoryTheory.Abelian.monoIsKernelOfCokernel` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 481 | `thm:abelian-properties` | Mathlib |  |
-| `CategoryTheory.Abelian.mono_cokernel_map_of_isPullback` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/CommSq.lean`, line 134 | `thm:diagram-lemmas` | Mathlib |  |
+| `CategoryTheory.Abelian.mono_cokernel_map_of_isPullback` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/CommSq.lean`, line 134 | `thm:diagram-lemmas`, `thm:squares-and-exact-sequences` | Mathlib |  |
 | `CategoryTheory.Abelian.mono_inl_of_isColimit` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 784 | `thm:abelian-properties` | Mathlib |  |
+| `CategoryTheory.Abelian.mono_of_epi_of_mono_of_mono` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`, line 88 | `thm:five-lemma` | Mathlib |  |
 | `CategoryTheory.Abelian.ofCoimageImageComparisonIsIso` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Basic.lean`, line 259 | `def:abelian-category` | Mathlib |  |
 | `CategoryTheory.Adjunction` | Mathlib | structure | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 108 | `def:adjunction`, `def:unit-counit`, `thm:adjunction-unit-counit` | Mathlib |  |
 | `CategoryTheory.Adjunction.CoreHomEquiv` | Mathlib | structure | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 348 | `thm:adjunction-unit-counit` | Mathlib |  |
 | `CategoryTheory.Adjunction.adjToMonadIso` | Mathlib | def | `Mathlib/CategoryTheory/Monad/Adjunction.lean`, line 81 | `def:eilenberg-moore` | Mathlib |  |
 | `CategoryTheory.Adjunction.comp` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 560 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Adjunction.counit_isIso_of_R_fully_faithful` | Mathlib | instance | `Mathlib/CategoryTheory/Adjunction/FullyFaithful.lean`, line 92 | `def:reflective-subcategory` | Mathlib |  |
+| `CategoryTheory.Adjunction.extEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/MapAdjunction.lean`, line 43 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Adjunction.hasLiftingProperty_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean`, line 96 | `prop:lifting-adjunction` | Mathlib |  |
 | `CategoryTheory.Adjunction.homEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 159 | `def:adjunction`, `thm:adjunction-unit-counit` | Mathlib |  |
 | `CategoryTheory.Adjunction.homEquiv_counit` | Mathlib | alias | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 181 | `def:unit-counit` | Mathlib |  |
 | `CategoryTheory.Adjunction.homEquiv_unit` | Mathlib | alias | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 180 | `def:unit-counit` | Mathlib |  |
@@ -1288,20 +1483,34 @@ group.
 | `CategoryTheory.Adjunction.rightAdjointUniq` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 98 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Adjunction.rightAdjointUniq_hom_counit` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 128 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Adjunction.rightAdjoint_preservesLimits` | Mathlib | lemma | `Mathlib/CategoryTheory/Adjunction/Limits.lean`, line 197 | `cor:adjoints-abelian`, `thm:adjoints-preserve-limits` | Mathlib |  |
+| `CategoryTheory.Adjunction.strongEpi_map_of_strongEpi` | Mathlib | theorem | `Mathlib/CategoryTheory/Functor/EpiMono.lean`, line 234 | `prop:adjoints-special-epi` | Mathlib |  |
 | `CategoryTheory.Adjunction.toMonad` | Mathlib | def | `Mathlib/CategoryTheory/Monad/Adjunction.lean`, line 48 | `prop:monad-from-adjunction` | Mathlib |  |
 | `CategoryTheory.Adjunction.unit_leftAdjointUniq_hom` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 43 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Adjunction.unit_rightAdjointUniq_hom` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Unique.lean`, line 116 | `prop:adjoints-unique` | Mathlib |  |
 | `CategoryTheory.Arrow` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Arrow.lean`, line 34 | `def:comma-category` | Mathlib |  |
+| `CategoryTheory.Arrow.AugmentedCechNerve.extraDegeneracy` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 365 | `prop:cech-nerve-section` | Mathlib |  |
+| `CategoryTheory.Arrow.augmentedCechNerve` | Mathlib | def | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 69 | `def:cech-nerve` | Mathlib |  |
+| `CategoryTheory.Arrow.cechNerve` | Mathlib | def | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 52 | `def:cech-nerve` | Mathlib |  |
 | `CategoryTheory.Aut` | Mathlib | structure | `Mathlib/CategoryTheory/Endomorphism.lean`, line 122 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.Balanced` | Mathlib | class | `Mathlib/CategoryTheory/Balanced.lean`, line 34 | `def:balanced-category` | Mathlib |  |
+| `CategoryTheory.Bicategory` | Mathlib | class | `Mathlib/CategoryTheory/Bicategory/Basic.lean`, line 61 | `def:strict-2-category` | Mathlib |  |
 | `CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan` | Mathlib | def | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 48 | `thm:adjoints-as-kan` | Mathlib |  |
+| `CategoryTheory.Bicategory.Equivalence` | Mathlib | structure | `Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean`, line 242 | `def:2-category-equivalence` | Mathlib |  |
 | `CategoryTheory.Bicategory.LeftExtension.IsAbsKan.adjunction` | Mathlib | def | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 105 | `thm:adjoints-as-kan` | Mathlib |  |
 | `CategoryTheory.Bicategory.LeftExtension.IsKan.adjunction` | Mathlib | def | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 81 | `thm:adjoints-as-kan` | Mathlib |  |
+| `CategoryTheory.Bicategory.Strict` | Mathlib | class | `Mathlib/CategoryTheory/Bicategory/Strict/Basic.lean`, line 43 | `def:strict-2-category` | Mathlib |  |
 | `CategoryTheory.Bicategory.isLeftAdjoint_tfae` | Mathlib | theorem | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 109 | `thm:adjoints-as-kan` | Mathlib |  |
 | `CategoryTheory.CartesianMonoidalCategory.ofChosenFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 182 | `prop:cartesian-tensor-products` | Mathlib |  |
 | `CategoryTheory.CartesianMonoidalCategory.ofHasFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 221 | `prop:cartesian-tensor-products` | Mathlib |  |
+| `CategoryTheory.Cat.bicategory` | Mathlib | instance | `Mathlib/CategoryTheory/Category/Cat.lean`, line 227 | `prop:2-category-whiskering` | Mathlib |  |
+| `CategoryTheory.Cat.bicategory.strict` | Mathlib | instance | `Mathlib/CategoryTheory/Category/Cat.lean`, line 239 | `prop:2-category-whiskering` | Mathlib |  |
 | `CategoryTheory.Category` | Mathlib | class | `Mathlib/CategoryTheory/Category/Basic.lean`, line 232 | `def:category` | Mathlib |  |
 | `CategoryTheory.Category.opposite` | Mathlib | instance | `Mathlib/CategoryTheory/Opposites.lean`, line 115 | `def:opposite-category` | Mathlib |  |
 | `CategoryTheory.CategoryOfElements.costructuredArrowYonedaEquivalence` | Mathlib | alias | `Mathlib/CategoryTheory/Elements.lean`, line 457 | `def:presheaf-elements` | Mathlib |  |
+| `CategoryTheory.Codiscrete.equivFun` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveCodiscrete.lean`, line 36 | `prop:nerve-preorders`, `prop:walking-isomorphism` | Mathlib |  |
+| `CategoryTheory.CohomologicalSpectralSequence` | Mathlib | abbrev | `Mathlib/Algebra/Homology/SpectralSequence/Basic.lean`, line 110 | `def:spectral-sequence` | Mathlib |  |
+| `CategoryTheory.CommSq.isColimitEquivIsColimitCokernelCofork` | Mathlib | def | `Mathlib/Algebra/Homology/CommSq.lean`, line 62 | `thm:squares-and-exact-sequences` | Mathlib |  |
+| `CategoryTheory.CommSq.isLimitEquivIsLimitKernelFork` | Mathlib | def | `Mathlib/Algebra/Homology/CommSq.lean`, line 141 | `thm:squares-and-exact-sequences` | Mathlib |  |
 | `CategoryTheory.Comma` | Mathlib | structure | `Mathlib/CategoryTheory/Comma/Basic.lean`, line 67 | `def:comma-category` | Mathlib |  |
 | `CategoryTheory.Comma.coconeOfPreservesIsColimit` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Comma.lean`, line 161 | `prop:comma-limits` | Mathlib |  |
 | `CategoryTheory.Comma.coneOfPreservesIsLimit` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Comma.lean`, line 100 | `prop:comma-limits` | Mathlib |  |
@@ -1312,14 +1521,21 @@ group.
 | `CategoryTheory.Comma.hasLimitsOfSize` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Comma.lean`, line 174 | `prop:comma-limits` | Mathlib |  |
 | `CategoryTheory.Comma.natTrans` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Basic.lean`, line 153 | `def:comma-category` | Mathlib |  |
 | `CategoryTheory.CommaMorphism` | Mathlib | structure | `Mathlib/CategoryTheory/Comma/Basic.lean`, line 91 | `def:comma-category` | Mathlib |  |
-| `CategoryTheory.ComposableArrows.Exact` | Mathlib | structure | `Mathlib/Algebra/Homology/ExactSequence.lean`, line 130 | `def:exact-sequence` | Mathlib |  |
+| `CategoryTheory.ComposableArrows.Exact` | Mathlib | structure | `Mathlib/Algebra/Homology/ExactSequence.lean`, line 130 | `def:exact-sequence`, `prop:four-term-exact-sequences` | Mathlib |  |
+| `CategoryTheory.ComposableArrows.Exact.cokerIsoKer` | Mathlib | def | `Mathlib/Algebra/Homology/ExactSequenceFour.lean`, line 185 | `prop:four-term-exact-sequences` | Mathlib |  |
+| `CategoryTheory.ComposableArrows.Exact.isIso_map'` | Mathlib | lemma | `Mathlib/Algebra/Homology/ExactSequence.lean`, line 327 | `prop:four-term-exact-sequences` | Mathlib |  |
+| `CategoryTheory.Congruence` | Mathlib | class | `Mathlib/CategoryTheory/Quotient.lean`, line 107 | `def:congruence` | Mathlib |  |
 | `CategoryTheory.ConnectedComponents` | Mathlib | def | `Mathlib/CategoryTheory/ConnectedComponents.lean`, line 43 | `def:connected-category` | Mathlib |  |
 | `CategoryTheory.ConnectedComponents.Component` | Mathlib | abbrev | `Mathlib/CategoryTheory/ConnectedComponents.lean`, line 91 | `prop:category-components` | Mathlib |  |
 | `CategoryTheory.Coreflective` | Mathlib | class | `Mathlib/CategoryTheory/Adjunction/Reflective.lean`, line 180 | `def:reflective-subcategory` | Mathlib |  |
 | `CategoryTheory.CostructuredArrow.toOverCompOverEquivPresheafCostructuredArrow` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean`, line 617 | `thm:slice-of-presheaves` | Mathlib |  |
 | `CategoryTheory.Coyoneda.fullyFaithful` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 198 | `cor:yoneda-embedding` | Mathlib |  |
 | `CategoryTheory.CreatesLimit` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Creates.lean`, line 72 | `def:preserve-reflect-create` | Mathlib |  |
+| `CategoryTheory.DerivedCategory.map_triangleOfSESδ` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean`, line 61 | `thm:exact-functors-and-derived-categories` | Mathlib |  |
 | `CategoryTheory.DinatTrans` | Mathlib | structure | `Mathlib/CategoryTheory/DinatTrans.lean`, line 39 | `def:dinatural-transformation` | Mathlib |  |
+| `CategoryTheory.EffectiveEpi` | Mathlib | class | `Mathlib/CategoryTheory/EffectiveEpi/Basic.lean`, line 71 | `def:effective-epimorphism` | Mathlib |  |
+| `CategoryTheory.EffectiveEpiFamily` | Mathlib | class | `Mathlib/CategoryTheory/EffectiveEpi/Basic.lean`, line 141 | `def:effective-epimorphism` | Mathlib |  |
+| `CategoryTheory.EffectiveEpiStruct.isColimitCoforkOfIsPullback` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 523 | `thm:regular-effective` | Mathlib |  |
 | `CategoryTheory.EffectiveEquivalenceRelation` | Mathlib | structure | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 256 | `def:barr-exact-category` | Mathlib |  |
 | `CategoryTheory.EffectiveEquivalenceRelation.isCoequalizer` | Mathlib | def | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 271 | `def:barr-exact-category` | Mathlib |  |
 | `CategoryTheory.Enriched.FunctorCategory.enrichedHom` | Mathlib | abbrev | `Mathlib/CategoryTheory/Enriched/FunctorCategory.lean`, line 63 | `thm:natural-transformations-end` | Mathlib |  |
@@ -1335,6 +1551,8 @@ group.
 | `CategoryTheory.Equivalence.toAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Basic.lean`, line 712 | `prop:adjoint-equivalence` | Mathlib |  |
 | `CategoryTheory.Equivalence.trans` | Mathlib | def | `Mathlib/CategoryTheory/Equivalence.lean`, line 369 | `def:equivalence-of-categories` | Mathlib |  |
 | `CategoryTheory.EquivalenceRelation` | Mathlib | structure | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 83 | `def:barr-exact-category` | Mathlib |  |
+| `CategoryTheory.ExtremalEpi` | Mathlib | class | `Mathlib/CategoryTheory/ExtremalEpi.lean`, line 41 | `def:strong-epimorphism` | Mathlib |  |
+| `CategoryTheory.ExtremalEpi.mk_of_hasEqualizers` | Mathlib | lemma | `Mathlib/CategoryTheory/ExtremalEpi.lean`, line 51 | `prop:strong-extremal` | Mathlib |  |
 | `CategoryTheory.FreeMonoidalCategory` | Mathlib | inductive | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 53 | `def:free-monoidal-category-on-a-set` | Mathlib |  |
 | `CategoryTheory.FreeMonoidalCategory.Hom` | Mathlib | inductive | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 68 | `def:free-monoidal-category-on-a-set` | Mathlib |  |
 | `CategoryTheory.FreeMonoidalCategory.HomEquiv` | Mathlib | inductive | `Mathlib/CategoryTheory/Monoidal/Free/Basic.lean`, line 85 | `def:free-monoidal-category-on-a-set` | Mathlib |  |
@@ -1367,6 +1585,7 @@ group.
 | `CategoryTheory.Functor.Final.zigzag_of_eqvGen_colimitTypeRel` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Final.lean`, line 449 | `lem:hom-colimit-components` | Mathlib |  |
 | `CategoryTheory.Functor.Full` | Mathlib | class | `Mathlib/CategoryTheory/Functor/FullyFaithful.lean`, line 47 | `def:full-faithful` | Mathlib |  |
 | `CategoryTheory.Functor.FullyFaithful` | Mathlib | structure | `Mathlib/CategoryTheory/Functor/FullyFaithful.lean`, line 132 | `def:full-faithful` | Mathlib |  |
+| `CategoryTheory.Functor.FullyFaithful.reflectsIsomorphisms` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean`, line 55 | `prop:conservative-basic` | Mathlib |  |
 | `CategoryTheory.Functor.HasPointwiseLeftKanExtension` | Mathlib | abbrev | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 54 | `def:pointwise-kan-extension` | Mathlib |  |
 | `CategoryTheory.Functor.Initial` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Final.lean`, line 103 | `def:final-functor` | Mathlib |  |
 | `CategoryTheory.Functor.Initial.isLimitWhiskerEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Final.lean`, line 638 | `thm:final-functor-colimits` | Mathlib |  |
@@ -1376,9 +1595,11 @@ group.
 | `CategoryTheory.Functor.IsDense` | Mathlib | class | `Mathlib/CategoryTheory/Functor/KanExtension/Dense.lean`, line 49 | `def:dense-functor` | Mathlib |  |
 | `CategoryTheory.Functor.IsEquivalence` | Mathlib | class | `Mathlib/CategoryTheory/Equivalence.lean`, line 590 | `thm:equivalence-criterion` | Mathlib |  |
 | `CategoryTheory.Functor.IsEquivalence.mk'` | Mathlib | lemma | `Mathlib/CategoryTheory/Equivalence.lean`, line 608 | `thm:equivalence-criterion` | Mathlib |  |
+| `CategoryTheory.Functor.IsLeftDerivedFunctor` | Mathlib | class | `Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean`, line 53 | `def:right-derived-functor` | Mathlib |  |
 | `CategoryTheory.Functor.IsLeftKanExtension` | Mathlib | class | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 177 | `def:kan-extension` | Mathlib |  |
 | `CategoryTheory.Functor.IsLocalization` | Mathlib | class | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 53 | `def:categorical-localisation` | Mathlib |  |
 | `CategoryTheory.Functor.IsRepresentable` | Mathlib | class | `Mathlib/CategoryTheory/Yoneda.lean`, line 515 | `def:representable-functor` | Mathlib |  |
+| `CategoryTheory.Functor.IsRightDerivedFunctor` | Mathlib | class | `Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean`, line 53 | `def:right-derived-functor` | Mathlib |  |
 | `CategoryTheory.Functor.IsRightKanExtension` | Mathlib | class | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 79 | `def:kan-extension` | Mathlib |  |
 | `CategoryTheory.Functor.LaxMonoidal` | Mathlib | class | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 65 | `def:lax-monoidal-functor` | Mathlib |  |
 | `CategoryTheory.Functor.LaxMonoidal.comp` | Mathlib | instance | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 230 | `prop:composition-monoidal-functors` | Mathlib |  |
@@ -1391,6 +1612,10 @@ group.
 | `CategoryTheory.Functor.LeftExtension.coconeAt` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 226 | `def:pointwise-kan-extension` | Mathlib |  |
 | `CategoryTheory.Functor.Monoidal` | Mathlib | class | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 387 | `def:strong-monoidal-functor` | Mathlib |  |
 | `CategoryTheory.Functor.Monoidal.ofLaxMonoidal` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Functor.lean`, line 753 | `def:strong-monoidal-functor` | Mathlib |  |
+| `CategoryTheory.Functor.PreservesHomology` | Mathlib | class | `Mathlib/Algebra/Homology/ShortComplex/PreservesHomology.lean`, line 42 | `thm:exact-functors-and-homology` | Mathlib |  |
+| `CategoryTheory.Functor.PullbackObjObj` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/PullbackObjObj.lean`, line 323 | `def:pushout-product` | Mathlib |  |
+| `CategoryTheory.Functor.PushoutObjObj` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/PullbackObjObj.lean`, line 73 | `def:pushout-product` | Mathlib |  |
+| `CategoryTheory.Functor.ReflectsIsomorphisms` | Mathlib | class | `Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean`, line 39 | `def:conservative-functor` | Mathlib |  |
 | `CategoryTheory.Functor.RepresentableBy` | Mathlib | structure | `Mathlib/CategoryTheory/Yoneda.lean`, line 283 | `def:representable-functor` | Mathlib |  |
 | `CategoryTheory.Functor.RepresentableBy.toIso` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 398 | `def:representable-functor` | Mathlib |  |
 | `CategoryTheory.Functor.RepresentableBy.uniqueUpToIso` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 342 | `cor:representing-object-unique` | Mathlib |  |
@@ -1404,10 +1629,13 @@ group.
 | `CategoryTheory.Functor.asEquivalence` | Mathlib | def | `Mathlib/CategoryTheory/Equivalence.lean`, line 627 | `thm:equivalence-criterion` | Mathlib |  |
 | `CategoryTheory.Functor.category` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/Category.lean`, line 56 | `def:functor-category` | Mathlib |  |
 | `CategoryTheory.Functor.colimitIsoOfIsLeftKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 893 | `thm:colimits-as-kan` | Mathlib |  |
+| `CategoryTheory.Functor.comp_natTransOfIsRightDerivedFunctorComp_app` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean`, line 69 | `thm:derived-functors-of-composites` | Mathlib |  |
+| `CategoryTheory.Functor.congruence_homRel` | Mathlib | instance | `Mathlib/CategoryTheory/Quotient.lean`, line 113 | `prop:functor-congruence` | Mathlib |  |
 | `CategoryTheory.Functor.coreflective'` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean`, line 271 | `prop:kan-fully-faithful`, `prop:presheaf-functoriality` | Mathlib |  |
 | `CategoryTheory.Functor.corepresentableByEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 404 | `def:representable-functor` | Mathlib |  |
 | `CategoryTheory.Functor.coreprx` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 629 | `def:universal-element` | Mathlib |  |
 | `CategoryTheory.Functor.denseAtEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/DenseAt.lean`, line 57 | `def:dense-functor` | Mathlib |  |
+| `CategoryTheory.Functor.epi_map_iff_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Functor/EpiMono.lean`, line 206 | `thm:exact-functors-and-homology` | Mathlib |  |
 | `CategoryTheory.Functor.exact_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 215 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.final_comp` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Final.lean`, line 838 | `prop:final-composition` | Mathlib |  |
 | `CategoryTheory.Functor.final_fromPUnit_of_isTerminal` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Final.lean`, line 912 | `prop:final-examples` | Mathlib |  |
@@ -1422,12 +1650,14 @@ group.
 | `CategoryTheory.Functor.final_of_exists_of_isFiltered_of_fullyFaithful` | Mathlib | theorem | `Mathlib/CategoryTheory/Filtered/Final.lean`, line 186 | `cor:final-full-subcategory` | Mathlib |  |
 | `CategoryTheory.Functor.final_of_final_comp` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Final.lean`, line 859 | `prop:final-composition` | Mathlib |  |
 | `CategoryTheory.Functor.final_of_isRightAdjoint` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Final.lean`, line 154 | `prop:final-examples` | Mathlib |  |
+| `CategoryTheory.Functor.functorHom` | Mathlib | abbrev | `Mathlib/CategoryTheory/Functor/FunctorHom.lean`, line 106 | `def:simplicial-function-complex` | Mathlib |  |
 | `CategoryTheory.Functor.hom` | Mathlib | def | `Mathlib/CategoryTheory/Functor/Hom.lean`, line 35 | `def:hom-functors` | Mathlib |  |
 | `CategoryTheory.Functor.homEquivOfIsLeftKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 209 | `prop:kan-adjunction` | Mathlib |  |
 | `CategoryTheory.Functor.homEquivOfIsRightKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 111 | `prop:kan-adjunction` | Mathlib |  |
-| `CategoryTheory.Functor.homologySequence_exact₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 223 | `thm:representable-exactness-for-triangles` | Mathlib |  |
-| `CategoryTheory.Functor.homologySequence_exact₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 209 | `thm:representable-exactness-for-triangles` | Mathlib |  |
-| `CategoryTheory.Functor.homologySequence_exact₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 217 | `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homRel` | Mathlib | def | `Mathlib/CategoryTheory/Quotient.lean`, line 41 | `prop:functor-congruence` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 223 | `thm:cohomology-of-cones`, `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 209 | `thm:cohomology-of-cones`, `thm:representable-exactness-for-triangles` | Mathlib |  |
+| `CategoryTheory.Functor.homologySequence_exact₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/HomologicalFunctor.lean`, line 217 | `thm:cohomology-of-cones`, `thm:representable-exactness-for-triangles` | Mathlib |  |
 | `CategoryTheory.Functor.initial_comp` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Final.lean`, line 855 | `prop:final-composition` | Mathlib |  |
 | `CategoryTheory.Functor.initial_of_adjunction` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Final.lean`, line 142 | `prop:final-examples` | Mathlib |  |
 | `CategoryTheory.Functor.isColimitCoconeOfIsLeftKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 875 | `thm:colimits-as-kan` | Mathlib |  |
@@ -1435,19 +1665,33 @@ group.
 | `CategoryTheory.Functor.isDense_iff_nonempty_isPointwiseLeftKanExtension` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/KanExtension/Dense.lean`, line 58 | `prop:dense-characterisation` | Mathlib |  |
 | `CategoryTheory.Functor.isEquivalence_iff_isIso_mapSkeleton` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 257 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Functor.isEquivalence_iff_isIso_of_skeletal` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 77 | `prop:skeleton-category` | Mathlib |  |
+| `CategoryTheory.Functor.isIso_natTransOfIsRightDerivedFunctorComp_app` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean`, line 74 | `thm:derived-functors-of-composites` | Mathlib |  |
 | `CategoryTheory.Functor.isLimitConeOfIsRightKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 927 | `thm:colimits-as-kan` | Mathlib |  |
+| `CategoryTheory.Functor.isZero_rightDerived_obj_injective_succ` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/RightDerived.lean`, line 150 | `thm:higher-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.lan` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean`, line 43 | `prop:kan-adjunction` | Mathlib |  |
 | `CategoryTheory.Functor.lanAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean`, line 140 | `cor:kan-existence`, `prop:kan-adjunction`, `prop:presheaf-functoriality` | Mathlib |  |
 | `CategoryTheory.Functor.lanCompColimIso` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean`, line 191 | `thm:colimits-as-kan` | Mathlib |  |
 | `CategoryTheory.Functor.leftKanExtensionUnique` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 250 | `prop:kan-adjunction` | Mathlib |  |
 | `CategoryTheory.Functor.limitIsoOfIsRightKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean`, line 945 | `thm:colimits-as-kan` | Mathlib |  |
 | `CategoryTheory.Functor.mapAut` | Mathlib | def | `Mathlib/CategoryTheory/Endomorphism.lean`, line 205 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
-| `CategoryTheory.Functor.mapHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 811 | `prop:chain-homotopy` | Mathlib |  |
+| `CategoryTheory.Functor.mapBifunctorHomologicalComplex` | Mathlib | def | `Mathlib/Algebra/Homology/Bifunctor.lean`, line 65 | `def:bifunctor-on-complexes` | Mathlib |  |
+| `CategoryTheory.Functor.mapDerivedCategory` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean`, line 45 | `thm:exact-functors-and-derived-categories` | Mathlib |  |
+| `CategoryTheory.Functor.mapDerivedCategoryCompIso` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean`, line 225 | `thm:exact-functors-and-derived-categories` | Mathlib |  |
+| `CategoryTheory.Functor.mapDerivedCategoryFactors` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean`, line 50 | `thm:exact-functors-and-derived-categories` | Mathlib |  |
+| `CategoryTheory.Functor.mapDerivedCategoryIdIso` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean`, line 173 | `thm:exact-functors-and-derived-categories` | Mathlib |  |
+| `CategoryTheory.Functor.mapExtAddHom` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean`, line 164 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Functor.mapExt_bijective_of_preservesInjectiveObjects` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/MapBijective.lean`, line 64 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Functor.mapExt_bijective_of_preservesProjectiveObjects` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/MapBijective.lean`, line 42 | `thm:exact-functors-and-ext` | Mathlib |  |
+| `CategoryTheory.Functor.mapHomologicalComplex` | Mathlib | def | `Mathlib/Algebra/Homology/Additive.lean`, line 102 | `thm:exact-functors-and-complexes` | Mathlib |  |
+| `CategoryTheory.Functor.mapHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 811 | `prop:chain-homotopy`, `prop:homotopies-of-complexes` | Mathlib |  |
+| `CategoryTheory.Functor.mapHomotopyCategory` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 233 | `thm:homotopy-category-of-complexes` | Mathlib |  |
 | `CategoryTheory.Functor.map_isIso` | Mathlib | instance | `Mathlib/CategoryTheory/Iso.lean`, line 501 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
+| `CategoryTheory.Functor.natTransOfIsRightDerivedFunctorComp` | Mathlib | def | `Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean`, line 54 | `thm:derived-functors-of-composites` | Mathlib |  |
 | `CategoryTheory.Functor.pointwiseLeftKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 574 | `cor:kan-existence`, `thm:pointwise-kan` | Mathlib |  |
 | `CategoryTheory.Functor.pointwiseLeftKanExtensionIsPointwiseLeftKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 613 | `thm:pointwise-kan` | Mathlib |  |
 | `CategoryTheory.Functor.pointwiseRightKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 677 | `cor:kan-existence`, `thm:pointwise-kan` | Mathlib |  |
 | `CategoryTheory.Functor.pointwiseRightKanExtensionIsPointwiseRightKanExtension` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean`, line 716 | `thm:pointwise-kan` | Mathlib |  |
+| `CategoryTheory.Functor.preservesEpimorphisms_of_adjunction` | Mathlib | theorem | `Mathlib/CategoryTheory/Functor/EpiMono.lean`, line 147 | `prop:adjoints-special-epi` | Mathlib |  |
 | `CategoryTheory.Functor.preservesFiniteColimits_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 172 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.preservesFiniteLimits_tfae` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean`, line 113 | `def:exact-functor-abelian`, `def:exact-functors` | Mathlib |  |
 | `CategoryTheory.Functor.preservesFiniteProductsOfAdditive` | Mathlib | instance | `Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean`, line 211 | `def:additive-category` | Mathlib |  |
@@ -1456,8 +1700,16 @@ group.
 | `CategoryTheory.Functor.ranAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean`, line 333 | `cor:kan-existence`, `prop:kan-adjunction`, `prop:presheaf-functoriality` | Mathlib |  |
 | `CategoryTheory.Functor.reflective'` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean`, line 422 | `prop:kan-fully-faithful`, `prop:presheaf-functoriality` | Mathlib |  |
 | `CategoryTheory.Functor.reprx` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 580 | `def:universal-element` | Mathlib |  |
+| `CategoryTheory.Functor.rightDerived` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/RightDerived.lean`, line 109 | `def:higher-derived-functors` | Mathlib |  |
+| `CategoryTheory.Functor.rightDerivedFunctorPlus` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean`, line 49 | `thm:existence-of-right-derived-functors` | Mathlib |  |
+| `CategoryTheory.Functor.rightDerivedFunctorPlusUnith` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean`, line 63 | `thm:existence-of-right-derived-functors` | Mathlib |  |
+| `CategoryTheory.Functor.rightDerivedZeroIsoSelf` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/RightDerived.lean`, line 364 | `thm:higher-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/Pullback.lean`, line 98 | `prop:direct-inverse-image` | Mathlib |  |
 | `CategoryTheory.Functor.toProfunctor` | Mathlib | def | `Mathlib/CategoryTheory/Profunctor/Basic.lean`, line 142 | `def:profunctor` | Mathlib |  |
+| `CategoryTheory.Functor.toRightDerivedZero` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/RightDerived.lean`, line 301 | `thm:higher-derived-functors` | Mathlib |  |
+| `CategoryTheory.FunctorToTypes.adj` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean`, line 58 | `thm:simplicial-exponential-law` | Mathlib |  |
+| `CategoryTheory.FunctorToTypes.functorHomEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean`, line 40 | `thm:simplicial-exponential-law` | Mathlib |  |
+| `CategoryTheory.FunctorToTypes.rightAdj` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean`, line 45 | `def:simplicial-function-complex` | Mathlib |  |
 | `CategoryTheory.GlueData.glued` | Mathlib | def | `Mathlib/CategoryTheory/GlueData.lean`, line 162 | `def:glued-space` | Mathlib |  |
 | `CategoryTheory.GlueData.ι` | Mathlib | def | `Mathlib/CategoryTheory/GlueData.lean`, line 166 | `def:glued-space` | Mathlib |  |
 | `CategoryTheory.GrothendieckTopology` | Mathlib | structure | `Mathlib/CategoryTheory/Sites/Grothendieck.lean`, line 72 | `def:grothendieck-topology` | Mathlib |  |
@@ -1465,12 +1717,40 @@ group.
 | `CategoryTheory.GrothendieckTopology.isIso_toSheafify` | Mathlib | theorem | `Mathlib/CategoryTheory/Sites/ConcreteSheafification.lean`, line 496 | `thm:associated-sheaf` | Mathlib |  |
 | `CategoryTheory.GrothendieckTopology.plusFunctor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Plus.lean`, line 186 | `thm:associated-sheaf` | Mathlib |  |
 | `CategoryTheory.Groupoid` | Mathlib | class | `Mathlib/CategoryTheory/Groupoid.lean`, line 43 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.HasLiftingProperty` | Mathlib | class | `Mathlib/CategoryTheory/LiftingProperties/Basic.lean`, line 47 | `def:lifting-property` | Mathlib |  |
+| `CategoryTheory.HasLiftingProperty.iff_op` | Mathlib | theorem | `Mathlib/CategoryTheory/LiftingProperties/Basic.lean`, line 76 | `prop:lifting-galois` | Mathlib |  |
 | `CategoryTheory.HasSheafify` | Mathlib | class | `Mathlib/CategoryTheory/Sites/Sheafification.lean`, line 49 | `thm:associated-sheaf`, `thm:sheafification-space` | Mathlib |  |
 | `CategoryTheory.HasShift` | Mathlib | class | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 67 | `def:integer-shift-of-category` | Mathlib |  |
+| `CategoryTheory.HomRel.CompClosure` | Mathlib | inductive | `Mathlib/CategoryTheory/Quotient.lean`, line 66 | `prop:generated-congruence` | Mathlib |  |
+| `CategoryTheory.Idempotents.DoldKan.equivalence` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/EquivalencePseudoabelian.lean`, line 95 | `thm:dold-kan` | Mathlib |  |
+| `CategoryTheory.Idempotents.Karoubi` | Mathlib | structure | `Mathlib/CategoryTheory/Idempotents/Karoubi.lean`, line 42 | `def:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.Karoubi.Biproducts.bicone` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/Biproducts.lean`, line 51 | `prop:karoubi-additive` | Mathlib |  |
+| `CategoryTheory.Idempotents.Karoubi.decompId` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Karoubi.lean`, line 257 | `thm:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.Karoubi.decomp_p` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Karoubi.lean`, line 261 | `thm:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.Karoubi.decomposition` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/Biproducts.lean`, line 122 | `prop:karoubi-additive` | Mathlib |  |
+| `CategoryTheory.Idempotents.Karoubi.karoubi_hasFiniteBiproducts` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Biproducts.lean`, line 77 | `prop:karoubi-additive` | Mathlib |  |
+| `CategoryTheory.Idempotents.Karoubi.retract` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/Karoubi.lean`, line 285 | `thm:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.fullyFaithfulToKaroubi` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/Karoubi.lean`, line 142 | `thm:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.functorExtension` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean`, line 215 | `thm:karoubi-universal` | Mathlib |  |
+| `CategoryTheory.Idempotents.functor_category_isIdempotentComplete` | Mathlib | instance | `Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean`, line 61 | `prop:karoubi-functor-category` | Mathlib |  |
+| `CategoryTheory.Idempotents.idem_of_id_sub_idem` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Basic.lean`, line 97 | `prop:idempotents-additive` | Mathlib |  |
+| `CategoryTheory.Idempotents.isIdempotentComplete_iff_hasEqualizer_of_id_and_idempotent` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Basic.lean`, line 64 | `prop:split-idempotent` | Mathlib |  |
+| `CategoryTheory.Idempotents.isIdempotentComplete_iff_idempotents_have_kernels` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Basic.lean`, line 102 | `prop:idempotents-additive` | Mathlib |  |
+| `CategoryTheory.Idempotents.isIdempotentComplete_iff_of_equivalence` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Basic.lean`, line 162 | `thm:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.isIdempotentComplete_iff_opposite` | Mathlib | theorem | `Mathlib/CategoryTheory/Idempotents/Basic.lean`, line 181 | `prop:split-idempotent` | Mathlib |  |
+| `CategoryTheory.Idempotents.isIdempotentComplete_of_abelian` | Mathlib | instance | `Mathlib/CategoryTheory/Idempotents/Basic.lean`, line 115 | `prop:idempotents-additive` | Mathlib |  |
+| `CategoryTheory.Idempotents.karoubiFunctorCategoryEmbedding` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean`, line 115 | `prop:karoubi-functor-category` | Mathlib |  |
+| `CategoryTheory.Idempotents.karoubiUniversal` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean`, line 221 | `thm:karoubi-universal` | Mathlib |  |
+| `CategoryTheory.Idempotents.toKaroubi` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/Karoubi.lean`, line 137 | `def:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.toKaroubi_isEquivalence` | Mathlib | instance | `Mathlib/CategoryTheory/Idempotents/Karoubi.lean`, line 230 | `thm:karoubi-envelope` | Mathlib |  |
+| `CategoryTheory.Idempotents.whiskeringLeftObjToKaroubiFullyFaithful` | Mathlib | def | `Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean`, line 257 | `thm:karoubi-universal` | Mathlib |  |
 | `CategoryTheory.Injective` | Mathlib | class | `Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean`, line 35 | `thm:grothendieck-injectives` | Mathlib |  |
 | `CategoryTheory.Injective.injective_iff_preservesEpimorphisms_preadditiveYoneda_obj` | Mathlib | theorem | `Mathlib/CategoryTheory/Preadditive/Yoneda/Injective.lean`, line 40 | `thm:grothendieck-injectives` | Mathlib |  |
+| `CategoryTheory.InjectiveResolution.extAddEquivCohomologyClass` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Injective/Ext.lean`, line 89 | `thm:ext-by-resolutions` | Mathlib |  |
+| `CategoryTheory.InjectiveResolution.isoRightDerivedObj` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/RightDerived.lean`, line 113 | `thm:higher-derived-functors` | Mathlib |  |
 | `CategoryTheory.IsConnected` | Mathlib | class | `Mathlib/CategoryTheory/IsConnected.lean`, line 76 | `def:connected-category` | Mathlib |  |
 | `CategoryTheory.IsConnected.of_any_functor_const_on_obj` | Mathlib | theorem | `Mathlib/CategoryTheory/IsConnected.lean`, line 138 | `prop:category-components` | Mathlib |  |
+| `CategoryTheory.IsDetector` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 552 | `def:separating-family` | Mathlib |  |
 | `CategoryTheory.IsEffectiveEquivalenceRelation` | Mathlib | class | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 266 | `def:barr-exact-category` | Mathlib |  |
 | `CategoryTheory.IsEquivalenceRelation` | Mathlib | class | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 96 | `def:barr-exact-category` | Mathlib |  |
 | `CategoryTheory.IsFiltered` | Mathlib | class | `Mathlib/CategoryTheory/Filtered/Basic.lean`, line 112 | `def:filtered` | Mathlib |  |
@@ -1480,12 +1760,14 @@ group.
 | `CategoryTheory.IsGrothendieckAbelian` | Mathlib | class | `Mathlib/CategoryTheory/Abelian/GrothendieckCategory/Basic.lean`, line 71 | `def:grothendieck-axioms` | Mathlib |  |
 | `CategoryTheory.IsGrothendieckAbelian.enoughInjectives` | Mathlib | instance | `Mathlib/CategoryTheory/Abelian/GrothendieckCategory/EnoughInjectives.lean`, line 377 | `thm:abelian-sheaves-site`, `thm:grothendieck-injectives`, `thm:sheaves-injectives` | Mathlib |  |
 | `CategoryTheory.IsGroupoid` | Mathlib | class | `Mathlib/CategoryTheory/Groupoid.lean`, line 120 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.IsIdempotentComplete` | Mathlib | class | `Mathlib/CategoryTheory/Idempotents/Basic.lean`, line 54 | `def:split-idempotent` | Mathlib |  |
 | `CategoryTheory.IsIso` | Mathlib | class | `Mathlib/CategoryTheory/Iso.lean`, line 239 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.IsIso.epi_of_iso` | Mathlib | instance | `Mathlib/CategoryTheory/Iso.lean`, line 289 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.IsKernelPair` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean`, line 53 | `def:special-limits` | Mathlib |  |
 | `CategoryTheory.IsKernelPair.equivalenceRelation` | Mathlib | def | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 104 | `def:barr-exact-category` | Mathlib |  |
 | `CategoryTheory.IsPreconnected` | Mathlib | class | `Mathlib/CategoryTheory/IsConnected.lean`, line 61 | `def:connected-category` | Mathlib |  |
 | `CategoryTheory.IsPullback` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean`, line 61 | `def:cartesian-square` | Mathlib |  |
+| `CategoryTheory.IsPullback.exact_shortComplex'` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/CommSq.lean`, line 116 | `thm:squares-and-exact-sequences` | Mathlib |  |
 | `CategoryTheory.IsPullback.isIso_fst_of_isIso` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 143 | `prop:pullback-stability` | Mathlib |  |
 | `CategoryTheory.IsPullback.isIso_snd_of_isIso` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 149 | `prop:pullback-stability` | Mathlib |  |
 | `CategoryTheory.IsPullback.mono_fst_of_mono` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 133 | `prop:pullback-stability` | Mathlib |  |
@@ -1497,13 +1779,15 @@ group.
 | `CategoryTheory.IsPushout` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean`, line 78 | `def:cartesian-square` | Mathlib |  |
 | `CategoryTheory.IsPushout.epi_inl_of_epi` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 506 | `prop:pullback-stability` | Mathlib |  |
 | `CategoryTheory.IsPushout.epi_inr_of_epi` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 512 | `prop:pullback-stability` | Mathlib |  |
+| `CategoryTheory.IsPushout.exact_shortComplex` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/CommSq.lean`, line 54 | `thm:squares-and-exact-sequences` | Mathlib |  |
 | `CategoryTheory.IsPushout.isIso_inl_of_isIso` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 515 | `prop:pullback-stability` | Mathlib |  |
 | `CategoryTheory.IsPushout.isIso_inr_of_isIso` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 521 | `prop:pullback-stability` | Mathlib |  |
 | `CategoryTheory.IsPushout.of_horiz_isIso` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 668 | `prop:pullback-stability` | Mathlib |  |
 | `CategoryTheory.IsPushout.of_vert_isIso` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 674 | `prop:pullback-stability` | Mathlib |  |
 | `CategoryTheory.IsPushout.paste_horiz_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 614 | `thm:pullback-pasting` | Mathlib |  |
 | `CategoryTheory.IsPushout.paste_vert_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean`, line 608 | `thm:pullback-pasting` | Mathlib |  |
-| `CategoryTheory.IsSeparator` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 544 | `def:grothendieck-axioms` | Mathlib |  |
+| `CategoryTheory.IsRegularMono` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 93 | `def:strong-epimorphism` | Mathlib |  |
+| `CategoryTheory.IsSeparator` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 544 | `def:grothendieck-axioms`, `def:separating-family` | Mathlib |  |
 | `CategoryTheory.IsSkeletonOf` | Mathlib | structure | `Mathlib/CategoryTheory/Skeletal.lean`, line 89 | `def:skeleton-category` | Mathlib |  |
 | `CategoryTheory.IsSplitEpi` | Mathlib | class | `Mathlib/CategoryTheory/EpiMono.lean`, line 79 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.IsSplitEpi.epi` | Mathlib | instance | `Mathlib/CategoryTheory/EpiMono.lean`, line 135 | `prop:special-morphisms` | Mathlib |  |
@@ -1515,7 +1799,17 @@ group.
 | `CategoryTheory.IsUniversallyEffectiveEquivalenceRelationCategory` | Mathlib | class | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 296 | `def:barr-exact-category` | Mathlib |  |
 | `CategoryTheory.Iso` | Mathlib | structure | `Mathlib/CategoryTheory/Iso.lean`, line 54 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.IsoCat` | Mathlib | structure | `Mathlib/CategoryTheory/IsoCat.lean`, line 41 | `def:equivalence-of-categories` | Mathlib |  |
+| `CategoryTheory.JointlyFaithful` | Mathlib | structure | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 50 | `def:conservative-functor` | Mathlib |  |
+| `CategoryTheory.JointlyFaithful.jointlyReflectEpimorphisms` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 128 | `prop:conservative-basic` | Mathlib |  |
+| `CategoryTheory.JointlyFaithful.jointlyReflectMonomorphisms` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 123 | `prop:conservative-basic` | Mathlib |  |
+| `CategoryTheory.JointlyFaithful.jointlyReflectsIsomorphisms` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 133 | `prop:conservative-basic` | Mathlib |  |
 | `CategoryTheory.JointlyMono₂` | Mathlib | class | `Mathlib/CategoryTheory/EquivalenceRelation.lean`, line 39 | `def:barr-exact-category` | Mathlib |  |
+| `CategoryTheory.JointlyReflectIsomorphisms` | Mathlib | structure | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 35 | `def:conservative-functor` | Mathlib |  |
+| `CategoryTheory.JointlyReflectIsomorphisms.epi` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 92 | `thm:conservative-reflects` | Mathlib |  |
+| `CategoryTheory.JointlyReflectIsomorphisms.jointlyFaithful` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 105 | `thm:conservative-reflects` | Mathlib |  |
+| `CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsColimit` | Mathlib | def | `Mathlib/CategoryTheory/Functor/ReflectsIso/Limits.lean`, line 61 | `thm:conservative-reflects` | Mathlib |  |
+| `CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsLimit` | Mathlib | def | `Mathlib/CategoryTheory/Functor/ReflectsIso/Limits.lean`, line 37 | `thm:conservative-reflects` | Mathlib |  |
+| `CategoryTheory.JointlyReflectIsomorphisms.mono` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean`, line 78 | `thm:conservative-reflects` | Mathlib |  |
 | `CategoryTheory.Kleisli` | Mathlib | structure | `Mathlib/CategoryTheory/Monad/Kleisli.lean`, line 36 | `def:kleisli` | Mathlib |  |
 | `CategoryTheory.Kleisli.Adjunction.adj` | Mathlib | def | `Mathlib/CategoryTheory/Monad/Kleisli.lean`, line 121 | `def:kleisli` | Mathlib |  |
 | `CategoryTheory.Kleisli.Adjunction.toKleisliCompFromKleisliIsoSelf` | Mathlib | def | `Mathlib/CategoryTheory/Monad/Kleisli.lean`, line 130 | `def:kleisli` | Mathlib |  |
@@ -1534,15 +1828,21 @@ group.
 | `CategoryTheory.Limits.HasEnd` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/End.lean`, line 209 | `def:end` | Mathlib |  |
 | `CategoryTheory.Limits.HasEqualizer` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean`, line 678 | `def:special-limits` | Mathlib |  |
 | `CategoryTheory.Limits.HasFiniteLimits` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/FiniteLimits.lean`, line 43 | `def:limit` | Mathlib |  |
+| `CategoryTheory.Limits.HasImage` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 322 | `def:image` | Mathlib |  |
+| `CategoryTheory.Limits.HasImages` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 451 | `def:image` | Mathlib |  |
 | `CategoryTheory.Limits.HasKernel` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean`, line 70 | `def:special-limits` | Mathlib |  |
 | `CategoryTheory.Limits.HasLimit` | Mathlib | class | `Mathlib/CategoryTheory/Limits/HasLimits.lean`, line 90 | `def:limit` | Mathlib |  |
 | `CategoryTheory.Limits.HasLimitOfHasProductsOfHasEqualizers.buildIsLimit` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean`, line 78 | `thm:limits-products-equalisers` | Mathlib |  |
 | `CategoryTheory.Limits.HasLimits` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/HasLimits.lean`, line 151 | `def:limit` | Mathlib |  |
 | `CategoryTheory.Limits.HasProduct` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Products.lean`, line 82 | `def:special-limits` | Mathlib |  |
 | `CategoryTheory.Limits.HasPullback` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/HasPullback.lean`, line 94 | `def:special-limits` | Mathlib |  |
+| `CategoryTheory.Limits.HasStrongEpiMonoFactorisations` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 879 | `def:strong-epi-mono-factorisation` | Mathlib |  |
 | `CategoryTheory.Limits.HasTerminal` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean`, line 44 | `def:special-limits` | Mathlib |  |
 | `CategoryTheory.Limits.HasZeroMorphisms` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean`, line 48 | `def:initial-terminal` | Mathlib |  |
 | `CategoryTheory.Limits.HasZeroObject` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/ZeroObjects.lean`, line 163 | `def:initial-terminal` | Mathlib |  |
+| `CategoryTheory.Limits.IsImage` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 193 | `def:image` | Mathlib |  |
+| `CategoryTheory.Limits.IsImage.e_isoExt_hom` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 237 | `prop:image-basic` | Mathlib |  |
+| `CategoryTheory.Limits.IsImage.isoExt` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 224 | `prop:image-basic` | Mathlib |  |
 | `CategoryTheory.Limits.IsLimit` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/IsLimit.lean`, line 49 | `def:limit` | Mathlib |  |
 | `CategoryTheory.Limits.IsLimit.homEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Limits/IsLimit.lean`, line 441 | `thm:limits-representable` | Mathlib |  |
 | `CategoryTheory.Limits.IsLimit.natIso` | Mathlib | def | `Mathlib/CategoryTheory/Limits/IsLimit.lean`, line 474 | `thm:limits-representable` | Mathlib |  |
@@ -1558,6 +1858,7 @@ group.
 | `CategoryTheory.Limits.IsZero.hasZeroMorphisms` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean`, line 211 | `def:initial-terminal` | Mathlib |  |
 | `CategoryTheory.Limits.KernelFork` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean`, line 79 | `def:special-limits` | Mathlib |  |
 | `CategoryTheory.Limits.LimitCone` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/HasLimits.lean`, line 74 | `def:limit` | Mathlib |  |
+| `CategoryTheory.Limits.MonoFactorisation` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 73 | `def:image` | Mathlib |  |
 | `CategoryTheory.Limits.Multicoequalizer.desc` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean`, line 1113 | `prop:maps-on-glued-space` | Mathlib |  |
 | `CategoryTheory.Limits.Multicoequalizer.hom_ext` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean`, line 1124 | `prop:maps-on-glued-space` | Mathlib |  |
 | `CategoryTheory.Limits.PreservesFilteredColimits` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Preserves/Filtered.lean`, line 76 | `def:filtered` | Mathlib |  |
@@ -1567,6 +1868,8 @@ group.
 | `CategoryTheory.Limits.PreservesLimits` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Preserves/Basic.lean`, line 103 | `def:preserve-reflect-create` | Mathlib |  |
 | `CategoryTheory.Limits.PullbackCone` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/PullbackCone.lean`, line 95 | `def:special-limits` | Mathlib |  |
 | `CategoryTheory.Limits.ReflectsLimit` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Preserves/Basic.lean`, line 283 | `def:preserve-reflect-create` | Mathlib |  |
+| `CategoryTheory.Limits.StrongEpiMonoFactorisation` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 856 | `def:strong-epi-mono-factorisation` | Mathlib |  |
+| `CategoryTheory.Limits.StrongEpiMonoFactorisation.toMonoIsImage` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 870 | `thm:strong-epi-mono-factorisation` | Mathlib |  |
 | `CategoryTheory.Limits.Types.FilteredColimit.colimit_eq_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Types/Filtered.lean`, line 159 | `thm:filtered-colimits-finite-limits` | Mathlib |  |
 | `CategoryTheory.Limits.Types.coend` | Mathlib | abbrev | `Mathlib/CategoryTheory/Limits/Types/End.lean`, line 52 | `prop:ends-of-sets` | Mathlib |  |
 | `CategoryTheory.Limits.Types.coendRel` | Mathlib | inductive | `Mathlib/CategoryTheory/Limits/Types/End.lean`, line 36 | `prop:ends-of-sets` | Mathlib |  |
@@ -1595,6 +1898,7 @@ group.
 | `CategoryTheory.Limits.end_.map_π` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/End.lean`, line 256 | `prop:ends-parameters` | Mathlib |  |
 | `CategoryTheory.Limits.end_.π` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/End.lean`, line 218 | `def:end` | Mathlib |  |
 | `CategoryTheory.Limits.equalizer.ι_mono` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean`, line 761 | `def:special-limits` | Mathlib |  |
+| `CategoryTheory.Limits.equalizerSubobject_factors_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 94 | `prop:special-subobjects` | Mathlib |  |
 | `CategoryTheory.Limits.evaluation_preservesColimit` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.lean`, line 274 | `prop:limits-functor-categories` | Mathlib |  |
 | `CategoryTheory.Limits.evaluation_preservesLimit` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.lean`, line 190 | `prop:limits-functor-categories` | Mathlib |  |
 | `CategoryTheory.Limits.fullyFaithful_reflectsLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Preserves/Basic.lean`, line 582 | `prop:creation` | Mathlib |  |
@@ -1605,14 +1909,22 @@ group.
 | `CategoryTheory.Limits.hasEqualizers_of_hasPullbacks_and_binary_products` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Constructions/Equalizers.lean`, line 87 | `thm:limits-products-equalisers` | Mathlib |  |
 | `CategoryTheory.Limits.hasFiniteColimits_of_hasInitial_and_pushouts` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean`, line 537 | `thm:limits-products-equalisers` | Mathlib |  |
 | `CategoryTheory.Limits.hasFiniteLimits_of_hasTerminal_and_pullbacks` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean`, line 265 | `thm:limits-products-equalisers` | Mathlib |  |
+| `CategoryTheory.Limits.hasImageMapsOfHasStrongEpiImages` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 943 | `thm:strong-epi-mono-factorisation` | Mathlib |  |
 | `CategoryTheory.Limits.hasLimitsOfShape_iff_isLeftAdjoint_const` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/ConeCategory.lean`, line 174 | `prop:limits-as-adjoints` | Mathlib |  |
+| `CategoryTheory.Limits.hasStrongEpiImages_of_hasPullbacks_of_hasEqualizers` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 956 | `prop:images-strong` | Mathlib |  |
 | `CategoryTheory.Limits.has_colimits_of_hasCoequalizers_and_coproducts` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean`, line 402 | `thm:limits-products-equalisers` | Mathlib |  |
 | `CategoryTheory.Limits.has_limits_of_hasEqualizers_and_products` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean`, line 130 | `thm:limits-products-equalisers` | Mathlib |  |
+| `CategoryTheory.Limits.im` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 846 | `thm:strong-epi-mono-factorisation` | Mathlib |  |
+| `CategoryTheory.Limits.image.preComp` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 564 | `prop:image-basic` | Mathlib |  |
+| `CategoryTheory.Limits.imageSubobject_comp_of_strongEpi` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 379 | `prop:image-basic` | Mathlib |  |
 | `CategoryTheory.Limits.isBinaryBilimitOfTotal` | Mathlib | def | `Mathlib/CategoryTheory/Preadditive/Biproducts.lean`, line 298 | `def:additive-category` | Mathlib |  |
 | `CategoryTheory.Limits.isColimitConstCocone` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Connected.lean`, line 80 | `prop:connected-constant-diagram` | Mathlib |  |
 | `CategoryTheory.Limits.isLimitConstCone` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Connected.lean`, line 69 | `prop:connected-constant-diagram` | Mathlib |  |
 | `CategoryTheory.Limits.isPullback_equalizer_prod` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equalizer.lean`, line 29 | `thm:limits-products-equalisers` | Mathlib |  |
 | `CategoryTheory.Limits.isPushout_coequalizer_coprod` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equalizer.lean`, line 42 | `thm:limits-products-equalisers` | Mathlib |  |
+| `CategoryTheory.Limits.kernelSubobject_comp_le` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 245 | `prop:special-subobjects` | Mathlib |  |
+| `CategoryTheory.Limits.kernelSubobject_comp_mono` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 251 | `prop:special-subobjects` | Mathlib |  |
+| `CategoryTheory.Limits.kernelSubobject_factors_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 154 | `prop:special-subobjects` | Mathlib |  |
 | `CategoryTheory.Limits.limitCompCoyonedaIsoCone` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Types/Yoneda.lean`, line 82 | `thm:limits-representable` | Mathlib |  |
 | `CategoryTheory.Limits.limitConeOfEqualizerAndProduct` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean`, line 98 | `thm:limits-products-equalisers` | Mathlib |  |
 | `CategoryTheory.Limits.limitCurrySwapCompLimIsoLimitCurryCompLim` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Fubini.lean`, line 472 | `thm:interchange-limits` | Mathlib |  |
@@ -1620,6 +1932,9 @@ group.
 | `CategoryTheory.Limits.multicospanIndexEnd` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/End.lean`, line 59 | `prop:ends-as-limits` | Mathlib |  |
 | `CategoryTheory.Limits.multispanIndexCoend` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/End.lean`, line 68 | `prop:ends-as-limits` | Mathlib |  |
 | `CategoryTheory.Limits.pullbackConeEquivBinaryFan` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean`, line 62 | `thm:slice-limits` | Mathlib |  |
+| `CategoryTheory.Limits.pullback_equalizer` | Mathlib | lemma | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 102 | `prop:special-subobjects` | Mathlib |  |
+| `CategoryTheory.Limits.pullback_factors_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 49 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Limits.strongEpi_of_strongEpiMonoFactorisation` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 918 | `thm:strong-epi-mono-factorisation` | Mathlib |  |
 | `CategoryTheory.Localization.Construction.LocQuiver` | Mathlib | structure | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 57 | `def:categorical-localisation` | Mathlib |  |
 | `CategoryTheory.Localization.Construction.fac` | Mathlib | theorem | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 157 | `thm:existence-of-categorical-localisation` | Mathlib |  |
 | `CategoryTheory.Localization.Construction.lift` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Construction.lean`, line 150 | `thm:existence-of-categorical-localisation` | Mathlib |  |
@@ -1655,8 +1970,16 @@ group.
 | `CategoryTheory.MonoidalCategory` | Mathlib | class | `Mathlib/CategoryTheory/Monoidal/Category.lean`, line 162 | `def:monoidal-category` | Mathlib |  |
 | `CategoryTheory.MonoidalCategory.ofTensorHom` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Category.lean`, line 228 | `def:monoidal-category` | Mathlib |  |
 | `CategoryTheory.MonoidalCategory.tensor` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Category.lean`, line 790 | `def:monoidal-category` | Mathlib |  |
+| `CategoryTheory.MonoidalClosed` | Mathlib | class | `Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean`, line 47 | `def:cartesian-closed-category` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.FunctorialFactorizationData` | Mathlib | structure | `Mathlib/CategoryTheory/MorphismProperty/Factorization.lean`, line 130 | `def:weak-factorisation-system` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.HasLeftCalculusOfFractions` | Mathlib | class | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 190 | `def:calculus-of-fractions` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.HasRightCalculusOfFractions` | Mathlib | class | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 200 | `def:calculus-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.HasSmallObjectArgument` | Mathlib | class | `Mathlib/CategoryTheory/SmallObject/Basic.lean`, line 87 | `def:permits-small-object-argument` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.IsCardinalForSmallObjectArgument` | Mathlib | class | `Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean`, line 75 | `def:permits-small-object-argument` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.IsStableUnderRetracts` | Mathlib | class | `Mathlib/CategoryTheory/MorphismProperty/Retract.lean`, line 33 | `def:retract-morphism` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.IsStableUnderTransfiniteComposition` | Mathlib | class | `Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean`, line 302 | `def:transfinite-composition` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.IsWeakFactorizationSystem` | Mathlib | class | `Mathlib/CategoryTheory/MorphismProperty/WeakFactorizationSystem.lean`, line 38 | `def:weak-factorisation-system` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.IsWeakFactorizationSystem.mk'` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/WeakFactorizationSystem.lean`, line 47 | `prop:weak-factorisation-criterion` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.LeftFraction` | Mathlib | structure | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 42 | `def:categorical-left-and-right-fractions` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.LeftFraction.Localization` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 439 | `prop:localisation-by-fractions` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.LeftFraction.Localization.Hom` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 320 | `prop:localisation-by-fractions` | Mathlib |  |
@@ -1672,15 +1995,58 @@ group.
 | `CategoryTheory.MorphismProperty.RightFraction.map` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 146 | `def:categorical-left-and-right-fractions` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.RightFraction.map_eq_iff` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 951 | `thm:normal-forms-in-categorical-localisation` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.RightFractionRel` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 875 | `def:common-refinement-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.TransfiniteCompositionOfShape` | Mathlib | structure | `Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean`, line 56 | `def:transfinite-composition` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.antitone_llp` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 125 | `prop:lifting-galois` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.antitone_rlp` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 122 | `prop:lifting-galois` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.equivalenceLeftFractionRel` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 278 | `lem:equivalence-of-fractions` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.equivalenceRightFractionRel` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 932 | `lem:equivalence-of-fractions` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.isStableUnderTransfiniteCompositionOfShape_llp` | Mathlib | instance | `Mathlib/CategoryTheory/SmallObject/TransfiniteCompositionLifting.lean`, line 255 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.le_llp_iff_le_rlp` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 101 | `prop:lifting-galois` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.le_llp_rlp` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 111 | `prop:lifting-galois` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp` | Mathlib | def | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 34 | `def:lifting-property` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp_eq_of_le_llp_of_hasFactorization_of_isStableUnderRetracts` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean`, line 54 | `prop:weak-factorisation-criterion` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp_isStableUnderCobaseChange` | Mathlib | instance | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 60 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp_isStableUnderCoproductsOfShape` | Mathlib | instance | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 85 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp_isStableUnderRetracts` | Mathlib | instance | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 50 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp_of_isIso` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 42 | `prop:lifting-galois` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp_rlp_llp` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 119 | `prop:lifting-galois` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.llp_rlp_of_hasSmallObjectArgument` | Mathlib | lemma | `Mathlib/CategoryTheory/SmallObject/Basic.lean`, line 126 | `cor:small-object-argument-retracts` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.map_eq_iff_postcomp` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 755 | `cor:categorical-localisation-equality` | Mathlib |  |
 | `CategoryTheory.MorphismProperty.map_eq_iff_precomp` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean`, line 961 | `cor:categorical-localisation-equality` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp` | Mathlib | def | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 39 | `def:lifting-property` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp_eq_of_le_rlp_of_hasFactorization_of_isStableUnderRetracts` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean`, line 62 | `prop:weak-factorisation-criterion` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp_isMultiplicative` | Mathlib | instance | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 78 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp_isStableUnderBaseChange` | Mathlib | instance | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 66 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp_isStableUnderProductsOfShape` | Mathlib | instance | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 94 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp_isStableUnderRetracts` | Mathlib | instance | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 55 | `prop:lifting-closure` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp_llp_rlp` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 115 | `prop:lifting-galois` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.rlp_of_isIso` | Mathlib | lemma | `Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean`, line 46 | `prop:lifting-galois` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.transfiniteCompositions` | Mathlib | def | `Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean`, line 343 | `def:transfinite-composition` | Mathlib |  |
+| `CategoryTheory.MorphismProperty.transfiniteCompositions_pushouts_coproducts_le_llp_rlp` | Mathlib | lemma | `Mathlib/CategoryTheory/SmallObject/TransfiniteCompositionLifting.lean`, line 289 | `prop:relative-cell-complexes` | Mathlib |  |
 | `CategoryTheory.NatIso.ofComponents` | Mathlib | def | `Mathlib/CategoryTheory/NatIso.lean`, line 178 | `def:functor-category` | Mathlib |  |
 | `CategoryTheory.NatTrans` | Mathlib | structure | `Mathlib/CategoryTheory/NatTrans.lean`, line 53 | `def:natural-transformation` | Mathlib |  |
-| `CategoryTheory.NatTrans.isIso_iff_isIso_app` | Mathlib | lemma | `Mathlib/CategoryTheory/NatIso.lean`, line 221 | `def:functor-category` | Mathlib |  |
-| `CategoryTheory.ObjectProperty.IsCoseparating` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 82 | `cor:saft-cocomplete`, `thm:special-adjoint-functor` | Mathlib |  |
-| `CategoryTheory.ObjectProperty.IsSeparating` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 76 | `def:grothendieck-axioms` | Mathlib |  |
+| `CategoryTheory.NatTrans.epi_iff_epi_app` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.lean`, line 60 | `prop:simplicial-limits-colimits` | Mathlib |  |
+| `CategoryTheory.NatTrans.isIso_iff_isIso_app` | Mathlib | lemma | `Mathlib/CategoryTheory/NatIso.lean`, line 221 | `def:functor-category`, `prop:simplicial-limits-colimits` | Mathlib |  |
+| `CategoryTheory.NatTrans.mapDerivedCategory` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean`, line 286 | `thm:exact-functors-and-derived-categories` | Mathlib |  |
+| `CategoryTheory.NatTrans.mono_iff_mono_app` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.lean`, line 39 | `prop:simplicial-limits-colimits` | Mathlib |  |
+| `CategoryTheory.NatTrans.rightDerivedFunctorPlus` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean`, line 158 | `thm:existence-of-right-derived-functors` | Mathlib |  |
+| `CategoryTheory.NatTrans.rightDerivedFunctorPlus_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean`, line 238 | `thm:existence-of-right-derived-functors` | Mathlib |  |
+| `CategoryTheory.NatTrans.rightDerivedFunctorPlus_fach_app` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean`, line 172 | `thm:existence-of-right-derived-functors` | Mathlib |  |
+| `CategoryTheory.Nerve.cosk₂Iso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Coskeletal.lean`, line 269 | `thm:segal-coskeletal` | Mathlib |  |
+| `CategoryTheory.Nerve.quasicategory` | Mathlib | instance | `Mathlib/AlgebraicTopology/Quasicategory/Nerve.lean`, line 35 | `thm:nerve-inner-horns` | Mathlib |  |
+| `CategoryTheory.Nerve.strictSegal` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean`, line 524 | `thm:nerve-segal-condition` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsCodetecting` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 97 | `def:separating-family` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsCoseparating` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 82 | `cor:saft-cocomplete`, `def:separating-family`, `thm:special-adjoint-functor` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint` | Mathlib | lemma | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 191 | `prop:separating-adjoint` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsDetecting` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 89 | `def:separating-family` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsDetecting.isIso_iff_of_mono` | Mathlib | lemma | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 232 | `prop:detecting-separating` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsDetecting.isSeparating` | Mathlib | theorem | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 202 | `prop:detecting-separating` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsSeparating` | Mathlib | def | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 76 | `def:grothendieck-axioms`, `def:separating-family` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsSeparating.isDetecting` | Mathlib | theorem | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 221 | `prop:detecting-separating` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsSeparating.strictMap_leftAdjoint` | Mathlib | lemma | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 182 | `prop:separating-adjoint` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsStrongGenerator.extremalEpi_coproductFrom` | Mathlib | lemma | `Mathlib/CategoryTheory/Generator/StrongGenerator.lean`, line 118 | `prop:separating-coproduct` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_extremalEpi` | Mathlib | lemma | `Mathlib/CategoryTheory/Generator/StrongGenerator.lean`, line 104 | `prop:separating-coproduct` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.isSeparating_iff_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 393 | `prop:separating-coproduct` | Mathlib |  |
 | `CategoryTheory.Over` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Basic.lean`, line 39 | `def:slice-category` | Mathlib |  |
 | `CategoryTheory.Over.ConstructProducts.conesEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean`, line 309 | `thm:slice-limits` | Mathlib |  |
 | `CategoryTheory.Over.createsColimitsOfSize` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Over.lean`, line 56 | `thm:slice-limits` | Mathlib |  |
@@ -1705,6 +2071,7 @@ group.
 | `CategoryTheory.Over.pullbackComp` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Pullback.lean`, line 110 | `prop:base-change` | Mathlib |  |
 | `CategoryTheory.Over.pullbackId` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Pullback.lean`, line 106 | `prop:base-change` | Mathlib |  |
 | `CategoryTheory.Over.star` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Pullback.lean`, line 150 | `prop:base-change` | Mathlib |  |
+| `CategoryTheory.ParametrizedAdjunction.hasLiftingProperty_iff` | Mathlib | lemma | `Mathlib/CategoryTheory/LiftingProperties/ParametrizedAdjunction.lean`, line 161 | `prop:pushout-product-lifting` | Mathlib |  |
 | `CategoryTheory.Paths` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 38 | `def:free-category` | Mathlib |  |
 | `CategoryTheory.Paths.categoryPaths` | Mathlib | instance | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 48 | `def:free-category` | Mathlib |  |
 | `CategoryTheory.Paths.lift` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 114 | `thm:free-category` | Mathlib |  |
@@ -1714,10 +2081,13 @@ group.
 | `CategoryTheory.Paths.lift_unique` | Mathlib | theorem | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 157 | `thm:free-category` | Mathlib |  |
 | `CategoryTheory.Paths.of` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 56 | `def:free-category` | Mathlib |  |
 | `CategoryTheory.Preadditive` | Mathlib | class | `Mathlib/CategoryTheory/Preadditive/Basic.lean`, line 60 | `def:additive-category` | Mathlib |  |
+| `CategoryTheory.Preadditive.DoldKan.equivalence` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean`, line 52 | `thm:dold-kan` | Mathlib |  |
+| `CategoryTheory.Preadditive.mono_iff_cancel_zero` | Mathlib | theorem | `Mathlib/CategoryTheory/Preadditive/Basic.lean`, line 225 | `prop:generalised-elements` | Mathlib |  |
 | `CategoryTheory.Preadditive.mono_iff_isZero_kernel` | Mathlib | lemma | `Mathlib/CategoryTheory/Preadditive/Basic.lean`, line 251 | `thm:abelian-properties` | Mathlib |  |
 | `CategoryTheory.Precoverage.toGrothendieck` | Mathlib | def | `Mathlib/CategoryTheory/Sites/PrecoverageToGrothendieck.lean`, line 60 | `def:pretopology` | Mathlib |  |
 | `CategoryTheory.Precoverage.toGrothendieck_eq_sInf` | Mathlib | lemma | `Mathlib/CategoryTheory/Sites/PrecoverageToGrothendieck.lean`, line 79 | `def:pretopology` | Mathlib |  |
 | `CategoryTheory.Presheaf.IsSheaf` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sheaf.lean`, line 75 | `def:sheaf-on-site` | Mathlib |  |
+| `CategoryTheory.Presheaf.colimitOfRepresentable` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Presheaf.lean`, line 213 | `prop:simplicial-set-colimit-of-simplices` | Mathlib |  |
 | `CategoryTheory.Presheaf.compShrinkYonedaIsoShrinkYonedaCompLan` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Yoneda.lean`, line 70 | `prop:presheaf-functoriality` | Mathlib |  |
 | `CategoryTheory.Presheaf.isLeftKanExtension_along_shrinkYoneda_iff` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean`, line 223 | `thm:free-cocompletion` | Mathlib |  |
 | `CategoryTheory.Presheaf.isLeftKanExtension_along_shrinkYoneda_of_preservesColimits` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean`, line 236 | `thm:free-cocompletion` | Mathlib |  |
@@ -1736,6 +2106,7 @@ group.
 | `CategoryTheory.Pretriangulated` | Mathlib | class | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 66 | `def:pretriangulated-category` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.Triangle` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Basic.lean`, line 42 | `def:triangles-in-a-shifted-category` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.Triangle.invRotate` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 70 | `prop:rotation-of-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.Triangle.isZero₃_iff_isIso₁` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 362 | `cor:contractible-cones` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.Triangle.rotate` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Rotate.lean`, line 51 | `prop:rotation-of-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.TriangleMorphism` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Basic.lean`, line 102 | `def:triangles-in-a-shifted-category` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.binaryBiproductTriangle_distinguished` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 557 | `prop:split-distinguished-triangles` | Mathlib |  |
@@ -1743,9 +2114,9 @@ group.
 | `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₂₃` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 135 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₃₁` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 146 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.exists_iso_binaryBiproduct_of_distTriang` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 543 | `prop:split-distinguished-triangles` | Mathlib |  |
-| `CategoryTheory.Pretriangulated.isIso₁_of_isIso₂₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 493 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
-| `CategoryTheory.Pretriangulated.isIso₂_of_isIso₁₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 448 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
-| `CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 484 | `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isIso₁_of_isIso₂₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 493 | `cor:contractible-cones`, `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isIso₂_of_isIso₁₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 448 | `cor:contractible-cones`, `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 484 | `cor:contractible-cones`, `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.isoTriangleOfIso₁₂` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 672 | `prop:comparison-of-distinguished-completions` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.preadditiveCoyoneda_homologySequenceδ_apply` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Yoneda.lean`, line 69 | `thm:representable-exactness-for-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.preadditiveYoneda_homologySequenceδ_apply` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Yoneda.lean`, line 98 | `thm:representable-exactness-for-triangles` | Mathlib |  |
@@ -1760,16 +2131,41 @@ group.
 | `CategoryTheory.Profunctor.leftUnitor` | Mathlib | def | `Mathlib/CategoryTheory/Profunctor/Comp.lean`, line 187 | `thm:coyoneda`, `thm:profunctor-composition` | Mathlib |  |
 | `CategoryTheory.Profunctor.rightUnitor` | Mathlib | def | `Mathlib/CategoryTheory/Profunctor/Comp.lean`, line 229 | `thm:coyoneda`, `thm:profunctor-composition` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution` | Mathlib | structure | `Mathlib/CategoryTheory/Preadditive/Projective/Resolution.lean`, line 43 | `def:projective-resolution` | Mathlib |  |
-| `CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Ext.lean`, line 89 | `def:tor-ext` | Mathlib |  |
+| `CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Ext.lean`, line 89 | `def:tor-ext`, `thm:ext-by-resolutions` | Mathlib |  |
+| `CategoryTheory.ProjectiveResolution.extIsoHomologyLinearYonedaObj` | Mathlib | def | `Mathlib/Algebra/Homology/LinearYonedaObj.lean`, line 146 | `thm:ext-by-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.homotopyEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 178 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.lift` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 91 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.liftHomotopy` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 160 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.lift_commutes` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 98 | `thm:comparison-of-resolutions` | Mathlib |  |
 | `CategoryTheory.ProjectiveResolution.of` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 317 | `prop:free-resolutions` | Mathlib |  |
+| `CategoryTheory.Quotient` | Mathlib | structure | `Mathlib/CategoryTheory/Quotient.lean`, line 124 | `def:congruence` | Mathlib |  |
+| `CategoryTheory.Quotient.compClosure.congruence` | Mathlib | theorem | `Mathlib/CategoryTheory/Quotient.lean`, line 231 | `prop:generated-congruence` | Mathlib |  |
+| `CategoryTheory.Quotient.faithful_whiskeringLeft_functor` | Mathlib | instance | `Mathlib/CategoryTheory/Quotient.lean`, line 346 | `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.full_functor` | Mathlib | instance | `Mathlib/CategoryTheory/Quotient.lean`, line 198 | `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.full_whiskeringLeft_functor` | Mathlib | instance | `Mathlib/CategoryTheory/Quotient.lean`, line 342 | `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.functor` | Mathlib | def | `Mathlib/CategoryTheory/Quotient.lean`, line 194 | `def:congruence` | Mathlib |  |
+| `CategoryTheory.Quotient.functor_additive` | Mathlib | lemma | `Mathlib/CategoryTheory/Quotient/Preadditive.lean`, line 88 | `prop:quotient-additive` | Mathlib |  |
+| `CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen` | Mathlib | theorem | `Mathlib/CategoryTheory/Quotient.lean`, line 226 | `prop:generated-congruence`, `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.functor_map_eq_iff` | Mathlib | theorem | `Mathlib/CategoryTheory/Quotient.lean`, line 220 | `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.lift` | Mathlib | def | `Mathlib/CategoryTheory/Quotient.lean`, line 241 | `prop:functor-congruence`, `thm:homotopy-category-of-complexes`, `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.lift_spec` | Mathlib | theorem | `Mathlib/CategoryTheory/Quotient.lean`, line 255 | `thm:homotopy-category-of-complexes`, `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.lift_unique` | Mathlib | theorem | `Mathlib/CategoryTheory/Quotient.lean`, line 258 | `prop:functor-congruence`, `thm:homotopy-category-of-complexes`, `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.natTransLift` | Mathlib | def | `Mathlib/CategoryTheory/Quotient.lean`, line 308 | `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.natTrans_ext` | Mathlib | lemma | `Mathlib/CategoryTheory/Quotient.lean`, line 300 | `thm:quotient-universal` | Mathlib |  |
+| `CategoryTheory.Quotient.preadditive` | Mathlib | def | `Mathlib/CategoryTheory/Quotient/Preadditive.lean`, line 63 | `prop:quotient-additive` | Mathlib |  |
 | `CategoryTheory.Reflective` | Mathlib | class | `Mathlib/CategoryTheory/Adjunction/Reflective.lean`, line 39 | `def:reflective-subcategory` | Mathlib |  |
 | `CategoryTheory.Regular` | Mathlib | class | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 54 | `def:regular-category` | Mathlib |  |
-| `CategoryTheory.Regular.strongEpiMonoFactorisation` | Mathlib | def | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 141 | `def:regular-category` | Mathlib |  |
+| `CategoryTheory.Regular.exists_inf_pullback_eq_exists_inf` | Mathlib | theorem | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 232 | `thm:subobject-frobenius-reciprocity` | Mathlib |  |
+| `CategoryTheory.Regular.hasStrongEpiMonoFactorisations` | Mathlib | instance | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 154 | `thm:regular-factorisation` | Mathlib |  |
+| `CategoryTheory.Regular.isRegularEpi_of_extremalEpi` | Mathlib | instance | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 163 | `cor:regular-strong-extremal` | Mathlib |  |
+| `CategoryTheory.Regular.strongEpiMonoFactorisation` | Mathlib | def | `Mathlib/CategoryTheory/RegularCategory/Basic.lean`, line 141 | `def:regular-category`, `thm:regular-factorisation` | Mathlib |  |
 | `CategoryTheory.RegularEpi` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 304 | `def:regular-category` | Mathlib |  |
+| `CategoryTheory.RegularEpi.effectiveEpi` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 471 | `prop:epimorphism-hierarchy` | Mathlib |  |
+| `CategoryTheory.RegularEpi.ofSplitEpi` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 534 | `prop:epimorphism-hierarchy` | Mathlib |  |
+| `CategoryTheory.Retract` | Mathlib | structure | `Mathlib/CategoryTheory/Retract.lean`, line 26 | `def:retract-morphism`, `def:split-idempotent` | Mathlib |  |
+| `CategoryTheory.RetractArrow` | Mathlib | abbrev | `Mathlib/CategoryTheory/Retract.lean`, line 121 | `def:retract-morphism` | Mathlib |  |
+| `CategoryTheory.RetractArrow.ofLeftLiftingProperty` | Mathlib | def | `Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean`, line 34 | `prop:retract-argument` | Mathlib |  |
+| `CategoryTheory.RetractArrow.ofRightLiftingProperty` | Mathlib | def | `Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean`, line 43 | `prop:retract-argument` | Mathlib |  |
 | `CategoryTheory.Sheaf` | Mathlib | abbrev | `Mathlib/CategoryTheory/Sites/Sheaf.lean`, line 297 | `def:sheaf-on-site` | Mathlib |  |
 | `CategoryTheory.Sheaf.classifier` | Mathlib | def | `Mathlib/CategoryTheory/Topos/Sheaf.lean`, line 220 | `prop:topos-properties` | Mathlib |  |
 | `CategoryTheory.Sheaf.createsLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/Limits.lean`, line 159 | `prop:topos-properties`, `thm:sheaves-abelian` | Mathlib |  |
@@ -1779,18 +2175,93 @@ group.
 | `CategoryTheory.SheafOfTypes.balanced` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/LeftExact.lean`, line 339 | `prop:topos-properties` | Mathlib |  |
 | `CategoryTheory.SheafOfTypes.finitary_extensive` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/LeftExact.lean`, line 331 | `prop:topos-properties` | Mathlib |  |
 | `CategoryTheory.ShiftMkCore` | Mathlib | structure | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 74 | `def:integer-shift-of-category` | Mathlib |  |
-| `CategoryTheory.ShortComplex.Exact` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 45 | `def:exact-sequence` | Mathlib |  |
-| `CategoryTheory.ShortComplex.ShortExact` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 36 | `def:exact-sequence` | Mathlib |  |
-| `CategoryTheory.ShortComplex.ShortExact.homology_exact₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 292 | `thm:long-exact-homology-sequence` | Mathlib |  |
-| `CategoryTheory.ShortComplex.ShortExact.homology_exact₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 297 | `thm:long-exact-homology-sequence` | Mathlib |  |
-| `CategoryTheory.ShortComplex.ShortExact.homology_exact₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 312 | `thm:long-exact-homology-sequence` | Mathlib |  |
-| `CategoryTheory.ShortComplex.ShortExact.δ` | Mathlib | def | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 281 | `thm:long-exact-homology-sequence` | Mathlib |  |
-| `CategoryTheory.ShortComplex.ShortExact.δ_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 322 | `thm:long-exact-homology-sequence` | Mathlib |  |
-| `CategoryTheory.ShortComplex.SnakeInput.snake_lemma` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 366 | `thm:diagram-lemmas` | Mathlib |  |
-| `CategoryTheory.ShortComplex.SnakeInput.δ` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 270 | `thm:diagram-lemmas` | Mathlib |  |
-| `CategoryTheory.ShortComplex.Splitting` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 490 | `def:exact-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Basic.lean`, line 38 | `def:short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Exact` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 45 | `def:exact-sequence`, `def:short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Hom` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Basic.lean`, line 63 | `def:short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.HomologyData` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 49 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.LeftHomologyData` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 49 | `thm:two-descriptions-of-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.RightHomologyData` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 47 | `thm:two-descriptions-of-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 36 | `def:exact-sequence`, `def:short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.acyclic_X₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequenceLemmas.lean`, line 228 | `thm:two-out-of-three-for-complexes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.acyclic_X₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequenceLemmas.lean`, line 231 | `thm:two-out-of-three-for-complexes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.acyclic_X₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequenceLemmas.lean`, line 235 | `thm:two-out-of-three-for-complexes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.extClass` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExtClass.lean`, line 78 | `def:class-of-an-extension` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.extClass_hom` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Ext/ExtClass.lean`, line 86 | `def:class-of-an-extension` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.homology_exact₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 292 | `thm:long-exact-cohomology-sequence`, `thm:long-exact-homology-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.homology_exact₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 297 | `thm:long-exact-cohomology-sequence`, `thm:long-exact-homology-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.homology_exact₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 312 | `thm:long-exact-cohomology-sequence`, `thm:long-exact-homology-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.pull` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Pullback.lean`, line 57 | `thm:pullbacks-of-short-exact-sequences` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.push` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Pushout.lean`, line 57 | `thm:pullbacks-of-short-exact-sequences` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.singleTriangle_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/SingleTriangle.lean`, line 80 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.singleδ` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/SingleTriangle.lean`, line 48 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.splittingOfInjective` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 204 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.splittingOfProjective` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 212 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.δ` | Mathlib | def | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 281 | `thm:long-exact-cohomology-sequence`, `thm:long-exact-homology-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ShortExact.δ_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 322 | `thm:long-exact-cohomology-sequence`, `thm:long-exact-homology-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 63 | `def:snake-diagram` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.Hom` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 400 | `def:snake-diagram` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.composableArrowsFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 536 | `prop:naturality-of-the-snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.epi_L₃_g` | Mathlib | instance | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 202 | `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.epi_δ` | Mathlib | theorem | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 384 | `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.isIso_δ` | Mathlib | theorem | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 387 | `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.mono_L₀_f` | Mathlib | instance | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 165 | `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.mono_δ` | Mathlib | theorem | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 381 | `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.naturality_δ` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 505 | `prop:naturality-of-the-snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.op_δ` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 338 | `prop:naturality-of-the-snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.snake_lemma` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 366 | `thm:diagram-lemmas`, `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.δ` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 270 | `thm:diagram-lemmas`, `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.SnakeInput.δ_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/SnakeLemma.lean`, line 372 | `thm:snake-lemma` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting` | Mathlib | structure | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 490 | `def:exact-sequence`, `def:splitting` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.ext_r` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 538 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.ext_s` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 545 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.isoBinaryBiproduct` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 705 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.map` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 623 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.ofExactOfRetraction` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 994 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.ofExactOfSection` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 983 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.s_r` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 533 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.Splitting.shortExact` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 194 | `thm:splittings` | Mathlib |  |
+| `CategoryTheory.ShortComplex.ab_exact_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Ab.lean`, line 106 | `ex:short-complexes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.cycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 424 | `def:cycles-and-opcycles`, `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.epi_homologyMap_iff_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 217 | `prop:epi-iso-mono-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.eq_liftCycles_homologyπ_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 120 | `prop:homology-classes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.exact_iff_exact_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 100 | `prop:generalised-elements` | Mathlib |  |
+| `CategoryTheory.ShortComplex.exact_iff_iCycles_pOpcycles_zero` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 167 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
 | `CategoryTheory.ShortComplex.exact_iff_isIso_imageToKernel` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/Exact.lean`, line 74 | `def:exact-sequence` | Mathlib |  |
+| `CategoryTheory.ShortComplex.exact_iff_isZero_homology` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 59 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.exact_iff_of_epi_of_isIso_of_mono` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 139 | `prop:epi-iso-mono-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.exact_map_iff_of_faithful` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 235 | `thm:exact-functors-and-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.exact_op_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Exact.lean`, line 192 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.fromOpcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 534 | `def:cycles-and-opcycles` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homology` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 376 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 818 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyIsCokernel` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 889 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyIsKernel` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 896 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyMap` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 425 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyMap_add` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Preadditive.lean`, line 345 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyMap_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 516 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyMap_id` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 491 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyOpIso` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 1056 | `prop:homology-of-short-complexes-functor` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homology_π_ι` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 960 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyι` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 860 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.homologyπ` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 856 | `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.iCycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 430 | `def:cycles-and-opcycles` | Mathlib |  |
+| `CategoryTheory.ShortComplex.isIso_leftRightHomologyComparison` | Mathlib | instance | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 643 | `thm:two-descriptions-of-homology` | Mathlib |  |
 | `CategoryTheory.ShortComplex.isIso₂_of_shortExact_of_isIso₁₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ShortExact.lean`, line 145 | `thm:diagram-lemmas` | Mathlib |  |
+| `CategoryTheory.ShortComplex.leftRightHomologyComparison` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 590 | `thm:two-descriptions-of-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.liftCycles_comp_homologyπ_eq_iff_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 150 | `prop:homology-classes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.mapHomologyIso` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/PreservesHomology.lean`, line 447 | `thm:exact-functors-and-complexes`, `thm:exact-functors-and-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.mapHomologyIso_hom_naturality` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/PreservesHomology.lean`, line 576 | `thm:exact-functors-and-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.moduleCatHomologyIso` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/ModuleCat.lean`, line 174 | `ex:short-complexes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.moduleCat_exact_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/ModuleCat.lean`, line 48 | `ex:short-complexes` | Mathlib |  |
+| `CategoryTheory.ShortComplex.mono_homologyMap_iff_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 188 | `prop:epi-iso-mono-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.opEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Basic.lean`, line 307 | `def:short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.opcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 524 | `def:cycles-and-opcycles`, `def:homology-of-a-short-complex` | Mathlib |  |
+| `CategoryTheory.ShortComplex.pOpcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/RightHomology.lean`, line 531 | `def:cycles-and-opcycles` | Mathlib |  |
+| `CategoryTheory.ShortComplex.pull` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Pullback.lean`, line 35 | `def:class-of-an-extension`, `thm:pullbacks-of-short-exact-sequences` | Mathlib |  |
+| `CategoryTheory.ShortComplex.push` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/Pushout.lean`, line 35 | `def:class-of-an-extension`, `thm:pullbacks-of-short-exact-sequences` | Mathlib |  |
+| `CategoryTheory.ShortComplex.quasiIso_of_epi_of_isIso_of_mono` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/QuasiIso.lean`, line 143 | `prop:epi-iso-mono-homology` | Mathlib |  |
+| `CategoryTheory.ShortComplex.toCycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/LeftHomology.lean`, line 435 | `def:cycles-and-opcycles` | Mathlib |  |
+| `CategoryTheory.ShortComplex.π_leftRightHomologyComparison_ι` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/Homology.lean`, line 595 | `thm:two-descriptions-of-homology` | Mathlib |  |
 | `CategoryTheory.Sieve` | Mathlib | structure | `Mathlib/CategoryTheory/Sites/Sieves/Basic.lean`, line 53 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.functor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 48 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.functorInclusion` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 61 | `def:sieve` | Mathlib |  |
@@ -1798,7 +2269,38 @@ group.
 | `CategoryTheory.Sieve.pullback` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Basic.lean`, line 367 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.sieveOfSubfunctor` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 90 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Sieve.sieveOfSubfunctor_functorInclusion` | Mathlib | theorem | `Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean`, line 97 | `def:sieve` | Mathlib |  |
+| `CategoryTheory.SimplicialCategory` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean`, line 49 | `def:simplicial-category` | Mathlib |  |
+| `CategoryTheory.SimplicialCategory.homEquiv'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean`, line 65 | `def:simplicial-category` | Mathlib |  |
+| `CategoryTheory.SimplicialCategory.sHom` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean`, line 58 | `def:simplicial-category` | Mathlib |  |
+| `CategoryTheory.SimplicialCategory.sHomComp` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean`, line 61 | `def:simplicial-category` | Mathlib |  |
+| `CategoryTheory.SimplicialCategory.sHomFunctor` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean`, line 70 | `prop:simplicial-category-levels` | Mathlib |  |
+| `CategoryTheory.SimplicialNerve` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialNerve.lean`, line 188 | `def:homotopy-coherent-nerve` | Mathlib |  |
 | `CategoryTheory.SimplicialObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 48 | `def:simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 388 | `def:augmented-simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy` | Mathlib | structure | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 73 | `def:extra-degeneracy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 173 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopyEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 411 | `prop:extra-degeneracy-contraction` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.map` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 96 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 125 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_comp_hom` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 141 | `thm:extra-degeneracy-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 51 | `def:combinatorial-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy.map_homology_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean`, line 172 | `thm:simplicial-homotopy-chain-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy.postcomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 131 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy.precomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 151 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy.refl` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean`, line 80 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Homotopy.toChainHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean`, line 157 | `thm:simplicial-homotopy-chain-homotopy` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.IsCoskeletal` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean`, line 58 | `def:coskeletal-simplicial-set` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialObject/Split.lean`, line 211 | `def:split-simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.fromNondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 254 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.homotopyEquivNondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 295 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.map` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Split.lean`, line 300 | `prop:split-simplicial-objects` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.nondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 165 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.Splitting.toNondegComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean`, line 246 | `prop:split-nondegenerate-complex` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.augment` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 490 | `def:augmented-simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.cechNerveAdjunction` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 158 | `prop:cech-nerve-adjunction` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.cechNerveEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/CechNerve.lean`, line 142 | `prop:cech-nerve-adjunction` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.const` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 383 | `def:augmented-simplicial-object` | Mathlib |  |
+| `CategoryTheory.SimplicialObject.isCoskeletal_iff_isIso` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean`, line 74 | `def:coskeletal-simplicial-set` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.δ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 87 | `def:simplicial-object` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.δ_comp_δ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 111 | `prop:simplicial-identities` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.δ_comp_σ_of_gt` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 176 | `prop:simplicial-identities` | Mathlib |  |
@@ -1807,20 +2309,75 @@ group.
 | `CategoryTheory.SimplicialObject.δ_comp_σ_succ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 164 | `prop:simplicial-identities` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.σ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 93 | `def:simplicial-object` | Mathlib |  |
 | `CategoryTheory.SimplicialObject.σ_comp_σ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean`, line 191 | `prop:simplicial-identities` | Mathlib |  |
+| `CategoryTheory.SimplicialThickening` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialNerve.lean`, line 54 | `def:simplicial-thickening` | Mathlib |  |
+| `CategoryTheory.SimplicialThickening.Path` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialNerve.lean`, line 65 | `def:simplicial-thickening` | Mathlib |  |
+| `CategoryTheory.SimplicialThickening.compFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialNerve.lean`, line 114 | `def:simplicial-thickening` | Mathlib |  |
+| `CategoryTheory.SimplicialThickening.functor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialNerve.lean`, line 152 | `def:simplicial-thickening` | Mathlib |  |
+| `CategoryTheory.SimplicialThickening.functor_comp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialNerve.lean`, line 173 | `def:simplicial-thickening` | Mathlib |  |
+| `CategoryTheory.SimplicialThickening.functor_id` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialNerve.lean`, line 166 | `def:simplicial-thickening` | Mathlib |  |
 | `CategoryTheory.SingleObj.groupoid` | Mathlib | instance | `Mathlib/CategoryTheory/SingleObj.lean`, line 84 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
 | `CategoryTheory.Skeletal` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 72 | `def:skeleton-category` | Mathlib |  |
 | `CategoryTheory.Skeleton` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 117 | `def:skeleton-category` | Mathlib |  |
+| `CategoryTheory.SmallObject.functorialFactorizationData` | Mathlib | def | `Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean`, line 480 | `thm:small-object-argument` | Mathlib |  |
+| `CategoryTheory.SmallObject.relativeCellComplexιObj` | Mathlib | def | `Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean`, line 342 | `thm:small-object-argument` | Mathlib |  |
+| `CategoryTheory.SmallObject.rlp_πObj` | Mathlib | lemma | `Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean`, line 434 | `thm:small-object-argument` | Mathlib |  |
 | `CategoryTheory.SolutionSetCondition` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean`, line 59 | `thm:general-adjoint-functor` | Mathlib |  |
+| `CategoryTheory.SpectralSequence` | Mathlib | structure | `Mathlib/Algebra/Homology/SpectralSequence/Basic.lean`, line 38 | `def:spectral-sequence` | Mathlib |  |
+| `CategoryTheory.SpectralSequence.Hom` | Mathlib | structure | `Mathlib/Algebra/Homology/SpectralSequence/Basic.lean`, line 53 | `def:spectral-sequence` | Mathlib |  |
 | `CategoryTheory.SplitEpi` | Mathlib | structure | `Mathlib/CategoryTheory/EpiMono.lean`, line 68 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.SplitEpi.map` | Mathlib | def | `Mathlib/CategoryTheory/EpiMono.lean`, line 196 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
 | `CategoryTheory.SplitMono` | Mathlib | structure | `Mathlib/CategoryTheory/EpiMono.lean`, line 50 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.StrictPseudofunctor` | Mathlib | structure | `Mathlib/CategoryTheory/Bicategory/Functor/StrictPseudofunctor.lean`, line 42 | `def:strict-2-category` | Mathlib |  |
+| `CategoryTheory.StrongEpi` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, line 52 | `def:strong-epimorphism` | Mathlib |  |
+| `CategoryTheory.StrongMono` | Mathlib | class | `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, line 61 | `def:strong-epimorphism` | Mathlib |  |
 | `CategoryTheory.StructuredArrow` | Mathlib | def | `Mathlib/CategoryTheory/Comma/StructuredArrow/Basic.lean`, line 50 | `def:comma-category` | Mathlib |  |
 | `CategoryTheory.Subfunctor.orderIsoSubobject` | Mathlib | def | `Mathlib/CategoryTheory/Subfunctor/Subobject.lean`, line 63 | `def:sieve` | Mathlib |  |
-| `CategoryTheory.Tor` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 46 | `def:tor-ext` | Mathlib |  |
-| `CategoryTheory.Tor'` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 52 | `def:tor-ext` | Mathlib |  |
+| `CategoryTheory.Subobject` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 101 | `def:subobject` | Mathlib |  |
+| `CategoryTheory.Subobject.Factors` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/FactorThru.lean`, line 61 | `def:subobject` | Mathlib |  |
+| `CategoryTheory.Subobject.eq_of_isDetecting` | Mathlib | theorem | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 500 | `thm:detecting-well-powered` | Mathlib |  |
+| `CategoryTheory.Subobject.existsPullbackAdj` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 756 | `thm:subobject-images` | Mathlib |  |
+| `CategoryTheory.Subobject.exists_comp` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 772 | `thm:subobject-images` | Mathlib |  |
+| `CategoryTheory.Subobject.exists_iso_map` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 740 | `thm:subobject-images` | Mathlib |  |
+| `CategoryTheory.Subobject.factors_of_le` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/FactorThru.lean`, line 101 | `prop:subobject-order` | Mathlib |  |
+| `CategoryTheory.Subobject.functor` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 332 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.inf_eq_map_pullback` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 449 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.inf_factors` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 385 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.inf_pullback` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 467 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.isIso_iff_mk_eq_top` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 234 | `prop:subobject-order` | Mathlib |  |
+| `CategoryTheory.Subobject.isoOfMkEqMk` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 439 | `prop:subobject-order` | Mathlib |  |
+| `CategoryTheory.Subobject.le_of_factors` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/FactorThru.lean`, line 161 | `prop:subobject-order` | Mathlib |  |
+| `CategoryTheory.Subobject.le_sInf` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 648 | `prop:subobject-lattice` | Mathlib |  |
+| `CategoryTheory.Subobject.le_sSup` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 679 | `prop:subobject-lattice` | Mathlib |  |
+| `CategoryTheory.Subobject.mapPullbackAdj` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 692 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.mk_eq_mk_of_comm` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 279 | `prop:subobject-order` | Mathlib |  |
+| `CategoryTheory.Subobject.pullback` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 571 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.pullback_comp` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 578 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.pullback_id` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 574 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.pullback_map_self` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 696 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.pullback_top` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 259 | `prop:subobject-pullback` | Mathlib |  |
+| `CategoryTheory.Subobject.sInf_le` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 634 | `prop:subobject-lattice` | Mathlib |  |
+| `CategoryTheory.Subobject.sSup_le` | Mathlib | theorem | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 692 | `prop:subobject-lattice` | Mathlib |  |
+| `CategoryTheory.Subobject.subobjectOrderIso` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Lattice.lean`, line 755 | `prop:subobject-order` | Mathlib |  |
+| `CategoryTheory.Subobject.sup_eq_imageSubobject` | Mathlib | lemma | `Mathlib/CategoryTheory/Subobject/Limits.lean`, line 386 | `prop:subobject-lattice` | Mathlib |  |
+| `CategoryTheory.Subobject.«exists»` | Mathlib | def | `Mathlib/CategoryTheory/Subobject/Basic.lean`, line 735 | `thm:subobject-images` | Mathlib |  |
+| `CategoryTheory.Tor` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 46 | `def:tor-ext`, `thm:balance-of-tor` | Mathlib |  |
+| `CategoryTheory.Tor'` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 52 | `def:tor-ext`, `thm:balance-of-tor` | Mathlib |  |
+| `CategoryTheory.TransfiniteCompositionOfShape` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/Shapes/Preorder/TransfiniteCompositionOfShape.lean`, line 47 | `def:transfinite-composition` | Mathlib |  |
 | `CategoryTheory.Triangulated.Octahedron` | Mathlib | structure | `Mathlib/CategoryTheory/Triangulated/Triangulated.lean`, line 70 | `def:triangulated-category` | Mathlib |  |
 | `CategoryTheory.Triangulated.Octahedron.triangleMorphism₁` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Triangulated.lean`, line 111 | `def:triangulated-category` | Mathlib |  |
 | `CategoryTheory.Triangulated.Octahedron.triangleMorphism₂` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/Triangulated.lean`, line 125 | `def:triangulated-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.SpectralObject.mapHomologicalFunctor` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/SpectralObject.lean`, line 246 | `thm:spectral-sequence-of-a-derived-functor` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.from_truncGE_obj_ext` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean`, line 508 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.liftTruncLE_ι` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean`, line 279 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.spectralObject` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/SpectralObject.lean`, line 131 | `thm:spectral-sequence-of-a-derived-functor` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.to_truncLE_obj_ext` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean`, line 257 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.triangleLEGE_distinguished` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean`, line 198 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.truncGE` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean`, line 240 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.truncGEπ` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean`, line 251 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.truncLE` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean`, line 41 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.truncLEι` | Mathlib | def | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean`, line 85 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean`, line 244 | `prop:ext-in-low-degrees`, `thm:objects-in-the-derived-category`, `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `CategoryTheory.Triangulated.TStructure.π_descTruncGE` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean`, line 582 | `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `CategoryTheory.Under` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Basic.lean`, line 630 | `def:slice-category` | Mathlib |  |
 | `CategoryTheory.Under.createsColimitsOfShapeForgetOfIsConnected` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean`, line 193 | `prop:slice-connected-limits` | Mathlib |  |
 | `CategoryTheory.Under.createsLimitsOfSize` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Over.lean`, line 127 | `thm:slice-limits` | Mathlib |  |
@@ -1831,40 +2388,58 @@ group.
 | `CategoryTheory.Under.mapPushoutAdj` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Pullback.lean`, line 207 | `prop:base-change` | Mathlib |  |
 | `CategoryTheory.Under.mkIdInitial` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Basic.lean`, line 861 | `prop:slice-basic` | Mathlib |  |
 | `CategoryTheory.Under.pushout` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Over/Pullback.lean`, line 197 | `prop:base-change` | Mathlib |  |
+| `CategoryTheory.WalkingIso` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean`, line 40 | `def:walking-isomorphism` | Mathlib |  |
+| `CategoryTheory.WalkingIso.equiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean`, line 120 | `prop:walking-isomorphism` | Mathlib |  |
+| `CategoryTheory.WellPowered` | Mathlib | class | `Mathlib/CategoryTheory/Subobject/WellPowered.lean`, line 50 | `def:subobject` | Mathlib |  |
 | `CategoryTheory.Yoneda.fullyFaithful` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 133 | `cor:yoneda-embedding` | Mathlib |  |
 | `CategoryTheory.Zag` | Mathlib | def | `Mathlib/CategoryTheory/IsConnected.lean`, line 295 | `def:connected-category` | Mathlib |  |
 | `CategoryTheory.Zigzag` | Mathlib | def | `Mathlib/CategoryTheory/IsConnected.lean`, line 314 | `def:connected-category` | Mathlib |  |
 | `CategoryTheory.any_functor_const_on_obj` | Mathlib | theorem | `Mathlib/CategoryTheory/IsConnected.lean`, line 116 | `prop:category-components` | Mathlib |  |
+| `CategoryTheory.balanced_of_strongEpiCategory` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, line 157 | `prop:balanced-categories` | Mathlib |  |
+| `CategoryTheory.balanced_opposite` | Mathlib | instance | `Mathlib/CategoryTheory/Balanced.lean`, line 52 | `prop:balanced-categories` | Mathlib |  |
+| `CategoryTheory.cartesianClosedOfEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Closed/Cartesian.lean`, line 137 | `prop:cartesian-closed-categories` | Mathlib |  |
 | `CategoryTheory.coyoneda` | Mathlib | abbrev | `Mathlib/CategoryTheory/Yoneda.lean`, line 88 | `def:hom-functors` | Mathlib |  |
 | `CategoryTheory.coyonedaEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 991 | `thm:yoneda` | Mathlib |  |
 | `CategoryTheory.coyoneda_preservesLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Yoneda.lean`, line 178 | `prop:representables-preserve-limits`, `thm:limits-representable` | Mathlib |  |
 | `CategoryTheory.decomposedEquiv` | Mathlib | def | `Mathlib/CategoryTheory/ConnectedComponents.lean`, line 182 | `prop:category-components` | Mathlib |  |
 | `CategoryTheory.denseAtYoneda` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/DenseAtYoneda.lean`, line 182 | `thm:density` | Mathlib |  |
+| `CategoryTheory.effectiveEpi_iff_effectiveEpiFamily` | Mathlib | theorem | `Mathlib/CategoryTheory/EffectiveEpi/Basic.lean`, line 216 | `def:effective-epimorphism` | Mathlib |  |
 | `CategoryTheory.endofunctorMonoidalCategory` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/End.lean`, line 45 | `prop:endofunctor-monoidal-category` | Mathlib |  |
 | `CategoryTheory.endofunctorMonoidalCategory_tensorMap_app` | Mathlib | theorem | `Mathlib/CategoryTheory/Monoidal/End.lean`, line 71 | `prop:endofunctor-monoidal-category` | Mathlib |  |
 | `CategoryTheory.epi_comp` | Mathlib | instance | `Mathlib/CategoryTheory/Category/Basic.lean`, line 349 | `prop:special-morphisms` | Mathlib |  |
+| `CategoryTheory.epi_iff_surjective_up_to_refinements` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Refinements.lean`, line 85 | `prop:generalised-elements` | Mathlib |  |
 | `CategoryTheory.epi_of_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Category/Basic.lean`, line 362 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.exists_zigzag'` | Mathlib | theorem | `Mathlib/CategoryTheory/IsConnected.lean`, line 439 | `prop:category-components` | Mathlib |  |
+| `CategoryTheory.extremalEpi_iff_strongEpi_of_hasPullbacks` | Mathlib | lemma | `Mathlib/CategoryTheory/ExtremalEpi.lean`, line 64 | `prop:strong-extremal` | Mathlib |  |
 | `CategoryTheory.fromSkeleton` | Mathlib | def | `Mathlib/CategoryTheory/Skeletal.lean`, line 130 | `def:skeleton-category` | Mathlib |  |
 | `CategoryTheory.fromSkeleton.isEquivalence` | Mathlib | instance | `Mathlib/CategoryTheory/Skeletal.lean`, line 145 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.hasColimitsOfShape_of_reflective` | Mathlib | theorem | `Mathlib/CategoryTheory/Monad/Limits.lean`, line 354 | `def:reflective-subcategory` | Mathlib |  |
+| `CategoryTheory.hasInitial_of_isCoseparating` | Mathlib | theorem | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 445 | `thm:coseparating-initial` | Mathlib |  |
 | `CategoryTheory.hasLimit_of_created` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Creates.lean`, line 165 | `prop:creation` | Mathlib |  |
 | `CategoryTheory.hasLimitsOfShape_of_hasLimitsOfShape_createsLimitsOfShape` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Creates.lean`, line 174 | `prop:creation` | Mathlib |  |
 | `CategoryTheory.hasLimitsOfShape_of_reflective` | Mathlib | theorem | `Mathlib/CategoryTheory/Monad/Limits.lean`, line 344 | `def:reflective-subcategory` | Mathlib |  |
+| `CategoryTheory.hoFunctor.isIso_prodComparison` | Mathlib | instance | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 454 | `thm:homotopy-category-products` | Mathlib |  |
+| `CategoryTheory.hoFunctor.preservesFiniteProducts` | Mathlib | instance | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 475 | `thm:homotopy-category-products` | Mathlib |  |
+| `CategoryTheory.injective_iff_subsingleton_ext_one` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Injective/Dimension.lean`, line 143 | `thm:projective-objects-and-ext` | Mathlib |  |
 | `CategoryTheory.isConnected_iff_final_of_unique` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Final/Connected.lean`, line 33 | `prop:final-examples` | Mathlib |  |
 | `CategoryTheory.isConnected_of_zigzag` | Mathlib | theorem | `Mathlib/CategoryTheory/IsConnected.lean`, line 461 | `prop:category-components` | Mathlib |  |
 | `CategoryTheory.isIso_iff_coyoneda_map_bijective` | Mathlib | lemma | `Mathlib/CategoryTheory/Yoneda.lean`, line 1127 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.isIso_iff_mono_and_epi` | Mathlib | theorem | `Mathlib/CategoryTheory/Balanced.lean`, line 45 | `thm:abelian-properties` | Mathlib |  |
+| `CategoryTheory.isIso_iff_of_reflects_iso` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean`, line 51 | `thm:exact-functors-and-homology` | Mathlib |  |
 | `CategoryTheory.isIso_iff_yoneda_map_bijective` | Mathlib | lemma | `Mathlib/CategoryTheory/Yoneda.lean`, line 889 | `prop:special-morphisms` | Mathlib |  |
 | `CategoryTheory.isIso_of_fully_faithful` | Mathlib | theorem | `Mathlib/CategoryTheory/Functor/FullyFaithful.lean`, line 266 | `def:full-faithful` | Mathlib |  |
+| `CategoryTheory.isIso_of_mono_of_strongEpi` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, line 128 | `prop:epimorphism-hierarchy` | Mathlib |  |
 | `CategoryTheory.isRegularEpiCategory_sheaf` | Mathlib | lemma | `Mathlib/CategoryTheory/Sites/RegularEpi.lean`, line 49 | `prop:topos-properties` | Mathlib |  |
+| `CategoryTheory.isRegularEpi_iff_effectiveEpi` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 516 | `thm:regular-effective` | Mathlib |  |
 | `CategoryTheory.isRightAdjoint_iff_hasInitial_structuredArrow` | Mathlib | theorem | `Mathlib/CategoryTheory/Adjunction/Comma.lean`, line 156 | `prop:adjoint-universal-arrows` | Mathlib |  |
 | `CategoryTheory.isRightAdjoint_of_preservesLimits_of_isCoseparating` | Mathlib | lemma | `Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean`, line 104 | `thm:special-adjoint-functor` | Mathlib |  |
 | `CategoryTheory.isRightAdjoint_of_preservesLimits_of_solutionSetCondition` | Mathlib | lemma | `Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean`, line 81 | `thm:general-adjoint-functor` | Mathlib |  |
 | `CategoryTheory.isSheaf_iff_isSheaf_of_type` | Mathlib | theorem | `Mathlib/CategoryTheory/Sites/Sheaf.lean`, line 383 | `def:sheaf-on-site` | Mathlib |  |
-| `CategoryTheory.isZero_Tor'_succ_of_projective` | Mathlib | lemma | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 63 | `prop:tor-ext` | Mathlib |  |
-| `CategoryTheory.isZero_Tor_succ_of_projective` | Mathlib | lemma | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 58 | `prop:tor-ext` | Mathlib |  |
-| `CategoryTheory.kernelCokernelCompSequence_exact` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean`, line 214 | `thm:diagram-lemmas` | Mathlib |  |
+| `CategoryTheory.isZero_Tor'_succ_of_projective` | Mathlib | lemma | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 63 | `prop:tor-ext`, `thm:balance-of-tor` | Mathlib |  |
+| `CategoryTheory.isZero_Tor_succ_of_projective` | Mathlib | lemma | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 58 | `prop:tor-ext`, `thm:balance-of-tor` | Mathlib |  |
+| `CategoryTheory.kernelCokernelCompSequence` | Mathlib | abbrev | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean`, line 200 | `thm:kernels-and-cokernels-of-a-composite` | Mathlib |  |
+| `CategoryTheory.kernelCokernelCompSequence.δ_fac` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean`, line 189 | `thm:kernels-and-cokernels-of-a-composite` | Mathlib |  |
+| `CategoryTheory.kernelCokernelCompSequence_exact` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean`, line 214 | `thm:diagram-lemmas`, `thm:kernels-and-cokernels-of-a-composite` | Mathlib |  |
 | `CategoryTheory.leftAdjointOfStructuredArrowInitials` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Comma.lean`, line 68 | `prop:adjoint-universal-arrows` | Mathlib |  |
 | `CategoryTheory.mkInitialOfLeftAdjoint` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Comma.lean`, line 138 | `prop:adjoint-universal-arrows` | Mathlib |  |
 | `CategoryTheory.monadicCreatesColimitOfPreservesColimit` | Mathlib | def | `Mathlib/CategoryTheory/Monad/Limits.lean`, line 292 | `prop:monadic-properties` | Mathlib |  |
@@ -1873,6 +2448,22 @@ group.
 | `CategoryTheory.mono_iff_fst_eq_snd` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/EpiMono.lean`, line 45 | `prop:mono-kernel-pair` | Mathlib |  |
 | `CategoryTheory.mono_iff_isIso_fst` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/EpiMono.lean`, line 55 | `prop:mono-kernel-pair` | Mathlib |  |
 | `CategoryTheory.mono_iff_isPullback` | Mathlib | lemma | `Mathlib/CategoryTheory/Limits/EpiMono.lean`, line 74 | `prop:mono-kernel-pair` | Mathlib |  |
+| `CategoryTheory.nerve` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 36 | `def:nerve-category` | Mathlib |  |
+| `CategoryTheory.nerve.homEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 168 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerve.nonempty_compStruct_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 212 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerve.δ_obj` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 98 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerve.δ₀_mk₂_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 121 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerve.δ₁_mk₂_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 125 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerve.δ₂_mk₂_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 117 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerve.σ_obj` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 102 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerve.σ₀_mk₀_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 109 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerveAdjunction` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 385 | `thm:homotopy-category-nerve-adjunction` | Mathlib |  |
+| `CategoryTheory.nerveAdjunction.isIso_counit` | Mathlib | instance | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 401 | `cor:categories-reflective-in-simplicial-sets` | Mathlib |  |
+| `CategoryTheory.nerveEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 78 | `prop:nerve-faces-degeneracies` | Mathlib |  |
+| `CategoryTheory.nerveFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 73 | `def:nerve-category` | Mathlib |  |
+| `CategoryTheory.nerveFunctor.fullyfaithful` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 398 | `thm:nerve-fully-faithful` | Mathlib |  |
+| `CategoryTheory.nerveFunctorCompHoFunctorIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 406 | `cor:categories-reflective-in-simplicial-sets` | Mathlib |  |
+| `CategoryTheory.nerveMap` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean`, line 54 | `def:nerve-category` | Mathlib |  |
 | `CategoryTheory.overEquivPresheafCostructuredArrow` | Mathlib | def | `Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean`, line 607 | `thm:slice-of-presheaves` | Mathlib |  |
 | `CategoryTheory.pathComposition` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 248 | `prop:category-quotient-free` | Mathlib |  |
 | `CategoryTheory.pathsHomRel` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 259 | `prop:category-quotient-free` | Mathlib |  |
@@ -1880,9 +2471,18 @@ group.
 | `CategoryTheory.preservesLimit_of_createsLimit_and_hasLimit` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Creates.lean`, line 357 | `prop:creation` | Mathlib |  |
 | `CategoryTheory.prod'` | Mathlib | instance | `Mathlib/CategoryTheory/Products/Basic.lean`, line 120 | `def:hom-functors` | Mathlib |  |
 | `CategoryTheory.projectiveResolution` | Mathlib | abbrev | `Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean`, line 200 | `prop:free-resolutions` | Mathlib |  |
+| `CategoryTheory.projective_iff_subsingleton_ext_one` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean`, line 143 | `thm:projective-objects-and-ext` | Mathlib |  |
 | `CategoryTheory.quotientPathsEquiv` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 285 | `prop:category-quotient-free` | Mathlib |  |
 | `CategoryTheory.quotientPathsTo` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 278 | `prop:category-quotient-free` | Mathlib |  |
 | `CategoryTheory.reflectorAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Adjunction/Reflective.lean`, line 51 | `def:reflective-subcategory` | Mathlib |  |
+| `CategoryTheory.reflectsIsomorphisms_comp` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean`, line 64 | `prop:conservative-basic` | Mathlib |  |
+| `CategoryTheory.reflectsIsomorphisms_of_comp` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean`, line 71 | `prop:conservative-basic` | Mathlib |  |
+| `CategoryTheory.reflectsIsomorphisms_of_reflectsMonomorphisms_of_reflectsEpimorphisms` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/ReflectsIso/Balanced.lean`, line 31 | `thm:exact-functors-and-homology` | Mathlib |  |
+| `CategoryTheory.regularEpiOfKernelPair` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 446 | `thm:regular-effective` | Mathlib |  |
+| `CategoryTheory.regularOfIsPullbackFstOfRegular` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 249 | `prop:special-epi-stability` | Mathlib |  |
+| `CategoryTheory.regularOfIsPullbackSndOfRegular` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 218 | `prop:special-epi-stability` | Mathlib |  |
+| `CategoryTheory.regularOfIsPushoutFstOfRegular` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 585 | `prop:special-epi-stability` | Mathlib |  |
+| `CategoryTheory.regularOfIsPushoutSndOfRegular` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 555 | `prop:special-epi-stability` | Mathlib |  |
 | `CategoryTheory.sheafIsAbelian` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/Abelian.lean`, line 42 | `thm:abelian-sheaves-site`, `thm:sheaves-abelian` | Mathlib |  |
 | `CategoryTheory.sheafificationAdjunction` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sheafification.lean`, line 83 | `thm:associated-sheaf`, `thm:sheafification-space` | Mathlib |  |
 | `CategoryTheory.shiftEquiv` | Mathlib | abbrev | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 419 | `def:integer-shift-of-category` | Mathlib |  |
@@ -1890,8 +2490,14 @@ group.
 | `CategoryTheory.shiftFunctorZero` | Mathlib | def | `Mathlib/CategoryTheory/Shift/Basic.lean`, line 196 | `def:integer-shift-of-category` | Mathlib |  |
 | `CategoryTheory.skeleton_isSkeleton` | Mathlib | lemma | `Mathlib/CategoryTheory/Skeletal.lean`, line 193 | `prop:skeleton-category` | Mathlib |  |
 | `CategoryTheory.skeleton_skeletal` | Mathlib | theorem | `Mathlib/CategoryTheory/Skeletal.lean`, line 187 | `prop:skeleton-category` | Mathlib |  |
+| `CategoryTheory.strict_initial` | Mathlib | theorem | `Mathlib/CategoryTheory/Monoidal/Closed/Cartesian.lean`, line 105 | `prop:cartesian-closed-categories` | Mathlib |  |
+| `CategoryTheory.strongEpiCategory_of_regularEpiCategory` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean`, line 690 | `prop:balanced-categories` | Mathlib |  |
+| `CategoryTheory.strongEpi_comp` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, line 82 | `prop:strong-epi-calculus` | Mathlib |  |
+| `CategoryTheory.strongEpi_of_effectiveEpi` | Mathlib | instance | `Mathlib/CategoryTheory/EffectiveEpi/Basic.lean`, line 105 | `cor:regular-strong-extremal`, `prop:epimorphism-hierarchy` | Mathlib |  |
+| `CategoryTheory.strongEpi_of_strongEpi` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean`, line 91 | `prop:strong-epi-calculus` | Mathlib |  |
 | `CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts` | Mathlib | instance | `Mathlib/CategoryTheory/Preadditive/Biproducts.lean`, line 648 | `prop:additive-structure-unique` | Mathlib |  |
 | `CategoryTheory.toQuotientPaths` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 269 | `prop:category-quotient-free` | Mathlib |  |
+| `CategoryTheory.wellPowered_of_isDetecting` | Mathlib | theorem | `Mathlib/CategoryTheory/Generator/Basic.lean`, line 511 | `thm:detecting-well-powered` | Mathlib |  |
 | `CategoryTheory.yoneda` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 42 | `def:hom-functors` | Mathlib |  |
 | `CategoryTheory.yonedaEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 717 | `thm:yoneda` | Mathlib |  |
 | `CategoryTheory.yonedaFunctor_preservesLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Limits/Yoneda.lean`, line 181 | `prop:representables-preserve-limits` | Mathlib |  |
@@ -1905,8 +2511,12 @@ group.
 | `CauchySeq` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 185 | `def:cauchy-filter`, `def:cauchy-sequence` | Mathlib |  |
 | `CauchySeq.isBounded_range` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 251 | `prop:cauchy-sequences` | Mathlib |  |
 | `CauchySeq.totallyBounded_range` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 771 | `prop:quasi-complete`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
-| `ChainComplex` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 165 | `def:chain-complex` | Mathlib |  |
+| `ChainComplex` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 165 | `def:chain-complex`, `def:complex-in-an-abelian-category` | Mathlib |  |
+| `ChainComplex.alternatingConst` | Mathlib | def | `Mathlib/Algebra/Homology/AlternatingConst.lean`, line 146 | `ex:complexes-in-abelian-categories` | Mathlib |  |
+| `ChainComplex.alternatingConstHomologyZero` | Mathlib | def | `Mathlib/Algebra/Homology/AlternatingConst.lean`, line 192 | `ex:complexes-in-abelian-categories` | Mathlib |  |
+| `ChainComplex.alternatingConst_exactAt` | Mathlib | lemma | `Mathlib/Algebra/Homology/AlternatingConst.lean`, line 184 | `ex:complexes-in-abelian-categories` | Mathlib |  |
 | `ChainComplex.quasiIso_iff_of_projective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean`, line 102 | `thm:quasi-isomorphism-projective` | Mathlib |  |
+| `ChainComplex.toSingle₀Equiv` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 222 | `prop:complexes-in-one-degree` | Mathlib |  |
 | `CharP.char_prime_of_ne_zero` | Mathlib | lemma | `Mathlib/Algebra/CharP/Defs.lean`, line 254 | `prop:units-modulo-n` | Mathlib |  |
 | `ChartedSpace` | Mathlib | class | `Mathlib/Geometry/Manifold/ChartedSpace.lean`, line 141 | `def:smooth-atlas`, `def:topological-manifold` | Mathlib |  |
 | `ChartedSpace.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Geometry/Manifold/ChartedSpace.lean`, line 243 | `prop:smooth-manifold-topology` | Mathlib |  |
@@ -2063,7 +2673,149 @@ group.
 | `Coalgebra.counitCoalgHom` | Mathlib | def | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 284 | `prop:base-ring-coalgebra` | Mathlib |  |
 | `Coalgebra.ext_to_ring` | Mathlib | theorem | `Mathlib/RingTheory/Coalgebra/Hom.lean`, line 309 | `prop:base-ring-coalgebra` | Mathlib |  |
 | `CoalgebraStruct` | Mathlib | class | `Mathlib/RingTheory/Coalgebra/Basic.lean`, line 36 | `def:coalgebra` | Mathlib |  |
-| `Collinear` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 509 | `def:euclidean-lines` | Mathlib |  |
+| `CochainComplex.HomComplex` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 570 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 70 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.add_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 310 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 226 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp_add` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 351 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp_assoc` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 259 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.comp_id` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 380 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.equivHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 796 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.fromSingleEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 76 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.id_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 339 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.leftShiftAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 190 | `prop:shifts-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.map` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 913 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.map_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 934 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.rightShiftAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 180 | `prop:shifts-of-complexes-of-morphisms`, `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.toSingleEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 187 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_fromSingleMk` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 63 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_leftShift` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 418 | `prop:shifts-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_rightShift` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 391 | `prop:shifts-of-complexes-of-morphisms`, `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cochain.δ_toSingleMk` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 175 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHom` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 694 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHomShift` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 542 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHomShift_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 546 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.equivHomShift_comp_shift` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 557 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.fromSingleMk_mem_coboundaries_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 332 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.fromSingleMk_surjective` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean`, line 292 | `prop:complexes-of-morphisms-in-one-degree` | Mathlib |  |
+| `CochainComplex.HomComplex.Cocycle.shiftedHomComp_equivHomShift_symm` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean`, line 567 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.CohomologyClass.equivOfIsKInjective` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/KInjective.lean`, line 88 | `thm:ext-by-resolutions` | Mathlib |  |
+| `CochainComplex.HomComplex.CohomologyClass.equivOfIsKProjective` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean`, line 89 | `thm:ext-by-resolutions` | Mathlib |  |
+| `CochainComplex.HomComplex.CohomologyClass.homAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean`, line 183 | `prop:complexes-of-morphisms-in-one-degree`, `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.CohomologyClass.toHom_mk_eq_zero_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean`, line 157 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.homologyAddEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean`, line 268 | `thm:cohomology-of-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.δ` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 407 | `def:complex-of-morphisms` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 490 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_comp_ofHom` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 754 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_map` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 950 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_ofHom` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 532 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.HomComplex.δ_ofHom_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean`, line 769 | `prop:composition-of-cochains` | Mathlib |  |
+| `CochainComplex.IsKInjective` | Mathlib | class | `Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 43 | `def:k-injective-complex` | Mathlib |  |
+| `CochainComplex.IsKInjective.Qh_map_bijective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/KInjective.lean`, line 44 | `thm:derived-category-and-injective-objects`, `thm:morphisms-to-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.IsKInjective.eq_δ_of_cocycle` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 171 | `thm:morphisms-to-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.IsKInjective.quasiIso_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/KInjective.lean`, line 53 | `thm:morphisms-to-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.IsKProjective` | Mathlib | class | `Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean`, line 43 | `def:k-injective-complex` | Mathlib |  |
+| `CochainComplex.IsKProjective.Qh_map_bijective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean`, line 46 | `thm:derived-category-and-injective-objects`, `thm:morphisms-to-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.IsKProjective.quasiIso_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean`, line 54 | `thm:morphisms-to-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.Lifting.hasLift` | Mathlib | lemma | `Mathlib/Algebra/Homology/ModelCategory/Lifting.lean`, line 142 | `thm:lifting-properties-of-morphisms-of-complexes` | Mathlib |  |
+| `CochainComplex.Minus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/CochainComplexMinus.lean`, line 47 | `def:bounded-complexes` | Mathlib |  |
+| `CochainComplex.Plus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/CochainComplexPlus.lean`, line 47 | `def:bounded-complexes` | Mathlib |  |
+| `CochainComplex.Plus.modelCategoryQuillen.cm5a` | Mathlib | lemma | `Mathlib/Algebra/Homology/Factorizations/CM5a.lean`, line 645 | `thm:factorisations-of-morphisms-of-complexes` | Mathlib |  |
+| `CochainComplex.Plus.modelCategoryQuillen.cofibration_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ModelCategory/Injective.lean`, line 71 | `thm:lifting-properties-of-morphisms-of-complexes` | Mathlib |  |
+| `CochainComplex.Plus.modelCategoryQuillen.exists_mono_quasiIso_injective` | Mathlib | lemma | `Mathlib/Algebra/Homology/Factorizations/CM5a.lean`, line 658 | `thm:injective-resolutions-of-complexes` | Mathlib |  |
+| `CochainComplex.Plus.modelCategoryQuillen.exists_quasiIso_injective` | Mathlib | lemma | `Mathlib/Algebra/Homology/Factorizations/CM5a.lean`, line 667 | `thm:injective-resolutions-of-complexes` | Mathlib |  |
+| `CochainComplex.Plus.modelCategoryQuillen.fibration_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ModelCategory/Injective.lean`, line 75 | `thm:lifting-properties-of-morphisms-of-complexes` | Mathlib |  |
+| `CochainComplex.Plus.modelCategoryQuillen.weakEquivalence_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/ModelCategory/Injective.lean`, line 85 | `thm:lifting-properties-of-morphisms-of-complexes` | Mathlib |  |
+| `CochainComplex.ShiftSequence.shiftIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean`, line 82 | `prop:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.acyclic_truncGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 451 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.acyclic_truncLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 457 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.cm5b` | Mathlib | lemma | `Mathlib/Algebra/Homology/Factorizations/CM5b.lean`, line 125 | `thm:factorisations-of-morphisms-of-complexes` | Mathlib |  |
+| `CochainComplex.cocycleOfDegreewiseSplit` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 43 | `def:degreewise-split-sequence` | Mathlib |  |
+| `CochainComplex.exists_iso_single` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 256 | `thm:complexes-with-bounded-cohomology` | Mathlib |  |
+| `CochainComplex.fromSingle₀Equiv` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 287 | `prop:complexes-in-one-degree` | Mathlib |  |
+| `CochainComplex.homOfDegreewiseSplit` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 63 | `def:degreewise-split-sequence`, `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.homotopyEquivalences_shortComplexF_iff_of_splitting` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 228 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.homotopyEquivalences_shortComplexG_iff_of_splitting` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 235 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.isGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 162 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isIso_ιTruncLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 292 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isIso_πTruncGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 289 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isKInjective_iff_rightOrthogonal` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 72 | `def:k-injective-complex`, `thm:morphisms-to-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.isKInjective_of_injective` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 135 | `thm:bounded-below-complexes-of-injectives` | Mathlib |  |
+| `CochainComplex.isKInjective_shift_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 97 | `prop:operations-on-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.isKProjective_iff_leftOrthogonal` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean`, line 73 | `def:k-injective-complex` | Mathlib |  |
+| `CochainComplex.isKProjective_of_op` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean`, line 103 | `prop:operations-on-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.isKProjective_of_projective` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean`, line 113 | `thm:bounded-below-complexes-of-injectives` | Mathlib |  |
+| `CochainComplex.isKProjective_shift_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean`, line 98 | `prop:operations-on-k-injective-complexes` | Mathlib |  |
+| `CochainComplex.isLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 172 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isStrictlyGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 142 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isStrictlyGE_mappingCone` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 62 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `CochainComplex.isStrictlyGE_shift` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 381 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `CochainComplex.isStrictlyLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 152 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.isoHomologyπ₀` | Mathlib | abbrev | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 788 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `CochainComplex.mapBifunctorShift₁Iso` | Mathlib | def | `Mathlib/Algebra/Homology/BifunctorShift.lean`, line 92 | `thm:bifunctors-on-complexes` | Mathlib |  |
+| `CochainComplex.mapBifunctorShift₁Iso_trans_mapBifunctorShift₂Iso` | Mathlib | lemma | `Mathlib/Algebra/Homology/BifunctorShift.lean`, line 182 | `thm:bifunctors-on-complexes` | Mathlib |  |
+| `CochainComplex.mapBifunctorShift₂Iso` | Mathlib | def | `Mathlib/Algebra/Homology/BifunctorShift.lean`, line 144 | `thm:bifunctors-on-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 57 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.decomp_from` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 200 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.decomp_to` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 195 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.desc` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 374 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `CochainComplex.mappingCone.descCochain` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 311 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.descShortComplex` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean`, line 54 | `thm:cohomology-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.ext_from` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 180 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.ext_to` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 165 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.fst` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 78 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.homologySequenceδ_triangleh` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean`, line 84 | `thm:cohomology-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.homotopyToZeroOfId` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 86 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `CochainComplex.mappingCone.inl` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 71 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.inl_descCochain` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 318 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.inr` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 75 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.inr_descCochain` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 323 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.lift` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 490 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `CochainComplex.mappingCone.liftCochain` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 428 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.liftCochain_fst` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 435 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.liftCochain_snd` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 440 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.mapHomologicalComplexIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 624 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.mapOfHomotopy` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 96 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.mapTriangleIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 347 | `prop:morphisms-of-cones`, `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `CochainComplex.mappingCone.mapTrianglehIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 360 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `CochainComplex.mappingCone.quasiIso_descShortComplex` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean`, line 135 | `thm:cohomology-of-cones`, `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
+| `CochainComplex.mappingCone.shiftIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 260 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.shiftTriangleIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 291 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.snd` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 86 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.triangle` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 54 | `def:cone-of-a-morphism-of-complexes` | Mathlib |  |
+| `CochainComplex.mappingCone.triangleMapOfHomotopy_comm₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 103 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.triangleMapOfHomotopy_comm₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 108 | `prop:morphisms-of-cones` | Mathlib |  |
+| `CochainComplex.mappingCone.δ_descCochain` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 341 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.mappingCone.δ_liftCochain` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 456 | `thm:cones-and-complexes-of-morphisms` | Mathlib |  |
+| `CochainComplex.minus` | Mathlib | def | `Mathlib/Algebra/Homology/CochainComplexMinus.lean`, line 35 | `def:bounded-complexes` | Mathlib |  |
+| `CochainComplex.opEquivalence` | Mathlib | def | `Mathlib/Algebra/Homology/CochainComplexOpposite.lean`, line 79 | `prop:opposite-complexes` | Mathlib |  |
+| `CochainComplex.plus` | Mathlib | def | `Mathlib/Algebra/Homology/CochainComplexPlus.lean`, line 35 | `def:bounded-complexes` | Mathlib |  |
+| `CochainComplex.plus_cylinder` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 38 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `CochainComplex.quasiIsoAt_ιTruncLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 60 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIsoAt_πTruncGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 65 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIso_shift_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean`, line 126 | `prop:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.quasiIso_truncGEMap_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 311 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIso_truncLEMap_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 321 | `thm:cohomology-of-truncations` | Mathlib |  |
+| `CochainComplex.quasiIso_ιTruncLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 298 | `thm:cohomology-of-truncations`, `thm:complexes-with-bounded-cohomology` | Mathlib |  |
+| `CochainComplex.quasiIso_πTruncGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 295 | `thm:cohomology-of-truncations`, `thm:complexes-with-bounded-cohomology` | Mathlib |  |
+| `CochainComplex.shiftFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean`, line 46 | `def:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.shiftFunctorAdd'` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean`, line 84 | `prop:shift-of-complexes` | Mathlib |  |
+| `CochainComplex.shortComplexTruncLE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 470 | `prop:exact-sequences-of-truncations` | Mathlib |  |
+| `CochainComplex.shortComplexTruncLEX₃ToTruncGE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 480 | `prop:exact-sequences-of-truncations` | Mathlib |  |
+| `CochainComplex.shortComplexTruncLE_shortExact` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 473 | `prop:exact-sequences-of-truncations` | Mathlib |  |
+| `CochainComplex.trianglehOfDegreewiseSplit_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 220 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `CochainComplex.truncGE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 49 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncGEMap` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 85 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncGEXIso` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 417 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncGEXIsoOpcycles` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 439 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLE` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 45 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLEMap` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 81 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLEXIso` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 428 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.truncLEXIsoCycles` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 446 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.ιTruncLE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 53 | `def:canonical-truncations` | Mathlib |  |
+| `CochainComplex.πTruncGE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/CochainComplex.lean`, line 57 | `def:canonical-truncations` | Mathlib |  |
+| `Collinear` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 509 | `def:euclidean-lines`, `prop:affine-independence-and-dimension` | Mathlib |  |
+| `Collinear.affineSpan_eq_of_ne` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 694 | `prop:affine-independence-and-dimension` | Mathlib |  |
 | `Combinatorics.Line` | Mathlib | structure | `Mathlib/Combinatorics/HalesJewett.lean`, line 175 | `def:combinatorial-line` | Mathlib |  |
 | `Combinatorics.Line.IsMono` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 205 | `def:combinatorial-line` | Mathlib |  |
 | `Combinatorics.Line.coe_injective` | Mathlib | lemma | `Mathlib/Combinatorics/HalesJewett.lean`, line 195 | `prop:combinatorial-lines` | Mathlib |  |
@@ -2255,6 +3007,14 @@ group.
 | `Complex.two_pi_I_inv_smul_circleIntegral_sub_inv_smul_of_differentiable_on_off_countable` | Mathlib | theorem | `Mathlib/Analysis/Complex/CauchyIntegral.lean`, line 516 | `thm:cauchy-integral-formula` | Mathlib |  |
 | `Complex.uniformContinuous_ringHom_eq_id_or_conj` | Mathlib | theorem | `Mathlib/Topology/Instances/Complex.lean`, line 56 | `thm:closed-subfields-complex` | Mathlib |  |
 | `Complex.volume_sum_rpow_lt_one` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/VolumeOfBalls.lean`, line 226 | `cor:volumes-of-balls` | Mathlib |  |
+| `ComplexShape` | Mathlib | structure | `Mathlib/Algebra/Homology/ComplexShape.lean`, line 62 | `def:complex-in-an-abelian-category` | Mathlib |  |
+| `ComplexShape.Embedding.extendFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Extend.lean`, line 349 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `ComplexShape.Embedding.fullyFaithfulExtendFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Extend.lean`, line 368 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `ComplexShape.embeddingUpIntGE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Basic.lean`, line 225 | `def:stupid-truncations` | Mathlib |  |
+| `ComplexShape.embeddingUpIntLE` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Basic.lean`, line 237 | `def:stupid-truncations` | Mathlib |  |
+| `ComplexShape.embeddingUpNat` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Basic.lean`, line 199 | `def:complexes-indexed-by-natural-numbers` | Mathlib |  |
+| `ComplexShape.quotient_isLocalization` | Mathlib | lemma | `Mathlib/Algebra/Homology/Localization.lean`, line 260 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `ComplexShape.strictUniversalPropertyFixedTargetQuotient` | Mathlib | def | `Mathlib/Algebra/Homology/Localization.lean`, line 249 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
 | `Composition` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 101 | `def:integer-composition` | Mathlib |  |
 | `Composition.append` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 604 | `prop:composition-join-reverse` | Mathlib |  |
 | `Composition.card_boundaries_eq_succ_length` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 272 | `thm:compositions-subsets` | Mathlib |  |
@@ -2356,7 +3116,7 @@ group.
 | `Configuration.ProjectivePlane.pointCount_eq_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 381 | `prop:projective-plane-regular` | Mathlib |  |
 | `Configuration.lineCount` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 171 | `def:configuration`, `prop:incidence-count` | Mathlib |  |
 | `Configuration.ofField.crossProduct_eq_zero_of_dotProduct_eq_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 487 | `thm:projective-plane-field` | Mathlib |  |
-| `Configuration.ofField.eq_or_eq_of_orthogonal` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 502 | `thm:projective-plane-field` | Mathlib |  |
+| `Configuration.ofField.eq_or_eq_of_orthogonal` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 502 | `prop:orthogonality-and-vector-product`, `thm:projective-plane-field` | Mathlib |  |
 | `Configuration.ofField.mem_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 483 | `thm:projective-plane-field` | Mathlib |  |
 | `Configuration.pointCount` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 177 | `def:configuration`, `prop:incidence-count` | Mathlib |  |
 | `Configuration.sum_lineCount_eq_sum_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 182 | `prop:incidence-count` | Mathlib |  |
@@ -2402,6 +3162,7 @@ group.
 | `ContMDiff.comp` | Mathlib | theorem | `Mathlib/Geometry/Manifold/ContMDiff/Basic.lean`, line 101 | `prop:smooth-maps-operations` | Mathlib |  |
 | `ContMDiff.contMDiff_tangentMap` | Mathlib | theorem | `Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean`, line 338 | `prop:tangent-map-smooth` | Mathlib |  |
 | `ContMDiff.continuous` | Mathlib | theorem | `Mathlib/Geometry/Manifold/ContMDiff/Defs.lean`, line 631 | `prop:smooth-map-charts` | Mathlib |  |
+| `ContMDiff.continuous_tangentMap` | Mathlib | theorem | `Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean`, line 345 | `lem:continuity-of-the-tangent-map` | Mathlib |  |
 | `ContMDiff.iff_comp_isImmersion` | Mathlib | lemma | `Mathlib/Geometry/Manifold/Immersion.lean`, line 995 | `prop:immersion-local-form` | Mathlib |  |
 | `ContMDiff.inv₀` | Mathlib | theorem | `Mathlib/Geometry/Manifold/Algebra/LieGroup.lean`, line 280 | `prop:smooth-functions-algebra` | Mathlib |  |
 | `ContMDiff.mpullback_vectorField` | Mathlib | lemma | `Mathlib/Geometry/Manifold/VectorField/Pullback.lean`, line 608 | `prop:related-vector-fields` | Mathlib |  |
@@ -2437,6 +3198,7 @@ group.
 | `Continuous.clm_comp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 448 | `lem:operator-norm-continuity` | Mathlib |  |
 | `Continuous.codRestrict` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 557 | `prop:subspace-maps` | Mathlib |  |
 | `Continuous.comp` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 115 | `prop:continuous-composition` | Mathlib |  |
+| `Continuous.compMeasurePreservingLp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean`, line 107 | `thm:koopman-operators-of-continuous-actions` | Mathlib |  |
 | `Continuous.comp_aestronglyMeasurable₂` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 269 | `prop:strongly-measurable-operations` | Mathlib |  |
 | `Continuous.comp_stronglyMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 323 | `prop:rules-for-strongly-measurable-maps` | Mathlib |  |
 | `Continuous.connectedComponentsLift` | Mathlib | def | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 262 | `thm:space-of-components` | Mathlib |  |
@@ -2446,6 +3208,7 @@ group.
 | `Continuous.connectedComponentsMap` | Mathlib | def | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 299 | `prop:space-of-components` | Mathlib |  |
 | `Continuous.connectedComponentsMap_continuous` | Mathlib | theorem | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 309 | `prop:space-of-components` | Mathlib |  |
 | `Continuous.connectedComponentsMap_mk` | Mathlib | lemma | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 304 | `prop:space-of-components` | Mathlib |  |
+| `Continuous.continuousGeneratedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 82 | `prop:generated-continuity` | Mathlib |  |
 | `Continuous.curry_left` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 395 | `prop:product-sections` | Mathlib |  |
 | `Continuous.curry_right` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 401 | `prop:product-sections` | Mathlib |  |
 | `Continuous.discrete_of_tendsto_cofinite_cocompact` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 188 | `prop:closed-discrete-subsets` | Mathlib |  |
@@ -2520,6 +3283,9 @@ group.
 | `ContinuousAt.prodMap` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 363 | `prop:product-continuity` | Mathlib |  |
 | `ContinuousAt.tendsto` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 59 | `prop:continuity-at-point` | Mathlib |  |
 | `ContinuousConstSMul.secondCountableTopology` | Mathlib | theorem | `Mathlib/Topology/Algebra/ConstMulAction.lean`, line 658 | `prop:properly-discontinuous-quotient` | Mathlib |  |
+| `ContinuousGeneratedByCat` | Mathlib | structure | `Mathlib/Topology/Convenient/Category.lean`, line 90 | `thm:generated-spaces-localisation` | Mathlib |  |
+| `ContinuousGeneratedByCat.adj` | Mathlib | def | `Mathlib/Topology/Convenient/Category.lean`, line 203 | `thm:generated-spaces-localisation` | Mathlib |  |
+| `ContinuousGeneratedByCat.equivalence` | Mathlib | def | `Mathlib/Topology/Convenient/Category.lean`, line 260 | `thm:generated-spaces-localisation` | Mathlib |  |
 | `ContinuousInf` | Mathlib | class | `Mathlib/Topology/Order/Lattice.lean`, line 36 | `def:topological-lattice` | Mathlib |  |
 | `ContinuousLinearEquiv` | Mathlib | structure | `Mathlib/Topology/Algebra/Module/Equiv/Basic.lean`, line 50 | `def:equivalent-norms` | Mathlib |  |
 | `ContinuousLinearEquiv.antilipschitzWith` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/NormedSpace.lean`, line 279 | `prop:invertibility-criteria` | Mathlib |  |
@@ -2950,7 +3716,52 @@ group.
 | `ConvexOn.secant_mono` | Mathlib | theorem | `Mathlib/Analysis/Convex/Slope.lean`, line 205 | `prop:convex-slopes` | Mathlib |  |
 | `ConvexOn.slope_le_leftDeriv_of_mem_interior` | Mathlib | lemma | `Mathlib/Analysis/Convex/Deriv.lean`, line 631 | `prop:support-lines`, `thm:convex-one-sided-derivatives` | Mathlib |  |
 | `ConvexOn.slope_le_of_hasDerivAt` | Mathlib | lemma | `Mathlib/Analysis/Convex/Deriv.lean`, line 656 | `thm:convex-derivative` | Mathlib |  |
-| `Convexity.StdSimplex` | Mathlib | structure | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 60 | `def:convex-combination` | Mathlib |  |
+| `Convexity.ConvexSpace` | Mathlib | class | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 382 | `def:convex-space` | Mathlib |  |
+| `Convexity.ConvexSpace.ofAddTorsor` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean`, line 107 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `Convexity.ConvexSpace.ofModule` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/Module.lean`, line 46 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `Convexity.ConvexSpace.subtype` | Mathlib | def | `Mathlib/Geometry/Convex/Set.lean`, line 138 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsAffineMap` | Mathlib | structure | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 491 | `def:convex-space` | Mathlib |  |
+| `Convexity.IsAffineMap.comp` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 499 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsAffineMap.id` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 495 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsAffineMap.linearMap` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Module.lean`, line 145 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `Convexity.IsAffineMap.map_iConvexComb` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 639 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsConvexCombComm.instSelf` | Mathlib | instance | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 628 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsConvexSet` | Mathlib | def | `Mathlib/Geometry/Convex/Set.lean`, line 46 | `def:convex-space` | Mathlib |  |
+| `Convexity.IsConvexSet.convexCombPair_mem` | Mathlib | lemma | `Mathlib/Geometry/Convex/Set.lean`, line 62 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsConvexSet.image` | Mathlib | lemma | `Mathlib/Geometry/Convex/Set.lean`, line 111 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsConvexSet.of_convexCombPair_mem` | Mathlib | lemma | `Mathlib/Geometry/Convex/Set.lean`, line 191 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsConvexSet.preimage` | Mathlib | lemma | `Mathlib/Geometry/Convex/Set.lean`, line 105 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.IsModuleConvexSpace` | Mathlib | class | `Mathlib/Geometry/Convex/ConvexSpace/Module.lean`, line 65 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `Convexity.IsModuleConvexSpace.of_module` | Mathlib | instance | `Mathlib/Geometry/Convex/ConvexSpace/Module.lean`, line 72 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `Convexity.StdSimplex` | Mathlib | structure | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 60 | `def:convex-combination`, `def:convex-space` | Mathlib |  |
+| `Convexity.StdSimplex.affineMapMk` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean`, line 112 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.affineMapMk_apply` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean`, line 117 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.affineMapMk_single` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean`, line 122 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.affineMap_ext` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean`, line 88 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.iConvexComb_single` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 450 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.join` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 311 | `def:convex-space` | Mathlib |  |
+| `Convexity.StdSimplex.map` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 190 | `def:convex-space` | Mathlib |  |
+| `Convexity.StdSimplex.map_comp` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 214 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.map_id` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 209 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.map_sConvexComb` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 445 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.map_single` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 200 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.StdSimplex.single` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 137 | `def:convex-space` | Mathlib |  |
+| `Convexity.convexCombPair` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 417 | `def:convex-space` | Mathlib |  |
+| `Convexity.convexCombPair_convexCombPair_assoc_left` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 753 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.convexCombPair_convexCombPair_assoc_right` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 767 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.convexCombPair_eq_sum` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Module.lean`, line 101 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `Convexity.convexCombPair_one` | Mathlib | theorem | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 676 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.convexCombPair_same` | Mathlib | theorem | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 684 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.convexCombPair_symm` | Mathlib | theorem | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 692 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.convexCombPair_zero` | Mathlib | theorem | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 668 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.iConvexComb` | Mathlib | def | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 414 | `def:convex-space` | Mathlib |  |
+| `Convexity.iConvexComb_assoc` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 579 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.iConvexComb_comm` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 604 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.iConvexComb_eq_sum` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Module.lean`, line 84 | `prop:semimodules-and-affine-spaces-as-convex-spaces` | Mathlib |  |
+| `Convexity.isAffineMap_convexCombPair` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 801 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.isAffineMap_subtypeVal` | Mathlib | lemma | `Mathlib/Geometry/Convex/Set.lean`, line 143 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Convexity.sConvexComb_sConvexComb` | Mathlib | lemma | `Mathlib/Geometry/Convex/ConvexSpace/Defs.lean`, line 468 | `prop:rules-for-convex-combinations` | Mathlib |  |
+| `Coplanar` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 781 | `prop:affine-independence-and-dimension` | Mathlib |  |
 | `Countable.LindelofSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 669 | `prop:lindelof-spaces` | Mathlib |  |
 | `CountablyCompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 64 | `def:countably-compact` | Mathlib |  |
 | `CovBy` | Mathlib | def | `Mathlib/Order/Defs/PartialOrder.lean`, line 160 | `def:order-topology`, `thm:koenig-ordered-sets` | Mathlib |  |
@@ -3007,6 +3818,8 @@ group.
 | `DFA.toNFA_correct` | Mathlib | theorem | `Mathlib/Computability/NFA.lean`, line 347 | `thm:subset-construction` | Mathlib |  |
 | `DFA.union` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 289 | `prop:regular-language-closure` | Mathlib |  |
 | `DedekindCut.continuous_principal` | Mathlib | theorem | `Mathlib/Topology/Order/Completion.lean`, line 44 | `thm:order-completion` | Mathlib |  |
+| `DeltaGenerated` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 39 | `thm:generated-spaces-coreflective` | Mathlib |  |
+| `DeltaGenerated.coreflectorAdjunction` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 66 | `thm:generated-spaces-coreflective` | Mathlib |  |
 | `DeltaGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean`, line 44 | `def:delta-generated-space` | Mathlib |  |
 | `Dense` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 149 | `def:dense` | Mathlib |  |
 | `Dense.biUnion_uniformity_ball` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 273 | `prop:uniform-topology` | Mathlib |  |
@@ -3036,6 +3849,46 @@ group.
 | `Derivation.instModule` | Mathlib | instance | `Mathlib/RingTheory/Derivation/Basic.lean`, line 280 | `def:relative-derivation` | Mathlib |  |
 | `Derivation.llcomp` | Mathlib | def | `Mathlib/RingTheory/Derivation/Basic.lean`, line 312 | `thm:kaehler-differentials-universal-property` | Mathlib |  |
 | `Derivation.map_algebraMap` | Mathlib | theorem | `Mathlib/RingTheory/Derivation/Basic.lean`, line 134 | `def:relative-derivation` | Mathlib |  |
+| `DerivedCategory` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 88 | `def:derived-category` | Mathlib |  |
+| `DerivedCategory.Bounded` | Mathlib | abbrev | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 204 | `def:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.HomologySequence.exact₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 177 | `thm:derived-category-is-triangulated` | Mathlib |  |
+| `DerivedCategory.HomologySequence.exact₂` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 167 | `thm:derived-category-is-triangulated` | Mathlib |  |
+| `DerivedCategory.HomologySequence.exact₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 173 | `thm:derived-category-is-triangulated` | Mathlib |  |
+| `DerivedCategory.HomologySequence.δ` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 148 | `thm:derived-category-is-triangulated` | Mathlib |  |
+| `DerivedCategory.Minus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 198 | `def:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.Plus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 201 | `def:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.Plus.Q` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Plus.lean`, line 227 | `thm:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.Plus.Qh` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Plus.lean`, line 66 | `thm:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.Plus.Qh_map_bijective_of_isKInjective` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Plus.lean`, line 80 | `thm:derived-category-and-injective-objects` | Mathlib |  |
+| `DerivedCategory.Plus.exists_injective_nonempty_iso` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean`, line 83 | `thm:derived-category-and-injective-objects`, `thm:injective-resolutions-of-complexes` | Mathlib |  |
+| `DerivedCategory.Q` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 96 | `def:derived-category` | Mathlib |  |
+| `DerivedCategory.Q_map_eq_of_homotopy` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 285 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
+| `DerivedCategory.Qh` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 109 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
+| `DerivedCategory.TStructure.t` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 33 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.exists_iso_Q_obj_of_isGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 172 | `thm:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.exists_iso_Q_obj_of_isGE_of_isLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 177 | `thm:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.exists_iso_Q_obj_of_isLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 167 | `thm:bounded-derived-categories` | Mathlib |  |
+| `DerivedCategory.exists_iso_singleFunctor_obj_of_isGE_of_isLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 186 | `thm:objects-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 35 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.homologyFunctorFactors` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 40 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.isGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 89 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.isIso_Q_map_iff_quasiIso` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 281 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.isIso_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 86 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.isLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 106 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.left_fac` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 68 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
+| `DerivedCategory.left_fac_of_isStrictlyGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 112 | `prop:fractions-with-bounds` | Mathlib |  |
+| `DerivedCategory.left_fac_of_isStrictlyLE_of_isStrictlyGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 162 | `prop:fractions-with-bounds` | Mathlib |  |
+| `DerivedCategory.mappingCone_triangle_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 218 | `thm:derived-category-is-triangulated` | Mathlib |  |
+| `DerivedCategory.mem_distTriang_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 197 | `thm:derived-category-is-triangulated` | Mathlib |  |
+| `DerivedCategory.quotientCompQhIso` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 114 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
+| `DerivedCategory.right_fac` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 43 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
+| `DerivedCategory.right_fac_of_isStrictlyLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 94 | `prop:fractions-with-bounds` | Mathlib |  |
+| `DerivedCategory.right_fac_of_isStrictlyLE_of_isStrictlyGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 136 | `prop:fractions-with-bounds` | Mathlib |  |
+| `DerivedCategory.singleFunctor` | Mathlib | abbrev | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 242 | `thm:objects-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.singleFunctorCompHomologyFunctorIso` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/FullyFaithful.lean`, line 29 | `thm:objects-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.triangleOfSES_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean`, line 90 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
+| `DerivedCategory.triangleOfSESδ` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean`, line 40 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
+| `DerivedCategory.triangleOfSESδ_naturality` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean`, line 55 | `thm:triangle-of-a-short-exact-sequence` | Mathlib |  |
 | `Descriptive.Tree.drop` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 92 | `def:tree-operations` | Mathlib |  |
 | `Descriptive.Tree.mem_of_append` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 44 | `def:tree` | Mathlib |  |
 | `Descriptive.Tree.mem_of_prefix` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 49 | `def:tree` | Mathlib |  |
@@ -3259,6 +4112,10 @@ group.
 | `Distribution.ofFun` | Mathlib | def | `Mathlib/Analysis/Distribution/Distribution.lean`, line 302 | `thm:locally-integrable-distributions` | Mathlib |  |
 | `Distribution.ofFun_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Distribution.lean`, line 306 | `thm:locally-integrable-distributions` | Mathlib |  |
 | `Distribution.ofFun_injective` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Distribution.lean`, line 372 | `thm:locally-integrable-distributions` | Mathlib |  |
+| `DomMulAct.mk_smul_indicatorConstLp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean`, line 61 | `prop:rules-for-the-koopman-representation` | Mathlib |  |
+| `DomMulAct.norm_smul_Lp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean`, line 106 | `prop:rules-for-the-koopman-representation` | Mathlib |  |
+| `DomMulAct.smul_Lp_ae_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean`, line 46 | `prop:rules-for-the-koopman-representation` | Mathlib |  |
+| `DomMulAct.smul_Lp_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean`, line 56 | `prop:rules-for-the-koopman-representation` | Mathlib |  |
 | `DoubleCentralizer` | Mathlib | structure | `Mathlib/Analysis/CStarAlgebra/Multiplier.lean`, line 68 | `def:multipliers` | Mathlib |  |
 | `DoubleCentralizer.coeHom` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Multiplier.lean`, line 466 | `def:multipliers` | Mathlib |  |
 | `Down.card_compression` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 263 | `prop:down-compression` | Mathlib |  |
@@ -3801,8 +4658,9 @@ group.
 | `Finset.Shatters` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 40 | `def:shattering` | Mathlib |  |
 | `Finset.SupIndep` | Mathlib | def | `Mathlib/Order/SupIndep.lean`, line 63 | `def:complemented-modular` | Mathlib |  |
 | `Finset.add_one_le_card_pow` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/LinearLowerBound.lean`, line 92 | `thm:powers-of-finite-sets` | Mathlib |  |
-| `Finset.affineCombination` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 342 | `prop:affine-combinations` | Mathlib |  |
-| `Finset.affineCombination_eq_weightedVSubOfPoint_vadd_of_sum_eq_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 382 | `prop:affine-combinations` | Mathlib |  |
+| `Finset.affineCombination` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 342 | `def:affine-combination`, `prop:affine-combinations` | Mathlib |  |
+| `Finset.affineCombination_eq_weightedVSubOfPoint_vadd_of_sum_eq_one` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 382 | `def:affine-combination`, `prop:affine-combinations` | Mathlib |  |
+| `Finset.affineCombination_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 393 | `prop:affine-combinations-and-affine-maps` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_existsInjective'` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Finite.lean`, line 242 | `lem:hall-finite` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 116 | `thm:hall-selection` | Mathlib |  |
 | `Finset.bipartiteAbove` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 60 | `def:elements-above-below` | Mathlib |  |
@@ -3839,6 +4697,7 @@ group.
 | `Finset.card_truncatedSup_union_add_card_truncatedSup_infs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 310 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.centerMass` | Mathlib | def | `Mathlib/Analysis/Convex/Combination.lean`, line 47 | `def:convex-combination` | Mathlib |  |
 | `Finset.centerMass_eq_of_sum_1` | Mathlib | theorem | `Mathlib/Analysis/Convex/Combination.lean`, line 85 | `def:convex-combination` | Mathlib |  |
+| `Finset.centroid` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Centroid.lean`, line 78 | `def:midpoint-and-centroid` | Mathlib |  |
 | `Finset.compl_truncatedSup` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 300 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.convolution` | Mathlib | def | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 36 | `def:representation-function` | Mathlib |  |
 | `Finset.convolution_inv` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 100 | `prop:representation-function` | Mathlib |  |
@@ -3883,7 +4742,7 @@ group.
 | `Finset.local_lubell_yamamoto_meshalkin_inequality_mul` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 67 | `lem:local-lym` | Mathlib |  |
 | `Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 202 | `thm:lym` | Mathlib |  |
 | `Finset.lubell_yamamoto_meshalkin_inequality_sum_inv_choose` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 220 | `thm:lym` | Mathlib |  |
-| `Finset.map_affineCombination` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 566 | `thm:isometric-maps-affine` | Mathlib |  |
+| `Finset.map_affineCombination` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 566 | `prop:affine-combinations-and-affine-maps`, `thm:isometric-maps-affine` | Mathlib |  |
 | `Finset.mem_shadow_iterate_iff_exists_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 131 | `prop:shadow-properties` | Mathlib |  |
 | `Finset.mem_upShadow_iterate_iff_exists_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 248 | `prop:shadow-properties` | Mathlib |  |
 | `Finset.memberSubfamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 51 | `def:down-compression` | Mathlib |  |
@@ -3972,6 +4831,10 @@ group.
 | `Finset.vcDim_compress_le` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 193 | `prop:vc-dimension` | Mathlib |  |
 | `Finset.vcDim_dualFamily_le` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/DualVC.lean`, line 159 | `thm:dual-vc-dimension` | Mathlib |  |
 | `Finset.vcDim_mono` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 188 | `prop:vc-dimension` | Mathlib |  |
+| `Finset.weightedVSub` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 225 | `def:affine-combination` | Mathlib |  |
+| `Finset.weightedVSub_const_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 328 | `prop:affine-combinations-and-affine-maps` | Mathlib |  |
+| `Finset.weightedVSub_eq_weightedVSubOfPoint_of_sum_eq_zero` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 240 | `def:affine-combination` | Mathlib |  |
+| `Finset.weightedVSub_vadd_affineCombination` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 388 | `prop:affine-combinations-and-affine-maps` | Mathlib |  |
 | `Finset.zero_mem_subsetSum` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 42 | `prop:subset-sum` | Mathlib |  |
 | `Finsets` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 413 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Finsupp.dist_def` | Mathlib | lemma | `Mathlib/Analysis/Normed/Lp/Finsupp.lean`, line 84 | `prop:lp-metric-finite-support` | Mathlib |  |
@@ -4609,6 +5472,7 @@ group.
 | `Function.HasCompactFixedSupport` | Mathlib | def | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 36 | `def:fixed-support` | Mathlib |  |
 | `Function.HasCompactFixedSupport.comp` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 60 | `prop:fixed-support` | Mathlib |  |
 | `Function.HasCompactFixedSupport.symm` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 68 | `prop:fixed-support` | Mathlib |  |
+| `Function.HasCompactFixedSupport_iff` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 49 | `prop:fixed-support` | Mathlib |  |
 | `Function.HasCompactFixedSupport_iff'` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 41 | `prop:fixed-support` | Mathlib |  |
 | `Function.HasTemperateGrowth` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperateGrowth.lean`, line 38 | `def:schwartz-space` | Mathlib |  |
 | `Function.HasTemperateGrowth.toTemperedDistribution` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 99 | `prop:functions-tempered-distributions` | Mathlib |  |
@@ -4630,7 +5494,10 @@ group.
 | `Function.IsPeriodicPt.comp_lcm` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 141 | `prop:periodic-points` | Mathlib |  |
 | `Function.IsPeriodicPt.eq_of_apply_eq` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 173 | `prop:periodic-points` | Mathlib |  |
 | `Function.IsPeriodicPt.gcd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 157 | `prop:periodic-points` | Mathlib |  |
+| `Function.IsPeriodicPt.iterate` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 132 | `prop:periodic-points` | Mathlib |  |
 | `Function.IsPeriodicPt.iterate_mod_apply` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 150 | `prop:periodic-points` | Mathlib |  |
+| `Function.IsPeriodicPt.left_of_comp` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 145 | `prop:periodic-points` | Mathlib |  |
+| `Function.IsPeriodicPt.mod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 153 | `prop:periodic-points` | Mathlib |  |
 | `Function.IsPeriodicPt.mul_const` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 122 | `prop:periodic-points` | Mathlib |  |
 | `Function.IsPeriodicPt.sub` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 114 | `prop:periodic-points` | Mathlib |  |
 | `Function.LeftInverse.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 552 | `prop:coincidence-set` | Mathlib |  |
@@ -4654,22 +5521,27 @@ group.
 | `Function.Surjective.lieAlgebra_isNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 837 | `prop:lie-nilpotent` | Mathlib |  |
 | `Function.Surjective.lieAlgebra_isSolvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 330 | `prop:lie-solvable-permanence` | Mathlib |  |
 | `Function.Surjective.lieModuleIsNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 670 | `prop:lie-nilpotent` | Mathlib |  |
+| `Function.bUnion_ptsOfPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 229 | `def:periodic-point` | Mathlib |  |
 | `Function.bijOn_fixedPoints_comp` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 126 | `prop:fixed-points` | Mathlib |  |
 | `Function.bijOn_periodicPts` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 35 | `prop:periodic-points` | Mathlib |  |
 | `Function.bijOn_ptsOfPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 191 | `prop:periodic-points` | Mathlib |  |
 | `Function.cantor_injective` | Mathlib | theorem | `Mathlib/Logic/Function/Basic.lean`, line 380 | `thm:cantor-cardinality` | Mathlib |  |
 | `Function.cantor_surjective` | Mathlib | theorem | `Mathlib/Logic/Function/Basic.lean`, line 374 | `thm:cantor-cardinality` | Mathlib |  |
+| `Function.exists_apply_lt_of_mem_periodicPts` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 94 | `prop:periodic-orbits` | Mathlib |  |
+| `Function.exists_lt_apply_of_mem_periodicPts` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 104 | `prop:periodic-orbits` | Mathlib |  |
 | `Function.fixedPoints` | Mathlib | def | `Mathlib/Dynamics/FixedPoints/Defs.lean`, line 31 | `def:periodic-point` | Mathlib |  |
 | `Function.fixedPoints_subset_range` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Defs.lean`, line 55 | `prop:fixed-points` | Mathlib |  |
 | `Function.fixedPoints_symm` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 101 | `prop:fixed-points` | Mathlib |  |
 | `Function.fixedSupport` | Mathlib | def | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 29 | `def:fixed-support` | Mathlib |  |
 | `Function.hasCompactFixedSupport_id` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 56 | `prop:fixed-support` | Mathlib |  |
+| `Function.iUnion_pnat_ptsOfPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 232 | `def:periodic-point` | Mathlib |  |
 | `Function.injective_comp_right_iff_surjective` | Mathlib | theorem | `Mathlib/Logic/Function/Basic.lean`, line 311 | `prop:injective-and-surjective-shift-maps` | Mathlib |  |
 | `Function.injective_iff_iterate_factorial_card_eq_id` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 140 | `prop:periodic-finite` | Mathlib |  |
 | `Function.injective_iff_periodicPts_eq_univ` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 135 | `prop:periodic-finite` | Mathlib |  |
 | `Function.inter_subset_fixedPoints_comp` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Defs.lean`, line 50 | `prop:fixed-points` | Mathlib |  |
 | `Function.invOn_fixedPoints_comp` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 116 | `prop:fixed-points` | Mathlib |  |
 | `Function.isPeriodicPt_iff_minimalPeriod_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 359 | `thm:minimal-period` | Mathlib |  |
+| `Function.isPeriodicPt_of_mem_periodicPts_of_isPeriodicPt_iterate` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 217 | `prop:periodic-points` | Mathlib |  |
 | `Function.iterate_injOn_Iio_minimalPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 316 | `thm:minimal-period` | Mathlib |  |
 | `Function.iterate_mod_minimalPeriod_eq` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 266 | `thm:minimal-period` | Mathlib |  |
 | `Function.leftLim` | Mathlib | def | `Mathlib/Topology/Order/LeftRightLim.lean`, line 57 | `def:one-sided-limits` | Mathlib |  |
@@ -4711,16 +5583,28 @@ group.
 | `Function.locallyFinsuppWithin.truncate_le` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 843 | `prop:locally-finite-support-truncation` | Mathlib |  |
 | `Function.locallyFinsuppWithin.truncate_nonneg` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 854 | `prop:locally-finite-support-truncation` | Mathlib |  |
 | `Function.locallyFinsuppWithin.truncate_truncate` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 860 | `prop:locally-finite-support-truncation` | Mathlib |  |
+| `Function.mem_periodicOrbit_iff` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 429 | `prop:periodic-orbits` | Mathlib |  |
 | `Function.mem_periodicPts_iff_isPeriodicPt_factorial_card` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 122 | `prop:periodic-finite` | Mathlib |  |
 | `Function.minimalPeriod` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 245 | `def:periodic-point` | Mathlib |  |
-| `Function.minimalPeriod_apply_iterate` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 294 | `thm:minimal-period` | Mathlib |  |
+| `Function.minimalPeriod_apply_iterate` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 294 | `prop:periodic-orbits`, `thm:minimal-period` | Mathlib |  |
+| `Function.minimalPeriod_eq_minimalPeriod_iff` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 364 | `thm:minimal-period` | Mathlib |  |
 | `Function.minimalPeriod_eq_one_iff_isFixedPt` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 329 | `thm:minimal-period` | Mathlib |  |
 | `Function.minimalPeriod_eq_prime_iff` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 39 | `thm:minimal-period` | Mathlib |  |
+| `Function.minimalPeriod_eq_prime_pow` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 63 | `thm:minimal-period` | Mathlib |  |
+| `Function.minimalPeriod_eq_sInf_n_pos_IsPeriodicPt` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 46 | `thm:minimal-period` | Mathlib |  |
 | `Function.minimalPeriod_iterate_eq_div_gcd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 388 | `prop:minimal-period-operations` | Mathlib |  |
+| `Function.minimalPeriod_iterate_eq_div_gcd'` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 392 | `prop:minimal-period-operations` | Mathlib |  |
 | `Function.minimalPeriod_le_card` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 113 | `prop:periodic-finite` | Mathlib |  |
+| `Function.minimalPeriod_piMap` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 173 | `prop:minimal-period-operations` | Mathlib |  |
 | `Function.minimalPeriod_piMap_fintype` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 178 | `prop:minimal-period-operations` | Mathlib |  |
 | `Function.minimalPeriod_pos_iff_mem_periodicPts` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 280 | `thm:minimal-period` | Mathlib |  |
 | `Function.minimalPeriod_prodMap` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 155 | `prop:minimal-period-operations` | Mathlib |  |
+| `Function.minimalPeriod_single_dvd_minimalPeriod_piMap` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 182 | `prop:minimal-period-operations` | Mathlib |  |
+| `Function.nodup_periodicOrbit` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 448 | `prop:periodic-orbits` | Mathlib |  |
+| `Function.not_monotone_of_mem_periodicPts` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 86 | `prop:periodic-orbits` | Mathlib |  |
+| `Function.periodicOrbit` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 401 | `def:periodic-orbit` | Mathlib |  |
+| `Function.periodicOrbit_apply_iterate_eq` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 454 | `prop:periodic-orbits` | Mathlib |  |
+| `Function.periodicOrbit_length` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 415 | `prop:periodic-orbits` | Mathlib |  |
 | `Function.periodicPts` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 199 | `def:periodic-point` | Mathlib |  |
 | `Function.ptsOfPeriod` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 180 | `def:periodic-point` | Mathlib |  |
 | `Function.surjective_comp_right_iff_injective` | Mathlib | theorem | `Mathlib/Logic/Function/Basic.lean`, line 940 | `prop:injective-and-surjective-shift-maps` | Mathlib |  |
@@ -4787,6 +5671,19 @@ group.
 | `GeneralSchauderBasis` | Mathlib | structure | `Mathlib/Analysis/Normed/Module/Bases.lean`, line 104 | `def:schauder-basis` | Mathlib |  |
 | `GeneralizedHeytingAlgebra` | Mathlib | class | `Mathlib/Order/Heyting/Basic.lean`, line 96 | `def:heyting-algebra` | Mathlib |  |
 | `GeneralizedHeytingAlgebra.toDistribLattice` | Mathlib | instance | `Mathlib/Order/Heyting/Basic.lean`, line 352 | `prop:heyting-adjunction` | Mathlib |  |
+| `GeneratedByTopCat` | Mathlib | abbrev | `Mathlib/Topology/Convenient/Category.lean`, line 52 | `thm:generated-spaces-coreflective` | Mathlib |  |
+| `GeneratedByTopCat.adj` | Mathlib | def | `Mathlib/Topology/Convenient/Category.lean`, line 297 | `thm:generated-spaces-coreflective` | Mathlib |  |
+| `Geometry.AbstractSimplicialComplex.ofSimpleGraph` | Mathlib | def | `Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean`, line 44 | `ex:abstract-simplicial-complexes` | Mathlib |  |
+| `Geometry.SimplicialComplex` | Mathlib | structure | `Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean`, line 59 | `def:geometric-simplicial-complex` | Mathlib |  |
+| `Geometry.SimplicialComplex.convexHull_inter_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean`, line 90 | `prop:geometric-simplicial-complexes` | Mathlib |  |
+| `Geometry.SimplicialComplex.disjoint_or_exists_inter_eq_convexHull` | Mathlib | theorem | `Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean`, line 102 | `prop:geometric-simplicial-complexes` | Mathlib |  |
+| `Geometry.SimplicialComplex.face_subset_face_iff` | Mathlib | theorem | `Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean`, line 163 | `prop:geometric-simplicial-complexes` | Mathlib |  |
+| `Geometry.SimplicialComplex.facets` | Mathlib | def | `Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean`, line 175 | `def:geometric-simplicial-complex` | Mathlib |  |
+| `Geometry.SimplicialComplex.ofAffineIndependent` | Mathlib | def | `Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean`, line 70 | `prop:geometric-simplicial-complexes` | Mathlib |  |
+| `Geometry.SimplicialComplex.ofSimpleGraph` | Mathlib | def | `Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean`, line 107 | `prop:geometric-simplicial-complexes` | Mathlib |  |
+| `Geometry.SimplicialComplex.onFinsupp` | Mathlib | def | `Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean`, line 90 | `prop:geometric-simplicial-complexes` | Mathlib |  |
+| `Geometry.SimplicialComplex.space` | Mathlib | def | `Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean`, line 77 | `def:geometric-simplicial-complex` | Mathlib |  |
+| `Geometry.SimplicialComplex.vertices` | Mathlib | def | `Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean`, line 139 | `def:geometric-simplicial-complex` | Mathlib |  |
 | `GradedAlgHom` | Mathlib | structure | `Mathlib/RingTheory/GradedAlgebra/AlgHom.lean`, line 30 | `def:graded-algebra` | Mathlib |  |
 | `GradedAlgebra` | Mathlib | abbrev | `Mathlib/RingTheory/GradedAlgebra/Basic.lean`, line 168 | `def:graded-algebra` | Mathlib |  |
 | `GradedTensorProduct` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Graded/Internal.lean`, line 73 | `def:graded-tensor-product` | Mathlib |  |
@@ -4979,6 +5876,7 @@ group.
 | `HasDerivWithinAt.scomp` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Comp.lean`, line 89 | `thm:chain-rule-one-variable` | Mathlib |  |
 | `HasDerivWithinAt.smul` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Mul.lean`, line 102 | `prop:derivative-rules` | Mathlib |  |
 | `HasDerivWithinAt.union` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Basic.lean`, line 407 | `def:derivative` | Mathlib |  |
+| `HasDerivedCategory` | Mathlib | abbrev | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 74 | `def:derived-category` | Mathlib |  |
 | `HasFDerivAt` | Mathlib | def | `Mathlib/Analysis/Calculus/FDeriv/Defs.lean`, line 122 | `def:differentiability-normed-spaces`, `def:frechet-derivative` | Mathlib |  |
 | `HasFDerivAt.add` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Add.lean`, line 201 | `prop:derivative-linear-bilinear`, `prop:frechet-derivative-rules` | Mathlib |  |
 | `HasFDerivAt.comp` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Comp.lean`, line 103 | `prop:frechet-derivative-rules`, `thm:chain-rule-normed` | Mathlib |  |
@@ -5036,6 +5934,8 @@ group.
 | `HasStrictFDerivAt.toOpenPartialHomeomorph` | Mathlib | def | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean`, line 118 | `cor:diffeomorphisms`, `thm:inverse-function` | Mathlib |  |
 | `HasStrictFDerivAt.to_localInverse` | Mathlib | theorem | `Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean`, line 187 | `thm:inverse-function` | Mathlib |  |
 | `HasSummableGeomSeries` | Mathlib | class | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 285 | `thm:geometric-series-normed-ring` | Mathlib |  |
+| `Height.mulHeight_eval_ge'` | Mathlib | theorem | `Mathlib/NumberTheory/Height/MvPolynomial.lean`, line 472 | `thm:growth-of-homogeneous-lifts` | Mathlib |  |
+| `Height.mulHeight_eval_le'` | Mathlib | theorem | `Mathlib/NumberTheory/Height/MvPolynomial.lean`, line 358 | `thm:growth-of-homogeneous-lifts` | Mathlib |  |
 | `HenselianLocalRing` | Mathlib | class | `Mathlib/RingTheory/Henselian.lean`, line 94 | `def:henselian-local-ring` | Mathlib |  |
 | `HereditarilyLindelof.to_Lindelof` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 715 | `prop:hereditarily-lindelof` | Mathlib |  |
 | `HereditarilyLindelofSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Lindelof.lean`, line 705 | `def:lindelof` | Mathlib |  |
@@ -5141,29 +6041,282 @@ group.
 | `Homeomorph.toHomotopyEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 73 | `prop:homotopy-equivalences` | Mathlib |  |
 | `Homeomorph.toOpenPartialHomeomorph` | Mathlib | def | `Mathlib/Topology/OpenPartialHomeomorph/Defs.lean`, line 212 | `prop:partial-homeomorphism-embeddings` | Mathlib |  |
 | `Homeomorph.trans` | Mathlib | def | `Mathlib/Topology/Homeomorph/Defs.lean`, line 114 | `prop:homeomorphisms` | Mathlib |  |
-| `HomologicalComplex` | Mathlib | structure | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 59 | `def:chain-complex` | Mathlib |  |
-| `HomologicalComplex.Acyclic` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 721 | `def:chain-complex` | Mathlib |  |
-| `HomologicalComplex.Hom` | Mathlib | structure | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 201 | `def:chain-map` | Mathlib |  |
-| `HomologicalComplex.HomologySequence.quasiIso_τ₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequenceLemmas.lean`, line 169 | `cor:quasi-isomorphism-two-of-three` | Mathlib |  |
-| `HomologicalComplex.HomologySequence.δ_naturality` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequenceLemmas.lean`, line 57 | `thm:long-exact-homology-sequence` | Mathlib |  |
-| `HomologicalComplex.cycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 130 | `def:chain-complex` | Mathlib |  |
-| `HomologicalComplex.exact_iff_degreewise_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean`, line 61 | `prop:category-of-complexes` | Mathlib |  |
-| `HomologicalComplex.homology` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 126 | `def:chain-complex` | Mathlib |  |
-| `HomologicalComplex.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 513 | `prop:homology-functor` | Mathlib |  |
-| `HomologicalComplex.homologyMap` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 356 | `def:chain-map` | Mathlib |  |
-| `HomologicalComplex.homologyMap_add` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 817 | `prop:homology-functor` | Mathlib |  |
+| `Homogenization` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 55 | `def:homogenisation-of-an-affine-space` | Mathlib |  |
+| `Homogenization.congr` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 364 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.hom_ext` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 168 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.induction_of_point` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 138 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.lift` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 192 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.lift_apply_ofPoint` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 206 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.lift_apply_ofVector` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 210 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.liftₗ` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 247 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.map` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 295 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.map_apply_ofPoint` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 299 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.map_apply_ofVector` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 303 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.map_comp` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 320 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.map_id` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 308 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.map_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 332 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.map_injective'` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 311 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.map_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 348 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `Homogenization.ofPoint` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 99 | `def:homogenisation-of-an-affine-space` | Mathlib |  |
+| `Homogenization.ofPoint_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 123 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.ofPoint_linear` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 108 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.ofVector` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 104 | `def:homogenisation-of-an-affine-space` | Mathlib |  |
+| `Homogenization.ofVector_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 120 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.ofVector_ofPoint_cases` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 147 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.ofVector_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 112 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.span_range_ofPoint` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 157 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.toProd` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 393 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.weight` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 262 | `def:homogenisation-of-an-affine-space` | Mathlib |  |
+| `Homogenization.weight_eq_one_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 277 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.weight_eq_zero_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 273 | `thm:universal-property-of-the-homogenisation` | Mathlib |  |
+| `Homogenization.weight_map` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean`, line 324 | `thm:homogenisation-of-affine-maps` | Mathlib |  |
+| `HomologicalComplex` | Mathlib | structure | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 59 | `def:chain-complex`, `def:complex-in-an-abelian-category` | Mathlib |  |
+| `HomologicalComplex.Acyclic` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 721 | `def:chain-complex`, `def:complex-in-an-abelian-category` | Mathlib |  |
+| `HomologicalComplex.Hom` | Mathlib | structure | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 201 | `def:chain-map`, `def:complex-in-an-abelian-category` | Mathlib |  |
+| `HomologicalComplex.HomologySequence.composableArrows₃_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 126 | `prop:cohomology-functors` | Mathlib |  |
+| `HomologicalComplex.HomologySequence.quasiIso_τ₃` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequenceLemmas.lean`, line 169 | `cor:quasi-isomorphism-two-of-three`, `thm:two-out-of-three-for-complexes` | Mathlib |  |
+| `HomologicalComplex.HomologySequence.δ_naturality` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologySequenceLemmas.lean`, line 57 | `thm:long-exact-cohomology-sequence`, `thm:long-exact-homology-sequence` | Mathlib |  |
+| `HomologicalComplex.acyclic_op_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Opposite.lean`, line 299 | `prop:opposite-complexes` | Mathlib |  |
+| `HomologicalComplex.alternatingConst` | Mathlib | def | `Mathlib/Algebra/Homology/AlternatingConst.lean`, line 57 | `ex:complexes-in-abelian-categories` | Mathlib |  |
+| `HomologicalComplex.alternatingConstHomologyIsoEven` | Mathlib | def | `Mathlib/Algebra/Homology/AlternatingConst.lean`, line 123 | `ex:complexes-in-abelian-categories` | Mathlib |  |
+| `HomologicalComplex.alternatingConstHomologyIsoOdd` | Mathlib | def | `Mathlib/Algebra/Homology/AlternatingConst.lean`, line 130 | `ex:complexes-in-abelian-categories` | Mathlib |  |
+| `HomologicalComplex.associator` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Monoidal.lean`, line 80 | `thm:monoidal-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.cycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 130 | `def:chain-complex`, `def:complex-in-an-abelian-category` | Mathlib |  |
+| `HomologicalComplex.cyclesIsKernel` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 172 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `HomologicalComplex.cyclesOpIso` | Mathlib | def | `Mathlib/Algebra/Homology/Opposite.lean`, line 320 | `prop:opposite-complexes` | Mathlib |  |
+| `HomologicalComplex.cylinder` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 536 | `def:cylinder-of-a-complex` | Mathlib |  |
+| `HomologicalComplex.cylinder.desc` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 554 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.homotopyEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 678 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.homotopy₀₁` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 685 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.map_ι₀_eq_map_ι₁` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 690 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
+| `HomologicalComplex.cylinder.ι₀` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 541 | `def:cylinder-of-a-complex` | Mathlib |  |
+| `HomologicalComplex.cylinder.ι₁` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 544 | `def:cylinder-of-a-complex` | Mathlib |  |
+| `HomologicalComplex.cylinder.π` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 571 | `def:cylinder-of-a-complex` | Mathlib |  |
+| `HomologicalComplex.eulerChar` | Mathlib | abbrev | `Mathlib/Algebra/Homology/EulerCharacteristic.lean`, line 150 | `thm:euler-poincare-formula` | Mathlib |  |
+| `HomologicalComplex.eval` | Mathlib | def | `Mathlib/Algebra/Homology/HomologicalComplex.lean`, line 322 | `thm:abelian-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.exact_iff_degreewise_exact` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean`, line 61 | `prop:category-of-complexes`, `thm:abelian-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.extend` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/Extend.lean`, line 114 | `def:complexes-indexed-by-natural-numbers` | Mathlib |  |
+| `HomologicalComplex.extendHomologyIso` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/ExtendHomology.lean`, line 315 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `HomologicalComplex.homology` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 126 | `def:chain-complex`, `def:complex-in-an-abelian-category` | Mathlib |  |
+| `HomologicalComplex.homologyEulerChar` | Mathlib | abbrev | `Mathlib/Algebra/Homology/EulerCharacteristic.lean`, line 156 | `thm:euler-poincare-formula` | Mathlib |  |
+| `HomologicalComplex.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 513 | `prop:cohomology-functors`, `prop:homology-functor` | Mathlib |  |
+| `HomologicalComplex.homologyFunctorSingleIso` | Mathlib | def | `Mathlib/Algebra/Homology/SingleHomology.lean`, line 188 | `prop:complexes-in-one-degree` | Mathlib |  |
+| `HomologicalComplex.homologyMap` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 356 | `def:chain-map`, `prop:cohomology-functors` | Mathlib |  |
+| `HomologicalComplex.homologyMap_add` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 817 | `prop:cohomology-functors`, `prop:homology-functor` | Mathlib |  |
 | `HomologicalComplex.homologyMap_comp` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 396 | `prop:homology-functor` | Mathlib |  |
 | `HomologicalComplex.homologyMap_id` | Mathlib | lemma | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 382 | `prop:homology-functor` | Mathlib |  |
+| `HomologicalComplex.homologyOp` | Mathlib | def | `Mathlib/Algebra/Homology/Opposite.lean`, line 305 | `prop:opposite-complexes` | Mathlib |  |
 | `HomologicalComplex.homotopyCofiber` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 259 | `def:mapping-cone` | Mathlib |  |
-| `HomologicalComplex.shortExact_iff_degreewise_shortExact` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean`, line 68 | `prop:category-of-complexes` | Mathlib |  |
-| `Homotopy` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 121 | `def:chain-homotopy` | Mathlib |  |
+| `HomologicalComplex.homotopyCofiber.descEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 396 | `prop:universal-property-of-the-cone` | Mathlib |  |
+| `HomologicalComplex.homotopyCofiber.mapArrowIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 444 | `prop:morphisms-of-cones` | Mathlib |  |
+| `HomologicalComplex.isIso_quotient_map_iff_homotopyEquivalences` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 338 | `cor:contractible-cones`, `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.isIso_ιStupidTrunc_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 170 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `HomologicalComplex.isZero_single_obj_homology` | Mathlib | lemma | `Mathlib/Algebra/Homology/SingleHomology.lean`, line 40 | `prop:complexes-in-one-degree` | Mathlib |  |
+| `HomologicalComplex.leftUnitor` | Mathlib | def | `Mathlib/Algebra/Homology/Monoidal.lean`, line 212 | `thm:monoidal-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.mapBifunctor` | Mathlib | def | `Mathlib/Algebra/Homology/Bifunctor.lean`, line 108 | `def:bifunctor-on-complexes` | Mathlib |  |
+| `HomologicalComplex.mapBifunctorMap` | Mathlib | def | `Mathlib/Algebra/Homology/Bifunctor.lean`, line 257 | `def:bifunctor-on-complexes` | Mathlib |  |
+| `HomologicalComplex.mapBifunctorMapHomotopy₁` | Mathlib | def | `Mathlib/Algebra/Homology/BifunctorHomotopy.lean`, line 174 | `thm:bifunctors-on-complexes` | Mathlib |  |
+| `HomologicalComplex.mapBifunctorMapHomotopy₂` | Mathlib | def | `Mathlib/Algebra/Homology/BifunctorHomotopy.lean`, line 184 | `thm:bifunctors-on-complexes` | Mathlib |  |
+| `HomologicalComplex.mkHomFromSingle` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 168 | `prop:complexes-in-one-degree` | Mathlib |  |
+| `HomologicalComplex.mkHomToSingle` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 144 | `prop:complexes-in-one-degree` | Mathlib |  |
+| `HomologicalComplex.monoidalCategory` | Mathlib | instance | `Mathlib/Algebra/Homology/Monoidal.lean`, line 321 | `thm:monoidal-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.op` | Mathlib | def | `Mathlib/Algebra/Homology/Opposite.lean`, line 79 | `prop:opposite-complexes` | Mathlib |  |
+| `HomologicalComplex.opEquivalence` | Mathlib | def | `Mathlib/Algebra/Homology/Opposite.lean`, line 149 | `prop:opposite-complexes` | Mathlib |  |
+| `HomologicalComplex.opcycles` | Mathlib | def | `Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean`, line 249 | `def:complex-in-an-abelian-category` | Mathlib |  |
+| `HomologicalComplex.opcyclesOpIso` | Mathlib | def | `Mathlib/Algebra/Homology/Opposite.lean`, line 324 | `prop:opposite-complexes` | Mathlib |  |
+| `HomologicalComplex.opcyclesToCycles` | Mathlib | def | `Mathlib/Algebra/Homology/HomologySequence.lean`, line 49 | `prop:cohomology-functors` | Mathlib |  |
+| `HomologicalComplex.quasiIso_map_iff_of_preservesHomology` | Mathlib | lemma | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 283 | `thm:exact-functors-and-complexes` | Mathlib |  |
+| `HomologicalComplex.quasiIso_map_of_preservesHomology` | Mathlib | instance | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 280 | `thm:exact-functors-and-complexes` | Mathlib |  |
+| `HomologicalComplex.quasiIso_opFunctor_map_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Opposite.lean`, line 252 | `prop:opposite-complexes` | Mathlib |  |
+| `HomologicalComplex.rightUnitor` | Mathlib | def | `Mathlib/Algebra/Homology/Monoidal.lean`, line 253 | `thm:monoidal-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.shortExact_iff_degreewise_shortExact` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean`, line 68 | `prop:category-of-complexes`, `thm:abelian-category-of-complexes` | Mathlib |  |
+| `HomologicalComplex.single` | Mathlib | def | `Mathlib/Algebra/Homology/Single.lean`, line 41 | `def:complex-in-one-degree` | Mathlib |  |
+| `HomologicalComplex.singleObjHomologySelfIso` | Mathlib | def | `Mathlib/Algebra/Homology/SingleHomology.lean`, line 66 | `thm:complexes-with-bounded-cohomology` | Mathlib |  |
+| `HomologicalComplex.stupidTrunc` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 38 | `def:stupid-truncations` | Mathlib |  |
+| `HomologicalComplex.tensorHom` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Monoidal.lean`, line 62 | `def:tensor-product-of-complexes` | Mathlib |  |
+| `HomologicalComplex.tensorObj` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Monoidal.lean`, line 50 | `def:tensor-product-of-complexes` | Mathlib |  |
+| `HomologicalComplex.ιStupidTrunc` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 144 | `def:stupid-truncations` | Mathlib |  |
+| `HomologicalComplex.ιTensorObj` | Mathlib | abbrev | `Mathlib/Algebra/Homology/Monoidal.lean`, line 56 | `def:tensor-product-of-complexes` | Mathlib |  |
+| `HomologicalComplex.πStupidTrunc` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean`, line 232 | `def:stupid-truncations` | Mathlib |  |
+| `HomologicalComplex₂` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomologicalBicomplex.lean`, line 40 | `def:double-complex` | Mathlib |  |
+| `HomologicalComplex₂.HasTotal` | Mathlib | abbrev | `Mathlib/Algebra/Homology/TotalComplex.lean`, line 48 | `def:total-complex` | Mathlib |  |
+| `HomologicalComplex₂.flip` | Mathlib | def | `Mathlib/Algebra/Homology/HomologicalBicomplex.lean`, line 153 | `def:double-complex` | Mathlib |  |
+| `HomologicalComplex₂.shiftFunctor₁` | Mathlib | abbrev | `Mathlib/Algebra/Homology/TotalComplexShift.lean`, line 50 | `def:double-complex` | Mathlib |  |
+| `HomologicalComplex₂.shiftFunctor₂` | Mathlib | abbrev | `Mathlib/Algebra/Homology/TotalComplexShift.lean`, line 56 | `def:double-complex` | Mathlib |  |
+| `HomologicalComplex₂.total` | Mathlib | def | `Mathlib/Algebra/Homology/TotalComplex.lean`, line 257 | `def:total-complex` | Mathlib |  |
+| `HomologicalComplex₂.total.map` | Mathlib | def | `Mathlib/Algebra/Homology/TotalComplex.lean`, line 398 | `def:total-complex` | Mathlib |  |
+| `HomologicalComplex₂.totalFlipIso` | Mathlib | def | `Mathlib/Algebra/Homology/TotalComplexSymmetry.lean`, line 107 | `prop:properties-of-total-complexes` | Mathlib |  |
+| `HomologicalComplex₂.totalFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/TotalComplex.lean`, line 456 | `def:total-complex` | Mathlib |  |
+| `HomologicalComplex₂.totalShift₁Iso` | Mathlib | def | `Mathlib/Algebra/Homology/TotalComplexShift.lean`, line 180 | `prop:properties-of-total-complexes` | Mathlib |  |
+| `HomologicalComplex₂.totalShift₁Iso_hom_naturality` | Mathlib | lemma | `Mathlib/Algebra/Homology/TotalComplexShift.lean`, line 212 | `prop:properties-of-total-complexes` | Mathlib |  |
+| `HomologicalComplex₂.totalShift₁Iso_trans_totalShift₂Iso` | Mathlib | lemma | `Mathlib/Algebra/Homology/TotalComplexShift.lean`, line 343 | `prop:properties-of-total-complexes` | Mathlib |  |
+| `HomologicalComplex₂.totalShift₂Iso` | Mathlib | def | `Mathlib/Algebra/Homology/TotalComplexShift.lean`, line 290 | `prop:properties-of-total-complexes` | Mathlib |  |
+| `HomologicalComplex₂.totalShift₂Iso_hom_naturality` | Mathlib | lemma | `Mathlib/Algebra/Homology/TotalComplexShift.lean`, line 323 | `prop:properties-of-total-complexes` | Mathlib |  |
+| `HomologicalComplex₂.ιTotal` | Mathlib | def | `Mathlib/Algebra/Homology/TotalComplex.lean`, line 264 | `def:total-complex` | Mathlib |  |
+| `HomologicalComplex₂.ιTotal_totalFlipIso_f_hom` | Mathlib | lemma | `Mathlib/Algebra/Homology/TotalComplexSymmetry.lean`, line 126 | `prop:properties-of-total-complexes` | Mathlib |  |
+| `HomotopicalAlgebra.AttachCells` | Mathlib | structure | `Mathlib/AlgebraicTopology/RelativeCellComplex/AttachCells.lean`, line 45 | `def:relative-cell-complex` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean`, line 172 | `def:cofibrant-fibrant-object` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.HoCat` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 68 | `def:bifibrant-homotopy-category` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.homRel` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 44 | `def:bifibrant-homotopy-category` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.inverts_iff_factors` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 97 | `prop:homotopic-morphisms-localisation`, `thm:bifibrant-localisation` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.localizerMorphism` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 484 | `thm:homotopy-category-replacements` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.strictUniversalPropertyFixedTargetToHoCat` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 122 | `thm:bifibrant-localisation` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.toHoCat` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 73 | `def:bifibrant-homotopy-category` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.ιCofibrantObjectLocalizerMorphism` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 492 | `thm:homotopy-category-replacements` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.ιFibrantObjectLocalizerMorphism` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 501 | `thm:homotopy-category-replacements` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantBrownFactorization` | Mathlib | structure | `Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean`, line 48 | `prop:brown-factorisation` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantBrownFactorization.mk'` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean`, line 72 | `prop:brown-factorisation` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean`, line 45 | `def:cofibrant-fibrant-object` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject.HoCat.adj` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 431 | `thm:homotopy-category-replacements` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean`, line 127 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution_map` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean`, line 157 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject.HoCat.weakEquivalence_resolutionMap_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean`, line 177 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject.exists_bifibrant` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 239 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject.factorsThroughLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean`, line 104 | `prop:homotopic-morphisms-localisation` | Mathlib |  |
+| `HomotopicalAlgebra.CofibrantObject.localizerMorphism` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean`, line 281 | `thm:homotopy-category-replacements` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder` | Mathlib | structure | `Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean`, line 132 | `def:cylinder-path-object` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.IsGood` | Mathlib | class | `Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean`, line 169 | `def:cylinder-path-object` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.IsVeryGood` | Mathlib | class | `Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean`, line 173 | `def:cylinder-path-object` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.LeftHomotopy` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 113 | `def:homotopy-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.LeftHomotopy.covering_homotopy` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 177 | `prop:covering-homotopy-model` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.LeftHomotopy.weakEquivalence_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 137 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.exists_very_good` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean`, line 253 | `prop:cylinder-objects` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.symm` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean`, line 145 | `prop:cylinder-objects` | Mathlib |  |
+| `HomotopicalAlgebra.Cylinder.trans` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean`, line 262 | `prop:cylinder-objects` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantBrownFactorization` | Mathlib | structure | `Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean`, line 96 | `prop:brown-factorisation` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantBrownFactorization.mk'` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean`, line 120 | `prop:brown-factorisation` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean`, line 102 | `def:cofibrant-fibrant-object` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean`, line 129 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution_map` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean`, line 159 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantObject.HoCat.weakEquivalence_resolutionMap_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean`, line 179 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantObject.factorsThroughLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean`, line 106 | `prop:homotopic-morphisms-localisation` | Mathlib |  |
+| `HomotopicalAlgebra.FibrantObject.localizerMorphism` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean`, line 282 | `thm:homotopy-category-replacements` | Mathlib |  |
+| `HomotopicalAlgebra.IsCofibrant` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean`, line 35 | `def:cofibrant-fibrant-object` | Mathlib |  |
+| `HomotopicalAlgebra.IsFibrant` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean`, line 82 | `def:cofibrant-fibrant-object` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyClass` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 289 | `def:homotopy-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_fibration_of_weakEquivalence` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 126 | `prop:weak-equivalences-homotopy-classes` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_weakEquivalence` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 150 | `prop:weak-equivalences-homotopy-classes` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyClass.whitehead` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 227 | `thm:whitehead-model-categories` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 192 | `def:homotopy-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.equivalence` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 261 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.exists_good_cylinder` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 227 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.exists_very_good_cylinder` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 232 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.factorsThroughLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 204 | `prop:homotopic-morphisms-localisation` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.iff_map_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean`, line 129 | `thm:homotopy-category-morphisms` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.leftHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 107 | `prop:left-right-homotopy` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.postcomp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 221 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.precomp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean`, line 267 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.LeftHomotopyRel.rightHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 46 | `prop:left-right-homotopy` | Mathlib |  |
+| `HomotopicalAlgebra.ModelCategory` | Mathlib | class | `Mathlib/AlgebraicTopology/ModelCategory/Basic.lean`, line 43 | `def:model-category` | Mathlib |  |
+| `HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrick` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean`, line 42 | `prop:joyal-trick` | Mathlib |  |
+| `HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrickDual` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean`, line 70 | `prop:joyal-trick` | Mathlib |  |
+| `HomotopicalAlgebra.ModelCategory.mk'` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Basic.lean`, line 118 | `prop:model-structure-factorisation-systems` | Mathlib |  |
+| `HomotopicalAlgebra.ModelCategory.over` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Over.lean`, line 223 | `prop:slice-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.ModelCategory.transport` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Transport.lean`, line 41 | `prop:transport-model-structure` | Mathlib |  |
+| `HomotopicalAlgebra.ModelCategory.under` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Over.lean`, line 227 | `prop:slice-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject` | Mathlib | structure | `Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean`, line 134 | `def:cylinder-path-object` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.IsGood` | Mathlib | class | `Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean`, line 171 | `def:cylinder-path-object` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.IsVeryGood` | Mathlib | class | `Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean`, line 175 | `def:cylinder-path-object` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.RightHomotopy` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 115 | `def:homotopy-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.RightHomotopy.homotopy_extension` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 179 | `prop:covering-homotopy-model` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.RightHomotopy.weakEquivalence_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 139 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.exists_very_good` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean`, line 255 | `prop:cylinder-objects` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.symm` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean`, line 147 | `prop:cylinder-objects` | Mathlib |  |
+| `HomotopicalAlgebra.PathObject.trans` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean`, line 264 | `prop:cylinder-objects` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure` | Mathlib | structure | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 46 | `def:reedy-category` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom` | Mathlib | def | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 129 | `def:reedy-category` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 161 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 167 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 131 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom_le` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 142 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 153 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 157 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.deg_eq_of_iso` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 201 | `prop:reedy-isomorphisms` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.identities_of_prop₁_of_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 87 | `prop:reedy-isomorphisms` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.op` | Mathlib | def | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 65 | `prop:reedy-opposite-product` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.prop₁_of_degHom_eq_deg_right` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 180 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.prop₁_of_iso` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 208 | `prop:reedy-isomorphisms` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.prop₂_of_degHom_eq_deg_left` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 173 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.prop₂_of_iso` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 215 | `prop:reedy-isomorphisms` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.skeletal` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 219 | `prop:reedy-isomorphisms` | Mathlib |  |
+| `HomotopicalAlgebra.RelativeCellComplex` | Mathlib | structure | `Mathlib/AlgebraicTopology/RelativeCellComplex/Basic.lean`, line 51 | `def:relative-cell-complex` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyClass` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 292 | `def:homotopy-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_cofibration_of_weakEquivalence` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 172 | `prop:weak-equivalences-homotopy-classes` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_weakEquivalence` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 196 | `prop:weak-equivalences-homotopy-classes` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyClass.whitehead` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 212 | `thm:whitehead-model-categories` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 194 | `def:homotopy-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.equivalence` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 263 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.exists_good_pathObject` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 229 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.exists_very_good_pathObject` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 234 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.factorsThroughLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 206 | `prop:homotopic-morphisms-localisation` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.iff_map_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean`, line 122 | `thm:homotopy-category-morphisms` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.leftHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 74 | `prop:left-right-homotopy` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.postcomp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 269 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.precomp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean`, line 223 | `prop:homotopy-relations` | Mathlib |  |
+| `HomotopicalAlgebra.RightHomotopyRel.rightHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 115 | `prop:left-right-homotopy` | Mathlib |  |
+| `HomotopicalAlgebra.bijective_leftHomotopyClassToHom` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean`, line 111 | `thm:homotopy-category-morphisms` | Mathlib |  |
+| `HomotopicalAlgebra.bijective_rightHomotopyClassToHom` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean`, line 69 | `thm:homotopy-category-morphisms` | Mathlib |  |
+| `HomotopicalAlgebra.cofibrations_op` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean`, line 195 | `prop:opposite-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.cofibrations_rlp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 159 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.fibrations_llp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 113 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.fibrations_op` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean`, line 168 | `prop:opposite-model-category` | Mathlib |  |
+| `HomotopicalAlgebra.isCofibrant_of_cofibration` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean`, line 47 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.isFibrant_of_fibration` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean`, line 95 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 182 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 139 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 144 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 187 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.leftHomotopyRel_iff_rightHomotopyRel` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 100 | `prop:left-right-homotopy` | Mathlib |  |
+| `HomotopicalAlgebra.locallySmall_of_isLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 547 | `cor:homotopy-category-locally-small` | Mathlib |  |
+| `HomotopicalAlgebra.map_surjective_of_isLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean`, line 116 | `thm:homotopy-category-morphisms` | Mathlib |  |
+| `HomotopicalAlgebra.trivialCofibrations` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean`, line 139 | `def:model-category` | Mathlib |  |
+| `HomotopicalAlgebra.trivialCofibrations_rlp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 117 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.trivialFibrations` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean`, line 113 | `def:model-category` | Mathlib |  |
+| `HomotopicalAlgebra.trivialFibrations_llp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 155 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.weakEquivalences_op` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean`, line 222 | `prop:opposite-model-category` | Mathlib |  |
+| `Homotopy` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 121 | `def:chain-homotopy`, `def:homotopy-of-complexes` | Mathlib |  |
+| `Homotopy.add` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 172 | `prop:homotopies-of-complexes` | Mathlib |  |
+| `Homotopy.comp` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 205 | `prop:homotopies-of-complexes` | Mathlib |  |
 | `Homotopy.compLeft` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 197 | `prop:chain-homotopy` | Mathlib |  |
 | `Homotopy.compRight` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 189 | `prop:chain-homotopy` | Mathlib |  |
-| `Homotopy.homologyMap_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/Homotopy.lean`, line 889 | `prop:chain-homotopy` | Mathlib |  |
+| `Homotopy.extendEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/Embedding/ExtendHomotopy.lean`, line 169 | `prop:extension-of-complexes-by-zero` | Mathlib |  |
+| `Homotopy.homologyMap_eq` | Mathlib | lemma | `Mathlib/Algebra/Homology/Homotopy.lean`, line 889 | `prop:chain-homotopy`, `prop:homotopies-of-complexes` | Mathlib |  |
+| `Homotopy.map_eq_of_inverts_homotopyEquivalences` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCofiber.lean`, line 753 | `thm:localisation-at-homotopy-equivalences` | Mathlib |  |
 | `Homotopy.refl` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 152 | `prop:chain-homotopy` | Mathlib |  |
+| `Homotopy.shift` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean`, line 260 | `prop:homotopies-of-complexes` | Mathlib |  |
 | `Homotopy.symm` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 157 | `prop:chain-homotopy` | Mathlib |  |
 | `Homotopy.trans` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 165 | `prop:chain-homotopy` | Mathlib |  |
-| `HomotopyEquiv` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 692 | `def:chain-homotopy` | Mathlib |  |
+| `HomotopyCategory` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 49 | `def:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.Plus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 137 | `def:bounded-complexes` | Mathlib |  |
+| `HomotopyCategory.Plus.fullyFaithfulι` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 147 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `HomotopyCategory.Plus.quotient` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 173 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `HomotopyCategory.Plus.ι` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 143 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.complete_distinguished_triangle_morphism` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 438 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.contractible_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 397 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.distinguishedTriangles` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 384 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.distinguished_cocone_triangle` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 405 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.isomorphic_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 390 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.Pretriangulated.rotate_distinguished_triangle` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 429 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.distinguished_iff_iso_trianglehOfDegreewiseSplit` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean`, line 248 | `thm:triangles-of-degreewise-split-sequences` | Mathlib |  |
+| `HomotopyCategory.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 204 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.homologyFunctorFactors` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 211 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.homotopyEquivOfIso` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 156 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.isZero_quotient_obj_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 188 | `cor:contractible-cones`, `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.isoOfHomotopyEquiv` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 143 | `thm:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.mappingConeCompTriangleh_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Triangulated.lean`, line 179 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.mappingCone_triangleh_distinguished` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 491 | `cor:contractible-cones`, `thm:homotopy-category-is-triangulated` | Mathlib |  |
+| `HomotopyCategory.mem_subcategoryAcyclic_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 52 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.plus` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 87 | `def:bounded-complexes` | Mathlib |  |
+| `HomotopyCategory.quasiIso` | Mathlib | def | `Mathlib/Algebra/Homology/Localization.lean`, line 101 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.quasiIso_eq_trW_subcategoryAcyclic` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 69 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.quotient` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 67 | `def:homotopy-category-of-complexes` | Mathlib |  |
+| `HomotopyCategory.quotient_map_mem_quasiIso_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Localization.lean`, line 110 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.quotient_obj_mem_subcategoryAcyclic_iff_acyclic` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 63 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.subcategoryAcyclic` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 39 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyEquiv` | Mathlib | structure | `Mathlib/Algebra/Homology/Homotopy.lean`, line 692 | `def:chain-homotopy`, `def:homotopy-of-complexes` | Mathlib |  |
+| `HomotopyEquiv.isKInjective` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 55 | `prop:operations-on-k-injective-complexes` | Mathlib |  |
+| `HomotopyEquiv.isKProjective` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean`, line 56 | `prop:operations-on-k-injective-complexes` | Mathlib |  |
+| `HomotopyEquiv.quasiIso_hom` | Mathlib | instance | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 346 | `prop:homotopies-of-complexes` | Mathlib |  |
 | `HomotopyEquiv.toHomologyIso` | Mathlib | def | `Mathlib/Algebra/Homology/Homotopy.lean`, line 894 | `prop:chain-homotopy` | Mathlib |  |
 | `HomotopyGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 441 | `def:homotopy-groups` | Mathlib |  |
 | `HomotopyGroup.Pi` | Mathlib | abbrev | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 460 | `def:homotopy-groups` | Mathlib |  |
@@ -5320,8 +6473,11 @@ group.
 | `Ideal.minimalPrimes_eq_empty_iff` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 164 | `prop:minimal-primes` | Mathlib |  |
 | `Ideal.minimalPrimes_eq_subsingleton` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 132 | `prop:primary-ideals` | Mathlib |  |
 | `Ideal.pow_inertiaDeg` | Mathlib | theorem | `Mathlib/RingTheory/RamificationInertia/Inertia.lean`, line 215 | `prop:prime-ideal-norms` | Mathlib |  |
-| `Ideal.primaryComponent` | Mathlib | def | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 47 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
-| `Ideal.primaryComponent_map_mem` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 61 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
+| `Ideal.primaryComponent` | Mathlib | def | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 47 | `def:power-torsion`, `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
+| `Ideal.primaryComponent.map` | Mathlib | def | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 73 | `prop:power-torsion` | Mathlib |  |
+| `Ideal.primaryComponent.map_ker_eq` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 77 | `prop:power-torsion` | Mathlib |  |
+| `Ideal.primaryComponent_map_mem` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 61 | `prop:power-torsion`, `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
+| `Ideal.primaryComponent_mem` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 49 | `def:power-torsion` | Mathlib |  |
 | `Ideal.primaryComponent_torsionBySet_of_isCoprime` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/PrimaryComponent.lean`, line 88 | `thm:primary-decomposition-of-torsion-modules` | Mathlib |  |
 | `Ideal.prod_eq_iInf_of_pairwise_isCoprime` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Operations.lean`, line 779 | `thm:chinese-remainder` | Mathlib |  |
 | `Ideal.quotientEquivPiSpan` | Mathlib | def | `Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean`, line 31 | `prop:ideals-of-finite-free-algebras` | Mathlib |  |
@@ -5647,6 +6803,7 @@ group.
 | `IsClosed.isCompletelyMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 299 | `prop:completely-metrizable-permanence` | Mathlib |  |
 | `IsClosed.isCompletelyPseudoMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 148 | `prop:completely-metrizable-permanence` | Mathlib |  |
 | `IsClosed.isCountablyCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 82 | `prop:countably-compact-sets` | Mathlib |  |
+| `IsClosed.isGeneratedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/OpenClosed.lean`, line 69 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `IsClosed.isGδ` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 107 | `prop:closed-gdelta` | Mathlib |  |
 | `IsClosed.isLindelof` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 516 | `prop:lindelof-sets` | Mathlib |  |
 | `IsClosed.isLocallyClosed` | Mathlib | lemma | `Mathlib/Topology/Basic.lean`, line 147 | `prop:locally-closed` | Mathlib |  |
@@ -6198,6 +7355,7 @@ group.
 | `IsNoetherianRing.of_prime` | Mathlib | theorem | `Mathlib/RingTheory/Noetherian/OfPrime.lean`, line 66 | `thm:cohen-noetherian` | Mathlib |  |
 | `IsNoetherianRing.orzechProperty` | Mathlib | instance | `Mathlib/RingTheory/Noetherian/Orzech.lean`, line 84 | `thm:commutative-rings-orzech-property` | Mathlib |  |
 | `IsNoetherianRing.strongRankCondition` | Mathlib | instance | `Mathlib/LinearAlgebra/InvariantBasisNumber.lean`, line 249 | `prop:classes-of-free-modules`, `prop:non-ore` | Mathlib |  |
+| `IsNonarchimedean.eval_mvPolynomial_le` | Mathlib | lemma | `Mathlib/NumberTheory/Height/MvPolynomial.lean`, line 203 | `thm:growth-of-homogeneous-lifts` | Mathlib |  |
 | `IsNormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 300 | `def:seminorm-topology` | Mathlib |  |
 | `IsNormalClosure` | Mathlib | class | `Mathlib/FieldTheory/Normal/Closure.lean`, line 43 | `def:normal-extension` | Mathlib |  |
 | `IsNormalClosure.equiv` | Mathlib | def | `Mathlib/FieldTheory/Normal/Closure.lean`, line 133 | `thm:normal-closure` | Mathlib |  |
@@ -6227,6 +7385,7 @@ group.
 | `IsOpen.isClopenable` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 364 | `prop:clopenable` | Mathlib |  |
 | `IsOpen.isCompletelyMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 316 | `prop:complete-metric-open-set`, `thm:gdelta-polish` | Mathlib |  |
 | `IsOpen.isConnected_iff_isPathConnected` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 193 | `thm:locally-path-connected-components` | Mathlib |  |
+| `IsOpen.isGeneratedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/OpenClosed.lean`, line 36 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `IsOpen.isGδ` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 69 | `prop:gdelta-operations` | Mathlib |  |
 | `IsOpen.isLocallyClosed` | Mathlib | lemma | `Mathlib/Topology/Basic.lean`, line 143 | `prop:locally-closed` | Mathlib |  |
 | `IsOpen.isOpenEmbedding_subtypeVal` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 397 | `prop:open-closed-embeddings` | Mathlib |  |
@@ -6722,6 +7881,15 @@ group.
 | `LaurentSeries.valuation_compare` | Mathlib | theorem | `Mathlib/RingTheory/LaurentSeries.lean`, line 1123 | `ex:laurent-series-fields` | Mathlib |  |
 | `LeftOrdContinuous.continuousWithinAt_Iic` | Mathlib | lemma | `Mathlib/Topology/Order/Basic.lean`, line 790 | `prop:monotone-maps-suprema` | Mathlib |  |
 | `LieAlgebra` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 74 | `def:lie-algebra` | Mathlib |  |
+| `LieAlgebra.Basis` | Mathlib | structure | `Mathlib/Algebra/Lie/Basis/Basic.lean`, line 51 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.borelUpper_le_biSup` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basis/Basic.lean`, line 333 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.cartanMatrix_base_eq` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basis/Base.lean`, line 122 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.cartan_eq` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basis/Basic.lean`, line 469 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.coroot_eq_h'` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basis/Base.lean`, line 104 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.equivOfReindex` | Mathlib | def | `Mathlib/Algebra/Lie/Basis/Prod.lean`, line 306 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.iSupIndep_rootSpace` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basis/Basic.lean`, line 396 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.iSup_cartan_borelLower_borelUpper_eq_top` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basis/Basic.lean`, line 219 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
+| `LieAlgebra.Basis.isCartanSubalgebra` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basis/Basic.lean`, line 489 | `thm:lie-algebra-cartan-matrix-relations` | Mathlib |  |
 | `LieAlgebra.ExtendScalars.bracket_tmul` | Mathlib | theorem | `Mathlib/Algebra/Lie/BaseChange.lean`, line 61 | `prop:lie-base-change` | Mathlib |  |
 | `LieAlgebra.ExtendScalars.instLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/BaseChange.lean`, line 108 | `prop:lie-base-change` | Mathlib |  |
 | `LieAlgebra.ExtendScalars.instLieModule` | Mathlib | instance | `Mathlib/Algebra/Lie/BaseChange.lean`, line 117 | `prop:lie-base-change` | Mathlib |  |
@@ -6776,6 +7944,7 @@ group.
 | `LieAlgebra.ofAssociativeAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 98 | `prop:commutator-lie-algebra` | Mathlib |  |
 | `LieAlgebra.radical` | Mathlib | def | `Mathlib/Algebra/Lie/Solvable.lean`, line 363 | `def:lie-radical` | Mathlib |  |
 | `LieAlgebra.radicalIsSolvable` | Mathlib | instance | `Mathlib/Algebra/Lie/Solvable.lean`, line 367 | `prop:lie-radical` | Mathlib |  |
+| `LieAlgebra.rootSpace` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Weights/Cartan.lean`, line 45 | `def:lie-cartan-subalgebra` | Mathlib |  |
 | `LieAlgebra.self_module_ker_eq_center` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 294 | `prop:adjoint-representation` | Mathlib |  |
 | `LieDerivation` | Mathlib | structure | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 43 | `def:lie-derivation` | Mathlib |  |
 | `LieDerivation.IsKilling.ad_apply_eq_zero_iff` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Killing.lean`, line 82 | `thm:derivations-inner` | Mathlib |  |
@@ -6842,7 +8011,9 @@ group.
 | `LieRingModule` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 84 | `def:lie-module` | Mathlib |  |
 | `LieRingModule.compLieHom` | Mathlib | def | `Mathlib/Algebra/Lie/Basic.lean`, line 475 | `prop:lie-representation` | Mathlib |  |
 | `LieSubalgebra` | Mathlib | structure | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 46 | `def:lie-homomorphism` | Mathlib |  |
+| `LieSubalgebra.IsCartanSubalgebra` | Mathlib | class | `Mathlib/Algebra/Lie/CartanSubalgebra.lean`, line 49 | `def:lie-cartan-subalgebra` | Mathlib |  |
 | `LieSubalgebra.lieSpan` | Mathlib | def | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 620 | `def:lie-homomorphism` | Mathlib |  |
+| `LieSubalgebra.root` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Weights/Killing.lean`, line 748 | `def:lie-cartan-subalgebra` | Mathlib |  |
 | `LieSubmodule` | Mathlib | structure | `Mathlib/Algebra/Lie/Submodule.lean`, line 42 | `def:lie-module` | Mathlib |  |
 | `LieSubmodule.Quotient.lieQuotientLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Quotient.lean`, line 161 | `prop:lie-quotient` | Mathlib |  |
 | `LieSubmodule.Quotient.mk_bracket` | Mathlib | theorem | `Mathlib/Algebra/Lie/Quotient.lean`, line 128 | `prop:lie-quotient` | Mathlib |  |
@@ -8036,7 +9207,7 @@ group.
 | `Measurable.ennreal_induction` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFunc.lean`, line 1366 | `cor:measurable-function-induction` | Mathlib |  |
 | `Measurable.exists_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 332 | `thm:borel-continuous` | Mathlib |  |
 | `Measurable.exists_eq_measurable_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/FactorsThrough.lean`, line 80 | `thm:doob-dynkin-lemma` | Mathlib |  |
-| `Measurable.factorsThrough` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/FactorsThrough.lean`, line 39 | `thm:doob-dynkin-lemma` | Mathlib |  |
+| `Measurable.factorsThrough` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/FactorsThrough.lean`, line 39 | `prop:rules-for-partitions`, `thm:doob-dynkin-lemma` | Mathlib |  |
 | `Measurable.iInf` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 987 | `prop:operations-on-measurable-functions` | Mathlib |  |
 | `Measurable.iSup` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 956 | `prop:operations-on-measurable-functions` | Mathlib |  |
 | `Measurable.liminf` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/BorelSpace/Order.lean`, line 1105 | `prop:operations-on-measurable-functions` | Mathlib |  |
@@ -8091,7 +9262,9 @@ group.
 | `MeasurableSpace.cardinal_measurableSet_le` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/Card.lean`, line 206 | `cor:cardinality-of-generated` | Mathlib |  |
 | `MeasurableSpace.cardinal_measurableSet_le_continuum` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/Card.lean`, line 220 | `cor:cardinality-of-generated` | Mathlib |  |
 | `MeasurableSpace.comap` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/Basic.lean`, line 85 | `def:induced-sigma-algebras` | Mathlib |  |
+| `MeasurableSpace.comap_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/Basic.lean`, line 105 | `prop:rules-for-partitions` | Mathlib |  |
 | `MeasurableSpace.comap_generateFrom` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/Basic.lean`, line 171 | `prop:induced-sigma-algebras`, `prop:measurable-maps` | Mathlib |  |
+| `MeasurableSpace.comap_prodMk` | Mathlib | lemma | `Mathlib/MeasureTheory/MeasurableSpace/Prod.lean`, line 78 | `prop:rules-for-partitions` | Mathlib |  |
 | `MeasurableSpace.comp_eq_of_measurable_invariants` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean`, line 72 | `prop:functions-measurable-for-invariant-sets` | Mathlib |  |
 | `MeasurableSpace.countableGeneratingSet` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 64 | `def:countably-generated` | Mathlib |  |
 | `MeasurableSpace.countablyGeneratedAtom` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 156 | `prop:measurable-atoms` | Mathlib |  |
@@ -8119,6 +9292,7 @@ group.
 | `MeasurableSpace.pi` | Mathlib | instance | `Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean`, line 603 | `def:product-sigma-algebra` | Mathlib |  |
 | `MeasurableSpace.separatesPoints_of_measurableSingletonClass` | Mathlib | instance | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 356 | `prop:countably-generated` | Mathlib |  |
 | `MeasurableSpace.separating_of_generateFrom` | Mathlib | theorem | `Mathlib/MeasureTheory/MeasurableSpace/CountablyGenerated.lean`, line 292 | `prop:countably-generated` | Mathlib |  |
+| `MeasurableVAdd₂` | Mathlib | class | `Mathlib/MeasureTheory/Group/Arithmetic.lean`, line 456 | `def:measurable-flow` | Mathlib |  |
 | `Measure.eq_prod_of_integral_mul_boundedContinuousFunction` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean`, line 265 | `thm:measures-determined-by-continuous-functions` | Mathlib |  |
 | `Measure.ext_of_integral_mul_boundedContinuousFunction` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean`, line 251 | `thm:measures-determined-by-continuous-functions` | Mathlib |  |
 | `MeasureTheory.AECover` | Mathlib | structure | `Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean`, line 97 | `def:exhausting-sequence-of-measurable-sets` | Mathlib |  |
@@ -8320,7 +9494,7 @@ group.
 | `MeasureTheory.Lp` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 89 | `def:bochner-lp`, `def:lebesgue-space`, `thm:lp-spaces` | Mathlib |  |
 | `MeasureTheory.Lp.SecondCountableTopology` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/SeparableMeasure.lean`, line 426 | `prop:separability-classical`, `prop:separability-lebesgue-spaces` | Mathlib |  |
 | `MeasureTheory.Lp.coeFn_compMeasurePreserving` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 653 | `thm:koopman-operators-of-factors` | Mathlib |  |
-| `MeasureTheory.Lp.compMeasurePreserving_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean`, line 54 | `prop:bochner-mollification`, `thm:continuity-of-composition-lebesgue` | Mathlib |  |
+| `MeasureTheory.Lp.compMeasurePreserving_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean`, line 54 | `prop:bochner-mollification`, `thm:continuity-of-composition-lebesgue`, `thm:koopman-operators-of-continuous-actions` | Mathlib |  |
 | `MeasureTheory.Lp.compMeasurePreserving_iterate` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 692 | `prop:invariant-measures-and-integrals` | Mathlib |  |
 | `MeasureTheory.Lp.compMeasurePreservingₗ` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 706 | `def:koopman-operator`, `prop:invariant-measures-and-integrals` | Mathlib |  |
 | `MeasureTheory.Lp.compMeasurePreservingₗᵢ` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSpace/Basic.lean`, line 713 | `def:eigenfunction-of-a-map`, `def:koopman-operator`, `prop:lebesgue-spaces-and-maps`, `thm:koopman-operators-of-factors` | Mathlib |  |
@@ -9142,7 +10316,7 @@ group.
 | `MeasureTheory.limsup_measure_closed_le_iff_liminf_measure_open_ge` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Portmanteau.lean`, line 172 | `thm:portmanteau` | Mathlib |  |
 | `MeasureTheory.limsup_measure_closed_le_of_forall_tendsto_measure` | Mathlib | lemma | `Mathlib/MeasureTheory/Measure/Portmanteau.lean`, line 426 | `thm:portmanteau` | Mathlib |  |
 | `MeasureTheory.lintegral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean`, line 48 | `def:lebesgue-integral` | Mathlib |  |
-| `MeasureTheory.lintegral_abs_det_fderiv_eq_addHaar_image` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1098 | `thm:measure-of-differentiable-images` | Mathlib |  |
+| `MeasureTheory.lintegral_abs_det_fderiv_eq_addHaar_image` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Jacobian.lean`, line 1098 | `thm:measure-of-differentiable-images`, `thm:volume-under-evolution-maps` | Mathlib |  |
 | `MeasureTheory.lintegral_add_left` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean`, line 322 | `prop:integral-of-nonnegative-functions` | Mathlib |  |
 | `MeasureTheory.lintegral_comp_eq_lintegral_meas_le_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Layercake.lean`, line 392 | `thm:layer-cake` | Mathlib |  |
 | `MeasureTheory.lintegral_comp_eq_lintegral_meas_lt_mul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Layercake.lean`, line 494 | `thm:layer-cake` | Mathlib |  |
@@ -9635,6 +10809,8 @@ group.
 | `Module.AEval'` | Mathlib | abbrev | `Mathlib/Algebra/Polynomial/Module/AEval.lean`, line 195 | `thm:rational-canonical-form` | Mathlib |  |
 | `Module.AEval.instFinitePolynomial` | Mathlib | instance | `Mathlib/Algebra/Polynomial/Module/AEval.lean`, line 91 | `thm:rational-canonical-form` | Mathlib |  |
 | `Module.AEval.isTorsion_of_finiteDimensional` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Module/FiniteDimensional.lean`, line 46 | `thm:rational-canonical-form` | Mathlib |  |
+| `Module.Baer` | Mathlib | def | `Mathlib/Algebra/Module/Injective.lean`, line 70 | `lem:baer-criterion` | Mathlib |  |
+| `Module.Baer.iff_injective` | Mathlib | theorem | `Mathlib/Algebra/Module/Injective.lean`, line 415 | `lem:baer-criterion` | Mathlib |  |
 | `Module.Basis` | Mathlib | structure | `Mathlib/LinearAlgebra/Basis/Defs.lean`, line 88 | `def:vector-space-basis` | Mathlib |  |
 | `Module.Basis.ExteriorAlgebra` | Mathlib | def | `Mathlib/LinearAlgebra/ExteriorAlgebra/Basis.lean`, line 35 | `thm:exterior-power-basis` | Mathlib |  |
 | `Module.Basis.SmithNormalForm` | Mathlib | structure | `Mathlib/LinearAlgebra/FreeModule/PID.lean`, line 382 | `thm:smith-normal-form` | Mathlib |  |
@@ -9735,7 +10911,7 @@ group.
 | `Module.End.eq_zero_of_isNilpotent_isSemisimple` | Mathlib | lemma | `Mathlib/LinearAlgebra/Semisimple.lean`, line 126 | `thm:semisimple-endomorphisms` | Mathlib |  |
 | `Module.End.exists_eigenvalue` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean`, line 62 | `thm:eigenvalues-as-zeros` | Mathlib |  |
 | `Module.End.exists_isNilpotent_isSemisimple` | Mathlib | theorem | `Mathlib/LinearAlgebra/JordanChevalley.lean`, line 79 | `thm:jordan-chevalley-decomposition` | Mathlib |  |
-| `Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow` | Mathlib | theorem | `Mathlib/LinearAlgebra/JordanChevalley.lean`, line 48 | `prop:decomposition-triangularisable` | Mathlib |  |
+| `Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow` | Mathlib | theorem | `Mathlib/LinearAlgebra/JordanChevalley.lean`, line 48 | `cor:separable-and-nilpotent-parts`, `prop:decomposition-triangularisable` | Mathlib |  |
 | `Module.End.genEigenspace_restrict_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean`, line 235 | `thm:diagonalisable-endomorphisms`, `thm:triangularisable-endomorphisms` | Mathlib |  |
 | `Module.End.hasEigenvalue_iff_isRoot` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean`, line 98 | `thm:eigenvalues-as-zeros` | Mathlib |  |
 | `Module.End.hasEigenvalue_iff_isRoot_charpoly` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean`, line 44 | `cor:trace-determinant-eigenvalues`, `thm:eigenvalues-as-zeros` | Mathlib |  |
@@ -9849,8 +11025,10 @@ group.
 | `Module.reflection` | Mathlib | def | `Mathlib/LinearAlgebra/Reflection.lean`, line 96 | `def:linear-reflection` | Mathlib |  |
 | `Module.reflection_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/Reflection.lean`, line 99 | `def:linear-reflection` | Mathlib |  |
 | `Module.reflection_apply_self` | Mathlib | lemma | `Mathlib/LinearAlgebra/Reflection.lean`, line 104 | `prop:linear-reflections` | Mathlib |  |
+| `ModuleCat.exists_isRegular_tfae` | Mathlib | lemma | `Mathlib/RingTheory/Depth/Rees.lean`, line 158 | `thm:local-cohomology-and-regular-sequences` | Mathlib |  |
 | `ModuleCat.extendRestrictScalarsAdj` | Mathlib | def | `Mathlib/Algebra/Category/ModuleCat/ChangeOfRings.lean`, line 879 | `thm:extension-of-scalars-universal-property` | Mathlib |  |
 | `ModuleCat.monoidalClosedHomEquiv` | Mathlib | def | `Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed.lean`, line 32 | `prop:hom-tensor-adjunction` | Mathlib |  |
+| `ModuleCat.projectiveResolution` | Mathlib | def | `Mathlib/Algebra/Category/ModuleCat/LeftResolution.lean`, line 44 | `thm:functorial-left-resolutions` | Mathlib |  |
 | `Monoid.CoprodI` | Mathlib | def | `Mathlib/GroupTheory/CoprodI.lean`, line 97 | `def:amalgam-hnn` | Mathlib |  |
 | `Monoid.PushoutI` | Mathlib | def | `Mathlib/GroupTheory/PushoutI.lean`, line 59 | `def:amalgam-hnn` | Mathlib |  |
 | `Monoid.PushoutI.base` | Mathlib | def | `Mathlib/GroupTheory/PushoutI.lean`, line 85 | `def:amalgam-hnn` | Mathlib |  |
@@ -10509,6 +11687,9 @@ group.
 | `OnePoint.equivOfIsEmbeddingOfRangeEq` | Mathlib | def | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 582 | `thm:one-point-uniqueness` | Mathlib |  |
 | `OnePoint.equivOfIsEmbeddingOfRangeEq_apply_coe` | Mathlib | lemma | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 609 | `thm:one-point-uniqueness` | Mathlib |  |
 | `OnePoint.equivOfIsEmbeddingOfRangeEq_apply_infty` | Mathlib | lemma | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 614 | `thm:one-point-uniqueness` | Mathlib |  |
+| `OnePoint.equivProjectivization` | Mathlib | def | `Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean`, line 64 | `ex:small-projective-spaces`, `thm:projective-completion-of-an-affine-space` | Mathlib |  |
+| `OnePoint.equivProjectivization_apply_coe` | Mathlib | lemma | `Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean`, line 89 | `ex:small-projective-spaces`, `thm:projective-completion-of-an-affine-space` | Mathlib |  |
+| `OnePoint.equivProjectivization_apply_infinity` | Mathlib | lemma | `Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean`, line 84 | `ex:small-projective-spaces`, `thm:projective-completion-of-an-affine-space` | Mathlib |  |
 | `OnePoint.hasBasis_nhds_infty` | Mathlib | theorem | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 326 | `thm:one-point-compactification` | Mathlib |  |
 | `OnePoint.infty` | Mathlib | def | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 69 | `def:one-point-compactification` | Mathlib |  |
 | `OnePoint.inseparable_coe` | Mathlib | theorem | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 460 | `prop:one-point-separation` | Mathlib |  |
@@ -10529,6 +11710,8 @@ group.
 | `OnePoint.nhds_infty_eq` | Mathlib | theorem | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 319 | `thm:one-point-compactification` | Mathlib |  |
 | `OnePoint.not_continuous_cofiniteTopology_of_symm` | Mathlib | theorem | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 551 | `ex:one-point-cofinite` | Mathlib |  |
 | `OnePoint.not_inseparable_infty_coe` | Mathlib | theorem | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 466 | `prop:one-point-separation` | Mathlib |  |
+| `OnePoint.smul_infty_eq_ite` | Mathlib | lemma | `Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean`, line 120 | `ex:small-projective-spaces` | Mathlib |  |
+| `OnePoint.smul_some_eq_ite` | Mathlib | lemma | `Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean`, line 129 | `ex:small-projective-spaces` | Mathlib |  |
 | `OpenNormalSubgroup.instSemilatticeInfOpenNormalSubgroup` | Mathlib | instance | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 525 | `prop:operations-open-subgroups` | Mathlib |  |
 | `OpenNormalSubgroup.instSemilatticeSupOpenNormalSubgroup` | Mathlib | instance | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 534 | `prop:operations-open-subgroups` | Mathlib |  |
 | `OpenPartialHomeomorph` | Mathlib | structure | `Mathlib/Topology/OpenPartialHomeomorph/Defs.lean`, line 52 | `def:partial-homeomorphism` | Mathlib |  |
@@ -11110,6 +12293,8 @@ group.
 | `Pairwise.countable_of_isOpen_disjoint` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 478 | `prop:separable-spaces` | Mathlib |  |
 | `ParacompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Paracompact.lean`, line 62 | `def:paracompact-space` | Mathlib |  |
 | `PartialHomeomorph` | Mathlib | structure | `Mathlib/Topology/PartialHomeomorph/Defs.lean`, line 52 | `def:partial-homeomorphism` | Mathlib |  |
+| `PartialOrder.mem_nerve_nonDegenerate_iff_injective` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/NerveNondegenerate.lean`, line 72 | `prop:nerve-preorders` | Mathlib |  |
+| `PartialOrder.mem_nerve_nonDegenerate_iff_strictMono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/NerveNondegenerate.lean`, line 60 | `prop:nerve-preorders` | Mathlib |  |
 | `PartitionOfUnity` | Mathlib | structure | `Mathlib/Topology/PartitionOfUnity.lean`, line 100 | `def:partition-of-unity` | Mathlib |  |
 | `PartitionOfUnity.IsSubordinate` | Mathlib | def | `Mathlib/Topology/PartitionOfUnity.lean`, line 282 | `def:partition-of-unity` | Mathlib |  |
 | `PartitionOfUnity.IsSubordinate.continuous_finsum_smul` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 309 | `prop:partition-of-unity-sums` | Mathlib |  |
@@ -11413,27 +12598,59 @@ group.
 | `Polynomial.IsSplittingField.splittingField` | Mathlib | instance | `Mathlib/FieldTheory/SplittingField/Construction.lean`, line 268 | `thm:splitting-field` | Mathlib |  |
 | `Polynomial.Separable` | Mathlib | def | `Mathlib/FieldTheory/Separable.lean`, line 44 | `def:separable-polynomial` | Mathlib |  |
 | `Polynomial.SplittingField` | Mathlib | def | `Mathlib/FieldTheory/SplittingField/Construction.lean`, line 213 | `thm:splitting-field` | Mathlib |  |
+| `Polynomial.aeval_pow_two_pow_dvd_aeval_iterate_newtonMap` | Mathlib | theorem | `Mathlib/Dynamics/Newton.lean`, line 80 | `thm:newton-map-squares-errors` | Mathlib |  |
 | `Polynomial.algEquivOfTranscendental` | Mathlib | def | `Mathlib/RingTheory/Adjoin/Polynomial/Transcendental.lean`, line 46 | `thm:simple-algebraic-extension` | Mathlib |  |
+| `Polynomial.binomExpansion` | Mathlib | def | `Mathlib/Algebra/Polynomial/Identities.lean`, line 84 | `lem:expansion-of-polynomials` | Mathlib |  |
 | `Polynomial.card_roots'` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Roots.lean`, line 77 | `prop:polynomial-congruences` | Mathlib |  |
 | `Polynomial.coeff_mem_radical_span_coeff_of_dvd` | Mathlib | lemma | `Mathlib/RingTheory/IntegralClosure/GoingDown.lean`, line 29 | `prop:integral-minimal-polynomial` | Mathlib |  |
 | `Polynomial.differentiable` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/Polynomial.lean`, line 96 | `prop:holomorphic-rules` | Mathlib |  |
 | `Polynomial.disjoint_ker_aeval_of_isCoprime` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Basic.lean`, line 837 | `prop:kernels-of-coprime-polynomials` | Mathlib |  |
+| `Polynomial.evalSubFactor` | Mathlib | def | `Mathlib/Algebra/Polynomial/Identities.lean`, line 107 | `lem:expansion-of-polynomials` | Mathlib |  |
+| `Polynomial.existsUnique_nilpotent_sub_and_aeval_eq_zero` | Mathlib | theorem | `Mathlib/Dynamics/Newton.lean`, line 105 | `thm:roots-from-nilpotent-values` | Mathlib |  |
 | `Polynomial.exists_monic_aeval_eq_zero_forall_mem_of_mem_map` | Mathlib | lemma | `Mathlib/RingTheory/IntegralClosure/Algebra/Ideal.lean`, line 92 | `prop:integral-minimal-polynomial` | Mathlib |  |
+| `Polynomial.exists_mul_add_mul_eq_C_resultant` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 878 | `thm:multiples-of-the-resultant` | Mathlib |  |
+| `Polynomial.exists_mul_sq_add_linear_part_eq_eval_add` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Taylor.lean`, line 175 | `lem:expansion-of-polynomials` | Mathlib |  |
 | `Polynomial.exists_separable_of_irreducible` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 354 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.gaussNorm` | Mathlib | def | `Mathlib/RingTheory/Polynomial/GaussNorm.lean`, line 59 | `thm:gauss-extension` | Mathlib |  |
 | `Polynomial.gaussNorm_isAbsoluteValue` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/GaussNorm.lean`, line 288 | `thm:gauss-extension` | Mathlib |  |
 | `Polynomial.gaussNorm_mul` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/GaussNorm.lean`, line 281 | `thm:gauss-extension` | Mathlib |  |
 | `Polynomial.irreducible_iff_dvd_X_pow_card_pow_sub_X_and_isCoprime'` | Mathlib | theorem | `Mathlib/FieldTheory/Finite/Extension.lean`, line 221 | `thm:irreducible-polynomials-finite-fields` | Mathlib |  |
 | `Polynomial.isCoveringMapOn_eval` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 61 | `prop:polynomial-coverings` | Mathlib |  |
+| `Polynomial.isFixedPt_newtonMap_of_aeval_eq_zero` | Mathlib | theorem | `Mathlib/Dynamics/Newton.lean`, line 70 | `prop:fixed-points-of-newton-maps` | Mathlib |  |
+| `Polynomial.isFixedPt_newtonMap_of_isUnit_iff` | Mathlib | theorem | `Mathlib/Dynamics/Newton.lean`, line 74 | `prop:fixed-points-of-newton-maps` | Mathlib |  |
+| `Polynomial.isNilpotent_iterate_newtonMap_sub_of_isNilpotent` | Mathlib | theorem | `Mathlib/Dynamics/Newton.lean`, line 60 | `thm:newton-map-squares-errors` | Mathlib |  |
 | `Polynomial.isNoetherianRing` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Basic.lean`, line 756 | `thm:hilbert-basis` | Mathlib |  |
+| `Polynomial.isUnit_aeval_of_isUnit_aeval_of_isNilpotent_sub` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Nilpotent.lean`, line 209 | `thm:newton-map-squares-errors` | Mathlib |  |
 | `Polynomial.natSepDegree_eq_of_splits` | Mathlib | theorem | `Mathlib/FieldTheory/SeparableDegree.lean`, line 372 | `thm:separable-degree` | Mathlib |  |
+| `Polynomial.newtonMap` | Mathlib | def | `Mathlib/Dynamics/Newton.lean`, line 43 | `def:newton-map` | Mathlib |  |
+| `Polynomial.newtonMap_apply_of_isUnit` | Mathlib | theorem | `Mathlib/Dynamics/Newton.lean`, line 52 | `def:newton-map` | Mathlib |  |
+| `Polynomial.newtonMap_apply_of_not_isUnit` | Mathlib | theorem | `Mathlib/Dynamics/Newton.lean`, line 56 | `def:newton-map` | Mathlib |  |
 | `Polynomial.nodup_aroots_iff_of_splits` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 463 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.of_irreducible_expand_pow` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Expand.lean`, line 322 | `prop:separable-polynomials` | Mathlib |  |
+| `Polynomial.resultant` | Mathlib | def | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 131 | `def:resultant-of-binary-forms` | Mathlib |  |
+| `Polynomial.resultant_C_mul_left` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 286 | `prop:rules-for-resultants` | Mathlib |  |
+| `Polynomial.resultant_C_mul_right` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 257 | `prop:rules-for-resultants` | Mathlib |  |
+| `Polynomial.resultant_add_left_deg` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 333 | `thm:lifts-and-rational-functions` | Mathlib |  |
+| `Polynomial.resultant_add_right_deg` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 339 | `thm:lifts-and-rational-functions` | Mathlib |  |
+| `Polynomial.resultant_comm` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 149 | `prop:rules-for-resultants` | Mathlib |  |
+| `Polynomial.resultant_eq_prod_roots_sub` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 401 | `cor:resultants-of-products-of-linear-forms` | Mathlib |  |
+| `Polynomial.resultant_eq_zero_iff` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 913 | `thm:lifts-and-rational-functions`, `thm:resultants-and-common-zeros` | Mathlib |  |
+| `Polynomial.resultant_eq_zero_of_lt_lt` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 347 | `thm:lifts-and-rational-functions` | Mathlib |  |
+| `Polynomial.resultant_map_map` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 137 | `prop:rules-for-resultants` | Mathlib |  |
+| `Polynomial.resultant_mul_left` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 577 | `prop:multiplicativity-of-the-resultant` | Mathlib |  |
+| `Polynomial.resultant_mul_right` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 551 | `prop:multiplicativity-of-the-resultant` | Mathlib |  |
+| `Polynomial.resultant_one_right` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 367 | `prop:rules-for-resultants` | Mathlib |  |
+| `Polynomial.resultant_zero_left_deg` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 141 | `prop:rules-for-resultants` | Mathlib |  |
 | `Polynomial.rootMultiplicity_expand_pow` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Expand.lean`, line 290 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.rootMultiplicity_le_one_of_separable` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 269 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.separable_iff_derivative_ne_zero` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 299 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.separable_map` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 311 | `prop:separable-polynomials` | Mathlib |  |
+| `Polynomial.sub_dvd_eval_sub` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Div.lean`, line 644 | `lem:expansion-of-polynomials` | Mathlib |  |
 | `Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Basic.lean`, line 869 | `prop:kernels-of-coprime-polynomials` | Mathlib |  |
+| `Polynomial.sylvester` | Mathlib | def | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 51 | `def:resultant-of-binary-forms` | Mathlib |  |
+| `Polynomial.sylvesterMap` | Mathlib | def | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 804 | `def:resultant-of-binary-forms` | Mathlib |  |
+| `Polynomial.sylvesterMap_comp_adjSylvester` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 853 | `thm:multiples-of-the-resultant` | Mathlib |  |
+| `Polynomial.toMatrix_sylvesterMap'` | Mathlib | lemma | `Mathlib/RingTheory/Polynomial/Resultant/Basic.lean`, line 837 | `def:resultant-of-binary-forms` | Mathlib |  |
 | `Polynomial.unique_separable_of_irreducible` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 390 | `prop:separable-polynomials` | Mathlib |  |
 | `PolynormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 309 | `def:seminorm-topology` | Mathlib |  |
 | `PolynormableSpace.banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 192 | `thm:barrelled-banach-steinhaus` | Mathlib |  |
@@ -11459,6 +12676,10 @@ group.
 | `PowerSeries.largeSchroderSeries_eq_one_add_X_mul_largeSchroderSeries_add_X_mul_largeSchroderSeries_sq` | Mathlib | theorem | `Mathlib/RingTheory/PowerSeries/Schroder.lean`, line 100 | `thm:schroeder-functional-equation` | Mathlib |  |
 | `PowerSeries.pentagonalSeries` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 81 | `thm:pentagonal-number-theorem` | Mathlib |  |
 | `PowerSeries.residueFieldOfPowerSeries` | Mathlib | def | `Mathlib/RingTheory/PowerSeries/Inverse.lean`, line 335 | `ex:laurent-series-fields` | Mathlib |  |
+| `PreAbstractSimplicialComplex` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 54 | `def:abstract-simplicial-complex` | Mathlib |  |
+| `PreAbstractSimplicialComplex.addSingletons` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 170 | `prop:lattice-simplicial-complexes` | Mathlib |  |
+| `PreAbstractSimplicialComplex.map` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 138 | `prop:lattice-simplicial-complexes` | Mathlib |  |
+| `PreAbstractSimplicialComplex.toAbstractSimplicialComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean`, line 163 | `prop:lattice-simplicial-complexes` | Mathlib |  |
 | `PreErgodic` | Mathlib | structure | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 46 | `def:ergodic-map` | Mathlib |  |
 | `PreErgodic.measure_self_or_compl_eq_zero` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 118 | `thm:ergodicity-and-invariant-sets` | Mathlib |  |
 | `PreErgodic.of_iterate` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 131 | `prop:rules-for-ergodic-maps` | Mathlib |  |
@@ -12031,14 +13252,54 @@ group.
 | `Profinite.isoAsLimitConeLift` | Mathlib | def | `Mathlib/Topology/Category/Profinite/AsLimit.lean`, line 83 | `thm:discrete-quotients-compact` | Mathlib |  |
 | `ProfiniteGrp.closedSubgroup_eq_sInf_open` | Mathlib | theorem | `Mathlib/Topology/Algebra/ClopenNhdofOne.lean`, line 68 | `prop:profinite-closed-intersection` | Mathlib |  |
 | `ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/ClopenNhdofOne.lean`, line 51 | `thm:van-dantzig` | Mathlib |  |
-| `Projectivization` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 47 | `prop:projective-space-smooth-structure` | Mathlib |  |
+| `Projectivization` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 47 | `def:projective-space`, `prop:projective-space-smooth-structure` | Mathlib |  |
+| `Projectivization.Independent` | Mathlib | inductive | `Mathlib/LinearAlgebra/Projectivization/Independence.lean`, line 42 | `def:independent-points-and-frames` | Mathlib |  |
+| `Projectivization.IsCollinear` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Collinear.lean`, line 43 | `def:projective-subspace` | Mathlib |  |
+| `Projectivization.PGL.mk_smul_mk` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 255 | `thm:projective-linear-group-on-frames` | Mathlib |  |
 | `Projectivization.SL_mulAction_ker` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 191 | `prop:projective-action-on-lines` | Mathlib |  |
-| `Projectivization.card''` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Cardinality.lean`, line 102 | `prop:projective-action-on-lines` | Mathlib |  |
-| `Projectivization.card_of_finrank` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Cardinality.lean`, line 107 | `prop:projective-action-on-lines` | Mathlib |  |
+| `Projectivization.Subspace` | Mathlib | structure | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 45 | `def:projective-subspace` | Mathlib |  |
+| `Projectivization.Subspace.gi` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 109 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.Subspace.mem_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 199 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.Subspace.mem_submodule_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 262 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.Subspace.span` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 85 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.Subspace.span_coe` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 122 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.Subspace.span_eq_sInf` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 206 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.Subspace.span_union` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 181 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.Subspace.submodule` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 229 | `thm:projective-subspaces-and-linear-subspaces` | Mathlib |  |
+| `Projectivization.card` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Cardinality.lean`, line 67 | `thm:number-of-projective-subspaces` | Mathlib |  |
+| `Projectivization.card''` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Cardinality.lean`, line 102 | `prop:projective-action-on-lines`, `thm:number-of-projective-subspaces` | Mathlib |  |
+| `Projectivization.card_of_finrank` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Cardinality.lean`, line 107 | `prop:projective-action-on-lines`, `thm:number-of-projective-subspaces` | Mathlib |  |
+| `Projectivization.card_of_finrank_two` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Cardinality.lean`, line 128 | `thm:veblen-young-axiom` | Mathlib |  |
+| `Projectivization.cross` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 72 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.cross_mk_of_ne` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 103 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.cross_orthogonal_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 116 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.cross_orthogonal_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 122 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.dependent_pair_iff_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Independence.lean`, line 102 | `prop:independent-points` | Mathlib |  |
+| `Projectivization.equivSubmodule` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 179 | `def:projective-space` | Mathlib |  |
+| `Projectivization.exists_not_self_orthogonal` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 50 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.generalLinearGroup_is_two_pretransitive` | Mathlib | instance | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 98 | `thm:projective-linear-group-on-frames` | Mathlib |  |
+| `Projectivization.generalLinearGroup_smul_def` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 54 | `thm:projective-linear-group-on-frames` | Mathlib |  |
+| `Projectivization.independent_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Independence.lean`, line 48 | `def:independent-points-and-frames`, `prop:independent-points` | Mathlib |  |
+| `Projectivization.independent_iff_iSupIndep` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Independence.lean`, line 62 | `prop:independent-points` | Mathlib |  |
+| `Projectivization.independent_pair_iff_ne` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Independence.lean`, line 111 | `prop:independent-points` | Mathlib |  |
 | `Projectivization.instTopologicalSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Projectivization.lean`, line 47 | `prop:projective-space-smooth-structure` | Mathlib |  |
+| `Projectivization.isCollinear_pair` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Collinear.lean`, line 85 | `prop:independent-points`, `thm:veblen-young-axiom` | Mathlib |  |
 | `Projectivization.isOpenQuotientMap_mk'` | Mathlib | theorem | `Mathlib/Topology/Algebra/Projectivization.lean`, line 86 | `prop:projective-space-smooth-structure` | Mathlib |  |
+| `Projectivization.line_unique` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Collinear.lean`, line 114 | `thm:veblen-young-axiom` | Mathlib |  |
 | `Projectivization.linearEquiv_is_two_pretransitive` | Mathlib | instance | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 73 | `prop:projective-action-on-lines` | Mathlib |  |
+| `Projectivization.map` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 208 | `prop:projective-maps` | Mathlib |  |
+| `Projectivization.map_comp` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 236 | `prop:projective-maps` | Mathlib |  |
+| `Projectivization.map_id` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 231 | `prop:projective-maps` | Mathlib |  |
+| `Projectivization.map_injective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 222 | `prop:projective-maps` | Mathlib |  |
+| `Projectivization.map_mk` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 216 | `prop:projective-maps` | Mathlib |  |
+| `Projectivization.mk` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 59 | `def:projective-space` | Mathlib |  |
+| `Projectivization.mk_eq_mk_iff'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Basic.lean`, line 117 | `def:projective-space` | Mathlib |  |
+| `Projectivization.mk_eq_mk_iff_crossProduct_eq_zero` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 64 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.orthogonal` | Mathlib | def | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 37 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.orthogonal_comm` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 46 | `prop:orthogonality-and-vector-product` | Mathlib |  |
+| `Projectivization.orthogonal_mk` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Constructions.lean`, line 42 | `prop:orthogonality-and-vector-product` | Mathlib |  |
 | `Projectivization.prePrimitive_SL` | Mathlib | instance | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 188 | `prop:projective-action-on-lines` | Mathlib |  |
+| `Projectivization.smul_mk` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 64 | `thm:projective-linear-group-on-frames` | Mathlib |  |
 | `Projectivization.specialLinearGroup_is_two_pretransitive` | Mathlib | instance | `Mathlib/LinearAlgebra/Projectivization/Action.lean`, line 122 | `prop:projective-action-on-lines` | Mathlib |  |
 | `ProperCone` | Mathlib | abbrev | `Mathlib/Analysis/Convex/Cone/Basic.lean`, line 60 | `def:ordered-banach-space` | Mathlib |  |
 | `ProperCone.hyperplane_separation_point` | Mathlib | theorem | `Mathlib/Analysis/Convex/Cone/Dual.lean`, line 132 | `lem:order-distance-norm` | Mathlib |  |
@@ -12137,7 +13398,7 @@ group.
 | `QuasiErgodic.ae_eq_const_of_ae_eq_comp₀` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Function.lean`, line 63 | `thm:ergodicity-and-invariant-functions` | Mathlib |  |
 | `QuasiErgodic.of_preimage_eq_of_measurable` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 101 | `thm:ergodicity-and-invariant-sets` | Mathlib |  |
 | `QuasiErgodic.smul_measure` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/Ergodic.lean`, line 207 | `prop:rules-for-ergodic-maps` | Mathlib |  |
-| `QuasiIso` | Mathlib | class | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 140 | `def:chain-map` | Mathlib |  |
+| `QuasiIso` | Mathlib | class | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 140 | `def:chain-map`, `def:complex-in-an-abelian-category` | Mathlib |  |
 | `QuasiSeparatedSpace` | Mathlib | class | `Mathlib/Topology/QuasiSeparated.lean`, line 46 | `def:quasi-separated-space` | Mathlib |  |
 | `QuasiSeparatedSpace.isRetrocompact_iff_isCompact` | Mathlib | lemma | `Mathlib/Topology/Constructible.lean`, line 335 | `prop:quasi-separated-spaces` | Mathlib |  |
 | `QuasiSeparatedSpace.of_isOpenCover` | Mathlib | lemma | `Mathlib/Topology/Constructible.lean`, line 299 | `prop:quasi-separated-spaces` | Mathlib |  |
@@ -12218,10 +13479,12 @@ group.
 | `Quiver.shortest_path_spec` | Mathlib | theorem | `Mathlib/Combinatorics/Quiver/Arborescence.lean`, line 109 | `thm:geodesic-arborescence` | Mathlib |  |
 | `Quiver.stronglyConnectedComponent_singleton_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Quiver/ConnectedComponent.lean`, line 167 | `prop:strong-components` | Mathlib |  |
 | `Quiver.wideSubquiverEquivSetTotal` | Mathlib | def | `Mathlib/Combinatorics/Quiver/Subquiver.lean`, line 67 | `def:wide-subquiver` | Mathlib |  |
+| `Quot.isGeneratedBy` | Mathlib | instance | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 258 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Quotient.compactSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Compact.lean`, line 1215 | `prop:compact-sets` | Mathlib |  |
 | `Quotient.instMeasurableSpace` | Mathlib | instance | `Mathlib/MeasureTheory/MeasurableSpace/Constructions.lean`, line 151 | `def:induced-sigma-algebras` | Mathlib |  |
 | `Quotient.instPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/PathConnected.lean`, line 633 | `prop:path-connected-spaces` | Mathlib |  |
 | `Quotient.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 248 | `prop:sequential-spaces` | Mathlib |  |
+| `Quotient.isGeneratedBy` | Mathlib | instance | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 263 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Quotient.lindelofSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 689 | `prop:lindelof-spaces` | Mathlib |  |
 | `QuotientGroup.completeSpace_left'` | Mathlib | instance | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 725 | `prop:metrizable-quotients-complete` | Mathlib |  |
 | `QuotientGroup.continuous_mk` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Quotient.lean`, line 42 | `prop:quotient-groups` | Mathlib |  |
@@ -12353,6 +13616,10 @@ group.
 | `Real.arith_mean_le_rpow_mean` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalitiesPow.lean`, line 83 | `thm:power-means` | Mathlib |  |
 | `Real.ball_eq_Ioo` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1181 | `ex:metric-spaces` | Mathlib |  |
 | `Real.bijOn_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 632 | `lem:cosine-addition` | Mathlib |  |
+| `Real.binEntropy` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 64 | `ex:entropies-of-partitions` | Mathlib |  |
+| `Real.binEntropy_eq_log_two` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 163 | `ex:entropies-of-partitions` | Mathlib |  |
+| `Real.binEntropy_eq_negMulLog_add_negMulLog_one_sub` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 72 | `ex:entropies-of-partitions` | Mathlib |  |
+| `Real.binEntropy_lt_log_two` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 140 | `ex:entropies-of-partitions` | Mathlib |  |
 | `Real.circleAverage` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 55 | `def:circle-mean` | Mathlib |  |
 | `Real.circleAverage_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 350 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.circleAverage_const` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 245 | `prop:rules-for-circle-means` | Mathlib |  |
@@ -12363,6 +13630,7 @@ group.
 | `Real.circleAverage_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 337 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.circleAverage_zero_one_congr_inv` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 174 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.closedBall_eq_Icc` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1189 | `ex:metric-spaces` | Mathlib |  |
+| `Real.continuous_negMulLog` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 185 | `lem:entropy-function` | Mathlib |  |
 | `Real.continuous_rpow_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean`, line 221 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.convergent` | Mathlib | def | `Mathlib/NumberTheory/DiophantineApproximation/Basic.lean`, line 350 | `def:continued-fraction-expansion` | Mathlib |  |
 | `Real.convexOn_log_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 111 | `thm:bohr-mollerup` | Mathlib |  |
@@ -12418,7 +13686,12 @@ group.
 | `Real.log_mul` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 135 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.lyapunov_inequality_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalities.lean`, line 1007 | `thm:power-means` | Mathlib |  |
 | `Real.map_linearMap_volume_pi_eq_smul_volume_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 428 | `thm:linear-images-of-lebesgue-measure` | Mathlib |  |
+| `Real.mul_exp_neg_le_exp_neg_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 219 | `lem:entropy-function` | Mathlib |  |
+| `Real.mul_log_neg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 155 | `lem:entropy-function` | Mathlib |  |
 | `Real.mul_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 476 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.negMulLog_lt_one_sub_self` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 229 | `lem:entropy-function` | Mathlib |  |
+| `Real.negMulLog_mul` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 176 | `lem:entropy-function` | Mathlib |  |
+| `Real.negMulLog_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 173 | `lem:entropy-function` | Mathlib |  |
 | `Real.nonempty_algEquiv_or` | Mathlib | theorem | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 62 | `thm:frobenius` | Mathlib |  |
 | `Real.norm_circleAverage_le_circleAverage_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 291 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.norm_fourier_le_integral_norm` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 441 | `prop:fourier-rules` | Mathlib |  |
@@ -12427,6 +13700,7 @@ group.
 | `Real.ofDigits_digits` | Mathlib | theorem | `Mathlib/Analysis/Real/OfDigits.lean`, line 158 | `prop:binary-digits-as-itineraries` | Mathlib |  |
 | `Real.ofDigits_eq_sum_add_ofDigits` | Mathlib | theorem | `Mathlib/Analysis/Real/OfDigits.lean`, line 87 | `prop:cylinders-and-dyadic-arcs` | Mathlib |  |
 | `Real.pi_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 158 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.qaryEntropy` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean`, line 214 | `thm:fano-inequality` | Mathlib |  |
 | `Real.range_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 331 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.rank_rat_real` | Mathlib | lemma | `Mathlib/LinearAlgebra/Complex/FiniteDimensional.lean`, line 69 | `ex:reals-over-the-rationals` | Mathlib |  |
 | `Real.rpow_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 207 | `prop:exponential-logarithm-powers` | Mathlib |  |
@@ -12448,6 +13722,7 @@ group.
 | `Real.smoothTransition.contDiff` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean`, line 206 | `lem:smooth-step-function` | Mathlib |  |
 | `Real.smul_map_diagonal_volume_pi` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 359 | `thm:lebesgue-measure-on-euclidean-space` | Mathlib |  |
 | `Real.strictAntiOn_cos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 592 | `lem:cosine-addition` | Mathlib |  |
+| `Real.strictConcaveOn_negMulLog` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean`, line 223 | `lem:entropy-function` | Mathlib |  |
 | `Real.strictConcaveOn_rpow` | Mathlib | lemma | `Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean`, line 71 | `prop:convex-elementary-functions` | Mathlib |  |
 | `Real.strictMonoOn_rpow_Ici_of_exponent_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 545 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 81 | `thm:closed-subfields-complex` | Mathlib |  |
@@ -12591,6 +13866,8 @@ group.
 | `RingFilterBasis.isTopologicalRing` | Mathlib | instance | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 266 | `thm:ring-neighbourhoods` | Mathlib |  |
 | `RingFilterBasis.topology` | Mathlib | def | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 261 | `thm:ring-neighbourhoods` | Mathlib |  |
 | `RingHom.map_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean`, line 320 | `prop:determinant-rules` | Mathlib |  |
+| `RingTheory.Sequence.IsRegular` | Mathlib | structure | `Mathlib/RingTheory/Regular/RegularSequence.lean`, line 149 | `def:regular-sequence` | Mathlib |  |
+| `RingTheory.Sequence.IsWeaklyRegular` | Mathlib | structure | `Mathlib/RingTheory/Regular/RegularSequence.lean`, line 136 | `def:regular-sequence` | Mathlib |  |
 | `RootDatum` | Mathlib | abbrev | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 110 | `def:root-pairing` | Mathlib |  |
 | `RootPairing` | Mathlib | structure | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 80 | `def:root-pairing`, `def:root-system` | Mathlib |  |
 | `RootPairing.Aut` | Mathlib | abbrev | `Mathlib/LinearAlgebra/RootSystem/Hom.lean`, line 566 | `def:root-system` | Mathlib |  |
@@ -12615,18 +13892,53 @@ group.
 | `RootPairing.Base.map_equiv_cartanMatrix` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean`, line 386 | `prop:root-system-cartan-matrix`, `thm:cartan-matrix-determines-root-system` | Mathlib |  |
 | `RootPairing.Base.mk'` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/BaseExists.lean`, line 311 | `prop:dual-base`, `thm:root-system-bases-exist` | Mathlib |  |
 | `RootPairing.Base.pairingIn_le_zero_of_ne` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Base.lean`, line 416 | `prop:simple-roots` | Mathlib |  |
+| `RootPairing.Base.root_add_root_mem_of_mem_of_mem` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean`, line 83 | `lem:root-strings-two-simple-roots` | Mathlib |  |
+| `RootPairing.Base.root_sub_mem_iff_root_add_mem` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean`, line 99 | `lem:root-strings-two-simple-roots` | Mathlib |  |
+| `RootPairing.Base.root_sub_root_mem_of_mem_of_mem` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean`, line 34 | `lem:root-strings-two-simple-roots` | Mathlib |  |
 | `RootPairing.Base.sub_notMem_range_root` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Base.lean`, line 394 | `prop:simple-roots` | Mathlib |  |
 | `RootPairing.Base.toWeightBasis` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Base.lean`, line 441 | `def:root-system-base` | Mathlib |  |
+| `RootPairing.EmbeddedG2` | Mathlib | class | `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`, line 60 | `ex:rank-two-root-systems` | Mathlib |  |
+| `RootPairing.EmbeddedG2.allRoots_eq_map_allCoeffs` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`, line 311 | `ex:rank-two-root-systems` | Mathlib |  |
+| `RootPairing.EmbeddedG2.card_index_eq_twelve` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`, line 580 | `ex:rank-two-root-systems` | Mathlib |  |
+| `RootPairing.EmbeddedG2.mem_allRoots` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`, line 549 | `ex:rank-two-root-systems` | Mathlib |  |
+| `RootPairing.EmbeddedG2.pairingIn_short_long` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`, line 270 | `ex:rank-two-root-systems` | Mathlib |  |
+| `RootPairing.EmbeddedG2.span_eq_top` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`, line 527 | `ex:rank-two-root-systems` | Mathlib |  |
 | `RootPairing.Equiv` | Mathlib | structure | `Mathlib/LinearAlgebra/RootSystem/Hom.lean`, line 272 | `def:root-system` | Mathlib |  |
 | `RootPairing.Equiv.coroot'_weightEquiv` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Hom.lean`, line 527 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.Equiv.mk'` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Hom.lean`, line 499 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.Equiv.weightEquiv_symm_conj_reflection` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Hom.lean`, line 551 | `prop:root-system-coroots` | Mathlib |  |
+| `RootPairing.GeckConstruction.basis` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean`, line 51 | `thm:lie-algebra-of-root-system` | Mathlib |  |
+| `RootPairing.GeckConstruction.e` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 139 | `def:geck-lie-algebra` | Mathlib |  |
+| `RootPairing.GeckConstruction.equivLieAlgebra` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean`, line 125 | `thm:lie-algebra-of-root-system` | Mathlib |  |
+| `RootPairing.GeckConstruction.equivRootSystem` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean`, line 105 | `thm:lie-algebra-of-root-system` | Mathlib |  |
+| `RootPairing.GeckConstruction.f` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 149 | `def:geck-lie-algebra` | Mathlib |  |
+| `RootPairing.GeckConstruction.h` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 69 | `def:geck-lie-algebra` | Mathlib |  |
+| `RootPairing.GeckConstruction.instHasTrivialRadical` | Mathlib | instance | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean`, line 392 | `thm:lie-algebra-of-root-system` | Mathlib |  |
+| `RootPairing.GeckConstruction.instIsIrreducible` | Mathlib | instance | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean`, line 359 | `prop:geck-module` | Mathlib |  |
+| `RootPairing.GeckConstruction.isNilpotent_e` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean`, line 97 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.isNilpotent_f` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean`, line 139 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.isSl2Triple` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean`, line 188 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.lieAlgebra` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 175 | `def:geck-lie-algebra` | Mathlib |  |
+| `RootPairing.GeckConstruction.lie_e_f_ne` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean`, line 264 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.lie_e_f_same` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean`, line 139 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.lie_h_e` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean`, line 44 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.lie_h_f` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean`, line 71 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.lie_h_h` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 131 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.trace_toEnd_eq_zero` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean`, line 167 | `prop:geck-module` | Mathlib |  |
+| `RootPairing.GeckConstruction.ω` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 162 | `def:geck-lie-algebra` | Mathlib |  |
+| `RootPairing.GeckConstruction.ωConj` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 376 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.ωConj_mem_of_mem` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 395 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.ω_mul_e` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 261 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.ω_mul_f` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 277 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.ω_mul_h` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 251 | `prop:geck-relations` | Mathlib |  |
+| `RootPairing.GeckConstruction.ω_mul_ω` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean`, line 245 | `prop:geck-relations` | Mathlib |  |
 | `RootPairing.InvariantForm.apply_eq_or` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 340 | `thm:root-lengths` | Mathlib |  |
 | `RootPairing.InvariantForm.apply_weylGroup_smul` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean`, line 148 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.InvariantForm.exists_apply_eq_or` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 354 | `thm:root-lengths` | Mathlib |  |
 | `RootPairing.InvariantForm.pairing_mul_eq_pairing_mul_swap` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/RootPositive.lean`, line 73 | `thm:two-roots` | Mathlib |  |
-| `RootPairing.InvariantForm.two_mul_apply_root_root` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/RootPositive.lean`, line 66 | `thm:euclidean-root-systems` | Mathlib |  |
+| `RootPairing.InvariantForm.two_mul_apply_root_root` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/RootPositive.lean`, line 66 | `thm:euclidean-root-systems`, `thm:two-roots` | Mathlib |  |
 | `RootPairing.IsCrystallographic` | Mathlib | abbrev | `Mathlib/LinearAlgebra/RootSystem/IsValuedIn.lean`, line 58 | `def:root-pairing`, `def:root-system` | Mathlib |  |
+| `RootPairing.IsG2.card_base_support_eq_two` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`, line 610 | `ex:rank-two-root-systems` | Mathlib |  |
 | `RootPairing.IsIrreducible` | Mathlib | class | `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, line 151 | `def:irreducible-root-system` | Mathlib |  |
 | `RootPairing.IsIrreducible.mk'` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, line 222 | `prop:irreducible-root-system-criteria` | Mathlib |  |
 | `RootPairing.IsReduced` | Mathlib | class | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 49 | `def:root-system` | Mathlib |  |
@@ -12637,6 +13949,7 @@ group.
 | `RootPairing.algebraMap_rootFormIn` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 233 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.chainBotCoeff` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Chain.lean`, line 120 | `prop:root-strings` | Mathlib |  |
 | `RootPairing.chainBotCoeff_add_chainTopCoeff_le_three` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Chain.lean`, line 475 | `prop:root-strings` | Mathlib |  |
+| `RootPairing.chainBotCoeff_mul_chainTopCoeff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean`, line 335 | `lem:root-strings-two-simple-roots` | Mathlib |  |
 | `RootPairing.chainBotCoeff_sub_chainTopCoeff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Chain.lean`, line 405 | `prop:root-strings` | Mathlib |  |
 | `RootPairing.chainTopCoeff` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Chain.lean`, line 110 | `prop:root-strings` | Mathlib |  |
 | `RootPairing.coreflection_apply_coroot` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 320 | `prop:root-system-coroots` | Mathlib |  |
@@ -12652,6 +13965,7 @@ group.
 | `RootPairing.finrank_rootSpanIn` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/IsValuedIn.lean`, line 347 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.flip` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 128 | `prop:dual-root-system` | Mathlib |  |
 | `RootPairing.flip_flip` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 138 | `prop:dual-root-system` | Mathlib |  |
+| `RootPairing.four_smul_rootForm_sq_eq_coxeterWeight_smul` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 311 | `thm:two-roots` | Mathlib |  |
 | `RootPairing.instFlipIsReduced` | Mathlib | instance | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 201 | `prop:dual-root-system` | Mathlib |  |
 | `RootPairing.isIrreducible_iff_invtRootSubmodule` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, line 236 | `prop:irreducible-root-system-criteria` | Mathlib |  |
 | `RootPairing.isRootSystem_mk''` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Basic.lean`, line 272 | `prop:root-pairings-root-systems`, `thm:euclidean-root-systems` | Mathlib |  |
@@ -12692,38 +14006,302 @@ group.
 | `RootPairing.zero_lt_pairingIn_iff'` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 393 | `thm:two-roots` | Mathlib |  |
 | `SMulMemClass.continuousSMul` | Mathlib | instance | `Mathlib/Topology/Algebra/MulAction.lean`, line 194 | `prop:module-constructions` | Mathlib |  |
 | `SSet` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Basic.lean`, line 35 | `def:simplicial-set` | Mathlib |  |
-| `SSet.Homotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean`, line 52 | `def:simplicial-set` | Mathlib |  |
+| `SSet.Augmented.StandardSimplex.extraDegeneracy` | Mathlib | def | `Mathlib/AlgebraicTopology/ExtraDegeneracy.lean`, line 274 | `prop:extra-degeneracy-nerve` | Mathlib |  |
+| `SSet.Edge.CompStruct.unique` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 96 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Edge.CompStruct.unique'` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 109 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Edge.HomotopyL.homotopyR` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 82 | `prop:homotopic-edges` | Mathlib |  |
+| `SSet.Edge.HomotopyR.homotopyL` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 87 | `prop:homotopic-edges` | Mathlib |  |
+| `SSet.Edge.InvStruct` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean`, line 317 | `def:quasicategory-isomorphism` | Mathlib |  |
+| `SSet.Edge.InvStruct.invStructId` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean`, line 329 | `prop:quasicategory-isomorphisms` | Mathlib |  |
+| `SSet.Edge.InvStruct.map` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean`, line 343 | `def:quasicategory-isomorphism`, `prop:quasicategory-isomorphisms` | Mathlib |  |
+| `SSet.Edge.assoc` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 61 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Edge.assoc'` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 72 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Edge.comp` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 47 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Edge.compStruct` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 55 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Edge.invStruct` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 76 | `prop:quasicategory-isomorphisms` | Mathlib |  |
+| `SSet.Finite` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 36 | `def:finite-simplicial-set` | Mathlib |  |
+| `SSet.Finite.exists_epi_from_isCardinalPresentable` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Presentable.lean`, line 41 | `prop:finite-simplicial-sets`, `thm:finite-simplicial-sets-compact` | Mathlib |  |
+| `SSet.FundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 234 | `def:simplicial-fundamental-groupoid` | Mathlib |  |
+| `SSet.FundamentalGroupoid.desc` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 291 | `thm:simplicial-fundamental-groupoid-universal` | Mathlib |  |
+| `SSet.FundamentalGroupoid.desc_map_homMk` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 299 | `thm:simplicial-fundamental-groupoid-universal` | Mathlib |  |
+| `SSet.FundamentalGroupoid.functor_ext` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 336 | `thm:simplicial-fundamental-groupoid-universal` | Mathlib |  |
+| `SSet.FundamentalGroupoid.homMk` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 260 | `def:simplicial-fundamental-groupoid` | Mathlib |  |
+| `SSet.FundamentalGroupoid.homMk_comp_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 167 | `thm:kan-fundamental-groupoid` | Mathlib |  |
+| `SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyL` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 155 | `thm:kan-fundamental-groupoid` | Mathlib |  |
+| `SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyR` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 162 | `thm:kan-fundamental-groupoid` | Mathlib |  |
+| `SSet.FundamentalGroupoid.homMk_surjective` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 141 | `thm:kan-fundamental-groupoid` | Mathlib |  |
+| `SSet.FundamentalGroupoid.hom_rec` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 272 | `prop:simplicial-fundamental-groupoid-morphisms` | Mathlib |  |
+| `SSet.FundamentalGroupoid.natIsoMk` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 327 | `prop:simplicial-fundamental-groupoid-morphisms` | Mathlib |  |
+| `SSet.FundamentalGroupoid.natTransMk` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 313 | `prop:simplicial-fundamental-groupoid-morphisms` | Mathlib |  |
+| `SSet.HasDimensionLE` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 38 | `def:simplicial-dimension` | Mathlib |  |
+| `SSet.HasDimensionLT` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 34 | `def:simplicial-dimension` | Mathlib |  |
+| `SSet.Homotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean`, line 52 | `def:simplicial-homotopy`, `def:simplicial-set` | Mathlib |  |
+| `SSet.Homotopy.chainComplexMap` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean`, line 90 | `thm:simplicial-set-homology-homotopy` | Mathlib |  |
+| `SSet.Homotopy.congr_homologyMap` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean`, line 100 | `thm:simplicial-set-homology-homotopy` | Mathlib |  |
+| `SSet.Homotopy.toSimplicialObjectHomotopy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean`, line 71 | `prop:combinatorial-homotopy-prism` | Mathlib |  |
+| `SSet.HomotopyCategory` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 536 | `def:homotopy-category-simplicial-set`, `prop:homotopy-category-skeleton` | Mathlib |  |
+| `SSet.HomotopyCategory.homMk` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 571 | `def:homotopy-category-simplicial-set` | Mathlib |  |
+| `SSet.InnerFibration` | Mathlib | class | `Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean`, line 74 | `def:inner-fibration` | Mathlib |  |
+| `SSet.IsConnected` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 167 | `def:simplicial-connected-components` | Mathlib |  |
+| `SSet.IsStrictSegal` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean`, line 276 | `def:simplicial-spine` | Mathlib |  |
 | `SSet.KanComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 39 | `def:simplicial-set` | Mathlib |  |
-| `SSet.KanComplex.hornFilling` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 44 | `def:simplicial-set` | Mathlib |  |
+| `SSet.KanComplex.hornFilling` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 44 | `def:simplicial-set`, `prop:kan-fibration-closure` | Mathlib |  |
+| `SSet.KanComplex.iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 83 | `prop:kan-fibration-closure` | Mathlib |  |
+| `SSet.KanComplex.isoCatFundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 108 | `thm:kan-fundamental-groupoid` | Mathlib |  |
+| `SSet.N.existsUnique_of_le` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 140 | `prop:nonsingular-criteria` | Mathlib |  |
+| `SSet.N.map_monoOfLE` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 157 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.N.monoOfLE` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 150 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.N.monoOfLE_comp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 177 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.N.monoOfLE_eq_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 166 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.N.toSemiSimplexCategory` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean`, line 46 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.Nonsingular` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 48 | `def:nonsingular-simplicial-set` | Mathlib |  |
+| `SSet.Nonsingular.injective_map` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 109 | `prop:nonsingular-criteria` | Mathlib |  |
+| `SSet.Nonsingular.iso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 129 | `prop:nonsingular-criteria` | Mathlib |  |
+| `SSet.Nonsingular.of_iso` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 67 | `prop:nonsingular-permanence` | Mathlib |  |
+| `SSet.Nonsingular.of_mono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 58 | `prop:nonsingular-permanence` | Mathlib |  |
+| `SSet.Nonsingular.δ_injective` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 101 | `prop:nonsingular-criteria` | Mathlib |  |
+| `SSet.OneTruncation₂.HoRel₂` | Mathlib | inductive | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 224 | `def:homotopy-category-simplicial-set` | Mathlib |  |
+| `SSet.OneTruncation₂.nerve_hom_ext` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 127 | `prop:maps-to-nerve` | Mathlib |  |
+| `SSet.Path` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Path.lean`, line 207 | `def:simplicial-spine` | Mathlib |  |
+| `SSet.PtSimplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 37 | `def:simplicial-homotopy-groups` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 204 | `def:simplicial-homotopy-groups` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.assoc` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 450 | `prop:pointed-simplex-tuples` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.assoc'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 463 | `prop:pointed-simplex-tuples` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.exists_left_inverse` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 539 | `prop:pointed-simplex-tuples` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.mulOneEqOfOneMulEq` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 494 | `prop:homotopic-pointed-simplices` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.nonempty` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 516 | `prop:pointed-simplex-tuples` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.oneMulEqOfMulOneEq` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 488 | `prop:homotopic-pointed-simplices` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.oneMulEqSymm` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 482 | `prop:homotopic-pointed-simplices` | Mathlib |  |
+| `SSet.PtSimplex.MulStruct.oneMulEqTrans` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 509 | `prop:homotopic-pointed-simplices` | Mathlib |  |
+| `SSet.PtSimplex.RelStruct` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 114 | `prop:homotopic-pointed-simplices` | Mathlib |  |
+| `SSet.PtSimplex.RelStruct.refl` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 131 | `prop:pointed-simplex-tuples` | Mathlib |  |
+| `SSet.PtSimplex.relStructCastSuccEquivMulStruct` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 275 | `prop:homotopic-pointed-simplices` | Mathlib |  |
+| `SSet.PtSimplex.relStructSuccEquivMulStruct` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean`, line 290 | `prop:homotopic-pointed-simplices` | Mathlib |  |
+| `SSet.QCat` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean`, line 50 | `def:quasicategory-2-category` | Mathlib |  |
+| `SSet.QCat.bicategory` | Mathlib | instance | `Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean`, line 65 | `def:quasicategory-2-category` | Mathlib |  |
+| `SSet.QCat.catEnrichedOrdinaryCategory` | Mathlib | instance | `Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean`, line 54 | `def:quasicategory-2-category` | Mathlib |  |
+| `SSet.QCat.forgetEnrichment.equiv` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean`, line 61 | `def:quasicategory-2-category` | Mathlib |  |
+| `SSet.QCat.strictBicategory` | Mathlib | instance | `Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean`, line 69 | `def:quasicategory-2-category` | Mathlib |  |
+| `SSet.Quasicategory` | Mathlib | class | `Mathlib/AlgebraicTopology/Quasicategory/Basic.lean`, line 40 | `def:quasicategory` | Mathlib |  |
+| `SSet.RelativeMorphism` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 41 | `def:simplicial-homotopy` | Mathlib |  |
+| `SSet.RelativeMorphism.Homotopy` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 89 | `def:simplicial-homotopy` | Mathlib |  |
+| `SSet.RelativeMorphism.Homotopy.postcomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 144 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `SSet.RelativeMorphism.Homotopy.precomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 153 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `SSet.RelativeMorphism.Homotopy.refl` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 108 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `SSet.RelativeMorphism.HomotopyClass` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 116 | `def:simplicial-homotopy` | Mathlib |  |
+| `SSet.RelativeMorphism.HomotopyClass.postcomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 164 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `SSet.RelativeMorphism.HomotopyClass.precomp` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean`, line 179 | `prop:simplicial-homotopy-composition` | Mathlib |  |
+| `SSet.S.IsUniquelyCodimOneFace` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/IsUniquelyCodimOneFace.lean`, line 39 | `def:simplicial-pairing` | Mathlib |  |
+| `SSet.StrictSegal.isCoskeletal` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplicialSet/Coskeletal.lean`, line 234 | `thm:segal-coskeletal` | Mathlib |  |
+| `SSet.StrictSegal.quasicategory` | Mathlib | theorem | `Mathlib/AlgebraicTopology/Quasicategory/StrictSegal.lean`, line 38 | `thm:nerve-inner-horns` | Mathlib |  |
+| `SSet.StrictSegal.quasicategory'` | Mathlib | instance | `Mathlib/AlgebraicTopology/Quasicategory/StrictSegal.lean`, line 105 | `thm:nerve-inner-horns` | Mathlib |  |
+| `SSet.StrictSegal.spineEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean`, line 316 | `thm:nerve-segal-condition` | Mathlib |  |
 | `SSet.Subcomplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 49 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Subcomplex.BicartSq.isPushout` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/SubcomplexColimits.lean`, line 86 | `prop:simplicial-union-colimit` | Mathlib |  |
+| `SSet.Subcomplex.MulticoequalizerDiagram.isColimit` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/SubcomplexColimits.lean`, line 55 | `prop:simplicial-union-colimit` | Mathlib |  |
+| `SSet.Subcomplex.MulticoequalizerDiagram.isColimit'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/SubcomplexColimits.lean`, line 69 | `prop:simplicial-union-colimit` | Mathlib |  |
+| `SSet.Subcomplex.Pairing` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean`, line 57 | `def:simplicial-pairing` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.AncestralRel` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean`, line 95 | `def:simplicial-pairing` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.IsInner` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean`, line 88 | `def:strong-inner-anodyne-extension` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.IsProper` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean`, line 74 | `def:simplicial-pairing` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.IsRegular` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean`, line 106 | `def:simplicial-pairing` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.RankFunction.filtration` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RelativeCellComplex.lean`, line 127 | `thm:pairing-strong-anodyne` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.RankFunction.isPushout` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RelativeCellComplex.lean`, line 558 | `thm:pairing-strong-anodyne` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.RankFunction.relativeCellComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RelativeCellComplex.lean`, line 598 | `thm:pairing-strong-anodyne` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.innerAnodyneExtensions` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 132 | `thm:inner-pairings` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.isRegular_iff_nonempty_rankFunction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RankNat.lean`, line 96 | `prop:pairing-rank` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.isRegular_iff_nonempty_weakRankFunction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RankNat.lean`, line 100 | `prop:pairing-rank` | Mathlib |  |
+| `SSet.Subcomplex.Pairing.strongInnerAnodyneExtensions` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 116 | `thm:inner-pairings` | Mathlib |  |
 | `SSet.Subcomplex.mem_degenerate_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 269 | `prop:simplicial-subset-degeneracy` | Mathlib |  |
 | `SSet.Subcomplex.mem_ofSimplex_obj_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 165 | `def:simplicial-subset` | Mathlib |  |
 | `SSet.Subcomplex.ofSimplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 149 | `def:simplicial-subset` | Mathlib |  |
 | `SSet.Subcomplex.ofSimplex_le_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean`, line 161 | `def:simplicial-subset` | Mathlib |  |
+| `SSet.Truncated.Edge.CompStruct.nonempty_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 392 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Truncated.FundamentalGroupoid.isoCatFreeGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 70 | `def:simplicial-fundamental-groupoid` | Mathlib |  |
+| `SSet.Truncated.HomotopicL.refl` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 179 | `prop:homotopic-edges` | Mathlib |  |
+| `SSet.Truncated.HomotopicL.symm` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 184 | `prop:homotopic-edges` | Mathlib |  |
+| `SSet.Truncated.HomotopicL.trans` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 191 | `prop:homotopic-edges` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 240 | `def:homotopy-category-simplicial-set` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory.BinaryProduct.functor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean`, line 132 | `thm:homotopy-category-products` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory.BinaryProduct.functorCompInverseIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean`, line 183 | `thm:homotopy-category-products` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory.BinaryProduct.inverse` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean`, line 161 | `thm:homotopy-category-products` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory.BinaryProduct.inverseCompFunctorIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean`, line 200 | `thm:homotopy-category-products` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory.BinaryProduct.square` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean`, line 120 | `thm:homotopy-category-products` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory.functorEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 283 | `thm:homotopy-category-nerve-adjunction` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory₂` | Mathlib | structure | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 283 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 335 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Truncated.HomotopyCategory₂.homMk_surjective` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 333 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Truncated.homotopicL_iff_homotopicR` | Mathlib | theorem | `Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean`, line 232 | `prop:homotopic-edges` | Mathlib |  |
+| `SSet.Truncated.liftOfStrictSegal` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean`, line 179 | `prop:maps-to-nerve` | Mathlib |  |
+| `SSet.anodyneExtensions` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean`, line 76 | `def:anodyne-extension` | Mathlib |  |
+| `SSet.anodyneExtensions.horn_ι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean`, line 89 | `thm:anodyne-factorisation` | Mathlib |  |
+| `SSet.anodyneExtensions.whiskerLeft` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 136 | `thm:anodyne-pushout-product` | Mathlib |  |
+| `SSet.anodyneExtensions.whiskerRight` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 130 | `thm:anodyne-pushout-product` | Mathlib |  |
+| `SSet.anodyneExtensions_eq_llp_rlp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean`, line 85 | `def:anodyne-extension` | Mathlib |  |
+| `SSet.anodyneExtensions_eq_retracts_transfiniteCompositions` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean`, line 114 | `thm:anodyne-factorisation` | Mathlib |  |
+| `SSet.anodyneExtensions_eq_retracts_transfiniteCompositionsOfShape` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean`, line 119 | `thm:anodyne-factorisation` | Mathlib |  |
+| `SSet.anodyneExtensions_pushoutObjObjι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 98 | `thm:anodyne-pushout-product` | Mathlib |  |
+| `SSet.anodyneExtensions_pushoutObjObjι'` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 108 | `thm:anodyne-pushout-product` | Mathlib |  |
+| `SSet.anodyneExtensions_unionProd_ι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 118 | `thm:anodyne-pushout-product` | Mathlib |  |
+| `SSet.anodyneExtensions_unionProd_ι'` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 124 | `thm:anodyne-pushout-product` | Mathlib |  |
 | `SSet.boundary` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 41 | `def:simplicial-set` | Mathlib |  |
+| `SSet.boundary.hom_ext` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 198 | `thm:boundary-horn-maps` | Mathlib |  |
+| `SSet.boundary_eq_iSup` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 48 | `prop:boundary-union-of-facets` | Mathlib |  |
+| `SSet.chainComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean`, line 69 | `def:simplicial-set-homology` | Mathlib |  |
+| `SSet.coconeN'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean`, line 68 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.coherentIso` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean`, line 143 | `def:walking-isomorphism` | Mathlib |  |
+| `SSet.coherentIso.invStructHom` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean`, line 183 | `prop:walking-isomorphism` | Mathlib |  |
+| `SSet.coherentIso.invStructOfEqMapHom` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean`, line 190 | `prop:walking-isomorphism` | Mathlib |  |
+| `SSet.congrMapFundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean`, line 154 | `thm:simplicial-fundamental-groupoid-homotopy` | Mathlib |  |
+| `SSet.congrMapFundamentalGroupoid_hom_app_mk` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean`, line 158 | `thm:simplicial-fundamental-groupoid-homotopy` | Mathlib |  |
 | `SSet.degenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 40 | `def:degenerate-simplex` | Mathlib |  |
 | `SSet.degenerate_app_apply` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 332 | `prop:simplicial-subset-degeneracy` | Mathlib |  |
 | `SSet.degenerate_eq_iUnion_range_σ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 101 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
+| `SSet.ex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean`, line 51 | `def:simplicial-subdivision` | Mathlib |  |
 | `SSet.exists_nonDegenerate` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 118 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
+| `SSet.fibration_pullbackObjObjπ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 73 | `thm:function-complex-fibrations` | Mathlib |  |
+| `SSet.finite_iSup_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 131 | `prop:finite-simplicial-sets` | Mathlib |  |
+| `SSet.finite_of_epi` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 106 | `prop:finite-simplicial-sets` | Mathlib |  |
+| `SSet.finite_of_hasDimensionLT` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 46 | `prop:finite-simplicial-sets` | Mathlib |  |
+| `SSet.finite_of_isColimit` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FiniteColimits.lean`, line 53 | `prop:finite-simplicial-sets` | Mathlib |  |
+| `SSet.finite_of_isPullback` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean`, line 87 | `prop:simplicial-product-dimension` | Mathlib |  |
+| `SSet.finite_of_mono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 99 | `prop:finite-simplicial-sets` | Mathlib |  |
+| `SSet.functorN'` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean`, line 55 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.functorN'Iso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean`, line 61 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.hasDimensionLE_prod` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean`, line 67 | `prop:simplicial-product-dimension` | Mathlib |  |
+| `SSet.hasDimensionLT_iSup_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 121 | `prop:simplicial-dimension` | Mathlib |  |
+| `SSet.hasDimensionLT_of_epi` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 104 | `prop:simplicial-dimension` | Mathlib |  |
+| `SSet.hasDimensionLT_of_finite` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 59 | `prop:finite-simplicial-sets` | Mathlib |  |
+| `SSet.hasDimensionLT_of_isColimit` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FiniteColimits.lean`, line 47 | `prop:simplicial-dimension` | Mathlib |  |
+| `SSet.hasDimensionLT_of_mono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean`, line 91 | `prop:simplicial-dimension` | Mathlib |  |
+| `SSet.hasDimensionLT_prod` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean`, line 54 | `prop:simplicial-product-dimension` | Mathlib |  |
+| `SSet.hoFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean`, line 611 | `def:homotopy-category-simplicial-set` | Mathlib |  |
+| `SSet.homology` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean`, line 126 | `def:simplicial-set-homology` | Mathlib |  |
+| `SSet.homology₀Iso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomologyZero.lean`, line 102 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSet.homotopyEquivNormalizedChainComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 88 | `thm:nondegenerate-chains` | Mathlib |  |
 | `SSet.horn` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 32 | `def:simplicial-set` | Mathlib |  |
+| `SSet.horn.IsCompatible` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 168 | `thm:boundary-horn-maps` | Mathlib |  |
+| `SSet.horn.IsCompatible.exists_desc` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 230 | `thm:boundary-horn-maps` | Mathlib |  |
+| `SSet.horn.IsCompatible.exists_lift` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 149 | `prop:kan-fibration-closure` | Mathlib |  |
+| `SSet.horn.hom_ext'` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 159 | `thm:boundary-horn-maps` | Mathlib |  |
+| `SSet.horn.isCompatible_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean`, line 181 | `thm:boundary-horn-maps` | Mathlib |  |
+| `SSet.horn_eq_iSup` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 46 | `prop:boundary-union-of-facets` | Mathlib |  |
 | `SSet.iSup_skeletonOfMono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 147 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
+| `SSet.innerAnodyneExtensions` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 44 | `def:inner-anodyne-extension` | Mathlib |  |
+| `SSet.innerAnodyneExtensions.horn_ι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 57 | `thm:inner-anodyne-factorisation` | Mathlib |  |
+| `SSet.innerAnodyneExtensions.whiskerLeft` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 134 | `thm:inner-anodyne-pushout-product` | Mathlib |  |
+| `SSet.innerAnodyneExtensions.whiskerRight` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 128 | `thm:inner-anodyne-pushout-product` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_eq_llp_rlp` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 53 | `thm:inner-anodyne-factorisation` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositions` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 89 | `thm:inner-anodyne-factorisation` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositionsOfShape` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 94 | `thm:inner-anodyne-factorisation` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_le` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 63 | `thm:inner-anodyne-factorisation` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_pushoutObjObjι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 96 | `thm:inner-anodyne-pushout-product` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_pushoutObjObjι'` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 106 | `thm:inner-anodyne-pushout-product` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_unionProd_ι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 116 | `thm:inner-anodyne-pushout-product` | Mathlib |  |
+| `SSet.innerAnodyneExtensions_unionProd_ι'` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 122 | `thm:inner-anodyne-pushout-product` | Mathlib |  |
+| `SSet.innerFibration_pullbackObjObjπ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 73 | `thm:inner-fibration-function-complexes` | Mathlib |  |
+| `SSet.innerFibrations` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean`, line 68 | `def:inner-fibration` | Mathlib |  |
+| `SSet.innerHornInclusions` | Mathlib | inductive | `Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean`, line 35 | `def:inner-fibration` | Mathlib |  |
+| `SSet.isColimitCoconeN` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NonDegenerateSimplicesColimit.lean`, line 97 | `prop:simplicial-set-colimit-of-simplices` | Mathlib |  |
+| `SSet.isColimitCoconeN'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean`, line 75 | `prop:nonsingular-colimit` | Mathlib |  |
+| `SSet.isColimitCofanNormalizedChainComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 169 | `thm:nondegenerate-chains` | Mathlib |  |
+| `SSet.isColimitCoforkπ₀` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 129 | `prop:simplicial-connected-components` | Mathlib |  |
+| `SSet.isZero_homology_of_hasDimensionLT` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 254 | `thm:nondegenerate-chains` | Mathlib |  |
+| `SSet.mapFundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 356 | `def:simplicial-fundamental-groupoid` | Mathlib |  |
+| `SSet.mapπ₀` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 92 | `prop:simplicial-connected-components` | Mathlib |  |
 | `SSet.mem_degenerate_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 74 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
 | `SSet.mem_skeletonOfMono_obj_iff_of_nonDegenerate` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 155 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
+| `SSet.modelCategoryQuillen.I` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 42 | `def:kan-fibration` | Mathlib |  |
+| `SSet.modelCategoryQuillen.J` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 50 | `def:kan-fibration` | Mathlib |  |
+| `SSet.modelCategoryQuillen.fibration_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 93 | `def:kan-fibration` | Mathlib |  |
+| `SSet.modelCategoryQuillen.fibrations_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 83 | `def:kan-fibration` | Mathlib |  |
 | `SSet.nonDegenerate` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 46 | `def:degenerate-simplex` | Mathlib |  |
 | `SSet.nonDegenerate_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 56 | `prop:degeneracy-via-elementary-degeneracies` | Mathlib |  |
-| `SSet.relativeCellComplexOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 423 | `thm:simplicial-skeletal-attachment` | Mathlib |  |
+| `SSet.nonDegenerate_δ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean`, line 91 | `prop:nonsingular-criteria` | Mathlib |  |
+| `SSet.normalizedChainComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean`, line 45 | `thm:nondegenerate-chains` | Mathlib |  |
+| `SSet.opFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 43 | `def:opposite-simplicial-set` | Mathlib |  |
+| `SSet.opFunctorCompOpFunctorIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 82 | `prop:opposite-standard-simplices` | Mathlib |  |
+| `SSet.opObjEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 49 | `def:opposite-simplicial-set` | Mathlib |  |
+| `SSet.op_boundary` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 103 | `prop:opposite-standard-simplices` | Mathlib |  |
+| `SSet.op_horn` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 164 | `prop:opposite-standard-simplices` | Mathlib |  |
+| `SSet.op_δ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 62 | `prop:opposite-standard-simplices` | Mathlib |  |
+| `SSet.op_σ` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Op.lean`, line 67 | `prop:opposite-standard-simplices` | Mathlib |  |
+| `SSet.prodStdSimplex.anodyneExtensions_unionProd_ι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 62 | `prop:prism-horn-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex.exists_nonDegenerate_max_dim` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean`, line 252 | `prop:nondegenerate-product-simplices` | Mathlib |  |
+| `SSet.prodStdSimplex.innerAnodyneExtensions_unionProd_ι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean`, line 58 | `thm:inner-anodyne-pushout-product` | Mathlib |  |
+| `SSet.prodStdSimplex.isoNerve` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean`, line 87 | `prop:nerve-preorders` | Mathlib |  |
+| `SSet.prodStdSimplex.nonDegenerate_iff_injective_objEquiv` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean`, line 92 | `prop:nondegenerate-product-simplices` | Mathlib |  |
+| `SSet.prodStdSimplex.nonDegenerate_iff_strictMono_objEquiv` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean`, line 99 | `prop:nondegenerate-product-simplices` | Mathlib |  |
+| `SSet.prodStdSimplex.nonDegenerate_max_dim_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean`, line 183 | `prop:nondegenerate-product-simplices` | Mathlib |  |
+| `SSet.prodStdSimplex.objEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean`, line 46 | `prop:nondegenerate-product-simplices` | Mathlib |  |
+| `SSet.prodStdSimplex.ofSimplex_le_ofSimplex_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean`, line 114 | `prop:nondegenerate-product-simplices` | Mathlib |  |
+| `SSet.prodStdSimplex.pairing` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/UnionProd.lean`, line 652 | `prop:horn-boundary-pairing` | Mathlib |  |
+| `SSet.prodStdSimplex.strongAnodyneExtensions_unionProd_ι` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean`, line 58 | `prop:horn-boundary-pairing` | Mathlib |  |
+| `SSet.prodStdSimplex₁.filtration` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 129 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.filtration.bicartSq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 250 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.filtration.isPushout` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 299 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.filtration_last` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 144 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.filtration_monotone` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 153 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.filtration_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 138 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.nonDegenerateEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 44 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.δ_castSucc_nonDegenerateEquiv` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 178 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.prodStdSimplex₁.δ_succ_nonDegenerateEquiv` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean`, line 186 | `thm:prism-filtration` | Mathlib |  |
+| `SSet.quasicategory_iff_innerFibration` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean`, line 80 | `prop:inner-fibration-closure` | Mathlib |  |
+| `SSet.quasicategory_iff_of_isTerminal` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean`, line 87 | `prop:inner-fibration-closure` | Mathlib |  |
+| `SSet.quasicategory_of_filler` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/Basic.lean`, line 58 | `prop:quasicategory-properties` | Mathlib |  |
+| `SSet.quasicategory_of_innerFibration` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean`, line 96 | `prop:inner-fibration-closure` | Mathlib |  |
+| `SSet.relativeCellComplexOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 423 | `prop:simplicial-monomorphisms-saturated`, `thm:simplicial-skeletal-attachment` | Mathlib |  |
 | `SSet.relativeCellComplexOfMono.isPushout` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 391 | `thm:simplicial-skeletal-attachment` | Mathlib |  |
+| `SSet.rlp_monomorphisms` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean`, line 131 | `prop:simplicial-monomorphisms-saturated` | Mathlib |  |
+| `SSet.sd` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean`, line 47 | `def:simplicial-subdivision` | Mathlib |  |
+| `SSet.sdExAdjunction` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean`, line 56 | `thm:subdivision-adjunction` | Mathlib |  |
 | `SSet.skeleton` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 49 | `def:simplicial-skeleton` | Mathlib |  |
 | `SSet.skeletonOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 129 | `def:simplicial-skeleton` | Mathlib |  |
 | `SSet.skeletonOfMono_zero` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean`, line 143 | `prop:simplicial-skeletal-filtration` | Mathlib |  |
-| `SSet.stdSimplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 39 | `def:simplicial-set` | Mathlib |  |
+| `SSet.spine` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Path.lean`, line 293 | `def:simplicial-spine` | Mathlib |  |
+| `SSet.splitting` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Splitting.lean`, line 37 | `prop:split-simplicial-objects` | Mathlib |  |
+| `SSet.stdSimplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 39 | `def:simplicial-set`, `prop:simplicial-yoneda` | Mathlib |  |
+| `SSet.stdSimplex.face` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 294 | `def:simplex-face` | Mathlib |  |
+| `SSet.stdSimplex.faceSingletonComplIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 540 | `prop:simplex-faces` | Mathlib |  |
+| `SSet.stdSimplex.face_eq_ofSimplex` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 397 | `prop:simplex-faces` | Mathlib |  |
+| `SSet.stdSimplex.face_inter_face` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 305 | `prop:simplex-faces` | Mathlib |  |
+| `SSet.stdSimplex.face_le_face_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 391 | `prop:simplex-faces` | Mathlib |  |
+| `SSet.stdSimplex.fullyFaithful` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 55 | `prop:simplicial-yoneda` | Mathlib |  |
+| `SSet.stdSimplex.isoNerve` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 464 | `prop:nerve-preorders` | Mathlib |  |
+| `SSet.stdSimplex.isoOfRepresentableBy` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 441 | `prop:simplex-faces` | Mathlib |  |
+| `SSet.stdSimplex.le_boundary_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 130 | `prop:boundary-union-of-facets` | Mathlib |  |
+| `SSet.stdSimplex.mem_face_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 301 | `def:simplex-face` | Mathlib |  |
 | `SSet.stdSimplex.mem_nonDegenerate_iff_mono` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 489 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
 | `SSet.stdSimplex.nonDegenerateEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 507 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
 | `SSet.stdSimplex.nonDegenerateEquiv'` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 672 | `prop:nondegenerate-standard-simplices` | Mathlib |  |
-| `SSet.toTop` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 65 | `def:simplicial-set` | Mathlib |  |
+| `SSet.stdSimplex.nonDegenerateEquiv'_symm_mem_iff_face_le` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 723 | `prop:simplex-faces` | Mathlib |  |
+| `SSet.stdSimplex.not_hasDimensionLT` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 780 | `prop:simplicial-dimension` | Mathlib |  |
+| `SSet.stdSimplex.opIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 806 | `prop:opposite-standard-simplices` | Mathlib |  |
+| `SSet.stdSimplex.sdIso` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean`, line 68 | `thm:subdivision-adjunction` | Mathlib |  |
+| `SSet.stdSimplex.subcomplex_hasDimensionLT_of_neq_top` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean`, line 118 | `prop:simplicial-dimension` | Mathlib |  |
+| `SSet.stdSimplex.toTopObjIsoI` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/TopAdj.lean`, line 167 | `prop:realisation-standard-simplex` | Mathlib |  |
+| `SSet.strongAnodyneExtensions` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean`, line 131 | `def:strong-anodyne-extension` | Mathlib |  |
+| `SSet.strongAnodyneExtensions_le_anodyneExtensions` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean`, line 177 | `def:strong-anodyne-extension` | Mathlib |  |
+| `SSet.strongInnerAnodyneExtensions` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 106 | `def:strong-inner-anodyne-extension` | Mathlib |  |
+| `SSet.strongInnerAnodyneExtensions_le_innerAnodyneExtensions` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 156 | `thm:inner-pairings` | Mathlib |  |
+| `SSet.strongInnerAnodyneExtensions_ι_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean`, line 122 | `thm:inner-pairings` | Mathlib |  |
+| `SSet.subcomplex_le_horn_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean`, line 105 | `prop:boundary-union-of-facets` | Mathlib |  |
+| `SSet.toTop` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 65 | `def:simplicial-set`, `thm:realisation-singular-adjunction` | Mathlib |  |
+| `SSet.toTopSimplex` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 83 | `prop:realisation-standard-simplex` | Mathlib |  |
 | `SSet.unique_nonDegenerate_dim` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 221 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
 | `SSet.unique_nonDegenerate_map` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 237 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
 | `SSet.unique_nonDegenerate_simplex` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean`, line 229 | `thm:eilenberg-zilber-lemma` | Mathlib |  |
+| `SSet.yonedaEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 165 | `prop:simplicial-yoneda` | Mathlib |  |
+| `SSet.yonedaEquiv_symm_naturality_left` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean`, line 339 | `prop:simplicial-yoneda` | Mathlib |  |
+| `SSet.π₀` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 48 | `def:simplicial-connected-components` | Mathlib |  |
+| `SSet.π₀.mk_eq_mk_iff` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 67 | `def:simplicial-connected-components` | Mathlib |  |
+| `SSet.π₀Functor` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean`, line 113 | `prop:simplicial-connected-components` | Mathlib |  |
+| `SSetPair.chainComplex` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 200 | `def:simplicial-set-homology` | Mathlib |  |
+| `SSetPair.homology` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 299 | `def:simplicial-set-homology` | Mathlib |  |
+| `SSetPair.homology_exact₁` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 367 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSetPair.homology_exact₂` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 373 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSetPair.homology_exact₃` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 379 | `prop:simplicial-set-homology-properties` | Mathlib |  |
+| `SSetPair.homologyδ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean`, line 351 | `prop:simplicial-set-homology-properties` | Mathlib |  |
 | `SameRay` | Mathlib | def | `Mathlib/LinearAlgebra/Ray.lean`, line 43 | `def:ray` | Mathlib |  |
 | `SameRay.exists_eq_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 654 | `prop:rays-over-an-ordered-field` | Mathlib |  |
 | `SameRay.exists_eq_smul_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 638 | `prop:rays-over-an-ordered-field` | Mathlib |  |
@@ -12753,6 +14331,9 @@ group.
 | `SecondCountableTopology` | Mathlib | class | `Mathlib/Topology/Bases.lean`, line 789 | `def:countability-axioms`, `def:smooth-manifold` | Mathlib |  |
 | `SecondCountableTopology.of_separableSpace_orderTopology` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 554 | `thm:order-topology-countability` | Mathlib |  |
 | `SecondCountableTopology.toHereditarilyLindelof` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 731 | `thm:second-countable-lindelof` | Mathlib |  |
+| `SemiSimplexCategory` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplexCategory/SemiSimplexCategory.lean`, line 33 | `def:semisimplicial-object` | Mathlib |  |
+| `SemiSimplexCategory.homOfMono` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/SemiSimplexCategory.lean`, line 100 | `def:semisimplicial-object` | Mathlib |  |
+| `SemiSimplexCategory.toSimplexCategory` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/SemiSimplexCategory.lean`, line 76 | `def:semisimplicial-object` | Mathlib |  |
 | `SemiconjBy.star_right` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 166 | `cor:fuglede-putnam-cstar`, `thm:fuglede-putnam`, `thm:similar-normal-elements` | Mathlib |  |
 | `SemilinearMapClass.bound_of_continuous` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Basic.lean`, line 113 | `prop:bounded-operators` | Mathlib |  |
 | `Seminorm` | Mathlib | structure | `Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean`, line 50 | `def:seminorm` | Mathlib |  |
@@ -12963,6 +14544,7 @@ group.
 | `SheafOfModules.forgetPreservesLimitsOfSize` | Mathlib | instance | `Mathlib/Algebra/Category/ModuleCat/Sheaf/Limits.lean`, line 110 | `thm:abelian-sheaves-site` | Mathlib |  |
 | `Sigma.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 258 | `prop:sequential-spaces` | Mathlib |  |
 | `Sigma.isConnected_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 42 | `prop:connected-sums` | Mathlib |  |
+| `Sigma.isGeneratedBy` | Mathlib | instance | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 273 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Sigma.locallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 299 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Sigma.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 397 | `prop:hausdorff-permanence` | Mathlib |  |
 | `SigmaCompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 142 | `def:sigma-compact` | Mathlib |  |
@@ -13326,6 +14908,8 @@ group.
 | `SimpleGraph.«end»` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 275 | `def:graph-end` | Mathlib |  |
 | `SimplexCategory` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 50 | `def:simplex-category` | Mathlib |  |
 | `SimplexCategory.Hom` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 70 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.Truncated.initial_incl` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Truncated.lean`, line 54 | `prop:colimit-of-a-simplicial-object` | Mathlib |  |
+| `SimplexCategory.Truncated.initial_inclusion` | Mathlib | instance | `Mathlib/AlgebraicTopology/SimplexCategory/Truncated.lean`, line 31 | `prop:colimit-of-a-simplicial-object` | Mathlib |  |
 | `SimplexCategory.epi_iff_surjective` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 637 | `prop:simplex-category-image-factorisation` | Mathlib |  |
 | `SimplexCategory.epi_induction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 107 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
 | `SimplexCategory.factorThruImage_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 869 | `prop:simplex-category-image-factorisation` | Mathlib |  |
@@ -13334,9 +14918,28 @@ group.
 | `SimplexCategory.mono_iff_injective` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 627 | `prop:simplex-category-image-factorisation` | Mathlib |  |
 | `SimplexCategory.mono_induction` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 95 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
 | `SimplexCategory.morphismProperty_eq_top` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/MorphismProperty.lean`, line 118 | `prop:simplex-category-generated-by-cofaces-and-codegeneracies` | Mathlib |  |
+| `SimplexCategory.reedyStructure` | Mathlib | def | `Mathlib/AlgebraicTopology/Reedy/SimplexCategory.lean`, line 42 | `prop:simplex-category-reedy` | Mathlib |  |
+| `SimplexCategory.sd` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean`, line 40 | `def:simplicial-subdivision` | Mathlib |  |
 | `SimplexCategory.smallCategory` | Mathlib | instance | `Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean`, line 116 | `def:simplex-category` | Mathlib |  |
+| `SimplexCategory.toMk₁` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 34 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
+| `SimplexCategory.toMk₁Equiv` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 157 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
+| `SimplexCategory.toMk₁_injective` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 111 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
+| `SimplexCategory.toMk₁_surjective` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 118 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
+| `SimplexCategory.toTop` | Mathlib | def | `Mathlib/AlgebraicTopology/TopologicalSimplex.lean`, line 47 | `prop:realisation-standard-simplex` | Mathlib |  |
+| `SimplexCategory.toTopHomeo` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/TopAdj.lean`, line 41 | `prop:realisation-standard-simplex` | Mathlib |  |
+| `SimplexCategory.toTop₀` | Mathlib | def | `Mathlib/AlgebraicTopology/TopologicalSimplex.lean`, line 36 | `prop:realisation-standard-simplex` | Mathlib |  |
 | `SimplexCategory.δ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 234 | `def:simplex-category-generators` | Mathlib |  |
+| `SimplexCategory.δ_comp_toMk₁_of_le` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 66 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
+| `SimplexCategory.δ_comp_toMk₁_of_lt` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 77 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
 | `SimplexCategory.σ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean`, line 238 | `def:simplex-category-generators` | Mathlib |  |
+| `SimplexCategory.σ_comp_toMk₁_of_le` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 85 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
+| `SimplexCategory.σ_comp_toMk₁_of_lt` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean`, line 97 | `prop:monotone-maps-to-the-interval` | Mathlib |  |
+| `SimplexCategoryGenRel` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/Basic.lean`, line 76 | `thm:simplex-category-presentation` | Mathlib |  |
+| `SimplexCategoryGenRel.IsAdmissible` | Mathlib | inductive | `Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/NormalForms.lean`, line 59 | `thm:simplex-category-presentation` | Mathlib |  |
+| `SimplexCategoryGenRel.exists_P_σ_P_δ_factorization` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/EpiMono.lean`, line 171 | `thm:simplex-category-presentation` | Mathlib |  |
+| `SimplexCategoryGenRel.exists_normal_form_P_σ` | Mathlib | theorem | `Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/NormalForms.lean`, line 289 | `thm:simplex-category-presentation` | Mathlib |  |
+| `SimplexCategoryGenRel.standardσ` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/NormalForms.lean`, line 186 | `thm:simplex-category-presentation` | Mathlib |  |
+| `SimplexCategoryGenRel.toSimplexCategory` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/Basic.lean`, line 251 | `thm:simplex-category-presentation` | Mathlib |  |
 | `SimplyConnectedSpace` | Mathlib | class | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 41 | `def:n-connected-space`, `thm:simply-connected-characterisations` | Mathlib |  |
 | `SimplyConnectedSpace.ofContractible` | Mathlib | instance | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 82 | `prop:simply-connected-permanence` | Mathlib |  |
 | `SmoothBumpFunction` | Mathlib | structure | `Mathlib/Geometry/Manifold/BumpFunction.lean`, line 69 | `prop:smooth-bump-functions` | Mathlib |  |
@@ -13649,6 +15252,7 @@ group.
 | `Submodule.finrank_add_finrank_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean`, line 110 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `Submodule.finrank_quotient_add_finrank` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/RankNullity.lean`, line 258 | `thm:additivity-of-rank` | Mathlib |  |
 | `Submodule.finrank_quotient_eq_sum` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean`, line 125 | `thm:quotients-by-submodules-of-full-rank` | Mathlib |  |
+| `Submodule.finrank_sup_add_finrank_inf_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean`, line 53 | `thm:projective-dimension-formula` | Mathlib |  |
 | `Submodule.goursat` | Mathlib | lemma | `Mathlib/LinearAlgebra/Goursat.lean`, line 102 | `thm:goursat-lemma-for-modules` | Mathlib |  |
 | `Submodule.goursat_surjective` | Mathlib | lemma | `Mathlib/LinearAlgebra/Goursat.lean`, line 74 | `thm:goursat-lemma-for-modules` | Mathlib |  |
 | `Submodule.hasQuotient` | Mathlib | instance | `Mathlib/LinearAlgebra/Quotient/Defs.lean`, line 54 | `def:quotient-module` | Mathlib |  |
@@ -13692,6 +15296,7 @@ group.
 | `Submodule.mem_torsion_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 748 | `def:torsion-submodule` | Mathlib |  |
 | `Submodule.mkQ` | Mathlib | def | `Mathlib/LinearAlgebra/Quotient/Defs.lean`, line 226 | `def:quotient-module` | Mathlib |  |
 | `Submodule.mkQL` | Mathlib | def | `Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Quotient.lean`, line 48 | `prop:quotient-space` | Mathlib |  |
+| `Submodule.mk_mem_projectivization_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 286 | `def:projective-subspace` | Mathlib |  |
 | `Submodule.mulMap` | Mathlib | def | `Mathlib/LinearAlgebra/TensorProduct/Submodule.lean`, line 61 | `def:linearly-disjoint-submodules` | Mathlib |  |
 | `Submodule.mulMap_range` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Submodule.lean`, line 115 | `def:linearly-disjoint-submodules` | Mathlib |  |
 | `Submodule.natAbs_det_basis_change` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean`, line 85 | `lem:subgroups-free-abelian-group`, `thm:quotients-by-submodules-of-full-rank` | Mathlib |  |
@@ -13712,6 +15317,7 @@ group.
 | `Submodule.projection` | Mathlib | def | `Mathlib/LinearAlgebra/Projection.lean`, line 137 | `thm:projections-and-idempotents` | Mathlib |  |
 | `Submodule.projection_eq_id_sub_projection` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projection.lean`, line 266 | `thm:projections-and-idempotents` | Mathlib |  |
 | `Submodule.projection_eq_self_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Projection.lean`, line 271 | `thm:projections-and-idempotents` | Mathlib |  |
+| `Submodule.projectivization` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Projectivization/Subspace.lean`, line 282 | `def:projective-subspace` | Mathlib |  |
 | `Submodule.quotientEquivOfIsCompl` | Mathlib | def | `Mathlib/LinearAlgebra/Projection.lean`, line 296 | `prop:complements-and-quotients` | Mathlib |  |
 | `Submodule.quotientEquivOfIsCompl_apply_mk` | Mathlib | theorem | `Mathlib/LinearAlgebra/Projection.lean`, line 308 | `prop:complements-and-quotients` | Mathlib |  |
 | `Submodule.quotientEquivOfIsTopCompl` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 475 | `prop:complemented-projections` | Mathlib |  |
@@ -13799,6 +15405,7 @@ group.
 | `Sum.Lex.linearOrder` | Mathlib | instance | `Mathlib/Order/Sum/Order.lean`, line 416 | `def:sum-product-orders` | Mathlib |  |
 | `Sum.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 253 | `prop:sequential-spaces` | Mathlib |  |
 | `Sum.isConnected_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 63 | `prop:connected-sums` | Mathlib |  |
+| `Sum.isGeneratedBy` | Mathlib | instance | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 268 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Sum.locallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 276 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Summable.norm_lt_one` | Mathlib | lemma | `Mathlib/NumberTheory/EulerProduct/Basic.lean`, line 52 | `thm:euler-product` | Mathlib |  |
 | `Summable.of_nonneg_of_le` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean`, line 548 | `lem:nonnegative-families` | Mathlib |  |
@@ -14112,7 +15719,8 @@ group.
 | `TopCat.GlueData.ι_fromOpenSubsetsGlue` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 372 | `prop:gluing-open-cover` | Mathlib |  |
 | `TopCat.GlueData.ι_isOpenEmbedding` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 259 | `thm:gluing` | Mathlib |  |
 | `TopCat.GlueData.ι_jointly_surjective` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 110 | `thm:gluing` | Mathlib |  |
-| `TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.lean`, line 60 | `thm:homology-homotopy-invariance` | Mathlib |  |
+| `TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.lean`, line 60 | `thm:homology-homotopy-invariance`, `thm:singular-homology-axioms` | Mathlib |  |
+| `TopCat.Homotopy.toSSet` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ToSSet.lean`, line 38 | `prop:topological-simplicial-homotopies` | Mathlib |  |
 | `TopCat.Presheaf` | Mathlib | def | `Mathlib/Topology/Sheaves/Presheaf.lean`, line 46 | `def:presheaf` | Mathlib |  |
 | `TopCat.Presheaf.EtaleSpace` | Mathlib | structure | `Mathlib/Topology/Sheaves/EtaleSpace.lean`, line 50 | `def:etale-space` | Mathlib |  |
 | `TopCat.Presheaf.IsSheaf` | Mathlib | abbrev | `Mathlib/Topology/Sheaves/Sheaf.lean`, line 83 | `def:sheaf-on-space` | Mathlib |  |
@@ -14136,8 +15744,24 @@ group.
 | `TopCat.Sheaf.pullbackPushforwardAdjunction` | Mathlib | def | `Mathlib/Topology/Sheaves/Functors.lean`, line 101 | `prop:direct-inverse-image` | Mathlib |  |
 | `TopCat.Sheaf.pushforward` | Mathlib | def | `Mathlib/Topology/Sheaves/Functors.lean`, line 60 | `def:direct-inverse-image` | Mathlib |  |
 | `TopCat.Sheaf.sections_exact_of_left_exact` | Mathlib | lemma | `Mathlib/Topology/Sheaves/AddCommGrpCat.lean`, line 42 | `thm:sheaves-abelian` | Mathlib |  |
+| `TopCat.morphismPropertyWithGeneratedByTopologyEquiv` | Mathlib | def | `Mathlib/Topology/Convenient/Localization.lean`, line 42 | `thm:generated-spaces-localisation` | Mathlib |  |
 | `TopCat.singularHomology₀Iso` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/HomologyZero.lean`, line 38 | `prop:singular-homology-components` | Mathlib |  |
-| `TopCat.toSSet` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 49 | `def:simplicial-set` | Mathlib |  |
+| `TopCat.toDeltaGenerated` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 43 | `thm:generated-spaces-coreflective` | Mathlib |  |
+| `TopCat.toGeneratedByTopCat` | Mathlib | def | `Mathlib/Topology/Convenient/Category.lean`, line 277 | `thm:generated-spaces-coreflective` | Mathlib |  |
+| `TopCat.toSSet` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 49 | `def:simplicial-set`, `thm:realisation-singular-adjunction` | Mathlib |  |
+| `TopCat.toSSetIsoConst` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 101 | `prop:singular-set-totally-disconnected` | Mathlib |  |
+| `TopCat.toSSetObjEdgeEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean`, line 72 | `prop:singular-connected-components` | Mathlib |  |
+| `TopCat.toSSetObj₁Equiv` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean`, line 36 | `prop:singular-connected-components` | Mathlib |  |
+| `TopCat.zerothHomotopyEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean`, line 81 | `prop:singular-connected-components` | Mathlib |  |
+| `TopPair.HomologyPretheory` | Mathlib | structure | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 53 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.HasDimensionAxiom` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 337 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.HasExcisionIso` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 195 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.HasPairSequence` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 245 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.Hom` | Mathlib | structure | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 72 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsAdditive` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 217 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsEilenbergSteenrod` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 358 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsExtraordinaryEilenbergSteenrod` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 300 | `def:homology-theory` | Mathlib |  |
+| `TopPair.HomologyPretheory.IsHomotopyInvariant` | Mathlib | class | `Mathlib/AlgebraicTopology/EilenbergSteenrod.lean`, line 172 | `def:homology-theory` | Mathlib |  |
 | `TopologicalAbelianization` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 44 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAbelianization.commGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 50 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAddGroup.IsSES` | Mathlib | structure | `Mathlib/Topology/Algebra/Group/Extension.lean`, line 38 | `def:short-exact-sequence-topological-groups` | Mathlib |  |
@@ -14309,6 +15933,10 @@ group.
 | `TopologicalSpace.ext_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 257 | `prop:topology-from-neighbourhoods` | Mathlib |  |
 | `TopologicalSpace.firstCountableTopology_induced` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 723 | `prop:first-countable` | Mathlib |  |
 | `TopologicalSpace.generateFrom` | Mathlib | def | `Mathlib/Topology/Order.lean`, line 70 | `def:generated-topology` | Mathlib |  |
+| `TopologicalSpace.generatedBy` | Mathlib | def | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 52 | `def:test-space-topology` | Mathlib |  |
+| `TopologicalSpace.generatedBy_generatedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 277 | `prop:test-space-topology` | Mathlib |  |
+| `TopologicalSpace.generatedBy_le` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 118 | `prop:test-space-topology` | Mathlib |  |
+| `TopologicalSpace.generatedBy_mono` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 122 | `prop:test-space-topology` | Mathlib |  |
 | `TopologicalSpace.induced` | Mathlib | def | `Mathlib/Topology/Defs/Induced.lean`, line 65 | `def:induced-coinduced` | Mathlib |  |
 | `TopologicalSpace.isOpen_generateFrom_of_mem` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 76 | `prop:generated-topology` | Mathlib |  |
 | `TopologicalSpace.isOpen_iUnion_countable` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 938 | `prop:smooth-manifold-topology`, `thm:second-countable-lindelof` | Mathlib |  |
@@ -14361,6 +15989,19 @@ group.
 | `Topology.CWComplex.exists_cellFrontier_one_eq` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 458 | `def:one-skeleton-multigraph` | Mathlib |  |
 | `Topology.CWComplex.instRelCWComplex` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 169 | `def:relative-cw-complex` | Mathlib |  |
 | `Topology.CWComplex.ofDiscreteTopology` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1117 | `ex:relative-cw-complexes` | Mathlib |  |
+| `Topology.ContinuousGeneratedBy` | Mathlib | def | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 40 | `def:generated-continuity` | Mathlib |  |
+| `Topology.ContinuousGeneratedBy.comp` | Mathlib | lemma | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 74 | `prop:generated-continuity` | Mathlib |  |
+| `Topology.ContinuousGeneratedBy.continuousMap` | Mathlib | def | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 57 | `prop:generated-continuity` | Mathlib |  |
+| `Topology.ContinuousGeneratedBy.id` | Mathlib | lemma | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 70 | `prop:generated-continuity` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy` | Mathlib | structure | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 92 | `def:generated-continuity`, `def:generated-mapping-space` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_dom_prod_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/HomSpace.lean`, line 75 | `lem:generated-currying` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_iff_uncurry` | Mathlib | lemma | `Mathlib/Topology/Convenient/HomSpace.lean`, line 64 | `lem:generated-currying` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.continuous_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/HomSpace.lean`, line 55 | `def:generated-mapping-space` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.continuous_precomp` | Mathlib | lemma | `Mathlib/Topology/Convenient/HomSpace.lean`, line 60 | `def:generated-mapping-space` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.curryEquiv` | Mathlib | def | `Mathlib/Topology/Convenient/HomSpace.lean`, line 96 | `lem:generated-currying`, `thm:generated-spaces-cartesian-closed` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.ev` | Mathlib | def | `Mathlib/Topology/Convenient/HomSpace.lean`, line 120 | `thm:generated-spaces-cartesian-closed` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.postcomp` | Mathlib | def | `Mathlib/Topology/Convenient/HomSpace.lean`, line 130 | `thm:generated-spaces-cartesian-closed` | Mathlib |  |
+| `Topology.ContinuousMapGeneratedBy.precomp` | Mathlib | def | `Mathlib/Topology/Convenient/HomSpace.lean`, line 45 | `def:generated-mapping-space` | Mathlib |  |
 | `Topology.IsClosedEmbedding` | Mathlib | structure | `Mathlib/Topology/Defs/Induced.lean`, line 161 | `def:open-closed-embedding` | Mathlib |  |
 | `Topology.IsClosedEmbedding.IsCompletelyMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 254 | `prop:completely-metrizable-permanence` | Mathlib |  |
 | `Topology.IsClosedEmbedding.IsCompletelyPseudoMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 136 | `prop:completely-metrizable-permanence` | Mathlib |  |
@@ -14372,6 +16013,7 @@ group.
 | `Topology.IsClosedEmbedding.inr` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 820 | `prop:sum-topology` | Mathlib |  |
 | `Topology.IsClosedEmbedding.isClosedEmbedding_iff_continuous_injective_isClosedMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Basic.lean`, line 853 | `prop:open-closed-embeddings` | Mathlib |  |
 | `Topology.IsClosedEmbedding.isCompact_preimage` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1018 | `prop:compact-sets` | Mathlib |  |
+| `Topology.IsClosedEmbedding.isGeneratedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/OpenClosed.lean`, line 89 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Topology.IsClosedEmbedding.isLindelof_preimage` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 628 | `prop:lindelof-sets` | Mathlib |  |
 | `Topology.IsClosedEmbedding.isProperMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 274 | `prop:proper-map-examples` | Mathlib |  |
 | `Topology.IsClosedEmbedding.nonemptyCompacts_map` | Mathlib | theorem | `Mathlib/Topology/Sets/VietorisTopology.lean`, line 1017 | `prop:vietoris-maps` | Mathlib |  |
@@ -14438,6 +16080,15 @@ group.
 | `Topology.IsEmbedding.toHomeomorph` | Mathlib | def | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 417 | `prop:embeddings` | Mathlib |  |
 | `Topology.IsEmbedding.toPullbackDiag` | Mathlib | lemma | `Mathlib/Topology/SeparatedMap.lean`, line 45 | `thm:separated-map-criteria` | Mathlib |  |
 | `Topology.IsEmbedding.units_map` | Mathlib | lemma | `Mathlib/Topology/Algebra/Constructions.lean`, line 192 | `prop:unit-topology-maps`, `prop:units-products` | Mathlib |  |
+| `Topology.IsGeneratedBy` | Mathlib | class | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 134 | `def:test-space-topology` | Mathlib |  |
+| `Topology.IsGeneratedBy.coinduced` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 230 | `prop:generated-spaces-constructions` | Mathlib |  |
+| `Topology.IsGeneratedBy.continuous_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 187 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.IsGeneratedBy.equiv_symm_comp_continuous_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 193 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.IsGeneratedBy.homeomorph` | Mathlib | def | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 162 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.IsGeneratedBy.iSup` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 237 | `prop:generated-spaces-constructions` | Mathlib |  |
+| `Topology.IsGeneratedBy.isClosed_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 182 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.IsGeneratedBy.isOpen_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 177 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.IsGeneratedBy.sup` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 243 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Topology.IsInducing` | Mathlib | structure | `Mathlib/Topology/Defs/Induced.lean`, line 134 | `def:embedding` | Mathlib |  |
 | `Topology.IsInducing.alexandrovDiscrete` | Mathlib | lemma | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 118 | `prop:alexandrov-constructions` | Mathlib |  |
 | `Topology.IsInducing.closure_eq_preimage_closure_image` | Mathlib | lemma | `Mathlib/Topology/Maps/Basic.lean`, line 136 | `prop:embeddings` | Mathlib |  |
@@ -14496,6 +16147,7 @@ group.
 | `Topology.IsOpenEmbedding.comp` | Mathlib | lemma | `Mathlib/Topology/Maps/Basic.lean`, line 779 | `prop:open-closed-embeddings` | Mathlib |  |
 | `Topology.IsOpenEmbedding.inl` | Mathlib | lemma | `Mathlib/Topology/Constructions/SumProd.lean`, line 795 | `prop:sum-topology` | Mathlib |  |
 | `Topology.IsOpenEmbedding.inr` | Mathlib | lemma | `Mathlib/Topology/Constructions/SumProd.lean`, line 798 | `prop:sum-topology` | Mathlib |  |
+| `Topology.IsOpenEmbedding.isGeneratedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/OpenClosed.lean`, line 56 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Topology.IsOpenEmbedding.isLocalHomeomorph` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 186 | `prop:local-homeomorphisms` | Mathlib |  |
 | `Topology.IsOpenEmbedding.locallyConnectedSpace` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 140 | `prop:locally-connected-permanence` | Mathlib |  |
 | `Topology.IsOpenEmbedding.locallyPathConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 172 | `prop:locally-path-connected-permanence` | Mathlib |  |
@@ -14517,6 +16169,7 @@ group.
 | `Topology.IsQuotientMap.continuous_lift_prod_left` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 643 | `thm:quotient-map-product` | Mathlib |  |
 | `Topology.IsQuotientMap.continuous_lift_prod_right` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 656 | `thm:quotient-map-product` | Mathlib |  |
 | `Topology.IsQuotientMap.homeomorph` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Basic.lean`, line 467 | `prop:quotient-maps` | Mathlib |  |
+| `Topology.IsQuotientMap.isGeneratedBy` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 251 | `prop:generated-spaces-constructions` | Mathlib |  |
 | `Topology.IsQuotientMap.isQuotientCoveringMap_of_isDiscrete_ker_monoidHom` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 319 | `prop:discrete-kernel-covering` | Mathlib |  |
 | `Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroup` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 297 | `prop:discrete-kernel-covering` | Mathlib |  |
 | `Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroupOp` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 307 | `prop:discrete-kernel-covering` | Mathlib |  |
@@ -14608,6 +16261,12 @@ group.
 | `Topology.RelCWComplex.skeleton_monotone` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 901 | `prop:cw-skeletons` | Mathlib |  |
 | `Topology.RelCWComplex.skeleton_union_iUnion_closedCell_eq_skeleton_succ` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 965 | `prop:cw-skeletons` | Mathlib |  |
 | `Topology.RelCWComplex.toCWComplex` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 185 | `def:relative-cw-complex` | Mathlib |  |
+| `Topology.WithGeneratedByTopology` | Mathlib | def | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 71 | `def:test-space-topology` | Mathlib |  |
+| `Topology.WithGeneratedByTopology.continuous_equiv` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 106 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.WithGeneratedByTopology.continuous_from_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 99 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.WithGeneratedByTopology.isClosed_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 94 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.WithGeneratedByTopology.isOpen_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/GeneratedBy.lean`, line 89 | `prop:test-space-topology` | Mathlib |  |
+| `Topology.continuousGeneratedBy_iff` | Mathlib | lemma | `Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean`, line 47 | `prop:generated-continuity` | Mathlib |  |
 | `Topology.instIsLowerProd` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 474 | `prop:lower-topology-product` | Mathlib |  |
 | `Topology.instIsUpperProd` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 493 | `prop:lower-topology-product` | Mathlib |  |
 | `Topology.isConstructible_compl` | Mathlib | lemma | `Mathlib/Topology/Constructible.lean`, line 196 | `prop:constructible-sets` | Mathlib |  |
@@ -15114,7 +16773,7 @@ group.
 | `VectorBundleCore.localTriv_coordChange_eq` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 711 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
 | `VectorBundleCore.vectorBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Basic.lean`, line 748 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
 | `VectorField.leibniz_identity_mlieBracket` | Mathlib | lemma | `Mathlib/Geometry/Manifold/VectorField/LieBracket.lean`, line 1152 | `prop:lie-bracket-vector-fields` | Mathlib |  |
-| `VectorField.lieBracket` | Mathlib | def | `Mathlib/Analysis/Calculus/VectorField.lean`, line 58 | `def:lie-bracket-vector-fields` | Mathlib |  |
+| `VectorField.lieBracket` | Mathlib | def | `Mathlib/Analysis/Calculus/VectorField.lean`, line 58 | `def:lie-bracket-of-differentiable-fields`, `def:lie-bracket-vector-fields` | Mathlib |  |
 | `VectorField.mlieBracket` | Mathlib | def | `Mathlib/Geometry/Manifold/VectorField/LieBracket.lean`, line 69 | `def:lie-bracket-vector-fields` | Mathlib |  |
 | `VectorField.mlieBracket_add_left` | Mathlib | lemma | `Mathlib/Geometry/Manifold/VectorField/LieBracket.lean`, line 544 | `prop:lie-bracket-vector-fields` | Mathlib |  |
 | `VectorField.mlieBracket_const_smul_left` | Mathlib | lemma | `Mathlib/Geometry/Manifold/VectorField/LieBracket.lean`, line 517 | `prop:lie-bracket-vector-fields` | Mathlib |  |
@@ -15637,13 +17296,18 @@ group.
 | `aestronglyMeasurable_iff_aemeasurable_separable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 655 | `thm:strongly-measurable-separable-range` | Mathlib |  |
 | `aestronglyMeasurable_of_tendsto_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 706 | `prop:rules-for-strongly-measurable-maps`, `prop:strongly-measurable-operations` | Mathlib |  |
 | `affineCombination_mem_affineSpan` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 729 | `prop:affine-combinations` | Mathlib |  |
+| `affineCombination_mem_affineSpan_image` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 862 | `prop:criteria-for-affine-independence` | Mathlib |  |
 | `affineIndependent_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 804 | `def:affine-independent` | Mathlib |  |
 | `affineIndependent_iff_eq_of_fintype_affineCombination_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 265 | `prop:affine-combinations` | Mathlib |  |
-| `affineIndependent_iff_linearIndependent_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 135 | `def:euclidean-lines` | Mathlib |  |
+| `affineIndependent_iff_finrank_vectorSpan_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 292 | `prop:affine-independence-and-dimension` | Mathlib |  |
+| `affineIndependent_iff_indicator_eq_of_affineCombination_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 222 | `prop:criteria-for-affine-independence` | Mathlib |  |
+| `affineIndependent_iff_linearIndependent_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 135 | `def:euclidean-lines`, `prop:criteria-for-affine-independence`, `thm:barycentric-coordinates` | Mathlib |  |
 | `affineIndependent_iff_not_collinear` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 622 | `def:euclidean-triangle` | Mathlib |  |
 | `affineSegment` | Mathlib | def | `Mathlib/Analysis/Convex/Between.lean`, line 43 | `def:euclidean-lines` | Mathlib |  |
-| `affineSpan` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 537 | `prop:affine-combinations` | Mathlib |  |
-| `affineSpan_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 711 | `prop:affine-combinations` | Mathlib |  |
+| `affineSpan` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 537 | `prop:affine-combinations`, `prop:affine-span` | Mathlib |  |
+| `affineSpan_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 711 | `prop:affine-combinations`, `prop:affine-span` | Mathlib |  |
+| `affineSpan_mono` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 1162 | `prop:affine-span` | Mathlib |  |
+| `affineSpan_singleton_union_vadd_eq_top_of_span_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 343 | `thm:barycentric-coordinates` | Mathlib |  |
 | `aleph0_le_rank_of_isEmpty_oreSet` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 271 | `prop:non-ore` | Mathlib |  |
 | `alexDiscEquivPreord` | Mathlib | def | `Mathlib/Topology/Order/Category/AlexDisc.lean`, line 82 | `thm:alexandrov-preorders` | Mathlib |  |
 | `alexandrovDiscrete_coinduced` | Mathlib | lemma | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 199 | `prop:alexandrov-constructions` | Mathlib |  |
@@ -15875,6 +17539,7 @@ group.
 | `codiscrete_eq_cofinite` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 549 | `prop:codiscrete-sets` | Mathlib |  |
 | `coinduced_compose` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 515 | `prop:final-topologies` | Mathlib |  |
 | `coinduced_le_iff_le_induced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 441 | `prop:final-topologies` | Mathlib |  |
+| `collinear_iff_not_affineIndependent` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 629 | `prop:affine-independence-and-dimension` | Mathlib |  |
 | `commProb_def'` | Mathlib | theorem | `Mathlib/GroupTheory/CommutingProbability.lean`, line 105 | `thm:commuting-pairs` | Mathlib |  |
 | `commRing_strongRankCondition` | Mathlib | instance | `Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean`, line 39 | `thm:commutative-rings-orzech-property` | Mathlib |  |
 | `commutator_alternatingGroup_eq_top` | Mathlib | theorem | `Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean`, line 279 | `cor:symmetric-group-solvable`, `prop:alternating-generators` | Mathlib |  |
@@ -16132,6 +17797,7 @@ group.
 | `dimH_image_le_of_locally_lipschitzOn` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffDimension.lean`, line 359 | `prop:hausdorff-dimension` | Mathlib |  |
 | `dimH_mono` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffDimension.lean`, line 168 | `prop:hausdorff-dimension` | Mathlib |  |
 | `dimH_of_hausdorffMeasure_ne_zero_ne_top` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffDimension.lean`, line 146 | `prop:hausdorff-dimension` | Mathlib |  |
+| `direction_affineSpan` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 558 | `prop:affine-span` | Mathlib |  |
 | `discreteTopology_bot` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 313 | `prop:lattice-of-topologies` | Mathlib |  |
 | `discreteTopology_iff_isOpen_singleton` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 370 | `prop:discrete-indiscrete` | Mathlib |  |
 | `discreteTopology_iff_isOpen_singleton_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 123 | `prop:translations` | Mathlib |  |
@@ -16150,6 +17816,7 @@ group.
 | `dist_birkhoffSum_birkhoffSum_le` | Mathlib | theorem | `Mathlib/Dynamics/BirkhoffSum/NormedSpace.lean`, line 55 | `prop:birkhoff-averages-in-normed-spaces` | Mathlib |  |
 | `dist_dist_dist_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1241 | `prop:distance-function` | Mathlib |  |
 | `dist_eq_norm_vsub` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddTorsor.lean`, line 79 | `prop:euclidean-distance` | Mathlib |  |
+| `dist_le_of_approx_trajectories_ODE_of_mem` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 162 | `prop:comparison-with-integral-curves` | Mathlib |  |
 | `dist_le_range_sum_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Basic.lean`, line 46 | `prop:distance-function` | Mathlib |  |
 | `dist_le_tsum_dist_of_tendsto` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Real.lean`, line 53 | `prop:cauchy-sequences` | Mathlib |  |
 | `dist_left_midpoint` | Mathlib | theorem | `Mathlib/Analysis/Normed/Affine/AddTorsor.lean`, line 205 | `prop:betweenness` | Mathlib |  |
@@ -16228,7 +17895,9 @@ group.
 | `eventually_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 187 | `prop:baire-comeagre` | Mathlib |  |
 | `eventually_residual_irrational` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 55 | `prop:irrational-numbers-gdelta` | Mathlib |  |
 | `eventually_uniformity_iterate_comp_subset` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 91 | `prop:entourage-bases` | Mathlib |  |
+| `existsUnique_isIdempotentElem_eq_of_ker_isNilpotent` | Mathlib | theorem | `Mathlib/RingTheory/Idempotents.lean`, line 375 | `cor:lifting-of-idempotents` | Mathlib |  |
 | `exists_Ioo_extr_on_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/Rolle.lean`, line 42 | `prop:extreme-values-order` | Mathlib |  |
+| `exists_affineIndependent` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 931 | `prop:affine-independence-and-dimension` | Mathlib |  |
 | `exists_bounded_mem_Icc_of_closed_of_le` | Mathlib | theorem | `Mathlib/Topology/UrysohnsBounded.lean`, line 50 | `thm:urysohn-lemma` | Mathlib |  |
 | `exists_clopen_of_closed_subset_open` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 187 | `thm:clopen-partitions` | Mathlib |  |
 | `exists_clopen_partition_of_clopen_cover` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 202 | `thm:clopen-partitions` | Mathlib |  |
@@ -16320,6 +17989,7 @@ group.
 | `exists_seq_covby_of_forall_covby_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 64 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_seq_forall_proj_of_forall_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 108 | `cor:koenig-inverse-sequences` | Mathlib |  |
 | `exists_set_linearIndependent_of_isDomain` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Localization.lean`, line 154 | `thm:rank-and-localisation` | Mathlib |  |
+| `exists_subset_affineIndependent_affineSpan_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 897 | `prop:affine-independence-and-dimension` | Mathlib |  |
 | `exists_subset_iUnion_closed_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 235 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_subset_iUnion_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 217 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_subset_iUnion_closure_subset_t2space` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 340 | `thm:shrinking-locally-compact` | Mathlib |  |
@@ -16378,6 +18048,8 @@ group.
 | `finrank_euclideanSpace_fin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 228 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `finrank_le_of_span_eq_top` | Mathlib | lemma | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 504 | `prop:spanning-families-of-rank-many-elements` | Mathlib |  |
 | `finrank_quotient_span_eq_natDegree_norm` | Mathlib | theorem | `Mathlib/LinearAlgebra/FreeModule/Norm.lean`, line 60 | `prop:ideals-of-finite-free-algebras` | Mathlib |  |
+| `finrank_vectorSpan_le_iff_not_affineIndependent` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 325 | `prop:affine-independence-and-dimension` | Mathlib |  |
+| `finrank_vectorSpan_range_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean`, line 277 | `prop:affine-independence-and-dimension` | Mathlib |  |
 | `fixedPoints.completeLattice` | Mathlib | instance | `Mathlib/Order/FixedPoints.lean`, line 256 | `thm:knaster-tarski` | Mathlib |  |
 | `fixedPoints.gfp_eq_sInf_iterate` | Mathlib | theorem | `Mathlib/Order/FixedPoints.lean`, line 285 | `cor:greatest-fixed-point-iterates` | Mathlib |  |
 | `fixedPoints.lfp_eq_sSup_iterate` | Mathlib | theorem | `Mathlib/Order/FixedPoints.lean`, line 275 | `thm:kleene-fixed-point` | Mathlib |  |
@@ -16543,6 +18215,7 @@ group.
 | `himp_triangle` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 339 | `prop:implication-rules` | Mathlib |  |
 | `holderWith_one` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Holder.lean`, line 81 | `prop:holder-maps` | Mathlib |  |
 | `holley` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 352 | `thm:holley` | Mathlib |  |
+| `homotopic` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 36 | `def:homotopy-category-of-complexes` | Mathlib |  |
 | `homotopic_of_indiscrete` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Contractible.lean`, line 98 | `prop:null-homotopic-maps` | Mathlib |  |
 | `homotopyEquivalences_le_quasiIso` | Mathlib | lemma | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 356 | `prop:chain-homotopy` | Mathlib |  |
 | `homotopyGroupEquivFundamentalGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 453 | `prop:homotopy-classes-loop-spaces`, `thm:homotopy-group-structure` | Mathlib |  |
@@ -16552,6 +18225,7 @@ group.
 | `iSupIndep.subtype_ne_bot_le_rank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Finite.lean`, line 258 | `prop:rank-of-submodules-and-quotients` | Mathlib |  |
 | `iSup_eq_essSup` | Mathlib | lemma | `Mathlib/MeasureTheory/Function/EssSup.lean`, line 332 | `prop:essential-supremum-rules` | Mathlib |  |
 | `image_closure_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 638 | `thm:compact-to-hausdorff` | Mathlib |  |
+| `image_le_kernel` | Mathlib | theorem | `Mathlib/Algebra/Homology/ImageToKernel.lean`, line 38 | `prop:special-subobjects` | Mathlib |  |
 | `image_norm_le_of_norm_deriv_right_le_deriv_boundary'` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 280 | `thm:mean-value-inequality` | Mathlib |  |
 | `image_subset_closure_compl_image_compl_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 182 | `lem:irreducible-open-image` | Mathlib |  |
 | `induced_compose` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 502 | `prop:initial-topologies` | Mathlib |  |
@@ -17067,6 +18741,11 @@ group.
 | `lipschitzWith_iff_dist_le_mul` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 44 | `def:lipschitz-map` | Mathlib |  |
 | `lipschitzWith_thickenedIndicator` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 257 | `prop:thickened-indicator` | Mathlib |  |
 | `littleWedderburn` | Mathlib | instance | `Mathlib/RingTheory/LittleWedderburn.lean`, line 168 | `thm:wedderburn-little` | Mathlib |  |
+| `localCohomology` | Mathlib | def | `Mathlib/Algebra/Homology/LocalCohomology.lean`, line 175 | `def:local-cohomology` | Mathlib |  |
+| `localCohomology.isoOfFinal` | Mathlib | abbrev | `Mathlib/Algebra/Homology/LocalCohomology.lean`, line 128 | `thm:local-cohomology-and-radicals` | Mathlib |  |
+| `localCohomology.isoOfSameRadical` | Mathlib | def | `Mathlib/Algebra/Homology/LocalCohomology.lean`, line 264 | `thm:local-cohomology-and-radicals` | Mathlib |  |
+| `localCohomology.isoSelfLERadical` | Mathlib | def | `Mathlib/Algebra/Homology/LocalCohomology.lean`, line 230 | `thm:local-cohomology-and-radicals` | Mathlib |  |
+| `localCohomology.ofSelfLERadical` | Mathlib | def | `Mathlib/Algebra/Homology/LocalCohomology.lean`, line 180 | `thm:local-cohomology-and-radicals` | Mathlib |  |
 | `locallyCompact_of_proper` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 98 | `prop:proper-metric-spaces` | Mathlib |  |
 | `locallyConnectedSpace_iff_connectedComponentIn_open` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 85 | `prop:locally-connected-criteria` | Mathlib |  |
 | `locallyConnectedSpace_iff_connected_basis` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 112 | `def:locally-connected-space` | Mathlib |  |
@@ -17179,6 +18858,7 @@ group.
 | `measurePreserving_quotientGroup_mk_of_QuotientMeasureEqMeasurePreimage` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Quotient.lean`, line 75 | `thm:invariant-measure-on-quotient-by-discrete-subgroup` | Mathlib |  |
 | `mellinInv_mellin_eq` | Mathlib | theorem | `Mathlib/Analysis/MellinInversion.lean`, line 93 | `thm:laplace-inversion` | Mathlib |  |
 | `memHolder_zero` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 130 | `prop:holder-seminorm` | Mathlib |  |
+| `mem_affineSpan_iff_eq_affineCombination` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 886 | `prop:affine-combinations-and-affine-maps` | Mathlib |  |
 | `mem_algebraicClosure_iff` | Mathlib | theorem | `Mathlib/FieldTheory/AlgebraicClosure.lean`, line 53 | `def:relative-algebraic-closure` | Mathlib |  |
 | `mem_closure_iff` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 370 | `prop:closure` | Mathlib |  |
 | `mem_closure_iff_clusterPt` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 260 | `prop:closure-filters` | Mathlib |  |
@@ -17212,6 +18892,7 @@ group.
 | `mem_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 177 | `prop:baire-comeagre` | Mathlib |  |
 | `mem_residual_iff` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 191 | `prop:comeagre` | Mathlib |  |
 | `mem_span_of_iInf_ker_le_ker` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 401 | `lem:span-functionals` | Mathlib |  |
+| `mem_vectorSpan_iff_eq_weightedVSub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Combination.lean`, line 765 | `prop:affine-combinations-and-affine-maps` | Mathlib |  |
 | `memℓp_gen_iff` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 91 | `def:lp-sum` | Mathlib |  |
 | `memℓp_infty_iff` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 86 | `def:lp-sum` | Mathlib |  |
 | `memℓp_zero_iff` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 80 | `def:lp-sum` | Mathlib |  |
@@ -17228,7 +18909,14 @@ group.
 | `mfderiv_id` | Mathlib | theorem | `Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean`, line 147 | `thm:chain-rule-manifolds` | Mathlib |  |
 | `mfderiv_prod_eq_add_apply` | Mathlib | theorem | `Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean`, line 619 | `prop:tangent-space-identifications` | Mathlib |  |
 | `mfderiv_snd` | Mathlib | theorem | `Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean`, line 364 | `prop:tangent-space-identifications` | Mathlib |  |
-| `midpoint` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 48 | `def:euclidean-lines` | Mathlib |  |
+| `midpoint` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 48 | `def:euclidean-lines`, `def:midpoint-and-centroid` | Mathlib |  |
+| `midpoint_eq_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 94 | `prop:properties-of-centroids` | Mathlib |  |
+| `midpoint_eq_midpoint_iff_vsub_eq_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 178 | `prop:properties-of-centroids` | Mathlib |  |
+| `midpoint_midpoint_midpoint_comm` | Mathlib | lemma | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 233 | `thm:midpoints-of-the-sides-of-a-quadrilateral` | Mathlib |  |
+| `midpoint_midpoint_midpoint_rotate` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 243 | `thm:midpoints-of-the-sides-of-a-quadrilateral` | Mathlib |  |
+| `midpoint_vsub_midpoint` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 86 | `prop:properties-of-centroids` | Mathlib |  |
+| `midpoint_vsub_midpoint_same_left` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 223 | `thm:midpoints-of-the-sides-of-a-quadrilateral` | Mathlib |  |
+| `midpoint_vsub_midpoint_same_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 227 | `thm:midpoints-of-the-sides-of-a-quadrilateral` | Mathlib |  |
 | `minimalPrimes` | Mathlib | abbrev | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 61 | `def:minimal-prime-ideal` | Mathlib |  |
 | `minimalPrimes.finite_of_isNoetherianRing` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.lean`, line 44 | `thm:finitely-many-minimal-primes` | Mathlib |  |
 | `minimal_nonempty_closed_eq_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 163 | `prop:t0-spaces` | Mathlib |  |
@@ -17457,6 +19145,9 @@ group.
 | `quadraticChar_sum_zero` | Mathlib | theorem | `Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean`, line 239 | `prop:legendre-symbol-properties`, `thm:paley-construction-of-hadamard-matrices` | Mathlib |  |
 | `quarter_mem_cantorSet` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 80 | `prop:cantor-set-basic` | Mathlib |  |
 | `quasiIsoAt_iff_isIso_homologyMap` | Mathlib | lemma | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 68 | `def:chain-map` | Mathlib |  |
+| `quasiIso_comp` | Mathlib | instance | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 160 | `prop:cohomology-functors` | Mathlib |  |
+| `quasiIso_of_comp_left` | Mathlib | lemma | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 189 | `prop:cohomology-functors` | Mathlib |  |
+| `quasiIso_of_comp_right` | Mathlib | lemma | `Mathlib/Algebra/Homology/QuasiIso.lean`, line 220 | `prop:cohomology-functors` | Mathlib |  |
 | `quasispectrum` | Mathlib | def | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 255 | `def:quasi-spectrum` | Mathlib |  |
 | `quasispectrum.isCompact` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 181 | `thm:quasi-spectrum-compact` | Mathlib |  |
 | `quasispectrum.mul_comm` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 466 | `prop:quasi-spectrum-rules` | Mathlib |  |
@@ -17537,7 +19228,8 @@ group.
 | `roth_3ap_theorem` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 133 | `thm:roth-groups` | Mathlib |  |
 | `roth_3ap_theorem_nat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 158 | `thm:roth` | Mathlib |  |
 | `sInfHom.continuous` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 505 | `prop:upper-topology-suprema` | Mathlib |  |
-| `sSetTopAdj` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 73 | `prop:singular-simplicial-set` | Mathlib |  |
+| `sSetTopAdj` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 73 | `prop:singular-simplicial-set`, `thm:realisation-singular-adjunction` | Mathlib |  |
+| `sSetTopAdj_unit_app_app_down` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 91 | `thm:realisation-singular-adjunction` | Mathlib |  |
 | `sSupHom.continuous` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 524 | `prop:upper-topology-suprema` | Mathlib |  |
 | `sUnion_irreducibleComponents` | Mathlib | theorem | `Mathlib/Topology/Irreducible.lean`, line 348 | `thm:irreducible-components` | Mathlib |  |
 | `sameRay_neg_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Ray.lean`, line 383 | `prop:vectors-on-the-same-ray` | Mathlib |  |
@@ -17902,6 +19594,7 @@ group.
 | `variationOnFromTo.leftLim_eq` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean`, line 232 | `thm:limits-of-functions-of-bounded-variation` | Mathlib |  |
 | `variationOnFromTo.monotoneOn` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean`, line 140 | `prop:rules-for-the-variation-of-functions` | Mathlib |  |
 | `variationOnFromTo.rightLim_eq` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/VariationOnFromTo.lean`, line 248 | `thm:limits-of-functions-of-bounded-variation` | Mathlib |  |
+| `vectorSpan_eq_span_vsub_set_right` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean`, line 234 | `prop:affine-span` | Mathlib |  |
 | `volume_regionBetween_eq_lintegral` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 527 | `thm:layer-cake` | Mathlib |  |
 | `wellFounded_iff_isEmpty_descending_chain` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 51 | `prop:accessible-points` | Mathlib |  |
 | `withSeminorms_iff_mem_nhds_isVonNBounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 722 | `thm:kolmogorov-normability` | Mathlib |  |
@@ -17959,6 +19652,7 @@ group.
 | `AddCircle.homeomorphOfLift` | Tau Ceti | def | `TauCeti/Topology/Instances/AddCircle/Lift.lean`, line 219 | `prop:maps-induced-on-the-circle` | Tau Ceti |  |
 | `AddCircle.isAddTorsion_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 694 | `ex:torsion-submodules` | Tau Ceti |  |
 | `AddCircle.isExpansiveFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Flow.lean`, line 106 | `ex:rotation-flow-is-expansive` | Tau Ceti |  |
+| `AddCircle.mfderiv_generalLinearGroup_smul_apply` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/AddCircle/Torus.lean`, line 305 | `thm:hyperbolic-toral-automorphisms-are-anosov` | Tau Ceti |  |
 | `AddCircle.natCard_torsionBy` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 433 | `prop:properties-of-the-doubling-map` | Tau Ceti |  |
 | `AddCircle.nat_card_fixedPoints_generalLinearGroup_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/TorusAutomorphism.lean`, line 217 | `thm:number-of-periodic-points-of-toral-endomorphisms` | Tau Ceti |  |
 | `AddCircle.ncard_range_nsmul_coe_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 497 | `thm:orbits-of-rational-rotations` | Tau Ceti |  |
@@ -17974,6 +19668,18 @@ group.
 | `AddValuation.norm_eq_rpow_neg_ofNorm_of_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 346 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.ofNorm` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 195 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.ofNorm_of_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 341 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
+| `AffineBasis.coord_apply_of_forall_apply_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Basis.lean`, line 53 | `thm:barycentric-coordinates` | Tau Ceti |  |
+| `AffineBasis.det_toMatrix_update` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Matrix.lean`, line 62 | `thm:matrices-of-barycentric-coordinates` | Tau Ceti |  |
+| `AffineBasis.exists_affineEquiv_apply_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Basis.lean`, line 62 | `thm:barycentric-coordinates` | Tau Ceti |  |
+| `AffineBasis.mem_affineSpan_image_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Basis.lean`, line 92 | `prop:criteria-for-affine-independence` | Tau Ceti |  |
+| `AffineBasis.toMatrix_update` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Matrix.lean`, line 48 | `thm:matrices-of-barycentric-coordinates` | Tau Ceti |  |
+| `AffineEquiv.constVAddHom_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 199 | `thm:affine-group` | Tau Ceti |  |
+| `AffineEquiv.ker_linearHom` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 208 | `thm:affine-group` | Tau Ceti |  |
+| `AffineEquiv.linearHom_surjective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 253 | `thm:affine-group` | Tau Ceti |  |
+| `AffineEquiv.mul_constVAdd_mul_inv` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 263 | `thm:affine-group` | Tau Ceti |  |
+| `AffineIndependent.exists_continuousAffineMap_eqOn` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Affine/Interpolation.lean`, line 40 | `thm:barycentric-coordinates` | Tau Ceti |  |
+| `AffineIndependent.mem_intrinsicInterior_convexHull_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/OpenSimplex.lean`, line 84 | `prop:closed-and-open-simplices` | Tau Ceti |  |
+| `AffineSubspace.subsingleton_inter_of_disjoint_direction` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Transverse.lean`, line 65 | `thm:two-affine-subspaces` | Tau Ceti |  |
 | `AlgEquiv.abs_apply_of_real` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/RealField.lean`, line 46 | `thm:multiplicative-norms` | Tau Ceti |  |
 | `AlgEquiv.norm_apply_of_complex` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/RealField.lean`, line 53 | `thm:multiplicative-norms` | Tau Ceti |  |
 | `AlgEquiv.sum_sq_eq_card_of_pi_matrix` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Wedderburn.lean`, line 64 | `cor:group-algebra-closed` | Tau Ceti |  |
@@ -18025,6 +19731,7 @@ group.
 | `BesselPotentialSpace.toCkHolderSpace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean`, line 128 | `thm:bessel-potential-embedding` | Tau Ceti |  |
 | `BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 216 | `thm:bessel-potential-duality` | Tau Ceti |  |
 | `BesselPotentialSpace.toDistr_smulLeftCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean`, line 386 | `prop:bessel-potential-operations` | Tau Ceti |  |
+| `Bool.minimalPeriod_not` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Bool.lean`, line 22 | `ex:preperiodic-points` | Tau Ceti |  |
 | `Bornology.IsBounded.hasBoundedSublevelsOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 45 | `ex:coercive` | Tau Ceti |  |
 | `BoundedContinuousFunction.not_separableSpace_of_infinite` | Tau Ceti | theorem | `TauCeti/Topology/ContinuousMap/Bounded/Nonseparable.lean`, line 35 | `prop:separability-classical`, `thm:dual-separable` | Tau Ceti |  |
 | `Bundle.ContMDiffRiemannianMetric.descend` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Pullback/Descent.lean`, line 97 | `prop:riemannian-covering-metric` | Tau Ceti |  |
@@ -18041,6 +19748,7 @@ group.
 | `Bundle.ContMDiffRiemannianMetric.rescale` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorBundle/Riemannian/Conformal.lean`, line 89 | `def:riemannian-metric-open-set` | Tau Ceti |  |
 | `Bundle.ContMDiffRiemannianMetric.rescale_inner` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/Riemannian/Conformal.lean`, line 113 | `def:riemannian-metric-open-set` | Tau Ceti |  |
 | `Bundle.ContMDiffRiemannianMetric.scalarCurvature_rescale_of_finrank_eq_two` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Conformal/Basic.lean`, line 534 | `prop:conformal-change-surface` | Tau Ceti |  |
+| `Bundle.RiemannianMetric.exists_sqrt_inner_le_mul_norm_and_norm_le_mul_sqrt_inner` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Riemannian/Comparison.lean`, line 275 | `cor:hyperbolic-sets-and-the-metric` | Tau Ceti |  |
 | `CFC.continuousOn_rpow_prod` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog.lean`, line 107 | `thm:powers-rules` | Tau Ceti |  |
 | `CFC.log_mul_of_commute` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog.lean`, line 86 | `prop:logarithm-rules` | Tau Ceti |  |
 | `CFC.rpow_eq_exp_smul_log` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog.lean`, line 63 | `prop:logarithm-rules` | Tau Ceti |  |
@@ -18085,12 +19793,85 @@ group.
 | `Cardinal.partitionRel_succ_one` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean`, line 75 | `prop:partition-relation-pigeonhole` | Tau Ceti |  |
 | `Cardinal.partitionRel_zero` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 237 | `prop:partition-relation-basic` | Tau Ceti |  |
 | `CartanMatrix.A_det` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Cartan/Classical.lean`, line 135 | `ex:gershgorin-discs` | Tau Ceti |  |
+| `CategoryTheory.Abelian.Ext.exists_epi_mk₀_comp_eq_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Efface.lean`, line 34 | `thm:higher-extensions` | Tau Ceti |  |
+| `CategoryTheory.Abelian.Ext.exists_mono_comp_mk₀_eq_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Efface.lean`, line 60 | `thm:higher-extensions` | Tau Ceti |  |
+| `CategoryTheory.Abelian.Ext.induction_of_enoughInjectives` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Basic.lean`, line 234 | `thm:higher-extensions` | Tau Ceti |  |
+| `CategoryTheory.Abelian.Ext.induction_of_enoughProjectives` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Basic.lean`, line 252 | `thm:higher-extensions` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.EIsoImage` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralObject/Image.lean`, line 164 | `def:terms-of-a-spectral-object`, `prop:terms-of-a-spectral-object` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.HasConvergenceBounds.of_isZero` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralObject/ConvergenceBounds.lean`, line 124 | `thm:convergence-of-the-spectral-sequence-of-a-spectral-object` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.filteredAbutment` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralObject/FilteredAbutment.lean`, line 46 | `thm:convergence-of-the-spectral-sequence-of-a-spectral-object` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequenceMap` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralObject/SpectralSequenceMap.lean`, line 239 | `thm:spectral-sequence-of-a-spectral-object` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequenceMap_comp` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralObject/SpectralSequenceMap.lean`, line 279 | `thm:spectral-sequence-of-a-spectral-object` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.spectralSequenceMap_id` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralObject/SpectralSequenceMap.lean`, line 274 | `thm:spectral-sequence-of-a-spectral-object` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.strongConvergenceOfHasConvergenceBounds` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralObject/StrongConvergence.lean`, line 193 | `thm:convergence-of-the-spectral-sequence-of-a-spectral-object` | Tau Ceti |  |
+| `CategoryTheory.Abelian.SpectralObject.weaklyConvergingSpectralSequenceMap` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralObject/ConvergingSpectralSequence.lean`, line 78 | `thm:convergence-of-the-spectral-sequence-of-a-spectral-object` | Tau Ceti |  |
 | `CategoryTheory.Adjunction.fullyFaithfulKleisliComparison` | Tau Ceti | def | `TauCeti/CategoryTheory/Monad/KleisliComparison.lean`, line 93 | `prop:comparison-functor` | Tau Ceti |  |
 | `CategoryTheory.Adjunction.kleisliComparison` | Tau Ceti | def | `TauCeti/CategoryTheory/Monad/KleisliComparison.lean`, line 47 | `prop:comparison-functor` | Tau Ceti |  |
 | `CategoryTheory.Adjunction.kleisliComparison_comp_right` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Monad/KleisliComparison.lean`, line 82 | `prop:comparison-functor` | Tau Ceti |  |
 | `CategoryTheory.Adjunction.toKleisli_comp_kleisliComparison` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Monad/KleisliComparison.lean`, line 69 | `prop:comparison-functor` | Tau Ceti |  |
+| `CategoryTheory.Equivalence.mapDerivedCategory` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/Equivalence.lean`, line 34 | `thm:exact-functors-and-derived-categories` | Tau Ceti |  |
 | `CategoryTheory.Functor.additive_of_isRightAdjoint` | Tau Ceti | instance | `TauCeti/CategoryTheory/Adjunction/Additive.lean`, line 41 | `cor:adjoints-abelian` | Tau Ceti |  |
+| `CategoryTheory.Functor.isIso_rightDerivedFunctorPlusUnit_app` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Plus/Basic.lean`, line 94 | `thm:acyclic-objects-and-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.isZero_rightDerived_succ` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Abelian/RightDerived.lean`, line 136 | `thm:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.mapDerivedCategoryCompHomologyFunctorIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/ExactFunctor.lean`, line 39 | `thm:exact-functors-and-derived-categories` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedCompSpectralObjectAbutmentIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/SpectralSequenceAbutment.lean`, line 64 | `thm:grothendieck-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedCompSpectralSequence` | Tau Ceti | abbrev | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/SpectralSequence.lean`, line 90 | `thm:grothendieck-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedCompSpectralSequenceSecondPageXIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/SpectralSequence.lean`, line 106 | `thm:grothendieck-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedCompSpectralSequenceStrongConvergence` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/SpectralSequence.lean`, line 96 | `thm:grothendieck-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctor` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 68 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorCompIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/Basic.lean`, line 87 | `thm:derived-functors-of-composites` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorCompIsoOfAdjunction` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/Basic.lean`, line 124 | `thm:derived-functors-of-composites` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorHomologyIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Homology.lean`, line 184 | `def:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorIsoMapDerivedCategory` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 200 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorObjIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 166 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorObjIso_hom_naturality` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 176 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorPlusHomologyIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Plus/Homology.lean`, line 125 | `def:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedFunctorUnith` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean`, line 80 | `thm:existence-of-right-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedObjIsoOfResolution` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean`, line 293 | `thm:acyclic-objects-and-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedObjIsoOfResolution_hom_naturality` | Tau Ceti | lemma | `TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean`, line 329 | `thm:acyclic-objects-and-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerived_exact₁` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 152 | `thm:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerived_exact₂` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 183 | `thm:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerived_exact₃` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 140 | `thm:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedδ` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 95 | `thm:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.Functor.rightDerivedδ_naturality` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean`, line 166 | `thm:higher-derived-functors` | Tau Ceti |  |
+| `CategoryTheory.InjectiveResolution.homologyLinearCoyonedaEquiv` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/Injective/Ext.lean`, line 117 | `thm:ext-by-resolutions` | Tau Ceti |  |
+| `CategoryTheory.NatTrans.mapDerivedCategory_comp` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/Functoriality.lean`, line 63 | `thm:exact-functors-and-derived-categories` | Tau Ceti |  |
+| `CategoryTheory.ProjectiveResolution.homologyLinearYonedaEquiv` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/Projective/Ext.lean`, line 120 | `thm:ext-by-resolutions` | Tau Ceti |  |
+| `CategoryTheory.ProjectiveResolution.totalToLeftDerivedIso` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/LeftDerived/Balance.lean`, line 59 | `thm:balance-of-tor` | Tau Ceti |  |
 | `CategoryTheory.Sheaf.isStableUnderBaseChange_epimorphisms_types` | Tau Ceti | instance | `TauCeti/CategoryTheory/Sites/EpiMono.lean`, line 136 | `prop:topos-properties` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.exists_hom_iff_extClass_comp_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Realization.lean`, line 62 | `prop:classes-of-extensions` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.extClass_baerSum` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 138 | `prop:classes-of-extensions` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.extClass_postcomp_bijective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Basic.lean`, line 483 | `cor:dimension-shifting` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.extClass_pull` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 95 | `prop:classes-of-extensions` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.extClass_push` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 105 | `cor:dimension-shifting`, `prop:classes-of-extensions` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.quasiIso_f_iff` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/HomologySequenceLemmas.lean`, line 252 | `thm:two-out-of-three-for-complexes` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.quasiIso_g_iff` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/HomologySequenceLemmas.lean`, line 282 | `thm:two-out-of-three-for-complexes` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.singleδ_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 52 | `prop:classes-of-extensions`, `thm:triangle-of-a-short-exact-sequence` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.ShortExact.tor_exact` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Preadditive/ModCat/Tor/LongExact.lean`, line 202 | `thm:balance-of-tor` | Tau Ceti |  |
+| `CategoryTheory.ShortComplex.baerSum` | Tau Ceti | def | `TauCeti/Algebra/Homology/Ext/BaerSum.lean`, line 69 | `def:class-of-an-extension` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.fiveTerm_exact` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/FirstQuadrant.lean`, line 502 | `thm:exact-sequence-of-low-degree` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.fromAbutmentOfFirstQuadrant` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/FirstQuadrant.lean`, line 391 | `thm:exact-sequence-of-low-degree` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.step_zero_eq_top_of_firstQuadrant` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralSequence/FirstQuadrant.lean`, line 146 | `thm:exact-sequence-of-low-degree` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.toAbutmentOfFirstQuadrant` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/FirstQuadrant.lean`, line 325 | `thm:exact-sequence-of-low-degree` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.twoColumnsX₁Iso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/TwoColumns.lean`, line 103 | `prop:two-columns-and-two-rows` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.twoColumnsX₃Iso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/TwoColumns.lean`, line 129 | `prop:two-columns-and-two-rows` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.twoRows_exact` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/TwoRows.lean`, line 280 | `prop:two-columns-and-two-rows` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Convergence.twoRows_exact_splice` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/TwoRows.lean`, line 300 | `prop:two-columns-and-two-rows` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.Hom.isIso_hom_f_of_le` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralSequence/Comparison.lean`, line 116 | `prop:morphisms-of-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.StabilisesAt` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Tower.lean`, line 413 | `def:convergent-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.StrongConvergence` | Tau Ceti | structure | `TauCeti/Algebra/Homology/SpectralSequence/Convergence/Basic.lean`, line 61 | `def:convergent-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.WeakConvergence` | Tau Ceti | structure | `TauCeti/Algebra/Homology/SpectralSequence/Convergence/Basic.lean`, line 38 | `def:convergent-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.WeakConvergence.prop_abutment_of_finite` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/FiniteConvergence.lean`, line 44 | `thm:comparison-of-convergent-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.WeakConvergence.prop_abutment_of_stabilisesAt` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/FiniteConvergence.lean`, line 69 | `thm:comparison-of-convergent-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.WeakConvergence.toStrongConvergence` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/FiniteConvergence.lean`, line 30 | `def:convergent-spectral-sequence` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.isZero_page_X_of_le` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralSequence/Degeneration.lean`, line 89 | `prop:morphisms-of-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.pagePresentation` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Tower.lean`, line 110 | `prop:morphisms-of-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.pageXIsoOfStabilises` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Tower.lean`, line 570 | `prop:morphisms-of-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.page_d_eq_zero_of_le` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralSequence/Degeneration.lean`, line 115 | `prop:morphisms-of-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.prop_page_X_of_le` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralSequence/SerreClass.lean`, line 80 | `thm:comparison-of-convergent-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.stabilisesAt_of_firstQuadrant` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralSequence/Bounded.lean`, line 108 | `prop:morphisms-of-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.SpectralSequence.stabilisesAt_of_forall_isZero` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/SpectralSequence/Degeneration.lean`, line 203 | `prop:morphisms-of-spectral-sequences` | Tau Ceti |  |
+| `CategoryTheory.rightDerivedLinearCoyonedaIsoExt` | Tau Ceti | def | `TauCeti/CategoryTheory/Abelian/Injective/Ext.lean`, line 192 | `thm:ext-by-resolutions` | Tau Ceti |  |
 | `ChainComplex.projective_cycles_of_projective_homology` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Split.lean`, line 452 | `cor:acyclic-projective-contractible` | Tau Ceti |  |
 | `ChartedSpace.sigma` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Sigma.lean`, line 57 | `prop:smooth-manifold-constructions` | Tau Ceti |  |
 | `Circle.homeomorphDegree` | Tau Ceti | def | `TauCeti/Topology/Circle/Lift.lean`, line 126 | `def:orientation-preserving-circle-homeomorphism` | Tau Ceti |  |
@@ -18182,7 +19963,33 @@ group.
 | `CliffordAlgebra.ι_injective_of_free` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Basic.lean`, line 268 | `prop:clifford-exterior-isomorphism` | Tau Ceti |  |
 | `CliffordAlgebra.ι_lipschitzVectorAction_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Lipschitz/Action.lean`, line 237 | `prop:action-of-the-lipschitz-group` | Tau Ceti |  |
 | `CliffordAlgebra.ι_vectorNormalizerAction_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/VectorNormalizer/Action.lean`, line 87 | `prop:action-of-the-lipschitz-group` | Tau Ceti |  |
+| `CochainComplex.Bounded` | Tau Ceti | abbrev | `TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean`, line 130 | `def:bounded-complexes` | Tau Ceti |  |
+| `CochainComplex.IsKInjective.exists_homotopyEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 87 | `thm:morphisms-to-k-injective-complexes` | Tau Ceti |  |
+| `CochainComplex.IsKInjective.nonempty_homotopy_of_comp` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 75 | `thm:morphisms-to-k-injective-complexes` | Tau Ceti |  |
+| `CochainComplex.bounded` | Tau Ceti | def | `TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean`, line 86 | `def:bounded-complexes` | Tau Ceti |  |
+| `CochainComplex.decreasingFiltrationSpectralSequence` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Indexing.lean`, line 128 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
+| `CochainComplex.decreasingFiltrationSpectralSequenceFirstPageXIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Indexing.lean`, line 161 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
+| `CochainComplex.decreasingFiltrationSpectralSequenceMap` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Indexing.lean`, line 251 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
+| `CochainComplex.decreasingFiltrationSpectralSequencePageXIsoGradedOfFinite` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Indexing.lean`, line 222 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
+| `CochainComplex.decreasingFiltrationSpectralSequence_first_page_d_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Indexing.lean`, line 186 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
+| `CochainComplex.decreasingFiltrationStrongConvergenceOfBoundedAbove` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Indexing/Convergence.lean`, line 147 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
+| `CochainComplex.extAddEquivHomologyOfResolution` | Tau Ceti | def | `TauCeti/Algebra/Homology/Ext/AcyclicResolution.lean`, line 472 | `thm:ext-by-resolutions` | Tau Ceti |  |
+| `CochainComplex.extAddEquivHomologyOfResolution_naturality` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/AcyclicResolution.lean`, line 505 | `thm:ext-by-resolutions` | Tau Ceti |  |
+| `CochainComplex.filtrationAbutmentIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Convergence.lean`, line 56 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
+| `CochainComplex.hasLiftingProperty_of_forall_eq_δ` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/ModelCategory/Injective.lean`, line 67 | `thm:lifting-properties-of-morphisms-of-complexes` | Tau Ceti |  |
+| `CochainComplex.hasLiftingProperty_of_quasiIso` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/ModelCategory/Injective.lean`, line 86 | `thm:lifting-properties-of-morphisms-of-complexes` | Tau Ceti |  |
+| `CochainComplex.homologyKunnethShortComplexSplitting` | Tau Ceti | def | `TauCeti/Algebra/Homology/Monoidal/Homology/Kunneth/Sequence/Cochain.lean`, line 330 | `thm:kunneth-formula` | Tau Ceti |  |
+| `CochainComplex.homologyKunnethShortComplex_shortExact` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Monoidal/Homology/Kunneth/Sequence/Cochain.lean`, line 316 | `thm:kunneth-formula` | Tau Ceti |  |
+| `CochainComplex.isKFlat_iff_quasiIso_id_tensorHom` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Monoidal/KFlat/Basic.lean`, line 276 | `cor:bifunctors-and-quasi-isomorphisms` | Tau Ceti |  |
+| `CochainComplex.isKFlat_of_boundedAbove_flat` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Monoidal/KFlat/Basic.lean`, line 400 | `cor:bifunctors-and-quasi-isomorphisms` | Tau Ceti |  |
+| `CochainComplex.isKFlat_of_bounded_flat` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Monoidal/KFlat/Basic.lean`, line 391 | `cor:bifunctors-and-quasi-isomorphisms` | Tau Ceti |  |
+| `CochainComplex.isKInjective_map_of_adjunction` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 142 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
+| `CochainComplex.isKInjective_mappingCocone` | Tau Ceti | instance | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 89 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
+| `CochainComplex.isKInjective_mappingCone` | Tau Ceti | instance | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 81 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
+| `CochainComplex.isKInjective_of_isLimit_fan` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 97 | `prop:operations-on-k-injective-complexes` | Tau Ceti |  |
+| `CochainComplex.modelCategoryInjective.trivialFibrations_le_rlp_monomorphisms` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/ModelCategory/KInjective/ModelStructure.lean`, line 199 | `thm:lifting-properties-of-morphisms-of-complexes` | Tau Ceti |  |
 | `CochainComplex.quasiIso_iff_acyclic_mappingCone` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 597 | `prop:mapping-cone` | Tau Ceti |  |
+| `CochainComplex.quasiIso_of_isIso_spectralSequence_page` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/Filtered/Comparison.lean`, line 114 | `thm:spectral-sequence-of-a-filtered-complex` | Tau Ceti |  |
 | `CompletelyPositiveMap.comp` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean`, line 165 | `ex:completely-positive` | Tau Ceti |  |
 | `CompletelyPositiveMap.existsUnique_unitary_of_minimal` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Stinespring/Uniqueness.lean`, line 235 | `thm:uniqueness-minimal-dilation` | Tau Ceti |  |
 | `CompletelyPositiveMap.le_def` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean`, line 239 | `def:completely-positive-order` | Tau Ceti |  |
@@ -18234,10 +20041,14 @@ group.
 | `ContMDiffOn.isImmersionAt_iff_injective_mfderiv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Immersion/Differential.lean`, line 271 | `prop:immersion-local-form` | Tau Ceti |  |
 | `ContMDiffSection.exists_apply_eq_isCompact_tsupport_subset` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/Section/Extension.lean`, line 363 | `prop:vector-field-components` | Tau Ceti |  |
 | `ContMDiffSection.instModuleContMDiffMap` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/VectorBundle/Section/Module.lean`, line 69 | `prop:vector-field-components` | Tau Ceti |  |
+| `ContRepresentation.IsUnitary.exists_mem_closedConvexHull_mem_invariants` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/Unitary/OrbitConvexHull.lean`, line 47 | `thm:mean-ergodic-theorem-for-semigroups` | Tau Ceti |  |
 | `Continuous.exists_joined_one_mul_mul_star_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 213 | `thm:paths-projections` | Tau Ceti |  |
 | `Continuous.exists_star_mul_self_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 231 | `lem:close-projections` | Tau Ceti |  |
 | `Continuous.mapsTo_nonwanderingSet` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 140 | `prop:invariance-of-the-non-wandering-set` | Tau Ceti |  |
 | `Continuous.strictMono_of_injective_of_map_add_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 66 | `prop:injective-continuous-maps-of-degree-one` | Tau Ceti |  |
+| `ContinuousAffineMap.homogenize` | Tau Ceti | def | `TauCeti/Topology/Algebra/ContinuousAffineMap.lean`, line 37 | `thm:universal-property-of-the-homogenisation` | Tau Ceti |  |
+| `ContinuousAffineMap.homogenize_apply` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/ContinuousAffineMap.lean`, line 48 | `thm:universal-property-of-the-homogenisation` | Tau Ceti |  |
+| `ContinuousAffineMap.homogenize_apply_one` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/ContinuousAffineMap.lean`, line 53 | `thm:universal-property-of-the-homogenisation` | Tau Ceti |  |
 | `ContinuousAlternatingMap.alternatizeUncurryFin_smulRight_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Alternating/Wedge/Uncurry.lean`, line 192 | `prop:alternating-sums-of-alternating-maps` | Tau Ceti |  |
 | `ContinuousAlternatingMap.compContinuousAlternatingMap_pairedWedge` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Alternating/Wedge/Basic.lean`, line 339 | `thm:product-of-alternating-maps` | Tau Ceti |  |
 | `ContinuousAlternatingMap.curryLeftTopological_pairedWedge` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Alternating/Wedge/Basic.lean`, line 647 | `prop:contraction-of-alternating-maps` | Tau Ceti |  |
@@ -18258,6 +20069,13 @@ group.
 | `ContinuousAlternatingMap.pairedWedge_smul_left` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Alternating/Wedge/Basic.lean`, line 308 | `thm:product-of-alternating-maps` | Tau Ceti |  |
 | `ContinuousAlternatingMap.pairedWedge_smul_right` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Alternating/Wedge/Basic.lean`, line 316 | `thm:product-of-alternating-maps` | Tau Ceti |  |
 | `ContinuousAlternatingMap.pairedWedge_toAlternatingMap_of_eq_alternatization` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Alternating/Wedge/Basic.lean`, line 205 | `thm:product-of-alternating-maps` | Tau Ceti |  |
+| `ContinuousLinearEquiv.hyperbolicSplittingSingletonZero` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Linear.lean`, line 111 | `prop:hyperbolic-sets-of-linear-maps` | Tau Ceti |  |
+| `ContinuousLinearEquiv.isHyperbolicSet_singleton_zero_toContDiffDiffeomorph` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Linear.lean`, line 151 | `prop:hyperbolic-sets-of-linear-maps` | Tau Ceti |  |
+| `ContinuousLinearEquiv.mem_stable_iff_exists_bound_norm_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Linear.lean`, line 89 | `thm:hyperbolic-linear-maps` | Tau Ceti |  |
+| `ContinuousLinearEquiv.mem_unstable_iff_exists_bound_norm_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Linear.lean`, line 98 | `thm:hyperbolic-linear-maps` | Tau Ceti |  |
+| `ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_apply_eq_rotation` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Linear.lean`, line 181 | `prop:hyperbolic-sets-of-linear-maps` | Tau Ceti |  |
+| `ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_forall_norm_iterate_le` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Linear.lean`, line 163 | `prop:hyperbolic-sets-of-linear-maps` | Tau Ceti |  |
+| `ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_norm_map` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Linear.lean`, line 216 | `ex:hyperbolic-sets` | Tau Ceti |  |
 | `ContinuousLinearEquiv.surjective_inclusionInDoubleDual_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/Basic.lean`, line 266 | `prop:reflexive-permanence` | Tau Ceti |  |
 | `ContinuousLinearMap.IsFredholm.add_of_isCompactOperator` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 277 | `cor:compact-perturbation`, `prop:identity-minus-compact-index` | Tau Ceti |  |
 | `ContinuousLinearMap.IsFredholm.exists_isInvertible_sub_isCompactOperator_of_index_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 356 | `prop:identity-minus-compact-index` | Tau Ceti |  |
@@ -18460,7 +20278,10 @@ group.
 | `ContinuousOn.monotoneOn_of_integral_deriv_mul_nonpos` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 482 | `prop:distributions-interval` | Tau Ceti |  |
 | `ContinuousOn.torusIntegral_prod_sub_inv_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 168 | `thm:cauchy-formula-polydisc` | Tau Ceti |  |
 | `Convex.exists_lipschitzWith_one_forall_inner_le_zero` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 102 | `thm:closed-convex-projection` | Tau Ceti |  |
+| `Convex.forall_mem_posTangentConeAt_iff_forall_mapsTo_Icc` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/ConvexInvariance.lean`, line 191 | `thm:nagumo-invariant-closed-sets` | Tau Ceti |  |
+| `Convex.forall_mem_posTangentConeAt_iff_forall_mapsTo_Icc_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/ConvexInvariance.lean`, line 218 | `thm:nagumo-invariant-closed-sets` | Tau Ceti |  |
 | `Convex.isClosed_iff_forall_isClosed_inter_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean`, line 251 | `thm:krein-smulian` | Tau Ceti |  |
+| `Convex.mapsTo_Icc_of_mem_posTangentConeAt` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/ConvexInvariance.lean`, line 178 | `thm:nagumo-invariant-closed-sets` | Tau Ceti |  |
 | `Convex.toPointwiseConvergenceCLM_mem_closure_image_iff` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 208 | `cor:wot-sot-convex`, `prop:wot-sot-functionals` | Tau Ceti |  |
 | `ConvexOn.isMinOn_iff_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 82 | `prop:convex-variational-inequality` | Tau Ceti |  |
 | `ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 74 | `prop:convex-variational-inequality` | Tau Ceti |  |
@@ -18537,6 +20358,13 @@ group.
 | `CoxeterSystem.wordProd_mem_parabolic` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean`, line 151 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
 | `Dense.nonwanderingSet_eq_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 106 | `prop:non-wandering-set` | Tau Ceti |  |
 | `Derivation.vectorField_lie` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorField/Derivation.lean`, line 361 | `def:lie-bracket-vector-fields` | Tau Ceti |  |
+| `DerivedCategory.hom_ext_of_isLE` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean`, line 170 | `thm:objects-in-the-derived-category` | Tau Ceti |  |
+| `DerivedCategory.isIso_homologyFunctor_map_truncGEπ_app` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean`, line 70 | `thm:truncations-in-the-derived-category` | Tau Ceti |  |
+| `DerivedCategory.isIso_homologyFunctor_map_truncLTι_app` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean`, line 56 | `thm:truncations-in-the-derived-category` | Tau Ceti |  |
+| `DerivedCategory.isoSingleFunctorHomology` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean`, line 114 | `thm:objects-in-the-derived-category` | Tau Ceti |  |
+| `DerivedCategory.isoSingleFunctorHomology_hom_naturality` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean`, line 155 | `thm:objects-in-the-derived-category` | Tau Ceti |  |
+| `DerivedCategory.spectralSequenceFirstPageXIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/SpectralObject.lean`, line 68 | `thm:spectral-sequence-of-a-derived-functor` | Tau Ceti |  |
+| `DerivedCategory.truncGETruncLTIsoSingleFunctor` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean`, line 221 | `thm:truncations-in-the-derived-category` | Tau Ceti |  |
 | `DiffContOnCl.convexOn_log_iSup_norm_sphere` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean`, line 259 | `cor:three-circles` | Tau Ceti |  |
 | `Diffeomorph.apply_flowOf` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Diffeomorph.lean`, line 128 | `prop:integral-curves-related` | Tau Ceti |  |
 | `Diffeomorph.maximalIntegralCurveInterval_apply` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Diffeomorph.lean`, line 108 | `prop:integral-curves-related` | Tau Ceti |  |
@@ -18697,6 +20525,7 @@ group.
 | `ExteriorAlgebra.ιMulti_mem_span_of_mem_span` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorAlgebra/Subspace.lean`, line 44 | `thm:exterior-product-linear-independence` | Tau Ceti |  |
 | `Filter.HasBasis.isConnected_setOf_mapClusterPt` | Tau Ceti | theorem | `TauCeti/Topology/MapClusterPt.lean`, line 66 | `thm:connected-limit-sets` | Tau Ceti |  |
 | `Filter.Tendsto.isBounded_range_of_toWeakSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/WeakSpace/Bounded.lean`, line 87 | `prop:weak-convergence` | Tau Ceti |  |
+| `Finset.centroid_vsub_eq_smul_sum_vsub` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Centroid.lean`, line 33 | `prop:properties-of-centroids` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero` | Tau Ceti | inductive | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 147 | `def:delta-zero-formula` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/DeltaZero.lean`, line 278 | `prop:delta-zero-absolute` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp` | Tau Ceti | theorem | `TauCeti/ModelTheory/SetTheory/ZFSet.lean`, line 224 | `prop:delta-zero-absolute` | Tau Ceti |  |
@@ -18730,8 +20559,10 @@ group.
 | `Flow.abs_sub_intervalIntegral_phase_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OrbitIntegral.lean`, line 29 | `prop:phase-shift-of-orbit-integrals` | Tau Ceti |  |
 | `Flow.apply_comm` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 75 | `prop:time-maps` | Tau Ceti |  |
 | `Flow.apply_eq_self_of_forall_pos` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 90 | `prop:flow-orbits` | Tau Ceti |  |
-| `Flow.contMDiff_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator.lean`, line 136 | `prop:smooth-global-flows` | Tau Ceti |  |
-| `Flow.continuous_lpKoopman_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LpKoopman.lean`, line 109 | `ex:translation-semigroups` | Tau Ceti |  |
+| `Flow.contMDiff_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator.lean`, line 136 | `prop:smooth-global-flows`, `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
+| `Flow.continuous_flowAverage` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 127 | `thm:unit-time-averages` | Tau Ceti |  |
+| `Flow.continuous_lpKoopman_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LpKoopman.lean`, line 109 | `ex:translation-semigroups`, `thm:koopman-operators-of-continuous-actions` | Tau Ceti |  |
+| `Flow.convex_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 64 | `thm:set-of-invariant-measures-of-a-flow` | Tau Ceti |  |
 | `Flow.coverEntropy_image_eq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FlowOrbitSegment.lean`, line 55 | `thm:entropy-of-orbit-segments` | Tau Ceti |  |
 | `Flow.dynEntourage_subset_flowBowenEntourage` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 312 | `prop:flow-dynamical-entourages` | Tau Ceti |  |
 | `Flow.eq_id_of_discreteTopology` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 155 | `prop:flows-of-connected-monoids` | Tau Ceti |  |
@@ -18741,14 +20572,27 @@ group.
 | `Flow.exists_ge_and_apply_mem_of_dense_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transitive.lean`, line 171 | `prop:late-visits-of-flows` | Tau Ceti |  |
 | `Flow.exists_ge_and_image_inter_nonempty_of_isTopologicallyTransitive_restrictNonneg` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transitive.lean`, line 162 | `prop:late-visits-of-flows` | Tau Ceti |  |
 | `Flow.exists_nhds_isOpen_mapsTo` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 172 | `thm:mixing-flows-and-time-maps` | Tau Ceti |  |
+| `Flow.extremePoints_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Extreme.lean`, line 76 | `thm:ergodic-measures-of-flows` | Tau Ceti |  |
+| `Flow.fderiv_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 146 | `thm:derivative-of-a-flow` | Tau Ceti |  |
+| `Flow.fderiv_apply_of_hasDerivAt` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 224 | `thm:derivative-of-a-flow` | Tau Ceti |  |
+| `Flow.fderiv_comp_neg` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 162 | `thm:derivative-of-a-flow` | Tau Ceti |  |
+| `Flow.fderiv_neg_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 155 | `thm:derivative-of-a-flow` | Tau Ceti |  |
+| `Flow.flowAverage` | Tau Ceti | def | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 85 | `def:unit-time-average` | Tau Ceti |  |
+| `Flow.flowAverage_eq_self_of_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 167 | `thm:unit-time-averages` | Tau Ceti |  |
+| `Flow.flowAverage_mem_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 140 | `thm:unit-time-averages` | Tau Ceti |  |
 | `Flow.flowBowenEntourage` | Tau Ceti | def | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 265 | `def:flow-dynamical-entourage` | Tau Ceti |  |
 | `Flow.flowBowenEntourage_comp_subset` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 289 | `prop:flow-dynamical-entourages` | Tau Ceti |  |
 | `Flow.flowBowenEntourage_inv` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 296 | `prop:flow-dynamical-entourages` | Tau Ceti |  |
 | `Flow.flowBowenEntourage_subset_dynEntourage` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 302 | `prop:flow-dynamical-entourages` | Tau Ceti |  |
 | `Flow.flowBowenEntourage_timeChange` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 338 | `prop:flow-dynamical-entourages` | Tau Ceti |  |
+| `Flow.flowInvariantProbabilities` | Tau Ceti | def | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 40 | `def:invariant-measures-of-a-flow` | Tau Ceti |  |
+| `Flow.flowInvariantProbabilities_nonempty` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 191 | `thm:invariant-measures-of-commuting-maps` | Tau Ceti |  |
 | `Flow.flowTopologicalPressure_eq_iSup_liminf_flowPressureNetSum` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Pressure/Flow/LowerGrowth.lean`, line 100 | `thm:entropy-of-flows-in-continuous-time` | Tau Ceti |  |
 | `Flow.flowTopologicalPressure_eq_iSup_limsup_flowPressureNetSum` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Pressure/Flow/Bowen.lean`, line 179 | `thm:entropy-of-flows-in-continuous-time` | Tau Ceti |  |
-| `Flow.generator` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Generator.lean`, line 37 | `prop:smooth-global-flows` | Tau Ceti |  |
+| `Flow.generator` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Generator.lean`, line 37 | `def:generator-of-a-flow`, `prop:smooth-global-flows` | Tau Ceti |  |
+| `Flow.generator_reverse` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator.lean`, line 102 | `prop:semiconjugacy-of-lipschitz-flows` | Tau Ceti |  |
+| `Flow.generator_timeChange` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator.lean`, line 74 | `prop:semiconjugacy-of-lipschitz-flows` | Tau Ceti |  |
+| `Flow.hasDerivAt_apply_flow_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Deriv.lean`, line 35 | `lem:derivatives-along-orbits-at-other-times`, `thm:flow-of-a-lipschitz-field` | Tau Ceti |  |
 | `Flow.hasStrongSpecification_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Specification/Basic.lean`, line 333 | `def:specification-of-flows` | Tau Ceti |  |
 | `Flow.hasWeakSpecification_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Specification/Basic.lean`, line 300 | `def:specification-of-flows` | Tau Ceti |  |
 | `Flow.hasWeakSpecification_iff_forall_hasWeakSpecificationAt_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Specification/ShortSegment.lean`, line 106 | `def:specification-of-flows` | Tau Ceti |  |
@@ -18756,8 +20600,13 @@ group.
 | `Flow.homotopic_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 312 | `cor:time-maps-homotopic-to-the-identity` | Tau Ceti |  |
 | `Flow.homotopic_id_restrict` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 320 | `cor:time-maps-homotopic-to-the-identity` | Tau Ceti |  |
 | `Flow.homotopic_of_eq_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 296 | `prop:homotopy-along-trajectories` | Tau Ceti |  |
+| `Flow.image_flowAverage_invariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 180 | `thm:unit-time-averages` | Tau Ceti |  |
 | `Flow.image_omegaLimit_eq_of_eventually_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 91 | `thm:limit-set-of-a-trajectory-in-a-compact-set`, `thm:time-maps-on-limit-sets` | Tau Ceti |  |
+| `Flow.integral_flowAverage_eq_integral_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 117 | `thm:unit-time-averages` | Tau Ceti |  |
+| `Flow.integral_flowAverage_eq_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 108 | `thm:unit-time-averages` | Tau Ceti |  |
+| `Flow.isClosed_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 53 | `thm:set-of-invariant-measures-of-a-flow` | Tau Ceti |  |
 | `Flow.isClosed_setOf_forall_apply_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 149 | `prop:flow-invariant-sets` | Tau Ceti |  |
+| `Flow.isCompact_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 59 | `thm:set-of-invariant-measures-of-a-flow` | Tau Ceti |  |
 | `Flow.isConnected_omegaLimit_of_hasBasis` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 132 | `thm:connected-limit-sets`, `thm:limit-set-of-a-trajectory-in-a-compact-set` | Tau Ceti |  |
 | `Flow.isFixedPt_of_tendsto_of_tendsto_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 116 | `cor:convergence-to-a-totally-disconnected-set`, `prop:limits-of-trajectories-are-rest-points` | Tau Ceti |  |
 | `Flow.isInvariant_setOf_forall_apply_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 154 | `prop:flow-invariant-sets` | Tau Ceti |  |
@@ -18770,7 +20619,10 @@ group.
 | `Flow.isTopologicallyTransitive_restrictNonneg_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transitive.lean`, line 132 | `def:topologically-transitive-map` | Tau Ceti |  |
 | `Flow.lpKoopman` | Tau Ceti | def | `TauCeti/Dynamics/Flow/LpKoopman.lean`, line 46 | `ex:translation-semigroups` | Tau Ceti |  |
 | `Flow.map_nsmul` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 191 | `prop:discrete-time-flows`, `prop:time-maps` | Tau Ceti |  |
+| `Flow.measurableVAdd₂_toAddAction_flow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 80 | `prop:continuous-flows-are-measurable` | Tau Ceti |  |
+| `Flow.mem_extremePoints_flowInvariantProbabilities_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Extreme.lean`, line 54 | `thm:ergodic-measures-of-flows` | Tau Ceti |  |
 | `Flow.mem_flowBowenEntourage_add` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 277 | `prop:flow-dynamical-entourages` | Tau Ceti |  |
+| `Flow.mfderiv_generator_of_semiconj` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator.lean`, line 164 | `prop:semiconjugacy-of-lipschitz-flows` | Tau Ceti |  |
 | `Flow.norm_lpKoopman_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LpKoopman.lean`, line 79 | `ex:translation-semigroups` | Tau Ceti |  |
 | `Flow.not_isTopologicallyMixing_of_apply_eq_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TopologicalMixing.lean`, line 140 | `ex:topologically-mixing-maps` | Tau Ceti |  |
 | `Flow.omegaLimit_atBot_subset_omegaLimit_atTop_of_mem_omegaLimit` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 190 | `prop:limit-sets-of-limit-points` | Tau Ceti |  |
@@ -18789,28 +20641,64 @@ group.
 | `Flow.timeSliceHomeomorph_fst` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeSlice.lean`, line 53 | `thm:time-coordinates` | Tau Ceti |  |
 | `Flow.timeSliceHomeomorph_snd_coe` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeSlice.lean`, line 57 | `thm:time-coordinates` | Tau Ceti |  |
 | `Flow.timeSliceHomeomorph_symm_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeSlice.lean`, line 61 | `thm:time-coordinates` | Tau Ceti |  |
+| `Flow.toDiffeomorphHom` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Diffeomorph.lean`, line 87 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `FractionalIdeal.exists_coeIdeal_eq_spanSingleton_mul_and_sup_eq_top` | Tau Ceti | theorem | `TauCeti/RingTheory/FractionalIdeal/CoprimeRepresentative.lean`, line 115 | `prop:dedekind-two-generators` | Tau Ceti |  |
 | `Function.IsPeriodicPt.birkhoffSum_apply_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Cyclic.lean`, line 34 | `prop:birkhoff-sums-at-periodic-points`, `thm:cohomological-equation-on-cycles` | Tau Ceti |  |
 | `Function.IsPeriodicPt.mem_nonwanderingSet` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 111 | `prop:non-wandering-set` | Tau Ceti |  |
+| `Function.IsPreperiodicPt` | Tau Ceti | def | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 62 | `def:preperiodic-point` | Tau Ceti |  |
 | `Function.LeftInverse.nonwanderingSet_subset` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 145 | `prop:invariance-of-the-non-wandering-set` | Tau Ceti |  |
 | `Function.Semiconj.birkhoffSum_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Semiconj.lean`, line 37 | `prop:birkhoff-sums-semiconjugacies-iterates` | Tau Ceti |  |
 | `Function.Semiconj.image_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 151 | `prop:orbits-under-semiconjugacies` | Tau Ceti |  |
+| `Function.Semiconj.image_preperiodicPts` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 235 | `prop:preperiodic-points-under-semiconjugacies` | Tau Ceti |  |
+| `Function.Semiconj.isPreperiodicPt` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 213 | `prop:preperiodic-points-under-semiconjugacies` | Tau Ceti |  |
 | `Function.Semiconj.mapsTo_nonwanderingSet` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 122 | `prop:non-wandering-points-under-semiconjugacies` | Tau Ceti |  |
 | `Function.Semiconj.nonwanderingSet_eq_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 133 | `prop:non-wandering-points-under-semiconjugacies` | Tau Ceti |  |
+| `Function.Semiconj.preimage_preperiodicPts` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 229 | `prop:preperiodic-points-under-semiconjugacies` | Tau Ceti |  |
+| `Function.coe_periodicChainEquiv` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Chain.lean`, line 92 | `prop:cyclic-chains` | Tau Ceti |  |
+| `Function.coe_periodicChainEquiv_eq_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Chain.lean`, line 106 | `prop:cyclic-chains` | Tau Ceti |  |
+| `Function.coe_periodicChainEquiv_symm_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Chain.lean`, line 98 | `prop:cyclic-chains` | Tau Ceti |  |
+| `Function.coe_periodicPairEquiv_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean`, line 95 | `thm:fixed-points-of-iterates-by-orbits` | Tau Ceti |  |
+| `Function.exists_forall_mem_periodicPts_existsUnique_iterate_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean`, line 178 | `prop:periodic-orbits` | Tau Ceti |  |
+| `Function.exists_orbit_representatives` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 115 | `prop:periodic-orbits` | Tau Ceti |  |
+| `Function.exists_periodicOrbit_representative_index` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 139 | `prop:periodic-orbits` | Tau Ceti |  |
+| `Function.finite_setOf_le_of_finite_ptsOfPeriod` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 92 | `cor:number-of-periodic-orbits` | Tau Ceti |  |
+| `Function.finsum_fixedPoints_iterate_eq_finsum_ite` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean`, line 126 | `cor:number-of-periodic-orbits` | Tau Ceti |  |
 | `Function.forwardOrbit` | Tau Ceti | def | `TauCeti/Dynamics/ForwardOrbit.lean`, line 64 | `def:flow-orbit` | Tau Ceti |  |
 | `Function.forwardOrbit_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 156 | `prop:finite-forward-orbits` | Tau Ceti |  |
 | `Function.forwardOrbit_eq_insert` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 107 | `prop:finite-forward-orbits` | Tau Ceti |  |
+| `Function.iInter_range_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 208 | `thm:images-of-iterates-on-finite-sets` | Tau Ceti |  |
+| `Function.invOn_iterate_factorial_pred` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 246 | `thm:factorial-iterates-on-finite-sets` | Tau Ceti |  |
+| `Function.isIdempotentElem_iterate_factorial_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 236 | `thm:factorial-iterates-on-finite-sets` | Tau Ceti |  |
+| `Function.isPeriodicPt_factorial_iterate_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 266 | `cor:factorial-iterates-of-a-preperiodic-point` | Tau Ceti |  |
+| `Function.isPeriodicPt_factorial_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 216 | `prop:periodic-finite` | Tau Ceti |  |
+| `Function.isPreperiodicPt_apply_iterate_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 114 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
 | `Function.isPreperiodicPt_iff_exists_iterate_add_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 77 | `prop:finite-forward-orbits` | Tau Ceti |  |
 | `Function.isPreperiodicPt_iff_finite_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 153 | `prop:finite-forward-orbits`, `prop:finite-orbits-of-the-doubling-map` | Tau Ceti |  |
-| `Function.isPreperiodicPt_pow_iff_isOfFinOrder` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 253 | `prop:finite-orbits-of-the-doubling-map` | Tau Ceti |  |
+| `Function.isPreperiodicPt_iterate_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 198 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
+| `Function.isPreperiodicPt_pow_iff_isOfFinOrder` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 253 | `prop:finite-orbits-of-the-doubling-map`, `thm:preperiodic-points-of-power-maps` | Tau Ceti |  |
+| `Function.iterate_factorial_eq_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 225 | `thm:factorial-iterates-on-finite-sets` | Tau Ceti |  |
+| `Function.iterate_finRotate` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/FinRotate.lean`, line 23 | `prop:periodic-orbits` | Tau Ceti |  |
+| `Function.iterate_mem_periodicPts_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 178 | `thm:images-of-iterates-on-finite-sets` | Tau Ceti |  |
 | `Function.mapsTo_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 92 | `prop:flow-orbits` | Tau Ceti |  |
+| `Function.mapsTo_preperiodicPts` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 137 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
 | `Function.mem_forwardOrbit_iff_exists_lt_ncard` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 161 | `prop:finite-forward-orbits` | Tau Ceti |  |
+| `Function.periodicChainEquiv` | Tau Ceti | def | `TauCeti/Dynamics/PeriodicPts/Chain.lean`, line 73 | `prop:cyclic-chains` | Tau Ceti |  |
+| `Function.periodicPairEquiv` | Tau Ceti | def | `TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean`, line 54 | `thm:fixed-points-of-iterates-by-orbits` | Tau Ceti |  |
+| `Function.periodicPts_subset_preperiodicPts` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 109 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
+| `Function.preimage_preperiodicPts` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 134 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
+| `Function.preperiodicPts` | Tau Ceti | def | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 66 | `def:preperiodic-point` | Tau Ceti |  |
+| `Function.preperiodicPts_eq_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 185 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
+| `Function.range_iterate_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 199 | `thm:factorial-iterates-on-finite-sets`, `thm:images-of-iterates-on-finite-sets` | Tau Ceti |  |
 | `Function.self_mem_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 79 | `prop:flow-orbits` | Tau Ceti |  |
+| `Function.tendsto_cofinite_atTop_of_finite_ptsOfPeriod` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 103 | `cor:number-of-periodic-orbits` | Tau Ceti |  |
+| `Function.tendsto_iterate_cofinite_of_not_isPreperiodicPt` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 176 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
 | `GeneralSchauderBasis.ambientPerturb` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Bases/Perturbation/Ambient.lean`, line 191 | `thm:small-perturbations` | Tau Ceti |  |
 | `GeneralSchauderBasis.ambientSmallPerturbationEquiv` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Bases/Perturbation/Ambient.lean`, line 140 | `thm:small-perturbations` | Tau Ceti |  |
 | `GeneralSchauderBasis.forall_hasSum_iff_exists_signed_multiplier_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Bases/Unconditional.lean`, line 166 | `def:unconditional-basis` | Tau Ceti |  |
 | `GeneralSchauderBasis.perturb` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Bases/Perturbation/Basic.lean`, line 134 | `thm:small-perturbations` | Tau Ceti |  |
 | `GeneralSchauderBasis.smallPerturbationEquiv` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Bases/Perturbation/Basic.lean`, line 45 | `thm:small-perturbations` | Tau Ceti |  |
+| `Geometry.SimplicialComplex.eq_of_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SimplicialComplex/Carrier.lean`, line 93 | `prop:closed-and-open-simplices` | Tau Ceti |  |
+| `Geometry.SimplicialComplex.exists_mem_faces_subset_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SimplicialComplex/Carrier.lean`, line 56 | `prop:closed-and-open-simplices` | Tau Ceti |  |
 | `Graph.IsBipartition.exists_perfectMatching_decomposition` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Matching/Regular.lean`, line 140 | `thm:decomposition-into-permutation-matrices` | Tau Ceti |  |
 | `HasFDerivAt.clm_inverse_of_completeSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean`, line 311 | `prop:inversion-differentiable` | Tau Ceti |  |
 | `HasFPowerSeriesAt.iterate_dslope_apply_eq_coeff` | Tau Ceti | theorem | `TauCeti/Analysis/Analytic/ExtractZeros.lean`, line 68 | `prop:zero-factorisation` | Tau Ceti |  |
@@ -18865,8 +20753,35 @@ group.
 | `Homeomorph.pullback_isManifold` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/PullbackGroupoid.lean`, line 186 | `prop:diffeomorphisms-charts` | Tau Ceti |  |
 | `Homeomorph.setOf_dense_range_iterate_and_symm_mem_residual` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitive.lean`, line 332 | `cor:dense-forward-and-backward-orbits` | Tau Ceti |  |
 | `HomologicalComplex.Acyclic.nonempty_homotopy_id_zero_of_projective_cycles` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Split.lean`, line 395 | `cor:acyclic-projective-contractible` | Tau Ceti |  |
+| `HomologicalComplex.HomologySequence.quasiIso_τ₁` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/HomologySequenceLemmas.lean`, line 229 | `thm:two-out-of-three-for-complexes` | Tau Ceti |  |
+| `HomologicalComplex.HomologySequence.quasiIso_τ₂` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/HomologySequenceLemmas.lean`, line 158 | `thm:two-out-of-three-for-complexes` | Tau Ceti |  |
 | `HomologicalComplex.free_cycles_of_isPrincipalIdealRing` | Tau Ceti | instance | `TauCeti/Algebra/Homology/PrincipalIdealRing.lean`, line 64 | `thm:universal-coefficients` | Tau Ceti |  |
+| `HomologicalComplex.homologyKunnethShortComplexLeftSplitting` | Tau Ceti | def | `TauCeti/Algebra/Homology/Monoidal/Homology/Kunneth/Sequence/Left.lean`, line 607 | `thm:kunneth-formula` | Tau Ceti |  |
+| `HomologicalComplex.homologyKunnethShortComplexLeft_shortExact` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Monoidal/Homology/Kunneth/Sequence/Left.lean`, line 585 | `thm:kunneth-formula` | Tau Ceti |  |
+| `HomologicalComplex.isIso_homologyKunneth_of_flat_homology_left` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Monoidal/Homology/Kunneth/Sequence/Left.lean`, line 465 | `thm:kunneth-formula` | Tau Ceti |  |
 | `HomologicalComplex.isSplitMono_iCycles_of_isPrincipalIdealRing` | Tau Ceti | instance | `TauCeti/Algebra/Homology/PrincipalIdealRing.lean`, line 72 | `thm:universal-coefficients` | Tau Ceti |  |
+| `HomologicalComplex.mono_homologyKunneth_left` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Monoidal/Homology/Kunneth/Sequence/Left.lean`, line 406 | `thm:kunneth-formula` | Tau Ceti |  |
+| `HomologicalComplex.sum_χ_smul_X_eq_sum_χ_smul_homology` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/EulerCharacteristic/ComplexShape.lean`, line 95 | `thm:euler-poincare-formula` | Tau Ceti |  |
+| `HomologicalComplex.tensorBraiding` | Tau Ceti | def | `TauCeti/Algebra/Homology/Monoidal/Tensor/Symmetry.lean`, line 105 | `thm:monoidal-category-of-complexes` | Tau Ceti |  |
+| `HomologicalComplex.tensorBraiding_hom_comp_tensorBraiding_hom` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Monoidal/Tensor/Symmetry.lean`, line 185 | `thm:monoidal-category-of-complexes` | Tau Ceti |  |
+| `HomologicalComplex.tensorBraiding_hom_naturality` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/Monoidal/Tensor/Symmetry.lean`, line 139 | `thm:monoidal-category-of-complexes` | Tau Ceti |  |
+| `HomologicalComplex₂.acyclic_total_of_finite_antidiagonals` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/TotalComplex/AcyclicAssembly.lean`, line 424 | `thm:quasi-isomorphisms-and-total-complexes` | Tau Ceti |  |
+| `HomologicalComplex₂.columnFiltrationAbutmentIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Basic.lean`, line 797 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.columnFiltrationSpectralSequence` | Tau Ceti | abbrev | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Basic.lean`, line 713 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.columnFiltrationSpectralSequenceFirstPageXIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Basic.lean`, line 717 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.columnFiltrationSpectralSequenceMap` | Tau Ceti | abbrev | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Naturality.lean`, line 160 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.columnFiltrationSpectralSequenceSecondPageXIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/SecondPage.lean`, line 69 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.columnFiltrationSpectralSequence_page_two_d` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/FirstDifferential.lean`, line 393 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.quasiIso_totalAugmentation_of_rows` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/TotalComplex/Basic.lean`, line 781 | `thm:quasi-isomorphisms-and-total-complexes` | Tau Ceti |  |
+| `HomologicalComplex₂.quasiIso_total_map_of_finite_antidiagonals` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/TotalComplex/MappingCone.lean`, line 252 | `thm:quasi-isomorphisms-and-total-complexes` | Tau Ceti |  |
+| `HomologicalComplex₂.rowFiltrationAbutmentIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Basic.lean`, line 780 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.rowFiltrationSpectralSequence` | Tau Ceti | abbrev | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Basic.lean`, line 661 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.rowFiltrationSpectralSequenceFirstPageXIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Basic.lean`, line 687 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.rowFiltrationSpectralSequencePageXIsoEInfty` | Tau Ceti | def | `TauCeti/Algebra/Homology/SpectralSequence/Bicomplex/Basic.lean`, line 820 | `thm:spectral-sequences-of-a-double-complex` | Tau Ceti |  |
+| `HomologicalComplex₂.totalMappingConeIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/TotalComplex/MappingCone.lean`, line 193 | `thm:bifunctors-on-complexes` | Tau Ceti |  |
+| `HomologicalComplex₂.totalShortComplex_shortExact` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/TotalComplex/AcyclicAssembly.lean`, line 171 | `prop:properties-of-total-complexes` | Tau Ceti |  |
+| `HomologicalComplex₂.totalShortComplex_shortExact_of_hasExactColimitsOfShape` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/TotalComplex/ShortExact.lean`, line 41 | `prop:properties-of-total-complexes` | Tau Ceti |  |
+| `HomologicalComplex₂.total_map_flip_totalFlipIso_hom` | Tau Ceti | lemma | `TauCeti/Algebra/Homology/TotalComplex/Basic.lean`, line 278 | `prop:properties-of-total-complexes` | Tau Ceti |  |
 | `HomotopyGroup.bijective_hurewicz` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean`, line 164 | `thm:hurewicz` | Tau Ceti |  |
 | `HomotopyGroup.bijective_hurewiczIntHom_of_simplyConnectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean`, line 218 | `thm:hurewicz` | Tau Ceti |  |
 | `HomotopyGroup.hurewiczAddEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean`, line 182 | `thm:hurewicz` | Tau Ceti |  |
@@ -18881,6 +20796,7 @@ group.
 | `Ideal.exists_isIdempotentElem_span_singleton_eq_of_fg` | Tau Ceti | theorem | `TauCeti/RingTheory/VonNeumannRegular.lean`, line 122 | `def:von-neumann-regular`, `thm:principal-right-ideal-lattice`, `thm:regular-characterisations` | Tau Ceti |  |
 | `Ideal.exists_isUnit_eq_mul_of_le` | Tau Ceti | theorem | `TauCeti/RingTheory/FractionalIdeal/Divisibility.lean`, line 49 | `prop:invertible-ideals` | Tau Ceti |  |
 | `Ideal.henselianLocalRing_quotient` | Tau Ceti | instance | `TauCeti/RingTheory/Henselian/Quotient.lean`, line 102 | `prop:henselian-local-rings` | Tau Ceti |  |
+| `Ideal.henselianRing_iff_of_radical_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/Henselian/Ideal.lean`, line 104 | `cor:lifting-of-simple-roots` | Tau Ceti |  |
 | `Ideal.henselianRing_radical_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Henselian/Ideal.lean`, line 99 | `thm:extension-of-complete-absolute-values` | Tau Ceti |  |
 | `Ideal.isLocalRing_quotient_pow` | Tau Ceti | theorem | `TauCeti/RingTheory/Ideal/Quotient/Totient.lean`, line 56 | `thm:commutative-artinian-rings` | Tau Ceti |  |
 | `Ideal.isMaximal_under_of_finiteType` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/FiniteType.lean`, line 31 | `cor:maximal-ideals-polynomial-rings`, `thm:nullstellensatz-jacobson-rings` | Tau Ceti |  |
@@ -18923,6 +20839,7 @@ group.
 | `IsCoercive.isMDissipative_formGenerator` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/Form.lean`, line 246 | `thm:coercive-form-semigroup` | Tau Ceti |  |
 | `IsCoercive.mem_graph_formGenerator_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/Form.lean`, line 174 | `thm:coercive-form-semigroup` | Tau Ceti |  |
 | `IsCompact.exists_mapClusterPt_of_comp` | Tau Ceti | theorem | `TauCeti/Topology/MapClusterPt.lean`, line 52 | `thm:continuous-images-of-limit-sets` | Tau Ceti |  |
+| `IsCompact.exists_pos_bound_norm_mfderiv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/DerivativeBound.lean`, line 73 | `lem:bounded-derivatives-on-compact-sets`, `thm:conjugacy-of-hyperbolic-sets` | Tau Ceti |  |
 | `IsCompact.harnack_inequality` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Basic.lean`, line 110 | `thm:harnack-inequality` | Tau Ceti |  |
 | `IsCompactOperator.existsUnique_forall_apply_eq_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 176 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean`, line 146 | `lem:compact-inclusion-inequality` | Tau Ceti |  |
@@ -18945,6 +20862,11 @@ group.
 | `IsIdempotentElem.exp_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Exponential.lean`, line 222 | `ex:exponentials` | Tau Ceti |  |
 | `IsIdempotentElem.isCompl_span_singleton_one_sub` | Tau Ceti | theorem | `TauCeti/RingTheory/Idempotents/Primitive/Basic.lean`, line 392 | `thm:principal-right-ideal-lattice`, `thm:regular-characterisations` | Tau Ceti |  |
 | `IsIdempotentElem.matrix_existsUnique_isStarProjection_mul_eq_right` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/ProjectiveModule.lean`, line 115 | `thm:idempotents-projections` | Tau Ceti |  |
+| `IsIntegralCurveOn.dist_add_le_exp_mul_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean`, line 224 | `lem:log-lipschitz-comparison` | Tau Ceti |  |
+| `IsIntegralCurveOn.dist_le_exp_mul_rpow_of_dist_le` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/LogLipschitz.lean`, line 70 | `prop:stability-of-log-lipschitz-flows` | Tau Ceti |  |
+| `IsIntegralCurveOn.dist_le_mul_exp_add_integral` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Gronwall/Forcing.lean`, line 131 | `prop:comparison-with-integral-curves` | Tau Ceti |  |
+| `IsIntegralCurveOn.eqOn_Icc_of_logLipschitz` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean`, line 316 | `thm:integral-curves-of-log-lipschitz-fields` | Tau Ceti |  |
+| `IsIntegralCurveOn.integral_fderiv_eq_sub` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transport.lean`, line 67 | `prop:derivative-along-orbits` | Tau Ceti |  |
 | `IsInvariant.apply_mem_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 65 | `prop:flow-invariant-sets` | Tau Ceti |  |
 | `IsInvariant.flow_apply_mem_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Stable.lean`, line 152 | `prop:flow-invariant-sets` | Tau Ceti |  |
 | `IsInvariant.flow_reverse` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 241 | `prop:invariance-and-change-of-time` | Tau Ceti |  |
@@ -18956,10 +20878,15 @@ group.
 | `IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 54 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.hasFDerivWithinAt_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 66 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 91 | `thm:first-variation` | Tau Ceti |  |
+| `IsMIntegralCurveOn.apply_eq_of_mvfderiv_apply_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Monotone.lean`, line 293 | `prop:derivative-along-orbits` | Tau Ceti |  |
 | `IsMIntegralCurveOn.eqOn_maximalIntegralCurve` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 321 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `IsMIntegralCurveOn.map_of_mfderiv_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Basic.lean`, line 90 | `prop:integral-curves-related` | Tau Ceti |  |
 | `IsMIntegralCurveOn.subset_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 131 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `IsManifold.sigma` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Sigma.lean`, line 117 | `prop:smooth-manifold-constructions` | Tau Ceti |  |
+| `IsNonarchimedean.binaryResultant_mul_iSup_pow_le` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean`, line 135 | `thm:growth-of-homogeneous-lifts` | Tau Ceti |  |
+| `IsNonarchimedean.iSup_eval_eq_pow_of_binaryResultant` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean`, line 148 | `prop:norms-for-a-unit-resultant` | Tau Ceti |  |
+| `IsNonarchimedean.iSup_iterate_eval_eq_pow_of_binaryResultant` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean`, line 162 | `prop:norms-for-a-unit-resultant` | Tau Ceti |  |
+| `IsOfFinOrder.isPreperiodicPt_pow` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 245 | `thm:preperiodic-points-of-power-maps` | Tau Ceti |  |
 | `IsPreconnected.isInvertible_of_forall_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean`, line 132 | `thm:method-of-continuity` | Tau Ceti |  |
 | `IsPreconnected.surjective_iff_of_forall_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean`, line 115 | `thm:method-of-continuity` | Tau Ceti |  |
 | `IsQuotientCoveringMap.map_riemannianVolume` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Covering.lean`, line 142 | `prop:riemannian-covering-volume` | Tau Ceti |  |
@@ -18968,6 +20895,8 @@ group.
 | `IsQuotientCoveringMap.singularCochainComplexIsoLinearYonedaObj` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/GroupCohomology.lean`, line 153 | `prop:singular-chains-covering` | Tau Ceti |  |
 | `IsQuotientCoveringMap.singularCohomologyIsoGroupCohomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/GroupCohomology.lean`, line 249 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `IsQuotientCoveringMap.singularHomologyIsoGroupHomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/ModuleChains/GroupHomology.lean`, line 242 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
+| `IsSMulRegular.localizedModuleFunctor_mapDerivedCategory_map_singleδ_eq_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 86 | `ex:derived-categories` | Tau Ceti |  |
+| `IsSMulRegular.smulShortComplex_shortExact_singleδ_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean`, line 78 | `ex:derived-categories` | Tau Ceti |  |
 | `IsSelfAdjoint.existsUnique_isUnitary_complexGenerator_eq_I_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean`, line 106 | `thm:stone` | Tau Ceti |  |
 | `IsSemiprimaryRing.isSemisimpleRing_iff_forall_eq_zero_of_forall_mul_mul_eq_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Semiprime.lean`, line 91 | `prop:artinian-primitive` | Tau Ceti |  |
 | `IsSemisimpleRing.exists_mul_mul_eq_self` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Regular.lean`, line 42 | `prop:semisimple-regular` | Tau Ceti |  |
@@ -18982,10 +20911,18 @@ group.
 | `IsStarProjection.isMurrayVonNeumannEquivalent_fromBlocks_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 242 | `prop:matrix-projections-sum` | Tau Ceti |  |
 | `IsStarProjection.norm_eq_one` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Basic.lean`, line 45 | `prop:projection-criteria` | Tau Ceti |  |
 | `IsUnifLocDoublingMeasure.ae_tendsto_average_ball_norm_sub` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Covering/DensityTheorem.lean`, line 65 | `thm:bochner-lebesgue-points` | Tau Ceti |  |
+| `IsUnit.isPeriodicPt_pow_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Group/Pow.lean`, line 193 | `prop:preperiods-of-power-maps` | Tau Ceti |  |
 | `Isometry.existsUnique_pgl_smul_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean`, line 146 | `thm:isometry-group-hyperbolic-plane` | Tau Ceti |  |
 | `Isometry.exists_psl_smul_eq_iff_mdifferentiable` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean`, line 160 | `thm:isometry-group-hyperbolic-plane` | Tau Ceti |  |
 | `Isometry.isExpansive_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive.lean`, line 247 | `prop:expansive-isometries` | Tau Ceti |  |
 | `Isometry.not_isExpansive` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive.lean`, line 253 | `prop:expansive-isometries` | Tau Ceti |  |
+| `LieAlgebra.Basis.finrank_cartan` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Basis/Cartan.lean`, line 54 | `thm:lie-algebra-cartan-matrix-relations` | Tau Ceti |  |
+| `LieAlgebra.Basis.isTriangularizable` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Basis/Root.lean`, line 52 | `thm:lie-algebra-cartan-matrix-relations` | Tau Ceti |  |
+| `LieAlgebra.Basis.lieEquivOfCartanMatrixEq` | Tau Ceti | def | `TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean`, line 213 | `thm:lie-algebra-cartan-matrix-relations` | Tau Ceti |  |
+| `LieAlgebra.Basis.lieEquivOfCartanMatrixEq_e` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean`, line 237 | `thm:lie-algebra-cartan-matrix-relations` | Tau Ceti |  |
+| `LieAlgebra.Basis.lieEquivOfCartanMatrixEq_f` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean`, line 245 | `thm:lie-algebra-cartan-matrix-relations` | Tau Ceti |  |
+| `LieAlgebra.Basis.lieEquivOfCartanMatrixEq_h` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean`, line 229 | `thm:lie-algebra-cartan-matrix-relations` | Tau Ceti |  |
+| `LieAlgebra.Basis.serreLiftEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean`, line 182 | `thm:lie-algebra-cartan-matrix-relations` | Tau Ceti |  |
 | `LieAlgebra.IsSemisimple.isInternal_atoms` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Submodule/Decomposition.lean`, line 87 | `prop:semisimple-lie-ideals` | Tau Ceti |  |
 | `LieAlgebra.SpecialLinear.killingForm_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/SpecialLinear/Killing.lean`, line 54 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `LieAlgebra.hasTrivialRadical_baseChange_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/BaseChange/Radical.lean`, line 292 | `cor:semisimple-quotient` | Tau Ceti |  |
@@ -19010,6 +20947,7 @@ group.
 | `LinearAlgebra.FreeProduct.ι_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeProduct/ReducedWords.lean`, line 1008 | `thm:kernels-of-the-maps-into-a-free-product`, `thm:normal-form-in-free-products-of-algebras` | Tau Ceti |  |
 | `LinearAlgebra.FreeProduct.ι_injective_of_apply_one_eq_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeProduct/ReducedWords.lean`, line 981 | `thm:kernels-of-the-maps-into-a-free-product`, `thm:normal-form-in-free-products-of-algebras` | Tau Ceti |  |
 | `LinearEquiv.conj_mem_transvections_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Transvection.lean`, line 287 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
+| `LinearEquiv.mapProjectivization` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Basic.lean`, line 338 | `prop:projective-maps` | Tau Ceti |  |
 | `LinearEquiv.mem_transvections_iff_det_eq_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Transvection.lean`, line 338 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
 | `LinearEquiv.mem_transvections_iff_isNilpotent_sub_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Transvection.lean`, line 299 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
 | `LinearIndependent.exists_smul_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean`, line 194 | `thm:primitive-structure`, `thm:two-transitive` | Tau Ceti |  |
@@ -19108,17 +21046,20 @@ group.
 | `LinearMap.eq_sesqExteriorPower_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean`, line 139 | `prop:bilinear-form-on-exterior-powers` | Tau Ceti |  |
 | `LinearMap.eq_zero_of_derivation_of_nonUnitalJacobson_eq_bot` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Derivation/SingerWermer.lean`, line 126 | `thm:derivations-centre` | Tau Ceti |  |
 | `LinearMap.eq_zero_of_forall_apply_self_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SesquilinearForm/Basic.lean`, line 72 | `thm:classification-of-reflexive-forms` | Tau Ceti |  |
-| `LinearMap.eq_zero_of_forall_norm_pow_apply_le_of_hyperbolic` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/BoundedOrbit.lean`, line 99 | `lem:bounded-orbits-of-matrices` | Tau Ceti |  |
+| `LinearMap.eq_zero_of_forall_norm_pow_apply_le_of_hyperbolic` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/BoundedOrbit.lean`, line 99 | `lem:bounded-orbits-of-matrices`, `thm:hyperbolic-linear-maps` | Tau Ceti |  |
 | `LinearMap.eq_zero_of_forall_norm_pow_apply_le_of_one_lt_aroots` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/BoundedOrbit.lean`, line 69 | `lem:bounded-orbits-of-matrices` | Tau Ceti |  |
 | `LinearMap.existsUnique_schwartzKernel_distribution_of_continuous` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 600 | `thm:schwartz-kernel` | Tau Ceti |  |
 | `LinearMap.exists_basis_toMatrix_isUpperTriangular` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/Triangularization.lean`, line 146 | `thm:triangularisable-endomorphisms` | Tau Ceti |  |
 | `LinearMap.exists_bound_ofSupportedIn_of_continuous` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TestFunction/Frechet.lean`, line 272 | `lem:separately-continuous-test-functions` | Tau Ceti |  |
 | `LinearMap.exists_comp_comp_eq_self` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearMap/PseudoInverse.lean`, line 33 | `prop:regular-j-semisimple` | Tau Ceti |  |
-| `LinearMap.exists_isCompl_restrict_aroots_norm_le_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean`, line 86 | `lem:lower-bound-for-volumes-of-bowen-balls`, `lem:splitting-by-the-eigenvalues` | Tau Ceti |  |
+| `LinearMap.exists_equiv_norm_inv_pow_apply_le_mul_pow_of_one_lt_aroots` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/SpectralPower.lean`, line 90 | `thm:hyperbolic-linear-maps` | Tau Ceti |  |
+| `LinearMap.exists_isCompl_restrict_aroots_norm_le_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean`, line 86 | `lem:lower-bound-for-volumes-of-bowen-balls`, `lem:splitting-by-the-eigenvalues`, `thm:hyperbolic-linear-maps` | Tau Ceti |  |
 | `LinearMap.exists_kernelOperator_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/SchwartzKernel/Basic.lean`, line 709 | `thm:schwartz-kernel` | Tau Ceti |  |
 | `LinearMap.exists_linearMap_forall_apply_eq_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SesquilinearForm/Separating.lean`, line 84 | `prop:adjoints-and-isometries-of-forms` | Tau Ceti |  |
+| `LinearMap.exists_norm_pow_apply_le_mul_pow_of_aroots_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/SpectralPower.lean`, line 74 | `thm:hyperbolic-linear-maps` | Tau Ceti |  |
 | `LinearMap.exists_norm_pow_apply_le_of_aroots` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/SpectralPower.lean`, line 43 | `lem:growth-of-powers` | Tau Ceti |  |
 | `LinearMap.exists_smul_mem_range_of_rank_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/LinearMap.lean`, line 42 | `prop:rank-zero-and-torsion`, `thm:quotients-by-submodules-of-full-rank` | Tau Ceti |  |
+| `LinearMap.finrank_inf_ker_add_one_of_apply_ne_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/RankNullity.lean`, line 46 | `thm:projective-dimension-formula` | Tau Ceti |  |
 | `LinearMap.index_range_eq_natAbs_det_toMatrix` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/Int.lean`, line 114 | `prop:ideals-of-finite-free-algebras` | Tau Ceti |  |
 | `LinearMap.isBaseChange_complex_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Complex/RealForm.lean`, line 113 | `ex:extension-of-scalars` | Tau Ceti |  |
 | `LinearMap.isCompletelyBounded_iff_exists_bound_level` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyBounded/Smith.lean`, line 137 | `thm:smith-completely-bounded` | Tau Ceti |  |
@@ -19171,10 +21112,12 @@ group.
 | `LinearPMap.tendsto_yosidaApproximation_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean`, line 142 | `lem:yosida-approximation` | Tau Ceti |  |
 | `LinearPMap.yosidaApproximation` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/LinearPMap/Yosida.lean`, line 46 | `def:yosida-approximation` | Tau Ceti |  |
 | `LipschitzWith.isLipschitzDomainWith_normalEpigraph` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 43 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `LipschitzWith.logLipschitzWith` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/LogLipschitz.lean`, line 70 | `prop:log-lipschitz-maps` | Tau Ceti |  |
 | `LowerSet.isRegular_iff` | Tau Ceti | theorem | `TauCeti/Order/UpperLower.lean`, line 132 | `prop:pseudocomplement-lower-sets` | Tau Ceti |  |
 | `LowerSet.mem_compl_compl_iff_forall_le_exists_le_mem` | Tau Ceti | theorem | `TauCeti/Order/UpperLower.lean`, line 127 | `prop:pseudocomplement-lower-sets` | Tau Ceti |  |
 | `LowerSet.mem_compl_iff_forall_le_notMem` | Tau Ceti | theorem | `TauCeti/Order/UpperLower.lean`, line 120 | `prop:pseudocomplement-lower-sets` | Tau Ceti |  |
 | `MDifferentiable.apply_eq_of_mfderiv_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/Constancy.lean`, line 144 | `prop:derivative-zero-manifolds` | Tau Ceti |  |
+| `MDifferentiable.apply_flowOf` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Related.lean`, line 76 | `prop:semiconjugacy-of-lipschitz-flows` | Tau Ceti |  |
 | `MDifferentiable.isLocallyConstant_of_mfderiv_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/Constancy.lean`, line 136 | `prop:derivative-zero-manifolds` | Tau Ceti |  |
 | `Manifold.IsImmersion.isSmoothEmbedding_of_isProperMap` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/SmoothEmbedding/Basic.lean`, line 354 | `prop:compact-injective-immersion` | Tau Ceti |  |
 | `Matrix.GeneralLinearGroup.commutator_eq_ker_det` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Commutator.lean`, line 90 | `thm:commutator-subgroups-linear-groups` | Tau Ceti |  |
@@ -19301,6 +21244,7 @@ group.
 | `Matrix.finsum_comp_torsionLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/TorusAutomorphism/Torsion/Basic.lean`, line 242 | `thm:equidistribution-of-classes` | Tau Ceti |  |
 | `Matrix.forall_reflTransGen_ne_and_pos_iff` | Tau Ceti | lemma | `TauCeti/LinearAlgebra/Matrix/Connected.lean`, line 53 | `prop:irreducible-matrix-partition` | Tau Ceti |  |
 | `Matrix.gram_mulVec_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rank.lean`, line 44 | `thm:characterisations-of-positive-definite-matrices` | Tau Ceti |  |
+| `Matrix.hasDerivWithinAt_det_of_entries_adjugate` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Deriv/Matrix.lean`, line 172 | `lem:derivative-of-the-determinant` | Tau Ceti |  |
 | `Matrix.image2_sub_subset_spectrum_sylvesterMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean`, line 95 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `Matrix.inv_mul_mul_mem_unitaryGroupOf` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/UnitaryGroup/Form.lean`, line 166 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
 | `Matrix.isAlt_toBilin'_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BilinearForm.lean`, line 275 | `prop:gram-matrix` | Tau Ceti |  |
@@ -19397,6 +21341,7 @@ group.
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
+| `MeasurableSpace.monotone_comap_finiteGeneratingLabel` | Tau Ceti | theorem | `TauCeti/MeasureTheory/MeasurableSpace/FiniteLabels.lean`, line 77 | `cor:one-sequence-of-partitions-for-all-measures` | Tau Ceti |  |
 | `MeasureTheory.AEFinStronglyMeasurable.exists_simpleFunc_norm_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/DominatedApproximation.lean`, line 99 | `thm:pettis-measurability` | Tau Ceti |  |
 | `MeasureTheory.AEStronglyMeasurable.cocycle` | Tau Ceti | theorem | `TauCeti/Dynamics/Cocycle/Measure.lean`, line 26 | `prop:strong-measurability-of-cocycles` | Tau Ceti |  |
 | `MeasureTheory.AEStronglyMeasurable.log_wedgeNorm_cocycle` | Tau Ceti | theorem | `TauCeti/Dynamics/Cocycle/VolumeGrowth.lean`, line 34 | `cor:measurability-of-volume-growth`, `cor:volume-growth-of-cocycles-with-invertible-values` | Tau Ceti |  |
@@ -19412,6 +21357,7 @@ group.
 | `MeasureTheory.IsFundamentalDomain.isMulRightInvariant_of_measure_ne_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter/FiniteCovolume.lean`, line 89 | `thm:lattice-implies-unimodular` | Tau Ceti |  |
 | `MeasureTheory.IsFundamentalDomain.measure_le_of_subset_iUnion_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/FundamentalDomain.lean`, line 414 | `prop:packing-and-covering` | Tau Ceti |  |
 | `MeasureTheory.IsFundamentalDomain.measure_lt_top_of_compactSpace_quotientGroup` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/FundamentalDomain/Compact.lean`, line 91 | `prop:fundamental-domains-of-discrete-subgroups` | Tau Ceti |  |
+| `MeasureTheory.LocallyIntegrable.continuous_propagator` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 357 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `MeasureTheory.LocallyIntegrableOn.exists_ae_eq_const_Ioo_of_integral_deriv_smul_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 154 | `prop:distributions-interval` | Tau Ceti |  |
 | `MeasureTheory.LocallyIntegrableOn.exists_ae_eq_exp_smul_Ioo_of_integral_deriv_add_mul_smul_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/DuBoisReymond.lean`, line 208 | `prop:distributions-interval` | Tau Ceti |  |
 | `MeasureTheory.Lp.ae_ae_curryₗᵢ_apply` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Curry.lean`, line 421 | `thm:bochner-lp` | Tau Ceti |  |
@@ -19421,6 +21367,7 @@ group.
 | `MeasureTheory.Lp.coeFn_fourierInv` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 183 | `thm:fourier-plancherel` | Tau Ceti |  |
 | `MeasureTheory.Lp.coe_compMeasurePreservingₗᵢ` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean`, line 147 | `prop:integrals-of-birkhoff-averages` | Tau Ceti |  |
 | `MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean`, line 215 | `prop:invariant-measures-and-integrals`, `thm:koopman-operators-of-isomorphic-maps` | Tau Ceti |  |
+| `MeasureTheory.Lp.continuous_compMeasurePreserving_vadd` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 368 | `thm:koopman-representations-of-measurable-actions` | Tau Ceti |  |
 | `MeasureTheory.Lp.curryEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Curry.lean`, line 493 | `thm:bochner-lp` | Tau Ceti |  |
 | `MeasureTheory.Lp.dualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/Dual.lean`, line 347 | `thm:lp-duals` | Tau Ceti |  |
 | `MeasureTheory.Lp.dualEquiv_apply` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Dual.lean`, line 356 | `thm:lp-duals` | Tau Ceti |  |
@@ -19435,7 +21382,12 @@ group.
 | `MeasureTheory.Lp.surjective_inclusionInDoubleDual` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean`, line 278 | `ex:reflexive-spaces` | Tau Ceti |  |
 | `MeasureTheory.Lp.topologicalClosure_span_compLp_toSpanSingleton_eq_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/DenseSpan.lean`, line 235 | `thm:bochner-lp` | Tau Ceti |  |
 | `MeasureTheory.Lp.uniformConvexSpace` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean`, line 244 | `ex:uniformly-convex-spaces` | Tau Ceti |  |
+| `MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Basic.lean`, line 100 | `cor:eigenfunctions-of-weakly-mixing-flows`, `thm:weak-mixing-and-eigenfunctions`, `thm:weak-mixing-of-flows` | Tau Ceti |  |
+| `MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd_prod` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Product.lean`, line 155 | `cor:eigenfunctions-of-weakly-mixing-flows`, `thm:characterisations-of-weak-mixing`, `thm:weak-mixing-and-eigenfunctions`, `thm:weak-mixing-of-flows` | Tau Ceti |  |
+| `MeasureTheory.Measure.IsWeaklyMixing.exists_ae_eq_const_of_eigenfunction` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean`, line 238 | `thm:weak-mixing-and-eigenfunctions` | Tau Ceti |  |
+| `MeasureTheory.Measure.IsWeaklyMixing.map` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Descent.lean`, line 88 | `thm:factors-of-weakly-mixing-actions` | Tau Ceti |  |
 | `MeasureTheory.Measure.ae_tendsto_average_ball` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Covering/MovingBall.lean`, line 163 | `thm:bochner-lebesgue-points` | Tau Ceti |  |
+| `MeasureTheory.Measure.condExpCountablePartitionEntropy_comp_snd` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Kernel.lean`, line 55 | `prop:entropy-under-a-kernel` | Tau Ceti |  |
 | `MeasureTheory.Measure.coverEntropy_le_iSup_expGrowthSup_inv_measure_dynEntourage_ball` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/AdditiveBowen.lean`, line 129 | `prop:entropy-by-bowen-balls` | Tau Ceti |  |
 | `MeasureTheory.Measure.coverMincard_dist_lt_two_mul_toENNReal_le_inv_measure_dynEntourage_ball` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/AdditiveBowen.lean`, line 109 | `prop:nets-covers-and-bowen-balls` | Tau Ceti |  |
 | `MeasureTheory.Measure.ergodicSMul_self_of_isHaarMeasure` | Tau Ceti | instance | `TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean`, line 129 | `thm:ergodic-translations-of-compact-groups`, `thm:translations-of-locally-compact-groups` | Tau Ceti |  |
@@ -19451,6 +21403,12 @@ group.
 | `MeasureTheory.Measure.isMixingOfOrder_shift_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/ShiftOrder.lean`, line 142 | `cor:bernoulli-shifts-are-mixing-of-every-order` | Tau Ceti |  |
 | `MeasureTheory.Measure.isMixingOfOrder_shift_one_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/ShiftOrder.lean`, line 161 | `cor:bernoulli-shifts-are-mixing-of-every-order` | Tau Ceti |  |
 | `MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/TranslationStabilizer.lean`, line 111 | `cor:irrational-rotations-are-uniquely-ergodic`, `thm:rotations-with-dense-powers` | Tau Ceti |  |
+| `MeasureTheory.Measure.isWeaklyMixing_compHom_mulLeft_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Rescale.lean`, line 86 | `prop:time-means-of-correlations` | Tau Ceti |  |
+| `MeasureTheory.Measure.isWeaklyMixing_iff_forall_eigenfunction` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean`, line 318 | `cor:eigenfunctions-of-weakly-mixing-flows` | Tau Ceti |  |
+| `MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Rescale.lean`, line 62 | `prop:time-means-of-correlations` | Tau Ceti |  |
+| `MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_norm_inner_koopmanGroup` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean`, line 220 | `prop:time-means-of-correlations` | Tau Ceti |  |
+| `MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_sq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Square.lean`, line 84 | `prop:time-means-of-correlations` | Tau Ceti |  |
+| `MeasureTheory.Measure.isWeaklyMixing_of_forall_eigenfunction` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean`, line 287 | `thm:weak-mixing-and-eigenfunctions` | Tau Ceti |  |
 | `MeasureTheory.Measure.log_inv_det_le_expGrowthInf_measure_linearBowenBall` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/LinearBowenVolume.lean`, line 139 | `lem:lower-bound-for-volumes-of-bowen-balls` | Tau Ceti |  |
 | `MeasureTheory.Measure.log_inv_det_restrict_le_expGrowthInf_measure_linearBowenBall` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/LinearBowenVolume.lean`, line 175 | `lem:lower-bound-for-volumes-of-bowen-balls`, `lem:volumes-of-bowen-balls-of-matrices` | Tau Ceti |  |
 | `MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean`, line 79 | `ex:convolutions-of-measures` | Tau Ceti |  |
@@ -19462,8 +21420,10 @@ group.
 | `MeasureTheory.Measure.prod.instSMulInvariantMeasure` | Tau Ceti | instance | `TauCeti/MeasureTheory/Group/Action.lean`, line 199 | `thm:products-of-mixing-actions` | Tau Ceti |  |
 | `MeasureTheory.Measure.tendsto_measureReal_inter_preimage_iterate_shift_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 299 | `thm:bernoulli-shifts-are-mixing` | Tau Ceti |  |
 | `MeasureTheory.Measure.tendsto_measureReal_inter_preimage_iterate_shift_one_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 338 | `thm:bernoulli-shifts-are-mixing` | Tau Ceti |  |
+| `MeasureTheory.Measure.weakMixingSMul_iterateMulAct_shift_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 308 | `ex:weakly-mixing-actions` | Tau Ceti |  |
+| `MeasureTheory.Measure.weakMixingSMul_iterateMulAct_shift_one_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 349 | `ex:weakly-mixing-actions` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.ae_birkhoffAverageSup_norm_lt_top` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Maximal.lean`, line 34 | `cor:weak-type-inequality-for-birkhoff-averages` | Tau Ceti |  |
-| `MeasureTheory.MeasurePreserving.ae_ergodic_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 66 | `thm:ergodic-decomposition`, `thm:ergodic-decomposition-for-countable-semigroups` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.ae_ergodic_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 66 | `cor:entropy-of-ergodic-components`, `thm:ergodic-decomposition`, `thm:ergodic-decomposition-for-countable-semigroups` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Rokhlin.lean`, line 371 | `cor:visits-in-both-directions-for-finite-measures` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Rokhlin.lean`, line 358 | `cor:visits-in-both-directions-for-finite-measures`, `prop:visits-in-both-directions-of-time` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.ae_measurePreserving_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 58 | `thm:ergodic-decomposition` | Tau Ceti |  |
@@ -19480,15 +21440,20 @@ group.
 | `MeasureTheory.MeasurePreserving.integral_birkhoffAverage` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Integrable.lean`, line 45 | `prop:integrals-of-birkhoff-averages` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.integral_birkhoffSum` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Integrable.lean`, line 34 | `prop:integrals-of-birkhoff-averages` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.isFixedPt_of_strictMono` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 138 | `thm:monotone-measure-preserving-maps` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.measureEntropy_eq_lintegral_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Decomposition.lean`, line 37 | `cor:entropy-of-ergodic-components` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Rokhlin.lean`, line 380 | `cor:bijective-maps-as-kakutani-towers-for-finite-measures`, `cor:visits-in-both-directions-for-finite-measures` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.nonwanderingSet_eq_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 216 | `prop:non-wandering-points-and-invariant-measures` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.piecewise` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 87 | `prop:restriction-and-gluing-of-measure-preserving-maps` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.preimage_ae_eq_preimage_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 78 | `prop:measures-of-preimages` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.tendsto_eLpNorm_birkhoffAverage_sub_condExp` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/PointwiseErgodic.lean`, line 431 | `thm:convergence-of-birkhoff-averages-almost-everywhere`, `thm:mean-ergodic-theorem-in-lebesgue-spaces` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.tendsto_eLpNorm_inv_smul_sum_comp_iterate_sub_condExp` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Maker.lean`, line 196 | `thm:maker-theorem-in-lebesgue-spaces` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.tendsto_partitionEntropyRate_of_diam_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/SmallPartitions.lean`, line 69 | `thm:entropy-by-small-partitions` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.tendsto_partitionEntropyRate_of_small_atoms` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/SmallPartitions.lean`, line 46 | `thm:entropy-by-small-partitions` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.withDensity_comp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/WithDensity.lean`, line 426 | `thm:density-of-an-invariant-measure` | Tau Ceti |  |
 | `MeasureTheory.MemLp.ae_convolutionExistsAt` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 444 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.MemLp.memLp_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 436 | `prop:young-convolution` | Tau Ceti |  |
+| `MeasureTheory.MemLp.tendsto_eLpNorm_condExp` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Convergence.lean`, line 363 | `thm:levy-convergence-theorem` | Tau Ceti |  |
+| `MeasureTheory.MemLp.tendsto_eLpNorm_condExp_iInf` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Convergence.lean`, line 349 | `thm:levy-convergence-theorem` | Tau Ceti |  |
 | `MeasureTheory.QuasiMeasurePreserving.ae_isUnit_cocycle` | Tau Ceti | theorem | `TauCeti/Dynamics/Cocycle/Measure.lean`, line 39 | `cor:almost-everywhere-invertible-cocycles`, `cor:volume-growth-of-cocycles-with-invertible-values` | Tau Ceti |  |
 | `MeasureTheory.QuasiMeasurePreserving.ae_log_wedgeNorm_cocycle_add_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Cocycle/VolumeGrowth.lean`, line 42 | `cor:volume-growth-of-cocycles-with-invertible-values`, `prop:subadditivity-of-volume-growth` | Tau Ceti |  |
 | `MeasureTheory.VectorMeasure.regularSubmodule.dualEquiv` | Tau Ceti | def | `TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean`, line 241 | `thm:riesz-representation` | Tau Ceti |  |
@@ -19500,6 +21465,8 @@ group.
 | `MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 404 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.exists_measurableSet_mapsTo_of_ae` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 119 | `lem:conull-sets-mapped-into-themselves` | Tau Ceti |  |
 | `MeasureTheory.exists_measurableSet_mapsTo_smul_of_ae` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean`, line 96 | `lem:conull-sets-mapped-into-themselves-by-a-monoid` | Tau Ceti |  |
+| `MeasureTheory.tendsto_ae_condExp_iInf` | Tau Ceti | theorem | `TauCeti/Probability/Martingale/Convergence.lean`, line 179 | `thm:levy-convergence-theorem` | Tau Ceti |  |
+| `MeasureTheory.tendsto_measure_preimage_vadd_symmDiff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 325 | `cor:koopman-group-of-a-flow`, `thm:koopman-representations-of-measurable-actions` | Tau Ceti |  |
 | `MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine` | Tau Ceti | theorem | `TauCeti/Analysis/MellinTransform/Uniqueness.lean`, line 35 | `thm:laplace-uniqueness` | Tau Ceti |  |
 | `Module.AEval'.nonempty_linearEquiv_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/Module/AEval.lean`, line 88 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean`, line 56 | `thm:discriminant-modulo-four` | Tau Ceti |  |
@@ -19573,6 +21540,20 @@ group.
 | `MultilinearMap.continuous_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/FiniteDimension.lean`, line 400 | `prop:multilinear-examples` | Tau Ceti |  |
 | `MultilinearMap.eq_zero_of_apply_const_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Multilinear/Polarization.lean`, line 137 | `prop:polarisation-over-commutative-rings` | Tau Ceti |  |
 | `MultilinearMap.sum_neg_one_pow_card_smul_apply_sum_compl` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Multilinear/Polarization.lean`, line 100 | `prop:polarisation-over-commutative-rings` | Tau Ceti |  |
+| `MvPolynomial.IsHomogeneous.eq_zero_of_eval_eq_zero_of_binaryResultant_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 277 | `thm:resultants-and-common-zeros` | Tau Ceti |  |
+| `MvPolynomial.IsHomogeneous.exists_mul_add_mul_eq_C_binaryResultant_mul` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 228 | `thm:multiples-of-the-resultant`, `thm:resultants-and-common-zeros` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant` | Tau Ceti | def | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 94 | `def:resultant-of-binary-forms` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_C_mul_X_add_C_mul_X` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 185 | `prop:rules-for-resultants` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_X_pow_X_pow` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 168 | `prop:rules-for-resultants` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_comm` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 128 | `prop:rules-for-resultants` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_def` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 98 | `def:resultant-of-binary-forms` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_map` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 135 | `prop:properties-of-homogeneous-lifts`, `prop:rules-for-resultants` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_mul_left` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 197 | `prop:multiplicativity-of-the-resultant` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_mul_right` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 214 | `prop:multiplicativity-of-the-resultant` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_smul_left` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 105 | `prop:rules-for-resultants` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_smul_right` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 113 | `prop:rules-for-resultants` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_smul_smul` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 123 | `prop:properties-of-homogeneous-lifts` | Tau Ceti |  |
+| `MvPolynomial.binaryResultant_zero_left_deg` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 156 | `prop:rules-for-resultants` | Tau Ceti |  |
 | `MvPolynomial.ker_eval` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/Ideal.lean`, line 504 | `cor:maximal-ideals-polynomial-rings` | Tau Ceti |  |
 | `MvPolynomial.not_isNoetherianRing` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/Ideal.lean`, line 240 | `ex:noetherian-rings` | Tau Ceti |  |
 | `MvPolynomial.vanishingIdeal_singleton_eq_ker_eval` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/Ideal/Point.lean`, line 35 | `cor:maximal-ideals-polynomial-rings` | Tau Ceti |  |
@@ -19651,6 +21632,24 @@ group.
 | `NumberField.isTotallyReal_of_minpoly_eq_X_sq_sub_C_of_nonneg` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Quadratic/InfinitePlace.lean`, line 66 | `ex:infinite-places` | Tau Ceti |  |
 | `NumberField.norm_pos_of_isTotallyPositive` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/TotallyPositive.lean`, line 376 | `prop:infinite-places-norm` | Tau Ceti |  |
 | `NumberField.relIndex_fractionalIdeal_eq_absNorm_div_absNorm` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/FractionalIdeal.lean`, line 54 | `prop:ideal-norm-rules` | Tau Ceti |  |
+| `ODE.contDiff_globalSolution` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/InitialCondition.lean`, line 219 | `thm:derivative-of-a-flow` | Tau Ceti |  |
+| `ODE.contDiff_one_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationalEquation.lean`, line 233 | `thm:variational-equation` | Tau Ceti |  |
+| `ODE.continuous_fderiv_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationalEquation.lean`, line 164 | `thm:variational-equation` | Tau Ceti |  |
+| `ODE.continuous_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 380 | `thm:evolution-maps-bi-lipschitz` | Tau Ceti |  |
+| `ODE.det_fderiv_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Volume.lean`, line 83 | `thm:liouville-formula` | Tau Ceti |  |
+| `ODE.dist_nonautonomousSolution_le` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 363 | `thm:evolution-maps-bi-lipschitz` | Tau Ceti |  |
+| `ODE.eqOn_nonautonomousSolution_of_hasDerivWithinAt` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 336 | `thm:integral-curves-of-time-dependent-fields` | Tau Ceti |  |
+| `ODE.hasDerivAt_fderiv_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationalEquation.lean`, line 153 | `thm:variational-equation` | Tau Ceti |  |
+| `ODE.hasDerivAt_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 301 | `thm:integral-curves-of-time-dependent-fields` | Tau Ceti |  |
+| `ODE.hasDerivAt_nonautonomousSolution_initialTime` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationalEquation.lean`, line 220 | `thm:variational-equation` | Tau Ceti |  |
+| `ODE.hasFDerivAt_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationalEquation.lean`, line 87 | `thm:derivative-with-respect-to-parameters`, `thm:variational-equation` | Tau Ceti |  |
+| `ODE.measurePreserving_nonautonomousSolution` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Volume.lean`, line 96 | `thm:volume-under-evolution-maps` | Tau Ceti |  |
+| `ODE.nonautonomousSolution` | Tau Ceti | def | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 288 | `def:evolution-family` | Tau Ceti |  |
+| `ODE.nonautonomousSolution_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 323 | `thm:evolution-family` | Tau Ceti |  |
+| `ODE.nonautonomousSolution_self` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 295 | `thm:evolution-family`, `thm:integral-curves-of-time-dependent-fields` | Tau Ceti |  |
+| `ODE.nonautonomousSolution_trans` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 355 | `thm:evolution-family` | Tau Ceti |  |
+| `OnePoint.existsUnique_pgl_smul_zero_one_infty_eq` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/MultipleTransitivity.lean`, line 115 | `ex:small-projective-spaces`, `thm:projective-linear-group-on-frames` | Tau Ceti |  |
+| `OnePoint.instIsMultiplyPretransitivePGL` | Tau Ceti | instance | `TauCeti/Topology/Compactification/OnePoint/MultipleTransitivity.lean`, line 151 | `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `OpenPartialHomeomorph.exists_mem_maximalAtlas_apply_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/ContMDiff/Atlas.lean`, line 327 | `prop:maximal-smooth-atlas` | Tau Ceti |  |
 | `OpenPartialHomeomorph.toDiffeomorphSourceTarget` | Tau Ceti | def | `TauCeti/Geometry/Manifold/ContMDiff/Atlas.lean`, line 362 | `prop:diffeomorphisms-charts` | Tau Ceti |  |
 | `Order.PFilter.isCentered` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 221 | `prop:filters-conditions`, `prop:linked-centred` | Tau Ceti |  |
@@ -19727,13 +21726,15 @@ group.
 | `Polynomial.Monic.exists_countP_roots_mem_ball_eq_rootMultiplicity` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean`, line 228 | `thm:eigenvalues-in-separated-gershgorin-discs` | Tau Ceti |  |
 | `Polynomial.Monic.exists_rel_roots_norm_sub_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean`, line 243 | `thm:eigenvalues-in-separated-gershgorin-discs` | Tau Ceti |  |
 | `Polynomial.addGaussValuation` | Tau Ceti | def | `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`, line 54 | `thm:gauss-extension` | Tau Ceti |  |
+| `Polynomial.binaryResultant_toTupleMvPolynomial` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean`, line 306 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
 | `Polynomial.charpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 187 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.companion` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 102 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.companion_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 109 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.existsUnique_isRoot_addVal_lt` | Tau Ceti | theorem | `TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean`, line 194 | `thm:hensel-lemma`, `thm:henselian-valued-fields` | Tau Ceti |  |
-| `Polynomial.existsUnique_isRoot_sub_mem` | Tau Ceti | theorem | `TauCeti/RingTheory/Henselian/Basic.lean`, line 230 | `prop:henselian-local-rings`, `thm:adically-complete-hensel` | Tau Ceti |  |
+| `Polynomial.existsUnique_isRoot_sub_mem` | Tau Ceti | theorem | `TauCeti/RingTheory/Henselian/Basic.lean`, line 230 | `cor:lifting-of-simple-roots`, `prop:henselian-local-rings`, `thm:adically-complete-hensel` | Tau Ceti |  |
 | `Polynomial.exists_isRoot_addVal_eval_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean`, line 133 | `thm:hensel-lemma`, `thm:henselian-valued-fields` | Tau Ceti |  |
 | `Polynomial.hensels_lemma_with_dist` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/Hensel.lean`, line 51 | `thm:hensel-lemma` | Tau Ceti |  |
+| `Polynomial.homogenize_eq_C_mul_X_pow_mul_prod` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/Homogenize/Basic.lean`, line 135 | `lem:linear-factors-of-binary-forms` | Tau Ceti |  |
 | `Polynomial.le_addGaussValuation_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`, line 73 | `thm:gauss-extension` | Tau Ceti |  |
 | `Polynomial.leftMulMatrix_root_eq_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 170 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible.lean`, line 56 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
@@ -19741,6 +21742,7 @@ group.
 | `Polynomial.natCard_gal_dvd_factorial_natDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/GaloisGroups/Degree.lean`, line 80 | `prop:galois-group-roots` | Tau Ceti |  |
 | `Polynomial.natCast_mul_ncard_monicIrreduciblesOfDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible/Count.lean`, line 115 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `Polynomial.norm_coeff_mul_pow_le_norm_coeff_zero_of_irreducible` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Unbundled/SpectralNorm/Irreducible.lean`, line 80 | `prop:extensions-of-henselian-fields` | Tau Ceti |  |
+| `Polynomial.resultant_mul_left_of_natDegree_le` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/Resultant/Basic.lean`, line 175 | `prop:multiplicativity-of-the-resultant` | Tau Ceti |  |
 | `Polynomial.separable_X_pow_card_pow_sub_X` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Polynomial.lean`, line 64 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `Polynomial.sum_divisors_mul_ncard_monicIrreduciblesOfDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible/Count.lean`, line 71 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `PositiveContinuousLinearMap.denseRange_gnsNonUnitalStarAlgHom_gnsNonUnitalVector` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/GNS/Unitization/Basic.lean`, line 207 | `thm:gns` | Tau Ceti |  |
@@ -19762,14 +21764,32 @@ group.
 | `PowerSeries.adicEval₂Hom_X` | Tau Ceti | theorem | `TauCeti/RingTheory/PowerSeries/Evaluation.lean`, line 382 | `prop:p-adic-integers-power-series` | Tau Ceti |  |
 | `PreErgodic.condExp_invariants_ae_eq_average` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/InvariantSigma.lean`, line 202 | `thm:mean-ergodic-theorem-for-ergodic-maps` | Tau Ceti |  |
 | `PreErgodic.condExp_invariants_ae_eq_integral` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/InvariantSigma.lean`, line 221 | `thm:ergodicity-and-averages` | Tau Ceti |  |
+| `ProbabilityTheory.Kernel.measurable_countablePartitionEntropy` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Kernel.lean`, line 27 | `prop:entropy-under-a-kernel` | Tau Ceti |  |
+| `Projectivization.affineChart` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 152 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
+| `Projectivization.affineChart_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 185 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
+| `Projectivization.affineChart_source` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 175 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
+| `Projectivization.affineChart_symm_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 201 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
+| `Projectivization.affineChart_target` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 179 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
+| `Projectivization.affineOpen` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 75 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.contMDiffAt_of_eventually_eq_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/Projectivization.lean`, line 193 | `prop:smooth-maps-sphere` | Tau Ceti |  |
 | `Projectivization.exists_norm_eq_one_mk_eq` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Projectivization.lean`, line 328 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
+| `Projectivization.finrank_submodule_sup_submodule` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Collinear.lean`, line 72 | `thm:veblen-young-axiom` | Tau Ceti |  |
+| `Projectivization.independent_map_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Independence.lean`, line 47 | `prop:independent-points` | Tau Ceti |  |
+| `Projectivization.independent_mk_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Independence.lean`, line 31 | `prop:independent-points` | Tau Ceti |  |
 | `Projectivization.instChartedSpace` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Projectivization.lean`, line 68 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
 | `Projectivization.instCompactSpace` | Tau Ceti | instance | `TauCeti/Topology/Algebra/Projectivization.lean`, line 337 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
 | `Projectivization.instIsManifold` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Projectivization.lean`, line 104 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
+| `Projectivization.instIsMultiplyPretransitiveGLThree` | Tau Ceti | instance | `TauCeti/LinearAlgebra/Projectivization/MultipleTransitivity.lean`, line 70 | `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `Projectivization.instSecondCountableTopology` | Tau Ceti | instance | `TauCeti/Topology/Algebra/Projectivization.lean`, line 248 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
 | `Projectivization.instT2Space` | Tau Ceti | instance | `TauCeti/Topology/Algebra/Projectivization.lean`, line 310 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
+| `Projectivization.isCollinear_triple_iff_submodule_le_sup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Collinear.lean`, line 105 | `thm:veblen-young-axiom` | Tau Ceti |  |
 | `Projectivization.isSmoothEmbedding_projector` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Projectivization/Projector.lean`, line 109 | `ex:projective-space-embedding` | Tau Ceti |  |
+| `Projectivization.map_smul_eq_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Basic.lean`, line 416 | `prop:projective-maps` | Tau Ceti |  |
+| `Projectivization.meet_unique` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Collinear.lean`, line 138 | `thm:veblen-young-axiom` | Tau Ceti |  |
+| `Projectivization.mk_mem_affineOpen_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 86 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
+| `Projectivization.preservesLines_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Collineation.lean`, line 45 | `thm:projective-subspaces-and-linear-subspaces` | Tau Ceti |  |
+| `Projectivization.stabilizer_eq_center` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/MultipleTransitivity.lean`, line 85 | `thm:projective-linear-group-on-frames` | Tau Ceti |  |
+| `Projectivization.submodule_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Basic.lean`, line 319 | `prop:projective-maps` | Tau Ceti |  |
 | `ProperCone.leftIdeal` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean`, line 366 | `thm:hereditary-left-ideals` | Tau Ceti |  |
 | `QuadraticAlgebra.discr_eq_iff_isFundamentalDiscr` | Tau Ceti | theorem | `TauCeti/NumberTheory/QuadraticOrder/Field.lean`, line 67 | `thm:quadratic-fields` | Tau Ceti |  |
 | `QuadraticForm.IsometryEquiv.tmulProd` | Tau Ceti | def | `TauCeti/LinearAlgebra/QuadraticForm/TensorProduct.lean`, line 142 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
@@ -19823,6 +21843,8 @@ group.
 | `Real.convergent_eq_self_of_terminatedAt` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Basic.lean`, line 151 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
 | `Real.exists_eq_mul_convDen_add_mul_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 240 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
 | `Real.isCoprime_convNum_convDen` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 110 | `prop:convergents-of-continued-fractions` | Tau Ceti |  |
+| `Real.mul_log_sub_mul_log_ge` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean`, line 134 | `lem:entropy-function` | Tau Ceti |  |
+| `Real.negMulLog_add_le` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean`, line 438 | `lem:entropy-function` | Tau Ceti |  |
 | `Real.partQuot` | Tau Ceti | def | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/Convergents.lean`, line 163 | `def:continued-fraction-expansion` | Tau Ceti |  |
 | `Real.partQuot_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 84 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `RelSeries.exists_relSeries_isCompositionStep_refinement` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Refinement.lean`, line 37 | `prop:composition-series-existence`, `thm:jordan-holder-groups` | Tau Ceti |  |
@@ -19857,6 +21879,10 @@ group.
 | `RootPairing.Base.nonempty_equiv_iff_classifiedDynkinType_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FiniteType/Classification.lean`, line 222 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `RootPairing.Base.semidirectProductMulEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean`, line 251 | `thm:cartan-matrix-determines-root-system` | Tau Ceti |  |
 | `RootPairing.Component` | Tau Ceti | abbrev | `TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean`, line 97 | `thm:root-system-decomposition` | Tau Ceti |  |
+| `RootPairing.Equiv.geckLieEquivOfEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean`, line 308 | `cor:geck-independence` | Tau Ceti |  |
+| `RootPairing.Equiv.geckLieEquivOfEquiv_e` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean`, line 338 | `cor:geck-independence` | Tau Ceti |  |
+| `RootPairing.Equiv.geckLieEquivOfEquiv_f` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean`, line 348 | `cor:geck-independence` | Tau Ceti |  |
+| `RootPairing.Equiv.geckLieEquivOfEquiv_h` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean`, line 328 | `cor:geck-independence` | Tau Ceti |  |
 | `RootPairing.Equiv.indexHom_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Group.lean`, line 157 | `prop:root-system-weyl-group` | Tau Ceti |  |
 | `RootPairing.Hom.rootForm_weightMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/InvariantForm/Hom.lean`, line 61 | `thm:root-system-canonical-form` | Tau Ceti |  |
 | `RootPairing.InvariantForm.existsUnique_form_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/InvariantForm/UniqueScale.lean`, line 93 | `prop:invariant-forms-irreducible` | Tau Ceti |  |
@@ -19955,6 +21981,10 @@ group.
 | `Set.IsLipschitzDomain.frontier_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 515 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
 | `Set.IsLipschitzDomain.interior_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 497 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
 | `Set.MapsTo.forwardOrbit_subset_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 87 | `prop:flow-orbits` | Tau Ceti |  |
+| `Set.MapsTo.mem_periodicPts` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 284 | `prop:periodic-finite` | Tau Ceti |  |
+| `Set.MapsTo.monotone_iterate_of_le_map` | Tau Ceti | theorem | `TauCeti/Order/Iterate.lean`, line 32 | `thm:monotone-iteration` | Tau Ceti |  |
+| `Set.MapsTo.tendsto_iterate_of_le_map` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Topology.lean`, line 45 | `thm:monotone-iteration` | Tau Ceti |  |
+| `Set.MapsTo.tendsto_iterate_of_le_map_of_mem_Ioc` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Topology.lean`, line 62 | `thm:monotone-iteration` | Tau Ceti |  |
 | `Set.Subsingleton.isDeltaSystem` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 108 | `prop:delta-system-basic` | Tau Ceti |  |
 | `Set.hasC2HolderBoundary_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Holder/C2HolderBoundary/Basic.lean`, line 52 | `def:boundary-class-ck-alpha` | Tau Ceti |  |
 | `Set.isCentered_empty` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 127 | `prop:linked-centred` | Tau Ceti |  |
@@ -20127,14 +22157,17 @@ group.
 | `Submodule.discr_eq_cardQuot_sq_mul_discr` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Discriminant/OfIntegralBasis.lean`, line 178 | `prop:discriminant-index` | Tau Ceti |  |
 | `Submodule.exists_dual_eq_infDist` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 89 | `cor:distance-functional` | Tau Ceti |  |
 | `Submodule.exists_infDist_eq_dist_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/FiniteDimension/InfDist.lean`, line 40 | `lem:riesz-lemma` | Tau Ceti |  |
+| `Submodule.exists_linearIndependent_iInf_ker_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dual/Codimension.lean`, line 138 | `ex:linear-systems-and-affine-subspaces`, `thm:projective-dimension-formula` | Tau Ceti |  |
 | `Submodule.finrank_add_finrank_orthogonalBilin` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SesquilinearForm/Rank.lean`, line 29 | `thm:orthogonal-complements-of-sesquilinear-forms` | Tau Ceti |  |
 | `Submodule.finrank_map₂_tensorProductMk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/TensorProduct.lean`, line 32 | `thm:determinant-and-rank-of-kronecker-products` | Tau Ceti |  |
 | `Submodule.free_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 56 | `thm:submodules-of-free-modules-over-pid` | Tau Ceti |  |
 | `Submodule.free_of_projective_of_isPrincipalIdealRing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/FreeModule/PID.lean`, line 124 | `cor:torsion-free-and-projective-modules-over-pid` | Tau Ceti |  |
+| `Submodule.inf_ne_bot_of_finrank_lt` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/Submodule.lean`, line 113 | `thm:projective-dimension-formula` | Tau Ceti |  |
 | `Submodule.isClosed_iff_isClosed_inter_closedBall_zero_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean`, line 284 | `thm:krein-smulian` | Tau Ceti |  |
 | `Submodule.isClosed_map_orthogonalBilin_topDualPairing_flip` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakDual/Annihilator.lean`, line 83 | `prop:weak-star-closed-subspaces` | Tau Ceti |  |
 | `Submodule.isClosed_orthogonalBilin_topDualPairing` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 56 | `prop:annihilators` | Tau Ceti |  |
 | `Submodule.isClosed_orthogonalBilin_topDualPairing_flip` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Annihilator.lean`, line 61 | `prop:annihilators`, `thm:closed-range` | Tau Ceti |  |
+| `Submodule.isLeast_card_iInf_ker_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dual/Codimension.lean`, line 151 | `ex:linear-systems-and-affine-subspaces`, `thm:projective-dimension-formula` | Tau Ceti |  |
 | `Submodule.isSubtractive_subtractiveClosure` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 68 | `prop:subtractive-kernels` | Tau Ceti |  |
 | `Submodule.le_jacobson_iff_forall_isIdempotentElem_eq_zero_of_isAlgebraic` | Tau Ceti | theorem | `TauCeti/RingTheory/Idempotents/Algebraic.lean`, line 126 | `prop:algebraic-radical` | Tau Ceti |  |
 | `Submodule.map_orthogonalBilin_flip_orthogonalBilin_eq_topologicalClosure` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakDual/Annihilator.lean`, line 103 | `prop:annihilators`, `prop:weak-star-closed-subspaces` | Tau Ceti |  |
@@ -20199,6 +22232,7 @@ group.
 | `SymmetricPower.toTensorPower_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SymmetricPower/Basic.lean`, line 272 | `thm:symmetrisation-and-symmetric-tensors` | Tau Ceti |  |
 | `SymmetricPower.toTensorPower_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SymmetricPower/Basic.lean`, line 232 | `thm:symmetrisation-and-symmetric-tensors` | Tau Ceti |  |
 | `SymmetricPower.toTensorPower_tprod` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SymmetricPower/Basic.lean`, line 240 | `thm:symmetrisation-and-symmetric-tensors` | Tau Ceti |  |
+| `TauCeti.AddCircle.denseRange_coe_add_mul_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Kronecker.lean`, line 239 | `cor:kronecker-theorem-for-linear-flows` | Tau Ceti |  |
 | `TauCeti.AddCommGroup.existsUnique_invariantFactors` | Tau Ceti | theorem | `TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean`, line 260 | `def:invariant-factors`, `thm:structure-of-modules-over-pid` | Tau Ceti |  |
 | `TauCeti.AddCommGroup.getLast_invariantFactors` | Tau Ceti | theorem | `TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean`, line 339 | `cor:annihilator-and-number-of-generators` | Tau Ceti |  |
 | `TauCeti.AddCommGroup.invariantFactors` | Tau Ceti | def | `TauCeti/GroupTheory/FiniteAbelian/InvariantFactors.lean`, line 273 | `def:invariant-factors` | Tau Ceti |  |
@@ -20270,6 +22304,8 @@ group.
 | `TauCeti.BrauerGroup.mk_base` | Tau Ceti | theorem | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 197 | `def:brauer-group` | Tau Ceti |  |
 | `TauCeti.BrauerGroup.mk_op` | Tau Ceti | theorem | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 203 | `thm:brauer-group` | Tau Ceti |  |
 | `TauCeti.BrauerGroup.mk_tensorProduct` | Tau Ceti | theorem | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 192 | `def:brauer-group` | Tau Ceti |  |
+| `TauCeti.BundleSubspace.continuousOn_projectionInCoordinates` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Complementary/Projection.lean`, line 267 | `thm:complementary-families-of-subspaces`, `thm:continuity-of-the-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.BundleSubspace.isLocallyConstant_finrank` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Complementary/Projection.lean`, line 275 | `cor:dimensions-of-complementary-families` | Tau Ceti |  |
 | `TauCeti.CARAlgebra` | Tau Ceti | abbrev | `TauCeti/Analysis/CStarAlgebra/CARAlgebra.lean`, line 105 | `ex:af-examples` | Tau Ceti |  |
 | `TauCeti.CARAlgebra.forall_isClosed_eq_bot_or_eq_top` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CARAlgebra.lean`, line 114 | `cor:uhf-simple` | Tau Ceti |  |
 | `TauCeti.CStarAction` | Tau Ceti | structure | `TauCeti/Analysis/CStarAlgebra/Action/Basic.lean`, line 41 | `def:cstar-dynamical-system` | Tau Ceti |  |
@@ -20419,6 +22455,8 @@ group.
 | `TauCeti.CuspidalCurveExample.param_injective` | Tau Ceti | theorem | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 121 | `ex:integral-extensions` | Tau Ceti |  |
 | `TauCeti.DeligneTorus.tautologicalSplitting` | Tau Ceti | def | `TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean`, line 186 | `ex:tensor-products-of-fields` | Tau Ceti |  |
 | `TauCeti.DeligneTorus.tautologicalSplitting_tmul` | Tau Ceti | theorem | `TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean`, line 190 | `ex:tensor-products-of-fields` | Tau Ceti |  |
+| `TauCeti.DerivedCategory.Bounded.Qh` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/Bounded/Localization.lean`, line 60 | `thm:bounded-derived-categories` | Tau Ceti |  |
+| `TauCeti.DerivedCategory.Bounded.QhCompιIsoιCompQh` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/Bounded/Localization.lean`, line 72 | `thm:bounded-derived-categories` | Tau Ceti |  |
 | `TauCeti.Divisor.degree_principal` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/Divisor/ProductFormula.lean`, line 251 | `prop:product-formula` | Tau Ceti |  |
 | `TauCeti.DoubleCentralizerStrict` | Tau Ceti | structure | `TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean`, line 59 | `def:strict-topology` | Tau Ceti |  |
 | `TauCeti.DoubleCentralizerStrict.congrHomeomorph` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Extension.lean`, line 146 | `prop:multiplier-extension` | Tau Ceti |  |
@@ -20426,6 +22464,7 @@ group.
 | `TauCeti.DoubleCentralizerStrict.instCompleteSpace` | Tau Ceti | instance | `TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean`, line 560 | `def:strict-topology` | Tau Ceti |  |
 | `TauCeti.DoubleCentralizerStrict.seminorm_apply` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean`, line 340 | `def:strict-topology` | Tau Ceti |  |
 | `TauCeti.DoubleCentralizerStrict.withSeminorms` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean`, line 370 | `def:strict-topology` | Tau Ceti |  |
+| `TauCeti.DynkinType.finrank_lieAlgebra` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Dimension.lean`, line 27 | `thm:lie-algebra-of-root-system` | Tau Ceti |  |
 | `TauCeti.DynkinType.g2SimplyConnectedBase` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean`, line 324 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.DynkinType.g2SimplyConnectedRootDatum` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean`, line 204 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.DynkinType.hasCartanType_rationalRootSystem` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean`, line 272 | `ex:classical-cartan-matrices` | Tau Ceti |  |
@@ -20434,7 +22473,11 @@ group.
 | `TauCeti.DynkinType.hasCartanType_typeCSimplyConnectedRootDatum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/C/Datum.lean`, line 632 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `TauCeti.DynkinType.hasCartanType_typeDSimplyConnectedRootDatum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/D/Basic.lean`, line 508 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `TauCeti.DynkinType.instIsIrreducibleRationalRootSystem` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean`, line 278 | `ex:classical-cartan-matrices` | Tau Ceti |  |
+| `TauCeti.DynkinType.instIsKillingLieAlgebra` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Killing.lean`, line 58 | `thm:lie-algebra-of-root-system` | Tau Ceti |  |
+| `TauCeti.DynkinType.instIsKillingLieAlgebraBaseChange` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Killing.lean`, line 75 | `thm:lie-algebra-of-root-system` | Tau Ceti |  |
+| `TauCeti.DynkinType.lieAlgebra` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Basic.lean`, line 133 | `thm:lie-algebra-of-root-system` | Tau Ceti |  |
 | `TauCeti.DynkinType.rationalRootSystem` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean`, line 82 | `ex:classical-root-systems` | Tau Ceti |  |
+| `TauCeti.DynkinType.rationalRootSystemEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Root/System.lean`, line 91 | `thm:lie-algebra-of-root-system` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeASimplyConnectedBase` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean`, line 526 | `ex:classical-bases` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeASimplyConnectedRootDatum` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean`, line 310 | `ex:classical-root-systems` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeAWeylGroupEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Weyl/TypeA/Basic.lean`, line 112 | `ex:classical-root-systems` | Tau Ceti |  |
@@ -20457,6 +22500,13 @@ group.
 | `TauCeti.ExactStructure` | Tau Ceti | structure | `TauCeti/CategoryTheory/Exact/ExactStructure.lean`, line 263 | `def:exact-structure` | Tau Ceti |  |
 | `TauCeti.ExactStructure.EnoughInjectives` | Tau Ceti | structure | `TauCeti/CategoryTheory/Exact/Injective.lean`, line 194 | `def:projective-injective` | Tau Ceti |  |
 | `TauCeti.ExactStructure.EnoughProjectives` | Tau Ceti | structure | `TauCeti/CategoryTheory/Exact/Projective.lean`, line 289 | `def:projective-injective` | Tau Ceti |  |
+| `TauCeti.ExactStructure.Ext1.toExt` | Tau Ceti | def | `TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean`, line 69 | `thm:extensions-and-ext` | Tau Ceti |  |
+| `TauCeti.ExactStructure.Ext1.toExt_add` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean`, line 134 | `thm:extensions-and-ext` | Tau Ceti |  |
+| `TauCeti.ExactStructure.Ext1.toExt_injective` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean`, line 89 | `thm:extensions-and-ext` | Tau Ceti |  |
+| `TauCeti.ExactStructure.Ext1.toExt_surjective` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean`, line 167 | `thm:extensions-and-ext` | Tau Ceti |  |
+| `TauCeti.ExactStructure.Ext1.toExt_zero` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean`, line 122 | `thm:extensions-and-ext` | Tau Ceti |  |
+| `TauCeti.ExactStructure.Extension` | Tau Ceti | structure | `TauCeti/CategoryTheory/Exact/YonedaExt/Basic.lean`, line 99 | `def:class-of-an-extension` | Tau Ceti |  |
+| `TauCeti.ExactStructure.Extension.Rel` | Tau Ceti | def | `TauCeti/CategoryTheory/Exact/YonedaExt/Basic.lean`, line 165 | `def:class-of-an-extension` | Tau Ceti |  |
 | `TauCeti.ExactStructure.IsConflationExact` | Tau Ceti | structure | `TauCeti/CategoryTheory/Exact/Functor.lean`, line 78 | `def:exact-functor-exact-categories` | Tau Ceti |  |
 | `TauCeti.ExactStructure.IsConflationExact.map_isPullback` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/AdmissibleBaseChange.lean`, line 59 | `def:exact-functor-exact-categories` | Tau Ceti |  |
 | `TauCeti.ExactStructure.IsConflationExact.map_isPushout` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/AdmissibleBaseChange.lean`, line 44 | `def:exact-functor-exact-categories` | Tau Ceti |  |
@@ -20465,10 +22515,10 @@ group.
 | `TauCeti.ExactStructure.IsExtensionClosed.isClosedUnderIsomorphisms` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/ExtensionClosed.lean`, line 114 | `def:thick-subcategory` | Tau Ceti |  |
 | `TauCeti.ExactStructure.IsInflation` | Tau Ceti | abbrev | `TauCeti/CategoryTheory/Exact/ExactStructure.lean`, line 301 | `def:exact-structure` | Tau Ceti |  |
 | `TauCeti.ExactStructure.ReflectsConflations` | Tau Ceti | structure | `TauCeti/CategoryTheory/Exact/Functor.lean`, line 150 | `def:exact-functor-exact-categories` | Tau Ceti |  |
-| `TauCeti.ExactStructure.abelian` | Tau Ceti | def | `TauCeti/CategoryTheory/Exact/Abelian.lean`, line 127 | `thm:abelian-properties`, `thm:diagram-lemmas` | Tau Ceti |  |
+| `TauCeti.ExactStructure.abelian` | Tau Ceti | def | `TauCeti/CategoryTheory/Exact/Abelian.lean`, line 127 | `thm:abelian-properties`, `thm:diagram-lemmas`, `thm:nine-lemma` | Tau Ceti |  |
 | `TauCeti.ExactStructure.abelian_isInflation_iff` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/Abelian.lean`, line 182 | `thm:abelian-properties` | Tau Ceti |  |
-| `TauCeti.ExactStructure.conflation_X₁_iff_conflation_X₃` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/ThreeByThree.lean`, line 244 | `thm:diagram-lemmas` | Tau Ceti |  |
-| `TauCeti.ExactStructure.conflation_X₂_of_conflation_X₁_of_conflation_X₃` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/ThreeByThree.lean`, line 254 | `thm:diagram-lemmas` | Tau Ceti |  |
+| `TauCeti.ExactStructure.conflation_X₁_iff_conflation_X₃` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/ThreeByThree.lean`, line 244 | `thm:diagram-lemmas`, `thm:nine-lemma` | Tau Ceti |  |
+| `TauCeti.ExactStructure.conflation_X₂_of_conflation_X₁_of_conflation_X₃` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/ThreeByThree.lean`, line 254 | `thm:diagram-lemmas`, `thm:nine-lemma` | Tau Ceti |  |
 | `TauCeti.ExactStructure.conflation_biprod` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/Biproduct.lean`, line 125 | `prop:exact-structure-properties` | Tau Ceti |  |
 | `TauCeti.ExactStructure.conflation_of_splitting` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/Split.lean`, line 477 | `prop:exact-structure-properties` | Tau Ceti |  |
 | `TauCeti.ExactStructure.conflation_shortComplex_iff_isPushout` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Exact/Bicartesian.lean`, line 245 | `prop:exact-structure-properties` | Tau Ceti |  |
@@ -20496,9 +22546,13 @@ group.
 | `TauCeti.Examples.Mixing.not_isMixingOfOrder_one_id_fairBit` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/Mixing/OfOrder.lean`, line 36 | `ex:mixing-and-nonmixing-maps` | Tau Ceti |  |
 | `TauCeti.Examples.NonwanderingSet.nonwanderingSet_add_one` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/NonwanderingSet.lean`, line 32 | `ex:non-wandering-points` | Tau Ceti |  |
 | `TauCeti.Examples.NonwanderingSet.nonwanderingSet_sqMap` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/NonwanderingSet.lean`, line 55 | `ex:non-wandering-points` | Tau Ceti |  |
+| `TauCeti.Examples.catCLE_vMinus` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean`, line 127 | `ex:hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.Examples.catCLE_vPlus` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean`, line 119 | `ex:hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.Examples.catSplitting` | Tau Ceti | def | `TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean`, line 179 | `ex:hyperbolic-sets` | Tau Ceti |  |
 | `TauCeti.Examples.hasStrongSpecification_shift_piNat` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Specification/FullShift.lean`, line 86 | `prop:specification-of-one-sided-full-shifts` | Tau Ceti |  |
 | `TauCeti.Examples.hasWeakSpecification_of_eq_or_apply_eq` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Specification/Swap.lean`, line 56 | `ex:exchange-of-two-points` | Tau Ceti |  |
 | `TauCeti.Examples.not_hasStrongSpecification_of_eq_or_apply_eq` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Specification/Swap.lean`, line 95 | `ex:exchange-of-two-points` | Tau Ceti |  |
+| `TauCeti.Examples.not_isHyperbolicSet_rotation` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/HyperbolicSet/Rotation.lean`, line 42 | `ex:hyperbolic-sets` | Tau Ceti |  |
 | `TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean`, line 404 | `prop:contraction-exterior-algebra` | Tau Ceti |  |
 | `TauCeti.ExteriorAlgebra.contractLeft_ιMulti` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean`, line 434 | `prop:contraction-exterior-algebra` | Tau Ceti |  |
 | `TauCeti.ExteriorAlgebra.mul_eq_neg_one_pow_smul_mul_of_mem` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Basic.lean`, line 805 | `prop:exterior-product-rules`, `thm:pairing-of-complementary-exterior-powers` | Tau Ceti |  |
@@ -20963,6 +23017,7 @@ group.
 | `TauCeti.HasLaplace.const_smul` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Basic.lean`, line 267 | `prop:laplace-rules` | Tau Ceti |  |
 | `TauCeti.HasLaplace.indicator_Ici_comp_sub_right` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Basic.lean`, line 384 | `prop:laplace-rules` | Tau Ceti |  |
 | `TauCeti.HasLaplace.integrableOn_of_re_le` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Basic.lean`, line 434 | `prop:laplace-half-plane` | Tau Ceti |  |
+| `TauCeti.HasLocalSubbundleFrames.vectorBundle` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/Subbundle.lean`, line 765 | `cor:local-bases-of-the-hyperbolic-splitting` | Tau Ceti |  |
 | `TauCeti.HasMinMaxLowerBound.exists_singularValue_le_compression` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean`, line 491 | `thm:singular-values-min-max` | Tau Ceti |  |
 | `TauCeti.HasMinMaxLowerBound.isLUB_singularValue` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean`, line 449 | `thm:singular-values-min-max` | Tau Ceti |  |
 | `TauCeti.HasMinMaxLowerBound.of_completeSpace` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean`, line 465 | `thm:singular-values-min-max` | Tau Ceti |  |
@@ -21011,6 +23066,20 @@ group.
 | `TauCeti.HasWeakSpecification.of_semiconj_surjective` | Tau Ceti | theorem | `TauCeti/Dynamics/Specification/Basic.lean`, line 215 | `thm:specification-of-factors` | Tau Ceti |  |
 | `TauCeti.HolderSpace.nnHolderNorm_le_interpolate` | Tau Ceti | theorem | `TauCeti/Analysis/Holder/Inclusion.lean`, line 209 | `prop:holder-space-basic` | Tau Ceti |  |
 | `TauCeti.HolderSpace.one_le_norm_truncatedCusp_sub_of_differentiableAt` | Tau Ceti | theorem | `TauCeti/Analysis/Holder/Little/Cusp.lean`, line 145 | `ex:holder-cusp` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift` | Tau Ceti | structure | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 76 | `def:homogeneous-lift` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.binaryResultant_forms_ofGL` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 237 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.eval` | Tau Ceti | def | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 97 | `def:homogeneous-lift` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.eval_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 153 | `prop:properties-of-homogeneous-lifts` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.eval_map` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 336 | `prop:properties-of-homogeneous-lifts` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.eval_ofGL` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 244 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.eval_ofPolynomial` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 273 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.eval_ofPolynomial_one_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 283 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.eval_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 107 | `prop:properties-of-homogeneous-lifts` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.exists_sum_mul_forms_eq_X_pow` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 121 | `prop:properties-of-homogeneous-lifts` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.map` | Tau Ceti | def | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 320 | `def:homogeneous-lift` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.ofGL` | Tau Ceti | def | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 222 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.ofPolynomial` | Tau Ceti | def | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 257 | `prop:lifts-of-matrices-and-polynomials` | Tau Ceti |  |
+| `TauCeti.HomogeneousLift.smul_eval` | Tau Ceti | theorem | `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, line 193 | `prop:properties-of-homogeneous-lifts` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation` | Tau Ceti | structure | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean`, line 83 | `def:orientation-manifold` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.abs_mul_simplicialVolume_le` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/SimplicialVolume.lean`, line 126 | `prop:simplicial-volume-degree` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.comap` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/OpenEmbedding.lean`, line 181 | `prop:orientations-coverings` | Tau Ceti |  |
@@ -21032,6 +23101,7 @@ group.
 | `TauCeti.HomologicalOrientation.simplicialVolume_eq_of_homotopyEquiv` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/SimplicialVolume.lean`, line 150 | `prop:simplicial-volume-degree` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.simplicialVolume_eq_zero_of_one_lt_abs` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/SimplicialVolume.lean`, line 139 | `prop:simplicial-volume-degree` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.surjective_of_degree_ne_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean`, line 321 | `prop:degree-manifolds` | Tau Ceti |  |
+| `TauCeti.HomotopyCategory.bounded` | Tau Ceti | def | `TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean`, line 212 | `def:bounded-complexes` | Tau Ceti |  |
 | `TauCeti.HurewiczOne.hurewiczHomologyAddEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/One/Basic.lean`, line 797 | `thm:first-homology-fundamental-group` | Tau Ceti |  |
 | `TauCeti.HurewiczOne.hurewiczHomologyAddEquiv_ofMul_of_mk` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/One/Basic.lean`, line 808 | `thm:first-homology-fundamental-group` | Tau Ceti |  |
 | `TauCeti.HyperbolicMetric` | Tau Ceti | structure | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic.lean`, line 51 | `def:hyperbolic-manifold` | Tau Ceti |  |
@@ -21039,9 +23109,40 @@ group.
 | `TauCeti.HyperbolicMetric.hasConstantSectionalCurvature` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic.lean`, line 131 | `def:hyperbolic-manifold` | Tau Ceti |  |
 | `TauCeti.HyperbolicMetric.hasFiniteVolume_of_compactSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/FiniteVolume.lean`, line 82 | `prop:hyperbolic-manifold-volume` | Tau Ceti |  |
 | `TauCeti.HyperbolicMetric.hypVolumeOfMetric_eq_of_metric_eq_rescale` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/ClosedSurface.lean`, line 221 | `thm:hyperbolic-metric-conformal-class` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting` | Tau Ceti | structure | `TauCeti/Dynamics/HyperbolicSet/Basic.lean`, line 82 | `def:hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.changeMetric` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/MetricChange.lean`, line 77 | `cor:hyperbolic-sets-and-the-metric` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.changeMetric_rate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/MetricChange.lean`, line 109 | `cor:hyperbolic-sets-and-the-metric` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.changeMetric_stable` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/MetricChange.lean`, line 116 | `cor:hyperbolic-sets-and-the-metric` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.changeMetric_unstable` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/MetricChange.lean`, line 123 | `cor:hyperbolic-sets-and-the-metric` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.eq_zero_of_forall_norm_mfderiv_iterate_le` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 213 | `cor:tangent-vectors-with-bounded-orbits` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_stable` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Closed.lean`, line 134 | `thm:continuity-of-the-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_unstable` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Closed.lean`, line 142 | `thm:continuity-of-the-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.isClosed_stableBundle` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Closed.lean`, line 118 | `thm:stable-and-unstable-bundles-are-closed` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.isClosed_unstableBundle` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Closed.lean`, line 127 | `thm:stable-and-unstable-bundles-are-closed` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.iterate` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Inverse.lean`, line 99 | `prop:hyperbolic-sets-of-inverses-and-powers` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.map` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean`, line 120 | `thm:conjugacy-of-hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.map_stable_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Inverse.lean`, line 84 | `prop:powers-of-the-derivative-on-a-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.map_unstable_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Inverse.lean`, line 90 | `prop:powers-of-the-derivative-on-a-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.mem_stable_iff_exists_bound_norm_mfderiv_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 130 | `thm:stable-and-unstable-vectors` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.mem_stable_iff_tendsto_norm_mfderiv_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 165 | `thm:stable-and-unstable-vectors` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.mem_unstable_iff_exists_bound_norm_mfderiv_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 204 | `thm:stable-and-unstable-vectors` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.mem_unstable_iff_tendsto_norm_mfderiv_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 221 | `thm:stable-and-unstable-vectors` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.rate_map` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean`, line 160 | `thm:conjugacy-of-hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.stableBundle` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Closed.lean`, line 61 | `def:stable-and-unstable-bundle` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.stableBundle_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Closed.lean`, line 104 | `thm:stable-and-unstable-bundles-are-closed` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.stable_eq_at` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 174 | `cor:uniqueness-of-the-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.stable_map` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean`, line 166 | `thm:conjugacy-of-hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.symm` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 188 | `prop:hyperbolic-sets-of-inverses-and-powers`, `prop:powers-of-the-derivative-on-a-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.unstableBundle` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Closed.lean`, line 66 | `def:stable-and-unstable-bundle` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.unstable_eq_at` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 228 | `cor:uniqueness-of-the-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.HyperbolicSplitting.unstable_map` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean`, line 174 | `thm:conjugacy-of-hyperbolic-sets` | Tau Ceti |  |
 | `TauCeti.Hyperboloid.lorentzForm_self_pos` | Tau Ceti | theorem | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 151 | `prop:hyperboloid-model` | Tau Ceti |  |
 | `TauCeti.Hyperboloid.mem_tangent` | Tau Ceti | theorem | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 88 | `prop:hyperboloid-model` | Tau Ceti |  |
 | `TauCeti.Hyperboloid.tangent` | Tau Ceti | def | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 80 | `prop:hyperboloid-model` | Tau Ceti |  |
+| `TauCeti.Hyperplane` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 61 | `prop:orthogonality-and-vector-product` | Tau Ceti |  |
+| `TauCeti.Hyperplane.finrank_submodule_add_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 146 | `prop:orthogonality-and-vector-product` | Tau Ceti |  |
+| `TauCeti.Hyperplane.mem_submodule_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 114 | `prop:orthogonality-and-vector-product` | Tau Ceti |  |
+| `TauCeti.Hyperplane.submodule_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 120 | `prop:orthogonality-and-vector-product` | Tau Ceti |  |
 | `TauCeti.IdempotentMonoid.kZeroEquiv` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Idempotent.lean`, line 191 | `def:k0-of-a-ring` | Tau Ceti |  |
 | `TauCeti.IntegralLattice` | Tau Ceti | structure | `TauCeti/LinearAlgebra/IntegralLattice/Basic.lean`, line 58 | `def:dual-lattice` | Tau Ceti |  |
 | `TauCeti.IntegralLattice.DiscriminantGroup` | Tau Ceti | abbrev | `TauCeti/LinearAlgebra/IntegralLattice/Discriminant/Group.lean`, line 108 | `def:dual-lattice` | Tau Ceti |  |
@@ -21096,6 +23197,10 @@ group.
 | `TauCeti.IsAdicComplete.existsUnique_eval_eq_zero_of_dvd_pow` | Tau Ceti | theorem | `TauCeti/RingTheory/AdicCompletion/Newton.lean`, line 356 | `thm:hensel-lemma` | Tau Ceti |  |
 | `TauCeti.IsAdicComplete.henselianLocalRing` | Tau Ceti | instance | `TauCeti/RingTheory/Henselian/Basic.lean`, line 109 | `prop:henselian-local-rings` | Tau Ceti |  |
 | `TauCeti.IsAmenable` | Tau Ceti | def | `TauCeti/Analysis/Normed/Algebra/Amenable/Basic.lean`, line 71 | `thm:bounded-cohomology-amenable` | Tau Ceti |  |
+| `TauCeti.IsAnosov` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Basic.lean`, line 114 | `def:anosov-diffeomorphism` | Tau Ceti |  |
+| `TauCeti.IsAnosov.iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Inverse.lean`, line 150 | `prop:hyperbolic-sets-of-inverses-and-powers` | Tau Ceti |  |
+| `TauCeti.IsAnosov.of_riemannianMetric` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/MetricChange.lean`, line 221 | `cor:hyperbolic-sets-and-the-metric` | Tau Ceti |  |
+| `TauCeti.IsAnosov.symm` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Inverse.lean`, line 145 | `prop:hyperbolic-sets-of-inverses-and-powers` | Tau Ceti |  |
 | `TauCeti.IsBarrier` | Tau Ceti | structure | `TauCeti/Analysis/PDE/Perron/Barrier.lean`, line 82 | `def:barrier` | Tau Ceti |  |
 | `TauCeti.IsBarrier.exists_isBarrier_of_inter` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 146 | `prop:barrier-local` | Tau Ceti |  |
 | `TauCeti.IsClosedHakenSurfaceEmbedding` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Haken.lean`, line 183 | `def:haken-manifold` | Tau Ceti |  |
@@ -21141,13 +23246,16 @@ group.
 | `TauCeti.IsFactorMap.fst_compProd` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean`, line 41 | `prop:factor-maps-of-products-with-kernels` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.id` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 77 | `prop:rules-for-factor-maps` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.isMixingOfOrder` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor/Mixing.lean`, line 52 | `thm:factors-and-higher-order-mixing` | Tau Ceti |  |
+| `TauCeti.IsFactorMap.measureEntropy_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean`, line 83 | `thm:measure-entropy-of-factors` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.measurePreserving_target` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 131 | `prop:images-of-invariant-measures` | Tau Ceti |  |
+| `TauCeti.IsFactorMap.partitionEntropyRate_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean`, line 73 | `thm:measure-entropy-of-factors` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.preErgodic` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 162 | `prop:factors-of-ergodic-maps` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 119 | `prop:factor-maps-of-products` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.smul_measure` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 113 | `prop:rules-for-factor-maps` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.snd` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 108 | `prop:factor-maps-of-products` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.snd_compProd` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean`, line 47 | `prop:factor-maps-of-products-with-kernels` | Tau Ceti |  |
 | `TauCeti.IsFactorMap.toUnit` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor.lean`, line 96 | `prop:factor-maps-of-products` | Tau Ceti |  |
+| `TauCeti.IsFactorMap.weakMixingSMul_iterateMulAct` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor/WeakMixing.lean`, line 34 | `thm:factors-of-weakly-mixing-actions` | Tau Ceti |  |
 | `TauCeti.IsFactorMapSMul` | Tau Ceti | structure | `TauCeti/Dynamics/Ergodic/Action/Factor.lean`, line 85 | `def:factor-map-of-actions`, `thm:factors-of-mixing-actions` | Tau Ceti |  |
 | `TauCeti.IsFactorMapSMul.ae_map_smul_factorDisintegration` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean`, line 143 | `thm:equivariance-of-fibre-measures` | Tau Ceti |  |
 | `TauCeti.IsFactorMapSMul.comp` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor.lean`, line 135 | `prop:rules-for-factor-maps-of-actions` | Tau Ceti |  |
@@ -21167,6 +23275,31 @@ group.
 | `TauCeti.IsFactorMapSMul.smulInvariantMeasure_relativeIndependentJoining` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean`, line 300 | `thm:invariance-of-the-relatively-independent-product` | Tau Ceti |  |
 | `TauCeti.IsFactorMapSMul.snd` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor.lean`, line 254 | `prop:rules-for-factor-maps-of-actions` | Tau Ceti |  |
 | `TauCeti.IsFactorMapSMul.toPUnit` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor.lean`, line 144 | `prop:rules-for-factor-maps-of-actions` | Tau Ceti |  |
+| `TauCeti.IsFactorMapSMul.weakMixingSMul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 199 | `thm:factors-of-weakly-mixing-actions` | Tau Ceti |  |
+| `TauCeti.IsFactorMapVAdd.isWeaklyMixing` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Descent.lean`, line 69 | `thm:factors-of-weakly-mixing-actions` | Tau Ceti |  |
+| `TauCeti.IsFlowOn` | Tau Ceti | structure | `TauCeti/Dynamics/Flow/Interval.lean`, line 67 | `def:evolution-family` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.antilipschitzWith` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 137 | `thm:evolution-maps-bi-lipschitz` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.bijective` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 336 | `thm:evolution-family` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.continuousOn` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 146 | `thm:evolution-maps-bi-lipschitz` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.continuousOn_fderiv` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 407 | `thm:variational-equation` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.continuousOn_of_logLipschitzWith` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 133 | `cor:homeomorphisms-of-log-lipschitz-fields` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.det_fderiv` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Volume.lean`, line 125 | `thm:liouville-formula` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.differentiable` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 389 | `thm:variational-equation` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.dist_le_exp_mul_dist_apply_rpow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 96 | `thm:hoelder-estimate-log-lipschitz` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.dist_le_exp_mul_dist_rpow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 82 | `thm:hoelder-estimate-log-lipschitz` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.dist_le_exp_mul_rpow_of_dist_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 142 | `prop:stability-of-log-lipschitz-flows` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.dist_le_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 158 | `prop:comparison-with-integral-curves` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.eqOn_of_logLipschitzWith` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 73 | `thm:integral-curves-of-log-lipschitz-fields` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.exists_homeomorph` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 344 | `thm:evolution-maps-bi-lipschitz` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.exists_homeomorph_of_logLipschitzWith` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 208 | `cor:homeomorphisms-of-log-lipschitz-fields` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.hasDerivWithinAt_fderiv` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 397 | `thm:variational-equation` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.hasDerivWithinAt_log_toReal` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Volume.lean`, line 180 | `thm:transport-of-densities` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.integral_integral_fderiv_comp_smul_eq_neg_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transport.lean`, line 97 | `thm:weak-transport-equation` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.integral_integral_fderiv_smul_eq_neg_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transport.lean`, line 157 | `thm:weak-transport-equation` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.lipschitzWith` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Interval.lean`, line 88 | `thm:evolution-maps-bi-lipschitz` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.map_withDensity` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Volume.lean`, line 163 | `thm:transport-of-densities` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.measurePreserving` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Volume.lean`, line 149 | `thm:volume-under-evolution-maps` | Tau Ceti |  |
+| `TauCeti.IsFlowOn.tendstoUniformlyOn_of_logLipschitzWith` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 157 | `prop:stability-of-log-lipschitz-flows` | Tau Ceti |  |
 | `TauCeti.IsFunctionField.ratFunc` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/Basic.lean`, line 122 | `prop:product-formula` | Tau Ceti |  |
 | `TauCeti.IsHaarSpace` | Tau Ceti | def | `TauCeti/Analysis/Approximation/HaarSpace.lean`, line 65 | `def:haar-space` | Tau Ceti |  |
 | `TauCeti.IsHereditary` | Tau Ceti | def | `TauCeti/Order/Hereditary.lean`, line 39 | `def:hereditary` | Tau Ceti |  |
@@ -21177,14 +23310,29 @@ group.
 | `TauCeti.IsHomogeneousOn.isEndHomogeneousOn` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 108 | `prop:end-homogeneous-basic` | Tau Ceti |  |
 | `TauCeti.IsHomogeneousOn.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 99 | `prop:partition-relation-basic` | Tau Ceti |  |
 | `TauCeti.IsHyperbolic` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic.lean`, line 70 | `def:hyperbolic-manifold` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet` | Tau Ceti | def | `TauCeti/Dynamics/HyperbolicSet/Basic.lean`, line 108 | `def:hyperbolic-set` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.biUnion_finset` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Union.lean`, line 161 | `prop:subsets-and-unions-of-hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.eq_zero_of_forall_norm_mfderiv_iterate_le` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean`, line 249 | `cor:tangent-vectors-with-bounded-orbits` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.exists_norm_le_mul_norm_add` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Projection.lean`, line 98 | `thm:bounded-projections-of-the-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.exists_norm_projection_le` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Projection.lean`, line 108 | `thm:bounded-projections-of-the-hyperbolic-splitting` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.image_of_semiconj` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean`, line 208 | `thm:conjugacy-of-hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_stable` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Dimension.lean`, line 91 | `cor:dimensions-of-the-stable-and-unstable-subspaces` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_unstable` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Dimension.lean`, line 97 | `cor:dimensions-of-the-stable-and-unstable-subspaces` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Inverse.lean`, line 138 | `prop:hyperbolic-sets-of-inverses-and-powers` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.of_riemannianMetric` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/MetricChange.lean`, line 207 | `cor:hyperbolic-sets-and-the-metric` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.subset` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Basic.lean`, line 234 | `prop:subsets-and-unions-of-hyperbolic-sets` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.symm` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Inverse.lean`, line 129 | `prop:hyperbolic-sets-of-inverses-and-powers` | Tau Ceti |  |
+| `TauCeti.IsHyperbolicSet.union` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Union.lean`, line 153 | `prop:subsets-and-unions-of-hyperbolic-sets` | Tau Ceti |  |
 | `TauCeti.IsInfiniteProjection` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean`, line 56 | `def:finite-projection`, `def:purely-infinite` | Tau Ceti |  |
 | `TauCeti.IsInfiniteProjection.of_star_mul_self_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean`, line 150 | `def:finite-projection` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNull` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 130 | `def:isomorphism-modulo-null-sets` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNull.ergodic_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 502 | `prop:ergodicity-under-isomorphism` | Tau Ceti |  |
+| `TauCeti.IsIsomorphicModNull.measureEntropy_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean`, line 94 | `cor:measure-entropy-is-an-isomorphism-invariant` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNull.preErgodic_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 497 | `prop:ergodicity-under-isomorphism` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNull.refl` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 477 | `prop:isomorphism-modulo-null-sets-is-an-equivalence-relation` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNull.symm` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 481 | `prop:isomorphism-modulo-null-sets-is-an-equivalence-relation` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNull.trans` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 485 | `prop:isomorphism-modulo-null-sets-is-an-equivalence-relation` | Tau Ceti |  |
+| `TauCeti.IsIsomorphicModNull.weakMixingSMul_iterateMulAct_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor/WeakMixing.lean`, line 42 | `thm:factors-of-weakly-mixing-actions` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNullSMul` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean`, line 103 | `def:isomorphism-of-actions` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNullSMul.ergodicSMul_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean`, line 265 | `prop:isomorphism-of-actions-is-an-equivalence-relation` | Tau Ceti |  |
 | `TauCeti.IsIsomorphicModNullSMul.refl` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean`, line 245 | `prop:isomorphism-of-actions-is-an-equivalence-relation` | Tau Ceti |  |
@@ -21324,6 +23472,10 @@ group.
 | `TauCeti.LieModule.finrank_lieModuleHom_self` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 210 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.LinearPMap.mem_resolventSet_of_norm_mul_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Resolvent/Unbounded.lean`, line 69 | `prop:partially-defined-resolvent` | Tau Ceti |  |
 | `TauCeti.LocallyFree.not_free_of_not_isPrincipal` | Tau Ceti | theorem | `TauCeti/RingTheory/DedekindDomain/LocallyFree/Basic.lean`, line 301 | `ex:limits-of-the-structure-theory`, `thm:submodules-of-free-modules-over-pid` | Tau Ceti |  |
+| `TauCeti.LogLipschitzWith` | Tau Ceti | def | `TauCeti/Topology/MetricSpace/LogLipschitz.lean`, line 60 | `def:log-lipschitz-map` | Tau Ceti |  |
+| `TauCeti.LogLipschitzWith.dist_le_mul_add_one` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/LogLipschitz.lean`, line 126 | `prop:log-lipschitz-maps` | Tau Ceti |  |
+| `TauCeti.LogLipschitzWith.dist_le_of_dist_le` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/LogLipschitz.lean`, line 88 | `prop:log-lipschitz-maps` | Tau Ceti |  |
+| `TauCeti.LogLipschitzWith.uniformContinuous` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/LogLipschitz.lean`, line 110 | `prop:log-lipschitz-maps` | Tau Ceti |  |
 | `TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sobolev/Regularity.lean`, line 1466 | `lem:poisson-equation-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.SobolevH1.exists_smooth_sub_laplaceBeltrami_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sobolev/Resolvent.lean`, line 149 | `lem:poisson-equation-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.apply_eq_of_laplaceBeltrami_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Harmonic.lean`, line 60 | `lem:poisson-equation-manifold` | Tau Ceti |  |
@@ -21384,6 +23536,7 @@ group.
 | `TauCeti.Mean.isCompact_range_toWeakDual` | Tau Ceti | theorem | `TauCeti/GroupTheory/Amenable/WeakStar.lean`, line 120 | `prop:means` | Tau Ceti |  |
 | `TauCeti.Mean.isLeftInvariant_uniform` | Tau Ceti | theorem | `TauCeti/GroupTheory/Amenable/Finite.lean`, line 190 | `thm:amenable-permanence` | Tau Ceti |  |
 | `TauCeti.Measure.ext_of_forall_laplaceTransform_natCast_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean`, line 709 | `thm:laplace-measures-uniqueness` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.measureEntropy_rotation` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean`, line 31 | `ex:entropy-of-affine-circle-maps` | Tau Ceti |  |
 | `TauCeti.MeasureEntropyExamples.measurePreserving_shift_fairBernoulli` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Bernoulli.lean`, line 50 | `ex:relative-square-over-the-shift` | Tau Ceti |  |
 | `TauCeti.MeasureEntropyExamples.not_measurePreserving_prodMap_shift_relativeSelfJoining` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/RelativeProductShift.lean`, line 93 | `ex:relative-square-over-the-shift` | Tau Ceti |  |
 | `TauCeti.MeasureEntropyExamples.relativeSelfJoining_shift_setOf_ne` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/RelativeProductShift.lean`, line 83 | `ex:relative-square-over-the-shift` | Tau Ceti |  |
@@ -21409,9 +23562,12 @@ group.
 | `TauCeti.MixingAlong.of_isPiSystem` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 251 | `thm:mixing-on-a-generating-pi-system` | Tau Ceti |  |
 | `TauCeti.MixingAlong.prod` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 297 | `thm:products-of-mixing-actions` | Tau Ceti |  |
 | `TauCeti.MixingAlong.tendsto_integral_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing/L2.lean`, line 162 | `thm:mixing-and-square-integrable-functions` | Tau Ceti |  |
-| `TauCeti.MixingAlong.weakMixingSMul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 314 | `cor:diagonal-action-of-a-mixing-action` | Tau Ceti |  |
+| `TauCeti.MixingAlong.weakMixingSMul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 314 | `cor:diagonal-action-of-a-mixing-action`, `thm:characterisations-of-weak-mixing` | Tau Ceti |  |
 | `TauCeti.Mod0MeasureIso` | Tau Ceti | structure | `TauCeti/MeasureTheory/Measure/Mod0MeasureIso.lean`, line 57 | `def:isomorphism-modulo-null-sets` | Tau Ceti |  |
+| `TauCeti.ModCat.Flat.isZero_tor_succ` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Preadditive/ModCat/Flat/Tor.lean`, line 78 | `thm:balance-of-tor` | Tau Ceti |  |
 | `TauCeti.ModCat.isVonNeumannRegularCategory_iff_forall_flat` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Preadditive/ModCat/VonNeumannRegular.lean`, line 126 | `thm:regular-characterisations` | Tau Ceti |  |
+| `TauCeti.ModCat.isZero_tor_succ_of_projective_right` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Preadditive/ModCat/Tor/Balance.lean`, line 145 | `thm:balance-of-tor` | Tau Ceti |  |
+| `TauCeti.ModCat.torIsoHomologyRight` | Tau Ceti | def | `TauCeti/CategoryTheory/Preadditive/ModCat/Tor/Balance.lean`, line 94 | `thm:balance-of-tor` | Tau Ceti |  |
 | `TauCeti.ModularGroup.covolume_psl2zToPSL2RRange` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean`, line 120 | `ex:modular-group-domain`, `thm:least-coarea` | Tau Ceti |  |
 | `TauCeti.ModularGroup.cuspDatumInfty_width` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Cusp.lean`, line 87 | `ex:modular-group-cusps` | Tau Ceti |  |
 | `TauCeti.ModularGroup.finsum_mem_ellipticOrbits_psl2zToPSL2RRange` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Signature.lean`, line 116 | `cor:genus-modular-subgroups` | Tau Ceti |  |
@@ -21437,8 +23593,11 @@ group.
 | `TauCeti.NormedContDiffMapSupportedIn.instCompleteSpace` | Tau Ceti | instance | `TauCeti/Analysis/Distribution/TestFunction/Banach.lean`, line 303 | `prop:functions-supported-in-compact` | Tau Ceti |  |
 | `TauCeti.NormedSpace.isBounded_iff_forall_dual_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/WeakSpace/Bounded.lean`, line 42 | `cor:weakly-bounded` | Tau Ceti |  |
 | `TauCeti.NovikovSeries.hasSum_single_div_neg_zsmul_log_one_sub` | Tau Ceti | theorem | `TauCeti/RingTheory/NovikovSeries/OrbitZeta/ReturnWord.lean`, line 188 | `thm:zeta-function-of-markov-shifts` | Tau Ceti |  |
-| `TauCeti.NovikovSeries.hasSum_single_div_orbitLog` | Tau Ceti | theorem | `TauCeti/RingTheory/NovikovSeries/OrbitZeta/FixedPoint.lean`, line 62 | `def:dynamical-zeta-function` | Tau Ceti |  |
+| `TauCeti.NovikovSeries.hasSum_single_div_orbitLog` | Tau Ceti | theorem | `TauCeti/RingTheory/NovikovSeries/OrbitZeta/FixedPoint.lean`, line 62 | `def:dynamical-zeta-function`, `thm:product-formula-for-zeta-functions` | Tau Ceti |  |
 | `TauCeti.NovikovSeries.orbitZeta` | Tau Ceti | def | `TauCeti/RingTheory/NovikovSeries/OrbitZeta/Basic.lean`, line 140 | `def:dynamical-zeta-function` | Tau Ceti |  |
+| `TauCeti.NovikovSeries.orbitZeta_eq_eulerProduct` | Tau Ceti | theorem | `TauCeti/RingTheory/NovikovSeries/OrbitZeta/Basic.lean`, line 308 | `thm:product-formula-for-zeta-functions` | Tau Ceti |  |
+| `TauCeti.NovikovSeries.toPowerSeries` | Tau Ceti | def | `TauCeti/RingTheory/NovikovSeries/PowerSeries.lean`, line 92 | `thm:product-formula-for-zeta-functions` | Tau Ceti |  |
+| `TauCeti.NovikovSeries.toPowerSeries_exp` | Tau Ceti | theorem | `TauCeti/RingTheory/NovikovSeries/ExpLog.lean`, line 248 | `thm:product-formula-for-zeta-functions` | Tau Ceti |  |
 | `TauCeti.NuclearOperator.quotKerEquiv` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/Nuclear.lean`, line 478 | `prop:nuclear-operators` | Tau Ceti |  |
 | `TauCeti.NumberField.Cubic23.adjoin_eq_top` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean`, line 78 | `ex:rings-of-integers` | Tau Ceti |  |
 | `TauCeti.NumberField.Cubic23.cubicUnitEliminationCertificate_sound` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Units.lean`, line 422 | `ex:fundamental-units` | Tau Ceti |  |
@@ -21759,6 +23918,9 @@ group.
 | `TauCeti.PoincareDisc.range_coe_toUnitDisc_geodesicLine_eq_ball_inter_setOf_im` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean`, line 590 | `thm:poincare-disc-lines` | Tau Ceti |  |
 | `TauCeti.PoincareDisc.range_coe_toUnitDisc_geodesicLine_eq_ball_inter_sphere` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean`, line 576 | `thm:poincare-disc-lines` | Tau Ceti |  |
 | `TauCeti.PoincareDisc.toUnitDiscHomeomorph` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/Topology.lean`, line 167 | `cor:poincare-disc-topology` | Tau Ceti |  |
+| `TauCeti.Polynomial.iterate_aeval_sub_mem_ideal_pow_two_pow` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/NewtonLift.lean`, line 85 | `thm:newton-iteration-in-complete-rings` | Tau Ceti |  |
+| `TauCeti.Polynomial.sub_pow_two_pow_dvd_iterate_aeval_sub` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/NewtonLift.lean`, line 74 | `thm:newton-iteration-in-complete-rings` | Tau Ceti |  |
+| `TauCeti.Polynomial.sub_sq_dvd_aeval_sub` | Tau Ceti | theorem | `TauCeti/Algebra/Polynomial/NewtonLift.lean`, line 58 | `thm:newton-map-squares-errors` | Tau Ceti |  |
 | `TauCeti.PositiveTracialFunctional.kZeroPairing_le_of_mem_scale` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/TracePairing/Order.lean`, line 64 | `thm:traces-k-zero` | Tau Ceti |  |
 | `TauCeti.PositiveTracialFunctional.kZeroPairing_of_mk_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/TracePairing/Basic.lean`, line 91 | `thm:traces-k-zero` | Tau Ceti |  |
 | `TauCeti.PositiveTracialFunctional.kZeroPairing_unitalEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/TracePairing/Unitization.lean`, line 98 | `thm:traces-k-zero` | Tau Ceti |  |
@@ -21802,6 +23964,7 @@ group.
 | `TauCeti.Probability.smulInvariantMeasure_infinitePi_const_of_reindex` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 109 | `thm:mixing-of-reindexing-actions` | Tau Ceti |  |
 | `TauCeti.Probability.tendsto_eLpNorm_birkhoffAverage_sub_condExp` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/CondExpProjection.lean`, line 134 | `thm:mean-ergodic-theorem-conditional-expectation` | Tau Ceti |  |
 | `TauCeti.Probability.weakMixingSMul_arrowAction_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 202 | `thm:ergodic-generalised-bernoulli-actions` | Tau Ceti |  |
+| `TauCeti.Probability.weakMixingSMul_arrowAction_self_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 242 | `ex:weakly-mixing-actions` | Tau Ceti |  |
 | `TauCeti.Probability.weakMixingSMul_infinitePi_const_of_reindex` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 155 | `thm:ergodicity-of-reindexing-actions` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure` | Tau Ceti | structure | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 98 | `def:projection-valued-measure` | Tau Ceti |  |
 | `TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean`, line 535 | `def:projection-valued-measure` | Tau Ceti |  |
@@ -21833,7 +23996,7 @@ group.
 | `TauCeti.ProjectiveTensor.comm` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/TensorProduct/Associator.lean`, line 63 | `cor:projective-tensor-dual` | Tau Ceti |  |
 | `TauCeti.ProjectiveTensor.image_mapL_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/TensorProduct/Quotient.lean`, line 112 | `prop:projective-tensor-operators` | Tau Ceti |  |
 | `TauCeti.ProjectiveTensor.liftIsometry` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/TensorProduct/ProjectiveSeminorm.lean`, line 412 | `cor:projective-tensor-dual` | Tau Ceti |  |
-| `TauCeti.Projectivization.forall_smul_eq_iff_exists_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Action.lean`, line 86 | `prop:projective-action-on-lines` | Tau Ceti |  |
+| `TauCeti.Projectivization.forall_smul_eq_iff_exists_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Action.lean`, line 86 | `prop:projective-action-on-lines`, `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `TauCeti.QuadraticForm.polarBilin_weightedSumSquares` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Standard.lean`, line 61 | `ex:quadratic-forms` | Tau Ceti |  |
 | `TauCeti.QuadraticMap.closure_reflectionOrthogonal_eq_top` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/CartanDieudonne/SpecialOrthogonal.lean`, line 112 | `thm:cartan-dieudonne` | Tau Ceti |  |
 | `TauCeti.QuadraticMap.det_list_prod_of_reflectionOrthogonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/CartanDieudonne/Basic.lean`, line 69 | `thm:cartan-dieudonne` | Tau Ceti |  |
@@ -22086,6 +24249,11 @@ group.
 | `TauCeti.SignedHermitianSpace.isCompl_orthogonalBilin` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SesquilinearForm/SignedHermitianSpace/Orthogonal/Basic.lean`, line 50 | `thm:orthogonal-complements-of-sesquilinear-forms` | Tau Ceti |  |
 | `TauCeti.SignedHermitianSpace.isRefl` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SesquilinearForm/SignedHermitianSpace/Basic.lean`, line 104 | `thm:classification-of-reflexive-forms` | Tau Ceti |  |
 | `TauCeti.SignedHermitianSpace.mem_isometryGroup_iff_signedHermitianAdjoint_eq_symm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/SesquilinearForm/SignedHermitianSpace/Isometry.lean`, line 409 | `prop:adjoints-and-isometries-of-forms` | Tau Ceti |  |
+| `TauCeti.SlStd.pinnedLieEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean`, line 126 | `ex:geck-type-a` | Tau Ceti |  |
+| `TauCeti.SlStd.pinnedLieEquiv_lieBasis_e` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean`, line 143 | `ex:geck-type-a` | Tau Ceti |  |
+| `TauCeti.SlStd.pinnedLieEquiv_lieBasis_f` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean`, line 152 | `ex:geck-type-a` | Tau Ceti |  |
+| `TauCeti.SlStd.pinnedLieEquiv_lieBasis_h` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean`, line 133 | `ex:geck-type-a` | Tau Ceti |  |
+| `TauCeti.SmoothTwoForm.IsSymplectic.commute_globalFlowDiffeomorph` | Tau Ceti | theorem | `TauCeti/Geometry/Symplectic/Hamiltonian/CommutingFlow.lean`, line 556 | `thm:commuting-flows-on-manifolds` | Tau Ceti |  |
 | `TauCeti.SpinPolarizationData.cliffordEquivEnd` | Tau Ceti | def | `TauCeti/RepresentationTheory/Spin/Structure.lean`, line 176 | `cor:clifford-algebra-hyperbolic-ring`, `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
 | `TauCeti.SpinPolarizationData.cliffordEquivEnd_apply` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Structure.lean`, line 182 | `cor:clifford-algebra-hyperbolic-ring`, `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
 | `TauCeti.SpinPolarizationData.cliffordEquivMatrix` | Tau Ceti | def | `TauCeti/RepresentationTheory/Spin/Structure.lean`, line 190 | `cor:clifford-algebra-hyperbolic-ring`, `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
@@ -22161,7 +24329,9 @@ group.
 | `TauCeti.UniquelyErgodicExamples.not_uniquelyErgodic_doubling` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/UniquelyErgodic.lean`, line 55 | `ex:uniquely-ergodic-maps` | Tau Ceti |  |
 | `TauCeti.UnitAddTorus.coe_eq_coe_iff` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/UnitAddTorus.lean`, line 60 | `prop:properties-of-the-torus` | Tau Ceti |  |
 | `TauCeti.UnitAddTorus.isOpenQuotientMap_coe` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/UnitAddTorus.lean`, line 49 | `prop:properties-of-the-torus` | Tau Ceti |  |
+| `TauCeti.UnitAddTorus.mFourier_coe_add_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Kronecker.lean`, line 79 | `prop:eigenvalues-of-linear-flows` | Tau Ceti |  |
 | `TauCeti.UnitAddTorus.mFourier_coe_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Monomial.lean`, line 353 | `def:characters-of-the-torus` | Tau Ceti |  |
+| `TauCeti.UnitAddTorus.tendsto_inv_smul_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/Kronecker.lean`, line 139 | `thm:kronecker-weyl-theorem-for-linear-flows` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean`, line 101 | `def:k-zero-cstar` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.coe_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/ProjectionMonoid/Unitization/Basic.lean`, line 212 | `prop:k-zero-functorial` | Tau Ceti |  |
 | `TauCeti.UnitizationKZero.eq_zero_of_forall_map_c0SumEval_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/C0DirectSum/KZero.lean`, line 80 | `thm:k-zero-continuous` | Tau Ceti |  |
@@ -22543,8 +24713,10 @@ group.
 | `TauCeti.W1p0.value_extendByZeroL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 390 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
 | `TauCeti.WeakDerivStep` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/GraphStep/Basic.lean`, line 232 | `def:weak-time-derivative` | Tau Ceti |  |
 | `TauCeti.WeakDerivStep.isCompactOperator_restrictBaseL_compLpL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GraphStep/AubinLions.lean`, line 299 | `thm:aubin-lions` | Tau Ceti |  |
-| `TauCeti.WeakMixingSMul` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 89 | `cor:diagonal-action-of-a-mixing-action` | Tau Ceti |  |
-| `TauCeti.WeakMixingSMul.ergodicSMul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 169 | `thm:ergodicity-of-reindexing-actions` | Tau Ceti |  |
+| `TauCeti.WeakMixingSMul` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 89 | `cor:diagonal-action-of-a-mixing-action`, `def:weakly-mixing-action` | Tau Ceti |  |
+| `TauCeti.WeakMixingSMul.ergodicSMul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 169 | `thm:ergodicity-of-reindexing-actions`, `thm:weak-mixing-implies-ergodicity` | Tau Ceti |  |
+| `TauCeti.WeaklyConvergingSpectralSequence.Hom` | Tau Ceti | structure | `TauCeti/Algebra/Homology/SpectralSequence/Convergence/Hom.lean`, line 70 | `def:convergent-spectral-sequence` | Tau Ceti |  |
+| `TauCeti.WeaklyConvergingSpectralSequence.Hom.isIso_h_of_isFinite` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/SpectralSequence/Convergence/Comparison.lean`, line 100 | `thm:comparison-of-convergent-spectral-sequences` | Tau Ceti |  |
 | `TauCeti.WeaklyHarmonicOn.exists_harmonicOnNhd_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Weyl.lean`, line 416 | `thm:weyl-lemma` | Tau Ceti |  |
 | `TauCeti.WithMetric.riemannianVolume_rescale` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Conformal.lean`, line 153 | `prop:conformal-change-surface` | Tau Ceti |  |
 | `TauCeti.Wkp` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Basic.lean`, line 171 | `def:sobolev-space-higher-order` | Tau Ceti |  |
@@ -22630,6 +24802,7 @@ group.
 | `TauCeti.WorkedExamples.Δ_curve37a1` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/WorkedExamples.lean`, line 92 | `ex:weierstrass-equations` | Tau Ceti |  |
 | `TauCeti.abs_perronSolution_sub_perronSolution_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 253 | `prop:perron-solution-properties` | Tau Ceti |  |
 | `TauCeti.abs_sub_div_one_sub_mul_le_pseudoHyperbolicExpr` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Triangle.lean`, line 426 | `prop:pseudo-hyperbolic-distance` | Tau Ceti |  |
+| `TauCeti.abs_toReal_partitionEntropyRate_sub_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean`, line 122 | `cor:continuity-of-the-entropy-of-a-partition` | Tau Ceti |  |
 | `TauCeti.absolutelyContinuous_gaussMeasure` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/GaussMap.lean`, line 123 | `prop:null-sets-of-the-gauss-measure` | Tau Ceti |  |
 | `TauCeti.absolutelySummingOperators` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean`, line 433 | `def:absolutely-summing-operator` | Tau Ceti |  |
 | `TauCeti.actionComponentKernel` | Tau Ceti | abbrev | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 66 | `def:component-measures` | Tau Ceti |  |
@@ -22648,11 +24821,13 @@ group.
 | `TauCeti.ae_actionComponentKernel_apply_eq_indicator` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 97 | `thm:laws-of-the-component-measures` | Tau Ceti |  |
 | `TauCeti.ae_actionComponentKernel_eq_dirac_of_forall_smul_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 114 | `ex:ergodic-components` | Tau Ceti |  |
 | `TauCeti.ae_ae_factorDisintegration` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean`, line 115 | `thm:disintegration-along-a-map` | Tau Ceti |  |
+| `TauCeti.ae_condInformation_lt_top` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean`, line 89 | `lem:conditional-probabilities-given-a-refined-sigma-algebra` | Tau Ceti |  |
 | `TauCeti.ae_eq_actionComponentKernel_of_indicator` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 105 | `thm:laws-of-the-component-measures` | Tau Ceti |  |
 | `TauCeti.ae_eq_ergodicComponentKernel_of_indicator` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 105 | `thm:ergodic-decomposition` | Tau Ceti |  |
 | `TauCeti.ae_eq_factorDisintegration` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean`, line 123 | `thm:disintegration-along-a-map` | Tau Ceti |  |
 | `TauCeti.ae_eq_of_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 68 | `prop:strongly-measurable-operations` | Tau Ceti |  |
 | `TauCeti.ae_forall_map_smul_actionComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 142 | `thm:component-measures-are-invariant` | Tau Ceti |  |
+| `TauCeti.ae_hasDerivAt_propagator_right` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 590 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `TauCeti.ae_integrable_kernel_mul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean`, line 202 | `thm:hilbert-schmidt-integral-operators` | Tau Ceti |  |
 | `TauCeti.ae_relativeIndependentJoining` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean`, line 144 | `thm:relatively-independent-product` | Tau Ceti |  |
 | `TauCeti.ae_setIntegral_ballGreenKernel_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean`, line 325 | `ex:torsion-function-ball` | Tau Ceti |  |
@@ -22660,9 +24835,17 @@ group.
 | `TauCeti.aeconst_of_dense_aestabilizer_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean`, line 92 | `thm:sets-invariant-under-a-dense-set` | Tau Ceti |  |
 | `TauCeti.aefinStronglyMeasurable_iff_scalar_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 226 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aefinStronglyMeasurable_iff_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 167 | `thm:pettis-measurability` | Tau Ceti |  |
+| `TauCeti.aemeasurable_measureEntropy_kernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean`, line 55 | `thm:entropy-of-mixtures` | Tau Ceti |  |
 | `TauCeti.aestronglyMeasurable_aeSMulInvariants_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean`, line 143 | `thm:almost-invariant-functions`, `thm:functions-measurable-for-almost-invariant-sets` | Tau Ceti |  |
 | `TauCeti.aestronglyMeasurable_iff_scalar_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 191 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aestronglyMeasurable_iff_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 123 | `thm:pettis-measurability` | Tau Ceti |  |
+| `TauCeti.affineEquivSemidirectProductMulEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 75 | `thm:affine-group` | Tau Ceti |  |
+| `TauCeti.affineEquivSemidirectProductMulEquiv_left` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 97 | `thm:affine-group` | Tau Ceti |  |
+| `TauCeti.affineEquivSemidirectProductMulEquiv_right` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 102 | `thm:affine-group` | Tau Ceti |  |
+| `TauCeti.affineEquivSemidirectProductMulEquiv_symm_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`, line 109 | `thm:affine-group` | Tau Ceti |  |
+| `TauCeti.affineEquivStabilizerMulEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 468 | `thm:affine-group` | Tau Ceti |  |
+| `TauCeti.affineEquivStabilizerMulEquiv_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`, line 485 | `thm:affine-group` | Tau Ceti |  |
+| `TauCeti.affineIndependent_iff_det_ne_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/AffineSpace/Triangle/Chart.lean`, line 126 | `thm:matrices-of-barycentric-coordinates` | Tau Ceti |  |
 | `TauCeti.agreeOn` | Tau Ceti | def | `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, line 64 | `def:agreement-relation` | Tau Ceti |  |
 | `TauCeti.agreeOn_anti` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, line 71 | `prop:agreement-relations` | Tau Ceti |  |
 | `TauCeti.agreeOn_window_subset_dynEntourage_shift` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FullShift.lean`, line 105 | `prop:agreement-and-shift-maps` | Tau Ceti |  |
@@ -22700,6 +24883,7 @@ group.
 | `TauCeti.bianchiMap_mem_bianchiGamma_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Basic.lean`, line 115 | `def:bianchi-congruence-subgroup` | Tau Ceti |  |
 | `TauCeti.bijOn_I_mul_one_add_div_one_sub_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Cayley.lean`, line 322 | `thm:cayley-transform-disc` | Tau Ceti |  |
 | `TauCeti.bijOn_sub_I_div_add_I_upperHalfPlaneSet` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Cayley.lean`, line 304 | `thm:cayley-transform-disc` | Tau Ceti |  |
+| `TauCeti.bijective_timeDependentFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 168 | `thm:evolution-family` | Tau Ceti |  |
 | `TauCeti.bilinFormBaseChangeProdIsometry` | Tau Ceti | def | `TauCeti/LinearAlgebra/BilinearForm/BaseChange.lean`, line 628 | `prop:rules-for-tensor-products-of-forms` | Tau Ceti |  |
 | `TauCeti.binaryExpansion` | Tau Ceti | def | `TauCeti/Dynamics/Circle/BinaryExpansion.lean`, line 41 | `def:binary-expansion-on-the-circle` | Tau Ceti |  |
 | `TauCeti.binaryExpansion_surjective` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion.lean`, line 79 | `thm:binary-expansion-semiconjugacy` | Tau Ceti |  |
@@ -22725,6 +24909,8 @@ group.
 | `TauCeti.card_sftAdmissibleWords_le_mul_languageCount` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean`, line 309 | `prop:numbers-of-words-and-admissible-words` | Tau Ceti |  |
 | `TauCeti.card_sftAdmissibleWords_le_mul_languageCount_sftTwoSided` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean`, line 178 | `prop:numbers-of-words-and-admissible-words` | Tau Ceti |  |
 | `TauCeti.card_squareClasses_of_isUnit` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/PowerSubgroup/Basic.lean`, line 384 | `thm:squares-p-adic` | Tau Ceti |  |
+| `TauCeti.card_submodule_finrank_eq_gaussianBinomial` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Submodule/CardFinrank.lean`, line 51 | `thm:number-of-projective-subspaces` | Tau Ceti |  |
+| `TauCeti.card_submodule_le_finrank_eq_gaussianBinomial` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Submodule/CardFinrank.lean`, line 91 | `thm:number-of-projective-subspaces` | Tau Ceti |  |
 | `TauCeti.card_weylGroup_of_hasCartanType_A_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean`, line 141 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.card_weylGroup_of_hasCartanType_B_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean`, line 147 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.card_weylGroup_of_hasCartanType_G2` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean`, line 153 | `ex:rank-two-root-systems` | Tau Ceti |  |
@@ -22777,28 +24963,72 @@ group.
 | `TauCeti.complexDixmierTrace_comp_comm` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 469 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.complexDixmierTrace_eq_zero_of_mem_traceClass` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 301 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.complexDixmierTrace_of_isPositive` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 220 | `thm:dixmier-trace` | Tau Ceti |  |
+| `TauCeti.condAtomProb` | Tau Ceti | def | `TauCeti/InformationTheory/CondExpPartitionEntropy.lean`, line 61 | `def:conditional-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.condAtomProb_sup_comap_ae_eq` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/ChainRule.lean`, line 197 | `lem:conditional-probabilities-given-a-refined-sigma-algebra` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 63 | `def:conditional-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_anti` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 134 | `thm:conditional-entropy-along-increasing-sigma-algebras`, `thm:conditional-entropy-decreases` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_bot` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 187 | `thm:conditional-entropy-decreases` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_comap_eq_conditionalPartitionEntropy` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 143 | `thm:conditional-entropy-given-a-partition` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_comap_le_measureEntropy` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean`, line 74 | `thm:entropy-given-the-preimages` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_comap_le_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean`, line 63 | `thm:entropy-given-the-preimages` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_eq_lintegral_condExpKernel` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Kernel.lean`, line 90 | `thm:conditional-entropy-as-an-integral` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_eq_zero_of_ae_eq` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 95 | `thm:conditional-entropy-zero` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_iInf_eq_iSup` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/ReverseFiltration.lean`, line 45 | `thm:conditional-entropy-along-decreasing-sigma-algebras` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_iSup_eq_iInf` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Filtration.lean`, line 94 | `thm:conditional-entropy-along-increasing-sigma-algebras` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 179 | `thm:conditional-entropy-decreases` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_pair` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/ChainRule/Countable.lean`, line 151 | `thm:chain-rule-for-entropy` | Tau Ceti |  |
 | `TauCeti.condExp_aeSMulInvariants_ae_eq_integral_actionComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 72 | `thm:laws-of-the-component-measures` | Tau Ceti |  |
 | `TauCeti.condExp_invariants_ae_eq_integral_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 46 | `thm:ergodic-decomposition` | Tau Ceti |  |
+| `TauCeti.condInformation_eq_top_iff` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Basic.lean`, line 98 | `lem:conditional-probabilities-given-a-refined-sigma-algebra` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 88 | `def:conditional-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_comp_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 128 | `cor:entropy-of-refinements` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_comp_of_measurePreserving` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 479 | `prop:entropy-under-measure-preserving-maps` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_eq_of_indepFun` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 109 | `thm:entropy-and-independence` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_eq_tsum_cond` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 72 | `thm:conditional-entropy-given-a-partition` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_future_antitone` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 168 | `thm:entropy-and-the-future` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_le_countablePartitionEntropy_mismatchLabel` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Mismatch.lean`, line 71 | `thm:fano-inequality` | Tau Ceti |  |
+| `TauCeti.conditionalPartitionEntropy_pair_left_le_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 180 | `cor:subadditivity-of-entropy` | Tau Ceti |  |
 | `TauCeti.conjTranspose_dftMatrix_mul_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 217 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.constantCompositum` | Tau Ceti | def | `TauCeti/FieldTheory/FunctionField/GeometricDegree.lean`, line 130 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.constantVelocityFlow` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ConstantVelocity.lean`, line 32 | `ex:topological-flows` | Tau Ceti |  |
 | `TauCeti.contDiffOn_one_of_hasDerivAt_single` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 279 | `thm:partial-derivatives` | Tau Ceti |  |
+| `TauCeti.contDiff_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 93 | `thm:derivative-of-a-flow` | Tau Ceti |  |
 | `TauCeti.contDiff_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 94 | `thm:newtonian-potential` | Tau Ceti |  |
 | `TauCeti.contDiff_newtonianKernel_convolution_of_holderWith` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Schauder.lean`, line 349 | `prop:newtonian-potential-holder` | Tau Ceti |  |
 | `TauCeti.contDiff_planarNewtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean`, line 91 | `thm:newtonian-potential` | Tau Ceti |  |
+| `TauCeti.contDiff_timeDependentFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 280 | `thm:smooth-dependence-on-parameters`, `thm:variational-equation` | Tau Ceti |  |
+| `TauCeti.contDiff_timeDependentFlow_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 292 | `thm:variational-equation` | Tau Ceti |  |
 | `TauCeti.contMDiff_coe_sphereTangentEquiv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Basic.lean`, line 174 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
+| `TauCeti.contMDiff_globalFlow_uncurry` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 216 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `TauCeti.continuousAt_powerMean_zero` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 368 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.continuousOn_fderiv_single_of_contDiffOn` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 344 | `thm:partial-derivatives` | Tau Ceti |  |
 | `TauCeti.continuousOn_hadamardFactor_on` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Hadamard/Convex.lean`, line 52 | `lem:hadamard` | Tau Ceti |  |
 | `TauCeti.continuousOn_integral_ballGreenKernel_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean`, line 222 | `cor:green-representation-ball` | Tau Ceti |  |
 | `TauCeti.continuous_binaryExpansion` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion.lean`, line 55 | `thm:binary-expansion-semiconjugacy` | Tau Ceti |  |
+| `TauCeti.continuous_lpKoopman_apply` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/LpKoopman.lean`, line 128 | `thm:koopman-operators-of-continuous-actions` | Tau Ceti |  |
+| `TauCeti.continuous_lpKoopman_apply_of_measurableSMul₂` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/LpKoopman/Measurable.lean`, line 127 | `thm:koopman-representations-of-measurable-actions` | Tau Ceti |  |
+| `TauCeti.continuous_measureReal_preimage_vadd_inter` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 456 | `cor:koopman-group-of-a-flow` | Tau Ceti |  |
 | `TauCeti.continuous_modularCharacter` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 122 | `thm:modular-function` | Tau Ceti |  |
 | `TauCeti.convex_setOf_isJoiningSMul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Joining/Compact.lean`, line 53 | `prop:rules-for-joinings` | Tau Ceti |  |
 | `TauCeti.convex_setOf_measurePreserving` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, line 106 | `prop:set-of-invariant-probability-measures` | Tau Ceti |  |
 | `TauCeti.convex_stateSpace` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 223 | `def:pure-state` | Tau Ceti |  |
 | `TauCeti.cosh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 117 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.cosh_two_mul_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 145 | `prop:poincare-disc-formulas` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 82 | `def:entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_comp_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 225 | `cor:entropy-of-refinements` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_comp_of_measurePreserving` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 469 | `prop:entropy-under-measure-preserving-maps` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 294 | `prop:partitions-of-entropy-zero` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_iteratedPartitionLabel_eq_sum` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 145 | `lem:entropy-of-iterated-partitions` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_iteratedPartitionLabel_prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 83 | `prop:entropy-of-product-partitions` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_iteratedPartitionLabel_succ` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 128 | `lem:entropy-of-iterated-partitions` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_le_ofReal_log_card_of_ae` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Finite.lean`, line 119 | `thm:largest-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_eq_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 332 | `thm:chain-rule-for-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_eq_add_iff_indepFun` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Independence.lean`, line 60 | `cor:entropy-of-independent-partitions` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_le_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 407 | `cor:subadditivity-of-entropy` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_pair_of_indepFun` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 443 | `cor:entropy-of-independent-partitions` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_smul_add_smul_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Mixture.lean`, line 74 | `thm:entropy-of-a-mixture-of-two-measures` | Tau Ceti |  |
 | `TauCeti.countable_infEquivAt_nat_iff_iso` | Tau Ceti | theorem | `TauCeti/ModelTheory/BackAndForth/Karp.lean`, line 397 | `lem:karp` | Tau Ceti |  |
+| `TauCeti.covariantHomBoundary_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Copresentation.lean`, line 62 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.coverEntropyEntourage_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Iterate.lean`, line 82 | `prop:dynamical-entourages-of-iterates` | Tau Ceti |  |
 | `TauCeti.coverEntropyInfEntourage_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Iterate.lean`, line 90 | `prop:dynamical-entourages-of-iterates` | Tau Ceti |  |
 | `TauCeti.coverEntropyInf_eq_zero_of_uniformEquicontinuous` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Equicontinuous.lean`, line 90 | `thm:entropy-of-equicontinuous-iterates` | Tau Ceti |  |
@@ -22872,6 +25102,7 @@ group.
 | `TauCeti.det_of_div_ne_zero_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GroupDeterminant.lean`, line 130 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.det_one_sub_catMap_pow` | Tau Ceti | theorem | `TauCeti/Dynamics/CatMap.lean`, line 204 | `ex:periodic-points-of-the-cat-map` | Tau Ceti |  |
 | `TauCeti.det_one_sub_catMap_pow_neg` | Tau Ceti | theorem | `TauCeti/Dynamics/CatMap.lean`, line 133 | `ex:periodic-points-of-the-cat-map` | Tau Ceti |  |
+| `TauCeti.det_propagator` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator/Liouville.lean`, line 92 | `thm:liouville-formula` | Tau Ceti |  |
 | `TauCeti.dftMatrix_mul_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 99 | `prop:fourier-matrices-of-finite-abelian-groups`, `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.dftMatrix_mul_conjTranspose_dftMatrix` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 225 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Subgradient/Image.lean`, line 295 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
@@ -22884,6 +25115,7 @@ group.
 | `TauCeti.dirichletFace_eq_inter_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 119 | `prop:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.discreteTopology_bianchi` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Discrete.lean`, line 38 | `thm:bianchi-discrete` | Tau Ceti |  |
 | `TauCeti.discreteTopology_bianchi_of_isTotallyComplex` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Discrete.lean`, line 69 | `thm:bianchi-discrete` | Tau Ceti |  |
+| `TauCeti.dist_le_mul_exp_of_forall_mem_eq_picard_of_lipschitzWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean`, line 181 | `thm:evolution-maps-bi-lipschitz` | Tau Ceti |  |
 | `TauCeti.dixmierTrace` | Tau Ceti | def | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Basic.lean`, line 100 | `def:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.dixmierTrace_add_of_isPositive` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 88 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.dixmierTrace_diagonalCLM_eq_one` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Basic.lean`, line 300 | `ex:dixmier-trace` | Tau Ceti |  |
@@ -22913,8 +25145,11 @@ group.
 | `TauCeti.eqOn_closure_of_laplacian_eq_of_eqOn_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean`, line 269 | `cor:poisson-dirichlet-holder` | Tau Ceti |  |
 | `TauCeti.eqOn_closure_perronSolution_of_continuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 272 | `prop:perron-solution-properties`, `thm:dirichlet-problem-barriers` | Tau Ceti |  |
 | `TauCeti.eqOn_id_of_isFixedPt_of_isFixedPt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/FixedPoint.lean`, line 57 | `cor:disc-fixed-points` | Tau Ceti |  |
+| `TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean`, line 122 | `thm:evolution-family`, `thm:integral-curves-of-time-dependent-fields` | Tau Ceti |  |
+| `TauCeti.eqOn_zero_of_le_integral_mul_one_add_posLog_inv` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Gronwall/LogLipschitz.lean`, line 349 | `lem:log-lipschitz-comparison` | Tau Ceti |  |
 | `TauCeti.eq_arborescenceSum_div_of_vecMul_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean`, line 64 | `thm:stationary-distributions` | Tau Ceti |  |
 | `TauCeti.eq_bot_or_eq_compactOperatorIdeal_or_eq_top_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Calkin.lean`, line 71 | `prop:calkin` | Tau Ceti |  |
+| `TauCeti.eq_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 121 | `thm:flow-of-a-lipschitz-field` | Tau Ceti |  |
 | `TauCeti.eq_frobeniusFixedSubfield_of_natCard` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 100 | `ex:frobenius-not-closed`, `thm:finite-field-subfields` | Tau Ceti |  |
 | `TauCeti.eq_graphPlan_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/OptimalTransport/GraphPlan/Basic.lean`, line 403 | `lem:measures-on-graphs`, `thm:joinings-on-graphs` | Tau Ceti |  |
 | `TauCeti.eq_inner_circleRotationField_smul` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Circle.lean`, line 143 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
@@ -22924,6 +25159,7 @@ group.
 | `TauCeti.eq_newtonianKernel_convolution_of_laplacian_eq_neg` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 507 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.eq_one_of_mapsTo_posRoots` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Inversions/StrongExchange.lean`, line 153 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
 | `TauCeti.eq_planarNewtonianKernel_convolution_of_laplacian_eq_neg` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean`, line 214 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
+| `TauCeti.eq_propagator_apply_add_integral` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationOfConstants.lean`, line 198 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `TauCeti.eq_riemannianVolume_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean`, line 120 | `prop:riemannian-manifold-volume` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_forall_localHomologyRestriction_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 287 | `lem:homology-compact-subset-manifold` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_isBigO_sum_pow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Asymptotics/TruncatedPowerSeries.lean`, line 189 | `thm:taylor-peano` | Tau Ceti |  |
@@ -22934,6 +25170,7 @@ group.
 | `TauCeti.ergodicSMul_dirac` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/TimeMap.lean`, line 93 | `ex:ergodic-actions` | Tau Ceti |  |
 | `TauCeti.ergodicSMul_iff_aeSMulInvariants` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean`, line 129 | `prop:rules-for-the-almost-invariant-sigma-algebra` | Tau Ceti |  |
 | `TauCeti.ergodicSMul_withOne_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/WithOne.lean`, line 66 | `prop:adjoining-an-identity-to-an-action` | Tau Ceti |  |
+| `TauCeti.ergodicVAdd_iff_forall_koopmanGroup_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/MeanErgodic.lean`, line 94 | `thm:ergodicity-and-fixed-vectors` | Tau Ceti |  |
 | `TauCeti.ergodicVAdd_rat_real` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean`, line 180 | `ex:translations-by-dense-subgroups` | Tau Ceti |  |
 | `TauCeti.ergodic_dirac_of_isFixedPt` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities/Extreme.lean`, line 63 | `prop:ergodic-measures-with-atoms` | Tau Ceti |  |
 | `TauCeti.ergodic_inducedMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Ergodic.lean`, line 58 | `cor:induced-maps-of-ergodic-maps`, `thm:ergodicity-of-induced-maps` | Tau Ceti |  |
@@ -22945,6 +25182,8 @@ group.
 | `TauCeti.ergodic_toralEndomorphism_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 211 | `thm:ergodicity-and-orbits-of-characters` | Tau Ceti |  |
 | `TauCeti.ergodic_toralEndomorphism_iff_det_one_sub_pow_ne_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/RootOfUnity.lean`, line 77 | `cor:ergodicity-and-determinants` | Tau Ceti |  |
 | `TauCeti.ergodic_toralEndomorphism_iff_forall_pow_ne_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/RootOfUnity.lean`, line 55 | `thm:ergodic-affine-maps-of-tori`, `thm:ergodic-toral-endomorphisms` | Tau Ceti |  |
+| `TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/ClosedComplementRank.lean`, line 131 | `cor:dimensions-of-complementary-families` | Tau Ceti |  |
+| `TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 155 | `cor:commutation-near-a-point` | Tau Ceti |  |
 | `TauCeti.eventually_gt_of_deriv_deriv_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 205 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_lt_of_deriv_deriv_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 197 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_mem_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 250 | `lem:local-integral-curves` | Tau Ceti |  |
@@ -22953,18 +25192,21 @@ group.
 | `TauCeti.existsUnique_mem_orbit_inter_dominantChamber` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean`, line 241 | `thm:dominant-vectors` | Tau Ceti |  |
 | `TauCeti.existsUnique_mul_sub_mul_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Algebra/Sylvester.lean`, line 114 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
 | `TauCeti.exists_add_apply_sub_eq_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Cyclic.lean`, line 131 | `thm:cohomological-equation-on-cycles` | Tau Ceti |  |
+| `TauCeti.exists_ae_eq_const_norm_of_eigenfunction` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean`, line 83 | `thm:eigenfunctions-of-ergodic-actions` | Tau Ceti |  |
 | `TauCeti.exists_algEquiv_pi_matrix` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Wedderburn.lean`, line 135 | `cor:group-algebra-closed` | Tau Ceti |  |
 | `TauCeti.exists_analyticOnNhd_eqOn_sdiff_setOf_forall_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/RiemannExtension.lean`, line 221 | `thm:riemann-extension-several-variables` | Tau Ceti |  |
 | `TauCeti.exists_analyticOnNhd_eqOn_sdiff_singleton` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Hartogs.lean`, line 328 | `cor:isolated-singularities-several-variables` | Tau Ceti |  |
 | `TauCeti.exists_analyticOnNhd_prod_ball_eqOn_sdiff_prod_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Hartogs.lean`, line 153 | `thm:hartogs-extension` | Tau Ceti |  |
 | `TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 184 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
 | `TauCeti.exists_contMDiffMap_isProperMap_nonneg` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Exhaustion.lean`, line 94 | `prop:smooth-exhaustion` | Tau Ceti |  |
+| `TauCeti.exists_continuousOn_forall_mem_eq_picard_of_lipschitzWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean`, line 91 | `thm:integral-curves-of-time-dependent-fields` | Tau Ceti |  |
 | `TauCeti.exists_continuousOn_frontier_not_exists_harmonicOnNhd_eqOn_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 250 | `prop:isolated-boundary-point` | Tau Ceti |  |
 | `TauCeti.exists_continuousOn_inner_eq_zero_and_ne_zero_iff_odd` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Degree/HairyBall.lean`, line 158 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.exists_convexOn_forall_not_differentiableAt_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 374 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 287 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.exists_det_ne_zero_mul_eq_mul_companionFinTwo` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/RationalCanonicalFormFinTwo.lean`, line 130 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean`, line 73 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
+| `TauCeti.exists_eventually_forall_hasDerivAt_fderiv_of_contDiffOn` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/RestPoint.lean`, line 90 | `prop:linearisation-at-a-rest-point` | Tau Ceti |  |
 | `TauCeti.exists_finset_dirichletDomain_inter_eq` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 141 | `thm:dirichlet-domain-half-planes` | Tau Ceti |  |
 | `TauCeti.exists_finset_forall_mem_of_isClosed` | Tau Ceti | theorem | `TauCeti/Topology/UniformSpace/Compact.lean`, line 105 | `thm:finite-windows` | Tau Ceti |  |
 | `TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 429 | `cor:poisson-regularity` | Tau Ceti |  |
@@ -22991,6 +25233,8 @@ group.
 | `TauCeti.exists_isDeltaSystem_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 204 | `lem:delta-system` | Tau Ceti |  |
 | `TauCeti.exists_isEndHomogeneousOn` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean`, line 300 | `thm:end-homogeneous-sets` | Tau Ceti |  |
 | `TauCeti.exists_isExpansive_toralAutomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Toral.lean`, line 124 | `thm:hyperbolic-toral-automorphisms-are-expansive` | Tau Ceti |  |
+| `TauCeti.exists_isFlowOn_of_logLipschitzWith` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LogLipschitz.lean`, line 197 | `thm:integral-curves-of-log-lipschitz-fields` | Tau Ceti |  |
+| `TauCeti.exists_isIntegralCurveOn_of_logLipschitzWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/LogLipschitz.lean`, line 366 | `thm:integral-curves-of-log-lipschitz-fields` | Tau Ceti |  |
 | `TauCeti.exists_isKernelOperatorL2_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/Kernel/HilbertSchmidt.lean`, line 53 | `thm:hilbert-schmidt-integral-operators` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
@@ -23006,6 +25250,8 @@ group.
 | `TauCeti.exists_le_mul_div_rpow_mul_add_mul_rpow_of_le_mul_add` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/DecayIteration.lean`, line 119 | `lem:decay-iteration` | Tau Ceti |  |
 | `TauCeti.exists_linearIndependent_smul_mem_span` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/Localization.lean`, line 207 | `prop:finitely-generated-torsion-free-modules` | Tau Ceti |  |
 | `TauCeti.exists_linearIsometryEquiv_of_inner_eq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean`, line 165 | `thm:congruent-families` | Tau Ceti |  |
+| `TauCeti.exists_localFlow_hasFDerivAt_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/RestPoint.lean`, line 140 | `prop:linearisation-at-a-rest-point` | Tau Ceti |  |
+| `TauCeti.exists_measure_ne_le_of_monotone` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/MonotoneApproximation.lean`, line 65 | `prop:partitions-in-an-algebra` | Tau Ceti |  |
 | `TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean`, line 104 | `ex:difference-quotients-l1` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean`, line 190 | `rem:bessel-potential-exponents` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Infinity.lean`, line 253 | `rem:bessel-potential-exponents` | Tau Ceti |  |
@@ -23028,9 +25274,11 @@ group.
 | `TauCeti.exists_norm_sub_eq_infDist_of_isComplete` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projection/MetricProj.lean`, line 120 | `thm:closed-convex-projection` | Tau Ceti |  |
 | `TauCeti.exists_one_tmul_add_I_tmul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Complex/Conjugation.lean`, line 288 | `ex:extension-of-scalars` | Tau Ceti |  |
 | `TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 139 | `lem:disjoint-subfamily` | Tau Ceti |  |
+| `TauCeti.exists_pos_forall_periodic_eq_of_eventually_not_isFixedPt` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 126 | `cor:isolated-periodic-integral-curves` | Tau Ceti |  |
 | `TauCeti.exists_ringEquiv_pi_matrix_end_mulOpposite_blockMultiplicity` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Wedderburn/Canonical.lean`, line 198 | `thm:group-algebra-structure`, `thm:wedderburn-artin` | Tau Ceti |  |
 | `TauCeti.exists_separating_entourage_iff_exists_pos_dist` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/Pseudo/Basic.lean`, line 115 | `prop:expansive-constants` | Tau Ceti |  |
 | `TauCeti.exists_setLIntegral_exp_mul_norm_sub_setAverage_ball_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/JohnNirenberg.lean`, line 1034 | `lem:exponential-integrability` | Tau Ceti |  |
+| `TauCeti.exists_smul_eq_of_map_eq_of_map_eq_of_map_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/MarkedLine.lean`, line 436 | `prop:projective-maps`, `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean`, line 696 | `thm:finite-dimensional` | Tau Ceti |  |
 | `TauCeti.exists_strictMono_norm_sum_range_le_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Bases/WeaklyNull.lean`, line 108 | `thm:basic-sequences-exist` | Tau Ceti |  |
 | `TauCeti.exists_sub_eval_interpolate_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/InterpolationError.lean`, line 42 | `thm:interpolation-error` | Tau Ceti |  |
@@ -23053,7 +25301,9 @@ group.
 | `TauCeti.factorDisintegration_const_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean`, line 95 | `ex:fibre-measures` | Tau Ceti |  |
 | `TauCeti.factorDisintegration_map_ae_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean`, line 103 | `prop:images-of-fibre-measures` | Tau Ceti |  |
 | `TauCeti.faithfulSMul_of_isSimpleRing` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean`, line 102 | `prop:matrix-division-ring`, `prop:primitive-implications` | Tau Ceti |  |
+| `TauCeti.fano_average` | Tau Ceti | theorem | `TauCeti/Statistics/Minimax/Fano.lean`, line 354 | `thm:fano-inequality` | Tau Ceti |  |
 | `TauCeti.fderiv_ballGreenKernel_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Ball.lean`, line 658 | `thm:green-function-ball` | Tau Ceti |  |
+| `TauCeti.fderiv_flowOfLipschitz_apply_of_forall_lieBracket_eq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 113 | `prop:fields-preserved-by-a-flow` | Tau Ceti |  |
 | `TauCeti.fderiv_halfSpaceGreenKernel_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean`, line 279 | `thm:green-function-half-space` | Tau Ceti |  |
 | `TauCeti.fderiv_newtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean`, line 265 | `lem:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.fderiv_planarGreenKernelDisk_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Poisson.lean`, line 142 | `thm:green-function-ball` | Tau Ceti |  |
@@ -23076,10 +25326,17 @@ group.
 | `TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 157 | `ex:frobenius-not-closed` | Tau Ceti |  |
 | `TauCeti.fixedPoints_iterate_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 81 | `prop:periodic-points-as-a-kernel` | Tau Ceti |  |
 | `TauCeti.floor_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/Real/GoldenRatio.lean`, line 96 | `prop:golden-ratio-convergents` | Tau Ceti |  |
+| `TauCeti.flowOfLipschitz` | Tau Ceti | def | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 74 | `thm:flow-of-a-lipschitz-field` | Tau Ceti |  |
+| `TauCeti.flowOfLipschitz_apply_eq_add_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 227 | `prop:rest-points-and-agreeing-fields` | Tau Ceti |  |
+| `TauCeti.flowOfLipschitz_apply_eq_of_eqOn` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 202 | `prop:rest-points-and-agreeing-fields` | Tau Ceti |  |
+| `TauCeti.flowOfLipschitz_comm_of_forall_lieBracket_eq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 133 | `thm:local-commutation-of-flows` | Tau Ceti |  |
+| `TauCeti.flowOfLipschitz_eq_add_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 295 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
+| `TauCeti.flowOfLipschitz_eq_self_of_vectorField_flow_eq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 186 | `prop:rest-points-and-agreeing-fields` | Tau Ceti |  |
 | `TauCeti.flowOf_add` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Basic.lean`, line 305 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `TauCeti.flowOf_const` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 58 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.flowOf_planarRotation` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 135 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.flowTopologicalPressure_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Pressure/Flow.lean`, line 141 | `thm:entropy-of-flows-in-continuous-time` | Tau Ceti |  |
+| `TauCeti.forall_flowOfLipschitz_eq_self_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 170 | `prop:rest-points-and-agreeing-fields` | Tau Ceti |  |
 | `TauCeti.forall_mem_frontier_exists_isBarrier_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 188 | `thm:dirichlet-problem-barriers` | Tau Ceti |  |
 | `TauCeti.forall_pseudoHyperbolicExpr_map_eq_of_pseudoHyperbolicExpr_map_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/Rigidity.lean`, line 233 | `thm:schwarz-pick-equality` | Tau Ceti |  |
 | `TauCeti.forall_summable_of_bounded_subsums_iff_forall_not_antilipschitzWith` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/WeaklyUnconditionallyCauchy.lean`, line 95 | `thm:bessaga-pelczynski-c0` | Tau Ceti |  |
@@ -23088,6 +25345,7 @@ group.
 | `TauCeti.frequently_nhdsNE_eq_zero_of_analyticAt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Hartogs.lean`, line 362 | `cor:isolated-singularities-several-variables` | Tau Ceti |  |
 | `TauCeti.frobeniusFixedSubfield_inf` | Tau Ceti | theorem | `TauCeti/Algebra/CharP/Frobenius/Fixed.lean`, line 379 | `thm:finite-field-subfields` | Tau Ceti |  |
 | `TauCeti.frobeniusFixedSubfield_le_of_dvd` | Tau Ceti | theorem | `TauCeti/Algebra/CharP/Frobenius/Fixed.lean`, line 370 | `thm:finite-field-subfields` | Tau Ceti |  |
+| `TauCeti.fullyFaithfulKInjectiveReplacement` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 232 | `thm:derived-category-and-injective-objects` | Tau Ceti |  |
 | `TauCeti.gaussMap` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/GaussMap.lean`, line 59 | `def:gauss-map` | Tau Ceti |  |
 | `TauCeti.gaussMap_inv_intCast_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/GaussMap.lean`, line 76 | `prop:inverse-branches-of-the-gauss-map` | Tau Ceti |  |
 | `TauCeti.gaussMeasure` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/GaussMap.lean`, line 99 | `def:gauss-measure` | Tau Ceti |  |
@@ -23095,8 +25353,22 @@ group.
 | `TauCeti.gaussMeasure_Ioc` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/GaussMap.lean`, line 137 | `prop:values-of-the-gauss-measure` | Tau Ceti |  |
 | `TauCeti.gaussMeasure_absolutelyContinuous` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/GaussMap.lean`, line 119 | `prop:null-sets-of-the-gauss-measure` | Tau Ceti |  |
 | `TauCeti.gauss_quadraticChar_zmod` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean`, line 156 | `thm:quadratic-gauss-sum` | Tau Ceti |  |
+| `TauCeti.gaussianBinomial_eq_prod_div` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/GaussianBinomial/Basic.lean`, line 358 | `thm:number-of-projective-subspaces` | Tau Ceti |  |
+| `TauCeti.gaussianBinomial_mul_prod_pow_sub_pow` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/GaussianBinomial/Basic.lean`, line 257 | `thm:number-of-projective-subspaces` | Tau Ceti |  |
+| `TauCeti.gaussianBinomial_symm` | Tau Ceti | theorem | `TauCeti/RingTheory/Polynomial/GaussianBinomial/Basic.lean`, line 296 | `thm:number-of-projective-subspaces` | Tau Ceti |  |
+| `TauCeti.geckChevalleyInvolution` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean`, line 363 | `prop:geck-relations` | Tau Ceti |  |
+| `TauCeti.geckChevalleyInvolution_e` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean`, line 377 | `prop:geck-relations` | Tau Ceti |  |
+| `TauCeti.geckChevalleyInvolution_f` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean`, line 386 | `prop:geck-relations` | Tau Ceti |  |
+| `TauCeti.geckChevalleyInvolution_h` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean`, line 368 | `prop:geck-relations` | Tau Ceti |  |
+| `TauCeti.generator_globalFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean`, line 43 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `TauCeti.generator_heatSemigroup_eq_weakLaplacianLp` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Generator.lean`, line 333 | `prop:heat-semigroup-generator` | Tau Ceti |  |
 | `TauCeti.gl2MulEquivPermNonzeroVectors` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/FieldCardTwo.lean`, line 92 | `ex:small-linear-groups` | Tau Ceti |  |
+| `TauCeti.globalFlow` | Tau Ceti | def | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 75 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
+| `TauCeti.globalFlowDiffeomorph` | Tau Ceti | def | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 244 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
+| `TauCeti.globalFlowDiffeomorphHom` | Tau Ceti | def | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 280 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
+| `TauCeti.globalFlowDiffeomorph_symm_apply` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 270 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
+| `TauCeti.globalFlow_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean`, line 57 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
+| `TauCeti.globalSolution_timeDependentSuspension` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 133 | `prop:suspension-of-a-time-dependent-field` | Tau Ceti |  |
 | `TauCeti.gnsUniversalRepresentation` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/GNS/Universal.lean`, line 75 | `rem:universal-representation` | Tau Ceti |  |
 | `TauCeti.gradedTensorGrading` | Tau Ceti | def | `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`, line 275 | `def:graded-tensor-product`, `thm:clifford-algebra-orthogonal-sum` | Tau Ceti |  |
 | `TauCeti.gram_eq_iff_exists_linearIsometryEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean`, line 175 | `thm:congruent-families` | Tau Ceti |  |
@@ -23145,7 +25417,14 @@ group.
 | `TauCeti.hasBoundedSublevelsOn_iff_seq` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 310 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 60 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_norm_pow` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 350 | `ex:coercive` | Tau Ceti |  |
+| `TauCeti.hasCartanType_G2_iff_isG2` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/RankTwo.lean`, line 473 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.hasCartanType_of_card_support_eq_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/RankTwo.lean`, line 353 | `ex:rank-two-root-systems` | Tau Ceti |  |
+| `TauCeti.hasDerivAt_comp_flowOf` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Basic.lean`, line 256 | `prop:derivative-along-orbits` | Tau Ceti |  |
+| `TauCeti.hasDerivAt_fderiv_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 105 | `thm:derivative-of-a-flow` | Tau Ceti |  |
+| `TauCeti.hasDerivAt_fderiv_timeDependentFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 320 | `thm:variational-equation` | Tau Ceti |  |
+| `TauCeti.hasDerivAt_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 111 | `thm:flow-of-a-lipschitz-field` | Tau Ceti |  |
+| `TauCeti.hasDerivAt_propagator_left` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 568 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
+| `TauCeti.hasDerivAt_pullback_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 59 | `prop:pullback-along-a-flow` | Tau Ceti |  |
 | `TauCeti.hasDerivAt_single_of_differentiableAt` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 335 | `thm:partial-derivatives` | Tau Ceti |  |
 | `TauCeti.hasDerivAt_unitDiscMoebiusFormula` | Tau Ceti | lemma | `TauCeti/Analysis/Complex/Conformal/Moebius.lean`, line 131 | `prop:disc-moebius` | Tau Ceti |  |
 | `TauCeti.hasGeometricStructure_iff_exists_isQuotientCoveringMap` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/GeometricStructure/UniversalCover.lean`, line 50 | `thm:hyperbolic-manifold-quotient` | Tau Ceti |  |
@@ -23158,6 +25437,8 @@ group.
 | `TauCeti.hasLaplace_neg_pow_smul_iteratedDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Basic.lean`, line 573 | `thm:laplace-holomorphic` | Tau Ceti |  |
 | `TauCeti.hasLaplace_ofReal_of_ae_nonneg_of_mem_ball` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Landau.lean`, line 213 | `thm:landau-laplace` | Tau Ceti |  |
 | `TauCeti.hasLaplace_pow` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Elementary.lean`, line 126 | `prop:laplace-powers` | Tau Ceti |  |
+| `TauCeti.hasLocalSubbundleFrames_ker` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/ConstantRank.lean`, line 74 | `cor:local-bases-of-the-hyperbolic-splitting`, `prop:local-bases-of-complementary-families` | Tau Ceti |  |
+| `TauCeti.hasLocalSubbundleFrames_range` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/ConstantRank.lean`, line 104 | `cor:local-bases-of-the-hyperbolic-splitting`, `prop:local-bases-of-complementary-families` | Tau Ceti |  |
 | `TauCeti.hasRNP_iff_finite_measures` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/Universal.lean`, line 94 | `def:rnp` | Tau Ceti |  |
 | `TauCeti.hasRNP_iff_forall_isSeparable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/Basic.lean`, line 483 | `thm:stegall` | Tau Ceti |  |
 | `TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean`, line 202 | `ex:lipschitz-no-weak-derivative` | Tau Ceti |  |
@@ -23188,6 +25469,7 @@ group.
 | `TauCeti.henselianRing_iff_forall_exists_monic_mul_eq` | Tau Ceti | theorem | `TauCeti/RingTheory/Henselian/Factorization.lean`, line 182 | `thm:henselian-valued-fields` | Tau Ceti |  |
 | `TauCeti.hilbertDim` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/HilbertBasis/Dimension.lean`, line 332 | `prop:hilbert-dimension` | Tau Ceti |  |
 | `TauCeti.hilbertSchmidtNorm_integralOperatorL2` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/HilbertSchmidt.lean`, line 87 | `thm:hilbert-schmidt-integral-operators` | Tau Ceti |  |
+| `TauCeti.homBoundary_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Presentation.lean`, line 88 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.hypVolumeOfMetric` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean`, line 49 | `prop:hyperbolic-manifold-volume` | Tau Ceti |  |
 | `TauCeti.hypVolumeOfMetric_eq_of_isometry` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Volume.lean`, line 80 | `prop:hyperbolic-manifold-volume` | Tau Ceti |  |
 | `TauCeti.hyperbolicDist` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Distance.lean`, line 62 | `def:poincare-disc` | Tau Ceti |  |
@@ -23209,6 +25491,7 @@ group.
 | `TauCeti.inducedMap` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/InducedMap.lean`, line 60 | `def:return-time-and-induced-map` | Tau Ceti |  |
 | `TauCeti.inducedMap_kakutaniTowerMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 154 | `cor:return-to-the-base-of-a-tower` | Tau Ceti |  |
 | `TauCeti.infinitePi_bernoulli_real_apply_zero_one` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 254 | `ex:paired-letters` | Tau Ceti |  |
+| `TauCeti.inner_indicatorConstLp_koopmanGroup` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 444 | `prop:rules-for-the-koopman-representation` | Tau Ceti |  |
 | `TauCeti.instContractibleSpaceUniversalGSpace` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean`, line 36 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `TauCeti.instGradedAlgebraGradedTensorGrading` | Tau Ceti | instance | `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`, line 359 | `def:graded-tensor-product`, `thm:clifford-algebra-orthogonal-sum` | Tau Ceti |  |
 | `TauCeti.instSeparatingDualOfLocallyConvexSpace` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Separation.lean`, line 63 | `cor:separating-dual` | Tau Ceti |  |
@@ -23235,6 +25518,8 @@ group.
 | `TauCeti.integral_mul_relativeIndependentJoining` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct/Integral.lean`, line 86 | `thm:integrals-for-the-relatively-independent-product` | Tau Ceti |  |
 | `TauCeti.integral_mul_relativeIndependentJoining_eq_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct/Integral.lean`, line 111 | `thm:integrals-for-the-relatively-independent-product` | Tau Ceti |  |
 | `TauCeti.integral_mul_right_eq_modularCharacter_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 189 | `thm:modular-function` | Tau Ceti |  |
+| `TauCeti.integral_negMulLog_condAtomProb_anti` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy.lean`, line 238 | `thm:conditional-entropy-decreases` | Tau Ceti |  |
+| `TauCeti.integral_negMulLog_condAtomProb_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy.lean`, line 285 | `thm:conditional-entropy-decreases` | Tau Ceti |  |
 | `TauCeti.integral_smul_inv_smul_sub_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean`, line 263 | `prop:difference-quotient-rules` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_le_integral_toSphere_of_laplacian_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean`, line 498 | `thm:mean-value-property` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_lt_norm` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 126 | `prop:potential-sphere-ball` | Tau Ceti |  |
@@ -23280,7 +25565,7 @@ group.
 | `TauCeti.isCompact_toWeakSpace_of_isClosed_of_convex_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/WeakCompact.lean`, line 77 | `thm:kakutani` | Tau Ceti |  |
 | `TauCeti.isCompatible_doubleGlueData` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Gluing/Double.lean`, line 74 | `ex:smooth-manifolds` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_const` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 50 | `ex:vector-fields` | Tau Ceti |  |
-| `TauCeti.isCompleteVectorField_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean`, line 33 | `prop:smooth-global-flows` | Tau Ceti |  |
+| `TauCeti.isCompleteVectorField_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean`, line 33 | `prop:smooth-global-flows`, `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_iff_exists_isMIntegralCurve` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 135 | `def:integral-curve-manifold` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_of_compactSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 197 | `cor:complete-vector-fields` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_of_exists_isMIntegralCurveOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 146 | `cor:complete-vector-fields` | Tau Ceti |  |
@@ -23323,6 +25608,7 @@ group.
 | `TauCeti.isHomogeneousOn_comp_ofFinEmbEquiv_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 187 | `def:homogeneous-set` | Tau Ceti |  |
 | `TauCeti.isHomogeneousOn_def` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 81 | `def:homogeneous-set` | Tau Ceti |  |
 | `TauCeti.isHomogeneousOn_zero` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 114 | `prop:partition-relation-basic` | Tau Ceti |  |
+| `TauCeti.isHyperbolicSet_refl_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Basic.lean`, line 269 | `ex:hyperbolic-sets` | Tau Ceti |  |
 | `TauCeti.isHyperbolic_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic.lean`, line 73 | `def:hyperbolic-manifold` | Tau Ceti |  |
 | `TauCeti.isHyperbolic_iff_exists_integral_scalarCurvature_neg` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/ClosedSurface.lean`, line 298 | `thm:hyperbolic-metric-conformal-class` | Tau Ceti |  |
 | `TauCeti.isImmersion_figureEight` | Tau Ceti | theorem | `TauCeti/Geometry/Symplectic/Lagrangian/FigureEight.lean`, line 147 | `ex:immersions-embeddings` | Tau Ceti |  |
@@ -23335,6 +25621,7 @@ group.
 | `TauCeti.isIsomorphicModNull_kakutaniTower_of_isCompleteSection` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower/Invertible.lean`, line 220 | `cor:bijective-maps-as-kakutani-towers-for-finite-measures`, `thm:bijective-maps-as-kakutani-towers` | Tau Ceti |  |
 | `TauCeti.isIsomorphicModNull_restrict_of_ae_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 548 | `prop:restriction-to-a-conull-invariant-set` | Tau Ceti |  |
 | `TauCeti.isIsomorphismModNullSMul_iff_exists_measurableSet` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean`, line 280 | `thm:isomorphisms-of-actions-on-invariant-sets` | Tau Ceti |  |
+| `TauCeti.isKInjective_iff_acyclic_homComplex` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean`, line 200 | `thm:morphisms-to-k-injective-complexes` | Tau Ceti |  |
 | `TauCeti.isKilling_baseChange_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Killing/BaseChange.lean`, line 102 | `prop:trace-form` | Tau Ceti |  |
 | `TauCeti.isLeast_covolume` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean`, line 181 | `thm:least-coarea` | Tau Ceti |  |
 | `TauCeti.isLeast_covolume_of_nonempty_cuspOrbit` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean`, line 198 | `thm:least-coarea` | Tau Ceti |  |
@@ -23355,6 +25642,7 @@ group.
 | `TauCeti.isLocalDiffeomorph_of_mfderiv_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LocalDiffeomorph/Basic.lean`, line 933 | `thm:inverse-function-manifolds` | Tau Ceti |  |
 | `TauCeti.isLocallyFiniteMeasure_riemannianVolume` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean`, line 478 | `prop:riemannian-manifold-volume` | Tau Ceti |  |
 | `TauCeti.isLongest_permCoxeterSystem_revPerm` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/LongestElement.lean`, line 53 | `ex:classical-bases` | Tau Ceti |  |
+| `TauCeti.isMIntegralCurve_globalFlow` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 105 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `TauCeti.isMixingOfOrderSMul_iff_preimage` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean`, line 178 | `def:mixing-of-higher-order-for-actions` | Tau Ceti |  |
 | `TauCeti.isMixingOfOrderSMul_succ_of_compactSpace` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean`, line 166 | `prop:order-zero-and-compact-groups`, `thm:lower-orders-of-mixing-for-actions` | Tau Ceti |  |
 | `TauCeti.isMixingOfOrderSMul_zero_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean`, line 143 | `prop:order-zero-and-compact-groups`, `thm:lower-orders-of-mixing-for-actions` | Tau Ceti |  |
@@ -23401,6 +25689,7 @@ group.
 | `TauCeti.isTracialState_groupVonNeumannTrace` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean`, line 534 | `def:group-von-neumann-algebra`, `thm:icc-factor` | Tau Ceti |  |
 | `TauCeti.isTwoUniformlySmooth_strongDual_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Uniform/TwoUniform.lean`, line 288 | `def:uniformly-smooth` | Tau Ceti |  |
 | `TauCeti.isUnit_circulant_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 184 | `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
+| `TauCeti.isUnitary_lpKoopman` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/LpKoopman.lean`, line 113 | `prop:rules-for-the-koopman-representation` | Tau Ceti |  |
 | `TauCeti.isUnitary_phaseGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/PhaseGroup.lean`, line 373 | `ex:multiplication-group` | Tau Ceti |  |
 | `TauCeti.isVonNeumannRegularCategory_singleObj_mulOpposite_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/VonNeumannRegular.lean`, line 61 | `thm:regular-characterisations` | Tau Ceti |  |
 | `TauCeti.isZero_groupHomology_freeGroup` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/ClassifyingSpace/WedgeCircles.lean`, line 264 | `prop:homology-free-groups` | Tau Ceti |  |
@@ -23415,11 +25704,14 @@ group.
 | `TauCeti.iterate_kakutaniTowerMap_height` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 137 | `cor:return-to-the-base-of-a-tower`, `prop:iterates-of-tower-maps` | Tau Ceti |  |
 | `TauCeti.iterate_kakutaniTowerMap_of_lt` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 130 | `cor:return-to-the-base-of-a-tower`, `prop:iterates-of-tower-maps` | Tau Ceti |  |
 | `TauCeti.iterate_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean`, line 112 | `prop:rules-for-toral-endomorphisms` | Tau Ceti |  |
+| `TauCeti.iteratedPartitionLabel` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 71 | `def:entropy-with-respect-to-a-partition` | Tau Ceti |  |
 | `TauCeti.jacobiChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 50 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_intCast` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 72 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_isQuadratic` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 117 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jordanBlock` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean`, line 36 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `TauCeti.jordanBlock_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/JordanBlock/Basic.lean`, line 42 | `thm:rational-canonical-form` | Tau Ceti |  |
+| `TauCeti.kInjectiveReplacement` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 199 | `thm:derived-category-and-injective-objects` | Tau Ceti |  |
+| `TauCeti.kInjectiveReplacementAdjunction` | Tau Ceti | def | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 205 | `thm:derived-category-and-injective-objects` | Tau Ceti |  |
 | `TauCeti.kZero_of_isLocalRing` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean`, line 298 | `thm:projective-modules-over-local-rings` | Tau Ceti |  |
 | `TauCeti.kac_return_time_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 231 | `cor:kac-lemma` | Tau Ceti |  |
 | `TauCeti.kakutaniTowerBase` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 70 | `def:kakutani-tower` | Tau Ceti |  |
@@ -23431,8 +25723,14 @@ group.
 | `TauCeti.kakutaniTowerNormalizedMeasure_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 295 | `cor:normalised-measure-of-a-kakutani-tower` | Tau Ceti |  |
 | `TauCeti.kakutaniTowerSet` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 66 | `def:kakutani-tower` | Tau Ceti |  |
 | `TauCeti.ker_bianchiMap` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Basic.lean`, line 67 | `def:bianchi-group` | Tau Ceti |  |
+| `TauCeti.ker_covariantHomBoundary` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Copresentation.lean`, line 45 | `cor:dimension-shifting` | Tau Ceti |  |
+| `TauCeti.ker_homBoundary` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Presentation.lean`, line 71 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwoBasis` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 61 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwo_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 54 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
+| `TauCeti.koopmanGroup` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 395 | `cor:koopman-group-of-a-flow`, `def:koopman-representation` | Tau Ceti |  |
+| `TauCeti.koopmanGroup_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 416 | `cor:koopman-group-of-a-flow` | Tau Ceti |  |
+| `TauCeti.koopmanGroup_isUnitary` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 436 | `cor:koopman-group-of-a-flow` | Tau Ceti |  |
+| `TauCeti.koszulSymmetricCategory` | Tau Ceti | instance | `TauCeti/Algebra/Homology/Monoidal/Braiding.lean`, line 335 | `thm:monoidal-category-of-complexes` | Tau Ceti |  |
 | `TauCeti.kroneckerChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 544 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.kroneckerChar_eq_one_iff_isSquare` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 680 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.kroneckerChar_isQuadratic` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 583 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
@@ -23458,6 +25756,8 @@ group.
 | `TauCeti.legendreSym_five_eq_one_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/Five.lean`, line 33 | `ex:reciprocity-three-five` | Tau Ceti |  |
 | `TauCeti.legendre_two_by_four_subgroup` | Tau Ceti | theorem | `TauCeti/AlgebraicGeometry/EllipticCurve/Legendre/FiniteFieldTorsion.lean`, line 99 | `ex:elliptic-curve-torsion` | Tau Ceti |  |
 | `TauCeti.length_weylCoxeterSystem_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean`, line 196 | `thm:weyl-group-coxeter` | Tau Ceti |  |
+| `TauCeti.lieBracket_eq_zero_iff_flowOfLipschitz_comm` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 226 | `thm:commuting-flows` | Tau Ceti |  |
+| `TauCeti.lieBracket_eq_zero_iff_pullback_flowOfLipschitz_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 97 | `prop:fields-preserved-by-a-flow` | Tau Ceti |  |
 | `TauCeti.lie_mem_strictUpperTriangular` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 244 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_one` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 332 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 326 | `ex:linear-lie-algebras` | Tau Ceti |  |
@@ -23469,10 +25769,13 @@ group.
 | `TauCeti.linearDisjoint_fieldRange_of_finrank_constantCompositum_eq` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/ConstantExtension/Basis.lean`, line 130 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
 | `TauCeti.linearDixmierTrace` | Tau Ceti | def | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 451 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.linearIndependent_algebraMap_comp_iff_of_flat` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearIndependent/BaseChange.lean`, line 69 | `thm:rank-and-localisation` | Tau Ceti |  |
+| `TauCeti.linearTorusFlow` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/LinearTorusFlow.lean`, line 47 | `def:linear-flow` | Tau Ceti |  |
 | `TauCeti.lintegral_positiveReturnTime_eq_measure` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, line 197 | `prop:kac-formula-for-bijective-maps` | Tau Ceti |  |
 | `TauCeti.lintegral_positiveReturnTime_eq_measure_iUnion_preimage` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 159 | `thm:kac-formula` | Tau Ceti |  |
 | `TauCeti.lintegral_positiveReturnTime_eq_measure_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 214 | `cor:kac-formula-for-ergodic-maps`, `cor:return-times-and-infinite-measures` | Tau Ceti |  |
 | `TauCeti.lintegral_positiveReturnTime_eq_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 222 | `cor:kac-lemma` | Tau Ceti |  |
+| `TauCeti.lipschitzWith_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 238 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
+| `TauCeti.lipschitzWith_flowOfLipschitz_sub_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 257 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
 | `TauCeti.locallyFinite_smul_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 275 | `thm:dirichlet-fundamental-domain`, `thm:kleinian-dirichlet-domain` | Tau Ceti |  |
 | `TauCeti.locallyIntegrable_fderiv_newtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean`, line 132 | `lem:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.locallyIntegrable_fderiv_planarNewtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/DistributionalLaplacian.lean`, line 97 | `lem:newtonian-kernel` | Tau Ceti |  |
@@ -23482,6 +25785,9 @@ group.
 | `TauCeti.longestElement_sq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 240 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
 | `TauCeti.lowerSemicontinuous_norm_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`, line 86 | `prop:weak-convergence` | Tau Ceti |  |
 | `TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`, line 93 | `cor:norm-weakly-lsc` | Tau Ceti |  |
+| `TauCeti.lpKoopman` | Tau Ceti | def | `TauCeti/RepresentationTheory/Continuous/LpKoopman.lean`, line 64 | `def:koopman-representation` | Tau Ceti |  |
+| `TauCeti.lpPullback` | Tau Ceti | def | `TauCeti/RepresentationTheory/Continuous/LpKoopman/Pullback.lean`, line 50 | `def:koopman-representation` | Tau Ceti |  |
+| `TauCeti.lpPullback_op_mul` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/LpKoopman/Pullback.lean`, line 80 | `prop:rules-for-the-koopman-representation` | Tau Ceti |  |
 | `TauCeti.lt_positiveReturnTime_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, line 93 | `prop:measurability-of-return-times` | Tau Ceti |  |
 | `TauCeti.mFourierCoeff_comp_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 74 | `prop:fourier-coefficients-and-toral-endomorphisms` | Tau Ceti |  |
 | `TauCeti.mFourierCoeff_iterate_transpose_mulVec_of_comp_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 96 | `cor:fourier-coefficients-of-invariant-functions` | Tau Ceti |  |
@@ -23501,7 +25807,21 @@ group.
 | `TauCeti.measurable_inducedMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap.lean`, line 112 | `prop:measurability-of-return-times` | Tau Ceti |  |
 | `TauCeti.measurable_interleavePairs` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 86 | `prop:blocks-of-letters` | Tau Ceti |  |
 | `TauCeti.measurable_kakutaniTowerMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 176 | `prop:preimages-under-tower-maps` | Tau Ceti |  |
+| `TauCeti.measurable_partitionEntropyRate_kernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean`, line 44 | `thm:entropy-of-mixtures` | Tau Ceti |  |
 | `TauCeti.measurable_positiveReturnTime` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, line 172 | `prop:measurability-of-return-times` | Tau Ceti |  |
+| `TauCeti.measureEntropy` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 184 | `def:kolmogorov-sinai-entropy` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_iSup_fin` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean`, line 148 | `thm:entropy-by-finite-partitions` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_iSup_of_monotone` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean`, line 84 | `cor:entropy-along-increasing-sigma-algebras`, `thm:entropy-by-partitions-in-an-algebra` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_iSup_of_monotone_comap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean`, line 99 | `cor:entropy-along-increasing-partitions` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_iSup_partitionEntropyRate_finiteGeneratingLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean`, line 45 | `cor:one-sequence-of-partitions-for-all-measures` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_zero_of_iterate_eq_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 439 | `cor:measure-entropy-of-periodic-maps` | Tau Ceti |  |
+| `TauCeti.measureEntropy_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean`, line 150 | `thm:measure-entropy-of-powers` | Tau Ceti |  |
+| `TauCeti.measureEntropy_kernel_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean`, line 199 | `thm:entropy-of-mixtures` | Tau Ceti |  |
+| `TauCeti.measureEntropy_prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 252 | `thm:measure-entropy-of-products` | Tau Ceti |  |
+| `TauCeti.measureEntropy_prodMap_eq_map_snd_of_measureEntropy_map_fst_eq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 220 | `thm:entropy-of-joinings` | Tau Ceti |  |
+| `TauCeti.measureEntropy_prodMap_le_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 207 | `thm:entropy-of-joinings` | Tau Ceti |  |
+| `TauCeti.measureEntropy_smul_add_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Mixture.lean`, line 147 | `thm:entropy-is-affine-in-the-measure` | Tau Ceti |  |
+| `TauCeti.measureEntropy_symm` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean`, line 211 | `thm:measure-entropy-of-the-inverse` | Tau Ceti |  |
 | `TauCeti.measureOrbitAverage` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean`, line 31 | `def:invariant-probability-measures` | Tau Ceti |  |
 | `TauCeti.measurePreserving_binaryExpansion` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean`, line 125 | `ex:infinite-coin-tossing`, `thm:binary-expansion-and-haar-measure` | Tau Ceti |  |
 | `TauCeti.measurePreserving_compProd_of_ae` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean`, line 31 | `prop:factor-maps-of-products-with-kernels` | Tau Ceti |  |
@@ -23523,6 +25843,7 @@ group.
 | `TauCeti.memBMO_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 280 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.memLp_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 293 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TauCeti.memLp_fderiv_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 237 | `ex:log-log-sobolev` | Tau Ceti |  |
+| `TauCeti.memLp_of_eigenfunction` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean`, line 99 | `thm:eigenfunctions-of-ergodic-actions` | Tau Ceti |  |
 | `TauCeti.mem_absolutelySummingOperators_one_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean`, line 543 | `prop:absolutely-summing-operators` | Tau Ceti |  |
 | `TauCeti.mem_affineTranslationSubgroup_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean`, line 210 | `ex:solvable-groups` | Tau Ceti |  |
 | `TauCeti.mem_ball_dynEntourage_iff_dynamicalDistance_le` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/DynamicalDistance.lean`, line 166 | `prop:dynamical-pseudometrics` | Tau Ceti |  |
@@ -23533,6 +25854,8 @@ group.
 | `TauCeti.mem_derivationLieAlgebra` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Derivation/Basic.lean`, line 136 | `prop:commutator-lie-algebra` | Tau Ceti |  |
 | `TauCeti.mem_domain_heatSemigroup_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/HeatKernel/Generator.lean`, line 348 | `prop:heat-semigroup-generator` | Tau Ceti |  |
 | `TauCeti.mem_domain_phaseGroup_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/PhaseGroup.lean`, line 625 | `ex:multiplication-group` | Tau Ceti |  |
+| `TauCeti.mem_eigenspace_koopmanGroup_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean`, line 62 | `def:eigenfunction-of-an-action` | Tau Ceti |  |
+| `TauCeti.mem_essImage_kInjectiveReplacement_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean`, line 260 | `thm:derived-category-and-injective-objects` | Tau Ceti |  |
 | `TauCeti.mem_extremePoints_stateSpace_of_mul_mul_eq_smul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Pure.lean`, line 85 | `def:pure-state` | Tau Ceti |  |
 | `TauCeti.mem_finiteSubmodule_schattenOperatorGauge_top_iff` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/Schatten/Scale.lean`, line 256 | `def:schatten-class` | Tau Ceti |  |
 | `TauCeti.mem_flowDomain_flowOf_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Basic.lean`, line 320 | `thm:maximal-integral-curves` | Tau Ceti |  |
@@ -23561,6 +25884,7 @@ group.
 | `TauCeti.metricProj_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projection/MetricProj.lean`, line 154 | `thm:closed-convex-projection` | Tau Ceti |  |
 | `TauCeti.metrizableSpace_toWeakSpace_of_isSeparable_of_isCompact` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/WeakSpace/SeqCompact.lean`, line 58 | `thm:ball-metrizable` | Tau Ceti |  |
 | `TauCeti.mfderiv_coe_circleRotationField` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Circle.lean`, line 98 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
+| `TauCeti.mfderiv_globalFlow_apply_self` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 236 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `TauCeti.mfderiv_mlieBracket_of_eventually_related` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorField/Related.lean`, line 58 | `prop:lie-bracket-vector-fields`, `prop:related-vector-fields` | Tau Ceti |  |
 | `TauCeti.minTensorNorm` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/MinTensor/Norm.lean`, line 88 | `def:tensor-norms` | Tau Ceti |  |
 | `TauCeti.minTensorNorm_eq_maxTensorNorm_of_continuousMap` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/MinTensor/ContinuousMap/Basic.lean`, line 341 | `thm:commutative-unique-norm` | Tau Ceti |  |
@@ -23577,8 +25901,11 @@ group.
 | `TauCeti.modularCharacter_eq_one_of_discreteTopology` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 103 | `prop:unimodular-groups` | Tau Ceti |  |
 | `TauCeti.modularCharacter_eq_one_of_mem_of_isCompact` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 153 | `prop:unimodular-groups` | Tau Ceti |  |
 | `TauCeti.modulusOfSmoothness` | Tau Ceti | def | `TauCeti/Analysis/Convex/Uniform/Smoothness.lean`, line 62 | `def:uniformly-smooth` | Tau Ceti |  |
+| `TauCeti.monotone_partitionEntropyRate_finiteGeneratingLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean`, line 31 | `cor:one-sequence-of-partitions-for-all-measures` | Tau Ceti |  |
 | `TauCeti.montel` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean`, line 65 | `thm:montel-several-variables` | Tau Ceti |  |
+| `TauCeti.mul_add_mul_le_countablePartitionEntropy_smul_add_smul` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Mixture.lean`, line 57 | `thm:entropy-of-a-mixture-of-two-measures` | Tau Ceti |  |
 | `TauCeti.mul_card_cuspOrbit_Gamma` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean`, line 97 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
+| `TauCeti.mul_labelEntropy_iteratedPartitionLabel_le_measureOrbitAverage` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/FiniteBlock.lean`, line 154 | `thm:entropy-of-orbit-averages` | Tau Ceti |  |
 | `TauCeti.mul_setIntegral_ball_le_mul_integral_toSphere_of_laplacian_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean`, line 547 | `thm:mean-value-property` | Tau Ceti |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` | Tau Ceti |  |
 | `TauCeti.natCard_GL` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Card.lean`, line 96 | `thm:orders-of-linear-groups` | Tau Ceti |  |
@@ -23605,6 +25932,9 @@ group.
 | `TauCeti.netMaxcard_le_netMaxcard_add_of_forward_window` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Window.lean`, line 104 | `prop:nets-and-windows` | Tau Ceti |  |
 | `TauCeti.netMaxcard_le_netMaxcard_add_of_window` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Window.lean`, line 55 | `prop:nets-and-windows` | Tau Ceti |  |
 | `TauCeti.netMaxcard_mul_le_netMaxcard_prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Prod.lean`, line 125 | `prop:covers-and-nets-of-products` | Tau Ceti |  |
+| `TauCeti.newtonMap` | Tau Ceti | def | `TauCeti/Analysis/Calculus/Newton.lean`, line 30 | `thm:newton-convergence-near-a-simple-root` | Tau Ceti |  |
+| `TauCeti.newtonSeq_affineCovariant` | Tau Ceti | theorem | `TauCeti/Analysis/NonlinearEquations/AffineCovariant.lean`, line 193 | `thm:newton-convergence-near-a-simple-root` | Tau Ceti |  |
+| `TauCeti.newtonSeq_mem_and_norm_sub_le_of_affineCovariant` | Tau Ceti | theorem | `TauCeti/Analysis/NonlinearEquations/AffineCovariant.lean`, line 132 | `thm:newton-convergence-near-a-simple-root` | Tau Ceti |  |
 | `TauCeti.newtonianKernel` | Tau Ceti | def | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean`, line 65 | `def:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.noise` | Tau Ceti | def | `TauCeti/Analysis/Fourier/BooleanCube/Noise/Basic.lean`, line 141 | `def:noise-operators` | Tau Ceti |  |
 | `TauCeti.noise_eq_sum_walshCoeff` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/BooleanCube/Noise/Basic.lean`, line 156 | `def:noise-operators`, `lem:noise-basic` | Tau Ceti |  |
@@ -23631,6 +25961,9 @@ group.
 | `TauCeti.norm_deriv_div_one_sub_norm_sq_unitDiscStandardAutomorphismFormula_of_norm_lt_one` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/AutomorphismIsometry.lean`, line 68 | `thm:schwarz-pick-equality` | Tau Ceti |  |
 | `TauCeti.norm_deriv_lt_div_of_not_injOn` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Schwarz.lean`, line 52 | `cor:schwarz-lemma-not-injective` | Tau Ceti |  |
 | `TauCeti.norm_exp_sub_one_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Exponential.lean`, line 263 | `prop:exponential-continuous` | Tau Ceti |  |
+| `TauCeti.norm_fderiv_flowOfLipschitz_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 249 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
+| `TauCeti.norm_fderiv_flowOfLipschitz_sub_id_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 284 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
+| `TauCeti.norm_flowOfLipschitz_sub_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 217 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
 | `TauCeti.norm_integral_comp_sub_integral_empiricalMeasure_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/EmpiricalMeasure.lean`, line 47 | `prop:orbit-averages-of-measures` | Tau Ceti |  |
 | `TauCeti.norm_integral_comp_sub_integral_measureOrbitAverage_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean`, line 92 | `prop:orbit-averages-of-measures` | Tau Ceti |  |
 | `TauCeti.norm_jacobiSum_of_mul_ne_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/JacobiSum/Norm.lean`, line 42 | `prop:jacobi-sums` | Tau Ceti |  |
@@ -23639,6 +25972,7 @@ group.
 | `TauCeti.norm_newtonianKernel_convolution_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 166 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.norm_normedBumpLp_le_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 182 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.norm_pow_apply_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/LaxEquivalence.lean`, line 80 | `prop:scheme-error-bound` | Tau Ceti |  |
+| `TauCeti.norm_propagator_le` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 300 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `TauCeti.norm_smul_iteratedDeriv_sub_le_of_hasLaplace` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/PostWidder.lean`, line 70 | `thm:post-widder` | Tau Ceti |  |
 | `TauCeti.norm_sq_one_sub_conj_mul_sub_norm_sq_sub` | Tau Ceti | lemma | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 219 | `prop:disc-moebius` | Tau Ceti |  |
 | `TauCeti.norm_sub_eq_sqrt_three_mul_of_add_add_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Triangle.lean`, line 44 | `thm:euler-line` | Tau Ceti |  |
@@ -23664,6 +25998,7 @@ group.
 | `TauCeti.not_exists_harmonicOnNhd_lebesgueSpineDomain_eq_norm` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean`, line 668 | `ex:lebesgue-spine` | Tau Ceti |  |
 | `TauCeti.not_hasWeakLineDerivOn_indicator_Ioo` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean`, line 87 | `ex:difference-quotients-l1` | Tau Ceti |  |
 | `TauCeti.not_injective_toralEndomorphism_two_zero_zero_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean`, line 187 | `ex:toral-endomorphisms` | Tau Ceti |  |
+| `TauCeti.not_isAnosov_refl` | Tau Ceti | theorem | `TauCeti/Dynamics/HyperbolicSet/Basic.lean`, line 298 | `ex:hyperbolic-sets` | Tau Ceti |  |
 | `TauCeti.not_isBarrier_lebesgueSpineDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean`, line 628 | `ex:lebesgue-spine` | Tau Ceti |  |
 | `TauCeti.not_isBarrier_of_mem_nhdsNE` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 201 | `prop:isolated-boundary-point` | Tau Ceti |  |
 | `TauCeti.not_isExpansiveFlow_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Flow.lean`, line 88 | `cor:flow-of-the-identity-maps` | Tau Ceti |  |
@@ -23687,6 +26022,7 @@ group.
 | `TauCeti.numClasses_alternatingGroupFourClassData` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean`, line 78 | `ex:alternating-group-four` | Tau Ceti |  |
 | `TauCeti.num_convergent_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/DiophantineApproximation/ContinuedFractions/GoldenRatio.lean`, line 129 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 318 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.ofReal_log_le_measureEntropy_of_ae_condDistrib` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean`, line 84 | `thm:entropy-and-uniform-fibres` | Tau Ceti |  |
 | `TauCeti.omegaLimit_singleton_eq_singleton_of_tendsto` | Tau Ceti | theorem | `TauCeti/Dynamics/OmegaLimit.lean`, line 69 | `prop:limit-set-of-a-convergent-trajectory` | Tau Ceti |  |
 | `TauCeti.omegaLimit_subset_of_isClosed_absorbing` | Tau Ceti | theorem | `TauCeti/Dynamics/OmegaLimit.lean`, line 52 | `prop:rules-for-limit-sets` | Tau Ceti |  |
 | `TauCeti.one_sub_conj_mul_ne_zero_of_norm_le_one_of_norm_lt_one` | Tau Ceti | lemma | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 128 | `prop:disc-moebius` | Tau Ceti |  |
@@ -23707,6 +26043,22 @@ group.
 | `TauCeti.padicTwoSquareClassRep` | Tau Ceti | def | `TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`, line 415 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.paleyGraph_isSRGWith` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Paley/Basic.lean`, line 275 | `thm:paley-construction-of-hadamard-matrices` | Tau Ceti |  |
 | `TauCeti.partialDeriv_comm` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/PartialDeriv.lean`, line 195 | `thm:cauchy-inequalities-polydisc` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 145 | `def:entropy-with-respect-to-a-partition` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_comp_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Congr.lean`, line 90 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_comp_self` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Join.lean`, line 27 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_eq_condExpCountablePartitionEntropy_future` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 204 | `thm:entropy-and-the-future` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_eq_iff_forall` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 374 | `prop:partitions-with-maximal-entropy-rate` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_iteratedPartitionLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean`, line 138 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_kernel_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean`, line 167 | `thm:entropy-of-mixtures` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 215 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_le_add_conditionalPartitionEntropy` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean`, line 91 | `thm:entropy-and-conditional-entropy` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_le_of_monotone_comap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean`, line 58 | `cor:entropy-along-increasing-partitions` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_pair_le_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Join.lean`, line 38 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 98 | `prop:entropy-of-product-partitions` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_smul_add_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Mixture.lean`, line 60 | `thm:entropy-is-affine-in-the-measure` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_symm` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean`, line 198 | `thm:measure-entropy-of-the-inverse` | Tau Ceti |  |
+| `TauCeti.periodicSolutionEquivFixedPoints` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 91 | `thm:return-map-of-a-periodic-field` | Tau Ceti |  |
+| `TauCeti.periodic_timeDependentFlow_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 67 | `thm:return-map-of-a-periodic-field` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem` | Tau Ceti | def | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 220 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_eq_card_inversion` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 318 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_revPerm` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/LongestElement.lean`, line 41 | `ex:classical-bases` | Tau Ceti |  |
@@ -23732,11 +26084,21 @@ group.
 | `TauCeti.posRoots_flip` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Positive.lean`, line 1047 | `prop:dual-base` | Tau Ceti |  |
 | `TauCeti.positiveReturnTime` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, line 66 | `def:return-time-and-induced-map` | Tau Ceti |  |
 | `TauCeti.positiveReturnTime_kakutaniTowerMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 145 | `cor:return-to-the-base-of-a-tower` | Tau Ceti |  |
+| `TauCeti.pow_dvd_sub_of_eval_eq_zero_of_dvd_pow` | Tau Ceti | theorem | `TauCeti/RingTheory/AdicCompletion/Newton.lean`, line 343 | `thm:newton-iteration-in-complete-rings` | Tau Ceti |  |
 | `TauCeti.powerMean` | Tau Ceti | def | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 81 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_def` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 85 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_eq_powerMean_iff` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 341 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_le_powerMean` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 331 | `thm:power-means` | Tau Ceti |  |
+| `TauCeti.precomp_extClass_bijective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Ext/Presentation.lean`, line 225 | `cor:dimension-shifting` | Tau Ceti |  |
 | `TauCeti.productMap_bijective_of_constantCompositum_eq_top` | Tau Ceti | theorem | `TauCeti/FieldTheory/FunctionField/ConstantExtension/TensorProduct.lean`, line 71 | `thm:linearly-disjoint-fields` | Tau Ceti |  |
+| `TauCeti.projectiveFormsMap` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Forms.lean`, line 28 | `def:rational-map-of-the-projective-line` | Tau Ceti |  |
+| `TauCeti.projectiveFormsMap_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Forms.lean`, line 41 | `def:rational-map-of-the-projective-line` | Tau Ceti |  |
+| `TauCeti.propagator` | Tau Ceti | def | `TauCeti/Analysis/ODE/Propagator.lean`, line 111 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
+| `TauCeti.propagator_apply_add_integral_eq` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationOfConstants.lean`, line 178 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
+| `TauCeti.propagator_apply_eq_add_integral` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 233 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
+| `TauCeti.propagator_comp_propagator` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 257 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
+| `TauCeti.propagator_const` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 394 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
+| `TauCeti.propagator_eq_of_hasDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 371 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicCenter` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean`, line 176 | `thm:poincare-disc-discs` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicExpr` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 56 | `def:pseudo-hyperbolic-distance` | Tau Ceti |  |
 | `TauCeti.pseudoHyperbolicExpr_comm` | Tau Ceti | lemma | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 83 | `prop:pseudo-hyperbolic-distance` | Tau Ceti |  |
@@ -23779,6 +26141,7 @@ group.
 | `TauCeti.riemannianVolume` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean`, line 109 | `def:riemannian-volume`, `prop:riemannian-manifold-volume` | Tau Ceti |  |
 | `TauCeti.riemannianVolume_apply_eq_setLIntegral_of_subset` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean`, line 150 | `def:riemannian-volume` | Tau Ceti |  |
 | `TauCeti.riemannianVolume_image_of_inner_mfderiv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Isometry.lean`, line 230 | `prop:riemannian-volume-invariance` | Tau Ceti |  |
+| `TauCeti.ringInverse_propagator` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 295 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul` | Tau Ceti | theorem | `TauCeti/RingTheory/KrullDimension/Integral.lean`, line 189 | `cor:integral-chains` | Tau Ceti |  |
 | `TauCeti.roomsAndPassages` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 111 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.rootsOfUnityMulEquivUnitsResidueField` | Tau Ceti | def | `TauCeti/RingTheory/Henselian/Teichmuller/Basic.lean`, line 82 | `thm:roots-of-unity-p-adic` | Tau Ceti |  |
@@ -23865,9 +26228,11 @@ group.
 | `TauCeti.spinAction_surjective` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Representation.lean`, line 111 | `cor:clifford-algebra-hyperbolic-ring` | Tau Ceti |  |
 | `TauCeti.spinAction_ι_contract` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 276 | `cor:clifford-algebra-hyperbolic-ring`, `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
 | `TauCeti.spinAction_ι_wedge` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean`, line 270 | `cor:clifford-algebra-hyperbolic-ring`, `thm:clifford-algebra-hyperbolic` | Tau Ceti |  |
+| `TauCeti.sq_sqrt_sub_sqrt_le_mul_log_sub_mul_log_sub` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean`, line 478 | `lem:entropy-function` | Tau Ceti |  |
 | `TauCeti.squareClass_padicTwoSquareClassRep_bijective` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`, line 435 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.stabilizer_eq_closure_wallReflections` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean`, line 195 | `thm:dominant-vectors` | Tau Ceti |  |
 | `TauCeti.standardOrthogonalGroupEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/QuadraticForm.lean`, line 96 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
+| `TauCeti.star_lpKoopman` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/LpKoopman.lean`, line 121 | `prop:rules-for-the-koopman-representation` | Tau Ceti |  |
 | `TauCeti.stateSpace` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 83 | `def:pure-state`, `def:state` | Tau Ceti |  |
 | `TauCeti.stationary_iff_eq_arborescenceSum_div` | Tau Ceti | theorem | `TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean`, line 80 | `thm:stationary-distributions` | Tau Ceti |  |
 | `TauCeti.stereographic'_mem_maximalAtlas` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/Sphere.lean`, line 391 | `prop:sphere-smooth-structure` | Tau Ceti |  |
@@ -23894,7 +26259,13 @@ group.
 | `TauCeti.tanh_hyperbolicDist` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean`, line 127 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.tendstoLocallyUniformlyOn_iSup_of_monotone` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Convergence.lean`, line 65 | `thm:harnack-monotone` | Tau Ceti |  |
 | `TauCeti.tendsto_atTop_of_monotone_of_not_bddAbove` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Convergence.lean`, line 113 | `thm:harnack-monotone` | Tau Ceti |  |
+| `TauCeti.tendsto_average_inner_koopmanGroup_of_ergodicVAdd` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/MeanErgodic.lean`, line 127 | `thm:averaged-correlations-of-ergodic-flows` | Tau Ceti |  |
 | `TauCeti.tendsto_ballPoissonIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean`, line 324 | `thm:poisson-integral` | Tau Ceti |  |
+| `TauCeti.tendsto_condExpCountablePartitionEntropy_iInf` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/ReverseFiltration.lean`, line 34 | `thm:conditional-entropy-along-decreasing-sigma-algebras` | Tau Ceti |  |
+| `TauCeti.tendsto_condExpCountablePartitionEntropy_iSup` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Filtration.lean`, line 83 | `thm:conditional-entropy-along-increasing-sigma-algebras` | Tau Ceti |  |
+| `TauCeti.tendsto_conditionalPartitionEntropy_future` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 223 | `thm:entropy-and-the-future` | Tau Ceti |  |
+| `TauCeti.tendsto_conditionalPartitionEntropy_min` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 493 | `cor:truncated-partitions` | Tau Ceti |  |
+| `TauCeti.tendsto_countablePartitionEntropy_mismatchLabel` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Mismatch.lean`, line 94 | `thm:fano-inequality` | Tau Ceti |  |
 | `TauCeti.tendsto_coverEntropyEntourage_dist_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 77 | `prop:entropy-metric`, `thm:entropy-by-spanning-and-separated-sets`, `thm:entropy-over-small-radii` | Tau Ceti |  |
 | `TauCeti.tendsto_coverEntropyEntourage_dist_lt` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 68 | `thm:entropy-over-small-radii` | Tau Ceti |  |
 | `TauCeti.tendsto_coverEntropyInfEntourage_dist_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 115 | `thm:entropy-by-spanning-and-separated-sets`, `thm:entropy-over-small-radii` | Tau Ceti |  |
@@ -23906,6 +26277,7 @@ group.
 | `TauCeti.tendsto_inv_add_smul_birkhoffSum` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Average.lean`, line 42 | `prop:convergence-of-birkhoff-averages` | Tau Ceti |  |
 | `TauCeti.tendsto_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 136 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.tendsto_measureReal_iInter_preimage_of_isSetRing` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/CorrelationApproximation.lean`, line 54 | `lem:correlations-on-a-pi-system` | Tau Ceti |  |
+| `TauCeti.tendsto_measure_preimage_inv_smul_symmDiff` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/LpKoopman/Measurable.lean`, line 97 | `thm:koopman-representations-of-measurable-actions` | Tau Ceti |  |
 | `TauCeti.tendsto_netEntropyEntourage_dist_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 59 | `thm:entropy-over-small-radii` | Tau Ceti |  |
 | `TauCeti.tendsto_netEntropyEntourage_dist_lt` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 49 | `thm:entropy-over-small-radii` | Tau Ceti |  |
 | `TauCeti.tendsto_netEntropyInfEntourage_dist_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 97 | `thm:entropy-over-small-radii` | Tau Ceti |  |
@@ -23913,6 +26285,7 @@ group.
 | `TauCeti.tendsto_newtonianKernel_convolution_cocompact` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 405 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.tendsto_normedBumpLp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 212 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_padic_natCast_factorial` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/Factorial.lean`, line 73 | `ex:p-adic-series` | Tau Ceti |  |
+| `TauCeti.tendsto_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 399 | `thm:entropy-of-a-partition-as-a-limit` | Tau Ceti |  |
 | `TauCeti.tendsto_perronSolution_of_isBarrier` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Barrier.lean`, line 189 | `thm:perron-boundary-values` | Tau Ceti |  |
 | `TauCeti.tendsto_planarNewtonianKernel_convolution_sub_cocompact` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean`, line 149 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.tendsto_pow_succ_smul_integral_exp_neg_mul_mul_pow_smul_nhdsGT_zero` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Real.lean`, line 121 | `thm:laplace-abelian` | Tau Ceti |  |
@@ -23924,6 +26297,14 @@ group.
 | `TauCeti.tendsto_subseq_toWeakSpace_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Dual/Reflexive/WeakCompact.lean`, line 127 | `thm:eberlein-smulian` | Tau Ceti |  |
 | `TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 226 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.thickPart` | Tau Ceti | def | `TauCeti/Topology/MetricSpace/ThickPart.lean`, line 43 | `def:kleinian-thick-part`, `def:thick-part` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow` | Tau Ceti | def | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 103 | `def:evolution-family` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow_add_period` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 48 | `prop:suspension-of-a-time-dependent-field`, `thm:return-map-of-a-periodic-field` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow_add_period_right` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 59 | `thm:return-map-of-a-periodic-field` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow_eq_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 191 | `thm:evolution-family` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow_freeze` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 305 | `thm:smooth-dependence-on-parameters` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow_snd_eq_of_snd_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 223 | `cor:invariant-affine-subspaces-and-strips` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow_snd_mem_Icc` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 243 | `cor:invariant-affine-subspaces-and-strips` | Tau Ceti |  |
+| `TauCeti.timeDependentFlow_trans` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 149 | `thm:evolution-family` | Tau Ceti |  |
 | `TauCeti.tmul_mem_gradedTensorGrading` | Tau Ceti | theorem | `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`, line 285 | `def:graded-tensor-product`, `thm:clifford-algebra-orthogonal-sum` | Tau Ceti |  |
 | `TauCeti.tmul_one_add_smul_one_tmul_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/TensorProduct/IsDomain.lean`, line 212 | `ex:tensor-products-of-fields` | Tau Ceti |  |
 | `TauCeti.toMatrix_mem_orthogonalGroup_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/QuadraticForm.lean`, line 73 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
@@ -23980,6 +26361,7 @@ group.
 | `TauCeti.walsh` | Tau Ceti | def | `TauCeti/Analysis/Fourier/BooleanCube/Walsh.lean`, line 61 | `def:rademacher-projection` | Tau Ceti |  |
 | `TauCeti.walshCoeff` | Tau Ceti | def | `TauCeti/Analysis/Fourier/BooleanCube/Walsh.lean`, line 214 | `def:rademacher-projection` | Tau Ceti |  |
 | `TauCeti.weakLpNorm` | Tau Ceti | def | `TauCeti/Analysis/Normed/Lp/Weak.lean`, line 84 | `def:absolutely-summing-operator` | Tau Ceti |  |
+| `TauCeti.weakMixingSMul_iterateMulAct_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, line 359 | `def:weakly-mixing-action` | Tau Ceti |  |
 | `TauCeti.wedderburn_data_unique` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/MatrixDivisionRing.lean`, line 474 | `thm:simple-artinian` | Tau Ceti |  |
 | `TauCeti.weylCoxeterSystem` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean`, line 172 | `ex:coxeter-groups`, `thm:weyl-group-coxeter` | Tau Ceti |  |
 | `TauCeti.weylCoxeterSystem_simple` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean`, line 181 | `thm:weyl-group-coxeter` | Tau Ceti |  |
@@ -24067,7 +26449,7 @@ group.
 | `TopCat.Presheaf.EtaleSpace.isLocalHomeomorph_base` | Tau Ceti | theorem | `TauCeti/Topology/Sheaves/EtaleSpace.lean`, line 156 | `thm:sheaves-etale` | Tau Ceti |  |
 | `TopCat.Presheaf.EtaleSpace.isOpenEmbedding_germSection` | Tau Ceti | theorem | `TauCeti/Topology/Sheaves/EtaleSpace.lean`, line 118 | `thm:sheaves-etale` | Tau Ceti |  |
 | `TopCat.exact_singularExtToCohomology_singularKronecker` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean`, line 412 | `prop:singular-universal-coefficients` | Tau Ceti |  |
-| `TopCat.kanComplex_toSSet_obj` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 48 | `prop:singular-simplicial-set` | Tau Ceti |  |
+| `TopCat.kanComplex_toSSet_obj` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/SimplicialSet/KanComplex.lean`, line 48 | `prop:singular-kan`, `prop:singular-simplicial-set` | Tau Ceti |  |
 | `TopCat.mayerVietoris_exact₁` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean`, line 232 | `thm:mayer-vietoris` | Tau Ceti |  |
 | `TopCat.mayerVietoris_exact₂` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean`, line 246 | `thm:mayer-vietoris` | Tau Ceti |  |
 | `TopCat.mayerVietoris_exact₃` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean`, line 260 | `thm:mayer-vietoris` | Tau Ceti |  |
@@ -24089,22 +26471,22 @@ group.
 | `TopCat.singularUniversalCoefficientEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean`, line 449 | `prop:singular-universal-coefficients` | Tau Ceti |  |
 | `TopCat.ιChainComplex_tensorHom_ιChainComplex_shuffle_f` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Shuffle.lean`, line 94 | `prop:fundamental-class-product` | Tau Ceti |  |
 | `TopPair.Homotopy.congr_singularCohomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 200 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.Homotopy.congr_singularHomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 123 | `prop:relative-homology` | Tau Ceti |  |
+| `TopPair.Homotopy.congr_singularHomologyMap` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 123 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopPair.isIso_singularCohomologyMap_excisionMap` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Excision.lean`, line 153 | `thm:excision` | Tau Ceti |  |
 | `TopPair.isIso_singularCohomologyMap_excisionMap_compl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Excision.lean`, line 166 | `thm:excision` | Tau Ceti |  |
 | `TopPair.isIso_singularHomologyMap_excisionMap` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Excision.lean`, line 254 | `thm:excision` | Tau Ceti |  |
-| `TopPair.isIso_singularHomologyMap_excisionMap_compl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Excision.lean`, line 265 | `thm:excision` | Tau Ceti |  |
+| `TopPair.isIso_singularHomologyMap_excisionMap_compl` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Excision.lean`, line 265 | `thm:excision`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopPair.singularChainComplex` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 201 | `def:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 251 | `def:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology_exact_relative` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 559 | `prop:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology_exact_space` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 587 | `prop:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomology_exact_subspace` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 592 | `prop:relative-homology` | Tau Ceti |  |
 | `TopPair.singularCohomologyδ_naturality` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Cohomology/Relative.lean`, line 714 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomology_exact_relative` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 827 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomology_exact_space` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 822 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomology_exact_subspace` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 817 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomologyδ` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 800 | `prop:relative-homology` | Tau Ceti |  |
-| `TopPair.singularHomologyδ_naturality` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 903 | `prop:relative-homology` | Tau Ceti |  |
+| `TopPair.singularHomology_exact_relative` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 827 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomology_exact_space` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 822 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomology_exact_subspace` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 817 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomologyδ` | Tau Ceti | abbrev | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 800 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
+| `TopPair.singularHomologyδ_naturality` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Singular/Relative.lean`, line 903 | `prop:relative-homology`, `thm:singular-homology-axioms` | Tau Ceti |  |
 | `TopologicalSpace.Opens.restrictVectorField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorBundle/Tangent/Restriction.lean`, line 370 | `prop:vector-field-components` | Tau Ceti |  |
 | `TwoSidedIdeal.IsClosedEssential` | Tau Ceti | def | `TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Essential.lean`, line 40 | `def:essential-ideal` | Tau Ceti |  |
 | `TwoSidedIdeal.IsClosedEssential.isometry_multiplierHom` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Multiplier/Ideal.lean`, line 94 | `prop:essential-embedding` | Tau Ceti |  |
@@ -24443,6 +26825,13 @@ group.
 | `isMIntegralCurveOn_maximalIntegralCurve` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 392 | `lem:local-integral-curves`, `thm:maximal-integral-curves` | Tau Ceti |  |
 | `isOpen_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 163 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `lipschitzGroup.exists_mem_evenOdd` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Lipschitz/Basic.lean`, line 83 | `prop:action-of-the-lipschitz-group` | Tau Ceti |  |
+| `localCohomology.degreeZeroToModule` | Tau Ceti | def | `TauCeti/Algebra/Homology/LocalCohomology/DegreeZero.lean`, line 161 | `prop:properties-of-local-cohomology` | Tau Ceti |  |
+| `localCohomology.degreeZeroToModule_injective` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/LocalCohomology/DegreeZero.lean`, line 206 | `prop:properties-of-local-cohomology` | Tau Ceti |  |
+| `localCohomology.degreeZeroToModule_naturality` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/LocalCohomology/DegreeZero.lean`, line 188 | `prop:properties-of-local-cohomology` | Tau Ceti |  |
+| `localCohomology.isZero_obj_of_lt_depth` | Tau Ceti | theorem | `TauCeti/RingTheory/Depth/LocalCohomology.lean`, line 66 | `thm:local-cohomology-and-regular-sequences` | Tau Ceti |  |
+| `localCohomology.not_isZero_obj_zero_iff_depth_eq_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Depth/LocalCohomology.lean`, line 79 | `thm:local-cohomology-and-regular-sequences` | Tau Ceti |  |
+| `localCohomology.range_degreeZeroToModule` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/LocalCohomology/DegreeZero.lean`, line 225 | `prop:properties-of-local-cohomology` | Tau Ceti |  |
+| `localCohomology.tensorIso` | Tau Ceti | def | `TauCeti/Algebra/Homology/LocalCohomology/FlatTensor.lean`, line 74 | `thm:local-cohomology-and-flat-modules` | Tau Ceti |  |
 | `lp.QuotientC0.instCStarAlgebra` | Tau Ceti | instance | `TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean`, line 206 | `thm:product-modulo-sum` | Tau Ceti |  |
 | `lp.QuotientC0.norm_mk` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/BoundedProduct.lean`, line 239 | `thm:product-modulo-sum` | Tau Ceti |  |
 | `lp.adjoint_rightShift` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Lp/Shift.lean`, line 603 | `ex:wot-shift` | Tau Ceti |  |

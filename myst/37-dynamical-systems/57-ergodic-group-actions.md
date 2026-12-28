@@ -836,6 +836,9 @@ $u\mapsto u+\pi(t)$ is ergodic if and only if the multiples of $\pi(t)$ are dens
 measure. So the action of $\mathbb{R}$ is ergodic by {prf:ref}`thm-one-ergodic-element`.
 :::
 
+The times $t\neq0$ for which the map of an ergodic measurable flow on a probability space is ergodic are determined by the eigenvalues of
+the flow ({prf:ref}`thm-time-maps-of-ergodic-flows`).
+
 % history
 
 The history of ergodicity for single maps and for flows is told on [](#sec-ergodic-maps). In 1934 and 1935 the notion was used for Fuchsian

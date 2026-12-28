@@ -346,6 +346,8 @@ Let $M$ and $N$ be smooth manifolds.
 (3) The map is smooth by (1) and {prf:ref}`prop-smooth-maps-operations`(4), and it is bijective by {prf:ref}`prop-tangent-space-identifications`(3). Let $\varphi$ and $\psi$ be charts of $M$ and $N$. In the charts $T(\varphi\times\psi)$ and $T\varphi\times T\psi$ the map is $(x,y,u,w)\mapsto(x,u,y,w)$. So its inverse is smooth.
 :::
 
+The tangent map of a continuously differentiable map is continuous ({prf:ref}`lem-continuity-of-the-tangent-map`).
+
 :::{prf:proposition} Tangent bundles of spheres
 :label: prop-tangent-bundle-sphere
 

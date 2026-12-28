@@ -690,7 +690,8 @@ The entropy with lower limits is $h^-(D,\mathbb{T})=\log2$ as well, because $D$ 
 ({prf:ref}`thm-heine-cantor`(1)). So by the power rule ({prf:ref}`thm-entropy-of-iterates`(2)) the map $u\mapsto2^ku$ of $\mathbb{T}$ has
 the entropy $k\log2$ for every $k\geq1$. More generally, for every integer $m\neq0$ and every $d\in\mathbb{N}$ the map $u\mapsto mu$ of the
 torus $\mathbb{T}^d$ has the entropy $d\log|m|$ ({prf:ref}`ex-entropy-of-toral-endomorphisms`(2)). There the entropy is found from the
-volumes of the sets of points whose orbits stay close to each other.
+volumes of the sets of points whose orbits stay close to each other. The entropy of $D$ for the Haar measure is $\log2$ as well
+({prf:ref}`ex-entropy-of-affine-circle-maps`).
 
 % history
 

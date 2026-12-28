@@ -1,5 +1,5 @@
 ---
-description: "Commutative algebra: prime ideals, rings of fractions, primary decomposition, integral extensions, torsion and rank of modules, Noetherian rings, Dedekind domains, modules over principal ideal domains, and Hilbert's Nullstellensatz."
+description: "Commutative algebra: prime ideals, rings of fractions, primary decomposition, integral extensions, torsion and rank of modules, local cohomology, Noetherian rings, Dedekind domains, modules over principal ideal domains, and Hilbert's Nullstellensatz."
 ---
 
 (sec-about-commutative-algebra)=
@@ -21,8 +21,7 @@ in it. Permanent tags assigned in this area begin with N.
   the Krull dimension of a ring and the height of its prime ideals, faithfully flat
   modules, and the torsion and the rank of modules over integral domains.
 * [13Dxx Homological methods in commutative ring theory](https://modernmath.com/msc/13Dxx/):
-  resolutions, homological dimension, Tor and Ext, derived categories, deformations,
-  $K$-theory, Hilbert functions, and local cohomology.
+  local cohomology with its relation to regular sequences.
 * [13Exx Chain conditions, finiteness conditions in commutative ring theory](https://modernmath.com/msc/13Exx/):
   Noetherian rings and their minimal prime ideals, commutative Artinian rings, and
   Krull's intersection theorem.
