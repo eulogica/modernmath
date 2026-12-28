@@ -9,12 +9,13 @@ rotation, then the distribution of the pair is a joining of the action with itse
 arises in this way. The product of the two measures is always a joining, and in it the two actions are independent of each other. Two
 actions for which it is the only joining are called disjoint. Joinings serve to compare actions. A factor map from one action to another
 gives a joining that lives on the graph of the map, and disjoint actions of a group on standard Borel spaces have no common factor except
-the trivial one.
+the action on a single point, up to null sets.
 
 This page contains, as its main results, the characterisation of the joinings that are given by the graph of a factor map to an action on a
 standard Borel space ({prf:ref}`thm-joinings-on-graphs`); the theorem that a measure-preserving action on a probability space is ergodic if
-and only if it is disjoint from all trivial actions ({prf:ref}`thm-ergodicity-and-disjointness-from-trivial-actions`); the theorem that
-disjoint actions of a group on standard Borel spaces have disjoint factors and no common factor except the trivial one
+and only if it is disjoint from all actions in which every element acts as the identity map
+({prf:ref}`thm-ergodicity-and-disjointness-from-trivial-actions`); the theorem that disjoint actions of a group on standard Borel spaces
+have disjoint factors and no common factor except the action on a single point, up to null sets
 ({prf:ref}`thm-factors-of-disjoint-actions`); the compactness of the set of joinings, for continuous actions on compact metrizable spaces in
 the weak topology ({prf:ref}`thm-joinings-of-continuous-actions`) and for all measure-preserving actions on standard Borel spaces with
 probability measures ({prf:ref}`thm-space-of-joinings`); the theorem that, for ergodic actions on probability spaces, the ergodic joinings
@@ -25,14 +26,16 @@ of a joining are joinings as well ({prf:ref}`thm-ergodic-components-of-joinings`
 It also contains the definition of joinings ({prf:ref}`def-joining`) and their rules ({prf:ref}`prop-rules-for-joinings`); the joinings that
 come from a common extension ({prf:ref}`prop-joinings-and-common-extensions`), among them the graph joinings ({prf:ref}`cor-graph-joinings`)
 and the relatively independent joinings of actions of groups ({prf:ref}`cor-relatively-independent-joinings`); the definition of disjoint
-actions ({prf:ref}`def-disjoint-actions`); lemmas on measures that live on the graph of a map ({prf:ref}`lem-measures-on-graphs`) and on the
-convergence of measures with given marginals ({prf:ref}`lem-convergence-of-couplings`); and examples ({prf:ref}`ex-joinings`).
+actions ({prf:ref}`def-disjoint-actions`); lemmas on measures that live on the graph of a map ({prf:ref}`lem-measures-on-graphs`), on the
+Borel sets of a product of two spaces ({prf:ref}`lem-borel-sets-of-a-product-of-two-spaces`), and on the convergence of measures with given
+marginals ({prf:ref}`lem-convergence-of-couplings`); and examples ({prf:ref}`ex-joinings`).
 
 **Conventions.** Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, and ergodic actions are as on
 [](#sec-ergodic-group-actions), and factor maps of actions are as in {prf:ref}`def-factor-map-of-actions`. If a semigroup $S$ acts on $X$
 and on $Y$, then it acts on $X\times Y$ by $s(x,y)=(sx,sy)$, and $X\times Y$ carries the product $\sigma$-algebra. We have
 $s^{-1}(A\times B)=s^{-1}(A)\times s^{-1}(B)$. The marginals of a measure on $X\times Y$ are its images under the projections to $X$ and to
-$Y$. The image of a measure $\mu$ under a map $\varphi$ is $\varphi_{*}\mu$, and $\mathbb{N}=\{0,1,2,\dots\}$. The circle group is
+$Y$. The image of a measure $\mu$ under a map $\varphi$ is $\varphi_{*}\mu$, the point mass at $x$ is $\delta_x$, and
+$\mathbb{N}=\{0,1,2,\dots\}$. A measurable set is conull if its complement is a null set. The circle group is
 $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and $\lambda$ is its Haar measure with $\lambda(\mathbb{T})=1$.
 
 (sec-joi-joinings)=
@@ -188,17 +191,18 @@ for $\mu$.
 Let (b) hold. For $B\in\mathcal{B}$ and $A=\varphi^{-1}(B)$ the sets $A\times Y$ and $X\times B$ are equal almost everywhere for $\omega$.
 So (c) holds.
 
-Let (c) hold. By {prf:ref}`thm-existence-of-disintegrations`(1) there is a probability kernel $\kappa$ from $X$ to $Y$ with
+Let (c) hold. On the probability space $(X\times Y,\omega)$ let $\kappa$ be a regular conditional distribution of the second coordinate
+given the first one ({prf:ref}`thm-existence-of-conditional-distributions`). This is a probability kernel from $X$ to $Y$ with
 $\omega(A'\times B)=\int_{A'}\kappa(x)(B)\,d\mu(x)$ for all $A'\in\mathcal{A}$ and $B\in\mathcal{B}$. Let $B\in\mathcal{B}$, and let $A$ be
 as in (c). Then $\omega(A'\times B)=\omega((A'\cap A)\times Y)=\mu(A'\cap A)$ for every $A'\in\mathcal{A}$, and so $\kappa(x)(B)=1_A(x)$ for
 almost every $x$ ({prf:ref}`prop-rules-for-integrable-functions`(5)). Let $\mathcal{C}$ be a countable family of sets that generates
 $\mathcal{B}$ ({prf:ref}`prop-countably-generated`(3)), and let $X_0$ be the set of the points $x$ with $\kappa(x)(C)\in\{0,1\}$ for every
 $C\in\mathcal{C}$. It is measurable and conull. Let $x\in X_0$. The sets $B\in\mathcal{B}$ with $\kappa(x)(B)\in\{0,1\}$ form a
 $\sigma$-algebra, since the union of a sequence of null sets is a null set and a union with a conull member is conull. So this holds for all
-$B\in\mathcal{B}$, and by {prf:ref}`prop-zero-one-measure` there is exactly one point $\varphi(x)\in Y$ with
-$\kappa(x)=\delta_{\varphi(x)}$. For $x\in X\setminus X_0$ let $\varphi(x)$ be a fixed point of $Y$. For $B\in\mathcal{B}$ the set
-$X_0\cap\varphi^{-1}(B)=\{x\in X_0:\kappa(x)(B)=1\}$ is measurable, and so $\varphi$ is measurable ({prf:ref}`prop-measurable-in-pieces`).
-For the set $D=\{(x,y):y=\varphi(x)\}$ we have $\omega(D)=\int\kappa(x)(\{\varphi(x)\})\,d\mu(x)=1$. So (b) holds.
+$B\in\mathcal{B}$. We replace $\kappa(x)$ for $x\in X\setminus X_0$ by the point mass at a fixed point of $Y$. Then $\kappa$ is still a
+regular conditional distribution, and all its values are $0$ or $1$. By {prf:ref}`thm-deterministic-kernels`(2) there is a measurable map
+$\varphi\colon X\to Y$ with $\kappa(x)=\delta_{\varphi(x)}$ for every $x$, and by {prf:ref}`prop-rules-for-conditional-distributions`(4) we
+have $y=\varphi(x)$ for $\omega$-almost every $(x,y)$. So (b) holds.
 
 Let $X$ be a standard Borel space. The action on $X$ preserves $\mu$. By {prf:ref}`thm-factor-maps-of-actions-that-are-isomorphisms` the
 factor map $\varphi$ is an isomorphism modulo null sets if and only if for every $A\in\mathcal{A}$ there is $B\in\mathcal{B}$ with
@@ -267,8 +271,8 @@ gives the measure $\nu(B)=t$ to $B\times\{1\}$, and the product measure gives it
 not disjoint, and (c) does not hold.
 :::
 
-Disjointness passes to factors, and disjoint actions have no common factor except the trivial one. The proofs use a common extension of two
-actions over a common factor. For groups the relatively independent joining is such an extension.
+Disjointness passes to factors, and a common factor of disjoint actions consists, up to a null set, of a single point. The proofs use a
+common extension of two actions over a common factor. For groups the relatively independent joining is such an extension.
 
 :::{prf:theorem} Factors of disjoint actions
 :label: thm-factors-of-disjoint-actions
@@ -316,12 +320,26 @@ The set of joinings of two actions on probability spaces is convex. For standard
 if the actions are ergodic, then its extreme points are the ergodic joinings.
 
 For a topological space $X$ let $\mathcal{P}(X)$ be the set of the Borel probability measures on $X$ with the weak topology
-({prf:ref}`def-weak-topology-on-measures`). Let $X$ and $Y$ be topological spaces, one of which has a countable base. Then the Borel sets of
-$X\times Y$ are the sets of the product $\sigma$-algebra. To see this, let $U_1,U_2,\dots$ be a base of $X$, let $D\subseteq X\times Y$ be
-open, and let $V_n$ be the union of the open sets $V\subseteq Y$ with $U_n\times V\subseteq D$. Then $D$ is the union of the sets
-$U_n\times V_n$, and so it is in the product $\sigma$-algebra, which is contained in the Borel sets by
-{prf:ref}`prop-borel-sets-of-products`(1). So the joinings of actions on $X$ and $Y$ with Borel probability measures are elements of
-$\mathcal{P}(X\times Y)$.
+({prf:ref}`def-weak-topology-on-measures`). A joining is a measure on the product $\sigma$-algebra. The next lemma gives a condition under
+which this is the $\sigma$-algebra of the Borel sets of the product.
+
+:::{prf:lemma} Borel sets of a product of two spaces
+:label: lem-borel-sets-of-a-product-of-two-spaces
+
+Let $X$ and $Y$ be topological spaces, one of which has a countable base, with the $\sigma$-algebras of their Borel sets. Then the Borel
+sets of $X\times Y$ are the sets of the product $\sigma$-algebra.
+:::
+
+:::{prf:proof}
+The product $\sigma$-algebra is contained in the Borel sets by {prf:ref}`prop-borel-sets-of-products`(1). For the converse we may assume
+that $X$ has a countable base $U_1,U_2,\dots$. Let $D\subseteq X\times Y$ be open, and let $V_n$ be the union of the open sets
+$V\subseteq Y$ with $U_n\times V\subseteq D$. Then $D$ is the union of the sets $U_n\times V_n$, because every point of $D$ lies in a set
+$U_n\times V\subseteq D$ with $V$ open. So $D$ is in the product $\sigma$-algebra.
+:::
+
+If both spaces have a countable base, this is {prf:ref}`prop-borel-sets-of-products`(2), and without a condition it can fail
+({prf:ref}`prop-borel-sets-of-products`(3)). So, if $X$ or $Y$ has a countable base, the joinings of actions on $X$ and $Y$ with Borel
+probability measures are elements of $\mathcal{P}(X\times Y)$.
 
 :::{prf:theorem} Joinings of continuous actions
 :label: thm-joinings-of-continuous-actions
@@ -332,15 +350,16 @@ $Y$ are compact, then $\mathcal{J}_S(\mu,\nu)$ is compact.
 :::
 
 :::{prf:proof}
-The space $X\times Y$ is metrizable ({prf:ref}`prop-metrizable-permanence`(2)). By {prf:ref}`prop-images-weak-topology`(1) the maps that
-assign to $\omega\in\mathcal{P}(X\times Y)$ its marginals in $\mathcal{P}(X)$ and $\mathcal{P}(Y)$ are continuous, and so are the maps
-$\omega\mapsto s_{*}\omega$ of $\mathcal{P}(X\times Y)$ into itself, where $s_{*}\omega$ is the image of $\omega$ under
-$(x,y)\mapsto(sx,sy)$. The spaces $\mathcal{P}(X)$, $\mathcal{P}(Y)$, and $\mathcal{P}(X\times Y)$ are Hausdorff spaces
-({prf:ref}`thm-weak-limits-unique`). So the set of the measures $\omega$ with the marginals $\mu$ and $\nu$ is closed, and for every
-$s\in S$ the set of the measures with $s_{*}\omega=\omega$ is closed ({prf:ref}`prop-coincidence-set`(1)). The set $\mathcal{J}_S(\mu,\nu)$
-is the intersection of these sets. If $X$ and $Y$ are compact, then $X\times Y$ is a compact Hausdorff space ({prf:ref}`thm-tychonoff`),
-$\mathcal{P}(X\times Y)$ is compact ({prf:ref}`thm-measures-on-compact-spaces`), and so are its closed subsets
-({prf:ref}`prop-compact-sets`(2)).
+By {prf:ref}`lem-borel-sets-of-a-product-of-two-spaces` the probability measures on the product $\sigma$-algebra are the elements of
+$\mathcal{P}(X\times Y)$. The space $X\times Y$ is metrizable ({prf:ref}`prop-metrizable-permanence`(2)). By
+{prf:ref}`prop-images-weak-topology`(1) the maps that assign to $\omega\in\mathcal{P}(X\times Y)$ its marginals in $\mathcal{P}(X)$ and
+$\mathcal{P}(Y)$ are continuous, and so are the maps $\omega\mapsto s_{*}\omega$ of $\mathcal{P}(X\times Y)$ into itself, where
+$s_{*}\omega$ is the image of $\omega$ under $(x,y)\mapsto(sx,sy)$. The spaces $\mathcal{P}(X)$, $\mathcal{P}(Y)$, and
+$\mathcal{P}(X\times Y)$ are Hausdorff spaces ({prf:ref}`thm-weak-limits-unique`). So the set of the measures $\omega$ with the marginals
+$\mu$ and $\nu$ is closed, and for every $s\in S$ the set of the measures with $s_{*}\omega=\omega$ is closed
+({prf:ref}`prop-coincidence-set`(1)). The set $\mathcal{J}_S(\mu,\nu)$ is the intersection of these sets. If $X$ and $Y$ are compact, then
+$X\times Y$ is a compact Hausdorff space ({prf:ref}`thm-tychonoff`), $\mathcal{P}(X\times Y)$ is compact
+({prf:ref}`thm-measures-on-compact-spaces`), and so are its closed subsets ({prf:ref}`prop-compact-sets`(2)).
 :::
 
 The next lemma says that, for measures with fixed marginals, weak convergence can be tested on products of arbitrary Borel sets. So it does
@@ -394,7 +413,8 @@ By {prf:ref}`prop-rules-for-joinings`(5) the set contains $\mu\otimes\nu$. By {p
 to a countable set, in which all subsets are measurable, or to $2^{\mathbb{N}}$. An infinite countable set is isomorphic to the compact set
 $\{0\}\cup\{\frac1n:n\geq1\}$ with its Borel sets. So in all cases there is a compact metrizable topology on $X$ whose Borel sets are the
 measurable sets, and in the same way for $Y$. We fix such topologies. Compact metrizable spaces have countable bases
-({prf:ref}`thm-compact-metric-spaces`).
+({prf:ref}`thm-compact-metric-spaces`), and so the Borel sets of $X\times Y$ are the measurable sets
+({prf:ref}`lem-borel-sets-of-a-product-of-two-spaces`).
 
 Let $\mathcal{K}\subseteq\mathcal{P}(X\times Y)$ be the set of all measures with the marginals $\mu$ and $\nu$. It is the set of the
 joinings for the trivial actions of a group with one element, and so it is compact in the weak topology
@@ -519,8 +539,8 @@ invertible. Two maps are disjoint in his definition if, whenever both are factor
 as well, by a factor map that is compatible with the two given ones (Definition 1, p. 4 of {cite}`Furstenberg1967`). Invariant measures with
 given marginals are used in the paper in the proof that two maps with a common factor have a common extension over this factor (Lemma I.2,
 pp. 5–6 of {cite}`Furstenberg1967`), and de la Rue dates the notion of a joining from this paper (pp. 150–151 of {cite}`delaRue2023`). From
-the lemma Furstenberg derives that factors of disjoint maps are disjoint and that disjoint maps have no common factor except the trivial
-one, and he asks whether maps without a common factor are disjoint (Propositions I.1 and I.2, and Problem A, pp. 6–7 of
+the lemma Furstenberg derives that factors of disjoint maps are disjoint and that disjoint maps have no common factor except the one with a
+single point, and he asks whether maps without another common factor are disjoint (Propositions I.1 and I.2, and Problem A, pp. 6–7 of
 {cite}`Furstenberg1967`). {prf:ref}`thm-factors-of-disjoint-actions` has the two results for groups, with the relatively independent product
 in the place of the lemma. Disjointness serves in the paper to characterise classes of maps: the maps of entropy zero are those that are
 disjoint from all Bernoulli shifts, and an ergodic map is weakly mixing if and only if it is disjoint from all ergodic translations of
@@ -530,8 +550,8 @@ topological dynamics is introduced in the same paper (p. 1 of {cite}`Furstenberg
 Rudolph's paper of 1979 constructs an invertible map $T$ with the following property: for every product of countably many powers of $T$ with
 exponents that are not zero, the ergodic measures whose one-dimensional marginals are the given measure are products of measures that are
 given by powers of $T$. The property is called minimal self-joinings there (pp. 97–98 of {cite}`Rudolph1979`). From such a map Rudolph
-obtains two maps that have no common factor except the trivial one and are not disjoint, which answers Furstenberg's question in the
-negative (Example 5, p. 120 of {cite}`Rudolph1979`). Glasner, Host, and Rudolph studied simple systems, that is, ergodic maps for which
+obtains two maps that have no common factor except the one with a single point and are not disjoint, which answers Furstenberg's question in
+the negative (Example 5, p. 120 of {cite}`Rudolph1979`). Glasner, Host, and Rudolph studied simple systems, that is, ergodic maps for which
 every ergodic joining of two copies is the product measure or the graph joining of an isomorphism of the map with itself (p. 132 of
 {cite}`GlasnerHostRudolph1992`).
 
@@ -542,12 +562,12 @@ existence of ergodic joinings and their description as the extreme points (Propo
 disjointness of the identity map and an ergodic map (Proposition 2.2 of {cite}`delaRue2006Introduction`), and the characterisation of the
 graph joinings (Theorem 2.8 of {cite}`delaRue2006Introduction`). In de la Rue's article of 2023 it is stated that a map is ergodic if and
 only if it is disjoint from every identity map (Theorem 1, p. 153 of {cite}`delaRue2023`). Host and Kra prove that the ergodic components of
-a joining of two ergodic maps are joinings (Proposition 19, p. 41 of {cite}`HostKra2018`). Kechris defines the joinings of countably many
-actions of a countable group (p. 65 of {cite}`Kechris2010`).
+a joining of two invertible ergodic maps are joinings (Proposition 19, p. 41 of {cite}`HostKra2018`). Kechris defines the joinings of
+countably many actions of a countable group (p. 65 of {cite}`Kechris2010`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, to the files `Joining.lean`, `Joining/Compact.lean`, and
+With one exception the formalisation links on this page point to Tau Ceti, to the files `Joining.lean`, `Joining/Compact.lean`, and
 `Factor/RelativeProduct.lean` of the directory `TauCeti/Dynamics/Ergodic/Action` and to the files `GraphPlan/Basic.lean` and
 `Compactness.lean` of the directory `TauCeti/MeasureTheory/OptimalTransport` (all by the Tau Ceti contributors). A joining is defined there
 as a coupling that is invariant under the action. The first file has the rules for joinings and the graph joinings, the second one the
@@ -555,4 +575,6 @@ convexity and the compactness for continuous actions, and the third one the rela
 measures with given marginals, without an action: when such a measure is given by the graph of a map, and the compactness of the set of
 these measures. So the characterisation of the graph joinings and the theorem on the space of the joinings of actions that are only
 measurable are formalised only in part. The proposition on common extensions, the definition of disjoint actions and the theorems on them,
-the lemma on convergence, the theorems on ergodic joinings, and the examples have no links here.
+the lemma on convergence, the theorems on ergodic joinings, and the examples have no links here. The exception is the lemma on the Borel
+sets of a product of two spaces, which is in Mathlib, in `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean` (by Johannes Hölzl and
+Yury Kudryashov).

@@ -27,7 +27,8 @@ comparison with the factor maps of single maps ({prf:ref}`cor-factor-maps-of-map
 ({prf:ref}`thm-almost-invariant-sets-of-a-factor`); a lemma on statements that hold almost everywhere
 ({prf:ref}`lem-conull-sets-mapped-into-themselves-by-a-monoid`); isomorphisms of actions ({prf:ref}`def-isomorphism-of-actions` and
 {prf:ref}`prop-isomorphism-of-actions-is-an-equivalence-relation`) and their comparison with the isomorphisms of single maps
-({prf:ref}`cor-isomorphic-maps-and-actions`); and the fibre measures ({prf:ref}`def-fibre-measures`) with examples
+({prf:ref}`cor-isomorphic-maps-and-actions`); the comparison of two factors of the same action
+({prf:ref}`cor-comparison-of-factors-of-actions`); and the fibre measures ({prf:ref}`def-fibre-measures`) with examples
 ({prf:ref}`ex-fibre-measures`) and with their images under maps over the base ({prf:ref}`prop-images-of-fibre-measures`).
 
 **Conventions.** Actions of semigroups, actions by measurable maps, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures,
@@ -89,14 +90,18 @@ on $X$ to the action on $Y$.
 :::
 
 :::{prf:proof}
-Items (1), (4), (5), and (6) are statements about the maps $x\mapsto sx$ and $y\mapsto sy$ for a single element $s\in S$. So they follow
-from {prf:ref}`prop-rules-for-factor-maps`(1) and from {prf:ref}`prop-factor-maps-of-products`(3), (1), and (2).
+Items (1), (4), and (5) are statements about the maps $x\mapsto sx$ and $y\mapsto sy$ for a single element $s\in S$. So they follow from
+{prf:ref}`prop-rules-for-factor-maps`(1) and from {prf:ref}`prop-factor-maps-of-products`(3) and (1).
 
 (2) The semigroup $R$ acts by measurable maps, because $r$ acts as $\alpha(r)$ does. For $r\in R$ and almost every $x\in X$ we have
 $\varphi(rx)=\varphi(\alpha(r)x)=\alpha(r)\varphi(x)=r\varphi(x)$. For the identity element of $S^1$ the equation holds at every point.
 
 (3) The map $\varphi^{-1}$ is measure-preserving by {prf:ref}`prop-rules-for-measure-preserving-maps`(4). For $y\in Y$ and
 $x=\varphi^{-1}(y)$ we have $\varphi(sx)=s\varphi(x)=sy$, that is, $\varphi^{-1}(sy)=s\varphi^{-1}(y)$.
+
+(6) Let $\mu'(X')=1$. For a measurable set $A\subseteq X$ we have $(\mu\otimes\mu')(A\times X')=\int_A\mu'(X')\,d\mu=\mu(A)$ by the
+definition of the product measure. So the first projection takes $\mu\otimes\mu'$ to $\mu$, and it satisfies the equations at every point.
+If $\mu(X)=1$, then $\mu$ is s-finite, and the claim is {prf:ref}`prop-factor-maps-of-products`(2) for each $s\in S$.
 :::
 
 In (3) it is enough that $\varphi$ is a factor map and is bijective with a measurable inverse. If $\varphi(sx)=s\varphi(x)$ for all $x$
@@ -130,10 +135,10 @@ $x\mapsto rx$ is nonsingular. It says that $\varphi(x)=s\varphi(rx)$, that is, $
 inverses satisfy the hypotheses of (1), and they generate $S$ as a monoid.
 :::
 
-The proof of (1) applies to a semigroup without an identity element as well, if $E$ generates it as a semigroup. The generators must act by
-nonsingular maps. For example, let all subsets of $X=Y=\{0,1,2\}$ be measurable, let $\mu=\nu=\delta_0$, and let $\varphi$ be the identity
-map. If $T(0)=1$, $T(1)=T(2)=2$, $R(0)=R(1)=1$, and $R(2)=2$, then $\varphi(T(0))=1=R(\varphi(0))$, but $T^2(0)=2$ and $R^2(0)=1$. So
-$\varphi$ is a factor map from $T$ to $R$, but it is not a factor map for the actions of $\mathbb{N}$ by the iterates of $T$ and $R$.
+The proof of (1) applies to a semigroup without an identity element as well, if $E$ generates it as a semigroup. The condition that the
+generators act by nonsingular maps cannot be omitted, not even for the monoid $\mathbb{N}$: after {prf:ref}`prop-rules-for-factor-maps`
+there are two maps $T$ and $S$ of a space with three points for which the identity map is a factor map from $T$ to $S$, but not from $T^2$
+to $S^2$.
 
 :::{prf:corollary} Factor maps of maps and of the actions that they generate
 :label: cor-factor-maps-of-maps-and-actions
@@ -191,7 +196,10 @@ hence $sx\in X_0$. The identity element shows that $X_0\cap N=\varnothing$, and 
 :::
 
 If $S$ is a group, then $sX_0=X_0$ for every $s\in S$. For a countable semigroup without an identity element the lemma holds too: one
-adjoins an identity element that acts as the identity map.
+adjoins an identity element that acts as the identity map. For the same reason {prf:ref}`thm-factor-maps-of-actions-on-invariant-sets`,
+{prf:ref}`thm-factors-of-actions-given-by-sigma-algebras`, and {prf:ref}`thm-isomorphisms-of-actions-on-invariant-sets` hold for all
+countable semigroups, because factor maps for the actions of $S$ are factor maps for the actions of $S^1$
+({prf:ref}`prop-rules-for-factor-maps-of-actions`(2)).
 
 :::{prf:theorem} Factor maps of actions on invariant sets
 :label: thm-factor-maps-of-actions-on-invariant-sets
@@ -254,11 +262,8 @@ Conversely let $C\in\mathcal{C}$. There is a measurable set $B\subseteq Y_0$ suc
 $C$. For the identity element $e$ of $S$ we have $\varphi(x)_e=\varphi_0(x)$, and so $\varphi_0^{-1}(B)=\varphi^{-1}(\{y\in Y:y_e\in B\})$.
 :::
 
-Two factors of the same action are compared by means of {prf:ref}`thm-comparison-of-factors` on single maps. Let $\varphi_1$ and $\varphi_2$
-be factor maps from a nonsingular action of a semigroup $S$ to actions on $Y_1$ and $Y_2$, where $Y_2$ is a nonempty standard Borel space,
-and let $\theta\colon Y_1\to Y_2$ be a measurable map with $\theta\circ\varphi_1=\varphi_2$ almost everywhere. Then $\theta$ is a factor map
-from the action on $Y_1$ to the action on $Y_2$, since by item (2) of that theorem it is, for every $s\in S$, a factor map from the map
-$y\mapsto sy$ of $Y_1$ to the map $y\mapsto sy$ of $Y_2$.
+On standard Borel spaces the $\sigma$-algebra determines the factor up to an isomorphism modulo null sets
+({prf:ref}`cor-comparison-of-factors-of-actions`).
 
 (sec-fac-isomorphisms)=
 ## Isomorphisms
@@ -279,10 +284,7 @@ $\varphi(\psi(y))=y$ for almost every $y\in Y$. If there is one, then the action
 
 The map $\psi$ is determined by $\varphi$ up to a null set. If $(\varphi,\psi')$ is an isomorphism modulo null sets as well, then
 $\psi'(y)=\psi(\varphi(\psi'(y)))=\psi(y)$ for almost every $y\in Y$, because $\psi'$ is measure-preserving and so $\psi(\varphi(x))=x$
-holds for $x=\psi'(y)$ for almost every $y$. Two actions of a countable group on the standard atomless probability space that preserve the
-measure are isomorphic modulo null sets if and only if they are conjugate in the sense of {prf:ref}`def-pmp-actions`, because an isomorphism
-modulo null sets is equal almost everywhere to a Borel isomorphism of the whole space; compare the proof of
-{prf:ref}`prop-isomorphisms-given-by-borel-isomorphisms`.
+holds for $x=\psi'(y)$ for almost every $y$.
 
 :::{prf:proposition} Isomorphism of actions is an equivalence relation
 :label: prop-isomorphism-of-actions-is-an-equivalence-relation
@@ -304,8 +306,9 @@ almost every $w\in W$. The last claim follows from {prf:ref}`prop-factors-of-erg
 :::{prf:theorem} Isomorphisms of actions on invariant sets
 :label: thm-isomorphisms-of-actions-on-invariant-sets
 
-Let a countable monoid $S$ act on the measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$ such that the actions are nonsingular
-for $\mu$ and for $\nu$, and let $\varphi\colon X\to Y$ and $\psi\colon Y\to X$ be measure-preserving maps. The following are equivalent:
+Let a countable monoid $S$ act by measurable maps on the measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$, let the action on
+$X$ be nonsingular for $\mu$, and let $\varphi\colon X\to Y$ and $\psi\colon Y\to X$ be measure-preserving maps. The following are
+equivalent:
 
 - (a) $(\varphi,\psi)$ is an isomorphism modulo null sets between the two actions;
 - (b) there are conull sets $X_0\in\mathcal{A}$ and $Y_0\in\mathcal{B}$ such that $sx\in X_0$ and $sy\in Y_0$ for all $s\in S$, $x\in X_0$,
@@ -318,27 +321,43 @@ Let (b) hold. Then $\varphi$ is a factor map, and the maps are inverse to each o
 let $x=\psi(y)$. We have $x\in X_0$ and $\varphi(x)=y$, and since $sx\in X_0$, we obtain
 $\psi(sy)=\psi(s\varphi(x))=\psi(\varphi(sx))=sx=s\psi(y)$. So $\psi$ is a factor map.
 
-Let (a) hold. By {prf:ref}`lem-conull-sets-mapped-into-themselves-by-a-monoid` there is a conull set $X_1\in\mathcal{A}$ with $sx\in X_1$
-for all $s\in S$ and $x\in X_1$ such that $\psi(\varphi(x))=x$ and $\varphi(sx)=s\varphi(x)$ for all $s\in S$ and $x\in X_1$. Since $\psi$
-is measure-preserving, we have $\psi(y)\in X_1$ for almost every $y\in Y$. So the lemma gives a conull set $Y_0\in\mathcal{B}$ with
-$sy\in Y_0$ for all $s\in S$ and $y\in Y_0$ such that $\varphi(\psi(y))=y$ and $\psi(y)\in X_1$ for every $y\in Y_0$. Let
-$X_0=X_1\cap\varphi^{-1}(Y_0)$. This set is conull. If $x\in X_0$ and $s\in S$, then $sx\in X_1$ and $\varphi(sx)=s\varphi(x)\in Y_0$, and
-so $sx\in X_0$. We have $\varphi(X_0)\subseteq Y_0$ by definition. If $y\in Y_0$, then $\psi(y)\in X_1$ and $\varphi(\psi(y))=y\in Y_0$, and
-so $\psi(y)\in X_0$. Hence $\varphi$ and $\psi$ restrict to mutually inverse bijections between $X_0$ and $Y_0$.
+Let (a) hold. Since $\varphi$ is a factor map and $\nu=\varphi_{*}\mu$, the action on $Y$ is nonsingular for $\nu$
+({prf:ref}`prop-images-of-invariant-measures`). By {prf:ref}`lem-conull-sets-mapped-into-themselves-by-a-monoid` there is a conull set
+$X_1\in\mathcal{A}$ with $sx\in X_1$ for all $s\in S$ and $x\in X_1$ such that $\psi(\varphi(x))=x$ and $\varphi(sx)=s\varphi(x)$ for all
+$s\in S$ and $x\in X_1$. Since $\psi$ is measure-preserving, we have $\psi(y)\in X_1$ for almost every $y\in Y$. So the lemma gives a conull
+set $Y_0\in\mathcal{B}$ with $sy\in Y_0$ for all $s\in S$ and $y\in Y_0$ such that $\varphi(\psi(y))=y$ and $\psi(y)\in X_1$ for every
+$y\in Y_0$. Let $X_0=X_1\cap\varphi^{-1}(Y_0)$. This set is conull. If $x\in X_0$ and $s\in S$, then $sx\in X_1$ and
+$\varphi(sx)=s\varphi(x)\in Y_0$, and so $sx\in X_0$. We have $\varphi(X_0)\subseteq Y_0$ by definition. If $y\in Y_0$, then
+$\psi(y)\in X_1$ and $\varphi(\psi(y))=y\in Y_0$, and so $\psi(y)\in X_0$. Hence $\varphi$ and $\psi$ restrict to mutually inverse
+bijections between $X_0$ and $Y_0$.
 :::
 
-The proof that (b) implies (a) does not use that $S$ is countable or that the actions are nonsingular.
+The proof that (b) implies (a) does not use that $S$ is countable or that the action on $X$ is nonsingular. For the converse the action on
+$X$ has to be nonsingular. For example, let $X=\{0,1,2\}$ with the $\sigma$-algebra that is generated by $\{0\}$, let $Y=\{0,1\}$ with all
+subsets, and let $\mu$ and $\nu$ be the point masses at $0$. Let $T(0)=T(1)=1$, $T(2)=2$, and $R(0)=R(1)=1$, and let $\mathbb{N}$ act by the
+iterates of $T$ and $R$. The maps $\varphi$ and $\psi$ with $\varphi(0)=0$, $\varphi(1)=\varphi(2)=1$, $\psi(0)=0$, and $\psi(1)=1$ satisfy
+$\varphi(T^n(0))=R^n(0)$ and $\psi(R^n(0))=T^n(0)$ for every $n$, and so they form an isomorphism modulo null sets. But the only conull set
+that $T$ maps into itself is $X$, and $\varphi$ is not injective.
+
+For the standard atomless probability space the notion agrees with the conjugacy of {prf:ref}`def-pmp-actions`: two actions of a countable
+group on this space that preserve the measure are isomorphic modulo null sets if and only if they are conjugate. For let $(\varphi,\psi)$ be
+an isomorphism modulo null sets. By {prf:ref}`thm-isomorphisms-of-actions-on-invariant-sets` the map $\varphi$ restricts to an isomorphism
+modulo null sets of the measure spaces, and by {prf:ref}`prop-isomorphisms-given-by-borel-isomorphisms`, for the identity maps, $\varphi$ is
+equal almost everywhere to a Borel isomorphism $\theta$ of the space onto itself that preserves the measure. Since the actions preserve the
+measure, $\theta(gx)=g\theta(x)$ for every element $g$ of the group and almost every $x$. So $\theta$ carries one action to the other one up
+to null sets. Conversely a measure-preserving Borel isomorphism $\theta$ with these equations and its inverse form an isomorphism modulo
+null sets, by {prf:ref}`prop-rules-for-factor-maps-of-actions`(3) and the remark after it.
 
 :::{prf:corollary} Isomorphic maps and isomorphic actions
 :label: cor-isomorphic-maps-and-actions
 
 Let $(X,\mu)$ and $(Y,\nu)$ be nonempty measure spaces, let $T\colon X\to X$ be nonsingular for $\mu$, and let $R\colon Y\to Y$ be
-nonsingular for $\nu$.
+measurable.
 
 1. The maps $T$ and $R$ are isomorphic modulo null sets if and only if the actions of the monoid $\mathbb{N}$ by the iterates of $T$ and by
    the iterates of $R$ are isomorphic modulo null sets.
-1. Let $T$ and $R$ be bijective, and let their inverses be measurable and nonsingular as well. Then $T$ and $R$ are isomorphic modulo null
-   sets if and only if the actions of the group $\mathbb{Z}$ by the powers of $T$ and by the powers of $R$ are.
+1. Let $T$ and $R$ be bijective with measurable inverses, and let $T^{-1}$ be nonsingular for $\mu$ as well. Then $T$ and $R$ are isomorphic
+   modulo null sets if and only if the actions of the group $\mathbb{Z}$ by the powers of $T$ and by the powers of $R$ are.
 :::
 
 :::{prf:proof}
@@ -352,8 +371,9 @@ restrict to mutually inverse bijections between $X_0$ and $Y_0$ and $\varphi(T(x
 $\varphi(T^n(x))=R^n(\varphi(x))$ for all $n\in\mathbb{N}$ and $x\in X_0$. So the condition (b) of
 {prf:ref}`thm-isomorphisms-of-actions-on-invariant-sets` holds for the actions of $\mathbb{N}$, and $(\varphi,\psi)$ is an isomorphism
 modulo null sets between them. This proves (1). In particular $\varphi$ is a factor map from $T$ to $R$, and $\psi$ is a factor map from $R$
-to $T$. In (2) they are factor maps for the actions of $\mathbb{Z}$ by {prf:ref}`cor-factor-maps-of-maps-and-actions`(2), and they are
-inverse to each other almost everywhere.
+to $T$. In (2) $\varphi$ is a factor map for the actions of $\mathbb{Z}$ by {prf:ref}`cor-factor-maps-of-maps-and-actions`(2). So $R$ and
+$R^{-1}$ are nonsingular for $\nu$ ({prf:ref}`prop-images-of-invariant-measures`), and by the same corollary $\psi$ is a factor map for the
+actions of $\mathbb{Z}$ as well. The two maps are inverse to each other almost everywhere.
 :::
 
 For standard Borel spaces the map $\psi$ need not be given: a factor map from a nonsingular action is an isomorphism as soon as it is
@@ -394,6 +414,47 @@ separated ({prf:ref}`prop-countably-generated`). Its preimage under $\varphi$ is
 Hence $\psi$ is a factor map.
 :::
 
+A factor of an action is given by a map to another space, and different maps can describe the same factor. On standard Borel spaces they do
+so if they observe the same sets.
+
+:::{prf:corollary} Comparison of factors of an action
+:label: cor-comparison-of-factors-of-actions
+
+Let a semigroup $S$ act on a nonempty measure space $(X,\mathcal{A},\mu)$ such that the action is nonsingular for $\mu$, and for $i=1,2$ let
+$\varphi_i$ be a factor map to an action of $S$ by measurable maps on a measure space $(Y_i,\mathcal{B}_i,\nu_i)$. Let $Y_2$ be a standard
+Borel space.
+
+1. There is a factor map $\theta$ from the action on $Y_1$ to the action on $Y_2$ with $\theta\circ\varphi_1=\varphi_2$ almost everywhere if
+   and only if for every $B\in\mathcal{B}_2$ there is $B'\in\mathcal{B}_1$ with $\varphi_1^{-1}(B')=\varphi_2^{-1}(B)$ almost everywhere.
+   Every measurable map $\theta\colon Y_1\to Y_2$ with $\theta\circ\varphi_1=\varphi_2$ almost everywhere is a factor map, and any two such
+   maps are equal almost everywhere for $\nu_1$.
+1. Let $Y_1$ be a standard Borel space as well, and suppose that every set $\varphi_1^{-1}(B')$ with $B'\in\mathcal{B}_1$ is equal almost
+   everywhere to a set $\varphi_2^{-1}(B)$ with $B\in\mathcal{B}_2$, and conversely. Then there is an isomorphism modulo null sets
+   $(\theta,\theta')$ between the actions on $Y_1$ and $Y_2$ with $\theta\circ\varphi_1=\varphi_2$ and $\theta'\circ\varphi_2=\varphi_1$
+   almost everywhere.
+:::
+
+:::{prf:proof}
+The spaces $Y_1$ and $Y_2$ are not empty, since $X$ is not empty. (1) We regard $\varphi_1$ and $\varphi_2$ as factor maps from the identity
+map of $X$ to the identity maps of $Y_1$ and $Y_2$. By {prf:ref}`thm-comparison-of-factors`(1) and (2) there is a measurable map $\theta$
+with $\theta\circ\varphi_1=\varphi_2$ almost everywhere if and only if the condition on the sets holds, such a map is measure-preserving,
+and two such maps are equal almost everywhere. For $s\in S$ the maps $\varphi_1$ and $\varphi_2$ are factor maps from the nonsingular map
+$x\mapsto sx$ of $X$ to the maps $y\mapsto sy$ of $Y_1$ and $Y_2$. So $\theta$ is a factor map from the one of these two maps to the other
+one by item (2) of that theorem. Hence it is a factor map of the actions.
+
+(2) By (1) there are factor maps $\theta$ and $\theta'$ with the two equations. We have
+$\theta'\circ\theta\circ\varphi_1=\theta'\circ\varphi_2=\varphi_1$ almost everywhere. The identity map of $Y_1$ has the same property, and
+by the uniqueness in (1), for the pair $\varphi_1,\varphi_1$, we obtain $\theta'(\theta(y))=y$ for almost every $y\in Y_1$. In the same way
+$\theta(\theta'(y))=y$ for almost every $y\in Y_2$.
+:::
+
+The isomorphism in (2) is compatible with the two factor maps. Two factors can also be isomorphic without having the same sets: the two
+projections of a product $X'\times X'$ of an action with itself are an example, if $\mu'(X')=1$ and $\mu'$ has not only the values $0$ and
+$1$. Together with {prf:ref}`thm-factors-of-actions-given-by-sigma-algebras` the corollary shows the following. For a countable monoid that
+acts by nonsingular maps on a standard Borel space with a $\sigma$-finite measure, the factors on standard Borel spaces correspond to the
+invariant $\sigma$-algebras, if factors are identified by means of isomorphisms as in (2), and $\sigma$-algebras if they have the same
+members up to null sets.
+
 (sec-fac-fibre-measures)=
 ## The fibre measures of a factor
 
@@ -422,8 +483,10 @@ $$
 \mu=\int\mu_z\,d\varrho(z)\qquad\text{and}\qquad\mu_z\big(\pi^{-1}(z)\big)=1\text{ for }\varrho\text{-almost every }z\in Z .
 $$
 
-The condition on $Z$ is needed only for the second equation. The existence and the uniqueness of the measures hold for every measurable
-space $Z$, and so do {prf:ref}`prop-images-of-fibre-measures` and {prf:ref}`thm-equivariance-of-fibre-measures`, with the same proofs.
+The condition on $Z$ is needed only for the second equation, which can fail without it, as the example after
+{prf:ref}`thm-disintegration-along-a-map` shows. The existence and the uniqueness of the measures hold for every measurable space $Z$, and
+so do {prf:ref}`prop-images-of-fibre-measures` and {prf:ref}`thm-equivariance-of-fibre-measures` and
+{prf:ref}`thm-fibres-of-ergodic-extensions`, with the same proofs.
 
 If $\mu(X)=1$, then the kernel $z\mapsto\mu_z$ is a regular conditional distribution of the identity map of $X$ given $\pi$
 ({prf:ref}`thm-existence-of-conditional-distributions`(1)). So $\int f\,d\mu_{\pi(x)}$ is the conditional expectation of $f$ given $\pi$ at
@@ -545,9 +608,11 @@ $$
 h(gx)=\mu_{g\pi(x)}(\{gx\})=\mu_{\pi(x)}(\{x'\in X:gx'=gx\})=h(x) .
 $$
 
-By {prf:ref}`thm-invariant-functions-of-ergodic-actions` there is a number $c\in[0,1]$ with $h(x)=c$ for almost every $x\in X$. The set
-$N=\{x\in X:h(x)\neq c\}$ satisfies $0=\mu(N)=\int\mu_z(N)\,d\varrho(z)$. So $\varrho$-almost every $z$ has the following property: for
-$\mu_z$-almost every $x$ we have $\pi(x)=z$ and $h(x)=c$, and hence $\mu_z(\{x\})=c$. Let $z$ be such a point.
+By {prf:ref}`thm-invariant-functions-of-ergodic-actions` there is a number $c\in[0,1]$ with $h(x)=c$ for almost every $x\in X$. By the
+equation in {prf:ref}`def-fibre-measures` the image of $\mu$ under the map $x\mapsto(\pi(x),x)$ and the measure
+$D\mapsto\int\mu_z(\{x\in X:(z,x)\in D\})\,d\varrho(z)$ on $Z\times X$ agree on the sets $C\times A$, and so they are equal
+({prf:ref}`thm-uniqueness-of-measures`). The set of the pairs $(z,x)$ with $\mu_z(\{x\})\neq c$ is a null set for the first of them, and
+hence for the second one. So for $\varrho$-almost every $z$ we have $\mu_z(\{x\})=c$ for $\mu_z$-almost every $x$. Let $z$ be such a point.
 
 If $c=0$, then a point $x$ with $\mu_z(\{x\})>0$ would belong to a null set of $\mu_z$, which is impossible. So $\mu_z$ has no atoms by
 {prf:ref}`prop-atoms-of-measures`(3). If $c>0$, let $F$ be the set of the points $x$ with $\mu_z(\{x\})=c$. It has at most $1/c$ elements,
@@ -561,11 +626,18 @@ $u\mapsto u+m\alpha$. Here (b) holds with $n=m$, since the fibre measures are un
 {prf:ref}`ex-fibre-measures`(4). If the rotation of the torus in the example at the beginning of the page is ergodic, then it is an example
 for (a).
 
+For monoids the theorem fails. Let $T$ be the one-sided Bernoulli shift whose base is the set $\{0,1\}$ with the measure
+$\frac13\delta_0+\frac23\delta_1$ ({prf:ref}`def-bernoulli-shift`), and let $\mu$ be its measure on $\{0,1\}^{\mathbb{N}}$. The map $T$ is
+ergodic ({prf:ref}`cor-bernoulli-shifts-are-ergodic`), and it is a factor map from $T$ to $T$. For a letter $a$ and a sequence $z$ let $az$
+be the sequence $(a,z_0,z_1,\dots)$. The map $(a,z)\mapsto az$ takes the product of $\frac13\delta_0+\frac23\delta_1$ and $\mu$ to $\mu$
+({prf:ref}`prop-rules-for-infinite-products`(4)), and $T(az)=z$. So the fibre measures of $\mu$ over $T$ are the measures
+$\frac13\delta_{0z}+\frac23\delta_{1z}$, for almost every $z$. They have atoms, but they are not uniform distributions.
+
 % history
 
 Von Neumann considered in 1932 flows on complete and separable metric spaces with a measure, that is, actions of $\mathbb{R}$, for which the
 group law holds up to null sets that depend on the times. He called two flows isomorphic if a measure-preserving bijection between conull
-sets carries one to the other up to null sets (pp. 589–590 of {cite}`vonNeumann1932Operatorenmethode`). Mackey's paper of 1962 on point
+sets carries one to the other up to null sets (pp. 588–590 of {cite}`vonNeumann1932Operatorenmethode`). Mackey's paper of 1962 on point
 realisations starts from the algebra of the measurable sets modulo null sets of a finite measure on a standard Borel space. If a locally
 compact group with a countable base acts on this algebra in a measurable way, then the action comes from a Borel action of the group with a
 finite quasi-invariant measure (p. 327 and Theorem 1, p. 330 of {cite}`Mackey1962`). An isomorphism between the algebras of two Borel
@@ -581,7 +653,10 @@ standard atomless probability space, that the atomless factors correspond to the
 refers to Mackey for it (p. 69 of {cite}`Kechris2010`). For the actions of a countable group on standard probability spaces the book of Kerr
 and Li proves that every invariant $\sigma$-algebra comes from a factor, up to null sets, by means of a map to a product of copies of
 $\{0,1\}$ (Theorem 1.7, p. 6 of {cite}`KerrLi2016`). {prf:ref}`thm-factors-of-actions-given-by-sigma-algebras` has the same construction for
-monoids and for nonsingular actions.
+monoids and for nonsingular actions. Host and Kra state for the factors of an invertible map that preserves the measure of a standard
+probability space that they are ordered in the same way as their $\sigma$-algebras, and that the $\sigma$-algebra determines the factor up
+to isomorphism as a factor (p. 35 of {cite}`HostKra2018`). {prf:ref}`cor-comparison-of-factors-of-actions` is the corresponding statement
+for actions.
 
 The division of a measure into measures on the elements of a partition was used by Rokhlin for Lebesgue spaces. His paper of 1961 on
 endomorphisms recalls that every measurable partition of such a space has a system of measures of this kind, which he calls canonical, and
@@ -594,13 +669,14 @@ measures are his Theorem 5.8, and the equivariance is his Proposition 5.9 (pp. 1
 homomorphism of measure-preserving systems is a map between the algebras of measurable sets modulo null sets, and the maps of points are the
 standard examples (Definition 5.4, p. 101 of {cite}`Furstenberg1981`).
 
-A theorem of Rokhlin, which Furstenberg, Katznelson, and Ornstein report for ergodic maps, says that an ergodic extension can be identified
-with a skew product of the factor and one probability space, and then the fibre measures are copies of the measure of this space (pp.
-541–542 of {cite}`FurstenbergKatznelsonOrnstein1982`). They refer for it to Rokhlin's survey on the metric theory of dynamical systems, in
-which we have not looked it up. Kechris reports the theorem for the ergodic actions of countable groups (p. 69 of {cite}`Kechris2010`). That
-the fibre measures either have no atoms or are uniformly distributed on sets with the same number of elements is stated by Glasner, Host,
-and Rudolph for the ergodic joinings of two ergodic maps, considered as extensions of one of the two maps (p. 134 of
-{cite}`GlasnerHostRudolph1992`). {prf:ref}`thm-fibres-of-ergodic-extensions` is the corresponding statement for the actions of all groups.
+A theorem of Rokhlin, which Furstenberg, Katznelson, and Ornstein report for invertible ergodic maps, says that an ergodic extension can be
+identified with a skew product of the factor and one probability space, and then the fibre measures are copies of the measure of this space
+(pp. 541–542 of {cite}`FurstenbergKatznelsonOrnstein1982`). They refer for it to the English translation of Rokhlin's survey of 1949 on the
+metric theory of dynamical systems {cite:p}`Rokhlin1949Selected`, in which we have not looked it up. Kechris reports the theorem for the
+ergodic actions of countable groups (p. 69 of {cite}`Kechris2010`). That the fibre measures either have no atoms or are uniformly
+distributed on sets with the same number of elements is stated by Glasner, Host, and Rudolph for the ergodic joinings of two invertible
+ergodic maps, considered as extensions of one of the two maps (p. 134 of {cite}`GlasnerHostRudolph1992`).
+{prf:ref}`thm-fibres-of-ergodic-extensions` is the corresponding statement for the actions of all groups.
 
 {prf:ref}`def-factor-map-of-actions` is the one of Kechris (p. 68 of {cite}`Kechris2010`), without conditions on the semigroup and the
 spaces. Kerr and Li require the equations at every point of an invariant conull set (Definitions 1.4 and 1.6, pp. 5–6 of
@@ -617,4 +693,4 @@ The formalisation links on this page point to Tau Ceti, to the directory `TauCet
 `TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean`. All these files are by the Tau Ceti contributors. The fibre measures are
 defined there as Mathlib's conditional distribution of the identity map given $\pi$. This notion, and the fibre measures over the identity
 map, are in `Mathlib/Probability/Kernel/CondDistrib.lean` (by Rémy Degenne). The theorems on $\sigma$-algebras, on factor maps that are
-isomorphisms, and on the fibres of ergodic extensions have no links here.
+isomorphisms, and on the fibres of ergodic extensions and the corollary on the comparison of factors have no links here.
