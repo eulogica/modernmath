@@ -642,3 +642,542 @@ ex:ergodic-maps:
       The last claim of (2), for counting measure on the two truth values, which is twice the uniform
       measure: the exchange of the two points is ergodic, and its square, the identity, is not.
     checked: 2026-12-27
+
+# Flows and semiflows, and omega-limit sets (pages 41 and 42, 27 December 2026).
+
+# 41-flows-and-semiflows
+
+def:topological-flow:
+  - decl: Flow
+    match: definition
+    note: >-
+      The times form a type with a topology, an addition, and an element 0. Neither the associativity
+      of the addition nor its continuity is assumed, so the definition is more general. A semiflow is
+      the case of the times in [0, ∞). The condition on the preorder of an ordered topological monoid
+      is the class AddLeftMono, and T₊ is AddSubmonoid.nonneg.
+    checked: 2026-12-27
+
+prop:discrete-time-flows:
+  - decl: [Flow.fromIter, Homeomorph.flow, Homeomorph.toHomeomorph_flow_eq]
+    match: partial
+    note: >-
+      The first two construct the flow of ℕ from a continuous map and the flow of ℤ from a
+      homeomorphism, which are the first claims of (1) and (2). The third says that the time maps of
+      the second flow are the powers of the homeomorphism. That every flow of ℕ or of ℤ arises in this
+      way is not stated.
+    checked: 2026-12-27
+  - decl: Flow.map_nsmul
+    source: tauceti
+    match: partial
+    note: >-
+      For the time 1 of ℕ this is the formula φₙ = (φ₁)ⁿ, from which the second claim of (1) follows.
+      The second claim of (2) is not stated.
+    checked: 2026-12-27
+
+prop:time-maps:
+  - decl: [Flow.continuous, Flow.continuous_toFun, Flow.toHomeomorph]
+    match: partial
+    note: >-
+      The first says that y ↦ ϕ (t y) (f y) is continuous if t and f are. If t is the identity and f is
+      constant, this is the continuity of the trajectories, and the second is the continuity of the
+      time maps. The third is (3): it constructs the homeomorphism with the map φₜ and the inverse φ₋ₜ,
+      for a group of times whose addition need not be continuous.
+    checked: 2026-12-27
+  - decl: [Flow.map_nsmul, Flow.apply_comm]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the time nt in (1), where (ϕ t)^[n] is the n-th iterate, and (2). Together with
+      the link to Mathlib this is the whole proposition.
+    checked: 2026-12-27
+
+prop:flows-of-connected-monoids:
+  - decl: Flow.eq_id_of_discreteTopology
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2) for discrete spaces. Statement (1) and the case of totally disconnected spaces are
+      not stated.
+    checked: 2026-12-27
+
+prop:uniform-convergence-of-time-maps:
+  - decl: IsCompact.mem_uniformity_of_prod
+    match: general
+    note: >-
+      For a map f that is continuous on the product of a set s and a compact set k, with values in a
+      uniform space, and for a point q of s and an entourage u, the pairs (f p x, f q x) with x ∈ k
+      belong to u for all p in a neighbourhood of q in s. If s is the space of the times, k = X, and
+      f = ϕ, this is the statement for the inverse of the entourage, which is an entourage as well.
+    checked: 2026-12-27
+  - decl: Flow.tendstoUniformly_nhds
+    source: tauceti
+    match: same
+    note: >-
+      TendstoUniformly along the filter 𝓝 s of the neighbourhoods of s is the condition with entourages
+      in the statement.
+    checked: 2026-12-27
+
+ex:topological-flows:
+  - decl: Flow.id
+    match: partial
+    note: >-
+      This is (1), the flow of identity maps.
+    checked: 2026-12-27
+  - decl: TauCeti.constantVelocityFlow
+    source: tauceti
+    match: partial
+    note: >-
+      The flow of ℝ with the time maps x ↦ x + tv on a real topological vector space, where v is a
+      vector. For the space ℝ and v = 1 this is (2).
+    checked: 2026-12-27
+
+def:flow-invariant-set:
+  - decl: [IsInvariant, IsForwardInvariant]
+    match: definition
+    note: >-
+      Both are defined for arbitrary families of maps X → X indexed by times, not only for flows. The
+      maximal invariant subset has no name: it is written {x | ∀ t, ϕ t x ∈ P}.
+    checked: 2026-12-27
+
+def:operations-on-flows:
+  - decl: [Flow.restrictAddSubmonoid, Flow.reverse, Flow.restrict]
+    match: definition
+    note: >-
+      The first is the restriction to a submonoid in (1), the second is (2), and the third is (3). The
+      change of time along an arbitrary homomorphism in (1) is not defined.
+    checked: 2026-12-27
+  - decl: [Flow.timeChange, Flow.reverse_eq_timeChange_neg_one, Flow.prod, Homeomorph.conjFlow]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is the change of time along t ↦ ct in (1), for times in a semiring with a continuous
+      multiplication, and the second says that the reversed flow is this change of time for c = −1. The
+      third is (4), and the fourth is (5).
+    checked: 2026-12-27
+
+prop:flow-invariant-sets:
+  - decl: [Flow.isInvariant_iff_image_eq, Set.mapsTo_iUnion_iUnion, Set.mapsTo_iInter_iInter,
+      Set.MapsTo.closure]
+    match: partial
+    note: >-
+      The first is the equivalence of (a) and (b) in (2). The other three give (1): a set A is invariant
+      if every time map maps A into A, which is written MapsTo (ϕ t) A A, and for one continuous map this
+      condition passes to unions, to intersections, and to closures. Statement (3) is not stated for
+      flows.
+    checked: 2026-12-27
+  - decl: [IsInvariant.flow_apply_mem_iff, IsInvariant.apply_mem_iff,
+      Flow.isInvariant_setOf_forall_apply_mem, Flow.setOf_forall_apply_mem_subset,
+      Flow.isClosed_setOf_forall_apply_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      The first gives the implication from (a) to (c) in (2). The second is the same for a family of maps
+      in place of a flow, if another map of the family sends the image of x back to x. The other three
+      are (4), except for the claim that Inv(P) contains every invariant subset of P.
+    checked: 2026-12-27
+
+def:flow-orbit:
+  - decl: [Flow.orbit, Flow.forwardOrbit]
+    match: definition
+    note: >-
+      The orbit is that of the additive action of the times, and the forward orbit is the orbit for the
+      restriction of the flow to the times t ≥ 0. Rest points have no name for flows: the condition is
+      written ∀ t, ϕ t x = x.
+    checked: 2026-12-27
+  - decl: Function.forwardOrbit
+    source: tauceti
+    match: definition
+    note: >-
+      The forward orbit of a point under a map of a set to itself.
+    checked: 2026-12-27
+
+prop:flow-orbits:
+  - decl: [Flow.isInvariant_orbit, Flow.mem_orbit_self, Flow.isForwardInvariant_forwardOrbit,
+      Flow.forwardOrbit_subset_orbit]
+    match: partial
+    note: >-
+      The orbit is invariant and contains x, the forward orbit is forward invariant, and it is contained
+      in the orbit. These are the claims of (1), except that x belongs to the forward orbit and that the
+      two sets are the smallest ones.
+    checked: 2026-12-27
+  - decl: [Flow.orbit_eq_iff, Flow.apply_eq_self_of_forall_pos, Function.self_mem_forwardOrbit,
+      Function.mapsTo_forwardOrbit, Set.MapsTo.forwardOrbit_subset_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the equivalence in (2), which is AddAction.orbit_eq_iff of Mathlib for the action of
+      the times. The second is (3) for commutative groups. The last three are the claim of (1) on the
+      forward orbit for the iterates of a map: it is the smallest set that contains x and that the map
+      sends into itself. Statement (4) is not among them.
+    checked: 2026-12-27
+
+prop:invariance-and-change-of-time:
+  - decl: Flow.orbit_restrict
+    match: partial
+    note: >-
+      This is (3). The orbit under the restricted flow is a subset of the subtype A, and it is written
+      as the preimage of the orbit under the inclusion.
+    checked: 2026-12-27
+  - decl: [Flow.orbit_reverse, IsInvariant.flow_reverse, IsInvariant.flow_timeChange]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the claims of (2) on orbits and, in one direction, on invariant sets. The third
+      is the claim of (1) on invariant sets for the change of time t ↦ ct. General homomorphisms and
+      rest points are not treated.
+    checked: 2026-12-27
+
+prop:finite-forward-orbits:
+  - decl: [Function.forwardOrbit_apply, Function.forwardOrbit_eq_insert,
+      Function.isPreperiodicPt_iff_finite_forwardOrbit,
+      Function.isPreperiodicPt_iff_exists_iterate_add_eq,
+      Function.mem_forwardOrbit_iff_exists_lt_ncard]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1). The next two are (2): IsPreperiodicPt f x is the condition (c), the third
+      declaration says that it is equivalent to (a), and the fourth that it is equivalent to (b), where
+      n is written m + k with k > 0. The fifth is (3).
+    checked: 2026-12-27
+
+def:semiconjugacy-of-flows:
+  - decl: [Flow.IsSemiconjugacy, Flow.IsFactorOf]
+    match: definition
+    note: >-
+      The semiconjugacies and the factors, where IsFactorOf ψ ϕ says that ψ is a factor of ϕ. That π is
+      equivariant is written ∀ t, Function.Semiconj π (ϕ t) (ψ t). A conjugacy is a homeomorphism that is
+      a semiconjugacy, and it has no name.
+    checked: 2026-12-27
+
+prop:semiconjugacies-of-flows:
+  - decl: [Flow.IsSemiconjugacy.comp, Flow.IsFactorOf.self, Flow.IsFactorOf.trans,
+      Flow.isSemiconjugacy_id_iff_eq]
+    match: partial
+    note: >-
+      The first three are (1), and the fourth is (2). Statements (3) and (4) are not in Mathlib.
+    checked: 2026-12-27
+  - decl: [Homeomorph.map_flow_symm, Homeomorph.isSemiconjugacy_conjFlow]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (3): it says that the inverse homeomorphism is equivariant. The second says that k is
+      a semiconjugacy from φ to the transported flow in (4); the uniqueness of this flow is not stated.
+    checked: 2026-12-27
+
+prop:orbits-under-semiconjugacies:
+  - decl: [Function.Semiconj.mapsTo_image, Function.Semiconj.mapsTo_preimage]
+    match: partial
+    note: >-
+      These are the two claims of (2) for one time t: Function.Semiconj π (ϕ t) (ψ t) is the equivariance
+      for this time, and a set is invariant if every time map maps it into itself.
+    checked: 2026-12-27
+  - decl: Function.Semiconj.image_forwardOrbit
+    source: tauceti
+    match: partial
+    note: >-
+      This is the claim of (1) on forward orbits for the iterates of two maps of sets, that is, for
+      flows of ℕ. Orbits for other times, rest points, and (3) are not treated.
+    checked: 2026-12-27
+
+prop:divergence-of-times:
+  - decl: Flow.tendsto_abs_atTop_of_forall_apply_ne
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis that z does not belong to the orbit of y is written as φₜ(y) ≠ z for all t. The
+      proof contains Lemma~\ref{lem:points-joined-by-compact-times} for the interval [−K, K].
+    checked: 2026-12-27
+
+prop:uniform-hitting-time:
+  - decl: Flow.exists_forall_exists_mem_Ioo_apply_mem
+    source: tauceti
+    match: same
+    note: >-
+      The preorder is assumed to be directed and without maximal elements. This is equivalent to the
+      condition that any two times s and t have a common upper bound u with s < u and t < u.
+    checked: 2026-12-27
+
+prop:homotopy-along-trajectories:
+  - decl: Flow.homotopic_of_eq_apply
+    source: tauceti
+    match: same
+    note: >-
+      In place of a subspace Z there is a space with an embedding ι into X. The two maps F₀ and F₁ to Z
+      are given as continuous maps with ι(F₀(y)) = ϕ (τ₀ y) (p y) and ι(F₁(y)) = ϕ (τ₁ y) (p y), because
+      the relation of being homotopic is defined for continuous maps. So their continuity, which the
+      statement mentions as well, is a hypothesis there; it is Flow.continuous of Mathlib.
+    checked: 2026-12-27
+
+cor:time-maps-homotopic-to-the-identity:
+  - decl: [Flow.homotopic_id, Flow.homotopic_id_restrict]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), and the second is (2).
+    checked: 2026-12-27
+
+thm:time-coordinates:
+  - decl: [Flow.timeSliceHomeomorph, Flow.timeSliceHomeomorph_fst, Flow.timeSliceHomeomorph_snd_coe,
+      Flow.timeSliceHomeomorph_symm_apply, Flow.timeSliceHomeomorph_flow]
+    source: tauceti
+    match: same
+    note: >-
+      The first constructs the homeomorphism, the next three give its two components and its inverse, and
+      the last says that it carries φₜ to the translation by t.
+    checked: 2026-12-27
+
+cor:parallelisable-flows:
+  - decl: [Flow.timeSliceHomeomorph, Flow.timeSliceHomeomorph_flow]
+    source: tauceti
+    match: partial
+    note: >-
+      A flow with a time coordinate is conjugate to a translation flow, and so it is parallelisable. The
+      converse is not stated.
+    checked: 2026-12-27
+
+prop:flows-with-a-time-coordinate-are-proper:
+  - decl: Flow.isProperMap_flow_pair_of_timeCoordinate
+    source: tauceti
+    match: same
+    note: >-
+      The space is Hausdorff, and the time coordinate is a continuous function c with
+      c(φₜ(x)) = t + c(x).
+    checked: 2026-12-27
+
+prop:phase-shift-of-orbit-integrals:
+  - decl: Flow.abs_sub_intervalIntegral_phase_le
+    source: tauceti
+    match: same
+    note: >-
+      The integrals are interval integrals, which change their sign with the order of the limits.
+    checked: 2026-12-27
+
+# 42-omega-limit-sets
+
+def:limit-set:
+  - decl: omegaLimit
+    match: definition
+    note: >-
+      The limit set along a filter, for an arbitrary family of maps. The omega-limit set is its case of
+      the filter atTop and the alpha-limit set its case of the filter atBot, with the notations ω⁺ and
+      ω⁻.
+    checked: 2026-12-27
+
+prop:points-of-a-limit-set:
+  - decl: [mem_omegaLimit_iff_frequently₂, mem_omegaLimit_singleton_iff_mapClusterPt]
+    match: same
+    note: >-
+      The first is (1), and the second is (2). That a condition holds frequently along a filter means
+      that every set of the filter contains an index for which it holds.
+    checked: 2026-12-27
+
+prop:limit-sets-by-sequences:
+  - decl: [mem_omegaLimit_singleton_iff_mapClusterPt, MapClusterPt.exists_seq_tendsto,
+      Filter.Tendsto.mapClusterPt, MapClusterPt.of_comp]
+    match: partial
+    note: >-
+      The case in which A is a point z, for every filter that is generated by countably many sets. The
+      first says that the points of the limit set are the cluster points of the trajectory of z, and the
+      second gives the times tₙ for a cluster point. For the converse, the limit of the sequence is a
+      cluster point of it by the third, and by the fourth it is a cluster point of the trajectory.
+    checked: 2026-12-27
+
+prop:rules-for-limit-sets:
+  - decl: [isClosed_omegaLimit, omegaLimit_subset_closure_image2, omegaLimit_eq_biInter_inter,
+      omegaLimit_mono_right, omegaLimit_mono_left, omegaLimit_union, omegaLimit_inter,
+      omegaLimit_iUnion, closure_minimal]
+    match: same
+    note: >-
+      The first three are (1), where the sets M ⊆ N are written M ∩ N. The next two are (2), where f₁ ≤ f₂
+      says that the filter f₁ is finer than f₂, and the next three are (3). Statement (4) is the second
+      declaration followed by the last one, by which a closed set that contains φ_M(A) contains its
+      closure.
+    checked: 2026-12-27
+  - decl: TauCeti.omegaLimit_subset_of_isClosed_absorbing
+    source: tauceti
+    match: partial
+    note: >-
+      This is (4) in one declaration.
+    checked: 2026-12-27
+
+lem:limit-sets-and-maps:
+  - decl: ["mapsTo_omegaLimit'", omegaLimit_image_eq, omegaLimit_subset_of_tendsto]
+    match: partial
+    note: >-
+      The first is (1), with an arbitrary set that contains g(A) in place of g(A). The second is the
+      case of (1) in which k is the identity, with an equality. The third is the last claim of (2) for a
+      map m of the set of times into itself, so that S = T. The equation in (2) is not stated.
+    checked: 2026-12-27
+
+thm:limit-sets-and-compactness:
+  - decl: [isClosed_omegaLimit, omegaLimit_subset_closure_image2, IsCompact.of_isClosed_subset,
+      nonempty_omegaLimit_of_isCompact_absorbing,
+      "eventually_closure_subset_of_isCompact_absorbing_of_isOpen_of_omegaLimit_subset'"]
+    match: same
+    note: >-
+      The first three are (1): the limit set is closed, it is contained in the closure of φ_N(A) and so
+      in K, and a closed subset of a compact set is compact. The fourth is (2), and the fifth is (3), for
+      open sets in place of neighbourhoods. The version of the fifth for Hausdorff spaces, without the
+      prime at the end of its name, has the hypothesis φ_N(A) ⊆ K.
+    checked: 2026-12-27
+  - decl: TauCeti.isCompact_omegaLimit_of_isCompact_absorbing
+    source: tauceti
+    match: partial
+    note: >-
+      The compactness in (1) in one declaration, for Hausdorff spaces.
+    checked: 2026-12-27
+
+prop:limit-set-of-a-convergent-trajectory:
+  - decl: [mem_omegaLimit_singleton_iff_mapClusterPt, IsCompact.tendsto_nhds_of_unique_mapClusterPt]
+    match: partial
+    note: >-
+      These give (2), also for spaces that are not Hausdorff spaces: by the first the points of the limit
+      set are the cluster points of the trajectory, and by the second a map with values in a compact set
+      from some point of the filter on tends to its only cluster point in this set.
+    checked: 2026-12-27
+  - decl: TauCeti.omegaLimit_singleton_eq_singleton_of_tendsto
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1). Together with the link to Mathlib this is the whole proposition.
+    checked: 2026-12-27
+
+thm:connected-limit-sets:
+  - decl: [Flow.isConnected_omegaLimit_of_hasBasis, Filter.HasBasis.isConnected_setOf_mapClusterPt]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which A is a point. The first is for flows. The second is for the set of the cluster
+      points of an arbitrary map of the times, so that it covers every family of maps, and it asks for
+      the continuity of this map only on the sets of a base of the filter. The hypothesis on the filter
+      is that it has a base of preconnected sets.
+    checked: 2026-12-27
+
+thm:continuous-images-of-limit-sets:
+  - decl: mapsTo_omegaLimit
+    match: partial
+    note: >-
+      The inclusion of the image of the limit set in the limit set of the composed family, for every set
+      A and without a condition of compactness: the case in which ga is the identity and gb = k.
+    checked: 2026-12-27
+  - decl: IsCompact.exists_mapClusterPt_of_comp
+    source: tauceti
+    match: partial
+    note: >-
+      The other inclusion in the case in which A is a point, written with cluster points: every cluster
+      point of k ∘ u is the image of a cluster point of u in the compact set. The map k need only be
+      continuous on this set.
+    checked: 2026-12-27
+
+lem:translation-invariant-filters:
+  - decl: [Filter.map_add_atTop_eq, Filter.map_add_atTop_eq_nat]
+    match: partial
+    note: >-
+      The first is (2) for ℤ and ℝ, stated for directed ordered commutative groups. It applies to the
+      usual order and to the opposite order. The second is (2) for ℕ. Both are written with the
+      translation a ↦ a + k.
+    checked: 2026-12-27
+  - decl: [TauCeti.map_add_atTop_nonneg_eq, TauCeti.map_add_atBot_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (2) for [0, ∞), and the second is (2) for the opposite order of ℤ and ℝ, written with
+      the filter atBot. Statement (1) is not among them.
+    checked: 2026-12-27
+
+thm:invariance-of-limit-sets:
+  - decl: [isClosed_omegaLimit, Flow.isInvariant_omegaLimit]
+    match: same
+    note: >-
+      The first says that the limit set is closed, and the second that it is invariant. The hypothesis
+      that s ↦ t + s tends to f along f for every t is the translation invariance of the filter.
+    checked: 2026-12-27
+
+prop:limit-sets-of-limit-points:
+  - decl: Flow.omegaLimit_omegaLimit
+    match: partial
+    note: >-
+      The second claim, for commutative groups of times.
+    checked: 2026-12-27
+  - decl: [Flow.omegaLimit_subset_of_subset_omegaLimit,
+      Flow.omegaLimit_atBot_subset_omegaLimit_atTop_of_mem_omegaLimit]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the first claim, for two filters on an arbitrary monoid of times. The other claims are
+      cases of it: B is the limit set itself or a point y, and the filters are those of
+      Lemma~\ref{lem:translation-invariant-filters}(2). The second declaration states the claim on
+      alpha-limit sets for the omega-limit set of a point.
+    checked: 2026-12-27
+
+prop:limit-sets-of-time-images:
+  - decl: [Flow.omegaLimit_image_eq, Flow.omegaLimit_image_subset]
+    match: partial
+    note: >-
+      The first is the equation ω(φₜ(A)) = ω(A) for commutative groups of times and filters that are
+      invariant under all translations. It covers the omega-limit and the alpha-limit sets for ℤ and ℝ.
+      The second is the inclusion ⊆ for monoids, such as ℕ and [0, ∞), for which the other inclusion is
+      not stated. The formula with the image of the filter is not stated.
+    checked: 2026-12-27
+
+thm:time-maps-on-limit-sets:
+  - decl: Flow.image_omegaLimit_eq_of_eventually_mem
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which A is a point. The equation for the filter is written as two inclusions.
+    checked: 2026-12-27
+
+prop:limits-of-trajectories-are-rest-points:
+  - decl: Flow.isFixedPt_of_tendsto_of_tendsto_add
+    source: tauceti
+    match: general
+    note: >-
+      The conclusion φₜ(p) = p is stated for one time t, under the hypothesis on the translation by this
+      time alone. For a translation invariant filter this gives the statement.
+    checked: 2026-12-27
+
+thm:limit-set-of-a-trajectory-in-a-compact-set:
+  - decl: [TauCeti.isCompact_omegaLimit_of_eventually_mem, Flow.isConnected_omegaLimit_of_hasBasis,
+      Flow.image_omegaLimit_eq_of_eventually_mem]
+    source: tauceti
+    match: general
+    note: >-
+      The first is (3) for open sets, and (1) without the connectedness. The second is the connectedness,
+      and the third is (2). They are stated for general times and for a filter f on the times. The theorem
+      is the case in which the times are those of ℝ or of [0, ∞) and f is atTop. The second asks for a
+      base of f of preconnected sets, which the intervals [s, ∞) form, and the third asks that the
+      translation by t preserve f, which is Lemma~\ref{lem:translation-invariant-filters}(2).
+    checked: 2026-12-27
+
+cor:convergence-to-a-totally-disconnected-set:
+  - decl: [TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset_of_isTotallyDisconnected,
+      TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset, Flow.isFixedPt_of_tendsto_of_tendsto_add]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the convergence to a point of C for every map u of ℝ into X that is continuous on
+      [a, ∞) and maps [a, ∞) into K, and the second is its case of a finite set C. The limit set is
+      written as the set of the cluster points of u, which is the same by
+      Proposition~\ref{prop:points-of-a-limit-set}(2). The trajectory of x is such a map with a = t₀; for
+      a semiflow it is continued to the times t < 0 with the value x. The third says for one time t that
+      the limit is fixed by φₜ.
+    checked: 2026-12-27
+
+thm:attraction-to-the-maximal-invariant-subset:
+  - decl: [Flow.omegaLimit_subset_setOf_forall_apply_mem, Flow.eventually_mapsTo_of_isCompact_of_isOpen]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), and the second is (2), for open sets in place of neighbourhoods. The maximal
+      invariant subset of P is written {x | ∀ t, ϕ t x ∈ P}.
+    checked: 2026-12-27
+
+cor:limit-sets-under-semiconjugacies:
+  - decl: mapsTo_omegaLimit
+    match: partial
+    note: >-
+      This is (1), for arbitrary families of maps. Statement (2) is not stated. If A is a point, its case
+      of a Hausdorff space follows from the link of
+      Theorem~\ref{thm:continuous-images-of-limit-sets} to Tau Ceti.
+    checked: 2026-12-27

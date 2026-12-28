@@ -37021,6 +37021,22 @@
    "start": 406,
    "kind": "def"
   },
+  "Filter.map_add_atTop_eq": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Archimedean.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Archimedean",
+   "line": 164,
+   "end": 166,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Filter.map_add_atTop_eq_nat": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Basic.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Basic",
+   "line": 332,
+   "end": 334,
+   "start": 332,
+   "kind": "theorem"
+  },
   "Filter.mem_cofinite": {
    "file": "Mathlib/Order/Filter/Cofinite.lean",
    "module": "Mathlib.Order.Filter.Cofinite",
@@ -43632,6 +43648,222 @@
    "start": 367,
    "kind": "theorem"
   },
+  "Flow": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 85,
+   "end": 90,
+   "start": 83,
+   "kind": "structure"
+  },
+  "Flow.IsFactorOf": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 282,
+   "end": 282,
+   "start": 281,
+   "kind": "def"
+  },
+  "Flow.IsFactorOf.self": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 292,
+   "end": 292,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "Flow.IsFactorOf.trans": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 288,
+   "end": 289,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "Flow.IsSemiconjugacy": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 267,
+   "end": 270,
+   "start": 264,
+   "kind": "structure"
+  },
+  "Flow.IsSemiconjugacy.comp": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 273,
+   "end": 275,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "Flow.continuous": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 124,
+   "end": 126,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "Flow.continuous_toFun": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 131,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "Flow.forwardOrbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 244,
+   "end": 244,
+   "start": 243,
+   "kind": "def"
+  },
+  "Flow.forwardOrbit_subset_orbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 254,
+   "end": 255,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "Flow.fromIter": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 143,
+   "end": 147,
+   "start": 141,
+   "kind": "def"
+  },
+  "Flow.id": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 104,
+   "end": 108,
+   "start": 103,
+   "kind": "def"
+  },
+  "Flow.isForwardInvariant_forwardOrbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 250,
+   "end": 251,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "Flow.isInvariant_iff_image_eq": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 318,
+   "end": 322,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "Flow.isInvariant_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 308,
+   "end": 312,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "Flow.isInvariant_orbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 231,
+   "end": 232,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "Flow.isSemiconjugacy_id_iff_eq": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 278,
+   "end": 279,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "Flow.mem_orbit_self": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 223,
+   "end": 223,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "Flow.omegaLimit_image_eq": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 333,
+   "end": 337,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "Flow.omegaLimit_image_subset": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 314,
+   "end": 317,
+   "start": 314,
+   "kind": "theorem"
+  },
+  "Flow.omegaLimit_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 339,
+   "end": 354,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "Flow.orbit": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 214,
+   "end": 214,
+   "start": 213,
+   "kind": "def"
+  },
+  "Flow.orbit_restrict": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 234,
+   "end": 236,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "Flow.restrict": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 178,
+   "end": 182,
+   "start": 177,
+   "kind": "def"
+  },
+  "Flow.restrictAddSubmonoid": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 202,
+   "end": 206,
+   "start": 201,
+   "kind": "def"
+  },
+  "Flow.reverse": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 335,
+   "end": 339,
+   "start": 333,
+   "kind": "def"
+  },
+  "Flow.toHomeomorph": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 301,
+   "end": 305,
+   "start": 300,
+   "kind": "def"
+  },
   "FormalMultilinearSeries.hasDerivAt_sum": {
    "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
    "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
@@ -44286,12 +44518,28 @@
    "start": 109,
    "kind": "theorem"
   },
+  "Function.Semiconj.mapsTo_image": {
+   "file": "Mathlib/Data/Set/Function.lean",
+   "module": "Mathlib.Data.Set.Function",
+   "line": 1155,
+   "end": 1156,
+   "start": 1155,
+   "kind": "theorem"
+  },
   "Function.Semiconj.mapsTo_periodicPts": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Defs",
    "line": 237,
    "end": 238,
    "start": 237,
+   "kind": "theorem"
+  },
+  "Function.Semiconj.mapsTo_preimage": {
+   "file": "Mathlib/Data/Set/Function.lean",
+   "module": "Mathlib.Data.Set.Function",
+   "line": 1197,
+   "end": 1198,
+   "start": 1197,
    "kind": "theorem"
   },
   "Function.Semiconj.mapsTo_ptsOfPeriod": {
@@ -48033,6 +48281,14 @@
    "start": 611,
    "kind": "def"
   },
+  "Homeomorph.flow": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 154,
+   "end": 162,
+   "start": 153,
+   "kind": "def"
+  },
   "Homeomorph.image_closure": {
    "file": "Mathlib/Topology/Homeomorph/Defs.lean",
    "module": "Mathlib.Topology.Homeomorph.Defs",
@@ -48256,6 +48512,14 @@
    "end": 82,
    "start": 77,
    "kind": "def"
+  },
+  "Homeomorph.toHomeomorph_flow_eq": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 314,
+   "end": 316,
+   "start": 313,
+   "kind": "theorem"
   },
   "Homeomorph.toHomotopyEquiv": {
    "file": "Mathlib/Topology/Homotopy/Equiv.lean",
@@ -56817,6 +57081,14 @@
    "start": 102,
    "kind": "theorem"
   },
+  "IsForwardInvariant": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 58,
+   "end": 59,
+   "start": 57,
+   "kind": "def"
+  },
   "IsFractionRing.finrank_eq": {
    "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.Localization",
@@ -57490,6 +57762,14 @@
    "end": 67,
    "start": 64,
    "kind": "abbrev"
+  },
+  "IsInvariant": {
+   "file": "Mathlib/Dynamics/Flow.lean",
+   "module": "Mathlib.Dynamics.Flow",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "def"
   },
   "IsIrreducible": {
    "file": "Mathlib/Topology/Irreducible.lean",
@@ -69161,6 +69441,14 @@
    "line": 758,
    "end": 761,
    "start": 758,
+   "kind": "theorem"
+  },
+  "MapClusterPt.of_comp": {
+   "file": "Mathlib/Topology/ClusterPt.lean",
+   "module": "Mathlib.Topology.ClusterPt",
+   "line": 178,
+   "end": 180,
+   "start": 178,
    "kind": "theorem"
   },
   "MapClusterPt.tendsto_subseq": {
@@ -116092,6 +116380,14 @@
    "start": 160,
    "kind": "theorem"
   },
+  "Set.MapsTo.closure": {
+   "file": "Mathlib/Topology/Continuous.lean",
+   "module": "Mathlib.Topology.Continuous",
+   "line": 207,
+   "end": 210,
+   "start": 206,
+   "kind": "theorem"
+  },
   "Set.OrdConnected": {
    "file": "Mathlib/Order/Interval/Set/Defs.lean",
    "module": "Mathlib.Order.Interval.Set.Defs",
@@ -116409,6 +116705,22 @@
    "line": 163,
    "end": 164,
    "start": 162,
+   "kind": "theorem"
+  },
+  "Set.mapsTo_iInter_iInter": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 152,
+   "end": 154,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Set.mapsTo_iUnion_iUnion": {
+   "file": "Mathlib/Data/Set/Lattice/Image.lean",
+   "module": "Mathlib.Data.Set.Lattice.Image",
+   "line": 130,
+   "end": 132,
+   "start": 130,
    "kind": "theorem"
   },
   "Set.mul": {
@@ -142946,6 +143258,14 @@
    "start": 29,
    "kind": "theorem"
   },
+  "eventually_closure_subset_of_isCompact_absorbing_of_isOpen_of_omegaLimit_subset'": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 210,
+   "end": 242,
+   "start": 206,
+   "kind": "theorem"
+  },
   "eventually_mem_nhds_iff": {
    "file": "Mathlib/Topology/Neighborhoods.lean",
    "module": "Mathlib.Topology.Neighborhoods",
@@ -147093,6 +147413,14 @@
    "start": 96,
    "kind": "theorem"
   },
+  "isClosed_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 84,
+   "end": 85,
+   "start": 84,
+   "kind": "theorem"
+  },
   "isClosed_preCantorSet": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
    "module": "Mathlib.Topology.Instances.CantorSet",
@@ -150612,6 +150940,22 @@
    "start": 27,
    "kind": "theorem"
   },
+  "mapsTo_omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 98,
+   "end": 102,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "mapsTo_omegaLimit'": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 87,
+   "end": 96,
+   "start": 87,
+   "kind": "theorem"
+  },
   "matrixEquivTensor": {
    "file": "Mathlib/RingTheory/MatrixAlgebra.lean",
    "module": "Mathlib.RingTheory.MatrixAlgebra",
@@ -151065,6 +151409,22 @@
    "line": 352,
    "end": 359,
    "start": 352,
+   "kind": "theorem"
+  },
+  "mem_omegaLimit_iff_frequently₂": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 133,
+   "end": 135,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "mem_omegaLimit_singleton_iff_mapClusterPt": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 139,
+   "end": 142,
+   "start": 137,
    "kind": "theorem"
   },
   "mem_residual": {
@@ -151935,6 +152295,14 @@
    "start": 350,
    "kind": "lemma"
   },
+  "nonempty_omegaLimit_of_isCompact_absorbing": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 275,
+   "end": 291,
+   "start": 274,
+   "kind": "theorem"
+  },
   "nonempty_oreSet_of_strongRankCondition": {
    "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.Localization",
@@ -152367,6 +152735,86 @@
    "end": 377,
    "start": 369,
    "kind": "instance"
+  },
+  "omegaLimit": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "def"
+  },
+  "omegaLimit_eq_biInter_inter": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 182,
+   "end": 185,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "omegaLimit_iUnion": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 169,
+   "end": 171,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "omegaLimit_image_eq": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 104,
+   "end": 105,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "omegaLimit_inter": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 148,
+   "end": 150,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "omegaLimit_mono_left": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 78,
+   "end": 79,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "omegaLimit_mono_right": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 81,
+   "end": 82,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "omegaLimit_subset_closure_image2": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 192,
+   "end": 197,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "omegaLimit_subset_of_tendsto": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 72,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "omegaLimit_union": {
+   "file": "Mathlib/Dynamics/OmegaLimit.lean",
+   "module": "Mathlib.Dynamics.OmegaLimit",
+   "line": 155,
+   "end": 167,
+   "start": 155,
+   "kind": "theorem"
   },
   "oneLePart_div_leOnePart": {
    "file": "Mathlib/Algebra/Order/Group/PosPart.lean",

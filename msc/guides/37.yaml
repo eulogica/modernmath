@@ -69,8 +69,10 @@
       automorphism group of a countable homogeneous structure is extremely amenable exactly
       when its finite substructures have the Ramsey property.
     - >-
-      Other pages treat [subshifts](37-dynamical-systems/23-subshift-conjugacy), the closed
-      invariant sets of sequences of symbols,
+      Other pages treat the [limit sets](37-dynamical-systems/42-omega-limit-sets) of maps and
+      flows, which describe the orbits for large times,
+      [subshifts](37-dynamical-systems/23-subshift-conjugacy), the closed invariant sets of
+      sequences of symbols,
       [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of
       matrices, continuous [tilings](37-dynamical-systems/37-rectangular-lattice-tilings) of
       the orbits of lattice actions, sets of
@@ -115,18 +117,23 @@
           about: The growth of the number of orbits.
 37Cxx:
   title: "Smooth dynamical systems: general theory"
-  topics: fixed points and periodic points
+  topics: flows, fixed points, and periodic points
   description: >-
-    Smooth dynamical systems in ModernMath: the elementary theory of fixed points and periodic
-    points of maps.
+    Smooth dynamical systems in ModernMath: flows and semiflows, their orbits and invariant
+    sets, and the fixed points and periodic points of maps.
   about:
+    - >-
+      A [flow](37-dynamical-systems/41-flows-and-semiflows) on a topological space is a
+      continuous action of the times on the space: every time gives a map of the space into
+      itself, and the sum of two times gives the composite of their maps. If only the times
+      from zero on are allowed, it is called a semiflow.
     - >-
       A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
       iterate of the map returns it to itself, and fixed when the map itself does.
     - >-
-      This sub-area is for smooth maps and flows: conjugacy and classification, structural
-      stability, homoclinic orbits, transfer operators, smooth ergodic theory, attractors,
-      stability, equivariant systems, and actions of other groups.
+      This sub-area is also for smooth maps and flows: conjugacy and classification,
+      structural stability, homoclinic orbits, transfer operators, smooth ergodic theory,
+      attractors, stability, equivariant systems, and actions of other groups.
 37Dxx:
   title: Dynamical systems with hyperbolic behavior
   topics: MSC2020 subjects

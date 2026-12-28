@@ -60538,6 +60538,7 @@
   "kind": "theorem",
   "line": 175,
   "labels": [
+   "prop:limit-sets-by-sequences",
    "prop:map-limits"
   ],
   "sha256": null,
@@ -60854,6 +60855,32 @@
   "line": 407,
   "labels": [
    "def:filter-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.map_add_atTop_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/AtTopBot/Archimedean.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "lem:translation-invariant-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.map_add_atTop_eq_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/AtTopBot/Basic.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "lem:translation-invariant-filters"
   ],
   "sha256": null,
   "group": 2,
@@ -71527,6 +71554,357 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Flow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "structure",
+  "line": 85,
+  "labels": [
+   "def:topological-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.IsFactorOf",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 282,
+  "labels": [
+   "def:semiconjugacy-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.IsFactorOf.self",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:semiconjugacies-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.IsFactorOf.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "prop:semiconjugacies-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.IsSemiconjugacy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "structure",
+  "line": 267,
+  "labels": [
+   "def:semiconjugacy-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.IsSemiconjugacy.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:semiconjugacies-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.continuous_toFun",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.forwardOrbit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 244,
+  "labels": [
+   "def:flow-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.forwardOrbit_subset_orbit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.fromIter",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 143,
+  "labels": [
+   "prop:discrete-time-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.id",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "ex:topological-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.isForwardInvariant_forwardOrbit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.isInvariant_iff_image_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.isInvariant_omegaLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:invariance-of-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.isInvariant_orbit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.isSemiconjugacy_id_iff_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:semiconjugacies-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.mem_orbit_self",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.omegaLimit_image_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:limit-sets-of-time-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.omegaLimit_image_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:limit-sets-of-time-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.omegaLimit_omegaLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "prop:limit-sets-of-limit-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.orbit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 214,
+  "labels": [
+   "def:flow-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.orbit_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "prop:invariance-and-change-of-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "def:operations-on-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.restrictAddSubmonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 202,
+  "labels": [
+   "def:operations-on-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.reverse",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 335,
+  "labels": [
+   "def:operations-on-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Flow.toHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 301,
+  "labels": [
+   "prop:time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FormalMultilinearSeries.hasDerivAt_sum",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
@@ -72554,6 +72932,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Semiconj.mapsTo_image",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Function.lean",
+  "kind": "theorem",
+  "line": 1155,
+  "labels": [
+   "prop:orbits-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Semiconj.mapsTo_periodicPts",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
@@ -72561,6 +72952,19 @@
   "line": 237,
   "labels": [
    "prop:periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Semiconj.mapsTo_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Function.lean",
+  "kind": "theorem",
+  "line": 1197,
+  "labels": [
+   "prop:orbits-under-semiconjugacies"
   ],
   "sha256": null,
   "group": 2,
@@ -78618,6 +79022,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homeomorph.flow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "prop:discrete-time-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.image_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -78976,6 +79393,19 @@
   "line": 79,
   "labels": [
    "prop:homeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.toHomeomorph_flow_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:discrete-time-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -90454,7 +90884,8 @@
   "kind": "lemma",
   "line": 120,
   "labels": [
-   "prop:uniform-continuity-compact"
+   "prop:uniform-continuity-compact",
+   "prop:uniform-convergence-of-time-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -90571,7 +91002,8 @@
   "kind": "theorem",
   "line": 105,
   "labels": [
-   "prop:compact-sets"
+   "prop:compact-sets",
+   "thm:limit-sets-and-compactness"
   ],
   "sha256": null,
   "group": 2,
@@ -90649,7 +91081,8 @@
   "kind": "lemma",
   "line": 180,
   "labels": [
-   "prop:compact-cluster-points"
+   "prop:compact-cluster-points",
+   "prop:limit-set-of-a-convergent-trajectory"
   ],
   "sha256": null,
   "group": 2,
@@ -92730,6 +93163,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsForwardInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:flow-invariant-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsFractionRing.finrank_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
@@ -93792,6 +94238,19 @@
   "line": 66,
   "labels": [
    "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Flow.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:flow-invariant-set"
   ],
   "sha256": null,
   "group": 2,
@@ -112683,7 +113142,21 @@
   "kind": "theorem",
   "line": 758,
   "labels": [
+   "prop:limit-sets-by-sequences",
    "thm:cluster-point-subsequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MapClusterPt.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClusterPt.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:limit-sets-by-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -188305,6 +188778,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.MapsTo.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Continuous.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.OrdConnected",
   "source": "mathlib",
   "file": "Mathlib/Order/Interval/Set/Defs.lean",
@@ -188808,6 +189294,32 @@
   "line": 163,
   "labels": [
    "prop:smooth-maps-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.mapsTo_iInter_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Lattice/Image.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.mapsTo_iUnion_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Set/Lattice/Image.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:flow-invariant-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -227038,7 +227550,8 @@
   "kind": "theorem",
   "line": 202,
   "labels": [
-   "prop:closure"
+   "prop:closure",
+   "prop:rules-for-limit-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -231712,6 +232225,19 @@
   "line": 30,
   "labels": [
    "lem:square-sum-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_closure_subset_of_isCompact_absorbing_of_isOpen_of_omegaLimit_subset'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:limit-sets-and-compactness"
   ],
   "sha256": null,
   "group": 2,
@@ -238249,6 +238775,21 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_omegaLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:rules-for-limit-sets",
+   "thm:invariance-of-limit-sets",
+   "thm:limit-sets-and-compactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_preCantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -243894,6 +244435,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mapsTo_omegaLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "cor:limit-sets-under-semiconjugacies",
+   "thm:continuous-images-of-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mapsTo_omegaLimit'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "lem:limit-sets-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "matrixEquivTensor",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/MatrixAlgebra.lean",
@@ -244620,6 +245188,34 @@
   "line": 352,
   "labels": [
    "prop:finitely-many-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_omegaLimit_iff_frequently₂",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:points-of-a-limit-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_omegaLimit_singleton_iff_mapClusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:limit-set-of-a-convergent-trajectory",
+   "prop:limit-sets-by-sequences",
+   "prop:points-of-a-limit-set"
   ],
   "sha256": null,
   "group": 2,
@@ -246014,6 +246610,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nonempty_omegaLimit_of_isCompact_absorbing",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:limit-sets-and-compactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nonempty_oreSet_of_strongRankCondition",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
@@ -246688,6 +247297,137 @@
   "line": 370,
   "labels": [
    "prop:compactly-generated-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:limit-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_eq_biInter_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:rules-for-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:rules-for-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_image_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "lem:limit-sets-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:rules-for-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_mono_left",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:rules-for-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_mono_right",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:rules-for-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_subset_closure_image2",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:rules-for-limit-sets",
+   "thm:limit-sets-and-compactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_subset_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "lem:limit-sets-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "omegaLimit_union",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:rules-for-limit-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -264395,6 +265135,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Filter.HasBasis.isConnected_setOf_mapClusterPt",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MapClusterPt.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:connected-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Filter.Tendsto.isBounded_range_of_toWeakSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/WeakSpace/Bounded.lean",
@@ -264603,6 +265356,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.abs_sub_intervalIntegral_phase_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OrbitIntegral.lean",
+  "kind": "theorem",
+  "line": 29,
+  "labels": [
+   "prop:phase-shift-of-orbit-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.apply_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.apply_eq_self_of_forall_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.contMDiff_generator",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Generator.lean",
@@ -264629,6 +265421,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.eq_id_of_discreteTopology",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:flows-of-connected-monoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.eventually_mapsTo_of_isCompact_of_isOpen",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:attraction-to-the-maximal-invariant-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_forall_exists_mem_Ioo_apply_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:uniform-hitting-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.generator",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Generator.lean",
@@ -264636,6 +265467,113 @@
   "line": 37,
   "labels": [
    "prop:smooth-global-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.homotopic_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "cor:time-maps-homotopic-to-the-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.homotopic_id_restrict",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "cor:time-maps-homotopic-to-the-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.homotopic_of_eq_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "prop:homotopy-along-trajectories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.image_omegaLimit_eq_of_eventually_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:limit-set-of-a-trajectory-in-a-compact-set",
+   "thm:time-maps-on-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isClosed_setOf_forall_apply_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isConnected_omegaLimit_of_hasBasis",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:connected-limit-sets",
+   "thm:limit-set-of-a-trajectory-in-a-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isFixedPt_of_tendsto_of_tendsto_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "cor:convergence-to-a-totally-disconnected-set",
+   "prop:limits-of-trajectories-are-rest-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isInvariant_setOf_forall_apply_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:flow-invariant-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -264655,6 +265593,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.isProperMap_flow_pair_of_timeCoordinate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeSlice.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:flows-with-a-time-coordinate-are-proper"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.lpKoopman",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
@@ -264662,6 +265613,20 @@
   "line": 46,
   "labels": [
    "ex:translation-semigroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.map_nsmul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:discrete-time-flows",
+   "prop:time-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -264681,6 +265646,216 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.omegaLimit_atBot_subset_omegaLimit_atTop_of_mem_omegaLimit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:limit-sets-of-limit-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.omegaLimit_subset_of_subset_omegaLimit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:limit-sets-of-limit-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.omegaLimit_subset_setOf_forall_apply_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:attraction-to-the-maximal-invariant-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.orbit_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.orbit_reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:invariance-and-change-of-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.prod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "def:operations-on-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.reverse_eq_timeChange_neg_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "def:operations-on-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.setOf_forall_apply_mem_subset",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.tendstoUniformly_nhds",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:uniform-convergence-of-time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.tendsto_abs_atTop_of_forall_apply_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "prop:divergence-of-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.timeChange",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "def:operations-on-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.timeSliceHomeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeSlice.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "cor:parallelisable-flows",
+   "thm:time-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.timeSliceHomeomorph_flow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeSlice.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "cor:parallelisable-flows",
+   "thm:time-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.timeSliceHomeomorph_fst",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeSlice.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:time-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.timeSliceHomeomorph_snd_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeSlice.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:time-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.timeSliceHomeomorph_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeSlice.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:time-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FractionalIdeal.exists_coeIdeal_eq_spanSingleton_mul_and_sup_eq_top",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/FractionalIdeal/CoprimeRepresentative.lean",
@@ -264688,6 +265863,123 @@
   "line": 115,
   "labels": [
    "prop:dedekind-two-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Semiconj.image_forwardOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:orbits-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.forwardOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:flow-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.forwardOrbit_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:finite-forward-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.forwardOrbit_eq_insert",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:finite-forward-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.isPreperiodicPt_iff_exists_iterate_add_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:finite-forward-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.isPreperiodicPt_iff_finite_forwardOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:finite-forward-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.mapsTo_forwardOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.mem_forwardOrbit_iff_exists_lt_ncard",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:finite-forward-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.self_mem_forwardOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:flow-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -265218,6 +266510,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Homeomorph.conjFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:operations-on-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Homeomorph.finrank_eq_of_chartedSpace",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/InvarianceOfDomain.lean",
@@ -265225,6 +266530,32 @@
   "line": 173,
   "labels": [
    "cor:dimension-invariance-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.isSemiconjugacy_conjFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:semiconjugacies-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.map_flow_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:semiconjugacies-of-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -266341,6 +267672,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompact.exists_mapClusterPt_of_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MapClusterPt.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:continuous-images-of-limit-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompact.harnack_inequality",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Harnack/Basic.lean",
@@ -266623,6 +267967,58 @@
   "line": 115,
   "labels": [
    "thm:idempotents-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsInvariant.apply_mem_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsInvariant.flow_apply_mem_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Stable.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsInvariant.flow_reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "prop:invariance-and-change-of-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsInvariant.flow_timeChange",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "prop:invariance-and-change-of-time"
   ],
   "sha256": null,
   "group": 2,
@@ -278432,6 +279828,19 @@
   "line": 497,
   "labels": [
    "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.MapsTo.forwardOrbit_subset_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/ForwardOrbit.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:flow-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -311951,6 +313360,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.constantVelocityFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ConstantVelocity.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "ex:topological-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contDiffOn_one_of_hasDerivAt_single",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
@@ -314021,6 +315443,32 @@
   "line": 136,
   "labels": [
    "thm:minimising-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "cor:convergence-to-a-totally-disconnected-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset_of_isTotallyDisconnected",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "cor:convergence-to-a-totally-disconnected-set"
   ],
   "sha256": null,
   "group": 2,
@@ -316700,6 +318148,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isCompact_omegaLimit_of_eventually_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:limit-set-of-a-trajectory-in-a-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isCompact_omegaLimit_of_isCompact_absorbing",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:limit-sets-and-compactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
@@ -318700,6 +320174,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.map_add_atBot_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Filter/AtTopBot/Group.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "lem:translation-invariant-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.map_add_atTop_nonneg_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Filter/AtTopBot/Group.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "lem:translation-invariant-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.matsumoto",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
@@ -320399,6 +321899,32 @@
   "line": 318,
   "labels": [
    "ex:log-bmo"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.omegaLimit_singleton_eq_singleton_of_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:limit-set-of-a-convergent-trajectory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.omegaLimit_subset_of_isClosed_absorbing",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/OmegaLimit.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:rules-for-limit-sets"
   ],
   "sha256": null,
   "group": 2,
