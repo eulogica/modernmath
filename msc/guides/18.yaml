@@ -134,7 +134,10 @@
     - >-
       In an additive category the morphisms between two objects form an abelian group, and
       [abelian categories](18-category-theory/11-abelian-categories) are the additive
-      categories with well-behaved kernels and cokernels. Other additive categories, such as
+      categories with well-behaved kernels and cokernels. In them a
+      [short complex](18-category-theory/101-short-complexes) has a homology object, and the
+      [snake lemma](18-category-theory/102-snake-lemma) joins the kernels and cokernels of a
+      diagram with exact rows into one exact sequence. Other additive categories, such as
       that of finitely generated projective modules, are
       [exact](18-category-theory/12-exact-categories) or
       [quasi-abelian](18-category-theory/13-quasi-abelian-categories).
@@ -155,6 +158,12 @@
         - entry: 18-category-theory/11-abelian-categories
           text: Additive and abelian categories
           about: Kernels, cokernels, and exact sequences.
+        - entry: 18-category-theory/101-short-complexes
+          text: Short complexes
+          about: Homology, exactness, and splittings in an abelian category.
+        - entry: 18-category-theory/102-snake-lemma
+          text: The snake lemma
+          about: The snake lemma, the five lemma, and the nine lemma.
         - entry: 18-category-theory/12-exact-categories
           text: Exact categories
           about: Short exact sequences in additive categories that need not be abelian.
@@ -203,7 +212,9 @@
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
       consecutive homomorphisms is zero, and its homology measures how far it is from being
-      exact. In a [triangulated category](18-category-theory/24-triangulated-categories)
+      exact. An exact sequence of
+      [complexes in an abelian category](18-category-theory/103-complexes-in-abelian-categories)
+      gives a long exact sequence of their cohomology objects. In a [triangulated category](18-category-theory/24-triangulated-categories)
       distinguished triangles take the place of short exact sequences, and representable
       functors turn them into long exact sequences.
     - >-
