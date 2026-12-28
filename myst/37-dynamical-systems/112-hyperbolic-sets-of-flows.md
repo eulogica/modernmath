@@ -979,12 +979,13 @@ In a paper of 1963 on stable manifolds Smale calls a closed orbit of a vector fi
 point of the local diffeomorphism that the flow induces on a transversal submanifold of codimension one (Section 8, p. 112 of
 {cite}`Smale1963`), that is, if the derivative of this diffeomorphism at the point has no eigenvalue of absolute value $1$ (Section 4, p.
 105 of {cite}`Smale1963`). The choice of the point and of the submanifold does not matter (Lemma 2.7, p. 101 of {cite}`Smale1963`). Smale's
-survey of 1967 calls such orbits hyperbolic (Section II.2, p. 798 of {cite}`Smale1967`). If $T$ is the smallest positive period of $p$, then
-the projection onto $T_pM/\mathbb{R}X(p)$ maps the tangent space of the submanifold at $p$ bijectively and carries the derivative of the
-local diffeomorphism to the map $\bar L$ of {prf:ref}`thm-hyperbolic-closed-orbits`, because this derivative and $D\varphi_T(p)$ differ by
-multiples of $X(p)$. So the two definitions agree. The survey defines Anosov flows by a splitting of the tangent bundle into three invariant
-subbundles, one of which has the direction of the flow (Section II.3, p. 800 of {cite}`Smale1967`), and it requires the same property over
-the closure of the set of the closed orbits in Axiom A$'$ for flows on compact manifolds (Section II.5, p. 803 of {cite}`Smale1967`).
+survey of 1967 calls such orbits hyperbolic (Section II.2, p. 798 of {cite}`Smale1967`). Let $p$ be the point, $X$ the generator of the flow
+on the manifold $M$, and $T$ the smallest positive period of $p$. The projection onto $T_pM/\mathbb{R}X(p)$ maps the tangent space of the
+submanifold at $p$ bijectively and carries the derivative of the local diffeomorphism to the map $\bar L$ of
+{prf:ref}`thm-hyperbolic-closed-orbits`, because this derivative and $D\varphi_T(p)$ differ by multiples of $X(p)$. So the two definitions
+agree. The survey defines Anosov flows by a splitting of the tangent bundle into three invariant subbundles, one of which has the direction
+of the flow (Section II.3, p. 800 of {cite}`Smale1967`), and it requires the same property over the closure of the set of the closed orbits
+in Axiom A$'$ for flows on compact manifolds (Section II.5, p. 803 of {cite}`Smale1967`).
 
 The book of Arnold and Avez of 1968 treats, under the name of $C$-flows, the flows of class $C^2$ on compact connected manifolds for which
 the whole manifold is a hyperbolic set. The definition excludes rest points, has inequalities for positive and for negative times with

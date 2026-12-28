@@ -254,8 +254,8 @@ The translations of the second coordinate of $N\times\mathbb{R}$ give a flow on 
 :label: prop-suspension-of-a-diffeomorphism
 
 Let $f\colon N\to N$ be a diffeomorphism of a smooth manifold, and let $\pi\colon N\times\mathbb{R}\to N_f$ be the projection onto its
-mapping torus, which has the smooth structure in {prf:ref}`prop-mapping-torus-of-a-diffeomorphism`(1). There is exactly one flow $\varphi$
-on $N_f$ with
+mapping torus, with the structure of a smooth manifold of dimension $\dim N+1$ for which $\pi$ is a local diffeomorphism
+({prf:ref}`prop-mapping-torus-of-a-diffeomorphism`(1)). There is exactly one flow $\varphi$ on $N_f$ with
 
 $$
 \varphi_t(\pi(x,r))=\pi(x,r+t)\qquad(x\in N,\ r,t\in\mathbb{R}).
