@@ -561,6 +561,6 @@ Rotational invariant curves are formalised in Tau Ceti, by the Tau Ceti contribu
 This covers {prf:ref}`def-rotational-invariant-curve` and {prf:ref}`prop-parametrisations-of-rotational-invariant-curves` and
 {prf:ref}`prop-conjugation-of-rotational-invariant-curves`.
 
-Invariant graphs, their rotation numbers, and the Lipschitz condition are formalised in Tau Ceti for the billiard map of a strictly convex
-table, in the files `RotationNumber.lean` and `InvariantGraph/Lipschitz.lean` of the folder `TauCeti/Dynamics/Billiard`. Birkhoff's theorem
-on invariant curves is not formalised in Tau Ceti or in Mathlib.
+Invariant graphs, their rotation numbers, and the Lipschitz condition are formalised in Tau Ceti only for the billiard map of a strictly
+convex table, the last two for a boundary curve of class $C^2$, in the files `RotationNumber.lean` and `InvariantGraph/Lipschitz.lean` of
+the folder `TauCeti/Dynamics/Billiard`. Birkhoff's theorem on invariant curves is not formalised in Tau Ceti or in Mathlib.

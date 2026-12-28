@@ -795,13 +795,16 @@ in `TauCeti/Topology/Instances/AddCircle/Annulus.lean`. The twist lifts of a clo
 of the height are in `TwistLift.lean`. The definitions for the open strip are in `OpenStrip/Basic.lean`, the composition with deck
 translations in `OpenStrip/Deck.lean`, the restriction of a twist lift of the closed strip in `OpenStrip/OfClosed.lean`, and the change of
 the height in `FiberConj.lean`. Exact maps are in `Exact/Basic.lean`, the invariance of the area in `Exact/Area.lean`, and the invariant
-measure in `Exact/Measure.lean`. The generating function is in `GeneratingFunction.lean`, which uses the twist coordinates of
-`TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean`. Shears and the standard map are treated in the folder
+measure in `Exact/Measure.lean`. The folder `TauCeti/Geometry/Symplectic/Annulus` has the twist coordinates in the file
+`GeneratingFunction.lean` and the definition of the generating function in `TwistBand.lean`. The theorems on the generating function of a
+monotone twist map are in the file `GeneratingFunction.lean` of the first folder. Shears and the standard map are treated in the folder
 `TauCeti/Examples/Dynamics/TwistMap`. A homeomorphism of an open strip is described there as a homeomorphism between open subsets of the
 plane, Mathlib's `OpenPartialHomeomorph`, whose source and target are the strip.
 
 Not formalised are {prf:ref}`lem-image-of-a-vertical-line`, {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`,
-{prf:ref}`cor-invariant-measure-on-the-annulus`, and {prf:ref}`prop-area-preserving-maps-with-zero-flux`. The formal proof of
-{prf:ref}`thm-inverse-of-a-twist-lift` is different from the one given here: it uses the intermediate value theorem on a horizontal line. A
-statement like {prf:ref}`cor-orbits-and-the-generating-function`, for finite closed chains of maps of a strip, is in
-`TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean`.
+{prf:ref}`cor-invariant-measure-on-the-annulus`, and {prf:ref}`prop-area-preserving-maps-with-zero-flux`. Some statements are formalised in
+part. In {prf:ref}`prop-twist-lifts-restrict-to-the-open-strip` it is a hypothesis there that the twist lift restricts to a homeomorphism of
+the open strip onto itself. {prf:ref}`cor-orbits-and-the-generating-function` is covered for periodic sequences and the form $y\,dx$, by a
+theorem on closed chains of maps of a strip in `TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean`. The examples treat the standard map
+for every $\varepsilon$, but its generating function only for $\varepsilon=0$, and shears only for single functions $h$. The formal proof of
+{prf:ref}`thm-inverse-of-a-twist-lift` is different from the one given here: it uses the intermediate value theorem on a horizontal line.
