@@ -91,12 +91,13 @@ def url(code):
     return f"{BASE}{code}/"
 
 
-def breadcrumb_json(t, code, current_path):
-    """Describe the same classification path that readers can follow on the page."""
+def breadcrumb_json(t, code, current_path, under=None):
+    """Describe the same classification path that readers can follow on the page: the path to
+    code, or that and a page of the title `under` below it, as the introduction of an area."""
     path = t.path(code)
     items = []
     for position, item in enumerate(path, 1):
-        if item == code:
+        if item == code and not under:
             destination = current_path
         elif item == msc.ROOT:
             destination = "/"
@@ -107,6 +108,9 @@ def breadcrumb_json(t, code, current_path):
             name = f"{item} {name}"
         items.append({"@type": "ListItem", "position": position,
                       "name": name, "item": SITE_URL + destination})
+    if under:
+        items.append({"@type": "ListItem", "position": len(items) + 1,
+                      "name": under, "item": SITE_URL + current_path})
     data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
     markup = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{markup}</script>'

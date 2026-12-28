@@ -1,3 +1,7 @@
+---
+description: "The generator of a strongly continuous semigroup on a Banach space is its derivative at time 0, a partially defined operator with its own domain."
+---
+
 (sec-semigroup-generators)=
 # Generators of semigroups
 

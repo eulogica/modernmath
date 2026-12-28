@@ -1,3 +1,7 @@
+---
+description: "The characteristic function of a random vector determines its distribution, turns sums of independent variables into products, and describes convergence in distribution."
+---
+
 (sec-characteristic-functions)=
 # Characteristic functions
 

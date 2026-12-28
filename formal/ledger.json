@@ -39,8 +39,10 @@
   "file": "ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean",
   "kind": "def",
   "line": 47,
-  "labels": [],
-  "sha256": "8194bda766258d4a34b5a24878bbb9ce5a90cd1c39aa31ea76ee73d56ddf6eb4",
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "1c6d07db82f9e4339b0c62b4affb27dbf42a176688f5e713499cf78a8a79ac4c",
   "group": 1,
   "review": "",
   "upstream": {
@@ -53,9 +55,11 @@
   "source": "modernmath",
   "file": "ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean",
   "kind": "def",
-  "line": 54,
-  "labels": [],
-  "sha256": "f2bdc08598148b220b35324e24dc8327642d75af214fadefebd6142788ec9a37",
+  "line": 55,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "24461cea1afe57b3721b44fa4fa098d33f2c666f8d24f364d27961936d119816",
   "group": 1,
   "review": "",
   "upstream": {

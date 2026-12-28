@@ -1,3 +1,7 @@
+---
+description: "Peak functions and approximate identities: integrals of a continuous function against functions of mass near 1, concentrated near a point, converge to its value there."
+---
+
 (sec-peak-functions)=
 # Peak functions and approximate identities
 

@@ -116,7 +116,7 @@ def explore_cards():
     out = ["::::{grid} 2 3 3 3", ":class: mm-explore", ""]
     for title, url, image, line in EXPLORE:
         out += [f":::{{card}} {title}", f":link: {url}",
-                f"![](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
+                f"![{title} of ModernMath](../images/modernmath/art/{image})", "^^^", line, ":::", ""]
     return "\n".join(out + ["::::"])
 DONE = "% statement-links"
 DIRECTIVE = re.compile(r"^:::\{prf:(\w+)\}(.*)$")

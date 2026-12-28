@@ -1,3 +1,7 @@
+---
+description: "Priestley spaces are compact ordered spaces dual to bounded distributive lattices: each such lattice is the lattice of clopen upper sets of one of them."
+---
+
 (sec-priestley-spaces)=
 # Priestley spaces
 

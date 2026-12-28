@@ -61,8 +61,8 @@ jobs:
       TAG: ${{ github.event_name == 'pull_request' && '9300' || inputs.tag }}
       SOURCE: ${{ github.event_name == 'pull_request' && 'eulogica/modernmath' || inputs.repository }}
       # Pin the PR integration fixture; do not silently change its input as formal-data moves.
-      EXPECTED_SHA256: ${{ github.event_name == 'pull_request' && '7f5c90f292141c17aca2eb79eee4ff0305dd5c9e26ae2453caea989d3a910e6a' || inputs.certificate_sha256 }}
-      CERT_REF: ${{ github.event_name == 'pull_request' && '087607f183804c85bb15c86b1f9c7fa6aeebf92f' || inputs.formal_data_commit }}
+      EXPECTED_SHA256: ${{ github.event_name == 'pull_request' && 'fe35df7f27b8484dddbb93f5638e5f569f30b471bd6b474a138f061bc80600e6' || inputs.certificate_sha256 }}
+      CERT_REF: ${{ github.event_name == 'pull_request' && 'ae6c22106641a2fe240bbccd4dca8de27800bff1' || inputs.formal_data_commit }}
       CHECKER: ${{ github.workspace }}/checker/formal/tools/certificate_checks.py
       REGISTRY: ${{ github.workspace }}/checker/latex/tags
       ROOT: ${{ github.workspace }}/certified-source
@@ -162,7 +162,8 @@ jobs:
           LOCK: ${{ steps.cert.outputs.lock }}
         run: |
           if [[ "$LOCK" == issued ]]; then
-            # Fetch exactly the revisions the issuer resolved; do not resolve them anew.
+            # Fetch exactly the revisions the issuer resolved; do not resolve them anew. A
+            # manifest committed at the certified commit must be the issued one.
             python3 "$CHECKER" lock --certificate "$CERT" --tag "$TAG" --root "$ROOT"
             lake env true
           elif git ls-files --error-unmatch lake-manifest.json >/dev/null 2>&1; then

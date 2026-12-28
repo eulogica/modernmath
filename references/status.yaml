@@ -24,3 +24,9 @@
 "cor:star-convex-continua":
   status: preprint
   reason: Proved in this entry, after an unpublished manuscript; no published source is cited.
+"thm:universal-property-of-symmetric-powers":
+  status: preprint
+  reason: The published works cited state items (1) and (2) only for vector spaces or for finitely presented modules; for item (3) only the Stacks Project is cited.
+"prop:symmetric-powers-of-quotients-and-free-modules":
+  status: preprint
+  reason: The published works cited state items (4) and (5) only for vector spaces, and sketch a proof of item (1); no published source is cited for the whole statement.
