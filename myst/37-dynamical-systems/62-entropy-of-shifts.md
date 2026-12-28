@@ -23,8 +23,9 @@ Markov shift over a finite alphabet, the logarithm of the spectral radius of its
 the upper growth rate of the number of its periodic points ({prf:ref}`thm-entropy-and-periodic-points-of-finite-type`); and the entropy
 $\log2$ of the doubling map of the circle ({prf:ref}`thm-entropy-of-the-doubling-map`).
 
-It also contains the relations of agreement on a set of positions ({prf:ref}`def-agreement-relation`), which give a base of the uniformity
-of a full shift over a discrete alphabet ({prf:ref}`prop-agreement-relations`), and their dynamical entourages for shift maps
+It also contains the relations of agreement on a set of positions ({prf:ref}`def-agreement-relation`) and their classes
+({prf:ref}`prop-agreement-relations`), the fact that they give a base of the uniformity of a product of discrete spaces
+({prf:ref}`prop-agreement-and-product-uniformity`), and their dynamical entourages for shift maps
 ({prf:ref}`prop-agreement-and-shift-maps`); the equality of the numbers of dynamical covers and nets for these relations with numbers of
 patterns ({prf:ref}`prop-covers-and-numbers-of-patterns`); the formula for the entropy with lower limits, and the reduction from two-sided
 to one-sided sequences ({prf:ref}`prop-entropy-of-two-sided-sequences`); the fact that a subshift over a finite alphabet that is not the
@@ -69,7 +70,7 @@ E_S=\{(x,y)\in A^I\times A^I:x(i)=y(i)\text{ for all }i\in S\}.
 $$
 :::
 
-:::{prf:proposition} Agreement and the product uniformity
+:::{prf:proposition} Agreement and restrictions
 :label: prop-agreement-relations
 
 Let $I$ and $A$ be sets, and let $S,S'\subseteq I$.
@@ -78,8 +79,6 @@ Let $I$ and $A$ be sets, and let $S,S'\subseteq I$.
    $E_{S'}\subseteq E_S$.
 1. If $A$ is not empty, then the map $x\mapsto x|_S$ induces a bijection from the set of the classes of $E_S$ onto the set of all maps from
    $S$ to $A$.
-1. If $A$ carries the discrete uniformity, then the relations $E_S$ with a finite set $S\subseteq I$ form a fundamental system of entourages
-   of the product uniformity of $A^I$.
 :::
 
 :::{prf:proof}
@@ -87,12 +86,24 @@ Let $I$ and $A$ be sets, and let $S,S'\subseteq I$.
 
 (2) The restrictions of $x$ and $y$ to $S$ are equal if and only if $(x,y)\in E_S$. Every map $w\colon S\to A$ is the restriction of an
 element of $A^I$, for example of one that is constant on $I\setminus S$.
+:::
 
-(3) The diagonal $\Delta$ of $A\times A$ is an entourage of $A$, and every entourage of $A$ contains it. For $i\in I$ and
-$V\subseteq A\times A$ let $V_i$ be the set of all $(x,y)$ with $(x(i),y(i))\in V$. The finite intersections of the sets $V_i$ with $i\in I$
-and $V\supseteq\Delta$ form a fundamental system of entourages of $A^I$. If $S$ is finite, then $E_S$ is the intersection of the sets
-$\Delta_i$ with $i\in S$, and so it is an entourage. Conversely every finite intersection of sets $V_i$ with $V\supseteq\Delta$ contains
-$E_S$, where $S$ is the finite set of the indices $i$ that occur.
+:::{prf:proposition} Agreement and the product uniformity
+:label: prop-agreement-and-product-uniformity
+
+Let $(A_i)_{i\in I}$ be a family of sets that carry the discrete uniformity, and let $P=\prod_{i\in I}A_i$. For $S\subseteq I$ let $E_S$ be
+the set of all $(x,y)\in P\times P$ with $x_i=y_i$ for all $i\in S$. The relations $E_S$ with a finite set $S\subseteq I$ form a fundamental
+system of entourages of the product uniformity of $P$. If all sets $A_i$ are equal to $A$, then $P=A^I$, and $E_S$ is the relation of
+agreement on $S$.
+:::
+
+:::{prf:proof}
+For $i\in I$ the diagonal $\Delta_i$ of $A_i\times A_i$ is an entourage of $A_i$, and every entourage of $A_i$ contains it. For
+$V\subseteq A_i\times A_i$ let $V^{(i)}$ be the set of all $(x,y)\in P\times P$ with $(x_i,y_i)\in V$. The finite intersections of the sets
+$V^{(i)}$ with $i\in I$ and $\Delta_i\subseteq V\subseteq A_i\times A_i$ form a fundamental system of entourages of $P$. If $S$ is finite,
+then $E_S$ is the intersection of the sets $\Delta_i^{(i)}$ with $i\in S$, and so it is an entourage. Conversely every finite intersection
+of sets $V^{(i)}$ with $V\supseteq\Delta_i$ contains $E_S$, where $S$ is the finite set of the indices $i$ that occur. The last claim is
+clear.
 :::
 
 :::{prf:proposition} Agreement and shift maps
@@ -158,11 +169,12 @@ $$
 
 :::{prf:proof}
 For $c\geq1$ let $V_c=E_{\{0,\dots,c-1\}}$. Every finite subset of $\mathbb{N}$ is contained in $\{0,\dots,c-1\}$ for some $c\geq1$. So the
-relations $V_c$ form a fundamental system of entourages of $A^{\mathbb{N}}$ by {prf:ref}`prop-agreement-relations`(1) and (3). By
-{prf:ref}`prop-covers-and-numbers-of-patterns` we have $\mathrm{cov}_n(\sigma,F,V_c)=|W_{n+c-1}(F)|$ for $n\geq1$. The numbers $|W_n(F)|$ do
-not decrease if $n$ increases ({prf:ref}`prop-number-of-patterns`). By {prf:ref}`lem-growth-rates-along-sequences`, applied to these numbers
-and to $m_n=n+c-1$, the cover entropy $h_{\mathrm{cov}}(\sigma,F,V_c)$ is equal to the right-hand side of the claim. So this holds for every
-$c\geq1$, and $h(\sigma,F)$ is the supremum of these equal numbers by {prf:ref}`prop-entropy-basic`(4).
+relations $V_c$ form a fundamental system of entourages of $A^{\mathbb{N}}$ by {prf:ref}`prop-agreement-relations`(1) and
+{prf:ref}`prop-agreement-and-product-uniformity`. By {prf:ref}`prop-covers-and-numbers-of-patterns` we have
+$\mathrm{cov}_n(\sigma,F,V_c)=|W_{n+c-1}(F)|$ for $n\geq1$. The numbers $|W_n(F)|$ do not decrease if $n$ increases
+({prf:ref}`prop-number-of-patterns`). By {prf:ref}`lem-growth-rates-along-sequences`, applied to these numbers and to $m_n=n+c-1$, the cover
+entropy $h_{\mathrm{cov}}(\sigma,F,V_c)$ is equal to the right-hand side of the claim. So this holds for every $c\geq1$, and $h(\sigma,F)$
+is the supremum of these equal numbers by {prf:ref}`prop-entropy-basic`(4).
 :::
 
 The set $F$ need not be closed, and the shift need not map $F$ into itself. For the entropy with lower limits and for two-sided sequences
@@ -194,10 +206,10 @@ $$
 $$
 
 Since $\frac1n\log|A|^c\to0$, {prf:ref}`lem-growth-rates-along-sequences` with $m_n=n+c$ shows that the upper and the lower limit of
-$\frac1n\log\mathrm{cov}_n(\sigma,F,E_S)$ are those of $\frac1n\log|W_n(F)|$. By {prf:ref}`prop-agreement-relations`(1) and (3) the
-relations $E_S$ with $c\in\mathbb{N}$ form a fundamental system of entourages of $A^{\mathbb{Z}}$. So by {prf:ref}`prop-entropy-basic`(4)
-$h(\sigma,F)$ is the upper limit and $h^-(\sigma,F)$ is the lower limit of $\frac1n\log|W_n(F)|$. The same holds for $\rho_0(F)$ by
-{prf:ref}`thm-entropy-and-numbers-of-words` and by (1).
+$\frac1n\log\mathrm{cov}_n(\sigma,F,E_S)$ are those of $\frac1n\log|W_n(F)|$. By {prf:ref}`prop-agreement-relations`(1) and
+{prf:ref}`prop-agreement-and-product-uniformity` the relations $E_S$ with $c\in\mathbb{N}$ form a fundamental system of entourages of
+$A^{\mathbb{Z}}$. So by {prf:ref}`prop-entropy-basic`(4) $h(\sigma,F)$ is the upper limit and $h^-(\sigma,F)$ is the lower limit of
+$\frac1n\log|W_n(F)|$. The same holds for $\rho_0(F)$ by {prf:ref}`thm-entropy-and-numbers-of-words` and by (1).
 :::
 
 So the formula of {prf:ref}`thm-entropy-and-numbers-of-words` holds also for every set $F\subseteq A^{\mathbb{Z}}$. A two-sided subshift $X$
@@ -255,11 +267,16 @@ $www\cdots$ for every word $w$ of positive length, and so it has the entropy $\l
 :::{prf:theorem} Entropy of full shifts
 :label: thm-entropy-of-full-shifts
 
-Let $A$ be a finite set. Then $h(\sigma,A^{\mathbb{N}})=\log|A|$ and $h(\sigma,A^{\mathbb{Z}})=\log|A|$.
+Let $A$ be a finite set. Then
+
+$$
+h(\sigma,A^{\mathbb{N}})=h^-(\sigma,A^{\mathbb{N}})=\log|A|\qquad\text{and}\qquad
+h(\sigma,A^{\mathbb{Z}})=h^-(\sigma,A^{\mathbb{Z}})=\log|A| .
+$$
 :::
 
 :::{prf:proof}
-If $A$ is empty, then both spaces are empty, and their entropy is $-\infty=\log0$ by {prf:ref}`thm-entropy-of-subshifts`. Otherwise every
+If $A$ is empty, then both spaces are empty, and the entropies are $-\infty=\log0$ by {prf:ref}`thm-entropy-of-subshifts`. Otherwise every
 word over $A$ is a word of both spaces. So $\frac1n\log|W_n(A^{\mathbb{N}})|=\frac1n\log|A|^n=\log|A|$ for all $n\geq1$, and the same holds
 for $A^{\mathbb{Z}}$. The claim follows from {prf:ref}`thm-entropy-of-subshifts`.
 :::
@@ -288,8 +305,9 @@ finite order, then $h(\sigma_g,A^\Gamma)=0$.
 :::{prf:proof}
 Let $S\subseteq\Gamma$ be finite and nonempty, and let $S_n=\bigcup_{0\leq k<n}g^kS$. By {prf:ref}`prop-covers-and-numbers-of-patterns` and
 {prf:ref}`prop-agreement-relations`(2) we have $\mathrm{cov}_n(\sigma_g,A^\Gamma,E_S)=|A|^{|S_n|}$, and so
-$h_{\mathrm{cov}}(\sigma_g,A^\Gamma,E_S)=\log|A|\cdot\limsup_n\frac{|S_n|}n$. By {prf:ref}`prop-agreement-relations` and
-{prf:ref}`prop-entropy-basic`(4) the entropy is the supremum of these numbers over all finite nonempty sets $S$.
+$h_{\mathrm{cov}}(\sigma_g,A^\Gamma,E_S)=\log|A|\cdot\limsup_n\frac{|S_n|}n$. By {prf:ref}`prop-agreement-relations`(1),
+{prf:ref}`prop-agreement-and-product-uniformity`, and {prf:ref}`prop-entropy-basic`(4) the entropy is the supremum of these numbers over all
+finite nonempty sets $S$.
 
 Let $g$ have finite order $m$. Then $|S_n|\leq m|S|$ for all $n$, and all these numbers are $0$.
 
@@ -450,7 +468,7 @@ needed.
 Let $A$ be a finite nonempty set, and let $T$ be a matrix with entries in $\{0,1\}$ and with rows and columns indexed by $A$. Then
 
 $$
-h(\sigma,X_T^+)=h(\sigma,X_T)=\log r(T) .
+h(\sigma,X_T^+)=h^-(\sigma,X_T^+)=h(\sigma,X_T)=h^-(\sigma,X_T)=\log r(T) .
 $$
 :::
 
@@ -465,8 +483,8 @@ d^{-2d}\,N_{n+2d}\leq|W_{n+1}(X_T)|\leq|W_{n+1}(X_T^+)|\leq N_n .
 $$
 
 If we take logarithms and divide by $n$, then the first and the last term converge to $\log r(T)$. So the terms in the middle do the same.
-By {prf:ref}`thm-entropy-of-subshifts` their limits are $h(\sigma,X_T)$ and $h(\sigma,X_T^+)$, because $X_T$ and $X_T^+$ are subshifts
-({prf:ref}`prop-markov-shifts-are-subshifts`(1)) and $\frac{n+1}n\to1$.
+By {prf:ref}`thm-entropy-of-subshifts` their limits are $h(\sigma,X_T)=h^-(\sigma,X_T)$ and $h(\sigma,X_T^+)=h^-(\sigma,X_T^+)$, because
+$X_T$ and $X_T^+$ are subshifts ({prf:ref}`prop-markov-shifts-are-subshifts`(1)) and $\frac{n+1}n\to1$.
 :::
 
 By {prf:ref}`thm-perron-frobenius-nonnegative` the number $r(T)$ is the largest real eigenvalue of $T$. If $T$ is nilpotent, then $r(T)=0$,
@@ -606,8 +624,9 @@ Let $n\geq1$. We have $D^n(u)=u$ if and only if $(2^n-1)u=0$, and there are exac
 $h(D,\mathbb{T})\geq\limsup_{n\to\infty}\frac1n\log(2^n-1)=\log2$ by {prf:ref}`prop-periodic-points-and-entropy`.
 :::
 
-By the power rule ({prf:ref}`thm-entropy-of-iterates`(2)) the map $u\mapsto2^ku$ of $\mathbb{T}$ has the entropy $k\log2$ for every
-$k\geq1$.
+The entropy with lower limits is $h^-(D,\mathbb{T})=\log2$ as well, because $D$ maps $\mathbb{T}$ into itself
+({prf:ref}`thm-entropy-inf-sup`). By the power rule ({prf:ref}`thm-entropy-of-iterates`(2)) the map $u\mapsto2^ku$ of $\mathbb{T}$ has the
+entropy $k\log2$ for every $k\geq1$.
 
 % history
 
