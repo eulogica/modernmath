@@ -182,6 +182,9 @@ $Dg(a)h=B^{-1}(0-Ah)$, by the chain rule ({prf:ref}`thm-chain-rule-normed`) and 
 $D_1f(x,g(x))+D_2f(x,g(x))\circ Dg(x)=0$. This is the formula for $Dg(x)$.
 :::
 
+For the equation $F(p,x)=x$ the theorem gives the continuation of a fixed point in a family of maps
+({prf:ref}`thm-continuation-of-fixed-points`).
+
 :::{prf:theorem} Lagrange multipliers
 :label: thm-lagrange-multipliers
 

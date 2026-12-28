@@ -135,7 +135,8 @@ Combine {prf:ref}`prop-order-of-periodic-points` and {prf:ref}`cor-points-of-fin
 :::
 
 The points of finite order are the points $\pi(x)$ with $x\in\mathbb{Q}^d$, because an element of $\mathbb{T}^d$ has finite order if and
-only if its coordinates have ({prf:ref}`prop-circle-torsion`(1)).
+only if its coordinates have ({prf:ref}`prop-circle-torsion`(1)). The hypothesis $\det(1-A^n)\neq0$ says that $0$ is nondegenerate as a
+point of period $n$ of the linear map $A$ ({prf:ref}`def-nondegenerate-fixed-point`).
 
 By {prf:ref}`cor-ergodicity-and-determinants` the hypotheses say that $T_A$ is a toral automorphism that is ergodic for the Haar measure.
 Both of them are needed. If $A$ is the identity matrix and $d\geq1$, all points are periodic points. For the map $u\mapsto2u$ of
@@ -194,9 +195,10 @@ $(-1)^a=\varepsilon\delta$ if $n$ is odd and $(-1)^{a+b}=\varepsilon$ if $n$ is 
 :::
 
 The derivative of $T_A^n$ at every point of the torus is the matrix $A^n$, and the sign of $\det(1-A^n)$ is the index of each fixed point of
-$T_A^n$, if this determinant is not $0$. If every point of $\mathrm{Per}_n(T_A)$ is counted with this sign, then the result is $\det(1-A^n)$
-by {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`. The numbers $\det(1-A^n)$ are also defined if $T_A^n$ has infinitely
-many fixed points, and for matrices over any field.
+$T_A^n$, if this determinant is not $0$. For maps of $\mathbb{R}^d$ the index is defined in {prf:ref}`def-fixed-point-index`, and this is
+{prf:ref}`thm-properties-of-the-fixed-point-index`(3). If every point of $\mathrm{Per}_n(T_A)$ is counted with this sign, then the result is
+$\det(1-A^n)$ by {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`. The numbers $\det(1-A^n)$ are also defined if $T_A^n$ has
+infinitely many fixed points, and for matrices over any field.
 
 :::{prf:definition} Signed zeta function
 :label: def-signed-zeta-function
@@ -690,7 +692,8 @@ For matrices over a field the signed zeta function is contained in two files of 
 for exponentials of alternating sums of traces, and the case of matrices with two rows. The expansive toral maps are in
 `TauCeti/Dynamics/Expansive/Toral.lean`, and the definition of expansive maps is in `TauCeti/Dynamics/Expansive.lean` (the author named
 there is Claude). The lemmas on real matrices are in `TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean` and in the files
-`SpectralPower.lean` and `BoundedOrbit.lean` of the directory `TauCeti/Analysis/Normed/Operator`. The files `Basic.lean` and `Zeta.lean` of
+`SpectralPower.lean` and `BoundedOrbit.lean` of the directory `TauCeti/Analysis/Normed/Operator`. The signs of the determinants in
+{prf:ref}`lem-signs-of-determinants` are in `TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`. The files `Basic.lean` and `Zeta.lean` of
 the directory `TauCeti/Dynamics/TorusAutomorphism/Torsion` have the classes of the periodic points. The zeta function with classes is given
 there for invertible integer matrices, as the exponential of a sum over the periodic orbits in a Novikov ring. The cat map is in
 `TauCeti/Dynamics/CatMap.lean`, some of its periodic points are in `TauCeti/Examples/Dynamics/PeriodicPts/ToralEndomorphism.lean`, and that

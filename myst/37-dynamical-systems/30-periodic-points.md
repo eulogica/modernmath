@@ -250,6 +250,9 @@ $f^{N!}$ is the identity by (2). If $f^{N!}=f^{N!-1}\circ f$ is the identity, th
 is injective.
 :::
 
+For the question which periodic points of a differentiable map persist if the map is changed slightly, see
+{prf:ref}`thm-persistence-of-periodic-points`.
+
 For the points that are not periodic, and for the images of the iterates of $f$, see {prf:ref}`thm-images-of-iterates-on-finite-sets` and
 {prf:ref}`thm-factorial-iterates-on-finite-sets`.
 
