@@ -1,7 +1,7 @@
 (sec-eilenberg-steenrod-axioms)=
 # The Eilenberg–Steenrod axioms for homology
 
-A homology theory assigns modules to pairs of topological spaces such that homotopy invariance, exactness, excision, and additivity hold. These four properties are enough to compute the homology of a CW complex from its cells and from the homology of a point.
+A homology theory assigns modules to pairs of topological spaces such that homotopy invariance, exactness, excision, and additivity hold. If the homology of a point is zero in all degrees except $0$, then these properties determine the homology of every CW complex, and it can be computed from the cells and from the way in which they are attached.
 
 For example, let $h$ be a homology theory and let $S^1$ be the circle. The circle is the union of two closed arcs that meet in two points. Arcs have the same homology as a point. The axioms give an exact sequence that connects the homology of the two points, of the two arcs, and of $S^1$, and it follows that $h_n(S^1)\cong h_n(\mathrm{pt})\oplus h_{n-1}(\mathrm{pt})$ for all $n$. No chains are needed.
 
@@ -258,7 +258,7 @@ $$
 
 This theorem applies to $T$ by {prf:ref}`lem-homology-theory-cw-excision`. The homomorphism $\Phi$ is injective: if $(x_i)\neq0$ and $i$ is the smallest index with $x_i\neq0$, then the component of $\Phi((x_i))$ in $h_n(K_i)$ is $\varepsilon_ix_i\neq0$. The cokernel of $\Phi$ is $\varinjlim_ih_n(K_i)$. Since $\Phi$ is injective in every degree, the Mayer–Vietoris sequence gives an isomorphism from the cokernel of $\Phi$ onto $h_n(T)$. On $h_n(K_i)$ its composite with $h_n(T)\to h_n(K)$ is induced by the inclusion $K_i\to K$. By Step 2 this proves the first statement.
 
-*Step 4. Pairs.* By the first statement the inclusions also induce isomorphisms $\varinjlim_ih_n(K_i\cap L)\to h_n(L)$. By {prf:ref}`prop-direct-limits-of-modules` direct limits of exact sequences of modules are exact. So the second statement follows from the exact sequences of the pairs $(K_i,K_i\cap L)$ and $(K,L)$ and from the five lemma in {prf:ref}`thm-diagram-lemmas`.
+*Step 4. Pairs.* By the first statement the inclusions also induce isomorphisms $\varinjlim_ih_n(K_i\cap L)\to h_n(L)$. It follows from {prf:ref}`prop-direct-limits-of-modules`(2) that direct limits of exact sequences of modules are exact. So the second statement follows from the exact sequences of the pairs $(K_i,K_i\cap L)$ and $(K,L)$ and from the five lemma in {prf:ref}`thm-diagram-lemmas`.
 :::
 
 ## Comparison and cellular homology
@@ -319,7 +319,7 @@ $$
 
 It is natural, since all the homomorphisms in question are natural.
 
-*Proof of (3).* By (1) the module $D_n(K,\varnothing)$ is the direct sum of the parts that belong to the $n$-cells of $L$ and to the other $n$-cells. The first part is mapped isomorphically by $D_n(L,\varnothing)$, and it is mapped to zero in $D_n(K,L)$, since the characteristic map of an $n$-cell of $L$ has its image in $K^{n-1}$. The second part is mapped isomorphically onto $D_n(K,L)$. So the sequence is exact.
+*Proof of (3).* By (1) the module $D_n(K,\varnothing)$ is the direct sum of the parts that belong to the $n$-cells of $L$ and to the other $n$-cells. The homomorphism $D_n(L,\varnothing)\to D_n(K,\varnothing)$ is an isomorphism onto the first part. This part is mapped to zero in $D_n(K,L)$, since the characteristic map of an $n$-cell of $L$ has its image in $K^{n-1}$. The second part is mapped isomorphically onto $D_n(K,L)$. So the sequence is exact.
 
 Let $n\geq1$ and $u\in h_n(K,L)$. By (2) $u$ is the image of some $v\in h_n(K^n,L)$. Let $z=j_n(v)$, a cycle of $D(K,L)$. We choose $z'\in D_n(K,\varnothing)=h_n(K_n,K_{n-1})$ with the image $z$. Then $\partial_nz'$ is the image of a cycle $y\in D_{n-1}(L,\varnothing)$, and the connecting homomorphism of {prf:ref}`thm-long-exact-homology-sequence` maps the class of $z$ to the class of $y$. By the proof of (2) for the complex $L$, the cycle $y$ is the image of some $w\in h_{n-1}(L_{n-1})$, and the class of $y$ belongs to the image of $w$ in $h_{n-1}(L)$. So we need to show that $\partial u$ is the image of $w$ in $h_{n-1}(L)$.
 
@@ -344,8 +344,9 @@ Mayer–Vietoris sequence are part of the proof (Lemma 1 of {cite}`Milnor1962`).
 this part does not use the dimension axiom, and refers to work of Atiyah and others on theories
 without it (p. 338 of {cite}`Milnor1962`). Hatcher develops homology theories on CW complexes and
 proves the comparison with cellular homology for them (Sections 2.3 and 4.3 of
-{cite}`Hatcher2002`).
+{cite}`Hatcher2002`). The comparison of two theories by a natural transformation is proved there
+for cohomology theories without the dimension axiom (Proposition 3.19 of {cite}`Hatcher2002`).
 
 % formalisation-note
 
-In Mathlib, homology theories are defined in the file `AlgebraicTopology/EilenbergSteenrod` by Jakob Scharmberg, with values in any category that has zero morphisms and with more general sets of indices. The category of pairs of spaces and the excisive maps of pairs are defined in `Topology/Category/TopPair`. The theorem that singular homology satisfies the axioms and the consequences of the axioms are not formalised in Mathlib. The exact sequence, homotopy invariance, and excision for singular homology are formalised in Tau Ceti, in the folder `TauCeti/AlgebraicTopology`.
+In Mathlib, homology theories are defined in the file `AlgebraicTopology/EilenbergSteenrod` by Jakob Scharmberg, with values in any category that has zero morphisms and with more general sets of indices. The category of pairs of spaces and the excisive maps of pairs are defined in `Topology/Category/TopPair`. The theorem that singular homology satisfies the axioms and the consequences of the axioms are not formalised in Mathlib. The files `Basic` by Andrew Yang and `HomotopyInvariance` by Joël Riou and Fabian Odermatt in the folder `AlgebraicTopology/SingularHomology` contain two parts of that theorem, the homotopy invariance of the singular homology of spaces and the homology of a point. The exact sequence, homotopy invariance for pairs, and excision for singular homology are formalised in Tau Ceti, in the folder `TauCeti/AlgebraicTopology`.

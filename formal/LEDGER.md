@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17661 | 5576 | 0 | 23237 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17663 | 5576 | 0 | 23239 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -461,11 +461,13 @@ group.
 | `AlgebraicTopology.alternatingCofaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 341 | `def:alternating-face-map-complex` | Mathlib |  |
 | `AlgebraicTopology.alternatingFaceMapComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 160 | `def:alternating-face-map-complex`, `prop:alternating-face-map-complex` | Mathlib |  |
 | `AlgebraicTopology.inclusionOfMooreComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 294 | `def:normalised-chain-complex` | Mathlib |  |
+| `AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 123 | `thm:singular-homology-axioms` | Mathlib |  |
 | `AlgebraicTopology.map_alternatingFaceMapComplex` | Mathlib | theorem | `Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean`, line 192 | `prop:alternating-face-map-complex` | Mathlib |  |
 | `AlgebraicTopology.normalizedMooreComplex` | Mathlib | def | `Mathlib/AlgebraicTopology/MooreComplex.lean`, line 158 | `def:normalised-chain-complex` | Mathlib |  |
 | `AlgebraicTopology.singularChainComplexFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 39 | `def:singular-homology` | Mathlib |  |
 | `AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 107 | `prop:singular-homology-components` | Mathlib |  |
 | `AlgebraicTopology.singularHomologyFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 54 | `def:singular-homology` | Mathlib |  |
+| `AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 133 | `thm:singular-homology-axioms` | Mathlib |  |
 | `AlternatingMap` | Mathlib | structure | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 71 | `def:alternating-map`, `def:alternating-multilinear-map`, `def:alternatisation-of-a-multilinear-map` | Mathlib |  |
 | `AlternatingMap.alternatizeUncurryFin` | Mathlib | def | `Mathlib/LinearAlgebra/Alternating/Uncurry/Fin.lean`, line 101 | `prop:alternating-sums-of-alternating-maps` | Mathlib |  |
 | `AlternatingMap.alternatizeUncurryFinLM` | Mathlib | def | `Mathlib/LinearAlgebra/Alternating/Uncurry/Fin.lean`, line 143 | `prop:alternating-sums-of-alternating-maps` | Mathlib |  |
@@ -14038,7 +14040,7 @@ group.
 | `TopCat.GlueData.ι_fromOpenSubsetsGlue` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 372 | `prop:gluing-open-cover` | Mathlib |  |
 | `TopCat.GlueData.ι_isOpenEmbedding` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 259 | `thm:gluing` | Mathlib |  |
 | `TopCat.GlueData.ι_jointly_surjective` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 110 | `thm:gluing` | Mathlib |  |
-| `TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.lean`, line 60 | `thm:homology-homotopy-invariance` | Mathlib |  |
+| `TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.lean`, line 60 | `thm:homology-homotopy-invariance`, `thm:singular-homology-axioms` | Mathlib |  |
 | `TopCat.Homotopy.toSSet` | Mathlib | def | `Mathlib/Topology/Homotopy/TopCat/ToSSet.lean`, line 38 | `prop:topological-simplicial-homotopies` | Mathlib |  |
 | `TopCat.Presheaf` | Mathlib | def | `Mathlib/Topology/Sheaves/Presheaf.lean`, line 46 | `def:presheaf` | Mathlib |  |
 | `TopCat.Presheaf.EtaleSpace` | Mathlib | structure | `Mathlib/Topology/Sheaves/EtaleSpace.lean`, line 50 | `def:etale-space` | Mathlib |  |

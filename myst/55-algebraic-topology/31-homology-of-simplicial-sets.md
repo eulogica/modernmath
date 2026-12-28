@@ -102,7 +102,7 @@ $$
 
 where the sum contains only the indices $i$ such that $d_ix$ is nondegenerate and does not belong to $A$.
 
-1. $N(X,A;M)$ is a chain complex. The homomorphisms $C_n(X,A;M)\to N_n(X,A;M)$ that map every degenerate simplex to zero form a chain map, and it induces isomorphisms on the homology. For $A=\varnothing$ it is a chain homotopy equivalence.
+1. $N(X,A;M)$ is a chain complex. The homomorphisms $C_n(X,A;M)\to N_n(X,A;M)$ that map $mx$ to $mx$ for every nondegenerate simplex $x$ outside $A$, and to zero for every other simplex $x$, form a chain map, and it induces isomorphisms on the homology. For $A=\varnothing$ it is a chain homotopy equivalence.
 1. The cochains in $C^n(X,A;M)$ that vanish on all degenerate simplices form a subcomplex of $C^\bullet(X,A;M)$, and its inclusion induces isomorphisms on the cohomology.
 1. If all nondegenerate $n$-simplices of $X$ belong to $A$, then $H_n(X,A;M)=0=H^n(X,A;M)$. In particular $H_n(X;M)=0=H^n(X;M)$ if $n\geq0$ and $X$ has dimension at most $n-1$.
 
@@ -203,7 +203,7 @@ Let $h$ be an ordinary homology theory with values in $k$-modules, and let $M=h_
 :::
 
 :::{prf:proof}
-(1) We identify $|\Delta[n]|$ with $\Delta^n$ by {prf:ref}`prop-realisation-standard-simplex`. Let $G_n=h_n(\Delta^n,\partial\Delta^n)$. So $G_0=h_0(\mathrm{pt})=M$. For a simplicial set $X$ let $K=|X|$, with the skeleta $K_n=|\operatorname{sk}_nX|$ by {prf:ref}`cor-realisation-subcomplexes`, and let $D(X)=D(|X|,\varnothing)$ be the complex of {prf:ref}`thm-homology-theory-cellular`, so $D_n(X)=h_n(K_n,K_{n-1})$. Every simplex $x\in X_n$ gives a continuous map $\Phi_x\colon\Delta^n\to K_n$, $t\mapsto[x,t]$, that maps $\partial\Delta^n$ to $K_{n-1}$. Let
+(1) We identify $|\Delta[n]|$ with $\Delta^n$ by {prf:ref}`prop-realisation-standard-simplex`. Let $G_n=h_n(\Delta^n,\partial\Delta^n)$. So $G_0=h_0(\mathrm{pt})=M$. For a simplicial set $X$ let $K=|X|$, with the skeleta $K_n=|\operatorname{sk}_nX|$ by {prf:ref}`thm-realisation-cw-complex` and {prf:ref}`cor-realisation-subcomplexes`, and let $D(X)=D(|X|,\varnothing)$ be the complex of {prf:ref}`thm-homology-theory-cellular`, so $D_n(X)=h_n(K_n,K_{n-1})$. Every simplex $x\in X_n$ gives a continuous map $\Phi_x\colon\Delta^n\to K_n$, $t\mapsto[x,t]$, that maps $\partial\Delta^n$ to $K_{n-1}$. Let
 
 $$
 x_*\colon G_n\to D_n(X)
@@ -258,10 +258,10 @@ of the isomorphism in (1) and of the homomorphism that is induced by the map $\v
 
 % history
 
-Gabriel and Zisman define the chain complex of a simplicial set with coefficients and prove that
-its homology is the singular homology of the realisation, which they call a theorem of Eilenberg
-(Appendix II, Section 1 of {cite}`GabrielZisman1967`). Goerss and Jardine define the homology of a
-simplicial set by the simplicial abelian group that it generates (Section I.1 of
+Gabriel and Zisman define the chain complex of a simplicial set with integral coefficients and
+prove that its homology is the singular homology of the realisation, which they call a theorem of
+Eilenberg (Appendix II, Section 1 of {cite}`GabrielZisman1967`). Goerss and Jardine define the
+homology of a simplicial set by the simplicial abelian group that it generates (Section I.1 of
 {cite}`GoerssJardine2009`) and compare it with the complex of the nondegenerate simplices (Section
 III.2 of {cite}`GoerssJardine2009`). Weibel (Section 8.2 of {cite}`Weibel1994`) and Lurie (Section
 2.5.5 of {cite}`Kerodon`) treat the same complexes. Hatcher proves the comparison with singular
@@ -276,4 +276,4 @@ set (pp. 339–341 of {cite}`Milnor1962`).
 
 % formalisation-note
 
-In Mathlib, the chain complex and the homology of a simplicial set are treated in the folder `AlgebraicTopology/SimplicialSet/Homology` by Joël Riou, Andrew Yang, and Fabian Odermatt, with coefficients in an object of a category with coproducts. It contains the description in degree $0$, homotopy invariance, the comparison with the complex of the nondegenerate simplices, and the exact sequence of a pair. The comparison with the realisation and the uniqueness of homology theories are not formalised in Mathlib.
+In Mathlib, the chain complex and the homology of a simplicial set are treated in the folder `AlgebraicTopology/SimplicialSet/Homology` by Joël Riou, Andrew Yang, and Fabian Odermatt, with coefficients in an object of a preadditive category with coproducts. It contains the description in degree $0$, homotopy invariance, the comparison with the complex of the nondegenerate simplices, and the exact sequence of a pair. The comparison with the realisation and the uniqueness of homology theories are not formalised in Mathlib.

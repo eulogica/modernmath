@@ -5800,6 +5800,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "thm:singular-homology-axioms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AlgebraicTopology.map_alternatingFaceMapComplex",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
@@ -5859,6 +5872,19 @@
   "line": 54,
   "labels": [
    "def:singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "thm:singular-homology-axioms"
   ],
   "sha256": null,
   "group": 2,
@@ -183293,7 +183319,8 @@
   "kind": "lemma",
   "line": 60,
   "labels": [
-   "thm:homology-homotopy-invariance"
+   "thm:homology-homotopy-invariance",
+   "thm:singular-homology-axioms"
   ],
   "sha256": null,
   "group": 2,

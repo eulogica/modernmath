@@ -32,7 +32,7 @@ Maps of pairs induce homomorphisms of all these modules, covariant for homology 
 
 \begin{proposition}[Properties of the homology of simplicial sets]\label{prop:simplicial-set-homology-properties}
 \uses{def:simplicial-set-homology, def:simplicial-connected-components}
-\origin{\cite[Appendix~II, Section~1.3]{GabrielZisman1967}; \cite[Variant~2.5.5.15]{Kerodon}}
+\origin{\cite[Appendix~II, Sections~1.3 and~2.1, for parts of (1) and (4)]{GabrielZisman1967}; \cite[Variant~2.5.5.15, for the complex of a pair]{Kerodon}}
 Let $X$ be a simplicial set.
 \begin{enumerate}
 \item Let $\pi_0(X)$ be the set of the connected components of $X$. The map $X_0\to\pi_0(X)$ induces isomorphisms $H_0(X;M)\cong M[\pi_0(X)]$ and $M^{\pi_0(X)}\cong H^0(X;M)$.
@@ -98,7 +98,7 @@ Let $(X,A)$ be a pair of simplicial sets. For $n\geq0$ let $N_n(X,A;M)=M[S_n]$, 
 \]
 where the sum contains only the indices $i$ such that $d_ix$ is nondegenerate and does not belong to $A$.
 \begin{enumerate}
-\item $N(X,A;M)$ is a chain complex. The homomorphisms $C_n(X,A;M)\to N_n(X,A;M)$ that map every degenerate simplex to zero form a chain map, and it induces isomorphisms on the homology. For $A=\varnothing$ it is a chain homotopy equivalence.
+\item $N(X,A;M)$ is a chain complex. The homomorphisms $C_n(X,A;M)\to N_n(X,A;M)$ that map $mx$ to $mx$ for every nondegenerate simplex $x$ outside $A$, and to zero for every other simplex $x$, form a chain map, and it induces isomorphisms on the homology. For $A=\varnothing$ it is a chain homotopy equivalence.
 \item The cochains in $C^n(X,A;M)$ that vanish on all degenerate simplices form a subcomplex of $C^\bullet(X,A;M)$, and its inclusion induces isomorphisms on the cohomology.
 \item If all nondegenerate $n$-simplices of $X$ belong to $A$, then $H_n(X,A;M)=0=H^n(X,A;M)$. In particular $H_n(X;M)=0=H^n(X;M)$ if $n\geq0$ and $X$ has dimension at most $n-1$.
 \end{enumerate}
@@ -117,7 +117,7 @@ In general a simplex of $A$ is degenerate in $A$ if and only if it is degenerate
 
 \begin{corollary}[Homology of the boundary of a simplex]\label{cor:homology-simplex-boundary}
 \uses{def:simplicial-set-homology, def:simplicial-set}
-\origin{\cite[Theorems~III.3.3 and~III.4.5]{EilenbergSteenrod1952}}
+\origin{\cite[Theorems~III.3.3 and~III.4.5, for the realisations]{EilenbergSteenrod1952}}
 Let $n\geq0$.
 \begin{enumerate}
 \item We have $H_n(\Delta[n],\partial\Delta[n];M)\cong M$, where $m\in M$ corresponds to the class of the chain $m\,\mathrm{id}_{[n]}$, and $H_i(\Delta[n],\partial\Delta[n];M)=0$ for $i\neq n$.
@@ -167,7 +167,7 @@ in which the upper map and the left map are isomorphisms. By Theorem~\ref{thm:re
 
 \begin{corollary}[A space and its singular simplicial set]\label{cor:homology-singular-realisation}
 \uses{def:relative-homology, thm:realisation-singular-adjunction, def:cw-complex}
-\origin{\cite[Appendix~II, Section~1]{GabrielZisman1967}}
+\origin{\cite[p.~340, for CW complexes]{Milnor1962}; \cite[Appendix~II, Section~1, for simplicial sets]{GabrielZisman1967}}
 Let $(T,S)$ be a pair of spaces. The map $\varepsilon_T\colon|\operatorname{Sing}T|\to T$, $[\sigma,t]\mapsto\sigma(t)$, induces isomorphisms
 \[
 H_n(|\operatorname{Sing}T|,|\operatorname{Sing}S|;M)\to H_n(T,S;M)
@@ -196,7 +196,7 @@ Let $h$ be an ordinary homology theory with values in $k$-modules, and let $M=h_
 
 \begin{proof}
 \uses{def:homology-theory, def:simplicial-set-homology, thm:nondegenerate-chains, thm:homology-theory-cellular, thm:homology-theory-comparison, prop:homology-theory-triple, prop:homology-theory-cells, thm:realisation-cw-complex, cor:realisation-subcomplexes, prop:realisation-unions-of-faces, prop:realisation-standard-simplex, prop:degeneracy-via-elementary-degeneracies, thm:realisation-singular-adjunction, thm:singular-homology-axioms}
-(1) We identify $|\Delta[n]|$ with $\Delta^n$ by Proposition~\ref{prop:realisation-standard-simplex}. Let $G_n=h_n(\Delta^n,\partial\Delta^n)$. So $G_0=h_0(\mathrm{pt})=M$. For a simplicial set $X$ let $K=|X|$, with the skeleta $K_n=|\operatorname{sk}_nX|$ by Corollary~\ref{cor:realisation-subcomplexes}, and let $D(X)=D(|X|,\varnothing)$ be the complex of Theorem~\ref{thm:homology-theory-cellular}, so $D_n(X)=h_n(K_n,K_{n-1})$. Every simplex $x\in X_n$ gives a continuous map $\Phi_x\colon\Delta^n\to K_n$, $t\mapsto[x,t]$, that maps $\partial\Delta^n$ to $K_{n-1}$. Let
+(1) We identify $|\Delta[n]|$ with $\Delta^n$ by Proposition~\ref{prop:realisation-standard-simplex}. Let $G_n=h_n(\Delta^n,\partial\Delta^n)$. So $G_0=h_0(\mathrm{pt})=M$. For a simplicial set $X$ let $K=|X|$, with the skeleta $K_n=|\operatorname{sk}_nX|$ by Theorem~\ref{thm:realisation-cw-complex} and Corollary~\ref{cor:realisation-subcomplexes}, and let $D(X)=D(|X|,\varnothing)$ be the complex of Theorem~\ref{thm:homology-theory-cellular}, so $D_n(X)=h_n(K_n,K_{n-1})$. Every simplex $x\in X_n$ gives a continuous map $\Phi_x\colon\Delta^n\to K_n$, $t\mapsto[x,t]$, that maps $\partial\Delta^n$ to $K_{n-1}$. Let
 \[
 x_*\colon G_n\to D_n(X)
 \]
@@ -238,10 +238,10 @@ of the isomorphism in (1) and of the homomorphism that is induced by the map $\v
 
 \history
 
-Gabriel and Zisman define the chain complex of a simplicial set with coefficients and prove that its homology is the singular homology of the realisation, which they call a theorem of Eilenberg \cite[Appendix~II, Section~1]{GabrielZisman1967}. Goerss and Jardine define the homology of a simplicial set by the simplicial abelian group that it generates \cite[Section~I.1]{GoerssJardine2009} and compare it with the complex of the nondegenerate simplices \cite[Section~III.2]{GoerssJardine2009}. Weibel \cite[Section~8.2]{Weibel1994} and Lurie \cite[Section~2.5.5]{Kerodon} treat the same complexes. Hatcher proves the comparison with singular homology for complexes that are glued from simplices along faces \cite[Theorem~2.27]{Hatcher2002}.
+Gabriel and Zisman define the chain complex of a simplicial set with integral coefficients and prove that its homology is the singular homology of the realisation, which they call a theorem of Eilenberg \cite[Appendix~II, Section~1]{GabrielZisman1967}. Goerss and Jardine define the homology of a simplicial set by the simplicial abelian group that it generates \cite[Section~I.1]{GoerssJardine2009} and compare it with the complex of the nondegenerate simplices \cite[Section~III.2]{GoerssJardine2009}. Weibel \cite[Section~8.2]{Weibel1994} and Lurie \cite[Section~2.5.5]{Kerodon} treat the same complexes. Hatcher proves the comparison with singular homology for complexes that are glued from simplices along faces \cite[Theorem~2.27]{Hatcher2002}.
 
 Eilenberg and Steenrod prove that the homology of a triangulated pair is determined by the axioms and the coefficient group \cite[Section~III.10]{EilenbergSteenrod1952}. Milnor extends this to infinite complexes with the additivity axiom. The uniqueness theorem for all pairs of CW complexes is reduced there to simplicial complexes by the realisation of the singular simplicial set \cite[pp.~339--341]{Milnor1962}.
 
 % formalisation-note
 
-In Mathlib, the chain complex and the homology of a simplicial set are treated in the folder \texttt{AlgebraicTopology/SimplicialSet/Homology} by Joël Riou, Andrew Yang, and Fabian Odermatt, with coefficients in an object of a category with coproducts. It contains the description in degree $0$, homotopy invariance, the comparison with the complex of the nondegenerate simplices, and the exact sequence of a pair. The comparison with the realisation and the uniqueness of homology theories are not formalised in Mathlib.
+In Mathlib, the chain complex and the homology of a simplicial set are treated in the folder \texttt{AlgebraicTopology/SimplicialSet/Homology} by Joël Riou, Andrew Yang, and Fabian Odermatt, with coefficients in an object of a preadditive category with coproducts. It contains the description in degree $0$, homotopy invariance, the comparison with the complex of the nondegenerate simplices, and the exact sequence of a pair. The comparison with the realisation and the uniqueness of homology theories are not formalised in Mathlib.

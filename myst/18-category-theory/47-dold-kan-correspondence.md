@@ -1,7 +1,7 @@
 (sec-dold-kan-correspondence)=
 # The Dold–Kan correspondence
 
-Simplicial objects of an abelian category and chain complexes in nonnegative degrees carry the same information. The normalised complex of a simplicial object determines the object, and every complex is the normalised complex of a simplicial object.
+Simplicial objects of an abelian category and chain complexes in nonnegative degrees carry the same information. The normalised complex of a simplicial object determines the object, and every complex is isomorphic to the normalised complex of a simplicial object.
 
 For example, let $B$ be an abelian group. The groups $A_n=B^n$ form a simplicial abelian group with the faces
 
@@ -73,7 +73,7 @@ Let $\mathcal A$ be an additive category in which every idempotent splits, that 
 1. Let $X$ be a simplicial object. The morphisms $\Gamma(N(X))_n\to X_n$ that are $\sigma^*\iota_m$ on the summand of $\sigma\colon[n]\twoheadrightarrow[m]$ form an isomorphism $\Gamma(N(X))\cong X$, and it is natural in $X$.
 1. Let $C$ be a chain complex. The inclusions of the summands of the identities give isomorphisms $C_n\cong N_n(\Gamma(C))$. They form an isomorphism $C\cong N(\Gamma(C))$, and it is natural in $C$.
 
-So $N$ and $\Gamma$ are quasi-inverse equivalences between the category of simplicial objects of $\mathcal A$ and the category of the chain complexes $(C_n)_{n\geq0}$ in $\mathcal A$. This applies to every abelian category $\mathcal A$, and then $N(X)$ is the normalised complex of {prf:ref}`def-normalised-chain-complex`.
+So $N$ and $\Gamma$ are quasi-inverse equivalences between the category of simplicial objects of $\mathcal A$ and the category of the chain complexes $(C_n)_{n\geq0}$ in $\mathcal A$. This applies to every abelian category $\mathcal A$, and then $N(X)$ is the normalised complex of {prf:ref}`def-normalised-chain-complex` if the morphisms $\iota_n$ are the inclusions of the images of the projectors.
 :::
 
 :::{prf:proof}
@@ -137,9 +137,9 @@ Let $n\geq1$, and let $w=s_na+s_{n-1}b$. Then $d_{n+1}w=a$, $d_nw=a+b$, $d_{n-1}
 :::{prf:corollary} Simplicial Eilenberg–Mac Lane objects
 :label: cor-simplicial-eilenberg-maclane
 
-Let $B$ be an abelian group and $n\geq0$. Let $K(B,n)=\Gamma(B[n])$, a simplicial abelian group.
+Let $B$ be an abelian group and $n\geq0$. Let $K(B,n)=\Gamma(B[n])$. This simplicial abelian group is called an *Eilenberg–Mac Lane object*.
 
-1. $K(B,n)$ is a Kan complex. We have $\pi_n(K(B,n),0)\cong B$. For $i\geq0$ with $i\neq n$ the set $\pi_i(K(B,n),0)$ has only one element.
+1. $K(B,n)$ is a Kan complex. There is a bijection $\pi_n(K(B,n),0)\cong B$, and it is an isomorphism of groups if $n\geq1$. For $i\geq0$ with $i\neq n$ the set $\pi_i(K(B,n),0)$ has only one element.
 1. Let $X$ be a simplicial set. For a simplicial map $f\colon X\to K(B,n)$ and $x\in X_n$ let $\varphi_f(x)\in B$ be the component of $f(x)$ in the summand of $\mathrm{id}_{[n]}$. The rule $f\mapsto\varphi_f$ is a bijection from the set of the simplicial maps $X\to K(B,n)$ onto the set of the functions $\varphi\colon X_n\to B$ that vanish on all degenerate simplices and satisfy
 
    $$
@@ -168,8 +168,9 @@ Goerss and Jardine (Section III.2 of {cite}`GoerssJardine2009`) and in the Stack
 019D of {cite}`StacksProject`).
 
 Goerss and Jardine attribute to Moore the theorem that simplicial groups are Kan complexes (Lemma
-I.3.4 of {cite}`GoerssJardine2009`). They prove the statement on surjective homomorphisms for
-simplicial abelian groups (Lemma III.2.10 of {cite}`GoerssJardine2009`), and they show that the
+I.3.4 of {cite}`GoerssJardine2009`). The statement on surjective homomorphisms is an exercise in
+Weibel's book (Exercise 8.2.5 of {cite}`Weibel1994`), and Goerss and Jardine prove it for
+simplicial abelian groups (Lemma III.2.10 of {cite}`GoerssJardine2009`). They also show that the
 homotopy classes of maps from $X$ to $K(B,n)$ form the cohomology group of $X$ in degree $n$
 (Theorem III.2.19 of {cite}`GoerssJardine2009`).
 

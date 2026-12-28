@@ -189,7 +189,7 @@ $$
 
 and let $D_n(X)$ be the sum of the images of the degeneracies $s_0,\dots,s_{n-1}\colon X_{n-1}\to X_n$.
 
-On $N_n(X)$ the differential of $K(X)$ is $d_0$. It maps $N_n(X)$ to $N_{n-1}(X)$, since $d_id_0=d_0d_{i+1}$ for all $i\geq1$. So the subobjects $N_n(X)$ form a subcomplex $N(X)$ of $K(X)$, the *normalised complex* or *Moore complex* of $X$. The differential maps $D_n(X)$ to $D_{n-1}(X)$. Indeed the equal morphisms $d_js_j$ and $d_{j+1}s_j$ occur in $\partial_ns_j$ with opposite signs, and each other term has the form $\pm s_ld_m$. So the subobjects $D_n(X)$ form a subcomplex $D(X)$ of $K(X)$, the *degenerate part* of $K(X)$. Both are functors of $X$.
+On $N_n(X)$ the differential of $K(X)$ is $d_0$. It maps $N_n(X)$ to $N_{n-1}(X)$, since $d_id_0=d_0d_{i+1}$ for all $i\geq1$. So the subobjects $N_n(X)$ form a subcomplex $N(X)$ of $K(X)$, the *normalised complex* or *Moore complex* of $X$. The name Moore complex is also used for $K(X)$. The differential maps $D_n(X)$ to $D_{n-1}(X)$. Indeed the equal morphisms $d_js_j$ and $d_{j+1}s_j$ occur in $\partial_ns_j$ with opposite signs, and each other term has the form $\pm s_ld_m$. So the subobjects $D_n(X)$ form a subcomplex $D(X)$ of $K(X)$, the *degenerate part* of $K(X)$. Both are functors of $X$.
 :::
 
 :::{prf:theorem} Normalisation theorem
@@ -199,7 +199,7 @@ Let $X$ be a simplicial object of an abelian category.
 
 1. We have $K(X)=N(X)\oplus D(X)$.
 1. The inclusion $N(X)\to K(X)$ and the projection $K(X)\to K(X)/D(X)$ are chain homotopy equivalences, $D(X)$ is contractible, and the composite $N(X)\to K(X)/D(X)$ is an isomorphism of complexes. The homotopy inverses and the chain homotopies can be chosen naturally in $X$. In particular the inclusion induces isomorphisms $H_n(N(X))\cong H_n(K(X))$ for all $n\geq0$.
-1. For $n\geq0$ let $N'_n(X)=\bigcap_{i=0}^{n-1}\ker(d_i\colon X_n\to X_{n-1})$. These subobjects form a subcomplex $N'(X)$ of $K(X)$ with the differentials $(-1)^nd_n$, and the composite $N'(X)\to K(X)\to K(X)/D(X)$ is an isomorphism of complexes. So $N'(X)$ and $N(X)$ are naturally isomorphic.
+1. For $n\geq0$ let $N'_n(X)=\bigcap_{i=0}^{n-1}\ker(d_i\colon X_n\to X_{n-1})$, so $N'_0(X)=X_0$. These subobjects form a subcomplex $N'(X)$ of $K(X)$ with the differentials $(-1)^nd_n$, and the composite $N'(X)\to K(X)\to K(X)/D(X)$ is an isomorphism of complexes. So $N'(X)$ and $N(X)$ are naturally isomorphic.
 
 :::
 
@@ -230,7 +230,7 @@ $$
 \coprod_{\sigma\colon[n]\twoheadrightarrow[m]}N_m\to X_n
 $$
 
-with the components $\sigma^*\iota_m$ is an isomorphism. Here $\sigma$ runs through all monotone surjections from $[n]$ onto the sets $[m]$ with $0\leq m\leq n$. If $X$ has a splitting, it is called *split*.
+with the components $\sigma^*\iota_m$ is an isomorphism. Here $\sigma$ runs through all monotone surjections from $[n]$ onto the sets $[m]$ with $0\leq m\leq n$. If $X$ has a splitting, it is called *split*. In a more restrictive definition the morphisms $\iota_m$ are monomorphisms.
 :::
 
 :::{prf:proposition} Examples of split simplicial objects
@@ -300,8 +300,8 @@ $(1-s_0d_1)\cdots(1-s_{n-1}d_n)$ (Satz 3.22 of {cite}`DoldPuppe1961`). The excha
 and the last face is treated in 3.24 of {cite}`DoldPuppe1961`. Weibel uses the kernels of the
 faces $d_i$ with $i<n$ and attributes the normalised complex to Moore (Section 8.3 of
 {cite}`Weibel1994`). Goerss and Jardine compare all these complexes for simplicial abelian groups
-(Section III.2 of {cite}`GoerssJardine2009`), and so does Lurie (Sections 2.5.5 and 2.5.6 of
-{cite}`Kerodon`).
+and for abelian categories (Section III.2 of {cite}`GoerssJardine2009`), and so does Lurie
+(Sections 2.5.5 and 2.5.6 of {cite}`Kerodon`).
 
 Gabriel and Zisman prove that homotopic maps of simplicial sets induce homotopic maps of chain
 complexes (Appendix II, Section 1.4 of {cite}`GabrielZisman1967`). Split simplicial objects are
