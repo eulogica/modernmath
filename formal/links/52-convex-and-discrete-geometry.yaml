@@ -203,3 +203,49 @@ prop:convex-on-interval:
       The two inequalities. That the point lies in the set is not a part of
       the declarations.
     checked: 2026-12-25
+
+def:convex-space:
+  - decl: [Convexity.StdSimplex, Convexity.StdSimplex.single, Convexity.StdSimplex.map, Convexity.StdSimplex.join, Convexity.ConvexSpace, Convexity.iConvexComb, Convexity.convexCombPair, Convexity.IsAffineMap, Convexity.IsConvexSet]
+    match: definition
+    note: >-
+      The first four are the set of the weights w, the element for a point x, the
+      push-forward along a map, and the map mu. ConvexSpace has the operation
+      sConvexComb, which is the map c, with the two conditions of the page. Then
+      follow the convex combinations of a family and of two points, affine maps, and
+      convex subsets. A strictly ordered semiring is a semiring with a partial order
+      and the property IsStrictOrderedRing, which includes 0 <= 1 and that the ring
+      is not zero.
+    checked: 2026-12-27
+
+prop:rules-for-convex-combinations:
+  - decl: [Convexity.StdSimplex.map_id, Convexity.StdSimplex.map_comp, Convexity.StdSimplex.map_single, Convexity.StdSimplex.map_sConvexComb, Convexity.StdSimplex.iConvexComb_single, Convexity.sConvexComb_sConvexComb, Convexity.StdSimplex.affineMapMk, Convexity.StdSimplex.affineMapMk_apply, Convexity.StdSimplex.affineMapMk_single, Convexity.StdSimplex.affineMap_ext, Convexity.IsAffineMap.map_iConvexComb, Convexity.IsAffineMap.id, Convexity.IsAffineMap.comp, Convexity.ConvexSpace.subtype, Convexity.isAffineMap_subtypeVal, Convexity.IsConvexSet.image, Convexity.IsConvexSet.preimage, Convexity.iConvexComb_assoc, Convexity.convexCombPair_one, Convexity.convexCombPair_zero, Convexity.convexCombPair_same, Convexity.convexCombPair_symm, Convexity.convexCombPair_convexCombPair_assoc_left, Convexity.convexCombPair_convexCombPair_assoc_right, Convexity.iConvexComb_comm, Convexity.IsConvexCombComm.instSelf, Convexity.isAffineMap_convexCombPair, Convexity.IsConvexSet.convexCombPair_mem, Convexity.IsConvexSet.of_convexCombPair_mem]
+    match: partial
+    note: >-
+      In the order of the items. (1): the functor laws, the naturality of the unit and
+      of mu, one unit law and the associative law of the monad (iConvexComb_single and
+      sConvexComb_sConvexComb for the convex space of the weights, where sConvexComb is
+      mu), and the affine map on the weights with given values at the vertices, with its
+      uniqueness. The other unit law is the field sConvexComb_single of the class
+      ConvexSpace, which is linked under def:convex-space. A monad and its algebras are
+      not stated. (2): affine maps preserve convex combinations of families, identities,
+      and compositions; the converse and the inverse maps are not in this list. (3)
+      without the uniqueness, and (4). (5): the hypothesis of the last equation is the
+      equivalent equation bs = ab't. (6): iConvexComb_comm with the instance for a
+      commutative semiring. (7): only the part on convex subsets, for a division
+      semiring with a linear order; the part on affine maps is not in this list.
+    checked: 2026-12-27
+
+prop:semimodules-and-affine-spaces-as-convex-spaces:
+  - decl: [Convexity.ConvexSpace.ofModule, Convexity.IsModuleConvexSpace, Convexity.IsModuleConvexSpace.of_module, Convexity.iConvexComb_eq_sum, Convexity.IsAffineMap.linearMap, Convexity.ConvexSpace.ofAddTorsor, AddTorsor.sConvexComb_eq_affineCombination, AddTorsor.iConvexComb_eq_affineCombination, AffineMap.isAffineMap, Convexity.convexCombPair_eq_sum]
+    match: partial
+    note: >-
+      The first five are (1) for a module over the whole semiring R; for a semimodule
+      over the elements a >= 0 one takes these as the semiring. The class
+      IsModuleConvexSpace says that c(w) is the sum of the elements w(x)x, and of_module
+      that this holds for the structure ofModule. The next three are the first statement
+      of (2), and AffineMap.isAffineMap is the first statement of (3). The last one is
+      the formula for two points in (4). The isomorphism in (2) and the converse in (3)
+      are not in this list; a comment in the file Defs.lean says that the converse in
+      (3) is still to be proved. For (4) see also the two theorems on two points under
+      Proposition prop:rules-for-convex-combinations.
+    checked: 2026-12-27
