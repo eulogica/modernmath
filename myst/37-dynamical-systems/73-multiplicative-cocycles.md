@@ -21,7 +21,8 @@ and further rules ({prf:ref}`prop-rules-for-multiplicative-cocycles`); generator
 ({prf:ref}`prop-generators-outside-null-sets`), generators whose values are invertible almost everywhere
 ({prf:ref}`cor-almost-everywhere-invertible-cocycles`), and the measurability of the cocycle
 ({prf:ref}`prop-strong-measurability-of-cocycles`); the norms of the exterior powers of a linear map
-({prf:ref}`prop-norms-of-exterior-powers`); the measurability of the growth of volumes ({prf:ref}`cor-measurability-of-volume-growth`); and
+({prf:ref}`prop-norms-of-exterior-powers`); the measurability of the growth of volumes ({prf:ref}`cor-measurability-of-volume-growth`), and
+the case of generators whose values are invertible almost everywhere ({prf:ref}`cor-volume-growth-of-cocycles-with-invertible-values`); and
 the cocycle of continued fractions ({prf:ref}`ex-continued-fraction-cocycle`).
 
 **Conventions.** On this page $T\colon X\to X$ is a map, $\mathbb{N}=\{0,1,2,\dots\}$, and $M$ is a monoid, written multiplicatively, with
@@ -151,8 +152,9 @@ $(A\circ T^n,A^{(n)})\colon X\to M\times M$, and by (2) and (6) for its composit
 The norm of a linear map is the greatest factor by which it stretches a vector. The norms of its exterior powers play the same part for
 areas and volumes, and the norm of the highest one is the absolute value of the determinant.
 
-In the rest of the page, $E$ is a real inner product space of finite dimension $d$, and $L(E)$ is the algebra of the linear maps $E\to E$
-with the operator norm ({prf:ref}`def-operator-norm`). For $0\leq k\leq d$ the exterior power $\Lambda^k(E)$ carries the inner product with
+In the rest of the page, $E$ is a real inner product space of finite dimension $d$, and $\operatorname{End}(E)$ is the algebra of the linear
+maps $E\to E$ with the operator norm ({prf:ref}`def-operator-norm`). For $0\leq k\leq d$ the exterior power $\Lambda^k(E)$ carries the inner
+product with
 
 $$
 \langle x_1\wedge\dots\wedge x_k,\;y_1\wedge\dots\wedge y_k\rangle=\det\big(\langle x_i,y_j\rangle\big)_{1\leq i,j\leq k}
@@ -161,20 +163,21 @@ $$
 ({prf:ref}`prop-bilinear-form-on-exterior-powers`(1), (2), and (5)). If $e_1,\dots,e_d$ is an orthonormal basis of $E$, then the elements
 $e_H=e_{i_1}\wedge\dots\wedge e_{i_k}$ for the sets $H=\{i_1<\dots<i_k\}\subseteq\{1,\dots,d\}$ form an orthonormal basis of $\Lambda^k(E)$,
 by part (3) of the same proposition and {prf:ref}`thm-exterior-power-basis`. The norm of $x_1\wedge\dots\wedge x_k$ is the volume of the
-parallelepiped that is spanned by $x_1,\dots,x_k$ (compare {prf:ref}`prop-volume-in-euclidean-vector-spaces`(3)). For $B\in L(E)$ let
-$\Lambda^k(B)\in L(\Lambda^k(E))$ be the map with $\Lambda^k(B)(x_1\wedge\dots\wedge x_k)=B(x_1)\wedge\dots\wedge B(x_k)$
-({prf:ref}`thm-exterior-algebra-universal-property`(2)). For $k=0$ it is the identity of $\Lambda^0(E)=\mathbb{R}$.
+parallelepiped that is spanned by $x_1,\dots,x_k$ (compare {prf:ref}`prop-volume-in-euclidean-vector-spaces`(3)). For
+$B\in\operatorname{End}(E)$ let $\Lambda^k(B)\in\operatorname{End}(\Lambda^k(E))$ be the map with
+$\Lambda^k(B)(x_1\wedge\dots\wedge x_k)=B(x_1)\wedge\dots\wedge B(x_k)$ ({prf:ref}`thm-exterior-algebra-universal-property`(2)). For $k=0$
+it is the identity of $\Lambda^0(E)=\mathbb{R}$.
 
 :::{prf:proposition} Norms of exterior powers
 :label: prop-norms-of-exterior-powers
 
-Let $B,C\in L(E)$, let $s_1\geq\dots\geq s_d\geq0$ be the singular values of $B$, and let $0\leq k\leq d$.
+Let $B,C\in\operatorname{End}(E)$, let $s_1\geq\dots\geq s_d\geq0$ be the singular values of $B$, and let $0\leq k\leq d$.
 
 1. We have $\|\Lambda^k(B)\|=s_1s_2\cdots s_k$. In particular $\|\Lambda^k(B)\|\leq\|B\|^k$, with equality for $k\leq1$, and
    $\|\Lambda^d(B)\|=|\det B|$.
 1. We have $\|\Lambda^k(BC)\|\leq\|\Lambda^k(B)\|\,\|\Lambda^k(C)\|$.
 1. We have $\Lambda^k(B)\neq0$ if and only if $k$ is at most the rank of $B$.
-1. The function $L(E)\to[0,\infty)$, $B\mapsto\|\Lambda^k(B)\|$, is continuous.
+1. The function $\operatorname{End}(E)\to[0,\infty)$, $B\mapsto\|\Lambda^k(B)\|$, is continuous.
 :::
 
 :::{prf:proof}
@@ -191,7 +194,7 @@ $1$.
 $s_k>0$, or $k=0$, and {prf:ref}`prop-singular-values`(2) applies. (4) In the bases above the entries of the matrix of $\Lambda^k(B)$ are
 the $k$-minors of the matrix of $B$ if $k\geq1$ ({prf:ref}`prop-minors-exterior-power`(1)). They are polynomials in the entries of $B$. All
 norms on a finite-dimensional space are equivalent ({prf:ref}`thm-finite-dimensional-norms`), and so the map $B\mapsto\Lambda^k(B)$ from
-$L(E)$ to $L(\Lambda^k(E))$ is continuous, for $k=0$ as a constant map. The norm is continuous as well.
+$\operatorname{End}(E)$ to $\operatorname{End}(\Lambda^k(E))$ is continuous, for $k=0$ as a constant map. The norm is continuous as well.
 :::
 
 By (1), $\|\Lambda^k(B)\|$ is the greatest factor by which $B$ multiplies the volume of a parallelepiped of dimension $k$, and it is
@@ -200,7 +203,7 @@ attained for the one that is spanned by $e_1,\dots,e_k$.
 :::{prf:proposition} Subadditivity of the growth of volumes
 :label: prop-subadditivity-of-volume-growth
 
-Let $A\colon X\to L(E)$, and let $0\leq k\leq d$. For all $m,n\in\mathbb{N}$ and $x\in X$ we have, in $[-\infty,\infty)$,
+Let $A\colon X\to\operatorname{End}(E)$, and let $0\leq k\leq d$. For all $m,n\in\mathbb{N}$ and $x\in X$ we have, in $[-\infty,\infty)$,
 
 $$
 \log\big\|\Lambda^k(A^{(m+n)}(x))\big\|\leq\log\big\|\Lambda^k(A^{(m)}(x))\big\|+\log\big\|\Lambda^k(A^{(n)}(T^m(x)))\big\| .
@@ -217,17 +220,41 @@ By {prf:ref}`prop-cocycle-identity` we have $A^{(m+n)}(x)=A^{(n)}(T^m(x))\,A^{(m
 :::{prf:corollary} Measurability of the growth of volumes
 :label: cor-measurability-of-volume-growth
 
-Let $T$ be nonsingular for the measure $\mu$, let $A\colon X\to L(E)$ be almost everywhere strongly measurable, and let $0\leq k\leq d$ and
-$n\in\mathbb{N}$. Then the function $x\mapsto\log\|\Lambda^k(A^{(n)}(x))\|$ with values in $[-\infty,\infty)$ is equal almost everywhere to
-a measurable function.
+Let $T$ be nonsingular for the measure $\mu$, let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable, and let
+$0\leq k\leq d$ and $n\in\mathbb{N}$. Then the function $x\mapsto\log\|\Lambda^k(A^{(n)}(x))\|$ with values in $[-\infty,\infty)$ is equal
+almost everywhere to a measurable function.
 :::
 
 :::{prf:proof}
-The multiplication of $L(E)$ is continuous. So $A^{(n)}$ is almost everywhere strongly measurable by
+The multiplication of $\operatorname{End}(E)$ is continuous. So $A^{(n)}$ is almost everywhere strongly measurable by
 {prf:ref}`prop-strong-measurability-of-cocycles`, and by {prf:ref}`prop-norms-of-exterior-powers`(4) and
 {prf:ref}`prop-rules-for-strongly-measurable-maps`(2) and (6) the function $x\mapsto\|\Lambda^k(A^{(n)}(x))\|$ is equal almost everywhere to
 a strongly measurable function, which is measurable by {prf:ref}`thm-strongly-measurable-separable-range`. The function
 $\log\colon[0,\infty)\to[-\infty,\infty)$ is measurable.
+:::
+
+If the values of the generator are invertible, then the value $-\infty$ occurs only on a null set.
+
+:::{prf:corollary} Growth of volumes for invertible values
+:label: cor-volume-growth-of-cocycles-with-invertible-values
+
+Let $T$ be nonsingular for the measure $\mu$, let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable, let $A(x)$
+be invertible for almost every $x\in X$, and let $0\leq k\leq d$. For $n\in\mathbb{N}$ and $x\in X$ let
+$u_n(x)=\log\|\Lambda^k(A^{(n)}(x))\|$.
+
+1. For every $n\in\mathbb{N}$ the number $u_n(x)$ is real for almost every $x\in X$, and $u_n$ is equal almost everywhere to a measurable
+   function $X\to\mathbb{R}$.
+1. For all $m,n\in\mathbb{N}$ almost every $x\in X$ satisfies $u_{m+n}(x)\leq u_m(x)+u_n(T^m(x))$ with real numbers on both sides.
+:::
+
+:::{prf:proof}
+(1) By {prf:ref}`cor-almost-everywhere-invertible-cocycles` the map $A^{(n)}(x)$ is invertible for almost every $x$. Then its rank is
+$d\geq k$, and so $\Lambda^k(A^{(n)}(x))\neq0$ by {prf:ref}`prop-norms-of-exterior-powers`(3). By
+{prf:ref}`cor-measurability-of-volume-growth` the function $u_n$ is equal almost everywhere to a measurable function with values in
+$[-\infty,\infty)$. This function has the value $-\infty$ only on a null set, where we can replace it by $0$.
+
+(2) The inequality is {prf:ref}`prop-subadditivity-of-volume-growth`. By (1) the left-hand side is real for almost every $x$, and then
+neither term on the right-hand side is $-\infty$.
 :::
 
 (sec-mean-growth-rates-of-cocycles)=
@@ -246,11 +273,11 @@ If $T$ preserves $\mu$, then the integrals of $\log\|A^{(n)}\|$ form a subadditi
 :::{prf:theorem} Mean growth rate of a linear cocycle
 :label: thm-mean-growth-rate-of-a-linear-cocycle
 
-Let $\mu$ be a probability measure, let $T$ preserve $\mu$, and let $A\colon X\to L(E)$ be almost everywhere strongly measurable with
-$\int\log^+\|A\|\,d\mu<\infty$. Then $\int\log^+\|A^{(n)}\|\,d\mu<\infty$ for every $n\geq1$, and the limit
+Let $\mu$ be a probability measure, let $T$ preserve $\mu$, and let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly
+measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then $\int\log^+\|A^{(n)}\|\,d\mu<\infty$ for every $n\geq1$, and the limit
 
 $$
-L(A)=\lim_{n\to\infty}\frac1n\int\log\|A^{(n)}\|\,d\mu=\inf_{n\geq1}\frac1n\int\log\|A^{(n)}\|\,d\mu
+L(A)=\lim_{n\to\infty}\frac1n\int\log\|A^{(n)}\|\,d\mu
 $$
 
 exists in $[-\infty,\infty)$.
@@ -267,17 +294,19 @@ satisfy the assumption of Fekete's lemma ({prf:ref}`lem-fekete`). Hence $e^{I_n/
 follows by taking logarithms.
 :::
 
+The proof shows that $L(A)$ is also the infimum of the numbers $\frac1n\int\log\|A^{(n)}\|\,d\mu$ with $n\geq1$.
+
 If $A$ has the constant value $a$ and $d\geq1$, then $L(A)=\lim\frac1n\log\|a^n\|$ is the logarithm of the greatest absolute value of a
-complex eigenvalue of $a$ (compare {prf:ref}`prop-spectral-radius`). The limit does not depend on the norm: for another norm on $L(E)$ the
-integrals change by a bounded amount.
+complex eigenvalue of $a$ (compare {prf:ref}`prop-spectral-radius`). The limit does not depend on the norm: for another norm on
+$\operatorname{End}(E)$ the integrals change by a bounded amount.
 
 If $T$ is ergodic, then the products cannot grow faster than at the mean rate, except at the points of a null set.
 
 :::{prf:theorem} Upper bound for the growth of a linear cocycle
 :label: thm-upper-bound-for-the-growth-of-a-cocycle
 
-Let $\mu$ be a probability measure, let $T$ be ergodic for $\mu$, and let $A\colon X\to L(E)$ be almost everywhere strongly measurable with
-$\int\log^+\|A\|\,d\mu<\infty$. Then
+Let $\mu$ be a probability measure, let $T$ be ergodic for $\mu$, and let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly
+measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
 
 $$
 \limsup_{n\to\infty}\frac1n\log\|A^{(n)}(x)\|\leq L(A)\qquad\text{for almost every }x\in X .
@@ -316,7 +345,7 @@ $$
 
 The exceptional sets for all $N$ and $R$ together form a null set. For $R\to\infty$ the integrals on the right converge to $\int u_N\,d\mu$,
 by {prf:ref}`thm-integral-monotone-convergence`(2) for the negative parts. So the upper limit is at most $\frac1N\int u_N\,d\mu$ for every
-$N\geq1$, and the infimum of these numbers is $L(A)$.
+$N\geq1$, and these numbers converge to $L(A)$ for $N\to\infty$.
 :::
 
 The theorem can fail for maps that are not ergodic. Let $T$ be the identity of a space with two points of measure $\frac12$, let
@@ -328,13 +357,13 @@ The same results hold for the volumes of every dimension, and for the highest di
 :::{prf:corollary} Growth rates of volumes
 :label: cor-growth-rates-of-volumes
 
-Let $\mu$ be a probability measure, let $T$ preserve $\mu$, let $A\colon X\to L(E)$ be almost everywhere strongly measurable with
-$\int\log^+\|A\|\,d\mu<\infty$, and let $0\leq k\leq d$.
+Let $\mu$ be a probability measure, let $T$ preserve $\mu$, let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable
+with $\int\log^+\|A\|\,d\mu<\infty$, and let $0\leq k\leq d$.
 
 1. The limit
 
    $$
-   L_k(A)=\lim_{n\to\infty}\frac1n\int\log\|\Lambda^k(A^{(n)})\|\,d\mu=\inf_{n\geq1}\frac1n\int\log\|\Lambda^k(A^{(n)})\|\,d\mu
+   L_k(A)=\lim_{n\to\infty}\frac1n\int\log\|\Lambda^k(A^{(n)})\|\,d\mu
    $$
 
    exists in $[-\infty,\infty)$. We have $L_0(A)=0$, and $L_k(A)\leq k\,L(A)$ if $k\geq1$.
@@ -343,10 +372,11 @@ $\int\log^+\|A\|\,d\mu<\infty$, and let $0\leq k\leq d$.
 :::
 
 :::{prf:proof}
-(1) and (2) The map $B\mapsto\Lambda^k(B)$ is a homomorphism of monoids from $L(E)$ to $L(\Lambda^k(E))$. So the maps
-$\Lambda^k(A^{(n)}(x))$ form the cocycle with the generator $\Lambda^k\circ A$ ({prf:ref}`prop-rules-for-multiplicative-cocycles`(3)). This
-homomorphism is continuous, as shown in the proof of {prf:ref}`prop-norms-of-exterior-powers`(4). So the generator is almost everywhere
-strongly measurable by {prf:ref}`prop-rules-for-strongly-measurable-maps`(2) and (6), and $\log^+\|\Lambda^k(A)\|\leq k\log^+\|A\|$ by
+(1) and (2) The map $B\mapsto\Lambda^k(B)$ is a homomorphism of monoids from $\operatorname{End}(E)$ to $\operatorname{End}(\Lambda^k(E))$.
+So the maps $\Lambda^k(A^{(n)}(x))$ form the cocycle with the generator $\Lambda^k\circ A$
+({prf:ref}`prop-rules-for-multiplicative-cocycles`(3)). This homomorphism is continuous, as shown in the proof of
+{prf:ref}`prop-norms-of-exterior-powers`(4). So the generator is almost everywhere strongly measurable by
+{prf:ref}`prop-rules-for-strongly-measurable-maps`(2) and (6), and $\log^+\|\Lambda^k(A)\|\leq k\log^+\|A\|$ by
 {prf:ref}`prop-norms-of-exterior-powers`(1). So {prf:ref}`thm-mean-growth-rate-of-a-linear-cocycle` and
 {prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` apply to $\Lambda^k\circ A$. The norm of $\Lambda^0(B)$ is $1$, and
 $\|\Lambda^k(A^{(n)})\|\leq\|A^{(n)}\|^k$.
@@ -440,5 +470,6 @@ volumes are in `VolumeGrowth.lean`. The norms of the exterior powers are in
 `TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean` (all by the Tau Ceti contributors), for the inner product on the exterior
 powers in `Mathlib/Analysis/InnerProductSpace/ExteriorPower.lean` (by Justus Springer). In the Lean code the logarithm of $0$ is $0$. With
 this value the subadditive inequality can fail for generators whose values are not invertible, and it is stated there for generators whose
-values are invertible almost everywhere. {prf:ref}`prop-subadditivity-of-volume-growth` holds for every generator, because $\log0=-\infty$
-on this page. {prf:ref}`prop-generators-outside-null-sets` and the results of [](#sec-mean-growth-rates-of-cocycles) have no links.
+values are invertible almost everywhere ({prf:ref}`cor-volume-growth-of-cocycles-with-invertible-values`).
+{prf:ref}`prop-subadditivity-of-volume-growth` holds for every generator, because $\log0=-\infty$ on this page.
+{prf:ref}`prop-generators-outside-null-sets` and the results of [](#sec-mean-growth-rates-of-cocycles) have no links.
