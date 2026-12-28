@@ -14,8 +14,9 @@ Anosov flows.
 This page contains, as its main results, the theorem that an Anosov flow on a compact manifold of dimension at least $2$ has stable and
 unstable vectors other than $0$ at every point, so that the dimension is at least $3$ if the manifold is not empty
 (Theorem~\ref{thm:stable-and-unstable-directions-of-anosov-flows}); and the theorem that the suspension of a smooth diffeomorphism of a
-compact manifold is an Anosov flow if and only if the diffeomorphism is an Anosov diffeomorphism, together with its version for hyperbolic
-sets (Theorem~\ref{thm:hyperbolic-sets-of-suspensions}).
+compact manifold is an Anosov flow if and only if the diffeomorphism is an Anosov diffeomorphism, together with the description of the
+hyperbolic sets of the suspension of any smooth diffeomorphism by those of the diffeomorphism
+(Theorem~\ref{thm:hyperbolic-sets-of-suspensions}).
 
 It also contains the definition of Anosov flows (Definition~\ref{def:anosov-flow}); the invariance of the notion under $C^1$ conjugacies,
 changes of the metric, and the reversal of time (Proposition~\ref{prop:operations-on-anosov-flows}), and under time changes
@@ -87,9 +88,9 @@ $E^s_x\neq0$ and $E^u_x\neq0$ for every $x\in M$. In particular the dimension of
 \end{theorem}
 
 \begin{proof}
-\uses{prop:operations-on-anosov-flows, thm:compact-manifold-embedding, def:immersion-embedding-manifolds, def:riemannian-manifold,
-  thm:riemannian-manifold-distance, prop:smooth-manifold-topology, prop:flows-of-connected-monoids, prop:connected-components,
-  cor:dimensions-of-the-splitting-of-a-flow, prop:locally-constant-connected, thm:bounded-projections-of-a-flow,
+\uses{prop:operations-on-anosov-flows, prop:derivatives-of-the-time-maps, thm:compact-manifold-embedding, def:immersion-embedding-manifolds,
+  def:riemannian-manifold, thm:riemannian-manifold-distance, prop:smooth-manifold-topology, prop:flows-of-connected-monoids,
+  prop:connected-components, cor:dimensions-of-the-splitting-of-a-flow, prop:locally-constant-connected, thm:bounded-projections-of-a-flow,
   lem:bounds-for-the-generator, prop:lower-bounds-for-hyperbolic-flows, def:hyperbolic-splitting-of-a-flow, cor:arzela-ascoli-sequences,
   prop:hyperbolic-sets-of-rescaled-flows, cor:hyperbolic-sets-of-flows-and-the-metric}
 Suppose that $E^u_x=0$ for some $x\in M$. Let $M_1$ be the connected component of $M$ that contains $x$. It is open and closed in $M$
@@ -113,7 +114,8 @@ $v=s+w$ with $s\in E^s_y$ and $w\in\mathbb{R}X(y)$, and $t\geq0$ we have
 \[
 |D\varphi_t(y)v|\leq C|s|+\tfrac ba|w|\leq B|v| .
 \]
-So $\varphi_t$ multiplies the lengths of curves in $M_1$ at most by $B$, and
+The map $\varphi_t$ is a $C^1$ diffeomorphism (Proposition~\ref{prop:derivatives-of-the-time-maps}(1)). So it multiplies the lengths of
+curves in $M_1$ at most by $B$, and
 \[
 d(\varphi_t(y),\varphi_t(z))\leq B\,d(y,z)\qquad(y,z\in M_1,\ t\geq0).
 \]
@@ -157,21 +159,21 @@ Anosov diffeomorphism. But on a manifold that is not empty the time maps are not
 this, and on manifolds of positive dimension the same is true of every $C^1$ flow.
 
 \begin{proposition}[Hyperbolic sets of time maps]\label{prop:hyperbolic-sets-of-time-maps}
-\uses{def:continuously-differentiable-flow, def:hyperbolic-set, def:flow-orbit}
+\uses{def:continuously-differentiable-flow, prop:derivatives-of-the-time-maps, def:hyperbolic-set, def:flow-orbit}
 Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with a continuous Riemannian metric, let $t\in\mathbb{R}$, and let $\Lambda$ be a
 hyperbolic set of the $C^1$ diffeomorphism $\varphi_t$. Then $\Lambda$ is a finite set of rest points of $\varphi$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:riemannian-metric-continuity, thm:extreme-values, cor:tangent-vectors-with-bounded-orbits,
+\uses{prop:time-maps, prop:riemannian-metric-continuity, thm:extreme-values, cor:tangent-vectors-with-bounded-orbits,
   prop:subsets-and-unions-of-hyperbolic-sets, thm:hyperbolic-periodic-orbits, def:hyperbolic-periodic-point, def:hyperbolic-linear-map,
   thm:inverse-function, prop:compact-sets, prop:generator-along-the-orbits, cor:rest-points-and-the-generator}
-Let $X$ be the generator of $\varphi$, and let $x\in\Lambda$. For $n\in\mathbb{Z}$ we have $(\varphi_t)^n=\varphi_{nt}$ and
-$D\varphi_{nt}(x)X(x)=X(\varphi_{nt}(x))$ (Proposition~\ref{prop:generator-along-the-orbits}(2)), and the points $\varphi_{nt}(x)$ belong to
-the compact set $\Lambda$. The function $y\mapsto\|X(y)\|$ is continuous (Propositions~\ref{prop:generator-along-the-orbits}(1)
-and~\ref{prop:riemannian-metric-continuity}(2)), and so it is bounded on $\Lambda$ (Theorem~\ref{thm:extreme-values}). By
-Corollary~\ref{cor:tangent-vectors-with-bounded-orbits} it follows that $X(x)=0$, and $x$ is a rest point of $\varphi$
-(Corollary~\ref{cor:rest-points-and-the-generator}).
+Let $X$ be the generator of $\varphi$, and let $x\in\Lambda$. For $n\in\mathbb{Z}$ we have $(\varphi_t)^n=\varphi_{nt}$
+(Proposition~\ref{prop:time-maps}(1) and~(3)) and $D\varphi_{nt}(x)X(x)=X(\varphi_{nt}(x))$
+(Proposition~\ref{prop:generator-along-the-orbits}(2)), and the points $\varphi_{nt}(x)$ belong to the compact set $\Lambda$. The function
+$y\mapsto\|X(y)\|$ is continuous (Propositions~\ref{prop:generator-along-the-orbits}(1) and~\ref{prop:riemannian-metric-continuity}(2)), and
+so it is bounded on $\Lambda$ (Theorem~\ref{thm:extreme-values}). By Corollary~\ref{cor:tangent-vectors-with-bounded-orbits} it follows that
+$X(x)=0$, and $x$ is a rest point of $\varphi$ (Corollary~\ref{cor:rest-points-and-the-generator}).
 
 Every point $p\in\Lambda$ is a fixed point of $\varphi_t$. The set $\{p\}$ is a hyperbolic set of $\varphi_t$
 (Proposition~\ref{prop:subsets-and-unions-of-hyperbolic-sets}(1)), and so $D\varphi_t(p)$ is a hyperbolic linear map
@@ -183,7 +185,7 @@ point of $\Lambda$. The compact set $\Lambda$ is therefore discrete, and it is f
 \end{proof}
 
 \begin{corollary}[Time maps of Anosov flows]\label{cor:time-maps-of-anosov-flows}
-\uses{def:anosov-flow, def:anosov-diffeomorphism}
+\uses{def:anosov-flow, def:anosov-diffeomorphism, prop:derivatives-of-the-time-maps}
 Let $\varphi$ be an Anosov flow on a nonempty compact smooth manifold $M$ with a continuous Riemannian metric. For every $t\in\mathbb{R}$
 the $C^1$ diffeomorphism $\varphi_t$ is not an Anosov diffeomorphism.
 \end{corollary}
@@ -205,62 +207,56 @@ the time $1$ is the diffeomorphism. The manifold is obtained from $N\times[0,1]$
 It is more convenient to describe it as a quotient of $N\times\mathbb{R}$.
 
 \begin{proposition}[Mapping torus of a diffeomorphism]\label{prop:mapping-torus-of-a-diffeomorphism}
-\uses{def:diffeomorphism-manifolds, prop:smooth-manifold-constructions}
-Let $N$ be a nonempty smooth manifold, and let $f\colon N\to N$ be a diffeomorphism. The diffeomorphisms $F^n(x,r)=(f^n(x),r-n)$ of
+\uses{def:diffeomorphism-manifolds, prop:smooth-manifold-constructions, def:quotient-space, def:smooth-manifold}
+Let $N$ be a smooth manifold, and let $f\colon N\to N$ be a diffeomorphism. The diffeomorphisms $F^n(x,r)=(f^n(x),r-n)$ of
 $N\times\mathbb{R}$, $n\in\mathbb{Z}$, form a group. Let $N_f$ be the space of its orbits, with the quotient topology, and let
-$\pi\colon N\times\mathbb{R}\to N_f$ be the projection.
+$\pi\colon N\times\mathbb{R}\to N_f$ be the projection. The space $N_f$ is called the \emph{mapping torus} of $f$.
 \begin{enumerate}
-\item There is exactly one structure of a smooth manifold on $N_f$ for which $\pi$ is a local diffeomorphism, and $\dim N_f=\dim N+1$.
+\item There is a structure of a smooth manifold of dimension $\dim N+1$ on $N_f$ for which $\pi$ is a local diffeomorphism.
 \item We have $N_f=\pi(N\times[0,1])$. In particular $N_f$ is compact if $N$ is compact.
 \end{enumerate}
-With this structure the manifold $N_f$ is called the \emph{mapping torus} of $f$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:smooth-partition-of-unity, lem:smooth-step-function, prop:riemannian-covering-metric, prop:local-isometry-properties,
-  prop:local-diffeomorphisms, prop:diffeomorphisms-charts, def:properly-discontinuous-action, def:local-isometry, def:riemannian-manifold,
-  prop:compact-sets}
-We write $\Gamma=\{F^n:n\in\mathbb{Z}\}$. We have $F^m\circ F^n=F^{m+n}$, and so $\Gamma$ is a group.
+\uses{def:quotient-space, prop:partial-homeomorphism-embeddings, def:smooth-atlas, def:smooth-manifold, prop:smooth-manifold-constructions,
+  def:diffeomorphism-manifolds, prop:compact-sets}
+We have $F^m\circ F^n=F^{m+n}$ for $m,n\in\mathbb{Z}$, and so the maps $F^n$ form a group.
 
-(1) \emph{An invariant metric.} There is a smooth Riemannian metric $h$ on $N$. Indeed let $(\chi_i)_{i\in I}$ be a partition of unity on
-$N$ that consists of smooth functions and is subordinate to the domains of charts $\vartheta_i$
-(Theorem~\ref{thm:smooth-partition-of-unity}). Then $h_x(v,w)=\sum_i\chi_i(x)\langle v_{\vartheta_i},w_{\vartheta_i}\rangle$ is one, where
-the sum is taken over the $i$ with $\chi_i(x)>0$. Let $\chi\colon\mathbb{R}\to[0,1]$ be a smooth function with $\chi(r)=1$ for $|r|\leq1$
-and $\chi(r)=0$ for $|r|\geq2$ (Lemma~\ref{lem:smooth-step-function}(2)). For $(x,r)\in N\times\mathbb{R}$ and $v,v'\in T_xN$,
-$\rho,\rho'\in\mathbb{R}$ let
-\[
-g_{(x,r)}\bigl((v,\rho),(v',\rho')\bigr)=\rho\rho'+\sum_{n\in\mathbb{Z}}\chi(r-n)\,h_{f^n(x)}\bigl(Df^n(x)v,Df^n(x)v'\bigr).
-\]
-On every bounded set of numbers $r$ only finitely many terms are not $0$, and for every $r$ there is an integer $n$ with $\chi(r-n)>0$. So
-$g$ is a smooth Riemannian metric on $N\times\mathbb{R}$. The derivative of $F$ at $(x,r)$ is $(v,\rho)\mapsto(Df(x)v,\rho)$, and
-\[
-\begin{aligned}
-\sum_{n\in\mathbb{Z}}\chi(r-1-n)\,&h_{f^{n+1}(x)}\bigl(Df^{n+1}(x)v,Df^{n+1}(x)v'\bigr)\\
-&=\sum_{n\in\mathbb{Z}}\chi(r-n)\,h_{f^n(x)}\bigl(Df^n(x)v,Df^n(x)v'\bigr).
-\end{aligned}
-\]
-So $F$ is a Riemannian isometry of $(N\times\mathbb{R},g)$, and $\Gamma$ is a group of isometries.
+(1) \emph{The topology.} Let $W\subseteq N\times\mathbb{R}$ be open. The inverse image of $\pi(W)$ under $\pi$ is the union of the sets
+$F^n(W)$ and hence open. So $\pi(W)$ is open, and $\pi$ is an open map. For $a\in\mathbb{R}$ let $W_a=N\times(a,a+1)$. Since $F^n$ changes
+the second coordinate by $-n$, the map $\pi$ is injective on $W_a$. So it maps $W_a$ homeomorphically onto an open set
+(Proposition~\ref{prop:partial-homeomorphism-embeddings}(2)). Two points of $N_f$ can be written as $\pi(x,r)$ and $\pi(x',r')$ with
+$|r-r'|\leq\frac12$. Then $r$ and $r'$ lie in an interval $(a,a+1)$, and both points belong to the open set $\pi(W_a)$, which is a Hausdorff
+space. So $N_f$ is a Hausdorff space. The images of the sets of a countable base of $N\times\mathbb{R}$ form a countable base of $N_f$,
+because $\pi$ is continuous, open, and surjective.
 
-\emph{The smooth structure.} The group $\Gamma$ acts freely, because $F^n$ changes the second coordinate by $-n$. If
-$K,L\subseteq N\times\mathbb{R}$ are compact, then there is $R$ with $|r|\leq R$ for all $(x,r)\in K\cup L$, and
-$F^n(K)\cap L\neq\varnothing$ implies that $|n|\leq2R$. So the action is properly discontinuous. By
-Proposition~\ref{prop:riemannian-covering-metric}(2) there are a structure of a smooth manifold and a Riemannian metric on $N_f$ for which
-$\pi$ is a local isometry, and hence a local diffeomorphism (Proposition~\ref{prop:local-isometry-properties}(1)). If $\pi$ is a local
-diffeomorphism for two smooth structures on $N_f$, then by Proposition~\ref{prop:local-diffeomorphisms}(4) the identity of $N_f$ is smooth
-from each of them to the other. So it is a diffeomorphism, and the two structures have the same charts
-(Proposition~\ref{prop:diffeomorphisms-charts}).
+\emph{The charts.} Let $\mathcal{C}$ be the set of the charts $\vartheta\colon U\to\vartheta(U)$ of $N\times\mathbb{R}$ with
+$U\subseteq W_a$ for some $a\in\mathbb{R}$. Their domains cover $N\times\mathbb{R}$. For $\vartheta\in\mathcal{C}$ the map
+$\hat\vartheta=\vartheta\circ(\pi|_U)^{-1}\colon\pi(U)\to\vartheta(U)$ is a chart of $N_f$. Let $\vartheta\colon U\to\vartheta(U)$ and
+$\eta\colon V\to\eta(V)$ belong to $\mathcal{C}$. If $p\in U$ and $\pi(p)\in\pi(V)$, then there is an integer $n$ with $F^n(p)\in V$, and on
+the open set $U\cap F^{-n}(V)$ the map $(\pi|_V)^{-1}\circ\pi$ agrees with $F^n$. So on the open set $\vartheta(U\cap F^{-n}(V))$ the
+transition map from $\hat\vartheta$ to $\hat\eta$ is $\eta\circ F^n\circ\vartheta^{-1}$, which is smooth. Hence the charts $\hat\vartheta$
+with $\vartheta\in\mathcal{C}$ form a smooth atlas of $N_f$ of dimension $\dim N+1$. For the smooth structure defined by this atlas the maps
+$\pi|_U\colon U\to\pi(U)$ are diffeomorphisms, because their coordinate expressions in the charts $\vartheta$ and $\hat\vartheta$ are
+identities. So $\pi$ is a local diffeomorphism.
 
 (2) For $(x,r)\in N\times\mathbb{R}$ let $n$ be the integer with $n\leq r<n+1$. Then $\pi(x,r)=\pi(f^n(x),r-n)$, and so
 $N_f=\pi(N\times[0,1])$. If $N$ is compact, so is this set (Proposition~\ref{prop:compact-sets}(3)).
 \end{proof}
+
+There is only one structure of a smooth manifold of dimension $\dim N+1$ on $N_f$ for which $\pi$ is a local diffeomorphism. Indeed, for two
+such structures the identity of $N_f$ is smooth from each of them to the other, because its composite with $\pi$ is smooth
+(Proposition~\ref{prop:local-diffeomorphisms}(4)). So it is a diffeomorphism, and the two structures have the same charts
+(Proposition~\ref{prop:diffeomorphisms-charts}(2)). In what follows the mapping torus is the smooth manifold with this structure.
 
 The translations of the second coordinate of $N\times\mathbb{R}$ give a flow on the mapping torus.
 
 \begin{proposition}[Suspension of a diffeomorphism]\label{prop:suspension-of-a-diffeomorphism}
 \uses{prop:mapping-torus-of-a-diffeomorphism, def:diffeomorphism-manifolds, def:continuously-differentiable-flow, def:flow-orbit,
   thm:complete-fields-and-smooth-flows}
-Let $f\colon N\to N$ be a diffeomorphism of a nonempty smooth manifold, and let $\pi\colon N\times\mathbb{R}\to N_f$ be the projection onto
-its mapping torus. There is exactly one flow $\varphi$ on $N_f$ with
+Let $f\colon N\to N$ be a diffeomorphism of a smooth manifold, and let $\pi\colon N\times\mathbb{R}\to N_f$ be the projection onto its
+mapping torus, which has the smooth structure in Proposition~\ref{prop:mapping-torus-of-a-diffeomorphism}(1). There is exactly one flow
+$\varphi$ on $N_f$ with
 \[
 \varphi_t(\pi(x,r))=\pi(x,r+t)\qquad(x\in N,\ r,t\in\mathbb{R}).
 \]
@@ -270,35 +266,47 @@ $\varphi_1(\pi(x,r))=\pi(f(x),r)$ for all $x\in N$ and $r\in\mathbb{R}$. It is c
 
 \begin{proof}
 \uses{prop:mapping-torus-of-a-diffeomorphism, prop:local-diffeomorphisms, cor:rest-points-and-the-generator}
-Let $F(x,r)=(f(x),r-1)$. The translations $(x,r)\mapsto(x,r+t)$ commute with $F$. So the maps $\varphi_t$ are well defined, and $\varphi_0$
-is the identity and $\varphi_{s+t}=\varphi_s\circ\varphi_t$. The composite of $(t,z)\mapsto\varphi_t(z)$ and the surjective local
-diffeomorphism $(t,(x,r))\mapsto(t,\pi(x,r))$ is the smooth map $(t,(x,r))\mapsto\pi(x,r+t)$. So $(t,z)\mapsto\varphi_t(z)$ is smooth
+Let $F(x,r)=(f(x),r-1)$. The translations $(x,r)\mapsto(x,r+t)$ commute with $F$. So the maps $\varphi_t$ are well defined, and since $\pi$
+is surjective, they are the only maps with this equation. We see that $\varphi_0$ is the identity and that
+$\varphi_{s+t}=\varphi_s\circ\varphi_t$. The composite of $(t,z)\mapsto\varphi_t(z)$ and the surjective local diffeomorphism
+$(t,(x,r))\mapsto(t,\pi(x,r))$ is the smooth map $(t,(x,r))\mapsto\pi(x,r+t)$. So $(t,z)\mapsto\varphi_t(z)$ is smooth
 (Proposition~\ref{prop:local-diffeomorphisms}(4)). The velocity of $t\mapsto\pi(x,r+t)$ at $t=0$ is $D\pi(x,r)(0,1)$. It is not $0$, because
 $D\pi(x,r)$ is bijective ($\pi$ is a local diffeomorphism by Proposition~\ref{prop:mapping-torus-of-a-diffeomorphism}(1)), and so there are
 no rest points (Corollary~\ref{cor:rest-points-and-the-generator}). Finally $\varphi_1(\pi(x,r))=\pi(x,r+1)=\pi(F(x,r+1))=\pi(f(x),r)$.
 \end{proof}
 
+If $(x,r)$ is identified with $(f(x),r+1)$ instead of $(f(x),r-1)$, the result is the mapping torus of $f^{-1}$, because the maps
+$(x,r)\mapsto(f(x),r+1)$ and $(x,r)\mapsto(f^{-1}(x),r-1)$ are inverse to each other. The translations then give the suspension of $f^{-1}$.
+
 The invariant sets of the suspension correspond to those of the diffeomorphism.
 
 \begin{proposition}[Invariant sets of a suspension]\label{prop:invariant-sets-of-a-suspension}
 \uses{prop:suspension-of-a-diffeomorphism, prop:mapping-torus-of-a-diffeomorphism, def:flow-invariant-set}
-Let $f\colon N\to N$ be a diffeomorphism of a nonempty smooth manifold, let $\varphi$ be its suspension, and let
-$\pi\colon N\times\mathbb{R}\to N_f$ be the projection onto its mapping torus. The invariant sets of $\varphi$ are the sets
-$\pi(\Lambda\times\mathbb{R})$ for the sets $\Lambda\subseteq N$ with $f(\Lambda)=\Lambda$. If $\Lambda$ is compact, then so is
-$\pi(\Lambda\times\mathbb{R})$, and if $\pi(\Lambda\times\mathbb{R})$ is closed, then so is $\Lambda$.
+Let $f\colon N\to N$ be a diffeomorphism of a smooth manifold, let $\varphi$ be its suspension, and let $\pi\colon N\times\mathbb{R}\to N_f$
+be the projection onto its mapping torus. The invariant sets of $\varphi$ are the sets $\pi(\Lambda\times\mathbb{R})$ for the sets
+$\Lambda\subseteq N$ with $f(\Lambda)=\Lambda$. The set $\pi(\Lambda\times\mathbb{R})$ is compact if and only if $\Lambda$ is compact, and
+it is closed if and only if $\Lambda$ is closed.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:suspension-of-a-diffeomorphism, prop:mapping-torus-of-a-diffeomorphism, prop:compact-sets, prop:flow-invariant-sets}
+\uses{prop:suspension-of-a-diffeomorphism, prop:mapping-torus-of-a-diffeomorphism, prop:local-diffeomorphisms, prop:compact-sets,
+  prop:flow-invariant-sets, def:open-closed-embedding}
 Let $F(x,r)=(f(x),r-1)$, so that $\pi\circ F=\pi$ (Proposition~\ref{prop:mapping-torus-of-a-diffeomorphism}). Let $f(\Lambda)=\Lambda$. The
 set $\Lambda\times\mathbb{R}$ is mapped onto itself by $F$ and by all translations. So $\pi(\Lambda\times\mathbb{R})$ is invariant, and a
 point $\pi(x,r)$ belongs to it if and only if $x\in\Lambda$. We have $\pi(x,r)=\pi(f^n(x),r-n)$ for $n\in\mathbb{Z}$, and $f^n(x)\in\Lambda$
 for $x\in\Lambda$. So the set $\pi(\Lambda\times\mathbb{R})$ is equal to $\pi(\Lambda\times[0,1])$, which is compact if $\Lambda$ is
-(Proposition~\ref{prop:compact-sets}(3)). Conversely, let $B\subseteq N_f$ be invariant, and let $\Lambda=\{x\in N:\pi(x,0)\in B\}$. Since
-$\varphi_1(\pi(x,0))=\pi(f(x),0)$, we have $x\in\Lambda$ if and only if $f(x)\in\Lambda$ (Proposition~\ref{prop:flow-invariant-sets}(2)). So
-$f(\Lambda)=\Lambda$. Since $\pi(x,r)=\varphi_r(\pi(x,0))$, we have $\pi(x,r)\in B$ if and only if $x\in\Lambda$. Hence
-$B=\pi(\Lambda\times\mathbb{R})$. In both cases $\Lambda$ is the inverse image of the invariant set under the continuous map
-$x\mapsto\pi(x,0)$. So $\Lambda$ is closed if this set is closed.
+(Proposition~\ref{prop:compact-sets}(3)). If $\Lambda$ is closed, then the complement $\pi((N\setminus\Lambda)\times\mathbb{R})$ of
+$\pi(\Lambda\times\mathbb{R})$ is open, because $\pi$ is an open map (Proposition~\ref{prop:local-diffeomorphisms}(1)). Conversely, let
+$B\subseteq N_f$ be invariant, and let $\Lambda=\{x\in N:\pi(x,0)\in B\}$. Since $\varphi_1(\pi(x,0))=\pi(f(x),0)$, we have $x\in\Lambda$ if
+and only if $f(x)\in\Lambda$ (Proposition~\ref{prop:flow-invariant-sets}(2)). So $f(\Lambda)=\Lambda$. Since $\pi(x,r)=\varphi_r(\pi(x,0))$,
+we have $\pi(x,r)\in B$ if and only if $x\in\Lambda$. Hence $B=\pi(\Lambda\times\mathbb{R})$.
+
+It remains to pass from $\pi(\Lambda\times\mathbb{R})$ to $\Lambda$. The map $j\colon N\to N_f$, $x\mapsto\pi(x,0)$, is a closed embedding.
+Indeed $\pi$ is injective on $N\times(-\frac12,\frac12)$, because $F^n$ changes the second coordinate by $-n$. So it maps this set
+homeomorphically onto an open set (Proposition~\ref{prop:local-diffeomorphisms}(1) and~(2)), and $j$ is an embedding. Since $F$ maps
+$N\times\mathbb{Z}$ onto itself, the image $j(N)=\pi(N\times\mathbb{Z})$ has the complement $\pi(N\times(\mathbb{R}\setminus\mathbb{Z}))$,
+which is open. We have $\Lambda=j^{-1}(\pi(\Lambda\times\mathbb{R}))$. So $\Lambda$ is closed if $\pi(\Lambda\times\mathbb{R})$ is closed,
+and compact if $\pi(\Lambda\times\mathbb{R})$ is compact (Proposition~\ref{prop:compact-sets}(5)).
 \end{proof}
 
 The set $\pi(N\times\{0\})$ meets every orbit of the suspension, and a point $\pi(x,0)$ returns to this set for the first time at the time
@@ -308,11 +316,12 @@ relates the hyperbolic sets of $f$ and of its suspension.
 \begin{theorem}[Hyperbolic sets of suspensions]\label{thm:hyperbolic-sets-of-suspensions}
 \uses{prop:suspension-of-a-diffeomorphism, def:hyperbolic-set, def:hyperbolic-set-of-a-flow, def:anosov-diffeomorphism, def:anosov-flow,
   prop:mapping-torus-of-a-diffeomorphism}
-Let $N$ be a nonempty smooth manifold, let $f\colon N\to N$ be a diffeomorphism, and let $\varphi$ be its suspension on $N_f$, where $N$ and
-$N_f$ have continuous Riemannian metrics. Let $\Lambda\subseteq N$ be a compact set with $f(\Lambda)=\Lambda$. The set
+Let $N$ be a smooth manifold, let $f\colon N\to N$ be a diffeomorphism, and let $\varphi$ be its suspension on $N_f$, where $N$ and $N_f$
+have continuous Riemannian metrics. Let $\Lambda\subseteq N$ be a compact set with $f(\Lambda)=\Lambda$. The set
 $\pi(\Lambda\times\mathbb{R})$ is a hyperbolic set of $\varphi$ if and only if $\Lambda$ is a hyperbolic set of $f$. In this case the stable
 and the unstable subspace of $\varphi$ at the point $\pi(x,r)$ with $x\in\Lambda$ and $r\in\mathbb{R}$ are $D\pi(x,r)(E^s_x\times\{0\})$ and
-$D\pi(x,r)(E^u_x\times\{0\})$, where $E^s_x$ and $E^u_x$ are those of $f$ at $x$.
+$D\pi(x,r)(E^u_x\times\{0\})$, where $E^s_x$ and $E^u_x$ are those of $f$ at $x$. So the hyperbolic sets of $\varphi$ are the sets
+$\pi(\Lambda\times\mathbb{R})$ for the hyperbolic sets $\Lambda$ of $f$.
 
 In particular, if $N$ is compact, then $\varphi$ is an Anosov flow if and only if $f$ is an Anosov diffeomorphism.
 \end{theorem}
@@ -385,7 +394,10 @@ $E^u_x$. For $n\geq0$ and $v\in E^s_x$
 \]
 and in the same way $\|Df^{-n}(x)v\|\leq A^2Ce^{-\kappa n}\|v\|$ for $v\in E^u_x$. So $\Lambda$ is a hyperbolic set of $f$.
 
-If $N$ is compact, then the last claim is the case $\Lambda=N$, because $\pi(N\times\mathbb{R})=N_f$.
+A hyperbolic set of $\varphi$ is compact and invariant. So by Proposition~\ref{prop:invariant-sets-of-a-suspension} it is the set
+$\pi(\Lambda\times\mathbb{R})$ for a compact set $\Lambda\subseteq N$ with $f(\Lambda)=\Lambda$, and $\Lambda$ is a hyperbolic set of $f$ by
+what we have shown. This gives the description of all hyperbolic sets of $\varphi$. If $N$ is compact, then the last claim is the case
+$\Lambda=N$, because $\pi(N\times\mathbb{R})=N_f$.
 \end{proof}
 
 \begin{corollary}[Suspensions of toral automorphisms]\label{cor:suspensions-of-toral-automorphisms}
@@ -411,8 +423,8 @@ and~\ref{thm:hyperbolic-toral-automorphisms-are-anosov}.
 
 \begin{example}[The cat map, translations of tori, and a circle map]\label{ex:anosov-flows}
 \uses{def:anosov-flow, cor:suspensions-of-toral-automorphisms, prop:suspension-of-a-diffeomorphism, thm:hyperbolic-sets-of-suspensions,
-  def:cat-map, cor:time-changes-of-anosov-flows, prop:riemannian-covering-metric, thm:stable-and-unstable-directions-of-anosov-flows,
-  ex:hyperbolic-sets-of-flows, ex:hyperbolic-sets, prop:invariant-sets-of-a-suspension}
+  def:cat-map, cor:time-changes-of-anosov-flows, prop:mapping-torus-of-a-diffeomorphism, def:local-isometry,
+  thm:stable-and-unstable-directions-of-anosov-flows, ex:hyperbolic-sets-of-flows, ex:hyperbolic-sets, prop:invariant-sets-of-a-suspension}
 \begin{enumerate}
 \item Let $A$ be the matrix with the rows $(2,1)$ and $(1,1)$, let $\lambda=\frac{3-\sqrt5}2$, and let $e_-=(1-\sqrt5,2)$ and
   $e_+=(1+\sqrt5,2)$. Then $Ae_-=\lambda e_-$ and $Ae_+=\lambda^{-1}e_+$. The suspension $\varphi$ of the cat map $T_A$ is an Anosov flow on
@@ -424,12 +436,13 @@ and~\ref{thm:hyperbolic-toral-automorphisms-are-anosov}.
   \]
   These are the norms of a smooth Riemannian metric. The map $F(x,r)=(T_A(x),r-1)$ preserves it, because its derivative replaces $\alpha$ by
   $\lambda\alpha$ and $\beta$ by $\lambda^{-1}\beta$, and $\lambda^{2(r-1)}(\lambda\alpha)^2=\lambda^{2r}\alpha^2$ and
-  $\lambda^{-2(r-1)}(\lambda^{-1}\beta)^2=\lambda^{-2r}\beta^2$. So there is a Riemannian metric on $M$ for which the projection
-  $\pi\colon\mathbb{T}^2\times\mathbb{R}\to M$ is a local isometry (Proposition~\ref{prop:riemannian-covering-metric}(2)). The derivative of
-  $\varphi_t$ carries the image of $(\alpha e_-+\beta e_+,\rho)$ at $\pi(x,r)$ to the image of the same vector at $\pi(x,r+t)$. So it
-  multiplies the norms of the stable vectors, those with $\beta=\rho=0$, by $\lambda^t$, and the norms of the unstable vectors, those with
-  $\alpha=\rho=0$, by $\lambda^{-t}$. By Corollary~\ref{cor:time-changes-of-anosov-flows} all time changes of $\varphi$ by positive
-  functions of class $C^1$ are Anosov flows as well.
+  $\lambda^{-2(r-1)}(\lambda^{-1}\beta)^2=\lambda^{-2r}\beta^2$. So there is a smooth Riemannian metric on $M$ for which the projection
+  $\pi\colon\mathbb{T}^2\times\mathbb{R}\to M$ is a local isometry: the local diffeomorphism $\pi$ carries the inner products to $M$, and
+  since $\pi=\pi\circ F^n$ for $n\in\mathbb{Z}$, the result does not depend on the choice of the point in $\mathbb{T}^2\times\mathbb{R}$.
+  The derivative of $\varphi_t$ carries the image of $(\alpha e_-+\beta e_+,\rho)$ at $\pi(x,r)$ to the image of the same vector at
+  $\pi(x,r+t)$. So it multiplies the norms of the stable vectors, those with $\beta=\rho=0$, by $\lambda^t$, and the norms of the unstable
+  vectors, those with $\alpha=\rho=0$, by $\lambda^{-t}$. By Corollary~\ref{cor:time-changes-of-anosov-flows} all time changes of $\varphi$
+  by positive functions of class $C^1$ are Anosov flows as well.
 \item Let $d\geq2$ and $\omega\in\mathbb{R}^d$. The flow $\varphi_t(x)=x+t\omega$ on the torus $\mathbb{R}^d/\mathbb{Z}^d$ is not an Anosov
   flow, because its only hyperbolic set is the empty set (Example~\ref{ex:hyperbolic-sets-of-flows}(2)). The same holds for the suspension
   of the identity of $\mathbb{T}^{d-1}$, by Corollary~\ref{cor:suspensions-of-toral-automorphisms}.
@@ -465,11 +478,14 @@ A paper of Smale of 1963 on stable manifolds constructs from a diffeomorphism of
 manifold and the real line, and it shows that every flow with a cross-section is of this kind up to a diffeomorphism that carries orbits to
 orbits \cite[Section~2, pp.~99--100]{Smale1963}. Smale's survey of 1967 calls this flow the suspension of the diffeomorphism
 \cite[Section~II.1, p.~797]{Smale1967}, and it states without a proof that the suspension of an Anosov diffeomorphism of a compact manifold
-is an Anosov flow \cite[Proposition~3.1, p.~800]{Smale1967}. The book of Arnold and Avez treats the suspension of the cat map in detail,
-with the metric of Example~\ref{ex:anosov-flows}(1), under the name of Smale, and it remarks that the construction applies to every Anosov
-diffeomorphism \cite[Example~13.5, pp.~56--59, and Remark~13.10, p.~59]{ArnoldAvez1968}. In the other direction, a survey by Pesin says,
-with a reference to Anosov, that a homeomorphism of a compact space is an Anosov diffeomorphism of a compact manifold if a topologically
-transitive Anosov flow can be represented as a special flow over it \cite[p.~119]{Pesin1989}. The suspensions are the special flows for the
+is an Anosov flow \cite[Proposition~3.1, p.~800]{Smale1967}. Both papers identify $(x,r)$ with $(f(x),r+1)$. In the convention of this page
+the flow is then the suspension of $f^{-1}$, which is an Anosov diffeomorphism if and only if $f$ is one
+(Proposition~\ref{prop:hyperbolic-sets-of-inverses-and-powers}(1)). The book of Arnold and Avez treats the suspension of the cat map in
+detail, with the metric of Example~\ref{ex:anosov-flows}(1), under the name of Smale, and it remarks that the construction applies to every
+Anosov diffeomorphism \cite[Example~13.5, pp.~56--59, and Remark~13.10, p.~59]{ArnoldAvez1968}. In the other direction, a survey by Pesin
+says, with a reference to Anosov, that a homeomorphism of a compact space is an Anosov diffeomorphism of a compact manifold if a
+topologically transitive Anosov flow can be represented as a special flow over it, that is, as a suspension in which the time until the
+return is given by a positive function instead of the constant $1$ \cite[p.~119]{Pesin1989}. The suspensions are the special flows for the
 constant function $1$. The time changes of Anosov flows are discussed in the History of Page~\ref{sec:hyperbolic-sets-of-flows}.
 
 The time maps $\varphi_t$ with $t\neq0$ of an Anosov flow belong to a larger class of diffeomorphisms, the partially hyperbolic ones, for

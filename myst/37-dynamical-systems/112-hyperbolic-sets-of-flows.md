@@ -114,7 +114,8 @@ is the tangent map of $\Phi$ ({prf:ref}`lem-continuity-of-the-tangent-map`). By 
 the map $x\mapsto(x,X(x))$.
 
 (2) We have $\varphi_{t+s}(x)=\varphi_s(\varphi_t(x))=\varphi_t(\varphi_s(x))$ for $s\in\mathbb{R}$. As functions of $s$ these are three
-expressions for one curve. Its velocity at $s=0$ is $X(\varphi_t(x))$ by the second expression and $D\varphi_t(x)X(x)$ by the third.
+expressions for one curve. Its velocity at $s=0$ is the velocity of $s\mapsto\varphi_s(x)$ at $s=t$ by the first expression,
+$X(\varphi_t(x))$ by the second, and $D\varphi_t(x)X(x)$ by the third.
 :::
 
 :::{prf:corollary} Rest points
@@ -272,7 +273,7 @@ for $\varphi$ at the times $-t$ and $ct$. In (1) the two inequalities of conditi
 :::
 
 Time changes by a function that is not constant are the subject of {prf:ref}`thm-hyperbolic-sets-and-time-changes`. They can change the
-stable and the unstable subspaces.
+stable and the unstable subspaces ({prf:ref}`ex-hyperbolic-sets-of-flows`(1)).
 
 (sec-hf-growth)=
 ## Growth of tangent vectors and uniqueness
@@ -341,7 +342,11 @@ $\|D\varphi_t(x)v\|\to0$ as $t\to\infty$. The unstable subspaces are described i
 {prf:ref}`thm-stable-and-unstable-vectors-of-a-flow`(3).
 :::
 
-So we may speak of the stable and the unstable subspaces of a hyperbolic set of a flow.
+So we may speak of the stable and the unstable subspaces of a hyperbolic set of a flow. Unlike for diffeomorphisms
+({prf:ref}`cor-uniqueness-of-the-hyperbolic-splitting`), the splitting over an invariant set that is not compact need not be unique, even if
+the set contains no rest point. For the flow $\varphi_t(z)=e^{-t}z$ on $\mathbb{R}^2\setminus\{0\}$ with the usual metric and the ray
+$\Lambda=\{(x,0):x>0\}$, every line $\ell\neq\mathbb{R}(1,0)$ through $0$ gives the hyperbolic splitting $E^s_z=\ell$, $E^u_z=0$ over
+$\Lambda$, with the constant $1$ and the rate $1$.
 
 :::{prf:corollary} Tangent vectors with bounded orbits
 :label: cor-bounded-tangent-orbits-of-a-flow
@@ -375,7 +380,7 @@ the dimension of $M$ is $1$, and this proves (2).
 :::
 
 The proof uses the hypothesis only to see that no tangent vector other than $0$ is contracted. So $T_xM=\mathbb{R}X(x)$ holds at every point
-$x$ of a hyperbolic set for which $\|D\varphi_t(x)v\|$ tends to $0$ neither as $t\to\infty$ nor as $t\to-\infty$ for any $v\neq0$ in $T_xM$.
+$x$ of a hyperbolic set at which no vector $v\neq0$ in $T_xM$ satisfies $\|D\varphi_t(x)v\|\to0$ as $t\to\infty$ or as $t\to-\infty$.
 
 By {prf:ref}`cor-points-without-contraction`(2) a flow of isometries on a manifold of dimension at least $2$ has no hyperbolic set other
 than the empty set (see {prf:ref}`ex-hyperbolic-sets-of-flows`(2)).
@@ -471,16 +476,21 @@ if the two metrics are exchanged.
 ## Closed orbits
 
 Let $\varphi$ be a $C^1$ flow with the generator $X$, let $p$ be a point that is not a rest point, and let $\varphi_T(p)=p$ for some $T>0$.
-The number $T$ is a *period* of $p$. The orbit of $p$ is the compact set $\{\varphi_t(p):0\leq t\leq T\}$, and it is called a *periodic
-orbit* or a *closed orbit*. The derivative of $\varphi_T$ maps the tangent space at $p$ to itself and fixes the velocity $X(p)$. So $1$ is
-always one of its eigenvalues, and the condition for hyperbolicity concerns the others.
+The number $T$ is a period of $p$. The orbit of $p$ is the compact set $\{\varphi_t(p):0\leq t\leq T\}$, and it is called a periodic orbit
+or a closed orbit. Periodic orbits and their periods are the subject of [](#sec-periodic-orbits-of-flows), where a closed orbit is a
+periodic orbit together with one of its positive periods ({prf:ref}`def-closed-orbit-of-a-flow`). Here it is the orbit alone, because by
+{prf:ref}`thm-hyperbolic-closed-orbits` the choice of the period does not matter for the question whether the orbit is a hyperbolic set.
+
+The derivative of $\varphi_T$ maps the tangent space at $p$ to itself and fixes the velocity $X(p)$. So $1$ is always one of its
+eigenvalues. The orbit is a hyperbolic set if this eigenvalue is simple and no other complex eigenvalue has absolute value $1$, and only
+then.
 
 :::{prf:lemma} The derivative at a periodic point
 :label: lem-derivative-at-a-periodic-point-of-a-flow
 
-Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with the generator $X$, let $p\in M$ be a point that is not a rest point, and let
-$T\in\mathbb{R}$ be a number with $\varphi_T(p)=p$. Let $V=T_pM$ and $L=D\varphi_T(p)\colon V\to V$. Then $LX(p)=X(p)$, and the
-characteristic polynomials in $\mathbb{R}[t]$ satisfy
+Let $\varphi$ be a $C^1$ flow on a smooth manifold $M$ with the generator $X$, let $p\in M$ be a point with $X(p)\neq0$, that is, a point
+that is not a rest point ({prf:ref}`cor-rest-points-and-the-generator`), and let $T\in\mathbb{R}$ be a number with $\varphi_T(p)=p$. Let
+$V=T_pM$ and $L=D\varphi_T(p)\colon V\to V$. Then $LX(p)=X(p)$, and the characteristic polynomials in $\mathbb{R}[t]$ satisfy
 
 $$
 \chi_L=(t-1)\,\chi_{\bar L}
@@ -490,10 +500,9 @@ for the linear map $\bar L$ of $V/\mathbb{R}X(p)$ with $\bar L(v+\mathbb{R}X(p))
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-generator-along-the-orbits`(2) we have $LX(p)=X(\varphi_T(p))=X(p)$, and $X(p)\neq0$
-({prf:ref}`cor-rest-points-and-the-generator`). We choose a basis of $V$ that begins with $X(p)$. The first column of the matrix of $L$ is
-$(1,0,\dots,0)$, and if we delete the first row and the first column, we get a matrix of $\bar L$. The expansion of the determinant by the
-first column ({prf:ref}`thm-laplace-expansion`) gives the equation.
+By {prf:ref}`prop-generator-along-the-orbits`(2) we have $LX(p)=X(\varphi_T(p))=X(p)$. Since $X(p)\neq0$, there is a basis of $V$ that
+begins with $X(p)$. The first column of the matrix of $L$ is $(1,0,\dots,0)$, and if we delete the first row and the first column, we get a
+matrix of $\bar L$. The expansion of the determinant by the first column ({prf:ref}`thm-laplace-expansion`) gives the equation.
 :::
 
 :::{prf:theorem} Hyperbolic closed orbits
@@ -520,8 +529,9 @@ $$
 :::
 
 :::{prf:proof}
-By {prf:ref}`lem-derivative-at-a-periodic-point-of-a-flow` we have $LX(p)=X(p)$. The map $L$ is bijective, and so is $\bar L$. For
-$n\in\mathbb{Z}$ we have $\varphi_{nT}(p)=p$ and $L^n=D\varphi_{nT}(p)$.
+We have $X(p)\neq0$ ({prf:ref}`cor-rest-points-and-the-generator`), and $LX(p)=X(p)$ by
+{prf:ref}`lem-derivative-at-a-periodic-point-of-a-flow`. The map $L$ is bijective, and so is $\bar L$. For $n\in\mathbb{Z}$ we have
+$\varphi_{nT}(p)=p$ and $L^n=D\varphi_{nT}(p)$.
 
 *(b) and (c) are equivalent.* We have $\chi_L=(t-1)\chi_{\bar L}$ by {prf:ref}`lem-derivative-at-a-periodic-point-of-a-flow`. So (b) says
 that $\chi_{\bar L}$ has no complex zero of absolute value $1$, and this is (c).
@@ -814,11 +824,12 @@ If $f$ is a constant $c$, then $\tau(t,x)=ct$ and $\psi_t=\varphi_{ct}$. On a co
 boundedness of $f$ is used for the existence of $\psi_t$ for all times: for the flow $\varphi_t(x)=x+t$ on $\mathbb{R}$ and $f(x)=1+x^2$ the
 solutions $x(t)=\tan(t+c)$ of $x'=f(x)$ exist only on bounded intervals.
 
-A time change can move the stable subspaces of a hyperbolic set, but only in the direction of the flow. Let $v$ be a stable vector of
-$\varphi$ at $x$. The number $D_x\sigma(s,x)v$ is the derivative, in the direction of $v$, of the time that $\psi$ needs for the piece of
-the orbit that $\varphi$ runs through in the time $s$. It has a limit as $s\to\infty$, because the images of $v$ tend to $0$ exponentially.
-This limit is the number $\ell^s_x(v)$ in the following theorem, and the vector $v$ has to be corrected by $\ell^s_x(v)f(x)X(x)$ to be
-stable for $\psi$.
+A time change can move the stable subspaces of a hyperbolic set, but only in the direction of the flow. Let $\sigma$ be the function in
+{prf:ref}`prop-time-change-of-a-flow`. The number $\sigma(s,x)$ with $s\geq0$ is the time that $\psi$ needs for the piece of the orbit that
+$\varphi$ runs through, from $x$ on, in the time $s$. Let $v$ be a stable vector of $\varphi$ at $x$, and let $D_x\sigma(s,x)v$ be the
+derivative of $\sigma(s,\cdot)$ at $x$ in the direction of $v$. It has a limit as $s\to\infty$, because the images of $v$ tend to $0$
+exponentially. This limit is the number $\ell^s_x(v)$ in the following theorem, and the vector $v$ has to be corrected by
+$\ell^s_x(v)f(x)X(x)$ to be stable for $\psi$.
 
 :::{prf:theorem} Hyperbolic sets and time changes
 :label: thm-hyperbolic-sets-and-time-changes
@@ -856,8 +867,10 @@ be the time change of $\varphi$ with the speed $f$.
 Let $C$ be the constant and $\kappa$ a rate of the splitting of $\varphi$, and let $Y=fX$, which is the generator of $\psi$. By
 {prf:ref}`prop-time-change-of-a-flow`(1) the compact set $\Lambda$ is invariant under $\psi$ and contains no rest point of $\psi$. By
 {prf:ref}`lem-bounded-derivatives-on-compact-sets`, applied to $g\colon M\to\mathbb{R}$, there is $K>0$ with $|Dg(y)w|\leq K\|w\|$ for all
-$y\in\Lambda$ and $w\in T_yM$. So for $x\in\Lambda$ and $v\in E^s_x$ the integrand of $\ell^s_x(v)$ is bounded by $KCe^{-\kappa r}\|v\|$.
-The integral converges absolutely, $\ell^s_x$ is a linear function on $E^s_x$, and
+$y\in\Lambda$ and $w\in T_yM$. For $x\in\Lambda$ and $v\in T_xM$ the function $r\mapsto Dg(\varphi_r(x))D\varphi_r(x)v$ is continuous on
+$\mathbb{R}$ ({prf:ref}`prop-derivatives-of-the-time-maps`(2) and {prf:ref}`lem-continuity-of-the-tangent-map`). For $v\in E^s_x$ and
+$r\geq0$ its absolute value is at most $KCe^{-\kappa r}\|v\|$. So the integral $\ell^s_x(v)$ converges absolutely, $\ell^s_x$ is a linear
+function on $E^s_x$, and
 
 $$
 |\ell^s_x(v)|\leq\frac{KC}\kappa\,\|v\|\qquad(x\in\Lambda,\ v\in E^s_x).
@@ -913,8 +926,8 @@ with the rate $\mu\kappa$. By {prf:ref}`cor-uniqueness-of-the-splitting-of-a-flo
 $\ell^s_x=0$ and $F^s_x=E^s_x$ for all $x\in\Lambda$. Conversely let $F^s_x=E^s_x$ for all $x\in\Lambda$. For $v\in E^s_x$ we have
 $\ell^s_x(v)Y(x)\in E^s_x\cap\mathbb{R}X(x)=0$, and so $\ell^s_x=0$ for all $x\in\Lambda$. By the computation of the bracket above,
 $\int_0^sDg(\varphi_r(x))D\varphi_r(x)v\,dr=\ell^s_x(v)-\ell^s_{\varphi_s(x)}(D\varphi_s(x)v)=0$ for all $s\in\mathbb{R}$. The integrand is
-a continuous function of $r$, and so the derivative at $s=0$ gives $Dg(x)v=0$ ({prf:ref}`thm-first-fundamental-theorem-of-calculus`). The
-same argument applies to the unstable subspaces.
+continuous, and so the derivative at $s=0$ gives $Dg(x)v=0$ ({prf:ref}`thm-first-fundamental-theorem-of-calculus`). The same argument
+applies to the unstable subspaces.
 :::
 
 (sec-hf-examples)=
@@ -930,6 +943,12 @@ same argument applies to the unstable subspaces.
    one orbit, and there $D\varphi_t(u,0,0)$ is the diagonal matrix with the entries $1$, $e^{-t}$, and $e^t$. So $\gamma$ is a hyperbolic
    set. Its stable subspaces are spanned by $(0,1,0)$ and its unstable subspaces by $(0,0,1)$, and the splitting has the constant $1$ and
    the rate $1$. In terms of {prf:ref}`thm-hyperbolic-closed-orbits`, with $T=1$, the matrix has the eigenvalues $1$, $e^{-1}$, and $e$.
+
+   Let $\psi$ be the time change of $\varphi$ with the speed $f(u,y,z)=1+\frac y{1+y^2}$, for which $\frac12\leq f\leq\frac32$
+   ({prf:ref}`prop-time-change-of-a-flow`). At the points of $\gamma$ we have $f=1$ and $X=(1,0,0)$, and the derivative of $\frac1f$ in the
+   direction of $(0,1,0)$ is $-1$. So the number $\ell^s_x(0,1,0)$ in {prf:ref}`thm-hyperbolic-sets-and-time-changes` is
+   $-\int_0^\infty e^{-r}\,dr=-1$ for $x\in\gamma$, and the stable subspaces of $\psi$ on $\gamma$ are spanned by $(-1,1,0)$. The unstable
+   subspaces are those of $\varphi$, because the derivative of $f$ in the direction of $(0,0,1)$ is $0$.
 1. Let $M$ be a smooth manifold of dimension at least $2$ with a continuous Riemannian metric, and let $\varphi$ be a $C^1$ flow on $M$ with
    $\|D\varphi_t(x)v\|=\|v\|$ for all $t\in\mathbb{R}$, $x\in M$, and $v\in T_xM$. By {prf:ref}`cor-points-without-contraction` the empty
    set is the only hyperbolic set of $\varphi$. In particular a closed orbit of such a flow is not a hyperbolic set. This applies to the
@@ -960,11 +979,12 @@ In a paper of 1963 on stable manifolds Smale calls a closed orbit of a vector fi
 point of the local diffeomorphism that the flow induces on a transversal submanifold of codimension one (Section 8, p. 112 of
 {cite}`Smale1963`), that is, if the derivative of this diffeomorphism at the point has no eigenvalue of absolute value $1$ (Section 4, p.
 105 of {cite}`Smale1963`). The choice of the point and of the submanifold does not matter (Lemma 2.7, p. 101 of {cite}`Smale1963`). Smale's
-survey of 1967 calls such orbits hyperbolic (Section II.2, p. 798 of {cite}`Smale1967`). In {prf:ref}`thm-hyperbolic-closed-orbits` the map
-$\bar L$ takes the place of the derivative of the local diffeomorphism. The survey defines Anosov flows by a splitting of the tangent bundle
-into three invariant subbundles, one of which has the direction of the flow (Section II.3, p. 800 of {cite}`Smale1967`), and it requires the
-same property over the closure of the set of the closed orbits in Axiom A$'$ for flows on compact manifolds (Section II.5, p. 803 of
-{cite}`Smale1967`).
+survey of 1967 calls such orbits hyperbolic (Section II.2, p. 798 of {cite}`Smale1967`). If $T$ is the smallest positive period of $p$, then
+the projection onto $T_pM/\mathbb{R}X(p)$ maps the tangent space of the submanifold at $p$ bijectively and carries the derivative of the
+local diffeomorphism to the map $\bar L$ of {prf:ref}`thm-hyperbolic-closed-orbits`, because this derivative and $D\varphi_T(p)$ differ by
+multiples of $X(p)$. So the two definitions agree. The survey defines Anosov flows by a splitting of the tangent bundle into three invariant
+subbundles, one of which has the direction of the flow (Section II.3, p. 800 of {cite}`Smale1967`), and it requires the same property over
+the closure of the set of the closed orbits in Axiom A$'$ for flows on compact manifolds (Section II.5, p. 803 of {cite}`Smale1967`).
 
 The book of Arnold and Avez of 1968 treats, under the name of $C$-flows, the flows of class $C^2$ on compact connected manifolds for which
 the whole manifold is a hyperbolic set. The definition excludes rest points, has inequalities for positive and for negative times with
