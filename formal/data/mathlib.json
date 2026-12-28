@@ -25882,6 +25882,14 @@
    "start": 477,
    "kind": "lemma"
   },
+  "Dynamics.coverEntropyInf_eq_iSup_basis_netEntropyInfEntourage": {
+   "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+   "module": "Mathlib.Dynamics.TopologicalEntropy.NetEntropy",
+   "line": 363,
+   "end": 371,
+   "start": 363,
+   "kind": "lemma"
+  },
   "Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage": {
    "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
    "module": "Mathlib.Dynamics.TopologicalEntropy.NetEntropy",
@@ -25976,6 +25984,14 @@
    "line": 468,
    "end": 475,
    "start": 468,
+   "kind": "lemma"
+  },
+  "Dynamics.coverEntropy_eq_iSup_basis_netEntropyEntourage": {
+   "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+   "module": "Mathlib.Dynamics.TopologicalEntropy.NetEntropy",
+   "line": 373,
+   "end": 381,
+   "start": 373,
    "kind": "lemma"
   },
   "Dynamics.coverEntropy_eq_iSup_netEntropyEntourage": {
@@ -79439,6 +79455,22 @@
    "line": 96,
    "end": 100,
    "start": 94,
+   "kind": "lemma"
+  },
+  "Monotone.expGrowthInf_comp": {
+   "file": "Mathlib/Analysis/Asymptotics/ExpGrowth.lean",
+   "module": "Mathlib.Analysis.Asymptotics.ExpGrowth",
+   "line": 414,
+   "end": 417,
+   "start": 414,
+   "kind": "lemma"
+  },
+  "Monotone.expGrowthSup_comp": {
+   "file": "Mathlib/Analysis/Asymptotics/ExpGrowth.lean",
+   "module": "Mathlib.Analysis.Asymptotics.ExpGrowth",
+   "line": 419,
+   "end": 422,
+   "start": 419,
    "kind": "lemma"
   },
   "Monotone.le_leftLim": {

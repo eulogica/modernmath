@@ -5,26 +5,27 @@ A Bernoulli shift is the map that moves every sequence of letters by one place, 
 independently of each other and with the same law. For example, toss a coin again and again and write the results as a sequence of zeros and
 ones. The shift removes the first result, and what remains is again a sequence of tosses of the coin. Events that concern different tosses
 are independent, and so the shift is mixing of every order. In place of the times of the tosses one can take the elements of a group, or the
-points of a set on which a group acts. The group then acts on the families of letters that are indexed by this set, and the orbits and
-stabilisers of the points of the set decide whether this action is ergodic or mixing.
+points of a set on which a group acts. The group then acts on the families of letters that are indexed by this set, and its orbits and
+stabilisers in the set decide whether this action is ergodic or mixing.
 
 This page contains, as its main results, the theorems that Bernoulli shifts are mixing ({prf:ref}`thm-bernoulli-shifts-are-mixing`), hence
 ergodic ({prf:ref}`cor-bernoulli-shifts-are-ergodic`), and mixing of every order
 ({prf:ref}`cor-bernoulli-shifts-are-mixing-of-every-order`); that the Bernoulli action of a group is mixing, and ergodic if the group is
-infinite ({prf:ref}`thm-bernoulli-actions-are-mixing`); and that a generalised Bernoulli action is ergodic if and only if all orbits in the
-index set are infinite, and mixing if and only if all stabilisers are finite, unless the letters have a trivial law
-({prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions`).
+infinite ({prf:ref}`thm-bernoulli-actions-are-mixing`); and that, if the law of the letters takes a value other than $0$ and $1$, a
+generalised Bernoulli action is ergodic if and only if all orbits in the index set are infinite, and mixing if and only if all stabilisers
+are finite ({prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions`).
 
 It also contains the definition of Bernoulli shifts and Bernoulli actions ({prf:ref}`def-bernoulli-shift`); the invariance of the product
-measures ({prf:ref}`prop-reindexing-and-product-measures`); a general condition for mixing along a filter
-({prf:ref}`thm-mixing-of-reindexing-actions`) with its converse ({prf:ref}`prop-reindexing-actions-that-are-not-mixing`); sequences of
-independent letters with an invariant law ({prf:ref}`prop-shifts-with-independent-coordinates`); mixing of every order for the maps
-$x\mapsto x\circ\vartheta$ ({prf:ref}`thm-reindexing-maps-are-mixing-of-every-order`) and for actions of groups
-({prf:ref}`thm-reindexing-actions-are-mixing-of-every-order`); mixing generalised Bernoulli actions
+measures ({prf:ref}`prop-reindexing-and-product-measures`); a condition on the reindexing maps under which an action is mixing along a
+filter ({prf:ref}`thm-mixing-of-reindexing-actions`), and its necessity for laws that are not trivial
+({prf:ref}`prop-reindexing-actions-that-are-not-mixing`); the ergodicity of the shift for every invariant measure with independent
+coordinates ({prf:ref}`prop-shifts-with-independent-coordinates`); mixing of every order for the maps $x\mapsto x\circ\vartheta$ with an
+injective map $\vartheta$ without periodic points ({prf:ref}`thm-reindexing-maps-are-mixing-of-every-order`) and for actions of topological
+groups ({prf:ref}`thm-reindexing-actions-are-mixing-of-every-order`); generalised Bernoulli actions with finite stabilisers
 ({prf:ref}`thm-generalised-bernoulli-actions-with-finite-stabilisers`); Neumann's lemma on groups that move finite sets
 ({prf:ref}`lem-moving-finite-sets`) and the ergodicity that follows from this property
-({prf:ref}`thm-ergodic-generalised-bernoulli-actions`); the powers of a Bernoulli shift ({prf:ref}`prop-blocks-of-letters`); sequences with
-independent blocks ({prf:ref}`thm-independent-blocks-and-the-shift`); and examples ({prf:ref}`ex-paired-letters` and
+({prf:ref}`thm-ergodic-generalised-bernoulli-actions`); the powers of a Bernoulli shift ({prf:ref}`prop-blocks-of-letters`); the shift of
+sequences with independent blocks ({prf:ref}`thm-independent-blocks-and-the-shift`); and examples ({prf:ref}`ex-paired-letters` and
 {prf:ref}`ex-generalised-bernoulli-actions`).
 
 **Conventions.** On this page $(A,\mathcal{A},\nu)$ is a probability space, whose elements are called letters. For a set $I$ let $A^I$ be
@@ -60,8 +61,11 @@ Mixing is as in {prf:ref}`def-mixing-action`. A group for which no topology is g
 In (2) we have $(s(tx))_i=(tx)_{\vartheta_s(i)}=x_{\vartheta_t(\vartheta_s(i))}=((st)x)_i$, so that this is an action. In (3) the condition
 holds since $(gh)^{-1}i=h^{-1}(g^{-1}i)$. The iterates of the shift are given by the action of the additive monoid $\mathbb{N}$ with
 $\vartheta_n(i)=i+n$ on $I=\mathbb{N}$ and on $I=\mathbb{Z}$. For a group $\Gamma$ the action on $A^\Gamma$ in (3) is the one of
-{prf:ref}`prop-powers-of-shift-maps`(2), and for $\Gamma=\mathbb{Z}$ the element $n$ acts as $\sigma^{-n}$. For the classification of the
-two-sided Bernoulli shifts by their entropy compare {prf:ref}`thm-ornstein`.
+{prf:ref}`prop-powers-of-shift-maps`(2), and for $\Gamma=\mathbb{Z}$ the element $n$ acts as $\sigma^{-n}$.
+
+Up to null sets, the one-sided Bernoulli shift for a fair coin is the doubling map of the circle
+({prf:ref}`cor-doubling-map-and-bernoulli-shift`). For the classification of the two-sided Bernoulli shifts by their entropy compare
+{prf:ref}`thm-ornstein`.
 
 :::{prf:proposition} Reindexing and product measures
 :label: prop-reindexing-and-product-measures
@@ -84,18 +88,18 @@ So the image measure $\Theta_{*}\mu$ has the property that characterises $\bigot
 {prf:ref}`thm-infinite-product-measures`.
 :::
 
-In particular the shifts and the actions in {prf:ref}`def-bernoulli-shift` preserve the product measures. If $\vartheta(i)=\vartheta(i')$
-for two different indices $i,i'\in I$, then $x\mapsto x\circ\vartheta$ does not take $\nu^J$ to $\nu^I$, unless $\nu$ is trivial: for
-$B\in\mathcal{A}$ with $0<\nu(B)<1$ the set $\{y\in A^I:y_i\in B,\ y_{i'}\notin B\}$ has the measure $\nu(B)(1-\nu(B))>0$, and its preimage
-is empty.
+In particular the shifts and the actions in {prf:ref}`def-bernoulli-shift` preserve the product measures. It is necessary here that the map
+of the indices is injective. If $\vartheta(i)=\vartheta(i')$ for two different indices $i,i'\in I$, then $x\mapsto x\circ\vartheta$ does not
+take $\nu^J$ to $\nu^I$, unless $\nu$ is trivial: for $B\in\mathcal{A}$ with $0<\nu(B)<1$ the set $\{y\in A^I:y_i\in B,\ y_{i'}\notin B\}$
+has the measure $\nu(B)(1-\nu(B))>0$, and its preimage is empty.
 
 (sec-ber-mixing)=
 ## Mixing and ergodicity of Bernoulli shifts
 
 If an element $s$ moves the finite set of the indices on which one event depends away from the indices of another event, then the two events
-become independent. This is the reason for all the theorems on mixing on this page.
+become independent. All theorems on mixing on this page rest on this observation.
 
-:::{prf:theorem} Mixing by reindexing
+:::{prf:theorem} A condition for mixing by reindexing maps
 :label: thm-mixing-of-reindexing-actions
 
 Let a semigroup $S$ act on $A^I$ by injective reindexing maps $\vartheta_s\colon I\to I$, and let $\mathcal{F}$ be a filter on $S$ such that
@@ -122,10 +126,10 @@ $$
 So the action is mixing along $\mathcal{F}$ by {prf:ref}`thm-mixing-on-a-generating-pi-system`.
 :::
 
-The condition on the filter says that every point of $I$ is finally moved off every other point and off itself. It is also necessary, except
-for trivial laws.
+The condition on the filter says that every point of $I$ is finally moved away from every given point of $I$, also from its own place. It is
+necessary, except for trivial laws.
 
-:::{prf:proposition} Reindexing without mixing
+:::{prf:proposition} Necessity of the condition for mixing
 :label: prop-reindexing-actions-that-are-not-mixing
 
 Let a semigroup $S$ act on $A^I$ by injective reindexing maps $\vartheta_s\colon I\to I$, let $\mathcal{F}$ be a filter on $S$, and suppose
@@ -166,12 +170,13 @@ By {prf:ref}`prop-powers-of-mixing-maps` and {prf:ref}`prop-mixing-in-both-direc
 two-sided shift also those with $k\leq-1$, are mixing and hence ergodic. The ergodicity of the one-sided shift can also be deduced from
 Kolmogorov's zero-one law ({prf:ref}`thm-kolmogorov-zero-one`): if $E$ is measurable and $\sigma^{-1}(E)=E$, then $E=\sigma^{-n}(E)$ belongs
 for every $n\in\mathbb{N}$ to the $\sigma$-algebra that is generated by the coordinates $x_m$ with $m\geq n$, and so $E$ is a tail event of
-the independent sequence of the coordinates.
+the independent sequence of the coordinates. If $A$ is a topological space, then the shifts of $A^{\mathbb{N}}$ and $A^{\mathbb{Z}}$ are
+also topologically mixing ({prf:ref}`ex-topologically-mixing-maps`(2)).
 
 Among the invariant measures of the one-sided shift, the product measures $\nu^{\mathbb{N}}$ are those for which the coordinates are
 independent.
 
-:::{prf:proposition} Independent coordinates
+:::{prf:proposition} Invariant measures with independent coordinates
 :label: prop-shifts-with-independent-coordinates
 
 Let $m$ be a probability measure on $A^{\mathbb{N}}$ that is invariant under the shift $\sigma$ and for which the coordinate maps
@@ -188,8 +193,9 @@ coordinate map is $\nu_0$. The coordinates are independent, and so $m=\nu_0^{\ma
 (sec-ber-every-order)=
 ## Mixing of every order
 
-A single map $\vartheta\colon I\to I$ gives the map $x\mapsto x\circ\vartheta$ of $A^I$, whose iterates are the maps
-$x\mapsto x\circ\vartheta^n$. Periodic points are as in {prf:ref}`def-periodic-point`.
+The same argument works for more than two events. It is given first for the iterates of one map and in the next section for groups. A map
+$\vartheta\colon I\to I$ gives the map $x\mapsto x\circ\vartheta$ of $A^I$, whose iterates are the maps $x\mapsto x\circ\vartheta^n$.
+Periodic points are as in {prf:ref}`def-periodic-point`.
 
 :::{prf:theorem} Reindexing maps are mixing of every order
 :label: thm-reindexing-maps-are-mixing-of-every-order
@@ -252,10 +258,10 @@ cofinite filter on $\Gamma$. If $\Gamma$ is infinite, this filter is proper, and
 {prf:ref}`thm-mixing-implies-ergodicity`.
 :::
 
-There is a similar statement for semigroups. Let $S$ be a semigroup in which $sr=tr$ implies $s=t$ and $rs=rt$ implies $s=t$. Then
-$(sx)_r=x_{rs}$ defines an action of $S$ on $A^S$ by the injective reindexing maps $\vartheta_s(r)=rs$. For given $r$ and $r'$ there is at
-most one $s$ with $rs=r'$, and so this action is mixing along the cofinite filter by {prf:ref}`thm-mixing-of-reindexing-actions`, and
-ergodic if $S$ is infinite.
+There is a similar statement for cancellative semigroups, that is, for semigroups $S$ in which each of the equations $sr=tr$ and $rs=rt$
+implies $s=t$. For such a semigroup $(sx)_r=x_{rs}$ defines an action of $S$ on $A^S$ by the injective reindexing maps $\vartheta_s(r)=rs$.
+For given $r$ and $r'$ there is at most one $s$ with $rs=r'$, and so this action is mixing along the cofinite filter by
+{prf:ref}`thm-mixing-of-reindexing-actions`, and ergodic if $S$ is infinite.
 
 For a group that acts on another set the same argument leads to the stabilisers $\Gamma_i=\{g\in\Gamma:gi=i\}$.
 
@@ -271,8 +277,8 @@ Let $i,j\in I$. The set of the elements $g$ with $g^{-1}j=i$, that is, $gi=j$, i
 finite, and {prf:ref}`thm-mixing-of-reindexing-actions` applies to the cofinite filter.
 :::
 
-For ergodicity less is needed. It is enough that every finite set can be moved off every other one by some element, and this is a condition
-on the orbits.
+For ergodicity less is needed. It is enough that for every two finite sets of indices some element moves the first set off the second one,
+and this is a condition on the orbits.
 
 :::{prf:lemma} Neumann's lemma on moving finite sets
 :label: lem-moving-finite-sets
@@ -333,9 +339,9 @@ let it be mixing, and let $i\in I$. By {prf:ref}`prop-reindexing-actions-that-ar
 $\{g:g^{-1}i=i\}=\Gamma_i$ is finite.
 :::
 
-For actions of topological groups on a set, without a topology on the set, there is a statement on mixing of every order.
+For a topological group the finite sets of group elements are replaced by compact sets. The set $I$ has no topology in the next theorem.
 
-:::{prf:theorem} Mixing of every order for reindexing by a group
+:::{prf:theorem} Reindexing by a group and mixing of every order
 :label: thm-reindexing-actions-are-mixing-of-every-order
 
 Let $\Gamma$ be a topological group that acts on a set $I$ such that for all $i,j\in I$ the set $\{g\in\Gamma:gi=j\}$ is contained in a
@@ -362,7 +368,7 @@ uniform measures, while the Haar measure of the closed invariant subgroup in {pr
 (sec-ber-blocks)=
 ## Blocks of letters
 
-If the letters of a sequence are combined into blocks of $k$ letters, the shift by $k$ places becomes a shift by one block.
+If the letters of a sequence are combined into blocks of $k$ letters, then the shift by $k$ places becomes the shift by one block.
 
 :::{prf:proposition} Blocks of letters and the powers of a Bernoulli shift
 :label: prop-blocks-of-letters
@@ -380,10 +386,12 @@ $\Phi(\sigma y)_{kn+j}=(y_{n+1})_j=\Phi(y)_{k(n+1)+j}=(\sigma^k\Phi(y))_{kn+j}$.
 :::
 
 So the $k$th power of a Bernoulli shift with the base $(A,\nu)$ is, up to an isomorphism, the Bernoulli shift with the base $(A^k,\nu^k)$.
-If the blocks are independent and have a law on $A^k$ that is not a product, then the shift by $k$ places is still mixing, but the shift by
-one place is not. The next theorem describes this for two-sided sequences.
+Now let the blocks of a two-sided sequence be independent with the same law $\varrho$ on $A^k$, where $\varrho$ need not be of the form
+$\nu_0^k$. The shift by $k$ places is still mixing, but if $\varrho$ does not have this form, the shift by one place does not preserve the
+law of the sequence. The mean of the $k$ laws that arise from it by the shifts by $0,\dots,k-1$ places is invariant, and for this mean the
+shift is ergodic without being mixing.
 
-:::{prf:theorem} Independent blocks
+:::{prf:theorem} The shift of sequences with independent blocks
 :label: thm-independent-blocks-and-the-shift
 
 Let $k\geq1$ be an integer, let $\varrho$ be a probability measure on $A^k$, and let $\beta$ be the image of $\varrho^{\mathbb{Z}}$ under
@@ -504,40 +512,42 @@ members. It contains the sets $\{x:x_i\in B\}$ with $i\in I$ and $B\in\mathcal{A
 {prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions`(2) shows that the action is not mixing if the law $\nu$ is not trivial.
 :::
 
-The ergodicity in (4) is a case of the Hewitt–Savage zero-one law: an event that depends on a sequence of independent letters with the same
-law, and that does not change when finitely many of the letters are permuted, has the probability $0$ or $1$. For the letters $0$ and $1$
-compare {prf:ref}`ex-ergodic-components`(4). For a law that is not trivial, the action of $\mathbb{Z}^2$ in (3) and the action in (4) are
-also examples of actions that are not mixing, although their diagonal actions on the square of the space are ergodic
-({prf:ref}`thm-ergodic-generalised-bernoulli-actions`).
+The ergodicity in (4) is the Hewitt–Savage zero-one law: an event that depends on a sequence of independent letters with the same law, and
+that does not change when finitely many of the letters are permuted, has the probability $0$ or $1$. For the letters $0$ and $1$ compare
+{prf:ref}`ex-ergodic-components`(4). For a law that is not trivial, the action of $\mathbb{Z}^2$ in (3) and the action in (4) are weakly
+mixing, that is, their diagonal actions on the square of the space are ergodic ({prf:ref}`thm-ergodic-generalised-bernoulli-actions`), but
+they are not mixing.
 
 % history
 
-Doob proved in 1934 that the shift of the two-sided sequences of real numbers preserves the product measure of a law on the line with
-itself, that it is metrically transitive, that is, ergodic, and that it has no eigenfunctions except the constant ones (Theorem 2, p. 762 of
-{cite}`Doob1934`). A corollary says that the integral of $\varphi_1(T^n\omega)\,\varphi_2(\omega)$ tends to the product of the integrals of
-$\varphi_1$ and $\varphi_2$ for square integrable functions; this is the mixing property of the two-sided Bernoulli shifts with a law on the
-line (p. 763 of {cite}`Doob1934`). The ergodic theorem then yields the strong law of large numbers (pp. 764–765 of {cite}`Doob1934`).
+Doob proved in 1934 that the shift of the two-sided sequences of real numbers preserves the product measure for which all coordinates have
+the same law on the line, that it is metrically transitive, that is, ergodic, and that it has no eigenfunctions except the constant ones
+(Theorem 2, p. 762 of {cite}`Doob1934`). A corollary says that the integral of $\varphi_1(T^n\omega)\,\varphi_2(\omega)$ tends to the
+product of the integrals of $\varphi_1$ and $\varphi_2$ for square integrable functions. This is the mixing property of the two-sided
+Bernoulli shifts with a law on the line (p. 763 of {cite}`Doob1934`). Doob deduces the strong law of large numbers from the ergodic theorem
+for this shift (pp. 764–765 of {cite}`Doob1934`).
 
 In Halmos's lectures of 1956 the one-sided and the two-sided shift for two letters with the probability $\frac12$ are among the first
 examples. They are isomorphic to the map $x\mapsto2x$ modulo $1$ of the interval and to the baker's transformation of the square (pp. 8–9 of
 {cite}`Halmos1956`). The lectures prove that they are ergodic, by the approximation of an invariant set by a set that depends on finitely
 many coordinates (p. 29 of {cite}`Halmos1956`), and that the two-sided one is mixing (p. 37 of {cite}`Halmos1956`). They remark that the
-same arguments apply to the two-sided shift of the sequences in every probability space (p. 52 of {cite}`Halmos1956`). For this shift it is
-also noted there that its square is isomorphic to its Cartesian square, the case $k=2$ of {prf:ref}`prop-blocks-of-letters` (p. 56 of
-{cite}`Halmos1956`). Walters has these results for the one-sided and the two-sided shifts with finitely many letters (Theorem 1.12, pp.
-32–33, and Theorem 1.30, p. 51 of {cite}`Walters1982`). The book of Eisner, Farkas, Haase, and Nagel proves mixing for the one-sided shift
-with finitely many letters, and says that the argument is the same for a general probability space and for two-sided sequences (Proposition
-6.20, pp. 106–107 of {cite}`EisnerFarkasHaaseNagel2015`).
+same arguments apply to the two-sided shift of the sequences in every probability space (p. 52 of {cite}`Halmos1956`), and that its square
+is isomorphic to its Cartesian square, which is the case $k=2$ of {prf:ref}`prop-blocks-of-letters` (p. 56 of {cite}`Halmos1956`). Walters's
+book proves that the one-sided and the two-sided shifts with finitely many letters are ergodic and mixing (Theorem 1.12 and the remark (7)
+after it, pp. 32–33, and Theorem 1.30 with the remark (7), p. 51 of {cite}`Walters1982`). The book of Eisner, Farkas, Haase, and Nagel
+proves mixing for the one-sided shift with finitely many letters, and says that the argument is essentially the same for a general
+probability space and for two-sided sequences (Proposition 6.20, pp. 106–107 of {cite}`EisnerFarkasHaaseNagel2015`).
 
-For a countable infinite group, Kerr and Li prove with cylinder sets that the Bernoulli actions are mixing (Section 2.3.1, pp. 36–38 of
-{cite}`KerrLi2016`). Kechris and Tsankov consider a countable infinite group that acts on a countable set. They record as known facts that
-the generalised Bernoulli action is ergodic if and only if its diagonal action on the square of the space is ergodic, and if and only if all
-orbits in the set are infinite, and that it is mixing if and only if all stabilisers are finite (Propositions 2.1 and 2.3, p. 690 of
-{cite}`KechrisTsankov2008`). Both hold for every group and every set; see {prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions`. They
-ascribe {prf:ref}`lem-moving-finite-sets` to Neumann (Lemma 2.2, p. 690 of {cite}`KechrisTsankov2008`). Popa and Vaes have the first of the
-two facts as well, for countable infinite groups and sets such that every element different from the identity moves infinitely many points.
-They call the lemma folklore, and they prove it with the vector of the smallest norm in a convex set, as it is done here (Proposition 2.3
-and Lemma 2.4, pp. 842–843 of {cite}`PopaVaes2008`).
+Two papers of 2008 treat generalised Bernoulli actions. Kechris and Tsankov consider a countable infinite group that acts on a countable
+set, and letters in a standard Borel space with a law that is not a point mass. They record as known facts that the generalised Bernoulli
+action is ergodic if and only if it is weakly mixing, and if and only if all orbits in the set are infinite, and that it is mixing if and
+only if all stabilisers are finite (Propositions 2.1 and 2.3, p. 690 of {cite}`KechrisTsankov2008`).
+{prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions` has no conditions of countability. Kechris and Tsankov call
+{prf:ref}`lem-moving-finite-sets` a standard lemma and ascribe it to Neumann (Lemma 2.2, p. 690 of {cite}`KechrisTsankov2008`). Popa and
+Vaes have the first of the two facts as well, for countable infinite groups and sets such that every element different from the identity
+moves infinitely many points. They call the lemma folklore, and they prove it with the vector of the smallest norm in a convex set, as it is
+done here (Proposition 2.3 and Lemma 2.4, pp. 842–843 of {cite}`PopaVaes2008`). For the Bernoulli actions of countable infinite groups on
+families of elements of a Polish space, Kerr and Li prove mixing with cylinder sets (Section 2.3.1, pp. 36–38 of {cite}`KerrLi2016`).
 
 % formalisation-note
 
