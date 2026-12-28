@@ -145,7 +145,8 @@ where the terms with $\mu(A_i)=0$ are $0$.
 :::
 
 The entropy depends only on the measures of the atoms. So partitions that are equal almost everywhere as maps have the same entropy, and
-atoms of measure $0$ do not matter.
+atoms of measure $0$ do not matter. The function $-\log\mu(A_i)$ on the atoms $A_i$, whose integral is the entropy, is the information
+function of $\xi$ ({prf:ref}`def-information-function`).
 
 :::{prf:proposition} Partitions of entropy zero
 :label: prop-partitions-of-entropy-zero

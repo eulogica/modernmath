@@ -547,7 +547,9 @@ $X_T$ and $X_T^+$ are subshifts ({prf:ref}`prop-markov-shifts-are-subshifts`(1))
 By {prf:ref}`thm-perron-frobenius-nonnegative` the number $r(T)$ is the largest real eigenvalue of $T$. If $T$ is nilpotent, then $r(T)=0$,
 the shifts are empty ({prf:ref}`thm-nonempty-markov-shifts`), and both sides are $-\infty$. Otherwise the shifts are not empty, their
 entropy is at least $0$, and so $r(T)\geq1$. For the matrix whose entries are all $1$ the rows have the sum $|A|$. So $r(T)=|A|$ by
-{prf:ref}`cor-positive-eigenvectors`, in accordance with {prf:ref}`thm-entropy-of-full-shifts`.
+{prf:ref}`cor-positive-eigenvectors`, in accordance with {prf:ref}`thm-entropy-of-full-shifts`. For an irreducible matrix $\log r(T)$ is
+also the largest entropy of an invariant probability measure, and the Parry measure attains it
+({prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`).
 
 A square matrix whose entries are arbitrary nonnegative integers describes a subshift of finite type as well, whose letters are the arrows
 of a digraph.

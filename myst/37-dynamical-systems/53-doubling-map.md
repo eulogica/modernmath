@@ -342,10 +342,11 @@ complements are countable. Every point is a null set for $\beta_{1/2}$ and for $
 {prf:ref}`thm-lebesgue-measure`(1). So $X$ and $Y$ are Borel sets of measure $1$.
 :::
 
-So the doubling map with the Haar measure and the shift with the measure $\beta_{1/2}$ are the same up to null sets. In particular the
-doubling map is mixing of every order for $\lambda$ ({prf:ref}`cor-bernoulli-shifts-are-mixing-of-every-order` and
-{prf:ref}`thm-factors-and-higher-order-mixing`(1)). The Haar measure is not the only invariant probability measure of the doubling map that
-is strictly positive and has no point masses. Biased coins give others.
+So the doubling map with the Haar measure and the shift with the measure $\beta_{1/2}$ are the same up to null sets. The entropy of both is
+$\log2$ ({prf:ref}`ex-generating-partitions`(1) and {prf:ref}`thm-entropy-of-bernoulli-shifts`). In particular the doubling map is mixing of
+every order for $\lambda$ ({prf:ref}`cor-bernoulli-shifts-are-mixing-of-every-order` and {prf:ref}`thm-factors-and-higher-order-mixing`(1)).
+The Haar measure is not the only invariant probability measure of the doubling map that is strictly positive and has no point masses. Biased
+coins give others.
 
 :::{prf:proposition} Invariant measures from biased coins
 :label: prop-invariant-measures-of-the-doubling-map

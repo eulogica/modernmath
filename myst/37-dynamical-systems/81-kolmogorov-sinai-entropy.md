@@ -389,7 +389,8 @@ $\eta$ with atoms in $\mathcal{R}$ and with $H_\mu(\xi\mid\eta)<\varepsilon$, an
 {prf:ref}`thm-entropy-and-conditional-entropy`. The claim follows from {prf:ref}`thm-entropy-by-finite-partitions`.
 :::
 
-The algebra need not be mapped into itself by $T$.
+The algebra need not be mapped into itself by $T$. If one partition generates the $\sigma$-algebra together with its preimages, then it
+gives the entropy alone ({prf:ref}`thm-kolmogorov-sinai-theorem`).
 
 :::{prf:corollary} Increasing sequences of sigma-algebras
 :label: cor-entropy-along-increasing-sigma-algebras

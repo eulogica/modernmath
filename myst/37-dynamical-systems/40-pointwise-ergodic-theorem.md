@@ -319,7 +319,7 @@ $A_nf(x)\to\mathbb{E}(f\mid\mathcal{I}_T)(x)$, the theorem follows.
 :::
 
 If all the functions $g_j$ are equal to $f$, this is {prf:ref}`thm-birkhoff-ergodic-theorem`. For the convergence in $L^p$ no common bound
-is needed.
+is needed. The theorem is used in the proof of the Shannon–McMillan–Breiman theorem ([](#sec-shannon-mcmillan-breiman-theorem)).
 
 :::{prf:theorem} Maker's theorem in Lebesgue spaces
 :label: thm-maker-theorem-in-lebesgue-spaces

@@ -68,7 +68,8 @@ $\vartheta_n(i)=i+n$ on $I=\mathbb{N}$ and on $I=\mathbb{Z}$. For a group $\Gamm
 $\sigma^{-n}$.
 
 Up to null sets, the one-sided Bernoulli shift for a fair coin is the doubling map of the circle
-({prf:ref}`cor-doubling-map-and-bernoulli-shift`). For the classification of the two-sided Bernoulli shifts by their entropy compare
+({prf:ref}`cor-doubling-map-and-bernoulli-shift`). The entropy of the Bernoulli shifts is computed on
+[](#sec-entropy-of-bernoulli-and-markov-shifts). For the classification of the two-sided ones by their entropy compare
 {prf:ref}`thm-ornstein`.
 
 :::{prf:proposition} Reindexing and product measures
