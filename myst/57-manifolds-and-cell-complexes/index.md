@@ -17,7 +17,8 @@ in it. Permanent tags assigned in this area begin with ZB.
   maps, the lifting of paths and homotopies, and group actions with deck
   transformations.
 * [57Nxx Topological manifolds](https://modernmath.com/msc/57Nxx/): orientations and
-  fundamental classes, simplicial volume, and hyperbolic manifolds.
+  fundamental classes, simplicial volume, also with a fixed fundamental group, and
+  hyperbolic manifolds.
 * [57Pxx Generalized manifolds](https://modernmath.com/msc/57Pxx/): local properties,
   and Poincaré duality spaces.
 * [57Qxx PL-topology](https://modernmath.com/msc/57Qxx/): relative CW complexes.
