@@ -112,8 +112,10 @@ expectation of $f$ given $\mathcal{I}_S(\mu)$, and conditional expectations are 
 :::
 
 So for the action of $\mathbb{N}$ by the powers of a single map the conditional expectations that follow can be taken given the invariant
-sets of the map, and the theorems of this page contain the ergodic decomposition for a single map. For a group that is not countable the
-invariant sets can be too few, as {prf:ref}`ex-ergodic-components`(4) shows.
+sets of the map, and the component measures are, at almost every point, the ergodic components of
+[](#sec-ergodic-measures-ergodic-decomposition). For this action {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups` is
+{prf:ref}`thm-ergodic-decomposition`(2). For a group that is not countable the invariant sets can be too few, as
+{prf:ref}`ex-ergodic-components`(4) shows.
 
 :::{prf:theorem} Functions that are measurable for the almost invariant sets
 :label: thm-functions-measurable-for-almost-invariant-sets
@@ -624,6 +626,9 @@ by {prf:ref}`thm-integrals-of-families-of-measures`(5) and {prf:ref}`thm-laws-of
 each other.
 :::
 
+For a single map see {prf:ref}`thm-simultaneous-ergodic-decomposition` and {prf:ref}`thm-mixtures-of-ergodic-measures`. There the map
+$\varepsilon$ is measurable for the $\sigma$-algebra of the invariant sets of the map.
+
 A Polish group has a countable dense subgroup, and by {prf:ref}`thm-sets-invariant-under-a-dense-set` such a subgroup has the same almost
 invariant sets. So the results for countable groups extend to Polish groups, and in particular to the locally compact groups with a
 countable base.
@@ -748,12 +753,13 @@ permutations of this kind.
 
 % history
 
-In 1932 von Neumann decomposed every flow that preserves a finite measure on a complete separable metric space, after passing to an
-equivalent flow, into ergodic flows (Satz 2, pp. 617–618 of {cite}`vonNeumann1932Operatorenmethode`). A note of Varadarajan of 1962 turns to
-groups. For a countable group that acts on a standard Borel space and has an invariant probability measure it announces that the conditional
-expectations given the invariant sets can be chosen in the same way for all invariant probability measures, that they are given by a map of
-the space, without a set that is null for all these measures, onto the set of the ergodic probability measures, and that every invariant
-probability measure is the mixture of the ergodic ones for exactly one probability measure on their set (Theorems 2 to 4, pp. 347–348 of
+The history of the ergodic decomposition for a single map is told on [](#sec-ergodic-measures-ergodic-decomposition). In 1932 von Neumann
+decomposed every flow that preserves a finite measure on a complete separable metric space, after passing to an equivalent flow, into
+ergodic flows (Satz 2, pp. 617–618 of {cite}`vonNeumann1932Operatorenmethode`). A note of Varadarajan of 1962 turns to groups. For a
+countable group that acts on a standard Borel space and has an invariant probability measure it announces that the conditional expectations
+given the invariant sets can be chosen in the same way for all invariant probability measures, that they are given by a map of the space,
+without a set that is null for all these measures, onto the set of the ergodic probability measures, and that every invariant probability
+measure is the mixture of the ergodic ones for exactly one probability measure on their set (Theorems 2 to 4, pp. 347–348 of
 {cite}`Varadarajan1962`). A remark that was added in proof says that the results have been extended to separable locally compact groups (p.
 350 of {cite}`Varadarajan1962`). Varadarajan's paper of 1963 has such a map and the unique representation as a mixture for locally compact
 groups with a countable base (Theorem 4.2, p. 208, and Theorem 4.4, p. 211 of {cite}`Varadarajan1963`). For such groups, among them the
