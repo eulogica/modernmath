@@ -18,7 +18,7 @@ number of its operations ({prf:ref}`thm-bird-algorithm`), and an example with th
 ({prf:ref}`ex-characteristic-polynomial-of-order-three`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, which may be the zero ring. Each statement says what
-else it assumes. The notation for matrices is that of the page Determinants ([](#sec-determinants)). In particular the determinant
+else it assumes. The notation for matrices is that of the page [](#sec-determinants). In particular the determinant
 of the matrix with no rows and no columns is $1$. The characteristic polynomial $\chi_A$ and the trace $\operatorname{tr}A$ of a square
 matrix $A$ are defined on [](#sec-eigenvalues).
 

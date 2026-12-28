@@ -31,8 +31,8 @@ Kronecker products and Hadamard products ({prf:ref}`thm-schur-product-theorem`);
 ({prf:ref}`ex-matrices-with-equal-entries-off-the-diagonal`).
 
 **Conventions.** The letters $I$, $J$, and $K$ stand for finite sets, which may be empty, and $M_{I,J}(S)$, $M_I(S)$, $1_I$, and
-$A^{\mathsf T}$ have the same meaning as on the page Kronecker products and Hadamard products of matrices
-([](#sec-kronecker-products)). If the elements of $I$ are numbered, the matrices in $M_I(S)$ become the matrices in $M_n(S)$ with
+$A^{\mathsf T}$ have the same meaning as on the page
+[](#sec-kronecker-products). If the elements of $I$ are numbered, the matrices in $M_I(S)$ become the matrices in $M_n(S)$ with
 $n=|I|$. Another numbering permutes the rows and the columns in the same way, and this changes neither the determinant nor the rank nor the
 eigenvalues of a matrix. So the results on numbered matrices apply. For $J\subseteq I$ and $A\in M_I(S)$, the *principal submatrix*
 $A[J]\in M_J(S)$ is the matrix of the entries $a_{ij}$ with $i,j\in J$, and its determinant, for a commutative ring $S$, is a
@@ -585,8 +585,8 @@ orthogonal. So (2) follows from (1).
 
 By (2) for the transpose, the same inequality holds with the rows of $C$. If the entries of a complex matrix with $n$ rows and $n$ columns
 have absolute values at most $1$, then its columns have norms at most $\sqrt n$, so that by (2) its determinant has absolute value at most
-$n^{n/2}$, and by {prf:ref}`thm-determinant-of-hadamard-matrices`(2) on the page Circulant matrices and Hadamard matrices
-([](#sec-circulant-and-hadamard-matrices)) equality holds exactly for the complex Hadamard matrices.
+$n^{n/2}$, and by {prf:ref}`thm-determinant-of-hadamard-matrices`(2) on the page
+[](#sec-circulant-and-hadamard-matrices) equality holds exactly for the complex Hadamard matrices.
 
 (sec-example-of-positive-definite-matrices)=
 ## An example

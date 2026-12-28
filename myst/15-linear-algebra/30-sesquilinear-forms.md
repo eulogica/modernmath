@@ -26,8 +26,8 @@ $R$, $K$ is a field, and $M$ and $N$ are modules over $R$. If no other assumptio
 modules. A map $f\colon M\to N$ is *$\sigma$-semilinear* if it is additive and $f(ax)=\sigma(a)f(x)$ for all $a\in R$ and $x\in M$.
 For a matrix $A$ with entries in $R$, the matrix $\sigma(A)$ has the entries $\sigma(a_{ij})$, and $A^{\mathsf T}$ is the transpose. Since
 $\sigma$ is a homomorphism, $\sigma(AB)=\sigma(A)\sigma(B)$ and $\det\sigma(A)=\sigma(\det A)$. Elements of $R^n$ are columns, and
-matrices of linear maps are as on the page Matrices of linear maps and the rank ([](#sec-matrices-of-linear-maps)). The convention
-on the two variables is the one for inner products on the page Hilbert spaces ([](#sec-hilbert-spaces)). Over a noncommutative ring
+matrices of linear maps are as on the page [](#sec-matrices-of-linear-maps). The convention
+on the two variables is the one for inner products on the page [](#sec-hilbert-spaces). Over a noncommutative ring
 one has to take an anti-automorphism for $\sigma$; this page needs determinants, and for a commutative ring the two notions agree.
 
 (sec-sesquilinear-forms-and-types)=

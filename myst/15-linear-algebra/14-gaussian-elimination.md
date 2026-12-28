@@ -24,7 +24,7 @@ consequences for the special linear group ({prf:ref}`thm-special-linear-group-tr
 ({prf:ref}`prop-commuting-with-transvections`).
 
 **Conventions.** On this page $K$ is a field and $R$ is a commutative ring with unit element. Matrices and their rank are those of
-the page Matrices of linear maps and the rank ([](#sec-matrices-of-linear-maps)). For a matrix with $n$ rows, $e_{ij}\in M_n(R)$ is
+the page [](#sec-matrices-of-linear-maps). For a matrix with $n$ rows, $e_{ij}\in M_n(R)$ is
 the matrix whose entry in the $i$-th row and the $j$-th column is $1$ and whose other entries are $0$. So $e_{ij}A$ has the $j$-th row of
 $A$ as its $i$-th row, and its other rows are $0$.
 

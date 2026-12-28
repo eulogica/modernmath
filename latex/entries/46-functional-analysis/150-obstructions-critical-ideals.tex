@@ -1,4 +1,4 @@
-\section{Obstructions to the realisation of critical ideals}\label{sec:obstructions-critical-ideals}
+\section{Obstructions to realising critical ideals}\label{sec:obstructions-critical-ideals}
 
 Not every analytic P-ideal on $\mathbb{N}$ is the critical ideal of an ideal Schauder basis. A star
 ideal on the half-subsets of finite sets, in which every fixed weight recurs on blocks of unbounded
@@ -7,8 +7,8 @@ size, is a proper pathological $\boldsymbol{\Sigma}^0_2$ P-ideal
 continuous linear functionals vanishing eventually on a dense subspace
 (Theorem~\ref{thm:repeated-star-scalar-obstruction}). The proof combines a Baire category argument,
 which covers every set of small submeasure by a bounded number of threshold sets of vectors of small
-norm (Lemma~\ref{lem:scalar-witness-topology}), with a finite combination lemma proved by Gaussian
-concentration and comparison (Lemma~\ref{lem:star-scalar-combination}). Placed on the odd positions,
+norm (Lemma~\ref{lem:scalar-witness-topology}), with a finite combination lemma
+(Lemma~\ref{lem:star-scalar-combination}), proved by Gaussian concentration and comparison. Placed on the odd positions,
 with only finite sets on the even ones, the star ideal becomes a $\boldsymbol{\Sigma}^0_2$ P-ideal that
 is not the critical ideal of any biorthogonal system (Theorem~\ref{thm:exact-critical-obstruction}),
 although it is isomorphic to a critical ideal; so being a critical ideal on prescribed positions is
@@ -210,7 +210,7 @@ lies in the ball, so $A=A\setminus[1,N]$ is contained in a union of $2m$ sets $E
 $\|y\|\leq\eta$. Thus $q=2m$, which does not depend on $\eta$, has the required property.
 \end{proof}
 
-\subsection{Gaussian estimates and a finite combination lemma}\label{sec:oci-gaussian}
+\subsection{Gaussian estimates and a combination lemma}\label{sec:oci-gaussian}
 
 Three facts on the standard Gaussian measure are used: the concentration of a Lipschitz function
 about its mean, a comparison of expected maxima of linear forms, and a lower bound for the expected
@@ -264,8 +264,9 @@ satisfy $\|a_i-a_k\|\geq\|b_i-b_k\|$ for all $i,k\leq L$. Then
 \begin{proof}
 \uses{def:standard-gaussian-measure, thm:integrals-with-parameter, thm:integration-by-parts-for-improper-integrals, thm:fubini, thm:mean-value, thm:hoelder-sums}
 \source{\cite[proof of Lemma~6.2]{LupiniCriticalIdeals2026}}
-The integrands are continuous and bounded by $\sum_i\|a_i\|\,\|x\|$ and $\sum_i\|b_i\|\,\|y\|$ (Theorem~\ref{thm:hoelder-sums} with both exponents equal to $2$), so
-they are integrable (Definition~\ref{def:standard-gaussian-measure}). Write $\gamma=\gamma_{N+N'}$ on
+The integrands are continuous, and by the Cauchy--Schwarz inequality
+(Theorem~\ref{thm:hoelder-sums} with both exponents equal to $2$) they are bounded by
+$\sum_i\|a_i\|\,\|x\|$ and $\sum_i\|b_i\|\,\|y\|$; so they are integrable (Definition~\ref{def:standard-gaussian-measure}). Write $\gamma=\gamma_{N+N'}$ on
 $\mathbb{R}^N\times\mathbb{R}^{N'}$, with points $(x,y)$; by
 Definition~\ref{def:standard-gaussian-measure} the two sides are the integrals of
 $\max_i\langle a_i,x\rangle$ and $\max_i\langle b_i,y\rangle$ with respect to $\gamma$. Fix
@@ -292,8 +293,8 @@ $\sum_i\bigl(|\langle a_i,x\rangle|/(2\sqrt{t_0})+|\langle b_i,y\rangle|/(2\sqrt
 Theorem~\ref{thm:integrals-with-parameter}(2), $\Phi$ is differentiable on $(0,1)$, and $\Phi'(t)$ is
 the integral of this derivative.
 
-For a continuously differentiable function $g\colon\mathbb{R}\to\mathbb{R}$ with $g$ and $g'$ bounded,
-Theorem~\ref{thm:integration-by-parts-for-improper-integrals}(2), with $u=g$ and
+Let $g\colon\mathbb{R}\to\mathbb{R}$ be continuously differentiable, with $g$ and $g'$ bounded.
+Part~(2) of Theorem~\ref{thm:integration-by-parts-for-improper-integrals}, with $u=g$ and
 $v(s)=-e^{-s^2/2}$, for which $uv$, $u'v$, and $uv'$ are integrable, gives
 \[
 \int_{\mathbb{R}}sg(s)e^{-s^2/2}\,ds=\int_{\mathbb{R}}g'(s)e^{-s^2/2}\,ds.
@@ -307,9 +308,11 @@ other coordinates, and integrating over them (Theorem~\ref{thm:fubini} and
 Definition~\ref{def:standard-gaussian-measure}), we get $\int x_jG\,d\gamma=\int\partial G/\partial x_j\,d\gamma$.
 Multiplying by $a_{i,j}$ and summing over $j$ and $i$,
 \[
+\begin{aligned}
 \int\sum_ip_i(Z)\langle a_i,x\rangle\,d\gamma
-=\lambda\sqrt t\int\Bigl(\sum_ip_i\|a_i\|^2-\sum_{i,k}p_ip_k\langle a_i,a_k\rangle\Bigr)d\gamma
-=\frac{\lambda\sqrt t}2\int\sum_{i,k}p_ip_k\|a_i-a_k\|^2\,d\gamma,
+&=\lambda\sqrt t\int\Bigl(\sum_ip_i\|a_i\|^2-\sum_{i,k}p_ip_k\langle a_i,a_k\rangle\Bigr)d\gamma\\
+&=\frac{\lambda\sqrt t}2\int\sum_{i,k}p_ip_k\|a_i-a_k\|^2\,d\gamma,
+\end{aligned}
 \]
 with $p_i=p_i(Z)$, the last equality because $\sum_kp_k=1$. In the same way
 $\int\sum_ip_i(Z)\langle b_i,y\rangle\,d\gamma=\frac{\lambda\sqrt{1-t}}2\int\sum_{i,k}p_ip_k\|b_i-b_k\|^2\,d\gamma$.
@@ -317,15 +320,15 @@ Hence
 \[
 \Phi'(t)=\frac\lambda4\int\sum_{i,k}p_i(Z)p_k(Z)\bigl(\|a_i-a_k\|^2-\|b_i-b_k\|^2\bigr)\,d\gamma\geq0.
 \]
-By the mean value theorem (Theorem~\ref{thm:mean-value}), $\Phi(1)\geq\Phi(0)$. As
-$Z_i(1;x,y)=\langle a_i,x\rangle$ and $Z_i(0;x,y)=\langle b_i,y\rangle$,
+By the mean value theorem (Theorem~\ref{thm:mean-value}), $\Phi(1)\geq\Phi(0)$. Here
+$Z_i(1;x,y)=\langle a_i,x\rangle$ and $Z_i(0;x,y)=\langle b_i,y\rangle$, so
 \[
 \int\max_i\langle a_i,x\rangle\,d\gamma_N(x)+\lambda^{-1}\log L\geq\Phi(1)\geq\Phi(0)\geq\int\max_i\langle b_i,y\rangle\,d\gamma_{N'}(y),
 \]
 and letting $\lambda\to\infty$ proves the lemma.
 \end{proof}
 
-\begin{lemma}[Expected maximum of independent coordinates]\label{lem:gaussian-maximum}
+\begin{lemma}[Expected maximum of Gaussian coordinates]\label{lem:gaussian-maximum}
 \uses{def:standard-gaussian-measure}
 \origin{\cite[proof of Lemma~6.2]{LupiniCriticalIdeals2026}}
 There is $L_0$ such that for every integer $L\geq L_0$
@@ -337,10 +340,10 @@ There is $L_0$ such that for every integer $L\geq L_0$
 \begin{proof}
 \uses{def:standard-gaussian-measure}
 \source{\cite[proof of Lemma~6.2]{LupiniCriticalIdeals2026}}
-Let $\Psi(t)=\gamma_1((-\infty,t])$. For $t\geq0$ we have $(t+(t+1)^{-1})^2\leq t^2+3$, so
+Let $\Psi(t)=\gamma_1((-\infty,t])$. For $t\geq0$ we have $(t+(t+1)^{-1})^2\leq t^2+3$, so, with
+$c=(2\pi)^{-1/2}e^{-3/2}$,
 \[
-1-\Psi(t)\geq(2\pi)^{-1/2}\int_t^{t+(t+1)^{-1}}e^{-s^2/2}\,ds\geq c(t+1)^{-1}e^{-t^2/2},\qquad
-c=(2\pi)^{-1/2}e^{-3/2}.
+1-\Psi(t)\geq(2\pi)^{-1/2}\int_t^{t+(t+1)^{-1}}e^{-s^2/2}\,ds\geq c(t+1)^{-1}e^{-t^2/2}.
 \]
 Let $t_L=\frac34\sqrt{\log L}$. By Definition~\ref{def:standard-gaussian-measure},
 $\gamma_L(\{x:\max_ix_i<t_L\})=\Psi(t_L)^L\leq\exp(-L(1-\Psi(t_L)))$, since $1-s\leq e^{-s}$, and
@@ -465,8 +468,11 @@ As $|F_J(x)-F_J(x')|\leq\max_B|\langle w_B,x-x'\rangle|\leq M\sqrt{qu}\,\|x-x'\|
 Cauchy--Schwarz inequality (Theorem~\ref{thm:hoelder-sums} with both exponents equal to $2$), Lemma~\ref{lem:gaussian-concentration}, applied to
 $-F_J/(M\sqrt{qu})$ with $r=au/(2M\sqrt{qu})$, gives
 \[
-\gamma_N(\{x:F_J(x)\leq au/2\})\leq\gamma_N\Bigl(\Bigl\{x:F_J(x)\leq\int F_J\,d\gamma_N-\frac{au}2\Bigr\}\Bigr)
-\leq\exp\Bigl(-\frac{a^2u}{8M^2q}\Bigr)\leq\exp\Bigl(-\frac{a^2n}{64M^2qD}\Bigr).
+\begin{aligned}
+\gamma_N(\{x:F_J(x)\leq au/2\})
+&\leq\gamma_N\Bigl(\Bigl\{x:F_J(x)\leq\int F_J\,d\gamma_N-\frac{au}2\Bigr\}\Bigr)\\
+&\leq\exp\Bigl(-\frac{a^2u}{8M^2q}\Bigr)\leq\exp\Bigl(-\frac{a^2n}{64M^2qD}\Bigr).
+\end{aligned}
 \]
 
 \emph{Choice of the vector.} By the binomial estimate with $m=2n$ and $\rho'=\beta/2$, there are at most
@@ -642,8 +648,8 @@ Proposition~\ref{prop:repeated-star-ideal}. So $\mathcal{J}$ is pathological
 
 Suppose that $\widehat{b}=(b_n,b_n^*)$ is an ideal Schauder basis of a Banach space $X$ with critical
 ideal $\mathcal{J}$. As $\mathcal{J}$ is $\boldsymbol{\Sigma}^0_2$, it is analytic
-(Proposition~\ref{prop:analytic-closure}), so the coordinates are continuous by
-Corollary~\ref{cor:analytic-critical-borel}; by Lemma~\ref{lem:continuous-coordinates},
+(Proposition~\ref{prop:analytic-closure}), so Corollary~\ref{cor:analytic-critical-borel} shows
+that the coordinates are continuous. Then, by Lemma~\ref{lem:continuous-coordinates},
 $\mathcal{J}$ is the error ideal of the remainders $R_n$, the span of the vectors $b_n$ is dense, and
 $X$ is separable. Every error set $D(x,\varepsilon)$ belongs to $\mathcal{J}$, so it contains only
 finitely many even numbers; that is, $R_{2k}x\to0$ for every $x\in X$. Let
@@ -708,10 +714,9 @@ shows that an ideal Schauder basis with continuous coordinates and critical idea
 $\mathcal{I}^{\mathrm{alt}}$ would give such a Schauder basis.
 \end{proof}
 
-The ideal $\mathcal{I}^{\mathrm{alt}}$ is the ideal $\mathcal{J}$ of
-Theorem~\ref{thm:exact-critical-obstruction}. By
-Proposition~\ref{prop:alternating-scalar-realisation}, the two assertions of the corollary are
-equivalent: the obstruction to the exact realisation of $\mathcal{J}$ by an ideal Schauder basis with
+Since $\mathcal{I}^{\mathrm{alt}}$ is the ideal $\mathcal{J}$ of
+Theorem~\ref{thm:exact-critical-obstruction}, the two assertions of the corollary are equivalent
+by Proposition~\ref{prop:alternating-scalar-realisation}: the obstruction to the exact realisation of $\mathcal{J}$ by an ideal Schauder basis with
 continuous coordinates is a scalar one. Theorem~\ref{thm:exact-critical-obstruction} does not assume
 continuous coordinates.
 
@@ -723,7 +728,7 @@ $\boldsymbol{\Sigma}^0_2$. Positive operators on a sequence lattice that vanish 
 unit vector have analytic P-ideals as error ideals; the summing system of the tree of finite
 sequences has such remainders and an improper error ideal.
 
-\begin{corollary}[Restrictions that obstruct realisation]\label{cor:restriction-obstruction}
+\begin{corollary}[Obstructions from restrictions]\label{cor:restriction-obstruction}
 \uses{def:ideal-countable-set, def:p-plus-ideal, def:borel-hierarchy, def:ideal-isomorphism, def:ideal-schauder-basis}
 \origin{\cite[Corollary~8.1]{LupiniCriticalIdeals2026}}
 \begin{enumerate}
@@ -862,7 +867,10 @@ Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Ba
 critical ideal $\mathcal{C}$ and remainders $R_n$, and put $q_n=\|R_n\|$ and
 $L_m=\{n:q_n\leq m\}$ for $m\in\mathbb{N}$. Then
 \[
-\mathcal{C}^\perp=\Bigl\{B\subseteq\mathbb{N}:\sup_{n\in B}q_n<\infty\Bigr\}=\bigcup_{m\geq1}\mathcal{P}(L_m),\qquad
+\mathcal{C}^\perp=\Bigl\{B\subseteq\mathbb{N}:\sup_{n\in B}q_n<\infty\Bigr\}=\bigcup_{m\geq1}\mathcal{P}(L_m)
+\]
+and
+\[
 \mathcal{C}^{\perp\perp}=\{A\subseteq\mathbb{N}:A\cap L_m\text{ is finite for every }m\},
 \]
 with $\sup\emptyset=0$. The ideal $\mathcal{C}$ is tall if and only if $q_n\to\infty$. The ideal
@@ -1055,8 +1063,9 @@ $\mathrm{Exh}(\varphi)$.
 \source{\cite[proof of Lemma~8.8]{LupiniCriticalIdeals2026}}
 The limit defining $\varphi_\infty$ exists, as the sequence decreases; $\varphi_\infty$ is monotone
 and subadditive, it does not change when a finite set is added or removed, and
-$\mathrm{Exh}(\varphi)=\{A:\varphi_\infty(A)=0\}$. As in the proof of
-Lemma~\ref{lem:generic-submeasure-errors}, $\mathcal{C}$ is the error ideal of the remainders, which
+$\mathrm{Exh}(\varphi)=\{A:\varphi_\infty(A)=0\}$. The proof of
+Lemma~\ref{lem:generic-submeasure-errors} shows that $\mathcal{C}$ is the error ideal of the
+remainders, which
 vanish eventually on the dense span of the vectors $a_n$. Choose $c$ with $0<c<\varphi_\infty(B)$, and
 write $B\subseteq G\cup D(x_1,\varepsilon_1)\cup\dots\cup D(x_m,\varepsilon_m)$ with $G$ finite; then
 $m\geq1$, as $B$ is infinite, and subadditivity gives $i$ with
@@ -1108,9 +1117,9 @@ the ideals $\mathcal{J}_k$, a contradiction. If $\mathcal{C}=\bigcup_k\mathcal{J
 $\mathcal{J}_k\subseteq\mathcal{C}$ analytic P-ideals, then $\mathcal{C}=\mathcal{J}_k$ for some $k$.
 \end{proof}
 
-By Proposition~\ref{prop:fsigma-cover-detection}, for $\boldsymbol{\Sigma}^0_2$ ideals the conclusion
-of Corollary~\ref{cor:critical-fsigma-cover} is equivalent to the following consequence of
-Lemma~\ref{lem:generic-submeasure-errors}: for every sequence of sets $B_k\in\mathcal{C}$ and lower
+Proposition~\ref{prop:fsigma-cover-detection} shows that, for $\boldsymbol{\Sigma}^0_2$ ideals,
+the conclusion of Corollary~\ref{cor:critical-fsigma-cover} is equivalent to the following
+statement, which is a consequence of Lemma~\ref{lem:generic-submeasure-errors}. For every sequence of sets $B_k\in\mathcal{C}$ and lower
 semicontinuous submeasures $\varphi_k$ with $\varphi_k(B_k)=\infty$, some member $D$ of $\mathcal{C}$
 satisfies $\varphi_k(D\cap B_k)=\infty$ for every $k$.
 

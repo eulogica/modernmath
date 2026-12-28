@@ -8,7 +8,7 @@ description: "Von Neumann algebras of type I: the factors are the full algebras 
 The von Neumann algebras of type I are the best understood: a factor of
 type I is a full algebra $B(H)$, and a general algebra of type I is a direct
 sum of tensor products $B(H_n)\mathbin{\bar\otimes}Z_n$ of full algebras with
-abelian von Neumann algebras ([](#sec-abelian-von-neumann)). They are
+[abelian von Neumann algebras](#sec-abelian-von-neumann). They are
 also the commutants of abelian von Neumann algebras, up to isomorphism.
 
 :::{prf:theorem} Factors of type I

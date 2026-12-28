@@ -1,5 +1,5 @@
 (sec-obstructions-critical-ideals)=
-# Obstructions to the realisation of critical ideals
+# Obstructions to realising critical ideals
 
 Not every analytic P-ideal on $\mathbb{N}$ is the critical ideal of an ideal Schauder basis. A star
 ideal on the half-subsets of finite sets, in which every fixed weight recurs on blocks of unbounded
@@ -8,8 +8,8 @@ size, is a proper pathological $\boldsymbol{\Sigma}^0_2$ P-ideal
 continuous linear functionals vanishing eventually on a dense subspace
 ({prf:ref}`thm-repeated-star-scalar-obstruction`). The proof combines a Baire category argument,
 which covers every set of small submeasure by a bounded number of threshold sets of vectors of small
-norm ({prf:ref}`lem-scalar-witness-topology`), with a finite combination lemma proved by Gaussian
-concentration and comparison ({prf:ref}`lem-star-scalar-combination`). Placed on the odd positions,
+norm ({prf:ref}`lem-scalar-witness-topology`), with a finite combination lemma
+({prf:ref}`lem-star-scalar-combination`), proved by Gaussian concentration and comparison. Placed on the odd positions,
 with only finite sets on the even ones, the star ideal becomes a $\boldsymbol{\Sigma}^0_2$ P-ideal that
 is not the critical ideal of any biorthogonal system ({prf:ref}`thm-exact-critical-obstruction`),
 although it is isomorphic to a critical ideal; so being a critical ideal on prescribed positions is
@@ -211,7 +211,7 @@ $\|y\|\leq\eta$. Thus $q=2m$, which does not depend on $\eta$, has the required 
 :::
 
 (sec-oci-gaussian)=
-## Gaussian estimates and a finite combination lemma
+## Gaussian estimates and a combination lemma
 
 Three facts on the standard Gaussian measure are used: the concentration of a Lipschitz function
 about its mean, a comparison of expected maxima of linear forms, and a lower bound for the expected
@@ -266,8 +266,9 @@ $$
 :::
 
 :::{prf:proof}
-The integrands are continuous and bounded by $\sum_i\|a_i\|\,\|x\|$ and $\sum_i\|b_i\|\,\|y\|$ ({prf:ref}`thm-hoelder-sums` with both exponents equal to $2$), so
-they are integrable ({prf:ref}`def-standard-gaussian-measure`). Write $\gamma=\gamma_{N+N'}$ on
+The integrands are continuous, and by the Cauchy–Schwarz inequality
+({prf:ref}`thm-hoelder-sums` with both exponents equal to $2$) they are bounded by
+$\sum_i\|a_i\|\,\|x\|$ and $\sum_i\|b_i\|\,\|y\|$; so they are integrable ({prf:ref}`def-standard-gaussian-measure`). Write $\gamma=\gamma_{N+N'}$ on
 $\mathbb{R}^N\times\mathbb{R}^{N'}$, with points $(x,y)$; by
 {prf:ref}`def-standard-gaussian-measure` the two sides are the integrals of
 $\max_i\langle a_i,x\rangle$ and $\max_i\langle b_i,y\rangle$ with respect to $\gamma$. Fix
@@ -299,8 +300,8 @@ $\sum_i\bigl(|\langle a_i,x\rangle|/(2\sqrt{t_0})+|\langle b_i,y\rangle|/(2\sqrt
 {prf:ref}`thm-integrals-with-parameter`(2), $\Phi$ is differentiable on $(0,1)$, and $\Phi'(t)$ is
 the integral of this derivative.
 
-For a continuously differentiable function $g\colon\mathbb{R}\to\mathbb{R}$ with $g$ and $g'$ bounded,
-{prf:ref}`thm-integration-by-parts-for-improper-integrals`(2), with $u=g$ and
+Let $g\colon\mathbb{R}\to\mathbb{R}$ be continuously differentiable, with $g$ and $g'$ bounded.
+Part (2) of {prf:ref}`thm-integration-by-parts-for-improper-integrals`, with $u=g$ and
 $v(s)=-e^{-s^2/2}$, for which $uv$, $u'v$, and $uv'$ are integrable, gives
 
 $$
@@ -317,9 +318,11 @@ other coordinates, and integrating over them ({prf:ref}`thm-fubini` and
 Multiplying by $a_{i,j}$ and summing over $j$ and $i$,
 
 $$
+\begin{aligned}
 \int\sum_ip_i(Z)\langle a_i,x\rangle\,d\gamma
-=\lambda\sqrt t\int\Bigl(\sum_ip_i\|a_i\|^2-\sum_{i,k}p_ip_k\langle a_i,a_k\rangle\Bigr)d\gamma
-=\frac{\lambda\sqrt t}2\int\sum_{i,k}p_ip_k\|a_i-a_k\|^2\,d\gamma,
+&=\lambda\sqrt t\int\Bigl(\sum_ip_i\|a_i\|^2-\sum_{i,k}p_ip_k\langle a_i,a_k\rangle\Bigr)d\gamma\\
+&=\frac{\lambda\sqrt t}2\int\sum_{i,k}p_ip_k\|a_i-a_k\|^2\,d\gamma,
+\end{aligned}
 $$
 
 with $p_i=p_i(Z)$, the last equality because $\sum_kp_k=1$. In the same way
@@ -330,8 +333,8 @@ $$
 \Phi'(t)=\frac\lambda4\int\sum_{i,k}p_i(Z)p_k(Z)\bigl(\|a_i-a_k\|^2-\|b_i-b_k\|^2\bigr)\,d\gamma\geq0.
 $$
 
-By the mean value theorem ({prf:ref}`thm-mean-value`), $\Phi(1)\geq\Phi(0)$. As
-$Z_i(1;x,y)=\langle a_i,x\rangle$ and $Z_i(0;x,y)=\langle b_i,y\rangle$,
+By the mean value theorem ({prf:ref}`thm-mean-value`), $\Phi(1)\geq\Phi(0)$. Here
+$Z_i(1;x,y)=\langle a_i,x\rangle$ and $Z_i(0;x,y)=\langle b_i,y\rangle$, so
 
 $$
 \int\max_i\langle a_i,x\rangle\,d\gamma_N(x)+\lambda^{-1}\log L\geq\Phi(1)\geq\Phi(0)\geq\int\max_i\langle b_i,y\rangle\,d\gamma_{N'}(y),
@@ -340,7 +343,7 @@ $$
 and letting $\lambda\to\infty$ proves the lemma.
 :::
 
-:::{prf:lemma} Expected maximum of independent coordinates
+:::{prf:lemma} Expected maximum of Gaussian coordinates
 :label: lem-gaussian-maximum
 
 There is $L_0$ such that for every integer $L\geq L_0$
@@ -351,11 +354,11 @@ $$
 :::
 
 :::{prf:proof}
-Let $\Psi(t)=\gamma_1((-\infty,t])$. For $t\geq0$ we have $(t+(t+1)^{-1})^2\leq t^2+3$, so
+Let $\Psi(t)=\gamma_1((-\infty,t])$. For $t\geq0$ we have $(t+(t+1)^{-1})^2\leq t^2+3$, so, with
+$c=(2\pi)^{-1/2}e^{-3/2}$,
 
 $$
-1-\Psi(t)\geq(2\pi)^{-1/2}\int_t^{t+(t+1)^{-1}}e^{-s^2/2}\,ds\geq c(t+1)^{-1}e^{-t^2/2},\qquad
-c=(2\pi)^{-1/2}e^{-3/2}.
+1-\Psi(t)\geq(2\pi)^{-1/2}\int_t^{t+(t+1)^{-1}}e^{-s^2/2}\,ds\geq c(t+1)^{-1}e^{-t^2/2}.
 $$
 
 Let $t_L=\frac34\sqrt{\log L}$. By {prf:ref}`def-standard-gaussian-measure`,
@@ -493,8 +496,11 @@ Cauchy–Schwarz inequality ({prf:ref}`thm-hoelder-sums` with both exponents equ
 $-F_J/(M\sqrt{qu})$ with $r=au/(2M\sqrt{qu})$, gives
 
 $$
-\gamma_N(\{x:F_J(x)\leq au/2\})\leq\gamma_N\Bigl(\Bigl\{x:F_J(x)\leq\int F_J\,d\gamma_N-\frac{au}2\Bigr\}\Bigr)
-\leq\exp\Bigl(-\frac{a^2u}{8M^2q}\Bigr)\leq\exp\Bigl(-\frac{a^2n}{64M^2qD}\Bigr).
+\begin{aligned}
+\gamma_N(\{x:F_J(x)\leq au/2\})
+&\leq\gamma_N\Bigl(\Bigl\{x:F_J(x)\leq\int F_J\,d\gamma_N-\frac{au}2\Bigr\}\Bigr)\\
+&\leq\exp\Bigl(-\frac{a^2u}{8M^2q}\Bigr)\leq\exp\Bigl(-\frac{a^2n}{64M^2qD}\Bigr).
+\end{aligned}
 $$
 
 *Choice of the vector.* By the binomial estimate with $m=2n$ and $\rho'=\beta/2$, there are at most
@@ -676,8 +682,8 @@ $w'(k)=w(2k-1)$, over the $w$ with $\mu_w\leq\psi$, so it is a nonpathological s
 
 Suppose that $\widehat{b}=(b_n,b_n^*)$ is an ideal Schauder basis of a Banach space $X$ with critical
 ideal $\mathcal{J}$. As $\mathcal{J}$ is $\boldsymbol{\Sigma}^0_2$, it is analytic
-({prf:ref}`prop-analytic-closure`), so the coordinates are continuous by
-{prf:ref}`cor-analytic-critical-borel`; by {prf:ref}`lem-continuous-coordinates`,
+({prf:ref}`prop-analytic-closure`), so {prf:ref}`cor-analytic-critical-borel` shows
+that the coordinates are continuous. Then, by {prf:ref}`lem-continuous-coordinates`,
 $\mathcal{J}$ is the error ideal of the remainders $R_n$, the span of the vectors $b_n$ is dense, and
 $X$ is separable. Every error set $D(x,\varepsilon)$ belongs to $\mathcal{J}$, so it contains only
 finitely many even numbers; that is, $R_{2k}x\to0$ for every $x\in X$. Let
@@ -739,10 +745,9 @@ shows that an ideal Schauder basis with continuous coordinates and critical idea
 $\mathcal{I}^{\mathrm{alt}}$ would give such a Schauder basis.
 :::
 
-The ideal $\mathcal{I}^{\mathrm{alt}}$ is the ideal $\mathcal{J}$ of
-{prf:ref}`thm-exact-critical-obstruction`. By
-{prf:ref}`prop-alternating-scalar-realisation`, the two assertions of the corollary are
-equivalent: the obstruction to the exact realisation of $\mathcal{J}$ by an ideal Schauder basis with
+Since $\mathcal{I}^{\mathrm{alt}}$ is the ideal $\mathcal{J}$ of
+{prf:ref}`thm-exact-critical-obstruction`, the two assertions of the corollary are equivalent
+by {prf:ref}`prop-alternating-scalar-realisation`: the obstruction to the exact realisation of $\mathcal{J}$ by an ideal Schauder basis with
 continuous coordinates is a scalar one. {prf:ref}`thm-exact-critical-obstruction` does not assume
 continuous coordinates.
 
@@ -755,7 +760,7 @@ $\boldsymbol{\Sigma}^0_2$. Positive operators on a sequence lattice that vanish 
 unit vector have analytic P-ideals as error ideals; the summing system of the tree of finite
 sequences has such remainders and an improper error ideal.
 
-:::{prf:corollary} Restrictions that obstruct realisation
+:::{prf:corollary} Obstructions from restrictions
 :label: cor-restriction-obstruction
 
 1. Let $\mathcal{I}$ be an ideal on $\mathbb{N}$, and let $H\subseteq\mathbb{N}$ with
@@ -894,7 +899,12 @@ critical ideal $\mathcal{C}$ and remainders $R_n$, and put $q_n=\|R_n\|$ and
 $L_m=\{n:q_n\leq m\}$ for $m\in\mathbb{N}$. Then
 
 $$
-\mathcal{C}^\perp=\Bigl\{B\subseteq\mathbb{N}:\sup_{n\in B}q_n<\infty\Bigr\}=\bigcup_{m\geq1}\mathcal{P}(L_m),\qquad
+\mathcal{C}^\perp=\Bigl\{B\subseteq\mathbb{N}:\sup_{n\in B}q_n<\infty\Bigr\}=\bigcup_{m\geq1}\mathcal{P}(L_m)
+$$
+
+and
+
+$$
 \mathcal{C}^{\perp\perp}=\{A\subseteq\mathbb{N}:A\cap L_m\text{ is finite for every }m\},
 $$
 
@@ -1080,8 +1090,9 @@ $\mathrm{Exh}(\varphi)$.
 :::{prf:proof}
 The limit defining $\varphi_\infty$ exists, as the sequence decreases; $\varphi_\infty$ is monotone
 and subadditive, it does not change when a finite set is added or removed, and
-$\mathrm{Exh}(\varphi)=\{A:\varphi_\infty(A)=0\}$. As in the proof of
-{prf:ref}`lem-generic-submeasure-errors`, $\mathcal{C}$ is the error ideal of the remainders, which
+$\mathrm{Exh}(\varphi)=\{A:\varphi_\infty(A)=0\}$. The proof of
+{prf:ref}`lem-generic-submeasure-errors` shows that $\mathcal{C}$ is the error ideal of the
+remainders, which
 vanish eventually on the dense span of the vectors $a_n$. Choose $c$ with $0<c<\varphi_\infty(B)$, and
 write $B\subseteq G\cup D(x_1,\varepsilon_1)\cup\dots\cup D(x_m,\varepsilon_m)$ with $G$ finite; then
 $m\geq1$, as $B$ is infinite, and subadditivity gives $i$ with
@@ -1131,9 +1142,9 @@ the ideals $\mathcal{J}_k$, a contradiction. If $\mathcal{C}=\bigcup_k\mathcal{J
 $\mathcal{J}_k\subseteq\mathcal{C}$ analytic P-ideals, then $\mathcal{C}=\mathcal{J}_k$ for some $k$.
 :::
 
-By {prf:ref}`prop-fsigma-cover-detection`, for $\boldsymbol{\Sigma}^0_2$ ideals the conclusion
-of {prf:ref}`cor-critical-fsigma-cover` is equivalent to the following consequence of
-{prf:ref}`lem-generic-submeasure-errors`: for every sequence of sets $B_k\in\mathcal{C}$ and lower
+{prf:ref}`prop-fsigma-cover-detection` shows that, for $\boldsymbol{\Sigma}^0_2$ ideals,
+the conclusion of {prf:ref}`cor-critical-fsigma-cover` is equivalent to the following
+statement, which is a consequence of {prf:ref}`lem-generic-submeasure-errors`. For every sequence of sets $B_k\in\mathcal{C}$ and lower
 semicontinuous submeasures $\varphi_k$ with $\varphi_k(B_k)=\infty$, some member $D$ of $\mathcal{C}$
 satisfies $\varphi_k(D\cap B_k)=\infty$ for every $k$.
 

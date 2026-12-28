@@ -17,7 +17,7 @@ This page contains the Schur complement ({prf:ref}`def-schur-complement`) and th
 block triangular matrices ({prf:ref}`def-block-triangular-matrix` and {prf:ref}`prop-block-triangular-matrices`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element and $K$ is a field. The notation for matrices is that of
-the page Determinants ([](#sec-determinants)). A block matrix is written with its blocks as entries. All matrices are assumed to
+the page [](#sec-determinants). A block matrix is written with its blocks as entries. All matrices are assumed to
 have sizes for which the expressions are defined.
 
 (sec-schur-complement-factorisation)=

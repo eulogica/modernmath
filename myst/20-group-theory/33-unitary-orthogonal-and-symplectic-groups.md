@@ -28,7 +28,7 @@ $\overline{st}=\bar t\,\bar s$ and $\bar{\bar s}=s$ for all $s,t\in S$. The iden
 commutative. An element $a$ of $R$ is *not a zero divisor* if $ar=0$ implies $r=0$ for all $r\in R$. The elements of $R^n$ are
 columns, on which matrices act from the left, and $1_n$ is the unit matrix. For a homomorphism of rings $\varphi$ and a matrix $A$ the
 entries of the matrix $\varphi(A)$ are the images of the entries of $A$. Sesquilinear forms are linear in the first and semilinear in the
-second variable, as on the page Sesquilinear and reflexive forms, adjoints, and isometries ([](#sec-sesquilinear-forms)).
+second variable, as on the page [](#sec-sesquilinear-forms).
 
 (sec-classical-groups-definitions)=
 ## The groups

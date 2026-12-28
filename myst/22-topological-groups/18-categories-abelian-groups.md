@@ -8,8 +8,8 @@ abelian groups form quasi-abelian categories that are not abelian, and many
 classes of abelian Polish groups form thick subcategories of the last one. We
 write $\mathbf{TAb}$ for the category of Hausdorff abelian topological groups,
 $\mathbf{LCAb}$ for its full subcategory of locally compact groups,
-$\mathbf{PAb}$ for the category of abelian Polish groups
-([](#sec-abelian)), and $\mathbf{LCPAb}$ for that of locally compact
+$\mathbf{PAb}$ for the category of
+[abelian Polish groups](#sec-abelian), and $\mathbf{LCPAb}$ for that of locally compact
 abelian Polish groups, all with the continuous homomorphisms as morphisms. The
 left heart of $\mathbf{PAb}$ is the subject of
 [](#sec-left-heart-polish).
