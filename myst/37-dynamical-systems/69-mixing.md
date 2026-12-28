@@ -949,13 +949,17 @@ preprint has not been refereed, its proof was not checked for this page, and not
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti; Mathlib has no definition of mixing. The definitions and most of the theorems are in
-the directory `TauCeti/Dynamics/Ergodic`: mixing along a filter in `Action/Mixing.lean`, its form for square integrable functions in
-`Action/Mixing/L2.lean`, mixing of higher order for maps in `MixingOfOrder.lean` and for groups in `Action/Mixing/Order.lean`, factors in
-`Factor/Mixing.lean`, and the endomorphisms of tori in `ToralEndomorphism/Mixing.lean`. The limits of correlations of several sets are in
+The formalisation links on this page point to Tau Ceti, except the one for the ergodicity of the rotations in
+{prf:ref}`ex-mixing-and-nonmixing-maps`(2), which leads to the file `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean` of Mathlib (by Yury
+Kudryashov). Mathlib has no definition of mixing. The definitions and most of the theorems are in the directory `TauCeti/Dynamics/Ergodic`:
+mixing along a filter in `Action/Mixing.lean`, its form for square integrable functions in `Action/Mixing/L2.lean`, mixing of higher order
+for maps in `MixingOfOrder.lean` and for groups in `Action/Mixing/Order.lean`, factors in `Factor/Mixing.lean`, and the endomorphisms of
+tori in `ToralEndomorphism/Mixing.lean`. The limits of correlations of several sets are in
 `TauCeti/MeasureTheory/Measure/CorrelationApproximation.lean` (all by the Tau Ceti contributors). There the generating family is a ring of
 sets, and {prf:ref}`lem-correlations-on-a-pi-system` has a $\pi$-system. Mixing along a filter is defined there for every type that acts,
-without a multiplication, and for every measure, and the invariance of the measure is not a part of the definition. The criterion with
-single sets, the theorems on closed subgroups and on equicontinuous actions, and the mixing of every order of the ergodic toral
-endomorphisms are not in these files. Of {prf:ref}`thm-ledrappier-example` the second half, that the action is not mixing of order $2$, is
-in `TauCeti/Examples/Dynamics/Ergodic/Mixing/Ledrappier.lean`.
+without a multiplication, and for every measure, and the invariance of the measure is not a part of the definition. Mixing along the inverse
+elements, the criterion with single sets, the powers of mixing maps, the theorems on closed subgroups and on equicontinuous actions, the
+consequence for open sets, the comparison of a map with an action of $\mathbb{Z}$ for the higher orders, and the mixing of every order of
+the ergodic toral endomorphisms are not in these files. Examples are in the directory `TauCeti/Examples/Dynamics/Ergodic/Mixing`. Its file
+`Ledrappier.lean` proves of {prf:ref}`thm-ledrappier-example` that the action preserves the measure and is not mixing of order $2$, but not
+that it is mixing.

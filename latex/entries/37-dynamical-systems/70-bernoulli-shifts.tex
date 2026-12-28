@@ -559,12 +559,18 @@ elements of a Polish space, Kerr and Li prove mixing with cylinder sets \cite[Se
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. The files are in the directory \nolinkurl{TauCeti/Probability/Ergodic/Bernoulli}:
-actions by reindexing maps and mixing in \nolinkurl{Mixing/Basic.lean}, mixing of every order in \nolinkurl{Mixing/Order.lean} for groups
-and in \nolinkurl{Mixing/ShiftOrder.lean} for maps, ergodicity in \nolinkurl{Shift.lean}, \nolinkurl{TwoSided.lean}, and
-\nolinkurl{Action.lean}, and the measure of Example~\ref{ex:paired-letters} in \nolinkurl{Block.lean}; the invariance of the product
-measures is in \nolinkurl{TauCeti/Probability/ProductMeasure.lean} (all by the Tau Ceti contributors). The proofs on this page follow the
-same line, with cylinder sets whose sets of indices are disjoint. The conditions on the reindexing maps are stated there for pairs of finite
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the infinite products of probability measures are defined
+in \nolinkurl{Mathlib/Probability/ProductMeasure.lean}, and their images under injective maps of the indices are in
+\nolinkurl{Mathlib/Probability/Independence/InfinitePi.lean} (both by Etienne Marion). The two-sided shift is a case of the shift maps of
+\nolinkurl{Mathlib/Dynamics/SymbolicDynamics/Basic.lean} (by Silvère Gangloff), and the action of a group on the families of letters is in
+\nolinkurl{Mathlib/Algebra/Group/Action/Basic.lean} (by Chris Hughes). The theorems on mixing and ergodicity are in the directory
+\nolinkurl{TauCeti/Probability/Ergodic/Bernoulli}: actions by reindexing maps and mixing in \nolinkurl{Mixing/Basic.lean}, mixing of every
+order in \nolinkurl{Mixing/Order.lean} for groups and in \nolinkurl{Mixing/ShiftOrder.lean} for maps, ergodicity in \nolinkurl{Shift.lean},
+\nolinkurl{TwoSided.lean}, and \nolinkurl{Action.lean}, and the measure of Example~\ref{ex:paired-letters} in \nolinkurl{Block.lean}. The
+ergodicity in Example~\ref{ex:generalised-bernoulli-actions}(4) is in
+\nolinkurl{TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Ergodic.lean} (all by the Tau Ceti contributors). The proofs of mixing
+on this page follow the same line as those in Tau Ceti, with cylinder sets whose sets of indices are disjoint; the ergodicity of the
+one-sided shift is deduced there from Kolmogorov's zero-one law. The conditions on the reindexing maps are stated there for pairs of finite
 sets of indices, which is equivalent to the conditions for pairs of indices on this page. Neumann's lemma, the converse statements in
 Proposition~\ref{prop:reindexing-actions-that-are-not-mixing} and Corollary~\ref{cor:orbits-stabilisers-and-bernoulli-actions}, and the
 general case of Theorem~\ref{thm:independent-blocks-and-the-shift} are not in these files.
