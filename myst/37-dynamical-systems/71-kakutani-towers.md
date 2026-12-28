@@ -1,13 +1,13 @@
 (sec-kakutani-towers)=
 # Kakutani towers
 
-A Kakutani tower is built from a map $S$ of a space $Y$ and a function $h$ on $Y$ whose values are positive integers. Above every point $y$
-stand $h(y)$ points, one above the other, and the tower map moves each of them up by one level, except the highest one, which it moves to
-the lowest point above $S(y)$. For example, let $S$ be a cyclic permutation of three points, and let the heights be $1$, $2$, and $4$. Then
-the tower has seven points, and the tower map permutes them cyclically. If $S$ preserves a measure, then the tower map preserves the measure
-that is obtained by adding the measures of the levels, and the tower has the total mass $\int h$. The construction reverses the passage from
-a map to an induced map: the tower map induces $S$ on the lowest level, and a map $T$ can be recovered, under conditions that are given
-below, from the map that it induces on a set $A$ and from the return times to $A$.
+A Kakutani tower over a map of a space is a larger system, in which a column of finitely many levels stands above every point of the space.
+A point climbs through its column one level at a time, and from the top of the column above $y$ it goes to the bottom of the column above
+the image of $y$ under the map. For example, let the map be a cyclic permutation of three points, and let the columns have the heights $1$,
+$2$, and $4$. Then the tower has seven points, and they are permuted cyclically. If the map $S$ preserves a measure, then the tower has an
+invariant measure as well, which is the given measure on each level, and its total mass is the integral of the height. The construction
+reverses the passage from a map to the map that it induces on a set: the tower map induces $S$ on the lowest level, and a map $T$ can be
+recovered, under conditions that are given below, from the map that it induces on a set $A$ and from the return times to $A$.
 
 This page contains, as its main results, the theorem that the tower map preserves the measure of the tower if and only if $S$ preserves the
 given measure ({prf:ref}`thm-invariant-measures-of-kakutani-towers`); the theorem that the tower map is nonsingular, conservative,
@@ -15,15 +15,16 @@ quasi-ergodic, or ergodic if and only if $S$ is ({prf:ref}`thm-ergodicity-of-kak
 preserves a measure is a factor of the tower over the map that it induces on a set visited by almost every orbit
 ({prf:ref}`thm-tower-over-the-induced-map`), with the case of finite measures
 ({prf:ref}`cor-tower-over-the-induced-map-for-finite-measures`); the theorem that it is isomorphic to this tower if it is bijective with a
-measurable inverse ({prf:ref}`thm-bijective-maps-as-kakutani-towers`), with the case of ergodic maps
+measurable inverse ({prf:ref}`thm-bijective-maps-as-kakutani-towers`), with the case of ergodic maps that preserve a finite measure
 ({prf:ref}`cor-ergodic-maps-as-kakutani-towers`); and the theorem that a bijective, conservative, and ergodic map $T$ with a measurable
 inverse is a tower over $S$ if and only if $S$ is induced by $T$, up to isomorphism ({prf:ref}`thm-kakutani-towers-and-induced-maps`).
 
 It also contains the definition of Kakutani towers ({prf:ref}`def-kakutani-tower`); their total mass
 ({prf:ref}`prop-mass-of-a-kakutani-tower`); the preimages under the tower map ({prf:ref}`prop-preimages-under-tower-maps`) and its iterates
 ({prf:ref}`prop-iterates-of-tower-maps`); the return to the base ({prf:ref}`cor-return-to-the-base-of-a-tower`); the invariant probability
-measure of a tower of finite mass ({prf:ref}`cor-normalised-measure-of-a-kakutani-tower`); towers all of whose heights are at least a given
-number ({prf:ref}`cor-kakutani-towers-with-large-heights`); and examples ({prf:ref}`ex-kakutani-towers`).
+measure of a tower of finite mass ({prf:ref}`cor-normalised-measure-of-a-kakutani-tower`); the representation of aperiodic maps by towers
+all of whose heights are at least a given number ({prf:ref}`cor-kakutani-towers-with-large-heights`); and examples
+({prf:ref}`ex-kakutani-towers`).
 
 **Conventions.** The conventions are those of [](#sec-factors-and-isomorphisms-of-measure-preserving-maps) and
 [](#sec-return-times-and-induced-maps). In particular $\mathbb{N}=\{0,1,2,\dots\}$, measure spaces satisfy no condition of finiteness, a set
@@ -68,9 +69,9 @@ $Y_h$ form a $\sigma$-algebra, and $\nu_h$ is countably additive. The set $Y_h$ 
 is the restriction of the product of $\nu$ and the counting measure on $\mathbb{N}$: for a measurable set $E\subseteq Y\times\mathbb{N}$ the
 product measure is the integral of the number of the integers $k$ with $(y,k)\in E$ ({prf:ref}`def-product-measure`).
 
-A Kakutani tower is a new space, its height varies from point to point, and it is the union of its levels. A Rokhlin tower
-({prf:ref}`def-rokhlin-tower`) is something else: a finite sequence of disjoint preimages of one set under a map that is given in advance.
-All its points have the same height, and its levels need not cover the space.
+Kakutani towers have to be distinguished from Rokhlin towers ({prf:ref}`def-rokhlin-tower`): a Rokhlin tower is a finite sequence of
+disjoint preimages of one set under a map of a given space, so that its columns have the same height and its levels need not cover the
+space, while a Kakutani tower is a new space, the union of its levels, and the heights of its columns can vary from point to point.
 
 :::{prf:proposition} Total mass of a tower
 :label: prop-mass-of-a-kakutani-tower
@@ -142,6 +143,9 @@ corollary it takes $S$ to the restriction of the induced map. So $S$ can be reco
 
 (sec-kakutani-towers-invariant-measures)=
 ## Invariant measures and ergodicity
+
+The tower map and the map $S$ share the properties that ergodic theory studies first: they preserve their measures, are conservative, or are
+ergodic at the same time.
 
 :::{prf:theorem} Invariant measures of towers
 :label: thm-invariant-measures-of-kakutani-towers
@@ -259,7 +263,7 @@ $\pi(S_h(x,k))=T_A(x)=T^{k+1}(x)=T(\pi(x,k))$. The remaining points are those of
 
 In particular $\int h\,d\mu_A=\mu(X)$, which is contained in {prf:ref}`thm-measure-from-the-levels-over-a-set` as well. The condition on the
 orbits cannot be omitted, since $\pi(z)$ lies in $\bigcup_{n\geq0}T^{-n}(A)$ for almost every point $z$ of the tower. The theorem can fail
-for maps that are not conservative. For the map $x\mapsto x+1$ of $\mathbb{Z}$ with counting measure and $A=\mathbb{N}$ all return times are
+for maps that are not conservative: for the map $x\mapsto x+1$ of $\mathbb{Z}$ with counting measure and $A=\mathbb{N}$ all return times are
 $1$, and the tower is the map $x\mapsto x+1$ of $\mathbb{N}$, which does not preserve counting measure.
 
 :::{prf:corollary} The tower over the induced map for finite measures
@@ -313,9 +317,9 @@ set, and since $\pi$ is measure-preserving, $\mu(X\setminus X_0)=0$. We have $T(
 set $B\subseteq X_0$ the set $Z_0\cap\pi^{-1}(B)$ has the measure $(\mu_A)_h(\pi^{-1}(B))=\mu(B)$.
 :::
 
-If a set $A$ satisfies the condition of the theorem, then almost every orbit $\{T^n(x):n\in\mathbb{Z}\}$ meets $A$; such sets are also
-called complete sections of $T$. If $T$ is not bijective, then the tower over the induced map can be a proper extension of $T$
-({prf:ref}`ex-kakutani-towers`(3)).
+A set $A\in\mathcal{A}$ that meets the orbit $\{T^n(x):n\in\mathbb{Z}\}$ of almost every point $x$ is also called a complete section of $T$.
+So the theorem says that $T$ is isomorphic to the tower over the map that it induces on an arbitrary complete section. If $T$ is not
+bijective, then the tower over the induced map can be a proper extension of $T$ ({prf:ref}`ex-kakutani-towers`(3)).
 
 :::{prf:corollary} Ergodic maps as Kakutani towers
 :label: cor-ergodic-maps-as-kakutani-towers
@@ -332,9 +336,9 @@ every orbit visits $A$, and {prf:ref}`thm-bijective-maps-as-kakutani-towers` app
 
 If $\mu$ is infinite and $T$ is conservative and ergodic for $\mu$, then the same conclusion holds, by {prf:ref}`thm-orbits-of-ergodic-maps`
 and {prf:ref}`thm-bijective-maps-as-kakutani-towers`. In both cases $S$ is ergodic for $\mu_A$
-({prf:ref}`thm-ergodicity-of-induced-maps`(1)), and $\int h\,d\mu_A=\mu(X)$. So a conservative and ergodic map with an infinite measure,
-bijective and with a measurable inverse, is a tower over an ergodic map with a height function that is not integrable. If $\mu$ is
-$\sigma$-finite, one can choose $A$ of finite measure, and then $S$ preserves a finite measure.
+({prf:ref}`thm-ergodicity-of-induced-maps`(1)), and $\int h\,d\mu_A=\mu(X)$. If $\mu$ is infinite and $\sigma$-finite, one can choose $A$
+with $0<\mu(A)<\infty$. So a conservative and ergodic map with such a measure, bijective and with a measurable inverse, is a tower over an
+ergodic map that preserves a finite measure, with a height function that is not integrable.
 
 :::{prf:corollary} Towers with large heights
 :label: cor-kakutani-towers-with-large-heights
@@ -352,9 +356,12 @@ $A$, and $\tau_A(x)<\infty$ for every $x\in A$. Since $A\cap T^{-j}(A)=\varnothi
 claim follows from {prf:ref}`thm-bijective-maps-as-kakutani-towers`.
 :::
 
-The Rokhlin lemma ({prf:ref}`thm-rokhlin-lemma`) can be read off from such a tower if the measure is finite: above each point of the base
-one cuts the column into blocks of $n$ consecutive levels, and if the heights are much greater than $n$, then the points that are left over
-form a set of small measure.
+The Rokhlin lemma ({prf:ref}`thm-rokhlin-lemma`) can be read off from such a tower if the measure is finite: one cuts the column above each
+point of the base into blocks of $n$ consecutive levels, and if all the heights are much greater than $n$, then the points that are left
+over form a set of small measure.
+
+By {prf:ref}`cor-return-to-the-base-of-a-tower` the map $S$ is induced by every tower over $S$. The next theorem says that, up to
+isomorphism, these towers are the only conservative and ergodic maps with a measurable inverse that induce $S$.
 
 :::{prf:theorem} Kakutani towers and induced maps
 :label: thm-kakutani-towers-and-induced-maps
@@ -388,9 +395,16 @@ $y\in Y_0$. It is measurable in both directions, and it respects the measures, b
 isomorphic modulo null sets, and (a) follows with {prf:ref}`prop-isomorphism-modulo-null-sets-is-an-equivalence-relation`.
 :::
 
-Two bijective, ergodic maps with measurable inverses that preserve probability measures are called *Kakutani equivalent* if there are sets
-of positive measure on which they induce isomorphic maps; compare Remark {prf:ref}`rem-kakutani`. By the theorem two such maps are Kakutani
-equivalent if and only if they are isomorphic modulo null sets to towers over the same map.
+Let $T_1$ and $T_2$ be bijective maps with measurable inverses that are ergodic for the probability measures $\mu_1$ and $\mu_2$. They are
+called *Kakutani equivalent* if there are sets $A_1$ and $A_2$ of positive measure such that the map that $T_1$ induces on $A_1$ is
+isomorphic modulo null sets to the map that $T_2$ induces on $A_2$, for the probability measures that are proportional to $\mu_1$ on $A_1$
+and to $\mu_2$ on $A_2$; compare Remark {prf:ref}`rem-kakutani`. The numbers $\mu_1(A_1)$ and $\mu_2(A_2)$ need not be equal. The maps $T_1$
+and $T_2$ are Kakutani equivalent if and only if there is a map $S$ that preserves a probability measure $\nu$ such that both are isomorphic
+modulo null sets to towers over $S$, for the normalised measures of {prf:ref}`cor-normalised-measure-of-a-kakutani-tower`. For let $T_i$ be
+isomorphic to the tower with the height function $h_i$, and let $c_i=\big(\int h_i\,d\nu\big)^{-1}$. The normalised measure of the tower
+belongs to the measure $c_i\nu$ on the base. So by the theorem $S$ is isomorphic, for $c_i\nu$, to the map that $T_i$ induces on a set
+$A_i$, and hence for $\nu$ if the measure on $A_i$ is normalised. Conversely one takes for $S$ the map that $T_1$ induces on $A_1$, with the
+normalised measure, and applies the theorem to $T_1$ and to $T_2$.
 
 (sec-kakutani-towers-examples)=
 ## Examples
@@ -415,7 +429,7 @@ base is invariant under $S_h^q$. Its measure is $1$, and the measure of its comp
 
 (2) The map $E_2$ is ergodic for $\lambda$ ({prf:ref}`ex-eigenvalues-on-the-circle`(2)), and conservative by
 {prf:ref}`thm-finite-invariant-measures-are-conservative`(2). So the tower is conservative and ergodic by
-{prf:ref}`thm-ergodicity-of-kakutani-towers`. For $k\geq2$ we have $h\geq k$ on the image of $(0,\frac1k]$, and hence
+{prf:ref}`thm-ergodicity-of-kakutani-towers`. For $k\geq2$ the set $\{h\geq k\}$ is the image of $(0,\frac1k]$, and hence
 $\lambda_h(\mathbb{T}_h)=\int h\,d\lambda=\sum_{k\geq1}\lambda(\{h\geq k\})=\sum_{k\geq1}\frac1k=\infty$.
 
 (3) The tower is an extension of $E_2$ by {prf:ref}`cor-tower-over-the-induced-map-for-finite-measures` and
@@ -431,23 +445,31 @@ image under $E_2$. This is a contradiction.
 
 % history
 
-The towers have their origin in the theory of flows. Ambrose proved in 1941 that every measurable, ergodic flow is isomorphic to a flow
-built under a function, in which a point moves upwards with unit speed below the graph of a positive function and, when it reaches the
-graph, jumps to the base according to a given transformation; he adds that von Neumann had introduced such flows in a special case (p. 723
-of {cite}`Ambrose1941`). Ambrose and Kakutani extended the theorem in 1942 to flows on finite measure spaces that need not be ergodic, under
-conditions of separability (p. 25 of {cite}`AmbroseKakutani1942`).
+The towers have their origin in the theory of flows. In the search for ergodic flows with a purely continuous spectrum, von Neumann
+considered in 1932 the following flows: a point moves upwards with unit speed below the graph of a function $f$ on the unit interval, which
+has values between two positive constants, and when it reaches the graph above $u$, it jumps to the base point $u+\gamma$ modulo $1$ (p. 636
+of {cite}`vonNeumann1932Operatorenmethode`). Ambrose put an arbitrary invertible measure-preserving transformation in the place of this
+rotation. He proved in 1941 that every measurable, ergodic flow on a finite and complete measure space is isomorphic to such a flow built
+under a function, if some measurable set is neither a null set nor the complement of one (pp. 723–725 of {cite}`Ambrose1941`). Ambrose and
+Kakutani extended the theorem in 1942 to flows on finite measure spaces that need not be ergodic, under conditions of separability (p. 25 of
+{cite}`AmbroseKakutani1942`). Cornfeld and Sinai trace the idea of such representations back to Poincaré's first return map for the
+transversals of a vector field (p. 26 of {cite}`CornfeldSinai1989`).
 
 Kakutani's paper of 1943 on induced transformations calls an ergodic transformation a derivative of another one if it is isomorphic to a
-transformation induced by it, and calls two transformations equivalent if they have a common derivative (pp. 637–638 of
-{cite}`Kakutani1943`). It also considers the flows built under a function over such transformations (p. 640 of {cite}`Kakutani1943`).
-Weiss's article on the work of Rokhlin describes the tower over a set of positive measure for an ergodic transformation and calls it
-Kakutani's skyscraper (p. 620 of {cite}`Weiss1989Rokhlin`).
+transformation induced by it (p. 637 of {cite}`Kakutani1943`). According to a result that he credits to von Neumann, two ergodic
+transformations have a common derivative if and only if both are derivatives of a third one, and in this case he calls them equivalent
+(Lemma 4, p. 638 of {cite}`Kakutani1943`). His isomorphisms preserve the measures, which he does not normalise. The main theorem of the
+paper says that two ergodic transformations are equivalent if and only if the flows that are built over them under integrable functions are
+the same up to isomorphism (p. 640 of {cite}`Kakutani1943`); the results are stated without proofs. Weiss's article on the work of Rokhlin
+describes the tower over a set of positive measure for an ergodic transformation and calls it Kakutani's skyscraper (p. 620 of
+{cite}`Weiss1989Rokhlin`).
 
-Cornfeld and Sinai define the integral automorphism $T^f$ that belongs to an automorphism $T$ and an integrable function $f$ with positive
-integer values, which is the tower with the normalised measure. They state that $T$ is recovered as the automorphism that $T^f$ induces on
-the base, and that the integral and the induced automorphisms of an ergodic automorphism are ergodic (p. 25 of {cite}`CornfeldSinai1989`).
-They define the equivalence of two automorphisms by isomorphic induced automorphisms or by isomorphic integral automorphisms, and state that
-the two conditions are equivalent (Definition 5.1, p. 51 of {cite}`CornfeldSinai1989Entropy`).
+Cornfeld and Sinai define the integral automorphism $T^f$ that belongs to an automorphism $T$ of a probability space and an integrable
+function $f$ with positive integer values, which is the tower with the normalised measure. They state that $T$ is recovered as the
+automorphism that $T^f$ induces on the base, and that the integral and the induced automorphisms of an ergodic automorphism are ergodic (p.
+25 of {cite}`CornfeldSinai1989`). They define the equivalence of two ergodic automorphisms of Lebesgue spaces by isomorphic induced
+automorphisms, with normalised measures, or by isomorphic integral automorphisms, and state that the two conditions are equivalent
+(Definition 5.1, p. 51 of {cite}`CornfeldSinai1989Entropy`).
 
 In the survey of Danilenko and Silva the tower is a discrete analogue of the flow built under a function. For invertible nonsingular
 transformations of standard Borel spaces with $\sigma$-finite measures they state, without a proof, that the tower is nonsingular, that it
