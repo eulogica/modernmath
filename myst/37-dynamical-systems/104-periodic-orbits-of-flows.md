@@ -1,28 +1,29 @@
 (sec-periodic-orbits-of-flows)=
 # Periodic orbits of flows
 
-A point of a flow of the real line is periodic if the flow brings it back to its place after some positive time. On a $T_1$ space, the
-return times of a periodic point that is not a rest point are the integral multiples of a least positive one, the minimal period, and the
-orbit of the point is homeomorphic to a circle. For example, for the flow of the rotations about the origin of the plane, every point other
-than the origin has the minimal period $2\pi$, and its orbit is a circle about the origin. For the flow
-$\varphi_t(z,w)=(e^{it}z,e^{i\alpha t}w)$ of $\mathbb{C}^2$ with a real number $\alpha$, a point with $z\neq0$ and $w\neq0$ is periodic if
-and only if $\alpha$ is rational.
+A point is periodic under a flow of the real line if the flow brings it back to its place after some positive time. The times at which the
+point is at its place are its periods. On a $T_1$ space the periods of a periodic point that is not a rest point are the integral multiples
+of a least positive one, the minimal period, and the orbit of the point is homeomorphic to a circle. For example, let a flow turn the plane
+about the origin by the angle $t$ in the time $t$. Then every point other than the origin has the minimal period $2\pi$, and its orbit is a
+circle about the origin. For the flow $\varphi_t(z,w)=(e^{it}z,e^{i\alpha t}w)$ of $\mathbb{C}^2$ with a real number $\alpha$, a point with
+$z\neq0$ and $w\neq0$ is periodic if and only if $\alpha$ is rational.
 
-A trajectory runs through a periodic orbit again and again. If one follows it for a given period, then it runs through the orbit once or
-several times. This leads to the notion of a closed orbit: a periodic orbit together with one of its positive periods. The number of times
-that the orbit is run through is the multiplicity, the quotient of the period and the minimal period.
+The trajectory of a periodic point that is not a rest point runs through the orbit again and again. In the course of a given positive period
+it runs through the orbit once or several times. This leads to the notion of a closed orbit, which is a periodic orbit together with one of
+its positive periods. The number of times that the orbit is run through is the multiplicity of the closed orbit. It is the quotient of the
+given period and the minimal period.
 
-This page contains, as its main results, the description of the periods of a point ({prf:ref}`thm-minimal-period-of-a-flow`); the theorem
-that periodic orbits in $T_1$ spaces are circles ({prf:ref}`thm-periodic-orbits-are-circles`); the theorem that in Hausdorff spaces the
-periodic points are the points with a compact orbit ({prf:ref}`thm-compact-orbits-are-periodic`); the description of closed orbits as
-iterates of primitive ones ({prf:ref}`thm-primitive-closed-orbits`) and by maps of circles
-({prf:ref}`thm-circle-parametrisation-of-closed-orbits`); and the periods of a map of the plane with a constant end
-({prf:ref}`thm-periods-of-maps-with-a-constant-end`).
+This page contains, as its main results, the theorem that on a $T_1$ space the periods of a point that is not a rest point are the integral
+multiples of its minimal period ({prf:ref}`thm-minimal-period-of-a-flow`); the theorem that periodic orbits in $T_1$ spaces are circles
+({prf:ref}`thm-periodic-orbits-are-circles`); the theorem that in Hausdorff spaces the periodic points are the points with a compact orbit
+({prf:ref}`thm-compact-orbits-are-periodic`); the description of closed orbits as iterates of primitive ones
+({prf:ref}`thm-primitive-closed-orbits`) and by maps of circles ({prf:ref}`thm-circle-parametrisation-of-closed-orbits`); and the theorem on
+the periods of a map on the plane that tends to a constant at one end ({prf:ref}`thm-periods-of-maps-with-a-constant-end`).
 
 It also contains the definition of periods and minimal periods ({prf:ref}`def-periods-of-a-flow`); the group of the periods of a point
-({prf:ref}`prop-group-of-periods`); the three kinds of orbits ({prf:ref}`cor-three-kinds-of-orbits`); the periods after an equivariant map,
-after a change of time, and in a product ({prf:ref}`prop-periods-under-maps-and-changes-of-time`); the time maps on a periodic orbit
-({prf:ref}`prop-time-maps-on-a-periodic-orbit`); the definition of closed orbits, multiplicities, and iterates
+({prf:ref}`prop-group-of-periods`); the three kinds of orbits ({prf:ref}`cor-three-kinds-of-orbits`); the periods of images under
+equivariant maps, after a change of time, and in products ({prf:ref}`prop-periods-under-maps-and-changes-of-time`); the time maps on a
+periodic orbit ({prf:ref}`prop-time-maps-on-a-periodic-orbit`); the definition of closed orbits, multiplicities, and iterates
 ({prf:ref}`def-closed-orbit-of-a-flow`) and the rules for them ({prf:ref}`prop-multiplicities-of-iterates`); translation flows on spaces of
 maps ({prf:ref}`prop-translation-flows`) and the periods of a continuous map ({prf:ref}`cor-periods-of-continuous-maps`); and examples
 ({prf:ref}`ex-periodic-orbits-of-flows`). Limits of periodic orbits and lower bounds for periods are the subject of
@@ -50,7 +51,8 @@ positive periods of $x$ if $x$ is periodic, and it is $0$ if $x$ is not periodic
 a *periodic orbit*.
 :::
 
-So $p_\varphi(x)=0$ if $x$ is a rest point, and also if $x$ never returns.
+So $p_\varphi(x)=0$ if $x$ is a rest point, and also if $x$ is not periodic. The periods of a point form a group. For flows of the real line
+the closed subgroups of $\mathbb{R}$ then show which sets of periods are possible.
 
 :::{prf:proposition} The group of the periods
 :label: prop-group-of-periods
@@ -94,12 +96,12 @@ $p_\varphi(x)=0$ by definition. If $x$ is periodic and not a rest point, then th
 (1), and so $p_\varphi(x)>0$.
 :::
 
-So the minimal period of a periodic point that is not a rest point is the least positive period of the point. It is enough here that $X$ is
-a $T_0$ space. The $T_1$ axiom is used only for the fact that $P_\varphi(x)$ is closed, and this holds in every $T_0$ space. Let $t$ be a
-point of the closure of $P_\varphi(x)$. Then $\varphi_t(x)$ belongs to the closure of $\{x\}$, because the trajectory of $x$ is continuous.
-Also $-t$ belongs to the closure of $P_\varphi(x)$, and so $\varphi_{-t}(x)$ belongs to the closure of $\{x\}$. The homeomorphism
-$\varphi_t$ takes $\varphi_{-t}(x)$ to $x$ and $x$ to $\varphi_t(x)$. So $x$ belongs to the closure of $\{\varphi_t(x)\}$, and
-$\varphi_t(x)=x$ if $X$ is a $T_0$ space. Without a separation axiom there may be no least positive period
+So the minimal period of a periodic point that is not a rest point is the least positive period of the point. The theorem also holds in
+every $T_0$ space, because the proof uses the $T_1$ axiom only for the fact that $P_\varphi(x)$ is closed, and this is true in $T_0$ spaces
+as well. Indeed, let $t$ be a point of the closure of $P_\varphi(x)$. Then $\varphi_t(x)$ belongs to the closure of $\{x\}$, because the
+trajectory of $x$ is continuous. Since $P_\varphi(x)$ is a group, $-t$ also belongs to its closure, and so $\varphi_{-t}(x)$ belongs to the
+closure of $\{x\}$. The homeomorphism $\varphi_t$ takes $\varphi_{-t}(x)$ to $x$ and $x$ to $\varphi_t(x)$. So $x$ belongs to the closure of
+$\{\varphi_t(x)\}$. Hence $\varphi_t(x)=x$, since $X$ is a $T_0$ space. Without a separation axiom there need not be a least positive period
 ({prf:ref}`ex-periodic-orbits-of-flows`(4)).
 
 :::{prf:corollary} The three kinds of orbits
@@ -120,8 +122,9 @@ gives (b) for the periodic points that are not rest points, and (c) for the poin
 is clear, and the three cases exclude each other.
 :::
 
-An equivariant map takes a point with the period $t$ to a point with the period $t$. But the minimal period of the image can be smaller.
-Then it arises from the minimal period of the point by a division by an integer.
+An equivariant map takes a point with the period $t$ to a point with the period $t$, but the minimal period of the image of a periodic point
+can be smaller than that of the point. If the image lies in a $T_1$ space and is not a rest point, then its minimal period is the quotient
+of the minimal period of the point by a positive integer.
 
 :::{prf:proposition} Periods, equivariant maps, changes of time, and products
 :label: prop-periods-under-maps-and-changes-of-time
@@ -161,9 +164,10 @@ $n=ja$ with $j\in\mathbb{Z}$. So the intersection is $bp\mathbb{Z}$.
 (sec-pf-circles)=
 ## Periodic orbits as circles
 
-If $x$ has the minimal period $p>0$, then $\varphi_t(x)$ depends only on the class of $t$ modulo $p$. So the circle $\mathbb{T}_p$ is mapped
-onto the orbit. The next theorem says that the orbit also has the topology of the circle. On $\mathbb{T}_p$ we consider the flow $\rho$ of
-the rotations, $\rho_t(\theta)=\theta+\pi_p(t)$.
+If a point $x$ of a $T_1$ space has the minimal period $p>0$, then $\varphi_t(x)$ depends only on the class of $t$ modulo $p$, and different
+classes give different points. So the trajectory of $x$ gives a bijection from the circle $\mathbb{T}_p$ onto the orbit. The next theorem
+says that the orbit also has the topology of the circle. On $\mathbb{T}_p$ we consider the flow $\rho$ of the rotations,
+$\rho_t(\theta)=\theta+\pi_p(t)$.
 
 :::{prf:theorem} Periodic orbits are circles
 :label: thm-periodic-orbits-are-circles
@@ -220,8 +224,12 @@ $O=\{\varphi_t(x):|t|\leq c\}$. In particular $\varphi_{c+1}(x)=\varphi_t(x)$ fo
 period of $x$.
 :::
 
-The Hausdorff axiom cannot be left out: for the translation flow of $\mathbb{R}$ on the real line with the indiscrete topology the only
-orbit is compact, and no point is periodic.
+The Hausdorff axiom cannot be weakened to the $T_1$ axiom. Let $X$ be the set $\mathbb{R}$ with the topology whose closed sets are $X$ and
+the compact subsets of the real line. This is a $T_1$ space. It is compact, because the complement of a nonempty open set of $X$ is a
+compact subset of the real line, and every open set of $X$ is open in the real line. The translations $\varphi_t(r)=r+t$ form a flow of
+$\mathbb{R}$ on $X$. To see that $(t,r)\mapsto r+t$ is continuous, let $K$ be a compact subset of the real line, and let $r_0+t_0\notin K$.
+There is $\varepsilon>0$ for which $r_0$ does not belong to the compact set $K'=\{k-t:k\in K,\ |t-t_0|\leq\varepsilon\}$. If $r\notin K'$
+and $|t-t_0|<\varepsilon$, then $r+t\notin K$. The only orbit of this flow is $X$, which is compact, and no point is periodic.
 
 A time map moves the points of a periodic orbit like a rotation of the circle.
 
@@ -266,7 +274,7 @@ $\gamma$ is the closed orbit $\gamma^k=(C,kT)$.
 
 A point $x\in C$ and the period $T$ determine the trajectory $t\mapsto\varphi_t(x)$ for $0\leq t\leq T$, which begins and ends at $x$. The
 pairs $(x,T)$ and $(y,T)$ give the same closed orbit if and only if $y=\varphi_s(x)$ for some $s$. So a closed orbit is a closed trajectory
-up to the choice of its starting point. The words closed orbit are often used for the set $C$ alone.
+up to the choice of its starting point. Often the set $C$ alone is called a closed orbit.
 
 :::{prf:proposition} Multiplicities of iterates
 :label: prop-multiplicities-of-iterates
@@ -397,12 +405,13 @@ group of the periods of $u$ under the flow $\tau^v$. If $P\neq\mathbb{R}$, then 
 If $P=\mathbb{R}$, then $u$ is constant.
 :::
 
-A closed orbit $(C,T)$ of the translation flow belongs in this way to a map $u$ with the period $Tv$, and its multiplicity is the number of
-least periods in $T$. For maps that are not continuous the corollary fails: every rational number is a period of the indicator function of
-$\mathbb{Q}$ on $\mathbb{R}$, and no other number is.
+So a map $u$ with $P\neq\mathbb{R}$ and a positive number $T\in P$ give a closed orbit of the translation flow, the pair of the orbit of $u$
+and the period $T$, and the integer $m$ with $T=mp$ is its multiplicity. For maps that are not continuous the corollary fails. The periods
+of the indicator function of $\mathbb{Q}$ on $\mathbb{R}$ are the rational numbers, and there is no least positive one among them.
 
-The next theorem is about maps on the plane with a period in the second variable, which can be regarded as maps on a cylinder. If such a map
-tends to a constant at one end of the cylinder, then no translation along the cylinder leaves it unchanged, unless the map is constant.
+The next theorem is about maps on the plane. A map with a period in the second variable can be regarded as a map on a cylinder. If such a
+map to a Hausdorff space tends to a constant at one end of the cylinder, uniformly in the second variable, then no translation that moves
+the points along the cylinder leaves it unchanged, unless the map is constant.
 
 :::{prf:theorem} Periods of a map with a constant end
 :label: thm-periods-of-maps-with-a-constant-end
@@ -425,7 +434,7 @@ $u$ and $v=(0,1)$. The numbers $b$ for which $(0,b)$ is a period form a set $P\n
 $1=np$ with an integer $n\geq1$.
 :::
 
-In (1) and (2) it is enough that $X$ is a $T_1$ space, since a constant sequence in a $T_1$ space converges only to its value.
+The theorem also holds for $T_1$ spaces $X$, with the same proof, since a constant sequence in a $T_1$ space converges only to its value.
 
 (sec-pf-examples)=
 ## Examples
@@ -462,29 +471,39 @@ only if $t\in\mathbb{Q}$.
 
 % history
 
-Closed trajectories have a central place in Poincaré's memoir on the curves defined by a differential equation. Its second part, of 1882,
-considers the trajectories of a differential equation in two variables, and an algebraic arc that is without contact with them. If a
-trajectory that leaves the arc at a point meets it again, before it has passed through a singular point, then it is closed if it returns to
-the same point, and Poincaré calls it a cycle. Otherwise it is a spiral (pp. 252–254, Théorème XI of {cite}`Poincare1882Courbes`). The next
-chapter is the theory of the limit cycles, and it begins with a division of the trajectories into four classes, the first of which are the
-cycles (Chapitre VI, p. 261 of {cite}`Poincare1882Courbes`).
+Poincaré studied closed trajectories in his memoir on the curves defined by a differential equation. The second part, of 1882, considers the
+trajectories of a differential equation in two variables, and an algebraic arc that is without contact with them. If a trajectory that
+leaves the arc at a point meets it again, before it has passed through a singular point, then it is closed if it returns to the same point,
+and Poincaré calls it a cycle. Otherwise it is a spiral (pp. 252–254, Théorème XI of {cite}`Poincare1882Courbes`). The next chapter is the
+theory of the limit cycles. It begins with a division of the trajectories into four classes, and the first class is that of the cycles
+(Chapitre VI, p. 261 of {cite}`Poincare1882Courbes`).
 
-Gottschalk and Hedlund treat periodic points in their book of 1955 for an arbitrary topological group $T$ that acts on a space. The period
-of a point $x$ is there the group of all $t$ that leave $x$ fixed. It is closed if the space is a $T_0$ space, and $x$ is called periodic if
-this group is syndetic, that is, if $T$ is the product of the group and a compact set (2.02, p. 12, and 3.02, 3.03, and 3.06, p. 20 of
-{cite}`GottschalkHedlund1955`). For $T=\mathbb{R}$ this means that $x$ has a positive period. For a separable locally compact group and a
-Hausdorff space the book proves that the orbit of $x$ is compact if and only if $x$ is periodic, and that the orbit is then homeomorphic to
-the space of the cosets of the period (3.08 and 3.09, p. 21 of {cite}`GottschalkHedlund1955`). {prf:ref}`thm-compact-orbits-are-periodic` is
-the case of the real line, and the proof above follows the same idea, the use of Baire's theorem. The definition of the minimal period as an
-infimum, with the value $0$ for rest points, and the division of the orbits into fixed orbits, periodic orbits, and orbits that are not
-closed are found in the textbook of Teschl (p. 192 of {cite}`Teschl2012`).
+Gottschalk and Hedlund treat periodic points in their book of 1955 for an arbitrary topological group $T$ that acts continuously on a space.
+The period of a point $x$ is there the group of all $t$ that leave $x$ fixed. It is closed if the space is a $T_0$ space, and the points of
+one orbit have conjugate periods (3.02 and 3.03, p. 20 of {cite}`GottschalkHedlund1955`). The point $x$ is called periodic if its period is
+syndetic, that is, if $T$ is the product of the period and a compact set (2.02, p. 12, and 3.06, p. 20 of {cite}`GottschalkHedlund1955`).
+For $T=\mathbb{R}$ this means that $x$ has a positive period. For a separable locally compact group and a Hausdorff space the book proves
+that the orbit of $x$ is compact if and only if $x$ is periodic (3.09, p. 21 of {cite}`GottschalkHedlund1955`).
+{prf:ref}`thm-compact-orbits-are-periodic` is the case of the real line. The proof above follows the same idea, which is to show with
+Baire's theorem that the image of some compact set of times under the trajectory has interior points in the orbit. For a separable locally
+compact group and an orbit that is a Hausdorff space of the second category, the book obtains from this a homeomorphism of the space of the
+cosets of the period onto the orbit (3.08, p. 21 of {cite}`GottschalkHedlund1955`). The translations of the argument on a space of
+continuous maps, with the topology of uniform convergence on compact sets, are there an example of a transformation group, for maps from a
+locally compact group to a uniform space (1.63, p. 10 of {cite}`GottschalkHedlund1955`).
 
-Closed orbits are counted together with their iterates in the zeta functions of flows. Parry and Pollicott call the iterates of a closed
-orbit multiple closed orbits, that is, closed orbits that are counted with a multiple of their least period (p. 102 of
-{cite}`ParryPollicott1990`). In a paper of Hutchings and Lee of 1999 a closed orbit is a nonconstant map of the circle whose velocity is a
-positive multiple of the vector field, up to reparametrisation. The greatest integer $p$ for which it factors through a covering of the
-circle with $p$ sheets is called there its period, and the zeta function gives a closed orbit the weight $\frac1p$ up to a sign (p. 371 of
-{cite}`HutchingsLee1999`). This integer is the multiplicity in {prf:ref}`def-closed-orbit-of-a-flow`.
+The definition of the minimal period as an infimum, with the value $0$ for rest points, and the division of the orbits into fixed orbits,
+periodic orbits, and orbits that are not closed are found in the textbook of Teschl, for the flow of a vector field (p. 192 of
+{cite}`Teschl2012`).
+
+Closed orbits are counted together with their iterates in zeta functions. In the book of Parry and Pollicott of 1990 the zeta function of a
+suspension flow over a shift of finite type is the exponential of a sum over all closed orbits and all integers $k\geq1$, in which the $k$th
+multiple of the least period of the closed orbit appears (pp. 99–100 of {cite}`ParryPollicott1990`). For the shift itself they call the
+iterates multiple closed orbits, that is, closed orbits that are counted with a multiple of their least period (pp. 101–102 of
+{cite}`ParryPollicott1990`). A paper of Hutchings and Lee of 1999 is about the gradient of a Morse function with values in the circle. A
+closed orbit is there a nonconstant map of the circle whose velocity is a positive multiple of the negative gradient, up to
+reparametrisation. The greatest integer $p$ for which it factors through a covering of the circle with $p$ sheets is called its period, and
+the zeta function gives a closed orbit the weight $\frac1p$ up to a sign (p. 371 of {cite}`HutchingsLee1999`). This integer is the
+multiplicity in {prf:ref}`def-closed-orbit-of-a-flow`.
 
 The definitions of closed orbits, multiplicities, and iterates on this page, and the statements on maps with a constant end, follow Tau
 Ceti, a library for the proof assistant Lean.
@@ -495,5 +514,6 @@ The formalisation links on this page point to Tau Ceti (by the Tau Ceti contribu
 the file `ClosedOrbit.lean` in the directory `TauCeti/Dynamics/Flow`, and translation flows and the periods of maps on the plane are in
 `Translation.lean` there. A periodic trajectory is defined there as a point that is not a rest point together with a positive period, and a
 closed orbit as a class of periodic trajectories up to a change of the starting point. It is proved there that a closed orbit is determined
-by its support and its period, as in {prf:ref}`def-closed-orbit-of-a-flow`. The theorem that a periodic orbit is homeomorphic to a circle,
-the periods in products, and the time maps on a periodic orbit are not formalised there.
+by its support and its period, as in {prf:ref}`def-closed-orbit-of-a-flow`. Of {prf:ref}`thm-compact-orbits-are-periodic` the file has the
+case of a compact space that is the orbit of a point whose trajectory is an open map. The theorem that a periodic orbit is homeomorphic to a
+circle, the periods of images, after a change of time, and in products, and the time maps on a periodic orbit are not formalised there.

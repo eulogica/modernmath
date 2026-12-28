@@ -2,33 +2,37 @@
 # Limits of periodic orbits and lower bounds for periods
 
 If periodic points of a flow of the real line on a Hausdorff space converge to a point, and if positive periods of these points converge to
-a real number, then the limit point is periodic, and the limit of the periods is a period of it. If the positive periods tend to zero, then
-the limit point is a rest point. So the positive periods of the points near a point that is not a rest point have a positive lower bound.
+a real number, then the limit point is periodic, and the limit of the periods is one of its periods. If the periods tend to zero, then the
+limit point is a rest point. So the positive periods of all points near a point that is not a rest point have a common positive lower bound.
 
-For Lipschitz vector fields there is a lower bound that does not depend on the place. Let a vector field on a Hilbert space be Lipschitz
-with the constant $K>0$. Then every positive period of an integral curve that is not constant is at least $\frac{2\pi}K$. For example, the
-field $v(z)=iKz$ on the complex plane is Lipschitz with the constant $K$, and all its integral curves except the constant one have the
-minimal period $\frac{2\pi}K$.
+For Lipschitz vector fields there is a lower bound that does not depend on the place. If a vector field on a Hilbert space is Lipschitz with
+the constant $K>0$, then every positive period of an integral curve that is not constant is at least $\frac{2\pi}K$. For example, the field
+$v(z)=iKz$ on the complex plane is Lipschitz with the constant $K$, and all its integral curves except the constant one have the minimal
+period $\frac{2\pi}K$.
 
-The minimal period can jump when periodic orbits converge. Nearby orbits may run several times along the limit orbit before they close up,
-and then their minimal periods tend to a multiple of the minimal period of the limit.
+The minimal period can jump when periodic orbits converge, because nearby orbits may run several times along the limit orbit before they
+close up. If their minimal periods converge to a real number, and if the limit point is not a rest point, then the limit of the minimal
+periods is a multiple of the minimal period of the limit point by a positive integer.
 
 This page contains, as its main results, the lower bound for periods near a compact set without rest points
-({prf:ref}`thm-periods-near-compact-sets`); the theorem that the minimal period is lower semicontinuous and that its limits are multiples of
-the minimal period of the limit point ({prf:ref}`thm-semicontinuity-of-the-minimal-period`); the theorem that limits of contractible
-periodic orbits are contractible ({prf:ref}`thm-limits-of-contractible-periodic-orbits`); Yorke's theorem on the periods of Lipschitz fields
-in inner product spaces ({prf:ref}`thm-yorke`) and the corresponding theorem with the constant $6$ in normed spaces
-({prf:ref}`thm-periods-in-normed-spaces`); and the theorem that the integral curves of a smooth vector field through a compact set that have
-a short period are constant ({prf:ref}`thm-short-periods-on-manifolds`).
+({prf:ref}`thm-periods-near-compact-sets`); the theorem that the minimal period is lower semicontinuous, if it is given the value $\infty$
+at the points that are not periodic, and that its limits at a point that is not a rest point are multiples of the minimal period of this
+point ({prf:ref}`thm-semicontinuity-of-the-minimal-period`); the theorem that limits of contractible periodic orbits are contractible, if
+the periods have a positive limit and all sufficiently small loops of the space can be contracted
+({prf:ref}`thm-limits-of-contractible-periodic-orbits`); Yorke's theorem on the periods of Lipschitz fields in inner product spaces
+({prf:ref}`thm-yorke`) and the corresponding theorem with the constant $6$ in normed spaces ({prf:ref}`thm-periods-in-normed-spaces`); and
+the theorem that the integral curves of a smooth vector field through a compact set that have a short period are constant
+({prf:ref}`thm-short-periods-on-manifolds`).
 
-It also contains the convergence of periodic points ({prf:ref}`thm-limits-of-periodic-points` and
-{prf:ref}`thm-limits-of-points-with-short-periods`); the lower bound for the periods near a single point
+It also contains the theorems on limits of periodic points, for periods that converge to a real number
+({prf:ref}`thm-limits-of-periodic-points`) and for positive periods that converge to zero
+({prf:ref}`thm-limits-of-points-with-short-periods`); the lower bound for the periods near a point that is not a rest point
 ({prf:ref}`thm-periods-near-a-moving-point`) and the lemma that leads from points to compact sets
-({prf:ref}`lem-lower-bounds-on-compact-sets`); a criterion for rest points, by which every flow on a closed disc has one
+({prf:ref}`lem-lower-bounds-on-compact-sets`); a criterion for rest points, by which every flow on a closed disc of the plane has one
 ({prf:ref}`cor-rest-points-from-fixed-points-of-time-maps`); semilocally simply connected spaces
 ({prf:ref}`def-semilocally-simply-connected-space`) and the homotopy of nearby loops ({prf:ref}`prop-nearby-loops-are-freely-homotopic`); a
 lemma on curves in an inner product space whose directions vary little ({prf:ref}`lem-directions-in-a-half-space`); an integral inequality
-for periodic curves ({prf:ref}`prop-mean-distances-on-a-periodic-curve`); the periods of the flow of a Lipschitz field
+for periodic curves in normed spaces ({prf:ref}`prop-mean-distances-on-a-periodic-curve`); the periods of the flow of a Lipschitz field
 ({prf:ref}`cor-periods-of-lipschitz-flows`); and examples, which show that the constant $6$ is attained
 ({prf:ref}`ex-optimal-constant-in-normed-spaces`) and how periods behave near a limit ({prf:ref}`ex-periods-of-nearby-orbits`).
 
@@ -41,6 +45,9 @@ curve on an interval $[a,b]$ is one-sided at the end points. Compact spaces need
 
 (sec-lp-limits)=
 ## Limits of periodic points
+
+The condition $\varphi_t(x)=x$ passes to limits of the time $t$ and of the point $x$, because the flow is continuous and limits in a
+Hausdorff space are unique.
 
 :::{prf:theorem} Limits of periodic points
 :label: thm-limits-of-periodic-points
@@ -58,6 +65,9 @@ family $\varphi_{T_i}(x_i)$ is equal to the family $x_i$, which converges to $x$
 In other words, the set of the pairs $(t,x)$ with $\varphi_t(x)=x$ is closed in $\mathbb{R}\times X$. For a flow of any topological monoid
 $T$ on a Hausdorff space this set is closed in $T\times X$, because it is the set on which two continuous maps to $X$ agree
 ({prf:ref}`prop-coincidence-set`(1)).
+
+A point that is not a rest point is moved by some time map $\varphi_s$, and at all times near $s$ all points near it are moved as well. A
+point with a very short period has multiples of this period near $s$. So the periods near the given point cannot be arbitrarily short.
 
 :::{prf:theorem} Periods near a point that is not a rest point
 :label: thm-periods-near-a-moving-point
@@ -108,11 +118,14 @@ Let $\varphi$ be a flow of $\mathbb{R}$ on a Hausdorff space $X$, and let $K\sub
 case $K=X$.
 :::
 
-The Hausdorff axiom is needed. Let $X$ be the union of the real line and a countable set $\{a_1,a_2,\dots\}$. Let the sets $\{a_n\}$ be
-open, and let the neighbourhoods of a real number $r$ be the sets that contain an interval $(r-\delta,r+\delta)$ with $\delta>0$ and all but
-finitely many points $a_n$. This is a $T_1$ space. The maps $\varphi_t$ with $\varphi_t(r)=r+t$ and $\varphi_t(a_n)=a_n$ form a flow on $X$,
-because they take a neighbourhood of $r$ of this kind to a neighbourhood of $r+t$ of this kind with the same $\delta$ and the same points
-$a_n$. The sequence $(a_n)$ converges to every real number, and all numbers are periods of $a_n$, but no real number is a periodic point.
+In {prf:ref}`thm-limits-of-periodic-points`, {prf:ref}`thm-periods-near-a-moving-point`, and {prf:ref}`thm-periods-near-compact-sets` the
+Hausdorff axiom cannot be weakened to the $T_1$ axiom. Let $X$ be the union of the real line and a countable set $\{a_1,a_2,\dots\}$. Let
+the sets $\{a_n\}$ be open, and let the neighbourhoods of a real number $r$ be the sets that contain an interval $(r-\delta,r+\delta)$ with
+$\delta>0$ and all but finitely many points $a_n$. This is a $T_1$ space. The maps $\varphi_t$ with $\varphi_t(r)=r+t$ and
+$\varphi_t(a_n)=a_n$ form a flow on $X$, because they take a neighbourhood of $r$ of this kind to a neighbourhood of $r+t$ of this kind with
+the same $\delta$ and the same points $a_n$. The sequence $(a_n)$ converges to every real number, and all numbers are periods of $a_n$, but
+no real number is a periodic point of the flow. So the three theorems fail for $X$, the last one for every set $K$ that consists of one real
+number.
 
 :::{prf:theorem} Limits of points with short periods
 :label: thm-limits-of-points-with-short-periods
@@ -129,7 +142,8 @@ $i\in I$ with $x_i\in U$ and $T_i<\varepsilon$ belongs to $\mathcal{F}$. It meet
 $x_i$. This contradicts the choice of $\varepsilon$.
 :::
 
-So a flow has a rest point if its time maps for short times have fixed points in a compact set. This also holds for semiflows.
+So a flow on a compact Hausdorff space has a rest point if time maps for arbitrarily short positive times have fixed points. This also holds
+for semiflows.
 
 :::{prf:corollary} Rest points from fixed points of the time maps
 :label: cor-rest-points-from-fixed-points-of-time-maps
@@ -151,8 +165,8 @@ $(m_nt_n,x_n)$, which belong to the closed set of the pairs $(s,y)\in[0,\infty)\
 (sec-lp-semicontinuity)=
 ## Semicontinuity of the minimal period
 
-For the comparison of the minimal periods of different points, a point that is not periodic should have the minimal period $\infty$, and not
-$0$.
+When the minimal periods of different points are compared, a point that is not periodic should count as a point with the minimal period
+$\infty$, and not $0$. With this change the minimal period can only jump down at a limit.
 
 :::{prf:theorem} Semicontinuity of the minimal period
 :label: thm-semicontinuity-of-the-minimal-period
@@ -188,9 +202,9 @@ Every integer $m\geq1$ occurs in (2), and $r$ need not be continuous ({prf:ref}`
 (sec-lp-contractible)=
 ## Limits of contractible periodic orbits
 
-A periodic orbit is contractible if the map of the circle that runs through it is null-homotopic. The question is whether this property
-passes to the limit. For this it is enough that loops that are close to each other are freely homotopic. This holds in locally
-path-connected spaces in which all sufficiently small loops can be contracted.
+A periodic orbit is contractible if the map of the circle that runs through it is null-homotopic. This property passes to the limit if loops
+that are close to each other are freely homotopic. They are so in locally path-connected spaces in which all sufficiently small loops can be
+contracted.
 
 :::{prf:definition} Semilocally simply connected space
 :label: def-semilocally-simply-connected-space
@@ -288,9 +302,10 @@ small neighbourhoods that are homeomorphic to a ball.
 ## Lipschitz fields in inner product spaces
 
 Let $x'(t)=v(x(t))$ with a map $v$ that is Lipschitz with the constant $K$. If $x$ moves by a short distance, then its velocity changes by
-at most $K$ times this distance, and so the direction of the velocity turns at most with the angular velocity $K$. But the direction of the
-velocity of a closed curve has to turn by at least $2\pi$ in all. The next lemma is the second part of this argument. The angle
-$\angle(u,w)\in[0,\pi]$ of two vectors $u,w\neq0$ of a real inner product space is that of {prf:ref}`def-euclidean-angle`.
+at most $K$ times this distance. So the direction of the velocity turns at most with the angular velocity $K$. But the direction of the
+velocity of a closed curve has to turn by at least $2\pi$ in all, since otherwise all velocities lie in an open half-space, and the curve
+cannot return to its starting point. The next lemma provides this half-space. The angle $\angle(u,w)\in[0,\pi]$ of two vectors $u,w\neq0$ of
+a real inner product space is that of {prf:ref}`def-euclidean-angle`.
 
 :::{prf:lemma} Directions in an open half-space
 :label: lem-directions-in-a-half-space
@@ -364,13 +379,14 @@ function $t\mapsto\langle x(t),e\rangle$ is strictly increasing on $[a,b]$ ({prf
 $x(a)=x(b)$.
 :::
 
-The map $v$ is needed only on the curve itself, and nothing is assumed about its derivative. The constant $2\pi$ is the best possible, as
-the field $v(z)=iKz$ on the plane shows ({prf:ref}`ex-periods-of-nearby-orbits`(1)).
+The map $v$ is needed only on the curve itself, and it need not be differentiable. The constant $2\pi$ is the best possible, as the field
+$v(z)=iKz$ on the plane shows ({prf:ref}`ex-periods-of-nearby-orbits`(1)).
 
 (sec-lp-normed-spaces)=
 ## Lipschitz fields in normed spaces
 
-In a normed space there is no angle. A comparison of mean values takes its place.
+In a general normed space there are no angles. A comparison of the mean distance of two points of a periodic curve with the mean distance of
+two of its velocities takes their place, and it gives a bound with the constant $6$ instead of $2\pi$.
 
 :::{prf:proposition} Mean distances on a periodic curve
 :label: prop-mean-distances-on-a-periodic-curve
@@ -437,8 +453,8 @@ for all $s,t\in\mathbb{R}$. Let $J=\int_0^T\int_0^T\|x(s)-x(t)\|\,ds\,dt$. By {p
 $J\leq\frac{KT}6J$. Since $x$ is continuous and not constant, $J>0$. So $KT\geq6$.
 :::
 
-The constant $6$ cannot be improved for all normed spaces at once. In the next example the field is defined only on the curve, as in the
-theorem.
+There is no greater constant than $6$ for which the theorem holds in all normed spaces. In the next example the field is defined only on the
+curve, as in the theorem.
 
 :::{prf:example} A periodic curve for which the constant $6$ is attained
 :label: ex-optimal-constant-in-normed-spaces
@@ -525,8 +541,9 @@ $[0,p]$ is an integral curve of $v$ with equal values at the end points, and it 
 {prf:ref}`thm-periods-in-normed-spaces` and {prf:ref}`thm-yorke`.
 :::
 
-In particular a constant field has no periodic orbits. On a manifold there is no Lipschitz constant without a choice of a metric. But a
-smooth field is Lipschitz in a chart, and this gives a lower bound near every point, also near a rest point.
+In particular a constant field, for which $K=0$, has no periodic orbits. On a manifold there is no Lipschitz constant without a choice of a
+metric. But every point has a neighbourhood on which a smooth field is Lipschitz in the coordinates of a chart, and this gives a lower bound
+for the periods near every point, also near a rest point.
 
 :::{prf:theorem} Short periods on manifolds
 :label: thm-short-periods-on-manifolds
@@ -558,7 +575,7 @@ contradiction if $t_1<T$. So $c([0,T])\subseteq\psi^{-1}(B)$. The curve $x=\psi\
 $x'(t)=w(x(t))$, and $LT<2\pi$. By {prf:ref}`thm-yorke` it is constant. So $c$ is constant.
 :::
 
-So the minimal periods of the periodic orbits of a complete vector field that meet a compact set have a positive lower bound. If the
+So the minimal periods of the periodic orbits of a complete vector field that meet a given compact set have a positive lower bound. If the
 manifold is compact, then this holds for all periodic orbits. In contrast to {prf:ref}`thm-periods-near-compact-sets` the compact set may
 contain rest points. For flows whose generator is only continuous this fails ({prf:ref}`ex-periods-of-nearby-orbits`(3)).
 
@@ -593,39 +610,50 @@ holds because $e^{it/\sqrt{|z|}}=1$ if and only if $t\in2\pi\sqrt{|z|}\,\mathbb{
 
 % history
 
-The bounds for the periods of Lipschitz fields are due to Yorke, Lasota, Busenberg, Martelli, and Fisher. We have not seen their papers, and
-report on them after the introduction of a paper of Nieuwenhuis, Robinson, and Steinerberger (Section 1 of
-{cite}`NieuwenhuisRobinsonSteinerberger2014`). In 1969 Yorke proved for the Euclidean norm on $\mathbb{R}^n$ that the period $T$ of a
-periodic solution of $x'=f(x)$ that is not constant satisfies $TL\geq2\pi$, if $f$ is Lipschitz with the constant $L$ {cite:p}`Yorke1969`.
-Lasota and Yorke showed in 1971 that the proof extends to Hilbert spaces, and obtained the bound $TL\geq4$ in every Banach space
-{cite:p}`LasotaYorke1971`. Busenberg and Martelli improved $4$ to $\frac92$ {cite:p}`BusenbergMartelli1987`, and Busenberg, Fisher, and
-Martelli improved it to $6$ and gave a second proof for Hilbert spaces, by means of Wirtinger's inequality
-{cite:p}`BusenbergFisherMartelli1986`. In 1989 they gave an example of a periodic orbit of period $1$ in the space $L^1$ of the unit square
-for which the Lipschitz constant on the orbit is $6$ {cite:p}`BusenbergFisherMartelli1989`. {prf:ref}`ex-optimal-constant-in-normed-spaces`
-is of this kind, but we do not know whether it is their example.
+The lower bounds for the periods of Lipschitz fields go back to a paper of Yorke of 1969. We have not seen this paper, nor those of Lasota,
+Busenberg, Fisher, and Martelli that are named below, and report on them after works that quote them. For the Euclidean norm on
+$\mathbb{R}^n$ Yorke proved that the period $T$ of a periodic solution of $x'=f(x)$ that is not constant satisfies $TL\geq2\pi$, if $f$ is
+Lipschitz with the constant $L$ {cite:p}`Yorke1969`. A paper of Ronto of 2000 states this theorem, and adds that Yorke refers to an
+unpublished result of Sibuya with the bound $TL\geq2$, and that he shows with the equation of the linear oscillator that $2\pi$ is the best
+constant (p. 2 of {cite}`Ronto2000`). In 1971 Lasota and Yorke extended the theorem to Hilbert spaces {cite:p}`LasotaYorke1971`, as Ronto
+(p. 2 of {cite}`Ronto2000`) and Nieuwenhuis, Robinson, and Steinerberger (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`) report.
 
-Parker and Goluskin report that Yorke's argument uses Fenchel's theorem, by which the total curvature of a smooth closed curve is at least
-$2\pi$ (p. 1 of {cite}`ParkerGoluskin2025`). The proof of {prf:ref}`thm-yorke` above is in the same spirit.
-{prf:ref}`lem-directions-in-a-half-space` says that a closed curve on the unit sphere that is shorter than $2\pi$ lies in an open
-half-space. The proof of {prf:ref}`prop-mean-distances-on-a-periodic-curve` and its application in {prf:ref}`thm-periods-in-normed-spaces`
-follow the paper of Nieuwenhuis, Robinson, and Steinerberger, who attribute the argument to Busenberg, Fisher, and Martelli. They show in
-addition that the inequality $TL\geq6$ is strict in every strictly convex Banach space (Theorem 2.1 and Lemma 2.2 of
-{cite}`NieuwenhuisRobinsonSteinerberger2014`). They ask whether equality is possible in a Banach space of finite dimension (Section 1 of
-{cite}`NieuwenhuisRobinsonSteinerberger2014`).
+For arbitrary Banach spaces Lasota and Yorke obtained the bound $TL\geq4$. The constant $4$ was improved to $\frac92$ by Busenberg and
+Martelli, in a paper that appeared in 1987 {cite:p}`BusenbergMartelli1987`, and to $6$ by Busenberg, Fisher, and Martelli in 1986
+{cite:p}`BusenbergFisherMartelli1986`. The paper of 1986 also contains a second proof for Hilbert spaces, by means of Wirtinger's
+inequality. In 1989 the same three authors gave an example of a differential equation on a periodic orbit of period $1$ in the space $L^1$
+of the unit square, with the Lipschitz constant $6$ {cite:p}`BusenbergFisherMartelli1989`. All this is reported by Nieuwenhuis, Robinson,
+and Steinerberger (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`). The proof with Wirtinger's inequality is written out in a
+paper of Robinson and Vidal-López of 2013, who name the paper of 1986 alone for the case of Hilbert spaces (Section 1 and Theorem 2.2 of
+{cite}`RobinsonVidalLopez2013`). The orbit in {prf:ref}`ex-optimal-constant-in-normed-spaces` has the same space, the same period, and the
+same constant as the example of 1989. Whether the two agree is not known to us.
 
-The argument by which the limit of periodic points with periods that tend to zero is a rest point is used in Teschl's textbook, for the flow
-of a differentiable vector field, to prove by means of Brouwer's theorem that a compact set that is homeomorphic to a closed ball and is
-mapped into itself by the flow for positive times contains a fixed point (Lemma 6.8, p. 195 of {cite}`Teschl2012`).
-{prf:ref}`cor-rest-points-from-fixed-points-of-time-maps` is the same argument. The statements on limits of periodic points, on the periods
-near compact sets, on contractible periodic orbits, and on short periods on manifolds follow Tau Ceti, a library for the proof assistant
-Lean.
+In a preprint of 2025 Parker and Goluskin report that Yorke's argument uses Fenchel's theorem, by which the total curvature of a smooth
+closed curve is at least $2\pi$, and a bound for the curvature by the Lipschitz constant (pp. 1–2 of {cite}`ParkerGoluskin2025`). The proof
+of {prf:ref}`thm-yorke` above is in the same spirit. {prf:ref}`lem-directions-in-a-half-space` takes the place of Fenchel's theorem, and
+says in effect that a closed curve on the unit sphere that is shorter than $2\pi$ lies in an open half-space. The proof of
+{prf:ref}`prop-mean-distances-on-a-periodic-curve` and its application in {prf:ref}`thm-periods-in-normed-spaces` follow the paper of
+Nieuwenhuis, Robinson, and Steinerberger of 2014, who attribute the argument to Busenberg, Fisher, and Martelli (Section 2 of
+{cite}`NieuwenhuisRobinsonSteinerberger2014`). They show in addition that the inequality $TL\geq6$ is strict in every strictly convex Banach
+space (Theorem 2.1 and Lemma 2.2 of {cite}`NieuwenhuisRobinsonSteinerberger2014`), and ask whether equality is possible in a Banach space of
+finite dimension (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`). This paper and that of Robinson and Vidal-López are cited in
+the versions on arXiv.
+
+The argument by which the limit of periodic points with periods that tend to zero is a rest point is used in Teschl's textbook for the flow
+of a differentiable vector field. With Brouwer's theorem it is shown there that a nonempty compact set that is homeomorphic to a closed
+ball, and is mapped into itself by the flow for positive times, contains a fixed point (Lemma 6.8, p. 195 of {cite}`Teschl2012`).
+{prf:ref}`cor-rest-points-from-fixed-points-of-time-maps` is the same argument. The condition on small loops in
+{prf:ref}`def-semilocally-simply-connected-space` is found in Hatcher's textbook, as a necessary condition for the existence of a simply
+connected covering space (p. 63 of {cite}`Hatcher2002`). The statements on limits of periodic points, on the periods near compact sets, on
+contractible periodic orbits, and on short periods on manifolds follow Tau Ceti, a library for the proof assistant Lean.
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The limits of periodic points and of contractible
 periodic orbits are in `Periodic/Limit.lean`, and the lower bounds near points and compact sets are in `PeriodBound.lean`, both in the
-directory `TauCeti/Dynamics/Flow`. Yorke's theorem is in Tau Ceti for inner product spaces of finite dimension
-(`TauCeti/Analysis/ODE/Yorke.lean`), and it is proved by Wirtinger's inequality. For other normed spaces of finite dimension the file has a
-positive constant that depends on the norm, in place of $6$. {prf:ref}`thm-short-periods-on-manifolds` is in
-`TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean`, for fields of class $C^1$. The semicontinuity of the minimal period and the theorem with
-the constant $6$ are not formalised there.
+directory `TauCeti/Dynamics/Flow`. Semilocally simply connected spaces are defined in the directory `TauCeti/AlgebraicTopology`. Yorke's
+theorem is in Tau Ceti for inner product spaces of finite dimension (`TauCeti/Analysis/ODE/Yorke.lean`), and it is proved there by
+Wirtinger's inequality. For other normed spaces of finite dimension the file has a positive constant that depends on the norm, in place of
+$6$. {prf:ref}`thm-short-periods-on-manifolds` is in `TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean`, for fields of class $C^1$. The
+criterion for rest points, the semicontinuity of the minimal period, the inequality for mean distances, and the theorem with the constant
+$6$ are not formalised there.
