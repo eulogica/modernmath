@@ -16,8 +16,8 @@ of the Cartan values, they miss only $(0,0,1,0,1)$. The fractional values are th
 boundary algebras of compact zero-dimensional incidence systems, which are constructed in
 [](#sec-fractional-dynamical-lengths-af). This page also computes the spectra of the scattered,
 continuous-trace, simple, and homogeneous classes, and shows that a calculation on finite blocks
-need not determine the length of their compact wedge. For scattered algebras
-([](#sec-afs-scattered-algebras)) the five coordinates are a common countable successor ordinal,
+need not determine the length of their compact wedge. For
+[scattered algebras](#sec-afs-scattered-algebras) the five coordinates are a common countable successor ordinal,
 except at the zero tuple and at the single tuple $\mathbf S$ of a compact Weyl groupoid with
 isotropy. The realisations of the successor values rest on diagonal boundary extensions, which
 give scattered Fell algebras of every countable successor derivation and automorphism length

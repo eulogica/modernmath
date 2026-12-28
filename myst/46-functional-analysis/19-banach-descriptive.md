@@ -9,8 +9,8 @@ The separable Banach spaces do not form a set, but by {prf:ref}`thm-banach-mazur
 are represented, up to isometry, by the closed subspaces of $C(2^{\mathbb{N}})$. This
 representation carries a natural standard Borel structure, which makes it possible to measure
 the complexity of classes of Banach spaces and of the isomorphism relation with the tools of the
-pages on Borel complexity, in the area Mathematical logic and foundations
-([](#sec-about-mathematical-logic)). At the end, analytic families of injective operators are
+pages on Borel complexity, in the area
+[](#sec-about-mathematical-logic). At the end, analytic families of injective operators are
 studied ([](#sec-bd-operator-parameters)).
 
 :::{prf:definition} Effros Borel space

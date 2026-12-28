@@ -7,7 +7,7 @@ search may fail, so the functions are partial, that is, they need not be defined
 everywhere; those that are defined everywhere are the computable functions
 ({prf:ref}`def-partial-recursive` and {prf:ref}`def-computable-function`,
 {prf:ref}`prop-partial-recursive-closure`). They are the same as the partial
-functions computed by Turing machines ([](#sec-turing-machines)). The main
+functions computed by [Turing machines](#sec-turing-machines). The main
 point of the theory is that their definitions can be coded by numbers. Each number $e$
 is the index of a partial recursive function $\varphi_e$
 ({prf:ref}`def-recursive-index`), every partial recursive function has an index

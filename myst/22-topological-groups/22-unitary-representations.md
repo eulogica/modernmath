@@ -19,7 +19,7 @@ operator topology ({prf:ref}`def-unitary-representation`). For example, integers
 $k_1,\dots,k_n$ give the unitary representation
 $z\mapsto\operatorname{diag}(z^{k_1},\dots,z^{k_n})$ of the circle group on
 $\mathbb{C}^n$. The strong operator topology on $U(H)$ is discussed among the
-examples on the page about Polish groups ([](#sec-polish-groups)).
+examples on the page about [Polish groups](#sec-polish-groups).
 
 This page contains:
 

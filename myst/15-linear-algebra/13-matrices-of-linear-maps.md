@@ -17,9 +17,9 @@ a matrix up to equivalence ({prf:ref}`thm-rank-normal-form`); criteria for injec
 and the rank of $A^{\mathsf T}A$ ({prf:ref}`prop-rank-of-gram-matrices`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element and $K$ is a field. The matrices with $m$ rows and $n$
-columns and entries in $R$ form the module $M_{m,n}(R)$, with $M_n(R)=M_{n,n}(R)$ and the unit matrix $1_n$, as on the page Determinants
-([](#sec-determinants)). The transpose of $A$ is $A^{\mathsf T}$, and elements of $R^n$ are columns. Dual modules, transposes of
-linear maps, and dual bases are those of the page Algebraic dual spaces ([](#sec-algebraic-dual-spaces)).
+columns and entries in $R$ form the module $M_{m,n}(R)$, with $M_n(R)=M_{n,n}(R)$ and the unit matrix $1_n$, as on the page
+[](#sec-determinants). The transpose of $A$ is $A^{\mathsf T}$, and elements of $R^n$ are columns. Dual modules, transposes of
+linear maps, and dual bases are those of the page [](#sec-algebraic-dual-spaces).
 
 (sec-matrix-of-a-map)=
 ## The matrix of a linear map
