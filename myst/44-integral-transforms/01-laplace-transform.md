@@ -1,3 +1,7 @@
+---
+description: "The Laplace transform turns derivatives and convolutions into products, and so linear differential equations with constant coefficients into algebraic equations."
+---
+
 (sec-laplace-transform)=
 # The Laplace transform
 

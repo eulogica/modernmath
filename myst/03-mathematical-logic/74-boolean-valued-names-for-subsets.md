@@ -1,3 +1,7 @@
+---
+description: "Boolean-valued names for the elements and subsets of a set: how a name for an element of a set in the ground model can differ from every canonical name."
+---
+
 (sec-boolean-valued-names-for-subsets)=
 # Names for elements and subsets of a set
 

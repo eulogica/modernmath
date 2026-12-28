@@ -1,3 +1,7 @@
+---
+description: "Non-Archimedean absolute values satisfy the strong triangle inequality. The main examples are the p-adic absolute values of the rational numbers."
+---
+
 (sec-non-archimedean-absolute-values)=
 # Non-Archimedean absolute values
 

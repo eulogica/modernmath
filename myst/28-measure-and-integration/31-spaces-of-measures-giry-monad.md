@@ -1,3 +1,7 @@
+---
+description: "The measures on a measurable space form a measurable space themselves. With point masses and mixtures, probability measures give the Giry monad."
+---
+
 (sec-giry-monad)=
 # Spaces of measures and the Giry monad
 

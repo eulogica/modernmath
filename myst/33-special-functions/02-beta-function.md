@@ -1,3 +1,7 @@
+---
+description: "The beta function B(u, v) is an integral over the unit interval, equal to Γ(u)Γ(v)/Γ(u + v) for complex u and v with positive real parts."
+---
+
 (sec-beta-function)=
 # The beta function
 

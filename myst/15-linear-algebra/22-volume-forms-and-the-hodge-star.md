@@ -1,3 +1,7 @@
+---
+description: "The Hodge star of an oriented Euclidean space maps exterior powers of degree k to degree n − k; in dimension three it gives the vector product."
+---
+
 (sec-volume-forms-and-the-hodge-star)=
 # Volume forms and the Hodge star
 

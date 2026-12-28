@@ -1,3 +1,7 @@
+---
+description: "The Aubin–Lions lemma: bounded approximate solutions of an evolution equation whose time derivatives are bounded in a larger space have a strongly convergent subsequence."
+---
+
 (sec-aubin-lions)=
 # The Aubin–Lions lemma
 

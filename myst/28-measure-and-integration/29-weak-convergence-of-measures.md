@@ -1,3 +1,7 @@
+---
+description: "Finite Borel measures converge weakly when the integrals of all bounded continuous functions converge. This is the convergence used in limit theorems of probability."
+---
+
 (sec-weak-convergence-of-measures)=
 # Weak convergence of measures
 
