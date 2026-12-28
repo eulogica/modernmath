@@ -129,6 +129,9 @@ the Noether isomorphism theorems, and the snake lemma hold. They can be proved w
 pseudo-elements, morphisms into an object used in place of its elements.
 :::
 
+[](#sec-snake-lemma) states the five lemma, the snake lemma, and the nine lemma in full, and proves
+them.
+
 :::{prf:definition} Exact functors between abelian categories
 :label: def-exact-functor-abelian
 
