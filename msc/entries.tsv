@@ -308,6 +308,12 @@ stem	primary	secondary	note
 18-category-theory/07-constructing-limits	18A35	18A30 18A25	
 18-category-theory/08-adjunctions	18A40		
 18-category-theory/09-adjoint-functor-theorems	18A40	18A35	
+18-category-theory/26-pullback-squares	18A30	18A20	pasting and stability of pullback squares, kernel pairs of monomorphisms
+18-category-theory/27-comma-categories	18A25	18A05	comma, slice, and coslice categories; base change
+18-category-theory/28-connected-categories-final-functors	18A30	18A35	connected categories; final and initial functors
+18-category-theory/29-ends-and-coends	18A30	18A23 18D60	dinatural transformations, ends, coends, and profunctors
+18-category-theory/30-kan-extensions	18A40	18A35	pointwise Kan extensions; limits and adjoints as Kan extensions
+18-category-theory/31-dense-functors-and-presheaves	18A25	18A35 18A40	density of the Yoneda embedding, free cocompletion, slices of presheaf categories
 18-category-theory/10-monads	18C15	18C20	
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories

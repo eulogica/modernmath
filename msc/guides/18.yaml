@@ -25,8 +25,8 @@
   title: General theory of categories and functors
   topics: functors, limits, adjunctions, and the Yoneda lemma
   description: >-
-    The general theory of categories: functors, natural transformations, equivalences, the
-    Yoneda lemma, limits, and adjunctions, and where to start.
+    The general theory of categories: functors, natural transformations, the Yoneda lemma,
+    limits, adjunctions, and Kan extensions, and where to start.
   about:
     - >-
       A [category](18-category-theory/01-categories) consists of objects and morphisms, such
@@ -42,6 +42,12 @@
       linked by a natural bijection between morphisms.
       [Right adjoints preserve limits](18-category-theory/09-adjoint-functor-theorems), and
       left adjoints preserve colimits.
+    - >-
+      A [Kan extension](18-category-theory/30-kan-extensions) is a universal solution to the
+      problem of extending a functor along another functor. Limits, colimits, and adjoint
+      functors are special cases. The natural transformations between two functors form an
+      [end](18-category-theory/29-ends-and-coends), and every presheaf on a small category is
+      a [colimit of representable presheaves](18-category-theory/31-dense-functors-and-presheaves).
   start:
     - heading: The basic notions
       entries:
@@ -71,6 +77,20 @@
         - entry: 18-category-theory/09-adjoint-functor-theorems
           text: Adjoints and limits
           about: The adjoint functor theorems.
+    - heading: Further constructions
+      entries:
+        - entry: 18-category-theory/27-comma-categories
+          text: Comma and slice categories
+          about: Categories whose objects are morphisms.
+        - entry: 18-category-theory/28-connected-categories-final-functors
+          text: Final functors
+          about: Restricting a diagram without changing its colimit.
+        - entry: 18-category-theory/29-ends-and-coends
+          text: Ends and coends
+          about: Universal objects for functors of two variables.
+        - entry: 18-category-theory/30-kan-extensions
+          text: Kan extensions
+          about: Extending one functor along another.
 18Bxx:
   title: Special categories
   topics: MSC2020 subjects
