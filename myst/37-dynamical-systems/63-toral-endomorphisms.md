@@ -25,18 +25,18 @@ definition of toral endomorphisms and toral automorphisms ({prf:ref}`def-toral-e
 matrix ({prf:ref}`thm-continuous-homomorphisms-of-tori`); the number of points in the kernel ({prf:ref}`cor-number-of-points-in-the-kernel`)
 and the criteria for surjective ({prf:ref}`prop-surjective-toral-endomorphisms`) and for bijective toral endomorphisms
 ({prf:ref}`prop-toral-automorphisms`); the characters and the Fourier coefficients ({prf:ref}`def-characters-of-the-torus`), with their
-rules ({prf:ref}`prop-rules-for-the-characters-of-the-torus`) and their behaviour under toral endomorphisms
-({prf:ref}`prop-fourier-coefficients-and-toral-endomorphisms` and {prf:ref}`cor-fourier-coefficients-of-invariant-functions`); the finite
-orbits of integer matrices ({prf:ref}`lem-finite-orbits-of-integer-matrices`); a criterion for ergodicity by determinants
-({prf:ref}`cor-ergodicity-and-determinants`), the ergodicity of the powers and of the transposed map
-({prf:ref}`cor-powers-of-ergodic-toral-endomorphisms`), and the existence of an eigenvalue outside the unit disc
-({prf:ref}`prop-eigenvalue-outside-the-unit-disc`); the ergodic automorphisms of the two-dimensional torus
-({prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`); circles of any length ({prf:ref}`lem-circles-of-different-lengths`), their
-ergodic affine maps ({prf:ref}`cor-affine-maps-of-the-circle`), and their ergodic rotations ({prf:ref}`cor-ergodic-rotations-of-circles`);
-sets that are almost invariant ({prf:ref}`thm-sets-almost-invariant-under-finite-rotations`) or invariant
-({prf:ref}`cor-sets-invariant-under-finite-rotations`) under rotations of finite order; and the cat map ({prf:ref}`def-cat-map` and
-{prf:ref}`ex-cat-map`) and further examples ({prf:ref}`ex-toral-endomorphisms` and
-{prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`).
+rules ({prf:ref}`prop-rules-for-the-characters-of-the-torus`), the behaviour of the characters under homomorphisms of tori
+({prf:ref}`prop-characters-and-homomorphisms-of-tori`), and that of the Fourier coefficients under toral endomorphisms
+({prf:ref}`prop-fourier-coefficients-and-toral-endomorphisms` and {prf:ref}`cor-fourier-coefficients-of-invariant-functions`); the fixed
+vectors of the powers of an integer matrix ({prf:ref}`lem-fixed-vectors-of-powers-of-integer-matrices`) and its finite orbits
+({prf:ref}`lem-finite-orbits-of-integer-matrices`); a criterion for ergodicity by determinants ({prf:ref}`cor-ergodicity-and-determinants`)
+and the existence of an eigenvalue outside the unit disc ({prf:ref}`prop-eigenvalue-outside-the-unit-disc`); the ergodic automorphisms of
+the two-dimensional torus ({prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`); circles of any length
+({prf:ref}`lem-circles-of-different-lengths`), their ergodic affine maps ({prf:ref}`cor-affine-maps-of-the-circle`), and their ergodic
+rotations ({prf:ref}`cor-ergodic-rotations-of-circles`); sets that are almost invariant
+({prf:ref}`thm-sets-almost-invariant-under-finite-rotations`) or invariant ({prf:ref}`cor-sets-invariant-under-finite-rotations`) under
+rotations of finite order; and the cat map ({prf:ref}`def-cat-map` and {prf:ref}`ex-cat-map`) and further examples
+({prf:ref}`ex-toral-endomorphisms` and {prf:ref}`ex-ergodic-automorphism-with-unit-eigenvalues`).
 
 **Conventions.** $\mathbb{N}=\{0,1,2,\dots\}$. The letters $d$, $l$, and $m$ stand for elements of $\mathbb{N}$, and $M_{m,d}(R)$ is the set
 of the matrices with $m$ rows, $d$ columns, and entries in the ring $R$, with $M_d(R)=M_{d,d}(R)$. The transposed matrix of $A$ is
@@ -254,19 +254,29 @@ the group of the complex numbers of absolute value $1$, which is isomorphic to $
 Let $n,k\in\mathbb{Z}^d$ and $u,v\in\mathbb{T}^d$.
 
 1. The function $e_n$ is continuous, $|e_n|=1$, $e_n(u+v)=e_n(u)\,e_n(v)$, $e_{n+k}=e_ne_k$, and $\overline{e_n}=e_{-n}$. The function $e_0$
-   is the constant $1$, and if $n\neq0$, there is $w\in\mathbb{T}^d$ with $e_n(w)\neq1$.
+   is the constant $1$.
 1. We have $\int e_n\,d\lambda=0$ if $n\neq0$, and $\int e_0\,d\lambda=1$.
-1. If $A\in M_{d,l}(\mathbb{Z})$, then $e_n\circ T_A=e_{A^{\mathsf T}n}$.
 :::
 
 :::{prf:proof}
-(1) The function $e_n$ is continuous, because $e_n\circ\pi$ is continuous and $\pi$ is open and surjective. The equations are those of the
-exponential function. If $n_j\neq0$, let $w=\pi(x)$, where $x_j=\frac1{2n_j}$ and the other coordinates of $x$ are $0$. Then $e_n(w)=-1$.
+(1) The function $e_n$ is continuous, because $e_n\circ\pi$ is continuous and $\pi$ is open and surjective
+({prf:ref}`prop-properties-of-the-torus`(1)). The equations are those of the exponential function.
 
-(2) Let $n\neq0$, and let $w$ be as in (1). Since $\lambda$ is invariant under translations,
-$\int e_n\,d\lambda=\int e_n(u+w)\,d\lambda(u)=e_n(w)\int e_n\,d\lambda$, and so the integral is $0$.
+(2) Let $n\neq0$, say $n_j\neq0$, and let $w=\pi(x)$, where $x_j=\frac1{2n_j}$ and the other coordinates of $x$ are $0$. Then $e_n(w)=-1$.
+Since $\lambda$ is invariant under translations, $\int e_n\,d\lambda=\int e_n(u+w)\,d\lambda(u)=e_n(w)\int e_n\,d\lambda$, and so the
+integral is $0$.
+:::
 
-(3) For $u=\pi(x)$ we have $e_n(T_A(u))=e^{2\pi i\langle n,Ax\rangle}=e^{2\pi i\langle A^{\mathsf T}n,x\rangle}=e_{A^{\mathsf T}n}(u)$.
+:::{prf:proposition} Characters and homomorphisms of tori
+:label: prop-characters-and-homomorphisms-of-tori
+
+Let $A\in M_{d,l}(\mathbb{Z})$ and $n\in\mathbb{Z}^d$. Then $e_n\circ T_A=e_{A^{\mathsf T}n}$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-rules-for-toral-endomorphisms`(1) we have
+$e_n(T_A(\pi(x)))=e^{2\pi i\langle n,Ax\rangle}=e^{2\pi i\langle A^{\mathsf T}n,x\rangle}=e_{A^{\mathsf T}n}(\pi(x))$ for every
+$x\in\mathbb{R}^l$.
 :::
 
 :::{prf:theorem} Fourier series on the torus
@@ -304,10 +314,9 @@ $$
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-rules-for-the-characters-of-the-torus`(3) we have
-$(f\circ T_A)\,\overline{e_{A^{\mathsf T}n}}=(f\,\overline{e_n})\circ T_A$. The map $T_A$ preserves $\lambda$
-({prf:ref}`thm-toral-endomorphisms-and-haar-measure`). So the integral of this function is the integral of $f\,\overline{e_n}$ by
-{prf:ref}`prop-invariant-measures-and-integrals`(2).
+By {prf:ref}`prop-characters-and-homomorphisms-of-tori` we have $(f\circ T_A)\,\overline{e_{A^{\mathsf T}n}}=(f\,\overline{e_n})\circ T_A$.
+The map $T_A$ preserves $\lambda$ ({prf:ref}`thm-toral-endomorphisms-and-haar-measure`). So the integral of this function is the integral of
+$f\,\overline{e_n}$ by {prf:ref}`prop-invariant-measures-and-integrals`(2).
 :::
 
 :::{prf:corollary} Fourier coefficients of invariant functions
@@ -347,38 +356,49 @@ ergodic by {prf:ref}`thm-ergodicity-and-invariant-functions`(3) for $p=2$.
 
 Conversely, let $T_A$ be ergodic. Then it preserves $\lambda$, and $\det B=\det A\neq0$. So $B$ is injective on $\mathbb{Z}^d$. Suppose that
 the set $O=\{B^kn:k\in\mathbb{N}\}$ is finite for some $n\neq0$. The map $B$ sends $O$ into itself injectively, and so it permutes $O$. By
-{prf:ref}`prop-rules-for-the-characters-of-the-torus`(3) the function $g=\sum_{h\in O}e_h$ satisfies $g\circ T_A=\sum_{h\in O}e_{Bh}=g$. By
+{prf:ref}`prop-characters-and-homomorphisms-of-tori` the function $g=\sum_{h\in O}e_h$ satisfies $g\circ T_A=\sum_{h\in O}e_{Bh}=g$. By
 {prf:ref}`thm-ergodicity-and-invariant-functions`(3) it is constant almost everywhere, and so $\widehat g(n)=0$, because $n\neq0$
 ({prf:ref}`prop-rules-for-the-characters-of-the-torus`(2)). But $\widehat g(n)=1$, since the functions $e_h$ are orthonormal. This is a
 contradiction.
 :::
 
-The condition can be read off from the eigenvalues of $A$, by the following fact of linear algebra.
+The condition can be read off from the eigenvalues of $A$, by the following two lemmas.
 
-:::{prf:lemma} Finite orbits of integer matrices
-:label: lem-finite-orbits-of-integer-matrices
+:::{prf:lemma} Fixed vectors of powers of integer matrices
+:label: lem-fixed-vectors-of-powers-of-integer-matrices
 
-Let $A\in M_d(\mathbb{Z})$, and let $K$ be an algebraically closed field of characteristic $0$.
+Let $A\in M_d(\mathbb{Z})$, let $K$ be an algebraically closed field of characteristic $0$, and let $p\geq1$ be an integer. The following
+are equivalent:
 
-1. For every integer $p\geq1$ the following are equivalent:
-   - (a) there is $n\in\mathbb{Z}^d$ with $n\neq0$ and $A^pn=n$;
-   - (b) $A$ has an eigenvalue $\mu\in K$ with $\mu^p=1$;
-   - (c) $\det(1-A^p)=0$.
-1. Let $\det A\neq0$, and let $n\in\mathbb{Z}^d$. The set $\{A^kn:k\in\mathbb{N}\}$ is finite if and only if $A^pn=n$ for some $p\geq1$.
+- (a) there is $n\in\mathbb{Z}^d$ with $n\neq0$ and $A^pn=n$;
+- (b) $A$ has an eigenvalue $\mu\in K$ with $\mu^p=1$;
+- (c) $\det(1-A^p)=0$.
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`cor-invertible-matrices`(2), applied to the matrix $1-A^p$, the conditions (a) and (c) are equivalent. By
+By {prf:ref}`cor-invertible-matrices`(2), applied to the matrix $1-A^p$, the conditions (a) and (c) are equivalent. By
 {prf:ref}`thm-triangularisable-endomorphisms` there is an invertible matrix $P$ over $K$ such that $P^{-1}AP$ is upper triangular. The
 entries $\mu_1,\dots,\mu_d$ on its diagonal are the eigenvalues of $A$ in $K$ ({prf:ref}`thm-eigenvalues-as-zeros`(1) and
 {prf:ref}`prop-characteristic-polynomial`(3)). The matrix $P^{-1}(1-A^p)P$ is upper triangular with the entries $1-\mu_i^p$ on the diagonal,
 and so $\det(1-A^p)=\prod_i(1-\mu_i^p)$. Hence (b) and (c) are equivalent.
-
-(2) If $A^pn=n$, then the set is $\{A^kn:0\leq k<p\}$. If the set is finite, there are $0\leq i<j$ with $A^in=A^jn$. Since $\det A\neq0$,
-the map $x\mapsto Ax$ is injective on $\mathbb{Z}^d$, and so $n=A^{j-i}n$.
 :::
 
-In (2) the determinant must not be $0$: for $A=0$ all these sets are finite, although $1-A^p=1$ for every $p\geq1$.
+:::{prf:lemma} Finite orbits of integer matrices
+:label: lem-finite-orbits-of-integer-matrices
+
+Let $A\in M_d(\mathbb{Z})$ with $\det A\neq0$, and let $K$ be an algebraically closed field of characteristic $0$. There is
+$n\in\mathbb{Z}^d$ with $n\neq0$ for which the set $\{A^kn:k\in\mathbb{N}\}$ is finite if and only if some eigenvalue of $A$ in $K$ is a
+root of unity.
+:::
+
+:::{prf:proof}
+Let $n\in\mathbb{Z}^d$. If $A^pn=n$ for some $p\geq1$, then the set is $\{A^kn:0\leq k<p\}$. If the set is finite, there are $0\leq i<j$
+with $A^in=A^jn$. Since $\det A\neq0$, the map $x\mapsto Ax$ is injective on $\mathbb{Z}^d$ ({prf:ref}`cor-invertible-matrices`(2)), and so
+$n=A^{j-i}n$. Hence the set is finite if and only if $A^pn=n$ for some $p\geq1$, and the claim follows from
+{prf:ref}`lem-fixed-vectors-of-powers-of-integer-matrices`.
+:::
+
+The determinant must not be $0$ here. For $A=0$ and $d\geq1$ all these sets are finite, but the only eigenvalue is $0$.
 
 :::{prf:theorem} Ergodic toral endomorphisms
 :label: thm-ergodic-toral-endomorphisms
@@ -390,10 +410,10 @@ unity.
 
 :::{prf:proof}
 An ergodic map preserves the measure, and so $\det A\neq0$ if $T_A$ is ergodic ({prf:ref}`thm-toral-endomorphisms-and-haar-measure`). Let
-$\det A\neq0$. By {prf:ref}`thm-ergodicity-and-orbits-of-characters` and {prf:ref}`lem-finite-orbits-of-integer-matrices`, applied to
-$A^{\mathsf T}$, the map $T_A$ is not ergodic if and only if $A^{\mathsf T}$ has an eigenvalue in $K$ that is a root of unity. The matrices
-$A$ and $A^{\mathsf T}$ have the same characteristic polynomial ({prf:ref}`prop-characteristic-polynomial`(2)), and so they have the same
-eigenvalues ({prf:ref}`thm-eigenvalues-as-zeros`(1)).
+$\det A\neq0$. Then $\det A^{\mathsf T}\neq0$ ({prf:ref}`prop-determinant-transpose`). By {prf:ref}`thm-ergodicity-and-orbits-of-characters`
+and {prf:ref}`lem-finite-orbits-of-integer-matrices`, applied to $A^{\mathsf T}$, the map $T_A$ is not ergodic if and only if
+$A^{\mathsf T}$ has an eigenvalue in $K$ that is a root of unity. The matrices $A$ and $A^{\mathsf T}$ have the same characteristic
+polynomial ({prf:ref}`prop-characteristic-polynomial`(2)), and so they have the same eigenvalues ({prf:ref}`thm-eigenvalues-as-zeros`(1)).
 :::
 
 The eigenvalues may have the absolute value $1$, as long as they are not roots of unity
@@ -407,7 +427,7 @@ $\det(1-A^p)\neq0$ for every integer $p\geq1$.
 :::
 
 :::{prf:proof}
-Combine {prf:ref}`thm-ergodic-toral-endomorphisms` for $K=\mathbb{C}$ with {prf:ref}`lem-finite-orbits-of-integer-matrices`(1).
+Combine {prf:ref}`thm-ergodic-toral-endomorphisms` for $K=\mathbb{C}$ with {prf:ref}`lem-fixed-vectors-of-powers-of-integer-matrices`.
 :::
 
 The points $u\in\mathbb{T}^d$ with $T_A^p(u)=u$ form the kernel of $T_{1-A^p}$. By {prf:ref}`cor-number-of-points-in-the-kernel` their
@@ -415,19 +435,9 @@ number is $|\det(1-A^p)|$ if this is not $0$, and otherwise there are infinitely
 $\lambda$ is ergodic if and only if it has only finitely many periodic points of each period $p\geq1$ (see
 [](#sec-periodic-points-of-toral-automorphisms)).
 
-:::{prf:corollary} Powers and the transposed map
-:label: cor-powers-of-ergodic-toral-endomorphisms
-
-Let $A\in M_d(\mathbb{Z})$, and let $T_A$ be ergodic for the Haar measure $\lambda$. Then $T_{A^{\mathsf T}}$ and all powers $T_A^k$ with
-$k\geq1$ are ergodic for $\lambda$.
-:::
-
-:::{prf:proof}
-We use {prf:ref}`cor-ergodicity-and-determinants`. The matrix $1-(A^{\mathsf T})^p$ is the transposed matrix of $1-A^p$. We have
-$T_A^k=T_{A^k}$, $\det A^k=(\det A)^k\neq0$, and $1-(A^k)^p=1-A^{kp}$.
-:::
-
-For ergodic maps in general the powers need not be ergodic ({prf:ref}`ex-ergodic-maps`(2)).
+If $T_A$ is ergodic, then by {prf:ref}`cor-ergodicity-and-determinants` the toral endomorphism $T_{A^{\mathsf T}}$ and all powers
+$T_A^k=T_{A^k}$ with $k\geq1$ are ergodic, too: the matrix $1-(A^{\mathsf T})^p$ is the transposed matrix of $1-A^p$, and we have
+$\det A^k=(\det A)^k$ and $1-(A^k)^p=1-A^{kp}$. For ergodic maps in general the powers need not be ergodic ({prf:ref}`ex-ergodic-maps`(2)).
 
 :::{prf:proposition} An eigenvalue outside the unit disc
 :label: prop-eigenvalue-outside-the-unit-disc
@@ -437,13 +447,14 @@ $\mu\in\mathbb{C}$ with $|\mu|>1$.
 :::
 
 :::{prf:proof}
-Let $\mu_1,\dots,\mu_d$ be the eigenvalues of $A$ in $\mathbb{C}$ with their multiplicities, and suppose that $|\mu_i|\leq1$ for all $i$.
-For $k\geq1$ the characteristic polynomial of $A^k$ is $\prod_i(t-\mu_i^k)$, as one sees from an upper triangular matrix that is similar to
-$A$ ({prf:ref}`thm-triangularisable-endomorphisms`). Its coefficients are integers. The coefficient of $t^{d-j}$ is up to the sign the sum
-of $\binom dj$ products of $j$ of the numbers $\mu_i^k$, and so its absolute value is at most $\binom dj$. Hence only finitely many
-polynomials occur, and the numbers $\mu_1^k$ with $k\geq1$ are zeros of finitely many polynomials. So there are $1\leq k<k'$ with
-$\mu_1^k=\mu_1^{k'}$. By {prf:ref}`cor-trace-determinant-eigenvalues` we have $\mu_1\cdots\mu_d=\det A\neq0$. So $\mu_1^{k'-k}=1$, and
-$\mu_1$ is a root of unity. This contradicts {prf:ref}`thm-ergodic-toral-endomorphisms`.
+Suppose that all eigenvalues of $A$ in $\mathbb{C}$ have an absolute value of at most $1$. Since $d\geq1$, there is an eigenvalue $\mu$
+({prf:ref}`thm-eigenvalues-as-zeros`(2)). The characteristic polynomial $\chi_A$ is monic with integer coefficients, and its zeros in
+$\mathbb{C}$ are the eigenvalues ({prf:ref}`thm-eigenvalues-as-zeros`(1)). So $\mu$ is an algebraic integer, and the field $\mathbb{Q}(\mu)$
+is a number field ({prf:ref}`thm-simple-algebraic-extension`(1)). For every homomorphism $\sigma\colon\mathbb{Q}(\mu)\to\mathbb{C}$ the
+number $\sigma(\mu)$ is a zero of $\chi_A$, too, and so $|\sigma(\mu)|\leq1$. By {prf:ref}`thm-ergodic-toral-endomorphisms` we have
+$\det A\neq0$, and $\chi_A(0)=(-1)^d\det A$ ({prf:ref}`prop-characteristic-polynomial`(1)). So $\mu\neq0$. By
+{prf:ref}`thm-integers-bounded-conjugates`(2) the number $\mu$ is a root of unity. This contradicts
+{prf:ref}`thm-ergodic-toral-endomorphisms`.
 :::
 
 In dimension $1$ the toral endomorphisms are the maps $u\mapsto nu$ of the circle, and by {prf:ref}`thm-ergodic-toral-endomorphisms` they
@@ -497,7 +508,8 @@ measure $\lambda$ if and only if the following three conditions hold:
 The translation $u\mapsto u+b$ is bijective and preserves $\lambda$. So $F$ preserves $\lambda$ if and only if $T_A$ does
 ({prf:ref}`prop-rules-for-measure-preserving-maps`(4)), that is, if and only if $\det A\neq0$
 ({prf:ref}`thm-toral-endomorphisms-and-haar-measure`). Hence we may assume (a). Let $B=A^{\mathsf T}$. This matrix is injective on
-$\mathbb{Z}^d$, and $B$ and $A$ have the same eigenvalues. By {prf:ref}`prop-rules-for-the-characters-of-the-torus` we have
+$\mathbb{Z}^d$, and $B$ and $A$ have the same eigenvalues. By {prf:ref}`prop-rules-for-the-characters-of-the-torus`(1) and
+{prf:ref}`prop-characters-and-homomorphisms-of-tori` we have
 
 $$
 e_n\circ F=e_n(b)\,e_{Bn}\qquad(n\in\mathbb{Z}^d).
@@ -511,9 +523,9 @@ Let (b) and (c) hold, and let $f\in L^2(\lambda)$ with $f\circ F=f$ almost every
 on $L^2(\lambda)$, and so $\sum_n\widehat f(n)\,e_n(b)\,e_{Bn}=\sum_n\widehat f(n)\,e_n$. The coefficients of $e_{Bn}$ give
 $\widehat f(Bn)=e_n(b)\,\widehat f(n)$, because $B$ is injective. In particular $|\widehat f(B^kn)|=|\widehat f(n)|$ for all
 $k\in\mathbb{N}$. Let $n\neq0$. If the elements $B^kn$ with $k\in\mathbb{N}$ form an infinite set, then $\widehat f(n)=0$, because the sum
-of the values of $|\widehat f|^2$ is finite. Otherwise $B^kn=n$ for some $k\geq1$ by {prf:ref}`lem-finite-orbits-of-integer-matrices`(2).
-Then $q_k(B)(Bn-n)=0$, and $\det q_k(B)\neq0$ by (b). So $Bn=n$, and $\widehat f(n)=e_n(b)\,\widehat f(n)$. By (c) we get $\widehat f(n)=0$.
-Hence $f$ is constant almost everywhere, and $F$ is ergodic by {prf:ref}`thm-ergodicity-and-invariant-functions`(3).
+of the values of $|\widehat f|^2$ is finite. Otherwise $B^in=B^jn$ for some $0\leq i<j$, and so $B^kn=n$ with $k=j-i$, because $B$ is
+injective. Then $q_k(B)(Bn-n)=0$, and $\det q_k(B)\neq0$ by (b). So $Bn=n$, and $\widehat f(n)=e_n(b)\,\widehat f(n)$. By (c) we get
+$\widehat f(n)=0$. Hence $f$ is constant almost everywhere, and $F$ is ergodic by {prf:ref}`thm-ergodicity-and-invariant-functions`(3).
 
 Conversely, let $F$ be ergodic. If $n\neq0$, $Bn=n$, and $e_n(b)=1$, then $e_n\circ F=e_n$, but $e_n$ is not constant almost everywhere, a
 contradiction. So (c) holds. Suppose that (b) does not hold. Then $\det q_k(B)=0$ for some $k\geq1$, and by
@@ -531,9 +543,9 @@ everywhere, and this contradicts the ergodicity of $F$.
 :::
 
 For $b=0$ the conditions (b) and (c) together say that no eigenvalue of $A$ is a root of unity
-({prf:ref}`lem-finite-orbits-of-integer-matrices`(1) for $p=1$). For $A=1$ the theorem says that the translation by $b$ is ergodic if and
-only if $e_n(b)\neq1$ for all $n\neq0$. In dimension $1$ we get all affine maps of the circle. It is convenient to state this for circles of
-any length.
+({prf:ref}`lem-fixed-vectors-of-powers-of-integer-matrices` for $p=1$). For $A=1$ the theorem says that the translation by $b$ is ergodic if
+and only if $e_n(b)\neq1$ for all $n\neq0$. In dimension $1$ we get all affine maps of the circle. It is convenient to state this for
+circles of any length.
 
 :::{prf:lemma} Circles of different lengths
 :label: lem-circles-of-different-lengths
@@ -672,7 +684,8 @@ We have $\det P=1$ and $\operatorname{tr}P=3$. The matrix with the rows $(1,-1)$
 Let $\lambda$ be the Haar measure on $\mathbb{T}^2$.
 
 1. The map $(u,v)\mapsto(2u,v)$ preserves $\lambda$. It is not injective, and it is not ergodic.
-1. The map $(u,v)\mapsto(-v,u)$ is a toral automorphism whose fourth power is the identity. It is not ergodic.
+1. The map $(u,v)\mapsto(-v,u)$ is a toral automorphism whose fourth power is the identity. It is not ergodic. The exchange
+   $(u,v)\mapsto(v,u)$ is not ergodic either.
 1. The map $(u,v)\mapsto(u+v,u+v)$ does not preserve $\lambda$. Its image is the set of the points $(w,w)$ with $w\in\mathbb{T}$, and this
    is a null set.
 1. Let $a\in\mathbb{T}$. The affine map $(u,v)\mapsto(u+a,u+v)$ is ergodic for $\lambda$ if and only if $a$ has infinite order. The toral
@@ -683,7 +696,8 @@ Let $\lambda$ be the Haar measure on $\mathbb{T}^2$.
 (1) The matrix has the determinant $2$ and the eigenvalues $2$ and $1$. So {prf:ref}`thm-toral-endomorphisms-and-haar-measure` and
 {prf:ref}`thm-ergodic-toral-endomorphisms` apply. The points $(\frac12+\mathbb{Z},0)$ and $(0,0)$ have the same image.
 
-(2) The matrix has the rows $(0,-1)$ and $(1,0)$, the determinant $1$, and the eigenvalues $i$ and $-i$.
+(2) The matrix has the rows $(0,-1)$ and $(1,0)$, the determinant $1$, and the eigenvalues $i$ and $-i$. The matrix of the exchange has the
+rows $(0,1)$ and $(1,0)$ and the eigenvalues $1$ and $-1$. So {prf:ref}`thm-ergodic-toral-endomorphisms` applies to both.
 
 (3) The determinant of the matrix is $0$, and {prf:ref}`thm-toral-endomorphisms-and-haar-measure` applies. The diagonal is a null set of the
 product measure $\lambda$ ({prf:ref}`prop-null-sets-in-products`), since the points of $\mathbb{T}$ are null sets.
@@ -779,8 +793,10 @@ homomorphism is in `TauCeti/Analysis/Fourier/Monomial.lean`. The file `TauCeti/A
 characters of the torus, which is the case $m=1$ of {prf:ref}`thm-continuous-homomorphisms-of-tori`. The projection of $\mathbb{R}^d$ onto
 the torus and the function $\|u\|$ are in `TauCeti/Topology/Instances/AddCircle/UnitAddTorus.lean` and in
 `TauCeti/Analysis/Normed/Group/AddCircle/Basic.lean`, and the criterion for ergodic rotations by the irrationality of $\frac ap$ is in
-`TauCeti/Dynamics/Ergodic/AddCircleAdd.lean`. The lemma on finite orbits is in `TauCeti/LinearAlgebra/Matrix/FiniteOrbit.lean`, for matrices
-over an integral domain, and the matrix of the cat map with its determinant and its characteristic polynomial is in
-`TauCeti/Dynamics/CatMap.lean`; that the cat map is ergodic is in `TauCeti/Examples/Dynamics/Ergodic/CatMapErgodic.lean`. These files do not
-contain the ergodic affine maps of the torus in general, the statement on the eigenvalues outside the unit disc, the classification of the
-ergodic automorphisms in dimension $2$, and the examples in dimensions $2$ and $4$ other than the first one and the cat map.
+`TauCeti/Dynamics/Ergodic/AddCircleAdd.lean`. The lemmas on fixed vectors and on finite orbits are in
+`TauCeti/LinearAlgebra/Matrix/FiniteOrbit.lean`, for matrices over an integral domain, and the matrix of the cat map with its determinant
+and its characteristic polynomial is in `TauCeti/Dynamics/CatMap.lean`; that the cat map is ergodic, and that the exchange of the two
+coordinates is not, is in the files `CatMapErgodic.lean` and `ToralSwap.lean` of the directory `TauCeti/Examples/Dynamics/Ergodic`. These
+files do not contain the ergodic affine maps of the torus in general, the statement on the eigenvalues outside the unit disc, the
+classification of the ergodic automorphisms in dimension $2$, and the examples in dimensions $2$ and $4$ other than the first one, the
+exchange of the coordinates, and the cat map.

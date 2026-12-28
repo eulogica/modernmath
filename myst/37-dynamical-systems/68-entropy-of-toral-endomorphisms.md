@@ -15,11 +15,12 @@ This page contains, as its main results, the upper bound for the topological ent
 ({prf:ref}`thm-entropy-of-toral-endomorphisms`). It also contains the theory of the Bowen balls of an endomorphism of a group with an
 invariant metric: they are translates of each other ({prf:ref}`prop-bowen-balls-of-endomorphisms`), their measure bounds the numbers of
 points in dynamical nets and covers ({prf:ref}`prop-nets-covers-and-bowen-balls`), and the entropy is the exponential rate at which their
-measure decreases ({prf:ref}`prop-entropy-by-bowen-balls`); the volumes of the Bowen balls of a matrix
-({prf:ref}`lem-volumes-of-bowen-balls-of-matrices`) and the measures of the Bowen balls of the torus
-({prf:ref}`prop-bowen-balls-of-the-torus`); the positivity of the entropy of ergodic toral endomorphisms, and the relation between the
-entropy and the number of the periodic points ({prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`); and examples
-({prf:ref}`ex-entropy-of-toral-endomorphisms`).
+measure decreases ({prf:ref}`prop-entropy-by-bowen-balls`); a lower bound for the volumes of the Bowen balls of a matrix
+({prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls`) and the exact rate at which they decrease
+({prf:ref}`lem-volumes-of-bowen-balls-of-matrices`); the comparison of these volumes with the measures of the Bowen balls of the torus
+({prf:ref}`prop-bowen-balls-of-the-torus`), and their equality for small radii ({prf:ref}`prop-small-bowen-balls-of-the-torus`); the
+positivity of the entropy of ergodic toral endomorphisms, and the relation between the entropy and the number of the periodic points
+({prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`); and examples ({prf:ref}`ex-entropy-of-toral-endomorphisms`).
 
 **Conventions.** The notation is that of [](#sec-toral-endomorphisms): the torus $\mathbb{T}^d$ with $d\in\mathbb{N}$, the projection
 $\pi\colon\mathbb{R}^d\to\mathbb{T}^d$, the function $\|u\|$ on $\mathbb{T}^d$ and the maximum norm $\|x\|$ on $\mathbb{R}^d$, the Haar
@@ -125,8 +126,8 @@ since $h_{\mathrm{net}}(T,G,U)\leq h_{\mathrm{net}}(T,G,U_r)$ for $U_r\subseteq 
 For a linear map of $\mathbb{R}^d$ the Bowen balls with the centre $0$ become thin in the directions that belong to the eigenvalues outside
 the closed unit disc. In the other directions they shrink at most subexponentially.
 
-:::{prf:lemma} Volumes of Bowen balls of a matrix
-:label: lem-volumes-of-bowen-balls-of-matrices
+:::{prf:lemma} Lower bound for the volumes of Bowen balls
+:label: lem-lower-bound-for-volumes-of-bowen-balls
 
 Let $M\in M_d(\mathbb{R})$, let $D$ be the product of the absolute values $|\mu|>1$ of the eigenvalues of $M$ outside the closed unit disc,
 with multiplicities, and let $r>0$. For $n\in\mathbb{N}$ let
@@ -135,46 +136,75 @@ $$
 B_n=\{x\in\mathbb{R}^d:\|M^kx\|<r\text{ for }0\leq k<n\}.
 $$
 
-For every $\varrho>1$ there are constants $c>0$ and $C>0$ with $c\,(\varrho D)^{-n}\leq\operatorname{vol}(B_n)\leq C\,D^{-n}$ for all
-$n\geq1$. So $\frac1n\log\operatorname{vol}(B_n)\to-\log D$ for $n\to\infty$.
+Then
+
+$$
+\liminf_{n\to\infty}\frac1n\log\operatorname{vol}(B_n)\geq-\log D .
+$$
 :::
 
 :::{prf:proof}
-Let $d\geq1$; for $d=0$ all volumes are $1$, and $D=1$. Let $\mathbb{R}^d=S\oplus U$ be the splitting of
-{prf:ref}`lem-splitting-by-the-eigenvalues`, and let $f$ and $g$ be the restrictions of $M$ to $S$ and to $U$. Then $g$ is bijective, and
-$|\det g|=D$ by {prf:ref}`cor-trace-determinant-eigenvalues`. A basis of $S$ and a basis of $U$ form a basis of $\mathbb{R}^d$. In the
-coordinates of these bases Lebesgue measure on $\mathbb{R}^d$ is a multiple of the product of the Lebesgue measures on the coordinates of
-$S$ and of $U$ ({prf:ref}`prop-haar-measures-on-vector-spaces`(1)). So there are Haar measures $\mu_S$ and $\mu_U$ on $S$ and $U$ with
-$\operatorname{vol}(\{y+z:y\in V,z\in W\})=\mu_S(V)\,\mu_U(W)$ for all Borel sets $V\subseteq S$ and $W\subseteq U$, where the measure of a
-space of dimension $0$ is a multiple of the unit mass at its point. The projections onto $S$ and $U$ are continuous. So there is
-$\kappa\geq1$ with $\|y\|\leq\kappa\|y+z\|$ and $\|z\|\leq\kappa\|y+z\|$ for all $y\in S$ and $z\in U$.
+For $d=0$ all volumes are $1$, and $D=1$. Let $d\geq1$. Let $\mathbb{R}^d=S\oplus U$ be the splitting of
+{prf:ref}`lem-splitting-by-the-eigenvalues`, and let $f$ and $g$ be the restrictions of $M$ to $S$ and to $U$. By
+{prf:ref}`cor-trace-determinant-eigenvalues`, applied to a matrix of $g$ over $\mathbb{C}$, we have $|\det g|=D$. So $g$ is bijective. Let
+$\varrho>1$. All eigenvalues of $f$ have an absolute value less than $\varrho$, and those of $g^{-1}$ have an absolute value less than $1$.
+By {prf:ref}`lem-growth-of-powers` there is $C_0>0$ with $\|f^k(y)\|\leq C_0\varrho^k\|y\|$ and $\|g^{-k}(z)\|\leq C_0\|z\|$ for all
+$k\in\mathbb{N}$, $y\in S$, and $z\in U$.
 
-If $n\geq1$ and $x=y+z\in B_n$ with $y\in S$ and $z\in U$, then $\|y\|<\kappa r$ and $\|g^{n-1}(z)\|<\kappa r$, because $g^{n-1}(z)$ is the
-component of $M^{n-1}x$ in $U$. So $\operatorname{vol}(B_n)\leq\mu_S(V)\,\mu_U(g^{-(n-1)}(W))=\mu_S(V)\,\mu_U(W)\,D^{-(n-1)}$ with the balls
-$V=\{y\in S:\|y\|<\kappa r\}$ and $W=\{z\in U:\|z\|<\kappa r\}$ ({prf:ref}`prop-haar-measures-on-vector-spaces`(2)). This is the upper
-bound.
+Let $L\colon\mathbb{R}^d\to\mathbb{R}^d$ be the linear map with $L(y+z)=\varrho y+g(z)$ for $y\in S$ and $z\in U$. It is bijective, and by
+{prf:ref}`prop-determinant-endomorphism`(4) we have $|\det L|=\varrho^{\dim S}D\leq\varrho^dD$. Let $\eta=\frac r{2C_0}$, and let $E$ be the
+set of the vectors $y+z$ with $y\in S$, $z\in U$, $\|y\|<\eta$, and $\|z\|<\eta$. The projections of $\mathbb{R}^d$ onto $S$ and $U$ are
+linear, and hence continuous ({prf:ref}`thm-finite-dimensional-norms`). So $E$ is open and contains $0$. Hence it contains a box, and
+$\operatorname{vol}(E)>0$ ({prf:ref}`thm-lebesgue-measure-on-euclidean-space`(1)).
 
-Let $\varrho>1$ and $\varrho_0=\varrho^{1/d}>1$. All eigenvalues of $f$ have an absolute value less than $\varrho_0$, and those of $g^{-1}$
-have an absolute value less than $1$. By {prf:ref}`lem-growth-of-powers` there is $C_0\geq1$ with $\|f^k(y)\|\leq C_0\varrho_0^k\|y\|$ and
-$\|g^{-k}(z)\|\leq C_0\|z\|$ for all $k\in\mathbb{N}$, $y\in S$, and $z\in U$. Let $\eta=\frac r{2C_0}$, and let $V$ and $W$ now be the open
-balls of radius $\eta$ in $S$ and $U$ with the centre $0$. Let $n\geq1$, $y\in\varrho_0^{-n}V$, and $z\in g^{-n}(W)$. For $0\leq k<n$ we
-have $\|f^k(y)\|<C_0\varrho_0^{k-n}\eta\leq\frac r2$ and $\|g^k(z)\|=\|g^{-(n-k)}(g^n(z))\|<C_0\eta=\frac r2$. So $\|M^k(y+z)\|<r$, and
-$y+z\in B_n$. Hence
+Let $n\geq1$, and let $x=y+z$ with $y\in S$, $z\in U$, and $L^n(x)\in E$. So $\|\varrho^ny\|<\eta$ and $\|g^n(z)\|<\eta$. For $0\leq k<n$ we
+have $\|f^k(y)\|\leq C_0\varrho^{k-n}\|\varrho^ny\|<\frac r2$ and $\|g^k(z)\|=\|g^{-(n-k)}(g^n(z))\|<\frac r2$, and so $\|M^kx\|<r$. Hence
+$x\in B_n$. We have shown that $L^{-n}(E)\subseteq B_n$. By {prf:ref}`thm-linear-images-of-lebesgue-measure`(1)
 
 $$
-\begin{aligned}
-\operatorname{vol}(B_n)&\geq\mu_S(\varrho_0^{-n}V)\,\mu_U(g^{-n}(W))=\varrho_0^{-n\dim S}\,D^{-n}\,\mu_S(V)\,\mu_U(W)\\
-&\geq(\varrho D)^{-n}\,\mu_S(V)\,\mu_U(W) .
-\end{aligned}
+\operatorname{vol}(B_n)\geq|\det L|^{-n}\operatorname{vol}(E)\geq(\varrho^dD)^{-n}\operatorname{vol}(E) .
 $$
 
-The last claim follows from the two bounds, because $\varrho>1$ is arbitrary.
+So the lower limit is at least $-\log D-d\log\varrho$, for every $\varrho>1$.
+:::
+
+:::{prf:lemma} Volumes of Bowen balls of a matrix
+:label: lem-volumes-of-bowen-balls-of-matrices
+
+Let $M$, $D$, $r$, and $B_n$ be as in {prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls`. There is a constant $C>0$ with
+$\operatorname{vol}(B_n)\leq C\,D^{-n}$ for all $n\geq1$, and
+
+$$
+\lim_{n\to\infty}\frac1n\log\operatorname{vol}(B_n)=-\log D .
+$$
+:::
+
+:::{prf:proof}
+For $d=0$ all volumes are $1$, and $D=1$. Let $d\geq1$, let $\mathbb{R}^d=S\oplus U$ be the splitting of
+{prf:ref}`lem-splitting-by-the-eigenvalues`, and let $g$ be the restriction of $M$ to $U$. By {prf:ref}`cor-trace-determinant-eigenvalues`,
+applied to a matrix of $g$ over $\mathbb{C}$, we have $|\det g|=D$, and so $g$ is bijective. The linear map
+$L\colon\mathbb{R}^d\to\mathbb{R}^d$ with $L(y+z)=y+g(z)$ for $y\in S$ and $z\in U$ is bijective with $|\det L|=D$
+({prf:ref}`prop-determinant-endomorphism`(4)). The projections of $\mathbb{R}^d$ onto $S$ and $U$ are continuous
+({prf:ref}`thm-finite-dimensional-norms`). So there is $\kappa\geq1$ with $\|y\|\leq\kappa\|y+z\|$ and $\|z\|\leq\kappa\|y+z\|$ for all
+$y\in S$ and $z\in U$. Let $E$ be the set of the vectors $y+z$ with $y\in S$, $z\in U$, $\|y\|<\kappa r$, and $\|z\|<\kappa r$. This set is
+open and bounded, and so $\operatorname{vol}(E)$ is finite.
+
+Let $n\geq1$, and let $x=y+z\in B_n$ with $y\in S$ and $z\in U$. Then $\|y\|\leq\kappa\|x\|<\kappa r$. The component of $M^{n-1}x$ in $U$ is
+$g^{n-1}(z)$, and so $\|g^{n-1}(z)\|\leq\kappa\|M^{n-1}x\|<\kappa r$. Hence $L^{n-1}(x)=y+g^{n-1}(z)$ is in $E$. So
+$B_n\subseteq L^{-(n-1)}(E)$, and by {prf:ref}`thm-linear-images-of-lebesgue-measure`(1)
+
+$$
+\operatorname{vol}(B_n)\leq D^{-(n-1)}\operatorname{vol}(E) .
+$$
+
+This is the first claim with $C=D\operatorname{vol}(E)$. So the upper limit of the numbers $\frac1n\log\operatorname{vol}(B_n)$ is at most
+$-\log D$, and by {prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls` the lower limit is at least $-\log D$.
 :::
 
 :::{prf:proposition} Bowen balls of the torus
 :label: prop-bowen-balls-of-the-torus
 
-Let $A\in M_d(\mathbb{Z})$, let $0<r\leq\frac12$ and $n\geq1$, and let
+Let $A\in M_d(\mathbb{Z})$, let $r$ be a real number, and for $n\in\mathbb{N}$ let
 
 $$
 \begin{aligned}
@@ -183,26 +213,37 @@ D_n&=\{u\in\mathbb{T}^d:\|T_A^k(u)\|<r\text{ for }0\leq k<n\}.
 \end{aligned}
 $$
 
-Then $\operatorname{vol}(B_n)\leq\lambda(D_n)$. If moreover $\|A\|\,r\leq\frac12$, then $\operatorname{vol}(B_n)=\lambda(D_n)$.
+If $r\leq\frac12$ and $n\geq1$, then $\operatorname{vol}(B_n)\leq\lambda(D_n)$.
 :::
 
 :::{prf:proof}
 Let $Q=\prod_j(-\frac12,\frac12]$. By {prf:ref}`prop-properties-of-the-torus`(3) we have
-$\lambda(D_n)=\operatorname{vol}(Q\cap\pi^{-1}(D_n))$. Let $x\in B_n$. Then $\|x\|<r\leq\frac12$, and so $x\in Q$. Moreover
-$\|T_A^k(\pi(x))\|=\|\pi(A^kx)\|\leq\|A^kx\|<r$ for $0\leq k<n$, and so $\pi(x)\in D_n$. Hence $B_n\subseteq Q\cap\pi^{-1}(D_n)$, and the
-inequality follows.
+$\lambda(D_n)=\operatorname{vol}(Q\cap\pi^{-1}(D_n))$. Let $x\in B_n$. Then $\|x\|<r\leq\frac12$, because $n\geq1$, and so $x\in Q$.
+Moreover $\|T_A^k(\pi(x))\|=\|\pi(A^kx)\|\leq\|A^kx\|<r$ for $0\leq k<n$ ({prf:ref}`prop-rules-for-toral-endomorphisms` and
+{prf:ref}`prop-properties-of-the-torus`(2)), and so $\pi(x)\in D_n$. Hence $B_n\subseteq Q\cap\pi^{-1}(D_n)$.
+:::
 
-Let $\|A\|\,r\leq\frac12$, and let $x\in Q$ with $u=\pi(x)\in D_n$. Then $\|x\|\leq\frac12$, and so $\|x\|=\|u\|$
-({prf:ref}`prop-properties-of-the-torus`(2)). By {prf:ref}`lem-small-orbits-in-the-torus` $\|A^kx\|=\|T_A^k(u)\|<r$ for $0\leq k<n$. So
-$x\in B_n$, and $B_n=Q\cap\pi^{-1}(D_n)$.
+:::{prf:proposition} Small Bowen balls of the torus
+:label: prop-small-bowen-balls-of-the-torus
+
+In {prf:ref}`prop-bowen-balls-of-the-torus` let $0<r\leq\frac12$, $\|A\|\,r\leq\frac12$, and $n\geq1$. Then
+$\operatorname{vol}(B_n)=\lambda(D_n)$.
+:::
+
+:::{prf:proof}
+The inequality $\leq$ is {prf:ref}`prop-bowen-balls-of-the-torus`. Let $Q=\prod_j(-\frac12,\frac12]$, and let $x\in Q$ with
+$u=\pi(x)\in D_n$. Then $\|x\|\leq\frac12$, and so $\|x\|=\|u\|$ ({prf:ref}`prop-properties-of-the-torus`(2)). By
+{prf:ref}`lem-small-orbits-in-the-torus` we have $\|A^kx\|=\|T_A^k(u)\|<r$ for $0\leq k<n$, and so $x\in B_n$. Hence
+$Q\cap\pi^{-1}(D_n)\subseteq B_n$, and $\lambda(D_n)=\operatorname{vol}(Q\cap\pi^{-1}(D_n))\leq\operatorname{vol}(B_n)$ by
+{prf:ref}`prop-properties-of-the-torus`(3).
 :::
 
 (sec-et-entropy)=
 ## The entropy formula
 
 The volumes of the Bowen balls of the matrix are known up to subexponential factors, and for small radii they are the measures of the Bowen
-balls of the torus. Together with {prf:ref}`prop-entropy-by-bowen-balls` this gives the entropy. The upper bound needs only the inequality
-of {prf:ref}`prop-bowen-balls-of-the-torus`.
+balls of the torus. Together with {prf:ref}`prop-entropy-by-bowen-balls` this gives the entropy. The upper bound needs only
+{prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls` and the inequality of {prf:ref}`prop-bowen-balls-of-the-torus`.
 
 :::{prf:theorem} Spectral bound for the entropy
 :label: thm-spectral-bound-for-the-entropy
@@ -218,14 +259,16 @@ $$
 :::{prf:proof}
 The metric $\|u-v\|$ of $\mathbb{T}^d$ is invariant under translations and induces the topology
 ({prf:ref}`prop-properties-of-the-torus`(2)), and $\lambda$ is an invariant Borel measure with $\lambda(\mathbb{T}^d)=1$. So
-{prf:ref}`prop-entropy-by-bowen-balls` applies to $T_A$, and it is enough to consider radii $r\leq\frac12$. For such $r$ and $n\geq1$ let
-$B_n$ and $D_n$ be as in {prf:ref}`prop-bowen-balls-of-the-torus`. Then
+{prf:ref}`prop-entropy-by-bowen-balls` applies to $T_A$, which is continuous ({prf:ref}`prop-rules-for-toral-endomorphisms`(1)), and it is
+enough to consider radii $r$ with $0<r\leq\frac12$. For such $r$ and $n\geq1$ let $B_n$ and $D_n$ be as in
+{prf:ref}`prop-bowen-balls-of-the-torus`. Then
 
 $$
 -\frac1n\log\lambda(D_n)\leq-\frac1n\log\operatorname{vol}(B_n) ,
 $$
 
-and by {prf:ref}`lem-volumes-of-bowen-balls-of-matrices` the right-hand side converges to $\sum_{|\mu_i|>1}\log|\mu_i|$ for $n\to\infty$.
+and by {prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls` the upper limit of the right-hand side for $n\to\infty$ is at most
+$\sum_{|\mu_i|>1}\log|\mu_i|$.
 :::
 
 :::{prf:theorem} Entropy of toral endomorphisms
@@ -241,9 +284,9 @@ $$
 :::{prf:proof}
 By {prf:ref}`thm-spectral-bound-for-the-entropy` the entropy is at most the sum. For the other inequality choose $r>0$ with $r\leq\frac12$
 and $\|A\|\,r\leq\frac12$, and let $B_n$ and $D_n$ be as in {prf:ref}`prop-bowen-balls-of-the-torus`. Then
-$\lambda(D_n)=\operatorname{vol}(B_n)$ for every $n\geq1$. So $-\frac1n\log\lambda(D_n)$ converges to $\sum_{|\mu_i|>1}\log|\mu_i|$ by
-{prf:ref}`lem-volumes-of-bowen-balls-of-matrices`, and by {prf:ref}`prop-entropy-by-bowen-balls`, applied to $T_A$, $\lambda$, and the
-metric $\|u-v\|$, this limit is at most $h(T_A,\mathbb{T}^d)$.
+$\lambda(D_n)=\operatorname{vol}(B_n)$ for every $n\geq1$ ({prf:ref}`prop-small-bowen-balls-of-the-torus`). So $-\frac1n\log\lambda(D_n)$
+converges to $\sum_{|\mu_i|>1}\log|\mu_i|$ by {prf:ref}`lem-volumes-of-bowen-balls-of-matrices`, and by
+{prf:ref}`prop-entropy-by-bowen-balls`, applied to $T_A$, $\lambda$, and the metric $\|u-v\|$, this limit is at most $h(T_A,\mathbb{T}^d)$.
 :::
 
 No condition on the determinant is needed. If no eigenvalue lies outside the closed unit disc, the entropy is $0$, although the powers of
@@ -255,16 +298,24 @@ $A$ need not be bounded, as for the map $(u,v)\mapsto(u+v,v)$.
 Let $A\in M_d(\mathbb{Z})$.
 
 1. If $d\geq1$ and $T_A$ is ergodic for the Haar measure, then $h(T_A,\mathbb{T}^d)>0$.
-1. If no eigenvalue of $A$ has the absolute value $1$, and if $p_n$ is the number of the points $u\in\mathbb{T}^d$ with $T_A^n(u)=u$, then
-   $\frac1n\log p_n\to h(T_A,\mathbb{T}^d)$ for $n\to\infty$.
+1. Let no eigenvalue of $A$ have the absolute value $1$. For every $n\geq1$ the number $p_n$ of the points $u\in\mathbb{T}^d$ with
+   $T_A^n(u)=u$ is finite, and $\frac1n\log p_n\to h(T_A,\mathbb{T}^d)$ for $n\to\infty$.
 :::
 
 :::{prf:proof}
 (1) By {prf:ref}`prop-eigenvalue-outside-the-unit-disc` the matrix $A$ has an eigenvalue outside the closed unit disc, and
-{prf:ref}`thm-entropy-of-toral-endomorphisms` applies. (2) By {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms` we have
-$p_n=|\det(1-A^n)|$, and the claim follows from {prf:ref}`prop-growth-of-the-number-of-periodic-points` and
-{prf:ref}`thm-entropy-of-toral-endomorphisms`.
+{prf:ref}`thm-entropy-of-toral-endomorphisms` applies.
+
+(2) Let $\mu_1,\dots,\mu_d$ be the eigenvalues of $A$ with multiplicities. The matrix $A$ is similar over $\mathbb{C}$ to an upper
+triangular matrix with these diagonal entries ({prf:ref}`thm-triangularisable-endomorphisms`), and so $\det(1-A^n)=\prod_i(1-\mu_i^n)$. No
+factor is $0$ for $n\geq1$. By {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms` we have
+$\frac1n\log p_n=\sum_i\frac1n\log|1-\mu_i^n|$. If $|\mu_i|<1$, then $\log|1-\mu_i^n|\to0$. If $|\mu_i|>1$, then
+$\frac1n\log|1-\mu_i^n|=\log|\mu_i|+\frac1n\log|1-\mu_i^{-n}|$, and the last term tends to $0$. So the limit is
+$\sum_{|\mu_i|>1}\log|\mu_i|$, which is the entropy by {prf:ref}`thm-entropy-of-toral-endomorphisms`.
 :::
+
+If there are eigenvalues of absolute value $1$ that are not roots of unity, the numbers $|1-\mu_i^n|$ are small for some $n$, and this
+argument does not apply.
 
 (sec-et-examples)=
 ## Examples
@@ -338,7 +389,7 @@ such eigenvalue $\mu$ and every $\varepsilon>0$ there is a constant $C>0$ with $
 The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics/TopologicalEntropy` (by the Tau Ceti
 contributors). The file `AdditiveBowen.lean` treats the Bowen balls of an endomorphism of a commutative group with a seminorm, and bounds
 the numbers of points in nets and covers and the entropy from above by the reciprocals of their measures. The file `LinearBowenVolume.lean`
-has lower bounds for the volumes of the Bowen balls of a linear map. The files `ToralEndomorphism.lean` and
+has the lower bound of {prf:ref}`lem-lower-bound-for-volumes-of-bowen-balls`. The files `ToralEndomorphism.lean` and
 `ToralEndomorphism/Spectral.lean` have the inequality between the volumes on $\mathbb{R}^d$ and the measures on the torus, and the upper
 bound for the entropy by the eigenvalues. The definition of topological entropy by covers and nets is that of Mathlib, in the directory
 `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone). These files do not contain the estimates in the other

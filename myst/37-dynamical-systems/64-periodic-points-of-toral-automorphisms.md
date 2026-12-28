@@ -13,7 +13,7 @@ matrix has the absolute value $1$. Toral automorphisms with this property are ca
 
 This page contains, as its main results, the number of the periodic points of a toral endomorphism
 ({prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms`); the theorem that the periodic points of a toral automorphism with only
-finitely many periodic points of each period $n\geq1$ are the points with rational coordinates
+finitely many periodic points of each period $n\geq1$ are the points of finite order, which are the points with rational coordinates
 ({prf:ref}`thm-periodic-points-of-toral-automorphisms`); the zeta function of a toral endomorphism whose matrix has no root of unity as an
 eigenvalue, which is a rational function ({prf:ref}`thm-zeta-function-of-toral-endomorphisms`); and the expansiveness of the toral
 endomorphisms all of whose eigenvalues lie outside the closed unit disc ({prf:ref}`thm-expanding-toral-endomorphisms`) and of the hyperbolic
@@ -21,15 +21,16 @@ toral automorphisms ({prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`
 
 It also contains the description of the periodic points as a kernel ({prf:ref}`prop-periodic-points-as-a-kernel`); the orders of periodic
 points ({prf:ref}`prop-order-of-periodic-points`) and the orbits of the points of finite order
-({prf:ref}`prop-orbits-of-points-of-finite-order`); the density of the periodic points
-({prf:ref}`cor-density-of-periodic-points-of-toral-endomorphisms`) and the growth of their number
-({prf:ref}`prop-growth-of-the-number-of-periodic-points`); the signs of the determinants $\det(1-A^n)$
+({prf:ref}`prop-orbits-of-points-of-finite-order`), which are periodic points of every toral automorphism
+({prf:ref}`cor-points-of-finite-order-and-toral-automorphisms`); the density of the periodic points
+({prf:ref}`cor-density-of-periodic-points-of-toral-endomorphisms`); the signs of the determinants $\det(1-A^n)$
 ({prf:ref}`lem-signs-of-determinants`); the signed zeta function ({prf:ref}`def-signed-zeta-function`) as a rational function
 ({prf:ref}`prop-signed-zeta-function`) and in dimension $2$ ({prf:ref}`prop-signed-zeta-function-in-dimension-two`), with the zeta function
 in dimension $2$ ({prf:ref}`cor-zeta-function-in-dimension-two`); lemmas on real matrices, on the splitting of the space by the eigenvalues
 ({prf:ref}`lem-splitting-by-the-eigenvalues`), on the growth of the powers ({prf:ref}`lem-growth-of-powers`), and on bounded orbits
-({prf:ref}`lem-bounded-orbits-of-matrices`), and a lemma on small orbits in the torus ({prf:ref}`lem-small-orbits-in-the-torus`); the
-definition of hyperbolic toral automorphisms ({prf:ref}`def-hyperbolic-toral-automorphism`) and the eigenvalues of expansive toral maps
+({prf:ref}`lem-bounded-orbits-of-matrices`) and their existence ({prf:ref}`lem-existence-of-bounded-orbits`), and a lemma on small orbits in
+the torus ({prf:ref}`lem-small-orbits-in-the-torus`); the definition of hyperbolic toral automorphisms
+({prf:ref}`def-hyperbolic-toral-automorphism`) and the eigenvalues of expansive toral maps
 ({prf:ref}`prop-eigenvalues-of-expansive-toral-maps`); the classes of periodic points modulo the image of $1-A$
 ({prf:ref}`def-class-of-a-periodic-point`), with their rules ({prf:ref}`prop-rules-for-classes-of-periodic-points`), their equidistribution
 ({prf:ref}`thm-equidistribution-of-classes`), and the signed zeta function with classes ({prf:ref}`thm-zeta-function-with-classes`); and
@@ -93,7 +94,7 @@ Let $C=1-A^n$, and let $\operatorname{adj}(C)\in M_d(\mathbb{Z})$ be the adjugat
 $\det(C)\,u=T_{\operatorname{adj}(C)}(T_C(u))=0$.
 :::
 
-The points of finite order of $\mathbb{T}^d$ are the points $\pi(x)$ with $x\in\mathbb{Q}^d$ ({prf:ref}`prop-circle-torsion`(1)).
+Conversely, a point of finite order need not be a periodic point, but its orbit is finite.
 
 :::{prf:proposition} Orbits of the points of finite order
 :label: prop-orbits-of-points-of-finite-order
@@ -101,8 +102,7 @@ The points of finite order of $\mathbb{T}^d$ are the points $\pi(x)$ with $x\in\
 Let $A\in M_d(\mathbb{Z})$, and let $u\in\mathbb{T}^d$ be an element of the finite order $N$.
 
 1. The set $\{T_A^k(u):k\in\mathbb{N}\}$ is finite.
-1. If $N$ and $\det A$ are coprime, then $u$ is a periodic point of $T_A$. In particular every element of finite order is a periodic point
-   of $T_A$ if $\det A=1$ or $\det A=-1$.
+1. If $N$ and $\det A$ are coprime, then $u$ is a periodic point of $T_A$.
 :::
 
 :::{prf:proof}
@@ -113,18 +113,29 @@ $v=c\det(A)\,v=0$. Hence $T_A$ is injective on the finite set $E$, and all point
 {prf:ref}`prop-periodic-finite`(3).
 :::
 
+:::{prf:corollary} Points of finite order and toral automorphisms
+:label: cor-points-of-finite-order-and-toral-automorphisms
+
+Let $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$. Every element of finite order of $\mathbb{T}^d$ is a periodic point of $T_A$.
+:::
+
+:::{prf:proof}
+Every integer is coprime to $\det A$, and {prf:ref}`prop-orbits-of-points-of-finite-order`(2) applies.
+:::
+
 :::{prf:theorem} Periodic points of toral automorphisms
 :label: thm-periodic-points-of-toral-automorphisms
 
 Let $A\in M_d(\mathbb{Z})$ with $\det A=1$ or $\det A=-1$, and let $\det(1-A^n)\neq0$ for every $n\geq1$. A point $u\in\mathbb{T}^d$ is a
-periodic point of $T_A$ if and only if it has finite order, that is, if and only if $u=\pi(x)$ for some $x\in\mathbb{Q}^d$.
+periodic point of $T_A$ if and only if it has finite order.
 :::
 
 :::{prf:proof}
-Periodic points have finite order by {prf:ref}`prop-order-of-periodic-points`, and elements of finite order are periodic points by
-{prf:ref}`prop-orbits-of-points-of-finite-order`(2). The second description of the elements of finite order is
-{prf:ref}`prop-circle-torsion`(1), applied to the coordinates.
+Combine {prf:ref}`prop-order-of-periodic-points` and {prf:ref}`cor-points-of-finite-order-and-toral-automorphisms`.
 :::
+
+The points of finite order are the points $\pi(x)$ with $x\in\mathbb{Q}^d$, because an element of $\mathbb{T}^d$ has finite order if and
+only if its coordinates have ({prf:ref}`prop-circle-torsion`(1)).
 
 By {prf:ref}`cor-ergodicity-and-determinants` the hypotheses say that $T_A$ is a toral automorphism that is ergodic for the Haar measure.
 Both of them are needed. If $A$ is the identity matrix and $d\geq1$, all points are periodic points. For the map $u\mapsto2u$ of
@@ -144,26 +155,9 @@ periodic point $u=T_A^n(u)$ with $n\geq1$ lies in the image of $T_A$. This image
 equal to $\mathbb{T}^d$ by {prf:ref}`prop-surjective-toral-endomorphisms`, and so the periodic points are not dense.
 :::
 
-:::{prf:proposition} Growth of the number of periodic points
-:label: prop-growth-of-the-number-of-periodic-points
-
-Let $A\in M_d(\mathbb{Z})$ be a matrix without eigenvalues of absolute value $1$, and let $\mu_1,\dots,\mu_d$ be its eigenvalues with
-multiplicities. Then $\det(1-A^n)\neq0$ for every $n\geq1$, and
-
-$$
-\lim_{n\to\infty}\frac1n\log|\det(1-A^n)|=\sum_{|\mu_i|>1}\log|\mu_i| .
-$$
-:::
-
-:::{prf:proof}
-The matrix $A$ is similar over $\mathbb{C}$ to an upper triangular matrix with the diagonal entries $\mu_1,\dots,\mu_d$
-({prf:ref}`thm-triangularisable-endomorphisms`), and so $\det(1-A^n)=\prod_i(1-\mu_i^n)$. No factor is $0$. If $|\mu_i|<1$, then
-$\log|1-\mu_i^n|\to0$. If $|\mu_i|>1$, then $\frac1n\log|1-\mu_i^n|=\log|\mu_i|+\frac1n\log|1-\mu_i^{-n}|$, and the last term tends to $0$.
-:::
-
-The limit is the topological entropy of $T_A$ (see {prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`). If there are
-eigenvalues of absolute value $1$ that are not roots of unity, the numbers $|1-\mu_i^n|$ are small for some $n$, and the argument does not
-apply.
+If no eigenvalue of $A$ has the absolute value $1$, then the numbers $\frac1n\log|\det(1-A^n)|$ converge for $n\to\infty$. So the number of
+the periodic points of period $n$ has an exponential growth rate, and this rate is the topological entropy of $T_A$ (see
+{prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`).
 
 (sec-pt-zeta)=
 ## The zeta function
@@ -248,7 +242,7 @@ $$
 :::
 
 :::{prf:proof}
-By {prf:ref}`lem-finite-orbits-of-integer-matrices`(1) we have $\det(1-A^n)\neq0$ for every $n\geq1$. So by
+By {prf:ref}`lem-fixed-vectors-of-powers-of-integer-matrices` we have $\det(1-A^n)\neq0$ for every $n\geq1$. So by
 {prf:ref}`thm-number-of-periodic-points-of-toral-endomorphisms` and {prf:ref}`lem-signs-of-determinants` the map $T_A$ has
 $|\det(1-A^n)|=\varepsilon\delta^n\det(1-A^n)$ periodic points of period $n$, and the zeta function is defined. It is
 
@@ -336,8 +330,8 @@ are zeros of $g$. In the same way all zeros of the characteristic polynomial $h'
 :label: lem-growth-of-powers
 
 Let $E$ be a real normed space of finite dimension, let $f\colon E\to E$ be linear, and let $\varrho>0$ be a number such that
-$|\mu|<\varrho$ for every eigenvalue $\mu$ of $f$. There is a constant $C\geq1$ with $\|f^n(x)\|\leq C\varrho^n\|x\|$ for all
-$n\in\mathbb{N}$ and $x\in E$.
+$|\mu|<\varrho$ for every eigenvalue $\mu$ of $f$. There is a constant $C>0$ with $\|f^n(x)\|\leq C\varrho^n\|x\|$ for all $n\in\mathbb{N}$
+and $x\in E$.
 :::
 
 :::{prf:proof}
@@ -346,7 +340,7 @@ norm. The case $k=0$ is trivial. Let $k\geq1$, and let $M$ be the matrix of $f$.
 the maximum norm on $\mathbb{C}^k$ form a Banach algebra, and the spectrum of $M$ in it is the set of the eigenvalues of $M$. So the Gelfand
 radius of $M$ is the largest absolute value of an eigenvalue ({prf:ref}`thm-spectral-radius-gelfand-radius`), and it is less than $\varrho$.
 By {prf:ref}`thm-gelfand-radius-limit`(2) there is a constant $C$ with $\|M^n\|\leq C\varrho^n$ for all $n\geq1$, and we may take $C\geq1$,
-so that it also holds for $n=0$.
+so that the inequality also holds for $n=0$.
 :::
 
 :::{prf:lemma} Bounded orbits
@@ -357,8 +351,6 @@ Let $M\in M_d(\mathbb{R})$.
 1. Let $|\mu|>1$ for every eigenvalue $\mu$ of $M$. If $x\in\mathbb{R}^d$ and the set $\{M^nx:n\in\mathbb{N}\}$ is bounded, then $x=0$.
 1. Let $M$ be invertible and without eigenvalues of absolute value $1$. If $x\in\mathbb{R}^d$ and the set $\{M^nx:n\in\mathbb{Z}\}$ is
    bounded, then $x=0$.
-1. Let $M$ have an eigenvalue $\mu$ with $|\mu|\leq1$. There is $x\neq0$ in $\mathbb{R}^d$ for which $\{M^nx:n\in\mathbb{N}\}$ is bounded.
-   If $M$ is invertible and $|\mu|=1$, then there is $x\neq0$ for which $\{M^nx:n\in\mathbb{Z}\}$ is bounded.
 :::
 
 :::{prf:proof}
@@ -372,10 +364,20 @@ right-hand side tends to $0$.
 $z\in U$. The projections onto $S$ and $U$ are linear, hence continuous, and they commute with $M$. So the sets $\{M^ny:n\in\mathbb{Z}\}$
 and $\{M^nz:n\in\mathbb{Z}\}$ are bounded. By (1) for the restriction of $M$ to $U$ we have $z=0$. The restriction of $M$ to $S$ has only
 eigenvalues $\mu$ with $0<|\mu|<1$, and (1) for its inverse gives $y=0$.
+:::
 
-(3) There is $w\in\mathbb{C}^d$ with $w\neq0$ and $Mw=\mu w$. If the real part of $w$ is $0$, we replace $w$ by $iw$. So we may assume that
-the real part $x$ of $w$ is not $0$. The vector $M^nx$ is the real part of $\mu^nw$. So its coordinates are bounded by $|\mu|^n\max_j|w_j|$,
-for $n\in\mathbb{N}$, and also for negative $n$ if $M$ is invertible.
+:::{prf:lemma} Existence of bounded orbits
+:label: lem-existence-of-bounded-orbits
+
+Let $M\in M_d(\mathbb{R})$ have an eigenvalue $\mu$ with $|\mu|\leq1$. There is $x\neq0$ in $\mathbb{R}^d$ for which the set
+$\{M^nx:n\in\mathbb{N}\}$ is bounded. If $M$ is invertible and $|\mu|=1$, then there is $x\neq0$ in $\mathbb{R}^d$ for which the set
+$\{M^nx:n\in\mathbb{Z}\}$ is bounded.
+:::
+
+:::{prf:proof}
+There is $w\in\mathbb{C}^d$ with $w\neq0$ and $Mw=\mu w$ ({prf:ref}`thm-eigenvalues-as-zeros`(1)). If the real part of $w$ is $0$, we
+replace $w$ by $iw$. So we may assume that the real part $x$ of $w$ is not $0$. The vector $M^nx$ is the real part of $\mu^nw$. So its
+coordinates are bounded by $|\mu|^n\max_j|w_j|$, for $n\in\mathbb{N}$, and also for negative $n$ if $M$ is invertible.
 :::
 
 The next lemma connects the torus with these linear maps: an orbit in the torus that stays small is the image of an orbit of the matrix that
@@ -453,7 +455,7 @@ Let $A\in M_d(\mathbb{Z})$.
 :::
 
 :::{prf:proof}
-If the conclusion of (1) does not hold, then by {prf:ref}`lem-bounded-orbits-of-matrices`(3) there are $x\neq0$ in $\mathbb{R}^d$ and $c>0$
+If the conclusion of (1) does not hold, then by {prf:ref}`lem-existence-of-bounded-orbits` there are $x\neq0$ in $\mathbb{R}^d$ and $c>0$
 with $\|A^nx\|\leq c$ for every $n\in\mathbb{N}$. In (2) we have $\det A=\pm1$ by {prf:ref}`prop-toral-automorphisms`, and if $A$ is not
 hyperbolic, there are such $x$ and $c$ with $\|A^nx\|\leq c$ for every $n\in\mathbb{Z}$. Let $r>0$, choose $t>0$ with
 $tc\leq\min(r,\frac12)$, and let $u=\pi(tx)$. Since $0<\|tx\|\leq\frac12$, we have $u\neq0$. For all these $n$ we have
@@ -486,7 +488,10 @@ $$
 
 The vector $(1-A^n)x$ has integer coordinates, because $\pi((1-A^n)x)=T_{1-A^n}(u)=0$ by {prf:ref}`prop-periodic-points-as-a-kernel`. If $x$
 is replaced by $x+w$ with $w\in\mathbb{Z}^d$, then the vector changes by $(1-A^n)w=(1-A)(1+A+\dots+A^{n-1})w\in(1-A)\mathbb{Z}^d$. So the
-class is well defined.
+class is well defined. This does not use the condition $\det(1-A^n)\neq0$, and neither do the proofs of (2) and (3) in the next proposition.
+The condition is needed for the surjectivity in (1) and for the number of points in {prf:ref}`thm-equidistribution-of-classes`. Without it
+the set $\mathrm{Per}_n(T_A)$ is infinite, and there may be elements of the group that are not the class of a point: for the identity matrix
+and $d\geq1$ all points have the class $0$, while the group is $\mathbb{Z}^d$.
 
 :::{prf:proposition} Rules for the classes
 :label: prop-rules-for-classes-of-periodic-points
@@ -571,7 +576,8 @@ Let $T_P$ be the cat map $(u,v)\mapsto(2u+v,u+v)$ of $\mathbb{T}^2$.
 1. The point $0$ is the only fixed point of $T_P$. The four other points $u$ with $T_P^2(u)=u$ are the points $\pi(\frac j5,\frac{2j}5)$
    with $j=1,2,3,4$. They have the minimal period $2$.
 1. The zeta function of $T_P$ is $\frac{(1-z)^2}{1-3z+z^2}$, and the signed zeta function of $P$ is $1-\sum_{n\geq1}nz^n$.
-1. The periodic points of $T_P$ are the points with rational coordinates, and $T_P$ is expansive.
+1. The periodic points of $T_P$ are the points of finite order, that is, the points with rational coordinates. The map $T_P$ is expansive,
+   but not positively expansive.
 :::
 
 :::{prf:proof}
@@ -589,8 +595,10 @@ period of the others is $2$ by {prf:ref}`thm-minimal-period`(2).
 (3) This is {prf:ref}`cor-zeta-function-in-dimension-two` with $\sigma=1$, and {prf:ref}`prop-signed-zeta-function-in-dimension-two`(2) with
 $\det(1-P)=-1$.
 
-(4) By (1) we have $\det(1-P^n)\neq0$ for every $n\geq1$, and {prf:ref}`thm-periodic-points-of-toral-automorphisms` applies. The second
-claim is {prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`.
+(4) By (1) we have $\det(1-P^n)\neq0$ for every $n\geq1$, and {prf:ref}`thm-periodic-points-of-toral-automorphisms` applies. The points of
+finite order are the points with rational coordinates by {prf:ref}`prop-circle-torsion`(1). The map is expansive by
+{prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`. It is not positively expansive, because $0<\mu^{-1}<1$
+({prf:ref}`prop-eigenvalues-of-expansive-toral-maps`(1)).
 :::
 
 :::{prf:example} Periodic points of toral endomorphisms
@@ -670,7 +678,7 @@ there is Claude). The lemmas on real matrices are in `TauCeti/LinearAlgebra/Char
 `SpectralPower.lean` and `BoundedOrbit.lean` of the directory `TauCeti/Analysis/Normed/Operator`. The files `Basic.lean` and `Zeta.lean` of
 the directory `TauCeti/Dynamics/TorusAutomorphism/Torsion` have the classes of the periodic points. The zeta function with classes is given
 there for invertible integer matrices, as the exponential of a sum over the periodic orbits in a Novikov ring. The cat map is in
-`TauCeti/Dynamics/CatMap.lean`, and some of its periodic points are in `TauCeti/Examples/Dynamics/PeriodicPts/ToralEndomorphism.lean`. These
-files do not contain the zeta function of a toral endomorphism without signs, the necessity of the conditions on the eigenvalues in
-{prf:ref}`prop-eigenvalues-of-expansive-toral-maps`, and the statements on the density of the periodic points and on the growth of their
-number.
+`TauCeti/Dynamics/CatMap.lean`, some of its periodic points are in `TauCeti/Examples/Dynamics/PeriodicPts/ToralEndomorphism.lean`, and that
+it is not positively expansive is in `TauCeti/Examples/Dynamics/Expansive/Toral.lean`. These files do not contain the zeta function of a
+toral endomorphism without signs, the necessity of the conditions on the eigenvalues in {prf:ref}`prop-eigenvalues-of-expansive-toral-maps`
+in general, and the density of the periodic points.
