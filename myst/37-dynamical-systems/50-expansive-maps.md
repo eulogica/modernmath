@@ -388,7 +388,9 @@ $j\in\mathbb{Z}$. The same holds for $y$. Hence there is $r$ with $0\leq r<n$ an
 compact space it is compact, and so it is finite ({prf:ref}`prop-compact-sets`(2) and (6)).
 :::
 
-In particular the zeta function of {prf:ref}`def-dynamical-zeta-function` is defined for such a map.
+In particular the zeta function of {prf:ref}`def-dynamical-zeta-function` is defined for such a map. The number of its periodic points of
+period $n$ grows with $n$ at most as fast as the topological entropy allows ({prf:ref}`prop-periodic-points-and-entropy`), and this entropy
+is finite ({prf:ref}`thm-entropy-of-expansive-maps`).
 
 A homeomorphism of an infinite compact metric space can be expansive, but it is never positively expansive: for every $\delta>0$ there are
 two different points whose images are at no time $n\geq0$ further apart than $\delta$. The idea of the proof is that closeness at a block of

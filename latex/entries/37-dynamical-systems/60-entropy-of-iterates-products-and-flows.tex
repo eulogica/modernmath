@@ -4,9 +4,9 @@ The topological entropy of a map is a growth rate per unit of time, and so it fo
 combined with another map. If $k\geq1$ steps of a uniformly continuous map are taken as one step, then the entropy is multiplied by $k$. A
 bijective map, for example a homeomorphism, has the same entropy as its inverse. If two maps act side by side on a product space, then their
 entropies are added. For a flow of the real line on a nonempty compact space the first two rules extend to all real times: the entropy of
-the time-$t$ map is $|t|$ times the entropy of the time-one map. On a space that is not compact these are rules for the entropy on the whole
-space. For the supremum of the entropies on the compact subsets, which is often called the entropy of the map as well, the rule for the
-inverse can fail.
+the time-$t$ map is $|t|$ times the entropy of the time-one map. On a space that is not compact the rules for the inverse and for products
+are rules for the entropy on the whole space. For the supremum of the entropies on the compact subsets, which is often called the entropy of
+the map as well, the rule for the inverse can fail.
 
 For example, the maps $\varphi_t(x)=e^tx$ form a flow on the real line. For $t>0$ the map $\varphi_t$ moves two points of the interval
 $[0,1]$ apart by the factor $e^{nt}$ in $n$ steps, and its entropy on this interval is $t$. For $t\leq0$ the maps do not increase distances,
@@ -297,9 +297,9 @@ Proposition~\ref{prop:entropy-basic}(4).
 The example shows also that $h^-(T,F)$ can be less than $h(T,F)$ if $T(F)$ is not contained in $F$.
 
 The equation $h(S\times T,X\times Y)=h(S,X)+h(T,Y)$ is again about the entropies on the whole spaces. For uniformly continuous maps of
-metric spaces the Bowen entropy of $S\times T$ is at most the sum of the Bowen entropies of $S$ and $T$, by
-Theorem~\ref{thm:entropy-of-products}(1), because a compact subset of $X\times Y$ is contained in the product of its two projections, which
-are compact. On spaces that are not compact it can be less than the sum, as examples show that are named in the History.
+metric spaces, and for the maximum of the two metrics on $X\times Y$, the Bowen entropy of $S\times T$ is at most the sum of the Bowen
+entropies of $S$ and $T$, by Theorem~\ref{thm:entropy-of-products}(1), because a compact subset of $X\times Y$ is contained in the product
+of its two projections, which are compact.
 
 For numbers $t_i\in[0,+\infty]$ with $i\in I$ let $\sum_{i\in I}t_i$ be the supremum of the sums $\sum_{i\in J}t_i$ over all finite sets
 $J\subseteq I$. The entropy of an infinite product is the sum of the entropies in this sense, because every entourage of the product
