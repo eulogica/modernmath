@@ -49,7 +49,8 @@ This page contains:
 
 \begin{definition}[Ideal convergence]\label{def:ideal-convergence}
 \uses{def:ideal-countable-set, def:fin-ideals}
-\source{\cite[Section~1.3]{KwelaSwaczyna2025}; \cite[Section~1.1]{LupiniCriticalIdeals2026}}
+\origin{\cite[Section~1.3]{KwelaSwaczyna2025};
+  \cite[Section~1.1]{LupiniCriticalIdeals2026}}
 Let $\mathcal{I}$ be an ideal on $\mathbb{N}$. A sequence $(x_n)$ in a metric space $(Z,d)$
 \emph{$\mathcal{I}$-converges} to $x\in Z$, and $x$ is an \emph{$\mathcal{I}$-limit} of
 $(x_n)$, if $\{n\in\mathbb{N}:d(x_n,x)\geq\varepsilon\}\in\mathcal{I}$ for every
@@ -58,7 +59,7 @@ $\varepsilon>0$. For $\mathcal{I}=\mathrm{Fin}$ this is ordinary convergence.
 
 \begin{definition}[Biorthogonal systems]\label{def:biorthogonal-system}
 \uses{def:normed-space, def:operator-norm}
-\source{\cite[Section~2.1]{KwelaSwaczyna2025};
+\origin{\cite[Section~2.1]{KwelaSwaczyna2025};
   \cite[Section~1.1 and Definition~2.1]{LupiniCriticalIdeals2026}}
 Let $X$ be a Banach space. A \emph{biorthogonal system} in $X$ is a sequence
 $\widehat{a}=(a_n,a_n^*)_{n\geq1}$ of vectors $a_n\in X$ and linear functionals
@@ -72,7 +73,7 @@ $R_n$ is bounded.
 
 \begin{definition}[Error ideals and covering widths]\label{def:error-ideal}
 \uses{def:ideal-countable-set, def:fin-ideals, def:biorthogonal-system}
-\source{\cite[Section~1.2, Theorem~2.2, Definition~3.1, and Theorem~3.3]{LupiniCriticalIdeals2026};
+\origin{\cite[Section~1.2, Theorem~2.2, Definition~3.1, and Theorem~3.3]{LupiniCriticalIdeals2026};
   \cite[Definition~3.9]{LupiniCriticalIdeals2026}}
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ ($n\geq1$) linear maps. The
 \emph{error sets} of $(R_n)$ are $D_R(x,\varepsilon)=\{n:\|R_nx\|\geq\varepsilon\}$ for $x\in X$
@@ -92,8 +93,9 @@ remainders, and we write $\mathcal{G}_m(\widehat{a})$ for the levels.
 
 \begin{definition}[Ideal Schauder bases, critical and compatible ideals]\label{def:ideal-schauder-basis}
 \uses{def:ideal-convergence, def:biorthogonal-system, def:error-ideal}
-\source{\cite[Section~1.1 and Definition~2.1]{LupiniCriticalIdeals2026};
-  \cite[Section~2.1]{KwelaSwaczyna2025}; \cite[Section~2.2]{KwelaSwaczyna2025};
+\origin{\cite[Section~1.1 and Definition~2.1]{LupiniCriticalIdeals2026};
+  \cite[Section~2.1]{KwelaSwaczyna2025};
+  \cite[Section~2.2]{KwelaSwaczyna2025};
   \cite[Definition~1.15]{AvilesRosendalTaylorTradacete2026}}
 Let $\widehat{a}$ be a biorthogonal system in a Banach space $X$ and $\mathcal{I}$ a proper ideal
 on $\mathbb{N}$. Then $\widehat{a}$ is an \emph{$\mathcal{I}$-Schauder basis} of $X$ if for
@@ -130,7 +132,7 @@ $\{n:\|y_n-y\|\geq\delta\}$ is cofinite. Both contradict $\mathcal{I}$-convergen
 
 \begin{lemma}\label{lem:continuous-coordinates}
 \uses{def:ideal-schauder-basis, def:error-ideal}
-\source{\cite[Section~2 and proof of Corollary~2.5]{LupiniCriticalIdeals2026};
+\origin{\cite[Section~2 and proof of Corollary~2.5]{LupiniCriticalIdeals2026};
   \cite[Proposition~2.2]{KwelaSwaczyna2025}}
 Let $\widehat{a}$ be a biorthogonal system in a Banach space $X$, and let $\mathcal{E}$ be the
 error ideal of its remainders.
@@ -175,7 +177,7 @@ by~(2).
 
 \begin{lemma}\label{lem:critical-ideal-isomorphism}
 \uses{def:biorthogonal-system, def:ideal-schauder-basis, def:equivalent-norms}
-\source{\cite[proof of Corollary~2.7]{LupiniCriticalIdeals2026}}
+\origin{\cite[proof of Corollary~2.7]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be a biorthogonal system in a Banach space $X$ and $T\colon X\to Z$ an
 isomorphism onto a Banach space $Z$. Then $T\widehat{a}=(Ta_n,a_n^*\circ T^{-1})$ is a
 biorthogonal system in $Z$, it has continuous coordinates if and only if $\widehat{a}$ has, it is
@@ -199,7 +201,7 @@ critical ideals agree. An equivalent norm makes the identity of $X$ an isomorphi
 
 \begin{lemma}\label{lem:global-width-levels}
 \uses{def:error-ideal}
-\source{\cite[Section~1.2 and Definition~3.1]{LupiniCriticalIdeals2026};
+\origin{\cite[Section~1.2 and Definition~3.1]{LupiniCriticalIdeals2026};
   \cite[Proposition~3.10]{LupiniCriticalIdeals2026}}
 Let $X$ and $Y$ be Banach spaces, $R_n\colon X\to Y$ linear maps, $\mathcal{E}=\mathcal{E}(R)$,
 and $\mathcal{G}_m=\mathcal{G}_m(R)$.
@@ -238,8 +240,9 @@ $r\geq0$. By~(1) and~(3), $\mathcal{E}=\mathcal{G}_m$.
 
 \begin{lemma}\label{lem:critical-ideal-analytic}
 \uses{def:error-ideal, def:analytic, def:ideal-schauder-basis}
-\source{\cite[proof of Theorem~B]{DeRancourtKaniaSwaczyna2023};
-  \cite[Section~2]{LupiniCriticalIdeals2026}; \cite[Remark~3.2]{LupiniCriticalIdeals2026};
+\origin{\cite[proof of Theorem~B]{DeRancourtKaniaSwaczyna2023};
+  \cite[Section~2]{LupiniCriticalIdeals2026};
+  \cite[Remark~3.2]{LupiniCriticalIdeals2026};
   see also \cite[Theorem~1.18]{AvilesRosendalTaylorTradacete2026}}
 Let $X$ be a separable Banach space, $Y$ a Banach space, and $R_n\colon X\to Y$ operators. Then
 every level $\mathcal{G}_m(R)$ and the error ideal $\mathcal{E}(R)$ are analytic subsets of
@@ -270,7 +273,7 @@ remainders (Lemma~\ref{lem:continuous-coordinates}).
 
 \begin{lemma}\label{lem:tail-costs}
 \uses{def:error-ideal}
-\source{\cite[proofs of Theorems~2.2 and~3.3]{LupiniCriticalIdeals2026}}
+\origin{\cite[proofs of Theorems~2.2 and~3.3]{LupiniCriticalIdeals2026}}
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually null on a dense
 subspace $D$. For $m\geq1$ and a finite set $E\subseteq\mathbb{N}$ put
 \[
@@ -332,7 +335,7 @@ Lemma~\ref{lem:global-width-levels}(3).
 
 \begin{theorem}[Error ideals are $\boldsymbol{\Sigma}^0_4$]\label{thm:error-ideal-sigma-four}
 \uses{def:error-ideal, def:borel-hierarchy}
-\source{\cite[Theorem~2.2]{LupiniCriticalIdeals2026}}
+\origin{\cite[Theorem~2.2]{LupiniCriticalIdeals2026}}
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually null on a dense
 subspace. Then the error ideal $\mathcal{E}(R)$ is $\boldsymbol{\Sigma}^0_4$ in
 $2^{\mathbb{N}}$.
@@ -350,7 +353,7 @@ a countable union of countable intersections of countable unions of closed sets
 
 \begin{lemma}[Bidual vectors and proper error ideals]\label{lem:proper-bidual-bounded}
 \uses{def:error-ideal, def:adjoint, def:bidual}
-\source{\cite[Lemma~2.3]{LupiniCriticalIdeals2026}}
+\origin{\cite[Lemma~2.3]{LupiniCriticalIdeals2026}}
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually null on a dense
 subspace, with proper error ideal $\mathcal{E}(R)$. Then for all $w_1,\dots,w_s\in X^{**}$,
 \[
@@ -379,7 +382,7 @@ $\mathbb{N}\in\mathcal{E}(R)$, a contradiction.
 
 \begin{corollary}[Critical ideals are $\boldsymbol{\Sigma}^0_4$]\label{cor:critical-ideal-sigma-four}
 \uses{def:ideal-schauder-basis, def:borel-hierarchy, def:analytic}
-\source{\cite[Corollary~2.4, first and third sentences]{LupiniCriticalIdeals2026}}
+\origin{\cite[Corollary~2.4, first and third sentences]{LupiniCriticalIdeals2026}}
 The critical ideal of an ideal Schauder basis with continuous coordinates of a Banach space is
 $\boldsymbol{\Sigma}^0_4$; in particular it is not analytic without being Borel.
 \end{corollary}
@@ -404,7 +407,7 @@ here without proof.
 
 \begin{corollary}[Analytic critical ideals]\label{cor:analytic-critical-borel}
 \uses{def:ideal-schauder-basis, def:analytic, def:borel-hierarchy}
-\source{\cite[Question~11.4]{KwelaSwaczyna2025};
+\origin{\cite[Question~11.4]{KwelaSwaczyna2025};
   \cite[Corollary~2.5]{LupiniCriticalIdeals2026};
   see also \cite[Theorem~1.18 and Lemma~3.1]{AvilesRosendalTaylorTradacete2026}}
 For an ideal Schauder basis of a Banach space the following are equivalent: its critical ideal
@@ -425,7 +428,7 @@ critical ideal $\mathcal{P}(\mathbb{N})$, which is Borel.
 
 \begin{proposition}[Bounded partial sums]\label{prop:bounded-partial-sums-classical}
 \uses{def:ideal-schauder-basis, def:schauder-basis}
-\source{\cite[Section~4]{DeRancourtKaniaSwaczyna2023};
+\origin{\cite[Section~4]{DeRancourtKaniaSwaczyna2023};
   \cite[Proposition~2.8]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$
 such that $\sup_n\|S_nx\|<\infty$ for every $x\in X$. Then $S_nx\to x$ for every $x$, the
@@ -449,7 +452,7 @@ $\beta_j=a_j^*(x)$. So $(a_n)$ is a Schauder basis (Definition~\ref{def:schauder
 
 \begin{lemma}\label{lem:compact-witnesses}
 \uses{def:error-ideal, def:borel-hierarchy, def:ideal-schauder-basis}
-\source{\cite[proofs of Theorem~2.6 and Proposition~15.5]{LupiniCriticalIdeals2026}}
+\origin{\cite[proofs of Theorem~2.6 and Proposition~15.5]{LupiniCriticalIdeals2026}}
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually null on a dense
 subspace. Suppose that the closed unit ball $B_X$ carries a compact topology $\tau$, and that
 there are maps $Q_n$ from $B_X$ to normed spaces $Z_n$, continuous from $\tau$ to the norm
@@ -497,7 +500,7 @@ is the error ideal of the remainders (Lemma~\ref{lem:continuous-coordinates}(1))
 
 \begin{theorem}[Critical ideals in reflexive and dual spaces]\label{thm:reflexive-critical-fsigma}
 \uses{def:ideal-schauder-basis, def:reflexive, def:weak-star-topology, def:complete-set, def:borel-hierarchy}
-\source{\cite[Theorem~2.6 and the discussion after it]{LupiniCriticalIdeals2026}}
+\origin{\cite[Theorem~2.6 and the discussion after it]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$,
 and suppose that one of the following holds:
 \begin{enumerate}
@@ -522,7 +525,7 @@ $\boldsymbol{\Sigma}^0_2$-complete by Proposition~\ref{prop:proper-ideal-not-gde
 
 \begin{theorem}[Width criterion for the P-property]\label{thm:global-width-criterion}
 \uses{def:error-ideal, def:ideal-countable-set}
-\source{\cite[Theorem~3.3]{LupiniCriticalIdeals2026}}
+\origin{\cite[Theorem~3.3]{LupiniCriticalIdeals2026}}
 Let $X$ and $Y$ be Banach spaces, $R_n\colon X\to Y$ operators eventually null on a dense
 subspace, and suppose that $\mathcal{I}=\mathcal{E}(R)$ is proper; write
 $\mathcal{G}_m=\mathcal{G}_m(R)$.
@@ -556,7 +559,7 @@ hence in $B_j\cap[N_j,N_{j+1})\subseteq A$. So $A_l\subseteq^*A$ for every $l$.
 
 \begin{corollary}[Critical ideals that are P-ideals]\label{cor:critical-p-ideal-width}
 \uses{def:ideal-schauder-basis, def:error-ideal, def:ideal-countable-set}
-\source{\cite[Theorem~C and Theorem~3.3]{LupiniCriticalIdeals2026}}
+\origin{\cite[Theorem~C and Theorem~3.3]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
 critical ideal $\mathcal{C}$. Then $\mathcal{C}$ is a P-ideal if and only if
 $\mathcal{C}=\mathcal{G}_m(\widehat{a})$ for some $m$, that is, if and only if the minimum
@@ -574,7 +577,7 @@ Theorem~\ref{thm:global-width-criterion}.
 
 \begin{proposition}[Baire category of the width levels]\label{prop:width-levels-baire}
 \uses{def:ideal-schauder-basis, def:error-ideal, def:baire-property, def:borel-hierarchy, def:analytic}
-\source{\cite[Remark~3.2]{LupiniCriticalIdeals2026}}
+\origin{\cite[Remark~3.2]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
 critical ideal $\mathcal{C}$, and write $\mathcal{G}_m=\mathcal{G}_m(\widehat{a})$.
 \begin{enumerate}
@@ -626,7 +629,7 @@ $C\in\mathcal{G}_{2m}$ by Lemma~\ref{lem:global-width-levels}(1) and~(2), and $w
 
 \begin{definition}[Finite-dimensional decompositions]\label{def:finite-dimensional-decomposition}
 \uses{def:normed-space, def:biorthogonal-system}
-\source{\cite[Section~9]{KwelaSwaczyna2025};
+\origin{\cite[Section~9]{KwelaSwaczyna2025};
   \cite[proof of Proposition~9.2]{KwelaSwaczyna2025}}
 A \emph{finite-dimensional decomposition} (FDD) of a Banach space $X$ is a sequence $(X_k)_{k\geq1}$
 of finite-dimensional subspaces such that every $x\in X$ has a unique representation
@@ -639,7 +642,8 @@ $a_n^*=e_{k,r}^*\circ P_k$.
 
 \begin{lemma}[Bounded projections of an FDD]\label{lem:fdd-projections-bounded}
 \uses{def:finite-dimensional-decomposition}
-\source{\cite[Remark~9.3]{KwelaSwaczyna2025}; \cite[Theorem~A]{DeRancourtKaniaSwaczyna2023}}
+\origin{\cite[Remark~9.3]{KwelaSwaczyna2025};
+  \cite[Theorem~A]{DeRancourtKaniaSwaczyna2023}}
 Let $(X_k)$ be an FDD of a Banach space $X$, with maps $P_k$. Then every $P_k$ is bounded.
 \end{lemma}
 
@@ -660,7 +664,7 @@ $|||x|||\leq K\|x\|$; hence $\|P_kx\|\leq2K\|x\|$.
 
 \begin{proposition}[Critical ideals that are not tall]\label{prop:nontall-fdd}
 \uses{def:ideal-schauder-basis, def:finite-dimensional-decomposition, def:ideal-countable-set}
-\source{\cite[Propositions~9.2 and~9.4, Remark~9.3, and Theorem~9.5]{KwelaSwaczyna2025};
+\origin{\cite[Propositions~9.2 and~9.4, Remark~9.3, and Theorem~9.5]{KwelaSwaczyna2025};
   \cite[Proposition~3.4]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$
 whose critical ideal is not tall. Then there are $n_1<n_2<\cdots$ with $S_{n_k}x\to x$ for every
@@ -694,7 +698,7 @@ error ideal as critical ideal.
 
 \begin{definition}[$\ell^p$-sums and $c_0$-sums of finite-dimensional spaces]\label{def:lp-sums-finite-dimensional}
 \uses{def:normed-space, ex:sequence-spaces}
-\source{\cite[Sections~3 and~15]{LupiniCriticalIdeals2026}}
+\origin{\cite[Sections~3 and~15]{LupiniCriticalIdeals2026}}
 Let $(E_k)_{k\geq1}$ be finite-dimensional normed spaces over $\mathbb{F}$ and $1\leq p<\infty$.
 The \emph{$\ell^p$-sum} $(\bigoplus_kE_k)_{\ell^p}$ is the space of sequences $x=(x_k)$ with
 $x_k\in E_k$ and $\|x\|=(\sum_k\|x_k\|^p)^{1/p}<\infty$, and the \emph{$c_0$-sum}
@@ -761,7 +765,7 @@ continuous (Definition~\ref{def:weak-star-topology}).
 
 \begin{corollary}[Bases of $\ell^p$-sums of finite-dimensional spaces]\label{cor:sum-compact}
 \uses{def:lp-sums-finite-dimensional, def:ideal-schauder-basis, def:complete-set, def:borel-hierarchy, def:equivalent-norms}
-\source{\cite[Corollary~2.7 and the discussion after Theorem~2.6]{LupiniCriticalIdeals2026}}
+\origin{\cite[Corollary~2.7 and the discussion after Theorem~2.6]{LupiniCriticalIdeals2026}}
 Let $1\leq p<\infty$, let $(E_k)$ be nonzero finite-dimensional normed spaces with ordered bases
 $(e_{k,1},\dots,e_{k,d_k})$ and dual functionals $e_{k,r}^*$, let $X=(\bigoplus_kE_k)_{\ell^p}$,
 and let $n\mapsto(k_n,r_n)$ be a bijection of $\mathbb{N}$ onto
@@ -786,7 +790,7 @@ Lemma~\ref{lem:critical-ideal-isomorphism}.
 
 \begin{definition}[Block bases]\label{def:block-basis}
 \uses{def:lp-sums-finite-dimensional, def:biorthogonal-system}
-\source{\cite[Theorem~3.5 and Proposition~3.6]{LupiniCriticalIdeals2026}}
+\origin{\cite[Theorem~3.5 and Proposition~3.6]{LupiniCriticalIdeals2026}}
 Let $(E_k)$ be nonzero finite-dimensional normed spaces over $\mathbb{F}$, each with an ordered basis
 $(e_{k,1},\dots,e_{k,d_k})$ and dual functionals $e_{k,r}^*$, and let $X$ be
 $(\bigoplus_kE_k)_{\ell^p}$ for some $1\leq p<\infty$ or $(\bigoplus_kE_k)_{c_0}$. With $D_0=0$
@@ -800,7 +804,7 @@ $A_k=\{r:(k,r)\in A\}$, and the pairs $(k,d_k)$ are the \emph{block endpoints}.
 
 \begin{theorem}[Critical ideals of block bases]\label{thm:block-critical-ideals}
 \uses{def:block-basis, def:ideal-schauder-basis, def:error-ideal, def:ideal-countable-set, def:borel-hierarchy, def:analytic}
-\source{\cite[Theorem~3.5]{LupiniCriticalIdeals2026}}
+\origin{\cite[Theorem~3.5]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be a block basis of $X$ as in Definition~\ref{def:block-basis}, with critical
 ideal $\mathcal{C}$, and put $\tau_k(x)=\|(0,\dots,0,x_{k+1},x_{k+2},\dots)\|$ for $x\in X$.
 Then $\|R_{k,r}x_k\|\leq\|R_{(k,r)}x\|\leq\|R_{k,r}x_k\|+\tau_k(x)$, where $R_{(k,r)}$ is the
@@ -870,7 +874,7 @@ $\boldsymbol{\Pi}^0_3$ (Proposition~\ref{prop:hierarchy-closure}). Borel sets ar
 
 \begin{definition}[Local covering costs]\label{def:block-covering-costs}
 \uses{def:block-basis}
-\source{\cite[Proposition~3.6]{LupiniCriticalIdeals2026}}
+\origin{\cite[Proposition~3.6]{LupiniCriticalIdeals2026}}
 For a block basis as in Definition~\ref{def:block-basis}, $m\geq1$, and
 $B\subseteq\{1,\dots,d_k\}$, let $c_{m,k}(B)$ be the infimum of $\sum_{i\leq m}\|v_i\|^p$ in the
 $\ell^p$ case, and of $\max_{i\leq m}\|v_i\|$ in the $c_0$ case, over $v_1,\dots,v_m\in E_k$ with
@@ -883,7 +887,7 @@ $\{A\subseteq\Lambda:\theta_{m,k}(A_k)\to0\}$ in the $c_0$ case.
 
 \begin{lemma}[Global and local covering]\label{lem:global-local-covering}
 \uses{def:block-covering-costs, def:error-ideal, def:ideal-schauder-basis}
-\source{\cite[Lemma~3.8]{LupiniCriticalIdeals2026}}
+\origin{\cite[Lemma~3.8]{LupiniCriticalIdeals2026}}
 For a block basis $\widehat{a}$ of $X$, $m\geq1$, and $A\subseteq\Lambda$, the following are
 equivalent:
 \begin{enumerate}
@@ -919,7 +923,7 @@ the error ideal of the remainders (Theorem~\ref{thm:block-critical-ideals}).
 
 \begin{proposition}[P-property of block bases]\label{prop:block-witness-criterion}
 \uses{def:block-covering-costs, def:ideal-countable-set, def:borel-hierarchy, def:ideal-schauder-basis}
-\source{\cite[Proposition~3.6]{LupiniCriticalIdeals2026}}
+\origin{\cite[Proposition~3.6]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be a block basis with critical ideal $\mathcal{C}$, where the dimensions $d_k$
 need not be bounded. Then $\mathcal{C}=\bigcup_m\mathcal{C}_m$, and $\mathcal{C}$ is a P-ideal if
 and only if $\mathcal{C}=\mathcal{C}_m$ for some $m$. In the $c_0$ case every $\mathcal{C}_m$ is
@@ -940,7 +944,7 @@ $\mathcal{C}=\bigcup_m\mathcal{C}_m$ is $\boldsymbol{\Sigma}^0_4$
 
 \begin{proposition}[Stabilisation of the width levels]\label{prop:width-stabilization}
 \uses{def:block-covering-costs, def:ideal-schauder-basis}
-\source{\cite[Remark~3.7]{LupiniCriticalIdeals2026}}
+\origin{\cite[Remark~3.7]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be a block basis in $(\bigoplus_kE_k)_{\ell^p}$ with critical ideal
 $\mathcal{C}$, and let $m\geq1$. Then $\mathcal{C}=\mathcal{C}_m$ if and only if for every $s>m$
 there are $\delta_s>0$, $M_s<\infty$, and a summable sequence $(a^s_k)_k$ of nonnegative numbers
@@ -981,7 +985,7 @@ Lemma~\ref{lem:global-local-covering} give $\mathcal{C}=\mathcal{G}_d(\widehat{a
 
 \begin{proposition}[Calculus of covering widths]\label{prop:width-calculus}
 \uses{def:block-covering-costs, def:complexification, lem:complexification, def:ideal-schauder-basis, def:ideal-countable-set, def:error-ideal}
-\source{\cite[Proposition~3.10]{LupiniCriticalIdeals2026}}
+\origin{\cite[Proposition~3.10]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be a block basis in $X=(\bigoplus_kE_k)_{\ell^p}$ or
 $X=(\bigoplus_kE_k)_{c_0}$, with critical ideal $\mathcal{C}$.
 \begin{enumerate}
@@ -1045,7 +1049,7 @@ monotonicity.
 
 \begin{proposition}[Comparison of two width levels]\label{prop:quantitative-width-gap}
 \uses{def:block-covering-costs}
-\source{\cite[Proposition~3.11]{LupiniCriticalIdeals2026}}
+\origin{\cite[Proposition~3.11]{LupiniCriticalIdeals2026}}
 Let $\widehat{a}$ be a block basis and $1\leq m<l$.
 \begin{enumerate}
 \item In the $c_0$ case, $\mathcal{C}_m=\mathcal{C}_l$ if and only if for every $\varepsilon>0$
@@ -1089,7 +1093,7 @@ are not ideal Schauder bases are the Markushevich bases that are not strong
 
 \begin{definition}[Coordinatewise expansions]\label{def:coordinatewise-expansion}
 \uses{ex:sequence-spaces}
-\source{\cite[Section~15]{LupiniCriticalIdeals2026}}
+\origin{\cite[Section~15]{LupiniCriticalIdeals2026}}
 Let $(a_n)$ be a sequence of scalar sequences $a_n=((a_n)_k)_{k\geq1}$ such that for each $k$ only
 finitely many $n$ have $(a_n)_k\neq0$. A \emph{coordinatewise expansion} of a scalar sequence $x$
 along $(a_n)$ is a scalar sequence $(\alpha_n)$ with $x_k=\sum_n\alpha_n(a_n)_k$ for every $k$.
@@ -1097,7 +1101,7 @@ along $(a_n)$ is a scalar sequence $(\alpha_n)$ with $x_k=\sum_n\alpha_n(a_n)_k$
 
 \begin{proposition}[Coordinatewise expansions that do not converge]\label{prop:coordinatewise-not-ideal-basis}
 \uses{def:ideal-schauder-basis, def:coordinatewise-expansion, ex:sequence-spaces}
-\source{\cite[Proposition~15.1]{LupiniCriticalIdeals2026}}
+\origin{\cite[Proposition~15.1]{LupiniCriticalIdeals2026}}
 Let $X=c_0$ or $X=\ell^p$ with $1\leq p<\infty$, with unit vectors $e_n$, and let
 $a_n=e_n+e_{n+1}$. Every $x\in X$ has exactly one coordinatewise expansion, namely
 $\alpha_n=a_n^*(x)=\sum_{j\leq n}(-1)^{n-j}x_j$; the $a_n^*$ are continuous and
@@ -1127,7 +1131,7 @@ functional given by $((-1)^n)\in\ell^\infty$ vanishes on every $a_n$.
 
 \begin{proposition}[A system in $\ell^1$ with dense span]\label{prop:dense-l1-no-ideal-basis}
 \uses{def:ideal-schauder-basis, def:coordinatewise-expansion, ex:sequence-spaces}
-\source{\cite[Proposition~15.2]{LupiniCriticalIdeals2026}}
+\origin{\cite[Proposition~15.2]{LupiniCriticalIdeals2026}}
 In $\ell^1$ put $\delta_k=2^{-k}$, $v_1=e_1$, $v_{2k}=\delta_ke_{2k}-e_{2k+1}$, and
 $v_{2k+1}=e_{2k+1}$ for $k\geq1$, and $a_n=v_n-v_{n+1}$. Every $x\in\ell^1$ has exactly one
 coordinatewise expansion $(a_n^*(x))_n$, given by $a_1^*(x)=x_1$ and, for $k\geq1$,
@@ -1164,7 +1168,7 @@ hence $\beta_n=1$ for all $n$, contradicting the estimate.
 
 \begin{definition}[Markushevich bases]\label{def:markushevich-basis}
 \uses{def:biorthogonal-system}
-\source{\cite[p.~228]{PlichkoRazenkov1996}; \cite[Remark~15.3]{LupiniCriticalIdeals2026}}
+\origin{\cite[p.~228]{PlichkoRazenkov1996}; \cite[Remark~15.3]{LupiniCriticalIdeals2026}}
 A biorthogonal system $(a_n,a_n^*)$ with continuous coordinates in a Banach space $X$ is a
 \emph{Markushevich basis} if the span of the $a_n$ is dense and the $a_n^*$ are total, that is,
 $x=0$ whenever $a_n^*(x)=0$ for every $n$. It is \emph{strong} if
@@ -1183,7 +1187,7 @@ theorem is given here without proof.
 
 \begin{proposition}[Ideal Schauder bases are strong Markushevich bases]\label{prop:ideal-basis-strong-m-basis}
 \uses{def:markushevich-basis, def:ideal-schauder-basis, prop:dense-l1-no-ideal-basis, thm:non-strong-m-bases}
-\source{\cite[Remark~15.3]{LupiniCriticalIdeals2026}}
+\origin{\cite[Remark~15.3]{LupiniCriticalIdeals2026}}
 Every ideal Schauder basis with continuous coordinates is a strong Markushevich basis. The system
 of Proposition~\ref{prop:dense-l1-no-ideal-basis} is a Markushevich basis of $\ell^1$ that is not
 strong; compare Theorem~\ref{thm:non-strong-m-bases},
@@ -1208,7 +1212,7 @@ in the closed span of $\{a_n:a_n^*(x)\neq0\}=\{a_{2k+1}:k\geq0\}$.
 
 \begin{proposition}[An error ideal that is not a P-ideal]\label{prop:non-p-operator-errors}
 \uses{def:error-ideal, def:lp-sums-finite-dimensional, def:ideal-countable-set, def:borel-hierarchy}
-\source{\cite[Proposition~15.5]{LupiniCriticalIdeals2026}}
+\origin{\cite[Proposition~15.5]{LupiniCriticalIdeals2026}}
 Fix a bijection $s\mapsto(j_s,k_s)$ of $\mathbb{N}$ onto $\mathbb{N}\times\mathbb{N}$, and let $H$
 be the real space $(\bigoplus_s\ell_2^{j_s})_{\ell^2}$, writing $x_{j,k}$ for the coordinate $x_s$
 with $(j_s,k_s)=(j,k)$; its norm comes from the inner product
@@ -1241,7 +1245,7 @@ $\boldsymbol{\Sigma}^0_2$.
 
 \begin{corollary}[Increasing projections and P-ideals]\label{cor:non-p-increasing-projections}
 \uses{def:error-ideal, prop:non-p-operator-errors, prop:direct-sums-banach}
-\source{\cite[Corollary~15.6]{LupiniCriticalIdeals2026}}
+\origin{\cite[Corollary~15.6]{LupiniCriticalIdeals2026}}
 There are finite-rank projections $S_n$ on a separable real Banach space whose norm comes from an
 inner product, with increasing ranges whose union is dense, such that each vector of a dense subspace is
 fixed by all sufficiently late $S_n$, and $S_mS_n=S_n$ for $m\geq n$, but the error ideal of the
