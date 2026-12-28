@@ -573,7 +573,10 @@ by `latex/tools/status.py`; keep them true by keeping the sources exact:
 
 1. Give in the `\origin` or `\source` line of each result the works it comes from. A result
    whose statement has a preprint there is flagged orange, even if it also cites
-   published works, since part of it then rests on the preprint.
+   published works, since part of it then rests on the preprint. The Stacks Project is
+   the exception: it is `@misc`, but the flag passes over it where a published work is
+   cited beside it. So cite a published work beside it only if that work states the result.
+   A result that cites the Stacks Project alone is orange.
 2. Enter a preprint or a manuscript (arXiv, Zenodo, a manuscript sent by its
    author) as `@misc` or `@unpublished`, and a published work by its type
    (`@article`, `@book`, `@incollection`, `@inproceedings`). When a preprint is
