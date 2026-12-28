@@ -18,10 +18,11 @@ maps, by which, up to factors $e^{o(n)}$, most of the measure is divided among $
 measure $e^{-nh}$ ({prf:ref}`cor-asymptotic-equipartition`).
 
 It also contains the definition of the information functions ({prf:ref}`def-information-function`) and the rules for them
-({prf:ref}`prop-rules-for-information-functions`), the information of an iterated partition as a sum along the orbit
-({prf:ref}`lem-information-of-iterated-partitions`), a maximal inequality for increasing sequences of $\sigma$-algebras
-({prf:ref}`lem-maximal-inequality-for-the-information`) and the resulting convergence theorem
-({prf:ref}`thm-convergence-of-information-functions`), and examples ({prf:ref}`ex-mean-information`).
+({prf:ref}`prop-rules-for-information-functions`), the information of a join ({prf:ref}`cor-information-of-a-join`), the information of an
+iterated partition as a sum along the orbit ({prf:ref}`lem-information-of-iterated-partitions`), a maximal inequality for increasing
+sequences of $\sigma$-algebras ({prf:ref}`lem-maximal-inequality-for-the-information`), the convergence of the information functions along
+such a sequence almost everywhere ({prf:ref}`thm-convergence-of-information-functions`) and, for partitions of finite entropy, in $L^1$
+({prf:ref}`cor-convergence-of-information-functions-in-the-mean`), and examples ({prf:ref}`ex-mean-information`).
 
 **Conventions.** The conventions are those of [](#sec-entropy-of-partitions) and [](#sec-kolmogorov-sinai-entropy). In particular
 $(X,\mathcal{A},\mu)$ is a probability space, $T\colon X\to X$ is a measurable map that preserves $\mu$ and that need not be bijective,
@@ -94,10 +95,25 @@ So $\mu(T^{-1}(A)\mid T^{-1}(\mathcal{G}))=\mu(A\mid\mathcal{G})\circ T$ almost 
 $T^{-1}(A_i)$.
 :::
 
-The integral of the equation in (2) is the chain rule for the entropy ({prf:ref}`thm-chain-rule-for-entropy`).
+The integral of the equation in (2) is the chain rule for the entropy ({prf:ref}`thm-chain-rule-for-entropy`). For the trivial
+$\sigma$-algebra the equation has the following form.
 
-By (2) and (3) the information of the first $n$ observations is a sum of $n$ terms. The term with the index $k$ is the information on the
-observation at the time $k$ given the following ones up to the time $n-1$.
+:::{prf:corollary} Information of a join
+:label: cor-information-of-a-join
+
+Let $\xi$ and $\eta$ be countable partitions of $X$. Then
+
+$$
+I_\mu(\xi\vee\eta)=I_\mu(\xi)+I_\mu(\eta\mid\sigma(\xi))\qquad\text{almost everywhere}.
+$$
+:::
+
+:::{prf:proof}
+This is {prf:ref}`prop-rules-for-information-functions`(2) for the trivial $\sigma$-algebra $\mathcal{G}=\{\varnothing,X\}$.
+:::
+
+By this corollary and {prf:ref}`prop-rules-for-information-functions`(3) the information of the first $n$ observations is a sum of $n$
+terms. The term with the index $k$ is the information on the observation at the time $k$ given the following ones up to the time $n-1$.
 
 :::{prf:lemma} Information of iterated partitions
 :label: lem-information-of-iterated-partitions
@@ -112,7 +128,8 @@ $$
 
 :::{prf:proof}
 For $n=0$ both sides are $0$. Up to the names of the indices $\xi^T_{n+1}=T^{-1}\xi^T_n\vee\xi$, and $\sigma(T^{-1}\xi^T_n)=\mathcal{G}_n$.
-So {prf:ref}`prop-rules-for-information-functions`(2) and (3), for the trivial $\sigma$-algebra $\{\varnothing,X\}$, give
+So {prf:ref}`cor-information-of-a-join` and {prf:ref}`prop-rules-for-information-functions`(3), for the trivial $\sigma$-algebra
+$\{\varnothing,X\}$, give
 
 $$
 I_\mu(\xi^T_{n+1})=I_\mu(T^{-1}\xi^T_n)+I_\mu(\xi\mid\mathcal{G}_n)=I_\mu(\xi^T_n)\circ T+g_n
@@ -169,15 +186,35 @@ $$
 I_\mu(\xi\mid\mathcal{G}_n)\to I_\mu(\xi\mid\mathcal{G}_\infty)\qquad\text{for }n\to\infty
 $$
 
-almost everywhere. If $H_\mu(\xi)<\infty$, then the convergence also holds in $L^1(\mu)$.
+almost everywhere.
 :::
 
 :::{prf:proof}
 Let $A$ be an atom of $\xi$. By Lévy's theorem ({prf:ref}`thm-levy-convergence-theorem`(1))
 $\mu(A\mid\mathcal{G}_n)\to\mu(A\mid\mathcal{G}_\infty)$ almost everywhere. Since $-\log$ is continuous on $[0,1]$ with values in
 $[0,\infty]$, the functions $I_\mu(\xi\mid\mathcal{G}_n)$ converge to $I_\mu(\xi\mid\mathcal{G}_\infty)$ almost everywhere on $A$. There are
-only countably many atoms. If $H_\mu(\xi)<\infty$, then the supremum of the functions $I_\mu(\xi\mid\mathcal{G}_n)$ is integrable by
-{prf:ref}`lem-maximal-inequality-for-the-information`, and the dominated convergence theorem gives the convergence in $L^1(\mu)$.
+only countably many atoms.
+:::
+
+If the partition has finite entropy, then the maximal inequality gives an integrable bound, and the functions also converge in the mean.
+
+:::{prf:corollary} Convergence of the information functions in the mean
+:label: cor-convergence-of-information-functions-in-the-mean
+
+Let $\mathcal{G}_0\subseteq\mathcal{G}_1\subseteq\cdots$ be $\sigma$-algebras contained in $\mathcal{A}$, let $\mathcal{G}_\infty$ be the
+$\sigma$-algebra that is generated by their union, and let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. Then
+
+$$
+I_\mu(\xi\mid\mathcal{G}_n)\to I_\mu(\xi\mid\mathcal{G}_\infty)\qquad\text{for }n\to\infty
+$$
+
+in $L^1(\mu)$.
+:::
+
+:::{prf:proof}
+The supremum of the functions $I_\mu(\xi\mid\mathcal{G}_n)$ is integrable by {prf:ref}`lem-maximal-inequality-for-the-information`. So the
+claim follows from {prf:ref}`thm-convergence-of-information-functions` and the dominated convergence theorem
+({prf:ref}`thm-dominated-convergence`).
 :::
 
 (sec-smb-theorem)=
@@ -202,11 +239,11 @@ $h_\mu(T,\xi)$ almost everywhere.
 
 :::{prf:proof}
 Let $\mathcal{G}_j$ and $g_j$ be as in {prf:ref}`lem-information-of-iterated-partitions`. The $\sigma$-algebras $\mathcal{G}_j$ increase and
-generate $\mathcal{G}$. Let $f=I_\mu(\xi\mid\mathcal{G})$. By {prf:ref}`thm-convergence-of-information-functions` the functions $g_j$
-converge to $f$ almost everywhere and in $L^1(\mu)$, and by {prf:ref}`lem-maximal-inequality-for-the-information` the function $\sup_jg_j$
-is integrable. We replace $f$ and all $g_j$ by $0$ on the null set on which this supremum or $f$ is infinite. Since $T$ preserves $\mu$,
-this changes the values $g_j(T^k(x))$ for $j,k\in\mathbb{N}$ only for the points $x$ of a null set.
-{prf:ref}`lem-information-of-iterated-partitions` gives
+generate $\mathcal{G}$. Let $f=I_\mu(\xi\mid\mathcal{G})$. By {prf:ref}`thm-convergence-of-information-functions` and
+{prf:ref}`cor-convergence-of-information-functions-in-the-mean` the functions $g_j$ converge to $f$ almost everywhere and in $L^1(\mu)$, and
+by {prf:ref}`lem-maximal-inequality-for-the-information` the function $\sup_jg_j$ is integrable. We replace $f$ and all $g_j$ by $0$ on the
+null set on which this supremum or $f$ is infinite. Since $T$ preserves $\mu$, this changes the values $g_j(T^k(x))$ for $j,k\in\mathbb{N}$
+only for the points $x$ of a null set. {prf:ref}`lem-information-of-iterated-partitions` gives
 
 $$
 -\frac1n\log\mu(\xi^T_n[x])=\frac1nI_\mu(\xi^T_n)(x)=\frac1n\sum_{k=0}^{n-1}g_{n-1-k}(T^k(x))

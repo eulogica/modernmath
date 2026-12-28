@@ -22,8 +22,8 @@ invariant probability measure of the topological Markov shift has a larger entro
 ({prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`).
 
 It also contains the entropy with respect to a partition whose iterates are independent ({prf:ref}`thm-entropy-for-independent-iterates`),
-the converse for partitions of finite entropy ({prf:ref}`thm-partitions-with-independent-iterates`), the resulting lower bound for the
-entropy of the map ({prf:ref}`prop-independent-iterates-and-the-entropy-of-the-map`), and the case of a generator
+the converse for finite partitions ({prf:ref}`thm-partitions-with-independent-iterates`), the resulting lower bound for the entropy of the
+map ({prf:ref}`prop-independent-iterates-and-the-entropy-of-the-map`), and the case of a generator
 ({prf:ref}`cor-generators-with-independent-iterates`); the unitary equivalence of the Koopman operators
 ({prf:ref}`prop-koopman-operators-of-bernoulli-shifts`); two one-sided Bernoulli shifts with the same entropy that are not isomorphic
 ({prf:ref}`ex-one-sided-bernoulli-shifts-with-the-same-entropy`); the characterisation of the Markov chains with a shift-invariant
@@ -64,12 +64,12 @@ $H_\mu(\xi^T_{n+1})=H_\mu(\xi^T_n)+H_\mu(T^{-n}\xi)=H_\mu(\xi^T_n)+H_\mu(\xi)$. 
 $n\geq1$, and for $n=0$ both sides are $0$. The second claim follows from the definition of $h_\mu(T,\xi)$ as an infimum.
 :::
 
-For partitions of finite entropy there is no other case in which the entropy with respect to $\xi$ is as large as possible.
+For finite partitions there is no other case in which the entropy with respect to $\xi$ is as large as possible.
 
 :::{prf:theorem} Characterisation of independent iterates
 :label: thm-partitions-with-independent-iterates
 
-Let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. The following are equivalent:
+Let $\xi$ be a finite partition of $X$. The following are equivalent:
 
 - (a) $h_\mu(T,\xi)=H_\mu(\xi)$;
 - (b) $H_\mu(\xi^T_n)=n\,H_\mu(\xi)$ for every $n\in\mathbb{N}$;
@@ -79,8 +79,9 @@ Let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. The followin
 :::{prf:proof}
 (a) and (b) are equivalent by {prf:ref}`prop-partitions-with-maximal-entropy-rate`, and (c) implies (b) by
 {prf:ref}`thm-entropy-for-independent-iterates`. Suppose that (b) holds, and let $n\geq1$. By the chain rule
-({prf:ref}`thm-chain-rule-for-entropy`) we have $H_\mu(\xi^T_{n+1})=H_\mu(\xi^T_n)+H_\mu(T^{-n}\xi\mid\xi^T_n)$. These numbers are finite,
-and so $H_\mu(T^{-n}\xi\mid\xi^T_n)=H_\mu(\xi)=H_\mu(T^{-n}\xi)$ ({prf:ref}`prop-entropy-under-measure-preserving-maps`). By
+({prf:ref}`thm-chain-rule-for-entropy`) we have $H_\mu(\xi^T_{n+1})=H_\mu(\xi^T_n)+H_\mu(T^{-n}\xi\mid\xi^T_n)$. By (b) these numbers are at
+most $(n+1)H_\mu(\xi)$, and $H_\mu(\xi)<\infty$ because $\xi$ is finite ({prf:ref}`thm-largest-entropy-of-a-partition`). So
+$H_\mu(T^{-n}\xi\mid\xi^T_n)=H_\mu(\xi)=H_\mu(T^{-n}\xi)$ ({prf:ref}`prop-entropy-under-measure-preserving-maps`). By
 {prf:ref}`thm-entropy-and-independence` the partition $T^{-n}\xi$ is independent of $\sigma(\xi^T_n)$. Let $B_0,\dots,B_n\in\sigma(\xi)$.
 Since $\bigcap_{k<n}T^{-k}(B_k)\in\sigma(\xi^T_n)$,
 
@@ -92,9 +93,10 @@ By induction the left-hand side is the product of the numbers $\mu(T^{-k}(B_k))$
 products for the subsets of $\{0,\dots,n\}$. So (c) holds.
 :::
 
-If $H_\mu(\xi)=\infty$, then (a) and (b) hold for every map $T$, because $\xi^T_n$ refines $\xi$ for $n\geq1$. But (c) can fail. For the
-identity map the partitions $T^{-k}\xi$ are all equal to $\xi$, and they are not independent, because there is a set $B\in\sigma(\xi)$ with
-$0<\mu(B)<1$.
+Of the finite partition the proof uses only that its entropy is finite. So (a), (b), and (c) are equivalent for every countable partition
+$\xi$ with $H_\mu(\xi)<\infty$. If $H_\mu(\xi)=\infty$, then (a) and (b) hold for every map $T$, because $\xi^T_n$ refines $\xi$ for
+$n\geq1$. But (c) can fail. For the identity map the partitions $T^{-k}\xi$ are all equal to $\xi$, and they are not independent, because
+there is a set $B\in\sigma(\xi)$ with $0<\mu(B)<1$.
 
 Partitions of infinite entropy do not occur in the definition of $h_\mu(T)$. If their iterates are independent, then they give a lower bound
 for the entropy of the map all the same.
