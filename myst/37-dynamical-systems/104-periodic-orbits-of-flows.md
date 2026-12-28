@@ -56,7 +56,7 @@ a *periodic orbit*.
 :::
 
 So $p_\varphi(x)=0$ if $x$ is a rest point, and also if $x$ is not periodic. The periods of a point form a group. For flows of the real line
-the closed subgroups of $\mathbb{R}$ then show which sets of periods are possible.
+on $T_1$ spaces this group is closed, and the closed subgroups of $\mathbb{R}$ then show which sets of periods are possible.
 
 :::{prf:proposition} The group of the periods
 :label: prop-group-of-periods
