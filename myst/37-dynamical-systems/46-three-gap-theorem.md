@@ -34,7 +34,7 @@ turn around the circle ({prf:ref}`prop-gaps-before-the-first-denominator`); a le
 denominators ({prf:ref}`lem-position-between-denominators`); the gaps for a number of points that is the denominator of a convergent
 ({prf:ref}`cor-gaps-at-denominators`); bounds for the quotient of the longest and the shortest gap of an irrational rotation
 ({prf:ref}`cor-longest-and-shortest-gaps`); the convergents of the golden ratio ({prf:ref}`prop-golden-ratio-convergents`) and two
-consequences for its rotation (Corollaries {prf:ref}`cor-golden-rotation-two-lengths` and {prf:ref}`cor-golden-rotation-ratios`); and
+consequences for its rotation ({prf:ref}`cor-golden-rotation-two-lengths` and {prf:ref}`cor-golden-rotation-ratios`); and
 examples, among them musical scales ({prf:ref}`ex-three-gap-theorem`).
 
 The theorem is also called the three distance theorem, the three step theorem, and the Steinhaus theorem. The name three gap theorem is used
