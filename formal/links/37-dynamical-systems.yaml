@@ -4254,3 +4254,335 @@ ex:ergodic-components:
       move every finite set of indices off every finite set, as the group of all permutations of ℕ can.
       The other claims of (4), and (2) and (3), are not stated.
     checked: 2026-12-27
+
+# Computing topological entropy, and its rules for iterates, products, and flows (pages 59 and 60, 28 December 2026).
+
+# Links of batch C3 (pages 59-computing-topological-entropy and 60-entropy-of-iterates-products-and-flows), for
+# formal/links/37-dynamical-systems.yaml. Each declaration was read at Tau Ceti f98bd9c3 and Mathlib 9a422c5b against the
+# statement again on 28 December 2026. The last entry is for page 24.
+# In all of them T is a function, not assumed continuous unless a note says so; coverEntropy T F is h(T, F), coverEntropyInf T F is
+# h⁻(T, F), and the whole space is Set.univ.
+
+# 59-computing-topological-entropy
+
+lem:growth-rates-along-sequences:
+  - decl: [Monotone.expGrowthSup_comp, Monotone.expGrowthInf_comp]
+    match: same
+    note: >-
+      For u : ℕ → ℝ≥0∞ the number expGrowthSup u is the upper limit in EReal of log(u n)/n, and expGrowthInf u is the
+      lower limit; u is the sequence a of the lemma and v : ℕ → ℕ the sequence m. The hypothesis is that v n / n converges in
+      EReal to a number that is neither 0 nor ⊤.
+    checked: 2026-12-28
+
+prop:entropy-of-bounded-covers:
+  - decl: TauCeti.coverEntropy_eq_zero_of_forall_exists_coverMincard_le
+    source: tauceti
+    match: same
+    note: >-
+      The bound is a natural number b with coverMincard T F U n ≤ b for all n, and it may depend on the entourage U.
+    checked: 2026-12-28
+
+cor:entropy-of-a-point:
+  - decl: [TauCeti.coverEntropy_singleton, TauCeti.coverEntropyInf_singleton]
+    source: tauceti
+    match: same
+    note: >-
+      The first is for h and the second for h⁻.
+    checked: 2026-12-28
+
+thm:entropy-of-equicontinuous-iterates:
+  - decl: [TauCeti.coverEntropy_eq_zero_of_uniformEquicontinuous, TauCeti.coverEntropyInf_eq_zero_of_uniformEquicontinuous]
+    source: tauceti
+    match: same
+    note: >-
+      The family is fun n : ℕ ↦ T^[n], and F is TotallyBounded and nonempty.
+    checked: 2026-12-28
+
+cor:entropy-of-nonexpansive-maps:
+  - decl: [TauCeti.coverEntropy_eq_zero_of_lipschitzWith_one, TauCeti.coverEntropy_univ_eq_zero_of_lipschitzWith_one,
+      TauCeti.coverEntropy_univ_eq_zero_of_isometry, TauCeti.coverEntropy_id_eq_zero,
+      TauCeti.coverEntropy_addCircle_add_right_eq_zero]
+    source: tauceti
+    match: general
+    note: >-
+      The first three are (1): a 1-Lipschitz map on a nonempty totally bounded set, and a 1-Lipschitz map and an isometric map of
+      a nonempty compact space. They are stated for spaces with an extended pseudometric (PseudoEMetricSpace), and the corollary
+      is the case of finite distances. The fourth is (2), and the last is (3), for the circle AddCircle p with p > 0.
+    checked: 2026-12-28
+
+def:dynamical-pseudometric:
+  - decl: TauCeti.dynamicalDistance
+    source: tauceti
+    match: definition
+    note: >-
+      The number is the supremum of the distances nnDist (T^[k] x) (T^[k] y) over k in Finset.range n, which is 0 for n = 0. The
+      definition asks only for a function NNDist, not for the axioms of a pseudometric.
+    checked: 2026-12-28
+
+prop:dynamical-pseudometrics:
+  - decl: [TauCeti.dynamicalDistance_nonneg, TauCeti.dynamicalDistance_self, TauCeti.dynamicalDistance_comm,
+      TauCeti.dynamicalDistance_triangle, TauCeti.dynamicalDistance_one, TauCeti.dynamicalDistance_monotone,
+      TauCeti.dynamicalDistance_succ, TauCeti.dynamicalDistance_lt_iff, TauCeti.dynamicalDistance_le_iff,
+      TauCeti.mem_ball_dynEntourage_iff_dynamicalDistance_lt, TauCeti.mem_ball_dynEntourage_iff_dynamicalDistance_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first seven are (1). The next two say that the pseudometric is less than ε, or at most ε, if and only if the distances
+      at the times k < n are. The last two are (2): SetRel.ball V x is the set of all y with (y, x) ∈ V, and the pseudometric is
+      symmetric.
+    checked: 2026-12-28
+
+prop:nets-and-fundamental-systems:
+  - decl: [Dynamics.coverEntropy_eq_iSup_basis_netEntropyEntourage, Dynamics.coverEntropyInf_eq_iSup_basis_netEntropyInfEntourage]
+    match: same
+    note: >-
+      The first is for h and the second for h⁻. The fundamental system is a basis (𝓤 X).HasBasis p s of the filter of entourages, a
+      family of sets s i with the index i restricted by p, and the suprema are taken over the i with p i.
+    checked: 2026-12-28
+
+thm:entropy-over-small-radii:
+  - decl: [TauCeti.tendsto_coverEntropyEntourage_dist_lt, TauCeti.tendsto_coverEntropyEntourage_dist_le,
+      TauCeti.tendsto_netEntropyEntourage_dist_lt, TauCeti.tendsto_netEntropyEntourage_dist_le,
+      TauCeti.tendsto_coverEntropyInfEntourage_dist_lt, TauCeti.tendsto_coverEntropyInfEntourage_dist_le,
+      TauCeti.tendsto_netEntropyInfEntourage_dist_lt, TauCeti.tendsto_netEntropyInfEntourage_dist_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first four are the four limits for h in the order of the theorem, and the last four those for h⁻. The limit for
+      ε → 0 through positive numbers is Tendsto along 𝓝[>] 0.
+    checked: 2026-12-28
+
+thm:entropy-by-spanning-and-separated-sets:
+  - decl: [TauCeti.tendsto_coverEntropyEntourage_dist_le, TauCeti.tendsto_coverEntropyInfEntourage_dist_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The formulas with spanning sets, for h and for h⁻: a set (n, ε)-spans F if and only if it is a dynamical cover of F for the
+      relation dist p.1 p.2 ≤ ε, so that r_n(ε, F) is coverMincard for this relation. The formulas with separated sets are not
+      stated. The nets IsDynNetIn are sets whose dynamical balls are pairwise disjoint.
+    checked: 2026-12-28
+
+def:open-cover-entropy:
+  - decl: [TauCeti.openCoverMincard, TauCeti.openCoverEntropy]
+    source: tauceti
+    match: definition
+    note: >-
+      openCoverMincard T 𝒰 n is the least number of words w : Fin n → Set X with values in 𝒰 whose sets
+      ⋂ k, T^[k] ⁻¹' w k cover X; for n = 0 the empty word is the only one, and its set is X. Different words can give the same
+      set, but a cover by the fewest sets needs only one word for each of them, so the number is N(𝒰ᵀₙ). openCoverEntropy T is
+      the supremum of the growth rates expGrowthSup of these numbers over the families 𝒰 of open sets with ⋃₀ 𝒰 = univ.
+    checked: 2026-12-28
+
+prop:numbers-of-joined-covers:
+  - decl: [TauCeti.openCoverMincard_eq_zero_iff, TauCeti.openCoverMincard_zero, TauCeti.openCoverMincard_of_univ_mem,
+      TauCeti.openCoverMincard_monotone_time, TauCeti.openCoverMincard_antitone, TauCeti.openCoverMincard_le_pow,
+      TauCeti.openCoverMincard_finite_of_compactSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1), the next two (2), and the last two (3) and (4). All but the last two are for any family 𝒰 of
+      subsets, also if it does not cover X.
+    checked: 2026-12-28
+
+prop:open-covers-and-entourages:
+  - decl: [TauCeti.openCoverMincard_le_coverMincard, TauCeti.coverMincard_le_openCoverMincard]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2). SetRel.ball V y is the set of all x with (x, y) ∈ V. The family 𝒰 need not cover X.
+    checked: 2026-12-28
+
+thm:entropy-by-open-covers:
+  - decl: [TauCeti.coverEntropy_le_openCoverEntropy, TauCeti.openCoverEntropy_eq_coverEntropy]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2), for any function T. A compact space (CompactSpace) need not be a Hausdorff space.
+    checked: 2026-12-28
+
+prop:nets-and-windows:
+  - decl: [TauCeti.netMaxcard_le_netMaxcard_add_of_forward_window, TauCeti.netMaxcard_le_netMaxcard_add_of_window]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2). In the second, T is a permutation of X (Equiv.Perm X), and the times are the integers
+      i with |i| ≤ N.
+    checked: 2026-12-28
+
+thm:entropy-at-one-scale:
+  - decl: [TauCeti.coverEntropy_eq_netEntropyEntourage_of_window, TauCeti.coverEntropy_lt_top_of_window]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The fundamental system is a basis (𝓤 X).HasBasis p s of the filter of entourages.
+    checked: 2026-12-28
+
+thm:entropy-of-expansive-maps:
+  - decl: [TauCeti.IsExpansive.coverEntropy_eq_netEntropyEntourage, TauCeti.IsExpansive.coverEntropy_lt_top,
+      TauCeti.IsPositivelyExpansive.coverEntropy_eq_netEntropyEntourage, TauCeti.IsPositivelyExpansive.coverEntropy_lt_top]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are for a permutation T of a compact space such that T and T.symm are continuous, and the last two for a
+      continuous map. The space has a pseudometric; if it has such a map with a positive constant, then the pseudometric is a
+      metric.
+    checked: 2026-12-28
+
+thm:entropy-of-lipschitz-maps:
+  - decl: TauCeti.coverEntropy_le_of_lipschitzOnWith
+    source: tauceti
+    match: general
+    note: >-
+      The space has an extended pseudometric, and D is any real number; the theorem is the case of finite distances and D ≥ 0. The
+      covering number Metric.coveringNumber of Mathlib is the least number of points of F whose closed balls of radius ε cover F.
+      The number log⁺ K is Real.posLog K.
+    checked: 2026-12-28
+
+# 60-entropy-of-iterates-products-and-flows
+
+prop:dynamical-entourages-of-iterates:
+  - decl: [Dynamics.dynEntourage_add_of_mem, TauCeti.dynEntourage_iterate, TauCeti.coverMincard_iterate,
+      TauCeti.isDynNetIn_iterate, TauCeti.coverEntropyEntourage_iterate, TauCeti.coverEntropyInfEntourage_iterate]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the second is (2), the next two are (3), and the last two are (4), for k ≠ 0.
+    checked: 2026-12-28
+
+thm:entropy-of-iterates:
+  - decl: [TauCeti.coverEntropy_iterate_le, TauCeti.coverEntropyInf_iterate_le, TauCeti.coverEntropy_iterate,
+      TauCeti.coverEntropyInf_iterate]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1) and the last two (2), for k ≠ 0. On a compact space a continuous map is uniformly continuous, and
+      coverEntropy_iterate_of_compactSpace and coverEntropyInf_iterate_of_compactSpace are (2) in this case.
+    checked: 2026-12-28
+
+prop:dynamical-entourages-of-the-inverse:
+  - decl: [Equiv.dynEntourage_symm, Equiv.coverMincard_symm]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2), for an equivalence e : X ≃ X. The first is an equality of sets: the relation for e.symm
+      is the inverse image of the relation for e under the map (x, y) ↦ (e.symm^[n] x, e.symm^[n] y). The set T⁻ⁿ(F) is
+      e.symm^[n] '' F.
+    checked: 2026-12-28
+
+thm:entropy-of-the-inverse:
+  - decl: [TauCeti.coverEntropy_symm, TauCeti.coverEntropyInf_symm, Equiv.coverEntropy_symm_univ,
+      Equiv.coverEntropyInf_symm_univ, Homeomorph.coverEntropy_symm_univ, Homeomorph.coverEntropyInf_symm_univ]
+    source: tauceti
+    match: same
+    note: >-
+      The bijective map is an equivalence e : X ≃ X, without continuity, and the hypothesis is e '' F = F. The last four are the
+      case of the whole space, for an equivalence and for a homeomorphism.
+    checked: 2026-12-28
+
+prop:covers-and-nets-of-products:
+  - decl: [TauCeti.dynEntourage_prodMap, Dynamics.IsDynCoverOf.prodMap, Dynamics.IsDynNetIn.prodMap,
+      TauCeti.coverMincard_prodMap_le, TauCeti.netMaxcard_mul_le_netMaxcard_prodMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last two (3). The relation U ⊗ V is entourageProd U V, and S × T is
+      Prod.map S T.
+    checked: 2026-12-28
+
+thm:entropy-of-products:
+  - decl: [TauCeti.coverEntropy_prodMap_le, TauCeti.coverEntropy_prodMap, TauCeti.coverEntropy_prodMap_univ]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), and the last two are (2); the hypothesis T(G) ⊆ G is MapsTo T G G. In EReal the sum ⊥ + ⊤ is ⊥, as
+      in the conventions of the page.
+    checked: 2026-12-28
+
+prop:nets-of-factors:
+  - decl: Dynamics.IsDynNetIn.image_of_semiconj
+    source: tauceti
+    match: same
+    note: >-
+      The maps S, R, and φ of the page are called T, S, and h in the declaration. Function.Semiconj h T S says that h ∘ T = S ∘ h,
+      and Function.RightInverse g h says that h(g(y)) = y for all y.
+    checked: 2026-12-28
+
+lem:compact-sets-of-times:
+  - decl: TauCeti.exists_mem_uniformity_forall_mem_flow_mem_of_isCompact
+    source: tauceti
+    match: same
+    note: >-
+      The flow is Flow ℝ X, on a compact uniform space that need not be a Hausdorff space. The conclusion is the second form of the
+      lemma: every U ∈ 𝓤 X has some V ∈ 𝓤 X with (ϕ u x, ϕ u y) ∈ U for all (x, y) ∈ V and all u ∈ K.
+    checked: 2026-12-28
+
+thm:entropy-of-time-maps:
+  - decl: [TauCeti.coverEntropy_flow_eq_div_mul, TauCeti.coverEntropyInf_flow_eq_div_mul]
+    source: tauceti
+    match: same
+    note: >-
+      A flow of ℝ is Flow ℝ X. The case s = 1 is stated as coverEntropy_flow_of_pos and coverEntropyInf_flow_of_pos.
+    checked: 2026-12-28
+
+thm:entropy-of-flows:
+  - decl: [TauCeti.coverEntropy_flow_univ, TauCeti.coverEntropyInf_flow_univ]
+    source: tauceti
+    match: same
+    note: >-
+      The entropy of the flow ϕ is written coverEntropy (ϕ 1) univ, without a name of its own. In EReal the product 0 · ⊤ is 0.
+    checked: 2026-12-28
+
+def:flow-dynamical-entourage:
+  - decl: Flow.flowBowenEntourage
+    source: tauceti
+    match: definition
+    note: >-
+      The set of the pairs that are in U at all times s in Set.Icc 0 t. The number t is any real number; for t < 0 the relation is
+      the set of all pairs.
+    checked: 2026-12-28
+
+prop:flow-dynamical-entourages:
+  - decl: [Flow.mem_flowBowenEntourage_add, Flow.flowBowenEntourage_comp_subset, Flow.flowBowenEntourage_inv,
+      Flow.flowBowenEntourage_subset_dynEntourage, Flow.dynEntourage_subset_flowBowenEntourage,
+      Flow.flowBowenEntourage_timeChange]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), the next two are (3), and the last one is (4). Mathlib's composition U ○ V of
+      relations is the relation U ∘ V of the page, and Flow.timeChange ϕ c is the flow t ↦ ϕ (c * t). The numbers a, b, and t may
+      be any real numbers.
+    checked: 2026-12-28
+
+thm:entropy-of-flows-in-continuous-time:
+  - decl: [TauCeti.flowTopologicalPressure_zero, Flow.flowTopologicalPressure_eq_iSup_limsup_flowPressureNetSum,
+      Flow.flowTopologicalPressure_eq_iSup_liminf_flowPressureNetSum]
+    source: tauceti
+    match: partial
+    note: >-
+      Tau Ceti has the two formulas for F = X and with nets in place of covers: for the potential 0 the pressure of the flow is
+      h(φ₁, X), by the first declaration, and by the other two it is the supremum over the entourages U of the upper limit, and of
+      the lower limit, for t → ∞ in ℝ of log(flowPressureNetSum ϕ 0 U t)/t, where flowPressureNetSum ϕ 0 U t is the supremum of the
+      numbers of elements of the finite sets s ⊆ X for which the sets of all y with (x, y) ∈ Flow.flowBowenEntourage ϕ U t, for
+      x ∈ s, are pairwise disjoint. Covers in continuous time and other subsets F are not treated there.
+    checked: 2026-12-28
+
+thm:entropy-of-orbit-segments:
+  - decl: Flow.coverEntropy_image_eq_zero
+    source: tauceti
+    match: general
+    note: >-
+      The times form a commutative monoid with a topology, for which the addition need not be continuous. The theorem is the case
+      of a topological monoid.
+    checked: 2026-12-28
+
+# 24-topological-entropy (a link that the page lacks)
+
+prop:entropy-metric:
+  - decl: TauCeti.tendsto_coverEntropyEntourage_dist_le
+    source: tauceti
+    match: partial
+    note: >-
+      The equality h(T, K) = h_d(T, K), for any map T of a pseudometric space and any subset K, as a limit for ε → 0 along
+      𝓝[>] 0. The number r_n(ε, K) is coverMincard for the relation dist p.1 p.2 ≤ ε. The supremum over the compact subsets is not
+      defined there.
+    checked: 2026-12-28

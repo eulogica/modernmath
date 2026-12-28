@@ -23,7 +23,8 @@ keep it.
   greatest ambit and the universal minimal flow, extreme amenability, the
   Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
   subshifts and subshifts of finite type, strong shift equivalence, tilings of lattice
-  actions, asymptotic dimension, recurrence, and topological entropy.
+  actions, asymptotic dimension, recurrence, and topological entropy, its computation by
+  open covers and by metrics, and its rules for iterates, products, and flows.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   flows and semiflows on topological spaces, and fixed points and periodic points of
   maps.

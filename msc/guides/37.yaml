@@ -140,9 +140,13 @@
       finitely many forbidden words,
       [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of
       matrices, continuous [tilings](37-dynamical-systems/37-rectangular-lattice-tilings) of
-      the orbits of lattice actions, sets of
-      [recurrence](37-dynamical-systems/36-bohr-recurrence), and
-      [topological entropy](37-dynamical-systems/24-topological-entropy).
+      the orbits of lattice actions, and sets of
+      [recurrence](37-dynamical-systems/36-bohr-recurrence). The
+      [topological entropy](37-dynamical-systems/24-topological-entropy) of a map is the
+      exponential growth rate of the number of orbit segments that can be told apart. It can
+      be [computed](37-dynamical-systems/59-computing-topological-entropy) by open covers or
+      by metrics, and there are rules for the entropy of
+      [iterates, products, and flows](37-dynamical-systems/60-entropy-of-iterates-products-and-flows).
   start:
     - heading: Flows and minimal flows
       entries:
@@ -192,6 +196,9 @@
         - entry: 37-dynamical-systems/24-topological-entropy
           text: Topological entropy
           about: The growth of the number of orbits.
+        - entry: 37-dynamical-systems/59-computing-topological-entropy
+          text: Computing topological entropy
+          about: Open covers, spanning sets, and separated sets.
 37Cxx:
   title: "Smooth dynamical systems: general theory"
   topics: flows, fixed points, and periodic points
