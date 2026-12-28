@@ -134701,7 +134701,8 @@
   "kind": "theorem",
   "line": 1098,
   "labels": [
-   "thm:measure-of-differentiable-images"
+   "thm:measure-of-differentiable-images",
+   "thm:volume-under-evolution-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -232796,6 +232797,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dist_le_of_approx_trajectories_ODE_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:comparison-with-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dist_le_range_sum_dist",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
@@ -264872,6 +264886,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Convex.forall_mem_posTangentConeAt_iff_forall_mapsTo_Icc",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ConvexInvariance.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:nagumo-invariant-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.forall_mem_posTangentConeAt_iff_forall_mapsTo_Icc_of_finiteDimensional",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ConvexInvariance.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "thm:nagumo-invariant-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Convex.isClosed_iff_forall_isClosed_inter_closedBall",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/KreinSmulian.lean",
@@ -264879,6 +264919,19 @@
   "line": 251,
   "labels": [
    "thm:krein-smulian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Convex.mapsTo_Icc_of_mem_posTangentConeAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ConvexInvariance.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:nagumo-invariant-closed-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -268510,7 +268563,8 @@
   "kind": "theorem",
   "line": 136,
   "labels": [
-   "prop:smooth-global-flows"
+   "prop:smooth-global-flows",
+   "thm:complete-fields-and-smooth-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -268687,6 +268741,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.fderiv_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:derivative-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.fderiv_apply_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:derivative-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.fderiv_comp_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:derivative-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.fderiv_neg_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:derivative-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.flowAverage",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
@@ -268849,7 +268955,48 @@
   "kind": "def",
   "line": 37,
   "labels": [
+   "def:generator-of-a-flow",
    "prop:smooth-global-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.generator_reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:semiconjugacy-of-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.generator_timeChange",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:semiconjugacy-of-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.hasDerivAt_apply_flow_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Deriv.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "lem:derivatives-along-orbits-at-other-times",
+   "thm:flow-of-a-lipschitz-field"
   ],
   "sha256": null,
   "group": 2,
@@ -269237,6 +269384,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.mfderiv_generator_of_semiconj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:semiconjugacy-of-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.norm_lpKoopman_apply",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
@@ -269467,6 +269627,19 @@
   "line": 61,
   "labels": [
    "thm:time-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.toDiffeomorphHom",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Diffeomorph.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -272336,6 +272509,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsIntegralCurveOn.dist_le_mul_exp_add_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Gronwall/Forcing.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:comparison-with-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.integral_fderiv_eq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transport.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:derivative-along-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsInvariant.apply_mem_iff",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Basic.lean",
@@ -272474,6 +272673,19 @@
   "line": 91,
   "labels": [
    "thm:first-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsMIntegralCurveOn.apply_eq_of_mvfderiv_apply_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Monotone.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "prop:derivative-along-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -275555,6 +275767,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MDifferentiable.apply_flowOf",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Related.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:semiconjugacy-of-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MDifferentiable.isLocallyConstant_of_mfderiv_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/MFDeriv/Constancy.lean",
@@ -277196,6 +277421,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.hasDerivWithinAt_det_of_entries_adjugate",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Deriv/Matrix.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "lem:derivative-of-the-determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.image2_sub_subset_spectrum_sylvesterMap",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean",
@@ -278652,6 +278890,19 @@
   "line": 91,
   "labels": [
    "prop:fundamental-domains-of-discrete-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.LocallyIntegrable.continuous_propagator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "thm:linear-time-dependent-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -282259,6 +282510,216 @@
   "line": 54,
   "labels": [
    "prop:ideal-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.contDiff_globalSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/InitialCondition.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "thm:derivative-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.contDiff_one_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.continuous_fderiv_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.continuous_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.det_fderiv_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Volume.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:liouville-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.dist_nonautonomousSolution_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.eqOn_nonautonomousSolution_of_hasDerivWithinAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:integral-curves-of-time-dependent-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.hasDerivAt_fderiv_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.hasDerivAt_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "thm:integral-curves-of-time-dependent-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.hasDerivAt_nonautonomousSolution_initialTime",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.hasFDerivAt_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:derivative-with-respect-to-parameters",
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.measurePreserving_nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Volume.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:volume-under-evolution-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.nonautonomousSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "def",
+  "line": 288,
+  "labels": [
+   "def:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.nonautonomousSolution_eq_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.nonautonomousSolution_self",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:evolution-family",
+   "thm:integral-curves-of-time-dependent-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ODE.nonautonomousSolution_trans",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Nonautonomous.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "thm:evolution-family"
   ],
   "sha256": null,
   "group": 2,
@@ -303042,6 +303503,214 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFlowOn",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "structure",
+  "line": 67,
+  "labels": [
+   "def:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.antilipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.continuousOn",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.continuousOn_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.det_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Volume.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:liouville-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.differentiable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.dist_le_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:comparison-with-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.exists_homeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.hasDerivWithinAt_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.hasDerivWithinAt_log_toReal",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Volume.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:transport-of-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.integral_integral_fderiv_comp_smul_eq_neg_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transport.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:weak-transport-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.integral_integral_fderiv_smul_eq_neg_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Transport.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "thm:weak-transport-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.lipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Interval.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:evolution-maps-bi-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.map_withDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Volume.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:transport-of-densities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowOn.measurePreserving",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Volume.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:volume-under-evolution-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFunctionField.ratFunc",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
@@ -322786,6 +323455,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ae_hasDerivAt_propagator_right",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 590,
+  "labels": [
+   "thm:linear-time-dependent-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_integrable_kernel_mul",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean",
@@ -323497,6 +324179,19 @@
   "line": 304,
   "labels": [
    "thm:cayley-transform-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.bijective_timeDependentFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:evolution-family"
   ],
   "sha256": null,
   "group": 2,
@@ -324913,6 +325608,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contDiff_flowOfLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:derivative-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contDiff_newtonianKernel_convolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
@@ -324952,6 +325660,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contDiff_timeDependentFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:smooth-dependence-on-parameters",
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.contDiff_timeDependentFlow_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contMDiff_coe_sphereTangentEquiv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Sphere/Basic.lean",
@@ -324959,6 +325694,19 @@
   "line": 174,
   "labels": [
    "prop:tangent-bundle-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.contMDiff_globalFlow_uncurry",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -326295,6 +327043,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.det_propagator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator/Liouville.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:liouville-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.dftMatrix_mul_circulant",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
@@ -326447,6 +327208,19 @@
   "line": 69,
   "labels": [
    "thm:bianchi-discrete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dist_le_mul_exp_of_forall_mem_eq_picard_of_lipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:evolution-maps-bi-lipschitz"
   ],
   "sha256": null,
   "group": 2,
@@ -326831,6 +327605,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:evolution-family",
+   "thm:integral-curves-of-time-dependent-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_arborescenceSum_div_of_vecMul_eq",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean",
@@ -326851,6 +327639,19 @@
   "line": 71,
   "labels": [
    "prop:calkin"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_flowOfLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:flow-of-a-lipschitz-field"
   ],
   "sha256": null,
   "group": 2,
@@ -326970,6 +327771,19 @@
   "line": 214,
   "labels": [
    "prop:newtonian-potential-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_propagator_apply_add_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "thm:linear-time-dependent-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -327461,6 +328275,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_continuousOn_forall_mem_eq_picard_of_lipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:integral-curves-of-time-dependent-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_continuousOn_frontier_not_exists_harmonicOnNhd_eqOn_frontier",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
@@ -327533,6 +328360,19 @@
   "line": 73,
   "labels": [
    "thm:gagliardo-nirenberg-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_eventually_forall_hasDerivAt_fderiv_of_contDiffOn",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/RestPoint.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:linearisation-at-a-rest-point"
   ],
   "sha256": null,
   "group": 2,
@@ -328074,6 +328914,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_localFlow_hasFDerivAt_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/RestPoint.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:linearisation-at-a-rest-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_measure_ne_le_of_monotone",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Measure/MonotoneApproximation.lean",
@@ -328370,6 +329223,19 @@
   "line": 139,
   "labels": [
    "lem:disjoint-subfamily"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_pos_forall_periodic_eq_of_eventually_not_isFixedPt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "cor:isolated-periodic-integral-curves"
   ],
   "sha256": null,
   "group": 2,
@@ -329030,6 +329896,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.flowOfLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "thm:flow-of-a-lipschitz-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowOfLipschitz_apply_eq_add_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:rest-points-and-agreeing-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowOfLipschitz_apply_eq_of_eqOn",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:rest-points-and-agreeing-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowOfLipschitz_eq_add_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:estimates-for-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowOfLipschitz_eq_self_of_vectorField_flow_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:rest-points-and-agreeing-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.flowOf_add",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
@@ -329076,6 +330007,19 @@
   "line": 141,
   "labels": [
    "thm:entropy-of-flows-in-continuous-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.forall_flowOfLipschitz_eq_self_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:rest-points-and-agreeing-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -329381,6 +330325,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.generator_globalFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.generator_heatSemigroup_eq_weakLaplacianLp",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/HeatKernel/Generator.lean",
@@ -329401,6 +330358,84 @@
   "line": 92,
   "labels": [
    "ex:small-linear-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalFlowDiffeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
+  "kind": "def",
+  "line": 244,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalFlowDiffeomorphHom",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
+  "kind": "def",
+  "line": 280,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalFlowDiffeomorph_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalFlow_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalSolution_timeDependentSuspension",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:suspension-of-a-time-dependent-field"
   ],
   "sha256": null,
   "group": 2,
@@ -330053,6 +331088,71 @@
   "line": 353,
   "labels": [
    "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_comp_flowOf",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:derivative-along-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_fderiv_flowOfLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:derivative-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_fderiv_timeDependentFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Variational.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:variational-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_flowOfLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:flow-of-a-lipschitz-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivAt_propagator_left",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 568,
+  "labels": [
+   "thm:linear-time-dependent-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -331865,7 +332965,8 @@
   "kind": "theorem",
   "line": 33,
   "labels": [
-   "prop:smooth-global-flows"
+   "prop:smooth-global-flows",
+   "thm:complete-fields-and-smooth-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -332846,6 +333947,19 @@
   "line": 53,
   "labels": [
    "ex:classical-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMIntegralCurve_globalFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -334542,6 +335656,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.lipschitzWith_flowOfLipschitz",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "prop:estimates-for-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lipschitzWith_flowOfLipschitz_sub_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:estimates-for-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.locallyFinite_smul_dirichletDomain",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -335955,6 +337095,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mfderiv_globalFlow_apply_self",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:complete-fields-and-smooth-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mfderiv_mlieBracket_of_eventually_related",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/VectorField/Related.lean",
@@ -336948,6 +338101,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_fderiv_flowOfLipschitz_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:estimates-for-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_fderiv_flowOfLipschitz_sub_id_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:estimates-for-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_flowOfLipschitz_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:estimates-for-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_integral_comp_sub_integral_empiricalMeasure_le",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/EmpiricalMeasure.lean",
@@ -337046,6 +338238,19 @@
   "line": 80,
   "labels": [
    "prop:scheme-error-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_propagator_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:linear-time-dependent-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -338131,6 +339336,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.periodicSolutionEquivFixedPoints",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "thm:return-map-of-a-periodic-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.periodic_timeDependentFlow_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:return-map-of-a-periodic-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.permCoxeterSystem",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Perm/Coxeter.lean",
@@ -338570,6 +339801,84 @@
   "line": 41,
   "labels": [
    "def:rational-map-of-the-projective-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "thm:linear-time-dependent-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator_apply_add_integral_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:linear-time-dependent-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator_apply_eq_add_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:linear-time-dependent-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator_comp_propagator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:linear-time-dependent-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator_const",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "thm:linear-time-dependent-equations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator_eq_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "thm:linear-time-dependent-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -339120,6 +340429,19 @@
   "line": 230,
   "labels": [
    "prop:riemannian-volume-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ringInverse_propagator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:linear-time-dependent-equations"
   ],
   "sha256": null,
   "group": 2,
@@ -341151,6 +342473,111 @@
   "labels": [
    "def:kleinian-thick-part",
    "def:thick-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow_add_period",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:suspension-of-a-time-dependent-field",
+   "thm:return-map-of-a-periodic-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow_add_period_right",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:return-map-of-a-periodic-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow_eq_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow_freeze",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:smooth-dependence-on-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow_snd_eq_of_snd_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "cor:invariant-affine-subspaces-and-strips"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow_snd_mem_Icc",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "cor:invariant-affine-subspaces-and-strips"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlow_trans",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:evolution-family"
   ],
   "sha256": null,
   "group": 2,

@@ -218,7 +218,7 @@
           about: The growth of the number of words, and eigenvalues of nonnegative matrices.
 37Cxx:
   title: "Smooth dynamical systems: general theory"
-  topics: flows, fixed points, and periodic points
+  topics: flows of vector fields, fixed points, and periodic points
   description: >-
     Smooth dynamical systems in ModernMath: flows and semiflows, their orbits and invariant
     sets, and the fixed points and periodic points of maps.
@@ -227,7 +227,14 @@
       A [flow](37-dynamical-systems/41-flows-and-semiflows) on a topological space is a
       continuous action of the times on the space: every time gives a map of the space into
       itself, and the sum of two times gives the composite of their maps. If only the times
-      from zero on are allowed, it is called a semiflow.
+      from zero on are allowed, it is called a semiflow. A
+      [Lipschitz vector field](37-dynamical-systems/101-flow-of-a-lipschitz-vector-field) on a
+      Banach space generates exactly one flow; if the field is continuously differentiable,
+      the derivative of the flow solves the
+      [variational equation](37-dynamical-systems/102-variational-equation), and on a space of
+      finite dimension the flow preserves the
+      [volume](37-dynamical-systems/125-liouvilles-formula-and-volume) if and only if the
+      divergence of the field is zero.
     - >-
       A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
       iterate of the map returns it to itself, and fixed when the map itself does; it is

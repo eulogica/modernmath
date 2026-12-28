@@ -8376,3 +8376,545 @@ prop:norms-for-a-unit-resultant:
       The first is the statement, and the second is the case n = 1. Both hold also for commutative rings in the place
       of the field K. The norm is written as the supremum of the absolute values of the two coordinates.
     checked: 2026-12-28
+
+# Vector fields, the variational equation, and Liouville's formula (pages 100, 101, 102, and 125, 28 December 2026).
+
+# 100-time-dependent-vector-fields
+
+thm:integral-curves-of-time-dependent-fields:
+  - decl: [TauCeti.exists_continuousOn_forall_mem_eq_picard_of_lipschitzWith,
+      TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith]
+    source: tauceti
+    match: general
+    note: >-
+      Let I be any interval. The field F has sections t ↦ F(t, x) that are locally integrable on I, and for almost
+      every t it is Lipschitz in x with a constant L(t), where L is locally integrable on I. Then the integral
+      equation x(t) = x₀ + ∫ F(τ, x(τ)) dτ, with the integral from t₀ to t, has exactly one continuous solution on I.
+      The fields of the page have continuous sections and a continuous rate. For them the solutions are, by the
+      fundamental theorem of calculus, the integral curves with the value x₀ at t₀. With I = J this is the first
+      statement, and with the interval I of the theorem it gives the second one.
+    checked: 2026-12-28
+  - decl: [ODE.nonautonomousSolution_self, ODE.hasDerivAt_nonautonomousSolution,
+      ODE.eqOn_nonautonomousSolution_of_hasDerivWithinAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The same in terms of the derivative, for J = ℝ and a field with one Lipschitz constant K for all times.
+      ODE.nonautonomousSolution v hvc hv s x is the curve γ with γ(s) = x. The last declaration is the uniqueness on
+      an interval I that contains s, with the derivative within I.
+    checked: 2026-12-28
+
+def:evolution-family:
+  - decl: ODE.nonautonomousSolution
+    source: tauceti
+    match: definition
+    note: >-
+      ODE.nonautonomousSolution v hvc hv s x t is X(t, s)x, for J = ℝ and a field with one Lipschitz constant K for
+      all times. The page allows any interval J and a Lipschitz rate that depends on the time. For two given times
+      this is no restriction: a rate is bounded on the closed interval between s and t, and the field on this interval
+      can be continued to ℝ by its values at the end points.
+    checked: 2026-12-28
+  - decl: TauCeti.timeDependentFlow
+    source: tauceti
+    match: definition
+    note: >-
+      timeDependentFlow v hv s t x is X(t, s)x; the initial time s comes first. The field is Lipschitz in (t, x)
+      together on ℝ × E. In Lean this is said of the field (t, x) ↦ (1, v(t, x)).
+    checked: 2026-12-28
+  - decl: TauCeti.IsFlowOn
+    source: tauceti
+    match: definition
+    note: >-
+      IsFlowOn v φ a b says that φ_a is the identity and that for every x the curve t ↦ φ_t(x) is an integral curve of
+      v on [a, b]. For a field over [a, b] this means that φ_t = X(t, a) for t in [a, b]. For other t the maps φ_t are
+      arbitrary. For a field with one Lipschitz constant for the times in [a, b], TauCeti.exists_isFlowOn and
+      TauCeti.IsFlowOn.eqOn are the existence and the uniqueness of these maps.
+    checked: 2026-12-28
+
+thm:evolution-family:
+  - decl: [ODE.nonautonomousSolution_self, ODE.nonautonomousSolution_trans, ODE.nonautonomousSolution_eq_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      The two equations of (1), and the integral equation of (2) for t ↦ X(t, s)x, for J = ℝ and one Lipschitz
+      constant for all times.
+    checked: 2026-12-28
+  - decl: TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith
+    source: tauceti
+    match: partial
+    note: >-
+      The other direction of (2), for every interval J and a rate that depends on the time: two continuous solutions
+      of the integral equation are equal, so that γ is t ↦ X(t, s)x.
+    checked: 2026-12-28
+  - decl: [TauCeti.timeDependentFlow_trans, TauCeti.bijective_timeDependentFlow,
+      TauCeti.timeDependentFlow_eq_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      The composition rule and the bijectivity of (1), and the integral equation of (2). There X(t, s) is
+      timeDependentFlow v hv s t, for a field that is Lipschitz in (t, x) together on ℝ × E.
+    checked: 2026-12-28
+  - decl: TauCeti.IsFlowOn.bijective
+    source: tauceti
+    match: partial
+    note: >-
+      Every X(t, a) with t in [a, b] is bijective. The maps φ_t with t in [a, b] are X(t, a): TauCeti.IsFlowOn says
+      that φ_a is the identity and that the trajectories are integral curves of v on [a, b]. The field is K-Lipschitz
+      in x for t in [a, b].
+    checked: 2026-12-28
+
+prop:comparison-with-integral-curves:
+  - decl: dist_le_of_approx_trajectories_ODE_of_mem
+    match: partial
+    note: >-
+      The last assertion for s ≤ t, on the interval [s, t] and with the whole space for the sets in which the curves
+      run. For δ = 0 the bound is gronwallBound 0 K ε (t − s), which is (ε/K)(exp(K(t − s)) − 1) for K > 0.
+    checked: 2026-12-28
+  - decl: [IsIntegralCurveOn.dist_le_mul_exp_add_integral, TauCeti.IsFlowOn.dist_le_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      The first estimate for t in [a, b] and s = a, with a constant K for the rate. In the first declaration γ₁ and γ₂
+      are integral curves on [a, b] of two fields u and w. Only w is supposed to be K-Lipschitz, and δ is a continuous
+      function with ‖u(τ, γ₁(τ)) − w(τ, γ₁(τ))‖ ≤ δ(τ). Every continuously differentiable curve γ is an integral curve
+      of the field u(τ, z) = γ'(τ), so γ₁ can be any such curve. The second declaration is the case in which both
+      curves start at the same point. The page also has the times t < s and a rate that depends on the time.
+    checked: 2026-12-28
+
+thm:evolution-maps-bi-lipschitz:
+  - decl: TauCeti.dist_le_mul_exp_of_forall_mem_eq_picard_of_lipschitzWith
+    source: tauceti
+    match: partial
+    note: >-
+      The upper bound of (1), for every interval J and a rate L that depends on the time. Two continuous solutions of
+      the integral equation with the values x₀ and y₀ at t₀ have at the time t at most the distance ‖x₀ − y₀‖ exp|∫
+      L(τ) dτ|, with the integral from t₀ to t. With s and t exchanged this is the lower bound.
+    checked: 2026-12-28
+  - decl: [ODE.dist_nonautonomousSolution_le, ODE.continuous_nonautonomousSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      The upper bound of (1), and the continuity in (s, x, t) of (2), for J = ℝ and one Lipschitz constant for all
+      times.
+    checked: 2026-12-28
+  - decl: [TauCeti.IsFlowOn.lipschitzWith, TauCeti.IsFlowOn.antilipschitzWith, TauCeti.IsFlowOn.continuousOn,
+      TauCeti.IsFlowOn.exists_homeomorph]
+    source: tauceti
+    match: partial
+    note: >-
+      The two inequalities of (1) with exp(K(t − a)), the continuity in (t, x) for the fixed initial time a, and the
+      homeomorphisms. The maps φ_t with t in [a, b] are X(t, a): TauCeti.IsFlowOn says that φ_a is the identity and
+      that the trajectories are integral curves of v on [a, b]. The field is K-Lipschitz in x for t in [a, b].
+    checked: 2026-12-28
+
+prop:suspension-of-a-time-dependent-field:
+  - decl: TauCeti.globalSolution_timeDependentSuspension
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for Φ in (1): the integral curve of the field V(t, x) = (1, v(t, x)) that has the value (s, x) at 0
+      has the value (t, X(t, s)x) at t − s. There V is supposed to be Lipschitz, that is, v is Lipschitz in (t, x)
+      together. On the page only the maps v(t, ·) are Lipschitz.
+    checked: 2026-12-28
+  - decl: TauCeti.timeDependentFlow_add_period
+    source: tauceti
+    match: partial
+    note: >-
+      One direction of (2): if v has the period T in the time, then X(t + T, s + T) = X(t, s). There X(t, s) is
+      timeDependentFlow v hv s t, for a field that is Lipschitz in (t, x) together on ℝ × E.
+    checked: 2026-12-28
+
+thm:nagumo-invariant-closed-sets:
+  - decl: Convex.mapsTo_Icc_of_mem_posTangentConeAt
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (b) to (a) for a closed convex set F in a real Hilbert space, also for fields that depend
+      on the time. The field has to be Lipschitz in x only near the curve, with one constant for all times shortly
+      after the given one. For p in F the vector v(t, p) belongs to posTangentConeAt F p if and only if the condition
+      in (b) holds for p and the time t.
+    checked: 2026-12-28
+  - decl: [Convex.forall_mem_posTangentConeAt_iff_forall_mapsTo_Icc,
+      Convex.forall_mem_posTangentConeAt_iff_forall_mapsTo_Icc_of_finiteDimensional]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence for a closed convex set and a locally Lipschitz field v(x) that does not depend on the time, in
+      a real Hilbert space and in a normed space of finite dimension. Condition (a) is there the statement that every
+      solution on an interval [a, b] which starts in the set stays in it. The page has arbitrary closed sets in Banach
+      spaces, and fields that depend on the time.
+    checked: 2026-12-28
+
+cor:invariant-affine-subspaces-and-strips:
+  - decl: TauCeti.timeDependentFlow_snd_eq_of_snd_eq
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), in the direction from the field to the evolution family, for the subspace E × {0} of E × F and its
+      translate E × {c}: if the second component of the field is 0 on E × {c}, then every X(t, s) maps this set into
+      itself. There X(t, s) is timeDependentFlow v hv s t, for a field that is Lipschitz in (t, x) together on ℝ × E.
+    checked: 2026-12-28
+  - decl: TauCeti.timeDependentFlow_snd_mem_Icc
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for ℓ(x, c) = c on E × ℝ, if the second component of the field is 0 at the points with c = a and with c
+      = b. Then every X(t, s) maps the strip into itself, also for t < s. The page asks only for the signs of this
+      component, and has the times s ≤ t. There X(t, s) is timeDependentFlow v hv s t, for a field that is Lipschitz
+      in (t, x) together on ℝ × E.
+    checked: 2026-12-28
+
+thm:return-map-of-a-periodic-field:
+  - decl: TauCeti.periodicSolutionEquivFixedPoints
+    source: tauceti
+    match: partial
+    note: >-
+      The bijection of (3), as an equivalence between the integral curves on ℝ with the period T and the fixed points
+      of X(s + T, s). T may be any real number. There X(t, s) is timeDependentFlow v hv s t, for a field that is
+      Lipschitz in (t, x) together on ℝ × E.
+    checked: 2026-12-28
+  - decl: [TauCeti.timeDependentFlow_add_period, TauCeti.timeDependentFlow_add_period_right,
+      TauCeti.periodic_timeDependentFlow_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first equation of (1) for n = 1; the equation X(t + T, s) = X(t, s) ∘ P_s, from which the second one follows
+      by induction; and the statement that t ↦ X(t, s)x has the period T if and only if x is a fixed point of P_s.
+      Item (2) is not stated. There X(t, s) is timeDependentFlow v hv s t, for a field that is Lipschitz in (t, x)
+      together on ℝ × E.
+    checked: 2026-12-28
+
+cor:isolated-periodic-integral-curves:
+  - decl: TauCeti.exists_pos_forall_periodic_eq_of_eventually_not_isFixedPt
+    source: tauceti
+    match: partial
+    note: >-
+      The conclusion for those η with ‖η(s) − γ(s)‖ < ε at the given time s. On the page the distance has to be small
+      only at one time t, which may depend on η. The field is Lipschitz in (t, x) together. Neither the field nor γ is
+      supposed to be periodic.
+    checked: 2026-12-28
+
+
+# 101-flow-of-a-lipschitz-vector-field
+
+def:generator-of-a-flow:
+  - decl: Flow.generator
+    source: tauceti
+    match: definition
+    note: >-
+      The generator of a flow of ℝ on a manifold: its value at x is the velocity at 0 of t ↦ φ_t(x), or 0 if this
+      curve is not differentiable at 0. On the page the space is a Banach space, and the curves are supposed to be
+      differentiable at 0.
+    checked: 2026-12-28
+
+thm:flow-of-a-lipschitz-field:
+  - decl: [TauCeti.flowOfLipschitz, TauCeti.hasDerivAt_flowOfLipschitz, TauCeti.eq_flowOfLipschitz,
+      Flow.hasDerivAt_apply_flow_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The flow of a Lipschitz field as an object of the type Flow ℝ E; the differential equation of its trajectories;
+      and the uniqueness, by which a curve γ on ℝ with γ'(t) = v(γ(t)) for all t is t ↦ φ_t(γ(0)). So the family is
+      unique. By the last declaration, with the identity map of E as the function g, the trajectories of a flow with
+      the generator v have the derivative v(φ_t(x)) at every time t. So they are such curves, and the flow is this
+      one.
+    checked: 2026-12-28
+
+prop:estimates-for-lipschitz-flows:
+  - decl: [TauCeti.lipschitzWith_flowOfLipschitz, TauCeti.flowOfLipschitz_eq_add_integral,
+      TauCeti.norm_flowOfLipschitz_sub_le, TauCeti.lipschitzWith_flowOfLipschitz_sub_id,
+      TauCeti.norm_fderiv_flowOfLipschitz_le, TauCeti.norm_fderiv_flowOfLipschitz_sub_id_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The upper bound of (1), the integral equation of (2), the bound M|t| if ‖v‖ ≤ M on all of E, and (3) and (4).
+      The lower bound in (1) is the upper bound for −t at the points φ_t(x) and φ_t(y). On the page the bound M is
+      needed only along the orbit, and then ‖φ_t(x) − x‖ ≤ M|t| follows from the integral equation. flowOfLipschitz v
+      hv is the flow φ of the K-Lipschitz field v.
+    checked: 2026-12-28
+
+prop:rest-points-and-agreeing-fields:
+  - decl: [TauCeti.forall_flowOfLipschitz_eq_self_iff, TauCeti.flowOfLipschitz_eq_self_of_vectorField_flow_eq_zero,
+      TauCeti.flowOfLipschitz_apply_eq_of_eqOn, TauCeti.flowOfLipschitz_apply_eq_add_smul]
+    source: tauceti
+    match: same
+    note: >-
+      The two statements of (1), then (2), and (3). In the third declaration the fields agree along the orbit of the
+      flow of w; on the page it is the orbit of the flow of v, so that v and w change their places. flowOfLipschitz v
+      hv is the flow φ of the K-Lipschitz field v.
+    checked: 2026-12-28
+
+lem:derivatives-along-orbits-at-other-times:
+  - decl: Flow.hasDerivAt_apply_flow_iff
+    source: tauceti
+    match: same
+    note: >-
+      F is there any real normed space.
+    checked: 2026-12-28
+
+prop:derivative-along-orbits:
+  - decl: [TauCeti.hasDerivAt_comp_flowOf, IsMIntegralCurveOn.apply_eq_of_mvfderiv_apply_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The statement on manifolds. The first declaration is the formula for the derivative, for the flow of a C¹ field
+      and a map into a normed space that is differentiable at the point in question. By the second one a real function
+      f is constant along an integral curve of any field v if df(v) = 0 along the curve. The page has Lipschitz fields
+      on a Banach space, which need not be differentiable, and maps into a Banach space.
+    checked: 2026-12-28
+  - decl: IsIntegralCurveOn.integral_fderiv_eq_sub
+    source: tauceti
+    match: related
+    note: >-
+      The integrated form of the formula, for a map ψ(t, x) of class C¹ that may depend on the time, along an integral
+      curve of a time-dependent field on [a, b].
+    checked: 2026-12-28
+
+prop:semiconjugacy-of-lipschitz-flows:
+  - decl: Flow.mfderiv_generator_of_semiconj
+    source: tauceti
+    match: partial
+    note: >-
+      The direction from the flows to the fields in (1), for flows on manifolds that are differentiable in (t, x), and
+      for a map that is differentiable at x: Dg(x) takes the generator of the first flow at x to the generator of the
+      second one at g(x).
+    checked: 2026-12-28
+  - decl: MDifferentiable.apply_flowOf
+    source: tauceti
+    match: partial
+    note: >-
+      The direction from the fields to the flows in (1), for maximal flows on manifolds: if dg(X) = Y ∘ g for a
+      differentiable map g and a C¹ field Y, then g takes the flow of X to the flow of Y. On the page the fields are
+      Lipschitz, and need not be differentiable.
+    checked: 2026-12-28
+  - decl: [Flow.generator_timeChange, Flow.generator_reverse]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for the generators: the generator of t ↦ φ_s with s = ct is c times the generator of φ, for flows on
+      manifolds. The page says this for the flows of Lipschitz fields.
+    checked: 2026-12-28
+
+
+# 102-variational-equation
+
+thm:linear-time-dependent-equations:
+  - decl: [TauCeti.propagator, TauCeti.propagator_apply_eq_add_integral, TauCeti.norm_propagator_le,
+      TauCeti.propagator_comp_propagator, TauCeti.ringInverse_propagator]
+    source: tauceti
+    match: partial
+    note: >-
+      The propagator and (1). TauCeti.propagator A t s is U(t, s), as the value at t of the continuous curve N of
+      operators with N(r) = 1 + ∫ A(u) N(u) du, with the integral from s to r, for r between s and t. The coefficient
+      A is a function on ℝ that is integrable on an interval [a, b] which contains s and t. So J may be any interval.
+      By the second declaration t ↦ U(t, s)x solves the integral equation with the value x at s.
+    checked: 2026-12-28
+  - decl: [TauCeti.hasDerivAt_propagator_left, TauCeti.propagator_eq_of_hasDerivAt,
+      MeasureTheory.LocallyIntegrable.continuous_propagator, TauCeti.ae_hasDerivAt_propagator_right,
+      TauCeti.propagator_const]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2), (3), and (5) for J = ℝ. The first two declarations are (2), where the uniqueness is stated for a
+      curve that is differentiable at all points of an interval [a, b]. The next two are (3), but the derivative with
+      respect to s is stated only for almost every s, because the coefficient is there only integrable. The last one
+      is (5). The operators may be linear over ℂ.
+    checked: 2026-12-28
+  - decl: [TauCeti.propagator_apply_add_integral_eq, TauCeti.eq_propagator_apply_add_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4) for the integral equation y(t) = x + ∫ (A(u) y(u) + b(u)) du, with the integral from s to t, where A
+      and b are integrable on an interval [a, b] that contains s and t: the curve in the formula solves the equation,
+      and every continuous solution is this curve. For continuous A and b the differential equation with y(s) = x is
+      equivalent to it.
+    checked: 2026-12-28
+
+thm:derivative-with-respect-to-parameters:
+  - decl: ODE.hasFDerivAt_nonautonomousSolution
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative with respect to the initial value alone: P = Q = E, the map f does not depend on p, and ξ is the
+      identity. The solution is differentiable, and its derivative is the propagator of the linearised equation
+      (TauCeti.propagator). There J = ℝ, and the rate κ is a constant.
+    checked: 2026-12-28
+
+thm:smooth-dependence-on-parameters:
+  - decl: [TauCeti.timeDependentFlow_freeze, TauCeti.contDiff_timeDependentFlow]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for J = ℝ, a Banach space Q, P = Q, and a finite k ≥ 1, written k = n + 1, if f is of class C^k and Lipschitz in (p, t,
+      y) together. By the first declaration the evolution family of the field (y, p) ↦ (f(t, p, y), 0) on E × Q keeps
+      p and moves y as the field f(·, p, ·) does. By the second one this evolution family is of class C^k in both
+      times and in (y, p).
+    checked: 2026-12-28
+
+thm:variational-equation:
+  - decl: [ODE.hasFDerivAt_nonautonomousSolution, ODE.hasDerivAt_fderiv_nonautonomousSolution,
+      ODE.continuous_fderiv_nonautonomousSolution, ODE.hasDerivAt_nonautonomousSolution_initialTime,
+      ODE.contDiff_one_nonautonomousSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) to (3) for k = 1 and J = ℝ, if v has one Lipschitz constant for all times. The derivative in x exists
+      and is the propagator of the linearised equation, so it is the only solution in (2); it is continuous in (s, x,
+      t); and the derivative with respect to s is the one of (3). The last declaration says that X is of class C¹ in
+      (s, x, t) together, which is (4) for k = 1.
+    checked: 2026-12-28
+  - decl: [TauCeti.contDiff_timeDependentFlow, TauCeti.contDiff_timeDependentFlow_apply,
+      TauCeti.hasDerivAt_fderiv_timeDependentFlow]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4) for J = ℝ and a finite k ≥ 1, written k = n + 1; the smoothness of the maps X(t, s), also for k = ∞;
+      and the equation of (2). The field is Lipschitz and of class C^k in (t, x) together on ℝ × E.
+    checked: 2026-12-28
+  - decl: [TauCeti.IsFlowOn.differentiable, TauCeti.IsFlowOn.hasDerivWithinAt_fderiv,
+      TauCeti.IsFlowOn.continuousOn_fderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The derivative of the maps X(t, a), the equation of (2), and the continuity of the derivative in (t, x). The
+      maps φ_t with t in [a, b] are X(t, a): TauCeti.IsFlowOn says that φ_a is the identity and that the trajectories
+      are integral curves of v on [a, b]. The field is K-Lipschitz in x for t in [a, b].
+    checked: 2026-12-28
+
+thm:derivative-of-a-flow:
+  - decl: [TauCeti.contDiff_flowOfLipschitz, ODE.contDiff_globalSolution, TauCeti.hasDerivAt_fderiv_flowOfLipschitz,
+      Flow.fderiv_add, Flow.fderiv_neg_comp, Flow.fderiv_comp_neg, Flow.fderiv_apply_of_hasDerivAt]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1) for a finite k, written k = n + 1. The second one is (1) for all k from 1 to ∞,
+      where ODE.globalSolution v hv x t is φ_t(x). The third one is (2). The last four are (3) and (4) for every flow
+      of ℝ on a normed space whose time maps are differentiable at the points in question. This holds here by (1), and
+      the two velocities in the last declaration are v(x) and v(φ_t(x)). flowOfLipschitz v hv is the flow φ of the
+      K-Lipschitz field v.
+    checked: 2026-12-28
+
+prop:linearisation-at-a-rest-point:
+  - decl: TauCeti.exists_eventually_forall_hasDerivAt_fderiv_of_contDiffOn
+    source: tauceti
+    match: partial
+    note: >-
+      The local statement (2) for the times [0, 1]. The field is of class C^r in (t, x) together, with 1 ≤ r ≤ ∞, on T
+      × W, where T is an open set that contains [0, 1], and it is 0 at x₀ for all times in T. On the page it is
+      differentiable only in x. There the maps ψ_t are defined on all of E, and ψ₁ is a diffeomorphism of class C^r.
+      For x near x₀ the curve t ↦ Dψ_t(x) solves the variational equation. At x₀ this is the equation of the
+      propagator U(t, 0).
+    checked: 2026-12-28
+  - decl: TauCeti.exists_localFlow_hasFDerivAt_id
+    source: tauceti
+    match: partial
+    note: >-
+      The case of (2) in which D_x v(t, x₀) = 0 for all t in [0, 1], for a field of class C¹ in (t, x) together. Then
+      the derivative of ψ₁ at x₀ is the identity.
+    checked: 2026-12-28
+
+thm:complete-fields-and-smooth-flows:
+  - decl: [TauCeti.globalFlow, TauCeti.isMIntegralCurve_globalFlow, TauCeti.contMDiff_globalFlow_uncurry,
+      TauCeti.globalFlowDiffeomorph, TauCeti.globalFlowDiffeomorph_symm_apply, TauCeti.mfderiv_globalFlow_apply_self,
+      TauCeti.isCompleteVectorField_generator, Flow.contMDiff_generator, TauCeti.generator_globalFlow,
+      TauCeti.globalFlow_generator]
+    source: tauceti
+    match: general
+    note: >-
+      The manifold is a Hausdorff space without boundary, modelled on a Banach space, and the field is of class C^n
+      with 1 ≤ n ≤ ∞; the page has n = ∞ and finite dimension. The first six declarations are the flow of a complete
+      field, its trajectories, its smoothness in (t, p), the diffeomorphisms θ_t, whose inverses are the maps of the
+      times −t, and the equation dθ_t(X) = X ∘ θ_t. The last four are the bijection. The generator of a smooth flow is
+      complete and smooth, the generator of the flow of X is X, and a smooth flow is the flow of its generator.
+    checked: 2026-12-28
+  - decl: [Flow.toDiffeomorphHom, TauCeti.globalFlowDiffeomorphHom]
+    source: tauceti
+    match: related
+    note: >-
+      The homomorphism t ↦ θ_t from the group of the times to the group of the diffeomorphisms of class C^n, for any
+      flow by maps of class C^n, and for the flow of a complete field.
+    checked: 2026-12-28
+
+
+# 125-liouvilles-formula-and-volume
+
+lem:derivative-of-the-determinant:
+  - decl: Matrix.hasDerivWithinAt_det_of_entries_adjugate
+    source: tauceti
+    match: general
+    note: >-
+      Jacobi's formula for a curve U(t) of square matrices whose entries are differentiable at t within a set of
+      times: (det U)' = tr(adj(U) U'). The matrix U(t) may be singular. If U' = AU, then tr(adj(U) A U) = tr(A U
+      adj(U)) = det(U) tr(A), and this is the lemma for the matrices of A and U in a basis.
+    checked: 2026-12-28
+
+thm:liouville-formula:
+  - decl: TauCeti.IsFlowOn.det_fderiv
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for s = a and t in [a, b]. The case t < s is not stated. The maps φ_t with t in [a, b] are X(t, a):
+      TauCeti.IsFlowOn says that φ_a is the identity and that the trajectories are integral curves of v on [a, b]. The
+      field is K-Lipschitz in x for t in [a, b]. With a = s and b = t this holds for all s ≤ t in J, because a rate is
+      bounded on [s, t].
+    checked: 2026-12-28
+  - decl: ODE.det_fderiv_nonautonomousSolution
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for all s and t, for J = ℝ and one Lipschitz constant for all times.
+    checked: 2026-12-28
+  - decl: TauCeti.det_propagator
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a linear field v(t, x) = A(t)x, for every interval J: det U(t, s) = exp ∫ tr A(u) du, with the
+      integral from s to t, for the propagator U. The coefficient has to be only integrable on an interval that
+      contains s and t, and the operators may be linear over ℂ.
+    checked: 2026-12-28
+
+thm:volume-under-evolution-maps:
+  - decl: MeasureTheory.lintegral_abs_det_fderiv_eq_addHaar_image
+    match: related
+    note: >-
+      The volume of the image of a measurable set B under a map f that is injective and differentiable on B is the
+      integral of |det Df| over B. For f = X(t, s) the determinant is the one of Theorem~\ref{thm:liouville-formula},
+      and this gives (1).
+    checked: 2026-12-28
+  - decl: [TauCeti.IsFlowOn.measurePreserving, ODE.measurePreserving_nonautonomousSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      One direction of (2): if the divergences are 0, the maps preserve every Haar measure. The first declaration is
+      for X(t, a) with t in [a, b], for a field that is K-Lipschitz in x for the times in [a, b]. With a = s and b = t
+      this holds for all s ≤ t in J, because a rate is bounded on [s, t]. The second one is for all s and t, for J = ℝ
+      and one Lipschitz constant for all times. The converse is not stated.
+    checked: 2026-12-28
+
+thm:transport-of-densities:
+  - decl: [TauCeti.IsFlowOn.map_withDensity, TauCeti.IsFlowOn.hasDerivWithinAt_log_toReal]
+    source: tauceti
+    match: partial
+    note: >-
+      Both statements for s = a and t in [a, b], where φ_t is X(t, a), and for every Haar measure. The density q at
+      the time t is given by its values q(φ_t(x)) = p(x) exp(−∫ div v(φ_τ(x)) dτ), with the integral from a to t. This
+      is the formula of the page at y = φ_t(x). The function p need not be measurable. The case t < s is not stated.
+    checked: 2026-12-28
+
+thm:weak-transport-equation:
+  - decl: TauCeti.IsFlowOn.integral_integral_fderiv_comp_smul_eq_neg_integral
+    source: tauceti
+    match: partial
+    note: >-
+      The equation before the change of variables y = X(t, a)x: the integrand is the value of ∂ψ/∂t + D_xψ · v at the
+      point (t, X(t, a)x), times ω_a(x), and it is integrated over ν_a. Here ν_a is s-finite, ω_a is integrable, and ψ
+      is a function of class C¹ on ℝ × E with compact support in (−∞, b) × E. On the page ω_a is integrable on compact
+      sets, and ψ is a function on [a, b] × E that is 0 at the time b.
+    checked: 2026-12-28
+  - decl: TauCeti.IsFlowOn.integral_integral_fderiv_smul_eq_neg_integral
+    source: tauceti
+    match: partial
+    note: >-
+      The equation for the functions ω_t with values in a Banach space, if all maps X(t, a) preserve the measure ν_a,
+      so that ν_t = ν_a. The hypotheses on ω_a and ψ are those of the first link.
+    checked: 2026-12-28

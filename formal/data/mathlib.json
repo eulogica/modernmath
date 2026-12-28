@@ -143555,6 +143555,14 @@
    "start": 76,
    "kind": "theorem"
   },
+  "dist_le_of_approx_trajectories_ODE_of_mem": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 162,
+   "end": 181,
+   "start": 156,
+   "kind": "theorem"
+  },
   "dist_le_range_sum_dist": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
