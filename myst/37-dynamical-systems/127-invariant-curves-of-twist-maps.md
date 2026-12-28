@@ -285,8 +285,8 @@ $G^r(s)<G^r(s')$. Hence $F^r(z)=T^m(z)$, and $\varrho(\psi)=\frac mr$ by {prf:re
 :::
 
 The proof of (2) uses only that $F$ is a homeomorphism that commutes with $T$ and preserves the ends, and that $f$ preserves the measure. If
-$F$ is a negative twist lift, then the inequality in (1) is reversed, as in
-{prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4).
+$F$ is a negative twist lift, then the inequality in (1) is reversed. This follows from (1) for $F^{-1}$, because $f^{-1}$ preserves the
+measure as well, and from {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(5).
 
 :::{prf:corollary} Invariant graphs with the same rotation number
 :label: cor-invariant-graphs-with-the-same-rotation-number
@@ -668,7 +668,7 @@ $p^{-1}(C)$ is the frontier of $U$. So $C=p(\Gamma_\varphi)$, and $F(\Gamma_\var
 By {prf:ref}`cor-invariant-measure-on-the-annulus` the theorem applies to every monotone twist map that is exact for a form $g\,dx$ whose
 coefficient $g$ is of class $C^1$ and has a positive derivative $\partial_yg$ with the period $\ell$ in $x$. By
 {prf:ref}`cor-invariant-graphs-with-the-same-rotation-number` such a map has at most one invariant graph with a given irrational rotation
-number. The theorem also gives a simple criterion for the absence of rotational invariant curves.
+number. {prf:ref}`thm-birkhoff-invariant-curve-theorem` also gives a simple criterion for the absence of rotational invariant curves.
 
 :::{prf:example} The standard map without rotational invariant curves
 :label: ex-standard-map-without-invariant-curves

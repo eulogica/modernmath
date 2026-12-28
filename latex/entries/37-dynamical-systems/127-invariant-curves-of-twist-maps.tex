@@ -286,8 +286,8 @@ Proposition~\ref{prop:rules-for-rotation-numbers-of-invariant-graphs}(2).
 \end{proof}
 
 The proof of (2) uses only that $F$ is a homeomorphism that commutes with $T$ and preserves the ends, and that $f$ preserves the measure. If
-$F$ is a negative twist lift, then the inequality in (1) is reversed, as in
-Proposition~\ref{prop:rules-for-rotation-numbers-of-invariant-graphs}(4).
+$F$ is a negative twist lift, then the inequality in (1) is reversed. This follows from (1) for $F^{-1}$, because $f^{-1}$ preserves the
+measure as well, and from Proposition~\ref{prop:rules-for-rotation-numbers-of-invariant-graphs}(5).
 
 \begin{corollary}[Invariant graphs with the same rotation number]\label{cor:invariant-graphs-with-the-same-rotation-number}
 \uses{def:rotation-number-of-an-invariant-graph, def:twist-lift-of-an-open-strip, prop:homeomorphisms-induced-on-the-annulus,
@@ -521,7 +521,7 @@ $U=\{(x,y)\in\mathbb{R}\times J:y<\varphi(x)\}$.
 \begin{proof}
 \uses{lem:points-accessible-from-below, prop:inverse-of-a-twist-lift-of-an-open-strip, prop:connected-components, thm:connected-image,
   thm:intermediate-value-order, thm:circle-topology, prop:open-quotient-maps, prop:rules-for-measure-preserving-maps,
-  prop:invariance-of-the-non-wandering-set}
+  prop:invariance-of-the-non-wandering-set, prop:homeomorphisms-induced-on-the-annulus}
 The hypotheses on $f$ and $U$ hold for $f^{-1}$ and $U$ as well: if $f$ preserves a measure, then so does $f^{-1}$
 (Proposition~\ref{prop:rules-for-measure-preserving-maps}(4)), and a point is non-wandering for $f$ if and only if it is non-wandering for
 $f^{-1}$ (Proposition~\ref{prop:invariance-of-the-non-wandering-set}(2)). If $F$ is a negative twist lift, then $F^{-1}$ is a positive one
@@ -590,7 +590,7 @@ components. One of them is bounded, the other one is unbounded, and $\Gamma$ is 
 
 \begin{proof}
 \uses{thm:one-point-sphere, def:one-point-compactification, prop:connected-components, prop:components-clopen-partitions,
-  prop:connected-subsets}
+  prop:connected-subsets, thm:heine-borel}
 \source{\cite[Theorem~63.4, p.~390]{Munkres2000}}
 The theorem for the sphere says that the complement of a subset of the sphere $S^2$ that is homeomorphic to $\mathbb{S}$ has exactly two
 connected components, and that the subset is the frontier of each of them. This is used here without proof. The sphere is homeomorphic to
@@ -671,7 +671,8 @@ $F(\Gamma_\varphi)=\Gamma_\varphi$, because $F(U)=U$.
 By Corollary~\ref{cor:invariant-measure-on-the-annulus} the theorem applies to every monotone twist map that is exact for a form $g\,dx$
 whose coefficient $g$ is of class $C^1$ and has a positive derivative $\partial_yg$ with the period $\ell$ in $x$. By
 Corollary~\ref{cor:invariant-graphs-with-the-same-rotation-number} such a map has at most one invariant graph with a given irrational
-rotation number. The theorem also gives a simple criterion for the absence of rotational invariant curves.
+rotation number. Theorem~\ref{thm:birkhoff-invariant-curve-theorem} also gives a simple criterion for the absence of rotational invariant
+curves.
 
 \begin{example}[The standard map without rotational invariant curves]\label{ex:standard-map-without-invariant-curves}
 \uses{thm:birkhoff-invariant-curve-theorem, ex:standard-map, ex:exactness-of-the-standard-map, ex:generating-function-of-the-standard-map,
