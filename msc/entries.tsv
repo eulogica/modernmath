@@ -307,6 +307,12 @@ stem	primary	secondary	note
 18-category-theory/07-constructing-limits	18A35	18A30 18A25	
 18-category-theory/08-adjunctions	18A40		
 18-category-theory/09-adjoint-functor-theorems	18A40	18A35	
+18-category-theory/26-pullback-squares	18A30	18A20	pasting and stability of pullback squares, kernel pairs of monomorphisms
+18-category-theory/27-comma-categories	18A25	18A05	comma, slice, and coslice categories; base change
+18-category-theory/28-connected-categories-final-functors	18A30	18A35	connected categories; final and initial functors
+18-category-theory/29-ends-and-coends	18A30	18A23 18D60	dinatural transformations, ends, coends, and profunctors
+18-category-theory/30-kan-extensions	18A40	18A35	pointwise Kan extensions; limits and adjoints as Kan extensions
+18-category-theory/31-dense-functors-and-presheaves	18A25	18A35 18A40	density of the Yoneda embedding, free cocompletion, slices of presheaf categories
 18-category-theory/10-monads	18C15	18C20	
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
@@ -316,14 +322,23 @@ stem	primary	secondary	note
 18-category-theory/16-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
 18-category-theory/22-localisation-of-categories	18E35		categorical localisation and its universal property
 18-category-theory/23-calculus-of-fractions	18E35		left and right calculi of fractions
+18-category-theory/101-short-complexes	18E10	18G35	homology of a pair of composable morphisms, generalised elements, splittings
+18-category-theory/102-snake-lemma	18E10	18G35	five lemma, snake lemma, nine lemma, pullbacks and pushouts of exact sequences
 18-category-theory/17-sheaves-on-spaces	18F20	54B40	
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+18-category-theory/103-complexes-in-abelian-categories	18G35	18E10	long exact cohomology sequence, quasi-isomorphisms, Euler-Poincaré formula
 18-category-theory/46-normalised-chain-complexes	18G31	18G35 55U15	simplicial objects and their normalised complexes; chain complexes (18G35) and chain complexes in algebraic topology (55U15)
 18-category-theory/47-dold-kan-correspondence	18G31	18E10 18E05 55U15	abelian and additive categories (18E10, 18E05); simplicial groups
 18-category-theory/24-triangulated-categories	18G80		distinguished triangles and the octahedral axiom
+18-category-theory/104-homotopy-category-of-complexes	18G35	18G80	homotopies, mapping cones, triangulated structure of the homotopy category
+18-category-theory/105-complexes-of-morphisms	18G35	18G80	Hom complexes, differential graded category of complexes
+18-category-theory/106-truncations-of-complexes	18G35	18G80	bounded complexes, stupid and canonical truncations
+18-category-theory/107-derived-categories	18G80	18G35	localisation at quasi-isomorphisms, triangulated structure, truncations, bounded derived categories
+18-category-theory/108-k-injective-complexes-and-derived-functors	18G80	18G05 18G10	K-injective resolutions, factorisations and liftings, right derived functors
+18-category-theory/109-ext-groups	18G15	18G80 18G05	Ext in abelian categories, classification of extensions, long exact sequences
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 18-category-theory/48-model-categories	18N40	18A32 55U35	model structures and their factorisation systems (18A32); abstract homotopy theory (55U35)
 18-category-theory/49-homotopies-in-model-categories	18N40	55U35	cylinder and path objects; the theorem of Whitehead in model categories
