@@ -15947,7 +15947,21 @@
   "kind": "def",
   "line": 117,
   "labels": [
+   "def:ext-groups",
    "def:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.addEquivBiproduct",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "def",
+  "line": 489,
+  "labels": [
+   "prop:composition-of-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -15960,7 +15974,140 @@
   "kind": "def",
   "line": 316,
   "labels": [
+   "prop:ext-in-low-degrees",
    "prop:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.add_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "prop:composition-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.biproductAddEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "def",
+  "line": 472,
+  "labels": [
+   "prop:composition-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "def:ext-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.comp_add",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "lemma",
+  "line": 271,
+  "labels": [
+   "prop:composition-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.comp_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:composition-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.comp_mk₀_id",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "prop:composition-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.contravariantSequence_exact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 285,
+  "labels": [
+   "thm:long-exact-sequences-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.contravariant_sequence_exact₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 294,
+  "labels": [
+   "cor:dimension-shifting",
+   "thm:long-exact-sequences-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.contravariant_sequence_exact₂",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "thm:long-exact-sequences-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.contravariant_sequence_exact₃",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 309,
+  "labels": [
+   "cor:dimension-shifting",
+   "thm:long-exact-sequences-of-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -15973,7 +16120,63 @@
   "kind": "lemma",
   "line": 146,
   "labels": [
-   "prop:tor-ext"
+   "prop:tor-ext",
+   "thm:long-exact-sequences-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.covariant_sequence_exact₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "cor:dimension-shifting",
+   "thm:long-exact-sequences-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.covariant_sequence_exact₂",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "thm:long-exact-sequences-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.covariant_sequence_exact₃",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "cor:dimension-shifting",
+   "thm:long-exact-sequences-of-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.eq_zero_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/EnoughInjectives.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "cor:dimension-shifting",
+   "thm:projective-objects-and-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -15986,7 +16189,100 @@
   "kind": "lemma",
   "line": 98,
   "labels": [
-   "prop:tor-ext"
+   "cor:dimension-shifting",
+   "prop:tor-ext",
+   "thm:projective-objects-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.homEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "def:ext-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.mapExactFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.mapExactFunctor_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean",
+  "kind": "lemma",
+  "line": 218,
+  "labels": [
+   "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.mapExactFunctor_comp_mk₀_natTransApp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean",
+  "kind": "lemma",
+  "line": 260,
+  "labels": [
+   "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.mapExactFunctor_extClass",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean",
+  "kind": "lemma",
+  "line": 225,
+  "labels": [
+   "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.mk₀_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:ext-in-low-degrees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.mk₀_id_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "lemma",
+  "line": 297,
+  "labels": [
+   "prop:composition-of-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -16065,6 +16361,19 @@
   "line": 122,
   "labels": [
    "thm:five-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.extFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "def",
+  "line": 433,
+  "labels": [
+   "prop:composition-of-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -16290,6 +16599,19 @@
   "line": 92,
   "labels": [
    "def:reflective-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.extEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/MapAdjunction.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "thm:exact-functors-and-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -16983,6 +17305,19 @@
   "line": 72,
   "labels": [
    "def:preserve-reflect-create"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.DerivedCategory.map_triangleOfSESδ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -17733,6 +18068,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsLeftDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
+  "kind": "class",
+  "line": 53,
+  "labels": [
+   "def:right-derived-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsLeftKanExtension",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
@@ -17766,6 +18114,19 @@
   "line": 515,
   "labels": [
    "def:representable-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsRightDerivedFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "class",
+  "line": 53,
+  "labels": [
+   "def:right-derived-functor"
   ],
   "sha256": null,
   "group": 2,
@@ -18104,6 +18465,19 @@
   "line": 893,
   "labels": [
    "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.comp_natTransOfIsRightDerivedFunctorComp_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "thm:derived-functors-of-composites"
   ],
   "sha256": null,
   "group": 2,
@@ -18544,6 +18918,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.isIso_natTransOfIsRightDerivedFunctorComp_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "thm:derived-functors-of-composites"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.isLimitConeOfIsRightKanExtension",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
@@ -18551,6 +18938,19 @@
   "line": 927,
   "labels": [
    "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isZero_rightDerived_obj_injective_succ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/RightDerived.lean",
+  "kind": "lemma",
+  "line": 150,
+  "labels": [
+   "thm:higher-derived-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -18637,6 +19037,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.mapDerivedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapDerivedCategoryCompIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
+  "kind": "def",
+  "line": 225,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapDerivedCategoryFactors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapDerivedCategoryIdIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapExtAddHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Map.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapExt_bijective_of_preservesInjectiveObjects",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/MapBijective.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapExt_bijective_of_preservesProjectiveObjects",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/MapBijective.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "thm:exact-functors-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.mapHomologicalComplex",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/Additive.lean",
@@ -18684,6 +19175,19 @@
   "line": 501,
   "labels": [
    "prop:functors-preserve-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.natTransOfIsRightDerivedFunctorComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "thm:derived-functors-of-composites"
   ],
   "sha256": null,
   "group": 2,
@@ -18853,6 +19357,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.rightDerived",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/RightDerived.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "def:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorPlus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorPlusUnith",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedZeroIsoSelf",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/RightDerived.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Sites/Pullback.lean",
@@ -18873,6 +19429,19 @@
   "line": 142,
   "labels": [
    "def:profunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.toRightDerivedZero",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/RightDerived.lean",
+  "kind": "def",
+  "line": 301,
+  "labels": [
+   "thm:higher-derived-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -19056,6 +19625,32 @@
   "line": 40,
   "labels": [
    "thm:grothendieck-injectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.InjectiveResolution.extAddEquivCohomologyClass",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Injective/Ext.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.InjectiveResolution.isoRightDerivedObj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/RightDerived.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "thm:higher-derived-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -21836,6 +22431,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.NatTrans.mapDerivedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
+  "kind": "def",
+  "line": 286,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.NatTrans.mono_iff_mono_app",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.lean",
@@ -21843,6 +22451,45 @@
   "line": 39,
   "labels": [
    "prop:simplicial-limits-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.rightDerivedFunctorPlus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean",
+  "kind": "def",
+  "line": 158,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.rightDerivedFunctorPlus_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean",
+  "kind": "lemma",
+  "line": 238,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.rightDerivedFunctorPlus_fach_app",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/RightDerivedFunctorPlus.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -22979,7 +23626,21 @@
   "kind": "def",
   "line": 89,
   "labels": [
-   "def:tor-ext"
+   "def:tor-ext",
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.extIsoHomologyLinearYonedaObj",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/LinearYonedaObj.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "thm:ext-by-resolutions"
   ],
   "sha256": null,
   "group": 2,
@@ -23394,6 +24055,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.extClass",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExtClass.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:class-of-an-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.extClass_hom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExtClass.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "def:class-of-an-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ShortComplex.ShortExact.homology_exact₁",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
@@ -23456,6 +24143,32 @@
   "line": 57,
   "labels": [
    "thm:pullbacks-of-short-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.singleTriangle_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/SingleTriangle.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "thm:triangle-of-a-short-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.singleδ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/SingleTriangle.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "thm:triangle-of-a-short-exact-sequence"
   ],
   "sha256": null,
   "group": 2,
@@ -24295,6 +25008,7 @@
   "kind": "def",
   "line": 35,
   "labels": [
+   "def:class-of-an-extension",
    "thm:pullbacks-of-short-exact-sequences"
   ],
   "sha256": null,
@@ -24308,6 +25022,7 @@
   "kind": "def",
   "line": 35,
   "labels": [
+   "def:class-of-an-extension",
    "thm:pullbacks-of-short-exact-sequences"
   ],
   "sha256": null,
@@ -24770,6 +25485,138 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Triangulated.TStructure.from_truncGE_obj_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 508,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.liftTruncLE_ι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 279,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.to_truncLE_obj_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.triangleLEGE_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "lemma",
+  "line": 198,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncGEπ",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "def",
+  "line": 251,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncLE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.truncLEι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLEGT.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.zero_of_isLE_of_isGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/Basic.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "prop:ext-in-low-degrees",
+   "thm:objects-in-the-derived-category",
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Triangulated.TStructure.π_descTruncGE",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/TStructure/TruncLTGE.lean",
+  "kind": "lemma",
+  "line": 582,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Under",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
@@ -25194,6 +26041,19 @@
   "line": 475,
   "labels": [
    "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.injective_iff_subsingleton_ext_one",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Injective/Dimension.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "thm:projective-objects-and-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -25820,6 +26680,19 @@
   "line": 200,
   "labels": [
    "prop:free-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.projective_iff_subsingleton_ext_one",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "thm:projective-objects-and-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -28050,6 +28923,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CochainComplex.HomComplex.CohomologyClass.equivOfIsKInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.CohomologyClass.equivOfIsKProjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CochainComplex.HomComplex.CohomologyClass.homAddEquiv",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean",
@@ -28168,6 +29067,112 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CochainComplex.IsKInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:k-injective-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.IsKInjective.Qh_map_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "thm:derived-category-and-injective-objects",
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.IsKInjective.eq_δ_of_cocycle",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.IsKInjective.quasiIso_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.IsKProjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:k-injective-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.IsKProjective.Qh_map_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "thm:derived-category-and-injective-objects",
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.IsKProjective.quasiIso_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Lifting.hasLift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ModelCategory/Lifting.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CochainComplex.Minus",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/CochainComplexMinus.lean",
@@ -28188,6 +29193,84 @@
   "line": 47,
   "labels": [
    "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Plus.modelCategoryQuillen.cm5a",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Factorizations/CM5a.lean",
+  "kind": "lemma",
+  "line": 645,
+  "labels": [
+   "thm:factorisations-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Plus.modelCategoryQuillen.cofibration_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ModelCategory/Injective.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Plus.modelCategoryQuillen.exists_mono_quasiIso_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Factorizations/CM5a.lean",
+  "kind": "lemma",
+  "line": 658,
+  "labels": [
+   "thm:injective-resolutions-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Plus.modelCategoryQuillen.exists_quasiIso_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Factorizations/CM5a.lean",
+  "kind": "lemma",
+  "line": 667,
+  "labels": [
+   "thm:injective-resolutions-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Plus.modelCategoryQuillen.fibration_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ModelCategory/Injective.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Plus.modelCategoryQuillen.weakEquivalence_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ModelCategory/Injective.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -28227,6 +29310,19 @@
   "line": 457,
   "labels": [
    "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.cm5b",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Factorizations/CM5b.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "thm:factorisations-of-morphisms-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -28345,6 +29441,98 @@
   "line": 289,
   "labels": [
    "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isKInjective_iff_rightOrthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "def:k-injective-complex",
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isKInjective_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "thm:bounded-below-complexes-of-injectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isKInjective_shift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isKProjective_iff_leftOrthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "def:k-injective-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isKProjective_of_op",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isKProjective_of_projective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "thm:bounded-below-complexes-of-injectives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isKProjective_shift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -28735,7 +29923,8 @@
   "kind": "lemma",
   "line": 135,
   "labels": [
-   "thm:cohomology-of-cones"
+   "thm:cohomology-of-cones",
+   "thm:triangle-of-a-short-exact-sequence"
   ],
   "sha256": null,
   "group": 2,
@@ -42032,6 +43221,527 @@
   "line": 134,
   "labels": [
    "def:relative-derivation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "abbrev",
+  "line": 204,
+  "labels": [
+   "def:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.HomologySequence.exact₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "thm:derived-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.HomologySequence.exact₂",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 167,
+  "labels": [
+   "thm:derived-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.HomologySequence.exact₃",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "thm:derived-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.HomologySequence.δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "thm:derived-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Minus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "abbrev",
+  "line": 198,
+  "labels": [
+   "def:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Plus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "abbrev",
+  "line": 201,
+  "labels": [
+   "def:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Plus.Q",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Plus.lean",
+  "kind": "def",
+  "line": 227,
+  "labels": [
+   "thm:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Plus.Qh",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Plus.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "thm:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Plus.Qh_map_bijective_of_isKInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Plus.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "thm:derived-category-and-injective-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Plus.exists_injective_nonempty_iso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "thm:derived-category-and-injective-objects",
+   "thm:injective-resolutions-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Q",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "def:derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Q_map_eq_of_homotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "lemma",
+  "line": 285,
+  "labels": [
+   "thm:derived-category-and-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.Qh",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "thm:derived-category-and-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.TStructure.t",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.exists_iso_Q_obj_of_isGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "thm:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.exists_iso_Q_obj_of_isGE_of_isLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "thm:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.exists_iso_Q_obj_of_isLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 167,
+  "labels": [
+   "thm:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.exists_iso_singleFunctor_obj_of_isGE_of_isLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "thm:objects-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.homologyFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "thm:cohomology-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.homologyFunctorFactors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "thm:cohomology-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.isGE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.isIso_Q_map_iff_quasiIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "lemma",
+  "line": 281,
+  "labels": [
+   "thm:cohomology-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.isIso_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "thm:cohomology-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.isLE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.left_fac",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "thm:derived-category-and-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.left_fac_of_isStrictlyGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:fractions-with-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.left_fac_of_isStrictlyLE_of_isStrictlyGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "prop:fractions-with-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.mappingCone_triangle_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "lemma",
+  "line": 218,
+  "labels": [
+   "thm:derived-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.mem_distTriang_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "thm:derived-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.quotientCompQhIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "thm:derived-category-and-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.right_fac",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
+  "kind": "lemma",
+  "line": 43,
+  "labels": [
+   "thm:derived-category-and-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.right_fac_of_isStrictlyLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "prop:fractions-with-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.right_fac_of_isStrictlyLE_of_isStrictlyGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:fractions-with-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.singleFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "abbrev",
+  "line": 242,
+  "labels": [
+   "thm:objects-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.singleFunctorCompHomologyFunctorIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/FullyFaithful.lean",
+  "kind": "def",
+  "line": 29,
+  "labels": [
+   "thm:objects-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.triangleOfSES_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "thm:triangle-of-a-short-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.triangleOfSESδ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "thm:triangle-of-a-short-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DerivedCategory.triangleOfSESδ_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/ShortExact.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "thm:triangle-of-a-short-exact-sequence"
   ],
   "sha256": null,
   "group": 2,
@@ -66656,6 +68366,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasDerivedCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Basic.lean",
+  "kind": "abbrev",
+  "line": 74,
+  "labels": [
+   "def:derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasFDerivAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
@@ -70026,6 +71749,32 @@
   "labels": [
    "def:chain-homotopy",
    "def:homotopy-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyEquiv.isKInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyEquiv.isKProjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -237959,6 +239708,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Abelian.Ext.exists_epi_mk₀_comp_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Efface.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:higher-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.exists_mono_comp_mk₀_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Efface.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:higher-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.induction_of_enoughInjectives",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Basic.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:higher-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.induction_of_enoughProjectives",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:higher-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.fullyFaithfulKleisliComparison",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Monad/KleisliComparison.lean",
@@ -238011,6 +239812,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Equivalence.mapDerivedCategory",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/Equivalence.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Functor.additive_of_isRightAdjoint",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Adjunction/Additive.lean",
@@ -238024,6 +239838,292 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Functor.isIso_rightDerivedFunctorPlusUnit_app",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Plus/Basic.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:acyclic-objects-and-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isZero_rightDerived_succ",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/RightDerived.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapDerivedCategoryCompHomologyFunctorIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/ExactFunctor.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctor",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorCompIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/Basic.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "thm:derived-functors-of-composites"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorCompIsoOfAdjunction",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Comp/Basic.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "thm:derived-functors-of-composites"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorHomologyIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Homology.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorIsoMapDerivedCategory",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorObjIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorObjIso_hom_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorPlusHomologyIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Plus/Homology.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedFunctorUnith",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/Basic.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedObjIsoOfResolution",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean",
+  "kind": "def",
+  "line": 293,
+  "labels": [
+   "thm:acyclic-objects-and-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedObjIsoOfResolution_hom_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/AcyclicResolution.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "thm:acyclic-objects-and-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerived_exact₁",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerived_exact₂",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerived_exact₃",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedδ",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerivedδ_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/RightDerivedFunctor/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.InjectiveResolution.homologyLinearCoyonedaEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/Injective/Ext.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.mapDerivedCategory_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/Functoriality.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.homologyLinearYonedaEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/Projective/Ext.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Sheaf.isStableUnderBaseChange_epimorphisms_types",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Sites/EpiMono.lean",
@@ -238031,6 +240131,72 @@
   "line": 136,
   "labels": [
    "prop:topos-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.exists_hom_iff_extClass_comp_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Realization.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:classes-of-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.extClass_baerSum",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/BaerSum.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:classes-of-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.extClass_postcomp_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Basic.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.extClass_pull",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/BaerSum.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:classes-of-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.extClass_push",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/BaerSum.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "cor:dimension-shifting",
+   "prop:classes-of-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -238057,6 +240223,46 @@
   "line": 282,
   "labels": [
    "thm:two-out-of-three-for-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.singleδ_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:classes-of-extensions",
+   "thm:triangle-of-a-short-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.baerSum",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/BaerSum.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:class-of-an-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.rightDerivedLinearCoyonedaIsoExt",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/Injective/Ext.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "thm:ext-by-resolutions"
   ],
   "sha256": null,
   "group": 2,
@@ -239081,6 +241287,175 @@
   "line": 87,
   "labels": [
    "prop:action-of-the-lipschitz-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.Bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean",
+  "kind": "abbrev",
+  "line": 130,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.IsKInjective.exists_homotopyEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.IsKInjective.nonempty_homotopy_of_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.extAddEquivHomologyOfResolution",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/AcyclicResolution.lean",
+  "kind": "def",
+  "line": 472,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.extAddEquivHomologyOfResolution_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/AcyclicResolution.lean",
+  "kind": "theorem",
+  "line": 505,
+  "labels": [
+   "thm:ext-by-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.hasLiftingProperty_of_forall_eq_δ",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/ModelCategory/Injective.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.hasLiftingProperty_of_quasiIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/ModelCategory/Injective.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.isKInjective_map_of_adjunction",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.isKInjective_mappingCocone",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "instance",
+  "line": 89,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.isKInjective_mappingCone",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "instance",
+  "line": 81,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.isKInjective_of_isLimit_fan",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:operations-on-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.modelCategoryInjective.trivialFibrations_le_rlp_monomorphisms",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/ModelCategory/KInjective/ModelStructure.lean",
+  "kind": "lemma",
+  "line": 199,
+  "labels": [
+   "thm:lifting-properties-of-morphisms-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -243576,6 +245951,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "DerivedCategory.hom_ext_of_isLE",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "thm:objects-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DerivedCategory.isIso_homologyFunctor_map_truncGEπ_app",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DerivedCategory.isIso_homologyFunctor_map_truncLTι_app",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DerivedCategory.isoSingleFunctorHomology",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "thm:objects-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DerivedCategory.isoSingleFunctorHomology_hom_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "thm:objects-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DerivedCategory.truncGETruncLTIsoSingleFunctor",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/TStructure.lean",
+  "kind": "def",
+  "line": 221,
+  "labels": [
+   "thm:truncations-in-the-derived-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "DiffContOnCl.convexOn_log_iSup_norm_sphere",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
@@ -247295,6 +249748,32 @@
   "line": 242,
   "labels": [
    "thm:homology-aspherical-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSMulRegular.localizedModuleFunctor_mapDerivedCategory_map_singleδ_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "ex:derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSMulRegular.smulShortComplex_shortExact_singleδ_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/SingleTriangle/Splitting.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "ex:derived-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -264310,6 +266789,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.DerivedCategory.Bounded.Qh",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/Bounded/Localization.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "thm:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DerivedCategory.Bounded.QhCompιIsoιCompQh",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/Bounded/Localization.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "thm:bounded-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Divisor.degree_principal",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/Divisor/ProductFormula.lean",
@@ -264798,6 +267303,97 @@
   "line": 289,
   "labels": [
    "def:projective-injective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.Ext1.toExt",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "thm:extensions-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.Ext1.toExt_add",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:extensions-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.Ext1.toExt_injective",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:extensions-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.Ext1.toExt_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:extensions-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.Ext1.toExt_zero",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/YonedaExt/Abelian/Derived.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:extensions-and-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.Extension",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/YonedaExt/Basic.lean",
+  "kind": "structure",
+  "line": 99,
+  "labels": [
+   "def:class-of-an-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.Extension.Rel",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/YonedaExt/Basic.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "def:class-of-an-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -271933,6 +274529,19 @@
   "line": 321,
   "labels": [
    "prop:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomotopyCategory.bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/Bounded/Basic.lean",
+  "kind": "def",
+  "line": 212,
+  "labels": [
+   "def:bounded-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -291590,6 +294199,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.covariantHomBoundary_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Copresentation.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coxeterMatrixOfBase",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean",
@@ -293953,6 +296575,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.fullyFaithfulKInjectiveReplacement",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "def",
+  "line": 232,
+  "labels": [
+   "thm:derived-category-and-injective-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.gauss_quadraticChar_zmod",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean",
@@ -295132,6 +297767,19 @@
   "line": 87,
   "labels": [
    "thm:hilbert-schmidt-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.homBoundary_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Presentation.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "cor:dimension-shifting"
   ],
   "sha256": null,
   "group": 2,
@@ -296484,6 +299132,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isKInjective_iff_acyclic_homComplex",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/KInjective.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:morphisms-to-k-injective-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isKilling_baseChange_iff",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/Killing/BaseChange.lean",
@@ -297375,6 +300036,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.kInjectiveReplacement",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "thm:derived-category-and-injective-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kInjectiveReplacementAdjunction",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "thm:derived-category-and-injective-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.kZero_of_isLocalRing",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
@@ -297395,6 +300082,32 @@
   "line": 67,
   "labels": [
    "def:bianchi-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ker_covariantHomBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Copresentation.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "cor:dimension-shifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ker_homBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Presentation.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "cor:dimension-shifting"
   ],
   "sha256": null,
   "group": 2,
@@ -298098,6 +300811,19 @@
   "line": 625,
   "labels": [
    "ex:multiplication-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_essImage_kInjectiveReplacement_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:derived-category-and-injective-objects"
   ],
   "sha256": null,
   "group": 2,
@@ -300001,6 +302727,19 @@
   "line": 331,
   "labels": [
    "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.precomp_extClass_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Presentation.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "cor:dimension-shifting"
   ],
   "sha256": null,
   "group": 2,

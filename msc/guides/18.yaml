@@ -204,10 +204,10 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes, their homotopy category, and triangulated categories
+  topics: chain complexes, triangulated and derived categories, derived functors, and Ext
   description: >-
-    Homological algebra: chain complexes, long exact sequences, the homotopy category of
-    complexes with its mapping cones, and triangulated categories.
+    Homological algebra: chain complexes, long exact sequences, triangulated categories,
+    derived categories, derived functors, and Ext groups.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
@@ -223,11 +223,14 @@
       morphisms are the cohomology of
       [complexes of morphisms](18-category-theory/105-complexes-of-morphisms), and
       [truncations](18-category-theory/106-truncations-of-complexes) reduce a complex to a
-      bounded one.
+      bounded one. The [derived category](18-category-theory/107-derived-categories) also
+      inverts the quasi-isomorphisms.
+      [K-injective complexes](18-category-theory/108-k-injective-complexes-and-derived-functors)
+      compute its morphisms and the derived functors, and its morphisms between shifted
+      objects are the [Ext groups](18-category-theory/109-ext-groups).
     - >-
-      This sub-area is also for projective and injective objects, derived functors, Ext and
-      Tor, homological dimension, simplicial modules, spectral sequences, nonabelian
-      homological algebra, and derived categories.
+      This sub-area is also for homological dimension, simplicial modules, spectral
+      sequences, and nonabelian homological algebra.
   start:
     - heading: Complexes and their cohomology
       entries:
@@ -251,6 +254,17 @@
         - entry: 18-category-theory/105-complexes-of-morphisms
           text: Complexes of morphisms
           about: Morphisms up to homotopy as the cohomology of a complex.
+    - heading: Derived categories and derived functors
+      entries:
+        - entry: 18-category-theory/107-derived-categories
+          text: Derived categories
+          about: Fractions, triangles of short exact sequences, and bounded complexes.
+        - entry: 18-category-theory/108-k-injective-complexes-and-derived-functors
+          text: K-injective complexes and derived functors
+          about: Injective resolutions, and right derived functors with their composites.
+        - entry: 18-category-theory/109-ext-groups
+          text: Ext groups
+          about: Extensions, long exact sequences, and computation by resolutions.
 18Mxx:
   title: Monoidal categories and operads
   topics: monoidal categories
