@@ -1101,7 +1101,9 @@ class Vault:
                          doi=r.get("doi"), aliases=[w.short], bibfile=r["file"],
                          tags=["modernmath/reference", f"reference/{w.status}"])
         lines = [frontmatter(fm), "", f"# {w.short}", "", w.citation(), ""]
-        if w.status == "preprint":
+        if key in result_status.REFERENCE_WORKS:
+            lines += ["> [!preprint] A work of reference that is only online: the results that cite it and no published work are flagged *only in preprints*.", ""]
+        elif w.status == "preprint":
             lines += ["> [!preprint] A preprint or manuscript: the results that rest on it are flagged *only in preprints*.", ""]
         uses = defaultdict(list)
         for note_key, where in self.cited[key]:
