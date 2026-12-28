@@ -651,9 +651,13 @@ contractible periodic orbits, and on short periods on manifolds follow Tau Ceti,
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The limits of periodic points and of contractible
 periodic orbits are in `Periodic/Limit.lean`, and the lower bounds near points and compact sets are in `PeriodBound.lean`, both in the
-directory `TauCeti/Dynamics/Flow`. Semilocally simply connected spaces are defined in the directory `TauCeti/AlgebraicTopology`. Yorke's
+directory `TauCeti/Dynamics/Flow`. Semilocally simply connected spaces are defined in `Basic.lean` in the directory
+`TauCeti/AlgebraicTopology/SemilocallySimplyConnected`. The chains of open sets in the proof of
+{prf:ref}`prop-nearby-loops-are-freely-homotopic` are in `TauCeti/Topology/Homotopy/TubeNeighborhood.lean`, and that every path in a space
+as in this proposition has such a chain is in `On.lean` beside `Basic.lean`. The free homotopy of nearby loops is not stated there. Yorke's
 theorem is in Tau Ceti for inner product spaces of finite dimension (`TauCeti/Analysis/ODE/Yorke.lean`), and it is proved there by
-Wirtinger's inequality. For other normed spaces of finite dimension the file has a positive constant that depends on the norm, in place of
-$6$. {prf:ref}`thm-short-periods-on-manifolds` is in `TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean`, for fields of class $C^1$. The
-criterion for rest points, the semicontinuity of the minimal period, the inequality for mean distances, and the theorem with the constant
-$6$ are not formalised there.
+Wirtinger's inequality. This contains {prf:ref}`cor-periods-of-lipschitz-flows` for Hilbert spaces of finite dimension. For other normed
+spaces of finite dimension the file has a positive constant that depends on the norm, in place of $6$.
+{prf:ref}`thm-short-periods-on-manifolds` is in `TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean`, for fields of class $C^1$. The criterion
+for rest points, the semicontinuity of the minimal period, the inequality for mean distances, and the theorem with the constant $6$ are not
+formalised there.

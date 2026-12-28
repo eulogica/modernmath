@@ -519,11 +519,18 @@ Ceti, a library for the proof assistant Lean.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). Periods, minimal periods, and closed orbits are in
-the file \nolinkurl{ClosedOrbit.lean} in the directory \nolinkurl{TauCeti/Dynamics/Flow}, and translation flows and the periods of maps on
-the plane are in \nolinkurl{Translation.lean} there. A periodic trajectory is defined there as a point that is not a rest point together
-with a positive period, and a closed orbit as a class of periodic trajectories up to a change of the starting point. It is proved there that
-a closed orbit is determined by its support and its period, as in Definition~\ref{def:closed-orbit-of-a-flow}. Of
-Theorem~\ref{thm:compact-orbits-are-periodic} the file has the case of a compact space that is the orbit of a point whose trajectory is an
-open map. The theorem that a periodic orbit is homeomorphic to a circle, the periods of images, after a change of time, and in products, and
-the time maps on a periodic orbit are not formalised there.
+The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors) and, for general facts on compact spaces and on group
+actions, to Mathlib. In Tau Ceti periods, minimal periods, and closed orbits are in the file \nolinkurl{ClosedOrbit.lean} in the directory
+\nolinkurl{TauCeti/Dynamics/Flow}, translation flows and the periods of maps on the plane are in \nolinkurl{Translation.lean} there, and the
+homomorphisms between circles are in \nolinkurl{TauCeti/Topology/Instances/AddCircle/Cover.lean}. A periodic trajectory is defined there as
+a point that is not a rest point together with a positive period, and a closed orbit as a class of periodic trajectories up to a change of
+the starting point. It is proved there that a closed orbit is determined by its support and its period, as in
+Definition~\ref{def:closed-orbit-of-a-flow}. The translation flows are defined there for locally compact topological vector spaces. Of
+Theorem~\ref{thm:compact-orbits-are-periodic} Tau Ceti has the case of a compact space that is the orbit of a point whose trajectory is an
+open map. The open mapping theorem for group actions, which is proved with Baire's theorem and applies to a compact orbit in a Hausdorff
+space, is in \nolinkurl{Mathlib/Topology/Algebra/Group/OpenMapping.lean} (by Sébastien Gouëzel), and the compactness of the image of a
+continuous periodic function is in \nolinkurl{Mathlib/Topology/Instances/Real/Lemmas.lean} (by Johannes Hölzl and Mario Carneiro). Of
+Theorem~\ref{thm:periodic-orbits-are-circles} Tau Ceti has the continuous and injective map of the circle onto the orbit. For Hausdorff
+spaces this map is a homeomorphism onto a closed set by a theorem in \nolinkurl{Mathlib/Topology/Separation/Hausdorff.lean} (by Johannes
+Hölzl and Mario Carneiro). For $T_1$ spaces this is not formalised there. The periods of images, after a change of time, and in products,
+and the time maps on a periodic orbit are not formalised there either.
