@@ -1,12 +1,12 @@
 \section{Entropy of products and mixtures}\label{sec:entropy-of-products-and-mixtures}
 
 The Kolmogorov--Sinai entropy of the product of two maps that preserve probability measures is the sum of their entropies, and for a fixed
-map the entropy is an affine function of the invariant probability measure. More generally, if an invariant probability measure is a mixture
-of invariant probability measures, then its entropy is the mean value of their entropies, also if there are infinitely many of them. So the
-entropy of an invariant probability measure on a standard Borel space is the mean value of the entropies of its ergodic components. For
-example, choose a number $k\geq2$ at random, with the probabilities $p_k$, and then a point of the circle with the uniform distribution, and
-multiply its angle by $k$ again and again. This map has the entropy $\sum_kp_k\log k$. The sum can be infinite, although for each single $k$
-the entropy is the finite number $\log k$.
+map the entropy is an affine function of the invariant probability measure. More generally, on a space with a countably generated
+$\sigma$-algebra the entropy of a mixture of invariant probability measures is the mean value of their entropies, also if there are
+infinitely many of them. So the entropy of an invariant probability measure on a standard Borel space is the mean value of the entropies of
+its ergodic components. For example, choose a number $k\geq2$ at random, with the probabilities $p_k$, and then a point of the circle with
+the uniform distribution, and multiply its angle by $k$ again and again. This map has the entropy $\sum_kp_k\log k$. The sum can be
+infinite, although for each single $k$ the entropy is the finite number $\log k$.
 
 This page contains, as its main results, the bound for the entropy of an arbitrary invariant probability measure on a product by the sum of
 the entropies of its marginals (Theorem~\ref{thm:entropy-of-joinings}); the formula for the entropy of a product
@@ -17,7 +17,8 @@ generated space (Theorem~\ref{thm:entropy-of-mixtures}); and its consequence for
 
 It also contains the entropy of a product with respect to a product of partitions (Proposition~\ref{prop:entropy-of-product-partitions}); an
 estimate that compares the entropy of long blocks for an arbitrary probability measure with the entropy of short blocks for its orbit
-average (Theorem~\ref{thm:entropy-of-orbit-averages}); and the example of the random multiplication
+average (Theorem~\ref{thm:entropy-of-orbit-averages}); an example which shows that Jacobs' formula fails on some spaces that are not
+countably generated (Example~\ref{ex:entropy-of-a-mixture-without-countable-generation}); and the example of the random multiplication
 (Example~\ref{ex:mixture-of-multiplications}).
 
 \paragraph{Conventions.} The conventions are those of Pages~\ref{sec:entropy-of-partitions} and~\ref{sec:kolmogorov-sinai-entropy}. In
@@ -30,14 +31,14 @@ Lemma~\ref{lem:entropy-function}.
 
 \subsection{Products}\label{sec:pm-products}
 
-Two maps that are observed side by side and do not influence each other bring together the sum of what each of them brings. If
-$\xi=(A_i)_{i\in I}$ and $\eta=(B_j)_{j\in J}$ are countable partitions of $X$ and $Y$, then $\xi\times\eta$ is the partition of $X\times Y$
-with the atoms $A_i\times B_j$. It is the join of $\pi_X^{-1}\xi$ and $\pi_Y^{-1}\eta$.
+Two maps that are observed side by side and do not influence each other bring together the sum of what each of them brings. We begin with
+the entropy with respect to a product of two partitions.
 
 \begin{proposition}[Products of partitions]\label{prop:entropy-of-product-partitions}
 \uses{def:entropy-with-respect-to-a-partition, def:product-measure}
-Let $T\colon X\to X$ and $S\colon Y\to Y$ be measurable maps that preserve the probability measures $\mu$ and $\nu$, and let $\xi$ and
-$\eta$ be countable partitions of $X$ and $Y$. Then
+Let $T\colon X\to X$ and $S\colon Y\to Y$ be measurable maps that preserve the probability measures $\mu$ and $\nu$, let
+$\xi=(A_i)_{i\in I}$ and $\eta=(B_j)_{j\in J}$ be countable partitions of $X$ and $Y$, and let
+$\xi\times\eta=(A_i\times B_j)_{(i,j)\in I\times J}$, which is a countable partition of $X\times Y$. Then
 \[
 H_{\mu\otimes\nu}\big((\xi\times\eta)^{T\times S}_n\big)=H_\mu(\xi^T_n)+H_\nu(\eta^S_n)
 \]
@@ -47,9 +48,10 @@ for every $n\in\mathbb{N}$, and $h_{\mu\otimes\nu}(T\times S,\xi\times\eta)=h_\m
 \begin{proof}
 \uses{cor:entropy-of-independent-partitions, prop:entropy-under-measure-preserving-maps, prop:factor-maps-of-products,
   thm:entropy-of-a-partition-as-a-limit, def:product-measure, def:independence, def:countable-partition}
-Up to the names of the indices, the iterated partition $(\xi\times\eta)^{T\times S}_n$ is the join of $\pi_X^{-1}(\xi^T_n)$ and
-$\pi_Y^{-1}(\eta^S_n)$. These two partitions are independent for $\mu\otimes\nu$, since $(\mu\otimes\nu)(A\times B)=\mu(A)\nu(B)$. So the
-first equation follows from Corollary~\ref{cor:entropy-of-independent-partitions} and, because the projections are measure-preserving, from
+The partition $\xi\times\eta$ is the join of $\pi_X^{-1}\xi$ and $\pi_Y^{-1}\eta$. So, up to the names of the indices, the iterated
+partition $(\xi\times\eta)^{T\times S}_n$ is the join of $\pi_X^{-1}(\xi^T_n)$ and $\pi_Y^{-1}(\eta^S_n)$. These two partitions are
+independent for $\mu\otimes\nu$, since $(\mu\otimes\nu)(A\times B)=\mu(A)\nu(B)$. So the first equation follows from
+Corollary~\ref{cor:entropy-of-independent-partitions} and, because the projections are measure-preserving, from
 Proposition~\ref{prop:entropy-under-measure-preserving-maps}. By Theorem~\ref{thm:entropy-of-a-partition-as-a-limit} it gives the second one
 for $n\to\infty$, since $T\times S$ preserves $\mu\otimes\nu$.
 \end{proof}
@@ -113,6 +115,8 @@ $h_\mu(T,\xi)+h_\nu(S,\eta)=h_{\mu\otimes\nu}(T\times S,\xi\times\eta)\leq h_{\m
 Proposition~\ref{prop:entropy-of-product-partitions}. The supremum over $\xi$ and $\eta$ gives the other inequality
 (Theorem~\ref{thm:entropy-by-finite-partitions}).
 \end{proof}
+
+By induction the entropy of a product of finitely many maps that preserve probability measures is the sum of their entropies.
 
 \subsection{The entropy as a function of the measure}\label{sec:pm-affine}
 
@@ -255,6 +259,60 @@ $h_\mu(T,\xi_n)$ converge to $h_\mu(T)$. So the claim follows from (1) by monoto
 (Proposition~\ref{prop:integral-of-nonnegative-functions}(4)).
 \end{proof}
 
+The formula in (1) holds for every countable partition $\xi$ with $H_\mu(\xi)<\infty$. We can assume that $\xi$ is indexed by $\mathbb{N}$.
+By Proposition~\ref{prop:entropy-under-a-kernel}(3) the integral of $H_{\kappa(p)}(\xi)$ is finite, and so $H_{\kappa(p)}(\xi)<\infty$ for
+almost every $p$. For the finite partitions $\xi^{(N)}\leq\xi^{(N+1)}\leq\xi$ of Corollary~\ref{cor:truncated-partitions} and every
+invariant probability measure $\nu$ of $T$ with $H_\nu(\xi)<\infty$ the numbers $h_\nu(T,\xi^{(N)})$ increase to $h_\nu(T,\xi)$, since
+$h_\nu(T,\xi)\leq h_\nu(T,\xi^{(N)})+H_\nu(\xi\mid\xi^{(N)})$ (Theorem~\ref{thm:entropy-and-conditional-entropy}). So the formula follows
+from (1) for the partitions $\xi^{(N)}$ by monotone convergence. Without the condition $H_\mu(\xi)<\infty$ it can fail: let $T$ be the
+identity map of $[0,1]$, let $\varrho$ be Lebesgue measure on $[0,1]$, let $\kappa(p)=\delta_p$, and let $\xi$ have infinite entropy for
+$\mu=\varrho$. Then $h_\mu(T,\xi)=\infty$, but $h_{\kappa(p)}(T,\xi)=0$ for every $p$.
+
+The condition on the $\sigma$-algebra in (2) cannot be omitted. In the next example every measure $\kappa(p)$ is given by the doubling map
+on a circle of its own, but the sets of the $\sigma$-algebra are so few that the mixture gives every one of them the measure $0$ or $1$.
+
+\begin{example}[Mixtures on a space that is not countably generated]\label{ex:entropy-of-a-mixture-without-countable-generation}
+\uses{def:kolmogorov-sinai-entropy, def:transition-kernel, def:composition-of-kernels, def:countably-generated, def:circle-group}
+Let $X=[0,1]\times\mathbb{T}$ with $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and let $A_p=\{u\in\mathbb{T}:(p,u)\in A\}$ for $A\subseteq X$ and
+$p\in[0,1]$. Let $\mathcal{A}$ be the set of the sets $A\subseteq X$ with the following two properties: $A_p$ is a Borel set for every
+$p\in[0,1]$, and there is a countable set $S\subseteq[0,1]$ such that $A_p=\varnothing$ for all $p\in[0,1]\setminus S$ or $A_p=\mathbb{T}$
+for all $p\in[0,1]\setminus S$. This is a $\sigma$-algebra, and the map $T(p,u)=(p,2u)$ of $X$ is measurable. Let $\lambda$ be the Haar
+measure on $\mathbb{T}$ with $\lambda(\mathbb{T})=1$, let $\varrho$ be Lebesgue measure on $[0,1]$, and let $\kappa(p)(A)=\lambda(A_p)$.
+Then $\kappa$ is a probability kernel from $[0,1]$ to $X$, and $T$ preserves every measure $\kappa(p)$. We have
+\[
+h_{\kappa(p)}(T)=\log2\quad\text{for every }p\in[0,1],\qquad\text{but}\qquad h_{\kappa\bullet\varrho}(T)=0 .
+\]
+In particular $\mathcal{A}$ is not countably generated.
+\end{example}
+
+\begin{proof}
+\uses{def:kolmogorov-sinai-entropy, def:composition-of-kernels, def:transition-kernel, def:isomorphism-modulo-null-sets,
+  ex:entropy-of-affine-circle-maps, cor:measure-entropy-is-an-isomorphism-invariant, prop:rules-for-the-entropy-of-a-partition,
+  prop:partitions-of-entropy-zero, thm:entropy-of-mixtures, def:sigma-algebra}
+We have $X\in\mathcal{A}$. If $A\in\mathcal{A}$ with the set $S$, then $(X\setminus A)_p=\mathbb{T}\setminus A_p$ for every $p$, and so
+$X\setminus A\in\mathcal{A}$ with the same set $S$. Let $A^1,A^2,\dots$ be sets in $\mathcal{A}$ with the sets $S_1,S_2,\dots$, let $A$ be
+their union, and let $S$ be the union of the sets $S_n$. For $p\notin S$ each of the sets $A^n_p$ is $\varnothing$ or $\mathbb{T}$ and does
+not depend on $p$, and so the same is true of $A_p=\bigcup_nA^n_p$. Hence $\mathcal{A}$ is a $\sigma$-algebra. Let $D(u)=2u$ on
+$\mathbb{T}$. Then $(T^{-1}(A))_p=D^{-1}(A_p)$ for every $p$. This is a Borel set, and it is $\varnothing$ or $\mathbb{T}$ if $A_p$ is. So
+$T$ is measurable.
+
+The set function $\kappa(p)$ is a probability measure. For $A\in\mathcal{A}$ the function $p\mapsto\lambda(A_p)$ has the constant value $0$
+or $1$ outside a countable set, and so it is a Borel function. Hence $\kappa$ is a probability kernel. Since $D$ preserves $\lambda$
+(Example~\ref{ex:entropy-of-affine-circle-maps}), we have $\kappa(p)(T^{-1}(A))=\lambda(D^{-1}(A_p))=\lambda(A_p)=\kappa(p)(A)$.
+
+Let $p\in[0,1]$. For every Borel set $B\subseteq\mathbb{T}$ the set $\{p\}\times B$ belongs to $\mathcal{A}$, with $S=\{p\}$. So
+$(p,u)\mapsto u$ is a bijection of the conull set $\{p\}\times\mathbb{T}$ onto $\mathbb{T}$ that is measurable in both directions, and it is
+an isomorphism modulo null sets from $T$, for the measure $\kappa(p)$, to $D$, for the measure $\lambda$. By
+Corollary~\ref{cor:measure-entropy-is-an-isomorphism-invariant} and Example~\ref{ex:entropy-of-affine-circle-maps} we have
+$h_{\kappa(p)}(T)=h_\lambda(D)=\log2$.
+
+Let $\mu=\kappa\bullet\varrho$ and $A\in\mathcal{A}$. Since countable sets are null sets for $\varrho$, the number
+$\mu(A)=\int\lambda(A_p)\,d\varrho(p)$ is $0$ or $1$. So for every countable partition $\xi$ of $X$ one atom has the measure $1$, and
+$H_\mu(\xi)=0$ (Proposition~\ref{prop:partitions-of-entropy-zero}). Hence $h_\mu(T,\xi)=0$
+(Proposition~\ref{prop:rules-for-the-entropy-of-a-partition}(1)), and $h_\mu(T)=0$. If $\mathcal{A}$ were countably generated, then
+$h_\mu(T)$ would be $\log2$ by Theorem~\ref{thm:entropy-of-mixtures}(2).
+\end{proof}
+
 By the ergodic decomposition the entropy of every invariant probability measure on a standard Borel space can be computed from the entropies
 of ergodic measures.
 
@@ -278,9 +336,10 @@ $\kappa\bullet\mu=\mu$. The $\sigma$-algebra of $X$ is countably generated (Prop
 is Theorem~\ref{thm:entropy-of-mixtures}(2).
 \end{proof}
 
-By Theorem~\ref{thm:entropy-of-mixtures}(1) the same formula holds for $h_\mu(T,\xi)$ and every finite partition $\xi$. If $h_\mu(T)>c$ for
-a number $c$, then $h_{\mu_x}(T)>c$ for the points $x$ of a set of positive measure. So for a measurable map of a standard Borel space the
-supremum of the entropies over all invariant probability measures is equal to the supremum over the ergodic ones.
+By Theorem~\ref{thm:entropy-of-mixtures}(1) and the remark after its proof the same formula holds for $h_\mu(T,\xi)$ and every countable
+partition $\xi$ with $H_\mu(\xi)<\infty$. If $h_\mu(T)>c$ for a number $c$, then $h_{\mu_x}(T)>c$ for the points $x$ of a set of positive
+measure. So for a measurable map of a standard Borel space the supremum of the entropies over all invariant probability measures is equal to
+the supremum over the ergodic ones.
 
 \begin{example}[Random multiplication]\label{ex:mixture-of-multiplications}
 \uses{def:kolmogorov-sinai-entropy, def:circle-group}
@@ -319,19 +378,20 @@ components if a measurable partition decomposes the automorphism into components
 
 For the shift on the two-sided sequences over a finite alphabet the same question came from information theory. Jacobs reports that Breiman
 showed in 1960 \cite{Breiman1960} that the mean entropy is a linear and upper semicontinuous function of the invariant probability measure,
-and that Parthasarathy \cite{Parthasarathy1961} proved independently that it is the mean value of the entropies of ergodic measures
-\cite[p.~35]{Jacobs1962}. We have not seen these two papers. In the form of Jacobs, published in 1962, the mean entropy of an invariant
-probability measure $p$ is the integral over the sequences $\omega$, with respect to $p$, of the entropies of ergodic measures $m_\omega$,
-which are given by the averages along the orbit of $\omega$ \cite[Satz~1, p.~40]{Jacobs1962}. The proof uses the linearity and the upper
-semicontinuity, and it computes the integral with finite partitions of the space on which the integrand is nearly constant
-\cite[Lemma, p.~38]{Jacobs1962}. Such partitions also occur in the proof of Theorem~\ref{thm:entropy-of-mixtures}.
+and that a paper of Parthasarathy \cite{Parthasarathy1961} proves that it is the mean value of the entropies of ergodic measures, also with
+the theory of Kryloff and Bogoliouboff, but with ideas that differ in the details from Jacobs' own \cite[p.~35]{Jacobs1962}. We have not
+seen these two papers. In the form of Jacobs, published in 1962, the mean entropy of an invariant probability measure $p$ is the integral
+over the sequences $\omega$, with respect to $p$, of the entropies of ergodic measures $m_\omega$, which are given by the averages along the
+orbit of $\omega$ \cite[Satz~1, p.~40]{Jacobs1962}. The proof uses the linearity and the upper semicontinuity, and it computes the integral
+with finite partitions of the space on which the integrand is nearly constant \cite[Lemma, p.~38]{Jacobs1962}. Such partitions also occur in
+the proof of Theorem~\ref{thm:entropy-of-mixtures}.
 
 The book of Walters proves the formula for products on arbitrary probability spaces \cite[Theorem~4.23, pp.~99--100]{Walters1982}. For a
 continuous map of a compact metrisable space and its invariant Borel probability measures it shows that the entropy is affine
 \cite[Theorem~8.1, p.~183]{Walters1982} and that it is the integral of the entropies over the ergodic decomposition, both for a finite
 partition and for the map; the second statement is called Jacobs' theorem there and is derived from the case of a shift
 \cite[Theorem~8.4, pp.~186--187]{Walters1982}. In Theorem~\ref{thm:entropy-of-mixtures} neither a topology nor a standard Borel space is
-needed.
+needed, but in (2) a condition on the $\sigma$-algebra is necessary (Example~\ref{ex:entropy-of-a-mixture-without-countable-generation}).
 
 The estimate of Theorem~\ref{thm:entropy-of-orbit-averages} is a step in proofs of the variational principle. It is contained, for the
 measures that occur there, in the proof for continuous maps of compact metric spaces that Walters gives and credits to Misiurewicz
@@ -345,5 +405,4 @@ The formalisation links on this page point to Tau Ceti (by the Tau Ceti contribu
 products, \nolinkurl{Mixture.lean} the affinity, \nolinkurl{FiniteBlock.lean} the estimate for orbit averages,
 \nolinkurl{KernelMixture.lean} Jacobs' formula, and \nolinkurl{Decomposition.lean} the formula for the ergodic components. That almost every
 component is ergodic is in \nolinkurl{TauCeti/Probability/Ergodic/Decomposition.lean}. Jacobs' formula is formalised for standard Borel
-spaces, and its proof there uses the joint law of the parameter and the point. Example~\ref{ex:mixture-of-multiplications} is not in these
-files.
+spaces, and its proof there uses the joint law of the parameter and the point. The two examples of this page are not in these files.

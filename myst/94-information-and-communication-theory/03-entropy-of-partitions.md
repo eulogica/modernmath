@@ -174,9 +174,9 @@ $$
 $$
 :::
 
-Since $\varphi$ is strictly concave, equality holds in Jensen's inequality only if all $p_k$ are equal. So $H_\mu(\xi)=\log N$ if and only
-if each of the $N$ given atoms has the measure $\frac1N$. A partition into infinitely many sets of positive measure can have finite or
-infinite entropy.
+Since $\varphi$ is strictly concave, equality holds in Jensen's inequality only if all $p_k$ are equal ({prf:ref}`thm-jensen`(2)). So
+$H_\mu(\xi)=\log N$ if and only if each of the $N$ given atoms has the measure $\frac1N$. A partition into infinitely many sets of positive
+measure can have finite or infinite entropy.
 
 :::{prf:example} Finite and infinite entropy
 :label: ex-entropies-of-partitions
@@ -189,9 +189,11 @@ infinite entropy.
 :::
 
 :::{prf:proof}
-(1) This is {prf:ref}`thm-largest-entropy-of-a-partition` for $N=2$, with the case of equality. (2) We have $\sum_{n\geq1}n2^{-n}=2$. (3) We
-have $-\log\mu(A_n)=\log n+2\log\log n+\log c\geq\log n$ for all large $n$, and so $\varphi(\mu(A_n))\geq\frac1{cn\log n}$ for these $n$.
-The series $\sum_n\frac1{n\log n}$ diverges, and $\sum_n\frac1{n(\log n)^2}$ converges, by comparison with the integrals of these functions.
+(1) The value for $p=\frac12$ is $2\varphi(\frac12)=\log2$, and no other value is larger ({prf:ref}`thm-largest-entropy-of-a-partition` for
+$N=2$). By the case of equality in Jensen's inequality for the strictly concave function $\varphi$ ({prf:ref}`thm-jensen`(2)) the value
+$\log2$ occurs only if $p=1-p$. (2) We have $\sum_{n\geq1}n2^{-n}=2$. (3) We have $-\log\mu(A_n)=\log n+2\log\log n+\log c\geq\log n$ for
+all large $n$, and so $\varphi(\mu(A_n))\geq\frac1{cn\log n}$ for these $n$. The series $\sum_n\frac1{n\log n}$ diverges, and
+$\sum_n\frac1{n(\log n)^2}$ converges, by comparison with the integrals of these functions.
 :::
 
 All three kinds of partitions exist on the interval $[0,1]$ with Lebesgue measure, where the atoms can be taken to be intervals.
@@ -289,17 +291,21 @@ $$
 H_\mu(\xi\mid\mathcal{H})\leq H_\mu(\xi\mid\mathcal{G})\leq H_\mu(\xi) ,
 $$
 
-and $H_\mu(\xi\mid\{\varnothing,X\})=H_\mu(\xi)$.
+and $H_\mu(\xi\mid\{\varnothing,X\})=H_\mu(\xi)$. The same inequalities hold for each set separately: for every $A\in\mathcal{A}$ we have
+
+$$
+\int\varphi\big(\mu(A\mid\mathcal{H})\big)\,d\mu\leq\int\varphi\big(\mu(A\mid\mathcal{G})\big)\,d\mu\leq\varphi(\mu(A)) .
+$$
 :::
 
 :::{prf:proof}
-Let $A$ be an atom of $\xi$, and let $f=\mu(A\mid\mathcal{H})$. Then $\mu(A\mid\mathcal{G})=\mathbb{E}(f\mid\mathcal{G})$ by the tower
-property ({prf:ref}`prop-rules-for-conditional-expectations`(4)). The function $-\varphi$ is convex and continuous on $[0,1]$. By the
-conditional Jensen inequality ({prf:ref}`thm-conditional-jensen`(2)) we have
-$\mathbb{E}(\varphi\circ f\mid\mathcal{G})\leq\varphi(\mathbb{E}(f\mid\mathcal{G}))$ almost everywhere, and the integral over $X$ gives
-$\int\varphi(\mu(A\mid\mathcal{H}))\,d\mu\leq\int\varphi(\mu(A\mid\mathcal{G}))\,d\mu$. The sum over all atoms is the first inequality. For
-the $\sigma$-algebra $\{\varnothing,X\}$ the conditional probability of $A$ is the constant $\mu(A)$, which gives the last equation, and
-then the second inequality is a case of the first one.
+Let $A\in\mathcal{A}$, and let $f=\mu(A\mid\mathcal{H})$. Then $\mu(A\mid\mathcal{G})=\mathbb{E}(f\mid\mathcal{G})$ by the tower property
+({prf:ref}`prop-rules-for-conditional-expectations`(4)). The function $-\varphi$ is convex and continuous on $[0,1]$. By the conditional
+Jensen inequality ({prf:ref}`thm-conditional-jensen`(2)) we have
+$\mathbb{E}(\varphi\circ f\mid\mathcal{G})\leq\varphi(\mathbb{E}(f\mid\mathcal{G}))$ almost everywhere, and the integral over $X$ gives the
+first inequality for the set $A$. The conditional probability of $A$ given the $\sigma$-algebra $\{\varnothing,X\}$ is the constant
+$\mu(A)$. So the second inequality for $A$ is the first one for the $\sigma$-algebras $\{\varnothing,X\}\subseteq\mathcal{G}$. The sums over
+all atoms of $\xi$ are the inequalities and the equation for $\xi$.
 :::
 
 (sec-ep-chain-rule)=
@@ -350,8 +356,9 @@ In particular $H_\mu(\xi\vee\eta)=H_\mu(\xi)+H_\mu(\eta\mid\xi)$.
 
 :::{prf:proof}
 Let $\xi=(A_i)_{i\in I}$ and $\eta=(B_j)_{j\in J}$, let $p_i=\mu(A_i\mid\mathcal{G})$ and $r_{ij}=\mu(A_i\cap B_j\mid\mathcal{G})$, and let
-$q_{ij}=r_{ij}/p_i$ where $p_i>0$ and $q_{ij}=0$ where $p_i=0$. As in the proof of
-{prf:ref}`lem-conditional-probabilities-given-a-refined-sigma-algebra` we have $r_{ij}=p_iq_{ij}$ almost everywhere. By this lemma, and by
+$q_{ij}=r_{ij}/p_i$ where $p_i>0$ and $q_{ij}=0$ where $p_i=0$. We have $0\leq r_{ij}\leq p_i$ almost everywhere
+({prf:ref}`prop-rules-for-conditional-expectations`(2)), and hence $r_{ij}=p_iq_{ij}$ almost everywhere, for all of the countably many pairs
+$(i,j)$. By {prf:ref}`lem-conditional-probabilities-given-a-refined-sigma-algebra`, and by
 {prf:ref}`thm-conditional-expectation-nonnegative`(2) for the functions $\sum_j\varphi(q_{ij})$, which are measurable for $\mathcal{G}$,
 
 $$
@@ -421,17 +428,17 @@ Conversely, if $H_\mu(\xi)<\infty$ and $H_\mu(\xi\mid\mathcal{G})=H_\mu(\xi)$, t
 Let $\xi=(A_i)_{i\in I}$, $m_i=\mu(A_i)$, and $p_i=\mu(A_i\mid\mathcal{G})$. If $\xi$ is independent of $\mathcal{G}$, then $p_i=m_i$ almost
 everywhere ({prf:ref}`prop-conditional-expectation-independence`), and the claim follows from the definitions.
 
-Let $H_\mu(\xi)<\infty$ and $\sum_i\int\varphi(p_i)\,d\mu=\sum_i\varphi(m_i)$. By the proof of {prf:ref}`thm-conditional-entropy-decreases`
-we have $\int\varphi(p_i)\,d\mu\leq\varphi(m_i)$ for every $i$. Since the sums are finite, equality holds for every $i$. Let $m_i>0$. By
-{prf:ref}`lem-entropy-function`(4) the function
+Let $H_\mu(\xi)<\infty$ and $\sum_i\int\varphi(p_i)\,d\mu=\sum_i\varphi(m_i)$. By {prf:ref}`thm-conditional-entropy-decreases` for the set
+$A_i$ we have $\int\varphi(p_i)\,d\mu\leq\varphi(m_i)$ for every $i$. Since the sums are finite, equality holds for every $i$. Let $m_i>0$.
+By {prf:ref}`lem-entropy-function`(4) the function
 
 $$
 g=\varphi(m_i)-(1+\log m_i)(p_i-m_i)-\varphi(p_i)
 $$
 
 is nonnegative, and it is $0$ only where $p_i=m_i$. Its integral is $\varphi(m_i)-\int\varphi(p_i)\,d\mu=0$, because $\int p_i\,d\mu=m_i$.
-So $p_i=m_i$ almost everywhere. This is also true if $m_i=0$. Hence $\mu(A_i\cap G)=\int_Gp_i\,d\mu=\mu(A_i)\mu(G)$ for every
-$G\in\mathcal{G}$.
+So $g=0$ and $p_i=m_i$ almost everywhere ({prf:ref}`prop-markov-inequality`(2)). This is also true if $m_i=0$, because then $p_i\geq0$ has
+the integral $0$. Hence $\mu(A_i\cap G)=\int_Gp_i\,d\mu=\mu(A_i)\mu(G)$ for every $G\in\mathcal{G}$.
 :::
 
 The condition $H_\mu(\xi)<\infty$ cannot be omitted in the second statement. Let $\xi$ have infinite entropy, let $\eta$ be a finite
@@ -498,14 +505,15 @@ The sequence does not increase by {prf:ref}`thm-conditional-entropy-decreases`. 
 $a_{n,i}=\int\varphi(\mu(A_i\mid\mathcal{G}_n))\,d\mu$ for $1\leq n\leq\infty$. By Lévy's theorem
 ({prf:ref}`thm-levy-convergence-theorem`(1)) the functions $\mu(A_i\mid\mathcal{G}_n)$ converge to $\mu(A_i\mid\mathcal{G}_\infty)$ almost
 everywhere. Since $\varphi$ is continuous and $0\leq\varphi\leq\frac1e$ on $[0,1]$, the dominated convergence theorem gives
-$a_{n,i}\to a_{\infty,i}$ for every $i$. By the proof of {prf:ref}`thm-conditional-entropy-decreases` we have
+$a_{n,i}\to a_{\infty,i}$ for every $i$. By {prf:ref}`thm-conditional-entropy-decreases` for the set $A_i$ we have
 $a_{n,i}\leq\varphi(\mu(A_i))$, and the sum of these bounds is $H_\mu(\xi)<\infty$. So the dominated convergence theorem for the counting
 measure on $I$ gives $\sum_ia_{n,i}\to\sum_ia_{\infty,i}$.
 :::
 
-It is enough that $H_\mu(\xi\mid\mathcal{G}_m)<\infty$ for some $m$, since $a_{n,i}\leq a_{m,i}$ for $n\geq m$. Without any such condition
-the theorem fails. Let $\xi=(A_i)_{i\in\mathbb{N}}$ have infinite entropy, and let $\mathcal{G}_n$ be generated by the sets $A_0,\dots,A_n$.
-The partition that belongs to $\mathcal{G}_n$ has finite entropy, and so $H_\mu(\xi\mid\mathcal{G}_n)=\infty$ for every $n$, as after
+It is enough that $H_\mu(\xi\mid\mathcal{G}_m)<\infty$ for some $m$: by the same theorem $a_{n,i}\leq a_{m,i}$ for $n\geq m$, and the
+numbers $a_{m,i}$ have the finite sum $H_\mu(\xi\mid\mathcal{G}_m)$. Without any such condition the theorem fails. Let
+$\xi=(A_i)_{i\in\mathbb{N}}$ have infinite entropy, and let $\mathcal{G}_n$ be generated by the sets $A_0,\dots,A_n$. The partition that
+belongs to $\mathcal{G}_n$ has finite entropy, and so $H_\mu(\xi\mid\mathcal{G}_n)=\infty$ for every $n$, as after
 {prf:ref}`thm-entropy-and-independence`. But $\mathcal{G}_\infty=\sigma(\xi)$ and $H_\mu(\xi\mid\mathcal{G}_\infty)=0$. For decreasing
 sequences no condition is needed.
 
@@ -769,15 +777,15 @@ conditions; only for the increasing sequences they suppose that one of the condi
 
 The book of Walters defines the conditional entropy given a $\sigma$-algebra by the formula of
 {prf:ref}`def-conditional-entropy-of-a-partition`, for finite partitions of an arbitrary probability space (Definition 4.8, p. 84 of
-{cite}`Walters1982`). It contains, for finite partitions, the case of equality in {prf:ref}`thm-largest-entropy-of-a-partition` (Corollary
-4.2.1, p. 80 of {cite}`Walters1982`), the rules for the conditional entropy given a finite algebra (Theorems 4.3 and 4.4, pp. 81–83 of
-{cite}`Walters1982`), the convergence along increasing and decreasing $\sigma$-algebras and the characterisations of the values $0$ and
-$H_\mu(\xi)$ (Theorems 4.7 and 4.8, pp. 85–86 of {cite}`Walters1982`), a lemma that says that the conditional entropies of two partitions
-with the same number of atoms are small if corresponding atoms are close to each other (Lemma 4.15, p. 94 of {cite}`Walters1982`), the
-approximation by partitions into sets of an algebra that generates the $\sigma$-algebra (Theorem 4.16, pp. 94–95 of {cite}`Walters1982`),
-and, for Borel probability measures on compact metric spaces, both inequalities of {prf:ref}`thm-entropy-of-a-mixture-of-two-measures`
-(proof of Theorem 8.1, p. 183 of {cite}`Walters1982`). This page treats countable partitions of arbitrary probability spaces and allows
-infinite entropies.
+{cite}`Walters1982`). It contains, for finite partitions, the bound of {prf:ref}`thm-largest-entropy-of-a-partition` with the case of
+equality (Corollary 4.2.1, p. 80 of {cite}`Walters1982`), the rules for the conditional entropy given a finite algebra (Theorems 4.3 and
+4.4, pp. 81–83 of {cite}`Walters1982`), the convergence along increasing and decreasing $\sigma$-algebras and the characterisations of the
+values $0$ and $H_\mu(\xi)$ (Theorems 4.7 and 4.8, pp. 85–86 of {cite}`Walters1982`), a lemma that says that the conditional entropies of
+two partitions with the same number of atoms are small if corresponding atoms are close to each other (Lemma 4.15, p. 94 of
+{cite}`Walters1982`), the approximation by partitions into sets of an algebra that generates the $\sigma$-algebra (Theorem 4.16, pp. 94–95
+of {cite}`Walters1982`), and, for Borel probability measures on compact metric spaces, both inequalities of
+{prf:ref}`thm-entropy-of-a-mixture-of-two-measures` (proof of Theorem 8.1, p. 183 of {cite}`Walters1982`). This page treats countable
+partitions of arbitrary probability spaces and allows infinite entropies.
 
 % formalisation-note
 

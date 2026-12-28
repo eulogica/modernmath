@@ -23,12 +23,12 @@ partition ({prf:ref}`prop-rules-for-the-entropy-of-a-partition`), the case in wh
 ({prf:ref}`prop-partitions-with-maximal-entropy-rate`), and its change with the partition ({prf:ref}`thm-entropy-and-conditional-entropy`
 and {prf:ref}`cor-continuity-of-the-entropy-of-a-partition`); the definition of the entropy of a map
 ({prf:ref}`def-kolmogorov-sinai-entropy`); the entropy of periodic maps ({prf:ref}`cor-measure-entropy-of-periodic-maps`); increasing
-sequences of $\sigma$-algebras and of partitions (Corollaries {prf:ref}`cor-entropy-along-increasing-sigma-algebras` and
+sequences of $\sigma$-algebras and of partitions ({prf:ref}`cor-entropy-along-increasing-sigma-algebras` and
 {prf:ref}`cor-entropy-along-increasing-partitions`), and one sequence of partitions that serves for all invariant measures
 ({prf:ref}`cor-one-sequence-of-partitions-for-all-measures`); a lower bound by the conditional entropy given the image of a point
 ({prf:ref}`thm-entropy-given-the-preimages`), what it means for maps of entropy $0$ ({prf:ref}`cor-zero-entropy-and-the-future`), and a
 lower bound for maps with uniformly distributed fibres ({prf:ref}`thm-entropy-and-uniform-fibres`); and the entropy of the maps
-$u\mapsto ku+a$ of the circle ({prf:ref}`ex-entropy-of-affine-circle-maps`).
+$u\mapsto ku+a$ of the circle, for the integers $k\neq0$ ({prf:ref}`ex-entropy-of-affine-circle-maps`).
 
 **Conventions.** The conventions are those of [](#sec-entropy-of-partitions) and
 [](#sec-factors-and-isomorphisms-of-measure-preserving-maps). In particular countable partitions are identified with measurable maps to a
@@ -184,8 +184,9 @@ $n\in\mathbb{N}$.
 
 :::{prf:proof}
 If the equations hold, then $h_\mu(T,\xi)=H_\mu(\xi)$ by definition. Conversely let $h_\mu(T,\xi)=H_\mu(\xi)$, and let $n\geq1$. By
-{prf:ref}`thm-entropy-of-a-partition-as-a-limit` we have $H_\mu(\xi)=h_\mu(T,\xi)\leq\frac1nH_\mu(\xi^T_n)\leq H_\mu(\xi)$. For $n=0$ both
-sides are $0$.
+definition $h_\mu(T,\xi)\leq\frac1nH_\mu(\xi^T_n)$. By {prf:ref}`cor-subadditivity-of-entropy` and
+{prf:ref}`prop-entropy-under-measure-preserving-maps` we have $H_\mu(\xi^T_n)\leq\sum_{k=0}^{n-1}H_\mu(T^{-k}\xi)=nH_\mu(\xi)$. So
+$H_\mu(\xi)\leq\frac1nH_\mu(\xi^T_n)\leq H_\mu(\xi)$. For $n=0$ both sides are $0$.
 :::
 
 By {prf:ref}`cor-entropy-of-independent-partitions` the equations hold for all $n$ if, for every $n\geq1$, the partitions $\xi^T_n$ and
@@ -251,7 +252,7 @@ Without the condition $H_\mu(\xi)<\infty$ the notion would be useless: we have $
 entropy, and such partitions exist on the interval $[0,1]$ with Lebesgue measure ({prf:ref}`ex-entropies-of-partitions`(3)). The identity
 map has the entropy $h_\mu(\mathrm{id})=0$, because $\inf_{n\geq1}\frac1nH_\mu(\xi)=0$ for the partitions $\xi$ of finite entropy. If
 $\mu(A)\in\{0,1\}$ for every $A\in\mathcal{A}$, for example if $\mu$ is a point mass, then every countable partition has the entropy $0$,
-and $h_\mu(T)=0$ for every map $T$ that preserves $\mu$.
+and $h_\mu(T)=0$ for every map $T$ that preserves $\mu$. The value $\infty$ also occurs; compare {prf:ref}`ex-mixture-of-multiplications`.
 
 :::{prf:theorem} Finite partitions suffice
 :label: thm-entropy-by-finite-partitions
@@ -304,11 +305,12 @@ Let $\pi_0$ be an isomorphism modulo null sets from $T$ to $S$. The extension of
 same is true of $\pi_0^{-1}$ in the other direction. So both inequalities follow from {prf:ref}`thm-measure-entropy-of-factors`(2).
 :::
 
-In particular the entropy does not change if $T$ is changed on a null set, or if it is restricted to a conull set $X_0$ with
-$T(X_0)\subseteq X_0$ ({prf:ref}`prop-restriction-to-a-conull-invariant-set`). Maps with different entropy are not isomorphic. Maps with the
-same entropy need not be isomorphic: all rotations of the circle have the entropy $0$ ({prf:ref}`ex-entropy-of-affine-circle-maps`), but two
-of them, by $\alpha$ and by $\beta\neq\pm\alpha$, are not isomorphic modulo null sets if $\alpha$ is the class of an irrational number
-({prf:ref}`ex-isomorphic-and-nonisomorphic-maps`(5)).
+In particular the entropy does not change if $T$ is replaced by a measurable map that is equal to $T$ almost everywhere
+({prf:ref}`prop-factor-maps-defined-almost-everywhere`(1) for the identity map of $X$), or if $T$ is restricted to a measurable conull set
+$X_0$ with $T(X_0)\subseteq X_0$ ({prf:ref}`prop-restriction-to-a-conull-invariant-set`). Maps with different entropy are not isomorphic.
+Maps with the same entropy need not be isomorphic: all rotations of the circle have the entropy $0$
+({prf:ref}`ex-entropy-of-affine-circle-maps`), but two of them, by $\alpha$ and by $\beta\neq\pm\alpha$, are not isomorphic modulo null sets
+if $\alpha$ is the class of an irrational number ({prf:ref}`ex-isomorphic-and-nonisomorphic-maps`(5)).
 
 One step of $T^k$ consists of $k$ steps of $T$, and so it brings $k$ times as much information.
 
@@ -431,7 +433,8 @@ and converge to $h_\mu(T)$.
 
 :::{prf:proof}
 Let the $\sigma$-algebra of $X$ be generated by the sets $A_1,A_2,\dots$, and let $\xi_n$ be the join of the partitions with the atoms $A_k$
-and $X\setminus A_k$ for $1\leq k\leq n$. The $\sigma$-algebras $\sigma(\xi_n)$ increase, and their union contains all sets $A_k$. So the
+and $X\setminus A_k$ for $1\leq k\leq n$. The $\sigma$-algebras $\sigma(\xi_n)$ increase, and their union contains all sets $A_k$. The
+entropies of the finite partitions $\xi_n$ are finite for every probability measure ({prf:ref}`thm-largest-entropy-of-a-partition`). So the
 claim is {prf:ref}`cor-entropy-along-increasing-partitions`.
 :::
 
@@ -493,7 +496,8 @@ $T^{-k}(A)=T^{-1}(T^{-(k-1)}(A))\in T^{-1}(\mathcal{A})$. So $\mathcal{G}\subset
 $H_\mu(\xi\mid T^{-1}(\mathcal{A}))\leq H_\mu(\xi\mid\mathcal{G})=h_\mu(T,\xi)$ by {prf:ref}`thm-conditional-entropy-decreases`.
 :::
 
-If the entropy is $0$, then nothing remains uncertain: the future determines the present, and the image of a point determines the point.
+If the entropy is $0$, then up to null sets nothing remains uncertain: the future determines the present, and the image of a point
+determines, for every measurable set, whether the point belongs to it.
 
 :::{prf:corollary} Entropy zero and the future
 :label: cor-zero-entropy-and-the-future
@@ -505,8 +509,9 @@ If the entropy is $0$, then nothing remains uncertain: the future determines the
 
 :::{prf:proof}
 (1) This is {prf:ref}`thm-conditional-entropy-zero` for the $\sigma$-algebra $\mathcal{G}$ of {prf:ref}`thm-entropy-and-the-future`. (2) Let
-$A\in\mathcal{A}$, and let $\xi$ be the partition with the atoms $A$ and $X\setminus A$. By {prf:ref}`thm-entropy-given-the-preimages` we
-have $H_\mu(\xi\mid T^{-1}(\mathcal{A}))=0$, and the claim follows from {prf:ref}`thm-conditional-entropy-zero`.
+$A\in\mathcal{A}$, and let $\xi$ be the partition with the atoms $A$ and $X\setminus A$. Its entropy is finite
+({prf:ref}`thm-largest-entropy-of-a-partition`). By {prf:ref}`thm-entropy-given-the-preimages` we have
+$H_\mu(\xi\mid T^{-1}(\mathcal{A}))=0$, and the claim follows from {prf:ref}`thm-conditional-entropy-zero`.
 :::
 
 If $X$ is a standard Borel space, then (2) says that $T$ is invertible modulo null sets: the map $T$ is a factor map from $T$ to itself, and
@@ -537,38 +542,40 @@ $$
 :::{prf:example} Affine maps of the circle
 :label: ex-entropy-of-affine-circle-maps
 
-Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, let $k\geq1$ be an integer, and let
-$a\in\mathbb{T}$. The map $T(u)=ku+a$ preserves $\lambda$, and $h_\lambda(T)=\log k$. In particular all rotations $u\mapsto u+a$ have the
-entropy $0$, and the doubling map $u\mapsto2u$ has the entropy $\log2$.
+Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, let $k\neq0$ be an integer, and let
+$a\in\mathbb{T}$. The map $T(u)=ku+a$ preserves $\lambda$, and $h_\lambda(T)=\log|k|$. In particular all rotations $u\mapsto u+a$ and all
+reflections $u\mapsto-u+a$ have the entropy $0$, and the doubling map $u\mapsto2u$ has the entropy $\log2$.
 :::
 
 :::{prf:proof}
 The map $T$ is the composite of the map $u\mapsto ku$, which preserves $\lambda$ by {prf:ref}`thm-toral-endomorphisms-and-haar-measure`, and
-of a translation.
+of a translation. Let $m=|k|$, and let $\pi\colon\mathbb{R}\to\mathbb{T}$ be the projection. The elements $w\in\mathbb{T}$ with $kw=0$, that
+is, with $mw=0$, are the $m$ points $\pi(\frac ik)$ with $0\leq i<m$ ({prf:ref}`prop-circle-torsion`(2)). So for every $x\in\mathbb{R}$ the
+equation $ku=\pi(x)$ has exactly $m$ solutions, the points $\pi(\frac xk)+\pi(\frac ik)$.
 
 *Upper bound.* For $r\geq1$ let $\xi_r$ be the partition of $\mathbb{T}$ into the images of the intervals $[i2^{-r},(i+1)2^{-r})$ with
 $0\leq i<2^r$, and let $E$ be the set of the $2^r$ endpoints. Every open subset of $\mathbb{T}$ is a union of atoms of the partitions
 $\xi_1\leq\xi_2\leq\cdots$, and so these partitions satisfy the condition of {prf:ref}`cor-entropy-along-increasing-partitions`. Let
-$n\geq1$, and let $F$ be the union of the sets $T^{-j}(E)$ with $0\leq j<n$. Since $T^{-j}(E)$ has $k^j2^r$ elements, $F$ has at most
-$n2^rk^n$ elements. The components of $\mathbb{T}\setminus F$ are arcs, and there are as many of them as elements of $F$. If $C$ is such an
-arc, then $T^j(C)$ is connected and does not meet $E$ for $0\leq j<n$, and so it is contained in an atom of $\xi_r$. So $C$ is contained in
-an atom of $(\xi_r)^T_n$. Since $\lambda(F)=0$, {prf:ref}`thm-largest-entropy-of-a-partition` gives
-$H_\lambda((\xi_r)^T_n)\leq\log n+r\log2+n\log k$. We divide by $n$ and let $n\to\infty$, and get $h_\lambda(T,\xi_r)\leq\log k$ for every
-$r$. Hence $h_\lambda(T)\leq\log k$.
+$n\geq1$, and let $F$ be the union of the sets $T^{-j}(E)$ with $0\leq j<n$. For every $j$ the map $T^j$ has the form $u\mapsto k^ju+a_j$
+with $a_j\in\mathbb{T}$. So $T^{-j}(E)$ has $m^j2^r$ elements, and $F$ has at most $n2^rm^n$ elements. The components of
+$\mathbb{T}\setminus F$ are arcs, and there are as many of them as elements of $F$. If $C$ is such an arc, then $T^j(C)$ is connected and
+does not meet $E$ for $0\leq j<n$, and so it is contained in an atom of $\xi_r$. So $C$ is contained in an atom of $(\xi_r)^T_n$. Since
+$\lambda(F)=0$, {prf:ref}`thm-largest-entropy-of-a-partition` gives $H_\lambda((\xi_r)^T_n)\leq\log n+r\log2+n\log m$. We divide by $n$ and
+let $n\to\infty$, and get $h_\lambda(T,\xi_r)\leq\log m$ for every $r$. Hence $h_\lambda(T)\leq\log m$.
 
-*Lower bound.* For $k=1$ there is nothing to prove. Let $\mu_u$ be the uniform distribution on the set of the $k$ points $u+\pi(\frac ik)$
-with $0\leq i<k$, where $\pi\colon\mathbb{R}\to\mathbb{T}$ is the projection. This set is $T^{-1}(T(u))$. We show that $u\mapsto\mu_u$ is a
-regular conditional probability of $\lambda$ given the $\sigma$-algebra of the sets $T^{-1}(B)$ with Borel sets $B$. Let $A$ be a Borel set
-and $f(u)=\mu_u(A)=\frac1k\sum_i1_A(u+\pi(\frac ik))$. For $v\in\mathbb{T}$ let $s(v)=\pi(\frac xk)$, where $x\in[0,1)$ represents $v-a$.
-The map $s$ is measurable, and $T(s(v))=v$. Since $f$ is constant on the sets $T^{-1}(v)$, we have $f=(f\circ s)\circ T$, and so $f$ is
-measurable for the $\sigma$-algebra in question. Because $\lambda$ and $T^{-1}(B)$ are invariant under the translations by the elements
+*Lower bound.* For $m=1$ there is nothing to prove. Let $\mu_u$ be the uniform distribution on the set $T^{-1}(T(u))$ of the $m$ points
+$u+\pi(\frac ik)$ with $0\leq i<m$. We show that $u\mapsto\mu_u$ is a regular conditional probability of $\lambda$ given the
+$\sigma$-algebra of the sets $T^{-1}(B)$ with Borel sets $B$. Let $A$ be a Borel set and
+$f(u)=\mu_u(A)=\frac1m\sum_{i=0}^{m-1}1_A(u+\pi(\frac ik))$. For $v\in\mathbb{T}$ let $s(v)=\pi(\frac xk)$, where $x\in[0,1)$ represents
+$v-a$. The map $s$ is measurable, and $T(s(v))=v$. Since $f$ is constant on the sets $T^{-1}(v)$, we have $f=(f\circ s)\circ T$, and so $f$
+is measurable for the $\sigma$-algebra in question. Because $\lambda$ and $T^{-1}(B)$ are invariant under the translations by the elements
 $\pi(\frac ik)$,
 
 $$
-\int_{T^{-1}(B)}f\,d\lambda=\frac1k\sum_{i=0}^{k-1}\lambda\big((A-\pi(\tfrac ik))\cap T^{-1}(B)\big)=\lambda(A\cap T^{-1}(B)) .
+\int_{T^{-1}(B)}f\,d\lambda=\frac1m\sum_{i=0}^{m-1}\lambda\big((A-\pi(\tfrac ik))\cap T^{-1}(B)\big)=\lambda(A\cap T^{-1}(B)) .
 $$
 
-So $f$ is the conditional probability of $A$, and {prf:ref}`thm-entropy-and-uniform-fibres` gives $h_\lambda(T)\geq\log k$.
+So $f$ is the conditional probability of $A$, and {prf:ref}`thm-entropy-and-uniform-fibres` gives $h_\lambda(T)\geq\log m$.
 :::
 
 The topological entropy of the doubling map is $\log2$ as well ({prf:ref}`thm-entropy-of-the-doubling-map`).
@@ -590,13 +597,17 @@ trials with the probabilities $p_i$ it is $-\sum p_i\log p_i$ (§ 3, pp. 863–
 of the independence from the choice of the $\sigma$-algebra was not complete, and found an example in which the number depends on the
 choice. Kolmogorov published this example in 1959. The same note proves that two $\sigma$-algebras whose images generate all measurable sets
 give the same limit of the mean entropies if both limits are finite, so that the number remains an invariant for the shifts (pp. 754–755 of
-{cite}`Kolmogorov1959`).
+{cite}`Kolmogorov1959`). In a remark to this note Kolmogorov adds that the idea of using the notions of information theory for invariants of
+automorphisms and flows is also contained, without definite results, in a diploma thesis of D. Z. Arov, which was defended at the University
+of Odessa in the spring of 1957 (p. 755, remark 2 of {cite}`Kolmogorov1959`). We have not seen this thesis.
 
 In the same issue of the journal Sinai defined the entropy for all automorphisms of Lebesgue spaces, as the supremum over the finite
-partitions of the limits in {prf:ref}`thm-entropy-of-a-partition-as-a-limit` (p. 768 of {cite}`Sinai1959`). By the theorems of this note a
-finite partition gives the entropy of the automorphism if its images generate the $\sigma$-algebra (Theorem 1 with its corollary, pp.
-768–769 of {cite}`Sinai1959`), and the entropy of the power $T^k$ is $|k|$ times the entropy of $T$ for every integer $k$ (Theorem 3, p. 769
-of {cite}`Sinai1959`). The note also derives the formula for the entropy of the ergodic automorphisms of the two-dimensional torus (§ 3, pp.
+partitions of the limits in {prf:ref}`thm-entropy-of-a-partition-as-a-limit` (p. 768 of {cite}`Sinai1959`). For the existence of these
+limits Sinai and, in the same year, Rokhlin refer to an article of Khinchin of 1956 on information theory {cite:p}`Khinchin1956` (p. 768 of
+{cite}`Sinai1959`) (Section 3, p. 981 of {cite}`Rokhlin1959`), which we have not seen. By the theorems of Sinai's note a finite partition
+gives the entropy of the automorphism if its images generate the $\sigma$-algebra (Theorem 1 with its corollary, pp. 768–769 of
+{cite}`Sinai1959`), and the entropy of the power $T^k$ is $|k|$ times the entropy of $T$ for every integer $k$ (Theorem 3, p. 769 of
+{cite}`Sinai1959`). The note also derives the formula for the entropy of the ergodic automorphisms of the two-dimensional torus (§ 3, pp.
 769–771 of {cite}`Sinai1959`).
 
 Also in 1959, Rokhlin replaced the finite partitions by the countable partitions of finite entropy and remarked that the supremum is the
@@ -638,4 +649,4 @@ partitions of compact spaces, the limit along increasing partitions for finite p
 algebra for the union of an increasing sequence of $\sigma$-algebras. The file
 `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean` proves that the rotations of the circle have the entropy $0$. It does not
 use partitions but the inequality between the entropy for an invariant measure and the topological entropy. The entropy of the maps
-$u\mapsto ku+a$ with $k\geq2$ is not in these files.
+$u\mapsto ku+a$ with $|k|\geq2$ is not in these files.
