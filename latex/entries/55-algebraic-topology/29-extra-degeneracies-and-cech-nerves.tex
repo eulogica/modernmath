@@ -97,7 +97,7 @@ s_ih_j=s_0^js_{i-j}ed_0^j=s_0^jes_{i-j-1}d_0^j=s_0^jed_0^js_{i-1}=h_js_{i-1}.
 
 \begin{proposition}[Contraction of the augmented complex]\label{prop:extra-degeneracy-contraction}
 \uses{def:extra-degeneracy, def:alternating-face-map-complex, def:chain-homotopy, def:additive-category}
-\origin{\cite[Exercise~8.4.6]{Weibel1994}; \cite[Example~10.1.6.6]{Kerodon}}
+\origin{\cite[Section~8.4.6 and Exercise~8.4.6(1), for abelian categories]{Weibel1994}; \cite[Example~10.1.6.6, for simplicial abelian groups]{Kerodon}}
 Let $\varepsilon\colon X\to X_{-1}$ be an augmented simplicial object of a preadditive category with an extra degeneracy $(e_n)$. Consider the complex
 \[
 \cdots\to X_2\xrightarrow{\partial_2}X_1\xrightarrow{\partial_1}X_0\xrightarrow{\ \varepsilon\ }X_{-1}\to0,\qquad\partial_n=\sum_{i=0}^n(-1)^id_i,
@@ -116,7 +116,7 @@ So the morphisms $e_n$ are a contraction. These equations also say that $e_{-1}$
 
 \begin{proposition}[Nerves of categories with an initial object]\label{prop:extra-degeneracy-nerve}
 \uses{def:extra-degeneracy, def:nerve-category, def:initial-terminal, def:simplicial-set}
-\origin{\cite[Example~III.5.2]{GoerssJardine2009}; \cite[Example~2.5.5.14]{Kerodon}}
+\origin{\cite[Example~III.5.2, for the translation category of a group]{GoerssJardine2009}; \cite[Section~4.5 and Examples~4.2.2 and~4.5.6]{Riehl2014}}
 Let $\mathcal C$ be a small category with an initial object $c$. Then the nerve $N\mathcal C$ with the augmentation to a one-point set has the extra degeneracy with $e_{-1}=c$ that maps an $n$-simplex $x_0\to x_1\to\cdots\to x_n$ to the $(n+1)$-simplex
 \[
 c\to x_0\to x_1\to\cdots\to x_n .
@@ -145,7 +145,7 @@ In the category of sets, $\check C(f)_n$ is the set of the families $(x_0,\dots,
 
 \begin{proposition}[Universal property of the \v{C}ech nerve]\label{prop:cech-nerve-adjunction}
 \uses{def:cech-nerve, def:augmented-simplicial-object, def:adjunction}
-\origin{\cite[Corollary~10.1.5.8]{Kerodon}; \cite[Tag~018I]{StacksProject}}
+\origin{\cite[Proposition~6.1.2.11, for the \v{C}ech nerve as a right Kan extension]{Lurie2009}; \cite[Corollary~10.1.5.8]{Kerodon}; \cite[Tag~018I]{StacksProject}}
 Let $f\colon X\to S$ be a morphism as in Definition~\ref{def:cech-nerve}, and let $\varepsilon\colon Y\to Y_{-1}$ be an augmented simplicial object of $\mathcal C$. The rule $(g_n)_{n\geq-1}\mapsto(g_0,g_{-1})$ is a bijection from the set of the morphisms from $Y\to Y_{-1}$ to $\check C(f)\to S$ onto the set of the pairs of morphisms $g_0\colon Y_0\to X$ and $g_{-1}\colon Y_{-1}\to S$ with $fg_0=g_{-1}\varepsilon$.
 
 So if $\mathcal C$ has fibre products, then $f\mapsto(\check C(f)\to S)$ is a functor from the category of the morphisms of $\mathcal C$, with the commutative squares as morphisms, to the category of augmented simplicial objects of $\mathcal C$, and it is right adjoint to the functor $(Y\to Y_{-1})\mapsto(\varepsilon\colon Y_0\to Y_{-1})$.
@@ -189,6 +189,7 @@ are exact. Here $M[X_n]\to M[X_{n-1}]$ is $\sum_{i=0}^n(-1)^id_i$, where $d_i$ o
 
 \begin{proof}
 \uses{def:cech-nerve, prop:cech-nerve-section, thm:extra-degeneracy-homotopy, prop:extra-degeneracy-contraction}
+\source{\cite[Exercise~8.4.6(1), for the complex of an augmented simplicial object with an extra degeneracy]{Weibel1994}}
 A surjective map of sets has a section, so by Proposition~\ref{prop:cech-nerve-section} the \v{C}ech nerve of $f$ has an extra degeneracy. The rule $T\mapsto M[T]$ is a functor from sets to abelian groups, and $T\mapsto M^T$ is a functor from sets to the opposite category of the category of abelian groups. By Theorem~\ref{thm:extra-degeneracy-homotopy}(1) both functors preserve the extra degeneracy. By Proposition~\ref{prop:extra-degeneracy-contraction} both sequences are exact.
 \end{proof}
 
@@ -200,7 +201,7 @@ If $X$ is a group $G$, this is the standard resolution of Definition~\ref{def:st
 
 \history
 
-Goerss and Jardine define simplicial sets with an extra degeneracy and prove that such a set is homotopy equivalent to the discrete set of its components. Their example is the nerve of the category that belongs to the action of a group on itself \cite[Section~III.5]{GoerssJardine2009}. Weibel treats the augmented objects with an operator on the side of the last or of the first vertex, and attributes the exactness of their complexes to Gersten \cite[Section~8.4.6 and Exercise~8.4.6]{Weibel1994}. Riehl treats augmented simplicial objects with extra degeneracies in general categories \cite[Section~4.5]{Riehl2014}. The Stacks project proves that the \v{C}ech nerve of a morphism with a section is homotopy equivalent to a constant simplicial object \cite[Tag~019P]{StacksProject}, and describes the morphisms into a \v{C}ech nerve \cite[Tag~018I]{StacksProject}.
+Goerss and Jardine define simplicial sets with an extra degeneracy and prove that such a set is homotopy equivalent to the discrete set of its components. Their example is the nerve of the category that belongs to the action of a group on itself \cite[Section~III.5]{GoerssJardine2009}. Weibel treats the augmented objects with an operator on the side of the last or of the first vertex, and attributes the exactness of their complexes to Gersten \cite[Section~8.4.6 and Exercise~8.4.6]{Weibel1994}. Riehl treats augmented simplicial objects with extra degeneracies in general categories, with the example of the categories that have a terminal object \cite[Section~4.5]{Riehl2014}. The Stacks project proves that the \v{C}ech nerve of a morphism with a section is homotopy equivalent to a constant simplicial object \cite[Tag~019P]{StacksProject}, and describes the morphisms into a \v{C}ech nerve \cite[Tag~018I]{StacksProject}.
 
 Lurie uses \v{C}ech nerves of morphisms in $\infty$-categories \cite[Section~6.1.2]{Lurie2009}. In Kerodon an augmented simplicial object is called split if it has an extra degeneracy that also satisfies $s_0e_n=e_{n+1}e_n$, and the \v{C}ech nerve of a morphism is characterised by its universal property \cite[Sections~10.1.5 and~10.1.6]{Kerodon}.
 

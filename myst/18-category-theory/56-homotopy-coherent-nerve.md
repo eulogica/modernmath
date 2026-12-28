@@ -189,11 +189,14 @@ whose geometric realisations are topological categories that Leitch had consider
 $2$-simplex is a homotopy from $l$ to $g\circ f$ (Definition 1.1.5.1 and Example 1.1.5.8 of
 {cite}`Lurie2009`). In Kerodon the sets are ordered by reverse inclusion, so that a $2$-simplex is
 a homotopy from $g\circ f$ to $l$ (Notation 2.4.3.1, Remark 2.4.3.6, and Example 2.4.3.10 of
-{cite}`Kerodon`). The results of Kerodon that are cited on this page are translated into the first
-convention. Cordier and Porter showed in 1986 that the homotopy coherent nerve of a locally Kan
-simplicial category is a weak Kan complex, and they used this to simplify the proof of a theorem
-of Vogt on categories of homotopy coherent diagrams and to generalise it (Theorems 2.1 and 4.7 of
-{cite}`CordierPorter1986`).
+{cite}`Kerodon`). With this order Kerodon contains {prf:ref}`thm-coherent-nerve-extensions` and,
+for locally Kan simplicial categories, {prf:ref}`thm-coherent-nerve-homotopy-category`
+(Corollaries 2.4.5.10 and 2.4.6.13 and Proposition 2.4.6.9 of {cite}`Kerodon`). Cordier and Porter
+showed in 1986 that the homotopy coherent nerve of a locally Kan simplicial category is a weak Kan
+complex, and they used this to simplify the proof of a theorem of Vogt on categories of homotopy
+coherent diagrams and to generalise it (Theorems 2.1 and 4.7 of {cite}`CordierPorter1986`). Riehl
+gives a proof with a description of $\mathfrak C$ by necklaces (Section 16.4 of
+{cite}`Riehl2014`).
 
 Lurie shows that the functor $\mathfrak C$ extends to a functor from simplicial sets to simplicial
 categories that is left adjoint to $N_\Delta$, and that the two functors form a Quillen

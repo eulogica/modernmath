@@ -29,7 +29,7 @@ For $n=1$ and $i=0$ the condition says that there is a $2$-simplex $w$ with $d_2
 
 \begin{proposition}[Filling horns with pointed simplices]\label{prop:pointed-simplex-tuples}
 \uses{def:simplicial-homotopy-groups}
-\origin{\cite[Lemma~3.2.3.4]{Kerodon}}
+\origin{\cite[Theorem~III.3.13, for (2) in terms of homotopy classes, and proof of Theorem~I.7.2, for one case of (4)]{GoerssJardine2009}}
 Let $K$ be a Kan complex, $x$ a vertex of $K$, and $n\geq0$.
 \begin{enumerate}
 \item Let $a\in P_n(K,x)$ and $0\leq k\leq n$. The family with $a$ in the places $k$ and $k+1$ and with $x$ in all other places bounds.
@@ -69,7 +69,7 @@ and $m_{pq}=x$ in all other cases. The families $R_{i+3}$, $R_i$, $R_{i+2}$, and
 
 \begin{proposition}[Homotopic pointed simplices]\label{prop:homotopic-pointed-simplices}
 \uses{def:simplicial-homotopy-groups}
-\origin{\cite[Remark~3.2.2.21]{Kerodon}; \cite[Lemma/Definition~8.3.1, p.~263]{Weibel1994}}
+\origin{\cite[Lemma/Definition~8.3.1, p.~263, for the relation in (2) with $k=n$]{Weibel1994}; \cite[Theorem~III.3.13, for $n\geq1$, and Section~I.7 with Lemma~I.6.1, for $n=0$]{GoerssJardine2009}}
 Let $K$ be a Kan complex, $x$ a vertex of $K$, $n\geq0$, and $a,b\in P_n(K,x)$. For every $k$ with $0\leq k\leq n$ the following statements are equivalent.
 \begin{enumerate}
 \item $[a]=[b]$ in $\pi_n(K,x)$.
@@ -98,7 +98,7 @@ Conversely let $a\sim b$. We put $c_0=b$ and $c_j=a$ for $1\leq j\leq n+1$. For 
 
 \begin{theorem}[Group structure on the homotopy groups]\label{thm:simplicial-homotopy-group-structure}
 \uses{def:simplicial-homotopy-groups}
-\origin{\cite[Lemma~I.7.1, Theorem~I.7.2, and Corollary~I.7.7]{GoerssJardine2009}; \cite[Theorem~3.2.2.10 and Remark~3.2.2.15]{Kerodon}}
+\origin{\cite[Lemma~I.7.1, Theorem~I.7.2, Corollary~I.7.7, and Theorem~III.3.13]{GoerssJardine2009}}
 Let $K$ be a Kan complex, $x$ a vertex of $K$, and $n\geq1$.
 \begin{enumerate}
 \item The set $\pi_n(K,x)$ is a group with a product such that $[a][b]=[c]$ if and only if $c$ is an $(n-1)$-product of $a$ and $b$, for $a,b,c\in P_n(K,x)$. The identity element is $[x]$.
@@ -109,6 +109,7 @@ Let $K$ be a Kan complex, $x$ a vertex of $K$, and $n\geq1$.
 
 \begin{proof}
 \uses{def:simplicial-homotopy-groups, prop:pointed-simplex-tuples, prop:homotopic-pointed-simplices}
+\source{\cite[proof of Theorem~I.7.2, for the associativity]{GoerssJardine2009}; \cite[Lemma~3.2.3.7 and proof of Theorem~3.2.2.10, for (3)]{Kerodon}}
 Let $0\leq i<n$. We write $T_i(a,b,c)$ if $c$ is an $i$-product of $a$ and $b$. By Proposition~\ref{prop:homotopic-pointed-simplices} each of the statements $T_i(x,a,b)$ and $T_i(a,x,b)$ is equivalent to $[a]=[b]$. We refer to Proposition~\ref{prop:pointed-simplex-tuples}(4) by the sextuple $(a_{01},a_{12},a_{23},a_{02},a_{13},a_{03})$. Let $T_i(a,b,c)$ hold.
 \begin{itemize}
 \item If $[c]=[c']$, then $T_i(a,b,c')$, by the sextuple $(a,b,x,c,b,c')$. Conversely, if $T_i(a,b,c')$, then $[c]=[c']$ by the same sextuple.
@@ -157,7 +158,7 @@ We apply this for $i=0,1,\dots,n-1$ and choose $e$ as the member of the family i
 
 \begin{proposition}[Induced homomorphisms, products, and opposites]\label{prop:simplicial-homotopy-groups-functorial}
 \uses{def:simplicial-homotopy-groups, thm:simplicial-homotopy-group-structure, def:simplicial-homotopy, def:opposite-simplicial-set}
-\origin{\cite[Remarks~3.2.2.16 and~3.2.2.20]{Kerodon}}
+\origin{\cite[Sections~VI.3.1 and~VI.3.2, for (1) and (2)]{GabrielZisman1967}; \cite[Remark~3.8.13, for $n=1$ in (4)]{Cisinski2019}; \cite[Remarks~3.2.2.16 and~3.2.2.20, for (1) and (4)]{Kerodon}}
 Let $K$ and $L$ be Kan complexes, $x$ a vertex of $K$, and $n\geq1$.
 \begin{enumerate}
 \item A simplicial map $f\colon K\to L$ gives a homomorphism $f_*\colon\pi_n(K,x)\to\pi_n(L,f(x))$, $[a]\mapsto[f(a)]$. We have $\mathrm{id}_*=\mathrm{id}$ and $(gf)_*=g_*f_*$ for simplicial maps $g\colon L\to M$ of Kan complexes.
@@ -182,7 +183,7 @@ Let $K$ and $L$ be Kan complexes, $x$ a vertex of $K$, and $n\geq1$.
 
 \begin{theorem}[Change of the base point and homotopy equivalences]\label{thm:simplicial-homotopy-groups-base-point}
 \uses{def:simplicial-homotopy-groups, thm:simplicial-homotopy-group-structure, prop:simplicial-homotopy-groups-functorial, def:simplicial-fundamental-groupoid, def:simplicial-homotopy, def:simplicial-homotopy-equivalence}
-\origin{\cite[Proposition~I.8.1]{GoerssJardine2009}; \cite[Remark~3.2.2.17 and Example~3.2.2.18]{Kerodon}}
+\origin{\cite[Proposition~I.8.1, for (1) and (2)]{GoerssJardine2009}; \cite[Corollary~3.8.5, for (4)]{Cisinski2019}}
 Let $K$ be a Kan complex and $n\geq1$. Let $e$ be an edge of $K$ from $x$ to $y$, regarded as a simplicial map $e\colon\Delta[1]\to K$. A homotopy $h\colon\Delta[n]\times\Delta[1]\to K$ from $a\in P_n(K,x)$ to $b\in P_n(K,y)$ is a homotopy \emph{along $e$} if $h(u,t)=e(t)$ for all simplices $(u,t)$ of $\partial\Delta[n]\times\Delta[1]$.
 \begin{enumerate}
 \item There is a unique map $e_*\colon\pi_n(K,x)\to\pi_n(K,y)$ such that $e_*[a]=[b]$ if there is a homotopy from $a$ to $b$ along $e$. It is an isomorphism of groups.
@@ -213,12 +214,13 @@ Let $c$ be an $(n-1)$-product of $a$ and $b$ in $P_n(K,x)$ because of $w\in K_{n
 
 \begin{proposition}[Contractible Kan complexes and homotopy groups]\label{prop:contractible-homotopy-groups}
 \uses{def:simplicial-homotopy-equivalence, def:simplicial-homotopy-groups, def:simplicial-connected-components}
-\origin{\cite[Theorem~3.2.4.3]{Kerodon}}
+\origin{\cite[Corollary~4.5.15 and Exercise~7 of Section~4.5]{FritschPiccinini1990}; \cite[Proposition~3.4.7, for the sufficiency]{Hovey1999}; \cite[Theorem~I.7.10, for the map to a point]{GoerssJardine2009}; \cite[Proposition~3.8.11, with Proposition~2.4.26]{Cisinski2019}}
 A Kan complex $K$ is contractible if and only if it is connected and the groups $\pi_n(K,x)$ are trivial for all $n\geq1$ and all vertices $x$ of $K$.
 \end{proposition}
 
 \begin{proof}
 \uses{def:simplicial-homotopy-groups, def:simplicial-connected-components, prop:contractible-kan-complexes, prop:homotopic-pointed-simplices, prop:homotopy-function-complex, prop:natural-transformation-homotopy, prop:nerve-preorders, prop:simplicial-homotopy-composition, thm:simplicial-homotopy-extension, thm:boundary-horn-maps, def:simplicial-set}
+\source{\cite[proof of Proposition~3.4.7]{Hovey1999}; \cite[Lemma~3.2.4.13 and Theorem~3.2.4.3]{Kerodon}}
 Let $K$ be contractible. By Proposition~\ref{prop:contractible-kan-complexes} all simplicial maps $\partial\Delta[n]\to K$ with $n\geq0$ have extensions to $\Delta[n]$. For $n=0$ and $n=1$ this shows that $K$ is not empty and connected. For $n\geq1$ and $a\in P_n(K,x)$ the family $(a,x,\dots,x)$ is a simplicial map $\partial\Delta[n+1]\to K$ by Theorem~\ref{thm:boundary-horn-maps}. So it bounds, and $[a]=[x]$ by Proposition~\ref{prop:homotopic-pointed-simplices}.
 
 Conversely let $K$ be connected with trivial homotopy groups. By Proposition~\ref{prop:contractible-kan-complexes} we have to show that every simplicial map $v\colon\partial\Delta[n]\to K$ has an extension to $\Delta[n]$. For $n=0$ this holds because $K$ is not empty, and for $n=1$ by Proposition~\ref{prop:homotopy-function-complex}(2). Let $n\geq2$. The restriction of $v$ to $\Lambda_n[n]$ has an extension $\overline v\colon\Delta[n]\to K$. Let $x$ be the vertex $n$ of $\overline v$. By Propositions~\ref{prop:nerve-preorders} and~\ref{prop:natural-transformation-homotopy}(1) the identity of $\Delta[n]=N[n]$ is homotopic to the constant map with value $n$. So by Proposition~\ref{prop:simplicial-homotopy-composition}(2) the map $v|_{\Lambda_n[n]}$ is homotopic to the constant map with value $x$. By Theorem~\ref{thm:simplicial-homotopy-extension}(2) there is a homotopy from $v$ to a simplicial map $v'\colon\partial\Delta[n]\to K$ that is constant with value $x$ on $\Lambda_n[n]$. The value $a$ of $v'$ at the $n$-th facet is a pointed $(n-1)$-simplex at $x$, and $[a]=[x]$ because $\pi_{n-1}(K,x)$ is trivial. By Proposition~\ref{prop:homotopic-pointed-simplices} the family $(x,\dots,x,a)$ bounds, that is, $v'$ has an extension to $\Delta[n]$. So $v$ has an extension to $\Delta[n]$ by Theorem~\ref{thm:simplicial-homotopy-extension}(2).
@@ -228,7 +230,7 @@ Conversely let $K$ be connected with trivial homotopy groups. By Proposition~\re
 
 \begin{proposition}[First homotopy group and fundamental groupoid]\label{prop:simplicial-fundamental-group}
 \uses{def:simplicial-homotopy-groups, thm:simplicial-homotopy-group-structure, def:simplicial-fundamental-groupoid, def:groupoid}
-\origin{\cite[Example~3.2.2.12]{Kerodon}; \cite[Section~I.8]{GoerssJardine2009}}
+\origin{\cite[Sections~IV.5.2 and~IV.5.4]{GabrielZisman1967}; \cite[Section~I.8, p.~36]{GoerssJardine2009}}
 Let $K$ be a Kan complex and $x$ a vertex of $K$. The rule that sends the class of an edge $a\in P_1(K,x)$ to the morphism $[a]\colon x\to x$ of $\Pi K$ is a bijection of $\pi_1(K,x)$ onto the isotropy group of $\Pi K$ at $x$. If $a$, $b$, and $c$ are elements of $P_1(K,x)$, then $[a][b]=[c]$ in $\pi_1(K,x)$ if and only if $[b]\circ[a]=[c]$ in $\Pi K$. So $\pi_1(K,x)$ is the opposite group of the isotropy group, and $[a]\mapsto[a]^{-1}$ is an isomorphism between the two groups.
 \end{proposition}
 
@@ -239,7 +241,7 @@ By Theorem~\ref{thm:kan-fundamental-groupoid}(2) and Proposition~\ref{prop:homot
 
 \begin{theorem}[Homotopy groups of a topological space]\label{thm:singular-homotopy-groups}
 \uses{def:homotopy-groups, def:simplicial-homotopy-groups, thm:simplicial-homotopy-group-structure, def:simplicial-set}
-\origin{\cite[Example~3.2.2.7]{Kerodon}}
+\origin{\cite[Section~VII.2.5, for the sets]{GabrielZisman1967}; \cite[Exercise~6 of Section~4.5]{FritschPiccinini1990}; \cite[Proposition~I.11.1 and the text after it, for $T=|X|$]{GoerssJardine2009}}
 For all topological spaces $T$, points $y\in T$, and $n\geq1$ there is an isomorphism of groups
 \[
 \pi_n(\operatorname{Sing}T,y)\cong\pi_n(T,y).
@@ -284,7 +286,7 @@ Similarly $(t_0,\dots,t_{n-2},2t_{n-1},t_n-t_{n-1})=q_n(2s_1-1,s_2,\dots,s_n)$ i
 
 \history
 
-Gabriel and Zisman define the homotopy groups of a pointed simplicial set by the morphisms from iterated suspensions in a homotopy category, and give a second description by simplices with constant boundary \cite[Sections~VI.3.2--VI.3.4]{GabrielZisman1967}. Goerss and Jardine use homotopy classes of simplices with constant boundary. They construct the product by filling a horn, prove that it is commutative in dimensions at least two, and let the fundamental groupoid act on the homotopy groups \cite[Sections~I.7 and~I.8]{GoerssJardine2009}. Weibel starts from the homotopy relation that is given by a single simplex with two nonconstant faces \cite[Lemma/Definition~8.3.1, p.~263]{Weibel1994}.
+Gabriel and Zisman define the homotopy groups of a pointed simplicial set by the morphisms from iterated suspensions in a homotopy category, and give a second description by simplices with constant boundary \cite[Sections~VI.3.2--VI.3.4]{GabrielZisman1967}. Goerss and Jardine use homotopy classes of simplices with constant boundary. They construct the product by filling a horn, prove that it is commutative in dimensions at least two, and let the fundamental groupoid act on the homotopy groups \cite[Sections~I.7 and~I.8]{GoerssJardine2009}. Weibel starts from the homotopy relation that is given by a single simplex with two nonconstant faces \cite[Lemma/Definition~8.3.1, p.~263]{Weibel1994}. Cisinski defines the homotopy groups by iterated loop spaces \cite[Section~3.8]{Cisinski2019}. Hovey proves that a nonempty Kan complex with trivial homotopy groups is contractible \cite[Proposition~3.4.7]{Hovey1999}. In the book of Fritsch and Piccinini the comparison with the homotopy groups of topological spaces and the criterion for homotopy equivalences are exercises \cite[Section~4.5, Exercises~6 and~7]{FritschPiccinini1990}.
 
 Lurie characterises the group structure by the condition that decides when a family of simplices with constant boundary is the boundary of a simplex, and treats induced homomorphisms, the homotopy invariance, and the case of singular simplicial sets \cite[Sections~3.2.2 and~3.2.3]{Kerodon}. The criterion for contractible Kan complexes is in \cite[Section~3.2.4]{Kerodon}. In the books of Goerss and Jardine and of Lurie the first factor of a product stands in the place $n-1$ and the second in the place $n+1$. So for $n=1$ their groups are the opposite groups of the ones on this page, and they agree with the isotropy groups of the fundamental groupoid \cite[Sections~I.7 and~I.8]{GoerssJardine2009}, \cite[Example~3.2.2.12]{Kerodon}.
 

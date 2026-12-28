@@ -1964,11 +1964,12 @@ prop:generated-continuity:
     checked: 2026-12-28
 
 thm:generated-spaces-coreflective:
-  - decl: [GeneratedByTopCat, TopCat.toGeneratedByTopCat, GeneratedByTopCat.adj]
+  - decl: [GeneratedByTopCat, TopCat.toGeneratedByTopCat, GeneratedByTopCat.adj, DeltaGenerated, TopCat.toDeltaGenerated, DeltaGenerated.coreflectorAdjunction]
     match: partial
     note: >-
-      The category of the generated spaces, the functor in part (1), and the adjunction. That the subcategory is
-      coreflective and that it has limits and colimits are instances without a name.
+      The category of the generated spaces, the functor in part (1), and the adjunction. The last three declarations are the
+      case of the delta-generated spaces, where the test spaces are the spaces of the maps from a finite set to the real
+      numbers. That the subcategory is coreflective and that it has limits and colimits are instances without a name.
     checked: 2026-12-28
 
 thm:generated-spaces-localisation:

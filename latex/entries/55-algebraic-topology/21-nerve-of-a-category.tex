@@ -41,7 +41,7 @@ $(f_1,\dots,f_n)$ for this simplex if $n\geq1$. The vertices of $N\mathcal C$ ar
 
 \begin{proposition}[Faces and degeneracies of the nerve]\label{prop:nerve-faces-degeneracies}
 \uses{def:nerve-category, def:simplicial-object, def:degenerate-simplex, def:opposite-simplicial-set, def:opposite-category}
-\origin{\cite[Remarks~1.3.1.7--1.3.1.9 and Example~1.4.2.4]{Kerodon}}
+\origin{\cite[Section~1.1.2, p.~9, for (1)--(3)]{Lurie2009}; \cite[Example~1.5.5 and proof of Lemma~17.2.5, for (2) and~(4)]{Riehl2014}; \cite[Remark~1.4.8 and Proposition~1.5.8, for (3) and~(5)]{Cisinski2019}}
 Let $\mathcal C$ be a small category.
 \begin{enumerate}
 \item For a morphism $f\colon x\to y$ we have $d_1f=x$ and $d_0f=y$, and for an object $x$ we have $s_0x=1_x$.
@@ -67,7 +67,7 @@ the operators agree by Definition~\ref{def:opposite-simplicial-set}.
 
 \begin{proposition}[Nerves of preordered sets]\label{prop:nerve-preorders}
 \uses{def:nerve-category, def:simplicial-set, def:degenerate-simplex, def:hom-functors}
-\origin{\cite[Sections~II.5.2--II.5.5]{GabrielZisman1967}; \cite[Remark~1.3.1.10 and Example~1.3.1.11]{Kerodon}; \cite[Section~4, p.~108]{Grothendieck1961}}
+\origin{\cite[Sections~II.5.2--II.5.5, for (1), (3), and~(4)]{GabrielZisman1967}; \cite[Section~2, p.~106, for~(3), and Section~3, p.~107, for~(2)]{Segal1968}; \cite[Section~1.4.1, for~(1)]{Cisinski2019}}
 \begin{enumerate}
 \item Let $P$ be a preordered set. The $n$-simplices of $NP$ are the monotone maps $[n]\to P$. If $P$ is a partially ordered set, such a map $x$ is a nondegenerate simplex if and only if it is injective, and then
   $x(0)<x(1)<\dots<x(n)$.
@@ -109,7 +109,7 @@ claim follows from Proposition~\ref{prop:simplicial-union-colimit}(2). The simpl
 
 \begin{theorem}[Characterisation of nerves]\label{thm:nerve-segal-condition}
 \uses{def:nerve-category, def:simplicial-spine}
-\origin{\cite[Proposition~4.1]{Grothendieck1961}; \cite[Corollary~1.5.7.9]{Kerodon}; \cite[Proposition~1.4.11]{Cisinski2019}}
+\origin{\cite[Proposition~4.1]{Grothendieck1961}; \cite[Section~2, p.~106]{Segal1968}; \cite[Remark~1.4.8, Section~1.4.10, and Proposition~1.4.11]{Cisinski2019}}
 \begin{enumerate}
 \item The nerve of every small category satisfies the Segal condition.
 \item Let $X$ be a simplicial set that satisfies the Segal condition. There is a small category $\mathcal C$ with the set of objects $X_0$ and the set of morphisms $X_1$ such that $e\in X_1$ is a morphism from $d_1e$ to $d_0e$, the identity
@@ -224,7 +224,8 @@ Segal gave the nerve its name in 1968. The paper quotes the characterisation as 
 Gabriel and Zisman construct a left adjoint of the nerve and deduce that the nerve is fully faithful. They describe the nerve of an ordered set by its chains, and they note that a simplex of it is nondegenerate if and only if it is injective \cite[Corollary~II.4.3 and Sections~II.5.2--II.5.5]{GabrielZisman1967}.
 
 Cisinski states the characterisation by the spines of the standard simplices, as the Grothendieck--Segal condition, and describes the simplicial maps from an arbitrary simplicial set to a nerve \cite[Remark~1.4.8, Section~1.4.10, and Proposition~1.4.11]{Cisinski2019}.
-Lurie describes the faces and degeneracies of a nerve \cite[Remarks~1.3.1.7--1.3.1.11]{Kerodon}, proves that the nerve is fully faithful \cite[Proposition~1.3.3.1]{Kerodon}, and characterises nerves by spines \cite[Corollary~1.5.7.9]{Kerodon}.
+The faces and degeneracies of a nerve are written out in \cite[Section~1.1.2]{Lurie2009}, and Riehl notes that a simplex of a nerve is degenerate if and only if one of its morphisms is an identity \cite[proof of Lemma~17.2.5]{Riehl2014}.
+In a later text Lurie describes the faces and degeneracies again \cite[Remarks~1.3.1.7--1.3.1.11]{Kerodon}, proves that the nerve is fully faithful \cite[Proposition~1.3.3.1]{Kerodon}, and characterises nerves by spines \cite[Corollary~1.5.7.9]{Kerodon}.
 The same book treats coskeletal simplicial sets and gives nerves as examples \cite[Section~3.5.3]{Kerodon}.
 
 % formalisation-note
