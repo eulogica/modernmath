@@ -4,26 +4,29 @@
 A joining of two measure-preserving actions of a group on probability spaces is a measure on the product of the two spaces that has the two
 given measures as its images under the projections and is invariant under the action of the group on pairs of points. So it describes a way
 in which the two actions can take place together. For example, let the integers act on a circle by the powers of a rotation by an irrational
-multiple of the full angle. If the first point of a pair is chosen at random and the second one is obtained from it by a fixed rotation,
-then the distribution of the pair is a joining of the action with itself, and these are all the ergodic ones. The product of the two
-measures is always a joining, and in it the two actions are independent of each other. Two actions for which it is the only joining are
-called disjoint.
+multiple of the full angle. If the first point of a pair is chosen uniformly at random and the second one is obtained from it by a fixed
+rotation, then the distribution of the pair is a joining of the action with itself, and every ergodic joining of the action with itself
+arises in this way. The product of the two measures is always a joining, and in it the two actions are independent of each other. Two
+actions for which it is the only joining are called disjoint. Joinings serve to compare actions. A factor map from one action to another
+gives a joining that lives on the graph of the map, and disjoint actions of a group on standard Borel spaces have no common factor except
+the trivial one.
 
-This page contains, as its main results, the characterisation of the joinings that are given by the graph of a factor map
-({prf:ref}`thm-joinings-on-graphs`); the theorem that an action is ergodic if and only if it is disjoint from all trivial actions
-({prf:ref}`thm-ergodicity-and-disjointness-from-trivial-actions`); the theorem that disjoint actions of a group on standard Borel spaces
-have disjoint factors and no common factor except the trivial one ({prf:ref}`thm-factors-of-disjoint-actions`); the compactness of the set
-of the joinings, for continuous actions on compact metrizable spaces in the weak topology ({prf:ref}`thm-joinings-of-continuous-actions`)
-and for all actions on standard Borel spaces ({prf:ref}`thm-space-of-joinings`); the theorem that, for ergodic actions, the ergodic joinings
-are the extreme points of this set, and that there are ergodic joinings ({prf:ref}`thm-ergodic-joinings`); and the theorem that, for
-countable semigroups, the ergodic components of a joining of ergodic actions are joinings as well
-({prf:ref}`thm-ergodic-components-of-joinings`).
+This page contains, as its main results, the characterisation of the joinings that are given by the graph of a factor map to an action on a
+standard Borel space ({prf:ref}`thm-joinings-on-graphs`); the theorem that a measure-preserving action on a probability space is ergodic if
+and only if it is disjoint from all trivial actions ({prf:ref}`thm-ergodicity-and-disjointness-from-trivial-actions`); the theorem that
+disjoint actions of a group on standard Borel spaces have disjoint factors and no common factor except the trivial one
+({prf:ref}`thm-factors-of-disjoint-actions`); the compactness of the set of joinings, for continuous actions on compact metrizable spaces in
+the weak topology ({prf:ref}`thm-joinings-of-continuous-actions`) and for all measure-preserving actions on standard Borel spaces with
+probability measures ({prf:ref}`thm-space-of-joinings`); the theorem that, for ergodic actions on probability spaces, the ergodic joinings
+are the extreme points of this set, and that there are ergodic joinings if the spaces are standard Borel spaces
+({prf:ref}`thm-ergodic-joinings`); and the theorem that, for ergodic actions of countable semigroups on such spaces, the ergodic components
+of a joining are joinings as well ({prf:ref}`thm-ergodic-components-of-joinings`).
 
 It also contains the definition of joinings ({prf:ref}`def-joining`) and their rules ({prf:ref}`prop-rules-for-joinings`); the joinings that
 come from a common extension ({prf:ref}`prop-joinings-and-common-extensions`), among them the graph joinings ({prf:ref}`cor-graph-joinings`)
-and the relatively independent joinings ({prf:ref}`cor-relatively-independent-joinings`); the definition of disjoint actions
-({prf:ref}`def-disjoint-actions`); a lemma on the convergence of measures with given marginals ({prf:ref}`lem-convergence-of-couplings`);
-and examples ({prf:ref}`ex-joinings`).
+and the relatively independent joinings of actions of groups ({prf:ref}`cor-relatively-independent-joinings`); the definition of disjoint
+actions ({prf:ref}`def-disjoint-actions`); lemmas on measures that live on the graph of a map ({prf:ref}`lem-measures-on-graphs`) and on the
+convergence of measures with given marginals ({prf:ref}`lem-convergence-of-couplings`); and examples ({prf:ref}`ex-joinings`).
 
 **Conventions.** Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, and ergodic actions are as on
 [](#sec-ergodic-group-actions), and factor maps of actions are as in {prf:ref}`def-factor-map-of-actions`. If a semigroup $S$ acts on $X$
@@ -46,13 +49,19 @@ actions is a measure $\omega$ on $X\times Y$ with the following properties:
 1. it is invariant under the action $s(x,y)=(sx,sy)$ of $S$ on $X\times Y$.
 
 The joining is *ergodic* if $\omega$ is ergodic for this action. If the two actions are the same, it is called a *self-joining*. The set of
-the joinings of the two actions is denoted by $\mathcal{J}_S(\mu,\nu)$.
+joinings of the two actions is denoted by $\mathcal{J}_S(\mu,\nu)$.
 :::
 
 A measure with the property (1) is also called a coupling of $\mu$ and $\nu$. If there is a joining, then the actions preserve $\mu$ and
-$\nu$, since these are images of an invariant measure, and $\mu(X)=\omega(X\times Y)=\nu(Y)$. Let $T\colon X\to X$ and $R\colon Y\to Y$ be
-measurable maps. The joinings of the actions of $\mathbb{N}$ by the iterates of $T$ and of $R$ are the measures with the marginals $\mu$ and
-$\nu$ that are invariant under the map $(x,y)\mapsto(T(x),R(y))$. They are called the joinings of $T$ and $R$.
+$\nu$, since these are images of an invariant measure, and $\mu(X)=\omega(X\times Y)=\nu(Y)$.
+
+For example, let $X$ and $Y$ be finite sets with finite measures, all of whose subsets are measurable, and let $S$ be a group. A joining is
+then a matrix of numbers $\omega(\{(x,y)\})\geq0$ with the row sums $\mu(\{x\})$ and the column sums $\nu(\{y\})$ that is constant on the
+orbits of $S$ in $X\times Y$. The self-joinings of the exchange of two points are computed in {prf:ref}`ex-joinings`(1).
+
+Let $T\colon X\to X$ and $R\colon Y\to Y$ be measurable maps. The joinings of the actions of $\mathbb{N}$ by the iterates of $T$ and of $R$
+are the measures with the marginals $\mu$ and $\nu$ that are invariant under the map $(x,y)\mapsto(T(x),R(y))$. They are called the joinings
+of $T$ and $R$.
 
 :::{prf:proposition} Rules for joinings
 :label: prop-rules-for-joinings
@@ -84,7 +93,8 @@ are $\mu$ and $\nu$, and for $s\in S$ the image of $\mu\otimes\nu$ under $(x,y)\
 $\nu$, that is, $\mu\otimes\nu$.
 :::
 
-By (4) the set $\mathcal{J}_S(\mu,\nu)$ is convex. Joinings describe the ways in which two actions can be factors of the same action.
+By (4) the set $\mathcal{J}_S(\mu,\nu)$ is convex. By (1) both actions are factors of the action on $X\times Y$ with a joining as its
+measure. Conversely, if two actions are factors of the same action, then the distribution of the pair of the two image points is a joining.
 
 :::{prf:proposition} Joinings and common extensions
 :label: prop-joinings-and-common-extensions
@@ -101,8 +111,8 @@ The marginals of $\omega$ are $\varphi_{*}\vartheta=\mu$ and $\psi_{*}\vartheta=
 every $w$. So the claims follow from {prf:ref}`prop-factors-of-ergodic-actions`(1).
 :::
 
-By {prf:ref}`prop-rules-for-joinings`(1) every joining arises in this way, from the action on $W=X\times Y$. In particular a factor map
-gives a joining of an action with its factor.
+Every joining arises in this way, from the action on $W=X\times Y$ ({prf:ref}`prop-rules-for-joinings`(1)). In particular a factor map gives
+a joining of an action with its factor.
 
 :::{prf:corollary} Graph joinings
 :label: cor-graph-joinings
@@ -120,7 +130,34 @@ We have $\omega_\varphi(A\times B)=\mu(A\cap\varphi^{-1}(B))$ for measurable set
 ergodic, then so is $\omega_\varphi$. For the identity map of $X$ one obtains the diagonal self-joining, the image of $\mu$ under
 $x\mapsto(x,x)$.
 
-For a graph joining the second coordinate of a pair is known if the first one is known. This property characterises the graph joinings.
+For a graph joining the second coordinate of a pair is known if the first one is known. If $Y$ is a standard Borel space, this property
+characterises the graph joinings, and it can be expressed by measurable sets alone, as in (c) of {prf:ref}`thm-joinings-on-graphs`. We begin
+with a lemma on measures without an action.
+
+:::{prf:lemma} Measures on graphs
+:label: lem-measures-on-graphs
+
+Let $X$ and $Y$ be measurable spaces, where $Y$ is countably separated ({prf:ref}`def-countably-generated`), let $\omega$ be a measure on
+$X\times Y$, and let $\mu$ be its image under the projection to $X$. Let $\varphi$ and $\varphi'$ be measurable maps from $X$ to $Y$.
+
+1. The measure $\omega$ is the image of $\mu$ under the map $x\mapsto(x,\varphi(x))$ if and only if $y=\varphi(x)$ for $\omega$-almost every
+   $(x,y)$.
+1. The images of $\mu$ under the maps $x\mapsto(x,\varphi(x))$ and $x\mapsto(x,\varphi'(x))$ are equal if and only if
+   $\varphi(x)=\varphi'(x)$ for $\mu$-almost every $x$.
+:::
+
+:::{prf:proof}
+(1) Let $y=\varphi(x)$ for $\omega$-almost every $(x,y)$. Then the map $(x,y)\mapsto(x,\varphi(x))$ of $X\times Y$ is equal almost
+everywhere to the identity map, and so it takes $\omega$ to $\omega$ ({prf:ref}`prop-image-measures`(1)). It is the composite of the
+projection to $X$, which takes $\omega$ to $\mu$, and of $x\mapsto(x,\varphi(x))$. Conversely, let $\omega$ be the image of $\mu$ under
+$x\mapsto(x,\varphi(x))$. The set $\{(x,y):y=\varphi(x)\}$ is measurable ({prf:ref}`thm-measurable-diagonal`), and it contains the image of
+this map. So its complement is a null set of $\omega$.
+
+(2) If $\varphi=\varphi'$ almost everywhere, then the images are equal by {prf:ref}`prop-image-measures`(1). Conversely, let $\omega'$ be
+the common image. It has the image $\mu$ under the projection to $X$. So (1), applied to $\omega'$ and $\varphi'$, says that $y=\varphi'(x)$
+for $\omega'$-almost every $(x,y)$. Since $\omega'$ is the image of $\mu$ under $x\mapsto(x,\varphi(x))$, it follows that
+$\varphi(x)=\varphi'(x)$ for $\mu$-almost every $x$ ({prf:ref}`prop-image-measures`(3)).
+:::
 
 :::{prf:theorem} Joinings on graphs
 :label: thm-joinings-on-graphs
@@ -142,13 +179,11 @@ A standard Borel space is countably separated ({prf:ref}`prop-countably-generate
 every measurable map $\varphi\colon X\to Y$, and so is the set of the points at which two measurable maps with values in $Y$ agree
 ({prf:ref}`thm-measurable-diagonal`).
 
-Let $\varphi$ be as in (b). For measurable sets $A$ and $B$ we have
-$\omega(A\times B)=\omega\big((A\cap\varphi^{-1}(B))\times Y\big)=\mu(A\cap\varphi^{-1}(B))$, and so $\omega$ is the image of $\mu$ under
-$x\mapsto(x,\varphi(x))$ ({prf:ref}`thm-uniqueness-of-measures`). Its second marginal is $\varphi_{*}\mu=\nu$. Let $s\in S$. Since $\omega$
-is invariant, we have $sy=\varphi(sx)$ for $\omega$-almost every $(x,y)$. So $\varphi(sx)=sy=s\varphi(x)$ for $\omega$-almost every $(x,y)$,
-that is, for $\mu$-almost every $x$. Hence $\varphi$ is a factor map with $\omega=\omega_\varphi$, and (b) implies (a). Conversely, for
-$\omega=\omega_\varphi$ the set $\{(x,y):y=\varphi(x)\}$ is conull, and so (a) implies (b). If $\varphi$ and $\varphi'$ are as in (b), then
-$\varphi(x)=y=\varphi'(x)$ for $\omega$-almost every $(x,y)$, and so $\varphi=\varphi'$ almost everywhere for $\mu$.
+Let $\varphi$ be as in (b). By {prf:ref}`lem-measures-on-graphs`(1) $\omega$ is the image of $\mu$ under $x\mapsto(x,\varphi(x))$. Its
+second marginal is $\varphi_{*}\mu=\nu$. Let $s\in S$. Since $\omega$ is invariant, we have $sy=\varphi(sx)$ for $\omega$-almost every
+$(x,y)$. So $\varphi(sx)=sy=s\varphi(x)$ for $\omega$-almost every $(x,y)$, that is, for $\mu$-almost every $x$. Hence $\varphi$ is a factor
+map with $\omega=\omega_\varphi$, and (b) implies (a). By the same lemma (a) implies (b), and two maps as in (b) are equal almost everywhere
+for $\mu$.
 
 Let (b) hold. For $B\in\mathcal{B}$ and $A=\varphi^{-1}(B)$ the sets $A\times Y$ and $X\times B$ are equal almost everywhere for $\omega$.
 So (c) holds.
@@ -176,10 +211,10 @@ A common factor of two actions gives a joining in which the two points of a pair
 :::{prf:corollary} Relatively independent joinings
 :label: cor-relatively-independent-joinings
 
-Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$, and let $Z$ be a countably generated measurable
-space that separates points, with a measure $\varrho$. Let a group $G$ act by measurable maps on $X$, $Y$, and $Z$ such that the actions on
-$X$ and $Y$ preserve $\mu$ and $\nu$, and let $\pi$ and $q$ be factor maps from the actions on $X$ and on $Y$ to the action on $Z$. Then the
-relatively independent product $\mu\otimes_Z\nu$ over $\pi$ and $q$ is a joining of the actions on $X$ and on $Y$.
+Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$, and let $Z$ be a countably separated measurable
+space ({prf:ref}`def-countably-generated`) with a measure $\varrho$. Let a group $G$ act by measurable maps on $X$, $Y$, and $Z$ such that
+the actions on $X$ and $Y$ preserve $\mu$ and $\nu$, and let $\pi$ and $q$ be factor maps from the actions on $X$ and on $Y$ to the action
+on $Z$. Then the relatively independent product $\mu\otimes_Z\nu$ over $\pi$ and $q$ is a joining of the actions on $X$ and on $Y$.
 :::
 
 :::{prf:proof}
@@ -202,7 +237,8 @@ The two actions are *disjoint* if $\mu\otimes\nu$ is their only joining.
 By {prf:ref}`prop-joinings-and-common-extensions` and {prf:ref}`prop-rules-for-joinings`(1) this means the following: whenever the two
 actions are factors of an action on a probability space $W$ that preserves the measure, by the factor maps $\varphi$ and $\psi$, then
 $\varphi$ and $\psi$ are independent random variables on $W$ ({prf:ref}`thm-independent-variables-and-products`(1)). An action of $S$ is
-called trivial here if every element of $S$ acts as the identity map.
+called trivial here if every element of $S$ acts as the identity map. The simplest case of disjointness is that of an ergodic action and a
+trivial one, and it characterises ergodicity.
 
 :::{prf:theorem} Ergodicity and disjointness
 :label: thm-ergodicity-and-disjointness-from-trivial-actions
@@ -231,6 +267,9 @@ gives the measure $\nu(B)=t$ to $B\times\{1\}$, and the product measure gives it
 not disjoint, and (c) does not hold.
 :::
 
+Disjointness passes to factors, and disjoint actions have no common factor except the trivial one. The proofs use a common extension of two
+actions over a common factor. For groups the relatively independent joining is such an extension.
+
 :::{prf:theorem} Factors of disjoint actions
 :label: thm-factors-of-disjoint-actions
 
@@ -239,8 +278,8 @@ the two actions be disjoint.
 
 1. If actions of $G$ by measurable maps on standard Borel spaces $X'$ and $Y'$ with probability measures $\mu'$ and $\nu'$ are factors of
    the actions on $X$ and on $Y$, then the actions on $X'$ and $Y'$ are disjoint.
-1. If an action of $G$ by measurable maps on a countably generated measurable space $Z$ that separates points, with a probability measure
-   $\varrho$, is a factor of the action on $X$ and of the action on $Y$, then $\varrho$ is a point mass.
+1. If an action of $G$ by measurable maps on a countably separated measurable space $Z$ with a probability measure $\varrho$ is a factor of
+   the action on $X$ and of the action on $Y$, then $\varrho$ is a point mass.
 :::
 
 :::{prf:proof}
@@ -262,15 +301,19 @@ the relatively independent product $\mu\otimes_Z\nu$ is a joining, and so it is 
 measure under the map $(x,y)\mapsto(\pi(x),q(y))$ in two ways. By {prf:ref}`thm-relatively-independent-product`(3) it is the image of
 $\varrho$ under $z\mapsto(z,z)$, and by {prf:ref}`prop-rules-for-product-measures`(2) it is $\varrho\otimes\varrho$. For a measurable set
 $C\subseteq Z$ the measure of $C\times C$ is $\varrho(C)$ in the first form and $\varrho(C)^2$ in the second one. So $\varrho$ has only the
-values $0$ and $1$, and it is a point mass by {prf:ref}`prop-zero-one-measure`, which holds for all countably generated spaces that separate
-points.
+values $0$ and $1$. Let $C_1,C_2,\dots$ be measurable sets that separate the points of $Z$, and let $D$ be the intersection of the sets
+$C_n$ with $\varrho(C_n)=1$ and of the sets $Z\setminus C_n$ with $\varrho(C_n)=0$. Then $\varrho(D)=1$, and $D$ has at most one point. So
+$D=\{z\}$ for a point $z\in Z$, and $\varrho$ is the point mass at $z$.
 :::
 
 In particular, an action of a group on a standard Borel space with an invariant probability measure is disjoint from itself only if the
 measure is a point mass.
 
 (sec-joi-set)=
-## The set of the joinings
+## The set of joinings
+
+The set of joinings of two actions on probability spaces is convex. For standard Borel spaces it is also compact in a natural topology, and
+if the actions are ergodic, then its extreme points are the ergodic joinings.
 
 For a topological space $X$ let $\mathcal{P}(X)$ be the set of the Borel probability measures on $X$ with the weak topology
 ({prf:ref}`def-weak-topology-on-measures`). Let $X$ and $Y$ be topological spaces, one of which has a countable base. Then the Borel sets of
@@ -301,7 +344,7 @@ $\mathcal{P}(X\times Y)$ is compact ({prf:ref}`thm-measures-on-compact-spaces`),
 :::
 
 The next lemma says that, for measures with fixed marginals, weak convergence can be tested on products of arbitrary Borel sets. So it does
-not depend on the topologies of the two spaces.
+not depend on the topologies of the two spaces, and there is a topology on the set of joinings also for actions that are only measurable.
 
 :::{prf:lemma} Measures with given marginals
 :label: lem-convergence-of-couplings
@@ -408,8 +451,8 @@ ergodic joinings. So there are ergodic joinings, and the set of their convex com
 $\mathcal{J}_S(\mu,\nu)$.
 :::
 
-If one of the actions is not ergodic, then no joining is ergodic, since factors of ergodic actions are ergodic. For countable semigroups the
-ergodic joinings can be found in every joining.
+If one of the actions is not ergodic, then no joining is ergodic, since factors of ergodic actions are ergodic. For countable semigroups and
+standard Borel spaces, almost all ergodic components of a joining of two ergodic actions are ergodic joinings.
 
 :::{prf:theorem} Ergodic components of a joining
 :label: thm-ergodic-components-of-joinings
@@ -475,18 +518,22 @@ Furstenberg introduced the disjointness of measure-preserving maps in 1967, for 
 invertible. Two maps are disjoint in his definition if, whenever both are factors of a third map, their product is a factor of the third map
 as well, by a factor map that is compatible with the two given ones (Definition 1, p. 4 of {cite}`Furstenberg1967`). Invariant measures with
 given marginals are used in the paper in the proof that two maps with a common factor have a common extension over this factor (Lemma I.2,
-pp. 5–6 of {cite}`Furstenberg1967`). From this lemma Furstenberg derives that factors of disjoint maps are disjoint and that disjoint maps
-have no common factor except the trivial one, and he asks whether maps without a common factor are disjoint (Propositions I.1 and I.2, and
-Problem A, pp. 6–7 of {cite}`Furstenberg1967`). {prf:ref}`thm-factors-of-disjoint-actions` has the two results for groups, with the
-relatively independent product in the place of the lemma. The disjointness of flows in topological dynamics is introduced in the same paper
-(p. 1 of {cite}`Furstenberg1967`).
+pp. 5–6 of {cite}`Furstenberg1967`), and de la Rue dates the notion of a joining from this paper (pp. 150–151 of {cite}`delaRue2023`). From
+the lemma Furstenberg derives that factors of disjoint maps are disjoint and that disjoint maps have no common factor except the trivial
+one, and he asks whether maps without a common factor are disjoint (Propositions I.1 and I.2, and Problem A, pp. 6–7 of
+{cite}`Furstenberg1967`). {prf:ref}`thm-factors-of-disjoint-actions` has the two results for groups, with the relatively independent product
+in the place of the lemma. Disjointness serves in the paper to characterise classes of maps: the maps of entropy zero are those that are
+disjoint from all Bernoulli shifts, and an ergodic map is weakly mixing if and only if it is disjoint from all ergodic translations of
+compact groups (Proposition I.5, p. 12, and Theorems I.2 and I.3, p. 15 of {cite}`Furstenberg1967`). The disjointness of flows in
+topological dynamics is introduced in the same paper (p. 1 of {cite}`Furstenberg1967`).
 
 Rudolph's paper of 1979 constructs an invertible map $T$ with the following property: for every product of countably many powers of $T$ with
 exponents that are not zero, the ergodic measures whose one-dimensional marginals are the given measure are products of measures that are
 given by powers of $T$. The property is called minimal self-joinings there (pp. 97–98 of {cite}`Rudolph1979`). From such a map Rudolph
-obtains two maps that have no common factor and are not disjoint, which answers Furstenberg's question in the negative (Example 5, p. 120 of
-{cite}`Rudolph1979`). Glasner, Host, and Rudolph studied simple systems, that is, ergodic maps for which every ergodic joining of two copies
-is the product measure or the graph joining of an isomorphism of the map with itself (p. 132 of {cite}`GlasnerHostRudolph1992`).
+obtains two maps that have no common factor except the trivial one and are not disjoint, which answers Furstenberg's question in the
+negative (Example 5, p. 120 of {cite}`Rudolph1979`). Glasner, Host, and Rudolph studied simple systems, that is, ergodic maps for which
+every ergodic joining of two copies is the product measure or the graph joining of an isomorphism of the map with itself (p. 132 of
+{cite}`GlasnerHostRudolph1992`).
 
 Joinings are the subject of a survey of de la Rue, for invertible maps of standard probability spaces {cite:p}`delaRue2006Introduction`, and
 of a section in the book of Host and Kra (Chapter 3, Section 5 of {cite}`HostKra2018`). In the survey are the topology of
@@ -501,8 +548,11 @@ actions of a countable group (p. 65 of {cite}`Kechris2010`).
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti, to the files `Joining.lean`, `Joining/Compact.lean`, and
-`Factor/RelativeProduct.lean` of the directory `TauCeti/Dynamics/Ergodic/Action` (by the Tau Ceti contributors). A joining is defined there
+`Factor/RelativeProduct.lean` of the directory `TauCeti/Dynamics/Ergodic/Action` and to the files `GraphPlan/Basic.lean` and
+`Compactness.lean` of the directory `TauCeti/MeasureTheory/OptimalTransport` (all by the Tau Ceti contributors). A joining is defined there
 as a coupling that is invariant under the action. The first file has the rules for joinings and the graph joinings, the second one the
-convexity and the compactness for continuous actions, and the third one the relatively independent joinings. The characterisation of the
-graph joinings, the theorems on disjointness, the space of the joinings of actions that are only measurable, and the theorems on ergodic
-joinings have no links here.
+convexity and the compactness for continuous actions, and the third one the relatively independent joinings. The last two files are on
+measures with given marginals, without an action: when such a measure is given by the graph of a map, and the compactness of the set of
+these measures. So the characterisation of the graph joinings and the theorem on the space of the joinings of actions that are only
+measurable are formalised only in part. The proposition on common extensions, the definition of disjoint actions and the theorems on them,
+the lemma on convergence, the theorems on ergodic joinings, and the examples have no links here.

@@ -312,7 +312,7 @@ $\nu=h_{*}\mu$.
 
    for all measurable sets $A\subseteq X$ and $C\subseteq Z$. In particular $\mu=\kappa\bullet\nu$. Two such kernels are equal at
    $\nu$-almost every $z\in Z$.
-1. Let $Z$ be a standard Borel space or, more generally, countably generated such that its measurable sets separate points. A
+1. Let $Z$ be a standard Borel space or, more generally, a countably separated measurable space. A
    probability kernel $\kappa$ from $Z$ to $X$ satisfies the condition in (1) if and only if $\mu=\kappa\bullet\nu$ and
    $\kappa(z)(h^{-1}(z))=1$ for $\nu$-almost every $z\in Z$.
 :::
@@ -323,7 +323,7 @@ $\rho(C\times A)=\mu(A\cap h^{-1}(C))$, and $\rho_Z=\nu$. So the kernels with th
 $Z$ ({prf:ref}`thm-uniqueness-of-measures`), and the claim is {prf:ref}`thm-existence-of-disintegrations`(1).
 
 (2) The set $h^{-1}(z)$ is measurable because $\{z\}$ is measurable. Let $C_1,C_2,\dots$ be a sequence of measurable sets in $Z$ that
-generates the $\sigma$-algebra and contains the complement of each of its members. Then $\{z\}$ is the intersection of the sets $C_n$ with
+separates the points of $Z$ and contains the complement of each of its members. Then $\{z\}$ is the intersection of the sets $C_n$ with
 $z\in C_n$, for every $z\in Z$. If $\kappa$ satisfies the condition in (1), then
 $\int_{C_n}\kappa(z)(h^{-1}(C_n))\,d\nu(z)=\mu(h^{-1}(C_n))=\nu(C_n)$, and so $\kappa(z)(h^{-1}(C_n))=1$ for $\nu$-almost every
 $z\in C_n$. Therefore, for $\nu$-almost every $z$, this equation holds for every $n$ with $z\in C_n$, and then $\kappa(z)(h^{-1}(z))=1$.
@@ -379,5 +379,6 @@ The formalisation links on this page point to Mathlib, to the directory `Mathlib
 `RadonNikodym.lean`, `CompProdEqIff.lean`, `Composition/RadonNikodym.lean`, and
 `Composition/AbsolutelyContinuous.lean` (by Rémy Degenne, the last one with Lorenzo Luccioli),
 `Disintegration/Basic.lean` (by Yaël Dillies, Kin Yau James Wong, and Rémy Degenne),
-`Disintegration/StandardBorel.lean` (by Rémy Degenne), and `Disintegration/Unique.lean` (by Kexing Ying and Rémy
-Degenne).
+`Disintegration/StandardBorel.lean` and `CondDistrib.lean` (by Rémy Degenne), and
+`Disintegration/Unique.lean` (by Kexing Ying and Rémy Degenne). One link, for {prf:ref}`thm-disintegration-along-a-map`(2), points to
+Tau Ceti, to the file `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean` (by the Tau Ceti contributors).
