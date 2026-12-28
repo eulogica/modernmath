@@ -9,21 +9,22 @@ $(1,0)$. If $x$ is irrational, then the entries of the product $A(T^{n-1}(x))\cd
 successive convergents of the continued fraction of $x$. The norm of a product of matrices is at most, but in general not equal to, the
 product of the norms. So the growth of the products leads to subadditive sequences in the place of Birkhoff sums.
 
-This page contains, as its main results, the subadditive inequality for the growth of volumes under a linear cocycle
-({prf:ref}`prop-subadditivity-of-volume-growth`); the existence of the mean growth rate of a linear cocycle of finite dimension over a map
-that preserves a probability measure, if the positive part of the logarithm of the norm of its generator is integrable
-({prf:ref}`thm-mean-growth-rate-of-a-linear-cocycle`); the theorem that, over an ergodic map and under the same condition, this rate is an
-upper bound for the growth of the products at almost every point ({prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle`); and the same
-results for volumes, with the limit for the determinants ({prf:ref}`cor-growth-rates-of-volumes`).
+This page contains, as its main results, the existence of the mean growth rate of a linear cocycle of finite dimension with a measurable
+generator over a map that preserves a probability measure, if the positive part of the logarithm of the norm of the generator is integrable
+({prf:ref}`thm-mean-growth-rate-of-a-linear-cocycle`); the Furstenberg–Kesten theorem, which says that under the same conditions, and if the
+map is ergodic, the products grow at this rate at almost every point ({prf:ref}`thm-furstenberg-kesten`), with the upper bound on which its
+proof rests ({prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle`); and the same results for the volumes of every dimension
+({prf:ref}`cor-growth-rates-of-volumes`).
 
 It also contains the definition of cocycles ({prf:ref}`def-multiplicative-cocycle`); the cocycle identity ({prf:ref}`prop-cocycle-identity`)
 and further rules ({prf:ref}`prop-rules-for-multiplicative-cocycles`); generators that are given almost everywhere
 ({prf:ref}`prop-generators-outside-null-sets`), generators whose values are invertible almost everywhere
 ({prf:ref}`cor-almost-everywhere-invertible-cocycles`), and the measurability of the cocycle
 ({prf:ref}`prop-strong-measurability-of-cocycles`); the norms of the exterior powers of a linear map
-({prf:ref}`prop-norms-of-exterior-powers`); the measurability of the growth of volumes ({prf:ref}`cor-measurability-of-volume-growth`), and
-the case of generators whose values are invertible almost everywhere ({prf:ref}`cor-volume-growth-of-cocycles-with-invertible-values`); and
-the cocycle of continued fractions ({prf:ref}`ex-continued-fraction-cocycle`).
+({prf:ref}`prop-norms-of-exterior-powers`); the subadditive inequality for the growth of volumes under a linear cocycle
+({prf:ref}`prop-subadditivity-of-volume-growth`), the measurability of this growth ({prf:ref}`cor-measurability-of-volume-growth`), and the
+case of generators whose values are invertible almost everywhere ({prf:ref}`cor-volume-growth-of-cocycles-with-invertible-values`); and the
+cocycle of continued fractions ({prf:ref}`ex-continued-fraction-cocycle`).
 
 **Conventions.** On this page $T\colon X\to X$ is a map, $\mathbb{N}=\{0,1,2,\dots\}$, and $M$ is a monoid, written multiplicatively, with
 the unit $1$. If a measure $\mu$ is given, then it is a measure on a $\sigma$-algebra $\mathcal{A}$ on $X$, and $T$ is measurable. The words
@@ -171,7 +172,11 @@ it is the identity of $\Lambda^0(E)=\mathbb{R}$.
 :::{prf:proposition} Norms of exterior powers
 :label: prop-norms-of-exterior-powers
 
-Let $B,C\in\operatorname{End}(E)$, let $s_1\geq\dots\geq s_d\geq0$ be the singular values of $B$, and let $0\leq k\leq d$.
+Let $E$ be a real inner product space of finite dimension $d$, let $\operatorname{End}(E)$ be the algebra of the linear maps $E\to E$ with
+the operator norm, and let $0\leq k\leq d$. Let $\Lambda^k(E)$ carry the inner product that is induced by the one of $E$
+({prf:ref}`prop-bilinear-form-on-exterior-powers`), and for $B\in\operatorname{End}(E)$ let $\Lambda^k(B)$ be the linear map of
+$\Lambda^k(E)$ that is induced by $B$ ({prf:ref}`thm-exterior-algebra-universal-property`(2)). Let $B,C\in\operatorname{End}(E)$, and let
+$s_1\geq\dots\geq s_d\geq0$ be the singular values of $B$.
 
 1. We have $\|\Lambda^k(B)\|=s_1s_2\cdots s_k$. In particular $\|\Lambda^k(B)\|\leq\|B\|^k$, with equality for $k\leq1$, and
    $\|\Lambda^d(B)\|=|\det B|$.
@@ -203,7 +208,8 @@ attained for the one that is spanned by $e_1,\dots,e_k$.
 :::{prf:proposition} Subadditivity of the growth of volumes
 :label: prop-subadditivity-of-volume-growth
 
-Let $A\colon X\to\operatorname{End}(E)$, and let $0\leq k\leq d$. For all $m,n\in\mathbb{N}$ and $x\in X$ we have, in $[-\infty,\infty)$,
+Let $E$ be a real inner product space of finite dimension $d$, let $A\colon X\to\operatorname{End}(E)$, and let $0\leq k\leq d$. For all
+$m,n\in\mathbb{N}$ and $x\in X$ we have, in $[-\infty,\infty)$,
 
 $$
 \log\big\|\Lambda^k(A^{(m+n)}(x))\big\|\leq\log\big\|\Lambda^k(A^{(m)}(x))\big\|+\log\big\|\Lambda^k(A^{(n)}(T^m(x)))\big\| .
@@ -220,9 +226,9 @@ By {prf:ref}`prop-cocycle-identity` we have $A^{(m+n)}(x)=A^{(n)}(T^m(x))\,A^{(m
 :::{prf:corollary} Measurability of the growth of volumes
 :label: cor-measurability-of-volume-growth
 
-Let $T$ be nonsingular for the measure $\mu$, let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable, and let
-$0\leq k\leq d$ and $n\in\mathbb{N}$. Then the function $x\mapsto\log\|\Lambda^k(A^{(n)}(x))\|$ with values in $[-\infty,\infty)$ is equal
-almost everywhere to a measurable function.
+Let $E$ be a real inner product space of finite dimension $d$, let $T$ be nonsingular for the measure $\mu$, let
+$A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable, and let $0\leq k\leq d$ and $n\in\mathbb{N}$. Then the
+function $x\mapsto\log\|\Lambda^k(A^{(n)}(x))\|$ with values in $[-\infty,\infty)$ is equal almost everywhere to a measurable function.
 :::
 
 :::{prf:proof}
@@ -238,9 +244,9 @@ If the values of the generator are invertible, then the value $-\infty$ occurs o
 :::{prf:corollary} Growth of volumes for invertible values
 :label: cor-volume-growth-of-cocycles-with-invertible-values
 
-Let $T$ be nonsingular for the measure $\mu$, let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable, let $A(x)$
-be invertible for almost every $x\in X$, and let $0\leq k\leq d$. For $n\in\mathbb{N}$ and $x\in X$ let
-$u_n(x)=\log\|\Lambda^k(A^{(n)}(x))\|$.
+Let $E$ be a real inner product space of finite dimension $d$, let $T$ be nonsingular for the measure $\mu$, let
+$A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable, let $A(x)$ be invertible for almost every $x\in X$, and let
+$0\leq k\leq d$. For $n\in\mathbb{N}$ and $x\in X$ let $u_n(x)=\log\|\Lambda^k(A^{(n)}(x))\|$.
 
 1. For every $n\in\mathbb{N}$ the number $u_n(x)$ is real for almost every $x\in X$, and $u_n$ is equal almost everywhere to a measurable
    function $X\to\mathbb{R}$.
@@ -273,8 +279,9 @@ If $T$ preserves $\mu$, then the integrals of $\log\|A^{(n)}\|$ form a subadditi
 :::{prf:theorem} Mean growth rate of a linear cocycle
 :label: thm-mean-growth-rate-of-a-linear-cocycle
 
-Let $\mu$ be a probability measure, let $T$ preserve $\mu$, and let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly
-measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then $\int\log^+\|A^{(n)}\|\,d\mu<\infty$ for every $n\geq1$, and the limit
+Let $E$ be a real inner product space of finite dimension, let $\mu$ be a probability measure, let $T$ preserve $\mu$, and let
+$A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
+$\int\log^+\|A^{(n)}\|\,d\mu<\infty$ for every $n\geq1$, and the limit
 
 $$
 L(A)=\lim_{n\to\infty}\frac1n\int\log\|A^{(n)}\|\,d\mu
@@ -305,8 +312,8 @@ If $T$ is ergodic, then the products cannot grow faster than at the mean rate, e
 :::{prf:theorem} Upper bound for the growth of a linear cocycle
 :label: thm-upper-bound-for-the-growth-of-a-cocycle
 
-Let $\mu$ be a probability measure, let $T$ be ergodic for $\mu$, and let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly
-measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
+Let $E$ be a real inner product space of finite dimension, let $\mu$ be a probability measure, let $T$ be ergodic for $\mu$, and let
+$A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
 
 $$
 \limsup_{n\to\infty}\frac1n\log\|A^{(n)}(x)\|\leq L(A)\qquad\text{for almost every }x\in X .
@@ -348,17 +355,69 @@ by {prf:ref}`thm-integral-monotone-convergence`(2) for the negative parts. So th
 $N\geq1$, and these numbers converge to $L(A)$ for $N\to\infty$.
 :::
 
-The theorem can fail for maps that are not ergodic. Let $T$ be the identity of a space with two points of measure $\frac12$, let
+In fact the upper limit is a limit, and it is equal to the mean growth rate. For the proof we cut a long piece of an orbit into short
+pieces, along which the products grow at most at the rate of the lower limit. The pieces depend on the point, and the times that are left
+over are so few that they do not matter in the mean.
+
+:::{prf:theorem} Furstenberg–Kesten theorem
+:label: thm-furstenberg-kesten
+
+Let $E$ be a real inner product space of finite dimension, let $\mu$ be a probability measure, let $T$ be ergodic for $\mu$, and let
+$A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable with $\int\log^+\|A\|\,d\mu<\infty$. Then
+
+$$
+\lim_{n\to\infty}\frac1n\log\|A^{(n)}(x)\|=L(A)\qquad\text{for almost every }x\in X .
+$$
+:::
+
+:::{prf:proof}
+Let $u_n=\log\|A^{(n)}\|$ for $n\geq1$, let $g=\log^+\|A\|$, and let $f(x)=\liminf_{n\to\infty}\frac1nu_n(x)$ for $x\in X$. These functions
+are equal almost everywhere to measurable functions, by {prf:ref}`cor-measurability-of-volume-growth` for $k=1$ if $\dim E\geq1$, and for
+$\dim E=0$ all the $u_n$ have the constant value $-\infty$. By {prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` it is enough to show
+that $f\geq L(A)$ almost everywhere. Suppose that this is false. Then there is a real number $c<L(A)$ such that the set $F=\{f<c\}$ has
+positive measure.
+
+We first show that $F$ is conull. By {prf:ref}`prop-cocycle-identity` we have $u_{n+1}(x)\leq g(x)+u_n(T(x))$ for $n\geq1$. We divide by $n$
+and let $n\to\infty$, and obtain $f(x)\leq f(T(x))$. So $T^{-1}(F)\subseteq F$. By {prf:ref}`prop-subinvariant-sets-of-ergodic-maps` for
+case (1) the complement of $F$ is a null set.
+
+For $N\geq1$ let $B_N$ be the set of the points $x\in X$ with $u_l(x)>lc$ for $1\leq l\leq N$. These sets decrease, and $f\geq c$ at every
+point of their intersection. So the intersection is a null set, and hence $\mu(B_N)\to0$ for $N\to\infty$. By
+{prf:ref}`thm-dominated-convergence` it follows that $\int_{B_N}g\,d\mu\to0$.
+
+Let $x\in X$ and $n\geq N$. We divide the times $0,\dots,n-1$, from left to right, into blocks and single times, as follows. Let $k$ be the
+first time that has not been used. If $k\leq n-N$ and $T^k(x)\notin B_N$, then the next block is $k,\dots,k+l-1$ with the least
+$l\in\{1,\dots,N\}$ such that $u_l(T^k(x))\leq lc$. Otherwise $k$ is a single time. By {prf:ref}`prop-cocycle-identity` the map $A^{(n)}(x)$
+is the product of the maps $A^{(l)}(T^k(x))$ that belong to the blocks and of the maps $A(T^k(x))$ that belong to the single times. Let $m$
+be the number of the times that lie in blocks. Then the blocks contribute at most $mc$ to the logarithm of the norm of the product, and a
+single time $k$ contributes at most $g(T^k(x))$. A single time $k$ satisfies $T^k(x)\in B_N$ or $k>n-N$. So there are at most
+$N+\sum_{k=0}^{n-1}1_{B_N}(T^k(x))$ single times, and their number is $n-m$. Since $mc\leq nc+|c|(n-m)$, we obtain
+
+$$
+u_n(x)\leq nc+|c|\Big(N+\sum_{k=0}^{n-1}1_{B_N}(T^k(x))\Big)+\sum_{k=0}^{n-1}(1_{B_N}g)(T^k(x))+\sum_{k=n-N}^{n-1}g(T^k(x)).
+$$
+
+We integrate this inequality and divide by $n$. Since $T$ preserves $\mu$, {prf:ref}`prop-invariant-measures-and-integrals`(1) gives
+
+$$
+\frac1n\int u_n\,d\mu\leq c+|c|\Big(\frac Nn+\mu(B_N)\Big)+\int_{B_N}g\,d\mu+\frac Nn\int g\,d\mu .
+$$
+
+For $n\to\infty$ it follows that $L(A)\leq c+|c|\,\mu(B_N)+\int_{B_N}g\,d\mu$ for every $N\geq1$, and for $N\to\infty$ that $L(A)\leq c$.
+This contradicts the choice of $c$.
+:::
+
+Both theorems can fail for maps that are not ergodic. Let $T$ be the identity of a space with two points of measure $\frac12$, let
 $E=\mathbb{R}$, and let $A$ be the multiplication by $2$ at the first point and by $1$ at the second one. Then $L(A)=\frac12\log2$, but
 $\frac1n\log\|A^{(n)}(x)\|=\log2$ at the first point.
 
-The same results hold for the volumes of every dimension, and for the highest dimension the limit exists by the pointwise ergodic theorem.
+The same results hold for the volumes of every dimension.
 
 :::{prf:corollary} Growth rates of volumes
 :label: cor-growth-rates-of-volumes
 
-Let $\mu$ be a probability measure, let $T$ preserve $\mu$, let $A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable
-with $\int\log^+\|A\|\,d\mu<\infty$, and let $0\leq k\leq d$.
+Let $E$ be a real inner product space of finite dimension $d$, let $\mu$ be a probability measure, let $T$ preserve $\mu$, let
+$A\colon X\to\operatorname{End}(E)$ be almost everywhere strongly measurable with $\int\log^+\|A\|\,d\mu<\infty$, and let $0\leq k\leq d$.
 
 1. The limit
 
@@ -367,8 +426,9 @@ with $\int\log^+\|A\|\,d\mu<\infty$, and let $0\leq k\leq d$.
    $$
 
    exists in $[-\infty,\infty)$. We have $L_0(A)=0$, and $L_k(A)\leq k\,L(A)$ if $k\geq1$.
-1. If $T$ is ergodic, then $\limsup_{n\to\infty}\frac1n\log\|\Lambda^k(A^{(n)}(x))\|\leq L_k(A)$ for almost every $x\in X$.
-1. We have $L_d(A)=\int\log|\det A|\,d\mu$. If $T$ is ergodic, then $\frac1n\log|\det A^{(n)}(x)|\to L_d(A)$ for almost every $x\in X$.
+1. If $T$ is ergodic, then $\frac1n\log\|\Lambda^k(A^{(n)}(x))\|\to L_k(A)$ for almost every $x\in X$.
+1. We have $L_d(A)=\int\log|\det A|\,d\mu$. So if $T$ is ergodic, then $\frac1n\log|\det A^{(n)}(x)|\to\int\log|\det A|\,d\mu$ for almost
+   every $x\in X$.
 :::
 
 :::{prf:proof}
@@ -377,16 +437,12 @@ So the maps $\Lambda^k(A^{(n)}(x))$ form the cocycle with the generator $\Lambda
 ({prf:ref}`prop-rules-for-multiplicative-cocycles`(3)). This homomorphism is continuous, as shown in the proof of
 {prf:ref}`prop-norms-of-exterior-powers`(4). So the generator is almost everywhere strongly measurable by
 {prf:ref}`prop-rules-for-strongly-measurable-maps`(2) and (6), and $\log^+\|\Lambda^k(A)\|\leq k\log^+\|A\|$ by
-{prf:ref}`prop-norms-of-exterior-powers`(1). So {prf:ref}`thm-mean-growth-rate-of-a-linear-cocycle` and
-{prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` apply to $\Lambda^k\circ A$. The norm of $\Lambda^0(B)$ is $1$, and
-$\|\Lambda^k(A^{(n)})\|\leq\|A^{(n)}\|^k$.
+{prf:ref}`prop-norms-of-exterior-powers`(1). So {prf:ref}`thm-mean-growth-rate-of-a-linear-cocycle` and {prf:ref}`thm-furstenberg-kesten`
+apply to $\Lambda^k\circ A$. The norm of $\Lambda^0(B)$ is $1$, and $\|\Lambda^k(A^{(n)})\|\leq\|A^{(n)}\|^k$.
 
 (3) Let $f=\log|\det A|$. By {prf:ref}`prop-norms-of-exterior-powers`(1) and the equality in {prf:ref}`prop-subadditivity-of-volume-growth`
 we have $\log\|\Lambda^d(A^{(n)}(x))\|=\sum_{j=0}^{n-1}f(T^j(x))$, and so the integral of this function is $n\int f\,d\mu$ by
-{prf:ref}`prop-invariant-measures-and-integrals`(1). Let $T$ be ergodic. The function $f^+$ is integrable, and its averages converge almost
-everywhere to $\int f^+\,d\mu$ by {prf:ref}`thm-birkhoff-theorem-for-ergodic-maps`. The averages of $f^-$ converge almost everywhere to
-$\int f^-\,d\mu\in[0,\infty]$, by the same theorem if this number is finite and by {prf:ref}`prop-averages-of-nonnegative-functions`(2)
-otherwise. The difference is the claim.
+{prf:ref}`prop-invariant-measures-and-integrals`(1), applied to $f^+$ and to $f^-$. The second claim is (2) for $k=d$.
 :::
 
 :::{prf:example} The cocycle of continued fractions
@@ -418,14 +474,14 @@ $$
 \log q_n(x)\leq\log\|A^{(n)}(x)\|\leq\log2+\log q_n(x).
 $$
 
-Hence the last claim, with the limit $c=\frac{\pi^2}{12\log2}$, is {prf:ref}`thm-levy-constant`.
+Hence $\frac1n\log\|A^{(n)}(x)\|\to\frac{\pi^2}{12\log2}$ for almost every $x$, by {prf:ref}`thm-levy-constant`.
 
 The function $A$ has only countably many values and is measurable, and so it is strongly measurable
 ({prf:ref}`thm-strongly-measurable-separable-range`). By the inequality for $n=1$ and the proof of {prf:ref}`thm-khinchin-constant` the
-function $\log^+\|A\|$ is integrable. So $L_1(A)=L(A)$ is defined. In the proof of {prf:ref}`thm-levy-constant` it is shown that
-$\log q_n(x)$ differs from $-\log\delta_{n-1}(x)=-\sum_{k=0}^{n-1}\log G^k(x)$ by at most $\log2$ for $n\geq1$, and that
-$-\int\log x\,d\gamma(x)=c$. Since $G$ preserves $\gamma$, the integral of the sum is $nc$. So $\int\log\|A^{(n)}\|\,d\gamma$ differs from
-$nc$ by at most $2\log2$, and $L_1(A)=c$. Finally $|\det A(x)|=1$ for every $x$, and $L_2(A)=0$ by
+function $\log^+\|A\|$ is integrable for $\gamma$. The map $G$ is ergodic for $\gamma$ ({prf:ref}`thm-ergodicity-of-the-gauss-map`). So
+$\frac1n\log\|A^{(n)}(x)\|\to L(A)$ for almost every $x$ by {prf:ref}`thm-furstenberg-kesten`, and since $\|\Lambda^1(B)\|=\|B\|$ for
+$B\in\operatorname{End}(E)$, we have $L_1(A)=L(A)=\frac{\pi^2}{12\log2}$. Here it does not matter whether almost every point is meant for
+$\gamma$ or for Lebesgue measure ({prf:ref}`prop-null-sets-of-the-gauss-measure`). Finally $|\det A(x)|=1$ for every $x$, and $L_2(A)=0$ by
 {prf:ref}`cor-growth-rates-of-volumes`(3).
 :::
 
@@ -439,8 +495,8 @@ entries of the product, divided by $n$, converge (p. 457 of {cite}`FurstenbergKe
 $\frac1n\mathbb{E}\log\|X^n\cdots X^1\|$ exists, and that for a metrically transitive process with $\mathbb{E}\log^+\|X^1\|<\infty$ the
 upper limit of $\frac1n\log\|X^n\cdots X^1\|$ is at most $E$ with probability one (Theorem 1, pp. 457–458 of {cite}`FurstenbergKesten1960`).
 The proof of {prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` follows theirs. Their second theorem says that under the same
-assumptions $\frac1n\log\|X^n\cdots X^1\|$ converges to $E$ with probability one (Theorem 2, p. 460 of {cite}`FurstenbergKesten1960`). So
-the upper limit in {prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` is a limit, and it is equal to the mean growth rate.
+assumptions $\frac1n\log\|X^n\cdots X^1\|$ converges to $E$ with probability one (Theorem 2, p. 460 of {cite}`FurstenbergKesten1960`). This
+is {prf:ref}`thm-furstenberg-kesten`.
 
 Kingman proved in 1968 that a stationary, subadditive process whose time constant is finite, divided by the time, converges almost surely
 and in mean (p. 500 of {cite}`Kingman1968`). The first theorem of his paper contains the convergence in mean and says that the upper limit
@@ -448,7 +504,10 @@ is finite almost surely and has the time constant as its mean value (Theorem 1, 
 of the lower and the upper limit a much deeper result (p. 502 of {cite}`Kingman1968`). Walters's book states Kingman's theorem for maps that
 preserve a probability measure, and deduces from it the convergence of $\frac1n\log\|A^{(n)}(x)\|$ for almost every $x$, if $\log^+\|A\|$ is
 integrable and the map need not be ergodic, a result which it credits to Furstenberg and Kesten (Theorem 10.1 and Corollary 10.1.1, pp.
-231–232 of {cite}`Walters1982`).
+231–232 of {cite}`Walters1982`). Steele gave a short proof of Kingman's theorem in 1989, for maps that preserve a probability measure and
+sequences of integrable functions. It divides the times into intervals on which the process is hardly larger than its lower limit permits,
+and into a small rest (pp. 94–96 of {cite}`Steele1989`). The proof of the lower bound in {prf:ref}`thm-furstenberg-kesten` uses this
+division, but it compares the integrals and not the values at single points.
 
 The growth of the vectors $A^{(n)}(x)v$ is the subject of the multiplicative ergodic theorem of Oseledets. His paper is of 1968, according
 to Walters (p. 244 of {cite}`Walters1982`), and we have not seen it. Walters states the theorem for measurable functions $A$ with real
