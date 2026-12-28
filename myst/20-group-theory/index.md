@@ -34,8 +34,8 @@ keep it.
   projective linear groups, with their orders over finite fields, and unitary, orthogonal,
   and symplectic groups.
 * [20Jxx Connections of group theory with homological algebra and category theory](https://modernmath.com/msc/20Jxx/):
-  homology and cohomology of groups, bounded cohomology, $\ell^1$-homology, and
-  quasimorphisms.
+  homology and cohomology of groups, bounded cohomology, $\ell^1$-homology,
+  quasimorphisms, and groups with prescribed homology and prescribed seminorms on it.
 * [20Kxx Abelian groups](https://modernmath.com/msc/20Kxx/): the classification of
   countable abelian groups, with the Ulm invariants of torsion groups and the types of
   the torsion-free groups of rank one.
