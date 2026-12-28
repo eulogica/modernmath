@@ -102,13 +102,30 @@
           about: Weak factorisation systems and the small object argument.
 18Bxx:
   title: Special categories
-  topics: MSC2020 subjects
+  topics: groupoids, extensive and adhesive categories, and elementary toposes
   description: >-
-    Special categories: the sub-area 18Bxx of MSC2020 and its subjects.
+    Special categories: groupoids and cores, distributive, extensive, and adhesive categories,
+    subobject classifiers, and elementary toposes.
   about:
     - >-
-      This sub-area is for special categories: categories of sets, relations, and automata,
-      topoi, and ordered sets, groupoids, and groups viewed as categories.
+      A groupoid is a category in which every morphism is an isomorphism. It has
+      [subgroupoids, kernels, and quotients](18-category-theory/38-subgroupoids-and-cores) as a
+      group does, and every category contains a largest groupoid with the same objects. The
+      [free groupoid](18-category-theory/39-free-groupoids) on a quiver generalises the free
+      group on a set.
+    - >-
+      Some categories resemble the category of sets in the behaviour of their coproducts and
+      pushouts. In a [distributive category](18-category-theory/40-distributive-categories)
+      products distribute over coproducts. In an
+      [extensive category](18-category-theory/41-extensive-categories) coproducts are
+      compatible with pullbacks, and in an
+      [adhesive category](18-category-theory/42-adhesive-categories) pushouts along
+      monomorphisms are.
+    - >-
+      A [subobject classifier](18-category-theory/43-subobject-classifiers) plays the part that
+      the set of the two truth values plays for sets. It is one of the conditions in the
+      definition of an elementary topos. This sub-area is also for categories of relations and of
+      automata, and for ordered sets viewed as categories.
 18Cxx:
   title: Categories and theories
   topics: monads and their algebras
@@ -126,13 +143,18 @@
       formal languages.
 18Dxx:
   title: Categorical structures
-  topics: MSC2020 subjects
+  topics: exponentiable morphisms and locally Cartesian closed categories
   description: >-
-    Categorical structures: the sub-area 18Dxx of MSC2020 and its subjects.
+    Categorical structures: exponentiable morphisms, dependent products, and locally Cartesian
+    closed categories.
   about:
     - >-
-      This sub-area is for categories with structure: closed, enriched, fibred, and internal
-      categories, actions of monoidal categories, profunctors, and formal category theory.
+      In a [locally Cartesian closed category](18-category-theory/44-locally-cartesian-closed-categories)
+      there are objects of maps between families of objects, and the pullback along every
+      morphism has a right adjoint, the dependent product.
+    - >-
+      This sub-area is also for closed, enriched, fibred, and internal categories, actions of
+      monoidal categories, profunctors, and formal category theory.
 18Exx:
   title: Categorical algebra
   topics: abelian, exact, and regular categories, and localisation

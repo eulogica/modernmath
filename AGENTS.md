@@ -573,7 +573,10 @@ by `latex/tools/status.py`; keep them true by keeping the sources exact:
 
 1. Give in the `\origin` or `\source` line of each result the works it comes from. A result
    whose statement has a preprint there is flagged orange, even if it also cites
-   published works, since part of it then rests on the preprint.
+   published works, since part of it then rests on the preprint. The Stacks Project is
+   the exception: it is `@misc`, but the flag passes over it where a published work is
+   cited beside it. So cite a published work beside it only if that work states the result.
+   A result that cites the Stacks Project alone is orange.
 2. Enter a preprint or a manuscript (arXiv, Zenodo, a manuscript sent by its
    author) as `@misc` or `@unpublished`, and a published work by its type
    (`@article`, `@book`, `@incollection`, `@inproceedings`). When a preprint is
@@ -915,6 +918,12 @@ way upstream").
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
   page's own description or `DESCRIPTION`, always in Unicode, never TeX.
+* mystmd keeps all the pages in memory until the last one is written, and most of that memory
+  went to the HTML of the formulas. `myst/tools/compact-formulas.mjs`, a plugin of mystmd that
+  `plugins` in `myst/myst.yml` loads, keeps the HTML of each formula once and in one piece, which
+  halves the memory and changes nothing on the pages. The need still grows with every page
+  (2.4 GB for 983 pages on 28 December 2026): when a build stops with "JavaScript heap out of
+  memory", the limit is `--max-old-space-size` in `.github/workflows/build.yml`.
 * mystmd writes each formula four times (MathML and the HTML of KaTeX, in the page and again
   in the data of the theme). `myst/tools/light_pages.py`, which runs after `head_tags.py`,
   rewrites the pages of more than 2 MB so that each formula is there as MathML only, drops
@@ -971,8 +980,10 @@ way upstream").
 * Besides building, the workflow fails if a label has no tag or an item has two
   labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
   blocks or the registration of the areas are wrong (`latex/tools/tags.py check
-  --base`); if LaTeX stands outside formulas in a MyST page, or the text after a list
-  stands in its last item there, or a `[` or `*` comes after `\\` in a formula of either version
+  --base`); if an entry of a `.bib` file in `references/` or `ledger/` is not closed, or a key is
+  defined twice in `references/` (`python3 latex/tools/bibliography.py`, in a second; run it after
+  each merge that touches these files); if LaTeX stands outside formulas in a MyST page, or the text
+  after a list stands in its last item there, or a `[` or `*` comes after `\\` in a formula of either version
   (`latex/tools/check_myst.py`, in the first minutes of the build); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page

@@ -43,14 +43,15 @@ open ONote
 namespace ModernMath.ONote
 
 /-- The largest coefficient `c(α)` of a notation, at any depth: `c(0) = 0`, and `c(ω ^ e * n + a)`
-is the largest of `n`, `c(e)` and `c(a)`. -/
+is the largest of `n`, `c(e)` and `c(a)` (ModernMath, `thm:fast-growing-domination`). -/
 def coeffNorm (o : ONote) : ℕ :=
   match o with
   | ONote.zero => 0
   | ONote.oadd e n a => max (n : ℕ) (max (coeffNorm e) (coeffNorm a))
 
 /-- The height `h(α)` of a notation, the height of its tower of exponents: `h(0) = 0`, and
-`h(ω ^ e * n + a)` is the larger of `h(e) + 1` and `h(a)`. -/
+`h(ω ^ e * n + a)` is the larger of `h(e) + 1` and `h(a)`
+(ModernMath, `thm:fast-growing-domination`). -/
 def height (o : ONote) : ℕ :=
   match o with
   | ONote.zero => 0
