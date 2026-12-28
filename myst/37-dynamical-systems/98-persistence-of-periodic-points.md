@@ -1,34 +1,33 @@
 (sec-persistence-of-periodic-points)=
 # Persistence of periodic points
 
-A fixed point $x$ of a continuously differentiable map $f$ of $\mathbb{R}^n$ persists if $1$ is not an eigenvalue of the derivative of $f$
-at $x$: every map that is close to $f$ near $x$, together with its first derivative, has exactly one fixed point near $x$. The same holds
-for periodic points, which are fixed points of iterates of the map. For example, the map $x\mapsto2x+x^2$ of the real line has the fixed
-point $0$, where the derivative is $2$, and for small $t$ the map $x\mapsto2x+x^2+t$ has exactly one fixed point near $0$, which is close to
-$-t$. For $x\mapsto x+x^2$ the derivative at the fixed point $0$ is $1$, and $x\mapsto x+x^2+t$ has two fixed points near $0$ for small
-$t<0$ and none for $t>0$.
+A fixed point of a differentiable map persists if every map that is close to the given one, together with its first derivative, has exactly
+one fixed point near it. For a continuously differentiable map of $\mathbb{R}^n$ this is so if $1$ is not an eigenvalue of the derivative at
+the fixed point. The same holds for periodic points, which are the fixed points of the iterates of the map, if the derivative of the iterate
+is taken instead. For example, the map $x\mapsto2x+x^2$ of the real line has the fixed point $0$, where the derivative is $2$, and for small
+$t$ the map $x\mapsto2x+x^2+t$ has exactly one fixed point near $0$, which is close to $-t$. For $x\mapsto x+x^2$ the derivative at the
+fixed point $0$ is $1$, and $x\mapsto x+x^2+t$ has two fixed points near $0$ for small $t<0$ and none for $t>0$.
 
-This page contains, as its main results, the theorem that a nondegenerate fixed point of a map of a Banach space persists under small
-perturbations if the derivative of the map is continuous at this point, with explicit estimates ({prf:ref}`lem-fixed-points-near-a-point`
-and {prf:ref}`thm-persistence-of-a-fixed-point`); its version for families of maps that depend on a parameter
+This page contains, as its main results, the persistence of a nondegenerate fixed point of a map of a Banach space that is differentiable
+near this point with a derivative that is continuous at it ({prf:ref}`thm-persistence-of-a-fixed-point`), with explicit bounds
+({prf:ref}`lem-fixed-points-near-a-point`); the continuation of such a point in a family of maps
 ({prf:ref}`thm-continuation-of-fixed-points`); the theorem that in finite dimensions the number of the fixed points of a continuously
 differentiable map in a compact set, and their number counted with signs, do not change under small perturbations if these points are
-nondegenerate and lie in the interior of the set ({prf:ref}`thm-fixed-points-in-a-compact-set`); the corresponding theorem for periodic
-points ({prf:ref}`thm-persistence-of-periodic-points`), with its consequence for a single periodic orbit
-({prf:ref}`cor-persistence-of-a-periodic-orbit`); and the theorem that in finite dimensions a small perturbation near one point of a
-periodic orbit removes all eigenvalues of absolute value $1$ ({prf:ref}`thm-removing-eigenvalues-of-absolute-value-one`).
+nondegenerate and lie in the interior of the set ({prf:ref}`thm-fixed-points-in-a-compact-set`); the same for periodic points
+({prf:ref}`thm-persistence-of-periodic-points`) and for a single periodic orbit ({prf:ref}`cor-persistence-of-a-periodic-orbit`); and the
+theorem that in finite dimensions an arbitrarily small change of a continuously differentiable map near one point of a periodic orbit
+removes all eigenvalues of absolute value $1$ ({prf:ref}`thm-removing-eigenvalues-of-absolute-value-one`).
 
-It also contains the definitions of nondegenerate fixed points and periodic points and of the sign of a nondegenerate fixed point
-({prf:ref}`def-nondegenerate-fixed-point`) and of maps that are close together with their derivatives
-({prf:ref}`def-maps-close-with-derivatives`); the theorem that nondegenerate fixed points are isolated
+It also contains the definitions of nondegenerate fixed points and their signs ({prf:ref}`def-nondegenerate-fixed-point`) and of maps that
+are close together with their derivatives ({prf:ref}`def-maps-close-with-derivatives`); the isolation of nondegenerate fixed points
 ({prf:ref}`prop-nondegenerate-fixed-points-are-isolated`); nondegeneracy along a periodic orbit and for multiples of the period
-({prf:ref}`prop-nondegenerate-periodic-orbits`); the sign of a fixed point in terms of eigenvalues
-({prf:ref}`prop-signs-of-fixed-points-of-iterates`); the theorems that nondegeneracy of all fixed points, or of all periodic points of
-bounded period, in a compact set is preserved by small perturbations ({prf:ref}`prop-nondegenerate-fixed-points-in-a-compact-set` and
-{prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved`); the comparison of the iterates of two maps that are close to each other
-({prf:ref}`lem-iterates-of-close-maps`); a condition under which a perturbation has no new periodic points
-({prf:ref}`cor-no-new-periodic-points`); the iterates of a map that is perturbed near one point of an orbit
-({prf:ref}`lem-perturbation-near-one-point-of-an-orbit`); and examples ({prf:ref}`ex-persistence-of-periodic-points`).
+({prf:ref}`prop-nondegenerate-periodic-orbits`); the signs in terms of the real eigenvalues
+({prf:ref}`prop-signs-of-fixed-points-of-iterates`); the theorems that small perturbations preserve the nondegeneracy of all fixed points in
+a compact set ({prf:ref}`prop-nondegenerate-fixed-points-in-a-compact-set`) and of all periodic points of a given period
+({prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved`); the comparison of the iterates of close maps
+({prf:ref}`lem-iterates-of-close-maps`); a condition under which no new periodic points arise ({prf:ref}`cor-no-new-periodic-points`); the
+iterates of a map that is changed near one point of an orbit ({prf:ref}`lem-perturbation-near-one-point-of-an-orbit`); and examples
+({prf:ref}`ex-persistence-of-periodic-points`).
 
 **Conventions.** The letter $E$ denotes a real Banach space, $B(E)$ is the algebra of its bounded operators with the operator norm, and $1$
 is the identity operator. An operator in $B(E)$ is *invertible* if it is bijective; its inverse is then bounded. For $x\in E$ and $r>0$ let
@@ -47,8 +46,10 @@ $D$. The sign $\operatorname{sgn}(t)$ of a real number $t$ is $1$, $0$, or $-1$.
 (sec-prs-nondegenerate)=
 ## Nondegenerate fixed points
 
-The fixed points of $f$ are the zeros of the map $x\mapsto x-f(x)$, whose derivative at $x$ is $1-Df(x)$. By the inverse function theorem a
-zero is stable if this derivative is invertible. This is the reason for the following definition.
+The fixed points of $f$ are the zeros of the map $x\mapsto x-f(x)$, whose derivative at $x$ is $1-Df(x)$. If $f$ is of class $C^1$ near a
+fixed point $x$ and this operator is invertible, then by the inverse function theorem ({prf:ref}`thm-inverse-function`) the equation
+$y-f(y)=s$ has exactly one solution $y$ near $x$ for every small $s\in E$. This solution is a fixed point of the map $f+s$. So $x$ survives
+if a small constant is added to $f$, and this is the reason for the following definition.
 
 :::{prf:definition} Nondegenerate fixed points and periodic points
 :label: def-nondegenerate-fixed-point
@@ -132,9 +133,13 @@ the $m$ polynomials $X-\zeta$ with $\zeta^m=1$. We substitute the matrix of $D$ 
 polynomial of $D$ at the numbers $\zeta$.
 :::
 
-In finite dimensions, by (3), a point that is nondegenerate for the period $km$ is also nondegenerate for the period $k$. The converse
-fails: a point that is nondegenerate for the period $k$ is degenerate for the period $2k$ if and only if $-1$ is an eigenvalue of $D$. This
-is the case in which orbits of twice the period can branch off; see [](#sec-period-doubling).
+A point that is nondegenerate for the period $km$ is also nondegenerate for the period $k$, because $1-D^m$ is the product of the operators
+$1-D$ and $1+D+\dots+D^{m-1}$, which commute. The converse fails: in finite dimensions a point that is nondegenerate for the period $k$ is
+degenerate for the period $2k$ if and only if $-1$ is an eigenvalue of $D$. This is the case in which orbits of twice the period can branch
+off; see [](#sec-period-doubling).
+
+The sign of a nondegenerate fixed point depends only on the real eigenvalues of the derivative. The next proposition also says how it
+changes if the map is replaced by one of its iterates.
 
 :::{prf:proposition} Signs and real eigenvalues
 :label: prop-signs-of-fixed-points-of-iterates
@@ -171,8 +176,8 @@ proves (2), and with $k=1$ the first claim of (1). The second claim of (1) is th
 (sec-prs-fixed-points)=
 ## Persistence of a fixed point
 
-The following estimate contains no map $f$. It says that a map $g$ whose derivative is close to an operator $T$ on a ball, and which moves
-the centre by a small amount, has exactly one fixed point in the ball if $1-T$ is invertible.
+The following lemma concerns a single map $g$ whose derivative is close to a fixed operator $T$ on a ball. If $1-T$ is invertible and $g$
+moves the centre of the ball by a small amount, then $g$ has exactly one fixed point in the ball.
 
 :::{prf:lemma} Fixed points near a given point
 :label: lem-fixed-points-near-a-point
@@ -205,6 +210,8 @@ fixed point of $g$ in $B[x,r]$, and the estimate holds. Finally $\|(1-Dg(y))-(1-
 {prf:ref}`prop-neumann-series`.
 :::
 
+If $f$ has a nondegenerate fixed point, the lemma applies to all maps that are close to $f$ near this point.
+
 :::{prf:theorem} Persistence of a nondegenerate fixed point
 :label: thm-persistence-of-a-fixed-point
 
@@ -232,8 +239,8 @@ $\frac m{1-cm}\leq2m\leq K$.
 $S\in B(E)$ with $\|S-T\|\leq\eta$. In (1) we can choose $c\leq\eta$. Then $\|Dg(y)-T\|\leq\eta$ for the fixed point $y$ of $g$.
 :::
 
-If one asks only that $g$ is close to $f$, without a condition on the derivative of $g$, then $g$ can have further fixed points near $x$
-({prf:ref}`ex-persistence-of-periodic-points`(4)). The continuity of $Df$ at $x$ cannot be omitted either
+If one asks only that the values of $g$ are close to those of $f$, without a condition on the derivatives, then $g$ can have further fixed
+points near $x$ ({prf:ref}`ex-persistence-of-periodic-points`(4)). The continuity of $Df$ at $x$ cannot be omitted either
 ({prf:ref}`ex-persistence-of-periodic-points`(5)).
 
 If the maps depend on a parameter, then the fixed point depends on the parameter as smoothly as the maps do.
@@ -263,7 +270,7 @@ The map $G(p,x)=x-F(p,x)$ on $W$ is of class $C^n$, with $D_1G=-D_1F$ and $D_2G=
 :::
 
 So $\xi(p)$ is a nondegenerate fixed point of the map $x\mapsto F(p,x)$, and it is the only fixed point of this map in $V$. The
-corresponding statement for a periodic orbit follows by applying the theorem to an iterate.
+corresponding statement for a periodic point follows by applying the theorem to the iterates of the maps $x\mapsto F(p,x)$.
 
 (sec-prs-compact-sets)=
 ## The fixed points in a compact set
@@ -345,8 +352,8 @@ The condition that the fixed points lie in the interior of $K$ cannot be omitted
 (sec-prs-periodic-points)=
 ## Periodic points
 
-The results on fixed points can be applied to the iterates of $f$, as soon as it is known that the iterates of close maps are close. For
-this the maps have to be compared along the orbits of the points of $K$.
+The results on fixed points can be applied to the iterates of $f$ as soon as it is known that the iterates of close maps are close. For this
+the maps have to be compared along the orbits of the points of $K$.
 
 :::{prf:lemma} Iterates of close maps
 :label: lem-iterates-of-close-maps
@@ -391,8 +398,8 @@ $x\in K$. By (1), applied to the maps $g_i$ and also to $f$ in the place of ever
 $f^k(x)$, and both derivatives converge to $D(f^k)(x)$. This is a contradiction.
 :::
 
-The next theorem says that nondegeneracy of periodic points in a compact set is an open condition. A point of period $d$ is regarded in it
-as a point of the period $dm$, where $m\geq1$ is given.
+The next theorem says that small perturbations preserve the nondegeneracy of the periodic points in a compact set. In it a point of period
+$d$ is regarded as a point of the period $dm$, where $m\geq1$ is given.
 
 :::{prf:theorem} Nondegeneracy of periodic points is preserved
 :label: thm-nondegeneracy-of-periodic-points-is-preserved
@@ -447,9 +454,8 @@ and gives a number $\varepsilon'>0$ such that all assertions hold if $g^k$ is $\
 {prf:ref}`lem-iterates-of-close-maps`(2) there is $\delta>0$ such that this is the case if $g$ is $\delta$-close to $f$ on $U$.
 :::
 
-This theorem, too, can be applied to finitely many periods $k$ at the same time.
-
-For a single periodic orbit one obtains the following statement, in which $k$ is the minimal period.
+This theorem, too, can be applied to finitely many periods $k$ at the same time. For a single periodic orbit one obtains the following
+statement, in which $k$ is the minimal period.
 
 :::{prf:corollary} Persistence of a periodic orbit
 :label: cor-persistence-of-a-periodic-orbit
@@ -474,7 +480,7 @@ $y$.
 :::
 
 In the next statement the points of period $k$ in $K$ need not lie in the interior of $K$. Instead it is assumed that they remain points of
-period $k$.
+period $k$ of the perturbed map, as they do if the map is changed only away from their orbits.
 
 :::{prf:corollary} No new periodic points
 :label: cor-no-new-periodic-points
@@ -544,8 +550,8 @@ $\rho_0>0$ with $c\rho_0\leq\eta$ such that $d(\varphi^j(y),\varphi^j(p))\leq\et
 we have $d(\varphi^j(y),p)\geq\eta\geq c\rho_0$.
 :::
 
-For the next theorem we need a perturbation $\psi$ that fixes $p$ and multiplies the derivative of $\varphi^k$ at $p$ by a number close to
-$1$. This moves all eigenvalues, except $0$, away from the unit circle at the same time.
+For the next theorem we need a map $\psi$ that fixes $p$ and multiplies the derivative of $\varphi^k$ at $p$ by a number. This moves all
+eigenvalues except $0$ at the same time, and only for finitely many of these numbers does one of them have absolute value $1$.
 
 :::{prf:theorem} Removing eigenvalues of absolute value one
 :label: thm-removing-eigenvalues-of-absolute-value-one
@@ -600,9 +606,10 @@ So the differences of the values and of the derivatives of $\varphi\circ\psi_t$ 
 :::
 
 The map $\varphi\circ\psi_t$ is of class $C^n$ if $\varphi$ is. An operator without eigenvalues of absolute value $1$ is also called
-hyperbolic, as in {prf:ref}`def-hyperbolic-toral-automorphism`, and the theorem says that an arbitrarily small perturbation makes a given
-periodic orbit hyperbolic. If $\varphi$ is of class $C^1$, then by {prf:ref}`cor-persistence-of-a-periodic-orbit` the new nondegenerate
-orbit persists under all further perturbations that are sufficiently small.
+hyperbolic, as in {prf:ref}`def-hyperbolic-toral-automorphism`. So the theorem says that a given periodic orbit of a map of class $C^1$
+becomes hyperbolic under suitable perturbations that are arbitrarily small together with their derivatives. By
+{prf:ref}`cor-persistence-of-a-periodic-orbit` the new orbit then persists under all further perturbations that are sufficiently small in
+this sense.
 
 :::{prf:example} Stable and unstable fixed points
 :label: ex-persistence-of-periodic-points
@@ -630,37 +637,48 @@ orbit persists under all further perturbations that are sufficiently small.
 1. Let $h(x)=x+2x^2\sin\frac1x$ for $x\neq0$ and $h(0)=0$. This function is differentiable on $\mathbb{R}$ with $h'(0)=1$, but it is not
    injective on any neighbourhood of $0$ ({prf:ref}`ex-inverse-implicit-functions`(3)). The map $f(x)=x-h(x)$ has the nondegenerate fixed
    point $0$, and for $s\in\mathbb{R}$ the fixed points of $f+s$ are the points $x$ with $h(x)=s$. So there are arbitrarily small $s$ for
-   which $f+s$ has two fixed points in a given neighbourhood of $0$, although $f$ and $f+s$ have the same derivative. The continuity of the
-   derivative at $x$ in {prf:ref}`thm-persistence-of-a-fixed-point` cannot be omitted.
+   which $f+s$ has at least two fixed points in a given neighbourhood of $0$, although $f$ and $f+s$ have the same derivative. So the
+   continuity of the derivative at $x$ in {prf:ref}`thm-persistence-of-a-fixed-point` cannot be omitted.
 :::
 
 % history
 
-Poincaré proved the persistence of periodic solutions in the first volume of his work on celestial mechanics, of 1892. He considers a system
-of differential equations that depends analytically on a parameter $\mu$ and whose coefficients have the period $2\pi$ in the time, and he
-assumes that for $\mu=0$ there is a solution of period $2\pi$. The solutions of this period are the zeros of the map that sends an initial
-value to its displacement after the time $2\pi$. If the functional determinant of this map is not zero, the periodic solution continues to
-exist for small $\mu$ and depends analytically on $\mu$ (no. 37, pp. 82–83 of {cite}`Poincare1892`). This corresponds to
-{prf:ref}`thm-continuation-of-fixed-points` for the map that sends an initial value to the value after the time $2\pi$. If the determinant
-vanishes, then a periodic solution can disappear only after it has merged with another one, so that they disappear in pairs, as the real
-roots of an algebraic equation do (p. 83 of {cite}`Poincare1892`). {prf:ref}`ex-persistence-of-periodic-points`(1) is the simplest case.
+Poincaré proved the persistence of periodic solutions in his memoir of 1890 on the three-body problem. He considers a system of differential
+equations that depends on a parameter $\mu$ and whose coefficients have the period $2\pi$ in the time, and he assumes that for $\mu=0$ there
+is a solution of period $2\pi$. The initial values of the solutions of this period are the zeros of a map $\psi$, the displacement during
+the time $2\pi$, which is holomorphic in $\mu$ and in the initial value. If the functional determinant of $\psi$ with respect to the initial
+value is not zero, then there is a periodic solution near the given one for every small $\mu$, and its initial value is a holomorphic
+function of $\mu$ (§ 9, pp. 88–92 of {cite}`Poincare1890TroisCorps`). This corresponds to {prf:ref}`thm-continuation-of-fixed-points` for
+the map that sends an initial value to the value after the time $2\pi$. If the determinant vanishes, then a periodic solution can disappear
+only after it has merged with another one, so that they disappear in pairs, as the real roots of an algebraic equation do (§ 9, p. 93 of
+{cite}`Poincare1890TroisCorps`). {prf:ref}`ex-persistence-of-periodic-points`(1) is the simplest case. The first volume of the work on
+celestial mechanics, of 1892, repeats both results (no. 37, pp. 82–83 of {cite}`Poincare1892`).
 
-Smale studied in 1963 the diffeomorphisms of a compact manifold. He calls a periodic point transversal if $1$ is not an eigenvalue of the
-derivative of the iterate, and elementary if no eigenvalue has absolute value $1$ (p. 105 of {cite}`Smale1963`). A transversal periodic
-point is what is called nondegenerate on this page. He proved that for every $p$ the diffeomorphisms whose periodic points of period at most
-$p$ are all elementary form an open and dense set (Theorem 5.2, p. 106 of {cite}`Smale1963`). The openness is proved by the argument with
-convergent sequences that is used here for {prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved`, and in the last step of the proof
-of density each of the finitely many periodic points is made elementary by a change of the diffeomorphism near this point (pp. 107–108 of
-{cite}`Smale1963`). In his survey of 1967 Smale refers for the theorem that generically all periodic points are hyperbolic also to a paper
-of Kupka of 1963 {cite:p}`Kupka1963`, which we have not seen (Theorem I.6.7, p. 779 of {cite}`Smale1967`). The survey contains the sign of a
-hyperbolic fixed point $p$ of a diffeomorphism $f$, the sign of $\det(1-Df(p))$, and expresses it by the dimension of the unstable manifold
-and the behaviour of the orientation on it (pp. 766–767 of {cite}`Smale1967`). This corresponds to
-{prf:ref}`prop-signs-of-fixed-points-of-iterates`. Brunovský used in 1970, for families of diffeomorphisms, the device of adding a small
-number to all eigenvalues at once in order to move them off the unit circle (p. 566 of {cite}`Brunovsky1970`); in
-{prf:ref}`thm-removing-eigenvalues-of-absolute-value-one` they are multiplied by a number close to $1$ instead.
+In 1958 Neimark studied the fixed points of maps of $n$ variables that depend on parameters. He observes that a fixed point can disappear
+only if the determinant of the derivative minus the identity vanishes (p. 95 of {cite}`Neimark1958`). He also finds that the index of a
+fixed point at which $1$ is not a characteristic root is $1$ or $-1$, according as the number of the real roots less than $1$ is even or odd
+((3.11), p. 101 of {cite}`Neimark1958`). This is the first claim of {prf:ref}`prop-signs-of-fixed-points-of-iterates`(1), because Neimark's
+index is the sign of {prf:ref}`def-nondegenerate-fixed-point`(3) multiplied by $(-1)^n$.
 
-The statements on perturbations that are close to a map only on a compact set, or near finitely many iterates of it, with their bijections
-between the periodic points, are those of the library Tau Ceti.
+Smale studied in 1963 the diffeomorphisms of class $C^r$ of a compact manifold, with $r>0$. He calls a periodic point transversal if $1$ is
+not an eigenvalue of the derivative of the iterate, and elementary if no eigenvalue has absolute value $1$ (p. 105 of {cite}`Smale1963`). A
+transversal periodic point is what is called nondegenerate on this page. He proved that for every $p$ the diffeomorphisms whose periodic
+points of period at most $p$ are all elementary form an open and dense set (Theorem 5.2, p. 106 of {cite}`Smale1963`). The openness is
+proved by the argument with convergent sequences that is used here for {prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved`. In the
+last step of the proof of density each of the finitely many periodic points is made elementary by a change of the diffeomorphism near this
+point (pp. 107–108 of {cite}`Smale1963`). For the theorem that generically all periodic points are hyperbolic, Smale's survey of 1967 refers
+to this paper and to a paper of Kupka of 1963 (Theorem (6.7) of Part I, p. 779 of {cite}`Smale1967`). We have not seen Kupka's paper
+{cite:p}`Kupka1963`. The survey defines the Lefschetz number of a hyperbolic fixed point $p$ of a diffeomorphism $f$ as the sign of
+$\det(1-Df(p))$, and it expresses this sign by the dimension of the unstable manifold and by the effect of $f$ on its orientation ((4.11) of
+Part I, pp. 766–767 of {cite}`Smale1967`).
+
+In a paper of 1970 on families of diffeomorphisms Brunovský considers a fixed point at which $1$ is a simple eigenvalue of the derivative,
+and he adds a small number to all other eigenvalues at once in order to move them off the unit circle (pp. 565–566 of
+{cite}`Brunovsky1970`). In {prf:ref}`thm-removing-eigenvalues-of-absolute-value-one` all eigenvalues are multiplied by the same number
+instead.
+
+The form in which the theorems on compact sets and on perturbations near one point of an orbit are stated on this page follows the library
+Tau Ceti.
 
 % formalisation-note
 
@@ -674,5 +692,6 @@ derivatives and signs along periodic orbits, and `Parametric/FixedPoint.lean` in
 iterates of a map that is perturbed near one point of an orbit are treated in `LocalPerturbation.lean`, and the perturbations of
 {prf:ref}`thm-removing-eigenvalues-of-absolute-value-one` in `NondegeneratePerturbation.lean`, both in `TauCeti/Dynamics/PeriodicPts`. The
 second file has a general linear map $B$ in the place of the multiplication by $t$. It proves that the prescribed powers of the derivative
-do not have the eigenvalue $1$, and it does not treat the other eigenvalues of absolute value $1$.
-{prf:ref}`cor-persistence-of-a-periodic-orbit` is not in these files.
+do not have the eigenvalue $1$, and it does not treat the other eigenvalues of absolute value $1$. The comparison of iterates is in
+`TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, and the signs of the determinants are in
+`TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`. {prf:ref}`cor-persistence-of-a-periodic-orbit` is not in these files.
