@@ -5,55 +5,46 @@ description: "Category theory and homological algebra, including functors, the Y
 (sec-about-category-theory)=
 # Category theory; homological algebra
 
-This area of [ModernMath](#sec-modernmath) is the area 18-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat the fundamentals of
-category theory: categories, functors, and natural transformations, the Yoneda
-lemma, limits and colimits, adjunctions and monads, additive, abelian, exact,
-and quasi-abelian categories, and their non-additive analogues, with their
-application to categories of Polish groups, sheaves on a space and on a
-site, and chain complexes with their homology. The other areas use its language, such as the categories of modules of
-the area [Associative rings and algebras](#sec-about-associative-rings) and the
-categories of topological groups of the area
-[Topological groups, Lie groups](#sec-about-topological-groups). Permanent
-tags assigned in this area begin with D; items that already had a tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 18-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/18-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with D; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/18-XX/) shows the area with its
-sub-areas and subjects. *18Axx General theory of categories and functors* gives the
-definitions of
-[categories](#sec-categories), [functors](#sec-functors), and
-[natural transformations](#sec-natural-transformations), with examples, duality, isomorphisms,
-monomorphisms, and epimorphisms, the passage of natural isomorphisms to limits, and
-[equivalences of categories](#sec-equivalences); it proves the [Yoneda lemma](#sec-yoneda) and
-treats universal properties, [limits, and colimits](#sec-limits), their
-[construction from products and equalisers, their preservation](#sec-constructing-limits), the
-commutation of filtered colimits with finite limits of sets, [adjunctions](#sec-adjunctions),
-their units and counits, reflective subcategories, and the
-[preservation of limits by right adjoints, the general and special adjoint functor theorems](#sec-adjoint-functor-theorems)
-with the Stone–Čech compactification. *18Cxx Categories and theories* treats
-[monads](#sec-monads), their Eilenberg–Moore and Kleisli categories, and Beck's monadicity
-theorem. *18Exx Categorical algebra* treats
-[additive and abelian categories](#sec-abelian-categories), Grothendieck categories and their
-injective objects, [exact categories](#sec-exact-categories),
-[quasi-abelian categories](#sec-quasi-abelian-categories), strict morphisms, exact functors,
-thick subcategories, and the left heart, and
-[regular, Barr-exact, homological, and semi-abelian categories](#sec-regular-categories) and the
-exact completion of a regular category; it then describes the
-[left heart of the category of abelian Polish groups](#sec-left-heart-polish) as the category of
-abelian groups with a Polish cover and Borel-definable homomorphisms, and the
-[exact completion of the category of all Polish groups](#sec-exact-completion-polish) in the
-same way. The strand also treats the [localisation of categories](#sec-localisation-of-categories)
- and the [calculus of fractions](#sec-calculus-of-fractions). *18Fxx Categories in geometry and topology* treats
-[presheaves and sheaves on a topological space](#sec-sheaves-on-spaces), stalks,
-[the associated sheaf, sheaves of abelian groups, and étale spaces](#sec-sheafification),
-[Grothendieck topologies and sites](#sec-sites), and
-[sheaves on a site, Grothendieck toposes, and Giraud's theorem](#sec-grothendieck-toposes).
-*18Gxx Homological algebra in category theory, derived categories and functors* treats
-[chain complexes](#sec-chain-complexes), chain homotopies, projective resolutions, and the functors $\mathrm{Tor}$ and
-$\mathrm{Ext}$, and [triangulated categories](#sec-triangulated-categories).
-*18Mxx Monoidal categories and operads* treats [monoidal categories,
-monoidal functors, and coherence](#sec-monoidal-categories). The [homology of groups](#sec-homology-of-groups) and the
-[singular homology of spaces](#sec-singular-homology) are treated in the areas of group theory and of algebraic topology.
+* [18Axx General theory of categories and functors](https://modernmath.com/msc/18Axx/):
+  categories, functors, natural transformations, equivalences, representable functors
+  and the Yoneda lemma, limits and colimits, pullback squares, adjunctions, the adjoint
+  functor theorems, comma categories, final functors, ends and coends, Kan extensions,
+  dense functors, special epimorphisms, images, subobjects, conservative functors,
+  separating families, the Karoubi envelope, quotient categories, and lifting properties
+  with weak factorisation systems.
+* [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): subgroupoids and the
+  core of a category, free groupoids, distributive, extensive, and adhesive categories,
+  subobject classifiers, and elementary toposes.
+* [18Cxx Categories and theories](https://modernmath.com/msc/18Cxx/): monads and their
+  algebras.
+* [18Dxx Categorical structures](https://modernmath.com/msc/18Dxx/): exponentiable
+  morphisms and locally Cartesian closed categories.
+* [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
+  categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
+  left heart of abelian Polish groups, the exact completion of the category of Polish
+  groups, and localisation with the calculus of fractions.
+* [18Fxx Categories in geometry and topology](https://modernmath.com/msc/18Fxx/):
+  presheaves and sheaves on a space, sheafification, Grothendieck topologies and sites,
+  and Grothendieck toposes.
+* [18Gxx Homological algebra in category theory, derived categories and functors](https://modernmath.com/msc/18Gxx/):
+  chain complexes and their homology, complexes in an abelian category and the long exact
+  cohomology sequence, the normalised chain complexes of simplicial objects, the Dold–Kan
+  correspondence, the homotopy category of complexes with its mapping cones,
+  complexes of morphisms, truncations, triangulated categories, derived categories,
+  derived functors, Ext groups, tensor products of complexes, and spectral sequences.
+* [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
+  categories.
+* [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
+  2-categories and bicategories, weak $n$-categories, model categories, their homotopy
+  categories, Reedy categories, simplicial sets, simplicial categories, quasicategories,
+  localizations, $(\infty,1)$-categories, and $\infty$-operads.
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of
 topological groups in [](#sec-left-heart-polish) and [](#sec-exact-completion-polish), and in
@@ -116,8 +107,10 @@ The left heart of the abelian Polish groups was described by Lupini {cite:p}`Lup
 and the exact completion of all Polish groups in a preprint of Lupini
 {cite:p}`LupiniExactCompletion2026` that has not been refereed.
 
-The pages on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016`, and
-those on categorical algebra and sheaves often the books of Borceux ({cite}`Borceux1994Vol2`;
+The pages on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016` and, from
+pullback squares to categories of presheaves, also those of Mac Lane {cite:p}`MacLane1998` and of
+Kashiwara and Schapira {cite:p}`KashiwaraSchapira2006`. Those on categorical algebra and sheaves
+often follow the books of Borceux ({cite}`Borceux1994Vol2`;
 {cite}`Borceux1994Vol3`). The informal treatment of size is that of Riehl (Remark 1.1.5 of
 {cite}`Riehl2016`); the seminar SGA 4 uses universes (Exposé I of
 {cite}`ArtinGrothendieckVerdier1972`). Semi-abelian categories are those of the book of Borceux

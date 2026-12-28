@@ -40,9 +40,9 @@ other sections]", gives no edge.
   `f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c`. It has 63
   areas, 534 sub-areas, 5,503 subjects and 503 hyphen classes.
 * `entries.tsv`: the MSC2020 codes of the pages (above).
-* `guides.yaml`: the reading guides of some classes (`03-XX` Mathematical logic and
-  foundations and its sub-areas, `46Lxx` Operator algebras, `03E15` Descriptive set theory), which `tools/pages.py` writes on their pages above the
-  classification. The file says what each field is.
+* `guides/<NN>.yaml`: the guides of the classes, one file for each area: that of the area, those of
+  all its sub-areas, and those of a few subjects. `tools/pages.py` writes them at the top of
+  their pages ("The guides", below).
 * `encoding-fixes.tsv`: the letters that the file's Latin-1 encoding lost, written
   as `?` (Łukasiewicz, Kreĭn, Erdős, Čech, ...): 12 classes, each in its text and
   its description. The restored letters come from MSC2020-SKOS
@@ -127,21 +127,18 @@ placement would suggest specialist coverage that its contents do not support.
 the pages of the tree into the site:
 
 * `/msc/<code>/` for every class (and every hyphen class, which cross-references can
-  point to): its place in the tree, **all its children**, its note, the
-  cross-references from it and to it, and a drawing of its neighbourhood in the
-  cross-reference graph. A subject's children are the pages of ModernMath placed
-  under it (rank 4); its page also lists the pages that have it as a secondary
-  code. The areas of `AREA_LAYOUT` in `tools/pages.py` (a pilot: `03-XX` alone) have a
-  page of another form, in the style of the MyST pages (`tools/area.css`, `tools/area.js`):
-  the guide of `guides.yaml` first, then the sub-areas, each with the text that the
-  introduction of the area (`myst/<area>/index.md`) gives it in its list of sub-areas, which
-  unfold to their subjects (without listing their individual pages), and the cross-references
-  last. Their sub-areas
-  (`/msc/03Cxx/`) and subjects (`/msc/03C07/`) have the same form: a sub-area lists its
-  subjects, which unfold to their pages, and a subject its pages, which unfold to a highlight
-  of each, read off its sources by `tools/highlights.py`; both list the pages under other
-  classes that have a secondary code there. The menu of both versions links to the areas and
-  the sub-areas, and the home page to the areas alone.
+  point to), all in one layout, in the style of the MyST pages (`tools/area.css`,
+  `tools/area.js`): the title and the note of the class, its guide, **all its children**, each of
+  which unfolds, the pages under other classes that have a secondary code there, the folders and
+  files of Mathlib on the class, the cross-references from it and to it, and a drawing of its
+  neighbourhood in the cross-reference graph. The page of an area has its sub-areas, each with
+  the text that the introduction of the area (`myst/<area>/index.md`) gives it in its list of
+  sub-areas, or, in an area that has no introduction yet, with the text of its guide; they unfold
+  to their subjects (without listing their individual pages). A sub-area has its subjects, which
+  unfold to their pages, and a subject its pages (rank 4), which unfold to a highlight of each,
+  read off its sources by `tools/highlights.py`. The menu of both versions links to the areas and
+  the sub-areas, and the home page to the areas alone. AGENTS.md, "The pages of areas, sub-areas
+  and subjects", gives the specification.
 * `/msc/`, the interactive tree and cross-reference graph (`tools/viewer.html`,
   styled by `tools/msc.css`): "ModernMath" shows the classes that the pages are
   placed under or name, with the pages as the outer ring, and "All of MSC2020"
@@ -172,9 +169,46 @@ breadcrumb at the top of the page: on the LaTeX site down to the subject of the 
 code (`crumbs_html`), on the MyST site the theme's own, down to the subject as in the
 menu (`menu()` in `myst/tools/site_map.py`).
 
-The sitemap (`tools/sitemap.py`) lists the classes that hold a page, the areas and
+The sitemap (`tools/sitemap.py`) lists the areas, the sub-areas, the subjects that hold a page and
 `SUBJECT_HUBS` (`tools/pages.py`). The pages of the other classes only repeat MSC2020 and
 are left out of it, but search engines may show them.
+
+## The guides
+
+Every area and every sub-area has a guide, in the file of its area: `guides/03.yaml` has those of
+`03-XX`, `03Bxx`, `03Cxx`, ..., in the order of MSC2020, and that of the subject `03E15` after the one of
+its sub-area. The build fails if one is missing. For example:
+
+```yaml
+03Cxx:
+  title: Model theory
+  topics: structures, ultraproducts, and types
+  description: >-
+    What search engines show under the title, in at most 160 characters.
+  about:
+    - >-
+      One to three short paragraphs, with links to [pages](03-mathematical-logic/40-types)
+      and to [classes](03Exx), and formulas \(a^2\).
+  start:
+    - heading: The name of a group of pages
+      entries:
+        - entry: 03-mathematical-logic/40-types
+          text: The name of the page
+          about: One line on what the page has.
+```
+
+* `title` and `topics` make the title of the page in search results; the heading of the page is
+  the title of the class in MSC2020.
+* `about` says what the class is, and only what the pages that it names state. If the class holds no
+  page yet, it says what the class is for, in the words of its subjects in MSC2020: "This
+  sub-area is for ...". In an area without a folder in `myst/` every sub-area begins so, because
+  the page of the area takes its text from there.
+* `start` is only for sub-areas and subjects, and a sub-area has it from six pages on.
+
+The guide of a sub-area that holds pages names at least one of them. So change the guide when
+its sub-area gets its first page, and when a page is added, moved or removed that the
+guide should name. AGENTS.md, "The pages of areas, sub-areas and subjects", gives the rules in full;
+`tools/pages.py` (`guides`) and `latex/tools/tests/test_guides.py` check them.
 
 ## Updating
 

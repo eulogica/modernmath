@@ -109,10 +109,11 @@ def jitter(key, salt=""):
 
 
 def read_certificates(folder=None):
-    """label -> (coverage, reviewed) from the certificates certify.py writes that are not
-    stale (formal.read_certificates; its default folder when folder is None)."""
+    """label -> (coverage, reviewed) from the certificates certify.py writes that are
+    current: authenticated at this build, not stale and consistent with the repository
+    (formal.read_certificates; its default folder when folder is None)."""
     return {label: (c.get("coverage", "part"), c["reviewed"])
-            for label, c in formal.read_certificates(folder).items() if not c["stale"]}
+            for label, c in formal.read_certificates(folder).items() if c["current"]}
 
 
 def read_ledger():

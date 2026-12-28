@@ -1,5 +1,5 @@
-/* The pages of the areas of AREA_LAYOUT (/msc/03-XX/), of their sub-areas and of their subjects, written by
-   area_page() in msc/tools/pages.py: the look of the MyST pages, whose theme gives the colours, the sizes and
+/* The pages of the classes of MSC2020 (/msc/03-XX/, /msc/03Cxx/, /msc/03C07/), written by
+   page() in msc/tools/pages.py: the look of the MyST pages, whose theme gives the colours, the sizes and
    the places used here. Loaded after msc.css, which draws the lists of classes and the
    neighbourhood in the cross-reference graph; the colours below replace its own. */
 :root{--bg:light-dark(#ffffff,#1c1917);--ink:light-dark(#111827,#ffffff);--text:light-dark(#44403c,#d6d3d1);--mute:light-dark(#4b5563,#b3b0ad);--line:light-dark(#e5e7eb,#44403c);--strong:light-dark(#d1d5db,#6b7280);--panel:light-dark(#f9fafb,#292524);--surface:light-dark(#f3f4f6,#1e293b);--field:light-dark(#f9fafb,#334155);--link:light-dark(#1d4ed8,#60a5fa);--under:light-dark(#60a5fa,#3b82f6);--shadow:light-dark(rgb(0 0 0/.12),rgb(0 0 0/.35))}
@@ -99,7 +99,7 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .sub .held>li{margin:0 0 6px}
 .area .sub .held>li>a{color:var(--ink);font-weight:600;text-decoration:none}
 .area .sub .held>li>a:hover{text-decoration:underline}
-.sub .pages,.sub .named{columns:2 18rem;column-gap:28px}
+.sub .named{columns:2 18rem;column-gap:28px}
 .sub .pages li,.sub .named li{break-inside:avoid;padding:2px 0;line-height:24px}
 .sub h4{font-size:14px;line-height:20px;font-weight:500;color:var(--mute);margin:4px 0 6px}
 .sub .empty{columns:2 18rem;column-gap:28px;font-size:14px;line-height:20px}
@@ -115,6 +115,7 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .area .sub.none-yet h3 a{color:var(--mute);text-decoration-color:var(--strong)}
 .entry .n{color:var(--mute)}
 .entry .body p{max-width:46rem;margin:0 0 12px}
+.entry .body mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:2px 0}
 
 /* The pages under other classes that belong to a sub-area or a subject too */
 .related>p{color:var(--mute);margin:-8px 0 10px}
@@ -129,6 +130,11 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
 .area .xref h3{font-size:16px;margin-bottom:6px}
 .area .list a{color:var(--text)}
 .area .list .code{color:var(--ink)}
+/* The folders and files of Mathlib, one on a line */
+.area .mathlib .about{color:var(--mute);font-size:15px;line-height:22px;margin:10px 0}
+.area .mathlib .list li>a:has(code),.area .mathlib .list .n a{display:block;padding:3px 4px}
+.area .mathlib .list .n{display:block;padding-bottom:6px}
+.area .mathlib code{overflow-wrap:anywhere}
 .area figure.hood{border-radius:6px;padding:12px 14px}
 .area figure.hood svg{max-width:660px;margin:0 auto}
 .area figcaption{line-height:20px}
@@ -140,6 +146,11 @@ header.site .lens{display:none;width:40px;height:40px;border-radius:8px;backgrou
   .layout{display:block;max-width:60rem;padding:0 32px}
   .side{display:none;position:fixed;z-index:29;left:0;top:60px;bottom:0;height:auto;width:min(75vw,350px);padding:16px;background:var(--bg);box-shadow:4px 0 18px var(--shadow)}
   .menu-open .side{display:block}
+}
+/* Room for the five items of the top menu, which would run into the search box. */
+@media(min-width:1024px) and (max-width:1279px){
+  header.site nav{gap:0 16px;margin-left:12px}
+  header.site form.mm-search{width:14rem}
 }
 @media(max-width:1023px){
   header.site nav{display:none}

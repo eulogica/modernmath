@@ -5,15 +5,14 @@ description: "Integral transforms: the Laplace transform of functions and measur
 (sec-about-integral-transforms)=
 # Integral transforms, operational calculus
 
-This area of [ModernMath](#sec-modernmath) is the area 44-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat transforms that are given by integrals, such as the Laplace
-transform. Permanent tags assigned in this area begin with Z8.
+This area of [ModernMath](#sec-modernmath) is the area 44-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/44-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with Z8.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/44-XX/) shows the area with its
-sub-areas and subjects.
-*44Axx Integral transforms, operational calculus* treats [the Laplace transform of functions and
-of measures](#sec-laplace-transform).
+* [44Axx Integral transforms, operational calculus](https://modernmath.com/msc/44Axx/):
+  the Laplace transform.
 
 The [Fourier transform](#sec-fourier-tempered-distributions) is on a page of the area [Functional
 analysis](#sec-about-functional-analysis), and the transforms of time-frequency analysis are in

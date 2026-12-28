@@ -1,20 +1,4 @@
-# Reading guides: for a class of MSC2020 whose page at /msc/<code>/ is a subject that
-# readers look for, what the subject is and the entries to start with. msc/tools/pages.py
-# writes a guide above the class's place in the tree, its children and its
-# cross-references, which stay as they are for every class. An area of AREA_LAYOUT (pages.py)
-# and each of its sub-areas open with their guides.
-#
-#   title        the heading of the page and the first words of its browser-tab title
-#   topics       the rest of the browser-tab title
-#   description  the search description, plain text of at most 160 characters
-#   about        paragraphs; [text](stem) links to an entry, named by its stem (entries.tsv),
-#                and [text](03E15) to the page of a class
-#   start        groups of entries, each with its link text and what the reader finds there;
-#                left out for a sub-area with few entries, which its page lists right below, and
-#                for an area of AREA_LAYOUT, whose page goes on to its sub-areas
-#
-# The rules for content apply (AGENTS.md): a guide says only what its entries state and, of
-# what a sub-area is for, what the titles of its subjects in MSC2020 say.
+# The reading guides of the area 03-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 03-XX:
   title: Mathematical logic and foundations
   topics: model theory, computability, and set theory
@@ -223,100 +207,6 @@
         - entry: 03-mathematical-logic/09-borel-reducibility
           text: Borel reducibility
           about: Reductions and embeddings between equivalence relations.
-03Fxx:
-  title: Proof theory and constructive mathematics
-  topics: ordinal notations and Presburger arithmetic
-  description: >-
-    Proof theory and constructive mathematics in ModernMath: ordinal notations and fundamental
-    sequences, and Presburger arithmetic with its semilinear sets.
-  about:
-    - >-
-      This sub-area is for the structure and the complexity of proofs, formal systems of
-      arithmetic and their incompleteness, and intuitionistic and constructive mathematics.
-    - >-
-      An [ordinal notation](03-mathematical-logic/58-ordinal-notations) writes an ordinal below
-      \(\varepsilon_0\), the least solution of \(\omega^\varepsilon=\varepsilon\), as a finite
-      expression, so that the comparison and the arithmetic of ordinals become computations.
-      [Presburger arithmetic](03-mathematical-logic/59-presburger-arithmetic) is the first-order
-      theory of the natural numbers with addition and without multiplication, and the sets that
-      can be defined in it are the semilinear sets.
-03Gxx:
-  title: Algebraic logic
-  topics: Heyting algebras
-  description: >-
-    Algebraic logic in ModernMath: Heyting algebras, which are to intuitionistic propositional
-    logic what Boolean algebras are to classical propositional logic.
-  about:
-    - >-
-      This sub-area is for the algebras that belong to systems of logic, such as Boolean,
-      cylindric, and Łukasiewicz algebras, and for quantum logic and categorical logic.
-    - >-
-      [Heyting algebras](03-mathematical-logic/61-heyting-algebras) are to intuitionistic
-      propositional logic what Boolean algebras are to classical propositional logic: meet, join,
-      and the operation \(\Rightarrow\) interpret conjunction, disjunction, and implication. The
-      open subsets of a topological space form a Heyting algebra.
-03Hxx:
-  title: Nonstandard models
-  topics: hyperreal numbers and infinitesimals
-  description: >-
-    Nonstandard models in ModernMath: the hyperreal numbers, an ultrapower of the real numbers
-    with infinitely large and infinitely small elements.
-  about:
-    - >-
-      The [hyperreal numbers](03-mathematical-logic/60-hyperreal-numbers) form an ordered field
-      that contains the real numbers together with infinitely large and infinitely small
-      numbers. It is built as an ultrapower of the real numbers, and it is the field in which
-      nonstandard analysis does calculus with infinitesimals.
-    - >-
-      This sub-area is also for nonstandard models of arithmetic, and for the applications of
-      nonstandard models, for instance in economics and in physics.
-46Lxx:
-  title: Operator algebras
-  topics: C*-algebras and von Neumann algebras
-  description: >-
-    An introduction to operator algebras: what C*-algebras and von Neumann algebras are,
-    how they differ, and where to start reading, with definitions and proofs.
-  about:
-    - >-
-      The operator algebras of this subject are algebras of bounded operators on a Hilbert
-      space that contain the adjoint of each of their elements. There are two main kinds.
-      A C*-algebra of operators is closed in the norm; a von Neumann algebra contains the
-      identity and is closed in the weak operator topology, so it is also a C*-algebra.
-    - >-
-      C*-algebras can be defined without a Hilbert space, by the C*-identity
-      \(\|a^*a\|=\|a\|^2\), and every one of them is isomorphic to an algebra of operators.
-      The commutative ones are the algebras \(C_0(X)\) of continuous functions.
-      [The enveloping von Neumann algebra](46-functional-analysis/32-w-star-algebras)
-      of a C*-algebra connects the two theories.
-  start:
-    - heading: C*-algebras
-      entries:
-        - entry: 46-functional-analysis/22-cstar-algebras
-          text: C*-algebras and the C*-identity
-          about: The definition, and the first examples, algebras of operators and of continuous functions.
-        - entry: 46-functional-analysis/23-commutative
-          text: Commutative C*-algebras and the functional calculus
-          about: Commutative C*-algebras as algebras of functions, and continuous functions of a normal element.
-        - entry: 46-functional-analysis/29-states
-          text: States and the Gelfand–Naimark–Segal construction
-          about: Why every C*-algebra is an algebra of operators on a Hilbert space.
-        - entry: 46-functional-analysis/41-af-algebras
-          text: AF algebras and their classification
-          about: Limits of finite-dimensional C*-algebras, Bratteli diagrams, and Elliott's theorem.
-    - heading: Von Neumann algebras
-      entries:
-        - entry: 46-functional-analysis/27-von-neumann
-          text: Von Neumann algebras and the double commutant theorem
-          about: The weak and strong operator topologies, the definition, and the density theorems.
-        - entry: 46-functional-analysis/30-spectral-theorem
-          text: The spectral theorem and the Borel functional calculus
-          about: Normal operators as integrals against projection-valued measures.
-        - entry: 46-functional-analysis/35-type-classification
-          text: The types I, II, and III of von Neumann algebras
-          about: The classification by types, from the comparison of projections.
-        - entry: 46-functional-analysis/39-factors
-          text: Examples of factors
-          about: Factors from groups and their actions, and the hyperfinite factor of type II₁.
 03E15:
   title: Descriptive set theory
   topics: standard Borel spaces and Borel reducibility
@@ -364,3 +254,50 @@
         - entry: 03-mathematical-logic/23-turbulence
           text: Turbulence
           about: Hjorth's obstruction to classification by countable structures.
+03Fxx:
+  title: Proof theory and constructive mathematics
+  topics: ordinal notations and Presburger arithmetic
+  description: >-
+    Proof theory and constructive mathematics in ModernMath: ordinal notations and fundamental
+    sequences, and Presburger arithmetic with its semilinear sets.
+  about:
+    - >-
+      This sub-area is for the structure and the complexity of proofs, formal systems of
+      arithmetic and their incompleteness, and intuitionistic and constructive mathematics.
+    - >-
+      An [ordinal notation](03-mathematical-logic/58-ordinal-notations) writes an ordinal below
+      \(\varepsilon_0\), the least solution of \(\omega^\varepsilon=\varepsilon\), as a finite
+      expression, so that the comparison and the arithmetic of ordinals become computations.
+      [Presburger arithmetic](03-mathematical-logic/59-presburger-arithmetic) is the first-order
+      theory of the natural numbers with addition and without multiplication, and the sets that
+      can be defined in it are the semilinear sets.
+03Gxx:
+  title: Algebraic logic
+  topics: Heyting algebras
+  description: >-
+    Algebraic logic in ModernMath: Heyting algebras, which are to intuitionistic propositional
+    logic what Boolean algebras are to classical propositional logic.
+  about:
+    - >-
+      This sub-area is for the algebras that belong to systems of logic, such as Boolean,
+      cylindric, and Łukasiewicz algebras, and for quantum logic and categorical logic.
+    - >-
+      [Heyting algebras](03-mathematical-logic/61-heyting-algebras) are to intuitionistic
+      propositional logic what Boolean algebras are to classical propositional logic: meet, join,
+      and the operation \(\Rightarrow\) interpret conjunction, disjunction, and implication. The
+      open subsets of a topological space form a Heyting algebra.
+03Hxx:
+  title: Nonstandard models
+  topics: hyperreal numbers and infinitesimals
+  description: >-
+    Nonstandard models in ModernMath: the hyperreal numbers, an ultrapower of the real numbers
+    with infinitely large and infinitely small elements.
+  about:
+    - >-
+      The [hyperreal numbers](03-mathematical-logic/60-hyperreal-numbers) form an ordered field
+      that contains the real numbers together with infinitely large and infinitely small
+      numbers. It is built as an ultrapower of the real numbers, and it is the field in which
+      nonstandard analysis does calculus with infinitesimals.
+    - >-
+      This sub-area is also for nonstandard models of arithmetic, and for the applications of
+      nonstandard models, for instance in economics and in physics.

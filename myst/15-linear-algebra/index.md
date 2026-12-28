@@ -1,34 +1,26 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, and tensor, symmetric, exterior, and Clifford algebras."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, pin and spin groups, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
 ---
 
 (sec-about-linear-algebra)=
 # Linear and multilinear algebra; matrix theory
 
-This area of [ModernMath](#sec-modernmath) is the area 15-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat vector spaces over a field, the linear maps between them,
-matrices, bilinear and quadratic forms, and tensor products of modules, with the algebras that are
-constructed from them. Permanent tags assigned in this area begin with P.
+This area of [ModernMath](#sec-modernmath) is the area 15-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/15-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with P.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the
-[tree of ModernMath](https://modernmath.com/msc/15-XX/) shows the area with its
-sub-areas and subjects.
-*15Axx Basic linear algebra* treats [linear independence, bases, the dimension of a vector space,
-and the rank–nullity theorem](#sec-bases-and-dimension); [determinants over commutative
-rings](#sec-determinants); [dual spaces and transposes](#sec-algebraic-dual-spaces); [matrices of
-linear maps and the rank](#sec-matrices-of-linear-maps); [Gaussian elimination and systems of linear
-equations](#sec-gaussian-elimination); [block matrices and Schur
-complements](#sec-schur-complements); [eigenvalues, the characteristic polynomial, and the minimal
-polynomial](#sec-eigenvalues); [diagonalisable and semisimple endomorphisms and the
-Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms);
-and [quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms). Further pages of
-this sub-area treat [tensor products of modules over commutative rings](#sec-tensor-products-of-modules); [extension of scalars and tensor
-products of algebras](#sec-tensor-products-of-algebras); [direct limits and products of tensor products and
-the vanishing of tensors](#sec-vanishing-of-tensors); [linearly disjoint submodules and
-fields](#sec-linearly-disjoint-submodules); [tensor algebras and symmetric
-algebras](#sec-tensor-and-symmetric-algebras); [the exterior algebra and its relation with
-determinants](#sec-exterior-algebra); and [the Clifford algebras of quadratic
-forms](#sec-clifford-algebras).
+* [15Axx Basic linear algebra](https://modernmath.com/msc/15Axx/): bases and dimension,
+  dual spaces, matrices and their rank, Gaussian elimination, Schur complements,
+  determinants, eigenvalues, Gershgorin's circle theorem, diagonalisation with the
+  Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor
+  products of modules, of algebras, and of bilinear and quadratic forms, Kronecker
+  products, the tensor, symmetric, exterior, and Clifford algebras, and the pin and spin
+  groups.
+* [15Bxx Special matrices](https://modernmath.com/msc/15Bxx/): Hermitian and positive
+  definite matrices, permutation matrices and stochastic matrices, circulant matrices
+  and Hadamard matrices, and totally unimodular and totally nonnegative matrices.
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
 [ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).
@@ -39,7 +31,10 @@ and [Schauder bases](#sec-schauder-bases). That area also contains [tensor produ
 Banach spaces](#sec-projective-tensor-norm). These, the [tensor products of Hilbert
 spaces](#sec-tensor-products-operators), and those of [C*-algebras](#sec-tensor-products) are
 completions of the tensor products of this area. The [spectral theorem](#sec-hilbert-space-operators) for
-symmetric operators on a finite-dimensional inner product space is in the area Operator theory.
+symmetric operators on a finite-dimensional inner product space is in the area Operator theory. The
+[groups of matrices that preserve a form](#sec-unitary-orthogonal-and-symplectic-groups) are in the area
+Group theory and generalizations, and [lattices with a form](#sec-dual-lattices) are in the area Number
+theory.
 
 **Conventions.** Vector spaces are over an arbitrary field, usually written $K$, which is
 commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a

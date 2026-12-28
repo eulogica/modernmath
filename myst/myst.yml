@@ -24,6 +24,9 @@ project:
     - ../references/banach-spaces.bib
     - ../references/c-star-algebras.bib
     - ../references/topological-dynamics.bib
+  # Halves the memory that mystmd needs, which grows with every page (AGENTS.md).
+  plugins:
+    - tools/compact-formulas.mjs
   numbering:
     enumerator: "%s"
   toc:
@@ -193,6 +196,8 @@ site:
           url: https://modernmath.com/atlas/
     - title: LaTeX version
       url: https://modernmath.com/latex/
+    - title: Privacy
+      url: https://modernmath.com/privacy/
   options:
     # Each part is a folder: modernmath.com/<part>/<entry>.
     folders: true

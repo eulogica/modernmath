@@ -5,43 +5,40 @@ description: "Complex analysis and Riemann surfaces: holomorphic functions, Cauc
 (sec-about-complex-variable)=
 # Functions of a complex variable
 
-This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat the theory
-of holomorphic functions, from the complex derivative and Cauchy's integral formula to the
-maximum modulus principle and the Schwarz lemma, the classification of Riemann surfaces up to conformal
-equivalence, measured by Borel reducibility, the Riemann surfaces and limit
-sets of Fuchsian groups, and the Kleinian groups.
-Permanent tags assigned in this area begin with I; items that already had a tag
+This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/30-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/30-XX/) shows the area with
-its sub-areas and subjects. *30Axx General properties of functions of one complex
-variable* treats holomorphic
-functions, the Cauchy–Riemann equations, and power series
-([](#sec-holomorphic-functions)). *30Cxx Geometric function theory* treats the
-identity theorem, the maximum modulus principle, and the open mapping theorem
-([](#sec-maximum-modulus-principle)); the maximum principle for unbounded
-regions, with the three lines theorem ([](#sec-phragmen-lindelof-principle)); and the
-[Schwarz lemma](#sec-schwarz-lemma) and its invariant form, the Schwarz–Pick lemma, together with the
-automorphisms of the disc.
-*30Dxx Entire and meromorphic functions of one complex variable, and related topics*
-treats Liouville's theorem, the fundamental theorem of algebra, removable singularities, and
-limits of holomorphic functions ([](#sec-liouville-theorem)). *30Exx Miscellaneous topics of analysis in the complex plane*
-treats path integrals, Cauchy's integral theorem and
-integral formula, and the Taylor series of a holomorphic function
-([](#sec-cauchy-integral-formula)). *30Fxx Riemann surfaces* treats the
-[classification of Riemann surfaces](#sec-riemann-surfaces-classification),
-whose main result is that conformal equivalence of Riemann
-surfaces is Borel bireducible with the universal countable Borel equivalence
-relation. It also treats the discrete groups of isometries of the hyperbolic plane,
-the Fuchsian groups: their [cusps](#sec-fuchsian-cusps), [Jørgensen's
-inequality and the thick part](#sec-jorgensen-inequality), their
-[limit sets](#sec-limit-sets-fuchsian), and the
-[compact Riemann surfaces that they define](#sec-fuchsian-riemann-surfaces),
-with the genus and the area. The [Kleinian groups](#sec-kleinian-groups)
-are the discrete groups of matrices that act on hyperbolic three-space. Their
-[fundamental domains and their covolume](#sec-covolume-kleinian-groups) are treated on a page of their own.
+* [30Axx General properties of functions of one complex variable](https://modernmath.com/msc/30Axx/):
+  holomorphic functions, with the Cauchy–Riemann equations.
+* [30Bxx Series expansions of functions of one complex variable](https://modernmath.com/msc/30Bxx/):
+  power series and their behaviour at the boundary, analytic continuation, Dirichlet
+  series, completeness problems, and continued fractions.
+* [30Cxx Geometric function theory](https://modernmath.com/msc/30Cxx/): the maximum
+  modulus principle, the Phragmén–Lindelöf principle with the three lines theorem, and
+  the Schwarz lemma.
+* [30Dxx Entire and meromorphic functions of one complex variable, and related topics](https://modernmath.com/msc/30Dxx/):
+  Liouville's theorem and removable singularities.
+* [30Exx Miscellaneous topics of analysis in the complex plane](https://modernmath.com/msc/30Exx/):
+  Cauchy's integral theorem and Cauchy's integral formula.
+* [30Fxx Riemann surfaces](https://modernmath.com/msc/30Fxx/): the classification of
+  Riemann surfaces, Fuchsian groups with their cusps, limit sets, and Riemann surfaces,
+  Jørgensen's inequality, and Kleinian groups with their covolume.
+* [30Gxx Generalized function theory](https://modernmath.com/msc/30Gxx/):
+  non-Archimedean, finely holomorphic, pseudoanalytic, and discrete analytic functions,
+  and functions of hypercomplex variables.
+* [30Hxx Spaces and algebras of analytic functions of one complex variable](https://modernmath.com/msc/30Hxx/):
+  Hardy spaces, Bergman spaces, Besov spaces, Bloch spaces, and others, algebras of
+  analytic functions, and corona theorems.
+* [30Jxx Function theory on the disc](https://modernmath.com/msc/30Jxx/): inner
+  functions and Blaschke products.
+* [30Kxx Universal holomorphic functions of one complex variable](https://modernmath.com/msc/30Kxx/):
+  universal Taylor series, universal Dirichlet series, and compositional universality.
+* [30Lxx Analysis on metric spaces](https://modernmath.com/msc/30Lxx/): geometric
+  embeddings, quasiconformal mappings, and inequalities.
 
 The pages on holomorphic functions rest on the basic theory of Banach spaces and of the
 integral of functions with values in them ([](#sec-hahn-banach) and

@@ -176,7 +176,7 @@ def link_breadcrumbs(site):
     """Link the items of the breadcrumb that the menu opens at a page in the tree of ModernMath,
     in the scripts of the theme; whether they had the breadcrumb as expected here.
 
-    An area of AREA_LAYOUT (msc/tools/pages.py) and its sub-areas open their pages at /msc/,
+    An area and its sub-areas open their pages at /msc/ (menu_page() in msc/tools/pages.py),
     which are not MyST pages, and the theme links the items of the breadcrumb to MyST pages
     only. It writes the breadcrumb twice, as it does the heading in rename_bibliography.
     reloadDocument has the browser open the page: the theme would look for a MyST page."""
@@ -198,11 +198,11 @@ def link_breadcrumbs(site):
 
 
 def menu_addresses():
-    """The areas and the sub-areas that open their pages in the tree of ModernMath in the menu:
-    the address of each, by its title there."""
+    """The areas and the sub-areas that hold pages, which open their pages in the tree of
+    ModernMath in the menu: the address of each, by its title there."""
     items = [(title, msc_pages.menu_page(part)) for part, title, _ in layout.PARTS]
     items += [(title, msc_pages.menu_page(layout.part_of(stem), title.split()[0])) for stem, title in layout.strands()]
-    return {title: f"{ORIGIN}{msc_pages.url(code)}" for title, code in items if code}
+    return {title: f"{ORIGIN}{msc_pages.url(code)}" for title, code in items}
 
 
 def breadcrumb_links(body, addresses):
@@ -253,7 +253,9 @@ def opening_sentences(text):
     lines = re.split(r"^# .*$", text, maxsplit=1, flags=re.M)[-1].strip()
     first = next((p for p in re.split(r"\n\s*\n", lines)
                   if p.strip() and not re.match(r"[(%:`|#!+-]|\*By ", p.strip())), "")
-    return re.split(r"(?<=[.?!])(?<!\b[A-Z]\.)\s+(?=[A-Z$])", " ".join(first.split()))
+    # The full stop of a sentence that ends with a displayed formula is inside the formula.
+    return re.split(r"(?<=[.?!])(?<!\b[A-Z]\.)\s+(?=[A-Z]|\$[^$])|(?<=[.?!] \$\$)\s+(?=[A-Z]|\$[^$])",
+                    " ".join(first.split()))
 
 
 def opening_of(text):
