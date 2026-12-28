@@ -59,7 +59,10 @@
       space into a tower of disjoint preimages of one set, if almost no point is periodic. The
       [Kolmogorov–Sinai entropy](37-dynamical-systems/81-kolmogorov-sinai-entropy) of a map is
       the supremum of the mean information per step that finite partitions of the space give
-      about the orbits; isomorphic maps have the same entropy.
+      about the orbits; isomorphic maps have the same entropy. One
+      [generating partition](37-dynamical-systems/83-generating-partitions) of finite entropy
+      is enough to compute it, for example for
+      [Bernoulli and Markov shifts](37-dynamical-systems/84-entropy-of-bernoulli-and-markov-shifts).
     - >-
       A continuous map of a nonempty compact Hausdorff space into itself has an
       [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).

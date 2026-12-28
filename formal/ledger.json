@@ -276174,6 +276174,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.IsIrreducible.eq_of_mulVec_eq_smul_of_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.eq_zero_of_mulVec_eq_smul_of_dotProduct_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.exists_eq_smul_of_mulVec_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.exists_mulVec_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.exists_pos_eq_smul_of_mulVec_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.exists_vecMul_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.pos_of_mulVec_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.rootMultiplicity_charpoly_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "thm:perron-frobenius-for-irreducible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.IsIrreduciblyDiagDominant",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/IrreduciblyDiagDominant.lean",
@@ -278527,7 +278631,9 @@
   "kind": "theorem",
   "line": 375,
   "labels": [
-   "cor:positive-eigenvectors"
+   "cor:positive-eigenvectors",
+   "thm:entropy-of-the-parry-measure",
+   "thm:perron-frobenius-for-irreducible-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -278867,6 +278973,20 @@
   "line": 317,
   "labels": [
    "thm:separated-sets-that-meet-every-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasurableEquiv.measureEntropy_eq_zero_of_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/InvertibleGenerator.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:one-sided-generators-and-entropy-zero",
+   "thm:one-sided-generators-of-invertible-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -279849,6 +279969,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.measurePreserving_shift_markovChainLaw_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/MarkovChain/Stationary.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:markov-chains-and-the-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.measure_dynEntourage_dist_lt_ball",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/TopologicalEntropy/AdditiveBowen.lean",
@@ -280239,6 +280372,19 @@
   "labels": [
    "cor:bijective-maps-as-kakutani-towers-for-finite-measures",
    "cor:visits-in-both-directions-for-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.mulShift_zpow",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Constructions/FullShift/Shift.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:two-sided-extension-of-an-invariant-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -284463,6 +284609,19 @@
   "line": 221,
   "labels": [
    "thm:ergodicity-and-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.Kernel.invariant_iff_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Kernel/Invariance.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "prop:markov-chains-and-the-shift"
   ],
   "sha256": null,
   "group": 2,
@@ -305386,6 +305545,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsMeasureOfMaximalEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Entropy/Pressure/Equilibrium/Basic.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:measure-of-maximal-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsMixingOfOrder",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MixingOfOrder.lean",
@@ -307605,13 +307777,79 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.MeasureEntropyExamples.atomInformation_div_iteratedPartitionLabel_fairBernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Information.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "ex:mean-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureEntropyExamples.measureEntropy_fairBernoulli",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Generator.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "ex:markov-measures-with-two-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureEntropyExamples.measureEntropy_fairBernoulliTwoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/TwoSidedGenerator.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "ex:markov-measures-with-two-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureEntropyExamples.measureEntropy_fixedPointMixture",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/FixedPointMixture.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "ex:mean-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureEntropyExamples.measureEntropy_markovChainLaw_fairBit_twoStateChain",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Computations.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "ex:markov-measures-with-two-letters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MeasureEntropyExamples.measureEntropy_rotation",
   "source": "tauceti",
   "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean",
   "kind": "theorem",
   "line": 31,
   "labels": [
-   "ex:entropy-of-affine-circle-maps"
+   "ex:entropy-of-affine-circle-maps",
+   "ex:generating-partitions"
   ],
   "sha256": null,
   "group": 2,
@@ -307625,6 +307863,19 @@
   "line": 50,
   "labels": [
    "ex:relative-square-over-the-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureEntropyExamples.measurePreserving_shift_fixedPointMixture",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/FixedPointMixture.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "ex:mean-information"
   ],
   "sha256": null,
   "group": 2,
@@ -312161,6 +312412,241 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ParryData.ae_mem_sftOneSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:parry-measure-on-the-topological-markov-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.ae_mem_sftTwoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:parry-measure-on-the-topological-markov-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.exists_isMeasureOfMaximalEntropy_of_isIrreducible",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "cor:parry-measure-has-maximal-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.isMeasureOfMaximalEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "cor:largest-entropy-on-a-topological-markov-shift",
+   "cor:parry-measure-has-maximal-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.mass_eq_of_isIrreducible",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:markov-chain-of-an-irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.mass_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:markov-chain-of-an-irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.measureEntropy_markovChainLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "thm:entropy-of-the-parry-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.measureEntropy_twoSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:entropy-of-the-parry-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.oneSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:parry-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.oneSidedLaw_setOf_forall_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:cylinders-of-the-parry-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.oneSidedLaw_setOf_forall_eq_of_forall",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:cylinders-of-the-parry-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.sum_mass",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:markov-chain-of-an-irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.sum_mass_mul_transition",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:markov-chain-of-an-irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.sum_transition",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:markov-chain-of-an-irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.transition_eq_of_isIrreducible",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:markov-chain-of-an-irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.transition_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:cylinders-of-the-parry-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.transition_pos_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:markov-chain-of-an-irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParryData.twoSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "def:parry-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PiTensorProduct.ext_tprod_tmul_tprod",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/PiTensorProduct/SumSplit.lean",
@@ -312932,6 +313418,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.hasLaw_markovChainLaw_iff_prefixLaw_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/MarkovChain.lean",
+  "kind": "theorem",
+  "line": 638,
+  "labels": [
+   "prop:markov-chains-and-the-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.iSup_comap_shift_iterate_apply_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/PathLaw/Shift.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:entropy-of-shift-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.isClosed_fixedSpace",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/FixedSpace.lean",
@@ -313045,6 +313557,32 @@
   "line": 68,
   "labels": [
    "prop:rules-for-the-koopman-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.markovChainLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/MarkovChain.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "def:markov-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.markovChainLaw_map_prefix_apply_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Process/MarkovChain.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "prop:markov-chains-and-the-shift"
   ],
   "sha256": null,
   "group": 2,
@@ -324423,13 +324961,40 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ae_atomInformation_inter_eq_add_condInformation",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "cor:information-of-a-join"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ae_atomInformation_iteratedPartitionLabel_eq_sum",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Information.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "lem:information-of-iterated-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_condInformation_lt_top",
   "source": "tauceti",
   "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean",
   "kind": "theorem",
   "line": 89,
   "labels": [
-   "lem:conditional-probabilities-given-a-refined-sigma-algebra"
+   "lem:conditional-probabilities-given-a-refined-sigma-algebra",
+   "prop:rules-for-information-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -324482,6 +325047,19 @@
   "line": 68,
   "labels": [
    "prop:strongly-measurable-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ae_eventually_measure_iteratedPartitionLabel_le_exp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "cor:asymptotic-equipartition"
   ],
   "sha256": null,
   "group": 2,
@@ -324560,6 +325138,45 @@
   "line": 149,
   "labels": [
    "thm:component-measures-are-invariant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ae_tendsto_condInformation_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:convergence-of-information-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ae_tendsto_neg_log_measureReal_div_informationRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:convergence-of-the-mean-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ae_tendsto_neg_log_measureReal_div_partitionEntropyRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:shannon-mcmillan-breiman-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -324912,6 +325529,19 @@
   "line": 109,
   "labels": [
    "prop:alternating-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.atomInformation",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/ConditionalLabelEntropy.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:information-function"
   ],
   "sha256": null,
   "group": 2,
@@ -326361,6 +326991,7 @@
   "kind": "theorem",
   "line": 74,
   "labels": [
+   "prop:one-sided-generators-and-entropy-zero",
    "thm:entropy-given-the-preimages"
   ],
   "sha256": null,
@@ -326479,6 +327110,19 @@
   "line": 46,
   "labels": [
    "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condInformation",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Basic.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:information-function"
   ],
   "sha256": null,
   "group": 2,
@@ -327006,6 +327650,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.countablePartitionEntropy_iteratedPartitionLabel_of_iIndepFun",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:entropy-for-independent-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.countablePartitionEntropy_iteratedPartitionLabel_prodMap",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean",
@@ -327032,6 +327689,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.countablePartitionEntropy_le_measureEntropy_of_iIndepFun",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:independent-iterates-and-the-entropy-of-the-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.countablePartitionEntropy_le_ofReal_log_card_of_ae",
   "source": "tauceti",
   "file": "TauCeti/InformationTheory/PartitionEntropy/Finite.lean",
@@ -327039,6 +327709,19 @@
   "line": 119,
   "labels": [
    "thm:largest-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_markovChainLaw_prefix",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Markov.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "lem:entropy-of-initial-words-of-a-markov-chain"
   ],
   "sha256": null,
   "group": 2,
@@ -327573,6 +328256,7 @@
   "kind": "theorem",
   "line": 106,
   "labels": [
+   "cor:largest-entropy-on-a-topological-markov-shift",
    "thm:entropy-of-markov-shifts"
   ],
   "sha256": null,
@@ -327586,6 +328270,7 @@
   "kind": "theorem",
   "line": 126,
   "labels": [
+   "cor:largest-entropy-on-a-topological-markov-shift",
    "thm:entropy-of-markov-shifts"
   ],
   "sha256": null,
@@ -328862,6 +329547,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eq_twoSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:two-sided-extension-of-an-invariant-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_zero_of_forall_localHomologyRestriction_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean",
@@ -330032,6 +330730,19 @@
   "line": 140,
   "labels": [
    "prop:linearisation-at-a-rest-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_measure_ne_comp_le_of_monotone",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Generator.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:criteria-for-generating-partitions"
   ],
   "sha256": null,
   "group": 2,
@@ -333172,6 +333883,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.informationRate_ae_eq_partitionEntropyRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "thm:convergence-of-the-mean-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.inner_indicatorConstLp_koopmanGroup",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
@@ -333401,6 +334125,19 @@
   "line": 124,
   "labels": [
    "lem:half-space-trace-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_informationRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:convergence-of-the-mean-information"
   ],
   "sha256": null,
   "group": 2,
@@ -335974,6 +336711,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iteratedPartitionLabel_shift_eval_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Shift.lean",
+  "kind": "theorem",
+  "line": 26,
+  "labels": [
+   "thm:entropy-of-shift-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.jacobiChar",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
@@ -336820,6 +337570,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.lintegral_condInformation",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:rules-for-information-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lintegral_iSup_condInformation_le_countablePartitionEntropy_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Countable.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "lem:maximal-inequality-for-the-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lintegral_iSup_condInformation_lt_top_of_countablePartitionEntropy_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Countable.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "lem:maximal-inequality-for-the-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lintegral_positiveReturnTime_eq_measure",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
@@ -337147,6 +337936,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.map_restrictNat_twoSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:two-sided-extension-of-an-invariant-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mapsTo_shift_sftOneSided",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
@@ -337167,6 +337969,19 @@
   "line": 83,
   "labels": [
    "prop:markov-shifts-are-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.markovChainLawTwoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Markov.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:markov-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -337343,6 +338158,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measureEntropy_bernoulliShift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Bernoulli.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "thm:entropy-of-bernoulli-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_bernoulliShift_twoSided",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Bernoulli.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:entropy-of-bernoulli-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measureEntropy_eq_iSup_fin",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean",
@@ -337396,6 +338237,62 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measureEntropy_eq_of_iIndepFun_of_entropy_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "cor:generators-with-independent-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_of_measurableEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:entropy-of-shift-invariant-measures",
+   "thm:entropy-of-the-two-sided-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_partitionEntropyRate_of_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Generator.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "cor:generators-with-independent-iterates",
+   "thm:entropy-of-shift-invariant-measures",
+   "thm:kolmogorov-sinai-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_partitionEntropyRate_of_twoSidedGenerator",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/TwoSidedGenerator.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "cor:generators-with-independent-iterates",
+   "thm:kolmogorov-sinai-theorem-for-invertible-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measureEntropy_eq_zero_of_iterate_eq_id",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
@@ -337403,6 +338300,19 @@
   "line": 439,
   "labels": [
    "cor:measure-entropy-of-periodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "ex:generating-partitions"
   ],
   "sha256": null,
   "group": 2,
@@ -337429,6 +338339,48 @@
   "line": 199,
   "labels": [
    "thm:entropy-of-mixtures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_le_coverEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Goodwyn.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "cor:largest-entropy-on-a-topological-markov-shift",
+   "cor:measure-entropy-of-subshifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_markovShift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Markov.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:entropy-of-markov-shifts-with-countably-many-letters",
+   "thm:measure-entropy-of-markov-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_naturalExtension",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/NaturalExtension.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:entropy-of-shift-invariant-measures",
+   "thm:entropy-of-the-two-sided-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -337658,6 +338610,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurePreserving_shift_twoSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:two-sided-extension-of-an-invariant-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measurePreserving_toralEndomorphism_iff",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean",
@@ -337678,6 +338643,20 @@
   "line": 181,
   "labels": [
    "ex:toral-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_twoSidedPathHistory_twoSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:entropy-of-shift-invariant-measures",
+   "thm:entropy-of-the-two-sided-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -338816,6 +339795,20 @@
   "line": 229,
   "labels": [
    "ex:periodic-points-of-the-cat-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.naturalExtensionForward_twoSidedPathHistory",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:entropy-of-shift-invariant-measures",
+   "thm:entropy-of-the-two-sided-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -340442,7 +341435,22 @@
   "kind": "theorem",
   "line": 374,
   "labels": [
-   "prop:partitions-with-maximal-entropy-rate"
+   "prop:partitions-with-maximal-entropy-rate",
+   "thm:partitions-with-independent-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_eq_iff_iIndepFun",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "cor:independent-iterates-and-finite-entropy",
+   "thm:partitions-with-independent-iterates"
   ],
   "sha256": null,
   "group": 2,
@@ -340508,6 +341516,20 @@
   "line": 58,
   "labels": [
    "cor:entropy-along-increasing-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_of_iIndepFun",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "cor:independent-iterates-and-finite-entropy",
+   "thm:entropy-for-independent-iterates"
   ],
   "sha256": null,
   "group": 2,
@@ -342125,6 +343147,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.setLIntegral_condInformation",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:rules-for-information-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.setLIntegral_mul_enorm_sub_rpow_one_sub_finrank_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Morrey/Basic.lean",
@@ -343357,6 +344392,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_eLpNorm_neg_log_measureReal_div_sub_informationRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:convergence-of-the-mean-information"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_eLpNorm_neg_log_measureReal_div_sub_partitionEntropyRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "thm:shannon-mcmillan-breiman-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_eLpNorm_normed_convolution_sub",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -343416,6 +344477,19 @@
   "line": 42,
   "labels": [
    "prop:convergence-of-birkhoff-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_lintegral_enorm_toReal_condInformation_sub",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "cor:convergence-of-information-functions-in-the-mean"
   ],
   "sha256": null,
   "group": 2,
@@ -343558,7 +344632,8 @@
   "kind": "theorem",
   "line": 399,
   "labels": [
-   "thm:entropy-of-a-partition-as-a-limit"
+   "thm:entropy-of-a-partition-as-a-limit",
+   "thm:entropy-of-shift-invariant-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -344057,6 +345132,19 @@
   "line": 107,
   "labels": [
    "cor:trace-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.twoSidedLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "prop:two-sided-extension-of-an-invariant-measure"
   ],
   "sha256": null,
   "group": 2,
@@ -344610,6 +345698,19 @@
   "line": 122,
   "labels": [
    "thm:weyl-group-simple-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.windowLabel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/TwoSidedGenerator.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:generating-partition"
   ],
   "sha256": null,
   "group": 2,

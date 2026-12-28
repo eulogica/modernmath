@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19496 | 7259 | 0 | 26755 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19496 | 7342 | 0 | 26838 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -21131,6 +21131,14 @@ group.
 | `Matrix.IdempotentEquivalent.isMurrayVonNeumannEquivalent` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/ProjectiveModule.lean`, line 73 | `thm:idempotents-projections` | Tau Ceti |  |
 | `Matrix.IsHermitian.posSemidef_iff_trace_nonneg_and_det_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/PosSemidef/FinTwo.lean`, line 46 | `thm:sylvester-criterion` | Tau Ceti |  |
 | `Matrix.IsIrreducible.arborescenceSum_pos` | Tau Ceti | theorem | `TauCeti/Combinatorics/WeightedDigraph/MarkovChainTree.lean`, line 49 | `thm:stationary-distributions` | Tau Ceti |  |
+| `Matrix.IsIrreducible.eq_of_mulVec_eq_smul_of_nonneg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 179 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
+| `Matrix.IsIrreducible.eq_zero_of_mulVec_eq_smul_of_dotProduct_eq_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 251 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
+| `Matrix.IsIrreducible.exists_eq_smul_of_mulVec_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 190 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
+| `Matrix.IsIrreducible.exists_mulVec_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 211 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
+| `Matrix.IsIrreducible.exists_pos_eq_smul_of_mulVec_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 170 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
+| `Matrix.IsIrreducible.exists_vecMul_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 236 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
+| `Matrix.IsIrreducible.pos_of_mulVec_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 131 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
+| `Matrix.IsIrreducible.rootMultiplicity_charpoly_eq_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`, line 304 | `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
 | `Matrix.IsIrreduciblyDiagDominant` | Tau Ceti | structure | `TauCeti/LinearAlgebra/Matrix/IrreduciblyDiagDominant.lean`, line 40 | `thm:weakly-diagonally-dominant-matrices` | Tau Ceti |  |
 | `Matrix.IsLowerTriangular.inv_apply_nonneg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/MMatrix.lean`, line 71 | `thm:nonpositive-entries-off-the-diagonal` | Tau Ceti |  |
 | `Matrix.IsMurrayVonNeumannEquivalent` | Tau Ceti | structure | `TauCeti/LinearAlgebra/Matrix/MurrayVonNeumann.lean`, line 109 | `def:matrix-projections`, `def:mvn-equivalence` | Tau Ceti |  |
@@ -21311,7 +21319,7 @@ group.
 | `Matrix.smulVecHom_sub_apply` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Matrix.lean`, line 130 | `prop:rules-for-toral-endomorphisms` | Tau Ceti |  |
 | `Matrix.specialUnitaryGroup.apply_one_one_and_apply_one_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/UnitaryGroup.lean`, line 44 | `ex:small-classical-groups` | Tau Ceti |  |
 | `Matrix.specialUnitaryGroup.star_eq_adjugate` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/UnitaryGroup.lean`, line 36 | `ex:small-classical-groups` | Tau Ceti |  |
-| `Matrix.spectralRadius_eq_of_mulVec_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Positive.lean`, line 375 | `cor:positive-eigenvectors` | Tau Ceti |  |
+| `Matrix.spectralRadius_eq_of_mulVec_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Positive.lean`, line 375 | `cor:positive-eigenvectors`, `thm:entropy-of-the-parry-measure`, `thm:perron-frobenius-for-irreducible-matrices` | Tau Ceti |  |
 | `Matrix.spectralRadius_real_eq_of_nonneg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Nonnegative.lean`, line 161 | `thm:entropy-of-markov-shifts`, `thm:perron-frobenius-nonnegative` | Tau Ceti |  |
 | `Matrix.spectrum_subset_brauerSet` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BrauerOvals.lean`, line 143 | `thm:gershgorin-circle-theorem` | Tau Ceti |  |
 | `Matrix.spectrum_sylvesterMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SylvesterMap.lean`, line 128 | `thm:solvability-of-sylvester-equation` | Tau Ceti |  |
@@ -21338,6 +21346,7 @@ group.
 | `MeasurableEmbedding.ergodicSMul_map_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Map.lean`, line 74 | `prop:factors-of-ergodic-actions` | Tau Ceti |  |
 | `MeasurableEmbedding.smulInvariantMeasure_map_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Map.lean`, line 62 | `prop:factors-of-ergodic-actions` | Tau Ceti |  |
 | `MeasurableEquiv.exists_separated_completeSection` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Rokhlin.lean`, line 317 | `thm:separated-sets-that-meet-every-orbit` | Tau Ceti |  |
+| `MeasurableEquiv.measureEntropy_eq_zero_of_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/InvertibleGenerator.lean`, line 94 | `prop:one-sided-generators-and-entropy-zero`, `thm:one-sided-generators-of-invertible-maps` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
@@ -21412,6 +21421,7 @@ group.
 | `MeasureTheory.Measure.log_inv_det_le_expGrowthInf_measure_linearBowenBall` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/LinearBowenVolume.lean`, line 139 | `lem:lower-bound-for-volumes-of-bowen-balls` | Tau Ceti |  |
 | `MeasureTheory.Measure.log_inv_det_restrict_le_expGrowthInf_measure_linearBowenBall` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/LinearBowenVolume.lean`, line 175 | `lem:lower-bound-for-volumes-of-bowen-balls`, `lem:volumes-of-bowen-balls-of-matrices` | Tau Ceti |  |
 | `MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean`, line 79 | `ex:convolutions-of-measures` | Tau Ceti |  |
+| `MeasureTheory.Measure.measurePreserving_shift_markovChainLaw_iff` | Tau Ceti | theorem | `TauCeti/Probability/MarkovChain/Stationary.lean`, line 63 | `prop:markov-chains-and-the-shift` | Tau Ceti |  |
 | `MeasureTheory.Measure.measure_dynEntourage_dist_lt_ball` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/AdditiveBowen.lean`, line 68 | `prop:bowen-balls-of-endomorphisms` | Tau Ceti |  |
 | `MeasureTheory.Measure.mixingAlong_iterateMulAct_shift_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 289 | `thm:bernoulli-shifts-are-mixing` | Tau Ceti |  |
 | `MeasureTheory.Measure.mixingAlong_iterateMulAct_shift_one_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean`, line 326 | `thm:bernoulli-shifts-are-mixing` | Tau Ceti |  |
@@ -21442,6 +21452,7 @@ group.
 | `MeasureTheory.MeasurePreserving.isFixedPt_of_strictMono` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 138 | `thm:monotone-measure-preserving-maps` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.measureEntropy_eq_lintegral_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Decomposition.lean`, line 37 | `cor:entropy-of-ergodic-components` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Rokhlin.lean`, line 380 | `cor:bijective-maps-as-kakutani-towers-for-finite-measures`, `cor:visits-in-both-directions-for-finite-measures` | Tau Ceti |  |
+| `MeasureTheory.MeasurePreserving.mulShift_zpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/FullShift/Shift.lean`, line 207 | `prop:two-sided-extension-of-an-invariant-measure` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.nonwanderingSet_eq_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 216 | `prop:non-wandering-points-and-invariant-measures` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.piecewise` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 87 | `prop:restriction-and-gluing-of-measure-preserving-maps` | Tau Ceti |  |
 | `MeasureTheory.MeasurePreserving.preimage_ae_eq_preimage_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasurePreserving.lean`, line 78 | `prop:measures-of-preimages` | Tau Ceti |  |
@@ -21764,6 +21775,7 @@ group.
 | `PowerSeries.adicEval₂Hom_X` | Tau Ceti | theorem | `TauCeti/RingTheory/PowerSeries/Evaluation.lean`, line 382 | `prop:p-adic-integers-power-series` | Tau Ceti |  |
 | `PreErgodic.condExp_invariants_ae_eq_average` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/InvariantSigma.lean`, line 202 | `thm:mean-ergodic-theorem-for-ergodic-maps` | Tau Ceti |  |
 | `PreErgodic.condExp_invariants_ae_eq_integral` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/InvariantSigma.lean`, line 221 | `thm:ergodicity-and-averages` | Tau Ceti |  |
+| `ProbabilityTheory.Kernel.invariant_iff_singleton` | Tau Ceti | theorem | `TauCeti/Probability/Kernel/Invariance.lean`, line 255 | `prop:markov-chains-and-the-shift` | Tau Ceti |  |
 | `ProbabilityTheory.Kernel.measurable_countablePartitionEntropy` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Kernel.lean`, line 27 | `prop:entropy-under-a-kernel` | Tau Ceti |  |
 | `Projectivization.affineChart` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 152 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.affineChart_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 185 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
@@ -23366,6 +23378,7 @@ group.
 | `TauCeti.IsLocalRiemannianIsometry.surjective_of_completeSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Covering/Criterion.lean`, line 136 | `thm:complete-local-isometry-covering` | Tau Ceti |  |
 | `TauCeti.IsLocalRing.unitFiltrationGradedSuccEquivMaximalIdealGraded` | Tau Ceti | def | `TauCeti/RingTheory/LocalRing/UnitFiltration.lean`, line 162 | `prop:p-adic-unit-groups` | Tau Ceti |  |
 | `TauCeti.IsLocalRing.unitFiltrationGradedSuccEquivMaximalIdealGraded_mk` | Tau Ceti | theorem | `TauCeti/RingTheory/LocalRing/UnitFiltration.lean`, line 175 | `prop:p-adic-unit-groups` | Tau Ceti |  |
+| `TauCeti.IsMeasureOfMaximalEntropy` | Tau Ceti | def | `TauCeti/Dynamics/Entropy/Pressure/Equilibrium/Basic.lean`, line 41 | `def:measure-of-maximal-entropy` | Tau Ceti |  |
 | `TauCeti.IsMixingOfOrder` | Tau Ceti | structure | `TauCeti/Dynamics/Ergodic/MixingOfOrder.lean`, line 56 | `def:mixing-of-higher-order` | Tau Ceti |  |
 | `TauCeti.IsMixingOfOrder.mono` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MixingOfOrder.lean`, line 144 | `thm:lower-orders-of-mixing` | Tau Ceti |  |
 | `TauCeti.IsMixingOfOrder.of_succ` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MixingOfOrder.lean`, line 112 | `thm:lower-orders-of-mixing` | Tau Ceti |  |
@@ -23536,8 +23549,14 @@ group.
 | `TauCeti.Mean.isCompact_range_toWeakDual` | Tau Ceti | theorem | `TauCeti/GroupTheory/Amenable/WeakStar.lean`, line 120 | `prop:means` | Tau Ceti |  |
 | `TauCeti.Mean.isLeftInvariant_uniform` | Tau Ceti | theorem | `TauCeti/GroupTheory/Amenable/Finite.lean`, line 190 | `thm:amenable-permanence` | Tau Ceti |  |
 | `TauCeti.Measure.ext_of_forall_laplaceTransform_natCast_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CompletelyMonotone/Laplace/Representation.lean`, line 709 | `thm:laplace-measures-uniqueness` | Tau Ceti |  |
-| `TauCeti.MeasureEntropyExamples.measureEntropy_rotation` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean`, line 31 | `ex:entropy-of-affine-circle-maps` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.atomInformation_div_iteratedPartitionLabel_fairBernoulli` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Information.lean`, line 59 | `ex:mean-information` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.measureEntropy_fairBernoulli` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Generator.lean`, line 47 | `ex:markov-measures-with-two-letters` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.measureEntropy_fairBernoulliTwoSided` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/TwoSidedGenerator.lean`, line 53 | `ex:markov-measures-with-two-letters` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.measureEntropy_fixedPointMixture` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/FixedPointMixture.lean`, line 78 | `ex:mean-information` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.measureEntropy_markovChainLaw_fairBit_twoStateChain` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Computations.lean`, line 72 | `ex:markov-measures-with-two-letters` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.measureEntropy_rotation` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean`, line 31 | `ex:entropy-of-affine-circle-maps`, `ex:generating-partitions` | Tau Ceti |  |
 | `TauCeti.MeasureEntropyExamples.measurePreserving_shift_fairBernoulli` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Bernoulli.lean`, line 50 | `ex:relative-square-over-the-shift` | Tau Ceti |  |
+| `TauCeti.MeasureEntropyExamples.measurePreserving_shift_fixedPointMixture` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/FixedPointMixture.lean`, line 70 | `ex:mean-information` | Tau Ceti |  |
 | `TauCeti.MeasureEntropyExamples.not_measurePreserving_prodMap_shift_relativeSelfJoining` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/RelativeProductShift.lean`, line 93 | `ex:relative-square-over-the-shift` | Tau Ceti |  |
 | `TauCeti.MeasureEntropyExamples.relativeSelfJoining_shift_setOf_ne` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/Ergodic/RelativeProductShift.lean`, line 83 | `ex:relative-square-over-the-shift` | Tau Ceti |  |
 | `TauCeti.MeasureTheory.campanatoSeminormPow` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Campanato.lean`, line 1065 | `def:campanato-space` | Tau Ceti |  |
@@ -23885,6 +23904,24 @@ group.
 | `TauCeti.PDE.volume_ball_le_setLIntegral_upperContactSet_of_wkpLoc` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean`, line 461 | `thm:abp-estimate` | Tau Ceti |  |
 | `TauCeti.Padic.cardinalMk_eq_continuum` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/Cardinality.lean`, line 56 | `thm:topology-of-p-adic-numbers` | Tau Ceti |  |
 | `TauCeti.Padic.isSquare_intCast_iff_legendreSym_eq_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/QuadraticForm/OddResidue/Padic.lean`, line 179 | `thm:squares-p-adic` | Tau Ceti |  |
+| `TauCeti.ParryData.ae_mem_sftOneSided` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 98 | `prop:parry-measure-on-the-topological-markov-shift` | Tau Ceti |  |
+| `TauCeti.ParryData.ae_mem_sftTwoSided` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 133 | `prop:parry-measure-on-the-topological-markov-shift` | Tau Ceti |  |
+| `TauCeti.ParryData.exists_isMeasureOfMaximalEntropy_of_isIrreducible` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 224 | `cor:parry-measure-has-maximal-entropy` | Tau Ceti |  |
+| `TauCeti.ParryData.isMeasureOfMaximalEntropy` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 205 | `cor:largest-entropy-on-a-topological-markov-shift`, `cor:parry-measure-has-maximal-entropy` | Tau Ceti |  |
+| `TauCeti.ParryData.mass_eq_of_isIrreducible` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 271 | `prop:markov-chain-of-an-irreducible-matrix` | Tau Ceti |  |
+| `TauCeti.ParryData.mass_pos` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 114 | `prop:markov-chain-of-an-irreducible-matrix` | Tau Ceti |  |
+| `TauCeti.ParryData.measureEntropy_markovChainLaw` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 353 | `thm:entropy-of-the-parry-measure` | Tau Ceti |  |
+| `TauCeti.ParryData.measureEntropy_twoSidedLaw` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 150 | `thm:entropy-of-the-parry-measure` | Tau Ceti |  |
+| `TauCeti.ParryData.oneSidedLaw` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 54 | `def:parry-measure` | Tau Ceti |  |
+| `TauCeti.ParryData.oneSidedLaw_setOf_forall_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 74 | `prop:cylinders-of-the-parry-measure` | Tau Ceti |  |
+| `TauCeti.ParryData.oneSidedLaw_setOf_forall_eq_of_forall` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 90 | `prop:cylinders-of-the-parry-measure` | Tau Ceti |  |
+| `TauCeti.ParryData.sum_mass` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 124 | `prop:markov-chain-of-an-irreducible-matrix` | Tau Ceti |  |
+| `TauCeti.ParryData.sum_mass_mul_transition` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 150 | `prop:markov-chain-of-an-irreducible-matrix` | Tau Ceti |  |
+| `TauCeti.ParryData.sum_transition` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 131 | `prop:markov-chain-of-an-irreducible-matrix` | Tau Ceti |  |
+| `TauCeti.ParryData.transition_eq_of_isIrreducible` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 260 | `prop:markov-chain-of-an-irreducible-matrix` | Tau Ceti |  |
+| `TauCeti.ParryData.transition_eq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 138 | `prop:cylinders-of-the-parry-measure` | Tau Ceti |  |
+| `TauCeti.ParryData.transition_pos_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry.lean`, line 143 | `prop:markov-chain-of-an-irreducible-matrix` | Tau Ceti |  |
+| `TauCeti.ParryData.twoSidedLaw` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Parry/TwoSided.lean`, line 115 | `def:parry-measure` | Tau Ceti |  |
 | `TauCeti.PiTensorProduct.ext_tprod_tmul_tprod` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/PiTensorProduct/SumSplit.lean`, line 67 | `prop:regrouping-tensor-products-of-families` | Tau Ceti |  |
 | `TauCeti.PiTensorProduct.map_map_of_leftInverse` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/PiTensorProduct/Map.lean`, line 64 | `prop:tensor-product-of-a-family-of-maps` | Tau Ceti |  |
 | `TauCeti.PiTensorProduct.map_tmulEquivDep` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/PiTensorProduct/SumSplit.lean`, line 79 | `prop:regrouping-tensor-products-of-families` | Tau Ceti |  |
@@ -23944,6 +23981,8 @@ group.
 | `TauCeti.Probability.ergodicSMul_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Ergodic.lean`, line 197 | `ex:generalised-bernoulli-actions` | Tau Ceti |  |
 | `TauCeti.Probability.fixedSpace` | Tau Ceti | def | `TauCeti/Probability/Ergodic/FixedSpace.lean`, line 36 | `prop:fixed-space-of-the-koopman-operator` | Tau Ceti |  |
 | `TauCeti.Probability.fixedSpace_eq_lpMeas_invariants` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/InvariantSigma.lean`, line 181 | `prop:fixed-space-of-the-koopman-operator` | Tau Ceti |  |
+| `TauCeti.Probability.hasLaw_markovChainLaw_iff_prefixLaw_singleton` | Tau Ceti | theorem | `TauCeti/Probability/Process/MarkovChain.lean`, line 638 | `prop:markov-chains-and-the-shift` | Tau Ceti |  |
+| `TauCeti.Probability.iSup_comap_shift_iterate_apply_zero` | Tau Ceti | theorem | `TauCeti/Probability/Process/PathLaw/Shift.lean`, line 108 | `thm:entropy-of-shift-invariant-measures` | Tau Ceti |  |
 | `TauCeti.Probability.isClosed_fixedSpace` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/FixedSpace.lean`, line 93 | `prop:fixed-space-of-the-koopman-operator` | Tau Ceti |  |
 | `TauCeti.Probability.isMixingOfOrderSMul_arrowAction_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Order.lean`, line 98 | `thm:reindexing-actions-are-mixing-of-every-order` | Tau Ceti |  |
 | `TauCeti.Probability.isMixingOfOrderSMul_arrowAction_infinitePi_const_of_proper` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Order.lean`, line 126 | `thm:reindexing-actions-are-mixing-of-every-order` | Tau Ceti |  |
@@ -23953,6 +23992,8 @@ group.
 | `TauCeti.Probability.koopmanMarkov_monotone` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/KoopmanMarkov.lean`, line 83 | `prop:rules-for-the-koopman-operator` | Tau Ceti |  |
 | `TauCeti.Probability.koopmanMarkov_mul` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/KoopmanMarkov.lean`, line 76 | `prop:rules-for-the-koopman-operator` | Tau Ceti |  |
 | `TauCeti.Probability.koopmanMarkov_one` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/KoopmanMarkov.lean`, line 68 | `prop:rules-for-the-koopman-operator` | Tau Ceti |  |
+| `TauCeti.Probability.markovChainLaw` | Tau Ceti | def | `TauCeti/Probability/Process/MarkovChain.lean`, line 166 | `def:markov-measure` | Tau Ceti |  |
+| `TauCeti.Probability.markovChainLaw_map_prefix_apply_singleton` | Tau Ceti | theorem | `TauCeti/Probability/Process/MarkovChain.lean`, line 439 | `prop:markov-chains-and-the-shift` | Tau Ceti |  |
 | `TauCeti.Probability.mem_fixedSpace_iff_aestronglyMeasurable_invariants` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/InvariantSigma.lean`, line 170 | `prop:fixed-space-of-the-koopman-operator` | Tau Ceti |  |
 | `TauCeti.Probability.mem_fixedSpace_iterate` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/FixedSpace.lean`, line 66 | `prop:fixed-space-of-the-koopman-operator` | Tau Ceti |  |
 | `TauCeti.Probability.metProjection` | Tau Ceti | def | `TauCeti/Probability/Ergodic/MeanErgodic.lean`, line 43 | `thm:mean-ergodic-theorem-for-maps` | Tau Ceti |  |
@@ -24821,17 +24862,23 @@ group.
 | `TauCeti.ae_actionComponentKernel_apply_eq_indicator` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 97 | `thm:laws-of-the-component-measures` | Tau Ceti |  |
 | `TauCeti.ae_actionComponentKernel_eq_dirac_of_forall_smul_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 114 | `ex:ergodic-components` | Tau Ceti |  |
 | `TauCeti.ae_ae_factorDisintegration` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean`, line 115 | `thm:disintegration-along-a-map` | Tau Ceti |  |
-| `TauCeti.ae_condInformation_lt_top` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean`, line 89 | `lem:conditional-probabilities-given-a-refined-sigma-algebra` | Tau Ceti |  |
+| `TauCeti.ae_atomInformation_inter_eq_add_condInformation` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Basic.lean`, line 106 | `cor:information-of-a-join` | Tau Ceti |  |
+| `TauCeti.ae_atomInformation_iteratedPartitionLabel_eq_sum` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Information.lean`, line 77 | `lem:information-of-iterated-partitions` | Tau Ceti |  |
+| `TauCeti.ae_condInformation_lt_top` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean`, line 89 | `lem:conditional-probabilities-given-a-refined-sigma-algebra`, `prop:rules-for-information-functions` | Tau Ceti |  |
 | `TauCeti.ae_eq_actionComponentKernel_of_indicator` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 105 | `thm:laws-of-the-component-measures` | Tau Ceti |  |
 | `TauCeti.ae_eq_ergodicComponentKernel_of_indicator` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 105 | `thm:ergodic-decomposition` | Tau Ceti |  |
 | `TauCeti.ae_eq_factorDisintegration` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean`, line 123 | `thm:disintegration-along-a-map` | Tau Ceti |  |
 | `TauCeti.ae_eq_of_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 68 | `prop:strongly-measurable-operations` | Tau Ceti |  |
+| `TauCeti.ae_eventually_measure_iteratedPartitionLabel_le_exp` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean`, line 257 | `cor:asymptotic-equipartition` | Tau Ceti |  |
 | `TauCeti.ae_forall_map_smul_actionComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 142 | `thm:component-measures-are-invariant` | Tau Ceti |  |
 | `TauCeti.ae_hasDerivAt_propagator_right` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Propagator.lean`, line 590 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `TauCeti.ae_integrable_kernel_mul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean`, line 202 | `thm:hilbert-schmidt-integral-operators` | Tau Ceti |  |
 | `TauCeti.ae_relativeIndependentJoining` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean`, line 144 | `thm:relatively-independent-product` | Tau Ceti |  |
 | `TauCeti.ae_setIntegral_ballGreenKernel_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean`, line 325 | `ex:torsion-function-ball` | Tau Ceti |  |
 | `TauCeti.ae_smulInvariantMeasure_actionComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 149 | `thm:component-measures-are-invariant` | Tau Ceti |  |
+| `TauCeti.ae_tendsto_condInformation_iSup` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean`, line 117 | `thm:convergence-of-information-functions` | Tau Ceti |  |
+| `TauCeti.ae_tendsto_neg_log_measureReal_div_informationRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean`, line 165 | `thm:convergence-of-the-mean-information` | Tau Ceti |  |
+| `TauCeti.ae_tendsto_neg_log_measureReal_div_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean`, line 232 | `thm:shannon-mcmillan-breiman-theorem` | Tau Ceti |  |
 | `TauCeti.aeconst_of_dense_aestabilizer_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean`, line 92 | `thm:sets-invariant-under-a-dense-set` | Tau Ceti |  |
 | `TauCeti.aefinStronglyMeasurable_iff_scalar_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 226 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aefinStronglyMeasurable_iff_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 167 | `thm:pettis-measurability` | Tau Ceti |  |
@@ -24859,6 +24906,7 @@ group.
 | `TauCeti.analyticSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 189 | `thm:borel-graph` | Tau Ceti |  |
 | `TauCeti.apply_add_eq_zero_of_le_div_sub_rpow_mul_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Stampacchia.lean`, line 99 | `lem:stampacchia-iteration` | Tau Ceti |  |
 | `TauCeti.apply_eq_zero_of_comp_swap_castSucc_succ_eq_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Alternating/Basic.lean`, line 109 | `prop:alternating-characterisations` | Tau Ceti |  |
+| `TauCeti.atomInformation` | Tau Ceti | def | `TauCeti/InformationTheory/ConditionalLabelEntropy.lean`, line 62 | `def:information-function` | Tau Ceti |  |
 | `TauCeti.baire` | Tau Ceti | def | `TauCeti/MeasureTheory/Constructions/Baire/Basic.lean`, line 52 | `def:baire-functions`, `def:baire-sets` | Tau Ceti |  |
 | `TauCeti.baire_eq_borel` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Baire/Basic.lean`, line 84 | `def:baire-sets` | Tau Ceti |  |
 | `TauCeti.ballGreenKernel` | Tau Ceti | def | `TauCeti/Analysis/PDE/GreenFunction/Ball.lean`, line 310 | `thm:green-function-ball` | Tau Ceti |  |
@@ -24969,7 +25017,7 @@ group.
 | `TauCeti.condExpCountablePartitionEntropy_anti` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 134 | `thm:conditional-entropy-along-increasing-sigma-algebras`, `thm:conditional-entropy-decreases` | Tau Ceti |  |
 | `TauCeti.condExpCountablePartitionEntropy_bot` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 187 | `thm:conditional-entropy-decreases` | Tau Ceti |  |
 | `TauCeti.condExpCountablePartitionEntropy_comap_eq_conditionalPartitionEntropy` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 143 | `thm:conditional-entropy-given-a-partition` | Tau Ceti |  |
-| `TauCeti.condExpCountablePartitionEntropy_comap_le_measureEntropy` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean`, line 74 | `thm:entropy-given-the-preimages` | Tau Ceti |  |
+| `TauCeti.condExpCountablePartitionEntropy_comap_le_measureEntropy` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean`, line 74 | `prop:one-sided-generators-and-entropy-zero`, `thm:entropy-given-the-preimages` | Tau Ceti |  |
 | `TauCeti.condExpCountablePartitionEntropy_comap_le_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean`, line 63 | `thm:entropy-given-the-preimages` | Tau Ceti |  |
 | `TauCeti.condExpCountablePartitionEntropy_eq_lintegral_condExpKernel` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Kernel.lean`, line 90 | `thm:conditional-entropy-as-an-integral` | Tau Ceti |  |
 | `TauCeti.condExpCountablePartitionEntropy_eq_zero_of_ae_eq` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean`, line 95 | `thm:conditional-entropy-zero` | Tau Ceti |  |
@@ -24979,6 +25027,7 @@ group.
 | `TauCeti.condExpCountablePartitionEntropy_pair` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/ChainRule/Countable.lean`, line 151 | `thm:chain-rule-for-entropy` | Tau Ceti |  |
 | `TauCeti.condExp_aeSMulInvariants_ae_eq_integral_actionComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 72 | `thm:laws-of-the-component-measures` | Tau Ceti |  |
 | `TauCeti.condExp_invariants_ae_eq_integral_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 46 | `thm:ergodic-decomposition` | Tau Ceti |  |
+| `TauCeti.condInformation` | Tau Ceti | def | `TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Basic.lean`, line 74 | `def:information-function` | Tau Ceti |  |
 | `TauCeti.condInformation_eq_top_iff` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Basic.lean`, line 98 | `lem:conditional-probabilities-given-a-refined-sigma-algebra` | Tau Ceti |  |
 | `TauCeti.conditionalPartitionEntropy` | Tau Ceti | def | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 88 | `def:conditional-entropy-of-a-partition` | Tau Ceti |  |
 | `TauCeti.conditionalPartitionEntropy_comp_le` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Conditional.lean`, line 128 | `cor:entropy-of-refinements` | Tau Ceti |  |
@@ -25019,9 +25068,12 @@ group.
 | `TauCeti.countablePartitionEntropy_comp_of_measurePreserving` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 469 | `prop:entropy-under-measure-preserving-maps` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 294 | `prop:partitions-of-entropy-zero` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_iteratedPartitionLabel_eq_sum` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 145 | `lem:entropy-of-iterated-partitions` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_iteratedPartitionLabel_of_iIndepFun` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean`, line 64 | `thm:entropy-for-independent-iterates` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_iteratedPartitionLabel_prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 83 | `prop:entropy-of-product-partitions` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_iteratedPartitionLabel_succ` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 128 | `lem:entropy-of-iterated-partitions` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_le_measureEntropy_of_iIndepFun` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean`, line 109 | `prop:independent-iterates-and-the-entropy-of-the-map` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_le_ofReal_log_card_of_ae` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Finite.lean`, line 119 | `thm:largest-entropy-of-a-partition` | Tau Ceti |  |
+| `TauCeti.countablePartitionEntropy_markovChainLaw_prefix` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Markov.lean`, line 67 | `lem:entropy-of-initial-words-of-a-markov-chain` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_pair_eq_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 332 | `thm:chain-rule-for-entropy` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_pair_eq_add_iff_indepFun` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy/Independence.lean`, line 60 | `cor:entropy-of-independent-partitions` | Tau Ceti |  |
 | `TauCeti.countablePartitionEntropy_pair_le_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/PartitionEntropy.lean`, line 407 | `cor:subadditivity-of-entropy` | Tau Ceti |  |
@@ -25062,8 +25114,8 @@ group.
 | `TauCeti.coverEntropy_shift_int` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FullShift.lean`, line 232 | `prop:entropy-of-shift-maps-of-groups`, `thm:entropy-of-full-shifts` | Tau Ceti |  |
 | `TauCeti.coverEntropy_shift_nat` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FullShift.lean`, line 220 | `thm:entropy-of-full-shifts` | Tau Ceti |  |
 | `TauCeti.coverEntropy_shift_nat_eq_expGrowthSup` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Language.lean`, line 111 | `thm:entropy-and-numbers-of-words`, `thm:entropy-of-subshifts` | Tau Ceti |  |
-| `TauCeti.coverEntropy_shift_sftOneSided` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FiniteType.lean`, line 106 | `thm:entropy-of-markov-shifts` | Tau Ceti |  |
-| `TauCeti.coverEntropy_shift_sftTwoSided` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FiniteType/TwoSided.lean`, line 126 | `thm:entropy-of-markov-shifts` | Tau Ceti |  |
+| `TauCeti.coverEntropy_shift_sftOneSided` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FiniteType.lean`, line 106 | `cor:largest-entropy-on-a-topological-markov-shift`, `thm:entropy-of-markov-shifts` | Tau Ceti |  |
+| `TauCeti.coverEntropy_shift_sftTwoSided` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/FiniteType/TwoSided.lean`, line 126 | `cor:largest-entropy-on-a-topological-markov-shift`, `thm:entropy-of-markov-shifts` | Tau Ceti |  |
 | `TauCeti.coverEntropy_singleton` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Basic.lean`, line 74 | `cor:entropy-of-a-point` | Tau Ceti |  |
 | `TauCeti.coverEntropy_symm` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Inverse.lean`, line 112 | `thm:entropy-of-the-inverse` | Tau Ceti |  |
 | `TauCeti.coverEntropy_toralEndomorphism_le_sum_log_norm_aroots` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/ToralEndomorphism/Spectral.lean`, line 53 | `thm:entropy-of-toral-endomorphisms`, `thm:spectral-bound-for-the-entropy` | Tau Ceti |  |
@@ -25161,6 +25213,7 @@ group.
 | `TauCeti.eq_planarNewtonianKernel_convolution_of_laplacian_eq_neg` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean`, line 214 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.eq_propagator_apply_add_integral` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/VariationOfConstants.lean`, line 198 | `thm:linear-time-dependent-equations` | Tau Ceti |  |
 | `TauCeti.eq_riemannianVolume_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean`, line 120 | `prop:riemannian-manifold-volume` | Tau Ceti |  |
+| `TauCeti.eq_twoSidedLaw` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 229 | `prop:two-sided-extension-of-an-invariant-measure` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_forall_localHomologyRestriction_eq_zero` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 287 | `lem:homology-compact-subset-manifold` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_isBigO_sum_pow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Asymptotics/TruncatedPowerSeries.lean`, line 189 | `thm:taylor-peano` | Tau Ceti |  |
 | `TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 450 | `cor:poisson-regularity` | Tau Ceti |  |
@@ -25251,6 +25304,7 @@ group.
 | `TauCeti.exists_linearIndependent_smul_mem_span` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Dimension/Localization.lean`, line 207 | `prop:finitely-generated-torsion-free-modules` | Tau Ceti |  |
 | `TauCeti.exists_linearIsometryEquiv_of_inner_eq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean`, line 165 | `thm:congruent-families` | Tau Ceti |  |
 | `TauCeti.exists_localFlow_hasFDerivAt_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/RestPoint.lean`, line 140 | `prop:linearisation-at-a-rest-point` | Tau Ceti |  |
+| `TauCeti.exists_measure_ne_comp_le_of_monotone` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Generator.lean`, line 69 | `prop:criteria-for-generating-partitions` | Tau Ceti |  |
 | `TauCeti.exists_measure_ne_le_of_monotone` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/MonotoneApproximation.lean`, line 65 | `prop:partitions-in-an-algebra` | Tau Ceti |  |
 | `TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean`, line 104 | `ex:difference-quotients-l1` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean`, line 190 | `rem:bessel-potential-exponents` | Tau Ceti |  |
@@ -25491,6 +25545,7 @@ group.
 | `TauCeti.inducedMap` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/InducedMap.lean`, line 60 | `def:return-time-and-induced-map` | Tau Ceti |  |
 | `TauCeti.inducedMap_kakutaniTowerMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 154 | `cor:return-to-the-base-of-a-tower` | Tau Ceti |  |
 | `TauCeti.infinitePi_bernoulli_real_apply_zero_one` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 254 | `ex:paired-letters` | Tau Ceti |  |
+| `TauCeti.informationRate_ae_eq_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean`, line 219 | `thm:convergence-of-the-mean-information` | Tau Ceti |  |
 | `TauCeti.inner_indicatorConstLp_koopmanGroup` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 444 | `prop:rules-for-the-koopman-representation` | Tau Ceti |  |
 | `TauCeti.instContractibleSpaceUniversalGSpace` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean`, line 36 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `TauCeti.instGradedAlgebraGradedTensorGrading` | Tau Ceti | instance | `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`, line 359 | `def:graded-tensor-product`, `thm:clifford-algebra-orthogonal-sum` | Tau Ceti |  |
@@ -25509,6 +25564,7 @@ group.
 | `TauCeti.integral_fderiv_planarNewtonianKernel_sub_circle_normal` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Flux.lean`, line 94 | `lem:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.integral_halfSpacePoissonKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean`, line 169 | `lem:poisson-kernel-half-space` | Tau Ceti |  |
 | `TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean`, line 124 | `lem:half-space-trace-inequality` | Tau Ceti |  |
+| `TauCeti.integral_informationRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean`, line 124 | `thm:convergence-of-the-mean-information` | Tau Ceti |  |
 | `TauCeti.integral_inv_eq_integral_modularCharacter_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 283 | `thm:modular-function` | Tau Ceti |  |
 | `TauCeti.integral_laplacian_mul_ballGreenKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/DistributionalLaplacian.lean`, line 42 | `prop:green-function-properties` | Tau Ceti |  |
 | `TauCeti.integral_laplacian_mul_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/WeakSolution.lean`, line 117 | `thm:newtonian-potential` | Tau Ceti |  |
@@ -25705,6 +25761,7 @@ group.
 | `TauCeti.iterate_kakutaniTowerMap_of_lt` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`, line 130 | `cor:return-to-the-base-of-a-tower`, `prop:iterates-of-tower-maps` | Tau Ceti |  |
 | `TauCeti.iterate_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean`, line 112 | `prop:rules-for-toral-endomorphisms` | Tau Ceti |  |
 | `TauCeti.iteratedPartitionLabel` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 71 | `def:entropy-with-respect-to-a-partition` | Tau Ceti |  |
+| `TauCeti.iteratedPartitionLabel_shift_eval_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Shift.lean`, line 26 | `thm:entropy-of-shift-invariant-measures` | Tau Ceti |  |
 | `TauCeti.jacobiChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 50 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_intCast` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 72 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.jacobiChar_isQuadratic` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean`, line 117 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
@@ -25770,6 +25827,9 @@ group.
 | `TauCeti.linearDixmierTrace` | Tau Ceti | def | `TauCeti/Analysis/OperatorIdeal/Family/DixmierTrace/Linear.lean`, line 451 | `thm:dixmier-trace` | Tau Ceti |  |
 | `TauCeti.linearIndependent_algebraMap_comp_iff_of_flat` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearIndependent/BaseChange.lean`, line 69 | `thm:rank-and-localisation` | Tau Ceti |  |
 | `TauCeti.linearTorusFlow` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/LinearTorusFlow.lean`, line 47 | `def:linear-flow` | Tau Ceti |  |
+| `TauCeti.lintegral_condInformation` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean`, line 76 | `prop:rules-for-information-functions` | Tau Ceti |  |
+| `TauCeti.lintegral_iSup_condInformation_le_countablePartitionEntropy_add` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Countable.lean`, line 62 | `lem:maximal-inequality-for-the-information` | Tau Ceti |  |
+| `TauCeti.lintegral_iSup_condInformation_lt_top_of_countablePartitionEntropy_ne_top` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Countable.lean`, line 107 | `lem:maximal-inequality-for-the-information` | Tau Ceti |  |
 | `TauCeti.lintegral_positiveReturnTime_eq_measure` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, line 197 | `prop:kac-formula-for-bijective-maps` | Tau Ceti |  |
 | `TauCeti.lintegral_positiveReturnTime_eq_measure_iUnion_preimage` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 159 | `thm:kac-formula` | Tau Ceti |  |
 | `TauCeti.lintegral_positiveReturnTime_eq_measure_univ` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 214 | `cor:kac-formula-for-ergodic-maps`, `cor:return-times-and-infinite-measures` | Tau Ceti |  |
@@ -25795,8 +25855,10 @@ group.
 | `TauCeti.map_add_atBot_eq` | Tau Ceti | theorem | `TauCeti/Order/Filter/AtTopBot/Group.lean`, line 80 | `lem:translation-invariant-filters` | Tau Ceti |  |
 | `TauCeti.map_add_atTop_nonneg_eq` | Tau Ceti | theorem | `TauCeti/Order/Filter/AtTopBot/Group.lean`, line 86 | `lem:translation-invariant-filters` | Tau Ceti |  |
 | `TauCeti.map_prodMap_relativeIndependentJoining` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean`, line 251 | `thm:relatively-independent-product` | Tau Ceti |  |
+| `TauCeti.map_restrictNat_twoSidedLaw` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 218 | `prop:two-sided-extension-of-an-invariant-measure` | Tau Ceti |  |
 | `TauCeti.mapsTo_shift_sftOneSided` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean`, line 151 | `prop:markov-shifts-are-subshifts` | Tau Ceti |  |
 | `TauCeti.mapsTo_shift_sftTwoSided` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/FiniteType/TwoSided.lean`, line 83 | `prop:markov-shifts-are-subshifts` | Tau Ceti |  |
+| `TauCeti.markovChainLawTwoSided` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/NaturalExtension/Markov.lean`, line 55 | `def:markov-measure` | Tau Ceti |  |
 | `TauCeti.matsumoto` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Matsumoto.lean`, line 136 | `thm:coxeter-braid-moves` | Tau Ceti |  |
 | `TauCeti.maxTensorNorm` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/MaxTensor/Norm.lean`, line 402 | `def:tensor-norms` | Tau Ceti |  |
 | `TauCeti.measurableSet_aeSMulInvariants_of_preimage_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean`, line 121 | `prop:almost-invariant-and-invariant-sigma-algebras`, `prop:rules-for-the-almost-invariant-sigma-algebra` | Tau Ceti |  |
@@ -25810,13 +25872,23 @@ group.
 | `TauCeti.measurable_partitionEntropyRate_kernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean`, line 44 | `thm:entropy-of-mixtures` | Tau Ceti |  |
 | `TauCeti.measurable_positiveReturnTime` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, line 172 | `prop:measurability-of-return-times` | Tau Ceti |  |
 | `TauCeti.measureEntropy` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 184 | `def:kolmogorov-sinai-entropy` | Tau Ceti |  |
+| `TauCeti.measureEntropy_bernoulliShift` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Bernoulli.lean`, line 36 | `thm:entropy-of-bernoulli-shifts` | Tau Ceti |  |
+| `TauCeti.measureEntropy_bernoulliShift_twoSided` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Bernoulli.lean`, line 63 | `thm:entropy-of-bernoulli-shifts` | Tau Ceti |  |
 | `TauCeti.measureEntropy_eq_iSup_fin` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean`, line 148 | `thm:entropy-by-finite-partitions` | Tau Ceti |  |
 | `TauCeti.measureEntropy_eq_iSup_of_monotone` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean`, line 84 | `cor:entropy-along-increasing-sigma-algebras`, `thm:entropy-by-partitions-in-an-algebra` | Tau Ceti |  |
 | `TauCeti.measureEntropy_eq_iSup_of_monotone_comap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean`, line 99 | `cor:entropy-along-increasing-partitions` | Tau Ceti |  |
 | `TauCeti.measureEntropy_eq_iSup_partitionEntropyRate_finiteGeneratingLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean`, line 45 | `cor:one-sequence-of-partitions-for-all-measures` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_of_iIndepFun_of_entropy_ne_top` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean`, line 150 | `cor:generators-with-independent-iterates` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_of_measurableEquiv` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean`, line 105 | `thm:entropy-of-shift-invariant-measures`, `thm:entropy-of-the-two-sided-extension` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_partitionEntropyRate_of_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Generator.lean`, line 122 | `cor:generators-with-independent-iterates`, `thm:entropy-of-shift-invariant-measures`, `thm:kolmogorov-sinai-theorem` | Tau Ceti |  |
+| `TauCeti.measureEntropy_eq_partitionEntropyRate_of_twoSidedGenerator` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/TwoSidedGenerator.lean`, line 169 | `cor:generators-with-independent-iterates`, `thm:kolmogorov-sinai-theorem-for-invertible-maps` | Tau Ceti |  |
 | `TauCeti.measureEntropy_eq_zero_of_iterate_eq_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 439 | `cor:measure-entropy-of-periodic-maps` | Tau Ceti |  |
+| `TauCeti.measureEntropy_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 255 | `ex:generating-partitions` | Tau Ceti |  |
 | `TauCeti.measureEntropy_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean`, line 150 | `thm:measure-entropy-of-powers` | Tau Ceti |  |
 | `TauCeti.measureEntropy_kernel_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean`, line 199 | `thm:entropy-of-mixtures` | Tau Ceti |  |
+| `TauCeti.measureEntropy_le_coverEntropy` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Goodwyn.lean`, line 196 | `cor:largest-entropy-on-a-topological-markov-shift`, `cor:measure-entropy-of-subshifts` | Tau Ceti |  |
+| `TauCeti.measureEntropy_markovShift` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Markov.lean`, line 127 | `thm:entropy-of-markov-shifts-with-countably-many-letters`, `thm:measure-entropy-of-markov-shifts` | Tau Ceti |  |
+| `TauCeti.measureEntropy_naturalExtension` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/NaturalExtension.lean`, line 64 | `thm:entropy-of-shift-invariant-measures`, `thm:entropy-of-the-two-sided-extension` | Tau Ceti |  |
 | `TauCeti.measureEntropy_prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 252 | `thm:measure-entropy-of-products` | Tau Ceti |  |
 | `TauCeti.measureEntropy_prodMap_eq_map_snd_of_measureEntropy_map_fst_eq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 220 | `thm:entropy-of-joinings` | Tau Ceti |  |
 | `TauCeti.measureEntropy_prodMap_le_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 207 | `thm:entropy-of-joinings` | Tau Ceti |  |
@@ -25834,8 +25906,10 @@ group.
 | `TauCeti.measurePreserving_kernel_comp_of_ae` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean`, line 52 | `prop:factor-maps-of-products-with-kernels` | Tau Ceti |  |
 | `TauCeti.measurePreserving_restrict_of_ae_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean`, line 539 | `prop:restriction-to-a-conull-invariant-set` | Tau Ceti |  |
 | `TauCeti.measurePreserving_shift_neg_one_phaseBlockBernoulli` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Block.lean`, line 195 | `thm:independent-blocks-and-the-shift` | Tau Ceti |  |
+| `TauCeti.measurePreserving_shift_twoSidedLaw` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 209 | `prop:two-sided-extension-of-an-invariant-measure` | Tau Ceti |  |
 | `TauCeti.measurePreserving_toralEndomorphism_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 120 | `thm:toral-endomorphisms-and-haar-measure` | Tau Ceti |  |
 | `TauCeti.measurePreserving_toralEndomorphism_two_zero_zero_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism.lean`, line 181 | `ex:toral-endomorphisms` | Tau Ceti |  |
+| `TauCeti.measurePreserving_twoSidedPathHistory_twoSidedLaw` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 200 | `thm:entropy-of-shift-invariant-measures`, `thm:entropy-of-the-two-sided-extension` | Tau Ceti |  |
 | `TauCeti.measure_eq_lintegral_actionComponentKernel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean`, line 85 | `thm:laws-of-the-component-measures` | Tau Ceti |  |
 | `TauCeti.measure_eq_lintegral_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 113 | `thm:ergodic-decomposition` | Tau Ceti |  |
 | `TauCeti.measure_eq_sum_preimage_firstEntrySet_inter_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap.lean`, line 225 | `lem:return-times-and-first-visits` | Tau Ceti |  |
@@ -25923,6 +25997,7 @@ group.
 | `TauCeti.natCard_linearIndependent` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/LinearIndependent/Card.lean`, line 30 | `thm:orders-of-linear-groups` | Tau Ceti |  |
 | `TauCeti.natCard_sl2ZModThreeQuaternionSubgroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean`, line 292 | `thm:commutator-subgroups-linear-groups` | Tau Ceti |  |
 | `TauCeti.nat_card_fixedPoints_iterate_catMapUnit_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/CatMap.lean`, line 229 | `ex:periodic-points-of-the-cat-map` | Tau Ceti |  |
+| `TauCeti.naturalExtensionForward_twoSidedPathHistory` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 124 | `thm:entropy-of-shift-invariant-measures`, `thm:entropy-of-the-two-sided-extension` | Tau Ceti |  |
 | `TauCeti.ncard_carrier_mk_of_trace_eq_two_mul_of_det_eq_mul_self` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ClassSize.lean`, line 91 | `prop:conjugacy-of-transvections` | Tau Ceti |  |
 | `TauCeti.ncard_inversions_longestElement` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 276 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
 | `TauCeti.ncard_inversions_mul_longestElement_add_ncard_inversions` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 354 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
@@ -26047,12 +26122,14 @@ group.
 | `TauCeti.partitionEntropyRate_comp_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Congr.lean`, line 90 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_comp_self` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Join.lean`, line 27 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_eq_condExpCountablePartitionEntropy_future` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean`, line 204 | `thm:entropy-and-the-future` | Tau Ceti |  |
-| `TauCeti.partitionEntropyRate_eq_iff_forall` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 374 | `prop:partitions-with-maximal-entropy-rate` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_eq_iff_forall` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 374 | `prop:partitions-with-maximal-entropy-rate`, `thm:partitions-with-independent-iterates` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_eq_iff_iIndepFun` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean`, line 242 | `cor:independent-iterates-and-finite-entropy`, `thm:partitions-with-independent-iterates` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_iteratedPartitionLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean`, line 138 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_kernel_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean`, line 167 | `thm:entropy-of-mixtures` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 215 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_le_add_conditionalPartitionEntropy` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean`, line 91 | `thm:entropy-and-conditional-entropy` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_le_of_monotone_comap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean`, line 58 | `cor:entropy-along-increasing-partitions` | Tau Ceti |  |
+| `TauCeti.partitionEntropyRate_of_iIndepFun` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Independent.lean`, line 99 | `cor:independent-iterates-and-finite-entropy`, `thm:entropy-for-independent-iterates` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_pair_le_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Join.lean`, line 38 | `prop:rules-for-the-entropy-of-a-partition` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_prodMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean`, line 98 | `prop:entropy-of-product-partitions` | Tau Ceti |  |
 | `TauCeti.partitionEntropyRate_smul_add_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Mixture.lean`, line 60 | `thm:entropy-is-affine-in-the-measure` | Tau Ceti |  |
@@ -26176,6 +26253,7 @@ group.
 | `TauCeti.setIntegral_ball_planarNewtonianKernel_sub_of_norm_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean`, line 166 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.setLAverage_enorm_log_norm_sub_setAverage_ball_zero_eq` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 334 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.setLAverage_enorm_sub_setAverage_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Average/Oscillation.lean`, line 111 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.setLIntegral_condInformation` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean`, line 60 | `prop:rules-for-information-functions` | Tau Ceti |  |
 | `TauCeti.setLIntegral_mul_enorm_sub_rpow_one_sub_finrank_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Morrey/Basic.lean`, line 104 | `lem:riesz-potential-bounds` | Tau Ceti |  |
 | `TauCeti.sftAdmissibleWords` | Tau Ceti | def | `TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean`, line 255 | `def:topological-markov-shift` | Tau Ceti |  |
 | `TauCeti.sftOneSided` | Tau Ceti | def | `TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean`, line 118 | `def:topological-markov-shift` | Tau Ceti |  |
@@ -26270,11 +26348,14 @@ group.
 | `TauCeti.tendsto_coverEntropyEntourage_dist_lt` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 68 | `thm:entropy-over-small-radii` | Tau Ceti |  |
 | `TauCeti.tendsto_coverEntropyInfEntourage_dist_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 115 | `thm:entropy-by-spanning-and-separated-sets`, `thm:entropy-over-small-radii` | Tau Ceti |  |
 | `TauCeti.tendsto_coverEntropyInfEntourage_dist_lt` | Tau Ceti | theorem | `TauCeti/Dynamics/Entropy/Topological/Metric.lean`, line 106 | `thm:entropy-over-small-radii` | Tau Ceti |  |
+| `TauCeti.tendsto_eLpNorm_neg_log_measureReal_div_sub_informationRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean`, line 192 | `thm:convergence-of-the-mean-information` | Tau Ceti |  |
+| `TauCeti.tendsto_eLpNorm_neg_log_measureReal_div_sub_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/ShannonMcMillanBreiman.lean`, line 244 | `thm:shannon-mcmillan-breiman-theorem` | Tau Ceti |  |
 | `TauCeti.tendsto_eLpNorm_normed_convolution_sub` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 320 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_halfSpacePoissonIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean`, line 340 | `thm:poisson-half-space` | Tau Ceti |  |
 | `TauCeti.tendsto_hyperbolicDist_div_norm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Density.lean`, line 150 | `prop:poincare-disc-formulas` | Tau Ceti |  |
 | `TauCeti.tendsto_integral_Ici_smul_cexp_neg_mul_cocompact` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Decay.lean`, line 104 | `prop:laplace-decay` | Tau Ceti |  |
 | `TauCeti.tendsto_inv_add_smul_birkhoffSum` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Average.lean`, line 42 | `prop:convergence-of-birkhoff-averages` | Tau Ceti |  |
+| `TauCeti.tendsto_lintegral_enorm_toReal_condInformation_sub` | Tau Ceti | theorem | `TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean`, line 172 | `cor:convergence-of-information-functions-in-the-mean` | Tau Ceti |  |
 | `TauCeti.tendsto_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 136 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.tendsto_measureReal_iInter_preimage_of_isSetRing` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Measure/CorrelationApproximation.lean`, line 54 | `lem:correlations-on-a-pi-system` | Tau Ceti |  |
 | `TauCeti.tendsto_measure_preimage_inv_smul_symmDiff` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/LpKoopman/Measurable.lean`, line 97 | `thm:koopman-representations-of-measurable-actions` | Tau Ceti |  |
@@ -26285,7 +26366,7 @@ group.
 | `TauCeti.tendsto_newtonianKernel_convolution_cocompact` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 405 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.tendsto_normedBumpLp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 212 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_padic_natCast_factorial` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/Factorial.lean`, line 73 | `ex:p-adic-series` | Tau Ceti |  |
-| `TauCeti.tendsto_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 399 | `thm:entropy-of-a-partition-as-a-limit` | Tau Ceti |  |
+| `TauCeti.tendsto_partitionEntropyRate` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean`, line 399 | `thm:entropy-of-a-partition-as-a-limit`, `thm:entropy-of-shift-invariant-measures` | Tau Ceti |  |
 | `TauCeti.tendsto_perronSolution_of_isBarrier` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Barrier.lean`, line 189 | `thm:perron-boundary-values` | Tau Ceti |  |
 | `TauCeti.tendsto_planarNewtonianKernel_convolution_sub_cocompact` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean`, line 149 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.tendsto_pow_succ_smul_integral_exp_neg_mul_mul_pow_smul_nhdsGT_zero` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Real.lean`, line 121 | `thm:laplace-abelian` | Tau Ceti |  |
@@ -26324,6 +26405,7 @@ group.
 | `TauCeti.traceBilinForm_nondegenerate` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean`, line 131 | `ex:bilinear-forms` | Tau Ceti |  |
 | `TauCeti.traceBilinForm_single_single` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean`, line 146 | `ex:bilinear-forms` | Tau Ceti |  |
 | `TauCeti.trace_integralOperatorL2_comp_eq_integral_integral` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/Trace.lean`, line 107 | `cor:trace-integral-operators` | Tau Ceti |  |
+| `TauCeti.twoSidedLaw` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 184 | `prop:two-sided-extension-of-an-invariant-measure` | Tau Ceti |  |
 | `TauCeti.uniformContinuous_restrictNat` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, line 115 | `prop:entropy-of-two-sided-sequences` | Tau Ceti |  |
 | `TauCeti.uniquelyErgodic_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, line 85 | `def:uniquely-ergodic-map` | Tau Ceti |  |
 | `TauCeti.uniquelyErgodic_iff_tendstoUniformly_birkhoffAverage` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean`, line 134 | `thm:unique-ergodicity-and-uniform-convergence` | Tau Ceti |  |
@@ -26366,6 +26448,7 @@ group.
 | `TauCeti.weylCoxeterSystem` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean`, line 172 | `ex:coxeter-groups`, `thm:weyl-group-coxeter` | Tau Ceti |  |
 | `TauCeti.weylCoxeterSystem_simple` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean`, line 181 | `thm:weyl-group-coxeter` | Tau Ceti |  |
 | `TauCeti.weylGroup_eq_closure_simple` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimpleReflections.lean`, line 122 | `thm:weyl-group-simple-reflections` | Tau Ceti |  |
+| `TauCeti.windowLabel` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureEntropy/TwoSidedGenerator.lean`, line 61 | `def:generating-partition` | Tau Ceti |  |
 | `TauCeti.wkp0Submodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Zero.lean`, line 393 | `def:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.wkp0Submodule_top_eq_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Density.lean`, line 139 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.wordsOf` | Tau Ceti | def | `TauCeti/Dynamics/SymbolicDynamics/Language.lean`, line 37 | `def:language-of-subshift` | Tau Ceti |  |
