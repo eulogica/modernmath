@@ -17349,6 +17349,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Codiscrete.equivFun",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveCodiscrete.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "prop:nerve-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.CohomologicalSpectralSequence",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/SpectralSequence/Basic.lean",
@@ -19058,6 +19071,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.functorHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/FunctorHom.lean",
+  "kind": "abbrev",
+  "line": 106,
+  "labels": [
+   "def:simplicial-function-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.hom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Hom.lean",
@@ -19767,6 +19793,45 @@
   "line": 301,
   "labels": [
    "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FunctorToTypes.adj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "thm:simplicial-exponential-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FunctorToTypes.functorHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "thm:simplicial-exponential-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FunctorToTypes.rightAdj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:simplicial-function-complex"
   ],
   "sha256": null,
   "group": 2,
@@ -22690,13 +22755,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.NatTrans.epi_iff_epi_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:simplicial-limits-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.NatTrans.isIso_iff_isIso_app",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/NatIso.lean",
   "kind": "lemma",
   "line": 221,
   "labels": [
-   "def:functor-category"
+   "def:functor-category",
+   "prop:simplicial-limits-colimits"
   ],
   "sha256": null,
   "group": 2,
@@ -22710,6 +22789,19 @@
   "line": 286,
   "labels": [
    "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.NatTrans.mono_iff_mono_app",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.lean",
+  "kind": "lemma",
+  "line": 39,
+  "labels": [
+   "prop:simplicial-limits-colimits"
   ],
   "sha256": null,
   "group": 2,
@@ -22749,6 +22841,32 @@
   "line": 172,
   "labels": [
    "thm:existence-of-right-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Nerve.cosk₂Iso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Coskeletal.lean",
+  "kind": "def",
+  "line": 269,
+  "labels": [
+   "thm:segal-coskeletal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Nerve.strictSegal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean",
+  "kind": "def",
+  "line": 524,
+  "labels": [
+   "thm:nerve-segal-condition"
   ],
   "sha256": null,
   "group": 2,
@@ -23270,6 +23388,19 @@
   "line": 75,
   "labels": [
    "def:sheaf-on-site"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.colimitOfRepresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Presheaf.lean",
+  "kind": "def",
+  "line": 213,
+  "labels": [
+   "prop:simplicial-set-colimit-of-simplices"
   ],
   "sha256": null,
   "group": 2,
@@ -25393,6 +25524,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.SimplicialObject.IsCoskeletal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean",
+  "kind": "class",
+  "line": 58,
+  "labels": [
+   "def:coskeletal-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialObject.isCoskeletal_iff_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "def:coskeletal-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.SimplicialObject.δ",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
@@ -26269,6 +26426,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.hoFunctor.isIso_prodComparison",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "instance",
+  "line": 454,
+  "labels": [
+   "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.hoFunctor.preservesFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "instance",
+  "line": 475,
+  "labels": [
+   "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.injective_iff_subsingleton_ext_one",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/Injective/Dimension.lean",
@@ -26605,6 +26788,214 @@
   "line": 74,
   "labels": [
    "prop:mono-kernel-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:nerve-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.homEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "def",
+  "line": 168,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.nonempty_compStruct_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.δ_obj",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.δ₀_mk₂_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.δ₁_mk₂_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.δ₂_mk₂_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.σ_obj",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerve.σ₀_mk₀_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerveAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "def",
+  "line": 385,
+  "labels": [
+   "thm:homotopy-category-nerve-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerveAdjunction.isIso_counit",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "instance",
+  "line": 401,
+  "labels": [
+   "cor:categories-reflective-in-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerveEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "prop:nerve-faces-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerveFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:nerve-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerveFunctor.fullyfaithful",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "def",
+  "line": 398,
+  "labels": [
+   "thm:nerve-fully-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerveFunctorCompHoFunctorIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "def",
+  "line": 406,
+  "labels": [
+   "cor:categories-reflective-in-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.nerveMap",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:nerve-category"
   ],
   "sha256": null,
   "group": 2,
@@ -149542,6 +149933,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PartialOrder.mem_nerve_nonDegenerate_iff_injective",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveNondegenerate.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:nerve-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PartialOrder.mem_nerve_nonDegenerate_iff_strictMono",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveNondegenerate.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:nerve-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PartitionOfUnity",
   "source": "mathlib",
   "file": "Mathlib/Topology/PartitionOfUnity.lean",
@@ -170131,6 +170548,59 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.Finite",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:finite-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Finite.exists_epi_from_isCardinalPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Presentable.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "prop:finite-simplicial-sets",
+   "thm:finite-simplicial-sets-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.HasDimensionLE",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
+  "kind": "abbrev",
+  "line": 38,
+  "labels": [
+   "def:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.HasDimensionLT",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
+  "kind": "class",
+  "line": 34,
+  "labels": [
+   "def:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.Homotopy",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean",
@@ -170138,6 +170608,59 @@
   "line": 52,
   "labels": [
    "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.HomotopyCategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
+  "kind": "abbrev",
+  "line": 536,
+  "labels": [
+   "def:homotopy-category-simplicial-set",
+   "prop:homotopy-category-skeleton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.HomotopyCategory.homMk",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
+  "kind": "def",
+  "line": 571,
+  "labels": [
+   "def:homotopy-category-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.IsConnected",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
+  "kind": "class",
+  "line": 167,
+  "labels": [
+   "def:simplicial-connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.IsStrictSegal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean",
+  "kind": "class",
+  "line": 276,
+  "labels": [
+   "def:simplicial-spine"
   ],
   "sha256": null,
   "group": 2,
@@ -170170,6 +170693,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.OneTruncation₂.HoRel₂",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
+  "kind": "inductive",
+  "line": 224,
+  "labels": [
+   "def:homotopy-category-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.OneTruncation₂.nerve_hom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:maps-to-nerve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Path",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Path.lean",
+  "kind": "abbrev",
+  "line": 207,
+  "labels": [
+   "def:simplicial-spine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.StrictSegal.isCoskeletal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Coskeletal.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:segal-coskeletal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.StrictSegal.spineEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean",
+  "kind": "def",
+  "line": 316,
+  "labels": [
+   "thm:nerve-segal-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.Subcomplex",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subcomplex.lean",
@@ -170177,6 +170765,45 @@
   "line": 49,
   "labels": [
    "def:simplicial-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.BicartSq.isPushout",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/SubcomplexColimits.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:simplicial-union-colimit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.MulticoequalizerDiagram.isColimit",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/SubcomplexColimits.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "prop:simplicial-union-colimit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.MulticoequalizerDiagram.isColimit'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/SubcomplexColimits.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "prop:simplicial-union-colimit"
   ],
   "sha256": null,
   "group": 2,
@@ -170235,6 +170862,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.Truncated.HomotopyCategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "def:homotopy-category-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.HomotopyCategory.BinaryProduct.functor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.HomotopyCategory.BinaryProduct.functorCompInverseIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.HomotopyCategory.BinaryProduct.inverse",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.HomotopyCategory.BinaryProduct.inverseCompFunctorIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.HomotopyCategory.BinaryProduct.square",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HoFunctorMonoidal.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "thm:homotopy-category-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.HomotopyCategory.functorEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "def",
+  "line": 283,
+  "labels": [
+   "thm:homotopy-category-nerve-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Truncated.liftOfStrictSegal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "prop:maps-to-nerve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.boundary",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
@@ -170242,6 +170973,32 @@
   "line": 41,
   "labels": [
    "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.boundary.hom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+  "kind": "lemma",
+  "line": 198,
+  "labels": [
+   "thm:boundary-horn-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.boundary_eq_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "prop:boundary-union-of-facets"
   ],
   "sha256": null,
   "group": 2,
@@ -170300,6 +171057,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.finite_iSup_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:finite-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.finite_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:finite-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.finite_of_hasDimensionLT",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:finite-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.finite_of_isColimit",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/FiniteColimits.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:finite-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.finite_of_isPullback",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:simplicial-product-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.finite_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:finite-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hasDimensionLE_prod",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:simplicial-product-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hasDimensionLT_iSup_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hasDimensionLT_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hasDimensionLT_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "prop:finite-simplicial-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hasDimensionLT_of_isColimit",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/FiniteColimits.lean",
+  "kind": "lemma",
+  "line": 47,
+  "labels": [
+   "prop:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hasDimensionLT_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hasDimensionLT_prod",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "prop:simplicial-product-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.hoFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
+  "kind": "def",
+  "line": 611,
+  "labels": [
+   "def:homotopy-category-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.horn",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
@@ -170313,6 +171252,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.horn.IsCompatible",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean",
+  "kind": "def",
+  "line": 168,
+  "labels": [
+   "thm:boundary-horn-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.horn.IsCompatible.exists_desc",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean",
+  "kind": "lemma",
+  "line": 230,
+  "labels": [
+   "thm:boundary-horn-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.horn.hom_ext'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean",
+  "kind": "lemma",
+  "line": 159,
+  "labels": [
+   "thm:boundary-horn-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.horn.isCompatible_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "thm:boundary-horn-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.horn_eq_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:boundary-union-of-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.iSup_skeletonOfMono",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
@@ -170320,6 +171324,45 @@
   "line": 147,
   "labels": [
    "prop:simplicial-skeletal-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.isColimitCoconeN",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonDegenerateSimplicesColimit.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "prop:simplicial-set-colimit-of-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.isColimitCoforkπ₀",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "prop:simplicial-connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.mapπ₀",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "prop:simplicial-connected-components"
   ],
   "sha256": null,
   "group": 2,
@@ -170372,6 +171415,305 @@
   "line": 56,
   "labels": [
    "prop:degeneracy-via-elementary-degeneracies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.opFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Op.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:opposite-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.opFunctorCompOpFunctorIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Op.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:opposite-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.opObjEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Op.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:opposite-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.op_boundary",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:opposite-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.op_horn",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "prop:opposite-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.op_δ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Op.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:opposite-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.op_σ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Op.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:opposite-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex.exists_nonDegenerate_max_dim",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "prop:nondegenerate-product-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex.isoNerve",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "prop:nerve-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex.nonDegenerate_iff_injective_objEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "prop:nondegenerate-product-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex.nonDegenerate_iff_strictMono_objEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:nondegenerate-product-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex.nonDegenerate_max_dim_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "prop:nondegenerate-product-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex.objEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:nondegenerate-product-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex.ofSimplex_le_ofSimplex_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:nondegenerate-product-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.filtration",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.filtration.bicartSq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "lemma",
+  "line": 250,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.filtration.isPushout",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "lemma",
+  "line": 299,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.filtration_last",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "lemma",
+  "line": 144,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.filtration_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.filtration_zero",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.nonDegenerateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.δ_castSucc_nonDegenerateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.prodStdSimplex₁.δ_succ_nonDegenerateEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplexOne.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "thm:prism-filtration"
   ],
   "sha256": null,
   "group": 2,
@@ -170443,13 +171785,157 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.spine",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Path.lean",
+  "kind": "def",
+  "line": 293,
+  "labels": [
+   "def:simplicial-spine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.stdSimplex",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
   "kind": "def",
   "line": 39,
   "labels": [
-   "def:simplicial-set"
+   "def:simplicial-set",
+   "prop:simplicial-yoneda"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.face",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 294,
+  "labels": [
+   "def:simplex-face"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.faceSingletonComplIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 540,
+  "labels": [
+   "prop:simplex-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.face_eq_ofSimplex",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 397,
+  "labels": [
+   "prop:simplex-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.face_inter_face",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 305,
+  "labels": [
+   "prop:simplex-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.face_le_face_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 391,
+  "labels": [
+   "prop:simplex-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.fullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "abbrev",
+  "line": 55,
+  "labels": [
+   "prop:simplicial-yoneda"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.isoNerve",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 464,
+  "labels": [
+   "prop:nerve-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.isoOfRepresentableBy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 441,
+  "labels": [
+   "prop:simplex-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.le_boundary_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:boundary-union-of-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.mem_face_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 301,
+  "labels": [
+   "def:simplex-face"
   ],
   "sha256": null,
   "group": 2,
@@ -170495,13 +171981,105 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.stdSimplex.nonDegenerateEquiv'_symm_mem_iff_face_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 723,
+  "labels": [
+   "prop:simplex-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.not_hasDimensionLT",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 780,
+  "labels": [
+   "prop:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.opIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 806,
+  "labels": [
+   "prop:opposite-standard-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.subcomplex_hasDimensionLT_of_neq_top",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:simplicial-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex.toTopObjIsoI",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/TopAdj.lean",
+  "kind": "def",
+  "line": 167,
+  "labels": [
+   "prop:realisation-standard-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.subcomplex_le_horn_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:boundary-union-of-facets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.toTop",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
   "kind": "def",
   "line": 65,
   "labels": [
-   "def:simplicial-set"
+   "def:simplicial-set",
+   "thm:realisation-singular-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.toTopSimplex",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "prop:realisation-standard-simplex"
   ],
   "sha256": null,
   "group": 2,
@@ -170541,6 +172119,71 @@
   "line": 229,
   "labels": [
    "thm:eilenberg-zilber-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.yonedaEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:simplicial-yoneda"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.yonedaEquiv_symm_naturality_left",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "prop:simplicial-yoneda"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.π₀",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:simplicial-connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.π₀.mk_eq_mk_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "def:simplicial-connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.π₀Functor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "prop:simplicial-connected-components"
   ],
   "sha256": null,
   "group": 2,
@@ -178455,6 +180098,45 @@
   "line": 116,
   "labels": [
    "def:simplex-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.toTop",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/TopologicalSimplex.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:realisation-standard-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.toTopHomeo",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/TopAdj.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "prop:realisation-standard-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplexCategory.toTop₀",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/TopologicalSimplex.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "prop:realisation-standard-simplex"
   ],
   "sha256": null,
   "group": 2,
@@ -188610,7 +190292,60 @@
   "kind": "def",
   "line": 49,
   "labels": [
-   "def:simplicial-set"
+   "def:simplicial-set",
+   "thm:realisation-singular-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.toSSetIsoConst",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "prop:singular-set-totally-disconnected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.toSSetObjEdgeEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "prop:singular-connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.toSSetObj₁Equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "prop:singular-connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.zerothHomotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/TopCat/ZerothHomotopy.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "prop:singular-connected-components"
   ],
   "sha256": null,
   "group": 2,
@@ -232220,7 +233955,21 @@
   "kind": "def",
   "line": 73,
   "labels": [
-   "prop:singular-simplicial-set"
+   "prop:singular-simplicial-set",
+   "thm:realisation-singular-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sSetTopAdj_unit_app_app_down",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "thm:realisation-singular-adjunction"
   ],
   "sha256": null,
   "group": 2,
