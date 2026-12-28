@@ -1706,3 +1706,91 @@ thm:rational-canonical-form:
       the last one nilpotent endomorphisms are conjugate if and only if these numbers are
       the same. Item (5) for other endomorphisms was found in neither library.
     checked: 2026-12-27
+
+def:power-torsion:
+  - decl: [Ideal.primaryComponent, Ideal.primaryComponent_mem]
+    match: definition
+    note: >-
+      Mathlib calls this submodule the I-primary component of the module.
+    checked: 2026-12-28
+
+prop:power-torsion:
+  - decl: [Ideal.primaryComponent_map_mem, Ideal.primaryComponent.map, Ideal.primaryComponent.map_ker_eq]
+    match: partial
+    note: >-
+      From part (1) that linear maps preserve the power torsion, and that
+      the kernel of the induced map is the power torsion of the kernel. The
+      other statements are not in Mathlib.
+    checked: 2026-12-28
+
+def:local-cohomology:
+  - decl: localCohomology
+    match: definition
+    note: >-
+      The direct limit is a colimit in the category of modules, over the
+      powers of the ideal, as in the text.
+    checked: 2026-12-28
+
+prop:properties-of-local-cohomology:
+  - decl: [localCohomology.degreeZeroToModule, localCohomology.degreeZeroToModule_injective, localCohomology.range_degreeZeroToModule, localCohomology.degreeZeroToModule_naturality]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement of part (1), as an injective natural map from the
+      local cohomology in degree 0 to M whose image is the power torsion.
+      The other statements are not covered.
+    checked: 2026-12-28
+
+thm:local-cohomology-and-radicals:
+  - decl: [localCohomology.ofSelfLERadical, localCohomology.isoSelfLERadical, localCohomology.isoOfSameRadical, localCohomology.isoOfFinal]
+    match: partial
+    note: >-
+      Part (2). The first declaration is the direct limit over all ideals
+      whose radical contains J, the second one compares it with the direct
+      limit over the powers, and the third one is the statement on two
+      ideals with the same radical. The last one is the comparison that is
+      used for part (1), for diagrams of ideals and functors that are
+      cofinal.
+    checked: 2026-12-28
+
+lem:baer-criterion:
+  - decl: [Module.Baer, Module.Baer.iff_injective]
+    match: same
+    note: >-
+      Module.Baer is the extension property for the left ideals of the ring.
+    checked: 2026-12-28
+
+def:regular-sequence:
+  - decl: [RingTheory.Sequence.IsWeaklyRegular, RingTheory.Sequence.IsRegular]
+    match: definition
+    note: >-
+      The sequences are lists, and the definition of Mathlib agrees with
+      that of the text.
+    checked: 2026-12-28
+
+thm:local-cohomology-and-regular-sequences:
+  - decl: ModuleCat.exists_isRegular_tfae
+    match: related
+    note: >-
+      The theorem of Rees: for finitely generated modules over a Noetherian
+      ring, the existence of a regular sequence of length n in the ideal is
+      equivalent to the vanishing of the Ext modules in degrees below n.
+    checked: 2026-12-28
+  - decl: [localCohomology.isZero_obj_of_lt_depth, localCohomology.not_isZero_obj_zero_iff_depth_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For a finitely generated module over a Noetherian ring the local
+      cohomology vanishes in degrees below the depth, which is defined by
+      the vanishing of the Ext modules of R/J and M. The second declaration
+      says that the depth is 0 if and only if the local cohomology in degree
+      0 is not zero. The case of positive depth is not covered.
+    checked: 2026-12-28
+
+thm:local-cohomology-and-flat-modules:
+  - decl: localCohomology.tensorIso
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1). The change of rings in part (2) is not covered.
+    checked: 2026-12-28

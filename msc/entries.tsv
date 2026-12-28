@@ -198,6 +198,11 @@ stem	primary	secondary	note
 11-number-theory/28-primes-arithmetic-progressions	11N13	11M20 11N05	the values of L-functions at 1 (11M20); the sum of the reciprocals of the primes (11N05)
 11-number-theory/29-lattice-points-in-convex-sets	11H06	52C07 11J13	lattices and convex bodies (52C07); simultaneous approximation of real numbers (11J13)
 11-number-theory/30-dual-lattices	11H06	11E12 11R29	quadratic forms over global rings (11E12); discriminants (11R29)
+11-number-theory/34-reciprocal-polynomials	11C08	11R09 11B83	reversal and sign sequences
+11-number-theory/31-integer-matrices-and-rational-conjugacy	11C20	15B36 15A21	rational conjugacy and height
+11-number-theory/32-prescribed-characteristic-polynomial	11C20	11F72 11H06	orbit counts and trace estimates
+11-number-theory/33-reducible-characteristic-polynomial	11C20	11H06 11R32	invariant sublattices and reducibility
+11-number-theory/35-random-littlewood-polynomials	11R09	11C08 60C05	irreducibility of random sign polynomials
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -218,6 +223,7 @@ stem	primary	secondary	note
 13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
 13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/11-torsion-and-rank-of-modules	13C12	13G05 13B30	integral domains (13G05); localisation (13B30)
+13-commutative-algebra/101-local-cohomology	13D45	13C15 18G15	power torsion, regular sequences (13C15), and Ext modules (18G15)
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/12-modules-over-principal-ideal-domains	13F10	13C10 15A21 20K25	projective and free modules (13C10); canonical forms (15A21); direct sums of abelian groups (20K25)
@@ -313,6 +319,12 @@ stem	primary	secondary	note
 18-category-theory/29-ends-and-coends	18A30	18A23 18D60	dinatural transformations, ends, coends, and profunctors
 18-category-theory/30-kan-extensions	18A40	18A35	pointwise Kan extensions; limits and adjoints as Kan extensions
 18-category-theory/31-dense-functors-and-presheaves	18A25	18A35 18A40	density of the Yoneda embedding, free cocompletion, slices of presheaf categories
+18-category-theory/32-special-epimorphisms	18A20	18A32	strong, extremal, regular, and effective epimorphisms; balanced categories
+18-category-theory/33-images	18A32	18E08	images, strong epi-mono factorisations, regular categories
+18-category-theory/34-subobjects	18A32	18A20 18E08	lattice of subobjects, preimages and direct images, well-powered categories
+18-category-theory/35-conservative-functors-separating-families	18A22	18A20	separating and detecting families of objects
+18-category-theory/36-karoubi-envelope	18A35	18E05	split idempotents, idempotent completion
+18-category-theory/37-quotient-categories	18A05	18A32	congruences on a category, quotients by ideals
 18-category-theory/10-monads	18C15	18C20	
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
@@ -322,13 +334,36 @@ stem	primary	secondary	note
 18-category-theory/16-exact-completion-polish	18E08	03E15 22A05	exact completion of a regular category
 18-category-theory/22-localisation-of-categories	18E35		categorical localisation and its universal property
 18-category-theory/23-calculus-of-fractions	18E35		left and right calculi of fractions
+18-category-theory/101-short-complexes	18E10	18G35	homology of a pair of composable morphisms, generalised elements, splittings
+18-category-theory/102-snake-lemma	18E10	18G35	five lemma, snake lemma, nine lemma, pullbacks and pushouts of exact sequences
 18-category-theory/17-sheaves-on-spaces	18F20	54B40	
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+18-category-theory/103-complexes-in-abelian-categories	18G35	18E10	long exact cohomology sequence, quasi-isomorphisms, Euler-Poincaré formula
+18-category-theory/46-normalised-chain-complexes	18G31	18G35 55U15	simplicial objects and their normalised complexes; chain complexes (18G35) and chain complexes in algebraic topology (55U15)
+18-category-theory/47-dold-kan-correspondence	18G31	18E10 18E05 55U15	abelian and additive categories (18E10, 18E05); simplicial groups
 18-category-theory/24-triangulated-categories	18G80		distinguished triangles and the octahedral axiom
+18-category-theory/104-homotopy-category-of-complexes	18G35	18G80	homotopies, mapping cones, triangulated structure of the homotopy category
+18-category-theory/105-complexes-of-morphisms	18G35	18G80	Hom complexes, differential graded category of complexes
+18-category-theory/106-truncations-of-complexes	18G35	18G80	bounded complexes, stupid and canonical truncations
+18-category-theory/107-derived-categories	18G80	18G35	localisation at quasi-isomorphisms, triangulated structure, truncations, bounded derived categories
+18-category-theory/108-k-injective-complexes-and-derived-functors	18G80	18G05 18G10	K-injective resolutions, factorisations and liftings, right derived functors
+18-category-theory/109-ext-groups	18G15	18G80 18G05	Ext in abelian categories, classification of extensions, long exact sequences
+18-category-theory/110-total-complexes	18G35	18G15 18M05	double complexes, tensor products of complexes, balance of Tor, and the Künneth formula
+18-category-theory/111-spectral-sequences	18G40	18G10 18G80	spectral objects, filtered complexes, double complexes, and composites of derived functors
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
+18-category-theory/48-model-categories	18N40	18A32 55U35	model structures and their factorisation systems (18A32); abstract homotopy theory (55U35)
+18-category-theory/49-homotopies-in-model-categories	18N40	55U35	cylinder and path objects; the theorem of Whitehead in model categories
+18-category-theory/50-homotopy-category-of-a-model-category	18N40	18E35 55U35	localisation at the weak equivalences (18E35)
+18-category-theory/51-reedy-categories	18N40	18N50 18A32	inductive arguments for diagrams; the simplex category (18N50)
+18-category-theory/52-quasicategories	18N60	18N50 55U10 55U40	inner horns, nerves, and isomorphisms in a quasicategory (18N50)
+18-category-theory/53-inner-fibrations-and-inner-anodyne-extensions	18N60	18N40 18N50 55U10	lifting properties for inner horns; pairings; function complexes
+18-category-theory/54-simplicial-categories	18N50	18D20 55U35	categories enriched over simplicial sets (18D20) and their homotopy categories
+18-category-theory/55-homotopy-2-category-of-quasicategories	18N60	18N10 18D20	2-categories and their equivalences (18N10); equivalences of quasicategories
+18-category-theory/56-homotopy-coherent-nerve	18N60	18N50 55U40	quasicategories from simplicial categories; the quasicategory of spaces
+18-category-theory/45-lifting-properties	18A32	18N40 55U35	lifting properties and weak factorisation systems; the small object argument of homotopical algebra (18N40)
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
@@ -363,6 +398,9 @@ stem	primary	secondary	note
 20-group-theory/33-unitary-orthogonal-and-symplectic-groups	20H20	15A63 11E57	bilinear and Hermitian forms (15A63); classical groups (11E57)
 20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
 20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
+20-group-theory/34-effective-homology-seminorms	20J06	03D78 03D25	computable upper bounds on group homology
+20-group-theory/35-prescribing-group-homology	20J06	20F05 55N10	prescribed homology of finitely presented groups
+20-group-theory/36-universal-embeddings-bounded-cohomology	20J06	20F05 20F65	isometric embeddings in bounded cohomology
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -590,6 +628,7 @@ stem	primary	secondary	note
 46-functional-analysis/77-ideal-schauder-bases	46B15	40A35 03E15	bases and summability along ideals; the critical ideals are classified by Borel class
 46-functional-analysis/78-borel-complexity-critical-ideals	46B15	03E15	Borel classes of critical ideals: the trichotomy, dichotomies and Polishable critical ideals
 46-functional-analysis/149-realisation-critical-ideals	46B15	03E15	constructions of bases with prescribed critical ideals; the ideals come from descriptive set theory
+46-functional-analysis/150-obstructions-critical-ideals	46B15	03E15	necessary conditions for an ideal to be a critical ideal; the ideals come from descriptive set theory
 46-functional-analysis/62-ordered-banach-spaces	46B40	46B50 46B25	cones in Banach spaces, not Banach lattices (46B42)
 46-functional-analysis/70-banach-lattices	46B42	46A40 47A10 47B60 47B65 47D06	after ordered Banach spaces, which it uses
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
@@ -867,6 +906,24 @@ stem	primary	secondary	note
 55-algebraic-topology/16-bounded-cohomology-of-spaces	55N35	55U10 20J05 57N65	simplicial sets (55U10); bounded cohomology of groups (20J05); mapping theorem for the simplicial volume (57N65)
 55-algebraic-topology/17-simplex-category-and-simplicial-operators	55U10		finite ordinals and simplicial operators
 55-algebraic-topology/18-nondegenerate-simplices-and-skeleta	55U10		nondegenerate decomposition and skeletal attachments
+55-algebraic-topology/19-boundaries-and-horns-of-standard-simplices	55U10	18A25	faces of standard simplices and maps out of boundaries and horns; presheaves on the simplex category (18A25)
+55-algebraic-topology/20-finite-simplicial-sets-and-products	55U10	18D15	dimension, finiteness, and products; function complexes (18D15)
+55-algebraic-topology/21-nerve-of-a-category	55U10	18N50 18A05	nerves and the Segal condition (18N50)
+55-algebraic-topology/22-homotopy-category-of-a-simplicial-set	55U10	18A40 18N50	left adjoint of the nerve (18A40); connected components
+55-algebraic-topology/23-geometric-realisation-of-simplicial-sets	55U10	57Q05 18A40	realisation as a CW complex (57Q05) and as a left adjoint (18A40)
+55-algebraic-topology/24-kan-fibrations-and-anodyne-extensions	55U10	55U35 18N40	Kan complexes and Kan fibrations; lifting properties and factorisations (55U35, 18N40)
+55-algebraic-topology/25-pairings-and-strong-anodyne-extensions	55U10	55U35	combinatorial description of the simplicial sets that are obtained by filling horns
+55-algebraic-topology/26-homotopies-of-simplicial-maps	55U10	55P10 55U35	homotopies and homotopy equivalences (55P10) of simplicial sets
+55-algebraic-topology/27-fundamental-groupoid-of-a-simplicial-set	55U10	18B40 20L05	fundamental groupoids (18B40, 20L05) of simplicial sets and Kan complexes
+55-algebraic-topology/28-homotopy-groups-of-kan-complexes	55U10	55Q05	homotopy groups (55Q05) by simplices with constant boundary
+55-algebraic-topology/29-extra-degeneracies-and-cech-nerves	55U10	18G31 18N50 55U15	augmented simplicial objects (18G31, 18N50) and the exactness of their complexes (55U15)
+55-algebraic-topology/30-eilenberg-steenrod-axioms	55N40	55N10 55N20	axioms and uniqueness; singular homology (55N10); homology theories without the dimension axiom (55N20)
+55-algebraic-topology/31-homology-of-simplicial-sets	55U10	55U15 55N10 55N40	comparison with singular homology (55N10); uniqueness of ordinary homology theories (55N40)
+55-algebraic-topology/32-spaces-generated-by-test-spaces	55U40	54D50 54B30 18A40	topologies generated by maps from a class of spaces; compactly generated spaces (54D50) and coreflections (18A40)
+55-algebraic-topology/33-cartesian-closed-categories-of-spaces	55U40	54C35 18D15 54D50	function spaces (54C35) and Cartesian closed categories (18D15) for homotopy theory
+55-algebraic-topology/34-abstract-simplicial-complexes	55U05	05E45 55U10	abstract and geometric simplicial complexes; order complexes and nerves of coverings (05E45)
+55-algebraic-topology/35-nonsingular-simplicial-sets-and-subdivision	55U10	55U05	nonsingular simplicial sets, the subdivision, and its right adjoint; barycentric subdivision (55U05)
+55-algebraic-topology/36-semisimplicial-and-augmented-simplicial-objects	55U10	18N50 18M05	variants of the simplex category (18N50); the ordinal sum as a monoidal structure (18M05)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
@@ -875,6 +932,7 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
 57-manifolds-and-cell-complexes/07-hyperbolic-manifolds	57N16	53C20 22E40 57M10 30F40	curvature and completeness (53C20); discrete groups of isometries (22E40); universal coverings (57M10); Kleinian groups (30F40)
 57-manifolds-and-cell-complexes/08-rigidity-and-volume	57K32	53C24 57N16 57K30 20F34	rigidity (53C24); hyperbolic manifolds of higher dimension (57N16); Haken manifolds (57K30); fundamental groups (20F34)
+57-manifolds-and-cell-complexes/09-fixed-group-volume-spectrum	57N65	20J06 03D78 57R19	simplicial volume with prescribed fundamental group
 58-global-analysis/01-smooth-manifolds	58A05	57R55	differentiable structures in differential topology (57R55)
 58-global-analysis/02-smooth-maps-diffeomorphisms	58A05	58C25 57R50	differentiable maps on manifolds (58C25); diffeomorphisms in differential topology (57R50)
 58-global-analysis/03-tangent-bundle	58A05	58C20 58C15 57R22	differentiation on manifolds (58C20); the inverse function theorem (58C15); vector bundles in differential topology (57R22)
@@ -902,5 +960,7 @@ stem	primary	secondary	note
 60-probability/20-kolmogorov-continuity-theorem	60G17	60G05	finite-dimensional distributions (60G05)
 60-probability/21-brownian-motion	60J65	60G15 60G17	Gaussian processes (60G15); properties of the paths (60G17)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
+68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
+68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance

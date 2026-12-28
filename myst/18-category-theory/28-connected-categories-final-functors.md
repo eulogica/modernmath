@@ -319,4 +319,4 @@ In Mathlib, connected categories are treated by Bhavik Mehta and Jakob von Raume
 `Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean`, by Johan Commelin, Reid Barton, and Bhavik Mehta. Final functors are in
 `Mathlib/CategoryTheory/Limits/Final.lean`, by Kim Morrison and Jakob von Raumer, those to the point in
 `Mathlib/CategoryTheory/Limits/Final/Connected.lean`, by Joël Riou, and the results on filtered categories are in
-`Mathlib/CategoryTheory/Filtered/Final.lean`, by Markus Himmel. The links do not cover {prf:ref}`ex-final-functors`.
+`Mathlib/CategoryTheory/Filtered/Final.lean`, by Julia Himmel. The links do not cover {prf:ref}`ex-final-functors`.
