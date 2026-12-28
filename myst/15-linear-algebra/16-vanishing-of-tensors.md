@@ -438,9 +438,11 @@ coprime. By (3), if $N$ is flat and $\operatorname{Ann}(x)=0$, then $x\otimes y=
 % history
 
 Direct limits of modules and their description by the images of the modules in the system are part of the usual theory of modules. They
-are treated in the notes of Milne (Section 9, pp. 35–36 of {cite}`Milne2020`) and in the Stacks Project
-(Tags 00D4 to 00D7 of {cite}`StacksProject`), together with the fact that they commute with tensor products
-(Proposition 10.2, p. 41 of {cite}`Milne2020`) (Tag 00DD of {cite}`StacksProject`). In his notes on commutative algebra
+are treated in the books of Wisbauer (24.1 to 24.3 and 24.7, pp. 197–200 of {cite}`Wisbauer1991`) and of Altman and Kleiman ((7.1) to (7.3), (7.7), and (7.8), pp. 42–44 of {cite}`AltmanKleiman2013`), in the notes of Milne (Section 9, pp. 35–36 of {cite}`Milne2020`), and in the Stacks
+Project (Tags 00D4 to 00D7 of {cite}`StacksProject`), together with the fact that they commute with tensor products
+(24.11, p. 202 of {cite}`Wisbauer1991`) ((8.13), p. 51 of {cite}`AltmanKleiman2013`) (Proposition 10.2, p. 41 of {cite}`Milne2020`)
+(Tag 00DD of {cite}`StacksProject`). Altman and Kleiman derive from this, and from the exactness of direct limits, that a direct limit of flat
+modules is flat ((9.19), p. 57 of {cite}`AltmanKleiman2013`). In his notes on commutative algebra
 Clark applies the fact that a module is the direct limit of its
 finitely generated submodules to modules without torsion (Corollary 3.96, p. 86 of {cite}`Clark2025Commutative`). In 1969 Lazard called it well
 known that a direct limit of free modules of finite rank is flat, and he proved the converse: every flat module, over any ring, is such a
@@ -449,7 +451,8 @@ direct limit (Théorème 1.2, pp. 84–85 of {cite}`Lazard1969`).
 According to Goodearl, the two equivalences of (a) and (b) in {prf:ref}`thm-tensor-products-and-products` are due to Lenzing, in a
 paper of 1969. Goodearl determines the modules $M$ for which the map $\tau_M$ is injective for all families of flat modules: the inclusion
 of every finitely generated submodule into $M$ has to factor through a finitely presented module
-(Theorem L and Theorem 1, p. 107 of {cite}`Goodearl1972`). The Stacks Project proves {prf:ref}`thm-tensor-products-and-products`
+(Theorem L and Theorem 1, p. 107 of {cite}`Goodearl1972`). Wisbauer proves {prf:ref}`thm-tensor-products-and-products` for modules over any
+ring, with the condition (c) (12.9, pp. 95–96 of {cite}`Wisbauer1991`). The Stacks Project proves it for commutative rings
 (Tags 059J and 059K of {cite}`StacksProject`),
 and it has the products of {prf:ref}`ex-tensor-products-and-infinite-products`(1) (Tag 059I of {cite}`StacksProject`). Conrad has a similar
 example with the groups $\mathbb{Z}/p^i$ (Remark 5.5, p. 27 of {cite}`ConradTensorProducts`).
@@ -458,10 +461,17 @@ The criterion of {prf:ref}`thm-equational-criterion-for-vanishing` is the null t
 constructive commutative algebra (Chapter IV, Lemma 4.14, p. 200 of {cite}`LombardiQuitte2024`). In an exercise they extend it to elements
 $x_i$ that do not generate $M$ (Chapter IV, Exercise 4, p. 226 of {cite}`LombardiQuitte2024`). They say that the relation
 $\sum_ix_i\otimes y_i=0$ is explained in $N$ if the expression vanishes trivially, and they prove that $N$ is flat if and only if all such
-relations are explained in $N$ (Chapter VIII, Definition 1.9 and Theorem 1.11, pp. 450–451 of {cite}`LombardiQuitte2024`). In the Stacks
-Project the lemma has the two factors exchanged (Tag 04VX of {cite}`StacksProject`). The fourth item of
-{prf:ref}`prop-vanishing-of-pure-tensors` is in Conrad's notes, for elements that are not torsion elements
-(Corollary 5.13, p. 21 of {cite}`ConradTensorProductsII`). The notes of Clark, Conrad, and Milne have not been refereed.
+relations are explained in $N$ (Chapter VIII, Definition 1.9 and Theorem 1.11, pp. 450–451 of {cite}`LombardiQuitte2024`). With the two factors
+exchanged, the lemma is also in the books of Wisbauer (12.10, p. 97 of {cite}`Wisbauer1991`) and of Altman and Kleiman, who call it the equational
+criterion for vanishing ((8.21), p. 52 of {cite}`AltmanKleiman2013`), and in the Stacks Project (Tag 04VX of {cite}`StacksProject`). The two books also
+characterise flat modules by the finitely generated ideals (12.16, p. 101 of {cite}`Wisbauer1991`) ((9.26), p. 59 of {cite}`AltmanKleiman2013`).
+
+The first two items of {prf:ref}`prop-vanishing-of-pure-tensors` express the isomorphism of $(R/I)\otimes N$ with $N/IN$ for an ideal
+$I$, which is in both books (12.11, pp. 97–98 of {cite}`Wisbauer1991`) ((8.16), pp. 51 and 186 of {cite}`AltmanKleiman2013`). The third item for $M=R$
+is an exercise in the second one ((9.28)(1), p. 59 of {cite}`AltmanKleiman2013`). The first part of the *Éléments de géométrie algébrique*, of
+1960, states the fourth item for the sections of modules without torsion on an integral scheme; the proof there is written for modules that
+become submodules of the field of fractions, that is, for the rank $1$ (I, 7.4.4, p. 163 of {cite}`EGAI`). Conrad's notes have it for elements that
+are not torsion elements (Corollary 5.13, p. 21 of {cite}`ConradTensorProductsII`). The notes of Clark, Conrad, and Milne have not been refereed.
 
 % formalisation-note
 
