@@ -1,19 +1,20 @@
 (sec-multiplicative-cocycles)=
 # Multiplicative cocycles
 
-A multiplicative cocycle over a map $T$ of a space is the family of the products $A(T^{n-1}(x))\cdots A(T(x))A(x)$, in which a function $A$
-with values in the square matrices of a given size, or in another monoid, is evaluated along the orbit of a point $x$. If $A$ is constant,
-then these products are the powers of a matrix, and if the values are positive numbers, then their logarithms are Birkhoff sums. For
-example, let $T(x)=\frac1x-\lfloor\frac1x\rfloor$ be the Gauss map, and let $A(x)$ be the matrix with the rows $(\lfloor\frac1x\rfloor,1)$
-and $(1,0)$. Then the entries of the $n$th product are the numerators and denominators of two successive convergents of the continued
-fraction of $x$. For matrices the norms of the products satisfy only an inequality, and so the growth of the products is described by the
-theory of subadditive sequences.
+A multiplicative cocycle over a map assigns to a point and a number $n$ the product of the values that a given function, for example a
+function with matrices as values, takes at the first $n$ points of the orbit of the point. If the function is constant, then these products
+are the powers of one matrix, and if its values are positive numbers, then the logarithms of the products are Birkhoff sums. For example,
+let $T(x)=\frac1x-\lfloor\frac1x\rfloor$ be the Gauss map, and let $A(x)$ be the matrix with the rows $(\lfloor\frac1x\rfloor,1)$ and
+$(1,0)$. If $x$ is irrational, then the entries of the product $A(T^{n-1}(x))\cdots A(T(x))A(x)$ are the numerators and denominators of two
+successive convergents of the continued fraction of $x$. The norm of a product of matrices is at most, but in general not equal to, the
+product of the norms. So the growth of the products leads to subadditive sequences in the place of Birkhoff sums.
 
 This page contains, as its main results, the subadditive inequality for the growth of volumes under a linear cocycle
-({prf:ref}`prop-subadditivity-of-volume-growth`); the existence of the mean growth rate of a linear cocycle over a map that preserves a
-probability measure ({prf:ref}`thm-mean-growth-rate-of-a-linear-cocycle`); the theorem that, over an ergodic map, this rate is an upper
-bound for the growth of the products at almost every point ({prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle`); and the same results
-for volumes, with the limit for the determinants ({prf:ref}`cor-growth-rates-of-volumes`).
+({prf:ref}`prop-subadditivity-of-volume-growth`); the existence of the mean growth rate of a linear cocycle of finite dimension over a map
+that preserves a probability measure, if the positive part of the logarithm of the norm of its generator is integrable
+({prf:ref}`thm-mean-growth-rate-of-a-linear-cocycle`); the theorem that, over an ergodic map and under the same condition, this rate is an
+upper bound for the growth of the products at almost every point ({prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle`); and the same
+results for volumes, with the limit for the determinants ({prf:ref}`cor-growth-rates-of-volumes`).
 
 It also contains the definition of cocycles ({prf:ref}`def-multiplicative-cocycle`); the cocycle identity ({prf:ref}`prop-cocycle-identity`)
 and further rules ({prf:ref}`prop-rules-for-multiplicative-cocycles`); generators that are given almost everywhere
@@ -26,12 +27,7 @@ the cocycle of continued fractions ({prf:ref}`ex-continued-fraction-cocycle`).
 **Conventions.** On this page $T\colon X\to X$ is a map, $\mathbb{N}=\{0,1,2,\dots\}$, and $M$ is a monoid, written multiplicatively, with
 the unit $1$. If a measure $\mu$ is given, then it is a measure on a $\sigma$-algebra $\mathcal{A}$ on $X$, and $T$ is measurable. The words
 nonsingular, invariant, and ergodic have the meaning of {prf:ref}`def-measure-preserving-map` and {prf:ref}`def-ergodic-map`. We put
-$\log0=-\infty$ and $\log^+t=\max(\log t,0)$ for $t\in[0,\infty)$. If a function with values in $[-\infty,\infty]$ is equal almost
-everywhere to a measurable function, then its integral is the one of the measurable function. For a measurable function
-$u\colon X\to[-\infty,\infty)$ with $\int u^+\,d\mu<\infty$ let $\int u\,d\mu=\int u^+\,d\mu-\int u^-\,d\mu\in[-\infty,\infty)$. If $v$ is a
-second function of this kind, then $\int(u+v)\,d\mu=\int u\,d\mu+\int v\,d\mu$, and $\int u\,d\mu\leq\int v\,d\mu$ if $u\leq v$ almost
-everywhere, by {prf:ref}`prop-integral-of-nonnegative-functions`(1) and (3), applied to $(u+v)^++u^-+v^-=(u+v)^-+u^++v^+$ and to
-$u^+\leq v^+$ and $v^-\leq u^-$.
+$\log0=-\infty$ and $\log^+t=\max(\log t,0)$ for $t\in[0,\infty)$.
 
 (sec-cocycles-with-values-in-a-monoid)=
 ## Cocycles with values in a monoid
@@ -50,10 +46,11 @@ So $A^{(1)}=A$ and $A^{(n+1)}(x)=A(T^n(x))\,A^{(n)}(x)$. The family of the funct
 called *linear*. If the map has to be named, we write $A_T^{(n)}$.
 :::
 
-The factor that belongs to the last time stands on the left, as in the composition of maps. The word cocycle is also used for functions of
-several variables on a groupoid ([](#sec-topological-groupoids)), in particular for functions on a product $\Gamma\times X$ that belong to
-an action of a group $\Gamma$, and for functions on the pairs of equivalent points of an equivalence relation. Here the map $T$ need not be
-bijective, and the values need not be invertible.
+The factor that belongs to the last time stands on the left, as in the composition of maps. The next proposition explains the name: the
+products satisfy an identity in which the starting point moves along the orbit. The word cocycle is also used for functions of several
+variables on a groupoid ([](#sec-topological-groupoids)), in particular for functions on a product $\Gamma\times X$ that belong to an action
+of a group $\Gamma$, and for functions on the pairs of equivalent points of an equivalence relation. Here the map $T$ need not be bijective,
+and the values need not be invertible.
 
 :::{prf:proposition} Cocycle identity
 :label: prop-cocycle-identity
@@ -125,7 +122,8 @@ $n\in\mathbb{N}$ the element $A^{(n)}(x)$ is invertible for almost every $x\in X
 :::
 
 :::{prf:proof}
-The invertible elements form a submonoid of $M$, and {prf:ref}`prop-generators-outside-null-sets`(2) applies.
+The invertible elements form a submonoid of $M$, and {prf:ref}`prop-generators-outside-null-sets`(2) applies. It shows that almost every $x$
+has the property for all $n$ at once.
 :::
 
 Both statements can fail for maps that are not nonsingular. Let $\mu$ be the point mass at $0$ in $X=\{0,1\}$, let $T(0)=T(1)=1$, and let
@@ -149,6 +147,9 @@ $(A\circ T^n,A^{(n)})\colon X\to M\times M$, and by (2) and (6) for its composit
 
 (sec-linear-cocycles-volume-growth)=
 ## Linear cocycles and the growth of volumes
+
+The norm of a linear map is the greatest factor by which it stretches a vector. The norms of its exterior powers play the same part for
+areas and volumes, and the norm of the highest one is the absolute value of the determinant.
 
 In the rest of the page, $E$ is a real inner product space of finite dimension $d$, and $L(E)$ is the algebra of the linear maps $E\to E$
 with the operator norm ({prf:ref}`def-operator-norm`). For $0\leq k\leq d$ the exterior power $\Lambda^k(E)$ carries the inner product with
@@ -232,6 +233,16 @@ $\log\colon[0,\infty)\to[-\infty,\infty)$ is measurable.
 (sec-mean-growth-rates-of-cocycles)=
 ## Mean growth rates
 
+The functions $\log\|A^{(n)}\|$ can have the value $-\infty$, and their integrals are understood as follows. If a function with values in
+$[-\infty,\infty]$ is equal almost everywhere to a measurable function, then its integral is the one of the measurable function. For a
+measurable function $u\colon X\to[-\infty,\infty)$ with $\int u^+\,d\mu<\infty$ let
+$\int u\,d\mu=\int u^+\,d\mu-\int u^-\,d\mu\in[-\infty,\infty)$. If $v$ is a second function of this kind, then
+$\int(u+v)\,d\mu=\int u\,d\mu+\int v\,d\mu$, and $\int u\,d\mu\leq\int v\,d\mu$ if $u\leq v$ almost everywhere, by
+{prf:ref}`prop-integral-of-nonnegative-functions`(1) and (3), applied to $(u+v)^++u^-+v^-=(u+v)^-+u^++v^+$ and to $u^+\leq v^+$ and
+$v^-\leq u^-$.
+
+If $T$ preserves $\mu$, then the integrals of $\log\|A^{(n)}\|$ form a subadditive sequence, and this gives a mean growth rate.
+
 :::{prf:theorem} Mean growth rate of a linear cocycle
 :label: thm-mean-growth-rate-of-a-linear-cocycle
 
@@ -256,9 +267,11 @@ satisfy the assumption of Fekete's lemma ({prf:ref}`lem-fekete`). Hence $e^{I_n/
 follows by taking logarithms.
 :::
 
-If $A$ has the constant value $a$, then $L(A)=\lim\frac1n\log\|a^n\|$ is the logarithm of the greatest absolute value of a complex
-eigenvalue of $a$ (compare {prf:ref}`prop-spectral-radius`). The limit does not depend on the norm: for another norm on $L(E)$ the integrals
-change by a bounded amount.
+If $A$ has the constant value $a$ and $d\geq1$, then $L(A)=\lim\frac1n\log\|a^n\|$ is the logarithm of the greatest absolute value of a
+complex eigenvalue of $a$ (compare {prf:ref}`prop-spectral-radius`). The limit does not depend on the norm: for another norm on $L(E)$ the
+integrals change by a bounded amount.
+
+If $T$ is ergodic, then the products cannot grow faster than at the mean rate, except at the points of a null set.
 
 :::{prf:theorem} Upper bound for the growth of a linear cocycle
 :label: thm-upper-bound-for-the-growth-of-a-cocycle
@@ -272,6 +285,9 @@ $$
 :::
 
 :::{prf:proof}
+We divide the times $0,\dots,n-1$ into blocks of a fixed length $N$, compare $\log\|A^{(n)}(x)\|$ with the sum of the values of
+$\log\|A^{(N)}\|$ at the beginnings of the blocks, and take the mean over the $N$ positions of the blocks. This gives a Birkhoff average.
+
 Let $u_n=\log\|A^{(n)}\|$ and $g=\log^+\|A\|$, let $N\geq1$ and $R\geq0$ be integers, and let $v=\max(u_N,-R)$. The functions $g$ and $v$
 are integrable, since $v^+=u_N^+$ and $0\leq v^-\leq R$.
 
@@ -304,7 +320,8 @@ $N\geq1$, and the infimum of these numbers is $L(A)$.
 :::
 
 The theorem can fail for maps that are not ergodic. Let $T$ be the identity of a space with two points of measure $\frac12$, let
-$E=\mathbb{R}$, and let $A$ have the values $2$ and $1$. Then $L(A)=\frac12\log2$, but $\frac1n\log\|A^{(n)}(x)\|=\log2$ at the first point.
+$E=\mathbb{R}$, and let $A$ be the multiplication by $2$ at the first point and by $1$ at the second one. Then $L(A)=\frac12\log2$, but
+$\frac1n\log\|A^{(n)}(x)\|=\log2$ at the first point.
 
 The same results hold for the volumes of every dimension, and for the highest dimension the limit exists by the pointwise ergodic theorem.
 
@@ -384,26 +401,35 @@ $nc$ by at most $2\log2$, and $L_1(A)=c$. Finally $|\det A(x)|=1$ for every $x$,
 
 % history
 
-Furstenberg and Kesten studied the products $X^nX^{n-1}\cdots X^1$ of the matrices of a stationary stochastic process in 1960, after work of
-Bellman, which they quote, on independent matrices with positive entries (p. 457 of {cite}`FurstenbergKesten1960`). In the language of this
-page the process is $X^n(x)=A(T^{n-1}(x))$ for a map $T$ that preserves a probability measure. Their first theorem says that the limit $E$
-of the numbers $\frac1n\mathbb{E}\log\|X^n\cdots X^1\|$ exists, and that for a metrically transitive process with
-$\mathbb{E}\log^+\|X^1\|<\infty$ the upper limit of $\frac1n\log\|X^n\cdots X^1\|$ is at most $E$ with probability one (Theorem 1, pp.
-457–458 of {cite}`FurstenbergKesten1960`). The proof of {prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` is theirs. Their second
-theorem says that under the same assumptions $\frac1n\log\|X^n\cdots X^1\|$ converges to $E$ with probability one (Theorem 2, p. 460 of
-{cite}`FurstenbergKesten1960`).
+Furstenberg and Kesten studied the products $X^nX^{n-1}\cdots X^1$ of the matrices of a stationary stochastic process in 1960. In the
+language of this page the process is $X^n(x)=A(T^{n-1}(x))$ for a map $T$ that preserves a probability measure. They report that Bellman had
+proved, for independent matrices with strictly positive entries and under certain conditions, that the means of the logarithms of the
+entries of the product, divided by $n$, converge (p. 457 of {cite}`FurstenbergKesten1960`). Bellman's paper is of 1954 (p. 469 of
+{cite}`FurstenbergKesten1960`), and we have not seen it. The first theorem of Furstenberg and Kesten says that the limit $E$ of the numbers
+$\frac1n\mathbb{E}\log\|X^n\cdots X^1\|$ exists, and that for a metrically transitive process with $\mathbb{E}\log^+\|X^1\|<\infty$ the
+upper limit of $\frac1n\log\|X^n\cdots X^1\|$ is at most $E$ with probability one (Theorem 1, pp. 457–458 of {cite}`FurstenbergKesten1960`).
+The proof of {prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` follows theirs. Their second theorem says that under the same
+assumptions $\frac1n\log\|X^n\cdots X^1\|$ converges to $E$ with probability one (Theorem 2, p. 460 of {cite}`FurstenbergKesten1960`). So
+the upper limit in {prf:ref}`thm-upper-bound-for-the-growth-of-a-cocycle` is a limit, and it is equal to the mean growth rate.
 
-Kingman's theorem of 1968 is a general form of this result. A stationary, subadditive process whose time constant is finite, divided by the
-time, converges almost surely and in mean (p. 500 of {cite}`Kingman1968`). The upper bound in this theorem, with the mean value of the upper
-limit, is the first theorem of his paper (Theorem 1, pp. 501–502 of {cite}`Kingman1968`). Walters's book deduces the theorem of Furstenberg
-and Kesten for maps that preserve a probability measure from Kingman's theorem (Theorem 10.1 and Corollary 10.1.1, pp. 231–232 of
-{cite}`Walters1982`). It also states the multiplicative ergodic theorem of Oseledets for functions $A$ with values in the real square
-matrices and integrable $\log^+\|A\|$: for almost every $x$ and every vector $v$ the numbers $\frac1n\log\|A^{(n)}(x)v\|$ converge, in
-$[-\infty,\infty)$ (Theorem 10.2, p. 233 of {cite}`Walters1982`).
+Kingman proved in 1968 that a stationary, subadditive process whose time constant is finite, divided by the time, converges almost surely
+and in mean (p. 500 of {cite}`Kingman1968`). The first theorem of his paper contains the convergence in mean and says that the upper limit
+is finite almost surely and has the time constant as its mean value (Theorem 1, pp. 501–502 of {cite}`Kingman1968`); he calls the equality
+of the lower and the upper limit a much deeper result (p. 502 of {cite}`Kingman1968`). Walters's book states Kingman's theorem for maps that
+preserve a probability measure, and deduces from it the convergence of $\frac1n\log\|A^{(n)}(x)\|$ for almost every $x$, if $\log^+\|A\|$ is
+integrable and the map need not be ergodic, a result which it credits to Furstenberg and Kesten (Theorem 10.1 and Corollary 10.1.1, pp.
+231–232 of {cite}`Walters1982`).
 
-Cornfeld and Sinai describe the cocycles of an automorphism with values in a group and the notion of cohomologous cocycles, which give
-isomorphic skew products (pp. 23–24 of {cite}`CornfeldSinai1989`), and they state the theorems of Furstenberg and Kesten and of Oseledets
-for maps that need not be invertible (pp. 14–15 of {cite}`CornfeldSinai1989`).
+The growth of the vectors $A^{(n)}(x)v$ is the subject of the multiplicative ergodic theorem of Oseledets. His paper is of 1968, according
+to Walters (p. 244 of {cite}`Walters1982`), and we have not seen it. Walters states the theorem for measurable functions $A$ with real
+square matrices as values and integrable $\log^+\|A\|$ over a map that preserves a probability measure: for almost every $x$ and every
+vector $v$ the numbers $\frac1n\log\|A^{(n)}(x)v\|$ converge in $[-\infty,\infty)$ (Theorem 10.2, p. 233 of {cite}`Walters1982`).
+
+Cornfeld and Sinai use the name multiplicative cocycle for the measurable functions of a time and a point with matrices as values that
+satisfy the identity of {prf:ref}`prop-cocycle-identity` (Definition 2.3, p. 16 of {cite}`CornfeldSinai1989`). They state the theorems of
+Furstenberg and Kesten and of Oseledets for maps that need not be invertible (pp. 14–15 of {cite}`CornfeldSinai1989`), and describe the
+cocycles of an automorphism with values in a group and the notion of cohomologous cocycles, which give isomorphic skew products (pp. 23–24
+of {cite}`CornfeldSinai1989`).
 
 % formalisation-note
 
