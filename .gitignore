@@ -13,6 +13,7 @@ latex/modernmath.pdf
 latex/_figures/
 latex/_msccontents.tex
 latex/_pagelabels.tex
+ledger/*.blg
 __pycache__/
 msc/_build/
 _roadmaps/
