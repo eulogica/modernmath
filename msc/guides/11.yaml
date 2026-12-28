@@ -318,6 +318,26 @@
       random monic polynomial whose other coefficients are independent signs is
       [irreducible](11-number-theory/35-random-littlewood-polynomials) with a probability that
       tends to \(1\) as the degree grows.
+  start:
+    - heading: Rings of integers
+      entries:
+        - entry: 11-number-theory/19-trace-norm-discriminant
+          text: Trace, norm, and discriminant
+          about: How an extension is studied over the smaller field.
+        - entry: 11-number-theory/20-ring-of-integers
+          text: The ring of integers
+          about: The integers of a number field.
+        - entry: 11-number-theory/21-infinite-places
+          text: Infinite places
+          about: The absolute values that come from embeddings into the complex numbers.
+    - heading: Two finiteness theorems
+      entries:
+        - entry: 11-number-theory/22-class-number
+          text: The class number
+          about: How far the ring of integers is from being a principal ideal domain.
+        - entry: 11-number-theory/23-unit-theorem
+          text: Dirichlet's unit theorem
+          about: The group of the units and its rank.
 11Sxx:
   title: "Algebraic number theory: local fields"
   topics: local fields, ramification, and class field theory

@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
@@ -15,13 +15,15 @@ keep it.
 * [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): measure-preserving,
   conservative, and ergodic maps, Poincaré recurrence, and the classification of
   measure-preserving actions up to conjugacy and orbit equivalence.
-* [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): flows and minimal
-  flows, the greatest ambit and the universal minimal flow, extreme amenability, the
-  Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
-  subshifts and strong shift equivalence, tilings of lattice actions, asymptotic
-  dimension, recurrence, and topological entropy.
+* [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets of maps
+  and flows, flows of topological groups and minimal flows, the greatest ambit and the
+  universal minimal flow, extreme amenability, the Kechris–Pestov–Todorcevic
+  correspondence, universal minimal flows of many groups, subshifts and strong shift
+  equivalence, tilings of lattice actions, asymptotic dimension, recurrence, and
+  topological entropy.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
-  fixed points and periodic points of maps.
+  flows and semiflows on topological spaces, and fixed points and periodic points of
+  maps.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
   hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
@@ -74,8 +76,11 @@ area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#s
 [Algebraic topology](#sec-about-algebraic-topology).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except on the pages about topological entropy and on fixed points and periodic
-points, which say so. Measures, measurable maps, and the words almost everywhere are
+except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, and
+on fixed points and periodic points, which say so. A flow is a continuous action of a topological
+group on a compact space ({prf:ref}`def-flow`); on the pages about flows and semiflows and about
+omega-limit sets it is, more generally, a continuous action of a topological monoid of times
+on a topological space ({prf:ref}`def-topological-flow`). Measures, measurable maps, and the words almost everywhere are
 those of the area [Measure and integration](#sec-about-measure-and-integration);
 the pages on single maps fix the rest of their notation on the page on
 [measure-preserving maps](#sec-measure-preserving-maps). Actions

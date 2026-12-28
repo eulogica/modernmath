@@ -304,6 +304,7 @@ stem	primary	secondary	note
 17-nonassociative-rings/05-root-systems	17B22	20F55 15A63	coroots, Weyl groups (20F55), the invariant bilinear form (15A63), root pairings
 17-nonassociative-rings/06-bases-of-root-systems	17B22	20F55	simple and positive roots, the length on the Weyl group, dominant vectors
 17-nonassociative-rings/07-cartan-matrices	17B22	20F55	isomorphism, decomposition into irreducible root systems, lengths of roots
+17-nonassociative-rings/08-geck-construction	17B20	17B22	root systems (17B22)
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
@@ -325,7 +326,14 @@ stem	primary	secondary	note
 18-category-theory/35-conservative-functors-separating-families	18A22	18A20	separating and detecting families of objects
 18-category-theory/36-karoubi-envelope	18A35	18E05	split idempotents, idempotent completion
 18-category-theory/37-quotient-categories	18A05	18A32	congruences on a category, quotients by ideals
+18-category-theory/38-subgroupoids-and-cores	18B40	20L05	vertex groups, normal subgroupoids, kernels and quotients, core of a category
+18-category-theory/39-free-groupoids	18B40	20L05	free groupoid on a quiver and on a category, reduced paths
+18-category-theory/40-distributive-categories	18B50	18D15	strict initial objects, disjoint coproducts, distributive categories
+18-category-theory/41-extensive-categories	18B50	18A30	universal and van Kampen colimits, extensive categories
+18-category-theory/42-adhesive-categories	18B50	18A20 18A30	van Kampen squares, adhesive categories, unions of subobjects
+18-category-theory/43-subobject-classifiers	18B25	18F10 18D15	subobject classifiers of presheaves and sheaves, elementary toposes
 18-category-theory/10-monads	18C15	18C20	
+18-category-theory/44-locally-cartesian-closed-categories	18D15	18B25 18A25	exponentiable morphisms, dependent products
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
 18-category-theory/13-quasi-abelian-categories	18E05	18E10	MSC has no code for quasi-abelian categories; the left heart is abelian
@@ -521,6 +529,7 @@ stem	primary	secondary	note
 37-dynamical-systems/26-conservative-maps	37A40	37A05 37B20	measure-preserving maps (37A05); recurrent points of maps of topological spaces (37B20)
 37-dynamical-systems/27-ergodic-maps	37A25	37A05 37A40 28D05	measure-preserving maps (37A05); nonsingular maps (37A40)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
+37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
 37-dynamical-systems/04-greatest-ambit	37B05	54D35 54E15	Samuel compactification, RUC functions
@@ -550,6 +559,7 @@ stem	primary	secondary	note
 37-dynamical-systems/34-fixed-points-of-torsion-elements	37B05	22A05 55M20 22C05	flows without free points (37B05); theorems of Borsuk-Ulam type (55M20)
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
+37-dynamical-systems/41-flows-and-semiflows	37C10	37B02 54H15 37C15	flows of topological monoids (37B02); continuous actions (54H15); conjugacies and parallelisable flows (37C15)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 37-dynamical-systems/37-rectangular-lattice-tilings	37B10	03E15 52C22	continuous equivariant tilings
 37-dynamical-systems/38-asymptotic-dimension-monoids	37B02	03E15 20M30 51F30	dimension bounds for commutative actions
@@ -753,9 +763,15 @@ stem	primary	secondary	note
 51-geometry/15-euclidean-spheres	51M04	51M05 51N20	spheres in any dimension (51M05); circles in coordinates (51N20)
 51-geometry/16-triangle-centres	51M04	51M20 51M05	simplices, their circumscribed sphere, centroid and Monge point (51M20, 51M05)
 51-geometry/17-inversion-ptolemy	51M04	51B10 51M16 26B05	inversions (51B10); Ptolemy's inequality (51M16); the derivative of an inversion (26B05)
+51-geometry/18-affine-spaces	51N10	15A03	dimension (15A03)
+51-geometry/19-affine-independence-and-barycentric-coordinates	51N10	15A03 52A20	linear independence and dimension (15A03); convex sets in dimension n (52A20)
+51-geometry/20-ceva-and-varignon	51N10	51M04	Euclidean geometry (51M04)
+51-geometry/21-homogenisation-of-affine-spaces	51N10	51A05 15A03	projective spaces (51A05); dimension (15A03)
+51-geometry/22-projective-spaces	51A05	51E20 20G40 51N15	finite projective spaces (51E20); linear groups over finite fields (20G40); projective analytic geometry (51N15)
 52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
+52-convex-and-discrete-geometry/04-convex-spaces	52A01	51N10	affine spaces (51N10)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)
