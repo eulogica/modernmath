@@ -21,7 +21,9 @@ The flag is read off the sources, so it needs no upkeep of its own:
      read_certificates; LEAN-PLAN.md, "What a certificate is");
   2. otherwise from the works the statement cites (its optional argument and its text):
      preprint if any of them is a preprint, so that a result is orange as soon as some
-     part of it rests on a preprint; published if all of them are published;
+     part of it rests on a preprint; published if all of them are published. A work of
+     reference online (REFERENCE_WORKS: the Stacks Project) is passed over where a
+     published work is cited beside it, and counts as a preprint where none is;
   3. a statement that cites nothing takes the flag of the works its proof cites;
   4. a result with no source at all, a short consequence proved here, gets no flag:
      `python3 latex/tools/status.py` lists these, so that a source can be added;
@@ -50,6 +52,9 @@ RESULTS = ("theorem", "proposition", "lemma", "corollary")
 PUBLISHED_TYPES = {"article", "book", "incollection", "inbook", "inproceedings", "collection",
                    "proceedings", "mvbook", "bookinbook"}
 PREPRINT_TYPES = {"misc", "unpublished", "online", "preprint"}
+# Works of reference that are only online. They are entered as misc, but they are no
+# preprints: they often restate what a book or a paper has published.
+REFERENCE_WORKS = {"StacksProject"}
 CERTIFIED_MATCHES = {"same", "general"}
 ORDER = ("certified", "published", "preprint")
 NAME = {"certified": "Certified", "published": "Published", "preprint": "Preprint"}
@@ -90,9 +95,12 @@ def bib_types():
 
 def kind_of(keys, types):
     """"preprint" if some cited work is a preprint, "published" if they all are
-    published, None if none of them is in the bibliography."""
-    kinds = {"preprint" if types.get(k) in PREPRINT_TYPES else "published"
-             for k in keys if k in types}
+    published, None if none of them is in the bibliography. A work of reference counts
+    only where no published work is cited beside it."""
+    known = {k for k in keys if k in types}
+    if any(types[k] not in PREPRINT_TYPES for k in known):
+        known -= REFERENCE_WORKS
+    kinds = {"preprint" if types[k] in PREPRINT_TYPES else "published" for k in known}
     if "preprint" in kinds:
         return "preprint"
     return "published" if kinds else None
