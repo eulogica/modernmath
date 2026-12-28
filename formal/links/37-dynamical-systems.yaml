@@ -5488,3 +5488,1254 @@ thm:entropy-of-toral-endomorphisms:
       This is the inequality ≤; see Theorem~\ref{thm:spectral-bound-for-the-entropy}. The other one is not
       in it.
     checked: 2026-12-28
+
+# Factors and isomorphisms, induced maps, and the Rokhlin lemma (pages 65, 66, and 67, 28 December 2026).
+
+# Factors and isomorphisms modulo null sets, return times and induced maps, and the Rokhlin lemma (pages 65, 66,
+# and 67, 28 December 2026).
+
+# 65-factors-and-isomorphisms
+
+lem:conull-sets-mapped-into-themselves:
+  - decl: MeasureTheory.exists_measurableSet_mapsTo_of_ae
+    source: tauceti
+    match: same
+    note: >-
+      Measurable T and QuasiMeasurePreserving T μ μ together say that T is nonsingular for μ, because
+      QuasiMeasurePreserving asks for measurability only up to a null set. The statement about the points is a
+      predicate p that holds almost everywhere. It need not define a measurable set.
+    checked: 2026-12-28
+
+def:factor-map:
+  - decl: TauCeti.IsFactorMap
+    source: tauceti
+    match: definition
+    note: >-
+      IsFactorMap π T S μ ν says that π is measure-preserving from μ to ν and that π ∘ T = S ∘ π almost
+      everywhere for μ. The maps T and S are arbitrary maps there; the page assumes that they are measurable.
+      The measures are arbitrary, as on the page. A measure-preserving system has no name of its own.
+    checked: 2026-12-28
+
+prop:rules-for-factor-maps:
+  - decl: [TauCeti.IsFactorMap.id, TauCeti.IsFactorMap.comp, TauCeti.IsFactorMap.smul_measure,
+      TauCeti.IsFactorMap.comp_iterate_ae_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the third is (2), with c in ℝ≥0∞. The last is the equation of (3),
+      π ∘ Tᵏ = Sᵏ ∘ π almost everywhere, for a map T with QuasiMeasurePreserving T μ μ, which need be
+      measurable only up to a null set. That π is measure-preserving, the other half of (3), is part of the
+      hypothesis.
+    checked: 2026-12-28
+
+prop:factor-maps-defined-almost-everywhere:
+  - decl: MeasureTheory.MeasurePreserving.extend_subtypeVal
+    source: tauceti
+    match: partial
+    note: >-
+      That the map φ of (2) is measure-preserving. A map between two measurable conull sets that preserves the
+      subspace measures is extended there by any measurable map, of which the constant map with the value y₀ is a
+      case. That φ satisfies the equation of a factor map is not stated, and neither is (1).
+    checked: 2026-12-28
+
+thm:factor-maps-on-invariant-sets:
+  - decl: TauCeti.isFactorMap_iff_exists_measurableSet
+    source: tauceti
+    match: same
+    note: >-
+      Measurable T and QuasiMeasurePreserving T μ μ together say that T is nonsingular for μ. The map S need not
+      be measurable there.
+    checked: 2026-12-28
+
+prop:factor-maps-of-products:
+  - decl: [TauCeti.IsFactorMap.prodMap, TauCeti.IsFactorMap.fst, TauCeti.IsFactorMap.snd,
+      TauCeti.IsFactorMap.toUnit]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last is (3), where the space with one point is Unit.
+      That the images ν and ν′ of s-finite measures are s-finite is Mathlib's
+      MeasureTheory.MeasurePreserving.sfinite, which is linked at
+      Proposition~\ref{prop:rules-for-measure-preserving-maps}. For the projection to the first factor the
+      measure μ on this factor is arbitrary, while the page assumes that it is s-finite.
+    checked: 2026-12-28
+
+prop:factor-maps-of-products-with-kernels:
+  - decl: [TauCeti.IsFactorMap.snd_compProd, TauCeti.IsFactorMap.fst_compProd,
+      TauCeti.measurePreserving_compProd_of_ae, TauCeti.measurePreserving_kernel_comp_of_ae]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the two claims of (1), and the last two those of (2). The measure ρ ⊗ₘ κ is the
+      product ρ ⊗ κ of the page, and κ ∘ₘ ρ is the measure κ • ρ, whose value at B is the integral of κ(p)(B)
+      with respect to ρ.
+    checked: 2026-12-28
+
+thm:koopman-operators-of-factors:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢ, MeasureTheory.Lp.coeFn_compMeasurePreserving]
+    match: partial
+    note: >-
+      The map J as a linear isometry for 1 ≤ p ≤ ∞, and its description by representatives: J g = g ∘ φ almost
+      everywhere. The functions have values in any normed module, and φ is any measure-preserving map. The
+      equation with the operators of T and S, the range of J, and (2) are not among them.
+    checked: 2026-12-28
+
+def:isomorphism-modulo-null-sets:
+  - decl: [TauCeti.IsomorphismModNull, TauCeti.IsIsomorphicModNull]
+    source: tauceti
+    match: definition
+    note: >-
+      IsomorphismModNull T μ S ν consists of two measure-preserving maps X → Y and Y → X between the whole
+      spaces and of two conull sets, source and target, that T and S map into themselves; the two maps are
+      inverse to each other between these sets, and the first satisfies the equation on the source. The page
+      asks only for a bijection between the two sets. For nonempty spaces the two notions agree: the
+      declarations toMeasurableEquiv, measurePreserving_toMeasurableEquiv, and toMeasurableEquiv_restrict
+      give the bijection of the page, and ofMeasurableEquivRestrict extends such a bijection by constants. If
+      exactly one of the spaces is empty and the measure on the other one is zero, the maps are isomorphic
+      only in the sense of the page. IsIsomorphicModNull says that there is an isomorphism.
+    checked: 2026-12-28
+  - decl: TauCeti.Mod0MeasureIso
+    source: tauceti
+    match: related
+    note: >-
+      An isomorphism of measure spaces, without maps T and S: two measure-preserving maps that are inverse to
+      each other almost everywhere. For nonempty spaces such a pair exists if and only if the spaces are
+      isomorphic in the sense of the page (Theorem~\ref{thm:isomorphism-by-almost-inverse-maps} for the
+      identity maps).
+    checked: 2026-12-28
+
+prop:isomorphism-modulo-null-sets-is-an-equivalence-relation:
+  - decl: [TauCeti.IsIsomorphicModNull.refl, TauCeti.IsIsomorphicModNull.symm, TauCeti.IsIsomorphicModNull.trans]
+    source: tauceti
+    match: same
+    note: >-
+      For the notion IsIsomorphicModNull, which differs from the one of the page only if a space is empty (see
+      the note at Definition~\ref{def:isomorphism-modulo-null-sets}). The three spaces may lie in different
+      universes.
+    checked: 2026-12-28
+
+prop:restriction-to-a-conull-invariant-set:
+  - decl: [TauCeti.isIsomorphicModNull_restrict_of_ae_mem, TauCeti.measurePreserving_restrict_of_ae_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      Both assume that T preserves μ and that μ is not zero. In the first claim the page assumes only that T is
+      measurable, and in both claims μ may be zero. If μ is zero and the set is empty, but X is not, then the two
+      maps are not isomorphic in the sense of IsIsomorphicModNull, which asks for maps between the whole spaces.
+      The subspace measure is μ.comap Subtype.val, and hMaps.restrict T s s is the restriction of T to the set.
+    checked: 2026-12-28
+
+thm:isomorphism-by-almost-inverse-maps:
+  - decl: [TauCeti.isIsomorphicModNull_iff_exists_ae, TauCeti.exists_isomorphismModNull_of_ae]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equivalence of (a) and (b), where the two maps of (b) form a Mod0MeasureIso. It holds
+      without the condition that the spaces are not empty, because IsIsomorphicModNull contains maps between
+      the whole spaces. The second is the last claim: the isomorphism has the two given maps. Both assume that S
+      is nonsingular too, which the page does not: if T is nonsingular, this follows from (a) and from (b)
+      (Proposition~\ref{prop:images-of-invariant-measures}).
+    checked: 2026-12-28
+
+prop:ergodicity-under-isomorphism:
+  - decl: [TauCeti.IsIsomorphicModNull.ergodic_iff, TauCeti.IsIsomorphicModNull.preErgodic_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the statement, for the notion IsIsomorphicModNull, which differs from the one of the page
+      only if a space is empty (see the note at Definition~\ref{def:isomorphism-modulo-null-sets}). The second
+      is the equivalence for the condition on the invariant sets alone (PreErgodic), without measurable maps.
+    checked: 2026-12-28
+
+thm:koopman-operators-of-isomorphic-maps:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv, MeasureTheory.Lp.coeFn_compMeasurePreservingₗᵢEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      For two measure-preserving maps f from X to Y and g from Y to X with f ∘ g = id almost everywhere, the first
+      is the composition with f as a bijective linear isometry of L^p(ν) onto L^p(μ) for 1 ≤ p ≤ ∞, and the second
+      says that it takes h to h ∘ f almost everywhere. If f and g extend φ₀ and its inverse by constants, this is
+      the operator V. Its equation with the operators of T and S, (1), and the unitary equivalence in (2) are not
+      among them.
+    checked: 2026-12-28
+
+thm:atomless-measures-on-standard-borel-spaces:
+  - decl: [MeasureTheory.Measure.exists_mpModNull_equiv_unitInterval,
+      MeasureTheory.Measure.nonempty_mod0MeasureIso_of_measure_univ_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first gives two measure-preserving maps between X and the unit interval that are inverse to each
+      other almost everywhere; by Theorem~\ref{thm:isomorphism-by-almost-inverse-maps} this is an isomorphism
+      modulo null sets. The second is the last claim, more generally for finite measures with the same total
+      mass, which is not zero. NullSingletonClass says that the points are null sets, which on a standard
+      Borel space means that the measure is atomless.
+    checked: 2026-12-28
+  - decl: MeasureTheory.Measure.exists_measurable_map_eq
+    match: related
+    note: >-
+      Every probability measure on a standard Borel space, with atoms or without, is the image of Lebesgue measure
+      on the unit interval under a measurable map. There is no map in the other direction.
+    checked: 2026-12-28
+
+ex:isomorphic-and-nonisomorphic-maps:
+  - decl: TauCeti.not_isIsomorphicModNull_id_not
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for counting measure on the two truth values, where not is the exchange of the two points.
+    checked: 2026-12-28
+
+# 66-return-times-and-induced-maps
+
+def:return-time-and-induced-map:
+  - decl: [TauCeti.positiveReturnTime, TauCeti.inducedMap]
+    source: tauceti
+    match: definition
+    note: >-
+      The return time has values in ℕ∞ and is the value of Mathlib's hittingAfter for the orbit of x, with
+      visits from the time 1 on (positiveReturnTime_eq_hittingAfter). It is ⊤ if there is no visit. The
+      induced map takes x to Tⁿ(x), where n is the return time as a natural number, with n = 0 for ⊤. So it is
+      defined on the whole space and fixes the points with an infinite return time, as on the page
+      (inducedMap_eq_self_of_positiveReturnTime_eq_top).
+    checked: 2026-12-28
+
+prop:measurability-of-return-times:
+  - decl: [TauCeti.lt_positiveReturnTime_iff, TauCeti.measurable_positiveReturnTime, TauCeti.measurable_inducedMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the description of the points with a return time greater than k. The other two are the
+      measurability of the return time, for the σ-algebra of all subsets of ℕ∞, and of the induced map.
+    checked: 2026-12-28
+
+lem:visits-and-the-induced-map:
+  - decl: TauCeti.exists_iterate_inducedMap_eq
+    source: tauceti
+    match: partial
+    note: >-
+      It says that Tⁿ(x) is some iterate of x under the induced map if Tⁿ(x) ∈ A. Which iterate it is, namely
+      the one whose index is the number of the visits up to the time n, is not stated.
+    checked: 2026-12-28
+
+lem:return-times-and-first-visits:
+  - decl: TauCeti.measure_eq_sum_preimage_firstEntrySet_inter_add
+    source: tauceti
+    match: same
+    note: >-
+      firstEntrySet T A B n is the set Dₙ(A,B) of the page. The kth term of the sum, for k from 0 to n − 1, is
+      the measure of T⁻¹(Dₖ(A,B)) ∩ A. This is the set of the points x ∈ A whose return time is at least k + 1
+      and for which Tᵏ⁺¹(x) ∈ B.
+    checked: 2026-12-28
+
+thm:induced-maps-of-conservative-maps:
+  - decl: [MeasureTheory.Conservative.ae_mem_imp_positiveReturnTime_ne_top, TauCeti.measurePreserving_inducedMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (1), for a set in the σ-algebra of the completion of μ. The second is (2)
+      for a finite measure, for which every map that preserves it is conservative (see
+      Corollary~\ref{cor:induced-maps-for-finite-measures}). That the induced map is conservative, and (2) for
+      infinite measures, are not stated.
+    checked: 2026-12-28
+
+cor:induced-maps-for-finite-measures:
+  - decl: [TauCeti.measurePreserving_inducedMap, TauCeti.measurePreserving_inducedMap_smul]
+    source: tauceti
+    match: same
+    note: >-
+      μ.restrict A is the restriction as a measure on X. The second claim is stated without the condition
+      μ(A) > 0.
+    checked: 2026-12-28
+
+thm:ergodicity-of-induced-maps:
+  - decl: TauCeti.ergodic_inducedMap
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1) for a finite measure, for which every map that preserves it is conservative (see
+      Corollary~\ref{cor:induced-maps-of-ergodic-maps}). The first claim, on quasi-ergodic maps, infinite measures,
+      and the converse (2) are not treated.
+    checked: 2026-12-28
+
+cor:induced-maps-of-ergodic-maps:
+  - decl: [TauCeti.ergodic_inducedMap, TauCeti.ergodic_inducedMap_smul]
+    source: tauceti
+    match: same
+    note: >-
+      μ.restrict A is the restriction as a measure on X. The second claim is stated without the condition
+      μ(A) > 0.
+    checked: 2026-12-28
+
+thm:kac-formula:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_iUnion_preimage
+    source: tauceti
+    match: same
+    note: >-
+      The integral is that of a function with values in ℝ≥0∞.
+    checked: 2026-12-28
+
+cor:kac-formula-for-ergodic-maps:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_univ
+    source: tauceti
+    match: same
+    note: >-
+      The integral is that of a function with values in ℝ≥0∞, and the condition on A is μ(A) ≠ 0.
+    checked: 2026-12-28
+
+cor:kac-lemma:
+  - decl: [TauCeti.kac_return_time_integral, TauCeti.lintegral_positiveReturnTime_eq_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first contains the three claims, for the return time as a real-valued function that is 0 where the
+      return time is infinite. The second is the value of the integral for the function with values in ℝ≥0∞.
+    checked: 2026-12-28
+
+prop:kac-formula-for-bijective-maps:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and the set on the
+      right-hand side is written as the union of the preimages of A under the iterates of the inverse, which are
+      the sets Tⁿ(A).
+    checked: 2026-12-28
+
+prop:visits-in-both-directions-of-time:
+  - decl: MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem
+    source: tauceti
+    match: partial
+    note: >-
+      For a map that preserves a finite measure, which is then conservative (see
+      Corollary~\ref{cor:visits-in-both-directions-for-finite-measures}). Conservative maps in general are not
+      treated.
+    checked: 2026-12-28
+
+cor:visits-in-both-directions-for-finite-measures:
+  - decl: [MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem,
+      MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem,
+      MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection]
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and A may be any set in the
+      σ-algebra of the completion of μ. The first says that almost every point whose forward orbit visits A has a
+      backward orbit that visits A. For T and for its inverse these are the two inclusions between the first two
+      sets, and the third set is their union. The other two are the case in which the third set is conull
+      (IsCompleteSection): then so are the second one and the first one.
+    checked: 2026-12-28
+
+thm:measure-from-the-levels-over-a-set:
+  - decl: TauCeti.measure_eq_tsum_lt_positiveReturnTime_inter_preimage
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for a finite measure and for a set A whose forward saturation, the set V of the page, has the
+      full measure μ(X), so that μ(E ∩ V) = μ(E). The page has the formula for conservative maps, whose invariant
+      measure may be infinite, and for every measurable set A. The last claim, on the integral, is for finite
+      measures the declaration at Theorem~\ref{thm:kac-formula}.
+    checked: 2026-12-28
+
+cor:levels-over-a-set-for-finite-measures:
+  - decl: TauCeti.measure_eq_tsum_lt_positiveReturnTime_inter_preimage
+    source: tauceti
+    match: same
+    note: >-
+      The condition on A is written as μ(⋃ₙ T⁻ⁿ(A)) = μ(X), which for a finite measure says that almost every
+      orbit visits A.
+    checked: 2026-12-28
+
+cor:return-times-and-infinite-measures:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_univ
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for a finite measure, for which every ergodic map is conservative. Infinite measures and the
+      claim on integrability are not treated.
+    checked: 2026-12-28
+
+# 67-rokhlin-lemma
+
+cor:towers-for-bijective-maps:
+  - decl: MeasureTheory.MeasurePreserving.exists_rokhlinTower
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions. The condition on A is
+      that for almost every x some iterate of the inverse takes x into A.
+    checked: 2026-12-28
+
+cor:towers-for-ergodic-maps:
+  - decl: Ergodic.exists_rokhlinTower
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions.
+    checked: 2026-12-28
+
+thm:separated-sets-that-meet-every-orbit:
+  - decl: MeasurableEquiv.exists_separated_completeSection
+    source: tauceti
+    match: same
+    note: >-
+      orbitSaturation A is the set of the points x with Tᵏ(x) ∈ A for some integer k. The number N may also
+      be 0 there, which gives nothing new.
+    checked: 2026-12-28
+
+thm:separated-sets-visited-by-almost-every-orbit:
+  - decl: MeasureTheory.MeasurePreserving.exists_completeSection_mul_measure_le
+    source: tauceti
+    match: partial
+    note: >-
+      For a bijective map that preserves μ and is aperiodic: there is a set A with N μ(A) ≤ μ(X) such that
+      for almost every x some Tᵏ(x) with an integer k, which may be negative, is in A. That no point of A
+      returns to A before the time N, and that the visits are infinitely many, is not in the statement. The map
+      need not be conservative there, but for μ(X) = ∞ the bound says nothing, and for a finite measure the map is
+      conservative.
+    checked: 2026-12-28
+
+prop:small-sets-visited-by-almost-every-orbit:
+  - decl: MeasureTheory.MeasurePreserving.exists_small_completeSection
+    source: tauceti
+    match: partial
+    note: >-
+      For a bijective map and a finite measure. Almost every point has some Tᵏ(x) in A with an integer k. By
+      the recurrence theorem (Theorem~\ref{thm:poincare-recurrence}) there are then infinitely many k ≥ 0 of
+      this kind for almost every x.
+    checked: 2026-12-28
+
+thm:rokhlin-lemma:
+  - decl: MeasureTheory.MeasurePreserving.exists_rokhlinTower_of_aperiodic
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and CountablySeparated
+      is the condition that a sequence of measurable sets separates the points. Aperiodic has no name there: the
+      hypothesis is that the set of the points with Tʲ(x) = x has the outer measure zero for every j ≥ 1.
+    checked: 2026-12-28
+
+# Mixing, and Bernoulli shifts (pages 69 and 70, 28 December 2026).
+
+# Mixing, and Bernoulli shifts (pages 69 and 70, 28 December 2026).
+
+# 69-mixing
+
+def:mixing-action:
+  - decl: [TauCeti.MixingAlong, TauCeti.mixingAlong_iterateMulAct_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      MixingAlong M X μ l is (1) for a type M that acts on X, without a multiplication on M, and for an
+      arbitrary measure μ, with measures read as real numbers. It does not contain the invariance of μ,
+      which the theorems assume where they need it. The second declaration says that the action of the
+      additive monoid ℕ by the iterates of T is mixing along atTop, which is the cofinite filter on ℕ, if
+      and only if the limits in (2) hold. There is no name for (3): it is MixingAlong with the filter
+      cocompact G, which is the filter cofinite for a discrete group.
+    checked: 2026-12-28
+
+prop:mixing-along-other-filters:
+  - decl: [TauCeti.MixingAlong.mono, TauCeti.mixingAlong_bot, TauCeti.mixingAlong_map_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The filter of all subsets is ⊥, and l' ≤ l says that l' is finer than l. The parameters need no
+      multiplication, and the measure need not be invariant.
+    checked: 2026-12-28
+
+prop:mixing-and-measures-with-two-values:
+  - decl: TauCeti.Examples.Mixing.measureReal_eq_zero_or_one_of_mixingAlong_pure
+    source: tauceti
+    match: partial
+    note: >-
+      The case of (2) in which a set {m₀} with one element belongs to the filter, which is then pure m₀.
+      The invariant measure is arbitrary there. The other finite sets, the atoms, and (1) are not in this
+      file.
+    checked: 2026-12-28
+
+lem:correlations-on-a-pi-system:
+  - decl: TauCeti.tendsto_measureReal_iInter_preimage_of_isSetRing
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which the generating family C is a ring of sets; here it is a π-system, which need not
+      contain the differences of its members. The other hypotheses are the same: μ is finite, the maps
+      preserve the measures of measurable sets, and countably many members of C cover the space up to a
+      null set. The maps are indexed by a finite type ι in place of 0, …, k.
+    checked: 2026-12-28
+
+thm:mixing-on-a-generating-pi-system:
+  - decl: TauCeti.MixingAlong.of_isPiSystem
+    source: tauceti
+    match: same
+    note: >-
+      The σ-algebra of X is generated by the π-system p. M is a type with a scalar multiplication on X.
+    checked: 2026-12-28
+
+thm:mixing-and-square-integrable-functions:
+  - decl: [TauCeti.mixingAlong_iff_tendsto_integral_mul, TauCeti.MixingAlong.tendsto_integral_mul]
+    source: tauceti
+    match: same
+    note: >-
+      f and g are functions X → ℝ with MemLp f 2 μ and MemLp g 2 μ. The second declaration is the
+      implication from mixing to the limits of the integrals.
+    checked: 2026-12-28
+
+thm:mixing-implies-ergodicity:
+  - decl: [TauCeti.MixingAlong.ergodicSMul, TauCeti.MixingAlong.measureReal_eq_zero_or_one]
+    source: tauceti
+    match: same
+    note: >-
+      l.NeBot says that the filter is proper. The second declaration is the step for one almost
+      invariant measurable set; it needs neither a probability measure nor the invariance of μ.
+    checked: 2026-12-28
+
+thm:factors-of-mixing-actions:
+  - decl: [TauCeti.IsFactorMapSMul.mixingAlong, TauCeti.IsFactorMapSMul.smulInvariantMeasure,
+      TauCeti.IsFactorMapSMul]
+    source: tauceti
+    match: same
+    note: >-
+      IsFactorMapSMul M π μ ν says that π takes μ to ν and that, for every m, π(mx) = mπ(x) for almost
+      every x. The first declaration is the mixing of the action on Y, and the second one is the
+      invariance of ν, which is not a part of MixingAlong. That the elements act by measurable maps is
+      assumed on Y only. For the sentence on bijective maps after the proof, Tau Ceti has
+      MeasureTheory.MeasurePreserving.mixingAlong_iff.
+    checked: 2026-12-28
+
+thm:products-of-mixing-actions:
+  - decl: [TauCeti.MixingAlong.prod, MeasureTheory.Measure.prod.instSMulInvariantMeasure]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration is an instance. It says that the action on the product preserves μ ⊗ ν, for
+      s-finite measures.
+    checked: 2026-12-28
+
+cor:diagonal-action-of-a-mixing-action:
+  - decl: [TauCeti.MixingAlong.weakMixingSMul, TauCeti.WeakMixingSMul]
+    source: tauceti
+    match: same
+    note: >-
+      WeakMixingSMul M X μ is by definition the ergodicity of the action on X × X for μ.prod μ.
+    checked: 2026-12-28
+
+def:mixing-of-higher-order:
+  - decl: TauCeti.IsMixingOfOrder
+    source: tauceti
+    match: definition
+    note: >-
+      A structure that contains the invariance of μ under T. The times 0, n₁, …, n_k are the partial sums
+      of a vector of k gaps, the first of which is n₁, and the limit is taken along the product of the
+      filters atTop on the gaps. The measure is arbitrary.
+    checked: 2026-12-28
+
+def:mixing-of-higher-order-for-actions:
+  - decl: [TauCeti.IsMixingOfOrderSMul, TauCeti.mixingConfigurations,
+      TauCeti.isMixingOfOrderSMul_iff_preimage]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition has the sets g_i • A_i, and the elements (g_i)⁻¹g_j escape every compact set. With
+      h_i = (g_i)⁻¹ these are the preimages of the A_i under h_i and the elements h_i(h_j)⁻¹, as on this
+      page; the third declaration is this form. The invariance of μ is not a part of the definition, and
+      the measure is arbitrary. The group has a topology, which need not be compatible with the
+      multiplication.
+    checked: 2026-12-28
+
+prop:order-zero-and-compact-groups:
+  - decl: [TauCeti.isMixingOfOrderSMul_zero_iff, TauCeti.isMixingOfOrderSMul_succ_of_compactSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration says that the action is mixing of order 0 if and only if μ(gA) = μ(A) for all
+      g and all measurable sets A, with measures read as real numbers. The second one is the claim on
+      compact groups for the orders k + 1. The topology of the group need not be compatible with the
+      multiplication.
+    checked: 2026-12-28
+
+prop:mixing-of-order-zero-and-one:
+  - decl: [TauCeti.isMixingOfOrder_zero_iff, TauCeti.isMixingOfOrder_one_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The order 0 is equivalent to the invariance of the measure, which is a part of the definition
+      there.
+    checked: 2026-12-28
+
+thm:lower-orders-of-mixing:
+  - decl: [TauCeti.IsMixingOfOrder.mono, TauCeti.IsMixingOfOrder.of_succ]
+    source: tauceti
+    match: same
+    note: The second declaration is the case m = k + 1.
+    checked: 2026-12-28
+
+thm:lower-orders-of-mixing-for-actions:
+  - decl: [TauCeti.IsMixingOfOrderSMul.of_succ, TauCeti.isMixingOfOrderSMul_zero_iff,
+      TauCeti.isMixingOfOrderSMul_succ_of_compactSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the statement for groups that are not compact. The group need not be a
+      Hausdorff space there, and the invariance of the measure is not assumed. For a compact group and an
+      invariant measure every order holds, by the other two declarations: the order 0 is the invariance,
+      and the orders k + 1 hold for every measure.
+    checked: 2026-12-28
+
+thm:factors-and-higher-order-mixing:
+  - decl: [TauCeti.IsFactorMap.isMixingOfOrder, TauCeti.IsFactorMapSMul.isMixingOfOrderSMul,
+      TauCeti.IsFactorMapSMul.smulInvariantMeasure]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), and the other two are (2): the last one is the invariance of ν, which
+      the definition for actions does not contain. For isomorphisms there are
+      TauCeti.IsIsomorphicModNull.isMixingOfOrder_iff and
+      MeasureTheory.MeasurePreserving.isMixingOfOrderSMul_iff.
+    checked: 2026-12-28
+
+thm:ergodic-toral-endomorphisms-are-mixing:
+  - decl: [TauCeti.mixingAlong_iterateMulAct_toralEndomorphism,
+      TauCeti.isMixingOfOrder_one_toralEndomorphism]
+    source: tauceti
+    match: same
+    note: >-
+      The torus is UnitAddTorus ι for a finite type ι, with volume as its Haar measure. The second
+      declaration states the same as mixing of order 1.
+    checked: 2026-12-28
+
+thm:ledrappier-example:
+  - decl: [TauCeti.Examples.Ledrappier.not_isMixingOfOrderVAdd_two,
+      TauCeti.Examples.Ledrappier.instVAddInvariantMeasureHaar, TauCeti.Examples.Ledrappier.ledrappier]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration says that the action is not mixing of order 2, and the second one that it
+      preserves the Haar measure of the group X, which is ledrappier. The element v acts there by
+      (v +ᵥ x) p = x (p − v), and here by x (p + v). So the set v +ᵥ A there is the preimage of A under v
+      here, and the two conditions are the same.
+    checked: 2026-12-28
+
+ex:mixing-and-nonmixing-maps:
+  - decl: [TauCeti.Examples.Mixing.not_isMixingOfOrder_one_id_fairBit,
+      TauCeti.Examples.MarkovSwitch.ergodic_add_one,
+      TauCeti.Examples.MarkovSwitch.not_isMixingOfOrder_one_shift]
+    source: tauceti
+    match: partial
+    note: >-
+      Cases of (1). The first is the identity map of a set with two elements, which is not mixing for the
+      uniform measure, and the second is the ergodicity of the exchange of the two elements, the map
+      x ↦ x + 1 of Fin 2. That the exchange is not mixing is stated for a copy of it: the shift on the two
+      sequences k ↦ x + k in Fin 2, with the image of the uniform measure.
+    checked: 2026-12-28
+  - decl: AddCircle.ergodic_add_right
+    match: partial
+    note: >-
+      The ergodicity in (2): on a circle of any length, u ↦ u + a is ergodic if and only if a has infinite
+      order (addOrderOf a = 0). That the rotations are not mixing is not in Mathlib.
+    checked: 2026-12-28
+
+# 70-bernoulli-shifts
+
+def:bernoulli-shift:
+  - decl: [MeasureTheory.Measure.infinitePi, arrowAction, SymbolicDynamics.FullShift.mulShift]
+    match: definition
+    note: >-
+      There is no name for a Bernoulli shift. The measure ν^I is Measure.infinitePi fun _ => ν, and
+      arrowAction is the action (g • x) i = x (g⁻¹ • i) in (3). The two-sided shift is shift (1 : ℤ), for
+      the additive form shift of SymbolicDynamics.FullShift.mulShift; for the one-sided shift the theorems
+      use TauCeti.Probability.shift, which is the same map as shift (1 : ℕ). The actions by reindexing maps
+      in (2) are given in the theorems by the hypothesis m • x = x ∘ σ m with injective maps σ m, without a
+      condition on their compositions.
+    checked: 2026-12-28
+
+prop:reindexing-and-product-measures:
+  - decl: MeasureTheory.Measure.map_infinitePi_infinitePi_of_inj
+    match: same
+    note: >-
+      The equation of the image measure with the product of the measures P (f i), for arbitrary families of
+      measurable spaces and of probability measures, as here. That the map is measurable is not a part of
+      it; this holds because every coordinate of the map is a coordinate. The form with MeasurePreserving,
+      which contains both, is TauCeti.measurePreserving_infinitePi_comp_of_injective in Tau Ceti.
+    checked: 2026-12-28
+
+thm:mixing-of-reindexing-actions:
+  - decl: [TauCeti.Probability.mixingAlong_infinitePi_const_of_reindex,
+      TauCeti.Probability.smulInvariantMeasure_infinitePi_const_of_reindex,
+      TauCeti.Probability.mixingAlong_arrowAction_infinitePi_const]
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis is that for all finite sets I and J of indices eventually no σ m j with j ∈ J lies
+      in I. For given I and J this is the conjunction of finitely many of the conditions on this page. The
+      second declaration is the invariance of the measure, and the third one is the case of a group that
+      acts on the indices.
+    checked: 2026-12-28
+
+thm:ergodicity-of-reindexing-actions:
+  - decl: [TauCeti.Probability.weakMixingSMul_infinitePi_const_of_reindex, TauCeti.WeakMixingSMul.ergodicSMul]
+    source: tauceti
+    match: same
+    note: >-
+      WeakMixingSMul is the ergodicity of the action on the product of the space with itself, which is the
+      conclusion of the first declaration. The second one says that a weakly mixing action by measurable
+      maps on a probability space is ergodic.
+    checked: 2026-12-28
+
+thm:bernoulli-shifts-are-mixing:
+  - decl: [MeasureTheory.Measure.mixingAlong_iterateMulAct_shift_infinitePi_const,
+      MeasureTheory.Measure.mixingAlong_iterateMulAct_shift_one_infinitePi_const,
+      MeasureTheory.Measure.tendsto_measureReal_inter_preimage_iterate_shift_infinitePi_const,
+      MeasureTheory.Measure.tendsto_measureReal_inter_preimage_iterate_shift_one_infinitePi_const]
+    source: tauceti
+    match: same
+    note: >-
+      The one-sided and the two-sided shift, each as a mixing action of the iterates and as the limit of
+      the measures of the intersections.
+    checked: 2026-12-28
+
+cor:bernoulli-shifts-are-ergodic:
+  - decl: [MeasureTheory.Measure.ergodic_shift_infinitePi_const,
+      MeasureTheory.Measure.ergodic_shift_one_infinitePi_const,
+      MeasureTheory.Measure.ergodic_shift_neg_one_infinitePi_const]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the one-sided shift, with a proof by Kolmogorov's zero-one law, the second is the
+      two-sided shift, and the third is its inverse.
+    checked: 2026-12-28
+
+prop:shifts-with-independent-coordinates:
+  - decl: MeasureTheory.Measure.ergodic_shift_of_iIndepFun
+    source: tauceti
+    match: same
+    note: >-
+      The proof there applies Kolmogorov's zero-one law to the invariant sets, without the remark that
+      the measure is a product measure.
+    checked: 2026-12-28
+
+thm:reindexing-maps-are-mixing-of-every-order:
+  - decl: TauCeti.Probability.isMixingOfOrder_comp_infinitePi_const
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis is that σ is injective and that for every finite set I of indices eventually no
+      σ^[n] j with j ∈ I lies in I. For an injective map this is equivalent to the absence of periodic
+      points: one implication is a part of the proof on this page, and a periodic point j returns to the
+      set {j} again and again.
+    checked: 2026-12-28
+
+cor:reindexing-maps-and-periodic-points:
+  - decl: TauCeti.Probability.isMixingOfOrder_comp_infinitePi_const
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (a) to (b), for every law of the letters, as in
+      Theorem~\ref{thm:reindexing-maps-are-mixing-of-every-order}. That (b) implies (c) and (c) implies
+      (d) is contained in TauCeti.isMixingOfOrder_one_iff and TauCeti.MixingAlong.ergodicSMul. That a
+      periodic point excludes ergodicity is not in these files.
+    checked: 2026-12-28
+
+cor:bernoulli-shifts-are-mixing-of-every-order:
+  - decl: [MeasureTheory.Measure.isMixingOfOrder_shift_infinitePi_const,
+      MeasureTheory.Measure.isMixingOfOrder_shift_one_infinitePi_const]
+    source: tauceti
+    match: same
+    note: The one-sided and the two-sided shift, for every order k.
+    checked: 2026-12-28
+
+thm:bernoulli-actions-are-mixing:
+  - decl: [TauCeti.Probability.mixingAlong_arrowAction_self_infinitePi_const,
+      TauCeti.Probability.ergodicSMul_arrowAction_self_infinitePi_const]
+    source: tauceti
+    match: same
+    note: >-
+      Mixing is along the filter cofinite on Γ. The additive groups are treated by means of
+      Multiplicative Λ, in mixingAlong_arrowAction_multiplicative_infinitePi_const and
+      ergodicSMul_arrowAction_multiplicative_infinitePi_const.
+    checked: 2026-12-28
+
+thm:generalised-bernoulli-actions-with-finite-stabilisers:
+  - decl: TauCeti.Probability.mixingAlong_arrowAction_infinitePi_const_of_proper
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis is that for all finite sets F and F' of indices the set of the g with g • i ∈ F' for
+      some i ∈ F is finite. This is a finite union of sets that are empty or cosets of stabilisers, and so
+      it is equivalent to the finiteness of the stabilisers.
+    checked: 2026-12-28
+
+lem:moving-finite-sets:
+  - decl: Subgroup.exists_finiteIndex_of_leftCoset_cover
+    match: related
+    note: >-
+      If a group is the union of finitely many left cosets of subgroups, then one of these subgroups has
+      finite index; Mathlib calls this B. H. Neumann's lemma. The implication from (a) to (b) follows from
+      it: if no g moves J off L, then Γ is the union of the sets of the g with gi = j, for i ∈ J and
+      j ∈ L. These sets are empty or left cosets of the stabilisers of the points i. So one of these
+      stabilisers has finite index, and the orbit of its point is finite. The proof on this page is a
+      different one.
+    checked: 2026-12-28
+
+thm:ergodic-generalised-bernoulli-actions:
+  - decl: [TauCeti.Probability.ergodicSMul_arrowAction_infinitePi_const,
+      TauCeti.Probability.weakMixingSMul_arrowAction_infinitePi_const]
+    source: tauceti
+    match: same
+    note: >-
+      WeakMixingSMul is the ergodicity of the action on the product of the space with itself.
+      TauCeti.Probability.eventuallyEmptyOrUniv_infinitePi_const states the ergodicity for sets in the
+      domain of the completion, for a countable set of indices.
+    checked: 2026-12-28
+
+thm:reindexing-actions-are-mixing-of-every-order:
+  - decl: [TauCeti.Probability.isMixingOfOrderSMul_arrowAction_infinitePi_const,
+      TauCeti.Probability.isMixingOfOrderSMul_arrowAction_self_infinitePi_const,
+      TauCeti.Probability.isMixingOfOrderSMul_arrowAction_infinitePi_const_of_proper]
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis is that along cocompact Γ every finite set of indices is eventually moved off every
+      other one, which is equivalent to the hypothesis for pairs of indices. The second declaration is the
+      action of Γ on itself, and the third one has the stronger hypothesis that the sets of the g that
+      move a point of one finite set into another one are finite. The topology need not be compatible
+      with the multiplication.
+    checked: 2026-12-28
+
+prop:blocks-of-letters:
+  - decl: [TauCeti.interleavePairs, TauCeti.interleavePairs_shift_one,
+      TauCeti.measurable_interleavePairs]
+    source: tauceti
+    match: partial
+    note: >-
+      The map Φ for two-sided sequences and k = 2, its measurability, and the relation between the shift of
+      pairs and the shift by two places. The image of the product measure is not computed there.
+    checked: 2026-12-28
+
+thm:independent-blocks-and-the-shift:
+  - decl: [TauCeti.ergodic_shift_two_blockBernoulli,
+      TauCeti.measurePreserving_shift_neg_one_phaseBlockBernoulli,
+      TauCeti.ergodic_shift_neg_one_phaseBlockBernoulli]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 2 of two equal letters, as in Example~\ref{ex:paired-letters}: the first declaration is
+      the ergodicity in (1), and the others are (2), for the inverse of the shift. The higher orders in (1)
+      and statement (3) are not there.
+    checked: 2026-12-28
+
+ex:paired-letters:
+  - decl: [TauCeti.phaseBlockBernoulli, TauCeti.blockBernoulli,
+      TauCeti.ergodic_shift_neg_one_phaseBlockBernoulli,
+      MeasureTheory.Measure.ergodic_shift_neg_one_infinitePi_const,
+      TauCeti.phaseBlockBernoulli_real_apply_eq_true,
+      MeasureTheory.Measure.infinitePi_bernoulli_real_apply_eq_true,
+      TauCeti.phaseBlockBernoulli_real_apply_zero_one, TauCeti.infinitePi_bernoulli_real_apply_zero_one,
+      TauCeti.phaseBlockBernoulli_ne_infinitePi_bernoulli]
+    source: tauceti
+    match: same
+    note: >-
+      The letters 1 and 0 are true and false. The measure m is defined there with
+      the inverse of the shift; this is the same measure, because the shift by two places preserves β. The
+      ergodicity is stated for the inverse of the shift, which is equivalent (Ergodic.shift_neg). The
+      parameter s may also be 0 or 1, and the two measures are different for s ≠ 0 and s ≠ 1.
+    checked: 2026-12-28
+
+ex:generalised-bernoulli-actions:
+  - decl: TauCeti.Probability.ergodicSMul_infinitePi_const
+    source: tauceti
+    match: partial
+    note: >-
+      The ergodicity in (4), for every probability space of letters. FinitaryPerm is the group of the
+      permutations of ℕ that move only finitely many numbers, and it acts by (g • x) n = x (g⁻¹ n). The
+      proof there uses the Hewitt–Savage zero-one law. The other statements are not there.
+    checked: 2026-12-28
+
+# Factors of actions, relatively independent products, and joinings (pages 74, 75, and 76, 28 December 2026).
+
+# Factors of measure-preserving actions, relatively independent products, and joinings (pages 74, 75, and 76,
+# 28 December 2026).
+
+# 74-factors-of-actions
+
+def:factor-map-of-actions:
+  - decl: TauCeti.IsFactorMapSMul
+    source: tauceti
+    match: definition
+    note: >-
+      IsFactorMapSMul M π μ ν says that π is measure-preserving from μ to ν and that, for every m in M, π(m •
+      x) = m • π(x) for almost every x; so the null set may depend on m, as on the page. It is stated for
+      arbitrary operations of a set M on the two spaces, without the law of an action and without
+      measurability; the page has actions of semigroups by measurable maps. IsFactorMapVAdd is the version for
+      additive notation.
+    checked: 2026-12-28
+
+prop:rules-for-factor-maps-of-actions:
+  - decl: [TauCeti.IsFactorMapSMul.id, TauCeti.IsFactorMapSMul.comp, TauCeti.IsFactorMapSMul.of_smul_eq,
+      TauCeti.isFactorMapSMul_withOne_iff, TauCeti.IsFactorMapSMul.of_measurableEquiv_symm,
+      TauCeti.IsFactorMapSMul.toPUnit, TauCeti.IsFactorMapSMul.prodMap, TauCeti.IsFactorMapSMul.fst,
+      TauCeti.IsFactorMapSMul.snd]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), the next two are (2), where WithOne S is the semigroup S with an identity element
+      adjoined, and the others are (3), (4), (5), and (6) in this order, with fst and snd for the two
+      projections in (6). The fourth has the converse as well. A space with one point is PUnit there. That the
+      images ν and ν′ of s-finite measures are s-finite, in (5), is Mathlib's
+      MeasureTheory.MeasurePreserving.sfinite, which is linked at
+      Proposition~\ref{prop:rules-for-measure-preserving-maps}.
+    checked: 2026-12-28
+
+thm:factor-maps-and-generators:
+  - decl: [TauCeti.IsFactorMapSMul.of_submonoidClosure_eq_top,
+      TauCeti.IsFactorMapSMul.of_subgroupClosure_eq_top]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2). That E generates S is written as Submonoid.closure s = ⊤ and as
+      Subgroup.closure s = ⊤. The elements of E, and in (2) their inverses, act on X by
+      quasi-measure-preserving maps, that is, by maps that are measurable up to a null set and nonsingular.
+      Nothing is assumed there of the measurability of the other elements or of the action on Y.
+    checked: 2026-12-28
+
+cor:factor-maps-of-maps-and-actions:
+  - decl: [TauCeti.isFactorMapVAdd_nat_iff, TauCeti.isFactorMapVAdd_int_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2). The declarations start from additive actions of ℕ and of ℤ on
+      the two spaces, and T and R are the maps x ↦ 1 +ᵥ x. Every map gives an action of ℕ, and every bijective
+      map gives an action of ℤ, by its powers. The map T, and in (2) also T⁻¹, is quasi-measure-preserving
+      there, and nothing is assumed of the measurability of R.
+    checked: 2026-12-28
+
+thm:almost-invariant-sets-of-a-factor:
+  - decl: TauCeti.IsFactorMapSMul.measurableSet_aeSMulInvariants_preimage_iff
+    source: tauceti
+    match: same
+    note: >-
+      aeSMulInvariants M μ is the σ-algebra of the measurable sets s with (m • ·)⁻¹(s) = s almost everywhere
+      for every m, as in Definition~\ref{def:almost-invariant-sigma-algebra}. Only the action on Y is assumed
+      to be by measurable maps.
+    checked: 2026-12-28
+
+lem:conull-sets-mapped-into-themselves-by-a-monoid:
+  - decl: MeasureTheory.exists_measurableSet_mapsTo_smul_of_ae
+    source: tauceti
+    match: same
+    note: >-
+      The statement about the points of X is a predicate p that holds almost everywhere; it need not define a
+      measurable set. MeasurableConstSMul M X and QuasiMeasurePreserving (m • ·) μ μ for every m together say
+      that the action is nonsingular for μ.
+    checked: 2026-12-28
+
+thm:factor-maps-of-actions-on-invariant-sets:
+  - decl: TauCeti.isFactorMapSMul_iff_exists_measurableSet
+    source: tauceti
+    match: same
+    note: >-
+      The operation of M on Y need not satisfy the law of an action there, and it need not be by measurable
+      maps.
+    checked: 2026-12-28
+
+def:isomorphism-of-actions:
+  - decl: [TauCeti.IsIsomorphismModNullSMul, TauCeti.IsIsomorphicModNullSMul]
+    source: tauceti
+    match: definition
+    note: >-
+      IsIsomorphismModNullSMul M f g μ ν says that f and g are factor maps in the two directions and that g ∘
+      f and f ∘ g are the identity maps almost everywhere, and IsIsomorphicModNullSMul M μ ν says that there
+      are such maps. Both are stated for arbitrary operations of a set M, as IsFactorMapSMul is.
+    checked: 2026-12-28
+
+prop:isomorphism-of-actions-is-an-equivalence-relation:
+  - decl: [TauCeti.IsIsomorphicModNullSMul.refl, TauCeti.IsIsomorphicModNullSMul.symm,
+      TauCeti.IsIsomorphicModNullSMul.trans, TauCeti.IsIsomorphicModNullSMul.ergodicSMul_iff]
+    source: tauceti
+    match: same
+    note: >-
+      ErgodicSMul is Mathlib's notion of an ergodic action: the measure is invariant, and every measurable set
+      that is almost invariant is null or conull. The declarations are stated for arbitrary operations of a
+      set M; for the last one these are by measurable maps.
+    checked: 2026-12-28
+
+thm:isomorphisms-of-actions-on-invariant-sets:
+  - decl: TauCeti.isIsomorphismModNullSMul_iff_exists_measurableSet
+    source: tauceti
+    match: same
+    note: >-
+      The second side has MapsTo f X₀ Y₀, MapsTo g Y₀ X₀, and InvOn g f X₀ Y₀, which say that f and g restrict
+      to mutually inverse bijections between X₀ and Y₀. The declaration assumes that the operation of M on Y is
+      nonsingular for ν too, which the page does not: this follows from the condition on X, from (a) and from
+      (b) (Proposition~\ref{prop:images-of-invariant-measures}). The implication from (b) to (a) alone is
+      TauCeti.IsIsomorphismModNullSMul.of_invOn, without a condition on M or on the measurability of its
+      operations.
+    checked: 2026-12-28
+
+cor:isomorphic-maps-and-actions:
+  - decl: [TauCeti.isIsomorphicModNullVAdd_nat_iff, TauCeti.isIsomorphicModNullVAdd_int_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2). The maps T and R are x ↦ 1 +ᵥ x for additive actions of ℕ and of
+      ℤ on the two spaces. An isomorphism of single maps, IsomorphismModNull, consists of two
+      measure-preserving maps between the whole spaces that restrict to mutually inverse bijections between
+      two conull sets; T and R map these sets into themselves, and the first map takes T to R there. For
+      nonempty spaces this is the notion of Definition~\ref{def:isomorphism-modulo-null-sets}, by
+      Theorem~\ref{thm:isomorphism-by-almost-inverse-maps}. The declarations assume that R, and in the second
+      one also R⁻¹, is nonsingular for ν, which the page does not: by
+      Proposition~\ref{prop:images-of-invariant-measures} this follows from the condition on T if the maps or
+      the actions are isomorphic.
+    checked: 2026-12-28
+
+def:fibre-measures:
+  - decl: ProbabilityTheory.condDistrib
+    match: definition
+    note: >-
+      The fibre measures are the conditional distribution condDistrib id π μ of the identity map of X given π,
+      for a finite measure μ on a nonempty standard Borel space X. It is a probability kernel from Z to X, one
+      choice of the fibre measures, which are determined up to a null set. It is defined for every measurable
+      space Z and every map π.
+    checked: 2026-12-28
+  - decl: TauCeti.factorDisintegration
+    source: tauceti
+    match: definition
+    note: >-
+      factorDisintegration π μ is a name for condDistrib id π μ. The equation of the page is
+      TauCeti.compProd_factorDisintegration, for the image of μ under x ↦ (π(x), x).
+    checked: 2026-12-28
+
+ex:fibre-measures:
+  - decl: ProbabilityTheory.condDistrib_self
+    match: partial
+    note: >-
+      The conditional distribution of a map Y given Y itself is the kernel z ↦ δ_z almost everywhere. If Y is
+      the identity map of X, this is (2).
+    checked: 2026-12-28
+  - decl: TauCeti.factorDisintegration_const_apply
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for a constant map to a space Z in which the points are measurable. The items (3) and (4)
+      are not among the declarations.
+    checked: 2026-12-28
+
+prop:images-of-fibre-measures:
+  - decl: TauCeti.factorDisintegration_map_ae_eq
+    source: tauceti
+    match: general
+    note: >-
+      The same statement for every measurable space Z; the page takes Z as in its definition of the fibre
+      measures. The proof joins two rules of Mathlib for conditional distributions,
+      ProbabilityTheory.condDistrib_map and ProbabilityTheory.condDistrib_comp.
+    checked: 2026-12-28
+
+thm:equivariance-of-fibre-measures:
+  - decl: TauCeti.IsFactorMapSMul.ae_map_smul_factorDisintegration
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+# 75-relatively-independent-products
+
+def:relatively-independent-product:
+  - decl: [TauCeti.relativeIndependentJoining, TauCeti.relativeSelfJoining]
+    source: tauceti
+    match: definition
+    note: >-
+      relativeIndependentJoining π q μ ν is the composition of the kernel z ↦ μ_z ⊗ ν_z, for the kernels
+      factorDisintegration π μ and factorDisintegration q ν, with the image of μ under π. It is defined for
+      every measurable space Z and for all maps π and q. relativeSelfJoining π μ is the case of the square.
+    checked: 2026-12-28
+
+prop:relatively-independent-product-from-disintegrations:
+  - decl: TauCeti.relativeIndependentJoining_eq_comp_of_disintegration
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+ex:relatively-independent-products:
+  - decl: [TauCeti.relativeIndependentJoining_const, TauCeti.relativeSelfJoining_id]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1), for constant maps to a space Z in which the points are measurable. The second is the
+      first claim of (2). The other items are not among the declarations.
+    checked: 2026-12-28
+
+thm:relatively-independent-product:
+  - decl: [TauCeti.isCoupling_relativeIndependentJoining, TauCeti.ae_relativeIndependentJoining,
+      TauCeti.map_prodMap_relativeIndependentJoining,
+      TauCeti.measurePreserving_comp_fst_relativeIndependentJoining,
+      TauCeti.factorDisintegration_comp_fst_relativeIndependentJoining_ae_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1), (2), and (3), where diagonalCoupling ρ is the image of ρ under z ↦ (z, z), and
+      the last two are the two claims of (4), for which only π is assumed to be measure-preserving. The first
+      and the fourth hold for every measurable space Z. In the others the condition on Z is MeasurableEq Z,
+      that is, that the diagonal of Z × Z is measurable; by Theorem~\ref{thm:measurable-diagonal} this says
+      that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+thm:integrals-for-the-relatively-independent-product:
+  - decl: [TauCeti.integral_mul_relativeIndependentJoining,
+      TauCeti.integral_mul_relativeIndependentJoining_eq_integral]
+    source: tauceti
+    match: general
+    note: >-
+      The first and the second equation, for functions with values in a type L with RCLike L, that is, in ℝ or
+      ℂ. Z is an arbitrary measurable space there, and only π is assumed to be measure-preserving.
+    checked: 2026-12-28
+
+thm:relatively-independent-product-and-conditional-independence:
+  - decl: ProbabilityTheory.condIndepFun_iff_map_prod_eq_prod_condDistrib_prod_condDistrib
+    match: related
+    note: >-
+      The general criterion on a standard Borel space: two random variables are conditionally independent
+      given a third one if and only if the distribution of the three is the integral of δ_z ⊗ κ(z) ⊗ κ′(z),
+      where κ and κ′ are the conditional distributions of the two variables given the third one. For the
+      coordinates of X × Y, the map (x, y) ↦ π(x), and a measure ω as in the theorem, κ(z) and κ′(z) are the
+      fibre measures μ_z and ν_z for almost every z. The theorem itself is not among the declarations.
+    checked: 2026-12-28
+
+thm:images-of-relatively-independent-products:
+  - decl: TauCeti.relativeIndependentJoining_map_map
+    source: tauceti
+    match: general
+    note: >-
+      The same statement for every measurable space Z.
+    checked: 2026-12-28
+
+thm:associativity-of-relatively-independent-products:
+  - decl: TauCeti.relativeIndependentJoining_assoc
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page. The
+      declaration does not assume that the image of ξ under r is ϱ.
+    checked: 2026-12-28
+
+thm:invariance-of-the-relatively-independent-product:
+  - decl: TauCeti.IsFactorMapSMul.smulInvariantMeasure_relativeIndependentJoining
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+ex:relative-square-over-the-shift:
+  - decl: [TauCeti.MeasureEntropyExamples.measurePreserving_shift_fairBernoulli,
+      TauCeti.MeasureEntropyExamples.not_measurePreserving_prodMap_shift_relativeSelfJoining,
+      TauCeti.MeasureEntropyExamples.relativeSelfJoining_shift_setOf_ne]
+    source: tauceti
+    match: same
+    note: >-
+      The space is ℕ → Bool with the measure fairBernoulli, the product of the uniform measures on Bool. In
+      order: the shift preserves the measure; shift × shift does not preserve the relatively independent
+      square over the shift; and the set of the pairs with x₀ ≠ y₀ has the measure 1/2.
+    checked: 2026-12-28
+
+# 76-joinings
+
+def:joining:
+  - decl: TauCeti.IsJoiningSMul
+    source: tauceti
+    match: definition
+    note: >-
+      IsJoiningSMul M μ ν ξ says that ξ has the marginals μ and ν (IsCoupling) and that it is invariant under
+      m • (x, y) = (m • x, m • y). It is stated for arbitrary operations of a set M on the two spaces. Ergodic
+      joinings and self-joinings have no names of their own.
+    checked: 2026-12-28
+
+prop:rules-for-joinings:
+  - decl: [TauCeti.IsJoiningSMul.isFactorMapSMul_fst, TauCeti.IsJoiningSMul.isFactorMapSMul_snd,
+      TauCeti.IsJoiningSMul.swap, TauCeti.IsJoiningSMul.map_prodMap, TauCeti.convex_setOf_isJoiningSMul,
+      TauCeti.IsJoiningSMul.prod]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the others are (2), (3), (4), and (5). The convexity in (4) is over ℝ≥0∞, and
+      two numbers there with the sum 1 are real numbers.
+    checked: 2026-12-28
+
+cor:graph-joinings:
+  - decl: TauCeti.IsJoiningSMul.graphPlan
+    source: tauceti
+    match: same
+    note: >-
+      graphPlan π μ is the image of μ under x ↦ (x, π(x)).
+    checked: 2026-12-28
+
+lem:measures-on-graphs:
+  - decl: [TauCeti.eq_graphPlan_iff, TauCeti.graphPlan_eq_graphPlan_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2), where graphPlan φ μ is the image of μ under x ↦ (x, φ(x)). The
+      condition on Y is MeasurableEq Y, that is, that the diagonal of Y × Y is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Y is countably separated. The maps need be
+      measurable only up to a null set there.
+    checked: 2026-12-28
+
+thm:joinings-on-graphs:
+  - decl: [TauCeti.eq_graphPlan_iff, TauCeti.graphPlan_eq_graphPlan_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the two claims of Lemma~\ref{lem:measures-on-graphs}: for every measure ω on X × Y with the
+      marginal μ on X, and for a space Y whose diagonal is measurable, y = φ(x) holds almost everywhere if and
+      only if ω is the image of μ under x ↦ (x, φ(x)), and this image determines φ up to a null set. That a
+      map φ as in (b) is a factor map, the condition (c), and the claim on isomorphisms are not among the
+      declarations.
+    checked: 2026-12-28
+
+cor:relatively-independent-joinings:
+  - decl: TauCeti.IsFactorMapSMul.isJoiningSMul_relativeIndependentJoining
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+lem:borel-sets-of-a-product-of-two-spaces:
+  - decl: Prod.borelSpace
+    match: same
+    note: >-
+      BorelSpace α says that the σ-algebra of the topological space α is the one of its Borel sets, and
+      SecondCountableTopologyEither α β that one of the two spaces has a countable base. The σ-algebra of α × β
+      is the product σ-algebra. The same declaration is linked at Proposition~\ref{prop:borel-sets-of-products},
+      for the case of two factors.
+    checked: 2026-12-28
+
+thm:joinings-of-continuous-actions:
+  - decl: [TauCeti.isClosed_setOf_isJoiningSMul, TauCeti.isCompact_setOf_isJoiningSMul]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the claim that the set is closed. It is stated for pseudometrizable spaces, one of which
+      has a countable base. The second is the claim on compact spaces, which are Hausdorff there. The sets
+      consist of the elements of ProbabilityMeasure (X × Y), with the weak topology. The measures μ and ν are
+      arbitrary, and the operation of M need not satisfy the law of an action.
+    checked: 2026-12-28
+
+thm:space-of-joinings:
+  - decl: [TauCeti.nonempty_setOf_isJoiningSMul, TauCeti.isCompact_setOfPred_isCoupling_of_polishSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the claim that the set is not empty, for arbitrary measurable spaces. The second is the
+      compactness if S acts trivially: for Polish spaces the set of all measures with the marginals μ and ν is
+      compact in the weak topology, which on this set is the topology of the page by
+      Lemma~\ref{lem:convergence-of-couplings}. The compactness for other actions by measurable maps and the
+      metrizability are not among the declarations.
+    checked: 2026-12-28

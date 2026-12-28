@@ -494,6 +494,8 @@ $f^{2n+1}(u)=b(2^nu)\in B$, and $B$ does not meet $U$. So $f^{2n+1}(U)\cap U=\em
 topologically mixing.
 :::
 
+A continuous map that is mixing for a strictly positive probability measure is topologically mixing ({prf:ref}`prop-mixing-and-open-sets`).
+
 % history
 
 In 1936 Hedlund considered the geodesic flow of a surface of constant negative curvature. The article calls this flow asymptotically

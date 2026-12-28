@@ -415,7 +415,8 @@ and this has the limit $\mu(A)\mu(A')\nu(B)\nu(B')$ along $\mathcal{F}$. So the 
 By induction the same holds for finitely many actions. Conversely, if the action on the product is mixing along $\mathcal{F}$, then so are
 the two actions, by {prf:ref}`thm-factors-of-mixing-actions` for the projections. For ergodicity there is no such theorem: if $T$ is a
 rotation of the circle $\mathbb{R}/\mathbb{Z}$ by an element of infinite order, then $T$ is ergodic, but $T\times T$ is not, because the
-difference of the two coordinates is an invariant function that is not constant almost everywhere.
+difference of the two coordinates is an invariant function that is not constant almost everywhere. The ergodic measures for $T\times T$ with
+the marginals of the product measure are in {prf:ref}`ex-joinings`(2).
 
 :::{prf:corollary} The diagonal action of a mixing action
 :label: cor-diagonal-action-of-a-mixing-action
@@ -632,9 +633,9 @@ $K$, since $g_1g_0^{-1}\notin K$ there.
 
 Conversely let the action be mixing of order $1$, and let $K$ be the compact set in {prf:ref}`def-mixing-of-higher-order-for-actions` for
 $A_0$, $A_1$, and $\varepsilon$. The set $C$ of the elements $c$ with $c\in K$ or $c^{-1}\in K$ is compact, because it is the union of $K$
-and its image under the continuous map $g\mapsto g^{-1}$ ({prf:ref}`prop-compact-sets`(1) and (3)). For $c\in G\setminus C$ we take $g_0=e$
-and $g_1=c$. The elements $g_1g_0^{-1}=c$ and $g_0g_1^{-1}=c^{-1}$ are not in $K$, and so $\mu(A_0\cap c^{-1}(A_1))$ differs from
-$\mu(A_0)\mu(A_1)$ by less than $\varepsilon$.
+and its image under the continuous map $g\mapsto g^{-1}$ ({prf:ref}`prop-compact-sets`(1) and (3)). For $c\in G\setminus C$ we take for
+$g_0$ the identity element and $g_1=c$. The elements $g_1g_0^{-1}=c$ and $g_0g_1^{-1}=c^{-1}$ are not in $K$, and so
+$\mu(A_0\cap c^{-1}(A_1))$ differs from $\mu(A_0)\mu(A_1)$ by less than $\varepsilon$.
 :::
 
 :::{prf:proposition} Mixing of the orders zero and one
@@ -1001,25 +1002,27 @@ actions of countable infinite groups by the condition that $\mu(sA\cap B)-\mu(A)
 sets $A$ and $B$. They prove that it is equivalent to the same condition on the coefficient functions of the unitary representation on the
 orthogonal complement of the constant functions (Definitions 2.11 and 2.12 and Proposition 2.14, pp. 26–27 of {cite}`KerrLi2016`).
 
-Mixing of higher order was introduced by Rokhlin in 1949, in the search for invariants that distinguish maps with the same spectrum (p. 1 of
-{cite}`Ryzhikov2024`). His paper proves that every continuous ergodic endomorphism of a compact commutative group onto itself is mixing of
-all orders (p. 334 of {cite}`Rokhlin1949`). A list of unsolved problems in Halmos's lectures repeats the definition, with $k+1$ sets for the
-order $k$, and asks whether every mixing map is mixing of order $2$; the maps are bijective there (no. 10, pp. 98–99 of {cite}`Halmos1956`).
-According to a survey by de la Rue the question is Rokhlin's own. The survey adds that Rokhlin numbers the orders as it is done here, while
-most authors count the sets, so that they call the usual mixing property twofold mixing (p. 162 of {cite}`delaRue2023`). For actions of
-$\mathbb{Z}^2$ the answer is negative. Ledrappier found the example of {prf:ref}`thm-ledrappier-example` in 1978 {cite:p}`Ledrappier1978`.
-We have not seen this paper; the example is described, with the sketch of a proof, in a paper of de la Rue (Section 1.2 of
-{cite}`delaRue2006`). Bergelson and Zelada report it as well, and define mixing of higher order for the actions of countable abelian groups
-(p. 2 of {cite}`BergelsonZelada2024`).
+Mixing of higher order was introduced by Rokhlin in 1949, in the search for invariants that distinguish maps with the same spectrum (pp.
+614–615 of {cite}`Ryzhikov2026`). His paper proves that every continuous ergodic endomorphism of a compact commutative group onto itself is
+mixing of all orders (p. 334 of {cite}`Rokhlin1949`). A list of unsolved problems in Halmos's lectures repeats the definition, with $k+1$
+sets for the order $k$, and asks whether every mixing map is mixing of order $2$; the maps are bijective there (no. 10, pp. 98–99 of
+{cite}`Halmos1956`). According to a survey by de la Rue the question is Rokhlin's own. The survey adds that Rokhlin numbers the orders as it
+is done here, while most authors count the sets, so that they call the usual mixing property twofold mixing (p. 162 of {cite}`delaRue2023`).
+For actions of $\mathbb{Z}^2$ the answer is negative. Ledrappier found the example of {prf:ref}`thm-ledrappier-example` in 1978
+{cite:p}`Ledrappier1978`. We have not seen this paper. Kitchens and Schmidt report two examples from it: this one, and an action that is
+mixing, but not mixing of order $4$, for which the number at each point is the sum modulo $2$ of the numbers at its four neighbours
+(Examples 12.2(7) and (8), p. 733 of {cite}`KitchensSchmidt1989`). De la Rue describes the first one, with the sketch of a proof (Section
+1.2 of {cite}`delaRue2006`). Bergelson and Zelada report it as well, and define mixing of higher order for the actions of countable abelian
+groups (p. 2 of {cite}`BergelsonZelada2024`).
 
 For a single map the question is called open in the survey of de la Rue, which was published in 2019 and again in 2023 (pp. 149 and 162 of
-{cite}`delaRue2023`), and in one by Ryzhikov of 2024 (p. 1 of {cite}`Ryzhikov2024`). For some classes of bijective maps mixing is known to
-imply mixing of every order. One class consists of the maps with purely singular spectrum, by a theorem of Host (Theorem 1, p. 290 of
-{cite}`Host1991`). Another one consists of the maps of finite rank: de la Rue reports that Kalikow treated the maps of rank one in 1984 and
-that Ryzhikov extended his result in 1993 (Theorem 14 and Corollary 2, p. 163 of {cite}`delaRue2023`). A preprint of OpenAI dated 23
-September 2026 claims that the answer is positive for every mixing map of a probability space, bijective or not (Theorem 1.1, p. 2, and
-Corollary 8.1, p. 38 of {cite}`OpenAI2026Rokhlin`). The proof in this preprint was not checked for this page, and nothing on this page
-depends on it.
+{cite}`delaRue2023`), and in a paper of Ryzhikov of February 2026 (p. 614 of {cite}`Ryzhikov2026`). For some classes of bijective maps of
+standard Borel spaces mixing is known to imply mixing of every order. One class consists of the maps with purely singular spectrum, by a
+theorem of Host (Theorem 1, p. 290 of {cite}`Host1991`). Another one consists of the maps of finite rank: de la Rue reports that Kalikow
+treated the maps of rank one in 1984 and that Ryzhikov extended his result in 1993 (Theorem 14 and Corollary 2, p. 163 of
+{cite}`delaRue2023`). A preprint of OpenAI dated 23 September 2026 claims a positive answer to the question for every mixing map of a
+probability space, bijective or not (Theorem 1.1, p. 2, and Corollary 8.1, p. 38 of {cite}`OpenAI2026Rokhlin`). The proof in this preprint
+was not checked for this page, and nothing on this page depends on it.
 
 % formalisation-note
 

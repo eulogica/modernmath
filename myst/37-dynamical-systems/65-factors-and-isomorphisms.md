@@ -77,7 +77,8 @@ If $T$ preserves $\mu$, then every factor $S$ of $T$ preserves its measure $\nu$
 $\nu$ ({prf:ref}`prop-images-of-invariant-measures`). If $T$ is ergodic, then so is every factor of $T$
 ({prf:ref}`prop-factors-of-ergodic-maps`). A factor map need not be surjective, but it is almost surjective in the following sense: if a set
 $B\in\mathcal{B}$ contains $\varphi(X)$, then $\nu(Y\setminus B)=\mu(\varphi^{-1}(Y\setminus B))=0$. In topological dynamics the factors are
-given by continuous surjective maps, and the equation holds at every point; compare {prf:ref}`def-semiconjugacy-of-flows`.
+given by continuous surjective maps, and the equation holds at every point; compare {prf:ref}`def-semiconjugacy-of-flows`. Factor maps
+between actions of groups and semigroups are in {prf:ref}`def-factor-map-of-actions`.
 
 :::{prf:proposition} Rules for factor maps
 :label: prop-rules-for-factor-maps
@@ -438,7 +439,8 @@ everywhere to a set $T^{-1}(B)$ with $B\in\mathcal{A}$. For spaces that are not 
 
 Let $X$ and $Y$ be standard Borel spaces, let $\mu$ be an s-finite and atomless measure on $X$ with $\mu(X)>0$, and let $T$ be nonsingular
 for $\mu$. Then $T$ and $S$ are isomorphic modulo null sets if and only if there is a Borel isomorphism $\theta\colon X\to Y$ with
-$\theta_{*}\mu=\nu$ and $\theta(T(x))=S(\theta(x))$ for almost every $x\in X$.
+$\theta_{*}\mu=\nu$ and $\theta(T(x))=S(\theta(x))$ for almost every $x\in X$. More precisely, every isomorphism modulo null sets
+$\varphi\colon X_0\to Y_0$ from $T$ to $S$ is equal almost everywhere to such a map $\theta$.
 :::
 
 :::{prf:proof}
@@ -460,7 +462,7 @@ $$
 $$
 
 If neither $x$ nor $T(x)$ is in $C'$, then $\theta(T(x))=\varphi(T(x))=S(\varphi(x))=S(\theta(x))$. This holds for almost every $x$, since
-$T$ is nonsingular.
+$T$ is nonsingular. Outside the null set $C'$ the map $\theta$ is equal to $\varphi$.
 :::
 
 The proposition fails for measures with atoms: let $X=\{0,1\}$ with $\mu(\{0\})=1$ and $\mu(\{1\})=0$, and let $Y=\{0\}$ with $\nu(Y)=1$.
