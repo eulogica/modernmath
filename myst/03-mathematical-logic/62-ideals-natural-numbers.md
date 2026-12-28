@@ -10,7 +10,9 @@ $\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$, and $\boldsymbol{\Sigma}^0_4$
 ({prf:ref}`ex-complete-sets` and {prf:ref}`prop-fin-fin-complete`). Lower
 semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
 $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
-({prf:ref}`thm-mazur-fsigma`), and by Solecki's theorem the analytic P-ideals are the
+({prf:ref}`thm-mazur-fsigma`), which gives a criterion for an ideal to be contained in one of
+the ideals of each countable cover of it by $\boldsymbol{\Sigma}^0_2$ ideals
+({prf:ref}`prop-fsigma-cover-detection`), and by Solecki's theorem the analytic P-ideals are the
 ideals $\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
 $(\mathcal{P}(\mathbb{N}),\triangle)$ ({prf:ref}`thm-solecki-analytic-p-ideals`). An analytic
 P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
@@ -34,10 +36,10 @@ This page contains:
 
 - [](#sec-ideals-borel-classes): ideals, P-ideals, and tall ideals, the ideals
   $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
-  Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
-  $\boldsymbol{\Pi}^0_2$ set;
+  Borel classes, ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
+  $\boldsymbol{\Pi}^0_2$ set, and orthogonal ideals and Fréchet ideals;
 - [](#sec-ideals-submeasures): lower semicontinuous submeasures, Mazur's theorem and
-  Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals, and the density-zero ideal;
+  countable covers by $\boldsymbol{\Sigma}^0_2$ ideals, Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals, and the density-zero ideal;
   nonpathological submeasures and ideals, summable and Farah ideals, and summable extensions of
   nonpathological ideals; isomorphisms and direct sums of ideals;
 - [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the Jalali-Naini–Talagrand
@@ -302,6 +304,26 @@ is a nonempty Polish space ({prf:ref}`ex-polish-spaces`), which is not meagre in
 by the Baire category theorem ({prf:ref}`thm-baire-category`).
 :::
 
+:::{prf:definition} Orthogonal ideals and Fréchet ideals
+:label: def-orthogonal-ideal
+
+Let $\mathcal{I}$ be an ideal on a countably infinite set $M$. Its *orthogonal* is
+
+$$
+\mathcal{I}^\perp=\{B\subseteq M:A\cap B\text{ is finite for every }A\in\mathcal{I}\},
+$$
+
+and $\mathcal{I}^{\perp\perp}=(\mathcal{I}^\perp)^\perp$. The family $\mathcal{I}^\perp$ is an
+ideal on $M$, as $A\cap(B\cup B')=(A\cap B)\cup(A\cap B')$, and
+$\mathcal{I}\subseteq\mathcal{I}^{\perp\perp}$, by the symmetry of the definition. The ideal
+$\mathcal{I}$ is *Fréchet* if $\mathcal{I}=\mathcal{I}^{\perp\perp}$. Moreover
+$\mathcal{I}$ is tall if and only if $\mathcal{I}^\perp$ consists of the finite subsets of $M$.
+Indeed, if $\mathcal{I}$ is tall, every infinite $B\subseteq M$ contains an infinite
+$A\in\mathcal{I}$, and $A\cap B=A$ is infinite, so $B\notin\mathcal{I}^\perp$. If $\mathcal{I}$ is
+not tall, some infinite $B\subseteq M$ has only finite subsets in $\mathcal{I}$; then
+$A\cap B\in\mathcal{I}$ is finite for every $A\in\mathcal{I}$, and $B\in\mathcal{I}^\perp$.
+:::
+
 (sec-ideals-submeasures)=
 ## Submeasures
 
@@ -347,6 +369,35 @@ for $a\neq\emptyset$; then $f'$ has the same two properties, and
 $\varphi(A)=\sup_nf'(A\cap\{0,\dots,n-1\})$ is a lower semicontinuous submeasure with
 $\mathrm{Fin}(\varphi)=\mathcal{I}$, since $f'(A\cap\{0,\dots,n-1\})$ increases with $n$
 and differs from $f(A\cap\{0,\dots,n-1\})$ only while $A\cap\{0,\dots,n-1\}$ is empty.
+:::
+
+:::{prf:proposition} Countable covers by $\boldsymbol{\Sigma}^0_2$ ideals
+:label: prop-fsigma-cover-detection
+
+For an ideal $\mathcal{I}$ on $\mathbb{N}$ the following are equivalent.
+
+1. For every sequence of sets $B_k\in\mathcal{I}$ and lower semicontinuous submeasures
+   $\varphi_k$ on $\mathbb{N}$ with $\varphi_k(B_k)=\infty$, $k\in\mathbb{N}$, there is
+   $D\in\mathcal{I}$ with $\varphi_k(D\cap B_k)=\infty$ for every $k$.
+2. Whenever $\mathcal{I}\subseteq\bigcup_{k\in\mathbb{N}}\mathcal{J}_k$ for
+   $\boldsymbol{\Sigma}^0_2$ ideals $\mathcal{J}_k$ on $\mathbb{N}$, some $\mathcal{J}_k$ contains
+   $\mathcal{I}$.
+:::
+
+:::{prf:proof}
+Assume (1), and let $\mathcal{I}\subseteq\bigcup_k\mathcal{J}_k$ with $\boldsymbol{\Sigma}^0_2$
+ideals $\mathcal{J}_k$. If no $\mathcal{J}_k$ contains $\mathcal{I}$, choose
+$B_k\in\mathcal{I}\setminus\mathcal{J}_k$, and by {prf:ref}`thm-mazur-fsigma` lower
+semicontinuous submeasures $\varphi_k$ with $\mathcal{J}_k=\mathrm{Fin}(\varphi_k)$; then
+$\varphi_k(B_k)=\infty$. By (1) some $D\in\mathcal{I}$ has $\varphi_k(D\cap B_k)=\infty$, hence
+$D\notin\mathcal{J}_k$, for every $k$, a contradiction.
+
+Assume (2), and let $B_k$ and $\varphi_k$ be as in (1). The map
+$\psi_k(A)=\varphi_k(A\cap B_k)$ is a lower semicontinuous submeasure, so
+$\mathcal{J}_k=\mathrm{Fin}(\psi_k)$ is a $\boldsymbol{\Sigma}^0_2$ ideal
+({prf:ref}`thm-mazur-fsigma`), and $B_k\in\mathcal{I}\setminus\mathcal{J}_k$. By (2),
+$\mathcal{I}\not\subseteq\bigcup_k\mathcal{J}_k$, so some $D\in\mathcal{I}$ lies in no
+$\mathcal{J}_k$, that is, $\varphi_k(D\cap B_k)=\infty$ for every $k$.
 :::
 
 :::{prf:definition} Finite-to-one reductions
@@ -794,4 +845,6 @@ come from a preprint of 2026, posted on Zenodo, which has not been refereed. The
 this preprint for the terminology (Section 1.2 of {cite}`LupiniCriticalIdeals2026`) and for
 {prf:ref}`prop-fin-fin-complete` and {prf:ref}`prop-proper-ideal-not-gdelta` and
 {prf:ref}`lem-fsigma-p-plus` and {prf:ref}`lem-meagre-hereditary-cells`, which are recalled
-there from earlier work or proved in passing.
+there from earlier work or proved in passing, and for orthogonal ideals and Fréchet ideals
+(Section 8.4 of {cite}`LupiniCriticalIdeals2026`). {prf:ref}`prop-fsigma-cover-detection` is also
+due to Lupini (Remark 8.10 of {cite}`LupiniCriticalIdeals2026`).
