@@ -35,7 +35,8 @@ entropy ({prf:ref}`cor-entropy-of-proper-subshifts`); the entropy of the shift m
 ({prf:ref}`prop-entropy-of-shift-maps-of-groups`); the spectral radius of a matrix ({prf:ref}`def-spectral-radius-of-a-matrix`), the growth
 rate of the powers of a nonnegative matrix ({prf:ref}`thm-growth-of-powers-of-nonnegative-matrices`), the Perron–Frobenius theorem for
 nonnegative matrices ({prf:ref}`thm-perron-frobenius-nonnegative`), the spectral radius of a nonnegative matrix that has an eigenvector with
-positive entries ({prf:ref}`cor-positive-eigenvectors`), and the upper growth rate of the traces of its powers
+positive entries ({prf:ref}`cor-positive-eigenvectors`), the Perron–Frobenius theorem for irreducible matrices
+({prf:ref}`thm-perron-frobenius-for-irreducible-matrices`), and the upper growth rate of the traces of the powers of a nonnegative matrix
 ({prf:ref}`prop-growth-of-traces`); the entropy of edge shifts ({prf:ref}`cor-entropy-of-edge-shifts`); the fact that the entropy of a
 nonempty subshift of finite type of sequences is the logarithm of an algebraic integer ({prf:ref}`cor-entropies-of-finite-type`); and
 examples, among them the golden mean shift and the even shift ({prf:ref}`ex-entropy-of-subshifts`).
@@ -439,6 +440,49 @@ $c\,s_n$ and $C\,s_n$. So $\frac{\mu^ns}C\leq s_n\leq\frac{\mu^ns}c$. Hence $\fr
 are all $1$.
 :::
 
+By {prf:ref}`thm-perron-frobenius-nonnegative` the spectral radius $r(T)$ of a nonnegative matrix $T$ is an eigenvalue, and it has an
+eigenvector with nonnegative entries. If $T$ is irreducible, then the entries of this eigenvector are positive, it is unique up to a factor,
+and $r(T)$ is a simple zero of the characteristic polynomial.
+
+:::{prf:theorem} Perron–Frobenius theorem for irreducible matrices
+:label: thm-perron-frobenius-for-irreducible-matrices
+
+Let $I$ be a finite nonempty set, and let $T$ be an irreducible nonnegative matrix with rows and columns indexed by $I$.
+
+1. We have $r(T)>0$, and there is a vector $v\in\mathbb{R}^I$ with positive entries and $Tv=r(T)v$. Every vector $w\in\mathbb{C}^I$ with
+   $Tw=r(T)w$ is a multiple of $v$.
+1. If $w\in\mathbb{R}^I$ is a vector with nonnegative entries, $w\neq0$, and $Tw=\mu w$ for some $\mu\in\mathbb{R}$, then $\mu=r(T)$, and
+   all entries of $w$ are positive.
+1. There is a row $u$ with positive entries and $uT=r(T)u$, and it is unique up to a positive factor among the rows with positive entries
+   that are eigenvectors of $T$ from the left.
+1. The number $r(T)$ is a simple zero of the characteristic polynomial of $T$.
+:::
+
+:::{prf:proof}
+(2) Let $j\in I$ with $w_j>0$, and let $i\in I$. By {prf:ref}`thm-irreducible-matrix-powers` there is $k\geq1$ with $(T^k)_{ij}>0$. So
+$\mu^kw_i=(T^kw)_i\geq(T^k)_{ij}w_j>0$, and hence $w_i>0$. All entries of $w$ are therefore positive. By
+{prf:ref}`cor-positive-eigenvectors` we have $\mu=r(T)$, and $\mu\neq0$ because $\mu^kw_i>0$.
+
+(1) By {prf:ref}`thm-perron-frobenius-nonnegative` there is a vector $v\neq0$ with nonnegative entries and $Tv=r(T)v$. By (2) its entries
+are positive, and $r(T)\neq0$. So $r(T)>0$. Let $w\in\mathbb{C}^I$ with $Tw=r(T)w$. Since $T$ and $r(T)$ are real, the real and the
+imaginary part of $w$ satisfy the same equation. So we can assume that $w\in\mathbb{R}^I$. Let $t$ be the smallest of the numbers
+$\frac{w_i}{v_i}$ with $i\in I$. The vector $w-tv$ has nonnegative entries, one of them is $0$, and $T(w-tv)=r(T)(w-tv)$. By (2) it is $0$,
+and so $w=tv$.
+
+(3) The transposed matrix is irreducible ({prf:ref}`prop-irreducible-matrix-transpose`(1)), and it has the same eigenvalues as $T$. So (3)
+follows from (1) and (2) for the transposed matrix.
+
+(4) Let $r=r(T)$, and let $v$ and $u$ be as in (1) and (3). Let $x\in\mathbb{C}^I$ with $(T-r)^2x=0$. By (1) there is $c\in\mathbb{C}$ with
+$(T-r)x=cv$. We multiply by $u$ from the left and get $0=u(T-r)x=c\,uv$. Since $uv>0$, it follows that $c=0$, that is, $(T-r)x=0$. So the
+kernels of $(T-r)^2$ and $T-r$ are equal. By induction the kernel of $(T-r)^k$ is equal to the kernel of $T-r$ for every $k\geq1$: if
+$(T-r)^{k+1}x=0$, then $(T-r)^{k-1}x$ belongs to the kernel of $(T-r)^2$, and so $(T-r)^kx=0$. Hence the generalised eigenspace of $T$ for
+$r$ consists of the multiples of $v$, and its dimension is $1$. This is the multiplicity of $r$ as a zero of the characteristic polynomial
+({prf:ref}`prop-generalised-eigenspaces`(3)).
+:::
+
+The irreducibility cannot be omitted. For the matrix with the rows $(1,1)$ and $(0,1)$ the eigenvectors for $r(T)=1$ are the multiples of
+the first unit vector, and none of them has only positive entries. Moreover $1$ is a double zero of the characteristic polynomial.
+
 The traces of the powers of a nonnegative matrix can behave less regularly than the sums of all entries. For the matrix
 $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ they are $0$ for odd exponents. But their upper growth rate is the same.
 
@@ -503,7 +547,9 @@ $X_T$ and $X_T^+$ are subshifts ({prf:ref}`prop-markov-shifts-are-subshifts`(1))
 By {prf:ref}`thm-perron-frobenius-nonnegative` the number $r(T)$ is the largest real eigenvalue of $T$. If $T$ is nilpotent, then $r(T)=0$,
 the shifts are empty ({prf:ref}`thm-nonempty-markov-shifts`), and both sides are $-\infty$. Otherwise the shifts are not empty, their
 entropy is at least $0$, and so $r(T)\geq1$. For the matrix whose entries are all $1$ the rows have the sum $|A|$. So $r(T)=|A|$ by
-{prf:ref}`cor-positive-eigenvectors`, in accordance with {prf:ref}`thm-entropy-of-full-shifts`.
+{prf:ref}`cor-positive-eigenvectors`, in accordance with {prf:ref}`thm-entropy-of-full-shifts`. For an irreducible matrix $\log r(T)$ is
+also the largest entropy of an invariant probability measure, and the Parry measure attains it
+({prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`).
 
 A square matrix whose entries are arbitrary nonnegative integers describes a subshift of finite type as well, whose letters are the arrows
 of a digraph.
@@ -646,7 +692,8 @@ The entropy with lower limits is $h^-(D,\mathbb{T})=\log2$ as well, because $D$ 
 ({prf:ref}`thm-heine-cantor`(1)). So by the power rule ({prf:ref}`thm-entropy-of-iterates`(2)) the map $u\mapsto2^ku$ of $\mathbb{T}$ has
 the entropy $k\log2$ for every $k\geq1$. More generally, for every integer $m\neq0$ and every $d\in\mathbb{N}$ the map $u\mapsto mu$ of the
 torus $\mathbb{T}^d$ has the entropy $d\log|m|$ ({prf:ref}`ex-entropy-of-toral-endomorphisms`(2)). There the entropy is found from the
-volumes of the sets of points whose orbits stay close to each other.
+volumes of the sets of points whose orbits stay close to each other. The entropy of $D$ for the Haar measure is $\log2$ as well
+({prf:ref}`ex-entropy-of-affine-circle-maps`).
 
 % history
 
@@ -689,8 +736,14 @@ greatest real root (§ 5, pp. 515–516 of {cite}`Frobenius1909`). The paper al
 entries is the only root that has an eigenvector whose entries are nonnegative (§ 5, p. 514 of {cite}`Frobenius1909`). The entries of such
 an eigenvector are positive, and so this is a case of {prf:ref}`cor-positive-eigenvectors` as well. A paper of Frobenius of 1912 shows that
 the equations for an eigenvector that belongs to the greatest root of a matrix with nonnegative entries have a solution whose entries are
-nonnegative and not all zero (§ 1, pp. 457–458 of {cite}`Frobenius1912`). In Walters's book {prf:ref}`thm-perron-frobenius-nonnegative` is a
-part of the Perron–Frobenius theorem (Theorem 0.16, p. 16 of {cite}`Walters1982`).
+nonnegative and not all zero (§ 1, pp. 457–458 of {cite}`Frobenius1912`). The same paper defines when a matrix is decomposable, and it
+studies the matrices with nonnegative entries that are not, that is, the irreducible ones (there also the matrix $(0)$ with one row) (§ 2,
+p. 458 of {cite}`Frobenius1912`). For an irreducible matrix the greatest root is a simple root of the characteristic equation (§ 4, p. 460
+of {cite}`Frobenius1912`), it has, up to a factor, only one eigenvector on either side, whose entries can be taken positive, and no other
+root has an eigenvector whose entries are all nonnegative (§ 7, pp. 464–465 of {cite}`Frobenius1912`). This is
+{prf:ref}`thm-perron-frobenius-for-irreducible-matrices`. In Walters's book {prf:ref}`thm-perron-frobenius-nonnegative` is a part of the
+Perron–Frobenius theorem, which also says that for an irreducible matrix the greatest eigenvalue is simple and has eigenvectors with
+positive entries on both sides (Theorem 0.16, p. 16 of {cite}`Walters1982`).
 
 Marcus's survey of symbolic dynamics treats subshifts of two-sided sequences over finite alphabets. It defines their entropy by the number
 of words, and gives the entropies of the golden mean shift and of the even shift (pp. 435–436 of {cite}`Marcus2023`). It states that the
@@ -725,12 +778,12 @@ the relations of agreement in `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, th
 `TauCeti/Topology/UniformSpace/DiscreteUniformity.lean` (by Chris Birkbeck), and the definition of the topological entropy in Mathlib, in
 the directory `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone). The powers of nonnegative matrices are in the
 directory `TauCeti/LinearAlgebra/Matrix/PerronFrobenius`: their growth in `Growth.lean`, the Perron–Frobenius theorem for nonnegative
-matrices in `Nonnegative.lean`, and positive eigenvectors in `Positive.lean`. Mathlib has irreducible and primitive matrices, but not the
-Perron–Frobenius theorem. The author named in the headers of `Language.lean`, `FullShift.lean`, `FiniteType.lean`, and `Growth.lean` is
-Claude. The proof of the Perron–Frobenius theorem in Tau Ceti approximates a nonnegative matrix by positive ones. The entropy of a
-topological Markov shift is expressed there by the spectral radius over the real numbers, that is, by the real eigenvalues only; by
-{prf:ref}`thm-perron-frobenius-nonnegative` this is the same number. The golden mean shift and matrices with a letter that has no successor
-or no predecessor are examples in `TauCeti/Examples/Dynamics/Entropy`, in the files `FiniteType.lean` and `FiniteType/TwoSided.lean`. The
-numbers of covers for arbitrary monoids, the lower limits for sets that the shift does not map into themselves, the entropy of arbitrary
-sets of two-sided sequences, the infimum formula, proper subshifts, the shift maps over groups, the traces of the powers, edge shifts, the
-algebraic integers, the periodic points, and the even shift are not in these files.
+matrices in `Nonnegative.lean`, positive eigenvectors in `Positive.lean`, and irreducible matrices in `Irreducible.lean`. Mathlib has
+irreducible and primitive matrices, but not the Perron–Frobenius theorem. The author named in the headers of `Language.lean`,
+`FullShift.lean`, `FiniteType.lean`, and `Growth.lean` is Claude. The proof of the Perron–Frobenius theorem in Tau Ceti approximates a
+nonnegative matrix by positive ones. The entropy of a topological Markov shift is expressed there by the spectral radius over the real
+numbers, that is, by the real eigenvalues only; by {prf:ref}`thm-perron-frobenius-nonnegative` this is the same number. The golden mean
+shift and matrices with a letter that has no successor or no predecessor are examples in `TauCeti/Examples/Dynamics/Entropy`, in the files
+`FiniteType.lean` and `FiniteType/TwoSided.lean`. The numbers of covers for arbitrary monoids, the lower limits for sets that the shift does
+not map into themselves, the entropy of arbitrary sets of two-sided sequences, the infimum formula, proper subshifts, the shift maps over
+groups, the traces of the powers, edge shifts, the algebraic integers, the periodic points, and the even shift are not in these files.

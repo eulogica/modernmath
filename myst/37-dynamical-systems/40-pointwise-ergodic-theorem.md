@@ -319,7 +319,7 @@ $A_nf(x)\to\mathbb{E}(f\mid\mathcal{I}_T)(x)$, the theorem follows.
 :::
 
 If all the functions $g_j$ are equal to $f$, this is {prf:ref}`thm-birkhoff-ergodic-theorem`. For the convergence in $L^p$ no common bound
-is needed.
+is needed. The theorem is used in the proof of the Shannon–McMillan–Breiman theorem ([](#sec-shannon-mcmillan-breiman-theorem)).
 
 :::{prf:theorem} Maker's theorem in Lebesgue spaces
 :label: thm-maker-theorem-in-lebesgue-spaces
@@ -507,23 +507,25 @@ $R$ is invertible and the example is credited to Gerstenhaber (pp. 29–30 and 3
 
 In 1982 Katznelson and Weiss, adapting an idea of Kamae, gave a short proof for probability measures that does not use a maximal inequality,
 and noted that it identifies the limit as a conditional expectation given the invariant sets (pp. 291–293 of {cite}`KatznelsonWeiss1982`).
-Yosida and Kakutani report that Wiener derived Birkhoff's theorem from the mean ergodic theorem with his maximal inequality, for a space of
-finite measure (p. 166 of {cite}`YosidaKakutani1939`), in a paper of 1939 {cite:p}`Wiener1939` that we have not seen. The proof of this
-page, with a dense set of functions and a maximal inequality, is outlined for finite measures in the survey of del Junco (pp. 82–84 of
-{cite}`delJunco2023`). The book of Eisner, Farkas, Haase, and Nagel carries it out for scalar functions, an arbitrary measure, and positive
-operators that do not increase the norms of $L^1(\mu)$ and $L^\infty(\mu)$; the analogue of
-{prf:ref}`lem-closedness-of-convergence-almost-everywhere` is called Banach's principle there (Theorem 11.4, p. 212, and Section 11.2, pp.
-214–218 of {cite}`EisnerFarkasHaaseNagel2015`). It also deduces Borel's theorem on decimal digits, which is
-{prf:ref}`ex-pointwise-ergodic-theorem`(1) for $b=10$ (Theorem 11.15, p. 219 of {cite}`EisnerFarkasHaaseNagel2015`). The convergence at
-every point in {prf:ref}`ex-pointwise-ergodic-theorem`(2) belongs to the theorem on uniform distribution. Riesz reports that several authors
-proved this theorem about 1910, and that Weyl's proof of it uses trigonometric polynomials and holds for all Riemann integrable functions
-(pp. 222–223 of {cite}`Riesz1944Ergodique`).
+Wiener derived Birkhoff's theorem in 1939 from the mean ergodic theorem and a maximal inequality, for an invertible map that preserves a
+finite measure (Theorems II and IV, pp. 1–3, and pp. 10–16 of {cite}`Wiener1939`). He says that Birkhoff's first paper already contains the
+inequality, to which he gives a sharper form (pp. 1–2 of {cite}`Wiener1939`). The proof of this page, with a dense set of functions and a
+maximal inequality, is outlined for finite measures in the survey of del Junco (pp. 82–84 of {cite}`delJunco2023`). The book of Eisner,
+Farkas, Haase, and Nagel carries it out for scalar functions, an arbitrary measure, and positive operators that do not increase the norms of
+$L^1(\mu)$ and $L^\infty(\mu)$; the analogue of {prf:ref}`lem-closedness-of-convergence-almost-everywhere` is called Banach's principle
+there (Theorem 11.4, p. 212, and Section 11.2, pp. 214–218 of {cite}`EisnerFarkasHaaseNagel2015`). It also deduces Borel's theorem on
+decimal digits, which is {prf:ref}`ex-pointwise-ergodic-theorem`(1) for $b=10$ (Theorem 11.15, p. 219 of
+{cite}`EisnerFarkasHaaseNagel2015`). The convergence at every point in {prf:ref}`ex-pointwise-ergodic-theorem`(2) belongs to the theorem on
+uniform distribution. Riesz reports that several authors proved this theorem about 1910, and that Weyl's proof of it uses trigonometric
+polynomials and holds for all Riemann integrable functions (pp. 222–223 of {cite}`Riesz1944Ergodique`).
 
 Eisner and Farkas (p. 171 of {cite}`EisnerFarkas2025`) name a paper of Maker of 1940 {cite:p}`Maker1940` and one of Breiman of 1957
-{cite:p}`Breiman1957` as generalisations of Birkhoff's theorem to sequences of functions. We have not seen these two papers. Kułaga-Przymus
-and Lemańczyk state {prf:ref}`thm-maker-ergodic-theorem` under Maker's name for ergodic maps of a probability space and scalar functions
-with an integrable supremum, and call the ergodicity an extra assumption (Theorem 1.22 and the text before it of
-{cite}`KulagaPrzymusLemanczyk2023`). For ergodic maps, and under the same hypotheses on the functions, O'Brien credits
+{cite:p}`Breiman1957` as generalisations of Birkhoff's theorem to sequences of functions. We have not seen Maker's paper. Breiman's theorem
+says for an ergodic invertible map $T$ of a probability space that the averages $\frac1n\sum_{k=0}^{n-1}g_k\circ T^k$ converge almost
+everywhere to the integral of $g$ if $g_k\to g$ almost everywhere and $\sup_k|g_k|$ is integrable (Theorem 1, p. 810 of
+{cite}`Breiman1957`). Kułaga-Przymus and Lemańczyk state {prf:ref}`thm-maker-ergodic-theorem` under Maker's name for ergodic maps of a
+probability space and scalar functions with an integrable supremum, and call the ergodicity an extra assumption (Theorem 1.22 and the text
+before it of {cite}`KulagaPrzymusLemanczyk2023`). For ergodic maps, and under the same hypotheses on the functions, O'Brien credits
 {prf:ref}`prop-averages-of-a-sequence-of-functions` to Breiman (Theorem 1.1 of {cite}`OBrien2026`), in a preprint.
 
 % formalisation-note

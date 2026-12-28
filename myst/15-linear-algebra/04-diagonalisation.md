@@ -296,6 +296,8 @@ and $n$, which are polynomials in $f$. The endomorphism $d-d_1=n_1-n$ is semisim
 {prf:ref}`thm-semisimple-endomorphisms`(4).
 :::
 
+For an element of an arbitrary algebra over a field, compare {prf:ref}`cor-separable-and-nilpotent-parts`.
+
 :::{prf:proposition} Decomposition of a triangularisable endomorphism
 :label: prop-decomposition-triangularisable
 

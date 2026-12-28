@@ -36,6 +36,8 @@ $n\geq1$. The *minimal period* $p_f(x)$ of $x$ is the least $n\geq1$ with
 $f^n(x)=x$ if $x\in\mathrm{Per}(f)$, and $0$ otherwise.
 :::
 
+For flows of the real line see {prf:ref}`def-periods-of-a-flow`; there the minimal period of a rest point is $0$.
+
 :::{prf:proposition}
 :label: prop-fixed-points
 
@@ -249,6 +251,12 @@ $x=f^{j-i}(x)$ with $j-i\geq1$, and $x\in\mathrm{Per}(f)$. If $\mathrm{Per}(f)=X
 $f^{N!}$ is the identity by (2). If $f^{N!}=f^{N!-1}\circ f$ is the identity, then $f$
 is injective.
 :::
+
+For the question which periodic points of a differentiable map persist if the map is changed slightly, see
+{prf:ref}`thm-persistence-of-periodic-points`.
+
+For the points that are not periodic, and for the images of the iterates of $f$, see {prf:ref}`thm-images-of-iterates-on-finite-sets` and
+{prf:ref}`thm-factorial-iterates-on-finite-sets`.
 
 :::{prf:proposition}
 :label: prop-action-period

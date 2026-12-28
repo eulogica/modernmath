@@ -232,8 +232,9 @@ $\mathbb{E}_{\mu_x}(1_A\mid\mathcal{I}_T)(y)$. So $\mathbb{E}_{\mu_x}(1_A\mid\ma
 every $A\in\mathcal{C}$, and $\mu_x$ is ergodic by {prf:ref}`thm-ergodicity-and-averages`.
 :::
 
-The converse of (3) follows from (2). Hence $\mu$ is ergodic if and only if its components are equal to $\mu$ at almost every point. For the
-action of a countable semigroup or of a Polish group see {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups` and
+The converse of (3) follows from (2). Hence $\mu$ is ergodic if and only if its components are equal to $\mu$ at almost every point. The
+entropy of $\mu$ is the mean value of the entropies of its components ({prf:ref}`cor-entropy-of-ergodic-components`). For the action of a
+countable semigroup or of a Polish group see {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups` and
 {prf:ref}`thm-ergodic-decomposition-for-polish-groups`. The components were defined by means of $\mu$. They can nevertheless be chosen for
 all invariant probability measures at once, because in a suitable topology the component of almost every point is the limit of the empirical
 measures of the point.

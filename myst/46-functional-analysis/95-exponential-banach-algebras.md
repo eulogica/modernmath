@@ -131,6 +131,8 @@ $s^{-1}(\exp(sa)-1)\to a$ as $s\to0$. So the derivative is $\exp(ta)a$, and $a$ 
 $\|\exp(a)\|\,\|h\|^2e^{\|h\|}$ by (2).
 :::
 
+For the linear equation with coefficients that depend on the time see {prf:ref}`thm-linear-time-dependent-equations`.
+
 :::{prf:theorem} Continuous one-parameter groups
 :label: thm-one-parameter-groups-banach
 

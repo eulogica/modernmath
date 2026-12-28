@@ -31,7 +31,7 @@ number and the rules for it ({prf:ref}`def-translation-number` and {prf:ref}`pro
 point by an integer, and the bound $1$ for the distance between $F^n(x)-x$ and $n$ times the translation number of $F$
 ({prf:ref}`prop-translation-number-and-integers`, {prf:ref}`cor-point-moved-by-an-integer`, and {prf:ref}`prop-displacement-bound`); the
 existence of a point that a continuous map moves by its translation number, and the consequences for strict bounds and for integral values
-({prf:ref}`thm-point-moved-by-the-translation-number` and Corollaries {prf:ref}`cor-strict-bounds-for-the-displacement` and
+({prf:ref}`thm-point-moved-by-the-translation-number` and {prf:ref}`cor-strict-bounds-for-the-displacement` and
 {prf:ref}`cor-integral-translation-numbers`); the strict comparison of two maps, one of which has an irrational translation number, first
 for continuous maps and then for all monotone maps of degree one ({prf:ref}`thm-strict-comparison-of-translation-numbers` and
 {prf:ref}`prop-strict-comparison-without-continuity`); the translation numbers of the maps $x\mapsto F(x)+t$ for a continuous map $F$

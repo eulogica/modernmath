@@ -71,7 +71,8 @@
       closed connected oriented manifold has a fundamental class. The
       [simplicial volume](57-manifolds-and-cell-complexes/06-simplicial-volume) is the infimum
       of the sums of the absolute values of the coefficients of the real cycles that represent
-      this class.
+      this class. One can also ask which values it takes on the manifolds with a
+      [given fundamental group](57-manifolds-and-cell-complexes/09-fixed-group-volume-spectrum).
     - >-
       A [hyperbolic manifold](57-manifolds-and-cell-complexes/07-hyperbolic-manifolds) is a
       complete Riemannian manifold whose sectional curvature is \(-1\) everywhere.

@@ -172,6 +172,8 @@ $t$ have the same image under $\varphi_t$, whereas the time maps of a flow of $\
 {prf:ref}`prop-semigroup-orbits-continuous`(2).
 :::
 
+Every Lipschitz vector field on a Banach space generates a flow ({prf:ref}`thm-flow-of-a-lipschitz-field`).
+
 (sec-flow-invariance)=
 ## Invariant sets and orbits
 
@@ -273,7 +275,9 @@ consists of the iterates of $f$.
 :::
 
 For a group $T$ the orbits are those of {prf:ref}`def-orbits`. For an ordered topological monoid $T$ the forward orbit of $x$ is the orbit
-of $x$ for the restriction of $\varphi$ to $T_+$. Rest points are also called fixed points, stationary points, or equilibria.
+of $x$ for the restriction of $\varphi$ to $T_+$. Rest points are also called fixed points, stationary points, or equilibria. For a flow of
+$\mathbb{R}$ on a Hausdorff space the compact orbits are the rest points and the periodic orbits ({prf:ref}`def-periods-of-a-flow` and
+{prf:ref}`thm-compact-orbits-are-periodic`).
 
 :::{prf:proposition} Orbits
 :label: prop-flow-orbits
@@ -361,7 +365,8 @@ $k<n$. So the forward orbit has exactly $n$ points, and $n=N$.
 :::
 
 The points $x,f(x),\dots,f^{N-1}(x)$ in (3) are distinct, since the set that they form has $N$ elements. A point with a finite forward orbit
-is also called *preperiodic*, or eventually periodic.
+is also called *preperiodic*, or eventually periodic. The preperiod and the eventual period of such a point are in
+{prf:ref}`def-preperiodic-point`, and {prf:ref}`thm-shape-of-a-finite-orbit` describes its orbit.
 
 (sec-flow-semiconjugacies)=
 ## Semiconjugacies
