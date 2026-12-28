@@ -131,12 +131,13 @@ Halmos and von Neumann showed in 1942 that an ergodic transformation with discre
 equally likely points are conjugate, as Gardella and Lupini recall (Section 1.1 of {cite}`GardellaLupini2026`). Kolmogorov
 {cite:p}`Kolmogorov1958` and Sinai answered no at the end of the 1950s by means of a new invariant, the entropy. Ornstein proved in 1970
 that Bernoulli shifts of $\mathbb{Z}$ with the same entropy are isomorphic {cite:p}`Ornstein1970`, and extended the theorem with Weiss to a
-large class of amenable groups {cite:p}`OrnsteinWeiss1987`. Bowen {cite:p}`Bowen2010` and then Kerr and Li {cite:p}`KerrLi2011` defined an
-entropy for actions of sofic groups and showed that conjugate Bernoulli shifts have the same entropy. The converse, that Bernoulli shifts
-over bases of equal entropy are isomorphic for every countably infinite group, was completed by Seward {cite:p}`Seward2022`. The remark that
-Ornstein's theorem makes isomorphism of Bernoulli shifts with finitely many letters smooth is in Gao's book (Section 15.1 of
-{cite}`Gao2009`). Hjorth and Kechris compared the theorem of Halmos and von Neumann with their classification of Riemann surfaces (Section 1
-of {cite}`HjorthKechris2000`).
+large class of amenable groups {cite:p}`OrnsteinWeiss1987`. Walters's book states the theorem of 1970 for all bases that are Lebesgue
+spaces, with finite or infinite entropy (Theorem 4.28, p. 105 of {cite}`Walters1982`). Bowen {cite:p}`Bowen2010` and then Kerr and Li
+{cite:p}`KerrLi2011` defined an entropy for actions of sofic groups and showed that conjugate Bernoulli shifts have the same entropy. The
+converse, that Bernoulli shifts over bases of equal entropy are isomorphic for every countably infinite group, was completed by Seward
+{cite:p}`Seward2022`. The remark that Ornstein's theorem makes isomorphism of Bernoulli shifts with finitely many letters smooth is in Gao's
+book (Section 15.1 of {cite}`Gao2009`). Hjorth and Kechris compared the theorem of Halmos and von Neumann with their classification of
+Riemann surfaces (Section 1 of {cite}`HjorthKechris2000`).
 
 In lectures of 1956 Halmos asked when two measure-preserving transformations are conjugate
 {cite:p}`Halmos1956`. Kechris made the question precise in the book on the space of actions of a
