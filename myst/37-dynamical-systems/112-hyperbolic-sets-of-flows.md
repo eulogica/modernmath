@@ -954,7 +954,10 @@ definitions, closed invariant subsets, the bounds for the generator, and the poi
 characterisation by the growth of tangent vectors and the uniqueness, `TimeChange.lean` the reversed flow and the changes of the unit of
 time, `Conjugacy.lean` the images under conjugacies, and `Closed.lean` the stable and the unstable bundle and their closedness. The
 independence of the metric is in the file `MetricChange.lean` of the folder `TauCeti/Dynamics/HyperbolicSet`. The generator of a flow on a
-manifold and its rules are in `TauCeti/Dynamics/Flow/Generator.lean`, and the regularity of a conjugate flow is in
-`TauCeti/Dynamics/Flow/Diffeomorph.lean`. None of the files named here contains finite unions of hyperbolic sets of a flow, the criterion
-for closed orbits, the bounds for the projections, the weak bundles, the continuity of the splitting, the dimensions of the subspaces for a
-flow, or time changes by a function that is not constant.
+manifold and its rules are in `TauCeti/Dynamics/Flow/Generator.lean`, and the time maps as diffeomorphisms and the regularity of a conjugate
+flow are in `TauCeti/Dynamics/Flow/Diffeomorph.lean`. The characteristic polynomial of the derivative along a closed orbit is treated in
+`TauCeti/Geometry/Manifold/Flow/Monodromy.lean`, for the flows of vector fields of class $C^1$ and without hyperbolic sets. The file
+`TauCeti/Geometry/Manifold/IntegralCurve/Reparam.lean` has the change of time along a single trajectory by a positive function. The lower
+bounds for the derivatives as a statement of their own, finite unions of hyperbolic sets of a flow, the criterion for a closed orbit to be a
+hyperbolic set, the bounds for the projections, the weak bundles, the continuity of the splitting, the dimensions of the subspaces for a
+flow, and the hyperbolic sets of a time change by a function that is not constant were not found in Tau Ceti.

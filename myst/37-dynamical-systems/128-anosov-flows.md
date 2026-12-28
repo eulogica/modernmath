@@ -455,5 +455,9 @@ $\varphi_1$ (Example 5.5.4, p. 285 of {cite}`FisherHasselblatt2018`).
 The definition of Anosov flows and the results of {prf:ref}`prop-operations-on-anosov-flows` are formalised in Tau Ceti (by the Tau Ceti
 contributors), in the files `Basic.lean`, `Conjugacy.lean`, and `TimeChange.lean` of the folder `TauCeti/Dynamics/HyperbolicSet/Flow` and in
 `TauCeti/Dynamics/HyperbolicSet/MetricChange.lean`. The file `TimeChange.lean` also contains the theorem that a time map of an Anosov flow
-on a nonempty manifold is not an Anosov diffeomorphism. A statement that the stable and the unstable subspaces of an Anosov flow are not
-$0$, suspensions of diffeomorphisms, and time changes by functions that are not constant were not found in these files.
+on a nonempty manifold is not an Anosov diffeomorphism. The mapping torus of a diffeomorphism and its suspension are in the folder
+`TauCeti/Geometry/Manifold`, for diffeomorphisms of class $C^n$ of locally compact Hausdorff manifolds. The file
+`Instances/MappingTorus.lean` has the manifold and the flow, `VectorField/MappingTorus.lean` has the generator, and
+`VectorField/MappingTorus/Linearization.lean` has the derivatives of the time maps. That the stable and the unstable subspaces of an Anosov
+flow are not $0$, the invariant sets and the hyperbolic sets of a suspension, and time changes of Anosov flows by functions that are not
+constant were not found in Tau Ceti.
