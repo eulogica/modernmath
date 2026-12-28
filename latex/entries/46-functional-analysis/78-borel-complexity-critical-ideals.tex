@@ -22,7 +22,8 @@ The same methods give compatible $\boldsymbol{\Sigma}^0_2$ ideals for non-tall c
 reduce the question whether one Borel class contains a compatible ideal for every ideal Schauder
 basis to the continuity of the coordinates
 (Corollary~\ref{cor:question-11-5}), and they describe the restrictions of critical ideals to
-positive sets (Proposition~\ref{prop:hereditary-gap}), the critical ideals that are Polish
+positive sets (Proposition~\ref{prop:hereditary-gap} and
+Corollary~\ref{cor:local-p-below-sigma-four}), the critical ideals that are Polish
 subgroups, and the coefficient subgroups of bases (Proposition~\ref{prop:coefficient-spectrum}).
 
 On this page $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
@@ -65,7 +66,9 @@ This page contains:
   $\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, or
   $\boldsymbol{\Sigma}^0_4$-complete, the exclusion of the class $D(\boldsymbol{\Pi}^0_2)$, and
   critical ideals contained in no proper $\boldsymbol{\Sigma}^0_2$ ideal;
-\item Section~\ref{sec:bcc-positive-restrictions}: restrictions of critical ideals to positive sets;
+\item Section~\ref{sec:bcc-positive-restrictions}: restrictions of critical ideals to positive sets,
+  and positive sets on which the restriction of a $\boldsymbol{\Pi}^0_3$ critical ideal is an analytic
+  P-ideal;
 \item Section~\ref{sec:bcc-polish-subgroups}: critical ideals that are Polish subgroups, and the
   complexity classes of coefficient subgroups.
 \end{itemize}
@@ -1032,7 +1035,9 @@ $\boldsymbol{\Sigma}^0_4$-complete.
 \subsection{Positive restrictions}\label{sec:bcc-positive-restrictions}
 
 The finite-cell dichotomy passes to the restriction of a critical ideal to a positive set, which is
-the error ideal of the partial sums taken along that set.
+the error ideal of the partial sums taken along that set. For a $\boldsymbol{\Pi}^0_3$ critical
+ideal, a restriction that is not $\boldsymbol{\Sigma}^0_2$ has a further restriction to a positive
+set that is an analytic P-ideal.
 
 \begin{proposition}[Restrictions to positive sets]\label{prop:hereditary-gap}
 \uses{def:ideal-schauder-basis, def:ideal-countable-set, def:p-plus-ideal, def:finite-cell-scheme, def:borel-hierarchy}
@@ -1073,6 +1078,52 @@ continuous map $\Psi$ with $\Psi^{-1}(\mathcal{C}\upharpoonright H)=\mathrm{Fin}
 $\mathrm{Fin}^{\omega}$ is $\boldsymbol{\Pi}^0_3$-complete (Definition~\ref{def:fin-ideals}) and so not
 $\boldsymbol{\Sigma}^0_3$ (Theorem~\ref{thm:wadge-complete}), $\mathcal{C}\upharpoonright H$ is not
 $\boldsymbol{\Sigma}^0_3$ (Proposition~\ref{prop:hierarchy-closure}).
+\end{proof}
+
+\begin{corollary}[Restrictions that are analytic P-ideals]\label{cor:local-p-below-sigma-four}
+\uses{def:ideal-schauder-basis, def:ideal-countable-set, def:complete-set, def:borel-hierarchy, def:analytic}
+\source{\cite[Corollary~8.4]{LupiniCriticalIdeals2026}}
+Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$, with
+critical ideal $\mathcal{C}$, and suppose that $\mathcal{C}$ is not $\boldsymbol{\Sigma}^0_4$-hard;
+equivalently, $\mathcal{C}$ is $\boldsymbol{\Pi}^0_3$. If $H\subseteq\mathbb{N}$, $H\notin\mathcal{C}$,
+and $\mathcal{C}\upharpoonright H$ is not $\boldsymbol{\Sigma}^0_2$, then there is $K\subseteq H$
+with $K\notin\mathcal{C}$ such that $\mathcal{C}\upharpoonright K$ is an analytic P-ideal on $K$; in
+particular $\mathcal{C}\upharpoonright K$ is $\boldsymbol{\Pi}^0_3$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:critical-complexity-trichotomy, thm:wadge-complete, prop:hierarchy-inclusions, prop:hereditary-gap, lem:nested-projections, lem:singular-vectors, thm:bidual-width-sigma-four, cor:critical-p-ideal-width, lem:critical-ideal-analytic, lem:continuous-coordinates, prop:analytic-closure, cor:analytic-p-ideal-complexity}
+\source{\cite[proof of Corollary~8.4]{LupiniCriticalIdeals2026}}
+The ideal $\mathcal{C}$ is Borel, and by Theorem~\ref{thm:critical-complexity-trichotomy} it is
+$\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, or
+$\boldsymbol{\Sigma}^0_4$-complete. In the last case it is $\boldsymbol{\Sigma}^0_4$-hard and not
+$\boldsymbol{\Pi}^0_3$, since a $\boldsymbol{\Sigma}^0_4$-complete set is not
+$\boldsymbol{\Pi}^0_4$ (Theorem~\ref{thm:wadge-complete}) and
+$\boldsymbol{\Pi}^0_3\subseteq\boldsymbol{\Pi}^0_4$ (Proposition~\ref{prop:hierarchy-inclusions}). In
+the first two cases it is $\boldsymbol{\Pi}^0_3$, hence $\boldsymbol{\Pi}^0_4$, and so not
+$\boldsymbol{\Sigma}^0_4$-hard (Theorem~\ref{thm:wadge-complete}). This proves the equivalence.
+
+Let $H$ be as in the statement, and let $\theta$, $\Theta$, $P_j=S_{h_j}$, and $T_j=R_{h_j}$ be as in
+the proof of Proposition~\ref{prop:hereditary-gap}; so $(P_j)$ is a nested sequence of finite-rank
+projections that is eventually the identity on a dense subspace
+(Lemma~\ref{lem:nested-projections}(3)), with error ideal
+$\mathcal{E}(T)=\Theta^{-1}(\mathcal{C}\upharpoonright H)$. As $\Theta$ is a homeomorphism,
+$\mathcal{E}(T)$ is not $\boldsymbol{\Sigma}^0_2$, and Lemma~\ref{lem:singular-vectors} gives an
+$\mathcal{E}(T)$-singular vector $w\in X^{**}$. The bidual error sets of $(P_j)$ are
+$\{j:\|T_j^{**}w\|\geq\lambda\}=\theta^{-1}(D^{**}(w,\lambda)\cap H)$; so
+$D^{**}(w,\lambda)\cap H\notin\mathcal{C}$ for every $\lambda>0$.
+
+As $\mathcal{C}$ is not $\boldsymbol{\Sigma}^0_4$-hard, the hypothesis of
+Theorem~\ref{thm:bidual-width-sigma-four} fails for $w$: there are $\lambda>0$ and $m\geq1$ such that
+every $A\in\mathcal{C}$ with $A\subseteq D^{**}(w,\lambda)$ belongs to
+$\mathcal{G}_m(\widehat{a})$. Let $K=H\cap D^{**}(w,\lambda)$. Then $K\notin\mathcal{C}$ and
+$\mathcal{C}\cap\mathcal{P}(K)\subseteq\mathcal{G}_m(\widehat{a})$, so $\mathcal{C}\upharpoonright K$
+is a P-ideal on $K$ (Corollary~\ref{cor:critical-p-ideal-width}). As $X$ is separable
+(Lemma~\ref{lem:continuous-coordinates}(2)), $\mathcal{C}$ is analytic
+(Lemma~\ref{lem:critical-ideal-analytic}), and so is its preimage $\mathcal{C}\upharpoonright K$
+under the inclusion of $\mathcal{P}(K)$ in $\mathcal{P}(\mathbb{N})$
+(Proposition~\ref{prop:analytic-closure}). It is $\boldsymbol{\Pi}^0_3$ by
+Corollary~\ref{cor:analytic-p-ideal-complexity}.
 \end{proof}
 
 \subsection{Polish critical ideals and coefficient subgroups}\label{sec:bcc-polish-subgroups}
