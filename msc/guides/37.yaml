@@ -247,8 +247,11 @@
       [preperiodic](37-dynamical-systems/95-preperiodic-points) if its forward orbit is
       finite, and so leads into a cycle. The iterates of
       [Newton's map](37-dynamical-systems/96-newton-map) of a real or complex polynomial
-      converge to a simple root from every starting point near it. For an integer matrix
-      without roots of unity among its eigenvalues, the determinants of the powers count the
+      converge to a simple root from every starting point near it. If 1 is not an eigenvalue
+      of the derivative of the iterate, a periodic point of a continuously differentiable map
+      [persists](37-dynamical-systems/98-persistence-of-periodic-points) under changes of the
+      map that are small together with their first derivatives. For an integer matrix without
+      roots of unity among its eigenvalues, the determinants of the powers count the
       [periodic points of the toral endomorphism](37-dynamical-systems/64-periodic-points-of-toral-automorphisms);
       those of an automorphism are the points with rational coordinates.
     - >-
@@ -318,14 +321,27 @@
       methods, and Kleinian groups as dynamical systems.
 37Gxx:
   title: Local and nonlocal bifurcation theory for dynamical systems
-  topics: MSC2020 subjects
+  topics: period doubling and the fixed-point index
   description: >-
-    Local and nonlocal bifurcation theory for dynamical systems: the sub-area 37Gxx of MSC2020
-    and its subjects.
+    Bifurcation theory in ModernMath: period doubling at the eigenvalue -1, and the signs and
+    fixed-point indices of the orbits that take part in it.
   about:
     - >-
-      This sub-area is for bifurcation theory for dynamical systems: normal forms,
-      bifurcations of singular points, limit cycles, and attractors, and symmetries.
+      Bifurcation theory studies how the orbits of a dynamical system change when a parameter
+      varies. A nondegenerate fixed point or periodic point of a continuously differentiable
+      map [persists](37-dynamical-systems/98-persistence-of-periodic-points) under changes of
+      the map that are small together with their first derivatives.
+    - >-
+      At a [period doubling](37-dynamical-systems/99-period-doubling) a fixed point keeps
+      existing, and an orbit of period two branches off from it. For a family of real
+      functions of class C³ this happens when the derivative at the fixed point passes through
+      -1 with nonzero speed and a certain combination of the second and third derivatives is
+      not 0. In several dimensions the fixed-point index gives a relation between the signs of
+      the determinants det(1 - Q), if none of them is 0, where Q is the derivative of the
+      second iterate at the fixed point, before and after, and at the new orbit.
+    - >-
+      This sub-area is also for normal forms, bifurcations of singular points, limit cycles,
+      and attractors, and symmetries.
 37Hxx:
   title: Random dynamical systems
   topics: MSC2020 subjects

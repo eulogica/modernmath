@@ -34,7 +34,8 @@ keep it.
   flows and semiflows on topological spaces, flows of vector fields, time-dependent
   fields and return maps, the variational equation, Liouville's formula and volume,
   commuting flows, log-Lipschitz fields, fixed, periodic, and preperiodic points of
-  maps, Newton's map of a polynomial, and the periodic points of toral automorphisms.
+  maps, Newton's map of a polynomial, the persistence of nondegenerate fixed points and
+  periodic points, and the periodic points of toral automorphisms.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets of diffeomorphisms, hyperbolic periodic orbits, Anosov diffeomorphisms
   and toral automorphisms, the continuity of the hyperbolic splitting, and adapted
@@ -46,8 +47,7 @@ keep it.
   iteration of polynomials and rational maps, Fatou and Julia sets, the Mandelbrot set,
   renormalization, quasiconformal methods, and Kleinian groups as dynamical systems.
 * [37Gxx Local and nonlocal bifurcation theory for dynamical systems](https://modernmath.com/msc/37Gxx/):
-  normal forms, bifurcations of singular points, limit cycles, and attractors, and
-  symmetries.
+  period doubling and the fixed-point index.
 * [37Hxx Random dynamical systems](https://modernmath.com/msc/37Hxx/): generation,
   random iteration, Lyapunov exponents, bifurcation, and stability.
 * [37Jxx Dynamical aspects of finite-dimensional Hamiltonian and Lagrangian systems](https://modernmath.com/msc/37Jxx/):

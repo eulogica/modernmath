@@ -597,6 +597,8 @@ stem	primary	secondary	note
 37-dynamical-systems/95-preperiodic-points	37C25	37C30 20M20	zeta functions and numbers of periodic orbits (37C30); idempotent powers in the semigroup of all maps of a finite set, compare the index and the period of an element of a semigroup (20M20)
 37-dynamical-systems/96-newton-map	37C25	13B25 65H04 13J15	values and roots of polynomials over commutative rings (13B25); Newton's method for roots of polynomials (65H04); lifting of roots along nilpotent ideals (13J15)
 37-dynamical-systems/97-homogeneous-lifts-of-rational-maps	37P05	13P15 11S82 37F10	resultants of binary forms (13P15); valuation rings, growth for absolute values, and good reduction (11S82); iteration of rational maps (37F10)
+37-dynamical-systems/98-persistence-of-periodic-points	37C25	37C20 58C30 26B10	openness of the condition that all periodic points of bounded period are nondegenerate, and generic hyperbolicity by local perturbations (37C20); fixed points of maps of Banach spaces (58C30); implicit function theorem, continuation of zeros (26B10)
+37-dynamical-systems/99-period-doubling	37G15	37C25 55M20	numbers of periodic points of nearby maps (37C25); the fixed-point index, defined by homology (55M20)
 37-dynamical-systems/110-hyperbolic-sets	37D05	37D20	Anosov diffeomorphisms (37D20)
 37-dynamical-systems/111-hyperbolic-splitting	37D05	37D20	Anosov diffeomorphisms (37D20)
 37-dynamical-systems/100-time-dependent-vector-fields	37C60	34A12 34C25	initial value problems and continuous dependence (34A12); periodic solutions (34C25)

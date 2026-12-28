@@ -5064,6 +5064,21 @@ lem:signs-of-determinants:
       If tr A > 2, then a = 1 and b = 0, and det(1 − Aⁿ) is negative for every n ≠ 0. If tr A < −2, then a
       = 0 and b = 1, and det(1 − Aⁿ) is negative for the even n ≠ 0 and positive for the odd n.
     checked: 2026-12-28
+  - decl: [Matrix.sign_det_one_sub_pow, Matrix.sign_det_one_sub]
+    source: tauceti
+    match: same
+    note: >-
+      If det(1 − Aⁿ) ≠ 0, then its sign is (−1)ᵃ · (−1)^((n + 1)b), which is the number εδⁿ of the lemma. If the
+      determinant is 0, the equation of the lemma says 0 = 0. The numbers a and b are the cardinalities of the multisets
+      of the real roots of the characteristic polynomial that are greater than 1 and less than −1. The second
+      declaration is the case n = 1.
+    checked: 2026-12-28
+  - decl: [LinearMap.sign_det_one_sub_pow, LinearMap.sign_det_one_sub]
+    source: tauceti
+    match: related
+    note: >-
+      The same for the endomorphisms of a real vector space of finite dimension.
+    checked: 2026-12-28
 
 prop:signed-zeta-function:
   - decl: [LinearMap.sum_neg_one_pow_mul_trace_exteriorPower_map,
@@ -9915,4 +9930,334 @@ thm:perron-frobenius-for-irreducible-matrices:
       by Mathlib's Matrix.IsIrreducible.transpose. Item (4) is the ninth declaration: the eigenvalue of a
       positive eigenvector has the multiplicity 1 as a root of Mathlib's Matrix.charpoly. Irreducible is
       Mathlib's Matrix.IsIrreducible.
+    checked: 2026-12-28
+
+# The persistence of periodic points, period doubling, and the fixed-point index (pages 98 and 99, 28 December 2026).
+
+# Persistence of periodic points, and period doubling (pages 98 and 99, 28 December 2026).
+
+# 98-persistence-of-periodic-points
+
+def:nondegenerate-fixed-point:
+  - decl: [TauCeti.IsNondegenerateFixedPt, TauCeti.fixedPointSign]
+    source: tauceti
+    match: definition
+    note: >-
+      For a map of a manifold, x is a fixed point at which f is differentiable, and the derivative at x fixes no nonzero tangent vector. In a normed
+      space this says that 1 − Df(x) is injective, which is weaker than invertible in infinite dimensions. Item (2) is the same notion for f^[k]. The
+      second declaration is the sign in (3). It is defined at every point x: it is 1 if det(1 − Df(x)) > 0, and −1 otherwise.
+    checked: 2026-12-28
+  - decl: [HasFDerivAt.isNondegenerateFixedPt_iff_injective_id_sub, HasFDerivAt.isNondegenerateFixedPt_iff_isInvertible_id_sub,
+      TauCeti.isNondegenerateFixedPt_iff_det_id_sub_ne_zero, TauCeti.IsNondegenerateFixedPt.fixedPointSign_eq_sign]
+    source: tauceti
+    match: related
+    note: >-
+      A fixed point x of a map of a normed space that is differentiable at x is nondegenerate in this sense if and only if 1 − Df(x) is injective, in
+      finite dimensions if and only if this operator is invertible, and if and only if det(1 − Df(x)) ≠ 0. By the last declaration the sign is then
+      the sign of this determinant.
+    checked: 2026-12-28
+
+prop:nondegenerate-fixed-points-are-isolated:
+  - decl: HasFDerivAt.eventually_ne
+    match: partial
+    note: >-
+      The last claim of (1) in normed spaces of any dimension, for the map h(y) = y − f(y): its derivative 1 − Df(x) is invertible, and so h(y) ≠ 0
+      for all y ≠ x near x. The inequality in (1) is not there.
+    checked: 2026-12-28
+  - decl: IsCompact.finite_inter_preimage_of_hasFDerivAt
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) in normed spaces of any dimension, for the map h(y) = y − f(y), whose zeros are the fixed points of f. The declaration is about the
+      points of a set at which h has a given value.
+    checked: 2026-12-28
+  - decl: [TauCeti.IsNondegenerateFixedPt.exists_pos_forall_mem_closedBall_isFixedPt_eq, IsCompact.finite_of_isNondegenerateFixedPt]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1), and (2), for maps of manifolds that are modelled on a normed space of finite dimension over a complete field. For (1) the
+      manifold is also a metric space.
+    checked: 2026-12-28
+
+prop:nondegenerate-periodic-orbits:
+  - decl: HasFDerivAt.iterate
+    match: partial
+    note: >-
+      Item (1), for the map f^[k] and its m-th iterate: if a map has the derivative D at a fixed point, then its m-th iterate has the derivative Dᵐ
+      there. It holds over every nontrivially normed field.
+    checked: 2026-12-28
+  - decl: [TauCeti.fixedPointDerivative_iterate_mul, TauCeti.det_id_sub_fixedPointDerivative_apply_iterate,
+      TauCeti.isNondegenerateFixedPt_iterate_apply_iterate_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1), and the other two are (2) in finite dimensions, all for maps of manifolds. The derivative at a fixed point is written
+      fixedPointDerivative. Item (3) is not stated.
+    checked: 2026-12-28
+  - decl: spectrum.unit_mem_mul_comm
+    match: related
+    note: >-
+      For elements a and b of an algebra and r = 1 this says that 1 − ab is invertible if and only if 1 − ba is. In a Banach space the first claim of
+      (2) follows from this for a = D(f^[k − 1])(f(x)) and b = Df(x), by the chain rule.
+    checked: 2026-12-28
+
+prop:signs-of-fixed-points-of-iterates:
+  - decl: TauCeti.fixedPointSign_iterate
+    source: tauceti
+    match: general
+    note: >-
+      For maps of manifolds that are modelled on a real normed space of finite dimension. The numbers a and b are the cardinalities of the multisets of
+      the real roots of the characteristic polynomial that are greater than 1 and less than −1. The sign for the exponent k is given as
+      (−1)ᵃ · (−1)^((k + 1)b), which contains both cases.
+    checked: 2026-12-28
+
+lem:fixed-points-near-a-point:
+  - decl: ApproximatesLinearOn.exists_eq_zero_of_two_mul_norm_le
+    source: tauceti
+    match: related
+    note: >-
+      For the zeros of a map h that differs from an invertible operator on the ball by a Lipschitz map with the constant c. Let C be a bound for the
+      norm of the inverse with 2Cc ≤ 1. If 2C‖h(x)‖ ≤ r for the centre x, then h has exactly one zero in the ball, and its distance from x is at most
+      2C‖h(x)‖. For h(y) = y − g(y) the zeros are the fixed points of g. The lemma has the weaker condition cm < 1, and it says that the fixed point
+      is nondegenerate.
+    checked: 2026-12-28
+
+thm:persistence-of-a-fixed-point:
+  - decl: [Function.IsFixedPt.exists_isFixedPt_perturbation, TauCeti.IsNondegenerateFixedPt.exists_isNondegenerateFixedPt_perturbation]
+    source: tauceti
+    match: general
+    note: >-
+      The first is (1), and the second is (2). The filter 𝓝[>] 0 stands for the sufficiently small radii r > 0. It is assumed that fderiv ℝ f is
+      continuous at x, and not that f is differentiable near x. At points where f is not differentiable, fderiv is 0. So this assumption is weaker
+      than the one of the theorem only if Df(x) = 0.
+    checked: 2026-12-28
+
+thm:continuation-of-fixed-points:
+  - decl: TauCeti.IsNondegenerateFixedPt.exists_contMDiffAt_fixedPt_continuation
+    source: tauceti
+    match: partial
+    note: >-
+      For a family of maps of a manifold modelled on a space of finite dimension, real or complex, with parameters in a manifold modelled on a Banach
+      space. The family is of class Cⁿ at the point (p₀, x₀), and the fixed point is a function of class Cⁿ of the parameter at p₀. For p near p₀ it
+      is nondegenerate, and it is the only fixed point near x₀. The case in which E has infinite dimension and the formula for the derivative are not
+      there.
+    checked: 2026-12-28
+
+def:maps-close-with-derivatives:
+  - decl: TauCeti.IsNearId
+    source: tauceti
+    match: related
+    note: >-
+      The case in which A = E and f is the identity. For other maps the inequalities are written out in the statements.
+    checked: 2026-12-28
+
+prop:nondegenerate-fixed-points-in-a-compact-set:
+  - decl: [IsCompact.exists_pos_forall_isInvertible_id_sub_fderiv, IsCompact.exists_pos_forall_isNondegenerateFixedPt]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the proposition in Banach spaces, with the invertibility of 1 − Df(x) written out. It is assumed that f and fderiv ℝ f are
+      continuous on K, and not that f or g is differentiable at the points of K; fderiv is 0 where a map is not differentiable. The second is the case
+      of finite dimension.
+    checked: 2026-12-28
+
+thm:fixed-points-in-a-compact-set:
+  - decl: [IsCompact.exists_pos_forall_exists_bijOn_fixedPoints_inter, IsCompact.exists_pos_forall_ncard_fixedPoints_inter_eq,
+      IsCompact.exists_pos_forall_finsum_sign_det_eq, IsCompact.finite_of_isNondegenerateFixedPt]
+    source: tauceti
+    match: general
+    note: >-
+      The bijection with its properties, the equality of the numbers, and the equality of the sums of the signs. The last declaration says that the
+      fixed points in K are finite in number, because they form a compact set. It is assumed that f is continuous on K, and not that it is
+      differentiable at the points of K that are not fixed.
+    checked: 2026-12-28
+
+lem:iterates-of-close-maps:
+  - decl: IsCompact.exists_pos_forall_differentiableAt_iterate_and_norm_sub_le
+    source: tauceti
+    match: general
+    note: >-
+      For a normed space over any nontrivially normed field, which need not be complete. The neighbourhood U may contain points at which f is not
+      differentiable. This is not more general, because U can be replaced by a smaller neighbourhood.
+    checked: 2026-12-28
+
+thm:nondegeneracy-of-periodic-points-is-preserved:
+  - decl: [IsCompact.exists_pos_forall_isNondegenerateFixedPt_iterate, IsCompact.eventually_forall_isNondegenerateFixedPt_iterate_of_exists_isFixedPt]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2). In (1) the neighbourhood U may contain points at which f is not differentiable. This is not more general, because U can be
+      replaced by a smaller neighbourhood. In (2) the declaration speaks of all sufficiently small δ > 0.
+    checked: 2026-12-28
+  - decl: IsCompact.exists_pos_forall_mem_Icc_isNondegenerateFixedPt_iterate
+    source: tauceti
+    match: related
+    note: >-
+      Item (1) for all periods from 1 to N with one number δ.
+    checked: 2026-12-28
+
+thm:persistence-of-periodic-points:
+  - decl: [IsCompact.exists_pos_forall_exists_bijOn_fixedPoints_iterate_inter, IsCompact.exists_pos_forall_ncard_fixedPoints_iterate_inter_eq,
+      IsCompact.exists_pos_forall_finsum_sign_det_iterate_eq, IsCompact.finite_of_isNondegenerateFixedPt]
+    source: tauceti
+    match: same
+    note: >-
+      The bijection with its properties, the equality of the numbers, and the equality of the sums of the signs. The points of period k are the fixed
+      points of f^[k]. By the last declaration, applied to f^[k], those in K are finite in number. The neighbourhood U may contain points at which f
+      is not differentiable. This is not more general, because U can be replaced by a smaller neighbourhood.
+    checked: 2026-12-28
+  - decl: [IsCompact.exists_pos_forall_mem_Icc_ncard_fixedPoints_iterate_inter_eq, IsCompact.exists_pos_forall_mem_Icc_finsum_sign_det_iterate_eq]
+    source: tauceti
+    match: related
+    note: >-
+      The last two claims for all periods from 1 to N with one number δ.
+    checked: 2026-12-28
+
+cor:no-new-periodic-points:
+  - decl: [IsCompact.eventually_forall_fixedPoints_iterate_inter_eq, IsCompact.eventually_forall_not_isFixedPt_iterate]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the corollary, for all sufficiently small δ > 0, and the second is its last claim. The second is proved in every real normed space,
+      also of infinite dimension.
+    checked: 2026-12-28
+
+lem:perturbation-near-one-point-of-an-orbit:
+  - decl: [Function.iterate_comp_apply_eq_iterate_apply, Function.iterate_comp_eventuallyEq_iterate_comp, HasFDerivAt.iterate_comp_of_eventuallyEq_id,
+      Continuous.eventually_forall_mul_le_dist_iterate]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) to (4) in order. The first is (1) as it stands. In (2) and (3) the map φ is supposed to be continuous also at the point with j = k −
+      1, and in (4) it is supposed to be continuous everywhere. The lemma does not need this. Item (3) is there over every nontrivially normed field.
+    checked: 2026-12-28
+  - decl: [Function.iterate_comp_eventuallyEq_of_eventuallyEq_id, TauCeti.exists_pos_closedBall_subset_and_iterate_notMem]
+    source: tauceti
+    match: related
+    note: >-
+      The case ψ(p) = p of (2), and the consequence of (4) that no point of a small closed ball about p returns to the ball before the time k.
+    checked: 2026-12-28
+
+thm:removing-eigenvalues-of-absolute-value-one:
+  - decl: [TauCeti.exists_cutoff_forall_exists_norm_lt_isPeriodicPt_comp_localLinearPerturbation, TauCeti.localLinearPerturbation]
+    source: tauceti
+    match: partial
+    note: >-
+      The perturbation is x ↦ x + χ(x)B(x − p) with a linear map B of arbitrarily small norm and a function χ that does not depend on the bound for
+      this norm. The point p keeps the period k, the derivative of the k-th iterate at p is L(1 + B), and det(1 − (L(1 + B))ᵐ) ≠ 0 for all m in a
+      given set of positive integers, for example for all m ≥ 1. The map φ is supposed to be continuous also at the point with j = k − 1. It is not
+      said that B can be a multiple of 1, and the eigenvalues of absolute value 1 that are not roots of unity are not treated.
+    checked: 2026-12-28
+  - decl: IsCompact.exists_pos_forall_norm_comp_sub_le
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), for a map φ that is of class C¹ near the points of a compact set S: for every ε > 0 there is δ > 0 such that φ ∘ ψ is ε-close to φ,
+      together with its derivative, for all maps ψ that are the identity outside S and δ-close to the identity on S. With the support of χ for S this
+      can be applied to ψₜ, because ψₜ(x) − x = tχ(x)(x − p).
+    checked: 2026-12-28
+
+cor:making-a-periodic-orbit-nondegenerate:
+  - decl: [TauCeti.exists_cutoff_forall_exists_norm_lt_isPeriodicPt_comp_localLinearPerturbation, TauCeti.localLinearPerturbation]
+    source: tauceti
+    match: same
+    note: >-
+      The linear map A is called B there. The inequality for the determinants is claimed for all m in a given set of positive integers, which may
+      consist of all of them. The last sentence of the corollary is this inequality in other words.
+    checked: 2026-12-28
+
+# 99-period-doubling
+
+def:period-doubling:
+  - decl: ContinuousMap.Homotopy.IsPeriodDoubling
+    source: tauceti
+    match: definition
+    note: >-
+      The family is a homotopy H from φ₀ to φ₁, that is, a continuous map on [0, 1] × X, for an arbitrary topological space X. The six fields are the
+      conditions (1) to (3).
+    checked: 2026-12-28
+
+def:fixed-point-index:
+  - decl: ContinuousMap.fixedPointIndex
+    source: tauceti
+    match: definition
+    note: >-
+      The index is the local degree at 0 of the map z ↦ z − f(z), computed with a chosen orientation of E in homology. It is defined for all
+      continuous maps from an open set to E, with the value 0 if the set of the fixed points is not compact. The space E belongs to the lowest
+      universe; every real normed space of finite dimension is isometric to one in this universe.
+    checked: 2026-12-28
+  - decl: [ContinuousMap.fixedPointIndex_eq_localDegree, TauCeti.HomologicalOrientation.localHomologyMap_fundamentalClassOn_preimage_singleton,
+      ContinuousMap.fixedPointIndex_of_subsingleton]
+    source: tauceti
+    match: related
+    note: >-
+      The first says that every orientation of E gives the same index. The second is the equation in homology by which the local degree is
+      characterised. By the third, the index is 1 in dimension 0 if U is not empty.
+    checked: 2026-12-28
+
+thm:properties-of-the-fixed-point-index:
+  - decl: [ContinuousMap.retractFixedPointIndex_eq_sum, ContinuousMap.isCompact_setOf_comp_inclusion_apply_eq,
+      ContinuousMap.retractFixedPointIndex_eq_fixedPointIndex, ContinuousMap.fixedPointIndex_eq_zero_of_forall_ne,
+      ContinuousMap.fixedPointIndex_comp_inclusion, ContinuousMap.fixedPointIndex_eq_of_homotopy, ContinuousMap.finite_setOf_apply_eq,
+      ContinuousMap.fixedPointIndex_eq_sum_sign_det]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the formula of (1) and the compactness of the sets of fixed points. The formula is about the index for Euclidean neighbourhood
+      retracts, which for the maps of the page is the same number by the third declaration. The sets V₁, …, Vᵣ may meet outside the set of the fixed
+      points. The next two are the last claims of (1). The sixth is (2), and the last two are (3). The space E belongs to the lowest universe.
+    checked: 2026-12-28
+  - decl: ContinuousMap.fixedPointIndex_eq_add
+    source: tauceti
+    match: related
+    note: >-
+      The formula of (1) for two open sets.
+    checked: 2026-12-28
+
+prop:index-on-an-interval:
+  - decl: ContinuousMap.two_mul_fixedPointIndex_eq_sign_sub_sign
+    source: tauceti
+    match: same
+    note: >-
+      The points a and b are elements of U.
+    checked: 2026-12-28
+
+ex:fixed-point-indices:
+  - decl: [ContinuousMap.fixedPointIndex_const, ContinuousMap.two_mul_fixedPointIndex_eq_sign_sub_sign, ContinuousMap.fixedPointIndex_add_sq_sub,
+      ContinuousMap.fixedPointIndex_add_pow_three, ContinuousMap.fixedPointIndex_eq_localDegree, TauCeti.HomologicalOrientation.localDegree_pow,
+      TauCeti.HomologicalOrientation.localDegree_conj_pow]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1). The second gives (2). The next two are the indices of x ↦ x + x² − s, which is 0 for every real s, and of x ↦ x + x³ in (3).
+      The last three give (4): the index is the local degree at 0 of z ↦ z − f(z), here of the m-th power and of its complex conjugate, and these
+      degrees are m and −m. The signs of the fixed points ±√s and the index of x ↦ x − x³ are not stated.
+    checked: 2026-12-28
+
+thm:index-of-nearby-maps:
+  - decl: ContinuousMap.exists_pos_forall_fixedPointIndex_eq
+    source: tauceti
+    match: same
+    note: >-
+      The space E belongs to the lowest universe.
+    checked: 2026-12-28
+
+thm:index-of-local-perturbations:
+  - decl: TauCeti.exists_pos_forall_sum_sign_det_iterate_comp_eq_fixedPointIndex
+    source: tauceti
+    match: same
+    note: >-
+      The map f there is the restriction of φ^[k] to U. The space E belongs to the lowest universe.
+    checked: 2026-12-28
+
+thm:signs-at-a-period-doubling:
+  - decl: [ContinuousMap.Homotopy.IsPeriodDoubling.ne_and_ne, ContinuousMap.Homotopy.IsPeriodDoubling.setOf_apply_left,
+      ContinuousMap.Homotopy.IsPeriodDoubling.setOf_apply_right, ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_eq,
+      ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_comp_self_eq_add_two_mul,
+      ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_add_eq_neg, ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_comp_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1), where φ₁(q) ≠ q is a part of the definition; they hold in every topological space. The fourth is (2), and the last
+      three are the three formulas in (3), for a space E in the lowest universe.
     checked: 2026-12-28

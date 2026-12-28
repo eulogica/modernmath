@@ -46855,6 +46855,14 @@
    "start": 550,
    "kind": "theorem"
   },
+  "HasFDerivAt.eventually_ne": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Equiv.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Equiv",
+   "line": 357,
+   "end": 359,
+   "start": 357,
+   "kind": "theorem"
+  },
   "HasFDerivAt.fst": {
    "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
    "module": "Mathlib.Analysis.Calculus.FDeriv.Prod",
@@ -46877,6 +46885,14 @@
    "line": 837,
    "end": 838,
    "start": 837,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.iterate": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Comp",
+   "line": 260,
+   "end": 263,
+   "start": 259,
    "kind": "theorem"
   },
   "HasFDerivAt.prodMk": {
@@ -156056,6 +156072,14 @@
    "line": 302,
    "end": 305,
    "start": 302,
+   "kind": "theorem"
+  },
+  "spectrum.unit_mem_mul_comm": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 247,
+   "end": 261,
+   "start": 246,
    "kind": "theorem"
   },
   "spectrum.unit_smul_eq_smul": {

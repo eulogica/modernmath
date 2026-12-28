@@ -76739,6 +76739,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasFDerivAt.eventually_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Equiv.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "prop:nondegenerate-fixed-points-are-isolated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasFDerivAt.fst",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
@@ -76774,6 +76787,19 @@
   "line": 837,
   "labels": [
    "prop:frechet-derivative-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:nondegenerate-periodic-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -252751,6 +252777,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectrum.unit_mem_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:nondegenerate-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "spectrum.unit_smul_eq_smul",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
@@ -257413,6 +257452,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ApproximatesLinearOn.exists_eq_zero_of_two_mul_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/ApproximatesLinearOn/Basic.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "lem:fixed-points-near-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ArithmeticFunction.IsCompletelyMultiplicative",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean",
@@ -261931,6 +261983,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Continuous.eventually_forall_mul_le_dist_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "lem:perturbation-near-one-point-of-an-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Continuous.exists_joined_one_mul_mul_star_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean",
@@ -264900,6 +264965,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "structure",
+  "line": 98,
+  "labels": [
+   "def:period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling.ne_and_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:signs-at-a-period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling.setOf_apply_left",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:signs-at-a-period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling.setOf_apply_right",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:signs-at-a-period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_add_eq_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:signs-at-a-period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_comp_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "thm:signs-at-a-period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_comp_self_eq_add_two_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:signs-at-a-period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:signs-at-a-period-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousMap.HomotopyEquiv.singularCohomologyIso",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean",
@@ -264920,6 +265089,229 @@
   "line": 247,
   "labels": [
    "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.exists_pos_forall_fixedPointIndex_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Perturbation.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:index-of-nearby-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.finite_setOf_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "def:fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_add_pow_three",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 667,
+  "labels": [
+   "ex:fixed-point-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_add_sq_sub",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 683,
+  "labels": [
+   "ex:fixed-point-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_comp_inclusion",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_const",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 463,
+  "labels": [
+   "ex:fixed-point-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_eq_add",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_eq_localDegree",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "def:fixed-point-index",
+   "ex:fixed-point-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_eq_of_homotopy",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_eq_sum_sign_det",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_eq_zero_of_forall_ne",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.fixedPointIndex_of_subsingleton",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 491,
+  "labels": [
+   "def:fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.isCompact_setOf_comp_inclusion_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.retractFixedPointIndex_eq_fixedPointIndex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.retractFixedPointIndex_eq_sum",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "thm:properties-of-the-fixed-point-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.two_mul_fixedPointIndex_eq_sign_sub_sign",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean",
+  "kind": "theorem",
+  "line": 648,
+  "labels": [
+   "ex:fixed-point-indices",
+   "prop:index-on-an-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -269790,6 +270182,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.IsFixedPt.exists_isFixedPt_perturbation",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Persistence.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:persistence-of-a-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.IsPeriodicPt.birkhoffSum_apply_eq",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
@@ -270222,6 +270627,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.iterate_comp_apply_eq_iterate_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "lem:perturbation-near-one-point-of-an-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.iterate_comp_eventuallyEq_iterate_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "lem:perturbation-near-one-point-of-an-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.iterate_comp_eventuallyEq_of_eventuallyEq_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "lem:perturbation-near-one-point-of-an-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.iterate_factorial_eq_of_card_le",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
@@ -270542,6 +270986,45 @@
   "line": 311,
   "labels": [
    "prop:inversion-differentiable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HasFDerivAt.isNondegenerateFixedPt_iff_injective_id_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 594,
+  "labels": [
+   "def:nondegenerate-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HasFDerivAt.isNondegenerateFixedPt_iff_isInvertible_id_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 607,
+  "labels": [
+   "def:nondegenerate-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HasFDerivAt.iterate_comp_of_eventuallyEq_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "lem:perturbation-near-one-point-of-an-orbit"
   ],
   "sha256": null,
   "group": 2,
@@ -272339,6 +272822,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompact.eventually_forall_fixedPoints_iterate_inter_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "cor:no-new-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.eventually_forall_isNondegenerateFixedPt_iterate_of_exists_isFixedPt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "thm:nondegeneracy-of-periodic-points-is-preserved"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.eventually_forall_not_isFixedPt_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "cor:no-new-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompact.exists_mapClusterPt_of_comp",
   "source": "tauceti",
   "file": "TauCeti/Topology/MapClusterPt.lean",
@@ -272360,6 +272882,216 @@
   "labels": [
    "lem:bounded-derivatives-on-compact-sets",
    "thm:conjugacy-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_differentiableAt_iterate_and_norm_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "lem:iterates-of-close-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_exists_bijOn_fixedPoints_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Persistence.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:fixed-points-in-a-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_exists_bijOn_fixedPoints_iterate_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:persistence-of-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_finsum_sign_det_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Persistence.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "thm:fixed-points-in-a-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_finsum_sign_det_iterate_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:persistence-of-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_isInvertible_id_sub_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Persistence.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:nondegenerate-fixed-points-in-a-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_isNondegenerateFixedPt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Persistence.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:nondegenerate-fixed-points-in-a-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_isNondegenerateFixedPt_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:nondegeneracy-of-periodic-points-is-preserved"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_mem_Icc_finsum_sign_det_iterate_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "thm:persistence-of-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_mem_Icc_isNondegenerateFixedPt_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "thm:nondegeneracy-of-periodic-points-is-preserved"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_mem_Icc_ncard_fixedPoints_iterate_inter_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:persistence-of-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_ncard_fixedPoints_inter_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Persistence.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "thm:fixed-points-in-a-compact-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_ncard_fixedPoints_iterate_inter_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Persistence.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:persistence-of-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.exists_pos_forall_norm_comp_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:removing-eigenvalues-of-absolute-value-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.finite_inter_preimage_of_hasFDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/Equiv.lean",
+  "kind": "theorem",
+  "line": 608,
+  "labels": [
+   "prop:nondegenerate-fixed-points-are-isolated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompact.finite_of_isNondegenerateFixedPt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "prop:nondegenerate-fixed-points-are-isolated",
+   "thm:fixed-points-in-a-compact-set",
+   "thm:persistence-of-periodic-points"
   ],
   "sha256": null,
   "group": 2,
@@ -275509,6 +276241,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.sign_det_one_sub",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "lem:signs-of-determinants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.sign_det_one_sub_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "lem:signs-of-determinants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.smul_exteriorStar_of_apply_eq_mul",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorPower/ExteriorStar.lean",
@@ -278515,6 +279273,32 @@
   "line": 50,
   "labels": [
    "prop:properties-of-hadamard-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.sign_det_one_sub",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "lem:signs-of-determinants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.sign_det_one_sub_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "lem:signs-of-determinants"
   ],
   "sha256": null,
   "group": 2,
@@ -301984,6 +302768,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HomologicalOrientation.localDegree_conj_pow",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Winding.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "ex:fixed-point-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HomologicalOrientation.localDegree_eq_sum",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
@@ -301991,6 +302788,32 @@
   "line": 500,
   "labels": [
    "prop:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.localDegree_pow",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Winding.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "ex:fixed-point-indices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.localHomologyMap_fundamentalClassOn_preimage_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "def:fixed-point-index"
   ],
   "sha256": null,
   "group": 2,
@@ -305813,6 +306636,84 @@
   "line": 364,
   "labels": [
    "thm:kadison-schwarz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNearId",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean",
+  "kind": "structure",
+  "line": 370,
+  "labels": [
+   "def:maps-close-with-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNondegenerateFixedPt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "def:nondegenerate-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNondegenerateFixedPt.exists_contMDiffAt_fixedPt_continuation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/Parametric/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "thm:continuation-of-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNondegenerateFixedPt.exists_isNondegenerateFixedPt_perturbation",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Persistence.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:persistence-of-a-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNondegenerateFixedPt.exists_pos_forall_mem_closedBall_isFixedPt_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "prop:nondegenerate-fixed-points-are-isolated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsNondegenerateFixedPt.fixedPointSign_eq_sign",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 1038,
+  "labels": [
+   "def:nondegenerate-fixed-point"
   ],
   "sha256": null,
   "group": 2,
@@ -328709,6 +329610,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.det_id_sub_fixedPointDerivative_apply_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 695,
+  "labels": [
+   "prop:nondegenerate-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.det_mul_self_of_mem_orthogonalGroup",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/Basic.lean",
@@ -330123,6 +331037,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_cutoff_forall_exists_norm_lt_isPeriodicPt_comp_localLinearPerturbation",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/NondegeneratePerturbation.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "cor:making-a-periodic-orbit-nondegenerate",
+   "thm:removing-eigenvalues-of-absolute-value-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_det_ne_zero_mul_eq_mul_companionFinTwo",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/RationalCanonicalFormFinTwo.lean",
@@ -331051,6 +331979,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_pos_closedBall_subset_and_iterate_notMem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "lem:perturbation-near-one-point-of-an-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_pos_forall_periodic_eq_of_eventually_not_isFixedPt",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Periodic/Basic.lean",
@@ -331058,6 +331999,19 @@
   "line": 126,
   "labels": [
    "cor:isolated-periodic-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_pos_forall_sum_sign_det_iterate_comp_eq_fixedPointIndex",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/FixedPointIndex.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:index-of-local-perturbations"
   ],
   "sha256": null,
   "group": 2,
@@ -331699,6 +332653,45 @@
   "line": 157,
   "labels": [
    "ex:frobenius-not-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fixedPointDerivative_iterate_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 639,
+  "labels": [
+   "prop:nondegenerate-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fixedPointSign",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "def",
+  "line": 1010,
+  "labels": [
+   "def:nondegenerate-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fixedPointSign_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 1089,
+  "labels": [
+   "prop:signs-of-fixed-points-of-iterates"
   ],
   "sha256": null,
   "group": 2,
@@ -336067,6 +337060,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isNondegenerateFixedPt_iff_det_id_sub_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 719,
+  "labels": [
+   "def:nondegenerate-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isNondegenerateFixedPt_iterate_apply_iterate_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 743,
+  "labels": [
+   "prop:nondegenerate-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isNondegenerate_gnsUniversalRepresentation",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Universal.lean",
@@ -337682,6 +338701,20 @@
   "line": 257,
   "labels": [
    "prop:estimates-for-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.localLinearPerturbation",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/NondegeneratePerturbation.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "cor:making-a-periodic-orbit-nondegenerate",
+   "thm:removing-eigenvalues-of-absolute-value-one"
   ],
   "sha256": null,
   "group": 2,

@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19496 | 7342 | 0 | 26838 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19499 | 7418 | 0 | 26917 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -5886,9 +5886,11 @@ group.
 | `HasFDerivAt.continuousAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 650 | `prop:frechet-derivative-basic`, `prop:frechet-derivative-rules` | Mathlib |  |
 | `HasFDerivAt.curveIntegral_segment_source` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 559 | `lem:derivative-of-the-segment-integral` | Mathlib |  |
 | `HasFDerivAt.curveIntegral_segment_source'` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`, line 552 | `lem:derivative-of-the-segment-integral` | Mathlib |  |
+| `HasFDerivAt.eventually_ne` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Equiv.lean`, line 357 | `prop:nondegenerate-fixed-points-are-isolated` | Mathlib |  |
 | `HasFDerivAt.fst` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 142 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.hasLineDerivAt` | Mathlib | lemma | `Mathlib/Analysis/Calculus/LineDeriv/Basic.lean`, line 275 | `def:gateaux-derivative`, `prop:frechet-derivative-basic`, `prop:frechet-derivative-rules` | Mathlib |  |
 | `HasFDerivAt.isBigO_sub` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 837 | `prop:frechet-derivative-basic` | Mathlib |  |
+| `HasFDerivAt.iterate` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Comp.lean`, line 260 | `prop:nondegenerate-periodic-orbits` | Mathlib |  |
 | `HasFDerivAt.prodMk` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 69 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.snd` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Prod.lean`, line 235 | `prop:derivative-linear-bilinear` | Mathlib |  |
 | `HasFDerivAt.unique` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 172 | `def:differentiability-normed-spaces`, `prop:frechet-derivative-rules` | Mathlib |  |
@@ -19339,6 +19341,7 @@ group.
 | `spectrum.subset_closedBall_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 332 | `prop:operator-spectrum-compact`, `thm:spectrum-compact` | Mathlib |  |
 | `spectrum.subset_polynomial_aeval` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 81 | `cor:algebraic-spectrum`, `thm:algebra-spectral-mapping` | Mathlib |  |
 | `spectrum.subset_subalgebra` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 302 | `prop:spectrum-homomorphisms`, `thm:spectrum-closed-subalgebra` | Mathlib |  |
+| `spectrum.unit_mem_mul_comm` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 247 | `prop:nondegenerate-periodic-orbits` | Mathlib |  |
 | `spectrum.unit_smul_eq_smul` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 236 | `prop:spectrum-translations` | Mathlib |  |
 | `spectrum.units_conjugate` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 455 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `spectrum.zero_notMem_iff` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 125 | `prop:spectrum-translations` | Mathlib |  |
@@ -19696,6 +19699,7 @@ group.
 | `AlternatingMap.map_sum_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Basis.lean`, line 320 | `thm:determinant-alternating-form` | Tau Ceti |  |
 | `AnalyticOnNhd.eqOn_id_of_fderiv_eq_id` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CartanUniqueness.lean`, line 195 | `thm:cartan-uniqueness` | Tau Ceti |  |
 | `AnalyticOnNhd.exists_eq_prod_pow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Analytic/ExtractZeros.lean`, line 136 | `prop:zero-factorisation` | Tau Ceti |  |
+| `ApproximatesLinearOn.exists_eq_zero_of_two_mul_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ApproximatesLinearOn/Basic.lean`, line 126 | `lem:fixed-points-near-a-point` | Tau Ceti |  |
 | `ArithmeticFunction.IsCompletelyMultiplicative` | Tau Ceti | def | `TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean`, line 64 | `def:completely-multiplicative-function` | Tau Ceti |  |
 | `ArithmeticFunction.IsCompletelyMultiplicative.LSeries_mul_vonMangoldt_eq` | Tau Ceti | theorem | `TauCeti/NumberTheory/LSeries/CompletelyMultiplicative.lean`, line 191 | `prop:dirichlet-series-completely-multiplicative` | Tau Ceti |  |
 | `ArithmeticFunction.IsCompletelyMultiplicative.LSeries_ne_zero` | Tau Ceti | theorem | `TauCeti/NumberTheory/LSeries/CompletelyMultiplicative.lean`, line 118 | `prop:dirichlet-series-completely-multiplicative` | Tau Ceti |  |
@@ -20042,6 +20046,7 @@ group.
 | `ContMDiffSection.exists_apply_eq_isCompact_tsupport_subset` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/Section/Extension.lean`, line 363 | `prop:vector-field-components` | Tau Ceti |  |
 | `ContMDiffSection.instModuleContMDiffMap` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/VectorBundle/Section/Module.lean`, line 69 | `prop:vector-field-components` | Tau Ceti |  |
 | `ContRepresentation.IsUnitary.exists_mem_closedConvexHull_mem_invariants` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Continuous/Unitary/OrbitConvexHull.lean`, line 47 | `thm:mean-ergodic-theorem-for-semigroups` | Tau Ceti |  |
+| `Continuous.eventually_forall_mul_le_dist_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean`, line 160 | `lem:perturbation-near-one-point-of-an-orbit` | Tau Ceti |  |
 | `Continuous.exists_joined_one_mul_mul_star_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 213 | `thm:paths-projections` | Tau Ceti |  |
 | `Continuous.exists_star_mul_self_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 231 | `lem:close-projections` | Tau Ceti |  |
 | `Continuous.mapsTo_nonwanderingSet` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 140 | `prop:invariance-of-the-non-wandering-set` | Tau Ceti |  |
@@ -20269,8 +20274,33 @@ group.
 | `ContinuousLinearMapWOT.exists_finset_sum_eq` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 193 | `prop:wot-sot-functionals`, `thm:operator-topology-functionals` | Tau Ceti |  |
 | `ContinuousLinearMapWOT.isCompact_image_ofCLM_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/WeakOperatorTopology/Compact.lean`, line 97 | `thm:wot-ball-compact` | Tau Ceti |  |
 | `ContinuousMap.Homotopic.homologyMap_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 330 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling` | Tau Ceti | structure | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 98 | `def:period-doubling` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling.ne_and_ne` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 128 | `thm:signs-at-a-period-doubling` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling.setOf_apply_left` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 135 | `thm:signs-at-a-period-doubling` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling.setOf_apply_right` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 147 | `thm:signs-at-a-period-doubling` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_add_eq_neg` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 270 | `thm:signs-at-a-period-doubling` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_comp_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 281 | `thm:signs-at-a-period-doubling` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_comp_self_eq_add_two_mul` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 183 | `thm:signs-at-a-period-doubling` | Tau Ceti |  |
+| `ContinuousMap.Homotopy.IsPeriodDoubling.sign_det_one_sub_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean`, line 223 | `thm:signs-at-a-period-doubling` | Tau Ceti |  |
 | `ContinuousMap.HomotopyEquiv.singularCohomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean`, line 149 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `ContinuousMap.HomotopyEquiv.singularHomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean`, line 247 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
+| `ContinuousMap.exists_pos_forall_fixedPointIndex_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Perturbation.lean`, line 101 | `thm:index-of-nearby-maps` | Tau Ceti |  |
+| `ContinuousMap.finite_setOf_apply_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 349 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 154 | `def:fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_add_pow_three` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 667 | `ex:fixed-point-indices` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_add_sq_sub` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 683 | `ex:fixed-point-indices` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_comp_inclusion` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 299 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_const` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 463 | `ex:fixed-point-indices` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_eq_add` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 315 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_eq_localDegree` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 172 | `def:fixed-point-index`, `ex:fixed-point-indices` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_eq_of_homotopy` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 389 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_eq_sum_sign_det` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 377 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_eq_zero_of_forall_ne` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 271 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.fixedPointIndex_of_subsingleton` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 491 | `def:fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.isCompact_setOf_comp_inclusion_apply_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean`, line 435 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.retractFixedPointIndex_eq_fixedPointIndex` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean`, line 371 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.retractFixedPointIndex_eq_sum` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean`, line 450 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.two_mul_fixedPointIndex_eq_sign_sub_sign` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 648 | `ex:fixed-point-indices`, `prop:index-on-an-interval` | Tau Ceti |  |
 | `ContinuousMultilinearMap.alternatizationCLM` | Tau Ceti | def | `TauCeti/Analysis/Normed/Module/Alternating/Alternatization.lean`, line 58 | `thm:alternatization` | Tau Ceti |  |
 | `ContinuousMultilinearMap.iteratedFDeriv_comp_diagonal_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/IteratedFDeriv/Polynomial.lean`, line 31 | `cor:derivatives-homogeneous-polynomial` | Tau Ceti |  |
 | `ContinuousMultilinearMap.norm_alternatization_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Alternating/Alternatization.lean`, line 36 | `thm:alternatization` | Tau Ceti |  |
@@ -20643,6 +20673,7 @@ group.
 | `Flow.timeSliceHomeomorph_symm_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeSlice.lean`, line 61 | `thm:time-coordinates` | Tau Ceti |  |
 | `Flow.toDiffeomorphHom` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Diffeomorph.lean`, line 87 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `FractionalIdeal.exists_coeIdeal_eq_spanSingleton_mul_and_sup_eq_top` | Tau Ceti | theorem | `TauCeti/RingTheory/FractionalIdeal/CoprimeRepresentative.lean`, line 115 | `prop:dedekind-two-generators` | Tau Ceti |  |
+| `Function.IsFixedPt.exists_isFixedPt_perturbation` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Persistence.lean`, line 98 | `thm:persistence-of-a-fixed-point` | Tau Ceti |  |
 | `Function.IsPeriodicPt.birkhoffSum_apply_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Cyclic.lean`, line 34 | `prop:birkhoff-sums-at-periodic-points`, `thm:cohomological-equation-on-cycles` | Tau Ceti |  |
 | `Function.IsPeriodicPt.mem_nonwanderingSet` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 111 | `prop:non-wandering-set` | Tau Ceti |  |
 | `Function.IsPreperiodicPt` | Tau Ceti | def | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 62 | `def:preperiodic-point` | Tau Ceti |  |
@@ -20676,6 +20707,9 @@ group.
 | `Function.isPreperiodicPt_iff_finite_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 153 | `prop:finite-forward-orbits`, `prop:finite-orbits-of-the-doubling-map` | Tau Ceti |  |
 | `Function.isPreperiodicPt_iterate_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 198 | `prop:preperiodic-points-under-iteration` | Tau Ceti |  |
 | `Function.isPreperiodicPt_pow_iff_isOfFinOrder` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 253 | `prop:finite-orbits-of-the-doubling-map`, `thm:preperiodic-points-of-power-maps` | Tau Ceti |  |
+| `Function.iterate_comp_apply_eq_iterate_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean`, line 67 | `lem:perturbation-near-one-point-of-an-orbit` | Tau Ceti |  |
+| `Function.iterate_comp_eventuallyEq_iterate_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean`, line 80 | `lem:perturbation-near-one-point-of-an-orbit` | Tau Ceti |  |
+| `Function.iterate_comp_eventuallyEq_of_eventuallyEq_id` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean`, line 109 | `lem:perturbation-near-one-point-of-an-orbit` | Tau Ceti |  |
 | `Function.iterate_factorial_eq_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 225 | `thm:factorial-iterates-on-finite-sets` | Tau Ceti |  |
 | `Function.iterate_finRotate` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/FinRotate.lean`, line 23 | `prop:periodic-orbits` | Tau Ceti |  |
 | `Function.iterate_mem_periodicPts_of_card_le` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Finite.lean`, line 178 | `thm:images-of-iterates-on-finite-sets` | Tau Ceti |  |
@@ -20701,6 +20735,9 @@ group.
 | `Geometry.SimplicialComplex.exists_mem_faces_subset_mem_intrinsicInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SimplicialComplex/Carrier.lean`, line 56 | `prop:closed-and-open-simplices` | Tau Ceti |  |
 | `Graph.IsBipartition.exists_perfectMatching_decomposition` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Matching/Regular.lean`, line 140 | `thm:decomposition-into-permutation-matrices` | Tau Ceti |  |
 | `HasFDerivAt.clm_inverse_of_completeSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean`, line 311 | `prop:inversion-differentiable` | Tau Ceti |  |
+| `HasFDerivAt.isNondegenerateFixedPt_iff_injective_id_sub` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 594 | `def:nondegenerate-fixed-point` | Tau Ceti |  |
+| `HasFDerivAt.isNondegenerateFixedPt_iff_isInvertible_id_sub` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 607 | `def:nondegenerate-fixed-point` | Tau Ceti |  |
+| `HasFDerivAt.iterate_comp_of_eventuallyEq_id` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean`, line 186 | `lem:perturbation-near-one-point-of-an-orbit` | Tau Ceti |  |
 | `HasFPowerSeriesAt.iterate_dslope_apply_eq_coeff` | Tau Ceti | theorem | `TauCeti/Analysis/Analytic/ExtractZeros.lean`, line 68 | `prop:zero-factorisation` | Tau Ceti |  |
 | `HasStrictFDerivAt.continuousAt_of_eventually_hasFDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ContDiff/Differentiable.lean`, line 114 | `thm:continuous-derivatives` | Tau Ceti |  |
 | `Heyting.Regular.coe_iInf` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 139 | `thm:regular-elements-frame` | Tau Ceti |  |
@@ -20838,8 +20875,27 @@ group.
 | `IsCoercive.fredholmAlternative_formPerturbation` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Fredholm.lean`, line 128 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCoercive.isMDissipative_formGenerator` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/Form.lean`, line 246 | `thm:coercive-form-semigroup` | Tau Ceti |  |
 | `IsCoercive.mem_graph_formGenerator_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/Form.lean`, line 174 | `thm:coercive-form-semigroup` | Tau Ceti |  |
+| `IsCompact.eventually_forall_fixedPoints_iterate_inter_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 364 | `cor:no-new-periodic-points` | Tau Ceti |  |
+| `IsCompact.eventually_forall_isNondegenerateFixedPt_iterate_of_exists_isFixedPt` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 410 | `thm:nondegeneracy-of-periodic-points-is-preserved` | Tau Ceti |  |
+| `IsCompact.eventually_forall_not_isFixedPt_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 343 | `cor:no-new-periodic-points` | Tau Ceti |  |
 | `IsCompact.exists_mapClusterPt_of_comp` | Tau Ceti | theorem | `TauCeti/Topology/MapClusterPt.lean`, line 52 | `thm:continuous-images-of-limit-sets` | Tau Ceti |  |
 | `IsCompact.exists_pos_bound_norm_mfderiv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/DerivativeBound.lean`, line 73 | `lem:bounded-derivatives-on-compact-sets`, `thm:conjugacy-of-hyperbolic-sets` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_differentiableAt_iterate_and_norm_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, line 177 | `lem:iterates-of-close-maps` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_exists_bijOn_fixedPoints_inter` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Persistence.lean`, line 262 | `thm:fixed-points-in-a-compact-set` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_exists_bijOn_fixedPoints_iterate_inter` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 169 | `thm:persistence-of-periodic-points` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_finsum_sign_det_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Persistence.lean`, line 343 | `thm:fixed-points-in-a-compact-set` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_finsum_sign_det_iterate_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 213 | `thm:persistence-of-periodic-points` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_isInvertible_id_sub_fderiv` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Persistence.lean`, line 204 | `prop:nondegenerate-fixed-points-in-a-compact-set` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_isNondegenerateFixedPt` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Persistence.lean`, line 225 | `prop:nondegenerate-fixed-points-in-a-compact-set` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_isNondegenerateFixedPt_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 145 | `thm:nondegeneracy-of-periodic-points-is-preserved` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_mem_Icc_finsum_sign_det_iterate_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 296 | `thm:persistence-of-periodic-points` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_mem_Icc_isNondegenerateFixedPt_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 274 | `thm:nondegeneracy-of-periodic-points-is-preserved` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_mem_Icc_ncard_fixedPoints_iterate_inter_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 320 | `thm:persistence-of-periodic-points` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_ncard_fixedPoints_inter_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Persistence.lean`, line 324 | `thm:fixed-points-in-a-compact-set` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_ncard_fixedPoints_iterate_inter_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Persistence.lean`, line 193 | `thm:persistence-of-periodic-points` | Tau Ceti |  |
+| `IsCompact.exists_pos_forall_norm_comp_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, line 232 | `thm:removing-eigenvalues-of-absolute-value-one` | Tau Ceti |  |
+| `IsCompact.finite_inter_preimage_of_hasFDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/Equiv.lean`, line 608 | `prop:nondegenerate-fixed-points-are-isolated` | Tau Ceti |  |
+| `IsCompact.finite_of_isNondegenerateFixedPt` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 354 | `prop:nondegenerate-fixed-points-are-isolated`, `thm:fixed-points-in-a-compact-set`, `thm:persistence-of-periodic-points` | Tau Ceti |  |
 | `IsCompact.harnack_inequality` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Basic.lean`, line 110 | `thm:harnack-inequality` | Tau Ceti |  |
 | `IsCompactOperator.existsUnique_forall_apply_eq_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 176 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean`, line 146 | `lem:compact-inclusion-inequality` | Tau Ceti |  |
@@ -21080,6 +21136,8 @@ group.
 | `LinearMap.sesqExteriorPower_apply_eq_mul_sesqVolume` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/Volume.lean`, line 90 | `prop:volume-forms-and-gram-determinants` | Tau Ceti |  |
 | `LinearMap.sesqExteriorPower_map_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean`, line 172 | `prop:bilinear-form-on-exterior-powers` | Tau Ceti |  |
 | `LinearMap.sesqVolume` | Tau Ceti | def | `TauCeti/LinearAlgebra/ExteriorPower/Volume.lean`, line 80 | `def:volume-form` | Tau Ceti |  |
+| `LinearMap.sign_det_one_sub` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`, line 281 | `lem:signs-of-determinants` | Tau Ceti |  |
+| `LinearMap.sign_det_one_sub_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`, line 267 | `lem:signs-of-determinants` | Tau Ceti |  |
 | `LinearMap.smul_exteriorStar_of_apply_eq_mul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/ExteriorPower/ExteriorStar.lean`, line 163 | `prop:hodge-star-and-change-of-data` | Tau Ceti |  |
 | `LinearMap.subst_exp_eq_prod_odd_mul_inv` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`, line 287 | `prop:signed-zeta-function` | Tau Ceti |  |
 | `LinearMap.subst_exp_mul_prod_even_eq_prod_odd` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Zeta.lean`, line 252 | `prop:signed-zeta-function` | Tau Ceti |  |
@@ -21311,6 +21369,8 @@ group.
 | `Matrix.quotientRangeEquivKerSmulVecHom` | Tau Ceti | def | `TauCeti/Topology/Instances/AddCircle/Torus.lean`, line 257 | `thm:kernel-of-a-toral-endomorphism` | Tau Ceti |  |
 | `Matrix.rank_gram` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Gram/Rank.lean`, line 71 | `thm:characterisations-of-positive-definite-matrices` | Tau Ceti |  |
 | `Matrix.rank_hadamard_le` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Rank/Hadamard.lean`, line 50 | `prop:properties-of-hadamard-products` | Tau Ceti |  |
+| `Matrix.sign_det_one_sub` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`, line 152 | `lem:signs-of-determinants` | Tau Ceti |  |
+| `Matrix.sign_det_one_sub_pow` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`, line 139 | `lem:signs-of-determinants` | Tau Ceti |  |
 | `Matrix.smith_normal_form_unique` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SmithNormalForm/Int.lean`, line 735 | `prop:minors-and-smith-normal-form` | Tau Ceti |  |
 | `Matrix.smulVecHom` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/Matrix.lean`, line 82 | `def:toral-endomorphism` | Tau Ceti |  |
 | `Matrix.smulVecHom_coe_pi` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Torus.lean`, line 94 | `prop:rules-for-toral-endomorphisms` | Tau Ceti |  |
@@ -23105,7 +23165,10 @@ group.
 | `TauCeti.HomologicalOrientation.fundamentalClass` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FundamentalClass.lean`, line 409 | `thm:fundamental-class` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.fundamentalClassEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FundamentalClass.lean`, line 648 | `thm:fundamental-class` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.fundamentalClass_prod` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Prod/Homological.lean`, line 303 | `prop:fundamental-class-product` | Tau Ceti |  |
+| `TauCeti.HomologicalOrientation.localDegree_conj_pow` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Winding.lean`, line 171 | `ex:fixed-point-indices` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.localDegree_eq_sum` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean`, line 500 | `prop:degree-manifolds` | Tau Ceti |  |
+| `TauCeti.HomologicalOrientation.localDegree_pow` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Winding.lean`, line 157 | `ex:fixed-point-indices` | Tau Ceti |  |
+| `TauCeti.HomologicalOrientation.localHomologyMap_fundamentalClassOn_preimage_singleton` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean`, line 149 | `def:fixed-point-index` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.mapFundamentalClass_eq_degree_smul` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean`, line 654 | `def:degree-manifolds` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.nonempty_of_simplyConnectedSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean`, line 243 | `prop:orientations-coverings` | Tau Ceti |  |
 | `TauCeti.HomologicalOrientation.realFundamentalClass` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FundamentalClass.lean`, line 460 | `thm:fundamental-class` | Tau Ceti |  |
@@ -23399,6 +23462,12 @@ group.
 | `TauCeti.IsNPositive.star_map_mul_map_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap.lean`, line 324 | `thm:kadison-schwarz` | Tau Ceti |  |
 | `TauCeti.IsNPositive.star_map_mul_map_le_of_map_one` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap.lean`, line 414 | `cor:order-isomorphism-matrices` | Tau Ceti |  |
 | `TauCeti.IsNPositive.star_map_mul_map_le_of_norm_map_one_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap.lean`, line 364 | `thm:kadison-schwarz` | Tau Ceti |  |
+| `TauCeti.IsNearId` | Tau Ceti | structure | `TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, line 370 | `def:maps-close-with-derivatives` | Tau Ceti |  |
+| `TauCeti.IsNondegenerateFixedPt` | Tau Ceti | def | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 223 | `def:nondegenerate-fixed-point` | Tau Ceti |  |
+| `TauCeti.IsNondegenerateFixedPt.exists_contMDiffAt_fixedPt_continuation` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/Parametric/FixedPoint.lean`, line 239 | `thm:continuation-of-fixed-points` | Tau Ceti |  |
+| `TauCeti.IsNondegenerateFixedPt.exists_isNondegenerateFixedPt_perturbation` | Tau Ceti | theorem | `TauCeti/Dynamics/FixedPoints/Persistence.lean`, line 143 | `thm:persistence-of-a-fixed-point` | Tau Ceti |  |
+| `TauCeti.IsNondegenerateFixedPt.exists_pos_forall_mem_closedBall_isFixedPt_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 342 | `prop:nondegenerate-fixed-points-are-isolated` | Tau Ceti |  |
+| `TauCeti.IsNondegenerateFixedPt.fixedPointSign_eq_sign` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 1038 | `def:nondegenerate-fixed-point` | Tau Ceti |  |
 | `TauCeti.IsOperatorConcaveOn` | Tau Ceti | def | `TauCeti/Analysis/Matrix/OperatorMonotone/Basic.lean`, line 100 | `def:operator-monotone-function` | Tau Ceti |  |
 | `TauCeti.IsOperatorConcaveOn.add` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/OperatorMonotone/Basic.lean`, line 658 | `prop:operator-monotone-rules` | Tau Ceti |  |
 | `TauCeti.IsOperatorConcaveOn.smul` | Tau Ceti | theorem | `TauCeti/Analysis/Matrix/OperatorMonotone/Basic.lean`, line 667 | `prop:operator-monotone-rules` | Tau Ceti |  |
@@ -25149,6 +25218,7 @@ group.
 | `TauCeti.det_catMap` | Tau Ceti | theorem | `TauCeti/Dynamics/CatMap.lean`, line 95 | `ex:cat-map` | Tau Ceti |  |
 | `TauCeti.det_circulant` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/ZMod/Matrix.lean`, line 179 | `prop:fourier-matrices-of-finite-abelian-groups`, `thm:eigenvalues-of-circulant-matrices` | Tau Ceti |  |
 | `TauCeti.det_eq_one_or_neg_one_of_mem_orthogonalGroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/Basic.lean`, line 77 | `prop:rules-for-classical-groups` | Tau Ceti |  |
+| `TauCeti.det_id_sub_fixedPointDerivative_apply_iterate` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 695 | `prop:nondegenerate-periodic-orbits` | Tau Ceti |  |
 | `TauCeti.det_mul_self_of_mem_orthogonalGroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/Basic.lean`, line 69 | `prop:rules-for-classical-groups` | Tau Ceti |  |
 | `TauCeti.det_of_div_eq_prod` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GroupDeterminant.lean`, line 92 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
 | `TauCeti.det_of_div_ne_zero_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GroupDeterminant.lean`, line 130 | `prop:fourier-matrices-of-finite-abelian-groups` | Tau Ceti |  |
@@ -25257,6 +25327,7 @@ group.
 | `TauCeti.exists_continuousOn_inner_eq_zero_and_ne_zero_iff_odd` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Degree/HairyBall.lean`, line 158 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.exists_convexOn_forall_not_differentiableAt_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 374 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
 | `TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SingularSet/CMinusC.lean`, line 287 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
+| `TauCeti.exists_cutoff_forall_exists_norm_lt_isPeriodicPt_comp_localLinearPerturbation` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/NondegeneratePerturbation.lean`, line 195 | `cor:making-a-periodic-orbit-nondegenerate`, `thm:removing-eigenvalues-of-absolute-value-one` | Tau Ceti |  |
 | `TauCeti.exists_det_ne_zero_mul_eq_mul_companionFinTwo` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/RationalCanonicalFormFinTwo.lean`, line 130 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean`, line 73 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_eventually_forall_hasDerivAt_fderiv_of_contDiffOn` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/RestPoint.lean`, line 90 | `prop:linearisation-at-a-rest-point` | Tau Ceti |  |
@@ -25328,7 +25399,9 @@ group.
 | `TauCeti.exists_norm_sub_eq_infDist_of_isComplete` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projection/MetricProj.lean`, line 120 | `thm:closed-convex-projection` | Tau Ceti |  |
 | `TauCeti.exists_one_tmul_add_I_tmul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Complex/Conjugation.lean`, line 288 | `ex:extension-of-scalars` | Tau Ceti |  |
 | `TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 139 | `lem:disjoint-subfamily` | Tau Ceti |  |
+| `TauCeti.exists_pos_closedBall_subset_and_iterate_notMem` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean`, line 204 | `lem:perturbation-near-one-point-of-an-orbit` | Tau Ceti |  |
 | `TauCeti.exists_pos_forall_periodic_eq_of_eventually_not_isFixedPt` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 126 | `cor:isolated-periodic-integral-curves` | Tau Ceti |  |
+| `TauCeti.exists_pos_forall_sum_sign_det_iterate_comp_eq_fixedPointIndex` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/FixedPointIndex.lean`, line 74 | `thm:index-of-local-perturbations` | Tau Ceti |  |
 | `TauCeti.exists_ringEquiv_pi_matrix_end_mulOpposite_blockMultiplicity` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Wedderburn/Canonical.lean`, line 198 | `thm:group-algebra-structure`, `thm:wedderburn-artin` | Tau Ceti |  |
 | `TauCeti.exists_separating_entourage_iff_exists_pos_dist` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/Pseudo/Basic.lean`, line 115 | `prop:expansive-constants` | Tau Ceti |  |
 | `TauCeti.exists_setLIntegral_exp_mul_norm_sub_setAverage_ball_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/JohnNirenberg.lean`, line 1034 | `lem:exponential-integrability` | Tau Ceti |  |
@@ -25378,6 +25451,9 @@ group.
 | `TauCeti.finrank_mul_finrank_centralizer_of_isSimpleRing_tensorProduct_mulOpposite` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 315 | `thm:double-centraliser` | Tau Ceti |  |
 | `TauCeti.finrank_tangentSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IsManifold/Basic.lean`, line 97 | `prop:tangent-space-coordinates` | Tau Ceti |  |
 | `TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 157 | `ex:frobenius-not-closed` | Tau Ceti |  |
+| `TauCeti.fixedPointDerivative_iterate_mul` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 639 | `prop:nondegenerate-periodic-orbits` | Tau Ceti |  |
+| `TauCeti.fixedPointSign` | Tau Ceti | def | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 1010 | `def:nondegenerate-fixed-point` | Tau Ceti |  |
+| `TauCeti.fixedPointSign_iterate` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 1089 | `prop:signs-of-fixed-points-of-iterates` | Tau Ceti |  |
 | `TauCeti.fixedPoints_iterate_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 81 | `prop:periodic-points-as-a-kernel` | Tau Ceti |  |
 | `TauCeti.floor_goldenRatio` | Tau Ceti | theorem | `TauCeti/NumberTheory/Real/GoldenRatio.lean`, line 96 | `prop:golden-ratio-convergents` | Tau Ceti |  |
 | `TauCeti.flowOfLipschitz` | Tau Ceti | def | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 74 | `thm:flow-of-a-lipschitz-field` | Tau Ceti |  |
@@ -25712,6 +25788,8 @@ group.
 | `TauCeti.isNPositive_of_commDomain` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Commutative.lean`, line 218 | `thm:positive-map-norm` | Tau Ceti |  |
 | `TauCeti.isNilpotent_derivedSeries_of_isSolvable` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Solvable/Derived.lean`, line 90 | `cor:lie-derived-nilpotent`, `cor:lie-flag`, `thm:cartan-solvability` | Tau Ceti |  |
 | `TauCeti.isNilpotent_strictUpperTriangular` | Tau Ceti | instance | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 500 | `ex:triangular-lie-algebras` | Tau Ceti |  |
+| `TauCeti.isNondegenerateFixedPt_iff_det_id_sub_ne_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 719 | `def:nondegenerate-fixed-point` | Tau Ceti |  |
+| `TauCeti.isNondegenerateFixedPt_iterate_apply_iterate_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, line 743 | `prop:nondegenerate-periodic-orbits` | Tau Ceti |  |
 | `TauCeti.isNondegenerate_gnsUniversalRepresentation` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/GNS/Universal.lean`, line 121 | `rem:universal-representation` | Tau Ceti |  |
 | `TauCeti.isOfFinAddOrder_of_mem_periodicPts_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 117 | `prop:order-of-periodic-points` | Tau Ceti |  |
 | `TauCeti.isOpenPosMeasure_riemannianVolume` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Support.lean`, line 38 | `prop:riemannian-manifold-volume` | Tau Ceti |  |
@@ -25836,6 +25914,7 @@ group.
 | `TauCeti.lintegral_positiveReturnTime_eq_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean`, line 222 | `cor:kac-lemma` | Tau Ceti |  |
 | `TauCeti.lipschitzWith_flowOfLipschitz` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 238 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
 | `TauCeti.lipschitzWith_flowOfLipschitz_sub_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OfLipschitz.lean`, line 257 | `prop:estimates-for-lipschitz-flows` | Tau Ceti |  |
+| `TauCeti.localLinearPerturbation` | Tau Ceti | def | `TauCeti/Dynamics/PeriodicPts/NondegeneratePerturbation.lean`, line 99 | `cor:making-a-periodic-orbit-nondegenerate`, `thm:removing-eigenvalues-of-absolute-value-one` | Tau Ceti |  |
 | `TauCeti.locallyFinite_smul_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 275 | `thm:dirichlet-fundamental-domain`, `thm:kleinian-dirichlet-domain` | Tau Ceti |  |
 | `TauCeti.locallyIntegrable_fderiv_newtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean`, line 132 | `lem:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.locallyIntegrable_fderiv_planarNewtonianKernel` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/DistributionalLaplacian.lean`, line 97 | `lem:newtonian-kernel` | Tau Ceti |  |
