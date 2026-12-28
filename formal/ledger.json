@@ -8184,6 +8184,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Archimedean",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Defs.lean",
+  "kind": "class",
+  "line": 35,
+  "labels": [
+   "def:archimedean-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Archimedean.exists_orderAddMonoidHom_real_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Basic/Real/Embedding.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "thm:holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ArchimedeanClass.FiniteElement",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
@@ -38322,6 +38348,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CommGroup.toDistribLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "lem:l-group-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CommRing.orzechProperty",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/FiniteType.lean",
@@ -61402,6 +61441,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FiniteMulArchimedeanClass",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Class.lean",
+  "kind": "abbrev",
+  "line": 719,
+  "labels": [
+   "def:skeleton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finpartition",
   "source": "mathlib",
   "file": "Mathlib/Order/Partition/Finpartition.lean",
@@ -76854,6 +76906,7 @@
   "kind": "structure",
   "line": 52,
   "labels": [
+   "def:hahn-group",
    "thm:malcev-neumann"
   ],
   "sha256": null,
@@ -76894,6 +76947,19 @@
   "line": 889,
   "labels": [
    "thm:malcev-neumann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HahnSeries.lt_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HahnSeries/Lex.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "def:hahn-group"
   ],
   "sha256": null,
   "group": 2,
@@ -97675,6 +97741,85 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOrderedMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Defs.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:po-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedMonoid.ofSubmonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:bi-order-cone",
+   "thm:po-positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+  "kind": "class",
+  "line": 64,
+  "labels": [
+   "def:po-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedRing.ofSubsemiring",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Cone.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "thm:ring-positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedRing.toCharZero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:rule-of-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedRing.toIsStrictOrderedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+  "kind": "instance",
+  "line": 107,
+  "labels": [
+   "lem:strict-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsPGroup",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/PGroup.lean",
@@ -100549,6 +100694,19 @@
   "line": 324,
   "labels": [
    "prop:stationary-basics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsStrictOrderedRing.noZeroDivisors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+  "kind": "instance",
+  "line": 141,
+  "labels": [
+   "lem:strict-order"
   ],
   "sha256": null,
   "group": 2,
@@ -109960,6 +110118,20 @@
   "line": 44,
   "labels": [
    "ex:order-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearOrder.ofSubmonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "prop:bi-order-cone",
+   "prop:directed"
   ],
   "sha256": null,
   "group": 2,
@@ -145753,6 +145925,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulArchimedean",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Defs.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:archimedean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulArchimedean.comap",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Basic.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "thm:holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulArchimedeanClass.mulArchimedean_of_mk_eq_mk",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Archimedean/Class.lean",
@@ -145962,6 +146160,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulLeftMono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+  "kind": "abbrev",
+  "line": 130,
+  "labels": [
+   "def:po-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulLeftStrictMono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+  "kind": "abbrev",
+  "line": 164,
+  "labels": [
+   "def:bi-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulOpposite.invariantBasisNumber_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean",
@@ -145983,6 +146207,32 @@
   "line": 58,
   "labels": [
    "prop:relations-between-the-rank-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulRightMono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+  "kind": "abbrev",
+  "line": 138,
+  "labels": [
+   "def:po-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulRightStrictMono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+  "kind": "abbrev",
+  "line": 172,
+  "labels": [
+   "def:bi-order"
   ],
   "sha256": null,
   "group": 2,
@@ -154522,6 +154772,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrderRingHom.subsingleton",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Hom.lean",
+  "kind": "instance",
+  "line": 30,
+  "labels": [
+   "thm:archimedean-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderRingIso.eq_refl",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Hom.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "cor:archimedean-ring-rigid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrderTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Basic.lean",
@@ -160717,6 +160993,32 @@
   "line": 60,
   "labels": [
    "prop:nerve-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PartialOrder.ofSubmonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "thm:po-positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PartialOrder.ofSubmonoid_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:po-positive-cone"
   ],
   "sha256": null,
   "group": 2,
@@ -178304,6 +178606,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.instArchimedean",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Real/Basic.lean",
+  "kind": "instance",
+  "line": 30,
+  "labels": [
+   "thm:holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.instCompleteSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Real.lean",
@@ -178467,6 +178782,19 @@
   "line": 476,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.nonemptyOrderRingHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Archimedean/Real/Hom.lean",
+  "kind": "instance",
+  "line": 32,
+  "labels": [
+   "thm:archimedean-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -200246,6 +200574,34 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submonoid.IsMulPointed.oneLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "prop:bi-order-cone",
+   "thm:po-positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submonoid.IsMulSpanning.oneLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "prop:bi-order-cone",
+   "prop:directed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submonoid.isOpen_units",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Units.lean",
@@ -200253,6 +200609,19 @@
   "line": 33,
   "labels": [
    "prop:units-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submonoid.oneLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Submonoid.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:po-group"
   ],
   "sha256": null,
   "group": 2,
@@ -200397,6 +200766,32 @@
   "line": 494,
   "labels": [
    "prop:ring-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subsemiring.IsPointed.nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Cone.lean",
+  "kind": "theorem",
+  "line": 25,
+  "labels": [
+   "thm:ring-positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subsemiring.IsSpanning.nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Cone.lean",
+  "kind": "theorem",
+  "line": 28,
+  "labels": [
+   "thm:ring-positive-cone"
   ],
   "sha256": null,
   "group": 2,
@@ -225506,6 +225901,7 @@
   "kind": "theorem",
   "line": 312,
   "labels": [
+   "def:archimedean-ring",
    "prop:archimedean-infinitesimals"
   ],
   "sha256": null,
@@ -233415,6 +233811,7 @@
   "kind": "theorem",
   "line": 78,
   "labels": [
+   "prop:koenig-trees",
    "thm:koenig-ordered-sets"
   ],
   "sha256": null,
@@ -233488,6 +233885,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_pow_lt_of_one_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/DenselyOrdered.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "lem:halving"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_prime_orderOf_dvd_card'",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
@@ -233533,6 +233943,7 @@
   "kind": "theorem",
   "line": 64,
   "labels": [
+   "prop:koenig-trees",
    "thm:koenig-ordered-sets"
   ],
   "sha256": null,
@@ -233546,6 +233957,7 @@
   "kind": "theorem",
   "line": 108,
   "labels": [
+   "cor:koenig-finite-sets",
    "cor:koenig-inverse-sequences"
   ],
   "sha256": null,
@@ -236820,12 +237232,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "inf_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "lem:l-group-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "inf_mul_sup",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
   "kind": "lemma",
   "line": 111,
   "labels": [
+   "lem:disjoint-commute",
    "prop:vector-lattice-rules"
   ],
   "sha256": null,
@@ -238134,6 +238560,45 @@
   "line": 1070,
   "labels": [
    "lem:increments-bounded-by-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inv_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "lem:l-group-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inv_le_inv_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Unbundled/Basic.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "lem:po-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inv_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "lem:l-group-distributive"
   ],
   "sha256": null,
   "group": 2,
@@ -239925,6 +240390,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isGLB_inv'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Pointwise/Bounds.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "lem:po-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isGenericPoint_iff_specializes",
   "source": "mathlib",
   "file": "Mathlib/Topology/Sober.lean",
@@ -240244,6 +240722,19 @@
   "line": 102,
   "labels": [
    "lem:nonnegative-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLUB_inv'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Pointwise/Bounds.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "lem:po-inverse"
   ],
   "sha256": null,
   "group": 2,
@@ -244289,6 +244780,7 @@
   "kind": "lemma",
   "line": 123,
   "labels": [
+   "prop:positive-negative-parts",
    "prop:vector-lattice-rules"
   ],
   "sha256": null,
@@ -245988,6 +246480,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mul_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "lem:l-group-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mul_kstar_le_self",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Kleene.lean",
@@ -245995,6 +246500,97 @@
   "line": 181,
   "labels": [
    "prop:language-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_lt_mul_of_lt_of_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:bi-order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+  "kind": "alias",
+  "line": 70,
+  "labels": [
+   "prop:rule-of-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_nonneg_of_nonpos_of_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Unbundled/Basic.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:rule-of-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_nonpos_of_nonneg_of_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:rule-of-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_nonpos_of_nonpos_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:rule-of-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_self_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Ring/Unbundled/Basic.lean",
+  "kind": "lemma",
+  "line": 630,
+  "labels": [
+   "prop:rule-of-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "lem:l-group-distributive"
   ],
   "sha256": null,
   "group": 2,
@@ -247444,6 +248040,7 @@
   "kind": "lemma",
   "line": 146,
   "labels": [
+   "prop:positive-negative-parts",
    "prop:vector-lattice-rules"
   ],
   "sha256": null,
@@ -247457,6 +248054,7 @@
   "kind": "lemma",
   "line": 186,
   "labels": [
+   "prop:positive-negative-parts",
    "prop:vector-lattice-rules"
   ],
   "sha256": null,
@@ -247470,6 +248068,7 @@
   "kind": "lemma",
   "line": 174,
   "labels": [
+   "prop:positive-negative-parts",
    "prop:vector-lattice-rules"
   ],
   "sha256": null,
@@ -247510,6 +248109,19 @@
   "line": 26,
   "labels": [
    "thm:one-point-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "one_le_mabs",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "prop:positive-negative-parts"
   ],
   "sha256": null,
   "group": 2,
@@ -248090,6 +248702,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "pos_iff_pos_of_mul_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:rule-of-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "pow_card_eq_one'",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
@@ -248110,6 +248735,32 @@
   "line": 605,
   "labels": [
    "prop:order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pow_left_strictMono",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Pow.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:bi-order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pow_two_semiclosed",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "lem:l-group-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -251847,6 +252498,19 @@
   "line": 280,
   "labels": [
    "prop:implication-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sup_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "lem:l-group-distributive"
   ],
   "sha256": null,
   "group": 2,
@@ -258934,6 +259598,71 @@
   "line": 114,
   "labels": [
    "thm:spectral-sequence-of-a-filtered-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Combinatorics.IsHJBound",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/HalesJewett.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "thm:hales-jewett"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Combinatorics.IsHJBound.mono",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/HalesJewett.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:hales-jewett"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Combinatorics.IsVdWBound",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/VanDerWaerden.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "thm:van-der-waerden"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Combinatorics.exists_isHJBound",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/HalesJewett.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:hales-jewett"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Combinatorics.exists_isVdWBound",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/VanDerWaerden.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:van-der-waerden"
   ],
   "sha256": null,
   "group": 2,
@@ -266081,6 +266810,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Graph.Connected.isBond_edgeCut_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Bond.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:bond-connected-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Graph.IsBipartition.exists_perfectMatching_decomposition",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/Graph/Matching/Regular.lean",
@@ -266088,6 +266830,97 @@
   "line": 140,
   "labels": [
    "thm:decomposition-into-permutation-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.IsBridge.componentCount_deleteEdges",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.IsLink.deleteEdgeComponentMap_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.IsLink.isBridge_iff_connectedComponentOf_deleteEdges_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.Reachable.edgeCut_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/EdgeCut/Basic.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:bond-connected-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.deleteEdgeComponentMap",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+  "kind": "def",
+  "line": 151,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.deleteEdgeComponentMap_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Graph.isBridge_ofSimpleGraph_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/OfSimpleGraph.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:bridge"
   ],
   "sha256": null,
   "group": 2,
@@ -267311,6 +268144,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IncidenceAlgebra.sum_Iic_sum_Iic_mu_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:order-moebius-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "InnerProductSpace.HarmonicOnNhd.analyticOnNhd",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Analytic.lean",
@@ -268324,6 +269170,19 @@
   "line": 91,
   "labels": [
    "prop:artinian-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsSemireal.exists_linearOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Ring/Ordering/Semireal.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:domain-orderable"
   ],
   "sha256": null,
   "group": 2,
@@ -273334,6 +274193,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matroid.delete_eRk_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Matroid/Minor/Rank.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "rem:matroid-rank-minors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matroid.eRk_contract_add_eRk",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Matroid/Minor/Rank.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "rem:matroid-rank-minors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasurableSet.exists_nat_bool_injection_of_not_countable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
@@ -274869,6 +275754,59 @@
   "line": 49,
   "labels": [
    "cor:maximal-ideals-polynomial-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Nat.Partition.Dominates",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Enumerative/Partition/Dominance.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:dominance-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Nat.Partition.card_conjugate_parts",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Enumerative/Partition/Conjugate.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "cor:partitions-at-most-k-parts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Nat.Partition.card_filter_lt_rowLen_conjugate",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Enumerative/Partition/Conjugate.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:conjugate-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Nat.Partition.sup_conjugate_parts",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Enumerative/Partition/Conjugate.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "cor:partitions-at-most-k-parts",
+   "prop:conjugate-partition"
   ],
   "sha256": null,
   "group": 2,
@@ -278075,6 +279013,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Quiver.Path.exists_nodup_addWeight_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Quiver/Path/LoopErasure.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "cor:quiver-path-distinct"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Quiver.StronglyConnectedComponent.instPartialOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Quiver/StronglyConnectedComponent.lean",
+  "kind": "instance",
+  "line": 76,
+  "labels": [
+   "prop:condensation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Quiver.StronglyConnectedComponent.mk_le_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Quiver/StronglyConnectedComponent.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:condensation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "RankCondition.of_ringHom",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/InvariantBasisNumber.lean",
@@ -279356,6 +280333,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SemistandardYoungTableau.content",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:kostka-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SemistandardYoungTableau.eq_highestWeight_of_content_eq_rowLen",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:kostka-dominance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SemistandardYoungTableau.le_entry",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:highest-weight-tableau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Set.Countable.exists_polishSpace_forall_isClopen",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean",
@@ -280282,6 +281298,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.Copy.cliqueNum_le",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Clique/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.IsBipartite.isTotallyUnimodular_incMatrix",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean",
@@ -280321,6 +281350,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SimpleGraph.Subgraph.IsMatching.encard_verts",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:matching-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SimpleGraph.Subgraph.IsMatching.ncard_le_ncard_biUnion_neighborSet",
   "source": "tauceti",
   "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
@@ -280328,6 +281370,58 @@
   "line": 340,
   "labels": [
    "cor:hall-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsMatching.ncard_verts",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:matching-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.card_le_chromaticNumber_mul_indepNum",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/IndepNum.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:chromatic-number-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.indepNum_add_vertexCoverNum_eq_enatCard",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:vertex-cover-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SimpleGraph.isBipartite_iff_forall_isCycle_even_length",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:bipartite-odd-cycles"
   ],
   "sha256": null,
   "group": 2,
@@ -285634,7 +286728,86 @@
   "kind": "structure",
   "line": 85,
   "labels": [
+   "def:convex-subgroup",
    "thm:convex-subgroups-and-prime-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.closure_le",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:convex-chain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.closure_singleton_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "prop:convex-chain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.le_maxAvoid",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "theorem",
+  "line": 453,
+  "labels": [
+   "def:skeleton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.le_total",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "prop:convex-chain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.maxAvoid",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "def",
+  "line": 428,
+  "labels": [
+   "def:skeleton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.mem_maxAvoid_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "theorem",
+  "line": 440,
+  "labels": [
+   "def:skeleton"
   ],
   "sha256": null,
   "group": 2,
@@ -285647,7 +286820,47 @@
   "kind": "theorem",
   "line": 566,
   "labels": [
+   "prop:archimedean-no-convex",
    "prop:rank-one-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.quotientIsOrderedMonoid",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "instance",
+  "line": 621,
+  "labels": [
+   "prop:convex-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.quotientLinearOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "instance",
+  "line": 599,
+  "labels": [
+   "prop:convex-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexSubgroup.quotient_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+  "kind": "theorem",
+  "line": 606,
+  "labels": [
+   "prop:convex-quotient"
   ],
   "sha256": null,
   "group": 2,
@@ -285810,6 +287023,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Design.IsTwoDesign",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/Basic.lean",
+  "kind": "structure",
+  "line": 89,
+  "labels": [
+   "def:block-design"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Design.IsTwoDesign.card_blocks_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/Basic.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "cor:design-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Design.IsTwoDesign.card_blocks_through_eq_replication",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "cor:design-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Design.IsTwoDesign.isSymmetricDesign_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/Basic.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:projective-plane-design"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Design.IsTwoDesign.rank_incMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/Basic.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "thm:fisher-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Design.IsTwoDesign.replication_mul_sub_one",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/Basic.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "cor:design-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Design.isSymmetricDesign_of_projectivePlane",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/ProjectivePlane.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:projective-plane-design"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Design.nonempty_projectivePlane_of_isSymmetricDesign",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Design/ProjectivePlane.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:projective-plane-design"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Divisor.degree_principal",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/Divisor/ProductFormula.lean",
@@ -285817,6 +287134,19 @@
   "line": 251,
   "labels": [
    "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DominanceOrder.partitionPartialOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Enumerative/Partition/Dominance.lean",
+  "kind": "instance",
+  "line": 129,
+  "labels": [
+   "def:dominance-order"
   ],
   "sha256": null,
   "group": 2,
@@ -292858,6 +294188,32 @@
   "line": 194,
   "labels": [
    "thm:difference-quotient-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasRieszInterpolation.exists_decomposition_sum",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/DimensionGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "lem:riesz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasRieszInterpolation.of_semilatticeSup",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Order/Group/DimensionGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "lem:riesz"
   ],
   "sha256": null,
   "group": 2,
@@ -305072,6 +306428,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.StandardYoungTableau",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/StandardTableau/Basic.lean",
+  "kind": "structure",
+  "line": 36,
+  "labels": [
+   "def:kostka-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.StarHomotopyEquiv.unitizationKZeroEquiv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Homotopy/KTheory.lean",
@@ -312777,6 +314146,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.card_kneserStar",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:erdos-ko-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_le_of_isIndepSet_kneserGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:erdos-ko-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.card_rootsOfUnity_dvd",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/RootsOfUnity/Basic.lean",
@@ -313163,6 +314558,19 @@
   "line": 133,
   "labels": [
    "def:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.coeff_diagramSchurPoly",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:kostka-symmetric"
   ],
   "sha256": null,
   "group": 2,
@@ -313899,6 +315307,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.diagramKostkaNumber",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+  "kind": "def",
+  "line": 227,
+  "labels": [
+   "def:kostka-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.diagramKostkaNumber_rowLen",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "thm:kostka-dominance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.diagramSchurPoly",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "thm:kostka-symmetric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Convex/Subgradient/Image.lean",
@@ -314076,6 +315523,19 @@
   "line": 159,
   "labels": [
    "ex:dixmier-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dominates_of_kostkaNumber_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:kostka-dominance"
   ],
   "sha256": null,
   "group": 2,
@@ -315988,6 +317448,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.fwdDiff_iter_pow_apply_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Group/ForwardDiff.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:stirling-surjections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.gauss_quadraticChar_zmod",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean",
@@ -317486,6 +318959,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.indepNum_kneserGraph",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:erdos-ko-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.index_sl2ZModThreeQuaternionSubgroup",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean",
@@ -318636,6 +320122,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isIndepSet_kneserStar",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:erdos-ko-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isIrreducible_blockRepresentation",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
@@ -319304,6 +320803,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isSymmetric_diagramSchurPoly",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Symmetric.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:kostka-symmetric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isTorsionFreeKleinian_bianchiGamma",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/Bianchi/Kleinian.lean",
@@ -319664,6 +321176,19 @@
   "line": 54,
   "labels": [
    "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kneserStar",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "thm:erdos-ko-rado"
   ],
   "sha256": null,
   "group": 2,
@@ -323926,6 +325451,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.sum_le_sum_take_rowLens_of_diagramKostkaNumber_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:kostka-dominance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sum_quadraticChar_add_mul_add",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
@@ -323959,6 +325497,19 @@
   "line": 317,
   "labels": [
    "thm:bessaga-pelczynski-c0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.summable_norm_catalan_mul_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecificLimits/Catalan.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:catalan-generating-function"
   ],
   "sha256": null,
   "group": 2,
@@ -324522,6 +326073,19 @@
   "line": 107,
   "labels": [
    "cor:trace-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tsum_catalan_mul_pow_sq_mul_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecificLimits/Catalan.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:catalan-generating-function"
   ],
   "sha256": null,
   "group": 2,
