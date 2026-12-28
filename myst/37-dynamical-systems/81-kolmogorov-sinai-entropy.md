@@ -601,13 +601,13 @@ give the same limit of the mean entropies if both limits are finite, so that the
 automorphisms and flows is also contained, without definite results, in a diploma thesis of D. Z. Arov, which was defended at the University
 of Odessa in the spring of 1957 (p. 755, remark 2 of {cite}`Kolmogorov1959`). We have not seen this thesis.
 
-In the same issue of the journal Sinai defined the entropy for all automorphisms of Lebesgue spaces, as the supremum over the finite
-partitions of the limits in {prf:ref}`thm-entropy-of-a-partition-as-a-limit` (p. 768 of {cite}`Sinai1959`). For the existence of these
-limits Sinai and, in the same year, Rokhlin refer to an article of Khinchin of 1956 on information theory {cite:p}`Khinchin1956` (p. 768 of
-{cite}`Sinai1959`) (Section 3, p. 981 of {cite}`Rokhlin1959`), which we have not seen. By the theorems of Sinai's note a finite partition
-gives the entropy of the automorphism if its images generate the $\sigma$-algebra (Theorem 1 with its corollary, pp. 768–769 of
-{cite}`Sinai1959`), and the entropy of the power $T^k$ is $|k|$ times the entropy of $T$ for every integer $k$ (Theorem 3, p. 769 of
-{cite}`Sinai1959`). The note also derives the formula for the entropy of the ergodic automorphisms of the two-dimensional torus (§ 3, pp.
+In the issue of the journal that contains this note Sinai defined the entropy for all automorphisms of Lebesgue spaces, as the supremum over
+the finite partitions of the limits in {prf:ref}`thm-entropy-of-a-partition-as-a-limit` (p. 768 of {cite}`Sinai1959`). For the existence of
+these limits Sinai (p. 768 of {cite}`Sinai1959`) and, in the same year, Rokhlin (Section 3, p. 981 of {cite}`Rokhlin1959`) refer to an
+article of Khinchin of 1956 on information theory {cite:p}`Khinchin1956`. We have not seen this article. By the theorems of Sinai's note a
+finite partition gives the entropy of the automorphism if its images generate the $\sigma$-algebra (Theorem 1 with its corollary, pp.
+768–769 of {cite}`Sinai1959`), and the entropy of the power $T^k$ is $|k|$ times the entropy of $T$ for every integer $k$ (Theorem 3, p. 769
+of {cite}`Sinai1959`). The note also derives the formula for the entropy of the ergodic automorphisms of the two-dimensional torus (§ 3, pp.
 769–771 of {cite}`Sinai1959`).
 
 Also in 1959, Rokhlin replaced the finite partitions by the countable partitions of finite entropy and remarked that the supremum is the

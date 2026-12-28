@@ -272,7 +272,8 @@ The condition on the $\sigma$-algebra in (2) cannot be omitted. In the next exam
 on a circle of its own, but the sets of the $\sigma$-algebra are so few that the mixture gives every one of them the measure $0$ or $1$.
 
 \begin{example}[Mixtures on a space that is not countably generated]\label{ex:entropy-of-a-mixture-without-countable-generation}
-\uses{def:kolmogorov-sinai-entropy, def:transition-kernel, def:composition-of-kernels, def:countably-generated, def:circle-group}
+\uses{def:kolmogorov-sinai-entropy, def:transition-kernel, def:composition-of-kernels, def:countably-generated, def:circle-group,
+  def:haar-measure}
 Let $X=[0,1]\times\mathbb{T}$ with $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and let $A_p=\{u\in\mathbb{T}:(p,u)\in A\}$ for $A\subseteq X$ and
 $p\in[0,1]$. Let $\mathcal{A}$ be the set of the sets $A\subseteq X$ with the following two properties: $A_p$ is a Borel set for every
 $p\in[0,1]$, and there is a countable set $S\subseteq[0,1]$ such that $A_p=\varnothing$ for all $p\in[0,1]\setminus S$ or $A_p=\mathbb{T}$
@@ -300,10 +301,10 @@ The set function $\kappa(p)$ is a probability measure. For $A\in\mathcal{A}$ the
 or $1$ outside a countable set, and so it is a Borel function. Hence $\kappa$ is a probability kernel. Since $D$ preserves $\lambda$
 (Example~\ref{ex:entropy-of-affine-circle-maps}), we have $\kappa(p)(T^{-1}(A))=\lambda(D^{-1}(A_p))=\lambda(A_p)=\kappa(p)(A)$.
 
-Let $p\in[0,1]$. For every Borel set $B\subseteq\mathbb{T}$ the set $\{p\}\times B$ belongs to $\mathcal{A}$, with $S=\{p\}$. So
-$(p,u)\mapsto u$ is a bijection of the conull set $\{p\}\times\mathbb{T}$ onto $\mathbb{T}$ that is measurable in both directions, and it is
-an isomorphism modulo null sets from $T$, for the measure $\kappa(p)$, to $D$, for the measure $\lambda$. By
-Corollary~\ref{cor:measure-entropy-is-an-isomorphism-invariant} and Example~\ref{ex:entropy-of-affine-circle-maps} we have
+Let $p\in[0,1]$. For every Borel set $B\subseteq\mathbb{T}$ the set $\{p\}\times B$ belongs to $\mathcal{A}$, with $S=\{p\}$, and $A_p$ is a
+Borel set for every $A\in\mathcal{A}$. So $(p,u)\mapsto u$ is a bijection of the conull set $\{p\}\times\mathbb{T}$ onto $\mathbb{T}$ that
+is measurable in both directions, and it is an isomorphism modulo null sets from $T$, for the measure $\kappa(p)$, to $D$, for the measure
+$\lambda$. By Corollary~\ref{cor:measure-entropy-is-an-isomorphism-invariant} and Example~\ref{ex:entropy-of-affine-circle-maps} we have
 $h_{\kappa(p)}(T)=h_\lambda(D)=\log2$.
 
 Let $\mu=\kappa\bullet\varrho$ and $A\in\mathcal{A}$. Since countable sets are null sets for $\varrho$, the number
@@ -342,7 +343,7 @@ measure. So for a measurable map of a standard Borel space the supremum of the e
 the supremum over the ergodic ones.
 
 \begin{example}[Random multiplication]\label{ex:mixture-of-multiplications}
-\uses{def:kolmogorov-sinai-entropy, def:circle-group}
+\uses{def:kolmogorov-sinai-entropy, def:circle-group, def:haar-measure}
 Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, let $K$ be the set of the integers
 $k\geq2$, let $p_k\geq0$ be numbers with $\sum_{k\in K}p_k=1$, and let $X=K\times\mathbb{T}$. The map $T(k,u)=(k,ku)$ of $X$ preserves the
 measure $\mu=\sum_{k\in K}p_k\,\delta_k\otimes\lambda$, and

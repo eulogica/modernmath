@@ -306,10 +306,10 @@ The set function $\kappa(p)$ is a probability measure. For $A\in\mathcal{A}$ the
 or $1$ outside a countable set, and so it is a Borel function. Hence $\kappa$ is a probability kernel. Since $D$ preserves $\lambda$
 ({prf:ref}`ex-entropy-of-affine-circle-maps`), we have $\kappa(p)(T^{-1}(A))=\lambda(D^{-1}(A_p))=\lambda(A_p)=\kappa(p)(A)$.
 
-Let $p\in[0,1]$. For every Borel set $B\subseteq\mathbb{T}$ the set $\{p\}\times B$ belongs to $\mathcal{A}$, with $S=\{p\}$. So
-$(p,u)\mapsto u$ is a bijection of the conull set $\{p\}\times\mathbb{T}$ onto $\mathbb{T}$ that is measurable in both directions, and it is
-an isomorphism modulo null sets from $T$, for the measure $\kappa(p)$, to $D$, for the measure $\lambda$. By
-{prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant` and {prf:ref}`ex-entropy-of-affine-circle-maps` we have
+Let $p\in[0,1]$. For every Borel set $B\subseteq\mathbb{T}$ the set $\{p\}\times B$ belongs to $\mathcal{A}$, with $S=\{p\}$, and $A_p$ is a
+Borel set for every $A\in\mathcal{A}$. So $(p,u)\mapsto u$ is a bijection of the conull set $\{p\}\times\mathbb{T}$ onto $\mathbb{T}$ that
+is measurable in both directions, and it is an isomorphism modulo null sets from $T$, for the measure $\kappa(p)$, to $D$, for the measure
+$\lambda$. By {prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant` and {prf:ref}`ex-entropy-of-affine-circle-maps` we have
 $h_{\kappa(p)}(T)=h_\lambda(D)=\log2$.
 
 Let $\mu=\kappa\bullet\varrho$ and $A\in\mathcal{A}$. Since countable sets are null sets for $\varrho$, the number
