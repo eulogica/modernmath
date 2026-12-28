@@ -3,12 +3,19 @@
   title: Computer science
   topics: computation, algorithms, data, and artificial intelligence
   description: >-
-    Computer science: computer systems, software, data, the theory of computing, artificial
-    intelligence, and algorithms: the area 68-XX of MSC2020.
+    Computer science: quantum query complexity, and computer systems, software, data, the
+    theory of computing, artificial intelligence, and algorithms.
   about:
     - >-
-      This area is for the mathematics of computers and of computation: the organization of
-      computer systems, programming languages, data structures and databases, models of
+      How many queries does an algorithm need to compute a Boolean function of its input? The
+      pages of this area treat the
+      [queries of a quantum algorithm](68-computer-science/01-quantum-query-models), which can
+      read a superposition of the bits of the input, and the
+      [number of queries](68-computer-science/02-quantum-query-complexity) that suffices for
+      every Boolean function if a small error is allowed.
+    - >-
+      This area is also for the mathematics of computers and of computation: the organization
+      of computer systems, programming languages, data structures and databases, models of
       computation and complexity, formal languages, artificial intelligence, algorithms, and
       the use of computers in mathematics itself.
     - >-
@@ -46,15 +53,23 @@
       databases, information retrieval, encryption, privacy, and coding.
 68Qxx:
   title: Theory of computing
-  topics: models of computation, complexity classes, and formal languages
+  topics: quantum query complexity
   description: >-
-    Models of computation, complexity classes, and formal languages: the sub-area 68Qxx of
-    MSC2020 and its subjects.
+    The theory of computing: quantum query models for Boolean functions, and the number of
+    quantum queries that suffice at small error.
   about:
     - >-
-      This sub-area is for the theory of computing: models of computation, circuits,
-      complexity classes, quantum computing, algorithmic information theory, formal languages
-      and automata, semantics, verification, and concurrency.
+      A [quantum query](68-computer-science/01-quantum-query-models) reads a bit of the input
+      at an index that can itself be in a superposition. For example, one query suffices to
+      decide whether two bits agree. The queries can be made in succession or in parallel.
+    - >-
+      The [number of queries](68-computer-science/02-quantum-query-complexity) that suffice to
+      compute any one Boolean function depends on the error that is allowed. At a fixed error
+      below one tenth it exceeds half the number of the input bits by an amount of the order
+      of the square root of this number.
+    - >-
+      This sub-area is also for circuits, complexity classes, algorithmic information theory,
+      formal languages, semantics, verification, and concurrency.
     - >-
       [Automata and regular languages](03-mathematical-logic/44-automata-regular-languages)
       are treated in the area [Mathematical logic and foundations](03-XX).

@@ -198,6 +198,11 @@ stem	primary	secondary	note
 11-number-theory/28-primes-arithmetic-progressions	11N13	11M20 11N05	the values of L-functions at 1 (11M20); the sum of the reciprocals of the primes (11N05)
 11-number-theory/29-lattice-points-in-convex-sets	11H06	52C07 11J13	lattices and convex bodies (52C07); simultaneous approximation of real numbers (11J13)
 11-number-theory/30-dual-lattices	11H06	11E12 11R29	quadratic forms over global rings (11E12); discriminants (11R29)
+11-number-theory/34-reciprocal-polynomials	11C08	11R09 11B83	reversal and sign sequences
+11-number-theory/31-integer-matrices-and-rational-conjugacy	11C20	15B36 15A21	rational conjugacy and height
+11-number-theory/32-prescribed-characteristic-polynomial	11C20	11F72 11H06	orbit counts and trace estimates
+11-number-theory/33-reducible-characteristic-polynomial	11C20	11H06 11R32	invariant sublattices and reducibility
+11-number-theory/35-random-littlewood-polynomials	11R09	11C08 60C05	irreducibility of random sign polynomials
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -363,6 +368,9 @@ stem	primary	secondary	note
 20-group-theory/33-unitary-orthogonal-and-symplectic-groups	20H20	15A63 11E57	bilinear and Hermitian forms (15A63); classical groups (11E57)
 20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
 20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
+20-group-theory/34-effective-homology-seminorms	20J06	03D78 03D25	computable upper bounds on group homology
+20-group-theory/35-prescribing-group-homology	20J06	20F05 55N10	prescribed homology of finitely presented groups
+20-group-theory/36-universal-embeddings-bounded-cohomology	20J06	20F05 20F65	isometric embeddings in bounded cohomology
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -850,6 +858,7 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
 57-manifolds-and-cell-complexes/07-hyperbolic-manifolds	57N16	53C20 22E40 57M10 30F40	curvature and completeness (53C20); discrete groups of isometries (22E40); universal coverings (57M10); Kleinian groups (30F40)
 57-manifolds-and-cell-complexes/08-rigidity-and-volume	57K32	53C24 57N16 57K30 20F34	rigidity (53C24); hyperbolic manifolds of higher dimension (57N16); Haken manifolds (57K30); fundamental groups (20F34)
+57-manifolds-and-cell-complexes/09-fixed-group-volume-spectrum	57N65	20J06 03D78 57R19	simplicial volume with prescribed fundamental group
 58-global-analysis/01-smooth-manifolds	58A05	57R55	differentiable structures in differential topology (57R55)
 58-global-analysis/02-smooth-maps-diffeomorphisms	58A05	58C25 57R50	differentiable maps on manifolds (58C25); diffeomorphisms in differential topology (57R50)
 58-global-analysis/03-tangent-bundle	58A05	58C20 58C15 57R22	differentiation on manifolds (58C20); the inverse function theorem (58C15); vector bundles in differential topology (57R22)
@@ -877,5 +886,7 @@ stem	primary	secondary	note
 60-probability/20-kolmogorov-continuity-theorem	60G17	60G05	finite-dimensional distributions (60G05)
 60-probability/21-brownian-motion	60J65	60G15 60G17	Gaussian processes (60G15); properties of the paths (60G17)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
+68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
+68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
