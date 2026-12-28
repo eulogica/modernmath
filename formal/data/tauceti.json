@@ -211,6 +211,14 @@
    "start": 104,
    "kind": "theorem"
   },
+  "AddCircle.mfderiv_generalLinearGroup_smul_apply": {
+   "file": "TauCeti/Geometry/Manifold/Instances/AddCircle/Torus.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.AddCircle.Torus",
+   "line": 305,
+   "end": 309,
+   "start": 302,
+   "kind": "theorem"
+  },
   "AddCircle.natCard_torsionBy": {
    "file": "TauCeti/Algebra/AddCircle.lean",
    "module": "TauCeti.Algebra.AddCircle",
@@ -972,6 +980,14 @@
    "line": 534,
    "end": 542,
    "start": 531,
+   "kind": "theorem"
+  },
+  "Bundle.RiemannianMetric.exists_sqrt_inner_le_mul_norm_and_norm_le_mul_sqrt_inner": {
+   "file": "TauCeti/Topology/VectorBundle/Riemannian/Comparison.lean",
+   "module": "TauCeti.Topology.VectorBundle.Riemannian.Comparison",
+   "line": 275,
+   "end": 290,
+   "start": 271,
    "kind": "theorem"
   },
   "CFC.continuousOn_rpow_prod": {
@@ -3532,6 +3548,62 @@
    "line": 205,
    "end": 227,
    "start": 201,
+   "kind": "theorem"
+  },
+  "ContinuousLinearEquiv.hyperbolicSplittingSingletonZero": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Linear",
+   "line": 111,
+   "end": 135,
+   "start": 106,
+   "kind": "def"
+  },
+  "ContinuousLinearEquiv.isHyperbolicSet_singleton_zero_toContDiffDiffeomorph": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Linear",
+   "line": 151,
+   "end": 158,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "ContinuousLinearEquiv.mem_stable_iff_exists_bound_norm_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Linear",
+   "line": 89,
+   "end": 94,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "ContinuousLinearEquiv.mem_unstable_iff_exists_bound_norm_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Linear",
+   "line": 98,
+   "end": 104,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_apply_eq_rotation": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Linear",
+   "line": 181,
+   "end": 198,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_forall_norm_iterate_le": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Linear",
+   "line": 163,
+   "end": 174,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_norm_map": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Linear",
+   "line": 216,
+   "end": 223,
+   "start": 212,
    "kind": "theorem"
   },
   "ContinuousLinearEquiv.surjective_inclusionInDoubleDual_iff": {
@@ -9641,6 +9713,14 @@
    "start": 50,
    "kind": "theorem"
   },
+  "IsCompact.exists_pos_bound_norm_mfderiv": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/DerivativeBound.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.DerivativeBound",
+   "line": 73,
+   "end": 81,
+   "start": 71,
+   "kind": "theorem"
+  },
   "IsCompact.harnack_inequality": {
    "file": "TauCeti/Analysis/PDE/Harnack/Basic.lean",
    "module": "TauCeti.Analysis.PDE.Harnack.Basic",
@@ -11337,6 +11417,14 @@
    "start": 30,
    "kind": "theorem"
   },
+  "LinearMap.exists_equiv_norm_inv_pow_apply_le_mul_pow_of_one_lt_aroots": {
+   "file": "TauCeti/Analysis/Normed/Operator/SpectralPower.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SpectralPower",
+   "line": 90,
+   "end": 131,
+   "start": 88,
+   "kind": "theorem"
+  },
   "LinearMap.exists_isCompl_restrict_aroots_norm_le_one": {
    "file": "TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean",
    "module": "TauCeti.LinearAlgebra.Charpoly.SpectralSplit",
@@ -11359,6 +11447,14 @@
    "line": 84,
    "end": 98,
    "start": 80,
+   "kind": "theorem"
+  },
+  "LinearMap.exists_norm_pow_apply_le_mul_pow_of_aroots_lt_one": {
+   "file": "TauCeti/Analysis/Normed/Operator/SpectralPower.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.SpectralPower",
+   "line": 74,
+   "end": 86,
+   "start": 72,
    "kind": "theorem"
   },
   "LinearMap.exists_norm_pow_apply_le_of_aroots": {
@@ -21340,6 +21436,22 @@
    "start": 189,
    "kind": "theorem"
   },
+  "TauCeti.BundleSubspace.continuousOn_projectionInCoordinates": {
+   "file": "TauCeti/Topology/VectorBundle/Complementary/Projection.lean",
+   "module": "TauCeti.Topology.VectorBundle.Complementary.Projection",
+   "line": 267,
+   "end": 270,
+   "start": 265,
+   "kind": "theorem"
+  },
+  "TauCeti.BundleSubspace.isLocallyConstant_finrank": {
+   "file": "TauCeti/Topology/VectorBundle/Complementary/Projection.lean",
+   "module": "TauCeti.Topology.VectorBundle.Complementary.Projection",
+   "line": 275,
+   "end": 295,
+   "start": 273,
+   "kind": "theorem"
+  },
   "TauCeti.CARAlgebra": {
    "file": "TauCeti/Analysis/CStarAlgebra/CARAlgebra.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.CARAlgebra",
@@ -23260,6 +23372,30 @@
    "start": 53,
    "kind": "theorem"
   },
+  "TauCeti.Examples.catCLE_vMinus": {
+   "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean",
+   "module": "TauCeti.Examples.Dynamics.HyperbolicSet.Linear.InverseIterate",
+   "line": 127,
+   "end": 132,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.catCLE_vPlus": {
+   "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean",
+   "module": "TauCeti.Examples.Dynamics.HyperbolicSet.Linear.InverseIterate",
+   "line": 119,
+   "end": 124,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.catSplitting": {
+   "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean",
+   "module": "TauCeti.Examples.Dynamics.HyperbolicSet.Linear.InverseIterate",
+   "line": 179,
+   "end": 194,
+   "start": 177,
+   "kind": "def"
+  },
   "TauCeti.Examples.hasStrongSpecification_shift_piNat": {
    "file": "TauCeti/Examples/Dynamics/Specification/FullShift.lean",
    "module": "TauCeti.Examples.Dynamics.Specification.FullShift",
@@ -23282,6 +23418,14 @@
    "line": 95,
    "end": 125,
    "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.not_isHyperbolicSet_rotation": {
+   "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Rotation.lean",
+   "module": "TauCeti.Examples.Dynamics.HyperbolicSet.Rotation",
+   "line": 42,
+   "end": 45,
+   "start": 41,
    "kind": "theorem"
   },
   "TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower": {
@@ -26996,6 +27140,14 @@
    "start": 432,
    "kind": "theorem"
   },
+  "TauCeti.HasLocalSubbundleFrames.vectorBundle": {
+   "file": "TauCeti/Topology/VectorBundle/Subbundle.lean",
+   "module": "TauCeti.Topology.VectorBundle.Subbundle",
+   "line": 765,
+   "end": 770,
+   "start": 762,
+   "kind": "theorem"
+  },
   "TauCeti.HasMinMaxLowerBound.exists_singularValue_le_compression": {
    "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean",
    "module": "TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax",
@@ -27724,6 +27876,222 @@
    "start": 218,
    "kind": "theorem"
   },
+  "TauCeti.HyperbolicSplitting": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Basic",
+   "line": 82,
+   "end": 103,
+   "start": 74,
+   "kind": "structure"
+  },
+  "TauCeti.HyperbolicSplitting.changeMetric": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.MetricChange",
+   "line": 77,
+   "end": 91,
+   "start": 73,
+   "kind": "def"
+  },
+  "TauCeti.HyperbolicSplitting.changeMetric_rate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.MetricChange",
+   "line": 109,
+   "end": 112,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.changeMetric_stable": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.MetricChange",
+   "line": 116,
+   "end": 119,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.changeMetric_unstable": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.MetricChange",
+   "line": 123,
+   "end": 126,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.eq_zero_of_forall_norm_mfderiv_iterate_le": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 213,
+   "end": 218,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_stable": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Closed",
+   "line": 134,
+   "end": 138,
+   "start": 132,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_unstable": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Closed",
+   "line": 142,
+   "end": 145,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.isClosed_stableBundle": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Closed",
+   "line": 118,
+   "end": 122,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.isClosed_unstableBundle": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Closed",
+   "line": 127,
+   "end": 130,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Inverse",
+   "line": 99,
+   "end": 121,
+   "start": 95,
+   "kind": "def"
+  },
+  "TauCeti.HyperbolicSplitting.map": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Conjugacy",
+   "line": 120,
+   "end": 147,
+   "start": 116,
+   "kind": "def"
+  },
+  "TauCeti.HyperbolicSplitting.map_stable_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Inverse",
+   "line": 84,
+   "end": 87,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.map_unstable_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Inverse",
+   "line": 90,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.mem_stable_iff_exists_bound_norm_mfderiv_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 130,
+   "end": 162,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.mem_stable_iff_tendsto_norm_mfderiv_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 165,
+   "end": 171,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.mem_unstable_iff_exists_bound_norm_mfderiv_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 204,
+   "end": 207,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.mem_unstable_iff_tendsto_norm_mfderiv_iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 221,
+   "end": 224,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.rate_map": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Conjugacy",
+   "line": 160,
+   "end": 161,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.stableBundle": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Closed",
+   "line": 61,
+   "end": 62,
+   "start": 59,
+   "kind": "def"
+  },
+  "TauCeti.HyperbolicSplitting.stableBundle_eq": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Closed",
+   "line": 104,
+   "end": 112,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.stable_eq_at": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 174,
+   "end": 179,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.stable_map": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Conjugacy",
+   "line": 166,
+   "end": 169,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.symm": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 188,
+   "end": 201,
+   "start": 186,
+   "kind": "def"
+  },
+  "TauCeti.HyperbolicSplitting.unstableBundle": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Closed",
+   "line": 66,
+   "end": 67,
+   "start": 64,
+   "kind": "def"
+  },
+  "TauCeti.HyperbolicSplitting.unstable_eq_at": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 228,
+   "end": 232,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "TauCeti.HyperbolicSplitting.unstable_map": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Conjugacy",
+   "line": 174,
+   "end": 177,
+   "start": 171,
+   "kind": "theorem"
+  },
   "TauCeti.Hyperboloid.lorentzForm_self_pos": {
    "file": "TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean",
    "module": "TauCeti.Geometry.Hyperbolic.Hyperboloid.Tangent",
@@ -28211,6 +28579,38 @@
    "end": 77,
    "start": 63,
    "kind": "def"
+  },
+  "TauCeti.IsAnosov": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Basic",
+   "line": 114,
+   "end": 115,
+   "start": 112,
+   "kind": "def"
+  },
+  "TauCeti.IsAnosov.iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Inverse",
+   "line": 150,
+   "end": 153,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.IsAnosov.of_riemannianMetric": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.MetricChange",
+   "line": 221,
+   "end": 231,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "TauCeti.IsAnosov.symm": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Inverse",
+   "line": 145,
+   "end": 147,
+   "start": 144,
+   "kind": "theorem"
   },
   "TauCeti.IsBarrier": {
    "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
@@ -29083,6 +29483,110 @@
    "end": 70,
    "start": 66,
    "kind": "def"
+  },
+  "TauCeti.IsHyperbolicSet": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Basic",
+   "line": 108,
+   "end": 110,
+   "start": 105,
+   "kind": "def"
+  },
+  "TauCeti.IsHyperbolicSet.biUnion_finset": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Union.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Union",
+   "line": 161,
+   "end": 171,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.eq_zero_of_forall_norm_mfderiv_iterate_le": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Uniqueness",
+   "line": 249,
+   "end": 254,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.exists_norm_le_mul_norm_add": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Projection.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Projection",
+   "line": 98,
+   "end": 103,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.exists_norm_projection_le": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Projection.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Projection",
+   "line": 108,
+   "end": 114,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.image_of_semiconj": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Conjugacy",
+   "line": 208,
+   "end": 222,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_stable": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Dimension.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Dimension",
+   "line": 91,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_unstable": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Dimension.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Dimension",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.iterate": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Inverse",
+   "line": 138,
+   "end": 142,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.of_riemannianMetric": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.MetricChange",
+   "line": 207,
+   "end": 217,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.subset": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Basic",
+   "line": 234,
+   "end": 238,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.symm": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Inverse",
+   "line": 129,
+   "end": 134,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "TauCeti.IsHyperbolicSet.union": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Union.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Union",
+   "line": 153,
+   "end": 158,
+   "start": 151,
+   "kind": "theorem"
   },
   "TauCeti.IsInfiniteProjection": {
    "file": "TauCeti/Analysis/CStarAlgebra/Projection/Infinite.lean",
@@ -43956,6 +44460,14 @@
    "start": 52,
    "kind": "theorem"
   },
+  "TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl": {
+   "file": "TauCeti/Topology/VectorBundle/ClosedComplementRank.lean",
+   "module": "TauCeti.Topology.VectorBundle.ClosedComplementRank",
+   "line": 131,
+   "end": 143,
+   "start": 128,
+   "kind": "theorem"
+  },
   "TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero": {
    "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
    "module": "TauCeti.Dynamics.Flow.LieBracket",
@@ -45988,6 +46500,22 @@
    "start": 125,
    "kind": "theorem"
   },
+  "TauCeti.hasLocalSubbundleFrames_ker": {
+   "file": "TauCeti/Topology/VectorBundle/ConstantRank.lean",
+   "module": "TauCeti.Topology.VectorBundle.ConstantRank",
+   "line": 74,
+   "end": 98,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "TauCeti.hasLocalSubbundleFrames_range": {
+   "file": "TauCeti/Topology/VectorBundle/ConstantRank.lean",
+   "module": "TauCeti.Topology.VectorBundle.ConstantRank",
+   "line": 104,
+   "end": 124,
+   "start": 100,
+   "kind": "theorem"
+  },
   "TauCeti.hasRNP_iff_finite_measures": {
    "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/Universal.lean",
    "module": "TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Universal",
@@ -47341,6 +47869,14 @@
    "line": 114,
    "end": 115,
    "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.isHyperbolicSet_refl_iff": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Basic",
+   "line": 269,
+   "end": 295,
+   "start": 266,
    "kind": "theorem"
   },
   "TauCeti.isHyperbolic_iff": {
@@ -50453,6 +50989,14 @@
    "line": 187,
    "end": 199,
    "start": 185,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isAnosov_refl": {
+   "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+   "module": "TauCeti.Dynamics.HyperbolicSet.Basic",
+   "line": 298,
+   "end": 301,
+   "start": 297,
    "kind": "theorem"
   },
   "TauCeti.not_isBarrier_lebesgueSpineDomain": {

@@ -24724,6 +24724,14 @@
    "start": 631,
    "kind": "theorem"
   },
+  "ContMDiff.continuous_tangentMap": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiffMFDeriv",
+   "line": 345,
+   "end": 348,
+   "start": 344,
+   "kind": "theorem"
+  },
   "ContMDiff.iff_comp_isImmersion": {
    "file": "Mathlib/Geometry/Manifold/Immersion.lean",
    "module": "Mathlib.Geometry.Manifold.Immersion",

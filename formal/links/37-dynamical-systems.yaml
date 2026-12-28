@@ -9073,3 +9073,334 @@ prop:stability-of-log-lipschitz-flows:
       The approximating fields need no regularity, as long as they have integral curves on [a, b] through all points
       at the time a.
     checked: 2026-12-28
+
+# Hyperbolic sets of diffeomorphisms and their splitting (pages 110 and 111, 28 December 2026).
+
+# Hyperbolic sets of diffeomorphisms (pages 110 and 111, 28 December 2026).
+
+# 110-hyperbolic-sets
+
+thm:hyperbolic-linear-maps:
+  - decl: [LinearMap.exists_isCompl_restrict_aroots_norm_le_one,
+      LinearMap.exists_norm_pow_apply_le_mul_pow_of_aroots_lt_one,
+      LinearMap.exists_equiv_norm_inv_pow_apply_le_mul_pow_of_one_lt_aroots,
+      LinearMap.eq_zero_of_forall_norm_pow_apply_le_of_hyperbolic]
+    source: tauceti
+    match: partial
+    note: >-
+      These are about endomorphisms of real vector spaces of finite dimension, the last three for normed spaces,
+      and the eigenvalues are the complex zeros of the characteristic polynomial. The first three together give
+      (a) ⇒ (b). The first one splits the space into two invariant subspaces, on which the eigenvalues have an
+      absolute value at most 1 and greater than 1. The second one, for eigenvalues of absolute value less than
+      1, is the estimate on the first subspace, and the third one is the estimate for the inverse on the second
+      subspace. Each of the two estimates has its own constant and rate, and the larger ones serve for both. The
+      fourth declaration is (a) ⇒ (c); the inverse of f is there a map g with f * g = 1. That (b) or (c) implies
+      (a) is not among them.
+    checked: 2026-12-28
+  - decl: [ContinuousLinearEquiv.mem_stable_iff_exists_bound_norm_iterate,
+      ContinuousLinearEquiv.mem_unstable_iff_exists_bound_norm_iterate]
+    source: tauceti
+    match: partial
+    note: >-
+      The description of S and U by bounded orbits, and with it (b) ⇒ (c), if the norm of V is given by an inner
+      product. The declarations are stated for the subspaces of every hyperbolic splitting of the linear map
+      over a set, and by hyperbolicSplittingSingletonZero in the same namespace the subspaces S and U of (b) are
+      such a splitting over {0}. The space may have infinite dimension.
+    checked: 2026-12-28
+
+def:hyperbolic-splitting:
+  - decl: TauCeti.HyperbolicSplitting
+    source: tauceti
+    match: definition
+    note: >-
+      A structure that contains the constant C, the rate, and the subspaces. The manifold is modelled on a real
+      normed space of any dimension, possibly with boundary, and it need not be a Hausdorff space or have a
+      countable base. The set Λ only has to satisfy f(Λ) ⊆ Λ, and the continuity of the metric is not a part of
+      this structure. The powers of f and of its inverse are iterates with exponents n : ℕ.
+    checked: 2026-12-28
+
+def:hyperbolic-set:
+  - decl: TauCeti.IsHyperbolicSet
+    source: tauceti
+    match: definition
+    note: >-
+      The set is compact, f(Λ) = Λ, the Riemannian metric is continuous, and there is a hyperbolic splitting
+      over Λ. The manifolds are those of TauCeti.HyperbolicSplitting, with a C¹ atlas.
+    checked: 2026-12-28
+
+def:anosov-diffeomorphism:
+  - decl: TauCeti.IsAnosov
+    source: tauceti
+    match: definition
+    note: >-
+      M is a compact space, and the set of all its points is a hyperbolic set of f. The continuity of the metric
+      is a part of the second condition.
+    checked: 2026-12-28
+
+prop:powers-of-the-derivative-on-a-hyperbolic-splitting:
+  - decl: [TauCeti.HyperbolicSplitting.map_stable_iterate, TauCeti.HyperbolicSplitting.map_unstable_iterate,
+      TauCeti.HyperbolicSplitting.symm]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the case n ≥ 0, for which f(Λ) ⊆ Λ is enough. The third one is the hyperbolic splitting
+      of the inverse of f, with the two families exchanged, and the first two for this splitting are the case n
+      ≤ 0. The case n = -1 is also stated alone, as map_stable_symm and map_unstable_symm in the same namespace.
+    checked: 2026-12-28
+
+prop:hyperbolic-sets-of-inverses-and-powers:
+  - decl: [TauCeti.HyperbolicSplitting.symm, TauCeti.HyperbolicSplitting.iterate, TauCeti.IsHyperbolicSet.symm,
+      TauCeti.IsHyperbolicSet.iterate, TauCeti.IsAnosov.symm, TauCeti.IsAnosov.iterate]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are definitions that construct the splittings of (1) and (2), with the constants and rates
+      of the statement; for the inverse the set Λ has to be mapped into itself by the inverse of f as well. The
+      other four are the last claims. The power is given as a C¹ diffeomorphism g whose map is the k-th iterate
+      of f, with k ≠ 0.
+    checked: 2026-12-28
+
+thm:stable-and-unstable-vectors:
+  - decl: [TauCeti.HyperbolicSplitting.mem_stable_iff_tendsto_norm_mfderiv_iterate,
+      TauCeti.HyperbolicSplitting.mem_stable_iff_exists_bound_norm_mfderiv_iterate,
+      TauCeti.HyperbolicSplitting.mem_unstable_iff_tendsto_norm_mfderiv_iterate,
+      TauCeti.HyperbolicSplitting.mem_unstable_iff_exists_bound_norm_mfderiv_iterate]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are item (1), for f(Λ) ⊆ Λ, and the other two are item (2), where the inverse of f has to
+      map Λ into itself as well. The metric need not be continuous.
+    checked: 2026-12-28
+
+cor:uniqueness-of-the-hyperbolic-splitting:
+  - decl: [TauCeti.HyperbolicSplitting.stable_eq_at, TauCeti.HyperbolicSplitting.unstable_eq_at]
+    source: tauceti
+    match: same
+    note: >-
+      The two splittings may be over different sets. For the stable subspaces it is enough that f maps both sets
+      into themselves. For the same set the declarations stable_eq and unstable_eq in the same namespace state
+      the equality of the families.
+    checked: 2026-12-28
+
+cor:tangent-vectors-with-bounded-orbits:
+  - decl: [TauCeti.HyperbolicSplitting.eq_zero_of_forall_norm_mfderiv_iterate_le,
+      TauCeti.IsHyperbolicSet.eq_zero_of_forall_norm_mfderiv_iterate_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the statement for a hyperbolic splitting over a set that f and the inverse of f
+      map into itself, and its metric need not be continuous. The second one is the case of a hyperbolic set.
+      One number B bounds the norms for the iterates of f and for those of its inverse.
+    checked: 2026-12-28
+
+prop:subsets-and-unions-of-hyperbolic-sets:
+  - decl: [TauCeti.IsHyperbolicSet.subset, TauCeti.IsHyperbolicSet.union,
+      TauCeti.IsHyperbolicSet.biUnion_finset]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (1). The other two are item (2), for two sets and for a family that is
+      indexed by a finite set. The splitting over the union, with the larger one of the two constants and the
+      larger one of the two rates, is TauCeti.HyperbolicSplitting.union.
+    checked: 2026-12-28
+
+lem:bounded-derivatives-on-compact-sets:
+  - decl: IsCompact.exists_pos_bound_norm_mfderiv
+    source: tauceti
+    match: general
+    note: >-
+      The map has to be continuously differentiable only at the points of K, and the manifolds may be modelled
+      on normed spaces of any dimension. The bound is one for the operator norms of the derivatives, which is
+      the inequality for all tangent vectors.
+    checked: 2026-12-28
+
+thm:conjugacy-of-hyperbolic-sets:
+  - decl: [TauCeti.IsHyperbolicSet.image_of_semiconj, TauCeti.HyperbolicSplitting.map,
+      TauCeti.HyperbolicSplitting.stable_map, TauCeti.HyperbolicSplitting.unstable_map,
+      TauCeti.HyperbolicSplitting.rate_map, IsCompact.exists_pos_bound_norm_mfderiv]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration says that the image is a hyperbolic set. The second one is a definition that
+      constructs the splitting over the image, with the constant A * C * B for given bounds A and B of the norms
+      of the derivatives of h on Λ and of its inverse on h(Λ), and the next three give its subspaces and its
+      rate. Such bounds exist by the last declaration, which is linked at
+      Lemma~\ref{lem:bounded-derivatives-on-compact-sets}.
+    checked: 2026-12-28
+
+cor:hyperbolic-sets-and-the-metric:
+  - decl: [TauCeti.IsHyperbolicSet.of_riemannianMetric, TauCeti.IsAnosov.of_riemannianMetric,
+      TauCeti.HyperbolicSplitting.changeMetric, TauCeti.HyperbolicSplitting.changeMetric_stable,
+      TauCeti.HyperbolicSplitting.changeMetric_unstable, TauCeti.HyperbolicSplitting.changeMetric_rate,
+      Bundle.RiemannianMetric.exists_sqrt_inner_le_mul_norm_and_norm_le_mul_sqrt_inner]
+    source: tauceti
+    match: same
+    note: >-
+      The first two state one implication for two arbitrary continuous metrics, and so also the converse. The
+      next four construct the splitting for the second metric, for given bounds of the norms on Λ by each other,
+      and say that its subspaces and its rate are those of the given splitting. Such bounds exist on every
+      compact set by the last declaration.
+    checked: 2026-12-28
+
+prop:hyperbolic-sets-of-linear-maps:
+  - decl: [ContinuousLinearEquiv.hyperbolicSplittingSingletonZero,
+      ContinuousLinearEquiv.isHyperbolicSet_singleton_zero_toContDiffDiffeomorph,
+      ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_forall_norm_iterate_le,
+      ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_apply_eq_rotation]
+    source: tauceti
+    match: partial
+    note: >-
+      The space is a real inner product space of any dimension. If there is a splitting as in condition (b) of
+      Theorem~\ref{thm:hyperbolic-linear-maps}, then the first declaration is the hyperbolic splitting over {0}
+      with these subspaces, and the second one says that {0} is a hyperbolic set. The third one says that no
+      nonempty set is hyperbolic if a vector other than 0 has bounded orbits under A and its inverse, and the
+      fourth one is item (2), if the eigenvalue of absolute value 1 is given by two vectors u and v, not both 0,
+      that A maps like the rotation by an angle θ. That {0} is the only nonempty hyperbolic set in item (1) is
+      not stated.
+    checked: 2026-12-28
+
+thm:hyperbolic-toral-automorphisms-are-anosov:
+  - decl: AddCircle.mfderiv_generalLinearGroup_smul_apply
+    source: tauceti
+    match: related
+    note: >-
+      The derivative of the toral automorphism of an integer matrix A at every point is multiplication by A, for
+      products of circles of the same length, which may be any positive number. The theorem itself was not found
+      in Tau Ceti.
+    checked: 2026-12-28
+
+ex:hyperbolic-sets:
+  - decl: [TauCeti.Examples.catCLE_vPlus, TauCeti.Examples.catCLE_vMinus, TauCeti.isHyperbolicSet_refl_iff,
+      TauCeti.not_isAnosov_refl, ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_norm_map,
+      TauCeti.Examples.not_isHyperbolicSet_rotation]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the eigenvectors of the matrix in item (1): with φ = (1+√5)/2 and ψ = (1-√5)/2 the
+      vectors (φ, 1) and (ψ, 1) have the eigenvalues φ² = (3+√5)/2 and ψ² = (3-√5)/2. The other four are cases
+      of item (2): the identity of a manifold whose model space is not 0, for which only the empty set is
+      hyperbolic, and which is not an Anosov diffeomorphism if the manifold is not empty; the linear isometries
+      of a real inner product space that is not 0; and the rotations of the plane about 0. The splitting for the
+      torus and item (3) are not among them.
+    checked: 2026-12-28
+  - decl: TauCeti.Examples.catSplitting
+    source: tauceti
+    match: related
+    note: >-
+      The hyperbolic splitting of the matrix of item (1) at the fixed point 0 of the plane, not of the torus,
+      for the constant 1 and the rate ψ² = (3-√5)/2.
+    checked: 2026-12-28
+
+# 111-hyperbolic-splitting
+
+thm:complementary-families-of-subspaces:
+  - decl: TauCeti.BundleSubspace.continuousOn_projectionInCoordinates
+    source: tauceti
+    match: same
+    note: >-
+      It is stated in every linear local trivialisation: there the matrices of the projections depend
+      continuously on the point. The families are given over a subset Λ of the base and are closed in the part
+      of the total space over Λ.
+    checked: 2026-12-28
+
+prop:local-bases-of-complementary-families:
+  - decl: [TauCeti.hasLocalSubbundleFrames_range, TauCeti.hasLocalSubbundleFrames_ker]
+    source: tauceti
+    match: partial
+    note: >-
+      The implication (a) ⇒ (b) if the dimension of V_b is the same number for all b. The two declarations, for
+      the homomorphism P, give the local bases of the images V_b and of the kernels W_b. They are stated for
+      homomorphisms of constant rank between vector bundles of finite rank over a complete field; the property
+      TauCeti.HasLocalSubbundleFrames is the existence of continuous local bases. The converse and the last
+      claim were not found.
+    checked: 2026-12-28
+
+cor:dimensions-of-complementary-families:
+  - decl: [TauCeti.BundleSubspace.isLocallyConstant_finrank,
+      TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl]
+    source: tauceti
+    match: same
+    note: >-
+      Both are stated for the first family, and the two families can be exchanged. The first one is for families
+      over a subset Λ of the base that are closed in the part of the total space over Λ. In the second one the
+      families are closed in the total space, the dimensions are constant near every point, and the bundle may
+      also be complex.
+    checked: 2026-12-28
+
+def:stable-and-unstable-bundle:
+  - decl: [TauCeti.HyperbolicSplitting.stableBundle, TauCeti.HyperbolicSplitting.unstableBundle]
+    source: tauceti
+    match: definition
+    note: >-
+      Subsets of the tangent bundle, for a set Λ with f(Λ) ⊆ Λ.
+    checked: 2026-12-28
+
+lem:continuity-of-the-tangent-map:
+  - decl: ContMDiff.continuous_tangentMap
+    source: mathlib
+    match: general
+    note: >-
+      It is stated for maps of class Cⁿ with 1 ≤ n between manifolds with a C¹ atlas that are modelled, possibly
+      with boundary, on normed spaces of any dimension over a nontrivially normed field, and that need not be
+      Hausdorff spaces. The tangent map is tangentMap in Mathlib.
+    checked: 2026-12-28
+
+thm:stable-and-unstable-bundles-are-closed:
+  - decl: [TauCeti.HyperbolicSplitting.stableBundle_eq, TauCeti.HyperbolicSplitting.isClosed_stableBundle,
+      TauCeti.HyperbolicSplitting.isClosed_unstableBundle]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (1), written as an equation for the stable bundle. The other two are item
+      (2). For the stable bundle f(Λ) ⊆ Λ is enough, and for the unstable bundle the inverse of f has to map Λ
+      into itself as well. The manifold may be modelled on a normed space of any dimension.
+    checked: 2026-12-28
+
+thm:continuity-of-the-hyperbolic-splitting:
+  - decl: [TauCeti.BundleSubspace.continuousOn_projectionInCoordinates,
+      TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_stable,
+      TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_unstable]
+    source: tauceti
+    match: general
+    note: >-
+      The theorem is the first declaration for the tangent bundle and the subspaces of a hyperbolic splitting,
+      in every linear local trivialisation. The other two say that its hypotheses hold if Λ is closed, as a
+      compact subset of a Hausdorff space is, and is mapped into itself by the inverse of f. The first
+      declaration is about all vector bundles of finite rank.
+    checked: 2026-12-28
+
+cor:local-bases-of-the-hyperbolic-splitting:
+  - decl: [TauCeti.hasLocalSubbundleFrames_range, TauCeti.hasLocalSubbundleFrames_ker,
+      TauCeti.HasLocalSubbundleFrames.vectorBundle]
+    source: tauceti
+    match: partial
+    note: >-
+      The case that the dimension of the stable subspaces is the same number at all points, as a result on
+      vector bundles. For a continuous homomorphism of constant rank between vector bundles of finite rank the
+      first two declarations give local bases of the images and of the kernels. The third one says that a
+      family of subspaces of the fibres with continuous local bases of a fixed finite number of elements is a
+      vector bundle with the subspace topology, over the real or the complex numbers. The corollary is the case of the projections P^s of
+      Theorem~\ref{thm:continuity-of-the-hyperbolic-splitting}, whose images and kernels are the stable and the
+      unstable subspaces. For hyperbolic sets it is not stated in Tau Ceti, and the case of a dimension that is
+      only locally constant is not among the declarations.
+    checked: 2026-12-28
+
+cor:dimensions-of-the-stable-and-unstable-subspaces:
+  - decl: [TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_stable,
+      TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_unstable]
+    source: tauceti
+    match: same
+    note: >-
+      They are stated for every hyperbolic splitting over the set. The case of a connected set is a general
+      property of locally constant functions, which is linked at
+      Proposition~\ref{prop:locally-constant-connected}.
+    checked: 2026-12-28
+
+thm:bounded-projections-of-the-hyperbolic-splitting:
+  - decl: [TauCeti.IsHyperbolicSet.exists_norm_projection_le,
+      TauCeti.IsHyperbolicSet.exists_norm_le_mul_norm_add]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2). Each declaration has its own constant, and the larger one serves for both.
+    checked: 2026-12-28

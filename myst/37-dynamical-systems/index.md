@@ -35,8 +35,9 @@ keep it.
   commuting flows, log-Lipschitz fields, fixed, periodic, and preperiodic points of
   maps, Newton's map of a polynomial, and the periodic points of toral automorphisms.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
-  hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
-  hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
+  hyperbolic sets of diffeomorphisms, hyperbolic periodic orbits, Anosov diffeomorphisms
+  and toral automorphisms, the continuity of the hyperbolic splitting, and adapted
+  metrics.
 * [37Exx Low-dimensional dynamical systems](https://modernmath.com/msc/37Exx/):
   rotations of the circle and the three gap theorem, translation numbers and rotation
   numbers, homeomorphisms of the circle, and the doubling map.

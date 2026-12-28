@@ -41153,6 +41153,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContMDiff.continuous_tangentMap",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "lem:continuity-of-the-tangent-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContMDiff.iff_comp_isImmersion",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/Immersion.lean",
@@ -256827,6 +256840,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.mfderiv_generalLinearGroup_smul_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/AddCircle/Torus.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:hyperbolic-toral-automorphisms-are-anosov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.natCard_torsionBy",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AddCircle.lean",
@@ -258059,6 +258085,19 @@
   "line": 534,
   "labels": [
    "prop:conformal-change-surface"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Bundle.RiemannianMetric.exists_sqrt_inner_le_mul_norm_and_norm_le_mul_sqrt_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/VectorBundle/Riemannian/Comparison.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "cor:hyperbolic-sets-and-the-metric"
   ],
   "sha256": null,
   "group": 2,
@@ -262237,6 +262276,97 @@
   "line": 205,
   "labels": [
    "thm:product-of-alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearEquiv.hyperbolicSplittingSingletonZero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "prop:hyperbolic-sets-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearEquiv.isHyperbolicSet_singleton_zero_toContDiffDiffeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:hyperbolic-sets-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearEquiv.mem_stable_iff_exists_bound_norm_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:hyperbolic-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearEquiv.mem_unstable_iff_exists_bound_norm_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:hyperbolic-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_apply_eq_rotation",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:hyperbolic-sets-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_forall_norm_iterate_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:hyperbolic-sets-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearEquiv.not_isHyperbolicSet_toContDiffDiffeomorph_of_norm_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Linear.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "ex:hyperbolic-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -272222,6 +272352,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompact.exists_pos_bound_norm_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/DerivativeBound.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "lem:bounded-derivatives-on-compact-sets",
+   "thm:conjugacy-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompact.harnack_inequality",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Harnack/Basic.lean",
@@ -274923,7 +275067,8 @@
   "kind": "theorem",
   "line": 99,
   "labels": [
-   "lem:bounded-orbits-of-matrices"
+   "lem:bounded-orbits-of-matrices",
+   "thm:hyperbolic-linear-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -274995,6 +275140,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.exists_equiv_norm_inv_pow_apply_le_mul_pow_of_one_lt_aroots",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/SpectralPower.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:hyperbolic-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.exists_isCompl_restrict_aroots_norm_le_one",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean",
@@ -275002,7 +275160,8 @@
   "line": 86,
   "labels": [
    "lem:lower-bound-for-volumes-of-bowen-balls",
-   "lem:splitting-by-the-eigenvalues"
+   "lem:splitting-by-the-eigenvalues",
+   "thm:hyperbolic-linear-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -275029,6 +275188,19 @@
   "line": 84,
   "labels": [
    "prop:adjoints-and-isometries-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.exists_norm_pow_apply_le_mul_pow_of_aroots_lt_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/SpectralPower.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:hyperbolic-linear-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -291350,6 +291522,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.BundleSubspace.continuousOn_projectionInCoordinates",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/VectorBundle/Complementary/Projection.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:complementary-families-of-subspaces",
+   "thm:continuity-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BundleSubspace.isLocallyConstant_finrank",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/VectorBundle/Complementary/Projection.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "cor:dimensions-of-complementary-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CARAlgebra",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/CARAlgebra.lean",
@@ -294482,6 +294681,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Examples.catCLE_vMinus",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "ex:hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.catCLE_vPlus",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "ex:hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.catSplitting",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Linear/InverseIterate.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "ex:hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Examples.hasStrongSpecification_shift_piNat",
   "source": "tauceti",
   "file": "TauCeti/Examples/Dynamics/Specification/FullShift.lean",
@@ -294515,6 +294753,19 @@
   "line": 95,
   "labels": [
    "ex:exchange-of-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.not_isHyperbolicSet_rotation",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/HyperbolicSet/Rotation.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "ex:hyperbolic-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -300583,6 +300834,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasLocalSubbundleFrames.vectorBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/VectorBundle/Subbundle.lean",
+  "kind": "theorem",
+  "line": 765,
+  "labels": [
+   "cor:local-bases-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasMinMaxLowerBound.exists_singularValue_le_compression",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/MinMax.lean",
@@ -301769,6 +302033,358 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HyperbolicSplitting",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+  "kind": "structure",
+  "line": 82,
+  "labels": [
+   "def:hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.changeMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "cor:hyperbolic-sets-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.changeMetric_rate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "cor:hyperbolic-sets-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.changeMetric_stable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "cor:hyperbolic-sets-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.changeMetric_unstable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "cor:hyperbolic-sets-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.eq_zero_of_forall_norm_mfderiv_iterate_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "cor:tangent-vectors-with-bounded-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_stable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:continuity-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.isClosed_setOf_snd_mem_unstable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:continuity-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.isClosed_stableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "thm:stable-and-unstable-bundles-are-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.isClosed_unstableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:stable-and-unstable-bundles-are-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "prop:hyperbolic-sets-of-inverses-and-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.map_stable_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:powers-of-the-derivative-on-a-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.map_unstable_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:powers-of-the-derivative-on-a-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.mem_stable_iff_exists_bound_norm_mfderiv_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:stable-and-unstable-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.mem_stable_iff_tendsto_norm_mfderiv_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:stable-and-unstable-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.mem_unstable_iff_exists_bound_norm_mfderiv_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:stable-and-unstable-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.mem_unstable_iff_tendsto_norm_mfderiv_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "thm:stable-and-unstable-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.rate_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.stableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:stable-and-unstable-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.stableBundle_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:stable-and-unstable-bundles-are-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.stable_eq_at",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "cor:uniqueness-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.stable_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "prop:hyperbolic-sets-of-inverses-and-powers",
+   "prop:powers-of-the-derivative-on-a-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.unstableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Closed.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:stable-and-unstable-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.unstable_eq_at",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "cor:uniqueness-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HyperbolicSplitting.unstable_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Hyperboloid.lorentzForm_self_pos",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean",
@@ -302557,6 +303173,58 @@
   "line": 71,
   "labels": [
    "thm:bounded-cohomology-amenable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosov",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "def:anosov-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosov.iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:hyperbolic-sets-of-inverses-and-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosov.of_riemannianMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "cor:hyperbolic-sets-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosov.symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:hyperbolic-sets-of-inverses-and-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -303979,6 +304647,175 @@
   "line": 70,
   "labels": [
    "def:hyperbolic-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "def:hyperbolic-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.biUnion_finset",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Union.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:subsets-and-unions-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.eq_zero_of_forall_norm_mfderiv_iterate_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "cor:tangent-vectors-with-bounded-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.exists_norm_le_mul_norm_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Projection.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:bounded-projections-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.exists_norm_projection_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Projection.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:bounded-projections-of-the-hyperbolic-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.image_of_semiconj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_stable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Dimension.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "cor:dimensions-of-the-stable-and-unstable-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.isLocallyConstant_finrank_unstable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Dimension.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "cor:dimensions-of-the-stable-and-unstable-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:hyperbolic-sets-of-inverses-and-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.of_riemannianMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "cor:hyperbolic-sets-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.subset",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "prop:subsets-and-unions-of-hyperbolic-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Inverse.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:hyperbolic-sets-of-inverses-and-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsHyperbolicSet.union",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Union.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:subsets-and-unions-of-hyperbolic-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -328301,6 +329138,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/VectorBundle/ClosedComplementRank.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "cor:dimensions-of-complementary-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LieBracket.lean",
@@ -331615,6 +332465,34 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasLocalSubbundleFrames_ker",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/VectorBundle/ConstantRank.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "cor:local-bases-of-the-hyperbolic-splitting",
+   "prop:local-bases-of-complementary-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasLocalSubbundleFrames_range",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/VectorBundle/ConstantRank.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "cor:local-bases-of-the-hyperbolic-splitting",
+   "prop:local-bases-of-complementary-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasRNP_iff_finite_measures",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/Universal.lean",
@@ -333817,6 +334695,19 @@
   "line": 114,
   "labels": [
    "prop:partition-relation-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isHyperbolicSet_refl_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "ex:hyperbolic-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -338902,6 +339793,19 @@
   "line": 187,
   "labels": [
    "ex:toral-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isAnosov_refl",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Basic.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "ex:hyperbolic-sets"
   ],
   "sha256": null,
   "group": 2,
