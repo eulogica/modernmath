@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 18481 | 5657 | 0 | 24138 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 18487 | 5657 | 0 | 24144 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1338,16 +1338,19 @@ group.
 | `CategoryTheory.Aut` | Mathlib | structure | `Mathlib/CategoryTheory/Endomorphism.lean`, line 122 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.Bicategory` | Mathlib | class | `Mathlib/CategoryTheory/Bicategory/Basic.lean`, line 61 | `def:strict-2-category` | Mathlib |  |
 | `CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan` | Mathlib | def | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 48 | `thm:adjoints-as-kan` | Mathlib |  |
+| `CategoryTheory.Bicategory.Equivalence` | Mathlib | structure | `Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean`, line 242 | `def:2-category-equivalence` | Mathlib |  |
 | `CategoryTheory.Bicategory.LeftExtension.IsAbsKan.adjunction` | Mathlib | def | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 105 | `thm:adjoints-as-kan` | Mathlib |  |
 | `CategoryTheory.Bicategory.LeftExtension.IsKan.adjunction` | Mathlib | def | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 81 | `thm:adjoints-as-kan` | Mathlib |  |
 | `CategoryTheory.Bicategory.Strict` | Mathlib | class | `Mathlib/CategoryTheory/Bicategory/Strict/Basic.lean`, line 43 | `def:strict-2-category` | Mathlib |  |
 | `CategoryTheory.Bicategory.isLeftAdjoint_tfae` | Mathlib | theorem | `Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean`, line 109 | `thm:adjoints-as-kan` | Mathlib |  |
 | `CategoryTheory.CartesianMonoidalCategory.ofChosenFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 182 | `prop:cartesian-tensor-products` | Mathlib |  |
 | `CategoryTheory.CartesianMonoidalCategory.ofHasFiniteProducts` | Mathlib | abbrev | `Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean`, line 221 | `prop:cartesian-tensor-products` | Mathlib |  |
+| `CategoryTheory.Cat.bicategory` | Mathlib | instance | `Mathlib/CategoryTheory/Category/Cat.lean`, line 227 | `prop:2-category-whiskering` | Mathlib |  |
+| `CategoryTheory.Cat.bicategory.strict` | Mathlib | instance | `Mathlib/CategoryTheory/Category/Cat.lean`, line 239 | `prop:2-category-whiskering` | Mathlib |  |
 | `CategoryTheory.Category` | Mathlib | class | `Mathlib/CategoryTheory/Category/Basic.lean`, line 232 | `def:category` | Mathlib |  |
 | `CategoryTheory.Category.opposite` | Mathlib | instance | `Mathlib/CategoryTheory/Opposites.lean`, line 115 | `def:opposite-category` | Mathlib |  |
 | `CategoryTheory.CategoryOfElements.costructuredArrowYonedaEquivalence` | Mathlib | alias | `Mathlib/CategoryTheory/Elements.lean`, line 457 | `def:presheaf-elements` | Mathlib |  |
-| `CategoryTheory.Codiscrete.equivFun` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveCodiscrete.lean`, line 36 | `prop:nerve-preorders` | Mathlib |  |
+| `CategoryTheory.Codiscrete.equivFun` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/NerveCodiscrete.lean`, line 36 | `prop:nerve-preorders`, `prop:walking-isomorphism` | Mathlib |  |
 | `CategoryTheory.CommSq.isColimitEquivIsColimitCokernelCofork` | Mathlib | def | `Mathlib/Algebra/Homology/CommSq.lean`, line 62 | `thm:squares-and-exact-sequences` | Mathlib |  |
 | `CategoryTheory.CommSq.isLimitEquivIsLimitKernelFork` | Mathlib | def | `Mathlib/Algebra/Homology/CommSq.lean`, line 141 | `thm:squares-and-exact-sequences` | Mathlib |  |
 | `CategoryTheory.Comma` | Mathlib | structure | `Mathlib/CategoryTheory/Comma/Basic.lean`, line 67 | `def:comma-category` | Mathlib |  |
@@ -2067,6 +2070,7 @@ group.
 | `CategoryTheory.SplitEpi` | Mathlib | structure | `Mathlib/CategoryTheory/EpiMono.lean`, line 68 | `def:special-morphisms` | Mathlib |  |
 | `CategoryTheory.SplitEpi.map` | Mathlib | def | `Mathlib/CategoryTheory/EpiMono.lean`, line 196 | `prop:functors-preserve-isomorphisms` | Mathlib |  |
 | `CategoryTheory.SplitMono` | Mathlib | structure | `Mathlib/CategoryTheory/EpiMono.lean`, line 50 | `def:special-morphisms` | Mathlib |  |
+| `CategoryTheory.StrictPseudofunctor` | Mathlib | structure | `Mathlib/CategoryTheory/Bicategory/Functor/StrictPseudofunctor.lean`, line 42 | `def:strict-2-category` | Mathlib |  |
 | `CategoryTheory.StructuredArrow` | Mathlib | def | `Mathlib/CategoryTheory/Comma/StructuredArrow/Basic.lean`, line 50 | `def:comma-category` | Mathlib |  |
 | `CategoryTheory.Subfunctor.orderIsoSubobject` | Mathlib | def | `Mathlib/CategoryTheory/Subfunctor/Subobject.lean`, line 63 | `def:sieve` | Mathlib |  |
 | `CategoryTheory.Tor` | Mathlib | def | `Mathlib/CategoryTheory/Monoidal/Tor.lean`, line 46 | `def:tor-ext` | Mathlib |  |
@@ -13226,11 +13230,13 @@ group.
 | `SSet.Edge.HomotopyL.homotopyR` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 82 | `prop:homotopic-edges` | Mathlib |  |
 | `SSet.Edge.HomotopyR.homotopyL` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 87 | `prop:homotopic-edges` | Mathlib |  |
 | `SSet.Edge.InvStruct` | Mathlib | structure | `Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean`, line 317 | `def:quasicategory-isomorphism` | Mathlib |  |
-| `SSet.Edge.InvStruct.map` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean`, line 343 | `def:quasicategory-isomorphism` | Mathlib |  |
+| `SSet.Edge.InvStruct.invStructId` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean`, line 329 | `prop:quasicategory-isomorphisms` | Mathlib |  |
+| `SSet.Edge.InvStruct.map` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean`, line 343 | `def:quasicategory-isomorphism`, `prop:quasicategory-isomorphisms` | Mathlib |  |
 | `SSet.Edge.assoc` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 61 | `thm:homotopy-category-inner-horns` | Mathlib |  |
 | `SSet.Edge.assoc'` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 72 | `thm:homotopy-category-inner-horns` | Mathlib |  |
 | `SSet.Edge.comp` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 47 | `thm:homotopy-category-inner-horns` | Mathlib |  |
 | `SSet.Edge.compStruct` | Mathlib | def | `Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean`, line 55 | `thm:homotopy-category-inner-horns` | Mathlib |  |
+| `SSet.Edge.invStruct` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean`, line 76 | `prop:quasicategory-isomorphisms` | Mathlib |  |
 | `SSet.Finite` | Mathlib | class | `Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean`, line 36 | `def:finite-simplicial-set` | Mathlib |  |
 | `SSet.Finite.exists_epi_from_isCardinalPresentable` | Mathlib | lemma | `Mathlib/AlgebraicTopology/SimplicialSet/Presentable.lean`, line 41 | `prop:finite-simplicial-sets`, `thm:finite-simplicial-sets-compact` | Mathlib |  |
 | `SSet.FundamentalGroupoid` | Mathlib | def | `Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean`, line 234 | `def:simplicial-fundamental-groupoid` | Mathlib |  |

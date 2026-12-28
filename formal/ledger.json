@@ -17273,6 +17273,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Bicategory.Equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+  "kind": "structure",
+  "line": 242,
+  "labels": [
+   "def:2-category-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Bicategory.LeftExtension.IsAbsKan.adjunction",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
@@ -17351,6 +17364,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Cat.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat.lean",
+  "kind": "instance",
+  "line": 227,
+  "labels": [
+   "prop:2-category-whiskering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Cat.bicategory.strict",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Category/Cat.lean",
+  "kind": "instance",
+  "line": 239,
+  "labels": [
+   "prop:2-category-whiskering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Category",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Category/Basic.lean",
@@ -17396,7 +17435,8 @@
   "kind": "def",
   "line": 36,
   "labels": [
-   "prop:nerve-preorders"
+   "prop:nerve-preorders",
+   "prop:walking-isomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -26794,6 +26834,19 @@
   "line": 50,
   "labels": [
    "def:special-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.StrictPseudofunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictPseudofunctor.lean",
+  "kind": "structure",
+  "line": 42,
+  "labels": [
+   "def:strict-2-category"
   ],
   "sha256": null,
   "group": 2,
@@ -172716,13 +172769,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.Edge.InvStruct.invStructId",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
+  "kind": "def",
+  "line": 329,
+  "labels": [
+   "prop:quasicategory-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.Edge.InvStruct.map",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
   "kind": "def",
   "line": 343,
   "labels": [
-   "def:quasicategory-isomorphism"
+   "def:quasicategory-isomorphism",
+   "prop:quasicategory-isomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -172775,6 +172842,19 @@
   "line": 55,
   "labels": [
    "thm:homotopy-category-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.invStruct",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
+  "kind": "def",
+  "line": 76,
+  "labels": [
+   "prop:quasicategory-isomorphisms"
   ],
   "sha256": null,
   "group": 2,
