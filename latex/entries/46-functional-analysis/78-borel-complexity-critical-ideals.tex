@@ -26,7 +26,7 @@ positive sets (Proposition~\ref{prop:hereditary-gap} and
 Corollary~\ref{cor:local-p-below-sigma-four}), the critical ideals that are Polish
 subgroups, and the coefficient subgroups of bases (Proposition~\ref{prop:coefficient-spectrum}).
 
-On this page $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
+Here $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
 Page~\ref{sec:ideal-schauder-bases} are used: $[1,N]=\{1,\dots,N\}$; Banach spaces are real or
 complex, with scalar field $\mathbb{F}$; operators are bounded linear maps; for a biorthogonal system
 $\widehat{a}=(a_n,a_n^*)$ in a Banach space $X$, $S_n$, $R_n$, and $D(x,\varepsilon)$ are its partial
@@ -62,10 +62,11 @@ This page contains:
   singular vectors, and the finite-cell dichotomy: a critical ideal with continuous coordinates is
   $\boldsymbol{\Sigma}^0_2$ exactly when it is a P$^+$-ideal, and otherwise it carries a copy of
   $\mathrm{Fin}^{\omega}$ on finite cells and is not $\boldsymbol{\Sigma}^0_3$;
-\item Section~\ref{sec:bcc-trichotomy}: localised width growth, the trichotomy
-  $\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, or
-  $\boldsymbol{\Sigma}^0_4$-complete, the exclusion of the class $D(\boldsymbol{\Pi}^0_2)$, and
-  critical ideals contained in no proper $\boldsymbol{\Sigma}^0_2$ ideal;
+\item Section~\ref{sec:bcc-trichotomy}: localised width growth, the trichotomy between
+  $\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, and
+  $\boldsymbol{\Sigma}^0_4$-complete critical ideals, the exclusion of the class
+  $D(\boldsymbol{\Pi}^0_2)$, and critical ideals contained in no proper $\boldsymbol{\Sigma}^0_2$
+  ideal;
 \item Section~\ref{sec:bcc-positive-restrictions}: restrictions of critical ideals to positive sets,
   and positive sets on which the restriction of a $\boldsymbol{\Pi}^0_3$ critical ideal is an analytic
   P-ideal;
@@ -248,8 +249,8 @@ as $\mathcal{E}$ is an ideal, so $\mathcal{E}=\mathcal{J}_\varepsilon$; thus (2)
 (3) implies (1) because $\mathcal{J}_\varepsilon$ is $\boldsymbol{\Sigma}^0_2$. The implication from
 (1) to (2) is the case $\mathcal{J}=\mathcal{E}$ of the next assertion.
 
-Let $\mathcal{J}$ be a $\boldsymbol{\Sigma}^0_2$ ideal containing $\mathcal{E}$. By Mazur's theorem
-(Theorem~\ref{thm:mazur-fsigma}) there is a submeasure $\varphi$ on $\mathbb{N}$ with
+Let $\mathcal{J}$ be a $\boldsymbol{\Sigma}^0_2$ ideal with $\mathcal{E}\subseteq\mathcal{J}$.
+Mazur's theorem (Theorem~\ref{thm:mazur-fsigma}) gives a submeasure $\varphi$ on $\mathbb{N}$ with
 $\varphi(B)=\lim_N\varphi(B\cap[1,N])$ for every $B$ and $\mathcal{J}=\{B:\varphi(B)<\infty\}$
 (Definition~\ref{def:lsc-submeasure}). Suppose that $\sup\{\varphi(A):A\in\mathcal{K}_\varepsilon\}=\infty$
 for every $\varepsilon>0$. For $M\in\mathbb{N}$ let
@@ -367,10 +368,11 @@ The partial sums of an ideal Schauder basis with continuous coordinates are fini
 that compose like the partial sums of a series, and so are those of the bases obtained by grouping
 consecutive coordinates. The arguments of this section use only these properties.
 
-\begin{definition}[Nested finite-rank projections and bidual error sets]\label{def:bidual-error-sets}
+\begin{definition}[Nested projections and bidual error sets]\label{def:bidual-error-sets}
 \uses{def:error-ideal, def:bidual, def:adjoint}
 \origin{\cite[Section~5.3 and proof of Proposition~5.26]{LupiniCriticalIdeals2026}}
-Let $X$ be a Banach space, regarded as a subspace of $X^{**}$ (Definition~\ref{def:bidual}). A
+Let $X$ be a Banach space, regarded as a subspace of its bidual $X^{**}$ as in
+Definition~\ref{def:bidual}. A
 sequence $(P_n)_{n\geq1}$ of finite-rank operators on $X$ is a \emph{nested sequence of finite-rank
 projections} if $P_mP_n=P_{\min(m,n)}$ for all $m,n\geq1$; in particular $P_n^2=P_n$. It is
 \emph{eventually the identity on a dense subspace} if there is a dense linear subspace
@@ -401,8 +403,8 @@ Let $X$ be a Banach space.
   operators eventually null on $D$, and $X$ is separable.
 \item Let $\widehat{a}$ be a biorthogonal system with continuous coordinates in $X$. Then $(S_n)$
   is a nested sequence of finite-rank projections, every vector of
-  $\operatorname{span}\{a_j\}$ is fixed by all but finitely many $S_n$, and
-  $S_n^{**}w=\sum_{j\leq n}w(a_j^*)a_j$ for $w\in X^{**}$. If $\widehat{a}$ is an ideal Schauder
+  $\operatorname{span}\{a_j\}$ is fixed by all but finitely many $S_n$, and for $w\in X^{**}$ one
+  has $S_n^{**}w=\sum_{j\leq n}w(a_j^*)a_j$. If $\widehat{a}$ is an ideal Schauder
   basis, then $(S_n)$ is eventually the identity on the dense subspace
   $\operatorname{span}\{a_j\}$, and the error ideal of its remainders is the critical ideal of
   $\widehat{a}$.
@@ -640,8 +642,8 @@ $\boldsymbol{\Pi}^0_3$-hard.
 
 \begin{proof}
 \uses{lem:proper-bidual-bounded, lem:nested-projections, lem:window-gluing, lem:critical-ideal-analytic, prop:analytic-closure, def:baire-property, thm:hereditary-nonmeagre, prop:meagre, lem:meagre-hereditary-cells, def:fin-ideals, def:complete-set}
-By Lemma~\ref{lem:nested-projections}(2) the remainders are operators eventually null on a dense
-subspace and $X$ is separable. By Lemma~\ref{lem:proper-bidual-bounded},
+By part~(2) of Lemma~\ref{lem:nested-projections}, the remainders are operators eventually null on
+a dense subspace, and $X$ is separable. Lemma~\ref{lem:proper-bidual-bounded} gives
 $\liminf_n\|R_n^{**}w\|<\infty$, so there is $M\geq0$ such that $Q=\{n:\|R_n^{**}w\|\leq M\}$ is
 infinite. Put $\lambda_i=2^i(2M+2)$ and $A_i=D^{**}(w,\lambda_i)$, which is not in $\mathcal{E}$, and
 so is infinite. The ideal $\mathcal{E}\upharpoonright A_i$ on $A_i$ is proper, and it is analytic in
@@ -734,8 +736,8 @@ finite-cell $\mathrm{Fin}^{\omega}$-scheme.
 \begin{theorem}[$\boldsymbol{\Sigma}^0_3$ critical ideals are $\boldsymbol{\Sigma}^0_2$]\label{thm:sigma-three-collapse}
 \uses{def:ideal-schauder-basis, def:borel-hierarchy, def:complete-set}
 \origin{\cite[Theorem~5.13]{LupiniCriticalIdeals2026}}
-Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
-critical ideal $\mathcal{C}$. Then $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_3$ if and only if it is
+Let $X$ be a Banach space, and let $\widehat{a}$ be an ideal Schauder basis of $X$ with continuous
+coordinates and critical ideal $\mathcal{C}$. Then $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_3$ if and only if it is
 $\boldsymbol{\Sigma}^0_2$; and $\mathcal{C}$ is either $\boldsymbol{\Sigma}^0_2$ or
 $\boldsymbol{\Pi}^0_3$-hard.
 \end{theorem}
@@ -841,9 +843,9 @@ dense subspace. With $u_s(A,N)$ as in Lemma~\ref{lem:tail-costs}, put
 \[
 \mathcal{H}_s=\{A:\lim_Nu_s(A,N)=0\}.
 \]
-By Lemma~\ref{lem:tail-costs}(4),
-$\mathcal{G}_s\subseteq\mathcal{H}_s\subseteq\mathcal{G}_{2s}\subseteq\mathcal{C}$, and by
-Lemma~\ref{lem:tail-costs}(1),
+By part~(4) of Lemma~\ref{lem:tail-costs},
+$\mathcal{G}_s\subseteq\mathcal{H}_s\subseteq\mathcal{G}_{2s}\subseteq\mathcal{C}$, and by part~(1)
+of that lemma,
 $\mathcal{H}_s=\bigcap_{q\geq1}\bigcup_{N\geq1}\{A:u_s(A,N)\leq2^{-q}\}$ is
 $\boldsymbol{\Pi}^0_3$. For $r\geq1$ and $t\geq0$ let
 $L_{r,t}=\{A:A\setminus[1,t]\in\mathcal{K}_\varepsilon^{\vee r}\}$, which is closed, and
@@ -1063,9 +1065,10 @@ for a finite set $F$, vectors $x_i$, and numbers $\varepsilon_i>0$, and then
 $B\subseteq(F\cap H)\cup\bigcup_i(D(x_i,\varepsilon_i)\cap H)$; so
 $\mathcal{E}(T)=\Theta^{-1}(\mathcal{C}\upharpoonright H)$, which is proper since $H\notin\mathcal{C}$.
 
-The ideal $\mathcal{C}\upharpoonright H$ is analytic in $\mathcal{P}(H)$, as the preimage of
-$\mathcal{C}$ (Lemma~\ref{lem:critical-ideal-analytic}) under the inclusion
-(Proposition~\ref{prop:analytic-closure}). By Lemma~\ref{lem:fsigma-p-plus}, if it is
+Since $\mathcal{C}$ is analytic (Lemma~\ref{lem:critical-ideal-analytic}) and
+$\mathcal{C}\upharpoonright H$ is its preimage under the inclusion, the ideal
+$\mathcal{C}\upharpoonright H$ is analytic in $\mathcal{P}(H)$ by
+Proposition~\ref{prop:analytic-closure}. By Lemma~\ref{lem:fsigma-p-plus}, if it is
 $\boldsymbol{\Sigma}^0_2$ then it is a P$^+$-ideal. If it has a finite-cell $\mathrm{Fin}^{\omega}$-scheme, it is not a
 P$^+$-ideal (Lemma~\ref{lem:finite-cells-p-plus}). If it is not $\boldsymbol{\Sigma}^0_2$, then
 neither is $\mathcal{E}(T)$; by Lemma~\ref{lem:singular-vectors} there is an $\mathcal{E}(T)$-singular
@@ -1130,8 +1133,8 @@ Corollary~\ref{cor:analytic-p-ideal-complexity}.
 
 A critical ideal is a subgroup of the compact group $(\mathcal{P}(\mathbb{N}),\triangle)$, and the
 coefficient sequences of the vectors of a Banach space with an ideal Schauder basis form a subgroup
-of $\mathbb{F}^{\mathbb{N}}$. Both can be Polish subgroups (Definition~\ref{def:cc-polish-subgroup});
-their complexities are taken in the ambient groups.
+of $\mathbb{F}^{\mathbb{N}}$. Both can be Polish subgroups, in the sense of
+Definition~\ref{def:cc-polish-subgroup}, and their complexities are taken in the ambient groups.
 
 \begin{corollary}[Critical ideals that are Polish subgroups]\label{cor:polishable-critical-spectrum}
 \uses{def:ideal-schauder-basis, def:cc-polish-subgroup, def:cc-complexity-class, def:density-zero-ideal, def:complete-set, def:ideal-countable-set, cor:analytic-critical-borel}
@@ -1270,8 +1273,8 @@ $\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$, and $\boldsymbol{\Pi}^0_3$
 
 \begin{proof}
 \uses{lem:fsigma-convergence-test, lem:continuous-coordinates, lem:ideal-limits, prop:cc-polish-subgroup-ranges, def:polish-group, ex:polish-spaces, thm:farah-solecki, prop:cc-delta03, lem:cc-difference, ex:schauder-bases, def:fin-ideals, thm:wadge-complete, thm:baire-category, prop:hierarchy-closure, prop:hierarchy-inclusions, def:cc-complexity-class, def:schauder-basis}
-\emph{$H$ is a Polish subgroup.} The space $X$ is separable (Lemma~\ref{lem:continuous-coordinates}(2)),
-so $(X,+)$ is a Polish group (Example~\ref{ex:polish-spaces} and Definition~\ref{def:polish-group}),
+\emph{$H$ is a Polish subgroup.} By part~(2) of Lemma~\ref{lem:continuous-coordinates}, the space
+$X$ is separable, so $(X,+)$ is a Polish group (Example~\ref{ex:polish-spaces} and Definition~\ref{def:polish-group}),
 and so is $\mathbb{R}^{\mathbb{N}}$. The coefficient map $x\mapsto(a_n^*(x))_n$ is a continuous
 homomorphism, as the $a_n^*$ are continuous, with range $H$; so $H$ is a Polish subgroup
 (Proposition~\ref{prop:cc-polish-subgroup-ranges}).
