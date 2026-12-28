@@ -21,7 +21,7 @@ Bernoulli shifts that are not isomorphic although their Koopman operators are un
 entries $0$ and $1$, which is the logarithm of the spectral radius ({prf:ref}`thm-entropy-of-the-parry-measure`); the theorem that no
 invariant probability measure of the topological Markov shift has a larger entropy
 ({prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`); and the theorem that no other invariant probability measure on it has the
-same entropy ({prf:ref}`thm-uniqueness-of-the-measure-of-maximal-entropy`).
+same entropy ({prf:ref}`thm-uniqueness-of-the-measure-of-maximal-entropy` and {prf:ref}`cor-uniqueness-on-the-one-sided-markov-shift`).
 
 It also contains the entropy with respect to a partition whose iterates are independent ({prf:ref}`thm-entropy-for-independent-iterates`),
 the converse for finite partitions ({prf:ref}`thm-partitions-with-independent-iterates`) and for countable partitions of finite entropy
@@ -765,10 +765,24 @@ is a stationary distribution of $P$. The matrix $P$ is irreducible, because $p_{
 {prf:ref}`prop-markov-chains-and-the-shift`. Hence its two-sided extension $m'$ is the two-sided Parry measure.
 :::
 
-In the same way the one-sided Parry measure is the only invariant probability measure on $X_T^+$ with the entropy $\log r(T)$. For let $m$
-be such a measure. The sets $\{x\in A^{\mathbb{Z}}:x_n=a,\,x_{n+1}=b\}$ with $t_{ab}=0$ are null sets for its two-sided extension $\hat m$,
-and so $\hat m(X_T)=1$. By {prf:ref}`thm-entropy-of-the-two-sided-extension` the entropy of $\hat m$ is $\log r(T)$ as well. So $\hat m$ is
-the two-sided Parry measure, and its image $m$ under $\rho_0$ is the one-sided one.
+The theorem has a version for the one-sided shift.
+
+:::{prf:corollary} Uniqueness on the one-sided Markov shift
+:label: cor-uniqueness-on-the-one-sided-markov-shift
+
+Let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, for a finite nonempty set $A$. The one-sided Parry measure
+of $T$ is the only measure of maximal entropy of the shift on $X_T^+$.
+:::
+
+:::{prf:proof}
+The topological entropy of the shift on $X_T^+$ is $\log r(T)$ ({prf:ref}`thm-entropy-of-markov-shifts`), and the one-sided Parry measure
+has this entropy by {prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`. So it is a measure of maximal entropy. Let $m$ be a
+measure of maximal entropy as well. We regard it as an invariant measure on $A^{\mathbb{N}}$ with $m(X_T^+)=1$. Let $\hat m$ be its
+two-sided extension ({prf:ref}`prop-two-sided-extension-of-an-invariant-measure`). The sets $\{x\in A^{\mathbb{Z}}:x_n=a,\,x_{n+1}=b\}$ with
+$t_{ab}=0$ are null sets for $\hat m$, and so $\hat m(X_T)=1$. By {prf:ref}`thm-entropy-of-the-two-sided-extension` the entropy of $\hat m$
+is $\log r(T)$ as well. So $\hat m$ is the two-sided Parry measure by {prf:ref}`thm-uniqueness-of-the-measure-of-maximal-entropy`, and its
+image $m$ under $\rho_0$ is the one-sided one.
+:::
 
 (sec-bm-examples)=
 ## Examples
@@ -835,9 +849,9 @@ Whether the two-sided Bernoulli shifts with two and with three letters of equal 
 theory, which Ornstein ascribes to the lectures of Halmos (p. 338 of {cite}`Ornstein1970`). That the Koopman operators of any two Bernoulli
 shifts are unitarily equivalent was known in 1943, according to Walters, whose book indicates a proof by an orthonormal basis of the kind
 that is used on this page (pp. 65–66 of {cite}`Walters1982`). Kolmogorov answered the question in 1958 with the entropy, for which the note
-gives the value $-\sum p_i\log p_i$ for countably many letters and every value in $(0,\infty]$ (§ 3, pp. 863–864 of {cite}`Kolmogorov1958`).
-The proof that this number is an invariant of these shifts was completed in 1959 (pp. 754–755 of {cite}`Kolmogorov1959`); compare the
-History of [](#sec-kolmogorov-sinai-entropy).
+gives the value $-\sum p_i\log p_i$ for countably many letters and every value in $(0,\infty]$, for shifts that all have a countable
+Lebesgue spectrum (§ 3, pp. 863–864 of {cite}`Kolmogorov1958`). The proof that this number is an invariant of these shifts was completed in
+1959 (pp. 754–755 of {cite}`Kolmogorov1959`); compare the History of [](#sec-kolmogorov-sinai-entropy).
 
 In 1959 Meshalkin proved that two-sided Bernoulli shifts with finitely many letters and with the same entropy are isomorphic if all
 probabilities of both have the form $p^{-k}$ with integers $k$ and one integer $p$. The example of the paper has the probabilities

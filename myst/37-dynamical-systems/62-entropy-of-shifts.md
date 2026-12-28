@@ -734,12 +734,13 @@ entries is the only root that has an eigenvector whose entries are nonnegative (
 an eigenvector are positive, and so this is a case of {prf:ref}`cor-positive-eigenvectors` as well. A paper of Frobenius of 1912 shows that
 the equations for an eigenvector that belongs to the greatest root of a matrix with nonnegative entries have a solution whose entries are
 nonnegative and not all zero (§ 1, pp. 457–458 of {cite}`Frobenius1912`). The same paper defines when a matrix is decomposable, and it
-studies the matrices with nonnegative entries that are not, that is, the irreducible ones (§ 2, p. 458 of {cite}`Frobenius1912`). For an
-irreducible matrix the greatest root is a simple root of the characteristic equation (§ 4, p. 460 of {cite}`Frobenius1912`), it has, up to a
-factor, only one eigenvector on either side, whose entries can be taken positive, and no other root has an eigenvector whose entries are all
-nonnegative (§ 7, pp. 464–465 of {cite}`Frobenius1912`). This is {prf:ref}`thm-perron-frobenius-for-irreducible-matrices`. In Walters's book
-{prf:ref}`thm-perron-frobenius-nonnegative` is a part of the Perron–Frobenius theorem, which also says that for an irreducible matrix the
-greatest eigenvalue is simple and has eigenvectors with positive entries on both sides (Theorem 0.16, p. 16 of {cite}`Walters1982`).
+studies the matrices with nonnegative entries that are not, that is, the irreducible ones (there also the matrix $(0)$ with one row) (§ 2,
+p. 458 of {cite}`Frobenius1912`). For an irreducible matrix the greatest root is a simple root of the characteristic equation (§ 4, p. 460
+of {cite}`Frobenius1912`), it has, up to a factor, only one eigenvector on either side, whose entries can be taken positive, and no other
+root has an eigenvector whose entries are all nonnegative (§ 7, pp. 464–465 of {cite}`Frobenius1912`). This is
+{prf:ref}`thm-perron-frobenius-for-irreducible-matrices`. In Walters's book {prf:ref}`thm-perron-frobenius-nonnegative` is a part of the
+Perron–Frobenius theorem, which also says that for an irreducible matrix the greatest eigenvalue is simple and has eigenvectors with
+positive entries on both sides (Theorem 0.16, p. 16 of {cite}`Walters1982`).
 
 Marcus's survey of symbolic dynamics treats subshifts of two-sided sequences over finite alphabets. It defines their entropy by the number
 of words, and gives the entropies of the golden mean shift and of the even shift (pp. 435–436 of {cite}`Marcus2023`). It states that the
