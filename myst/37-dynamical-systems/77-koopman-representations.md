@@ -562,14 +562,19 @@ elements outside a countable family of hyperplanes are ergodic (Theorem 1, p. 11
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the action of a group or a monoid on the spaces $L^p(\mu)$
 is in the directory `Mathlib/MeasureTheory/Function/LpSpace`, in the files `DomAct/Basic.lean` and `DomAct/Continuous.lean`, and the joint
-continuity of the composition with a continuous measure-preserving map is in `ContinuousCompMeasurePreserving.lean` there (all by Yury
-Kudryashov). There the monoid with the reversed multiplication acts, so that no inverse is needed. In Tau Ceti the Koopman operators of an
-action of $\mathbb{R}$ are in `Koopman.lean` of the directory `TauCeti/Dynamics/Ergodic/Action`, with the continuity in measure and the
-strong continuity for measurable actions. The ergodicity by fixed vectors and the averaged correlations are in `MeanErgodic.lean`, and the
-eigenfunctions are in `Eigenfunction.lean` of the same directory. Its eigenvalues are written as $e^{2\pi iat}$, so that $\lambda=2\pi a$.
-For continuous flows the representation is in `TauCeti/Dynamics/Flow/LpKoopman.lean`, for groups it is in
-`TauCeti/RepresentationTheory/Continuous/LpKoopman.lean`, with the operators of a monoid in `LpKoopman/Pullback.lean` there, and the
-measurability of a continuous flow is in `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean` (all by the Tau Ceti contributors). The
-proof of the strong continuity there uses Lebesgue's theorem on the differentiation of integrals over intervals; the proof of
-{prf:ref}`thm-koopman-representations-of-measurable-actions` replaces it by averages over subsets of the group. The strong continuity for
-groups other than $\mathbb{R}$ that act measurably, the theorem on convex hulls, and the theorem on time maps are not in these files.
+continuity of the composition with a continuous measure-preserving map is in `ContinuousCompMeasurePreserving.lean` there. The monoid with
+the reversed multiplication acts there, so that no inverse is needed. The class of the measurable flows is in
+`Mathlib/MeasureTheory/Group/Arithmetic.lean` (all by Yury Kudryashov). In Tau Ceti the Koopman operators of a measurable action of
+$\mathbb{R}$, with the continuity in measure and the strong continuity, are in `Koopman.lean` of the directory
+`TauCeti/Dynamics/Ergodic/Action`. The ergodicity by fixed vectors and the averaged correlations are in `MeanErgodic.lean`, and the
+eigenfunctions are in `Eigenfunction.lean` of the same directory, where the eigenvalue of a function is written as $e^{2\pi iat}$, so that
+$\lambda=2\pi a$. The measurability of a continuous flow is in `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, and the
+representation for continuous flows is in `TauCeti/Dynamics/Flow/LpKoopman.lean`. The other files are in the directory
+`TauCeti/RepresentationTheory/Continuous`: the representation of a group is in `LpKoopman.lean`, the operators of a monoid are in
+`LpKoopman/Pullback.lean`, and the closed convex hulls of the orbits of a monoid of isometric operators are in
+`Unitary/OrbitConvexHull.lean`. The file `LpKoopman/Measurable.lean` has the strong continuity for the measurable actions of all topological
+groups that are Baire spaces, such as Polish groups and locally compact groups, if the measure is s-finite and separable (all by the Tau
+Ceti contributors). For measures that are not separable the strong continuity is there only for $\mathbb{R}$. The proof for $\mathbb{R}$
+uses Lebesgue's theorem on the differentiation of integrals over intervals, and the proof for Baire spaces uses the continuity of measurable
+homomorphisms; the proof of {prf:ref}`thm-koopman-representations-of-measurable-actions` uses averages over subsets of the group. The
+theorem on time maps is not in these files.

@@ -707,13 +707,14 @@ of {prf:ref}`thm-characterisations-of-weak-mixing`.
 
 The formalisation links on this page point to Tau Ceti; Mathlib has no definition of weak mixing. In Tau Ceti there are two definitions. For
 an arbitrary action, `WeakMixingSMul` is the ergodicity of the diagonal action, as in {prf:ref}`def-weakly-mixing-action`; this definition,
-its consequence for ergodicity, and the factors are in `TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, and the case of maps is in
-`TauCeti/Dynamics/Ergodic/Factor/WeakMixing.lean`. For actions of $\mathbb{R}$, `MeasureTheory.Measure.IsWeaklyMixing` is the convergence of
-the time means of the absolute values, which is the condition (a) of {prf:ref}`prop-time-means-of-correlations`. It is in `Basic.lean` of
-the directory `TauCeti/Dynamics/Ergodic/Action/WeakMixing`, together with `Square.lean` for the means of the squares, `Koopman.lean` for
-functions and eigenfunctions, `Rescale.lean` for the change of speed, and `Product.lean` for the product with an ergodic flow.
-{prf:ref}`thm-weak-mixing-of-flows` says that the two definitions agree for measurable flows on probability spaces. In Tau Ceti one half of
-this follows from `Product.lean`, and the other half is not stated. That Bernoulli shifts are weakly mixing is in
-`TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean` (all by the Tau Ceti contributors). The characterisations by filters and by
-finite-dimensional subspaces, the theorems on single maps other than the one on factors, and the theorem on time maps are not among these
-results.
+its consequence for ergodicity, the factors, and the weak mixing of the actions that are mixing along a proper filter are in
+`TauCeti/Dynamics/Ergodic/Action/Mixing.lean`, and the factors of single maps are in `TauCeti/Dynamics/Ergodic/Factor/WeakMixing.lean`. For
+actions of $\mathbb{R}$, `MeasureTheory.Measure.IsWeaklyMixing` is the convergence of the time means of the absolute values, which is the
+condition (a) of {prf:ref}`prop-time-means-of-correlations`. It is in `Basic.lean` of the directory
+`TauCeti/Dynamics/Ergodic/Action/WeakMixing`, together with `Square.lean` for the means of the squares, `Koopman.lean` for functions and
+eigenfunctions, `Rescale.lean` for the change of speed, and `Product.lean` for the product with an ergodic flow; the factors for this
+definition are in `TauCeti/Dynamics/Ergodic/Action/Factor/Descent.lean`. {prf:ref}`thm-weak-mixing-of-flows` says that the two definitions
+agree for measurable flows on probability spaces. In Tau Ceti one half of this follows from `Product.lean`, and the other half is not
+stated. That Bernoulli shifts are weakly mixing is in `TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean` (all by the Tau Ceti
+contributors). The existence of a filter along which a weakly mixing action is mixing, the characterisation by finite-dimensional subspaces,
+the theorems on single maps other than the one on factors, and the theorem on time maps are not among these results.

@@ -457,7 +457,12 @@ The formalisation links on this page point to Tau Ceti. The set of the invariant
 compactness, and convexity, and the unit-time averages, with a proof of the existence of an invariant measure for flows of $\mathbb{R}$, are
 in `Basic.lean` of the directory `TauCeti/Dynamics/Flow/InvariantProbabilities`, and the ergodic measures as extreme points are in
 `Extreme.lean` of the same directory. The linear flows are in `TauCeti/Dynamics/Ergodic/LinearTorusFlow.lean`, with the invariance of the
-Haar measure (all by the Tau Ceti contributors). There the torus may have an infinite set of coordinates in the definition. The theorem on
-commuting maps, the uniform convergence for uniquely ergodic flows, and the ergodicity, the unique ergodicity, and the eigenvalues of the
-linear flows are not in these files. An example file, `TauCeti/Examples/Dynamics/Ergodic/TorusFlow.lean`, shows that a linear flow on a
-quotient of $\mathbb{C}$ by a lattice is not weakly mixing if one of its characters belongs to an eigenvalue different from $0$.
+Haar measure. There the torus may have an infinite set of coordinates in the definition. Kronecker's theorem, by which the orbits of a
+linear flow are dense if and only if the components of the velocity are linearly independent over $\mathbb{Q}$, is in
+`TauCeti/Analysis/Fourier/Kronecker.lean`, with the convergence of the time averages of a continuous function along every orbit in this
+case, and with the values of the characters along an orbit (all by the Tau Ceti contributors). The theorem on commuting maps, the uniform
+convergence of the averages, and the ergodicity, the unique ergodicity, and the list of all eigenvalues of the linear flows are not in these
+files. An example file, `TauCeti/Examples/Dynamics/Ergodic/TorusFlow.lean`, is on the linear flows on a quotient of $\mathbb{C}$ by a
+subgroup. It proves that a character that belongs to an eigenvalue different from $0$ is not constant almost everywhere for any invariant
+measure other than $0$. For a closed subgroup and an invariant probability measure it follows that the flow is not weakly mixing
+({prf:ref}`cor-eigenfunctions-of-weakly-mixing-flows`).
