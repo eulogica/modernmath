@@ -20,7 +20,7 @@ range of finite codimension ({prf:ref}`thm-riesz-compact`), the Fredholm alterna
 ({prf:ref}`thm-fredholm-alternative`, {prf:ref}`prop-fredholm-alternative-converse`,
 and {prf:ref}`cor-compact-bounded-below`), and the description of the spectrum of a
 compact operator ({prf:ref}`thm-compact-operator-spectrum`). The theory continues
-with the Fredholm operators ([](#sec-fredholm-operators)), of which $\lambda
+with the [Fredholm operators](#sec-fredholm-operators), of which $\lambda
 I-K$ is the first example.
 
 :::{prf:proposition} Compact operators form an ideal

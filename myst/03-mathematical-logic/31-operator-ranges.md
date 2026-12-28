@@ -12,8 +12,8 @@ definable linear maps between quotients by Banach subspaces, and the first half-
 Solecki filtration ([](#sec-cc-banach-cover)). It treats the ranges that are closed or have
 piecewise-continuous inverses, the phantom lengths of Fréchet subspaces, the images of bounded
 sets, the projections of ranges in $\ell^2$, the coefficient spaces of Schauder bases with their
-equivalence relations ([](#sec-cc-schauder)), and the adjoint ranges with prescribed derived
-sets ([](#sec-cc-adjoint-profiles)).
+equivalence relations ([](#sec-cc-schauder)), and the [adjoint ranges with prescribed derived
+sets](#sec-cc-adjoint-profiles).
 
 :::{prf:definition} Fréchet and Banach subspaces
 :label: def-cc-frechet-banach
