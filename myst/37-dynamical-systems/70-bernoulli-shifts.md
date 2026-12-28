@@ -406,14 +406,14 @@ $j\in J$ are all different, and the measure of $\bigcap_ig_i^{-1}(A_i)$ is the p
 $\prod_i\nu^I(A_i)$.
 :::
 
-The condition is necessary if $0<\nu(B)<1$ for some $B\in\mathcal{A}$, even for mixing: by
-{prf:ref}`prop-reindexing-actions-that-are-not-mixing`, for the filter of the sets whose complement is contained in a compact set, each set
-$\{g:g^{-1}j=i\}=\{g:gi=j\}$ is contained in a compact set if the action is mixing. So for these laws a generalised Bernoulli action of a
-topological group is mixing of every order if it is mixing.
-
 In particular the Bernoulli action of every topological group $\Gamma$ on $A^\Gamma$ is mixing of every order, since here the sets
 $\{g:gi=j\}$ have one element. This holds for $\Gamma=\mathbb{Z}^2$ and the space $\mathbb{F}_2^{\mathbb{Z}^2}$ with the product of the
 uniform measures, while the Haar measure of the closed invariant subgroup in {prf:ref}`thm-ledrappier-example` is not mixing of order $2$.
+
+The condition in {prf:ref}`thm-reindexing-actions-are-mixing-of-every-order` is necessary if $0<\nu(B)<1$ for some $B\in\mathcal{A}$, even
+for mixing: by {prf:ref}`prop-reindexing-actions-that-are-not-mixing`, for the filter of the sets whose complement is contained in a compact
+set, each set $\{g:g^{-1}j=i\}=\{g:gi=j\}$ is contained in a compact set if the action is mixing. So for these laws a generalised Bernoulli
+action of a topological group is mixing of every order if it is mixing.
 
 (sec-ber-blocks)=
 ## Blocks of letters
