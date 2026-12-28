@@ -10,8 +10,8 @@ So this circle is a hyperbolic set.
 
 The direction of the flow is a part of its own for the following reason. The derivative of the time map $\varphi_t$ carries the velocity of
 the flow at a point to the velocity at the image of the point, and on a compact invariant set without rest points the norms of the
-velocities lie between two positive numbers. So the derivatives neither contract nor expand this direction. In all other directions the
-picture is that of a hyperbolic set of a diffeomorphism ([](#sec-hyperbolic-sets)).
+velocities lie between two positive numbers. So the derivatives neither contract nor expand this direction exponentially. Apart from this
+direction the picture is that of a hyperbolic set of a diffeomorphism ([](#sec-hyperbolic-sets)).
 
 This page contains, as its main results, the characterisation of the stable and the unstable subspaces by the growth of tangent vectors
 ({prf:ref}`thm-stable-and-unstable-vectors-of-a-flow`), from which it follows that they are uniquely determined
@@ -19,22 +19,20 @@ This page contains, as its main results, the characterisation of the stable and 
 hyperbolic sets to hyperbolic sets ({prf:ref}`thm-conjugacy-of-hyperbolic-sets-of-flows`); the criterion for a closed orbit to be a
 hyperbolic set, by the eigenvalues of the derivative along the orbit ({prf:ref}`thm-hyperbolic-closed-orbits`); the continuity of the
 splitting ({prf:ref}`thm-continuity-of-the-splitting-of-a-flow`); and the theorem that a hyperbolic set remains hyperbolic if the generator
-is multiplied by a bounded positive function of class $C^1$, with a formula for the new subspaces
-({prf:ref}`thm-hyperbolic-sets-and-time-changes`).
+is multiplied by a bounded positive function of class $C^1$ ({prf:ref}`thm-hyperbolic-sets-and-time-changes`).
 
-It also contains the definition of $C^1$ flows and their generators ({prf:ref}`def-continuously-differentiable-flow`) and the rules for the
-derivatives of the time maps ({prf:ref}`prop-derivatives-of-the-time-maps`) and for the generators
-({prf:ref}`prop-generators-of-rescaled-and-transported-flows`); the definitions of hyperbolic splittings
-({prf:ref}`def-hyperbolic-splitting-of-a-flow`) and hyperbolic sets ({prf:ref}`def-hyperbolic-set-of-a-flow`); bounds for the generator
-({prf:ref}`lem-bounds-for-the-generator`) and lower bounds for the derivatives ({prf:ref}`prop-lower-bounds-for-hyperbolic-flows`); the
-reversed flow and changes of the unit of time ({prf:ref}`prop-hyperbolic-sets-of-rescaled-flows`); the tangent vectors with bounded orbits
-({prf:ref}`cor-bounded-tangent-orbits-of-a-flow`) and the points at which no vector tends to $0$
-({prf:ref}`cor-points-without-contraction`); closed invariant subsets ({prf:ref}`prop-closed-subsets-of-hyperbolic-sets-of-flows`) and
-finite unions ({prf:ref}`prop-finite-unions-of-hyperbolic-sets-of-flows`); the independence of the metric
-({prf:ref}`cor-hyperbolic-sets-of-flows-and-the-metric`); bounds for the projections onto the three parts
+It also contains $C^1$ flows and their generators ({prf:ref}`def-continuously-differentiable-flow`), with rules for the derivatives of the
+time maps ({prf:ref}`prop-derivatives-of-the-time-maps`) and for the generators
+({prf:ref}`prop-generators-of-rescaled-and-transported-flows`); hyperbolic splittings ({prf:ref}`def-hyperbolic-splitting-of-a-flow`) and
+hyperbolic sets ({prf:ref}`def-hyperbolic-set-of-a-flow`); bounds for the generator ({prf:ref}`lem-bounds-for-the-generator`) and lower
+bounds for the derivatives ({prf:ref}`prop-lower-bounds-for-hyperbolic-flows`); reversed and rescaled flows
+({prf:ref}`prop-hyperbolic-sets-of-rescaled-flows`); tangent vectors with bounded orbits ({prf:ref}`cor-bounded-tangent-orbits-of-a-flow`)
+and points at which no tangent vector is contracted ({prf:ref}`cor-points-without-contraction`); closed invariant subsets
+({prf:ref}`prop-closed-subsets-of-hyperbolic-sets-of-flows`) and finite unions ({prf:ref}`prop-finite-unions-of-hyperbolic-sets-of-flows`);
+the independence of the metric ({prf:ref}`cor-hyperbolic-sets-of-flows-and-the-metric`); bounds for the projections onto the three parts
 ({prf:ref}`thm-bounded-projections-of-a-flow`); the stable and the unstable bundle ({prf:ref}`def-stable-and-unstable-bundles-of-a-flow`),
-which are closed ({prf:ref}`thm-closed-bundles-of-a-flow`); the dimensions of the subspaces
-({prf:ref}`cor-dimensions-of-the-splitting-of-a-flow`); the time change of a flow by a positive function
+their closedness ({prf:ref}`thm-closed-bundles-of-a-flow`), and the dimensions of their fibres
+({prf:ref}`cor-dimensions-of-the-splitting-of-a-flow`); time changes of a flow by a positive function
 ({prf:ref}`prop-time-change-of-a-flow`); and examples ({prf:ref}`ex-hyperbolic-sets-of-flows`). Flows for which a whole compact manifold is
 a hyperbolic set are the subject of [](#sec-anosov-flows).
 
@@ -44,7 +42,8 @@ the sense of {prf:ref}`def-topological-flow`, with the time maps $\varphi_t$. In
 and an invariant set $\Lambda$ satisfies $\varphi_t(\Lambda)=\Lambda$ for every $t\in\mathbb{R}$ ({prf:ref}`prop-flow-invariant-sets`(2)).
 Orbits and rest points are those of {prf:ref}`def-flow-orbit`. For a vector $w$ of a real vector space let
 $\mathbb{R}w=\{cw:c\in\mathbb{R}\}$. If a vector space is a direct sum of several subspaces, then the *projection* onto one of them is taken
-along the sum of the others.
+along the sum of the others. For a set $\Lambda\subseteq M$ the vector bundle $TM|_\Lambda\to\Lambda$ is the restriction of the tangent
+bundle of $M$ to $\Lambda$, as on [](#sec-splitting-of-a-hyperbolic-set).
 
 (sec-hf-flows)=
 ## Continuously differentiable flows
@@ -153,9 +152,10 @@ the *unstable subspace* at $x$, and $\mathbb{R}X(x)$ is the *direction of the fl
 :::
 
 The numbers $C$ and $\kappa$ are the same for all points of $\Lambda$, and nothing is required about the way in which the subspaces depend
-on the point. The direction of the flow is invariant as well, because $D\varphi_t(x)X(x)=X(\varphi_t(x))$. At a rest point it is $0$, and
-there the conditions say that the linear map $D\varphi_1(x)$ is hyperbolic with the stable subspace $E^s_x$ and the unstable subspace
-$E^u_x$. Such points are excluded from the hyperbolic sets of a flow.
+on the point. The direction of the flow is invariant as well, because $D\varphi_t(x)X(x)=X(\varphi_t(x))$. At a rest point $x$ it is $0$.
+Then the conditions for the integers $t\geq0$ are those of {prf:ref}`thm-hyperbolic-linear-maps`(b) for the linear map $D\varphi_1(x)$ of
+$T_xM$ with $\lambda=e^{-\kappa}$, and so this map is hyperbolic with the stable subspace $E^s_x$ and the unstable subspace $E^u_x$. Such
+points are excluded from the hyperbolic sets of a flow.
 
 :::{prf:definition} Hyperbolic set of a flow
 :label: def-hyperbolic-set-of-a-flow
@@ -169,7 +169,8 @@ The empty set is a hyperbolic set. Whether a set is hyperbolic does not depend o
 ({prf:ref}`cor-uniqueness-of-the-splitting-of-a-flow`), and the subspaces depend continuously on the point
 ({prf:ref}`thm-continuity-of-the-splitting-of-a-flow`). The last property is often a part of the definition. It can fail if rest points are
 admitted. By {prf:ref}`ex-hyperbolic-sets-of-flows`(3) there is a flow on the circle with two rest points that has a hyperbolic splitting
-over the whole circle, but the dimensions of the subspaces are not locally constant.
+over the whole circle, but the dimensions of the subspaces are not locally constant. In some definitions a hyperbolic set may consist of a
+set as in {prf:ref}`def-hyperbolic-set-of-a-flow` and finitely many rest points at which $D\varphi_1$ is a hyperbolic linear map.
 
 On a compact set without rest points the generator has the following bounds. They are the reason why the direction of the flow is neither
 stable nor unstable.
@@ -294,7 +295,7 @@ The right side tends to $0$, and so $w=0$ and $v\in E^s_x$.
 (3) and (4) are (1) and (2) for the reversed flow and its splitting in {prf:ref}`prop-hyperbolic-sets-of-rescaled-flows`(1).
 :::
 
-The conditions on the numbers $\|D\varphi_t(x)v\|$ do not mention the splitting.
+The conditions on the numbers $\|D\varphi_t(x)v\|$ in this theorem do not mention the splitting, and so there is only one splitting.
 
 :::{prf:corollary} Uniqueness of the hyperbolic splitting of a flow
 :label: cor-uniqueness-of-the-splitting-of-a-flow
@@ -333,7 +334,7 @@ $\mathbb{R}X(x)$.
 Let $\Lambda$ be a hyperbolic set of a $C^1$ flow $\varphi$ on a smooth manifold $M$ with a continuous Riemannian metric, let $X$ be the
 generator of $\varphi$, and let $x\in\Lambda$. Suppose that there is no vector $v\neq0$ in $T_xM$ for which $\|D\varphi_t(x)v\|$ tends to
 $0$ as $t\to\infty$ or as $t\to-\infty$. This is the case, for example, if $\|D\varphi_t(x)v\|\geq\|v\|$ for all $t\in\mathbb{R}$ and
-$v\in T_xM$. Then $T_xM=\mathbb{R}X(x)$, and $M$ has the dimension $1$.
+$v\in T_xM$. Then $T_xM=\mathbb{R}X(x)$, and $M$ has dimension $1$.
 :::
 
 :::{prf:proof}
@@ -343,6 +344,9 @@ $X(x)\neq0$ because $x$ is not a rest point ({prf:ref}`prop-derivatives-of-the-t
 
 By this corollary a flow of isometries on a manifold of dimension at least $2$ has no hyperbolic set other than the empty set (see
 {prf:ref}`ex-hyperbolic-sets-of-flows`(2)).
+
+A closed invariant subset of a hyperbolic set inherits the splitting. For a union of hyperbolic sets the uniqueness of the splitting shows
+that the splittings of the parts fit together.
 
 :::{prf:proposition} Closed invariant subsets
 :label: prop-closed-subsets-of-hyperbolic-sets-of-flows
@@ -373,6 +377,10 @@ constant $\max(C_1,C_2)$ and the rate $\min(\kappa_1,\kappa_2)$.
 
 (sec-hf-conjugacy)=
 ## Conjugacy and change of the metric
+
+A $C^1$ diffeomorphism that conjugates one flow to another carries the tangent vectors along an orbit of the first flow to tangent vectors
+along an orbit of the second one. On a compact set it changes their norms by bounded factors only, and such factors do not matter for
+exponential estimates.
 
 :::{prf:theorem} Conjugacy
 :label: thm-conjugacy-of-hyperbolic-sets-of-flows
@@ -428,9 +436,9 @@ if the two metrics are exchanged.
 ## Closed orbits
 
 Let $\varphi$ be a $C^1$ flow with the generator $X$, let $p$ be a point that is not a rest point, and let $\varphi_T(p)=p$ for some $T>0$.
-The orbit of $p$ is the compact set $\{\varphi_t(p):0\leq t\leq T\}$, and it is called a *closed orbit*. The derivative of $\varphi_T$ maps
-the tangent space at $p$ to itself and fixes the velocity $X(p)$. So $1$ is always one of its eigenvalues, and the condition for
-hyperbolicity concerns the others.
+The number $T$ is a *period* of $p$. The orbit of $p$ is the compact set $\{\varphi_t(p):0\leq t\leq T\}$, and it is called a *periodic
+orbit* or a *closed orbit*. The derivative of $\varphi_T$ maps the tangent space at $p$ to itself and fixes the velocity $X(p)$. So $1$ is
+always one of its eigenvalues, and the condition for hyperbolicity concerns the others.
 
 :::{prf:theorem} Hyperbolic closed orbits
 :label: thm-hyperbolic-closed-orbits
@@ -517,13 +525,14 @@ $S$ and $U$. This is the last claim.
 
 A closed orbit with these properties is called a *hyperbolic closed orbit*. The number $T$ in the theorem can be any positive period of $p$
 and not only the smallest one. The point $p$ is a fixed point of the diffeomorphism $\varphi_T$, but never a hyperbolic one, because $1$ is
-an eigenvalue of $L$. By (c) the orbit is hyperbolic if and only if $L$ is hyperbolic modulo the direction of the flow.
+an eigenvalue of $L$.
 
 (sec-hf-continuity)=
 ## Continuity of the splitting
 
-The three components of a tangent vector are bounded by the norm of the vector, with a constant that serves for the whole hyperbolic set.
-This follows from the exponential estimates alone.
+At the points of a hyperbolic set the norms of the three components of a tangent vector are bounded by a constant multiple of the norm of
+the vector, with the same constant at all points. So the angles between the three parts do not become arbitrarily small. This follows from
+the exponential estimates, before anything is known about the continuity of the splitting.
 
 :::{prf:theorem} Bounded projections
 :label: thm-bounded-projections-of-a-flow
@@ -567,6 +576,9 @@ and by the choice of $t$ it follows that $\|s\|+\|u\|\leq2(A+\beta)\|v\|$. So $\
 $D=1+2(A+\beta)$.
 :::
 
+The stable vectors at all points of $\Lambda$ form a subset of the tangent bundle, and so do the unstable vectors. The continuity of the
+splitting is a property of these sets and of the corresponding sets that include the direction of the flow.
+
 :::{prf:definition} Stable, unstable, and weak bundles
 :label: def-stable-and-unstable-bundles-of-a-flow
 
@@ -585,8 +597,12 @@ $E^{0u}_x=E^u_x\oplus\mathbb{R}X(x)$ are the *weak stable subspace* and the *wea
 $E^{0s}_\Lambda$ and the *weak unstable bundle* $E^{0u}_\Lambda$ are defined with them in the same way.
 :::
 
-To distinguish them from the weak ones, $E^s_x$ and $E^u_x$ are also called the *strong* stable and unstable subspaces. By
-{prf:ref}`thm-stable-and-unstable-vectors-of-a-flow`(2) the vectors in $E^{0s}_x$ are those whose images in the future are bounded.
+To distinguish them from the weak ones, $E^s_x$ and $E^u_x$ are also called the *strong* stable and unstable subspaces. If $\Lambda$ is a
+hyperbolic set, then by {prf:ref}`thm-stable-and-unstable-vectors-of-a-flow`(2) the vectors in $E^{0s}_x$ are the tangent vectors at $x$
+whose images in the future are bounded.
+
+The following theorem describes the stable vectors of a hyperbolic set by inequalities between continuous functions, with constants that are
+the same for all vectors and all points. Such inequalities are preserved under limits.
 
 :::{prf:theorem} The stable and the unstable bundle are closed
 :label: thm-closed-bundles-of-a-flow
@@ -743,6 +759,12 @@ If $f$ is a constant $c$, then $\tau(t,x)=ct$ and $\psi_t=\varphi_{ct}$. On a co
 boundedness of $f$ is used for the existence of $\psi_t$ for all times: for the flow $\varphi_t(x)=x+t$ on $\mathbb{R}$ and $f(x)=1+x^2$ the
 solutions $x(t)=\tan(t+c)$ of $x'=f(x)$ exist only on bounded intervals.
 
+A time change can move the stable subspaces of a hyperbolic set, but only in the direction of the flow. Let $v$ be a stable vector of
+$\varphi$ at $x$. The number $D_x\sigma(s,x)v$ is the derivative, in the direction of $v$, of the time that $\psi$ needs for the piece of
+the orbit that $\varphi$ runs through in the time $s$. It has a limit as $s\to\infty$, because the images of $v$ tend to $0$ exponentially.
+This limit is the number $\ell^s_x(v)$ in the following theorem, and the vector $v$ has to be corrected by $\ell^s_x(v)f(x)X(x)$ to be
+stable for $\psi$.
+
 :::{prf:theorem} Hyperbolic sets and time changes
 :label: thm-hyperbolic-sets-and-time-changes
 
@@ -879,26 +901,39 @@ respect to their initial values (nos. 59 and 60, pp. 176–179 of {cite}`Poincar
 least one exponent is $0$, because the velocity of the periodic solution satisfies the variational equations (no. 61, pp. 179–180 of
 {cite}`Poincare1892`). This is the eigenvalue $1$ in {prf:ref}`thm-hyperbolic-closed-orbits`.
 
-In a survey of 1967 Smale calls a closed orbit of a flow hyperbolic if one of its points is a hyperbolic fixed point of the local
-diffeomorphism that the flow induces on a transversal submanifold of codimension one (Section II.2, p. 798 of {cite}`Smale1967`). The survey
-defines Anosov flows by a splitting of the tangent bundle into three invariant subbundles, one of which has the direction of the flow
-(Section II.3, p. 800 of {cite}`Smale1967`), and it requires the same property over the closure of the set of the closed orbits in Axiom
-A$'$ for flows on compact manifolds (Section II.5, p. 803 of {cite}`Smale1967`).
+In a paper of 1963 on stable manifolds Smale calls a closed orbit of a vector field elementary if one of its points is an elementary fixed
+point of the local diffeomorphism that the flow induces on a transversal submanifold of codimension one (Section 8, p. 112 of
+{cite}`Smale1963`), that is, if the derivative of this diffeomorphism at the point has no eigenvalue of absolute value $1$ (Section 4, p.
+105 of {cite}`Smale1963`). The choice of the point and of the submanifold does not matter (Lemma 2.7, p. 101 of {cite}`Smale1963`). Smale's
+survey of 1967 calls such orbits hyperbolic (Section II.2, p. 798 of {cite}`Smale1967`). In {prf:ref}`thm-hyperbolic-closed-orbits` the map
+$\bar L$ takes the place of the derivative of the local diffeomorphism. The survey defines Anosov flows by a splitting of the tangent bundle
+into three invariant subbundles, one of which has the direction of the flow (Section II.3, p. 800 of {cite}`Smale1967`), and it requires the
+same property over the closure of the set of the closed orbits in Axiom A$'$ for flows on compact manifolds (Section II.5, p. 803 of
+{cite}`Smale1967`).
 
-The book of Arnold and Avez of 1968 treats the flows of class $C^2$ on compact connected manifolds for which the whole manifold is a
-hyperbolic set, under the name of $C$-flows. The definition excludes rest points, has inequalities for positive and for negative times with
+The book of Arnold and Avez of 1968 treats, under the name of $C$-flows, the flows of class $C^2$ on compact connected manifolds for which
+the whole manifold is a hyperbolic set. The definition excludes rest points, has inequalities for positive and for negative times with
 common constants, and requires that the stable and the unstable subspaces are not $0$, but not that they depend continuously on the point
 (pp. 55–56 of {cite}`ArnoldAvez1968`). For diffeomorphisms the book notes that the condition does not depend on the Riemannian metric (p. 55
 of {cite}`ArnoldAvez1968`), and for diffeomorphisms and flows it calls it easy to show that the subspaces are uniquely determined and depend
-continuously on the point (Remark 13.4, p. 56 of {cite}`ArnoldAvez1968`). For the continuity a later survey by Pesin, which treats
-diffeomorphisms and flows of class $C^1$ on compact manifolds together, refers to two works of 1967 (Theorem 2.1, p. 113 of
-{cite}`Pesin1989`), the monograph of Anosov on geodesic flows {cite:p}`Anosov1967` and a paper of Anosov and Sinai
-{cite:p}`AnosovSinai1967`. We have not seen these two works.
+continuously on the point (Remark 13.4, p. 56 of {cite}`ArnoldAvez1968`). A survey by Pesin, of which the English edition appeared in 1989,
+treats diffeomorphisms and flows of compact manifolds together. It states that for Anosov systems of class $C^1$ the stable and the unstable
+subspaces, and for flows also their sums with the direction of the flow, depend continuously on the point, and refers for this to two works
+of 1967 (Theorem 2.1, pp. 113–114 of {cite}`Pesin1989`), the monograph of Anosov on geodesic flows {cite:p}`Anosov1967` and a paper of
+Anosov and Sinai {cite:p}`AnosovSinai1967`. We have not seen these two works. The survey says that the continuity holds in the same way over
+hyperbolic sets (Section 2.2, p. 115 of {cite}`Pesin1989`). It requires in the definition that the angle between the stable and the unstable
+subspaces is bounded from below by a positive number (Definition 1.1, pp. 109–110, and p. 111 of {cite}`Pesin1989`). By
+{prf:ref}`thm-bounded-projections-of-a-flow` this follows from the other conditions.
 
 For flows on compact manifolds, hyperbolic sets are defined in a paper of Bowen of 1973 as closed invariant sets without rest points over
 which the tangent bundle is the sum of three invariant subbundles with the estimates of {prf:ref}`def-hyperbolic-splitting-of-a-flow`
 (Section 1, p. 431 of {cite}`Bowen1973`). A paper of Bowen and Ruelle of 1975 has the same definition and says that the subbundles are
-continuous (Section 1, p. 181 of {cite}`BowenRuelle1975`). On this page the continuity is not a part of the definition. It is proved in
+continuous (Section 1, p. 181 of {cite}`BowenRuelle1975`). The lecture notes of Fisher and Hasselblatt of 2018 on flows of class $C^1$ on
+connected manifolds give the splitting at every point, without continuity, and admit finitely many hyperbolic fixed points in a hyperbolic
+set (pp. 17–18, and Definition 5.1.1, p. 224 of {cite}`FisherHasselblatt2018`). They prove that the subspaces depend continuously on the
+point, that their dimensions are locally constant, and that the angles between the three parts are bounded from below by a positive number
+(Proposition 5.1.4, p. 225 of {cite}`FisherHasselblatt2018`). The proof describes the subspaces by inequalities with common constants, which
+define closed sets. This is also the argument in {prf:ref}`thm-closed-bundles-of-a-flow` and
 {prf:ref}`thm-continuity-of-the-splitting-of-a-flow`.
 
 That a hyperbolic flow remains hyperbolic after a change of its speed is proved in the book of Parry and Pollicott of 1990 for basic sets of
@@ -906,7 +941,9 @@ flows on compact manifolds, that is, for hyperbolic sets with a dense orbit and 
 one of their neighbourhoods and are not single closed orbits (Proposition 11.4, pp. 183–184, and p. 140 of {cite}`ParryPollicott1990`). The
 proof defines the new subspaces by integrals along the orbits. The book ascribes the result for Anosov flows to Anosov and Sinai
 {cite:p}`AnosovSinai1967`, and the modifications for the general case to the appendix of a paper of Parry of 1986 {cite:p}`Parry1986` (p.
-188 of {cite}`ParryPollicott1990`). We have seen neither of these two works.
+188 of {cite}`ParryPollicott1990`). We have seen neither of these two works. The lecture notes of Fisher and Hasselblatt prove the theorem
+for all their hyperbolic sets, first by families of cones (Theorem 5.1.16, pp. 231–232 of {cite}`FisherHasselblatt2018`) and then by the
+stable manifolds of the flow (pp. 294–295 of {cite}`FisherHasselblatt2018`).
 
 % formalisation-note
 

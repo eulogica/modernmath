@@ -8,7 +8,7 @@ and $(1,1)$. We take the product of the torus and the interval $[0,1]$, glue eve
 move along the interval with speed $1$. A point that starts at $(x,0)$ is at $(T(x),0)$ after the time $1$. So in the time $1$ this flow
 contracts and expands the tangent vectors of the torus as the cat map does, and it is an Anosov flow on a compact manifold of dimension $3$.
 
-In other words, a flow is an Anosov flow if the whole manifold is a hyperbolic set of the flow in the sense of
+In other words, a flow on a compact manifold is an Anosov flow if the whole manifold is a hyperbolic set of the flow in the sense of
 [](#sec-hyperbolic-sets-of-flows). The results of that page, among them the uniqueness and the continuity of the splitting, apply to Anosov
 flows.
 
@@ -18,10 +18,10 @@ unstable vectors other than $0$ at every point, so that the dimension is at leas
 manifold is an Anosov flow if and only if the diffeomorphism is an Anosov diffeomorphism, together with its version for hyperbolic sets
 ({prf:ref}`thm-hyperbolic-sets-of-suspensions`).
 
-It also contains the definition of Anosov flows ({prf:ref}`def-anosov-flow`); the fact that being an Anosov flow is preserved by $C^1$
-conjugacies, by a change of the metric, and by the reversal of time ({prf:ref}`prop-operations-on-anosov-flows`), and also by time changes
-({prf:ref}`cor-time-changes-of-anosov-flows`); the fact that the hyperbolic sets of a time map of a flow are finite sets of rest points of
-the flow, so that no time map of a $C^1$ flow on a nonempty compact manifold of positive dimension is an Anosov diffeomorphism
+It also contains the definition of Anosov flows ({prf:ref}`def-anosov-flow`); the invariance of the notion under $C^1$ conjugacies, changes
+of the metric, and the reversal of time ({prf:ref}`prop-operations-on-anosov-flows`), and under time changes
+({prf:ref}`cor-time-changes-of-anosov-flows`); the fact that the hyperbolic sets of a time map of a $C^1$ flow are finite sets of rest
+points of the flow, so that no time map of a $C^1$ flow on a nonempty compact manifold of positive dimension is an Anosov diffeomorphism
 ({prf:ref}`prop-hyperbolic-sets-of-time-maps`); the construction of the suspension of a diffeomorphism
 ({prf:ref}`prop-suspension-of-a-diffeomorphism`); the suspensions of toral automorphisms
 ({prf:ref}`cor-suspensions-of-toral-automorphisms`); and examples ({prf:ref}`ex-anosov-flows`).
@@ -40,7 +40,7 @@ A $C^1$ flow on a compact smooth manifold $M$ with a continuous Riemannian metri
 flow.
 :::
 
-So an Anosov flow has no rest points. The word is also used for flows on complete Riemannian manifolds that are not compact, and it is often
+So an Anosov flow has no rest points. The name is also used for flows on complete Riemannian manifolds that are not compact, and it is often
 required that the stable and the unstable subspaces are not $0$. By {prf:ref}`thm-stable-and-unstable-directions-of-anosov-flows` this holds
 on every compact manifold of dimension at least $2$.
 
@@ -77,7 +77,8 @@ The function $f$ is bounded, because $M$ is compact ({prf:ref}`thm-extreme-value
 ## Stable and unstable directions
 
 On a hyperbolic closed orbit one of the two subspaces can be $0$ at all points. For an Anosov flow in dimension at least $2$ this is not
-possible, because a compact manifold cannot be contracted in all directions other than that of the flow and be mapped onto itself.
+possible. The reason is that the time maps, which map the compact manifold onto itself, cannot contract it in all directions other than that
+of the flow.
 
 :::{prf:theorem} Stable and unstable directions of Anosov flows
 :label: thm-stable-and-unstable-directions-of-anosov-flows
@@ -154,8 +155,9 @@ flow without rest points is an Anosov flow, with the subspaces $E^s_x=E^u_x=0$, 
 (sec-af-time-maps)=
 ## Time maps
 
-On the stable and the unstable subspaces the derivatives of the time maps of an Anosov flow act like those of an Anosov diffeomorphism. But
-the time maps are not Anosov diffeomorphisms. The direction of the flow excludes this, and it does so for every $C^1$ flow.
+On the stable and the unstable subspaces the derivatives of the time maps $\varphi_t$ with $t>0$ of an Anosov flow act like those of an
+Anosov diffeomorphism. But on a manifold that is not empty the time maps are not Anosov diffeomorphisms. The direction of the flow excludes
+this, and on manifolds of positive dimension the same is true of every $C^1$ flow.
 
 :::{prf:proposition} Hyperbolic sets of time maps
 :label: prop-hyperbolic-sets-of-time-maps
@@ -381,7 +383,7 @@ which is the toral automorphism of $A^{-1}$ ({prf:ref}`prop-toral-automorphisms`
 (sec-af-examples)=
 ## Examples
 
-:::{prf:example} The suspension of the cat map and flows that are not Anosov flows
+:::{prf:example} The cat map, translations of tori, and a circle map
 :label: ex-anosov-flows
 
 1. Let $A$ be the matrix with the rows $(2,1)$ and $(1,1)$, let $\lambda=\frac{3-\sqrt5}2$, and let $e_-=(1-\sqrt5,2)$ and
@@ -420,9 +422,11 @@ geodesic flow on the unit tangent bundle of a compact connected Riemannian manif
 here. It ascribes this theorem to Lobachevsky for surfaces of constant negative curvature, and says that Hadamard extended it to surfaces of
 arbitrary negative curvature (Theorem 14.3 with footnote 7, p. 60 of {cite}`ArnoldAvez1968`). According to the book of Parry and Pollicott,
 Anosov introduced the flows that now have his name as generalisations of the geodesic flows of compact surfaces of negative curvature, and
-studied them in his thesis (p. 244 of {cite}`ParryPollicott1990`). The monograph of Anosov of 1967 {cite:p}`Anosov1967`, which we have not
-seen, is the work that Smale's survey of the same year cites for the theorem that Anosov flows on compact manifolds are structurally stable
-(Theorem 3.2, p. 800 of {cite}`Smale1967`).
+studied them in his thesis (p. 244 of {cite}`ParryPollicott1990`). According to the lecture notes of Fisher and Hasselblatt of 2018 the
+definition turned into an axiom the instability by which Hopf had proved the ergodicity of such geodesic flows (p. 11 and p. 233 of
+{cite}`FisherHasselblatt2018`). The monograph of Anosov of 1967 {cite:p}`Anosov1967`, which we have not seen, is the work that Smale's
+survey of the same year cites for the theorem that Anosov flows on compact manifolds are structurally stable (Theorem 3.2, p. 800 of
+{cite}`Smale1967`).
 
 The name Anosov flow is used in Smale's survey, for flows on complete Riemannian manifolds, whether compact or not, whose tangent flow is
 contracting on one invariant subbundle and expanding on a second one, while a third one has the direction of the flow (Section II.3, p. 800
@@ -430,12 +434,21 @@ of {cite}`Smale1967`). Arnold and Avez call the flows on compact connected manif
 terminology of Anosov (p. 53 and pp. 55–56 of {cite}`ArnoldAvez1968`). Their definition requires that the stable and the unstable subspaces
 are not $0$. By {prf:ref}`thm-stable-and-unstable-directions-of-anosov-flows` this is automatic in dimension at least $2$.
 
-Smale's survey constructs the suspension of a diffeomorphism of a compact manifold as a quotient of a product with the real line (Section
-II.1, p. 797 of {cite}`Smale1967`), and it states without a proof that the suspension of an Anosov diffeomorphism is an Anosov flow
-(Proposition 3.1, p. 800 of {cite}`Smale1967`). The book of Arnold and Avez treats the suspension of the cat map in detail, with the metric
-of {prf:ref}`ex-anosov-flows`(1), under the name of Smale, and it remarks that the construction applies to every Anosov diffeomorphism
-(Example 13.5, pp. 56–59, and Remark 13.10, p. 59 of {cite}`ArnoldAvez1968`). We have not found the converse in these works. The time
-changes of Anosov flows are discussed in the History of [](#sec-hyperbolic-sets-of-flows).
+A paper of Smale of 1963 on stable manifolds constructs from a diffeomorphism of a manifold a flow on a quotient of the product of the
+manifold and the real line, and it shows that every flow with a cross-section is of this kind up to a diffeomorphism that carries orbits to
+orbits (Section 2, pp. 99–100 of {cite}`Smale1963`). Smale's survey of 1967 calls this flow the suspension of the diffeomorphism (Section
+II.1, p. 797 of {cite}`Smale1967`), and it states without a proof that the suspension of an Anosov diffeomorphism of a compact manifold is
+an Anosov flow (Proposition 3.1, p. 800 of {cite}`Smale1967`). The book of Arnold and Avez treats the suspension of the cat map in detail,
+with the metric of {prf:ref}`ex-anosov-flows`(1), under the name of Smale, and it remarks that the construction applies to every Anosov
+diffeomorphism (Example 13.5, pp. 56–59, and Remark 13.10, p. 59 of {cite}`ArnoldAvez1968`). In the other direction, a survey by Pesin says,
+with a reference to Anosov, that a homeomorphism of a compact space is an Anosov diffeomorphism of a compact manifold if a topologically
+transitive Anosov flow can be represented as a special flow over it (p. 119 of {cite}`Pesin1989`). The suspensions are the special flows for
+the constant function $1$. The time changes of Anosov flows are discussed in the History of [](#sec-hyperbolic-sets-of-flows).
+
+The time maps $\varphi_t$ with $t\neq0$ of an Anosov flow belong to a larger class of diffeomorphisms, the partially hyperbolic ones, for
+which the tangent bundle has a third invariant part that is contracted and expanded less than the other two. Pesin's survey notes this for
+the time maps of hyperbolic flows (p. 111 of {cite}`Pesin1989`), and the lecture notes of Fisher and Hasselblatt note it for the map
+$\varphi_1$ (Example 5.5.4, p. 285 of {cite}`FisherHasselblatt2018`).
 
 % formalisation-note
 
