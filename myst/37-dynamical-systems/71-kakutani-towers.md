@@ -19,13 +19,15 @@ measurable inverse ({prf:ref}`thm-bijective-maps-as-kakutani-towers`), with the 
 ({prf:ref}`cor-bijective-maps-as-kakutani-towers-for-finite-measures`) and that of ergodic maps that preserve a finite measure
 ({prf:ref}`cor-ergodic-maps-as-kakutani-towers`); and the theorem that a bijective, conservative, and ergodic map $T$ with a measurable
 inverse is a tower over $S$ if and only if $S$ is induced by $T$, up to isomorphism ({prf:ref}`thm-kakutani-towers-and-induced-maps`), with
-the description of Kakutani equivalence by towers over one map ({prf:ref}`cor-kakutani-equivalence-and-towers`).
+the statement that Kakutani equivalence is an equivalence relation ({prf:ref}`prop-kakutani-equivalence-is-an-equivalence-relation`) and its
+description by towers over one map ({prf:ref}`cor-kakutani-equivalence-and-towers`).
 
 It also contains the definition of Kakutani towers ({prf:ref}`def-kakutani-tower`); their total mass
 ({prf:ref}`prop-mass-of-a-kakutani-tower`); the preimages under the tower map ({prf:ref}`prop-preimages-under-tower-maps`) and its iterates
 ({prf:ref}`prop-iterates-of-tower-maps`); the return to the base ({prf:ref}`cor-return-to-the-base-of-a-tower`); the invariant probability
-measure of a tower of finite mass ({prf:ref}`cor-normalised-measure-of-a-kakutani-tower`); the representation of aperiodic maps by towers
-all of whose heights are at least a given number ({prf:ref}`cor-kakutani-towers-with-large-heights`); the definition of Kakutani equivalence
+measure of a tower of finite mass ({prf:ref}`cor-normalised-measure-of-a-kakutani-tower`); the representation of a bijective, conservative,
+and aperiodic map that preserves a measure and has a measurable inverse, on a countably separated space, by a tower all of whose heights are
+at least a given number ({prf:ref}`cor-kakutani-towers-with-large-heights`); the definition of Kakutani equivalence
 ({prf:ref}`def-kakutani-equivalence`); and examples ({prf:ref}`ex-kakutani-towers`).
 
 **Conventions.** The conventions are those of [](#sec-factors-and-isomorphisms-of-measure-preserving-maps) and
@@ -215,7 +217,7 @@ the null sets $(S_h^{-1}(E))_k$ with $k\in\mathbb{N}$.
 $y\in E_k$ and $j\geq1$ with $S^j(y)\in E_k$. By {prf:ref}`prop-iterates-of-tower-maps` for $n=h_j(y)\geq1$ we have
 $S_h^n(y,k)=(S^j(y),k)\in E$, because $k<h(S^j(y))$. With (1) it follows that $S_h$ is conservative. Conversely let $S_h$ be conservative,
 and let $B\in\mathcal{B}$ with $\nu(B)>0$. There are $y\in B$ and $n\geq1$ with $S_h^n(y,0)\in B\times\{0\}$. By the same proposition
-$S_h^n(y,0)=(S^j(y),0)$ with $h_j(y)=n\geq1$. So $j\geq1$ and $S^j(y)\in B$.
+$S_h^n(y,0)=(S^j(y),0)$ with $h_j(y)=n\geq1$. So $j\geq1$ and $S^j(y)\in B$. Since $S$ is nonsingular by (1), it is conservative.
 
 (3) By (1) we can assume that both maps are nonsingular. Let $E\subseteq Y_h$ be measurable. By the definition of $S_h$ the equation
 $S_h^{-1}(E)=E$ says that for every $y\in Y$ the points $(y,0),\dots,(y,h(y)-1)$ are all in $E$ or all outside $E$, and that the last one is
@@ -382,7 +384,8 @@ over form a set of small measure.
 ## Kakutani equivalence
 
 By {prf:ref}`cor-return-to-the-base-of-a-tower` the map $S$ is induced by every tower over $S$. The next theorem says that, up to
-isomorphism, these towers are the only conservative and ergodic maps with a measurable inverse that induce $S$.
+isomorphism, these towers are the only maps that induce $S$ on a set of positive measure, among the conservative and ergodic maps that are
+bijective and have a measurable inverse.
 
 :::{prf:theorem} Kakutani towers and induced maps
 :label: thm-kakutani-towers-and-induced-maps
@@ -416,7 +419,9 @@ $y\in Y_0$. It is measurable in both directions, and it respects the measures, b
 isomorphic modulo null sets, and (a) follows with {prf:ref}`prop-isomorphism-modulo-null-sets-is-an-equivalence-relation`.
 :::
 
-Two maps that induce isomorphic maps on suitable sets need not be isomorphic. They are equivalent in the following weaker sense.
+Two maps that induce isomorphic maps on suitable sets need not be isomorphic. For example, a cyclic permutation of two points and the
+identity map of one point both induce the identity map on a set with one point. Ergodic maps with this property are equivalent in the
+following weaker sense.
 
 :::{prf:definition} Kakutani equivalence
 :label: def-kakutani-equivalence
@@ -428,7 +433,51 @@ isomorphic modulo null sets, for the probability measures $\mu_1(A_1)^{-1}(\mu_1
 :::
 
 The numbers $\mu_1(A_1)$ and $\mu_2(A_2)$ need not be equal. The classification of ergodic maps up to this equivalence is the subject of
-{prf:ref}`rem-kakutani`.
+{prf:ref}`rem-kakutani`. That the relation is transitive has to be proved: if $T_1$ and $T_2$ are Kakutani equivalent, and $T_2$ and $T_3$
+are as well, then the two sets on which $T_2$ induces the given maps can be different, and even disjoint. The proof moves a part of the
+first set into the second one by an iterate of $T_2$.
+
+:::{prf:proposition} Kakutani equivalence is an equivalence relation
+:label: prop-kakutani-equivalence-is-an-equivalence-relation
+
+Kakutani equivalence is a reflexive, symmetric, and transitive relation between the bijective maps with measurable inverses that are ergodic
+for a probability measure.
+:::
+
+:::{prf:proof}
+Every map induces itself on the whole space. So the relation is reflexive and symmetric by
+{prf:ref}`prop-isomorphism-modulo-null-sets-is-an-equivalence-relation`.
+
+We first show how an isomorphism transports induced maps. Let $R$ and $S$ be measurable maps of measure spaces, let $\chi\colon X_0\to Y_0$
+be an isomorphism modulo null sets from $R$ to $S$, let $D\subseteq Y_0$ be measurable, and let $C=\chi^{-1}(D)$. For $x\in X_0$ and
+$j\in\mathbb{N}$ we have $R^j(x)\in X_0$ and $S^j(\chi(x))=\chi(R^j(x))$, and this point is in $D$ if and only if $R^j(x)\in C$. So
+$\tau_D(\chi(x))=\tau_C(x)$ and $S_D(\chi(x))=\chi(R_C(x))$ for every $x\in C$, where the return times are those under $S$ and $R$. Hence
+$\chi$ restricts to an isomorphism modulo null sets from the restriction of $R_C$ to $C$ to the restriction of $S_D$ to $D$, for the
+restrictions of the measures.
+
+For $i=1,2,3$ let $T_i\colon X_i\to X_i$ be bijective with a measurable inverse and ergodic for the probability measure $\mu_i$. Let $T_1$
+and $T_2$ be Kakutani equivalent by means of the sets $A_1$ and $A_2$ and the isomorphism $\chi\colon A_1'\to A_2'$, and $T_2$ and $T_3$ by
+means of the sets $B_2$ and $B_3$ and the isomorphism $\psi\colon B_2'\to B_3'$. Here $A_i'$ and $B_i'$ are conull subsets of $A_i$ and
+$B_i$. By {prf:ref}`thm-orbits-of-ergodic-maps` almost every orbit under $T_2$ visits $B_2'$, and so there is $n\in\mathbb{N}$ such that the
+set $D=A_2'\cap T_2^{-n}(B_2')$ has positive measure. Let $D'=T_2^n(D)$, which is a measurable subset of $B_2'$, let
+$D_1=\chi^{-1}(D)\subseteq A_1$, and let $D_3=\psi(D')\subseteq B_3$. We compare the restrictions of the four maps
+
+$$
+(T_1)_{D_1},\qquad(T_2)_D,\qquad(T_2)_{D'},\qquad(T_3)_{D_3}
+$$
+
+to the sets $D_1$, $D$, $D'$, and $D_3$. By {prf:ref}`prop-inducing-in-steps` the map $(T_1)_{D_1}$ is induced by $(T_1)_{A_1}$ on $D_1$,
+and $(T_2)_D$ is induced by $(T_2)_{A_2}$ on $D$. So the first two restrictions are isomorphic modulo null sets, by the transport for
+$\chi$. In the same way the last two are, by the transport for $\psi$. The map $T_2^n$ is bijective with a measurable inverse, preserves
+$\mu_2$, and commutes with $T_2$. So it is an isomorphism from $T_2$ to $T_2$, and the transport for it shows that the second and the third
+restriction are isomorphic modulo null sets.
+
+In each of these three steps the measures are positive multiples of the restrictions of $\mu_1$, $\mu_2$, and $\mu_3$. An isomorphism
+preserves the total mass. So $\mu_1(D_1)$ and $\mu_3(D_3)$ are positive, since $\mu_2(D)=\mu_2(D')$ is, and after division by the total
+masses the maps are isomorphisms for the normalised measures. By {prf:ref}`prop-isomorphism-modulo-null-sets-is-an-equivalence-relation` the
+restrictions of $(T_1)_{D_1}$ and $(T_3)_{D_3}$ are isomorphic modulo null sets for these measures, that is, $T_1$ and $T_3$ are Kakutani
+equivalent.
+:::
 
 :::{prf:corollary} Kakutani equivalence and towers
 :label: cor-kakutani-equivalence-and-towers
@@ -463,6 +512,9 @@ measure $b_i\nu$ on $Y$ there is a measurable function $h_i\colon Y\to\{1,2,\dot
 to $S_{h_i}$, for the measure $(b_i\nu)_{h_i}=b_i\,\nu_{h_i}$. The total masses are $1=b_i\int h_i\,d\nu$
 ({prf:ref}`prop-mass-of-a-kakutani-tower`). So $\int h_i\,d\nu$ is finite, and $b_i\,\nu_{h_i}=\widehat\nu_{h_i}$.
 :::
+
+The map $S$ in (b) is ergodic for $\nu$: the tower map $S_{h_1}$ is ergodic, because it is isomorphic to $T_1$
+({prf:ref}`prop-ergodicity-under-isomorphism`), and so $S$ is ergodic by {prf:ref}`thm-ergodicity-of-kakutani-towers`(4).
 
 For example, let $T$ be a bijective map with a measurable inverse that is ergodic for a probability measure $\mu$. Then $T$ is Kakutani
 equivalent to every tower over $T$ whose height function $h$ is integrable, for the normalised measure. The tower map is bijective with a
@@ -523,26 +575,31 @@ image of $B$ under a positive power of the transformation meets $C$ in a set of 
 words of this page such a transformation is conservative and ergodic, and in this paragraph the word has Kakutani's meaning. An ergodic
 transformation is called a derivative of another one if it is isomorphic to a transformation induced by it (p. 637 of {cite}`Kakutani1943`).
 According to a result that he credits to von Neumann, two ergodic transformations have a common derivative if and only if both are
-derivatives of a third one, and in this case he calls them equivalent (Lemma 4, p. 638 of {cite}`Kakutani1943`). His isomorphisms preserve
-the measures, which he does not normalise; with normalised measures one obtains the relation of {prf:ref}`def-kakutani-equivalence`. The
-main theorem of the paper says that two ergodic transformations are equivalent if and only if the flows that are built over them under
-integrable functions are the same up to isomorphism (p. 640 of {cite}`Kakutani1943`); the results are stated without proofs. Weiss's article
-on the work of Rokhlin describes the tower over a set of positive measure for an ergodic transformation and calls it Kakutani's skyscraper
-(p. 620 of {cite}`Weiss1989Rokhlin`).
+derivatives of a third one, and in this case he calls them equivalent (Lemma 4, p. 638 of {cite}`Kakutani1943`). He remarks that the
+transitivity of this relation is not obvious, and states it as a lemma (Lemma 6, p. 638 of {cite}`Kakutani1943`). The step from $D$ to $D'$
+in the proof of {prf:ref}`prop-kakutani-equivalence-is-an-equivalence-relation` is another lemma of his: a transformation induces isomorphic
+transformations on two sets of positive measure if one of them is the image of the other one under a power of the transformation (Lemma 5,
+p. 638 of {cite}`Kakutani1943`). His isomorphisms preserve the measures, which he does not normalise; with normalised measures one obtains
+the relation of {prf:ref}`def-kakutani-equivalence`. The main theorem of the paper says that two ergodic transformations are equivalent if
+and only if the flows that are built over them under integrable functions are the same up to isomorphism (p. 640 of {cite}`Kakutani1943`);
+the results are stated without proofs. Weiss's article on the work of Rokhlin describes the tower over a set of positive measure for an
+ergodic transformation and calls it Kakutani's skyscraper (p. 620 of {cite}`Weiss1989Rokhlin`).
 
 Cornfeld and Sinai define the integral automorphism $T^f$ that belongs to an automorphism $T$ of a probability space and an integrable
 function $f$ with positive integer values, which is the tower with the normalised measure. They state that $T$ is recovered as the
 automorphism that $T^f$ induces on the base, and that the integral and the induced automorphisms of an ergodic automorphism are ergodic (p.
 25 of {cite}`CornfeldSinai1989`). They define the equivalence of two ergodic automorphisms of Lebesgue spaces by isomorphic induced
-automorphisms, with normalised measures, or by isomorphic integral automorphisms, and state that the two conditions are equivalent
-(Definition 5.1, p. 51 of {cite}`CornfeldSinai1989Entropy`).
+automorphisms, with normalised measures, or by isomorphic integral automorphisms, and state that the two conditions are equivalent and that
+the relation is transitive (Definition 5.1, p. 51 of {cite}`CornfeldSinai1989Entropy`).
 
 In the survey of Danilenko and Silva the tower is a discrete analogue of the flow built under a function. For invertible nonsingular
-transformations of standard Borel spaces with $\sigma$-finite measures they state, without a proof, that the tower is nonsingular, that it
-is conservative or ergodic if and only if the transformation is, and that a transformation is the tower over the transformation that it
-induces on a set of positive measure, with the return time as height function (pp. 240–241 of {cite}`DanilenkoSilva2023`). Nicol and
-Petersen describe the tower over the induced transformation and towers with a general height function (pp. 24–25 of
-{cite}`NicolPetersen2023`).
+transformations of standard Borel spaces with $\sigma$-finite measures they state, without a proof, that the tower is nonsingular, and that
+it is conservative or ergodic if and only if the transformation is. They define the transformation that a conservative transformation
+induces on a set of positive measure (p. 235 of {cite}`DanilenkoSilva2023`), and represent the given transformation as the tower over the
+induced one, with the return time as height function (pp. 240–241 of {cite}`DanilenkoSilva2023`). For a conservative transformation that
+preserves the measure this is {prf:ref}`thm-bijective-maps-as-kakutani-towers`, in which almost every orbit meets the set; for an arbitrary
+set the tower represents the part of the space that consists of the orbits which meet it. Nicol and Petersen describe the tower over the
+induced transformation and towers with a general height function (pp. 24–25 of {cite}`NicolPetersen2023`).
 
 % formalisation-note
 
