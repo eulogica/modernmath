@@ -264,8 +264,11 @@ most a multiple of the volume. The proofs rest on the study of the transport equ
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The formula for the determinant of a propagator is in
+The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors) and to Mathlib. The derivative of the determinant
+along a curve of matrices is in `TauCeti/Analysis/Calculus/Deriv/Matrix.lean`, and the formula for the determinant of a propagator is in
 `TauCeti/Analysis/ODE/Propagator/Liouville.lean`. For the evolution family, volumes, and densities it is in
-`TauCeti/Dynamics/Flow/Volume.lean`, and the weak transport equation is in `Transport.lean` in the same directory. There the measures are
-Haar measures on finite-dimensional spaces, and the weak equation is stated for maps that preserve a measure. The formula for the volume of
-the image of a set, and the theorem that only fields with the divergence zero preserve the volume, are not in these files.
+`TauCeti/Dynamics/Flow/Volume.lean`, where the measures are Haar measures on finite-dimensional spaces. The weak transport equation is in
+`Transport.lean` in the same directory, for an integrable function $\omega_a$: first before the change of variables, and then for maps that
+preserve the measure. The formula for the volume of the image of a set under an injective differentiable map is in
+`Mathlib/MeasureTheory/Function/Jacobian.lean` (by Sébastien Gouëzel). {prf:ref}`thm-volume-under-evolution-maps`(1), which follows from it
+and from Liouville's formula, and the theorem that only fields with the divergence zero preserve the volume, are not stated in these files.

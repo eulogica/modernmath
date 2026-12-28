@@ -224,7 +224,9 @@ This is one direction of {prf:ref}`prop-semiconjugacy-of-lipschitz-flows`(1), fo
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The flow of a Lipschitz field and the estimates are
-in `TauCeti/Dynamics/Flow/OfLipschitz.lean`, the derivative along an orbit is in `Deriv.lean` in the same directory, and the generator of a
-smooth flow on a manifold is in `Generator.lean` there. The statement on differentiable maps between the flows of two Lipschitz fields is
-there only for smooth flows on manifolds.
+The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The flow of a Lipschitz field, the estimates, and the
+statements on rest points are in `OfLipschitz.lean` in the directory `TauCeti/Dynamics/Flow`, the derivative along an orbit is in
+`Deriv.lean`, and the generator of a flow on a manifold is in `Generator.lean` there. {prf:ref}`prop-semiconjugacy-of-lipschitz-flows`(1) is
+stated there only for flows on manifolds. The direction from the flows to the fields is in `Generator.lean`, for flows that are
+differentiable in the time and the point together, and the direction from the fields to the flows is in
+`TauCeti/Geometry/Manifold/Flow/Related.lean`, if the second field is of class $C^1$.

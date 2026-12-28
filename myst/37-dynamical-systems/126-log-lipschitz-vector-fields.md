@@ -289,6 +289,6 @@ time $t$ is in no Hölder class with an exponent greater than $e^{-t}$ (Théorè
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). Log-Lipschitz maps are in
-`TauCeti/Topology/MetricSpace/LogLipschitz.lean`, the comparison lemma is in `Gronwall/LogLipschitz.lean` and the existence of integral
-curves in `LogLipschitz.lean` in the directory `TauCeti/Analysis/ODE`, and the estimates for the evolution family on a compact interval of
-times are in `TauCeti/Dynamics/Flow/LogLipschitz.lean`.
+`TauCeti/Topology/MetricSpace/LogLipschitz.lean`. The comparison lemma is in `Gronwall/LogLipschitz.lean` in the directory
+`TauCeti/Analysis/ODE`, for the distance of two integral curves, and the existence of integral curves is in `LogLipschitz.lean` in the same
+directory. The estimates for the evolution family on a compact interval of times are in `TauCeti/Dynamics/Flow/LogLipschitz.lean`.

@@ -475,8 +475,13 @@ $\mathbb{R}\times M$, and this is the first part of {prf:ref}`thm-complete-field
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The variational equation for fields that are
-Lipschitz with a constant is in `TauCeti/Analysis/ODE/VariationalEquation.lean`. For flows and for time-dependent fields on the real line it
-is in `TauCeti/Dynamics/Flow/Variational.lean`, and the smoothness of the flow is in `OfLipschitz.lean` and `Variational.lean` there.
-Propagators are in the directory `TauCeti/Analysis/ODE/Propagator`. The flow of a complete field on a manifold is in
-`TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, and the generator of a smooth flow is in `TauCeti/Dynamics/Flow/Generator.lean`.
+The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). Propagators and the formula of the variation of
+constants are in `Propagator.lean` and `VariationOfConstants.lean` in the directory `TauCeti/Analysis/ODE`, for coefficients that are
+integrable on a compact interval. The variational equation for fields that are Lipschitz with a constant is in `VariationalEquation.lean` in
+the same directory. For flows and for time-dependent fields on the real line it is in `Variational.lean` in the directory
+`TauCeti/Dynamics/Flow`, and the smoothness of the flow is in `OfLipschitz.lean` and `Variational.lean` there. The classes $C^{0,k}$ are not
+defined in these files. They treat the first derivative of the solutions for fields that are only continuous in the time, and derivatives of
+higher order for fields that are differentiable in the time and the space variable together. A parameter is treated there as a further
+coordinate of the space (`TimeDependent.lean`). The flow of a complete field on a manifold is in
+`TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, and that it corresponds to its generator is in `Generator/GlobalFlow.lean` in the
+directory `TauCeti/Dynamics/Flow`.

@@ -444,11 +444,15 @@ Theorem~\ref{thm:evolution-family}(1) on its domain \cite[Theorem~9.48, pp.~236-
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). There the field is $K$-Lipschitz in the space
-variable with a constant $K$, and not with a rate that depends on the time. The integral curves for all times are in
-\nolinkurl{TauCeti/Analysis/ODE/Nonautonomous.lean}, and the evolution family on the real line, time as a coordinate, and the return map are
-in \nolinkurl{TimeDependent.lean} and \nolinkurl{Periodic/Basic.lean} in the directory \nolinkurl{TauCeti/Dynamics/Flow}. The file
-\nolinkurl{Interval.lean} there treats families of maps $\varphi_t$ on $[a,b]$ whose trajectories are integral curves of the field and for
-which $\varphi_a$ is the identity. For closed convex sets and fields that do not depend on the time the criterion of
-Theorem~\ref{thm:nagumo-invariant-closed-sets} is in \nolinkurl{TauCeti/Analysis/ODE/ConvexInvariance.lean}, where the condition says that
-the field takes its values in the tangent cones of the set. The criterion for arbitrary closed sets is not formalised there.
+The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors), and for the last assertion of
+Proposition~\ref{prop:comparison-with-integral-curves} to \nolinkurl{Mathlib/Analysis/ODE/Gronwall.lean} (by Yury Kudryashov). The existence
+and the uniqueness of solutions on an interval, with a Lipschitz rate that depends on the time, are in
+\nolinkurl{NonlinearCaratheodory/Interval.lean} in the directory \nolinkurl{TauCeti/Analysis/ODE}, for the integral equation and for fields
+that are only integrable in the time. The evolution family is defined there for fields that are $K$-Lipschitz in the space variable with a
+constant $K$, on the real line in \nolinkurl{Nonautonomous.lean} in the same directory. In the directory \nolinkurl{TauCeti/Dynamics/Flow}
+the file \nolinkurl{Interval.lean} treats families of maps $\varphi_t$ on $[a,b]$ whose trajectories are integral curves of the field and
+for which $\varphi_a$ is the identity. Time as a coordinate and the return map are in \nolinkurl{TimeDependent.lean} and
+\nolinkurl{Periodic/Basic.lean} in that directory, for fields that are Lipschitz in the time and the space variable together. For closed
+convex sets the criterion of Theorem~\ref{thm:nagumo-invariant-closed-sets} is in \nolinkurl{TauCeti/Analysis/ODE/ConvexInvariance.lean},
+where the condition says that the field takes its values in the tangent cones of the set. The criterion for arbitrary closed sets is not
+formalised there.

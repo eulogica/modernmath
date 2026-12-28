@@ -248,4 +248,6 @@ complete fields this gives {prf:ref}`thm-commuting-flows-on-manifolds`(1).
 The formalisation links on this page point to Tau Ceti and to Mathlib. The Lie bracket and the pullback of a vector field on a normed space
 are those of `Mathlib/Analysis/Calculus/VectorField.lean` (by Sébastien Gouëzel). The statements on flows are in
 `TauCeti/Dynamics/Flow/LieBracket.lean` (by the Tau Ceti contributors), for a field that is Lipschitz and of class $C^1$ and a second field
-that is differentiable, and for the commutation of the flows also Lipschitz.
+that is differentiable, and for the commutation of the flows also Lipschitz. {prf:ref}`cor-sum-of-commuting-fields` has no link. The link at
+{prf:ref}`thm-commuting-flows-on-manifolds` concerns only Hamiltonian vector fields on symplectic manifolds, in
+`TauCeti/Geometry/Symplectic/Hamiltonian/CommutingFlow.lean`.
