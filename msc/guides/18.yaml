@@ -293,12 +293,21 @@
       string diagrams, dagger categories, and operads with their generalizations.
 18Nxx:
   title: Higher categories and homotopical algebra
-  topics: 2-categories, model categories, and ∞-categories
+  topics: model categories, homotopies, and Reedy categories
   description: >-
-    2-categories, model categories, simplicial sets, and ∞-categories: the sub-area 18Nxx of
-    MSC2020 and its subjects.
+    Homotopical algebra: model categories, left and right homotopies, the homotopy category of
+    a model category, and Reedy categories.
   about:
     - >-
-      This sub-area is for higher categories and homotopical algebra: 2-categories and
-      bicategories, weak \(n\)-categories, model categories, simplicial sets, localizations,
-      \((\infty,1)\)-categories, and \(\infty\)-operads.
+      A [model category](18-category-theory/48-model-categories) is a category with three
+      classes of morphisms, the weak equivalences, the cofibrations, and the fibrations. Its
+      axioms allow [homotopies](18-category-theory/49-homotopies-in-model-categories) between
+      morphisms, as for continuous maps.
+    - >-
+      The [homotopy category](18-category-theory/50-homotopy-category-of-a-model-category) is
+      obtained by inverting the weak equivalences, and its morphisms are homotopy classes. A
+      [Reedy category](18-category-theory/51-reedy-categories), such as the category of the
+      finite ordered sets, has degrees that make induction over diagrams possible.
+    - >-
+      This sub-area is also for 2-categories and bicategories, weak \(n\)-categories,
+      simplicial sets, localizations, \((\infty,1)\)-categories, and \(\infty\)-operads.

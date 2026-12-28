@@ -1,6 +1,6 @@
 \section{The homotopy category of a model category}\label{sec:homotopy-category-model-category}
 
-The homotopy category of a model category is obtained by inverting the weak equivalences. It is equivalent to the category whose objects are the cofibrant and fibrant objects and whose morphisms are the homotopy classes of morphisms, so its morphisms can be computed without paths of formal inverses.
+The homotopy category of a model category is obtained by inverting the weak equivalences. It is equivalent to the category whose objects are those that are both cofibrant and fibrant and whose morphisms are the homotopy classes of morphisms, so its morphisms can be computed without paths of formal inverses.
 
 For example, if the weak equivalences are the isomorphisms, then the homotopy category is the category itself. If every morphism is a weak equivalence, then all objects become isomorphic in the homotopy category, and there is exactly one morphism between any two of them.
 
@@ -43,7 +43,7 @@ The morphism $F(\pi)$ is an isomorphism, and $F(\pi)F(i_0)=1=F(\pi)F(i_1)$. Henc
 
 \begin{definition}[Category of homotopy classes of bifibrant objects]\label{def:bifibrant-homotopy-category}
 \uses{def:cofibrant-fibrant-object, def:homotopy-model-category, prop:homotopy-relations, prop:left-right-homotopy, def:category, def:functor}
-\origin{\cite[Section~I.1, pp.~1.12--1.13]{Quillen1967}; \cite[Section~II.1, p.~74]{GoerssJardine2009}; \cite[Corollary~1.2.7]{Hovey1999}}
+\origin{\cite[Section~I.1, p.~1.11]{Quillen1967}; \cite[Section~II.1, p.~74]{GoerssJardine2009}; \cite[Corollary~1.2.7]{Hovey1999}}
 Let $\mathcal C$ be a model category. The category $\pi\mathcal C_{\mathrm{cf}}$ has the bifibrant objects of $\mathcal C$ as its objects and the homotopy classes in $\pi(X,Y)$ as its morphisms from $X$ to $Y$. The composite is given by $[g][f]=[gf]$. This is well defined, since homotopy is an equivalence relation that is compatible with composition on both sides by Proposition~\ref{prop:homotopy-relations}(2) and~(3) and Proposition~\ref{prop:left-right-homotopy}(3). The \emph{quotient functor} $P\colon\mathcal C_{\mathrm{cf}}\to\pi\mathcal C_{\mathrm{cf}}$ is the identity on objects, and it takes $f$ to $[f]$.
 \end{definition}
 
@@ -148,4 +148,4 @@ Goerss and Jardine construct the homotopy category by replacing every object by 
 
 % formalisation-note
 
-In Mathlib, the homotopy category of a model category is treated in the folder \texttt{AlgebraicTopology/ModelCategory} by Joël Riou, in the files \texttt{CofibrantObjectHomotopy.lean}, \texttt{FibrantObjectHomotopy.lean}, \texttt{BifibrantObjectHomotopy.lean}, and \texttt{FundamentalLemma.lean}. The statements there are about an arbitrary localisation at the weak equivalences. For the cofibrant objects Mathlib also has the quotient category by the right homotopy relation, together with an adjunction to the category of homotopy classes of bifibrant objects. The saturation of the weak equivalences is not formalised in Mathlib.
+In Mathlib, the homotopy category of a model category is treated in the folder \texttt{AlgebraicTopology/ModelCategory} by Joël Riou, in the files \texttt{CofibrantObjectHomotopy.lean}, \texttt{FibrantObjectHomotopy.lean}, \texttt{BifibrantObjectHomotopy.lean}, and \texttt{FundamentalLemma.lean}. The statements there are about an arbitrary localisation at the weak equivalences. For the cofibrant objects Mathlib also has the quotient category by the right homotopy relation, together with an adjunction to the category of homotopy classes of bifibrant objects, and for the fibrant objects it has the quotient category by the left homotopy relation. The saturation of the weak equivalences is not formalised in Mathlib.

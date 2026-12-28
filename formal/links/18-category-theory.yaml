@@ -3451,15 +3451,18 @@ prop:model-structure-factorisation-systems:
   - decl: [HomotopicalAlgebra.ModelCategory.mk']
     match: partial
     note: >-
-      A model structure is constructed from two weak factorisation systems and the property (M2). That the weak equivalences are
-      closed under retracts is not an assumption there. The other direction is contained in instances without a name.
+      A model structure is constructed from two weak factorisation systems and the two-out-of-three property. That the weak
+      equivalences are closed under retracts is not an assumption there. The other direction is contained in instances
+      without a name.
     checked: 2026-12-28
 
 cor:model-category-lifting:
-  - decl: [HomotopicalAlgebra.fibrations_llp, HomotopicalAlgebra.trivialCofibrations_rlp, HomotopicalAlgebra.trivialFibrations_llp, HomotopicalAlgebra.cofibrations_rlp]
+  - decl: [HomotopicalAlgebra.fibrations_llp, HomotopicalAlgebra.trivialCofibrations_rlp, HomotopicalAlgebra.trivialFibrations_llp, HomotopicalAlgebra.cofibrations_rlp, HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations, HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations, HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations, HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations]
     match: partial
     note: >-
-      The descriptions of the classes by lifting properties. The closure properties are instances without a name.
+      The first four declarations describe the classes by lifting properties, and the last four are the closure under
+      coproducts and under products. The closure under composition, pushouts, and pullbacks is stated by instances without a
+      name.
     checked: 2026-12-28
 
 prop:opposite-model-category:
@@ -3497,9 +3500,10 @@ prop:cofibrant-fibrant-objects:
   - decl: [HomotopicalAlgebra.isCofibrant_of_cofibration, HomotopicalAlgebra.isFibrant_of_fibration, HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution, HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution_map, HomotopicalAlgebra.CofibrantObject.HoCat.weakEquivalence_resolutionMap_iff, HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution, HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution_map, HomotopicalAlgebra.FibrantObject.HoCat.weakEquivalence_resolutionMap_iff, HomotopicalAlgebra.CofibrantObject.exists_bifibrant]
     match: partial
     note: >-
-      The first statements of (1) and (2), the existence of the replacements in (3), and the existence of the morphisms in (4),
-      for replacements that are chosen once and for all. The last declaration says that a cofibrant object has a fibrant
-      replacement that is bifibrant.
+      The first statements of (1) and (2), the existence of the replacements in (3), and (4) for replacements that are chosen
+      once and for all, where the two declarations on resolutionMap are its last statement. The last declaration says that a
+      cofibrant object has a fibrant replacement that is bifibrant. The statements on coproducts, products, and weak
+      equivalences are instances without a name.
     checked: 2026-12-28
 
 prop:brown-factorisation:
@@ -3519,14 +3523,16 @@ prop:cylinder-objects:
   - decl: [HomotopicalAlgebra.Cylinder.exists_very_good, HomotopicalAlgebra.Cylinder.symm, HomotopicalAlgebra.Cylinder.trans, HomotopicalAlgebra.PathObject.exists_very_good, HomotopicalAlgebra.PathObject.symm, HomotopicalAlgebra.PathObject.trans]
     match: partial
     note: >-
-      Parts (1) and (3). The statements in (2) are instances without a name.
+      Parts (1), (3), and (4). The statements in (2), and those on good cylinder objects and good path objects in (3) and
+      (4), are instances without a name.
     checked: 2026-12-28
 
 def:homotopy-model-category:
   - decl: [HomotopicalAlgebra.Cylinder.LeftHomotopy, HomotopicalAlgebra.LeftHomotopyRel, HomotopicalAlgebra.LeftHomotopyClass, HomotopicalAlgebra.PathObject.RightHomotopy, HomotopicalAlgebra.RightHomotopyRel, HomotopicalAlgebra.RightHomotopyClass]
     match: definition
     note: >-
-      The sets of classes are defined there as quotients by the relation, for all objects.
+      The sets of classes are defined there as quotients by the relation, for all objects. Homotopy equivalences are not
+      defined there.
     checked: 2026-12-28
 
 prop:homotopy-relations:
@@ -3557,11 +3563,12 @@ thm:whitehead-model-categories:
     checked: 2026-12-28
 
 prop:homotopic-morphisms-localisation:
-  - decl: [HomotopicalAlgebra.LeftHomotopyRel.factorsThroughLocalization, HomotopicalAlgebra.RightHomotopyRel.factorsThroughLocalization, HomotopicalAlgebra.CofibrantObject.factorsThroughLocalization, HomotopicalAlgebra.FibrantObject.factorsThroughLocalization]
+  - decl: [HomotopicalAlgebra.LeftHomotopyRel.factorsThroughLocalization, HomotopicalAlgebra.RightHomotopyRel.factorsThroughLocalization, HomotopicalAlgebra.CofibrantObject.factorsThroughLocalization, HomotopicalAlgebra.FibrantObject.factorsThroughLocalization, HomotopicalAlgebra.BifibrantObject.inverts_iff_factors]
     match: partial
     note: >-
-      The first two declarations are the case of the whole category. The other two are the case of the right homotopies between
-      cofibrant objects and of the left homotopies between fibrant objects.
+      The first two declarations are the case of the whole category. The next two are the case of the right homotopies
+      between cofibrant objects and of the left homotopies between fibrant objects. The last one contains the case of the
+      bifibrant objects.
     checked: 2026-12-28
 
 def:bifibrant-homotopy-category:
@@ -3581,9 +3588,10 @@ thm:homotopy-category-replacements:
   - decl: [HomotopicalAlgebra.BifibrantObject.localizerMorphism, HomotopicalAlgebra.BifibrantObject.ιCofibrantObjectLocalizerMorphism, HomotopicalAlgebra.BifibrantObject.ιFibrantObjectLocalizerMorphism, HomotopicalAlgebra.CofibrantObject.localizerMorphism, HomotopicalAlgebra.FibrantObject.localizerMorphism, HomotopicalAlgebra.CofibrantObject.HoCat.adj]
     match: partial
     note: >-
-      The inclusion functors as morphisms of categories with weak equivalences. That they induce equivalences of the localisations
-      is stated by instances without a name. The last declaration is an adjunction between the categories of homotopy classes of
-      cofibrant and of bifibrant objects.
+      The inclusion functors as morphisms of categories with weak equivalences. That they induce equivalences of the
+      localisations is stated by instances without a name. The last declaration is an adjunction between the categories of
+      homotopy classes of cofibrant and of bifibrant objects. The equivalence with the category of homotopy classes of
+      bifibrant objects is not stated separately.
     checked: 2026-12-28
 
 thm:homotopy-category-morphisms:
@@ -3608,19 +3616,20 @@ def:reedy-category:
     checked: 2026-12-28
 
 prop:reedy-factorisation-minimal:
-  - decl: [HomotopicalAlgebra.ReedyStructure.degHom_le, HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left, HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right, HomotopicalAlgebra.ReedyStructure.prop₁_of_degHom_eq_deg_right, HomotopicalAlgebra.ReedyStructure.prop₂_of_degHom_eq_deg_left, HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left, HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right]
+  - decl: [HomotopicalAlgebra.ReedyStructure.degHom_le, HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left, HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right, HomotopicalAlgebra.ReedyStructure.prop₁_of_degHom_eq_deg_right, HomotopicalAlgebra.ReedyStructure.prop₂_of_degHom_eq_deg_left, HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left, HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right, HomotopicalAlgebra.ReedyStructure.degHom_eq]
     match: partial
     note: >-
-      The inequality in (1), the statements of (2) with one direction of each equivalence, and (3). The case of equality in (1)
-      and the other directions, which follow at once from the definition of the degree, are not stated.
+      The inequality in (1), the statements of (2) with one direction of each equivalence, and (3). The declaration degHom_eq
+      computes the degree from an arbitrary factorisation of the kind in the definition, which gives the other directions of
+      (2). The case of equality in (1) is not stated.
     checked: 2026-12-28
 
 prop:reedy-isomorphisms:
   - decl: [HomotopicalAlgebra.ReedyStructure.prop₁_of_iso, HomotopicalAlgebra.ReedyStructure.prop₂_of_iso, HomotopicalAlgebra.ReedyStructure.skeletal, HomotopicalAlgebra.ReedyStructure.identities_of_prop₁_of_eq, HomotopicalAlgebra.ReedyStructure.deg_eq_of_iso]
-    match: same
+    match: partial
     note: >-
-      An isomorphism belongs to both classes, and it does not change the degree, so it is an identity by the fourth declaration.
-      The third one is the last statement.
+      An isomorphism belongs to both classes, it does not change the degree, and the category is skeletal. That a morphism of
+      both classes is an identity, and that every isomorphism is one, follows from these declarations, but it is not stated.
     checked: 2026-12-28
 
 prop:reedy-opposite-product:

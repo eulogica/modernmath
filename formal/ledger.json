@@ -72512,6 +72512,7 @@
   "kind": "lemma",
   "line": 97,
   "labels": [
+   "prop:homotopic-morphisms-localisation",
    "thm:bifibrant-localisation"
   ],
   "sha256": null,
@@ -73403,6 +73404,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomotopicalAlgebra.ReedyStructure.degHom_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:reedy-factorisation-minimal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomotopicalAlgebra.ReedyStructure.degHom_le",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
@@ -73839,6 +73853,58 @@
   "line": 95,
   "labels": [
    "prop:cofibrant-fibrant-objects"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 182,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 139,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 144,
+  "labels": [
+   "cor:model-category-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+  "kind": "instance",
+  "line": 187,
+  "labels": [
+   "cor:model-category-lifting"
   ],
   "sha256": null,
   "group": 2,

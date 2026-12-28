@@ -44835,6 +44835,14 @@
    "start": 167,
    "kind": "lemma"
   },
+  "HomotopicalAlgebra.ReedyStructure.degHom_eq": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 131,
+   "end": 135,
+   "start": 131,
+   "kind": "lemma"
+  },
   "HomotopicalAlgebra.ReedyStructure.degHom_le": {
    "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
@@ -45106,6 +45114,38 @@
    "end": 100,
    "start": 95,
    "kind": "lemma"
+  },
+  "HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 182,
+   "end": 185,
+   "start": 182,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 139,
+   "end": 142,
+   "start": 139,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 144,
+   "end": 147,
+   "start": 144,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 187,
+   "end": 190,
+   "start": 187,
+   "kind": "instance"
   },
   "HomotopicalAlgebra.leftHomotopyRel_iff_rightHomotopyRel": {
    "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",

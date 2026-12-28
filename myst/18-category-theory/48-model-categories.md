@@ -13,7 +13,7 @@ This page contains the following statements.
 * {prf:ref}`prop-opposite-model-category`, {prf:ref}`prop-slice-model-category`, and {prf:ref}`prop-transport-model-structure` construct model structures on opposite categories, on slice categories, and on equivalent categories.
 * {prf:ref}`prop-joyal-trick` deduces one of the lifting axioms from the other one.
 * {prf:ref}`def-cofibrant-fibrant-object` introduces cofibrant and fibrant objects, and {prf:ref}`prop-cofibrant-fibrant-objects` gives their basic properties.
-* {prf:ref}`prop-brown-factorisation` factors the morphisms between cofibrant objects, and {prf:ref}`prop-ken-brown-lemma` is Ken Brown's lemma.
+* {prf:ref}`prop-brown-factorisation` factors the morphisms between cofibrant objects and those between fibrant objects, and {prf:ref}`prop-ken-brown-lemma` is Ken Brown's lemma.
 
 We write composites from right to left. The class of the morphisms with the left lifting property with respect to all elements of a class $\mathcal I$ is $\operatorname{llp}(\mathcal I)$, and $\operatorname{rlp}(\mathcal I)$ is the class of those with the right lifting property, as in {prf:ref}`def-lifting-property`. The initial object of a model category is $\emptyset$ and the terminal object is $*$. The coproduct of $X$ and $Y$ is $X\sqcup Y$, and $(f,g)\colon X\sqcup Y\to Z$ is the morphism with components $f$ and $g$. We use the same notation $(f,g)\colon Z\to X\times Y$ for a morphism to a product.
 
@@ -102,7 +102,7 @@ Let $\mathcal C$ be a model category. The opposite category $\mathcal C^{\mathrm
 :::
 
 :::{prf:proof}
-Finite limits in $\mathcal C^{\mathrm{op}}$ are finite colimits in $\mathcal C$, and conversely. The axioms on two out of three and on retracts are the same for $\mathcal C$ and for $\mathcal C^{\mathrm{op}}$. By {prf:ref}`prop-lifting-galois`(1) the two lifting axioms are exchanged. The two factorisation axioms are exchanged too, since a factorisation $pi$ in $\mathcal C$ is a factorisation $ip$ in $\mathcal C^{\mathrm{op}}$.
+Finite limits in $\mathcal C^{\mathrm{op}}$ are finite colimits in $\mathcal C$, and conversely. The axioms on two out of three and on retracts are the same for $\mathcal C$ and for $\mathcal C^{\mathrm{op}}$. By {prf:ref}`prop-lifting-galois`(1) the two lifting axioms are exchanged. The two factorisation axioms are exchanged too, since a factorisation $f=pi$ in $\mathcal C$ is a factorisation of $f$ in $\mathcal C^{\mathrm{op}}$ with $p$ as the first morphism and $i$ as the second one.
 :::
 
 So every statement on model categories has a dual one, in which cofibrations and fibrations exchange their roles.
@@ -140,7 +140,7 @@ The next statement is useful when a model structure is constructed. It says that
 
 Let $\mathcal C$ be a category with pushouts, and let $\mathcal W$, $\mathrm{Cof}$, and $\mathrm{Fib}$ be classes of morphisms of $\mathcal C$ with the following properties.
 
-1. The class $\mathcal W$ has the two-out-of-three property.
+1. The class $\mathcal W$ has the two-out-of-three property of {prf:ref}`def-model-category`(1).
 1. The class $\mathrm{Cof}$ is closed under composition and pushouts.
 1. Every morphism is a composite $pi$ with $i\in\mathrm{Cof}$ and $p\in\mathrm{Fib}\cap\mathcal W$.
 1. Every element of $\mathrm{Cof}\cap\mathcal W$ has the left lifting property with respect to every element of $\mathrm{Fib}$.
@@ -172,7 +172,7 @@ $$
 that is, a morphism $l\colon Z\to X$ with $li'j=1$ and $pl=p'$. We put $h=li'k\colon B\to X$. Then $hi=li'ki=li'ju=u$ and $ph=p'i'k=qk=v$. So $h$ is a lift in the given square.
 :::
 
-By {prf:ref}`prop-lifting-galois`(1) there is a dual statement. If $\mathcal C$ has pullbacks, if $\mathrm{Fib}$ is closed under composition and pullbacks, and if every morphism is a composite of an element of $\mathrm{Cof}\cap\mathcal W$ and an element of $\mathrm{Fib}$, then the lifting property for $\mathrm{Cof}$ and $\mathrm{Fib}\cap\mathcal W$ implies the one for $\mathrm{Cof}\cap\mathcal W$ and $\mathrm{Fib}$.
+By {prf:ref}`prop-lifting-galois`(1) there is a dual statement. If $\mathcal C$ has pullbacks, if $\mathcal W$ has the two-out-of-three property, if $\mathrm{Fib}$ is closed under composition and pullbacks, and if every morphism is a composite of an element of $\mathrm{Cof}\cap\mathcal W$ and an element of $\mathrm{Fib}$, then the lifting property for $\mathrm{Cof}$ and $\mathrm{Fib}\cap\mathcal W$ implies the one for $\mathrm{Cof}\cap\mathcal W$ and $\mathrm{Fib}$.
 
 ## Cofibrant and fibrant objects
 
@@ -241,19 +241,23 @@ Quillen introduced model categories in 1967 (Section I.1, Definition 1 of {cite}
 the original definition a category is a model category under weaker axioms, and it is called
 closed if the cofibrations, the fibrations, and the weak equivalences are determined by lifting
 properties. Quillen shows that a model category is closed if and only if the three classes are
-closed under retracts (Section I.5, Proposition 2 of {cite}`Quillen1967`). Later authors consider
-only closed model categories. Goerss and Jardine keep the word “closed” and five axioms, with
-finite limits and colimits (Section II.1 of {cite}`GoerssJardine2009`). Hovey drops the word,
-requires all small limits and colimits, and makes the factorisations functorial and part of the
-structure. Hovey attributes the first changes to Kan (Section 1.1, p. 3 of {cite}`Hovey1999`).
+closed under retracts (Section I.5, Proposition 2 of {cite}`Quillen1967`). Goerss and Jardine keep
+the word “closed” and five axioms, with finite limits and colimits (Section II.1 of
+{cite}`GoerssJardine2009`). Hovey writes in 1999 that recent authors have considered only closed
+model categories, and drops the word. Hovey also requires all small limits and colimits, makes the
+factorisations functorial and part of the structure, and attributes the first changes to Kan
+(Section 1.1, p. 3 of {cite}`Hovey1999`).
 
-The description by two weak factorisation systems is the definition in the books of Riehl
-(Definition 11.3.1 of {cite}`Riehl2014`), of Cisinski (Definition 2.2.1 of {cite}`Cisinski2019`),
-and of Riehl and Verity (Definition C.3.1 of {cite}`RiehlVerity2022`). Riehl attributes the proof
-that the weak equivalences are closed under retracts to a paper by Joyal and Tierney (Remark
-11.3.2 of {cite}`Riehl2014`). The lemma on functors that preserve trivial cofibrations is called
-Ken Brown's lemma by Hovey, Riehl, and Cisinski (Lemma 1.1.12 of {cite}`Hovey1999`; Lemma 11.3.14
-of {cite}`Riehl2014`; Proposition 2.2.7 of {cite}`Cisinski2019`).
+Joyal and Tierney define a model structure on a category with finite limits and colimits by the
+two weak factorisation systems (Definition 7.7 of {cite}`JoyalTierney2007`), and prove that the
+weak equivalences are then closed under retracts (Proposition 7.8 of {cite}`JoyalTierney2007`).
+Riehl says that this definition is perhaps first due to them (Section 11.3 of {cite}`Riehl2014`).
+It is also the definition in the books of Riehl (Definition 11.3.1 of {cite}`Riehl2014`), of
+Cisinski (Definition 2.2.1 of {cite}`Cisinski2019`), and of Riehl and Verity (Definition C.3.1 of
+{cite}`RiehlVerity2022`). Joyal and Tierney attribute the lemma on functors that preserve trivial
+cofibrations to Ken Brown (Lemma 7.10 of {cite}`JoyalTierney2007`), and it is called Ken Brown's
+lemma by Hovey, Riehl, and Cisinski (Lemma 1.1.12 of {cite}`Hovey1999`; Lemma 11.3.14 of
+{cite}`Riehl2014`; Proposition 2.2.7 of {cite}`Cisinski2019`).
 
 % formalisation-note
 

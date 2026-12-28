@@ -1,9 +1,9 @@
 (sec-reedy-categories)=
 # Reedy categories
 
-A Reedy category is a category whose objects have degrees and in which every morphism is, in exactly one way, a morphism that lowers the degree followed by a morphism that raises it. The degrees make it possible to argue by induction about diagrams that are indexed by such a category.
+A Reedy category is a category whose objects have degrees, with two classes of morphisms: apart from the identities, the morphisms of the first class lower the degree, and those of the second class raise it. Every morphism is, in exactly one way, a morphism of the first class followed by a morphism of the second class, and this makes it possible to argue by induction on the degree about diagrams that are indexed by such a category.
 
-For example, consider the category of the finite ordered sets $[n]=\{0<1<\dots<n\}$ and the nondecreasing maps, with $n$ as the degree of $[n]$. Every nondecreasing map is a surjective one onto its image, followed by the inclusion of the image. So the simplex category is a Reedy category, in which the surjective maps lower the degree and the injective maps raise it.
+For example, consider the category of the finite ordered sets $[n]=\{0<1<\dots<n\}$ and the nondecreasing maps, with $n$ as the degree of $[n]$. Every nondecreasing map is a surjective one onto its image, followed by the inclusion of the image. So the simplex category is a Reedy category, in which the first class consists of the surjective maps and the second class of the injective maps.
 
 This page contains the following statements.
 
@@ -97,16 +97,20 @@ By {prf:ref}`prop-reedy-opposite-product` the opposite category $\Delta^{\mathrm
 
 Riehl and Verity say that Reedy was the first to use such a structure on certain small categories
 in order to prove results on the homotopy theory of diagrams, and that the definition is due to
-Daniel Kan (Section C.4 of {cite}`RiehlVerity2022`). Hovey takes the definition from an unfinished
-book by Dwyer, Hirschhorn, and Kan, and uses it to construct a model structure on the category of
-diagrams that are indexed by a Reedy category and have values in a model category (Definition
-5.2.1 and Theorem 5.2.5 of {cite}`Hovey1999`). Riehl gives an introduction to these model
-structures (Chapter 14 of {cite}`Riehl2014`).
+Daniel Kan (Section C.4 of {cite}`RiehlVerity2022`). In the manuscript in question Reedy
+constructs a model structure on the category of the simplicial objects of a model category
+(Theorem A of {cite}`Reedy1974`). Hovey takes the definition from an unfinished book by Dwyer,
+Hirschhorn, and Kan, and uses it to construct a model structure on the category of diagrams that
+are indexed by a Reedy category and have values in a model category (Definition 5.2.1 and Theorem
+5.2.5 of {cite}`Hovey1999`). Riehl gives an introduction to these model structures (Chapter 14 of
+{cite}`Riehl2014`). The degrees are elements of an ordinal in the definition of Hovey and
+non-negative integers in that of Riehl.
 
-The minimality of the factorisation is a lemma in the book of Riehl and Verity, who deduce it from
-the connectedness of a category of factorisations (Lemma C.4.7 of {cite}`RiehlVerity2022`). Riehl
-remarks that the definition is not invariant under equivalences of categories, in contrast to the
-generalised Reedy categories of Berger and Moerdijk (Remark 14.2.2 of {cite}`Riehl2014`).
+The minimality of the factorisation is a lemma in the book of Riehl and Verity, who prove it
+together with the connectedness of a category of factorisations (Lemma C.4.7 of
+{cite}`RiehlVerity2022`). Riehl remarks that the definition is not invariant under equivalences of
+categories, in contrast to the generalised Reedy categories of Berger and Moerdijk (Remark 14.2.2
+of {cite}`Riehl2014`).
 
 % formalisation-note
 

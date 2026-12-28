@@ -1,7 +1,7 @@
 (sec-homotopy-category-model-category)=
 # The homotopy category of a model category
 
-The homotopy category of a model category is obtained by inverting the weak equivalences. It is equivalent to the category whose objects are the cofibrant and fibrant objects and whose morphisms are the homotopy classes of morphisms, so its morphisms can be computed without paths of formal inverses.
+The homotopy category of a model category is obtained by inverting the weak equivalences. It is equivalent to the category whose objects are those that are both cofibrant and fibrant and whose morphisms are the homotopy classes of morphisms, so its morphisms can be computed without paths of formal inverses.
 
 For example, if the weak equivalences are the isomorphisms, then the homotopy category is the category itself. If every morphism is a weak equivalence, then all objects become isomorphic in the homotopy category, and there is exactly one morphism between any two of them.
 
@@ -161,4 +161,4 @@ case (Theorem 2.2.15 of {cite}`Cisinski2019`).
 
 % formalisation-note
 
-In Mathlib, the homotopy category of a model category is treated in the folder `AlgebraicTopology/ModelCategory` by Joël Riou, in the files `CofibrantObjectHomotopy.lean`, `FibrantObjectHomotopy.lean`, `BifibrantObjectHomotopy.lean`, and `FundamentalLemma.lean`. The statements there are about an arbitrary localisation at the weak equivalences. For the cofibrant objects Mathlib also has the quotient category by the right homotopy relation, together with an adjunction to the category of homotopy classes of bifibrant objects. The saturation of the weak equivalences is not formalised in Mathlib.
+In Mathlib, the homotopy category of a model category is treated in the folder `AlgebraicTopology/ModelCategory` by Joël Riou, in the files `CofibrantObjectHomotopy.lean`, `FibrantObjectHomotopy.lean`, `BifibrantObjectHomotopy.lean`, and `FundamentalLemma.lean`. The statements there are about an arbitrary localisation at the weak equivalences. For the cofibrant objects Mathlib also has the quotient category by the right homotopy relation, together with an adjunction to the category of homotopy classes of bifibrant objects, and for the fibrant objects it has the quotient category by the left homotopy relation. The saturation of the weak equivalences is not formalised in Mathlib.

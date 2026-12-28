@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 18411 | 5657 | 0 | 24068 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 18416 | 5657 | 0 | 24073 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -5564,7 +5564,7 @@ group.
 | `HomotopicalAlgebra.BifibrantObject` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean`, line 172 | `def:cofibrant-fibrant-object` | Mathlib |  |
 | `HomotopicalAlgebra.BifibrantObject.HoCat` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 68 | `def:bifibrant-homotopy-category` | Mathlib |  |
 | `HomotopicalAlgebra.BifibrantObject.homRel` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 44 | `def:bifibrant-homotopy-category` | Mathlib |  |
-| `HomotopicalAlgebra.BifibrantObject.inverts_iff_factors` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 97 | `thm:bifibrant-localisation` | Mathlib |  |
+| `HomotopicalAlgebra.BifibrantObject.inverts_iff_factors` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 97 | `prop:homotopic-morphisms-localisation`, `thm:bifibrant-localisation` | Mathlib |  |
 | `HomotopicalAlgebra.BifibrantObject.localizerMorphism` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 484 | `thm:homotopy-category-replacements` | Mathlib |  |
 | `HomotopicalAlgebra.BifibrantObject.strictUniversalPropertyFixedTargetToHoCat` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 122 | `thm:bifibrant-localisation` | Mathlib |  |
 | `HomotopicalAlgebra.BifibrantObject.toHoCat` | Mathlib | def | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 73 | `def:bifibrant-homotopy-category` | Mathlib |  |
@@ -5633,6 +5633,7 @@ group.
 | `HomotopicalAlgebra.ReedyStructure.degHom` | Mathlib | def | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 129 | `def:reedy-category` | Mathlib |  |
 | `HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 161 | `prop:reedy-factorisation-minimal` | Mathlib |  |
 | `HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 167 | `prop:reedy-factorisation-minimal` | Mathlib |  |
+| `HomotopicalAlgebra.ReedyStructure.degHom_eq` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 131 | `prop:reedy-factorisation-minimal` | Mathlib |  |
 | `HomotopicalAlgebra.ReedyStructure.degHom_le` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 142 | `prop:reedy-factorisation-minimal` | Mathlib |  |
 | `HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 153 | `prop:reedy-factorisation-minimal` | Mathlib |  |
 | `HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right` | Mathlib | lemma | `Mathlib/AlgebraicTopology/Reedy/Basic.lean`, line 157 | `prop:reedy-factorisation-minimal` | Mathlib |  |
@@ -5667,6 +5668,10 @@ group.
 | `HomotopicalAlgebra.fibrations_op` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean`, line 168 | `prop:opposite-model-category` | Mathlib |  |
 | `HomotopicalAlgebra.isCofibrant_of_cofibration` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean`, line 47 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
 | `HomotopicalAlgebra.isFibrant_of_fibration` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean`, line 95 | `prop:cofibrant-fibrant-objects` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 182 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 139 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 144 | `cor:model-category-lifting` | Mathlib |  |
+| `HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations` | Mathlib | instance | `Mathlib/AlgebraicTopology/ModelCategory/Instances.lean`, line 187 | `cor:model-category-lifting` | Mathlib |  |
 | `HomotopicalAlgebra.leftHomotopyRel_iff_rightHomotopyRel` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean`, line 100 | `prop:left-right-homotopy` | Mathlib |  |
 | `HomotopicalAlgebra.locallySmall_of_isLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean`, line 547 | `cor:homotopy-category-locally-small` | Mathlib |  |
 | `HomotopicalAlgebra.map_surjective_of_isLocalization` | Mathlib | lemma | `Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean`, line 116 | `thm:homotopy-category-morphisms` | Mathlib |  |

@@ -77,11 +77,11 @@ We write $\pi_\ell(A,X)$ and $\pi_r(A,X)$ for the quotients of the set $\mathcal
 Let $f,g\colon A\to X$ be morphisms of a model category.
 
 1. If $f\sim_\ell g$, then there is a left homotopy from $f$ to $g$ on a good cylinder object. If moreover $X$ is fibrant, then there is one on a very good cylinder object.
-1. If $f\sim_\ell g$, then $kf\sim_\ell kg$ for every morphism $k\colon X\to Y$. If moreover $X$ is fibrant, then $fj\sim_\ell gj$ for every morphism $j\colon B\to A$.
+1. If $f\sim_\ell g$, then $kf\sim_\ell kg$ for every morphism $k\colon X\to Y$. If moreover $X$ is fibrant, then $fu\sim_\ell gu$ for every morphism $u\colon B\to A$.
 1. If $A$ is cofibrant, then $\sim_\ell$ is an equivalence relation on $\mathcal C(A,X)$.
 1. If $f\sim_\ell g$, then $f$ is a weak equivalence if and only if $g$ is one.
 
-The dual statements hold for right homotopies. In particular, if $X$ is fibrant, then $\sim_r$ is an equivalence relation on $\mathcal C(A,X)$. If $f\sim_rg$, then $fj\sim_rgj$ for every morphism $j\colon B\to A$.
+The dual statements hold for right homotopies. In particular, if $X$ is fibrant, then $\sim_r$ is an equivalence relation on $\mathcal C(A,X)$. If $f\sim_rg$, then $fu\sim_rgu$ for every morphism $u\colon B\to A$.
 :::
 
 :::{prf:proof}
@@ -95,13 +95,13 @@ Let $X$ be fibrant. By the first statement we can assume that $I$ is good. We wr
 
 $$
 \begin{array}{ccc}
-B\sqcup B&\xrightarrow{\;(i_0j,i_1j)\;}&I\\
+B\sqcup B&\xrightarrow{\;(i_0u,i_1u)\;}&I\\
 {\scriptstyle(j_0,j_1)}\downarrow&&\downarrow{\scriptstyle\pi}\\
-J&\xrightarrow{\;j\rho\;}&A
+J&\xrightarrow{\;u\rho\;}&A
 \end{array}
 $$
 
-both composites are $(j,j)$. The left side is a cofibration and the right side is a trivial fibration, so there is a lift $t\colon J\to I$. Then $ht$ is a left homotopy from $hi_0j=fj$ to $hi_1j=gj$.
+both composites are $(u,u)$. The left side is a cofibration and the right side is a trivial fibration, so there is a lift $t\colon J\to I$. Then $ht$ is a left homotopy from $hi_0u=fu$ to $hi_1u=gu$.
 
 (3) The composite $f\pi$ is a left homotopy from $f$ to itself, and cylinder objects exist by {prf:ref}`prop-cylinder-objects`(1). By part (3) of that proposition the relation is symmetric. Let $h\colon I\to X$ and $h'\colon I'\to X$ be left homotopies from $f$ to $g$ and from $g$ to $e$. By (1) we can assume that both cylinder objects are good. Since $hi_1=g=h'i'_0$, the two homotopies induce a morphism $h''\colon I''\to X$ on the pushout of {prf:ref}`prop-cylinder-objects`(4), and this is a left homotopy from $f$ to $e$.
 
@@ -213,18 +213,20 @@ commutes and shows that $p$ is a retract of $qp$. So $p$ is a weak equivalence, 
 
 Quillen introduced left and right homotopies in 1967, together with cylinder objects and path
 objects (Section I.1, Definitions 3 and 4 of {cite}`Quillen1967`). In Quillen's text a cylinder
-object is what is called a good cylinder object here, and a left homotopy is allowed on any
-factorisation of the codiagonal through a weak equivalence. The lemmas after these definitions
-contain the covering homotopy theorem, the gluing of homotopies, the comparison of left and right
-homotopies, and the bijection that a trivial fibration induces on homotopy classes (Section I.1,
-Lemmas 1–7 of {cite}`Quillen1967`).
+object is what is called a good cylinder object here, and a left homotopy is a morphism on such an
+object. Two morphisms are called left homotopic there if there is a corresponding morphism on any
+factorisation of the codiagonal whose second morphism is a weak equivalence. The lemmas after
+these definitions contain the covering homotopy theorem, the gluing of homotopies, the comparison
+of left and right homotopies, and the bijection that a trivial fibration induces on homotopy
+classes (Section I.1, Lemmas 1–7 of {cite}`Quillen1967`).
 
 Goerss and Jardine present the theorem on homotopy equivalences as the analogue of Whitehead's
 theorem on CW complexes, and they prove that a weak equivalence between objects that are fibrant
 and cofibrant is a homotopy equivalence (Section II.1, Theorem 1.10 of {cite}`GoerssJardine2009`).
-Hovey proves both directions (Proposition 1.2.8 of {cite}`Hovey1999`). Cisinski presents
-homotopies on cylinder objects whose inclusion is a cofibration (Definition 2.2.11 and Lemma
-2.2.12 of {cite}`Cisinski2019`).
+The converse is contained in the proof of a later proposition there (Section II.1, Proposition
+1.14 of {cite}`GoerssJardine2009`). Hovey states both directions as one result (Proposition 1.2.8
+of {cite}`Hovey1999`). Cisinski presents homotopies on cylinder objects whose inclusion is a
+cofibration (Definition 2.2.11 and Lemma 2.2.12 of {cite}`Cisinski2019`).
 
 % formalisation-note
 
