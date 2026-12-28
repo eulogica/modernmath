@@ -58,6 +58,8 @@ $\nu_2=\mu(X\setminus A)^{-1}\mu|_{X\setminus A}$ ({prf:ref}`prop-rules-for-meas
 have $\mu=\mu(A)\nu_1+(1-\mu(A))\nu_2$, and $\nu_1\neq\nu_2$, because $\nu_1(A)=1$ and $\nu_2(A)=0$. So $\mu$ is not an extreme point.
 :::
 
+For actions of semigroups see {prf:ref}`thm-ergodic-measures-of-actions-are-extreme-points`.
+
 The simplest ergodic probability measures belong to periodic orbits. They are the only ergodic probability measures for which some
 measurable set with one element has positive measure.
 
@@ -230,9 +232,11 @@ $\mathbb{E}_{\mu_x}(1_A\mid\mathcal{I}_T)(y)$. So $\mathbb{E}_{\mu_x}(1_A\mid\ma
 every $A\in\mathcal{C}$, and $\mu_x$ is ergodic by {prf:ref}`thm-ergodicity-and-averages`.
 :::
 
-The converse of (3) follows from (2). Hence $\mu$ is ergodic if and only if its components are equal to $\mu$ at almost every point. The
-components were defined by means of $\mu$. They can nevertheless be chosen for all invariant probability measures at once, because in a
-suitable topology the component of almost every point is the limit of the empirical measures of the point.
+The converse of (3) follows from (2). Hence $\mu$ is ergodic if and only if its components are equal to $\mu$ at almost every point. For the
+action of a countable semigroup or of a Polish group see {prf:ref}`thm-ergodic-decomposition-for-countable-semigroups` and
+{prf:ref}`thm-ergodic-decomposition-for-polish-groups`. The components were defined by means of $\mu$. They can nevertheless be chosen for
+all invariant probability measures at once, because in a suitable topology the component of almost every point is the limit of the empirical
+measures of the point.
 
 :::{prf:theorem} One decomposition for all invariant measures
 :label: thm-simultaneous-ergodic-decomposition
