@@ -634,6 +634,6 @@ is deduced there from Kolmogorov's zero-one law. The conditions on the reindexin
 which is equivalent to the conditions for pairs of indices on this page. The lemma of Mathlib on the coverings of a group by finitely many
 cosets, from which the implication from (a) to (b) in {prf:ref}`lem-moving-finite-sets` follows, is in `Mathlib/GroupTheory/CosetCover.lean`
 (by Antoine Chambert-Loir and Richard Copley). {prf:ref}`lem-moving-finite-sets` itself, the converse statements in
-{prf:ref}`prop-reindexing-actions-that-are-not-mixing` and Corollaries {prf:ref}`cor-reindexing-maps-and-periodic-points` and
+{prf:ref}`prop-reindexing-actions-that-are-not-mixing` and {prf:ref}`cor-reindexing-maps-and-periodic-points` and
 {prf:ref}`cor-orbits-stabilisers-and-bernoulli-actions`, and the general case of {prf:ref}`thm-independent-blocks-and-the-shift` are not in
 these files.

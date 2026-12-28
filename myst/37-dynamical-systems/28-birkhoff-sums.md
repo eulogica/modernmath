@@ -587,11 +587,13 @@ In 1939 Yosida and Kakutani replaced the upper limit in the lemma by the supremu
 one-to-one map that preserves a finite or infinite measure, an integrable function $f$, and every real number $a$ they proved the inequality
 $a\,\mu(E)\leq\int_Ef\,d\mu$ for the set $E=\{f^*>a\}$ (Theorem 2, pp. 165–167 of {cite}`YosidaKakutani1939`). They report that the weaker
 inequality $a\,\mu(E)\leq\int f\,d\mu$ for nonnegative functions on a space of finite measure had been obtained by Wiener (p. 166 of
-{cite}`YosidaKakutani1939`) in a paper of the same year {cite:p}`Wiener1939`. The dominated ergodic theorem for real functions on a space of
-finite measure was found independently by Wiener and by Fukamiya, as Yosida and Kakutani report (p. 166 of {cite}`YosidaKakutani1939`).
-Fukamiya's note has the constant $\frac p{p-1}$, and it mentions Wiener's paper in a remark that was added in proof (Theorem I and the last
-note, pp. 150–151 of {cite}`Fukamiya1940`). Yosida and Kakutani remark that Wiener's argument also shows for infinite measures that
-$f^*\in L^p(\mu)$ if $f\in L^p(\mu)$ and $p>1$ (p. 168 of {cite}`YosidaKakutani1939`). We have not seen Wiener's paper.
+{cite}`YosidaKakutani1939`). It is in his paper of the same year, for invertible maps (Theorem IV, pp. 2–3, and pp. 13–14 of
+{cite}`Wiener1939`), with the remark that Birkhoff's first paper already contains it in a less sharp form (pp. 1–2 of {cite}`Wiener1939`).
+The dominated ergodic theorem for real functions on a space of finite measure was found independently by Wiener (Theorem V, p. 3, and pp.
+17–18 of {cite}`Wiener1939`) and by Fukamiya, as Yosida and Kakutani report (p. 166 of {cite}`YosidaKakutani1939`). Fukamiya's note has the
+constant $\frac p{p-1}$, and it mentions Wiener's paper in a remark that was added in proof (Theorem I and the last note, pp. 150–151 of
+{cite}`Fukamiya1940`). Yosida and Kakutani remark that Wiener's argument also shows for infinite measures that $f^*\in L^p(\mu)$ if
+$f\in L^p(\mu)$ and $p>1$ (p. 168 of {cite}`YosidaKakutani1939`).
 
 F. Riesz deduced the maximal ergodic theorem in 1944 from a lemma on finite sequences of real numbers, for maps that need not be one-to-one
 and for Lebesgue measure or the measure of a distribution of positive masses, on a set of finite or infinite measure (pp. 224–226 of
