@@ -128,7 +128,7 @@ def surnames():
                 last = site_map.plain(last).replace("’", "'").strip()
                 if len(last) > 2 and last[0].isupper():
                     found.add(last)
-    return found - {"Project", "Community", "Authors", "Editors", "Press", "University", "Group", "Rose", "Powers"}
+    return found - {"Project", "Community", "Authors", "Editors", "Press", "University", "Group", "Rose", "Powers", "First"}
 
 
 def blank(pattern, text, keep=""):
