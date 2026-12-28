@@ -54,6 +54,12 @@
       Many classes of morphisms are described by a
       [lifting property](18-category-theory/45-lifting-properties), which asks for diagonals
       in commutative squares.
+    - >-
+      Colimits over [filtered categories](18-category-theory/57-filtered-categories) generalise
+      increasing unions, and in the category of sets they commute with finite limits. Colimits over
+      [sifted categories](18-category-theory/59-sifted-categories) commute with finite products.
+      The [ind-objects](18-category-theory/61-ind-objects) of a category are formal filtered
+      colimits of its objects.
   start:
     - heading: The basic notions
       entries:
@@ -100,6 +106,20 @@
         - entry: 18-category-theory/45-lifting-properties
           text: Lifting properties
           about: Weak factorisation systems and the small object argument.
+    - heading: Filtered colimits
+      entries:
+        - entry: 18-category-theory/57-filtered-categories
+          text: Filtered categories
+          about: Colimits that behave like increasing unions.
+        - entry: 18-category-theory/58-mittag-leffler-condition
+          text: The Mittag-Leffler condition
+          about: When inverse limits preserve surjections.
+        - entry: 18-category-theory/60-flat-functors
+          text: Flat functors
+          about: Functors that preserve finite limits in a general sense.
+        - entry: 18-category-theory/61-ind-objects
+          text: Ind-objects
+          about: The completion of a category under filtered colimits.
 18Bxx:
   title: Special categories
   topics: groupoids, extensive and adhesive categories, and elementary toposes
@@ -128,19 +148,25 @@
       automata, and for ordered sets viewed as categories.
 18Cxx:
   title: Categories and theories
-  topics: monads and their algebras
+  topics: monads, presentable objects, and accessible categories
   description: >-
-    Categories and theories in ModernMath: monads, their algebras, and how every monad comes
-    from an adjunction.
+    Categories and theories in ModernMath: monads and their algebras, presentable objects, and
+    locally presentable and accessible categories.
   about:
     - >-
       A [monad](18-category-theory/10-monads) is an endofunctor of a category with a unit and
       an associative multiplication. Every adjunction induces a monad, and every monad arises
       from an adjunction.
     - >-
-      This sub-area is also for equational and algebraic theories, sketches, accessible and
-      locally presentable categories, structured objects, and the categorical semantics of
-      formal languages.
+      A [presentable object](18-category-theory/62-presentable-objects) of a category is small
+      with respect to filtered colimits, as a finitely presented group is among groups. In a
+      [locally presentable category](18-category-theory/63-locally-presentable-categories) all
+      colimits exist, and a set of such objects generates all others. An
+      [accessible category](18-category-theory/64-accessible-categories), such as that of
+      fields, need not have all colimits.
+    - >-
+      This sub-area is also for equational and algebraic theories, sketches, structured objects,
+      and the categorical semantics of formal languages.
 18Dxx:
   title: Categorical structures
   topics: exponentiable morphisms and locally Cartesian closed categories

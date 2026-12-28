@@ -14457,6 +14457,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Cardinal.SharplyLT",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean",
+  "kind": "structure",
+  "line": 53,
+  "labels": [
+   "def:sharply-smaller"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.exists_cofinal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean",
+  "kind": "lemma",
+  "line": 560,
+  "labels": [
+   "def:sharply-smaller"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.exists_of_small",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Lemmas.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "prop:sharply-smaller-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.exists_retract_of_isCardinalPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Uniformization.lean",
+  "kind": "lemma",
+  "line": 32,
+  "labels": [
+   "thm:uniformisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.isCardinalAccessibleCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean",
+  "kind": "lemma",
+  "line": 586,
+  "labels": [
+   "thm:sharply-smaller"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.of_exists_cofinal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean",
+  "kind": "lemma",
+  "line": 567,
+  "labels": [
+   "def:sharply-smaller"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.succ_two_pow_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Lemmas.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:sharply-smaller-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.tfae",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean",
+  "kind": "lemma",
+  "line": 540,
+  "labels": [
+   "thm:sharply-smaller"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cardinal.SharplyLT.trans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SharplyLT/Basic.lean",
+  "kind": "lemma",
+  "line": 592,
+  "labels": [
+   "prop:sharply-smaller-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Cardinal.add_def",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Defs.lean",
@@ -18977,6 +19094,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.isCardinalLocallyPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Adjunction.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "thm:locally-presentable-transfer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isCardinalPresentable_leftAdjoint_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Adjunction.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "thm:presentable-adjunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.isEquivalencePreservesLimits",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Limits.lean",
@@ -19656,6 +19799,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Comma.final_fst_of_isConnected_structuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Final.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "thm:filtered-comma-final"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.final_snd_of_isFiltered_structuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Final.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "thm:filtered-comma-final"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Comma.fst",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Comma/Basic.lean",
@@ -19715,6 +19884,58 @@
   "line": 174,
   "labels": [
    "prop:comma-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.isAccessibleCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Comma.lean",
+  "kind": "instance",
+  "line": 471,
+  "labels": [
+   "thm:accessible-comma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.isCardinalAccessibleCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Comma.lean",
+  "kind": "instance",
+  "line": 437,
+  "labels": [
+   "thm:accessible-comma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.isCardinalPresentable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Comma.lean",
+  "kind": "lemma",
+  "line": 449,
+  "labels": [
+   "thm:accessible-comma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.isFiltered_of_isFiltered_structuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Final.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "thm:filtered-comma-final"
   ],
   "sha256": null,
   "group": 2,
@@ -20303,6 +20524,32 @@
   "line": 51,
   "labels": [
    "prop:strong-extremal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FinallySmall",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FinallySmall.lean",
+  "kind": "class",
+  "line": 47,
+  "labels": [
+   "def:finally-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.FinallySmall.exists_of_isFiltered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/FinallySmall.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "prop:finally-small-filtered"
   ],
   "sha256": null,
   "group": 2,
@@ -21038,6 +21285,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsAccessible",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Basic.lean",
+  "kind": "class",
+  "line": 113,
+  "labels": [
+   "def:presentable-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsCardinalAccessible",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Basic.lean",
+  "kind": "class",
+  "line": 52,
+  "labels": [
+   "def:presentable-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsCorepresentable",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -21136,6 +21409,19 @@
   "line": 53,
   "labels": [
    "def:categorical-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsMittagLeffler",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "def",
+  "line": 136,
+  "labels": [
+   "def:mittag-leffler"
   ],
   "sha256": null,
   "group": 2,
@@ -21715,6 +22001,72 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.eval_section_injective_of_eventually_injective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:eventually-bijective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.eval_section_surjective_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "prop:eventually-bijective",
+   "thm:cofiltered-finite-nonempty"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.eventualRange",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "def:eventual-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.eventualRange_mapsTo",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:eventual-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.eventually_injective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:eventually-bijective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.exact_tfae",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean",
@@ -21736,6 +22088,19 @@
   "line": 838,
   "labels": [
    "prop:final-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_diag_of_isFiltered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "instance",
+  "line": 387,
+  "labels": [
+   "prop:filtered-connected"
   ],
   "sha256": null,
   "group": 2,
@@ -21774,6 +22139,7 @@
   "kind": "theorem",
   "line": 364,
   "labels": [
+   "thm:filtered-comma-final",
    "thm:final-functor-filtered"
   ],
   "sha256": null,
@@ -22031,6 +22397,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.isCardinalAccessible_of_isLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Limits.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "thm:kappa-filtered-commutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isCofiltered_elements",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/TypeValuedFlat.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "thm:flat-set-valued"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.isColimitCoconeOfIsLeftKanExtension",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
@@ -22116,6 +22508,58 @@
   "line": 927,
   "labels": [
    "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isMittagLeffler_iff_eventualRange",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:mittag-leffler-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isMittagLeffler_iff_subset_range_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:mittag-leffler-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isMittagLeffler_of_exists_finite_range",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:mittag-leffler-sufficient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isMittagLeffler_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:mittag-leffler-sufficient"
   ],
   "sha256": null,
   "group": 2,
@@ -22385,6 +22829,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.mem_eventualRange_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "def:eventual-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.natTransOfIsRightDerivedFunctorComp",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean",
@@ -22633,6 +23090,58 @@
   "line": 98,
   "labels": [
    "prop:direct-inverse-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.surjective_toEventualRanges",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:mittag-leffler-eventual-subsystem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.toEventualRanges",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "def",
+  "line": 244,
+  "labels": [
+   "prop:eventual-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.toEventualRangesSectionsEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "prop:eventual-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.toEventualRanges_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:mittag-leffler-eventual-subsystem"
   ],
   "sha256": null,
   "group": 2,
@@ -23331,6 +23840,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Ind",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Category.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:ind-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Ind.exists_nonempty_arrow_mk_iso_ind_lim",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Category.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "lem:ind-parallel-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Ind.inclusion",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Category.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:ind-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Ind.leftExactFunctorEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Category.lean",
+  "kind": "def",
+  "line": 310,
+  "labels": [
+   "thm:ind-left-exact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Ind.yoneda",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Category.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "def:ind-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.InitiallySmall",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FinallySmall.lean",
+  "kind": "class",
+  "line": 105,
+  "labels": [
+   "def:finally-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Injective",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean",
@@ -23383,6 +23970,240 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.IsAccessibleCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
+  "kind": "class",
+  "line": 86,
+  "labels": [
+   "def:locally-presentable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalAccessibleCategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
+  "kind": "class",
+  "line": 50,
+  "labels": [
+   "def:locally-presentable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalAccessibleCategory.final_toCostructuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Dense.lean",
+  "kind": "instance",
+  "line": 46,
+  "labels": [
+   "prop:canonical-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalAccessibleCategory.uniformization_of_small",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Uniformization.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "thm:uniformisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalFiltered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/IsCardinalFiltered.lean",
+  "kind": "class",
+  "line": 41,
+  "labels": [
+   "def:kappa-filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalFiltered.exists_cardinal_directed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Directed.lean",
+  "kind": "lemma",
+  "line": 526,
+  "labels": [
+   "thm:kappa-directed-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalFiltered.of_final",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/IsCardinalFiltered.lean",
+  "kind": "lemma",
+  "line": 345,
+  "labels": [
+   "prop:kappa-filtered-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalLocallyPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
+  "kind": "class",
+  "line": 41,
+  "labels": [
+   "def:locally-presentable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalLocallyPresentable.iff_exists_isStrongGenerator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/StrongGenerator.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "thm:presentable-detecting-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalLocallyPresentable.of_le",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/StrongGenerator.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "cor:raising-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Basic.lean",
+  "kind": "abbrev",
+  "line": 148,
+  "labels": [
+   "def:presentable-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPresentable.exists_eq_of_isColimit'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Basic.lean",
+  "kind": "lemma",
+  "line": 378,
+  "labels": [
+   "prop:presentable-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPresentable.exists_hom_of_isColimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Basic.lean",
+  "kind": "lemma",
+  "line": 332,
+  "labels": [
+   "prop:presentable-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPresentable.mk",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Basic.lean",
+  "kind": "lemma",
+  "line": 240,
+  "labels": [
+   "prop:presentable-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalPure.lean",
+  "kind": "class",
+  "line": 51,
+  "labels": [
+   "def:pure-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPure.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalPure.lean",
+  "kind": "instance",
+  "line": 205,
+  "labels": [
+   "thm:pure-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPure.mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalPure.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "thm:pure-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCardinalPure.of_postcomp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalPure.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "thm:pure-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.IsCartesianDistributive",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Distributive/Cartesian.lean",
@@ -23429,6 +24250,19 @@
   "line": 138,
   "labels": [
    "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsCoreflexivePair",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean",
+  "kind": "class",
+  "line": 81,
+  "labels": [
+   "def:reflexive-pair"
   ],
   "sha256": null,
   "group": 2,
@@ -23493,7 +24327,47 @@
   "kind": "class",
   "line": 112,
   "labels": [
-   "def:filtered"
+   "def:filtered",
+   "prop:filtered-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.SmallFilteredIntermediate",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Small.lean",
+  "kind": "def",
+  "line": 151,
+  "labels": [
+   "thm:filtered-small-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.exists_directed",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Directed.lean",
+  "kind": "lemma",
+  "line": 542,
+  "labels": [
+   "thm:filtered-directed-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.filteredClosure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Small.lean",
+  "kind": "inductive",
+  "line": 35,
+  "labels": [
+   "thm:filtered-small-subcategory"
   ],
   "sha256": null,
   "group": 2,
@@ -23506,7 +24380,60 @@
   "kind": "theorem",
   "line": 482,
   "labels": [
-   "def:filtered"
+   "def:filtered",
+   "prop:filtered-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.iff_nonempty_limit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Filtered.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:filtered-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.isConnected",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Connected.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:filtered-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.isSifted",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "prop:sifted-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.of_equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Basic.lean",
+  "kind": "theorem",
+  "line": 427,
+  "labels": [
+   "prop:filtered-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -23533,6 +24460,97 @@
   "line": 1005,
   "labels": [
    "thm:final-functor-filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.of_hasFiniteColimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Basic.lean",
+  "kind": "theorem",
+  "line": 466,
+  "labels": [
+   "prop:filtered-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.of_isRightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Basic.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "prop:filtered-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.of_isTerminal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Basic.lean",
+  "kind": "theorem",
+  "line": 470,
+  "labels": [
+   "prop:filtered-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.small_fullSubcategory_filteredClosure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Small.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:filtered-small-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.sup_exists",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Basic.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:filtered-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.under",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "instance",
+  "line": 272,
+  "labels": [
+   "prop:filtered-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFinitelyPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Finite.lean",
+  "kind": "abbrev",
+  "line": 49,
+  "labels": [
+   "def:presentable-object"
   ],
   "sha256": null,
   "group": 2,
@@ -23645,6 +24663,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.IsKernelPair.isReflexivePair",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:reflexive-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsLocallyFinitelyPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
+  "kind": "abbrev",
+  "line": 63,
+  "labels": [
+   "def:locally-presentable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsLocallyPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
+  "kind": "class",
+  "line": 79,
+  "labels": [
+   "def:locally-presentable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.IsMonoidalDistrib",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
@@ -23691,6 +24748,19 @@
   "line": 61,
   "labels": [
    "def:connected-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Basic.lean",
+  "kind": "abbrev",
+  "line": 476,
+  "labels": [
+   "def:presentable-object"
   ],
   "sha256": null,
   "group": 2,
@@ -24035,6 +25105,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.IsReflexivePair",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean",
+  "kind": "class",
+  "line": 72,
+  "labels": [
+   "def:reflexive-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.IsRegularMono",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
@@ -24056,6 +25139,84 @@
   "labels": [
    "def:grothendieck-axioms",
    "def:separating-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsSifted",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Sifted.lean",
+  "kind": "class",
+  "line": 59,
+  "labels": [
+   "def:sifted-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsSifted.colim_preservesFiniteProducts_of_isSifted",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Sifted.lean",
+  "kind": "instance",
+  "line": 215,
+  "labels": [
+   "thm:sifted-finite-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsSifted.isSifted_of_hasBinaryCoproducts_and_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Sifted.lean",
+  "kind": "instance",
+  "line": 120,
+  "labels": [
+   "prop:sifted-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsSifted.of_colim_preservesFiniteProducts",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Sifted.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "thm:sifted-finite-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsSifted.of_final_functor_from_sifted",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Sifted.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:sifted-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsSifted.prod_isSifted",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Sifted.lean",
+  "kind": "instance",
+  "line": 133,
+  "labels": [
+   "prop:sifted-examples"
   ],
   "sha256": null,
   "group": 2,
@@ -24894,6 +26055,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.IndObjectPresentation",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/IndObject.lean",
+  "kind": "structure",
+  "line": 58,
+  "labels": [
+   "def:ind-object"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsFiltered.sequentialFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Countable.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "prop:filtered-countable-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsFiltered.sequentialFunctor_final",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Countable.lean",
+  "kind": "instance",
+  "line": 137,
+  "labels": [
+   "prop:filtered-countable-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.IsImage",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
@@ -24927,6 +26127,19 @@
   "line": 224,
   "labels": [
    "prop:image-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsIndObject",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/IndObject.lean",
+  "kind": "structure",
+  "line": 132,
+  "labels": [
+   "def:ind-object"
   ],
   "sha256": null,
   "group": 2,
@@ -25098,6 +26311,19 @@
   "labels": [
    "cor:terminal-unique",
    "def:initial-terminal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsTerminal.isCardinalFiltered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/IsCardinalFiltered.lean",
+  "kind": "lemma",
+  "line": 372,
+  "labels": [
+   "prop:kappa-filtered-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -25443,6 +26669,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.Types.isIso_colimitPointwiseProductToProductColimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FilteredColimitCommutesProduct.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "thm:filtered-colimits-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.Types.wedgeIsLimit",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Types/End.lean",
@@ -25450,6 +26689,32 @@
   "line": 142,
   "labels": [
    "prop:ends-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.WalkingParallelPair.inclusionWalkingReflexivePair_final",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean",
+  "kind": "instance",
+  "line": 319,
+  "labels": [
+   "prop:walking-reflexive-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.WalkingReflexivePair",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean",
+  "kind": "inductive",
+  "line": 192,
+  "labels": [
+   "prop:walking-reflexive-pair"
   ],
   "sha256": null,
   "group": 2,
@@ -25566,7 +26831,8 @@
   "kind": "instance",
   "line": 321,
   "labels": [
-   "thm:filtered-colimits-finite-limits"
+   "thm:filtered-colimits-finite-limits",
+   "thm:filtered-commutation"
   ],
   "sha256": null,
   "group": 2,
@@ -25736,6 +27002,19 @@
   "line": 190,
   "labels": [
    "prop:limits-functor-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.filtered_colim_preservesFiniteLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FilteredColimitCommutesFiniteLimit.lean",
+  "kind": "instance",
+  "line": 353,
+  "labels": [
+   "cor:filtered-commutation-algebraic"
   ],
   "sha256": null,
   "group": 2,
@@ -26002,6 +27281,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.isClosedUnderLimitsOfShape_isIndObject_walkingParallelPair",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Equalizers.lean",
+  "kind": "instance",
+  "line": 71,
+  "labels": [
+   "thm:ind-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.isColimitConstCocone",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Connected.lean",
@@ -26009,6 +27301,72 @@
   "line": 80,
   "labels": [
    "prop:connected-constant-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isFiltered_costructuredArrow_yoneda_iff_nonempty_preservesFiniteLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Preserves/Presheaf.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:flat-set-valued"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isIndObject_colimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/FilteredColimits.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:ind-filtered-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isIndObject_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/IndObject.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:flat-set-valued",
+   "thm:ind-object-recognition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isIndObject_iff_preservesFiniteLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/IndObject.lean",
+  "kind": "lemma",
+  "line": 205,
+  "labels": [
+   "thm:ind-left-exact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isIndObject_limit_of_discrete_of_hasLimitsOfShape",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/Products.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:ind-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -26230,6 +27588,19 @@
   "line": 49,
   "labels": [
    "prop:subobject-pullback"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.reflexiveCoequalizerIsoCoequalizer",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean",
+  "kind": "def",
+  "line": 602,
+  "labels": [
+   "prop:walking-reflexive-pair"
   ],
   "sha256": null,
   "group": 2,
@@ -27107,6 +28478,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.MorphismProperty.isClosedUnderCardinalFilteredColimits_isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/OrthogonalReflection.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "thm:orthogonality-reflective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.isLocallyPresentable_isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/OrthogonalReflection.lean",
+  "kind": "lemma",
+  "line": 477,
+  "labels": [
+   "thm:orthogonality-reflective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.MorphismProperty.isRightAdjoint_ι_isLocal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/OrthogonalReflection.lean",
+  "kind": "lemma",
+  "line": 465,
+  "labels": [
+   "thm:orthogonality-reflective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.MorphismProperty.isStableUnderTransfiniteCompositionOfShape_llp",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/SmallObject/TransfiniteCompositionLifting.lean",
@@ -27576,6 +28986,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.ColimitOfShape.isCardinalPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalFilteredPresentation.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "thm:uniformisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsCardinalFilteredGenerator.essentiallySmall_isPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalFilteredPresentation.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "prop:canonical-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsCardinalFilteredGenerator.isPresentable_eq_retractClosure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalFilteredPresentation.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "prop:canonical-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.IsCardinalFilteredGenerator.isStrongGenerator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalFilteredPresentation.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "prop:canonical-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.IsCodetecting",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
@@ -27709,6 +29171,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_colimitsOfShape",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Generator/StrongGenerator.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "thm:presentable-detecting-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_extremalEpi",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Generator/StrongGenerator.lean",
@@ -27722,6 +29197,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ObjectProperty.final_ι_iff_of_isFilteredOrEmpty",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:finally-small-filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.isFiltered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "lemma",
+  "line": 249,
+  "labels": [
+   "prop:finally-small-filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ObjectProperty.isSeparating_iff_epi",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
@@ -27729,6 +29230,19 @@
   "line": 393,
   "labels": [
    "prop:separating-coproduct"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ObjectProperty.le_isCardinalPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/LocallyPresentable.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "cor:raising-index"
   ],
   "sha256": null,
   "group": 2,
@@ -28333,6 +29847,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Presheaf.final_toCostructuredArrow_comp_pre",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/DenseAtYoneda.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "lem:final-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Presheaf.isLeftKanExtension_along_shrinkYoneda_iff",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean",
@@ -28392,6 +29919,19 @@
   "line": 83,
   "labels": [
    "thm:presheaf-subobject-classifier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.isStrongGenerator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Presheaf.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "thm:locally-presentable-functor-category"
   ],
   "sha256": null,
   "group": 2,
@@ -29347,6 +30887,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.RepresentablyFlat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "class",
+  "line": 69,
+  "labels": [
+   "def:representably-flat"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.RepresentablyFlat.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "instance",
+  "line": 91,
+  "labels": [
+   "prop:representably-flat-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.RepresentablyFlat.of_isRightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "instance",
+  "line": 81,
+  "labels": [
+   "prop:representably-flat-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.RepresentablyFlat.of_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:representably-flat-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Retract",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Retract.lean",
@@ -29355,6 +30947,20 @@
   "labels": [
    "def:retract-morphism",
    "def:split-idempotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Retract.isCardinalPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Retracts.lean",
+  "kind": "lemma",
+  "line": 27,
+  "labels": [
+   "prop:presentable-closure",
+   "thm:uniformisation"
   ],
   "sha256": null,
   "group": 2,
@@ -31487,6 +33093,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.SolutionSetCondition.of_isCardinalAccessible",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/SolutionSetCondition.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "thm:accessible-solution-set",
+   "thm:locally-presentable-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.SpectralSequence",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/SpectralSequence/Basic.lean",
@@ -32674,6 +34294,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Types.isCardinalPresentable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Type.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:presentable-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Under",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
@@ -32720,6 +34353,19 @@
   "line": 1006,
   "labels": [
    "prop:slice-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.final_forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "instance",
+  "line": 283,
+  "labels": [
+   "prop:filtered-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -32999,6 +34645,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.colimitYonedaHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/LocallySmall.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:ind-hom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.coyoneda",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -33143,6 +34802,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.exists_colimitsOfShape_splitMonomorphisms_of_isCardinalPure",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/CardinalPure.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "thm:pure-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.exists_zigzag'",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/IsConnected.lean",
@@ -33163,6 +34835,45 @@
   "line": 64,
   "labels": [
    "prop:strong-extremal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.final_of_representablyFlat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "prop:representably-flat-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.finallySmall_iff_exists_small_weakly_terminal_set",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FinallySmall.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:finally-small-filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.finallySmall_op_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/FinallySmall.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "def:finally-small"
   ],
   "sha256": null,
   "group": 2,
@@ -33228,6 +34939,19 @@
   "line": 361,
   "labels": [
    "thm:extensive-inheritance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.flat_iff_lan_flat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "thm:flat-left-kan-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -33403,6 +35127,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.isCardinalFilteredGenerator_isCardinalPresentable",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Dense.lean",
+  "kind": "lemma",
+  "line": 36,
+  "labels": [
+   "prop:canonical-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isCardinalFiltered_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/IsCardinalFiltered.lean",
+  "kind": "lemma",
+  "line": 292,
+  "labels": [
+   "prop:kappa-filtered-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isCardinalFiltered_pi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/IsCardinalFiltered.lean",
+  "kind": "instance",
+  "line": 243,
+  "labels": [
+   "prop:kappa-filtered-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isCardinalPresentable_of_isColimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Presentable/Limits.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:presentable-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isCofiltered_of_representablyFlat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Flat.lean",
+  "kind": "lemma",
+  "line": 37,
+  "labels": [
+   "prop:representably-flat-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.isConnected_iff_final_of_unique",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Final/Connected.lean",
@@ -33423,6 +35212,32 @@
   "line": 461,
   "labels": [
    "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isFiltered_of_isFiltered_costructuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/CostructuredArrow.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:filtered-comma-final"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isFiltered_of_nonempty_limit_colimit_to_colimit_limit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/OfColimitCommutesFiniteLimit.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "thm:filtered-commutation"
   ],
   "sha256": null,
   "group": 2,
@@ -33578,7 +35393,9 @@
   "kind": "lemma",
   "line": 81,
   "labels": [
-   "thm:general-adjoint-functor"
+   "thm:accessible-solution-set",
+   "thm:general-adjoint-functor",
+   "thm:locally-presentable-adjoint"
   ],
   "sha256": null,
   "group": 2,
@@ -33712,6 +35529,32 @@
   "labels": [
    "thm:diagram-lemmas",
    "thm:kernels-and-cokernels-of-a-composite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.lanEvaluationIsoColim",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "def",
+  "line": 293,
+  "labels": [
+   "thm:flat-left-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.lan_preservesFiniteLimits_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "instance",
+  "line": 321,
+  "labels": [
+   "thm:flat-left-kan-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -34044,6 +35887,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.nonempty_indParallelPairPresentation",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Indization/ParallelPair.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "lem:ind-parallel-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.overEquivPresheafCostructuredArrow",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean",
@@ -34090,6 +35946,45 @@
   "line": 588,
   "labels": [
    "thm:associated-sheaf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.preservesFiniteLimits_iff_flat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "lemma",
+  "line": 272,
+  "labels": [
+   "thm:flat-finite-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.preservesFiniteLimits_iff_lan_preservesFiniteLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "lemma",
+  "line": 354,
+  "labels": [
+   "thm:flat-left-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.preservesFiniteLimits_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Flat.lean",
+  "kind": "lemma",
+  "line": 248,
+  "labels": [
+   "thm:flat-finite-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -248004,6 +249899,19 @@
   "line": 299,
   "labels": [
    "prop:non-ore"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nonempty_sections_of_finite_cofiltered_system",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/CofilteredSystem.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:cofiltered-finite-nonempty"
   ],
   "sha256": null,
   "group": 2,

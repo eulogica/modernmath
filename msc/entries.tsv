@@ -326,6 +326,11 @@ stem	primary	secondary	note
 18-category-theory/35-conservative-functors-separating-families	18A22	18A20	separating and detecting families of objects
 18-category-theory/36-karoubi-envelope	18A35	18E05	split idempotents, idempotent completion
 18-category-theory/37-quotient-categories	18A05	18A32	congruences on a category, quotients by ideals
+18-category-theory/57-filtered-categories	18A30	18A35 18A25	filtered and finally small categories; commutation of filtered colimits with finite limits
+18-category-theory/58-mittag-leffler-condition	18A30	18E10	inverse systems of sets and of abelian groups; exactness of inverse limits (18E10)
+18-category-theory/59-sifted-categories	18A30	18A35 18C35	sifted colimits, reflexive coequalisers, commutation with finite products
+18-category-theory/60-flat-functors	18A35	18A25 18A40	flat set-valued functors, representably flat functors, left Kan extensions that preserve finite limits
+18-category-theory/61-ind-objects	18A35	18A25 18A30	completion of a category under filtered colimits; ind-objects as presheaves
 18-category-theory/38-subgroupoids-and-cores	18B40	20L05	vertex groups, normal subgroupoids, kernels and quotients, core of a category
 18-category-theory/39-free-groupoids	18B40	20L05	free groupoid on a quiver and on a category, reduced paths
 18-category-theory/40-distributive-categories	18B50	18D15	strict initial objects, disjoint coproducts, distributive categories
@@ -333,6 +338,9 @@ stem	primary	secondary	note
 18-category-theory/42-adhesive-categories	18B50	18A20 18A30	van Kampen squares, adhesive categories, unions of subobjects
 18-category-theory/43-subobject-classifiers	18B25	18F10 18D15	subobject classifiers of presheaves and sheaves, elementary toposes
 18-category-theory/10-monads	18C15	18C20	
+18-category-theory/62-presentable-objects	18C35	18A30	filtered colimits for a regular cardinal; presentable objects
+18-category-theory/63-locally-presentable-categories	18C35	18A30 18A40	detecting sets of presentable objects, orthogonality classes, adjoint functor theorem
+18-category-theory/64-accessible-categories	18C35	18A25 03E75	sharply smaller cardinals (03E75), comma categories, pure morphisms
 18-category-theory/44-locally-cartesian-closed-categories	18D15	18B25 18A25	exponentiable morphisms, dependent products
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
