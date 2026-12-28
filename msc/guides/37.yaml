@@ -230,9 +230,12 @@
       from zero on are allowed, it is called a semiflow.
     - >-
       A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
-      iterate of the map returns it to itself, and fixed when the map itself does. For an
-      integer matrix without roots of unity among its eigenvalues, the determinants of the
-      powers count the
+      iterate of the map returns it to itself, and fixed when the map itself does; it is
+      [preperiodic](37-dynamical-systems/95-preperiodic-points) if its forward orbit is
+      finite, and so leads into a cycle. The iterates of
+      [Newton's map](37-dynamical-systems/96-newton-map) of a real or complex polynomial
+      converge to a simple root from every starting point near it. For an integer matrix
+      without roots of unity among its eigenvalues, the determinants of the powers count the
       [periodic points of the toral endomorphism](37-dynamical-systems/64-periodic-points-of-toral-automorphisms);
       those of an automorphism are the points with rational coordinates.
     - >-
@@ -362,12 +365,24 @@
       meteorology, biology, numerical analysis, control, and economics.
 37Pxx:
   title: Arithmetic and non-Archimedean dynamical systems
-  topics: MSC2020 subjects
+  topics: homogeneous lifts of rational maps, resultants, and good reduction
   description: >-
-    Arithmetic and non-Archimedean dynamical systems: the sub-area 37Pxx of MSC2020 and its
-    subjects.
+    Arithmetic dynamics: rational maps of the projective line over a field, their homogeneous
+    lifts and resultants, and good reduction modulo a prime number.
   about:
     - >-
-      This sub-area is for arithmetic and non-Archimedean dynamical systems: iteration of
-      rational and analytic maps over number fields, local fields, and finite fields, height
-      functions, periodic points, and Berkovich spaces.
+      A rational map of the projective line over a field has a
+      [homogeneous lift](37-dynamical-systems/97-homogeneous-lifts-of-rational-maps): two
+      homogeneous polynomials of the same degree in two variables whose resultant is not 0.
+      The lift can be iterated without denominators, and over an infinite field the map
+      determines it up to a factor.
+    - >-
+      If the coefficients of a lift lie in a valuation ring and its resultant is a unit, then
+      the map has good reduction: it can be reduced to the residue field, and the reduction
+      commutes with evaluation and iteration. A periodic point then reduces to a periodic
+      point, whose minimal period divides that of the point, and a
+      [preperiodic point](37-dynamical-systems/95-preperiodic-points) reduces to a preperiodic
+      point, which can be periodic even if the point is not.
+    - >-
+      This sub-area is also for the iteration of rational and analytic maps over number
+      fields, local fields, and finite fields, height functions, and Berkovich spaces.

@@ -147,6 +147,12 @@ def:periodic-point:
       minimalPeriod f x is the least n > 0 with f^[n] x = x when x is periodic,
       and 0 otherwise.
     checked: 2026-12-10
+  - decl: [Function.bUnion_ptsOfPeriod, Function.iUnion_pnat_ptsOfPeriod]
+    match: related
+    note: >-
+      Per(f) is the union of the sets Per_n(f) over the positive n. In Mathlib this is a theorem, since
+      periodicPts f is defined by the existence of a period.
+    checked: 2026-12-28
 
 prop:fixed-points:
   - decl: [Function.inter_subset_fixedPoints_comp, Function.IsFixedPt.iterate, Function.IsFixedPt.left_of_comp, Function.fixedPoints_subset_range, Function.fixedPoints_symm, Function.Semiconj.mapsTo_fixedPoints, Function.bijOn_fixedPoints_comp, Function.invOn_fixedPoints_comp, isClosed_fixedPoints, isFixedPt_of_tendsto_iterate]
@@ -170,10 +176,14 @@ prop:fixed-support:
   - decl: [Function.HasCompactFixedSupport_iff', Function.hasCompactFixedSupport_id, Function.HasCompactFixedSupport.comp, Function.HasCompactFixedSupport.symm]
     match: same
     note: >-
-      In (2) the bijection is an equivalence f : X ≃ X. Mathlib also shows
-      (Function.HasCompactFixedSupport_iff) that in an R1 space the set K of
-      (1) need not be closed.
+      In (2) the bijection is an equivalence f : X ≃ X.
     checked: 2026-12-10
+  - decl: Function.HasCompactFixedSupport_iff
+    match: related
+    note: >-
+      A variant of (1): in an R1 space, for example in a Hausdorff space, it is enough that the set of the points
+      that f moves is contained in a compact set, which need not be closed.
+    checked: 2026-12-28
 
 prop:periodic-points:
   - decl: [Function.IsPeriodicPt.add, Function.IsPeriodicPt.mul_const, Function.IsPeriodicPt.sub, Function.IsPeriodicPt.gcd, Function.IsPeriodicPt.apply_iterate, Function.IsPeriodicPt.iterate_mod_apply, Function.Semiconj.mapsTo_ptsOfPeriod, Function.Semiconj.mapsTo_periodicPts, Function.IsPeriodicPt.eq_of_apply_eq, Function.bijOn_ptsOfPeriod, Function.bijOn_periodicPts, Function.IsPeriodicPt.comp_lcm]
@@ -183,6 +193,14 @@ prop:periodic-points:
       the truncated difference being 0 when n > m, and (2) without n ≥ 1, the
       remainder modulo 0 being the number itself.
     checked: 2026-12-10
+  - decl: [Function.IsPeriodicPt.left_of_comp, Function.IsPeriodicPt.mod, Function.IsPeriodicPt.iterate,
+      Function.isPeriodicPt_of_mem_periodicPts_of_isPeriodicPt_iterate]
+    match: related
+    note: >-
+      Further rules. If f and g commute, then a common period of a point for f ∘ g and for g is a period for f.
+      The remainder of one period modulo another is a period. A period of x for f is a period of x for the iterates
+      of f. If x is periodic, then every period of the point f^[n] x is a period of x.
+    checked: 2026-12-28
 
 thm:minimal-period:
   - decl: [Function.isPeriodicPt_iff_minimalPeriod_dvd, Function.minimalPeriod_pos_iff_mem_periodicPts, Function.minimalPeriod_eq_one_iff_isFixedPt, Function.minimalPeriod_eq_prime_iff, Function.iterate_injOn_Iio_minimalPeriod, Function.iterate_mod_minimalPeriod_eq, Function.minimalPeriod_apply_iterate]
@@ -191,6 +209,14 @@ thm:minimal-period:
       Items (1) to (3) in order; in (2) the prime is given as an instance
       Fact p.Prime.
     checked: 2026-12-10
+  - decl: [Function.minimalPeriod_eq_sInf_n_pos_IsPeriodicPt, Function.minimalPeriod_eq_minimalPeriod_iff,
+      Function.minimalPeriod_eq_prime_pow]
+    match: related
+    note: >-
+      The first writes the minimal period as an infimum of natural numbers, which is 0 for the empty set. The
+      second says that two points, for two maps, have the same minimal period if and only if they have the same
+      periods. The third says that the minimal period is p^(k+1) if this is a period and p^k is not, for a prime p.
+    checked: 2026-12-28
 
 prop:minimal-period-operations:
   - decl: [Function.minimalPeriod_iterate_eq_div_gcd, Function.Commute.minimalPeriod_of_comp_dvd_lcm, Function.Commute.minimalPeriod_of_comp_eq_mul_of_coprime, Function.minimalPeriod_prodMap, Function.minimalPeriod_piMap_fintype]
@@ -200,6 +226,14 @@ prop:minimal-period-operations:
       for an index type with a Fintype instance, the least common multiple
       being Finset.univ.lcm.
     checked: 2026-12-10
+  - decl: [Function.minimalPeriod_iterate_eq_div_gcd', Function.minimalPeriod_piMap,
+      Function.minimalPeriod_single_dvd_minimalPeriod_piMap]
+    match: related
+    note: >-
+      Variants. The first is the formula in (1) for a periodic point and every n, including n = 0. The other two are
+      for a product of arbitrarily many maps. The minimal period of a point is the least positive common multiple of
+      the minimal periods of its coordinates, or 0 if there is none, and it is a multiple of each of them.
+    checked: 2026-12-28
 
 prop:periodic-finite:
   - decl: [Function.minimalPeriod_le_card, Function.mem_periodicPts_iff_isPeriodicPt_factorial_card, Function.injective_iff_periodicPts_eq_univ, Function.injective_iff_iterate_factorial_card_eq_id]
@@ -208,6 +242,14 @@ prop:periodic-finite:
       For a type with a Fintype instance, whose number of elements is card α;
       (3) is the last two declarations.
     checked: 2026-12-10
+  - decl: [Set.MapsTo.mem_periodicPts, Function.isPeriodicPt_factorial_of_card_le]
+    source: tauceti
+    match: related
+    note: >-
+      The first is one implication of (3) for a map that sends a finite subset of an arbitrary set into itself and is
+      injective on it: all points of the subset are periodic. The second is one implication of (2) with any m ≥ N in
+      the place of N.
+    checked: 2026-12-28
 
 prop:action-period:
   - decl: [MulAction.period, MulAction.period_eq_minimalPeriod, MulAction.pow_smul_eq_iff_period_dvd, MulAction.zpow_smul_eq_iff_period_dvd]
@@ -7793,4 +7835,544 @@ cor:entropy-of-ergodic-components:
       other regular conditional probability is equal to it almost everywhere. The integral is the lower
       integral; that the integrand is almost everywhere measurable is
       MeasureTheory.MeasurePreserving.aemeasurable_measureEntropy_ergodicComponentKernel.
+    checked: 2026-12-28
+
+# Preperiodic points, Newton's map, and homogeneous lifts of rational maps (pages 95, 96, and 97, 28 December 2026).
+
+# Preperiodic points, Newton's map, and homogeneous lifts of rational maps (pages 95, 96, and 97, 28 December 2026).
+
+# 95-preperiodic-points
+
+def:preperiodic-point:
+  - decl: [Function.IsPreperiodicPt, Function.preperiodicPts]
+    source: tauceti
+    match: definition
+    note: >-
+      IsPreperiodicPt f x says that f^[m] x belongs to periodicPts f for some m, and preperiodicPts f is the set
+      of these points. The preperiod and the eventual period have no name there.
+    checked: 2026-12-28
+
+prop:preperiodic-points-under-iteration:
+  - decl: [Function.periodicPts_subset_preperiodicPts, Function.preperiodicPts_eq_univ,
+      Function.isPreperiodicPt_apply_iterate_iff, Function.preimage_preperiodicPts,
+      Function.mapsTo_preperiodicPts, Function.isPreperiodicPt_iterate_iff,
+      Function.tendsto_iterate_cofinite_of_not_isPreperiodicPt]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), the next three are (2), the sixth is (3) for a point, and the last is (4), where
+      convergence along the cofinite filter says that each finite set contains f^[n] x for only finitely many n.
+    checked: 2026-12-28
+
+prop:preperiodic-points-under-semiconjugacies:
+  - decl: [Function.Semiconj.isPreperiodicPt, Function.Semiconj.preimage_preperiodicPts,
+      Function.Semiconj.image_preperiodicPts]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) to (3) in order. Semiconj g fa fb says that g ∘ fa = fb ∘ g, so that g is the map φ of the
+      statement.
+    checked: 2026-12-28
+
+cor:factorial-iterates-of-a-preperiodic-point:
+  - decl: Function.isPeriodicPt_factorial_iterate_of_card_le
+    source: tauceti
+    match: same
+    note: >-
+      The forward orbit is the range of j ↦ f^[j] x. Its number of elements is assumed to be at most k and at most
+      the number n, which is called m there.
+    checked: 2026-12-28
+
+thm:images-of-iterates-on-finite-sets:
+  - decl: [Function.range_iterate_of_card_le, Function.iInter_range_iterate,
+      Function.iterate_mem_periodicPts_of_card_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the two claims, for a type with an instance of Finite, whose number of elements is
+      Nat.card α. The third is the inclusion of the image of f^[m] in the set of the periodic points.
+    checked: 2026-12-28
+
+thm:factorial-iterates-on-finite-sets:
+  - decl: [Function.iterate_factorial_eq_of_card_le,
+      Function.isIdempotentElem_iterate_factorial_of_card_le, Function.range_iterate_of_card_le,
+      Function.invOn_iterate_factorial_pred]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1). The second and the third, for the exponent m ! ≥ m, are (2); idempotency is stated in the
+      monoid Function.End α. The last is (3): InvOn says that the two maps are inverse to each other on
+      periodicPts f. That f and its iterates map this set into itself is contained in Mathlib's
+      Function.bijOn_periodicPts.
+    checked: 2026-12-28
+
+thm:preperiodic-points-of-power-maps:
+  - decl: [Function.isPreperiodicPt_pow_iff_isOfFinOrder, IsOfFinOrder.isPreperiodicPt_pow]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the theorem, for a LeftCancelMonoid. The second is the implication from finite order to
+      preperiodicity, for every monoid and every exponent d.
+    checked: 2026-12-28
+
+prop:preperiods-of-power-maps:
+  - decl: IsUnit.isPeriodicPt_pow_iff
+    source: tauceti
+    match: related
+    note: >-
+      For an invertible element x of a monoid and an exponent q ≥ 1, x is a periodic point of y ↦ y ^ q of the
+      period k if and only if x ^ (q ^ k - 1) = 1. If x has the order n, this means that n divides q ^ k - 1. The
+      minimal period and the preperiod are not computed there.
+    checked: 2026-12-28
+
+def:periodic-orbit:
+  - decl: Function.periodicOrbit
+    match: definition
+    note: >-
+      periodicOrbit f x is the cyclic list (Cycle α) of the points x, f x, … with minimalPeriod f x entries, and it
+      is the empty list if x is not periodic. The statement has the set of these points.
+    checked: 2026-12-28
+
+prop:periodic-orbits:
+  - decl: [Function.periodicOrbit_length, Function.mem_periodicOrbit_iff, Function.nodup_periodicOrbit,
+      Function.minimalPeriod_apply_iterate, Function.periodicOrbit_apply_iterate_eq]
+    match: partial
+    note: >-
+      The first four are (1), without the last claim: the length is the minimal period, the elements are the points
+      f^[n] x, they are distinct, and they have the same minimal period. The last says that all points of a periodic
+      orbit have the same periodic orbit, which gives (2).
+    checked: 2026-12-28
+  - decl: [Function.iterate_finRotate, Function.exists_forall_mem_periodicPts_existsUnique_iterate_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the last claim of (1): if n is the minimal period of x, then f sends f^[i] x to f^[j] x, where j
+      is the successor of i in the cyclic order of 0, …, n - 1. The second is (3) for one choice of the
+      representatives: there are points x o, one on each periodic orbit o, such that every periodic point is
+      f^[j] (x o) for exactly one o. That j is unique below the minimal period is Mathlib's
+      Function.iterate_injOn_Iio_minimalPeriod.
+    checked: 2026-12-28
+  - decl: [Function.exists_periodicOrbit_representative_index, Function.exists_orbit_representatives]
+    source: tauceti
+    match: related
+    note: >-
+      Two variants of (3). The first chooses, for a map all of whose points are periodic, a representative of the
+      orbit of each point a and an exponent below the minimal period, which grows by 1 modulo the minimal period if a
+      is replaced by f a. The second gives finitely many representatives for a finite set of periodic points.
+    checked: 2026-12-28
+  - decl: [Function.not_monotone_of_mem_periodicPts, Function.exists_apply_lt_of_mem_periodicPts,
+      Function.exists_lt_apply_of_mem_periodicPts]
+    match: related
+    note: >-
+      Periodic orbits in ordered sets. In a partially ordered set the sequence of the iterates of a periodic point
+      that is not fixed is not increasing. In a linearly ordered set the orbit of such a point contains a point b
+      with f b < b and a point b with b < f b.
+    checked: 2026-12-28
+
+prop:cyclic-chains:
+  - decl: [Function.periodicChainEquiv, Function.coe_periodicChainEquiv,
+      Function.coe_periodicChainEquiv_symm_apply, Function.coe_periodicChainEquiv_eq_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the bijection in (1), and the next two are the formulas for it and for its inverse. The last is
+      (2). The index set is ZMod N with N ≠ 0.
+    checked: 2026-12-28
+
+thm:fixed-points-of-iterates-by-orbits:
+  - decl: [Function.periodicPairEquiv, Function.coe_periodicPairEquiv_apply]
+    source: tauceti
+    match: same
+    note: >-
+      The equivalence and the formula for it. The family x i is given with its minimal periods d i > 0 and the
+      condition that every periodic point lies on the orbit of exactly one x i, and k ≥ 1 is written k + 1.
+    checked: 2026-12-28
+
+cor:number-of-periodic-orbits:
+  - decl: Function.finsum_fixedPoints_iterate_eq_finsum_ite
+    source: tauceti
+    match: partial
+    note: >-
+      This is the first formula with labels: if the pairs (n, y) have labels that are constant along each orbit,
+      then the sum of the labels of the fixed points of f^[n] is the sum of d i • ε i (n / d i) over the orbits
+      with d i ∣ n. With all labels 1 in ℕ this is the first formula, in which the orbits of the same length d are
+      collected. The formula with the Möbius function is not there.
+    checked: 2026-12-28
+  - decl: [Function.finite_setOf_le_of_finite_ptsOfPeriod,
+      Function.tendsto_cofinite_atTop_of_finite_ptsOfPeriod]
+    source: tauceti
+    match: partial
+    note: >-
+      The claim that the numbers c_d are finite, under a stronger hypothesis. Let x i be distinct points with the
+      periods d i > 0. If f^[n] has only finitely many fixed points for all n with 0 < n ≤ C, then only finitely many
+      of the d i are at most C. This is the first declaration, and the second one is for all C at once. For one point
+      x i on each periodic orbit and its minimal period d i this says that there are only finitely many periodic
+      orbits of length at most C. The corollary needs the finiteness of Per_n(f) for one number n only.
+    checked: 2026-12-28
+  - decl: ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq_on
+    match: related
+    note: >-
+      Möbius inversion for functions on a set of numbers that contains the divisors of its elements. For the set of
+      the divisors of n and the functions d ↦ d·c_d and d ↦ |Per_d(f)| it derives the second formula from the first.
+    checked: 2026-12-28
+
+thm:product-formula-for-zeta-functions:
+  - decl: [TauCeti.NovikovSeries.hasSum_single_div_orbitLog, TauCeti.NovikovSeries.orbitZeta_eq_eulerProduct,
+      TauCeti.NovikovSeries.toPowerSeries, TauCeti.NovikovSeries.toPowerSeries_exp]
+    source: tauceti
+    match: related
+    note: >-
+      A product formula with signs and with exponents in a commutative monoid H with a homomorphism N to the real
+      numbers, in the ring of Novikov series. The first says that the terms with the coefficients s(n, y)/n and the
+      exponents c(n, y), for the fixed points y of the iterates f^[n], have the sum orbitLog. The second says that
+      the exponential orbitZeta of this sum is a product over the orbits if the signs form geometric sequences. For
+      H = ℕ with the inclusion N the Novikov series are the formal power series, by an isomorphism that carries the
+      exponential to that of power series (the last two). With the exponents c(n, y) = n and all signs 1 the formula
+      is then that of the theorem. This case is not stated there.
+    checked: 2026-12-28
+
+ex:preperiodic-points:
+  - decl: Bool.minimalPeriod_not
+    source: tauceti
+    match: partial
+    note: >-
+      The claim in (3) that both points of a set with two elements have the minimal period 2 for the map that
+      exchanges them.
+    checked: 2026-12-28
+
+# 96-newton-map
+
+lem:expansion-of-polynomials:
+  - decl: [Polynomial.exists_mul_sq_add_linear_part_eq_eval_add, Polynomial.sub_dvd_eval_sub,
+      Polynomial.binomExpansion, Polynomial.evalSubFactor]
+    match: same
+    note: >-
+      The first is the formula, with the terms in the opposite order and for commutative semirings. The second, at
+      the points a + h and a, is the last claim. The other two are definitions with values in a subtype: they give
+      an element t of the formula, which is called k there, and a factor of x - y in P(x) - P(y).
+    checked: 2026-12-28
+
+def:newton-map:
+  - decl: [Polynomial.newtonMap, Polynomial.newtonMap_apply_of_isUnit,
+      Polynomial.newtonMap_apply_of_not_isUnit]
+    match: definition
+    note: >-
+      The polynomial P has coefficients in R, and the map is defined on a commutative R-algebra S. This is the
+      statement for S and the image of P in S[X]. It is defined with Ring.inverse, which is 0 at elements that are
+      not units; the two theorems are the two cases of the definition here.
+    checked: 2026-12-28
+
+prop:fixed-points-of-newton-maps:
+  - decl: [Polynomial.isFixedPt_newtonMap_of_aeval_eq_zero, Polynomial.isFixedPt_newtonMap_of_isUnit_iff]
+    match: same
+    note: Items (1) and (2) in order, for points of a commutative algebra over the ring of the coefficients.
+    checked: 2026-12-28
+
+thm:newton-map-squares-errors:
+  - decl: [Polynomial.aeval_pow_two_pow_dvd_aeval_iterate_newtonMap,
+      Polynomial.isNilpotent_iterate_newtonMap_sub_of_isNilpotent,
+      Polynomial.isUnit_aeval_of_isUnit_aeval_of_isNilpotent_sub]
+    match: partial
+    note: >-
+      The case of (2) in which P(x) is nilpotent: the first says that P(x)^(2^n) divides P(N^n(x)), and the second
+      that N^n(x) - x is nilpotent, where the statement says that it is a multiple of P(x). The second does not
+      need that P'(x) is a unit. With the third, applied to P', it follows that P'(N^n(x)) is a unit. Item (1) is
+      not there.
+    checked: 2026-12-28
+  - decl: TauCeti.Polynomial.sub_sq_dvd_aeval_sub
+    source: tauceti
+    match: related
+    note: >-
+      The second claim of (1) for a variant of the map: if r is a root of P and g is a polynomial with
+      g(r) P'(r) = 1, then (y - r)² divides y - g(y) P(y) - r for every y.
+    checked: 2026-12-28
+
+thm:roots-from-nilpotent-values:
+  - decl: Polynomial.existsUnique_nilpotent_sub_and_aeval_eq_zero
+    match: same
+    note: >-
+      Stated for a polynomial over a commutative ring R and a point of a commutative R-algebra, which is the
+      statement for the image of the polynomial.
+    checked: 2026-12-28
+
+cor:lifting-of-simple-roots:
+  - decl: [Polynomial.existsUnique_isRoot_sub_mem, Ideal.henselianRing_iff_of_radical_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is Hensel's lemma with uniqueness, for all polynomials over a ring that is Henselian at an ideal. By
+      the second this property of an ideal depends only on its radical. An ideal of nilpotent elements has the same
+      radical as the ideal 0, at which every ring is Henselian. This gives (1). Item (2) is not stated.
+    checked: 2026-12-28
+
+cor:lifting-of-idempotents:
+  - decl: existsUnique_isIdempotentElem_eq_of_ker_isNilpotent
+    match: general
+    note: >-
+      For a homomorphism f from a commutative ring to a ring, not necessarily commutative, whose kernel consists of
+      nilpotent elements: every idempotent in the image of f is the image of exactly one idempotent. For the
+      quotient map this is the corollary.
+    checked: 2026-12-28
+
+cor:separable-and-nilpotent-parts:
+  - decl: Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow
+    match: related
+    note: >-
+      An endomorphism f of a vector space whose minimal polynomial divides a power of a separable polynomial P is
+      the sum of a nilpotent and a semisimple endomorphism in the algebra generated by f. The proof uses
+      Newton's map as here. The statement speaks of semisimple endomorphisms and not of roots of P, and it has no
+      uniqueness.
+    checked: 2026-12-28
+
+thm:newton-iteration-in-complete-rings:
+  - decl: TauCeti.pow_dvd_sub_of_eval_eq_zero_of_dvd_pow
+    source: tauceti
+    match: related
+    note: >-
+      The estimate of the distance to the root: if π is not a zero divisor, f'(t) divides π^k, π^e divides f(t),
+      and u is a root with u ≡ t modulo π^(k+1), then u ≡ t modulo π^(e-k). For k = 0 this is the last step of
+      the proof, for a principal ideal. Newton's iteration does not occur in it.
+    checked: 2026-12-28
+  - decl: [TauCeti.Polynomial.sub_pow_two_pow_dvd_iterate_aeval_sub,
+      TauCeti.Polynomial.iterate_aeval_sub_mem_ideal_pow_two_pow]
+    source: tauceti
+    match: related
+    note: >-
+      The same estimate for a variant of the iteration, z ↦ z - g(z) P(z) with a fixed polynomial g such that
+      g(x) P'(x) = 1 at the root x: if y - x belongs to an ideal I, then the n-th iterate of y differs from x by
+      an element of I^(2^n). The root is given, and the ring need not be complete.
+    checked: 2026-12-28
+
+thm:newton-convergence-near-a-simple-root:
+  - decl: [TauCeti.newtonMap, TauCeti.newtonSeq_mem_and_norm_sub_le_of_affineCovariant,
+      TauCeti.newtonSeq_affineCovariant]
+    source: tauceti
+    match: related
+    note: >-
+      The local convergence for maps f between real normed spaces. The first declaration is the Newton map, with the
+      inverse of the Fréchet derivative; it fixes the points at which the derivative is not invertible. Let the
+      derivative be invertible at all points of a set D and satisfy there an affine-covariant Lipschitz condition
+      with the constant ω. Let x₀ ∈ D have a distance ρ < 2/ω from a zero x⋆ of f, and let D contain the open ball
+      around x⋆ with the radius ρ. Then the iterates of x₀ converge to x⋆, each step satisfies
+      ‖N(x) - x⋆‖ ≤ (ω/2) ‖x - x⋆‖², and (ω/2) ‖Nⁿ(x₀) - x⋆‖ ≤ ((ω/2) ρ)^(2^n), as in the proof here. The statement
+      here is for polynomials in one variable over a field with any absolute value.
+    checked: 2026-12-28
+
+thm:monotone-iteration:
+  - decl: [Set.MapsTo.monotone_iterate_of_le_map, Set.MapsTo.tendsto_iterate_of_le_map,
+      Set.MapsTo.tendsto_iterate_of_le_map_of_mem_Ioc]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the sequence of the iterates is increasing. The second and the third say that it
+      converges to b if b is the only fixed point in [a, b], or if b is the only fixed point in (a, b] and x is
+      not a. Applied to [x, b], the second one is the last claim of the theorem. That the limit is a
+      fixed point if there are several is a step of the proof there. The order is a conditionally complete linear
+      order with the order topology.
+    checked: 2026-12-28
+
+# 97-homogeneous-lifts-of-rational-maps
+
+def:resultant-of-binary-forms:
+  - decl: [Polynomial.resultant, Polynomial.sylvester, Polynomial.sylvesterMap, Polynomial.toMatrix_sylvesterMap']
+    match: definition
+    note: >-
+      The resultant of two polynomials f and g in one variable with formal degrees m and n, which are the actual
+      degrees by default, is the determinant of the Sylvester matrix. By the last declaration this is the matrix of
+      the map (p, q) ↦ f q + g p for polynomials p and q of degrees less than m and n, if f and g have degrees of at
+      most m and n. For f = F(X, 1) and g = G(X, 1) this is the map of the definition here. The bases are the same in
+      the opposite order, so that the determinants agree.
+    checked: 2026-12-28
+  - decl: [MvPolynomial.binaryResultant, MvPolynomial.binaryResultant_def]
+    source: tauceti
+    match: definition
+    note: >-
+      The resultant of two polynomials F and G in two variables with formal degrees m and n is defined as Mathlib's
+      Polynomial.resultant of F(X, 1) and G(X, 1) with these formal degrees. For forms of degrees m and n this is
+      the definition here.
+    checked: 2026-12-28
+
+prop:rules-for-resultants:
+  - decl: [Polynomial.resultant_map_map, Polynomial.resultant_C_mul_left, Polynomial.resultant_C_mul_right,
+      Polynomial.resultant_comm, Polynomial.resultant_one_right, Polynomial.resultant_zero_left_deg]
+    match: partial
+    note: >-
+      Items (1) to (4) for the polynomials F(X, 1) and G(X, 1) in one variable with formal degrees. The first is (1),
+      the next two are (2), and the fourth is (3). The fifth is the first claim of (4), since the form Yⁿ becomes the
+      constant 1, and the last is the third claim of (4).
+    checked: 2026-12-28
+  - decl: [MvPolynomial.binaryResultant_map, MvPolynomial.binaryResultant_smul_left,
+      MvPolynomial.binaryResultant_smul_right, MvPolynomial.binaryResultant_comm,
+      MvPolynomial.binaryResultant_X_pow_X_pow, MvPolynomial.binaryResultant_zero_left_deg,
+      MvPolynomial.binaryResultant_C_mul_X_add_C_mul_X]
+    source: tauceti
+    match: partial
+    note: >-
+      The rules for polynomials in two variables, all but the first claim of (4). The first is (1), the next two are
+      (2), the fourth is (3), the fifth and the sixth are the two special cases in (4), and the last is (5).
+    checked: 2026-12-28
+
+prop:multiplicativity-of-the-resultant:
+  - decl: [MvPolynomial.binaryResultant_mul_left, MvPolynomial.binaryResultant_mul_right,
+      Polynomial.resultant_mul_left_of_natDegree_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the two formulas, in this order. The two factors are homogeneous of the given degrees, and the
+      third polynomial need not be homogeneous. The last is the first formula for polynomials in one variable whose
+      degrees are at most the given formal degrees, from which the other two are derived.
+    checked: 2026-12-28
+  - decl: [Polynomial.resultant_mul_left, Polynomial.resultant_mul_right]
+    match: partial
+    note: >-
+      The two formulas for polynomials in one variable, where the formal degrees of the two factors are their actual
+      degrees. For the forms this is the case in which X^m₁ and X^m₂ have coefficients different from 0 in F₁ and F₂.
+      The formal degree of the third polynomial may be greater than its degree.
+    checked: 2026-12-28
+
+cor:resultants-of-products-of-linear-forms:
+  - decl: Polynomial.resultant_eq_prod_roots_sub
+    match: partial
+    note: >-
+      The case of two monic polynomials in one variable over a field that split: the resultant is the product of the
+      differences a - b, where a runs through the roots of the first one and b through those of the second one, with
+      multiplicities. For the forms this is the case of the linear factors X - aY and X - bY.
+    checked: 2026-12-28
+
+thm:multiples-of-the-resultant:
+  - decl: [Polynomial.sylvesterMap_comp_adjSylvester, Polynomial.exists_mul_add_mul_eq_C_resultant]
+    match: same
+    note: >-
+      The first is the theorem for polynomials in one variable. For f and g of degrees at most m and n, and for every
+      polynomial P of degree less than m + n, the pair (p, q) that adjSylvester assigns to P satisfies
+      f q + g p = Res(f, g) P, with deg p < m and deg q < n. The forms of degree k correspond to the polynomials of
+      degree at most k by F ↦ F(X, 1), also for k = -1, so that this is the theorem. The proof is the same. The
+      second is the case P = 1.
+    checked: 2026-12-28
+  - decl: MvPolynomial.IsHomogeneous.exists_mul_add_mul_eq_C_binaryResultant_mul
+    source: tauceti
+    match: same
+    note: >-
+      The theorem for forms, with m ≠ 0 or n ≠ 0; for m = n = 0 the only form H of the statement is 0. If n = 0, then
+      A is a constant there, where the statement has A = 0. A comparison of the degrees gives AF = 0, so that A can be
+      replaced by 0. The same holds for B if m = 0.
+    checked: 2026-12-28
+
+lem:linear-factors-of-binary-forms:
+  - decl: Polynomial.homogenize_eq_C_mul_X_pow_mul_prod
+    source: tauceti
+    match: partial
+    note: >-
+      If a polynomial p over an integral domain has as many roots as its degree, then its homogenisation of degree
+      n ≥ deg p is the product of the leading coefficient, of the power of Y with the exponent n - deg p, and of the
+      linear forms X - aY for the roots a. Every form of degree n is the homogenisation of the polynomial that arises
+      for Y = 1 (Mathlib's Polynomial.homogenize_eq_of_isHomogeneous), and over an algebraically closed field this
+      gives (2). Item (1) is not there.
+    checked: 2026-12-28
+
+thm:resultants-and-common-zeros:
+  - decl: [MvPolynomial.IsHomogeneous.eq_zero_of_eval_eq_zero_of_binaryResultant_ne_zero,
+      MvPolynomial.IsHomogeneous.exists_mul_add_mul_eq_C_binaryResultant_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the implication from (a) to (c), for points with coordinates in a commutative ring without
+      zero divisors. The second gives the implication from (a) to (b). The converse implications are not
+      there.
+    checked: 2026-12-28
+  - decl: Polynomial.resultant_eq_zero_iff
+    match: related
+    note: >-
+      For two polynomials in one variable over a field, with their actual degrees: the resultant is 0 if and only if
+      the polynomials are not coprime and not both 0. For forms F and G in which Xᵐ and Xⁿ have coefficients different
+      from 0 this is the equivalence of (a) and (c), with coprime polynomials F(X, 1) and G(X, 1) in the place of
+      forms without a common zero.
+    checked: 2026-12-28
+
+def:homogeneous-lift:
+  - decl: [TauCeti.HomogeneousLift, TauCeti.HomogeneousLift.eval, TauCeti.HomogeneousLift.map]
+    source: tauceti
+    match: definition
+    note: >-
+      A structure with the pair of forms, their homogeneity, the condition that they are not both 0, and the
+      condition on the resultant. eval is the map on K², map is the lift F^σ, and uF is the action of the
+      group Kˣ.
+    checked: 2026-12-28
+
+prop:properties-of-homogeneous-lifts:
+  - decl: [TauCeti.HomogeneousLift.eval_smul, TauCeti.HomogeneousLift.exists_sum_mul_forms_eq_X_pow,
+      TauCeti.HomogeneousLift.eval_eq_zero_iff, TauCeti.HomogeneousLift.smul_eval,
+      MvPolynomial.binaryResultant_smul_smul, TauCeti.HomogeneousLift.eval_map, MvPolynomial.binaryResultant_map]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1), (2), and (3). In the second the exponent is d - 1 + d, and the case d = 0 is
+      included. The next two are (4), and the last two are (5). That uF and F^σ are homogeneous lifts is
+      contained in the definitions of the action of Kˣ and of map.
+    checked: 2026-12-28
+
+prop:lifts-of-matrices-and-polynomials:
+  - decl: [TauCeti.HomogeneousLift.ofGL, TauCeti.HomogeneousLift.eval_ofGL,
+      TauCeti.HomogeneousLift.binaryResultant_forms_ofGL, TauCeti.HomogeneousLift.ofPolynomial,
+      TauCeti.HomogeneousLift.eval_ofPolynomial, TauCeti.HomogeneousLift.eval_ofPolynomial_one_zero,
+      Polynomial.binaryResultant_toTupleMvPolynomial]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1), and the other four are (2), where the polynomial 0 is allowed and has the lift (0, 1).
+    checked: 2026-12-28
+
+def:rational-map-of-the-projective-line:
+  - decl: [TauCeti.projectiveFormsMap, TauCeti.projectiveFormsMap_mk]
+    source: tauceti
+    match: related
+    note: >-
+      The map of projective spaces over a field K that is given by a family of forms of the same degree without a
+      common zero different from 0 over K. For the two forms of a homogeneous lift this is the map of the projective
+      line that the rational map induces. The condition there does not speak of zeros over extensions of K, and the
+      class of the lifts of a rational map is not defined.
+    checked: 2026-12-28
+
+thm:lifts-and-rational-functions:
+  - decl: [Polynomial.resultant_eq_zero_iff, Polynomial.resultant_add_left_deg, Polynomial.resultant_add_right_deg,
+      Polynomial.resultant_eq_zero_of_lt_lt]
+    match: related
+    note: >-
+      The criterion behind the theorem, for the resultant of p and q with the formal degrees d and d. If p has the
+      degree d, then by the third declaration this resultant is a non-zero multiple of the resultant with the actual
+      degrees, which by the first one is different from 0 if and only if p and q are coprime. The second one is for q
+      of the degree d. If both degrees are smaller than d, then the resultant is 0 by the last one. The bijection with
+      the homogeneous lifts is not stated.
+    checked: 2026-12-28
+
+thm:growth-of-homogeneous-lifts:
+  - decl: [AbsoluteValue.eval_mvPolynomial_le, IsNonarchimedean.eval_mvPolynomial_le]
+    match: partial
+    note: >-
+      The upper estimate, for one form in finitely many variables. The constant is the sum of the absolute values of
+      the coefficients, and their maximum for a non-Archimedean absolute value.
+    checked: 2026-12-28
+  - decl: IsNonarchimedean.binaryResultant_mul_iSup_pow_le
+    source: tauceti
+    match: partial
+    note: >-
+      The lower estimate with c = |Res(F)|, for a non-Archimedean absolute value and coefficients of absolute value at
+      most 1. A lower estimate for Archimedean absolute values is not there.
+    checked: 2026-12-28
+  - decl: [Height.mulHeight_eval_le', Height.mulHeight_eval_ge']
+    match: related
+    note: >-
+      The two inequalities for heights instead of a single absolute value, for a family of forms p of degree N. The
+      lower one assumes that there are forms q with values as in
+      Proposition~\ref{prop:properties-of-homogeneous-lifts}(2).
+    checked: 2026-12-28
+
+prop:norms-for-a-unit-resultant:
+  - decl: [IsNonarchimedean.iSup_iterate_eval_eq_pow_of_binaryResultant,
+      IsNonarchimedean.iSup_eval_eq_pow_of_binaryResultant]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the statement, and the second is the case n = 1. Both hold also for commutative rings in the place
+      of the field K. The norm is written as the supremum of the absolute values of the two coordinates.
     checked: 2026-12-28

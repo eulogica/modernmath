@@ -27,6 +27,14 @@
    "start": 405,
    "kind": "theorem"
   },
+  "AbsoluteValue.eval_mvPolynomial_le": {
+   "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+   "module": "Mathlib.NumberTheory.Height.MvPolynomial",
+   "line": 190,
+   "end": 200,
+   "start": 189,
+   "kind": "lemma"
+  },
   "AbsoluteValue.isEquiv_iff_exists_rpow_eq": {
    "file": "Mathlib/Analysis/AbsoluteValue/Equivalence.lean",
    "module": "Mathlib.Analysis.AbsoluteValue.Equivalence",
@@ -4749,6 +4757,14 @@
    "line": 265,
    "end": 271,
    "start": 264,
+   "kind": "theorem"
+  },
+  "ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq_on": {
+   "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
+   "module": "Mathlib.NumberTheory.ArithmeticFunction.Moebius",
+   "line": 344,
+   "end": 353,
+   "start": 342,
    "kind": "theorem"
   },
   "ArithmeticFunction.sum_moebius_mul_log_eq": {
@@ -43501,6 +43517,14 @@
    "start": 68,
    "kind": "theorem"
   },
+  "Function.HasCompactFixedSupport_iff": {
+   "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+   "module": "Mathlib.Dynamics.FixedPoints.Support",
+   "line": 49,
+   "end": 53,
+   "start": 47,
+   "kind": "theorem"
+  },
   "Function.HasCompactFixedSupport_iff'": {
    "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
    "module": "Mathlib.Dynamics.FixedPoints.Support",
@@ -43669,12 +43693,36 @@
    "start": 157,
    "kind": "theorem"
   },
+  "Function.IsPeriodicPt.iterate": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 132,
+   "end": 134,
+   "start": 132,
+   "kind": "theorem"
+  },
   "Function.IsPeriodicPt.iterate_mod_apply": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Defs",
    "line": 150,
    "end": 151,
    "start": 150,
+   "kind": "theorem"
+  },
+  "Function.IsPeriodicPt.left_of_comp": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 145,
+   "end": 148,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "Function.IsPeriodicPt.mod": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 153,
+   "end": 155,
+   "start": 153,
    "kind": "theorem"
   },
   "Function.IsPeriodicPt.mul_const": {
@@ -43861,6 +43909,14 @@
    "start": 670,
    "kind": "theorem"
   },
+  "Function.bUnion_ptsOfPeriod": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 229,
+   "end": 230,
+   "start": 229,
+   "kind": "theorem"
+  },
   "Function.bijOn_fixedPoints_comp": {
    "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
    "module": "Mathlib.Dynamics.FixedPoints.Basic",
@@ -43913,6 +43969,22 @@
     ]
    ]
   },
+  "Function.exists_apply_lt_of_mem_periodicPts": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+   "line": 94,
+   "end": 102,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "Function.exists_lt_apply_of_mem_periodicPts": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+   "line": 104,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
+  },
   "Function.fixedPoints": {
    "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
    "module": "Mathlib.Dynamics.FixedPoints.Defs",
@@ -43951,6 +44023,14 @@
    "line": 56,
    "end": 57,
    "start": 56,
+   "kind": "theorem"
+  },
+  "Function.iUnion_pnat_ptsOfPeriod": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 232,
+   "end": 233,
+   "start": 232,
    "kind": "theorem"
   },
   "Function.injective_comp_right_iff_surjective": {
@@ -43999,6 +44079,14 @@
    "line": 359,
    "end": 360,
    "start": 359,
+   "kind": "theorem"
+  },
+  "Function.isPeriodicPt_of_mem_periodicPts_of_isPeriodicPt_iterate": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 217,
+   "end": 225,
+   "start": 217,
    "kind": "theorem"
   },
   "Function.iterate_injOn_Iio_minimalPeriod": {
@@ -44329,6 +44417,14 @@
    "start": 859,
    "kind": "lemma"
   },
+  "Function.mem_periodicOrbit_iff": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 429,
+   "end": 435,
+   "start": 428,
+   "kind": "theorem"
+  },
   "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card": {
    "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
@@ -44353,6 +44449,14 @@
    "start": 294,
    "kind": "theorem"
   },
+  "Function.minimalPeriod_eq_minimalPeriod_iff": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 364,
+   "end": 366,
+   "start": 364,
+   "kind": "theorem"
+  },
   "Function.minimalPeriod_eq_one_iff_isFixedPt": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Defs",
@@ -44369,6 +44473,22 @@
    "start": 39,
    "kind": "theorem"
   },
+  "Function.minimalPeriod_eq_prime_pow": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+   "line": 63,
+   "end": 66,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Function.minimalPeriod_eq_sInf_n_pos_IsPeriodicPt": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+   "line": 46,
+   "end": 56,
+   "start": 46,
+   "kind": "theorem"
+  },
   "Function.minimalPeriod_iterate_eq_div_gcd": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Defs",
@@ -44377,12 +44497,28 @@
    "start": 388,
    "kind": "theorem"
   },
+  "Function.minimalPeriod_iterate_eq_div_gcd'": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 392,
+   "end": 395,
+   "start": 392,
+   "kind": "theorem"
+  },
   "Function.minimalPeriod_le_card": {
    "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
    "line": 113,
    "end": 115,
    "start": 113,
+   "kind": "theorem"
+  },
+  "Function.minimalPeriod_piMap": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+   "line": 173,
+   "end": 176,
+   "start": 171,
    "kind": "theorem"
   },
   "Function.minimalPeriod_piMap_fintype": {
@@ -44407,6 +44543,54 @@
    "line": 155,
    "end": 157,
    "start": 155,
+   "kind": "theorem"
+  },
+  "Function.minimalPeriod_single_dvd_minimalPeriod_piMap": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+   "line": 182,
+   "end": 187,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "Function.nodup_periodicOrbit": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 448,
+   "end": 452,
+   "start": 448,
+   "kind": "theorem"
+  },
+  "Function.not_monotone_of_mem_periodicPts": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
+   "line": 86,
+   "end": 92,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "Function.periodicOrbit": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 401,
+   "end": 402,
+   "start": 397,
+   "kind": "def"
+  },
+  "Function.periodicOrbit_apply_iterate_eq": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 454,
+   "end": 458,
+   "start": 454,
+   "kind": "theorem"
+  },
+  "Function.periodicOrbit_length": {
+   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+   "module": "Mathlib.Dynamics.PeriodicPts.Defs",
+   "line": 415,
+   "end": 416,
+   "start": 414,
    "kind": "theorem"
   },
   "Function.periodicPts": {
@@ -47053,6 +47237,22 @@
    "end": 286,
    "start": 276,
    "kind": "class"
+  },
+  "Height.mulHeight_eval_ge'": {
+   "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+   "module": "Mathlib.NumberTheory.Height.MvPolynomial",
+   "line": 472,
+   "end": 480,
+   "start": 461,
+   "kind": "theorem"
+  },
+  "Height.mulHeight_eval_le'": {
+   "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+   "module": "Mathlib.NumberTheory.Height.MvPolynomial",
+   "line": 358,
+   "end": 360,
+   "start": 350,
+   "kind": "theorem"
   },
   "HenselianLocalRing": {
    "file": "Mathlib/RingTheory/Henselian.lean",
@@ -58608,6 +58808,14 @@
    "end": 250,
    "start": 247,
    "kind": "instance"
+  },
+  "IsNonarchimedean.eval_mvPolynomial_le": {
+   "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+   "module": "Mathlib.NumberTheory.Height.MvPolynomial",
+   "line": 203,
+   "end": 219,
+   "start": 202,
+   "kind": "lemma"
   },
   "IsNormableSpace": {
    "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
@@ -101165,12 +101373,28 @@
     "09HV"
    ]
   },
+  "Polynomial.aeval_pow_two_pow_dvd_aeval_iterate_newtonMap": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 80,
+   "end": 98,
+   "start": 78,
+   "kind": "theorem"
+  },
   "Polynomial.algEquivOfTranscendental": {
    "file": "Mathlib/RingTheory/Adjoin/Polynomial/Transcendental.lean",
    "module": "Mathlib.RingTheory.Adjoin.Polynomial.Transcendental",
    "line": 46,
    "end": 54,
    "start": 44,
+   "kind": "def"
+  },
+  "Polynomial.binomExpansion": {
+   "file": "Mathlib/Algebra/Polynomial/Identities.lean",
+   "module": "Mathlib.Algebra.Polynomial.Identities",
+   "line": 84,
+   "end": 92,
+   "start": 80,
    "kind": "def"
   },
   "Polynomial.card_roots'": {
@@ -101205,6 +101429,22 @@
    "start": 837,
    "kind": "theorem"
   },
+  "Polynomial.evalSubFactor": {
+   "file": "Mathlib/Algebra/Polynomial/Identities.lean",
+   "module": "Mathlib.Algebra.Polynomial.Identities",
+   "line": 107,
+   "end": 113,
+   "start": 104,
+   "kind": "def"
+  },
+  "Polynomial.existsUnique_nilpotent_sub_and_aeval_eq_zero": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 105,
+   "end": 125,
+   "start": 100,
+   "kind": "theorem"
+  },
   "Polynomial.exists_monic_aeval_eq_zero_forall_mem_of_mem_map": {
    "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Ideal.lean",
    "module": "Mathlib.RingTheory.IntegralClosure.Algebra.Ideal",
@@ -101215,6 +101455,22 @@
    "stacks": [
     "00H5"
    ]
+  },
+  "Polynomial.exists_mul_add_mul_eq_C_resultant": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 878,
+   "end": 887,
+   "start": 877,
+   "kind": "lemma"
+  },
+  "Polynomial.exists_mul_sq_add_linear_part_eq_eval_add": {
+   "file": "Mathlib/Algebra/Polynomial/Taylor.lean",
+   "module": "Mathlib.Algebra.Polynomial.Taylor",
+   "line": 175,
+   "end": 183,
+   "start": 175,
+   "kind": "theorem"
   },
   "Polynomial.exists_separable_of_irreducible": {
    "file": "Mathlib/FieldTheory/Separable.lean",
@@ -101264,6 +101520,30 @@
    "start": 61,
    "kind": "theorem"
   },
+  "Polynomial.isFixedPt_newtonMap_of_aeval_eq_zero": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 70,
+   "end": 72,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "Polynomial.isFixedPt_newtonMap_of_isUnit_iff": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 74,
+   "end": 76,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Polynomial.isNilpotent_iterate_newtonMap_sub_of_isNilpotent": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 60,
+   "end": 68,
+   "start": 60,
+   "kind": "theorem"
+  },
   "Polynomial.isNoetherianRing": {
    "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
    "module": "Mathlib.RingTheory.Polynomial.Basic",
@@ -101279,12 +101559,44 @@
     ]
    ]
   },
+  "Polynomial.isUnit_aeval_of_isUnit_aeval_of_isNilpotent_sub": {
+   "file": "Mathlib/RingTheory/Polynomial/Nilpotent.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Nilpotent",
+   "line": 209,
+   "end": 214,
+   "start": 209,
+   "kind": "lemma"
+  },
   "Polynomial.natSepDegree_eq_of_splits": {
    "file": "Mathlib/FieldTheory/SeparableDegree.lean",
    "module": "Mathlib.FieldTheory.SeparableDegree",
    "line": 372,
    "end": 377,
    "start": 370,
+   "kind": "theorem"
+  },
+  "Polynomial.newtonMap": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 43,
+   "end": 44,
+   "start": 41,
+   "kind": "def"
+  },
+  "Polynomial.newtonMap_apply_of_isUnit": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 52,
+   "end": 54,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "Polynomial.newtonMap_apply_of_not_isUnit": {
+   "file": "Mathlib/Dynamics/Newton.lean",
+   "module": "Mathlib.Dynamics.Newton",
+   "line": 56,
+   "end": 58,
+   "start": 56,
    "kind": "theorem"
   },
   "Polynomial.nodup_aroots_iff_of_splits": {
@@ -101304,6 +101616,118 @@
    "line": 322,
    "end": 327,
    "start": 322,
+   "kind": "theorem"
+  },
+  "Polynomial.resultant": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 131,
+   "end": 132,
+   "start": 127,
+   "kind": "def"
+  },
+  "Polynomial.resultant_C_mul_left": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 286,
+   "end": 289,
+   "start": 285,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_C_mul_right": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 257,
+   "end": 283,
+   "start": 256,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_add_left_deg": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 333,
+   "end": 337,
+   "start": 333,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_add_right_deg": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 339,
+   "end": 345,
+   "start": 339,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_comm": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 149,
+   "end": 161,
+   "start": 148,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_eq_prod_roots_sub": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 401,
+   "end": 469,
+   "start": 399,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_eq_zero_iff": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 913,
+   "end": 924,
+   "start": 913,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_eq_zero_of_lt_lt": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 347,
+   "end": 352,
+   "start": 347,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_map_map": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 137,
+   "end": 139,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_mul_left": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 577,
+   "end": 582,
+   "start": 576,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_mul_right": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 551,
+   "end": 574,
+   "start": 550,
+   "kind": "lemma"
+  },
+  "Polynomial.resultant_one_right": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 367,
+   "end": 368,
+   "start": 367,
+   "kind": "theorem"
+  },
+  "Polynomial.resultant_zero_left_deg": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 141,
+   "end": 142,
+   "start": 141,
    "kind": "theorem"
   },
   "Polynomial.rootMultiplicity_expand_pow": {
@@ -101338,6 +101762,14 @@
    "start": 311,
    "kind": "theorem"
   },
+  "Polynomial.sub_dvd_eval_sub": {
+   "file": "Mathlib/Algebra/Polynomial/Div.lean",
+   "module": "Mathlib.Algebra.Polynomial.Div",
+   "line": 644,
+   "end": 648,
+   "start": 644,
+   "kind": "theorem"
+  },
   "Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime": {
    "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
    "module": "Mathlib.RingTheory.Polynomial.Basic",
@@ -101345,6 +101777,38 @@
    "end": 890,
    "start": 869,
    "kind": "theorem"
+  },
+  "Polynomial.sylvester": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 51,
+   "end": 54,
+   "start": 43,
+   "kind": "def"
+  },
+  "Polynomial.sylvesterMap": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 804,
+   "end": 817,
+   "start": 804,
+   "kind": "def"
+  },
+  "Polynomial.sylvesterMap_comp_adjSylvester": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 853,
+   "end": 860,
+   "start": 853,
+   "kind": "lemma"
+  },
+  "Polynomial.toMatrix_sylvesterMap'": {
+   "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+   "line": 837,
+   "end": 843,
+   "start": 837,
+   "kind": "lemma"
   },
   "Polynomial.unique_separable_of_irreducible": {
    "file": "Mathlib/FieldTheory/Separable.lean",
@@ -143728,6 +144192,17 @@
    "end": 102,
    "start": 89,
    "kind": "theorem"
+  },
+  "existsUnique_isIdempotentElem_eq_of_ker_isNilpotent": {
+   "file": "Mathlib/RingTheory/Idempotents.lean",
+   "module": "Mathlib.RingTheory.Idempotents",
+   "line": 375,
+   "end": 381,
+   "start": 374,
+   "kind": "theorem",
+   "stacks": [
+    "00J9"
+   ]
   },
   "exists_Ioo_extr_on_Icc": {
    "file": "Mathlib/Topology/Order/Rolle.lean",

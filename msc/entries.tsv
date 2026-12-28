@@ -591,6 +591,9 @@ stem	primary	secondary	note
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/41-flows-and-semiflows	37C10	37B02 54H15 37C15	flows of topological monoids (37B02); continuous actions (54H15); conjugacies and parallelisable flows (37C15)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+37-dynamical-systems/95-preperiodic-points	37C25	37C30 20M20	zeta functions and numbers of periodic orbits (37C30); idempotent powers in the semigroup of all maps of a finite set, compare the index and the period of an element of a semigroup (20M20)
+37-dynamical-systems/96-newton-map	37C25	13B25 65H04 13J15	values and roots of polynomials over commutative rings (13B25); Newton's method for roots of polynomials (65H04); lifting of roots along nilpotent ideals (13J15)
+37-dynamical-systems/97-homogeneous-lifts-of-rational-maps	37P05	13P15 11S82 37F10	resultants of binary forms (13P15); valuation rings, growth for absolute values, and good reduction (11S82); iteration of rational maps (37F10)
 37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
 37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)
 37-dynamical-systems/61-translation-numbers	37E45	37E10 37C25	maps of the circle (37E10); points that an iterate moves by an integer, which are the lifts of periodic points (37C25)

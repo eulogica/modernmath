@@ -1498,6 +1498,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AbsoluteValue.eval_mvPolynomial_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+  "kind": "lemma",
+  "line": 190,
+  "labels": [
+   "thm:growth-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AbsoluteValue.isEquiv_iff_exists_rpow_eq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/AbsoluteValue/Equivalence.lean",
@@ -9117,6 +9130,19 @@
   "line": 265,
   "labels": [
    "ex:moebius-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq_on",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "cor:number-of-periodic-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -71297,6 +71323,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.HasCompactFixedSupport_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:fixed-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.HasCompactFixedSupport_iff'",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/FixedPoints/Support.lean",
@@ -71570,11 +71609,50 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.IsPeriodicPt.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.IsPeriodicPt.iterate_mod_apply",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
   "kind": "theorem",
   "line": 150,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.left_of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.IsPeriodicPt.mod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 153,
   "labels": [
    "prop:periodic-points"
   ],
@@ -71882,6 +71960,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.bUnion_ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "def:periodic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.bijOn_fixedPoints_comp",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
@@ -71947,6 +72038,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.exists_apply_lt_of_mem_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.exists_lt_apply_of_mem_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.fixedPoints",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/FixedPoints/Defs.lean",
@@ -72006,6 +72123,19 @@
   "line": 56,
   "labels": [
    "prop:fixed-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.iUnion_pnat_ptsOfPeriod",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "def:periodic-point"
   ],
   "sha256": null,
   "group": 2,
@@ -72084,6 +72214,19 @@
   "line": 359,
   "labels": [
    "thm:minimal-period"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.isPeriodicPt_of_mem_periodicPts_of_isPeriodicPt_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:periodic-points"
   ],
   "sha256": null,
   "group": 2,
@@ -72624,6 +72767,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.mem_periodicOrbit_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
@@ -72655,6 +72811,20 @@
   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
   "kind": "theorem",
   "line": 294,
+  "labels": [
+   "prop:periodic-orbits",
+   "thm:minimal-period"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_eq_minimalPeriod_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 364,
   "labels": [
    "thm:minimal-period"
   ],
@@ -72689,11 +72859,50 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.minimalPeriod_eq_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_eq_sInf_n_pos_IsPeriodicPt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:minimal-period"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.minimalPeriod_iterate_eq_div_gcd",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
   "kind": "theorem",
   "line": 388,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_iterate_eq_div_gcd'",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 392,
   "labels": [
    "prop:minimal-period-operations"
   ],
@@ -72709,6 +72918,19 @@
   "line": 113,
   "labels": [
    "prop:periodic-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_piMap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:minimal-period-operations"
   ],
   "sha256": null,
   "group": 2,
@@ -72748,6 +72970,84 @@
   "line": 155,
   "labels": [
    "prop:minimal-period-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.minimalPeriod_single_dvd_minimalPeriod_piMap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:minimal-period-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.nodup_periodicOrbit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.not_monotone_of_mem_periodicPts",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.periodicOrbit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "def",
+  "line": 401,
+  "labels": [
+   "def:periodic-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.periodicOrbit_apply_iterate_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.periodicOrbit_length",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "prop:periodic-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -77048,6 +77348,32 @@
   "line": 285,
   "labels": [
    "thm:geometric-series-normed-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Height.mulHeight_eval_ge'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "thm:growth-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Height.mulHeight_eval_le'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "thm:growth-of-homogeneous-lifts"
   ],
   "sha256": null,
   "group": 2,
@@ -95599,6 +95925,19 @@
   "labels": [
    "prop:classes-of-free-modules",
    "prop:non-ore"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNonarchimedean.eval_mvPolynomial_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Height/MvPolynomial.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "thm:growth-of-homogeneous-lifts"
   ],
   "sha256": null,
   "group": 2,
@@ -142129,6 +142468,7 @@
   "kind": "theorem",
   "line": 48,
   "labels": [
+   "cor:separable-and-nilpotent-parts",
    "prop:decomposition-triangularisable"
   ],
   "sha256": null,
@@ -164218,6 +164558,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.aeval_pow_two_pow_dvd_aeval_iterate_newtonMap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:newton-map-squares-errors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.algEquivOfTranscendental",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Adjoin/Polynomial/Transcendental.lean",
@@ -164225,6 +164578,19 @@
   "line": 46,
   "labels": [
    "thm:simple-algebraic-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.binomExpansion",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Identities.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "lem:expansion-of-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -164283,6 +164649,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.evalSubFactor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Identities.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "lem:expansion-of-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.existsUnique_nilpotent_sub_and_aeval_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:roots-from-nilpotent-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.exists_monic_aeval_eq_zero_forall_mem_of_mem_map",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Ideal.lean",
@@ -164290,6 +164682,32 @@
   "line": 92,
   "labels": [
    "prop:integral-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.exists_mul_add_mul_eq_C_resultant",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 878,
+  "labels": [
+   "thm:multiples-of-the-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.exists_mul_sq_add_linear_part_eq_eval_add",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Taylor.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "lem:expansion-of-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -164374,6 +164792,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.isFixedPt_newtonMap_of_aeval_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:fixed-points-of-newton-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.isFixedPt_newtonMap_of_isUnit_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:fixed-points-of-newton-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.isNilpotent_iterate_newtonMap_sub_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:newton-map-squares-errors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.isNoetherianRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
@@ -164387,6 +164844,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.isUnit_aeval_of_isUnit_aeval_of_isNilpotent_sub",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Nilpotent.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "thm:newton-map-squares-errors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.natSepDegree_eq_of_splits",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
@@ -164394,6 +164864,45 @@
   "line": 372,
   "labels": [
    "thm:separable-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.newtonMap",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:newton-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.newtonMap_apply_of_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "def:newton-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.newtonMap_apply_of_not_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Newton.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "def:newton-map"
   ],
   "sha256": null,
   "group": 2,
@@ -164420,6 +164929,189 @@
   "line": 322,
   "labels": [
    "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "def:resultant-of-binary-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_C_mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 286,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_C_mul_right",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_add_left_deg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 333,
+  "labels": [
+   "thm:lifts-and-rational-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_add_right_deg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "thm:lifts-and-rational-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_comm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_eq_prod_roots_sub",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 401,
+  "labels": [
+   "cor:resultants-of-products-of-linear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 913,
+  "labels": [
+   "thm:lifts-and-rational-functions",
+   "thm:resultants-and-common-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_eq_zero_of_lt_lt",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 347,
+  "labels": [
+   "thm:lifts-and-rational-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_map_map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 577,
+  "labels": [
+   "prop:multiplicativity-of-the-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_mul_right",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 551,
+  "labels": [
+   "prop:multiplicativity-of-the-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_one_right",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.resultant_zero_left_deg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:rules-for-resultants"
   ],
   "sha256": null,
   "group": 2,
@@ -164478,6 +165170,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.sub_dvd_eval_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Div.lean",
+  "kind": "theorem",
+  "line": 644,
+  "labels": [
+   "lem:expansion-of-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
@@ -164485,6 +165190,58 @@
   "line": 869,
   "labels": [
    "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.sylvester",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:resultant-of-binary-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.sylvesterMap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "def",
+  "line": 804,
+  "labels": [
+   "def:resultant-of-binary-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.sylvesterMap_comp_adjSylvester",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 853,
+  "labels": [
+   "thm:multiples-of-the-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.toMatrix_sylvesterMap'",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "lemma",
+  "line": 837,
+  "labels": [
+   "def:resultant-of-binary-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -233054,6 +233811,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "existsUnique_isIdempotentElem_eq_of_ker_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Idempotents.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "cor:lifting-of-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_Ioo_extr_on_Icc",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Rolle.lean",
@@ -257057,6 +257827,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Bool.minimalPeriod_not",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Bool.lean",
+  "kind": "theorem",
+  "line": 22,
+  "labels": [
+   "ex:preperiodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Bornology.IsBounded.hasBoundedSublevelsOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
@@ -268730,6 +269513,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.IsPreperiodicPt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:preperiodic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.LeftInverse.nonwanderingSet_subset",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
@@ -268769,6 +269565,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.Semiconj.image_preperiodicPts",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:preperiodic-points-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Semiconj.isPreperiodicPt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:preperiodic-points-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.Semiconj.mapsTo_nonwanderingSet",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/NonwanderingSet.lean",
@@ -268789,6 +269611,136 @@
   "line": 133,
   "labels": [
    "prop:non-wandering-points-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Semiconj.preimage_preperiodicPts",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:preperiodic-points-under-semiconjugacies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.coe_periodicChainEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Chain.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:cyclic-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.coe_periodicChainEquiv_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Chain.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:cyclic-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.coe_periodicChainEquiv_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Chain.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:cyclic-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.coe_periodicPairEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:fixed-points-of-iterates-by-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.exists_forall_mem_periodicPts_existsUnique_iterate_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.exists_orbit_representatives",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.exists_periodicOrbit_representative_index",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.finite_setOf_le_of_finite_ptsOfPeriod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "cor:number-of-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.finsum_fixedPoints_iterate_eq_finsum_ite",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "cor:number-of-periodic-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -268834,6 +269786,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.iInter_range_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:images-of-iterates-on-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.invOn_iterate_factorial_pred",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "thm:factorial-iterates-on-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.isIdempotentElem_iterate_factorial_of_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:factorial-iterates-on-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.isPeriodicPt_factorial_iterate_of_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "cor:factorial-iterates-of-a-preperiodic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.isPeriodicPt_factorial_of_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.isPreperiodicPt_apply_iterate_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:preperiodic-points-under-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.isPreperiodicPt_iff_exists_iterate_add_eq",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
@@ -268861,13 +269891,66 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.isPreperiodicPt_iterate_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:preperiodic-points-under-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.isPreperiodicPt_pow_iff_isOfFinOrder",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
   "kind": "theorem",
   "line": 253,
   "labels": [
-   "prop:finite-orbits-of-the-doubling-map"
+   "prop:finite-orbits-of-the-doubling-map",
+   "thm:preperiodic-points-of-power-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.iterate_factorial_eq_of_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:factorial-iterates-on-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.iterate_finRotate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/FinRotate.lean",
+  "kind": "theorem",
+  "line": 23,
+  "labels": [
+   "prop:periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.iterate_mem_periodicPts_of_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:images-of-iterates-on-finite-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -268887,6 +269970,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.mapsTo_preperiodicPts",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:preperiodic-points-under-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.mem_forwardOrbit_iff_exists_lt_ncard",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/ForwardOrbit.lean",
@@ -268900,6 +269996,98 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Function.periodicChainEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Chain.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:cyclic-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.periodicPairEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/PeriodicPair.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "thm:fixed-points-of-iterates-by-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.periodicPts_subset_preperiodicPts",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:preperiodic-points-under-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.preimage_preperiodicPts",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:preperiodic-points-under-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.preperiodicPts",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:preperiodic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.preperiodicPts_eq_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:preperiodic-points-under-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.range_iterate_of_card_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:factorial-iterates-on-finite-sets",
+   "thm:images-of-iterates-on-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Function.self_mem_forwardOrbit",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/ForwardOrbit.lean",
@@ -268907,6 +270095,32 @@
   "line": 79,
   "labels": [
    "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.tendsto_cofinite_atTop_of_finite_ptsOfPeriod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "cor:number-of-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.tendsto_iterate_cofinite_of_not_isPreperiodicPt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:preperiodic-points-under-iteration"
   ],
   "sha256": null,
   "group": 2,
@@ -270272,6 +271486,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.henselianRing_iff_of_radical_eq",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Henselian/Ideal.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "cor:lifting-of-simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.henselianRing_radical_iff",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Henselian/Ideal.lean",
@@ -271305,6 +272532,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsNonarchimedean.binaryResultant_mul_iSup_pow_le",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:growth-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsNonarchimedean.iSup_eval_eq_pow_of_binaryResultant",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:norms-for-a-unit-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsNonarchimedean.iSup_iterate_eval_eq_pow_of_binaryResultant",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/NonarchimedeanBounds.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:norms-for-a-unit-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsOfFinOrder.isPreperiodicPt_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:preperiodic-points-of-power-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsPreconnected.isInvertible_of_forall_norm_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean",
@@ -271614,6 +272893,19 @@
   "line": 65,
   "labels": [
    "thm:bochner-lebesgue-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsUnit.isPeriodicPt_pow_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Group/Pow.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:preperiods-of-power-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -279769,6 +281061,190 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MvPolynomial.IsHomogeneous.eq_zero_of_eval_eq_zero_of_binaryResultant_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:resultants-and-common-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.IsHomogeneous.exists_mul_add_mul_eq_C_binaryResultant_mul",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:multiples-of-the-resultant",
+   "thm:resultants-and-common-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "def:resultant-of-binary-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_C_mul_X_add_C_mul_X",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_X_pow_X_pow",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_comm",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_def",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "def:resultant-of-binary-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_map",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:properties-of-homogeneous-lifts",
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_mul_left",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:multiplicativity-of-the-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_mul_right",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:multiplicativity-of-the-resultant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_smul_left",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_smul_right",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_smul_smul",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:properties-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.binaryResultant_zero_left_deg",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:rules-for-resultants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MvPolynomial.ker_eval",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/MvPolynomial/Ideal.lean",
@@ -281809,6 +283285,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.binaryResultant_toTupleMvPolynomial",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "prop:lifts-of-matrices-and-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.charpoly_companion",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
@@ -281868,6 +283357,7 @@
   "kind": "theorem",
   "line": 230,
   "labels": [
+   "cor:lifting-of-simple-roots",
    "prop:henselian-local-rings",
    "thm:adically-complete-hensel"
   ],
@@ -281897,6 +283387,19 @@
   "line": 51,
   "labels": [
    "thm:hensel-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.homogenize_eq_C_mul_X_pow_mul_prod",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Polynomial/Homogenize/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "lem:linear-factors-of-binary-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -281988,6 +283491,19 @@
   "line": 80,
   "labels": [
    "prop:extensions-of-henselian-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.resultant_mul_left_of_natDegree_le",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Resultant/Basic.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:multiplicativity-of-the-resultant"
   ],
   "sha256": null,
   "group": 2,
@@ -285090,6 +286606,58 @@
   "line": 87,
   "labels": [
    "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.MapsTo.mem_periodicPts",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Finite.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:periodic-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.MapsTo.monotone_iterate_of_le_map",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Iterate.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "thm:monotone-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.MapsTo.tendsto_iterate_of_le_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Topology.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:monotone-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.MapsTo.tendsto_iterate_of_le_map_of_mem_Ioc",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/FixedPoints/Topology.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:monotone-iteration"
   ],
   "sha256": null,
   "group": 2,
@@ -299128,6 +300696,188 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HomogeneousLift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "structure",
+  "line": 76,
+  "labels": [
+   "def:homogeneous-lift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.binaryResultant_forms_ofGL",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:lifts-of-matrices-and-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.eval",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:homogeneous-lift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.eval_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:properties-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.eval_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "prop:properties-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.eval_ofGL",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:lifts-of-matrices-and-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.eval_ofPolynomial",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:lifts-of-matrices-and-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.eval_ofPolynomial_one_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "prop:lifts-of-matrices-and-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.eval_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:properties-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.exists_sum_mul_forms_eq_X_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:properties-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "def",
+  "line": 320,
+  "labels": [
+   "def:homogeneous-lift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.ofGL",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "def",
+  "line": 222,
+  "labels": [
+   "prop:lifts-of-matrices-and-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.ofPolynomial",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "def",
+  "line": 257,
+  "labels": [
+   "prop:lifts-of-matrices-and-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomogeneousLift.smul_eval",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/RationalMap/HomogeneousLift.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:properties-of-homogeneous-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HomologicalOrientation",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean",
@@ -304907,7 +306657,8 @@
   "kind": "theorem",
   "line": 62,
   "labels": [
-   "def:dynamical-zeta-function"
+   "def:dynamical-zeta-function",
+   "thm:product-formula-for-zeta-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -304921,6 +306672,45 @@
   "line": 140,
   "labels": [
    "def:dynamical-zeta-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NovikovSeries.orbitZeta_eq_eulerProduct",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/NovikovSeries/OrbitZeta/Basic.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:product-formula-for-zeta-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NovikovSeries.toPowerSeries",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/NovikovSeries/PowerSeries.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "thm:product-formula-for-zeta-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NovikovSeries.toPowerSeries_exp",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/NovikovSeries/ExpLog.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "thm:product-formula-for-zeta-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -309095,6 +310885,45 @@
   "line": 167,
   "labels": [
    "cor:poincare-disc-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Polynomial.iterate_aeval_sub_mem_ideal_pow_two_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Polynomial/NewtonLift.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:newton-iteration-in-complete-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Polynomial.sub_pow_two_pow_dvd_iterate_aeval_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Polynomial/NewtonLift.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:newton-iteration-in-complete-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Polynomial.sub_sq_dvd_aeval_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Polynomial/NewtonLift.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:newton-map-squares-errors"
   ],
   "sha256": null,
   "group": 2,
@@ -334740,6 +336569,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.newtonMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Newton.lean",
+  "kind": "def",
+  "line": 30,
+  "labels": [
+   "thm:newton-convergence-near-a-simple-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.newtonSeq_affineCovariant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/NonlinearEquations/AffineCovariant.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:newton-convergence-near-a-simple-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.newtonSeq_mem_and_norm_sub_le_of_affineCovariant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/NonlinearEquations/AffineCovariant.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:newton-convergence-near-a-simple-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.newtonianKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean",
@@ -336591,6 +338459,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.pow_dvd_sub_of_eval_eq_zero_of_dvd_pow",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/AdicCompletion/Newton.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "thm:newton-iteration-in-complete-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.powerMean",
   "source": "tauceti",
   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
@@ -336663,6 +338544,32 @@
   "line": 71,
   "labels": [
    "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.projectiveFormsMap",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Forms.lean",
+  "kind": "def",
+  "line": 28,
+  "labels": [
+   "def:rational-map-of-the-projective-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.projectiveFormsMap_mk",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Forms.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "def:rational-map-of-the-projective-line"
   ],
   "sha256": null,
   "group": 2,
