@@ -16,7 +16,9 @@ keep it.
   categories, functors, natural transformations, equivalences, representable functors
   and the Yoneda lemma, limits and colimits, pullback squares, adjunctions, the adjoint
   functor theorems, comma categories, final functors, ends and coends, Kan extensions,
-  and dense functors.
+  dense functors, special epimorphisms, images, subobjects, conservative functors,
+  separating families, the Karoubi envelope, quotient categories, and lifting properties
+  with weak factorisation systems.
 * [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): categories of sets,
   relations, and automata, topoi, and ordered sets, groupoids, and groups viewed as
   categories.
@@ -26,18 +28,23 @@ keep it.
   fibred, and internal categories, actions of monoidal categories, profunctors, and
   formal category theory.
 * [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
-  categories, exact and quasi-abelian categories, regular and Barr-exact categories, the
+  categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
   left heart of abelian Polish groups, the exact completion of the category of Polish
   groups, and localisation with the calculus of fractions.
 * [18Fxx Categories in geometry and topology](https://modernmath.com/msc/18Fxx/):
   presheaves and sheaves on a space, sheafification, Grothendieck topologies and sites,
   and Grothendieck toposes.
 * [18Gxx Homological algebra in category theory, derived categories and functors](https://modernmath.com/msc/18Gxx/):
-  chain complexes and their homology, and triangulated categories.
+  chain complexes and their homology, complexes in an abelian category and the long exact
+  cohomology sequence, the normalised chain complexes of simplicial objects, the Dold–Kan
+  correspondence, the homotopy category of complexes with its mapping cones,
+  complexes of morphisms, truncations, triangulated categories, derived categories,
+  derived functors, Ext groups, tensor products of complexes, and spectral sequences.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
   categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
-  2-categories and bicategories, weak $n$-categories, model categories, simplicial sets,
+  2-categories and bicategories, weak $n$-categories, model categories, their homotopy
+  categories, Reedy categories, simplicial sets, simplicial categories, quasicategories,
   localizations, $(\infty,1)$-categories, and $\infty$-operads.
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of
