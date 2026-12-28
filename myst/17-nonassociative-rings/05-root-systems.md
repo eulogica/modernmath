@@ -497,5 +497,6 @@ a Lie algebra with a nondegenerate Killing form is in `Mathlib/Algebra/Lie/Weigh
 {prf:ref}`prop-root-system-weyl-group` and part (2) of {prf:ref}`thm-two-roots` were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti
 contributors. In `TauCeti/LinearAlgebra` they are in the folder `RootSystem` and in the file `Reflection.lean`. Root data of the types $A_n$, $B_n$,
 $C_n$, and $D_n$ were not found in Mathlib either. They are in the folder `SimplyConnectedRootDatum` of Tau Ceti. Part (3) of {prf:ref}`prop-root-pairings-root-systems` is in
-the file `RootSystem/BaseChange/Rational.lean` there. The angles in part (3) of {prf:ref}`thm-two-roots`
-and the root systems $BC_n$ were found in neither of the two libraries.
+the file `RootSystem/BaseChange/Rational.lean` there. The equations between $a$, $b$, and an invariant form that prove part (3) of
+{prf:ref}`thm-two-roots` are in Mathlib, in the files `RootPositive.lean` and `Finite/CanonicalBilinear.lean` of the folder on root systems, by Scott Carnahan.
+The values of the angle $\theta$ and the root systems $BC_n$ were found in neither of the two libraries.

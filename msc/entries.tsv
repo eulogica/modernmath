@@ -304,6 +304,7 @@ stem	primary	secondary	note
 17-nonassociative-rings/05-root-systems	17B22	20F55 15A63	coroots, Weyl groups (20F55), the invariant bilinear form (15A63), root pairings
 17-nonassociative-rings/06-bases-of-root-systems	17B22	20F55	simple and positive roots, the length on the Weyl group, dominant vectors
 17-nonassociative-rings/07-cartan-matrices	17B22	20F55	isomorphism, decomposition into irreducible root systems, lengths of roots
+17-nonassociative-rings/08-geck-construction	17B20	17B22	root systems (17B22)
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
@@ -537,6 +538,14 @@ stem	primary	secondary	note
 37-dynamical-systems/74-factors-of-actions	37A15	28D15 28A50	general groups of measure-preserving transformations (28D15); disintegration of measures (28A50)
 37-dynamical-systems/75-relatively-independent-products	37A15	28A50 60A10	disintegration of measures (28A50); conditional independence (60A10)
 37-dynamical-systems/76-joinings	37A15	37A25 46A55	ergodicity (37A25); compact convex sets and their extreme points (46A55)
+37-dynamical-systems/77-koopman-representations	37A15	37A30 47D03 22D40	ergodic theorems and spectral theory (37A30); groups of linear operators (47D03); ergodic theory on groups (22D40)
+37-dynamical-systems/78-weak-mixing	37A25	37A15 37A30 37A10	actions of groups (37A15); eigenvalues and spectral theory (37A30); flows (37A10)
+37-dynamical-systems/79-invariant-measures-of-flows	37A10	37C10 37C40	dynamics induced by flows and semiflows (37C10); invariant measures (37C40)
+37-dynamical-systems/81-kolmogorov-sinai-entropy	37A35	28D20	entropy in measure theory (28D20)
+37-dynamical-systems/82-entropy-of-products-and-mixtures	37A35	37A05 28D20	ergodic components (37A05); entropy in measure theory (28D20)
+37-dynamical-systems/83-generating-partitions	37A35	28D20	generators, Kolmogorov-Sinai theorem, entropy of shift-invariant measures
+37-dynamical-systems/84-entropy-of-bernoulli-and-markov-shifts	37A35	37B10 28D20 60J10	Bernoulli shifts, Markov measures, Parry measure
+37-dynamical-systems/85-shannon-mcmillan-breiman-theorem	37A35	94A24 60F15	information functions, asymptotic equipartition
 37-dynamical-systems/63-toral-endomorphisms	37A25	28D05 22D40 37D20	measure-preserving transformations (28D05); ergodic theory on groups (22D40); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/69-mixing	37A25	37A15 28D05 22D40	general groups of measure-preserving transformations and dynamical systems (37A15); measure-preserving transformations (28D05); endomorphisms and automorphisms of compact groups (22D40)
 37-dynamical-systems/70-bernoulli-shifts	37A25	37A50 37A15 28D05 60G10	independent letters (37A50); Bernoulli actions of groups (37A15); measure-preserving transformations (28D05); stationary sequences (60G10)
@@ -585,6 +594,17 @@ stem	primary	secondary	note
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/41-flows-and-semiflows	37C10	37B02 54H15 37C15	flows of topological monoids (37B02); continuous actions (54H15); conjugacies and parallelisable flows (37C15)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+37-dynamical-systems/95-preperiodic-points	37C25	37C30 20M20	zeta functions and numbers of periodic orbits (37C30); idempotent powers in the semigroup of all maps of a finite set, compare the index and the period of an element of a semigroup (20M20)
+37-dynamical-systems/96-newton-map	37C25	13B25 65H04 13J15	values and roots of polynomials over commutative rings (13B25); Newton's method for roots of polynomials (65H04); lifting of roots along nilpotent ideals (13J15)
+37-dynamical-systems/97-homogeneous-lifts-of-rational-maps	37P05	13P15 11S82 37F10	resultants of binary forms (13P15); valuation rings, growth for absolute values, and good reduction (11S82); iteration of rational maps (37F10)
+37-dynamical-systems/110-hyperbolic-sets	37D05	37D20	Anosov diffeomorphisms (37D20)
+37-dynamical-systems/111-hyperbolic-splitting	37D05	37D20	Anosov diffeomorphisms (37D20)
+37-dynamical-systems/100-time-dependent-vector-fields	37C60	34A12 34C25	initial value problems and continuous dependence (34A12); periodic solutions (34C25)
+37-dynamical-systems/101-flow-of-a-lipschitz-vector-field	37C10	34A12 34C40	existence and uniqueness of integral curves (34A12); equations and systems on manifolds (34C40)
+37-dynamical-systems/102-variational-equation	37C10	34A30 34D10	linear equations and systems (34A30); dependence on parameters and perturbations (34D10)
+37-dynamical-systems/103-lie-brackets-and-commuting-flows	37C10	58A30 17B66	vector distributions and commuting fields (58A30); Lie algebras of vector fields (17B66)
+37-dynamical-systems/126-log-lipschitz-vector-fields	37C60	34A12 26A16	uniqueness without a Lipschitz condition (34A12); moduli of continuity (26A16)
+37-dynamical-systems/125-liouvilles-formula-and-volume	37C10	37A05 35Q49	measure-preserving transformations (37A05); transport equations (35Q49)
 37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
 37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)
 37-dynamical-systems/61-translation-numbers	37E45	37E10 37C25	maps of the circle (37E10); points that an iterate moves by an integer, which are the lifts of periodic points (37C25)
@@ -790,9 +810,15 @@ stem	primary	secondary	note
 51-geometry/15-euclidean-spheres	51M04	51M05 51N20	spheres in any dimension (51M05); circles in coordinates (51N20)
 51-geometry/16-triangle-centres	51M04	51M20 51M05	simplices, their circumscribed sphere, centroid and Monge point (51M20, 51M05)
 51-geometry/17-inversion-ptolemy	51M04	51B10 51M16 26B05	inversions (51B10); Ptolemy's inequality (51M16); the derivative of an inversion (26B05)
+51-geometry/18-affine-spaces	51N10	15A03	dimension (15A03)
+51-geometry/19-affine-independence-and-barycentric-coordinates	51N10	15A03 52A20	linear independence and dimension (15A03); convex sets in dimension n (52A20)
+51-geometry/20-ceva-and-varignon	51N10	51M04	Euclidean geometry (51M04)
+51-geometry/21-homogenisation-of-affine-spaces	51N10	51A05 15A03	projective spaces (51A05); dimension (15A03)
+51-geometry/22-projective-spaces	51A05	51E20 20G40 51N15	finite projective spaces (51E20); linear groups over finite fields (20G40); projective analytic geometry (51N15)
 52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
+52-convex-and-discrete-geometry/04-convex-spaces	52A01	51N10	affine spaces (51N10)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)
@@ -977,3 +1003,4 @@ stem	primary	secondary	note
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
+94-information-and-communication-theory/03-entropy-of-partitions	94A17	37A35 28D20	entropy of partitions, for the entropy of maps (37A35, 28D20)

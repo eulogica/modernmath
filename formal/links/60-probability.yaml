@@ -1578,13 +1578,21 @@ thm:uniformly-integrable-martingales:
     checked: 2026-12-27
 
 thm:levy-convergence-theorem:
-  - decl: [MeasureTheory.tendsto_ae_condExp,
-      MeasureTheory.tendsto_eLpNorm_condExp]
+  - decl: [MeasureTheory.tendsto_ae_condExp, MeasureTheory.tendsto_eLpNorm_condExp]
     match: partial
     note: >-
-      The two claims of (1), for real functions. Item (2), for decreasing
-      sequences, is not in Mathlib.
+      The two claims of (1), for real functions. Item (2), for decreasing sequences, is not in Mathlib.
     checked: 2026-12-27
+  - decl: [MeasureTheory.tendsto_ae_condExp_iInf, MeasureTheory.MemLp.tendsto_eLpNorm_condExp,
+      MeasureTheory.MemLp.tendsto_eLpNorm_condExp_iInf]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the convergence almost everywhere in (2), for real functions. The other two are the
+      convergence in the mean in (1) and in (2), for functions in Lᵖ with p < ∞ and with values in a real
+      Banach space; the page has p = 1. The measure may be any finite measure. The convergence almost
+      everywhere for functions with values in a Banach space is not linked.
+    checked: 2026-12-28
 
 cor:levy-zero-one-law:
   - decl: MeasureTheory.Integrable.tendsto_ae_condExp

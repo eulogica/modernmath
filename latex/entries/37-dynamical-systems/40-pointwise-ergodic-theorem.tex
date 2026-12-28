@@ -304,8 +304,9 @@ converges to $0$. Hence the upper limit of the left side is at most $\mathbb{E}(
 Since $A_nf(x)\to\mathbb{E}(f\mid\mathcal{I}_T)(x)$, the theorem follows.
 \end{proof}
 
-If all the functions $g_j$ are equal to $f$, this is Theorem~\ref{thm:birkhoff-ergodic-theorem}. For the convergence in $L^p$ no common bound is
-needed.
+If all the functions $g_j$ are equal to $f$, this is Theorem~\ref{thm:birkhoff-ergodic-theorem}. For the convergence in $L^p$ no common
+bound is needed. The theorem is used in the proof of the Shannon--McMillan--Breiman theorem
+(Page~\ref{sec:shannon-mcmillan-breiman-theorem}).
 
 \begin{theorem}[Maker's theorem in Lebesgue spaces]\label{thm:maker-theorem-in-lebesgue-spaces}
 \uses{def:measure-preserving-map, def:invariant-sigma-algebra, def:conditional-expectation-random-variable, def:lebesgue-space}
@@ -502,10 +503,12 @@ that several authors proved this theorem about 1910, and that Weyl's proof of it
 integrable functions \cite[pp.~222--223]{Riesz1944Ergodique}.
 
 Eisner and Farkas \cite[p.~171]{EisnerFarkas2025} name a paper of Maker of 1940 \cite{Maker1940} and one of Breiman of 1957
-\cite{Breiman1957} as generalisations of Birkhoff's theorem to sequences of functions. We have not seen these two papers. Kułaga-Przymus and
-Lemańczyk state Theorem~\ref{thm:maker-ergodic-theorem} under Maker's name for ergodic maps of a probability space and scalar functions with
-an integrable supremum, and call the ergodicity an extra assumption \cite[Theorem~1.22 and the text before it]{KulagaPrzymusLemanczyk2023}. For
-ergodic maps, and under the same hypotheses on the functions, O'Brien credits
+\cite{Breiman1957} as generalisations of Birkhoff's theorem to sequences of functions. We have not seen Maker's paper. Breiman's theorem
+says for an ergodic invertible map $T$ of a probability space that the averages $\frac1n\sum_{k=0}^{n-1}g_k\circ T^k$ converge almost
+everywhere to the integral of $g$ if $g_k\to g$ almost everywhere and $\sup_k|g_k|$ is integrable \cite[Theorem~1, p.~810]{Breiman1957}.
+Kułaga-Przymus and Lemańczyk state Theorem~\ref{thm:maker-ergodic-theorem} under Maker's name for ergodic maps of a probability space and
+scalar functions with an integrable supremum, and call the ergodicity an extra assumption \cite[Theorem~1.22 and the text before
+it]{KulagaPrzymusLemanczyk2023}. For ergodic maps, and under the same hypotheses on the functions, O'Brien credits
 Proposition~\ref{prop:averages-of-a-sequence-of-functions} to Breiman \cite[Theorem~1.1]{OBrien2026}, in a preprint.
 
 % formalisation-note
