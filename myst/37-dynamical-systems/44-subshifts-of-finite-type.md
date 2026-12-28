@@ -305,7 +305,8 @@ side. The letters in the middle form a word of $X_T$ by {prf:ref}`prop-pruning`(
 :::
 
 By {prf:ref}`prop-halves-of-two-sided-sequences`(1) we also have $|W_{n+1}(X_T)|\leq|W_{n+1}(X_T^+)|$. So the numbers of the admissible
-words and of the words of $X_T$ and $X_T^+$ grow at the same exponential rate.
+words and of the words of $X_T$ and $X_T^+$ grow at the same exponential rate. This rate is the topological entropy of the shift on both
+sets ({prf:ref}`thm-entropy-of-markov-shifts`).
 
 :::{prf:theorem} Nonempty topological Markov shifts
 :label: thm-nonempty-markov-shifts

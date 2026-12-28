@@ -403,6 +403,22 @@
    "start": 621,
    "kind": "theorem"
   },
+  "AddCircle.ae_empty_or_univ_of_forall_vadd_ae_eq_self": {
+   "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
+   "module": "Mathlib.Dynamics.Ergodic.AddCircle",
+   "line": 136,
+   "end": 141,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "AddCircle.ae_empty_or_univ_of_tendsto_addOrderOf_sq_volume_symmDiff_zero": {
+   "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
+   "module": "Mathlib.Dynamics.Ergodic.AddCircle",
+   "line": 61,
+   "end": 131,
+   "start": 46,
+   "kind": "theorem"
+  },
   "AddCircle.card_addOrderOf_eq_totient": {
    "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Defs",
@@ -499,6 +515,14 @@
    "start": 316,
    "kind": "def"
   },
+  "AddCircle.ergodic_add_left": {
+   "file": "Mathlib/Dynamics/Ergodic/AddCircleAdd.lean",
+   "module": "Mathlib.Dynamics.Ergodic.AddCircleAdd",
+   "line": 32,
+   "end": 33,
+   "start": 32,
+   "kind": "theorem"
+  },
   "AddCircle.ergodic_add_right": {
    "file": "Mathlib/Dynamics/Ergodic/AddCircleAdd.lean",
    "module": "Mathlib.Dynamics.Ergodic.AddCircleAdd",
@@ -521,6 +545,14 @@
    "line": 143,
    "end": 160,
    "start": 143,
+   "kind": "theorem"
+  },
+  "AddCircle.ergodic_zsmul_add": {
+   "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
+   "module": "Mathlib.Dynamics.Ergodic.AddCircle",
+   "line": 165,
+   "end": 180,
+   "start": 165,
    "kind": "theorem"
   },
   "AddCircle.exists_norm_eq_of_isOfFinAddOrder": {
@@ -25882,6 +25914,14 @@
    "start": 477,
    "kind": "lemma"
   },
+  "Dynamics.coverEntropyInf_eq_iSup_basis_netEntropyInfEntourage": {
+   "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+   "module": "Mathlib.Dynamics.TopologicalEntropy.NetEntropy",
+   "line": 363,
+   "end": 371,
+   "start": 363,
+   "kind": "lemma"
+  },
   "Dynamics.coverEntropyInf_eq_iSup_netEntropyInfEntourage": {
    "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
    "module": "Mathlib.Dynamics.TopologicalEntropy.NetEntropy",
@@ -25978,6 +26018,14 @@
    "start": 468,
    "kind": "lemma"
   },
+  "Dynamics.coverEntropy_eq_iSup_basis_netEntropyEntourage": {
+   "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
+   "module": "Mathlib.Dynamics.TopologicalEntropy.NetEntropy",
+   "line": 373,
+   "end": 381,
+   "start": 373,
+   "kind": "lemma"
+  },
   "Dynamics.coverEntropy_eq_iSup_netEntropyEntourage": {
    "file": "Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean",
    "module": "Mathlib.Dynamics.TopologicalEntropy.NetEntropy",
@@ -26008,6 +26056,14 @@
    "line": 89,
    "end": 91,
    "start": 89,
+   "kind": "lemma"
+  },
+  "Dynamics.coverEntropy_nonneg": {
+   "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
+   "module": "Mathlib.Dynamics.TopologicalEntropy.CoverEntropy",
+   "line": 503,
+   "end": 504,
+   "start": 503,
    "kind": "lemma"
   },
   "Dynamics.coverEntropy_restrict": {
@@ -79441,6 +79497,22 @@
    "start": 94,
    "kind": "lemma"
   },
+  "Monotone.expGrowthInf_comp": {
+   "file": "Mathlib/Analysis/Asymptotics/ExpGrowth.lean",
+   "module": "Mathlib.Analysis.Asymptotics.ExpGrowth",
+   "line": 414,
+   "end": 417,
+   "start": 414,
+   "kind": "lemma"
+  },
+  "Monotone.expGrowthSup_comp": {
+   "file": "Mathlib/Analysis/Asymptotics/ExpGrowth.lean",
+   "module": "Mathlib.Analysis.Asymptotics.ExpGrowth",
+   "line": 419,
+   "end": 422,
+   "start": 419,
+   "kind": "lemma"
+  },
   "Monotone.le_leftLim": {
    "file": "Mathlib/Topology/Order/LeftRightLim.lean",
    "module": "Mathlib.Topology.Order.LeftRightLim",
@@ -120058,6 +120130,118 @@
    "end": 138,
    "start": 136,
    "kind": "instance"
+  },
+  "UnitAddTorus": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Real",
+   "line": 55,
+   "end": 55,
+   "start": 54,
+   "kind": "abbrev"
+  },
+  "UnitAddTorus.coe_mFourierBasis": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 280,
+   "end": 280,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.hasSum_mFourier_series_L2": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 294,
+   "end": 296,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.hasSum_sq_mFourierCoeff": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 309,
+   "end": 312,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.mFourier": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 53,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "UnitAddTorus.mFourierBasis": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 274,
+   "end": 275,
+   "start": 271,
+   "kind": "def"
+  },
+  "UnitAddTorus.mFourierBasis_repr": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 284,
+   "end": 291,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "UnitAddTorus.mFourierCoeff": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 255,
+   "end": 255,
+   "start": 253,
+   "kind": "def"
+  },
+  "UnitAddTorus.mFourier_add": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 62,
+   "end": 64,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "UnitAddTorus.mFourier_neg": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 59,
+   "end": 60,
+   "start": 59,
+   "kind": "lemma"
+  },
+  "UnitAddTorus.mFourier_norm": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 71,
+   "end": 78,
+   "start": 71,
+   "kind": "lemma"
+  },
+  "UnitAddTorus.mFourier_zero": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 66,
+   "end": 69,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "UnitAddTorus.measurePreserving_equivPiIoc": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 176,
+   "end": 191,
+   "start": 175,
+   "kind": "lemma"
+  },
+  "UnitAddTorus.orthonormal_mFourier": {
+   "file": "Mathlib/Analysis/Fourier/AddCircleMulti.lean",
+   "module": "Mathlib.Analysis.Fourier.AddCircleMulti",
+   "line": 233,
+   "end": 245,
+   "start": 232,
+   "kind": "theorem"
   },
   "Unitary.argSelfAdjoint": {
    "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",

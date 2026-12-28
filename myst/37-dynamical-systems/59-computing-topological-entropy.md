@@ -3,9 +3,9 @@
 
 The topological entropy of a continuous map of a compact metric space, that is, the exponential growth rate of the number of its
 distinguishable orbit segments, can be computed by open covers and by sets of points that span or separate the orbit segments. If the map is
-an expansive homeomorphism, then one fixed precision is enough, and if it is a Lipschitz map of a space with finite metric dimension, then
-the entropy is bounded by this dimension and the Lipschitz constant. Much of this holds also for maps that need not be continuous, on spaces
-that need not be compact, and for the entropy on a subset.
+an expansive homeomorphism, then one fixed precision is enough. If the map has a Lipschitz constant $K\geq1$ and the upper metric dimension
+of the space is finite, then the entropy is at most the product of this dimension and $\log K$. Much of this holds also for maps that need
+not be continuous, on spaces that need not be compact, and for the entropy on a subset.
 
 For example, a rotation of the circle preserves all distances. So the number of its orbit segments of length $n\geq1$ that can be told apart
 with a given precision does not depend on $n$, and its entropy is $0$. The map $x\mapsto2x$ of the real line doubles all distances. In order
@@ -22,11 +22,12 @@ entropy $0$ of maps whose iterates are uniformly equicontinuous, on nonempty tot
 ({prf:ref}`thm-entropy-of-equicontinuous-iterates`); and the bound for Lipschitz maps by the Lipschitz constant and the covering numbers of
 an invariant set ({prf:ref}`thm-entropy-of-lipschitz-maps`).
 
-It also contains a lemma on growth rates along sequences ({prf:ref}`lem-growth-rates-along-sequences`); the entropy $0$ of maps whose
-minimal dynamical covers have bounded cardinalities ({prf:ref}`prop-entropy-of-bounded-covers`), in particular on sets with one point
+It also contains a lemma on growth rates along sequences ({prf:ref}`lem-growth-rates-along-sequences`); the entropy $0$ on nonempty sets
+whose minimal dynamical covers have bounded cardinalities ({prf:ref}`prop-entropy-of-bounded-covers`), in particular on sets with one point
 ({prf:ref}`cor-entropy-of-a-point`), of maps that do not increase distances, on nonempty totally bounded sets
-({prf:ref}`cor-entropy-of-nonexpansive-maps`), and of monotone maps of bounded sets of real numbers
-({prf:ref}`prop-entropy-of-monotone-maps`); the dynamical pseudometrics ({prf:ref}`def-dynamical-pseudometric` and
+({prf:ref}`cor-entropy-of-nonexpansive-maps`), and of monotone maps of nonempty bounded sets of real numbers
+({prf:ref}`prop-entropy-of-monotone-maps`); the entropy $+\infty$ of every map on a set that is not totally bounded
+({prf:ref}`prop-entropy-on-sets-that-are-not-totally-bounded`); the dynamical pseudometrics ({prf:ref}`def-dynamical-pseudometric` and
 {prf:ref}`prop-dynamical-pseudometrics`), the formula for the entropy by the nets of a fundamental system of entourages
 ({prf:ref}`prop-nets-and-fundamental-systems`), and the definition of spanning and separated sets
 ({prf:ref}`def-spanning-and-separated-sets`); the definition of the entropy by open covers ({prf:ref}`def-open-cover-entropy`), the rules
@@ -96,7 +97,7 @@ most $(1+\delta)cB$. Since $\delta$ is arbitrary, the two equalities follow.
 For example, the sequence $(a_{n+N})_{n\in\mathbb{N}}$ has the same growth rates as the sequence $(a_n)_{n\in\mathbb{N}}$, and the growth
 rates of $(a_{kn})_{n\in\mathbb{N}}$ are $k$ times those of $(a_n)_{n\in\mathbb{N}}$ if $k\geq1$.
 
-If the orbits of a map do not separate, then dynamical covers of a bounded size suffice for all times.
+If the orbits of a map do not separate, then on a totally bounded set dynamical covers of a bounded size suffice for all times.
 
 :::{prf:proposition} Bounded covers
 :label: prop-entropy-of-bounded-covers
@@ -111,7 +112,7 @@ $h_{\mathrm{cov}}(T,F,U)\leq\lim_{n\to\infty}\frac1n\log b=0$. Hence $h(T,F)\leq
 {prf:ref}`prop-entropy-basic`(1).
 :::
 
-In this case $h^-(T,F)=0$ as well, because $0\leq h^-(T,F)\leq h(T,F)$ by the same proposition.
+In this case $h^-(T,F)=0$ as well, because $0\leq h^-(T,F)\leq h(T,F)$ by {prf:ref}`prop-entropy-basic`(1).
 
 :::{prf:corollary} Entropy on one point
 :label: cor-entropy-of-a-point
@@ -144,9 +145,28 @@ is a $(U,n)$-dynamical cover of $F$, and $\mathrm{cov}_n(T,F,U)\leq|G|$ for all 
 $h(T,F)=0$, and $h^-(T,F)=0$ follows from {prf:ref}`prop-entropy-basic`(1).
 :::
 
-The set $F$ has to be totally bounded, even if $T$ is the identity map. For an infinite set $X$ with the discrete uniformity the diagonal
-$\Delta$ is an entourage. So $\mathrm{cov}_n(\mathrm{id}_X,X,\Delta)=\infty$ for all $n\geq1$, and the identity map of $X$ has the entropy
-$+\infty$.
+The set $F$ has to be totally bounded here. On a set that is not totally bounded every map has infinite entropy, because already the points
+themselves cannot be described up to a small error by finitely many points.
+
+:::{prf:proposition} Sets that are not totally bounded
+:label: prop-entropy-on-sets-that-are-not-totally-bounded
+
+Let $X$ be a uniform space, let $T\colon X\to X$ be a map, and let $F\subseteq X$ be a set that is not totally bounded. Then
+$h(T,F)=h^-(T,F)=+\infty$.
+:::
+
+:::{prf:proof}
+There is an entourage $V$ of $X$ such that for every finite set $G\subseteq X$ some point of $F$ belongs to none of the sets
+$V(y)=\{x:(y,x)\in V\}$ with $y\in G$. Then $U=V^{-1}$ is an entourage. Let $n\geq1$, and suppose that $G$ is a finite $(U,n)$-dynamical
+cover of $F$. For every $x\in F$ there is $y\in G$ with $(x,y)\in U^T_n\subseteq U$, and so $x\in V(y)$. This contradicts the choice of $V$.
+Hence $\mathrm{cov}_n(T,F,U)=\infty$ for all $n\geq1$, and $h_{\mathrm{cov}}(T,F,U)=h^-_{\mathrm{cov}}(T,F,U)=+\infty$.
+:::
+
+So for a nonempty set $F$ and a map whose iterates are uniformly equicontinuous the entropy on $F$ is $0$ if $F$ is totally bounded, and it
+is $+\infty$ if $F$ is not. For example, the identity map of an infinite set with the discrete uniformity has the entropy $+\infty$. On a
+space that is not totally bounded, such as the real line with the metric $|x-y|$, the number $h(T,X)$ is $+\infty$ for every map $T$. There
+only the entropies on totally bounded subsets say something about the map. For a uniformly continuous map of a metric space the supremum of
+the entropies on the compact subsets is the Bowen entropy ({prf:ref}`prop-entropy-metric`).
 
 :::{prf:corollary} Maps that do not increase distances
 :label: cor-entropy-of-nonexpansive-maps
@@ -658,31 +678,36 @@ Divide the logarithms by $n$. By the first part the lower limit of the first ter
 is $h_{\mathrm{cov}}(T,X,\overline U_{\varepsilon/2})\leq h(T,X)$. So the terms in between converge to $h(T,X)$.
 :::
 
-An expansive map separates its periodic points from each other. So the growth rate of their number is at most the entropy. For this the
-space need not be compact, and the map need not be continuous.
+An expansive map separates its periodic points from each other. So the growth rate of their number in a set is at most the entropy on this
+set. For this the space need not be compact, and the map need not be continuous.
 
 :::{prf:proposition} Periodic points and entropy
 :label: prop-periodic-points-and-entropy
 
 Let $X$ be a metric space, let $\delta>0$, and let $T\colon X\to X$ be a map that is positively expansive with the constant $\delta$, or a
-bijective map that is expansive with the constant $\delta$. For $n\geq1$ let $p_n\in\mathbb{N}\cup\{\infty\}$ be the number of the points
-$x\in X$ with $T^n(x)=x$. Then $p_n\leq s_n(\delta,X)$ for all $n\geq1$, and
+bijective map that is expansive with the constant $\delta$. Let $F\subseteq X$, and for $n\geq1$ let $p_n(F)\in\mathbb{N}\cup\{\infty\}$ be
+the number of the points $x\in F$ with $T^n(x)=x$. Then $p_n(F)\leq s_n(\delta,F)$ for all $n\geq1$, and
 
 $$
-\limsup_{n\to\infty}\frac1n\log p_n\leq h(T,X).
+\limsup_{n\to\infty}\frac1n\log p_n(F)\leq h(T,F).
 $$
 :::
 
 :::{prf:proof}
-Let $x$ and $y$ be different points with $T^n(x)=x$ and $T^n(y)=y$. There is $k\in\mathbb{N}$, or $k\in\mathbb{Z}$ if $T$ is expansive, with
-$d(T^k(x),T^k(y))>\delta$. Let $r$ be the remainder of $k$ modulo $n$. Then $T^k(x)=T^r(x)$ and $T^k(y)=T^r(y)$. Since $0\leq r<n$, we get
-$d^T_n(x,y)>\delta$. So the points $x$ with $T^n(x)=x$ form an $(n,\delta)$-separated set, and $p_n\leq s_n(\delta,X)$. The upper limit of
-$\frac1n\log s_n(\varepsilon,X)$ for $n\to\infty$ is a nonincreasing function of $\varepsilon$. So for $\varepsilon=\delta$ it is at most
-its limit for $\varepsilon\to0$, which is $h(T,X)$ by {prf:ref}`thm-entropy-by-spanning-and-separated-sets`.
+Let $x$ and $y$ be different points of $F$ with $T^n(x)=x$ and $T^n(y)=y$. There is $k\in\mathbb{N}$, or $k\in\mathbb{Z}$ if $T$ is
+expansive, with $d(T^k(x),T^k(y))>\delta$. Let $r$ be the remainder of $k$ modulo $n$. Then $T^k(x)=T^r(x)$ and $T^k(y)=T^r(y)$. Since
+$0\leq r<n$, we get $d^T_n(x,y)>\delta$. So the points $x\in F$ with $T^n(x)=x$ form an $(n,\delta)$-separated set, and
+$p_n(F)\leq s_n(\delta,F)$. The upper limit of $\frac1n\log s_n(\varepsilon,F)$ for $n\to\infty$ is a nonincreasing function of
+$\varepsilon$. So for $\varepsilon=\delta$ it is at most its limit for $\varepsilon\to0$, which is $h(T,F)$ by
+{prf:ref}`thm-entropy-by-spanning-and-separated-sets`.
 :::
 
-The inequality can be strict. The map $x\mapsto2x$ of $\mathbb{R}$ is expansive for the metric $|x-y|$ ({prf:ref}`ex-expansive-maps`(2)),
-and its only periodic point is $0$, but its entropy is at least $\log2$ by {prf:ref}`ex-entropy-depends-on-the-metric`(1).
+For $F=X$ this is a bound for the number of all points $x$ with $T^n(x)=x$. It says something only if $X$ is totally bounded, since
+otherwise $h(T,X)=+\infty$ ({prf:ref}`prop-entropy-on-sets-that-are-not-totally-bounded`). The inequality can be strict. The map
+$x\mapsto2x$ of $\mathbb{R}$ is expansive for the metric $|x-y|$ ({prf:ref}`ex-expansive-maps`(2)), and its only periodic point is $0$. So
+for $F=[0,1]$ we have $p_n(F)=1$ for all $n$, and the left-hand side is $0$, but $h(T,F)=\log2$ by
+{prf:ref}`ex-entropy-depends-on-the-metric`(1). For a toral endomorphism whose matrix has no eigenvalue of absolute value $1$ the numbers
+$\frac1n\log p_n(X)$ converge to the entropy ({prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`(2)).
 
 (sec-entropy-and-lipschitz-maps)=
 ## Lipschitz maps
@@ -728,7 +753,10 @@ $d(T^k(x),T^k(y))\leq K^kd(x,y)\leq L^kd(x,y)$ for $L=\max(1,K)$ and for all $x,
 claim follows from {prf:ref}`prop-entropy-and-exponential-bounds`.
 :::
 
-For a nonempty set $F$ the infimum of the exponents $D$ that are possible here is the upper metric dimension of $F$
+For given $D$ there is a number $C$ as in the hypothesis if and only if $F$ is bounded and has the covering exponent $D$ with some constant
+({prf:ref}`def-covering-exponent`). Indeed, a set with $N_1(F)<\infty$ is bounded, we have $N_\varepsilon(F)\leq N_1(F)$ for
+$\varepsilon\geq1$, and $N_\varepsilon(F)\leq1$ if $\varepsilon$ is at least the diameter of $F$ ({prf:ref}`prop-covering-numbers`(1) and
+(2)). For a nonempty set $F$ the infimum of the exponents $D$ that are possible here is the upper metric dimension of $F$
 ([](#sec-covering-numbers)), which is also called the upper box dimension. If the map is Lipschitz on the whole space, then the set $F$ need
 not be invariant.
 
@@ -794,41 +822,46 @@ intervals that cover the set and on each of which the $n$th iterate is monotone 
 
 In 1970 Dinaburg expressed the entropy of a homeomorphism of a compact metric space through the metrics $d^T_n$ and their
 $\varepsilon$-entropy, and credited the idea to Kolmogorov, who had not published it (Theorem 1, p. 19 of {cite}`Dinaburg1970`). The proof
-appeared in 1971 (Theorem 1.2 of {cite}`Dinaburg1971`). In the same year Bowen defined the entropy of uniformly continuous maps of metric
-spaces, compact or not, by spanning and separated sets for compact subsets, compared the two kinds of numbers, and showed that uniformly
-equivalent metrics give the same entropy (Lemma 1, Definition 2, and Proposition 3, pp. 402–403 of {cite}`Bowen1971`). Hood carried this
-over to uniform spaces in 1974 and stated that on a compact uniform space one gets the entropy by open covers (Section 2, pp. 633–635 of
-{cite}`Hood1974`). Walters's book proves this for continuous maps of compact metric spaces (Theorems 7.7 and 7.8, pp. 173–174 of
-{cite}`Walters1982`). It also shows how the entropy depends on the metric: the map $x\mapsto2x$ of $(0,\infty)$ has an entropy of at least
-$\log2$ for the usual metric, and it is an isometry, with the entropy $0$, for another metric with the same topology (Remark 15, p. 171 of
-{cite}`Walters1982`). The statements for arbitrary maps and for arbitrary subsets of uniform spaces have the form that they have in Tau
-Ceti.
+appeared in 1971 (Theorem 1.2, p. 344 of {cite}`Dinaburg1971`). In the same year Bowen defined the entropy of a uniformly continuous map of
+a metric space, compact or not, as the supremum of its entropies on the compact subsets, which are computed by spanning or by separated
+sets. This number is the Bowen entropy ({prf:ref}`prop-entropy-metric`). On a space that is not compact it can be less than the entropy on
+the whole space, which this page writes as $h(T,X)$. Bowen compared the numbers of spanning and of separated sets, showed that uniformly
+equivalent metrics give the same Bowen entropy, and noted that on a compact metric space it is the entropy by open covers (Lemma 1,
+Definition 2, Proposition 3, and the remark after it, pp. 402–403 of {cite}`Bowen1971`). Hood carried this over to uniform spaces in 1974
+and stated the agreement with open covers for compact uniform spaces (Section 2, pp. 633–635 of {cite}`Hood1974`). Walters's book proves the
+agreement for continuous maps of compact metric spaces (Theorems 7.7 and 7.8, pp. 173–174 of {cite}`Walters1982`). It also shows how the
+Bowen entropy depends on the metric: for the map $x\mapsto2x$ of $(0,\infty)$ it is at least $\log2$ for the usual metric, and it is $0$ for
+another metric with the same topology, for which the map is an isometry (Remark 15, p. 171 of {cite}`Walters1982`). The statements for
+arbitrary maps and for arbitrary subsets of uniform spaces have the form that they have in Tau Ceti.
 
 In 1969 Keynes and Robertson characterised the expansive homeomorphisms of compact spaces by the existence of a generator, an open cover
 whose images under the powers of the homeomorphism separate the points, and proved that the entropy is given by this cover alone
 {cite:p}`KeynesRobertson1969`. We have not seen their paper, on which a preprint of Achigar reports (Section 4.3.1, pp. 22–23 of
-{cite}`Achigar2022`). Bowen called a continuous map of a compact metric space entropy-expansive if there is $\varepsilon>0$ such that the
-entropy is $0$ on every set of points whose orbits stay $\varepsilon$-close to a given orbit, and showed in 1972 that the entropy of such a
-map is the growth rate of the numbers $r_n(\varepsilon,X)$ for this $\varepsilon$ (Theorem 2.4, p. 327 of
+{cite}`Achigar2022`). Walters's book credits the characterisation to Reddy as well (Theorem 5.22, p. 139 of {cite}`Walters1982`). That the
+entropy of an expansive homeomorphism of a compact metric space is found at one fixed radius is credited by Bowen to Keynes and Robertson
+(pp. 323 and 328 of {cite}`Bowen1972EntropyExpansive`). Bowen called a continuous map of a compact metric space entropy-expansive if there
+is $\varepsilon>0$ such that the entropy is $0$ on every set of points whose orbits stay $\varepsilon$-close to a given orbit, and showed in
+1972 that the entropy of such a map is the growth rate of the numbers $r_n(\varepsilon,X)$ for this $\varepsilon$ (Theorem 2.4, p. 327 of
 {cite}`Bowen1972EntropyExpansive`). Walters's book treats expansive homeomorphisms of compact metric spaces with generators, obtains the
 entropy from spanning and from separated sets whose radius is less than a quarter of an expansive constant, and concludes that it is finite
-(Theorem 7.11 and Corollary 7.11.1, p. 177 of {cite}`Walters1982`). The inequality between the entropy of an expansive homeomorphism and the
-growth rate of the number of its periodic points is ascribed by Bowen and Walters to Conze, in 1968, among others {cite:p}`Conze1968`, (p.
-180 of {cite}`BowenWalters1972`); we have not seen Conze's note. Walters's book proves it for compact metric spaces (Theorem 8.16, p. 203 of
-{cite}`Walters1982`).
+(Theorem 7.11 and Corollary 7.11.1, p. 177 of {cite}`Walters1982`). The inequality between the entropy of an expansive homeomorphism of a
+compact metric space and the growth rate of the number of its periodic points is ascribed by Bowen and Walters to Conze, in 1968, among
+others {cite:p}`Conze1968`, (p. 180 of {cite}`BowenWalters1972`); we have not seen Conze's note. Walters's book proves it for compact metric
+spaces (Theorem 8.16, p. 203 of {cite}`Walters1982`).
 
 Bounds by the dimension and the expansion of a map are known since 1965 for the entropy with respect to an invariant measure. In that year
 Kushnirenko showed that a diffeomorphism of a compact $n$-dimensional Riemannian manifold that preserves the normalised Riemannian measure
 has finite entropy, at most $n$ times the logarithm of a bound for the factor by which it enlarges $(n-1)$-dimensional areas (Theorem 1, p.
 37 of {cite}`Kushnirenko1965`). Katok and Stepin wrote in 1967 that this was the first upper bound for the entropy of such maps (Section 12,
-p. 100 of {cite}`KatokStepin1967`). As Dinaburg reports, Krzyżewski proved in 1968 that the topological entropy of a homeomorphism of a
-smooth manifold that satisfies a Lipschitz condition is finite {cite:p}`Krzyzewski1968`, (p. 338 of {cite}`Dinaburg1971`); this note we have
-not seen. Bowen showed in 1971 that the entropy of a differentiable map $T$ of an $m$-dimensional Riemannian manifold is at most
-$\max(0,m\log\sup_x\|dT_x\|)$. For the proof compact sets are spanned by the images of grids whose mesh decreases exponentially with the
-length of the orbit segments (Proposition 12, pp. 407–408 of {cite}`Bowen1971`). {prf:ref}`prop-entropy-and-exponential-bounds` rests on the
-same idea, with covering numbers in place of grids. The bound by the upper box dimension, for Lipschitz maps of compact metric spaces, is
-stated in an article of Sun, which refers for it to the textbook of Katok and Hasselblatt {cite:p}`KatokHasselblatt1995` and ascribes it to
-Kushnirenko (Section 5, remark after Corollary 5.2 of {cite}`Sun2012`). We have not seen the textbook.
+p. 100 of {cite}`KatokStepin1967`). As Dinaburg reports in a paper on maps of compact spaces, Krzyżewski proved in 1968 that the topological
+entropy of a homeomorphism of a smooth manifold that satisfies a Lipschitz condition is finite {cite:p}`Krzyzewski1968`, (p. 338 of
+{cite}`Dinaburg1971`); this note we have not seen. Bowen showed in 1971 that the Bowen entropy of a differentiable map $T$ of an
+$m$-dimensional Riemannian manifold, compact or not, is at most $\max(0,m\log\sup_x\|dT_x\|)$. For the proof compact sets are spanned by the
+images of grids whose mesh decreases exponentially with the length of the orbit segments (Proposition 12, pp. 407–408 of {cite}`Bowen1971`).
+{prf:ref}`prop-entropy-and-exponential-bounds` rests on the same idea, with covering numbers in place of grids. The bound by the upper box
+dimension, for Lipschitz maps of compact metric spaces, is stated in an article of Sun, which refers for it to the textbook of Katok and
+Hasselblatt {cite:p}`KatokHasselblatt1995` and ascribes it to Kushnirenko (Section 5, remark after Corollary 5.2 of {cite}`Sun2012`). We
+have not seen the textbook.
 
 % formalisation-note
 
@@ -843,7 +876,8 @@ the dynamical pseudometrics in `TopologicalEntropy/DynamicalDistance.lean`, the 
 `Entropy/Topological/Metric.lean`, open covers in `Entropy/Topological/OpenCover.lean`, windows of times and the entropy at one scale in
 `TopologicalEntropy/Window.lean`, expansive maps in `Expansive/Entropy.lean`, and the bound for Lipschitz maps in `Entropy/Lipschitz.lean`.
 There separated sets are sets of points whose dynamical balls are pairwise disjoint. Separated sets in the sense of
-{prf:ref}`def-spanning-and-separated-sets`, monotone maps, the dependence on the metric, refinements of covers and the limits for joined
-covers, the topological invariance, the corollary on expansive maps by spanning sets, periodic points, maps whose distances grow at most
-exponentially, and the bounds by the metric dimension and in $\mathbb{R}^m$ are not in these files. The inequality from which
-{prf:ref}`cor-topological-invariance-of-entropy` follows is in Mathlib, and it is linked at {prf:ref}`cor-entropy-semiconjugacy`.
+{prf:ref}`def-spanning-and-separated-sets`, sets that are not totally bounded, monotone maps, the dependence on the metric, refinements of
+covers and the limits for joined covers, the topological invariance, the corollary on expansive maps by spanning sets, periodic points, maps
+whose distances grow at most exponentially, and the bounds by the metric dimension and in $\mathbb{R}^m$ are not in these files. The
+inequality from which {prf:ref}`cor-topological-invariance-of-entropy` follows is in Mathlib, and it is linked at
+{prf:ref}`cor-entropy-semiconjugacy`.

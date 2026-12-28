@@ -359,6 +359,9 @@ For $x\in X$ the restriction of $x|_U$ to $V$ is $x|_V$. The set $U$ has $|A|^{|
 $\{0,\dots,n-1\}$.
 :::
 
+For a one-sided or a two-sided subshift over a finite alphabet the exponential growth rate of $|W_n(X)|$ is the topological entropy
+({prf:ref}`thm-entropy-of-subshifts`).
+
 :::{prf:theorem} Subshifts, languages, and forbidden patterns
 :label: thm-subshifts-and-forbidden-patterns
 

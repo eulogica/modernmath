@@ -4,7 +4,7 @@ The topological entropy of a toral endomorphism, which measures how fast the num
 sum of the logarithms of the absolute values of the eigenvalues of its matrix that lie outside the closed unit disc. Each eigenvalue is
 counted with its multiplicity.
 
-For example, the cat map $(x,y)\mapsto(2x+y,x+y)$ of the two-dimensional torus has the entropy $\log\frac{3+\sqrt5}2$. Its matrix has the
+For example, the cat map $(x,y)\mapsto(2x+y,x+y)$ of the two-dimensional torus has entropy $\log\frac{3+\sqrt5}2$. Its matrix has the
 eigenvalues $\mu=\frac{3+\sqrt5}2>1$ and $\mu^{-1}$. The points whose images stay close to the images of a given point during the first $n$
 steps form a narrow strip, whose width decreases like $\mu^{-n}$. So the area of the strip decreases like $\mu^{-n}$, and the number of such
 strips that are needed to cover the torus grows like $\mu^n$.
@@ -36,19 +36,20 @@ $\log0=-\infty$ and $\log\infty=\infty$ are those of Page~\ref{sec:topological-e
 
 The points whose images stay close to the images of a given point during the first $n$ steps form a Bowen ball. For an endomorphism of a
 group with an invariant metric all Bowen balls with the same radius and the same $n$ are translates of each other. So they have the same
-measure for every invariant measure. If the whole group has the measure $1$, the reciprocal of the measure of a Bowen ball is, up to a
-change of the radius, the number of Bowen balls that are needed to cover the group.
+measure for every invariant measure. If the whole group has measure $1$, the reciprocal of the measure of a Bowen ball is, up to a change of
+the radius, the number of Bowen balls that are needed to cover the group.
 
 \begin{proposition}[Bowen balls of endomorphisms]\label{prop:bowen-balls-of-endomorphisms}
-\uses{def:topological-group, def:haar-measure, def:metric-topology}
+\uses{def:topological-group, def:metric-topology, def:borel-sets}
 Let $G$ be a topological group with the identity element $e$ whose topology is induced by a metric $\varrho$ with
 $\varrho(gx,gy)=\varrho(x,y)$ for all $g,x,y\in G$. Let $T\colon G\to G$ be a homomorphism, let $r>0$ and $n\in\mathbb{N}$, and for $x\in G$
 let
 \[
 D_n(x,r)=\{y\in G:\varrho(T^k(x),T^k(y))<r\text{ for }0\leq k<n\}.
 \]
-Then $D_n(x,r)=x\,D_n(e,r)$ for every $x\in G$. If $T$ is continuous and $\mu$ is a left invariant Borel measure on $G$, then the sets
-$D_n(x,r)$ with $x\in G$ are open and have the same measure.
+Then $D_n(x,r)=x\,D_n(e,r)$ for every $x\in G$. Let $T$ be continuous, and let $\mu$ be a \emph{left invariant} measure on the Borel sets of
+$G$, that is, $\mu(xB)=\mu(B)$ for all $x\in G$ and all Borel sets $B\subseteq G$. Then the sets $D_n(x,r)$ with $x\in G$ are open and have
+the same measure.
 \end{proposition}
 
 \begin{proof}
@@ -64,9 +65,9 @@ In the notation of Definition~\ref{def:dynamical-entourage} the set $D_n(x,r)$ i
 $U_r=\{(x,y):\varrho(x,y)<r\}$.
 
 \begin{proposition}[Nets, covers, and Bowen balls]\label{prop:nets-covers-and-bowen-balls}
-\uses{prop:bowen-balls-of-endomorphisms, def:dynamical-cover, def:haar-measure}
+\uses{prop:bowen-balls-of-endomorphisms, def:dynamical-cover}
 Let $G$, $\varrho$, and $D_n(x,r)$ be as in Proposition~\ref{prop:bowen-balls-of-endomorphisms}, let $T\colon G\to G$ be a continuous
-homomorphism, and let $\mu$ be a left invariant Borel measure on $G$ with $\mu(G)=1$. For $r>0$ let
+homomorphism, and let $\mu$ be a left invariant measure on the Borel sets of $G$ with $\mu(G)=1$. For $r>0$ let
 $U_r=\{(x,y)\in G\times G:\varrho(x,y)<r\}$. For all $n\in\mathbb{N}$ and $r>0$
 \[
 \begin{gathered}
@@ -80,8 +81,8 @@ where $\frac10=\infty$.
 \begin{proof}
 \uses{prop:covers-nets, prop:cover-numbers, prop:bowen-balls-of-endomorphisms}
 Let $c=\mu(D_n(e,r))$. This is the measure of $D_n(x,r)$ for every $x\in G$. If $s$ is a finite $(U_r,n)$-dynamical net, then the sets
-$D_n(x,r)$ with $x\in s$ are pairwise disjoint, and so $|s|\,c\leq1$. This is the first inequality. By the triangle inequality
-$U_r\circ U_r\subseteq U_{2r}$. So
+$D_n(x,r)$ with $x\in s$ are pairwise disjoint, and so $|s|\,c\leq1$. This is the first inequality. The relation $U_r$ is reflexive and
+symmetric, and by the triangle inequality $U_r\circ U_r\subseteq U_{2r}$. So
 \[
 \mathrm{cov}_n(T,G,U_{2r})\leq\mathrm{cov}_n(T,G,U_r\circ U_r)\leq\mathrm{net}_n(T,G,U_r)
 \]
@@ -91,9 +92,9 @@ the last inequality.
 \end{proof}
 
 \begin{proposition}[Entropy by Bowen balls]\label{prop:entropy-by-bowen-balls}
-\uses{prop:nets-covers-and-bowen-balls, def:topological-entropy}
-Under the hypotheses of Proposition~\ref{prop:nets-covers-and-bowen-balls}, and for the uniformity of the metric $\varrho$, the topological
-entropy of $T$ is
+\uses{prop:nets-covers-and-bowen-balls, def:topological-entropy, prop:metric-balls}
+Under the hypotheses of Proposition~\ref{prop:nets-covers-and-bowen-balls}, and for the uniformity of the metric $\varrho$
+(Proposition~\ref{prop:metric-balls}(5)), the topological entropy of $T$ is
 \[
 h(T,G)=\sup_{r>0}\ \limsup_{n\to\infty}\Bigl(-\frac1n\log\mu(D_n(e,r))\Bigr) .
 \]
@@ -101,13 +102,11 @@ The upper limit does not increase if $r$ is replaced by a larger number.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:nets-covers-and-bowen-balls, thm:entropy-nets, prop:cover-numbers, prop:entropy-basic, prop:metric-balls}
+\uses{prop:nets-covers-and-bowen-balls, thm:entropy-over-small-radii}
 Let $b(r)$ be the upper limit. If $r\leq r'$, then $D_n(e,r)\subseteq D_n(e,r')$, and so $b(r)\geq b(r')$. By
-Proposition~\ref{prop:nets-covers-and-bowen-balls} we have $h_{\mathrm{net}}(T,G,U_r)\leq b(r)\leq h_{\mathrm{cov}}(T,G,U_r)$. The sets
-$U_r$ form a fundamental system of entourages (Proposition~\ref{prop:metric-balls}(5)). So $h(T,G)$ is the supremum of the numbers
-$h_{\mathrm{cov}}(T,G,U_r)$ by Proposition~\ref{prop:entropy-basic}(4). It is also the supremum of the numbers $h_{\mathrm{net}}(T,G,U_r)$
-by Theorem~\ref{thm:entropy-nets}, since $h_{\mathrm{net}}(T,G,U)\leq h_{\mathrm{net}}(T,G,U_r)$ for $U_r\subseteq U$
-(Proposition~\ref{prop:cover-numbers}(1)).
+Proposition~\ref{prop:nets-covers-and-bowen-balls} we have $h_{\mathrm{net}}(T,G,U_r)\leq b(r)\leq h_{\mathrm{cov}}(T,G,U_r)$. Both bounds
+converge to $h(T,G)$ for $r\to0$ (Theorem~\ref{thm:entropy-over-small-radii}). So $h(T,G)$ is the limit of $b(r)$ for $r\to0$, and since $b$
+is nonincreasing, this limit is the supremum.
 \end{proof}
 
 \subsection{Volumes of Bowen balls}\label{sec:et-volumes}
@@ -164,7 +163,8 @@ $\operatorname{vol}(B_n)\leq C\,D^{-n}$ for all $n\geq1$, and
 
 \begin{proof}
 \uses{lem:lower-bound-for-volumes-of-bowen-balls, lem:splitting-by-the-eigenvalues, cor:trace-determinant-eigenvalues,
-  prop:determinant-endomorphism, thm:linear-images-of-lebesgue-measure, thm:finite-dimensional-norms}
+  prop:determinant-endomorphism, thm:linear-images-of-lebesgue-measure, thm:finite-dimensional-norms,
+  thm:lebesgue-measure-on-euclidean-space}
 For $d=0$ all volumes are $1$, and $D=1$. Let $d\geq1$, let $\mathbb{R}^d=S\oplus U$ be the splitting of
 Lemma~\ref{lem:splitting-by-the-eigenvalues}, and let $g$ be the restriction of $M$ to $U$. By
 Corollary~\ref{cor:trace-determinant-eigenvalues}, applied to a matrix of $g$ over $\mathbb{C}$, we have $|\det g|=D$, and so $g$ is
@@ -172,7 +172,7 @@ bijective. The linear map $L\colon\mathbb{R}^d\to\mathbb{R}^d$ with $L(y+z)=y+g(
 (Proposition~\ref{prop:determinant-endomorphism}(4)). The projections of $\mathbb{R}^d$ onto $S$ and $U$ are continuous
 (Theorem~\ref{thm:finite-dimensional-norms}). So there is $\kappa\geq1$ with $\|y\|\leq\kappa\|y+z\|$ and $\|z\|\leq\kappa\|y+z\|$ for all
 $y\in S$ and $z\in U$. Let $E$ be the set of the vectors $y+z$ with $y\in S$, $z\in U$, $\|y\|<\kappa r$, and $\|z\|<\kappa r$. This set is
-open and bounded, and so $\operatorname{vol}(E)$ is finite.
+open and bounded, and so $\operatorname{vol}(E)$ is finite (Theorem~\ref{thm:lebesgue-measure-on-euclidean-space}(1)).
 
 Let $n\geq1$, and let $x=y+z\in B_n$ with $y\in S$ and $z\in U$. Then $\|y\|\leq\kappa\|x\|<\kappa r$. The component of $M^{n-1}x$ in $U$ is
 $g^{n-1}(z)$, and so $\|g^{n-1}(z)\|\leq\kappa\|M^{n-1}x\|<\kappa r$. Hence $L^{n-1}(x)=y+g^{n-1}(z)$ is in $E$. So
@@ -278,7 +278,7 @@ $A$ need not be bounded, as for the map $(u,v)\mapsto(u+v,v)$.
 Let $A\in M_d(\mathbb{Z})$.
 \begin{enumerate}
 \item If $d\geq1$ and $T_A$ is ergodic for the Haar measure, then $h(T_A,\mathbb{T}^d)>0$.
-\item Let no eigenvalue of $A$ have the absolute value $1$. For every $n\geq1$ the number $p_n$ of the points $u\in\mathbb{T}^d$ with
+\item Let no eigenvalue of $A$ have absolute value $1$. For every $n\geq1$ the number $p_n$ of the points $u\in\mathbb{T}^d$ with
   $T_A^n(u)=u$ is finite, and $\frac1n\log p_n\to h(T_A,\mathbb{T}^d)$ for $n\to\infty$.
 \end{enumerate}
 \end{corollary}
@@ -298,7 +298,8 @@ $\sum_{|\mu_i|>1}\log|\mu_i|$, which is the entropy by Theorem~\ref{thm:entropy-
 \end{proof}
 
 If there are eigenvalues of absolute value $1$ that are not roots of unity, the numbers $|1-\mu_i^n|$ are small for some $n$, and this
-argument does not apply.
+argument does not apply. For every expansive map of a metric space the upper limit of the numbers $\frac1n\log p_n$ is at most the
+topological entropy (Proposition~\ref{prop:periodic-points-and-entropy}).
 
 \subsection{Examples}\label{sec:et-examples}
 
@@ -308,7 +309,7 @@ argument does not apply.
 \item The topological entropy of the cat map is $\log\frac{3+\sqrt5}2$.
 \item Let $m\neq0$ be an integer. The topological entropy of the map $u\mapsto mu$ of $\mathbb{T}^d$ is $d\log|m|$.
 \item The map $(u,v)\mapsto(2u,0)$ of $\mathbb{T}^2$ into itself is not surjective, and its topological entropy is $\log2$.
-\item The toral automorphism $(u,v)\mapsto(u+v,v)$ of $\mathbb{T}^2$ has the topological entropy $0$, although none of its powers with an
+\item The toral automorphism $(u,v)\mapsto(u+v,v)$ of $\mathbb{T}^2$ has topological entropy $0$, although none of its powers with an
   exponent $n\geq1$ is the identity.
 \item The topological entropy of the ergodic toral automorphism of $\mathbb{T}^4$ in
   Example~\ref{ex:ergodic-automorphism-with-unit-eigenvalues} is $\log\mu$, where $\mu>1$ is the larger solution of the equation
@@ -322,7 +323,7 @@ In each case we apply Theorem~\ref{thm:entropy-of-toral-endomorphisms} to the ma
 
 (1) By Example~\ref{ex:cat-map} the eigenvalues are $\frac{3+\sqrt5}2>1$ and $\frac{3-\sqrt5}2<1$.
 
-(2) The matrix is $m1$, and its only eigenvalue is $m$, with the multiplicity $d$. For $|m|=1$ the sum in the theorem is empty, and
+(2) The matrix is $m1$, and its only eigenvalue is $m$, with multiplicity $d$. For $|m|=1$ the sum in the theorem is empty, and
 $d\log|m|=0$.
 
 (3) The eigenvalues of the matrix with the rows $(2,0)$ and $(0,0)$ are $2$ and $0$. The point $(0,\frac12+\mathbb{Z})$ is not in the image.
@@ -333,15 +334,20 @@ $d\log|m|=0$.
 are the solutions of the equation, and two eigenvalues of absolute value $1$.
 \end{proof}
 
+For the doubling map of the circle, the case $m=2$ and $d=1$ of (2), Theorem~\ref{thm:entropy-of-the-doubling-map} has a proof by binary
+expansions.
+
 \history
 
 The entropy of measure-preserving maps was computed for toral automorphisms before topological entropy was defined. In a paper of 1959,
 which we have not seen, Sinai found it for automorphisms of the two-dimensional torus, with respect to the Haar measure \cite{Sinai1959}.
 This is reported by Rokhlin, whose paper of 1961 adds the endomorphisms of this torus that are given by a matrix both of whose eigenvalues
-have an absolute value greater than $1$: their entropy is $\log|\det A|$ \cite[p.~517]{Rokhlin1961}. Arnold and Avez state Sinai's formula
-for the ergodic automorphisms with the determinant $1$, and the general formula, with the sum over the eigenvalues outside the unit disc,
-for an ergodic automorphism of a torus of any dimension whose matrix has distinct eigenvalues. For the latter they refer to a paper of Genis
-\cite{Genis1961}, which we have not seen either, and to a correction of its proof by Abramov \cite[Example~12.29, p.~43]{ArnoldAvez1968}.
+have an absolute value greater than $1$: their entropy is $\log|\det A|$ \cite[p.~517]{Rokhlin1961}. A note of Genis of 1961 ends with a
+theorem on the entropy of every ergodic automorphism of a torus, without a proof, and says that Sinai had proved a special case
+\cite[Theorem~4, p.~993]{Genis1961}. Arnold and Avez state Sinai's formula for the ergodic automorphisms with determinant $1$, and the
+general formula, with the sum over the eigenvalues outside the unit disc, for an ergodic automorphism of a torus of any dimension whose
+matrix has distinct eigenvalues. For the latter they refer to Genis and to a correction of the proof by Abramov \cite[Example~12.29,
+p.~43]{ArnoldAvez1968}.
 
 Adler, Konheim, and McAndrew, who introduced topological entropy in 1965, computed it for the automorphisms of the two-dimensional torus
 whose matrix has two linearly independent real eigenvectors. They cover the plane by parallelograms with sides parallel to these
