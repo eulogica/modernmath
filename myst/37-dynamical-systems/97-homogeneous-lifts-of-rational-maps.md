@@ -2,18 +2,19 @@
 # Homogeneous lifts of rational maps
 
 A rational map of the projective line over a field is given by two homogeneous polynomials of the same degree in two variables without a
-common zero. Such a pair is a homogeneous lift of the map. It is a map of the plane into itself, and it can be iterated without denominators
-and without the point at infinity. For example, the map $t\mapsto t^2+c$ has the lift $(X^2+cY^2,Y^2)$, and the $n$-th iterate of this pair
-is a lift of the $n$-th iterate of the map.
+common factor. Such a pair is a homogeneous lift of the map. It is a map of the plane into itself, and it can be iterated without
+denominators and without the point at infinity. For example, the map $t\mapsto t^2+c$ has the lift $(X^2+cY^2,Y^2)$, and the $n$-th iterate
+of this pair is a lift of the $n$-th iterate of the map.
 
-That two forms have no common zero is expressed by one number, their resultant. This page contains, as its main results, the theorem that
+Whether two forms have a common factor is decided by one number, their resultant. This page contains, as its main results, the theorem that
 every form of a certain degree, multiplied by the resultant of two forms, is a combination of these forms
-({prf:ref}`thm-multiples-of-the-resultant`); the theorem that two forms over a field have a common zero in some extension if and only if
-their resultant is $0$ ({prf:ref}`thm-resultants-and-common-zeros`); the correspondence between homogeneous lifts and quotients of coprime
-polynomials ({prf:ref}`thm-lifts-and-rational-functions`); the uniqueness of the lift up to a factor over an infinite field
-({prf:ref}`thm-uniqueness-of-homogeneous-lifts`); the theorems that composites of lifts are lifts, with the product of the degrees as degree
-({prf:ref}`thm-composition-of-homogeneous-lifts`), and that a rational map of degree $d\geq2$ has at most $d^n+1$ periodic points of period
-$n$ for each $n\geq1$ ({prf:ref}`thm-number-of-fixed-points-of-rational-maps`); the growth of the values of a lift for an absolute value
+({prf:ref}`thm-multiples-of-the-resultant`); the theorem that two forms over a field, not both of degree $0$, have a common zero different
+from the origin over an algebraically closed extension if and only if their resultant is $0$ ({prf:ref}`thm-resultants-and-common-zeros`);
+the correspondence between homogeneous lifts and quotients of coprime polynomials ({prf:ref}`thm-lifts-and-rational-functions`); the
+uniqueness of the lift up to a factor over an infinite field ({prf:ref}`thm-uniqueness-of-homogeneous-lifts`); the theorems that composites
+of lifts are lifts, with the product of the degrees as degree ({prf:ref}`thm-composition-of-homogeneous-lifts`), and that a rational map of
+degree $d\geq2$ has at most $d^n+1$ periodic points of period $n$ for each $n\geq1$
+({prf:ref}`thm-number-of-fixed-points-of-rational-maps`); the growth of the values of a lift for an absolute value
 ({prf:ref}`thm-growth-of-homogeneous-lifts`); and, for a map with good reduction, the theorem that reduction commutes with evaluation and
 composition ({prf:ref}`thm-good-reduction`), so that the periods of the reduced points divide the periods of the points
 ({prf:ref}`cor-reduction-of-preperiodic-points`).
@@ -104,7 +105,7 @@ Let $M$ be the matrix in {prf:ref}`def-resultant-of-binary-forms`, and let $h$ b
 $\operatorname{adj}(M)h$ is as required.
 :::
 
-For forms over a field the resultant decides whether there is a common zero. We use the linear factors of a form.
+For forms over a field the resultant decides whether there is a common zero different from the origin. We use the linear factors of a form.
 
 :::{prf:lemma} Linear factors of a binary form
 :label: lem-linear-factors-of-binary-forms

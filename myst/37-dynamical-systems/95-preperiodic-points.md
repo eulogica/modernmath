@@ -240,11 +240,11 @@ Conversely let $g^n=1$ with $n\geq1$. Then every power of $g$ is one of the elem
 finite, and $g$ is preperiodic by {prf:ref}`prop-finite-forward-orbits`(2).
 :::
 
-For $d=1$ every element is a fixed point, and for $d=0$ every element is sent to the fixed point $1$. So the condition $d\geq2$ is
-necessary. Without cancellation an element $e\neq1$ with $e^2=e$ is a fixed point of the map, but it does not have finite order. For an
-element $g$ of an arbitrary semigroup, and $d\geq2$, the same argument shows that $g$ is a preperiodic point of $x\mapsto x^d$ if and only
-if $g$ has only finitely many powers: if $g^a=g^b$ with $1\leq a<b$, then $g^k=g^{k-(b-a)}$ for all $k\geq b$, and so every power of $g$ is
-one of the elements $g,g^2,\dots,g^{b-1}$. For the group $\mathbb{R}/\mathbb{Z}$ and $d=2$ the theorem is
+For $d=1$ every element is a fixed point, and for $d=0$ every element is sent to the fixed point $1$. So the condition $d\geq2$ is necessary
+if $M$ has elements of infinite order. Without cancellation an element $e\neq1$ with $e^2=e$ is a fixed point of the map, but it does not
+have finite order. For an element $g$ of an arbitrary semigroup, and $d\geq2$, the same argument shows that $g$ is a preperiodic point of
+$x\mapsto x^d$ if and only if $g$ has only finitely many powers: if $g^a=g^b$ with $1\leq a<b$, then $g^k=g^{k-(b-a)}$ for all $k\geq b$,
+and so every power of $g$ is one of the elements $g,g^2,\dots,g^{b-1}$. For the group $\mathbb{R}/\mathbb{Z}$ and $d=2$ the theorem is
 {prf:ref}`prop-finite-orbits-of-the-doubling-map`.
 
 :::{prf:proposition} Preperiods and periods of power maps
@@ -266,9 +266,9 @@ $l\geq1$, and that $n''$ divides $d^k$ for large $k$. Moreover $n'$ is coprime t
 
 Let $k\in\mathbb{N}$ and $l\geq1$. Then $f^{k+l}(g)=f^k(g)$ if and only if $n'n''$ divides $d^k(d^l-1)$. By
 {prf:ref}`prop-coprime-divisibility`(2) and (3) this holds if and only if $n'$ divides $d^l-1$ and $n''$ divides $d^k$. The first condition
-holds exactly for the multiples $l$ of the order of $d$ modulo $n'$. So $f^k(g)$ is periodic if and only if $n''$ divides $d^k$, and then
-its minimal period is this order. The condition that $n''$ divides $d^k$ means that $n$ divides $d^kn'$, and it holds for large $k$. For
-$k=0$ it means that $n=n'$, that is, that $n$ and $d$ are coprime.
+holds exactly for the multiples $l$ of the order of $d$ modulo $n'$ ({prf:ref}`prop-order-properties`(1)). So $f^k(g)$ is periodic if and
+only if $n''$ divides $d^k$, and then its minimal period is this order. The condition that $n''$ divides $d^k$ means that $n$ divides
+$d^kn'$, and it holds for large $k$. For $k=0$ it means that $n=n'$, that is, that $n$ and $d$ are coprime.
 :::
 
 (sec-pre-periodic-orbits)=
@@ -492,5 +492,5 @@ The formalisation links on this page point to Tau Ceti and, for periodic orbits,
 `Finite.lean`, `PeriodicPair.lean`, `Chain.lean`, and `Bool.lean` of the directory `TauCeti/Dynamics/PeriodicPts` (all by the Tau Ceti
 contributors), and in Mathlib the file is `Mathlib/Dynamics/PeriodicPts/Defs.lean`, where the periodic orbit of a point is a cyclic list.
 Tau Ceti has no name for the preperiod and the eventual period. So {prf:ref}`thm-shape-of-a-finite-orbit` and
-{prf:ref}`prop-rules-for-preperiods` have no complete counterparts there. For the theorems on finite sets and on power maps, the proofs on
-this page use {prf:ref}`thm-shape-of-a-finite-orbit` where Tau Ceti argues directly.
+{prf:ref}`prop-rules-for-preperiods` have no complete counterparts there. For the theorems on finite sets, the proofs on this page use
+{prf:ref}`thm-shape-of-a-finite-orbit` where Tau Ceti argues directly.
