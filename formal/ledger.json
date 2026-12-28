@@ -17724,6 +17724,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Adjunction.preservesLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/AdjunctionPreserves.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:adjoints-preserve-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.preservesRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/AdjunctionPreserves.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:adjoints-preserve-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Adjunction.rightAdjointUniq",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Unique.lean",
@@ -17803,6 +17829,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Arrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Arrow.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "def:comma-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Aut",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Endomorphism.lean",
@@ -17810,6 +17849,58 @@
   "line": 122,
   "labels": [
    "def:special-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "thm:adjoints-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsAbsKan.adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "def",
+  "line": 105,
+  "labels": [
+   "thm:adjoints-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.LeftExtension.IsKan.adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "thm:adjoints-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.isLeftAdjoint_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:adjoints-as-kan"
   ],
   "sha256": null,
   "group": 2,
@@ -17868,6 +17959,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.CategoryOfElements.costructuredArrowYonedaEquivalence",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Elements.lean",
+  "kind": "alias",
+  "line": 457,
+  "labels": [
+   "def:presheaf-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Basic.lean",
+  "kind": "structure",
+  "line": 67,
+  "labels": [
+   "def:comma-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.coconeOfPreservesIsColimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Comma.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "prop:comma-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.coneOfPreservesIsLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Comma.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "prop:comma-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.fst",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Basic.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:comma-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.hasColimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Comma.lean",
+  "kind": "instance",
+  "line": 182,
+  "labels": [
+   "prop:comma-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.hasColimitsOfSize",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Comma.lean",
+  "kind": "instance",
+  "line": 189,
+  "labels": [
+   "prop:comma-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.hasLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Comma.lean",
+  "kind": "instance",
+  "line": 167,
+  "labels": [
+   "prop:comma-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.hasLimitsOfSize",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Comma.lean",
+  "kind": "instance",
+  "line": 174,
+  "labels": [
+   "prop:comma-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Comma.natTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Basic.lean",
+  "kind": "def",
+  "line": 153,
+  "labels": [
+   "def:comma-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CommaMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Basic.lean",
+  "kind": "structure",
+  "line": 91,
+  "labels": [
+   "def:comma-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.ComposableArrows.Exact",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ExactSequence.lean",
@@ -17881,6 +18115,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ConnectedComponents",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ConnectedComponents.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:connected-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ConnectedComponents.Component",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ConnectedComponents.lean",
+  "kind": "abbrev",
+  "line": 91,
+  "labels": [
+   "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Coreflective",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Adjunction/Reflective.lean",
@@ -17888,6 +18148,19 @@
   "line": 180,
   "labels": [
    "def:reflective-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.CostructuredArrow.toOverCompOverEquivPresheafCostructuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean",
+  "kind": "def",
+  "line": 617,
+  "labels": [
+   "thm:slice-of-presheaves"
   ],
   "sha256": null,
   "group": 2,
@@ -17920,6 +18193,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.DinatTrans",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/DinatTrans.lean",
+  "kind": "structure",
+  "line": 39,
+  "labels": [
+   "def:dinatural-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.EffectiveEquivalenceRelation",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
@@ -17940,6 +18226,32 @@
   "line": 271,
   "labels": [
    "def:barr-exact-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.enrichedHom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "abbrev",
+  "line": 63,
+  "labels": [
+   "thm:natural-transformations-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Enriched.FunctorCategory.homEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Enriched/FunctorCategory.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "thm:natural-transformations-end"
   ],
   "sha256": null,
   "group": 2,
@@ -18234,12 +18546,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.DenseAt",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/DenseAt.lean",
+  "kind": "abbrev",
+  "line": 52,
+  "labels": [
+   "def:dense-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.Elements",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Elements.lean",
   "kind": "structure",
   "line": 50,
   "labels": [
+   "def:presheaf-elements",
    "def:universal-element"
   ],
   "sha256": null,
@@ -18280,6 +18606,32 @@
   "line": 157,
   "labels": [
    "prop:category-of-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Elements.isColimitShrinkYonedaCocone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/DenseAtYoneda.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "thm:density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Elements.isColimitYonedaCocone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/DenseAtYoneda.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "thm:density"
   ],
   "sha256": null,
   "group": 2,
@@ -18338,6 +18690,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.Final",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "class",
+  "line": 95,
+  "labels": [
+   "def:final-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Final.coconesEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "def",
+  "line": 276,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Final.colimitCompCoyonedaIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "def",
+  "line": 501,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Final.colimitIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "def",
+  "line": 343,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Final.colimit_pre_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "instance",
+  "line": 331,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Final.hasColimit_comp_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "lemma",
+  "line": 383,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Final.isColimitWhiskerEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "def",
+  "line": 287,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Final.zigzag_of_eqvGen_colimitTypeRel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "lem:hom-colimit-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.Full",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/FullyFaithful.lean",
@@ -18358,6 +18814,58 @@
   "line": 132,
   "labels": [
    "def:full-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.HasPointwiseLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "abbrev",
+  "line": 54,
+  "labels": [
+   "def:pointwise-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Initial",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "class",
+  "line": 103,
+  "labels": [
+   "def:final-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Initial.isLimitWhiskerEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "def",
+  "line": 638,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Initial.limitIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "def",
+  "line": 694,
+  "labels": [
+   "thm:final-functor-colimits"
   ],
   "sha256": null,
   "group": 2,
@@ -18390,6 +18898,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsDense",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Dense.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "def:dense-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsEquivalence",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Equivalence.lean",
@@ -18416,6 +18937,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.IsLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "class",
+  "line": 177,
+  "labels": [
+   "def:kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.IsLocalization",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
@@ -18436,6 +18970,19 @@
   "line": 515,
   "labels": [
    "def:representable-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.IsRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "class",
+  "line": 79,
+  "labels": [
+   "def:kan-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -18488,6 +19035,71 @@
   "line": 202,
   "labels": [
    "def:lax-monoidal-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LeftExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "abbrev",
+  "line": 56,
+  "labels": [
+   "def:kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "abbrev",
+  "line": 329,
+  "labels": [
+   "def:pointwise-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.isIso_hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "lemma",
+  "line": 390,
+  "labels": [
+   "prop:kan-fully-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.isLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "lemma",
+  "line": 381,
+  "labels": [
+   "thm:pointwise-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.LeftExtension.coconeAt",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "def",
+  "line": 226,
+  "labels": [
+   "def:pointwise-kan-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -18559,6 +19171,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.RightExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "abbrev",
+  "line": 51,
+  "labels": [
+   "def:kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "abbrev",
+  "line": 501,
+  "labels": [
+   "def:pointwise-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isIso_hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "lemma",
+  "line": 561,
+  "labels": [
+   "prop:kan-fully-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "lemma",
+  "line": 552,
+  "labels": [
+   "thm:pointwise-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.RightExtension.coneAt",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "def",
+  "line": 405,
+  "labels": [
+   "def:pointwise-kan-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.additive_of_preservesBinaryBiproducts",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean",
@@ -18611,6 +19288,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.colimitIsoOfIsLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "def",
+  "line": 893,
+  "labels": [
+   "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.coreflective'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "instance",
+  "line": 271,
+  "labels": [
+   "prop:kan-fully-faithful",
+   "prop:presheaf-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.corepresentableByEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -18637,6 +19341,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.denseAtEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/DenseAt.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:dense-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.exact_tfae",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean",
@@ -18651,6 +19368,175 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.final_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "instance",
+  "line": 838,
+  "labels": [
+   "prop:final-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_fromPUnit_of_isTerminal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "lemma",
+  "line": 912,
+  "labels": [
+   "prop:final-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_iff_comp_final_full_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 892,
+  "labels": [
+   "prop:final-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_iff_isFiltered_structuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "thm:final-functor-filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_iff_isIso_colimit_pre",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 511,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_iff_of_isFiltered",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "thm:final-functor-filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_of_adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:final-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_of_colimit_comp_coyoneda_iso_pUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "thm:final-functor-colimits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_of_comp_full_faithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 787,
+  "labels": [
+   "prop:final-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_of_comp_full_faithful'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 883,
+  "labels": [
+   "prop:final-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_of_exists_of_isFiltered_of_fullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "cor:final-full-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_of_final_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 859,
+  "labels": [
+   "prop:final-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.final_of_isRightAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "instance",
+  "line": 154,
+  "labels": [
+   "prop:final-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.hom",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Functor/Hom.lean",
@@ -18658,6 +19544,32 @@
   "line": 35,
   "labels": [
    "def:hom-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homEquivOfIsLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "def",
+  "line": 209,
+  "labels": [
+   "prop:kan-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.homEquivOfIsRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "prop:kan-adjunction"
   ],
   "sha256": null,
   "group": 2,
@@ -18703,6 +19615,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.initial_comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "instance",
+  "line": 855,
+  "labels": [
+   "prop:final-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.initial_of_adjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:final-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isColimitCoconeOfIsLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "def",
+  "line": 875,
+  "labels": [
+   "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isDense_iff_fullyFaithful_restrictedYoneda",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/DenseIff.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "prop:dense-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isDense_iff_nonempty_isPointwiseLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Dense.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:dense-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.isEquivalence_iff_isIso_mapSkeleton",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Skeletal.lean",
@@ -18723,6 +19700,86 @@
   "line": 77,
   "labels": [
    "prop:skeleton-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.isLimitConeOfIsRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "def",
+  "line": 927,
+  "labels": [
+   "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.lan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "prop:kan-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.lanAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "cor:kan-existence",
+   "prop:kan-adjunction",
+   "prop:presheaf-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.lanCompColimIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "thm:colimits-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.leftKanExtensionUnique",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "def",
+  "line": 250,
+  "labels": [
+   "prop:kan-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.limitIsoOfIsRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
+  "kind": "def",
+  "line": 945,
+  "labels": [
+   "thm:colimits-as-kan"
   ],
   "sha256": null,
   "group": 2,
@@ -18762,6 +19819,60 @@
   "line": 501,
   "labels": [
    "prop:functors-preserve-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.pointwiseLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "def",
+  "line": 574,
+  "labels": [
+   "cor:kan-existence",
+   "thm:pointwise-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.pointwiseLeftKanExtensionIsPointwiseLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "def",
+  "line": 613,
+  "labels": [
+   "thm:pointwise-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.pointwiseRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "def",
+  "line": 677,
+  "labels": [
+   "cor:kan-existence",
+   "thm:pointwise-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.pointwiseRightKanExtensionIsPointwiseRightKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
+  "kind": "def",
+  "line": 716,
+  "labels": [
+   "thm:pointwise-kan"
   ],
   "sha256": null,
   "group": 2,
@@ -18822,6 +19933,48 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.ran",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "def",
+  "line": 286,
+  "labels": [
+   "prop:kan-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.ranAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "def",
+  "line": 333,
+  "labels": [
+   "cor:kan-existence",
+   "prop:kan-adjunction",
+   "prop:presheaf-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.reflective'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
+  "kind": "instance",
+  "line": 422,
+  "labels": [
+   "prop:kan-fully-faithful",
+   "prop:presheaf-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.reprx",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -18842,6 +19995,19 @@
   "line": 98,
   "labels": [
    "prop:direct-inverse-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.toProfunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Basic.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "def:profunctor"
   ],
   "sha256": null,
   "group": 2,
@@ -18992,6 +20158,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.IsConnected",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "class",
+  "line": 76,
+  "labels": [
+   "def:connected-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsConnected.of_any_functor_const_on_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.IsEffectiveEquivalenceRelation",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
@@ -19038,6 +20230,32 @@
   "line": 482,
   "labels": [
    "def:filtered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.of_exists_of_isFiltered_of_fullyFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Filtered/Final.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "cor:final-full-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsFiltered.of_final",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final.lean",
+  "kind": "theorem",
+  "line": 1005,
+  "labels": [
+   "thm:final-functor-filtered"
   ],
   "sha256": null,
   "group": 2,
@@ -19131,6 +20349,253 @@
   "line": 104,
   "labels": [
    "def:barr-exact-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPreconnected",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "class",
+  "line": 61,
+  "labels": [
+   "def:connected-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean",
+  "kind": "structure",
+  "line": 61,
+  "labels": [
+   "def:cartesian-square"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.isIso_fst_of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.isIso_snd_of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.mono_fst_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 133,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.mono_snd_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.of_horiz_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.of_vert_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.paste_horiz_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:pullback-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPullback.paste_vert_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:pullback-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean",
+  "kind": "structure",
+  "line": 78,
+  "labels": [
+   "def:cartesian-square"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.epi_inl_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 506,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.epi_inr_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 512,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.isIso_inl_of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 515,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.isIso_inr_of_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "lemma",
+  "line": 521,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.of_horiz_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.of_vert_isIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 674,
+  "labels": [
+   "prop:pullback-stability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.paste_horiz_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 614,
+  "labels": [
+   "thm:pullback-pasting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.IsPushout.paste_vert_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
+  "kind": "theorem",
+  "line": 608,
+  "labels": [
+   "thm:pullback-pasting"
   ],
   "sha256": null,
   "group": 2,
@@ -19410,6 +20875,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.Cowedge",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "abbrev",
+  "line": 143,
+  "labels": [
+   "def:dinatural-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.Fork",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean",
@@ -19462,6 +20940,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.HasCoend",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "abbrev",
+  "line": 284,
+  "labels": [
+   "def:end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.HasCoproducts",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/Products.lean",
@@ -19469,6 +20960,19 @@
   "line": 490,
   "labels": [
    "def:grothendieck-axioms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.HasEnd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "abbrev",
+  "line": 209,
+  "labels": [
+   "def:end"
   ],
   "sha256": null,
   "group": 2,
@@ -19664,6 +21168,32 @@
   "line": 190,
   "labels": [
    "thm:interchange-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsLimit.pullbackConeEquivBinaryFanFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "thm:slice-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.IsLimit.pullbackConeEquivBinaryFanInverse",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "thm:slice-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -19919,6 +21449,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.Types.coend",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Types/End.lean",
+  "kind": "abbrev",
+  "line": 52,
+  "labels": [
+   "prop:ends-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Types.coendRel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Types/End.lean",
+  "kind": "inductive",
+  "line": 36,
+  "labels": [
+   "prop:ends-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Types.cowedgeIsColimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Types/End.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:ends-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Types.end_",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Types/End.lean",
+  "kind": "abbrev",
+  "line": 119,
+  "labels": [
+   "prop:ends-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Types.isColimitPUnitCocone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/IsConnected.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "prop:connected-constant-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Types.isConnected_iff_colimit_constPUnitFunctor_iso_pUnit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/IsConnected.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:connected-constant-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Types.isConnected_iff_isColimit_pUnitCocone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/IsConnected.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:connected-constant-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Types.wedgeIsLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Types/End.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "prop:ends-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Wedge",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "abbrev",
+  "line": 77,
+  "labels": [
+   "def:dinatural-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.coend",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "def:end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.coend.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 324,
+  "labels": [
+   "prop:ends-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.coend.ι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 293,
+  "labels": [
+   "def:end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.coend.ι_map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "prop:ends-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.coendFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 347,
+  "labels": [
+   "prop:ends-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.colimitHomIsoLimitYoneda",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/IndYoneda.lean",
@@ -20004,6 +21716,71 @@
   "line": 608,
   "labels": [
    "prop:limits-as-adjoints"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.endFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 274,
+  "labels": [
+   "prop:ends-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.end_",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 214,
+  "labels": [
+   "def:end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.end_.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 248,
+  "labels": [
+   "prop:ends-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.end_.map_π",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "lemma",
+  "line": 256,
+  "labels": [
+   "prop:ends-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.end_.π",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 218,
+  "labels": [
+   "def:end"
   ],
   "sha256": null,
   "group": 2,
@@ -20205,6 +21982,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.isColimitConstCocone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Connected.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "prop:connected-constant-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isLimitConstCone",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Connected.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "prop:connected-constant-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.isPullback_equalizer_prod",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equalizer.lean",
@@ -20277,6 +22080,45 @@
   "line": 425,
   "labels": [
    "thm:interchange-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.multicospanIndexEnd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "prop:ends-as-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.multispanIndexCoend",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "prop:ends-as-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.pullbackConeEquivBinaryFan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "thm:slice-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -21077,6 +22919,318 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Over",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:slice-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.ConstructProducts.conesEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean",
+  "kind": "def",
+  "line": 309,
+  "labels": [
+   "thm:slice-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.createsColimitsOfSize",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Over.lean",
+  "kind": "instance",
+  "line": 56,
+  "labels": [
+   "thm:slice-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.createsLimitsOfShapeForgetOfIsConnected",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean",
+  "kind": "instance",
+  "line": 145,
+  "labels": [
+   "prop:slice-connected-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.epi_left_of_epi",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Over.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:slice-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.epi_of_epi_left",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:slice-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.equivalenceOfIsTerminal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 506,
+  "labels": [
+   "prop:slice-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "def:slice-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.forgetAdjStar",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.forget_reflects_iso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "instance",
+  "line": 291,
+  "labels": [
+   "prop:slice-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.hasFiniteLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Basic.lean",
+  "kind": "instance",
+  "line": 41,
+  "labels": [
+   "thm:slice-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.hasLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Basic.lean",
+  "kind": "instance",
+  "line": 46,
+  "labels": [
+   "thm:slice-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.hasLimitsOfShape_of_isConnected",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean",
+  "kind": "instance",
+  "line": 155,
+  "labels": [
+   "prop:slice-connected-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.iteratedSliceEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 369,
+  "labels": [
+   "prop:slice-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 197,
+  "labels": [
+   "def:slice-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.mapPullbackAdj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.mkIdTerminal",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 295,
+  "labels": [
+   "prop:slice-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.mono_left_of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "instance",
+  "line": 336,
+  "labels": [
+   "prop:slice-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.mono_of_mono_left",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:slice-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.opEquivOpUnder",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 1375,
+  "labels": [
+   "def:slice-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.pullback",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.pullbackComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 110,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.pullbackId",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 106,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Over.star",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Paths",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
@@ -21240,6 +23394,97 @@
   "line": 75,
   "labels": [
    "def:sheaf-on-site"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.compShrinkYonedaIsoShrinkYonedaCompLan",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Yoneda.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "prop:presheaf-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.isLeftKanExtension_along_shrinkYoneda_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean",
+  "kind": "lemma",
+  "line": 223,
+  "labels": [
+   "thm:free-cocompletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.isLeftKanExtension_along_shrinkYoneda_of_preservesColimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean",
+  "kind": "lemma",
+  "line": 236,
+  "labels": [
+   "thm:free-cocompletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.isPointwiseLeftKanExtensionAlongShrinkYoneda",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "thm:free-cocompletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.isPointwiseLeftKanExtensionLanOp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/Yoneda.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "prop:presheaf-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.preservesColimitsOfSize_of_isLeftKanExtension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean",
+  "kind": "lemma",
+  "line": 208,
+  "labels": [
+   "thm:free-cocompletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.restrictedShrinkYonedaAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "thm:free-cocompletion"
   ],
   "sha256": null,
   "group": 2,
@@ -21591,6 +23836,99 @@
   "line": 131,
   "labels": [
    "prop:rotation-of-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProfCat.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Bicategory.lean",
+  "kind": "instance",
+  "line": 94,
+  "labels": [
+   "thm:profunctor-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Profunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Basic.lean",
+  "kind": "abbrev",
+  "line": 52,
+  "labels": [
+   "def:profunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Profunctor.associator",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Comp.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "thm:profunctor-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Profunctor.comp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Comp.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "def:profunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Profunctor.id",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Basic.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "def:profunctor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Profunctor.leftUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Comp.lean",
+  "kind": "def",
+  "line": 187,
+  "labels": [
+   "thm:coyoneda",
+   "thm:profunctor-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Profunctor.rightUnitor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Profunctor/Comp.lean",
+  "kind": "def",
+  "line": 229,
+  "labels": [
+   "thm:coyoneda",
+   "thm:profunctor-composition"
   ],
   "sha256": null,
   "group": 2,
@@ -22315,6 +24653,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.StructuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/StructuredArrow/Basic.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:comma-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Subfunctor.orderIsoSubobject",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Subfunctor/Subobject.lean",
@@ -22393,6 +24744,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Under",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 630,
+  "labels": [
+   "def:slice-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.createsColimitsOfShapeForgetOfIsConnected",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean",
+  "kind": "instance",
+  "line": 193,
+  "labels": [
+   "prop:slice-connected-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.createsLimitsOfSize",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Over.lean",
+  "kind": "instance",
+  "line": 127,
+  "labels": [
+   "thm:slice-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.equivalenceOfIsInitial",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 1006,
+  "labels": [
+   "prop:slice-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.forget",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 750,
+  "labels": [
+   "def:slice-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.hasColimitsOfShape_of_isConnected",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean",
+  "kind": "instance",
+  "line": 203,
+  "labels": [
+   "prop:slice-connected-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.map",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 771,
+  "labels": [
+   "def:slice-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.mapPushoutAdj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 207,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.mkIdInitial",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
+  "kind": "def",
+  "line": 861,
+  "labels": [
+   "prop:slice-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Under.pushout",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
+  "kind": "def",
+  "line": 197,
+  "labels": [
+   "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Yoneda.fullyFaithful",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -22400,6 +24881,45 @@
   "line": 133,
   "labels": [
    "cor:yoneda-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Zag",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "def",
+  "line": 295,
+  "labels": [
+   "def:connected-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Zigzag",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "def",
+  "line": 314,
+  "labels": [
+   "def:connected-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.any_functor_const_on_obj",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:category-components"
   ],
   "sha256": null,
   "group": 2,
@@ -22440,6 +24960,32 @@
   "labels": [
    "prop:representables-preserve-limits",
    "thm:limits-representable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.decomposedEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/ConnectedComponents.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "prop:category-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.denseAtYoneda",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/KanExtension/DenseAtYoneda.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "thm:density"
   ],
   "sha256": null,
   "group": 2,
@@ -22492,6 +25038,19 @@
   "line": 362,
   "labels": [
    "prop:special-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.exists_zigzag'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "prop:category-components"
   ],
   "sha256": null,
   "group": 2,
@@ -22570,6 +25129,32 @@
   "line": 344,
   "labels": [
    "def:reflective-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isConnected_iff_final_of_unique",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Final/Connected.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "prop:final-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isConnected_of_zigzag",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/IsConnected.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "prop:category-components"
   ],
   "sha256": null,
   "group": 2,
@@ -22792,6 +25377,58 @@
   "line": 401,
   "labels": [
    "def:monadic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mono_iff_fst_eq_snd",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "prop:mono-kernel-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mono_iff_isIso_fst",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:mono-kernel-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.mono_iff_isPullback",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/EpiMono.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "prop:mono-kernel-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.overEquivPresheafCostructuredArrow",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean",
+  "kind": "def",
+  "line": 607,
+  "labels": [
+   "thm:slice-of-presheaves"
   ],
   "sha256": null,
   "group": 2,
