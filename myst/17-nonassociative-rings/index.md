@@ -1,5 +1,5 @@
 ---
-description: "Lie algebras: ideals and modules, solvable and semisimple Lie algebras, the Killing form, and enveloping algebras; root systems, Weyl groups, and Cartan matrices."
+description: "Lie algebras: ideals and modules, solvable and semisimple Lie algebras, the Killing form, and enveloping algebras; root systems, Weyl groups, Cartan matrices, and Geck's construction."
 ---
 
 (sec-about-nonassociative-rings)=
@@ -17,7 +17,8 @@ in it. Permanent tags assigned in this area begin with Q.
 * [17Bxx Lie algebras and Lie superalgebras](https://modernmath.com/msc/17Bxx/): Lie
   algebras with their ideals, modules, and derivations, solvable and nilpotent Lie
   algebras, the Killing form and semisimple Lie algebras, universal enveloping algebras,
-  and root systems with their Weyl groups, bases, and Cartan matrices.
+  root systems with their Weyl groups, bases, and Cartan matrices, and Geck's
+  construction of the Lie algebra of a root system.
 * [17Cxx Jordan algebras (algebras, triples and pairs)](https://modernmath.com/msc/17Cxx/):
   identities, structure theory, simple and semisimple algebras, exceptional structures,
   and applications.
@@ -31,7 +32,7 @@ its solvable ideals, plays the part of [the Jacobson radical](#sec-jacobson-radi
 In finite dimension over a field it is the largest solvable ideal
 ({prf:ref}`prop-lie-radical`).
 
-The pages on root systems do not depend on the pages on Lie algebras. They use linear algebra and,
+Except for [Geck's construction](#sec-geck-construction), the pages on root systems do not depend on the pages on Lie algebras. They use linear algebra and,
 for the Weyl group, word lengths and presentations of groups. The Weyl group of a root system is a
 Coxeter group, so these pages belong together with the pages on [Coxeter
 groups](#sec-coxeter-groups) and on [their geometric
@@ -63,7 +64,8 @@ Chapters I to III, part IV). Kaplansky points out that the structure theory of L
 algebras preceded the analogous theory of associative algebras {cite:p}`Kaplansky1963Lie` (pp. 121–122). The histories of the pages give the details.
 
 The pages on Lie algebras follow the books of Bourbaki {cite:p}`BourbakiLie1` and Serre {cite:p}`Serre1987Lie`. The pages on root systems follow the later chapters of Bourbaki
-{cite:p}`BourbakiLie2002` and the books of Serre {cite:p}`Serre1987Lie` and Humphreys {cite:p}`Humphreys1990`.
+{cite:p}`BourbakiLie2002` and the books of Serre {cite:p}`Serre1987Lie` and Humphreys {cite:p}`Humphreys1990`. The page on
+Geck's construction follows his paper {cite:p}`Geck2017` and his lecture notes {cite:p}`Geck2026`.
 
 % formalisation-note
 

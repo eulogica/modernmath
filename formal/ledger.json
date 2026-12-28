@@ -2952,7 +2952,34 @@
   "kind": "class",
   "line": 56,
   "labels": [
+   "def:affine-space",
    "def:euclidean-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddTorsor.iConvexComb_eq_affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddTorsor.sConvexComb_eq_affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -3332,7 +3359,8 @@
   "kind": "structure",
   "line": 47,
   "labels": [
-   "def:euclidean-simplex"
+   "def:euclidean-simplex",
+   "def:simplices-in-affine-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -3378,6 +3406,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.affineCombination_mem_closedInterior_face_iff_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "lemma",
+  "line": 589,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.affineCombination_mem_interior_face_iff_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "lemma",
+  "line": 578,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.affineSpan_range_medial",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 566,
+  "labels": [
+   "thm:medians-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.altitude",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Altitude.lean",
@@ -3404,13 +3471,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.centroid_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:properties-of-centroids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.centroid_mem_median",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
   "kind": "theorem",
   "line": 460,
   "labels": [
-   "thm:centroid"
+   "thm:centroid",
+   "thm:medians-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.centroid_vsub_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:properties-of-centroids"
   ],
   "sha256": null,
   "group": 2,
@@ -3469,6 +3563,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.closedInterior",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "def",
+  "line": 474,
+  "labels": [
+   "def:simplices-in-affine-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.closedInterior_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "lemma",
+  "line": 603,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.closedInterior_sdiff_interior",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "theorem",
+  "line": 714,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.convexHull_eq_closedInterior",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 619,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.dist_point_centroid",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
@@ -3482,13 +3628,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.eq_centroid_iff_sum_vsub_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:properties-of-centroids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.eq_centroid_of_forall_mem_median",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
   "kind": "theorem",
   "line": 494,
   "labels": [
-   "thm:centroid"
+   "thm:centroid",
+   "thm:medians-of-a-simplex"
   ],
   "sha256": null,
   "group": 2,
@@ -3548,13 +3708,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.face",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:simplices-in-affine-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.faceOpposite",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
   "kind": "def",
   "line": 138,
   "labels": [
-   "def:euclidean-simplex"
+   "def:euclidean-simplex",
+   "def:simplices-in-affine-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -3588,6 +3762,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.faceOppositeCentroid_vsub_faceOppositeCentroid",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:medians-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
@@ -3601,6 +3788,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.interior",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "def",
+  "line": 459,
+  "labels": [
+   "def:simplices-in-affine-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.interior_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "lemma",
+  "line": 599,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.isDiameter_ninePointCircle",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
@@ -3608,6 +3821,32 @@
   "line": 208,
   "labels": [
    "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.medial",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "def",
+  "line": 539,
+  "labels": [
+   "thm:medians-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.median",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "def",
+  "line": 427,
+  "labels": [
+   "thm:medians-of-a-simplex"
   ],
   "sha256": null,
   "group": 2,
@@ -3740,7 +3979,8 @@
   "kind": "theorem",
   "line": 346,
   "labels": [
-   "thm:centroid"
+   "thm:centroid",
+   "thm:medians-of-a-simplex"
   ],
   "sha256": null,
   "group": 2,
@@ -3933,6 +4173,358 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/Ceva.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "thm:concurrent-lines-in-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.prod_dist_eq_prod_dist_of_mem_line_of_mem_line",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/Ceva.lean",
+  "kind": "lemma",
+  "line": 32,
+  "labels": [
+   "thm:concurrent-lines-in-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.prod_div_one_sub_eq_one_of_mem_line_point_lineMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "thm:concurrent-lines-in-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.prod_eq_prod_one_sub_of_mem_line_point_lineMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "thm:concurrent-lines-in-a-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "structure",
+  "line": 91,
+  "labels": [
+   "def:affine-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.affineCombination_coord_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "def:affine-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.affineIndependent_of_toMatrix_right_inv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.affineSpan_eq_top_of_toMatrix_left_inv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.basisOf",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.basisOf_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.card_eq_finrank_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 946,
+  "labels": [
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.coord",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "def:affine-basis",
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.coord_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.det_smul_coords_eq_cramer_coords",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.exists_affineBasis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.exists_affine_subbasis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.isUnit_toMatrix_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.sum_coord_apply_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "def:affine-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.toMatrix_mul_toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.toMatrix_row_sum_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineBasis.toMatrix_vecMul_coords",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "structure",
+  "line": 47,
+  "labels": [
+   "def:affine-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineEquiv.constVAddHom",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "def",
+  "line": 485,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineEquiv.linearHom",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "def",
+  "line": 356,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineEquiv.linear_symm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineEquiv.ofBijective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineIndependent",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
@@ -3940,7 +4532,21 @@
   "line": 49,
   "labels": [
    "def:affine-independent",
+   "def:affinely-independent-family",
    "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.affineSpan_eq_top_iff_card_eq_finrank_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 446,
+  "labels": [
+   "prop:affine-independence-and-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -3960,6 +4566,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineIndependent.comp_embedding",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.eq_zero_of_affineCombination_mem_affineSpan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "lemma",
+  "line": 506,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineIndependent.existsUnique_dist_eq",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
@@ -3967,6 +4599,97 @@
   "line": 131,
   "labels": [
    "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.exists_affineCombination_eq_smul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:lines-through-the-vertices-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.exists_affineCombination_eq_smul_eq_of_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Ceva.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:lines-through-the-vertices-of-a-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.inf_affineSpan_eq_affineSpan_inter",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "lemma",
+  "line": 622,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.map'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 567,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.mem_affineSpan_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 679,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 549,
+  "labels": [
+   "prop:criteria-for-affine-independence"
   ],
   "sha256": null,
   "group": 2,
@@ -4012,13 +4735,248 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "structure",
+  "line": 61,
+  "labels": [
+   "def:affine-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.affineIndependent_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 585,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.comp",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "def",
+  "line": 391,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.eqOn_affineSpan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 671,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.ext_linear",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.ext_on",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 679,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.isAffineMap",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.linear_apply_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "def:affine-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.linear_bijective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.linear_eq_zero_iff_exists_const",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.linear_injective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 465,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.linear_surjective_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.map_midpoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:properties-of-centroids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.map_vadd",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "def:affine-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineMap.vsub_linear",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:linear-parts-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineSubspace",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
   "kind": "structure",
   "line": 153,
   "labels": [
+   "def:affine-subspace",
    "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.Parallel",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "def",
+  "line": 919,
+  "labels": [
+   "def:affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.Parallel.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 956,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
   ],
   "sha256": null,
   "group": 2,
@@ -4064,13 +5022,157 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineSubspace.affineSpan_coe",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 1005,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.affineSpan_eq_sInf",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 684,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.coe_direction_eq_vsub_set_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.coe_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 918,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.comap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "def",
+  "line": 736,
+  "labels": [
+   "prop:images-of-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.dim",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Dimension.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:affine-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineSubspace.direction",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
   "kind": "def",
   "line": 302,
   "labels": [
+   "def:affine-subspace",
    "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_comap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 774,
+  "labels": [
+   "prop:images-of-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_iInf_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 930,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_inf_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 878,
+  "labels": [
+   "thm:two-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 941,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_mk'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 491,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
   ],
   "sha256": null,
   "group": 2,
@@ -4084,6 +5186,123 @@
   "line": 80,
   "labels": [
    "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_sup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [
+   "thm:two-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_sup_eq_sup_direction",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "lemma",
+  "line": 474,
+  "labels": [
+   "thm:two-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.eq_iff_direction_eq_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.inter_eq_singleton_of_nonempty_of_isCompl",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 989,
+  "labels": [
+   "thm:two-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.inter_nonempty_of_nonempty_of_sup_direction_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 978,
+  "labels": [
+   "thm:two-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.le_of_direction_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "def",
+  "line": 543,
+  "labels": [
+   "prop:images-of-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.map_direction",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 589,
+  "labels": [
+   "prop:images-of-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.map_span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 593,
+  "labels": [
+   "prop:images-of-affine-subspaces"
   ],
   "sha256": null,
   "group": 2,
@@ -4116,6 +5335,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineSubspace.mk'_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 503,
+  "labels": [
+   "prop:affine-span",
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.parallel_iff_direction_eq_and_eq_bot_iff_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 974,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AffineSubspace.perpBisector",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
@@ -4123,6 +5369,71 @@
   "line": 43,
   "labels": [
    "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.span_empty",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 701,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.span_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 722,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.sup_direction_lt_of_nonempty_of_inter_empty",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 957,
+  "labels": [
+   "thm:two-affine-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.toAddTorsor",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "instance",
+  "line": 66,
+  "labels": [
+   "prop:affine-subspaces-and-directions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.toNormedAddTorsor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+  "kind": "instance",
+  "line": 62,
+  "labels": [
+   "def:euclidean-lines"
   ],
   "sha256": null,
   "group": 2,
@@ -35207,7 +36518,21 @@
   "kind": "def",
   "line": 509,
   "labels": [
-   "def:euclidean-lines"
+   "def:euclidean-lines",
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Collinear.affineSpan_eq_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 694,
+  "labels": [
+   "prop:affine-independence-and-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -39144,6 +40469,7 @@
   "kind": "lemma",
   "line": 502,
   "labels": [
+   "prop:orthogonality-and-vector-product",
    "thm:projective-plane-field"
   ],
   "sha256": null,
@@ -46967,13 +48293,599 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convexity.ConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "class",
+  "line": 382,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.ConvexSpace.ofAddTorsor",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineSpace.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.ConvexSpace.ofModule",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.ConvexSpace.subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Set.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsAffineMap",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "structure",
+  "line": 491,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsAffineMap.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 499,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsAffineMap.id",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 495,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsAffineMap.linearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+  "kind": "lemma",
+  "line": 145,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsAffineMap.map_iConvexComb",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 639,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexCombComm.instSelf",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "instance",
+  "line": 628,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexSet",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Set.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexSet.convexCombPair_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Set.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexSet.image",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Set.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexSet.of_convexCombPair_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Set.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsConvexSet.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Set.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsModuleConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+  "kind": "class",
+  "line": 65,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.IsModuleConvexSpace.of_module",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+  "kind": "instance",
+  "line": 72,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convexity.StdSimplex",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
   "kind": "structure",
   "line": 60,
   "labels": [
-   "def:convex-combination"
+   "def:convex-combination",
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.affineMapMk",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.affineMapMk_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.affineMapMk_single",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.affineMap_ext",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/AffineMap.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.iConvexComb_single",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 450,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.join",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.map",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.map_sConvexComb",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 445,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.map_single",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 200,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex.single",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "def",
+  "line": 417,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair_convexCombPair_assoc_left",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 753,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair_convexCombPair_assoc_right",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 767,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair_eq_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair_one",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 676,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair_same",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 684,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 692,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.convexCombPair_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.iConvexComb",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "def",
+  "line": 414,
+  "labels": [
+   "def:convex-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.iConvexComb_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 579,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.iConvexComb_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 604,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.iConvexComb_eq_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Module.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:semimodules-and-affine-spaces-as-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.isAffineMap_convexCombPair",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 801,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.isAffineMap_subtypeVal",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/Set.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.sConvexComb_sConvexComb",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 468,
+  "labels": [
+   "prop:rules-for-convex-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Coplanar",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "def",
+  "line": 781,
+  "labels": [
+   "prop:affine-independence-and-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -58614,6 +60526,7 @@
   "kind": "def",
   "line": 342,
   "labels": [
+   "def:affine-combination",
    "prop:affine-combinations"
   ],
   "sha256": null,
@@ -58627,7 +60540,21 @@
   "kind": "theorem",
   "line": 382,
   "labels": [
+   "def:affine-combination",
    "prop:affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.affineCombination_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "prop:affine-combinations-and-affine-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -59097,6 +61024,19 @@
   "line": 85,
   "labels": [
    "def:convex-combination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.centroid",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Centroid.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:midpoint-and-centroid"
   ],
   "sha256": null,
   "group": 2,
@@ -59682,6 +61622,7 @@
   "kind": "theorem",
   "line": 566,
   "labels": [
+   "prop:affine-combinations-and-affine-maps",
    "thm:isometric-maps-affine"
   ],
   "sha256": null,
@@ -60828,6 +62769,58 @@
   "line": 188,
   "labels": [
    "prop:vc-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.weightedVSub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "def",
+  "line": 225,
+  "labels": [
+   "def:affine-combination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.weightedVSub_const_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:affine-combinations-and-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.weightedVSub_eq_weightedVSubOfPoint_of_sum_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "def:affine-combination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.weightedVSub_vadd_affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "prop:affine-combinations-and-affine-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -76275,6 +78268,383 @@
   "line": 114,
   "labels": [
    "prop:homeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:homogenisation-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.congr",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.hom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.induction_of_point",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.lift",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.lift_apply_ofPoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.lift_apply_ofVector",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.liftₗ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 247,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 295,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map_apply_ofPoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map_apply_ofVector",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map_injective'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.map_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.ofPoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "def:homogenisation-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.ofPoint_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.ofPoint_linear",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.ofVector",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:homogenisation-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.ofVector_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.ofVector_ofPoint_cases",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.ofVector_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.span_range_ofPoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.toProd",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 393,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.weight",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "def",
+  "line": 262,
+  "labels": [
+   "def:homogenisation-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.weight_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.weight_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homogenization.weight_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Homogenization.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "thm:homogenisation-of-affine-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -99967,6 +102337,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LieAlgebra.Basis",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+  "kind": "structure",
+  "line": 51,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.borelUpper_le_biSup",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+  "kind": "lemma",
+  "line": 333,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.cartanMatrix_base_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Base.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.cartan_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+  "kind": "lemma",
+  "line": 469,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.coroot_eq_h'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Base.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.equivOfReindex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Prod.lean",
+  "kind": "def",
+  "line": 306,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.iSupIndep_rootSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+  "kind": "lemma",
+  "line": 396,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.iSup_cartan_borelLower_borelUpper_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+  "kind": "lemma",
+  "line": 219,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Basis.isCartanSubalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basis/Basic.lean",
+  "kind": "lemma",
+  "line": 489,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LieAlgebra.ExtendScalars.bracket_tmul",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/BaseChange.lean",
@@ -100672,6 +103159,19 @@
   "line": 367,
   "labels": [
    "prop:lie-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.rootSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Weights/Cartan.lean",
+  "kind": "abbrev",
+  "line": 45,
+  "labels": [
+   "def:lie-cartan-subalgebra"
   ],
   "sha256": null,
   "group": 2,
@@ -101540,6 +104040,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LieSubalgebra.IsCartanSubalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/CartanSubalgebra.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "def:lie-cartan-subalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LieSubalgebra.lieSpan",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
@@ -101547,6 +104060,19 @@
   "line": 620,
   "labels": [
    "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubalgebra.root",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Weights/Killing.lean",
+  "kind": "abbrev",
+  "line": 748,
+  "labels": [
+   "def:lie-cartan-subalgebra"
   ],
   "sha256": null,
   "group": 2,
@@ -149521,6 +152047,48 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OnePoint.equivProjectivization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "ex:small-projective-spaces",
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.equivProjectivization_apply_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "ex:small-projective-spaces",
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.equivProjectivization_apply_infinity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "ex:small-projective-spaces",
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OnePoint.hasBasis_nhds_infty",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
@@ -149775,6 +152343,32 @@
   "line": 466,
   "labels": [
    "prop:one-point-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.smul_infty_eq_ite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "ex:small-projective-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.smul_some_eq_ite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/ProjectiveLine.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "ex:small-projective-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -169509,7 +172103,47 @@
   "kind": "def",
   "line": 47,
   "labels": [
+   "def:projective-space",
    "prop:projective-space-smooth-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Independent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+  "kind": "inductive",
+  "line": 42,
+  "labels": [
+   "def:independent-points-and-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.IsCollinear",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Collinear.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:projective-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.PGL.mk_smul_mk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+  "kind": "lemma",
+  "line": 255,
+  "labels": [
+   "thm:projective-linear-group-on-frames"
   ],
   "sha256": null,
   "group": 2,
@@ -169529,13 +172163,144 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Projectivization.Subspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "structure",
+  "line": 45,
+  "labels": [
+   "def:projective-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.gi",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.mem_span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.mem_submodule_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.span",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.span_coe",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.span_eq_sInf",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.span_union",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.Subspace.submodule",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "def",
+  "line": 229,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.card",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Cardinality.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "thm:number-of-projective-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Projectivization.card''",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Projectivization/Cardinality.lean",
   "kind": "lemma",
   "line": 102,
   "labels": [
-   "prop:projective-action-on-lines"
+   "prop:projective-action-on-lines",
+   "thm:number-of-projective-subspaces"
   ],
   "sha256": null,
   "group": 2,
@@ -169548,7 +172313,178 @@
   "kind": "lemma",
   "line": 107,
   "labels": [
-   "prop:projective-action-on-lines"
+   "prop:projective-action-on-lines",
+   "thm:number-of-projective-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.card_of_finrank_two",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Cardinality.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:veblen-young-axiom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.cross",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.cross_mk_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.cross_orthogonal_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.cross_orthogonal_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.dependent_pair_iff_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:independent-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.equivSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "def:projective-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.exists_not_self_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.generalLinearGroup_is_two_pretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+  "kind": "instance",
+  "line": 98,
+  "labels": [
+   "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.generalLinearGroup_smul_def",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.independent_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "def:independent-points-and-frames",
+   "prop:independent-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.independent_iff_iSupIndep",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:independent-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.independent_pair_iff_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Independence.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:independent-points"
   ],
   "sha256": null,
   "group": 2,
@@ -169568,6 +172504,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Projectivization.isCollinear_pair",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Collinear.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:independent-points",
+   "thm:veblen-young-axiom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Projectivization.isOpenQuotientMap_mk'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Projectivization.lean",
@@ -169575,6 +172525,19 @@
   "line": 86,
   "labels": [
    "prop:projective-space-smooth-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.line_unique",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Collinear.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "thm:veblen-young-axiom"
   ],
   "sha256": null,
   "group": 2,
@@ -169594,6 +172557,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Projectivization.map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "prop:projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "prop:projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "prop:projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.map_injective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.map_mk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.mk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:projective-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.mk_eq_mk_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "def:projective-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.mk_eq_mk_iff_crossProduct_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.orthogonal_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.orthogonal_mk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Constructions.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Projectivization.prePrimitive_SL",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
@@ -169601,6 +172707,19 @@
   "line": 188,
   "labels": [
    "prop:projective-action-on-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Projectivization.smul_mk",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Action.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "thm:projective-linear-group-on-frames"
   ],
   "sha256": null,
   "group": 2,
@@ -177190,6 +180309,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "RootPairing.Base.root_add_root_mem_of_mem_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "lem:root-strings-two-simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.root_sub_mem_iff_root_add_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "lem:root-strings-two-simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.root_sub_root_mem_of_mem_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+  "kind": "lemma",
+  "line": 34,
+  "labels": [
+   "lem:root-strings-two-simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "RootPairing.Base.sub_notMem_range_root",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
@@ -177210,6 +180368,84 @@
   "line": 441,
   "labels": [
    "def:root-system-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.EmbeddedG2",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+  "kind": "class",
+  "line": 60,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.EmbeddedG2.allRoots_eq_map_allCoeffs",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+  "kind": "lemma",
+  "line": 311,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.EmbeddedG2.card_index_eq_twelve",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+  "kind": "lemma",
+  "line": 580,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.EmbeddedG2.mem_allRoots",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+  "kind": "lemma",
+  "line": 549,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.EmbeddedG2.pairingIn_short_long",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+  "kind": "lemma",
+  "line": 270,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.EmbeddedG2.span_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+  "kind": "lemma",
+  "line": 527,
+  "labels": [
+   "ex:rank-two-root-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -177262,6 +180498,331 @@
   "line": 551,
   "labels": [
    "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.basis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.e",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:geck-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.equivLieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.equivRootSystem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basis.lean",
+  "kind": "def",
+  "line": 105,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.f",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "def:geck-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.h",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:geck-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.instHasTrivialRadical",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+  "kind": "instance",
+  "line": 392,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.instIsIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+  "kind": "instance",
+  "line": 359,
+  "labels": [
+   "prop:geck-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.isNilpotent_e",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.isNilpotent_f",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.isSl2Triple",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.lieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "def",
+  "line": 175,
+  "labels": [
+   "def:geck-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.lie_e_f_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+  "kind": "lemma",
+  "line": 264,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.lie_e_f_same",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.lie_h_e",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.lie_h_f",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Relations.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.lie_h_h",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.trace_toEnd_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Semisimple.lean",
+  "kind": "lemma",
+  "line": 167,
+  "labels": [
+   "prop:geck-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.ω",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "def:geck-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.ωConj",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "def",
+  "line": 376,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.ωConj_mem_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "lemma",
+  "line": 395,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.ω_mul_e",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "lemma",
+  "line": 261,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.ω_mul_f",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "lemma",
+  "line": 277,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.ω_mul_h",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.GeckConstruction.ω_mul_ω",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Basic.lean",
+  "kind": "lemma",
+  "line": 245,
+  "labels": [
+   "prop:geck-relations"
   ],
   "sha256": null,
   "group": 2,
@@ -177326,7 +180887,8 @@
   "kind": "lemma",
   "line": 66,
   "labels": [
-   "thm:euclidean-root-systems"
+   "thm:euclidean-root-systems",
+   "thm:two-roots"
   ],
   "sha256": null,
   "group": 2,
@@ -177341,6 +180903,19 @@
   "labels": [
    "def:root-pairing",
    "def:root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.IsG2.card_base_support_eq_two",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean",
+  "kind": "lemma",
+  "line": 610,
+  "labels": [
+   "ex:rank-two-root-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -177471,6 +181046,19 @@
   "line": 475,
   "labels": [
    "prop:root-strings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.chainBotCoeff_mul_chainTopCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/GeckConstruction/Lemmas.lean",
+  "kind": "lemma",
+  "line": 335,
+  "labels": [
+   "lem:root-strings-two-simple-roots"
   ],
   "sha256": null,
   "group": 2,
@@ -177666,6 +181254,19 @@
   "line": 138,
   "labels": [
    "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.four_smul_rootForm_sq_eq_coxeterWeight_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 311,
+  "labels": [
+   "thm:two-roots"
   ],
   "sha256": null,
   "group": 2,
@@ -194439,6 +198040,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.finrank_sup_add_finrank_inf_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:projective-dimension-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.goursat",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Goursat.lean",
@@ -195002,6 +198616,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.mk_mem_projectivization_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "def:projective-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.mulMap",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorProduct/Submodule.lean",
@@ -195264,6 +198891,19 @@
   "line": 271,
   "labels": [
    "thm:projections-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.projectivization",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Projectivization/Subspace.lean",
+  "kind": "abbrev",
+  "line": 282,
+  "labels": [
+   "def:projective-subspace"
   ],
   "sha256": null,
   "group": 2,
@@ -220998,6 +224638,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "affineCombination_mem_affineSpan_image",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "lemma",
+  "line": 862,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "affineIndependent_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
@@ -221024,13 +224677,41 @@
   "review": "Mathlib"
  },
  {
+  "decl": "affineIndependent_iff_finrank_vectorSpan_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineIndependent_iff_indicator_eq_of_affineCombination_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "affineIndependent_iff_linearIndependent_vsub",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
   "kind": "theorem",
   "line": 135,
   "labels": [
-   "def:euclidean-lines"
+   "def:euclidean-lines",
+   "prop:criteria-for-affine-independence",
+   "thm:barycentric-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -221069,7 +224750,8 @@
   "kind": "def",
   "line": 537,
   "labels": [
-   "prop:affine-combinations"
+   "prop:affine-combinations",
+   "prop:affine-span"
   ],
   "sha256": null,
   "group": 2,
@@ -221082,7 +224764,34 @@
   "kind": "theorem",
   "line": 711,
   "labels": [
-   "prop:affine-combinations"
+   "prop:affine-combinations",
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineSpan_mono",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 1162,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineSpan_singleton_union_vadd_eq_top_of_span_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "thm:barycentric-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -224098,6 +227807,19 @@
   "line": 441,
   "labels": [
    "prop:final-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "collinear_iff_not_affineIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 629,
+  "labels": [
+   "prop:affine-independence-and-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -227465,6 +231187,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "direction_affineSpan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 558,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "discreteTopology_bot",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -228727,6 +232462,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_affineIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 931,
+  "labels": [
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_bounded_mem_Icc_of_closed_of_le",
   "source": "mathlib",
   "file": "Mathlib/Topology/UrysohnsBounded.lean",
@@ -229915,6 +233663,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_subset_affineIndependent_affineSpan_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 897,
+  "labels": [
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_subset_iUnion_closed_subset",
   "source": "mathlib",
   "file": "Mathlib/Topology/ShrinkingLemma.lean",
@@ -230668,6 +234429,32 @@
   "line": 60,
   "labels": [
    "prop:ideals-of-finite-free-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finrank_vectorSpan_le_iff_not_affineIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:affine-independence-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finrank_vectorSpan_range_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "prop:affine-independence-and-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -241258,6 +245045,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_affineSpan_iff_eq_affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 886,
+  "labels": [
+   "prop:affine-combinations-and-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_algebraicClosure_iff",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
@@ -241692,6 +245492,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_vectorSpan_iff_eq_weightedVSub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 765,
+  "labels": [
+   "prop:affine-combinations-and-affine-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "memℓp_gen_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
@@ -241908,7 +245721,99 @@
   "kind": "def",
   "line": 48,
   "labels": [
-   "def:euclidean-lines"
+   "def:euclidean-lines",
+   "def:midpoint-and-centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "midpoint_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:properties-of-centroids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "midpoint_eq_midpoint_iff_vsub_eq_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:properties-of-centroids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "midpoint_midpoint_midpoint_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "lemma",
+  "line": 233,
+  "labels": [
+   "thm:midpoints-of-the-sides-of-a-quadrilateral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "midpoint_midpoint_midpoint_rotate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:midpoints-of-the-sides-of-a-quadrilateral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "midpoint_vsub_midpoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:properties-of-centroids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "midpoint_vsub_midpoint_same_left",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:midpoints-of-the-sides-of-a-quadrilateral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "midpoint_vsub_midpoint_same_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "thm:midpoints-of-the-sides-of-a-quadrilateral"
   ],
   "sha256": null,
   "group": 2,
@@ -250773,6 +254678,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "vectorSpan_eq_span_vsub_set_right",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "prop:affine-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "volume_regionBetween_eq_lintegral",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean",
@@ -251577,6 +255495,162 @@
   "line": 341,
   "labels": [
    "prop:absolute-values-and-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineBasis.coord_apply_of_forall_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineBasis.det_toMatrix_update",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineBasis.exists_affineEquiv_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineBasis.mem_affineSpan_image_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Basis.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:criteria-for-affine-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineBasis.toMatrix_update",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Matrix.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineEquiv.constVAddHom_injective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineEquiv.ker_linearHom",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineEquiv.linearHom_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineEquiv.mul_constVAdd_mul_inv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineIndependent.exists_continuousAffineMap_eqOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Affine/Interpolation.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineIndependent.mem_intrinsicInterior_convexHull_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/OpenSimplex.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AffineSubspace.subsingleton_inter_of_disjoint_direction",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Transverse.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:two-affine-subspaces"
   ],
   "sha256": null,
   "group": 2,
@@ -256316,6 +260390,45 @@
   "line": 66,
   "labels": [
    "prop:injective-continuous-maps-of-degree-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousAffineMap.homogenize",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/ContinuousAffineMap.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousAffineMap.homogenize_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/ContinuousAffineMap.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousAffineMap.homogenize_apply_one",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/ContinuousAffineMap.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:universal-property-of-the-homogenisation"
   ],
   "sha256": null,
   "group": 2,
@@ -262285,6 +266398,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Finset.centroid_vsub_eq_smul_sum_vsub",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Centroid.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "prop:properties-of-centroids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormula.IsDeltaZero",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/SetTheory/DeltaZero.lean",
@@ -263769,6 +267895,32 @@
   "line": 45,
   "labels": [
    "thm:small-perturbations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Geometry.SimplicialComplex.eq_of_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SimplicialComplex/Carrier.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:closed-and-open-simplices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Geometry.SimplicialComplex.exists_mem_faces_subset_mem_intrinsicInterior",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SimplicialComplex/Carrier.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:closed-and-open-simplices"
   ],
   "sha256": null,
   "group": 2,
@@ -266430,6 +270582,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LieAlgebra.Basis.finrank_cartan",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Basis/Cartan.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.Basis.isTriangularizable",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Basis/Root.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.Basis.lieEquivOfCartanMatrixEq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean",
+  "kind": "def",
+  "line": 213,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.Basis.lieEquivOfCartanMatrixEq_e",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.Basis.lieEquivOfCartanMatrixEq_f",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.Basis.lieEquivOfCartanMatrixEq_h",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.Basis.serreLiftEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Presentation/Serre/Injective.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "thm:lie-algebra-cartan-matrix-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LieAlgebra.IsSemisimple.isInternal_atoms",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/Submodule/Decomposition.lean",
@@ -266739,6 +270982,19 @@
   "line": 287,
   "labels": [
    "prop:conjugacy-of-transvections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearEquiv.mapProjectivization",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "def",
+  "line": 338,
+  "labels": [
+   "prop:projective-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -268100,6 +272356,19 @@
   "labels": [
    "prop:rank-zero-and-torsion",
    "thm:quotients-by-submodules-of-full-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.finrank_inf_ker_add_one_of_apply_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/RankNullity.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:projective-dimension-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -274125,6 +278394,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "OnePoint.existsUnique_pgl_smul_zero_one_infty_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/MultipleTransitivity.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "ex:small-projective-spaces",
+   "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.instIsMultiplyPretransitivePGL",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/MultipleTransitivity.lean",
+  "kind": "instance",
+  "line": 151,
+  "labels": [
+   "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "OpenPartialHomeomorph.exists_mem_maximalAtlas_apply_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/ContMDiff/Atlas.lean",
@@ -275563,6 +279859,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Projectivization.affineChart",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.affineChart_mk",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.affineChart_source",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.affineChart_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.affineChart_target",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.affineOpen",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Projectivization.contMDiffAt_of_eventually_eq_mk",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Instances/Projectivization.lean",
@@ -275583,6 +279957,45 @@
   "line": 328,
   "labels": [
    "prop:projective-space-smooth-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.finrank_submodule_sup_submodule",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Collinear.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:veblen-young-axiom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.independent_map_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Independence.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:independent-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.independent_mk_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Independence.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "prop:independent-points"
   ],
   "sha256": null,
   "group": 2,
@@ -275628,6 +280041,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Projectivization.instIsMultiplyPretransitiveGLThree",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/MultipleTransitivity.lean",
+  "kind": "instance",
+  "line": 70,
+  "labels": [
+   "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Projectivization.instSecondCountableTopology",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/Projectivization.lean",
@@ -275654,6 +280080,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Projectivization.isCollinear_triple_iff_submodule_le_sup",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Collinear.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:veblen-young-axiom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Projectivization.isSmoothEmbedding_projector",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Projectivization/Projector.lean",
@@ -275661,6 +280100,84 @@
   "line": 109,
   "labels": [
    "ex:projective-space-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.map_smul_eq_map",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "prop:projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.meet_unique",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Collinear.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:veblen-young-axiom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.mk_mem_affineOpen_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:projective-completion-of-an-affine-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.preservesLines_map",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Collineation.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:projective-subspaces-and-linear-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.stabilizer_eq_center",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/MultipleTransitivity.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.submodule_map",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Basic.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "prop:projective-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -276796,6 +281313,58 @@
   "line": 97,
   "labels": [
    "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Equiv.geckLieEquivOfEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean",
+  "kind": "def",
+  "line": 308,
+  "labels": [
+   "cor:geck-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Equiv.geckLieEquivOfEquiv_e",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean",
+  "kind": "theorem",
+  "line": 338,
+  "labels": [
+   "cor:geck-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Equiv.geckLieEquivOfEquiv_f",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "cor:geck-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Equiv.geckLieEquivOfEquiv_h",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/Symmetry.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "cor:geck-independence"
   ],
   "sha256": null,
   "group": 2,
@@ -280324,6 +284893,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.exists_linearIndependent_iInf_ker_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dual/Codimension.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "ex:linear-systems-and-affine-subspaces",
+   "thm:projective-dimension-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.finrank_add_finrank_orthogonalBilin",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/SesquilinearForm/Rank.lean",
@@ -280370,6 +284953,19 @@
   "line": 124,
   "labels": [
    "cor:torsion-free-and-projective-modules-over-pid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.inf_ne_bot_of_finrank_lt",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dimension/Submodule.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:projective-dimension-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -280423,6 +285019,20 @@
   "labels": [
    "prop:annihilators",
    "thm:closed-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.isLeast_card_iInf_ker_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dual/Codimension.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "ex:linear-systems-and-affine-subspaces",
+   "thm:projective-dimension-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -284259,6 +288869,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.DynkinType.finrank_lieAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Dimension.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.DynkinType.g2SimplyConnectedBase",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean",
@@ -284363,6 +288986,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.DynkinType.instIsKillingLieAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Killing.lean",
+  "kind": "instance",
+  "line": 58,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.instIsKillingLieAlgebraBaseChange",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Killing.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.lieAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Basic.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.DynkinType.rationalRootSystem",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean",
@@ -284370,6 +289032,19 @@
   "line": 82,
   "labels": [
    "ex:classical-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.rationalRootSystemEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/LieAlgebra/Root/System.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "thm:lie-algebra-of-root-system"
   ],
   "sha256": null,
   "group": 2,
@@ -292298,6 +296973,58 @@
   "line": 80,
   "labels": [
    "prop:hyperboloid-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Hyperplane",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Hyperplane.finrank_submodule_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Hyperplane.mem_submodule_mk",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Hyperplane.submodule_injective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:orthogonality-and-vector-product"
   ],
   "sha256": null,
   "group": 2,
@@ -301650,7 +306377,8 @@
   "kind": "theorem",
   "line": 86,
   "labels": [
-   "prop:projective-action-on-lines"
+   "prop:projective-action-on-lines",
+   "thm:projective-linear-group-on-frames"
   ],
   "sha256": null,
   "group": 2,
@@ -304964,6 +309692,58 @@
   "line": 409,
   "labels": [
    "prop:adjoints-and-isometries-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SlStd.pinnedLieEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "ex:geck-type-a"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SlStd.pinnedLieEquiv_lieBasis_e",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "ex:geck-type-a"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SlStd.pinnedLieEquiv_lieBasis_f",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "ex:geck-type-a"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SlStd.pinnedLieEquiv_lieBasis_h",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "ex:geck-type-a"
   ],
   "sha256": null,
   "group": 2,
@@ -312408,6 +317188,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.affineEquivSemidirectProductMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.affineEquivSemidirectProductMulEquiv_left",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.affineEquivSemidirectProductMulEquiv_right",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.affineEquivSemidirectProductMulEquiv_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.affineEquivStabilizerMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "def",
+  "line": 468,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.affineEquivStabilizerMulEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean",
+  "kind": "theorem",
+  "line": 485,
+  "labels": [
+   "thm:affine-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.affineIndependent_iff_det_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/AffineSpace/Triangle/Chart.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:matrices-of-barycentric-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.amenable_iff_exists_boundedContinuousFunction_mean",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Amenable/Discrete.lean",
@@ -313171,6 +318042,32 @@
   "line": 384,
   "labels": [
    "thm:squares-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_submodule_finrank_eq_gaussianBinomial",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Submodule/CardFinrank.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:number-of-projective-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_submodule_le_finrank_eq_gaussianBinomial",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Submodule/CardFinrank.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:number-of-projective-subspaces"
   ],
   "sha256": null,
   "group": 2,
@@ -316609,6 +321506,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_smul_eq_of_map_eq_of_map_eq_of_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/MarkedLine.lean",
+  "kind": "theorem",
+  "line": 436,
+  "labels": [
+   "prop:projective-maps",
+   "thm:projective-linear-group-on-frames"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean",
@@ -317248,6 +322159,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.gaussianBinomial_eq_prod_div",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/GaussianBinomial/Basic.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "thm:number-of-projective-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussianBinomial_mul_prod_pow_sub_pow",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/GaussianBinomial/Basic.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:number-of-projective-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gaussianBinomial_symm",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/GaussianBinomial/Basic.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "thm:number-of-projective-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.geckChevalleyInvolution",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean",
+  "kind": "def",
+  "line": 363,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.geckChevalleyInvolution_e",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.geckChevalleyInvolution_f",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.geckChevalleyInvolution_h",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/GeckConstruction/ChevalleyInvolution.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:geck-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.generator_heatSemigroup_eq_weakLaplacianLp",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/HeatKernel/Generator.lean",
@@ -317880,6 +322882,19 @@
   "line": 350,
   "labels": [
    "ex:coercive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasCartanType_G2_iff_isG2",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/RankTwo.lean",
+  "kind": "theorem",
+  "line": 473,
+  "labels": [
+   "ex:rank-two-root-systems"
   ],
   "sha256": null,
   "group": 2,

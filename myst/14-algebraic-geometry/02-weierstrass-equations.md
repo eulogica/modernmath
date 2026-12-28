@@ -15,7 +15,7 @@ This page contains
 - the definition of an elliptic curve ({prf:ref}`def-elliptic-curve`), its relation to other definitions ({prf:ref}`rem-elliptic-curve-definitions`), and examples ({prf:ref}`ex-weierstrass-equations`).
 
 **Conventions.** Rings are commutative with an identity element, and $R^\times$ is the group of the invertible elements of a ring $R$. On this page $K$ is a field, $\overline K$ is an algebraic closure of $K$, and $L$ denotes an extension field of $K$. The
-points of the projective plane over $L$ are the one-dimensional subspaces of $L^3$, as in {prf:ref}`thm-projective-plane-field`, and $(X:Y:Z)$ is the point that contains the vector $(X,Y,Z)\neq0$.
+points of the projective plane over $L$ are the one-dimensional subspaces of $L^3$, as in {prf:ref}`thm-projective-plane-field`, and $(X:Y:Z)$ is the point that contains the vector $(X,Y,Z)\neq0$, that is, the point $[X,Y,Z]$ of {prf:ref}`def-projective-space`.
 
 :::{prf:definition} Weierstrass equation
 :label: def-weierstrass-equation
