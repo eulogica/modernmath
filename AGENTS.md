@@ -980,8 +980,10 @@ way upstream").
 * Besides building, the workflow fails if a label has no tag or an item has two
   labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
   blocks or the registration of the areas are wrong (`latex/tools/tags.py check
-  --base`); if LaTeX stands outside formulas in a MyST page, or the text after a list
-  stands in its last item there, or a `[` or `*` comes after `\\` in a formula of either version
+  --base`); if an entry of a `.bib` file in `references/` or `ledger/` is not closed, or a key is
+  defined twice in `references/` (`python3 latex/tools/bibliography.py`, in a second; run it after
+  each merge that touches these files); if LaTeX stands outside formulas in a MyST page, or the text
+  after a list stands in its last item there, or a `[` or `*` comes after `\\` in a formula of either version
   (`latex/tools/check_myst.py`, in the first minutes of the build); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
