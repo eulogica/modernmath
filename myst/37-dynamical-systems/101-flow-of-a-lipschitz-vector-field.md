@@ -16,10 +16,10 @@ This page contains the notion of the generator of a flow ({prf:ref}`def-generato
 field is the generator of exactly one flow ({prf:ref}`thm-flow-of-a-lipschitz-field`). It gives bounds for the displacement and for the
 Lipschitz constants of the time maps ({prf:ref}`prop-estimates-for-lipschitz-flows`), describes the rest points and compares the flows of
 two fields that agree along an orbit ({prf:ref}`prop-rest-points-and-agreeing-fields`), and computes derivatives of functions along orbits
-({prf:ref}`prop-derivative-along-orbits`). A differentiable map carries the flow of one Lipschitz field to the flow of another if and only
-if its derivative carries the one field to the other ({prf:ref}`prop-semiconjugacy-of-lipschitz-flows`).
-{prf:ref}`ex-flows-of-lipschitz-fields` contains the flows named above, and shows that the constants are the best possible and that the time
-maps need not be differentiable.
+({prf:ref}`lem-derivatives-along-orbits-at-other-times` and {prf:ref}`prop-derivative-along-orbits`). A differentiable map carries the flow
+of one Lipschitz field to the flow of another if and only if its derivative carries the one field to the other
+({prf:ref}`prop-semiconjugacy-of-lipschitz-flows`). {prf:ref}`ex-flows-of-lipschitz-fields` contains the flows named above, and shows that
+the constants are the best possible and that the time maps need not be differentiable.
 
 **Conventions.** Throughout, $E$ and $F$ are real Banach spaces. A vector field on $E$ is a map $v\colon E\to E$. It is $K$-Lipschitz if
 $\|v(x)-v(y)\|\leq K\|x-y\|$ for all $x,y\in E$, where $K\geq0$, and Lipschitz if this holds for some $K$. Flows are flows of $\mathbb{R}$
@@ -139,29 +139,36 @@ rest point.
 Because of the equation $\varphi_{s+t}=\varphi_s\circ\varphi_t$ a derivative along the orbits has to be computed only at the time $0$. For a
 differentiable function and the flow of a Lipschitz field it is the derivative of the function in the direction of the field.
 
-:::{prf:proposition} Derivative along orbits
-:label: prop-derivative-along-orbits
+:::{prf:lemma} Derivatives along orbits at other times
+:label: lem-derivatives-along-orbits-at-other-times
 
-1. Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $Z$, let $f\colon Z\to F$ be a map, and let $x\in Z$, $t\in\mathbb{R}$,
-   and $y\in F$. The curve $s\mapsto f(\varphi_s(x))$ has the derivative $y$ at $t$ if and only if the curve
-   $s\mapsto f(\varphi_s(\varphi_t(x)))$ has the derivative $y$ at $0$.
-1. Let $v$ be a Lipschitz vector field on $E$ with the flow $\varphi$, and let $f\colon E\to F$ be differentiable. Then
-
-   $$
-   \frac{d}{dt}f(\varphi_t(x))=Df(\varphi_t(x))\,v(\varphi_t(x))\qquad\text{for all }x\in E\text{ and }t\in\mathbb{R} .
-   $$
-
-   We have $f\circ\varphi_t=f$ for all $t\in\mathbb{R}$ if and only if $Df(x)v(x)=0$ for all $x\in E$.
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $Z$, let $f\colon Z\to F$ be a map, and let $x\in Z$, $t\in\mathbb{R}$, and
+$y\in F$. The curve $s\mapsto f(\varphi_s(x))$ has the derivative $y$ at $t$ if and only if the curve $s\mapsto f(\varphi_s(\varphi_t(x)))$
+has the derivative $y$ at $0$.
 :::
 
 :::{prf:proof}
-(1) We have $f(\varphi_s(\varphi_t(x)))=f(\varphi_{s+t}(x))$, so the difference quotients of the two curves are equal:
+We have $f(\varphi_s(\varphi_t(x)))=f(\varphi_{s+t}(x))$, so the difference quotients of the two curves are equal:
 
 $$
 \tfrac1h\bigl(f(\varphi_{t+h}(x))-f(\varphi_t(x))\bigr)=\tfrac1h\bigl(f(\varphi_h(\varphi_t(x)))-f(\varphi_0(\varphi_t(x)))\bigr) .
 $$
+:::
 
-(2) The formula is the chain rule ({prf:ref}`thm-chain-rule-normed`). If $Df(x)v(x)=0$ for all $x$, then $t\mapsto f(\varphi_t(x))$ has the
+:::{prf:proposition} Derivative along orbits
+:label: prop-derivative-along-orbits
+
+Let $v$ be a Lipschitz vector field on $E$ with the flow $\varphi$, and let $f\colon E\to F$ be differentiable. Then
+
+$$
+\frac{d}{dt}f(\varphi_t(x))=Df(\varphi_t(x))\,v(\varphi_t(x))\qquad\text{for all }x\in E\text{ and }t\in\mathbb{R} .
+$$
+
+We have $f\circ\varphi_t=f$ for all $t\in\mathbb{R}$ if and only if $Df(x)v(x)=0$ for all $x\in E$.
+:::
+
+:::{prf:proof}
+The formula is the chain rule ({prf:ref}`thm-chain-rule-normed`). If $Df(x)v(x)=0$ for all $x$, then $t\mapsto f(\varphi_t(x))$ has the
 derivative $0$, and it is constant by {prf:ref}`cor-zero-derivative`(2). Conversely, if $f\circ\varphi_t=f$ for all $t$, then the formula
 for $t=0$ gives $Df(x)v(x)=0$.
 :::
@@ -182,10 +189,10 @@ Let $v$ and $w$ be Lipschitz vector fields on $E$ and $F$ with the flows $\varph
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`prop-derivative-along-orbits`(2) the curve $t\mapsto g(\varphi_t(x))$ has the derivative $Dg(\varphi_t(x))v(\varphi_t(x))$.
-If the condition on the fields holds, this is $w(g(\varphi_t(x)))$. So the curve is an integral curve of $w$ with the value $g(x)$ at $0$,
-and it is equal to $t\mapsto\psi_t(g(x))$. Conversely, if $g(\varphi_t(x))=\psi_t(g(x))$ for all $t$, then the derivatives at $t=0$ are
-equal, which are $Dg(x)v(x)$ and $w(g(x))$.
+(1) By {prf:ref}`prop-derivative-along-orbits` the curve $t\mapsto g(\varphi_t(x))$ has the derivative $Dg(\varphi_t(x))v(\varphi_t(x))$. If
+the condition on the fields holds, this is $w(g(\varphi_t(x)))$. So the curve is an integral curve of $w$ with the value $g(x)$ at $0$, and
+it is equal to $t\mapsto\psi_t(g(x))$. Conversely, if $g(\varphi_t(x))=\psi_t(g(x))$ for all $t$, then the derivatives at $t=0$ are equal,
+which are $Dg(x)v(x)$ and $w(g(x))$.
 
 (2) The field $cv$ is Lipschitz, and $\frac{d}{dt}\varphi_{ct}(x)=c\,v(\varphi_{ct}(x))$.
 :::

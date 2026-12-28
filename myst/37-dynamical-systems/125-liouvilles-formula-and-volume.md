@@ -233,7 +233,7 @@ equation for the functions $\omega_t$, which are the initial function $\omega_a$
    \operatorname{div}v=\sum_{i=1}^m\Bigl(\frac{\partial^2H}{\partial q_i\,\partial p_i}-\frac{\partial^2H}{\partial p_i\,\partial q_i}\Bigr)=0 .
    $$
 
-   So its flow preserves the Lebesgue measure. The function $H$ is constant on the orbits by {prf:ref}`prop-derivative-along-orbits`(2),
+   So its flow preserves the Lebesgue measure. The function $H$ is constant on the orbits by {prf:ref}`prop-derivative-along-orbits`,
    because $DH(x)v(x)=0$.
 1. Let $c\geq0$, and let $v(x,y)=(y,-\sin x-cy)$ on $\mathbb{R}^2$. This field is of class $C^\infty$ and Lipschitz, and
    $\operatorname{div}v=-c$. So its flow multiplies the area of every Borel set by $e^{-ct}$. For $c=0$ it is the Hamiltonian field of

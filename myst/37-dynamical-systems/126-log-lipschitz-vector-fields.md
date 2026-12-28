@@ -12,10 +12,11 @@ $e^{-t}$.
 This page contains log-Lipschitz maps ({prf:ref}`def-log-lipschitz-map`) with their bounds at large distances
 ({prf:ref}`prop-log-lipschitz-maps`); a comparison lemma, which takes the place of Grönwall's inequality
 ({prf:ref}`lem-log-lipschitz-comparison`); the existence and uniqueness of integral curves for all times
-({prf:ref}`thm-integral-curves-of-log-lipschitz-fields`); the Hölder estimate for the evolution family, whose maps are homeomorphisms
-({prf:ref}`thm-hoelder-estimate-log-lipschitz`); the stability under a change of the field
-({prf:ref}`prop-stability-of-log-lipschitz-flows`); and the example above, a field for which the estimate is an equality, and a field with a
-slightly weaker condition that has two integral curves through one point ({prf:ref}`ex-log-lipschitz-field`).
+({prf:ref}`thm-integral-curves-of-log-lipschitz-fields`); the Hölder estimate for the evolution family
+({prf:ref}`thm-hoelder-estimate-log-lipschitz`), whose maps are homeomorphisms ({prf:ref}`cor-homeomorphisms-of-log-lipschitz-fields`); the
+stability under a change of the field ({prf:ref}`prop-stability-of-log-lipschitz-flows`); and the example above, a field for which the
+estimate is an equality, and a field with a slightly weaker condition that has two integral curves through one point
+({prf:ref}`ex-log-lipschitz-field`).
 
 **Conventions.** Throughout, $E$ is a real Banach space, and $J\subseteq\mathbb{R}$ is an interval. The interval $J$, and every interval
 $I\subseteq J$ on which an integral curve is considered, has more than one point. Derivatives of curves on intervals are one-sided at end
@@ -175,28 +176,33 @@ equal.
 :::{prf:theorem} Hölder estimate for log-Lipschitz fields
 :label: thm-hoelder-estimate-log-lipschitz
 
-Let $v$ be a map as in {prf:ref}`thm-integral-curves-of-log-lipschitz-fields` with the constant $C$ and the evolution family $X$.
+Let $v$ be a map as in {prf:ref}`thm-integral-curves-of-log-lipschitz-fields` with the constant $C$ and the evolution family $X$. Let
+$s,t\in J$, let $\sigma=e^{-C|t-s|}$, and let $x,y\in E$ with $\|x-y\|<\exp(1-e^{C|t-s|})$. Then
 
-1. Let $s,t\in J$, let $\sigma=e^{-C|t-s|}$, and let $x,y\in E$ with $\|x-y\|<\exp(1-e^{C|t-s|})$. Then
-
-   $$
-   \|X(t,s)x-X(t,s)y\|\leq e^{1-\sigma}\,\|x-y\|^{\sigma} .
-   $$
-
-1. The map $(t,s,x)\mapsto X(t,s)x$ is continuous on $J\times J\times E$, and every $X(t,s)$ is a homeomorphism of $E$ with the inverse
-   $X(s,t)$.
+$$
+\|X(t,s)x-X(t,s)y\|\leq e^{1-\sigma}\,\|x-y\|^{\sigma} .
+$$
 :::
 
 :::{prf:proof}
-(1) We may assume that $x\neq y$. Let $s\leq t$. As in the proof of the uniqueness in
-{prf:ref}`thm-integral-curves-of-log-lipschitz-fields`, the function $u(\tau)=\|X(\tau,s)x-X(\tau,s)y\|$ on $[s,t]$ satisfies the hypothesis
-of {prf:ref}`lem-log-lipschitz-comparison` with the constant $C$. The lemma with $r=\|x-y\|$ gives the assertion. For $t<s$ we apply this to
-the field $(\tau,y)\mapsto-v(-\tau,y)$, whose evolution family is $(\tau,\tau')\mapsto X(-\tau,-\tau')$.
+We may assume that $x\neq y$. Let $s\leq t$. As in the proof of the uniqueness in {prf:ref}`thm-integral-curves-of-log-lipschitz-fields`,
+the function $u(\tau)=\|X(\tau,s)x-X(\tau,s)y\|$ on $[s,t]$ satisfies the hypothesis of {prf:ref}`lem-log-lipschitz-comparison` with the
+constant $C$. The lemma with $r=\|x-y\|$ gives the assertion. For $t<s$ we apply this to the field $(\tau,y)\mapsto-v(-\tau,y)$, whose
+evolution family is $(\tau,\tau')\mapsto X(-\tau,-\tau')$.
+:::
 
-(2) The composition rule shows that $X(s,t)$ is the inverse of $X(t,s)$. Let $(t_0,s_0,x_0)\in J\times J\times E$. We have
-$x_0=X(s_0,s)X(s,s_0)x_0$, and $X(s,s_0)x_0\to x_0$ as $s\to s_0$. If $s\to s_0$ and $x\to x_0$, then $\|x-X(s,s_0)x_0\|\to0$, and by (1)
-for the times $s$ and $s_0$ we obtain $X(s_0,s)x\to x_0$. By (1) for the times $s_0$ and $t$, where $t$ is in a bounded neighbourhood of
-$t_0$ in $J$,
+:::{prf:corollary} Homeomorphisms
+:label: cor-homeomorphisms-of-log-lipschitz-fields
+
+Let $v$ be a map as in {prf:ref}`thm-integral-curves-of-log-lipschitz-fields` with the evolution family $X$. The map
+$(t,s,x)\mapsto X(t,s)x$ is continuous on $J\times J\times E$, and every $X(t,s)$ is a homeomorphism of $E$ with the inverse $X(s,t)$.
+:::
+
+:::{prf:proof}
+The composition rule shows that $X(s,t)$ is the inverse of $X(t,s)$. Let $(t_0,s_0,x_0)\in J\times J\times E$. We have
+$x_0=X(s_0,s)X(s,s_0)x_0$, and $X(s,s_0)x_0\to x_0$ as $s\to s_0$. If $s\to s_0$ and $x\to x_0$, then $\|x-X(s,s_0)x_0\|\to0$, and by
+{prf:ref}`thm-hoelder-estimate-log-lipschitz` for the times $s$ and $s_0$ we obtain $X(s_0,s)x\to x_0$. By the same theorem for the times
+$s_0$ and $t$, where $t$ is in a bounded neighbourhood of $t_0$ in $J$,
 
 $$
 \|X(t,s)x-X(t,s_0)x_0\|=\|X(t,s_0)X(s_0,s)x-X(t,s_0)x_0\|\to0
@@ -254,7 +260,7 @@ $s,t\in I$ and $x\in E$ as soon as $\varepsilon_n<\exp(1-e^{(C+1)|I|})$.
    $$
 
    because the function $B(t)=e^{1-\sigma}x^\sigma$ satisfies $B'=B(1-\log B)$ and $B<1$. So the estimate in
-   {prf:ref}`thm-hoelder-estimate-log-lipschitz`(1) is an equality for the points $x$ and $0$. For $t>0$ and $\alpha>e^{-t}$ the quotient
+   {prf:ref}`thm-hoelder-estimate-log-lipschitz` is an equality for the points $x$ and $0$. For $t>0$ and $\alpha>e^{-t}$ the quotient
    $X(t,0)x/x^\alpha$ is not bounded as $x\to0$. So $X(t,0)$ is not Hölder continuous with the exponent $\alpha$ near $0$, and it is not
    Lipschitz.
 1. Let $g(x)=x(1-\log x)^2$ for $0<x\leq1$, and let $v(x)=0$ for $x\leq0$, $v(x)=g(x)$ for $0<x\leq1$, and $v(x)=1$ for $x\geq1$. This
@@ -282,9 +288,9 @@ IV, pp. 701 and 712 of {cite}`Wolibner1933`).
 
 Bahouri and Chemin use the word log-Lipschitz in a talk of 1994 for the condition of {prf:ref}`def-log-lipschitz-map`. They attribute to
 Wolibner the theorem that a time-dependent log-Lipschitz field on $\mathbb{R}^d$ has a unique continuous flow of homeomorphisms with the
-estimate of {prf:ref}`thm-hoelder-estimate-log-lipschitz`(1), where the integral of the constant over the time takes the place of $C|t-s|$
-(pp. VII-1 and VII-2 of {cite}`BahouriChemin1994`). They also construct a solution of the Euler equations in the plane whose flow at the
-time $t$ is in no Hölder class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of {cite}`BahouriChemin1994`).
+estimate of {prf:ref}`thm-hoelder-estimate-log-lipschitz`, where the integral of the constant over the time takes the place of $C|t-s|$ (pp.
+VII-1 and VII-2 of {cite}`BahouriChemin1994`). They also construct a solution of the Euler equations in the plane whose flow at the time $t$
+is in no Hölder class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of {cite}`BahouriChemin1994`).
 
 % formalisation-note
 

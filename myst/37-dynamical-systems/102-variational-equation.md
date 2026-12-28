@@ -242,7 +242,7 @@ In the situation of {prf:ref}`thm-derivative-with-respect-to-parameters` let $1\
 $\xi$ be of class $C^k$.
 
 1. The map $y\colon J\times P\to E$ is of class $C^{0,k}$.
-1. If $J$ is open and $f$ is of class $C^k$ on $J\times P\times E$, then $y$ is of class $C^k$ on $J\times P$.
+1. If $J$ is open and $f$ is of class $C^{k-1}$ on $J\times P\times E$, where $\infty-1=\infty$, then $y$ is of class $C^k$ on $J\times P$.
 :::
 
 :::{prf:proof}
@@ -256,10 +256,10 @@ so is the map $(t,p,W)\mapsto A(t,p)W+B(t,p)$ on $J\times P\times B(Q,E)$, becau
 Lipschitz rate $\kappa$, and with the initial value $D\xi$ of class $C^{k-1}$. By the assertion for $k-1$, the map $D_py$ is of class
 $C^{0,k-1}$. Hence $y$ is of class $C^{0,k}$.
 
-(2) Since $f$ is of class $C^{0,k}$, (1) applies. We show by induction on $j$ that $y$ is of class $C^j$ on $J\times P$ for $1\leq j\leq k$.
-We have $\partial_ty(t,p)=f(t,p,y(t,p))$. This map is continuous, and $y$ is of class $C^{0,1}$, so $y$ is of class $C^1$ by
-{prf:ref}`lem-rules-for-class-c0k`(5). If $y$ is of class $C^j$ with $j<k$, then $\partial_ty$ is of class $C^j$ ({prf:ref}`prop-ck-maps`),
-and $y$ is of class $C^{0,j+1}$, so $y$ is of class $C^{j+1}$ by {prf:ref}`lem-rules-for-class-c0k`(5).
+(2) We show by induction on $j$ that $y$ is of class $C^j$ on $J\times P$ for $1\leq j\leq k$. We have $\partial_ty(t,p)=f(t,p,y(t,p))$.
+This map is continuous, and $y$ is of class $C^{0,k}$ by (1), so $y$ is of class $C^1$ by {prf:ref}`lem-rules-for-class-c0k`(5). If $y$ is
+of class $C^j$ with $j<k$, then $\partial_ty$ is of class $C^j$, because $f$ is of class $C^{k-1}$ and $j\leq k-1$
+({prf:ref}`prop-ck-maps`). So $y$ is of class $C^{j+1}$ by {prf:ref}`lem-rules-for-class-c0k`(5).
 :::
 
 (sec-ve-evolution-family)=
@@ -282,7 +282,8 @@ Let $1\leq k\leq\infty$, and let $v\colon J\times E\to E$ be a field over $J$ of
 
 1. The map $(t,s,x)\mapsto D(X(t,s))(x)$ from $J\times J\times E$ to $B(E)$ is continuous, and
    $\frac{\partial}{\partial s}X(t,s)x=-D(X(t,s))(x)\,v(s,x)$ for all $s,t\in J$ and $x\in E$.
-1. If $J$ is open and $v$ is of class $C^k$ on $J\times E$, then $(t,s,x)\mapsto X(t,s)x$ is of class $C^k$ on $J\times J\times E$.
+1. If $J$ is open and $v$ is of class $C^{k-1}$ on $J\times E$, where $\infty-1=\infty$, then $(t,s,x)\mapsto X(t,s)x$ is of class $C^k$ on
+   $J\times J\times E$.
 :::
 
 :::{prf:proof}
@@ -324,7 +325,9 @@ $(s,x)\mapsto X(r,s)x$ is. Therefore $X(t,s)x=X(t,r)X(r,s)x$ is a function of cl
 The equation in (2) is the *variational equation* of $v$ along the integral curve $t\mapsto X(t,s)x$. By
 {prf:ref}`thm-linear-time-dependent-equations`(2) its solution $U(t)$ is the propagator, for the times $t$ and $s$, of the operators
 $A(t)=D_xv(t,X(t,s)x)$. For $u\in E$ the vector $U(t)u$ is the first approximation to the difference of the integral curves with the values
-$x+u$ and $x$ at the time $s$.
+$x+u$ and $x$ at the time $s$. For $k=1$ the hypothesis on $v$ in (4) is always satisfied, because a field of class $C^{0,1}$ is continuous.
+So for an open interval $J$ the point $X(t,s)x$ is a continuously differentiable function of $(t,s,x)$, also if $v$ is not differentiable in
+the time.
 
 :::{prf:theorem} Derivative of a flow
 :label: thm-derivative-of-a-flow
