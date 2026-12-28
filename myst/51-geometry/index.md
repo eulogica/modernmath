@@ -1,5 +1,5 @@
 ---
-description: "Geometry, the area 51-XX of MSC2020 in ModernMath: Euclidean geometry with triangles, circles, and inversions, the hyperbolic plane with its isometries, lines, polygons, and Fuchsian groups, and hyperbolic space of any dimension."
+description: "Geometry, the area 51-XX of MSC2020 in ModernMath: projective spaces, affine spaces with barycentric coordinates, Euclidean geometry with triangles, circles, and inversions, the hyperbolic plane with its isometries, lines, polygons, and Fuchsian groups, and hyperbolic space of any dimension."
 ---
 
 (sec-about-geometry)=
@@ -11,9 +11,9 @@ their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/51-XX/), with its subjects and the pages
 in it. Permanent tags assigned in this area begin with V.
 
-* [51Axx Linear incidence geometry](https://modernmath.com/msc/51Axx/): projective and
-  affine geometries, their automorphisms and dualities, configuration theorems,
-  Desarguesian and other planes, translation planes, and polar geometry.
+* [51Axx Linear incidence geometry](https://modernmath.com/msc/51Axx/): the projective
+  spaces of vector spaces with their subspaces, the dimension formula, frames, and the
+  numbers of subspaces over finite fields.
 * [51Bxx Nonlinear incidence geometry](https://modernmath.com/msc/51Bxx/): Möbius
   geometries, Laguerre geometries, Minkowski geometries, and Lie geometries.
 * [51Cxx Ring geometry (Hjelmslev, Barbilian, etc.)](https://modernmath.com/msc/51Cxx/):
@@ -41,13 +41,13 @@ in it. Permanent tags assigned in this area begin with V.
   spaces, triangles, circles and spheres, triangle centres, and inversion; the
   hyperbolic plane with its isometries, lines, triangles, and disc model; hyperbolic
   space; and convex polygons, Dirichlet domains, and Poincaré's polygon theorem.
-* [51Nxx Analytic and descriptive geometry](https://modernmath.com/msc/51Nxx/): affine,
-  projective, and Euclidean analytic geometry, the geometry of classical groups, and
-  questions of classical algebraic geometry.
+* [51Nxx Analytic and descriptive geometry](https://modernmath.com/msc/51Nxx/): affine
+  spaces with their maps and subspaces, barycentric coordinates, midpoints and centroids,
+  Ceva's theorem and Varignon's theorem, and the homogenisation of an affine space.
 * [51Pxx Classical or axiomatic geometry and physics](https://modernmath.com/msc/51Pxx/):
   the relations of classical and axiomatic geometry with physics.
 
-The pages on Euclidean geometry rest on the theory of [inner product spaces and orthogonal projections](#sec-hilbert-spaces) in the area Functional analysis. The page on triangles also uses the [derivatives of functions of one variable](#sec-derivatives-one-variable), and the page on inversions uses the [derivatives of maps between
+A Euclidean affine space is an [affine space](#sec-affine-spaces) over a real inner product space. The pages on Euclidean geometry rest on the theory of [inner product spaces and orthogonal projections](#sec-hilbert-spaces) in the area Functional analysis. The page on triangles also uses the [derivatives of functions of one variable](#sec-derivatives-one-variable), and the page on inversions uses the [derivatives of maps between
 normed spaces](#sec-frechet-derivative), both in the area Real functions. The pages on both geometries use the theory of [metric spaces](#sec-metric-spaces) and their
 [isometries](#sec-isometries) in the area General topology, and those on hyperbolic space rest also on that of
 [Riemannian metrics](#sec-riemannian-metrics-open-sets) in the area Differential geometry. Discrete groups of isometries of
