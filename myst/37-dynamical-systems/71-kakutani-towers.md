@@ -15,16 +15,18 @@ quasi-ergodic, or ergodic if and only if $S$ is ({prf:ref}`thm-ergodicity-of-kak
 preserves a measure is a factor of the tower over the map that it induces on a set visited by almost every orbit
 ({prf:ref}`thm-tower-over-the-induced-map`), with the case of finite measures
 ({prf:ref}`cor-tower-over-the-induced-map-for-finite-measures`); the theorem that it is isomorphic to this tower if it is bijective with a
-measurable inverse ({prf:ref}`thm-bijective-maps-as-kakutani-towers`), with the case of ergodic maps that preserve a finite measure
+measurable inverse ({prf:ref}`thm-bijective-maps-as-kakutani-towers`), with the case of finite measures
+({prf:ref}`cor-bijective-maps-as-kakutani-towers-for-finite-measures`) and that of ergodic maps that preserve a finite measure
 ({prf:ref}`cor-ergodic-maps-as-kakutani-towers`); and the theorem that a bijective, conservative, and ergodic map $T$ with a measurable
-inverse is a tower over $S$ if and only if $S$ is induced by $T$, up to isomorphism ({prf:ref}`thm-kakutani-towers-and-induced-maps`).
+inverse is a tower over $S$ if and only if $S$ is induced by $T$, up to isomorphism ({prf:ref}`thm-kakutani-towers-and-induced-maps`), with
+the description of Kakutani equivalence by towers over one map ({prf:ref}`cor-kakutani-equivalence-and-towers`).
 
 It also contains the definition of Kakutani towers ({prf:ref}`def-kakutani-tower`); their total mass
 ({prf:ref}`prop-mass-of-a-kakutani-tower`); the preimages under the tower map ({prf:ref}`prop-preimages-under-tower-maps`) and its iterates
 ({prf:ref}`prop-iterates-of-tower-maps`); the return to the base ({prf:ref}`cor-return-to-the-base-of-a-tower`); the invariant probability
 measure of a tower of finite mass ({prf:ref}`cor-normalised-measure-of-a-kakutani-tower`); the representation of aperiodic maps by towers
-all of whose heights are at least a given number ({prf:ref}`cor-kakutani-towers-with-large-heights`); and examples
-({prf:ref}`ex-kakutani-towers`).
+all of whose heights are at least a given number ({prf:ref}`cor-kakutani-towers-with-large-heights`); the definition of Kakutani equivalence
+({prf:ref}`def-kakutani-equivalence`); and examples ({prf:ref}`ex-kakutani-towers`).
 
 **Conventions.** The conventions are those of [](#sec-factors-and-isomorphisms-of-measure-preserving-maps) and
 [](#sec-return-times-and-induced-maps). In particular $\mathbb{N}=\{0,1,2,\dots\}$, measure spaces satisfy no condition of finiteness, a set
@@ -90,17 +92,19 @@ $\int h\,d\nu=\sum_{k\geq0}\nu(\{h>k\})=\nu_h(Y_h)$ by {prf:ref}`prop-integral-o
 In the situation of {prf:ref}`def-kakutani-tower`, for every $E\subseteq Y_h$ and every $k\in\mathbb{N}$
 
 $$
-\big(S_h^{-1}(E)\big)_k=E_{k+1}\cup\big(\{h=k+1\}\cap S^{-1}(E_0)\big),
+\big(S_h^{-1}(E)\big)_k=E_{k+1}\cup\big(\{h=k+1\}\cap S^{-1}(E_0)\big).
 $$
 
-and the two sets on the right are disjoint. In particular $S_h$ is measurable.
+In particular $S_h$ is measurable.
 :::
 
 :::{prf:proof}
 Let $y\in Y$. If $h(y)>k+1$, then $S_h(y,k)=(y,k+1)$ is in $E$ if and only if $y\in E_{k+1}$. If $h(y)=k+1$, then $S_h(y,k)=(S(y),0)$ is in
 $E$ if and only if $S(y)\in E_0$. If $h(y)\leq k$, then $(y,k)\notin Y_h$. The set $E_{k+1}$ is contained in $\{h>k+1\}$, and so the formula
-holds and the sets are disjoint. If $E$ is measurable, then so are the sets on the right.
+holds. If $E$ is measurable, then so are the sets on the right.
 :::
+
+The two sets on the right-hand side are disjoint, because $E_{k+1}\subseteq\{h>k+1\}$.
 
 The tower map takes $\{(y,k):k+1<h(y)\}$ bijectively onto the complement of the base, and it takes the highest point above $y$ to
 $(S(y),0)$. So $S_h$ is injective if and only if $S$ is, and surjective if and only if $S$ is. If $S$ is bijective and $S^{-1}$ is
@@ -129,13 +133,14 @@ $m+1=h_{j+1}(y)$, then $S_h$ moves it to $(S^{j+1}(y),0)$, and $j+1$ belongs to 
 :::{prf:corollary} Return to the base
 :label: cor-return-to-the-base-of-a-tower
 
-In the situation of {prf:ref}`def-kakutani-tower`, let $y\in Y$. The return time of the point $(y,0)$ to the base under $S_h$ is $h(y)$, and
-the map induced by $S_h$ on the base takes $(y,0)$ to $(S(y),0)$.
+In the situation of {prf:ref}`def-kakutani-tower`, let $y\in Y$. Then $S_h^n(y,0)=(y,n)$ for $0\leq n<h(y)$, and $S_h^{h(y)}(y,0)=(S(y),0)$.
+So the return time of the point $(y,0)$ to the base under $S_h$ is $h(y)$, and the map induced by $S_h$ on the base takes $(y,0)$ to
+$(S(y),0)$.
 :::
 
 :::{prf:proof}
-For $1\leq n<h(y)$ we have $S_h^n(y,0)=(y,n)$ by {prf:ref}`prop-iterates-of-tower-maps`, and this point is not in the base. For
-$n=h(y)=h_1(y)$ the proposition says that $S_h^n(y,0)=(S(y),0)$.
+The two equations are {prf:ref}`prop-iterates-of-tower-maps` for $k=0$, with $j=0$ and with $n=h(y)=h_1(y)$ and $j=1$. The point $(y,n)$ is
+not in the base for $1\leq n<h(y)$, and $(S(y),0)$ is.
 :::
 
 The map $y\mapsto(y,0)$ is a bijection from $Y$ onto the base, it takes $\nu$ to the restriction of $\nu_h$ to the base, and by the
@@ -154,8 +159,8 @@ In the situation of {prf:ref}`def-kakutani-tower`, the tower map $S_h$ preserves
 :::
 
 :::{prf:proof}
-Let $E\subseteq Y_h$ be measurable. The sets $\{h=k+1\}$ with $k\in\mathbb{N}$ form a partition of $Y$. So by
-{prf:ref}`prop-preimages-under-tower-maps`
+Let $E\subseteq Y_h$ be measurable. The sets $\{h=k+1\}$ with $k\in\mathbb{N}$ form a partition of $Y$, and $E_{k+1}$ does not meet
+$\{h=k+1\}$, since $E_{k+1}\subseteq\{h>k+1\}$. So by {prf:ref}`prop-preimages-under-tower-maps`
 
 $$
 \begin{aligned}
@@ -271,8 +276,8 @@ $1$, and the tower is the map $x\mapsto x+1$ of $\mathbb{N}$, which does not pre
 
 Let $T\colon X\to X$ preserve the finite measure $\mu$, and let $A\in\mathcal{A}$ with $\mu\big(\bigcup_{n\geq0}T^{-n}(A)\big)=\mu(X)$. With
 $S$, $h$, and $\pi$ as in {prf:ref}`thm-tower-over-the-induced-map`, $\pi$ is a factor map from $S_h$, for the measure $(\mu_A)_h$, to $T$,
-for the measure $\mu$. If $\mu(X)>0$, then $\pi$ is also a factor map from $S_h$ to $T$ for the invariant probability measures
-$\widehat{(\mu_A)}_h$ and $\mu(X)^{-1}\mu$.
+for the measure $\mu$, and the tower has the total mass $(\mu_A)_h(A_h)=\mu(X)$. If $\mu(X)>0$, then $\pi$ is also a factor map from $S_h$
+to $T$ for the invariant probability measures $\widehat{(\mu_A)}_h$ and $\mu(X)^{-1}\mu$.
 :::
 
 :::{prf:proof}
@@ -297,11 +302,9 @@ $(T^{-k}(x),k)$, where $k$ is the least number in $\mathbb{N}$ with $T^{-k}(x)\i
 :::
 
 :::{prf:proof}
-Let $A_0$ be the set of the points $x\in A$ with $T^n(x)\in A$ for infinitely many $n\in\mathbb{N}$. It is measurable, and
-$\mu(A\setminus A_0)=0$ by {prf:ref}`thm-poincare-recurrence`(1). The maps $T^m$ with $m\in\mathbb{Z}$ preserve $\mu$
-({prf:ref}`prop-rules-for-measure-preserving-maps`(1) and (4)), and so almost every $x\in X$ lies in none of the sets $T^m(A\setminus A_0)$
-with $m\in\mathbb{Z}$. If moreover $T^n(x)\in A$ for some $n\in\mathbb{Z}$, then $T^n(x)\in A_0$, and therefore $T^m(x)\in A$ for infinitely
-many $m\in\mathbb{N}$. So {prf:ref}`thm-tower-over-the-induced-map` applies to $T$ and $A$.
+By {prf:ref}`prop-visits-in-both-directions-of-time` for almost every $x\in X$ there is $n\in\mathbb{N}$ with $T^n(x)\in A$. So
+{prf:ref}`thm-tower-over-the-induced-map` applies to $T$ and $A$. Let $A_0$ be the set of the points of $A$ that return to $A$ infinitely
+often. It is measurable, and $\mu(A\setminus A_0)=0$ by {prf:ref}`thm-poincare-recurrence`(1).
 
 We have $\tau_A(x)<\infty$ and $T_A(x)\in A_0$ for every $x\in A_0$. Hence $Z_0=\{(x,k)\in A_h:x\in A_0\}$ satisfies
 $S_h(Z_0)\subseteq Z_0$, and the proof of {prf:ref}`thm-tower-over-the-induced-map` shows that $\pi(S_h(z))=T(\pi(z))$ for every $z\in Z_0$.
@@ -321,6 +324,21 @@ A set $A\in\mathcal{A}$ that meets the orbit $\{T^n(x):n\in\mathbb{Z}\}$ of almo
 So the theorem says that $T$ is isomorphic to the tower over the map that it induces on an arbitrary complete section. If $T$ is not
 bijective, then the tower over the induced map can be a proper extension of $T$ ({prf:ref}`ex-kakutani-towers`(3)).
 
+:::{prf:corollary} Bijective maps and finite measures
+:label: cor-bijective-maps-as-kakutani-towers-for-finite-measures
+
+Let $T\colon X\to X$ be bijective, let $T^{-1}$ be measurable, and let $T$ preserve the finite measure $\mu$. Let $A\in\mathcal{A}$, and
+suppose that for almost every $x\in X$ there is $n\in\mathbb{Z}$ with $T^n(x)\in A$. Let $S$, $h$, and $\pi$ be as in
+{prf:ref}`thm-tower-over-the-induced-map`. Then $\pi$ restricts to an isomorphism modulo null sets from $S_h$, for the measure $(\mu_A)_h$,
+to $T$, for the measure $\mu$, and its inverse takes a point $x$ to $(T^{-k}(x),k)$, where $k$ is the least number in $\mathbb{N}$ with
+$T^{-k}(x)\in A$.
+:::
+
+:::{prf:proof}
+The map $T$ is conservative by {prf:ref}`thm-finite-invariant-measures-are-conservative`(2), and
+{prf:ref}`thm-bijective-maps-as-kakutani-towers` applies.
+:::
+
 :::{prf:corollary} Ergodic maps as Kakutani towers
 :label: cor-ergodic-maps-as-kakutani-towers
 
@@ -330,8 +348,8 @@ Kakutani tower over $S$ with the height function $h$, for the measure $(\mu_A)_h
 :::
 
 :::{prf:proof}
-The map $T$ is conservative by {prf:ref}`thm-finite-invariant-measures-are-conservative`(2). By {prf:ref}`thm-orbits-of-ergodic-maps` almost
-every orbit visits $A$, and {prf:ref}`thm-bijective-maps-as-kakutani-towers` applies.
+By {prf:ref}`thm-orbits-of-ergodic-maps` almost every orbit visits $A$, and
+{prf:ref}`cor-bijective-maps-as-kakutani-towers-for-finite-measures` applies.
 :::
 
 If $\mu$ is infinite and $T$ is conservative and ergodic for $\mu$, then the same conclusion holds, by {prf:ref}`thm-orbits-of-ergodic-maps`
@@ -359,6 +377,9 @@ claim follows from {prf:ref}`thm-bijective-maps-as-kakutani-towers`.
 The Rokhlin lemma ({prf:ref}`thm-rokhlin-lemma`) can be read off from such a tower if the measure is finite: one cuts the column above each
 point of the base into blocks of $n$ consecutive levels, and if all the heights are much greater than $n$, then the points that are left
 over form a set of small measure.
+
+(sec-kakutani-equivalence)=
+## Kakutani equivalence
 
 By {prf:ref}`cor-return-to-the-base-of-a-tower` the map $S$ is induced by every tower over $S$. The next theorem says that, up to
 isomorphism, these towers are the only conservative and ergodic maps with a measurable inverse that induce $S$.
@@ -395,16 +416,58 @@ $y\in Y_0$. It is measurable in both directions, and it respects the measures, b
 isomorphic modulo null sets, and (a) follows with {prf:ref}`prop-isomorphism-modulo-null-sets-is-an-equivalence-relation`.
 :::
 
-Let $T_1$ and $T_2$ be bijective maps with measurable inverses that are ergodic for the probability measures $\mu_1$ and $\mu_2$. They are
-called *Kakutani equivalent* if there are sets $A_1$ and $A_2$ of positive measure such that the map that $T_1$ induces on $A_1$ is
-isomorphic modulo null sets to the map that $T_2$ induces on $A_2$, for the probability measures that are proportional to $\mu_1$ on $A_1$
-and to $\mu_2$ on $A_2$; compare Remark {prf:ref}`rem-kakutani`. The numbers $\mu_1(A_1)$ and $\mu_2(A_2)$ need not be equal. The maps $T_1$
-and $T_2$ are Kakutani equivalent if and only if there is a map $S$ that preserves a probability measure $\nu$ such that both are isomorphic
-modulo null sets to towers over $S$, for the normalised measures of {prf:ref}`cor-normalised-measure-of-a-kakutani-tower`. For let $T_i$ be
-isomorphic to the tower with the height function $h_i$, and let $c_i=\big(\int h_i\,d\nu\big)^{-1}$. The normalised measure of the tower
-belongs to the measure $c_i\nu$ on the base. So by the theorem $S$ is isomorphic, for $c_i\nu$, to the map that $T_i$ induces on a set
-$A_i$, and hence for $\nu$ if the measure on $A_i$ is normalised. Conversely one takes for $S$ the map that $T_1$ induces on $A_1$, with the
-normalised measure, and applies the theorem to $T_1$ and to $T_2$.
+Two maps that induce isomorphic maps on suitable sets need not be isomorphic. They are equivalent in the following weaker sense.
+
+:::{prf:definition} Kakutani equivalence
+:label: def-kakutani-equivalence
+
+Let $T_1\colon X_1\to X_1$ and $T_2\colon X_2\to X_2$ be bijective maps with measurable inverses that are ergodic for the probability
+measures $\mu_1$ on $X_1$ and $\mu_2$ on $X_2$. They are *Kakutani equivalent* if there are measurable sets $A_1\subseteq X_1$ and
+$A_2\subseteq X_2$ of positive measure such that the restrictions of the induced maps $(T_1)_{A_1}$ to $A_1$ and $(T_2)_{A_2}$ to $A_2$ are
+isomorphic modulo null sets, for the probability measures $\mu_1(A_1)^{-1}(\mu_1)_{A_1}$ and $\mu_2(A_2)^{-1}(\mu_2)_{A_2}$.
+:::
+
+The numbers $\mu_1(A_1)$ and $\mu_2(A_2)$ need not be equal. The classification of ergodic maps up to this equivalence is the subject of
+Remark {prf:ref}`rem-kakutani`.
+
+:::{prf:corollary} Kakutani equivalence and towers
+:label: cor-kakutani-equivalence-and-towers
+
+Let $T_1$ and $T_2$ be bijective maps with measurable inverses that are ergodic for the probability measures $\mu_1$ and $\mu_2$. The
+following are equivalent:
+
+- (a) $T_1$ and $T_2$ are Kakutani equivalent;
+- (b) there are a map $S\colon Y\to Y$ that preserves a probability measure $\nu$ on $Y$, and measurable functions
+  $h_1,h_2\colon Y\to\{1,2,\dots\}$ with finite integrals for $\nu$, such that for $i=1,2$ the map $T_i$, for the measure $\mu_i$, is
+  isomorphic modulo null sets to the tower map $S_{h_i}$, for the normalised measure $\widehat\nu_{h_i}$.
+:::
+
+:::{prf:proof}
+The maps $T_1$ and $T_2$ are conservative by {prf:ref}`thm-finite-invariant-measures-are-conservative`(2), and so
+{prf:ref}`thm-kakutani-towers-and-induced-maps` applies to them. We use two properties of an isomorphism modulo null sets. It is also one
+for the multiples of the two measures by the same number $c$ with $0<c<\infty$, and the two measures have the same total mass.
+
+Let (b) hold, let $i\in\{1,2\}$, and let $c_i=\big(\int h_i\,d\nu\big)^{-1}$. The normalised measure of the tower is
+$\widehat\nu_{h_i}=c_i\,\nu_{h_i}=(c_i\nu)_{h_i}$. So $T_i$ is isomorphic to the tower over $S$ for the measure $c_i\nu$ on $Y$. By
+{prf:ref}`thm-kakutani-towers-and-induced-maps` there is a set $A_i$ with $\mu_i(A_i)>0$ such that $S$, for the measure $c_i\nu$, is
+isomorphic to the restriction of $(T_i)_{A_i}$ to $A_i$, for the measure $(\mu_i)_{A_i}$. The total masses are $c_i=\mu_i(A_i)$. We divide
+both measures by this number. So $S$, for the measure $\nu$, is isomorphic to the restriction of $(T_i)_{A_i}$ for the measure
+$\mu_i(A_i)^{-1}(\mu_i)_{A_i}$. This holds for $i=1$ and for $i=2$, and (a) follows with
+{prf:ref}`prop-isomorphism-modulo-null-sets-is-an-equivalence-relation`.
+
+Let (a) hold, with the sets $A_1$ and $A_2$. Let $S$ be the restriction of $(T_1)_{A_1}$ to $Y=A_1$, and let
+$\nu=\mu_1(A_1)^{-1}(\mu_1)_{A_1}$. This probability measure is invariant under $S$ by {prf:ref}`cor-induced-maps-for-finite-measures`. For
+$i=1,2$ the map $S$, for the measure $\nu$, is isomorphic to the restriction of $(T_i)_{A_i}$ to $A_i$, for the measure
+$\mu_i(A_i)^{-1}(\mu_i)_{A_i}$. We multiply both measures by $b_i=\mu_i(A_i)$. By {prf:ref}`thm-kakutani-towers-and-induced-maps` for the
+measure $b_i\nu$ on $Y$ there is a measurable function $h_i\colon Y\to\{1,2,\dots\}$ such that $T_i$, for the measure $\mu_i$, is isomorphic
+to $S_{h_i}$, for the measure $(b_i\nu)_{h_i}=b_i\,\nu_{h_i}$. The total masses are $1=b_i\int h_i\,d\nu$
+({prf:ref}`prop-mass-of-a-kakutani-tower`). So $\int h_i\,d\nu$ is finite, and $b_i\,\nu_{h_i}=\widehat\nu_{h_i}$.
+:::
+
+For example, let $T$ be a bijective map with a measurable inverse that is ergodic for a probability measure $\mu$. Then $T$ is Kakutani
+equivalent to every tower over $T$ whose height function $h$ is integrable, for the normalised measure. The tower map is bijective with a
+measurable inverse and ergodic, as $T$ is ({prf:ref}`thm-ergodicity-of-kakutani-towers`(4)), and it induces $T$ on the base, while $T$
+induces itself on the whole space. Here the two sets have the measures $\big(\int h\,d\mu\big)^{-1}$ and $1$.
 
 (sec-kakutani-towers-examples)=
 ## Examples
@@ -455,14 +518,17 @@ Kakutani extended the theorem in 1942 to flows on finite measure spaces that nee
 {cite}`AmbroseKakutani1942`). Cornfeld and Sinai trace the idea of such representations back to Poincaré's first return map for the
 transversals of a vector field (p. 26 of {cite}`CornfeldSinai1989`).
 
-Kakutani's paper of 1943 on induced transformations calls an ergodic transformation a derivative of another one if it is isomorphic to a
-transformation induced by it (p. 637 of {cite}`Kakutani1943`). According to a result that he credits to von Neumann, two ergodic
-transformations have a common derivative if and only if both are derivatives of a third one, and in this case he calls them equivalent
-(Lemma 4, p. 638 of {cite}`Kakutani1943`). His isomorphisms preserve the measures, which he does not normalise. The main theorem of the
-paper says that two ergodic transformations are equivalent if and only if the flows that are built over them under integrable functions are
-the same up to isomorphism (p. 640 of {cite}`Kakutani1943`); the results are stated without proofs. Weiss's article on the work of Rokhlin
-describes the tower over a set of positive measure for an ergodic transformation and calls it Kakutani's skyscraper (p. 620 of
-{cite}`Weiss1989Rokhlin`).
+Kakutani's paper of 1943 on induced transformations calls a transformation ergodic if for all sets $B$ and $C$ of positive measure some
+image of $B$ under a positive power of the transformation meets $C$ in a set of positive measure (p. 636 of {cite}`Kakutani1943`). In the
+words of this page such a transformation is conservative and ergodic, and in this paragraph the word has Kakutani's meaning. An ergodic
+transformation is called a derivative of another one if it is isomorphic to a transformation induced by it (p. 637 of {cite}`Kakutani1943`).
+According to a result that he credits to von Neumann, two ergodic transformations have a common derivative if and only if both are
+derivatives of a third one, and in this case he calls them equivalent (Lemma 4, p. 638 of {cite}`Kakutani1943`). His isomorphisms preserve
+the measures, which he does not normalise; with normalised measures one obtains the relation of {prf:ref}`def-kakutani-equivalence`. The
+main theorem of the paper says that two ergodic transformations are equivalent if and only if the flows that are built over them under
+integrable functions are the same up to isomorphism (p. 640 of {cite}`Kakutani1943`); the results are stated without proofs. Weiss's article
+on the work of Rokhlin describes the tower over a set of positive measure for an ergodic transformation and calls it Kakutani's skyscraper
+(p. 620 of {cite}`Weiss1989Rokhlin`).
 
 Cornfeld and Sinai define the integral automorphism $T^f$ that belongs to an automorphism $T$ of a probability space and an integrable
 function $f$ with positive integer values, which is the tower with the normalised measure. They state that $T$ is recovered as the
@@ -486,6 +552,6 @@ the isomorphism for bijective maps is in `KakutaniTower/Invertible.lean` (all by
 subset of $Y\times\mathbb{N}$, and the tower map is defined on all of $Y\times\mathbb{N}$. The values of the measure of the tower and its
 invariance are stated for s-finite measures $\nu$. The tower over an induced map has the whole space $X$ as its base, with the restriction
 of $\mu$ to $A$, and the results on it are stated for finite measures $\mu$. The code treats neither the converse in
-{prf:ref}`thm-invariant-measures-of-kakutani-towers` nor the ergodicity of towers ({prf:ref}`thm-ergodicity-of-kakutani-towers`), and it
-does not define Kakutani equivalence. {prf:ref}`cor-kakutani-towers-with-large-heights`, {prf:ref}`thm-kakutani-towers-and-induced-maps`,
-and {prf:ref}`ex-kakutani-towers` have no links either.
+{prf:ref}`thm-invariant-measures-of-kakutani-towers` nor the ergodicity of towers ({prf:ref}`thm-ergodicity-of-kakutani-towers`), and
+Kakutani equivalence is defined neither there nor in Mathlib. So the statements of [](#sec-kakutani-equivalence),
+{prf:ref}`cor-kakutani-towers-with-large-heights`, and {prf:ref}`ex-kakutani-towers` have no links either.
