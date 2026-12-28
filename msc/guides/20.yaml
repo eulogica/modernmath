@@ -227,7 +227,17 @@
       [\(\ell^1\)-homology](20-group-theory/20-l1-homology-of-groups).
     - >-
       A [quasimorphism](20-group-theory/21-quasimorphisms) is a real function on a group that
-      is a homomorphism up to a bounded error. The pages build on each other in this order.
+      is a homomorphism up to a bounded error. The pages mentioned so far build on each other
+      in this order.
+    - >-
+      A seminorm on the real homology of a group measures the cost of representing a class by
+      cycles. If the group is finitely presented, this cost can be
+      [computed from above](20-group-theory/34-effective-homology-seminorms). Further pages
+      ask which homology groups and which seminorms can be
+      [prescribed](20-group-theory/35-prescribing-group-homology), and whether one finitely
+      presented group can
+      [contain many groups](20-group-theory/36-universal-embeddings-bounded-cohomology) in
+      such a way that the seminorms are preserved.
 20Kxx:
   title: Abelian groups
   topics: classification of countable abelian groups
