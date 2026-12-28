@@ -530,20 +530,22 @@ The concatenation is the order-preserving interleaving that lists $\Lambda$ in t
 :::{prf:proposition} Compact balls and interleavings
 :label: prop-lattice-interleaving-fsigma
 
-Let $E$ be a normalised Banach sequence lattice whose closed unit ball is closed in
-$\mathbb{F}^{\mathbb{N}}$ with the product topology, let $(E_k)$ be nonzero finite-dimensional
-normed spaces with ordered bases, and let $\widehat{a}$ be the biorthogonal system defined by an
+Let $E$ be a normalised Banach sequence lattice, let $(E_k)$ be nonzero finite-dimensional normed
+spaces with ordered bases, and let $\widehat{a}$ be the biorthogonal system defined by an
 enumeration of the block bases in $X=(\bigoplus_kE_k)_E$. Then $\widehat{a}$ has continuous
 coordinates, and it is an ideal Schauder basis if and only if the error ideal $\mathcal{E}$ of its
-remainders is proper. In this case its critical ideal $\mathcal{E}$ is $\boldsymbol{\Sigma}^0_2$.
+remainders is proper. If, moreover, $\mathcal{E}$ is proper and the closed unit ball of $E$ is
+closed in $\mathbb{F}^{\mathbb{N}}$ with the product topology, then the critical ideal
+$\mathcal{E}$ is $\boldsymbol{\Sigma}^0_2$.
 :::
 
 :::{prf:proof}
 By {prf:ref}`lem-outer-lattice-sum`(1), $|a_n^*(x)|\leq\|e_{k,r}^*\|\|x\|$ for $\sigma(n)=(k,r)$, where
 $e_{k,r}^*$ is bounded on $E_k$ ({prf:ref}`thm-finite-dimensional-norms`); so the coordinates are
 continuous, and {prf:ref}`lem-continuous-coordinates`(1) and (3) give the second assertion and
-identify the critical ideal with $\mathcal{E}$. Give the closed unit ball $B_X$ the topology induced
-by the product of the norm topologies of the $E_k$. By {prf:ref}`lem-outer-lattice-sum`(1), $B_X$
+identify the critical ideal with $\mathcal{E}$. Suppose now that the closed unit ball of $E$ is
+closed in $\mathbb{F}^{\mathbb{N}}$, and give the closed unit ball $B_X$ the topology induced by the
+product of the norm topologies of the $E_k$. By {prf:ref}`lem-outer-lattice-sum`(1), $B_X$
 lies in the product of the closed unit balls of the $E_k$, which is compact by
 {prf:ref}`thm-riesz-compact-ball` and {prf:ref}`thm-tychonoff`. It is closed there: this product is
 metrizable, and if $x^i\in B_X$ converge coordinatewise to $x$, then $(\|x^i_k\|)_k$ converges
