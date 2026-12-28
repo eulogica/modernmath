@@ -6350,3 +6350,392 @@ ex:generalised-bernoulli-actions:
       permutations of ℕ that move only finitely many numbers, and it acts by (g • x) n = x (g⁻¹ n). The
       proof there uses the Hewitt–Savage zero-one law. The other statements are not there.
     checked: 2026-12-28
+
+# Factors of actions, relatively independent products, and joinings (pages 74, 75, and 76, 28 December 2026).
+
+# Factors of measure-preserving actions, relatively independent products, and joinings (pages 74, 75, and 76,
+# 28 December 2026).
+
+# 74-factors-of-actions
+
+def:factor-map-of-actions:
+  - decl: TauCeti.IsFactorMapSMul
+    source: tauceti
+    match: definition
+    note: >-
+      IsFactorMapSMul M π μ ν says that π is measure-preserving from μ to ν and that, for every m in M, π(m •
+      x) = m • π(x) for almost every x; so the null set may depend on m, as on the page. It is stated for
+      arbitrary operations of a set M on the two spaces, without the law of an action and without
+      measurability; the page has actions of semigroups by measurable maps. IsFactorMapVAdd is the version for
+      additive notation.
+    checked: 2026-12-28
+
+prop:rules-for-factor-maps-of-actions:
+  - decl: [TauCeti.IsFactorMapSMul.id, TauCeti.IsFactorMapSMul.comp, TauCeti.IsFactorMapSMul.of_smul_eq,
+      TauCeti.isFactorMapSMul_withOne_iff, TauCeti.IsFactorMapSMul.of_measurableEquiv_symm,
+      TauCeti.IsFactorMapSMul.toPUnit, TauCeti.IsFactorMapSMul.prodMap, TauCeti.IsFactorMapSMul.fst,
+      TauCeti.IsFactorMapSMul.snd]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), the next two are (2), where WithOne S is the semigroup S with an identity element
+      adjoined, and the others are (3), (4), (5), and (6) in this order, with fst and snd for the two
+      projections in (6). The fourth has the converse as well. A space with one point is PUnit there. That the
+      images ν and ν′ of s-finite measures are s-finite, in (5), is Mathlib's
+      MeasureTheory.MeasurePreserving.sfinite, which is linked at
+      Proposition~\ref{prop:rules-for-measure-preserving-maps}.
+    checked: 2026-12-28
+
+thm:factor-maps-and-generators:
+  - decl: [TauCeti.IsFactorMapSMul.of_submonoidClosure_eq_top,
+      TauCeti.IsFactorMapSMul.of_subgroupClosure_eq_top]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2). That E generates S is written as Submonoid.closure s = ⊤ and as
+      Subgroup.closure s = ⊤. The elements of E, and in (2) their inverses, act on X by
+      quasi-measure-preserving maps, that is, by maps that are measurable up to a null set and nonsingular.
+      Nothing is assumed there of the measurability of the other elements or of the action on Y.
+    checked: 2026-12-28
+
+cor:factor-maps-of-maps-and-actions:
+  - decl: [TauCeti.isFactorMapVAdd_nat_iff, TauCeti.isFactorMapVAdd_int_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2). The declarations start from additive actions of ℕ and of ℤ on
+      the two spaces, and T and R are the maps x ↦ 1 +ᵥ x. Every map gives an action of ℕ, and every bijective
+      map gives an action of ℤ, by its powers. The map T, and in (2) also T⁻¹, is quasi-measure-preserving
+      there, and nothing is assumed of the measurability of R.
+    checked: 2026-12-28
+
+thm:almost-invariant-sets-of-a-factor:
+  - decl: TauCeti.IsFactorMapSMul.measurableSet_aeSMulInvariants_preimage_iff
+    source: tauceti
+    match: same
+    note: >-
+      aeSMulInvariants M μ is the σ-algebra of the measurable sets s with (m • ·)⁻¹(s) = s almost everywhere
+      for every m, as in Definition~\ref{def:almost-invariant-sigma-algebra}. Only the action on Y is assumed
+      to be by measurable maps.
+    checked: 2026-12-28
+
+lem:conull-sets-mapped-into-themselves-by-a-monoid:
+  - decl: MeasureTheory.exists_measurableSet_mapsTo_smul_of_ae
+    source: tauceti
+    match: same
+    note: >-
+      The statement about the points of X is a predicate p that holds almost everywhere; it need not define a
+      measurable set. MeasurableConstSMul M X and QuasiMeasurePreserving (m • ·) μ μ for every m together say
+      that the action is nonsingular for μ.
+    checked: 2026-12-28
+
+thm:factor-maps-of-actions-on-invariant-sets:
+  - decl: TauCeti.isFactorMapSMul_iff_exists_measurableSet
+    source: tauceti
+    match: same
+    note: >-
+      The operation of M on Y need not satisfy the law of an action there, and it need not be by measurable
+      maps.
+    checked: 2026-12-28
+
+def:isomorphism-of-actions:
+  - decl: [TauCeti.IsIsomorphismModNullSMul, TauCeti.IsIsomorphicModNullSMul]
+    source: tauceti
+    match: definition
+    note: >-
+      IsIsomorphismModNullSMul M f g μ ν says that f and g are factor maps in the two directions and that g ∘
+      f and f ∘ g are the identity maps almost everywhere, and IsIsomorphicModNullSMul M μ ν says that there
+      are such maps. Both are stated for arbitrary operations of a set M, as IsFactorMapSMul is.
+    checked: 2026-12-28
+
+prop:isomorphism-of-actions-is-an-equivalence-relation:
+  - decl: [TauCeti.IsIsomorphicModNullSMul.refl, TauCeti.IsIsomorphicModNullSMul.symm,
+      TauCeti.IsIsomorphicModNullSMul.trans, TauCeti.IsIsomorphicModNullSMul.ergodicSMul_iff]
+    source: tauceti
+    match: same
+    note: >-
+      ErgodicSMul is Mathlib's notion of an ergodic action: the measure is invariant, and every measurable set
+      that is almost invariant is null or conull. The declarations are stated for arbitrary operations of a
+      set M; for the last one these are by measurable maps.
+    checked: 2026-12-28
+
+thm:isomorphisms-of-actions-on-invariant-sets:
+  - decl: TauCeti.isIsomorphismModNullSMul_iff_exists_measurableSet
+    source: tauceti
+    match: same
+    note: >-
+      The second side has MapsTo f X₀ Y₀, MapsTo g Y₀ X₀, and InvOn g f X₀ Y₀, which say that f and g restrict
+      to mutually inverse bijections between X₀ and Y₀. The declaration assumes that the operation of M on Y is
+      nonsingular for ν too, which the page does not: this follows from the condition on X, from (a) and from
+      (b) (Proposition~\ref{prop:images-of-invariant-measures}). The implication from (b) to (a) alone is
+      TauCeti.IsIsomorphismModNullSMul.of_invOn, without a condition on M or on the measurability of its
+      operations.
+    checked: 2026-12-28
+
+cor:isomorphic-maps-and-actions:
+  - decl: [TauCeti.isIsomorphicModNullVAdd_nat_iff, TauCeti.isIsomorphicModNullVAdd_int_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2). The maps T and R are x ↦ 1 +ᵥ x for additive actions of ℕ and of
+      ℤ on the two spaces. An isomorphism of single maps, IsomorphismModNull, consists of two
+      measure-preserving maps between the whole spaces that restrict to mutually inverse bijections between
+      two conull sets; T and R map these sets into themselves, and the first map takes T to R there. For
+      nonempty spaces this is the notion of Definition~\ref{def:isomorphism-modulo-null-sets}, by
+      Theorem~\ref{thm:isomorphism-by-almost-inverse-maps}. The declarations assume that R, and in the second
+      one also R⁻¹, is nonsingular for ν, which the page does not: by
+      Proposition~\ref{prop:images-of-invariant-measures} this follows from the condition on T if the maps or
+      the actions are isomorphic.
+    checked: 2026-12-28
+
+def:fibre-measures:
+  - decl: ProbabilityTheory.condDistrib
+    match: definition
+    note: >-
+      The fibre measures are the conditional distribution condDistrib id π μ of the identity map of X given π,
+      for a finite measure μ on a nonempty standard Borel space X. It is a probability kernel from Z to X, one
+      choice of the fibre measures, which are determined up to a null set. It is defined for every measurable
+      space Z and every map π.
+    checked: 2026-12-28
+  - decl: TauCeti.factorDisintegration
+    source: tauceti
+    match: definition
+    note: >-
+      factorDisintegration π μ is a name for condDistrib id π μ. The equation of the page is
+      TauCeti.compProd_factorDisintegration, for the image of μ under x ↦ (π(x), x).
+    checked: 2026-12-28
+
+ex:fibre-measures:
+  - decl: ProbabilityTheory.condDistrib_self
+    match: partial
+    note: >-
+      The conditional distribution of a map Y given Y itself is the kernel z ↦ δ_z almost everywhere. If Y is
+      the identity map of X, this is (2).
+    checked: 2026-12-28
+  - decl: TauCeti.factorDisintegration_const_apply
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for a constant map to a space Z in which the points are measurable. The items (3) and (4)
+      are not among the declarations.
+    checked: 2026-12-28
+
+prop:images-of-fibre-measures:
+  - decl: TauCeti.factorDisintegration_map_ae_eq
+    source: tauceti
+    match: general
+    note: >-
+      The same statement for every measurable space Z; the page takes Z as in its definition of the fibre
+      measures. The proof joins two rules of Mathlib for conditional distributions,
+      ProbabilityTheory.condDistrib_map and ProbabilityTheory.condDistrib_comp.
+    checked: 2026-12-28
+
+thm:equivariance-of-fibre-measures:
+  - decl: TauCeti.IsFactorMapSMul.ae_map_smul_factorDisintegration
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+# 75-relatively-independent-products
+
+def:relatively-independent-product:
+  - decl: [TauCeti.relativeIndependentJoining, TauCeti.relativeSelfJoining]
+    source: tauceti
+    match: definition
+    note: >-
+      relativeIndependentJoining π q μ ν is the composition of the kernel z ↦ μ_z ⊗ ν_z, for the kernels
+      factorDisintegration π μ and factorDisintegration q ν, with the image of μ under π. It is defined for
+      every measurable space Z and for all maps π and q. relativeSelfJoining π μ is the case of the square.
+    checked: 2026-12-28
+
+prop:relatively-independent-product-from-disintegrations:
+  - decl: TauCeti.relativeIndependentJoining_eq_comp_of_disintegration
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+ex:relatively-independent-products:
+  - decl: [TauCeti.relativeIndependentJoining_const, TauCeti.relativeSelfJoining_id]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1), for constant maps to a space Z in which the points are measurable. The second is the
+      first claim of (2). The other items are not among the declarations.
+    checked: 2026-12-28
+
+thm:relatively-independent-product:
+  - decl: [TauCeti.isCoupling_relativeIndependentJoining, TauCeti.ae_relativeIndependentJoining,
+      TauCeti.map_prodMap_relativeIndependentJoining,
+      TauCeti.measurePreserving_comp_fst_relativeIndependentJoining,
+      TauCeti.factorDisintegration_comp_fst_relativeIndependentJoining_ae_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1), (2), and (3), where diagonalCoupling ρ is the image of ρ under z ↦ (z, z), and
+      the last two are the two claims of (4), for which only π is assumed to be measure-preserving. The first
+      and the fourth hold for every measurable space Z. In the others the condition on Z is MeasurableEq Z,
+      that is, that the diagonal of Z × Z is measurable; by Theorem~\ref{thm:measurable-diagonal} this says
+      that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+thm:integrals-for-the-relatively-independent-product:
+  - decl: [TauCeti.integral_mul_relativeIndependentJoining,
+      TauCeti.integral_mul_relativeIndependentJoining_eq_integral]
+    source: tauceti
+    match: general
+    note: >-
+      The first and the second equation, for functions with values in a type L with RCLike L, that is, in ℝ or
+      ℂ. Z is an arbitrary measurable space there, and only π is assumed to be measure-preserving.
+    checked: 2026-12-28
+
+thm:relatively-independent-product-and-conditional-independence:
+  - decl: ProbabilityTheory.condIndepFun_iff_map_prod_eq_prod_condDistrib_prod_condDistrib
+    match: related
+    note: >-
+      The general criterion on a standard Borel space: two random variables are conditionally independent
+      given a third one if and only if the distribution of the three is the integral of δ_z ⊗ κ(z) ⊗ κ′(z),
+      where κ and κ′ are the conditional distributions of the two variables given the third one. For the
+      coordinates of X × Y, the map (x, y) ↦ π(x), and a measure ω as in the theorem, κ(z) and κ′(z) are the
+      fibre measures μ_z and ν_z for almost every z. The theorem itself is not among the declarations.
+    checked: 2026-12-28
+
+thm:images-of-relatively-independent-products:
+  - decl: TauCeti.relativeIndependentJoining_map_map
+    source: tauceti
+    match: general
+    note: >-
+      The same statement for every measurable space Z.
+    checked: 2026-12-28
+
+thm:associativity-of-relatively-independent-products:
+  - decl: TauCeti.relativeIndependentJoining_assoc
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page. The
+      declaration does not assume that the image of ξ under r is ϱ.
+    checked: 2026-12-28
+
+thm:invariance-of-the-relatively-independent-product:
+  - decl: TauCeti.IsFactorMapSMul.smulInvariantMeasure_relativeIndependentJoining
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+ex:relative-square-over-the-shift:
+  - decl: [TauCeti.MeasureEntropyExamples.measurePreserving_shift_fairBernoulli,
+      TauCeti.MeasureEntropyExamples.not_measurePreserving_prodMap_shift_relativeSelfJoining,
+      TauCeti.MeasureEntropyExamples.relativeSelfJoining_shift_setOf_ne]
+    source: tauceti
+    match: same
+    note: >-
+      The space is ℕ → Bool with the measure fairBernoulli, the product of the uniform measures on Bool. In
+      order: the shift preserves the measure; shift × shift does not preserve the relatively independent
+      square over the shift; and the set of the pairs with x₀ ≠ y₀ has the measure 1/2.
+    checked: 2026-12-28
+
+# 76-joinings
+
+def:joining:
+  - decl: TauCeti.IsJoiningSMul
+    source: tauceti
+    match: definition
+    note: >-
+      IsJoiningSMul M μ ν ξ says that ξ has the marginals μ and ν (IsCoupling) and that it is invariant under
+      m • (x, y) = (m • x, m • y). It is stated for arbitrary operations of a set M on the two spaces. Ergodic
+      joinings and self-joinings have no names of their own.
+    checked: 2026-12-28
+
+prop:rules-for-joinings:
+  - decl: [TauCeti.IsJoiningSMul.isFactorMapSMul_fst, TauCeti.IsJoiningSMul.isFactorMapSMul_snd,
+      TauCeti.IsJoiningSMul.swap, TauCeti.IsJoiningSMul.map_prodMap, TauCeti.convex_setOf_isJoiningSMul,
+      TauCeti.IsJoiningSMul.prod]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the others are (2), (3), (4), and (5). The convexity in (4) is over ℝ≥0∞, and
+      two numbers there with the sum 1 are real numbers.
+    checked: 2026-12-28
+
+cor:graph-joinings:
+  - decl: TauCeti.IsJoiningSMul.graphPlan
+    source: tauceti
+    match: same
+    note: >-
+      graphPlan π μ is the image of μ under x ↦ (x, π(x)).
+    checked: 2026-12-28
+
+lem:measures-on-graphs:
+  - decl: [TauCeti.eq_graphPlan_iff, TauCeti.graphPlan_eq_graphPlan_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) and the second is (2), where graphPlan φ μ is the image of μ under x ↦ (x, φ(x)). The
+      condition on Y is MeasurableEq Y, that is, that the diagonal of Y × Y is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Y is countably separated. The maps need be
+      measurable only up to a null set there.
+    checked: 2026-12-28
+
+thm:joinings-on-graphs:
+  - decl: [TauCeti.eq_graphPlan_iff, TauCeti.graphPlan_eq_graphPlan_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the two claims of Lemma~\ref{lem:measures-on-graphs}: for every measure ω on X × Y with the
+      marginal μ on X, and for a space Y whose diagonal is measurable, y = φ(x) holds almost everywhere if and
+      only if ω is the image of μ under x ↦ (x, φ(x)), and this image determines φ up to a null set. That a
+      map φ as in (b) is a factor map, the condition (c), and the claim on isomorphisms are not among the
+      declarations.
+    checked: 2026-12-28
+
+cor:relatively-independent-joinings:
+  - decl: TauCeti.IsFactorMapSMul.isJoiningSMul_relativeIndependentJoining
+    source: tauceti
+    match: same
+    note: >-
+      The condition on Z is MeasurableEq Z, that is, that the diagonal of Z × Z is measurable; by
+      Theorem~\ref{thm:measurable-diagonal} this says that Z is countably separated, as on the page.
+    checked: 2026-12-28
+
+lem:borel-sets-of-a-product-of-two-spaces:
+  - decl: Prod.borelSpace
+    match: same
+    note: >-
+      BorelSpace α says that the σ-algebra of the topological space α is the one of its Borel sets, and
+      SecondCountableTopologyEither α β that one of the two spaces has a countable base. The σ-algebra of α × β
+      is the product σ-algebra. The same declaration is linked at Proposition~\ref{prop:borel-sets-of-products},
+      for the case of two factors.
+    checked: 2026-12-28
+
+thm:joinings-of-continuous-actions:
+  - decl: [TauCeti.isClosed_setOf_isJoiningSMul, TauCeti.isCompact_setOf_isJoiningSMul]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the claim that the set is closed. It is stated for pseudometrizable spaces, one of which
+      has a countable base. The second is the claim on compact spaces, which are Hausdorff there. The sets
+      consist of the elements of ProbabilityMeasure (X × Y), with the weak topology. The measures μ and ν are
+      arbitrary, and the operation of M need not satisfy the law of an action.
+    checked: 2026-12-28
+
+thm:space-of-joinings:
+  - decl: [TauCeti.nonempty_setOf_isJoiningSMul, TauCeti.isCompact_setOfPred_isCoupling_of_polishSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the claim that the set is not empty, for arbitrary measurable spaces. The second is the
+      compactness if S acts trivially: for Polish spaces the set of all measures with the marginals μ and ν is
+      compact in the weak topology, which on this set is the topology of the page by
+      Lemma~\ref{lem:convergence-of-couplings}. The compactness for other actions by measurable maps and the
+      metrizability are not among the declarations.
+    checked: 2026-12-28

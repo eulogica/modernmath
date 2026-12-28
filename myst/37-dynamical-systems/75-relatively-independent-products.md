@@ -20,7 +20,8 @@ over the factor ({prf:ref}`thm-relatively-independent-product-and-conditional-in
 
 It also contains the definition ({prf:ref}`def-relatively-independent-product`); the computation by any disintegrations of the two measures
 ({prf:ref}`prop-relatively-independent-product-from-disintegrations`); the relatively independent products over a point, over the whole
-space, and of spaces that are products themselves ({prf:ref}`ex-relatively-independent-products`); the images under maps over the base
+space, and of spaces that are products themselves ({prf:ref}`ex-relatively-independent-products`); the integrals of products of square
+integrable functions ({prf:ref}`cor-products-of-square-integrable-functions`); the images under maps over the base
 ({prf:ref}`thm-images-of-relatively-independent-products`); an example of a monoid for which the invariance fails
 ({prf:ref}`ex-relative-square-over-the-shift`); and the measure of the diagonal in the relatively independent product of a probability space
 with itself, which shows whether the factor map is injective up to a null set ({prf:ref}`prop-relative-square-and-diagonal`).
@@ -188,10 +189,37 @@ For the second equation let $W=X$, $\kappa(z)=\mu_z$, and $F(x)=f(x)g_q(\pi(x))$
 $\int F\,d\mu_z=g_q(z)f_\pi(z)$. Since $\mu=\int\mu_z\,d\varrho(z)$, the equation follows.
 :::
 
+The functions need not be bounded.
+
+:::{prf:corollary} Products of square integrable functions
+:label: cor-products-of-square-integrable-functions
+
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`, and let
+$f\colon X\to\mathbb{K}$ and $g\colon Y\to\mathbb{K}$ be measurable functions with $\int|f|^2\,d\mu<\infty$ and $\int|g|^2\,d\nu<\infty$,
+where $\mathbb{K}$ is $\mathbb{R}$ or $\mathbb{C}$. The function $(x,y)\mapsto f(x)g(y)$ is integrable for $\mu\otimes_Z\nu$, and for
+$\varrho$-almost every $z\in Z$ the functions $f$ and $g$ are integrable for $\mu_z$ and $\nu_z$. With $f_\pi(z)=\int f\,d\mu_z$ and
+$g_q(z)=\int g\,d\nu_z$ for these $z$, the equations of {prf:ref}`thm-integrals-for-the-relatively-independent-product` hold.
+:::
+
+:::{prf:proof}
+Let first $f$ and $g$ have values in $[0,\infty)$. For $n\in\mathbb{N}$ the theorem holds for the bounded functions $\min(f,n)$ and
+$\min(g,n)$. By monotone convergence ({prf:ref}`thm-integral-monotone-convergence`) the equations hold for $f$ and $g$, as equations between
+elements of $[0,\infty]$. Since $2f(x)g(y)\leq f(x)^2+g(y)^2$, and since the marginals of $\mu\otimes_Z\nu$ are $\mu$ and $\nu$
+({prf:ref}`thm-relatively-independent-product`(1)), the three integrals, which are equal, are at most
+$\frac12\big(\int f^2\,d\mu+\int g^2\,d\nu\big)$, and so they are finite.
+
+In the general case the first part, for $|f|$ and $|g|$, shows that $(x,y)\mapsto f(x)g(y)$ is integrable for $\mu\otimes_Z\nu$, and that
+the integrands of the two other integrals are integrable once they are defined almost everywhere. Since $\mu$ is finite and
+$|f|\leq1+|f|^2$, we have $\int\int|f|\,d\mu_z\,d\varrho(z)=\int|f|\,d\mu<\infty$, and so $f$ is integrable for $\mu_z$ for almost every
+$z$. The same holds for $g$. The functions $f$ and $g$ are linear combinations of functions with values in $[0,\infty)$ that are at most
+$|f|$ and $|g|$. So the equations follow from the first part and the linearity of the integrals.
+:::
+
 By symmetry the integral is also equal to $\int f_\pi(q(y))\,g(y)\,d\nu(y)$. For a probability measure $\mu$ the function $f_\pi\circ\pi$ is
-the conditional expectation of $f$ given $\pi$, and in the same way for $g$. So the theorem says that the integral of $f(x)g(y)$ is the
-integral of the product of the two conditional expectations, regarded as functions on the factor. For the indicator functions of measurable
-sets $A\subseteq X$ and $B\subseteq Y$ it says that
+the conditional expectation of $f$ given $\pi$, and in the same way for $g$. So
+{prf:ref}`thm-integrals-for-the-relatively-independent-product` says that the integral of $f(x)g(y)$ is the integral of the product of the
+two conditional expectations, regarded as functions on the factor. For the indicator functions of measurable sets $A\subseteq X$ and
+$B\subseteq Y$ it says that
 
 $$
 (\mu\otimes_Z\nu)(A\times B)=\int\mu_z(A)\,\nu_z(B)\,d\varrho(z) ,
@@ -210,20 +238,19 @@ independent given the map $(x,y)\mapsto\pi(x)$ if and only if $\omega=\mu\otimes
 :::
 
 :::{prf:proof}
-Let $\zeta(x,y)=\pi(x)$. This map takes $\omega$ to $\varrho$, and the sets in $\sigma(\zeta)$ are the sets $\{\zeta\in C\}$ with measurable
-$C\subseteq Z$. For measurable $A\subseteq X$ we have $\omega(\{x\in A,\,\zeta\in C\})=\mu(A\cap\pi^{-1}(C))=\int_C\mu_z(A)\,d\varrho(z)$.
-This is the integral over $\{\zeta\in C\}$ of the function $\mu_\zeta(A)$ whose value at $(x,y)$ is $\mu_{\zeta(x,y)}(A)$, and so
-$\mu_\zeta(A)$ is the conditional probability of $\{x\in A\}$ given $\zeta$. Since $\zeta=q(y)$ almost everywhere, the conditional
-probability of $\{y\in B\}$ given $\zeta$ is $\nu_\zeta(B)$, for measurable $B\subseteq Y$. So the coordinates are conditionally independent
-given $\zeta$ if and only if
+Let $\zeta(x,y)=\pi(x)$. This map takes $\omega$ to $\varrho$. For measurable sets $A\subseteq X$ and $C\subseteq Z$ we have
+$\omega(\{x\in A,\,\zeta\in C\})=\mu(A\cap\pi^{-1}(C))=\int_C\mu_z(A)\,d\varrho(z)$. So the kernel $z\mapsto\mu_z$ is a regular conditional
+distribution of the first coordinate given $\zeta$ ({prf:ref}`thm-existence-of-conditional-distributions`(1)). Since $\zeta=q(y)$ almost
+everywhere, $z\mapsto\nu_z$ is one of the second coordinate given $\zeta$. By {prf:ref}`thm-conditional-independence-and-distributions` the
+coordinates are conditionally independent given $\zeta$ if and only if $z\mapsto\mu_z\otimes\nu_z$ is a regular conditional distribution of
+the pair $(x,y)$ given $\zeta$, that is, if and only if
 
 $$
-\omega\big(\{(x,y)\in A\times B:\pi(x)\in C\}\big)=\int_C\mu_z(A)\,\nu_z(B)\,d\varrho(z)
+\omega\big(\{(x,y)\in D:\pi(x)\in C\}\big)=\int_C(\mu_z\otimes\nu_z)(D)\,d\varrho(z)
 $$
 
-for all measurable sets $A$, $B$, and $C$. If this holds, then the case $C=Z$ says that $\omega$ and $\mu\otimes_Z\nu$ agree on the sets
-$A\times B$, and so they are equal by {prf:ref}`thm-uniqueness-of-measures`. Conversely the equation holds for $\omega=\mu\otimes_Z\nu$ by
-{prf:ref}`thm-relatively-independent-product`(4).
+for all measurable sets $D\subseteq X\times Y$ and $C\subseteq Z$. If this holds, then the case $C=Z$ says that $\omega=\mu\otimes_Z\nu$.
+Conversely the equation holds for $\omega=\mu\otimes_Z\nu$ by {prf:ref}`thm-relatively-independent-product`(4).
 :::
 
 (sec-rip-functoriality)=
@@ -366,6 +393,10 @@ uniform distribution on a set with $n$ elements. A measure on $X$ without atoms 
 $\frac1n$ in the second one.
 :::
 
+For monoids (3) fails. For the one-sided Bernoulli shift $T$ with the weights $\frac13$ and $\frac23$, considered as a factor map from $T$
+to $T$, the fibre measures are $\frac13\delta_{0z}+\frac23\delta_{1z}$, as is shown after {prf:ref}`thm-fibres-of-ergodic-extensions`. The
+inner integral is $\frac19+\frac49$ for almost every $z$, and so the diagonal has the measure $\frac59$.
+
 Let $Z$ be a standard Borel space, and let a semigroup act by measurable maps on $X$ and $Z$ such that the action on $X$ is nonsingular and
 $\pi$ is a factor map. Then the condition in (2) says that $\pi$ is an isomorphism modulo null sets
 ({prf:ref}`thm-factor-maps-of-actions-that-are-isomorphisms`).
@@ -383,8 +414,8 @@ maps. They call it the fibre product, and with its help they define relatively w
 commutative group (pp. 276–277 of {cite}`FurstenbergKatznelson1978`). For conditional product measures, in which a measure on a product of
 copies of the factor takes the place of the measure on the factor, they refer to Furstenberg's paper of 1977 on the ergodic behaviour of
 diagonal measures {cite:p}`Furstenberg1977`, which we have not seen (p. 279 of {cite}`FurstenbergKatznelson1978`). The article of
-Furstenberg, Katznelson, and Ornstein on the theorem of Szemerédi has the relatively independent square of a map that preserves a
-probability measure (p. 542 of {cite}`FurstenbergKatznelsonOrnstein1982`).
+Furstenberg, Katznelson, and Ornstein on the theorem of Szemerédi has the relatively independent square of an invertible map that preserves
+a probability measure (p. 542 of {cite}`FurstenbergKatznelsonOrnstein1982`).
 
 Furstenberg's book of 1981 has a section on relative products, for probability measures on compact metric spaces (Chapter 5, Section 5, pp.
 110–115 of {cite}`Furstenberg1981`). It contains the formula for the integral of a product of two square integrable functions, which
@@ -394,9 +425,9 @@ commutative group (Proposition 5.14). It also explains that the events of the tw
 the theory of joinings the measure is called the relatively independent joining over the common factor (Section 3.1 of
 {cite}`delaRue2006Introduction`) (pp. 41–42 of {cite}`HostKra2018`). The examples over a point and over the whole space are in these two
 works (Section 3.2 of {cite}`delaRue2006Introduction`) (p. 42 of {cite}`HostKra2018`). Glasner, Host, and Rudolph consider two ergodic
-joinings of ergodic maps of $X$ and $Y$, form their relatively independent product over $Y$, and take its image in $X\times X$. They prove
-that the diagonal has positive measure for this image if and only if the two joinings are equal and their fibre measures over $Y$ are
-uniform distributions on $r$ points, and that this measure is then $\frac1r$ (Lemma 1, p. 134 of {cite}`GlasnerHostRudolph1992`).
+joinings of invertible ergodic maps of $X$ and $Y$, form their relatively independent product over $Y$, and take its image in $X\times X$.
+They prove that the diagonal has positive measure for this image if and only if the two joinings are equal and their fibre measures over $Y$
+are uniform distributions on $r$ points, and that this measure is then $\frac1r$ (Lemma 1, p. 134 of {cite}`GlasnerHostRudolph1992`).
 {prf:ref}`prop-relative-square-and-diagonal`(3) is the corresponding statement for extensions.
 
 % formalisation-note
@@ -410,4 +441,5 @@ choice of the measures on the fibres are in `RelativeProduct/Integral.lean`, the
 declarations the relatively independent product is called the relatively independent joining, also for finite measures and without an
 action. The file `RelativeProduct.lean` also has the measure on the fibre product as a space of its own. The link of the theorem on
 conditional independence points to a general criterion of Mathlib, in `Mathlib/Probability/Independence/Conditional.lean` (by Rémy Degenne),
-and the theorem itself is not formalised there. The proposition on the diagonal has no link here.
+and the theorem itself is not formalised there. The corollary on square integrable functions and the proposition on the diagonal have no
+links here.

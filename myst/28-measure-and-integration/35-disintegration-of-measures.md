@@ -312,7 +312,7 @@ $\nu=h_{*}\mu$.
 
    for all measurable sets $A\subseteq X$ and $C\subseteq Z$. In particular $\mu=\kappa\bullet\nu$. Two such kernels are equal at
    $\nu$-almost every $z\in Z$.
-1. Let $Z$ be a standard Borel space or, more generally, a countably separated measurable space. A
+1. Let $Z$ be a standard Borel space or, more generally, a countably separated measurable space ({prf:ref}`def-countably-generated`). A
    probability kernel $\kappa$ from $Z$ to $X$ satisfies the condition in (1) if and only if $\mu=\kappa\bullet\nu$ and
    $\kappa(z)(h^{-1}(z))=1$ for $\nu$-almost every $z\in Z$.
 :::
@@ -322,14 +322,22 @@ $\nu=h_{*}\mu$.
 $\rho(C\times A)=\mu(A\cap h^{-1}(C))$, and $\rho_Z=\nu$. So the kernels with the required property are the disintegrations of $\rho$ over
 $Z$ ({prf:ref}`thm-uniqueness-of-measures`), and the claim is {prf:ref}`thm-existence-of-disintegrations`(1).
 
-(2) The set $h^{-1}(z)$ is measurable because $\{z\}$ is measurable. Let $C_1,C_2,\dots$ be a sequence of measurable sets in $Z$ that
-separates the points of $Z$ and contains the complement of each of its members. Then $\{z\}$ is the intersection of the sets $C_n$ with
-$z\in C_n$, for every $z\in Z$. If $\kappa$ satisfies the condition in (1), then
-$\int_{C_n}\kappa(z)(h^{-1}(C_n))\,d\nu(z)=\mu(h^{-1}(C_n))=\nu(C_n)$, and so $\kappa(z)(h^{-1}(C_n))=1$ for $\nu$-almost every
-$z\in C_n$. Therefore, for $\nu$-almost every $z$, this equation holds for every $n$ with $z\in C_n$, and then $\kappa(z)(h^{-1}(z))=1$.
+(2) Let $C_1,C_2,\dots$ be a sequence of measurable sets in $Z$ that separates the points of $Z$ and contains the complement of each of its
+members; for standard Borel spaces there is one by {prf:ref}`prop-countably-generated`. Then $\{z\}$ is the intersection of the sets
+$C_n$ with $z\in C_n$, for every $z\in Z$. So the sets $\{z\}$ and $h^{-1}(z)$ are measurable. If $\kappa$ satisfies the condition
+in (1), then $\int_{C_n}\kappa(z)(h^{-1}(C_n))\,d\nu(z)=\mu(h^{-1}(C_n))=\nu(C_n)$, and so $\kappa(z)(h^{-1}(C_n))=1$ for $\nu$-almost
+every $z\in C_n$. Therefore, for $\nu$-almost every $z$, this equation holds for every $n$ with $z\in C_n$, and then
+$\kappa(z)(h^{-1}(z))=1$.
 Conversely, let $\kappa(z)(h^{-1}(z))=1$ for almost every $z$, and let $\mu=\kappa\bullet\nu$. Then
 $\kappa(z)(A\cap h^{-1}(C))=1_C(z)\kappa(z)(A)$ for almost every $z$, and the integral of the left-hand side is $\mu(A\cap h^{-1}(C))$.
 :::
+
+The condition on $Z$ in (2) cannot be omitted, not even if the points of $Z$ are measurable. Let $X=[0,1]$ with the Borel sets and Lebesgue
+measure $\mu$, let $Z=[0,1]$ with the $\sigma$-algebra of the countable sets and their complements, and let $h$ be the identity map. Every
+measurable set $C\subseteq Z$ is a null set, or its complement is one. So the constant kernel $\kappa(z)=\mu$ satisfies the condition in
+(1), but $\kappa(z)(h^{-1}(z))=0$ for every $z\in Z$. If a group acts on $X$ and $Z$ by measurable maps and preserves $\mu$, and if $h$ is a
+factor map, then each element of the group permutes the measures $\kappa(z)$ up to a null set
+({prf:ref}`thm-equivariance-of-fibre-measures`).
 
 :::{prf:corollary} Disintegration of s-finite measures
 :label: cor-disintegration-of-s-finite-measures
@@ -367,11 +375,11 @@ proves that a disintegration exists for the quotient map from a compact metrisab
 p. 46 of {cite}`Dieudonne1948LebesgueNikodym`). Kallenberg remarks that the formula for integrals which corresponds to the disintegration is rarely
 stated, although it is often used (p. 854 of {cite}`Kallenberg2021`).
 
-The text follows Kallenberg (Chapters 3 and 9 of {cite}`Kallenberg2021`) and Mathlib. The examples are from Billingsley's book
-(Section 33 of {cite}`Billingsley1995`) and from the paper of Dieudonné, and the disintegration along a map is an exercise in the book of
-Kechris (Exercise 17.35 of {cite}`Kechris1995`). For kernels whose parameter lies in an arbitrary measurable space, the theorem of Radon and
-Nikodym and the existence of disintegrations are proved in Mathlib with martingales; the proof given here uses the same idea for the
-densities.
+The text follows Kallenberg (Chapters 3 and 9 of {cite}`Kallenberg2021`) and Mathlib. The examples are from Billingsley's book (Section 33
+of {cite}`Billingsley1995`) and from the paper of Dieudonné, and the disintegration along a map is, for standard Borel spaces, an exercise
+in the book of Kechris (Exercise 17.35 of {cite}`Kechris1995`). For kernels whose parameter lies in an arbitrary measurable space, the
+theorem of Radon and Nikodym and the existence of disintegrations are proved in Mathlib with martingales; the proof given here uses the same
+idea for the densities.
 
 % formalisation-note
 
