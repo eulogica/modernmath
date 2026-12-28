@@ -39,8 +39,9 @@ keep it.
   periodic points, and the periodic points of toral automorphisms.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets of diffeomorphisms, hyperbolic periodic orbits, Anosov diffeomorphisms
-  and toral automorphisms, the continuity of the hyperbolic splitting, and adapted
-  metrics.
+  and toral automorphisms, the continuity of the hyperbolic splitting, adapted metrics,
+  hyperbolic sets of flows, hyperbolic closed orbits, time changes, Anosov flows, and
+  suspensions.
 * [37Exx Low-dimensional dynamical systems](https://modernmath.com/msc/37Exx/):
   rotations of the circle and the three gap theorem, translation numbers and rotation
   numbers, homeomorphisms of the circle, twist maps of the annulus and their invariant

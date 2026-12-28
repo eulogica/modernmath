@@ -258203,7 +258203,8 @@
   "kind": "theorem",
   "line": 275,
   "labels": [
-   "cor:hyperbolic-sets-and-the-metric"
+   "cor:hyperbolic-sets-and-the-metric",
+   "cor:hyperbolic-sets-of-flows-and-the-metric"
   ],
   "sha256": null,
   "group": 2,
@@ -269607,6 +269608,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.coe_toDiffeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Diffeomorph.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:derivatives-of-the-time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.coe_toDiffeomorph_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Diffeomorph.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:derivatives-of-the-time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.contMDiff_generator",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Generator.lean",
@@ -269621,6 +269648,46 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.contMDiff_reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:generators-of-rescaled-and-transported-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.contMDiff_timeChange",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:generators-of-rescaled-and-transported-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.contMDiff_uncurry_of_semiconj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Diffeomorph.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:generators-of-rescaled-and-transported-flows",
+   "thm:conjugacy-of-hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.continuous_flowAverage",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
@@ -269628,6 +269695,19 @@
   "line": 127,
   "labels": [
    "thm:unit-time-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.continuous_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:generator-along-the-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -270096,6 +270176,7 @@
   "kind": "def",
   "line": 37,
   "labels": [
+   "def:continuously-differentiable-flow",
    "def:generator-of-a-flow",
    "prop:smooth-global-flows"
   ],
@@ -270110,6 +270191,7 @@
   "kind": "theorem",
   "line": 102,
   "labels": [
+   "prop:generators-of-rescaled-and-transported-flows",
    "prop:semiconjugacy-of-lipschitz-flows"
   ],
   "sha256": null,
@@ -270123,6 +270205,7 @@
   "kind": "theorem",
   "line": 74,
   "labels": [
+   "prop:generators-of-rescaled-and-transported-flows",
    "prop:semiconjugacy-of-lipschitz-flows"
   ],
   "sha256": null,
@@ -270557,7 +270640,35 @@
   "kind": "theorem",
   "line": 164,
   "labels": [
+   "prop:generators-of-rescaled-and-transported-flows",
    "prop:semiconjugacy-of-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.mfderiv_orbit_apply_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:generator-along-the-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.mfderiv_time_generator",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Generator.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "lem:derivative-at-a-periodic-point-of-a-flow",
+   "prop:generator-along-the-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -270892,6 +271003,19 @@
   "line": 61,
   "labels": [
    "thm:time-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.toDiffeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Diffeomorph.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "prop:derivatives-of-the-time-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -273780,7 +273904,8 @@
   "line": 73,
   "labels": [
    "lem:bounded-derivatives-on-compact-sets",
-   "thm:conjugacy-of-hyperbolic-sets"
+   "thm:conjugacy-of-hyperbolic-sets",
+   "thm:conjugacy-of-hyperbolic-sets-of-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -274501,6 +274626,19 @@
   "line": 91,
   "labels": [
    "thm:first-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsMIntegralCurve.comp_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Reparam.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:time-change-of-a-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -276477,6 +276615,20 @@
   "line": 73,
   "labels": [
    "prop:minimal-polynomial-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.charpoly_eq_X_sub_C_mul_charpoly_mapQ",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/Eigenline.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "lem:derivative-at-a-periodic-point-of-a-flow",
+   "thm:hyperbolic-closed-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -297123,6 +297275,280 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.FlowHyperbolicSplitting",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "structure",
+  "line": 91,
+  "labels": [
+   "def:hyperbolic-splitting-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.changeMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "def",
+  "line": 141,
+  "labels": [
+   "cor:hyperbolic-sets-of-flows-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.changeMetric_rate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "cor:hyperbolic-sets-of-flows-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.changeMetric_stable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "cor:hyperbolic-sets-of-flows-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.changeMetric_unstable",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "cor:hyperbolic-sets-of-flows-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Conjugacy.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.mem_stable_iff_tendsto_norm_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:stable-and-unstable-vectors-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.mem_stable_sup_span_iff_exists_bound",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:stable-and-unstable-vectors-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.mem_unstable_iff_tendsto_norm_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:stable-and-unstable-vectors-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.mem_unstable_sup_span_iff_exists_bound",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:stable-and-unstable-vectors-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.rate_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/TimeChange.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "prop:hyperbolic-sets-of-rescaled-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.span_generator_eq_top_of_le_norm_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "cor:points-without-contraction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.stableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Closed.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:stable-and-unstable-bundles-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.stableBundle_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Closed.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:closed-bundles-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.stable_eq_at",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "cor:uniqueness-of-the-splitting-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.stable_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.timeChange",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/TimeChange.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "prop:hyperbolic-sets-of-rescaled-flows",
+   "thm:hyperbolic-sets-and-time-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.unstableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Closed.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:stable-and-unstable-bundles-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.unstable_eq_at",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "cor:uniqueness-of-the-splitting-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FlowHyperbolicSplitting.unstable_map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.BName",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/BName.lean",
@@ -305255,6 +305681,98 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsAnosovFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "def:anosov-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosovFlow.conjFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "prop:operations-on-anosov-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosovFlow.not_isAnosov_of_coe_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/TimeChange.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "cor:time-maps-of-anosov-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosovFlow.of_riemannianMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "prop:operations-on-anosov-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosovFlow.of_semiconj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:operations-on-anosov-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosovFlow.reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/TimeChange.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:operations-on-anosov-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsAnosovFlow.timeChange",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/TimeChange.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "cor:time-changes-of-anosov-flows",
+   "prop:operations-on-anosov-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsBarrier",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
@@ -306320,6 +306838,138 @@
   "line": 69,
   "labels": [
    "thm:factors-of-weakly-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "def:hyperbolic-set-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.exists_pos_le_norm_generator_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "lem:bounds-for-the-generator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.image_of_semiconj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Conjugacy.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:conjugacy-of-hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.isClosed_stableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Closed.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:closed-bundles-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.isClosed_unstableBundle",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Closed.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:closed-bundles-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.notMem_of_le_norm_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "cor:points-without-contraction",
+   "ex:hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.of_riemannianMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/MetricChange.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "cor:hyperbolic-sets-of-flows-and-the-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/TimeChange.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:hyperbolic-sets-of-rescaled-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.subset",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "prop:closed-subsets-of-hyperbolic-sets-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFlowHyperbolicSet.timeChange",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/TimeChange.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:hyperbolic-sets-of-rescaled-flows",
+   "thm:hyperbolic-sets-and-time-changes"
   ],
   "sha256": null,
   "group": 2,
@@ -319815,6 +320465,214 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SmoothMappingTorus",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "abbrev",
+  "line": 289,
+  "labels": [
+   "prop:mapping-torus-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.contMDiff_uncurry_flow",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.exists_flow_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 512,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.flow",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "def",
+  "line": 471,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.flow_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 491,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.flow_one_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 529,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.instCompactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "instance",
+  "line": 378,
+  "labels": [
+   "prop:mapping-torus-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.isClosedEmbedding_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 704,
+  "labels": [
+   "prop:invariant-sets-of-a-suspension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.isLocalDiffeomorph_uncurry_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "prop:mapping-torus-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.mfderiv_flow_mfderiv_uncurry_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorField/MappingTorus/Linearization.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:hyperbolic-sets-of-suspensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.mfderiv_uncurry_mk_add_intCast",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorField/MappingTorus/Linearization.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:hyperbolic-sets-of-suspensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.mk_eq_mk_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:mapping-torus-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.timeVectorField_def",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorField/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.timeVectorField_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorField/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.uncurry_mk_image_Icc_prod_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "prop:mapping-torus-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.uncurry_mk_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:suspension-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SmoothTwoForm.IsSymplectic.commute_globalFlowDiffeomorph",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Symplectic/Hamiltonian/CommutingFlow.lean",
@@ -328626,6 +329484,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.charpoly_mfderiv_flowOf_eq_X_sub_one_mul_charpoly_mapQ",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Monodromy.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "lem:derivative-at-a-periodic-point-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.chartVolumeDensity",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Basic.lean",
@@ -333385,6 +334256,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_orderIso_contDiff_inverse_intervalIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/IntervalIntegral/Inverse.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "prop:time-change-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
@@ -334293,6 +335177,19 @@
   "line": 58,
   "labels": [
    "ex:vector-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.flowOf_eq_self_of_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/RestPoint.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "cor:rest-points-and-the-generator"
   ],
   "sha256": null,
   "group": 2,
@@ -336420,6 +337317,19 @@
   "labels": [
    "def:graded-tensor-product",
    "thm:clifford-algebra-orthogonal-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.instIsManifoldQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/Quotient.lean",
+  "kind": "instance",
+  "line": 281,
+  "labels": [
+   "prop:mapping-torus-of-a-diffeomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -343449,6 +344359,19 @@
   "line": 187,
   "labels": [
    "ex:toral-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isAnosovFlow_of_le_norm_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/HyperbolicSet/Flow/Basic.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "cor:points-without-contraction"
   ],
   "sha256": null,
   "group": 2,
@@ -354616,6 +355539,19 @@
   "labels": [
    "lem:local-integral-curves",
    "thm:maximal-integral-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "isMIntegralCurve_const_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Basic.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "cor:rest-points-and-the-generator"
   ],
   "sha256": null,
   "group": 2,

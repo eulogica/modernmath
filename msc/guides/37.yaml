@@ -266,25 +266,30 @@
       attractors, stability, equivariant systems, and actions of other groups.
 37Dxx:
   title: Dynamical systems with hyperbolic behavior
-  topics: hyperbolic sets, Anosov diffeomorphisms, and adapted metrics
+  topics: hyperbolic sets of diffeomorphisms and flows, Anosov diffeomorphisms, and Anosov flows
   description: >-
-    Hyperbolic sets of diffeomorphisms in ModernMath: stable and unstable subspaces, their
-    uniqueness and continuity, periodic points, and toral automorphisms.
+    Hyperbolic sets of diffeomorphisms and flows in ModernMath: stable and unstable subspaces,
+    uniqueness, continuity, closed orbits, Anosov flows, and suspensions.
   about:
     - >-
       A compact invariant set of a diffeomorphism is
       [hyperbolic](37-dynamical-systems/110-hyperbolic-sets) if the tangent bundle over it
       splits into two invariant parts, the first contracted exponentially by the iterates of
       the derivative and the second by the iterates of its inverse, with the same constants at
-      all points. A periodic orbit is hyperbolic if and only if the derivative along the orbit
+      all points. The two parts, called the stable and the unstable subspaces,
+      [depend continuously on the point](37-dynamical-systems/111-hyperbolic-splitting). If
+      the whole of a compact manifold is a hyperbolic set, the map is an Anosov
+      diffeomorphism. The automorphisms of a torus with this property are those whose matrix
       has no eigenvalue of absolute value 1.
     - >-
-      If the whole of a compact manifold is a hyperbolic set, the map is an Anosov
-      diffeomorphism. The automorphisms of a torus with this property are those whose matrix
-      has no eigenvalue of absolute value 1. The two parts, called the stable and the unstable
-      subspaces,
-      [depend continuously on the point](37-dynamical-systems/111-hyperbolic-splitting), so
-      their dimensions are locally constant.
+      For a [flow](37-dynamical-systems/112-hyperbolic-sets-of-flows) the direction of the
+      flow is a third invariant part of the tangent bundle over a hyperbolic set, which
+      contains no rest points. A closed orbit is a hyperbolic set if and only if the
+      derivative along the orbit has the simple eigenvalue 1 and no other eigenvalue of
+      absolute value 1. If the whole of a compact manifold is a hyperbolic set, the flow is an
+      [Anosov flow](37-dynamical-systems/128-anosov-flows). The suspension of a smooth
+      diffeomorphism of a compact manifold is an Anosov flow if and only if the diffeomorphism
+      is an Anosov diffeomorphism.
     - >-
       This sub-area is also for invariant manifolds, uniformly, nonuniformly, and partially
       hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.

@@ -619,6 +619,8 @@ stem	primary	secondary	note
 37-dynamical-systems/37-rectangular-lattice-tilings	37B10	03E15 52C22	continuous equivariant tilings
 37-dynamical-systems/38-asymptotic-dimension-monoids	37B02	03E15 20M30 51F30	dimension bounds for commutative actions
 37-dynamical-systems/39-strong-shift-equivalence	37B10	15B48 03D15	deciding strong shift equivalence
+37-dynamical-systems/112-hyperbolic-sets-of-flows	37D05	37D20 37C10	hyperbolic sets of flows (37D05), Anosov flows (37D20), flows (37C10)
+37-dynamical-systems/128-anosov-flows	37D20	37D05 37C10	Anosov flows (37D20)
 39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
 40-sequences-series-summability/01-summable-families	40A05		sums of families in a topological commutative monoid
 40-sequences-series-summability/02-geometric-series	40A05		geometric series, comparison, and the alternating series

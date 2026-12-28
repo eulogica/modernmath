@@ -10959,3 +10959,351 @@ thm:jordan-curve-theorem:
       frontier of each component. The page deduces the theorem from the
       theorem for the sphere, which it quotes without proof; Tau Ceti proves both.
     checked: 2026-12-28
+
+# Hyperbolic sets of flows, and Anosov flows (pages 112 and 128, 28 December 2026).
+
+# Hyperbolic sets of flows and Anosov flows (pages 112 and 128, 28 December 2026).
+
+# 112-hyperbolic-sets-of-flows
+
+def:continuously-differentiable-flow:
+  - decl: Flow.generator
+    source: tauceti
+    match: definition
+    note: >-
+      The generator of a flow of ℝ on a manifold M that is modelled on a real normed space of any dimension,
+      possibly with boundary: the velocity of the orbit at the time 0, a tangent vector at x. It is defined for
+      every flow, and its value is 0 if the orbit is not differentiable at 0, by the convention for the
+      derivative mfderiv. A flow of class C¹ has no name of its own there; the hypothesis is that the map (t, x)
+      ↦ φₜ(x) on ℝ × M is of class C¹ (ContMDiff).
+    checked: 2026-12-28
+
+prop:derivatives-of-the-time-maps:
+  - decl: [Flow.toDiffeomorph, Flow.coe_toDiffeomorph, Flow.coe_toDiffeomorph_symm]
+    source: tauceti
+    match: partial
+    note: >-
+      The diffeomorphisms of (1): the first declaration constructs the diffeomorphism, and the other two say
+      that its map is φₜ and that its inverse is φ₋ₜ; in the declarations the time maps are supposed to be of
+      class Cⁿ one by one, and for a C¹ flow they are of class C¹ by ContMDiff.curry_right in Mathlib. The
+      formula for the derivatives in (1) is the chain rule, and (2) is not stated.
+    checked: 2026-12-28
+
+prop:generator-along-the-orbits:
+  - decl: [Flow.continuous_generator, Flow.mfderiv_orbit_apply_one, Flow.mfderiv_time_generator]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), for the section x ↦ (x, X(x)) of the tangent bundle. The second one is the
+      first equation in (2) and holds for every flow; both sides are 0 if the orbit is not differentiable at the
+      time t. The third one is the second equation in (2), for flows for which (t, x) ↦ φₜ(x) is only
+      differentiable. The manifolds are modelled on real normed spaces of any dimension.
+    checked: 2026-12-28
+
+cor:rest-points-and-the-generator:
+  - decl: [TauCeti.flowOf_eq_self_of_eq_zero, isMIntegralCurve_const_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      By the first declaration the maximal flow of a C¹ vector field on a Hausdorff manifold without boundary
+      fixes every point at which the field is 0. By the second one a constant curve is an integral curve of a
+      vector field if and only if the field is 0 at the point; the orbits of a C¹ flow are integral curves of
+      its generator, and so the generator is 0 at every rest point. The converse is stated only for generators
+      of class C¹; on the page the generator is only continuous.
+    checked: 2026-12-28
+
+prop:generators-of-rescaled-and-transported-flows:
+  - decl: [Flow.contMDiff_timeChange, Flow.generator_timeChange, Flow.contMDiff_reverse, Flow.generator_reverse,
+      Flow.contMDiff_uncurry_of_semiconj, Flow.mfderiv_generator_of_semiconj]
+    source: tauceti
+    match: same
+    note: >-
+      The first four are (1), for every class Cⁿ, and the equations for the generators need no
+      differentiability. The last two are (2). There the regularity of ψ is stated for a diffeomorphism h of
+      class Cⁿ. The equation Y(h(x)) = Dh(x)X(x) is stated for a flow φ that is differentiable in (t, x) and for
+      every map h that is differentiable at x and semiconjugates the two flows.
+    checked: 2026-12-28
+
+def:hyperbolic-splitting-of-a-flow:
+  - decl: TauCeti.FlowHyperbolicSplitting
+    source: tauceti
+    match: definition
+    note: >-
+      A structure that contains the constant C, the rate κ, and the subspaces, which are 0 at the points outside
+      Λ. The direct sum is stated in two steps: Eˢ meets ℝX in 0, and Eˢ + ℝX and Eᵘ are complementary. The
+      manifold is modelled on a real normed space of any dimension, possibly with boundary, and it need not be a
+      Hausdorff space. The structure itself assumes neither that the flow is of class C¹ nor that Λ is
+      invariant.
+    checked: 2026-12-28
+
+def:hyperbolic-set-of-a-flow:
+  - decl: TauCeti.IsFlowHyperbolicSet
+    source: tauceti
+    match: definition
+    note: >-
+      The conditions are that the flow is of class C¹, that Λ is compact and invariant, that the generator has
+      no zero on Λ, and that there is a hyperbolic splitting over Λ. By
+      Corollary~\ref{cor:rest-points-and-the-generator} the points where the generator is 0 are the rest points.
+    checked: 2026-12-28
+
+lem:bounds-for-the-generator:
+  - decl: TauCeti.IsFlowHyperbolicSet.exists_pos_le_norm_generator_le
+    source: tauceti
+    match: partial
+    note: >-
+      The bounds a ≤ ‖X(x)‖ ≤ b for hyperbolic sets of a flow. The page has them for every compact set without
+      rest points, and the consequence for the derivatives of the time maps on ℝX(x).
+    checked: 2026-12-28
+
+prop:hyperbolic-sets-of-rescaled-flows:
+  - decl: [TauCeti.FlowHyperbolicSplitting.reverse, TauCeti.FlowHyperbolicSplitting.timeChange,
+      TauCeti.IsFlowHyperbolicSet.reverse, TauCeti.IsFlowHyperbolicSet.timeChange]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are definitions: they construct the splittings in (1) and (2), with the constant C and the
+      rates κ and cκ. The last two are the statements on hyperbolic sets.
+    checked: 2026-12-28
+
+thm:stable-and-unstable-vectors-of-a-flow:
+  - decl: [TauCeti.FlowHyperbolicSplitting.mem_stable_iff_tendsto_norm_mfderiv,
+      TauCeti.FlowHyperbolicSplitting.mem_stable_sup_span_iff_exists_bound,
+      TauCeti.FlowHyperbolicSplitting.mem_unstable_iff_tendsto_norm_mfderiv,
+      TauCeti.FlowHyperbolicSplitting.mem_unstable_sup_span_iff_exists_bound]
+    source: tauceti
+    match: same
+    note: >-
+      The four declarations are the items (1) to (4) in this order. The time tends to ∞ in ℝ, and the bounds are
+      for all real t ≥ 0.
+    checked: 2026-12-28
+
+cor:uniqueness-of-the-splitting-of-a-flow:
+  - decl: [TauCeti.FlowHyperbolicSplitting.stable_eq_at, TauCeti.FlowHyperbolicSplitting.unstable_eq_at]
+    source: tauceti
+    match: same
+    note: >-
+      For two hyperbolic sets of the same flow and a common point. For one hyperbolic set the equality of the
+      two families of subspaces is TauCeti.FlowHyperbolicSplitting.stable_eq and unstable_eq in the same
+      namespace, where the subspaces are 0 outside the set.
+    checked: 2026-12-28
+
+cor:points-without-contraction:
+  - decl: [TauCeti.FlowHyperbolicSplitting.span_generator_eq_top_of_le_norm_mfderiv,
+      TauCeti.IsFlowHyperbolicSet.notMem_of_le_norm_mfderiv, TauCeti.not_isAnosovFlow_of_le_norm_mfderiv]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), for every hyperbolic splitting over a set that contains x, and the second
+      one is (2). The third one is the case Λ = M of (2): the flow is not an Anosov flow. In Lean a space of
+      infinite dimension has the dimension 0, and so (2) holds for it as well.
+    checked: 2026-12-28
+
+prop:closed-subsets-of-hyperbolic-sets-of-flows:
+  - decl: TauCeti.IsFlowHyperbolicSet.subset
+    source: tauceti
+    match: same
+    note: >-
+      The subset is closed and invariant, as here.
+    checked: 2026-12-28
+
+thm:conjugacy-of-hyperbolic-sets-of-flows:
+  - decl: [TauCeti.IsFlowHyperbolicSet.image_of_semiconj, TauCeti.FlowHyperbolicSplitting.map,
+      TauCeti.FlowHyperbolicSplitting.stable_map, TauCeti.FlowHyperbolicSplitting.unstable_map,
+      TauCeti.FlowHyperbolicSplitting.rate_map, Flow.contMDiff_uncurry_of_semiconj,
+      IsCompact.exists_pos_bound_norm_mfderiv]
+    source: tauceti
+    match: same
+    note: >-
+      The first one says that the image is a hyperbolic set of ψ. The second one constructs the splitting over
+      the image from bounds A of ‖Dh‖ on Λ and B of the derivative of the inverse of h on h(Λ), with the
+      constant ACB, and the next three say that its subspaces at h(x) are the images of those at x and that its
+      rate is the same. The sixth one says that ψ is of class C¹. Bounds A and B exist by the last one, which is
+      linked at Lemma~\ref{lem:bounded-derivatives-on-compact-sets}. The two manifolds may be modelled on
+      different normed spaces.
+    checked: 2026-12-28
+
+cor:hyperbolic-sets-of-flows-and-the-metric:
+  - decl: [TauCeti.IsFlowHyperbolicSet.of_riemannianMetric, TauCeti.FlowHyperbolicSplitting.changeMetric,
+      TauCeti.FlowHyperbolicSplitting.changeMetric_stable,
+      TauCeti.FlowHyperbolicSplitting.changeMetric_unstable, TauCeti.FlowHyperbolicSplitting.changeMetric_rate,
+      Bundle.RiemannianMetric.exists_sqrt_inner_le_mul_norm_and_norm_le_mul_sqrt_inner]
+    source: tauceti
+    match: same
+    note: >-
+      The first one states one implication for two arbitrary continuous metrics, and so also the converse. The
+      next four construct the splitting for the second metric, for given bounds of the norms on Λ by each other,
+      and say that its subspaces and its rate are those of the given splitting. Such bounds exist on every
+      compact set by the last declaration.
+    checked: 2026-12-28
+
+lem:derivative-at-a-periodic-point-of-a-flow:
+  - decl: [Flow.mfderiv_time_generator, LinearMap.charpoly_eq_X_sub_C_mul_charpoly_mapQ,
+      TauCeti.charpoly_mfderiv_flowOf_eq_X_sub_one_mul_charpoly_mapQ]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration, for t = T, is the equation LX(p) = X(p). The second one is the equation for the
+      characteristic polynomials, for every endomorphism of a vector space of finite dimension over a field with
+      an eigenvector y for the eigenvalue a: the polynomial is X − a times that of the endomorphism of the
+      quotient by the line of y. Here y = X(p), which is not 0 by hypothesis, and a = 1. The third one states
+      this equation for the derivative of a time map, for the flow of a C¹ vector field on a Hausdorff manifold
+      without boundary.
+    checked: 2026-12-28
+
+thm:hyperbolic-closed-orbits:
+  - decl: LinearMap.charpoly_eq_X_sub_C_mul_charpoly_mapQ
+    source: tauceti
+    match: partial
+    note: >-
+      Only the equivalence of (b) and (c): with the eigenvector X(p) and the eigenvalue 1 it is the equation of
+      Lemma~\ref{lem:derivative-at-a-periodic-point-of-a-flow}, by which (b) says that the characteristic
+      polynomial of the map on the quotient has no complex zero of absolute value 1. This is (c). That these
+      conditions say that the orbit is a hyperbolic set is not stated in Tau Ceti.
+    checked: 2026-12-28
+
+def:stable-and-unstable-bundles-of-a-flow:
+  - decl: [TauCeti.FlowHyperbolicSplitting.stableBundle, TauCeti.FlowHyperbolicSplitting.unstableBundle]
+    source: tauceti
+    match: definition
+    note: >-
+      The stable and the unstable bundle as subsets of the tangent bundle. The weak stable and the weak unstable
+      subspaces and bundles have no names there.
+    checked: 2026-12-28
+
+thm:closed-bundles-of-a-flow:
+  - decl: [TauCeti.FlowHyperbolicSplitting.stableBundle_eq, TauCeti.IsFlowHyperbolicSet.isClosed_stableBundle,
+      TauCeti.IsFlowHyperbolicSet.isClosed_unstableBundle]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is (1), as an equality of subsets of the tangent bundle. The other two are (2), for
+      manifolds that are Hausdorff spaces. For other manifolds
+      TauCeti.FlowHyperbolicSplitting.isClosed_stableBundle and isClosed_unstableBundle suppose that Λ is
+      closed.
+    checked: 2026-12-28
+
+prop:time-change-of-a-flow:
+  - decl: [TauCeti.exists_orderIso_contDiff_inverse_intervalIntegral, IsMIntegralCurve.comp_of_hasDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The part of (1) that concerns a single trajectory. By the first declaration the integral from 0 to s of a
+      continuous function w ≥ m > 0 is an increasing bijection of ℝ onto ℝ as a function of s, whose inverse ψ
+      is of class C¹ with the derivative 1/w(ψ(t)); for w(r) = g(φᵣ(x)) these are σ(·, x) and τ(·, x). By the
+      second one the curve γ ∘ ψ is an integral curve of Y if γ is one of X, Y(γ(t)) = h(t)X(γ(t)), and ψ′ = h ∘
+      ψ; for h(t) = f(φₜ(x)) this says that the new trajectories have the velocity fX. That they form a C¹ flow,
+      and the derivative in (2), are not among these declarations.
+    checked: 2026-12-28
+
+thm:hyperbolic-sets-and-time-changes:
+  - decl: [TauCeti.FlowHyperbolicSplitting.timeChange, TauCeti.IsFlowHyperbolicSet.timeChange]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a constant function f = c > 0, for which the subspaces do not change and the rate is
+      multiplied by c.
+    checked: 2026-12-28
+
+ex:hyperbolic-sets-of-flows:
+  - decl: TauCeti.IsFlowHyperbolicSet.notMem_of_le_norm_mfderiv
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim in (2): no point of the manifold belongs to a hyperbolic set. It is stated for points at
+      which no derivative of a time map decreases the norm of a vector, if the dimension is not 1. The flows in
+      (2) that are given as examples, and (1) and (3), are not among the declarations.
+    checked: 2026-12-28
+
+# 128-anosov-flows
+
+def:anosov-flow:
+  - decl: TauCeti.IsAnosovFlow
+    source: tauceti
+    match: definition
+    note: >-
+      M is a compact space, and the set of all its points is a hyperbolic set of the flow. That the flow is of
+      class C¹ is a part of the second condition.
+    checked: 2026-12-28
+
+prop:operations-on-anosov-flows:
+  - decl: [TauCeti.IsAnosovFlow.of_riemannianMetric, TauCeti.IsAnosovFlow.reverse,
+      TauCeti.IsAnosovFlow.timeChange, TauCeti.IsAnosovFlow.of_semiconj, TauCeti.IsAnosovFlow.conjFlow]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is (1), the next two are (2), and the fourth one is (3). The last one is (3) for the flow h
+      ∘ φₜ ∘ h⁻¹, which is the only flow ψ as in (3).
+    checked: 2026-12-28
+
+cor:time-changes-of-anosov-flows:
+  - decl: TauCeti.IsAnosovFlow.timeChange
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a constant function f = c > 0.
+    checked: 2026-12-28
+
+cor:time-maps-of-anosov-flows:
+  - decl: TauCeti.IsAnosovFlow.not_isAnosov_of_coe_eq
+    source: tauceti
+    match: same
+    note: >-
+      The time map is given as a C¹ diffeomorphism f whose map is φₜ, for any real number t. The set of all
+      points of M is the only one that is considered, so that
+      Proposition~\ref{prop:hyperbolic-sets-of-time-maps} is not stated there.
+    checked: 2026-12-28
+
+prop:mapping-torus-of-a-diffeomorphism:
+  - decl: [TauCeti.SmoothMappingTorus, TauCeti.SmoothMappingTorus.mk_eq_mk_iff, TauCeti.instIsManifoldQuotient,
+      TauCeti.SmoothMappingTorus.isLocalDiffeomorph_uncurry_mk,
+      TauCeti.SmoothMappingTorus.uncurry_mk_image_Icc_prod_univ, TauCeti.SmoothMappingTorus.instCompactSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The mapping torus is the space of the orbits of ℤ on ℝ × N; the pairs are in the order (r, x), and by the
+      second declaration (r, x) and (s, y) have the same class if and only if r = s + k and x is the image of y
+      under the power −k of f for an integer k, as here. The third one says that it is a manifold with the model
+      of ℝ × N; it is also a Hausdorff space, and it has a countable base if N has one. The map π is a local
+      diffeomorphism by the fourth one. The last two are the image of [0, 1] × N and the compactness. The
+      declarations are for diffeomorphisms of class Cⁿ of a locally compact Hausdorff manifold, which may have a
+      boundary. That there is only one such structure, which the page derives after the proof, is not a part of
+      the proposition and is not stated there; it follows as on the page from
+      IsLocalDiffeomorph.contMDiff_comp_iff, which is linked at Proposition~\ref{prop:local-diffeomorphisms}.
+    checked: 2026-12-28
+
+prop:suspension-of-a-diffeomorphism:
+  - decl: [TauCeti.SmoothMappingTorus.flow, TauCeti.SmoothMappingTorus.flow_mk,
+      TauCeti.SmoothMappingTorus.uncurry_mk_surjective, TauCeti.SmoothMappingTorus.contMDiff_uncurry_flow,
+      TauCeti.SmoothMappingTorus.timeVectorField_def, TauCeti.SmoothMappingTorus.timeVectorField_mk,
+      TauCeti.SmoothMappingTorus.exists_flow_ne, TauCeti.SmoothMappingTorus.flow_one_mk]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are the flow and its equation, and there is only one flow with this equation
+      because π is surjective, by the third one. The fourth one is the smoothness in (t, z). The vector field
+      timeVectorField is the velocity of the orbits at the time 0, which is the generator, and by the sixth
+      declaration its value at π(x, r) is the image of the unit vector in the direction of r. The last two say
+      that there are no rest points and describe the map of the time 1. The pairs are in the order (r, x).
+    checked: 2026-12-28
+
+prop:invariant-sets-of-a-suspension:
+  - decl: TauCeti.SmoothMappingTorus.isClosedEmbedding_mk
+    source: tauceti
+    match: related
+    note: >-
+      The step in the proof by which Λ is closed or compact if π(Λ × ℝ) is: for every real number t the map x ↦
+      π(x, t) is a closed embedding of N into the mapping torus. The invariant sets of the suspension are not
+      described in Tau Ceti.
+    checked: 2026-12-28
+
+thm:hyperbolic-sets-of-suspensions:
+  - decl: [TauCeti.SmoothMappingTorus.mfderiv_flow_mfderiv_uncurry_mk,
+      TauCeti.SmoothMappingTorus.mfderiv_uncurry_mk_add_intCast]
+    source: tauceti
+    match: related
+    note: >-
+      The two equations for the derivatives at the beginning of the proof: the derivative of the time map of the
+      suspension carries the image of (v, ρ) at π(x, r) to the image of the same vector at π(x, r + t), and the
+      images at π(x, r + n) are those at (fⁿ(x), r) of the vectors (Dfⁿ(x)v, ρ). The theorem itself was not
+      found in Tau Ceti.
+    checked: 2026-12-28
