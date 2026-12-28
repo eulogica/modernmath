@@ -390,8 +390,9 @@ space onto another one is a unitary operator by definition.
 :::
 
 The operator $V$ is also multiplicative: if $g$, $h$, and $gh$ are in $L^p(\nu)$, then $V(gh)=(Vg)(Vh)$. Unitary equivalence alone does not
-imply that two maps are isomorphic ({prf:ref}`ex-isomorphic-and-nonisomorphic-maps`(2)). It does for ergodic maps of standard Borel spaces
-with probability measures if the eigenfunctions span a dense subspace of $L^2$; compare {prf:ref}`rem-halmos-von-neumann`.
+imply that two maps are isomorphic ({prf:ref}`ex-isomorphic-and-nonisomorphic-maps`(2)), not even for ergodic maps: the entropy is an
+invariant that is not determined by the operator ({prf:ref}`cor-nonisomorphic-bernoulli-shifts`). It does for ergodic maps of standard Borel
+spaces with probability measures if the eigenfunctions span a dense subspace of $L^2$; compare {prf:ref}`rem-halmos-von-neumann`.
 
 (sec-fi-standard-borel-spaces)=
 ## Standard Borel spaces

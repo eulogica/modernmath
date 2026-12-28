@@ -430,7 +430,8 @@ This follows from {prf:ref}`thm-products-of-mixing-actions` and {prf:ref}`thm-mi
 :::
 
 An action whose diagonal action on $X\times X$ is ergodic for $\mu\otimes\mu$ is called weakly mixing. So mixing along a proper filter
-implies weak mixing, and weak mixing implies ergodicity, by {prf:ref}`prop-factors-of-ergodic-actions`(1) for a projection.
+implies weak mixing, and weak mixing implies ergodicity, by {prf:ref}`prop-factors-of-ergodic-actions`(1) for a projection. Conversely every
+weakly mixing action of a nonempty semigroup is mixing along some proper filter ({prf:ref}`thm-characterisations-of-weak-mixing`).
 
 (sec-mi-subgroups)=
 ## Powers, subgroups, and equicontinuous actions

@@ -574,14 +574,12 @@ pseudometric spaces, by spanning and by separated sets. On a compact space the t
 
 % history
 
-Topological entropy was introduced in 1965 by Adler, Konheim, and McAndrew, as an invariant of
-continuous maps of compact spaces, defined through minimal subcovers of open covers
-(Introduction and Section 1 of {cite}`AdlerKonheimMcAndrew1965`). The model was the entropy of
-measure-preserving transformations, which goes back to a note of Kolmogorov of 1958
-{cite:p}`Kolmogorov1958`. Dinaburg gave in 1970 the expression through the metrics $\rho_n$, for
-homeomorphisms of compact metric spaces, and credits to Kolmogorov, who had not published it,
-the idea of relating topological entropy to the growth of $H_n(\varepsilon)$ (Theorem 1 of
-{cite}`Dinaburg1970`).
+Topological entropy was introduced in 1965 by Adler, Konheim, and McAndrew, as an invariant of continuous maps of compact spaces, defined
+through minimal subcovers of open covers (Introduction and Section 1 of {cite}`AdlerKonheimMcAndrew1965`). The model was the entropy of
+measure-preserving transformations, which goes back to a note of Kolmogorov of 1958 {cite:p}`Kolmogorov1958`. This entropy is the subject of
+[](#sec-kolmogorov-sinai-entropy). Dinaburg gave in 1970 the expression through the metrics $\rho_n$, for homeomorphisms of compact metric
+spaces, and credits to Kolmogorov, who had not published it, the idea of relating topological entropy to the growth of $H_n(\varepsilon)$
+(Theorem 1 of {cite}`Dinaburg1970`).
 
 The definition by spanning sets and separated sets was given by Bowen in 1971, for uniformly
 continuous maps of metric spaces that need not be compact (Section 1 of {cite}`Bowen1971`).

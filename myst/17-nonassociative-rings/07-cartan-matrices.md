@@ -266,7 +266,7 @@ construction of the classical root systems with their simple roots (Section 2.10
 % formalisation-note
 
 In Mathlib the Cartan matrix of a base and {prf:ref}`thm-cartan-matrix-determines-root-system`(1) are in `Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean`,
-irreducible root pairings are in `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, and the lengths of roots are in `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`,
+irreducible root pairings are in `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, the lengths of roots are in `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, and the roots of $G_2$ are in `Mathlib/LinearAlgebra/RootSystem/Finite/G2.lean`,
 all by Oliver Nash. There a root pairing is irreducible if no submodule of $M$ or of $N$ except $0$ and the whole module is mapped to itself by all reflections. The matrices of
 {prf:ref}`ex-classical-cartan-matrices` are in `Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean`, by Oliver Nash and Jonathan Reich. For every finite Cartan matrix a reduced root system with a base that
 has this Cartan matrix is constructed in `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, by Oliver Nash.

@@ -102,6 +102,8 @@ $d(x,f(y))\le d(x,f(x))+K\,d(x,y)<\infty$. So $f(A_x)\subseteq A_x$, and we can 
 
 :::
 
+The map in (1) is Newton's map of the polynomial $X^2-2$ ({prf:ref}`def-newton-map`).
+
 % history
 
 Banach proved in the thesis of 1920, published in 1922, that a contraction of a complete normed

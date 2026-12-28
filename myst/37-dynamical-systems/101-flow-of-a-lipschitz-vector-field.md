@@ -200,6 +200,9 @@ which are $Dg(x)v(x)$ and $w(g(x))$.
 (2) The field $cv$ is Lipschitz, and $\frac{d}{dt}\varphi_{ct}(x)=c\,v(\varphi_{ct}(x))$.
 :::
 
+Let two Lipschitz fields on $E$ be given, one of class $C^1$ and the other differentiable. Their flows commute if and only if the Lie
+bracket of the fields is zero ({prf:ref}`thm-commuting-flows`).
+
 :::{prf:example} Sharp constants, and fields that are not Lipschitz
 :label: ex-flows-of-lipschitz-fields
 
