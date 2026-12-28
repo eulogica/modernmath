@@ -158,8 +158,9 @@ Let $T\colon X\to X$ and $T'\colon X'\to X'$ be measurable maps of the measure s
 s-finite. Let $T\times T'$ be the map $(x,x')\mapsto(T(x),T'(x'))$ of $X\times X'$, with the measure $\mu\otimes\mu'$.
 
 1. Let $\varphi$ be a factor map from $T$ to $S$, and let $\varphi'$ be a factor map from $T'$ to a measurable map $S'\colon Y'\to Y'$ of a
-   measure space $(Y',\nu')$. Then the measures $\nu$ and $\nu'$ are s-finite, and $(x,x')\mapsto(\varphi(x),\varphi'(x'))$ is a factor map
-   from $T\times T'$ to $S\times S'$, for the measure $\nu\otimes\nu'$ on $Y\times Y'$.
+   measure space $(Y',\nu')$. As the images of $\mu$ and $\mu'$ the measures $\nu$ and $\nu'$ are s-finite. The map
+   $(x,x')\mapsto(\varphi(x),\varphi'(x'))$ is a factor map from $T\times T'$ to $S\times S'$, for the measure $\nu\otimes\nu'$ on
+   $Y\times Y'$.
 1. If $\mu'(X')=1$, then the projection $(x,x')\mapsto x$ is a factor map from $T\times T'$ to $T$. If $\mu(X)=1$, then the projection
    $(x,x')\mapsto x'$ is a factor map from $T\times T'$ to $T'$.
 1. If $\mu(X)=1$, then the constant map of $X$ to a space $\{y\}$ with one point and with the measure $\delta_y$ is a factor map from $T$ to
