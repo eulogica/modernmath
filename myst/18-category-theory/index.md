@@ -17,7 +17,8 @@ keep it.
   and the Yoneda lemma, limits and colimits, pullback squares, adjunctions, the adjoint
   functor theorems, comma categories, final functors, ends and coends, Kan extensions,
   dense functors, special epimorphisms, images, subobjects, conservative functors,
-  separating families, the Karoubi envelope, and quotient categories.
+  separating families, the Karoubi envelope, quotient categories, and lifting properties
+  with weak factorisation systems.
 * [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): categories of sets,
   relations, and automata, topoi, and ordered sets, groupoids, and groups viewed as
   categories.

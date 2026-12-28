@@ -31,7 +31,9 @@ in it. Permanent tags assigned in this area begin with X.
 * [55Uxx Applied homological algebra and category theory in algebraic topology](https://modernmath.com/msc/55Uxx/):
   the simplex category with its simplicial operators, nondegenerate simplices and skeleta,
   boundaries and horns, products and function complexes of simplicial sets, nerves and
-  homotopy categories, and the geometric realisation.
+  homotopy categories, the geometric realisation, Kan fibrations and anodyne extensions,
+  homotopies of simplicial maps, and the fundamental groupoid and the homotopy groups of a
+  Kan complex.
 
 The page on homotopy groups contains the notions that the
 other pages use. The

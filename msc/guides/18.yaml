@@ -23,7 +23,7 @@
       [sites](18-category-theory/19-sites).
 18Axx:
   title: General theory of categories and functors
-  topics: functors, limits, adjunctions, and the Yoneda lemma
+  topics: functors, limits, adjunctions, the Yoneda lemma, and lifting properties
   description: >-
     The general theory of categories: functors, natural transformations, the Yoneda lemma,
     limits, adjunctions, Kan extensions, and subobjects, and where to start.
@@ -51,6 +51,9 @@
       The [subobjects](18-category-theory/34-subobjects) of an object generalise the subsets of a
       set, and the [image](18-category-theory/33-images) of a morphism is the smallest subobject
       through which it factors.
+      Many classes of morphisms are described by a
+      [lifting property](18-category-theory/45-lifting-properties), which asks for diagonals
+      in commutative squares.
   start:
     - heading: The basic notions
       entries:
@@ -94,6 +97,9 @@
         - entry: 18-category-theory/30-kan-extensions
           text: Kan extensions
           about: Extending one functor along another.
+        - entry: 18-category-theory/45-lifting-properties
+          text: Lifting properties
+          about: Weak factorisation systems and the small object argument.
 18Bxx:
   title: Special categories
   topics: MSC2020 subjects

@@ -124,7 +124,7 @@ Homotopy of simplicial maps with values in a Kan complex is an equivalence relat
 :::{prf:proposition} Singular simplicial sets and realisations
 :label: prop-singular-simplicial-set
 
-The following facts are given here without proof, except for (2), which is contained in {prf:ref}`thm-realisation-cw-complex` and {prf:ref}`thm-realisation-singular-adjunction`.
+Parts (3) and (5) of the following facts are given here without proof. Part (1) is {prf:ref}`prop-singular-kan`, part (2) is contained in {prf:ref}`thm-realisation-cw-complex` and {prf:ref}`thm-realisation-singular-adjunction`, and part (4) is a case of {prf:ref}`prop-prism-horn-filtration`.
 
 1. For every space $X$ the simplicial set $\operatorname{Sing}X$ is a Kan complex.
 1. For every simplicial set $K$ the space $|K|$ is a CW complex. Let $K$ be a simplicial set and $X$ a space. The simplicial maps $q\colon K\to\operatorname{Sing}X$ correspond bijectively to the continuous maps $p\colon|K|\to X$ by the formula $p(y,t)=q(y)(t)$. In particular the identity map of $|K|$ corresponds to a simplicial map $\eta_K\colon K\to\operatorname{Sing}|K|$, and the identity map of $\operatorname{Sing}X$ to a continuous map $\varepsilon_X\colon|\operatorname{Sing}X|\to X$. If $q$ corresponds to $p$, then $q=\operatorname{Sing}(p)\circ\eta_K$.

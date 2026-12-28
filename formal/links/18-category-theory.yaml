@@ -1578,6 +1578,118 @@ thm:monoidal-coherence:
       endpoints.
     checked: 2026-12-26
 
+def:lifting-property:
+  - decl: [CategoryTheory.HasLiftingProperty, CategoryTheory.MorphismProperty.llp, CategoryTheory.MorphismProperty.rlp]
+    match: definition
+    note: >-
+      The last two declarations are the classes llp(I) and rlp(I) for a class I of morphisms.
+    checked: 2026-12-27
+
+prop:lifting-galois:
+  - decl: [CategoryTheory.HasLiftingProperty.iff_op, CategoryTheory.MorphismProperty.le_llp_iff_le_rlp, CategoryTheory.MorphismProperty.antitone_llp, CategoryTheory.MorphismProperty.antitone_rlp, CategoryTheory.MorphismProperty.le_llp_rlp, CategoryTheory.MorphismProperty.rlp_llp_rlp, CategoryTheory.MorphismProperty.llp_rlp_llp, CategoryTheory.MorphismProperty.llp_of_isIso, CategoryTheory.MorphismProperty.rlp_of_isIso]
+    match: partial
+    note: >-
+      In the order of the statement. The inclusion of I in rlp(llp(I)) and the last sentence of part (4) are not stated separately.
+    checked: 2026-12-27
+
+prop:lifting-adjunction:
+  - decl: [CategoryTheory.Adjunction.hasLiftingProperty_iff]
+    match: same
+    note: >-
+      In Mathlib G is the left adjoint and F the right adjoint.
+    checked: 2026-12-27
+
+def:retract-morphism:
+  - decl: [CategoryTheory.Retract, CategoryTheory.RetractArrow, CategoryTheory.MorphismProperty.IsStableUnderRetracts]
+    match: definition
+    note: >-
+      A retract of a morphism is a retract in the category of arrows.
+    checked: 2026-12-27
+
+def:transfinite-composition:
+  - decl: [CategoryTheory.TransfiniteCompositionOfShape, CategoryTheory.MorphismProperty.TransfiniteCompositionOfShape, CategoryTheory.MorphismProperty.transfiniteCompositions, CategoryTheory.MorphismProperty.IsStableUnderTransfiniteComposition]
+    match: definition
+    note: >-
+      The index is a well-ordered set J with a least element in place of an ordinal, and the definition is a structure, which contains
+      the functor on J and the colimit cocone.
+    checked: 2026-12-27
+
+prop:lifting-closure:
+  - decl: [CategoryTheory.MorphismProperty.isStableUnderTransfiniteCompositionOfShape_llp, CategoryTheory.MorphismProperty.llp_isStableUnderCobaseChange, CategoryTheory.MorphismProperty.llp_isStableUnderCoproductsOfShape, CategoryTheory.MorphismProperty.llp_isStableUnderRetracts, CategoryTheory.MorphismProperty.rlp_isMultiplicative, CategoryTheory.MorphismProperty.rlp_isStableUnderBaseChange, CategoryTheory.MorphismProperty.rlp_isStableUnderProductsOfShape, CategoryTheory.MorphismProperty.rlp_isStableUnderRetracts]
+    match: same
+    note: >-
+      In the order of the statement. The first four declarations are the properties of llp(I), the others those of rlp(I).
+    checked: 2026-12-27
+
+prop:retract-argument:
+  - decl: [CategoryTheory.RetractArrow.ofLeftLiftingProperty, CategoryTheory.RetractArrow.ofRightLiftingProperty]
+    match: same
+    note: >-
+      The declarations construct the diagrams, whose morphisms between the domains or between the codomains are identities.
+    checked: 2026-12-27
+
+def:weak-factorisation-system:
+  - decl: [CategoryTheory.MorphismProperty.IsWeakFactorizationSystem, CategoryTheory.MorphismProperty.FunctorialFactorizationData]
+    match: definition
+    note: >-
+      The second declaration is a functorial factorisation into a morphism of a first class and one of a second class.
+    checked: 2026-12-27
+
+prop:weak-factorisation-criterion:
+  - decl: [CategoryTheory.MorphismProperty.IsWeakFactorizationSystem.mk', CategoryTheory.MorphismProperty.llp_eq_of_le_llp_of_hasFactorization_of_isStableUnderRetracts, CategoryTheory.MorphismProperty.rlp_eq_of_le_rlp_of_hasFactorization_of_isStableUnderRetracts]
+    match: partial
+    note: >-
+      The case of two classes that are closed under retracts. The description of llp(R) and rlp(L) by retracts is not stated in general.
+    checked: 2026-12-27
+
+def:relative-cell-complex:
+  - decl: [HomotopicalAlgebra.AttachCells, HomotopicalAlgebra.RelativeCellComplex]
+    match: definition
+    note: >-
+      The second declaration allows a different family of cells at every step, and its index is a well-ordered set.
+    checked: 2026-12-27
+
+prop:relative-cell-complexes:
+  - decl: [CategoryTheory.MorphismProperty.transfiniteCompositions_pushouts_coproducts_le_llp_rlp]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-27
+
+def:permits-small-object-argument:
+  - decl: [CategoryTheory.MorphismProperty.IsCardinalForSmallObjectArgument, CategoryTheory.MorphismProperty.HasSmallObjectArgument]
+    match: definition
+    note: >-
+      Mathlib asks only for the colimits that the construction needs, and that the functor Hom(A,-) preserves the colimits of the
+      sequences in question.
+    checked: 2026-12-27
+
+thm:small-object-argument:
+  - decl: [CategoryTheory.SmallObject.functorialFactorizationData, CategoryTheory.SmallObject.relativeCellComplexιObj, CategoryTheory.SmallObject.rlp_πObj]
+    match: same
+    note: >-
+      The factorisation, the structure of a relative cell complex on its first morphism, and the lifting property of the second one.
+    checked: 2026-12-27
+
+cor:small-object-argument-retracts:
+  - decl: [CategoryTheory.MorphismProperty.llp_rlp_of_hasSmallObjectArgument]
+    match: partial
+    note: >-
+      Part (1), without the statement on the domain of g.
+    checked: 2026-12-27
+
+def:pushout-product:
+  - decl: [CategoryTheory.Functor.PushoutObjObj, CategoryTheory.Functor.PullbackObjObj]
+    match: definition
+    note: >-
+      The structures contain a pushout and a pullback, for bifunctors F and G. Their fields ι and π are the two morphisms.
+    checked: 2026-12-27
+
+prop:pushout-product-lifting:
+  - decl: [CategoryTheory.ParametrizedAdjunction.hasLiftingProperty_iff]
+    match: same
+    checked: 2026-12-27
+
 def:short-complex:
   - decl: [CategoryTheory.ShortComplex, CategoryTheory.ShortComplex.Hom, CategoryTheory.ShortComplex.opEquiv, CategoryTheory.ShortComplex.Exact, CategoryTheory.ShortComplex.ShortExact]
     match: definition

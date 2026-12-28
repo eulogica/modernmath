@@ -349,6 +349,7 @@ stem	primary	secondary	note
 18-category-theory/108-k-injective-complexes-and-derived-functors	18G80	18G05 18G10	K-injective resolutions, factorisations and liftings, right derived functors
 18-category-theory/109-ext-groups	18G15	18G80 18G05	Ext in abelian categories, classification of extensions, long exact sequences
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
+18-category-theory/45-lifting-properties	18A32	18N40 55U35	lifting properties and weak factorisation systems; the small object argument of homotopical algebra (18N40)
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
@@ -870,6 +871,11 @@ stem	primary	secondary	note
 55-algebraic-topology/21-nerve-of-a-category	55U10	18N50 18A05	nerves and the Segal condition (18N50)
 55-algebraic-topology/22-homotopy-category-of-a-simplicial-set	55U10	18A40 18N50	left adjoint of the nerve (18A40); connected components
 55-algebraic-topology/23-geometric-realisation-of-simplicial-sets	55U10	57Q05 18A40	realisation as a CW complex (57Q05) and as a left adjoint (18A40)
+55-algebraic-topology/24-kan-fibrations-and-anodyne-extensions	55U10	55U35 18N40	Kan complexes and Kan fibrations; lifting properties and factorisations (55U35, 18N40)
+55-algebraic-topology/25-pairings-and-strong-anodyne-extensions	55U10	55U35	combinatorial description of the simplicial sets that are obtained by filling horns
+55-algebraic-topology/26-homotopies-of-simplicial-maps	55U10	55P10 55U35	homotopies and homotopy equivalences (55P10) of simplicial sets
+55-algebraic-topology/27-fundamental-groupoid-of-a-simplicial-set	55U10	18B40 20L05	fundamental groupoids (18B40, 20L05) of simplicial sets and Kan complexes
+55-algebraic-topology/28-homotopy-groups-of-kan-complexes	55U10	55Q05	homotopy groups (55Q05) by simplices with constant boundary
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
