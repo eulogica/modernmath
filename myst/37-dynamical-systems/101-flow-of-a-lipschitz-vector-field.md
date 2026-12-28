@@ -12,14 +12,15 @@ the distance between two integral curves of a $K$-Lipschitz field grows or shrin
 proved on [](#sec-time-dependent-vector-fields), for fields that may also depend on the time. For a field that does not depend on the time
 these curves form a flow.
 
-This page contains the notion of the generator of a flow ({prf:ref}`def-generator-of-a-flow`) and the theorem that every Lipschitz vector
-field is the generator of exactly one flow ({prf:ref}`thm-flow-of-a-lipschitz-field`). It gives bounds for the displacement and for the
-Lipschitz constants of the time maps ({prf:ref}`prop-estimates-for-lipschitz-flows`), describes the rest points and compares the flows of
-two fields that agree along an orbit ({prf:ref}`prop-rest-points-and-agreeing-fields`), and computes derivatives of functions along orbits
-({prf:ref}`lem-derivatives-along-orbits-at-other-times` and {prf:ref}`prop-derivative-along-orbits`). A differentiable map carries the flow
-of one Lipschitz field to the flow of another if and only if its derivative carries the one field to the other
-({prf:ref}`prop-semiconjugacy-of-lipschitz-flows`). {prf:ref}`ex-flows-of-lipschitz-fields` contains the flows named above, and shows that
-the constants are the best possible and that the time maps need not be differentiable.
+This page contains the notion of the generator of a flow ({prf:ref}`def-generator-of-a-flow`), the fact that derivatives along orbits at the
+time $0$ give those at all times ({prf:ref}`lem-derivatives-along-orbits-at-other-times`), and the theorem that every Lipschitz vector field
+is the generator of exactly one flow ({prf:ref}`thm-flow-of-a-lipschitz-field`). It gives bounds for the displacement and for the Lipschitz
+constants of the time maps ({prf:ref}`prop-estimates-for-lipschitz-flows`), describes the rest points and compares the flows of two fields
+that agree along an orbit ({prf:ref}`prop-rest-points-and-agreeing-fields`), and computes derivatives of functions along orbits
+({prf:ref}`prop-derivative-along-orbits`). A differentiable map carries the flow of one Lipschitz field to the flow of another if and only
+if its derivative carries the one field to the other ({prf:ref}`prop-semiconjugacy-of-lipschitz-flows`).
+{prf:ref}`ex-flows-of-lipschitz-fields` contains the flows named above, and shows that the constants are the best possible and that the time
+maps need not be differentiable.
 
 **Conventions.** Throughout, $E$ and $F$ are real Banach spaces. A vector field on $E$ is a map $v\colon E\to E$. It is $K$-Lipschitz if
 $\|v(x)-v(y)\|\leq K\|x-y\|$ for all $x,y\in E$, where $K\geq0$, and Lipschitz if this holds for some $K$. Flows are flows of $\mathbb{R}$
@@ -45,9 +46,27 @@ $$
 is the *generator* of $\varphi$. We also say that $v$ *generates* $\varphi$.
 :::
 
-The derivatives at the time $0$ determine those at all times. Since $\varphi_{t+h}(x)=\varphi_h(\varphi_t(x))$, every trajectory of a flow
-with the generator $v$ is differentiable, with $\frac{d}{dt}\varphi_t(x)=v(\varphi_t(x))$ for all $t\in\mathbb{R}$. In other words, the
-trajectories are integral curves of $v$. The generator is also called the infinitesimal generator, or the velocity field, of the flow.
+The generator is also called the infinitesimal generator, or the velocity field, of the flow. Because of the equation
+$\varphi_{s+t}=\varphi_s\circ\varphi_t$ a derivative along the orbits has to be computed only at the time $0$.
+
+:::{prf:lemma} Derivatives along orbits at other times
+:label: lem-derivatives-along-orbits-at-other-times
+
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $Z$, let $f\colon Z\to F$ be a map, and let $x\in Z$, $t\in\mathbb{R}$, and
+$y\in F$. The curve $s\mapsto f(\varphi_s(x))$ has the derivative $y$ at $t$ if and only if the curve $s\mapsto f(\varphi_s(\varphi_t(x)))$
+has the derivative $y$ at $0$.
+:::
+
+:::{prf:proof}
+We have $f(\varphi_s(\varphi_t(x)))=f(\varphi_{s+t}(x))$, so the difference quotients of the two curves are equal:
+
+$$
+\tfrac1h\bigl(f(\varphi_{t+h}(x))-f(\varphi_t(x))\bigr)=\tfrac1h\bigl(f(\varphi_h(\varphi_t(x)))-f(\varphi_0(\varphi_t(x)))\bigr) .
+$$
+:::
+
+For $Z=E$ and the identity map $f$ the lemma says that every trajectory of a flow with the generator $v$ is differentiable, with
+$\frac{d}{dt}\varphi_t(x)=v(\varphi_t(x))$ for all $t\in\mathbb{R}$. In other words, the trajectories are integral curves of $v$.
 
 :::{prf:theorem} Flow of a Lipschitz vector field
 :label: thm-flow-of-a-lipschitz-field
@@ -68,9 +87,9 @@ The map $(t,x)\mapsto v(x)$ is a time-dependent Lipschitz vector field over $\ma
 exists and is unique, and $\varphi_t=X(t,0)$, where $X$ is the evolution family. By {prf:ref}`prop-suspension-of-a-time-dependent-field`(2)
 we have $X(t,s)=\varphi_{t-s}$. So $\varphi_{s+t}=X(s+t,t)\circ X(t,0)=\varphi_s\circ\varphi_t$ by {prf:ref}`thm-evolution-family`(1). The
 map $(t,x)\mapsto X(t,0)x$ is continuous by {prf:ref}`thm-evolution-maps-bi-lipschitz`(2). Hence $\varphi$ is a flow, and for $t=0$ the
-differential equation says that $v$ is its generator. Let $\psi$ be any flow with the generator $v$. For $x\in E$ and $t\in\mathbb{R}$ we
-have $\psi_{t+h}(x)=\psi_h(\psi_t(x))$, so the trajectory of $x$ has the derivative $v(\psi_t(x))$ at $t$. Hence $\psi=\varphi$ by the
-uniqueness of the family.
+differential equation says that $v$ is its generator. Let $\psi$ be any flow with the generator $v$, and let $x\in E$ and $t\in\mathbb{R}$.
+The curve $s\mapsto\psi_s(\psi_t(x))$ has the derivative $v(\psi_t(x))$ at $0$. By {prf:ref}`lem-derivatives-along-orbits-at-other-times`
+for the identity map of $E$ the trajectory of $x$ has this derivative at $t$. Hence $\psi=\varphi$ by the uniqueness of the family.
 :::
 
 The closed sets that are forward invariant under the flow can be recognised by the field. By {prf:ref}`thm-nagumo-invariant-closed-sets`,
@@ -121,8 +140,9 @@ Let $v$ be a Lipschitz vector field on $E$ with the flow $\varphi$, and let $x\i
 :::
 
 :::{prf:proof}
-Let $I$ be the closed interval with the end points $0$ and $t$. By {prf:ref}`thm-integral-curves-of-time-dependent-fields` an integral curve
-on $I$ or on $\mathbb{R}$ of a Lipschitz field is determined by its value at one point.
+For $t=0$ there is nothing to prove in (2) and (3). Let $t\neq0$ in these items, and let $I$ be the closed interval with the end points $0$
+and $t$. By {prf:ref}`thm-integral-curves-of-time-dependent-fields` an integral curve on $I$ or on $\mathbb{R}$ of a Lipschitz field is
+determined by its value at one point.
 
 (1) If $x$ is a rest point, then $v(x)=\frac{d}{dt}|_{t=0}\varphi_t(x)=0$. If $v(y)=0$, the constant curve with the value $y$ is an integral
 curve of $v$, so $\varphi_r(y)=y$ for all $r\in\mathbb{R}$. If this holds for $y=\varphi_s(x)$, then $x=\varphi_{-s}(y)=y$, and $x$ is a
@@ -136,24 +156,7 @@ rest point.
 (sec-lf-derivatives-along-orbits)=
 ## Derivatives along orbits
 
-Because of the equation $\varphi_{s+t}=\varphi_s\circ\varphi_t$ a derivative along the orbits has to be computed only at the time $0$. For a
-differentiable function and the flow of a Lipschitz field it is the derivative of the function in the direction of the field.
-
-:::{prf:lemma} Derivatives along orbits at other times
-:label: lem-derivatives-along-orbits-at-other-times
-
-Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $Z$, let $f\colon Z\to F$ be a map, and let $x\in Z$, $t\in\mathbb{R}$, and
-$y\in F$. The curve $s\mapsto f(\varphi_s(x))$ has the derivative $y$ at $t$ if and only if the curve $s\mapsto f(\varphi_s(\varphi_t(x)))$
-has the derivative $y$ at $0$.
-:::
-
-:::{prf:proof}
-We have $f(\varphi_s(\varphi_t(x)))=f(\varphi_{s+t}(x))$, so the difference quotients of the two curves are equal:
-
-$$
-\tfrac1h\bigl(f(\varphi_{t+h}(x))-f(\varphi_t(x))\bigr)=\tfrac1h\bigl(f(\varphi_h(\varphi_t(x)))-f(\varphi_0(\varphi_t(x)))\bigr) .
-$$
-:::
+The derivative of a differentiable function along the orbits of a Lipschitz field is its derivative in the direction of the field.
 
 :::{prf:proposition} Derivative along orbits
 :label: prop-derivative-along-orbits

@@ -20,16 +20,9 @@ estimate is an equality, and a field with a slightly weaker condition that has t
 
 **Conventions.** Throughout, $E$ is a real Banach space, and $J\subseteq\mathbb{R}$ is an interval. The interval $J$, and every interval
 $I\subseteq J$ on which an integral curve is considered, has more than one point. Derivatives of curves on intervals are one-sided at end
-points. For $0\leq r\leq1$ let
-
-$$
-\ell(r)=r(1-\log r)\quad\text{if }r>0,\qquad\ell(0)=0 .
-$$
-
-The function $\ell$ is continuous on $[0,1]$. Its derivative on $(0,1]$ is $-\log r\geq0$ and is decreasing. So $\ell$ is nondecreasing and
-concave, $r\leq\ell(r)\leq1$, and $\ell(r)-\ell(r')\leq\ell(r-r')$ for $0\leq r'\leq r\leq1$. An integral curve of a map
-$v\colon J\times E\to E$ on an interval $I\subseteq J$ is a curve $\gamma\colon I\to E$ with $\gamma'(t)=v(t,\gamma(t))$ for all $t\in I$,
-as in {prf:ref}`def-integral-curve`(3). For Lipschitz fields, whose evolution maps are Lipschitz, see [](#sec-time-dependent-vector-fields).
+points. An integral curve of a map $v\colon J\times E\to E$ on an interval $I\subseteq J$ is a curve $\gamma\colon I\to E$ with
+$\gamma'(t)=v(t,\gamma(t))$ for all $t\in I$, as in {prf:ref}`def-integral-curve`(3). For Lipschitz fields, whose evolution maps are
+Lipschitz, see [](#sec-time-dependent-vector-fields).
 
 (sec-ll-maps)=
 ## Log-Lipschitz maps
@@ -37,12 +30,22 @@ as in {prf:ref}`def-integral-curve`(3). For Lipschitz fields, whose evolution ma
 :::{prf:definition} Log-Lipschitz map
 :label: def-log-lipschitz-map
 
+For $0\leq r\leq1$ let
+
+$$
+\ell(r)=r(1-\log r)\quad\text{if }r>0,\qquad\ell(0)=0 .
+$$
+
 Let $Y$ and $Z$ be metric spaces with the metrics $d$, and let $C\geq0$. A map $f\colon Y\to Z$ is *log-Lipschitz* with the constant $C$ if
 
 $$
-d(f(x),f(y))\leq C\,d(x,y)\,\bigl(1-\log d(x,y)\bigr)\qquad\text{for all }x,y\in Y\text{ with }0<d(x,y)\leq1 .
+d(f(x),f(y))\leq C\,\ell(d(x,y))\qquad\text{for all }x,y\in Y\text{ with }d(x,y)\leq1 .
 $$
 :::
+
+The function $\ell$ is continuous on $[0,1]$, because $0\leq-r\log r\leq2\sqrt r$ for $0<r\leq1$. Its derivative on $(0,1]$ is
+$-\log r\geq0$ and is decreasing. So $\ell$ is nondecreasing and concave, and $r\leq\ell(r)\leq\ell(1)=1$. Since $\ell$ is concave with
+$\ell(0)=0$, we have $\ell(r)-\ell(r')\leq\ell(r-r')$ for $0\leq r'\leq r\leq1$.
 
 :::{prf:proposition} Properties of log-Lipschitz maps
 :label: prop-log-lipschitz-maps
@@ -70,7 +73,8 @@ $\sigma(t)=e^{-c(t-a)}$ and $r=B(a)$. A function that grows at most as fast as t
 :::{prf:lemma} Comparison lemma
 :label: lem-log-lipschitz-comparison
 
-Let $a\leq b$ and $c\geq0$ be real numbers, and let $u\colon[a,b]\to[0,\infty)$ be a continuous function such that
+Let $a\leq b$ and $c\geq0$ be real numbers, let $\ell$ be the function in {prf:ref}`def-log-lipschitz-map`, and let
+$u\colon[a,b]\to[0,\infty)$ be a continuous function such that
 
 $$
 \limsup_{h\downarrow0}\frac{u(t+h)-u(t)}h\leq c\,\ell(u(t))\qquad\text{for all }t\in[a,b)\text{ with }u(t)<1 .
@@ -270,7 +274,7 @@ $s,t\in I$ and $x\in E$ as soon as $\varepsilon_n<\exp(1-e^{(C+1)|I|})$.
    $|v(x)-v(y)|\leq2g(|x-y|)$ for $0<|x-y|\leq1$. Indeed, $g$ is concave with $g(x)\to0$ as $x\downarrow0$, and $g'\geq-1$. As in (1), if
    $r'\leq|x-y|$ is the distance of the nearest points of $[0,1]$, then $|v(x)-v(y)|\leq\max(g(r'),r')=g(r')$ for $r'>0$. The function $g$
    is increasing on $(0,\frac1e]$, and its values on $[\frac1e,1]$ lie between $1$ and $\frac4e<2$, so $g(r')\leq2g(|x-y|)$. Hence the
-   factor $1-\log d(x,y)$ in {prf:ref}`def-log-lipschitz-map` cannot be replaced by its square in
+   factor $1-\log r$ of $\ell(r)$ in {prf:ref}`def-log-lipschitz-map` cannot be replaced by its square in
    {prf:ref}`thm-integral-curves-of-log-lipschitz-fields`.
 :::
 
@@ -286,11 +290,11 @@ equations of the trajectories have exactly one solution for given initial values
 distance $r\leq(\frac12)^{e^{Ht}}$ have after the time $t\geq0$ a distance between $r^{e^{Ht}}$ and $r^{e^{-Ht}}$ (Propriétés I, III, and
 IV, pp. 701 and 712 of {cite}`Wolibner1933`).
 
-Bahouri and Chemin use the word log-Lipschitz in a talk of 1994 for the condition of {prf:ref}`def-log-lipschitz-map`. They attribute to
-Wolibner the theorem that a time-dependent log-Lipschitz field on $\mathbb{R}^d$ has a unique continuous flow of homeomorphisms with the
-estimate of {prf:ref}`thm-hoelder-estimate-log-lipschitz`, where the integral of the constant over the time takes the place of $C|t-s|$ (pp.
-VII-1 and VII-2 of {cite}`BahouriChemin1994`). They also construct a solution of the Euler equations in the plane whose flow at the time $t$
-is in no Hölder class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of {cite}`BahouriChemin1994`).
+Bahouri and Chemin use the word log-Lipschitz in a talk of October 1993 for the condition of {prf:ref}`def-log-lipschitz-map`. They
+attribute to Wolibner the theorem that a time-dependent log-Lipschitz field on $\mathbb{R}^d$ has a unique continuous flow of homeomorphisms
+with the estimate of {prf:ref}`thm-hoelder-estimate-log-lipschitz`, where the integral of the constant over the time takes the place of
+$C|t-s|$ (pp. VII-1 and VII-2 of {cite}`BahouriChemin1994`). They also construct a solution of the Euler equations in the plane whose flow
+at the time $t$ is in no Hölder class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of {cite}`BahouriChemin1994`).
 
 % formalisation-note
 

@@ -44,8 +44,8 @@ The divergence enters through the derivative of the determinant along a solution
 :::{prf:lemma} Derivative of the determinant
 :label: lem-derivative-of-the-determinant
 
-Let $I\subseteq\mathbb{R}$ be an interval, let $t\in I$, and let $U$ be a map from $I$ to the space of the endomorphisms of $E$ that is
-differentiable at $t$ with $U'(t)=AU(t)$ for an endomorphism $A$. Then $\det U$ is differentiable at $t$, and
+Let $I\subseteq\mathbb{R}$ be an interval with more than one point, let $t\in I$, and let $U$ be a map from $I$ to the space of the
+endomorphisms of $E$ that is differentiable at $t$ with $U'(t)=AU(t)$ for an endomorphism $A$. Then $\det U$ is differentiable at $t$, and
 
 $$
 (\det U)'(t)=\operatorname{tr}(A)\,\det U(t) .
@@ -54,7 +54,8 @@ $$
 
 :::{prf:proof}
 For $n=0$ both sides are $0$. Let $n\geq1$, let $e_1,\dots,e_n$ be a basis of $E$, and let $\omega$ be the alternating form in $n$ variables
-with $\omega(e_1,\dots,e_n)=1$ ({prf:ref}`thm-determinant-alternating-form`(3)). For $x_1,\dots,x_n\in E$ let
+with $\omega(e_1,\dots,e_n)=1$ ({prf:ref}`thm-determinant-alternating-form`(3)). It is bounded, because $E$ has finite dimension
+({prf:ref}`prop-multilinear-examples`(4)). For $x_1,\dots,x_n\in E$ let
 
 $$
 \eta(x_1,\dots,x_n)=\sum_{i=1}^n\omega(x_1,\dots,x_{i-1},Ax_i,x_{i+1},\dots,x_n) .
@@ -183,8 +184,9 @@ $$
 :::
 
 :::{prf:proof}
-Let $g(t,x)=\partial_t\psi(t,x)+D_x\psi(t,x)v(t,x)$, a continuous function whose support is contained in the support $S$ of $\psi$. For
-$x\in E$ let $c(t)=\psi(t,X(t,a)x)$. We show that $c'(t)=g(t,X(t,a)x)$. Let $z(t)=X(t,a)x$. For $t,t+h\in[a,b]$ with $h\neq0$ we have
+Let $g(t,x)=\partial_t\psi(t,x)+D_x\psi(t,x)v(t,x)$, a continuous function whose support is contained in the support $S$ of $\psi$. Since
+$S$ is compact, $g$ is bounded. For $x\in E$ let $c(t)=\psi(t,X(t,a)x)$. We show that $c'(t)=g(t,X(t,a)x)$. Let $z(t)=X(t,a)x$. For
+$t,t+h\in[a,b]$ with $h\neq0$ we have
 
 $$
 c(t+h)-c(t)=\bigl(\psi(t+h,z(t+h))-\psi(t+h,z(t))\bigr)+\bigl(\psi(t+h,z(t))-\psi(t,z(t))\bigr) .
@@ -227,7 +229,8 @@ equation for the functions $\omega_t$, which are the initial function $\omega_a$
    $\mu(\exp(tA)(B))=e^{t\operatorname{tr}A}\mu(B)$ for every Borel set $B$.
 1. Let $H\colon\mathbb{R}^m\times\mathbb{R}^m\to\mathbb{R}$ be a function of the variables $(q,p)$ of class $C^2$ with bounded second
    derivatives. The *Hamiltonian field* of $H$ is $v=(\frac{\partial H}{\partial p},-\frac{\partial H}{\partial q})$. It is of class $C^1$
-   and Lipschitz, because its derivative is bounded, and
+   and Lipschitz, because its derivative is bounded, and by the symmetry of the second derivatives
+   ({prf:ref}`thm-symmetric-second-derivative`(2))
 
    $$
    \operatorname{div}v=\sum_{i=1}^m\Bigl(\frac{\partial^2H}{\partial q_i\,\partial p_i}-\frac{\partial^2H}{\partial p_i\,\partial q_i}\Bigr)=0 .
@@ -245,22 +248,22 @@ equation for the functions $\omega_t$, which are the initial function $\omega_a$
 Liouville considered in 1838 a system of $n$ differential equations $\frac{dx_i}{dt}=P_i(t,x_1,\dots,x_n)$ and the determinant $u$ of the
 derivatives of the solutions with respect to $n$ arbitrary constants. The note proves that $\frac{du}{dt}=u\sum_i\frac{dP_i}{dx_i}$, so that
 $u$ is the exponential of the integral of the sum from $0$ to $t$ if the constants are the values of the solutions for $t=0$, and $u=1$ if
-moreover the sum is $0$ (pp. 347–349 of {cite}`Liouville1838`). The conditions on the functions $P_i$ are not stated. In 1899 Poincaré used
-the derivative of the same determinant for a field $X$ in $n$ variables that does not depend on the time. If a function $M$ satisfies
-$\sum_i\frac{d(MX_i)}{dx_i}=0$, then the integral of $M$ over a region does not change when the region moves with the field (no. 254, pp.
-41–42 of {cite}`Poincare1899`). For a positive function $M$ this is the case of {prf:ref}`thm-transport-of-densities` in which the density
-does not depend on the time.
+moreover the sum is $0$ (pp. 347–349 of {cite}`Liouville1838`). This is the formula of {prf:ref}`thm-liouville-formula` for $s=0$. The
+conditions on the functions $P_i$ are not stated. In 1899 Poincaré used the derivative of the same determinant for a field $X$ in $n$
+variables that does not depend on the time. If a function $M$ satisfies $\sum_i\frac{d(MX_i)}{dx_i}=0$, then the integral of $M$ over a
+region does not change when the region moves with the field (no. 254, pp. 41–42 of {cite}`Poincare1899`). For a positive function $M$ this
+is the case of {prf:ref}`thm-transport-of-densities` in which the density does not depend on the time.
 
 Arnold and Avez show that the flow of a smooth Hamiltonian field on $\mathbb{R}^{2n}$ preserves the volume, because the divergence of the
 field is zero, and call this statement Liouville's theorem (1.8 to 1.10, pp. 3–4 of {cite}`ArnoldAvez1968`). Lee proves for an oriented
 Riemannian manifold that the flow of a smooth vector field preserves the volume of every compact regular domain on which it is defined if
 and only if the divergence of the field is zero (Proposition 16.33, pp. 424–425 of {cite}`Lee2013`).
 
-For fields that are not Lipschitz, transport equations are used to define a flow. In a talk of 1989 DiPerna and Lions report on such a
-result for a bounded regular domain and a field that is tangent to the boundary, has integrable first weak derivatives, and has a bounded
-divergence. There is exactly one flow, defined for almost every starting point, for which the image of the volume under every time map is at
-most a multiple of the volume. The proofs rest on the study of the transport equations (pp. XIV-1 and XIV-2, Théorème 1 of
-{cite}`DiPernaLions1989Seminar`).
+For fields that are not Lipschitz, transport equations are used to define a flow. The report of a talk of February 1989 on joint work of
+DiPerna and Lions states such a result for a bounded regular domain and a field that is tangent to the boundary, has integrable first weak
+derivatives, and has a bounded divergence. There is exactly one flow, defined for almost every starting point, for which the image of the
+volume under every time map is at most a multiple of the volume. The proofs rest on the study of the transport equations (pp. XIV-1 and
+XIV-2, Théorème 1 of {cite}`DiPernaLions1989Seminar`).
 
 % formalisation-note
 

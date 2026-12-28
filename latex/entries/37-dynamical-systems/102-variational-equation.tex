@@ -167,7 +167,7 @@ next theorem shows first that this equation has a solution $W$, and then that $W
 
 \begin{theorem}[Derivative with respect to parameters]\label{thm:derivative-with-respect-to-parameters}
 \uses{def:class-c0k, def:time-dependent-lipschitz-field}
-Let $P$ be an open subset of a real Banach space $Q$. Let $f\colon J\times P\times E\to E$ be of class $C^{0,1}$ as a map of $t\in J$ and
+Let $P$ be an open subset of a real normed space $Q$. Let $f\colon J\times P\times E\to E$ be of class $C^{0,1}$ as a map of $t\in J$ and
 $(p,y)\in P\times E$, and let $\kappa\colon J\to[0,\infty)$ be a continuous function with $\|f(t,p,y)-f(t,p,z)\|\leq\kappa(t)\|y-z\|$ for
 all $t\in J$, $p\in P$, and $y,z\in E$. Let $s\in J$, and let $\xi\colon P\to E$ be of class $C^1$. For $p\in P$ let
 $y(\cdot,p)\colon J\to E$ be the curve with
@@ -186,7 +186,7 @@ W'(t)=D_yf(t,p,y(t,p))\,W(t)+D_pf(t,p,y(t,p))\quad\text{for all }t\in J\\
 
 \begin{proof}
 \uses{thm:integral-curves-of-time-dependent-fields, prop:comparison-with-integral-curves, lem:rules-for-class-c0k,
-  thm:mean-value-inequality-normed, thm:partial-derivatives}
+  prop:operator-space-complete, thm:mean-value-inequality-normed, thm:partial-derivatives}
 The curves $y(\cdot,p)$ exist and are unique by Theorem~\ref{thm:integral-curves-of-time-dependent-fields}. Let $p_0\in P$, let
 $I\subseteq J$ be a compact interval with $s\in I$, and let $C=\exp\int_I\kappa(r)\,dr$.
 
@@ -201,9 +201,10 @@ to $0$ as $p\to p_0$, uniformly for $t\in I$. Since $t\mapsto y(t,p_0)$ is conti
 $J$ that is contained in such an interval $I$, the map $y$ is continuous.
 
 \emph{The linearised equation.} The maps $A(t,p)=D_yf(t,p,y(t,p))$ and $B(t,p)=D_pf(t,p,y(t,p))$ with values in $B(E)$ and $B(Q,E)$ are
-continuous on $J\times P$, and $\|A(t,p)\|\leq\kappa(t)$. So $(t,W)\mapsto A(t,p)W+B(t,p)$ is a field over $J$ on the Banach space $B(Q,E)$
-with the Lipschitz rate $\kappa$. Let $W(\cdot,p)$ be its integral curve with $W(s,p)=D\xi(p)$. By the first part of the proof, applied to
-this field with the parameter $p$, the map $W\colon J\times P\to B(Q,E)$ is continuous.
+continuous on $J\times P$, and $\|A(t,p)\|\leq\kappa(t)$. The space $B(Q,E)$ is a Banach space, because $E$ is one
+(Proposition~\ref{prop:operator-space-complete}). So $(t,W)\mapsto A(t,p)W+B(t,p)$ is a field over $J$ on $B(Q,E)$ with the Lipschitz rate
+$\kappa$. Let $W(\cdot,p)$ be its integral curve with $W(s,p)=D\xi(p)$. By the first part of the proof, applied to this field with the
+parameter $p$, the map $W\colon J\times P\to B(Q,E)$ is continuous.
 
 \emph{The derivative.} We write $y_0(t)=y(t,p_0)$ and $W_0(t)=W(t,p_0)$. For small $q\in Q$ let $\gamma(t)=y_0(t)+W_0(t)q$. Then
 \[
@@ -257,7 +258,7 @@ of class $C^j$ with $j<k$, then $\partial_ty$ is of class $C^j$, because $f$ is 
 The initial value is now the only parameter. The derivative with respect to the initial time follows from the composition rule.
 
 \begin{theorem}[Variational equation]\label{thm:variational-equation}
-\uses{def:evolution-family, def:class-c0k, thm:linear-time-dependent-equations}
+\uses{def:evolution-family, def:class-c0k, def:higher-frechet-derivatives, def:operator-norm}
 Let $1\leq k\leq\infty$, and let $v\colon J\times E\to E$ be a field over $J$ of class $C^{0,k}$ with the evolution family $X$.
 \begin{enumerate}
 \item Every map $X(t,s)\colon E\to E$ is bijective and of class $C^k$, and so is its inverse. For every $s\in J$ the map
@@ -342,7 +343,8 @@ At a rest point of a field that does not depend on the time the variational equa
 exponential.
 
 \begin{proposition}[Linearisation at a rest point]\label{prop:linearisation-at-a-rest-point}
-\uses{def:evolution-family, def:class-c0k, thm:linear-time-dependent-equations, thm:flow-of-a-lipschitz-field, def:banach-exponential}
+\uses{def:evolution-family, def:class-c0k, def:higher-frechet-derivatives, thm:linear-time-dependent-equations,
+  thm:flow-of-a-lipschitz-field, def:banach-exponential}
 \begin{enumerate}
 \item Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$, and let $x_0\in E$ with $v(t,x_0)=0$ for all $t\in J$.
   Then $X(t,s)x_0=x_0$, and $D(X(t,s))(x_0)$ is the propagator of $A(t)=D_xv(t,x_0)$. In particular, if $v$ does not depend on the time and
@@ -373,21 +375,25 @@ So the curves are integral curves of $v$. Near $x_0$ we have $D_x\tilde v=D_xv$,
 Theorem~\ref{thm:variational-equation}(1) for $\tilde v$.
 \end{proof}
 
+In (2) the finite dimension of $E$ is used only for the function $\chi$ and for the compactness of its support.
+
 \subsection{Complete vector fields on manifolds}\label{sec:ve-manifolds}
 
 Vector fields on a smooth manifold, their integral curves, and complete fields are those of Page~\ref{sec:vector-fields-integral-curves}
-(Definitions~\ref{def:vector-field-manifold} and~\ref{def:integral-curve-manifold}). There the velocities of a smooth action of the real
-line are shown to form a complete vector field. The converse needs that the integral curves depend smoothly on the starting point, and this
-follows from the case of $\mathbb{R}^n$. A smooth action of $\mathbb{R}$ on $M$ is a smooth map $\theta\colon\mathbb{R}\times M\to M$ with
-$\theta(0,p)=p$ and $\theta(s,\theta(t,p))=\theta(s+t,p)$. It is a flow, and we write $\theta_t(p)=\theta(t,p)$.
+(Definitions~\ref{def:vector-field-manifold} and~\ref{def:integral-curve-manifold}). There it is shown that the velocities of a smooth
+action of the real line, which is defined in the next theorem, form a complete vector field. The converse needs that the integral curves
+depend smoothly on the starting point, and this follows from the case of $\mathbb{R}^n$.
 
 \begin{theorem}[Complete vector fields and smooth flows]\label{thm:complete-fields-and-smooth-flows}
 \uses{def:integral-curve-manifold, def:vector-field-manifold, def:smooth-map-manifolds, def:derivative-smooth-map}
-Let $M$ be a smooth manifold, let $X$ be a complete vector field on $M$, and for $p\in M$ let $t\mapsto\theta_t(p)$ be the integral curve
-$\mathbb{R}\to M$ of $X$ that starts at $p$. Then $(t,p)\mapsto\theta_t(p)$ is a smooth action of $\mathbb{R}$ on $M$. Every $\theta_t$ is a
-diffeomorphism of $M$ with the inverse $\theta_{-t}$, and $d(\theta_t)_pX_p=X_{\theta_t(p)}$ for all $t\in\mathbb{R}$ and $p\in M$. The map
-that takes $X$ to $\theta$ is a bijection from the set of the complete vector fields on $M$ onto the set of the smooth actions of
-$\mathbb{R}$ on $M$. Its inverse takes $\theta$ to the field of the velocities of the curves $t\mapsto\theta_t(p)$ at $t=0$.
+Let $M$ be a smooth manifold. A \emph{smooth action} of $\mathbb{R}$ on $M$ is a smooth map $\theta\colon\mathbb{R}\times M\to M$,
+$(t,p)\mapsto\theta_t(p)$, with $\theta_0(p)=p$ and $\theta_s(\theta_t(p))=\theta_{s+t}(p)$ for all $s,t\in\mathbb{R}$ and $p\in M$.
+
+Let $X$ be a complete vector field on $M$, and for $p\in M$ let $t\mapsto\theta_t(p)$ be the integral curve $\mathbb{R}\to M$ of $X$ that
+starts at $p$. Then $(t,p)\mapsto\theta_t(p)$ is a smooth action of $\mathbb{R}$ on $M$. Every $\theta_t$ is a diffeomorphism of $M$ with
+the inverse $\theta_{-t}$, and $d(\theta_t)_pX_p=X_{\theta_t(p)}$ for all $t\in\mathbb{R}$ and $p\in M$. The map that takes $X$ to $\theta$
+is a bijection from the set of the complete vector fields on $M$ onto the set of the smooth actions of $\mathbb{R}$ on $M$. Its inverse
+takes $\theta$ to the field of the velocities of the curves $t\mapsto\theta_t(p)$ at $t=0$.
 \end{theorem}
 
 \begin{proof}
@@ -416,7 +422,7 @@ $(-\varepsilon,\varepsilon)\times V$. Let $m\geq1$ be an integer with $|t_0|/m<\
 $0\leq j\leq m$ the map $\theta_{jh}$ is smooth on a neighbourhood of $p_0$. For $j=0$ this is clear. If it holds for $j<m$, then
 $\theta_{jh}(p_0)\in C$, so $\theta_{jh}$ maps a neighbourhood of $p_0$ into $V$, and $\theta_{(j+1)h}=\theta_h\circ\theta_{jh}$ is smooth
 on it. So $\theta_{t_0}$ is smooth near $p_0$ and maps a neighbourhood $N'$ of $p_0$ into $V$. For $|t-t_0|<\varepsilon$ and $p\in N'$ we
-have $\theta(t,p)=\theta(t-t_0,\theta_{t_0}(p))$, and this is a smooth function of $(t,p)$ near $(t_0,p_0)$.
+have $\theta_t(p)=\theta_{t-t_0}(\theta_{t_0}(p))$, and this is a smooth function of $(t,p)$ near $(t_0,p_0)$.
 
 So $\theta$ is a smooth action, and $\theta_{-t}$ is the inverse of $\theta_t$. The curve
 $s\mapsto\theta_t(\theta_s(p))=\theta_s(\theta_t(p))$ has at $s=0$ the velocity $d(\theta_t)_pX_p$, and also $X_{\theta_t(p)}$. By
@@ -424,8 +430,8 @@ Proposition~\ref{prop:smooth-global-flows} every smooth action comes in this way
 For the action $\theta$ of $X$ this field is $X$. So the two maps are inverse to each other.
 \end{proof}
 
-On a compact manifold every vector field is complete (Corollary~\ref{cor:complete-vector-fields}(2)), so the smooth actions of $\mathbb{R}$
-correspond to all vector fields.
+A smooth action of $\mathbb{R}$ is a flow in the sense of Definition~\ref{def:topological-flow}. On a compact manifold every vector field is
+complete (Corollary~\ref{cor:complete-vector-fields}(2)), so the smooth actions of $\mathbb{R}$ correspond to all vector fields.
 
 \begin{example}[Linear fields, fields on the line, and a field with a corner]\label{ex:variational-equation}
 \uses{thm:derivative-of-a-flow, thm:linear-time-dependent-equations, ex:flows-of-lipschitz-fields}
@@ -443,15 +449,15 @@ correspond to all vector fields.
 
 \history
 
-Poincaré gave the variational equation its name in 1892, in the first volume of the book on celestial mechanics. Beside a solution
-$\varphi(t)$ of a system $\frac{dx_i}{dt}=X_i(x_1,\dots,x_n)$ he considers a solution $\varphi(t)+\xi$ that differs little from it, neglects
-the squares of the $\xi_i$, and calls the resulting linear equations for $\xi$ the \emph{équations aux variations}
-\cite[no.~53, pp.~162--163]{Poincare1892}. If the solutions depend on constants, then the derivatives with respect to these constants solve
-the variational equations \cite[no.~54, p.~163]{Poincare1892}. This is Theorem~\ref{thm:derivative-of-a-flow}(2), if it is known that the
-derivatives exist.
+In a memoir of 1890 on the problem of three bodies Poincaré considers beside a periodic solution $\varphi(t)$ of a system
+$\frac{dx_i}{dt}=X_i$ in $n$ unknown functions a solution $\varphi(t)+\xi$, neglects the squares of the $\xi_i$, and calls the resulting
+linear equations for $\xi$ the \emph{équations aux variations} \cite[\S10, p.~97]{Poincare1890TroisCorps}. The first volume of the book on
+celestial mechanics, of 1892, forms them for an arbitrary solution \cite[no.~53, pp.~162--163]{Poincare1892}. If the solutions depend on
+constants, then the derivatives with respect to these constants solve the variational equations \cite[no.~54, p.~163]{Poincare1892}. This is
+Theorem~\ref{thm:derivative-of-a-flow}(2), if it is known that the derivatives exist.
 
-Two papers of 1896 prove this without the assumption that the given functions are analytic, for one equation $y'=f(x,y)$. Picard assumes
-that $f$ is continuous and has partial derivatives of the first two orders with respect to $y$, and shows that the solution has continuous
+Two works of 1896 prove this without the assumption that the given functions are analytic, for one equation $y'=f(x,y)$. Picard assumes that
+$f$ is continuous and has partial derivatives of the first two orders with respect to $y$, and shows that the solution has continuous
 partial derivatives of the first order with respect to the initial values $x_0$ and $y_0$ \cite[Section~7, pp.~363--366]{Picard1896}.
 Bendixson assumes only that $f$ and $\partial f/\partial y$ are continuous. The derivative of the solution with respect to $y_0$ is the
 exponential of the integral of $\partial f/\partial y$ along the solution, and the derivative with respect to $x_0$ is the product of this
@@ -460,8 +466,9 @@ and~(3) in dimension one. In a note of 1900 Hadamard gives a short proof for sys
 the given functions satisfy the conditions of the existence theorem. The difference quotients of the solutions satisfy a differential
 equation that depends continuously on the increment, also where the increment is $0$, and there it is the linear system
 \cite[pp.~64--66]{Hadamard1900}. In 1919 Gronwall proved for systems whose right sides have continuous partial derivatives with respect to
-the unknown functions and to a parameter that the solutions are differentiable with respect to the parameter and to the initial values. The
-proof uses the inequality that is now called Grönwall's inequality \cite[pp.~292--295]{Gronwall1919}.
+the unknown functions and to a parameter that the solutions are differentiable with respect to the parameter and to the initial values, if
+it is known that they exist and are unique in the region considered. The proof uses the inequality that is now called Grönwall's inequality
+\cite[pp.~292--296]{Gronwall1919}.
 
 For fields of class $C^p$ on open subsets of Banach spaces, with $p\geq1$, Lang proves that the local flow is of class $C^p$ and that its
 derivative solves the linearised equation, by an induction that uses linear equations with parameters

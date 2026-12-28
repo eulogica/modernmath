@@ -1,10 +1,10 @@
 \section{Time-dependent Lipschitz vector fields}\label{sec:time-dependent-vector-fields}
 
-A time-dependent vector field on a Banach space that is continuous in the time and Lipschitz in the space variable has exactly one integral
-curve through every point at every time, and this curve exists for all times at which the field is defined. In other words, the
-non-autonomous differential equation $x'=v(t,x)$ has exactly one solution with a given value at a given time. The maps $X(t,s)$ that take
-the position at the time $s$ to the position at the time $t$ form the evolution family of the field. For example, the equation
-$x'=-x+\cos t$ on the real line has the evolution family
+A time-dependent vector field on a Banach space that is continuous in the time, and Lipschitz in the space variable with a constant that
+depends continuously on the time, has exactly one integral curve through every point at every time. This curve exists for all times at which
+the field is defined. In other words, the non-autonomous differential equation $x'=v(t,x)$ has exactly one solution with a given value at a
+given time. The maps $X(t,s)$ that take the position at the time $s$ to the position at the time $t$ form the evolution family of the field.
+For example, the equation $x'=-x+\cos t$ on the real line has the evolution family
 \[
 X(t,s)x=e^{s-t}x+\tfrac12(\cos t+\sin t)-\tfrac12e^{s-t}(\cos s+\sin s).
 \]
@@ -95,8 +95,8 @@ to $\gamma(t)$, where $\gamma\colon J\to E$ is the integral curve of $v$ with $\
 \emph{evolution family} of $v$.
 \end{definition}
 
-The evolution family is also called the two-parameter flow, or the process, of the differential equation $x'=v(t,x)$. If the field does not
-depend on the time, then $X(t,s)$ depends only on $t-s$, and the maps $X(t,0)$ form the flow of the field
+The evolution family is also called the two-parameter flow, or the process, of the differential equation $x'=v(t,x)$. If $J=\mathbb{R}$ and
+the field does not depend on the time, then $X(t,s)$ depends only on $t-s$, and the maps $X(t,0)$ form the flow of the field
 (Theorem~\ref{thm:flow-of-a-lipschitz-field}).
 
 \begin{theorem}[Composition rule and integral equation]\label{thm:evolution-family}
@@ -406,6 +406,17 @@ point of $P_s$, so $\eta(s)=\gamma(s)$, and $\eta=\gamma$.
   is $t\mapsto\frac x{1-tx}$. It exists only for $t<\frac1x$, and no integral curve on $\mathbb{R}$ has the value $x$ at $0$
   (Example~\ref{ex:vector-fields}(2)). The field $v(t,x)=2\sqrt{|x|}$ has no Lipschitz rate either, and two of its integral curves on
   $\mathbb{R}$ with the value $0$ at $0$ are the zero curve and the curve that is $t^2$ for $t\geq0$ and $0$ for $t<0$.
+\item It is not enough that every map $x\mapsto v(t,x)$ is Lipschitz. On $\mathbb{R}$ over $\mathbb{R}$ let $v(t,x)=0$ for $t\leq0$, and for
+  $t>0$ let
+  \[
+  v(t,x)=\frac{2x}t\quad\text{if }|x|\leq t^2,\qquad v(t,x)=\frac{2tx}{|x|}\quad\text{if }|x|>t^2 .
+  \]
+  For $t>0$ the map $x\mapsto v(t,x)$ is continuous, linear with the slope $\frac2t$ on $[-t^2,t^2]$, and constant on each side of this
+  interval. So its smallest Lipschitz constant is $\frac2t$. This number is not bounded as $t\downarrow0$, and hence $v$ has no Lipschitz
+  rate. The field is continuous on $\mathbb{R}\times\mathbb{R}$. For $t>0$ this is clear, because the two formulas agree if $|x|=t^2$, and
+  at the points with $t\leq0$ it follows from $|v(t,x)|\leq2\max(t,0)$. Let $|c|\leq1$, and let $\gamma(t)=ct^2$ for $t\geq0$ and
+  $\gamma(t)=0$ for $t<0$. For $t>0$ we have $|\gamma(t)|\leq t^2$ and $\gamma'(t)=2ct=v(t,\gamma(t))$, and for $t\leq0$ we have
+  $\gamma'(t)=0=v(t,\gamma(t))$. So all these curves are integral curves of $v$ on $\mathbb{R}$ with the value $0$ at $0$.
 \item In Theorem~\ref{thm:nagumo-invariant-closed-sets} the set $F$ has to be closed. For $v(t,x)=1$ on $\mathbb{R}$ over $\mathbb{R}$ the
   set $[0,1)$ satisfies (b), but not (a). The condition concerns only positive times: for $v(t,x)=-x$ the closed set $[-1,1]$ satisfies (a),
   but $X(t,s)$ does not map it into itself if $t<s$.
@@ -414,13 +425,17 @@ point of $P_s$, so $\eta(s)=\gamma(s)$, and $\eta=\gamma$.
 
 \history
 
-The history of the theorems on existence and uniqueness that are used here is on Page~\ref{sec:picard-lindelof}. In 1899, in the third
-volume of the book on celestial mechanics, Poincaré considers a field in space, not depending on the time, whose integral curves turn around
-an axis with a positive angular velocity. The angle $\omega$ becomes the independent variable, so that two equations with the period $2\pi$
-in $\omega$ remain. If the curve through a point $M_0$ of a half-plane that is bounded by the axis meets this half-plane again for the first
-time at $M_1$, then $M_1$ is called the consequent of $M_0$ \cite[no.~305, pp.~175--177]{Poincare1899}. A periodic solution that turns once
-around the axis in its period gives a point that is its own consequent \cite[no.~307, pp.~178--179]{Poincare1899}. The map that takes a
-point to its consequent is the return map of Theorem~\ref{thm:return-map-of-a-periodic-field} for these equations.
+The history of the theorems on existence and uniqueness that are used here is on Page~\ref{sec:picard-lindelof}. In 1882 Poincaré considers
+the integral curves of a differential equation in two variables, and an algebraic arc that is without contact with them. If the half of an
+integral curve that leaves a point $M_0$ of the arc to a given side meets the arc again at $M_1$, before it has passed through a singular
+point, then $M_1$ is called the consequent of $M_0$. The integral curve is closed if $M_1=M_0$, and otherwise it is a spiral
+\cite[pp.~252--254, Théorème~XI]{Poincare1882Courbes}. In 1899, in the third volume of the book on celestial mechanics, Poincaré considers a
+field in space, not depending on the time, whose integral curves turn around an axis with a positive angular velocity. The angle $\omega$
+becomes the independent variable, so that two equations with the period $2\pi$ in $\omega$ remain. If the curve through a point $M_0$ of a
+half-plane that is bounded by the axis meets this half-plane again for the first time at $M_1$, then $M_1$ is again called the consequent of
+$M_0$ \cite[no.~305, pp.~175--177]{Poincare1899}. A periodic solution that turns once around the axis in its period gives a point that is
+its own consequent \cite[no.~307, pp.~178--179]{Poincare1899}. The map that takes a point to its consequent is the return map of
+Theorem~\ref{thm:return-map-of-a-periodic-field} for these equations.
 
 In 1915 Perron used regions that a solution need not leave to prove the existence of solutions. The paper considers one equation $y'=f(x,y)$
 with a function $f$ that is continuous for $x_0\leq x\leq X$ and $\omega_1(x)\leq y\leq\omega_2(x)$. The bounds are continuous functions
@@ -434,8 +449,8 @@ is Lipschitz in the space variable there is only one integral curve through a po
 Theorem~\ref{thm:nagumo-invariant-closed-sets}. Bony proved in 1969 for a Lipschitz field on an open subset of $\mathbb{R}^n$ that an
 integral curve which meets a relatively closed set $F$ stays in $F$ if the field is orthogonal to all exterior normals of $F$
 \cite[Définition~2.2 and Théorème~2.1, p.~280]{Bony1969}. For a closed subset $M$ of a Banach space and a bounded continuous field that is
-the sum of a field with a one-sided Lipschitz condition and a field with a Lipschitz condition for the measure of non-compactness, a report
-of Herzog and Volkmann of 2018 states that condition (b) implies the existence of solutions with values in $M$
+the sum of a field with a one-sided Lipschitz condition and a field with a Lipschitz condition for the measure of non-compactness, a
+preprint of Herzog and Volkmann of 2018 states that condition (b) implies the existence of solutions with values in $M$
 \cite[Theorem~1, p.~1]{HerzogVolkmann2018}.
 
 Lang reduces fields of class $C^p$ that depend on the time to fields that do not, by adding time as a coordinate \cite[p.~71]{Lang1999}. Lee
@@ -453,6 +468,6 @@ constant $K$, on the real line in \nolinkurl{Nonautonomous.lean} in the same dir
 the file \nolinkurl{Interval.lean} treats families of maps $\varphi_t$ on $[a,b]$ whose trajectories are integral curves of the field and
 for which $\varphi_a$ is the identity. Time as a coordinate and the return map are in \nolinkurl{TimeDependent.lean} and
 \nolinkurl{Periodic/Basic.lean} in that directory, for fields that are Lipschitz in the time and the space variable together. For closed
-convex sets the criterion of Theorem~\ref{thm:nagumo-invariant-closed-sets} is in \nolinkurl{TauCeti/Analysis/ODE/ConvexInvariance.lean},
-where the condition says that the field takes its values in the tangent cones of the set. The criterion for arbitrary closed sets is not
-formalised there.
+convex sets in Hilbert spaces and in normed spaces of finite dimension the criterion of Theorem~\ref{thm:nagumo-invariant-closed-sets} is in
+\nolinkurl{TauCeti/Analysis/ODE/ConvexInvariance.lean}, where the condition says that the field takes its values in the tangent cones of the
+set. The criterion for arbitrary closed sets is not formalised there.
