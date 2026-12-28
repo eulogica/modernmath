@@ -2867,6 +2867,381 @@ thm:exact-functors-and-ext:
       The case of objects of the derived category in part (1) is not stated.
     checked: 2026-12-27
 
+def:double-complex:
+  - decl: [HomologicalComplex₂, HomologicalComplex₂.flip, HomologicalComplex₂.shiftFunctor₁, HomologicalComplex₂.shiftFunctor₂]
+    match: definition
+    note: >-
+      A double complex is a complex of complexes, for differentials of any
+      shape. The shape of the text is ComplexShape.up ℤ in both directions,
+      and K.X p is the column with the index p. The flip is the transposed
+      double complex. The two shift functors change one index each. In the
+      second one the signs belong to the shift of the columns. The condition
+      on the diagonals is not a definition in Mathlib.
+    checked: 2026-12-28
+
+def:total-complex:
+  - decl: [HomologicalComplex₂.HasTotal, HomologicalComplex₂.total, HomologicalComplex₂.ιTotal, HomologicalComplex₂.total.map, HomologicalComplex₂.totalFunctor]
+    match: definition
+    note: >-
+      HasTotal says that the direct sums exist. The signs are given by a
+      TotalComplexShape. For complexes indexed by ℤ the differential on the
+      summand with the indices p and q is d₁ + (-1)ᵖ d₂, as in the text.
+    checked: 2026-12-28
+
+prop:properties-of-total-complexes:
+  - decl: [HomologicalComplex₂.totalFlipIso, HomologicalComplex₂.ιTotal_totalFlipIso_f_hom, HomologicalComplex₂.totalShift₁Iso, HomologicalComplex₂.totalShift₂Iso, HomologicalComplex₂.totalShift₁Iso_hom_naturality, HomologicalComplex₂.totalShift₂Iso_hom_naturality, HomologicalComplex₂.totalShift₁Iso_trans_totalShift₂Iso]
+    match: partial
+    note: >-
+      The first two declarations are part (2). The other ones are parts (3)
+      and (4) for the shifts in one variable, with the sign (-1)ᵏˡ between
+      the two composites. The naturality in part (2) and the exact sequence
+      of part (1) are not stated in Mathlib.
+    checked: 2026-12-28
+  - decl: [HomologicalComplex₂.totalShortComplex_shortExact, HomologicalComplex₂.totalShortComplex_shortExact_of_hasExactColimitsOfShape, HomologicalComplex₂.total_map_flip_totalFlipIso_hom]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for sequences that split in every bidegree, or for
+      categories in which the direct sums in question are exact. The text
+      assumes finite diagonals. The last declaration is the naturality in
+      part (2).
+    checked: 2026-12-28
+
+thm:quasi-isomorphisms-and-total-complexes:
+  - decl: [HomologicalComplex₂.quasiIso_total_map_of_finite_antidiagonals, HomologicalComplex₂.acyclic_total_of_finite_antidiagonals, HomologicalComplex₂.quasiIso_totalAugmentation_of_rows]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2), for double complexes with finite diagonals as in
+      the text. The condition on the rows is stated for the flipped double
+      complex. The last declaration is the second case of part (3) for chain
+      complexes with indices in ℕ.
+    checked: 2026-12-28
+
+def:bifunctor-on-complexes:
+  - decl: [CategoryTheory.Functor.mapBifunctorHomologicalComplex, HomologicalComplex.mapBifunctor, HomologicalComplex.mapBifunctorMap]
+    match: definition
+    note: >-
+      The double complex, its total complex, and the morphism that two
+      morphisms of complexes induce, for complexes of any shape.
+    checked: 2026-12-28
+
+thm:bifunctors-on-complexes:
+  - decl: [HomologicalComplex.mapBifunctorMapHomotopy₁, HomologicalComplex.mapBifunctorMapHomotopy₂, CochainComplex.mapBifunctorShift₁Iso, CochainComplex.mapBifunctorShift₂Iso, CochainComplex.mapBifunctorShift₁Iso_trans_mapBifunctorShift₂Iso]
+    match: partial
+    note: >-
+      Part (1) for one variable at a time, and part (2) for one variable at
+      a time, with the sign between the two composites. The functor on the
+      homotopy categories and parts (3) and (4) are not stated.
+    checked: 2026-12-28
+  - decl: HomologicalComplex₂.totalMappingConeIso
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for the first variable, stated for any morphism of double
+      complexes: the cone of the morphism of total complexes is the total
+      complex of the cone.
+    checked: 2026-12-28
+
+cor:bifunctors-and-quasi-isomorphisms:
+  - decl: [CochainComplex.isKFlat_of_boundedAbove_flat, CochainComplex.isKFlat_of_bounded_flat, CochainComplex.isKFlat_iff_quasiIso_id_tensorHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a tensor product in an abelian monoidal category. A
+      complex of flat objects that is bounded above, or bounded, is K-flat,
+      and tensoring with a K-flat complex preserves quasi-isomorphisms. The
+      other complexes need not be bounded there. The case of complexes that
+      are bounded below is not covered.
+    checked: 2026-12-28
+
+def:tensor-product-of-complexes:
+  - decl: [HomologicalComplex.tensorObj, HomologicalComplex.ιTensorObj, HomologicalComplex.tensorHom]
+    match: definition
+    note: >-
+      Stated for complexes in a preadditive monoidal category. For modules
+      over a commutative ring this is the tensor product of the text.
+      Modules over a ring that is not commutative are not covered.
+    checked: 2026-12-28
+
+thm:monoidal-category-of-complexes:
+  - decl: [HomologicalComplex.monoidalCategory, HomologicalComplex.associator, HomologicalComplex.leftUnitor, HomologicalComplex.rightUnitor]
+    match: partial
+    note: >-
+      Part (1), under conditions on the existence of direct sums and on
+      their compatibility with the tensor product that follow from those of
+      the text. Part (2) is not in Mathlib.
+    checked: 2026-12-28
+  - decl: [HomologicalComplex.tensorBraiding, HomologicalComplex.tensorBraiding_hom_naturality, HomologicalComplex.tensorBraiding_hom_comp_tensorBraiding_hom, TauCeti.koszulSymmetricCategory]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), for complexes in a symmetric monoidal category. The last
+      declaration is the symmetric monoidal structure, which contains the
+      compatibility with the associativity isomorphisms.
+    checked: 2026-12-28
+
+thm:functorial-left-resolutions:
+  - decl: [CategoryTheory.Abelian.LeftResolution, CategoryTheory.Abelian.LeftResolution.chainComplexFunctor, CategoryTheory.Abelian.LeftResolution.exactAt_map_chainComplex_succ, CategoryTheory.Abelian.LeftResolution.reduced, ModuleCat.projectiveResolution]
+    match: partial
+    note: >-
+      Part (1) in positive degrees, for a functor L with values in a full
+      subcategory. The functor L need not map 0 to 0, and the declaration
+      reduced replaces L by a functor with this property. The last
+      declaration is the functor of part (3) without the relation [0] = 0.
+      Part (2) on complexes is not stated.
+    checked: 2026-12-28
+
+thm:balance-of-tor:
+  - decl: [CategoryTheory.Tor, CategoryTheory.Tor', CategoryTheory.isZero_Tor_succ_of_projective, CategoryTheory.isZero_Tor'_succ_of_projective]
+    match: related
+    note: >-
+      Mathlib defines the left derived functors of the tensor product in the
+      second variable, Tor, and in the first variable, Tor′, in an abelian
+      monoidal category. It does not compare them. The last two declarations
+      give the vanishing for a projective object in the variable that is
+      derived.
+    checked: 2026-12-28
+  - decl: [TauCeti.ModCat.torIsoHomologyRight, TauCeti.ModCat.isZero_tor_succ_of_projective_right, TauCeti.ModCat.Flat.isZero_tor_succ, CategoryTheory.ShortComplex.ShortExact.tor_exact, CategoryTheory.ProjectiveResolution.totalToLeftDerivedIso]
+    source: tauceti
+    match: partial
+    note: >-
+      Stated for modules over a small preadditive category, so for modules
+      over a ring that need not be commutative. The groups are derived in
+      the left module, and the first declaration computes them from a
+      projective resolution of the right module, which is part (1) without
+      the complex P ⊗ Q. The second and the third one are part (2) for
+      projective modules and for flat left modules, and the fourth one is
+      part (4). The last one compares the total complex of two resolutions
+      with a derived functor, for functors of two variables. Part (3) is
+      not covered.
+    checked: 2026-12-28
+
+thm:kunneth-formula:
+  - decl: [HomologicalComplex.homologyKunnethShortComplexLeft_shortExact, HomologicalComplex.homologyKunnethShortComplexLeftSplitting, HomologicalComplex.mono_homologyKunneth_left, HomologicalComplex.isIso_homologyKunneth_of_flat_homology_left, CochainComplex.homologyKunnethShortComplex_shortExact, CochainComplex.homologyKunnethShortComplexSplitting]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four declarations are stated for chain complexes of modules
+      over a commutative ring. The first one is the exact sequence, when the cycles of the first
+      complex and the quotients by them are projective. If they are flat,
+      the third one gives the injectivity of the first homomorphism, and the
+      fourth one gives an isomorphism when the homology is flat as well, which
+      covers part (3). The second one is the splitting in part (2). The last
+      two are the exact sequence and its splitting for cochain complexes, as
+      in the text, with the conditions on the second complex.
+    checked: 2026-12-28
+
+def:spectral-sequence:
+  - decl: [CategoryTheory.SpectralSequence, CategoryTheory.SpectralSequence.Hom, CategoryTheory.CohomologicalSpectralSequence]
+    match: definition
+    note: >-
+      Mathlib defines spectral sequences for pages of any shape. The shape
+      of the text is CohomologicalSpectralSequence, in which the
+      differential of the page r goes from (p, q) to (p + r, q + 1 - r). The
+      isomorphisms between the homology of a page and the next page are part
+      of the data, as in the text.
+    checked: 2026-12-28
+
+prop:morphisms-of-spectral-sequences:
+  - decl: [CategoryTheory.SpectralSequence.isZero_page_X_of_le, CategoryTheory.SpectralSequence.Hom.isIso_hom_f_of_le, CategoryTheory.SpectralSequence.page_d_eq_zero_of_le, CategoryTheory.SpectralSequence.stabilisesAt_of_forall_isZero, CategoryTheory.SpectralSequence.pagePresentation, CategoryTheory.SpectralSequence.pageXIsoOfStabilises, CategoryTheory.SpectralSequence.stabilisesAt_of_firstQuadrant]
+    source: tauceti
+    match: partial
+    note: >-
+      The vanishing in part (1), part (2), and, for part (3), the vanishing
+      of the differentials between positions one of which is zero on an
+      earlier page. pagePresentation presents a later term as a subquotient
+      of the term on the first page. The last two declarations are the
+      isomorphisms in part (3) and its bound, which is stated for spectral
+      sequences that start at the page 2.
+    checked: 2026-12-28
+
+def:convergent-spectral-sequence:
+  - decl: [CategoryTheory.SpectralSequence.StabilisesAt, CategoryTheory.SpectralSequence.WeakConvergence, CategoryTheory.SpectralSequence.StrongConvergence, CategoryTheory.SpectralSequence.WeakConvergence.toStrongConvergence, TauCeti.WeaklyConvergingSpectralSequence.Hom]
+    source: tauceti
+    match: definition
+    note: >-
+      Convergence is defined with limit pages, for filtrations that need not
+      be finite. Weak convergence asks for the isomorphisms between the
+      limit terms and the graded pieces, and strong convergence also asks
+      that the filtrations are exhaustive, separated, and complete. For
+      finite filtrations weak convergence implies strong convergence, and
+      with terms that stabilise it is the notion of the text.
+    checked: 2026-12-28
+
+thm:comparison-of-convergent-spectral-sequences:
+  - decl: [TauCeti.WeaklyConvergingSpectralSequence.Hom.isIso_h_of_isFinite, CategoryTheory.SpectralSequence.WeakConvergence.prop_abutment_of_stabilisesAt, CategoryTheory.SpectralSequence.WeakConvergence.prop_abutment_of_finite, CategoryTheory.SpectralSequence.prop_page_X_of_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is part (1), for finite filtrations. In the
+      next two the class of objects need not be closed under subobjects and
+      quotients, and the condition is on the limit terms, or on the terms of
+      a page from which on they do not change. By the last one a class that
+      is closed under subobjects and quotients passes to the later pages.
+    checked: 2026-12-28
+
+prop:two-columns-and-two-rows:
+  - decl: [CategoryTheory.SpectralSequence.Convergence.twoColumnsX₁Iso, CategoryTheory.SpectralSequence.Convergence.twoColumnsX₃Iso, CategoryTheory.SpectralSequence.Convergence.twoRows_exact, CategoryTheory.SpectralSequence.Convergence.twoRows_exact_splice]
+    source: tauceti
+    match: partial
+    note: >-
+      Stated for spectral sequences that start at the page 2. The first two
+      declarations are part (2), for any two adjacent columns: they identify
+      a subobject of Hⁿ and the quotient by it with the two terms. The last
+      two are part (3). Part (1) is not one of these declarations.
+    checked: 2026-12-28
+
+thm:exact-sequence-of-low-degree:
+  - decl: [CategoryTheory.SpectralSequence.Convergence.toAbutmentOfFirstQuadrant, CategoryTheory.SpectralSequence.Convergence.fromAbutmentOfFirstQuadrant, CategoryTheory.SpectralSequence.Convergence.step_zero_eq_top_of_firstQuadrant, CategoryTheory.SpectralSequence.Convergence.fiveTerm_exact]
+    source: tauceti
+    match: partial
+    note: >-
+      Stated for spectral sequences that start at the page 2. The first
+      three declarations are the edge morphisms and the description of the
+      filtration in part (1), and the last one is part (2). The first
+      morphism of the exact sequence is a monomorphism by a further instance
+      in the same file. The statements on Hⁿ for n ≤ 0 and part (3) are not
+      among them.
+    checked: 2026-12-28
+
+def:spectral-object:
+  - decl: [CategoryTheory.Abelian.SpectralObject, CategoryTheory.Abelian.SpectralObject.Hom]
+    match: definition
+    note: >-
+      Mathlib allows any category as the index. The objects Hⁿ(i, j) are
+      functors on the arrows i ⟶ j, and the exactness is stated at the three
+      places of the sequence.
+    checked: 2026-12-28
+
+def:terms-of-a-spectral-object:
+  - decl: CategoryTheory.Abelian.SpectralObject.E
+    match: definition
+    note: >-
+      Mathlib defines the object as the homology of the short complex of
+      Proposition~\ref{prop:terms-of-a-spectral-object}(3), not as an image.
+    checked: 2026-12-28
+  - decl: CategoryTheory.Abelian.SpectralObject.EIsoImage
+    source: tauceti
+    match: definition
+    note: >-
+      The isomorphism between the object of Mathlib and the image of the
+      text.
+    checked: 2026-12-28
+
+prop:terms-of-a-spectral-object:
+  - decl: [CategoryTheory.Abelian.SpectralObject.isZero_H_obj_of_isIso, CategoryTheory.Abelian.SpectralObject.EIsoH, CategoryTheory.Abelian.SpectralObject.δ_δ]
+    match: partial
+    note: >-
+      Parts (1) and (2). In part (1) the second statement is an isomorphism.
+    checked: 2026-12-28
+  - decl: CategoryTheory.Abelian.SpectralObject.EIsoImage
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3): the homology of the short complex, which is the definition
+      in Mathlib, is isomorphic to the image.
+    checked: 2026-12-28
+
+thm:differentials-of-a-spectral-object:
+  - decl: [CategoryTheory.Abelian.SpectralObject.d, CategoryTheory.Abelian.SpectralObject.toCycles_πE_d, CategoryTheory.Abelian.SpectralObject.d_ιE_fromOpcycles, CategoryTheory.Abelian.SpectralObject.d_d, CategoryTheory.Abelian.SpectralObject.dKernelSequence_exact, CategoryTheory.Abelian.SpectralObject.dCokernelSequence_exact, CategoryTheory.Abelian.SpectralObject.dHomologyData, CategoryTheory.Abelian.SpectralObject.dHomologyIso]
+    match: general
+    note: >-
+      The index is any category instead of a partially ordered set. The
+      second and the third declaration describe d by the two morphisms δ of
+      part (1), d_d is part (2), and the last four are part (3), where the
+      kernel and the image of d are given by two exact sequences. The terms
+      are those of Mathlib, which are isomorphic to the images of the text.
+    checked: 2026-12-28
+
+thm:spectral-sequence-of-a-spectral-object:
+  - decl: [CategoryTheory.Abelian.SpectralObject.spectralSequence, CategoryTheory.Abelian.SpectralObject.coreE₂Cohomological, CategoryTheory.Abelian.SpectralObject.E₂SpectralSequence, CategoryTheory.Abelian.SpectralObject.spectralSequencePageXIso, CategoryTheory.Abelian.SpectralObject.spectralSequence_page_d_eq, CategoryTheory.Abelian.SpectralObject.spectralSequenceFirstPageXIso, CategoryTheory.Abelian.SpectralObject.spectralSequence_first_page_d_eq]
+    match: partial
+    note: >-
+      Part (2), with isomorphisms instead of equalities, for the index set ℤ
+      ∪ {-∞, ∞}. The construction is made for any numbering given by a
+      SpectralSequenceDataCore. Part (1) and the change of the numbering in
+      part (3) are not stated.
+    checked: 2026-12-28
+  - decl: [CategoryTheory.Abelian.SpectralObject.spectralSequenceMap, CategoryTheory.Abelian.SpectralObject.spectralSequenceMap_id, CategoryTheory.Abelian.SpectralObject.spectralSequenceMap_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      The functoriality in part (3), for any numbering.
+    checked: 2026-12-28
+
+thm:convergence-of-the-spectral-sequence-of-a-spectral-object:
+  - decl: [CategoryTheory.Abelian.SpectralObject.HasConvergenceBounds.of_isZero, CategoryTheory.Abelian.SpectralObject.strongConvergenceOfHasConvergenceBounds, CategoryTheory.Abelian.SpectralObject.filteredAbutment, CategoryTheory.Abelian.SpectralObject.weaklyConvergingSpectralSequenceMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The second spectral sequence, which starts at the page 2, with the
+      filtration of the text, and the morphisms of convergent spectral
+      sequences. The first declaration deduces the bounds from the vanishing
+      of the objects in the text. The spectral sequence that starts at the
+      page 1 is not stated.
+    checked: 2026-12-28
+
+thm:spectral-sequence-of-a-filtered-complex:
+  - decl: [CochainComplex.decreasingFiltrationSpectralSequence, CochainComplex.decreasingFiltrationSpectralSequenceFirstPageXIso, CochainComplex.decreasingFiltrationSpectralSequence_first_page_d_eq, CochainComplex.decreasingFiltrationSpectralSequencePageXIsoGradedOfFinite, CochainComplex.decreasingFiltrationStrongConvergenceOfBoundedAbove, CochainComplex.decreasingFiltrationSpectralSequenceMap, CochainComplex.filtrationAbutmentIso, CochainComplex.quasiIso_of_isIso_spectralSequence_page]
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral sequence with the numbering of the text, its first page
+      with the differential, and its convergence, for filtrations with the
+      same bounds in all degrees, or for complexes of modules with bounds
+      that depend on the degree. The morphisms and the comparison in part
+      (3) are stated as well, the latter for increasing filtrations. Part
+      (2) is not one of these declarations.
+    checked: 2026-12-28
+
+thm:spectral-sequences-of-a-double-complex:
+  - decl: [HomologicalComplex₂.columnFiltrationSpectralSequence, HomologicalComplex₂.columnFiltrationSpectralSequenceFirstPageXIso, HomologicalComplex₂.columnFiltrationSpectralSequence_page_two_d, HomologicalComplex₂.columnFiltrationSpectralSequenceSecondPageXIso, HomologicalComplex₂.columnFiltrationSpectralSequenceMap, HomologicalComplex₂.rowFiltrationSpectralSequence, HomologicalComplex₂.rowFiltrationSpectralSequenceFirstPageXIso, HomologicalComplex₂.rowFiltrationSpectralSequencePageXIsoEInfty, HomologicalComplex₂.rowFiltrationAbutmentIso, HomologicalComplex₂.columnFiltrationAbutmentIso]
+    source: tauceti
+    match: partial
+    note: >-
+      Stated for double complexes with homological differentials and indices
+      in ℕ, with the numbering of the pages that starts at 2. The column
+      filtration gives the first spectral sequence of the text with its
+      first two pages, up to the sign of the differential, and the row
+      filtration gives the second one with its first page. The last three
+      declarations identify the late pages of the row filtration with the
+      graded pieces of the object to which it converges, and these objects,
+      for both filtrations, with the homology of the total complex.
+    checked: 2026-12-28
+
+thm:spectral-sequence-of-a-derived-functor:
+  - decl: [CategoryTheory.Triangulated.TStructure.spectralObject, CategoryTheory.Triangulated.SpectralObject.mapHomologicalFunctor]
+    match: related
+    note: >-
+      The spectral object that the truncations of an object for a
+      t-structure define, and the spectral object that a homological functor
+      makes of it. They are used in the proof.
+    checked: 2026-12-28
+  - decl: DerivedCategory.spectralSequenceFirstPageXIso
+    source: tauceti
+    match: partial
+    note: >-
+      The second page of the spectral sequence for a homological functor on
+      the derived category. With the functor X ↦ R⁰G(X) this is the page in
+      the text. The convergence is given by the statements linked at
+      Theorem~\ref{thm:convergence-of-the-spectral-sequence-of-a-spectral-object}.
+    checked: 2026-12-28
+
+thm:grothendieck-spectral-sequence:
+  - decl: [CategoryTheory.Functor.rightDerivedCompSpectralSequence, CategoryTheory.Functor.rightDerivedCompSpectralSequenceSecondPageXIso, CategoryTheory.Functor.rightDerivedCompSpectralSequenceStrongConvergence, CategoryTheory.Functor.rightDerivedCompSpectralObjectAbutmentIso]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for an object of 𝒜, for categories with K-injective
+      resolutions. The last declaration identifies the object to which the
+      spectral sequence converges with the derived functors of the
+      composite, under the assumption that F preserves K-injective
+      complexes, which is stronger than that of the text. Part (2) follows
+      from the exact sequence of
+      Theorem~\ref{thm:exact-sequence-of-low-degree} and is not stated.
+    checked: 2026-12-28
+
 def:cartesian-square:
   - decl: [CategoryTheory.IsPullback, CategoryTheory.IsPushout]
     match: definition

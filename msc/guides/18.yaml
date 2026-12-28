@@ -213,10 +213,10 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes, the Dold–Kan correspondence, derived categories, and Ext groups
+  topics: chain complexes, the Dold–Kan correspondence, derived categories, and spectral sequences
   description: >-
     Homological algebra: chain complexes, the Dold–Kan correspondence, triangulated and
-    derived categories, derived functors, and Ext groups.
+    derived categories, derived functors, Ext groups, and spectral sequences.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
@@ -238,10 +238,16 @@
       compute its morphisms and the derived functors, and its morphisms between shifted
       objects are the [Ext groups](18-category-theory/109-ext-groups).
     - >-
+      The [total complex](18-category-theory/110-total-complexes) of a double complex gives
+      the tensor product of two complexes. A
+      [spectral sequence](18-category-theory/111-spectral-sequences) approximates the
+      cohomology of a filtered complex, of a double complex, or of a composite of derived
+      functors in successive steps.
+    - >-
       A simplicial object of an abelian category has a
       [normalised complex](18-category-theory/46-normalised-chain-complexes), which determines
       it by the [Dold–Kan correspondence](18-category-theory/47-dold-kan-correspondence).
-      This sub-area is also for homological dimension, spectral sequences, and nonabelian
+      This sub-area is also for homological dimension and nonabelian
       homological algebra.
   start:
     - heading: Complexes and their cohomology
@@ -280,6 +286,14 @@
         - entry: 18-category-theory/109-ext-groups
           text: Ext groups
           about: Extensions, long exact sequences, and computation by resolutions.
+    - heading: Double complexes and spectral sequences
+      entries:
+        - entry: 18-category-theory/110-total-complexes
+          text: Total complexes and tensor products of complexes
+          about: Double complexes, the symmetry of Tor, and the Künneth formula.
+        - entry: 18-category-theory/111-spectral-sequences
+          text: Spectral sequences
+          about: Convergence, spectral objects, and the main examples.
 18Mxx:
   title: Monoidal categories and operads
   topics: monoidal categories
