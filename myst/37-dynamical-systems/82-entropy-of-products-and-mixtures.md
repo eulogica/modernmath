@@ -346,5 +346,6 @@ compact metrisable spaces (pp. 227–228 of {cite}`KerrLi2016`).
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors), in the directory
 `TauCeti/Dynamics/Ergodic/MeasureEntropy`. The file `Prod.lean` has the entropy of products and of invariant measures on products,
 `Mixture.lean` the affinity, `FiniteBlock.lean` the estimate for orbit averages, `KernelMixture.lean` Jacobs' formula, and
-`Decomposition.lean` the formula for the ergodic components. Jacobs' formula is formalised for standard Borel spaces, and its proof there
-uses the joint law of the parameter and the point. {prf:ref}`ex-mixture-of-multiplications` is not in these files.
+`Decomposition.lean` the formula for the ergodic components. That almost every component is ergodic is in
+`TauCeti/Probability/Ergodic/Decomposition.lean`. Jacobs' formula is formalised for standard Borel spaces, and its proof there uses the
+joint law of the parameter and the point. {prf:ref}`ex-mixture-of-multiplications` is not in these files.

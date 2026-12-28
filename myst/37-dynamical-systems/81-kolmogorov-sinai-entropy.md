@@ -629,9 +629,11 @@ The formalisation links on this page point to Tau Ceti (by the Tau Ceti contribu
 `TauCeti/Dynamics/Ergodic/MeasureEntropy`. In `Basic.lean` the iterated partition of a label is `iteratedPartitionLabel`, the number
 $h_\mu(T,\xi)$ is the infimum `partitionEntropyRate`, and `measureEntropy` is the supremum over the measurable maps to $\mathbb{N}$ of
 finite entropy; every countable partition can be indexed by a subset of $\mathbb{N}$. The definitions are made for all measures and all
-maps, and the theorems assume that the map preserves a probability measure or the zero measure. The other results are in the files
-`Future.lean`, `Join.lean`, `FinitePartition.lean`, `Factor.lean`, `Iterate.lean`, `IncreasingSigmaAlgebras.lean`,
-`CountablyGenerated.lean`, `SmallPartitions.lean`, and `Predecessor.lean`. The theorem on small partitions is formalised for compact spaces,
-and the one on partitions into sets of an algebra for the union of an increasing sequence of $\sigma$-algebras. The file
-`TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean` proves that the rotations of the circle have the entropy $0$; the entropy
-of the maps $u\mapsto ku+a$ with $k\geq2$ is not in these files.
+maps, and most of the theorems assume that the map preserves a probability measure or the zero measure. The other results are in the files
+`Congr.lean`, `Future.lean`, `Join.lean`, `FinitePartition.lean`, `Factor.lean`, `Iterate.lean`, `IncreasingSigmaAlgebras.lean`,
+`CountablyGenerated.lean`, `SmallPartitions.lean`, and `Predecessor.lean`. The theorem on small partitions is formalised for finite
+partitions of compact spaces, the limit along increasing partitions for finite partitions, and the theorem on partitions into sets of an
+algebra for the union of an increasing sequence of $\sigma$-algebras. The file
+`TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean` proves that the rotations of the circle have the entropy $0$. It does not
+use partitions but the inequality between the entropy for an invariant measure and the topological entropy. The entropy of the maps
+$u\mapsto ku+a$ with $k\geq2$ is not in these files.

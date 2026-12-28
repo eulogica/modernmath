@@ -776,16 +776,21 @@ infinite entropies.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, for the function $-t\log t$, in
-`Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean` (by Rémy Degenne), and to Tau Ceti (by the Tau Ceti contributors), mostly in the
-directory `TauCeti/InformationTheory`. There a partition is given by a map to a countable set, called a label. The file
-`PartitionEntropy.lean` defines the entropy of a label and the conditional entropy of two labels, the latter by the double sum of
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the function $-t\log t$ is in
+`Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean` (by Rémy Degenne), and the entropy of a partition into two sets, as a function of the
+measure of one of them, is in `Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean` (by Adomas Baliuka). The second file also has the
+function on the right-hand side of Fano's inequality. Mathlib has no entropy of partitions. It is in Tau Ceti (by the Tau Ceti
+contributors), mostly in the directory `TauCeti/InformationTheory`. There a partition is given by a map to a countable set, called a label.
+The file `PartitionEntropy.lean` defines the entropy of a label and the conditional entropy of two labels, the latter by the double sum of
 {prf:ref}`thm-conditional-entropy-given-a-partition`, and `CondExpPartitionEntropy/Countable.lean` defines the conditional entropy given a
-$\sigma$-algebra. The values are extended nonnegative real numbers. There are also versions with real values for maps to a finite set, in
-`LabelEntropy.lean` and `CondExpPartitionEntropy.lean`. The chain rule is in `CondExpPartitionEntropy/ChainRule/Countable.lean`, the
-convergence along sequences of $\sigma$-algebras is in `CondExpPartitionEntropy/Filtration.lean` and
-`CondExpPartitionEntropy/ReverseFiltration.lean`, and the entropy for mixtures of measures is in `PartitionEntropy/Mixture.lean` and
-`PartitionEntropy/Kernel.lean`. Many of these results are stated for a probability measure or the zero measure, some for all finite
-measures. Neither library has Fano's inequality or a definition of the Rokhlin distance. Where this page uses Fano's inequality, Tau Ceti
-uses, in `PartitionEntropy/Mismatch.lean`, the entropy of the map that shows whether two labels differ, and the value of the first one if
-they do.
+$\sigma$-algebra, on every measurable space. The values are extended nonnegative real numbers. There are also versions with real values for
+maps to a finite set, in `LabelEntropy.lean` and `CondExpPartitionEntropy.lean`. The chain rule is in
+`CondExpPartitionEntropy/ChainRule/Countable.lean`, the convergence along sequences of $\sigma$-algebras is in
+`CondExpPartitionEntropy/Filtration.lean` and `CondExpPartitionEntropy/ReverseFiltration.lean`, and the entropy for mixtures of measures is
+in `PartitionEntropy/Mixture.lean` and `PartitionEntropy/Kernel.lean`. Many of these results are stated for a probability measure or the
+zero measure, some for all finite measures, and some for all measures. For decreasing $\sigma$-algebras the partition has finite entropy
+there, and the formula by regular conditional probabilities is stated for standard Borel spaces. Neither library has a definition of the
+Rokhlin distance or the bound of {prf:ref}`thm-fano-inequality` for the conditional entropy. Where this page uses this bound, Tau Ceti uses,
+in `PartitionEntropy/Mismatch.lean`, the entropy of the map that shows whether two labels differ, and the value of the first one if they do.
+The file `TauCeti/Statistics/Minimax/Fano.lean` has a form of Fano's inequality for tests between finitely many probability measures, with
+the mutual information in place of the conditional entropy.
