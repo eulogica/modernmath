@@ -352,6 +352,7 @@ The formalisation links on this page point to Tau Ceti (by the Tau Ceti contribu
 for maps that need not be ergodic is called \nolinkurl{informationRate} there. The formula for the information of an iterated partition is
 in \nolinkurl{Information.lean} in the same directory. The information function given a $\sigma$-algebra is \nolinkurl{condInformation} in
 the directory \nolinkurl{TauCeti/InformationTheory/CondExpPartitionEntropy}, which also contains the integrability of the supremum, for
-countable partitions with a larger constant than here, and the convergence along increasing $\sigma$-algebras. The proof on this page
-follows these files. The convergence for countable partitions of finite entropy and the number of the atoms in
-Corollary~\ref{cor:asymptotic-equipartition}(2) are not formalised in them.
+countable partitions with a larger constant than here, and the convergence along increasing $\sigma$-algebras, almost everywhere for
+countable partitions and in $L^1$ for finite ones. The proof of the theorem there has the same steps as the one on this page; the ergodic
+theorem for sequences of functions is in \nolinkurl{TauCeti/Probability/Ergodic/Maker.lean}. The convergence for countable partitions of
+finite entropy and the number of the atoms in Corollary~\ref{cor:asymptotic-equipartition}(2) are not formalised in these files.

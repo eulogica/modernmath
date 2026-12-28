@@ -702,8 +702,12 @@ measure.
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The files on entropy are in the directory
 `TauCeti/Dynamics/Ergodic/MeasureEntropy`: independent iterates in `Independent.lean`, Bernoulli shifts with countably many letters in
 `Bernoulli.lean`, Markov shifts in `Markov.lean`, and the Parry measure in `Parry.lean` and `Parry/TwoSided.lean`. A Markov chain is given
-there by a probability measure and a kernel on a countable space, and the Parry measure by an eigenvalue with a positive left and a positive
+there by an initial measure and a kernel on a measurable space. Its law is in `TauCeti/Probability/Process/MarkovChain.lean`, the invariance
+of this law under the shift in `TauCeti/Probability/MarkovChain/Stationary.lean`, and its two-sided extension in
+`TauCeti/Dynamics/Ergodic/NaturalExtension/Markov.lean`. The Parry measure is given by an eigenvalue with a positive left and a positive
 right eigenvector that need not be normalised; the irreducibility is only used for the existence and the uniqueness of these data. For
-irreducible matrices the positive eigenvectors are in `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`. The entropy of
-Bernoulli shifts with an arbitrary base and of Markov shifts with infinitely many letters, the Koopman operators of Bernoulli shifts, and
-{prf:ref}`ex-one-sided-bernoulli-shifts-with-the-same-entropy` are not formalised in these files.
+irreducible matrices the positive eigenvectors are in `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`. The measures of
+maximal entropy are defined in `TauCeti/Dynamics/Entropy/Pressure/Equilibrium/Basic.lean`. The characterisation of independent iterates is
+formalised for finite partitions, and the entropy of Markov shifts for finitely many letters. The entropy of Bernoulli shifts with an
+arbitrary base, the Koopman operators of Bernoulli shifts, and {prf:ref}`ex-one-sided-bernoulli-shifts-with-the-same-entropy` are not in
+these files.
