@@ -11,7 +11,9 @@ $\log_2\frac98\approx0.17$.
 This page contains, as its main results, the invariance of the Gauss measure under the Gauss map
 ({prf:ref}`thm-invariance-of-the-gauss-measure`); the ergodicity of the Gauss map ({prf:ref}`thm-ergodicity-of-the-gauss-map`), with the
 uniqueness of the Gauss measure, up to a constant factor, among the absolutely continuous invariant measures
-({prf:ref}`cor-uniqueness-of-the-gauss-measure`); the frequencies of the partial quotients of almost every number
+({prf:ref}`cor-uniqueness-of-the-gauss-measure`); the theorem that the Gauss map is mixing ({prf:ref}`thm-mixing-of-the-gauss-map`), with
+the Gauss–Kuzmin theorem, which says that the distribution, for Lebesgue measure on $[0,1)$, of what remains of a number after $n$ partial
+quotients tends to the Gauss measure ({prf:ref}`cor-gauss-kuzmin-theorem`); the frequencies of the partial quotients of almost every number
 ({prf:ref}`thm-frequencies-of-partial-quotients`); Khinchin's theorem on the geometric means of the partial quotients
 ({prf:ref}`thm-khinchin-constant`); and Lévy's theorem on the growth of the denominators of the convergents ({prf:ref}`thm-levy-constant`).
 
@@ -21,10 +23,10 @@ inverse branches of the Gauss map ({prf:ref}`prop-inverse-branches-of-the-gauss-
 the values of the Gauss measure on intervals ({prf:ref}`prop-values-of-the-gauss-measure`) and on the set of the numbers with a given first
 partial quotient ({prf:ref}`cor-gauss-measure-and-the-first-partial-quotient`), and its null sets
 ({prf:ref}`prop-null-sets-of-the-gauss-measure`); the sets of the numbers whose first partial quotients are given
-({prf:ref}`prop-cylinders-of-the-gauss-map`), and the estimate for them on which the proof of ergodicity rests
-({prf:ref}`prop-distortion-of-the-gauss-map`); the arithmetic means of the partial quotients, which tend to infinity for almost every number
-({prf:ref}`prop-arithmetic-means-of-partial-quotients`); and the Farey map, which induces the Gauss map on the interval $(\frac12,1]$ and
-preserves an infinite measure ({prf:ref}`ex-farey-map`).
+({prf:ref}`prop-cylinders-of-the-gauss-map`), the estimate for them on which the proofs of ergodicity and mixing rest
+({prf:ref}`prop-distortion-of-the-gauss-map`), and a criterion for conull sets ({prf:ref}`lem-sets-that-meet-all-cylinders`); the arithmetic
+means of the partial quotients, which tend to infinity for almost every number ({prf:ref}`prop-arithmetic-means-of-partial-quotients`); and
+the Farey map, which induces the Gauss map on the interval $(\frac12,1]$ and preserves an infinite measure ({prf:ref}`ex-farey-map`).
 
 **Conventions.** On this page $\lambda$ is Lebesgue measure on the Borel sets of $[0,1)$, and $J$ is the set of the irrational numbers in
 $(0,1)$, whose complement in $[0,1)$ is countable and therefore a null set. The floor $\lfloor t\rfloor$ of a real number $t$ is the
@@ -207,9 +209,9 @@ iterate $G^n$ stretches each of these small sets over the whole interval, and it
 :::{prf:proposition} Numbers with given first partial quotients
 :label: prop-cylinders-of-the-gauss-map
 
-Let $n\in\mathbb{N}$, let $a_1,\dots,a_n\geq1$ be integers, let $a_0=0$, let $p_{-1}=1$, $q_{-1}=0$, $p_0=0$, $q_0=1$, and let
-$p_k=a_kp_{k-1}+p_{k-2}$ and $q_k=a_kq_{k-1}+q_{k-2}$ for $1\leq k\leq n$. Let $\Delta$ be the set of the numbers $x\in J$ with $a_k(x)=a_k$
-for $1\leq k\leq n$.
+Let $J$ be the set of the irrational numbers in $(0,1)$. Let $n\in\mathbb{N}$, let $a_1,\dots,a_n\geq1$ be integers, let $p_{-1}=1$,
+$q_{-1}=0$, $p_0=0$, $q_0=1$, and let $p_k=a_kp_{k-1}+p_{k-2}$ and $q_k=a_kq_{k-1}+q_{k-2}$ for $1\leq k\leq n$. Let $\Delta$ be the set of
+the numbers $x\in J$ whose partial quotients satisfy $a_k(x)=a_k$ for $1\leq k\leq n$.
 
 1. The map $G^n$ takes $\Delta$ bijectively onto $J$, and the inverse map is the restriction to $J$ of
 
@@ -219,7 +221,7 @@ for $1\leq k\leq n$.
 
 1. The set $\Delta$ consists of the irrational numbers between $\frac{p_n}{q_n}$ and $\frac{p_n+p_{n-1}}{q_n+q_{n-1}}$, and
    $\lambda(\Delta)=\frac1{q_n(q_n+q_{n-1})}$.
-1. We have $q_n\geq2^{(n-1)/2}$ and $\lambda(\Delta)\leq2^{1-n}$.
+1. We have $q_n\geq2^{(n-1)/2}$.
 :::
 
 :::{prf:proof}
@@ -244,9 +246,10 @@ Then $y\,(q_{n-1}x-p_{n-1})=p_n-q_nx$. The two brackets are not both $0$, becaus
 $\Delta=\psi(J)$ is the set of all irrational numbers in the interval.
 
 (3) We have $q_0=1$, $q_1=a_1\geq1$ if $n\geq1$, and $q_k\geq q_{k-1}+q_{k-2}\geq2q_{k-2}$ for $2\leq k\leq n$, because the numbers
-$q_0,q_1,\dots,q_n$ do not decrease ({prf:ref}`prop-convergents-of-continued-fractions`(4)). The first inequality follows by induction, and
-the second one because $\lambda(\Delta)\leq q_n^{-2}$.
+$q_0,q_1,\dots,q_n$ do not decrease ({prf:ref}`prop-convergents-of-continued-fractions`(4)). The inequality follows by induction.
 :::
+
+By (2) and (3) we have $\lambda(\Delta)\leq q_n^{-2}\leq2^{1-n}$. So the sets $\Delta$ become arbitrarily small as $n$ grows.
 
 We call the sets $\Delta$ of this proposition, for all $n\in\mathbb{N}$ and all $a_1,\dots,a_n$, the cylinders of the Gauss map. On a
 cylinder with $n$ given partial quotients the map $G^n$ changes the proportions of sets only by a factor that is bounded independently of
@@ -255,8 +258,8 @@ $n$ and of the cylinder.
 :::{prf:proposition} Bounded distortion
 :label: prop-distortion-of-the-gauss-map
 
-Let $n\in\mathbb{N}$, let $a_1,\dots,a_n\geq1$ be integers, and let $\Delta$ be the set of the numbers $x\in J$ with $a_k(x)=a_k$ for
-$1\leq k\leq n$. For every Borel set $B\subseteq[0,1)$
+Let $n\in\mathbb{N}$, let $a_1,\dots,a_n\geq1$ be integers, and let $\Delta$ be the set of the irrational numbers $x\in(0,1)$ whose partial
+quotients satisfy $a_k(x)=a_k$ for $1\leq k\leq n$. For every Borel set $B\subseteq[0,1)$
 
 $$
 \tfrac12\,\lambda(\Delta)\,\lambda(B)\leq\lambda\big(\Delta\cap G^{-n}(B)\big)\leq2\,\lambda(\Delta)\,\lambda(B).
@@ -277,7 +280,34 @@ $\frac1{(q_n+q_{n-1})^2}\geq\frac1{2q_n(q_n+q_{n-1})}$. Here $\frac1{q_n(q_n+q_{
 :::
 
 By this proposition an invariant set $B$ of positive measure takes up at least the proportion $\frac12\lambda(B)$ of every cylinder. Since
-the cylinders become arbitrarily small, the complement of $B$ must then be a null set.
+the cylinders become arbitrarily small, the complement of $B$ must then be a null set, by the following lemma.
+
+:::{prf:lemma} Sets that meet every cylinder
+:label: lem-sets-that-meet-all-cylinders
+
+Let $B\subseteq[0,1)$ be a Borel set, and let $c>0$. Suppose that $\lambda(\Delta\cap B)\geq c\,\lambda(\Delta)$ for every cylinder
+$\Delta$, that is, for every set $\Delta$ of the irrational numbers $x\in(0,1)$ with $a_k(x)=a_k$ for $1\leq k\leq n$, where
+$n\in\mathbb{N}$ and $a_1,\dots,a_n\geq1$ are integers. Then $\lambda(B)=1$.
+:::
+
+:::{prf:proof}
+Let $E=[0,1)\setminus B$, and let $\varepsilon>0$. By {prf:ref}`thm-regularity-metrizable`(1) there is an open subset $U$ of $[0,1)$ with
+$E\subseteq U$ and $\lambda(U\setminus E)<\varepsilon$. We divide $U\cap J$ into cylinders. For $x\in J$ and $n\in\mathbb{N}$ let
+$\Delta_n(x)$ be the cylinder of the numbers in $J$ whose partial quotients $a_1,\dots,a_n$ are the same as those of $x$. By
+{prf:ref}`prop-cylinders-of-the-gauss-map`(2) and (3) it is contained in an interval of length at most $2^{1-n}$ that contains $x$. So for
+$x\in U\cap J$ there is a least $n\in\mathbb{N}$ with $\Delta_n(x)\subseteq U$, which we denote by $n(x)$. Let $\mathcal{D}$ be the family
+of the cylinders $\Delta_{n(x)}(x)$ for all $x\in U\cap J$. There are only countably many cylinders, and the union of $\mathcal{D}$ is
+$U\cap J$. Two different members of $\mathcal{D}$ are disjoint: if $z$ is a common point of the members that belong to $x$ and $y$, and if
+$n(x)\leq n(y)$, then $\Delta_{n(x)}(y)=\Delta_{n(x)}(z)=\Delta_{n(x)}(x)\subseteq U$, and so $n(y)=n(x)$ by the choice of $n(y)$, and the
+two members are equal. Hence
+
+$$
+\lambda(U\cap B)=\sum_{\Delta\in\mathcal{D}}\lambda(\Delta\cap B)\geq c\sum_{\Delta\in\mathcal{D}}\lambda(\Delta)
+=c\,\lambda(U)\geq c\,\lambda(E).
+$$
+
+Since $U\cap B=U\setminus E$, the left-hand side is less than $\varepsilon$. As $\varepsilon$ was arbitrary, $\lambda(E)=0$.
+:::
 
 :::{prf:theorem} Ergodicity of the Gauss map
 :label: thm-ergodicity-of-the-gauss-map
@@ -287,29 +317,14 @@ $0$ or $1$.
 :::
 
 :::{prf:proof}
-Let $B\subseteq[0,1)$ be a Borel set with $G^{-1}(B)=B$, and let $E=[0,1)\setminus B$. We show that $\lambda(E)\lambda(B)=0$. By
-{prf:ref}`prop-distortion-of-the-gauss-map` every cylinder $\Delta$, with $n$ given partial quotients, satisfies
+Let $B\subseteq[0,1)$ be a Borel set with $G^{-1}(B)=B$ and $\lambda(B)>0$. By {prf:ref}`prop-distortion-of-the-gauss-map` every cylinder
+$\Delta$, with $n$ given partial quotients, satisfies
 
 $$
-\lambda(\Delta\cap B)=\lambda\big(\Delta\cap G^{-n}(B)\big)\geq\tfrac12\,\lambda(\Delta)\,\lambda(B).
+\lambda(\Delta\cap B)=\lambda\big(\Delta\cap G^{-n}(B)\big)\geq\tfrac12\,\lambda(B)\,\lambda(\Delta).
 $$
 
-Let $\varepsilon>0$. By {prf:ref}`thm-regularity-metrizable`(1) there is an open subset $U$ of $[0,1)$ with $E\subseteq U$ and
-$\lambda(U\setminus E)<\varepsilon$. We divide $U\cap J$ into cylinders. For $x\in J$ and $n\in\mathbb{N}$ let $\Delta_n(x)$ be the cylinder
-of the numbers in $J$ whose partial quotients $a_1,\dots,a_n$ are the same as those of $x$. By {prf:ref}`prop-cylinders-of-the-gauss-map` it
-is contained in an interval of length at most $2^{1-n}$ that contains $x$. So for $x\in U\cap J$ there is a least $n\in\mathbb{N}$ with
-$\Delta_n(x)\subseteq U$, which we denote by $n(x)$. Let $\mathcal{D}$ be the family of the cylinders $\Delta_{n(x)}(x)$ for all
-$x\in U\cap J$. There are only countably many cylinders, and the union of $\mathcal{D}$ is $U\cap J$. Two different members of $\mathcal{D}$
-are disjoint: if $z$ is a common point of the members that belong to $x$ and $y$, and if $n(x)\leq n(y)$, then
-$\Delta_{n(x)}(y)=\Delta_{n(x)}(z)=\Delta_{n(x)}(x)\subseteq U$, and so $n(y)=n(x)$ by the choice of $n(y)$, and the two members are equal.
-Hence
-
-$$
-\lambda(U\cap B)=\sum_{\Delta\in\mathcal{D}}\lambda(\Delta\cap B)\geq\tfrac12\,\lambda(B)\sum_{\Delta\in\mathcal{D}}\lambda(\Delta)
-=\tfrac12\,\lambda(B)\,\lambda(U)\geq\tfrac12\,\lambda(B)\,\lambda(E).
-$$
-
-Since $U\cap B=U\setminus E$, the left-hand side is less than $\varepsilon$. As $\varepsilon$ was arbitrary, $\lambda(E)\lambda(B)=0$.
+Hence $\lambda(B)=1$ by {prf:ref}`lem-sets-that-meet-all-cylinders` with $c=\frac12\lambda(B)$.
 
 So $\lambda(B)$ is $0$ or $1$, and therefore $\gamma(B)=0$ or $\gamma([0,1)\setminus B)=0$ by
 {prf:ref}`prop-null-sets-of-the-gauss-measure`. By {prf:ref}`thm-invariance-of-the-gauss-measure` the map $G$ preserves $\gamma$, and by
@@ -330,6 +345,94 @@ By {prf:ref}`prop-null-sets-of-the-gauss-measure` the measure $\nu$ is absolutel
 :::
 
 The Gauss map has many other invariant probability measures, for example the point masses at its fixed points.
+
+(sec-gauss-map-mixing)=
+## Mixing
+
+Since $G$ is ergodic, the arithmetic means of the numbers $\gamma(A\cap G^{-k}(B))$ with $0\leq k<n$ converge to $\gamma(A)\gamma(B)$ as
+$n\to\infty$, for all Borel sets $A,B\subseteq[0,1)$ ({prf:ref}`thm-ergodicity-and-averages`). In fact the numbers themselves converge. The
+reason is that a set which can be described by the partial quotients from the $n$th one on, for every $n$, is a null set or conull.
+
+:::{prf:theorem} Mixing of the Gauss map
+:label: thm-mixing-of-the-gauss-map
+
+The Gauss map $G$ is mixing for the Gauss measure $\gamma$, that is, for all Borel sets $A,B\subseteq[0,1)$
+
+$$
+\gamma\big(A\cap G^{-n}(B)\big)\to\gamma(A)\,\gamma(B)\qquad\text{as }n\to\infty .
+$$
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-invariance-of-the-gauss-measure` the map $G$ preserves $\gamma$. By {prf:ref}`prop-null-sets-of-the-gauss-measure` the
+words almost everywhere and conull have the same meaning for $\gamma$ and for $\lambda$.
+
+(i) Let $C\subseteq[0,1)$ be a Borel set such that for every $n\in\mathbb{N}$ there is a Borel set $C_n$ with $C=G^{-n}(C_n)$ almost
+everywhere. We show that $C$ is a null set or conull. Let $\lambda(C)>0$, and let $n\in\mathbb{N}$. The cylinders with $n$ given partial
+quotients are disjoint, there are countably many of them, and their union is $J$. We add the upper bounds of
+{prf:ref}`prop-distortion-of-the-gauss-map` for $C_n$ over these cylinders and obtain $\lambda(C)=\lambda(G^{-n}(C_n))\leq2\,\lambda(C_n)$.
+So by the lower bound each of them satisfies
+
+$$
+\lambda(\Delta\cap C)=\lambda\big(\Delta\cap G^{-n}(C_n)\big)\geq\tfrac12\,\lambda(C_n)\,\lambda(\Delta)
+\geq\tfrac14\,\lambda(C)\,\lambda(\Delta).
+$$
+
+This holds for every $n$, and hence for all cylinders. By {prf:ref}`lem-sets-that-meet-all-cylinders` we have $\lambda(C)=1$.
+
+(ii) Let $L^2(\gamma)$ be the Hilbert space of real functions ({prf:ref}`ex-hilbert-spaces`(2)), and let $Uf=f\circ G$ for
+$f\in L^2(\gamma)$. By {prf:ref}`prop-invariant-measures-and-integrals`(2) this is a linear map of $L^2(\gamma)$ into itself that preserves
+the norm. So for $n\in\mathbb{N}$ the image $H_n$ of $U^n$ is a closed subspace, and $H_{n+1}\subseteq H_n$. The intersection
+$H=\bigcap_nH_n$ contains the constant functions. Conversely let $h$ be a Borel function in $H$. For every $n$ there is a Borel function
+$h_n$ with $h=h_n\circ G^n$ almost everywhere. For $r\in\mathbb{Q}$ the set $\{h>r\}$ is therefore equal to $G^{-n}(\{h_n>r\})$ almost
+everywhere, for every $n$, and by (i) it is a null set or conull. It follows that $h$ is equal almost everywhere to a constant, namely to
+the supremum of the numbers $r\in\mathbb{Q}$ for which $\{h>r\}$ is conull. So $H$ consists of the constant functions.
+
+(iii) The orthogonal complements $H_n^\perp$ increase with $n$, and so their union $W$ is a subspace. By
+{prf:ref}`prop-orthogonal-complement`(2) we have $W^\perp=\bigcap_nH_n^{\perp\perp}=H$, and by part (4) of this proposition the closure of
+$W$ is $W^{\perp\perp}=H^\perp$, that is, the set of the functions $g\in L^2(\gamma)$ with $\int g\,d\gamma=0$.
+
+Let $A,B\subseteq[0,1)$ be Borel sets, and let $g=1_A-\gamma(A)$. Then $g\in H^\perp$. For $\varepsilon>0$ there are therefore
+$m\in\mathbb{N}$ and $w\in H_m^\perp$ with $\|g-w\|_2<\varepsilon$. Let $n\geq m$. The function $1_B\circ G^n$ is in $H_n\subseteq H_m$, and
+so it is orthogonal to $w$. Its norm is at most $1$. By the Cauchy–Schwarz inequality ({prf:ref}`prop-cauchy-schwarz`) and the invariance of
+$\gamma$
+
+$$
+\big|\gamma\big(A\cap G^{-n}(B)\big)-\gamma(A)\,\gamma(B)\big|=\Big|\int g\cdot(1_B\circ G^n)\,d\gamma\Big|
+=\Big|\int(g-w)\cdot(1_B\circ G^n)\,d\gamma\Big|\leq\varepsilon .
+$$
+
+This holds for every $n\geq m$, and $\varepsilon$ was arbitrary.
+:::
+
+Now let a number $x$ be chosen at random in $(0,1)$, with respect to Lebesgue measure. What remains of its continued fraction after $n$
+partial quotients is the number $G^n(x)$. The next result says that the law of this number tends to the Gauss measure.
+
+:::{prf:corollary} Gauss–Kuzmin theorem
+:label: cor-gauss-kuzmin-theorem
+
+For every $t\in[0,1]$
+
+$$
+\lambda\big(\{x\in[0,1):G^n(x)<t\}\big)\to\log_2(1+t)\qquad\text{as }n\to\infty .
+$$
+:::
+
+:::{prf:proof}
+Let $f(x)=(1+x)\log2$ for $x\in[0,1)$. By {prf:ref}`thm-integration-with-density`(1) we have $\int_Bf\,d\gamma=\lambda(B)$ for every Borel
+set $B\subseteq[0,1)$. In particular $\int f\,d\gamma=1$. Since $f$ is bounded, {prf:ref}`thm-mixing-and-square-integrable-functions` for
+the action of $\mathbb{N}$ by the iterates of $G$ and for the functions $f$ and $1_B$ gives
+
+$$
+\lambda\big(G^{-n}(B)\big)=\int f\cdot(1_B\circ G^n)\,d\gamma\to\int f\,d\gamma\int1_B\,d\gamma=\gamma(B)\qquad\text{as }n\to\infty .
+$$
+
+For $B=[0,t)$ this is the claim, by {prf:ref}`prop-values-of-the-gauss-measure`.
+:::
+
+The proof shows that $\lambda(G^{-n}(B))\to\gamma(B)$ for every Borel set $B\subseteq[0,1)$. For the set $B=I_r$ of
+{prf:ref}`cor-gauss-measure-and-the-first-partial-quotient` this says that the probability that the $n$th partial quotient of a random
+number is $r$ tends to $\log_2\big(1+\frac1{r(r+2)}\big)$. The proof gives no rate of convergence.
 
 (sec-gauss-map-partial-quotients)=
 ## The partial quotients of almost every number
@@ -468,8 +571,8 @@ $$
 F(x)=\frac x{1-x}\quad\text{for }0\leq x\leq\tfrac12,\qquad F(x)=\frac{1-x}x\quad\text{for }\tfrac12<x\leq1 .
 $$
 
-Let $m$ be the measure on the Borel sets of $[0,1]$ with the density $\frac1x$ with respect to Lebesgue measure, let $A=(\frac12,1]$, and
-let $\varphi\colon[0,1)\to A$, $\varphi(u)=\frac1{1+u}$.
+Let $m$ be the measure on the Borel sets of $[0,1]$ with the density $\frac1x$ on $(0,1]$ with respect to Lebesgue measure and with
+$m(\{0\})=0$, let $A=(\frac12,1]$, and let $\varphi\colon[0,1)\to A$, $\varphi(u)=\frac1{1+u}$.
 
 1. The map $F$ preserves the infinite measure $m$, and it is conservative and ergodic for $m$.
 1. The map induced by $F$ on $A$ is conjugate to the Gauss map: $F_A(\varphi(u))=\varphi(G(u))$ for every $u\in[0,1)$. The return time of
@@ -507,12 +610,14 @@ of the Kakutani tower over the Gauss map with the height function $a_1$, and wit
 
 % history
 
-The question about the distribution of the later partial quotients goes back to Gauss. An entry of his diary of 25 October 1800 refers to
-it, according to the editors of his works (p. 552 of {cite}`Gauss1917`). In a letter to Laplace of 30 January 1812 he considers a number
-between $0$ and $1$, all values being equally probable, and the probability $P(n,x)$ that what remains of its continued fraction after $n$
-partial quotients is less than $x$. He writes that he has found by very simple arguments that $P(n,x)$ is $\frac{\log(1+x)}{\log2}$ for
-infinite $n$, and that he did not succeed in determining the difference for large finite values of $n$ (pp. 371–372 of {cite}`Gauss1917`).
-The limit is the Gauss measure of the interval $[0,x]$.
+The question about the distribution of the later partial quotients goes back to Gauss. He notes in his diary on 25 October 1800 that he has
+solved a problem of probability about continued fractions which he had once tried in vain. The editors of his works explain that it is this
+question, and print an older record of his on it, of 5 February 1799 (p. 552 of {cite}`Gauss1917`). In a letter to Laplace of 30 January
+1812 he considers a number between $0$ and $1$, all values being equally probable, and the probability $P(n,x)$ that what remains of its
+continued fraction after $n$ partial quotients is less than $x$. He writes that he has found by very simple arguments that $P(n,x)$ is
+$\frac{\log(1+x)}{\log2}$ for infinite $n$, and that he did not succeed in determining the difference for large finite values of $n$ (pp.
+371–372 of {cite}`Gauss1917`). The limit is the Gauss measure of the interval $[0,x]$, and the formula is
+{prf:ref}`cor-gauss-kuzmin-theorem`.
 
 In 1926 Knopp proved that a measurable set of irrational numbers in $(0,1)$ has measure $0$ or $1$ if, for every irrational number $x$ in
 $(0,1)$, it contains either all or none of the numbers whose expansions arise from that of $x$ by the removal of finitely many partial
@@ -521,40 +626,46 @@ the invariant sets of the Gauss map. So this is the ergodicity in {prf:ref}`thm-
 ergodic theory.
 
 The formula of Gauss was proved by Kuzmin at the congress of Bologna in 1928 (note 1, p. 178 of {cite}`Levy1929`). The printed version of
-his lecture, of 1932, has the bound $O(e^{-c\sqrt n})$ for the difference, where $c>0$ is a constant (p. 89 of {cite}`Kuzmin1932`). It
-contains the remark that the densities $\frac a{1+x}$ with a constant $a$ are reproduced by the recursion for the densities of the
-successive remainders (p. 84 of {cite}`Kuzmin1932`), which is the invariance in {prf:ref}`thm-invariance-of-the-gauss-measure`, and the
-theorem that no other Riemann integrable functions have this property (p. 89 of {cite}`Kuzmin1932`). Lévy found another proof of the formula
-independently, with a geometric rate of convergence (pp. 186–188 of {cite}`Levy1929`). He proved in the same paper that for almost every
-number the frequency of every partial quotient is the one in {prf:ref}`thm-frequencies-of-partial-quotients`, and that every finite block of
-partial quotients has the frequency given by the Gauss measure (pp. 190–192 of {cite}`Levy1929`).
+his lecture, of 1932, has the bound $O(e^{-c\sqrt n})$ for the difference, where $c>0$ is a constant (p. 89 of {cite}`Kuzmin1932`), while
+the proof on this page gives the limit alone. His paper contains the remark that the densities $\frac a{1+x}$ with a constant $a$ are
+reproduced by the recursion for the densities of the successive remainders (p. 84 of {cite}`Kuzmin1932`), which is the invariance in
+{prf:ref}`thm-invariance-of-the-gauss-measure`, and the theorem that no other Riemann integrable functions have this property (p. 89 of
+{cite}`Kuzmin1932`). Lévy found another proof of the formula independently, with a geometric rate of convergence (pp. 186–188 of
+{cite}`Levy1929`). He proved in the same paper that for almost every number the frequency of every partial quotient is the one in
+{prf:ref}`thm-frequencies-of-partial-quotients`, and that every finite block of partial quotients has the frequency given by the Gauss
+measure (pp. 190–192 of {cite}`Levy1929`).
 
 Khinchin, who signed his papers on this subject as Khintchine, proved in 1935 that for almost every number the means of
 $f(a_1),\dots,f(a_n)$ converge to the expected limit for every nonnegative function $f$ with $f(r)=O(r^{1-\delta})$ for some $\delta>0$ (p.
 368 of {cite}`Khintchine1935Kettenbruch`); the case $f=\log$ is {prf:ref}`thm-khinchin-constant` (p. 376 of
-{cite}`Khintchine1935Kettenbruch`). His paper contains the lengths in {prf:ref}`prop-cylinders-of-the-gauss-map`(2) and the bounds $\frac12$
-and $2$ of {prf:ref}`prop-distortion-of-the-gauss-map`, for the density of the later remainder when the first partial quotients are given
-(pp. 366–367 of {cite}`Khintchine1935Kettenbruch`). In 1936 he showed that $q_n^{1/n}$ converges to an absolute constant for almost every
-number (p. 283 of {cite}`Khintchine1936`), and Lévy, whom he had informed of this result by a letter, found the value $e^{\pi^2/(12\log2)}$
-of the constant (note 5, p. 289 of {cite}`Levy1936`).
+{cite}`Khintchine1935Kettenbruch`). For the arithmetic means he proved that $\frac1n(a_1+\dots+a_n)$, divided by $\frac{\log n}{\log2}$,
+converges to $1$ in measure, and he noted that it does not do so almost everywhere (p. 377 of {cite}`Khintchine1935Kettenbruch`). His paper
+contains the lengths in {prf:ref}`prop-cylinders-of-the-gauss-map`(2) and the bounds $\frac12$ and $2$ of
+{prf:ref}`prop-distortion-of-the-gauss-map`, for the density of the later remainder when the first partial quotients are given (pp. 366–367
+of {cite}`Khintchine1935Kettenbruch`). In 1936 he showed that $q_n^{1/n}$ converges to an absolute constant for almost every number (p. 283
+of {cite}`Khintchine1936`), and Lévy, whom he had informed of this result by a letter, found the value $e^{\pi^2/(12\log2)}$ of the constant
+(note 5, p. 289 of {cite}`Levy1936`).
 
-Doeblin's paper of 1940, which was written about two years earlier, treats the partial quotients of a random number as a chain with complete
-connections, that is, as a random process in which the law of each term depends on all the earlier ones. He proves the formula of Gauss
-again, where he uses that its law is an invariant measure of this chain, and adds a central limit theorem and a law of the iterated
-logarithm for the sums $f(a_1)+\dots+f(a_n)$ with a bounded function $f$ that is not constant (pp. 353–360 of {cite}`Doeblin1940`).
-Ryll-Nardzewski applied ergodic theory to continued fractions in a paper of 1951. He proves the theorem of Knopp by the density theorem and
-the invariance of the Gauss measure, notes that the Gauss measure is, up to a constant factor, the only finite absolutely continuous
-invariant measure, and derives the theorems of Lévy and Khinchin on the partial quotients from the ergodic theorem. He attributes the
-definition of the map as a transformation of the irrational numbers, and the proposal to study its ergodic properties, to Marczewski, and
-the proposition on arithmetic means to Hartman (pp. 74–78 of {cite}`RyllNardzewski1951`).
+Doeblin's paper of 1940, which he had given to Lévy, by the latter's account, probably at the end of 1937, treats the partial quotients of a
+random number as a chain with complete connections, that is, as a random process in which the law of each term depends on all the earlier
+ones. He proves the formula of Gauss again, where he uses that its law is an invariant measure of this chain, and adds a central limit
+theorem and a law of the iterated logarithm for the sums $f(a_1)+\dots+f(a_n)$ with a bounded function $f$ that is not constant (pp.
+353–360, and note 1, p. 353 of {cite}`Doeblin1940`). Ryll-Nardzewski applied ergodic theory to continued fractions in a paper of 1951. He
+proves the theorem of Knopp by the density theorem and the invariance of the Gauss measure, notes that the Gauss measure is, up to a
+constant factor, the only finite absolutely continuous invariant measure, and derives the theorems of Lévy and Khinchin on the partial
+quotients from the ergodic theorem. He attributes the definition of the map as a transformation of the irrational numbers, and the proposal
+to study its ergodic properties, to Marczewski, and the proposition on arithmetic means to Hartman (pp. 74–78 of
+{cite}`RyllNardzewski1951`).
 
 Billingsley's book proves the ergodicity by the inequalities of {prf:ref}`prop-distortion-of-the-gauss-map` for intervals $B$, and derives
 Lévy's theorem from the ergodic theorem, where $\log q_n$ is compared with a Birkhoff sum by means of the convergents of the numbers
 $G^k(x)$ (pp. 319–324 of {cite}`Billingsley1995`). The proof on this page uses the product formula of
-{prf:ref}`prop-gauss-map-and-continued-fractions`(2) instead. Walters's book states the invariance and says that the frequencies of the
-partial quotients follow from the ergodic theorem (p. 24 of {cite}`Walters1982`). The survey of Nicol and Petersen states that the Farey map
-is ergodic for the infinite measure with the density $\frac1x$, and names Rényi and Parry for this result (p. 10 of
-{cite}`NicolPetersen2023`).
+{prf:ref}`prop-gauss-map-and-continued-fractions`(2) instead. The book has the mixing of the Gauss map and the formula of Gauss as
+exercises, and obtains the mixing of a map from the triviality of the $\sigma$-algebra of the sets that are preimages under all its iterates
+(Problems 24.4 and 24.9, p. 326 of {cite}`Billingsley1995`). The proof of {prf:ref}`thm-mixing-of-the-gauss-map` takes the same way, with
+orthogonal complements in the place of martingales. Walters's book states the invariance and says that the frequencies of the partial
+quotients follow from the ergodic theorem (p. 24 of {cite}`Walters1982`). The survey of Nicol and Petersen states that the Farey map is
+ergodic for the infinite measure with the density $\frac1x$, and names Rényi and Parry for this result (p. 10 of {cite}`NicolPetersen2023`).
 
 % formalisation-note
 
@@ -564,5 +675,5 @@ fractional part of $\frac1x$, with the value $0$ at $0$, and the Gauss measure i
 The points $0$ and $1$ are null sets for it, and so it is the image of the measure in {prf:ref}`def-gauss-measure` under the inclusion of
 $[0,1)$. The continued fractions of Mathlib are in `Mathlib/Algebra/ContinuedFractions/Computation` (by Kevin Kappelmann). The step from one
 fractional part to the next one in their expansion is the Gauss map, which has no name there. The main result of the code on the Gauss map
-is the invariance of the Gauss measure. The ergodicity and its consequences for the partial quotients are not stated in these libraries, and
-so the statements that follow {prf:ref}`thm-invariance-of-the-gauss-measure` have no links.
+is the invariance of the Gauss measure. The ergodicity, the mixing, and their consequences for the partial quotients are not stated in these
+libraries, and so the statements that follow {prf:ref}`thm-invariance-of-the-gauss-measure` have no links.
