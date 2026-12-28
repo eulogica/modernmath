@@ -373,43 +373,51 @@ height greater than $q$, then $B=B\cap R_\alpha^{-q}(B)=\varnothing$.
 
 % history
 
-Halmos proved in 1944 that for every measure-preserving transformation $T$ of the unit interval whose periodic points form a null set, and
-for every $n\geq1$, there is a measure-preserving transformation of period $n$ whose distance from $T$ in the uniform topology is at most
-$\frac4n$ (Lemma 2, p. 788 of {cite}`Halmos1944`). The proof starts with a set $b$ for which $b,T(b),\dots,T^{n-1}(b)$ are disjoint, and
-whose measure is bounded below, from an earlier paper of the same year ((1), p. 787 of {cite}`Halmos1944`). Rokhlin's note of 1948, which
-shows that in the sense of category most automorphisms of the unit interval are not mixing, states without a proof that for an automorphism
-$T$, for $n\geq1$, and for $\varepsilon>0$ there is a set $E$ of a measure greater than $\frac1n-\varepsilon$ that does not meet
-$T(E),\dots,T^{n-1}(E)$, and calls the consequence for periodic automorphisms a refinement of Halmos's theorem (p. 350 of
-{cite}`Rokhlin1948`). This needs that $T$ is aperiodic. With this hypothesis the statement is given in Weiss's article on the work of
-Rokhlin, which also says that the note contains no proof of it (pp. 620–621 of {cite}`Weiss1989Rokhlin`). Halmos's lectures credit to the
-note the approximation with $\frac1n+\varepsilon$ in the place of $\frac4n$ (p. 75 of {cite}`Halmos1956`). Rokhlin's survey of 1949 proves a
-theorem on the approximation of the aperiodic automorphisms of a Lebesgue space by automorphisms of a given period $p$; the proof uses the
-sets $E$ for which $E,T(E),\dots,T^{p-1}(E)$ are disjoint (pp. 66–70 of {cite}`Rokhlin1949Selected`).
+Halmos proved in 1944 that for every invertible measure-preserving transformation $T$ of the unit interval whose periodic points form a null
+set, and for every $n\geq1$, there is a measure-preserving transformation which has the period $n$ almost everywhere and is equal to $T$
+outside a set of measure at most $\frac4n$ (Lemma 2, p. 788 of {cite}`Halmos1944`). The proof starts with a set $b$ of a measure at least
+$\frac1{2n-1}$ for which $b,T(b),\dots,T^{n-1}(b)$ are disjoint; such sets are taken from an earlier paper of the same year ((1), p. 787 of
+{cite}`Halmos1944`).
 
-Halmos's lectures of 1956 contain the lemma in the form of disjoint images, for invertible transformations without periodic points on the
-unit interval, with a proof whose idea is credited to Ornstein (Lemma 2, pp. 71–72 of {cite}`Halmos1956`), and deduce the approximation by
-periodic transformations, for which every point has the period $n$ (p. 75 of {cite}`Halmos1956`). For ergodic transformations Weiss gives a
-short proof with the tower over a set of small measure, and names Kakutani for this tower (p. 620 of {cite}`Weiss1989Rokhlin`). Eisner,
-Farkas, Haase, and Nagel call the theorem the Kakutani–Rokhlin lemma, after papers of 1943 and 1948. They prove it for ergodic maps that
-preserve a probability measure and need not be invertible, with preimages, and with the bound $n\,\mu(A)$ in the place of $(n-1)\,\mu(A)$,
-and they base their proof on a paper of Rosenthal of 1988, which we have not seen (Theorem 6.24, pp. 108–110 of
-{cite}`EisnerFarkasHaaseNagel2015`). {prf:ref}`thm-towers-over-a-visited-set` has the same construction.
+The lemma goes back to a note of Rokhlin of 1948, which shows that in the sense of category most automorphisms of the unit interval are not
+mixing {cite:p}`Rokhlin1948`. It is stated there in terms of a set $E$ of a measure greater than $\frac1n-\varepsilon$ that does not meet
+$T(E),\dots,T^{n-1}(E)$ (p. 350 of {cite}`Rokhlin1948`). Weiss's article on the work of Rokhlin formulates it for aperiodic invertible maps
+of the unit interval that preserve Lebesgue measure, deduces the approximation by maps of the period $n$ outside a set of measure less than
+$\frac1n+\varepsilon$, which the note emphasises, and says that the note contains no proof of the lemma (pp. 620–621 of
+{cite}`Weiss1989Rokhlin`). Halmos's lectures credit the approximation in this form to the note as well (p. 75 of {cite}`Halmos1956`).
+Rokhlin's survey of 1949 proves a theorem on the approximation of the aperiodic automorphisms of a Lebesgue space by automorphisms of a
+given period $p$; the proof uses the sets $E$ for which $E,T(E),\dots,T^{p-1}(E)$ are disjoint (pp. 66–70 of {cite}`Rokhlin1949Selected`).
 
-A proof for aperiodic maps that need not be invertible was given by Heinemann and Schmitt, for surjective maps of a separable metric space
-that preserve a Borel probability measure (Theorem 2.5 and Corollary 2.6 of {cite}`HeinemannSchmitt2000`). We cite the preprint of 2000; the
-paper appeared in 2001 in the journal Dynamic Systems and Applications, in a version that we have not seen. Avila and Candela remark that
-this seems to be the first full proof for such maps, and that the result was known before (p. 1530 of {cite}`AvilaCandela2016`). They extend
-it to several commuting maps that preserve the measure of an atomless standard probability space and generate a free action (Theorem 1.2, p.
-1531 of {cite}`AvilaCandela2016`). The lecture notes of Hochman deduce the lemma for aperiodic maps of standard Borel spaces from the
-existence of sets of small measure whose images cover the space (Theorem 8.1.1 and Proposition 8.1.4 of {cite}`Hochman2013`).
+Halmos's lectures of 1956 contain the lemma in the form of disjoint images, for invertible transformations of the unit interval for which
+almost no point is periodic, with a proof whose idea is credited to Ornstein (Lemma 2, pp. 71–72 of {cite}`Halmos1956`), and deduce the
+approximation by transformations for which every point has the period $n$ (p. 75 of {cite}`Halmos1956`). For ergodic transformations of a
+nonatomic probability space there is a short proof with the tower over a set of small measure, which is called Kakutani's skyscraper (p. 45
+of {cite}`LehrerWeiss1982`). Weiss gives this proof as well, and reduces the case of aperiodic transformations to it by means of maximal
+sets $A$ that do not meet $T(A),\dots,T^{N-1}(A)$ (pp. 620–621 of {cite}`Weiss1989Rokhlin`). Because of these towers the name of Kakutani is
+also associated with the lemma (p. 1529, note 1 of {cite}`AvilaCandela2016`). His paper of 1943 on induced transformations does not state it
+{cite:p}`Kakutani1943`.
 
-There are many extensions. Ornstein and Weiss announced a form for free actions of countable amenable groups in 1980, where finite sets that
-tile the group take the place of $\{0,1,\dots,n-1\}$ (Theorem 2, p. 161 of {cite}`OrnsteinWeiss1980`). The survey of Danilenko and Silva
-states the lemma for aperiodic nonsingular transformations of a standard probability space (Lemma 2.8, p. 236 of
-{cite}`DanilenkoSilva2023`). Lehrer and Weiss proved in 1982 a form without $\varepsilon$, for an ergodic, nonsingular, and invertible
-transformation $T$ of a nonatomic measure space $X$: if $A$ is a measurable set such that the sets $T^{kn}(X\setminus A)$ with $k\geq0$
-cover $X$ up to a null set, then there is a tower of height $n$ whose levels cover $A$ up to a null set (Theorem 1, p. 46 of
-{cite}`LehrerWeiss1982`); see also (Theorem 2.9, p. 236 of {cite}`DanilenkoSilva2023`).
+Eisner, Farkas, Haase, and Nagel call the theorem the Kakutani–Rokhlin lemma. They prove it for ergodic maps that preserve a probability
+measure and need not be invertible, with preimages, and with the bound $n\,\mu(A)$ in the place of $(n-1)\,\mu(A)$ (Theorem 6.24, pp.
+108–110 of {cite}`EisnerFarkasHaaseNagel2015`). The construction in {prf:ref}`thm-towers-over-a-visited-set` is similar. They base their
+proof on a paper of Rosenthal of 1988 (p. 108 of {cite}`EisnerFarkasHaaseNagel2015`), which we have not seen. A proof for aperiodic maps
+that need not be invertible was given by Heinemann and Schmitt, for surjective maps of a separable metric space that preserve a Borel
+probability measure (Theorem 2.5 and Corollary 2.6 of {cite}`HeinemannSchmitt2000`). We cite the preprint of 2000; the paper appeared in
+2001 in the journal Dynamic Systems and Applications, in a version that we have not seen. Avila and Candela remark that this seems to be the
+first publication with a full proof for such maps, and that the result was folklore before (p. 1530 of {cite}`AvilaCandela2016`). They
+extend it to free actions of $\mathbb{N}^d$ by commuting maps that preserve the measure of an atomless standard probability space (Theorem
+1.2, p. 1531 of {cite}`AvilaCandela2016`). Hochman's lecture notes deduce the lemma for invertible aperiodic maps of a standard Borel space
+from the existence of sets of small measure whose images cover the space (Theorem 8.1.1 and Proposition 8.1.4, pp. 91–93 of
+{cite}`Hochman2013`). All these works treat probability measures.
+
+There are many extensions. Ornstein and Weiss announced in 1980 a form for free nonsingular actions of countable amenable groups on a
+nonatomic Lebesgue space of finite measure, where finite sets that tile the group take the place of $\{0,1,\dots,n-1\}$ (Theorem 2, p. 161
+of {cite}`OrnsteinWeiss1980`). The survey of Danilenko and Silva states the lemma for aperiodic, invertible, and nonsingular transformations
+of a standard probability space (Lemma 2.8, p. 237 of {cite}`DanilenkoSilva2023`). Lehrer and Weiss proved in 1982 a form without
+$\varepsilon$, for an ergodic, nonsingular, and invertible transformation $T$ of a nonatomic measure space $X$, whose measure may be
+infinite: if $A$ is a measurable set such that the sets $T^{-kn}(X\setminus A)$ with $k\geq0$ cover $X$ up to a null set, then there is a
+tower of height $n$ whose levels cover $A$ up to a null set (Theorem 1, p. 46 of {cite}`LehrerWeiss1982`). If $T^n$ is ergodic, this holds
+for every $A$ whose complement is not a null set.
 
 % formalisation-note
 

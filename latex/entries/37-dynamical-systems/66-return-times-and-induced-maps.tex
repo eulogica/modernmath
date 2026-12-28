@@ -35,7 +35,8 @@ all its subsets.
 
 \begin{definition}[Return time and induced map]\label{def:return-time-and-induced-map}
 \uses{def:conservative-map}
-\source{see also \cite[p.~33]{Halmos1956}; see also \cite[pp.~103 and~107]{EisnerFarkasHaaseNagel2015}}
+\origin{\cite[\S~3, pp.~636--637]{Kakutani1943} (induced maps, for bijective, ergodic maps that preserve a $\sigma$-finite measure)}
+\source{see also \cite[p.~33]{Halmos1956} (return times); see also \cite[pp.~103 and~107]{EisnerFarkasHaaseNagel2015}}
 Let $T\colon X\to X$ be a map of a set, and let $A\subseteq X$. The \emph{return time} of a point $x\in X$ to $A$ is
 \[
 \tau_A(x)=\min\{n\geq1:T^n(x)\in A\},
@@ -439,33 +440,39 @@ In (2) the integral of the return time is $\sum_{k\geq1}k\,2^{-k-1}=1$, as Kac's
 
 \history
 
-Halmos's lectures of 1956 credit the theorem on the mean return time to p.~1006 of a paper of Kac on recurrence in stochastic processes,
-which appeared in 1947 \cite{Kac1947} and which we have not seen. They report it without a proof, for an ergodic transformation of a space
-of measure one, in the form that the average time a point of $E$ needs to return to $E$ is the reciprocal of the measure of $E$
-\cite[p.~33]{Halmos1956}. The survey of Frantzikinakis and McCutcheon gives the theorem in the same form for maps that need not be
-invertible, and names Kac as well \cite[Theorem~3.3, p.~64]{FrantzikinakisMcCutcheon2023}.
+Kakutani's paper of 1943 defines the transformation that an ergodic, invertible, measure-preserving transformation of a $\sigma$-finite
+measure space induces on a set of positive measure, and states that it is ergodic and preserves the measure
+\cite[\S~3, pp.~636--637]{Kakutani1943}. The paper gives definitions and results and leaves the details to another occasion
+\cite[p.~635]{Kakutani1943}. A transformation that is isomorphic to an induced transformation of $\varphi$ is called a derivative of
+$\varphi$, and a derivative of a derivative of $\varphi$ is again one \cite[Lemma~3, p.~637]{Kakutani1943}; the reason is
+Proposition~\ref{prop:inducing-in-steps}. Two transformations are called equivalent if they have a common derivative
+\cite[p.~638]{Kakutani1943}. This is the relation of Kakutani equivalence; compare Remark~\ref{rem:kakutani}.
 
-Induced transformations were introduced by Kakutani in a paper of 1943 \cite{Kakutani1943}, which we have not seen either.
-Page~\ref{sec:measure-preserving-classification} mentions it as the source of Kakutani equivalence. Weiss's article on the work of Rokhlin
-describes the tower over a set $A$ in the case of an ergodic transformation, where the $k$th floor consists of the points of $T^k(A)$ that
-do not lie in a lower one, and calls it Kakutani's skyscraper \cite[p.~620]{Weiss1989Rokhlin}. This is the division of the space in the
-proof of Proposition~\ref{prop:kac-formula-for-bijective-maps}. Hochman's notes, which have not been refereed, prove Kac's formula for
-ergodic invertible maps by a similar division of the space and extend it to other maps by the natural extension, which is a larger
-invertible system \cite[Theorem~3.3.1 and Example~5.3.2]{Hochman2013}.
+The theorem on the mean return time is in a paper of Kac of 1947 on recurrence in stochastic processes. It says that the integral of the
+return time over a set of positive measure is $1$, for a one-to-one, ergodic, measure-preserving transformation of a space of measure one
+\cite[Theorem~$2'$, p.~1006]{Kac1947}. Halmos's lectures of 1956 report it, without a proof, in the form that the average time a point of
+$E$ needs to return to $E$ is the reciprocal of the measure of $E$, and add that this is false for transformations that are not ergodic
+\cite[p.~33]{Halmos1956}. The survey of Frantzikinakis and McCutcheon gives the theorem in the same form for maps that need not be
+invertible \cite[Theorem~3.3, p.~64]{FrantzikinakisMcCutcheon2023}.
+
+Weiss's article on the work of Rokhlin describes the tower over a set $A$ in the case of an ergodic transformation, where the $k$th floor
+consists of the points of $T^k(A)$ that do not lie in a lower one, and calls it Kakutani's skyscraper \cite[p.~620]{Weiss1989Rokhlin}. The
+floors are the sets $T^k(A_k)$ in the proof of Proposition~\ref{prop:kac-formula-for-bijective-maps}. Hochman's lecture notes prove Kac's
+formula for ergodic invertible maps by a similar division of the space and extend it to other maps by the natural extension, which is a
+larger invertible system \cite[Theorem~3.3.1 and Example~5.3.2]{Hochman2013}.
 
 The proofs without invertibility given here follow the book of Eisner, Farkas, Haase, and Nagel. For a map that preserves a probability
 measure it contains the identity of Lemma~\ref{lem:return-times-and-first-visits} for $n\geq1$
-\cite[Lemma~6.15, p.~102]{EisnerFarkasHaaseNagel2015}, Theorem~\ref{thm:kac-formula}
+\cite[Lemma~6.15, p.~102]{EisnerFarkasHaaseNagel2015}, Theorem~\ref{thm:kac-formula} for sets of positive measure
 \cite[Theorem~6.16, p.~103]{EisnerFarkasHaaseNagel2015}, and the invariance of the measure under the induced map
 \cite[Theorem~6.23, p.~108]{EisnerFarkasHaaseNagel2015}; the ergodicity of the induced map is an exercise there
 \cite[Exercise~7, p.~111]{EisnerFarkasHaaseNagel2015}. The survey of Danilenko and Silva states, for invertible nonsingular transformations
 and $\sigma$-finite measures, that the map induced by a conservative transformation on a set of positive measure is conservative, and it
-reports a form of Kac's formula for transformations that do not preserve the measure \cite[p.~234]{DanilenkoSilva2023}. This form is from a
-paper of Silva and Thieullen of 1991 on $\sigma$-finite measures, in which the transformations need not be invertible. It shows that a map
-which preserves the measure induces a map that preserves the measure on every set $A$ of finite measure to which all points of $A$ return
-\cite[Corollary~5.3, p.~94]{SilvaThieullen1991}. The form of Kac's formula in this paper has an arbitrary nonnegative function under the
-integral, and weights that stand for the change of the measure under the map \cite[Theorem~5.2, p.~93]{SilvaThieullen1991}. For a
-conservative map that preserves a $\sigma$-finite measure it contains Theorem~\ref{thm:measure-from-the-levels-over-a-set}.
+reports a form of Kac's formula for conservative and ergodic transformations of a probability space that need not preserve the measure
+\cite[p.~235]{DanilenkoSilva2023}. This form is from a paper of Silva and Thieullen of 1991 on $\sigma$-finite measures, in which the
+transformations need not be invertible \cite[Theorem~5.2, p.~93]{SilvaThieullen1991}. A corollary there says that a map which preserves the
+measure induces a map that preserves the measure on every set $A$ of finite measure to which all points of $A$ return
+\cite[Corollary~5.3, p.~94]{SilvaThieullen1991}.
 
 % formalisation-note
 

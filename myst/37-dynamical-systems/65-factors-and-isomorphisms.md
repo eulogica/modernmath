@@ -632,41 +632,47 @@ measure, and admits exceptional null sets: the map for the time $t$ is a measure
 law holds up to a null set that depends on the times (p. 589 of {cite}`vonNeumann1932Operatorenmethode`). Two flows are called isomorphic
 there if a measure-preserving bijection between conull sets carries one to the other up to null sets, and the properties that isomorphic
 flows share are called invariant under isomorphism (pp. 589–590 of {cite}`vonNeumann1932Operatorenmethode`). Isomorphic flows have unitarily
-equivalent groups of operators, and the paper asks whether the converse is true (pp. 593–594 of {cite}`vonNeumann1932Operatorenmethode`).
-For ergodic flows on a space of measure one whose operators have a pure point spectrum it is proved that the eigenvalues determine the flow
-up to isomorphism (Satz 5, p. 629 of {cite}`vonNeumann1932Operatorenmethode`).
+equivalent groups of operators, and the paper formulates the converse as a conjecture (pp. 593–594 of
+{cite}`vonNeumann1932Operatorenmethode`). It proves that for ergodic flows on a space of measure one whose operators have a pure point
+spectrum the eigenvalues determine the flow up to isomorphism (Satz 5, p. 629 of {cite}`vonNeumann1932Operatorenmethode`).
 
 In 1942 Halmos and von Neumann separated the isomorphisms of measure spaces that are given by maps of points from those that are given by
-maps of measurable sets, characterised the measure spaces that are isomorphic to the unit interval in each of the two senses (Theorem 1, p.
-335, and Theorem 2, p. 339 of {cite}`HalmosVonNeumann1942`), and stated the theorem on the point spectrum for single transformations (p. 346
-of {cite}`HalmosVonNeumann1942`). Halmos's lectures of 1956 distinguish three relations between two invertible measure-preserving
-transformations: they can be similar by a map of points, conjugate by an automorphism of the measure algebra, or equivalent by a unitary
-operator. Each relation implies the next, and neither of the two converses holds in general (p. 44 of {cite}`Halmos1956`).
+maps of measurable sets, and characterised the spaces of measure one that are isomorphic to the unit interval in each of the two senses
+(Theorem 1, p. 335, and Theorem 2, p. 339 of {cite}`HalmosVonNeumann1942`). The second theorem applies to complete and separable metric
+spaces with an atomless measure that is positive on the nonempty open sets (pp. 338–339 of {cite}`HalmosVonNeumann1942`). The paper also
+states the theorem on the point spectrum for single ergodic transformations (p. 346 of {cite}`HalmosVonNeumann1942`). Kakutani's paper of
+1943 on induced transformations defines isomorphism for invertible measure-preserving transformations of $\sigma$-finite measure spaces,
+which need be defined only almost everywhere (pp. 635–636 of {cite}`Kakutani1943`). Halmos's lectures of 1956 distinguish three relations
+between two invertible measure-preserving transformations: they can be similar by a map of points, conjugate by an automorphism of the
+measure algebra, or equivalent by a unitary operator. Each relation implies the next, and neither of the two converses holds in general (p.
+44 of {cite}`Halmos1956`).
 
 Rokhlin's survey of 1949 treats the isomorphism of automorphisms modulo null sets and asks whether two automorphisms with the same spectral
 type are isomorphic (pp. 59–60 and 106–107 of {cite}`Rokhlin1949Selected`). A paper of Rokhlin of 1961 defines endomorphisms of a measure
 space, their isomorphism modulo null sets (p. 500 of {cite}`Rokhlin1961`), and the factor endomorphism that belongs to an invariant
 measurable partition of a Lebesgue space (p. 518 of {cite}`Rokhlin1961`). In such a space the measurable partitions correspond to the
 $\sigma$-algebras of measurable sets up to null sets (p. 502 of {cite}`Rokhlin1961`). In this form the correspondence of
-{prf:ref}`thm-factors-given-by-sigma-algebras` and {prf:ref}`thm-comparison-of-factors` is explained in the book of Walters (pp. 61–62 of
-{cite}`Walters1982`). The proofs given here use sequences of zeros and ones in the place of partitions.
+{prf:ref}`thm-factors-given-by-sigma-algebras` and {prf:ref}`thm-comparison-of-factors` is explained in the book of Walters, for maps of
+Lebesgue spaces that preserve the measure (pp. 61–62 of {cite}`Walters1982`). The proofs given here use sequences of zeros and ones in the
+place of partitions.
 
 {prf:ref}`def-isomorphism-modulo-null-sets` is the one of Walters (Definition 2.4, p. 58 of {cite}`Walters1982`), who states it for
 probability spaces. The same book deduces from a theorem on measure algebras that two measure-preserving maps of standard Borel spaces with
 probability measures are isomorphic modulo null sets if they induce isomorphic maps of the measure algebras (Theorem 2.6, p. 60 of
-{cite}`Walters1982`). Eisner, Farkas, Haase, and Nagel define isomorphisms as factor maps with an essential inverse (Definition 12.1, p. 226
-of {cite}`EisnerFarkasHaaseNagel2015`); the equivalence with the first definition, which is
-{prf:ref}`thm-isomorphism-by-almost-inverse-maps` for probability measures, is an exercise there (Exercise 2 of Chapter 12 of
-{cite}`EisnerFarkasHaaseNagel2015`). They use the word factor for maps between the $L^1$-spaces, which need not come from a map of points
-(p. 233 of {cite}`EisnerFarkasHaaseNagel2015`). {prf:ref}`thm-atomless-measures-on-standard-borel-spaces` is stated by Walters with a
-reference for the proof (Theorem 2.1, pp. 53–54 of {cite}`Walters1982`).
+{cite}`Walters1982`). {prf:ref}`thm-atomless-measures-on-standard-borel-spaces` is stated there with a reference for the proof (Theorem 2.1,
+pp. 53–54 of {cite}`Walters1982`). Eisner, Farkas, Haase, and Nagel define isomorphisms as factor maps with an essential inverse (Definition
+12.1, p. 226 of {cite}`EisnerFarkasHaaseNagel2015`); the equivalence with the first definition, which is
+{prf:ref}`thm-isomorphism-by-almost-inverse-maps` for maps that preserve probability measures, is an exercise there (Exercise 2 of Chapter
+12, p. 245 of {cite}`EisnerFarkasHaaseNagel2015`). They use the word factor for maps between the $L^1$-spaces, which need not come from a
+map of points (p. 233 of {cite}`EisnerFarkasHaaseNagel2015`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. Factor maps are in `TauCeti/Dynamics/Ergodic/Factor.lean`, and those of products
-with kernels in `Factor/KernelProduct.lean`, in the same directory. Isomorphisms modulo null sets are in `IsomorphicModNull.lean`. There an
-isomorphism consists of two measure-preserving maps between the whole spaces and of two conull sets between which they are mutually inverse
-bijections. For nonempty spaces this is {prf:ref}`def-isomorphism-modulo-null-sets`. The isomorphisms of measure spaces, without a map $T$,
-are in `TauCeti/MeasureTheory/Measure/Mod0MeasureIso.lean` and `AtomlessStandardBorel.lean` (all by the Tau Ceti contributors). The Koopman
-operators of factors and of isomorphic maps, {prf:ref}`thm-factor-maps-that-are-isomorphisms`, and the theorems on $\sigma$-algebras have no
-links here.
+The formalisation links on this page point to Tau Ceti. {prf:ref}`lem-conull-sets-mapped-into-themselves` is in
+`TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean`. Factor maps are in `TauCeti/Dynamics/Ergodic/Factor.lean`, and those of
+products with kernels in `Factor/KernelProduct.lean`, in the same directory. Isomorphisms modulo null sets are in `IsomorphicModNull.lean`.
+There an isomorphism consists of two measure-preserving maps between the whole spaces and of two conull sets between which they are mutually
+inverse bijections. For nonempty spaces this is {prf:ref}`def-isomorphism-modulo-null-sets`. The isomorphisms of measure spaces, without a
+map $T$, are in `TauCeti/MeasureTheory/Measure/Mod0MeasureIso.lean` and `AtomlessStandardBorel.lean`. All these files are by the Tau Ceti
+contributors; `Factor.lean` and `IsomorphicModNull.lean` name Claude as their author. The Koopman operators of factors and of isomorphic
+maps, {prf:ref}`thm-factor-maps-that-are-isomorphisms`, and the theorems on $\sigma$-algebras have no links here.
