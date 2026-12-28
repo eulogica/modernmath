@@ -146670,7 +146670,8 @@
   "kind": "theorem",
   "line": 268,
   "labels": [
-   "def:first-difference-metric"
+   "def:first-difference-metric",
+   "prop:uniformity-of-first-differences"
   ],
   "sha256": null,
   "group": 2,
@@ -146930,7 +146931,8 @@
   "kind": "def",
   "line": 413,
   "labels": [
-   "def:first-difference-metric"
+   "def:first-difference-metric",
+   "prop:uniformity-of-first-differences"
   ],
   "sha256": null,
   "group": 2,
@@ -233238,6 +233240,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.isExpansiveFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Flow.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "ex:rotation-flow-is-expansive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.ncard_range_nsmul_coe_rat",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AddCircle.lean",
@@ -233245,6 +233260,32 @@
   "line": 497,
   "labels": [
    "thm:orbits-of-rational-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.not_isExpansiveFlow_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Flow.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "cor:flow-of-the-identity-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.not_isExpansive_addRight",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:expansive-isometries"
   ],
   "sha256": null,
   "group": 2,
@@ -242414,6 +242455,149 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.HasStrongSpecification",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "def",
+  "line": 267,
+  "labels": [
+   "def:specification-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasStrongSpecification.hasWeakSpecification",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:consequences-of-specification-for-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasStrongSpecification.of_isSemiconjugacy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "thm:consequences-of-specification-for-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecification",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "def",
+  "line": 254,
+  "labels": [
+   "def:specification-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecification.exists_pos_apply_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "thm:consequences-of-specification-for-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecification.isTopologicallyTransitive_restrictNonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "thm:consequences-of-specification-for-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecification.nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "def:specification-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecification.of_isSemiconjugacy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "thm:consequences-of-specification-for-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecificationAt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/ShortSegment.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:specification-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecificationAt.shorten",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/ShortSegment.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:specification-from-long-segments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.HasWeakSpecificationAt.zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/ShortSegment.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:specification-from-long-segments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.IsTopologicallyMixing",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/TopologicalMixing.lean",
@@ -242642,6 +242826,58 @@
   "line": 37,
   "labels": [
    "prop:smooth-global-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.hasStrongSpecification_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "def:specification-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.hasWeakSpecification_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "def:specification-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.hasWeakSpecification_iff_forall_hasWeakSpecificationAt_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/ShortSegment.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "def:specification-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.hasWeakSpecification_iff_hasWeakSpecificationAt",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/ShortSegment.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "cor:weak-specification-from-long-segments"
   ],
   "sha256": null,
   "group": 2,
@@ -245603,6 +245839,32 @@
   "line": 160,
   "labels": [
    "thm:isometry-group-hyperbolic-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Isometry.isExpansive_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:expansive-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Isometry.not_isExpansive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:expansive-isometries"
   ],
   "sha256": null,
   "group": 2,
@@ -264138,6 +264400,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Examples.hasStrongSpecification_shift_piNat",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Specification/FullShift.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:specification-of-one-sided-full-shifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.hasWeakSpecification_of_eq_or_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Specification/Swap.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "ex:exchange-of-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.not_hasStrongSpecification_of_eq_or_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Specification/Swap.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "ex:exchange-of-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean",
@@ -270264,6 +270565,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasStrongSpecification",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "def:specification-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasStrongSpecification.hasWeakSpecification",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "def:specification-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasStrongSpecification.of_semiconj_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:specification-of-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasSubnormalSection.isMulCommutative_of_isSolvable",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Subgroup/IsSubnormal.lean",
@@ -270677,6 +271017,71 @@
   "line": 592,
   "labels": [
    "prop:vector-sobolev-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakSpecification",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:specification-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakSpecification.exists_pos_iterate_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:specification-and-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakSpecification.isTopologicallyTransitive_fromIter",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:specification-and-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakSpecification.nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "def:specification-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakSpecification.of_semiconj_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:specification-of-factors"
   ],
   "sha256": null,
   "group": 2,
@@ -272115,6 +272520,163 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsExpansive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "def:expansive-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansive.exists_window",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/FiniteWindow.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "cor:finite-windows-for-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansive.mono",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:expansive-constants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveAction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:expansive-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveAction.congr",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:expansive-actions-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveAction.exists_finite_window",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/FiniteWindow.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:finite-windows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveAction.of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:expansive-actions-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveAction.of_smul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:expansive-larger-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveAction.subMulAction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:expansive-actions-and-maps",
+   "prop:one-sided-shifts-are-positively-expansive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Flow.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:expansive-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveFlow.of_conjugacy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Flow.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:expansive-flows-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExpansiveFlow.of_semiconj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Flow.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:expansive-flows-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFactorMap.ergodic",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
@@ -272948,6 +273510,59 @@
   "line": 78,
   "labels": [
    "prop:path-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsPositivelyExpansive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "def:expansive-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsPositivelyExpansive.exists_window",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/FiniteWindow.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "cor:finite-windows-for-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsPositivelyExpansive.isExpansive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:expansive-constants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsPositivelyExpansive.mono",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:expansive-constants",
+   "prop:one-sided-shifts-are-positively-expansive"
   ],
   "sha256": null,
   "group": 2,
@@ -283894,6 +284509,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Subshift.isExpansiveAction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:subshifts-of-an-action-are-expansive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Subshift.isExpansiveAction_self",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "cor:subshifts-are-expansive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Supernatural.ofNat_le_supernaturalOfSizes",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/UHF/Supernatural.lean",
@@ -293275,6 +293916,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_finset_forall_mem_of_isClosed",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:finite-windows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean",
@@ -293975,6 +294629,19 @@
   "labels": [
    "thm:group-algebra-structure",
    "thm:wedderburn-artin"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_separating_entourage_iff_exists_pos_dist",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/MetricSpace/Pseudo/Basic.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:expansive-constants"
   ],
   "sha256": null,
   "group": 2,
@@ -295492,6 +296159,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasStrongSpecification_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "def:specification-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasSum_of_forall_hasSum_strongDual_indicator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/OrliczPettis.lean",
@@ -295656,6 +296336,19 @@
   "line": 49,
   "labels": [
    "prop:higher-weak-derivative-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasWeakSpecification_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Specification/Basic.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "def:specification-property"
   ],
   "sha256": null,
   "group": 2,
@@ -297006,6 +297699,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isExpansiveAction_iff_finite_window",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/FiniteWindow.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:finite-windows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isExpansiveAction_iterateMulAct_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:expansive-constants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isExpansiveAction_iterateMulAct_shift_nat",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:one-sided-shifts-are-positively-expansive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isExpansiveAction_zpowers_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:expansive-constants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isExpansiveFlow_iff_of_conjugacy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Flow.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:expansive-flows-and-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFactor_groupVonNeumannAlgebra_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean",
@@ -297759,6 +298517,19 @@
   "line": 183,
   "labels": [
    "lem:partial-isometry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isPositivelyExpansive_shift_piNat",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/SymbolicDynamics/Expansive.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:one-sided-shifts-are-positively-expansive"
   ],
   "sha256": null,
   "group": 2,
@@ -300500,6 +301271,19 @@
   "line": 201,
   "labels": [
    "prop:isolated-boundary-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isExpansiveFlow_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Flow.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "cor:flow-of-the-identity-maps"
   ],
   "sha256": null,
   "group": 2,

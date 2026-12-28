@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, invariant measures, unique ergodicity, measure-preserving actions, flows and semiflows, omega-limit sets, topological transitivity and mixing, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, invariant measures, unique ergodicity, measure-preserving actions, flows and semiflows, omega-limit sets, topological transitivity and mixing, expansive maps, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
 ---
 
 (sec-about-dynamical-systems)=
@@ -18,12 +18,12 @@ keep it.
   decomposition, unique ergodicity, and the classification of measure-preserving actions
   up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
-  non-wandering points of maps and flows, topological transitivity and mixing, flows of
-  topological groups and minimal flows, the greatest ambit and the universal minimal
-  flow, extreme amenability, the Kechris–Pestov–Todorcevic correspondence, universal
-  minimal flows of many groups, subshifts and subshifts of finite type, strong shift
-  equivalence, tilings of lattice actions, asymptotic dimension, recurrence, and
-  topological entropy.
+  non-wandering points of maps and flows, topological transitivity and mixing, expansive
+  maps, the specification property, flows of topological groups and minimal flows, the
+  greatest ambit and the universal minimal flow, extreme amenability, the
+  Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
+  subshifts and subshifts of finite type, strong shift equivalence, tilings of lattice
+  actions, asymptotic dimension, recurrence, and topological entropy.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   flows and semiflows on topological spaces, and fixed points and periodic points of
   maps.

@@ -104,17 +104,15 @@
     correspondence, subshifts, and entropy, and where to start.
   about:
     - >-
-      A [flow](37-dynamical-systems/02-flows) is a continuous action of a topological group on
+      A [flow](37-dynamical-systems/02-flows) of a topological group is a continuous action on
       a compact space, and it is [minimal](37-dynamical-systems/03-minimal-flows) if every
       orbit is dense. Every topological group has a largest flow with a distinguished point of
       dense orbit, its [greatest ambit](37-dynamical-systems/04-greatest-ambit), and in it
-      lies the [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow).
-    - >-
-      For a locally compact group the universal minimal flow is large, since the group acts on
-      it freely, by [Veech's theorem](37-dynamical-systems/07-veech). For other groups it can
-      be a point, and then the group is
-      [extremely amenable](37-dynamical-systems/06-extreme-amenability). By the
-      [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
+      lies the [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow). A
+      locally compact group acts on it freely, by
+      [Veech's theorem](37-dynamical-systems/07-veech). For other groups it can be a point,
+      and then the group is [extremely amenable](37-dynamical-systems/06-extreme-amenability).
+      By the [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
       automorphism group of a countable homogeneous structure is extremely amenable exactly
       when its finite substructures have the Ramsey property.
     - >-
@@ -124,8 +122,14 @@
       [topologically transitive](37-dynamical-systems/48-topological-transitivity) if every
       nonempty open set meets every other one after some number of steps, and
       [mixing](37-dynamical-systems/49-topological-mixing) if it does so after every large
-      number of steps. Other pages treat [subshifts](37-dynamical-systems/43-subshifts), the
-      closed invariant sets of sequences of symbols, those
+      number of steps. A bijective map of a metric space is
+      [expansive](37-dynamical-systems/50-expansive-maps) if its powers move any two different
+      points apart by a fixed distance, and a map has the
+      [specification property](37-dynamical-systems/51-specification-property) if any finite
+      number of pieces of orbits can be followed closely by one orbit.
+    - >-
+      Other pages treat [subshifts](37-dynamical-systems/43-subshifts), the closed invariant
+      sets of sequences of symbols, those
       [of finite type](37-dynamical-systems/44-subshifts-of-finite-type), which are given by
       finitely many forbidden words,
       [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of

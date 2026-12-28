@@ -516,6 +516,8 @@ stem	primary	secondary	note
 37-dynamical-systems/47-non-wandering-points	37B20	37A05 37B02 37C10	strictly positive invariant measures (37A05); non-wandering sets and the Birkhoff centre (37B02); flows (37C10)
 37-dynamical-systems/48-topological-transitivity	37B02	37B05 37C10 54H15	transitive and minimal maps (37B05); flows (37C10); actions of monoids and groups (54H15)
 37-dynamical-systems/49-topological-mixing	37B02	37B05 37B10 37C10	transitive maps (37B05); topological Markov shifts and spacing shifts (37B10); flows (37C10)
+37-dynamical-systems/50-expansive-maps	37B05	37B10 37C10 54E15	subshifts and factors of subshifts (37B10); expansive flows (37C10); actions on uniform spaces (54E15)
+37-dynamical-systems/51-specification-property	37B65	37B05 37B10 37B40 37C10	isometries and transitivity (37B05); topological Markov shifts (37B10); positive topological entropy (37B40); specification of flows (37C10)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
