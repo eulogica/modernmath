@@ -108551,6 +108551,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Lp.coeFn_compMeasurePreserving",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 653,
+  "labels": [
+   "thm:koopman-operators-of-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Lp.compMeasurePreserving_continuous",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean",
@@ -108600,7 +108613,8 @@
   "labels": [
    "def:eigenfunction-of-a-map",
    "def:koopman-operator",
-   "prop:lebesgue-spaces-and-maps"
+   "prop:lebesgue-spaces-and-maps",
+   "thm:koopman-operators-of-factors"
   ],
   "sha256": null,
   "group": 2,
@@ -110079,6 +110093,19 @@
   "line": 65,
   "labels": [
    "prop:self-supporting-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Measure.exists_measurable_map_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Probability/Kernel/Representation.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:atomless-measures-on-standard-borel-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -243856,6 +243883,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ergodic.exists_rokhlinTower",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 457,
+  "labels": [
+   "cor:towers-for-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ergodic.finrank_eigenspace_eq_one",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Eigenfunction.lean",
@@ -253213,6 +253253,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasurableEquiv.exists_separated_completeSection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "thm:separated-sets-that-meet-every-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasurableSet.exists_nat_bool_injection_of_not_countable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
@@ -253285,6 +253338,19 @@
   "line": 101,
   "labels": [
    "thm:perfect-set-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Conservative.ae_mem_imp_positiveReturnTime_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:induced-maps-of-conservative-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -253473,6 +253539,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Lp.coeFn_compMeasurePreservingₗᵢEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreserving/Equiv.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:koopman-operators-of-isomorphic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.coeFn_fourierInv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
@@ -253505,7 +253584,8 @@
   "kind": "def",
   "line": 215,
   "labels": [
-   "prop:invariant-measures-and-integrals"
+   "prop:invariant-measures-and-integrals",
+   "thm:koopman-operators-of-isomorphic-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -253775,6 +253855,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.exists_mpModNull_equiv_unitInterval",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/AtomlessStandardBorel.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:atomless-measures-on-standard-borel-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.exists_mul_pow_le_measure_linearBowenBall",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/TopologicalEntropy/LinearBowenVolume.lean",
@@ -253881,6 +253974,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.nonempty_mod0MeasureIso_of_measure_univ_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/AtomlessStandardBorel.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:atomless-measures-on-standard-borel-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.MeasurePreserving.ae_birkhoffAverageSup_norm_lt_top",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/BirkhoffSum/Maximal.lean",
@@ -253902,6 +254008,33 @@
   "labels": [
    "thm:ergodic-decomposition",
    "thm:ergodic-decomposition-for-countable-semigroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "cor:visits-in-both-directions-for-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "cor:visits-in-both-directions-for-finite-measures",
+   "prop:visits-in-both-directions-of-time"
   ],
   "sha256": null,
   "group": 2,
@@ -253988,6 +254121,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.MeasurePreserving.exists_completeSection_mul_measure_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "thm:separated-sets-visited-by-almost-every-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.exists_rokhlinTower",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "cor:towers-for-bijective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.exists_rokhlinTower_of_aperiodic",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:rokhlin-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.exists_small_completeSection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 417,
+  "labels": [
+   "prop:small-sets-visited-by-almost-every-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.extend_subtypeVal",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Subtype.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "prop:factor-maps-defined-almost-everywhere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.MeasurePreserving.integral_birkhoffAverage",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/BirkhoffSum/Integrable.lean",
@@ -254021,6 +254219,19 @@
   "line": 138,
   "labels": [
    "thm:monotone-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "cor:visits-in-both-directions-for-finite-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -254218,6 +254429,19 @@
   "line": 404,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.exists_measurableSet_mapsTo_of_ae",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "lem:conull-sets-mapped-into-themselves"
   ],
   "sha256": null,
   "group": 2,
@@ -275465,6 +275689,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFactorMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "structure",
+  "line": 67,
+  "labels": [
+   "def:factor-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:rules-for-factor-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.comp_iterate_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:rules-for-factor-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFactorMap.ergodic",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
@@ -275472,6 +275735,45 @@
   "line": 170,
   "labels": [
    "prop:factors-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.fst",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:factor-maps-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.fst_compProd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:factor-maps-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:rules-for-factor-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -275498,6 +275800,71 @@
   "line": 162,
   "labels": [
    "prop:factors-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.prodMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:factor-maps-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.smul_measure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:rules-for-factor-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.snd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:factor-maps-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.snd_compProd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:factor-maps-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.toUnit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:factor-maps-of-products"
   ],
   "sha256": null,
   "group": 2,
@@ -275681,6 +276048,84 @@
   "line": 150,
   "labels": [
    "def:finite-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "def",
+  "line": 130,
+  "labels": [
+   "def:isomorphism-modulo-null-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull.ergodic_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 502,
+  "labels": [
+   "prop:ergodicity-under-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull.preErgodic_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "prop:ergodicity-under-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull.refl",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "prop:isomorphism-modulo-null-sets-is-an-equivalence-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull.symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 481,
+  "labels": [
+   "prop:isomorphism-modulo-null-sets-is-an-equivalence-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull.trans",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 485,
+  "labels": [
+   "prop:isomorphism-modulo-null-sets-is-an-equivalence-relation"
   ],
   "sha256": null,
   "group": 2,
@@ -276780,6 +277225,19 @@
   "line": 49,
   "labels": [
    "def:local-isometry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsomorphismModNull",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "structure",
+  "line": 92,
+  "labels": [
+   "def:isomorphism-modulo-null-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -278233,6 +278691,19 @@
   "line": 320,
   "labels": [
    "cor:cp-tensor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mod0MeasureIso",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/Mod0MeasureIso.lean",
+  "kind": "structure",
+  "line": 57,
+  "labels": [
+   "def:isomorphism-modulo-null-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -297856,6 +298327,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ergodic_inducedMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Ergodic.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "cor:induced-maps-of-ergodic-maps",
+   "thm:ergodicity-of-induced-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ergodic_inducedMap_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Ergodic.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "cor:induced-maps-of-ergodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ergodic_not_count",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
@@ -298620,6 +299118,32 @@
   "line": 70,
   "labels": [
    "lem:almost-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isomorphismModNull_of_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 426,
+  "labels": [
+   "thm:isomorphism-by-almost-inverse-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_iterate_inducedMap_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "lem:visits-and-the-induced-map"
   ],
   "sha256": null,
   "group": 2,
@@ -301145,6 +301669,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.inducedMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:return-time-and-induced-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instContractibleSpaceUniversalGSpace",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean",
@@ -302266,6 +302803,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isFactorMap_iff_exists_measurableSet",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:factor-maps-on-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFactor_groupVonNeumannAlgebra_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean",
@@ -302497,6 +303047,32 @@
   "line": 588,
   "labels": [
    "prop:local-homology-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isIsomorphicModNull_iff_exists_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 463,
+  "labels": [
+   "thm:isomorphism-by-almost-inverse-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isIsomorphicModNull_restrict_of_ae_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 548,
+  "labels": [
+   "prop:restriction-to-a-conull-invariant-set"
   ],
   "sha256": null,
   "group": 2,
@@ -303498,6 +304074,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.kac_return_time_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "cor:kac-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ker_bianchiMap",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
@@ -304005,6 +304594,59 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.lintegral_positiveReturnTime_eq_measure",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:kac-formula-for-bijective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lintegral_positiveReturnTime_eq_measure_iUnion_preimage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:kac-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lintegral_positiveReturnTime_eq_measure_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "cor:kac-formula-for-ergodic-maps",
+   "cor:return-times-and-infinite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lintegral_positiveReturnTime_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "cor:kac-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.locallyFinite_smul_dirichletDomain",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -304117,6 +304759,19 @@
   "line": 93,
   "labels": [
    "cor:norm-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lt_positiveReturnTime_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:measurability-of-return-times"
   ],
   "sha256": null,
   "group": 2,
@@ -304293,6 +304948,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurable_inducedMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:measurability-of-return-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurable_positiveReturnTime",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:measurability-of-return-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measureOrbitAverage",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean",
@@ -304314,6 +304995,72 @@
   "labels": [
    "ex:infinite-coin-tossing",
    "thm:binary-expansion-and-haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_compProd_of_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "prop:factor-maps-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_inducedMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "cor:induced-maps-for-finite-measures",
+   "thm:induced-maps-of-conservative-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_inducedMap_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "cor:induced-maps-for-finite-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_kernel_comp_of_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor/KernelProduct.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:factor-maps-of-products-with-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_restrict_of_ae_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 539,
+  "labels": [
+   "prop:restriction-to-a-conull-invariant-set"
   ],
   "sha256": null,
   "group": 2,
@@ -304366,6 +305113,33 @@
   "line": 113,
   "labels": [
    "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measure_eq_sum_preimage_firstEntrySet_inter_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "lem:return-times-and-first-visits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measure_eq_tsum_lt_positiveReturnTime_inter_preimage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/InducedMap/Kac.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "cor:levels-over-a-set-for-finite-measures",
+   "thm:measure-from-the-levels-over-a-set"
   ],
   "sha256": null,
   "group": 2,
@@ -306200,6 +306974,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.not_isIsomorphicModNull_id_not",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
+  "kind": "theorem",
+  "line": 594,
+  "labels": [
+   "ex:isomorphic-and-nonisomorphic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.not_isLipschitzDomain_roomsAndPassages",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -306938,6 +307725,19 @@
   "line": 1047,
   "labels": [
    "prop:dual-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.positiveReturnTime",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:return-time-and-induced-map"
   ],
   "sha256": null,
   "group": 2,

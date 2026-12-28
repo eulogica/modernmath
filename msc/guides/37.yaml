@@ -39,7 +39,12 @@
       every point of a set returns to it infinitely often, by the
       [Poincaré recurrence theorem](37-dynamical-systems/26-conservative-maps). A
       measure-preserving map is [ergodic](37-dynamical-systems/27-ergodic-maps) if the space
-      cannot be divided into two invariant sets of positive measure.
+      cannot be divided into two invariant sets of positive measure. Maps are compared by
+      [factor maps and isomorphisms](37-dynamical-systems/65-factors-and-isomorphisms) modulo
+      null sets. The first return to a set gives an
+      [induced map](37-dynamical-systems/66-return-times-and-induced-maps) of the set, and the
+      [Rokhlin lemma](37-dynamical-systems/67-rokhlin-lemma) divides almost the whole space
+      into a tower of disjoint preimages of one set, if almost no point is periodic.
     - >-
       If a map preserves a finite measure, the averages of an integrable function along its
       orbits converge, in the mean by the

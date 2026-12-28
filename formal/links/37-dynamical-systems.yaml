@@ -5488,3 +5488,429 @@ thm:entropy-of-toral-endomorphisms:
       This is the inequality ≤; see Theorem~\ref{thm:spectral-bound-for-the-entropy}. The other one is not
       in it.
     checked: 2026-12-28
+
+# Factors and isomorphisms, induced maps, and the Rokhlin lemma (pages 65, 66, and 67, 28 December 2026).
+
+# Factors and isomorphisms modulo null sets, return times and induced maps, and the Rokhlin lemma (pages 65, 66,
+# and 67, 28 December 2026).
+
+# 65-factors-and-isomorphisms
+
+lem:conull-sets-mapped-into-themselves:
+  - decl: MeasureTheory.exists_measurableSet_mapsTo_of_ae
+    source: tauceti
+    match: same
+    note: >-
+      Measurable T and QuasiMeasurePreserving T μ μ together say that T is nonsingular for μ, because
+      QuasiMeasurePreserving asks for measurability only up to a null set. The statement about the points is a
+      predicate p that holds almost everywhere. It need not define a measurable set.
+    checked: 2026-12-28
+
+def:factor-map:
+  - decl: TauCeti.IsFactorMap
+    source: tauceti
+    match: definition
+    note: >-
+      IsFactorMap π T S μ ν says that π is measure-preserving from μ to ν and that π ∘ T = S ∘ π almost
+      everywhere for μ. The maps T and S are arbitrary maps there; the page assumes that they are measurable.
+      The measures are arbitrary, as on the page. A measure-preserving system has no name of its own.
+    checked: 2026-12-28
+
+prop:rules-for-factor-maps:
+  - decl: [TauCeti.IsFactorMap.id, TauCeti.IsFactorMap.comp, TauCeti.IsFactorMap.smul_measure,
+      TauCeti.IsFactorMap.comp_iterate_ae_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the third is (2), with c in ℝ≥0∞. The last is the equation of (3),
+      π ∘ Tᵏ = Sᵏ ∘ π almost everywhere, for a map T with QuasiMeasurePreserving T μ μ, which need be
+      measurable only up to a null set. That π is measure-preserving, the other half of (3), is part of the
+      hypothesis.
+    checked: 2026-12-28
+
+prop:factor-maps-defined-almost-everywhere:
+  - decl: MeasureTheory.MeasurePreserving.extend_subtypeVal
+    source: tauceti
+    match: partial
+    note: >-
+      That the map φ of (2) is measure-preserving. A map between two measurable conull sets that preserves the
+      subspace measures is extended there by any measurable map, of which the constant map with the value y₀ is a
+      case. That φ satisfies the equation of a factor map is not stated, and neither is (1).
+    checked: 2026-12-28
+
+thm:factor-maps-on-invariant-sets:
+  - decl: TauCeti.isFactorMap_iff_exists_measurableSet
+    source: tauceti
+    match: same
+    note: >-
+      Measurable T and QuasiMeasurePreserving T μ μ together say that T is nonsingular for μ. The map S need not
+      be measurable there.
+    checked: 2026-12-28
+
+prop:factor-maps-of-products:
+  - decl: [TauCeti.IsFactorMap.prodMap, TauCeti.IsFactorMap.fst, TauCeti.IsFactorMap.snd,
+      TauCeti.IsFactorMap.toUnit]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last is (3), where the space with one point is Unit.
+      That the images ν and ν′ of s-finite measures are s-finite is Mathlib's
+      MeasureTheory.MeasurePreserving.sfinite, which is linked at
+      Proposition~\ref{prop:rules-for-measure-preserving-maps}. For the projection to the first factor the
+      measure μ on this factor is arbitrary, while the page assumes that it is s-finite.
+    checked: 2026-12-28
+
+prop:factor-maps-of-products-with-kernels:
+  - decl: [TauCeti.IsFactorMap.snd_compProd, TauCeti.IsFactorMap.fst_compProd,
+      TauCeti.measurePreserving_compProd_of_ae, TauCeti.measurePreserving_kernel_comp_of_ae]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the two claims of (1), and the last two those of (2). The measure ρ ⊗ₘ κ is the
+      product ρ ⊗ κ of the page, and κ ∘ₘ ρ is the measure κ • ρ, whose value at B is the integral of κ(p)(B)
+      with respect to ρ.
+    checked: 2026-12-28
+
+thm:koopman-operators-of-factors:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢ, MeasureTheory.Lp.coeFn_compMeasurePreserving]
+    match: partial
+    note: >-
+      The map J as a linear isometry for 1 ≤ p ≤ ∞, and its description by representatives: J g = g ∘ φ almost
+      everywhere. The functions have values in any normed module, and φ is any measure-preserving map. The
+      equation with the operators of T and S, the range of J, and (2) are not among them.
+    checked: 2026-12-28
+
+def:isomorphism-modulo-null-sets:
+  - decl: [TauCeti.IsomorphismModNull, TauCeti.IsIsomorphicModNull]
+    source: tauceti
+    match: definition
+    note: >-
+      IsomorphismModNull T μ S ν consists of two measure-preserving maps X → Y and Y → X between the whole
+      spaces and of two conull sets, source and target, that T and S map into themselves; the two maps are
+      inverse to each other between these sets, and the first satisfies the equation on the source. The page
+      asks only for a bijection between the two sets. For nonempty spaces the two notions agree: the
+      declarations toMeasurableEquiv, measurePreserving_toMeasurableEquiv, and toMeasurableEquiv_restrict
+      give the bijection of the page, and ofMeasurableEquivRestrict extends such a bijection by constants. If
+      exactly one of the spaces is empty and the measure on the other one is zero, the maps are isomorphic
+      only in the sense of the page. IsIsomorphicModNull says that there is an isomorphism.
+    checked: 2026-12-28
+  - decl: TauCeti.Mod0MeasureIso
+    source: tauceti
+    match: related
+    note: >-
+      An isomorphism of measure spaces, without maps T and S: two measure-preserving maps that are inverse to
+      each other almost everywhere. For nonempty spaces such a pair exists if and only if the spaces are
+      isomorphic in the sense of the page (Theorem~\ref{thm:isomorphism-by-almost-inverse-maps} for the
+      identity maps).
+    checked: 2026-12-28
+
+prop:isomorphism-modulo-null-sets-is-an-equivalence-relation:
+  - decl: [TauCeti.IsIsomorphicModNull.refl, TauCeti.IsIsomorphicModNull.symm, TauCeti.IsIsomorphicModNull.trans]
+    source: tauceti
+    match: same
+    note: >-
+      For the notion IsIsomorphicModNull, which differs from the one of the page only if a space is empty (see
+      the note at Definition~\ref{def:isomorphism-modulo-null-sets}). The three spaces may lie in different
+      universes.
+    checked: 2026-12-28
+
+prop:restriction-to-a-conull-invariant-set:
+  - decl: [TauCeti.isIsomorphicModNull_restrict_of_ae_mem, TauCeti.measurePreserving_restrict_of_ae_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      Both assume that T preserves μ and that μ is not zero. In the first claim the page assumes only that T is
+      measurable, and in both claims μ may be zero. If μ is zero and the set is empty, but X is not, then the two
+      maps are not isomorphic in the sense of IsIsomorphicModNull, which asks for maps between the whole spaces.
+      The subspace measure is μ.comap Subtype.val, and hMaps.restrict T s s is the restriction of T to the set.
+    checked: 2026-12-28
+
+thm:isomorphism-by-almost-inverse-maps:
+  - decl: [TauCeti.isIsomorphicModNull_iff_exists_ae, TauCeti.exists_isomorphismModNull_of_ae]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equivalence of (a) and (b), where the two maps of (b) form a Mod0MeasureIso. It holds
+      without the condition that the spaces are not empty, because IsIsomorphicModNull contains maps between
+      the whole spaces. The second is the last claim: the isomorphism has the two given maps. Both assume that S
+      is nonsingular too, which the page does not: if T is nonsingular, this follows from (a) and from (b)
+      (Proposition~\ref{prop:images-of-invariant-measures}).
+    checked: 2026-12-28
+
+prop:ergodicity-under-isomorphism:
+  - decl: [TauCeti.IsIsomorphicModNull.ergodic_iff, TauCeti.IsIsomorphicModNull.preErgodic_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the statement, for the notion IsIsomorphicModNull, which differs from the one of the page
+      only if a space is empty (see the note at Definition~\ref{def:isomorphism-modulo-null-sets}). The second
+      is the equivalence for the condition on the invariant sets alone (PreErgodic), without measurable maps.
+    checked: 2026-12-28
+
+thm:koopman-operators-of-isomorphic-maps:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv, MeasureTheory.Lp.coeFn_compMeasurePreservingₗᵢEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      For two measure-preserving maps f from X to Y and g from Y to X with f ∘ g = id almost everywhere, the first
+      is the composition with f as a bijective linear isometry of L^p(ν) onto L^p(μ) for 1 ≤ p ≤ ∞, and the second
+      says that it takes h to h ∘ f almost everywhere. If f and g extend φ₀ and its inverse by constants, this is
+      the operator V. Its equation with the operators of T and S, (1), and the unitary equivalence in (2) are not
+      among them.
+    checked: 2026-12-28
+
+thm:atomless-measures-on-standard-borel-spaces:
+  - decl: [MeasureTheory.Measure.exists_mpModNull_equiv_unitInterval,
+      MeasureTheory.Measure.nonempty_mod0MeasureIso_of_measure_univ_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first gives two measure-preserving maps between X and the unit interval that are inverse to each
+      other almost everywhere; by Theorem~\ref{thm:isomorphism-by-almost-inverse-maps} this is an isomorphism
+      modulo null sets. The second is the last claim, more generally for finite measures with the same total
+      mass, which is not zero. NullSingletonClass says that the points are null sets, which on a standard
+      Borel space means that the measure is atomless.
+    checked: 2026-12-28
+  - decl: MeasureTheory.Measure.exists_measurable_map_eq
+    match: related
+    note: >-
+      Every probability measure on a standard Borel space, with atoms or without, is the image of Lebesgue measure
+      on the unit interval under a measurable map. There is no map in the other direction.
+    checked: 2026-12-28
+
+ex:isomorphic-and-nonisomorphic-maps:
+  - decl: TauCeti.not_isIsomorphicModNull_id_not
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for counting measure on the two truth values, where not is the exchange of the two points.
+    checked: 2026-12-28
+
+# 66-return-times-and-induced-maps
+
+def:return-time-and-induced-map:
+  - decl: [TauCeti.positiveReturnTime, TauCeti.inducedMap]
+    source: tauceti
+    match: definition
+    note: >-
+      The return time has values in ℕ∞ and is the value of Mathlib's hittingAfter for the orbit of x, with
+      visits from the time 1 on (positiveReturnTime_eq_hittingAfter). It is ⊤ if there is no visit. The
+      induced map takes x to Tⁿ(x), where n is the return time as a natural number, with n = 0 for ⊤. So it is
+      defined on the whole space and fixes the points with an infinite return time, as on the page
+      (inducedMap_eq_self_of_positiveReturnTime_eq_top).
+    checked: 2026-12-28
+
+prop:measurability-of-return-times:
+  - decl: [TauCeti.lt_positiveReturnTime_iff, TauCeti.measurable_positiveReturnTime, TauCeti.measurable_inducedMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the description of the points with a return time greater than k. The other two are the
+      measurability of the return time, for the σ-algebra of all subsets of ℕ∞, and of the induced map.
+    checked: 2026-12-28
+
+lem:visits-and-the-induced-map:
+  - decl: TauCeti.exists_iterate_inducedMap_eq
+    source: tauceti
+    match: partial
+    note: >-
+      It says that Tⁿ(x) is some iterate of x under the induced map if Tⁿ(x) ∈ A. Which iterate it is, namely
+      the one whose index is the number of the visits up to the time n, is not stated.
+    checked: 2026-12-28
+
+lem:return-times-and-first-visits:
+  - decl: TauCeti.measure_eq_sum_preimage_firstEntrySet_inter_add
+    source: tauceti
+    match: same
+    note: >-
+      firstEntrySet T A B n is the set Dₙ(A,B) of the page. The kth term of the sum, for k from 0 to n − 1, is
+      the measure of T⁻¹(Dₖ(A,B)) ∩ A. This is the set of the points x ∈ A whose return time is at least k + 1
+      and for which Tᵏ⁺¹(x) ∈ B.
+    checked: 2026-12-28
+
+thm:induced-maps-of-conservative-maps:
+  - decl: [MeasureTheory.Conservative.ae_mem_imp_positiveReturnTime_ne_top, TauCeti.measurePreserving_inducedMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (1), for a set in the σ-algebra of the completion of μ. The second is (2)
+      for a finite measure, for which every map that preserves it is conservative (see
+      Corollary~\ref{cor:induced-maps-for-finite-measures}). That the induced map is conservative, and (2) for
+      infinite measures, are not stated.
+    checked: 2026-12-28
+
+cor:induced-maps-for-finite-measures:
+  - decl: [TauCeti.measurePreserving_inducedMap, TauCeti.measurePreserving_inducedMap_smul]
+    source: tauceti
+    match: same
+    note: >-
+      μ.restrict A is the restriction as a measure on X. The second claim is stated without the condition
+      μ(A) > 0.
+    checked: 2026-12-28
+
+thm:ergodicity-of-induced-maps:
+  - decl: TauCeti.ergodic_inducedMap
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1) for a finite measure, for which every map that preserves it is conservative (see
+      Corollary~\ref{cor:induced-maps-of-ergodic-maps}). The first claim, on quasi-ergodic maps, infinite measures,
+      and the converse (2) are not treated.
+    checked: 2026-12-28
+
+cor:induced-maps-of-ergodic-maps:
+  - decl: [TauCeti.ergodic_inducedMap, TauCeti.ergodic_inducedMap_smul]
+    source: tauceti
+    match: same
+    note: >-
+      μ.restrict A is the restriction as a measure on X. The second claim is stated without the condition
+      μ(A) > 0.
+    checked: 2026-12-28
+
+thm:kac-formula:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_iUnion_preimage
+    source: tauceti
+    match: same
+    note: >-
+      The integral is that of a function with values in ℝ≥0∞.
+    checked: 2026-12-28
+
+cor:kac-formula-for-ergodic-maps:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_univ
+    source: tauceti
+    match: same
+    note: >-
+      The integral is that of a function with values in ℝ≥0∞, and the condition on A is μ(A) ≠ 0.
+    checked: 2026-12-28
+
+cor:kac-lemma:
+  - decl: [TauCeti.kac_return_time_integral, TauCeti.lintegral_positiveReturnTime_eq_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first contains the three claims, for the return time as a real-valued function that is 0 where the
+      return time is infinite. The second is the value of the integral for the function with values in ℝ≥0∞.
+    checked: 2026-12-28
+
+prop:kac-formula-for-bijective-maps:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and the set on the
+      right-hand side is written as the union of the preimages of A under the iterates of the inverse, which are
+      the sets Tⁿ(A).
+    checked: 2026-12-28
+
+prop:visits-in-both-directions-of-time:
+  - decl: MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem
+    source: tauceti
+    match: partial
+    note: >-
+      For a map that preserves a finite measure, which is then conservative (see
+      Corollary~\ref{cor:visits-in-both-directions-for-finite-measures}). Conservative maps in general are not
+      treated.
+    checked: 2026-12-28
+
+cor:visits-in-both-directions-for-finite-measures:
+  - decl: [MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem,
+      MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem,
+      MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection]
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and A may be any set in the
+      σ-algebra of the completion of μ. The first says that almost every point whose forward orbit visits A has a
+      backward orbit that visits A. For T and for its inverse these are the two inclusions between the first two
+      sets, and the third set is their union. The other two are the case in which the third set is conull
+      (IsCompleteSection): then so are the second one and the first one.
+    checked: 2026-12-28
+
+thm:measure-from-the-levels-over-a-set:
+  - decl: TauCeti.measure_eq_tsum_lt_positiveReturnTime_inter_preimage
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for a finite measure and for a set A whose forward saturation, the set V of the page, has the
+      full measure μ(X), so that μ(E ∩ V) = μ(E). The page has the formula for conservative maps, whose invariant
+      measure may be infinite, and for every measurable set A. The last claim, on the integral, is for finite
+      measures the declaration at Theorem~\ref{thm:kac-formula}.
+    checked: 2026-12-28
+
+cor:levels-over-a-set-for-finite-measures:
+  - decl: TauCeti.measure_eq_tsum_lt_positiveReturnTime_inter_preimage
+    source: tauceti
+    match: same
+    note: >-
+      The condition on A is written as μ(⋃ₙ T⁻ⁿ(A)) = μ(X), which for a finite measure says that almost every
+      orbit visits A.
+    checked: 2026-12-28
+
+cor:return-times-and-infinite-measures:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_univ
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for a finite measure, for which every ergodic map is conservative. Infinite measures and the
+      claim on integrability are not treated.
+    checked: 2026-12-28
+
+# 67-rokhlin-lemma
+
+cor:towers-for-bijective-maps:
+  - decl: MeasureTheory.MeasurePreserving.exists_rokhlinTower
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions. The condition on A is
+      that for almost every x some iterate of the inverse takes x into A.
+    checked: 2026-12-28
+
+cor:towers-for-ergodic-maps:
+  - decl: Ergodic.exists_rokhlinTower
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions.
+    checked: 2026-12-28
+
+thm:separated-sets-that-meet-every-orbit:
+  - decl: MeasurableEquiv.exists_separated_completeSection
+    source: tauceti
+    match: same
+    note: >-
+      orbitSaturation A is the set of the points x with Tᵏ(x) ∈ A for some integer k. The number N may also
+      be 0 there, which gives nothing new.
+    checked: 2026-12-28
+
+thm:separated-sets-visited-by-almost-every-orbit:
+  - decl: MeasureTheory.MeasurePreserving.exists_completeSection_mul_measure_le
+    source: tauceti
+    match: partial
+    note: >-
+      For a bijective map that preserves μ and is aperiodic: there is a set A with N μ(A) ≤ μ(X) such that
+      for almost every x some Tᵏ(x) with an integer k, which may be negative, is in A. That no point of A
+      returns to A before the time N, and that the visits are infinitely many, is not in the statement. The map
+      need not be conservative there, but for μ(X) = ∞ the bound says nothing, and for a finite measure the map is
+      conservative.
+    checked: 2026-12-28
+
+prop:small-sets-visited-by-almost-every-orbit:
+  - decl: MeasureTheory.MeasurePreserving.exists_small_completeSection
+    source: tauceti
+    match: partial
+    note: >-
+      For a bijective map and a finite measure. Almost every point has some Tᵏ(x) in A with an integer k. By
+      the recurrence theorem (Theorem~\ref{thm:poincare-recurrence}) there are then infinitely many k ≥ 0 of
+      this kind for almost every x.
+    checked: 2026-12-28
+
+thm:rokhlin-lemma:
+  - decl: MeasureTheory.MeasurePreserving.exists_rokhlinTower_of_aperiodic
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and CountablySeparated
+      is the condition that a sequence of measurable sets separates the points. Aperiodic has no name there: the
+      hypothesis is that the set of the points with Tʲ(x) = x has the outer measure zero for every j ≥ 1.
+    checked: 2026-12-28
