@@ -1,5 +1,5 @@
 ---
-description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
+description: "Linear algebra: bases and dimension, determinants, dual spaces, matrices and their rank, Gaussian elimination, Schur complements, eigenvalues, the Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor products, linearly disjoint submodules, tensor, symmetric, exterior, and Clifford algebras, pin and spin groups, symmetric powers, orientations, volume forms, Kronecker products, positive definite, stochastic, circulant, and totally unimodular matrices, and Hadamard matrices."
 ---
 
 (sec-about-linear-algebra)=
@@ -14,8 +14,10 @@ in it. Permanent tags assigned in this area begin with P.
 * [15Axx Basic linear algebra](https://modernmath.com/msc/15Axx/): bases and dimension,
   dual spaces, matrices and their rank, Gaussian elimination, Schur complements,
   determinants, eigenvalues, Gershgorin's circle theorem, diagonalisation with the
-  Jordan–Chevalley decomposition, bilinear and quadratic forms, tensor and Kronecker
-  products, and the tensor, symmetric, exterior, and Clifford algebras.
+  Jordan–Chevalley decomposition, bilinear, sesquilinear, and quadratic forms, tensor
+  products of modules, of algebras, and of bilinear and quadratic forms, Kronecker
+  products, the tensor, symmetric, exterior, and Clifford algebras, and the pin and spin
+  groups.
 * [15Bxx Special matrices](https://modernmath.com/msc/15Bxx/): Hermitian and positive
   definite matrices, permutation matrices and stochastic matrices, circulant matrices
   and Hadamard matrices, and totally unimodular and totally nonnegative matrices.
@@ -29,7 +31,10 @@ and [Schauder bases](#sec-schauder-bases). That area also contains [tensor produ
 Banach spaces](#sec-projective-tensor-norm). These, the [tensor products of Hilbert
 spaces](#sec-tensor-products-operators), and those of [C*-algebras](#sec-tensor-products) are
 completions of the tensor products of this area. The [spectral theorem](#sec-hilbert-space-operators) for
-symmetric operators on a finite-dimensional inner product space is in the area Operator theory.
+symmetric operators on a finite-dimensional inner product space is in the area Operator theory. The
+[groups of matrices that preserve a form](#sec-unitary-orthogonal-and-symplectic-groups) are in the area
+Group theory and generalizations, and [lattices with a form](#sec-dual-lattices) are in the area Number
+theory.
 
 **Conventions.** Vector spaces are over an arbitrary field, usually written $K$, which is
 commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a

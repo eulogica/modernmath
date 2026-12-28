@@ -2533,3 +2533,1307 @@ cor:golden-rotation-ratios:
     note: >-
       The two sentences of the corollary, for every natural number N.
     checked: 2026-12-27
+
+# Non-wandering points, topological transitivity, and topological mixing (pages 47, 48, and 49, 27 December 2026).
+
+# 47-non-wandering-points
+
+def:non-wandering-point:
+  - decl: TauCeti.nonwanderingSet
+    source: tauceti
+    match: definition
+    note: >-
+      The set of the non-wandering points of a map that need not be continuous: every neighbourhood U
+      of the point has an iterate with an exponent n > 0 for which fⁿ(U) meets U. Wandering points
+      have no name of their own.
+    checked: 2026-12-27
+
+prop:non-wandering-set:
+  - decl: [TauCeti.isClosed_nonwanderingSet, Function.IsPeriodicPt.mem_nonwanderingSet, Dense.nonwanderingSet_eq_univ]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3). In the second one the hypotheses are fⁿ(x) = x and
+      n > 0. The inclusion of the set of the periodic points, which gives the case named in (3), is
+      TauCeti.periodicPts_subset_nonwanderingSet.
+    checked: 2026-12-27
+
+prop:non-wandering-points-under-semiconjugacies:
+  - decl: [Function.Semiconj.mapsTo_nonwanderingSet, Function.Semiconj.nonwanderingSet_eq_univ, Homeomorph.nonwanderingSet_symm_comp_comp]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3). The third says that the non-wandering set of
+      e⁻¹ ∘ g ∘ e is the preimage under the homeomorphism e of that of g, which is (3) for π = e and
+      f = e⁻¹ ∘ g ∘ e.
+    checked: 2026-12-27
+
+prop:invariance-of-the-non-wandering-set:
+  - decl: [Continuous.mapsTo_nonwanderingSet, Function.LeftInverse.nonwanderingSet_subset, Homeomorph.image_nonwanderingSet, Homeomorph.preimage_nonwanderingSet]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), and the last two are (3). The second one is more general than (2):
+      if g is a left inverse of f, then Ω(f) ⊆ Ω(g). For a bijection f this gives (2) with g = f⁻¹ and
+      with the two maps exchanged. For a homeomorphism (2) is Homeomorph.nonwanderingSet_symm.
+    checked: 2026-12-27
+
+prop:non-wandering-points-and-invariant-measures:
+  - decl: [MeasureTheory.Conservative.nonwanderingSet_eq_univ, MeasureTheory.MeasurePreserving.nonwanderingSet_eq_univ]
+    source: tauceti
+    match: same
+    note: >-
+      OpensMeasurableSpace says that the open sets are measurable, and IsOpenPosMeasure that the measure
+      is strictly positive. The first declaration is the statement for conservative maps, which there
+      need only be measurable up to a null set, and the second one is the statement for maps that
+      preserve a finite measure.
+    checked: 2026-12-27
+
+ex:non-wandering-points:
+  - decl: [TauCeti.Examples.NonwanderingSet.nonwanderingSet_add_one, TauCeti.Examples.NonwanderingSet.nonwanderingSet_sqMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1). The second one is (2) for the circle ℝ/ℤ as the space Y. The other
+      examples are not in Lean.
+    checked: 2026-12-27
+
+# 48-topological-transitivity
+
+def:topologically-transitive-map:
+  - decl: MulAction.IsTopologicallyTransitive
+    match: definition
+    note: >-
+      Defined for an action of a monoid. A map f is topologically transitive if the action of the
+      monoid IterateMulAct f of its iterates is, with the iterate f⁰ included. No name is given to the
+      property of f, nor to the set of the transition times.
+    checked: 2026-12-27
+  - decl: [Flow.IsTopologicallyTransitive, Flow.isTopologicallyTransitive_iff, Flow.isTopologicallyTransitive_restrictNonneg_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration defines topologically transitive flows by the action of the times, and the
+      second one is the condition on open sets that this page uses. Forward transitivity has no name of
+      its own: it is the transitivity of the flow Flow.restrictNonneg of the times t ≥ 0, and the third
+      declaration is the condition on open sets for it.
+    checked: 2026-12-27
+
+thm:points-with-dense-orbits:
+  - decl: [MulAction.isGδ_setOf_dense_orbit, MulAction.setOf_dense_orbit_mem_residual, MulAction.exists_dense_orbit]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3). The first one assumes only that every element of a
+      set M acts as a continuous map, without a multiplication in M. The intersection in the proof is
+      MulAction.setOf_dense_orbit_eq_biInter.
+    checked: 2026-12-27
+
+thm:dense-orbits-of-group-actions:
+  - decl: [MulAction.isTopologicallyTransitive_of_dense_orbit, MulAction.exists_dense_orbit, MulAction.setOf_dense_orbit_mem_residual, Flow.isTopologicallyTransitive_iff_exists_dense_orbit]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1). The next two are stated for monoids. They give the other implication
+      in (2) and the claim of (2) that the points with a dense orbit form a comeagre set. The fourth
+      declaration is the equivalence in (2) for the flows of a group with a topology, for which the
+      addition of the times need not be continuous.
+    checked: 2026-12-27
+
+prop:rules-for-transitive-maps:
+  - decl: Homeomorph.isTopologicallyTransitive_iterateMulAct_symm_iff
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2) for a homeomorphism. For a continuous map f the statement (3) is the case of
+      Proposition~\ref{prop:flows-with-transitive-time-maps} for the flow of the iterates of f, with
+      the times in ℕ. The statement (1) on semiconjugacies is not there, and neither are (2) and (3) for
+      maps that are not continuous.
+    checked: 2026-12-27
+
+prop:flows-with-transitive-time-maps:
+  - decl: Flow.isTopologicallyTransitive_of_iterateMulAct
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis is that the action of the monoid IterateMulAct (ϕ t) of the iterates of the time map
+      is topologically transitive. The times form a monoid with a topology, for which the addition need
+      not be continuous.
+    checked: 2026-12-27
+
+prop:late-visits-of-flows:
+  - decl: [Flow.exists_ge_and_image_inter_nonempty_of_isTopologicallyTransitive_restrictNonneg, Flow.exists_ge_and_apply_mem_of_dense_forwardOrbit]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The times form a group with a topology and with a preorder
+      that is preserved by translations from the left (AddLeftMono). The addition of the times need not
+      be continuous.
+    checked: 2026-12-27
+
+thm:dense-forward-orbits-of-maps:
+  - decl: [MulAction.exists_dense_orbit, MulAction.setOf_dense_orbit_mem_residual, Homeomorph.isTopologicallyTransitive_iterateMulAct_of_not_bddAbove]
+    source: tauceti
+    match: partial
+    note: >-
+      For the monoid IterateMulAct f of the iterates of a topologically transitive continuous map f the
+      first declaration gives a point with a dense forward orbit, as in (d), and the second one says that
+      these points form a comeagre set. Neither assumes that f(X) is dense, or that the space is a T₁
+      space or has no isolated points. The
+      third declaration is the implication from (b) to (a) for homeomorphisms of an arbitrary space: its
+      hypothesis is that for every nonempty open set V the integers n with fⁿ(x) ∈ V have no upper
+      bound. This implication for other maps and the passage from dense forward orbits to omega-limit
+      sets are not there.
+    checked: 2026-12-27
+
+thm:dense-forward-orbits-of-flows:
+  - decl: [Flow.exists_dense_forwardOrbit_of_isTopologicallyTransitive_restrictNonneg, Homeomorph.isTopologicallyTransitive_iterateMulAct_of_not_bddAbove]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the implication from (a) to (b), for all monoids of times with a preorder
+      that is preserved by translations from the left. That (a) implies (d), for the points with a dense
+      forward orbit, is the additive form of MulAction.setOf_dense_orbit_mem_residual for the action of
+      the times t ≥ 0. By Flow.exists_ge_and_apply_mem_of_dense_forwardOrbit condition (b) implies that
+      x visits every nonempty open set at arbitrarily late times, which is (c) without omega-limit sets.
+      The second declaration is the implication from this form of (c) to (a) for flows of ℤ. For flows of
+      ℝ it is not there.
+    checked: 2026-12-27
+
+thm:two-sided-and-forward-transitivity:
+  - decl: Homeomorph.isTopologicallyTransitive_iterateMulAct_of_zpowers
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis on open sets is that the action of the group of the powers of the homeomorphism
+      (Subgroup.zpowers) is topologically transitive, and the condition (𝓝[≠] x).NeBot for all x says
+      that no point is isolated. The returns at late times that the proof uses are in
+      Homeomorph.exists_le_pow_apply_mem_of_zpowers.
+    checked: 2026-12-27
+
+thm:two-sided-transitivity-in-baire-spaces:
+  - decl: Homeomorph.isTopologicallyTransitive_iterateMulAct_of_zpowers_of_baire
+    source: tauceti
+    match: same
+    note: >-
+      The hypotheses are written as for Theorem~\ref{thm:two-sided-and-forward-transitivity}. The proof is
+      different there: it uses an orbit that is dense for all integer times.
+    checked: 2026-12-27
+
+cor:dense-forward-and-backward-orbits:
+  - decl: [Homeomorph.isGδ_setOf_dense_range_iterate_and_symm, Homeomorph.setOf_dense_range_iterate_and_symm_mem_residual, Homeomorph.isTopologicallyTransitive_zpowers_iff_exists_dense_range_iterate_and_symm]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3). The condition on open sets in (2) is the
+      topological transitivity of the action of the group of the powers of the homeomorphism.
+    checked: 2026-12-27
+
+prop:finitely-many-transition-times:
+  - decl: [MulAction.exists_finite_transitions, MulAction.exists_bounded_iterate_transitions, MulAction.exists_finite_transitions_of_metric, MulAction.exists_bounded_iterate_transitions_of_metric]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), and the last two are the versions for a pseudometric.
+      The case of a flow is Flow.IsTopologicallyTransitive.exists_finite_orbit_transitions, and for a
+      pseudometric Flow.IsTopologicallyTransitive.exists_finite_orbit_transitions_of_metric.
+    checked: 2026-12-27
+
+ex:topologically-transitive-maps:
+  - decl: [TauCeti.not_isTopologicallyTransitive_id, TauCeti.isTopologicallyTransitive_not, TauCeti.Examples.FlowTransitive.isTopologicallyTransitive_translationFlow, TauCeti.Examples.FlowTransitive.not_isTopologicallyTransitive_translationFlow_one, TauCeti.Examples.FlowTransitive.isTopologicallyTransitive_erealTranslationFlow, TauCeti.Examples.FlowTransitive.not_dense_forwardOrbit_erealTranslationFlow]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the statements in (1) on the identity and on the exchange of two
+      points, which is the map Bool.not. The next two are (3): the translation flow of ℝ/pℤ is
+      topologically transitive for every real number p, and for p = 1 its time map for the time 1 is the
+      identity and is not topologically transitive. The last two are the statements in (4) that the
+      translation flow of [−∞, ∞] is topologically transitive and that no forward orbit of it is dense.
+      The other statements are not there in this form. For the dense orbits in (2) see
+      Theorem~\ref{thm:dense-or-finite-orbits}.
+    checked: 2026-12-27
+
+# 49-topological-mixing
+
+def:topological-mixing:
+  - decl: [TauCeti.IsTopologicallyMixing, Flow.IsTopologicallyMixing]
+    source: tauceti
+    match: definition
+    note: >-
+      The two declarations define topologically mixing maps and flows. That fⁿ(U) meets V for all large
+      n is written ∀ᶠ n in atTop. For flows the times form a monoid with any preorder. If every two
+      times have a common upper bound, then the condition is the one of this page. Topological weak
+      mixing is not defined.
+    checked: 2026-12-27
+
+prop:mixing-implies-transitivity:
+  - decl: [TauCeti.IsTopologicallyMixing.isTopologicallyTransitive, Flow.IsTopologicallyMixing.isTopologicallyTransitive_restrictNonneg, Flow.IsTopologicallyMixing.isTopologicallyTransitive]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), and the other two are the two claims of (2). IsDirectedOrder says that
+      every two times have a common upper bound. The third declaration does not need that the preorder is
+      preserved by translations.
+    checked: 2026-12-27
+
+prop:factors-of-mixing-systems:
+  - decl: [TauCeti.IsTopologicallyMixing.of_semiconj, TauCeti.isTopologicallyMixing_conj_iff, Flow.IsTopologicallyMixing.of_isSemiconjugacy, Homeomorph.isTopologicallyMixing_conjFlow_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), the second one is (2), and the last two are (3). The fourth one is
+      about the flow e ∘ φₜ ∘ e⁻¹ that a homeomorphism e transports to Y. Every flow that is conjugate
+      to φ is of this form.
+    checked: 2026-12-27
+
+thm:iterates-of-mixing-maps:
+  - decl: [TauCeti.IsTopologicallyMixing.iterate, TauCeti.IsTopologicallyMixing.of_iterate_of_continuous, TauCeti.IsTopologicallyMixing.of_iterate]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1). The other two are (2) for continuous maps and for open maps. The
+      equivalences are TauCeti.isTopologicallyMixing_iterate_iff_of_continuous and
+      TauCeti.isTopologicallyMixing_iterate_iff.
+    checked: 2026-12-27
+
+thm:mixing-flows-and-time-maps:
+  - decl: Flow.isTopologicallyMixing_iff_apply
+    source: tauceti
+    match: same
+    note: >-
+      The two directions are Flow.IsTopologicallyMixing.isTopologicallyMixing_apply and
+      Flow.isTopologicallyMixing_of_apply. All three are about flows of ℝ. The page deduces the statement
+      from the one for semiflows, Proposition~\ref{prop:mixing-semiflows-and-time-maps}, which is not in
+      Lean.
+    checked: 2026-12-27
+  - decl: Flow.exists_nhds_isOpen_mapsTo
+    source: tauceti
+    match: related
+    note: >-
+      A step of the proof in Lean, and of the proof of
+      Proposition~\ref{prop:mixing-semiflows-and-time-maps} here: for a given time r there are a
+      neighbourhood of r and a nonempty open set that is carried into V at all times in this
+      neighbourhood. The times can form any group with a topology.
+    checked: 2026-12-27
+
+prop:common-times-for-transitions:
+  - decl: [TauCeti.IsTopologicallyMixing.eventually_orbit_transitions_of_totallyBounded, TauCeti.IsTopologicallyMixing.eventually_orbit_transitions]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the statement for two totally bounded sets, and the second one is the
+      statement for a compact space. That there is m such that something holds for all n ≥ m is written
+      ∀ᶠ n in atTop.
+    checked: 2026-12-27
+
+ex:topologically-mixing-maps:
+  - decl: [TauCeti.not_isTopologicallyMixing_id, TauCeti.not_isTopologicallyMixing_not, Flow.not_isTopologicallyMixing_of_apply_eq_id, TauCeti.Examples.FlowMixing.not_isTopologicallyMixing_translationFlow]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts of (3): the identity of a Hausdorff space with at least two points, the exchange of the two
+      points of a discrete space, flows of ℝ on such a Hausdorff space with φₜ = id for some t > 0, and
+      the translation flow of the circle ℝ/pℤ for p > 0. The statement on maps with fᵏ = id is not
+      stated, but it follows from the first declaration and
+      Theorem~\ref{thm:iterates-of-mixing-maps}(1). The transitivity of the flow on the circle is linked
+      at Example~\ref{ex:topologically-transitive-maps}. The other examples are not there.
+    checked: 2026-12-27
+
+# Invariant measures, ergodic measures, and unique ergodicity (pages 54, 55, and 56, 27 December 2026).
+
+# Invariant measures of continuous maps, ergodic measures, and unique ergodicity (pages 54, 55, and 56,
+# 27 December 2026).
+
+# 54-invariant-measures-of-continuous-maps
+
+def:invariant-probability-measures:
+  - decl: [TauCeti.invariantProbabilities, TauCeti.mem_invariantProbabilities_iff_map_eq,
+      TauCeti.measureOrbitAverage]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is defined for every map T: a member of invariantProbabilities T is a probability measure ν
+      with MeasurePreserving T ν ν, which includes that T is measurable. For a measurable map this says
+      that ν.map T = ν. The orbit average measureOrbitAverage T μ n is defined for every measure μ and every
+      n, as n⁻¹ times the sum of the images of μ under the first n iterates. It is 0 for n = 0, and so it is
+      a probability measure only for n ≥ 1. The set of the regular invariant measures has no name of its own
+      (Theorem~\ref{thm:set-of-regular-invariant-measures}).
+    checked: 2026-12-27
+  - decl: MeasureTheory.empiricalMeasure
+    match: definition
+    note: >-
+      empiricalMeasure f x n is the measure of (2) for a point mass, but with n + 1 points of the orbit
+      of x in the place of n. So it is a probability measure for every natural number n, and for n = 0 it is
+      the point mass at x.
+    checked: 2026-12-27
+
+prop:set-of-invariant-probability-measures:
+  - decl: [TauCeti.convex_setOf_measurePreserving, TauCeti.measurableSet_invariantProbabilities]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), with weights in ℝ≥0∞ whose sum is 1, for the set of the measures ν that are
+      probability measures and preserved by T. The second is (2). The σ-algebra on the type of the
+      probability measures is the trace of the one on the type of all measures, as in
+      Definition~\ref{def:measurable-space-of-measures}.
+    checked: 2026-12-27
+
+thm:compactness-of-invariant-probability-measures:
+  - decl: [TauCeti.isClosed_invariantProbabilities, TauCeti.isCompact_invariantProbabilities]
+    source: tauceti
+    match: general
+    note: >-
+      The space is assumed to be in the class HasOuterApproxClosed: the indicator function of a closed set F
+      is the pointwise limit of continuous functions fₙ with values in [0,1] that are equal to 1 on F. This
+      is the same as perfect normality. In a perfectly normal space F is the zero set of a continuous
+      function f with values in [0,1], and the powers of 1 − f have the limit. Conversely, F is the zero set
+      of the sum of the functions 2⁻ⁿ(1 − fₙ).
+    checked: 2026-12-27
+
+prop:orbit-averages-of-measures:
+  - decl: MeasureTheory.integral_empiricalMeasure_eq_birkhoffaverage
+    match: partial
+    note: >-
+      This is the last claim of (1), for n + 1 points of the orbit and for every function with values in a
+      Banach space, if the sets with one element are measurable. The average is taken with scalars in ℝ≥0.
+    checked: 2026-12-27
+  - decl: [TauCeti.isProbabilityMeasure_measureOrbitAverage, TauCeti.integral_measureOrbitAverage_bounded,
+      TauCeti.norm_integral_comp_sub_integral_measureOrbitAverage_le,
+      TauCeti.norm_integral_comp_sub_integral_empiricalMeasure_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (1). The second is the first equation of (1), and the third is the
+      inequality of (2), both for bounded continuous functions on a topological space; the map is continuous
+      in the third. The last is the inequality of (2) for point masses and n + 1 points of the orbit, for
+      bounded functions with values in a normed space, if the sets with one element are measurable. Bounded
+      measurable functions for an arbitrary measure μ, and the equation in (2), are not among them.
+    checked: 2026-12-27
+
+lem:integrals-for-limits-of-orbit-averages:
+  - decl: MeasureTheory.ProbabilityMeasure.integral_comp_eq_integral_of_mapClusterPt
+    match: general
+    note: >-
+      Here u is any family of probability measures along a filter F for which the difference of the
+      integrals of g ∘ f and g tends to 0 along F. For the orbit averages of the measures μₙ this holds by
+      Proposition~\ref{prop:orbit-averages-of-measures}(2).
+    checked: 2026-12-27
+
+thm:limits-of-orbit-averages:
+  - decl: [TauCeti.mem_invariantProbabilities_of_mapClusterPt_measureOrbitAverage,
+      TauCeti.mem_invariantProbabilities_of_mapClusterPt_empiricalMeasure]
+    source: tauceti
+    match: general
+    note: >-
+      The first has n + 1 in the place of n, and cluster points along any filter F ≤ atTop on ℕ, for
+      example along a subsequence. The second is the case of the empirical measures of points xₙ. The
+      class HasOuterApproxClosed is perfect normality, as in
+      Theorem~\ref{thm:compactness-of-invariant-probability-measures}.
+    checked: 2026-12-27
+
+prop:regular-measures-and-continuous-maps:
+  - decl: MeasureTheory.Measure.InnerRegular.map_of_continuous
+    match: general
+    note: >-
+      The declaration says that the image of an inner regular measure is inner regular; the measure need not
+      be finite. A finite Borel measure on a Hausdorff space is inner regular if and only if it is regular
+      (Proposition~\ref{prop:regular-measures}(3)).
+    checked: 2026-12-27
+
+prop:invariance-of-regular-measures:
+  - decl: [TauCeti.RadonProbability.map_eq_iff_mem_invariantProbabilities,
+      TauCeti.RadonProbability.ext_of_integral_eq_on_continuousMap, TauCeti.RadonProbability.integral_map]
+    source: tauceti
+    match: general
+    note: >-
+      The equivalence is not stated as such. A regular probability measure μ is invariant if and only if it
+      is equal to its image map f μ, by the first declaration. Two regular probability measures are equal if
+      they give the same integral to every continuous function, by the second. The integral of h for map f μ
+      is the one of h ∘ f for μ, by the third.
+    checked: 2026-12-27
+
+thm:krylov-bogolyubov:
+  - decl: MeasureTheory.exists_measurePreserving_probabilityMeasure
+    match: same
+    note: >-
+      The conclusion is MeasurePreserving f μ μ for a measure μ that is regular and a probability measure.
+    checked: 2026-12-27
+
+cor:invariant-measures-on-compact-invariant-sets:
+  - decl: [MeasureTheory.exists_measurePreserving_probabilityMeasure_of_compact_forwardInvariant,
+      MeasureTheory.Measure.support_mem_ae_of_regular]
+    match: general
+    note: >-
+      The first is the corollary without the last sentence. The second says that the complement of the
+      support of a regular measure is a null set. Since the support is contained in K, this gives μ(K) = 1.
+    checked: 2026-12-27
+
+thm:set-of-regular-invariant-measures:
+  - decl: [TauCeti.RadonProbability.map_eq_iff_mem_invariantProbabilities,
+      TauCeti.RadonProbability.isClosed_setOf_map_eq, TauCeti.RadonProbability.instCompactSpace,
+      TauCeti.RadonProbability.isConvexSet_setOf_map_eq, TauCeti.RadonProbability.equivFunctional,
+      TauCeti.RadonProbability.integral_map, TauCeti.RadonProbability.isEmbedding_integralLinearMap,
+      TauCeti.RadonProbability.image_homeomorphProbabilityMeasure_setOf_map_eq]
+    source: tauceti
+    match: general
+    note: >-
+      RadonProbability X is the space of the regular Borel probability measures. Its elements μ with
+      map f μ = μ are the regular invariant measures, by the first declaration. They form a closed set in a
+      compact space, by the next two, and a convex set by the fourth, where a convex combination is the one
+      of the functionals. The fifth is the bijection of all regular probability measures with the normalised
+      positive functionals. By the sixth the functional of map f μ is h ↦ I(h ∘ f), if I is the one of μ, and
+      so μ is invariant if and only if I is. By the seventh the topology is the one of the convergence of the
+      integrals of the continuous functions. The last is the claim on metrizable spaces.
+    checked: 2026-12-27
+
+prop:support-of-invariant-measures:
+  - decl: [MeasureTheory.Measure.isClosed_support, MeasureTheory.Measure.support_mem_ae_of_regular,
+      MeasureTheory.Measure.support_subset_of_isClosed]
+    match: partial
+    note: >-
+      These are the three claims of (1), for measures that need not be invariant: the support is closed, the
+      support of a regular measure has a complement of measure zero, and so it is not empty if the measure is
+      not zero, and it is contained in every closed set whose complement has measure zero. The statement (2)
+      on the image of the support is not among them.
+    checked: 2026-12-27
+
+# 55-ergodic-measures
+
+thm:ergodic-measures-are-extreme-points:
+  - decl: [Ergodic.iff_mem_extremePoints, Ergodic.iff_mem_extremePoints_measure_univ_eq]
+    match: same
+    note: >-
+      The measure μ is extreme in a set S of measures if μ = aν₁ + bν₂ with ν₁ and ν₂ in S, positive a and b
+      in ℝ≥0∞, and a + b = 1 is possible only for ν₁ = ν₂ = μ. Then a and b are real numbers, and this is
+      Definition~\ref{def:extreme-point}. In the first declaration S is the set of the probability measures ν
+      with MeasurePreserving f ν ν. The second is the same for a finite measure μ and the set of the
+      invariant measures with the total mass of μ.
+    checked: 2026-12-27
+
+prop:ergodic-measures-with-atoms:
+  - decl: TauCeti.ergodic_dirac_of_isFixedPt
+    source: tauceti
+    match: partial
+    note: >-
+      This is the last claim of (1), for a fixed point of a measurable map of any measurable space. Periodic
+      orbits with more than one point, and the statement (2), are not treated.
+    checked: 2026-12-27
+
+thm:ergodic-decomposition:
+  - decl: [TauCeti.ergodicComponentKernel, TauCeti.measure_eq_lintegral_ergodicComponentKernel,
+      TauCeti.condExp_invariants_ae_eq_integral_ergodicComponentKernel,
+      MeasureTheory.MeasurePreserving.ae_measurePreserving_ergodicComponentKernel,
+      MeasureTheory.MeasurePreserving.ae_ergodic_ergodicComponentKernel,
+      Ergodic.ae_ergodicComponentKernel_eq_of_ergodic,
+      TauCeti.ae_eq_ergodicComponentKernel_of_indicator]
+    source: tauceti
+    match: general
+    note: >-
+      The components are the values of one regular conditional probability, Mathlib's condExpKernel for
+      the σ-algebra of the invariant sets, and the last declaration says that any other one is equal to it
+      almost everywhere. The second and the third are (1), the next two are (2), and the sixth is (3). In (1)
+      and (2) the measure μ may be any finite measure, and in (1) it need not be invariant. The components
+      are probability measures at every point.
+    checked: 2026-12-27
+
+# 56-unique-ergodicity
+
+def:uniquely-ergodic-map:
+  - decl: [TauCeti.UniquelyErgodic, TauCeti.uniquelyErgodic_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      This is (1): the set of the invariant probability measures has exactly one element, that is, it is
+      not empty and any two of its elements are equal. The definition is stated for every map, and a uniquely
+      ergodic map is measurable, because this is a part of the invariance of its measure. Minimal and
+      strictly ergodic maps are not defined there.
+    checked: 2026-12-27
+
+prop:unique-invariant-measure-is-ergodic:
+  - decl: TauCeti.UniquelyErgodic.ergodic
+    source: tauceti
+    match: same
+    note: >-
+      The measure is given as a member of the set of the invariant probability measures.
+    checked: 2026-12-27
+
+thm:averages-with-a-constant-limit:
+  - decl: TauCeti.integral_eq_of_tendstoUniformly_birkhoffAverage
+    source: tauceti
+    match: partial
+    note: >-
+      This is the implication from (a) to (b), for an integrable function with values in a Banach space
+      and any invariant probability measure of a map of a measurable space. The implications from (b) and
+      from (c) to (a) are not treated.
+    checked: 2026-12-27
+
+thm:unique-ergodicity-and-uniform-convergence:
+  - decl: [TauCeti.uniquelyErgodic_iff_tendstoUniformly_birkhoffAverage,
+      TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the equivalence, and the second says that the constant is the integral. The space is a
+      compact Hausdorff space in the class HasOuterApproxClosed, that is, a perfectly normal one
+      (Theorem~\ref{thm:compactness-of-invariant-probability-measures}). The compact metrizable spaces are of
+      this kind.
+    checked: 2026-12-27
+
+cor:unique-ergodicity-and-generic-points:
+  - decl: TauCeti.UniquelyErgodic.tendstoUniformly_birkhoffAverage
+    source: tauceti
+    match: partial
+    note: >-
+      For a uniquely ergodic map the averages of every continuous function converge even uniformly to the
+      integral. So (a) implies (b) and (c). The converse implications, from convergence at every point, are
+      not treated.
+    checked: 2026-12-27
+
+thm:rotations-with-dense-powers:
+  - decl: [TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow,
+      MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow]
+    source: tauceti
+    match: general
+    note: >-
+      The first says that x ↦ ax has exactly one invariant probability measure. The second says that a finite
+      measure that is invariant under this map is invariant under all left translations. So the only invariant
+      probability measure is the Haar measure of total mass 1: it is regular, because it is a finite Borel
+      measure on a compact metrizable space. The attribute to_additive derives the versions for additive
+      groups.
+    checked: 2026-12-27
+
+cor:irrational-rotations-are-uniquely-ergodic:
+  - decl: [TauCeti.uniquelyErgodic_mul_left_of_denseRange_zpow,
+      MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow]
+    source: tauceti
+    match: general
+    note: >-
+      The additive versions of the two declarations, which the attribute to_additive derives, are
+      Theorem~\ref{thm:rotations-with-dense-powers} for additive groups. The group 𝕋_p is compact and
+      metrizable, and the multiples of an element of infinite order are dense in it
+      (Theorem~\ref{thm:dense-or-finite-orbits}; AddCircle.denseRange_zsmul_iff in Mathlib).
+    checked: 2026-12-27
+
+thm:equidistribution-of-multiples:
+  - decl: TauCeti.Rotation.tendsto_empiricalMeasure_nsmul
+    source: tauceti
+    match: same
+    note: >-
+      The group 𝕋_p is AddCircle T with T = p, an element of infinite order is one with addOrderOf a = 0, and
+      haarAddCircle is the Haar measure of total mass 1. The averages are those of the first n + 1 terms of the
+      sequence of the multiples of a.
+    checked: 2026-12-27
+
+ex:uniquely-ergodic-maps:
+  - decl: [TauCeti.UniquelyErgodicExamples.not_uniquelyErgodic_doubling,
+      TauCeti.RotationUniquelyErgodicExamples.uniquelyErgodic_irrational]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (3) for b = 2, and the second is the first claim of (4), for the element of 𝕋 that is
+      given by an irrational number. The statements (1) and (2), the other numbers b, and the map R × R are
+      not among them.
+    checked: 2026-12-27
+
+# Expansive maps and actions, and the specification property (pages 50 and 51, 28 December 2026).
+
+# Links of batch C2 (pages 50-expansive-maps and 51-specification-property), for formal/links/37-dynamical-systems.yaml.
+# Each declaration was read at Tau Ceti f98bd9c3 and Mathlib 9a422c5b against the statement on 27 December 2026.
+# Mathlib has neither notion; its metric on sequences is linked at prop:uniformity-of-first-differences.
+
+# 50-expansive-maps
+
+def:expansive-action:
+  - decl: [TauCeti.IsExpansiveAction, TauCeti.IsExpansive, TauCeti.IsPositivelyExpansive]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is the definition for an action of M on a uniform space, in the form that two points are equal if
+      (m • x, m • y) ∈ U for all m; M is any type with a scalar multiplication on X, not only a monoid. The other
+      two are expansiveness with the constant δ of a permutation T of a pseudometric space, at some time n : ℤ,
+      and positive expansiveness with the constant δ of a map T, at some time n : ℕ. There δ is any real number;
+      on a metric space both conditions hold for every T if δ ≤ 0. That a map is positively expansive, or that a
+      bijective map is expansive, without a constant, is expressed by the actions of IterateMulAct T and of the
+      cyclic group Subgroup.zpowers T. Expansive entourages, and expansive constants of an action of M, have no
+      names of their own.
+    checked: 2026-12-27
+
+prop:expansive-constants:
+  - decl: [TauCeti.exists_separating_entourage_iff_exists_pos_dist, TauCeti.isExpansiveAction_iterateMulAct_iff,
+      TauCeti.isExpansiveAction_zpowers_iff, TauCeti.IsExpansive.mono, TauCeti.IsPositivelyExpansive.mono,
+      TauCeti.IsPositivelyExpansive.isExpansive]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1) for an arbitrary family of maps into a pseudometric space, here the maps x ↦ m • x. The
+      next two are (1) for a map and for a permutation T; the action of ℤ is replaced by that of the group
+      generated by T, whose elements are the powers of T. The two lemmas mono are (2), for a permutation and for a
+      map and for all real numbers δ' ≤ δ. The last one is (3).
+    checked: 2026-12-27
+
+prop:expansive-actions-and-maps:
+  - decl: [TauCeti.IsExpansiveAction.of_injective, TauCeti.IsExpansiveAction.subMulAction,
+      TauCeti.IsExpansiveAction.congr]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3), for any type M with a scalar multiplication on X and Y. An
+      invariant subset is a SubMulAction, and a uniform isomorphism is a UniformEquiv, written X ≃ᵤ Y.
+    checked: 2026-12-27
+
+prop:expansive-larger-monoid:
+  - decl: TauCeti.IsExpansiveAction.of_smul_eq
+    source: tauceti
+    match: same
+    note: >-
+      M and N are types with a scalar multiplication on X, and f : M → N satisfies f m • x = m • x. For a
+      submonoid M of N the map f is the inclusion.
+    checked: 2026-12-27
+
+prop:expansive-isometries:
+  - decl: [Isometry.isExpansive_iff, Isometry.not_isExpansive, AddCircle.not_isExpansive_addRight]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3). The first two are for a permutation of a pseudometric space
+      that is isometric, and the first holds for every real δ. The last two say that the map is not expansive
+      with any constant δ > 0, which by Proposition~\ref{prop:expansive-constants}(1) means that it is not
+      expansive. The third is for the circle AddCircle p with any real number p, and p = 1 is the circle of the
+      page.
+    checked: 2026-12-27
+
+thm:finite-windows:
+  - decl: [TauCeti.IsExpansiveAction.exists_finite_window, TauCeti.exists_finset_forall_mem_of_isClosed,
+      TauCeti.isExpansiveAction_iff_finite_window]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the last is (2). They hold for a compact uniform space X and any type M with a
+      scalar multiplication whose maps x ↦ m • x are continuous. The first gives one closed entourage V with the
+      property of the finite sets F. Such a V is expansive if X is a Hausdorff space, because points that V does
+      not separate then belong together to every entourage W. The second gives the property for every closed
+      expansive entourage V; it is stated for continuous maps f i from X to a topological space Y and a closed set
+      V ⊆ Y × Y that separates the points of X, here the maps x ↦ m • x. The last assumes a T₀ space, which for a
+      uniform space is the same as a Hausdorff space.
+    checked: 2026-12-27
+
+cor:finite-windows-for-maps:
+  - decl: [TauCeti.IsExpansive.exists_window, TauCeti.IsPositivelyExpansive.exists_window]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are (1) and (2), for compact pseudometric spaces and every real δ. In (1) a
+      homeomorphism is given as a permutation that is continuous with continuous inverse.
+    checked: 2026-12-27
+
+prop:subshifts-of-an-action-are-expansive:
+  - decl: TauCeti.Subshift.isExpansiveAction
+    source: tauceti
+    match: same
+    note: >-
+      The hypothesis is that some finite set F of indices meets every orbit, which means that there are only
+      finitely many orbits. The alphabet S is a uniform space with the discrete uniformity, and the subshift
+      carries the uniformity that is induced by the product uniformity.
+    checked: 2026-12-27
+
+cor:subshifts-are-expansive:
+  - decl: TauCeti.Subshift.isExpansiveAction_self
+    source: tauceti
+    match: same
+    note: >-
+      For the action of Γ on itself by left multiplication, so that (γ • x)(h) = x(γ⁻¹h). The subshifts of this
+      action are the subshifts over Γ by Proposition~\ref{prop:subshifts-of-actions}.
+    checked: 2026-12-27
+
+prop:uniformity-of-first-differences:
+  - decl: [PiNat.metricSpaceOfDiscreteUniformity, PiNat.dist_eq_of_ne]
+    match: general
+    note: >-
+      The first is a definition, and the result is a part of it. For a sequence of spaces E n with the discrete
+      uniformity it makes the product of the E n a metric space whose uniformity is the product uniformity
+      Pi.uniformSpace, and its field uniformity_dist proves that this is the uniformity of the distance. The second
+      is the formula (1/2)ⁿ for the distance of two different sequences, where n = PiNat.firstDiff x y is the first
+      index at which they differ. The case of the page is that all E n are equal to A.
+    checked: 2026-12-27
+
+prop:one-sided-shifts-are-positively-expansive:
+  - decl: [TauCeti.isExpansiveAction_iterateMulAct_shift_nat, TauCeti.IsExpansiveAction.subMulAction,
+      TauCeti.isPositivelyExpansive_shift_piNat, TauCeti.IsPositivelyExpansive.mono]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the first claim for the set S of all sequences, and the second gives it for every S with
+      σ(S) ⊆ S. The third says that the shift of all sequences is positively expansive with the constant 3/4, for an
+      alphabet with the discrete topology and Mathlib's metric space PiNat.metricSpace, whose distance is the metric
+      of first differences. By the fourth 1/2 is a constant too. A set S with σ(S) ⊆ S has the same constants,
+      because the condition concerns only the points of S; this step is not stated in Lean.
+    checked: 2026-12-27
+
+def:expansive-flow:
+  - decl: TauCeti.IsExpansiveFlow
+    source: tauceti
+    match: definition
+    note: >-
+      The same condition, for a flow of ℝ on a pseudometric space. A flow is a term of Mathlib's type Flow ℝ X, as
+      in Definition~\ref{def:topological-flow}.
+    checked: 2026-12-27
+
+prop:expansive-flows-and-maps:
+  - decl: [TauCeti.IsExpansiveFlow.of_semiconj, TauCeti.IsExpansiveFlow.of_conjugacy,
+      TauCeti.isExpansiveFlow_iff_of_conjugacy]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are (1), (2), and (3), for flows on pseudometric spaces. A conjugacy is a
+      homeomorphism e with Flow.IsSemiconjugacy e f g. The restriction to an invariant subset in (1) is the case of
+      the inclusion.
+    checked: 2026-12-27
+
+cor:flow-of-the-identity-maps:
+  - decl: [TauCeti.not_isExpansiveFlow_id, AddCircle.not_isExpansiveFlow_id]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the corollary, for a pseudometric space; the hypothesis (𝓝[≠] x).NeBot says that the point x is
+      not isolated. The second is its case for the circle AddCircle p with any real number p.
+    checked: 2026-12-27
+
+ex:rotation-flow-is-expansive:
+  - decl: AddCircle.isExpansiveFlow
+    source: tauceti
+    match: general
+    note: >-
+      For the circle AddCircle p with any real number p, and for every flow f with f t x = x + t. The circle of the
+      page is the case p = 1.
+    checked: 2026-12-27
+
+# 51-specification-property
+
+def:specification-property:
+  - decl: [TauCeti.HasWeakSpecification, TauCeti.HasStrongSpecification, TauCeti.hasWeakSpecification_iff,
+      TauCeti.hasStrongSpecification_iff, TauCeti.HasStrongSpecification.hasWeakSpecification,
+      TauCeti.HasWeakSpecification.nonempty]
+    source: tauceti
+    match: definition
+    note: >-
+      The first two are (a) and (b) for a map of a pseudometric space, in terms of the times at which the segments
+      begin. The next two give the form with gaps that is used on the page. In (a) there is also a gap after the
+      last segment, which has no effect. The lists may be empty, which forces the space to be nonempty, as the last
+      declaration says; on the page the space is nonempty and so are the lists. The fifth says that strong
+      specification implies weak specification.
+    checked: 2026-12-27
+
+thm:specification-and-transitivity:
+  - decl: [TauCeti.HasWeakSpecification.exists_pos_iterate_mem,
+      TauCeti.HasWeakSpecification.isTopologicallyTransitive_fromIter]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the claim on two open sets, for any map of a pseudometric space, and it contains the condition of
+      Definition~\ref{def:minimal-action} for the action of ℕ. The second is the topological transitivity of the
+      flow of ℕ that consists of the iterates; there the map is continuous, because a flow is continuous.
+    checked: 2026-12-27
+
+thm:specification-of-factors:
+  - decl: [TauCeti.HasWeakSpecification.of_semiconj_surjective,
+      TauCeti.HasStrongSpecification.of_semiconj_surjective]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are the statements on weak and on strong specification, for pseudometric spaces.
+    checked: 2026-12-27
+
+ex:exchange-of-two-points:
+  - decl: [TauCeti.Examples.hasWeakSpecification_of_eq_or_apply_eq,
+      TauCeti.Examples.not_hasStrongSpecification_of_eq_or_apply_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are the two claims, for a pseudometric space. The hypothesis on T is that z = w or
+      T z = w for all points z and w. It says that there are at most two points and that T exchanges them if there
+      are two. The second one assumes also that some point a has a positive distance from T a, which holds in a
+      metric space with two points.
+    checked: 2026-12-27
+
+prop:specification-of-one-sided-full-shifts:
+  - decl: TauCeti.Examples.hasStrongSpecification_shift_piNat
+    source: tauceti
+    match: same
+    note: >-
+      For a nonempty alphabet α with the discrete topology and Mathlib's metric space PiNat.metricSpace on ℕ → α,
+      whose distance is the metric of first differences.
+    checked: 2026-12-27
+
+def:specification-of-flows:
+  - decl: [Flow.HasWeakSpecificationAt, Flow.HasWeakSpecification, Flow.HasStrongSpecification,
+      Flow.hasWeakSpecification_iff, Flow.hasStrongSpecification_iff,
+      Flow.hasWeakSpecification_iff_forall_hasWeakSpecificationAt_zero, Flow.HasWeakSpecification.nonempty]
+    source: tauceti
+    match: definition
+    note: >-
+      The first three are (a), (b), and (c), for a flow of ℝ on a pseudometric space, in terms of the times at which
+      the segments begin. In g.HasWeakSpecificationAt ε τ L the numbers ε, τ, and L are arbitrary real numbers. The
+      next two give (b) and (c) in the form with gaps that is used on the page, where (b) has also a gap after the
+      last segment, which has no effect. The sixth expresses (b) by (a). The lists may be empty, which forces the
+      space to be nonempty, as the last declaration says for (b); on the page the space is nonempty and so are the
+      lists.
+    checked: 2026-12-27
+
+thm:consequences-of-specification-for-flows:
+  - decl: [Flow.HasStrongSpecification.hasWeakSpecification, Flow.HasWeakSpecification.exists_pos_apply_mem,
+      Flow.HasWeakSpecification.isTopologicallyTransitive_restrictNonneg,
+      Flow.HasWeakSpecification.of_isSemiconjugacy, Flow.HasStrongSpecification.of_isSemiconjugacy]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last two are (3), for flows on pseudometric spaces. The
+      transitivity is that of g.restrictNonneg, the restriction of the flow to the times t ≥ 0.
+    checked: 2026-12-27
+
+prop:specification-from-long-segments:
+  - decl: [Flow.HasWeakSpecificationAt.shorten, Flow.HasWeakSpecificationAt.zero]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the proposition, for a pseudometric space and arbitrary real numbers L' ≤ L, ε, and τ. The second
+      is the case L' = 0.
+    checked: 2026-12-27
+
+cor:weak-specification-from-long-segments:
+  - decl: Flow.hasWeakSpecification_iff_hasWeakSpecificationAt
+    source: tauceti
+    match: same
+    note: >-
+      For a pseudometric space and an arbitrary real number L.
+    checked: 2026-12-27
+
+# Translation numbers, rotation numbers, and the doubling map (pages 61, 52, and 53, 28 December 2026).
+
+# 61-translation-numbers
+
+def:monotone-degree-one-map:
+  - decl: [CircleDeg1Lift, CircleDeg1Lift.translate]
+    match: definition
+    note: >-
+      An element of the structure CircleDeg1Lift is a monotone map f : ℝ → ℝ with f (x + 1) = f x + 1;
+      it need not be continuous. These maps form a monoid under composition, with the order f ≤ g of the
+      page. The set 𝓗 has no name in Mathlib: its elements are the units of the monoid
+      (Proposition~\ref{prop:continuous-degree-one-maps}(2)). The second declaration is a homomorphism from
+      Multiplicative ℝ to the group of the units, whose value at a is the map x ↦ a + x, that is, T_a. The
+      displacement has no name. A semiconjugacy is an element H with Function.Semiconj H F G, or with
+      SemiconjBy H F G in the monoid.
+    checked: 2026-12-27
+
+prop:rules-for-degree-one-maps:
+  - decl: [CircleDeg1Lift.map_add_int, CircleDeg1Lift.map_fract_sub_fract_eq,
+      CircleDeg1Lift.dist_map_map_zero_lt, CircleDeg1Lift.iterate_mono]
+    match: partial
+    note: >-
+      The first two are (1): the formula for F(x + m), and the equation f y - y = f x - x for the fractional
+      part y of x, which says that the displacement has the period 1. That compositions and iterates are
+      again such maps is the monoid structure. The third is (3) at the point 0. The fourth is the last claim
+      of (4). The bound in (2), and (3) at the other points, are not stated.
+    checked: 2026-12-27
+  - decl: CircleDeg1Lift.iterate_add_le_iterate
+    source: tauceti
+    match: partial
+    note: >-
+      This is (4), with n ≠ 0 for n ≥ 1; its last claim is the case ε = 0.
+    checked: 2026-12-27
+
+prop:iterates-and-integral-translations:
+  - decl: [CircleDeg1Lift.iterate_pos_lt_iff, CircleDeg1Lift.iterate_pos_le_iff,
+      CircleDeg1Lift.iterate_pos_eq_iff, CircleDeg1Lift.le_iterate_pos_iff, CircleDeg1Lift.lt_iterate_pos_iff]
+    match: same
+    note: >-
+      One declaration for each of the relations <, ≤, =, ≥, and >, with n : ℕ, 0 < n, and m : ℤ.
+    checked: 2026-12-27
+
+prop:continuous-degree-one-maps:
+  - decl: [CircleDeg1Lift.continuous_iff_surjective, CircleDeg1Lift.isUnit_iff_bijective,
+      CircleDeg1Lift.toOrderIso]
+    match: same
+    note: >-
+      The first is (1). The other two are (2): an element of the monoid CircleDeg1Lift is a unit, that is,
+      it has an inverse in the monoid, if and only if it is bijective, and toOrderIso is a homomorphism from
+      the group of the units to the order isomorphisms of ℝ, which are homeomorphisms by
+      OrderIso.toHomeomorph.
+    checked: 2026-12-27
+
+prop:injective-continuous-maps-of-degree-one:
+  - decl: [Continuous.strictMono_of_injective_of_map_add_one, CircleDeg1Lift.isUnit_ofInjective]
+    source: tauceti
+    match: same
+    note: >-
+      An injective continuous map f : ℝ → ℝ with f (x + 1) = f x + 1 is strictly increasing, and the element
+      CircleDeg1Lift.ofInjective of the monoid that it gives is a unit, that is, in 𝓗
+      (Proposition~\ref{prop:continuous-degree-one-maps}(2)).
+    checked: 2026-12-27
+
+thm:existence-of-the-translation-number:
+  - decl: CircleDeg1Lift.tendsto_translationNumber
+    match: same
+    note: >-
+      For every x the quotients ((f ^ n) x - x) / n converge to the number translationNumber f, which is
+      defined before as a limit along the powers of 2. The proof in Mathlib uses this subsequence; the
+      proof on the page is by the Cauchy criterion.
+    checked: 2026-12-27
+
+def:translation-number:
+  - decl: CircleDeg1Lift.translationNumber
+    match: definition
+    note: >-
+      Mathlib defines the number as the limit of (f ^ (2 ^ n)) 0 / 2 ^ n. By
+      Theorem~\ref{thm:existence-of-the-translation-number} it is the number of the page.
+    checked: 2026-12-27
+
+prop:orbits-at-bounded-distance:
+  - decl: CircleDeg1Lift.translationNumber_eq_of_dist_bounded
+    match: same
+    note: >-
+      The bound is a real number C with dist ((f ^ n) 0) ((g ^ n) 0) ≤ C for all n : ℕ.
+    checked: 2026-12-27
+
+prop:rules-for-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_translate, CircleDeg1Lift.translationNumber_one,
+      CircleDeg1Lift.translationNumber_mul_of_commute, CircleDeg1Lift.translationNumber_pow,
+      CircleDeg1Lift.translationNumber_zpow, CircleDeg1Lift.translationNumber_units_inv,
+      CircleDeg1Lift.translationNumber_mono, CircleDeg1Lift.translationNumber_le_of_le_add,
+      CircleDeg1Lift.le_translationNumber_of_add_le]
+    match: same
+    note: >-
+      The first two are (1), the third is (2), the next three are (3), where the powers with exponents in
+      ℤ are taken in the group of the units, and the last three are (4). The formula τ(T_m ∘ F) = τ(F) + m
+      is the third with the first, because T_m commutes with F; it is not stated for itself.
+    checked: 2026-12-27
+
+prop:translation-number-and-integers:
+  - decl: [CircleDeg1Lift.translationNumber_le_of_le_add_int, CircleDeg1Lift.le_translationNumber_of_add_int_le,
+      CircleDeg1Lift.translationNumber_of_eq_add_int, CircleDeg1Lift.map_lt_of_translationNumber_lt_int,
+      CircleDeg1Lift.lt_map_of_int_lt_translationNumber]
+    match: same
+    note: >-
+      The first three are (1), and the last two are (2).
+    checked: 2026-12-27
+
+cor:point-moved-by-an-integer:
+  - decl: CircleDeg1Lift.translationNumber_of_map_pow_eq_add_int
+    match: same
+    note: >-
+      The numbers p and q of the page are m : ℤ and n : ℕ with 0 < n. The map need not be continuous.
+    checked: 2026-12-27
+
+prop:displacement-bound:
+  - decl: [CircleDeg1Lift.map_lt_add_floor_translationNumber_add_one, CircleDeg1Lift.translationNumber_le_ceil_sub,
+      CircleDeg1Lift.map_lt_add_translationNumber_add_one,
+      CircleDeg1Lift.dist_pow_map_zero_mul_translationNumber_le]
+    match: partial
+    note: >-
+      The first two are (1): the right-hand inequality, and the inequality τ(F) ≤ ⌈F(x) - x⌉, which is
+      equivalent to the left-hand one. The third is one half of (2) for n = 1, F(x) < x + τ(F) + 1, and the
+      fourth is (2) at the point 0, with ≤ 1 in place of < 1. The strict bound for all x and n is not stated;
+      it follows from (1) for the map Fⁿ.
+    checked: 2026-12-27
+
+thm:semiconjugate-maps-have-equal-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_eq_of_semiconj, CircleDeg1Lift.translationNumber_eq_of_semiconjBy,
+      CircleDeg1Lift.translationNumber_conj_eq]
+    match: same
+    note: >-
+      The first two are the first claim, for the relation H ∘ F = G ∘ H of maps and for the equation in the
+      monoid. The third is the second claim, for a unit H.
+    checked: 2026-12-27
+
+thm:point-moved-by-the-translation-number:
+  - decl: CircleDeg1Lift.exists_eq_add_translationNumber
+    match: same
+    note: >-
+      For a continuous element of CircleDeg1Lift.
+    checked: 2026-12-27
+  - decl: [CircleDeg1Lift.exists_isMinOn_map_sub, CircleDeg1Lift.exists_isMaxOn_map_sub]
+    source: tauceti
+    match: related
+    note: >-
+      For a continuous element f of CircleDeg1Lift the function f x - x has a minimum and a maximum on ℝ. This
+      is the first step of the proof on the page.
+    checked: 2026-12-27
+
+cor:strict-bounds-for-the-displacement:
+  - decl: [CircleDeg1Lift.translationNumber_lt_of_forall_lt_add, CircleDeg1Lift.lt_translationNumber_of_forall_add_lt]
+    match: same
+    note: >-
+      The two claims, for a continuous element of CircleDeg1Lift and a real number z. Mathlib proves them from the
+      extreme values of the displacement and derives Theorem~\ref{thm:point-moved-by-the-translation-number} from
+      them; the page goes the other way.
+    checked: 2026-12-27
+
+cor:integral-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_eq_int_iff, CircleDeg1Lift.translationNumber_lt_of_forall_lt_add,
+      CircleDeg1Lift.map_lt_of_translationNumber_lt_int, CircleDeg1Lift.lt_translationNumber_of_forall_add_lt,
+      CircleDeg1Lift.lt_map_of_int_lt_translationNumber]
+    match: same
+    note: >-
+      The first is (1), and for m = 0 it is the last claim. The next two are the two implications of the first
+      equivalence in (2), and the last two are those of the second one. The second and the fourth hold for every
+      real number in place of m (Corollary~\ref{cor:strict-bounds-for-the-displacement}); the third and the fifth
+      do not need the continuity.
+    checked: 2026-12-27
+  - decl: [CircleDeg1Lift.translationNumber_lt_int_iff, CircleDeg1Lift.int_lt_translationNumber_iff,
+      CircleDeg1Lift.translationNumber_eq_zero_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the equivalences in (2), and the third is the last claim, each in one declaration.
+    checked: 2026-12-27
+
+thm:rational-translation-numbers:
+  - decl: CircleDeg1Lift.translationNumber_eq_rat_iff
+    match: same
+    note: >-
+      The numbers p and q of the page are m : ℤ and n : ℕ with 0 < n.
+    checked: 2026-12-27
+
+thm:strict-comparison-of-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_left,
+      CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_right]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are the cases in which the smaller and the greater map has the irrational
+      translation number.
+    checked: 2026-12-27
+
+thm:semiconjugacy-with-a-translation:
+  - decl: CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq
+    match: partial
+    note: >-
+      Two bijective elements of CircleDeg1Lift with the same translation number are semiconjugate by an
+      element of CircleDeg1Lift. If the second one is the translation by τ(F), this is the first property
+      in (1) for F in 𝓗. The page has it for all F in 𝓜, with a bound for H(x) - x. The bound and (2) are
+      not stated.
+    checked: 2026-12-27
+
+prop:strict-comparison-without-continuity:
+  - decl: [CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_left,
+      CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_right]
+    source: tauceti
+    match: partial
+    note: >-
+      Tau Ceti has the first claim for two continuous maps
+      (Theorem~\ref{thm:strict-comparison-of-translation-numbers}). The case of maps that are not continuous
+      and the last claim are not stated.
+    checked: 2026-12-27
+
+thm:actions-with-equal-translation-numbers:
+  - decl: [CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq,
+      CircleDeg1Lift.units_semiconj_of_translationNumber_eq]
+    match: same
+    note: >-
+      The actions are homomorphisms from the group into the monoid CircleDeg1Lift; their values are units.
+      The second declaration is the last claim. The semiconjugacy is the same supremum over the group.
+    checked: 2026-12-27
+
+prop:semiconjugacies-to-an-invertible-map:
+  - decl: [CircleDeg1Lift.translationNumber_eq_of_semiconj, CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq]
+    match: partial
+    note: >-
+      The first is the implication from the left to the right; it holds for all G in 𝓜. The second is the
+      other implication for two bijective maps. The case of a map F that is not invertible is not stated.
+    checked: 2026-12-27
+
+# 52-rotation-numbers
+
+prop:maps-induced-on-the-circle:
+  - decl: [AddCircle.continuous_of_lift, AddCircle.homeomorphOfLift, AddCircle.exists_forall_eq_add_of_lift]
+    source: tauceti
+    match: partial
+    note: >-
+      The circle is AddCircle T; for the page T = 1. The first two are claims of (1): f is continuous if F is,
+      and f is a homeomorphism if F is continuous and strictly increasing with F(x + T) = F(x) + T. The third
+      is (2): two continuous lifts of one map differ by a constant. The existence and uniqueness of f and the
+      claim on compositions in (1), and that the constant in (2) is an integer, are not stated.
+    checked: 2026-12-27
+
+thm:lifts-of-circle-homeomorphisms:
+  - decl: [AddCircle.exists_continuous_lift, AddCircle.strictMono_or_strictAnti_of_lift,
+      CircleDeg1Lift.isUnit_ofInjective]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations together. The circle is AddCircle T; for the page T = 1. Every continuous map of
+      the circle has a continuous lift F, and a continuous lift of a homeomorphism is strictly increasing with
+      F(x + T) = F(x) + T or strictly decreasing with F(x + T) = F(x) - T. The third declaration, for F in the
+      first case and for -F in the second one, says that this map is in 𝓗. So F is a homeomorphism of ℝ.
+    checked: 2026-12-27
+
+def:orientation-preserving-circle-homeomorphism:
+  - decl: [Circle.homeomorphDegree, Circle.lift_add_two_pi, Circle.strictMono_lift]
+    source: tauceti
+    match: related
+    note: >-
+      The first is a homomorphism from the group of the homeomorphisms of the unit circle in ℂ to the group
+      {1, -1}, the degree. The second says that a continuous lift F of f through θ ↦ exp(iθ) satisfies
+      F(θ + 2π) = F(θ) + 2πd, where d is the degree of f, and the third that F is strictly increasing if
+      d = 1. So f preserves the orientation in the sense of the page if and only if its degree is 1. Tau Ceti
+      has no name for this property.
+    checked: 2026-12-27
+
+thm:rational-translation-number-and-invariant-measure:
+  - decl: CircleDeg1Lift.iterate_eq_add_of_measurePreserving
+    source: tauceti
+    match: same
+    note: >-
+      The map is a strictly increasing and continuous element of CircleDeg1Lift, hence in 𝓗. The measure is
+      invariant under the translations by all integers, which is the same as invariance under T₁. The class
+      IsOpenPosMeasure says that the measure is strictly positive.
+    checked: 2026-12-27
+
+# 53-doubling-map
+
+def:doubling-map:
+  - decl: TauCeti.addCircleDoubleCover
+    source: tauceti
+    match: definition
+    note: >-
+      The map x ↦ 2 • x of AddCircle 1 as a continuous map. The name says that it is a covering map with two
+      sheets. The dyadic points have no name.
+    checked: 2026-12-27
+
+prop:properties-of-the-doubling-map:
+  - decl: AddCircle.isAddQuotientCoveringMap_nsmul_of_ne_zero
+    match: partial
+    note: >-
+      For n ≠ 0 the map x ↦ n • x of the circle is a quotient covering map for its kernel. This contains the
+      continuity and the surjectivity of Dᵏ, for n = 2ᵏ, and it says that the points with the same image are
+      the points of a coset of the kernel. The number 2ᵏ of these points, (2), and (3) are not among it.
+    checked: 2026-12-27
+  - decl: [AddCircle.natCard_torsionBy, AddCircle.norm_nsmul_of_mul_norm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the kernel of x ↦ n • x has n elements, which for n = 2ᵏ gives the number of the
+      preimages in (1). The second is the first claim of (2) for n = 2 and x = u - v: if n ‖x‖ is at most half
+      the period, then ‖n • x‖ = n ‖x‖. The distance d(u, v) is ‖u - v‖.
+    checked: 2026-12-27
+  - decl: [TauCeti.exists_isPositivelyExpansive_toralEndomorphism, TauCeti.natCard_fiber_addCircleDoubleCover]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is stated for the endomorphism of a torus with an integer matrix whose eigenvalues all have a
+      modulus greater than 1. For the 1 × 1 matrix (2) it is the second claim of (2), with some positive
+      constant in place of 1/4. The second is the number of the preimages of the point 0 under D in (1). The
+      claim (3) is not stated.
+    checked: 2026-12-27
+
+def:binary-expansion-on-the-circle:
+  - decl: Real.ofDigits
+    match: definition
+    note: >-
+      For a sequence a : ℕ → Fin b this is the sum of the numbers a i / b ^ (i + 1). For b = 2 it is the
+      number s(x) of the page.
+    checked: 2026-12-27
+  - decl: TauCeti.binaryExpansion
+    source: tauceti
+    match: definition
+    note: >-
+      This is the map γ: the class of Real.ofDigits x in UnitAddCircle, which is ℝ/ℤ, for x : ℕ → Fin 2.
+    checked: 2026-12-27
+
+thm:binary-expansion-semiconjugacy:
+  - decl: [TauCeti.continuous_binaryExpansion, TauCeti.binaryExpansion_surjective,
+      TauCeti.semiconj_binaryExpansion]
+    source: tauceti
+    match: same
+    note: >-
+      The three claims of the first sentence. The doubling map is written z ↦ 2 • z, and the shift is the
+      map SymbolicDynamics.FullShift.shift 1 of ℕ → Fin 2, which sends x to n ↦ x (1 + n). The last claim is
+      the third one for the iterates, by Function.Semiconj.iterate_right.
+    checked: 2026-12-27
+
+prop:cylinders-and-dyadic-arcs:
+  - decl: Real.ofDigits_eq_sum_add_ofDigits
+    match: partial
+    note: >-
+      This is the formula in (1), for digits in any base b: the sum of the series of the digits a i is the sum
+      of its first n terms plus b⁻ⁿ times the sum of the series of the digits a (i + n). For b = 2 the first
+      n terms have the sum 2⁻ⁿ k_w. The arcs in (1) and (2) are not stated.
+    checked: 2026-12-27
+
+prop:binary-digits-as-itineraries:
+  - decl: [Real.digits, Real.ofDigits_digits]
+    match: partial
+    note: >-
+      Real.digits x b i is the remainder of the integer part of x b ^ (i + 1) modulo b, an element of Fin b.
+      For b = 2 and x = t in [0, 1) this is the number in (1), with i = n. The second declaration says that a
+      number in [0, 1) is the sum of the series of its digits, which is the first claim of (2). The
+      description of the digits by the orbit under the doubling map, the second claim of (2), (3), and (4) are
+      not stated.
+    checked: 2026-12-27
+
+thm:periodic-points-of-the-doubling-map:
+  - decl: AddCircle.nsmul_eq_zero_iff
+    match: partial
+    note: >-
+      This says that the points u of the circle with N • u = 0 are the classes of k/N with 0 ≤ k < N. For
+      N = 2ⁿ - 1 these are the points in (1), because 2ⁿ u = u if and only if (2ⁿ - 1) u = 0.
+    checked: 2026-12-27
+  - decl: [TauCeti.natCard_fixedPoints_iterate_toralEndomorphism,
+      TauCeti.addOrderOf_dvd_natAbs_det_of_isPeriodicPt_toralEndomorphism]
+    source: tauceti
+    match: partial
+    note: >-
+      These are stated for the endomorphism of a torus with an integer matrix A. For the 1 × 1 matrix (2) this
+      is the doubling map, and det(1 - Aⁿ) = 1 - 2ⁿ. So the first is the number 2ⁿ - 1 in (1), and the second
+      says that the order of a point of period n divides 2ⁿ - 1, which is one implication in (2). The formula
+      for γ(w^∞) in (1), and in (2) the other implication, the minimal period, and the density, are not stated.
+    checked: 2026-12-27
+
+prop:finite-orbits-of-the-doubling-map:
+  - decl: [Function.isPreperiodicPt_iff_finite_forwardOrbit, Function.isPreperiodicPt_pow_iff_isOfFinOrder]
+    source: tauceti
+    match: general
+    note: >-
+      The first says that the forward orbit of a point under any map is finite if and only if it contains a
+      periodic point. The second says that for the map g ↦ g ^ d with d ≥ 2 of a left cancellative monoid this
+      holds if and only if g has finite order. The proposition is the case d = 2 of the circle, written
+      multiplicatively.
+    checked: 2026-12-27
+
+thm:dense-orbits-of-the-doubling-map:
+  - decl: [MulAction.isGδ_setOf_dense_orbit, MulAction.setOf_dense_orbit_mem_residual]
+    source: tauceti
+    match: partial
+    note: >-
+      For actions of a monoid by continuous maps on a second countable space, such as the action of ℕ by the
+      iterates of D. The first says that the points with a dense orbit form the intersection of a sequence of
+      open sets, which is a claim of (2). The second says that this set is residual if the action is
+      topologically transitive, and in the circle residual sets are dense; the transitivity of the doubling
+      map is not stated. The null set in (2), and (1), are not among them.
+    checked: 2026-12-27
+
+thm:binary-expansion-and-haar-measure:
+  - decl: TauCeti.measurePreserving_binaryExpansion
+    source: tauceti
+    match: same
+    note: >-
+      The measure TauCeti.fairDigits is the product of the uniform measures on Fin 2, which is β_p for
+      p = 1/2. The Haar measure of UnitAddCircle is AddCircle.haarAddCircle, a probability measure. The proof
+      in Tau Ceti compares Fourier coefficients.
+    checked: 2026-12-27
+
+cor:doubling-map-and-bernoulli-shift:
+  - decl: AddCircle.ergodic_nsmul
+    match: partial
+    note: >-
+      This contains the claim that D preserves λ: the map x ↦ n • x of the circle with n ≥ 2 is ergodic for
+      volume, and an ergodic map is measure-preserving. For the period 1 volume is the measure λ.
+    checked: 2026-12-27
+  - decl: [TauCeti.isFactorMap_binaryExpansion, MeasureTheory.Measure.ergodic_shift_infinitePi_const]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that γ is measure-preserving from β_p with p = 1/2 to λ and that γ ∘ σ = D ∘ γ almost
+      everywhere; the equation holds everywhere by Theorem~\ref{thm:binary-expansion-semiconjugacy}. The
+      second contains the claim that the shift x ↦ (n ↦ x (n + 1)) preserves β_p: it is ergodic for the
+      product of copies of one probability measure. The sets X and Y and the homeomorphism between them are
+      not stated.
+    checked: 2026-12-27

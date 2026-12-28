@@ -197,6 +197,7 @@ stem	primary	secondary	note
 11-number-theory/27-riemann-zeta-dirichlet-l-functions	11M06	11M20 11M26	the continuation to the point 1 (11M20); trivial zeros (11M26)
 11-number-theory/28-primes-arithmetic-progressions	11N13	11M20 11N05	the values of L-functions at 1 (11M20); the sum of the reciprocals of the primes (11N05)
 11-number-theory/29-lattice-points-in-convex-sets	11H06	52C07 11J13	lattices and convex bodies (52C07); simultaneous approximation of real numbers (11J13)
+11-number-theory/30-dual-lattices	11H06	11E12 11R29	quadratic forms over global rings (11E12); discriminants (11R29)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -239,9 +240,11 @@ stem	primary	secondary	note
 15-linear-algebra/29-hessenberg-matrices-and-determinants	15A15	15A18 65F40 68W30	characteristic polynomials (15A18); numerical computation of determinants (65F40); algebraic algorithms (68W30)
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
+15-linear-algebra/30-sesquilinear-forms	15A63	11E39	Hermitian forms (11E39)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
 15-linear-algebra/07-tensor-products-of-modules	15A69	13C05 16D10	modules over commutative rings (13C05); direct sums and bases (16D10)
 15-linear-algebra/08-tensor-products-of-algebras	15A69	16S10 13B02	algebras given by universal properties (16S10); extension of scalars (13B02)
+15-linear-algebra/31-tensor-products-of-forms	15A63	11E81 15A69	algebraic theory of quadratic forms (11E81); tensor products (15A69)
 15-linear-algebra/25-kronecker-products	15A69	15A15 15A24	determinants (15A15); matrix equations (15A24)
 15-linear-algebra/16-vanishing-of-tensors	15A69	13C11 18A30	flat modules (13C11); direct limits (18A30)
 15-linear-algebra/17-linearly-disjoint-submodules	15A69	12F05 16S99	algebraic field extensions (12F05); subalgebras (16S99)
@@ -253,6 +256,7 @@ stem	primary	secondary	note
 15-linear-algebra/21-rays-and-orientations	15A75	15A03 15A15	bases (15A03); determinants (15A15)
 15-linear-algebra/22-volume-forms-and-the-hodge-star	15A75	15A63 15A69	inner products (15A63); multilinear algebra (15A69)
 15-linear-algebra/11-clifford-algebras	15A66	11E88 15A63	algebras of quadratic forms (11E88); quadratic forms (15A63)
+15-linear-algebra/32-pin-and-spin-groups	15A66	20H20 11E88	groups of matrices over fields (20H20); Clifford algebras of quadratic spaces (11E88)
 15-linear-algebra/23-positive-definite-matrices	15B57	15A63 15B48	Hermitian forms (15A63); positive matrices (15B48)
 15-linear-algebra/26-stochastic-matrices	15B51	15A15 15B48	permanents (15A15); nonnegative matrices (15B48)
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
@@ -303,6 +307,12 @@ stem	primary	secondary	note
 18-category-theory/07-constructing-limits	18A35	18A30 18A25	
 18-category-theory/08-adjunctions	18A40		
 18-category-theory/09-adjoint-functor-theorems	18A40	18A35	
+18-category-theory/26-pullback-squares	18A30	18A20	pasting and stability of pullback squares, kernel pairs of monomorphisms
+18-category-theory/27-comma-categories	18A25	18A05	comma, slice, and coslice categories; base change
+18-category-theory/28-connected-categories-final-functors	18A30	18A35	connected categories; final and initial functors
+18-category-theory/29-ends-and-coends	18A30	18A23 18D60	dinatural transformations, ends, coends, and profunctors
+18-category-theory/30-kan-extensions	18A40	18A35	pointwise Kan extensions; limits and adjoints as Kan extensions
+18-category-theory/31-dense-functors-and-presheaves	18A25	18A35 18A40	density of the Yoneda embedding, free cocompletion, slices of presheaf categories
 18-category-theory/10-monads	18C15	18C20	
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
 18-category-theory/12-exact-categories	18E05	18G25 18E20	MSC has no code for Quillen exact categories
@@ -348,6 +358,9 @@ stem	primary	secondary	note
 20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
 20-group-theory/27-coxeter-groups	20F55	20F05 20F10	length, exchange property, braid moves, the word problem (20F10), parabolic subgroups
 20-group-theory/28-geometric-representation-of-coxeter-groups	20F55	51F15 20C15	the canonical bilinear form, roots, finite Coxeter groups, reflection groups (51F15)
+20-group-theory/32-projective-special-linear-groups	20G40	20E32 20H20	simple groups (20E32); groups of matrices over fields (20H20)
+20-group-theory/31-general-and-special-linear-groups	20H20	20G40 20G15	linear groups over finite fields (20G40) and over arbitrary fields (20G15)
+20-group-theory/33-unitary-orthogonal-and-symplectic-groups	20H20	15A63 11E57	bilinear and Hermitian forms (15A63); classical groups (11E57)
 20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
 20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
 22-topological-groups/01-topological-groups	22A05	54H11	
@@ -472,6 +485,9 @@ stem	primary	secondary	note
 37-dynamical-systems/28-birkhoff-sums	37A30	28D05	measure-preserving transformations (28D05)
 37-dynamical-systems/29-koopman-operator-mean-ergodic-theorem	37A30	47A35 28D05	ergodic theory of linear operators (47A35)
 37-dynamical-systems/40-pointwise-ergodic-theorem	37A30	28D05 37A05	measure-preserving transformations (28D05)
+37-dynamical-systems/54-invariant-measures-of-continuous-maps	37A05	37B02 28A33	topological dynamics (37B02); spaces of measures (28A33)
+37-dynamical-systems/55-ergodic-measures	37A25	37A05 46A55 28D05	invariant measures (37A05); simplices of measures (46A55); measure-preserving transformations (28D05)
+37-dynamical-systems/56-unique-ergodicity	37A30	37B05 11K06 37E10	minimality (37B05); uniform distribution modulo one (11K06); rotations of the circle (37E10)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -497,6 +513,11 @@ stem	primary	secondary	note
 37-dynamical-systems/22-inductive-limits	37B05	22E65 22C05	
 37-dynamical-systems/43-subshifts	37B10	54H15	actions of groups and semigroups on topological spaces (54H15)
 37-dynamical-systems/44-subshifts-of-finite-type	37B10	15B48 05C20 37C30	nonnegative matrices (15B48); directed graphs (05C20); zeta functions (37C30)
+37-dynamical-systems/47-non-wandering-points	37B20	37A05 37B02 37C10	strictly positive invariant measures (37A05); non-wandering sets and the Birkhoff centre (37B02); flows (37C10)
+37-dynamical-systems/48-topological-transitivity	37B02	37B05 37C10 54H15	transitive and minimal maps (37B05); flows (37C10); actions of monoids and groups (54H15)
+37-dynamical-systems/49-topological-mixing	37B02	37B05 37B10 37C10	transitive maps (37B05); topological Markov shifts and spacing shifts (37B10); flows (37C10)
+37-dynamical-systems/50-expansive-maps	37B05	37B10 37C10 54E15	subshifts and factors of subshifts (37B10); expansive flows (37C10); actions on uniform spaces (54E15)
+37-dynamical-systems/51-specification-property	37B65	37B05 37B10 37B40 37C10	isometries and transitivity (37B05); topological Markov shifts (37B10); positive topological entropy (37B40); specification of flows (37C10)
 37-dynamical-systems/23-subshift-conjugacy	37B10	03E15	topological conjugacy of subshifts as a countable Borel equivalence relation
 37-dynamical-systems/24-topological-entropy	37B40	37B02 54E15	
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
@@ -509,6 +530,9 @@ stem	primary	secondary	note
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
 37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)
+37-dynamical-systems/61-translation-numbers	37E45	37E10 37C25	maps of the circle (37E10); points that an iterate moves by an integer, which are the lifts of periodic points (37C25)
+37-dynamical-systems/52-rotation-numbers	37E45	37E10 37C25 37A05	maps of the circle (37E10); periodic points (37C25); invariant measures (37A05)
+37-dynamical-systems/53-doubling-map	37E10	37B10 37A05 11A63 11K16	symbolic dynamics (37B10); invariant measures (37A05); binary expansions (11A63); normal numbers (11K16)
 37-dynamical-systems/37-rectangular-lattice-tilings	37B10	03E15 52C22	continuous equivariant tilings
 37-dynamical-systems/38-asymptotic-dimension-monoids	37B02	03E15 20M30 51F30	dimension bounds for commutative actions
 37-dynamical-systems/39-strong-shift-equivalence	37B10	15B48 03D15	deciding strong shift equivalence
