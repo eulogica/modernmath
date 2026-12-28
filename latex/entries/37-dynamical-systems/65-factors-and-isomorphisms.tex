@@ -698,12 +698,18 @@ not come from a map of points \cite[p.~233]{EisnerFarkasHaaseNagel2015}.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. Lemma~\ref{lem:conull-sets-mapped-into-themselves} is in
-\nolinkurl{TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean}. Factor maps are in \nolinkurl{TauCeti/Dynamics/Ergodic/Factor.lean},
+The formalisation links on this page point to Mathlib and to Tau Ceti. Factor maps are in \nolinkurl{TauCeti/Dynamics/Ergodic/Factor.lean},
 and those of products with kernels in \nolinkurl{Factor/KernelProduct.lean}, in the same directory. Isomorphisms modulo null sets are in
 \nolinkurl{IsomorphicModNull.lean}. There an isomorphism consists of two measure-preserving maps between the whole spaces and of two conull
-sets between which they are mutually inverse bijections. For nonempty spaces this is Definition~\ref{def:isomorphism-modulo-null-sets}. The
-isomorphisms of measure spaces, without a map $T$, are in \nolinkurl{TauCeti/MeasureTheory/Measure/Mod0MeasureIso.lean} and
-\nolinkurl{AtomlessStandardBorel.lean}. All these files are by the Tau Ceti contributors; \nolinkurl{Factor.lean} and
-\nolinkurl{IsomorphicModNull.lean} name Claude as their author. The Koopman operators of factors and of isomorphic maps,
-Theorem~\ref{thm:factor-maps-that-are-isomorphisms}, and the theorems on $\sigma$-algebras have no links here.
+sets between which they are mutually inverse bijections. For nonempty spaces this is Definition~\ref{def:isomorphism-modulo-null-sets}. In
+the directory \nolinkurl{TauCeti/MeasureTheory}, the file \nolinkurl{Measure/QuasiMeasurePreserving.lean} has
+Lemma~\ref{lem:conull-sets-mapped-into-themselves}, and \nolinkurl{Measure/Subtype.lean} has the extension of a measure-preserving map from
+a conull set to the whole space. The isomorphisms of measure spaces, without a map $T$, are in the files \nolinkurl{Mod0MeasureIso.lean} and
+\nolinkurl{AtomlessStandardBorel.lean} beside them, which are adapted from an implementation by Cameron Freer. All these files are by the
+Tau Ceti contributors; \nolinkurl{Factor.lean} and \nolinkurl{IsomorphicModNull.lean} name Claude as their author. The composition with a
+measure-preserving map as a linear isometry between spaces $L^p$ is in \nolinkurl{Mathlib/MeasureTheory/Function/LpSpace/Basic.lean} (by
+Rémy Degenne and Sébastien Gouëzel). That this isometry is bijective if the map has an inverse up to null sets is in
+\nolinkurl{Function/Lp/CompMeasurePreserving/Equiv.lean}, again in the directory \nolinkurl{TauCeti/MeasureTheory} (by the Tau Ceti
+contributors). The equations between the Koopman operators in Theorems~\ref{thm:koopman-operators-of-factors}
+and~\ref{thm:koopman-operators-of-isomorphic-maps} are not among the linked results. Theorem~\ref{thm:factor-maps-that-are-isomorphisms},
+Proposition~\ref{prop:isomorphisms-given-by-borel-isomorphisms}, and the theorems on $\sigma$-algebras have no links here.

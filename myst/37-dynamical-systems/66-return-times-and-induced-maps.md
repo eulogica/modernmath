@@ -496,6 +496,9 @@ The formalisation links on this page point to Tau Ceti. Return times and Kac's f
 `TauCeti/Dynamics/Ergodic/ReturnTime.lean`, where the return time is an extended natural number and a case of the hitting times of Mathlib.
 Induced maps are in `InducedMap.lean`, in the same directory, their ergodicity is in `InducedMap/Ergodic.lean`, and Kac's formula for maps
 that need not be bijective is in `InducedMap/Kac.lean` (all by the Tau Ceti contributors). The Lean code fixes the points with an infinite
-return time, as {prf:ref}`def-return-time-and-induced-map` does. It has the results on induced maps for finite measures. Of
-{prf:ref}`thm-induced-maps-of-conservative-maps`, on conservative maps, only the first claim is linked.
-{prf:ref}`thm-ergodicity-of-induced-maps` and {prf:ref}`prop-inducing-in-steps` have no links here.
+return time, as {prf:ref}`def-return-time-and-induced-map` does. The identity of {prf:ref}`lem-return-times-and-first-visits`, the
+finiteness of the return times for conservative maps, and Kac's formula for bijective maps are there for arbitrary measures. The other
+results on measures are there for finite measures only, and so {prf:ref}`thm-induced-maps-of-conservative-maps`,
+{prf:ref}`thm-ergodicity-of-induced-maps`, and {prf:ref}`thm-measure-from-the-levels-over-a-set` and
+{prf:ref}`cor-return-times-and-infinite-measures` are formalised in part. {prf:ref}`thm-ergodicity-of-induced-maps`(2) and
+{prf:ref}`prop-inducing-in-steps` are not among the formalised results.

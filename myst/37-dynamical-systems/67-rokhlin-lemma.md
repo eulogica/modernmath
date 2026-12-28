@@ -424,5 +424,8 @@ for every $A$ whose complement is not a null set.
 The formalisation links on this page point to the file `TauCeti/Dynamics/Ergodic/Rokhlin.lean` (by the Tau Ceti contributors), which treats
 bijective maps with a measurable inverse. It calls a set $A$ for which almost every point lies in $\bigcup_{k\in\mathbb{Z}}T^k(A)$ a
 complete section. For a finite invariant measure almost every orbit then visits $A$, in both directions of time. The towers of this file
-consist of the images of their first set. {prf:ref}`thm-towers-over-a-visited-set` and {prf:ref}`thm-rokhlin-lemma-without-invertibility`,
-for maps that need not be bijective, have no links here.
+consist of the images of their first set. Neither towers nor aperiodic maps have a name there: the conditions of
+{prf:ref}`def-rokhlin-tower` are written out in the statements. The covering of {prf:ref}`lem-covers-by-separated-sets` is a private lemma
+of the file, for bijective maps, and has no link for this reason. {prf:ref}`thm-towers-over-a-visited-set` and
+{prf:ref}`thm-rokhlin-lemma-without-invertibility`, for maps that need not be bijective, have no links here, and neither have
+{prf:ref}`prop-aperiodic-maps`, {prf:ref}`thm-towers-and-aperiodic-maps`, and {prf:ref}`cor-approximation-by-periodic-maps`.
