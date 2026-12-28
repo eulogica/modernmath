@@ -721,6 +721,8 @@ has the results on factors that are on [](#sec-topological-entropy), but none on
 iterates are in `TopologicalEntropy/Iterate.lean` and `TopologicalEntropy/DynamicalEntourage.lean`, inverses in
 `TopologicalEntropy/Inverse.lean`, products of two maps in `TopologicalEntropy/Prod.lean`, nets of factors in
 `TopologicalEntropy/Semiconj.lean`, flows and their dynamical entourages in `TopologicalEntropy/Flow.lean`, and orbit segments in
-`Entropy/FlowOrbitSegment.lean`. The flows of `TopologicalEntropy/Flow.lean` are flows of $\mathbb{R}$. The entropy of integer powers,
-infinite products, the theorem on fibres and its corollary, the formula in continuous time, semiflows, and the examples are not in these
-files.
+`Entropy/FlowOrbitSegment.lean`. The flows of `TopologicalEntropy/Flow.lean` are flows of $\mathbb{R}$. The formulas in continuous time are
+there for the topological pressure of a flow, in `Entropy/Pressure/Flow/Bowen.lean` and `Entropy/Pressure/Flow/LowerGrowth.lean`. The
+potential $0$ gives the entropy on the whole space (`Entropy/Pressure/Flow.lean`), by dynamical nets in place of covers. The entropy of
+integer powers, infinite products, the theorem on fibres and its corollary, the formulas in continuous time for covers and for subsets,
+semiflows, and the examples are not in these files.

@@ -824,5 +824,7 @@ the dynamical pseudometrics in `TopologicalEntropy/DynamicalDistance.lean`, the 
 `Entropy/Topological/Metric.lean`, open covers in `Entropy/Topological/OpenCover.lean`, windows of times and the entropy at one scale in
 `TopologicalEntropy/Window.lean`, expansive maps in `Expansive/Entropy.lean`, and the bound for Lipschitz maps in `Entropy/Lipschitz.lean`.
 There separated sets are sets of points whose dynamical balls are pairwise disjoint. Separated sets in the sense of
-{prf:ref}`def-spanning-and-separated-sets`, monotone maps, the dependence on the metric, the limits for joined covers, the corollary on
-expansive maps by spanning sets, periodic points, and the bounds by the metric dimension and in $\mathbb{R}^m$ are not in these files.
+{prf:ref}`def-spanning-and-separated-sets`, monotone maps, the dependence on the metric, refinements of covers and the limits for joined
+covers, the topological invariance, the corollary on expansive maps by spanning sets, periodic points, maps whose distances grow at most
+exponentially, and the bounds by the metric dimension and in $\mathbb{R}^m$ are not in these files. The inequality from which
+{prf:ref}`cor-topological-invariance-of-entropy` follows is in Mathlib, and it is linked at {prf:ref}`cor-entropy-semiconjugacy`.
