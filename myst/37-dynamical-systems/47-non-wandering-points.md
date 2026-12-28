@@ -70,6 +70,9 @@ neighbourhood of each of its points, all points of $U$ are wandering. So $X\setm
 (3) This follows from (1) and (2), because the closure of a dense set is $X$.
 :::
 
+For twist maps of an open annulus for which every point is non-wandering, the invariant curves that go around the annulus are graphs
+({prf:ref}`thm-birkhoff-invariant-curve-theorem`).
+
 :::{prf:proposition} Recurrent points and limit points are non-wandering
 :label: prop-limit-points-are-non-wandering
 

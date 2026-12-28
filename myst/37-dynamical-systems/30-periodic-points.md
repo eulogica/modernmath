@@ -301,7 +301,7 @@ volume of Poincaré's treatise on the three-body problem, of 1892, treats period
 a map of an annulus onto itself which preserves area and moves the two boundary circles in
 opposite directions has fixed points {cite:p}`Poincare1912`. Birkhoff proved it in the following
 year {cite:p}`Birkhoff1913`, and derived from it in 1927 that a ball on a convex billiard table
-has infinitely many periodic paths {cite:p}`Birkhoff1927Periodic`.
+has infinitely many periodic paths {cite:p}`Birkhoff1927Periodic`. Twist maps of an annulus are the subject of [](#sec-twist-maps).
 
 The periods that occur together were studied by Sharkovskii for continuous maps of the line. A
 paper of 1964 determines for which numbers $m$ and $n$ the existence of an orbit with $m$ points
