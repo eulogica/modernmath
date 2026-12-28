@@ -223,13 +223,18 @@ The homeomorphisms $h_X$ are not natural for all simplicial maps, as the example
 
 Kan introduced the subdivision of simplicial sets and the functor $\operatorname{Ex}$ in the years
 1956 and 1957. Kan's iteration of $\operatorname{Ex}$ embeds every simplicial set in a Kan
-complex. The spaces $|\operatorname{Sd}X|$ and $|X|$ are homeomorphic for every simplicial set
-$X$. Fritsch proved this in 1969 in a more general context, and an explicit formula for the
-homeomorphism is due to Puppe. This is more difficult than
-{prf:ref}`thm-realisation-of-subdivision`, because the homeomorphisms for the standard simplices
-are not compatible with the degeneracies. The last vertex map is a weak homotopy equivalence for
-every $X$. All this is in the book of Fritsch and Piccinini (Section 4.6, and p. 222 of
-{cite}`FritschPiccinini1990`).
+complex. The last vertex map is a weak homotopy equivalence for every simplicial set $X$ (Section
+4.6, and p. 222 of {cite}`FritschPiccinini1990`).
+
+The spaces $|\operatorname{Sd}X|$ and $|X|$ are homeomorphic for every simplicial set $X$. This is
+more difficult than {prf:ref}`thm-realisation-of-subdivision`, because the homeomorphisms for the
+standard simplices are not compatible with the degeneracies. Barratt claimed in 1956 that there
+are natural homeomorphisms. Fritsch found that this is false: there are no homeomorphisms for
+$\Delta[1]$ and $\Delta[2]$ that are compatible with the two surjective maps
+$\Delta[2]\to\Delta[1]$ (Introduction, p. 330 of {cite}`Fritsch1969`). In 1967 Fritsch and Puppe
+gave a short proof that there is a homeomorphism that is homotopic to $|\lambda_X|$. They write
+that the first proof is in a work of Fritsch on a general class of subdivisions, and this work was
+published in 1969 (p. 508 of {cite}`FritschPuppe1967`).
 
 In Lurie's text a simplicial set is called braced if the faces of its nondegenerate simplices are
 nondegenerate, and it is proved there that $\operatorname{Sd}X$ is the nerve of the category of

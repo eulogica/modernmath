@@ -189,7 +189,7 @@ An $m$-simplex of $N(X^{\mathrm{nd}})$ is a sequence $y_0\leq\dots\leq y_m$. It 
 
 \begin{theorem}[Realisation of the subdivision]\label{thm:realisation-of-subdivision}
 \uses{def:nonsingular-simplicial-set, def:simplicial-subdivision, def:simplicial-set, def:homotopy, def:barycentric-subdivision}
-\origin{\cite[Proposition~3.3.3.7 and Remark~3.3.3.8]{Kerodon}; \cite[Proposition~4.6.3(iii) and Theorem~4.6.4]{FritschPiccinini1990}}
+\origin{\cite[Proposition~3.3.3.7 and Remark~3.3.3.8]{Kerodon}; \cite[Proposition~4.6.3(iii) and Theorem~4.6.4]{FritschPiccinini1990}; \cite[Satz, p.~508, for arbitrary simplicial sets and other homeomorphisms]{FritschPuppe1967}}
 Let $X$ be a nonsingular simplicial set. For $S\in P_n$ let $b_S\in\Delta^n$ be the barycentre of $S$, that is, the point whose coordinate with the index $i$ is $1/|S|$ if $i\in S$, and $0$ otherwise.
 \begin{enumerate}
 \item There is a homeomorphism
@@ -222,7 +222,9 @@ The homeomorphisms $h_X$ are not natural for all simplicial maps, as the example
 
 \history
 
-Kan introduced the subdivision of simplicial sets and the functor $\operatorname{Ex}$ in the years 1956 and 1957. Kan's iteration of $\operatorname{Ex}$ embeds every simplicial set in a Kan complex. The spaces $|\operatorname{Sd}X|$ and $|X|$ are homeomorphic for every simplicial set $X$. Fritsch proved this in 1969 in a more general context, and an explicit formula for the homeomorphism is due to Puppe. This is more difficult than Theorem~\ref{thm:realisation-of-subdivision}, because the homeomorphisms for the standard simplices are not compatible with the degeneracies. The last vertex map is a weak homotopy equivalence for every $X$. All this is in the book of Fritsch and Piccinini \cite[Section~4.6, and p.~222]{FritschPiccinini1990}.
+Kan introduced the subdivision of simplicial sets and the functor $\operatorname{Ex}$ in the years 1956 and 1957. Kan's iteration of $\operatorname{Ex}$ embeds every simplicial set in a Kan complex. The last vertex map is a weak homotopy equivalence for every simplicial set $X$ \cite[Section~4.6, and p.~222]{FritschPiccinini1990}.
+
+The spaces $|\operatorname{Sd}X|$ and $|X|$ are homeomorphic for every simplicial set $X$. This is more difficult than Theorem~\ref{thm:realisation-of-subdivision}, because the homeomorphisms for the standard simplices are not compatible with the degeneracies. Barratt claimed in 1956 that there are natural homeomorphisms. Fritsch found that this is false: there are no homeomorphisms for $\Delta[1]$ and $\Delta[2]$ that are compatible with the two surjective maps $\Delta[2]\to\Delta[1]$ \cite[Introduction, p.~330]{Fritsch1969}. In 1967 Fritsch and Puppe gave a short proof that there is a homeomorphism that is homotopic to $|\lambda_X|$. They write that the first proof is in a work of Fritsch on a general class of subdivisions, and this work was published in 1969 \cite[p.~508]{FritschPuppe1967}.
 
 In Lurie's text a simplicial set is called braced if the faces of its nondegenerate simplices are nondegenerate, and it is proved there that $\operatorname{Sd}X$ is the nerve of the category of the nondegenerate simplices of $X$ for every braced simplicial set. The nonsingular simplicial sets are braced \cite[Propositions~3.3.3.7 and~3.3.3.17 and Remark~6.3.6.7]{Kerodon}. Fjellbo and Rognes proved that the function complex $\mathbf{Hom}(K,X)$ is nonsingular if $X$ is nonsingular \cite[Theorem~1.1]{FjellboRognes2022}.
 
