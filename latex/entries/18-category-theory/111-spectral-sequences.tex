@@ -338,7 +338,7 @@ which are natural in $X$. They start at the page $1$ with ${}'E_1^{p,q}=H^q(X^{p
 \end{theorem}
 
 \begin{proof}
-\uses{thm:spectral-sequence-of-a-filtered-complex, thm:long-exact-cohomology-sequence, prop:properties-of-total-complexes}
+\uses{thm:spectral-sequence-of-a-filtered-complex, thm:long-exact-cohomology-sequence, prop:properties-of-total-complexes, prop:generalised-elements}
 For an integer $p$ let $F^p\mathrm{Tot}(X)^n=\bigoplus_{i\ge p}X^{i,n-i}$. These objects form subcomplexes, since $d_1$ and $d_2$ do not lower the first index, and the filtration of $\mathrm{Tot}(X)^n$ is finite, since $X$ has finite diagonals. The quotient $F^p\mathrm{Tot}(X)/F^{p+1}\mathrm{Tot}(X)$ has the object $X^{p,n-p}$ in degree $n$ and the differential $(-1)^pd_2$. So its
 cohomology in degree $p+q$ is $H^q(X^{p,\bullet})$. Let $x$ be a generalised element of $X^{p,q}$ with $d_2x=0$. The differential of $\mathrm{Tot}(X)$ maps $x$ to $d_1x$ in $X^{p+1,q}$. So by Theorem~\ref{thm:long-exact-cohomology-sequence}(1) the connecting morphism $d_1$ of Theorem~\ref{thm:spectral-sequence-of-a-filtered-complex}(1) maps $[x]$ to $[d_1x]$. This proves the assertion on the first spectral sequence. The second one is the first one for
 the transposed double complex, whose total complex is isomorphic to $\mathrm{Tot}(X)$ by Proposition~\ref{prop:properties-of-total-complexes}(2).

@@ -250,7 +250,7 @@ Let $\mathcal I$ and $\mathcal P$ be the full subcategories of the injective obj
 \end{theorem}
 
 \begin{proof}
-\uses{thm:morphisms-to-k-injective-complexes, thm:bounded-below-complexes-of-injectives, thm:injective-resolutions-of-complexes, thm:derived-category-and-homotopy-category}
+\uses{thm:morphisms-to-k-injective-complexes, thm:bounded-below-complexes-of-injectives, thm:injective-resolutions-of-complexes, thm:derived-category-and-homotopy-category, thm:equivalence-criterion}
 (1) and (4) The functors are fully faithful by Theorem~\ref{thm:morphisms-to-k-injective-complexes}(3) and its dual, since the complexes in $\mathrm K^+(\mathcal I)$ are K-injective and those in $\mathrm K^-(\mathcal P)$ are K-projective by Theorem~\ref{thm:bounded-below-complexes-of-injectives}. A K-injective resolution $X\to I$ is an isomorphism in $\mathrm D(\mathcal A)$. So the
 functor in (4) is essentially surjective under the assumption made there.
 
@@ -292,7 +292,7 @@ Let $F\colon\mathcal A\to\mathcal B$ be an additive functor, and let $*$ be the 
 \end{theorem}
 
 \begin{proof}
-\uses{thm:morphisms-to-k-injective-complexes, thm:injective-resolutions-of-complexes, prop:operations-on-k-injective-complexes, prop:morphisms-of-cones, thm:bounded-below-complexes-of-injectives, thm:derived-category-and-homotopy-category, prop:comparison-of-distinguished-completions, thm:categorical-localisation-universal-property}
+\uses{thm:morphisms-to-k-injective-complexes, thm:injective-resolutions-of-complexes, prop:operations-on-k-injective-complexes, prop:morphisms-of-cones, thm:bounded-below-complexes-of-injectives, thm:derived-category-and-homotopy-category, prop:comparison-of-distinguished-completions, thm:categorical-localisation-universal-property, thm:equivalence-criterion}
 (1) For every $X$ in $\mathrm K^*(\mathcal A)$ we choose a K-injective resolution $r_X\colon X\to I_X$ in $\mathrm K^*(\mathcal A)$. Let $f\colon X\to Y$ be a morphism of $\mathrm K^*(\mathcal A)$. By Theorem~\ref{thm:morphisms-to-k-injective-complexes}(2) there is a unique morphism $I(f)\colon I_X\to I_Y$ of $\mathrm K^*(\mathcal A)$ with $I(f)r_X=r_Yf$. By the
 uniqueness $I$ is a functor. If $f$ is a quasi-isomorphism, then so is $I(f)$, and $I(f)$ is an isomorphism in $\mathrm K^*(\mathcal A)$ by the same theorem. So the functor $X\mapsto\gamma(F(I_X))$ inverts quasi-isomorphisms. The functor $\gamma\colon\mathrm K^*(\mathcal A)\to\mathrm D^*(\mathcal A)$ is a localisation, by Theorem~\ref{thm:derived-category-and-homotopy-category}(1) or by Theorem~\ref{thm:bounded-derived-categories}(3). So by Theorem~\ref{thm:categorical-localisation-universal-property}
 there is a functor $\mathrm RF$ with natural isomorphisms $\mathrm RF(\gamma(X))\cong\gamma(F(I_X))$, by which we identify the two sides. Let $\xi_X=\gamma(F(r_X))$. This is natural in $X$. If $X$ is K-injective, then $r_X$ is an isomorphism in $\mathrm K^*(\mathcal A)$, and so $\xi_X$ is an isomorphism.
