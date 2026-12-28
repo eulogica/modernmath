@@ -2,24 +2,32 @@
 # The flow of a Lipschitz vector field
 
 A Lipschitz vector field on a Banach space generates exactly one flow: every point moves along the integral curve that starts there, for all
-positive and negative times, and its velocity is the value of the field at its place. For example, the field $v(x,y)=(-y,x)$ on the plane
-generates the rotations about the origin, where the time map $\varphi_t$ is the rotation by the angle $t$, and the field $v(x)=|x|$ on the
-real line generates the flow with $\varphi_t(x)=e^tx$ for $x\geq0$ and $\varphi_t(x)=e^{-t}x$ for $x<0$.
+positive and negative times, and its velocity is the value of the field at its place. For example, a bounded linear operator $A$, regarded
+as the field $v(x)=Ax$, generates the flow $\varphi_t(x)=\exp(tA)x$. In particular the field $v(x,y)=(-y,x)$ on the plane generates the
+rotations about the origin, where the time map $\varphi_t$ is the rotation by the angle $t$. The field $v(x)=|x|$ on the real line, which is
+Lipschitz but not differentiable at $0$, generates the flow with $\varphi_t(x)=e^tx$ for $x\geq0$ and $\varphi_t(x)=e^{-t}x$ for $x<0$.
+
+That a Lipschitz field on a Banach space has exactly one integral curve through every point, that this curve exists for all times, and that
+the distance between two integral curves of a $K$-Lipschitz field grows or shrinks in the time $t$ at most by the factor $e^{K|t|}$ is
+proved on [](#sec-time-dependent-vector-fields), for fields that may also depend on the time. For a field that does not depend on the time
+these curves form a flow.
 
 This page contains the notion of the generator of a flow ({prf:ref}`def-generator-of-a-flow`) and the theorem that every Lipschitz vector
 field is the generator of exactly one flow ({prf:ref}`thm-flow-of-a-lipschitz-field`). It gives bounds for the displacement and for the
 Lipschitz constants of the time maps ({prf:ref}`prop-estimates-for-lipschitz-flows`), describes the rest points and compares the flows of
 two fields that agree along an orbit ({prf:ref}`prop-rest-points-and-agreeing-fields`), and computes derivatives of functions along orbits
-({prf:ref}`prop-derivative-along-orbits`). A differentiable map carries one flow to another if and only if its derivative carries the one
-field to the other ({prf:ref}`prop-semiconjugacy-of-lipschitz-flows`). {prf:ref}`ex-flows-of-lipschitz-fields` shows that the constants are
-the best possible and that the time maps need not be differentiable.
+({prf:ref}`prop-derivative-along-orbits`). A differentiable map carries the flow of one Lipschitz field to the flow of another if and only
+if its derivative carries the one field to the other ({prf:ref}`prop-semiconjugacy-of-lipschitz-flows`).
+{prf:ref}`ex-flows-of-lipschitz-fields` contains the flows named above, and shows that the constants are the best possible and that the time
+maps need not be differentiable.
 
-**Conventions.** Throughout, $E$ and $F$ are real Banach spaces. Flows are flows of $\mathbb{R}$ as in {prf:ref}`def-topological-flow`, with
-the time maps $\varphi_t$. A vector field on $E$ is a map $v\colon E\to E$. It is $K$-Lipschitz if $\|v(x)-v(y)\|\leq K\|x-y\|$ for all
-$x,y\in E$, where $K\geq0$, and Lipschitz if this holds for some $K$. Integrals between two points are those of
-{prf:ref}`def-integral-between-two-points`. Differentiability and the derivative $Df(x)$ are those of
-{prf:ref}`def-differentiability-normed-spaces`. That the flow of a field of class $C^k$ is of class $C^k$ is
-{prf:ref}`thm-derivative-of-a-flow`. For smooth fields on manifolds see {prf:ref}`thm-complete-fields-and-smooth-flows`.
+**Conventions.** Throughout, $E$ and $F$ are real Banach spaces. A vector field on $E$ is a map $v\colon E\to E$. It is $K$-Lipschitz if
+$\|v(x)-v(y)\|\leq K\|x-y\|$ for all $x,y\in E$, where $K\geq0$, and Lipschitz if this holds for some $K$. Flows are flows of $\mathbb{R}$
+as in {prf:ref}`def-topological-flow`, with the time maps $\varphi_t$, and the general notions for flows, such as invariant sets and orbits,
+are those of [](#sec-flows-and-semiflows). Integrals between two points are those of {prf:ref}`def-integral-between-two-points`.
+Differentiability and the derivative $Df(x)$ are those of {prf:ref}`def-differentiability-normed-spaces`. That the flow of a Lipschitz field
+of class $C^k$ with $k\geq1$ is of class $C^k$ is {prf:ref}`thm-derivative-of-a-flow`. For smooth fields on manifolds see
+{prf:ref}`thm-complete-fields-and-smooth-flows`.
 
 (sec-lf-generators)=
 ## Generators
@@ -37,9 +45,9 @@ $$
 is the *generator* of $\varphi$. We also say that $v$ *generates* $\varphi$.
 :::
 
-The derivative at one time determines the derivatives at all times. Indeed, $\varphi_{t+h}(x)=\varphi_h(\varphi_t(x))$, so that every
-trajectory of a flow with the generator $v$ is differentiable, with $\frac{d}{dt}\varphi_t(x)=v(\varphi_t(x))$ for all $t\in\mathbb{R}$. In
-other words, the trajectories are integral curves of $v$.
+The derivatives at the time $0$ determine those at all times. Since $\varphi_{t+h}(x)=\varphi_h(\varphi_t(x))$, every trajectory of a flow
+with the generator $v$ is differentiable, with $\frac{d}{dt}\varphi_t(x)=v(\varphi_t(x))$ for all $t\in\mathbb{R}$. In other words, the
+trajectories are integral curves of $v$. The generator is also called the infinitesimal generator, or the velocity field, of the flow.
 
 :::{prf:theorem} Flow of a Lipschitz vector field
 :label: thm-flow-of-a-lipschitz-field
@@ -60,12 +68,14 @@ The map $(t,x)\mapsto v(x)$ is a time-dependent Lipschitz vector field over $\ma
 exists and is unique, and $\varphi_t=X(t,0)$, where $X$ is the evolution family. By {prf:ref}`prop-suspension-of-a-time-dependent-field`(2)
 we have $X(t,s)=\varphi_{t-s}$. So $\varphi_{s+t}=X(s+t,t)\circ X(t,0)=\varphi_s\circ\varphi_t$ by {prf:ref}`thm-evolution-family`(1). The
 map $(t,x)\mapsto X(t,0)x$ is continuous by {prf:ref}`thm-evolution-maps-bi-lipschitz`(2). Hence $\varphi$ is a flow, and for $t=0$ the
-differential equation says that $v$ is its generator. The trajectories of any flow with the generator $v$ are integral curves of $v$ on
-$\mathbb{R}$, as we have seen after {prf:ref}`def-generator-of-a-flow`. So this flow is $\varphi$.
+differential equation says that $v$ is its generator. Let $\psi$ be any flow with the generator $v$. For $x\in E$ and $t\in\mathbb{R}$ we
+have $\psi_{t+h}(x)=\psi_h(\psi_t(x))$, so the trajectory of $x$ has the derivative $v(\psi_t(x))$ at $t$. Hence $\psi=\varphi$ by the
+uniqueness of the family.
 :::
 
-By {prf:ref}`thm-nagumo-invariant-closed-sets`, applied to $X(t,s)=\varphi_{t-s}$, a nonempty closed set $A\subseteq E$ is forward invariant
-under the flow of $v$ if and only if $\liminf_{h\downarrow0}\frac1hd(p+hv(p),A)=0$ for every $p\in A$.
+The closed sets that are forward invariant under the flow can be recognised by the field. By {prf:ref}`thm-nagumo-invariant-closed-sets`,
+applied to $X(t,s)=\varphi_{t-s}$, a nonempty closed set $A\subseteq E$ is forward invariant under the flow of $v$ if and only if
+$\liminf_{h\downarrow0}\frac1hd(p+hv(p),A)=0$ for every $p\in A$.
 
 :::{prf:proposition} Estimates for the time maps
 :label: prop-estimates-for-lipschitz-flows
@@ -95,6 +105,9 @@ $\|Df(x)u\|=\lim_{h\to0}\|\frac1h(f(x+hu)-f(x))\|\leq L\|u\|$ for $u\in E$. With
 (4).
 :::
 
+The flow along an orbit depends only on the values of the field on this orbit. In particular the rest points are the zeros of the field, and
+an orbit with more than one point contains no zero of the field.
+
 :::{prf:proposition} Rest points, and fields that agree along an orbit
 :label: prop-rest-points-and-agreeing-fields
 
@@ -123,6 +136,9 @@ rest point.
 (sec-lf-derivatives-along-orbits)=
 ## Derivatives along orbits
 
+Because of the equation $\varphi_{s+t}=\varphi_s\circ\varphi_t$ a derivative along the orbits has to be computed only at the time $0$. For a
+differentiable function and the flow of a Lipschitz field it is the derivative of the function in the direction of the field.
+
 :::{prf:proposition} Derivative along orbits
 :label: prop-derivative-along-orbits
 
@@ -150,8 +166,10 @@ derivative $0$, and it is constant by {prf:ref}`cor-zero-derivative`(2). Convers
 for $t=0$ gives $Df(x)v(x)=0$.
 :::
 
-A function $f$ with $f\circ\varphi_t=f$ for all $t$ is constant on every orbit. For the rotations of the plane the function $f(x,y)=x^2+y^2$
-has this property.
+A function $f$ with $f\circ\varphi_t=f$ for all $t$ is constant on every orbit, and it is called a *first integral* of the field. For the
+rotations of the plane the function $f(x,y)=x^2+y^2$ is a first integral, because $Df(x,y)(-y,x)=-2xy+2yx=0$.
+
+Whether a differentiable map is equivariant for two flows ({prf:ref}`def-semiconjugacy-of-flows`) can also be read off from the fields.
 
 :::{prf:proposition} Maps between flows of Lipschitz fields
 :label: prop-semiconjugacy-of-lipschitz-flows
@@ -175,8 +193,11 @@ equal, which are $Dg(x)v(x)$ and $w(g(x))$.
 :::{prf:example} Sharp constants, and fields that are not Lipschitz
 :label: ex-flows-of-lipschitz-fields
 
-1. Let $K\geq0$ and $v(x)=Kx$ on $E\neq0$. The flow is $\varphi_t(x)=e^{Kt}x$. For $t\geq0$ the upper bounds in
-   {prf:ref}`prop-estimates-for-lipschitz-flows`(1), (3), and (4) are attained, and for $t\leq0$ the lower bound in (1) is.
+1. Let $A\in B(E)$. The field $v(x)=Ax$ is $\|A\|$-Lipschitz. For $x\in E$ the curve $t\mapsto\exp(tA)x$ has the value $x$ at $0$ and the
+   derivative $A\exp(tA)x$ ({prf:ref}`thm-exponential-derivative`(1)), so the flow is $\varphi_t(x)=\exp(tA)x$. For $E=\mathbb{R}^2$ and
+   $A(x,y)=(-y,x)$ we obtain the rotations $\varphi_t(x,y)=(x\cos t-y\sin t,\,x\sin t+y\cos t)$. For $A=K\,\mathrm{id}_E$ with $K\geq0$ and
+   $E\neq0$ the flow is $\varphi_t(x)=e^{Kt}x$. In this case the upper bounds in {prf:ref}`prop-estimates-for-lipschitz-flows`(1), (3), and
+   (4) are attained for $t\geq0$, and the lower bound in (1) is attained for $t\leq0$.
 1. The field $v(x)=|x|$ on $\mathbb{R}$ is $1$-Lipschitz. Its flow is given by $\varphi_t(x)=e^tx$ for $x\geq0$ and $\varphi_t(x)=e^{-t}x$
    for $x<0$. For $t\neq0$ the map $\varphi_t$ has different one-sided derivatives at $0$, so it is not differentiable there.
 1. The maps $\varphi_t(x)=(\sqrt[3]x+t)^3$ form a flow of $\mathbb{R}$ on $\mathbb{R}$ with the generator $v(x)=3(\sqrt[3]x)^2$. This field
@@ -186,12 +207,20 @@ equal, which are $Dg(x)v(x)$ and $w(g(x))$.
 
 % history
 
-The differential equation and the estimates are special cases of the statements on [](#sec-time-dependent-vector-fields), and the history of
-the theorems on existence and uniqueness is on [](#sec-picard-lindelof). Lang treats the flow of a vector field on an open subset of a
-Banach space. For a field of class $C^p$ with $p\geq1$, where the integral curves need not exist for all times, the domain of the flow is
-open and the flow is of class $C^p$ there (Theorem 1.16, p. 87 of {cite}`Lang1999`). Lee calls the field of the velocities of a smooth flow
-on a manifold its infinitesimal generator, and characterises the maps between two manifolds that carry one flow to another by their
-derivatives (p. 210 and Proposition 9.13, p. 215 of {cite}`Lee2013`).
+Lie and Engel study in their book of 1888 the groups of transformations of $n$ variables that depend analytically on one parameter. They
+show that such a group, if it contains the identity, arises from the integration of a system $\frac{dx_i}{dt}=\xi_i(x_1,\dots,x_n)$, and
+they write its transformations as power series in $t$ (§12, pp. 51–52 of {cite}`LieEngel1888`). The functions $\xi_i$ are the components of
+an infinitesimal transformation. Every group with one parameter that contains the identity is generated by exactly one infinitesimal
+transformation, and every infinitesimal transformation generates exactly one such group (Chapter 3, Sätze 1 and 2, p. 55 of
+{cite}`LieEngel1888`). This is the relation between flows and their generators, for analytic fields.
+
+The differential equation and the estimates on this page are special cases of the statements on [](#sec-time-dependent-vector-fields), and
+the history of the theorems on existence and uniqueness is on [](#sec-picard-lindelof). Lang treats the flow of a vector field on an open
+subset of a Banach space. For a field of class $C^p$ with $p\geq1$, where the integral curves need not exist for all times, the domain of
+the flow is open and the flow is of class $C^p$ there (Theorem 1.16, pp. 87–88 of {cite}`Lang1999`). Lee calls the field of the velocities
+of a smooth flow on a manifold its infinitesimal generator (p. 210 of {cite}`Lee2013`), and proves that a smooth map which relates one
+smooth vector field to another also carries the flow of the first to the flow of the second (Proposition 9.13, p. 215 of {cite}`Lee2013`).
+This is one direction of {prf:ref}`prop-semiconjugacy-of-lipschitz-flows`(1), for smooth fields.
 
 % formalisation-note
 

@@ -1,32 +1,35 @@
 (sec-variational-equation)=
 # The variational equation and smooth flows
 
-The flow of a continuously differentiable Lipschitz vector field is continuously differentiable, and its derivative with respect to the
-starting point solves a linear differential equation along each orbit, the variational equation. More generally, the flow has as many
-continuous derivatives as the field. For example, the field $v(x)=\sin x$ on the real line has the rest points $0$ and $\pi$. The derivative
-$u(t)=\varphi_t'(x)$ of its flow solves the equation $u'=\cos(\varphi_t(x))\,u$ with $u(0)=1$. So $\varphi_t'(0)=e^t$ and
-$\varphi_t'(\pi)=e^{-t}$: orbits near $0$ move away from it, and orbits near $\pi$ approach it.
+The flow of a continuously differentiable Lipschitz vector field on a Banach space is continuously differentiable, and its derivative with
+respect to the starting point solves a linear differential equation along each orbit, the variational equation. More generally, the flow has
+as many continuous derivatives as the field. For example, the field $v(x)=\sin x$ on the real line has the rest points $0$ and $\pi$. For
+every $x$ the derivative $u(t)=\varphi_t'(x)$ of its flow solves the equation $u'=\cos(\varphi_t(x))\,u$ with $u(0)=1$. So
+$\varphi_t'(0)=e^t$ and $\varphi_t'(\pi)=e^{-t}$: orbits near $0$ move away from it, and orbits near $\pi$ approach it.
 
 This page contains linear equations with their propagators ({prf:ref}`thm-linear-time-dependent-equations`); maps that are continuous in the
 time and $k$ times continuously differentiable in a parameter ({prf:ref}`def-class-c0k` and {prf:ref}`lem-rules-for-class-c0k`); the theorem
 that the solutions of a differential equation have a derivative with respect to parameters and initial values, which solves the linearised
-equation ({prf:ref}`thm-derivative-with-respect-to-parameters`); and the same for derivatives of higher order
+equation ({prf:ref}`thm-derivative-with-respect-to-parameters`); and derivatives of higher order
 ({prf:ref}`thm-smooth-dependence-on-parameters`). It applies them to the evolution family of a time-dependent field
 ({prf:ref}`thm-variational-equation`), to flows ({prf:ref}`thm-derivative-of-a-flow`), and to the derivative at a rest point
 ({prf:ref}`prop-linearisation-at-a-rest-point`). It ends with the theorem that the complete vector fields on a smooth manifold are the
-generators of the smooth actions of the real line ({prf:ref}`thm-complete-fields-and-smooth-flows`) and with an example
-({prf:ref}`ex-variational-equation`).
+generators of the smooth actions of the real line ({prf:ref}`thm-complete-fields-and-smooth-flows`), and with linear fields, fields on the
+line, and a Lipschitz field whose flow is not differentiable ({prf:ref}`ex-variational-equation`).
 
-**Conventions.** Throughout, $E$ is a real Banach space, $J\subseteq\mathbb{R}$ is a nonempty interval, and derivatives of curves on
-intervals are one-sided at end points ({prf:ref}`def-derivative`). For normed spaces $Q$ and $F$ the space $B(Q,F)$ of the operators from
-$Q$ to $F$ has the operator norm ({prf:ref}`def-operator-norm`), and $B(E)=B(E,E)$. A field over $J$ is a time-dependent Lipschitz vector
-field in the sense of {prf:ref}`def-time-dependent-lipschitz-field`, with a continuous Lipschitz rate $\kappa$. Its evolution family
-$X(t,s)$ is that of {prf:ref}`def-evolution-family`. The classes $C^k$ with $0\leq k\leq\infty$ are those of
+**Conventions.** Throughout, $E$ is a real Banach space, $J\subseteq\mathbb{R}$ is an interval with more than one point, and derivatives of
+curves on intervals are one-sided at end points ({prf:ref}`def-derivative`). For normed spaces $Q$ and $F$ the space $B(Q,F)$ of the
+operators from $Q$ to $F$ has the operator norm ({prf:ref}`def-operator-norm`), and $B(E)=B(E,E)$. A field over $J$ is a time-dependent
+Lipschitz vector field in the sense of {prf:ref}`def-time-dependent-lipschitz-field`, with a continuous Lipschitz rate $\kappa$. Its
+evolution family $X(t,s)$ is that of {prf:ref}`def-evolution-family`. The classes $C^k$ with $0\leq k\leq\infty$ are those of
 {prf:ref}`def-higher-frechet-derivatives`. Derivatives with respect to a variable $p$ are denoted by $D_p$
 ({prf:ref}`thm-partial-derivatives`). Integrals between two points are those of {prf:ref}`def-integral-between-two-points`.
 
 (sec-ve-linear-equations)=
 ## Linear equations
+
+The variational equation is linear with coefficients that depend on the time. The integral curves of such an equation depend linearly on
+their initial values, so its evolution family consists of operators.
 
 :::{prf:theorem} Linear equations and their propagators
 :label: thm-linear-time-dependent-equations
@@ -80,10 +83,17 @@ by {prf:ref}`thm-first-fundamental-theorem-of-calculus`(2).
 {prf:ref}`thm-exponential-derivative`(1). So (5) follows from (2).
 :::
 
+The formula in (4) is called the *variation of constants* formula, or Duhamel's formula. For $E=\mathbb{R}^n$ the propagator is also called
+the fundamental matrix, or the transition matrix, of the equation.
+
 (sec-ve-parameters)=
 ## Dependence on parameters
 
-:::{prf:definition} Continuous in the time and $k$ times differentiable in the parameter
+The derivatives with respect to the initial value and with respect to a parameter $p$ in the equation $y'=f(t,p,y)$ are treated together.
+The function $f$ has to be differentiable in $p$ and $y$, but in $t$ it need only be continuous. The next definition is adapted to this
+situation.
+
+:::{prf:definition} Maps of class $C^{0,k}$
 :label: def-class-c0k
 
 Let $P$ be an open subset of a normed space $Q$, let $F$ be a normed space, and let $g\colon J\times P\to F$ be a map. The map $g$ is of
@@ -92,8 +102,9 @@ on $P$ for every $t\in J$, and if the map $D_pg\colon J\times P\to B(Q,F)$ is of
 of class $C^{0,k}$ for all $k$.
 :::
 
-If $J$ is open and $g$ is of class $C^k$ on $J\times P$, then $g$ is of class $C^{0,k}$. The converse fails: if $a\colon J\to\mathbb{R}$ is
-continuous but not differentiable and $E\neq0$, then $(t,x)\mapsto a(t)x$ is of class $C^{0,\infty}$ on $J\times E$, but not of class $C^1$.
+So a map of class $C^{0,k}$ is continuous in the time and $k$ times continuously differentiable in the parameter. If $J$ is open and $g$ is
+of class $C^k$ on $J\times P$, then $g$ is of class $C^{0,k}$. The converse fails for $k\geq1$: if $a\colon J\to\mathbb{R}$ is continuous
+but not differentiable and $E\neq0$, then $(t,x)\mapsto a(t)x$ is of class $C^{0,\infty}$ on $J\times E$, but not of class $C^1$.
 
 :::{prf:lemma} Rules for the class $C^{0,k}$
 :label: lem-rules-for-class-c0k
@@ -154,6 +165,9 @@ $$
 So $\partial_t(D_pg)=D_p(\partial_tg)$, and this map is of class $C^{k-2}$ on $J\times P$. By the assertion for $k-1$, the map $D_pg$ is of
 class $C^{k-1}$ on $J\times P$. Since $\partial_tg$ is of class $C^{k-1}$ too, $Dg$ is of class $C^{k-1}$, and $g$ is of class $C^k$.
 :::
+
+If the equation for $y(t,p)$ is differentiated formally with respect to $p$, a linear equation for the derivative results. The proof of the
+next theorem shows first that this equation has a solution $W$, and then that $W$ is the derivative.
 
 :::{prf:theorem} Derivative with respect to parameters
 :label: thm-derivative-with-respect-to-parameters
@@ -251,6 +265,8 @@ and $y$ is of class $C^{0,j+1}$, so $y$ is of class $C^{j+1}$ by {prf:ref}`lem-r
 (sec-ve-evolution-family)=
 ## The derivative of the evolution family
 
+The initial value is now the only parameter. The derivative with respect to the initial time follows from the composition rule.
+
 :::{prf:theorem} Variational equation
 :label: thm-variational-equation
 
@@ -266,8 +282,7 @@ Let $1\leq k\leq\infty$, and let $v\colon J\times E\to E$ be a field over $J$ of
 
 1. The map $(t,s,x)\mapsto D(X(t,s))(x)$ from $J\times J\times E$ to $B(E)$ is continuous, and
    $\frac{\partial}{\partial s}X(t,s)x=-D(X(t,s))(x)\,v(s,x)$ for all $s,t\in J$ and $x\in E$.
-1. If $J=\mathbb{R}$ and $v$ is of class $C^k$ on $\mathbb{R}\times E$, then $(t,s,x)\mapsto X(t,s)x$ is of class $C^k$ on
-   $\mathbb{R}\times\mathbb{R}\times E$.
+1. If $J$ is open and $v$ is of class $C^k$ on $J\times E$, then $(t,s,x)\mapsto X(t,s)x$ is of class $C^k$ on $J\times J\times E$.
 :::
 
 :::{prf:proof}
@@ -294,15 +309,22 @@ $$
 
 As $s'\to s$, we have $z\to0$ and $\frac{z}{s'-s}\to v(s,x)$, and the supremum tends to $0$. We divide by $s'-s$ and obtain the formula.
 
-(4) Let $\kappa$ be a Lipschitz rate of $v$, and let $s_0\in\mathbb{R}$. For $s$ in $S=(s_0-1,s_0+1)$ the curve $y(r)=X(s+r,s)x$ satisfies
-$y'(r)=v(s+r,y(r))$ and $y(0)=x$. The map $(r,(s,x),y)\mapsto v(s+r,y)$ on $\mathbb{R}\times(S\times E)\times E$ is of class $C^k$, and
-$r\mapsto\max_{|\sigma-s_0|\leq1}\kappa(\sigma+r)$ is a continuous Lipschitz rate for all parameters $(s,x)\in S\times E$. By
-{prf:ref}`thm-smooth-dependence-on-parameters`(2) the map $(r,s,x)\mapsto X(s+r,s)x$ is of class $C^k$ on $\mathbb{R}\times S\times E$. We
-put $r=t-s$.
+(4) Fix $r\in J$. By {prf:ref}`thm-smooth-dependence-on-parameters`(2) the map $(t,z)\mapsto X(t,r)z$ is of class $C^k$ on $J\times E$. So
+the map $h(s,z)=(s,X(s,r)z)$ from $J\times E$ to itself is of class $C^k$. It is bijective, with the inverse $(s,x)\mapsto(s,X(r,s)x)$. Its
+derivative at $(s,z)$ is
+
+$$
+(\sigma,\zeta)\mapsto\bigl(\sigma,\ \sigma\,v(s,X(s,r)z)+D(X(s,r))(z)\,\zeta\bigr),
+$$
+
+and it is invertible, because $D(X(s,r))(z)$ is. By {prf:ref}`cor-diffeomorphisms`(2) the inverse of $h$ is of class $C^k$, and hence
+$(s,x)\mapsto X(r,s)x$ is. Therefore $X(t,s)x=X(t,r)X(r,s)x$ is a function of class $C^k$ of $(t,s,x)$.
 :::
 
-The equation in (2) is the *variational equation* of $v$ along the integral curve $t\mapsto X(t,s)x$. It says that $U(t)$ is the propagator
-$U(t,s)$ of the linear equation with the operators $D_xv(t,X(t,s)x)$.
+The equation in (2) is the *variational equation* of $v$ along the integral curve $t\mapsto X(t,s)x$. By
+{prf:ref}`thm-linear-time-dependent-equations`(2) its solution $U(t)$ is the propagator, for the times $t$ and $s$, of the operators
+$A(t)=D_xv(t,X(t,s)x)$. For $u\in E$ the vector $U(t)u$ is the first approximation to the difference of the integral curves with the values
+$x+u$ and $x$ at the time $s$.
 
 :::{prf:theorem} Derivative of a flow
 :label: thm-derivative-of-a-flow
@@ -310,8 +332,7 @@ $U(t,s)$ of the linear equation with the operators $D_xv(t,X(t,s)x)$.
 Let $1\leq k\leq\infty$, and let $v\colon E\to E$ be a Lipschitz vector field of class $C^k$ with the flow $\varphi$.
 
 1. The map $(t,x)\mapsto\varphi_t(x)$ is of class $C^k$ on $\mathbb{R}\times E$.
-1. For $x\in E$ and $t\in\mathbb{R}$ we have $\frac{d}{dt}D\varphi_t(x)=Dv(\varphi_t(x))\,D\varphi_t(x)$, where
-   $D\varphi_0(x)=\mathrm{id}_E$.
+1. For $x\in E$ and $t\in\mathbb{R}$ we have $\frac{d}{dt}D\varphi_t(x)=Dv(\varphi_t(x))\,D\varphi_t(x)$, and $D\varphi_0(x)=\mathrm{id}_E$.
 1. For $x\in E$ and $s,t\in\mathbb{R}$ we have $D\varphi_{s+t}(x)=D\varphi_s(\varphi_t(x))\,D\varphi_t(x)$. In particular $D\varphi_t(x)$ is
    invertible with the inverse $D\varphi_{-t}(\varphi_t(x))$.
 1. For $x\in E$ and $t\in\mathbb{R}$ we have $D\varphi_t(x)\,v(x)=v(\varphi_t(x))$.
@@ -327,6 +348,9 @@ $\varphi_t\circ\varphi_s=\varphi_s\circ\varphi_t$ for all $s\in\mathbb{R}$.
 
 Items (3) and (4) hold for every flow on $E$ with differentiable time maps, where $v$ is the generator, if there is one. For (3) this is the
 same proof, and for (4) one differentiates $\varphi_t(\varphi_s(x))=\varphi_s(\varphi_t(x))$ at $s=0$.
+
+At a rest point of a field that does not depend on the time the variational equation has a constant coefficient, and its solution is an
+exponential.
 
 :::{prf:proposition} Linearisation at a rest point
 :label: prop-linearisation-at-a-rest-point
@@ -358,8 +382,10 @@ we have $D_x\tilde v=D_xv$, and the assertions on $\psi_t$ follow from (1) and {
 (sec-ve-manifolds)=
 ## Complete vector fields on manifolds
 
-For vector fields on a smooth manifold, integral curves, and complete fields see {prf:ref}`def-vector-field-manifold` and
-{prf:ref}`def-integral-curve-manifold`. A smooth action of $\mathbb{R}$ on $M$ is a smooth map $\theta\colon\mathbb{R}\times M\to M$ with
+Vector fields on a smooth manifold, their integral curves, and complete fields are those of [](#sec-vector-fields-integral-curves)
+({prf:ref}`def-vector-field-manifold` and {prf:ref}`def-integral-curve-manifold`). There the velocities of a smooth action of the real line
+are shown to form a complete vector field. The converse needs that the integral curves depend smoothly on the starting point, and this
+follows from the case of $\mathbb{R}^n$. A smooth action of $\mathbb{R}$ on $M$ is a smooth map $\theta\colon\mathbb{R}\times M\to M$ with
 $\theta(0,p)=p$ and $\theta(s,\theta(t,p))=\theta(s+t,p)$. It is a flow, and we write $\theta_t(p)=\theta(t,p)$.
 
 :::{prf:theorem} Complete vector fields and smooth flows
@@ -408,7 +434,8 @@ correspond to all vector fields.
 :::{prf:example} Linear fields, fields on the line, and a field with a corner
 :label: ex-variational-equation
 
-1. Let $A\in B(E)$ and $v(x)=Ax$. The flow is $\varphi_t(x)=\exp(tA)x$, and $D\varphi_t(x)=\exp(tA)$ for every $x$.
+1. Let $A\in B(E)$ and $v(x)=Ax$. The time maps are the operators $\exp(tA)$ ({prf:ref}`ex-flows-of-lipschitz-fields`(1)), so
+   $D\varphi_t(x)=\exp(tA)$ for every $x\in E$.
 1. Let $v$ be a Lipschitz function of class $C^1$ on $\mathbb{R}$ with the flow $\varphi$, and let $x\in\mathbb{R}$. Then
    $\varphi_t'(x)=\exp\int_0^tv'(\varphi_s(x))\,ds$ by the variational equation. If $v(x)\neq0$, then also
    $\varphi_t'(x)=v(\varphi_t(x))/v(x)$ by {prf:ref}`thm-derivative-of-a-flow`(4).
@@ -419,24 +446,32 @@ correspond to all vector fields.
 
 % history
 
-In a note of 1900 Hadamard says that Bendixson and Picard had proved, without the assumption that the equations are analytic, that the
-solutions are continuous and differentiable as functions of the constants of integration, and the note gives a short proof from a course of
-1897–98. There the derivatives of the solutions solve a system of linear equations (pp. 64–66 of {cite}`Hadamard1900`). Picard's note of
-1896 considers one equation $y'=f(x,y)$ with a continuous function $f$ that has partial derivatives of the first two orders with respect to
-$y$, and proves that the solution has partial derivatives of the first order with respect to the initial values $x_0$ and $y_0$ (Section 7,
-pp. 363–366 of {cite}`Picard1896`). The paper of Bendixson of 1896 considers one equation $y'=f(x,y)$ with $f$ and $\partial f/\partial y$
-continuous. It proves that the derivative of the solution with respect to the initial value $y_0$ is the exponential of the integral of
-$\partial f/\partial y$ along the solution, and that the derivative with respect to the initial point $x_0$ is the product of this
+Poincaré gave the variational equation its name in 1892, in the first volume of the book on celestial mechanics. Beside a solution
+$\varphi(t)$ of a system $\frac{dx_i}{dt}=X_i(x_1,\dots,x_n)$ he considers a solution $\varphi(t)+\xi$ that differs little from it, neglects
+the squares of the $\xi_i$, and calls the resulting linear equations for $\xi$ the *équations aux variations* (no. 53, pp. 162–163 of
+{cite}`Poincare1892`). If the solutions depend on constants, then the derivatives with respect to these constants solve the variational
+equations (no. 54, p. 163 of {cite}`Poincare1892`). This is {prf:ref}`thm-derivative-of-a-flow`(2), if it is known that the derivatives
+exist.
+
+Two papers of 1896 prove this without the assumption that the given functions are analytic, for one equation $y'=f(x,y)$. Picard assumes
+that $f$ is continuous and has partial derivatives of the first two orders with respect to $y$, and shows that the solution has continuous
+partial derivatives of the first order with respect to the initial values $x_0$ and $y_0$ (Section 7, pp. 363–366 of {cite}`Picard1896`).
+Bendixson assumes only that $f$ and $\partial f/\partial y$ are continuous. The derivative of the solution with respect to $y_0$ is the
+exponential of the integral of $\partial f/\partial y$ along the solution, and the derivative with respect to $x_0$ is the product of this
 exponential and $-f(x_0,y_0)$ (pp. 221 and 225 of {cite}`Bendixson1896`). These are the formulas of {prf:ref}`thm-variational-equation`(2)
-and (3) in dimension one. In 1919 Gronwall proved the differentiability of the solutions of a system with respect to a parameter with the
-inequality that is now called Grönwall's inequality (pp. 292–295 of {cite}`Gronwall1919`).
+and (3) in dimension one. In a note of 1900 Hadamard gives a short proof for systems, from a course of 1897–98, if the first derivatives of
+the given functions satisfy the conditions of the existence theorem. The difference quotients of the solutions satisfy a differential
+equation that depends continuously on the increment, also where the increment is $0$, and there it is the linear system (pp. 64–66 of
+{cite}`Hadamard1900`). In 1919 Gronwall proved for systems whose right sides have continuous partial derivatives with respect to the unknown
+functions and to a parameter that the solutions are differentiable with respect to the parameter and to the initial values. The proof uses
+the inequality that is now called Grönwall's inequality (pp. 292–295 of {cite}`Gronwall1919`).
 
 For fields of class $C^p$ on open subsets of Banach spaces, with $p\geq1$, Lang proves that the local flow is of class $C^p$ and that its
 derivative solves the linearised equation, by an induction that uses linear equations with parameters (Proposition 1.9, p. 76, and Theorem
-1.11, p. 79 of {cite}`Lang1999`), and reduces parameters to initial values (p. 72 of {cite}`Lang1999`). In the book of Lee it is proved that
-a smooth vector field on a smooth manifold has a unique maximal smooth flow, whose domain is an open subset of $\mathbb{R}\times M$ (Theorem
-9.12, pp. 212–214 of {cite}`Lee2013`). For a complete vector field the domain is $\mathbb{R}\times M$, and this is the first part of
-{prf:ref}`thm-complete-fields-and-smooth-flows`.
+1.11, pp. 78–80 of {cite}`Lang1999`), and treats parameters as additional coordinates of the initial value (p. 72 of {cite}`Lang1999`). In
+the book of Lee it is proved that a smooth vector field on a smooth manifold has a unique maximal smooth flow, whose domain is an open
+subset of $\mathbb{R}\times M$ (Theorem 9.12, pp. 212–214 of {cite}`Lee2013`). For a complete vector field the domain is
+$\mathbb{R}\times M$, and this is the first part of {prf:ref}`thm-complete-fields-and-smooth-flows`.
 
 % formalisation-note
 

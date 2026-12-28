@@ -1,9 +1,11 @@
 (sec-time-dependent-vector-fields)=
 # Time-dependent Lipschitz vector fields
 
-A time-dependent vector field that is Lipschitz in the space variable moves every point of a Banach space along exactly one integral curve,
-which exists for all times at which the field is defined. The maps $X(t,s)$ that take the position at the time $s$ to the position at the
-time $t$ form the evolution family of the field. For example, the equation $x'=-x+\cos t$ on the real line has the evolution family
+A time-dependent vector field on a Banach space that is continuous in the time and Lipschitz in the space variable has exactly one integral
+curve through every point at every time, and this curve exists for all times at which the field is defined. In other words, the
+non-autonomous differential equation $x'=v(t,x)$ has exactly one solution with a given value at a given time. The maps $X(t,s)$ that take
+the position at the time $s$ to the position at the time $t$ form the evolution family of the field. For example, the equation
+$x'=-x+\cos t$ on the real line has the evolution family
 
 $$
 X(t,s)x=e^{s-t}x+\tfrac12(\cos t+\sin t)-\tfrac12e^{s-t}(\cos s+\sin s).
@@ -14,21 +16,23 @@ period $2\pi$.
 
 This page contains the definition of these fields ({prf:ref}`def-time-dependent-lipschitz-field`), the existence and uniqueness of integral
 curves for all times ({prf:ref}`thm-integral-curves-of-time-dependent-fields`), the evolution family ({prf:ref}`def-evolution-family`) with
-its composition rule ({prf:ref}`thm-evolution-family`), an estimate for the distance between an integral curve and an arbitrary curve
-({prf:ref}`prop-comparison-with-integral-curves`), and the theorem that the maps $X(t,s)$ are Lipschitz homeomorphisms that depend
-continuously on $t$ and $s$ ({prf:ref}`thm-evolution-maps-bi-lipschitz`). It shows how the addition of time as a new coordinate turns the
-evolution family into a flow ({prf:ref}`prop-suspension-of-a-time-dependent-field`). It characterises the closed sets that no integral curve
-leaves in positive time ({prf:ref}`thm-nagumo-invariant-closed-sets`), with the cases of affine subspaces and of strips
-({prf:ref}`cor-invariant-affine-subspaces-and-strips`). For fields that are periodic in time it describes the periodic integral curves by
-the fixed points of the return map ({prf:ref}`thm-return-map-of-a-periodic-field` and {prf:ref}`cor-isolated-periodic-integral-curves`).
-{prf:ref}`ex-time-dependent-fields` shows what fails without the hypotheses.
+its composition rule and its integral equation ({prf:ref}`thm-evolution-family`), an estimate for the distance between an integral curve and
+an arbitrary continuously differentiable curve ({prf:ref}`prop-comparison-with-integral-curves`), and the theorem that the maps $X(t,s)$ are
+Lipschitz homeomorphisms that depend continuously on $t$ and $s$ ({prf:ref}`thm-evolution-maps-bi-lipschitz`). It shows how the addition of
+time as a new coordinate turns the evolution family into a flow ({prf:ref}`prop-suspension-of-a-time-dependent-field`). It characterises the
+closed sets that no integral curve leaves in positive time ({prf:ref}`thm-nagumo-invariant-closed-sets`), with the cases of affine subspaces
+and of strips ({prf:ref}`cor-invariant-affine-subspaces-and-strips`). For fields that are periodic in time it describes the periodic
+integral curves by the fixed points of the return map ({prf:ref}`thm-return-map-of-a-periodic-field` and
+{prf:ref}`cor-isolated-periodic-integral-curves`). {prf:ref}`ex-time-dependent-fields` contains the linear fields on the line and shows what
+fails without the hypotheses.
 
-**Conventions.** Throughout, $E$ is a real Banach space, and $J\subseteq\mathbb{R}$ is a nonempty interval, which may be open, closed, or
-neither, bounded or not, and which may consist of one point. The derivative of a curve that is defined on an interval $I$ is the derivative
-within $I$ ({prf:ref}`def-integral-curve`(1)), so it is one-sided at an end point of $I$ that belongs to $I$. Integrals between two points
-are those of {prf:ref}`def-integral-between-two-points`. A curve $\gamma\colon I\to E$ is continuously differentiable if it has a derivative
-$\gamma'(t)$ at every $t\in I$ and $\gamma'$ is continuous. The distance of a point $x$ from a nonempty set $F$ is
-$d(x,F)=\inf_{q\in F}\|x-q\|$. For fields that do not depend on time see [](#sec-flow-of-a-lipschitz-vector-field).
+**Conventions.** Throughout, $E$ is a real Banach space, and $J\subseteq\mathbb{R}$ is an interval, which may be open, closed, or neither,
+and bounded or not. Every interval has more than one point. The derivative of a curve that is defined on an interval $I$ is the derivative
+within $I$ ({prf:ref}`def-integral-curve`(1)), so it is one-sided at an end point of $I$ that belongs to $I$. A curve $\gamma\colon I\to E$
+is continuously differentiable if it has a derivative $\gamma'(t)$ at every $t\in I$ and $\gamma'$ is continuous. Integrals between two
+points are those of {prf:ref}`def-integral-between-two-points`. The distance of a point $x$ from a nonempty set $F$ is
+$d(x,F)=\inf_{q\in F}\|x-q\|$. The existence of integral curves for short times, and their uniqueness for fields whose Lipschitz constant
+does not depend on the time, are taken from [](#sec-picard-lindelof).
 
 (sec-td-integral-curves)=
 ## Integral curves for all times
@@ -48,8 +52,11 @@ Then $\kappa$ is a *Lipschitz rate* of $v$. If $\kappa$ is constant with the val
 in {prf:ref}`def-integral-curve`(3).
 :::
 
-Such a field is continuous on $J\times E$, because $\|v(t,x)-v(t_0,x_0)\|\leq\kappa(t)\,\|x-x_0\|+\|v(t,x_0)-v(t_0,x_0)\|$. If $\gamma$ is
-an integral curve on $I$, then $\gamma$ is continuous, and so $\gamma'=v(\cdot,\gamma(\cdot))$ is continuous.
+Such a field is continuous on $J\times E$, because $\|v(t,x)-v(t_0,x_0)\|\leq\kappa(t)\,\|x-x_0\|+\|v(t,x_0)-v(t_0,x_0)\|$. An integral
+curve $\gamma$ is continuous, so $\gamma'=v(\cdot,\gamma(\cdot))$ is continuous, and $\gamma$ is continuously differentiable.
+
+A Lipschitz condition on the whole space excludes that an integral curve tends to infinity in a finite time. So the integral curves for
+short times can be continued to all of $J$.
 
 :::{prf:theorem} Integral curves for all times
 :label: thm-integral-curves-of-time-dependent-fields
@@ -70,9 +77,9 @@ curves $\tau\mapsto\gamma_i(-\tau)$, which are integral curves of the field $(\t
 $\gamma_1=\gamma_2$.
 
 *Existence on a compact interval.* Let $[a,b]\subseteq J$ with $s\in[a,b]$ and $a<b$, and let $K$ be a bound of $\kappa$ on $[a,b]$. Let
-$N\geq1$ be an integer with $T=(b-a)/N$ and $KT\leq\frac12$. We show that for all $t_0\in[a,b]$ and $y\in E$ there is an integral curve of
-$v$ on $I=[a,b]\cap[t_0-T,t_0+T]$ with the value $y$ at $t_0$. Let $M$ be the maximum of $\|v(t,y)\|$ for $t\in[a,b]$, let $r=2MT$, and let
-$L=M+Kr$. In the closed ball of radius $r$ about $y$ we have $\|v(t,z)\|\leq M+K\|z-y\|\leq L$ for $t\in[a,b]$, and
+$N\geq1$ be an integer so large that $T=(b-a)/N$ satisfies $KT\leq\frac12$. We show that for all $t_0\in[a,b]$ and $y\in E$ there is an
+integral curve of $v$ on $I=[a,b]\cap[t_0-T,t_0+T]$ with the value $y$ at $t_0$. Let $M$ be the maximum of $\|v(t,y)\|$ for $t\in[a,b]$, let
+$r=2MT$, and let $L=M+Kr$. In the closed ball of radius $r$ about $y$ we have $\|v(t,z)\|\leq M+K\|z-y\|\leq L$ for $t\in[a,b]$, and
 $LT=MT+KT\cdot2MT\leq2MT=r$. So the hypotheses of {prf:ref}`thm-picard-lindelof` hold on $I$ for the ball of radius $r$ about $y$ and the
 one initial value $y$, where $v$ is extended to $\mathbb{R}\times E$ in any way.
 
@@ -81,10 +88,10 @@ value at $c$ is the value found, on $[c,\min(c+T,b)]$. At the point $c$ the two 
 of $v$ at the same point. After at most $N$ steps to the right, and in the same way at most $N$ steps to the left, we have an integral curve
 on $[a,b]$.
 
-*Existence on $J$.* If $J=\{s\}$, the curve with the value $x$ is an integral curve. Otherwise $J$ is the union of an increasing sequence of
-compact intervals $J_1\subseteq J_2\subseteq\cdots$ that contain $s$ and more than one point, such that every point of $J$ has a
-neighbourhood in $J$ that is contained in some $J_n$. The integral curves on the $J_n$ with the value $x$ at $s$ extend each other by the
-uniqueness, and together they are an integral curve on $J$. The last assertion of the theorem is the uniqueness on $I$.
+*Existence on $J$.* The interval $J$ is the union of an increasing sequence of compact intervals $J_1\subseteq J_2\subseteq\cdots$ that
+contain $s$, such that every point of $J$ has a neighbourhood in $J$ that is contained in some $J_n$. The integral curves on the $J_n$ with
+the value $x$ at $s$ extend each other by the uniqueness, and together they are an integral curve on $J$. The last assertion of the theorem
+is the uniqueness on $I$.
 :::
 
 :::{prf:definition} Evolution family
@@ -94,6 +101,10 @@ Let $v$ be a time-dependent Lipschitz vector field on $E$ over $J$. For $s,t\in 
 to $\gamma(t)$, where $\gamma\colon J\to E$ is the integral curve of $v$ with $\gamma(s)=x$. The family of the maps $X(t,s)$ is the
 *evolution family* of $v$.
 :::
+
+The evolution family is also called the two-parameter flow, or the process, of the differential equation $x'=v(t,x)$. If the field does not
+depend on the time, then $X(t,s)$ depends only on $t-s$, and the maps $X(t,0)$ form the flow of the field
+({prf:ref}`thm-flow-of-a-lipschitz-field`).
 
 :::{prf:theorem} Composition rule and integral equation
 :label: thm-evolution-family
@@ -114,17 +125,17 @@ Let $X$ be the evolution family of a time-dependent Lipschitz vector field $v$ o
 and both have the value $X(s,r)x$ at $t=s$. So they are equal by {prf:ref}`thm-integral-curves-of-time-dependent-fields`. With $r=t$ we
 obtain $X(t,s)X(s,t)=\mathrm{id}_E$ for all $s,t\in J$.
 
-(2) We may assume that $J$ has more than one point. Let $\gamma$ be continuous. Then $\tau\mapsto v(\tau,\gamma(\tau))$ is continuous. If
-the integral equation holds, then $\gamma(s)=x$ and $\gamma'(t)=v(t,\gamma(t))$ for all $t\in J$ by
-{prf:ref}`thm-first-fundamental-theorem-of-calculus`(2), so $\gamma(t)=X(t,s)x$. If $\gamma(t)=X(t,s)x$ for all $t$, then the integral
-equation follows from {prf:ref}`thm-second-fundamental-theorem-of-calculus`(1).
+(2) Let $\gamma$ be continuous. Then $\tau\mapsto v(\tau,\gamma(\tau))$ is continuous. If the integral equation holds, then $\gamma(s)=x$
+and $\gamma'(t)=v(t,\gamma(t))$ for all $t\in J$ by {prf:ref}`thm-first-fundamental-theorem-of-calculus`(2), so $\gamma(t)=X(t,s)x$. If
+$\gamma(t)=X(t,s)x$ for all $t$, then the integral equation follows from {prf:ref}`thm-second-fundamental-theorem-of-calculus`(1).
 :::
 
 (sec-td-estimates)=
 ## Estimates and continuity
 
-The next estimate compares an integral curve with an arbitrary curve. The integral measures how far the second curve is from being an
-integral curve.
+The next estimate compares an integral curve with an arbitrary curve. The second term measures how far that curve is from being an integral
+curve. For a constant rate, and with a constant bound for the distance of $\gamma'(\tau)$ from $v(\tau,\gamma(\tau))$, it is a case of
+Grönwall's inequality ({prf:ref}`thm-gronwall`).
 
 :::{prf:proposition} Distance from an integral curve
 :label: prop-comparison-with-integral-curves
@@ -178,8 +189,7 @@ $\|\gamma'(\tau)-v(\tau,\gamma(\tau))\|=\|w(\tau,\gamma(\tau))-v(\tau,\gamma(\ta
 bound is $\varepsilon\,\bigl|\int_s^te^{K|t-\tau|}\,d\tau\bigr|=\frac\varepsilon K(e^{K|t-s|}-1)$.
 :::
 
-If $v$ is $0$-Lipschitz in the space variable, then the first inequality of the proposition gives $\|X(t,s)x-Y(t,s)x\|\leq\varepsilon|t-s|$
-in the situation of its last assertion.
+If $\kappa=0$ in the situation of the last assertion, then the first inequality gives $\|X(t,s)x-Y(t,s)x\|\leq\varepsilon|t-s|$.
 
 :::{prf:theorem} Evolution maps are Lipschitz homeomorphisms
 :label: thm-evolution-maps-bi-lipschitz
@@ -201,7 +211,7 @@ is {prf:ref}`prop-comparison-with-integral-curves`. We apply it to $X(s,t)$ and 
 $X(s,t)X(t,s)=\mathrm{id}_E$, this is the first inequality.
 
 (2) Let $(t_0,s_0,x_0)\in J\times J\times E$. By {prf:ref}`thm-evolution-family`(1) we have $X(t,s)x=X(t,s_0)X(s_0,s)x$ and
-$x_0=X(s_0,s)X(s,s_0)x_0$. So (1) gives
+$x_0=X(s_0,s)X(s,s_0)x_0$. So two applications of (1) give
 
 $$
 \begin{aligned}
@@ -242,8 +252,8 @@ then $X(t+T,s+T)=X(t-s,0)=X(t,s)$.
 (sec-td-invariant-sets)=
 ## Closed sets that integral curves do not leave
 
-Whether an integral curve can leave a closed set in positive time is decided by the field at the points of the set alone. The condition says
-that the vectors of the field are tangent to the set or point into it.
+Whether an integral curve can leave a closed set in positive time is decided by the values of the field on the set alone. The condition says
+that at every point of the set the vector of the field is tangent to the set or points into it.
 
 :::{prf:theorem} Nagumo's criterion for Lipschitz fields
 :label: thm-nagumo-invariant-closed-sets
@@ -315,16 +325,17 @@ $\sum_ih_i$. So $t_*=T$, and with $i\to\infty$ in {eq}`eq-nagumo-error` we obtai
 In both cases $d(X(T,s)p,F)\leq\varepsilon(T-s)e^{K(T-s)}$ for every $\varepsilon\in(0,1]$. Hence $X(T,s)p\in F$, because $F$ is closed.
 :::
 
-Condition (b) holds in particular if for all $p\in F$ and all $s$ the point $p+hv(s,p)$ belongs to $F$ for all sufficiently small $h>0$.
-This is how the criterion is used in the next corollary.
+The proof shows that (a) implies more than (b): then $\frac1hd(p+hv(s,p),F)$ tends to $0$ as $h\downarrow0$, and not only its lower limit is
+$0$. Condition (b) holds in particular if for all $p\in F$ and all $s$ the point $p+hv(s,p)$ belongs to $F$ for all sufficiently small
+$h>0$. In the next corollary the criterion is used in this form.
 
 :::{prf:corollary} Affine subspaces and strips
 :label: cor-invariant-affine-subspaces-and-strips
 
 Let $v$ be a time-dependent Lipschitz vector field on $E$ over $J$ with the evolution family $X$.
 
-1. Let $J$ have more than one point, let $V\subseteq E$ be a closed linear subspace, let $q_0\in E$, and let $F=q_0+V$. We have
-   $X(t,s)(F)=F$ for all $s,t\in J$ if and only if $v(t,q)\in V$ for all $t\in J$ and $q\in F$.
+1. Let $V\subseteq E$ be a closed linear subspace, let $q_0\in E$, and let $F=q_0+V$. We have $X(t,s)(F)=F$ for all $s,t\in J$ if and only
+   if $v(t,q)\in V$ for all $t\in J$ and $q\in F$.
 1. Let $\ell$ be a continuous linear functional on $E$, let $a\leq b$ be real numbers, and let $F=\{x\in E:a\leq\ell(x)\leq b\}$. Suppose
    that for every $t\in J$ we have $\ell(v(t,x))\geq0$ if $\ell(x)=a$, and $\ell(v(t,x))\leq0$ if $\ell(x)=b$. Then $X(t,s)(F)\subseteq F$
    for all $s,t\in J$ with $s\leq t$.
@@ -346,6 +357,9 @@ the number lies in $[a,b]$ for small $h>0$. If $\ell(p)=a=b$, then $c=0$. So $p+
 
 (sec-td-periodic-fields)=
 ## Fields that are periodic in time
+
+If the field has the period $T$ in the time, the points move by the same rule in every period. So the map $X(s+T,s)$, which follows the
+motion for one period, and its iterates give the positions at the times $s+nT$.
 
 :::{prf:theorem} Return map of a periodic field
 :label: thm-return-map-of-a-periodic-field
@@ -418,38 +432,52 @@ $P_s$, so $\eta(s)=\gamma(s)$, and $\eta=\gamma$.
 1. For $a\geq0$ and $b=0$ we have $|X(t,s)x-X(t,s)y|=e^{|\int_s^ta(r)\,dr|}\,|x-y|$ if $s\leq t$, and
    $|X(t,s)x-X(t,s)y|=e^{-|\int_s^ta(r)\,dr|}\,|x-y|$ if $t\leq s$. So both constants in {prf:ref}`thm-evolution-maps-bi-lipschitz`(1) are
    attained.
-1. The field $v(t,x)=x^2$ on $\mathbb{R}$ over $\mathbb{R}$ has no Lipschitz rate. No integral curve $\gamma\colon\mathbb{R}\to\mathbb{R}$
-   has the value $1$ at $0$. For $\gamma$ would be nondecreasing, so $\gamma\geq1$ on $[0,\infty)$, the function $1/\gamma$ would have the
-   derivative $-1$ there, and $1/\gamma(1)$ would be $0$. The field $v(t,x)=2\sqrt{|x|}$ has no Lipschitz rate either, and two of its
-   integral curves on $\mathbb{R}$ with the value $0$ at $0$ are the zero curve and the curve that is $t^2$ for $t\geq0$ and $0$ for $t<0$.
-1. The set $F$ in {prf:ref}`thm-nagumo-invariant-closed-sets` has to be closed. For $v(t,x)=1$ on $\mathbb{R}$ the set $[0,1)$ satisfies
-   (b), but not (a). For $v(t,x)=-x$ the closed set $[-1,1]$ satisfies (a), but $X(t,s)$ does not map it into itself if $t<s$.
+1. The field $v(t,x)=x^2$ on $\mathbb{R}$ over $\mathbb{R}$ has no Lipschitz rate. For $x>0$ the integral curve with the value $x$ at $0$ is
+   $t\mapsto\frac x{1-tx}$. It exists only for $t<\frac1x$, and no integral curve on $\mathbb{R}$ has the value $x$ at $0$
+   ({prf:ref}`ex-vector-fields`(2)). The field $v(t,x)=2\sqrt{|x|}$ has no Lipschitz rate either, and two of its integral curves on
+   $\mathbb{R}$ with the value $0$ at $0$ are the zero curve and the curve that is $t^2$ for $t\geq0$ and $0$ for $t<0$.
+1. In {prf:ref}`thm-nagumo-invariant-closed-sets` the set $F$ has to be closed. For $v(t,x)=1$ on $\mathbb{R}$ over $\mathbb{R}$ the set
+   $[0,1)$ satisfies (b), but not (a). The condition concerns only positive times: for $v(t,x)=-x$ the closed set $[-1,1]$ satisfies (a),
+   but $X(t,s)$ does not map it into itself if $t<s$.
 :::
 
 % history
 
-The theorems on existence and uniqueness that are used here, and their origin, are on [](#sec-picard-lindelof). Lang reduces time-dependent
-fields to fields that do not depend on time by adding time as a coordinate (p. 71 of {cite}`Lang1999`), and Lee does the same for smooth
-time-dependent fields on manifolds, where the evolution family has the composition rule of {prf:ref}`thm-evolution-family`(1) on its domain
-(Theorem 9.48, pp. 236–238 of {cite}`Lee2013`).
+The history of the theorems on existence and uniqueness that are used here is on [](#sec-picard-lindelof). In 1899, in the third volume of
+the book on celestial mechanics, Poincaré considers a field in space, not depending on the time, whose integral curves turn around an axis
+with a positive angular velocity. The angle $\omega$ becomes the independent variable, so that two equations with the period $2\pi$ in
+$\omega$ remain. If the curve through a point $M_0$ of a half-plane that is bounded by the axis meets this half-plane again for the first
+time at $M_1$, then $M_1$ is called the consequent of $M_0$ (no. 305, pp. 175–177 of {cite}`Poincare1899`). A periodic solution that turns
+once around the axis in its period gives a point that is its own consequent (no. 307, pp. 178–179 of {cite}`Poincare1899`). The map that
+takes a point to its consequent is the return map of {prf:ref}`thm-return-map-of-a-periodic-field` for these equations.
 
-In 1942 Nagumo considered a continuous field $f(x,y)$ on an open subset $D$ of $\mathbb{R}\times\mathbb{R}^n$ and a set $A\subseteq D$ that
-is closed in $D$. The paper proves that through every point of $A$ there is an integral curve that stays in $A$ for some time to the right
-if and only if every point of $A$ has points of $A$ to its right, arbitrarily near, such that the slope of the segment to them is
-arbitrarily near to the value of $f$ (Satz 1, p. 552 of {cite}`Nagumo1942`). For a field that is Lipschitz in the space variable there is
-only one integral curve through a point, and this gives the case of finite dimension of {prf:ref}`thm-nagumo-invariant-closed-sets`. Bony
-proved in 1969 for a Lipschitz field on an open subset of $\mathbb{R}^n$ that an integral curve which meets a closed set $F$ stays in $F$ if
-the field is orthogonal to all exterior normals of $F$ (Définition 2.2 and Théorème 2.1, p. 280 of {cite}`Bony1969`). For a closed subset
-$M$ of a Banach space and a bounded continuous field that is the sum of a field with a one-sided Lipschitz condition and a field with a
-Lipschitz condition for the measure of non-compactness, Herzog and Volkmann prove that condition (b) implies the existence of solutions with
-values in $M$ (Theorem 1, p. 1 of {cite}`HerzogVolkmann2018`).
+In 1915 Perron used regions that a solution need not leave to prove the existence of solutions. The paper considers one equation $y'=f(x,y)$
+with a function $f$ that is continuous for $x_0\leq x\leq X$ and $\omega_1(x)\leq y\leq\omega_2(x)$. The bounds are continuous functions
+with one-sided derivatives and with the same value at $x_0$, and the derivatives of $\omega_1$ are at most $f(x,\omega_1(x))$, those of
+$\omega_2$ at least $f(x,\omega_2(x))$. Then there is a solution on the whole interval that stays between the two bounds (§1, pp. 471–472 of
+{cite}`Perron1915`). In 1942 Nagumo considered a continuous field $f(x,y)$ on an open subset $D$ of $\mathbb{R}\times\mathbb{R}^k$ and a set
+$A\subseteq D$ that is closed in $D$. The paper proves that through every point of $A$ there is an integral curve that stays in $A$ for some
+time to the right if and only if every point of $A$ has points of $A$ to its right, arbitrarily near, such that the slope of the segment to
+them is arbitrarily near to the value of $f$ (Satz 1, p. 552 of {cite}`Nagumo1942`). For a field that is Lipschitz in the space variable
+there is only one integral curve through a point, and this gives the case of finite dimension of
+{prf:ref}`thm-nagumo-invariant-closed-sets`. Bony proved in 1969 for a Lipschitz field on an open subset of $\mathbb{R}^n$ that an integral
+curve which meets a relatively closed set $F$ stays in $F$ if the field is orthogonal to all exterior normals of $F$ (Définition 2.2 and
+Théorème 2.1, p. 280 of {cite}`Bony1969`). For a closed subset $M$ of a Banach space and a bounded continuous field that is the sum of a
+field with a one-sided Lipschitz condition and a field with a Lipschitz condition for the measure of non-compactness, a report of Herzog and
+Volkmann of 2018 states that condition (b) implies the existence of solutions with values in $M$ (Theorem 1, p. 1 of
+{cite}`HerzogVolkmann2018`).
+
+Lang reduces fields of class $C^p$ that depend on the time to fields that do not, by adding time as a coordinate (p. 71 of
+{cite}`Lang1999`). Lee does the same for smooth time-dependent fields on manifolds, where the evolution family has the composition rule of
+{prf:ref}`thm-evolution-family`(1) on its domain (Theorem 9.48, pp. 236–238 of {cite}`Lee2013`).
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). There the field is $K$-Lipschitz in the space
-variable with a constant $K$. The integral curves for all times are in `TauCeti/Analysis/ODE/Nonautonomous.lean`, and the evolution family
-on the real line, time as a coordinate, and the return map are in `TimeDependent.lean` and `Periodic/Basic.lean` in the directory
-`TauCeti/Dynamics/Flow`. The file `Interval.lean` there treats families of maps $\varphi_t$ on $[a,b]$ whose trajectories are integral
-curves of the field and for which $\varphi_a$ is the identity. For closed convex sets the criterion of
-{prf:ref}`thm-nagumo-invariant-closed-sets` is in `TauCeti/Analysis/ODE/ConvexInvariance.lean`, for the cone of the directions that point
-into the set.
+variable with a constant $K$, and not with a rate that depends on the time. The integral curves for all times are in
+`TauCeti/Analysis/ODE/Nonautonomous.lean`, and the evolution family on the real line, time as a coordinate, and the return map are in
+`TimeDependent.lean` and `Periodic/Basic.lean` in the directory `TauCeti/Dynamics/Flow`. The file `Interval.lean` there treats families of
+maps $\varphi_t$ on $[a,b]$ whose trajectories are integral curves of the field and for which $\varphi_a$ is the identity. For closed convex
+sets and fields that do not depend on the time the criterion of {prf:ref}`thm-nagumo-invariant-closed-sets` is in
+`TauCeti/Analysis/ODE/ConvexInvariance.lean`, where the condition says that the field takes its values in the tangent cones of the set. The
+criterion for arbitrary closed sets is not formalised there.

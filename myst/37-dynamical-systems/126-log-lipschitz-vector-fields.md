@@ -1,23 +1,25 @@
 (sec-log-lipschitz-vector-fields)=
 # Log-Lipschitz vector fields
 
-A log-Lipschitz vector field still has exactly one integral curve through every point, although its flow need not be Lipschitz: two integral
-curves that start at a sufficiently small distance $r$ have after the time $t$ a distance of at most a constant multiple of a power of $r$,
-whose exponent decreases exponentially with $t$. The condition is that the values of the field at two points of the distance $r\leq1$ differ
-by at most $Cr(1-\log r)$. For example, let $v(x)=x(1-\log x)$ for $0<x\leq1$, let $v(x)=0$ for $x\leq0$, and let $v(x)=1$ for $x\geq1$. The
-point $0$ does not move, and a small number $x>0$ is moved in the time $t\geq0$ to $e^{1-e^{-t}}x^{e^{-t}}$. So the time map is not
-Lipschitz near $0$ for $t>0$, but only Hölder continuous with the exponent $e^{-t}$.
+A log-Lipschitz vector field on a Banach space still has exactly one integral curve through every point, although its flow need not be
+Lipschitz. The condition is that the values of the field at two points at a distance $r$ with $0<r\leq1$ differ by at most $Cr(1-\log r)$,
+with a constant $C$. Let $t\geq0$. Two integral curves whose distance $r$ at some time is sufficiently small have after the further time $t$
+a distance of at most $e\,r^{\sigma}$, where the exponent $\sigma=e^{-Ct}$ decreases exponentially with $t$. For example, the equation
+$x'=-x\log x$ on the interval $[0,1]$, with the value $0$ of the right side at $0$, has the solutions $t\mapsto x^{e^{-t}}$ with
+$0\leq x\leq1$. For $t>0$ the time map $x\mapsto x^{e^{-t}}$ is not Lipschitz near $0$, but only Hölder continuous with the exponent
+$e^{-t}$.
 
 This page contains log-Lipschitz maps ({prf:ref}`def-log-lipschitz-map`) with their bounds at large distances
 ({prf:ref}`prop-log-lipschitz-maps`); a comparison lemma, which takes the place of Grönwall's inequality
 ({prf:ref}`lem-log-lipschitz-comparison`); the existence and uniqueness of integral curves for all times
 ({prf:ref}`thm-integral-curves-of-log-lipschitz-fields`); the Hölder estimate for the evolution family, whose maps are homeomorphisms
 ({prf:ref}`thm-hoelder-estimate-log-lipschitz`); the stability under a change of the field
-({prf:ref}`prop-stability-of-log-lipschitz-flows`); and the example above, for which the estimate is an equality
-({prf:ref}`ex-log-lipschitz-field`).
+({prf:ref}`prop-stability-of-log-lipschitz-flows`); and the example above, a field for which the estimate is an equality, and a field with a
+slightly weaker condition that has two integral curves through one point ({prf:ref}`ex-log-lipschitz-field`).
 
-**Conventions.** Throughout, $E$ is a real Banach space, and $J\subseteq\mathbb{R}$ is a nonempty interval. Derivatives of curves on
-intervals are one-sided at end points. For $0\leq r\leq1$ let
+**Conventions.** Throughout, $E$ is a real Banach space, and $J\subseteq\mathbb{R}$ is an interval. The interval $J$, and every interval
+$I\subseteq J$ on which an integral curve is considered, has more than one point. Derivatives of curves on intervals are one-sided at end
+points. For $0\leq r\leq1$ let
 
 $$
 \ell(r)=r(1-\log r)\quad\text{if }r>0,\qquad\ell(0)=0 .
@@ -26,7 +28,7 @@ $$
 The function $\ell$ is continuous on $[0,1]$. Its derivative on $(0,1]$ is $-\log r\geq0$ and is decreasing. So $\ell$ is nondecreasing and
 concave, $r\leq\ell(r)\leq1$, and $\ell(r)-\ell(r')\leq\ell(r-r')$ for $0\leq r'\leq r\leq1$. An integral curve of a map
 $v\colon J\times E\to E$ on an interval $I\subseteq J$ is a curve $\gamma\colon I\to E$ with $\gamma'(t)=v(t,\gamma(t))$ for all $t\in I$,
-as in {prf:ref}`def-integral-curve`(3). For fields that are Lipschitz see [](#sec-time-dependent-vector-fields).
+as in {prf:ref}`def-integral-curve`(3). For Lipschitz fields, whose evolution maps are Lipschitz, see [](#sec-time-dependent-vector-fields).
 
 (sec-ll-maps)=
 ## Log-Lipschitz maps
@@ -60,6 +62,9 @@ $$
 $0<\|x_i-x_{i-1}\|\leq1$, so $\|f(x_i)-f(x_{i-1})\|\leq C$ because $\ell\leq1$. The sum of these $m$ numbers is at most
 $Cm\leq C(\|x-y\|+1)$.
 :::
+
+The solutions of the differential equation $B'=c\,\ell(B)$ with values in $(0,1)$ are the functions $B(t)=e^{1-\sigma(t)}r^{\sigma(t)}$ with
+$\sigma(t)=e^{-c(t-a)}$ and $r=B(a)$. A function that grows at most as fast as this equation allows stays below its solution.
 
 :::{prf:lemma} Comparison lemma
 :label: lem-log-lipschitz-comparison
@@ -230,9 +235,15 @@ value $x$ at $s$. If $|I|$ is the length of $I$ and $q=e^{-(C+1)|I|}$, then $\|X
 $s,t\in I$ and $x\in E$ as soon as $\varepsilon_n<\exp(1-e^{(C+1)|I|})$.
 :::
 
-:::{prf:example} The estimate is sharp, and a field without uniqueness
+:::{prf:example} Sharp estimates, and a field without uniqueness
 :label: ex-log-lipschitz-field
 
+1. Let $v(x)=-x\log x$ for $0<x\leq1$, and let $v(x)=0$ for all other $x\in\mathbb{R}$. This field on $\mathbb{R}$ is log-Lipschitz with the
+   constant $1$. For on $[0,1]$ the function $v$ is concave with $v(0)=0$, and $v'\geq-1$ on $(0,1]$. So for $0\leq y<x\leq1$ and $r=x-y$ we
+   have $v(x)-v(y)\leq v(r)\leq\ell(r)$ and $v(y)-v(x)\leq r\leq\ell(r)$. If $x$ or $y$ does not lie in $[0,1]$, it can be replaced by the
+   nearest point of $[0,1]$; this does not change the values of $v$ and does not increase the distance, and $\ell$ is nondecreasing. For
+   $0<x\leq1$ the curve $t\mapsto x^{e^{-t}}$ has the logarithm $e^{-t}\log x$, so it is the integral curve with the value $x$ at $0$. Hence
+   $X(t,0)x=x^{e^{-t}}$ for $0<x\leq1$, and $X(t,0)0=0$.
 1. Let $v(x)=0$ for $x\leq0$, $v(x)=\ell(x)$ for $0\leq x\leq1$, and $v(x)=1$ for $x\geq1$. This field on $\mathbb{R}$ is log-Lipschitz with
    the constant $1$. For let $x>y$ and $r=x-y\leq1$. The function $v$ is nondecreasing, and $v(x)-v(y)$ does not change if $x$ and $y$ are
    replaced by the nearest points $x'$ and $y'$ of $[0,1]$. Then $0\leq x'-y'\leq r$, and
@@ -246,28 +257,34 @@ $s,t\in I$ and $x\in E$ as soon as $\varepsilon_n<\exp(1-e^{(C+1)|I|})$.
    {prf:ref}`thm-hoelder-estimate-log-lipschitz`(1) is an equality for the points $x$ and $0$. For $t>0$ and $\alpha>e^{-t}$ the quotient
    $X(t,0)x/x^\alpha$ is not bounded as $x\to0$. So $X(t,0)$ is not Hölder continuous with the exponent $\alpha$ near $0$, and it is not
    Lipschitz.
-1. Let $v(x)=0$ for $x\leq0$, $v(x)=x(1-\log x)^2$ for $0<x\leq1$, and $v(x)=1$ for $x\geq1$. This function is continuous. Let $\gamma(t)=0$
-   for $t\leq0$, $\gamma(t)=e^{1-1/t}$ for $0<t\leq1$, and $\gamma(t)=t$ for $t\geq1$. For $0<t\leq1$ we have $1-\log\gamma(t)=\frac1t$ and
-   $\gamma'(t)=\gamma(t)/t^2=v(\gamma(t))$, and $\gamma'(0)=0$ because $\gamma(t)/t\to0$ as $t\to0$. So $\gamma$ and the zero curve are two
-   integral curves of $v$ with the value $0$ at $0$. Hence the factor $1-\log r$ in {prf:ref}`def-log-lipschitz-map` cannot be replaced by
-   its square in {prf:ref}`thm-integral-curves-of-log-lipschitz-fields`.
+1. Let $g(x)=x(1-\log x)^2$ for $0<x\leq1$, and let $v(x)=0$ for $x\leq0$, $v(x)=g(x)$ for $0<x\leq1$, and $v(x)=1$ for $x\geq1$. This
+   function is continuous. Let $\gamma(t)=0$ for $t\leq0$, $\gamma(t)=e^{1-1/t}$ for $0<t\leq1$, and $\gamma(t)=t$ for $t\geq1$. For
+   $0<t\leq1$ we have $1-\log\gamma(t)=\frac1t$ and $\gamma'(t)=\gamma(t)/t^2=v(\gamma(t))$, and $\gamma'(0)=0$ because $\gamma(t)/t\to0$ as
+   $t\downarrow0$. So $\gamma$ and the zero curve are two integral curves of $v$ with the value $0$ at $0$. On the other hand
+   $|v(x)-v(y)|\leq2g(|x-y|)$ for $0<|x-y|\leq1$. Indeed, $g$ is concave with $g(x)\to0$ as $x\downarrow0$, and $g'\geq-1$. As in (1), if
+   $r'\leq|x-y|$ is the distance of the nearest points of $[0,1]$, then $|v(x)-v(y)|\leq\max(g(r'),r')=g(r')$ for $r'>0$. The function $g$
+   is increasing on $(0,\frac1e]$, and its values on $[\frac1e,1]$ lie between $1$ and $\frac4e<2$, so $g(r')\leq2g(|x-y|)$. Hence the
+   factor $1-\log d(x,y)$ in {prf:ref}`def-log-lipschitz-map` cannot be replaced by its square in
+   {prf:ref}`thm-integral-curves-of-log-lipschitz-fields`.
 :::
 
 % history
 
 In 1898 Osgood considered one equation $y'=f(x,y)$ with a continuous function $f$ such that $|f(x,y)-f(x,y')|\leq\omega(|y-y'|)$, where
 $\omega$ is continuous with $\omega(0)=0$ and $\omega(u)>0$ for $u>0$. The paper proves that only one solution goes through each point if
-the integral of $1/\omega$ diverges at $0$, and named $\omega(u)=ku\log\frac1u$ among the examples (§9, pp. 343–345 of {cite}`Osgood1898`).
+the integral of $1/\omega$ diverges at $0$, and names $\omega(u)=ku\log\frac1u$ among the examples (§9, pp. 343–345 of {cite}`Osgood1898`).
 
 In 1933 Wolibner studied the velocity field of an incompressible fluid in a plane region that is bounded by analytic curves, and showed that
-its values at two points of the distance $r\leq\frac12$ differ by at most $Hr\log\frac1r$ with a constant $H$. The paper also proves that
-the equations of the trajectories have exactly one solution for given initial values, and that two trajectories which start at a distance
-$r\leq(\frac12)^{e^{Ht}}$ have after the time $t$ a distance between $r^{e^{Ht}}$ and $r^{e^{-Ht}}$ (Propriétés I, III, and IV, pp. 701 and
-712 of {cite}`Wolibner1933`). Bahouri and Chemin attribute to Wolibner the theorem that a time-dependent log-Lipschitz field on
-$\mathbb{R}^d$, whose constant is an integrable function of the time, has a unique continuous flow of homeomorphisms, with the estimate of
-{prf:ref}`thm-hoelder-estimate-log-lipschitz`(1) (pp. VII-1 to VII-2 of {cite}`BahouriChemin1994`). They construct a solution of the Euler
-equations in the plane whose flow at the time $t$ is in no Hölder class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of
-{cite}`BahouriChemin1994`).
+its values at two points of the distance $r\leq\frac12$ differ by at most $Hr\log\frac1r$ with a constant $H$. The paper concludes that the
+equations of the trajectories have exactly one solution for given initial values, and it states that two trajectories which start at a
+distance $r\leq(\frac12)^{e^{Ht}}$ have after the time $t\geq0$ a distance between $r^{e^{Ht}}$ and $r^{e^{-Ht}}$ (Propriétés I, III, and
+IV, pp. 701 and 712 of {cite}`Wolibner1933`).
+
+Bahouri and Chemin use the word log-Lipschitz in a talk of 1994 for the condition of {prf:ref}`def-log-lipschitz-map`. They attribute to
+Wolibner the theorem that a time-dependent log-Lipschitz field on $\mathbb{R}^d$ has a unique continuous flow of homeomorphisms with the
+estimate of {prf:ref}`thm-hoelder-estimate-log-lipschitz`(1), where the integral of the constant over the time takes the place of $C|t-s|$
+(pp. VII-1 and VII-2 of {cite}`BahouriChemin1994`). They also construct a solution of the Euler equations in the plane whose flow at the
+time $t$ is in no Hölder class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of {cite}`BahouriChemin1994`).
 
 % formalisation-note
 

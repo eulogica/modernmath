@@ -2,24 +2,25 @@
 # Liouville's formula and the transport of volume
 
 The flow of a continuously differentiable Lipschitz vector field on a finite-dimensional space changes volumes at a rate that is given by
-the divergence of the field, and it preserves the volume of every set if and only if the divergence is zero. For example, the equations
-$x'=y$, $y'=-\sin x-cy$ of a pendulum with the friction $c\geq0$ belong to a field with the divergence $-c$. So after the time $t$ the area
-of a set in the plane of the pairs $(x,y)$ is multiplied by $e^{-ct}$, and it is preserved if $c=0$.
+the divergence of the field, and it preserves the volume of every Borel set if and only if the divergence is zero. For example, the
+equations $x'=y$, $y'=-\sin x-cy$ of a pendulum with the friction $c\geq0$ belong to a field with the divergence $-c$. So in the time $t$
+the area of a Borel set in the plane of the pairs $(x,y)$ is multiplied by $e^{-ct}$, and it is preserved if $c=0$.
 
 This page contains the divergence ({prf:ref}`def-divergence-of-a-vector-field`), a formula for the derivative of a determinant
 ({prf:ref}`lem-derivative-of-the-determinant`), and Liouville's formula for the determinant of the derivative of the evolution family of a
-time-dependent field ({prf:ref}`thm-liouville-formula`). It gives the volume of the image of a set and the characterisation of the fields
-that preserve the volume ({prf:ref}`thm-volume-under-evolution-maps`), the transport of measures with a density
-({prf:ref}`thm-transport-of-densities`), and the weak form of the transport equation, which needs no derivative of the field
-({prf:ref}`thm-weak-transport-equation`). {prf:ref}`ex-volume-of-flows` contains linear fields and Hamiltonian fields.
+time-dependent field ({prf:ref}`thm-liouville-formula`). It gives the volume of the image of a Borel set and the characterisation of the
+continuously differentiable Lipschitz fields that preserve the volume ({prf:ref}`thm-volume-under-evolution-maps`), the transport of
+measures with a density ({prf:ref}`thm-transport-of-densities`), and the weak form of the transport equation, which needs no derivative of
+the field ({prf:ref}`thm-weak-transport-equation`). {prf:ref}`ex-volume-of-flows` contains linear fields, Hamiltonian fields, and the
+pendulum with friction.
 
 **Conventions.** Throughout, $E$ is a real normed space of finite dimension $n\geq0$, with a Haar measure $\mu$
 ({prf:ref}`def-haar-measure`). If $n=0$, then $E$ has one point, whose measure is positive and finite, and the determinant of the only
-endomorphism is $1$ and its trace is $0$. The set $J\subseteq\mathbb{R}$ is a nonempty interval, a field over $J$ is a time-dependent
-Lipschitz vector field $v\colon J\times E\to E$ as in {prf:ref}`def-time-dependent-lipschitz-field`, and $X(t,s)$ is its evolution family.
-We write $v_t(x)=v(t,x)$. The class $C^{0,1}$ is that of {prf:ref}`def-class-c0k`. So a field of this class is continuous, and it has a
-derivative $D_xv$ in the space variable that is continuous on $J\times E$. The determinant and the trace of an endomorphism of $E$ are those
-of its matrix in any basis ({prf:ref}`def-determinant-endomorphism` and {prf:ref}`def-matrix-trace`).
+endomorphism is $1$ and its trace is $0$. The set $J\subseteq\mathbb{R}$ is an interval with more than one point, a field over $J$ is a
+time-dependent Lipschitz vector field $v\colon J\times E\to E$ as in {prf:ref}`def-time-dependent-lipschitz-field`, and $X(t,s)$ is its
+evolution family. We write $v_t(x)=v(t,x)$. The class $C^{0,1}$ is that of {prf:ref}`def-class-c0k`. So a field of this class is continuous,
+and it has a derivative $D_xv$ in the space variable that is continuous on $J\times E$. The determinant and the trace of an endomorphism of
+$E$ are those of its matrix in any basis ({prf:ref}`def-determinant-endomorphism` and {prf:ref}`def-matrix-trace`).
 
 (sec-lv-determinant)=
 ## The determinant of the derivative
@@ -37,6 +38,8 @@ $$
 If $w_1,\dots,w_n$ are the components of $w$ in a basis of $E$ and $x_1,\dots,x_n$ are the coordinates, then
 $\operatorname{div}w=\sum_{i=1}^n\frac{\partial w_i}{\partial x_i}$. The sum does not depend on the basis, because the trace does not
 ({prf:ref}`prop-trace-of-a-product`).
+
+The divergence enters through the derivative of the determinant along a solution of a linear equation.
 
 :::{prf:lemma} Derivative of the determinant
 :label: lem-derivative-of-the-determinant
@@ -87,8 +90,8 @@ $(\det U)'(t)=a(t)\det U(t)$. So the function $t\mapsto\det U(t)\,\exp\bigl(-\in
 has the value $1$ at $s$, so it is equal to $1$.
 :::
 
-In particular the determinant is positive. For the linear field $v(t,x)=A(t)x$ with continuous $A$ and the propagator $U$ the formula is
-$\det U(t,s)=\exp\int_s^t\operatorname{tr}A(\tau)\,d\tau$.
+In particular the determinant is positive, so the maps $X(t,s)$ preserve the orientation. For the linear field $v(t,x)=A(t)x$ with
+continuous $A$ and the propagator $U$ the formula is $\det U(t,s)=\exp\int_s^t\operatorname{tr}A(\tau)\,d\tau$.
 
 (sec-lv-volume)=
 ## Volumes and densities
@@ -104,8 +107,7 @@ Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$.
    \mu(X(t,s)(B))=\int_B\exp\Bigl(\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau\Bigr)\,d\mu(x) .
    $$
 
-1. Let $J$ have more than one point. All maps $X(t,s)$ with $s,t\in J$ preserve the measure $\mu$ if and only if
-   $\operatorname{div}v_t(x)=0$ for all $t\in J$ and $x\in E$.
+1. All maps $X(t,s)$ with $s,t\in J$ preserve the measure $\mu$ if and only if $\operatorname{div}v_t(x)=0$ for all $t\in J$ and $x\in E$.
 :::
 
 :::{prf:proof}
@@ -115,12 +117,14 @@ For $n=0$ all $X(t,s)$ are the identity and all divergences are $0$. Let $n\geq1
 positive and given by {prf:ref}`thm-liouville-formula`. So (1) is {prf:ref}`cor-change-of-variables-for-diffeomorphisms`.
 
 (2) If the divergences are $0$, then $\mu(X(t,s)(B))=\mu(B)$ for all Borel sets $B$ by (1). The inverse of $X(t,s)$ is $X(s,t)$, so
-$\mu(X(t,s)^{-1}(B))=\mu(B)$. Conversely, let all $X(t,s)$ preserve $\mu$. Let $s,t\in J$, and let $g(x)>0$ be the integrand in (1). Then
-$\int_Bg\,d\mu=\mu(B)$ for every ball $B$. If $g(x)>1$ or $g(x)<1$ for some $x$, the same inequality holds with a constant $c\neq1$ in the
-place of $1$ on a ball about $x$, because $g$ is continuous, and this ball has a positive and finite measure. This is a contradiction. So
-$g=1$, that is, $\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau=0$ for all $s,t\in J$ and $x\in E$. The derivative with respect to $t$
-at $t=s$ is $\operatorname{div}v_s(x)=0$.
+$\mu(X(t,s)^{-1}(B))=\mu(B)$. Conversely, let all $X(t,s)$ preserve $\mu$. Let $s,t\in J$, and let $g(x)>0$ be the integrand in (1), a
+continuous function of $x$. Then $\int_Bg\,d\mu=\mu(B)$ for every ball $B$. If $g(x)\neq1$ for some $x$, there are a number $c$ and a ball
+$B$ with the centre $x$ such that $g\geq c>1$ on $B$ or $g\leq c<1$ on $B$. Since $\mu(B)$ is positive and finite, this contradicts
+$\int_Bg\,d\mu=\mu(B)$. So $g=1$, that is, $\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau=0$ for all $s,t\in J$ and $x\in E$. The
+derivative with respect to $t$ at $t=s$ is $\operatorname{div}v_s(x)=0$.
 :::
+
+A mass that is distributed with a density is carried along by the maps $X(t,s)$. Its density changes in the inverse ratio to the volume.
 
 :::{prf:theorem} Transport of densities
 :label: thm-transport-of-densities
@@ -158,8 +162,11 @@ $$
 The derivative follows from {prf:ref}`thm-first-fundamental-theorem-of-calculus`(2).
 :::
 
-If the divergence is $0$, then $\rho_t=\rho_s\circ X(s,t)$. The next theorem describes the motion of measures and of functions by an
-equation in which neither the field nor the density is differentiated. All derivatives stand at a function $\psi$ with compact support.
+If the divergence is $0$, then $\rho_t=\rho_s\circ X(s,t)$. If $\rho_t(y)$ is a positive function that is continuously differentiable in $t$
+and $y$, the last equation of the theorem says that $\partial_t\rho_t+\operatorname{div}(\rho_tv_t)=0$. This is the *continuity equation*.
+If it is multiplied by a function $\psi$ with compact support and integrated by parts, an equation results in which neither the field nor
+the density is differentiated. The next theorem says that this equation holds for every Lipschitz field, for measures without a density, and
+for functions that are carried along with them.
 
 :::{prf:theorem} Weak transport equation
 :label: thm-weak-transport-equation
@@ -215,8 +222,9 @@ equation for the functions $\omega_t$, which are the initial function $\omega_a$
 :::{prf:example} Linear fields, Hamiltonian fields, and friction
 :label: ex-volume-of-flows
 
-1. Let $A$ be an endomorphism of $E$. The flow of $v(x)=Ax$ is $\varphi_t(x)=\exp(tA)x$, so $\det\exp(tA)=e^{t\operatorname{tr}A}$ by
-   {prf:ref}`thm-liouville-formula`, and $\mu(\exp(tA)(B))=e^{t\operatorname{tr}A}\mu(B)$ for every Borel set $B$.
+1. Let $A$ be an endomorphism of $E$. The flow of $v(x)=Ax$ is $\varphi_t(x)=\exp(tA)x$ ({prf:ref}`ex-flows-of-lipschitz-fields`(1)), and
+   the divergence is $\operatorname{tr}A$. So $\det\exp(tA)=e^{t\operatorname{tr}A}$ by {prf:ref}`thm-liouville-formula`, and
+   $\mu(\exp(tA)(B))=e^{t\operatorname{tr}A}\mu(B)$ for every Borel set $B$.
 1. Let $H\colon\mathbb{R}^m\times\mathbb{R}^m\to\mathbb{R}$ be a function of the variables $(q,p)$ of class $C^2$ with bounded second
    derivatives. The *Hamiltonian field* of $H$ is $v=(\frac{\partial H}{\partial p},-\frac{\partial H}{\partial q})$. It is of class $C^1$
    and Lipschitz, because its derivative is bounded, and
@@ -236,20 +244,28 @@ equation for the functions $\omega_t$, which are the initial function $\omega_a$
 
 Liouville considered in 1838 a system of $n$ differential equations $\frac{dx_i}{dt}=P_i(t,x_1,\dots,x_n)$ and the determinant $u$ of the
 derivatives of the solutions with respect to $n$ arbitrary constants. The note proves that $\frac{du}{dt}=u\sum_i\frac{dP_i}{dx_i}$, so that
-$u$ is the exponential of the integral of the sum if the constants are the initial values, and $u=1$ if moreover the sum is $0$ (pp. 347–349
-of {cite}`Liouville1838`). Arnold and Avez show that the flow of a Hamiltonian field preserves the volume, because the divergence of the
-field is zero, and call this statement Liouville's theorem (1.8 to 1.10, pp. 3–4 of {cite}`ArnoldAvez1968`). Lee proves for an oriented
-Riemannian manifold that the flow of a smooth vector field preserves the volume if and only if the divergence of the field is zero
-(Proposition 16.33, pp. 424–425 of {cite}`Lee2013`).
+$u$ is the exponential of the integral of the sum from $0$ to $t$ if the constants are the values of the solutions for $t=0$, and $u=1$ if
+moreover the sum is $0$ (pp. 347–349 of {cite}`Liouville1838`). The conditions on the functions $P_i$ are not stated. In 1899 Poincaré used
+the derivative of the same determinant for a field $X$ in $n$ variables that does not depend on the time. If a function $M$ satisfies
+$\sum_i\frac{d(MX_i)}{dx_i}=0$, then the integral of $M$ over a region does not change when the region moves with the field (no. 254, pp.
+41–42 of {cite}`Poincare1899`). For a positive function $M$ this is the case of {prf:ref}`thm-transport-of-densities` in which the density
+does not depend on the time.
 
-The weak transport equation is used where the field is less regular. For a field on a bounded domain whose first weak derivatives are
-integrable and whose divergence is bounded, and which is tangent to the boundary, DiPerna and Lions announced in 1989 the existence of a
-unique flow defined for almost every starting point, for which the images of the volume are bounded by multiples of the volume (Théorème 1,
-p. XIV-2 of {cite}`DiPernaLions1989Seminar`).
+Arnold and Avez show that the flow of a smooth Hamiltonian field on $\mathbb{R}^{2n}$ preserves the volume, because the divergence of the
+field is zero, and call this statement Liouville's theorem (1.8 to 1.10, pp. 3–4 of {cite}`ArnoldAvez1968`). Lee proves for an oriented
+Riemannian manifold that the flow of a smooth vector field preserves the volume of every compact regular domain on which it is defined if
+and only if the divergence of the field is zero (Proposition 16.33, pp. 424–425 of {cite}`Lee2013`).
+
+For fields that are not Lipschitz, transport equations are used to define a flow. In a talk of 1989 DiPerna and Lions report on such a
+result for a bounded regular domain and a field that is tangent to the boundary, has integrable first weak derivatives, and has a bounded
+divergence. There is exactly one flow, defined for almost every starting point, for which the image of the volume under every time map is at
+most a multiple of the volume. The proofs rest on the study of the transport equations (pp. XIV-1 and XIV-2, Théorème 1 of
+{cite}`DiPernaLions1989Seminar`).
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The formula for the determinant of a propagator is in
 `TauCeti/Analysis/ODE/Propagator/Liouville.lean`. For the evolution family, volumes, and densities it is in
 `TauCeti/Dynamics/Flow/Volume.lean`, and the weak transport equation is in `Transport.lean` in the same directory. There the measures are
-Haar measures on finite-dimensional spaces, and the weak equation is stated for maps that preserve a measure.
+Haar measures on finite-dimensional spaces, and the weak equation is stated for maps that preserve a measure. The formula for the volume of
+the image of a set, and the theorem that only fields with the divergence zero preserve the volume, are not in these files.

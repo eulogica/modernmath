@@ -3,16 +3,16 @@
 The flows of two vector fields commute if and only if the Lie bracket of the fields is zero, for Lipschitz fields on a Banach space, one of
 them continuously differentiable and the other differentiable, and for complete smooth fields on a manifold. For example, the rotations of
 the plane about the origin and the dilations $x\mapsto e^tx$ commute, and the bracket of their generators $(-y,x)$ and $(x,y)$ is zero. A
-translation does not commute with a rotation by an angle that is not a multiple of $2\pi$, and the bracket of the generators $(-y,x)$ and
-$(1,0)$ is the constant field $(0,-1)$.
+translation by a vector other than $0$ does not commute with a rotation by an angle that is not a multiple of $2\pi$, and the bracket of the
+generators $(-y,x)$ and $(1,0)$ is the constant field $(0,-1)$.
 
 This page contains the Lie bracket of differentiable fields on a Banach space (Definition~\ref{def:lie-bracket-of-differentiable-fields});
 the pullback of a field along a flow, whose derivative is the pullback of the bracket (Proposition~\ref{prop:pullback-along-a-flow}); the
-fields that are preserved by a flow (Proposition~\ref{prop:fields-preserved-by-a-flow}); the commutation of two flows for given times and a
-given starting point (Theorem~\ref{thm:local-commutation-of-flows}), near a point (Corollary~\ref{cor:commutation-near-a-point}), and
-everywhere (Theorem~\ref{thm:commuting-flows}); and the flow of the sum of two fields whose flows commute
-(Corollary~\ref{cor:sum-of-commuting-fields}). It treats complete vector fields on manifolds in
-Theorem~\ref{thm:commuting-flows-on-manifolds}, and examples in Example~\ref{ex:commuting-flows}.
+fields that are preserved by the flow of another field (Proposition~\ref{prop:fields-preserved-by-a-flow}); the commutation of two flows for
+given times and a given starting point (Theorem~\ref{thm:local-commutation-of-flows}), near a point
+(Corollary~\ref{cor:commutation-near-a-point}), and everywhere (Theorem~\ref{thm:commuting-flows}); and the flow of the sum of two fields
+whose flows commute (Corollary~\ref{cor:sum-of-commuting-fields}). Theorem~\ref{thm:commuting-flows-on-manifolds} is the corresponding
+theorem for complete vector fields on manifolds. Example~\ref{ex:commuting-flows} contains linear fields, rotations, and translations.
 
 \paragraph{Conventions.} Throughout, $E$ is a real Banach space. A vector field on $E$ is a map $E\to E$, and the flow of a Lipschitz field
 is that of Theorem~\ref{thm:flow-of-a-lipschitz-field}. Derivatives and the class $C^1$ are those of
@@ -31,8 +31,9 @@ Let $W\subseteq E$ be open, and let $v,w\colon W\to E$ be differentiable at $x\i
 \end{definition}
 
 The bracket is bilinear in $v$ and $w$ over $\mathbb{R}$, and $[w,v](x)=-[v,w](x)$. For smooth fields on an open subset of a
-finite-dimensional space it is the bracket of Definition~\ref{def:lie-bracket-vector-fields}, by
-Proposition~\ref{prop:lie-bracket-vector-fields}(2).
+finite-dimensional space it is the bracket that is defined on Page~\ref{sec:vector-fields-integral-curves} by derivations of the smooth
+functions (Definition~\ref{def:lie-bracket-vector-fields}), by Proposition~\ref{prop:lie-bracket-vector-fields}(2). The opposite sign is
+also in use.
 
 \begin{proposition}[Pullback along a flow]\label{prop:pullback-along-a-flow}
 \uses{def:lie-bracket-of-differentiable-fields, thm:flow-of-a-lipschitz-field, thm:derivative-of-a-flow}
@@ -60,6 +61,7 @@ U(t)^{-1}\bigl(Dw(z(t))\,v(z(t))-Dv(z(t))\,w(z(t))\bigr)=U(t)^{-1}\,[v,w](z(t)) 
 \end{proof}
 
 For $t=0$ the derivative is $[v,w](x)$. So the bracket is the velocity with which $w$ changes, if it is carried back along the flow of $v$.
+It is also called the Lie derivative of $w$ along $v$. If it is zero, then $w$ does not change.
 
 \begin{proposition}[Fields preserved by a flow]\label{prop:fields-preserved-by-a-flow}
 \uses{def:lie-bracket-of-differentiable-fields, thm:flow-of-a-lipschitz-field, prop:pullback-along-a-flow}
@@ -83,6 +85,9 @@ Proposition~\ref{prop:pullback-along-a-flow} is $0$ for $t=0$, and it is $[v,w](
 \end{proof}
 
 \subsection{Commuting flows on Banach spaces}\label{sec:lb-commuting-flows}
+
+If the flow of $v$ preserves the field $w$, it takes integral curves of $w$ to integral curves of $w$, and so it commutes with the flow of
+$w$. For given times and a given starting point the bracket has to be zero only on the set of the points through which one passes.
 
 \begin{theorem}[Commutation for given times]\label{thm:local-commutation-of-flows}
 \uses{def:lie-bracket-of-differentiable-fields, thm:flow-of-a-lipschitz-field}
@@ -154,8 +159,9 @@ value $x$ at $0$, so it is the trajectory of $x$ under the flow of $av+bw$ by Th
 
 \subsection{Complete fields on manifolds}\label{sec:lb-manifolds}
 
-For the flow of a complete vector field on a smooth manifold see Theorem~\ref{thm:complete-fields-and-smooth-flows}. Such fields need not be
-Lipschitz in any chart.
+For the flow of a complete vector field on a smooth manifold see Theorem~\ref{thm:complete-fields-and-smooth-flows}. Such a field has a flow
+without a Lipschitz condition. The proof is the same as on a Banach space, after the derivative of the pullback has been computed in a
+chart.
 
 \begin{theorem}[Commuting flows on manifolds]\label{thm:commuting-flows-on-manifolds}
 \uses{def:lie-bracket-vector-fields, def:integral-curve-manifold, thm:complete-fields-and-smooth-flows}
@@ -199,11 +205,13 @@ $X_p$ and $Y_p$. By Proposition~\ref{prop:smooth-global-flows} the field $X+Y$ i
 \end{proof}
 
 \begin{example}[Linear fields, rotations, and translations]\label{ex:commuting-flows}
-\uses{thm:commuting-flows, cor:sum-of-commuting-fields, def:lie-bracket-of-differentiable-fields, def:banach-exponential}
+\uses{thm:commuting-flows, cor:sum-of-commuting-fields, def:lie-bracket-of-differentiable-fields, def:banach-exponential,
+  ex:flows-of-lipschitz-fields}
 \begin{enumerate}
-\item Let $A,B\in B(E)$, and let $v(x)=Ax$ and $w(x)=Bx$. Then $[v,w](x)=(BA-AB)x$, and the flows are $\exp(tA)$ and $\exp(tB)$. So
-  $\exp(sA)\exp(tB)=\exp(tB)\exp(sA)$ for all $s,t\in\mathbb{R}$ if and only if $AB=BA$, and then $\exp(A+B)=\exp(A)\exp(B)$ by
-  Corollary~\ref{cor:sum-of-commuting-fields}.
+\item Let $A,B\in B(E)$, and let $v(x)=Ax$ and $w(x)=Bx$. Then $[v,w](x)=(BA-AB)x$, and the time maps of the flows are $\exp(tA)$ and
+  $\exp(tB)$ (Example~\ref{ex:flows-of-lipschitz-fields}(1)). So $\exp(sA)\exp(tB)=\exp(tB)\exp(sA)$ for all $s,t\in\mathbb{R}$ if and only
+  if $AB=BA$, and then $\exp(A+B)=\exp(A)\exp(B)$ by Corollary~\ref{cor:sum-of-commuting-fields}; compare
+  Theorem~\ref{thm:exponential-sum}(1).
 \item On $\mathbb{R}^2$ let $v(x,y)=(-y,x)$, with the rotations $\varphi_t$ by the angles $t$, and let $w(x,y)=(x,y)$, with the flow
   $\psi_t(z)=e^tz$. The corresponding matrices commute. The flow of $v+w$ is $t\mapsto e^t\varphi_t$, whose orbits are the origin and
   logarithmic spirals.
@@ -214,13 +222,19 @@ $X_p$ and $Y_p$. By Proposition~\ref{prop:smooth-global-flows} the field $X+Y$ i
 
 \history
 
+For transformations of $n$ variables that are given by analytic functions, the relation between commuting flows and the bracket is in the
+book of Lie and Engel of 1888. The transformations of two groups with one parameter commute in pairs if and only if the bracket of their
+infinitesimal transformations vanishes identically, and two infinitesimal transformations with this property are called commuting
+\cite[\S72, Satz~4, p.~259]{LieEngel1888}. The origin of the bracket itself is told on Page~\ref{sec:vector-fields-integral-curves}.
+
 In the book of Lang the bracket of two vector fields on a manifold that is modelled on a Banach space is given by the formula of
 Definition~\ref{def:lie-bracket-of-differentiable-fields} in charts \cite[Chapter~V, Proposition~1.3, pp.~117--118]{Lang1999}. The
-derivative of the pullback of a field along the flow of another field is the bracket \cite[Chapter~V, \S2, pp.~122--123]{Lang1999}, and if
-the bracket is zero, then the local flows commute \cite[Chapter~V, Theorem~1.5, p.~120]{Lang1999}. Lee proves for smooth fields on a
-manifold, which need not be complete, that the bracket is zero if and only if each field is invariant under the flow of the other, and if
-and only if the flows commute, with a precise description of the domains \cite[Theorems~9.42 and~9.44, pp.~231--233]{Lee2013}. For complete
-fields this gives Theorem~\ref{thm:commuting-flows-on-manifolds}(1).
+derivative at the time $0$ of the pullback of a field along the flow of another field is the bracket
+\cite[Chapter~V, \S2, pp.~122--123]{Lang1999}, and if the bracket is zero, then the local flows commute
+\cite[Chapter~V, Theorem~1.5, p.~120]{Lang1999}. Lee proves for smooth fields on a manifold, which need not be complete, that the bracket is
+zero if and only if each field is invariant under the flow of the other, and if and only if the flows commute, with a precise description of
+the domains \cite[Theorems~9.42 and~9.44, pp.~231--233]{Lee2013}. For complete fields this gives
+Theorem~\ref{thm:commuting-flows-on-manifolds}(1).
 
 % formalisation-note
 
