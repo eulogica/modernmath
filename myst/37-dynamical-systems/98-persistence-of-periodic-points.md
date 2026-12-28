@@ -16,7 +16,8 @@ differentiable map in a compact set, and their number counted with signs, do not
 nondegenerate and lie in the interior of the set ({prf:ref}`thm-fixed-points-in-a-compact-set`); the same for periodic points
 ({prf:ref}`thm-persistence-of-periodic-points`) and for a single periodic orbit ({prf:ref}`cor-persistence-of-a-periodic-orbit`); and the
 theorem that in finite dimensions an arbitrarily small change of a continuously differentiable map near one point of a periodic orbit
-removes all eigenvalues of absolute value $1$ ({prf:ref}`thm-removing-eigenvalues-of-absolute-value-one`).
+removes all eigenvalues of absolute value $1$ ({prf:ref}`thm-removing-eigenvalues-of-absolute-value-one`) and makes the orbit nondegenerate
+for all multiples of its period ({prf:ref}`cor-making-a-periodic-orbit-nondegenerate`).
 
 It also contains the definitions of nondegenerate fixed points and their signs ({prf:ref}`def-nondegenerate-fixed-point`) and of maps that
 are close together with their derivatives ({prf:ref}`def-maps-close-with-derivatives`); the isolation of nondegenerate fixed points
@@ -148,8 +149,7 @@ Let $E$ be a real vector space of finite dimension and $D$ an endomorphism of $E
 $(1,\infty)$ and $b$ the number of those in $(-\infty,-1)$, both counted with their multiplicities as zeros of the characteristic
 polynomial.
 
-1. If $1$ is not an eigenvalue of $D$, then $\operatorname{sgn}\det(1-D)=(-1)^a$. If $-1$ is not an eigenvalue of $D$, then
-   $\operatorname{sgn}\det(1+D)=(-1)^b$.
+1. If $1$ is not an eigenvalue of $D$, then $\operatorname{sgn}\det(1-D)=(-1)^a$.
 1. Let $k\geq1$ be such that $\det(1-D^k)\neq0$. Then $\operatorname{sgn}\det(1-D^k)=(-1)^a$ if $k$ is odd, and
    $\operatorname{sgn}\det(1-D^k)=(-1)^{a+b}$ if $k$ is even.
 
@@ -169,9 +169,12 @@ The polynomial $1-X^k$ is the product of the polynomials $1-\zeta X$ with $\zeta
 {prf:ref}`thm-determinant-product`. Since $\chi$ has real coefficients, the zeros that are not real come in pairs $\lambda,\overline\lambda$
 of the same multiplicity, and such a pair contributes the factor $|1-\lambda^k|^2$, which is positive if $\det(1-D^k)\neq0$. A real zero
 $\lambda$ contributes a negative factor if and only if $\lambda^k>1$, that is, if $\lambda>1$, or if $\lambda<-1$ and $k$ is even. This
-proves (2), and with $k=1$ the first claim of (1). The second claim of (1) is the first one for $-D$. The last assertion follows from
-{prf:ref}`prop-nondegenerate-periodic-orbits`(1).
+proves (2), and with $k=1$ also (1). The last assertion follows from {prf:ref}`prop-nondegenerate-periodic-orbits`(1).
 :::
+
+The real eigenvalues of $-D$ in $(1,\infty)$ are the numbers $-\lambda$, where $\lambda$ is an eigenvalue of $D$ in $(-\infty,-1)$, with the
+same multiplicities. So part (1) of the proposition for $-D$ says that $\operatorname{sgn}\det(1+D)=(-1)^b$ if $-1$ is not an eigenvalue of
+$D$.
 
 (sec-prs-fixed-points)=
 ## Persistence of a fixed point
@@ -358,26 +361,24 @@ the maps have to be compared along the orbits of the points of $K$.
 :::{prf:lemma} Iterates of close maps
 :label: lem-iterates-of-close-maps
 
-Let $E$ be a real Banach space, $K\subseteq E$ a compact set, $f\colon E\to E$ a map, and $N\geq1$. Suppose that $f$ is of class $C^1$ near
-the point $f^j(x)$ for all $x\in K$ and $0\leq j<N$. Let $U$ be a neighbourhood of the set $\bigcup_{0\leq j<N}f^j(K)$ such that $f$ is
-differentiable at every point of $U$.
-
-1. Let $(\delta_i)$ be a sequence of positive numbers that converges to $0$, and for every $i\geq1$ let $g_i\colon E\to E$ be a map that is
-   $\delta_i$-close to $f$ on $U$. Let $(x_i)$ be a sequence in $K$ that converges to $x$, and let $1\leq k\leq N$. Then $g_i^k$ is
-   differentiable at $x_i$ for all sufficiently large $i$, and
-
-   $$
-   g_i^k(x_i)\longrightarrow f^k(x)\qquad\text{and}\qquad D(g_i^k)(x_i)\longrightarrow D(f^k)(x).
-   $$
-
-1. For every $\varepsilon>0$ there is $\delta>0$ such that for every map $g\colon E\to E$ that is $\delta$-close to $f$ on $U$ and for
-   $1\leq k\leq N$ the iterate $g^k$ is $\varepsilon$-close to $f^k$ on $K$.
+Let $E$ be a real Banach space, $K\subseteq E$ a compact set, $f\colon E\to E$ a map, and $k\geq1$. Suppose that $f$ is of class $C^1$ near
+the point $f^j(x)$ for all $x\in K$ and $0\leq j<k$, and let $U$ be a neighbourhood of the set $\bigcup_{0\leq j<k}f^j(K)$ such that $f$ is
+differentiable at every point of $U$. Then for every $\varepsilon>0$ there is $\delta>0$ such that for every map $g\colon E\to E$ that is
+$\delta$-close to $f$ on $U$ the iterate $g^k$ is $\varepsilon$-close to $f^k$ on $K$.
 :::
 
 :::{prf:proof}
-(1) We have $x\in K$, because $K$ is closed. We use induction on $k$, beginning with the trivial case $k=0$. Let the claim hold for some
-$k<N$, let $y_i=g_i^k(x_i)$ and $y=f^k(x)$. Then $y_i\to y$, and $U$ is a neighbourhood of $y$. So $y_i\in U$ for large $i$. Since $f$ is of
-class $C^1$ near $y$, we have
+*Sequences.* Let $(\delta_i)$ be a sequence of positive numbers that converges to $0$, for every $i\geq1$ let $g_i\colon E\to E$ be a map
+that is $\delta_i$-close to $f$ on $U$, and let $(x_i)$ be a sequence in $K$ that converges to a point $x$. We have $x\in K$, because $K$ is
+closed ({prf:ref}`thm-compact-sets-hausdorff`). We claim that for $0\leq j\leq k$ the map $g_i^j$ is differentiable at $x_i$ for all
+sufficiently large $i$, and that
+
+$$
+g_i^j(x_i)\longrightarrow f^j(x)\qquad\text{and}\qquad D(g_i^j)(x_i)\longrightarrow D(f^j)(x).
+$$
+
+We use induction on $j$, beginning with the trivial case $j=0$. Let the claim hold for some $j<k$, let $y_i=g_i^j(x_i)$ and $y=f^j(x)$. Then
+$y_i\to y$, and $U$ is a neighbourhood of $y$. So $y_i\in U$ for large $i$. Since $f$ is of class $C^1$ near $y$, we have
 
 $$
 \begin{aligned}
@@ -386,44 +387,56 @@ $$
 \end{aligned}
 $$
 
-The first line is the claim on $g_i^{k+1}(x_i)=g_i(y_i)$. By the chain rule ({prf:ref}`thm-chain-rule-normed`) $g_i^{k+1}$ is differentiable
-at $x_i$ for large $i$, with the derivative $Dg_i(y_i)\circ D(g_i^k)(x_i)$. The composition of operators is continuous
-({prf:ref}`prop-composition-bilinear`(1)). So this derivative converges to $Df(y)\circ D(f^k)(x)=D(f^{k+1})(x)$.
+The first line is the claim on $g_i^{j+1}(x_i)=g_i(y_i)$. By the chain rule ({prf:ref}`thm-chain-rule-normed`) $g_i^{j+1}$ is differentiable
+at $x_i$ for large $i$, with the derivative $Dg_i(y_i)\circ D(g_i^j)(x_i)$. The composition of operators is continuous
+({prf:ref}`prop-composition-bilinear`(1)). So this derivative converges to $Df(y)\circ D(f^j)(x)=D(f^{j+1})(x)$.
 
-(2) By the chain rule the maps $f^k$ with $1\leq k\leq N$ are differentiable at every point of $K$. If the claim is false for some
-$\varepsilon>0$, then there are $k$ with $1\leq k\leq N$, maps $g_i$ that are $\frac1i$-close to $f$ on $U$, and points $x_i\in K$, for
-infinitely many $i$, such that $g_i^k$ is not differentiable at $x_i$, or $\|g_i^k(x_i)-f^k(x_i)\|>\varepsilon$, or
-$\|D(g_i^k)(x_i)-D(f^k)(x_i)\|>\varepsilon$. By {prf:ref}`thm-compact-metric-spaces` we may assume that $(x_i)$ converges to a point
-$x\in K$. By (1), applied to the maps $g_i$ and also to $f$ in the place of every $g_i$, both $g_i^k(x_i)$ and $f^k(x_i)$ converge to
-$f^k(x)$, and both derivatives converge to $D(f^k)(x)$. This is a contradiction.
+*Conclusion.* By the chain rule $f^k$ is differentiable at every point of $K$. If the lemma is false for some $\varepsilon>0$, then for
+every $i\geq1$ there are a map $g_i$ that is $\frac1i$-close to $f$ on $U$ and a point $x_i\in K$ such that $g_i^k$ is not differentiable at
+$x_i$, or $\|g_i^k(x_i)-f^k(x_i)\|>\varepsilon$, or $\|D(g_i^k)(x_i)-D(f^k)(x_i)\|>\varepsilon$. By {prf:ref}`thm-compact-metric-spaces` we
+may pass to a subsequence and assume that $(x_i)$ converges to a point $x\in K$. By the claim for $j=k$, applied to the maps $g_i$ and also
+to $f$ in the place of every $g_i$, both $g_i^k(x_i)$ and $f^k(x_i)$ converge to $f^k(x)$, and both derivatives converge to $D(f^k)(x)$.
+This is a contradiction.
 :::
 
-The next theorem says that small perturbations preserve the nondegeneracy of the periodic points in a compact set. In it a point of period
-$d$ is regarded as a point of the period $dm$, where $m\geq1$ is given.
+The next theorem says that small perturbations preserve the nondegeneracy of the periodic points in a compact set. Its second part concerns
+the points of short periods as points of all longer periods that they have, up to a bound.
 
 :::{prf:theorem} Nondegeneracy of periodic points is preserved
 :label: thm-nondegeneracy-of-periodic-points-is-preserved
 
-Let $E$ be a real Banach space, $K\subseteq E$ a compact set, $f\colon E\to E$ a map, and $d,m\geq1$. Suppose that $f$ is of class $C^1$
-near the point $f^j(x)$ for all $x\in K$ and $0\leq j<dm$, and let $U$ be a neighbourhood of the set $\bigcup_{0\leq j<dm}f^j(K)$ such that
-$f$ is differentiable at every point of $U$. Suppose that every point of $\mathrm{Per}_d(f)\cap K$ is nondegenerate as a point of period
-$dm$ of $f$. Then there is $\delta>0$ such that for every map $g\colon E\to E$ that is $\delta$-close to $f$ on $U$ every point of
-$\mathrm{Per}_d(g)\cap K$ is nondegenerate as a point of period $dm$ of $g$.
+Let $E$ be a real normed space of finite dimension, $K\subseteq E$ a compact set, and $f\colon E\to E$ a map.
+
+1. Let $k\geq1$. Suppose that $f$ is of class $C^1$ near the point $f^j(x)$ for all $x\in K$ and $0\leq j<k$, and let $U$ be a neighbourhood
+   of the set $\bigcup_{0\leq j<k}f^j(K)$ such that $f$ is differentiable at every point of $U$. If every point of $\mathrm{Per}_k(f)\cap K$
+   is nondegenerate as a point of period $k$ of $f$, then there is $\delta>0$ such that for every map $g\colon E\to E$ that is
+   $\delta$-close to $f$ on $U$ every point of $\mathrm{Per}_k(g)\cap K$ is nondegenerate as a point of period $k$ of $g$.
+1. Let $f$ be of class $C^1$, and let $1\leq n\leq N$. Suppose that for all $j$ and $k$ with $1\leq j\leq n$ and $1\leq k\leq N$ every point
+   of $\mathrm{Per}_j(f)\cap\mathrm{Per}_k(f)\cap K$ is nondegenerate as a point of period $k$ of $f$. Then there is $\delta>0$ such that
+   every map $g\colon E\to E$ that is $\delta$-close to $f$ on $E$ has the same property.
 :::
 
 :::{prf:proof}
-Suppose that there is no such $\delta$. Then for every $i\geq1$ there are a map $g_i$ that is $\frac1i$-close to $f$ on $U$ and a point
-$x_i\in\mathrm{Per}_d(g_i)\cap K$ that is degenerate as a point of period $dm$ of $g_i$. By {prf:ref}`thm-compact-metric-spaces` we may pass
-to a subsequence and assume that $(x_i)$ converges to a point $x\in K$. By {prf:ref}`lem-iterates-of-close-maps`(1) we have
-$f^d(x)=\lim_ig_i^d(x_i)=\lim_ix_i=x$, the map $g_i^{dm}$ is differentiable at $x_i$ for large $i$, and $1-D(g_i^{dm})(x_i)$ converges to
-$1-D(f^{dm})(x)$. This limit is invertible by the hypothesis, but the operators $1-D(g_i^{dm})(x_i)$ are not. This contradicts
+(1) By the chain rule ({prf:ref}`thm-chain-rule-normed`) the map $f^k$ is of class $C^1$ near every point of $K$. So
+{prf:ref}`prop-nondegenerate-fixed-points-in-a-compact-set` applies to $f^k$ and gives a number $\varepsilon>0$ such that every map that is
+$\varepsilon$-close to $f^k$ on $K$ has only nondegenerate fixed points in $K$. By {prf:ref}`lem-iterates-of-close-maps` there is $\delta>0$
+such that $g^k$ is $\varepsilon$-close to $f^k$ on $K$ if $g$ is $\delta$-close to $f$ on $U$.
+
+(2) There are only finitely many pairs $(j,k)$. So it suffices to find $\delta$ for one of them. Suppose that there is none. Then for every
+$i\geq1$ there are a map $g_i$ that is $\frac1i$-close to $f$ on $E$ and a point $x_i\in\mathrm{Per}_j(g_i)\cap\mathrm{Per}_k(g_i)\cap K$
+that is degenerate as a point of period $k$ of $g_i$. By {prf:ref}`thm-compact-metric-spaces` we may pass to a subsequence and assume that
+$(x_i)$ converges to a point $x\in K$. By {prf:ref}`lem-iterates-of-close-maps`, applied with $U=E$, the numbers $\|g_i^j(x_i)-f^j(x_i)\|$,
+$\|g_i^k(x_i)-f^k(x_i)\|$, and $\|D(g_i^k)(x_i)-D(f^k)(x_i)\|$ converge to $0$. Since $f^j$ and $f^k$ are of class $C^1$, we obtain
+$f^j(x)=\lim_if^j(x_i)=\lim_ig_i^j(x_i)=\lim_ix_i=x$, in the same way $f^k(x)=x$, and that $1-D(g_i^k)(x_i)$ converges to $1-D(f^k)(x)$.
+This limit is invertible by the hypothesis, but the operators $1-D(g_i^k)(x_i)$ are not. This contradicts
 {prf:ref}`prop-invertible-operators-open`.
 :::
 
-The theorem can be applied to finitely many pairs $(d,m)$ at the same time, with the least of the numbers $\delta$. So if all points of the
-periods $1,\dots,N$ of $f$ in $K$ are nondegenerate, then this is so for all maps that are sufficiently close to $f$ on a neighbourhood of
-the first $N$ points of the orbits. The same holds for the condition that the points of the periods $1,\dots,n$ in $K$ are nondegenerate for
-all multiples of their period up to $N$.
+The proof does not use that $E$ has finite dimension. So the theorem is true in every real Banach space. Part (1) can be applied to finitely
+many periods $k$ at the same time, with the least of the numbers $\delta$. So if all points of the periods $1,\dots,N$ of $f$ in $K$ are
+nondegenerate, then this is so for all maps that are sufficiently close to $f$ on a neighbourhood of the first $N$ points of the orbits. In
+part (2) a point that has the periods $j$ and $k$ also has their greatest common divisor as a period. So part (2) is about the points of the
+periods $d\leq n$ as points of the multiples of $d$ up to $N$.
 
 :::{prf:theorem} Persistence of the periodic points in a compact set
 :label: thm-persistence-of-periodic-points
@@ -451,7 +464,7 @@ $$
 :::{prf:proof}
 By the chain rule the map $f^k$ is of class $C^1$ near every point of $K$. So {prf:ref}`thm-fixed-points-in-a-compact-set` applies to $f^k$
 and gives a number $\varepsilon'>0$ such that all assertions hold if $g^k$ is $\varepsilon'$-close to $f^k$ on $K$. By
-{prf:ref}`lem-iterates-of-close-maps`(2) there is $\delta>0$ such that this is the case if $g$ is $\delta$-close to $f$ on $U$.
+{prf:ref}`lem-iterates-of-close-maps` there is $\delta>0$ such that this is the case if $g$ is $\delta$-close to $f$ on $U$.
 :::
 
 This theorem, too, can be applied to finitely many periods $k$ at the same time. For a single periodic orbit one obtains the following
@@ -473,10 +486,10 @@ For $0<j<k$ we have $f^j(x)\neq x$. The maps $f^j$ with $j\leq k$ are continuous
 sufficiently small $r>0$ the following holds: $f$ is of class $C^1$ near $f^j(z)$ for $z\in B[x,r]$ and $0\leq j<k$; $\|f^j(z)-z\|\geq\eta$
 for $z\in B[x,r]$ and $0<j<k$; and $x$ is the only point of $\mathrm{Per}_k(f)$ in $B[x,r]$
 ({prf:ref}`prop-nondegenerate-fixed-points-are-isolated`(1)). Let $K=B[x,r]$. By {prf:ref}`thm-persistence-of-periodic-points` and by
-{prf:ref}`lem-iterates-of-close-maps`(2) there is $\delta>0$ such that for every map $g$ that is $\delta$-close to $f$ on $U$ there is
-exactly one point $y$ in $\mathrm{Per}_k(g)\cap K$, it has the required sign, it is nondegenerate as a point of period $k$, and
-$\|g^j(z)-f^j(z)\|<\eta$ for $z\in K$ and $0<j<k$. The last property shows that $g^j(y)\neq y$ for $0<j<k$. So $k$ is the minimal period of
-$y$.
+{prf:ref}`lem-iterates-of-close-maps` for the exponents $1,\dots,k-1$ there is $\delta>0$ such that for every map $g$ that is $\delta$-close
+to $f$ on $U$ there is exactly one point $y$ in $\mathrm{Per}_k(g)\cap K$, it has the required sign, it is nondegenerate as a point of
+period $k$, and $\|g^j(z)-f^j(z)\|<\eta$ for $z\in K$ and $0<j<k$. The last property shows that $g^j(y)\neq y$ for $0<j<k$. So $k$ is the
+minimal period of $y$.
 :::
 
 In the next statement the points of period $k$ in $K$ need not lie in the interior of $K$. Instead it is assumed that they remain points of
@@ -611,6 +624,35 @@ becomes hyperbolic under suitable perturbations that are arbitrarily small toget
 {prf:ref}`cor-persistence-of-a-periodic-orbit` the new orbit then persists under all further perturbations that are sufficiently small in
 this sense.
 
+If the orbit has only to be nondegenerate for all multiples of its period, the theorem gives the following statement on perturbations of the
+form $x\mapsto x+\chi(x)A(x-p)$ with a linear map $A$.
+
+:::{prf:corollary} Making a periodic orbit nondegenerate
+:label: cor-making-a-periodic-orbit-nondegenerate
+
+Let $E$ be a real normed space of finite dimension, and let $p$ be a periodic point of a map $\varphi\colon E\to E$ with the minimal period
+$k\geq1$. Suppose that $\varphi$ is continuous at the points of the orbit of $p$ and that $\varphi^k$ is differentiable at $p$, and let
+$L=D(\varphi^k)(p)$. Let $V$ be a neighbourhood of $p$. Then there is a function $\chi\colon E\to\mathbb{R}$ of class $C^\infty$ with
+compact support in $V$ that is equal to $1$ on a neighbourhood of $p$, such that for every $\delta>0$ there is $A\in B(E)$ with
+$\|A\|<\delta$ for which the map $\psi(x)=x+\chi(x)\,A(x-p)$ has the following properties. The point $p$ is a point of period $k$ of
+$\varphi\circ\psi$, the map $(\varphi\circ\psi)^k$ is differentiable at $p$ with the derivative $L(1+A)$, and
+
+$$
+\det\bigl(1-(L(1+A))^m\bigr)\neq0\qquad\text{for all }m\geq1.
+$$
+
+So $p$ is nondegenerate as a point of period $km$ of $\varphi\circ\psi$ for every $m\geq1$.
+:::
+
+:::{prf:proof}
+Let $\chi$ be the function in {prf:ref}`thm-removing-eigenvalues-of-absolute-value-one`, and let $A=t\cdot1$ with $0<t<\delta$. Then
+$\|A\|\leq t<\delta$, and $\psi$ is the map $\psi_t$ of the theorem. By its part (1) the point $p$ has the period $k$ for
+$\varphi\circ\psi$, and the derivative of $(\varphi\circ\psi)^k$ at $p$ is $(1+t)L=L(1+A)$. By its part (2) we can choose $t$ such that $p$
+is nondegenerate as a point of period $km$ of $\varphi\circ\psi$ for every $m\geq1$. By {prf:ref}`prop-nondegenerate-periodic-orbits`(1) the
+derivative of $(\varphi\circ\psi)^{km}$ at $p$ is $(L(1+A))^m$. So the determinants are not zero
+({prf:ref}`prop-determinant-endomorphism`(3)).
+:::
+
 :::{prf:example} Stable and unstable fixed points
 :label: ex-persistence-of-periodic-points
 
@@ -657,17 +699,17 @@ celestial mechanics, of 1892, repeats both results (no. 37, pp. 82–83 of {cite
 In 1958 Neimark studied the fixed points of maps of $n$ variables that depend on parameters. He observes that a fixed point can disappear
 only if the determinant of the derivative minus the identity vanishes (p. 95 of {cite}`Neimark1958`). He also finds that the index of a
 fixed point at which $1$ is not a characteristic root is $1$ or $-1$, according as the number of the real roots less than $1$ is even or odd
-((3.11), p. 101 of {cite}`Neimark1958`). This is the first claim of {prf:ref}`prop-signs-of-fixed-points-of-iterates`(1), because Neimark's
-index is the sign of {prf:ref}`def-nondegenerate-fixed-point`(3) multiplied by $(-1)^n$.
+((3.11), p. 101 of {cite}`Neimark1958`). This is {prf:ref}`prop-signs-of-fixed-points-of-iterates`(1), because Neimark's index is the sign
+of {prf:ref}`def-nondegenerate-fixed-point`(3) multiplied by $(-1)^n$.
 
 Smale studied in 1963 the diffeomorphisms of class $C^r$ of a compact manifold, with $r>0$. He calls a periodic point transversal if $1$ is
 not an eigenvalue of the derivative of the iterate, and elementary if no eigenvalue has absolute value $1$ (p. 105 of {cite}`Smale1963`). A
 transversal periodic point is what is called nondegenerate on this page. He proved that for every $p$ the diffeomorphisms whose periodic
 points of period at most $p$ are all elementary form an open and dense set (Theorem 5.2, p. 106 of {cite}`Smale1963`). The openness is
-proved by the argument with convergent sequences that is used here for {prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved`. In the
-last step of the proof of density each of the finitely many periodic points is made elementary by a change of the diffeomorphism near this
-point (pp. 107–108 of {cite}`Smale1963`). For the theorem that generically all periodic points are hyperbolic, Smale's survey of 1967 refers
-to this paper and to a paper of Kupka of 1963 (Theorem (6.7) of Part I, p. 779 of {cite}`Smale1967`). We have not seen Kupka's paper
+proved by the argument with convergent sequences that is used here for {prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved`(2). In
+the last step of the proof of density each of the finitely many periodic points is made elementary by a change of the diffeomorphism near
+this point (pp. 107–108 of {cite}`Smale1963`). For the theorem that generically all periodic points are hyperbolic, Smale's survey of 1967
+refers to this paper and to a paper of Kupka of 1963 (Theorem (6.7) of Part I, p. 779 of {cite}`Smale1967`). We have not seen Kupka's paper
 {cite:p}`Kupka1963`. The survey defines the Lefschetz number of a hyperbolic fixed point $p$ of a diffeomorphism $f$ as the sign of
 $\det(1-Df(p))$, and it expresses this sign by the dimension of the unstable manifold and by the effect of $f$ on its orientation ((4.11) of
 Part I, pp. 766–767 of {cite}`Smale1967`).
@@ -686,19 +728,20 @@ The formalisation links on this page point to Tau Ceti and to Mathlib. The files
 persistence of fixed points is in `TauCeti/Dynamics/FixedPoints/Persistence.lean`, and the persistence of periodic points is in
 `TauCeti/Dynamics/PeriodicPts/Persistence.lean`. There the derivative of a map at a point at which it is not differentiable is $0$, and the
 statements for one period and for all periods up to a bound are separate theorems. The theorems on nondegenerate periodic points are proved
-there in finite dimensions, while {prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved` is about Banach spaces. Nondegenerate fixed
-points are defined for maps of manifolds in `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, by the condition that the derivative fixes
-no nonzero tangent vector. In finite dimensions this is {prf:ref}`def-nondegenerate-fixed-point`. This file also has the isolation of
-nondegenerate fixed points and the derivatives and signs along periodic orbits, and `Parametric/FixedPoint.lean` in the same directory has
-the continuation in families. The iterates of a map that is perturbed near one point of an orbit are treated in `LocalPerturbation.lean`,
-and the perturbations of {prf:ref}`thm-removing-eigenvalues-of-absolute-value-one` in `NondegeneratePerturbation.lean`, both in
-`TauCeti/Dynamics/PeriodicPts`. The second file has a general linear map $B$ in the place of the multiplication by $t$. It proves that the
-prescribed powers of the derivative do not have the eigenvalue $1$, and it does not treat the eigenvalues of absolute value $1$ that are not
-roots of unity. The comparison of iterates and the closeness of $\varphi\circ\psi$ to $\varphi$ are in
-`TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, the finiteness of compact sets of nondegenerate fixed points in normed spaces of any
-dimension follows from a theorem in `Equiv.lean` in the same directory, and the signs of the determinants are in
-`TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`. The links to Mathlib lead to the derivative of an iterate at a fixed point in
-`Mathlib/Analysis/Calculus/FDeriv/Comp.lean`, to a theorem on isolated zeros in `Equiv.lean` in the same directory (both by Jeremy Avigad,
-Sébastien Gouëzel, and Yury Kudryashov), and to the invertibility of $1-ab$ and $1-ba$ in `Mathlib/Algebra/Algebra/Spectrum/Basic.lean` (by
-Jireh Loreaux). The inequality in {prf:ref}`prop-nondegenerate-fixed-points-are-isolated`(1),
-{prf:ref}`prop-nondegenerate-periodic-orbits`(3), and {prf:ref}`cor-persistence-of-a-periodic-orbit` are not in these files.
+there in finite dimensions. Nondegenerate fixed points are defined for maps of manifolds in
+`TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, by the condition that the derivative fixes no nonzero tangent vector. In finite
+dimensions this is {prf:ref}`def-nondegenerate-fixed-point`. This file also has the isolation of nondegenerate fixed points and the
+derivatives and signs along periodic orbits, and `Parametric/FixedPoint.lean` in the same directory has the continuation in families. The
+iterates of a map that is perturbed near one point of an orbit are treated in `LocalPerturbation.lean`, and the perturbations of
+{prf:ref}`thm-removing-eigenvalues-of-absolute-value-one` in `NondegeneratePerturbation.lean`, both in `TauCeti/Dynamics/PeriodicPts`. The
+second file has a general linear map $B$ in the place of the multiplication by $t$, as in
+{prf:ref}`cor-making-a-periodic-orbit-nondegenerate`. It proves that the prescribed powers of the derivative do not have the eigenvalue $1$,
+and it does not treat the eigenvalues of absolute value $1$ that are not roots of unity. The comparison of iterates and the closeness of
+$\varphi\circ\psi$ to $\varphi$ are in `TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, the finiteness of compact sets of nondegenerate
+fixed points in normed spaces of any dimension follows from a theorem in `Equiv.lean` in the same directory, and the signs of the
+determinants are in `TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`. The links to Mathlib lead to the derivative of an iterate at a
+fixed point in `Mathlib/Analysis/Calculus/FDeriv/Comp.lean`, to a theorem on isolated zeros in `Equiv.lean` in the same directory (both by
+Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov), and to the invertibility of $1-ab$ and $1-ba$ in
+`Mathlib/Algebra/Algebra/Spectrum/Basic.lean` (by Jireh Loreaux). The inequality in
+{prf:ref}`prop-nondegenerate-fixed-points-are-isolated`(1), {prf:ref}`prop-nondegenerate-periodic-orbits`(3), and
+{prf:ref}`cor-persistence-of-a-periodic-orbit` are not in these files.

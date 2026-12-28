@@ -17,10 +17,11 @@ continuous map with signs and does not change if the map is deformed and the fix
 It also contains the definition of a period doubling (Definition~\ref{def:period-doubling}); examples on the real line, among them the maps
 $x\mapsto ax(1-x)$ (Example~\ref{ex:period-doubling}); the definition of the fixed-point index in spaces of finite dimension
 (Definition~\ref{def:fixed-point-index}), its additivity, its homotopy invariance, and its value for nondegenerate fixed points
-(Theorem~\ref{thm:properties-of-the-fixed-point-index}), and examples (Example~\ref{ex:fixed-point-indices}); the equality of the indices of
-maps that are uniformly close to each other (Theorem~\ref{thm:index-of-nearby-maps}); the number, counted with signs, of the periodic points
-of a map that is perturbed near one point of an orbit (Theorem~\ref{thm:index-of-local-perturbations}); and the eigenvalues before and after
-a period doubling (Corollary~\ref{cor:eigenvalues-at-a-period-doubling}).
+(Theorem~\ref{thm:properties-of-the-fixed-point-index}), a formula for functions on an interval
+(Proposition~\ref{prop:index-on-an-interval}), and examples (Example~\ref{ex:fixed-point-indices}); the equality of the indices of maps that
+are uniformly close to each other (Theorem~\ref{thm:index-of-nearby-maps}); the number, counted with signs, of the periodic points of a map
+that is perturbed near one point of an orbit (Theorem~\ref{thm:index-of-local-perturbations}); and the eigenvalues before and after a period
+doubling (Corollary~\ref{cor:eigenvalues-at-a-period-doubling}).
 
 \paragraph{Conventions.} The letter $E$ denotes a real normed space of finite dimension $n\geq0$, and $1$ is the identity map of $E$. We
 write $\mathrm{Fix}(f)$ for the set of the fixed points of a map $f$ and $\mathrm{Per}_2(f)$ for the set of the points $x$ with $f(f(x))=x$.
@@ -319,23 +320,43 @@ the reduction to them, $0=i(f_{-1})=j(1)+j(R_1)=1+j(R_1)$.
 
 If $f\colon E\to E$ is a map and $K$ is a compact set as in Theorem~\ref{thm:fixed-points-in-a-compact-set}, then the number of the fixed
 points of $f$ in $K$, counted with their signs, is the index of the restriction of $f$ to the interior of $K$. The index is defined also if
-there are degenerate fixed points.
+there are degenerate fixed points. On the real line it can be read off at the ends of an interval.
+
+\begin{proposition}[The index on an interval]\label{prop:index-on-an-interval}
+\uses{def:fixed-point-index}
+Let $U\subseteq\mathbb{R}$ be an open set and $f\colon U\to\mathbb{R}$ a continuous function. Let $a\leq b$ be numbers with
+$[a,b]\subseteq U$ such that every fixed point of $f$ lies in $(a,b)$. Then
+\[
+2\,i(f)=\operatorname{sgn}(b-f(b))-\operatorname{sgn}(a-f(a)).
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{thm:properties-of-the-fixed-point-index, def:nondegenerate-fixed-point, thm:heine-borel}
+The fixed points of $f$ form a closed subset of $[a,b]$, and so a compact set (Theorem~\ref{thm:heine-borel}). If $a=b$, then $f$ has no
+fixed point, and both sides are $0$ by Theorem~\ref{thm:properties-of-the-fixed-point-index}(1). Let $a<b$. The numbers $\alpha=a-f(a)$ and
+$\beta=b-f(b)$ are not $0$. Let $u$ be the affine function with $u(a)=\alpha$ and $u(b)=\beta$, and for $t\in[0,1]$ and $y\in[a,b]$ let
+\[
+h_t(y)=y-(1-t)(y-f(y))-t\,u(y).
+\]
+The number $y-h_t(y)$ is $\alpha$ for $y=a$ and $\beta$ for $y=b$. So the pairs $(t,y)\in[0,1]\times[a,b]$ with $h_t(y)=y$ form a closed set
+that is contained in $[0,1]\times(a,b)$, and this set is compact. By parts (1) and (2) of
+Theorem~\ref{thm:properties-of-the-fixed-point-index} the index of $f$ is that of the restriction of $f=h_0$ to $(a,b)$, and it is equal to
+that of $h_1$, where $y-h_1(y)=u(y)$. If $\alpha$ and $\beta$ have the same sign, then $u$ has no zero in $(a,b)$, and $i(f)=0$. If they
+have different signs, then $u$ has exactly one zero in $(a,b)$. This is the only fixed point of $h_1$, and the derivative of $y-h_1(y)$ is
+$\frac{\beta-\alpha}{b-a}$, which has the sign of $\beta$. So $i(f)=\operatorname{sgn}(\beta)$ by part (3) of the theorem, and
+$2\operatorname{sgn}(\beta)=\operatorname{sgn}(\beta)-\operatorname{sgn}(\alpha)$.
+\end{proof}
 
 \begin{example}[Indices of fixed points]\label{ex:fixed-point-indices}
-\uses{def:fixed-point-index, thm:properties-of-the-fixed-point-index, def:nondegenerate-fixed-point, thm:intermediate-value-order}
+\uses{def:fixed-point-index, thm:properties-of-the-fixed-point-index, prop:index-on-an-interval, def:nondegenerate-fixed-point}
 \begin{enumerate}
 \item A constant map $f\colon U\to E$ whose value lies in $U$ has the index $1$, because its only fixed point is nondegenerate with the sign
   $\operatorname{sgn}\det(1)=1$.
 \item Let $x$ be an isolated fixed point of a continuous function $f\colon U\to\mathbb{R}$ on an open set $U\subseteq\mathbb{R}$. Let
-  $V\subseteq U$ be an open interval that contains $x$ and no other fixed point. By the intermediate value theorem
-  (Theorem~\ref{thm:intermediate-value-order}) the number $y-f(y)$ has one sign $\varepsilon\in\{1,-1\}$ for all $y\in V$ with $y<x$, and
-  one sign $\varepsilon'$ for all $y\in V$ with $y>x$. The index of $x$ is $1$ if $\varepsilon=-1$ and $\varepsilon'=1$, it is $-1$ if
-  $\varepsilon=1$ and $\varepsilon'=-1$, and it is $0$ if $\varepsilon=\varepsilon'$. To see this, let $u(y)=\varepsilon'(y-x)$ if
-  $\varepsilon'=-\varepsilon$, and $u(y)=\varepsilon'$ if $\varepsilon'=\varepsilon$. For $t\in[0,1]$ and $y\in V$ let
-  $h_t(y)=y-(1-t)(y-f(y))-t\,u(y)$. For $y\neq x$ the numbers $y-f(y)$ and $u(y)$ have the same sign, so that $h_t(y)\neq y$. Hence the set
-  of the pairs $(t,y)$ with $h_t(y)=y$ is a closed subset of $[0,1]\times\{x\}$. So it is compact, and $i(f|_V)=i(h_0)=i(h_1)$. If
-  $\varepsilon'=-\varepsilon$, then $x$ is the only fixed point of $h_1$, and $1-h_1'(x)=\varepsilon'$. So $i(h_1)=\varepsilon'$ in this
-  case. If $\varepsilon'=\varepsilon$, then $h_1$ has no fixed point, and $i(h_1)=0$.
+  $V\subseteq U$ be an open interval that contains $x$ and no other fixed point, and let $a,b\in V$ with $a<x<b$. By
+  Proposition~\ref{prop:index-on-an-interval} for $f|_V$ the index of $x$ is $1$ if $f(a)>a$ and $f(b)<b$, it is $-1$ if $f(a)<a$ and
+  $f(b)>b$, and it is $0$ if $f(a)-a$ and $f(b)-b$ have the same sign.
 \item By (2) the fixed point $0$ of the function $x\mapsto x+x^2$ has the index $0$. For $s>0$ the function $x\mapsto x+x^2-s$ has the two
   fixed points $-\sqrt s$ and $\sqrt s$, whose signs are $1$ and $-1$, and for $s<0$ it has no fixed point. The fixed point $0$ of
   $x\mapsto x+x^3$ has the index $-1$, and that of $x\mapsto x-x^3$ has the index $1$.
@@ -494,8 +515,9 @@ Let all hypotheses of Theorem~\ref{thm:signs-at-a-period-doubling}(3) hold.
 
 \begin{proof}
 \uses{thm:signs-at-a-period-doubling, prop:signs-of-fixed-points-of-iterates, thm:intermediate-value-order, prop:determinant-endomorphism}
-(1) By Proposition~\ref{prop:signs-of-fixed-points-of-iterates}(1) the signs of $\det(1-P)$ and $\det(1+P)$ are $(-1)^a$ and $(-1)^b$, where
-$a$ and $b$ are the two numbers for $P$. So the claim follows from Theorem~\ref{thm:signs-at-a-period-doubling}(2) and~(3).
+(1) By Proposition~\ref{prop:signs-of-fixed-points-of-iterates}(1), applied to $P$ and to $-P$, the signs of $\det(1-P)$ and $\det(1+P)$ are
+$(-1)^a$ and $(-1)^b$, where $a$ and $b$ are the two numbers for $P$; for the real eigenvalues of $-P$ are those of $P$ with the opposite
+sign. So the claim follows from Theorem~\ref{thm:signs-at-a-period-doubling}(2) and~(3).
 
 (2) The function $t\mapsto\det(1+Q_t)$ is continuous, and its values at $0$ and $1$ have different signs. By
 Theorem~\ref{thm:intermediate-value-order} it has a zero $t$ with $0<t<1$. Then $1+Q_t$ is not injective
