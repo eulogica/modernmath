@@ -15,7 +15,7 @@ near this point with a derivative that is continuous at it ({prf:ref}`thm-persis
 differentiable map in a compact set, and their number counted with signs, do not change under perturbations that are small together with
 their first derivatives if these points are nondegenerate and lie in the interior of the set ({prf:ref}`thm-fixed-points-in-a-compact-set`);
 the same for periodic points ({prf:ref}`thm-persistence-of-periodic-points`); the persistence of a single nondegenerate periodic orbit of a
-map of a Banach space that is continuously differentiable near this orbit ({prf:ref}`cor-persistence-of-a-periodic-orbit`); and the theorem
+map of a Banach space that is continuously differentiable near this orbit ({prf:ref}`thm-persistence-of-a-periodic-orbit`); and the theorem
 that in finite dimensions a continuously differentiable map can be changed near one point of a periodic orbit of minimal period $k$, by an
 arbitrarily small amount together with its first derivatives, so that the derivative of the $k$-th iterate at this point has no eigenvalue
 of absolute value $1$ ({prf:ref}`thm-removing-eigenvalues-of-absolute-value-one`) and the orbit is nondegenerate for all multiples of its
@@ -459,11 +459,11 @@ and gives a number $\varepsilon'>0$ such that all assertions hold if $g^k$ is $\
 {prf:ref}`lem-iterates-of-close-maps` there is $\delta>0$ such that this is the case if $g$ is $\delta$-close to $f$ on $U$.
 :::
 
-This theorem, too, can be applied to finitely many periods $k$ at the same time. A single periodic orbit persists also in a space of
-infinite dimension. In the following statement $k$ is the minimal period.
+This theorem, too, can be applied to finitely many periods $k$ at the same time. A single nondegenerate periodic orbit persists also in a
+space of infinite dimension. In the following statement $k$ is the minimal period.
 
-:::{prf:corollary} Persistence of a periodic orbit
-:label: cor-persistence-of-a-periodic-orbit
+:::{prf:theorem} Persistence of a periodic orbit
+:label: thm-persistence-of-a-periodic-orbit
 
 Let $E$ be a real Banach space, $f\colon E\to E$ a map, and $x$ a periodic point of $f$ with the minimal period $k\geq1$. Suppose that $f$
 is of class $C^1$ near each of the points $x,f(x),\dots,f^{k-1}(x)$ and that $x$ is nondegenerate as a point of period $k$. Let $U$ be a
@@ -639,7 +639,7 @@ So the differences of the values and of the derivatives of $\varphi\circ\psi_t$ 
 The map $\varphi\circ\psi_t$ is of class $C^n$ if $\varphi$ is. An operator without eigenvalues of absolute value $1$ is also called
 hyperbolic, as in {prf:ref}`def-hyperbolic-toral-automorphism`. So the theorem says that a given periodic orbit of a map of class $C^1$
 becomes hyperbolic under suitable perturbations that are arbitrarily small together with their derivatives. By
-{prf:ref}`cor-persistence-of-a-periodic-orbit` the new orbit then persists under all further perturbations that are sufficiently small in
+{prf:ref}`thm-persistence-of-a-periodic-orbit` the new orbit then persists under all further perturbations that are sufficiently small in
 this sense.
 
 If the orbit has only to be nondegenerate for all multiples of its period, the theorem gives the following statement on perturbations of the
@@ -766,4 +766,4 @@ Mathlib lead to the derivative of an iterate at a fixed point in `Mathlib/Analys
 zeros in `Equiv.lean` in the same directory (both by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov), and to the invertibility of
 $1-ab$ and $1-ba$ in `Mathlib/Algebra/Algebra/Spectrum/Basic.lean` (by Jireh Loreaux). The inequality in
 {prf:ref}`prop-nondegenerate-fixed-points-are-isolated`(1), {prf:ref}`prop-nondegenerate-periodic-orbits`(3), and
-{prf:ref}`cor-persistence-of-a-periodic-orbit` are not in these files.
+{prf:ref}`thm-persistence-of-a-periodic-orbit` are not in these files.
