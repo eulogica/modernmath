@@ -29,12 +29,11 @@ This page contains the following statements.
 * {prf:ref}`ex-vector-fields`: complete and incomplete vector fields, vector fields on spheres, and linear vector fields.
 * {prf:ref}`ex-integral-curves-line-two-origins`: integral curves that are not unique on a space that is not Hausdorff.
 
-Smooth manifolds are those of {prf:ref}`def-smooth-manifold`. The countable base is not used on
-this page. The Hausdorff property is used in two ways. {prf:ref}`prop-vector-field-components`(4)
-and {prf:ref}`thm-vector-fields-derivations`, and with it the definition of the Lie bracket, need
-smooth functions on the whole manifold that are $1$ near a point and $0$ outside a given
-neighbourhood, and {prf:ref}`thm-maximal-integral-curves`(1) needs that two continuous maps agree
-on a closed set. How integral curves depend on the starting point is not treated here.
+Smooth manifolds are those of {prf:ref}`def-smooth-manifold`. The countable base is not used on this page. The Hausdorff property is used in
+two ways. {prf:ref}`prop-vector-field-components`(4) and {prf:ref}`thm-vector-fields-derivations`, and with it the definition of the Lie
+bracket, need smooth functions on the whole manifold that are $1$ near a point and $0$ outside a given neighbourhood, and
+{prf:ref}`thm-maximal-integral-curves`(1) needs that two continuous maps agree on a closed set. How integral curves depend on the starting
+point is not treated here. For complete vector fields see {prf:ref}`thm-complete-fields-and-smooth-flows`.
 
 (sec-vector-fields-derivations)=
 ## Vector fields and derivations
@@ -304,6 +303,9 @@ Let $M$ be a smooth manifold and $\theta\colon\mathbb{R}\times M\to M$ a smooth 
 Let $W\subseteq M$ be open, $f\in C^\infty(W)$, and $p\in W$. By {prf:ref}`prop-velocity-curves`(1) the number $Xf(p)=df_p(X_p)$ is the derivative of $t\mapsto f(\theta(t,p))$ at $0$. The function $(t,q)\mapsto f(\theta(t,q))$ is smooth on the open set $\theta^{-1}(W)$, which contains $\{0\}\times W$. In the coordinates of a chart of $M$ its partial derivative with respect to $t$ is a smooth
 function. So $Xf$ is smooth, and $X$ is a vector field by {prf:ref}`prop-vector-field-components`(2). Let $c(t)=\theta(t,p)$. Then $c(t+s)=\theta(s,c(t))$ for all $s\in\mathbb{R}$, and the derivative with respect to $s$ at $0$ gives $c'(t)=X_{c(t)}$.
 :::
+
+Conversely, the integral curves of every complete vector field form a smooth action of the real line
+({prf:ref}`thm-complete-fields-and-smooth-flows`).
 
 (sec-vector-fields-examples)=
 ## Examples

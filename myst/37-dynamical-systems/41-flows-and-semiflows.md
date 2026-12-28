@@ -172,6 +172,8 @@ $t$ have the same image under $\varphi_t$, whereas the time maps of a flow of $\
 {prf:ref}`prop-semigroup-orbits-continuous`(2).
 :::
 
+Every Lipschitz vector field on a Banach space generates a flow ({prf:ref}`thm-flow-of-a-lipschitz-field`).
+
 (sec-flow-invariance)=
 ## Invariant sets and orbits
 
