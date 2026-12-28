@@ -1,0 +1,236 @@
+\section{Liouville's formula and the transport of volume}\label{sec:liouvilles-formula-and-volume}
+
+The flow of a continuously differentiable Lipschitz vector field on a finite-dimensional space changes volumes at a rate that is given by
+the divergence of the field, and it preserves the volume of every set if and only if the divergence is zero. For example, the equations
+$x'=y$, $y'=-\sin x-cy$ of a pendulum with the friction $c\geq0$ belong to a field with the divergence $-c$. So after the time $t$ the area
+of a set in the plane of the pairs $(x,y)$ is multiplied by $e^{-ct}$, and it is preserved if $c=0$.
+
+This page contains the divergence (Definition~\ref{def:divergence-of-a-vector-field}), a formula for the derivative of a determinant
+(Lemma~\ref{lem:derivative-of-the-determinant}), and Liouville's formula for the determinant of the derivative of the evolution family of a
+time-dependent field (Theorem~\ref{thm:liouville-formula}). It gives the volume of the image of a set and the characterisation of the fields
+that preserve the volume (Theorem~\ref{thm:volume-under-evolution-maps}), the transport of measures with a density
+(Theorem~\ref{thm:transport-of-densities}), and the weak form of the transport equation, which needs no derivative of the field
+(Theorem~\ref{thm:weak-transport-equation}). Example~\ref{ex:volume-of-flows} contains linear fields and Hamiltonian fields.
+
+\paragraph{Conventions.} Throughout, $E$ is a real normed space of finite dimension $n\geq0$, with a Haar measure $\mu$
+(Definition~\ref{def:haar-measure}). If $n=0$, then $E$ has one point, whose measure is positive and finite, and the determinant of the only
+endomorphism is $1$ and its trace is $0$. The set $J\subseteq\mathbb{R}$ is a nonempty interval, a field over $J$ is a time-dependent
+Lipschitz vector field $v\colon J\times E\to E$ as in Definition~\ref{def:time-dependent-lipschitz-field}, and $X(t,s)$ is its evolution
+family. We write $v_t(x)=v(t,x)$. The class $C^{0,1}$ is that of Definition~\ref{def:class-c0k}. So a field of this class is continuous, and
+it has a derivative $D_xv$ in the space variable that is continuous on $J\times E$. The determinant and the trace of an endomorphism of $E$
+are those of its matrix in any basis (Definitions~\ref{def:determinant-endomorphism} and~\ref{def:matrix-trace}).
+
+\subsection{The determinant of the derivative}\label{sec:lv-determinant}
+
+\begin{definition}[Divergence]\label{def:divergence-of-a-vector-field}
+\uses{def:differentiability-normed-spaces, def:matrix-trace, prop:trace-of-a-product}
+Let $W\subseteq E$ be an open set, and let $w\colon W\to E$ be differentiable at $x\in W$. The \emph{divergence} of $w$ at $x$ is the trace
+\[
+\operatorname{div}w(x)=\operatorname{tr}Dw(x) .
+\]
+\end{definition}
+
+If $w_1,\dots,w_n$ are the components of $w$ in a basis of $E$ and $x_1,\dots,x_n$ are the coordinates, then
+$\operatorname{div}w=\sum_{i=1}^n\frac{\partial w_i}{\partial x_i}$. The sum does not depend on the basis, because the trace does not
+(Proposition~\ref{prop:trace-of-a-product}).
+
+\begin{lemma}[Derivative of the determinant]\label{lem:derivative-of-the-determinant}
+\uses{def:determinant-endomorphism, def:matrix-trace, def:derivative}
+Let $I\subseteq\mathbb{R}$ be an interval, let $t\in I$, and let $U$ be a map from $I$ to the space of the endomorphisms of $E$ that is
+differentiable at $t$ with $U'(t)=AU(t)$ for an endomorphism $A$. Then $\det U$ is differentiable at $t$, and
+\[
+(\det U)'(t)=\operatorname{tr}(A)\,\det U(t) .
+\]
+\end{lemma}
+
+\begin{proof}
+\uses{thm:determinant-alternating-form, prop:determinant-endomorphism, thm:derivative-multilinear-map}
+For $n=0$ both sides are $0$. Let $n\geq1$, let $e_1,\dots,e_n$ be a basis of $E$, and let $\omega$ be the alternating form in $n$ variables
+with $\omega(e_1,\dots,e_n)=1$ (Theorem~\ref{thm:determinant-alternating-form}(3)). For $x_1,\dots,x_n\in E$ let
+\[
+\eta(x_1,\dots,x_n)=\sum_{i=1}^n\omega(x_1,\dots,x_{i-1},Ax_i,x_{i+1},\dots,x_n) .
+\]
+This form is multilinear. It is alternating. For if $x_j=x_k$ with $j<k$, then the terms with $i\neq j,k$ vanish, and the terms with $i=j$
+and $i=k$ differ by the exchange of two arguments of $\omega$, so that their sum is $0$. By
+Theorem~\ref{thm:determinant-alternating-form}(3) we have $\eta=\eta(e_1,\dots,e_n)\,\omega$. If $(a_{ij})$ is the matrix of $A$, then the
+$i$th term of $\eta(e_1,\dots,e_n)$ is $\omega(\dots,\sum_ja_{ji}e_j,\dots)=a_{ii}$. So $\eta=\operatorname{tr}(A)\,\omega$.
+
+By Proposition~\ref{prop:determinant-endomorphism}(2) we have $\det U(r)=\omega(U(r)e_1,\dots,U(r)e_n)$ for $r\in I$. By
+Theorem~\ref{thm:derivative-multilinear-map} and the chain rule for curves the derivative at $t$ is
+\[
+\sum_{i=1}^n\omega(U(t)e_1,\dots,AU(t)e_i,\dots,U(t)e_n)=\eta(U(t)e_1,\dots,U(t)e_n)=\operatorname{tr}(A)\det U(t) .
+\]
+\end{proof}
+
+\begin{theorem}[Liouville's formula]\label{thm:liouville-formula}
+\uses{def:divergence-of-a-vector-field, def:evolution-family, def:class-c0k, def:integral-between-two-points}
+\origin{\cite[pp.~347--349]{Liouville1838}}
+Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$. For all $s,t\in J$ and $x\in E$ we have
+\[
+\det D(X(t,s))(x)=\exp\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau .
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{thm:variational-equation, lem:derivative-of-the-determinant, thm:first-fundamental-theorem-of-calculus, prop:derivative-rules,
+  thm:derivative-monotone}
+By Theorem~\ref{thm:variational-equation}(2) the curve $U(t)=D(X(t,s))(x)$ satisfies $U'(t)=D_xv(t,X(t,s)x)U(t)$ and $U(s)=\mathrm{id}_E$.
+Let $a(t)=\operatorname{div}v_t(X(t,s)x)$, which is a continuous function. By Lemma~\ref{lem:derivative-of-the-determinant},
+$(\det U)'(t)=a(t)\det U(t)$. So the function $t\mapsto\det U(t)\,\exp\bigl(-\int_s^ta(\tau)\,d\tau\bigr)$ has the derivative $0$ on $J$. It
+has the value $1$ at $s$, so it is equal to $1$.
+\end{proof}
+
+In particular the determinant is positive. For the linear field $v(t,x)=A(t)x$ with continuous $A$ and the propagator $U$ the formula is
+$\det U(t,s)=\exp\int_s^t\operatorname{tr}A(\tau)\,d\tau$.
+
+\subsection{Volumes and densities}\label{sec:lv-volume}
+
+\begin{theorem}[Volume under the evolution family]\label{thm:volume-under-evolution-maps}
+\uses{def:divergence-of-a-vector-field, def:evolution-family, def:class-c0k, def:haar-measure, def:measure-preserving-map}
+Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$.
+\begin{enumerate}
+\item For all $s,t\in J$ and every Borel set $B\subseteq E$ we have
+  \[
+  \mu(X(t,s)(B))=\int_B\exp\Bigl(\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau\Bigr)\,d\mu(x) .
+  \]
+\item Let $J$ have more than one point. All maps $X(t,s)$ with $s,t\in J$ preserve the measure $\mu$ if and only if
+  $\operatorname{div}v_t(x)=0$ for all $t\in J$ and $x\in E$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{cor:change-of-variables-for-diffeomorphisms, thm:variational-equation, thm:liouville-formula, thm:evolution-family,
+  thm:first-fundamental-theorem-of-calculus, prop:haar-measures-on-vector-spaces}
+For $n=0$ all $X(t,s)$ are the identity and all divergences are $0$. Let $n\geq1$.
+
+(1) The map $X(t,s)$ is bijective and of class $C^1$ (Theorem~\ref{thm:variational-equation}(1)), and the determinant of its derivative is
+positive and given by Theorem~\ref{thm:liouville-formula}. So (1) is Corollary~\ref{cor:change-of-variables-for-diffeomorphisms}.
+
+(2) If the divergences are $0$, then $\mu(X(t,s)(B))=\mu(B)$ for all Borel sets $B$ by (1). The inverse of $X(t,s)$ is $X(s,t)$, so
+$\mu(X(t,s)^{-1}(B))=\mu(B)$. Conversely, let all $X(t,s)$ preserve $\mu$. Let $s,t\in J$, and let $g(x)>0$ be the integrand in (1). Then
+$\int_Bg\,d\mu=\mu(B)$ for every ball $B$. If $g(x)>1$ or $g(x)<1$ for some $x$, the same inequality holds with a constant $c\neq1$ in the
+place of $1$ on a ball about $x$, because $g$ is continuous, and this ball has a positive and finite measure. This is a contradiction. So
+$g=1$, that is, $\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau=0$ for all $s,t\in J$ and $x\in E$. The derivative with respect to $t$
+at $t=s$ is $\operatorname{div}v_s(x)=0$.
+\end{proof}
+
+\begin{theorem}[Transport of densities]\label{thm:transport-of-densities}
+\uses{def:divergence-of-a-vector-field, def:evolution-family, def:class-c0k, def:measure-with-density, def:image-measure}
+Let $v$ be a field over $J$ of class $C^{0,1}$ with the evolution family $X$. Let $s\in J$, let $\rho_s\colon E\to[0,\infty]$ be measurable,
+and for $t\in J$ and $y\in E$ let
+\[
+\rho_t(y)=\rho_s(X(s,t)y)\,\exp\Bigl(-\int_s^t\operatorname{div}v_\tau(X(\tau,t)y)\,d\tau\Bigr) .
+\]
+Then the image of the measure $\rho_s\mu$ under $X(t,s)$ is the measure $\rho_t\mu$, for every $t\in J$. If $x\in E$ and
+$0<\rho_s(x)<\infty$, then
+\[
+\frac{d}{dt}\log\rho_t(X(t,s)x)=-\operatorname{div}v_t(X(t,s)x)\qquad\text{for all }t\in J .
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{cor:change-of-variables-for-diffeomorphisms, thm:variational-equation, thm:liouville-formula, thm:evolution-family,
+  thm:first-fundamental-theorem-of-calculus}
+Let $C\subseteq E$ be a Borel set. The inverse image of $C$ under $X(t,s)$ is $X(s,t)(C)$. If $n\geq1$, the change of variables with the map
+$X(s,t)$ (Corollary~\ref{cor:change-of-variables-for-diffeomorphisms}) gives
+\[
+\int_{X(s,t)(C)}\rho_s\,d\mu=\int_C\det D(X(s,t))(y)\,\rho_s(X(s,t)y)\,d\mu(y)=\int_C\rho_t\,d\mu,
+\]
+because $\det D(X(s,t))(y)=\exp\int_t^s\operatorname{div}v_\tau(X(\tau,t)y)\,d\tau$ by Theorem~\ref{thm:liouville-formula}. For $n=0$ we
+have $\rho_t=\rho_s$, and the assertion is clear. For $y=X(t,s)x$ we have $X(s,t)y=x$ and $X(\tau,t)y=X(\tau,s)x$, so
+\[
+\log\rho_t(X(t,s)x)=\log\rho_s(x)-\int_s^t\operatorname{div}v_\tau(X(\tau,s)x)\,d\tau .
+\]
+The derivative follows from Theorem~\ref{thm:first-fundamental-theorem-of-calculus}(2).
+\end{proof}
+
+If the divergence is $0$, then $\rho_t=\rho_s\circ X(s,t)$. The next theorem describes the motion of measures and of functions by an
+equation in which neither the field nor the density is differentiated. All derivatives stand at a function $\psi$ with compact support.
+
+\begin{theorem}[Weak transport equation]\label{thm:weak-transport-equation}
+\uses{def:evolution-family, def:image-measure, def:locally-finite-measure, def:bochner-integral}
+Let $v$ be a time-dependent Lipschitz vector field on $E$ over $[a,b]$, where $a<b$, with the evolution family $X$. Let $\nu_a$ be a locally
+finite measure on the Borel sets of $E$, and let $\nu_t$ be its image under $X(t,a)$. Let $F$ be a real Banach space, let
+$\omega_a\colon E\to F$ be Bochner integrable for $\nu_a$ on every compact set, and let $\omega_t=\omega_a\circ X(a,t)$. Let
+$\psi\colon[a,b]\times E\to\mathbb{R}$ be a continuous function with compact support and with $\psi(b,x)=0$ for all $x\in E$, whose partial
+derivatives $\partial_t\psi$ and $D_x\psi$ exist and are continuous on $[a,b]\times E$. Then
+\[
+\int_a^b\int_E\bigl(\partial_t\psi(t,x)+D_x\psi(t,x)\,v(t,x)\bigr)\,\omega_t(x)\,d\nu_t(x)\,dt=-\int_E\psi(a,x)\,\omega_a(x)\,d\nu_a(x) .
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{thm:evolution-maps-bi-lipschitz, thm:evolution-family, prop:compact-sets, thm:mean-value-inequality-normed,
+  thm:second-fundamental-theorem-of-calculus, prop:integrable-for-derived-measures, thm:bochner-integrability, thm:bochner-fubini,
+  prop:bochner-integral-properties, prop:locally-finite-measures}
+Let $g(t,x)=\partial_t\psi(t,x)+D_x\psi(t,x)v(t,x)$, a continuous function whose support is contained in the support $S$ of $\psi$. For
+$x\in E$ let $c(t)=\psi(t,X(t,a)x)$. We show that $c'(t)=g(t,X(t,a)x)$. Let $z(t)=X(t,a)x$. For $t,t+h\in[a,b]$ with $h\neq0$ we have
+\[
+c(t+h)-c(t)=\bigl(\psi(t+h,z(t+h))-\psi(t+h,z(t))\bigr)+\bigl(\psi(t+h,z(t))-\psi(t,z(t))\bigr) .
+\]
+The second difference divided by $h$ tends to $\partial_t\psi(t,z(t))$. By Theorem~\ref{thm:mean-value-inequality-normed}(3) the first
+difference differs from $D_x\psi(t,z(t))(z(t+h)-z(t))$ by at most $\|z(t+h)-z(t)\|$ times the maximum of
+$\|D_x\psi(t+h,y)-D_x\psi(t,z(t))\|$ over the points $y$ of the segment from $z(t)$ to $z(t+h)$. This maximum tends to $0$ as $h\to0$, and
+$\frac1h(z(t+h)-z(t))\to v(t,z(t))$. So the formula for $c'$ holds. Since $c(b)=0$,
+Theorem~\ref{thm:second-fundamental-theorem-of-calculus}(1) gives
+\begin{equation}\label{eq:transport-along-curves}
+\int_a^bg(t,X(t,a)x)\,dt=-\psi(a,x)\qquad\text{for all }x\in E .
+\end{equation}
+
+The set $C$ of the points $X(a,t)y$ with $(t,y)\in S$ is compact, because $(t,y)\mapsto X(a,t)y$ is continuous
+(Theorem~\ref{thm:evolution-maps-bi-lipschitz}(2)). If $x\notin C$, then $g(t,X(t,a)x)=0$ for all $t\in[a,b]$, and $\psi(a,x)=0$. So the
+function $(t,x)\mapsto g(t,X(t,a)x)\,\omega_a(x)$ on $[a,b]\times E$ vanishes for $x\notin C$, its norm is at most
+$\max|g|\cdot\|\omega_a(x)\|$, and it is strongly measurable. Since $\omega_a$ is integrable on $C$, the function is Bochner integrable for
+the product of the Lebesgue measure on $[a,b]$ and the restriction of $\nu_a$ to $C$, which is finite. We have
+$\omega_t(X(t,a)x)=\omega_a(x)$, and $\nu_t$ is an image measure. So Proposition~\ref{prop:integrable-for-derived-measures}(1), applied to
+the norm of the integrand and to its composites with the continuous linear functionals on $F$, gives
+\[
+\int_Eg(t,y)\,\omega_t(y)\,d\nu_t(y)=\int_Eg(t,X(t,a)x)\,\omega_a(x)\,d\nu_a(x)\qquad\text{for }t\in[a,b] .
+\]
+We integrate over $t$, exchange the integrals by Theorem~\ref{thm:bochner-fubini}, and insert~\eqref{eq:transport-along-curves}.
+\end{proof}
+
+For $F=\mathbb{R}$ and $\omega_a=1$ this is an equation for the measures $\nu_t$ alone. If the field is of class $C^{0,1}$ with divergence
+$0$, then one may take $\nu_a=\mu$. Then $\nu_t=\mu$ for all $t$ by Theorem~\ref{thm:volume-under-evolution-maps}(2), and the theorem is an
+equation for the functions $\omega_t$, which are the initial function $\omega_a$ carried along by the field.
+
+\begin{example}[Linear fields, Hamiltonian fields, and friction]\label{ex:volume-of-flows}
+\uses{thm:liouville-formula, thm:volume-under-evolution-maps, thm:flow-of-a-lipschitz-field, prop:derivative-along-orbits}
+\begin{enumerate}
+\item Let $A$ be an endomorphism of $E$. The flow of $v(x)=Ax$ is $\varphi_t(x)=\exp(tA)x$, so $\det\exp(tA)=e^{t\operatorname{tr}A}$ by
+  Theorem~\ref{thm:liouville-formula}, and $\mu(\exp(tA)(B))=e^{t\operatorname{tr}A}\mu(B)$ for every Borel set $B$.
+\item Let $H\colon\mathbb{R}^m\times\mathbb{R}^m\to\mathbb{R}$ be a function of the variables $(q,p)$ of class $C^2$ with bounded second
+  derivatives. The \emph{Hamiltonian field} of $H$ is $v=(\frac{\partial H}{\partial p},-\frac{\partial H}{\partial q})$. It is of class
+  $C^1$ and Lipschitz, because its derivative is bounded, and
+  \[
+  \operatorname{div}v=\sum_{i=1}^m\Bigl(\frac{\partial^2H}{\partial q_i\,\partial p_i}-\frac{\partial^2H}{\partial p_i\,\partial q_i}\Bigr)=0 .
+  \]
+  So its flow preserves the Lebesgue measure. The function $H$ is constant on the orbits by
+  Proposition~\ref{prop:derivative-along-orbits}(2), because $DH(x)v(x)=0$.
+\item Let $c\geq0$, and let $v(x,y)=(y,-\sin x-cy)$ on $\mathbb{R}^2$. This field is of class $C^\infty$ and Lipschitz, and
+  $\operatorname{div}v=-c$. So its flow multiplies the area of every Borel set by $e^{-ct}$. For $c=0$ it is the Hamiltonian field of
+  $H(x,y)=\frac12y^2-\cos x$.
+\end{enumerate}
+\end{example}
+
+\history
+
+Liouville considered in 1838 a system of $n$ differential equations $\frac{dx_i}{dt}=P_i(t,x_1,\dots,x_n)$ and the determinant $u$ of the
+derivatives of the solutions with respect to $n$ arbitrary constants. He proved that $\frac{du}{dt}=u\sum_i\frac{dP_i}{dx_i}$, so that $u$
+is the exponential of the integral of the sum if the constants are the initial values, and $u=1$ if moreover the sum is $0$
+\cite[pp.~347--349]{Liouville1838}. Arnold and Avez show that the flow of a Hamiltonian field preserves the volume, because the divergence
+of the field is zero, and call this statement Liouville's theorem \cite[1.8 to~1.10, pp.~3--4]{ArnoldAvez1968}. Lee proves for an oriented
+Riemannian manifold that the flow of a smooth vector field preserves the volume if and only if the divergence of the field is zero
+\cite[Proposition~16.33, pp.~424--425]{Lee2013}.
+
+The weak transport equation is used where the field is less regular. For a field on a bounded domain whose first weak derivatives are
+integrable and whose divergence is bounded, and which is tangent to the boundary, DiPerna and Lions announced in 1989 the existence of a
+unique flow defined for almost every starting point, for which the images of the volume are bounded by multiples of the volume
+\cite[Théorème~1, p.~XIV-2]{DiPernaLions1989Seminar}.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The formula for the determinant of a propagator is in
+\nolinkurl{TauCeti/Analysis/ODE/Propagator/Liouville.lean}. For the evolution family, volumes, and densities it is in
+\nolinkurl{TauCeti/Dynamics/Flow/Volume.lean}, and the weak transport equation is in \nolinkurl{Transport.lean} in the same directory. There
+the measures are Haar measures on finite-dimensional spaces, and the weak equation is stated for maps that preserve a measure.
