@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 18835 | 5744 | 0 | 24579 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 18839 | 5744 | 0 | 24583 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1969,6 +1969,7 @@ group.
 | `CategoryTheory.Paths.lift_unique` | Mathlib | theorem | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 157 | `thm:free-category` | Mathlib |  |
 | `CategoryTheory.Paths.of` | Mathlib | def | `Mathlib/CategoryTheory/PathCategory/Basic.lean`, line 56 | `def:free-category` | Mathlib |  |
 | `CategoryTheory.Preadditive` | Mathlib | class | `Mathlib/CategoryTheory/Preadditive/Basic.lean`, line 60 | `def:additive-category` | Mathlib |  |
+| `CategoryTheory.Preadditive.DoldKan.equivalence` | Mathlib | def | `Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean`, line 52 | `thm:dold-kan` | Mathlib |  |
 | `CategoryTheory.Preadditive.mono_iff_cancel_zero` | Mathlib | theorem | `Mathlib/CategoryTheory/Preadditive/Basic.lean`, line 225 | `prop:generalised-elements` | Mathlib |  |
 | `CategoryTheory.Preadditive.mono_iff_isZero_kernel` | Mathlib | lemma | `Mathlib/CategoryTheory/Preadditive/Basic.lean`, line 251 | `thm:abelian-properties` | Mathlib |  |
 | `CategoryTheory.Precoverage.toGrothendieck` | Mathlib | def | `Mathlib/CategoryTheory/Sites/PrecoverageToGrothendieck.lean`, line 60 | `def:pretopology` | Mathlib |  |
@@ -3613,6 +3614,8 @@ group.
 | `DFA.toNFA_correct` | Mathlib | theorem | `Mathlib/Computability/NFA.lean`, line 347 | `thm:subset-construction` | Mathlib |  |
 | `DFA.union` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 289 | `prop:regular-language-closure` | Mathlib |  |
 | `DedekindCut.continuous_principal` | Mathlib | theorem | `Mathlib/Topology/Order/Completion.lean`, line 44 | `thm:order-completion` | Mathlib |  |
+| `DeltaGenerated` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 39 | `thm:generated-spaces-coreflective` | Mathlib |  |
+| `DeltaGenerated.coreflectorAdjunction` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 66 | `thm:generated-spaces-coreflective` | Mathlib |  |
 | `DeltaGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean`, line 44 | `def:delta-generated-space` | Mathlib |  |
 | `Dense` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 149 | `def:dense` | Mathlib |  |
 | `Dense.biUnion_uniformity_ball` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 273 | `prop:uniform-topology` | Mathlib |  |
@@ -15192,6 +15195,7 @@ group.
 | `TopCat.Sheaf.sections_exact_of_left_exact` | Mathlib | lemma | `Mathlib/Topology/Sheaves/AddCommGrpCat.lean`, line 42 | `thm:sheaves-abelian` | Mathlib |  |
 | `TopCat.morphismPropertyWithGeneratedByTopologyEquiv` | Mathlib | def | `Mathlib/Topology/Convenient/Localization.lean`, line 42 | `thm:generated-spaces-localisation` | Mathlib |  |
 | `TopCat.singularHomology₀Iso` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/HomologyZero.lean`, line 38 | `prop:singular-homology-components` | Mathlib |  |
+| `TopCat.toDeltaGenerated` | Mathlib | abbrev | `Mathlib/Topology/Category/DeltaGenerated.lean`, line 43 | `thm:generated-spaces-coreflective` | Mathlib |  |
 | `TopCat.toGeneratedByTopCat` | Mathlib | def | `Mathlib/Topology/Convenient/Category.lean`, line 277 | `thm:generated-spaces-coreflective` | Mathlib |  |
 | `TopCat.toSSet` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 49 | `def:simplicial-set`, `thm:realisation-singular-adjunction` | Mathlib |  |
 | `TopCat.toSSetIsoConst` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularSet.lean`, line 101 | `prop:singular-set-totally-disconnected` | Mathlib |  |
