@@ -20229,6 +20229,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.coreComp",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Core.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "prop:core-of-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.coreId",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Core.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "prop:core-of-a-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.core_comp_inclusion",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Core.lean",
@@ -23558,7 +23584,8 @@
   "kind": "theorem",
   "line": 74,
   "labels": [
-   "prop:strict-initial-object"
+   "prop:strict-initial-object",
+   "prop:subterminal-object"
   ],
   "sha256": null,
   "group": 2,
@@ -26867,6 +26894,19 @@
   "line": 75,
   "labels": [
    "def:sheaf-on-site"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Presheaf.IsSheaf.hom",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Sites/SheafHom.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "thm:presheaf-exponentials"
   ],
   "sha256": null,
   "group": 2,

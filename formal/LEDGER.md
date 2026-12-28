@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19010 | 5744 | 0 | 24754 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19013 | 5744 | 0 | 24757 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1565,6 +1565,8 @@ group.
 | `CategoryTheory.Functor.comp_natTransOfIsRightDerivedFunctorComp_app` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/Derived/RightDerivedComposition.lean`, line 69 | `thm:derived-functors-of-composites` | Mathlib |  |
 | `CategoryTheory.Functor.congruence_homRel` | Mathlib | instance | `Mathlib/CategoryTheory/Quotient.lean`, line 113 | `prop:functor-congruence` | Mathlib |  |
 | `CategoryTheory.Functor.core` | Mathlib | def | `Mathlib/CategoryTheory/Core.lean`, line 112 | `prop:core-of-a-category` | Mathlib |  |
+| `CategoryTheory.Functor.coreComp` | Mathlib | def | `Mathlib/CategoryTheory/Core.lean`, line 121 | `prop:core-of-a-category` | Mathlib |  |
+| `CategoryTheory.Functor.coreId` | Mathlib | def | `Mathlib/CategoryTheory/Core.lean`, line 117 | `prop:core-of-a-category` | Mathlib |  |
 | `CategoryTheory.Functor.core_comp_inclusion` | Mathlib | lemma | `Mathlib/CategoryTheory/Core.lean`, line 141 | `prop:core-of-a-category` | Mathlib |  |
 | `CategoryTheory.Functor.coreflective'` | Mathlib | instance | `Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean`, line 271 | `prop:kan-fully-faithful`, `prop:presheaf-functoriality` | Mathlib |  |
 | `CategoryTheory.Functor.corepresentableByEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 404 | `def:representable-functor` | Mathlib |  |
@@ -1819,7 +1821,7 @@ group.
 | `CategoryTheory.Limits.IsImage.isoExt` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/Images.lean`, line 224 | `prop:image-basic` | Mathlib |  |
 | `CategoryTheory.Limits.IsInitial.isIso_to` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean`, line 71 | `prop:strict-initial-object` | Mathlib |  |
 | `CategoryTheory.Limits.IsInitial.ofStrict` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean`, line 84 | `prop:strict-initial-object` | Mathlib |  |
-| `CategoryTheory.Limits.IsInitial.strict_hom_ext` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean`, line 74 | `prop:strict-initial-object` | Mathlib |  |
+| `CategoryTheory.Limits.IsInitial.strict_hom_ext` | Mathlib | theorem | `Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean`, line 74 | `prop:strict-initial-object`, `prop:subterminal-object` | Mathlib |  |
 | `CategoryTheory.Limits.IsLimit` | Mathlib | structure | `Mathlib/CategoryTheory/Limits/IsLimit.lean`, line 49 | `def:limit` | Mathlib |  |
 | `CategoryTheory.Limits.IsLimit.homEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Limits/IsLimit.lean`, line 441 | `thm:limits-representable` | Mathlib |  |
 | `CategoryTheory.Limits.IsLimit.natIso` | Mathlib | def | `Mathlib/CategoryTheory/Limits/IsLimit.lean`, line 474 | `thm:limits-representable` | Mathlib |  |
@@ -2074,6 +2076,7 @@ group.
 | `CategoryTheory.Precoverage.toGrothendieck` | Mathlib | def | `Mathlib/CategoryTheory/Sites/PrecoverageToGrothendieck.lean`, line 60 | `def:pretopology` | Mathlib |  |
 | `CategoryTheory.Precoverage.toGrothendieck_eq_sInf` | Mathlib | lemma | `Mathlib/CategoryTheory/Sites/PrecoverageToGrothendieck.lean`, line 79 | `def:pretopology` | Mathlib |  |
 | `CategoryTheory.Presheaf.IsSheaf` | Mathlib | def | `Mathlib/CategoryTheory/Sites/Sheaf.lean`, line 75 | `def:sheaf-on-site` | Mathlib |  |
+| `CategoryTheory.Presheaf.IsSheaf.hom` | Mathlib | lemma | `Mathlib/CategoryTheory/Sites/SheafHom.lean`, line 210 | `thm:presheaf-exponentials` | Mathlib |  |
 | `CategoryTheory.Presheaf.classifier` | Mathlib | def | `Mathlib/CategoryTheory/Topos/Sheaf.lean`, line 119 | `thm:presheaf-subobject-classifier` | Mathlib |  |
 | `CategoryTheory.Presheaf.colimitOfRepresentable` | Mathlib | def | `Mathlib/CategoryTheory/Limits/Presheaf.lean`, line 213 | `prop:simplicial-set-colimit-of-simplices` | Mathlib |  |
 | `CategoryTheory.Presheaf.compShrinkYonedaIsoShrinkYonedaCompLan` | Mathlib | def | `Mathlib/CategoryTheory/Functor/KanExtension/Yoneda.lean`, line 70 | `prop:presheaf-functoriality` | Mathlib |  |

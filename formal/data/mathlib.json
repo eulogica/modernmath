@@ -11714,6 +11714,22 @@
    "start": 110,
    "kind": "def"
   },
+  "CategoryTheory.Functor.coreComp": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 121,
+   "end": 122,
+   "start": 119,
+   "kind": "def"
+  },
+  "CategoryTheory.Functor.coreId": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 117,
+   "end": 117,
+   "start": 115,
+   "kind": "def"
+  },
   "CategoryTheory.Functor.core_comp_inclusion": {
    "file": "Mathlib/CategoryTheory/Core.lean",
    "module": "Mathlib.CategoryTheory.Core",
@@ -15855,6 +15871,14 @@
    "stacks": [
     "00VR"
    ]
+  },
+  "CategoryTheory.Presheaf.IsSheaf.hom": {
+   "file": "Mathlib/CategoryTheory/Sites/SheafHom.lean",
+   "module": "Mathlib.CategoryTheory.Sites.SheafHom",
+   "line": 210,
+   "end": 215,
+   "start": 210,
+   "kind": "lemma"
   },
   "CategoryTheory.Presheaf.classifier": {
    "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",

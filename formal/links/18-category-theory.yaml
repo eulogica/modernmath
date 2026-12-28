@@ -4690,7 +4690,8 @@ def:vertex-group:
       inversion. IsTotallyDisconnected asks that the domain and the
       codomain of every morphism are equal. Codiscrete is the category
       with one morphism between any two objects. A thin category is a
-      quiver with the property Quiver.IsThin.
+      quiver with the property Quiver.IsThin, and the discrete groupoid is
+      the category Discrete.
     checked: 2026-12-28
 
 prop:vertex-groups:
@@ -4724,14 +4725,16 @@ def:core-of-a-category:
     checked: 2026-12-28
 
 prop:core-of-a-category:
-  - decl: [CategoryTheory.Core.functorToCore, CategoryTheory.Core.functorToCore_inclusion, CategoryTheory.Core.functorToCore_comp_left, CategoryTheory.Functor.core, CategoryTheory.Functor.core_comp_inclusion, CategoryTheory.Iso.core, CategoryTheory.Equivalence.core]
+  - decl: [CategoryTheory.Core.functorToCore, CategoryTheory.Core.functorToCore_inclusion, CategoryTheory.Core.functorToCore_comp_left, CategoryTheory.Functor.core, CategoryTheory.Functor.core_comp_inclusion, CategoryTheory.Iso.core, CategoryTheory.Equivalence.core, CategoryTheory.Functor.coreId, CategoryTheory.Functor.coreComp]
     match: partial
     note: >-
       The first declaration is the functor of (1). The next two imply that
       it is determined by its composite with the inclusion. The functor of
-      (2) and its equation are the next two declarations, and the last two
-      are (3). The adjunction between small groupoids and small categories
-      is not stated.
+      (2) and its equation are the next two declarations, and the two
+      after them are (3). The last two are the statements of (2) on
+      identities and composites, as natural isomorphisms whose components
+      are identities. The adjunction between small groupoids and small
+      categories is not stated.
     checked: 2026-12-28
 
 def:subgroupoid:
@@ -4810,10 +4813,11 @@ thm:free-groupoid-on-category:
     note: >-
       The first three declarations are (1). The fourth is (2) for natural
       isomorphisms, and every natural transformation between functors to a
-      groupoid is one. The fifth is the universal property behind (3), and
-      that the functor is a localisation is an unnamed instance that
-      follows it. The last two give the reflection of (4). The
-      coreflection by the core is not stated.
+      groupoid is one. Its uniqueness is not stated separately. The fifth
+      is the universal property behind (3), and that the functor is a
+      localisation is an unnamed instance that follows it. The last two
+      give the reflection of (4). The coreflection by the core is not
+      stated.
     checked: 2026-12-28
 
 def:strict-initial-object:
@@ -4829,11 +4833,12 @@ prop:strict-initial-object:
   - decl: [CategoryTheory.Limits.IsInitial.isIso_to, CategoryTheory.Limits.IsInitial.ofStrict, CategoryTheory.Limits.IsInitial.strict_hom_ext, CategoryTheory.Limits.initial_mono_of_strict_initial_objects, CategoryTheory.Limits.isInitialMul, CategoryTheory.Limits.hasStrictInitialObjects_of_initial_is_strict]
     match: partial
     note: >-
-      The first two declarations give (1). The next two are the statement
-      on monomorphisms in (2), and the fifth is the isomorphism of (3).
-      The last says that the initial objects are strict if this holds for
-      one of them. The pullback in (2) and the criterion (4) are not
-      stated.
+      The first two declarations give (1). The third says that two
+      morphisms to a strict initial object are equal. It implies the
+      fourth, which is the statement on monomorphisms in (2). The fifth is
+      the isomorphism of (3), where the product is assumed to exist. The
+      last says that the initial objects are strict if this holds for one
+      of them. The pullback in (2) and the criterion (4) are not stated.
     checked: 2026-12-28
 
 def:disjoint-coproduct:
@@ -4955,7 +4960,8 @@ thm:extensive-inheritance:
       along coprojections of the subcategory, which exist for a reflective
       subcategory. The last two give the examples: presheaves of sets are
       functors to the category of sets, and the last declaration is the
-      case of sheaves of sets on a site.
+      case of sheaves of sets on a site. A Grothendieck topos is
+      equivalent to such a category, so (2) applies to it.
     checked: 2026-12-28
 
 thm:extensive-finite-coproducts:
@@ -5037,9 +5043,12 @@ cor:adhesive-pushout-product:
     note: >-
       The declaration is stated for a functor of two variables with values
       in an adhesive category, under the assumption that the square of the
-      two morphisms is a pullback square of monomorphisms. The case of
-      products, where this assumption holds, is an unnamed instance in the
-      same file, which assumes that all pushouts exist.
+      two morphisms is a pullback square of monomorphisms. The statement
+      here is the case of the functor of products. The pushout exists,
+      because it is a pushout along a monomorphism, and the square is a
+      pullback square for any two morphisms. Mathlib proves the latter in
+      an unnamed instance in the same file, which states the case of
+      products under the assumption that all pushouts exist.
     checked: 2026-12-28
 
 def:subterminal-object:
@@ -5050,15 +5059,16 @@ def:subterminal-object:
     checked: 2026-12-28
 
 prop:subterminal-object:
-  - decl: [CategoryTheory.IsSubterminal.mono_terminal_from, CategoryTheory.isSubterminal_of_mono_terminal_from, CategoryTheory.subterminalsEquivMonoOverTerminal, CategoryTheory.IsSubterminal.isIso_diag, CategoryTheory.isSubterminal_of_isIso_diag]
+  - decl: [CategoryTheory.IsSubterminal.mono_terminal_from, CategoryTheory.isSubterminal_of_mono_terminal_from, CategoryTheory.subterminalsEquivMonoOverTerminal, CategoryTheory.IsSubterminal.isIso_diag, CategoryTheory.isSubterminal_of_isIso_diag, CategoryTheory.Limits.IsInitial.strict_hom_ext]
     match: partial
     note: >-
       The first two declarations are the equivalence of (1). The third is
       an equivalence between the category of subterminal objects and the
       preorder of monomorphisms to a terminal object, which gives the
-      bijection of (1) on isomorphism classes. The last two are the first
-      equivalence of (2). The statement on the two projections and part
-      (3) are not stated.
+      bijection of (1) on isomorphism classes. The next two are the first
+      equivalence of (2). The last is (3), with the definition of a
+      subterminal object written out. The statement on the two projections
+      is not stated.
     checked: 2026-12-28
 
 def:subobject-classifier:
@@ -5130,16 +5140,19 @@ thm:sheaf-subobject-classifier:
     checked: 2026-12-28
 
 thm:presheaf-exponentials:
-  - decl: [CategoryTheory.FunctorToTypes.rightAdj, CategoryTheory.FunctorToTypes.adj, CategoryTheory.FunctorToTypes.monoidalClosed]
+  - decl: [CategoryTheory.FunctorToTypes.rightAdj, CategoryTheory.FunctorToTypes.adj, CategoryTheory.FunctorToTypes.monoidalClosed, CategoryTheory.Presheaf.IsSheaf.hom]
     match: partial
     note: >-
-      The declarations are (1), for covariant functors to sets on any
-      category, whose value at X is given by natural families that are
-      indexed by the morphisms from X. An unnamed instance in
+      The first three declarations are (1), for covariant functors to sets
+      on any category, whose value at X is given by natural families that
+      are indexed by the morphisms from X. An unnamed instance in
       Sites/CartesianClosed.lean says that sheaves with values in a
       category form a Cartesian closed category if the presheaves do,
-      which gives the second statement of (2). That the exponential of a
-      sheaf is a sheaf is not stated.
+      which gives the second statement of (2). Its exponentials are those
+      of presheaves. The last declaration says that the presheaf of
+      morphisms between the restrictions of F and G to the slice
+      categories is a sheaf if G is one. Mathlib does not identify this
+      presheaf with the exponential of the first declaration.
     checked: 2026-12-28
 
 def:exponentiable-morphism:
@@ -5149,8 +5162,9 @@ def:exponentiable-morphism:
       The pullback functor along the morphism is a chosen right adjoint of
       the composition with it. The first declaration contains the right
       adjoint as data, and the second says that a right adjoint exists.
-      For an object, the corresponding notion is that of a closed object
-      in the monoidal structure of finite products.
+      The second assumes chosen pullback functors along all morphisms. For
+      an object, the corresponding notion is that of a closed object in
+      the monoidal structure of finite products.
     checked: 2026-12-28
 
 prop:exponentiable-morphism:
@@ -5170,5 +5184,6 @@ thm:object-of-sections:
       pullback of the theorem. The second is its adjunction with the
       functor that sends an object to its product with the given object,
       for an exponentiable object. So (1) implies (2), with the formula
-      for the right adjoint. The other implications are not stated.
+      for the right adjoint. The other implications and the formula for
+      exponentials are not stated.
     checked: 2026-12-28
