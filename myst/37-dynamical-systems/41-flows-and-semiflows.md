@@ -255,6 +255,9 @@ those for $\varphi$ and $\psi$, since $h(0)=0$ and $h(s+s')=h(s)+h(s')$ in (1). 
 commutative.
 :::
 
+The change of time $t\mapsto ct$ multiplies the topological entropy of a flow of $\mathbb{R}$ on a nonempty compact uniform space by $|c|$
+({prf:ref}`thm-entropy-of-flows`).
+
 The orbit of a point is the set through which its trajectory runs.
 
 :::{prf:definition} Orbit, forward orbit, rest point

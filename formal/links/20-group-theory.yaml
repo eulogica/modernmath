@@ -1360,6 +1360,17 @@ ex:translation-number:
       declaration is the estimate that makes the value at zero a quasimorphism. Part (3) is not
       formalised.
     checked: 2026-12-25
+  - decl: [CircleDeg1Lift.isUnit_iff_bijective, CircleDeg1Lift.le_map_map_zero,
+      CircleDeg1Lift.map_map_zero_le, CircleDeg1Lift.tendsto_translation_number₀]
+    match: partial
+    note: >-
+      The first says that the invertible elements of the monoid are the bijective ones, so they form the group
+      of the example. The second is the first inequality in (1): φ(0) + n ≤ φ(ψ(0)), where n is the integer
+      part of ψ(0). In place of the strict upper bound φ(0) + n + 1 the third has φ(ψ(0)) ≤ φ(0) + m, where m is
+      the least integer with ψ(0) ≤ m; both hold for all monotone maps of the monoid in this form, and m ≤ n + 1.
+      The fourth is the formula for τ(φ) in (1): (φ ^ n) 0 / n converges to translationNumber φ, which Mathlib
+      defines as the limit along the powers of 2.
+    checked: 2026-12-27
 
 # Coxeter groups (Mathlib/GroupTheory/Coxeter, 25 December 2026).
 def:coxeter-system:
@@ -1753,4 +1764,634 @@ def:amalgam-hnn:
       The HNN extension of a group G for an isomorphism φ from a subgroup A onto a
       subgroup B. The subgroup B is the image of the homomorphism θ of the page, and the
       relation is t a = φ(a) t. The last declaration is the embedding of the group.
+    checked: 2026-12-27
+
+def:transvections-vector-space:
+  - decl:
+      - LinearMap.transvection
+      - LinearEquiv.transvection
+      - LinearEquiv.transvections
+      - LinearEquiv.transvection.inv_eq'
+      - Matrix.SpecialLinearGroup.lineStab
+      - Matrix.SpecialLinearGroup.transvection
+    match: definition
+    note: >-
+      Mathlib defines the map x ↦ x + f(x)v for every linear form f and every vector v,
+      also if f(v) ≠ 0. With f(v) = 0 it is the linear equivalence
+      LinearEquiv.transvection, and the set of these maps is LinearEquiv.transvections,
+      for modules over every ring. The group T(L) is there for the vector space of columns
+      of finite length: lineStab L consists of the matrices A of determinant 1 with Aw − w
+      in L for every w, and for a line L these are the transvections of T(L). The last
+      declaration is the elementary transvection as an element of the special linear
+      group. The group E(V) has no name in Mathlib.
+      LinearMap.transvection.eq_id_of_finrank_le_one in the same file is the remark after
+      the definition that the identity is the only transvection of a space of dimension at
+      most 1.
+    checked: 2026-12-27
+
+prop:conjugacy-of-transvections:
+  - decl:
+      - LinearEquiv.transvection.trans_of_left_eq
+      - LinearEquiv.transvection.trans_of_right_eq
+      - LinearMap.transvection.congr
+      - LinearEquiv.mem_dilatransvections_iff_rank
+      - LinearMap.transvection.det
+      - LinearEquiv.transvection.det_eq_one
+    match: partial
+    note: >-
+      Part (1), over every ring, with the conjugation by a linear equivalence between two
+      modules. For part (2), the maps that differ from the identity by a map of rank at
+      most 1 are the maps x ↦ x + f(x)v, and over a commutative ring the determinant of
+      such a map is 1 + f(v). Parts (3) to (6) are not covered.
+    checked: 2026-12-27
+  - decl:
+      - LinearMap.transvection.sub_one_sq
+      - LinearMap.transvection.fixedSubmodule_eq_ker
+      - LinearMap.transvection.range_sub_one
+      - LinearEquiv.mem_transvections_iff_det_eq_one
+      - LinearEquiv.mem_transvections_iff_isNilpotent_sub_one
+      - LinearEquiv.conj_mem_transvections_iff
+      - Matrix.SpecialLinearGroup.closure_range_toSpecialLinearGroup_eq_top_of_field
+      - Module.End.exists_linearEquiv_conj_eq_iff
+      - TauCeti.isConj_jordanGL_one_of_trace_of_det
+      - TauCeti.ncard_carrier_mk_of_trace_eq_two_mul_of_det_eq_mul_self
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2): the image and the kernel of τ − 1, the equation (τ − 1)² = 0, and the
+      characterisations of the transvections among the maps that differ from the identity
+      by a map of rank at most 1, by the determinant and by the nilpotence of the
+      difference. Conjugates of transvections are transvections. The seventh declaration
+      says that the elementary transvections generate the special linear group over a
+      field, which gives part (3) for finite dimension. The last three give a part of (4)
+      and (6). Two nilpotent endomorphisms are conjugate if and only if the kernels of
+      their powers have the same dimensions; applied to τ − 1, this is the conjugacy in
+      GL(V) for finite dimension. The other two concern matrices of size 2 that are not
+      scalar and have a double eigenvalue: they are conjugate to a Jordan block, and over
+      a field with q elements such a class has q² − 1 elements. The conjugacy in E(V), the
+      classes in SL₂(K), and the number of transvections for n ≥ 3 are not covered.
+    checked: 2026-12-27
+
+prop:projective-action-on-lines:
+  - decl:
+      - Projectivization.specialLinearGroup_is_two_pretransitive
+      - Projectivization.linearEquiv_is_two_pretransitive
+      - Projectivization.prePrimitive_SL
+      - Projectivization.SL_mulAction_ker
+      - Matrix.ProjectiveSpecialLinearGroup.toPermHom_injective
+      - Matrix.SpecialLinearGroup.lineStab_smul
+      - Matrix.SpecialLinearGroup.lineStab_isMulCommutative_of_span
+      - PSL.iSup_lineStab_eq_top
+      - Projectivization.card''
+      - Projectivization.card_of_finrank
+    match: partial
+    note: >-
+      Part (2) for spaces of finite dimension: the action of the special linear group on
+      the lines is 2-transitive and primitive. In infinite dimension Mathlib's special
+      linear group is the whole general linear group, so the statement on E(V) is not
+      covered. Part (1) for the special linear group of matrices: the kernel is the
+      centre, and PSL acts faithfully. Part (3) for matrices: T(L) is commutative and its
+      conjugates are the groups T(h(L)); that these groups generate SL is there for size
+      2. The last two declarations are part (5). Part (4) is not covered.
+    checked: 2026-12-27
+  - decl:
+      - TauCeti.Projectivization.forall_smul_eq_iff_exists_smul
+      - Matrix.SpecialLinearGroup.iSup_lineStab_eq_top
+      - TauCeti.lineStabilizer
+      - TauCeti.mem_lineStabilizer_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is part (1) for the elements of a group that acts linearly on
+      V, in every dimension: they fix every line if and only if they act as a scalar. The
+      second one says that the groups T(L) generate the special linear group of matrices
+      of every size with at least two rows, which is a statement of part (3). The last two
+      belong to part (4): an invertible matrix stabilises the line Keᵢ if and only if the
+      other entries of its i-th column are 0. The blocks and the semidirect product are
+      not covered.
+    checked: 2026-12-27
+
+thm:commutator-subgroups-linear-groups:
+  - decl:
+      - Matrix.commutator_diag2_transvection
+      - Matrix.transvection_mem_commutator
+      - Matrix.SL2.commutator_eq_top
+    match: partial
+    note: >-
+      Matrices of size 2 over a field that has an element a ≠ 0 with a² ≠ 1, that is, over
+      a field with at least four elements: the commutator of a diagonal matrix and a
+      transvection, and part (2) for SL₂(K). The other sizes and parts (3) and (4) are not
+      covered.
+    checked: 2026-12-27
+  - decl:
+      - Matrix.SpecialLinearGroup.commutatorElement_transvection
+      - Matrix.SpecialLinearGroup.commutatorElement_diag2n_transvection
+      - Matrix.SpecialLinearGroup.commutator_eq_top
+      - Matrix.SpecialLinearGroup.commutator_eq_top_of_four_le_natCard
+      - Matrix.SpecialLinearGroup.isPerfect_of_infinite
+      - Matrix.SpecialLinearGroup.commutator_eq_top_of_three_le_card
+      - Matrix.GeneralLinearGroup.commutator_eq_ker_det
+      - TauCeti.commutator_eq_elementarySubgroup
+      - Matrix.GeneralLinearGroup.mem_commutator_fin_two_iff_pow_three_eq_one
+      - TauCeti.sl2ZModThreeT_conj_sl2ZModThreeI
+      - TauCeti.sl2ZModThreeT_conj_sl2ZModThreeJ
+      - TauCeti.sl2ZModThreeT_conj_sl2ZModThreeI_mul_sl2ZModThreeJ
+      - TauCeti.sl2ZModThreeQuaternionSubgroup
+      - TauCeti.sl2ZModThreeQuaternionSubgroup_normal
+      - TauCeti.natCard_sl2ZModThreeQuaternionSubgroup
+      - TauCeti.index_sl2ZModThreeQuaternionSubgroup
+    source: tauceti
+    match: partial
+    note: >-
+      The first equation of part (1) over every commutative ring, and the second one for a
+      diagonal matrix with two entries a and a⁻¹ over a field. The next four declarations
+      give part (2) for matrices: SL is perfect for size at least 3 over every field, and
+      for every size over a field with at least four elements. The next two belong to part
+      (3): over a field with an element different from 0 and 1 the commutator subgroup of
+      GL is the kernel of the determinant, for every size; and over a division ring, for
+      size at least 3, or for size 2 and more than two elements, it is the group generated
+      by the elementary transvections, which over a field is SL. The others belong to part
+      (4): over a field with two elements the commutator subgroup of GL₂ consists of the
+      elements whose cube is 1; and there are the same matrices I, J, and T over ℤ/3ℤ,
+      their conjugates, and the normal subgroup of order 8 and index 3. That it is the
+      commutator subgroup of SL₂(ℤ/3ℤ), and spaces of infinite dimension, are not covered.
+    checked: 2026-12-27
+
+thm:simplicity-projective-special-linear-groups:
+  - decl:
+      - Matrix.ProjectiveSpecialLinearGroup.rank_two_simple'
+      - Matrix.ProjectiveSpecialLinearGroup.rank_two_simple
+      - PSL2.Iwasawa
+    match: partial
+    note: >-
+      Part (3) for n = 2: PSL₂(K) is simple if K has an element a ≠ 0 with a² ≠ 1, in
+      particular if K is finite with at least four elements. The proof uses the same
+      Iwasawa structure as on this page. The sizes n ≥ 3, the exceptions, and parts (1),
+      (2), and (4) are not covered.
+    checked: 2026-12-27
+  - decl:
+      - Matrix.ProjectiveSpecialLinearGroup.isSimpleGroup_of_three_le_card
+      - Matrix.ProjectiveSpecialLinearGroup.isSimpleGroup_of_sq_ne_one
+      - Matrix.ProjectiveSpecialLinearGroup.isSimpleGroup_of_four_le_natCard
+      - Matrix.ProjectiveSpecialLinearGroup.isSimpleGroup_of_commutator_eq_top
+      - Matrix.ProjectiveSpecialLinearGroup.iwasawaStructure
+      - TauCeti.Matrix.ProjectiveSpecialLinearGroup.isSolvable_fin_two_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The simplicity in part (3) for every n ≥ 2 and every field that is not an exception:
+      for n ≥ 3 without a hypothesis on the field, and for n ≥ 2 if there is an element a
+      ≠ 0 with a² ≠ 1. The last declaration concerns the exceptions: PSL₂(K) is solvable
+      if and only if K is finite with at most three elements. The orders of the normal
+      subgroups, and parts (1), (2) for infinite dimension, and (4) are not covered.
+    checked: 2026-12-27
+
+thm:number-of-transvections:
+  - decl:
+      - LinearEquiv.mem_transvections_pow_mul_dilatransvections_of_not_isExceptional
+      - LinearEquiv.mem_transvections_pow_mul_dilatransvections_of_fixedReduce_eq_one
+      - LinearEquiv.mem_transvections_pow_mul_dilatransvections_of_fixedReduce_ne_smul_id
+    match: partial
+    note: >-
+      The upper bound r in part (1) for maps that are not exceptional, over a division
+      ring and for all linear equivalences g: g is a product of at most r − 1
+      transvections and one map that differs from the identity by a map of rank at most 1.
+      If K is a field and det g = 1, then the last factor has the determinant 1, so it is
+      a transvection too. The exceptional case, the lower bounds, and part (2) are not
+      covered.
+    checked: 2026-12-27
+
+def:general-and-special-linear-group:
+  - decl:
+      - LinearMap.GeneralLinearGroup
+      - Matrix.GeneralLinearGroup
+      - Matrix.SpecialLinearGroup
+      - SpecialLinearGroup
+      - Matrix.GeneralLinearGroup.scalar
+      - rootsOfUnity
+    match: definition
+    note: >-
+      The general linear groups are the groups of units of the ring of endomorphisms and of the ring of matrices, and the special
+      linear group of matrices consists of the matrices with determinant 1. The special linear group of a module is defined in
+      Mathlib for every module. If the module has no finite basis, Mathlib's determinant of every endomorphism is 1, so that the
+      special linear group is the whole general linear group there. This page defines SL(M) only for modules with a finite basis.
+    checked: 2026-12-27
+
+prop:linear-groups-bases-and-homomorphisms:
+  - decl:
+      - LinearMap.GeneralLinearGroup.congrLinearEquiv
+      - SpecialLinearGroup.congr_linearEquiv
+      - Matrix.GeneralLinearGroup.toLin'
+      - Matrix.SpecialLinearGroup.toLin_equiv
+      - Matrix.GeneralLinearGroup.map
+      - Matrix.GeneralLinearGroup.map_id
+      - Matrix.GeneralLinearGroup.map_comp
+      - Matrix.GeneralLinearGroup.map_det
+      - Matrix.GeneralLinearGroup.map_scalar
+      - Matrix.GeneralLinearGroup.prodEquiv
+      - Matrix.GeneralLinearGroup.piEquiv
+      - Matrix.SpecialLinearGroup.map
+      - Matrix.SpecialLinearGroup.map_id
+      - Matrix.SpecialLinearGroup.map_comp_map
+      - Matrix.SpecialLinearGroup.prodEquiv
+      - Matrix.SpecialLinearGroup.piEquiv
+    match: partial
+    note: >-
+      The first two declarations are part (1), without the statement on scalar maps. The next two are the isomorphisms of part (2),
+      in the direction from matrices to maps, without the statements on scalar maps and on another basis. The others are part (3),
+      without the statement on injective homomorphisms and without the example over the integers, and part (4) for families indexed
+      by a set and for two factors.
+    checked: 2026-12-27
+  - decl: [Matrix.GeneralLinearGroup.map_injective, Matrix.SpecialLinearGroup.map_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      The statement of part (3) that an injective homomorphism of rings gives an injective homomorphism of the general linear groups, and
+      the same for the special linear groups.
+    checked: 2026-12-27
+
+thm:centres-of-linear-groups:
+  - decl:
+      - Module.End.mem_center_iff
+      - LinearMap.commute_transvections_iff_of_basis
+      - Matrix.GeneralLinearGroup.center_eq_range_scalar
+      - Matrix.SpecialLinearGroup.mem_center_iff
+      - Matrix.SpecialLinearGroup.center_equiv_rootsOfUnity'
+      - SpecialLinearGroup.centerEquivRootsOfUnity
+      - rootsOfUnity.isCyclic
+      - rootsOfUnity_eq_ker
+      - IsCyclic.card_powMonoidHom_ker
+    match: partial
+    note: >-
+      The first declaration is the centre of the ring of endomorphisms in part (1), for every free module. The second one is the main step
+      for the centre of GL(M): a linear map that commutes with the transvections of a basis with at least two elements, finite or
+      infinite, is a scalar, over every ring. The centre of GL(M) for infinite rank is not stated. The next three declarations are
+      part (2), and the sixth is the statement on SL for free modules of finite rank. The others are for part (3): the group of the n-th
+      roots of unity in an integral domain is cyclic; it is the kernel of the n-th power map; and in a finite cyclic group, such as the
+      group of units of a finite field, the order of this kernel is the greatest common divisor of n and the order of the group. Parts (4)
+      and (5) are not covered.
+    checked: 2026-12-27
+  - decl: [TauCeti.card_rootsOfUnity_dvd]
+    source: tauceti
+    match: partial
+    note: >-
+      In an integral domain the number of the n-th roots of unity divides n, which is a statement of part (3).
+    checked: 2026-12-27
+
+thm:determinant-exact-sequence:
+  - decl:
+      - Matrix.GeneralLinearGroup.det_surjective
+      - Matrix.SpecialLinearGroup.toGL_injective
+      - Matrix.SpecialLinearGroup.range_toGL_eq_ker_det
+      - Matrix.SpecialLinearGroup.toGLKerEquiv
+    match: partial
+    note: >-
+      The exact sequence of part (1): the determinant is a surjective homomorphism for a nonempty index set, and its kernel is the
+      special linear group. The splitting, the decomposition with its uniqueness, the semidirect product, and parts (2) to (4) are not covered.
+    checked: 2026-12-27
+  - decl: [Matrix.GeneralLinearGroup.exists_toGL_mul_scalar_eq_of_roots, TauCeti.exists_mem_elementarySubgroup_eq_mul_diagGL_mulSingle]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is a case of part (2): if every unit of the ring is an n-th power of a unit, then every invertible matrix is
+      the product of a matrix of determinant 1 and a scalar matrix. The second one is the existence of the decomposition in part (1) over
+      a field, and more generally over a division ring, with a product of elementary transvections, which has the determinant 1, in place
+      of S.
+    checked: 2026-12-27
+
+thm:isomorphisms-of-endomorphism-algebras:
+  - decl:
+      - AlgEquiv.eq_linearEquivConjAlgEquiv
+      - LinearEquiv.conjAlgEquiv_ext_iff'
+      - LinearEquiv.conjAlgEquiv_surjective
+      - Module.End.mulSemiringActionToAlgEquiv_conjAct_surjective
+    match: partial
+    note: >-
+      Parts (1) and (2), for vector spaces of every dimension. The first declaration is the existence of T, more generally for projective
+      modules over a semifield. The second one says that two isomorphisms T give the same isomorphism of algebras if and only if they
+      differ by a unit; with the identity in place of one of them it gives the kernel in part (2). The last two are the surjectivity.
+      Part (3) is not covered.
+    checked: 2026-12-27
+  - decl:
+      - Matrix.GeneralLinearGroup.innerAut_eq_innerAut_iff
+      - Matrix.ProjGenLinGroup.innerAut_bijective
+    source: tauceti
+    match: partial
+    note: >-
+      The case of matrices. Two invertible matrices over a commutative ring give the same inner automorphism if and only if they differ by
+      a unit of the ring, and over a local ring, in particular over a field, the automorphisms of the algebra of matrices are the
+      elements of the projective general linear group. This is part (2) for vector spaces of finite dimension.
+    checked: 2026-12-27
+
+def:projective-linear-groups:
+  - decl:
+      - Matrix.ProjGenLinGroup
+      - Matrix.ProjectiveSpecialLinearGroup
+      - Matrix.ProjectiveSpecialLinearGroup.toPGL
+      - Matrix.ProjGenLinGroup.map
+    match: definition
+    note: >-
+      Mathlib defines both groups as the quotients by the centres, and the page as the quotients by the scalar matrices. By the theorem on
+      the centres this is the same. The third declaration is the canonical homomorphism, and the last one is the homomorphism given by a
+      homomorphism of rings. The projective groups of a module are not defined in Mathlib.
+    checked: 2026-12-27
+
+thm:projective-special-in-projective-general:
+  - decl:
+      - Matrix.ProjectiveSpecialLinearGroup.toPGL_injective
+      - Matrix.ProjectiveSpecialLinearGroup.toPGL_surj_iff
+      - Matrix.ProjectiveSpecialLinearGroup.isoPSLOfAlgClosedOfNonempty
+      - IsCyclic.index_powMonoidHom_range
+    match: partial
+    note: >-
+      The injectivity in part (1), the equivalence in part (3) of the surjectivity of the canonical homomorphism with the existence of
+      n-th roots of all units, and the isomorphism over an algebraically closed field in part (4). The last declaration, for the cyclic
+      group of the units of a finite field, is the index of the n-th powers in part (4). The image, part (2), and the indices over the
+      real and the rational numbers are not covered.
+    checked: 2026-12-27
+  - decl:
+      - Matrix.ProjGenLinGroup.mk_mem_range_toPGL_iff
+      - Matrix.ProjectiveSpecialLinearGroup.range_toPGL
+      - Matrix.ProjGenLinGroup.detClass
+      - Matrix.ProjGenLinGroup.ker_detClass
+      - Matrix.ProjGenLinGroup.detClass_surjective
+      - Matrix.ProjGenLinGroup.normal_range_toPGL
+      - Matrix.ProjGenLinGroup.quotientRangeToPGLEquiv
+      - Matrix.ProjectiveSpecialLinearGroup.toPGL_surj_of_odd
+      - Matrix.ProjectiveSpecialLinearGroup.index_range_toPGL_eq_two
+    source: tauceti
+    match: partial
+    note: >-
+      The image in part (1) and all of part (2), over every commutative ring and for a nonempty index set. The first declaration is about
+      the image of the special linear group in the projective general linear group, and the second says that the image of the projective
+      special linear group is the same. The last two declarations are the indices over the real numbers in part (4), more generally over
+      real closed fields. The indices over finite fields and over the rational numbers are not covered.
+    checked: 2026-12-27
+
+thm:orders-of-linear-groups:
+  - decl:
+      - card_linearIndependent
+      - Matrix.card_GL_field
+      - Matrix.card_SL_field
+      - Matrix.card_SL
+    match: partial
+    note: >-
+      Part (1) for at most n vectors, without the injective maps; part (2) for matrices, without the second form of the product and
+      without the bases; and the order of the special linear group in part (3). Mathlib has the order of the special linear group as a
+      quotient. The orders of the projective groups are not covered.
+    checked: 2026-12-27
+  - decl:
+      - TauCeti.natCard_linearIndependent
+      - TauCeti.natCard_GL
+      - TauCeti.natCard_linearEquiv_eq_natCard_GL
+      - Matrix.card_PGL_field
+      - Matrix.ProjectiveSpecialLinearGroup.card_mul_card_rootsOfUnity
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for every number of vectors; the second form of the product in part (2); the equality of the orders of GL(V) and of the
+      group of matrices in part (2); the order of the projective general linear group in part (3); and, over every commutative ring, the
+      formula that the order of the projective special linear group times the number of the n-th roots of unity is the order of the special
+      linear group. Part (4) follows with the number of the n-th roots of unity in a finite field, which is linked at the theorem on the
+      centres.
+    checked: 2026-12-27
+
+ex:small-linear-groups:
+  - decl:
+      - TauCeti.natCard_GL_fin_two
+      - TauCeti.natCard_SL_fin_two
+      - TauCeti.natCard_PGL_fin_two
+      - Matrix.ProjectiveSpecialLinearGroup.card_fin_two_zmod_two
+      - Matrix.ProjectiveSpecialLinearGroup.two_mul_card_fin_two_zmod_prime
+      - TauCeti.gl2MulEquivPermNonzeroVectors
+      - Matrix.det_eq_one_iff_of_mul_self_eq_one_fin_two
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are formulas for the orders of the groups of matrices of size 2 over a finite field, which give the
+      numbers in part (1) for GL, SL, and PGL. The next two give the numbers for PSL if q is a prime number. The sixth is the isomorphism
+      of part (2) with the group of the permutations of the three nonzero vectors. The last one is the first statement of part (3). The
+      order for PSL and q = 4, the group of matrices of size 3, the comparison of SL and PGL, and part (4) are not covered.
+    checked: 2026-12-27
+
+prop:polynomial-identities-on-invertible-matrices:
+  - decl:
+      - MvPolynomial.eq_of_eval_eq_on_gl
+      - Matrix.adjugate_mul_distrib
+    match: partial
+    note: >-
+      The first declaration is part (1) for one matrix: two polynomials over an infinite field that agree on the general linear group are
+      equal. The second one is the example in part (2), over every commutative ring. The case of several matrices, the general statement of
+      part (2), and part (3) are not covered.
+    checked: 2026-12-27
+
+def:classical-groups:
+  - decl: [Matrix.unitaryGroup, Matrix.specialUnitaryGroup, Matrix.orthogonalGroup,
+      Matrix.specialOrthogonalGroup, Matrix.mem_orthogonalGroup_iff', Matrix.J,
+      Matrix.symplecticGroup, SymplecticGroup.mem_iff']
+    match: definition
+    note: >-
+      Mathlib defines the groups as submonoids of the matrices with any finite set of
+      indices. Matrix.unitaryGroup is for commutative rings with an involution; for other
+      rings one takes unitary (Matrix n n S). The orthogonal groups are the unitary groups
+      for the trivial involution, and Matrix.mem_orthogonalGroup_iff' gives the condition
+      Aᵀ A = 1 of the page. Matrix.J has the blocks 0, -1, 1, 0, so it is minus the matrix J
+      of the page, and the symplectic group consists of the A with A J Aᵀ = J; it is the same
+      group, by SymplecticGroup.mem_iff'.
+    checked: 2026-12-27
+
+def:orthogonal-group-of-a-quadratic-form:
+  - decl: [TauCeti.QuadraticMap.orthogonalGroup, TauCeti.QuadraticMap.specialOrthogonalGroup]
+    source: tauceti
+    match: definition
+    note: >-
+      Both are subgroups of the group of the linear automorphisms, for quadratic maps with
+      values in any module, and the second one is defined by the determinant over every
+      commutative ring. The page defines SO(Q) only for modules with a finite basis and if 2
+      is not a zero divisor.
+    checked: 2026-12-27
+
+prop:rules-for-classical-groups:
+  - decl: [Matrix.mem_unitaryGroup_iff, Matrix.mem_unitaryGroup_iff',
+      Matrix.UnitaryGroup.inv_val, SymplecticGroup.coe_inv,
+      Matrix.transpose_mem_unitaryGroup_iff, Matrix.map_star_mem_unitaryGroup_iff,
+      SymplecticGroup.transpose_mem, SymplecticGroup.transpose_mem_iff,
+      SymplecticGroup.map_mem, Matrix.det_of_mem_unitary, Matrix.diagonal_mem_unitary,
+      Matrix.kronecker_mem_unitary]
+    match: partial
+    note: >-
+      The first four declarations are the inverses in (1), the next four are (2), and
+      SymplecticGroup.map_mem is (3) for the symplectic groups. The next two give the
+      determinant and the diagonal matrices of (4), and the last one is (5), over any
+      semiring with an involution. The rest of (3) and (4) and the compactness in (6) are
+      not among the declarations.
+    checked: 2026-12-27
+  - decl: [Matrix.map_mem_unitary, Matrix.coe_orthogonalGroup_inv,
+      TauCeti.det_mul_self_of_mem_orthogonalGroup,
+      TauCeti.det_eq_one_or_neg_one_of_mem_orthogonalGroup,
+      TauCeti.Matrix.isCompact_unitaryGroup, TauCeti.Matrix.isCompact_specialUnitaryGroup,
+      TauCeti.Matrix.isClosed_specialUnitaryGroup,
+      TauCeti.unitarySubgroupUnitsContinuousMulEquiv,
+      TauCeti.GLSpecialUnitary.continuousMulEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (3) for the unitary groups. The next three are the inverse in
+      (1) and the determinant in (4) for orthogonal matrices. The next three are (6) for
+      the topology of the space of matrices over the real or the complex numbers; for the
+      real numbers with the trivial involution they are about the orthogonal groups. The last
+      two say that the general linear group induces the same topology on the unitary and on
+      the special unitary group. The statement on the symplectic group in (6) is not among
+      the declarations.
+    checked: 2026-12-27
+
+prop:isometry-groups-of-standard-forms:
+  - decl: [LinearMap.isometryGroup, LinearMap.isometryGroup_smul,
+      TauCeti.BilinForm.isIsometry_iff_toMatrix, LinearMap.BilinForm.isometryGroupCongr,
+      Matrix.unitaryGroupOf, Matrix.unitaryGroupOf_one, Matrix.inv_mul_mul_mem_unitaryGroupOf,
+      Matrix.unitaryGroupOf.frameEquiv, Matrix.unitaryGroupOf.ofMatrix,
+      Matrix.mem_symplecticGroup_iff_forall_toBilin'_J,
+      Matrix.mem_orthogonalGroup_iff_dotProduct_mulVec,
+      TauCeti.QuadraticMap.polar_apply_of_mem_orthogonalGroup,
+      TauCeti.QuadraticMap.mem_orthogonalGroup_iff_polar,
+      TauCeti.QuadraticMap.orthogonalGroup_eq_isometryGroup_polarBilin,
+      QuadraticMap.IsometryEquiv.orthogonalGroupCongr,
+      QuadraticMap.IsometryEquiv.specialOrthogonalGroupCongr,
+      TauCeti.toMatrix_mem_orthogonalGroup_iff, TauCeti.standardOrthogonalGroupEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the isometry group of a sesquilinear form, for
+      variables that may both be semilinear, and the unit multiples in (3). The next two are
+      the criterion with the matrix in (1) and the conjugation in (3), for bilinear forms.
+      The group unitaryGroupOf A consists of the invertible g with g* A g = A; it is the
+      group of the page for the matrix Aᵀ, and the declarations about it are (2) for the
+      unitary groups, the conjugation in (3), which is the isomorphism frameEquiv, and the
+      last sentence of (1) for an invertible matrix A. The next two are (2) for the symplectic
+      and the orthogonal group. The next five are (4). The last two are the final statement
+      of (5), if multiplication by 2 is injective. The criterion in (5) for all
+      commutative rings and the isomorphism in (3) for nondegenerate alternating forms are
+      not among the declarations.
+    checked: 2026-12-27
+
+prop:symplectic-block-matrices:
+  - decl: [SymplecticGroup.fromBlocks_mem_iff, SymplecticGroup.inv_eq_symplectic_inv]
+    match: partial
+    note: >-
+      The first declaration is (1). The second one gives the inverse as -J Aᵀ J, which is the
+      block matrix in (2). Item (3) is not among the declarations.
+    checked: 2026-12-27
+  - decl: [Matrix.transpose_mul_J_mul_eq_det_smul, Matrix.mem_symplecticGroup_iff_det_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the first sentence of (3), for blocks indexed by a set with one element. The
+      statement that the groups are different for larger blocks is not among the declarations.
+    checked: 2026-12-27
+
+thm:determinant-of-symplectic-matrices:
+  - decl: SymplecticGroup.det_eq_one
+    match: partial
+    note: >-
+      This is the statement in (3) on the elements of the symplectic group, over every
+      commutative ring. Mathlib proves it by localisation and row operations, without the
+      Pfaffian. The Pfaffian in (1) and (2), other alternating matrices, and (4) are not
+      among the declarations.
+    checked: 2026-12-27
+  - decl: [Matrix.pfaffian, Matrix.pfaffian_map, Matrix.pfaffian_fin_two,
+      Matrix.pfaffian_fin_four,
+      Matrix.pfaffian_fromBlocks_offDiagonal,
+      Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero,
+      TauCeti.BilinForm.IsIsometry.det_eq_one_of_toMatrix_eq_J,
+      TauCeti.BilinForm.IsIsometry.det_eq_one_of_isAlt]
+    source: tauceti
+    match: partial
+    note: >-
+      The Pfaffian is defined there as a sum over perfect matchings; its square was not found
+      to be compared with the determinant, and (2) was not found. The first five declarations
+      are the definition, the compatibility with ring homomorphisms, the formulas for the
+      sizes 2 and 4, and the value for block matrices such as J. The sixth one says that the
+      determinant of an alternating matrix over a field is a square. The last two are (3) for
+      forms with the matrix J over a commutative ring and for nondegenerate alternating forms
+      over a field.
+    checked: 2026-12-27
+
+thm:orders-of-symplectic-groups:
+  - decl: [Matrix.card_symplecticGroup_field, LinearMap.BilinForm.IsAlt.card_symplecticFamily]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the order of the symplectic group in (3), in the second form.
+      The second one counts the families with the values of B of a symplectic basis, for any
+      number of pairs; for one pair this is (1), and for n pairs it is the number of the
+      symplectic bases in (3). Item (2) is not among the declarations.
+    checked: 2026-12-27
+
+prop:reflections-of-quadratic-forms:
+  - decl: [TauCeti.QuadraticMap.reflection, TauCeti.QuadraticMap.reflection_apply,
+      TauCeti.QuadraticMap.reflection_mem_orthogonalGroup,
+      TauCeti.QuadraticMap.reflection_mul_self, TauCeti.QuadraticMap.reflection_apply_self,
+      TauCeti.QuadraticMap.reflection_apply_of_polar_eq_zero,
+      TauCeti.QuadraticMap.reflection_smul_eq, TauCeti.QuadraticMap.reflectionOrthogonal,
+      TauCeti.QuadraticMap.mul_reflectionOrthogonal_mul_inv,
+      TauCeti.QuadraticMap.det_reflection,
+      TauCeti.QuadraticMap.orthogonalDet_eq_one_or_eq_neg_one,
+      TauCeti.QuadraticMap.range_orthogonalDet,
+      TauCeti.QuadraticMap.index_specialOrthogonalWithin,
+      TauCeti.QuadraticMap.reflection_sub_apply_eq_of_map_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first seven declarations are (1): the reflection, which is Mathlib's
+      Module.reflection for the linear form of the page, and its formula; the membership in
+      the orthogonal group; the square; the value at v; the fixed vectors; and the multiples
+      of v. The next one is the reflection as an element of the orthogonal group, and
+      mul_reflectionOrthogonal_mul_inv is (2). The next four are (3): the determinant of a
+      reflection for a module with a finite basis, the two possible values of the determinant,
+      the statement that both occur, and the index. The last one is (4).
+    checked: 2026-12-27
+
+thm:cartan-dieudonne:
+  - decl: [TauCeti.QuadraticMap.exists_reflectionOrthogonal_list_prod_eq,
+      TauCeti.QuadraticMap.subgroup_eq_top_of_reflection_mem,
+      TauCeti.QuadraticMap.closure_reflectionOrthogonal_eq_top,
+      TauCeti.QuadraticMap.det_list_prod_of_reflectionOrthogonal,
+      TauCeti.QuadraticMap.exists_even_reflectionOrthogonal_list_prod_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and the next two are its consequence that the
+      reflections generate the group. The last two are the determinant of a product of
+      reflections and the statement on SO(Q) in (2). The lower bound for the number of
+      reflections in (2) is not among the declarations.
+    checked: 2026-12-27
+  - decl: TauCeti.QuadraticMap.subgroup_eq_top_of_reflection_mem_of_nondegenerate_polarBilin
+    source: tauceti
+    match: related
+    note: >-
+      The reflections generate the orthogonal group over a field of any characteristic if the
+      polar form is nondegenerate, except for the sum of two hyperbolic planes over a field
+      with two elements. This exception is the form in item (5) of the example of the page.
+    checked: 2026-12-27
+
+ex:small-classical-groups:
+  - decl: [Matrix.of_mem_specialOrthogonalGroup_fin_two_iff,
+      Matrix.mem_specialOrthogonalGroup_fin_two_iff]
+    match: partial
+    note: >-
+      This is the description of the special orthogonal group of size 2 in (1).
+    checked: 2026-12-27
+  - decl: [Matrix.specialUnitaryGroup.star_eq_adjugate,
+      Matrix.specialUnitaryGroup.apply_one_one_and_apply_one_zero,
+      TauCeti.FiniteField.card_normOneSubgroup,
+      Quaternion.mem_specialUnitaryGroup_iff_exists_toComplexMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The second declaration says that the elements of the special unitary group of size 2
+      have the form in (1). The third one is the number q + 1 of the elements of the unitary
+      group of size 1 in (2). The converse in (1) is there only for the complex
+      numbers: the last declaration says that a complex matrix of size 2 is special unitary if
+      and only if it is the matrix of a unit quaternion. The other statements are not among
+      the declarations.
     checked: 2026-12-27

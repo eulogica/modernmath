@@ -520,6 +520,17 @@ prop:generically-ergodic-not-smooth:
       declarations do not take.
     checked: 2026-12-08
 
+lem:dense-orbits-gdelta:
+  - decl: [MulAction.isGδ_setOf_dense_orbit, MulAction.isTopologicallyTransitive_of_dense_orbit, MulAction.setOf_dense_orbit_mem_residual]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement, for actions of a group by continuous maps on a second countable space: the
+      points with a dense orbit form a Gδ set, and if there is one, then the action is topologically
+      transitive and this set is comeagre. In a Baire space it is therefore dense. That it is invariant
+      is not stated. The second statement, on properly generically ergodic actions, is not in Lean.
+    checked: 2026-12-27
+
 thm:mycielski:
   - decl: [Setoid.hasCantorAntichainOn_univ_of_isMeagre, TauCeti.mycielski]
     source: tauceti

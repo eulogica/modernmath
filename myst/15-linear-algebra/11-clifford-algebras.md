@@ -270,8 +270,8 @@ For a field $K$ of characteristic different from $2$ and nonzero $a,b\in K$ the 
 (sec-clifford-algebras-sums)=
 ## Orthogonal sums and the even part
 
-If $Q$ and $Q'$ are quadratic forms on $M$ and $M'$, then $(x,x')\mapsto Q(x)+Q'(x')$ is a quadratic form on $M\oplus M'$, the
-*orthogonal sum* $Q\perp Q'$. Its polar form has the value $P_Q(x,y)+P_{Q'}(x',y')$ at $(x,x')$ and $(y,y')$.
+If $Q$ and $Q'$ are quadratic forms on $M$ and $M'$, then their orthogonal sum $Q\perp Q'$ ({prf:ref}`def-quadratic-map`) is the
+quadratic form $(x,x')\mapsto Q(x)+Q'(x')$ on $M\oplus M'$. Its polar form has the value $P_Q(x,y)+P_{Q'}(x',y')$ at $(x,x')$ and $(y,y')$.
 
 :::{prf:theorem} Clifford algebra of an orthogonal sum
 :label: thm-clifford-algebra-orthogonal-sum
@@ -394,7 +394,9 @@ quaternions, where the units of each of them commute with those of the others (p
 it is the algebra of the quaternions, which is the last statement of
 {prf:ref}`prop-even-clifford-algebra`. According to Jacobson, Lipschitz applied these algebras to
 orthogonal groups for the first time in 1884, and the case $n=4$ appears in the work of Dirac (p.
-245 of {cite}`Jacobson1989`).
+245 of {cite}`Jacobson1989`). But two notes of Lipschitz of October 1880 already treat the
+transformations of a sum of squares into itself with units that anticommute and have the square
+$-1$ (pp. 619–621 and 660–664 of {cite}`Lipschitz1880`; [](#sec-lipschitz-pin-and-spin-groups)).
 
 The definition for a quadratic form on a module over a commutative ring, the universal property,
 and the basis follow Section 2.2 of the article of Bruinier {cite:p}`Bruinier2008`. Elman,
