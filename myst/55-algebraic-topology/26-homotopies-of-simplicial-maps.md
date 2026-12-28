@@ -288,7 +288,16 @@ joins them, and the resulting category is formed (Sections IV.1.1–IV.1.4 of
 {cite}`GabrielZisman1967`). In 1968 Segal observed that a morphism of functors gives a homotopy
 between the maps of the classifying spaces, and deduced that the classifying space of a category
 that is equivalent to a point is contractible (Proposition 2.1 and Section 3 of
-{cite}`Segal1968`).
+{cite}`Segal1968`). Riehl uses this argument for nerves of categories with an initial object
+(Section 8.5 of {cite}`Riehl2014`).
+
+Quillen proved in 1967 a theorem on the extension and lifting of homotopies in closed simplicial
+model categories, and deduced that a trivial cofibration between fibrant objects is a strong
+deformation retract (Section II.2, Proposition 4 and its Corollary of {cite}`Quillen1967`).
+Fritsch and Piccinini prove that a Kan fibration is a trivial fibration if it is a homotopy
+equivalence, and they obtain the criterion for contractible Kan complexes from this (Proposition
+4.5.14 and Corollary 4.5.15 of {cite}`FritschPiccinini1990`). Cisinski proves such statements for
+categories of presheaves with a cylinder functor (Section 2.4 of {cite}`Cisinski2019`).
 
 Goerss and Jardine introduce homotopies by the prism, also relative to a simplicial subset, and
 prove that homotopy is an equivalence relation for maps into a Kan complex by passing to a fibre

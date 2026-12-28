@@ -26,7 +26,7 @@ By Theorem~\ref{thm:boundary-horn-maps} the simplicial maps $\Lambda_1[2]\to X$ 
 
 \begin{proposition}[Elementary properties of quasicategories]\label{prop:quasicategory-properties}
 \uses{def:quasicategory, def:opposite-simplicial-set, def:filtered}
-\origin{\cite[Examples~1.4.0.3, 1.4.0.6, and~1.4.0.7 and Remark~1.4.0.9]{Kerodon}; \cite[p.~211, for the opposite]{Joyal2008}}
+\origin{\cite[Definition~4.8, for~(1)]{BoardmanVogt1973}; \cite[Section~15.2, p.~266, for products]{Riehl2014}; \cite[Propositions~1.5.4 and~1.5.8 and Example~1.5.5, for~(2) and~(3), and proof of Corollary~3.9.8, for filtered colimits]{Cisinski2019}; \cite[Example~1.4.0.7, for coproducts]{Kerodon}}
 \begin{enumerate}
 \item A simplicial set $X$ is a quasicategory if and only if the following holds for all integers $0<k<n$. If $(x_j)_{j\neq k}$ is a family of $(n-1)$-simplices of $X$, indexed by the elements $j\neq k$ of $[n]$, such that $d_ix_j=d_{j-1}x_i$ for all $i<j$ in $[n]\setminus\{k\}$, then there is $x\in X_n$ with $d_jx=x_j$ for all $j\neq k$.
 \item Every Kan complex is a quasicategory. In particular the singular simplicial set $\operatorname{Sing}T$ of a topological space $T$ is a quasicategory.
@@ -52,12 +52,13 @@ The horn $\Lambda_k[n]$ is a finite simplicial set by Proposition~\ref{prop:fini
 
 \begin{theorem}[Nerves and unique extensions]\label{thm:nerve-inner-horns}
 \uses{def:quasicategory, def:nerve-category}
-\origin{\cite[Proposition~1.1.2.2]{Lurie2009}; \cite[Proposition~1.3.4.1]{Kerodon}; \cite[Proposition~1.7, on nerves]{Joyal2008}}
+\origin{\cite[Proposition~1.1.2.2]{Lurie2009}; \cite[Propositions~1.4.11 and~1.4.13 and Example~1.5.3]{Cisinski2019}}
 A simplicial set $X$ is isomorphic to the nerve of a small category if and only if for all integers $0<k<n$ every simplicial map $\Lambda_k[n]\to X$ has exactly one extension $\Delta[n]\to X$. In particular, the nerve of every small category is a quasicategory.
 \end{theorem}
 
 \begin{proof}
 \uses{def:quasicategory, def:nerve-category, thm:nerve-segal-condition, prop:spine-maps, def:simplicial-spine, prop:boundary-union-of-facets, prop:maps-to-nerve, thm:boundary-horn-maps, prop:nerve-faces-degeneracies}
+\source{\cite[proof of Proposition~1.1.2.2, for the sufficiency]{Lurie2009}}
 \emph{Nerves.} Let $X=N\mathcal C$ and $0<k<n$, and let $g\colon\Lambda_k[n]\to N\mathcal C$ be a simplicial map. By Proposition~\ref{prop:boundary-union-of-facets}(1) the horn $\Lambda_k[n]$ contains the face spanned by a nonempty set $S\subseteq[n]$ if and only if $S\cup\{k\}\neq[n]$. So it contains the spine $\operatorname{Sp}[n]$. This is clear for $n=2$, since then $k=1$, and for $n\geq3$ we have $\{i-1,i,k\}\neq[n]$. By Theorem~\ref{thm:nerve-segal-condition} and Proposition~\ref{prop:spine-maps} there is exactly one simplex $x\colon\Delta[n]\to N\mathcal C$ that agrees with $g$ on $\operatorname{Sp}[n]$. So $g$ has at most one extension. It remains to show that $x$ agrees with $g$ on $\Lambda_k[n]$. By Proposition~\ref{prop:maps-to-nerve} it is enough to show that $x$ and $g$ have the same value on every edge of $\Lambda_k[n]$.
 
 For $n=2$ all nondegenerate edges of $\Lambda_1[2]$ belong to the spine. Let $n\geq3$. Then $\Lambda_k[n]$ contains the edge from $i$ to $j$ for all $i<j$ in $[n]$. We use induction on $j-i$. The case $j-i=1$ is clear. Let $j-i\geq2$. We choose $l$ with $i<l<j$, and we choose $l=k$ if $i<k<j$. Then $\{i,j,l,k\}\neq[n]$. Indeed, if $k<i$, then $0$ is not in this set, and if $k>j$, then $n$ is not in it. In all other cases the set has three elements. So $\Lambda_k[n]$ contains the face spanned by $\{i,l,j\}$, and by Proposition~\ref{prop:nerve-faces-degeneracies}(3) the value of $g$ on the edge from $i$ to $j$ is the composite in $\mathcal C$ of its values on the edges from $i$ to $l$ and from $l$ to $j$. The same is true for $x$, and the claim follows by induction.
@@ -103,7 +104,7 @@ So inverse data show that $s_0x$ is a composite of $e$ and $e'$ and that $s_0y$ 
 
 \begin{proposition}[Properties of isomorphisms in a quasicategory]\label{prop:quasicategory-isomorphisms}
 \uses{def:quasicategory-isomorphism, def:quasicategory, def:nerve-category, prop:homotopic-edges}
-\origin{\cite[Example~1.4.6.2, Remarks~1.4.6.3, 1.4.6.6, and~1.4.6.8, and Proposition~1.4.6.10]{Kerodon}; \cite[Proposition~1.14]{Joyal2008}; \cite[Definition~1.1.13]{RiehlVerity2022}}
+\origin{\cite[Definition~1.5.1, Proposition~1.5.4, Theorem~1.6.6, and Corollary~1.6.8]{Cisinski2019}; \cite[Lemma~1.1.12, Definition~1.1.13, and Section~1.1, p.~8]{RiehlVerity2022}}
 Let $e$ be a morphism from $x$ to $y$ in a quasicategory $X$.
 \begin{enumerate}
 \item The following properties are equivalent.
@@ -165,7 +166,7 @@ and the corresponding equalities hold for $(1,0,1)$. We apply $g$. The last stat
 
 \history
 
-Boardman and Vogt introduced the condition on inner horns in 1973 as the restricted Kan condition. They showed that the morphisms up to homotopy between algebras over a PROP are the edges of a simplicial class with this property, and they constructed its fundamental category, whose morphisms are the homotopy classes of edges \cite[Definition~4.8, Theorem~4.9, and Proposition~4.12]{BoardmanVogt1973}. Cordier and Porter speak of weak Kan complexes \cite[Section~2, p.~74]{CordierPorter1986}. Joyal gave these simplicial sets the name quasi-categories and extended a large part of category theory to them. His lectures treat the nerve, the homotopy category, and the isomorphisms in a quasicategory in the first chapter \cite[Definition~1.5, Propositions~1.7 and~1.14, and Definition~1.12]{Joyal2008}. Lurie calls them $\infty$-categories and characterises nerves by the uniqueness of the extensions \cite[Proposition~1.1.2.2 and Definition~1.1.2.4]{Lurie2009}. The elementary theory is explained in detail in \cite[Sections~1.3.4 and~1.4]{Kerodon}.
+Boardman and Vogt introduced the condition on inner horns in 1973 as the restricted Kan condition. They showed that the morphisms up to homotopy between algebras over a PROP are the edges of a simplicial class with this property, and they constructed its fundamental category, whose morphisms are the homotopy classes of edges \cite[Definition~4.8, Theorem~4.9, and Proposition~4.12]{BoardmanVogt1973}. Cordier and Porter speak of weak Kan complexes \cite[Section~2, p.~74]{CordierPorter1986}. Joyal gave these simplicial sets the name quasi-categories and extended a large part of category theory to them. His lectures treat the nerve, the homotopy category, and the isomorphisms in a quasicategory in the first chapter \cite[Definition~1.5, Propositions~1.7 and~1.14, and Definition~1.12]{Joyal2008}. Lurie calls them $\infty$-categories and characterises nerves by the uniqueness of the extensions \cite[Proposition~1.1.2.2 and Definition~1.1.2.4]{Lurie2009}. Cisinski's book also speaks of $\infty$-categories. It characterises nerves in the same way and shows that the isomorphisms are the morphisms with an inverse \cite[Proposition~1.4.13, Definition~1.5.1, and Corollary~1.6.8]{Cisinski2019}. Riehl obtains products of quasicategories from the closure properties of lifting problems \cite[Section~15.2]{Riehl2014}. The elementary theory is explained in detail in \cite[Sections~1.3.4 and~1.4]{Kerodon}.
 
 By a theorem of Joyal a quasicategory is a Kan complex if and only if its homotopy category is a groupoid \cite[Proposition~1.2.5.1]{Lurie2009}, \cite[Corollary~1.1.15]{RiehlVerity2022}. It follows that every isomorphism in a quasicategory $X$ is the value on $(0,1)$ of a simplicial map $J\to X$, which is a converse of Proposition~\ref{prop:walking-isomorphism}(3) \cite[Corollary~1.1.16]{RiehlVerity2022}.
 

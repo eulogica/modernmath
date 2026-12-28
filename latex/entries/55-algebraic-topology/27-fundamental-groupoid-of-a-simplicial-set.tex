@@ -73,7 +73,7 @@ Let $X$ be a simplicial set.
 
 \begin{theorem}[Homotopy invariance]\label{thm:simplicial-fundamental-groupoid-homotopy}
 \uses{def:simplicial-fundamental-groupoid, def:simplicial-homotopy, def:simplicial-homotopy-equivalence, def:simplicial-connected-components, def:equivalence-of-categories}
-\origin{\cite[Remark~3.1.7.5]{Kerodon}}
+\origin{\cite[Section~II.7.3, for $\pi_0$ in (3)]{GabrielZisman1967}; \cite[p.~78, Lemma~1, for (1) and (2), as a case of the interchange law in a simplicially enriched category]{CordierPorter1986}; \cite[proof of Theorem~III.1.1, for the equivalence of categories in (3)]{GoerssJardine2009}}
 Let $f,g\colon X\to Y$ be simplicial maps.
 \begin{enumerate}
 \item Let $h$ be a homotopy from $f$ to $g$. For a vertex $x$ of $X$ let $h_x=h(s_0x,\mathrm{id}_{[1]})$, an edge of $Y$ from $f(x)$ to $g(x)$. The morphisms $[h_x]$ are the components of an isomorphism of functors $\Pi f\Rightarrow\Pi g$. If $h$ is relative to a simplicial subset that contains $x$, then $[h_x]$ is an identity morphism.
@@ -123,7 +123,7 @@ The bijection from the last set to the first is the composition with $Q\times Q$
 
 \begin{proposition}[Homotopic edges]\label{prop:homotopic-edges}
 \uses{def:simplicial-set, def:simplicial-homotopy}
-\origin{\cite[Propositions~1.4.3.5 and~1.4.3.6 and Corollary~1.4.3.7]{Kerodon}}
+\origin{\cite[Lemma~4.11 and Proposition~4.12 with its proof, pp.~104--106, for (1) and~(2), if all inner horns have fillers]{BoardmanVogt1973}; \cite[Proposition~1.2.3.5 and Remark~1.2.3.6, for (1) and~(2) in $\infty$-categories]{Lurie2009}; \cite[Lemma~1.6.4 and Proposition~3.7.2, for $\infty$-categories]{Cisinski2019}}
 Let $X$ be a simplicial set such that every simplicial map $\Lambda_k[n]\to X$ with $(n,k)\in\{(2,1),(3,1),(3,2)\}$ has an extension to $\Delta[n]$. This is the case for example if $X$ is a Kan complex. Let $x$ and $y$ be vertices of $X$, and let $e$ and $e'$ be edges from $x$ to $y$. The following properties are equivalent.
 \begin{enumerate}
 \item There is $w\in X_2$ with $d_0w=s_0y$, $d_1w=e'$, and $d_2w=e$.
@@ -135,6 +135,7 @@ If they hold, then the edges $e$ and $e'$ are called \emph{homotopic}. This is a
 
 \begin{proof}
 \uses{def:simplicial-set, def:simplicial-homotopy, thm:boundary-horn-maps, thm:prism-filtration, prop:simplicial-identities}
+\source{\cite[Propositions~1.4.3.5 and~1.4.3.6 and Corollary~1.4.3.7]{Kerodon}}
 We write $(a_0,a_1,a_2)$ for a $2$-simplex $w$ with $d_iw=a_i$. Let $z$ be a $3$-simplex with the vertices $0,\dots,3$, and let $a_{ij}$ be its edge from $i$ to $j$. By Proposition~\ref{prop:simplicial-identities} its faces are
 \[
 \begin{aligned}
@@ -169,7 +170,7 @@ with an edge $c$ from $x$ to $y$. If there is such a pair, then $e\,L\,c$ and $e
 
 \begin{theorem}[The homotopy category and single edges]\label{thm:homotopy-category-inner-horns}
 \uses{def:homotopy-category-simplicial-set, prop:homotopic-edges}
-\origin{\cite[Propositions~1.4.5.2 and~1.4.5.7]{Kerodon}}
+\origin{\cite[Proposition~4.12 with its proof, pp.~104--106, if all inner horns have fillers]{BoardmanVogt1973}; \cite[Propositions~1.2.3.7--1.2.3.9, for (1) in $\infty$-categories]{Lurie2009}; \cite[Theorem~1.6.6 with its proof, for $\infty$-categories]{Cisinski2019}; \cite[Lemma~1.1.12, for $\infty$-categories]{RiehlVerity2022}}
 Let $X$ be a simplicial set as in Proposition~\ref{prop:homotopic-edges}.
 \begin{enumerate}
 \item Every morphism from $x$ to $y$ in $hX$ is of the form $[e]$ with an edge $e$ from $x$ to $y$. Two edges $e$ and $e'$ from $x$ to $y$ give the same morphism of $hX$ if and only if they are homotopic.
@@ -224,7 +225,7 @@ Therefore $hK$ is a groupoid, and the identity functor of $hK$ has the universal
 
 \begin{theorem}[Fundamental groupoid of a topological space]\label{thm:singular-fundamental-groupoid}
 \uses{def:simplicial-fundamental-groupoid, def:fundamental-groupoid, def:simplicial-set, prop:singular-connected-components}
-\origin{\cite[Examples~1.4.3.3 and~1.4.5.5]{Kerodon}}
+\origin{\cite[Appendix~I, Section~3.3, p.~147]{GabrielZisman1967}; \cite[proof of Theorem~III.1.1, for $T=|X|$]{GoerssJardine2009}; \cite[Example~1.6.9]{Cisinski2019}}
 Let $T$ be a topological space. We regard the paths in $T$ as the edges of $\operatorname{Sing}T$, as in Proposition~\ref{prop:singular-connected-components}. There is an isomorphism of categories
 \[
 \Pi(T)\to\Pi(\operatorname{Sing}T)
@@ -247,9 +248,11 @@ Let $\gamma$ be a path from $x$ to $y$ and $\delta$ a path from $y$ to $z$. The 
 
 \history
 
-Gabriel and Zisman introduced this groupoid in 1967 under the name Poincar\'e groupoid. They describe it by generators and relations, prove that it is left adjoint to the nerve of groupoids and commutes with finite products, and deduce a theorem on amalgamated sums \cite[Section~II.7]{GabrielZisman1967}. Goerss and Jardine construct the fundamental groupoid of a Kan complex from homotopy classes of edges, and compare several definitions of the fundamental groupoid of an arbitrary simplicial set \cite[Section~I.8]{GoerssJardine2009}.
+Gabriel and Zisman introduced this groupoid in 1967 under the name Poincar\'e groupoid. They describe it by generators and relations, prove that it is left adjoint to the nerve of groupoids and commutes with finite products, and deduce a theorem on amalgamated sums \cite[Section~II.7]{GabrielZisman1967}. Goerss and Jardine construct the fundamental groupoid of a Kan complex from homotopy classes of edges, and compare several definitions of the fundamental groupoid of an arbitrary simplicial set \cite[Sections~I.8 and~III.1]{GoerssJardine2009}. Cordier and Porter form a $2$-category from a simplicially enriched category by the fundamental groupoids of its simplicial sets of morphisms \cite[p.~78]{CordierPorter1986}.
 
-Lurie treats homotopies of edges for simplicial sets with fillers of inner horns and obtains the homotopy category from them. For singular simplicial sets this gives the fundamental groupoid of the topological space \cite[Sections~1.4.3 and~1.4.5]{Kerodon}. The invariance under homotopy equivalences of Kan complexes is stated in \cite[Remark~3.1.7.5]{Kerodon}.
+Boardman and Vogt proved in 1973 that the homotopy classes of edges are the morphisms of a category if all inner horns have fillers. They called it the fundamental category \cite[Definition~4.8, Lemma~4.11, and Proposition~4.12]{BoardmanVogt1973}. The books of Lurie \cite[Section~1.2.3]{Lurie2009}, Cisinski \cite[Section~1.6]{Cisinski2019}, and Riehl and Verity \cite[Lemma~1.1.12]{RiehlVerity2022} give this description for $\infty$-categories.
+
+In a later text Lurie treats homotopies of edges in $\infty$-categories and obtains the homotopy category from them. For singular simplicial sets this gives the fundamental groupoid of the topological space \cite[Sections~1.4.3 and~1.4.5]{Kerodon}. The invariance under homotopy equivalences of Kan complexes is stated in \cite[Remark~3.1.7.5]{Kerodon}.
 
 % formalisation-note
 

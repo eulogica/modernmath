@@ -146,8 +146,10 @@ boundary (Lemma 2.17 of {cite}`Moss2020`). It uses pairings to show that a simpl
 included into its image under a functor of Kan by a strong anodyne extension, and it derives the
 model category of simplicial sets from this (Sections 3 and 4 of {cite}`Moss2020`). Moss remarks
 that regular pairings are essentially a special case of Forman's discrete vector fields on CW
-complexes (Section 1 of {cite}`Moss2020`). Lurie shows that the inclusion of a vertex into a
-standard simplex is anodyne (Example 3.1.2.5 of {cite}`Kerodon`).
+complexes (Section 1 of {cite}`Moss2020`). Fritsch and Piccinini show that the union of some, but
+not all, facets of a standard simplex is included into the simplex by an anodyne extension
+(Section 4.5, Example 3, p. 173 of {cite}`FritschPiccinini1990`). Lurie shows that the inclusion
+of a vertex into a standard simplex is anodyne (Example 3.1.2.5 of {cite}`Kerodon`).
 
 % formalisation-note
 

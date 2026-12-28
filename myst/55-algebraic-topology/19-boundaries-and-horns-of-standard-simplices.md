@@ -265,15 +265,21 @@ out of a horn is a tuple of simplices with compatible faces, and they show that 
 set is the colimit of its simplices (Example I.1.7, Lemma I.2.1, Lemma I.3.1, and Corollary I.3.2
 of {cite}`GoerssJardine2009`).
 
+Fritsch and Piccinini compute limits and colimits of simplicial sets levelwise and show that a
+simplicial set is the colimit of the standard simplices that belong to its simplices (Section 4.2
+of {cite}`FritschPiccinini1990`). They describe a horn in a simplicial set by the family of its
+faces, and they consider the relation of being a face on the set of nondegenerate simplices (pp.
+171 and 219 of {cite}`FritschPiccinini1990`).
+
 Cisinski writes the boundary and the horns as unions of the faces that are spanned by proper
 subsets of the vertices (Section 1.4.5 of {cite}`Cisinski2019`). Lurie proves the description of
-simplicial maps out of boundaries and out of horns, and lets the simplicial subsets of a
-standard simplex correspond to the downward closed families of nonempty sets of vertices
-(Propositions 1.1.4.13 and 1.2.4.7, and Exercise 1.2.3.9 of {cite}`Kerodon`). The same work
-computes limits and colimits levelwise (Remark 1.1.0.8 of {cite}`Kerodon`), introduces the
-category of simplices (Construction 1.1.3.9 and Remark 1.1.3.13 of {cite}`Kerodon`), and describes
-the opposite of a simplicial set through its face and degeneracy operators (Construction 1.4.2.2
-and Remark 1.4.2.3 of {cite}`Kerodon`).
+simplicial maps out of boundaries and out of horns, and lets the simplicial subsets of a standard
+simplex correspond to the downward closed families of nonempty sets of vertices (Propositions
+1.1.4.13 and 1.2.4.7, and Exercise 1.2.3.9 of {cite}`Kerodon`). The same work computes limits and
+colimits levelwise (Remark 1.1.0.8 of {cite}`Kerodon`), introduces the category of simplices
+(Construction 1.1.3.9 and Remark 1.1.3.13 of {cite}`Kerodon`), and describes the opposite of a
+simplicial set through its face and degeneracy operators (Construction 1.4.2.2 and Remark 1.4.2.3
+of {cite}`Kerodon`).
 
 % formalisation-note
 

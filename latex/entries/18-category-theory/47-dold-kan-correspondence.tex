@@ -61,7 +61,7 @@ A chain map commutes with the morphisms $u^\sharp$, so it gives a morphism of si
 
 \begin{theorem}[Dold--Kan correspondence]\label{thm:dold-kan}
 \uses{def:dold-kan-functor, prop:dold-kan-functor, def:normalised-chain-complex, lem:normalisation-projector, def:equivalence-of-categories, def:abelian-category, def:additive-category, def:split-idempotent}
-\origin{\cite[Satz~3.6]{DoldPuppe1961}; \cite[Theorem~8.4.1]{Weibel1994}; \cite[Corollary~III.2.3 and Theorem~III.2.5]{GoerssJardine2009}; \cite[Theorem~2.5.6.1 and Remark~2.5.6.2]{Kerodon}; \cite[Tag~019G]{StacksProject}}
+\origin{\cite[Satz~3.6, for abelian categories]{DoldPuppe1961}; \cite[Theorem~8.4.1, for abelian categories]{Weibel1994}; \cite[Corollary~III.2.3 and Theorem~III.2.5, for abelian groups and for abelian categories]{GoerssJardine2009}}
 Let $\mathcal A$ be an additive category in which every idempotent splits, that is, for every morphism $e\colon A\to A$ with $ee=e$ there are morphisms $\iota\colon E\to A$ and $\pi\colon A\to E$ with $\pi\iota=\mathrm{id}$ and $\iota\pi=e$. For a simplicial object $X$ of $\mathcal A$ we choose such morphisms $\iota_n\colon N_n(X)\to X_n$ and $\pi_n\colon X_n\to N_n(X)$ for the projectors $P_n$ of Lemma~\ref{lem:normalisation-projector}.
 \begin{enumerate}
 \item The objects $N_n(X)$ with the differentials $\pi_{n-1}d_0\iota_n$ form a chain complex $N(X)$. A morphism $f\colon X\to Y$ gives the chain map $N(f)$ with the components $\pi_nf_n\iota_n$. So $N$ is a functor from the category of simplicial objects of $\mathcal A$ to the category of the chain complexes $(C_n)_{n\geq0}$ in $\mathcal A$.
@@ -130,7 +130,7 @@ Let $n\geq1$, and let $w=s_na+s_{n-1}b$. Then $d_{n+1}w=a$, $d_nw=a+b$, $d_{n-1}
 
 \begin{corollary}[Simplicial Eilenberg--Mac Lane objects]\label{cor:simplicial-eilenberg-maclane}
 \uses{def:dold-kan-functor, def:simplicial-homotopy-groups, def:simplicial-set, def:degenerate-simplex}
-\origin{\cite[Exercise~8.4.4]{Weibel1994}; \cite[Construction~2.5.6.9 and Corollary~2.5.6.13]{Kerodon}; \cite[Theorem~III.2.19 and its proof]{GoerssJardine2009}}
+\origin{\cite[Lemma~8.2.8 and Exercise~8.4.4, for~(1)]{Weibel1994}; \cite[p.~163 and Theorem~III.2.19 with its proof, for~(2)]{GoerssJardine2009}}
 Let $B$ be an abelian group and $n\geq0$. Let $K(B,n)=\Gamma(B[n])$. This simplicial abelian group is called an \emph{Eilenberg--Mac Lane object}.
 \begin{enumerate}
 \item $K(B,n)$ is a Kan complex. There is a bijection $\pi_n(K(B,n),0)\cong B$, and it is an isomorphism of groups if $n\geq1$. For $i\geq0$ with $i\neq n$ the set $\pi_i(K(B,n),0)$ has only one element.

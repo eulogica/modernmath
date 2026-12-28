@@ -227,8 +227,19 @@ Proposition 2.24 of {cite}`Joyal2008`. The retraction in its proof is taken from
 $(\partial\Delta[m]\times\Delta[2])\cup(\Delta[m]\times\Lambda_1[2])$ into
 $\Delta[m]\times\Delta[2]$ generate all inner anodyne extensions (Proposition 2.3.2.1 of
 {cite}`Lurie2009`). A detailed account is given in Sections 1.5.6, 1.5.7, and 4.1 of
-{cite}`Kerodon`. The pairings of {prf:ref}`thm-inner-pairings` are those of
-[](#sec-simplicial-pairings). The restriction to inner horns is taken from Mathlib.
+{cite}`Kerodon`.
+
+Joyal and Tierney quote the weak factorisation system and the statement on the spine of a simplex
+from Joyal's work (Propositions 1.11 and 1.12 and Lemma 1.21 of {cite}`JoyalTierney2007`). The
+factorisation is a case of the small object argument (Theorem 2.1.14 of {cite}`Hovey1999`). The
+results on function complexes are also treated by Riehl (Section 15.2 of {cite}`Riehl2014`) and by
+Cisinski (Section 3.2 of {cite}`Cisinski2019`), who proves that the inclusion of the spine is an
+inner anodyne extension (Proposition 3.7.4 of {cite}`Cisinski2019`). Riehl and Verity note that
+this inclusion is obtained from the inner horn inclusions without retracts (footnote on pp.
+539–540 of {cite}`RiehlVerity2022`).
+
+The pairings of {prf:ref}`thm-inner-pairings` are those of [](#sec-simplicial-pairings). The
+restriction to inner horns is taken from Mathlib.
 
 % formalisation-note
 

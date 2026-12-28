@@ -4275,12 +4275,12 @@ prop:dold-kan-functor:
     checked: 2026-12-28
 
 thm:dold-kan:
-  - decl: [CategoryTheory.Idempotents.DoldKan.equivalence, CategoryTheory.Abelian.DoldKan.equivalence]
+  - decl: [CategoryTheory.Idempotents.DoldKan.equivalence, CategoryTheory.Abelian.DoldKan.equivalence, CategoryTheory.Preadditive.DoldKan.equivalence]
     match: partial
     note: >-
       The equivalence of categories. The first declaration is for additive categories in which idempotents split. The second one is for abelian categories, with
-      the functor of the normalised complex. The explicit formulas of the isomorphisms in (2) and (3) are not part of the Lean
-      statements.
+      the functor of the normalised complex. The third one is for all additive categories, but between the idempotent completions of
+      the two categories. The explicit formulas of the isomorphisms in (2) and (3) are not part of the Lean statements.
     checked: 2026-12-28
 
 def:model-category:

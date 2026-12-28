@@ -172,7 +172,7 @@ On $N_n(X)$ the differential of $K(X)$ is $d_0$. It maps $N_n(X)$ to $N_{n-1}(X)
 
 \begin{theorem}[Normalisation theorem]\label{thm:normalisation}
 \uses{def:normalised-chain-complex, def:chain-homotopy}
-\origin{\cite[Lemma~8.3.7 and Theorem~8.3.8]{Weibel1994}; \cite[(3.20), (3.21), Satz~3.22, and~3.24]{DoldPuppe1961}; \cite[Theorems~III.2.1, III.2.4, and~III.2.5]{GoerssJardine2009}; \cite[Remark~2.5.5.12 and Propositions~2.5.6.17 and~2.5.6.21]{Kerodon}}
+\origin{\cite[(3.20), (3.21), Satz~3.22, and~3.24]{DoldPuppe1961}; \cite[Lemma~8.3.7 and Theorem~8.3.8, for the decomposition and the homology]{Weibel1994}; \cite[Theorems~III.2.1, III.2.4, and~III.2.5]{GoerssJardine2009}}
 Let $X$ be a simplicial object of an abelian category.
 \begin{enumerate}
 \item We have $K(X)=N(X)\oplus D(X)$.
@@ -183,6 +183,7 @@ Let $X$ be a simplicial object of an abelian category.
 
 \begin{proof}
 \uses{def:normalised-chain-complex, lem:normalisation-projector, lem:normalisation-homotopy, def:chain-homotopy, def:simplicial-object}
+\source{\cite[proof of Satz~3.22, for the projector]{DoldPuppe1961}}
 (1) Let $P$ be as in Lemma~\ref{lem:normalisation-projector}. Since $P_n$ is idempotent, $X_n$ is the direct sum of the image and of the kernel of $P_n$, and the kernel of $P_n$ is the image of $1-P_n$. The image of $P_n$ is contained in $N_n(X)$, since $d_iP_n=0$ for $i\geq1$. Conversely $1-P_n=\sum_ir_id_i$ vanishes on $N_n(X)$, so $N_n(X)$ is contained in the image of $P_n$. The image of $1-P_n=\sum_js_jq_j$ is contained in $D_n(X)$, and $D_n(X)$ is contained in the kernel of $P_n$, since $P_ns_j=0$. So $X_n=N_n(X)\oplus D_n(X)$ for all $n$.
 
 (2) By (1) the morphisms $P_n$ give a chain map $p\colon K(X)\to N(X)$. Let $i\colon N(X)\to K(X)$ be the inclusion. Then $pi=\mathrm{id}$ and $ip=P$, and $P$ is homotopic to the identity by Lemma~\ref{lem:normalisation-homotopy}. So $i$ is a chain homotopy equivalence. By (1) the composite of $i$ and the projection onto $K(X)/D(X)$ is an isomorphism, so this projection is a chain homotopy equivalence too.

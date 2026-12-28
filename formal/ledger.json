@@ -26795,6 +26795,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Preadditive.DoldKan.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "thm:dold-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Preadditive.mono_iff_cancel_zero",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Preadditive/Basic.lean",
@@ -49145,6 +49158,32 @@
   "line": 44,
   "labels": [
    "thm:order-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DeltaGenerated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Category/DeltaGenerated.lean",
+  "kind": "abbrev",
+  "line": 39,
+  "labels": [
+   "thm:generated-spaces-coreflective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DeltaGenerated.coreflectorAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Category/DeltaGenerated.lean",
+  "kind": "abbrev",
+  "line": 66,
+  "labels": [
+   "thm:generated-spaces-coreflective"
   ],
   "sha256": null,
   "group": 2,
@@ -200616,6 +200655,19 @@
   "line": 38,
   "labels": [
    "prop:singular-homology-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.toDeltaGenerated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Category/DeltaGenerated.lean",
+  "kind": "abbrev",
+  "line": 43,
+  "labels": [
+   "thm:generated-spaces-coreflective"
   ],
   "sha256": null,
   "group": 2,
