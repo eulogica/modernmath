@@ -69,11 +69,15 @@
       [acts ergodically](37-dynamical-systems/57-ergodic-group-actions) if the space cannot be
       divided into two invariant sets of positive measure, and the
       [ergodic decomposition](37-dynamical-systems/58-ergodic-components-of-actions) exists
-      for the actions of countable groups and of Polish groups. The actions that preserve a
-      measure are [classified](37-dynamical-systems/01-measure-preserving-classification) up
-      to conjugacy or orbit equivalence. This sub-area is also for homogeneous flows,
-      cocycles, entropy, and the relations of ergodic theory with number theory, probability
-      theory, and operator algebras.
+      for the actions of countable groups and of Polish groups. Two actions are compared by
+      [factor maps](37-dynamical-systems/74-factors-of-actions), by
+      [relatively independent products](37-dynamical-systems/75-relatively-independent-products)
+      over a common factor, and by [joinings](37-dynamical-systems/76-joinings), the invariant
+      measures on the product with the given marginals. The actions that preserve a measure
+      are [classified](37-dynamical-systems/01-measure-preserving-classification) up to
+      conjugacy or orbit equivalence. This sub-area is also for homogeneous flows, cocycles,
+      entropy, and the relations of ergodic theory with number theory, probability theory, and
+      operator algebras.
   start:
     - heading: Measure-preserving maps
       entries:

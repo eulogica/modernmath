@@ -12433,6 +12433,14 @@
    "start": 117,
    "kind": "theorem"
   },
+  "MeasureTheory.exists_measurableSet_mapsTo_smul_of_ae": {
+   "file": "TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+   "module": "TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving",
+   "line": 96,
+   "end": 115,
+   "start": 90,
+   "kind": "theorem"
+  },
   "MellinConvergent.ae_eq_of_mellin_eq_on_verticalLine": {
    "file": "TauCeti/Analysis/MellinTransform/Uniqueness.lean",
    "module": "TauCeti.Analysis.MellinTransform.Uniqueness",
@@ -25628,12 +25636,52 @@
    "start": 81,
    "kind": "structure"
   },
+  "TauCeti.IsFactorMapSMul.ae_map_smul_factorDisintegration": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Disintegration",
+   "line": 143,
+   "end": 176,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.comp": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 135,
+   "end": 138,
+   "start": 133,
+   "kind": "theorem"
+  },
   "TauCeti.IsFactorMapSMul.ergodicSMul": {
    "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
    "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
    "line": 199,
    "end": 202,
    "start": 194,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.fst": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 246,
+   "end": 248,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.id": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 108,
+   "end": 109,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.isJoiningSMul_relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 312,
+   "end": 316,
+   "start": 307,
    "kind": "theorem"
   },
   "TauCeti.IsFactorMapSMul.isMixingOfOrderSMul": {
@@ -25644,6 +25692,14 @@
    "start": 276,
    "kind": "theorem"
   },
+  "TauCeti.IsFactorMapSMul.measurableSet_aeSMulInvariants_preimage_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Descent.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Descent",
+   "line": 53,
+   "end": 62,
+   "start": 48,
+   "kind": "theorem"
+  },
   "TauCeti.IsFactorMapSMul.mixingAlong": {
    "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
    "module": "TauCeti.Dynamics.Ergodic.Action.Mixing",
@@ -25652,12 +25708,76 @@
    "start": 174,
    "kind": "theorem"
   },
+  "TauCeti.IsFactorMapSMul.of_measurableEquiv_symm": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 120,
+   "end": 123,
+   "start": 117,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.of_smul_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 153,
+   "end": 160,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.of_subgroupClosure_eq_top": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Generators.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Generators",
+   "line": 89,
+   "end": 102,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.of_submonoidClosure_eq_top": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Generators.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Generators",
+   "line": 64,
+   "end": 79,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.prodMap": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 234,
+   "end": 240,
+   "start": 231,
+   "kind": "theorem"
+  },
   "TauCeti.IsFactorMapSMul.smulInvariantMeasure": {
    "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
    "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
    "line": 166,
    "end": 176,
    "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.smulInvariantMeasure_relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 300,
+   "end": 305,
+   "start": 296,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.snd": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 254,
+   "end": 256,
+   "start": 250,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.toPUnit": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 144,
+   "end": 146,
+   "start": 140,
    "kind": "theorem"
   },
   "TauCeti.IsFunctionField.ratFunc": {
@@ -25802,6 +25922,110 @@
    "line": 485,
    "end": 488,
    "start": 484,
+   "kind": "theorem"
+  },
+  "TauCeti.IsIsomorphicModNullSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull",
+   "line": 103,
+   "end": 105,
+   "start": 100,
+   "kind": "def"
+  },
+  "TauCeti.IsIsomorphicModNullSMul.ergodicSMul_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull",
+   "line": 265,
+   "end": 268,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "TauCeti.IsIsomorphicModNullSMul.refl": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull",
+   "line": 245,
+   "end": 246,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "TauCeti.IsIsomorphicModNullSMul.symm": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull",
+   "line": 250,
+   "end": 252,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "TauCeti.IsIsomorphicModNullSMul.trans": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull",
+   "line": 256,
+   "end": 260,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "TauCeti.IsIsomorphismModNullSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull",
+   "line": 83,
+   "end": 92,
+   "start": 80,
+   "kind": "structure"
+  },
+  "TauCeti.IsJoiningSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining",
+   "line": 71,
+   "end": 76,
+   "start": 68,
+   "kind": "structure"
+  },
+  "TauCeti.IsJoiningSMul.graphPlan": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining",
+   "line": 149,
+   "end": 157,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "TauCeti.IsJoiningSMul.isFactorMapSMul_fst": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining",
+   "line": 91,
+   "end": 92,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.IsJoiningSMul.isFactorMapSMul_snd": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining",
+   "line": 97,
+   "end": 98,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.IsJoiningSMul.map_prodMap": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining",
+   "line": 125,
+   "end": 141,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "TauCeti.IsJoiningSMul.prod": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining",
+   "line": 103,
+   "end": 107,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.IsJoiningSMul.swap": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining",
+   "line": 113,
+   "end": 117,
+   "start": 109,
    "kind": "theorem"
   },
   "TauCeti.IsKernelCokernelPair": {
@@ -27290,6 +27514,30 @@
    "line": 709,
    "end": 714,
    "start": 706,
+   "kind": "theorem"
+  },
+  "TauCeti.MeasureEntropyExamples.measurePreserving_shift_fairBernoulli": {
+   "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Bernoulli.lean",
+   "module": "TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli",
+   "line": 50,
+   "end": 52,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "TauCeti.MeasureEntropyExamples.not_measurePreserving_prodMap_shift_relativeSelfJoining": {
+   "file": "TauCeti/Examples/Dynamics/Ergodic/RelativeProductShift.lean",
+   "module": "TauCeti.Examples.Dynamics.Ergodic.RelativeProductShift",
+   "line": 93,
+   "end": 104,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.MeasureEntropyExamples.relativeSelfJoining_shift_setOf_ne": {
+   "file": "TauCeti/Examples/Dynamics/Ergodic/RelativeProductShift.lean",
+   "module": "TauCeti.Examples.Dynamics.Ergodic.RelativeProductShift",
+   "line": 83,
+   "end": 87,
+   "start": 81,
    "kind": "theorem"
   },
   "TauCeti.MeasureTheory.campanatoSeminormPow": {
@@ -37364,6 +37612,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "TauCeti.ae_ae_factorDisintegration": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Disintegration",
+   "line": 115,
+   "end": 118,
+   "start": 113,
+   "kind": "theorem"
+  },
   "TauCeti.ae_eq_actionComponentKernel_of_indicator": {
    "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
    "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
@@ -37378,6 +37634,14 @@
    "line": 105,
    "end": 110,
    "start": 103,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_eq_factorDisintegration": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Disintegration",
+   "line": 123,
+   "end": 128,
+   "start": 120,
    "kind": "theorem"
   },
   "TauCeti.ae_eq_of_separating_tests": {
@@ -37402,6 +37666,14 @@
    "line": 202,
    "end": 205,
    "start": 200,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 144,
+   "end": 154,
+   "start": 142,
    "kind": "theorem"
   },
   "TauCeti.ae_setIntegral_ballGreenKernel_eq": {
@@ -38484,6 +38756,14 @@
    "start": 120,
    "kind": "theorem"
   },
+  "TauCeti.convex_setOf_isJoiningSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining/Compact.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining.Compact",
+   "line": 53,
+   "end": 56,
+   "start": 49,
+   "kind": "theorem"
+  },
   "TauCeti.convex_setOf_measurePreserving": {
    "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean",
    "module": "TauCeti.Dynamics.Ergodic.InvariantProbabilities",
@@ -39458,6 +39738,14 @@
    "line": 100,
    "end": 111,
    "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_graphPlan_iff": {
+   "file": "TauCeti/MeasureTheory/OptimalTransport/GraphPlan/Basic.lean",
+   "module": "TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic",
+   "line": 403,
+   "end": 405,
+   "start": 401,
    "kind": "theorem"
   },
   "TauCeti.eq_inner_circleRotationField_smul": {
@@ -40500,6 +40788,38 @@
    "start": 72,
    "kind": "theorem"
   },
+  "TauCeti.factorDisintegration": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Disintegration",
+   "line": 61,
+   "end": 63,
+   "start": 59,
+   "kind": "def"
+  },
+  "TauCeti.factorDisintegration_comp_fst_relativeIndependentJoining_ae_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 159,
+   "end": 167,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "TauCeti.factorDisintegration_const_apply": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Disintegration",
+   "line": 95,
+   "end": 98,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.factorDisintegration_map_ae_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Disintegration",
+   "line": 103,
+   "end": 109,
+   "start": 100,
+   "kind": "theorem"
+  },
   "TauCeti.faithfulSMul_of_isSimpleRing": {
    "file": "TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean",
    "module": "TauCeti.RingTheory.Semisimple.DoubleCentralizer",
@@ -40834,6 +41154,14 @@
    "line": 175,
    "end": 182,
    "start": 173,
+   "kind": "theorem"
+  },
+  "TauCeti.graphPlan_eq_graphPlan_iff": {
+   "file": "TauCeti/MeasureTheory/OptimalTransport/GraphPlan/Basic.lean",
+   "module": "TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic",
+   "line": 409,
+   "end": 411,
+   "start": 407,
    "kind": "theorem"
   },
   "TauCeti.groupCohomology.map_eq_id_of_inner": {
@@ -41879,6 +42207,22 @@
    "start": 74,
    "kind": "theorem"
   },
+  "TauCeti.integral_mul_relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct/Integral.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct.Integral",
+   "line": 86,
+   "end": 105,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_mul_relativeIndependentJoining_eq_integral": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct/Integral.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct.Integral",
+   "line": 111,
+   "end": 135,
+   "start": 107,
+   "kind": "theorem"
+  },
   "TauCeti.integral_mul_right_eq_modularCharacter_smul": {
    "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
    "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
@@ -42103,6 +42447,14 @@
    "start": 86,
    "kind": "theorem"
   },
+  "TauCeti.isClosed_setOf_isJoiningSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining/Compact.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining.Compact",
+   "line": 73,
+   "end": 88,
+   "start": 67,
+   "kind": "theorem"
+  },
   "TauCeti.isClosed_thickPart": {
    "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
    "module": "TauCeti.Topology.MetricSpace.ThickPart",
@@ -42191,6 +42543,22 @@
    "start": 57,
    "kind": "theorem"
   },
+  "TauCeti.isCompact_setOfPred_isCoupling_of_polishSpace": {
+   "file": "TauCeti/MeasureTheory/OptimalTransport/Compactness.lean",
+   "module": "TauCeti.MeasureTheory.OptimalTransport.Compactness",
+   "line": 327,
+   "end": 331,
+   "start": 323,
+   "kind": "theorem"
+  },
+  "TauCeti.isCompact_setOf_isJoiningSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining/Compact.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining.Compact",
+   "line": 96,
+   "end": 99,
+   "start": 90,
+   "kind": "theorem"
+  },
   "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded": {
    "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
    "module": "TauCeti.Analysis.Variational.DirectMethod",
@@ -42277,6 +42645,14 @@
    "line": 212,
    "end": 235,
    "start": 210,
+   "kind": "theorem"
+  },
+  "TauCeti.isCoupling_relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 129,
+   "end": 134,
+   "start": 127,
    "kind": "theorem"
   },
   "TauCeti.isCuspPoint_Gamma0_iff_rat": {
@@ -42389,6 +42765,38 @@
    "line": 78,
    "end": 84,
    "start": 77,
+   "kind": "theorem"
+  },
+  "TauCeti.isFactorMapSMul_iff_exists_measurableSet": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 268,
+   "end": 275,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "TauCeti.isFactorMapSMul_withOne_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/WithOne.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.WithOne",
+   "line": 85,
+   "end": 92,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "TauCeti.isFactorMapVAdd_int_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Generators.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Generators",
+   "line": 118,
+   "end": 125,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "TauCeti.isFactorMapVAdd_nat_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Generators.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.Generators",
+   "line": 109,
+   "end": 113,
+   "start": 106,
    "kind": "theorem"
   },
   "TauCeti.isFactorMap_binaryExpansion": {
@@ -42551,6 +42959,22 @@
    "start": 576,
    "kind": "theorem"
   },
+  "TauCeti.isIsomorphicModNullVAdd_int_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull/Generators.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull.Generators",
+   "line": 102,
+   "end": 120,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.isIsomorphicModNullVAdd_nat_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull/Generators.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull.Generators",
+   "line": 57,
+   "end": 73,
+   "start": 53,
+   "kind": "theorem"
+  },
   "TauCeti.isIsomorphicModNull_iff_exists_ae": {
    "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
    "module": "TauCeti.Dynamics.Ergodic.IsomorphicModNull",
@@ -42565,6 +42989,14 @@
    "line": 548,
    "end": 557,
    "start": 546,
+   "kind": "theorem"
+  },
+  "TauCeti.isIsomorphismModNullSMul_iff_exists_measurableSet": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/IsomorphicModNull.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull",
+   "line": 280,
+   "end": 291,
+   "start": 272,
    "kind": "theorem"
   },
   "TauCeti.isKilling_baseChange_iff": {
@@ -43695,6 +44127,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "TauCeti.map_prodMap_relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 251,
+   "end": 262,
+   "start": 248,
+   "kind": "theorem"
+  },
   "TauCeti.mapsTo_shift_sftOneSided": {
    "file": "TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean",
    "module": "TauCeti.Dynamics.SymbolicDynamics.FiniteType",
@@ -43805,6 +44245,14 @@
    "line": 31,
    "end": 36,
    "start": 29,
+   "kind": "theorem"
+  },
+  "TauCeti.measurePreserving_comp_fst_relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 138,
+   "end": 140,
+   "start": 136,
    "kind": "theorem"
   },
   "TauCeti.measurePreserving_inducedMap": {
@@ -44661,6 +45109,14 @@
    "line": 692,
    "end": 697,
    "start": 689,
+   "kind": "theorem"
+  },
+  "TauCeti.nonempty_setOf_isJoiningSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Joining/Compact.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Joining.Compact",
+   "line": 111,
+   "end": 115,
+   "start": 105,
    "kind": "theorem"
   },
   "TauCeti.nonempty_sphere_tangentBundle_diffeomorph": {
@@ -45830,6 +46286,62 @@
    "end": 505,
    "start": 491,
    "kind": "def"
+  },
+  "TauCeti.relativeIndependentJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 71,
+   "end": 73,
+   "start": 68,
+   "kind": "def"
+  },
+  "TauCeti.relativeIndependentJoining_assoc": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct/Assoc.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct.Assoc",
+   "line": 47,
+   "end": 63,
+   "start": 43,
+   "kind": "theorem"
+  },
+  "TauCeti.relativeIndependentJoining_const": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 230,
+   "end": 235,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "TauCeti.relativeIndependentJoining_eq_comp_of_disintegration": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct/Integral.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct.Integral",
+   "line": 73,
+   "end": 80,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.relativeIndependentJoining_map_map": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct/Functoriality.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct.Functoriality",
+   "line": 47,
+   "end": 59,
+   "start": 41,
+   "kind": "theorem"
+  },
+  "TauCeti.relativeSelfJoining": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 83,
+   "end": 85,
+   "start": 81,
+   "kind": "def"
+  },
+  "TauCeti.relativeSelfJoining_id": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor.RelativeProduct",
+   "line": 240,
+   "end": 246,
+   "start": 237,
+   "kind": "theorem"
   },
   "TauCeti.restrictNat": {
    "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",

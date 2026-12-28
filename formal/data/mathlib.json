@@ -95523,6 +95523,14 @@
    "start": 195,
    "kind": "lemma"
   },
+  "ProbabilityTheory.condDistrib_self": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 201,
+   "end": 202,
+   "start": 201,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.condExpKernel": {
    "file": "Mathlib/Probability/Kernel/Condexp.lean",
    "module": "Mathlib.Probability.Kernel.Condexp",
