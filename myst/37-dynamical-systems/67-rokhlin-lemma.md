@@ -1,27 +1,29 @@
 (sec-rokhlin-lemma)=
 # The Rokhlin lemma
 
-The Rokhlin lemma represents a measure-preserving map for which almost no point is periodic as a tower: up to a set of small measure, the
-space consists of $n$ disjoint sets of the same measure, and each of them except the last is mapped onto the next one. More precisely, let
-$T$ be a bijective map of a standard Borel space with a measurable inverse that preserves a probability measure, and let the periodic points
-of $T$ form a null set. Then for every $n\geq1$ and $\varepsilon>0$ there is a measurable set $B$ such that $B,T(B),\dots,T^{n-1}(B)$ are
-disjoint and cover the space up to a set of measure less than $\varepsilon$. For example, let $T$ be the rotation of a circle by an angle
-that is an irrational multiple of the full angle. A single short arc and its first $n-1$ images leave out a large part of the circle in
-general, but for a suitable union $B$ of many short arcs almost nothing is left out. Maps that are not bijective have towers of the same
-kind, which consist of the preimages of a set. By the lemma every bijective map $T$ as above is close to maps for which all points are
-periodic.
+By the Rokhlin lemma, if a bijective map of a standard Borel space preserves a probability measure and almost no point is periodic, then for
+every $n$ the space consists, up to a set of small measure, of $n$ disjoint sets, each but the last mapped onto the next one. More
+precisely, let $T$ be such a map. Then for every $n\geq1$ and $\varepsilon>0$ there is a measurable set $B$ such that
+$B,T(B),\dots,T^{n-1}(B)$ are disjoint and cover the space up to a set of measure less than $\varepsilon$. For example, let $T$ be the
+rotation of a circle by an angle that is an irrational multiple of the full angle. A single arc whose length is less than $\frac1{2n}$ of
+the circle covers, together with its first $n-1$ images, less than half of the circle, but for a suitable union $B$ of short arcs almost
+nothing is left out. If $T$ is not bijective, the lemma holds with preimages in the place of images. For bijective maps it has the
+consequence that $T$ is equal, outside a set of small measure, to a map for which every point is periodic.
 
 This page contains, as its main results, the construction of a tower over a set that almost every orbit visits, with a bound for the part of
-the space that is left out ({prf:ref}`thm-towers-over-a-visited-set`); the existence of measurable sets that meet every orbit and to which
-no point returns before a given time ({prf:ref}`thm-separated-sets-that-meet-every-orbit`); the Rokhlin lemma for maps that need not be
-bijective ({prf:ref}`thm-rokhlin-lemma-without-invertibility`) and for bijective maps ({prf:ref}`thm-rokhlin-lemma`); its converse
-({prf:ref}`thm-towers-and-aperiodic-maps`); and the approximation by periodic maps ({prf:ref}`cor-approximation-by-periodic-maps`).
+the space that is left out ({prf:ref}`thm-towers-over-a-visited-set`); the existence, for a bijective map without periodic points, of
+measurable sets that meet every orbit and to which no point returns before a given time
+({prf:ref}`thm-separated-sets-that-meet-every-orbit`); the Rokhlin lemma for conservative and aperiodic maps, bijective or not, that
+preserve a $\sigma$-finite measure ({prf:ref}`thm-rokhlin-lemma-without-invertibility`), and for bijective and aperiodic maps that preserve
+a finite measure ({prf:ref}`thm-rokhlin-lemma`); its converse ({prf:ref}`thm-towers-and-aperiodic-maps`); and the approximation by periodic
+maps ({prf:ref}`cor-approximation-by-periodic-maps`).
 
 It also contains the definitions of Rokhlin towers and aperiodic maps ({prf:ref}`def-rokhlin-tower`); the first properties of aperiodic maps
-({prf:ref}`prop-aperiodic-maps`); the towers for bijective maps and for ergodic maps (Corollaries {prf:ref}`cor-towers-for-bijective-maps`
-and {prf:ref}`cor-towers-for-ergodic-maps`); a covering by sets to which no point returns early ({prf:ref}`lem-covers-by-separated-sets`);
-sets of this kind that almost every orbit visits ({prf:ref}`thm-separated-sets-visited-by-almost-every-orbit`), and those of small measure
-({prf:ref}`prop-small-sets-visited-by-almost-every-orbit`); and examples ({prf:ref}`ex-rokhlin-towers`).
+({prf:ref}`prop-aperiodic-maps`); the towers for bijective maps and for ergodic maps ({prf:ref}`cor-towers-for-bijective-maps` and
+{prf:ref}`cor-towers-for-ergodic-maps`); a covering by sets to which no point returns early ({prf:ref}`lem-covers-by-separated-sets`); sets
+of this kind that almost every orbit visits ({prf:ref}`thm-separated-sets-visited-by-almost-every-orbit`), and those of small measure
+({prf:ref}`prop-small-sets-visited-by-almost-every-orbit`); examples ({prf:ref}`ex-rokhlin-towers`); and an aperiodic map with an infinite
+invariant measure for which the Rokhlin lemma fails ({prf:ref}`ex-towers-and-conservativity`).
 
 **Conventions.** The conventions are those of [](#sec-measure-preserving-maps) and [](#sec-conservative-maps-recurrence). In particular
 $\mathbb{N}=\{0,1,2,\dots\}$, and $T^{-n}(A)$ is the preimage of $A$ under the $n$th iterate $T^n$ of a map $T\colon X\to X$, whether $T$ is
@@ -56,26 +58,26 @@ formed with preimages or with images. If $T$ preserves $\mu$, then all levels ha
 Let $T\colon X\to X$ be a measurable map.
 
 1. If $T$ is nonsingular and aperiodic for $\mu$, then for almost every $x\in X$ the points $x,T(x),T^2(x),\dots$ are pairwise different.
-1. If $\mu$ is $\sigma$-finite and atomless, and if $T$ is conservative and ergodic for $\mu$, then $T$ is aperiodic for $\mu$. In
-   particular every map that is ergodic for a finite atomless measure is aperiodic for it.
+1. If $\mu$ is $\sigma$-finite and atomless, and if $T$ is quasi-ergodic for $\mu$, then $T$ is aperiodic for $\mu$.
 :::
 
 :::{prf:proof}
 (1) For $i\geq0$ and $j\geq1$ the set of the points $x$ with $T^{i+j}(x)=T^i(x)$ is the preimage under $T^i$ of the set $\{y:T^j(y)=y\}$. So
 it is negligible by {prf:ref}`prop-nonsingular-maps`(2), and there are only countably many pairs $(i,j)$.
 
-(2) Let $j\geq1$, and let $P=\{x\in X:T^j(x)=x\}$. By {prf:ref}`thm-measurable-hulls`(2) this set has a measurable hull $H$. We have
-$T(P)\subseteq P$, and so $P\subseteq H\cap T^{-1}(H)$. By part (3) of the same theorem $H\subseteq T^{-1}(H)$ almost everywhere. Since $T$
-is conservative and ergodic, $H$ is null or conull ({prf:ref}`prop-subinvariant-sets-of-ergodic-maps`). If $H$ is a null set, then $P$ is
-negligible.
+(2) Let $j\geq1$, and suppose that the set $P=\{x\in X:T^j(x)=x\}$ is not negligible. By {prf:ref}`thm-measurable-hulls`(2) it has a
+measurable hull $H$, that is, a measurable set $H\supseteq P$ with $\mu(H\cap A)=\mu^*(P\cap A)$ for every $A\in\mathcal{A}$, and we have
+$\mu(H)>0$. Since $\mu$ is atomless, every set of positive measure is the disjoint union of two sets of positive measure. So there are
+disjoint measurable sets $E_0,\dots,E_j\subseteq H$ of positive measure. For $0\leq k\leq j$ the set $E_k\setminus T^{-j}(E_k)$ is contained
+in $H$ and contains no point of $P$, and so it is a null set.
 
-Suppose that $H$ is conull and that $\mu(X)>0$. For $E\in\mathcal{A}$ the measurable set $E\mathbin{\triangle}T^{-j}(E)$ contains no point
-of $P$, and so $H\subseteq X\setminus(E\mathbin{\triangle}T^{-j}(E))$ almost everywhere. Hence $T^{-j}(E)=E$ almost everywhere. Since $\mu$
-is $\sigma$-finite and atomless, there is $E\in\mathcal{A}$ with $0<\mu(E)<\infty$ and $j\,\mu(E)<\mu(X)$
-({prf:ref}`thm-values-of-atomless-measures`(1)). Let $F=\bigcup_{i=0}^{j-1}T^{-i}(E)$. Then $T^{-1}(F)=\bigcup_{i=1}^jT^{-i}(E)=F$ almost
-everywhere, and $0<\mu(E)\leq\mu(F)\leq j\,\mu(E)<\mu(X)$. So $F$ is an almost invariant set that is neither null nor conull, and $T$ is not
-ergodic, which is a contradiction. If $\mu(X)=0$, then every set is negligible. The last claim follows from
-{prf:ref}`thm-finite-invariant-measures-are-conservative`(2).
+Let $G_k=\bigcup_{n\geq0}T^{-n}(E_k)$. Then $T^{-1}(G_k)\subseteq G_k$, and $G_k\setminus T^{-1}(G_k)$ is contained in
+$E_k\setminus T^{-j}(E_k)$. So $G_k$ is almost invariant. It contains $E_k$, and hence it is conull, because $T$ is quasi-ergodic. So for
+almost every $x\in X$ there are $n_0,\dots,n_j\in\mathbb{N}$ with $T^{n_k}(x)\in E_k$ for $0\leq k\leq j$. For almost every $x\in X$ it is
+moreover true for all $n\in\mathbb{N}$ and $0\leq k\leq j$ that $T^n(x)\in E_k$ implies $T^{n+j}(x)\in E_k$, because the preimages of the
+null sets $E_k\setminus T^{-j}(E_k)$ under the iterates of $T$ are null sets ({prf:ref}`prop-nonsingular-maps`(1)). Since $\mu(X)>0$, there
+is a point $x$ with both properties. Two of the $j+1$ numbers $n_0,\dots,n_j$ are congruent modulo $j$, say $n_k\leq n_l$ with $k\neq l$.
+Then $T^{n_l}(x)$ lies in $E_k$ and in $E_l$, which is a contradiction, because these sets are disjoint.
 :::
 
 :::{prf:theorem} Towers over a set that almost every orbit visits
@@ -254,6 +256,9 @@ times, because the points $T_i^j(x)$ belong to this orbit, at times that increas
 every orbit visits $A$ infinitely often.
 :::
 
+This fails for maps that are not conservative. Under the map $x\mapsto x+1$ of $\mathbb{R}$, for Lebesgue measure $\lambda$, almost no orbit
+visits a given set $A$ of finite measure infinitely often, because $\int_0^1\sum_{n\in\mathbb{Z}}1_A(x+n)\,dx=\lambda(A)$ is finite.
+
 (sec-rl-lemma)=
 ## The Rokhlin lemma
 
@@ -276,6 +281,17 @@ By {prf:ref}`prop-small-sets-visited-by-almost-every-orbit` there is a set $A\in
 every orbit visits. The set $B$ of {prf:ref}`thm-towers-over-a-visited-set` leaves out a set of measure at most $(n-1)\,\mu(A)<\varepsilon$.
 The last claim is {prf:ref}`thm-finite-invariant-measures-are-conservative`(2).
 :::
+
+For infinite measures the hypothesis that $T$ is conservative cannot be omitted ({prf:ref}`ex-towers-and-conservativity`). But it is not
+needed if $T$ is bijective with a measurable inverse. For $W\in\mathcal{A}$ let $O(W)=\bigcup_{k\in\mathbb{Z}}T^k(W)$. We take a finite
+measure $\nu$ with the same null sets as $\mu$ ({prf:ref}`prop-strictly-positive-integrable-function`) and wandering sets $W_1,W_2,\dots$
+such that $\nu(O(W_i))$ converges to the supremum of the numbers $\nu(O(W'))$ over all wandering sets $W'$. The set
+$W=\bigcup_i\big(W_i\setminus\bigcup_{i'<i}O(W_{i'})\big)$ is wandering, and $O(W)=\bigcup_iO(W_i)$. So $\nu(O(W))$ is the supremum. If $W'$
+is a wandering set in the complement $C$ of $O(W)$, then $W\cup W'$ is wandering as well, and it follows that $W'$ is a null set. Hence $T$
+is conservative for $\mu|_C$ ({prf:ref}`thm-conservative-criteria`(b)), and the theorem for $\mu|_C$ gives a set $B'\subseteq C$ whose tower
+covers $C$ up to a set of measure less than $\varepsilon$. The sets $T^k(W)$ with $k\in\mathbb{Z}$ are pairwise disjoint, and so
+$B''=\bigcup_{q\in\mathbb{Z}}T^{qn}(W)$ is the first level of a tower of height $n$ that covers all of $O(W)$. Now $B=B'\cup B''$ is a set
+as in the theorem.
 
 :::{prf:theorem} Rokhlin lemma
 :label: thm-rokhlin-lemma
@@ -306,12 +322,11 @@ height $n$ for $T$ whose levels cover $X$ up to a set of measure less than $\var
 
 :::{prf:proof}
 If $T$ is aperiodic, then the towers exist by {prf:ref}`thm-rokhlin-lemma-without-invertibility`. Conversely suppose that the towers exist.
-Let $j\geq1$, and let $x$ be a point with $T^j(x)=x$. We show that $x$ lies in no Rokhlin tower of height $2j$. Let
-$B,T^{-1}(B),\dots,T^{-(2j-1)}(B)$ be such a tower, and suppose that $T^i(x)\in B$ with $0\leq i<2j$. If $i<j$, then
-$T^{i+j}(x)=T^i(x)\in B$, and $x$ lies in the levels $T^{-i}(B)$ and $T^{-(i+j)}(B)$. If $i\geq j$, then
-$T^{i-j}(x)=T^{i-j}(T^j(x))=T^i(x)\in B$, and $x$ lies in the levels $T^{-i}(B)$ and $T^{-(i-j)}(B)$. In both cases the levels are not
-disjoint, which is a contradiction. So the set $\{x:T^j(x)=x\}$ is contained in the complement of every tower of height $2j$. By hypothesis
-its outer measure is less than $\varepsilon$ for every $\varepsilon>0$, and it is negligible by {prf:ref}`prop-negligible-sets`(2).
+Let $j\geq1$, and let $x$ be a point with $T^j(x)=x$. We show that $x$ lies in no Rokhlin tower $B,T^{-1}(B),\dots,T^{-j}(B)$ of height
+$j+1$. If $x$ were in the level $T^{-i}(B)$, then $y=T^i(x)$ would be a point of $B$ with $T^j(y)=T^i(T^j(x))=y$. So $y$ would lie in
+$B\cap T^{-j}(B)$, which is empty. Hence the set $\{x:T^j(x)=x\}$ is contained in the complement of every tower of height $j+1$. By
+hypothesis its outer measure is less than $\varepsilon$ for every $\varepsilon>0$, and it is negligible by
+{prf:ref}`prop-negligible-sets`(2).
 :::
 
 The proof of the converse uses neither that $X$ is countably separated, nor that $\mu$ is finite or invariant. The Rokhlin lemma itself
@@ -345,7 +360,7 @@ is a limit of periodic ones in this topology.
 (sec-rl-examples)=
 ## Examples
 
-:::{prf:example} Towers and the lack of them
+:::{prf:example} Towers for maps of the circle, and a space without towers
 :label: ex-rokhlin-towers
 
 Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, and let
@@ -373,50 +388,119 @@ height greater than $q$, then $B=B\cap R_\alpha^{-q}(B)=\varnothing$.
 (3) The first level of a tower of height $n\geq2$ is $\varnothing$ or $X$, and $X\cap T^{-1}(X)=X$.
 :::
 
+:::{prf:example} An aperiodic map without good towers
+:label: ex-towers-and-conservativity
+
+Let $\lambda$ be the Haar measure on $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ with $\lambda(\mathbb{T})=1$, and let
+$\pi\colon\mathbb{R}\to\mathbb{T}$ be the projection. Let $d(u)=1$ for $u\in\pi([0,\frac12))$ and $d(u)=2$ for $u\in\pi([\frac12,1))$, and
+let $T(u,k)=(2u,k+d(u))$ on $\mathbb{T}\times\mathbb{Z}$, with the product of $\lambda$ and counting measure. This measure is
+$\sigma$-finite, and $T$ preserves it and is aperiodic. But for every Rokhlin tower of height $2$ for $T$ the points outside the tower form
+a set of infinite measure. In particular $T$ is not conservative.
+:::
+
+:::{prf:proof}
+Let $E(u)=2u$. By a dyadic arc of order $n\in\mathbb{N}$ we mean a set $I=\pi([i2^{-n},(i+1)2^{-n}))$ with $0\leq i<2^n$. The map $E^n$
+takes $I$ bijectively onto $\mathbb{T}$, and $\lambda(I\cap E^{-n}(D))=2^{-n}\lambda(D)$ for every Borel set $D$, because $E^n(\pi(x))$ is
+the class of $2^nx-i$ and the measure of an arc is its length ({prf:ref}`ex-measure-preserving-maps`). For a Borel set
+$D\subseteq\mathbb{T}$ and $l\in\mathbb{Z}$ the set $T^{-1}(D\times\{l\})$ consists of the points $(u,l-1)$ with
+$u\in\pi([0,\frac12))\cap E^{-1}(D)$ and of the points $(u,l-2)$ with $u\in\pi([\frac12,1))\cap E^{-1}(D)$, and so its measure is
+$\lambda(D)$. Hence $T$ preserves the measure. It is aperiodic, because it increases the second coordinate.
+
+Let $B,T^{-1}(B)$ be a Rokhlin tower, let $R$ be the complement of $B\cup T^{-1}(B)$, and suppose that $R$ has finite measure. Let
+$r_l=\lambda(\{u:(u,l)\in R\})$ for $l\in\mathbb{Z}$ and $\varrho_k=\sum_{l\geq k}r_l$ for $k\in\mathbb{Z}$. Then $\varrho_k\to0$ for
+$k\to\infty$. Let $f$ be the function that is $1$ on $B$, $-1$ on $T^{-1}(B)$, and $0$ on $R$. If neither $z$ nor $T(z)$ is in $R$, then
+$f(T(z))=-f(z)$, since $T$ takes $T^{-1}(B)$ into $B$ and no point of $B$ into $B$.
+
+Let $k\in\mathbb{Z}$, and let $M$ be the set of the points $u\in\mathbb{T}$ with $T^n(u,k)\in R$ for some $n\in\mathbb{N}$. We show that
+$\lambda(M)\leq\varrho_k$. On a dyadic arc $I$ of order $n$ the functions $u\mapsto d(E^i(u))$ with $i<n$ are constant. So there is an
+integer $s_I\geq n$ with $T^n(u,k)=(E^n(u),k+s_I)$ for $u\in I$, and the points $u\in I$ with $T^n(u,k)\in R$ form a set of the measure
+$\lambda(I)\,r_{k+s_I}$. For a given $l\geq k$ the arcs $I$ of all orders with $k+s_I=l$ are pairwise disjoint, because the second
+coordinate takes the value $l$ at most once along an orbit. So the points $u$ for which the orbit of $(u,k)$ meets $R$ in a point $(v,l)$
+form a set of a measure of at most $r_l$, and the claim follows by summation over $l$.
+
+For $u\notin M$ and $n\in\mathbb{N}$ we have $f(u,k)=(-1)^nf(T^n(u,k))$. Let $\varphi(l)=\int f(u,l)\,d\lambda(u)$. The integral of
+$f(T^n(u,k))$ over a dyadic arc $I$ of order $n$ is $2^{-n}\varphi(k+s_I)$. Hence for every $n\in\mathbb{N}$
+
+$$
+\sum_I\Big|\int_If(u,k)\,d\lambda(u)-(-1)^n2^{-n}\varphi(k+s_I)\Big|\leq2\varrho_k ,
+$$
+
+where the sum is over the $2^n$ dyadic arcs of order $n$. For $n=1$ this gives
+$|\varphi(k)+\frac12\varphi(k+1)+\frac12\varphi(k+2)|\leq2\varrho_k$. If we insert the same estimate for $k+1$ in the place of $k$, we
+obtain $|\varphi(k)+\frac14\varphi(k+2)-\frac14\varphi(k+3)|\leq3\varrho_k$. So the supremum $m_k$ of the numbers $|\varphi(l)|$ with
+$l\geq k$, which is at most $1$, satisfies $m_k\leq\frac12m_k+3\varrho_k$, that is, $m_k\leq6\varrho_k$.
+
+It follows that $\sum_I|\int_If(u,k)\,d\lambda(u)|\leq m_k+2\varrho_k\leq8\varrho_k$ for every $n$. So
+$|\int f(u,k)g(u)\,d\lambda(u)|\leq8\varrho_k$ for every function $g$ with values in $[-1,1]$ that is constant on the dyadic arcs of some
+order. The function $u\mapsto f(u,k)$ is the difference of the indicator functions of two disjoint Borel sets, and the dyadic arcs together
+with $\varnothing$ form a semiring that generates the Borel sets of $\mathbb{T}$. By {prf:ref}`thm-approximation-by-generators` there are
+such functions $g$ for which $\int|f(u,k)-g(u)|\,d\lambda(u)$ is as small as one likes. Therefore
+$1-r_k=\int f(u,k)^2\,d\lambda(u)\leq8\varrho_k$, and hence $1\leq9\varrho_k$. This holds for every $k$, which is a contradiction.
+
+The last claim follows from {prf:ref}`thm-rokhlin-lemma-without-invertibility`.
+:::
+
 % history
 
-Halmos proved in 1944 that for every measure-preserving transformation $T$ of the unit interval whose periodic points form a null set, and
-for every $n\geq1$, there is a measure-preserving transformation of period $n$ whose distance from $T$ in the uniform topology is at most
-$\frac4n$ (Lemma 2, p. 788 of {cite}`Halmos1944`). The proof starts with a set $b$ for which $b,T(b),\dots,T^{n-1}(b)$ are disjoint, and
-whose measure is bounded below, from an earlier paper of the same year ((1), p. 787 of {cite}`Halmos1944`). Rokhlin's note of 1948, which
-shows that in the sense of category most automorphisms of the unit interval are not mixing, states without a proof that for an automorphism
-$T$, for $n\geq1$, and for $\varepsilon>0$ there is a set $E$ of a measure greater than $\frac1n-\varepsilon$ that does not meet
-$T(E),\dots,T^{n-1}(E)$, and calls the consequence for periodic automorphisms a refinement of Halmos's theorem (p. 350 of
-{cite}`Rokhlin1948`). This needs that $T$ is aperiodic. With this hypothesis the statement is given in Weiss's article on the work of
-Rokhlin, which also says that the note contains no proof of it (pp. 620–621 of {cite}`Weiss1989Rokhlin`). Halmos's lectures credit to the
-note the approximation with $\frac1n+\varepsilon$ in the place of $\frac4n$ (p. 75 of {cite}`Halmos1956`). Rokhlin's survey of 1949 proves a
-theorem on the approximation of the aperiodic automorphisms of a Lebesgue space by automorphisms of a given period $p$; the proof uses the
-sets $E$ for which $E,T(E),\dots,T^{p-1}(E)$ are disjoint (pp. 66–70 of {cite}`Rokhlin1949Selected`).
+Halmos proved in 1944 that for every invertible measure-preserving transformation $T$ of the unit interval whose periodic points form a null
+set, and for every $n\geq1$, there is a measure-preserving transformation which has the period $n$ almost everywhere and is equal to $T$
+outside a set of measure at most $\frac4n$ (Lemma 2, p. 788 of {cite}`Halmos1944`). The proof starts with a set $b$ of a measure at least
+$\frac1{2n-1}$ for which $b,T(b),\dots,T^{n-1}(b)$ are disjoint; such sets are taken from an earlier paper of the same year ((1), p. 787 of
+{cite}`Halmos1944`).
 
-Halmos's lectures of 1956 contain the lemma in the form of disjoint images, for invertible transformations without periodic points on the
-unit interval, with a proof whose idea is credited to Ornstein (Lemma 2, pp. 71–72 of {cite}`Halmos1956`), and deduce the approximation by
-periodic transformations, for which every point has the period $n$ (p. 75 of {cite}`Halmos1956`). For ergodic transformations Weiss gives a
-short proof with the tower over a set of small measure, and names Kakutani for this tower (p. 620 of {cite}`Weiss1989Rokhlin`). Eisner,
-Farkas, Haase, and Nagel call the theorem the Kakutani–Rokhlin lemma, after papers of 1943 and 1948. They prove it for ergodic maps that
-preserve a probability measure and need not be invertible, with preimages, and with the bound $n\,\mu(A)$ in the place of $(n-1)\,\mu(A)$,
-and they base their proof on a paper of Rosenthal of 1988, which we have not seen (Theorem 6.24, pp. 108–110 of
-{cite}`EisnerFarkasHaaseNagel2015`). {prf:ref}`thm-towers-over-a-visited-set` has the same construction.
+The lemma goes back to a note of Rokhlin of 1948 {cite:p}`Rokhlin1948`, which we have not checked and cite after two later articles. The
+subject of the note is that in the sense of category most automorphisms of the unit interval are not mixing (pp. 619–620 of
+{cite}`Weiss1989Rokhlin`), and the lemma was stated explicitly there for the first time (p. 1529 of {cite}`AvilaCandela2016`). Weiss's
+article on the work of Rokhlin formulates it for aperiodic invertible maps of the unit interval that preserve Lebesgue measure, deduces the
+approximation by maps of the period $n$ outside a set of measure less than $\frac1n+\varepsilon$, which the note emphasises, and says that
+the note contains no proof of the lemma (pp. 620–621 of {cite}`Weiss1989Rokhlin`). Halmos's lectures credit the approximation in this form
+to the note as well (p. 75 of {cite}`Halmos1956`).
 
-A proof for aperiodic maps that need not be invertible was given by Heinemann and Schmitt, for surjective maps of a separable metric space
-that preserve a Borel probability measure (Theorem 2.5 and Corollary 2.6 of {cite}`HeinemannSchmitt2000`). We cite the preprint of 2000; the
-paper appeared in 2001 in the journal Dynamic Systems and Applications, in a version that we have not seen. Avila and Candela remark that
-this seems to be the first full proof for such maps, and that the result was known before (p. 1530 of {cite}`AvilaCandela2016`). They extend
-it to several commuting maps that preserve the measure of an atomless standard probability space and generate a free action (Theorem 1.2, p.
-1531 of {cite}`AvilaCandela2016`). The lecture notes of Hochman deduce the lemma for aperiodic maps of standard Borel spaces from the
-existence of sets of small measure whose images cover the space (Theorem 8.1.1 and Proposition 8.1.4 of {cite}`Hochman2013`).
+Halmos's lectures of 1956 contain the lemma in the form of disjoint images, for invertible transformations of the unit interval for which
+almost no point is periodic, with a proof whose idea is credited to Ornstein (Lemma 2, pp. 71–72 of {cite}`Halmos1956`), and deduce the
+approximation by transformations for which every point has the period $n$ (p. 75 of {cite}`Halmos1956`). For ergodic transformations of a
+nonatomic probability space there is a short proof with the tower over a set of small measure, which is called Kakutani's skyscraper (p. 45
+of {cite}`LehrerWeiss1982`). Weiss gives this proof as well, and reduces the case of aperiodic transformations to it by means of maximal
+sets $A$ that do not meet $T(A),\dots,T^{N-1}(A)$ (pp. 620–621 of {cite}`Weiss1989Rokhlin`). Because of these towers the name of Kakutani is
+also associated with the lemma (p. 1529, note 1 of {cite}`AvilaCandela2016`). His paper of 1943 on induced transformations does not state it
+{cite:p}`Kakutani1943`.
 
-There are many extensions. Ornstein and Weiss announced a form for free actions of countable amenable groups in 1980, where finite sets that
-tile the group take the place of $\{0,1,\dots,n-1\}$ (Theorem 2, p. 161 of {cite}`OrnsteinWeiss1980`). The survey of Danilenko and Silva
-states the lemma for aperiodic nonsingular transformations of a standard probability space (Lemma 2.8, p. 236 of
-{cite}`DanilenkoSilva2023`). Lehrer and Weiss proved in 1982 a form without $\varepsilon$, for an ergodic, nonsingular, and invertible
-transformation $T$ of a nonatomic measure space $X$: if $A$ is a measurable set such that the sets $T^{kn}(X\setminus A)$ with $k\geq0$
-cover $X$ up to a null set, then there is a tower of height $n$ whose levels cover $A$ up to a null set (Theorem 1, p. 46 of
-{cite}`LehrerWeiss1982`); see also (Theorem 2.9, p. 236 of {cite}`DanilenkoSilva2023`).
+Eisner, Farkas, Haase, and Nagel call the theorem the Kakutani–Rokhlin lemma. They prove it for ergodic maps that preserve a probability
+measure and need not be invertible, with preimages, and with the bound $n\,\mu(A)$ in the place of $(n-1)\,\mu(A)$ (Theorem 6.24, pp.
+108–110 of {cite}`EisnerFarkasHaaseNagel2015`). The construction in {prf:ref}`thm-towers-over-a-visited-set` is similar. They base their
+proof on a paper of Rosenthal of 1988 (p. 108 of {cite}`EisnerFarkasHaaseNagel2015`), which we have not seen. A proof for aperiodic maps
+that need not be invertible was given by Heinemann and Schmitt, for surjective maps of a separable metric space that preserve a Borel
+probability measure (Theorem 2.5 and Corollary 2.6 of {cite}`HeinemannSchmitt2000`). We cite the preprint of 2000; the paper appeared in
+2001 in the journal Dynamic Systems and Applications, in a version that we have not seen. Avila and Candela remark that this seems to be the
+first publication with a full proof for such maps, and that the result was folklore before (p. 1530 of {cite}`AvilaCandela2016`). They
+extend it to free actions of $\mathbb{N}^d$ by commuting maps that preserve the measure of an atomless standard probability space (Theorem
+1.2, p. 1531 of {cite}`AvilaCandela2016`). Hochman's lecture notes deduce the lemma for invertible aperiodic maps of a standard Borel space
+from the existence of sets of small measure whose images cover the space (Theorem 8.1.1 and Proposition 8.1.4, pp. 91–93 of
+{cite}`Hochman2013`). The proofs described in this paragraph and in the one before it are for probability measures.
+
+Weiss's article of 1984 on measurable dynamics treats bijective Borel maps of standard Borel spaces without periodic points and does not fix
+a measure. It constructs a set as in {prf:ref}`thm-separated-sets-that-meet-every-orbit` in a similar way (Lemma 2, pp. 416–417 of
+{cite}`Weiss1984`). It also proves that for every prime number $p$ there is a tower of height $p$ that covers a given Borel set $A$ up to a
+set in the $\sigma$-ideal which the wandering sets generate, provided that the complement of $A$ has positive measure for every atomless
+measure for which the map and its inverse are quasi-ergodic (Theorem 1, p. 416 of {cite}`Weiss1984`).
+
+There are many extensions. Ornstein and Weiss announced in 1980 a form for free nonsingular actions of countable amenable groups on a
+nonatomic Lebesgue space of finite measure, where finite sets that tile the group take the place of $\{0,1,\dots,n-1\}$ (Theorem 2, p. 161
+of {cite}`OrnsteinWeiss1980`). The survey of Danilenko and Silva states the lemma for aperiodic, invertible, and nonsingular transformations
+of a standard probability space (Lemma 2.8, p. 237 of {cite}`DanilenkoSilva2023`). Lehrer and Weiss proved in 1982 a form without
+$\varepsilon$, for an ergodic, nonsingular, and invertible transformation $T$ of a nonatomic measure space $X$, whose measure may be
+infinite: if $A$ is a measurable set such that the sets $T^{-kn}(X\setminus A)$ with $k\geq0$ cover $X$ up to a null set, then there is a
+tower of height $n$ whose levels cover $A$ up to a null set (Theorem 1, p. 46 of {cite}`LehrerWeiss1982`). If $T^n$ is ergodic, this holds
+for every $A$ whose complement is not a null set.
 
 % formalisation-note
 
 The formalisation links on this page point to the file `TauCeti/Dynamics/Ergodic/Rokhlin.lean` (by the Tau Ceti contributors), which treats
 bijective maps with a measurable inverse. It calls a set $A$ for which almost every point lies in $\bigcup_{k\in\mathbb{Z}}T^k(A)$ a
 complete section. For a finite invariant measure almost every orbit then visits $A$, in both directions of time. The towers of this file
-consist of the images of their first set. {prf:ref}`thm-towers-over-a-visited-set` and {prf:ref}`thm-rokhlin-lemma-without-invertibility`,
-for maps that need not be bijective, have no links here.
+consist of the images of their first set. Neither towers nor aperiodic maps have a name there: the conditions of
+{prf:ref}`def-rokhlin-tower` are written out in the statements. The covering of {prf:ref}`lem-covers-by-separated-sets` is a private lemma
+of the file, for bijective maps, and has no link for this reason. {prf:ref}`thm-towers-over-a-visited-set` and
+{prf:ref}`thm-rokhlin-lemma-without-invertibility`, for maps that need not be bijective, have no links here, and neither have
+{prf:ref}`prop-aperiodic-maps`, {prf:ref}`thm-towers-and-aperiodic-maps`, {prf:ref}`cor-approximation-by-periodic-maps`, and
+{prf:ref}`ex-towers-and-conservativity`.
