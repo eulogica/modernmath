@@ -618,7 +618,8 @@ are empty for it by {prf:ref}`thm-nonempty-markov-shifts`. The entropies are giv
 ## The doubling map
 
 The map $u\mapsto2u$ of the circle $\mathbb{T}=\mathbb{R}/\mathbb{Z}$ deletes the first digit of a binary expansion. So the shift of the
-sequences of zeros and ones describes this map. Different sequences can describe the same point, but this does not change the entropy.
+sequences of zeros and ones describes this map. Different sequences can describe the same point, but this does not change the entropy. The
+periodic points, the dense orbits, and the invariant measures of this map are the subject of [](#sec-doubling-map).
 
 :::{prf:theorem} Entropy of the doubling map
 :label: thm-entropy-of-the-doubling-map
@@ -643,7 +644,9 @@ $h(D,\mathbb{T})\geq\limsup_{n\to\infty}\frac1n\log(2^n-1)=\log2$ by {prf:ref}`p
 The entropy with lower limits is $h^-(D,\mathbb{T})=\log2$ as well, because $D$ maps $\mathbb{T}$ into itself
 ({prf:ref}`thm-entropy-inf-sup`). The map $D$ is continuous, and so it is uniformly continuous, because $\mathbb{T}$ is compact
 ({prf:ref}`thm-heine-cantor`(1)). So by the power rule ({prf:ref}`thm-entropy-of-iterates`(2)) the map $u\mapsto2^ku$ of $\mathbb{T}$ has
-the entropy $k\log2$ for every $k\geq1$.
+the entropy $k\log2$ for every $k\geq1$. More generally, for every integer $m\neq0$ and every $d\in\mathbb{N}$ the map $u\mapsto mu$ of the
+torus $\mathbb{T}^d$ has the entropy $d\log|m|$ ({prf:ref}`ex-entropy-of-toral-endomorphisms`(2)). There the entropy is found from the
+volumes of the sets of points whose orbits stay close to each other.
 
 % history
 
@@ -682,12 +685,12 @@ a case of {prf:ref}`cor-positive-eigenvectors`.
 
 A second paper of Frobenius, of 1909, proves that no root of a complex matrix is greater in absolute value than the greatest real root of
 the matrix of the absolute values of its entries. So no root of a matrix with nonnegative entries is greater in absolute value than its
-greatest real root (§ 5, pp. 515–516 of {cite}`Frobenius1909`). The paper also shows that for a matrix with positive entries only the
-greatest root has an eigenvector whose entries are nonnegative (§ 5, p. 514 of {cite}`Frobenius1909`). The entries of such an eigenvector
-are positive, and so this is a case of {prf:ref}`cor-positive-eigenvectors` as well. A paper of Frobenius of 1912 shows that the equations
-for an eigenvector that belongs to the greatest root of a matrix with nonnegative entries have a solution whose entries are nonnegative and
-not all zero (§ 1, pp. 457–458 of {cite}`Frobenius1912`). In Walters's book {prf:ref}`thm-perron-frobenius-nonnegative` is a part of the
-Perron–Frobenius theorem (Theorem 0.16, p. 16 of {cite}`Walters1982`).
+greatest real root (§ 5, pp. 515–516 of {cite}`Frobenius1909`). The paper also shows that the greatest root of a matrix with positive
+entries is the only root that has an eigenvector whose entries are nonnegative (§ 5, p. 514 of {cite}`Frobenius1909`). The entries of such
+an eigenvector are positive, and so this is a case of {prf:ref}`cor-positive-eigenvectors` as well. A paper of Frobenius of 1912 shows that
+the equations for an eigenvector that belongs to the greatest root of a matrix with nonnegative entries have a solution whose entries are
+nonnegative and not all zero (§ 1, pp. 457–458 of {cite}`Frobenius1912`). In Walters's book {prf:ref}`thm-perron-frobenius-nonnegative` is a
+part of the Perron–Frobenius theorem (Theorem 0.16, p. 16 of {cite}`Walters1982`).
 
 Marcus's survey of symbolic dynamics treats subshifts of two-sided sequences over finite alphabets. It defines their entropy by the number
 of words, and gives the entropies of the golden mean shift and of the even shift (pp. 435–436 of {cite}`Marcus2023`). It states that the
