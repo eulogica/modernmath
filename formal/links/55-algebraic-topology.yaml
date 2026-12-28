@@ -1759,20 +1759,21 @@ thm:simplicial-fundamental-groupoid-homotopy:
     checked: 2026-12-27
 
 prop:homotopic-edges:
-  - decl: [SSet.Truncated.homotopicL_iff_homotopicR, SSet.Truncated.HomotopicL.refl, SSet.Truncated.HomotopicL.symm, SSet.Truncated.HomotopicL.trans]
+  - decl: [SSet.Truncated.homotopicL_iff_homotopicR, SSet.Truncated.HomotopicL.refl, SSet.Truncated.HomotopicL.symm, SSet.Truncated.HomotopicL.trans, SSet.Edge.HomotopyL.homotopyR, SSet.Edge.HomotopyR.homotopyL]
     match: partial
     note: >-
       The equivalence of (1) and (2), and the last sentence, for simplicial sets that are truncated in dimension 2 and satisfy the same three
-      conditions, SSet.Truncated.Quasicategory₂. Condition (3) does not occur.
-    checked: 2026-12-27
+      conditions, SSet.Truncated.Quasicategory₂. The last two declarations are the equivalence of (1) and (2) for quasicategories. Condition
+      (3) does not occur.
+    checked: 2026-12-28
 
 thm:homotopy-category-inner-horns:
-  - decl: [SSet.Truncated.HomotopyCategory₂, SSet.Truncated.HomotopyCategory₂.homMk_surjective, SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL, SSet.Truncated.Edge.CompStruct.nonempty_iff]
+  - decl: [SSet.Truncated.HomotopyCategory₂, SSet.Truncated.HomotopyCategory₂.homMk_surjective, SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL, SSet.Truncated.Edge.CompStruct.nonempty_iff, SSet.Edge.comp, SSet.Edge.compStruct, SSet.Edge.assoc, SSet.Edge.assoc', SSet.Edge.CompStruct.unique, SSet.Edge.CompStruct.unique']
     match: partial
     note: >-
       Parts (1) and (2), for simplicial sets that are truncated in dimension 2. Here the category is defined by the classes of homotopic
-      edges.
-    checked: 2026-12-27
+      edges. The last six declarations are the composition of edges in a quasicategory, its associativity, and its uniqueness up to homotopy.
+    checked: 2026-12-28
 
 thm:kan-fundamental-groupoid:
   - decl: [SSet.KanComplex.isoCatFundamentalGroupoid, SSet.FundamentalGroupoid.homMk_surjective, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyL, SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyR, SSet.FundamentalGroupoid.homMk_comp_iff]
