@@ -178,9 +178,9 @@ $Df^n(x)E^u_x=E^u_{f^n(x)}$.
 :::
 
 :::{prf:proof}
-For $n\geq0$ this follows from condition (ii) and the chain rule by induction on $n$. For $n>0$ and $y=f^{-n}(x)$, which is a point of
-$\Lambda$, we have $Df^n(y)E^s_y=E^s_x$. The inverse of $Df^n(y)$ is $Df^{-n}(x)$, and so $Df^{-n}(x)E^s_x=E^s_y$. The same argument applies
-to the unstable subspaces.
+For $n\geq0$ this follows from condition (ii) of {prf:ref}`def-hyperbolic-splitting` and the chain rule by induction on $n$. For $n>0$ and
+$y=f^{-n}(x)$, which is a point of $\Lambda$, we have $Df^n(y)E^s_y=E^s_x$. The inverse of $Df^n(y)$ is $Df^{-n}(x)$, and so
+$Df^{-n}(x)E^s_x=E^s_y$. The same argument applies to the unstable subspaces.
 :::
 
 Condition (iii) of {prf:ref}`def-hyperbolic-splitting` concerns the powers $Df^n(x)$ with $n\geq0$ on the stable subspaces and those with
@@ -275,8 +275,9 @@ $\|Df^n(x)v\|$ with $n\geq0$ are bounded. The unstable subspaces are described i
 :::{prf:corollary} Tangent vectors with bounded orbits
 :label: cor-tangent-vectors-with-bounded-orbits
 
-Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$ of a smooth manifold with a continuous Riemannian metric, and
-let $x\in\Lambda$ and $v\in T_xM$. If the numbers $\|Df^n(x)v\|$ for $n\in\mathbb{Z}$ are bounded, then $v=0$.
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and suppose that $f$ has a
+hyperbolic splitting over a set $\Lambda$, as it has over every hyperbolic set. Let $x\in\Lambda$ and $v\in T_xM$. If the numbers
+$\|Df^n(x)v\|$ for $n\in\mathbb{Z}$ are bounded, then $v=0$.
 :::
 
 :::{prf:proof}
@@ -382,11 +383,18 @@ metric, it is one for all of them.
 :::
 
 :::{prf:proof}
-We apply {prf:ref}`thm-conjugacy-of-hyperbolic-sets` to $N=M$ with the second metric, $g=f$, and $h=\mathrm{id}_M$.
+We apply {prf:ref}`thm-conjugacy-of-hyperbolic-sets` to $N=M$ with the second metric, $g=f$, and $h=\mathrm{id}_M$. This gives one
+implication, with the same subspaces and with every rate for the first metric as a rate for the second one. The converse follows if the two
+metrics are exchanged.
 :::
 
 The compactness of $\Lambda$ is used here, because it implies that the norms of the two metrics at the points of $\Lambda$ differ by bounded
-factors.
+factors. Without it the metric matters. For example, let $f(x)=2x$ for $x\in\mathbb{R}$. For the Euclidean metric the subspaces $E^s_x=0$
+and $E^u_x=\mathbb{R}$ form a hyperbolic splitting of $f$ over $\mathbb{R}$. For the continuous Riemannian metric with the norms
+$|v|/\sqrt{1+x^2}$ on $T_x\mathbb{R}=\mathbb{R}$ there is no hyperbolic splitting over $\mathbb{R}$. Indeed, let $x\neq0$ and
+$v\in T_x\mathbb{R}$. The vector $Df^n(x)v=2^nv$ at the point $2^nx$ has the norm $2^n|v|/\sqrt{1+4^nx^2}\leq|v|/|x|$ for every
+$n\in\mathbb{Z}$. So all tangent vectors at $x$ have bounded orbits, and by {prf:ref}`cor-tangent-vectors-with-bounded-orbits` this excludes
+a hyperbolic splitting.
 
 By {prf:ref}`prop-hyperbolic-sets-of-inverses-and-powers` a hyperbolic set of $f$ is a hyperbolic set of the powers $f^k$. The converse
 holds for the sets that $f$ maps onto themselves.
@@ -435,8 +443,8 @@ $n\geq1$. The point $p$ is a *hyperbolic periodic point* of $f$ if the linear ma
 is also called a *hyperbolic fixed point*.
 :::
 
-Every other period of $p$ gives the same notion, because for $k\geq1$ the map $Df^{kn}(p)$ is the $k$-th power of $Df^n(p)$, and its
-eigenvalues are the $k$-th powers of those of $Df^n(p)$.
+Every other period of $p$ that is not $0$ gives the same notion. It has the form $kn$ with $k\geq1$ ({prf:ref}`thm-minimal-period`(1)). The
+map $Df^{kn}(p)$ is the $k$-th power of $Df^n(p)$, and its eigenvalues are the $k$-th powers of those of $Df^n(p)$.
 
 :::{prf:theorem} Hyperbolic periodic orbits
 :label: thm-hyperbolic-periodic-orbits
@@ -532,6 +540,9 @@ $\|DT_A^n(u)J_uv\|=|A^nv|$ are bounded. By {prf:ref}`cor-tangent-vectors-with-bo
 set, and (c) does not hold.
 :::
 
+If the conditions hold, then by {prf:ref}`prop-subsets-and-unions-of-hyperbolic-sets`(1) every closed set $\Lambda\subseteq\mathbb{T}^d$
+with $T_A(\Lambda)=\Lambda$ is a hyperbolic set of $T_A$, for example the closure of the orbit $\{T_A^n(u):n\in\mathbb{Z}\}$ of a point $u$.
+
 For $d=1$ the only matrices are $1$ and $-1$, and the conditions are not satisfied. For $d=2$ and $\det A=1$ they mean that
 $|\operatorname{tr}A|\geq3$, and for $d=2$ and $\det A=-1$ that $\operatorname{tr}A\neq0$ (see
 {prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`). The growth of the tangent vectors has a counterpart for pairs of points:
@@ -570,34 +581,40 @@ the splitting of the vector space by the eigenvalues (Section 1.2, pp. 750–751
 
 According to the same survey, Thom had communicated the two-dimensional toral example to Smale, who showed it to Anosov in the Soviet Union
 in 1961, and by 1962 Anosov had announced the theorem that the diffeomorphisms of compact manifolds that are now called Anosov
-diffeomorphisms are structurally stable (Theorem 3.3, p. 759, and p. 764 of {cite}`Smale1967`). The survey names a note of 1962
-{cite:p}`Anosov1962` for this theorem and a monograph of 1967 on geodesic flows {cite:p}`Anosov1967` for the proofs. We have not seen these
-two works. The survey defines an Anosov diffeomorphism by a continuous splitting of the tangent bundle that is invariant under the
-derivative, contracted on one summand, and expanded on the other, where contraction and expansion are given by inequalities with two
-constants. It shows that on a compact manifold the choice of the Riemannian metric does not matter, and it calls it apparent that the
-diffeomorphisms of the torus given by hyperbolic matrices in $GL(n,\mathbb{Z})$ are Anosov diffeomorphisms (Section 1.3, pp. 758–760 of
-{cite}`Smale1967`).
+diffeomorphisms are structurally stable (Theorem 3.3, p. 759, and p. 764 of {cite}`Smale1967`). The survey names two notes, of 1962
+{cite:p}`Anosov1962` and of 1963 {cite:p}`Anosov1963`, for this theorem and a monograph of 1967 on geodesic flows {cite:p}`Anosov1967` for
+the proofs. We have not seen these three works. The survey defines an Anosov diffeomorphism by a continuous splitting of the tangent bundle
+that is invariant under the derivative, contracted on one summand, and expanded on the other, where contraction and expansion are given by
+inequalities with two constants. It shows that on a compact manifold the choice of the Riemannian metric does not matter, and it calls it
+apparent that the diffeomorphisms of the torus given by hyperbolic matrices in $GL(n,\mathbb{Z})$ are Anosov diffeomorphisms (Section 1.3,
+pp. 758–760 of {cite}`Smale1967`).
 
 The book of Arnold and Avez of 1968 calls these diffeomorphisms, for maps of class $C^2$ of compact connected manifolds,
-$C$-diffeomorphisms, a terminology that it ascribes to Anosov (p. 53 and Definition 13.3, p. 55 of {cite}`ArnoldAvez1968`). It requires that
-the two subspaces have positive dimensions, which do not depend on the point, but not that they depend continuously on it, and it notes that
-they are uniquely determined (Remark 13.4, p. 56 of {cite}`ArnoldAvez1968`). Godbillon's report of November 1968 on the work of Anosov and
-Smale says that the notion was inspired by the geodesic flow of a Riemannian manifold of negative curvature (Section 3, p. 28 of
-{cite}`Godbillon1971`). It calls an automorphism of a vector bundle with a Riemannian metric hyperbolic if the bundle is the direct sum of
-two invariant subbundles, one contracted by the automorphism and one contracted by its inverse, and it states that the two subbundles are
-then uniquely determined (Definitions 2 and 3, p. 25 of {cite}`Godbillon1971`).
+$C$-diffeomorphisms, a terminology that it ascribes to Anosov (p. 53 and Definition 13.3, p. 55 of {cite}`ArnoldAvez1968`). The French
+edition of the book {cite:p}`ArnoldAvez1967`, which we have not seen, is listed in the bibliography of Smale's survey (p. 813 of
+{cite}`Smale1967`). The definition requires that the two subspaces have positive dimensions, but not that they depend continuously on the
+point, and the book notes that they are uniquely determined (Remark 13.4, p. 56 of {cite}`ArnoldAvez1968`). Godbillon's report of November
+1968 on the work of Anosov and Smale says that the notion was inspired by the geodesic flow of a Riemannian manifold of negative curvature
+(Section 3, p. 28 of {cite}`Godbillon1971`). It calls an automorphism of a vector bundle with a Riemannian metric hyperbolic if the bundle
+is the direct sum of two invariant subbundles, one contracted by the automorphism and one contracted by its inverse, and it states that the
+two subbundles are then uniquely determined (Definitions 2 and 3, p. 25 of {cite}`Godbillon1971`).
 
-Hyperbolic sets are defined in the same survey of Smale, which looks for one class of diffeomorphisms that contains its earlier examples.
-There they are closed invariant sets over which the tangent bundle has a continuous invariant splitting of this kind, and the first examples
-are the hyperbolic fixed points and periodic points, whose finite unions cover the case of a finite set, the Anosov diffeomorphisms, and the
-invariant Cantor sets of earlier examples (Section 1.6, pp. 775–776 of {cite}`Smale1967`). Hirsch, Palis, Pugh, and Shub define hyperbolic
-sets of diffeomorphisms of compact manifolds in 1970 as compact sets $\Lambda$ with $f(\Lambda)=\Lambda$ and a continuous invariant
-splitting for which the derivative contracts and expands in one step for some Riemannian metric (Section 2, p. 123 of
-{cite}`HirschPalisPughShub1970`). The inequalities on this page, for the powers of the derivative and for those of its inverse, are those of
-Shub's lectures of 1978 on diffeomorphisms of compact manifolds (Definition 4.1, p. 25 of {cite}`Shub1978`). For such diffeomorphisms the
-lectures contain the criteria for fixed points and for periodic orbits in {prf:ref}`thm-hyperbolic-periodic-orbits` (Examples 4.3 and 4.4,
-pp. 27–28 of {cite}`Shub1978`), and the equivalence of (a) and (b) in {prf:ref}`thm-hyperbolic-toral-automorphisms-are-anosov` for matrices
-of determinant $1$ (Example 4.6, p. 29 of {cite}`Shub1978`).
+Hyperbolic sets are defined in Smale's survey, which looks for one class of diffeomorphisms that contains its earlier examples. There they
+are closed invariant sets over which the tangent bundle has a continuous invariant splitting of this kind, and the first examples are the
+hyperbolic fixed points and periodic points, whose finite unions cover the case of a finite set, the Anosov diffeomorphisms, and the
+invariant Cantor sets of earlier examples (Section 1.6, pp. 775–776 of {cite}`Smale1967`). A paper of Hirsch, Palis, Pugh, and Shub of 1970
+recalls the notion from this survey and from a paper of Hirsch and Pugh {cite:p}`HirschPugh1970`, which we have not seen. In the form that
+is recalled there, for diffeomorphisms $f$ of compact manifolds, a hyperbolic set is a compact set $\Lambda$ with $f(\Lambda)=\Lambda$ and a
+continuous invariant splitting for which the derivative contracts and expands in one step for some Riemannian metric (p. 121 and Section 2,
+p. 123 of {cite}`HirschPalisPughShub1970`).
+
+The inequalities on this page, for the powers of the derivative and for those of its inverse, are among those by which Arnold and Avez
+define $C$-diffeomorphisms (Definition 13.3, p. 55 of {cite}`ArnoldAvez1968`), and Godbillon's report has them for Anosov diffeomorphisms
+(Definitions 2, 3, and 5, pp. 25 and 28 of {cite}`Godbillon1971`). Shub's lectures of 1978 on diffeomorphisms of compact manifolds have them
+for hyperbolic sets (Definition 4.1, p. 25 of {cite}`Shub1978`). For such diffeomorphisms the lectures contain the criteria for fixed points
+and for periodic orbits in {prf:ref}`thm-hyperbolic-periodic-orbits` (Examples 4.3 and 4.4, pp. 27–28 of {cite}`Shub1978`), and the
+equivalence of (a) and (b) in {prf:ref}`thm-hyperbolic-toral-automorphisms-are-anosov` for matrices of determinant $1$ (Example 4.6, p. 29
+of {cite}`Shub1978`).
 
 % formalisation-note
 

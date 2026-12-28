@@ -24,17 +24,16 @@ It also contains a criterion for the continuity of families of complementary sub
 ({prf:ref}`thm-complementary-families-of-subspaces`), its converse and the existence of local bases
 ({prf:ref}`prop-local-bases-of-complementary-families`), and its consequence for the dimensions
 ({prf:ref}`cor-dimensions-of-complementary-families`); the definition of the stable and the unstable bundle
-({prf:ref}`def-stable-and-unstable-bundle`); and the fact that the dimensions of the stable and the unstable subspaces are locally constant
-({prf:ref}`cor-dimensions-of-the-stable-and-unstable-subspaces`).
+({prf:ref}`def-stable-and-unstable-bundle`); the continuity of the tangent map of a continuously differentiable map
+({prf:ref}`lem-continuity-of-the-tangent-map`); local bases of the stable and the unstable subspaces, by which the two bundles are vector
+bundles if the dimensions are constant ({prf:ref}`cor-local-bases-of-the-hyperbolic-splitting`); and the fact that the dimensions of the
+stable and the unstable subspaces are locally constant ({prf:ref}`cor-dimensions-of-the-stable-and-unstable-subspaces`).
 
 **Conventions.** The conventions are those of [](#sec-hyperbolic-sets). For a set $\Lambda\subseteq M$ let $TM|_\Lambda$ be the restriction
 of the tangent bundle $TM\to M$ to $\Lambda$ ({prf:ref}`def-pullback-bundle`(2)). It is a vector bundle over $\Lambda$ by
 {prf:ref}`prop-pullback-vector-bundles`(1), applied to the inclusion $\Lambda\to M$, and a continuous Riemannian metric on $M$ restricts to
-a Riemannian metric on $TM|_\Lambda$. The elements of $TM$ are the pairs $(x,v)$ with $x\in M$ and $v\in T_xM$. The *tangent map* of a
-continuously differentiable map $h\colon M\to N$ is the map $TM\to TN$, $(x,v)\mapsto(h(x),Dh(x)v)$. It is continuous, because in charts it
-has the form $(x,a)\mapsto(G(x),DG(x)a)$ with a continuously differentiable map $G$ between open subsets of the spaces $\mathbb{R}^k$. If a
-vector space is a direct sum $V\oplus W$, then the *projection onto $V$ along $W$* is the linear map $v+w\mapsto v$ for $v\in V$ and
-$w\in W$.
+a Riemannian metric on $TM|_\Lambda$. The elements of $TM$ are the pairs $(x,v)$ with $x\in M$ and $v\in T_xM$. If a vector space is a
+direct sum $V\oplus W$, then the *projection onto $V$ along $W$* is the linear map $v+w\mapsto v$ for $v\in V$ and $w\in W$.
 
 (sec-sh-complementary-families)=
 ## Complementary families of subspaces
@@ -54,9 +53,9 @@ homomorphism of vector bundles.
 :::
 
 :::{prf:proof}
-Let $h$ be an element of the atlas of $p$ over an open set $O$, let $F$ be the fibre of $p$, and for $b\in O$ let
-$A_b=\hat h_b\circ P_b\circ\hat h_b^{-1}$, a linear map $F\to F$. We show that $b\mapsto A_b$ is a continuous map $O\to\mathcal{L}(F)$. By
-{prf:ref}`prop-vector-bundle-homomorphisms`(1) this implies the claim. Let
+Let $h$ be an element of the atlas of $p$ over an open set $O$, let $F$ be the fibre of $p$, and for $b\in O$ let $\hat h_b\colon E_b\to F$
+be the restriction of $\hat h$ to $E_b$ and let $A_b=\hat h_b\circ P_b\circ\hat h_b^{-1}$, a linear map $F\to F$. We show that
+$b\mapsto A_b$ is a continuous map $O\to\mathcal{L}(F)$. By {prf:ref}`prop-vector-bundle-homomorphisms`(1) this implies the claim. Let
 
 $$
 \begin{aligned}
@@ -146,7 +145,31 @@ $$
 are the *stable bundle* and the *unstable bundle* of the splitting.
 :::
 
-A limit of tangent vectors with bounded orbits need not have a bounded orbit. The following theorem describes the stable vectors by
+The two bundles are subsets of $TM$, on which the powers of $f$ act by their derivatives. This action is continuous.
+
+:::{prf:lemma} Continuity of the tangent map
+:label: lem-continuity-of-the-tangent-map
+
+Let $h\colon M\to N$ be a continuously differentiable map of smooth manifolds. The map $TM\to TN$, $(x,v)\mapsto(h(x),Dh(x)v)$, is
+continuous. It is called the *tangent map* of $h$.
+:::
+
+:::{prf:proof}
+Let $m$ and $n$ be the dimensions of $M$ and $N$, and let $\varphi\colon W\to\varphi(W)$ and $\psi\colon W'\to\psi(W')$ be charts of $M$ and
+$N$ with $h(W)\subseteq W'$. Since $h$ is continuous, the domains $W$ of such charts cover $M$. By {prf:ref}`thm-tangent-bundle-manifold`(1)
+the maps $(x,v)\mapsto(\varphi(x),v_\varphi)$ and $(y,w)\mapsto(\psi(y),w_\psi)$ are charts of $TM$ and $TN$. Their domains are the sets of
+the tangent vectors at the points of $W$ and of $W'$, and the images are $\varphi(W)\times\mathbb{R}^m$ and $\psi(W')\times\mathbb{R}^n$.
+Let $G=\psi\circ h\circ\varphi^{-1}$. By {prf:ref}`def-continuously-differentiable-manifolds` the map $G$ is continuously differentiable,
+and $(Dh(x)v)_\psi=DG(\varphi(x))v_\varphi$ for $x\in W$ and $v\in T_xM$. So in these charts the map $(x,v)\mapsto(h(x),Dh(x)v)$ is
+$(a,u)\mapsto(G(a),DG(a)u)$, and this is continuous, because $G$ and $DG$ are. The domains of the charts of $TM$ that we have used are open
+and cover $TM$.
+:::
+
+If $h$ is smooth, then its tangent map is smooth as well ({prf:ref}`prop-tangent-map-smooth`(1)).
+
+For an arbitrary diffeomorphism a limit of tangent vectors with bounded forward orbits need not have a bounded forward orbit. In
+{prf:ref}`ex-hyperbolic-sets`(3) all tangent vectors at the points $x+\mathbb{Z}$ with $0<x<\frac12$ have bounded forward orbits, but at the
+point $0+\mathbb{Z}$ only the vector $0$ has one. The following theorem describes the stable vectors of a hyperbolic splitting by
 inequalities with constants that are the same for all vectors and all points, and such inequalities are preserved under limits.
 
 :::{prf:theorem} The stable and the unstable bundle are closed
@@ -168,11 +191,11 @@ hyperbolic splitting of $f$ over a set $\Lambda$, with the constant $C$ and the 
 (1) The vectors in $E^s_x$ satisfy the inequalities by {prf:ref}`def-hyperbolic-splitting`. If $v$ satisfies them, then the numbers
 $\|Df^n(x)v\|$ with $n\geq0$ are bounded by $C\|v\|$, and $v\in E^s_x$ by {prf:ref}`thm-stable-and-unstable-vectors`(1).
 
-(2) By (1) the set $E^s_\Lambda$ is the intersection of the inverse image of $\Lambda$ under the projection $TM\to M$ with the sets
-$\{(x,v)\in TM:\|Df^n(x)v\|\leq C\lambda^n\|v\|\}$ for $n\geq0$. The tangent map of $f^n$ is continuous, and so is the norm on $TM$
-({prf:ref}`prop-riemannian-metric-continuity`(2)). So all these sets are closed. By
-{prf:ref}`prop-hyperbolic-sets-of-inverses-and-powers`(1) the set $E^u_\Lambda$ is the stable bundle of a hyperbolic splitting of $f^{-1}$,
-and so it is closed as well.
+(2) By (1) the set $E^s_\Lambda$ is the intersection of the inverse image of $\Lambda$ under the continuous projection $TM\to M$ with the
+sets $\{(x,v)\in TM:\|Df^n(x)v\|\leq C\lambda^n\|v\|\}$ for $n\geq0$. The tangent map of $f^n$ is continuous
+({prf:ref}`lem-continuity-of-the-tangent-map`), and so is the norm on $TM$ ({prf:ref}`prop-riemannian-metric-continuity`(2)). So all these
+sets are closed. By {prf:ref}`prop-hyperbolic-sets-of-inverses-and-powers`(1) the set $E^u_\Lambda$ is the stable bundle of a hyperbolic
+splitting of $f^{-1}$, and so it is closed as well.
 :::
 
 If $E^s_\Lambda$ or $E^u_\Lambda$ is closed, then so is $\Lambda$, because $\Lambda$ is the inverse image of this set under the zero section
@@ -181,9 +204,9 @@ $x\mapsto(x,0)$.
 :::{prf:theorem} Continuity of the hyperbolic splitting
 :label: thm-continuity-of-the-hyperbolic-splitting
 
-Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$, and for $x\in\Lambda$ let $P^s_x\colon T_xM\to T_xM$ be the
-projection onto $E^s_x$ along $E^u_x$. The map $P^s\colon TM|_\Lambda\to TM|_\Lambda$, $(x,v)\mapsto(x,P^s_xv)$, is a homomorphism of vector
-bundles. In particular it is continuous.
+Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$ of a smooth manifold with a continuous Riemannian metric, and
+for $x\in\Lambda$ let $P^s_x\colon T_xM\to T_xM$ be the projection onto $E^s_x$ along $E^u_x$. The map
+$P^s\colon TM|_\Lambda\to TM|_\Lambda$, $(x,v)\mapsto(x,P^s_xv)$, is a homomorphism of vector bundles. In particular it is continuous.
 :::
 
 :::{prf:proof}
@@ -195,19 +218,46 @@ Homomorphisms of vector bundles are continuous ({prf:ref}`prop-vector-bundle-hom
 
 The projection onto $E^u_x$ along $E^s_x$ is $v\mapsto v-P^s_xv$, and so it depends continuously on $x$ as well.
 
-The two subspaces also have local bases that depend continuously on the point. Let $m$ be the dimension of $M$. By
-{prf:ref}`prop-local-bases-of-complementary-families`, applied to the vector bundle $TM|_\Lambda\to\Lambda$, every point of $\Lambda$ has a
-neighbourhood $O$ that is open in $\Lambda$ and for which there are a number $k\in\{0,\dots,m\}$ and continuous maps $x\mapsto(x,e_i(x))$
-from $O$ to $TM$ for $i=1,\dots,m$ such that for every $x\in O$ the vectors $e_1(x),\dots,e_k(x)$ are a basis of $E^s_x$ and the vectors
-$e_{k+1}(x),\dots,e_m(x)$ are a basis of $E^u_x$. If the dimension of $E^s_x$ is the same number $k$ for all $x\in\Lambda$, then
-$E^s_\Lambda\to\Lambda$ and $E^u_\Lambda\to\Lambda$ are vector bundles of the ranks $k$ and $m-k$. Their linear local trivialisations over
-the sets $O$ are given by the coordinates with respect to these bases, which are continuous functions on the inverse image of $O$.
+The continuity of the splitting can also be expressed by bases of the two subspaces that depend continuously on the point. The bases exist
+near every point.
+
+:::{prf:corollary} Local bases of the stable and the unstable subspaces
+:label: cor-local-bases-of-the-hyperbolic-splitting
+
+Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$ of a smooth manifold of dimension $m$ with a continuous
+Riemannian metric.
+
+1. Every point of $\Lambda$ belongs to a set $O$ that is open in $\Lambda$ and for which there are a number $k\in\{0,\dots,m\}$ and sections
+   $e_1,\dots,e_m$ of $TM|_\Lambda$ over $O$ such that for every $x\in O$ the vectors $e_1(x),\dots,e_k(x)$ are a basis of $E^s_x$ and the
+   vectors $e_{k+1}(x),\dots,e_m(x)$ are a basis of $E^u_x$.
+1. If $\dim E^s_x$ is the same number $k$ for all $x\in\Lambda$, then the projections $E^s_\Lambda\to\Lambda$ and $E^u_\Lambda\to\Lambda$
+   are real vector bundles of the ranks $k$ and $m-k$, where $E^s_\Lambda$ and $E^u_\Lambda$ have the subspace topologies of $TM$.
+:::
+
+:::{prf:proof}
+(1) By {prf:ref}`thm-continuity-of-the-hyperbolic-splitting` the vector bundle $TM|_\Lambda\to\Lambda$ with the subspaces $E^s_x$ and
+$E^u_x$ satisfies condition (a) of {prf:ref}`prop-local-bases-of-complementary-families`. Condition (b) of this proposition is the claim.
+
+(2) Let $O$ be a set as in (1) that is not empty, with the sections $e_1,\dots,e_m$. The number in (1) is then $k$. By
+{prf:ref}`prop-vector-bundle-frames`(1) the map
+
+$$
+\Bigl(x,\sum_{i=1}^mt_ie_i(x)\Bigr)\mapsto\bigl(x,(t_1,\dots,t_m)\bigr)\qquad(x\in O,\ t_1,\dots,t_m\in\mathbb{R})
+$$
+
+is a linear local trivialisation of $TM|_\Lambda$ over $O$. In particular it is a homeomorphism from the set of the tangent vectors at the
+points of $O$ onto $O\times\mathbb{R}^m$. It maps the vectors in $E^s_\Lambda$ at the points of $O$ onto $O\times(\mathbb{R}^k\times\{0\})$
+and those in $E^u_\Lambda$ onto $O\times(\{0\}\times\mathbb{R}^{m-k})$. So its restrictions to these two sets are linear local
+trivialisations of $E^s_\Lambda\to\Lambda$ and of $E^u_\Lambda\to\Lambda$ over $O$, with the fibres $\mathbb{R}^k$ and $\mathbb{R}^{m-k}$.
+By (1) the sets $O$ cover $\Lambda$, and {prf:ref}`prop-linear-coordinate-changes`(2) gives the claim.
+:::
 
 :::{prf:corollary} Dimensions of the stable and the unstable subspaces
 :label: cor-dimensions-of-the-stable-and-unstable-subspaces
 
-Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$. The functions $x\mapsto\dim E^s_x$ and $x\mapsto\dim E^u_x$
-are locally constant on $\Lambda$. In particular they are constant if $\Lambda$ is connected.
+Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$ of a smooth manifold with a continuous Riemannian metric. The
+functions $x\mapsto\dim E^s_x$ and $x\mapsto\dim E^u_x$ are locally constant on $\Lambda$. In particular they are constant if $\Lambda$ is
+connected.
 :::
 
 :::{prf:proof}
@@ -277,16 +327,16 @@ $Df(x)G^s_x=G^s_{f(x)}$. In the same way $Df(x)G^u_x=G^u_{f(x)}$. We show that $
 Fix $x\in\overline\Lambda$, and let $m=\dim M$. The space $M$ is metrizable ({prf:ref}`prop-smooth-manifold-topology`(4)). So there is a
 sequence of points $x_j\in\Lambda$ with $x_j\to x$, and we may assume that $\dim E^s_{x_j}$ is the same number $k$ for every $j$. By
 {prf:ref}`prop-orthonormal-frames`(2) there is a linear local trivialisation $h$ of $TM$ with fibre $\mathbb{R}^m$ over an open set that
-contains $x$ such that every map $\hat h_y$ preserves the inner products, and we may assume that this set contains all points $x_j$. Let
-$a_{j,1},\dots,a_{j,k}$ be an orthonormal basis of $\hat h(E^s_{x_j})$ and $a_{j,k+1},\dots,a_{j,m}$ an orthonormal basis of
-$\hat h(E^u_{x_j})$. These are unit vectors of $\mathbb{R}^m$, and by {prf:ref}`thm-heine-borel`(3) we may assume, after passing to a
-subsequence, that $a_{j,i}$ converges to a vector $a_i$ for every $i$. The vectors $a_1,\dots,a_k$ are orthonormal, and so are
-$a_{k+1},\dots,a_m$. Let $S$ be the subspace of $T_xM$ that is spanned by $h^{-1}(x,a_1),\dots,h^{-1}(x,a_k)$, and let $U$ be the subspace
-that is spanned by $h^{-1}(x,a_{k+1}),\dots,h^{-1}(x,a_m)$. Then $\dim S=k$ and $\dim U=m-k$. A vector $v=\sum_{i\leq k}t_ih^{-1}(x,a_i)$ in
-$S$ is the limit in $TM$ of the vectors $v_j=\sum_{i\leq k}t_ih^{-1}(x_j,a_{j,i})\in E^s_{x_j}$. The numbers $\|Df^n(x_j)v_j\|$ converge to
-$\|Df^n(x)v\|$ for every $n\in\mathbb{Z}$, because the tangent map of $f^n$ and the norm on $TM$ are continuous
-({prf:ref}`prop-riemannian-metric-continuity`(2)). So {prf:ref}`def-hyperbolic-splitting`(iii) and
-{prf:ref}`prop-lower-bounds-on-a-hyperbolic-splitting` for the vectors $v_j$ give
+contains $x$ such that $\hat h$ preserves the inner products of the tangent spaces at the points of this set, and we may assume that this
+set contains all points $x_j$. Let $a_{j,1},\dots,a_{j,k}$ be an orthonormal basis of $\hat h(E^s_{x_j})$ and $a_{j,k+1},\dots,a_{j,m}$ an
+orthonormal basis of $\hat h(E^u_{x_j})$. These are unit vectors of $\mathbb{R}^m$, and by {prf:ref}`thm-heine-borel`(3) we may assume,
+after passing to a subsequence, that $a_{j,i}$ converges to a vector $a_i$ for every $i$. The vectors $a_1,\dots,a_k$ are orthonormal, and
+so are $a_{k+1},\dots,a_m$. Let $S$ be the subspace of $T_xM$ that is spanned by $h^{-1}(x,a_1),\dots,h^{-1}(x,a_k)$, and let $U$ be the
+subspace that is spanned by $h^{-1}(x,a_{k+1}),\dots,h^{-1}(x,a_m)$. Then $\dim S=k$ and $\dim U=m-k$. A vector
+$v=\sum_{i\leq k}t_ih^{-1}(x,a_i)$ in $S$ is the limit in $TM$ of the vectors $v_j=\sum_{i\leq k}t_ih^{-1}(x_j,a_{j,i})\in E^s_{x_j}$. The
+numbers $\|Df^n(x_j)v_j\|$ converge to $\|Df^n(x)v\|$ for every $n\in\mathbb{Z}$, because the tangent map of $f^n$ and the norm on $TM$ are
+continuous ({prf:ref}`lem-continuity-of-the-tangent-map` and {prf:ref}`prop-riemannian-metric-continuity`(2)). So
+{prf:ref}`def-hyperbolic-splitting`(iii) and {prf:ref}`prop-lower-bounds-on-a-hyperbolic-splitting` for the vectors $v_j$ give
 
 $$
 \|Df^n(x)v\|\leq C\lambda^n\|v\|\quad\text{and}\quad\|v\|\leq C\lambda^n\|Df^{-n}(x)v\|\qquad(v\in S,\ n\geq0).
@@ -304,11 +354,11 @@ with $s\in S$ and $u\in U$. Then $u=v-s\in U\cap G^s_x$, and so $u=0$. Hence $G^
 $T_xM=G^s_x\oplus G^u_x$, and the first inequalities are the estimates that we need.
 :::
 
-It follows that the projections onto the stable subspaces depend continuously on $x\in\Lambda$, and that the dimensions are locally
-constant, for every hyperbolic splitting, whether or not $\Lambda$ is compact. Indeed the stable and the unstable bundle over
-$\overline\Lambda$ are closed by {prf:ref}`thm-stable-and-unstable-bundles-are-closed`(2), and
-{prf:ref}`thm-complementary-families-of-subspaces` and {prf:ref}`cor-dimensions-of-complementary-families` apply to the vector bundle
-$TM|_{\overline\Lambda}$.
+It follows that for every hyperbolic splitting, whether or not $\Lambda$ is compact, the projections onto the stable subspaces depend
+continuously on $x\in\Lambda$, the two subspaces have local bases, and the dimensions are locally constant. Indeed the stable and the
+unstable bundle over $\overline\Lambda$ are closed by {prf:ref}`thm-stable-and-unstable-bundles-are-closed`(2), and
+{prf:ref}`thm-complementary-families-of-subspaces`, {prf:ref}`prop-local-bases-of-complementary-families`, and
+{prf:ref}`cor-dimensions-of-complementary-families` apply to the vector bundle $TM|_{\overline\Lambda}$.
 
 (sec-sh-adapted-metrics)=
 ## Adapted metrics
@@ -321,8 +371,9 @@ and there are metrics for which it is $1$. They are called *adapted metrics*.
 :::{prf:theorem} Adapted metrics
 :label: thm-adapted-metric
 
-Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$, let $\lambda$ be a rate of its splitting, and let
-$\lambda<\mu<1$. There is a smooth Riemannian metric on $M$ in the sense of {prf:ref}`def-riemannian-manifold` whose norms $|v|$ satisfy
+Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$ of a smooth manifold with a continuous Riemannian metric, let
+$\lambda$ be a rate of its splitting, and let $\lambda<\mu<1$. There is a smooth Riemannian metric on $M$ in the sense of
+{prf:ref}`def-riemannian-manifold` whose norms $|v|$ satisfy
 
 $$
 |Df(x)v|\leq\mu|v|\ \text{ for }v\in E^s_x,\qquad|Df^{-1}(x)v|\leq\mu|v|\ \text{ for }v\in E^u_x
@@ -341,9 +392,10 @@ $$
 $$
 
 The terms with $j=0$ show that this is an inner product on $T_xM$. By {prf:ref}`thm-continuity-of-the-hyperbolic-splitting` the maps
-$v\mapsto v^s$ and $v\mapsto v^u$ are continuous on $TM|_\Lambda$, and so are the tangent maps of the powers of $f$ and the given metric. So
-$\langle\cdot,\cdot\rangle'$ is continuous, and by {prf:ref}`prop-riemannian-metric-continuity`(3) it is a Riemannian metric on the vector
-bundle $TM|_\Lambda$. Let $\|v\|'$ be its norms. For $x\in\Lambda$ and $v\in E^s_x$ we have $Df(x)v\in E^s_{f(x)}$ and
+$v\mapsto v^s$ and $v\mapsto v^u$ are continuous on $TM|_\Lambda$, and so are the tangent maps of the powers of $f$
+({prf:ref}`lem-continuity-of-the-tangent-map`) and the given metric. So $\langle\cdot,\cdot\rangle'$ is continuous, and by
+{prf:ref}`prop-riemannian-metric-continuity`(3) it is a Riemannian metric on the vector bundle $TM|_\Lambda$. Let $\|v\|'$ be its norms. For
+$x\in\Lambda$ and $v\in E^s_x$ we have $Df(x)v\in E^s_{f(x)}$ and
 
 $$
 \begin{aligned}
@@ -363,9 +415,10 @@ $$
 r^{-2}\|v\|'^2\leq\beta_p(v_{\varphi_p},v_{\varphi_p})\leq r^2\|v\|'^2\qquad(x\in\Lambda\cap O_p,\ v\in T_xM).
 $$
 
-For every $p\in M\setminus\Lambda$ we choose a chart $\varphi_p$ at $p$ whose domain $O_p$ does not meet $\Lambda$, which is closed, and we
-let $\beta_p$ be the Euclidean inner product. By {prf:ref}`thm-smooth-partition-of-unity` there is a partition of unity $(\chi_p)_{p\in M}$
-on $M$ that is subordinate to $(O_p)_{p\in M}$ and consists of smooth functions. For $x\in M$ and $v,w\in T_xM$ let
+For every $p\in M\setminus\Lambda$ we choose a chart $\varphi_p$ at $p$ whose domain $O_p$ does not meet $\Lambda$, which is closed
+({prf:ref}`thm-compact-sets-hausdorff`(2)), and we let $\beta_p$ be the Euclidean inner product. By {prf:ref}`thm-smooth-partition-of-unity`
+there is a partition of unity $(\chi_p)_{p\in M}$ on $M$ that is subordinate to $(O_p)_{p\in M}$ and consists of smooth functions. For
+$x\in M$ and $v,w\in T_xM$ let
 
 $$
 g_x(v,w)=\sum_{p\in M,\ \chi_p(x)>0}\chi_p(x)\,\beta_p(v_{\varphi_p},w_{\varphi_p}).
@@ -397,8 +450,9 @@ derivative have an absolute value less than $1$. For an Anosov diffeomorphism of
 :::{prf:theorem} Stable and unstable directions of Anosov diffeomorphisms
 :label: thm-stable-and-unstable-directions-of-anosov-diffeomorphisms
 
-Let $f\colon M\to M$ be an Anosov diffeomorphism of a compact smooth manifold of dimension $m\geq1$. Then $E^s_x\neq0$ and $E^u_x\neq0$ for
-every $x\in M$. In particular there is no Anosov diffeomorphism of a nonempty compact smooth manifold of dimension $1$.
+Let $f\colon M\to M$ be an Anosov diffeomorphism of a compact smooth manifold of dimension $m\geq1$ with a continuous Riemannian metric.
+Then $E^s_x\neq0$ and $E^u_x\neq0$ for every $x\in M$. In particular there is no Anosov diffeomorphism of a nonempty compact smooth manifold
+of dimension $1$.
 :::
 
 :::{prf:proof}
@@ -440,17 +494,17 @@ in the definition that the two subspaces are not $0$ (Definition 13.3, p. 55 of 
 November 1968 on the work of Anosov and Smale (Definition 5, p. 28 of {cite}`Godbillon1971`); compare
 {prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms`. For the hyperbolic sets of diffeomorphisms of compact manifolds the
 continuity of a splitting that is only given at every point is an exercise in Shub's lectures of 1978 (Exercise 4.1, pp. 39–40 of
-{cite}`Shub1978`). None of these works says who first proved the continuity.
+{cite}`Shub1978`). At the places cited here none of these works says who first proved the continuity.
 
 For a linear map of a Euclidean space all of whose eigenvalues $\lambda_i$ satisfy $0<|\lambda_i|<1$, Smale's paper of 1963 on stable
 manifolds gives a norm of the space for which the norm of the map is less than $1$ (Theorem 3.1, p. 102 of {cite}`Smale1963`). For vector
-bundles the corresponding change of the norms is due to Mather: Smale's survey of 1967 reports that Mather had shown how to choose the norms
-so that the constant of a contracting automorphism becomes $1$ (p. 759 of {cite}`Smale1967`). In 1970 Hirsch, Palis, Pugh, and Shub defined
-compact hyperbolic sets of diffeomorphisms of compact manifolds by such a metric (Section 2, p. 123 of {cite}`HirschPalisPughShub1970`).
-Shub's lectures prove, also for compact manifolds, that there are a smooth Riemannian metric on the manifold and a number $\sigma<1$ such
-that the derivative and its inverse contract the stable and the unstable vectors by a factor less than $\sigma$ (Proposition 4.2, pp. 26–27
-of {cite}`Shub1978`). The proof adds the squares of the norms of a vector and of its first $n-1$ images, for a large $n$. On this page the
-summands have weights, and this gives all factors that are greater than a rate of the splitting.
+bundles Smale's survey of 1967 reports that Mather had shown how to choose the norms so that the constant of a contracting automorphism
+becomes $1$ (p. 759 of {cite}`Smale1967`). A paper of Hirsch, Palis, Pugh, and Shub of 1970 uses a metric with this property in the
+definition of compact hyperbolic sets of diffeomorphisms of compact manifolds, which it recalls from earlier works (p. 121 and Section 2, p.
+123 of {cite}`HirschPalisPughShub1970`). Shub's lectures prove, also for compact manifolds, that there are a smooth Riemannian metric on the
+manifold and a number $\sigma<1$ such that the derivative and its inverse contract the stable and the unstable vectors by a factor less than
+$\sigma$ (Proposition 4.2, pp. 26–27 of {cite}`Shub1978`). The proof adds the squares of the norms of a vector and of its first $n-1$
+images, for a large $n$. On this page the summands have weights, and this gives all factors that are greater than a rate of the splitting.
 
 % formalisation-note
 
@@ -460,6 +514,9 @@ The results on the stable and the unstable bundle are formalised in Tau Ceti (by
 dimension the closedness is proved there as well. The results on complementary subspaces of the fibres of a vector bundle are in the folder
 `TauCeti/Topology/VectorBundle`. In `Complementary/Projection.lean` it is proved that, if both families are closed, the projections are
 continuous in every linear local trivialisation and the dimensions are locally constant. In `ConstantRank.lean` it is proved that the images
-and the kernels of a homomorphism of constant rank have local bases that depend continuously on the point. That families with such local
-bases are closed, the continuity of the splitting of a hyperbolic set as a statement of its own, the extension to the closure, adapted
-metrics, and {prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms` were not found in these files.
+and the kernels of a homomorphism of constant rank have local bases that depend continuously on the point, and in `Subbundle.lean` that a
+family of subspaces with such local bases, all with the same number of elements, is a vector bundle with the subspace topology. The
+continuity of the tangent map is in Mathlib, in `Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean` (by Sébastien Gouëzel and Floris van
+Doorn). That families with such local bases are closed, the continuity of the splitting of a hyperbolic set and the existence of its local
+bases as statements of their own, the extension to the closure, adapted metrics, and
+{prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms` were not found in these files.
