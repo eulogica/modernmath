@@ -1,11 +1,11 @@
 (sec-invariant-curves-of-twist-maps)=
 # Invariant curves of twist maps
 
-Birkhoff's theorem says that a simple closed curve in an open annulus that is not contractible in the annulus and is invariant under an
-area-preserving twist map meets every radial segment in exactly one point. So the curve is the graph of a continuous function of the angular
-coordinate. For example, the twist map $(x,y)\mapsto(x+y,y)$, where the angular coordinate $x$ is taken modulo $1$, leaves every circle on
-which $y$ is constant invariant. The map $(x,y)\mapsto(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$ preserves the area as well,
-and for $|\varepsilon|>\frac1\pi$ it has no invariant curve that goes around the annulus.
+An invariant curve of a twist map of an annulus is a simple closed curve that the map takes onto itself. By Birkhoff's theorem, every such
+curve that goes around an open annulus is the graph of a continuous function of the angular coordinate, if the twist map preserves an area.
+For example, the twist map $(x,y)\mapsto(x+y,y)$, where the angular coordinate $x$ is taken modulo $1$, leaves every circle on which $y$ is
+constant invariant. The map $(x,y)\mapsto(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$ preserves the area as well, and for
+$|\varepsilon|>\frac1\pi$ it has no invariant curve that goes around the annulus.
 
 An invariant curve that goes around an annulus divides it into two invariant parts, and so it is an obstacle that no orbit can cross. On an
 invariant graph the twist map acts like a homeomorphism of a circle, and it has a rotation number there. If the points are moved further the
@@ -42,8 +42,8 @@ invariant curve* of $f$ is a set $C\subseteq\mathbb{T}_\ell\times Y$ with $f(C)=
 $C$ that is not null-homotopic as a map from $\mathbb{S}$ to $\mathbb{T}_\ell\times Y$.
 :::
 
-So $C$ is a simple closed curve, and in particular it is compact and not empty. The condition on the homotopy excludes curves such as small
-invariant circles around a fixed point of $f$. If $Y$ is an interval, then the curves that satisfy it are those that go around the annulus.
+So $C$ is a simple closed curve, and in particular it is compact and not empty. If $Y$ is an interval, then the condition on the homotopy
+says that $C$ goes around the annulus. It excludes, for example, a small invariant circle around a fixed point of $f$.
 
 :::{prf:proposition} Parametrisations
 :label: prop-parametrisations-of-rotational-invariant-curves
@@ -123,8 +123,8 @@ composition with a homeomorphism $\mathbb{S}\to\mathbb{T}_\ell$. The claim follo
 {prf:ref}`prop-parametrisations-of-rotational-invariant-curves`(2).
 :::
 
-By (1) the map $x\mapsto\frac1\ell G(\ell x)$ is a homeomorphism of the line that is a monotone map of degree one. Its translation number
-measures the average displacement along the orbits on the graph, in multiples of the period.
+By (1) the map $x\mapsto\frac1\ell G(\ell x)$ is a monotone map of degree one. Its translation number is the average horizontal displacement
+along the orbits on the graph, in multiples of the period.
 
 :::{prf:definition} Rotation number of an invariant graph
 :label: def-rotation-number-of-an-invariant-graph
@@ -219,7 +219,8 @@ a compact band have a common Lipschitz constant.
 An invariant curve that goes around the annulus is the common boundary of two invariant domains. In the strip the lower one of them contains
 all points of small height. Birkhoff's theorem is first proved for such domains. The proof considers the points of the domain that can be
 reached from below on a vertical line. The rest of the domain consists of pieces that are attached to this set along vertical segments, on
-the left or on the right. A twist map moves the pieces on one side strictly into each other, and this is impossible if it preserves an area.
+the left or on the right. A twist map or its inverse takes the union of the pieces on one side into a proper part of itself, and this is
+impossible if an area is preserved.
 
 The first lemma is about the topology of the plane.
 
@@ -407,8 +408,9 @@ $w\geq\varphi(u_n)$. Since $F_1(u_n,v_n)=x_n>x=F_1(u_n,w)$ and $F_1(u_n,\,\cdot\
 $(u_n,v_n)$ belongs to $K$. But $(u_n,v_n)=F^{-1}(x_n,t)$ belongs to $F^{-1}(U)=U$, a contradiction.
 :::
 
-The passage from curves to domains uses the *Jordan curve theorem*: the complement of a simple closed curve $\Gamma$ in the plane has
-exactly two connected components, one of them is bounded and the other one is unbounded, and $\Gamma$ is the frontier of each of them.
+The passage from curves to domains uses the *Jordan curve theorem*, which is given here without proof: the complement of a simple closed
+curve $\Gamma$ in the plane has exactly two connected components, one of them is bounded and the other one is unbounded, and $\Gamma$ is the
+frontier of each of them.
 
 :::{prf:theorem} Birkhoff's theorem on invariant curves
 :label: thm-birkhoff-invariant-curve-theorem
@@ -492,48 +494,65 @@ $S_\varepsilon(x,y)=(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$.
 
 % history
 
-Birkhoff treated the curves of this page in Section 44 of a memoir in volume 43 of the *Acta Mathematica* {cite:p}`Birkhoff1920`, according
-to the paper of 1932 that is described next (p. 5 of {cite}`Birkhoff1932Curves`). We have not seen the memoir. Herman refers to it for the
-Lipschitz condition, for the comparison of the rotation numbers of two curves, and for the theorem on invariant domains (Chapter I,
-Introduction, p. 3 of {cite}`Herman1983`).
+The theorem on invariant curves is in Birkhoff's memoir on the transformations of surfaces, which was printed in March 1920, in a volume of
+the *Acta Mathematica* with the date 1922. The memoir considers an analytic transformation near a fixed point in the plane that preserves
+the orientation and has an invariant integral $\iint Q\,du\,dv$, where $Q$ is an analytic function that is not zero at the fixed point
+(Section 1, pp. 1–2 of {cite}`Birkhoff1920`). A closed curve is there the boundary of a simply connected domain (Section 42, p. 79 of
+{cite}`Birkhoff1920`). In a neighbourhood of an elliptic fixed point in which the transformation turns every radial direction to one side
+and its inverse turns it to the other side, every invariant curve that encloses the fixed point meets each radius in only one point, and
+near each of its points it lies in an angle that does not contain the radial direction (Sections 44 and 48, pp. 85–86 and 92 of
+{cite}`Birkhoff1920`). The second statement bounds the difference quotients along the curve. The proof considers the points inside the curve
+that can be reached from the fixed point along a radius, and then the points that can be reached along curves which turn to one side only.
+The memoir also attaches a rotation number to the curves, a notion that it ascribes to Poincaré (Sections 45 and 46, p. 88 of
+{cite}`Birkhoff1920`). If two different invariant curves have a common point, then their rotation numbers are equal and rational multiples
+of $2\pi$. If they are disjoint, then the outer one has the larger rotation number, provided that the angle of the rotation increases with
+the radius (Section 46, pp. 89–91 of {cite}`Birkhoff1920`). The invariant integral makes this inequality strict in all cases. Without an
+invariant area it is strict if one of the two numbers is irrational, as in
+{prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4). Birkhoff's book of 1927 has a shorter form of the proof for the boundary
+of an invariant domain, together with the results on rotation numbers (Chapter VIII, Section 5, pp. 221–225 of {cite}`Birkhoff1927`).
 
-The paper of 1932 considers one-to-one analytic transformations of a closed annulus onto itself that preserve areas and turn every radial
-direction to its left, except possibly on the two boundary circles. It proves that an invariant curve that divides the annulus into two
-parts and is not one of the boundary circles meets every radius exactly once, and so has an equation $r=f(\theta)$ with a continuous
-function $f$ of period $2\pi$ (Sections 2 and 3, pp. 4–9 of {cite}`Birkhoff1932Curves`). The word curve has a wide meaning there. It stands
-for a closed set that divides the plane into two simply connected domains such that each of its points is on the frontier of one of them (p.
-2 of {cite}`Birkhoff1932Curves`). The proof looks at the points of the inner domain that are accessible from the inner circle along a
-radius, and then at the points that are accessible along curves which turn to one side only (pp. 6–9 of {cite}`Birkhoff1932Curves`). A
-second paper of the same year states for the neighbourhood of an invariant point of general stable type that the difference quotients of the
-function $f$ are bounded, that of two invariant curves the outer one has the larger rotation number if the transformation turns the radial
-directions to the left, and that two different invariant curves can have the same rotation number only if it is rational (p. 372 of
-{cite}`Birkhoff1932Regions`).
+A paper of 1932 treats a whole annulus. It considers one-to-one analytic transformations of a closed annulus onto itself that preserve areas
+and turn every radial direction to its left, except possibly on the two boundary circles. It proves that an invariant curve that divides the
+annulus into two parts and is not one of the boundary circles meets every radius exactly once, and so has an equation $r=f(\theta)$ with a
+continuous function $f$ of period $2\pi$ (Sections 2 and 3, pp. 4–9 of {cite}`Birkhoff1932Curves`). The word curve has a wide meaning there.
+It stands for a closed set that divides the plane into two simply connected domains such that each of its points is on the frontier of one
+of them (p. 2 of {cite}`Birkhoff1932Curves`). A second paper of the same year states again the results for the neighbourhood of a fixed
+point, among them that the difference quotients of $f$ are bounded (p. 372 of {cite}`Birkhoff1932Regions`).
 
-Herman's volume of 1983 begins with an account of this theory. It has the Lipschitz condition for the invariant graphs of diffeomorphisms of
-class $C^1$ that turn the vertical by an angle with a positive lower bound, without an invariant area (Chapter I, 2.2, pp. 7–9 of
+Katok's paper of 1982 has the Lipschitz condition without an invariant area. It treats twist homeomorphisms of $\mathbb{T}\times[0,1]$ and
+closed invariant sets that are graphs of continuous functions on closed subsets of the circle, if a lift of the map preserves the order of
+the first coordinates of their points. These functions have a common modulus of continuity, and they have a common Lipschitz constant if the
+map is a diffeomorphism of class $C^1$ with $\partial F_1/\partial y>0$ (Propositions 1 and 2, pp. 186–187 of {cite}`Katok1982`). The proof
+of {prf:ref}`thm-invariant-graphs-are-lipschitz` uses the same inequalities.
+
+Herman's volume of 1983 begins with an account of Birkhoff's theory. It has the Lipschitz condition for the invariant graphs of
+diffeomorphisms of class $C^1$ that turn the vertical by an angle with a positive lower bound (Chapter I, 2.2, pp. 7–9 of
 {cite}`Herman1983`), and the comparison of the rotation numbers of two disjoint invariant graphs, with a strict inequality if one of them is
 irrational or if the diffeomorphism preserves Lebesgue measure (Chapter I, 2.4.1–2.4.4, pp. 10–11 of {cite}`Herman1983`). The theorem on
 invariant domains is proved for diffeomorphisms of $\mathbb{T}\times[0,\infty)$ that preserve a Radon measure whose support is the whole
 annulus. The domain is supposed to be the interior of its closure (Chapter I, 3.1, p. 12 of {cite}`Herman1983`). The theorem on curves in
-$\mathbb{T}\times\mathbb{R}$ is derived from it under a condition that allows one to change the diffeomorphism far below the curve (Chapter
-I, 4.2, p. 25 of {cite}`Herman1983`).
+$\mathbb{T}\times\mathbb{R}$ is derived from it for diffeomorphisms that preserve the area, under a condition that allows one to change the
+diffeomorphism far below the curve (Chapter I, 4.2, p. 25 of {cite}`Herman1983`). In an appendix to this chapter Fathi proves the theorem on
+invariant domains for homeomorphisms of $\mathbb{T}\times[0,\infty)$ that preserve the orientation and deviate the verticals, for a domain
+that consists of non-wandering points and is homeomorphic to $\mathbb{T}\times[0,\infty)$, with compact closure (p. 41 of
+{cite}`Fathi1983`). The proof of {prf:ref}`thm-invariant-domains-of-twist-maps` is Fathi's, adapted to open strips. The decomposition of the
+domain in {prf:ref}`lem-points-accessible-from-below` is the content of the first five lemmas there, and the two steps that exclude the
+pieces on the two sides, and the proof that $\varphi$ is continuous, are in the rest of the appendix (pp. 42–46 of {cite}`Fathi1983`). That
+a vertical segment cuts the domain into two parts follows there from the hypothesis that the domain is homeomorphic to
+$\mathbb{T}\times[0,\infty)$ (p. 43 of {cite}`Fathi1983`); Herman uses the theorem of Jordan and Schoenflies (Chapter I, 3.5.2, p. 18 of
+{cite}`Herman1983`). {prf:ref}`lem-vertical-segments-that-separate` takes the place of these arguments.
 
-In an appendix to this chapter Fathi proves the theorem on invariant domains for homeomorphisms of $\mathbb{T}\times[0,\infty)$ that
-preserve the orientation and deviate the verticals, for a domain that consists of non-wandering points and is homeomorphic to
-$\mathbb{T}\times[0,\infty)$, with compact closure (p. 41 of {cite}`Fathi1983`). The proof of {prf:ref}`thm-invariant-domains-of-twist-maps`
-is Fathi's, adapted to open strips. The decomposition of the domain in {prf:ref}`lem-points-accessible-from-below` is the content of the
-first five lemmas there, and the two steps that exclude the pieces on the two sides, and the proof that $\varphi$ is continuous, are in the
-rest of the appendix (pp. 42–46 of {cite}`Fathi1983`). For the separation of the domain by a vertical segment Fathi refers to general facts
-on surfaces, and Herman to the theorem of Jordan and Schoenflies (Chapter I, 3.5.2, p. 18 of {cite}`Herman1983`).
-
-Chenciner's report of 1985 states the theorem for monotone twist maps of $\mathbb{T}\times[0,1]$ and domains of non-wandering points, and
-adds that by Poincaré's recurrence theorem it applies to all invariant domains if the map preserves the area (§ 2, Remark 2, p. 152 of
-{cite}`Chenciner1985`). The report also has the short proof of the Lipschitz condition that is given here for
-{prf:ref}`thm-invariant-graphs-are-lipschitz`. It is given there for sets on which the map preserves the order of the first coordinates,
-with references to Birkhoff and to Katok (pp. 150–151 of {cite}`Chenciner1985`). An equation for $\frac12(G+G^{-1})$ like the one in
-{prf:ref}`ex-standard-map-without-invariant-curves`(2) is used there to estimate the Lipschitz constant for a map that is close to a shear
-(p. 152 of {cite}`Chenciner1985`). The Jordan curve theorem, which is quoted here without proof, is in the textbook of Munkres (Theorem
-63.4, p. 390 of {cite}`Munkres2000`).
+Mather's paper of 1984 states Birkhoff's theorem for diffeomorphisms of class $C^1$ of $\mathbb{T}\times\mathbb{R}$ that preserve the area,
+the orientation, and the two ends and tilt the verticals to one side, for domains and for curves (Section 2, pp. 302–303 of
+{cite}`Mather1984`), and applies it to the standard map $S_\varepsilon$. If $G$ is the map on an invariant graph, then
+$G(x)+G^{-1}(x)=2x+\varepsilon\sin(2\pi x)$, and so the derivative of the right-hand side is positive (Sections 5–7, pp. 305–307 of
+{cite}`Mather1984`). This is the argument of {prf:ref}`ex-standard-map-without-invariant-curves`(2). A comparison of the Lipschitz constants
+of $G$ and $G^{-1}$ then gives more: there is no rotational invariant curve if $2\pi|\varepsilon|>\frac43$ (Section 1, p. 302, and Section
+6, pp. 306–307 of {cite}`Mather1984`). Chenciner's report of 1985 states the theorem on invariant domains for twist maps of
+$\mathbb{T}\times[0,1]$ and domains of non-wandering points, and adds that by Poincaré's recurrence theorem it applies to all invariant
+domains if the map preserves the area (§ 2, Remark 2, p. 152 of {cite}`Chenciner1985`). The Jordan curve theorem is in the textbook of
+Munkres, for simple closed curves in the sphere, from which one obtains the plane by the removal of a point outside the curve (Theorem 63.4,
+p. 390 of {cite}`Munkres2000`).
 
 % formalisation-note
 
@@ -543,5 +562,5 @@ This covers {prf:ref}`def-rotational-invariant-curve` and {prf:ref}`prop-paramet
 {prf:ref}`prop-conjugation-of-rotational-invariant-curves`.
 
 Invariant graphs, their rotation numbers, and the Lipschitz condition are formalised in Tau Ceti for the billiard map of a strictly convex
-table, in the files `RotationNumber.lean` and `InvariantGraph/Lipschitz.lean` of the folder `TauCeti/Dynamics/Billiard`. No formal proof of
-Birkhoff's theorem was found in Tau Ceti or in Mathlib.
+table, in the files `RotationNumber.lean` and `InvariantGraph/Lipschitz.lean` of the folder `TauCeti/Dynamics/Billiard`. Birkhoff's theorem
+on invariant curves is not formalised in Tau Ceti or in Mathlib.

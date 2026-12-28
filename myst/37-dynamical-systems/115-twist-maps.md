@@ -1,40 +1,44 @@
 (sec-twist-maps)=
 # Twist maps of the annulus
 
-A twist map is a homeomorphism of an annulus that preserves each of the two ends of the annulus and turns every radial segment to one side:
-the angular coordinate of the image point, followed continuously, is strictly monotone along the segment. For example, let the points of an
-annulus have an angular coordinate $x$, which counts modulo $1$, and a radial coordinate $y\in[0,1]$. The map $(x,y)\mapsto(x+y,y)$ rotates
-each circle on which $y$ is constant, and the larger $y$ is, the larger is the angle of the rotation. The image of a radial segment is a
-curve that winds once around the annulus.
+A twist map is a homeomorphism of an annulus that preserves each of the two ends of the annulus and turns every radial segment to the same
+side: the angular coordinate of the image point, followed continuously, is strictly monotone along the segment. For example, let the points
+of an annulus have an angular coordinate $x$, which counts modulo $1$, and a radial coordinate $y\in[0,1]$. The map $(x,y)\mapsto(x+y,y)$
+rotates every circle on which $y$ is constant, by the fraction $y$ of a full turn. The image of a radial segment is a curve that winds once
+around the annulus.
 
-To follow the angle one passes to the strip that covers the annulus. A twist map of the annulus with the angular coordinate $x$ modulo
-$\ell$ is then given by a homeomorphism $F=(F_1,F_2)$ of a strip that commutes with the translation $(x,y)\mapsto(x+\ell,y)$, preserves the
-two ends of the strip, and for which $F_1(x,y)$ is a strictly monotone function of $y$ for every $x$. The twist gives new coordinates: a
-point $(x,y)$ is determined by $x$ and by the first coordinate $X=F_1(x,y)$ of its image. If the map is continuously differentiable with
-$\partial F_1/\partial y>0$ at every point, preserves an area, and satisfies a further condition, which is called exactness, then it is
-described in these coordinates by a single function of $x$ and $X$, its generating function.
+To follow the angle one passes to the strip that covers the annulus. If the angular coordinate counts modulo $\ell$, then a twist map is
+given by a homeomorphism $F=(F_1,F_2)$ of a strip that commutes with the translation $(x,y)\mapsto(x+\ell,y)$ and preserves the two ends of
+the strip, and for which $F_1(x,y)$ is a strictly increasing function of $y$ for every $x$, or a strictly decreasing one for every $x$. So a
+point $(x,y)$ is determined by $x$ and by the first coordinate $X=F_1(x,y)$ of its image. A homeomorphism $F$ of an open strip of class
+$C^1$ is called exact if $F_2\,dF_1-y\,dx$ is the differential of a function that has the period $\ell$ in $x$. An exact homeomorphism
+preserves the area. If it is a twist map with $\partial F_1/\partial y>0$ at every point, then it is described by a single function of $x$
+and $X$, its generating function, and the sequences of the first coordinates of its orbits are the solutions of a difference equation.
 
 This page contains, as its main results, the theorem that the inverse of a twist map twists to the other side
 ({prf:ref}`thm-inverse-of-a-twist-lift` for closed annuli, {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip` for open ones); the
 theorems that exact maps preserve an area ({prf:ref}`thm-exact-maps-preserve-area` and {prf:ref}`thm-exact-maps-preserve-a-measure`); and
-the generating function of an exact twist map, together with the description of the orbits as solutions of a difference equation
+the generating function of an exact twist map, together with the description of the orbits by a difference equation
 ({prf:ref}`thm-generating-function-of-a-twist-map` and {prf:ref}`cor-orbits-and-the-generating-function`).
 
 It also contains the homeomorphisms of an annulus that are induced by homeomorphisms of the strip ({prf:ref}`def-strip-and-annulus` and
 {prf:ref}`prop-homeomorphisms-induced-on-the-annulus`), and their restrictions to invariant circles
-({prf:ref}`prop-invariant-horizontal-lines`); the definitions of twist lifts of closed and of open strips and of monotone twist maps, with
-examples ({prf:ref}`def-twist-lift`, {prf:ref}`def-twist-lift-of-an-open-strip`, and {prf:ref}`def-monotone-twist-map`, and
-{prf:ref}`ex-shears-and-the-standard-map`); the restriction to the open strip, the composition with translations, and changes of the height
-({prf:ref}`prop-twist-lifts-restrict-to-the-open-strip`, {prf:ref}`prop-deck-translates-of-twist-lifts`,
-{prf:ref}`prop-change-of-the-height`, and {prf:ref}`prop-conjugation-by-a-reversal-of-the-height`); the position of a point relative to the
-image of a vertical line ({prf:ref}`lem-image-of-a-vertical-line`); negative twist lifts ({prf:ref}`cor-negative-twist-lifts`); the
-definition of exact maps, their flux, their behaviour under changes of the height, and their characterisation by area and flux
-({prf:ref}`def-exact-map-of-the-strip` and {prf:ref}`prop-flux-of-an-exact-map`, {prf:ref}`prop-exact-maps-and-changes-of-the-height`, and
-{prf:ref}`prop-area-preserving-maps-with-zero-flux`); the invariant measure on the annulus
-({prf:ref}`cor-invariant-measure-on-the-annulus`); the twist coordinates and the periodicity of the generating function
-({prf:ref}`prop-twist-coordinates` and {prf:ref}`prop-periodicity-of-the-generating-function`); and shears and the standard map as examples
-of exact twist maps with their generating functions ({prf:ref}`ex-exact-twist-maps` and
-{prf:ref}`ex-generating-function-of-the-standard-map`). The curves that are invariant under a twist map are the subject of
+({prf:ref}`prop-invariant-horizontal-lines`). It defines twist lifts of closed and of open strips and monotone twist maps, with shears and
+the standard map as examples ({prf:ref}`def-twist-lift`, {prf:ref}`def-twist-lift-of-an-open-strip`, and {prf:ref}`def-monotone-twist-map`,
+and {prf:ref}`ex-shears-and-the-standard-map`), and it treats their restriction to the open strip, their composition with deck translations,
+and increasing changes of the height ({prf:ref}`prop-twist-lifts-restrict-to-the-open-strip`,
+{prf:ref}`prop-deck-translates-of-twist-lifts`, and {prf:ref}`prop-change-of-the-height`). To the inverse belong a lemma on the position of
+a point relative to the image of a vertical line ({prf:ref}`lem-image-of-a-vertical-line`), a characterisation of the negative twist lifts
+({prf:ref}`cor-negative-twist-lifts`), and the conjugation by a reversal of the height
+({prf:ref}`prop-conjugation-by-a-reversal-of-the-height`).
+
+The part on exact maps contains their definition ({prf:ref}`def-exact-map-of-the-strip`), their flux ({prf:ref}`prop-flux-of-an-exact-map`),
+their behaviour under changes of the height ({prf:ref}`prop-exact-maps-and-changes-of-the-height`), the invariant measure on the annulus
+({prf:ref}`cor-invariant-measure-on-the-annulus`), a characterisation by area and flux
+({prf:ref}`prop-area-preserving-maps-with-zero-flux`), and examples ({prf:ref}`ex-exact-twist-maps`). The last part contains the twist
+coordinates $x$ and $X$ ({prf:ref}`prop-twist-coordinates`), the periodicity of the generating function
+({prf:ref}`prop-periodicity-of-the-generating-function`), and the generating function of the standard map
+({prf:ref}`ex-generating-function-of-the-standard-map`). The curves that are invariant under a twist map are the subject of
 [](#sec-invariant-curves-of-twist-maps).
 
 **Conventions.** On this page $\ell>0$ is a real number, the *period*, and
@@ -126,8 +130,8 @@ A *negative twist lift* is a homeomorphism with the same properties, except that
 of the annulus $\mathbb{T}_\ell\times[a,b]$ is a *twist map* if it is induced by a positive or by a negative twist lift.
 :::
 
-By (3) the image of a vertical segment is a curve that crosses every vertical line at most once, and it crosses from the left to the right
-as the height increases. One also says that $F$ deviates, or turns, the verticals to the right. By
+By (3) the image of a vertical segment under a positive twist lift is a curve that crosses every vertical line at most once, and it crosses
+from the left to the right as the height increases. One also says that $F$ deviates, or turns, the verticals to the right. By
 {prf:ref}`prop-invariant-horizontal-lines` a twist lift maps each of the two boundary lines onto itself and is strictly increasing along it.
 
 An open strip has no boundary lines. There (2) is replaced by a condition on the points near the two ends of the strip.
@@ -147,8 +151,13 @@ A *negative twist lift* is a homeomorphism with the same properties, except that
 of the annulus $\mathbb{T}_\ell\times J$ is a *twist map* if it is induced by a positive or by a negative twist lift.
 :::
 
-Condition (2) says that $F_2(x,y)$ converges to the lower end of $J$ as $y$ does, uniformly in $x$, and to the upper end of $J$ as $y$ does.
-The ends may be infinite.
+Condition (2) says that $F_2(x,y)$ converges, uniformly in $x$, to the lower end of $J$ as $y$ does, and to the upper end of $J$ as $y$
+does. The ends may be infinite. The condition does not follow from the other two: the homeomorphism $(x,y)\mapsto(x+y,-y)$ of
+$\mathbb{R}\times\mathbb{R}$ has the properties (1) and (3), but it exchanges the two ends.
+
+The generating function of {prf:ref}`thm-generating-function-of-a-twist-map` rests on the function that is inverse to $y\mapsto F_1(x,y)$.
+If $F$ is of class $C^1$, then this inverse function is differentiable if and only if the derivative of $F_1$ with respect to $y$ has no
+zero. This is the condition in the next definition.
 
 :::{prf:definition} Monotone twist maps
 :label: def-monotone-twist-map
@@ -177,8 +186,8 @@ A map of class $C^1$ can be a positive twist lift although $\partial_yF_1$ vanis
    is a monotone twist map of the plane $\mathbb{R}\times\mathbb{R}$ with the period $1$. It commutes with $T$, its inverse is
    $(x,y)\mapsto(x-y,\ y-\varepsilon\sin(2\pi(x-y)))$, the second coordinates of $S_\varepsilon(x,y)$ and of $(x,y)$ differ by at most
    $|\varepsilon|$, so that $S_\varepsilon$ preserves the ends, and the derivative of the first coordinate with respect to $y$ is $1$.
-1. Let $c\in\mathbb{R}$. The map $(x,y)\mapsto(x+y,y+c)$ is a monotone twist map of $\mathbb{R}\times\mathbb{R}$ with every period. For
-   $c\neq0$ it moves all points to one of the two ends of the strip.
+1. Let $c\in\mathbb{R}$. The map $(x,y)\mapsto(x+y,y+c)$ is a monotone twist map of $\mathbb{R}\times\mathbb{R}$ with every period. Every
+   step changes the height by $c$. So for $c\neq0$ every orbit leaves every band $\mathbb{R}\times[a,b]$.
 :::
 
 :::{prf:proposition} Restriction to the open strip
@@ -208,8 +217,9 @@ The second coordinates of $T^m\circ F$ and $F$ are equal, and the first ones dif
 $(T^m\circ F)^{-1}=F^{-1}\circ T^{-m}$.
 :::
 
-By {prf:ref}`prop-homeomorphisms-induced-on-the-annulus` the maps $T^m\circ F$ induce the same map of the annulus as $F$. So the property
-that a homeomorphism of an annulus over an interval has a positive twist lift can be tested on any one of its lifts.
+By {prf:ref}`prop-homeomorphisms-induced-on-the-annulus` the maps $T^m\circ F$ induce the same map of the annulus as $F$. They are the only
+homeomorphisms of the strip that commute with $T$ and induce this map, because an interval is connected. So if a homeomorphism of an annulus
+over an interval has one positive twist lift, then all these homeomorphisms are positive twist lifts.
 
 The height can be replaced by an increasing function of the height. For example, the squared distance from the centre takes the place of the
 distance in a round annulus.
@@ -247,9 +257,9 @@ $\partial_yG_1(x,y)=\partial_yF_1(x,\varphi^{-1}(y))\,(\varphi^{-1})'(y)>0$.
 (sec-tw-inverse)=
 ## The inverse of a twist map
 
-Let $F$ be a positive twist lift. The image of the vertical line through $x$ is the graph of a function on an interval. It cuts the strip
-into two parts, and these are the images of the points on the left and on the right of the vertical line. The left part is the one above the
-graph.
+Let $F$ be a positive twist lift. The image of the vertical line through $x$ is the graph of a function on an interval. This graph cuts the
+strip into two parts, which are the images of the points on the left and on the right of the vertical line. The image of the left side lies
+above the graph.
 
 :::{prf:lemma} The image of a vertical line
 :label: lem-image-of-a-vertical-line
@@ -497,6 +507,9 @@ $$
 This is the claim.
 :::
 
+In the situation of the theorem $\det DF$ is positive, and so $F^{-1}$ is of class $C^1$ ({prf:ref}`cor-diffeomorphisms`). Hence a positive
+twist lift of class $C^1$ that is exact for such a form $g\,dx$ and satisfies $\partial_yF_1>0$ is a monotone twist map.
+
 If $F$ commutes with the deck translation and $\varrho$ is periodic, then the measure passes to the annulus.
 
 :::{prf:corollary} The invariant measure on the annulus
@@ -647,8 +660,8 @@ Since $\partial_yF_1(x,y)>0$, the first equation gives the formula for $\partial
 $\partial_1h$.
 :::
 
-The function $h$ is called the *generating function* of $F$ for the form $g\,dx$. It is of class $C^1$, as the proof shows, and it is
-determined by $F$ and $g$ up to a constant. In the case $g(x,y)=y$ the theorem says that $F(x,y)=(X,Y)$ if and only if $(x,X)\in D$,
+The function $h$ is called the *generating function* of $F$ for the form $g\,dx$. It is of class $C^1$, because $S$ and $Q^{-1}$ are, and it
+is determined by $F$ and $g$ up to a constant. In the case $g(x,y)=y$ the theorem says that $F(x,y)=(X,Y)$ if and only if $(x,X)\in D$,
 $y=-\partial_1h(x,X)$, and $Y=\partial_2h(x,X)$. So $F$ is determined by $h$.
 
 :::{prf:proposition} Periodicity of the generating function
@@ -684,9 +697,10 @@ exists if and only if $F(x_{n-1},y_{n-1})=(x_n,y_n)$ for all $n$. Let $Y_n=F_2(x
 The sum of these numbers is $0$ if and only if $Y_n=y_n$, because $g(x_n,\,\cdot\,)$ is injective.
 :::
 
-The equation in the corollary is a variational principle. If the numbers $x_k$ and $x_m$ with $k<m$ are fixed, then the sum
-$\sum_{n=k}^{m-1}h(x_n,x_{n+1})$ is a function of $x_{k+1},\dots,x_{m-1}$, and its partial derivative with respect to $x_n$ is
-$\partial_2h(x_{n-1},x_n)+\partial_1h(x_n,x_{n+1})$. So the finite pieces of orbits are the critical points of these sums.
+The equation in the corollary expresses a variational principle. If the numbers $x_k$ and $x_m$ with $k<m$ are fixed, then the sum
+$\sum_{n=k}^{m-1}h(x_n,x_{n+1})$ is a function of $x_{k+1},\dots,x_{m-1}$, which is defined if all the pairs $(x_n,x_{n+1})$ belong to $D$.
+Its partial derivative with respect to $x_n$ is $\partial_2h(x_{n-1},x_n)+\partial_1h(x_n,x_{n+1})$. So, under the hypotheses of the
+corollary, the critical points of this function are the finite pieces of orbits whose first coordinates begin with $x_k$ and end with $x_m$.
 
 :::{prf:example} The generating function of the standard map
 :label: ex-generating-function-of-the-standard-map
@@ -709,56 +723,73 @@ $$
 
 % history
 
-In 1913 Birkhoff proved a theorem that Poincaré had stated in the preceding year and proved in special cases. If a continuous one-to-one
-transformation of the ring between two concentric circles onto itself preserves areas and advances the points of the two circles in opposite
-senses, then it has at least two invariant points (p. 14 of {cite}`Birkhoff1913`). We have not seen Poincaré's paper {cite:p}`Poincare1912`.
-The hypothesis on the two circles is a condition on the boundary only, and not on the images of the radii.
+In 1912 Poincaré stated a theorem on the one-to-one transformations of the ring between two concentric circles onto itself. If all points of
+the outer circle advance in one sense and all points of the inner circle in the other, and if the transformation leaves an integral
+$\iint f(x,y)\,dx\,dy$ with a positive function $f$ invariant, then two points inside the ring are fixed. Poincaré had verified this in many
+special cases and had no general proof (Sections 1 and 2, Œuvres VI, pp. 499–501 of {cite}`Poincare1912`). Birkhoff published a proof for
+continuous transformations that preserve areas in the following year (p. 14 of {cite}`Birkhoff1913`). The hypothesis is on the two circles
+only, and not on the images of the radii. In the case $f=1$ Poincaré uses mixed coordinates. Let $x$ be the radial and $y$ the angular
+coordinate, and let $(X,Y)$ be the image of $(x,y)$. Then $(X-x)\,dy-(Y-y)\,dX$ is the differential of a function that is periodic in $y$.
+If the point is a function of $X$ and $y$, then the greatest and the least value of this function are taken at fixed points (Section 2,
+Œuvres VI, p. 501 of {cite}`Poincare1912`). This is a generating function in the old angle and the new radius.
 
-The condition that all radial directions are turned to the same side is in two papers of Birkhoff of 1932. One of them recalls that the
-motions of a dynamical system with two degrees of freedom near a periodic motion, for a given energy, are described by a transformation of
-the plane that preserves areas and has an invariant point (pp. 369–370 of {cite}`Birkhoff1932Regions`). In the stable case, and if a certain
-coefficient $c$ is not $0$, the transformation turns every radial direction near the point to one side, which depends on the sign of $c$,
-and the inverse transformation turns them to the other side (p. 372 of {cite}`Birkhoff1932Regions`). The other paper considers analytic
-transformations of a closed annulus onto itself that preserve areas and turn every radial direction to its left, except possibly on the two
-circles. The example is $r_1=r$, $\theta_1=\theta+\lambda+cr^2$ with $c>0$ (pp. 4–5 of {cite}`Birkhoff1932Curves`). This is a shear as in
-{prf:ref}`ex-shears-and-the-standard-map`(1). Both papers refer to Birkhoff's memoir in volume 43 of the *Acta Mathematica*
-{cite:p}`Birkhoff1920`, which we have not seen.
+The condition that all radial directions are turned to the same side is in Birkhoff's memoir on the transformations of surfaces, which was
+printed in March 1920, in a volume of the *Acta Mathematica* with the date 1922. It considers an analytic transformation of the plane near a
+fixed point that has an invariant integral. In one of the cases that are distinguished there, it has in polar coordinates the form
+$r_1=r+R$, $\varphi_1=\varphi+\theta+cr^2+S$ with a number $c\neq0$ and terms $R$ and $S$ of higher order in $r$ (Sections 1, 2, and 43, pp.
+2–4 and 80–81 of {cite}`Birkhoff1920`). For $R=S=0$ this is a shear as in {prf:ref}`ex-shears-and-the-standard-map`(1). Near the fixed point
+the transformation turns every radial direction to one side, and the inverse transformation turns it to the other side. A neighbourhood with
+this property is called regular (Section 44, p. 85 of {cite}`Birkhoff1920`). Birkhoff's book of 1927 describes the motion of a ball on a
+convex table by a transformation of a ring, whose coordinates are the position $\varphi$ of a point of reflection and the angle $\theta$
+between the path and the tangent. The image of a radial segment winds once around the ring. The angles at two successive points of
+reflection are written as functions of the two positions, and this leads to the invariant integral $\iint\sin\theta\,d\theta\,d\varphi$
+(Chapter VI, Sections 7 and 8, pp. 171–176 of {cite}`Birkhoff1927`). A paper of 1932 states the condition for a whole annulus. It considers
+analytic transformations that preserve areas and turn every radial direction to its left, except possibly on the two circles, such as
+$r_1=r$, $\theta_1=\theta+\lambda+cr^2$ with $c>0$ (Section 2, pp. 4–5 of {cite}`Birkhoff1932Curves`).
 
-Herman's volume of 1983 defines the notion for diffeomorphisms of class $C^1$ of the annuli $\mathbb{T}\times\mathbb{R}$,
-$\mathbb{T}\times[0,\infty)$, and $\mathbb{T}\times[0,1]$ that are homotopic to the identity. The diffeomorphism deviates the vertical to
+Twist homeomorphisms are defined, as in {prf:ref}`def-twist-lift`, in a paper of Katok of 1982. They are the homeomorphisms of
+$\mathbb{T}\times[0,1]$ that preserve the orientation and each of the two boundary circles and for which the first coordinate of a lift is a
+strictly monotone function of the height. The paper says that the inverse of a right twist map is a left twist map, and conversely (Section
+1, p. 185 of {cite}`Katok1982`). It gives a new proof of a theorem on quasi-periodic orbits from a paper of Mather {cite:p}`Mather1982`,
+which we have not seen. Herman's volume of 1983 treats diffeomorphisms of class $C^1$ of the annuli $\mathbb{T}\times\mathbb{R}$,
+$\mathbb{T}\times[0,\infty)$, and $\mathbb{T}\times[0,1]$ that are homotopic to the identity. Such a diffeomorphism deviates the vertical to
 the right if its derivative maps the vertical vectors into a cone on the right and the derivative of the inverse maps them into the opposite
 cone, both at a positive distance from the vertical direction that does not depend on the point (Chapter I, 1.1 and 1.2, pp. 4–5 of
-{cite}`Herman1983`). In an appendix to this chapter Fathi gives a definition for homeomorphisms of $\mathbb{T}\times[0,\infty)$, by the
-condition that the images of the verticals are transverse to the verticals. A remark says that the inverse of a homeomorphism that preserves
-the orientation and deviates the verticals to the right deviates them to the left (§ 2, pp. 40–41 of {cite}`Fathi1983`). This is the
-topological form of {prf:ref}`thm-inverse-of-a-twist-lift`. Chenciner's report of 1985 calls these maps monotone distortions. It says that
-Aubry considers them on the infinite cylinder, with images of the verticals that are graphs over the whole line, and that Mather considers
-them on an annulus with two invariant boundary circles (pp. 149–150 of {cite}`Chenciner1985`).
+{cite}`Herman1983`). In an appendix to this chapter Fathi gives a wider definition for homeomorphisms of $\mathbb{T}\times[0,\infty)$, by
+the condition that the images of the verticals are transverse to the verticals (§ 2, pp. 40–41 of {cite}`Fathi1983`). In a paper of Mather
+of 1984 a diffeomorphism of $\mathbb{T}\times\mathbb{R}$ is tilted to one side if the angle between the vertical direction and the image of
+a vertical line, followed continuously along the image, always has the same sign (Section 2, p. 302 of {cite}`Mather1984`). This condition
+is wider than that of a twist map, because the image of a vertical line can bend back.
 
-Exact maps and generating functions belong to the older theory of canonical transformations. In the book of Arnold and Avez a map of the
-product of a ball and a torus, with the coordinates $p$ and $q$, is called globally canonical if it is homotopic to the identity and
-preserves the integral of $p\,dq$ over every closed curve. Under a condition on its derivatives such a map is locally determined by a
-generating function $Pq+A(P,q)$ of the new momentum $P$ and the old position $q$, and it is globally canonical if and only if the function
-$A$ is single-valued (Appendix 33, pp. 243–244 of {cite}`ArnoldAvez1968`). Herman uses the condition in the form of
-{prf:ref}`def-exact-map-of-the-strip` for the form $r\,d\theta$ (Chapter I, 4.3, p. 27 of {cite}`Herman1983`). Herman's main example is the
-map $(\theta,r)\mapsto(\theta+r,\ r+\varphi(\theta+r))$ of $\mathbb{T}\times\mathbb{R}$, which preserves the area, and which is globally
-canonical if and only if the integral of $\varphi$ over the circle is $0$ (Chapter I, 1.3, p. 5 of {cite}`Herman1983`). For
-$\varphi(\theta)=\varepsilon\sin(2\pi\theta)$ it is conjugate to the map of the annulus that is induced by the standard map. Its generating
-function in the coordinates $\theta$ and $\Theta=\theta+r$ is $\frac12(\Theta-\theta)^2+\psi(\Theta)$ with a primitive $\psi$ of $\varphi$
-(Chapter I, 4.3, p. 26 of {cite}`Herman1983`).
+Exact maps come from the theory of canonical transformations. In the book of Arnold and Avez of 1968 a map of the product of a ball and a
+torus, with the coordinates $p$ and $q$, is called globally canonical if it is homotopic to the identity and preserves the integral of
+$p\,dq$ over every closed curve. Under a condition on its derivatives such a map is locally determined by a generating function $Pq+A(P,q)$
+of the new momentum $P$ and the old position $q$, and it is globally canonical if and only if the function $A$ is single-valued (Appendix
+33, pp. 243–244 of {cite}`ArnoldAvez1968`). Herman uses the condition in the form of {prf:ref}`def-exact-map-of-the-strip` for the form
+$r\,d\theta$ (Chapter I, 4.3, p. 27 of {cite}`Herman1983`). One of Herman's examples is the map
+$(\theta,r)\mapsto(\theta+r,\ r+\varphi(\theta+r))$ of $\mathbb{T}\times\mathbb{R}$, which preserves the area, and which is globally
+canonical if and only if the integral of $\varphi$ over the circle is $0$ (Chapter I, 1.3, p. 5 of {cite}`Herman1983`). In this case its
+generating function in the coordinates $\theta$ and $\Theta=\theta+r$ is $\frac12(\Theta-\theta)^2+\psi(\Theta)$ with a primitive $\psi$ of
+$\varphi$ (Chapter I, 4.3, pp. 25–26 of {cite}`Herman1983`). Mather defines the flux of an area-preserving map of
+$\mathbb{T}\times\mathbb{R}$ as a difference of two areas and computes that it is the integral of $h$ over the circle for the map
+$(x,y)\mapsto(x+y+h(x),\ y+h(x))$ (Section 2, p. 303 of {cite}`Mather1984`).
 
-Chenciner's report has the generating function in the form of {prf:ref}`thm-generating-function-of-a-twist-map` for $g(x,y)=y$, with the
-opposite sign, for lifts of monotone distortions that preserve the area. Conversely the function determines the map (pp. 152–153 of
-{cite}`Chenciner1985`). The projections of the orbits to the line are exactly the sequences with
-$\partial_2h(x_{n-1},x_n)+\partial_1h(x_n,x_{n+1})=0$, which are called stationary states (p. 155 of {cite}`Chenciner1985`). The word comes
-from Aubry's examples, where the sequence $(x_n)$ gives the positions of the atoms in a chain and the generating function is, up to the
-sign, the energy of the interaction of two neighbours. In the model of Frenkel and Kontorova this energy is the sum of a quadratic function
-of $x_{n+1}-x_n$ and a multiple of a cosine of $x_n$ (p. 153 of {cite}`Chenciner1985`), as in
-{prf:ref}`ex-generating-function-of-the-standard-map`.
+This map with $h(x)=\frac k{2\pi}\sin(2\pi x)$ is the standard map of this page for $\varepsilon=\frac k{2\pi}$. Mather obtains it from the
+difference equation in {prf:ref}`ex-generating-function-of-the-standard-map`, which several authors had studied numerically (Section 1, pp.
+301–302 of {cite}`Mather1984`), and gives its generating function, with the opposite sign (Section 5, p. 305 of {cite}`Mather1984`).
+Chenciner's report of 1985 has the generating function in the form of {prf:ref}`thm-generating-function-of-a-twist-map` for $g(x,y)=y$, also
+with the opposite sign, for the lifts of twist maps that preserve the area, which are called monotone distortions there. Conversely the
+function determines the map (pp. 152–153 of {cite}`Chenciner1985`). For Birkhoff's billiard it is the distance between two successive points
+of reflection (p. 153 of {cite}`Chenciner1985`). The projections of the orbits to the line are the sequences with
+$\partial_2h(x_{n-1},x_n)+\partial_1h(x_n,x_{n+1})=0$, which are called stationary states (p. 155 of {cite}`Chenciner1985`). The word
+belongs to the physics of a chain of atoms, which the report describes after Aubry. The numbers $x_n$ are the positions of the atoms, and
+the generating function is, up to the sign, the energy of the interaction of two neighbours. In the model of Frenkel and Kontorova this
+energy is the sum of a quadratic function of $x_{n+1}-x_n$, a multiple of a cosine of $x_n$, and a constant (p. 153 of
+{cite}`Chenciner1985`), as in {prf:ref}`ex-generating-function-of-the-standard-map`.
 
 % formalisation-note
 
-The statements are formalised in Tau Ceti, by the Tau Ceti contributors. The files that are named here without a folder are in
+Most statements of this page are formalised in Tau Ceti, by the Tau Ceti contributors. The files that are named here without a folder are in
 `TauCeti/Dynamics/TwistMap`. The deck translation, the homeomorphism that is induced on the annulus, and the invariant horizontal lines are
 in `TauCeti/Topology/Instances/AddCircle/Annulus.lean`. The twist lifts of a closed strip, their inverses, and the conjugation by a reversal
 of the height are in `TwistLift.lean`. The definitions for the open strip are in `OpenStrip/Basic.lean`, the composition with deck
@@ -769,8 +800,8 @@ measure in `Exact/Measure.lean`. The generating function is in `GeneratingFuncti
 `TauCeti/Examples/Dynamics/TwistMap`. A homeomorphism of an open strip is described there as a homeomorphism between open subsets of the
 plane, Mathlib's `OpenPartialHomeomorph`, whose source and target are the strip.
 
-These files do not contain {prf:ref}`lem-image-of-a-vertical-line`, {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`,
-{prf:ref}`cor-invariant-measure-on-the-annulus`, or {prf:ref}`prop-area-preserving-maps-with-zero-flux`. For
-{prf:ref}`thm-inverse-of-a-twist-lift` the proof there is different: it uses the intermediate value theorem on a horizontal line. A
+Not formalised are {prf:ref}`lem-image-of-a-vertical-line`, {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`,
+{prf:ref}`cor-invariant-measure-on-the-annulus`, and {prf:ref}`prop-area-preserving-maps-with-zero-flux`. The formal proof of
+{prf:ref}`thm-inverse-of-a-twist-lift` is different from the one given here: it uses the intermediate value theorem on a horizontal line. A
 statement like {prf:ref}`cor-orbits-and-the-generating-function`, for finite closed chains of maps of a strip, is in
 `TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean`.
