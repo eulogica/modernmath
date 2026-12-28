@@ -1688,6 +1688,7 @@ def:pushout-product:
 prop:pushout-product-lifting:
   - decl: [CategoryTheory.ParametrizedAdjunction.hasLiftingProperty_iff]
     match: same
+    checked: 2026-12-27
 
 def:short-complex:
   - decl: [CategoryTheory.ShortComplex, CategoryTheory.ShortComplex.Hom, CategoryTheory.ShortComplex.opEquiv, CategoryTheory.ShortComplex.Exact, CategoryTheory.ShortComplex.ShortExact]
