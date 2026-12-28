@@ -728,8 +728,8 @@ contractible periodic orbits, and on short periods on manifolds follow Tau Ceti,
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The limits of periodic points and of contractible
 periodic orbits are in `Periodic/Limit.lean`, and the lower bounds near points and compact sets are in `PeriodBound.lean`, both in the
-directory `TauCeti/Dynamics/Flow`. The definition of semilocally simply connected spaces is in the file `Basic.lean` of the directory
-`TauCeti/AlgebraicTopology/SemilocallySimplyConnected`. The chains of open sets in the proof of
+directory `TauCeti/Dynamics/Flow`. The definition of semilocally simply connected spaces is in
+`TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean`. The chains of open sets in the proof of
 {prf:ref}`prop-nearby-loops-are-freely-homotopic` are in `TauCeti/Topology/Homotopy/TubeNeighborhood.lean`, and that every path in a space
 as in this proposition has such a chain is in `On.lean` beside `Basic.lean`. The free homotopy of nearby loops is not stated there in
 general. The case in which one of the two loops is null-homotopic is in `On.lean`, for loops that depend continuously on a parameter.
