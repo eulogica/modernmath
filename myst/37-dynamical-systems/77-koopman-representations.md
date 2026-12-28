@@ -546,9 +546,9 @@ Kudryashov). There the monoid with the reversed multiplication acts, so that no 
 action of $\mathbb{R}$ are in `Koopman.lean` of the directory `TauCeti/Dynamics/Ergodic/Action`, with the continuity in measure and the
 strong continuity for measurable actions. The ergodicity by fixed vectors and the averaged correlations are in `MeanErgodic.lean`, and the
 eigenfunctions are in `Eigenfunction.lean` of the same directory. Its eigenvalues are written as $e^{2\pi iat}$, so that $\lambda=2\pi a$.
-For continuous flows and continuous actions of groups the representation is in `TauCeti/Dynamics/Flow/LpKoopman.lean` and in
-`TauCeti/RepresentationTheory/Continuous/LpKoopman.lean`, and the measurability of a continuous flow is in
-`TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean` (all by the Tau Ceti contributors). The proof of the strong continuity there uses
-Lebesgue's theorem on the differentiation of integrals over intervals; the proof of
+For continuous flows the representation is in `TauCeti/Dynamics/Flow/LpKoopman.lean`, for groups it is in
+`TauCeti/RepresentationTheory/Continuous/LpKoopman.lean`, with the operators of a monoid in `LpKoopman/Pullback.lean` there, and the
+measurability of a continuous flow is in `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean` (all by the Tau Ceti contributors). The
+proof of the strong continuity there uses Lebesgue's theorem on the differentiation of integrals over intervals; the proof of
 {prf:ref}`thm-koopman-representations-of-measurable-actions` replaces it by averages over subsets of the group. The strong continuity for
 groups other than $\mathbb{R}$ that act measurably, the theorem on convex hulls, and the theorem on time maps are not in these files.

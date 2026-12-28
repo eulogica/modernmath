@@ -284,7 +284,8 @@ and so it is not constant almost everywhere. By {prf:ref}`cor-eigenfunctions-of-
 satisfy
 
 $$
-\widehat f(k)=\int f\,\overline{e_k}\,d\lambda=\int(f\circ\varphi_t)\,\overline{(e_k\circ\varphi_t)}\,d\lambda=e^{-2\pi it\langle k,v\rangle}\,\widehat f(k),
+\widehat f(k)=\int f\,\overline{e_k}\,d\lambda=\int(f\circ\varphi_t)\,\overline{(e_k\circ\varphi_t)}\,d\lambda
+=e^{-2\pi it\langle k,v\rangle}\,\widehat f(k),
 $$
 
 and so $\widehat f(k)=0$ for every $k\neq0$. By {prf:ref}`thm-fourier-series-on-the-torus` the function $f$ is constant almost everywhere,
