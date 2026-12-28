@@ -53,9 +53,12 @@
       On a standard Borel space every invariant probability measure of a map is a mixture of
       [ergodic measures](37-dynamical-systems/55-ergodic-measures), and a map with only one
       invariant probability measure is called
-      [uniquely ergodic](37-dynamical-systems/56-unique-ergodicity). A group that preserves a
-      measure [acts ergodically](37-dynamical-systems/57-ergodic-group-actions) if the space
-      cannot be divided into two invariant sets of positive measure, and the
+      [uniquely ergodic](37-dynamical-systems/56-unique-ergodicity). An integer matrix induces
+      a [toral endomorphism](37-dynamical-systems/63-toral-endomorphisms), which preserves the
+      Haar measure if the determinant is not 0, and then is ergodic if and only if no
+      eigenvalue is a root of unity. A group that preserves a measure
+      [acts ergodically](37-dynamical-systems/57-ergodic-group-actions) if the space cannot be
+      divided into two invariant sets of positive measure, and the
       [ergodic decomposition](37-dynamical-systems/58-ergodic-components-of-actions) exists
       for the actions of countable groups and of Polish groups. The actions that preserve a
       measure are [classified](37-dynamical-systems/01-measure-preserving-classification) up
@@ -213,7 +216,11 @@
       from zero on are allowed, it is called a semiflow.
     - >-
       A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
-      iterate of the map returns it to itself, and fixed when the map itself does.
+      iterate of the map returns it to itself, and fixed when the map itself does. For an
+      integer matrix without roots of unity among its eigenvalues, the determinants of the
+      powers count the
+      [periodic points of the toral endomorphism](37-dynamical-systems/64-periodic-points-of-toral-automorphisms);
+      those of an automorphism are the points with rational coordinates.
     - >-
       This sub-area is also for smooth maps and flows: conjugacy and classification,
       structural stability, homoclinic orbits, transfer operators, smooth ergodic theory,

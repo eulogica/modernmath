@@ -15,8 +15,8 @@ keep it.
 * [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): measure-preserving,
   conservative, and ergodic maps, Poincaré recurrence, Birkhoff sums, the mean and the
   pointwise ergodic theorem, invariant measures of continuous maps, the ergodic
-  decomposition, unique ergodicity, ergodic group actions, and the classification of
-  measure-preserving actions up to conjugacy and orbit equivalence.
+  decomposition, unique ergodicity, toral endomorphisms, ergodic group actions, and the
+  classification of measure-preserving actions up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
   non-wandering points of maps and flows, topological transitivity and mixing, expansive
   maps, the specification property, flows of topological groups and minimal flows, the
@@ -26,8 +26,8 @@ keep it.
   actions, asymptotic dimension, recurrence, and topological entropy, its computation by
   open covers and by metrics, and its rules for iterates, products, and flows.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
-  flows and semiflows on topological spaces, and fixed points and periodic points of
-  maps.
+  flows and semiflows on topological spaces, fixed points and periodic points of maps,
+  and the periodic points of toral automorphisms.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
   hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.

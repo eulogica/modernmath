@@ -490,6 +490,8 @@ stem	primary	secondary	note
 37-dynamical-systems/56-unique-ergodicity	37A30	37B05 11K06 37E10	minimality (37B05); uniform distribution modulo one (11K06); rotations of the circle (37E10)
 37-dynamical-systems/57-ergodic-group-actions	37A15	22D40 28D15 22F10	ergodic theory on groups (22D40); general groups of measure-preserving transformations (28D15); measurable group actions (22F10)
 37-dynamical-systems/58-ergodic-components-of-actions	37A15	28D15 28A50 37A50	general groups of measure-preserving transformations (28D15); disintegration of measures (28A50); random products (37A50)
+37-dynamical-systems/63-toral-endomorphisms	37A25	28D05 22D40 37D20	measure-preserving transformations (28D05); ergodic theory on groups (22D40); hyperbolic toral automorphisms (37D20)
+37-dynamical-systems/64-periodic-points-of-toral-automorphisms	37C25	37C30 37B05 37D20	zeta functions (37C30); expansive maps (37B05); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/42-omega-limit-sets	37B02	37B20 37C10 37B35	recurrent points (37B20); limit sets of flows (37C10); attraction to invariant sets (37B35)
 37-dynamical-systems/02-flows	37B05	54H15	
