@@ -13,7 +13,8 @@ flow at the time $1$ into those that are invariant under the flow (Theorem~\ref{
 ergodic measures of a flow on a compact Hausdorff space as extreme points (Theorem~\ref{thm:ergodic-measures-of-flows}); the
 characterisation of the uniquely ergodic flows on compact metrizable spaces by uniform convergence of time averages
 (Theorem~\ref{thm:unique-ergodicity-of-flows}); and the Kronecker--Weyl theorem for the linear flows on a torus
-(Theorem~\ref{thm:kronecker-weyl-theorem-for-linear-flows}), with the time that an orbit spends in a set
+(Theorem~\ref{thm:kronecker-weyl-theorem-for-linear-flows}), with Kronecker's theorem on dense orbits
+(Corollary~\ref{cor:kronecker-theorem-for-linear-flows}) and with the time that an orbit spends in a set
 (Corollary~\ref{cor:time-spent-in-a-set}).
 
 It also contains the definitions of the invariant probability measures of a flow (Definition~\ref{def:invariant-measures-of-a-flow}) and of
@@ -301,24 +302,27 @@ everywhere, and $\varphi_t$ is ergodic by Theorem~\ref{thm:ergodicity-and-invari
 \end{proof}
 
 \begin{theorem}[Kronecker--Weyl theorem for linear flows]\label{thm:kronecker-weyl-theorem-for-linear-flows}
-\uses{def:linear-flow, def:invariant-measures-of-a-flow, def:ergodic-action, def:dense}
+\uses{def:linear-flow, def:invariant-measures-of-a-flow, def:ergodic-action, def:torus}
 Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\dots,v_d)$, where $d\geq1$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] the numbers $v_1,\dots,v_d$ are linearly independent over $\mathbb{Q}$;
 \item[(b)] the flow is ergodic for the Haar measure $\lambda$;
-\item[(c)] the flow is uniquely ergodic;
-\item[(d)] for every $u\in\mathbb{T}^d$ the orbit $\{\varphi_t(u):t\geq0\}$ is dense in $\mathbb{T}^d$;
-\item[(e)] for some $u\in\mathbb{T}^d$ the orbit $\{\varphi_t(u):t\in\mathbb{R}\}$ is dense in $\mathbb{T}^d$.
+\item[(c)] the flow is uniquely ergodic.
 \end{enumerate}
-If these conditions hold, then $\lambda$ is the only invariant probability measure of $\varphi$.
+If these conditions hold, then $\lambda$ is the only invariant probability measure of $\varphi$, and for every continuous function
+$f\colon\mathbb{T}^d\to\mathbb{C}$
+\[
+\frac1T\int_0^Tf(\varphi_t(u))\,dt\to\int f\,d\lambda\qquad\text{as }T\to\infty,
+\]
+uniformly for $u\in\mathbb{T}^d$.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:rules-for-the-characters-of-the-torus, thm:stone-weierstrass-complex, thm:unique-ergodicity-of-flows,
-  thm:invariant-functions-of-ergodic-actions, prop:haar-measure-properties, thm:urysohn-lemma, def:invariant-measures-of-a-flow}
+  thm:invariant-functions-of-ergodic-actions, def:invariant-measures-of-a-flow}
 The condition (a) says that $\langle k,v\rangle\neq0$ for every $k\in\mathbb{Z}^d$ with $k\neq0$, since a linear relation over $\mathbb{Q}$
 can be multiplied by a common denominator. The measure $\lambda$ is invariant under the flow. So if (c) holds, it is the only invariant
-probability measure.
+probability measure, and the last claim is Theorem~\ref{thm:unique-ergodicity-of-flows} for the real part and the imaginary part of $f$.
 
 (a)$\Rightarrow$(c): For $k\in\mathbb{Z}^d$ with $k\neq0$, $T>0$, and $u\in\mathbb{T}^d$ we have
 \[
@@ -336,15 +340,31 @@ converge uniformly to a constant as well. By Theorem~\ref{thm:unique-ergodicity-
 
 (b)$\Rightarrow$(a): If $\langle k,v\rangle=0$ for some $k\neq0$, then $e_k$ is invariant under the flow and not constant almost everywhere.
 By Theorem~\ref{thm:invariant-functions-of-ergodic-actions} the flow is not ergodic.
+\end{proof}
 
-(c)$\Rightarrow$(d): Let $U\subseteq\mathbb{T}^d$ be open and not empty. There is a continuous function $f\colon\mathbb{T}^d\to[0,1]$ that
-is not $0$ and vanishes outside $U$ (Theorem~\ref{thm:urysohn-lemma}), and $\int f\,d\lambda>0$ by
-Proposition~\ref{prop:haar-measure-properties}(1). By Theorem~\ref{thm:unique-ergodicity-of-flows} the averages
+\begin{corollary}[Kronecker's theorem for linear flows]\label{cor:kronecker-theorem-for-linear-flows}
+\uses{def:linear-flow, def:dense}
+Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\dots,v_d)$, where $d\geq1$, and let $u\in\mathbb{T}^d$. The
+orbit $\{\varphi_t(u):t\in\mathbb{R}\}$ is dense in $\mathbb{T}^d$ if and only if the numbers $v_1,\dots,v_d$ are linearly independent over
+$\mathbb{Q}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:kronecker-weyl-theorem-for-linear-flows, prop:haar-measure-properties, thm:urysohn-lemma,
+  prop:rules-for-the-characters-of-the-torus}
+Let the numbers be linearly independent over $\mathbb{Q}$, and let $U\subseteq\mathbb{T}^d$ be open and not empty. There is a continuous
+function $f\colon\mathbb{T}^d\to[0,1]$ that is not $0$ and vanishes outside $U$ (Theorem~\ref{thm:urysohn-lemma}), and $\int f\,d\lambda>0$
+by Proposition~\ref{prop:haar-measure-properties}(1). By Theorem~\ref{thm:kronecker-weyl-theorem-for-linear-flows} the averages
 $\frac1T\int_0^Tf(\varphi_t(u))\,dt$ are positive for large $T$, and so $\varphi_t(u)\in U$ for some $t\geq0$.
 
-It is clear that (d) implies (e). (e)$\Rightarrow$(a): If $\langle k,v\rangle=0$ for some $k\neq0$, then the continuous function $e_k$ is
-constant on every orbit $\{\varphi_t(u):t\in\mathbb{R}\}$, and it is not constant on $\mathbb{T}^d$. So no orbit is dense.
+Conversely let the numbers be linearly dependent over $\mathbb{Q}$. A linear relation can be multiplied by a common denominator, and so
+$\langle k,v\rangle=0$ for some $k\in\mathbb{Z}^d$ with $k\neq0$. The continuous function $e_k$ is constant on the orbit, because
+$e_k(\varphi_t(u))=e^{2\pi i\langle k,v\rangle t}e_k(u)$, and it is not constant on $\mathbb{T}^d$
+(Proposition~\ref{prop:rules-for-the-characters-of-the-torus}). So the orbit is not dense.
 \end{proof}
+
+The condition does not depend on the point $u$. So the orbits of a linear flow are all dense, or none of them is. In the first case the half
+orbits $\{\varphi_t(u):t\geq0\}$ are dense as well, as the proof shows.
 
 \begin{corollary}[Time spent in a set]\label{cor:time-spent-in-a-set}
 \uses{def:linear-flow, def:interior-closure}

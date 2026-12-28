@@ -13,8 +13,9 @@ theorem that averaging over the unit interval of time turns the probability meas
 at the time $1$ into those that are invariant under the flow ({prf:ref}`thm-unit-time-averages`); the characterisation of the ergodic
 measures of a flow on a compact Hausdorff space as extreme points ({prf:ref}`thm-ergodic-measures-of-flows`); the characterisation of the
 uniquely ergodic flows on compact metrizable spaces by uniform convergence of time averages ({prf:ref}`thm-unique-ergodicity-of-flows`); and
-the Kronecker–Weyl theorem for the linear flows on a torus ({prf:ref}`thm-kronecker-weyl-theorem-for-linear-flows`), with the time that an
-orbit spends in a set ({prf:ref}`cor-time-spent-in-a-set`).
+the Kronecker–Weyl theorem for the linear flows on a torus ({prf:ref}`thm-kronecker-weyl-theorem-for-linear-flows`), with Kronecker's
+theorem on dense orbits ({prf:ref}`cor-kronecker-theorem-for-linear-flows`) and with the time that an orbit spends in a set
+({prf:ref}`cor-time-spent-in-a-set`).
 
 It also contains the definitions of the invariant probability measures of a flow ({prf:ref}`def-invariant-measures-of-a-flow`) and of the
 unit-time average of a measure ({prf:ref}`def-unit-time-average`); the closedness of the set of the invariant probability measures for flows
@@ -319,17 +320,22 @@ Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\do
 
 - (a) the numbers $v_1,\dots,v_d$ are linearly independent over $\mathbb{Q}$;
 - (b) the flow is ergodic for the Haar measure $\lambda$;
-- (c) the flow is uniquely ergodic;
-- (d) for every $u\in\mathbb{T}^d$ the orbit $\{\varphi_t(u):t\geq0\}$ is dense in $\mathbb{T}^d$;
-- (e) for some $u\in\mathbb{T}^d$ the orbit $\{\varphi_t(u):t\in\mathbb{R}\}$ is dense in $\mathbb{T}^d$.
+- (c) the flow is uniquely ergodic.
 
-If these conditions hold, then $\lambda$ is the only invariant probability measure of $\varphi$.
+If these conditions hold, then $\lambda$ is the only invariant probability measure of $\varphi$, and for every continuous function
+$f\colon\mathbb{T}^d\to\mathbb{C}$
+
+$$
+\frac1T\int_0^Tf(\varphi_t(u))\,dt\to\int f\,d\lambda\qquad\text{as }T\to\infty,
+$$
+
+uniformly for $u\in\mathbb{T}^d$.
 :::
 
 :::{prf:proof}
 The condition (a) says that $\langle k,v\rangle\neq0$ for every $k\in\mathbb{Z}^d$ with $k\neq0$, since a linear relation over $\mathbb{Q}$
 can be multiplied by a common denominator. The measure $\lambda$ is invariant under the flow. So if (c) holds, it is the only invariant
-probability measure.
+probability measure, and the last claim is {prf:ref}`thm-unique-ergodicity-of-flows` for the real part and the imaginary part of $f$.
 
 (a)$\Rightarrow$(c): For $k\in\mathbb{Z}^d$ with $k\neq0$, $T>0$, and $u\in\mathbb{T}^d$ we have
 
@@ -349,15 +355,30 @@ converge uniformly to a constant as well. By {prf:ref}`thm-unique-ergodicity-of-
 
 (b)$\Rightarrow$(a): If $\langle k,v\rangle=0$ for some $k\neq0$, then $e_k$ is invariant under the flow and not constant almost everywhere.
 By {prf:ref}`thm-invariant-functions-of-ergodic-actions` the flow is not ergodic.
-
-(c)$\Rightarrow$(d): Let $U\subseteq\mathbb{T}^d$ be open and not empty. There is a continuous function $f\colon\mathbb{T}^d\to[0,1]$ that
-is not $0$ and vanishes outside $U$ ({prf:ref}`thm-urysohn-lemma`), and $\int f\,d\lambda>0$ by {prf:ref}`prop-haar-measure-properties`(1).
-By {prf:ref}`thm-unique-ergodicity-of-flows` the averages $\frac1T\int_0^Tf(\varphi_t(u))\,dt$ are positive for large $T$, and so
-$\varphi_t(u)\in U$ for some $t\geq0$.
-
-It is clear that (d) implies (e). (e)$\Rightarrow$(a): If $\langle k,v\rangle=0$ for some $k\neq0$, then the continuous function $e_k$ is
-constant on every orbit $\{\varphi_t(u):t\in\mathbb{R}\}$, and it is not constant on $\mathbb{T}^d$. So no orbit is dense.
 :::
+
+:::{prf:corollary} Kronecker's theorem for linear flows
+:label: cor-kronecker-theorem-for-linear-flows
+
+Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\dots,v_d)$, where $d\geq1$, and let $u\in\mathbb{T}^d$. The
+orbit $\{\varphi_t(u):t\in\mathbb{R}\}$ is dense in $\mathbb{T}^d$ if and only if the numbers $v_1,\dots,v_d$ are linearly independent over
+$\mathbb{Q}$.
+:::
+
+:::{prf:proof}
+Let the numbers be linearly independent over $\mathbb{Q}$, and let $U\subseteq\mathbb{T}^d$ be open and not empty. There is a continuous
+function $f\colon\mathbb{T}^d\to[0,1]$ that is not $0$ and vanishes outside $U$ ({prf:ref}`thm-urysohn-lemma`), and $\int f\,d\lambda>0$ by
+{prf:ref}`prop-haar-measure-properties`(1). By {prf:ref}`thm-kronecker-weyl-theorem-for-linear-flows` the averages
+$\frac1T\int_0^Tf(\varphi_t(u))\,dt$ are positive for large $T$, and so $\varphi_t(u)\in U$ for some $t\geq0$.
+
+Conversely let the numbers be linearly dependent over $\mathbb{Q}$. A linear relation can be multiplied by a common denominator, and so
+$\langle k,v\rangle=0$ for some $k\in\mathbb{Z}^d$ with $k\neq0$. The continuous function $e_k$ is constant on the orbit, because
+$e_k(\varphi_t(u))=e^{2\pi i\langle k,v\rangle t}e_k(u)$, and it is not constant on $\mathbb{T}^d$
+({prf:ref}`prop-rules-for-the-characters-of-the-torus`). So the orbit is not dense.
+:::
+
+The condition does not depend on the point $u$. So the orbits of a linear flow are all dense, or none of them is. In the first case the half
+orbits $\{\varphi_t(u):t\geq0\}$ are dense as well, as the proof shows.
 
 :::{prf:corollary} Time spent in a set
 :label: cor-time-spent-in-a-set

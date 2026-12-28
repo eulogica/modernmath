@@ -21,9 +21,11 @@ It also contains the definition of the Koopman representation (Definition~\ref{d
 (Proposition~\ref{prop:rules-for-the-koopman-representation}); measurable flows (Definition~\ref{def:measurable-flow}), for example all
 continuous flows (Proposition~\ref{prop:continuous-flows-are-measurable}); the joint continuity of the Koopman operators of a continuous
 action that preserves a locally finite and inner regular measure on a Hausdorff space
-(Theorem~\ref{thm:koopman-operators-of-continuous-actions}); the eigenfunctions of an action
-(Definition~\ref{def:eigenfunction-of-an-action}), of an ergodic action (Theorem~\ref{thm:eigenfunctions-of-ergodic-actions}), and of a
-measurable flow (Proposition~\ref{prop:eigenvalues-of-a-measurable-flow}); and examples (Example~\ref{ex:koopman-representations}).
+(Theorem~\ref{thm:koopman-operators-of-continuous-actions}); the strong continuity for the measurable actions of Polish groups and of other
+groups that are Baire spaces, if the space of functions is separable (Proposition~\ref{prop:koopman-representations-of-baire-groups}); the
+eigenfunctions of an action (Definition~\ref{def:eigenfunction-of-an-action}), of an ergodic action
+(Theorem~\ref{thm:eigenfunctions-of-ergodic-actions}), and of a measurable flow (Proposition~\ref{prop:eigenvalues-of-a-measurable-flow});
+and examples (Example~\ref{ex:koopman-representations}).
 
 \paragraph{Conventions.} Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, almost invariant sets, and
 ergodic actions are as on Page~\ref{sec:ergodic-group-actions}, and the Koopman operator of a single map is as on
@@ -202,7 +204,43 @@ Theorem~\ref{thm:density-simple-functions}(1).
 \end{proof}
 
 Neither the condition that $\mu$ is s-finite nor the joint measurability of the action can be left out, as the first two parts of
-Example~\ref{ex:koopman-representations} show. The most important case is $G=\mathbb{R}$.
+Example~\ref{ex:koopman-representations} show.
+
+A Polish group that is not locally compact has no Haar measure over which one could average. If the space of functions is separable, then a
+category argument takes the place of the averages.
+
+\begin{proposition}[Koopman representations of Baire groups]\label{prop:koopman-representations-of-baire-groups}
+\uses{def:koopman-representation, def:topological-group, def:baire-space, def:s-finite-measure, def:product-sigma-algebra, def:borel-sets,
+  def:separable, def:lebesgue-space}
+Let $G$ be a topological group that is a Baire space, for example a Polish group. Let $G$ act on a measurable space $(X,\mathcal{A})$ such
+that the map $G\times X\to X$, $(g,x)\mapsto gx$, is measurable, and let $\mu$ be an s-finite measure on $\mathcal{A}$ that is invariant
+under $G$. Let $1\leq p<\infty$, and let $L^p(\mu)$ be separable.
+\begin{enumerate}
+\item For every $f\in L^p(\mu)$ the map $g\mapsto\pi(g)f$ from $G$ to $L^p(\mu)$ is continuous.
+\item If $A\in\mathcal{A}$ and $\mu(A)<\infty$, then $\mu(g^{-1}(A)\mathbin{\triangle}A)\to0$ as $g$ tends to the identity element.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:rules-for-the-koopman-representation, lem:measures-of-sections, prop:baire-groups, prop:meagre, prop:baire-property, thm:pettis}
+(1) Let $\varepsilon>0$, and let $h_1,h_2,\dots$ be a dense sequence in $L^p(\mu)$. We choose measurable functions for $f$ and for all
+$h_n$. The function $(g,x)\mapsto|f(g^{-1}x)-h_n(x)|^p$ on $G\times X$ is measurable, and by Lemma~\ref{lem:measures-of-sections} its
+integral $\|\pi(g)f-h_n\|_p^p$ over $x$ is a measurable function of $g$. So the sets $B_n=\{g\in G:\|\pi(g)f-h_n\|_p<\varepsilon\}$ are
+Borel sets, and their union is $G$. The group $G$ is not meagre in itself (Proposition~\ref{prop:baire-groups}), and so one of these sets,
+$B$, is not meagre (Proposition~\ref{prop:meagre}(1)). It has the Baire property (Proposition~\ref{prop:baire-property}(1)). By Pettis's
+theorem (Theorem~\ref{thm:pettis}) the set $\{a^{-1}b:a,b\in B\}$ contains a neighbourhood $V$ of the identity element. For $a,b\in B$ we
+have
+\[
+\|\pi(a^{-1}b)f-f\|_p=\|\pi(b)f-\pi(a)f\|_p<2\varepsilon ,
+\]
+because $\pi(a)$ is isometric. So $\|\pi(h)f-f\|_p<2\varepsilon$ for every $h\in V$, and
+$\|\pi(gh)f-\pi(g)f\|_p=\|\pi(h)f-f\|_p<2\varepsilon$ for all $g\in G$ and $h\in V$.
+
+(2) By Proposition~\ref{prop:rules-for-the-koopman-representation}(2), $\mu(g^{-1}(A)\mathbin{\triangle}A)=\|\pi(g^{-1})1_A-1_A\|_p^p$, and
+this tends to $0$ by (1).
+\end{proof}
+
+The most important case of these results is $G=\mathbb{R}$.
 
 \begin{definition}[Measurable flow]\label{def:measurable-flow}
 \uses{def:ergodic-action, def:product-sigma-algebra, def:borel-sets}

@@ -25,9 +25,8 @@ It also contains the definition of weak mixing ({prf:ref}`def-weakly-mixing-acti
 only if the measure is a point mass ({prf:ref}`cor-equicontinuous-actions-are-not-weakly-mixing`); the theorem that the ergodic actions of
 minimally almost periodic groups are weakly mixing if their Koopman representations are strongly continuous
 ({prf:ref}`cor-ergodic-actions-of-minimally-almost-periodic-groups`); the powers of a weakly mixing map
-({prf:ref}`prop-powers-of-weakly-mixing-maps`); equivalent forms of the convergence of the time means
-({prf:ref}`prop-time-means-of-correlations`) and the change of the speed of a flow ({prf:ref}`prop-weak-mixing-and-change-of-speed`); and
-examples ({prf:ref}`ex-weakly-mixing-actions`).
+({prf:ref}`prop-powers-of-weakly-mixing-maps`); equivalent forms of the convergence of the time means of a flow, also after a change of its
+speed ({prf:ref}`prop-time-means-of-correlations`); and examples ({prf:ref}`ex-weakly-mixing-actions`).
 
 **Conventions.** Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, almost invariant sets, and ergodic
 actions are as on [](#sec-ergodic-group-actions). A semigroup $S$ that acts on $X$ and on $Y$ acts on $X\times Y$ by $s(x,y)=(sx,sy)$, and
@@ -466,7 +465,8 @@ convergence of these means.
 :::{prf:proposition} Time means of correlations
 :label: prop-time-means-of-correlations
 
-Let $\varphi$ be a measurable flow on a probability space $(X,\mathcal{A},\mu)$ that preserves $\mu$. The following are equivalent:
+Let $\varphi$ be a measurable flow on a probability space $(X,\mathcal{A},\mu)$ that preserves $\mu$, and let $c\neq0$ be a real number. The
+following are equivalent:
 
 - (a) for all $A,B\in\mathcal{A}$
 
@@ -484,7 +484,13 @@ Let $\varphi$ be a measurable flow on a probability space $(X,\mathcal{A},\mu)$ 
 
   $$
   \frac1T\int_0^T\Big|\int f(\varphi_t(x))\,\overline{g(x)}\,d\mu(x)-\int f\,d\mu\int\overline g\,d\mu\Big|\,dt\to0
-  \qquad\text{as }T\to\infty .
+  \qquad\text{as }T\to\infty;
+  $$
+
+- (d) for all $A,B\in\mathcal{A}$
+
+  $$
+  \frac1T\int_0^T\big|\mu(\varphi_{ct}^{-1}(A)\cap B)-\mu(A)\,\mu(B)\big|\,dt\to0\qquad\text{as }T\to\infty .
   $$
 :::
 
@@ -496,6 +502,11 @@ $D(f,g)\leq2\|f\|_2\|g\|_2$, since every integrand is at most $2\|f\|_2\|g\|_2$,
 inequality in the second variable. By (a) and these inequalities $D(f,g)=0$ if $f$ and $g$ are linear combinations of indicator functions.
 Such functions are dense in $L^2(\mu)$ ({prf:ref}`thm-density-simple-functions`(1)). If $f'$ and $g'$ are linear combinations of indicator
 functions, then $D(f,g)\leq D(f-f',g)+D(f',g-g')\leq2\|f-f'\|_2\|g\|_2+2\|f'\|_2\|g-g'\|_2$, and this can be made arbitrarily small.
+
+For $A,B\in\mathcal{A}$ and $t\in\mathbb{R}$ let $a_{A,B}(t)=|\mu(\varphi_t^{-1}(A)\cap B)-\mu(A)\,\mu(B)|$. The map $\varphi_t$ preserves
+$\mu$, and the preimage of $\varphi_{-t}^{-1}(A)\cap B$ under it is $A\cap\varphi_t^{-1}(B)$. So $a_{A,B}(-t)=a_{B,A}(t)$. By the
+substitution $s=|c|t$ the mean of $a_{A,B}(ct)$ over $[0,T]$ is the mean over $[0,|c|T]$ of the function $a_{A,B}$ if $c>0$, and of the
+function $a_{B,A}$ if $c<0$. Hence (a) and (d) are equivalent.
 :::
 
 :::{prf:theorem} Weak mixing of flows and time means
@@ -546,19 +557,10 @@ $\chi(t)=e^{i\lambda t}$ for all $t$, and so $f$ is constant almost everywhere. 
 is weakly mixing.
 :::
 
-:::{prf:proposition} Change of speed
-:label: prop-weak-mixing-and-change-of-speed
-
-Let $\varphi$ be a measurable flow on a probability space $(X,\mathcal{A},\mu)$ that preserves $\mu$, and let $c\neq0$ be a real number. The
-measurable flow $(t,x)\mapsto\varphi_{ct}(x)$ is weakly mixing for $\mu$ if and only if $\varphi$ is weakly mixing for $\mu$.
-:::
-
-:::{prf:proof}
-Both flows consist of the same maps $\varphi_t$ with $t\in\mathbb{R}$, and so the same subsets of $X\times X$ are almost invariant under the
-two diagonal actions.
-:::
-
-For $c=-1$ this is the reversal of time. The following theorem is about the single maps of a flow.
+The speed of a measurable flow $\varphi$ does not matter for weak mixing. For a real number $c\neq0$ the measurable flow
+$(t,x)\mapsto\varphi_{ct}(x)$ consists of the same maps as $\varphi$. So the same subsets of $X\times X$ are almost invariant under the two
+diagonal actions, and this flow is weakly mixing if and only if $\varphi$ is. For $c=-1$ this is the reversal of time. The following theorem
+is about the single maps of a flow.
 
 :::{prf:theorem} Time maps of weakly mixing flows
 :label: thm-time-maps-of-weakly-mixing-flows
@@ -598,8 +600,9 @@ $\pi\colon\mathbb{R}\to\mathbb{T}$ is the projection, has ergodic time maps for 
 :::{prf:example} Weakly mixing actions and actions that are not
 :label: ex-weakly-mixing-actions
 
-1. The one-sided and the two-sided Bernoulli shifts are weakly mixing, and so is every toral endomorphism that is ergodic for the Haar
-   measure, for example the map $u\mapsto2u$ of $\mathbb{T}=\mathbb{R}/\mathbb{Z}$.
+1. The one-sided and the two-sided Bernoulli shifts are weakly mixing, and so is the Bernoulli action of every infinite group. Every toral
+   endomorphism that is ergodic for the Haar measure is weakly mixing, for example the map $u\mapsto2u$ of
+   $\mathbb{T}=\mathbb{R}/\mathbb{Z}$.
 1. Let $G$ be a compact group with more than one element, with the Haar measure $\lambda_G$ of total mass $1$, and let $\Gamma$ be a group
    with a homomorphism $\alpha\colon\Gamma\to G$. The action $(\gamma,x)\mapsto\alpha(\gamma)x$ of $\Gamma$ on $G$ is not weakly mixing for
    $\lambda_G$. In particular no rotation of the circle is weakly mixing.
@@ -612,9 +615,10 @@ $\pi\colon\mathbb{R}\to\mathbb{T}$ is the projection, has ergodic time maps for 
 :::
 
 :::{prf:proof}
-(1) These maps are mixing by {prf:ref}`thm-bernoulli-shifts-are-mixing` and {prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing`, and so
-they are weakly mixing by {prf:ref}`cor-diagonal-action-of-a-mixing-action`. The map $u\mapsto2u$ is ergodic by
-{prf:ref}`ex-eigenvalues-on-the-circle`(2).
+(1) The maps are mixing by {prf:ref}`thm-bernoulli-shifts-are-mixing` and {prf:ref}`thm-ergodic-toral-endomorphisms-are-mixing`, and the
+Bernoulli action of a group is mixing by {prf:ref}`thm-bernoulli-actions-are-mixing`, that is, along the cofinite filter, which is proper if
+the group is infinite. So all of them are weakly mixing by {prf:ref}`cor-diagonal-action-of-a-mixing-action`. The map $u\mapsto2u$ is
+ergodic by {prf:ref}`ex-eigenvalues-on-the-circle`(2).
 
 (2) Let $f\colon G\to\mathbb{R}$ be a continuous function that is not constant; there is one by Urysohn's lemma
 ({prf:ref}`thm-urysohn-lemma`). The function $F(x,y)=f(x^{-1}y)$ on $G\times G$ is continuous. By the Stone–Weierstrass theorem
