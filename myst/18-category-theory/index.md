@@ -37,7 +37,8 @@ keep it.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
   categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
-  2-categories and bicategories, weak $n$-categories, model categories, simplicial sets,
+  2-categories and bicategories, weak $n$-categories, model categories, their homotopy
+  categories, Reedy categories, simplicial sets,
   localizations, $(\infty,1)$-categories, and $\infty$-operads.
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of

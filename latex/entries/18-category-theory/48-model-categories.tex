@@ -219,7 +219,7 @@ If $f$ is a weak equivalence, then the cofibration $i$ in (1) and the fibration 
 
 \begin{proof}
 \uses{def:model-category, prop:cofibrant-fibrant-objects, cor:model-category-lifting, prop:opposite-model-category}
-(1) We factor $(f,1_Y)\colon X\sqcup Y\to Y$ as a cofibration $k\colon X\sqcup Y\to Z$ followed by a trivial fibration $p$. Let $i$ and $s$ be the composites of $k$ with the morphisms $X\to X\sqcup Y$ and $Y\to X\sqcup Y$, which are cofibrations by Proposition~\ref{prop:cofibrant-fibrant-objects}(1). Then $i$ and $s$ are cofibrations, $pi=f$, and $ps=1_Y$. Since $p$ and $1_Y$ are weak equivalences, so is $s$. Part (2) is the dual statement (Proposition~\ref{prop:opposite-model-category}). The last statement follows from the two-out-of-three property.
+(1) We factor $(f,1_Y)\colon X\sqcup Y\to Y$ as a cofibration $k\colon X\sqcup Y\to Z$ followed by a trivial fibration $p$. Let $i$ and $s$ be the composites of $k$ with the morphisms $X\to X\sqcup Y$ and $Y\to X\sqcup Y$, which are cofibrations by Proposition~\ref{prop:cofibrant-fibrant-objects}(1). Then $i$ and $s$ are cofibrations by Corollary~\ref{cor:model-category-lifting}, and we have $pi=f$ and $ps=1_Y$. Since $p$ and $1_Y$ are weak equivalences, so is $s$. Part (2) is the dual statement (Proposition~\ref{prop:opposite-model-category}). The last statement follows from the two-out-of-three property.
 \end{proof}
 
 \begin{proposition}[Ken Brown's lemma]\label{prop:ken-brown-lemma}

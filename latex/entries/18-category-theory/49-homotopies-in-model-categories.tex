@@ -84,7 +84,7 @@ The dual statements hold for right homotopies. In particular, if $X$ is fibrant,
 \end{proposition}
 
 \begin{proof}
-\uses{def:homotopy-model-category, def:cylinder-path-object, prop:cylinder-objects, def:model-category, cor:model-category-lifting, def:lifting-property, prop:opposite-model-category}
+\uses{def:homotopy-model-category, def:cylinder-path-object, prop:cylinder-objects, def:model-category, def:lifting-property, prop:opposite-model-category}
 Let $h\colon I\to X$ be a left homotopy from $f$ to $g$ on a cylinder object $(I,i_0,i_1,\pi)$.
 
 (1) We write $(i_0,i_1)\colon A\sqcup A\to I$ as a cofibration $(j_0,j_1)\colon A\sqcup A\to J$ followed by a trivial fibration $q\colon J\to I$. Then $(J,j_0,j_1,\pi q)$ is a good cylinder object, and $hq$ is a left homotopy from $f$ to $g$ on it.
@@ -185,8 +185,8 @@ A morphism between bifibrant objects of a model category is a weak equivalence i
 \end{theorem}
 
 \begin{proof}
-\uses{prop:weak-equivalences-homotopy-classes, prop:homotopy-relations, prop:left-right-homotopy, prop:covering-homotopy-model, prop:cylinder-objects, prop:cofibrant-fibrant-objects, def:homotopy-model-category, def:retract-morphism, def:model-category}
-For morphisms between bifibrant objects the relation $\sim$ is an equivalence relation, and by Proposition~\ref{prop:homotopy-relations}(2) it is compatible with composition on both sides.
+\uses{prop:weak-equivalences-homotopy-classes, prop:homotopy-relations, prop:left-right-homotopy, prop:covering-homotopy-model, prop:cofibrant-fibrant-objects, def:homotopy-model-category, def:retract-morphism, def:model-category}
+For morphisms between bifibrant objects left and right homotopy are the same relation $\sim$ by Proposition~\ref{prop:left-right-homotopy}(3). By Proposition~\ref{prop:homotopy-relations}(2) and~(3) it is an equivalence relation that is compatible with composition on both sides.
 
 Let $f\colon X\to Y$ be a weak equivalence between bifibrant objects. By Proposition~\ref{prop:weak-equivalences-homotopy-classes} the map $f_*\colon\pi(Y,X)\to\pi(Y,Y)$ is bijective. So there is $g\colon Y\to X$ with $fg\sim1_Y$. Then $fgf\sim f=f1_X$. Since $f_*\colon\pi(X,X)\to\pi(X,Y)$ is bijective too, $gf\sim1_X$. Hence $f$ is a homotopy equivalence.
 
