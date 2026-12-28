@@ -21,6 +21,9 @@ measure-preserving bijection carries one to the other, and \emph{orbit equivalen
 measure-preserving bijection carries orbits to orbits almost everywhere. The conjugacy classes
 in $\mathrm{FE}_\Gamma(X,\mu)$ are the orbits of the Polish group
 $\mathrm{Aut}(X,\mu)$ of measure-preserving transformations, acting by conjugation.
+Transformations and actions that are equal almost everywhere are identified, so that conjugacy is
+meant up to null sets; for $\Gamma=\mathbb{Z}$ it is isomorphism modulo null sets (compare
+Proposition~\ref{prop:isomorphisms-given-by-borel-isomorphisms}).
 \end{definition}
 
 \begin{theorem}[Ornstein isomorphism theorem]\label{thm:ornstein}
@@ -105,10 +108,13 @@ not Borel, and their conjugacy is a complete analytic set.
 \end{remark}
 
 \begin{remark}[Kakutani equivalence]\label{rem:kakutani}
-\uses{thm:conjugacy-not-borel, def:complete-set}
+\uses{thm:conjugacy-not-borel, def:complete-set, def:kakutani-equivalence}
 \source{\cite[Theorem~20]{GerberKunde2021}; \cite[Question~1.18]{BuzziEtAl2023}}
-Kakutani equivalence of ergodic measure-preserving transformations is a complete
-analytic set, and hence not Borel. Where it lies among the analytic equivalence
+Two ergodic measure-preserving transformations of probability spaces are \emph{Kakutani equivalent}
+if they induce isomorphic transformations on two sets of positive measure, for the normalised
+measures (Definition~\ref{def:kakutani-equivalence}). Kakutani equivalence of ergodic
+measure-preserving transformations is a complete analytic set, and hence not Borel. Where it lies
+among the analytic equivalence
 relations, and whether it is Borel reducible to an orbit equivalence relation of
 $S_\infty$, are open.
 \end{remark}

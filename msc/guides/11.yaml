@@ -105,13 +105,28 @@
           about: Sets that are close to a finite subgroup.
 11Cxx:
   title: Polynomials and matrices
-  topics: MSC2020 subjects
+  topics: reciprocal polynomials and integer matrices
   description: >-
-    Polynomials, matrices, and determinants in number theory: the sub-area 11Cxx of MSC2020
-    and its subjects.
+    Polynomials and matrices with integer entries: reciprocal polynomials, rational conjugacy,
+    and counts of matrices by their characteristic polynomials.
   about:
     - >-
-      This sub-area is for polynomials, matrices, and determinants in number theory.
+      A finite sequence of integers gives a polynomial, and its
+      [autocorrelations](11-number-theory/34-reciprocal-polynomials), which compare the
+      sequence with its translates, are the coefficients of a product of this polynomial with
+      the reversed one. They do not change if one factor of the polynomial is reversed, so
+      that different sequences can have the same autocorrelations.
+    - >-
+      Integer matrices with entries of bounded size can be counted by their characteristic
+      polynomials. This polynomial can be
+      [given](11-number-theory/32-prescribed-characteristic-polynomial), or one asks how often
+      it is [reducible](11-number-theory/33-reducible-characteristic-polynomial) over the
+      rational numbers; in almost every reducible case the matrix has an integer eigenvalue.
+      Matrices with the same characteristic polynomial need not be
+      [conjugate](11-number-theory/31-integer-matrices-and-rational-conjugacy) over the
+      rational numbers.
+    - >-
+      This sub-area is also for the determinants of number theory.
 11Dxx:
   title: Diophantine equations
   topics: linear, quadratic, and higher Diophantine equations
@@ -298,6 +313,11 @@
       [Dirichlet's unit theorem](11-number-theory/23-unit-theorem) the group of the units of
       this ring is finitely generated, and its rank is given by the numbers of real and
       complex [places](11-number-theory/21-infinite-places).
+    - >-
+      A polynomial that is irreducible over the rational numbers defines a number field. A
+      random monic polynomial whose other coefficients are independent signs is
+      [irreducible](11-number-theory/35-random-littlewood-polynomials) with a probability that
+      tends to \(1\) as the degree grows.
 11Sxx:
   title: "Algebraic number theory: local fields"
   topics: local fields, ramification, and class field theory
