@@ -14881,3 +14881,4 @@ H6P7 cor:iterated-summing-width-one
 H6P8 cor:infinite-banded-critical-p
 H6P9 sec:wbb-uniformity
 H6PA prop:block-width-uniformity
+H6PB cor:local-lemma-finite-products
