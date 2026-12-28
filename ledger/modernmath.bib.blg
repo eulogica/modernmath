@@ -1,0 +1,47 @@
+[0] Config.pm:329> INFO - This is Biber 2.22 running in TOOL mode
+[0] Config.pm:332> INFO - Logfile is 'C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib.blg'
+[120] biber-MSWIN64:342> INFO - === 
+[202] Biber.pm:4676> INFO - Looking for bibtex file 'C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib'
+[328] bibtex.pm:1713> INFO - LaTeX decoding ...
+[815] bibtex.pm:1519> INFO - Found BibTeX data source 'C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib'
+[2105] Biber.pm:1709> INFO - Datamodel validation starting
+[2156] Biber.pm:1759> INFO - Datamodel validation complete
+[2200] UCollate.pm:68> INFO - Overriding locale 'en_US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[2200] UCollate.pm:68> INFO - Overriding locale 'en_US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[2201] Biber.pm:4307> INFO - Sorting list 'tool/global//global/global/global' of type 'entry' with template 'tool' and locale 'en_US'
+[2201] Biber.pm:4313> INFO - No sort tailoring available for locale 'en_US'
+[2415] bibtex.pm:440> INFO - Writing 'C:/Users/lupin/AppData/Local/Temp/claude/s/345355533627/scratchpad/out/biber.bib' with encoding 'UTF-8'
+[2426] bibtex.pm:481> INFO - Output to C:/Users/lupin/AppData/Local/Temp/claude/s/345355533627/scratchpad/out/biber.bib
+[2426] Biber.pm:132> WARN - Datamodel: incollection entry 'RuzsaSzemeredi1978' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: book entry 'Beardon1983' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: book entry 'Ratcliffe2006' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: incollection entry 'Solymosi2003' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: book entry 'Lee2018' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: article entry 'Bergelson1985' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: article entry 'Jorgensen1976' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: article entry 'AjtaiSzemeredi1974' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: book entry 'ElstrodtGrunewaldMennicke1998' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: article entry 'Siegel1945' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: book entry 'Freiman1973' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: book entry 'Forster1991' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Field 'mrnumber' invalid in data model - ignoring
+[2427] Biber.pm:132> WARN - Datamodel: incollection entry 'Kruskal1963' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'Szemeredi1978' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'RuzsaSzemeredi1978' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'Solymosi2003' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'Ruzsa1978' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'Ruzsa1996' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'Freiman1973groups' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'Aczel1978' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2428] Biber.pm:132> WARN - Datamodel: incollection entry 'Los1955' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'Illman1972' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'Korn1914Annaeherungen' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'LasVergnas1971' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'Bean1976' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'Giry1982' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: unpublished entry 'GrinbergTensorext' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field - one of 'date, year' must be defined
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'vonNeumann1953' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: article entry 'Ingleton1956' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Invalid value of field 'volume' must be datatype 'integer' - ignoring field
+[2429] Biber.pm:132> WARN - Datamodel: misc entry 'OpenAICirculantHadamard2026' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Invalid field 'publisher' for entrytype 'misc'
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'DayKelly1969' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:132> WARN - Datamodel: incollection entry 'DubucStreet1970' (C:/Users/lupin/Documents/modernmath/.claude/worktrees/mathlib-category-theory/ledger/modernmath.bib): Missing mandatory field 'editor'
+[2429] Biber.pm:134> INFO - WARNINGS: 32
