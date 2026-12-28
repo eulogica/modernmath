@@ -2,27 +2,28 @@
 # Return times and induced maps
 
 The return time of a point $x$ to a set $A$ under a map $T$ is the least integer $n\geq1$ such that $T^n(x)$ lies in $A$, and the map
-induced by $T$ on $A$ takes a point of $A$ to the point at which its orbit first returns to $A$. If $T$ preserves a finite measure, then
-almost every point of $A$ returns to $A$, the induced map preserves the measure on $A$, and it is ergodic if $T$ is. Kac's formula says that
-the integral of the return time over $A$ is the measure of the set of all points whose orbits visit $A$. For example, let $T$ be a
-permutation of $N$ points that consists of a single cycle, and let $A$ be a set of $k\geq1$ of these points. The induced map runs through
-$A$ in the order of the cycle, and the return times of the points of $A$ add up to $N$. So the mean return time is $N/k$, the reciprocal of
-the share of $A$ in the space.
+induced by $T$ on $A$ takes a point of $A$ to the point at which its orbit first returns to $A$. If $T$ preserves a finite measure and $A$
+is measurable, then almost every point of $A$ returns to $A$, the induced map preserves the measure on $A$, and it is ergodic if $T$ is. For
+such a map and such a set Kac's formula says that the integral of the return time over $A$ is the measure of the set of all points whose
+orbits visit $A$. For example, let $T$ be a permutation of $N$ points that consists of a single cycle, and let $A$ be a set of $k\geq1$ of
+these points. The induced map runs through $A$ in the order of the cycle, and the return times of the points of $A$ add up to $N$. So the
+mean return time is $N/k$, the reciprocal of the proportion of the points that lie in $A$.
 
-This page contains, as its main results, the theorem that the map induced by a conservative map $T$ is conservative, and that it preserves
-every measure on $A$ which is the restriction of an invariant measure of $T$ ({prf:ref}`thm-induced-maps-of-conservative-maps`); the case of
-finite measures ({prf:ref}`cor-induced-maps-for-finite-measures`); the comparison of the ergodicity of $T$ and of the induced map
-({prf:ref}`thm-ergodicity-of-induced-maps`); Kac's formula for maps that need not be bijective ({prf:ref}`thm-kac-formula`), with Kac's
-lemma on the mean return time of an ergodic map ({prf:ref}`cor-kac-lemma`); and the theorem that the invariant measure of a conservative map
-can be recovered from the return times and the measure on $A$ ({prf:ref}`thm-measure-from-the-levels-over-a-set`).
+This page contains, as its main results, the theorem that a conservative map induces a conservative map on every measurable set, which
+preserves the restriction of the measure if the map itself preserves the measure ({prf:ref}`thm-induced-maps-of-conservative-maps`); the
+case of finite measures ({prf:ref}`cor-induced-maps-for-finite-measures`); the comparison of the ergodicity of $T$ and of the induced map
+({prf:ref}`thm-ergodicity-of-induced-maps`); Kac's formula for maps that preserve a finite measure and need not be bijective
+({prf:ref}`thm-kac-formula`), with Kac's lemma on the mean return time for an ergodic map and a probability measure
+({prf:ref}`cor-kac-lemma`); and the theorem that the return times to $A$ and the measure on $A$ determine the invariant measure of a
+conservative map on the set of all points whose orbits visit $A$ ({prf:ref}`thm-measure-from-the-levels-over-a-set`).
 
 It also contains the definition of return times and induced maps ({prf:ref}`def-return-time-and-induced-map`) and their measurability
 ({prf:ref}`prop-measurability-of-return-times`); the description of all visits to $A$ by the induced map
 ({prf:ref}`lem-visits-and-the-induced-map`); the map induced by an induced map ({prf:ref}`prop-inducing-in-steps`); the identity from which
 the results on measures follow ({prf:ref}`lem-return-times-and-first-visits`); the case of ergodic maps and finite measures
 ({prf:ref}`cor-induced-maps-of-ergodic-maps`); Kac's formula for bijective maps and arbitrary invariant measures
-({prf:ref}`prop-kac-formula-for-bijective-maps`); the return times for ergodic maps with an infinite invariant measure
-({prf:ref}`cor-return-times-and-infinite-measures`); and examples ({prf:ref}`ex-return-times`).
+({prf:ref}`prop-kac-formula-for-bijective-maps`); the return times for conservative and ergodic maps, whose invariant measure may be
+infinite ({prf:ref}`cor-return-times-and-infinite-measures`); and examples ({prf:ref}`ex-return-times`).
 
 **Conventions.** The conventions are those of [](#sec-measure-preserving-maps) and [](#sec-conservative-maps-recurrence). In particular
 $\mathbb{N}=\{0,1,2,\dots\}$, and $T^{-n}(A)$ is the preimage of $A$ under the $n$th iterate $T^n$ of a map $T\colon X\to X$. The triple
@@ -117,8 +118,8 @@ under $T$. Since $T^m(x)\notin B$ for $m\geq1$, this point is $x$ as well.
 (sec-rt-invariant-measures)=
 ## Invariant measures of induced maps
 
-All results on measures come from one identity. It divides the measure of a set $E$ according to the last visit to $A$ before the time at
-which $E$ is reached.
+The results on invariant measures rest on one identity. It divides the measure of a set $E$ according to the last visit to $A$ before the
+time at which $E$ is reached.
 
 :::{prf:lemma} Return times and first visits
 :label: lem-return-times-and-first-visits
@@ -211,10 +212,10 @@ The map $T$ is conservative by {prf:ref}`thm-finite-invariant-measures-are-conse
 :::{prf:theorem} Ergodicity of induced maps
 :label: thm-ergodicity-of-induced-maps
 
-Let $T\colon X\to X$ be conservative for $\mu$, and let $A\in\mathcal{A}$.
+Let $T\colon X\to X$ be nonsingular for $\mu$, and let $A\in\mathcal{A}$.
 
-1. If $T$ is quasi-ergodic for $\mu$, then $T_A$ is quasi-ergodic for $\mu|_A$. If $T$ is ergodic for $\mu$, then $T_A$ is ergodic for
-   $\mu|_A$.
+1. Let $T$ be conservative for $\mu$. If $T$ is quasi-ergodic for $\mu$, then $T_A$ is quasi-ergodic for $\mu|_A$. If $T$ is ergodic for
+   $\mu$, then $T_A$ is ergodic for $\mu|_A$.
 1. Suppose that for almost every $x\in X$ there is $n\in\mathbb{N}$ with $T^n(x)\in A$. If $T_A$ is quasi-ergodic for $\mu|_A$, then $T$ is
    quasi-ergodic for $\mu$. If moreover $T$ preserves $\mu$, then $T$ is ergodic for $\mu$.
 :::
@@ -235,8 +236,10 @@ $\mu(A\setminus C)=0$, then $\mu(X\setminus C)=0$ in the same way. By {prf:ref}`
 quasi-ergodic.
 :::
 
-The condition on the visits in (2) cannot be omitted: the identity map of a space with two points of positive measure is not ergodic, but
-the map that it induces on a set with one point is.
+Statement (1) fails for maps that are not conservative. Let $X=\{a,b\}\cup\mathbb{N}$ with counting measure, and let $T(a)=T(b)=0$ and
+$T(k)=k+1$ for $k\in\mathbb{N}$. The orbits of any two points meet, and so only $\varnothing$ and $X$ are invariant and $T$ is
+quasi-ergodic, but $T$ induces the identity map on $\{a,b\}$. The condition on the visits in (2) cannot be omitted either: the identity map
+of a space with two points of positive measure is not ergodic, but the map that it induces on a set with one point is.
 
 :::{prf:corollary} Induced maps of ergodic maps
 :label: cor-induced-maps-of-ergodic-maps
@@ -303,8 +306,8 @@ For a finite invariant measure that is not ergodic {prf:ref}`thm-kac-formula` st
 time to a set $A$ of positive measure is at most $\mu(X)/\mu(A)$. If $T$ is the identity map, then $\tau_A=1$ on $A$, and the integral is
 $\mu(A)$.
 
-If $T$ is bijective, then the points of $X$ can be sorted by their last visit to $A$ in the past, and the formula holds for infinite
-measures as well.
+If $T$ is bijective, then the points of $X$ can be sorted by the time that has passed since their last visit to $A$, and a formula of the
+same kind holds for every invariant measure, finite or not.
 
 :::{prf:proposition} Kac's formula for bijective maps
 :label: prop-kac-formula-for-bijective-maps
@@ -342,8 +345,7 @@ points of $A$ move until they return.
 :::{prf:theorem} An invariant measure from the levels over a set
 :label: thm-measure-from-the-levels-over-a-set
 
-Let $T\colon X\to X$ be conservative for $\mu$ and preserve $\mu$. Let $A\in\mathcal{A}$ be the union of a sequence of measurable sets of
-finite measure, and let $V=\bigcup_{n\geq0}T^{-n}(A)$. Then
+Let $T\colon X\to X$ be conservative for $\mu$ and preserve $\mu$, let $A\in\mathcal{A}$, and let $V=\bigcup_{n\geq0}T^{-n}(A)$. Then
 
 $$
 \mu(E\cap V)=\sum_{k\geq0}\mu\big(\{x\in A:\tau_A(x)>k,\ T^k(x)\in E\}\big)\qquad\text{for every }E\in\mathcal{A},
@@ -372,13 +374,31 @@ $$
 By {prf:ref}`thm-induced-maps-of-conservative-maps` the last sum is $\mu(A\cap T_A^{-1}(E))=\mu(A\cap E)$. This is the term with $k=0$ in
 the definition of $m(E)$, and so $m(T^{-1}(E))=m(E)$.
 
-Let $A$ be the union of the sets $A_1,A_2,\dots$ of finite measure. For $i\geq1$ and $n\in\mathbb{N}$ the set $F=T^{-n}(A_i)$ satisfies
-$m(F)=m(A_i)=\mu(A_i)=\mu(F)<\infty$. Since $m\leq\mu$, it follows that $m(E)=\mu(E)$ for every measurable set $E\subseteq F$. The set $V$
-is the union of these countably many sets $F$, and so $m(E)=\mu(E)$ for every measurable set $E\subseteq V$.
-
 By {prf:ref}`thm-poincare-recurrence`(1) almost every $x\in A$ returns to $A$ infinitely often, and then $T^k(x)\in V$ for every
-$k\in\mathbb{N}$. So $m(X\setminus V)=0$, and $m(E)=m(E\cap V)=\mu(E\cap V)$ for every $E\in\mathcal{A}$. For $E=X$ this is the last claim,
-since $\tau_A$ is the sum of the functions $1_{\{\tau_A>k\}}$ with $k\geq0$.
+$k\in\mathbb{N}$. So $m(X\setminus V)=0$, and it remains to show that $m(E)=\mu(E)$ for every measurable set $E\subseteq V$.
+
+First let $\mu(A)<\infty$. For $n\in\mathbb{N}$ the set $F=T^{-n}(A)$ satisfies $m(F)=m(A)=\mu(A)=\mu(F)<\infty$. Since $m\leq\mu$, it
+follows that $m(E)=\mu(E)$ for every measurable set $E\subseteq F$. The set $V$ is the union of these countably many sets $F$, and so the
+equation holds for every measurable set $E\subseteq V$.
+
+Now let $A$ be arbitrary, and let $E\subseteq V$ be measurable. If $m(E)=\infty$, then $\mu(E)=\infty$. Let $m(E)<\infty$. For
+$k\in\mathbb{N}$ let $A_k=\{x\in A:\tau_A(x)>k,\,T^k(x)\in E\}$, and let $A'=\bigcup_{k\geq0}A_k$ and $V'=\bigcup_{n\geq0}T^{-n}(A')$. Then
+$\mu(A')\leq\sum_{k\geq0}\mu(A_k)=m(E)<\infty$, and so the formula of the theorem holds for $A'$. We show that $E\subseteq V'$ almost
+everywhere, and that
+
+$$
+A_k=\{x\in A':\tau_{A'}(x)>k,\ T^k(x)\in E\}\qquad\text{for every }k\in\mathbb{N}.
+$$
+
+Then the formula for $A'$ says that $\mu(E)=\mu(E\cap V')=\sum_{k\geq0}\mu(A_k)=m(E)$.
+
+Almost every $x\in E$ returns to $E$ infinitely often, and since $x\in V$, there are integers $0\leq i\leq n$ with $T^i(x)\in A$ and
+$T^n(x)\in E$. Let $j$ be the greatest integer with $j\leq n$ and $T^j(x)\in A$. Then $T^j(x)\in A_{n-j}\subseteq A'$, and so $x\in V'$. For
+the second claim, $A_k$ is contained in the set on the right, because $A'\subseteq A$ and therefore $\tau_{A'}\geq\tau_A$. Conversely let
+$x\in A'$ with $\tau_{A'}(x)>k$ and $T^k(x)\in E$, and let $j$ be the greatest integer with $j\leq k$ and $T^j(x)\in A$. Then
+$T^j(x)\in A_{k-j}\subseteq A'$, and hence $j=0$. So $\tau_A(x)>k$, that is, $x\in A_k$.
+
+For $E=X$ the formula is the last claim, since $\tau_A$ is the sum of the functions $1_{\{\tau_A>k\}}$ with $k\geq0$.
 :::
 
 For a finite measure this contains {prf:ref}`thm-kac-formula`. The sets $\{x\in A:\tau_A(x)>k\}$ with $k\in\mathbb{N}$ are the levels of a
@@ -388,8 +408,8 @@ $V$, is the image of the measure of this tower under the map that takes the poin
 :::{prf:corollary} Return times and infinite measures
 :label: cor-return-times-and-infinite-measures
 
-Let $T\colon X\to X$ be conservative and ergodic for $\mu$, and let $A\in\mathcal{A}$ with $0<\mu(A)<\infty$. Then
-$\int_A\tau_A\,d\mu=\mu(X)$. In particular $\tau_A$ is integrable over $A$ if and only if $\mu$ is finite.
+Let $T\colon X\to X$ be conservative and ergodic for $\mu$, and let $A\in\mathcal{A}$ with $\mu(A)>0$. Then $\int_A\tau_A\,d\mu=\mu(X)$. In
+particular $\tau_A$ is integrable over $A$ if and only if $\mu$ is finite.
 :::
 
 :::{prf:proof}
@@ -436,33 +456,39 @@ In (2) the integral of the return time is $\sum_{k\geq1}k\,2^{-k-1}=1$, as Kac's
 
 % history
 
-Halmos's lectures of 1956 credit the theorem on the mean return time to p. 1006 of a paper of Kac on recurrence in stochastic processes,
-which appeared in 1947 {cite:p}`Kac1947` and which we have not seen. They report it without a proof, for an ergodic transformation of a
-space of measure one, in the form that the average time a point of $E$ needs to return to $E$ is the reciprocal of the measure of $E$ (p. 33
-of {cite}`Halmos1956`). The survey of Frantzikinakis and McCutcheon gives the theorem in the same form for maps that need not be invertible,
-and names Kac as well (Theorem 3.3, p. 64 of {cite}`FrantzikinakisMcCutcheon2023`).
+Kakutani's paper of 1943 defines the transformation that an ergodic, invertible, measure-preserving transformation of a $\sigma$-finite
+measure space induces on a set of positive measure, and states that it is ergodic and preserves the measure (§ 3, pp. 636–637 of
+{cite}`Kakutani1943`). The paper gives definitions and results and leaves the details to another occasion (p. 635 of {cite}`Kakutani1943`).
+A transformation that is isomorphic to an induced transformation of $\varphi$ is called a derivative of $\varphi$, and a derivative of a
+derivative of $\varphi$ is again one (Lemma 3, p. 637 of {cite}`Kakutani1943`); the reason is {prf:ref}`prop-inducing-in-steps`. Two
+transformations are called equivalent if they have a common derivative (p. 638 of {cite}`Kakutani1943`). This is the relation of Kakutani
+equivalence; compare Remark {prf:ref}`rem-kakutani`.
 
-Induced transformations were introduced by Kakutani in a paper of 1943 {cite:p}`Kakutani1943`, which we have not seen either.
-[](#sec-measure-preserving-classification) mentions it as the source of Kakutani equivalence. Weiss's article on the work of Rokhlin
-describes the tower over a set $A$ in the case of an ergodic transformation, where the $k$th floor consists of the points of $T^k(A)$ that
-do not lie in a lower one, and calls it Kakutani's skyscraper (p. 620 of {cite}`Weiss1989Rokhlin`). This is the division of the space in the
-proof of {prf:ref}`prop-kac-formula-for-bijective-maps`. Hochman's notes, which have not been refereed, prove Kac's formula for ergodic
-invertible maps by a similar division of the space and extend it to other maps by the natural extension, which is a larger invertible system
-(Theorem 3.3.1 and Example 5.3.2 of {cite}`Hochman2013`).
+The theorem on the mean return time is in a paper of Kac of 1947 on recurrence in stochastic processes. It says that the integral of the
+return time over a set of positive measure is $1$, for a one-to-one, ergodic, measure-preserving transformation of a space of measure one
+(Theorem $2'$, p. 1006 of {cite}`Kac1947`). Halmos's lectures of 1956 report it, without a proof, in the form that the average time a point
+of $E$ needs to return to $E$ is the reciprocal of the measure of $E$, and add that this is false for transformations that are not ergodic
+(p. 33 of {cite}`Halmos1956`). The survey of Frantzikinakis and McCutcheon gives the theorem in the same form for maps that need not be
+invertible (Theorem 3.3, p. 64 of {cite}`FrantzikinakisMcCutcheon2023`).
+
+Weiss's article on the work of Rokhlin describes the tower over a set $A$ in the case of an ergodic transformation, where the $k$th floor
+consists of the points of $T^k(A)$ that do not lie in a lower one, and calls it Kakutani's skyscraper (p. 620 of {cite}`Weiss1989Rokhlin`).
+The floors are the sets $T^k(A_k)$ in the proof of {prf:ref}`prop-kac-formula-for-bijective-maps`. Hochman's lecture notes prove Kac's
+formula for ergodic invertible maps by a similar division of the space and extend it to other maps by the natural extension, which is a
+larger invertible system (Theorem 3.3.1 and Example 5.3.2 of {cite}`Hochman2013`).
 
 The proofs without invertibility given here follow the book of Eisner, Farkas, Haase, and Nagel. For a map that preserves a probability
 measure it contains the identity of {prf:ref}`lem-return-times-and-first-visits` for $n\geq1$ (Lemma 6.15, p. 102 of
-{cite}`EisnerFarkasHaaseNagel2015`), {prf:ref}`thm-kac-formula` (Theorem 6.16, p. 103 of {cite}`EisnerFarkasHaaseNagel2015`), and the
-invariance of the measure under the induced map (Theorem 6.23, p. 108 of {cite}`EisnerFarkasHaaseNagel2015`); the ergodicity of the induced
-map is an exercise there (Exercise 7, p. 111 of {cite}`EisnerFarkasHaaseNagel2015`). The survey of Danilenko and Silva states, for
-invertible nonsingular transformations and $\sigma$-finite measures, that the map induced by a conservative transformation on a set of
-positive measure is conservative, and it reports a form of Kac's formula for transformations that do not preserve the measure (p. 234 of
+{cite}`EisnerFarkasHaaseNagel2015`), {prf:ref}`thm-kac-formula` for sets of positive measure (Theorem 6.16, p. 103 of
+{cite}`EisnerFarkasHaaseNagel2015`), and the invariance of the measure under the induced map (Theorem 6.23, p. 108 of
+{cite}`EisnerFarkasHaaseNagel2015`); the ergodicity of the induced map is an exercise there (Exercise 7, p. 111 of
+{cite}`EisnerFarkasHaaseNagel2015`). The survey of Danilenko and Silva states, for invertible nonsingular transformations and
+$\sigma$-finite measures, that the map induced by a conservative transformation on a set of positive measure is conservative, and it reports
+a form of Kac's formula for conservative and ergodic transformations of a probability space that need not preserve the measure (p. 235 of
 {cite}`DanilenkoSilva2023`). This form is from a paper of Silva and Thieullen of 1991 on $\sigma$-finite measures, in which the
-transformations need not be invertible. It shows that a map which preserves the measure induces a map that preserves the measure on every
-set $A$ of finite measure to which all points of $A$ return (Corollary 5.3, p. 94 of {cite}`SilvaThieullen1991`). The form of Kac's formula
-in this paper has an arbitrary nonnegative function under the integral, and weights that stand for the change of the measure under the map
-(Theorem 5.2, p. 93 of {cite}`SilvaThieullen1991`). For a conservative map that preserves a $\sigma$-finite measure it contains
-{prf:ref}`thm-measure-from-the-levels-over-a-set`.
+transformations need not be invertible (Theorem 5.2, p. 93 of {cite}`SilvaThieullen1991`). A corollary there says that a map which preserves
+the measure induces a map that preserves the measure on every set $A$ of finite measure to which all points of $A$ return (Corollary 5.3, p.
+94 of {cite}`SilvaThieullen1991`).
 
 % formalisation-note
 
