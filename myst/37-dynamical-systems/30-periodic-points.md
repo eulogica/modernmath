@@ -36,6 +36,8 @@ $n\geq1$. The *minimal period* $p_f(x)$ of $x$ is the least $n\geq1$ with
 $f^n(x)=x$ if $x\in\mathrm{Per}(f)$, and $0$ otherwise.
 :::
 
+For flows of the real line see {prf:ref}`def-periods-of-a-flow`; there the minimal period of a rest point is $0$.
+
 :::{prf:proposition}
 :label: prop-fixed-points
 

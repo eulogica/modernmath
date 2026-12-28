@@ -153,6 +153,9 @@ rest point.
 (3) The curve $s\mapsto x+su$ on $I$ has the derivative $u=v(x+su)$, so it is an integral curve of $v$ with the value $x$ at $0$.
 :::
 
+If the field is Lipschitz with the constant $K>0$, then the minimal period of a periodic orbit is at least $\frac6K$, and at least
+$\frac{2\pi}K$ if $E$ is a Hilbert space ({prf:ref}`cor-periods-of-lipschitz-flows`).
+
 (sec-lf-derivatives-along-orbits)=
 ## Derivatives along orbits
 

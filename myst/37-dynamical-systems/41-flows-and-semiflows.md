@@ -275,7 +275,9 @@ consists of the iterates of $f$.
 :::
 
 For a group $T$ the orbits are those of {prf:ref}`def-orbits`. For an ordered topological monoid $T$ the forward orbit of $x$ is the orbit
-of $x$ for the restriction of $\varphi$ to $T_+$. Rest points are also called fixed points, stationary points, or equilibria.
+of $x$ for the restriction of $\varphi$ to $T_+$. Rest points are also called fixed points, stationary points, or equilibria. For a flow of
+$\mathbb{R}$ on a Hausdorff space the compact orbits are the rest points and the periodic orbits ({prf:ref}`def-periods-of-a-flow` and
+{prf:ref}`thm-compact-orbits-are-periodic`).
 
 :::{prf:proposition} Orbits
 :label: prop-flow-orbits
