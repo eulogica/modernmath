@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19499 | 7418 | 0 | 26917 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19501 | 7489 | 0 | 26990 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -3230,7 +3230,7 @@ group.
 | `Continuous.inf` | Mathlib | theorem | `Mathlib/Topology/Order/Lattice.lean`, line 78 | `prop:topological-lattice-constructions` | Mathlib |  |
 | `Continuous.inner_bundle` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 129 | `prop:riemannian-metric-continuity` | Mathlib |  |
 | `Continuous.integral_hasStrictDerivAt` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean`, line 657 | `thm:first-fundamental-theorem-of-calculus` | Mathlib |  |
-| `Continuous.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 684 | `prop:compact-injective-immersion`, `thm:compact-to-hausdorff` | Mathlib |  |
+| `Continuous.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 684 | `prop:compact-injective-immersion`, `thm:compact-to-hausdorff`, `thm:periodic-orbits-are-circles` | Mathlib |  |
 | `Continuous.isClosedMap` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 680 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosed_graph` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 507 | `prop:coincidence-set` | Mathlib |  |
 | `Continuous.isProperMap` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 302 | `prop:proper-map-examples` | Mathlib |  |
@@ -5502,7 +5502,8 @@ group.
 | `Function.IsPeriodicPt.sub` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 114 | `prop:periodic-points` | Mathlib |  |
 | `Function.LeftInverse.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 552 | `prop:coincidence-set` | Mathlib |  |
 | `Function.LeftInverse.isClosed_range` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 546 | `prop:coincidence-set` | Mathlib |  |
-| `Function.Periodic.compact_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 135 | `prop:periodic-maps` | Mathlib |  |
+| `Function.Periodic` | Mathlib | def | `Mathlib/Algebra/Ring/Periodic.lean`, line 43 | `def:period-of-a-map` | Mathlib |  |
+| `Function.Periodic.compact_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 135 | `prop:periodic-maps`, `thm:compact-orbits-are-periodic` | Mathlib |  |
 | `Function.Periodic.intervalIntegrable` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 281 | `prop:integrals-of-periodic-functions` | Mathlib |  |
 | `Function.Periodic.intervalIntegral_add_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 345 | `prop:integrals-of-periodic-functions` | Mathlib |  |
 | `Function.Periodic.intervalIntegral_add_zsmul_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 368 | `prop:integrals-of-periodic-functions` | Mathlib |  |
@@ -18549,6 +18550,7 @@ group.
 | `isOpenMap_iff_image_interior` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 514 | `prop:open-map-criteria` | Mathlib |  |
 | `isOpenMap_iff_lowerHemicontinuous` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 146 | `prop:hemicontinuous-inverse` | Mathlib |  |
 | `isOpenMap_iff_nhds_le` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 502 | `prop:open-map-criteria` | Mathlib |  |
+| `isOpenMap_smul_of_sigmaCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/OpenMapping.lean`, line 96 | `thm:compact-orbits-are-periodic` | Mathlib |  |
 | `isOpenMap_snd` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 500 | `prop:product-sections` | Mathlib |  |
 | `isOpen_coinduced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 422 | `prop:final-topologies` | Mathlib |  |
 | `isOpen_compl_iff` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 124 | `prop:open-closed-sets` | Mathlib |  |
@@ -19640,7 +19642,9 @@ group.
 | `AddCircle.addOrderOf_coe_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/DenseSubgroup.lean`, line 34 | `cor:ergodic-rotations-of-circles` | Tau Ceti |  |
 | `AddCircle.coeff_orbitZeta_torsionLabel` | Tau Ceti | theorem | `TauCeti/Dynamics/TorusAutomorphism/Torsion/Zeta.lean`, line 279 | `thm:zeta-function-with-classes` | Tau Ceti |  |
 | `AddCircle.coeff_subst_exp_finsum_sign_det_id_sub_fixedPointDerivative_iterate_generalLinearGroup_smul` | Tau Ceti | theorem | `TauCeti/Dynamics/TorusAutomorphism.lean`, line 380 | `prop:signed-zeta-function-in-dimension-two` | Tau Ceti |  |
+| `AddCircle.continuous_coverMap` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Cover.lean`, line 98 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
 | `AddCircle.continuous_of_lift` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Lift.lean`, line 118 | `prop:maps-induced-on-the-circle` | Tau Ceti |  |
+| `AddCircle.coverMap_coe` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Cover.lean`, line 88 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
 | `AddCircle.denseRange_add_nsmul_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 77 | `thm:circle-dense-subgroups`, `thm:dense-or-finite-orbits` | Tau Ceti |  |
 | `AddCircle.denseRange_nsmul_coe_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 71 | `thm:circle-dense-subgroups` | Tau Ceti |  |
 | `AddCircle.denseRange_nsmul_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 65 | `thm:circle-dense-subgroups` | Tau Ceti |  |
@@ -20298,6 +20302,7 @@ group.
 | `ContinuousMap.fixedPointIndex_eq_zero_of_forall_ne` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 271 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
 | `ContinuousMap.fixedPointIndex_of_subsingleton` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 491 | `def:fixed-point-index` | Tau Ceti |  |
 | `ContinuousMap.isCompact_setOf_comp_inclusion_apply_eq` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean`, line 435 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
+| `ContinuousMap.periods_translationFlow_eq_zmultiples` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Translation.lean`, line 341 | `cor:periods-of-continuous-maps` | Tau Ceti |  |
 | `ContinuousMap.retractFixedPointIndex_eq_fixedPointIndex` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean`, line 371 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
 | `ContinuousMap.retractFixedPointIndex_eq_sum` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean`, line 450 | `thm:properties-of-the-fixed-point-index` | Tau Ceti |  |
 | `ContinuousMap.two_mul_fixedPointIndex_eq_sign_sub_sign` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`, line 648 | `ex:fixed-point-indices`, `prop:index-on-an-interval` | Tau Ceti |  |
@@ -20570,6 +20575,24 @@ group.
 | `FirstOrder.Language.set.isOrdinalFormula` | Tau Ceti | def | `TauCeti/ModelTheory/SetTheory/Ordinal.lean`, line 63 | `ex:delta-zero-formulas` | Tau Ceti |  |
 | `FirstOrder.Language.set.isTransitiveFormula` | Tau Ceti | def | `TauCeti/ModelTheory/SetTheory/Ordinal.lean`, line 57 | `ex:delta-zero-formulas` | Tau Ceti |  |
 | `FirstOrder.Language.setRel` | Tau Ceti | inductive | `TauCeti/ModelTheory/SetTheory.lean`, line 31 | `def:language-set-theory` | Tau Ceti |  |
+| `Flow.ClosedOrbit` | Tau Ceti | abbrev | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 497 | `def:closed-orbit-of-a-flow` | Tau Ceti |  |
+| `Flow.ClosedOrbit.IsPrimitive` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 660 | `def:closed-orbit-of-a-flow` | Tau Ceti |  |
+| `Flow.ClosedOrbit.equivPrimitiveProdPNat` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 772 | `thm:primitive-closed-orbits` | Tau Ceti |  |
+| `Flow.ClosedOrbit.equivPrimitiveProdPNat_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 782 | `thm:primitive-closed-orbits` | Tau Ceti |  |
+| `Flow.ClosedOrbit.equivPrimitiveProdPNat_symm_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 787 | `thm:primitive-closed-orbits` | Tau Ceti |  |
+| `Flow.ClosedOrbit.existsUnique_isPrimitive_support_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 749 | `thm:primitive-closed-orbits` | Tau Ceti |  |
+| `Flow.ClosedOrbit.isPrimitive_primitive` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 735 | `thm:primitive-closed-orbits` | Tau Ceti |  |
+| `Flow.ClosedOrbit.iterate` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 627 | `def:closed-orbit-of-a-flow` | Tau Ceti |  |
+| `Flow.ClosedOrbit.iterate_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 654 | `prop:multiplicities-of-iterates` | Tau Ceti |  |
+| `Flow.ClosedOrbit.minimalPeriod_eq_of_mem_support` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 586 | `prop:multiplicities-of-iterates` | Tau Ceti |  |
+| `Flow.ClosedOrbit.minimalPeriod_eq_period_div_multiplicity` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 865 | `prop:multiplicities-of-iterates` | Tau Ceti |  |
+| `Flow.ClosedOrbit.multiplicity` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 679 | `def:closed-orbit-of-a-flow` | Tau Ceti |  |
+| `Flow.ClosedOrbit.multiplicity_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 701 | `prop:multiplicities-of-iterates` | Tau Ceti |  |
+| `Flow.ClosedOrbit.period` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 522 | `def:closed-orbit-of-a-flow` | Tau Ceti |  |
+| `Flow.ClosedOrbit.primitive_iterate_multiplicity` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 764 | `thm:primitive-closed-orbits` | Tau Ceti |  |
+| `Flow.ClosedOrbit.reparamSubgroup_eq_torsionBy` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 891 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.ClosedOrbit.support` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 534 | `def:closed-orbit-of-a-flow` | Tau Ceti |  |
+| `Flow.ClosedOrbit.support_primitive` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 731 | `thm:primitive-closed-orbits` | Tau Ceti |  |
 | `Flow.HasStrongSpecification` | Tau Ceti | def | `TauCeti/Dynamics/Specification/Basic.lean`, line 267 | `def:specification-of-flows` | Tau Ceti |  |
 | `Flow.HasStrongSpecification.hasWeakSpecification` | Tau Ceti | theorem | `TauCeti/Dynamics/Specification/Basic.lean`, line 349 | `thm:consequences-of-specification-for-flows` | Tau Ceti |  |
 | `Flow.HasStrongSpecification.of_isSemiconjugacy` | Tau Ceti | theorem | `TauCeti/Dynamics/Specification/Basic.lean`, line 411 | `thm:consequences-of-specification-for-flows` | Tau Ceti |  |
@@ -20586,9 +20609,26 @@ group.
 | `Flow.IsTopologicallyMixing.isTopologicallyTransitive_restrictNonneg` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TopologicalMixing.lean`, line 71 | `prop:mixing-implies-transitivity` | Tau Ceti |  |
 | `Flow.IsTopologicallyMixing.of_isSemiconjugacy` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TopologicalMixing.lean`, line 83 | `prop:factors-of-mixing-systems` | Tau Ceti |  |
 | `Flow.IsTopologicallyTransitive` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Transitive.lean`, line 61 | `def:topologically-transitive-map` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory` | Tau Ceti | structure | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 318 | `def:closed-orbit-of-a-flow` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.circleMap_add_coe` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 408 | `prop:circle-map-of-a-periodic-point` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.circleMap_coe` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 395 | `prop:circle-map-of-a-periodic-point` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.circleMap_eq_circleMap_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1086 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.circleMap_eq_comp_coverMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1063 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.circleMap_primitive_injective` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1071 | `thm:periodic-orbits-are-circles` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.continuous_circleMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 404 | `prop:circle-map-of-a-periodic-point`, `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.injective_circleMap_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1095 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.mem_reparamSubgroup_iff_forall_circleMap_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1120 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.ncard_markersOver` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1179 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.range_circleMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 420 | `prop:circle-map-of-a-periodic-point`, `thm:circle-parametrisation-of-closed-orbits`, `thm:periodic-orbits-are-circles` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.reparamSubgroup_eq_ker_coverMap` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1029 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
+| `Flow.PeriodicTrajectory.zmodEquivReparamSubgroup` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 1036 | `thm:circle-parametrisation-of-closed-orbits` | Tau Ceti |  |
 | `Flow.abs_sub_intervalIntegral_phase_le` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OrbitIntegral.lean`, line 29 | `prop:phase-shift-of-orbit-integrals` | Tau Ceti |  |
 | `Flow.apply_comm` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 75 | `prop:time-maps` | Tau Ceti |  |
+| `Flow.apply_eq_self_iff_exists_zsmul` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 249 | `cor:positive-minimal-periods`, `cor:three-kinds-of-orbits` | Tau Ceti |  |
 | `Flow.apply_eq_self_of_forall_pos` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 90 | `prop:flow-orbits` | Tau Ceti |  |
+| `Flow.apply_eq_self_of_tendsto` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Limit.lean`, line 81 | `thm:limits-of-periodic-points` | Tau Ceti |  |
+| `Flow.apply_eq_self_of_tendsto_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Limit.lean`, line 90 | `thm:limits-of-points-with-short-periods` | Tau Ceti |  |
+| `Flow.apply_minimalPeriod` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 257 | `prop:circle-map-of-a-periodic-point`, `prop:minimal-period-is-a-period` | Tau Ceti |  |
 | `Flow.contMDiff_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator.lean`, line 136 | `prop:smooth-global-flows`, `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `Flow.continuous_flowAverage` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 127 | `thm:unit-time-averages` | Tau Ceti |  |
 | `Flow.continuous_lpKoopman_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LpKoopman.lean`, line 109 | `ex:translation-semigroups`, `thm:koopman-operators-of-continuous-actions` | Tau Ceti |  |
@@ -20602,6 +20642,13 @@ group.
 | `Flow.exists_ge_and_apply_mem_of_dense_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transitive.lean`, line 171 | `prop:late-visits-of-flows` | Tau Ceti |  |
 | `Flow.exists_ge_and_image_inter_nonempty_of_isTopologicallyTransitive_restrictNonneg` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Transitive.lean`, line 162 | `prop:late-visits-of-flows` | Tau Ceti |  |
 | `Flow.exists_nhds_isOpen_mapsTo` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 172 | `thm:mixing-flows-and-time-maps` | Tau Ceti |  |
+| `Flow.exists_nullhomotopic_of_tendsto` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Limit.lean`, line 133 | `thm:limits-of-contractible-periodic-orbits` | Tau Ceti |  |
+| `Flow.exists_nullhomotopic_of_tendsto_of_isInvariant` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Limit.lean`, line 189 | `thm:limits-of-contractible-periodic-orbits` | Tau Ceti |  |
+| `Flow.exists_pos_eq_self_of_isOpenMap_of_surjective` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 183 | `thm:compact-orbits-are-periodic` | Tau Ceti |  |
+| `Flow.exists_pos_eventually_period_le_of_isCompact` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/PeriodBound.lean`, line 82 | `thm:periods-near-compact-sets` | Tau Ceti |  |
+| `Flow.exists_pos_period_le_closedOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/PeriodBound.lean`, line 105 | `thm:periods-near-compact-sets` | Tau Ceti |  |
+| `Flow.exists_pos_period_le_closedOrbit_of_isCompact` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/PeriodBound.lean`, line 90 | `thm:periods-near-compact-sets` | Tau Ceti |  |
+| `Flow.exists_pos_period_le_nhds` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/PeriodBound.lean`, line 70 | `thm:periods-near-a-moving-point` | Tau Ceti |  |
 | `Flow.extremePoints_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Extreme.lean`, line 76 | `thm:ergodic-measures-of-flows` | Tau Ceti |  |
 | `Flow.fderiv_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 146 | `thm:derivative-of-a-flow` | Tau Ceti |  |
 | `Flow.fderiv_apply_of_hasDerivAt` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 224 | `thm:derivative-of-a-flow` | Tau Ceti |  |
@@ -20635,6 +20682,7 @@ group.
 | `Flow.integral_flowAverage_eq_integral_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 117 | `thm:unit-time-averages` | Tau Ceti |  |
 | `Flow.integral_flowAverage_eq_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 108 | `thm:unit-time-averages` | Tau Ceti |  |
 | `Flow.isClosed_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 53 | `thm:set-of-invariant-measures-of-a-flow` | Tau Ceti |  |
+| `Flow.isClosed_periods` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 159 | `prop:group-of-periods` | Tau Ceti |  |
 | `Flow.isClosed_setOf_forall_apply_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 149 | `prop:flow-invariant-sets` | Tau Ceti |  |
 | `Flow.isCompact_flowInvariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 59 | `thm:set-of-invariant-measures-of-a-flow` | Tau Ceti |  |
 | `Flow.isConnected_omegaLimit_of_hasBasis` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 132 | `thm:connected-limit-sets`, `thm:limit-set-of-a-trajectory-in-a-compact-set` | Tau Ceti |  |
@@ -20652,7 +20700,12 @@ group.
 | `Flow.measurableVAdd₂_toAddAction_flow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean`, line 80 | `prop:continuous-flows-are-measurable` | Tau Ceti |  |
 | `Flow.mem_extremePoints_flowInvariantProbabilities_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/InvariantProbabilities/Extreme.lean`, line 54 | `thm:ergodic-measures-of-flows` | Tau Ceti |  |
 | `Flow.mem_flowBowenEntourage_add` | Tau Ceti | theorem | `TauCeti/Dynamics/TopologicalEntropy/Flow.lean`, line 277 | `prop:flow-dynamical-entourages` | Tau Ceti |  |
+| `Flow.mem_periods` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 151 | `prop:group-of-periods` | Tau Ceti |  |
 | `Flow.mfderiv_generator_of_semiconj` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator.lean`, line 164 | `prop:semiconjugacy-of-lipschitz-flows` | Tau Ceti |  |
+| `Flow.minimalPeriod` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 204 | `def:periods-of-a-flow` | Tau Ceti |  |
+| `Flow.minimalPeriod_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 208 | `prop:group-of-periods` | Tau Ceti |  |
+| `Flow.minimalPeriod_eq_zero_of_forall_apply_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 221 | `cor:three-kinds-of-orbits` | Tau Ceti |  |
+| `Flow.minimalPeriod_pos_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 290 | `cor:least-period-of-a-continuous-function`, `cor:three-kinds-of-orbits`, `thm:minimal-period-of-a-flow` | Tau Ceti |  |
 | `Flow.norm_lpKoopman_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LpKoopman.lean`, line 79 | `ex:translation-semigroups` | Tau Ceti |  |
 | `Flow.not_isTopologicallyMixing_of_apply_eq_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TopologicalMixing.lean`, line 140 | `ex:topologically-mixing-maps` | Tau Ceti |  |
 | `Flow.omegaLimit_atBot_subset_omegaLimit_atTop_of_mem_omegaLimit` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 190 | `prop:limit-sets-of-limit-points` | Tau Ceti |  |
@@ -20660,6 +20713,9 @@ group.
 | `Flow.omegaLimit_subset_setOf_forall_apply_mem` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 166 | `thm:attraction-to-the-maximal-invariant-subset` | Tau Ceti |  |
 | `Flow.orbit_eq_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 105 | `prop:flow-orbits` | Tau Ceti |  |
 | `Flow.orbit_reverse` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 126 | `prop:invariance-and-change-of-time` | Tau Ceti |  |
+| `Flow.periods` | Tau Ceti | def | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 148 | `def:periods-of-a-flow`, `prop:group-of-periods` | Tau Ceti |  |
+| `Flow.periods_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 171 | `prop:group-of-periods` | Tau Ceti |  |
+| `Flow.periods_eq_zmultiples_minimalPeriod` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/ClosedOrbit.lean`, line 227 | `cor:least-period-of-a-continuous-function`, `cor:periods-of-continuous-maps`, `cor:positive-minimal-periods`, `prop:multiplicities-of-iterates`, `thm:minimal-period-of-a-flow` | Tau Ceti |  |
 | `Flow.prod` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Basic.lean`, line 133 | `def:operations-on-flows` | Tau Ceti |  |
 | `Flow.reverse_eq_timeChange_neg_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Basic.lean`, line 236 | `def:operations-on-flows` | Tau Ceti |  |
 | `Flow.setOf_forall_apply_mem_subset` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/OmegaLimit.lean`, line 160 | `prop:flow-invariant-sets` | Tau Ceti |  |
@@ -20678,6 +20734,10 @@ group.
 | `Function.IsPeriodicPt.mem_nonwanderingSet` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 111 | `prop:non-wandering-set` | Tau Ceti |  |
 | `Function.IsPreperiodicPt` | Tau Ceti | def | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 62 | `def:preperiodic-point` | Tau Ceti |  |
 | `Function.LeftInverse.nonwanderingSet_subset` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 145 | `prop:invariance-of-the-non-wandering-set` | Tau Ceti |  |
+| `Function.Periodic.eq_const_of_hasDerivAt_of_lipschitzOnWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Yorke.lean`, line 219 | `cor:periods-of-lipschitz-flows`, `thm:yorke` | Tau Ceti |  |
+| `Function.Periodic.eq_of_tendsto_atBot` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Translation.lean`, line 144 | `thm:periods-of-maps-with-a-constant-end` | Tau Ceti |  |
+| `Function.Periodic.exists_periodic_iff_of_tendsto_atBot` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Translation.lean`, line 242 | `thm:periods-of-maps-with-a-constant-end` | Tau Ceti |  |
+| `Function.Periodic.exists_periods_translationFlow_eq_zmultiples_inv` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Translation.lean`, line 225 | `cor:periods-of-continuous-maps` | Tau Ceti |  |
 | `Function.Semiconj.birkhoffSum_comp` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Semiconj.lean`, line 37 | `prop:birkhoff-sums-semiconjugacies-iterates` | Tau Ceti |  |
 | `Function.Semiconj.image_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 151 | `prop:orbits-under-semiconjugacies` | Tau Ceti |  |
 | `Function.Semiconj.image_preperiodicPts` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 235 | `prop:preperiodic-points-under-semiconjugacies` | Tau Ceti |  |
@@ -21773,6 +21833,9 @@ group.
 | `PadicInt.ringHom_eq_id` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/RingHoms.lean`, line 732 | `thm:automorphisms-of-p-adic-numbers` | Tau Ceti |  |
 | `PadicInt.tendsto_appr` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/RingHoms.lean`, line 518 | `thm:p-adic-expansions` | Tau Ceti |  |
 | `PadicInt.toInverseLimit_apply` | Tau Ceti | theorem | `TauCeti/NumberTheory/Padics/InverseLimit.lean`, line 161 | `thm:p-adic-integers-inverse-limit` | Tau Ceti |  |
+| `Path.IsInTube.trans_homotopic_trans` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/TubeNeighborhood.lean`, line 192 | `prop:nearby-loops-are-freely-homotopic` | Tau Ceti |  |
+| `Path.Tube.isOpen_setOf_isInTube` | Tau Ceti | theorem | `TauCeti/Topology/Homotopy/TubeNeighborhood.lean`, line 118 | `prop:nearby-loops-are-freely-homotopic` | Tau Ceti |  |
+| `Path.exists_isInTube_of_semilocallySimplyConnectedOn` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean`, line 215 | `prop:nearby-loops-are-freely-homotopic` | Tau Ceti |  |
 | `Path.index_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 93 | `cor:index-homotopy` | Tau Ceti |  |
 | `Pi.hasBasis_uniformity_of_discreteUniformity` | Tau Ceti | theorem | `TauCeti/Topology/UniformSpace/DiscreteUniformity.lean`, line 54 | `prop:agreement-and-product-uniformity` | Tau Ceti |  |
 | `PiLp.norm_toLp_ofLp_le_card_rpow_mul_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Lp/PiLp/Basic.lean`, line 130 | `prop:finite-lp-comparison` | Tau Ceti |  |
@@ -22014,6 +22077,7 @@ group.
 | `SchwartzMap.denseRange_toBesselPotentialSpaceCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean`, line 221 | `prop:bessel-potential-structure`, `thm:bessel-potential-duality` | Tau Ceti |  |
 | `SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean`, line 260 | `thm:bessel-potential-embedding` | Tau Ceti |  |
 | `SemidirectProduct.isSolvable` | Tau Ceti | instance | `TauCeti/GroupTheory/SemidirectProduct.lean`, line 371 | `ex:solvable-groups` | Tau Ceti |  |
+| `SemilocallySimplyConnectedAt` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean`, line 76 | `def:semilocally-simply-connected-space` | Tau Ceti |  |
 | `SeminormFamily.frechetSeminorm` | Tau Ceti | def | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 62 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `Set.Countable.exists_polishSpace_forall_isClopen` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean`, line 60 | `thm:change-of-topology` | Tau Ceti |  |
 | `Set.HasC1GraphBoundary` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/Graph/Patch.lean`, line 398 | `def:boundary-class-ck` | Tau Ceti |  |
@@ -24349,6 +24413,7 @@ group.
 | `TauCeti.Semigroups.isMDissipative_iff_forall_mem_resolventSet_and_norm_resolvent_le` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Dissipative/Basic.lean`, line 341 | `prop:m-dissipative-resolvent` | Tau Ceti |  |
 | `TauCeti.Semigroups.tendstoUniformlyOn_exp_yosidaApproximation_of_norm_resolvent_pow_le` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/HilleYosida/Limit.lean`, line 93 | `thm:hille-yosida` | Tau Ceti |  |
 | `TauCeti.Semigroups.tendsto_hilleYosidaSemigroup` | Tau Ceti | theorem | `TauCeti/Analysis/Semigroups/Generation/HilleYosida/Generation.lean`, line 164 | `thm:hille-yosida` | Tau Ceti |  |
+| `TauCeti.SemilocallySimplyConnectedSpace` | Tau Ceti | class | `TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean`, line 88 | `def:semilocally-simply-connected-space` | Tau Ceti |  |
 | `TauCeti.SeqLowerSemicontinuousOn` | Tau Ceti | def | `TauCeti/Topology/Semicontinuity/Sequences.lean`, line 70 | `def:weakly-lower-semicontinuous` | Tau Ceti |  |
 | `TauCeti.SignedHermitianSpace` | Tau Ceti | structure | `TauCeti/LinearAlgebra/SesquilinearForm/SignedHermitianSpace/Basic.lean`, line 91 | `def:reflexive-form` | Tau Ceti |  |
 | `TauCeti.SignedHermitianSpace.Equivalent` | Tau Ceti | def | `TauCeti/LinearAlgebra/SesquilinearForm/SignedHermitianSpace/Isometry.lean`, line 84 | `def:isometry-of-forms` | Tau Ceti |  |
@@ -25308,6 +25373,7 @@ group.
 | `TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/ClosedComplementRank.lean`, line 131 | `cor:dimensions-of-complementary-families` | Tau Ceti |  |
 | `TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 155 | `cor:commutation-near-a-point` | Tau Ceti |  |
 | `TauCeti.eventually_gt_of_deriv_deriv_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 205 | `thm:higher-derivative-test` | Tau Ceti |  |
+| `TauCeti.eventually_homotopic_refl_iff_of_semilocallySimplyConnectedOn` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean`, line 271 | `prop:nearby-loops-are-freely-homotopic` | Tau Ceti |  |
 | `TauCeti.eventually_lt_of_deriv_deriv_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 197 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.eventually_mem_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 250 | `lem:local-integral-curves` | Tau Ceti |  |
 | `TauCeti.existsUnique_eq_unitDiscStandardAutomorphismEquiv` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Parametrization.lean`, line 138 | `thm:disc-automorphisms`, `thm:poincare-disc-isometries` | Tau Ceti |  |
@@ -25400,6 +25466,9 @@ group.
 | `TauCeti.exists_one_tmul_add_I_tmul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Complex/Conjugation.lean`, line 288 | `ex:extension-of-scalars` | Tau Ceti |  |
 | `TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 139 | `lem:disjoint-subfamily` | Tau Ceti |  |
 | `TauCeti.exists_pos_closedBall_subset_and_iterate_notMem` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/LocalPerturbation.lean`, line 204 | `lem:perturbation-near-one-point-of-an-orbit` | Tau Ceti |  |
+| `TauCeti.exists_pos_eventually_period_le_of_isCompact_of_locally` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/PeriodBound.lean`, line 51 | `lem:lower-bounds-on-compact-sets` | Tau Ceti |  |
+| `TauCeti.exists_pos_forall_isMIntegralCurve_eq_const_of_periodic_of_isCompact` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean`, line 142 | `thm:short-periods-on-manifolds` | Tau Ceti |  |
+| `TauCeti.exists_pos_forall_periodic_eq_const_of_lipschitzOnWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Yorke.lean`, line 243 | `thm:periods-in-normed-spaces` | Tau Ceti |  |
 | `TauCeti.exists_pos_forall_periodic_eq_of_eventually_not_isFixedPt` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 126 | `cor:isolated-periodic-integral-curves` | Tau Ceti |  |
 | `TauCeti.exists_pos_forall_sum_sign_det_iterate_comp_eq_fixedPointIndex` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/FixedPointIndex.lean`, line 74 | `thm:index-of-local-perturbations` | Tau Ceti |  |
 | `TauCeti.exists_ringEquiv_pi_matrix_end_mulOpposite_blockMultiplicity` | Tau Ceti | theorem | `TauCeti/RingTheory/Semisimple/Wedderburn/Canonical.lean`, line 198 | `thm:group-algebra-structure`, `thm:wedderburn-artin` | Tau Ceti |  |
@@ -26023,6 +26092,7 @@ group.
 | `TauCeti.mem_periodicPts_toralEndomorphism_catMap_iff` | Tau Ceti | theorem | `TauCeti/Examples/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 36 | `ex:periodic-points-of-the-cat-map` | Tau Ceti |  |
 | `TauCeti.mem_periodicPts_toralEndomorphism_iff_isOfFinAddOrder` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 147 | `thm:periodic-points-of-toral-automorphisms` | Tau Ceti |  |
 | `TauCeti.mem_periodicPts_toralEndomorphism_of_isOfFinAddOrder` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 127 | `cor:points-of-finite-order-and-toral-automorphisms`, `prop:orbits-of-points-of-finite-order` | Tau Ceti |  |
+| `TauCeti.mem_periods_translationFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Translation.lean`, line 205 | `cor:least-period-of-a-continuous-function`, `cor:periods-of-continuous-maps`, `prop:translation-flows` | Tau Ceti |  |
 | `TauCeti.mem_range_powerSeries_of_dvd_sub` | Tau Ceti | theorem | `TauCeti/RingTheory/PowerSeries/Adic/Surjective.lean`, line 45 | `prop:p-adic-integers-power-series` | Tau Ceti |  |
 | `TauCeti.mem_span_subgroupCharSum_one_iff` | Tau Ceti | theorem | `TauCeti/Algebra/MonoidAlgebra/SubgroupCharSum.lean`, line 161 | `lem:maschke-annihilator` | Tau Ceti |  |
 | `TauCeti.mem_stateSpace_iff_exists_positiveLinearMap` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 198 | `def:state` | Tau Ceti |  |
@@ -26484,7 +26554,10 @@ group.
 | `TauCeti.traceBilinForm_nondegenerate` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean`, line 131 | `ex:bilinear-forms` | Tau Ceti |  |
 | `TauCeti.traceBilinForm_single_single` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean`, line 146 | `ex:bilinear-forms` | Tau Ceti |  |
 | `TauCeti.trace_integralOperatorL2_comp_eq_integral_integral` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/Operator/Integral/Trace.lean`, line 107 | `cor:trace-integral-operators` | Tau Ceti |  |
+| `TauCeti.translationFlow` | Tau Ceti | def | `TauCeti/Dynamics/Flow/Translation.lean`, line 178 | `prop:translation-flows` | Tau Ceti |  |
+| `TauCeti.translationFlow_comm` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Translation.lean`, line 198 | `prop:translation-flows` | Tau Ceti |  |
 | `TauCeti.twoSidedLaw` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean`, line 184 | `prop:two-sided-extension-of-an-invariant-measure` | Tau Ceti |  |
+| `TauCeti.two_pi_le_mul_of_hasDerivAt_of_lipschitzOnWith` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Yorke.lean`, line 203 | `thm:yorke` | Tau Ceti |  |
 | `TauCeti.uniformContinuous_restrictNat` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, line 115 | `prop:entropy-of-two-sided-sequences` | Tau Ceti |  |
 | `TauCeti.uniquelyErgodic_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, line 85 | `def:uniquely-ergodic-map` | Tau Ceti |  |
 | `TauCeti.uniquelyErgodic_iff_tendstoUniformly_birkhoffAverage` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean`, line 134 | `thm:unique-ergodicity-and-uniform-convergence` | Tau Ceti |  |

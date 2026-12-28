@@ -240,7 +240,13 @@
       divergence of the field is zero. The flows of two vector fields
       [commute](37-dynamical-systems/103-lie-brackets-and-commuting-flows) if and only if
       their Lie bracket is zero, for complete smooth fields on a manifold and under mild
-      conditions on a Banach space.
+      conditions on a Banach space. If a flow brings a point back that is not a rest point,
+      then the point runs through a
+      [periodic orbit](37-dynamical-systems/104-periodic-orbits-of-flows), which is
+      homeomorphic to a circle if the space is Hausdorff; the positive periods of the periodic
+      orbits of a Lipschitz field on a Banach space have a positive
+      [lower bound](37-dynamical-systems/105-limits-of-periodic-orbits) that depends only on
+      the Lipschitz constant.
     - >-
       A point is [periodic](37-dynamical-systems/30-periodic-points) under a map when some
       iterate of the map returns it to itself, and fixed when the map itself does; it is

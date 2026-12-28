@@ -91,12 +91,28 @@
    "start": 376,
    "kind": "theorem"
   },
+  "AddCircle.continuous_coverMap": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Cover.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Cover",
+   "line": 98,
+   "end": 100,
+   "start": 96,
+   "kind": "theorem"
+  },
   "AddCircle.continuous_of_lift": {
    "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
    "module": "TauCeti.Topology.Instances.AddCircle.Lift",
    "line": 118,
    "end": 121,
    "start": 117,
+   "kind": "theorem"
+  },
+  "AddCircle.coverMap_coe": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Cover.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Cover",
+   "line": 88,
+   "end": 89,
+   "start": 86,
    "kind": "theorem"
   },
   "AddCircle.denseRange_add_nsmul_iff": {
@@ -5358,6 +5374,14 @@
    "start": 432,
    "kind": "theorem"
   },
+  "ContinuousMap.periods_translationFlow_eq_zmultiples": {
+   "file": "TauCeti/Dynamics/Flow/Translation.lean",
+   "module": "TauCeti.Dynamics.Flow.Translation",
+   "line": 341,
+   "end": 350,
+   "start": 338,
+   "kind": "theorem"
+  },
   "ContinuousMap.retractFixedPointIndex_eq_fixedPointIndex": {
    "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean",
    "module": "TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Retract",
@@ -7534,6 +7558,150 @@
    "start": 30,
    "kind": "inductive"
   },
+  "Flow.ClosedOrbit": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 497,
+   "end": 497,
+   "start": 495,
+   "kind": "abbrev"
+  },
+  "Flow.ClosedOrbit.IsPrimitive": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 660,
+   "end": 661,
+   "start": 658,
+   "kind": "def"
+  },
+  "Flow.ClosedOrbit.equivPrimitiveProdPNat": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 772,
+   "end": 779,
+   "start": 770,
+   "kind": "def"
+  },
+  "Flow.ClosedOrbit.equivPrimitiveProdPNat_apply": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 782,
+   "end": 784,
+   "start": 781,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.equivPrimitiveProdPNat_symm_apply": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 787,
+   "end": 789,
+   "start": 786,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.existsUnique_isPrimitive_support_eq": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 749,
+   "end": 752,
+   "start": 747,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.isPrimitive_primitive": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 735,
+   "end": 736,
+   "start": 734,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.iterate": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 627,
+   "end": 631,
+   "start": 626,
+   "kind": "def"
+  },
+  "Flow.ClosedOrbit.iterate_iterate": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 654,
+   "end": 656,
+   "start": 654,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.minimalPeriod_eq_of_mem_support": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 586,
+   "end": 590,
+   "start": 585,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.minimalPeriod_eq_period_div_multiplicity": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 865,
+   "end": 868,
+   "start": 864,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.multiplicity": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 679,
+   "end": 681,
+   "start": 677,
+   "kind": "def"
+  },
+  "Flow.ClosedOrbit.multiplicity_iterate": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 701,
+   "end": 705,
+   "start": 700,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.period": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 522,
+   "end": 525,
+   "start": 521,
+   "kind": "def"
+  },
+  "Flow.ClosedOrbit.primitive_iterate_multiplicity": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 764,
+   "end": 768,
+   "start": 762,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.reparamSubgroup_eq_torsionBy": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 891,
+   "end": 895,
+   "start": 889,
+   "kind": "theorem"
+  },
+  "Flow.ClosedOrbit.support": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 534,
+   "end": 537,
+   "start": 533,
+   "kind": "def"
+  },
+  "Flow.ClosedOrbit.support_primitive": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 731,
+   "end": 732,
+   "start": 730,
+   "kind": "theorem"
+  },
   "Flow.HasStrongSpecification": {
    "file": "TauCeti/Dynamics/Specification/Basic.lean",
    "module": "TauCeti.Dynamics.Specification.Basic",
@@ -7662,6 +7830,110 @@
    "start": 59,
    "kind": "def"
   },
+  "Flow.PeriodicTrajectory": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 318,
+   "end": 325,
+   "start": 314,
+   "kind": "structure"
+  },
+  "Flow.PeriodicTrajectory.circleMap_add_coe": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 408,
+   "end": 411,
+   "start": 408,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.circleMap_coe": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 395,
+   "end": 397,
+   "start": 394,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.circleMap_eq_circleMap_iff": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1086,
+   "end": 1091,
+   "start": 1084,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.circleMap_eq_comp_coverMap": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1063,
+   "end": 1068,
+   "start": 1061,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.circleMap_primitive_injective": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1071,
+   "end": 1082,
+   "start": 1070,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.continuous_circleMap": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 404,
+   "end": 406,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.injective_circleMap_iff": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1095,
+   "end": 1117,
+   "start": 1093,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.mem_reparamSubgroup_iff_forall_circleMap_add": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1120,
+   "end": 1124,
+   "start": 1119,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.ncard_markersOver": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1179,
+   "end": 1183,
+   "start": 1177,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.range_circleMap": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 420,
+   "end": 422,
+   "start": 419,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.reparamSubgroup_eq_ker_coverMap": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1029,
+   "end": 1031,
+   "start": 1027,
+   "kind": "theorem"
+  },
+  "Flow.PeriodicTrajectory.zmodEquivReparamSubgroup": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 1036,
+   "end": 1038,
+   "start": 1033,
+   "kind": "def"
+  },
   "Flow.abs_sub_intervalIntegral_phase_le": {
    "file": "TauCeti/Dynamics/Flow/OrbitIntegral.lean",
    "module": "TauCeti.Dynamics.Flow.OrbitIntegral",
@@ -7678,12 +7950,44 @@
    "start": 74,
    "kind": "theorem"
   },
+  "Flow.apply_eq_self_iff_exists_zsmul": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 249,
+   "end": 251,
+   "start": 249,
+   "kind": "theorem"
+  },
   "Flow.apply_eq_self_of_forall_pos": {
    "file": "TauCeti/Dynamics/Flow/Basic.lean",
    "module": "TauCeti.Dynamics.Flow.Basic",
    "line": 90,
    "end": 96,
    "start": 89,
+   "kind": "theorem"
+  },
+  "Flow.apply_eq_self_of_tendsto": {
+   "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+   "module": "TauCeti.Dynamics.Flow.Periodic.Limit",
+   "line": 81,
+   "end": 85,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "Flow.apply_eq_self_of_tendsto_zero": {
+   "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+   "module": "TauCeti.Dynamics.Flow.Periodic.Limit",
+   "line": 90,
+   "end": 103,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "Flow.apply_minimalPeriod": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 257,
+   "end": 277,
+   "start": 253,
    "kind": "theorem"
   },
   "Flow.contMDiff_generator": {
@@ -7788,6 +8092,62 @@
    "line": 172,
    "end": 181,
    "start": 169,
+   "kind": "theorem"
+  },
+  "Flow.exists_nullhomotopic_of_tendsto": {
+   "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+   "module": "TauCeti.Dynamics.Flow.Periodic.Limit",
+   "line": 133,
+   "end": 179,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "Flow.exists_nullhomotopic_of_tendsto_of_isInvariant": {
+   "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+   "module": "TauCeti.Dynamics.Flow.Periodic.Limit",
+   "line": 189,
+   "end": 208,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "Flow.exists_pos_eq_self_of_isOpenMap_of_surjective": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 183,
+   "end": 196,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "Flow.exists_pos_eventually_period_le_of_isCompact": {
+   "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+   "module": "TauCeti.Dynamics.Flow.PeriodBound",
+   "line": 82,
+   "end": 86,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "Flow.exists_pos_period_le_closedOrbit": {
+   "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+   "module": "TauCeti.Dynamics.Flow.PeriodBound",
+   "line": 105,
+   "end": 111,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "Flow.exists_pos_period_le_closedOrbit_of_isCompact": {
+   "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+   "module": "TauCeti.Dynamics.Flow.PeriodBound",
+   "line": 90,
+   "end": 101,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "Flow.exists_pos_period_le_nhds": {
+   "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+   "module": "TauCeti.Dynamics.Flow.PeriodBound",
+   "line": 70,
+   "end": 78,
+   "start": 69,
    "kind": "theorem"
   },
   "Flow.extremePoints_flowInvariantProbabilities": {
@@ -8054,6 +8414,14 @@
    "start": 52,
    "kind": "theorem"
   },
+  "Flow.isClosed_periods": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 159,
+   "end": 161,
+   "start": 159,
+   "kind": "theorem"
+  },
   "Flow.isClosed_setOf_forall_apply_mem": {
    "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
    "module": "TauCeti.Dynamics.Flow.OmegaLimit",
@@ -8190,12 +8558,52 @@
    "start": 274,
    "kind": "theorem"
   },
+  "Flow.mem_periods": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 151,
+   "end": 152,
+   "start": 150,
+   "kind": "theorem"
+  },
   "Flow.mfderiv_generator_of_semiconj": {
    "file": "TauCeti/Dynamics/Flow/Generator.lean",
    "module": "TauCeti.Dynamics.Flow.Generator",
    "line": 164,
    "end": 174,
    "start": 163,
+   "kind": "theorem"
+  },
+  "Flow.minimalPeriod": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 204,
+   "end": 205,
+   "start": 202,
+   "kind": "def"
+  },
+  "Flow.minimalPeriod_apply": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 208,
+   "end": 209,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "Flow.minimalPeriod_eq_zero_of_forall_apply_eq": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 221,
+   "end": 223,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "Flow.minimalPeriod_pos_iff": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 290,
+   "end": 298,
+   "start": 289,
    "kind": "theorem"
   },
   "Flow.norm_lpKoopman_apply": {
@@ -8252,6 +8660,30 @@
    "line": 126,
    "end": 130,
    "start": 124,
+   "kind": "theorem"
+  },
+  "Flow.periods": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 148,
+   "end": 148,
+   "start": 146,
+   "kind": "def"
+  },
+  "Flow.periods_apply": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 171,
+   "end": 174,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "Flow.periods_eq_zmultiples_minimalPeriod": {
+   "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+   "module": "TauCeti.Dynamics.Flow.ClosedOrbit",
+   "line": 227,
+   "end": 247,
+   "start": 225,
    "kind": "theorem"
   },
   "Flow.prod": {
@@ -8396,6 +8828,38 @@
    "line": 145,
    "end": 151,
    "start": 144,
+   "kind": "theorem"
+  },
+  "Function.Periodic.eq_const_of_hasDerivAt_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/ODE/Yorke.lean",
+   "module": "TauCeti.Analysis.ODE.Yorke",
+   "line": 219,
+   "end": 228,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "Function.Periodic.eq_of_tendsto_atBot": {
+   "file": "TauCeti/Dynamics/Flow/Translation.lean",
+   "module": "TauCeti.Dynamics.Flow.Translation",
+   "line": 144,
+   "end": 154,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "Function.Periodic.exists_periodic_iff_of_tendsto_atBot": {
+   "file": "TauCeti/Dynamics/Flow/Translation.lean",
+   "module": "TauCeti.Dynamics.Flow.Translation",
+   "line": 242,
+   "end": 254,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "Function.Periodic.exists_periods_translationFlow_eq_zmultiples_inv": {
+   "file": "TauCeti/Dynamics/Flow/Translation.lean",
+   "module": "TauCeti.Dynamics.Flow.Translation",
+   "line": 225,
+   "end": 235,
+   "start": 221,
    "kind": "theorem"
   },
   "Function.Semiconj.birkhoffSum_comp": {
@@ -17164,6 +17628,30 @@
    "start": 160,
    "kind": "theorem"
   },
+  "Path.IsInTube.trans_homotopic_trans": {
+   "file": "TauCeti/Topology/Homotopy/TubeNeighborhood.lean",
+   "module": "TauCeti.Topology.Homotopy.TubeNeighborhood",
+   "line": 192,
+   "end": 209,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "Path.Tube.isOpen_setOf_isInTube": {
+   "file": "TauCeti/Topology/Homotopy/TubeNeighborhood.lean",
+   "module": "TauCeti.Topology.Homotopy.TubeNeighborhood",
+   "line": 118,
+   "end": 121,
+   "start": 117,
+   "kind": "theorem"
+  },
+  "Path.exists_isInTube_of_semilocallySimplyConnectedOn": {
+   "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean",
+   "module": "TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On",
+   "line": 215,
+   "end": 221,
+   "start": 213,
+   "kind": "theorem"
+  },
   "Path.index_eq": {
    "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
    "module": "TauCeti.Analysis.Fredholm.ContinuousFamily",
@@ -19091,6 +19579,14 @@
    "end": 373,
    "start": 369,
    "kind": "instance"
+  },
+  "SemilocallySimplyConnectedAt": {
+   "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean",
+   "module": "TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic",
+   "line": 76,
+   "end": 77,
+   "start": 72,
+   "kind": "def"
   },
   "SeminormFamily.frechetSeminorm": {
    "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
@@ -37772,6 +38268,14 @@
    "start": 163,
    "kind": "theorem"
   },
+  "TauCeti.SemilocallySimplyConnectedSpace": {
+   "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean",
+   "module": "TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic",
+   "line": 88,
+   "end": 90,
+   "start": 85,
+   "kind": "class"
+  },
   "TauCeti.SeqLowerSemicontinuousOn": {
    "file": "TauCeti/Topology/Semicontinuity/Sequences.lean",
    "module": "TauCeti.Topology.Semicontinuity.Sequences",
@@ -45444,6 +45948,14 @@
    "start": 202,
    "kind": "theorem"
   },
+  "TauCeti.eventually_homotopic_refl_iff_of_semilocallySimplyConnectedOn": {
+   "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean",
+   "module": "TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On",
+   "line": 271,
+   "end": 306,
+   "start": 268,
+   "kind": "theorem"
+  },
   "TauCeti.eventually_lt_of_deriv_deriv_pos": {
    "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
    "module": "TauCeti.Analysis.Calculus.DerivativeTest",
@@ -46178,6 +46690,30 @@
    "line": 204,
    "end": 232,
    "start": 201,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_pos_eventually_period_le_of_isCompact_of_locally": {
+   "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+   "module": "TauCeti.Dynamics.Flow.PeriodBound",
+   "line": 51,
+   "end": 61,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_pos_forall_isMIntegralCurve_eq_const_of_periodic_of_isCompact": {
+   "file": "TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean",
+   "module": "TauCeti.Geometry.Manifold.Flow.ShortPeriod",
+   "line": 142,
+   "end": 154,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_pos_forall_periodic_eq_const_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/ODE/Yorke.lean",
+   "module": "TauCeti.Analysis.ODE.Yorke",
+   "line": 243,
+   "end": 274,
+   "start": 238,
    "kind": "theorem"
   },
   "TauCeti.exists_pos_forall_periodic_eq_of_eventually_not_isFixedPt": {
@@ -51167,6 +51703,14 @@
    "start": 125,
    "kind": "theorem"
   },
+  "TauCeti.mem_periods_translationFlow": {
+   "file": "TauCeti/Dynamics/Flow/Translation.lean",
+   "module": "TauCeti.Dynamics.Flow.Translation",
+   "line": 205,
+   "end": 207,
+   "start": 203,
+   "kind": "theorem"
+  },
   "TauCeti.mem_range_powerSeries_of_dvd_sub": {
    "file": "TauCeti/RingTheory/PowerSeries/Adic/Surjective.lean",
    "module": "TauCeti.RingTheory.PowerSeries.Adic.Surjective",
@@ -54855,6 +55399,22 @@
    "start": 104,
    "kind": "theorem"
   },
+  "TauCeti.translationFlow": {
+   "file": "TauCeti/Dynamics/Flow/Translation.lean",
+   "module": "TauCeti.Dynamics.Flow.Translation",
+   "line": 178,
+   "end": 190,
+   "start": 176,
+   "kind": "def"
+  },
+  "TauCeti.translationFlow_comm": {
+   "file": "TauCeti/Dynamics/Flow/Translation.lean",
+   "module": "TauCeti.Dynamics.Flow.Translation",
+   "line": 198,
+   "end": 201,
+   "start": 197,
+   "kind": "theorem"
+  },
   "TauCeti.twoSidedLaw": {
    "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
    "module": "TauCeti.Dynamics.Ergodic.NaturalExtension.TwoSidedShift",
@@ -54862,6 +55422,14 @@
    "end": 186,
    "start": 181,
    "kind": "def"
+  },
+  "TauCeti.two_pi_le_mul_of_hasDerivAt_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/ODE/Yorke.lean",
+   "module": "TauCeti.Analysis.ODE.Yorke",
+   "line": 203,
+   "end": 208,
+   "start": 200,
+   "kind": "theorem"
   },
   "TauCeti.uniformContinuous_restrictNat": {
    "file": "TauCeti/Dynamics/SymbolicDynamics/Basic.lean",

@@ -43765,6 +43765,17 @@
    "start": 545,
    "kind": "theorem"
   },
+  "Function.Periodic": {
+   "file": "Mathlib/Algebra/Ring/Periodic.lean",
+   "module": "Mathlib.Algebra.Ring.Periodic",
+   "line": 43,
+   "end": 44,
+   "start": 41,
+   "kind": "def",
+   "wikidata": [
+    "Q184743"
+   ]
+  },
   "Function.Periodic.compact_of_continuous": {
    "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
    "module": "Mathlib.Topology.Instances.Real.Lemmas",
@@ -149627,6 +149638,14 @@
    "line": 502,
    "end": 503,
    "start": 502,
+   "kind": "theorem"
+  },
+  "isOpenMap_smul_of_sigmaCompact": {
+   "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
+   "module": "Mathlib.Topology.Algebra.Group.OpenMapping",
+   "line": 96,
+   "end": 107,
+   "start": 90,
    "kind": "theorem"
   },
   "isOpenMap_snd": {

@@ -33,8 +33,9 @@ keep it.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   flows and semiflows on topological spaces, flows of vector fields, time-dependent
   fields and return maps, the variational equation, Liouville's formula and volume,
-  commuting flows, log-Lipschitz fields, fixed, periodic, and preperiodic points of
-  maps, Newton's map of a polynomial, the persistence of nondegenerate fixed points and
+  commuting flows, log-Lipschitz fields, periodic orbits of flows, their limits, and
+  lower bounds for their periods, fixed, periodic, and preperiodic points of maps,
+  Newton's map of a polynomial, the persistence of nondegenerate fixed points and
   periodic points, and the periodic points of toral automorphisms.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets of diffeomorphisms, hyperbolic periodic orbits, Anosov diffeomorphisms

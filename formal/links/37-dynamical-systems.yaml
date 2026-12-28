@@ -10261,3 +10261,355 @@ thm:signs-at-a-period-doubling:
       The first three are (1), where φ₁(q) ≠ q is a part of the definition; they hold in every topological space. The fourth is (2), and the last
       three are the three formulas in (3), for a space E in the lowest universe.
     checked: 2026-12-28
+
+# Periodic orbits of flows, and their limits and periods (pages 104 and 105, 28 December 2026).
+
+# Periodic orbits of flows, and limits of periodic orbits and lower bounds for periods (pages 104 and 105, 28 December 2026).
+
+# 104-periodic-orbits-of-flows
+
+def:periods-of-a-flow:
+  - decl: [Flow.periods, Flow.minimalPeriod]
+    source: tauceti
+    match: definition
+    note: >-
+      Flow.periods ϕ x is the stabiliser of x under the action of the group of times, as an additive subgroup
+      (AddAction.stabilizer in Mathlib). Flow.minimalPeriod ϕ x is the infimum in ℝ of the positive periods, for a
+      flow of ℝ. It is 0 if there are none, because sInf ∅ = 0 in ℝ. Periodic points and periodic orbits have no names
+      there. That x is periodic is written as the existence of a nonzero or positive period.
+    checked: 2026-12-28
+
+prop:group-of-periods:
+  - decl: [Flow.periods, Flow.mem_periods, Flow.isClosed_periods, Flow.periods_apply, Flow.minimalPeriod_apply]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are item (1): Flow.periods ϕ x is defined as an AddSubgroup, and its elements are the times t with
+      ϕ t x = x. Item (2) is isClosed_periods. Item (3) is periods_apply, for a commutative group of times, and
+      minimalPeriod_apply, for ℝ. The group of times carries a topology, but the declarations do not assume that its
+      operations are continuous.
+    checked: 2026-12-28
+
+prop:minimal-period-is-a-period:
+  - decl: Flow.apply_minimalPeriod
+    source: tauceti
+    match: same
+    note: >-
+      The same statement, ϕ (ϕ.minimalPeriod x) x = x, for every topological space.
+    checked: 2026-12-28
+
+cor:positive-minimal-periods:
+  - decl: [Flow.periods_eq_zmultiples_minimalPeriod, Flow.apply_eq_self_iff_exists_zsmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a T₁ space, for a point that is not a rest point. A point with a positive minimal period is not a
+      rest point, by Flow.minimalPeriod_eq_zero_of_forall_apply_eq. The second declaration is the last claim for s =
+      0. The corollary for spaces that are not T₁ spaces, and the claim for two times s and t, are not stated.
+    checked: 2026-12-28
+
+thm:minimal-period-of-a-flow:
+  - decl: [Flow.periods_eq_zmultiples_minimalPeriod, Flow.minimalPeriod_pos_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2). In the second declaration x is periodic if ϕ t x = x for some t ≠ 0. Since −t is then a
+      period as well, this means that there is a positive period.
+    checked: 2026-12-28
+
+cor:three-kinds-of-orbits:
+  - decl: [Flow.minimalPeriod_eq_zero_of_forall_apply_eq, Flow.apply_eq_self_iff_exists_zsmul,
+      Flow.minimalPeriod_pos_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the minimal period in (a). The second says for a point that is not a rest point that ϕ t x = x if
+      and only if t is an integral multiple of the minimal period, which is (b) for s = 0. The third gives the sign of
+      the minimal period in the three cases. The equality ϕ s x = ϕ t x for two times, the injective trajectories in
+      (c), and the division into three cases are not stated.
+    checked: 2026-12-28
+
+prop:circle-map-of-a-periodic-point:
+  - decl: [Flow.PeriodicTrajectory.circleMap_coe, Flow.PeriodicTrajectory.continuous_circleMap,
+      Flow.PeriodicTrajectory.range_circleMap, Flow.PeriodicTrajectory.circleMap_add_coe, Flow.apply_minimalPeriod]
+    source: tauceti
+    match: general
+    note: >-
+      The first four are the equation c₀(π_p(t)) = φ_t(x), the continuity, the image, and the last equation, for the
+      map circleMap of a periodic trajectory, that is, of a point that is not a rest point together with a positive
+      period. The point x and its minimal period p > 0 are such a pair: p is a period by the last declaration, and x
+      is not a rest point, since the minimal period of a rest point is 0
+      (Flow.minimalPeriod_eq_zero_of_forall_apply_eq). No separation axiom is assumed. The map is defined by its
+      values, so that it exists; it is unique because every element of ℝ/pℤ is the class of a real number.
+    checked: 2026-12-28
+
+thm:periodic-orbits-are-circles:
+  - decl: [Flow.PeriodicTrajectory.circleMap_primitive_injective, Flow.PeriodicTrajectory.range_circleMap]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for T₁ spaces: for the periodic trajectory γ.primitive, which consists of x and its minimal period,
+      circleMap is the map c₀, and it is injective with the image O_φ(x). For spaces that are not T₁ spaces the
+      injectivity is not stated.
+    checked: 2026-12-28
+  - decl: Continuous.isClosedEmbedding
+    match: partial
+    note: >-
+      Item (2) for a Hausdorff space X: a continuous and injective map of a compact space to a Hausdorff space is a
+      homeomorphism onto a closed subset. For T₁ spaces this is not stated.
+    checked: 2026-12-28
+
+thm:compact-orbits-are-periodic:
+  - decl: [Function.Periodic.compact_of_continuous, isOpenMap_smul_of_sigmaCompact]
+    match: partial
+    note: >-
+      The first is one implication, for every topological space: the trajectory of a point with a period T ≠ 0 is a
+      continuous function on ℝ with the period T, and so its range, the orbit, is compact. The second is the step of
+      the other implication that uses Baire's theorem: if a σ-compact topological group acts continuously and
+      transitively on a Hausdorff Baire space, then g ↦ g • x is an open map. It is stated for groups written
+      multiplicatively, and the attribute to_additive derives isOpenMap_vadd_of_sigmaCompact from it, which applies to
+      the action of ℝ on a compact orbit.
+    checked: 2026-12-28
+  - decl: Flow.exists_pos_eq_self_of_isOpenMap_of_surjective
+    source: tauceti
+    match: partial
+    note: >-
+      The other implication for a compact space that is the orbit of x, if the trajectory of x is an open map. The
+      space need not be a Hausdorff space. A compact orbit in a Hausdorff space, as a space of its own, has these
+      properties by Mathlib's theorem on open orbit maps. The equivalence itself is not stated.
+    checked: 2026-12-28
+
+def:closed-orbit-of-a-flow:
+  - decl: [Flow.PeriodicTrajectory, Flow.ClosedOrbit, Flow.ClosedOrbit.period, Flow.ClosedOrbit.support,
+      Flow.ClosedOrbit.multiplicity, Flow.ClosedOrbit.IsPrimitive, Flow.ClosedOrbit.iterate]
+    source: tauceti
+    match: definition
+    note: >-
+      A PeriodicTrajectory is a point that is not a rest point together with a positive period, and a ClosedOrbit is a
+      class of these under the action of ℝ on the point. By Flow.ClosedOrbit.ext a closed orbit is determined by its
+      support and its period, so it is the pair of the definition. The T₁ axiom is assumed only for the multiplicity.
+      The multiplicity is defined as the integral part of the quotient of the period and the minimal period; by
+      Flow.ClosedOrbit.multiplicity_mul_minimalPeriod it is equal to the quotient. IsPrimitive says that the period is
+      the minimal period, which means that the multiplicity is 1. The number k of an iterate is a positive natural
+      number (ℕ+).
+    checked: 2026-12-28
+
+prop:multiplicities-of-iterates:
+  - decl: [Flow.ClosedOrbit.minimalPeriod_eq_period_div_multiplicity,
+      Flow.ClosedOrbit.minimalPeriod_eq_of_mem_support, Flow.periods_eq_zmultiples_minimalPeriod,
+      Flow.ClosedOrbit.multiplicity_iterate, Flow.ClosedOrbit.iterate_iterate]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equality of the minimal period with T/m. The second says that the minimal period of a closed
+      orbit is that of every point of its support, and with the third, for such a point, it gives the periods in (1).
+      The last two are (2), where the numbers k and l are positive natural numbers (ℕ+).
+    checked: 2026-12-28
+
+thm:primitive-closed-orbits:
+  - decl: [Flow.ClosedOrbit.existsUnique_isPrimitive_support_eq, Flow.ClosedOrbit.isPrimitive_primitive,
+      Flow.ClosedOrbit.support_primitive, Flow.ClosedOrbit.primitive_iterate_multiplicity,
+      Flow.ClosedOrbit.equivPrimitiveProdPNat, Flow.ClosedOrbit.equivPrimitiveProdPNat_apply,
+      Flow.ClosedOrbit.equivPrimitiveProdPNat_symm_apply]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the existence and uniqueness in (1). The next two say that Flow.ClosedOrbit.primitive γ is this
+      closed orbit γ₀, and the fourth is the equation in (1). The others are the bijection of (2), in the direction
+      from the closed orbits to the pairs. The integers k ≥ 1 are the elements of ℕ+.
+    checked: 2026-12-28
+
+thm:circle-parametrisation-of-closed-orbits:
+  - decl: [Flow.PeriodicTrajectory.continuous_circleMap, Flow.PeriodicTrajectory.range_circleMap,
+      Flow.PeriodicTrajectory.circleMap_eq_comp_coverMap, AddCircle.coverMap_coe, AddCircle.continuous_coverMap,
+      Flow.PeriodicTrajectory.reparamSubgroup_eq_ker_coverMap, Flow.PeriodicTrajectory.zmodEquivReparamSubgroup,
+      Flow.ClosedOrbit.reparamSubgroup_eq_torsionBy, Flow.PeriodicTrajectory.circleMap_eq_circleMap_iff,
+      Flow.PeriodicTrajectory.mem_reparamSubgroup_iff_forall_circleMap_add, Flow.PeriodicTrajectory.ncard_markersOver,
+      Flow.PeriodicTrajectory.injective_circleMap_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The closed orbit γ with the point x is given as a periodic trajectory. Then circleMap is c, the circleMap of its
+      primitive trajectory is c₀, and the homomorphism AddCircle.coverMap is r. The first five are (1). The next three
+      are (2): G is the kernel of r, it is isomorphic to ℤ/mℤ, and it is the group of the elements η with mη = 0. Then
+      come two for (3) and two for (4), where ncard is the number of elements of the inverse image of a point. The
+      group G is called the reparametrization subgroup, and it is defined as the group generated by the class of the
+      minimal period. This is done once for a periodic trajectory and once for a closed orbit, and the statement on mη
+      = 0 is the only one here for the group of a closed orbit.
+    checked: 2026-12-28
+
+def:period-of-a-map:
+  - decl: Function.Periodic
+    match: definition
+    note: >-
+      Function.Periodic u w says that u (z + w) = u z for all z. It is defined for maps on any type with an addition,
+      and for the vector spaces of this definition it is the same notion.
+    checked: 2026-12-28
+
+prop:translation-flows:
+  - decl: [TauCeti.translationFlow, TauCeti.mem_periods_translationFlow, TauCeti.translationFlow_comm]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1), (2), and (3), under the additional assumption that the space E is locally compact. For a normed space
+      E this means that E has finite dimension.
+    checked: 2026-12-28
+
+cor:periods-of-continuous-maps:
+  - decl: [TauCeti.mem_periods_translationFlow, Flow.periods_eq_zmultiples_minimalPeriod,
+      ContinuousMap.periods_translationFlow_eq_zmultiples,
+      Function.Periodic.exists_periods_translationFlow_eq_zmultiples_inv]
+    source: tauceti
+    match: partial
+    note: >-
+      For a locally compact space E. The first two, for the translation flow along v and the point u of C(E, X), give
+      P = pℤ if P ≠ ℝ, where p is the minimal period of u under this flow. The other two are cases for maps on ℝ × ℝ.
+      In the first of them v = (1, 0) and u has a period T > 0 in this direction, and p = T/m, where m is the
+      multiplicity of a closed orbit of the translation flow. In the second one v = (0, 1) and 1 ∈ P, and p = 1/n for
+      a natural number n ≥ 1.
+    checked: 2026-12-28
+
+cor:least-period-of-a-continuous-function:
+  - decl: [TauCeti.mem_periods_translationFlow, Flow.periods_eq_zmultiples_minimalPeriod, Flow.minimalPeriod_pos_iff]
+    source: tauceti
+    match: general
+    note: >-
+      Statements on all translation flows and on all flows of ℝ on T₁ spaces. They give this one for the translation
+      flow of ℝ along v = 1 on the space C(ℝ, X), which is a T₁ space (an instance in
+      Mathlib/Topology/CompactOpen.lean). By the first, the periods of the point u under this flow are the periods of
+      the function u. Since u is not constant, it is not a rest point. So by the second its periods are the integral
+      multiples of the minimal period p of the flow at u, and by the third p > 0. The case of functions on ℝ has no
+      declaration of its own.
+    checked: 2026-12-28
+
+thm:periods-of-maps-with-a-constant-end:
+  - decl: [Function.Periodic.eq_of_tendsto_atBot, Function.Periodic.exists_periodic_iff_of_tendsto_atBot]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2). The convergence at the end is written as convergence along the filter atBot ×ˢ ⊤ on ℝ × ℝ. In
+      the first declaration the second variable may range over any additive group.
+    checked: 2026-12-28
+
+# 105-limits-of-periodic-orbits
+
+thm:limits-of-periodic-points:
+  - decl: Flow.apply_eq_self_of_tendsto
+    source: tauceti
+    match: same
+    note: >-
+      The same statement, with a nontrivial filter on a type in place of a set of indices.
+    checked: 2026-12-28
+
+thm:periods-near-a-moving-point:
+  - decl: Flow.exists_pos_period_le_nhds
+    source: tauceti
+    match: same
+    note: >-
+      The same statement. That x is not a rest point is written as ϕ s x ≠ x for some s.
+    checked: 2026-12-28
+
+lem:lower-bounds-on-compact-sets:
+  - decl: TauCeti.exists_pos_eventually_period_le_of_isCompact_of_locally
+    source: tauceti
+    match: same
+    note: >-
+      The sets P(y) are written as a predicate on pairs of a point and a real number, which is used only for positive
+      numbers. The open set V is expressed by the filter of the neighbourhoods of K.
+    checked: 2026-12-28
+
+thm:periods-near-compact-sets:
+  - decl: [Flow.exists_pos_eventually_period_le_of_isCompact, Flow.exists_pos_period_le_closedOrbit_of_isCompact,
+      Flow.exists_pos_period_le_closedOrbit]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is item (1), where the open set V is expressed by the filter of the neighbourhoods of K.
+      The other two are the two claims of item (2).
+    checked: 2026-12-28
+
+thm:limits-of-points-with-short-periods:
+  - decl: Flow.apply_eq_self_of_tendsto_zero
+    source: tauceti
+    match: same
+    note: >-
+      The same statement. The conclusion is ϕ t x₀ = x₀ for every real number t.
+    checked: 2026-12-28
+
+def:semilocally-simply-connected-space:
+  - decl: [TauCeti.SemilocallySimplyConnectedSpace, SemilocallySimplyConnectedAt]
+    source: tauceti
+    match: definition
+    note: >-
+      The same definition, as a type class. The second is the condition at one point x. Path.Homotopic is homotopy
+      with fixed end points.
+    checked: 2026-12-28
+
+prop:nearby-loops-are-freely-homotopic:
+  - decl: [Path.exists_isInTube_of_semilocallySimplyConnectedOn, Path.Tube.isOpen_setOf_isInTube,
+      Path.IsInTube.trans_homotopic_trans, TauCeti.eventually_homotopic_refl_iff_of_semilocallySimplyConnectedOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are the main steps of (1). A tube is a chain of open sets as in the proof, the sets W_k and V_k
+      along a partition of [0, 1]. The first says that every path lies in a tube, and the second that the maps in a
+      tube form an open set for the compact-open topology. By the third, two loops c and d in one tube satisfy c · α ≃
+      α · d for every path α from c(0) to d(0) that lies in both the first and the last of the sets V_k. The fourth is
+      the case of (1) in which one of the two loops is null-homotopic: if a loop depends continuously on a parameter y,
+      then for y near y₀ the loop for y is null-homotopic if and only if the loop for y₀ is. The free homotopy of
+      nearby loops in general, and (2), are not stated.
+    checked: 2026-12-28
+
+thm:limits-of-contractible-periodic-orbits:
+  - decl: [Flow.exists_nullhomotopic_of_tendsto, Flow.exists_nullhomotopic_of_tendsto_of_isInvariant]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2). The maps on the circles ℝ/Tᵢℤ are given there as continuous maps on AddCircle (T i) with the
+      values j (ϕ t (x i)). A map with these values exists by assumption for the indices i, and it is part of the
+      conclusion for the limit. That Tᵢ > 0 is not assumed there, since it follows from Tᵢ → T > 0 for the indices i
+      in a set of the filter.
+    checked: 2026-12-28
+
+thm:yorke:
+  - decl: [TauCeti.two_pi_le_mul_of_hasDerivAt_of_lipschitzOnWith,
+      Function.Periodic.eq_const_of_hasDerivAt_of_lipschitzOnWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the theorem for inner product spaces of finite dimension. The curve is defined there on ℝ and has a
+      two-sided derivative at a and b, which is no restriction, since a curve on [a, b] can be continued by straight
+      lines. The second is the case of a periodic curve on the whole line, in the form that the curve is constant if K
+      T < 2π. Inner product spaces of infinite dimension are not covered.
+    checked: 2026-12-28
+
+thm:periods-in-normed-spaces:
+  - decl: TauCeti.exists_pos_forall_periodic_eq_const_of_lipschitzOnWith
+    source: tauceti
+    match: related
+    note: >-
+      Only that there is some positive lower bound, for a normed space of finite dimension and periodic curves on the
+      whole line: a number c > 0 that depends on the space takes the place of 6. Nothing is said about its size, so
+      that no case of the theorem follows from it.
+    checked: 2026-12-28
+
+cor:periods-of-lipschitz-flows:
+  - decl: Function.Periodic.eq_const_of_hasDerivAt_of_lipschitzOnWith
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim for a Hilbert space of finite dimension, in terms of integral curves instead of the flow: an
+      integral curve of v with a period T > 0 is constant if K T < 2π. The first claim, for Banach spaces and with the
+      constant 6, is not there.
+    checked: 2026-12-28
+
+thm:short-periods-on-manifolds:
+  - decl: TauCeti.exists_pos_forall_isMIntegralCurve_eq_const_of_periodic_of_isCompact
+    source: tauceti
+    match: general
+    note: >-
+      The declaration is for vector fields of class C¹ on Hausdorff manifolds of class C¹ without boundary that are
+      modelled on a normed space of finite dimension. Smooth manifolds and smooth fields are a special case. A
+      countable base of the topology is not assumed, and an integral curve is there a map with the velocity v(c(t)) at
+      every t.
+    checked: 2026-12-28

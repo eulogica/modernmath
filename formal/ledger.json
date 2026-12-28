@@ -42044,7 +42044,8 @@
   "line": 684,
   "labels": [
    "prop:compact-injective-immersion",
-   "thm:compact-to-hausdorff"
+   "thm:compact-to-hausdorff",
+   "thm:periodic-orbits-are-circles"
   ],
   "sha256": null,
   "group": 2,
@@ -71726,13 +71727,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Periodic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Periodic.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:period-of-a-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Periodic.compact_of_continuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
   "kind": "theorem",
   "line": 135,
   "labels": [
-   "prop:periodic-maps"
+   "prop:periodic-maps",
+   "thm:compact-orbits-are-periodic"
   ],
   "sha256": null,
   "group": 2,
@@ -242389,6 +242404,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isOpenMap_smul_of_sigmaCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:compact-orbits-are-periodic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpenMap_snd",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions/SumProd.lean",
@@ -256682,6 +256710,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.continuous_coverMap",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Cover.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.continuous_of_lift",
   "source": "tauceti",
   "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
@@ -256689,6 +256730,19 @@
   "line": 118,
   "labels": [
    "prop:maps-induced-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.coverMap_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Cover.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
   ],
   "sha256": null,
   "group": 2,
@@ -265278,6 +265332,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousMap.periods_translationFlow_eq_zmultiples",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Translation.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "cor:periods-of-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousMap.retractFixedPointIndex_eq_fixedPointIndex",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Retract.lean",
@@ -268833,6 +268900,240 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.ClosedOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "abbrev",
+  "line": 497,
+  "labels": [
+   "def:closed-orbit-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.IsPrimitive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 660,
+  "labels": [
+   "def:closed-orbit-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.equivPrimitiveProdPNat",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 772,
+  "labels": [
+   "thm:primitive-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.equivPrimitiveProdPNat_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 782,
+  "labels": [
+   "thm:primitive-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.equivPrimitiveProdPNat_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 787,
+  "labels": [
+   "thm:primitive-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.existsUnique_isPrimitive_support_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 749,
+  "labels": [
+   "thm:primitive-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.isPrimitive_primitive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 735,
+  "labels": [
+   "thm:primitive-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 627,
+  "labels": [
+   "def:closed-orbit-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.iterate_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 654,
+  "labels": [
+   "prop:multiplicities-of-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.minimalPeriod_eq_of_mem_support",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 586,
+  "labels": [
+   "prop:multiplicities-of-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.minimalPeriod_eq_period_div_multiplicity",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 865,
+  "labels": [
+   "prop:multiplicities-of-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.multiplicity",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 679,
+  "labels": [
+   "def:closed-orbit-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.multiplicity_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 701,
+  "labels": [
+   "prop:multiplicities-of-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.period",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 522,
+  "labels": [
+   "def:closed-orbit-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.primitive_iterate_multiplicity",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 764,
+  "labels": [
+   "thm:primitive-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.reparamSubgroup_eq_torsionBy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 891,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.support",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 534,
+  "labels": [
+   "def:closed-orbit-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.ClosedOrbit.support_primitive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 731,
+  "labels": [
+   "thm:primitive-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.HasStrongSpecification",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Specification/Basic.lean",
@@ -269041,6 +269342,178 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.PeriodicTrajectory",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "structure",
+  "line": 318,
+  "labels": [
+   "def:closed-orbit-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.circleMap_add_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:circle-map-of-a-periodic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.circleMap_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "prop:circle-map-of-a-periodic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.circleMap_eq_circleMap_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 1086,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.circleMap_eq_comp_coverMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 1063,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.circleMap_primitive_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 1071,
+  "labels": [
+   "thm:periodic-orbits-are-circles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.continuous_circleMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "prop:circle-map-of-a-periodic-point",
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.injective_circleMap_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 1095,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.mem_reparamSubgroup_iff_forall_circleMap_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 1120,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.ncard_markersOver",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 1179,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.range_circleMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "prop:circle-map-of-a-periodic-point",
+   "thm:circle-parametrisation-of-closed-orbits",
+   "thm:periodic-orbits-are-circles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.reparamSubgroup_eq_ker_coverMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 1029,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.PeriodicTrajectory.zmodEquivReparamSubgroup",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 1036,
+  "labels": [
+   "thm:circle-parametrisation-of-closed-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.abs_sub_intervalIntegral_phase_le",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/OrbitIntegral.lean",
@@ -269067,6 +269540,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.apply_eq_self_iff_exists_zsmul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "cor:positive-minimal-periods",
+   "cor:three-kinds-of-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.apply_eq_self_of_forall_pos",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Basic.lean",
@@ -269074,6 +269561,46 @@
   "line": 90,
   "labels": [
    "prop:flow-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.apply_eq_self_of_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:limits-of-periodic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.apply_eq_self_of_tendsto_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:limits-of-points-with-short-periods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.apply_minimalPeriod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:circle-map-of-a-periodic-point",
+   "prop:minimal-period-is-a-period"
   ],
   "sha256": null,
   "group": 2,
@@ -269245,6 +269772,97 @@
   "line": 172,
   "labels": [
    "thm:mixing-flows-and-time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_nullhomotopic_of_tendsto",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:limits-of-contractible-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_nullhomotopic_of_tendsto_of_isInvariant",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Periodic/Limit.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:limits-of-contractible-periodic-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_pos_eq_self_of_isOpenMap_of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:compact-orbits-are-periodic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_pos_eventually_period_le_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:periods-near-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_pos_period_le_closedOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:periods-near-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_pos_period_le_closedOrbit_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:periods-near-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.exists_pos_period_le_nhds",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:periods-near-a-moving-point"
   ],
   "sha256": null,
   "group": 2,
@@ -269683,6 +270301,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.isClosed_periods",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:group-of-periods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.isClosed_setOf_forall_apply_mem",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
@@ -269907,6 +270538,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.mem_periods",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:group-of-periods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.mfderiv_generator_of_semiconj",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Generator.lean",
@@ -269914,6 +270558,60 @@
   "line": 164,
   "labels": [
    "prop:semiconjugacy-of-lipschitz-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.minimalPeriod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "def:periods-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.minimalPeriod_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:group-of-periods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.minimalPeriod_eq_zero_of_forall_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "cor:three-kinds-of-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.minimalPeriod_pos_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "cor:least-period-of-a-continuous-function",
+   "cor:three-kinds-of-orbits",
+   "thm:minimal-period-of-a-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -270005,6 +270703,50 @@
   "line": 126,
   "labels": [
    "prop:invariance-and-change-of-time"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.periods",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "def:periods-of-a-flow",
+   "prop:group-of-periods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.periods_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:group-of-periods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.periods_eq_zmultiples_minimalPeriod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/ClosedOrbit.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "cor:least-period-of-a-continuous-function",
+   "cor:periods-of-continuous-maps",
+   "cor:positive-minimal-periods",
+   "prop:multiplicities-of-iterates",
+   "thm:minimal-period-of-a-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -270242,6 +270984,59 @@
   "line": 145,
   "labels": [
    "prop:invariance-of-the-non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Periodic.eq_const_of_hasDerivAt_of_lipschitzOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Yorke.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "cor:periods-of-lipschitz-flows",
+   "thm:yorke"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Periodic.eq_of_tendsto_atBot",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Translation.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:periods-of-maps-with-a-constant-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Periodic.exists_periodic_iff_of_tendsto_atBot",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Translation.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "thm:periods-of-maps-with-a-constant-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.Periodic.exists_periods_translationFlow_eq_zmultiples_inv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Translation.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "cor:periods-of-continuous-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -284586,6 +285381,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Path.IsInTube.trans_homotopic_trans",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Homotopy/TubeNeighborhood.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:nearby-loops-are-freely-homotopic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Path.Tube.isOpen_setOf_isInTube",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Homotopy/TubeNeighborhood.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:nearby-loops-are-freely-homotopic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Path.exists_isInTube_of_semilocallySimplyConnectedOn",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:nearby-loops-are-freely-homotopic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Path.index_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
@@ -287727,6 +288561,19 @@
   "line": 371,
   "labels": [
    "ex:solvable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SemilocallySimplyConnectedAt",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean",
+  "kind": "def",
+  "line": 76,
+  "labels": [
+   "def:semilocally-simply-connected-space"
   ],
   "sha256": null,
   "group": 2,
@@ -318253,6 +319100,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SemilocallySimplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/Basic.lean",
+  "kind": "class",
+  "line": 88,
+  "labels": [
+   "def:semilocally-simply-connected-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SeqLowerSemicontinuousOn",
   "source": "tauceti",
   "file": "TauCeti/Topology/Semicontinuity/Sequences.lean",
@@ -330789,6 +331649,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eventually_homotopic_refl_iff_of_semilocallySimplyConnectedOn",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SemilocallySimplyConnected/On.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:nearby-loops-are-freely-homotopic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_lt_of_deriv_deriv_pos",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
@@ -331986,6 +332859,45 @@
   "line": 204,
   "labels": [
    "lem:perturbation-near-one-point-of-an-orbit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_pos_eventually_period_le_of_isCompact_of_locally",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/PeriodBound.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "lem:lower-bounds-on-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_pos_forall_isMIntegralCurve_eq_const_of_periodic_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:short-periods-on-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_pos_forall_periodic_eq_const_of_lipschitzOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Yorke.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:periods-in-normed-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -340140,6 +341052,21 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_periods_translationFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Translation.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "cor:least-period-of-a-continuous-function",
+   "cor:periods-of-continuous-maps",
+   "prop:translation-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_range_powerSeries_of_dvd_sub",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/PowerSeries/Adic/Surjective.lean",
@@ -346171,6 +347098,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.translationFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Translation.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "prop:translation-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.translationFlow_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Translation.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:translation-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.twoSidedLaw",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
@@ -346178,6 +347131,19 @@
   "line": 184,
   "labels": [
    "prop:two-sided-extension-of-an-invariant-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.two_pi_le_mul_of_hasDerivAt_of_lipschitzOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Yorke.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:yorke"
   ],
   "sha256": null,
   "group": 2,
