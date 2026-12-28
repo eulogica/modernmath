@@ -224,8 +224,8 @@ $\int f\,d\mu$, and $\mu$ is ergodic for the flow.
 :::
 
 :::{prf:proof}
-All Borel probability measures on $X$ are regular, and so $\mathcal{P}_\varphi(X)=\mathcal{P}^{\mathrm{r}}_\varphi(X)$ is not empty
-({prf:ref}`thm-invariant-measures-of-commuting-maps`).
+All Borel probability measures on $X$ are regular ({prf:ref}`thm-set-of-regular-invariant-measures`, for the identity map), and so
+$\mathcal{P}_\varphi(X)=\mathcal{P}^{\mathrm{r}}_\varphi(X)$ is not empty ({prf:ref}`thm-invariant-measures-of-commuting-maps`).
 
 Let the flow be uniquely ergodic with the invariant probability measure $\mu$, let $f\colon X\to\mathbb{R}$ be continuous, and let
 $\overline f(x)=\int_0^1f(\varphi_s(x))\,ds$, which is a continuous function ({prf:ref}`thm-unit-time-averages`(3)). If a probability
@@ -466,9 +466,9 @@ time averages of a normalised measure under a flow on a compact metric space is 
 {cite}`KryloffBogoliouboff1937`), and their note of 1936 observes that the invariant measures form a compact convex set (pp. 708–709 of
 {cite}`KryloffBogoliouboff1936`) and calls its extreme points transitive (pp. 709–710 of {cite}`KryloffBogoliouboff1936`). The memoir of
 1937 also introduces the flows with only one normalised invariant measure, and shows that the time averages of every continuous function
-then converge at every point to its integral (§ 2, Theorem XV, pp. 107–108 of {cite}`KryloffBogoliouboff1937`). As an example it gives the
-flows on the torus of dimension two with the equations $d\varphi/dt=f_1(\varphi,\theta)$ and $d\theta/dt=f_2(\varphi,\theta)$, if the
-functions $f_1$ and $f_2$ are positive and periodic and satisfy a Lipschitz condition, and if the rotation number is irrational (p. 109 of
+then converge at every point to its integral (§ 2, Theorem XV, p. 107 of {cite}`KryloffBogoliouboff1937`). As an example it gives the flows
+on the torus of dimension two with the equations $d\varphi/dt=f_1(\varphi,\theta)$ and $d\theta/dt=f_2(\varphi,\theta)$, if the functions
+$f_1$ and $f_2$ are positive and periodic and satisfy a Lipschitz condition, and if the rotation number is irrational (p. 109 of
 {cite}`KryloffBogoliouboff1937`). For constant functions these are the linear flows with two positive velocities and an irrational quotient.
 The uniform convergence, and the fact that it characterises these systems, are in Oxtoby's survey of 1952, for homeomorphisms ((5.1) to
 (5.3), pp. 123–124 of {cite}`Oxtoby1952`). The history for single maps is told on [](#sec-invariant-measures-of-continuous-maps) and

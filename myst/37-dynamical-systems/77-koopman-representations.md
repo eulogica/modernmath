@@ -1,11 +1,11 @@
 (sec-koopman-representations)=
 # Koopman representations
 
-The Koopman representation of a measure-preserving action lets the group act by unitary operators on the square integrable functions: a
-group element moves a function by moving its argument. For example, the real line acts on the circle $\mathbb{R}/\mathbb{Z}$ by the
-rotations $u\mapsto u+t$, and the function $e^{2\pi inu}$ is multiplied by the number $e^{2\pi int}$ when $u$ is replaced by $u+t$. So the
-Fourier series of a function splits the representation into representations of dimension one. Many properties of an action can be read off
-this linear picture. For a finite measure the action is ergodic if and only if the constant functions are the only fixed vectors.
+The Koopman representation of a measure-preserving action of a group lets the group act by unitary operators on the square integrable
+functions: a group element moves a function by moving its argument. For example, the real line acts on the circle $\mathbb{R}/\mathbb{Z}$ by
+the rotations $u\mapsto u+t$, and the function $e^{2\pi inu}$ is multiplied by the number $e^{2\pi int}$ when $u$ is replaced by $u+t$. So
+the Fourier series of a function splits the representation into representations of dimension one. Many properties of an action can be read
+off this linear picture. For a finite measure the action is ergodic if and only if the constant functions are the only fixed vectors.
 
 This page contains, as its main results, the theorem that the Koopman representation of a measurable action is strongly continuous if the
 group is a Baire space, for example a locally compact group or a Polish group, and the invariant measure is s-finite
@@ -436,13 +436,14 @@ $$
 \chi(t)=\frac1c\int f(\varphi_t(x))\,\overline{f(x)}\,d\nu(x)\qquad\text{for every }t\in\mathbb{R}.
 $$
 
-The integrand is a bounded measurable function on $\mathbb{R}\times X$, and so $\chi$ is a Borel function
-({prf:ref}`lem-measures-of-sections`). Since $\chi$ is a homomorphism from $\mathbb{R}$ to the group of the complex numbers of modulus $1$,
-and both are Polish groups, $\chi$ is continuous ({prf:ref}`thm-automatic-continuity`). So the multiplications by the numbers $\chi(t)$ form
-a strongly continuous unitary group on the Hilbert space $\mathbb{C}$. By Stone's theorem ({prf:ref}`thm-stone`(2)) it is of the form
-$e^{itA}$ with a self-adjoint operator $A$. The domain of $A$ is dense ({prf:ref}`prop-strongly-continuous-group-properties`(3)), so it is
-the whole line, and $A$ is the multiplication by a real number $\lambda$. Therefore $\chi(t)=e^{i\lambda t}$ ({prf:ref}`thm-stone`(3)). The
-number $\lambda$ is determined by the derivative $i\lambda$ of $\chi$ at $0$.
+The integrand is a bounded measurable function on $\mathbb{R}\times X$, and so $\chi$ is a Borel function by
+{prf:ref}`lem-measures-of-sections`, applied to the positive and the negative parts of its real and its imaginary part. Since $\chi$ is a
+homomorphism from $\mathbb{R}$ to the group of the complex numbers of modulus $1$, and both are Polish groups, $\chi$ is continuous
+({prf:ref}`thm-automatic-continuity`). So the multiplications by the numbers $\chi(t)$ form a strongly continuous unitary group on the
+Hilbert space $\mathbb{C}$. By Stone's theorem ({prf:ref}`thm-stone`(2)) it is of the form $e^{itA}$ with a self-adjoint operator $A$. The
+domain of $A$ is dense ({prf:ref}`prop-strongly-continuous-group-properties`(3)), so it is the whole line, and $A$ is the multiplication by
+a real number $\lambda$. Therefore $\chi(t)=e^{i\lambda t}$ ({prf:ref}`thm-stone`(3)). The number $\lambda$ is determined by the derivative
+$i\lambda$ of $\chi$ at $0$.
 
 (2) Let $f,g\in L^2(\mu)$ be eigenfunctions for $\lambda$ and $\lambda'$. Then
 $\langle f,g\rangle=\langle U_tf,U_tg\rangle=e^{i(\lambda-\lambda')t}\langle f,g\rangle$ for every $t$, and for $\lambda\neq\lambda'$ there
@@ -566,24 +567,29 @@ and hence a continuous, unitary representation (p. 21 of {cite}`Zimmer1984`). It
 these actions and $p=2$, with the remark that the statement is no longer true for $\sigma$-finite invariant measures (Corollary 2.2.17 and
 the text after it, p. 22 of {cite}`Zimmer1984`). Kechris uses the name Koopman representation for the actions of countable groups (p. 66 of
 {cite}`Kechris2010`). Bekka and de la Harpe extend it to the actions of $\sigma$-compact locally compact groups that preserve only the null
-sets, if the space $L^2$ is separable (p. 356 of {cite}`BekkaHarpe2020`). For the continuity they refer to Proposition A.6.1 in the book of
-Bekka, de la Harpe, and Valette on property (T) {cite:p}`BekkaHarpeValette2008`, a passage that we have not seen.
+sets, if the space $L^2$ is separable (p. 356 of {cite}`BekkaHarpe2020`).
 
 For an ergodic flow on a space $\Omega$ of finite measure $m$, Hopf noted in 1932 that the time average of a function $f$ is the constant
 $\frac1{m(\Omega)}\int f\,dm$ (formula (12), p. 98 of {cite}`Hopf1932TimeAverage`). {prf:ref}`thm-averaged-correlations-of-ergodic-flows` is
-this statement after an integration against a second function. Alaoglu and Birkhoff announced in 1939 a mean ergodic theorem for semigroups.
-They consider a semigroup of operators of norm at most $1$ on a uniformly convex space, and state that the closed convex hull of every orbit
-contains a fixed point, namely the point of the hull that is nearest to the origin (Theorem 2, p. 628 of {cite}`AlaogluBirkhoff1939`). They
-also remark that for semigroups that are not commutative the hull can contain more than one fixed point (p. 629 of
-{cite}`AlaogluBirkhoff1939`). The proofs are in their paper of 1940, where they find the argument with the nearest point already in a paper
-of Wiener of 1939 {cite:p}`Wiener1939`, which we have not seen (Theorem 4 and footnote 12, p. 299 of {cite}`AlaogluBirkhoff1940`). There
-they show that the hull contains only one fixed point if the unit sphere of the space has, in addition, no sharp edges. Their examples are
-the spaces $L^p$ with $p>1$ and the Euclidean spaces of any dimension (Theorem 2, p. 297, and Theorem 6 and its corollary, p. 301 of
-{cite}`AlaogluBirkhoff1940`). For the continuous unitary representations of a $\sigma$-compact locally compact group on a separable
-infinite-dimensional Hilbert space, Bergelson and Rosenblatt recall in 1988, under the name of the ergodic theorem, that the closed convex
-hull of every orbit contains exactly one fixed vector (p. 65, and Remark 1.12, p. 71 of {cite}`BergelsonRosenblatt1988`). That a contraction
-of a Hilbert space and its adjoint have the same fixed vectors is used by Riesz and Nagy in their proof of the mean ergodic theorem for the
-powers of one contraction (Section 144 of {cite}`RieszNagy1990`).
+this statement after an integration against a second function. In a note of 1939 Garrett Birkhoff considers a semigroup of linear operators
+of norm at most $1$ on a Euclidean space of finite or infinite dimension, for example on a Hilbert space. He proves that the averages of the
+transforms of a vector converge, in a sense that he defines for this purpose, to the orthogonal projection of the vector onto the fixed
+vectors, and he uses the point of the closed convex hull that is nearest to the origin (pp. 625–627 of {cite}`Birkhoff1939`).
+{prf:ref}`thm-mean-ergodic-theorem-for-semigroups` follows from his lemmas. In the note after it Alaoglu and Birkhoff announced an extension
+to Banach spaces. They consider a semigroup of operators of norm at most $1$ on a uniformly convex space, and state that the closed convex
+hull of every orbit contains a fixed point, namely the point of the hull that is nearest to the origin (Theorem 2, p. 628 of
+{cite}`AlaogluBirkhoff1939`). They also remark that for semigroups that are not commutative the hull can contain more than one fixed point
+(p. 629 of {cite}`AlaogluBirkhoff1939`). The proofs are in their paper of 1940. They say there that this use of the nearest point is the
+crux of an argument of Wiener (Theorem 4 and footnote 12, p. 299 of {cite}`AlaogluBirkhoff1940`). This is his proof, printed in 1939, of the
+mean ergodic theorem for an invertible map that preserves a finite measure: the norms of the averages over the first $2^k$ powers of the map
+decrease, and suitable translates of such averages converge to an invariant function (Theorem I, p. 1, and pp. 5–8 of {cite}`Wiener1939`).
+As a generalisation of Birkhoff's theorem Alaoglu and Birkhoff show that the hull contains only one fixed point if the unit sphere of the
+space has, in addition, no sharp edges. Their examples are the spaces $L^p$ with $p>1$ and the Euclidean spaces of any dimension (Theorem 2,
+p. 297, and Theorem 6, its corollary, and footnote 14, p. 301 of {cite}`AlaogluBirkhoff1940`). For the continuous unitary representations of
+a $\sigma$-compact locally compact group on a separable infinite-dimensional Hilbert space, Bergelson and Rosenblatt recall in 1988, under
+the name of the ergodic theorem, that the closed convex hull of every orbit contains exactly one fixed vector (p. 65, and Remark 1.12, p. 71
+of {cite}`BergelsonRosenblatt1988`). That a contraction of a Hilbert space and its adjoint have the same fixed vectors is used by Riesz and
+Nagy in their proof of the mean ergodic theorem for the powers of one contraction (Section 144 of {cite}`RieszNagy1990`).
 
 Koopman showed that the modulus of an eigenfunction of a flow is invariant, that one may take it to be $1$ if only the constant functions
 are invariant, and that a product of powers of such eigenfunctions is an eigenfunction for the corresponding integral combination of the
