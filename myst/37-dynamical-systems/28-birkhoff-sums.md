@@ -85,7 +85,8 @@ compare the two expressions for $S_{n+1}f$ in (1). In (6) we divide by $n$ in (2
 $v\mapsto av$ and $v\mapsto bv$ are used.
 :::
 
-The equation $S_{m+n}f=S_mf+(S_nf)\circ T^m$ is called the *cocycle identity*.
+The equation $S_{m+n}f=S_mf+(S_nf)\circ T^m$ is called the *cocycle identity*. For functions with values in a monoid that is not commutative
+see {prf:ref}`def-multiplicative-cocycle` and {prf:ref}`prop-cocycle-identity`.
 
 :::{prf:proposition} Semiconjugate maps and iterates
 :label: prop-birkhoff-sums-semiconjugacies-iterates

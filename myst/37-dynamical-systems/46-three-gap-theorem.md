@@ -352,8 +352,10 @@ $\delta_k=|q_k\alpha-p_k|$ for $k\geq-1$; in particular $\delta_{-1}=1$ and $\de
 For $k\geq1$ we have $\alpha_k>1$, and so $a_k\geq1$. If the expansion ends at $L\geq1$, then $a_L=\alpha_L\geq2$. A rational number also
 has a second representation as a finite continued fraction, whose last partial quotient is $1$; for example
 $\frac3{10}=\frac1{3+\frac13}=\frac1{3+\frac1{2+\frac11}}$. It is not used here. The partial quotient $a_1$ is defined if and only if
-$\alpha$ is not an integer. By the next proposition an arc of the length $\delta_k$ leads from $0$ to the point $q_k\pi(\alpha)$ of the
-orbit, in the positive direction if $k$ is even and in the negative direction if $k$ is odd, and these lengths decrease.
+$\alpha$ is not an integer. The passage from $\alpha_k-a_k$ to $\alpha_{k+1}-a_{k+1}$ is one step of the Gauss map; see
+{prf:ref}`prop-gauss-map-and-continued-fractions`. By the next proposition an arc of the length $\delta_k$ leads from $0$ to the point
+$q_k\pi(\alpha)$ of the orbit, in the positive direction if $k$ is even and in the negative direction if $k$ is odd, and these lengths
+decrease.
 
 :::{prf:proposition} Properties of the convergents
 :label: prop-convergents-of-continued-fractions

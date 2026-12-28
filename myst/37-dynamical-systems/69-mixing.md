@@ -967,7 +967,7 @@ of the set of the invariant probability measures, and it is not ergodic by {prf:
 :::
 
 That the shift in (4) and the maps $u\mapsto nu$ in (3) are topologically mixing is shown in {prf:ref}`ex-topologically-mixing-maps` without
-a measure.
+a measure. The Gauss map of the interval $[0,1)$ is mixing for the Gauss measure ({prf:ref}`thm-mixing-of-the-gauss-map`).
 
 % history
 

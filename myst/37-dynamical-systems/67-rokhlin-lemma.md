@@ -50,7 +50,9 @@ The sets $B,T^{-1}(B),\dots,T^{-(n-1)}(B)$ are pairwise disjoint if and only if 
 $T^{-i}(B)\cap T^{-(i+j)}(B)=T^{-i}(B\cap T^{-j}(B))$. In other words, no point of $B$ returns to $B$ at one of the times $1,\dots,n-1$. The
 map $T$ takes each level except the first one, $B$, into the level before it. If $T$ is bijective with a measurable inverse, then the levels
 are also the sets $B_0,T(B_0),\dots,T^{n-1}(B_0)$ with $B_0=T^{-(n-1)}(B)$. So for these maps it makes no difference whether towers are
-formed with preimages or with images. If $T$ preserves $\mu$, then all levels have the measure $\mu(B)$, and $n\,\mu(B)\leq\mu(X)$.
+formed with preimages or with images. If $T$ preserves $\mu$, then all levels have the measure $\mu(B)$, and $n\,\mu(B)\leq\mu(X)$. A
+Kakutani tower ({prf:ref}`def-kakutani-tower`) is a different notion: it is a new space over a given map, and its height can vary from point
+to point.
 
 :::{prf:proposition} Aperiodic maps
 :label: prop-aperiodic-maps
