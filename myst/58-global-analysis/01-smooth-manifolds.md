@@ -256,7 +256,8 @@ atlas in (2). The last claim follows from {prf:ref}`prop-maximal-smooth-atlas`(1
 :::{prf:proposition} Projective spaces
 :label: prop-projective-space-smooth-structure
 
-Let $n\ge0$, let $E$ be a real vector space of dimension $n+1$, and let $\mathbb{P}(E)$ be the set of the one-dimensional subspaces of $E$. For a linear functional $\lambda\ne0$ on $E$ let $U_\lambda$ be the set of all $L\in\mathbb{P}(E)$ that are not contained in the kernel of $\lambda$, let $H_\lambda=\{x\in E:\lambda(x)=1\}$, and let $\kappa_\lambda\colon U_\lambda\to H_\lambda$ be the bijection that
+Let $n\ge0$, let $E$ be a real vector space of dimension $n+1$, and let $\mathbb{P}(E)$ be the projective space of $E$, that is, the set of the one-dimensional subspaces of $E$
+({prf:ref}`def-projective-space`). For a linear functional $\lambda\ne0$ on $E$ let $U_\lambda$ be the set of all $L\in\mathbb{P}(E)$ that are not contained in the kernel of $\lambda$, let $H_\lambda=\{x\in E:\lambda(x)=1\}$, and let $\kappa_\lambda\colon U_\lambda\to H_\lambda$ be the bijection that
 takes $L$ to the only point of $L\cap H_\lambda$.
 
 1. There is exactly one structure of a smooth manifold of dimension $n$ on the set $\mathbb{P}(E)$ such that all maps $T\circ\kappa_\lambda\colon U_\lambda\to\mathbb{R}^n$ with $\lambda\ne0$ and an affine bijection $T\colon H_\lambda\to\mathbb{R}^n$ are charts. We have $\kappa_\mu(\kappa_\lambda^{-1}(x))=x/\mu(x)$ for $x\in H_\lambda$ with $\mu(x)\ne0$.
