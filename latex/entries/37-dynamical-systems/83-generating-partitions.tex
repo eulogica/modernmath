@@ -1,24 +1,29 @@
 \section{Generating partitions}\label{sec:generating-partitions}
 
-A countable partition is generating for a map that preserves a probability measure if every measurable set is determined, up to a null set,
-by the sequence of the atoms that the orbit of a point visits. If the partition has finite entropy, then the entropy of the map is the
-entropy with respect to this single partition, and no supremum over all partitions is needed. For example, let the map double the angles on
-the circle, and let the partition consist of the half-circles with the angles $0\leq\alpha<\pi$ and $\pi\leq\alpha<2\pi$. The half-circles
-that the orbit of a point visits give the binary digits of its angle divided by $2\pi$, and so they determine the point. The first $n$
-digits have $2^n$ possible values, all with the same probability. So the entropy of the doubling map is $\log2$.
+A countable partition is a generator of a map that preserves a probability measure if the sequence of the atoms that the orbit of a point
+visits determines, up to null sets, to which measurable sets the point belongs. If a generator has finite entropy, then the entropy of the
+map is its entropy with respect to this single partition, and no supremum over all partitions has to be taken.
 
-This page contains, as its main results, the Kolmogorov--Sinai theorem for one-sided generators (Theorem~\ref{thm:kolmogorov-sinai-theorem})
-and for two-sided generators of invertible maps (Theorem~\ref{thm:kolmogorov-sinai-theorem-for-invertible-maps}); the theorem that an
-invertible map with a one-sided generator of finite entropy has the entropy $0$ (Theorem~\ref{thm:one-sided-generators-of-invertible-maps});
-the coding of a map with a generator as a shift (Theorem~\ref{thm:coding-by-a-partition}); and the entropy of the invariant measures of a
-shift with countably many letters (Theorem~\ref{thm:entropy-of-shift-invariant-measures}).
+For example, let the map double the angles on the circle, with the uniform distribution, and let the partition consist of the two
+half-circles with the angles $0\leq\alpha<\pi$ and $\pi\leq\alpha<2\pi$. The half-circles that the orbit of a point visits give the binary
+digits of its angle divided by $2\pi$, and so they determine the point. The first $n$ digits have $2^n$ possible values, all with the same
+probability. So the entropy of the doubling map is $\log2$.
+
+This page contains, as its main results, the Kolmogorov--Sinai theorem, which gives the entropy of a map by a generator of finite entropy,
+for one-sided generators (Theorem~\ref{thm:kolmogorov-sinai-theorem}) and for two-sided generators of invertible maps
+(Theorem~\ref{thm:kolmogorov-sinai-theorem-for-invertible-maps}); the theorem that an invertible map with a one-sided generator of finite
+entropy has the entropy $0$ (Theorem~\ref{thm:one-sided-generators-of-invertible-maps}); the coding of a map with a generator as a shift
+(Theorem~\ref{thm:coding-by-a-partition}); and the entropy of an invariant measure of a shift with countably many letters as the mean
+entropy of a letter in the long words, if a single letter has finite entropy (Theorem~\ref{thm:entropy-of-shift-invariant-measures}).
 
 It also contains the definition of generating partitions (Definition~\ref{def:generating-partition}) and criteria for them by approximation
-(Proposition~\ref{prop:criteria-for-generating-partitions}); the bound for the entropy by the number of the atoms of a generator
-(Corollary~\ref{cor:entropy-and-the-number-of-atoms-of-a-generator}); the extension of an invariant measure from the one-sided to the
-two-sided sequences (Proposition~\ref{prop:two-sided-extension-of-an-invariant-measure}), which has the same entropy
-(Theorem~\ref{thm:entropy-of-the-two-sided-extension}); the inequality between the entropy of an invariant measure of a subshift and the
-topological entropy (Corollary~\ref{cor:measure-entropy-of-subshifts}); and examples (Example~\ref{ex:generating-partitions}).
+and by conditional entropies (Proposition~\ref{prop:criteria-for-generating-partitions}); the bound for the entropy by the number of the
+atoms of a finite generator (Corollary~\ref{cor:entropy-and-the-number-of-atoms-of-a-generator}); the entropy of a map with a one-sided
+generator of finite entropy as the conditional entropy of the generator given the image of the point
+(Proposition~\ref{prop:one-sided-generators-and-entropy-zero}); the extension of an invariant measure from the one-sided to the two-sided
+sequences, for standard Borel alphabets (Proposition~\ref{prop:two-sided-extension-of-an-invariant-measure}), and the equality of the two
+entropies (Theorem~\ref{thm:entropy-of-the-two-sided-extension}); the inequality between the entropy of an invariant measure of a subshift
+and the topological entropy (Corollary~\ref{cor:measure-entropy-of-subshifts}); and examples (Example~\ref{ex:generating-partitions}).
 
 \paragraph{Conventions.} The conventions are those of Pages~\ref{sec:entropy-of-partitions} and~\ref{sec:kolmogorov-sinai-entropy}. In
 particular countable partitions are identified with measurable maps to a countable set, $\xi\leq\eta$ means that $\eta$ refines $\xi$, and
@@ -31,8 +36,8 @@ $\rho_c\circ\sigma=\sigma\circ\rho_c$. Further, $\mathbb{N}=\{0,1,2,\dots\}$, $0
 
 \subsection{Generators}\label{sec:gp-generators}
 
-Observing in which atom of $\xi$ the moving point lies gives, for all times $k\geq0$ together, the information on the starting point $x$
-that is contained in the sets $T^{-k}(A)$ with $A\in\sigma(\xi)$. If $T$ can be inverted, then one can also use the times $k<0$.
+Suppose that one observes at each time $k\geq0$ in which atom of $\xi$ the point $T^k(x)$ lies. Then one knows of every set $T^{-k}(A)$ with
+$A\in\sigma(\xi)$ whether it contains $x$. If $T$ is invertible, then the times $k<0$ can be used as well.
 
 \begin{definition}[Generating partitions]\label{def:generating-partition}
 \uses{def:countable-partition, def:entropy-with-respect-to-a-partition, def:almost-everywhere, def:sigma-algebra,
@@ -50,15 +55,16 @@ Let $\xi$ be a countable partition of $X$.
 \end{enumerate}
 \end{definition}
 
-A generator is also called a generating partition. Since $\mathcal{S}^+_T(\xi)\subseteq\mathcal{S}_T(\xi)$, a one-sided generator of a map
-as in (2) is also a two-sided one. The converse fails. For a two-sided Bernoulli shift with finitely many letters and with positive entropy
-the partition according to the letter $x_0$ is a two-sided generator (compare Theorem~\ref{thm:entropy-of-bernoulli-shifts}), but by
-Theorem~\ref{thm:one-sided-generators-of-invertible-maps} no invertible map with positive entropy has a one-sided generator of finite
-entropy. A countable partition that refines a generator is a generator.
+A generator is also called a generating partition. A countable partition that refines a one-sided or a two-sided generator is a generator of
+the same kind. Since $\mathcal{S}^+_T(\xi)\subseteq\mathcal{S}_T(\xi)$, a one-sided generator of a map as in (2) is also a two-sided one.
+The converse fails. For a two-sided Bernoulli shift with finitely many letters and with positive entropy the partition according to the
+letter $x_0$ is a two-sided generator (compare Theorem~\ref{thm:entropy-of-bernoulli-shifts}). But no invertible map with positive entropy
+has a one-sided generator of finite entropy (Theorem~\ref{thm:one-sided-generators-of-invertible-maps}).
 
 The $\sigma$-algebra $\mathcal{S}^+_T(\xi)$ is generated by the atoms of the partitions $\xi^T_1\leq\xi^T_2\leq\cdots$, and
 $\mathcal{S}_T(\xi)$ is generated by the atoms of the partitions $\xi^T_{[-1,1]}\leq\xi^T_{[-2,2]}\leq\cdots$. So the following criteria
-apply to both kinds of generators.
+apply to both kinds of generators. By (b) a partition is a generator if and only if the observations of finitely many times determine every
+finite partition up to a set of small measure.
 
 \begin{proposition}[Criteria for generators]\label{prop:criteria-for-generating-partitions}
 \uses{def:countable-partition, def:conditional-entropy-of-a-partition, def:almost-everywhere, def:sigma-algebra}
@@ -96,8 +102,8 @@ $H_\mu(\eta\mid\mathcal{S})\leq H_\mu(\eta\mid\zeta_n)$ for every $n$, and so $H
 Theorem~\ref{thm:conditional-entropy-zero} the set $A$ is equal almost everywhere to a set in $\mathcal{S}$.
 \end{proof}
 
-The sequence of the atoms that are visited defines a map to a space of sequences, on which $T$ becomes the shift. If the partition is a
-generator, then this map loses only null sets.
+The sequence of the atoms that the orbit of a point visits defines a map to a space of sequences, which turns $T$ into the shift. If the
+space is standard Borel and the partition is a generator, then this map is injective outside of a null set.
 
 \begin{theorem}[Coding by a partition]\label{thm:coding-by-a-partition}
 \uses{def:generating-partition, def:factor-map, def:isomorphism-modulo-null-sets, def:standard-borel, def:image-measure, def:full-shift,
@@ -137,7 +143,8 @@ for the factor map $\Phi$.
 
 \subsection{The entropy of a map with a generator}\label{sec:gp-entropy}
 
-The iterated partitions of $\xi$ give the same entropy as $\xi$. If they exhaust the $\sigma$-algebra, then this is the entropy of the map.
+The entropy of $T$ with respect to an iterated partition of $\xi$ is equal to the entropy with respect to $\xi$. If the iterated partitions
+generate the $\sigma$-algebra up to null sets, then this common value is the entropy of $T$.
 
 \begin{theorem}[Kolmogorov--Sinai theorem]\label{thm:kolmogorov-sinai-theorem}
 \uses{def:generating-partition, def:kolmogorov-sinai-entropy}
@@ -175,7 +182,8 @@ $h_\mu(T)=\lim_{n\to\infty}h_\mu(T,\xi^T_{[-n,n]})=h_\mu(T,\xi)$ by Corollary~\r
 \end{proof}
 
 The condition $H_\mu(\xi)<\infty$ cannot be omitted in these theorems (Example~\ref{ex:generating-partitions}(4)). Since
-$h_\mu(T,\xi)\leq H_\mu(\xi)$, a generator bounds the entropy of the map.
+$h_\mu(T,\xi)\leq H_\mu(\xi)$, the entropy of the map is at most the entropy of every generator. So a map with infinite entropy has no
+generator of finite entropy, and in particular no finite one.
 
 \begin{corollary}[Generators with finitely many atoms]\label{cor:entropy-and-the-number-of-atoms-of-a-generator}
 \uses{def:generating-partition, def:kolmogorov-sinai-entropy}
@@ -191,9 +199,35 @@ Theorem~\ref{thm:kolmogorov-sinai-theorem-for-invertible-maps} applies, and $h_\
 Proposition~\ref{prop:rules-for-the-entropy-of-a-partition}(1).
 \end{proof}
 
-In particular a map with infinite entropy has no generator of finite entropy, and hence no finite one.
+For a one-sided generator of finite entropy the entropy of the map is the uncertainty on the atom that contains $x$ if $T(x)$ is known.
 
-An invertible map whose future determines everything has no uncertainty left.
+\begin{proposition}[One-sided generators and the image of a point]\label{prop:one-sided-generators-and-entropy-zero}
+\uses{def:generating-partition, def:kolmogorov-sinai-entropy, def:conditional-entropy-of-a-partition, def:almost-everywhere}
+Let $T$ have a one-sided generator $\xi$ with $H_\mu(\xi)<\infty$, and let $T^{-1}(\mathcal{A})$ be the $\sigma$-algebra of the sets
+$T^{-1}(A)$ with $A\in\mathcal{A}$.
+\begin{enumerate}
+\item We have $h_\mu(T)=H_\mu(\xi\mid T^{-1}(\mathcal{A}))$.
+\item We have $h_\mu(T)=0$ if and only if every set in $\mathcal{A}$ is equal almost everywhere to a set in $T^{-1}(\mathcal{A})$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:kolmogorov-sinai-theorem, thm:entropy-and-the-future, thm:conditional-entropy-zero, cor:zero-entropy-and-the-future,
+  def:generating-partition, def:measure-preserving-map, def:conditional-entropy-of-a-partition, def:conditional-expectation-random-variable}
+(1) Let $\mathcal{G}$ be the $\sigma$-algebra that is generated by the sets $T^{-k}(C)$ with $k\geq1$ and $C\in\sigma(\xi)$. It consists of
+the sets $T^{-1}(B)$ with $B\in\mathcal{S}^+_T(\xi)$. Since $\xi$ is a generator and $T$ preserves $\mu$, every set in $T^{-1}(\mathcal{A})$
+is equal almost everywhere to a set in $\mathcal{G}$. Let $A\in\mathcal{A}$. The function $\mu(A\mid\mathcal{G})$ is measurable for
+$T^{-1}(\mathcal{A})\supseteq\mathcal{G}$, and its integrals over two sets that are equal almost everywhere are the same. So it is also a
+conditional probability of $A$ given $T^{-1}(\mathcal{A})$. Hence $H_\mu(\xi\mid T^{-1}(\mathcal{A}))=H_\mu(\xi\mid\mathcal{G})$. This is
+$h_\mu(T,\xi)$ by Theorem~\ref{thm:entropy-and-the-future}, and $h_\mu(T,\xi)=h_\mu(T)$ by Theorem~\ref{thm:kolmogorov-sinai-theorem}.
+
+(2) If $h_\mu(T)=0$, then the condition holds by Corollary~\ref{cor:zero-entropy-and-the-future}(2). Conversely, if it holds, then the atoms
+of $\xi$ are equal almost everywhere to sets in $T^{-1}(\mathcal{A})$. So $H_\mu(\xi\mid T^{-1}(\mathcal{A}))=0$ by
+Theorem~\ref{thm:conditional-entropy-zero}, and $h_\mu(T)=0$ by (1).
+\end{proof}
+
+For an arbitrary partition $\xi$ of finite entropy the number $H_\mu(\xi\mid T^{-1}(\mathcal{A}))$ is only a lower bound for $h_\mu(T)$
+(Theorem~\ref{thm:entropy-given-the-preimages}). If $T$ is invertible, then $T(x)$ determines $x$, and no uncertainty is left.
 
 \begin{theorem}[One-sided generators of invertible maps]\label{thm:one-sided-generators-of-invertible-maps}
 \uses{def:generating-partition, def:kolmogorov-sinai-entropy}
@@ -201,24 +235,17 @@ Let $T$ be bijective, let $T^{-1}$ be measurable, and let $T$ have a one-sided g
 \end{theorem}
 
 \begin{proof}
-\uses{thm:kolmogorov-sinai-theorem, cor:zero-entropy-and-the-future, def:generating-partition, def:measure-preserving-map}
-The sets $T^{-1}(B)$ with $B\in\mathcal{S}^+_T(\xi)$ form the $\sigma$-algebra $\mathcal{G}$ that is generated by the sets $T^{-k}(A)$ with
-$k\geq1$ and $A\in\sigma(\xi)$. Let $A$ be an atom of $\xi$. The set $T(A)$ is measurable, because $T^{-1}$ is measurable. So there is
-$B\in\mathcal{S}^+_T(\xi)$ with $T(A)=B$ almost everywhere. Since $T$ preserves $\mu$ and is injective, $A=T^{-1}(T(A))=T^{-1}(B)$ almost
-everywhere, and $T^{-1}(B)\in\mathcal{G}$. By Corollary~\ref{cor:zero-entropy-and-the-future}(1) we have $h_\mu(T,\xi)=0$, and
-$h_\mu(T)=h_\mu(T,\xi)$ by Theorem~\ref{thm:kolmogorov-sinai-theorem}.
+\uses{prop:one-sided-generators-and-entropy-zero}
+Let $A\in\mathcal{A}$. The set $T(A)$ is measurable, because $T^{-1}$ is measurable, and $A=T^{-1}(T(A))$, because $T$ is injective. So the
+condition in Proposition~\ref{prop:one-sided-generators-and-entropy-zero}(2) holds.
 \end{proof}
-
-The proof uses the invertibility only to write every atom of $\xi$ almost everywhere as $T^{-1}(A')$ with $A'\in\mathcal{A}$. By
-Corollary~\ref{cor:zero-entropy-and-the-future}(2) this is also necessary. So if $T$ is an arbitrary map that preserves $\mu$ and has a
-one-sided generator of finite entropy, then $h_\mu(T)=0$ if and only if every set in $\mathcal{A}$ is equal almost everywhere to a set
-$T^{-1}(A')$ with $A'\in\mathcal{A}$.
 
 \subsection{Shifts with countably many letters}\label{sec:gp-shifts}
 
-By Theorem~\ref{thm:coding-by-a-partition} the study of maps with a generator is the study of the invariant measures of shifts. For a
-one-sided shift the first letter gives a generator. The two-sided shift is not essentially different, because an invariant measure on the
-one-sided sequences has exactly one invariant extension.
+By Theorem~\ref{thm:coding-by-a-partition} a map of a standard Borel space with a generator is, up to null sets, a shift with an invariant
+measure. For a one-sided shift with countably many letters the first letter gives a one-sided generator. The two-sided shifts have the same
+invariant measures: every invariant probability measure on the one-sided sequences has exactly one invariant extension to the two-sided
+ones, and the entropy does not change.
 
 \begin{proposition}[Two-sided extension of an invariant measure]\label{prop:two-sided-extension-of-an-invariant-measure}
 \uses{def:standard-borel, def:invariant-probability-measures, def:image-measure, def:product-sigma-algebra, def:full-shift}
@@ -238,19 +265,19 @@ and so $m_J$ is the image of $m_K$ under the restriction $S^K\to S^J$. By Kolmog
 $m_J$ for every finite set $J\subseteq\mathbb{Z}$.
 
 Let $c\in\mathbb{Z}$. For every $n\in\mathbb{N}$ the first $n$ coordinates have the same distribution for $m$ and for the image of $\hat m$
-under $\rho_c$, namely $m_J$ with $J=\{c,\dots,c+n-1\}$, up to the names of the coordinates. The sets that depend only on finitely many
+under $\rho_c$, namely $m_J$ with $J=\{c,\dots,c+n-1\}$, up to the names of the indices. The sets that depend only on finitely many
 coordinates form a $\pi$-system which generates the $\sigma$-algebra of $S^{\mathbb{N}}$. So both measures are equal
-(Theorem~\ref{thm:uniqueness-of-measures}). In the same way $\sigma$ maps $\hat m$ to $\hat m$, because the image of $\hat m$ under
-$x\mapsto((\sigma x)_j)_{j\in J}=(x_{j+1})_{j\in J}$ is the image of $m$ under $y\mapsto(y_{j+1-(c+1)})_{j\in J}$ if $c\leq j$ for all
-$j\in J$, and this is $m_J$.
+(Theorem~\ref{thm:uniqueness-of-measures}). The measure $\hat m$ is invariant: if $c\leq j$ for all $j\in J$, then the image of $\hat m$
+under $x\mapsto((\sigma x)_j)_{j\in J}=(x_{j+1})_{j\in J}$ is the image of $m$ under $y\mapsto(y_{(j+1)-(c+1)})_{j\in J}$, which is $m_J$,
+and so the image of $\hat m$ under $\sigma$ has the property that characterises $\hat m$.
 
 Conversely let $m'$ be an invariant probability measure on $S^{\mathbb{Z}}$ with the image $m$ under $\rho_0$. For $c\leq0$ we have
 $\rho_c\circ\sigma^{-c}=\rho_0$. So the image of $m'$ under $\rho_c$ is the image of $m'$ under $\rho_0$, which is $m$. Hence the image of
 $m'$ in $S^J$ is $m_J$ for every finite set $J$, and $m'=\hat m$.
 \end{proof}
 
-So every invariant probability measure on $S^{\mathbb{Z}}$ is the two-sided extension of its image under $\rho_0$, and the invariant
-probability measures on $S^{\mathbb{N}}$ and on $S^{\mathbb{Z}}$ correspond to each other. The corresponding shifts have the same entropy.
+So $m\mapsto\hat m$ is a bijection from the invariant probability measures on $S^{\mathbb{N}}$ to those on $S^{\mathbb{Z}}$, and the inverse
+map takes every measure to its image under $\rho_0$.
 
 \begin{theorem}[Entropy of the two-sided extension]\label{thm:entropy-of-the-two-sided-extension}
 \uses{prop:two-sided-extension-of-an-invariant-measure, def:kolmogorov-sinai-entropy, def:standard-borel}
@@ -274,7 +301,8 @@ we have $h_{\hat m}(\sigma,\zeta)=h_{\hat m}(\sigma,\rho_c^{-1}\eta)=h_m(\sigma,
 $\zeta$ is $h_{\hat m}(\sigma)$ by Theorem~\ref{thm:entropy-by-partitions-in-an-algebra}.
 \end{proof}
 
-If the alphabet is countable, then the entropy is the mean entropy of a letter in the long initial words.
+If the alphabet is countable and a single letter has finite entropy, then the entropy of the shift is the limit of the entropies of the
+initial words, divided by their lengths.
 
 \begin{theorem}[Entropy of invariant measures of shifts]\label{thm:entropy-of-shift-invariant-measures}
 \uses{def:kolmogorov-sinai-entropy, def:generating-partition, prop:two-sided-extension-of-an-invariant-measure, def:entropy-of-a-partition}
@@ -301,7 +329,8 @@ numbers $\frac1nH_n$ by Theorem~\ref{thm:entropy-of-a-partition-as-a-limit} and 
 Theorem~\ref{thm:entropy-of-the-two-sided-extension}.
 \end{proof}
 
-For a subshift only the words that occur in it have positive measure. This bounds the entropy of all its invariant measures.
+For an invariant measure of a subshift only the words that occur in the subshift have positive measure. So the growth rate of their number
+bounds the entropy.
 
 \begin{corollary}[Invariant measures of subshifts]\label{cor:measure-entropy-of-subshifts}
 \uses{def:kolmogorov-sinai-entropy, def:subshift-over-monoid, def:topological-entropy, def:invariant-probability-measures}
@@ -326,6 +355,9 @@ invariant measure for which equality holds.
 
 \subsection{Examples}\label{sec:gp-examples}
 
+The same partition of the circle is a generator for the doubling map, which has positive entropy, and for every irrational rotation, which
+has the entropy $0$. The identity map shows what can go wrong.
+
 \begin{example}[Generators]\label{ex:generating-partitions}
 \uses{def:generating-partition, def:kolmogorov-sinai-entropy, def:circle-group, def:haar-measure, def:doubling-map, def:circle-rotation,
   ex:entropies-of-partitions}
@@ -348,10 +380,10 @@ $\mathbb{T}$ into the images of the intervals $[0,\frac12)$ and $[\frac12,1)$.
   def:entropy-with-respect-to-a-partition, def:kolmogorov-sinai-entropy, def:generating-partition, cor:entropy-of-refinements,
   ex:entropies-of-partitions}
 (1) The map $D$ preserves $\lambda$ (Theorem~\ref{thm:toral-endomorphisms-and-haar-measure}). Let $x\in[0,1)$ represent $u$. The atoms of
-$\xi$ that contain $u,D(u),\dots,D^{n-1}(u)$ tell the first $n$ binary digits of $x$. So the atoms of $\xi^D_n$ are the images of the
-intervals $[i2^{-n},(i+1)2^{-n})$ with $0\leq i<2^n$, and $H_\lambda(\xi^D_n)=n\log2$. Every open subset of $\mathbb{T}$ is a union of such
-arcs, for different $n$, and there are only countably many of them. So $\mathcal{S}^+_D(\xi)$ contains all Borel sets, and
-$h_\lambda(D)=h_\lambda(D,\xi)=\log2$ by Theorem~\ref{thm:kolmogorov-sinai-theorem}.
+$\xi$ that contain $u,D(u),\dots,D^{n-1}(u)$ determine the first $n$ binary digits of $x$, and they are determined by them. So the atoms of
+$\xi^D_n$ are the images of the intervals $[i2^{-n},(i+1)2^{-n})$ with $0\leq i<2^n$, and $H_\lambda(\xi^D_n)=n\log2$. There are only
+countably many such arcs for all $n\geq1$ together, and every open subset of $\mathbb{T}$ is a union of some of them. So
+$\mathcal{S}^+_D(\xi)$ contains all Borel sets, and $h_\lambda(D)=h_\lambda(D,\xi)=\log2$ by Theorem~\ref{thm:kolmogorov-sinai-theorem}.
 
 (2) Let $C$ be the image of $[0,\frac12)$. For $v\in\mathbb{T}$ and $0<t<1$ let $[v,v+t)$ be the image of $[y,y+t)$, where $y\in\mathbb{R}$
 represents $v$. For $k\in\mathbb{N}$ let $v_k=-k\alpha$. Then $R^{-k}(C)=[v_k,v_k+\frac12)$. If $v_l=v_k+t$ with $0<t<\frac12$, then
@@ -372,30 +404,37 @@ $h_\mu(\mathrm{id},\zeta)=\inf_{n\geq1}\frac1nH_\mu(\zeta)$. This is $\infty$ fo
 
 \history
 
-The note in which Kolmogorov introduced the entropy into ergodic theory in 1958 already works with a $\sigma$-algebra which, together with
-its images, generates all measurable sets \cite[\S~2, pp.~862--863]{Kolmogorov1958}. In a second note, of 1959, Kolmogorov proved for
-automorphisms of Lebesgue spaces that two $\sigma$-algebras of this kind give the same limit of the mean entropies if both limits are finite
+In the note of 1958 that introduced the entropy into ergodic theory, Kolmogorov defines it for an automorphism of a Lebesgue space by means
+of a $\sigma$-algebra whose images under the powers of the automorphism increase with the time, together generate all measurable sets, and
+have only the null sets and their complements in common \cite[\S~2 and \S~3, pp.~862--863]{Kolmogorov1958}. The resulting number can depend
+on the choice of the $\sigma$-algebra, as an example of Rokhlin shows that is printed in Kolmogorov's second note, of 1959
+\cite[p.~754]{Kolmogorov1959}. This note keeps only the condition that the images generate all measurable sets, and proves that two
+$\sigma$-algebras of this kind give the same limit of the mean entropies if both limits are finite
 \cite[Theorem~$2^*$, p.~755]{Kolmogorov1959}. In the same issue Sinai proved, again for automorphisms of Lebesgue spaces, that a finite
 partition whose images generate the $\sigma$-algebra gives the entropy of the automorphism
 \cite[Theorem~1 with its corollary, pp.~768--769]{Sinai1959}, and that the entropy is $0$ if the images in one direction of time already
 generate it \cite[Theorem~2, p.~769]{Sinai1959}.
 
 Rokhlin's paper of 1961 defines generators, finite or countable, for endomorphisms of Lebesgue spaces by the preimages $T^{-k}\xi$ with
-$k\geq0$, and has Theorem~\ref{thm:kolmogorov-sinai-theorem} for them \cite[formula~(29), p.~517]{Rokhlin1961}. For arbitrary probability
-spaces the book of Walters proves the theorems of this page on generators for finite partitions
-\cite[Theorems~4.17 and~4.18 with Corollary~4.18.1, pp.~95--96]{Walters1982} and mentions
-Theorem~\ref{thm:kolmogorov-sinai-theorem-for-invertible-maps} for countable ones \cite[Remark~(1), pp.~96--97]{Walters1982}. It derives
-from the corollary that the rotations of the circle have the entropy $0$ \cite[Theorem~4.24, pp.~100--101]{Walters1982}. The coding by a
-finite partition stands there too \cite[Remark~(2), pp.~97--98]{Walters1982}.
+$k\geq0$, and has Theorem~\ref{thm:kolmogorov-sinai-theorem} for them, together with the equation between the entropy and the conditional
+entropy of the partition into points given its preimage \cite[formula~(29), p.~517]{Rokhlin1961}; compare
+Proposition~\ref{prop:one-sided-generators-and-entropy-zero}(1). For arbitrary probability spaces the book of Walters proves
+Theorems~\ref{thm:kolmogorov-sinai-theorem}, \ref{thm:kolmogorov-sinai-theorem-for-invertible-maps},
+and~\ref{thm:one-sided-generators-of-invertible-maps} for finite partitions
+\cite[Theorems~4.17 and~4.18 with Corollary~4.18.1, pp.~95--96]{Walters1982}, and it states the second one also for countable partitions of
+finite entropy \cite[Remark~(1), pp.~96--97]{Walters1982}. The corollary is used there to show that the rotations of the circle have the
+entropy $0$ \cite[Theorem~4.24, pp.~100--101]{Walters1982}. The coding by a finite partition is described in the same place
+\cite[Remark~(2), pp.~97--98]{Walters1982}.
 
-The question which invertible maps have a generator of finite entropy was answered by Rokhlin. As Walters reports, Rokhlin proved in 1963
-that an invertible map $T$ which preserves the probability measure of a Lebesgue space that is not finite modulo null sets has a two-sided
-generator of finite entropy if and only if its entropy is finite and almost every point $x$ satisfies $T^n(x)\neq x$ for all $n\geq1$
-\cite[Theorem~4.19, p.~97]{Walters1982}. If $T$ is ergodic and has finite entropy $h$, then it has a two-sided generator with $n$ atoms for
-some $n$ with $e^h\leq n\leq e^h+1$. This is a theorem of Krieger of 1970 \cite{Krieger1970}, according to Walters
-\cite[Theorem~4.20, p.~97]{Walters1982} and, for generators whose entropy is as close to $h$ as one likes, according to Cornfeld and Sinai
-\cite[Theorem~3.2, p.~41]{CornfeldSinai1989Entropy}. By Corollary~\ref{cor:entropy-and-the-number-of-atoms-of-a-generator} fewer than $e^h$
-atoms are not possible. We have seen neither Rokhlin's paper of 1963 nor Krieger's.
+Which invertible maps have a generator of finite entropy was found by Rokhlin. Let $T$ be an invertible map that preserves the probability
+measure of a Lebesgue space which is not finite modulo null sets. As Walters reports, Rokhlin proved in 1963 that $T$ has a two-sided
+generator of finite entropy if and only if the entropy of $T$ is finite and almost every point $x$ satisfies $T^n(x)\neq x$ for all $n\geq1$
+\cite[Theorem~4.19, p.~97]{Walters1982}. A theorem of Krieger of 1970 \cite{Krieger1970} says that an ergodic invertible map of a Lebesgue
+space with finite entropy $h$ has a finite two-sided generator. By the report of Walters the number $n$ of its atoms can be chosen with
+$e^h\leq n\leq e^h+1$ \cite[Theorem~4.20, p.~97]{Walters1982}, and by that of Cornfeld and Sinai the entropy of a finite generator can be as
+close to $h$ as one likes \cite[Theorem~3.2, p.~41]{CornfeldSinai1989Entropy}. By
+Corollary~\ref{cor:entropy-and-the-number-of-atoms-of-a-generator} fewer than $e^h$ atoms are not possible. We have seen neither Rokhlin's
+paper of 1963 nor Krieger's.
 
 % formalisation-note
 
@@ -405,4 +444,5 @@ The formalisation links on this page point to Tau Ceti (by the Tau Ceti contribu
 measurable set is equal almost everywhere to a set in the $\sigma$-algebra that is generated by the maps $\xi\circ T^k$, for
 $k\in\mathbb{N}$ or for $k\in\mathbb{Z}$. The theorem on one-sided generators of invertible maps is in
 \nolinkurl{MeasureEntropy/InvertibleGenerator.lean}, and the two-sided extension of an invariant measure is in
-\nolinkurl{NaturalExtension/TwoSidedShift.lean}.
+\nolinkurl{NaturalExtension/TwoSidedShift.lean}. The coding by a partition, Proposition~\ref{prop:one-sided-generators-and-entropy-zero} for
+maps that are not invertible, and the entropy of the invariant measures of subshifts are not in these files.

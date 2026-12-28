@@ -1,31 +1,39 @@
 (sec-entropy-of-bernoulli-and-markov-shifts)=
 # Entropy of Bernoulli and Markov shifts
 
-The entropy of a Bernoulli shift with countably many letters $a$ of the probabilities $p_a$ is $-\sum_ap_a\log p_a$, and the entropy of a
-stationary Markov shift with finitely many letters is the mean entropy of the rows of its transition matrix, weighted with the stationary
-distribution. For example, the entropy is $\log2$ for the tosses of a fair coin and $\log6$ for the throws of a fair die. So the two-sided
-shifts of these two experiments are not isomorphic modulo null sets, although their Koopman operators on $L^2$ are unitarily equivalent. In
-a third experiment the letters are $0$ and $1$, the letter $1$ is always followed by $0$, and $0$ is followed by $0$ with the probability
-$\frac1\lambda$, where $\lambda$ is the golden ratio $\frac{1+\sqrt5}2$. The entropy of this Markov shift is $\log\lambda$. No invariant
+The entropy of a Bernoulli shift with countably many letters is the entropy of the distribution of one letter, and the entropy of a
+stationary Markov shift with finitely many letters is the mean of the entropies of the rows of its transition matrix, weighted with the
+stationary distribution. If the letters $a$ of a Bernoulli shift have the probabilities $p_a$, then its entropy is $-\sum_ap_a\log p_a$.
+
+For example, the entropy is $\log2$ for the tosses of a fair coin and $\log6$ for the throws of a fair die. So the two-sided shifts of these
+two experiments are not isomorphic modulo null sets, although their Koopman operators on $L^2$ are unitarily equivalent. In a third example
+the letters are $0$ and $1$, a $1$ is always followed by a $0$, and a $0$ is followed by another $0$ with the probability $\frac1\lambda$,
+where $\lambda$ is the golden ratio $\frac{1+\sqrt5}2$. The entropy of this stationary Markov shift is $\log\lambda$, and no shift-invariant
 probability measure on the set of the sequences without the word $11$ has a larger entropy.
 
 This page contains, as its main results, the entropy of the Bernoulli shifts with countably many letters
 ({prf:ref}`thm-entropy-of-bernoulli-shifts`) and with an arbitrary base ({prf:ref}`thm-entropy-of-bernoulli-shifts-with-arbitrary-base`);
 the existence of Bernoulli shifts that are not isomorphic although their Koopman operators are unitarily equivalent
-({prf:ref}`cor-nonisomorphic-bernoulli-shifts`); the entropy of the Markov shifts ({prf:ref}`thm-measure-entropy-of-markov-shifts`); the
-Perron–Frobenius theorem for irreducible matrices ({prf:ref}`thm-perron-frobenius-for-irreducible-matrices`); and the entropy of the Parry
-measure ({prf:ref}`thm-entropy-of-the-parry-measure`), which is the largest one among the invariant probability measures of a topological
-Markov shift with an irreducible transition matrix ({prf:ref}`cor-parry-measure-has-maximal-entropy`).
+({prf:ref}`cor-nonisomorphic-bernoulli-shifts`); the entropy of the Markov shifts with finitely many letters
+({prf:ref}`thm-measure-entropy-of-markov-shifts`) and with countably many letters, if the stationary distribution has finite entropy
+({prf:ref}`thm-entropy-of-markov-shifts-with-countably-many-letters`); the Perron–Frobenius theorem for irreducible matrices
+({prf:ref}`thm-perron-frobenius-for-irreducible-matrices`); the entropy of the Parry measure of an irreducible matrix with entries $0$ and
+$1$, which is the logarithm of the spectral radius ({prf:ref}`thm-entropy-of-the-parry-measure`); and the theorem that no invariant
+probability measure of the topological Markov shift has a larger entropy ({prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`).
 
 It also contains the entropy with respect to a partition whose iterates are independent ({prf:ref}`thm-entropy-for-independent-iterates`),
-the converse for partitions of finite entropy ({prf:ref}`thm-partitions-with-independent-iterates`), and the resulting lower bound for the
-entropy of the map ({prf:ref}`prop-independent-iterates-and-the-entropy-of-the-map`); the unitary equivalence of the Koopman operators
-({prf:ref}`prop-koopman-operators-of-bernoulli-shifts`); the characterisation of the Markov chains with a shift-invariant distribution
-({prf:ref}`prop-markov-chains-and-the-shift`), the definition of Markov measures ({prf:ref}`def-markov-measure`), and the entropy of their
-initial words ({prf:ref}`lem-entropy-of-initial-words-of-a-markov-chain`); the Markov chain that belongs to an irreducible matrix
-({prf:ref}`prop-markov-chain-of-an-irreducible-matrix`), the definition of the Parry measure ({prf:ref}`def-parry-measure`), and its values
-on cylinders ({prf:ref}`prop-cylinders-of-the-parry-measure`); the definition of measures of maximal entropy
-({prf:ref}`def-measure-of-maximal-entropy`); and examples with two letters ({prf:ref}`ex-markov-measures-with-two-letters`).
+the converse for partitions of finite entropy ({prf:ref}`thm-partitions-with-independent-iterates`), the resulting lower bound for the
+entropy of the map ({prf:ref}`prop-independent-iterates-and-the-entropy-of-the-map`), and the case of a generator
+({prf:ref}`cor-generators-with-independent-iterates`); the unitary equivalence of the Koopman operators
+({prf:ref}`prop-koopman-operators-of-bernoulli-shifts`); two one-sided Bernoulli shifts with the same entropy that are not isomorphic
+({prf:ref}`ex-one-sided-bernoulli-shifts-with-the-same-entropy`); the characterisation of the Markov chains with a shift-invariant
+distribution ({prf:ref}`prop-markov-chains-and-the-shift`), the definition of Markov measures ({prf:ref}`def-markov-measure`), and the
+entropy of their initial words ({prf:ref}`lem-entropy-of-initial-words-of-a-markov-chain`); the Markov chain that belongs to an irreducible
+matrix ({prf:ref}`prop-markov-chain-of-an-irreducible-matrix`), the definition of the Parry measure ({prf:ref}`def-parry-measure`), its
+values on cylinders ({prf:ref}`prop-cylinders-of-the-parry-measure`), and the fact that the topological Markov shift has full measure
+({prf:ref}`prop-parry-measure-on-the-topological-markov-shift`); the definition of measures of maximal entropy
+({prf:ref}`def-measure-of-maximal-entropy`), of which the Parry measure is an example ({prf:ref}`cor-parry-measure-has-maximal-entropy`);
+and Markov measures with two letters ({prf:ref}`ex-markov-measures-with-two-letters`).
 
 **Conventions.** The conventions are those of [](#sec-entropy-of-partitions), [](#sec-kolmogorov-sinai-entropy), and
 [](#sec-generating-partitions). In particular $(X,\mathcal{A},\mu)$ is a probability space, $T\colon X\to X$ is a measurable map that
@@ -33,15 +41,15 @@ preserves $\mu$, all subsets of a countable set are measurable, and $\sigma$ is 
 Countable partitions $\xi_0,\xi_1,\dots$ are independent if the $\sigma$-algebras $\sigma(\xi_k)$ are independent in the sense of
 {prf:ref}`def-independence`. We write $\varphi(t)=-t\log t$ for $t\geq0$, with $\varphi(0)=0$. The rows and columns of a matrix are indexed
 by a countable set, which is finite and not empty unless something else is said, and vectors are columns, unless they are called rows. The
-matrix $T$ of a topological Markov shift is not a map; there is no danger of confusion, because the map is then the shift.
+letter $T$ also denotes nonnegative matrices; the map is then the shift $\sigma$.
 
 (sec-bm-independent)=
 ## Independent iterates
 
-The entropies of the iterated partitions $\xi^T_n$ grow at most like $n\,H_\mu(\xi)$. They grow in this way if every observation is
-independent of the ones before it.
+The entropy of the iterated partition $\xi^T_n$ is at most $n\,H_\mu(\xi)$. It is equal to this number if every observation is independent
+of the ones before it.
 
-:::{prf:theorem} Partitions with independent iterates
+:::{prf:theorem} Entropy for independent iterates
 :label: thm-entropy-for-independent-iterates
 
 Let $\xi$ be a countable partition of $X$ such that the partitions $T^{-k}\xi$ with $k\in\mathbb{N}$ are independent. Then
@@ -56,7 +64,7 @@ $H_\mu(\xi^T_{n+1})=H_\mu(\xi^T_n)+H_\mu(T^{-n}\xi)=H_\mu(\xi^T_n)+H_\mu(\xi)$. 
 $n\geq1$, and for $n=0$ both sides are $0$. The second claim follows from the definition of $h_\mu(T,\xi)$ as an infimum.
 :::
 
-For partitions of finite entropy this is the only case in which the entropy with respect to $\xi$ is as large as possible.
+For partitions of finite entropy there is no other case in which the entropy with respect to $\xi$ is as large as possible.
 
 :::{prf:theorem} Characterisation of independent iterates
 :label: thm-partitions-with-independent-iterates
@@ -84,9 +92,12 @@ By induction the left-hand side is the product of the numbers $\mu(T^{-k}(B_k))$
 products for the subsets of $\{0,\dots,n\}$. So (c) holds.
 :::
 
-If $H_\mu(\xi)=\infty$, then (a) and (b) hold for every map $T$, for example for the identity map, because $\xi^T_n$ refines $\xi$ for
-$n\geq1$. But for the identity map the partitions $T^{-k}\xi$ are all equal to $\xi$, and they are not independent, because there is a set
-$B\in\sigma(\xi)$ with $0<\mu(B)<1$.
+If $H_\mu(\xi)=\infty$, then (a) and (b) hold for every map $T$, because $\xi^T_n$ refines $\xi$ for $n\geq1$. But (c) can fail. For the
+identity map the partitions $T^{-k}\xi$ are all equal to $\xi$, and they are not independent, because there is a set $B\in\sigma(\xi)$ with
+$0<\mu(B)<1$.
+
+Partitions of infinite entropy do not occur in the definition of $h_\mu(T)$. If their iterates are independent, then they give a lower bound
+for the entropy of the map all the same.
 
 :::{prf:proposition} Lower bound by independent iterates
 :label: prop-independent-iterates-and-the-entropy-of-the-map
@@ -107,15 +118,26 @@ $$
 For $N\to\infty$ the left-hand side converges to $H_\mu(\xi)$.
 :::
 
-The proposition is of interest for $H_\mu(\xi)=\infty$, because such partitions do not occur in the definition of $h_\mu(T)$. If $\xi$ is in
-addition a one-sided or a two-sided generator of $T$, then $h_\mu(T)=H_\mu(\xi)$. For infinite entropy this is the proposition. For finite
-entropy it follows from {prf:ref}`thm-entropy-for-independent-iterates` together with {prf:ref}`thm-kolmogorov-sinai-theorem` or
-{prf:ref}`thm-kolmogorov-sinai-theorem-for-invertible-maps`.
+For a generator there is equality, also if the entropy is infinite.
+
+:::{prf:corollary} Generators with independent iterates
+:label: cor-generators-with-independent-iterates
+
+Let $\xi$ be a one-sided or a two-sided generator of $T$ such that the partitions $T^{-k}\xi$ with $k\in\mathbb{N}$ are independent. Then
+$h_\mu(T)=H_\mu(\xi)\in[0,\infty]$.
+:::
+
+:::{prf:proof}
+If $H_\mu(\xi)=\infty$, then $h_\mu(T)=\infty$ by {prf:ref}`prop-independent-iterates-and-the-entropy-of-the-map`. If $H_\mu(\xi)<\infty$,
+then $h_\mu(T)=h_\mu(T,\xi)$ by {prf:ref}`thm-kolmogorov-sinai-theorem` or {prf:ref}`thm-kolmogorov-sinai-theorem-for-invertible-maps`, and
+$h_\mu(T,\xi)=H_\mu(\xi)$ by {prf:ref}`thm-entropy-for-independent-iterates`.
+:::
 
 (sec-bm-bernoulli)=
 ## Bernoulli shifts
 
-In a Bernoulli shift the letters are independent. If there are countably many letters, then the letter at the time $0$ gives a generator.
+In a Bernoulli shift the letters are independent, and if there are only countably many letters, then the letter at the time $0$ gives a
+generator.
 
 :::{prf:theorem} Entropy of Bernoulli shifts
 :label: thm-entropy-of-bernoulli-shifts
@@ -133,14 +155,12 @@ Let $Y=A^{\mathbb{N}}$ with $m=\nu^{\mathbb{N}}$, or $Y=A^{\mathbb{Z}}$ with $m=
 ({prf:ref}`cor-bernoulli-shifts-are-ergodic`). Let $\zeta$ be the countable partition $x\mapsto x_0$ of $Y$. Then $\sigma^{-k}\zeta$ is the
 map $x\mapsto x_k$. These maps generate the $\sigma$-algebra of $Y$. So $\zeta$ is a one-sided generator for $Y=A^{\mathbb{N}}$ and a
 two-sided one for $Y=A^{\mathbb{Z}}$. By {prf:ref}`thm-independent-variables-and-products`(2) the partitions $\sigma^{-k}\zeta$ are
-independent, and $\zeta$ has the distribution $\nu$, so that $H_m(\zeta)=-\sum_ap_a\log p_a$. If this number is infinite, then
-$h_m(\sigma)=\infty$ by {prf:ref}`prop-independent-iterates-and-the-entropy-of-the-map`. If it is finite, then
-$h_m(\sigma)=h_m(\sigma,\zeta)=H_m(\zeta)$ by {prf:ref}`thm-kolmogorov-sinai-theorem` or
-{prf:ref}`thm-kolmogorov-sinai-theorem-for-invertible-maps` and by {prf:ref}`thm-entropy-for-independent-iterates`.
+independent, and $\zeta$ has the distribution $\nu$, so that $H_m(\zeta)=-\sum_ap_a\log p_a$. By
+{prf:ref}`cor-generators-with-independent-iterates` this is $h_m(\sigma)$.
 :::
 
-For an arbitrary base the points need not be measurable, and the letter at the time $0$ need not have countably many values. Then finite
-partitions of the base take the place of the partition into points.
+The points of an arbitrary base need not be measurable, and there can be uncountably many of them. Finite partitions of the base take the
+place of the partition into points.
 
 :::{prf:theorem} Entropy of Bernoulli shifts with an arbitrary base
 :label: thm-entropy-of-bernoulli-shifts-with-arbitrary-base
@@ -163,12 +183,12 @@ independent. So $h_m(\sigma,\zeta^{-1}\eta)=H_\nu(\eta)$ by {prf:ref}`thm-entrop
 theorem is at most $h_m(\sigma)$.
 
 Conversely let $\mathcal{R}$ be the algebra of sets that is generated by the sets $\{x\in Y:x_k\in C\}$ with $C\in\mathcal{C}$ and all
-possible $k$. It generates the $\sigma$-algebra of $Y$. Let $\theta$ be a finite partition of $Y$ with atoms in $\mathcal{R}$. Finitely many
-of the sets $\{x:x_k\in C\}$ are enough to form its atoms. Let $C_1,\dots,C_r$ be the sets $C$ that occur in them, let $n$ be the largest
-number $|k|$ that occurs, and let $\eta$ be the finite partition $a\mapsto(1_{C_1}(a),\dots,1_{C_r}(a))$ of $A$. Then $\theta$ is refined by
-the partition $\theta'\colon x\mapsto(\eta(x_k))_k$, where $k$ runs through the numbers from $0$ to $n$ if $Y=A^{\mathbb{N}}$ and from $-n$
-to $n$ if $Y=A^{\mathbb{Z}}$. Up to the names of the indices $\theta'$ is the iterated partition $(\zeta^{-1}\eta)^\sigma_{n+1}$ in the
-first case, and $\sigma^{-n}\theta'$ is $(\zeta^{-1}\eta)^\sigma_{2n+1}$ in the second case. So
+possible $k$. It generates the $\sigma$-algebra of $Y$. Let $\theta$ be a finite partition of $Y$ with atoms in $\mathcal{R}$. Its atoms are
+formed by finitely many of the sets $\{x:x_k\in C\}$. Let $C_1,\dots,C_r$ be the sets $C$ that occur in them, let $n$ be the largest number
+$|k|$ that occurs, and let $\eta$ be the finite partition $a\mapsto(1_{C_1}(a),\dots,1_{C_r}(a))$ of $A$. Then $\theta$ is refined by the
+partition $\theta'\colon x\mapsto(\eta(x_k))_k$, where $k$ runs through the numbers from $0$ to $n$ if $Y=A^{\mathbb{N}}$ and from $-n$ to
+$n$ if $Y=A^{\mathbb{Z}}$. Up to the names of the indices $\theta'$ is the iterated partition $(\zeta^{-1}\eta)^\sigma_{n+1}$ in the first
+case, and $\sigma^{-n}\theta'$ is $(\zeta^{-1}\eta)^\sigma_{2n+1}$ in the second case. So
 {prf:ref}`prop-rules-for-the-entropy-of-a-partition`(2), (4), and (5) gives
 $h_m(\sigma,\theta)\leq h_m(\sigma,\theta')=h_m(\sigma,\zeta^{-1}\eta)=H_\nu(\eta)\leq s$. By
 {prf:ref}`thm-entropy-by-partitions-in-an-algebra` it follows that $h_m(\sigma)\leq s$.
@@ -177,8 +197,8 @@ $h_m(\sigma,\theta)\leq h_m(\sigma,\theta')=h_m(\sigma,\zeta^{-1}\eta)=H_\nu(\et
 For example, let the base be the interval $[0,1]$ with Lebesgue measure. The partition into $N$ intervals of the length $\frac1N$ has the
 entropy $\log N$, and so the entropy of the Bernoulli shift is infinite.
 
-The spectral theory of the Koopman operator does not distinguish the Bernoulli shifts. In the following proposition the condition on the
-dimension excludes only the bases in which every measurable set has the measure $0$ or $1$.
+The Koopman operator does not distinguish the Bernoulli shifts. In the following proposition the condition on the dimension excludes only
+the bases in which every measurable set has the measure $0$ or $1$.
 
 :::{prf:proposition} Koopman operators of Bernoulli shifts
 :label: prop-koopman-operators-of-bernoulli-shifts
@@ -197,7 +217,7 @@ $$
 e_s(x)=\prod_{i\in\mathbb{Z}}e_{s_i}(x_i)\qquad(x\in A^{\mathbb{Z}}) ,
 $$
 
-where only finitely many factors are different from $1$.
+where only finitely many factors are not the constant function $1$.
 
 We show that $(e_s)_{s\in E}$ is an orthonormal basis of $L^2(m)$ for $m=\nu^{\mathbb{Z}}$. The coordinates are independent for $m$ and have
 the distribution $\nu$ ({prf:ref}`thm-independent-variables-and-products`(2)). So {prf:ref}`thm-expectation-of-independent-product` shows,
@@ -223,10 +243,10 @@ is an orthonormal basis by {prf:ref}`thm-orthonormal-basis-characterisation`.
 The Koopman operator $U$ of the shift satisfies $Ue_s=e_{\tau(s)}$ with $\tau(s)_i=s_{i-1}$, because
 $e_s(\sigma(x))=\prod_ie_{s_i}(x_{i+1})$. The map $\tau$ is a bijection of $E$. It fixes the constant map $0$. For every other $s\in E$ the
 smallest $i$ with $s_i\neq0$ becomes larger by $1$ under $\tau$, and so the maps $\tau^k(s)$ with $k\in\mathbb{Z}$ are all different. The
-set $E$ is countable. There are infinitely many orbits of $\tau$: choose $j\in J$ with $j\neq0$, and for $n\geq1$ take the map $s$ with
-$s_0=s_n=j$ and $s_i=0$ for all other $i$. So we can choose one element of every orbit outside of $\{0\}$ and number these orbits by
-$n\in\mathbb{N}$. In this way we get an orthonormal basis of $L^2(m)$ that consists of the function $1$ and of functions $f_{n,k}$ with
-$n\in\mathbb{N}$ and $k\in\mathbb{Z}$ such that
+set $E$ is countable. There are infinitely many orbits of $\tau$: choose $j\in J$ with $j\neq0$; for different $n\geq1$ the maps $s$ with
+$s_0=s_n=j$ and $s_i=0$ for all other $i$ lie in different orbits. So the orbits outside of $\{0\}$ can be numbered by $n\in\mathbb{N}$, and
+we choose an element in each of them. In this way we get an orthonormal basis of $L^2(m)$ that consists of the function $1$ and of functions
+$f_{n,k}$ with $n\in\mathbb{N}$ and $k\in\mathbb{Z}$ such that
 
 $$
 U1=1\qquad\text{and}\qquad Uf_{n,k}=f_{n,k+1} .
@@ -236,7 +256,7 @@ The space $L^2(\varrho^{\mathbb{Z}})$ has an orthonormal basis with the same pro
 one of these bases to the other one takes one Koopman operator to the other one.
 :::
 
-The entropy tells these shifts apart.
+The entropy tells Bernoulli shifts apart whose Koopman operators are unitarily equivalent.
 
 :::{prf:corollary} Bernoulli shifts that are not isomorphic
 :label: cor-nonisomorphic-bernoulli-shifts
@@ -259,20 +279,37 @@ it is separable, because the linear combinations of the indicator functions of t
 
 For instance the two-sided Bernoulli shifts with two and with three letters of equal probability have the entropies $\log2$ and $\log3$, and
 so they are not isomorphic modulo null sets. Conversely two-sided Bernoulli shifts with the same entropy are isomorphic modulo null sets if
-their bases are standard Borel spaces: compare {prf:ref}`thm-ornstein`.
+their bases are standard Borel spaces: compare {prf:ref}`thm-ornstein`. For one-sided shifts this converse fails. If the number of the
+letters is finite and every letter has positive probability, then an isomorphism preserves the number of the preimages of almost every
+point.
 
-For one-sided shifts this converse fails. The one-sided Bernoulli shifts with the probabilities $\frac12,\frac18,\frac18,\frac18,\frac18$
-and $\frac14,\frac14,\frac14,\frac14$ both have the entropy $2\log2$. Every point has five preimages for the first shift and four for the
-second one. A one-sided Bernoulli shift with finitely many letters of positive probability maps null sets to null sets, because
-$\nu^{\mathbb{N}}(\{x:(a,x_0,x_1,\dots)\in N\})\leq\nu(\{a\})^{-1}\nu^{\mathbb{N}}(N)$ for every letter $a$ and every measurable set $N$. So
-for almost every point all preimages belong to a given conull set, and an isomorphism modulo null sets preserves the number of the preimages
-of almost every point. Hence the two shifts are not isomorphic modulo null sets.
+:::{prf:example} One-sided Bernoulli shifts with the same entropy
+:label: ex-one-sided-bernoulli-shifts-with-the-same-entropy
+
+The one-sided Bernoulli shifts with the probabilities $\frac12,\frac18,\frac18,\frac18,\frac18$ and $\frac14,\frac14,\frac14,\frac14$ of the
+letters both have the entropy $2\log2$. They are not isomorphic modulo null sets.
+:::
+
+:::{prf:proof}
+The entropies are given by {prf:ref}`thm-entropy-of-bernoulli-shifts`. Let $A$ be a finite set, let $\nu$ be a probability measure on $A$
+with $\nu(\{a\})>0$ for all $a\in A$, and let $m=\nu^{\mathbb{N}}$. The preimages of $x\in A^{\mathbb{N}}$ under $\sigma$ are the $|A|$
+sequences $ax=(a,x_0,x_1,\dots)$ with $a\in A$. Let $N\subseteq A^{\mathbb{N}}$ be a null set, let $a\in A$, and let $M$ be the set of the
+sequences $x$ with $ax\in N$. The set $\{x:x_0=a\}\cap\sigma^{-1}(M)$ is contained in $N$. Its measure is $\nu(\{a\})\,m(M)$, because $x_0$
+and $\sigma(x)$ are independent and $\sigma$ preserves $m$. So $m(M)=0$. Hence for almost every $x$ no preimage of $x$ belongs to $N$.
+
+Suppose that $\varphi\colon X_0\to Y_0$ is an isomorphism modulo null sets from the first shift to the second one. Since
+$\varphi\circ\sigma=\sigma\circ\varphi$ on $X_0$ and $\varphi$ is bijective, it takes the preimages of $x\in X_0$ that belong to $X_0$
+bijectively to the preimages of $\varphi(x)$ that belong to $Y_0$. By what has been shown, applied to the complements of $X_0$ and $Y_0$,
+almost every $x\in X_0$ has five preimages in $X_0$, and almost every $y\in Y_0$ has four preimages in $Y_0$. Since $\varphi$ and
+$\varphi^{-1}$ take null sets to null sets, there is $x\in X_0$ for which $x$ has five preimages in $X_0$ and $\varphi(x)$ has four in
+$Y_0$. This is a contradiction.
+:::
 
 (sec-bm-markov)=
 ## Markov measures
 
-In a Markov chain the next letter depends on the present one, but not on the letters before it. The shift preserves the distribution of the
-chain if the letter at the time $1$ has the same distribution as the letter at the time $0$.
+In a Markov chain the distribution of the next letter depends on the present letter, but not on the letters before it. The shift preserves
+the distribution of the chain if the letter at the time $1$ has the same distribution as the letter at the time $0$.
 
 :::{prf:proposition} Markov chains and the shift
 :label: prop-markov-chains-and-the-shift
@@ -289,7 +326,7 @@ every $b\in S$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`ex-kernels`(3) the numbers $p_{ab}$ belong to a probability kernel $\kappa$ from $S$ to $S$ with $\kappa(a)(\{b\})=p_{ab}$. By
+By {prf:ref}`ex-kernels`(3) there is a probability kernel $\kappa$ from $S$ to $S$ with $\kappa(a)(\{b\})=p_{ab}$. By
 {prf:ref}`cor-existence-of-markov-chains` there is a Markov chain $\xi_0,\xi_1,\dots$ with this transition kernel for which $\xi_0$ has the
 distribution $(\pi_a)$. Let $m$ be the distribution of the sequence. For $n=0$ the formula holds. If it holds for $n$, then the definition
 of a Markov chain gives
@@ -306,8 +343,9 @@ $\sigma$-algebra of $S^{\mathbb{N}}$. So the measure is unique ({prf:ref}`thm-un
 
 For $a_0,\dots,a_n\in S$ the set of the sequences $x$ with $\sigma(x)_0=a_0,\dots,\sigma(x)_n=a_n$ is the disjoint union over $b\in S$ of
 the sets of the $x$ with $x_0=b$, $x_1=a_0,\dots,x_{n+1}=a_n$. So its measure is
-$\big(\sum_b\pi_bp_{ba_0}\big)p_{a_0a_1}\cdots p_{a_{n-1}a_n}$. If the condition holds, then the image of $m$ under $\sigma$ satisfies the
-same formula as $m$, and it is $m$ by the uniqueness. If $m$ is invariant, then the case $n=0$ is the condition.
+$\big(\sum_b\pi_bp_{ba_0}\big)p_{a_0a_1}\cdots p_{a_{n-1}a_n}$. If the condition holds, then this is the measure that $m$ gives to the set
+of the sequences that begin with $a_0,\dots,a_n$. So the image of $m$ under $\sigma$ satisfies the formula, and it is $m$ by the uniqueness.
+If $m$ is invariant, then the case $n=0$ is the condition.
 :::
 
 :::{prf:definition} Markov measures
@@ -330,14 +368,19 @@ for all $c\in\mathbb{Z}$, $n\in\mathbb{N}$, and $a_0,\dots,a_n\in S$. If $S$ is 
 distribution, and only one if $P$ is irreducible ({prf:ref}`thm-stationary-distributions`). If all rows of $P$ are equal to $\pi$, then the
 Markov shifts are the Bernoulli shifts with the base $(S,\pi)$.
 
-For a probability distribution $q=(q_a)_{a\in S}$ let $H(q)=\sum_a\varphi(q_a)\in[0,\infty]$, and let $P_a=(p_{ab})_{b\in S}$ be the row of
-$P$ with the index $a$. Each new letter adds the mean entropy of the rows.
+Each new letter adds the mean of the entropies of the rows of $P$ to the entropy of the initial word.
 
 :::{prf:lemma} Entropy of the initial words
 :label: lem-entropy-of-initial-words-of-a-markov-chain
 
-Let $m$ be the one-sided Markov measure of $(\pi,P)$ on $S^{\mathbb{N}}$, for a nonempty countable set $S$. For every $n\in\mathbb{N}$ the
-partition of $S^{\mathbb{N}}$ according to the first $n+1$ letters $(x_0,\dots,x_n)$ has the entropy
+Let $S$ be a nonempty countable set, and let $m$ be the one-sided Markov measure of $(\pi,P)$ on $S^{\mathbb{N}}$. Let
+
+$$
+H(\pi)=-\sum_{a\in S}\pi_a\log\pi_a\qquad\text{and}\qquad H(P_a)=-\sum_{b\in S}p_{ab}\log p_{ab}\qquad(a\in S)
+$$
+
+be the entropies in $[0,\infty]$ of the stationary distribution and of the rows $P_a=(p_{ab})_{b\in S}$ of $P$. For every $n\in\mathbb{N}$
+the partition of $S^{\mathbb{N}}$ according to the first $n+1$ letters $(x_0,\dots,x_n)$ has the entropy
 
 $$
 H(\pi)+n\sum_{a\in S}\pi_aH(P_a)\in[0,\infty] .
@@ -347,7 +390,7 @@ $$
 :::{prf:proof}
 For $w=(a_0,\dots,a_n)\in S^{n+1}$ let $m(w)$ be the measure of the set of the sequences that begin with $w$, and let
 $H_n=\sum_{w\in S^{n+1}}\varphi(m(w))$. Then $H_0=H(\pi)$. By {prf:ref}`lem-entropy-function`(2) we have
-$\varphi(m(w)p_{a_nb})=m(w)\varphi(p_{a_nb})+p_{a_nb}\varphi(m(w))$ for $b\in S$. We take the sum over $b$ and over $w$, and get
+$\varphi(m(w)p_{a_nb})=m(w)\varphi(p_{a_nb})+p_{a_nb}\varphi(m(w))$ for $b\in S$. The sum over $b\in S$ and over $w$ is
 
 $$
 H_{n+1}=\sum_{w\in S^{n+1}}m(w)H(P_{a_n})+H_n=\sum_{a\in S}\pi_aH(P_a)+H_n ,
@@ -355,6 +398,27 @@ $$
 
 because the set of the sequences with $x_n=a$ has the measure $\pi_a$, by the invariance of $m$. The claim follows by induction.
 :::
+
+:::{prf:theorem} Entropy of Markov shifts with countably many letters
+:label: thm-entropy-of-markov-shifts-with-countably-many-letters
+
+Let $S$ be a nonempty countable set, and let $m$ and $\hat m$ be the one-sided and the two-sided Markov measure of $(\pi,P)$ on
+$S^{\mathbb{N}}$ and on $S^{\mathbb{Z}}$. If $-\sum_a\pi_a\log\pi_a<\infty$, then
+
+$$
+h_m(\sigma)=h_{\hat m}(\sigma)=-\sum_{a,b\in S}\pi_ap_{ab}\log p_{ab}\leq-\sum_{a\in S}\pi_a\log\pi_a .
+$$
+:::
+
+:::{prf:proof}
+Let $H(\pi)$ and $H(P_a)$ be as in {prf:ref}`lem-entropy-of-initial-words-of-a-markov-chain`, and let $K=\sum_a\pi_aH(P_a)$. By the lemma
+the partition according to the first two letters has the entropy $H(\pi)+K$. Both letters have the distribution $\pi$, and so this is at
+most $2H(\pi)$ ({prf:ref}`cor-subadditivity-of-entropy`). Hence $K\leq H(\pi)<\infty$. By {prf:ref}`thm-entropy-of-shift-invariant-measures`
+the numbers $h_m(\sigma)$ and $h_{\hat m}(\sigma)$ are the limit of the entropies of the partitions according to the first $n+1$ letters,
+divided by $n+1$. By the lemma these quotients are $\frac{H(\pi)+nK}{n+1}$, and they converge to $K$.
+:::
+
+For a finite set of letters the condition is always satisfied.
 
 :::{prf:theorem} Entropy of Markov shifts
 :label: thm-measure-entropy-of-markov-shifts
@@ -367,22 +431,17 @@ $$
 :::
 
 :::{prf:proof}
-Let $K=\sum_a\pi_aH(P_a)$. This is the right-hand side, and it is finite. Since $H(\pi)<\infty$,
-{prf:ref}`thm-entropy-of-shift-invariant-measures` says that $h_m(\sigma)$ is the limit of the entropies of the partitions according to the
-first $n+1$ letters, divided by $n+1$. By {prf:ref}`lem-entropy-of-initial-words-of-a-markov-chain` these are the numbers
-$\frac1{n+1}(H(\pi)+nK)$, and their limit is $K$.
+The sum $-\sum_a\pi_a\log\pi_a$ is finite, and so this is a case of {prf:ref}`thm-entropy-of-markov-shifts-with-countably-many-letters`.
 :::
 
-The two-sided Markov shift of $(\pi,P)$ has the same entropy by {prf:ref}`thm-entropy-of-the-two-sided-extension`. The proof uses only that
-$H(\pi)<\infty$. So the formula also holds for a countable set $S$ if $H(\pi)<\infty$. The right-hand side is finite in this case, because
-$H(\pi)+K$ is the entropy of the partition according to the first two letters, which is at most $2H(\pi)$ by
-{prf:ref}`cor-subadditivity-of-entropy`.
+By the same theorem the two-sided Markov shift of $(\pi,P)$ has the same entropy.
 
 (sec-bm-perron-frobenius)=
 ## Positive eigenvectors of irreducible matrices
 
-By {prf:ref}`thm-perron-frobenius-nonnegative` the spectral radius $r(T)$ of a nonnegative matrix $T$ is an eigenvalue with a nonnegative
-eigenvector. If $T$ is irreducible, then more is true.
+By {prf:ref}`thm-perron-frobenius-nonnegative` the spectral radius $r(T)$ of a nonnegative matrix $T$ is an eigenvalue, and it has an
+eigenvector with nonnegative entries. If $T$ is irreducible, then the entries of this eigenvector are positive, and it is unique up to a
+factor.
 
 :::{prf:theorem} Perron–Frobenius theorem for irreducible matrices
 :label: thm-perron-frobenius-for-irreducible-matrices
@@ -413,21 +472,21 @@ follows from (1) and (2) for the transposed matrix.
 :::
 
 The irreducibility cannot be omitted. For the matrix with the rows $(1,1)$ and $(0,1)$ the eigenvectors for $r(T)=1$ are the multiples of
-the first unit vector, and none of them has positive entries.
+the first unit vector, and none of them has only positive entries.
 
 (sec-bm-parry)=
 ## The Parry measure
 
-Let $T$ be an irreducible matrix with entries in $\{0,1\}$. Among all Markov chains whose transitions are allowed by $T$, there is one in
-which all allowed words of a given length with the same first and the same last letter have the same probability. It is found from the
-positive eigenvectors.
+Let $T$ be an irreducible matrix with entries in $\{0,1\}$. There is a stationary Markov chain in which exactly the transitions that $T$
+allows have positive probability, and in which all allowed words of a given length with the same first and the same last letter have the
+same probability. It is found from the positive eigenvectors.
 
 :::{prf:proposition} The Markov chain of an irreducible matrix
 :label: prop-markov-chain-of-an-irreducible-matrix
 
 Let $A$ be a finite nonempty set, let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, and let $\lambda=r(T)$.
-Let $v=(v_a)$ be a vector and $u=(u_a)$ a row, both with positive entries, such that $Tv=\lambda v$, $uT=\lambda u$, and $\sum_au_av_a=1$.
-Let
+Let $v=(v_a)$ be a vector and $u=(u_a)$ a row, both with positive entries, such that $Tv=\lambda v$, $uT=\lambda u$, and $\sum_au_av_a=1$;
+by {prf:ref}`thm-perron-frobenius-for-irreducible-matrices` there are such $u$ and $v$. Let
 
 $$
 \pi_a=u_av_a\qquad\text{and}\qquad p_{ab}=\frac{t_{ab}v_b}{\lambda v_a}\qquad(a,b\in A) .
@@ -444,9 +503,9 @@ $$
 \sum_bp_{ab}=\frac{(Tv)_a}{\lambda v_a}=1\qquad\text{and}\qquad\sum_a\pi_ap_{ab}=\frac1\lambda\sum_au_at_{ab}v_b=\frac{(uT)_bv_b}\lambda=\pi_b .
 $$
 
-The other claims on the signs and on the sum of the numbers $\pi_a$ are clear. If $u'$ and $v'$ are another choice, then $u'=cu$ and $v'=dv$
-with $c,d>0$ by {prf:ref}`thm-perron-frobenius-for-irreducible-matrices`, and $cd=1$ by the normalisation. The factors cancel in the
-formulas.
+The sum of the numbers $\pi_a$ is $1$ by assumption, and the claims on the signs hold because $\lambda$ and all entries of $u$ and $v$ are
+positive. If $u'$ and $v'$ are another choice, then $u'=cu$ and $v'=dv$ with $c,d>0$ by
+{prf:ref}`thm-perron-frobenius-for-irreducible-matrices`, and $cd=1$ by the normalisation. The factors cancel in the formulas.
 :::
 
 :::{prf:definition} Parry measure
@@ -480,17 +539,31 @@ $$
 The last product is $1$ if the word is admissible, and $0$ otherwise.
 :::
 
-By {prf:ref}`prop-two-sided-extension-of-an-invariant-measure` the two-sided Parry measure $\hat m$ has the same values on the sets
-$\{x:x_c=a_0,\dots,x_{c+n}=a_n\}$ with $c\in\mathbb{Z}$. The complement of $X_T^+$ in $A^{\mathbb{N}}$ is a countable union of null sets,
-namely of the sets of the sequences with $x_n=a$ and $x_{n+1}=b$ for some $n$ and some $a,b\in A$ with $t_{ab}=0$. So $m(X_T^+)=1$, and in
-the same way $\hat m(X_T)=1$. We regard $m$ and $\hat m$ also as measures on $X_T^+$ and on $X_T$. There they give every nonempty open set a
-positive measure, because such a set contains a nonempty set that is described by an admissible word in finitely many successive
-coordinates.
+By {prf:ref}`prop-two-sided-extension-of-an-invariant-measure` the two-sided Parry measure has the same values on the sets
+$\{x:x_c=a_0,\dots,x_{c+n}=a_n\}$ with $c\in\mathbb{Z}$.
+
+:::{prf:proposition} The Parry measure on the topological Markov shift
+:label: prop-parry-measure-on-the-topological-markov-shift
+
+Let $T$ be an irreducible matrix with entries in $\{0,1\}$ and with rows and columns indexed by a finite nonempty set $A$, and let $m$ and
+$\hat m$ be the one-sided and the two-sided Parry measure of $T$. Then $m(X_T^+)=1$ and $\hat m(X_T)=1$.
+:::
+
+:::{prf:proof}
+Let $T=(t_{ab})_{a,b\in A}$. The complement of $X_T^+$ in $A^{\mathbb{N}}$ is the union of the countably many sets $\{x:x_n=a,\,x_{n+1}=b\}$
+with $n\in\mathbb{N}$ and $t_{ab}=0$. By the invariance of $m$ and {prf:ref}`prop-markov-chains-and-the-shift` such a set has the measure
+$\pi_ap_{ab}$, which is $0$ by {prf:ref}`prop-markov-chain-of-an-irreducible-matrix`. By
+{prf:ref}`prop-two-sided-extension-of-an-invariant-measure` the same holds for $\hat m$ and the sets with $n\in\mathbb{Z}$, whose union is
+the complement of $X_T$ in $A^{\mathbb{Z}}$.
+:::
+
+So $m$ and $\hat m$ are also regarded as measures on $X_T^+$ and on $X_T$. There they give every nonempty open set a positive measure,
+because such a set contains a nonempty set that is described by an admissible word in finitely many successive coordinates.
 
 :::{prf:theorem} Entropy of the Parry measure
 :label: thm-entropy-of-the-parry-measure
 
-Let $T$ be an irreducible matrix with entries in $\{0,1\}$ and with rows and columns indexed by a finite nonempty set, and let $m$ and
+Let $T$ be an irreducible matrix with entries in $\{0,1\}$ and with rows and columns indexed by a finite nonempty set $A$, and let $m$ and
 $\hat m$ be the one-sided and the two-sided Parry measure of $T$. Then
 
 $$
@@ -501,15 +574,15 @@ $$
 :::{prf:proof}
 Let $\lambda$, $u$, and $v$ be as in {prf:ref}`prop-markov-chain-of-an-irreducible-matrix`, and let $c$ be the largest of the numbers
 $|\log(u_av_b)|$ with $a,b\in A$. For $w=(a_0,\dots,a_n)\in A^{n+1}$ let $m(w)$ be the measure of the set of the sequences that begin with
-$w$. If $m(w)>0$, then $-\log m(w)=n\log\lambda-\log(u_{a_0}v_{a_n})$ by {prf:ref}`prop-cylinders-of-the-parry-measure`. We multiply by
-$m(w)$, take the sum over $w$, and get
+$w$. If $m(w)>0$, then $-\log m(w)=n\log\lambda-\log(u_{a_0}v_{a_n})$ by {prf:ref}`prop-cylinders-of-the-parry-measure`. We multiply this
+equation by $m(w)$ and take the sum over $w$. Since the numbers $m(w)$ have the sum $1$, we get
 
 $$
 \Big|-\sum_{w\in A^{n+1}}m(w)\log m(w)-n\log\lambda\Big|\leq c .
 $$
 
-We divide by $n+1$ and let $n\to\infty$. By {prf:ref}`thm-entropy-of-shift-invariant-measures` the limit is
-$h_m(\sigma)=h_{\hat m}(\sigma)=\log\lambda$.
+We divide by $n+1$ and let $n\to\infty$. By {prf:ref}`thm-entropy-of-shift-invariant-measures` the first term converges to
+$h_m(\sigma)=h_{\hat m}(\sigma)$, and so both numbers are $\log\lambda$.
 :::
 
 By {prf:ref}`thm-entropy-of-markov-shifts` the number $\log r(T)$ is also the topological entropy of the shift on $X_T^+$ and on $X_T$. So
@@ -524,8 +597,8 @@ $h_\mu(f)=h(f,X)$.
 :::
 
 For a subshift over a finite alphabet the entropy of every invariant measure is at most the topological entropy
-({prf:ref}`cor-measure-entropy-of-subshifts`). So a measure of maximal entropy of a subshift is an invariant measure whose entropy is as
-large as possible, if there is a measure of maximal entropy.
+({prf:ref}`cor-measure-entropy-of-subshifts`). So if a subshift has a measure of maximal entropy, then the measures of maximal entropy are
+exactly the invariant probability measures whose entropy is as large as possible.
 
 :::{prf:corollary} The Parry measure has maximal entropy
 :label: cor-parry-measure-has-maximal-entropy
@@ -535,19 +608,40 @@ of $T$ is a measure of maximal entropy of the shift on $X_T$.
 :::
 
 :::{prf:proof}
-Let $\hat m$ be the Parry measure. By {prf:ref}`prop-cylinders-of-the-parry-measure` and the invariance the sets
-$\{x\in A^{\mathbb{Z}}:x_n=a,\,x_{n+1}=b\}$ with $n\in\mathbb{Z}$ and $t_{ab}=0$ are null sets, and the complement of $X_T$ is their union.
-So $\hat m(X_T)=1$. The shift of $A^{\mathbb{Z}}$ with $\hat m$ and its restriction to $X_T$ are isomorphic modulo null sets by the identity
-map of $X_T$, and so they have the same entropy ({prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`). It is $\log r(T)$ by
-{prf:ref}`thm-entropy-of-the-parry-measure`, and $h(\sigma,X_T)=\log r(T)$ by {prf:ref}`thm-entropy-of-markov-shifts`.
+Let $\hat m$ be the Parry measure. By {prf:ref}`prop-parry-measure-on-the-topological-markov-shift` the identity map of $X_T$ is an
+isomorphism modulo null sets from the shift of $A^{\mathbb{Z}}$ with $\hat m$ to its restriction to $X_T$. So both have the same entropy
+({prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`). It is $\log r(T)$ by {prf:ref}`thm-entropy-of-the-parry-measure`, and
+$h(\sigma,X_T)=\log r(T)$ by {prf:ref}`thm-entropy-of-markov-shifts`.
 :::
 
-In the same way the one-sided Parry measure of $T$ is a measure of maximal entropy of the shift on $X_T^+$. Together with
-{prf:ref}`cor-measure-entropy-of-subshifts` this shows that $\log r(T)$ is the largest entropy of an invariant Borel probability measure on
-$X_T$ and also on $X_T^+$.
+Together with the bound for the invariant measures of subshifts this determines the largest entropy of an invariant measure, on the
+one-sided and on the two-sided topological Markov shift.
+
+:::{prf:corollary} Largest entropy on a topological Markov shift
+:label: cor-largest-entropy-on-a-topological-markov-shift
+
+Let $T$ be an irreducible matrix with entries in $\{0,1\}$ and with rows and columns indexed by a finite nonempty set. Every Borel
+probability measure $m$ on $X_T^+$ or on $X_T$ that is invariant under the shift satisfies
+
+$$
+h_m(\sigma)\leq\log r(T) .
+$$
+
+There is equality for the one-sided Parry measure on $X_T^+$ and for the two-sided Parry measure on $X_T$.
+:::
+
+:::{prf:proof}
+The sets $X_T^+$ and $X_T$ are subshifts ({prf:ref}`prop-markov-shifts-are-subshifts`), and the topological entropy of the shift on them is
+$\log r(T)$ ({prf:ref}`thm-entropy-of-markov-shifts`). So the inequality is {prf:ref}`cor-measure-entropy-of-subshifts`. By
+{prf:ref}`prop-parry-measure-on-the-topological-markov-shift` the identity maps of $X_T^+$ and of $X_T$ are isomorphisms modulo null sets
+from the shifts of all sequences with the Parry measures to their restrictions. So the restrictions have the entropy $\log r(T)$ by
+{prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant` and {prf:ref}`thm-entropy-of-the-parry-measure`.
+:::
 
 (sec-bm-examples)=
 ## Examples
+
+With two letters all these measures and their entropies can be written down.
 
 :::{prf:example} Markov measures with two letters
 :label: ex-markov-measures-with-two-letters
@@ -589,59 +683,66 @@ $\sum_au_av_a=1$. The formulas of {prf:ref}`prop-markov-chain-of-an-irreducible-
 (3) Here $r(T)=2$, and the vectors with equal entries are eigenvectors. So all $p_{ab}$ and $\pi_a$ are $\frac12$.
 :::
 
-By (1) with $t=1$ the Markov measures on the golden mean shift have the entropies $\frac{\varphi(s)+\varphi(1-s)}{1+s}$. By
-{prf:ref}`cor-parry-measure-has-maximal-entropy` the largest one among these numbers is $\log\lambda$, for $s=\lambda^{-2}$. For $s=\frac12$
-the entropy is $\frac23\log2\approx0.462$, and $\log\lambda\approx0.481$.
+By item (1) of the example with $t=1$ the Markov measures on the golden mean shift have the entropies $\frac{\varphi(s)+\varphi(1-s)}{1+s}$
+with $0\leq s\leq1$. By {prf:ref}`cor-largest-entropy-on-a-topological-markov-shift` the largest one among these numbers is
+$\log\lambda\approx0.481$, which belongs to $s=\lambda^{-2}$. For $s=\frac12$ the entropy is $\frac23\log2\approx0.462$.
 
 % history
 
 In 1948 Shannon defined the entropy of a source that is described by a Markov process with finitely many states as the mean value
-$-\sum_{i,j}P_ip_i(j)\log p_i(j)$, where $P_i$ are the probabilities of the states and $p_i(j)$ the transition probabilities (Section 7, p.
-396 of {cite}`Shannon1948`). The paper also has the transition probabilities of the Parry measure. For a discrete channel with finitely many
-states, whose symbols may have different durations, Shannon gives the transition probabilities for which the entropy per unit of time is as
-large as possible and equal to the capacity of the channel, in terms of a solution of a system of linear equations (Theorem 8, p. 400 of
-{cite}`Shannon1948`). If all durations are $1$, then these equations say that the solution is an eigenvector, the capacity is the logarithm
-of the eigenvalue, and the transition probabilities are those of {prf:ref}`prop-markov-chain-of-an-irreducible-matrix`.
+$-\sum_{i,j}P_ip_i(j)\log p_i(j)$, where $P_i$ is the probability of the state $i$ and $p_i(j)$ the probability that the symbol $j$ is
+produced in this state, and added that this is $-\sum_ip_i\log p_i$ if successive symbols are independent and have the probabilities $p_i$
+(Section 7, p. 396 of {cite}`Shannon1948`). The paper also has the transition probabilities of the Parry measure. For a discrete channel
+with finitely many states, whose symbols may have different durations, Shannon gives the transition probabilities for which the entropy per
+unit of time is as large as possible and equal to the capacity of the channel, in terms of a solution of a system of linear equations
+(Theorem 8, p. 400 of {cite}`Shannon1948`). If all durations are $1$, then these equations say that the solution is an eigenvector, the
+capacity is the logarithm of the eigenvalue, and the transition probabilities are those of
+{prf:ref}`prop-markov-chain-of-an-irreducible-matrix`.
 
 Whether the two-sided Bernoulli shifts with two and with three letters of equal probability are isomorphic was an open question of ergodic
-theory, which Ornstein ascribes to the lectures of Halmos (p. 338 of {cite}`Ornstein1970`). That their Koopman operators are unitarily
-equivalent was known in 1943, according to Walters, whose book shows it by the orthonormal basis that is used on this page (pp. 65–66 of
-{cite}`Walters1982`). Kolmogorov answered the question in 1958 with the entropy, for which the note gives the value $-\sum p_i\log p_i$ for
-countably many letters and every value in $(0,\infty]$ (§ 3, pp. 863–864 of {cite}`Kolmogorov1958`). The proof that the entropy is well
-defined for these shifts was completed in 1959 (pp. 754–755 of {cite}`Kolmogorov1959`); compare the History of
-[](#sec-kolmogorov-sinai-entropy). In 1959 Meshalkin proved that two-sided Bernoulli shifts with the same entropy are isomorphic if all
-probabilities of both have the form $p^{-k}$ with integers $k\geq0$ and one integer $p$. The example of the paper has the probabilities
-$\frac14,\frac14,\frac14,\frac14$ and $\frac12,\frac18,\frac18,\frac18,\frac18$ (Theorem 2 and the text before it, p. 41 of
-{cite}`Meshalkin1959`); as was shown above, the one-sided shifts with these probabilities are not isomorphic. Ornstein also reports on a
-paper of Blum and Hanson, with a similar condition on the probabilities, and on a theorem of Sinai, by which of two Bernoulli shifts with
-the same entropy each is a factor of the other one (p. 338 of {cite}`Ornstein1970`). We have not seen these two papers. In 1970 Ornstein
-proved that two-sided Bernoulli shifts with finitely many letters are isomorphic if they have the same entropy (p. 337 of
-{cite}`Ornstein1970`).
+theory, which Ornstein ascribes to the lectures of Halmos (p. 338 of {cite}`Ornstein1970`). That the Koopman operators of any two Bernoulli
+shifts are unitarily equivalent was known in 1943, according to Walters, whose book indicates a proof by an orthonormal basis of the kind
+that is used on this page (pp. 65–66 of {cite}`Walters1982`). Kolmogorov answered the question in 1958 with the entropy, for which the note
+gives the value $-\sum p_i\log p_i$ for countably many letters and every value in $(0,\infty]$ (§ 3, pp. 863–864 of {cite}`Kolmogorov1958`).
+The proof that this number is an invariant of these shifts was completed in 1959 (pp. 754–755 of {cite}`Kolmogorov1959`); compare the
+History of [](#sec-kolmogorov-sinai-entropy).
 
-In the book of Walters the entropy of the Bernoulli shifts and of the Markov shifts with finitely many letters is an application of the
+In 1959 Meshalkin proved that two-sided Bernoulli shifts with finitely many letters and with the same entropy are isomorphic if all
+probabilities of both have the form $p^{-k}$ with integers $k$ and one integer $p$. The example of the paper has the probabilities
+$\frac14,\frac14,\frac14,\frac14$ and $\frac12,\frac18,\frac18,\frac18,\frac18$ (Theorem 2 and the text before it, p. 41 of
+{cite}`Meshalkin1959`); compare {prf:ref}`ex-one-sided-bernoulli-shifts-with-the-same-entropy` for the one-sided shifts with these
+probabilities. Ornstein also reports on a paper of Blum and Hanson, with a similar condition on the probabilities, and on a theorem of
+Sinai, by which of two Bernoulli shifts with the same entropy each is a factor of the other one (p. 338 of {cite}`Ornstein1970`). We have
+not seen these two papers. In 1970 Ornstein proved that two-sided Bernoulli shifts with finitely many letters are isomorphic if they have
+the same entropy (p. 337 of {cite}`Ornstein1970`). Walters's book states this for all bases that are Lebesgue spaces (Theorem 4.28, p. 105
+of {cite}`Walters1982`).
+
+In the same book the entropy of the Bernoulli shifts and of the Markov shifts with finitely many letters is an application of the
 Kolmogorov–Sinai theorem, for Markov shifts under the assumption that all $\pi_a$ are positive (Theorems 4.26 and 4.27, pp. 102–103, and p.
 22 of {cite}`Walters1982`). The one-sided shifts are mentioned there. The book also shows that the Bernoulli shift with the base $(0,1]$ has
 infinite entropy (p. 103 of {cite}`Walters1982`), and it remarks that the entropy of a two-sided Bernoulli shift with an arbitrary base is
 finite if and only if the base has a countable partition of finite entropy that generates its $\sigma$-algebra modulo null sets (p. 105 of
-{cite}`Walters1982`). For Bernoulli actions of amenable groups the entropy is determined in the book of Kerr and Li (Theorem 9.9, p. 201 of
-{cite}`KerrLi2016`).
+{cite}`Walters1982`). The book of Kerr and Li determines the entropy of the Bernoulli actions of countable amenable groups (Theorem 9.9 and
+the text after it, p. 201 of {cite}`KerrLi2016`).
 
-The measure of {prf:ref}`def-parry-measure` is the only measure of maximal entropy of the shift on $X_T$. Walters's book, which calls it the
-Parry measure, proves this together with {prf:ref}`cor-parry-measure-has-maximal-entropy` (Theorem 8.10, pp. 194–196 of
-{cite}`Walters1982`), and before that the case of the full shift, where the only measure of maximal entropy is the Bernoulli measure with
-equal probabilities (Theorem 8.9, p. 194 of {cite}`Walters1982`). Marcus states the same for the edge shifts of irreducible digraphs, and
-writes that the construction of the measure is effectively due to Shannon and the uniqueness to a paper of Parry of 1964 (p. 446, with
-Theorem 19 of {cite}`Marcus2023`). In this paper Parry considered stochastic processes with finitely many states and the growth rate of the
-number of their words of positive probability (pp. 62–63 of {cite}`Parry1964`); we have not seen the part on the measure. The history of the
-Perron–Frobenius theorem is told on [](#sec-topological-entropy-of-shifts). Walters's book quotes, for irreducible matrices, that the
-largest eigenvalue is simple and has a positive eigenvector on each side (Theorem 0.16, p. 16 of {cite}`Walters1982`).
+The two-sided Parry measure is the only measure of maximal entropy of the shift on $X_T$. Walters's book proves this together with
+{prf:ref}`cor-parry-measure-has-maximal-entropy`, calls the measure the Parry measure, and ascribes the theorem to Parry (Theorem 8.10 and
+the text before it, pp. 194–196 of {cite}`Walters1982`); before that it treats the full shift, where the only measure of maximal entropy is
+the Bernoulli measure with equal probabilities (Theorem 8.9, p. 194 of {cite}`Walters1982`). Marcus states the same for the edge shifts of
+irreducible digraphs, and writes that the construction of the measure is effectively due to Shannon and the uniqueness to a paper of Parry
+of 1964 (p. 446, with Theorem 19 of {cite}`Marcus2023`). In this paper Parry considered stochastic processes with finitely many states and
+the growth rate of the number of their words of positive probability (pp. 62–63 of {cite}`Parry1964`); we have not seen the part on the
+measure. The history of the Perron–Frobenius theorem is told on [](#sec-topological-entropy-of-shifts). Walters's book quotes, for
+irreducible matrices, that the largest eigenvalue is simple and has a positive eigenvector on each side (Theorem 0.16, p. 16 of
+{cite}`Walters1982`).
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The files on entropy are in the directory
 `TauCeti/Dynamics/Ergodic/MeasureEntropy`: independent iterates in `Independent.lean`, Bernoulli shifts with countably many letters in
 `Bernoulli.lean`, Markov shifts in `Markov.lean`, and the Parry measure in `Parry.lean` and `Parry/TwoSided.lean`. A Markov chain is given
-there by a probability measure and a kernel on a countable space, and the Parry measure by a root with a positive left and a positive right
-eigenvector that need not be normalised; the irreducibility is only used for the existence and the uniqueness of these data. For irreducible
-matrices the positive eigenvectors are in `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`. The Bernoulli shifts with an
-arbitrary base and their Koopman operators are not formalised in these files.
+there by a probability measure and a kernel on a countable space, and the Parry measure by an eigenvalue with a positive left and a positive
+right eigenvector that need not be normalised; the irreducibility is only used for the existence and the uniqueness of these data. For
+irreducible matrices the positive eigenvectors are in `TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean`. The entropy of
+Bernoulli shifts with an arbitrary base and of Markov shifts with infinitely many letters, the Koopman operators of Bernoulli shifts, and
+{prf:ref}`ex-one-sided-bernoulli-shifts-with-the-same-entropy` are not formalised in these files.

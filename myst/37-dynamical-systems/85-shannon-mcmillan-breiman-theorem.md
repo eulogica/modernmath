@@ -1,18 +1,21 @@
 (sec-shannon-mcmillan-breiman-theorem)=
 # The Shannon–McMillan–Breiman theorem
 
-The Shannon–McMillan–Breiman theorem gives the probability of a typical long sequence of observations of an ergodic map: after $n$ steps it
-is $e^{-n(h+o(1))}$, where $h$ is the entropy of the map with respect to the finite partition that is observed. The map preserves a
-probability measure, and the statement holds for almost every starting point. For example, toss a coin that shows heads with the probability
-$\frac14$ and tails with the probability $\frac34$. In a long sequence of $n$ tosses about a quarter are heads, and so the sequence that
-occurs has a probability of about $(\frac14)^{n/4}(\frac34)^{3n/4}=e^{-nh}$ with $h=\frac14\log4+\frac34\log\frac43\approx0.562$. There are
-only about $e^{nh}$ such sequences among the $2^n$ possible ones, but nearly all of the probability belongs to them. The single most
-probable sequence, without any heads, is not one of them.
+The Shannon–McMillan–Breiman theorem says that for an ergodic map that preserves a probability measure, and for almost every starting point,
+the probability of the observed sequence decreases with its length at an exponential rate, which is the entropy of the map with respect to
+the observed finite partition.
+
+For example, toss a coin that shows heads with the probability $\frac14$ and tails with the probability $\frac34$. In a long sequence of $n$
+tosses about a quarter are heads. So the sequence that occurs has, up to a factor $e^{o(n)}$, the probability
+$(\frac14)^{n/4}(\frac34)^{3n/4}=e^{-nh}$ with $h=\frac14\log4+\frac34\log\frac43\approx0.562$. There are only about $e^{nh}$ such sequences
+among the $2^n$ possible ones, but nearly all of the probability belongs to them. The single most probable sequence, without any heads, is
+not one of them.
 
 This page contains, as its main results, the Shannon–McMillan–Breiman theorem for ergodic maps and finite partitions, with convergence
 almost everywhere and in $L^1$ ({prf:ref}`thm-shannon-mcmillan-breiman-theorem`); its form for maps that need not be ergodic and for
-countable partitions of finite entropy ({prf:ref}`thm-convergence-of-the-mean-information`); and the asymptotic equipartition of the measure
-among the atoms of the iterated partitions ({prf:ref}`cor-asymptotic-equipartition`).
+countable partitions of finite entropy ({prf:ref}`thm-convergence-of-the-mean-information`); and the asymptotic equipartition for ergodic
+maps, by which, up to factors $e^{o(n)}$, most of the measure is divided among $e^{nh}$ atoms of the $n$th iterated partition, each of the
+measure $e^{-nh}$ ({prf:ref}`cor-asymptotic-equipartition`).
 
 It also contains the definition of the information functions ({prf:ref}`def-information-function`) and the rules for them
 ({prf:ref}`prop-rules-for-information-functions`), the information of an iterated partition as a sum along the orbit
@@ -24,16 +27,17 @@ It also contains the definition of the information functions ({prf:ref}`def-info
 $(X,\mathcal{A},\mu)$ is a probability space, $T\colon X\to X$ is a measurable map that preserves $\mu$ and that need not be bijective,
 countable partitions are identified with measurable maps to a countable set, and $\xi^T_n$ is the iterated partition. For a countable
 partition $\xi$ and $x\in X$ let $\xi[x]$ be the atom of $\xi$ that contains $x$. So $\xi^T_n[x]$ is the set of the points $y$ with
-$\xi(T^k(y))=\xi(T^k(x))$ for $0\leq k<n$. We put $-\log0=\infty$. The logarithm is a continuous map from $[0,1]$ to $[-\infty,0]$.
-Functions with values in $[0,\infty]$ that are finite almost everywhere are also regarded as elements of $L^1(\mu)$ if they have a finite
-integral. Conditional probabilities are chosen with values in $[0,1]$. The $\sigma$-algebra of the measurable sets $A$ with $T^{-1}(A)=A$ is
-$\mathcal{I}_T$ ({prf:ref}`def-invariant-sigma-algebra`).
+$\xi(T^k(y))=\xi(T^k(x))$ for $0\leq k<n$. We put $-\log0=\infty$, so that $-\log$ is a continuous map from $[0,1]$ to $[0,\infty]$, and
+$\varphi(t)=-t\log t$ for $0\leq t\leq1$, with $\varphi(0)=0$. A function with values in $[0,\infty]$ and with a finite integral is finite
+almost everywhere and is also regarded as an element of $L^1(\mu)$. Conditional probabilities are chosen with values in $[0,1]$. The
+$\sigma$-algebra of the measurable sets $A$ with $T^{-1}(A)=A$ is $\mathcal{I}_T$ ({prf:ref}`def-invariant-sigma-algebra`).
 
 (sec-smb-information)=
 ## Information functions
 
-If an event of the probability $p$ occurs, then the information gained is $-\log p$. For a partition this gives a function whose mean value
-is the entropy.
+Learning that an event of the probability $p$ has occurred is an information of the amount $-\log p$: the less probable the event, the
+larger the information, and for independent events the amounts are added. For a partition this gives a function whose mean value is the
+entropy.
 
 :::{prf:definition} Information function
 :label: def-information-function
@@ -50,8 +54,12 @@ $I_\mu(\xi)(x)=-\log\mu(\xi[x])$.
 :::
 
 For the $\sigma$-algebra of a countable partition $\eta$ we have
-$I_\mu(\xi\mid\sigma(\eta))(x)=-\log\frac{\mu(\xi[x]\cap\eta[x])}{\mu(\eta[x])}$ for almost every $x$, namely for all $x$ with
-$\mu(\eta[x])>0$.
+
+$$
+I_\mu(\xi\mid\sigma(\eta))(x)=-\log\frac{\mu(\xi[x]\cap\eta[x])}{\mu(\eta[x])}
+$$
+
+for all $x$ with $\mu(\eta[x])>0$, and hence for almost every $x$.
 
 :::{prf:proposition} Rules for information functions
 :label: prop-rules-for-information-functions
@@ -70,7 +78,7 @@ Let $\xi=(A_i)_{i\in I}$, $\eta=(B_j)_{j\in J}$, and $p_i=\mu(A_i\mid\mathcal{G}
 
 (1) So $I_\mu(\xi\mid\mathcal{G})$ is finite almost everywhere. The function $-\log p_i$ is $\mathcal{G}$-measurable. By
 {prf:ref}`thm-conditional-expectation-nonnegative`(2) the integral of $1_{A_i}\cdot(-\log p_i)$ is the integral of
-$p_i\cdot(-\log p_i)=\varphi(p_i)$. The sum over $i$ is the claim.
+$p_i\cdot(-\log p_i)=\varphi(p_i)$. We take the sum over $i\in I$ and get the claim.
 
 (2) Let $i\in I$ and $j\in J$. By {prf:ref}`lem-conditional-probabilities-given-a-refined-sigma-algebra` we have
 $\mu(B_j\mid\mathcal{G}\vee\sigma(\xi))\,p_i=\mu(A_i\cap B_j\mid\mathcal{G})$ almost everywhere on $A_i$. For almost every point of
@@ -86,10 +94,10 @@ So $\mu(T^{-1}(A)\mid T^{-1}(\mathcal{G}))=\mu(A\mid\mathcal{G})\circ T$ almost 
 $T^{-1}(A_i)$.
 :::
 
-By (1) and (2) the information functions give the chain rule for the entropy ({prf:ref}`thm-chain-rule-for-entropy`) again.
+The integral of the equation in (2) is the chain rule for the entropy ({prf:ref}`thm-chain-rule-for-entropy`).
 
-The information of the first $n$ observations is a sum of $n$ terms. The term with the index $k$ is the information on the observation at
-the time $k$ given the following ones up to the time $n-1$.
+By (2) and (3) the information of the first $n$ observations is a sum of $n$ terms. The term with the index $k$ is the information on the
+observation at the time $k$ given the following ones up to the time $n-1$.
 
 :::{prf:lemma} Information of iterated partitions
 :label: lem-information-of-iterated-partitions
@@ -117,8 +125,9 @@ sets.
 (sec-smb-increasing)=
 ## Increasing sigma-algebras
 
-The sum in {prf:ref}`lem-information-of-iterated-partitions` is not an orbit sum of one function, but the functions $g_j$ converge. For the
-ergodic theorem one also needs that they have a common integrable bound.
+The sum in {prf:ref}`lem-information-of-iterated-partitions` is not an orbit sum of one function, and so the pointwise ergodic theorem does
+not apply to it. But the functions $g_j$ converge. The generalised ergodic theorem that is used below ({prf:ref}`thm-maker-ergodic-theorem`)
+also requires that they have a common integrable bound.
 
 :::{prf:lemma} Maximal inequality for the information
 :label: lem-maximal-inequality-for-the-information
@@ -147,7 +156,7 @@ $$
 \int_Ag\,d\mu=\int_0^\infty\mu(A\cap\{g>t\})\,dt\leq\int_0^{-\log a}a\,dt+\int_{-\log a}^\infty e^{-t}\,dt=-a\log a+a .
 $$
 
-The atoms of measure $0$ contribute nothing. The sum over all atoms is $H_\mu(\xi)+1$.
+The atoms of measure $0$ contribute nothing. The sum of the right-hand sides over all atoms is $H_\mu(\xi)+1$.
 :::
 
 :::{prf:theorem} Convergence of the information functions
@@ -166,16 +175,16 @@ almost everywhere. If $H_\mu(\xi)<\infty$, then the convergence also holds in $L
 :::{prf:proof}
 Let $A$ be an atom of $\xi$. By Lévy's theorem ({prf:ref}`thm-levy-convergence-theorem`(1))
 $\mu(A\mid\mathcal{G}_n)\to\mu(A\mid\mathcal{G}_\infty)$ almost everywhere. Since $-\log$ is continuous on $[0,1]$ with values in
-$[0,\infty]$, the functions converge almost everywhere on $A$. There are only countably many atoms. If $H_\mu(\xi)<\infty$, then the
-supremum of the functions $I_\mu(\xi\mid\mathcal{G}_n)$ is integrable by {prf:ref}`lem-maximal-inequality-for-the-information`, and the
-dominated convergence theorem gives the convergence in $L^1(\mu)$.
+$[0,\infty]$, the functions $I_\mu(\xi\mid\mathcal{G}_n)$ converge to $I_\mu(\xi\mid\mathcal{G}_\infty)$ almost everywhere on $A$. There are
+only countably many atoms. If $H_\mu(\xi)<\infty$, then the supremum of the functions $I_\mu(\xi\mid\mathcal{G}_n)$ is integrable by
+{prf:ref}`lem-maximal-inequality-for-the-information`, and the dominated convergence theorem gives the convergence in $L^1(\mu)$.
 :::
 
 (sec-smb-theorem)=
 ## The theorem
 
-The mean information of the first $n$ observations converges at almost every point. If $T$ is not ergodic, then the limit need not be
-constant. Its mean value is the entropy.
+The information of the first $n$ observations, divided by $n$, converges at almost every point if a single observation has finite entropy.
+If $T$ is not ergodic, then the limit need not be constant, but its integral is always the entropy.
 
 :::{prf:theorem} Convergence of the mean information
 :label: thm-convergence-of-the-mean-information
@@ -215,7 +224,7 @@ $$
 If $T$ is ergodic, then the limit is $\int f\,d\mu=h_\mu(T,\xi)$ almost everywhere by {prf:ref}`cor-maker-theorem-for-ergodic-maps`.
 :::
 
-For a finite partition and an ergodic map this is the following theorem.
+For an ergodic map and a finite partition this is the classical theorem.
 
 :::{prf:theorem} Shannon–McMillan–Breiman theorem
 :label: thm-shannon-mcmillan-breiman-theorem
@@ -234,15 +243,15 @@ Finite partitions have finite entropy ({prf:ref}`thm-largest-entropy-of-a-partit
 {prf:ref}`thm-convergence-of-the-mean-information`.
 :::
 
-By the same theorem the statement holds for every countable partition $\xi$ with $H_\mu(\xi)<\infty$. If $\xi$ is in addition a generator of
-$T$, then the limit is the entropy $h_\mu(T)$ of the map ({prf:ref}`thm-kolmogorov-sinai-theorem` and
+By {prf:ref}`thm-convergence-of-the-mean-information` the statement also holds for every countable partition $\xi$ with $H_\mu(\xi)<\infty$.
+If $\xi$ is in addition a generator of $T$, then the limit is the entropy $h_\mu(T)$ of the map ({prf:ref}`thm-kolmogorov-sinai-theorem` and
 {prf:ref}`thm-kolmogorov-sinai-theorem-for-invertible-maps`). For example, let $S$ be a countable set, and let $m$ be a probability measure
 on $S^{\mathbb{N}}$ for which the shift is ergodic and for which the letter $x_0$ has finite entropy. Then for almost every sequence $x$ the
 measure of the set of the sequences that begin with $x_0x_1\cdots x_{n-1}$ is $e^{-n(h+o(1))}$ with $h=h_m(\sigma)$
 ({prf:ref}`thm-entropy-of-shift-invariant-measures`).
 
-It follows that, up to factors $e^{o(n)}$, most of the measure belongs to atoms of the measure $e^{-nh}$, and that the number of these atoms
-is $e^{nh}$.
+The theorem has a consequence for the number of the atoms. Most of the measure belongs to atoms whose measure is $e^{-nh}$ up to a factor
+$e^{o(n)}$, and so there are $e^{nh}$ of these atoms, up to a factor of the same kind.
 
 :::{prf:corollary} Asymptotic equipartition
 :label: cor-asymptotic-equipartition
@@ -274,11 +283,14 @@ measure $e^{-n(h-\varepsilon)}$. So $N_n(\delta)\geq\frac{1-\delta}2e^{n(h-\vare
 $\frac1n\log N_n(\delta)$ lie between $h-\varepsilon$ and $h+\varepsilon$, for every $\varepsilon>0$.
 :::
 
-In (2) the limit does not depend on $\delta$. For the coin of the introduction and any $\delta$ about $e^{0.562n}$ of the
-$2^n\approx e^{0.693n}$ sequences are enough.
+In (2) the limit does not depend on $\delta$. For the coin at the beginning of this page and any $\delta$ about $e^{0.562n}$ of the
+$2^n\approx e^{0.693n}$ sequences are enough to carry the probability $1-\delta$.
 
 (sec-smb-examples)=
 ## Examples
+
+For Bernoulli shifts the theorem is the strong law of large numbers, and for the Parry measure the convergence is uniform. The last two
+examples concern maps that are not ergodic and partitions of infinite entropy.
 
 :::{prf:example} Mean information
 :label: ex-mean-information
@@ -321,29 +333,31 @@ $x\mapsto x_0$ and by {prf:ref}`thm-entropy-of-shift-invariant-measures` the int
 
 % history
 
-In 1948 Shannon proved the theorem for sources that are described by a Markov process with finitely many states: for an ergodic source with
-the entropy $H$, the sequences of $N$ letters with large $N$ fall into two classes, one with a small total probability and one in which
-$-\frac1N\log p$ is as close to $H$ as one likes for the probability $p$ of each sequence (Theorem 3, p. 397 of {cite}`Shannon1948`). The
-next theorem of the paper is the second part of {prf:ref}`cor-asymptotic-equipartition` (Theorem 4, p. 397 of {cite}`Shannon1948`). The
-first of these theorems is convergence in probability.
+In 1948 Shannon considered sources that are described by an ergodic Markov process with finitely many states. For large $N$ the sequences of
+$N$ letters of such a source fall into two classes, one with a small total probability and one in which $-\frac1N\log p$ is as close to the
+entropy as one likes for the probability $p$ of each sequence (Theorem 3, p. 397 of {cite}`Shannon1948`). This is convergence in
+probability, as McMillan remarks (Sections 7.1 and 7.2, p. 208 of {cite}`McMillan1953`). The next theorem of Shannon's paper is the second
+part of {prf:ref}`cor-asymptotic-equipartition` for these sources (Theorem 4, p. 397 of {cite}`Shannon1948`).
 
-McMillan proved in 1953 the convergence in $L^1$ for all stationary sources over a finite alphabet, with a constant limit in the ergodic
-case (Section 9.1, p. 212 of {cite}`McMillan1953`). The name asymptotic equipartition property is from the same paper (Section 7.1, p. 208
-of {cite}`McMillan1953`). Breiman proved in 1957 that for stationary ergodic processes with finitely many values the convergence holds
-almost surely (Theorem 2, p. 810 of {cite}`Breiman1957`). The proof uses an ergodic theorem for the averages of the functions
+McMillan proved in 1953 the convergence in $L^1$ for all stationary sources over a finite alphabet, with the entropy as the limit in the
+ergodic case (Section 9.1, p. 212 of {cite}`McMillan1953`). The name asymptotic equipartition property is from the same paper (Section 7.1,
+p. 208 of {cite}`McMillan1953`). Breiman proved in 1957 that for stationary ergodic processes with finitely many values the convergence
+holds almost surely (Theorem 2, p. 810 of {cite}`Breiman1957`). The proof uses an ergodic theorem for the averages of the functions
 $g_k\circ T^k$, where the functions $g_k$ converge and have an integrable supremum (Theorem 1, p. 810 of {cite}`Breiman1957`); compare
-{prf:ref}`thm-maker-ergodic-theorem`. In a correction of 1960 Breiman replaced the argument for the integrability of the supremum by another
-one, with an estimate for the measure of the set on which the supremum is large (pp. 809–810 of {cite}`Breiman1960Correction`).
+{prf:ref}`thm-maker-ergodic-theorem`. In a correction of 1960 Breiman replaced the argument by which the functions $g_k$ of the information
+have these two properties; the new one estimates the measure of the set on which the supremum is large (pp. 809–810 of
+{cite}`Breiman1960Correction`).
 
-For countable alphabets and letters of finite entropy Carleson proved the convergence in the mean in 1958 (§ 2, pp. 175–177 of
-{cite}`Carleson1958`). Chung proved in 1961 that the supremum is integrable in this case too, and deduced from it the convergence in the
-mean and almost everywhere (Theorem, p. 613 of {cite}`Chung1961`); compare {prf:ref}`lem-maximal-inequality-for-the-information`.
+For stationary processes whose single variables have countably many values and finite entropy, Carleson proved the convergence in the mean
+in 1958 (§ 2, pp. 175–177 of {cite}`Carleson1958`). Chung proved in 1961 that the supremum is integrable in this case too, and deduced from
+it the convergence in the mean and almost everywhere (Theorem, p. 613 of {cite}`Chung1961`); compare
+{prf:ref}`lem-maximal-inequality-for-the-information`.
 
 Walters's book states the theorem for ergodic maps and finite partitions, with the consequence for the numbers of atoms (pp. 93–94 of
-{cite}`Walters1982`). The survey of Cornfeld and Sinai has it as well (Theorem 3.1, p. 41 of {cite}`CornfeldSinai1989Entropy`). For ergodic
-actions of infinite amenable groups the book of Kerr and Li proves the convergence almost everywhere, for finite partitions and suitable
-Følner sequences in place of the sets $\{0,\dots,n-1\}$, and it reports on the earlier work on this subject (Section 9.8, p. 208, and pp.
-228–229 of {cite}`KerrLi2016`).
+{cite}`Walters1982`). The survey of Cornfeld and Sinai states the convergence almost everywhere, for ergodic automorphisms of Lebesgue
+spaces and finite partitions (Theorem 3.1, p. 41 of {cite}`CornfeldSinai1989Entropy`). For ergodic actions of infinite amenable groups and
+finite partitions the book of Kerr and Li proves the convergence almost everywhere along suitable Følner sequences, which take the place of
+the sets $\{0,\dots,n-1\}$, and it reports on the earlier work on this subject (Section 9.8, p. 208, and pp. 228–229 of {cite}`KerrLi2016`).
 
 % formalisation-note
 
@@ -352,5 +366,6 @@ The formalisation links on this page point to Tau Ceti (by the Tau Ceti contribu
 that need not be ergodic is called `informationRate` there. The formula for the information of an iterated partition is in
 `Information.lean` in the same directory. The information function given a $\sigma$-algebra is `condInformation` in the directory
 `TauCeti/InformationTheory/CondExpPartitionEntropy`, which also contains the integrability of the supremum, for countable partitions with a
-larger constant than here, and the convergence along increasing $\sigma$-algebras. The proof on this page is the one of these files, with
-the maximal inequality for countable partitions. The theorem for countable partitions of finite entropy is not formalised in these files.
+larger constant than here, and the convergence along increasing $\sigma$-algebras. The proof on this page follows these files. The
+convergence for countable partitions of finite entropy and the number of the atoms in {prf:ref}`cor-asymptotic-equipartition`(2) are not
+formalised in them.
