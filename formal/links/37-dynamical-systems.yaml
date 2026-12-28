@@ -7059,3 +7059,418 @@ cor:volume-growth-of-cocycles-with-invertible-values:
       norms are positive for almost every x, so that this value matters only on a null set. T satisfies
       QuasiMeasurePreserving T μ μ, which asks for measurability only up to a null set.
     checked: 2026-12-28
+
+# Koopman representations, weak mixing, and the invariant measures of flows (pages 77, 78, and 79, 28 December 2026).
+
+# Koopman representations, weakly mixing actions, and invariant measures of flows (pages 77, 78, and 79,
+# 28 December 2026).
+
+# 77-koopman-representations
+
+def:koopman-representation:
+  - decl: [TauCeti.lpPullback, TauCeti.lpKoopman, TauCeti.koopmanGroup]
+    source: tauceti
+    match: definition
+    note: >-
+      The first consists of the operators U_m of a monoid M, as a representation of the monoid with the
+      reversed multiplication on Lᵖ(μ; E) for 1 ≤ p ≤ ∞, where E is a normed module over a normed ring. The
+      second is the representation π(g)f = f(g⁻¹ ·) of a group on the same spaces. The third is the group Uₜf
+      = f(t +ᵥ ·) of a jointly measurable action of ℝ that preserves an s-finite measure, for 1 ≤ p < ∞ and a
+      real normed space E, with the strong continuity as a part of the structure. On the page E is ℝ or ℂ, and
+      the representation is the case p = 2 and E = ℂ. In Mathlib the operators U_m are an action on Lᵖ(μ; E),
+      which is an instance without a name; see Proposition~\ref{prop:rules-for-the-koopman-representation}.
+    checked: 2026-12-28
+
+prop:rules-for-the-koopman-representation:
+  - decl: [DomMulAct.smul_Lp_ae_eq, DomMulAct.norm_smul_Lp, DomMulAct.mk_smul_indicatorConstLp,
+      DomMulAct.smul_Lp_const]
+    match: partial
+    note: >-
+      Mathlib lets Mᵈᵐᵃ, that is M with the reversed multiplication, act on Lᵖ(μ; E) by these operators, for
+      every p in [0, ∞] and every set M with an operation on X by maps that preserve μ. The declarations are
+      the formula for the operators, the equation of the norms in (1), the images of the indicator functions
+      in (2), and those of the constant functions in (3) for a finite measure. The rule for products in (1) is
+      contained in an instance without a name, for monoids. The equation of the integrals in (3) is not among
+      the declarations.
+    checked: 2026-12-28
+  - decl: [TauCeti.lpPullback_op_mul, TauCeti.isUnitary_lpKoopman, TauCeti.star_lpKoopman,
+      TauCeti.inner_indicatorConstLp_koopmanGroup]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the rule for products in (1), for monoids and p ≥ 1. The next two say that π(g) is unitary
+      on L² with the adjoint π(g⁻¹), for every group; that π is a homomorphism is a part of the type of
+      lpKoopman. The last is the formula for ⟨Uₜ1_A, 1_B⟩ in (2), for measurable actions of ℝ that preserve an
+      s-finite measure; the inner product of Lean is linear in the second variable. The norm of U_s1_A − 1_A
+      in (2) is not among the declarations.
+    checked: 2026-12-28
+
+thm:koopman-operators-of-continuous-actions:
+  - decl: [MeasureTheory.Lp.compMeasurePreserving_continuous, Continuous.compMeasurePreservingLp]
+    match: general
+    note: >-
+      The composition (g, f) ↦ g ∘ f is continuous on Lᵖ(ν; E) × {f ∈ C(X, Y) : f preserves the measures},
+      where C(X, Y) has the compact-open topology. A continuous map P × X → X gives a continuous map P → C(X,
+      X), and the theorem follows. Mathlib has functions with values in a normed group, R₁ spaces in place of
+      Hausdorff spaces, and inner regularity only for sets of finite measure. For a monoid that acts
+      continuously the result is also an instance, MeasureTheory.Lp.instContinuousSMulDomMulAct.
+    checked: 2026-12-28
+  - decl: [TauCeti.continuous_lpKoopman_apply, Flow.continuous_lpKoopman_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The case that stands in the text after the theorem: the maps g ↦ π(g)f are continuous for a group G that
+      acts continuously, and so are the maps t ↦ f ∘ φ₋ₜ for a flow φ of an additive group. This is the
+      continuity in the first variable.
+    checked: 2026-12-28
+
+thm:koopman-representations-of-measurable-actions:
+  - decl: [MeasureTheory.Lp.continuous_compMeasurePreserving_vadd,
+      MeasureTheory.tendsto_measure_preimage_vadd_symmDiff]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts (1) and (2), in this order, for the group ℝ and all s-finite measures. The first one is for
+      functions with values in a normed group, and for the operators Uₜ = π(−t).
+    checked: 2026-12-28
+  - decl: [TauCeti.continuous_lpKoopman_apply_of_measurableSMul₂,
+      TauCeti.tendsto_measure_preimage_inv_smul_symmDiff]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts (1) and (2), in this order, for all topological groups that are Baire spaces and for the
+      s-finite measures that are separable (MeasureTheory.IsSeparable), that is, for which countably many
+      measurable sets approximate every set of finite measure. The first one is for functions with values in a
+      normed space. For p < ∞ the condition on the measure says that Lᵖ(μ) is separable; the page does not
+      have it.
+    checked: 2026-12-28
+
+def:measurable-flow:
+  - decl: MeasurableVAdd₂
+    match: definition
+    note: >-
+      An additive action of ℝ on X is a measurable flow if it is in this class: the map (t, x) ↦ t +ᵥ x is
+      measurable for the product σ-algebra. The class is defined for every operation of a measurable space on
+      another one. That the flow preserves μ is MeasureTheory.VAddInvariantMeasure, and that it is ergodic is
+      ErgodicVAdd, which contains the invariance.
+    checked: 2026-12-28
+
+prop:continuous-flows-are-measurable:
+  - decl: Flow.measurableVAdd₂_toAddAction_flow
+    source: tauceti
+    match: same
+    note: >-
+      For a flow of ℝ on a topological space X with its Borel sets, the action map ℝ × X → X is measurable
+      (MeasurableVAdd₂). No condition on X is made.
+    checked: 2026-12-28
+
+cor:koopman-group-of-a-flow:
+  - decl: [TauCeti.koopmanGroup, TauCeti.koopmanGroup_apply, TauCeti.koopmanGroup_isUnitary,
+      MeasureTheory.tendsto_measure_preimage_vadd_symmDiff,
+      TauCeti.continuous_measureReal_preimage_vadd_inter]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are (1): koopmanGroup is an element of the type of the strongly continuous groups on
+      Lᵖ(μ; E), for a real normed space E and 1 ≤ p < ∞; its operators are the maps Lp.compMeasurePreserving
+      of Mathlib, which are isometric by MeasureTheory.Lp.norm_compMeasurePreserving; and the group is unitary
+      for p = 2 and a complex inner product space E. The other two are (2). A measurable flow is an additive
+      action of ℝ with MeasurableVAdd₂.
+    checked: 2026-12-28
+
+thm:ergodicity-and-fixed-vectors:
+  - decl: TauCeti.ergodicVAdd_iff_forall_koopmanGroup_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The theorem for measurable flows, p = 2, and complex functions. The page has all semigroups and all p.
+      That the fixed functions of an ergodic action are constant is linked for all actions at
+      Theorem~\ref{thm:invariant-functions-of-ergodic-actions}.
+    checked: 2026-12-28
+
+thm:mean-ergodic-theorem-for-semigroups:
+  - decl: ContRepresentation.IsUnitary.exists_mem_closedConvexHull_mem_invariants
+    source: tauceti
+    match: partial
+    note: >-
+      For a representation of a monoid by operators that preserve the inner product of a real or complex
+      Hilbert space, the closed convex hull of every orbit contains a fixed vector. IsUnitary does not say
+      that the operators are surjective. Contractions that are not isometric are not covered. That there is
+      only one fixed vector in the hull, that it is Pf, and that it has the smallest norm is not stated; the
+      proof takes the element of the smallest norm.
+    checked: 2026-12-28
+
+thm:averaged-correlations-of-ergodic-flows:
+  - decl: TauCeti.tendsto_average_inner_koopmanGroup_of_ergodicVAdd
+    source: tauceti
+    match: same
+    note: >-
+      The inner product of Lean is linear in the second variable, so that ⟪g, Uₜf⟫ is the inner integral of
+      the page.
+    checked: 2026-12-28
+
+def:eigenfunction-of-an-action:
+  - decl: TauCeti.mem_eigenspace_koopmanGroup_iff
+    source: tauceti
+    match: related
+    note: >-
+      For a measurable flow that preserves an s-finite measure, an element g of L² belongs to the eigenspace
+      of the Koopman group for the real number ω if and only if, for every t, g(t +ᵥ x) = exp(iωt)g(x) for
+      almost every x. So the elements g ≠ 0 of this space are the eigenfunctions in L² for the eigenvalue λ =
+      ω. There is no definition of an eigenfunction of an action, and none for other groups.
+    checked: 2026-12-28
+
+thm:eigenfunctions-of-ergodic-actions:
+  - decl: [TauCeti.exists_ae_eq_const_norm_of_eigenfunction, TauCeti.memLp_of_eigenfunction]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for ergodic actions of ℝ and eigenvalues of the form t ↦ exp(2πiat); the second one is for
+      finite measures. Joint measurability is not assumed. The function f may be 0 there, and so the constant
+      is not said to be positive. Parts (2) and (3) are not among the declarations; for single maps see
+      Theorems~\ref{thm:eigenfunctions-of-ergodic-maps} and~\ref{thm:group-of-eigenvalues}.
+    checked: 2026-12-28
+
+# 78-weak-mixing
+
+def:weakly-mixing-action:
+  - decl: [TauCeti.WeakMixingSMul, TauCeti.weakMixingSMul_iterateMulAct_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      WeakMixingSMul M X μ says that the diagonal action of M on X × X is ergodic for μ.prod μ, which includes
+      that it preserves μ.prod μ. It is defined for every operation of a set M on X and every measure μ; for a
+      probability measure it follows that μ is invariant. The additive form, for flows, is WeakMixingVAdd. The
+      second declaration compares (1) with (2): the action by the iterates of a measurable map T is weakly
+      mixing if and only if T × T is ergodic. The library has another definition for actions of ℝ,
+      MeasureTheory.Measure.IsWeaklyMixing, by time means; see
+      Proposition~\ref{prop:time-means-of-correlations} and Theorem~\ref{thm:weak-mixing-of-flows}.
+    checked: 2026-12-28
+
+thm:weak-mixing-implies-ergodicity:
+  - decl: TauCeti.WeakMixingSMul.ergodicSMul
+    source: tauceti
+    match: same
+    note: >-
+      The declaration is for a set M that acts by measurable maps, without a multiplication on M. The
+      invariance of μ is not a hypothesis there; it follows from the invariance of μ.prod μ.
+    checked: 2026-12-28
+
+thm:factors-of-weakly-mixing-actions:
+  - decl: [TauCeti.IsFactorMapSMul.weakMixingSMul, TauCeti.IsFactorMap.weakMixingSMul_iterateMulAct,
+      TauCeti.IsIsomorphicModNull.weakMixingSMul_iterateMulAct_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the theorem, for s-finite measures. The other two are for single maps and belong to the
+      text after the theorem: a factor of a weakly mixing map is weakly mixing, and weak mixing is invariant
+      under isomorphisms modulo null sets.
+    checked: 2026-12-28
+  - decl: [TauCeti.IsFactorMapVAdd.isWeaklyMixing, MeasureTheory.Measure.IsWeaklyMixing.map]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of actions of ℝ, for weak mixing defined by the time means in the condition (a) of
+      Proposition~\ref{prop:time-means-of-correlations}; in the second declaration the map commutes with the
+      actions at every point. By Theorem~\ref{thm:weak-mixing-of-flows} this is the same property for
+      measurable flows on probability spaces, but Lean has no proof that the definition of the page implies
+      this condition.
+    checked: 2026-12-28
+
+thm:characterisations-of-weak-mixing:
+  - decl: TauCeti.MixingAlong.weakMixingSMul
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (c) to (a), for a filter other than the improper one.
+    checked: 2026-12-28
+  - decl: MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd_prod
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (a) to (d) for measurable flows, with another form of (a): the hypothesis is that the time means converge to 0, which is the condition (a) of
+      Proposition~\ref{prop:time-means-of-correlations}. By Theorem~\ref{thm:weak-mixing-of-flows} this is the
+      same property for measurable flows on probability spaces, but Lean has no proof that the definition of
+      the page implies this condition.
+    checked: 2026-12-28
+
+thm:weak-mixing-and-eigenfunctions:
+  - decl: [MeasureTheory.Measure.IsWeaklyMixing.exists_ae_eq_const_of_eigenfunction,
+      MeasureTheory.Measure.isWeaklyMixing_of_forall_eigenfunction,
+      MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd, MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd_prod]
+    source: tauceti
+    match: partial
+    note: >-
+      Both parts for measurable flows and eigenvalues of the form t ↦ exp(2πiat). Part (1) is the first
+      declaration, but for weak mixing defined by the time means in the condition (a) of
+      Proposition~\ref{prop:time-means-of-correlations}. By Theorem~\ref{thm:weak-mixing-of-flows} this is the
+      same property for measurable flows on probability spaces, but Lean has no proof that the definition of
+      the page implies this condition. Part (2) follows for the definition of the page: the second declaration
+      gives the convergence of the time means, and then the third and the fourth one give the ergodicity of
+      the flow and of its product with itself. The hypothesis there is on all measurable functions with the
+      equation of an eigenfunction, and not only on those in L².
+    checked: 2026-12-28
+
+prop:time-means-of-correlations:
+  - decl: [MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_sq,
+      MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_norm_inner_koopmanGroup,
+      MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_mul,
+      MeasureTheory.Measure.isWeaklyMixing_compHom_mulLeft_iff]
+    source: tauceti
+    match: same
+    note: >-
+      MeasureTheory.Measure.IsWeaklyMixing μ is the condition (a). The declarations are, in this order, the
+      equivalence of (a) and (b), the equivalence of (a) and (c), and two forms of the equivalence of (a) and
+      (d); the last one is for the action of ℝ in which t acts as ct. The first two are for finite invariant
+      measures. For (d) the action need not be jointly measurable, and the invariant measure is arbitrary.
+    checked: 2026-12-28
+
+thm:weak-mixing-of-flows:
+  - decl: [MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd_prod,
+      MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd]
+    source: tauceti
+    match: partial
+    note: >-
+      Together they give one half: if the time means converge to 0, which is
+      MeasureTheory.Measure.IsWeaklyMixing, then the flow is ergodic by the second declaration, and so its
+      product with itself is ergodic by the first one. The other half is not in the library.
+    checked: 2026-12-28
+
+cor:eigenfunctions-of-weakly-mixing-flows:
+  - decl: [MeasureTheory.Measure.isWeaklyMixing_iff_forall_eigenfunction,
+      MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd, MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd_prod]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the same criterion for the condition (a) of
+      Proposition~\ref{prop:time-means-of-correlations} in the place of weak mixing. The other two lead from
+      this condition to the ergodicity of the diagonal action. So the declarations contain one half of the
+      corollary, that the flow is weakly mixing if all these functions are constant. For the other half see
+      Theorem~\ref{thm:weak-mixing-of-flows}. The eigenvalues are written as exp(2πiat), so that λ = 2πa.
+    checked: 2026-12-28
+
+ex:weakly-mixing-actions:
+  - decl: [MeasureTheory.Measure.weakMixingSMul_iterateMulAct_shift_infinitePi_const,
+      MeasureTheory.Measure.weakMixingSMul_iterateMulAct_shift_one_infinitePi_const,
+      TauCeti.Probability.weakMixingSMul_arrowAction_self_infinitePi_const]
+    source: tauceti
+    match: partial
+    note: >-
+      The part of (1) on the Bernoulli shifts and the Bernoulli actions: the one-sided shift, the two-sided
+      shift, and the action of an infinite group Γ on S^Γ by left translations. The toral endomorphisms and
+      the parts (2) to (4) are not among the declarations.
+    checked: 2026-12-28
+
+# 79-invariant-measures-of-flows
+
+def:invariant-measures-of-a-flow:
+  - decl: Flow.flowInvariantProbabilities
+    source: tauceti
+    match: definition
+    note: >-
+      The set of the invariant probability measures, as a subset of the type ProbabilityMeasure X, for a flow
+      in the sense of Mathlib: a continuous map from τ × X to X with the two laws of an action, where τ is a
+      topological space with an addition and a 0. The set of the regular invariant measures and the uniquely
+      ergodic flows are not defined there.
+    checked: 2026-12-28
+
+thm:set-of-invariant-measures-of-a-flow:
+  - decl: [Flow.convex_flowInvariantProbabilities, Flow.isClosed_flowInvariantProbabilities,
+      Flow.isCompact_flowInvariantProbabilities]
+    source: tauceti
+    match: same
+    note: >-
+      The condition on X for the last two is the class HasOuterApproxClosed, which is perfect normality, as in
+      Theorem~\ref{thm:compactness-of-invariant-probability-measures}. The convexity is proved for every
+      topological space with a σ-algebra, for the set of the measures, and the convex combinations have
+      weights in ℝ≥0∞.
+    checked: 2026-12-28
+
+def:unit-time-average:
+  - decl: Flow.flowAverage
+    source: tauceti
+    match: definition
+    note: >-
+      The unit-time average for a flow of ℝ on a topological space with its Borel sets. It is defined as the
+      image of the product of Lebesgue measure on (0, 1] and ν under the map (s, x) ↦ φₛ(x). The page has
+      measurable flows.
+    checked: 2026-12-28
+
+thm:unit-time-averages:
+  - decl: [Flow.integral_flowAverage_eq_intervalIntegral,
+      Flow.integral_flowAverage_eq_integral_intervalIntegral, Flow.flowAverage_mem_flowInvariantProbabilities,
+      Flow.flowAverage_eq_self_of_mem, Flow.image_flowAverage_invariantProbabilities,
+      Flow.continuous_flowAverage]
+    source: tauceti
+    match: partial
+    note: >-
+      The three parts for continuous flows on compact spaces: the first two declarations are the formulas in
+      (1), for continuous functions, the next three are the claims in (2), and the last one is the second claim
+      in (3). The first and the third claim in (2) are for spaces in the class HasOuterApproxClosed, as in
+      Theorem~\ref{thm:set-of-invariant-measures-of-a-flow}. That the average of an invariant measure is the
+      measure itself is proved for all topological spaces.
+    checked: 2026-12-28
+
+thm:invariant-measures-of-commuting-maps:
+  - decl: Flow.flowInvariantProbabilities_nonempty
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of an invariant probability measure for flows of ℝ, on nonempty compact Hausdorff spaces
+      in the class HasOuterApproxClosed, that is, on the perfectly normal ones. The regularity of the measure
+      is not stated.
+    checked: 2026-12-28
+
+thm:ergodic-measures-of-flows:
+  - decl: [Flow.mem_extremePoints_flowInvariantProbabilities_iff,
+      Flow.extremePoints_flowInvariantProbabilities]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1) for the set of all invariant Borel probability measures in the place of the
+      regular ones: a measure in this set is ergodic if and only if it is an extreme point, and the extreme
+      points are the ergodic measures. This holds for every topological space X. If all Borel probability
+      measures on X are regular, for example if X is compact and metrizable, it is the claim of the page. The
+      compactness and part (2) are not among the declarations.
+    checked: 2026-12-28
+
+def:linear-flow:
+  - decl: TauCeti.linearTorusFlow
+    source: tauceti
+    match: definition
+    note: >-
+      The torus is UnitAddTorus ι, the product of copies of ℝ/ℤ over a set ι, which may be infinite or empty;
+      on the page ι has d ≥ 1 elements. That the flow preserves the Haar measure is
+      measurePreserving_linearTorusFlow, for a finite set ι.
+    checked: 2026-12-28
+
+prop:eigenvalues-of-linear-flows:
+  - decl: TauCeti.UnitAddTorus.mFourier_coe_add_mul
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim of (1), without the word eigenfunction: along the orbit of the point u with the
+      coordinates θᵢ + ℤ the value of the character is e_k(u) exp(2πi⟨k, v⟩t). The torus has any finite
+      dimension. That there are no other eigenvalues, (2), and (3) are not among the declarations.
+    checked: 2026-12-28
+
+thm:kronecker-weyl-theorem-for-linear-flows:
+  - decl: TauCeti.UnitAddTorus.tendsto_inv_smul_intervalIntegral
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim, with convergence at every point u in the place of uniform convergence: if Σ kᵢνᵢ = 0
+      with integers kᵢ only for k = 0, then the time averages of a continuous complex function along every
+      orbit tend to its integral. The torus has any finite dimension. The equivalence with the ergodicity and
+      with the unique ergodicity is not in the library.
+    checked: 2026-12-28
+
+cor:kronecker-theorem-for-linear-flows:
+  - decl: TauCeti.AddCircle.denseRange_coe_add_mul_iff
+    source: tauceti
+    match: same
+    note: >-
+      The torus is (ℝ/pℤ)^ι with p ≠ 0 and a finite set ι, and the condition on the velocity ν is that Σ kᵢνᵢ
+      = 0 with integers kᵢ only if all kᵢ are 0, which is the linear independence over ℚ. The dimension may be
+      0.
+    checked: 2026-12-28

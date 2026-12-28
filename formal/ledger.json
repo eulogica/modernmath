@@ -41582,6 +41582,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.compMeasurePreservingLp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:koopman-operators-of-continuous-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.comp_aestronglyMeasurable₂",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
@@ -53520,6 +53533,58 @@
   "line": 372,
   "labels": [
    "thm:locally-integrable-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DomMulAct.mk_smul_indicatorConstLp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DomMulAct.norm_smul_Lp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DomMulAct.smul_Lp_ae_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DomMulAct.smul_Lp_const",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -120869,6 +120934,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableVAdd₂",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
+  "kind": "class",
+  "line": 456,
+  "labels": [
+   "def:measurable-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Measure.eq_prod_of_integral_mul_boundedContinuousFunction",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean",
@@ -123503,7 +123581,8 @@
   "line": 54,
   "labels": [
    "prop:bochner-mollification",
-   "thm:continuity-of-composition-lebesgue"
+   "thm:continuity-of-composition-lebesgue",
+   "thm:koopman-operators-of-continuous-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -260819,6 +260898,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContRepresentation.IsUnitary.exists_mem_closedConvexHull_mem_invariants",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/OrbitConvexHull.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "thm:mean-ergodic-theorem-for-semigroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Continuous.exists_joined_one_mul_mul_star_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean",
@@ -267459,13 +267551,40 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.continuous_flowAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:unit-time-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.continuous_lpKoopman_apply",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
   "kind": "theorem",
   "line": 109,
   "labels": [
-   "ex:translation-semigroups"
+   "ex:translation-semigroups",
+   "thm:koopman-operators-of-continuous-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.convex_flowInvariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:set-of-invariant-measures-of-a-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -267589,6 +267708,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.extremePoints_flowInvariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Extreme.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:ergodic-measures-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.flowAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:unit-time-average"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.flowAverage_eq_self_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:unit-time-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.flowAverage_mem_flowInvariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:unit-time-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.flowBowenEntourage",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/TopologicalEntropy/Flow.lean",
@@ -267648,6 +267819,32 @@
   "line": 338,
   "labels": [
    "prop:flow-dynamical-entourages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.flowInvariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:invariant-measures-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.flowInvariantProbabilities_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:invariant-measures-of-commuting-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -267784,6 +267981,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.image_flowAverage_invariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:unit-time-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.image_omegaLimit_eq_of_eventually_mem",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
@@ -267798,6 +268008,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.integral_flowAverage_eq_integral_intervalIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:unit-time-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.integral_flowAverage_eq_intervalIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:unit-time-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isClosed_flowInvariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:set-of-invariant-measures-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.isClosed_setOf_forall_apply_mem",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/OmegaLimit.lean",
@@ -267805,6 +268054,19 @@
   "line": 149,
   "labels": [
    "prop:flow-invariant-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.isCompact_flowInvariantProbabilities",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:set-of-invariant-measures-of-a-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -267964,6 +268226,32 @@
   "labels": [
    "prop:discrete-time-flows",
    "prop:time-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.measurableVAdd₂_toAddAction_flow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Basic.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:continuous-flows-are-measurable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.mem_extremePoints_flowInvariantProbabilities_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/InvariantProbabilities/Extreme.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:ergodic-measures-of-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -277000,6 +277288,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Lp.continuous_compMeasurePreserving_vadd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "thm:koopman-representations-of-measurable-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Lp.curryEquiv",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/Curry.lean",
@@ -277177,6 +277478,63 @@
   "line": 244,
   "labels": [
    "ex:uniformly-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Basic.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "cor:eigenfunctions-of-weakly-mixing-flows",
+   "thm:weak-mixing-and-eigenfunctions",
+   "thm:weak-mixing-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsWeaklyMixing.ergodicVAdd_prod",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Product.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "cor:eigenfunctions-of-weakly-mixing-flows",
+   "thm:characterisations-of-weak-mixing",
+   "thm:weak-mixing-and-eigenfunctions",
+   "thm:weak-mixing-of-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsWeaklyMixing.exists_ae_eq_const_of_eigenfunction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:weak-mixing-and-eigenfunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.IsWeaklyMixing.map",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Descent.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:factors-of-weakly-mixing-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -277396,6 +277754,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.isWeaklyMixing_compHom_mulLeft_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Rescale.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:time-means-of-correlations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isWeaklyMixing_iff_forall_eigenfunction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "cor:eigenfunctions-of-weakly-mixing-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Rescale.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:time-means-of-correlations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_norm_inner_koopmanGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:time-means-of-correlations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isWeaklyMixing_iff_tendsto_average_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Square.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:time-means-of-correlations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isWeaklyMixing_of_forall_eigenfunction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Koopman.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:weak-mixing-and-eigenfunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.log_inv_det_le_expGrowthInf_measure_linearBowenBall",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/TopologicalEntropy/LinearBowenVolume.lean",
@@ -277534,6 +277970,32 @@
   "line": 338,
   "labels": [
    "thm:bernoulli-shifts-are-mixing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.weakMixingSMul_iterateMulAct_shift_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "ex:weakly-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.weakMixingSMul_iterateMulAct_shift_one_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "ex:weakly-mixing-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -278037,6 +278499,20 @@
   "line": 96,
   "labels": [
    "lem:conull-sets-mapped-into-themselves-by-a-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_measure_preimage_vadd_symmDiff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "cor:koopman-group-of-a-flow",
+   "thm:koopman-representations-of-measurable-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -287517,6 +287993,19 @@
   "line": 240,
   "labels": [
    "thm:symmetrisation-and-symmetric-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AddCircle.denseRange_coe_add_mul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Kronecker.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "cor:kronecker-theorem-for-linear-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -300161,6 +300650,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFactorMap.weakMixingSMul_iterateMulAct",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor/WeakMixing.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:factors-of-weakly-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFactorMapSMul",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
@@ -300411,6 +300913,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFactorMapSMul.weakMixingSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:factors-of-weakly-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMapVAdd.isWeaklyMixing",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Factor/Descent.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:factors-of-weakly-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFunctionField.ratFunc",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
@@ -300640,6 +301168,19 @@
   "line": 485,
   "labels": [
    "prop:isomorphism-modulo-null-sets-is-an-equivalence-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull.weakMixingSMul_iterateMulAct_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Factor/WeakMixing.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:factors-of-weakly-mixing-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -303581,7 +304122,8 @@
   "kind": "theorem",
   "line": 314,
   "labels": [
-   "cor:diagonal-action-of-a-mixing-action"
+   "cor:diagonal-action-of-a-mixing-action",
+   "thm:characterisations-of-weak-mixing"
   ],
   "sha256": null,
   "group": 2,
@@ -308742,6 +309284,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.weakMixingSMul_arrowAction_self_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "ex:weakly-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.weakMixingSMul_infinitePi_const_of_reindex",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
@@ -313513,6 +314068,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UnitAddTorus.mFourier_coe_add_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Kronecker.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:eigenvalues-of-linear-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UnitAddTorus.mFourier_coe_apply",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/Monomial.lean",
@@ -313520,6 +314088,19 @@
   "line": 353,
   "labels": [
    "def:characters-of-the-torus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UnitAddTorus.tendsto_inv_smul_intervalIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/Kronecker.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:kronecker-weyl-theorem-for-linear-flows"
   ],
   "sha256": null,
   "group": 2,
@@ -318517,7 +319098,8 @@
   "kind": "def",
   "line": 89,
   "labels": [
-   "cor:diagonal-action-of-a-mixing-action"
+   "cor:diagonal-action-of-a-mixing-action",
+   "def:weakly-mixing-action"
   ],
   "sha256": null,
   "group": 2,
@@ -318530,7 +319112,8 @@
   "kind": "theorem",
   "line": 169,
   "labels": [
-   "thm:ergodicity-of-reindexing-actions"
+   "thm:ergodicity-of-reindexing-actions",
+   "thm:weak-mixing-implies-ergodicity"
   ],
   "sha256": null,
   "group": 2,
@@ -321900,6 +322483,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.continuous_lpKoopman_apply",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:koopman-operators-of-continuous-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.continuous_lpKoopman_apply_of_measurableSMul₂",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman/Measurable.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:koopman-representations-of-measurable-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.continuous_measureReal_preimage_vadd_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
+  "kind": "theorem",
+  "line": 456,
+  "labels": [
+   "cor:koopman-group-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.continuous_modularCharacter",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
@@ -323768,6 +324390,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ergodicVAdd_iff_forall_koopmanGroup_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/MeanErgodic.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:ergodicity-and-fixed-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ergodicVAdd_rat_real",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean",
@@ -324013,6 +324648,19 @@
   "line": 131,
   "labels": [
    "thm:cohomological-equation-on-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_ae_eq_const_norm_of_eigenfunction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:eigenfunctions-of-ergodic-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -327504,6 +328152,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.inner_indicatorConstLp_koopmanGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instContractibleSpaceUniversalGSpace",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean",
@@ -330029,6 +330690,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isUnitary_lpKoopman",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isUnitary_phaseGroup",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/PhaseGroup.lean",
@@ -330494,6 +331168,46 @@
   "line": 54,
   "labels": [
    "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.koopmanGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
+  "kind": "def",
+  "line": 395,
+  "labels": [
+   "cor:koopman-group-of-a-flow",
+   "def:koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.koopmanGroup_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "cor:koopman-group-of-a-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.koopmanGroup_isUnitary",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Koopman.lean",
+  "kind": "theorem",
+  "line": 436,
+  "labels": [
+   "cor:koopman-group-of-a-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -330981,6 +331695,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.linearTorusFlow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/LinearTorusFlow.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:linear-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lintegral_positiveReturnTime_eq_measure",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
@@ -331146,6 +331873,45 @@
   "line": 93,
   "labels": [
    "cor:norm-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lpKoopman",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lpPullback",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman/Pullback.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lpPullback_op_mul",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman/Pullback.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -331689,6 +332455,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.memLp_of_eigenfunction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:eigenfunctions-of-ergodic-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_absolutelySummingOperators_one_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
@@ -331813,6 +332592,19 @@
   "line": 625,
   "labels": [
    "ex:multiplication-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_eigenspace_koopmanGroup_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Eigenfunction.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "def:eigenfunction-of-an-action"
   ],
   "sha256": null,
   "group": 2,
@@ -336224,6 +337016,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.star_lpKoopman",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:rules-for-the-koopman-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.stateSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/State/Space.lean",
@@ -336565,6 +337370,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_average_inner_koopmanGroup_of_ergodicVAdd",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/MeanErgodic.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:averaged-correlations-of-ergodic-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_ballPoissonIntegral",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
@@ -336718,6 +337536,19 @@
   "line": 54,
   "labels": [
    "lem:correlations-on-a-pi-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_measure_preimage_inv_smul_symmDiff",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LpKoopman/Measurable.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:koopman-representations-of-measurable-actions"
   ],
   "sha256": null,
   "group": 2,
@@ -337689,6 +338520,19 @@
   "line": 84,
   "labels": [
    "def:absolutely-summing-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.weakMixingSMul_iterateMulAct_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "def:weakly-mixing-action"
   ],
   "sha256": null,
   "group": 2,

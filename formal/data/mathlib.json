@@ -24991,6 +24991,14 @@
    "start": 115,
    "kind": "theorem"
   },
+  "Continuous.compMeasurePreservingLp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving",
+   "line": 107,
+   "end": 111,
+   "start": 107,
+   "kind": "theorem"
+  },
   "Continuous.comp_aestronglyMeasurable₂": {
    "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
    "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
@@ -32375,6 +32383,38 @@
    "line": 372,
    "end": 386,
    "start": 372,
+   "kind": "theorem"
+  },
+  "DomMulAct.mk_smul_indicatorConstLp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.DomAct.Basic",
+   "line": 61,
+   "end": 66,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "DomMulAct.norm_smul_Lp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.DomAct.Basic",
+   "line": 106,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "DomMulAct.smul_Lp_ae_eq": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.DomAct.Basic",
+   "line": 46,
+   "end": 47,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "DomMulAct.smul_Lp_const": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/DomAct/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.DomAct.Basic",
+   "line": 56,
+   "end": 58,
+   "start": 55,
    "kind": "theorem"
   },
   "DoubleCentralizer": {
@@ -74198,6 +74238,14 @@
    "end": 298,
    "start": 290,
    "kind": "theorem"
+  },
+  "MeasurableVAdd₂": {
+   "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
+   "module": "Mathlib.MeasureTheory.Group.Arithmetic",
+   "line": 456,
+   "end": 458,
+   "start": 454,
+   "kind": "class"
   },
   "Measure.eq_prod_of_integral_mul_boundedContinuousFunction": {
    "file": "Mathlib/MeasureTheory/Measure/HasOuterApproxClosedProd.lean",
