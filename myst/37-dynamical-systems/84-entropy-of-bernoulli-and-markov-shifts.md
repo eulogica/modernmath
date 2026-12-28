@@ -2,12 +2,12 @@
 # Entropy of Bernoulli and Markov shifts
 
 The entropy of a Bernoulli shift with countably many letters $a$ of the probabilities $p_a$ is $-\sum_ap_a\log p_a$, and the entropy of a
-stationary Markov shift with finitely many letters is the mean value of the entropies of the rows of its transition matrix, weighted with
-the stationary distribution. For example, the entropy is $\log2$ for the tosses of a fair coin and $\log6$ for the throws of a fair die. So
-the two-sided shifts of these two experiments are not isomorphic modulo null sets, although their Koopman operators on $L^2$ are unitarily
-equivalent. In a third experiment the letters are $0$ and $1$, the letter $1$ is always followed by $0$, and $0$ is followed by $0$ with the
-probability $\frac1\lambda$, where $\lambda$ is the golden ratio $\frac{1+\sqrt5}2$. The entropy of this Markov shift is $\log\lambda$. No
-invariant probability measure on the set of the sequences without the word $11$ has a larger entropy.
+stationary Markov shift with finitely many letters is the mean entropy of the rows of its transition matrix, weighted with the stationary
+distribution. For example, the entropy is $\log2$ for the tosses of a fair coin and $\log6$ for the throws of a fair die. So the two-sided
+shifts of these two experiments are not isomorphic modulo null sets, although their Koopman operators on $L^2$ are unitarily equivalent. In
+a third experiment the letters are $0$ and $1$, the letter $1$ is always followed by $0$, and $0$ is followed by $0$ with the probability
+$\frac1\lambda$, where $\lambda$ is the golden ratio $\frac{1+\sqrt5}2$. The entropy of this Markov shift is $\log\lambda$. No invariant
+probability measure on the set of the sequences without the word $11$ has a larger entropy.
 
 This page contains, as its main results, the entropy of the Bernoulli shifts with countably many letters
 ({prf:ref}`thm-entropy-of-bernoulli-shifts`) and with an arbitrary base ({prf:ref}`thm-entropy-of-bernoulli-shifts-with-arbitrary-base`);
