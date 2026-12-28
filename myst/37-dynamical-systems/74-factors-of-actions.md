@@ -485,7 +485,7 @@ $$
 
 The condition on $Z$ is needed only for the second equation, which can fail without it, as the example after
 {prf:ref}`thm-disintegration-along-a-map` shows. The existence and the uniqueness of the measures hold for every measurable space $Z$, and
-so do {prf:ref}`prop-images-of-fibre-measures` and {prf:ref}`thm-equivariance-of-fibre-measures` and
+so do {prf:ref}`prop-images-of-fibre-measures`, {prf:ref}`thm-equivariance-of-fibre-measures`, and
 {prf:ref}`thm-fibres-of-ergodic-extensions`, with the same proofs.
 
 If $\mu(X)=1$, then the kernel $z\mapsto\mu_z$ is a regular conditional distribution of the identity map of $X$ given $\pi$

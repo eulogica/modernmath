@@ -77,7 +77,8 @@ If $T$ preserves $\mu$, then every factor $S$ of $T$ preserves its measure $\nu$
 $\nu$ ({prf:ref}`prop-images-of-invariant-measures`). If $T$ is ergodic, then so is every factor of $T$
 ({prf:ref}`prop-factors-of-ergodic-maps`). A factor map need not be surjective, but it is almost surjective in the following sense: if a set
 $B\in\mathcal{B}$ contains $\varphi(X)$, then $\nu(Y\setminus B)=\mu(\varphi^{-1}(Y\setminus B))=0$. In topological dynamics the factors are
-given by continuous surjective maps, and the equation holds at every point; compare {prf:ref}`def-semiconjugacy-of-flows`.
+given by continuous surjective maps, and the equation holds at every point; compare {prf:ref}`def-semiconjugacy-of-flows`. Factor maps
+between actions of groups and semigroups are in {prf:ref}`def-factor-map-of-actions`.
 
 :::{prf:proposition} Rules for factor maps
 :label: prop-rules-for-factor-maps

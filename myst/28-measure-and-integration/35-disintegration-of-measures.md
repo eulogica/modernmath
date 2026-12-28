@@ -334,8 +334,10 @@ $\kappa(z)(A\cap h^{-1}(C))=1_C(z)\kappa(z)(A)$ for almost every $z$, and the in
 
 The condition on $Z$ in (2) cannot be omitted, not even if the points of $Z$ are measurable. Let $X=[0,1]$ with the Borel sets and Lebesgue
 measure $\mu$, let $Z=[0,1]$ with the $\sigma$-algebra of the countable sets and their complements, and let $h$ be the identity map. Every
-measurable set $C\subseteq Z$ is a null set, or its complement is one. So the constant kernel $\kappa(z)=\mu$ satisfies the condition in (1),
-but $\kappa(z)(h^{-1}(z))=0$ for every $z\in Z$.
+measurable set $C\subseteq Z$ is a null set, or its complement is one. So the constant kernel $\kappa(z)=\mu$ satisfies the condition in
+(1), but $\kappa(z)(h^{-1}(z))=0$ for every $z\in Z$. If a group acts on $X$ and $Z$ by measurable maps and preserves $\mu$, and if $h$ is a
+factor map, then each element of the group permutes the measures $\kappa(z)$ up to a null set
+({prf:ref}`thm-equivariance-of-fibre-measures`).
 
 :::{prf:corollary} Disintegration of s-finite measures
 :label: cor-disintegration-of-s-finite-measures

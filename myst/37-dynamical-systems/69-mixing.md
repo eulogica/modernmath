@@ -415,7 +415,8 @@ and this has the limit $\mu(A)\mu(A')\nu(B)\nu(B')$ along $\mathcal{F}$. So the 
 By induction the same holds for finitely many actions. Conversely, if the action on the product is mixing along $\mathcal{F}$, then so are
 the two actions, by {prf:ref}`thm-factors-of-mixing-actions` for the projections. For ergodicity there is no such theorem: if $T$ is a
 rotation of the circle $\mathbb{R}/\mathbb{Z}$ by an element of infinite order, then $T$ is ergodic, but $T\times T$ is not, because the
-difference of the two coordinates is an invariant function that is not constant almost everywhere.
+difference of the two coordinates is an invariant function that is not constant almost everywhere. The ergodic measures for $T\times T$ with
+the marginals of the product measure are in {prf:ref}`ex-joinings`(2).
 
 :::{prf:corollary} The diagonal action of a mixing action
 :label: cor-diagonal-action-of-a-mixing-action
