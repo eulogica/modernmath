@@ -20,17 +20,18 @@ the entropy of a continuous map of a compact space by the entropy of a factor an
 (Theorems~\ref{thm:entropy-of-time-maps} and~\ref{thm:entropy-of-flows}); and the computation of the entropy of a flow in continuous time
 (Theorem~\ref{thm:entropy-of-flows-in-continuous-time}).
 
-It also contains the rules for the dynamical entourages of iterates (Proposition~\ref{prop:dynamical-entourages-of-iterates}) and of
-products (Proposition~\ref{prop:covers-and-nets-of-products}); the entropy of integer powers
-(Corollary~\ref{cor:entropy-of-integer-powers}); examples that show that uniform continuity and invariance are needed in the rules for
-iterates and for products (Examples~\ref{ex:iterates-of-a-discontinuous-map} and~\ref{ex:products-of-sets-that-are-not-invariant}); the nets
-of a factor (Proposition~\ref{prop:nets-of-factors}); the equality of the entropies of a continuous map of a compact space and of a factor
-on a Hausdorff space, if the fibres are finite or if the map does not increase distances in the fibres
-(Corollary~\ref{cor:entropy-of-factors-with-small-fibres}); the uniform equicontinuity of the time maps for a compact set of times
-(Lemma~\ref{lem:compact-sets-of-times}); the definition of the entropy of a flow (Definition~\ref{def:entropy-of-a-flow}) with an example
-(Example~\ref{ex:entropy-of-a-linear-flow}); the dynamical entourages of a flow (Definition~\ref{def:flow-dynamical-entourage} and
-Proposition~\ref{prop:flow-dynamical-entourages}); and the entropy $0$ of the time maps on compact pieces of orbits
-(Theorem~\ref{thm:entropy-of-orbit-segments}).
+It also contains the rules for the dynamical entourages and covers of iterates (Proposition~\ref{prop:dynamical-entourages-of-iterates}), of
+the inverse of a bijective map (Proposition~\ref{prop:dynamical-entourages-of-the-inverse}), and of products
+(Proposition~\ref{prop:covers-and-nets-of-products}); the entropy of integer powers (Corollary~\ref{cor:entropy-of-integer-powers});
+examples that show that uniform continuity and invariance are needed in the rules for iterates and for products
+(Examples~\ref{ex:iterates-of-a-discontinuous-map} and~\ref{ex:products-of-sets-that-are-not-invariant}); the nets of a factor
+(Proposition~\ref{prop:nets-of-factors}); the equality of the entropies of a continuous map of a compact space and of a factor on a
+Hausdorff space, if the fibres are finite or if the map does not increase distances in the fibres
+(Corollary~\ref{cor:entropy-of-factors-with-small-fibres}); the uniform equicontinuity of the time maps of a flow on a compact space for a
+compact set of times (Lemma~\ref{lem:compact-sets-of-times}); the definition of the entropy of a flow
+(Definition~\ref{def:entropy-of-a-flow}) with an example (Example~\ref{ex:entropy-of-a-linear-flow}); the dynamical entourages of a flow
+(Definition~\ref{def:flow-dynamical-entourage} and Proposition~\ref{prop:flow-dynamical-entourages}); and the entropy $0$ of the time maps
+on compact pieces of orbits (Theorem~\ref{thm:entropy-of-orbit-segments}).
 
 \paragraph{Conventions.} The definition of the entropy, its first properties, and the notation are taken from
 Page~\ref{sec:topological-entropy}, as on Page~\ref{sec:computing-topological-entropy}. In particular
@@ -47,17 +48,20 @@ The orbit of a point under $T^k$ consists of every $k$-th point of the orbit und
 steps if and only if the orbits of $T^k$ are close for $n$ steps, where now the closeness includes the $k-1$ points that $T^k$ leaves out.
 
 \begin{proposition}[Dynamical entourages of iterates]\label{prop:dynamical-entourages-of-iterates}
-\uses{def:dynamical-entourage, def:dynamical-cover}
+\uses{def:dynamical-entourage, def:dynamical-cover, def:topological-entropy}
 Let $X$ be a set, let $T\colon X\to X$ be a map, let $U$ be a relation on $X$, and let $k,m,n\in\mathbb{N}$.
 \begin{enumerate}
 \item If $(x,y)\in U^T_m$ and $(T^m(x),T^m(y))\in U^T_n$, then $(x,y)\in U^T_{m+n}$.
 \item Let $W=U^T_k$. Then $W^{T^k}_n=U^T_{kn}$.
 \item For every $F\subseteq X$ we have $\mathrm{cov}_n(T^k,F,U^T_k)=\mathrm{cov}_{kn}(T,F,U)$. A set is a $(U^T_k,n)$-dynamical net in $F$
   for $T^k$ if and only if it is a $(U,kn)$-dynamical net in $F$ for $T$.
+\item If $k\geq1$, then $h_{\mathrm{cov}}(T^k,F,U^T_k)=k\,h_{\mathrm{cov}}(T,F,U)$ and
+  $h^-_{\mathrm{cov}}(T^k,F,U^T_k)=k\,h^-_{\mathrm{cov}}(T,F,U)$ for every $F\subseteq X$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
+\uses{lem:growth-rates-along-sequences, prop:cover-numbers}
 (1) Let $0\leq j<m+n$. If $j<m$, then $(T^j(x),T^j(y))\in U$ by the first assumption. If $j\geq m$, then
 $T^j(x)=T^{j-m}(T^m(x))$ and $j-m<n$, and the second assumption applies.
 
@@ -65,6 +69,13 @@ $T^j(x)=T^{j-m}(T^m(x))$ and $j-m<n$, and the second assumption applies.
 $0\leq i<k$. The numbers $kj+i$ are the numbers from $0$ to $kn-1$.
 
 (3) Dynamical covers and nets are defined by the dynamical entourages. So the claims follow from (2).
+
+(4) The numbers $\mathrm{cov}_m(T,F,U)$ do not decrease with $m$ (Proposition~\ref{prop:cover-numbers}(1)). So by (3) and by
+Lemma~\ref{lem:growth-rates-along-sequences}, applied to $m_n=kn$, we have
+\[
+h_{\mathrm{cov}}(T^k,F,U^T_k)=\limsup_{n\to\infty}\frac1n\log\mathrm{cov}_{kn}(T,F,U)=k\,h_{\mathrm{cov}}(T,F,U),
+\]
+and the same equation with lower limits.
 \end{proof}
 
 \begin{theorem}[Power rule for the entropy]\label{thm:entropy-of-iterates}
@@ -77,22 +88,17 @@ Let $X$ be a uniform space, let $T\colon X\to X$ be a map, let $F\subseteq X$, a
 \end{theorem}
 
 \begin{proof}
-\uses{prop:dynamical-entourages-of-iterates, lem:growth-rates-along-sequences, prop:cover-numbers, prop:dynamical-entourage}
-Let $U$ be an entourage. By Proposition~\ref{prop:dynamical-entourages-of-iterates}(3) and Lemma~\ref{lem:growth-rates-along-sequences},
-applied to the sequence of the numbers $\mathrm{cov}_m(T,F,U)$, which is nondecreasing (Proposition~\ref{prop:cover-numbers}(1)), and to
-$m_n=kn$, we have
-\[
-h_{\mathrm{cov}}(T^k,F,U^T_k)=\limsup_{n\to\infty}\frac1n\log\mathrm{cov}_{kn}(T,F,U)=k\,h_{\mathrm{cov}}(T,F,U),
-\]
-and the same equation with lower limits.
+\uses{prop:dynamical-entourages-of-iterates, prop:cover-numbers, prop:dynamical-entourage, def:dynamical-entourage}
+Let $U$ be an entourage of $X$.
 
-(1) Since $k\geq1$, we have $U^T_k\subseteq U$. So
-$h_{\mathrm{cov}}(T^k,F,U)\leq h_{\mathrm{cov}}(T^k,F,U^T_k)=k\,h_{\mathrm{cov}}(T,F,U)\leq k\,h(T,F)$ by
-Proposition~\ref{prop:cover-numbers}(1). Take the supremum over $U$. The same argument applies to the lower limits.
+(1) Since $k\geq1$, we have $U^T_k\subseteq U$. By Propositions~\ref{prop:cover-numbers}(1)
+and~\ref{prop:dynamical-entourages-of-iterates}(4) it follows that
+$h_{\mathrm{cov}}(T^k,F,U)\leq h_{\mathrm{cov}}(T^k,F,U^T_k)=k\,h_{\mathrm{cov}}(T,F,U)\leq k\,h(T,F)$. Take the supremum over $U$. The same
+argument applies to the lower limits.
 
 (2) If $T$ is uniformly continuous, then $U^T_k$ is an entourage by Proposition~\ref{prop:dynamical-entourage}(4). So
-$k\,h_{\mathrm{cov}}(T,F,U)=h_{\mathrm{cov}}(T^k,F,U^T_k)\leq h(T^k,F)$. Take the supremum over $U$, and argue in the same way for the lower
-limits.
+$k\,h_{\mathrm{cov}}(T,F,U)=h_{\mathrm{cov}}(T^k,F,U^T_k)\leq h(T^k,F)$ by Proposition~\ref{prop:dynamical-entourages-of-iterates}(4). Take
+the supremum over $U$, and argue in the same way for the lower limits. The opposite inequalities are (1).
 \end{proof}
 
 By the Heine--Cantor theorem (Theorem~\ref{thm:heine-cantor}(1)) the equalities hold for every continuous map $T$ of a compact uniform
@@ -115,8 +121,28 @@ $((s,1),T(y))\in U$, and so $T(y)=(s,1)$ and $y=(s,0)$. Hence every $(U,n)$-dyna
 $\mathrm{cov}_n(T,F,U)=\infty$ for all $n\geq2$, and $h(T,F)=+\infty$.
 \end{proof}
 
-The orbit segments of length $n$ of $T^{-1}$ are those of $T$, run through in the opposite direction. So a bijective map and its inverse
-have the same entropy on every set that is mapped onto itself. No continuity is needed.
+The orbit segments of length $n+1$ of the inverse $T^{-1}$ of a bijective map $T$ are those of $T$, run through in the opposite direction.
+The segment of $T^{-1}$ that begins at $x$ is the segment of $T$ that begins at $T^{-n}(x)$.
+
+\begin{proposition}[Dynamical entourages and covers of the inverse]\label{prop:dynamical-entourages-of-the-inverse}
+\uses{def:dynamical-entourage, def:dynamical-cover}
+Let $T\colon X\to X$ be a bijective map of a set $X$, let $U$ be a relation on $X$, let $F\subseteq X$, and let $n\in\mathbb{N}$.
+\begin{enumerate}
+\item For $x,y\in X$ we have $(x,y)\in U^{T^{-1}}_{n+1}$ if and only if $(T^{-n}(x),T^{-n}(y))\in U^T_{n+1}$.
+\item We have $\mathrm{cov}_{n+1}(T^{-1},F,U)=\mathrm{cov}_{n+1}(T,T^{-n}(F),U)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) The second condition says that $(T^{j-n}(x),T^{j-n}(y))\in U$ for $0\leq j\leq n$. The numbers $j-n$ are the numbers $-i$ with
+$0\leq i\leq n$, and so this is the first condition.
+
+(2) Let $s\subseteq X$ be a finite set. By (1) it is a $(U,n+1)$-dynamical cover of $F$ for $T^{-1}$ if and only if $T^{-n}(s)$ is a
+$(U,n+1)$-dynamical cover of $T^{-n}(F)$ for $T$. The map $T^{-n}$ is bijective. So $T^{-n}(s)$ has as many elements as $s$, and every
+finite subset of $X$ is of the form $T^{-n}(s)$. Hence the two least numbers are equal.
+\end{proof}
+
+So a bijective map and its inverse have the same entropy on every set that is mapped onto itself. No continuity is needed.
 
 \begin{theorem}[Entropy of the inverse]\label{thm:entropy-of-the-inverse}
 \uses{def:topological-entropy}
@@ -125,13 +151,10 @@ $h^-(T^{-1},F)=h^-(T,F)$. In particular $h(T^{-1},X)=h(T,X)$ for every bijective
 \end{theorem}
 
 \begin{proof}
-\uses{def:dynamical-cover, def:dynamical-entourage}
-Let $U$ be a relation on $X$, let $n\geq0$, and let $s$ be a finite $(U,n+1)$-dynamical cover of $F$ for $T$. We show that $T^n(s)$ is a
-$(U,n+1)$-dynamical cover of $F$ for $T^{-1}$. Let $x\in F$. Then $T^{-n}(x)\in F$, and there is $y\in s$ with
-$(T^j(T^{-n}(x)),T^j(y))\in U$ for $0\leq j\leq n$. Let $y'=T^n(y)$, and write $i=n-j$. Then $T^j(T^{-n}(x))=T^{-i}(x)$ and
-$T^j(y)=T^{-i}(y')$. So $(T^{-i}(x),T^{-i}(y'))\in U$ for $0\leq i\leq n$, as required. Since $T^n(s)$ has as many elements as $s$, we get
-$\mathrm{cov}_{n+1}(T^{-1},F,U)\leq\mathrm{cov}_{n+1}(T,F,U)$. Since $T^{-1}(F)=F$, we can exchange $T$ and $T^{-1}$, and equality follows.
-Hence $T$ and $T^{-1}$ have the same cover entropies on $F$ for every entourage $U$, with upper and with lower limits.
+\uses{prop:dynamical-entourages-of-the-inverse}
+From $T(F)=F$ it follows that $T^{-n}(F)=F$ for all $n\in\mathbb{N}$. So for every entourage $U$ and every $n\in\mathbb{N}$ we have
+$\mathrm{cov}_{n+1}(T^{-1},F,U)=\mathrm{cov}_{n+1}(T,F,U)$ by Proposition~\ref{prop:dynamical-entourages-of-the-inverse}(2). Hence $T$ and
+$T^{-1}$ have the same cover entropies on $F$ for every entourage $U$, with upper and with lower limits. Take the suprema over $U$.
 \end{proof}
 
 The condition $T(F)=F$ cannot be replaced by $T(F)\subseteq F$. For the map $T(x)=\frac x2$ of $\mathbb{R}$ with the metric $|x-y|$ and for
@@ -443,7 +466,7 @@ in the points.
 
 \begin{lemma}[Compact sets of times]\label{lem:compact-sets-of-times}
 \uses{def:topological-flow, def:compact-space, def:equicontinuous}
-Let $\varphi$ be a flow of a topological monoid $T$ on a compact uniform space $X$, and let $K\subseteq T$ be compact. Then the family
+Let $\varphi$ be a flow of $\mathbb{R}$ on a compact uniform space $X$, and let $K\subseteq\mathbb{R}$ be compact. Then the family
 $(\varphi_u)_{u\in K}$ is uniformly equicontinuous: for every entourage $U$ of $X$ there is an entourage $V$ of $X$ with
 $(\varphi_u(x),\varphi_u(y))\in U$ for all $(x,y)\in V$ and $u\in K$.
 \end{lemma}
@@ -451,7 +474,7 @@ $(\varphi_u(x),\varphi_u(y))\in U$ for all $(x,y)\in V$ and $u\in K$.
 \begin{proof}
 \uses{prop:entourage-bases, prop:uniform-convergence-of-time-maps, thm:heine-cantor, prop:time-maps, def:uniform-structure}
 Let $W$ be a symmetric entourage with $W\circ W\circ W\subseteq U$ (Proposition~\ref{prop:entourage-bases}(2)). By
-Proposition~\ref{prop:uniform-convergence-of-time-maps} every $s\in K$ has a neighbourhood $N_s$ in $T$ with
+Proposition~\ref{prop:uniform-convergence-of-time-maps} every $s\in K$ has a neighbourhood $N_s$ in $\mathbb{R}$ with
 $(\varphi_s(x),\varphi_u(x))\in W$ for all $u\in N_s$ and $x\in X$. Since $K$ is compact, there are $s_1,\dots,s_p\in K$ such that
 $N_{s_1},\dots,N_{s_p}$ cover $K$. The maps $\varphi_{s_i}$ are continuous (Proposition~\ref{prop:time-maps}(1)), and hence uniformly
 continuous (Theorem~\ref{thm:heine-cantor}(1)). So the intersection $V$ of the sets $\{(x,y):(\varphi_{s_i}(x),\varphi_{s_i}(y))\in W\}$
@@ -459,6 +482,9 @@ with $1\leq i\leq p$ is an entourage. Let $(x,y)\in V$ and $u\in K$, and choose 
 $(\varphi_u(x),\varphi_{s_i}(x))$, $(\varphi_{s_i}(x),\varphi_{s_i}(y))$, and $(\varphi_{s_i}(y),\varphi_u(y))$ belong to $W$, and so
 $(\varphi_u(x),\varphi_u(y))\in U$.
 \end{proof}
+
+The proof uses of $\mathbb{R}$ only that it is a topological monoid. So the lemma holds for flows of every topological monoid, in particular
+for semiflows.
 
 \begin{theorem}[Entropy of the time maps]\label{thm:entropy-of-time-maps}
 \uses{def:topological-entropy, def:topological-flow, def:compact-space}
@@ -493,7 +519,7 @@ inequality. The same argument applies to the lower limits.
 
 The proof uses only the times $u\geq0$ and the fact that the family $(\varphi_u)_{0\leq u\leq r}$ is uniformly equicontinuous for every
 $r>0$. So the equations hold for every semiflow on a uniform space, compact or not, for which these families are uniformly equicontinuous.
-By Lemma~\ref{lem:compact-sets-of-times} this is the case for every semiflow on a compact uniform space.
+By Lemma~\ref{lem:compact-sets-of-times}, which holds for semiflows too, this is the case for every semiflow on a compact uniform space.
 
 \begin{definition}[Entropy of a flow]\label{def:entropy-of-a-flow}
 \uses{def:topological-flow, def:topological-entropy}
