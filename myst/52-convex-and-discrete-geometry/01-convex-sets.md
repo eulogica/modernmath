@@ -11,7 +11,7 @@ This page contains
 * the definition of the convex hull of a set ({prf:ref}`def-convex-hull`);
 * the definitions of centres of mass and of convex combinations in a vector space over an ordered field ({prf:ref}`def-convex-combination`), and the theorem that the convex hull of a set is the set of the convex combinations of its points ({prf:ref}`thm-convex-hull-combinations`).
 
-[](#sec-caratheodory-radon-helly) bounds the number of points that a convex combination needs, and [](#sec-convex-functions) is about convex functions. The extreme points of compact convex sets are on [](#sec-extreme-points).
+[](#sec-caratheodory-radon-helly) bounds the number of points that a convex combination needs, and [](#sec-convex-functions) is about convex functions. The extreme points of compact convex sets are on [](#sec-extreme-points). [](#sec-convex-spaces) is about sets with convex combinations that need not be subsets of a vector space.
 
 :::{prf:definition} Convex set
 :label: def-convex-set
