@@ -421,14 +421,15 @@ correspond to all vector fields.
 
 In a note of 1900 Hadamard says that Bendixson and Picard had proved, without the assumption that the equations are analytic, that the
 solutions are continuous and differentiable as functions of the constants of integration, and the note gives a short proof from a course of
-1897–98. There the derivatives of the solutions solve a system of linear equations (pp. 64–66 of {cite}`Hadamard1900`). The work of Picard
-is a note in the fourth volume of the lectures of Darboux on the theory of surfaces, which we have not seen. The paper of Bendixson of 1896
-considers one equation $y'=f(x,y)$ with $f$ and $\partial f/\partial y$ continuous. It proves that the derivative of the solution with
-respect to the initial value $y_0$ is the exponential of the integral of $\partial f/\partial y$ along the solution, and that the derivative
-with respect to the initial point $x_0$ is the product of this exponential and $-f(x_0,y_0)$ (pp. 221 and 225 of {cite}`Bendixson1896`).
-These are the formulas of {prf:ref}`thm-variational-equation`(2) and (3) in dimension one. In 1919 Gronwall proved the differentiability of
-the solutions of a system with respect to a parameter with the inequality that is now called Grönwall's inequality (pp. 292–295 of
-{cite}`Gronwall1919`).
+1897–98. There the derivatives of the solutions solve a system of linear equations (pp. 64–66 of {cite}`Hadamard1900`). Picard's note of
+1896 considers one equation $y'=f(x,y)$ with a continuous function $f$ that has partial derivatives of the first two orders with respect to
+$y$, and proves that the solution has partial derivatives of the first order with respect to the initial values $x_0$ and $y_0$ (Section 7,
+pp. 363–366 of {cite}`Picard1896`). The paper of Bendixson of 1896 considers one equation $y'=f(x,y)$ with $f$ and $\partial f/\partial y$
+continuous. It proves that the derivative of the solution with respect to the initial value $y_0$ is the exponential of the integral of
+$\partial f/\partial y$ along the solution, and that the derivative with respect to the initial point $x_0$ is the product of this
+exponential and $-f(x_0,y_0)$ (pp. 221 and 225 of {cite}`Bendixson1896`). These are the formulas of {prf:ref}`thm-variational-equation`(2)
+and (3) in dimension one. In 1919 Gronwall proved the differentiability of the solutions of a system with respect to a parameter with the
+inequality that is now called Grönwall's inequality (pp. 292–295 of {cite}`Gronwall1919`).
 
 For fields of class $C^p$ on open subsets of Banach spaces, with $p\geq1$, Lang proves that the local flow is of class $C^p$ and that its
 derivative solves the linearised equation, by an induction that uses linear equations with parameters (Proposition 1.9, p. 76, and Theorem
