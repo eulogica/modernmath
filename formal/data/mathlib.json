@@ -27215,6 +27215,30 @@
    "start": 246,
    "kind": "theorem"
   },
+  "ErgodicSMul": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/Basic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.Basic",
+   "line": 43,
+   "end": 46,
+   "start": 36,
+   "kind": "class"
+  },
+  "ErgodicSMul.of_aestabilizer": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/Basic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.Basic",
+   "line": 81,
+   "end": 85,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.trans_isMinimal": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 116,
+   "end": 126,
+   "start": 111,
+   "kind": "theorem"
+  },
   "EuclideanGeometry.Concyclic": {
    "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
    "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
@@ -64480,6 +64504,14 @@
    "start": 694,
    "kind": "theorem"
   },
+  "MeasurableConstSMul": {
+   "file": "Mathlib/MeasureTheory/Group/Arithmetic.lean",
+   "module": "Mathlib.MeasureTheory.Group.Arithmetic",
+   "line": 438,
+   "end": 439,
+   "start": 435,
+   "kind": "class"
+  },
   "MeasurableEmbedding.schroederBernstein": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Embedding.lean",
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Embedding",
@@ -65741,6 +65773,14 @@
    "line": 260,
    "end": 263,
    "start": 260,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Integrable.condExpKernel_ae": {
+   "file": "Mathlib/Probability/Kernel/Condexp.lean",
+   "module": "Mathlib.Probability.Kernel.Condexp",
+   "line": 164,
+   "end": 170,
+   "start": 164,
    "kind": "theorem"
   },
   "MeasureTheory.Integrable.fintype_prod_dep": {
@@ -71207,6 +71247,22 @@
    "start": 615,
    "kind": "theorem"
   },
+  "MeasureTheory.aeconst_of_forall_preimage_smul_ae_eq": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/Basic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.Basic",
+   "line": 55,
+   "end": 62,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "MeasureTheory.aeconst_of_forall_smul_ae_eq": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/Basic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.Basic",
+   "line": 69,
+   "end": 72,
+   "start": 68,
+   "kind": "theorem"
+  },
   "MeasureTheory.aemeasurable_fderivWithin": {
    "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
    "module": "Mathlib.MeasureTheory.Function.Jacobian",
@@ -71801,6 +71857,14 @@
    "end": 59,
    "start": 55,
    "kind": "def"
+  },
+  "MeasureTheory.ergodicSMul_iterateMulAct": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/Basic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.Basic",
+   "line": 87,
+   "end": 94,
+   "start": 87,
+   "kind": "theorem"
   },
   "MeasureTheory.exists_eq_setAverage": {
    "file": "Mathlib/MeasureTheory/Integral/Average.lean",
@@ -72874,6 +72938,14 @@
    "line": 311,
    "end": 313,
    "start": 311,
+   "kind": "theorem"
+  },
+  "MeasureTheory.isClosed_setOfPred_preimage_ae_eq": {
+   "file": "Mathlib/MeasureTheory/Measure/ContinuousPreimage.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ContinuousPreimage",
+   "line": 113,
+   "end": 126,
+   "start": 104,
    "kind": "theorem"
   },
   "MeasureTheory.isCompactSystem_closedCompactCylinders": {
@@ -74773,6 +74845,14 @@
    "line": 240,
    "end": 247,
    "start": 234,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_measure_symmDiff_preimage_nhds_zero": {
+   "file": "Mathlib/MeasureTheory/Measure/ContinuousPreimage.lean",
+   "module": "Mathlib.MeasureTheory.Measure.ContinuousPreimage",
+   "line": 52,
+   "end": 102,
+   "start": 41,
    "kind": "theorem"
   },
   "MeasureTheory.tendsto_of_forall_isClosed_limsup_le": {
@@ -79185,6 +79265,14 @@
    "start": 101,
    "kind": "theorem"
   },
+  "MonoidHom.ergodic_of_dense_iUnion_preimage_one": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 259,
+   "end": 263,
+   "start": 251,
+   "kind": "theorem"
+  },
   "MonoidHom.isOpenMap_of_sigmaCompact": {
    "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
    "module": "Mathlib.Topology.Algebra.Group.OpenMapping",
@@ -79662,6 +79750,14 @@
    "line": 83,
    "end": 95,
    "start": 82,
+   "kind": "theorem"
+  },
+  "MulAction.aeconst_of_aestabilizer_eq_top": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/Basic.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.Basic",
+   "line": 75,
+   "end": 77,
+   "start": 74,
    "kind": "theorem"
   },
   "MulAction.aestabilizer": {
@@ -125630,6 +125726,22 @@
    "start": 269,
    "kind": "theorem"
   },
+  "aeconst_of_dense_aestabilizer_smul": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 138,
+   "end": 142,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "aeconst_of_dense_setOfPred_preimage_smul_ae": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 59,
+   "end": 66,
+   "start": 49,
+   "kind": "theorem"
+  },
   "aestronglyMeasurable_birkhoffAverage": {
    "file": "Mathlib/Dynamics/BirkhoffSum/Integrable.lean",
    "module": "Mathlib.Dynamics.BirkhoffSum.Integrable",
@@ -130327,6 +130439,38 @@
    "line": 169,
    "end": 170,
    "start": 169,
+   "kind": "theorem"
+  },
+  "ergodic_mul_left_iff_denseRange_zpow": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 220,
+   "end": 223,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "ergodic_mul_left_of_denseRange_zpow": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 214,
+   "end": 217,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "ergodic_smul_of_denseRange_pow": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 93,
+   "end": 101,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "ergodic_smul_of_denseRange_zpow": {
+   "file": "Mathlib/Dynamics/Ergodic/Action/OfMinimal.lean",
+   "module": "Mathlib.Dynamics.Ergodic.Action.OfMinimal",
+   "line": 152,
+   "end": 160,
+   "start": 144,
    "kind": "theorem"
   },
   "essInf": {

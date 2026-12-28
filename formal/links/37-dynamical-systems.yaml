@@ -3837,3 +3837,420 @@ cor:doubling-map-and-bernoulli-shift:
       product of copies of one probability measure. The sets X and Y and the homeomorphism between them are
       not stated.
     checked: 2026-12-27
+
+# Ergodic actions of groups and semigroups, and the decomposition into ergodic components (pages 57 and 58, 28 December 2026).
+
+# 57-ergodic-group-actions
+
+def:ergodic-action:
+  - decl: [MeasurableConstSMul, MeasureTheory.SMulInvariantMeasure, ErgodicSMul]
+    match: definition
+    note: >-
+      A type G with a scalar multiplication acts on α, without a multiplication on G. The first class
+      says that G acts by measurable maps, and the second one is the invariance of μ, by the measures
+      of the preimages of measurable sets; it does not contain the first one. ErgodicSMul G α μ is this
+      invariance together with the condition that a measurable set s with g⁻¹(s) = s almost everywhere,
+      for every g, is null or conull; for the sets in the domain of the completion see
+      Proposition~\ref{prop:criteria-for-ergodic-actions}(3). As here, the condition is on the almost
+      invariant sets, not on the invariant ones. Mathlib has no names for nonsingular and for
+      quasi-ergodic actions.
+    checked: 2026-12-27
+
+prop:criteria-for-ergodic-actions:
+  - decl: [MeasureTheory.aeconst_of_forall_preimage_smul_ae_eq,
+      MeasureTheory.aeconst_of_forall_smul_ae_eq, MulAction.aeconst_of_aestabilizer_eq_top,
+      ErgodicSMul.of_aestabilizer, MulAction.aestabilizer]
+    match: partial
+    note: >-
+      The first is (3) for actions that preserve μ: ergodicity is defined with measurable sets, and the
+      declaration extends it to the sets in the domain of the completion (NullMeasurableSet). The next
+      three are the same for groups, with the sets g • s and with the almost stabiliser of
+      Definition~\ref{def:almost-stabiliser}. The last one contains the proof that the almost stabiliser
+      is a subgroup, which gives (2) for a group that preserves μ. Statement (1), statement (2) for
+      semigroups, and nonsingular actions that do not preserve μ are not among them.
+    checked: 2026-12-27
+
+prop:adjoining-an-identity-to-an-action:
+  - decl: [TauCeti.smulInvariantMeasure_withOne_iff, TauCeti.ergodicSMul_withOne_iff]
+    source: tauceti
+    match: same
+    note: >-
+      WithOne S is the semigroup S with an identity element adjoined.
+    checked: 2026-12-27
+
+thm:ergodic-maps-as-actions:
+  - decl: MeasureTheory.ergodicSMul_iterateMulAct
+    match: same
+    note: >-
+      IterateMulAct f is the additive monoid ℕ, written multiplicatively, in which n acts on α as the
+      n-th iterate of f.
+    checked: 2026-12-27
+
+thm:one-ergodic-element:
+  - decl: ErgodicSMul.of_ergodic_smul
+    source: tauceti
+    match: same
+    note: >-
+      M is a type with a scalar multiplication on X. That the maps x ↦ mx
+      preserve μ is the assumption SMulInvariantMeasure M X μ.
+    checked: 2026-12-27
+
+ex:ergodic-actions:
+  - decl: [not_ergodicSMul_of_forall_smul_eq, TauCeti.smulInvariantMeasure_dirac_of_forall_smul_eq,
+      TauCeti.ergodicSMul_dirac]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is one implication of (1): a trivial action is not ergodic if some set and its complement
+      have positive measure. The other two are (2). The other implication of (1) follows from the
+      definition and is not stated, and neither is (3).
+    checked: 2026-12-27
+
+thm:invariant-functions-of-ergodic-actions:
+  - decl: ErgodicSMul.ae_eq_const_of_forall_ae_eq_comp_smul₀
+    source: tauceti
+    match: same
+    note: >-
+      NullMeasurable g μ is measurability for the completion of μ.
+    checked: 2026-12-27
+
+thm:absolutely-continuous-invariant-measures-of-actions:
+  - decl: [ErgodicSMul.eq_smul_of_absolutelyContinuous,
+      ErgodicSMul.eq_of_absolutelyContinuous_measure_univ_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The factor c is an element of [0, ∞] in Lean; since ν is finite, it can be taken finite. In the
+      second declaration ν is finite because μ and ν have the same total mass.
+    checked: 2026-12-27
+
+thm:ergodic-measures-of-actions-are-extreme-points:
+  - decl: [ErgodicSMul.iff_mem_extremePoints_measure_univ_eq, ErgodicSMul.iff_mem_extremePoints,
+      TauCeti.MeasureTheory.convex_invariantMeasuresOfMeasureUnivEq]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equivalence for finite measures, the second is the case of probability measures,
+      and the third says that the set is convex. The convex combinations have weights in ℝ≥0∞. That μ is
+      invariant is not a hypothesis there, since both conditions contain it.
+    checked: 2026-12-27
+
+thm:almost-invariant-functions-of-countable-semigroups:
+  - decl: TauCeti.MeasureTheory.exists_smul_invariant_ae_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a countable group and of a function with the values 0 and 1, stated for sets: a
+      measurable set that is almost invariant is equal almost everywhere to an invariant measurable set.
+      As here, the action need not be nonsingular. Other semigroups and other functions are not covered.
+    checked: 2026-12-27
+
+cor:ergodicity-and-invariant-sets-for-actions:
+  - decl: [TauCeti.MeasureTheory.exists_smul_invariant_ae_eq, TauCeti.MeasureTheory.ergodicSMul_iff_forall_smul_invariant]
+    source: tauceti
+    match: partial
+    note: >-
+      The two claims for a countable group that acts by measurable maps; the
+      second one for invariant measures. The countable semigroups of (a) and the
+      measurable groups of (b) are not covered.
+    checked: 2026-12-27
+
+prop:factors-of-ergodic-actions:
+  - decl: [TauCeti.IsFactorMapSMul.smulInvariantMeasure, TauCeti.IsFactorMapSMul.ergodicSMul,
+      ErgodicSMul.map, MeasurableEmbedding.smulInvariantMeasure_map_iff,
+      MeasurableEmbedding.ergodicSMul_map_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1): IsFactorMapSMul M π μ ν says that π is measurable, that ν is the image of μ,
+      and that, for each m, π(mx) = mπ(x) for almost every x. The third is the case in which this holds for
+      every x. The last two are (2): a MeasurableEmbedding is an injective measurable map that takes
+      measurable sets to measurable sets. In (1) Lean assumes only on the space Y that the elements act by
+      measurable maps, and in (2) on neither space.
+    checked: 2026-12-27
+
+thm:translations-of-measurable-groups:
+  - decl: ErgodicSMul
+    match: related
+    note: >-
+      The class of the ergodic actions. Both statements are proved in full in
+      Mathlib/Dynamics/Ergodic/Action/Regular.lean, but as two instances of this class without a name,
+      and so they cannot be named here. They are stated for an s-finite measure on a group with a
+      measurable multiplication and a measurable inversion. The right translations are there the action
+      of the opposite group Gᵐᵒᵖ, in which g acts as x ↦ xg.
+    checked: 2026-12-27
+
+prop:elements-that-preserve-a-finite-measure:
+  - decl: MeasureTheory.Measure.isClosed_setOf_map_smul_eq_self
+    source: tauceti
+    match: general
+    note: >-
+      The space has the property HasOuterApproxClosed: the indicator function of every closed set F is a
+      limit from above of bounded continuous functions. Perfectly normal spaces have it, since F is the
+      zero set of a continuous function g with values in [0, 1], and the functions (1 − g)ⁿ converge;
+      Mathlib has the instance for pseudometrizable spaces. A set with a first countable topology acts on
+      the space, without a multiplication. The consequence for elements with dense powers, which stands
+      after the proof, is MeasureTheory.Measure.smulInvariantMeasure_of_denseRange_zpow.
+    checked: 2026-12-27
+
+lem:continuity-of-preimages-in-measure:
+  - decl: MeasureTheory.tendsto_measure_symmDiff_preimage_nhds_zero
+    match: general
+    note: >-
+      For continuous maps between two spaces X and Y that converge in the
+      compact-open topology along a filter and take a measure μ on X to a
+      measure ν on Y. A continuous map P × X → X gives a continuous map from P
+      to C(X, X), and the filter of the neighbourhoods of q gives the lemma. The
+      spaces need only be R₁, and μ need only be inner regular on the sets of
+      finite measure.
+    checked: 2026-12-27
+
+thm:sets-invariant-under-a-dense-set:
+  - decl: [MeasureTheory.isClosed_setOfPred_preimage_ae_eq,
+      aeconst_of_dense_setOfPred_preimage_smul_ae, aeconst_of_dense_aestabilizer_smul]
+    match: partial
+    note: >-
+      The first is (1) for a set A of finite measure, stated for a family of continuous
+      measure-preserving maps that depends continuously on a parameter; the measure need not be σ-finite.
+      The second is (2) for finite measures, and the third is the same for groups, with the almost
+      stabiliser. The space need only be R₁ in place of Hausdorff.
+    checked: 2026-12-27
+  - decl: [TauCeti.isClosed_aestabilizer, TauCeti.aeconst_of_dense_aestabilizer_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Statements (1) and (2) for groups, for σ-finite measures and sets of any measure. The measure need
+      only be inner regular on the sets of finite measure, and the space need only be R₁. For measures
+      that are not σ-finite, and for semigroups that are not groups, (1) for sets of infinite measure and
+      (2) for infinite measures are in neither library.
+    checked: 2026-12-27
+
+thm:dense-subgroups-act-ergodically:
+  - decl: Subgroup.ergodicSMul_of_dense
+    source: tauceti
+    match: general
+    note: >-
+      The space need only be R₁ in place of Hausdorff, and the measure need only
+      be inner regular on the sets of finite measure.
+    checked: 2026-12-27
+
+thm:ergodicity-through-a-minimal-action:
+  - decl: ErgodicSMul.trans_isMinimal
+    match: general
+    note: >-
+      The space need only be R₁. The condition (mn)x = m(nx) is the assumption
+      IsScalarTower M N X, and M need not act on X as a monoid.
+    checked: 2026-12-27
+
+thm:elements-with-dense-powers:
+  - decl: [ergodic_smul_of_denseRange_pow, ergodic_smul_of_denseRange_zpow]
+    match: general
+    note: >-
+      The space need only be R₁. In the second declaration it is enough that the
+      inversion of the group is continuous.
+    checked: 2026-12-27
+
+prop:density-of-ergodic-subgroups:
+  - decl: DenseRange.zpow_of_ergodic_mul_left
+    match: partial
+    note: >-
+      For the subgroup generated by one element g, under the assumption that the map x ↦ gx is ergodic,
+      and so preserves μ. The group need not be Hausdorff.
+    checked: 2026-12-27
+
+thm:translations-of-locally-compact-groups:
+  - decl: MeasureTheory.Measure.ergodicSMul_self_of_isHaarMeasure
+    source: tauceti
+    match: general
+    note: >-
+      An instance. The group need not be Hausdorff, and the Haar measure need
+      only be σ-finite and inner regular on the sets of finite measure. Regular
+      Haar measures have the second property.
+    checked: 2026-12-27
+
+thm:ergodic-translations-of-compact-groups:
+  - decl: [ergodic_mul_left_iff_denseRange_zpow, ergodic_mul_left_of_denseRange_zpow,
+      DenseRange.zpow_of_ergodic_mul_left]
+    match: partial
+    note: >-
+      The first is the equivalence for a group with a countable base and a left invariant, finite, and
+      inner regular measure different from 0, such as a Haar measure of a compact group with a countable
+      base. The second is its implication from right to left. The third is the implication from left to
+      right, without a countable base.
+    checked: 2026-12-27
+  - decl: MeasureTheory.Measure.ergodicSMul_self_of_isHaarMeasure
+    source: tauceti
+    match: partial
+    note: >-
+      The step that dispenses with the countable base: the group acts ergodically on itself. Together
+      with Mathlib's ergodic_smul_of_denseRange_zpow it gives the implication from right to left for every
+      compact group.
+    checked: 2026-12-27
+
+thm:endomorphisms-with-dense-iterated-kernels:
+  - decl: MonoidHom.ergodic_of_dense_iUnion_preimage_one
+    match: same
+    note: >-
+      The kernel of the n-th iterate is written as the preimage of 1 under it.
+      The group need not be Hausdorff.
+    checked: 2026-12-27
+
+thm:countable-dense-subgroups-act-ergodically:
+  - decl: Subgroup.ergodicSMul_dense_subgroup
+    source: tauceti
+    match: general
+    note: >-
+      The group need not be Hausdorff, and the Haar measure need only be inner
+      regular on the sets of finite measure.
+    checked: 2026-12-27
+
+ex:translations-by-dense-subgroups:
+  - decl: [TauCeti.ergodicVAdd_rat_real, AddCircle.ergodic_vadd_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (1) for the group of the rational numbers. The second is the last
+      claim of (3): for the action of ℝ on ℝ/pℤ by translations, the map of the time t is ergodic if and
+      only if t/p is irrational; here p = 1. The second claim of (1), and (2), are not stated.
+    checked: 2026-12-27
+
+# 58-ergodic-components-of-actions
+
+def:almost-invariant-sigma-algebra:
+  - decl: TauCeti.aeSMulInvariants
+    source: tauceti
+    match: definition
+    note: >-
+      For a type M with a scalar multiplication on X, without a condition on the
+      maps x ↦ mx or on the measure.
+    checked: 2026-12-27
+
+prop:rules-for-the-almost-invariant-sigma-algebra:
+  - decl: [TauCeti.aeSMulInvariants_le, TauCeti.measurableSet_aeSMulInvariants_of_preimage_eq, TauCeti.aeSMulInvariants_le_of_absolutelyContinuous, TauCeti.aeSMulInvariants_congr_ae, TauCeti.aeSMulInvariants_smul_measure, TauCeti.ergodicSMul_iff_aeSMulInvariants, TauCeti.aeSMulInvariants_withOne]
+    source: tauceti
+    match: same
+    note: >-
+      In order: the two inclusions of (1), the three claims of (2), (3), and (4).
+      That the family is a σ-algebra is part of the definition in Lean.
+    checked: 2026-12-27
+
+prop:almost-invariant-and-invariant-sigma-algebras:
+  - decl: [TauCeti.measurableSet_aeSMulInvariants_of_preimage_eq,
+      TauCeti.MeasureTheory.exists_smul_invariant_ae_eq,
+      TauCeti.invariants_le_aeSMulInvariants_iterateMulAct]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the inclusion in (1), for every action. The second is the last claim of (1) for a
+      countable group. The third is the inclusion in the case of (3), with Mathlib's σ-algebra of the
+      invariant sets of T. The last claim of (1) for semigroups and for the groups of (b), and (2), are
+      not stated.
+    checked: 2026-12-27
+
+thm:functions-measurable-for-almost-invariant-sets:
+  - decl: TauCeti.aestronglyMeasurable_aeSMulInvariants_iff
+    source: tauceti
+    match: same
+    note: >-
+      The values are in a metrizable topological space. That the action is nonsingular is the assumption
+      that every map x ↦ mx is quasi-measure-preserving, and for this Mathlib requires measurability only
+      up to a null set.
+    checked: 2026-12-27
+
+prop:preimages-of-almost-invariant-sets:
+  - decl: [TauCeti.comap_aeSMulInvariants_le, TauCeti.comap_fst_aeSMulInvariants_le_prod,
+      TauCeti.comap_snd_aeSMulInvariants_le_prod, TauCeti.measurableSet_aeSMulInvariants_prod]
+    source: tauceti
+    match: general
+    note: >-
+      The first is (1), as an inclusion between σ-algebras: the preimages of the sets in 𝓘_S(ν) are in
+      𝓘_S(μ). The others are the three claims of (2) in order. Lean does not assume that the elements act
+      by measurable maps, and it has no assumption on the second measure, since Mathlib defines the
+      product for all measures.
+    checked: 2026-12-27
+
+def:component-measures:
+  - decl: TauCeti.actionComponentKernel
+    source: tauceti
+    match: definition
+    note: >-
+      Mathlib's kernel condExpKernel μ m for the σ-algebra m = 𝓘_S(μ), for a finite measure μ on a
+      standard Borel space. It is one choice of the component measures; by
+      Theorem~\ref{thm:laws-of-the-component-measures}(4) any other one is equal to it almost everywhere.
+    checked: 2026-12-27
+
+thm:laws-of-the-component-measures:
+  - decl: [MeasureTheory.Integrable.condExpKernel_ae,
+      ProbabilityTheory.condExp_ae_eq_integral_condExpKernel,
+      ProbabilityTheory.condExpKernel_comp_trim]
+    match: partial
+    note: >-
+      For the kernel condExpKernel μ m of a finite measure μ and any σ-algebra m of measurable sets; the
+      component measures are the case m = 𝓘_S(μ). The first two are (1), and the third is the first claim
+      of (2), as an equation between measures.
+    checked: 2026-12-27
+  - decl: [TauCeti.condExp_aeSMulInvariants_ae_eq_integral_actionComponentKernel,
+      TauCeti.actionComponentKernel_comp_trim, TauCeti.measure_eq_lintegral_actionComponentKernel,
+      TauCeti.integral_eq_integral_actionComponentKernel,
+      TauCeti.ae_actionComponentKernel_apply_eq_indicator,
+      TauCeti.ae_eq_actionComponentKernel_of_indicator,
+      TauCeti.Probability.ae_ae_eq_condExpKernel_of_measurable]
+    source: tauceti
+    match: partial
+    note: >-
+      For finite measures. In order: the equation in (1); (2) as an equation between measures, for sets,
+      and for integrable functions with values in a Banach space; (3); (4); and (5), for every conditional
+      kernel and for maps to a measurable space whose diagonal is measurable, which is the same as a
+      countably separated space by Theorem~\ref{thm:measurable-diagonal}. The case of functions with
+      values in [0, ∞] in (2) is not stated.
+    checked: 2026-12-27
+
+thm:component-measures-are-invariant:
+  - decl: [TauCeti.ae_forall_map_smul_actionComponentKernel, TauCeti.ae_smulInvariantMeasure_actionComponentKernel]
+    source: tauceti
+    match: general
+    note: >-
+      For finite measures. The first declaration says that the maps x ↦ mx take
+      almost every component measure to itself, the second one that almost every
+      component measure is an invariant measure.
+    checked: 2026-12-27
+
+thm:component-measures-of-an-ergodic-measure:
+  - decl: ErgodicSMul.ae_actionComponentKernel_eq
+    source: tauceti
+    match: same
+    note: >-
+      For the kernel actionComponentKernel M μ, one choice of the component measures.
+    checked: 2026-12-27
+
+thm:ergodic-measures-are-not-mixtures:
+  - decl: ErgodicSMul.ae_eq_of_comp_eq
+    source: tauceti
+    match: same
+    note: >-
+      The family κ is a Markov kernel. That π is a probability measure is not a hypothesis there, since it
+      follows from the equation for μ.
+    checked: 2026-12-27
+
+thm:ergodic-decomposition-for-countable-semigroups:
+  - decl: MeasureTheory.MeasurePreserving.ae_ergodic_ergodicComponentKernel
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a single map T, for a finite measure: almost all conditional measures given the
+      invariant sets of T are ergodic for T. By
+      Proposition~\ref{prop:almost-invariant-and-invariant-sigma-algebras} this is the theorem for the
+      action of ℕ by the iterates of T. For other semigroups it is not stated.
+    checked: 2026-12-27
+
+ex:ergodic-components:
+  - decl: [TauCeti.ae_actionComponentKernel_eq_dirac_of_forall_smul_eq,
+      TauCeti.Probability.ergodicSMul_arrowAction_infinitePi_const]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1), for finite measures. The second contains the claim of (4) that the product
+      measures β_p and β_q are ergodic: it is stated for a group that acts on a set of indices and can
+      move every finite set of indices off every finite set, as the group of all permutations of ℕ can.
+      The other claims of (4), and (2) and (3), are not stated.
+    checked: 2026-12-27

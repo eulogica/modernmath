@@ -115,6 +115,14 @@
    "start": 86,
    "kind": "theorem"
   },
+  "AddCircle.ergodic_vadd_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/AddCircleAdd.lean",
+   "module": "TauCeti.Dynamics.Ergodic.AddCircleAdd",
+   "line": 49,
+   "end": 55,
+   "start": 46,
+   "kind": "theorem"
+  },
   "AddCircle.exists_continuous_lift": {
    "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
    "module": "TauCeti.Topology.Instances.AddCircle.Lift",
@@ -5774,6 +5782,78 @@
    "start": 506,
    "kind": "theorem"
   },
+  "ErgodicSMul.ae_actionComponentKernel_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 127,
+   "end": 136,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.ae_eq_const_of_forall_ae_eq_comp_smul₀": {
+   "file": "TauCeti/MeasureTheory/Group/ErgodicExtreme.lean",
+   "module": "TauCeti.MeasureTheory.Group.ErgodicExtreme",
+   "line": 157,
+   "end": 165,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.ae_eq_of_comp_eq": {
+   "file": "TauCeti/MeasureTheory/Group/ErgodicExtreme.lean",
+   "module": "TauCeti.MeasureTheory.Group.ErgodicExtreme",
+   "line": 298,
+   "end": 334,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.eq_of_absolutelyContinuous_measure_univ_eq": {
+   "file": "TauCeti/MeasureTheory/Group/ErgodicExtreme.lean",
+   "module": "TauCeti.MeasureTheory.Group.ErgodicExtreme",
+   "line": 185,
+   "end": 195,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.eq_smul_of_absolutelyContinuous": {
+   "file": "TauCeti/MeasureTheory/Group/ErgodicExtreme.lean",
+   "module": "TauCeti.MeasureTheory.Group.ErgodicExtreme",
+   "line": 169,
+   "end": 180,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.iff_mem_extremePoints": {
+   "file": "TauCeti/MeasureTheory/Group/ErgodicExtreme.lean",
+   "module": "TauCeti.MeasureTheory.Group.ErgodicExtreme",
+   "line": 280,
+   "end": 282,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.iff_mem_extremePoints_measure_univ_eq": {
+   "file": "TauCeti/MeasureTheory/Group/ErgodicExtreme.lean",
+   "module": "TauCeti.MeasureTheory.Group.ErgodicExtreme",
+   "line": 273,
+   "end": 276,
+   "start": 271,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.map": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Map.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Map",
+   "line": 51,
+   "end": 53,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "ErgodicSMul.of_ergodic_smul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/TimeMap.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.TimeMap",
+   "line": 54,
+   "end": 57,
+   "start": 49,
+   "kind": "theorem"
+  },
   "EuclideanGeometry.inner_fderiv_inversion": {
    "file": "TauCeti/Geometry/Euclidean/Inversion.lean",
    "module": "TauCeti.Geometry.Euclidean.Inversion",
@@ -10945,6 +11025,22 @@
    "start": 154,
    "kind": "theorem"
   },
+  "MeasurableEmbedding.ergodicSMul_map_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Map.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Map",
+   "line": 74,
+   "end": 93,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "MeasurableEmbedding.smulInvariantMeasure_map_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Map.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Map",
+   "line": 62,
+   "end": 70,
+   "start": 57,
+   "kind": "theorem"
+  },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Perfect",
@@ -11249,6 +11345,14 @@
    "start": 158,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.ergodicSMul_self_of_isHaarMeasure": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.DenseSubgroup",
+   "line": 129,
+   "end": 155,
+   "start": 121,
+   "kind": "instance"
+  },
   "MeasureTheory.Measure.ergodic_shift_infinitePi_const": {
    "file": "TauCeti/Probability/Ergodic/Bernoulli/Shift.lean",
    "module": "TauCeti.Probability.Ergodic.Bernoulli.Shift",
@@ -11263,6 +11367,14 @@
    "line": 105,
    "end": 144,
    "start": 101,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.isClosed_setOf_map_smul_eq_self": {
+   "file": "TauCeti/MeasureTheory/Group/TranslationStabilizer.lean",
+   "module": "TauCeti.MeasureTheory.Group.TranslationStabilizer",
+   "line": 51,
+   "end": 73,
+   "start": 48,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow": {
@@ -16027,6 +16139,22 @@
    "end": 76,
    "start": 74,
    "kind": "def"
+  },
+  "Subgroup.ergodicSMul_dense_subgroup": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.DenseSubgroup",
+   "line": 168,
+   "end": 172,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "Subgroup.ergodicSMul_of_dense": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.DenseSubgroup",
+   "line": 105,
+   "end": 111,
+   "start": 98,
+   "kind": "theorem"
   },
   "Subgroup.exists_isFundamentalDomain_dirichletDomain": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Basic.lean",
@@ -24476,6 +24604,22 @@
    "start": 161,
    "kind": "theorem"
   },
+  "TauCeti.IsFactorMapSMul.ergodicSMul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 199,
+   "end": 202,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "TauCeti.IsFactorMapSMul.smulInvariantMeasure": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/Factor.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.Factor",
+   "line": 166,
+   "end": 176,
+   "start": 162,
+   "kind": "theorem"
+  },
   "TauCeti.IsFunctionField.ratFunc": {
    "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
    "module": "TauCeti.FieldTheory.FunctionField.Basic",
@@ -26012,12 +26156,28 @@
    "start": 1192,
    "kind": "theorem"
   },
+  "TauCeti.MeasureTheory.convex_invariantMeasuresOfMeasureUnivEq": {
+   "file": "TauCeti/MeasureTheory/Group/ErgodicExtreme.lean",
+   "module": "TauCeti.MeasureTheory.Group.ErgodicExtreme",
+   "line": 87,
+   "end": 91,
+   "start": 86,
+   "kind": "theorem"
+  },
   "TauCeti.MeasureTheory.dist_preciseRepresentative_restrict_le_of_setAverage_norm_sub_le": {
    "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
    "module": "TauCeti.MeasureTheory.Function.Campanato",
    "line": 474,
    "end": 527,
    "start": 467,
+   "kind": "theorem"
+  },
+  "TauCeti.MeasureTheory.ergodicSMul_iff_forall_smul_invariant": {
+   "file": "TauCeti/MeasureTheory/Group/CountableAction.lean",
+   "module": "TauCeti.MeasureTheory.Group.CountableAction",
+   "line": 68,
+   "end": 74,
+   "start": 62,
    "kind": "theorem"
   },
   "TauCeti.MeasureTheory.exists_ae_eq_const_iff_campanatoSeminormPow_ne_top": {
@@ -28988,6 +29148,14 @@
    "start": 139,
    "kind": "theorem"
   },
+  "TauCeti.Probability.ae_ae_eq_condExpKernel_of_measurable": {
+   "file": "TauCeti/Probability/Kernel/ConditionalExpectation.lean",
+   "module": "TauCeti.Probability.Kernel.ConditionalExpectation",
+   "line": 37,
+   "end": 48,
+   "start": 35,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.aestronglyMeasurable_invariants_iff_comp_ae_eq": {
    "file": "TauCeti/Probability/Ergodic/InvariantSigma.lean",
    "module": "TauCeti.Probability.Ergodic.InvariantSigma",
@@ -29018,6 +29186,14 @@
    "line": 48,
    "end": 56,
    "start": 46,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.ergodicSMul_arrowAction_infinitePi_const": {
+   "file": "TauCeti/Probability/Ergodic/Bernoulli/Action.lean",
+   "module": "TauCeti.Probability.Ergodic.Bernoulli.Action",
+   "line": 93,
+   "end": 99,
+   "start": 89,
    "kind": "theorem"
   },
   "TauCeti.Probability.fixedSpace": {
@@ -35692,6 +35868,22 @@
    "start": 431,
    "kind": "def"
   },
+  "TauCeti.actionComponentKernel": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 66,
+   "end": 68,
+   "start": 64,
+   "kind": "abbrev"
+  },
+  "TauCeti.actionComponentKernel_comp_trim": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 80,
+   "end": 82,
+   "start": 79,
+   "kind": "theorem"
+  },
   "TauCeti.ad_mem_derivationLieAlgebra": {
    "file": "TauCeti/Algebra/Lie/Derivation/Basic.lean",
    "module": "TauCeti.Algebra.Lie.Derivation.Basic",
@@ -35732,6 +35924,78 @@
    "start": 180,
    "kind": "theorem"
   },
+  "TauCeti.aeSMulInvariants": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 62,
+   "end": 67,
+   "start": 58,
+   "kind": "def"
+  },
+  "TauCeti.aeSMulInvariants_congr_ae": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 89,
+   "end": 92,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "TauCeti.aeSMulInvariants_le": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 116,
+   "end": 116,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.aeSMulInvariants_le_of_absolutelyContinuous": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 83,
+   "end": 85,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.aeSMulInvariants_smul_measure": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 99,
+   "end": 101,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.aeSMulInvariants_withOne": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/WithOne.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.WithOne",
+   "line": 58,
+   "end": 62,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_actionComponentKernel_apply_eq_indicator": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 97,
+   "end": 100,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_actionComponentKernel_eq_dirac_of_forall_smul_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 114,
+   "end": 123,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_eq_actionComponentKernel_of_indicator": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 105,
+   "end": 110,
+   "start": 102,
+   "kind": "theorem"
+  },
   "TauCeti.ae_eq_ergodicComponentKernel_of_indicator": {
    "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
    "module": "TauCeti.Probability.Ergodic.Decomposition",
@@ -35748,6 +36012,14 @@
    "start": 65,
    "kind": "theorem"
   },
+  "TauCeti.ae_forall_map_smul_actionComponentKernel": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 142,
+   "end": 145,
+   "start": 140,
+   "kind": "theorem"
+  },
   "TauCeti.ae_integrable_kernel_mul": {
    "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2",
@@ -35762,6 +36034,22 @@
    "line": 325,
    "end": 343,
    "start": 320,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_smulInvariantMeasure_actionComponentKernel": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 149,
+   "end": 153,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "TauCeti.aeconst_of_dense_aestabilizer_smul": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.DenseSubgroup",
+   "line": 92,
+   "end": 96,
+   "start": 83,
    "kind": "theorem"
   },
   "TauCeti.aefinStronglyMeasurable_iff_scalar_tests": {
@@ -36476,6 +36764,30 @@
    "start": 131,
    "kind": "theorem"
   },
+  "TauCeti.comap_aeSMulInvariants_le": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 173,
+   "end": 179,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "TauCeti.comap_fst_aeSMulInvariants_le_prod": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants/Prod.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants.Prod",
+   "line": 45,
+   "end": 47,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "TauCeti.comap_snd_aeSMulInvariants_le_prod": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants/Prod.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants.Prod",
+   "line": 54,
+   "end": 56,
+   "start": 49,
+   "kind": "theorem"
+  },
   "TauCeti.commutant_groupVonNeumannAlgebra": {
    "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
    "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Basic",
@@ -36586,6 +36898,14 @@
    "line": 220,
    "end": 227,
    "start": 219,
+   "kind": "theorem"
+  },
+  "TauCeti.condExp_aeSMulInvariants_ae_eq_integral_actionComponentKernel": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 72,
+   "end": 76,
+   "start": 70,
    "kind": "theorem"
   },
   "TauCeti.condExp_invariants_ae_eq_integral_ergodicComponentKernel": {
@@ -37299,6 +37619,38 @@
    "end": 42,
    "start": 39,
    "kind": "abbrev"
+  },
+  "TauCeti.ergodicSMul_dirac": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/TimeMap.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.TimeMap",
+   "line": 93,
+   "end": 96,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.ergodicSMul_iff_aeSMulInvariants": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 129,
+   "end": 133,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "TauCeti.ergodicSMul_withOne_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/WithOne.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.WithOne",
+   "line": 66,
+   "end": 70,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "TauCeti.ergodicVAdd_rat_real": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/DenseSubgroup.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.DenseSubgroup",
+   "line": 180,
+   "end": 185,
+   "start": 178,
+   "kind": "theorem"
   },
   "TauCeti.ergodic_dirac_of_isFixedPt": {
    "file": "TauCeti/Dynamics/Ergodic/InvariantProbabilities/Extreme.lean",
@@ -39295,6 +39647,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "TauCeti.integral_eq_integral_actionComponentKernel": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 90,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
   "TauCeti.integral_eq_of_tendstoUniformly_birkhoffAverage": {
    "file": "TauCeti/Dynamics/Ergodic/UniquelyErgodic.lean",
    "module": "TauCeti.Dynamics.Ergodic.UniquelyErgodic",
@@ -39447,6 +39807,14 @@
    "start": 50,
    "kind": "def"
   },
+  "TauCeti.invariants_le_aeSMulInvariants_iterateMulAct": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 187,
+   "end": 192,
+   "start": 181,
+   "kind": "theorem"
+  },
   "TauCeti.inversions": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/Basic.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.Inversions.Basic",
@@ -39549,6 +39917,14 @@
    "line": 206,
    "end": 208,
    "start": 205,
+   "kind": "theorem"
+  },
+  "TauCeti.isClosed_aestabilizer": {
+   "file": "TauCeti/MeasureTheory/Group/AEStabilizer.lean",
+   "module": "TauCeti.MeasureTheory.Group.AEStabilizer",
+   "line": 103,
+   "end": 107,
+   "start": 95,
    "kind": "theorem"
   },
   "TauCeti.isClosed_dirichletDomain": {
@@ -41007,6 +41383,22 @@
    "start": 399,
    "kind": "def"
   },
+  "TauCeti.measurableSet_aeSMulInvariants_of_preimage_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants",
+   "line": 121,
+   "end": 123,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.measurableSet_aeSMulInvariants_prod": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/AEInvariants/Prod.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.AEInvariants.Prod",
+   "line": 63,
+   "end": 68,
+   "start": 58,
+   "kind": "theorem"
+  },
   "TauCeti.measurableSet_graph_iff_measurable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Graph",
@@ -41037,6 +41429,14 @@
    "line": 125,
    "end": 140,
    "start": 123,
+   "kind": "theorem"
+  },
+  "TauCeti.measure_eq_lintegral_actionComponentKernel": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.ComponentKernel",
+   "line": 85,
+   "end": 87,
+   "start": 84,
    "kind": "theorem"
   },
   "TauCeti.measure_eq_lintegral_ergodicComponentKernel": {
@@ -43270,6 +43670,22 @@
    "end": 127,
    "start": 121,
    "kind": "def"
+  },
+  "TauCeti.smulInvariantMeasure_dirac_of_forall_smul_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/TimeMap.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.TimeMap",
+   "line": 81,
+   "end": 87,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "TauCeti.smulInvariantMeasure_withOne_iff": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/WithOne.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.WithOne",
+   "line": 46,
+   "end": 50,
+   "start": 44,
+   "kind": "theorem"
   },
   "TauCeti.smulRight_mem_nuclearOperators": {
    "file": "TauCeti/Analysis/Normed/Operator/Nuclear.lean",
@@ -48189,6 +48605,14 @@
    "line": 182,
    "end": 209,
    "start": 178,
+   "kind": "theorem"
+  },
+  "not_ergodicSMul_of_forall_smul_eq": {
+   "file": "TauCeti/Dynamics/Ergodic/Action/TimeMap.lean",
+   "module": "TauCeti.Dynamics.Ergodic.Action.TimeMap",
+   "line": 65,
+   "end": 73,
+   "start": 59,
    "kind": "theorem"
   },
   "ordConnected_maximalIntegralCurveInterval": {

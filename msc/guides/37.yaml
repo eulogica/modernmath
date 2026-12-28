@@ -53,10 +53,13 @@
       On a standard Borel space every invariant probability measure of a map is a mixture of
       [ergodic measures](37-dynamical-systems/55-ergodic-measures), and a map with only one
       invariant probability measure is called
-      [uniquely ergodic](37-dynamical-systems/56-unique-ergodicity). The actions of a group
-      that preserve a measure are
-      [classified](37-dynamical-systems/01-measure-preserving-classification) up to conjugacy
-      or, more coarsely, up to orbit equivalence. This sub-area is also for homogeneous flows,
+      [uniquely ergodic](37-dynamical-systems/56-unique-ergodicity). A group that preserves a
+      measure [acts ergodically](37-dynamical-systems/57-ergodic-group-actions) if the space
+      cannot be divided into two invariant sets of positive measure, and the
+      [ergodic decomposition](37-dynamical-systems/58-ergodic-components-of-actions) exists
+      for the actions of countable groups and of Polish groups. The actions that preserve a
+      measure are [classified](37-dynamical-systems/01-measure-preserving-classification) up
+      to conjugacy or orbit equivalence. This sub-area is also for homogeneous flows,
       cocycles, mixing, entropy, and the relations of ergodic theory with number theory,
       probability theory, and operator algebras.
   start:
@@ -93,6 +96,9 @@
         - entry: 37-dynamical-systems/56-unique-ergodicity
           text: Unique ergodicity
           about: One invariant measure, uniform convergence, and equidistribution.
+        - entry: 37-dynamical-systems/57-ergodic-group-actions
+          text: Ergodic group actions
+          about: Translations, dense subgroups, and transitive actions.
         - entry: 37-dynamical-systems/01-measure-preserving-classification
           text: Classification of measure-preserving actions
           about: Up to conjugacy and orbit equivalence.
