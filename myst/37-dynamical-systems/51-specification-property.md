@@ -127,7 +127,7 @@ continuous, then $T(X)$ is closed by {prf:ref}`thm-compact-to-hausdorff`(1), and
 :label: thm-strong-specification-and-mixing
 
 Let $T\colon X\to X$ be a map of a nonempty metric space with strong specification. For all nonempty open sets $U,V\subseteq X$ there is
-$N\in\mathbb{N}$ such that for every $n\geq N$ there is $y\in U$ with $T^n(y)\in V$.
+$N\in\mathbb{N}$ such that for every $n\geq N$ there is $y\in U$ with $T^n(y)\in V$. So $T$ is topologically mixing.
 :::
 
 :::{prf:proof}
@@ -137,8 +137,8 @@ $u$ and $v$, and let $\tau$ belong to $\varepsilon$ by strong specification. Let
 $n-1$. So $y\in U$ and $T^n(y)\in V$.
 :::
 
-A map with this property is called topologically mixing. Weak specification does not imply it. The following map visits its two points in
-turn, so that one can wait for the right moment, but one cannot prescribe it.
+Topologically mixing maps are the subject of [](#sec-topological-mixing) ({prf:ref}`def-topological-mixing`). Weak specification does not
+imply mixing. The following map visits its two points in turn, so that one can wait for the right moment, but one cannot prescribe it.
 
 :::{prf:example} The exchange of two points
 :label: ex-exchange-of-two-points
@@ -366,15 +366,14 @@ sufficiency of the conditions for $X_T^+$. It also shows that for the converse i
 
 If the shift of $X_T^+$ has weak specification, then for all nonempty open sets $V,V'\subseteq X_T^+$ there is $n\in\mathbb{N}$ with
 $\sigma^n(V)\cap V'\neq\varnothing$ ({prf:ref}`thm-specification-and-transitivity`). By {prf:ref}`thm-transitive-markov-shifts` the matrix
-$T$ is irreducible. Let the shift of $X_T^+$ have strong specification. For $a\in A$ let $[a]$ be the set of all $x\in X_T^+$ with $x_0=a$.
-It is open, and it is not empty by {prf:ref}`prop-admissible-words`(2). By {prf:ref}`thm-strong-specification-and-mixing` there is $n\geq1$
-such that for all $a,b\in A$ there is $x\in[a]$ with $\sigma^n(x)\in[b]$, since there are only finitely many pairs $(a,b)$. The letters
-$x_0,x_1,\dots,x_n$ are the vertices of a path of length $n$ from $a$ to $b$. So all entries of $T^n$ are positive by
-{prf:ref}`thm-matrix-powers-paths`, and $T$ is primitive.
+$T$ is irreducible. If the shift of $X_T^+$ has strong specification, then it is topologically mixing by
+{prf:ref}`thm-strong-specification-and-mixing`, and so $T$ is primitive by {prf:ref}`prop-mixing-markov-shifts`.
 :::
 
-For example, the golden mean shift of {prf:ref}`ex-markov-shifts`(1) has strong specification, because all entries of the square of its
-matrix are positive.
+So for these shifts weak specification is the same as topological transitivity of the map $\sigma$
+({prf:ref}`def-topologically-transitive-map` and {prf:ref}`thm-transitive-markov-shifts`), and strong specification is the same as
+topological mixing ({prf:ref}`prop-mixing-markov-shifts`). For example, the golden mean shift of {prf:ref}`ex-markov-shifts`(1) has strong
+specification, because all entries of the square of its matrix are positive.
 
 If distances are preserved, then an orbit that comes close to the first point of a segment follows the whole segment. So for an isometric
 map only the times matter at which an orbit comes near to a given point.
@@ -501,7 +500,7 @@ $\varepsilon$-shadows the list of the segments $(y_i,\ell_i)$ with the same gaps
 
 In a flow with strong specification the gaps can be prescribed as in {prf:ref}`prop-specification-with-prescribed-gaps`, with the same
 proof. So for all nonempty open sets $U,V\subseteq X$ there is $t_0\geq0$ such that for every $t\geq t_0$ there is $y\in U$ with
-$\varphi_t(y)\in V$.
+$\varphi_t(y)\in V$. This says that the flow is topologically mixing ({prf:ref}`def-topological-mixing`).
 
 To verify weak specification it is enough to consider long orbit segments. A short segment is the beginning of a longer one, and the
 superfluous time is added to the gap that follows.

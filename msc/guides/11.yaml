@@ -176,10 +176,10 @@
       field are treated in the area [Algebraic geometry](14-XX).
 11Hxx:
   title: Geometry of numbers
-  topics: Minkowski's and Blichfeldt's theorems
+  topics: Minkowski's theorem and dual lattices
   description: >-
-    Geometry of numbers in ModernMath: Blichfeldt's theorem and Minkowski's theorem on the
-    points of a lattice in sets of large volume.
+    Geometry of numbers: Blichfeldt's theorem and Minkowski's theorem on the points of a
+    lattice in sets of large volume, and the dual of a lattice.
   about:
     - >-
       This sub-area is for lattices in Euclidean spaces: their points in convex and other
@@ -191,6 +191,12 @@
       [convex set](11-number-theory/29-lattice-points-in-convex-sets) that is symmetric about
       the origin and has large volume contains a point with integral coordinates other than
       the origin.
+    - >-
+      The [dual of a lattice](11-number-theory/30-dual-lattices) for a bilinear form consists
+      of the vectors whose pairing with every vector of the lattice is an integer. If the form
+      is nondegenerate and has integral values on the lattice, then the dual contains the
+      lattice, and the index is the absolute value of the determinant of the Gram matrix of a
+      basis of the lattice.
 11Jxx:
   title: Diophantine approximation, transcendental number theory
   topics: Diophantine approximation, irrationality, and transcendence

@@ -205,11 +205,13 @@ Let $\mathcal{H}$ be the group of all increasing homeomorphisms $\varphi\colon\m
 So the class of $\delta\tau$ in $H_b^2(\mathcal{H};\mathbb{R})$ is not zero, and it is in the kernel of the comparison map. In particular the group $\mathcal{H}$ is not amenable.
 :::
 
+The translation numbers of all monotone maps $F\colon\mathbb{R}\to\mathbb{R}$ with $F(x+1)=F(x)+1$ are the subject of [](#sec-translation-numbers).
+
 % history
 
 Johnson showed in 1972 that the second bounded cohomology of a free group of rank $2$ is not zero, by the construction of an unbounded function on the group with a bounded coboundary (Proposition 2.8 of {cite}`Johnson1972`). Brooks constructed an infinite family of quasimorphisms on free groups, which count the occurrences of a word and of its inverse in the reduced words, and Mitsumatsu proved in 1984 that they give infinitely many linearly independent classes {cite:p}`Mitsumatsu1984`. The simpler quasimorphisms of {prf:ref}`thm-rolli-quasimorphisms` are due to Rolli, who presented them in a preprint of 2009 with this proof {cite:p}`Rolli2009`.
 
-Matsumoto and Morita defined uniformly perfect groups in their paper of 1985 and proved for them that the comparison map in degree $2$ is injective. Their proof gives explicit chains with a given boundary. They applied the result to the group of the homeomorphisms of the circle that preserve the orientation, whose second bounded cohomology is a vector space of dimension one (Example 2.12 of {cite}`MatsumotoMorita1985`). The translation number modulo $\mathbb{Z}$ is the rotation number of a homeomorphism of the circle. Mitsumatsu used translation numbers to compute the values of bounded classes on cycles in the $\ell^1$-homology of surface groups (Section 4 of {cite}`Mitsumatsu1984`).
+Matsumoto and Morita defined uniformly perfect groups in their paper of 1985 and proved for them that the comparison map in degree $2$ is injective. Their proof gives explicit chains with a given boundary. They applied the result to the group of the homeomorphisms of the circle that preserve the orientation, whose second bounded cohomology is a vector space of dimension one (Example 2.12 of {cite}`MatsumotoMorita1985`). The translation number modulo $\mathbb{Z}$ is the rotation number of a homeomorphism of the circle ({prf:ref}`def-rotation-number`). Mitsumatsu used translation numbers to compute the values of bounded classes on cycles in the $\ell^1$-homology of surface groups (Section 4 of {cite}`Mitsumatsu1984`).
 
 According to Frigerio, the work of Bavard on the stable length of commutators probably renewed the interest in quasimorphisms. Many groups with a weak form of negative curvature, for example all non-elementary hyperbolic groups, have a second bounded cohomology of infinite dimension (Section 2.9 of {cite}`Frigerio2017`). The page follows Chapter 2 of the book of Frigerio.
 % formalisation-note

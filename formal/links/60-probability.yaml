@@ -798,6 +798,16 @@ ex:infinite-coin-tossing:
       The measure of a point is the product of the measures of its coordinates,
       which gives (1). Item (2) is not in Mathlib.
     checked: 2026-12-26
+  - decl: TauCeti.measurePreserving_binaryExpansion
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2) on the circle ℝ/ℤ in place of the interval. The map sends x to the class of the sum of the
+      numbers x n / 2 ^ (n + 1) in UnitAddCircle, and the image of the product of the uniform measures on Fin 2
+      is the Haar probability measure of the circle. Item (2) follows from it, because the projection from the
+      open interval (0, 1) to the circle is injective and carries Lebesgue measure to this measure, and only two
+      sequences have the sum 0 or 1.
+    checked: 2026-12-27
 
 def:random-subset:
   - decl: [ProbabilityTheory.setBernoulli, ProbabilityTheory.IsSetBernoulli,
