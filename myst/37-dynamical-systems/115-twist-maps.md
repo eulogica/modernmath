@@ -21,25 +21,19 @@ theorems that exact maps preserve an area ({prf:ref}`thm-exact-maps-preserve-are
 the generating function of an exact twist map, together with the description of the orbits by a difference equation
 ({prf:ref}`thm-generating-function-of-a-twist-map` and {prf:ref}`cor-orbits-and-the-generating-function`).
 
-It also contains the homeomorphisms of an annulus that are induced by homeomorphisms of the strip ({prf:ref}`def-strip-and-annulus` and
-{prf:ref}`prop-homeomorphisms-induced-on-the-annulus`), and their restrictions to invariant circles
-({prf:ref}`prop-invariant-horizontal-lines`). It defines twist lifts of closed and of open strips and monotone twist maps, with shears and
-the standard map as examples ({prf:ref}`def-twist-lift`, {prf:ref}`def-twist-lift-of-an-open-strip`, and {prf:ref}`def-monotone-twist-map`,
-and {prf:ref}`ex-shears` and {prf:ref}`ex-standard-map`), and it treats their restriction to the open strip, their composition with deck
-translations, and increasing changes of the height ({prf:ref}`prop-twist-lifts-restrict-to-the-open-strip`,
-{prf:ref}`prop-deck-translates-of-twist-lifts`, and {prf:ref}`prop-change-of-the-height`). To the inverse belong a lemma on the position of
-a point relative to the image of a vertical line ({prf:ref}`lem-image-of-a-vertical-line`), a characterisation of the negative twist lifts
-({prf:ref}`cor-negative-twist-lifts`), and the conjugation by decreasing changes of the height
-({prf:ref}`prop-conjugation-by-a-reversal-of-the-height` and {prf:ref}`prop-decreasing-changes-of-the-height`).
-
-The part on exact maps contains their definition ({prf:ref}`def-exact-map-of-the-strip`), their flux ({prf:ref}`prop-flux-of-an-exact-map`),
-their behaviour under changes of the height ({prf:ref}`prop-exact-maps-and-changes-of-the-height`), the invariant measure on the annulus
-({prf:ref}`cor-invariant-measure-on-the-annulus`), a characterisation by area and flux
-({prf:ref}`prop-area-preserving-maps-with-zero-flux`), and examples ({prf:ref}`ex-exact-twist-maps` and
-{prf:ref}`ex-exactness-of-the-standard-map`). The last part contains the twist coordinates $x$ and $X$ ({prf:ref}`prop-twist-coordinates`),
-the periodicity of the generating function ({prf:ref}`prop-periodicity-of-the-generating-function`), and the generating functions of shears
-and of the standard map ({prf:ref}`ex-generating-function-of-a-shear` and {prf:ref}`ex-generating-function-of-the-standard-map`). The curves
-that are invariant under a twist map are the subject of [](#sec-invariant-curves-of-twist-maps).
+It also contains the homeomorphisms of an annulus that are induced by homeomorphisms of the strip, and their invariant circles
+({prf:ref}`prop-homeomorphisms-induced-on-the-annulus` and {prf:ref}`prop-invariant-horizontal-lines`); twist lifts of closed and of open
+strips and monotone twist maps ({prf:ref}`def-twist-lift`, {prf:ref}`def-twist-lift-of-an-open-strip`, and
+{prf:ref}`def-monotone-twist-map`); their restrictions, their compositions with deck translations, and changes of the height
+({prf:ref}`prop-twist-lifts-restrict-to-the-open-strip`, {prf:ref}`prop-deck-translates-of-twist-lifts`,
+{prf:ref}`prop-change-of-the-height`, {prf:ref}`prop-conjugation-by-a-reversal-of-the-height`, and
+{prf:ref}`prop-decreasing-changes-of-the-height`); exact maps, their flux, their behaviour under changes of the height, and their invariant
+measure on the annulus ({prf:ref}`def-exact-map-of-the-strip`, {prf:ref}`prop-flux-of-an-exact-map`,
+{prf:ref}`prop-exact-maps-and-changes-of-the-height`, and {prf:ref}`prop-area-preserving-maps-with-zero-flux`, and
+{prf:ref}`cor-invariant-measure-on-the-annulus`); the coordinates $x$ and $X$ and the periodicity of the generating function
+({prf:ref}`prop-twist-coordinates` and {prf:ref}`prop-periodicity-of-the-generating-function`); and shears and the standard map as examples
+({prf:ref}`ex-shears`, {prf:ref}`ex-standard-map`, and {prf:ref}`ex-generating-function-of-the-standard-map`). The curves that are invariant
+under a twist map are the subject of [](#sec-invariant-curves-of-twist-maps).
 
 **Conventions.** On this page $\ell>0$ is a real number, the *period*, and
 $\pi_\ell\colon\mathbb{R}\to\mathbb{T}_\ell=\mathbb{R}/\ell\mathbb{Z}$ is the projection ({prf:ref}`def-circle-group`). The two coordinates
@@ -333,11 +327,14 @@ $G^{-1}=R\circ F^{-1}\circ R$ is a negative one. By the same computation $F^{-1}
 :::{prf:proposition} The inverse of a twist lift of an open strip
 :label: prop-inverse-of-a-twist-lift-of-an-open-strip
 
-Let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$, and let $R(x,y)=(-x,y)$.
+Let $J$ be an open interval, let $F$ be a homeomorphism of the open strip $\mathbb{R}\times J$ onto itself, and let $R(x,y)=(-x,y)$.
 
-1. The map $F^{-1}$ is a negative twist lift of $\mathbb{R}\times J$ with the period $\ell$, and $R\circ F^{-1}\circ R$ is a positive one.
-1. Let $F$ be a monotone twist map. Then $\det DF(p)>0$ for all $p\in\mathbb{R}\times J$, and the derivative of the first coordinate of
-   $F^{-1}(x,y)$ with respect to $y$ is negative at all points. In particular $R\circ F^{-1}\circ R$ is a monotone twist map.
+1. If $F$ is a positive twist lift with the period $\ell$, then $F^{-1}$ is a negative twist lift with the period $\ell$, and
+   $R\circ F^{-1}\circ R$ is a positive one.
+1. Let $F$ be a monotone twist map with the period $\ell$. Then $\det DF(p)>0$ for all $p\in\mathbb{R}\times J$, and the derivative of the
+   first coordinate of $F^{-1}(x,y)$ with respect to $y$ is negative at all points. In particular $R\circ F^{-1}\circ R$ is a monotone twist
+   map.
+1. The map $F$ is a negative twist lift with the period $\ell$ if and only if $F^{-1}$ is a positive twist lift with the period $\ell$.
 :::
 
 :::{prf:proof}
@@ -355,6 +352,11 @@ inverse of $DF(p)$, so $\det DF(p)\neq0$, and the formula for the inverse of a m
 $\partial_yK(q)=-\partial_yF_1(p)/\det DF(p)$. This number is not $0$, and it is not positive, because $K$ is decreasing in $y$ by (1). So
 it is negative, and $\det DF(p)>0$. The first coordinate of $R\circ F^{-1}\circ R$ at $(x,y)$ is $-K(-x,y)$, and its derivative with respect
 to $y$ is positive.
+
+(3) If $F^{-1}$ is a positive twist lift, then $F$ is a negative one by (1). Let $F$ be a negative twist lift, and let $G=R\circ F\circ R$.
+The map $G$ commutes with $T$, because $T\circ R=R\circ T^{-1}$. It preserves the ends, because $G_2(x,y)=F_2(-x,y)$, and
+$G_1(x,y)=-F_1(-x,y)$ is strictly increasing in $y$. So $G$ is a positive twist lift, and $F^{-1}=R\circ G^{-1}\circ R$ is a positive one by
+(1).
 :::
 
 A reversal of the height changes the sign of the twist as well.
@@ -422,8 +424,8 @@ $\partial_yK(x,\varphi^{-1}(y))\,(\varphi^{-1})'(y)$. Both factors are negative,
 
 Let $J$ be an open interval, and let $\varrho$ be a positive continuous function on the strip $\mathbb{R}\times J$. If $g$ is a function
 with $\partial_yg=\varrho$, then the one-form $g\,dx$ is, up to the sign, a primitive of the area form $\varrho\,dx\,dy$. For $\varrho=1$
-one can take $g(x,y)=y$. A map $F$ that preserves the area changes the form $g\,dx$ by a closed form. On the annulus a closed form need not
-have a primitive, and exactness is the condition that this one has.
+one can take $g(x,y)=y$. A map $F$ of class $C^2$ that preserves the area and the orientation changes the form $g\,dx$ by a closed form. On
+the annulus a closed form need not have a primitive, and exactness is the condition that this one has.
 
 :::{prf:definition} Exact maps of the strip
 :label: def-exact-map-of-the-strip
@@ -439,15 +441,15 @@ $$
 for all $p\in\mathbb{R}\times J$. In the language of differential forms this says that $F^{*}(g\,dx)-g\,dx=dS$.
 :::
 
-For $g(x,y)=y$ the condition is $F_2\,dF_1-y\,dx=dS$. An exact map with respect to this form is also called globally canonical, or exact
-symplectic, if it is a diffeomorphism. The function $S$ is determined by $F$ and $g$ up to a constant. The definition does not require that
-$F$ commute with the deck translation.
+For $g(x,y)=y$ the condition is $F_2\,dF_1-y\,dx=dS$. If a diffeomorphism that commutes with the deck translation is exact for this form,
+then the diffeomorphism of the annulus that it induces is called globally canonical, or exact symplectic. The function $S$ is determined by
+$F$ and $g$ up to a constant. The definition does not require that $F$ commute with the deck translation.
 
 :::{prf:proposition} The flux of an exact map
 :label: prop-flux-of-an-exact-map
 
-Let $F$ be a map of $\mathbb{R}\times J$ to itself that is exact for $g\,dx$ with the period $\ell$. For all $y\in J$ and $s\in\mathbb{R}$
-we have
+Let $J$ be an open interval, and let $F$ be a map of $\mathbb{R}\times J$ to itself that is exact for $g\,dx$ with the period $\ell$. For
+all $y\in J$ and $s\in\mathbb{R}$ we have
 
 $$
 \int_s^{s+\ell}\bigl(g(F(x,y))\,\partial_xF_1(x,y)-g(x,y)\bigr)\,dx=0.
@@ -462,7 +464,8 @@ is $S(s+\ell,y)-S(s,y)=0$ ({prf:ref}`thm-second-fundamental-theorem-of-calculus`
 :::
 
 For $g(x,y)=y$ and a map $F$ of class $C^1$ that commutes with the deck translation, the integral is the signed area between the circle at
-the height $y$ and its image in the annulus. It is called the flux of $F$.
+the height $y$ and its image in the annulus. If $F$ preserves the area and the orientation, then the domain between two circles and its
+image have the same area, and so the integral is the same for all heights $y$. It is then called the flux of $F$.
 
 The next proposition treats changes of the height that may depend on $x$.
 
@@ -495,8 +498,9 @@ for $v=(v_1,v_2)\in\mathbb{R}^2$. For $v=(1,0)$ and $v=(0,1)$ this is the claim.
 :::{prf:theorem} Exact maps preserve area
 :label: thm-exact-maps-preserve-area
 
-Let $F$ be a map of $\mathbb{R}\times J$ to itself that is exact for $g\,dx$ with some period. Let $p\in\mathbb{R}\times J$ be a point such
-that $F$ is of class $C^1$ in a neighbourhood of $p$ and $g$ is differentiable at $p$ and at $F(p)$. Then
+Let $J$ be an open interval, and let $F$ be a map of $\mathbb{R}\times J$ to itself that is exact for $g\,dx$ with some period. Let
+$p\in\mathbb{R}\times J$ be a point such that $F$ is of class $C^1$ in a neighbourhood of $p$ and $g$ is differentiable at $p$ and at
+$F(p)$. Then
 
 $$
 \partial_yg(F(p))\cdot\det DF(p)=\partial_yg(p).
@@ -537,9 +541,10 @@ have $\partial_yg=1$.
 :::{prf:theorem} Exact homeomorphisms preserve a measure
 :label: thm-exact-maps-preserve-a-measure
 
-Let $F$ be a homeomorphism of $\mathbb{R}\times J$ onto itself of class $C^1$ that is exact for $g\,dx$ with some period. Suppose that $g$
-is differentiable and that $\varrho=\partial_yg$ is positive on $\mathbb{R}\times J$. Then $F$ preserves the measure $\varrho\,dx\,dy$, that
-is, the measure on the Borel sets of $\mathbb{R}\times J$ that has the density $\varrho$ with respect to Lebesgue measure.
+Let $J$ be an open interval, and let $F$ be a homeomorphism of $\mathbb{R}\times J$ onto itself of class $C^1$ that is exact for $g\,dx$
+with some period. Suppose that $g$ is differentiable and that $\varrho=\partial_yg$ is positive on $\mathbb{R}\times J$. Then $F$ preserves
+the measure $\varrho\,dx\,dy$, that is, the measure on the Borel sets of $\mathbb{R}\times J$ that has the density $\varrho$ with respect to
+Lebesgue measure.
 :::
 
 :::{prf:proof}
@@ -562,9 +567,9 @@ If $F$ commutes with the deck translation and $\varrho$ is periodic, then the me
 :::{prf:corollary} The invariant measure on the annulus
 :label: cor-invariant-measure-on-the-annulus
 
-Let $F$ be a homeomorphism of $\mathbb{R}\times J$ onto itself of class $C^1$ that commutes with the deck translation $T$ and is exact for
-$g\,dx$ with the period $\ell$. Suppose that $g$ is of class $C^1$ and that $\varrho=\partial_yg$ is positive, with
-$\varrho(x+\ell,y)=\varrho(x,y)$ for all $(x,y)$. Then
+Let $J$ be an open interval, and let $F$ be a homeomorphism of $\mathbb{R}\times J$ onto itself of class $C^1$ that commutes with the deck
+translation $T$ and is exact for $g\,dx$ with the period $\ell$. Suppose that $g$ is of class $C^1$ and that $\varrho=\partial_yg$ is
+positive, with $\varrho(x+\ell,y)=\varrho(x,y)$ for all $(x,y)$. Then
 
 $$
 \nu(C)=\int_{p^{-1}(C)\cap([0,\ell)\times J)}\varrho(x,y)\,dx\,dy
@@ -594,14 +599,14 @@ $$
 $$
 :::
 
-Exactness is a stronger condition than the preservation of area, and the difference is the flux.
+Exactness is a stronger condition than the preservation of area and orientation, and the difference is the flux.
 
 :::{prf:proposition} Area-preserving maps with zero flux
 :label: prop-area-preserving-maps-with-zero-flux
 
-Let $g\colon\mathbb{R}\times J\to\mathbb{R}$ be of class $C^1$ with $g(x+\ell,y)=g(x,y)$, and let $\varrho=\partial_yg$. Let $F$ be a map of
-$\mathbb{R}\times J$ to itself of class $C^2$ that commutes with the deck translation. Then $F$ is exact for $g\,dx$ with the period $\ell$
-if and only if $\varrho(F(p))\,\det DF(p)=\varrho(p)$ for all $p\in\mathbb{R}\times J$ and
+Let $J$ be an open interval, let $g\colon\mathbb{R}\times J\to\mathbb{R}$ be of class $C^1$ with $g(x+\ell,y)=g(x,y)$, and let
+$\varrho=\partial_yg$. Let $F$ be a map of $\mathbb{R}\times J$ to itself of class $C^2$ that commutes with the deck translation. Then $F$
+is exact for $g\,dx$ with the period $\ell$ if and only if $\varrho(F(p))\,\det DF(p)=\varrho(p)$ for all $p\in\mathbb{R}\times J$ and
 
 $$
 \int_0^\ell\bigl(g(F(x,y_0))\,\partial_xF_1(x,y_0)-g(x,y_0)\bigr)\,dx=0
@@ -643,8 +648,9 @@ $B$ have the period $\ell$ in $x$. Hence $S(x+\ell,y)-S(x,y)=\int_x^{x+\ell}A(s,
 
 We take $g(x,y)=y$.
 
-1. Let $h\colon J\to\mathbb{R}$ be of class $C^1$. The map $F(x,y)=(x+h(y),y)$ is exact with every period. Here $\partial_xF_1=1$ and
-   $\partial_yF_1=h'(y)$, and so $S(x,y)$ is a primitive of the function $y\,h'(y)$ of $y$. For $h(y)=y$ it is $\frac12y^2$.
+1. Let $J$ be an open interval, and let $h\colon J\to\mathbb{R}$ be of class $C^1$. The map $F(x,y)=(x+h(y),y)$ is exact with every period.
+   Here $\partial_xF_1=1$ and $\partial_yF_1=h'(y)$, and so $S(x,y)$ is a primitive of the function $y\,h'(y)$ of $y$. For $h(y)=y$ it is
+   $\frac12y^2$.
 1. Let $c\neq0$. The map $F(x,y)=(x+y,y+c)$ preserves Lebesgue measure, since it is the composition of a linear map with the determinant $1$
    and a translation. But it is not exact with any period, because the integrand in {prf:ref}`prop-flux-of-an-exact-map` is $(y+c)-y=c$.
 :::
@@ -671,9 +677,9 @@ A monotone twist map is determined by the positions $x$ of the points and $X$ of
 :::{prf:proposition} Twist coordinates
 :label: prop-twist-coordinates
 
-Let $F$ be a monotone twist map of $\mathbb{R}\times J$, and let $Q\colon\mathbb{R}\times J\to\mathbb{R}^2$ be the map
-$Q(x,y)=(x,F_1(x,y))$. Then $Q$ is injective, the set $D=Q(\mathbb{R}\times J)$ is open, and the inverse map $D\to\mathbb{R}\times J$ is of
-class $C^1$.
+Let $J$ be an open interval, let $F$ be a monotone twist map of $\mathbb{R}\times J$, and let $Q\colon\mathbb{R}\times J\to\mathbb{R}^2$ be
+the map $Q(x,y)=(x,F_1(x,y))$. Then $Q$ is injective, the set $D=Q(\mathbb{R}\times J)$ is open, and the inverse map
+$D\to\mathbb{R}\times J$ is of class $C^1$.
 :::
 
 :::{prf:proof}
@@ -688,9 +694,10 @@ $(x,X)\mapsto(x+\ell,X+\ell)$, because $F$ commutes with the deck translation.
 :::{prf:theorem} The generating function of an exact twist map
 :label: thm-generating-function-of-a-twist-map
 
-Let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$ that is exact for $g\,dx$ with the period $\ell$, and let $S$
-be a function as in {prf:ref}`def-exact-map-of-the-strip`. Let $Q$ and $D$ be as in {prf:ref}`prop-twist-coordinates`, and let
-$h=S\circ Q^{-1}\colon D\to\mathbb{R}$. Then $h$ is differentiable, and for all $(x,y)\in\mathbb{R}\times J$ and $X=F_1(x,y)$ we have
+Let $J$ be an open interval, let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$ that is exact for $g\,dx$ with
+the period $\ell$, and let $S$ be a function as in {prf:ref}`def-exact-map-of-the-strip`. Let $Q$ and $D$ be as in
+{prf:ref}`prop-twist-coordinates`, and let $h=S\circ Q^{-1}\colon D\to\mathbb{R}$. Then $h$ is differentiable, and for all
+$(x,y)\in\mathbb{R}\times J$ and $X=F_1(x,y)$ we have
 
 $$
 \partial_1h(x,X)=-g(x,y)\qquad\text{and}\qquad\partial_2h(x,X)=g(F(x,y)).
@@ -800,16 +807,17 @@ If the point is a function of $X$ and $y$, then the greatest and the least value
 The condition that all radial directions are turned to the same side is in Birkhoff's memoir on the transformations of surfaces, which was
 printed in March 1920, in a volume of the *Acta Mathematica* with the date 1922. It considers an analytic transformation of the plane near a
 fixed point that has an invariant integral. In one of the cases that are distinguished there, it has in polar coordinates the form
-$r_1=r+R$, $\varphi_1=\varphi+\theta+cr^2+S$ with a number $c\neq0$ and terms $R$ and $S$ of higher order in $r$ (Sections 1, 2, and 43, pp.
-2–4 and 80–81 of {cite}`Birkhoff1920`). For $R=S=0$ this is a shear as in {prf:ref}`ex-shears`(1). Near the fixed point the transformation
-turns every radial direction to one side, and the inverse transformation turns it to the other side. A neighbourhood with this property is
-called regular (Section 44, p. 85 of {cite}`Birkhoff1920`). Birkhoff's book of 1927 describes the motion of a ball on a convex table by a
-transformation of a ring, whose coordinates are the position $\varphi$ of a point of reflection and the angle $\theta$ between the path and
-the tangent. The image of a radial segment winds once around the ring. The angles at two successive points of reflection are written as
-functions of the two positions, and this leads to the invariant integral $\iint\sin\theta\,d\theta\,d\varphi$ (Chapter VI, Sections 7 and 8,
-pp. 171–176 of {cite}`Birkhoff1927`). A paper of 1932 states the condition for a whole annulus. It considers analytic transformations that
-preserve areas and turn every radial direction to its left, except possibly on the two circles, such as $r_1=r$,
-$\theta_1=\theta+\lambda+cr^2$ with $c>0$ (Section 2, pp. 4–5 of {cite}`Birkhoff1932Curves`).
+$r_1=r+R$, $\varphi_1=\varphi+\theta+cr^2+S$ with a number $c\neq0$, which is assumed to be positive, and terms $R$ and $S$ of higher order
+in $r$ (Sections 1, 2, and 43, pp. 2–4 and 80–81 of {cite}`Birkhoff1920`). For $R=S=0$ this is a shear as in {prf:ref}`ex-shears`(1). Near
+the fixed point the transformation turns every radial direction to one side, and the inverse transformation turns it to the other side. A
+neighbourhood with this property is called regular (Section 44, p. 85 of {cite}`Birkhoff1920`). Birkhoff's book of 1927 describes the motion
+of a ball on a convex table by a transformation of a ring, whose coordinates are the position $\varphi$ of a point of reflection and the
+angle $\theta$ between the path and the tangent. The image of a radial segment winds once around the ring. The angles at two successive
+points of reflection are written as functions of the two positions, and this leads to the invariant integral
+$\iint\sin\theta\,d\theta\,d\varphi$ (Chapter VI, Sections 7 and 8, pp. 171–176 of {cite}`Birkhoff1927`). A paper of 1932 states the
+condition for a whole annulus. It considers analytic transformations that preserve the orientation and areas and turn every radial direction
+to its left, except possibly on the two circles, such as $r_1=r$, $\theta_1=\theta+\lambda+cr^2$ with $c>0$ (Section 2, pp. 4–5 of
+{cite}`Birkhoff1932Curves`).
 
 Twist homeomorphisms are defined, as in {prf:ref}`def-twist-lift`, in a paper of Katok of 1982. They are the homeomorphisms of
 $\mathbb{T}\times[0,1]$ that preserve the orientation and each of the two boundary circles and for which the first coordinate of a lift is a
@@ -822,8 +830,11 @@ cone, both at a positive distance from the vertical direction that does not depe
 {cite}`Herman1983`). In an appendix to this chapter Fathi gives a wider definition for homeomorphisms of $\mathbb{T}\times[0,\infty)$, by
 the condition that the images of the verticals are transverse to the verticals (§ 2, pp. 40–41 of {cite}`Fathi1983`). In a paper of Mather
 of 1984 a diffeomorphism of $\mathbb{T}\times\mathbb{R}$ is tilted to one side if the angle between the vertical direction and the image of
-a vertical line, followed continuously along the image, always has the same sign (Section 2, p. 302 of {cite}`Mather1984`). This condition
-is wider than that of a twist map, because the image of a vertical line can bend back.
+a vertical line, followed continuously along the image, always has the same sign (Section 2, p. 302 of {cite}`Mather1984`). If a
+diffeomorphism of class $C^1$ of $\mathbb{T}\times\mathbb{R}$ preserves the two ends and satisfies $\partial F_1/\partial y>0$, then it is
+tilted to the right in this sense. The converse is false, because the image of a vertical line can bend back. Herman remarks that the high
+iterates of a diffeomorphism that deviates the vertical do not deviate it in general, although the angle between the vertical direction and
+the image of a vertical segment, followed continuously, keeps its sign (Chapter I, remark after 2.4.4, p. 12 of {cite}`Herman1983`).
 
 Exact maps come from the theory of canonical transformations. In the book of Arnold and Avez of 1968 a map of the product of a ball and a
 torus, with the coordinates $p$ and $q$, is called globally canonical if it is homotopic to the identity and preserves the integral of
@@ -866,9 +877,11 @@ monotone twist map are in the file `GeneratingFunction.lean` of the first folder
 plane, Mathlib's `OpenPartialHomeomorph`, whose source and target are the strip.
 
 Not formalised are {prf:ref}`lem-image-of-a-vertical-line`, {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip` and
-{prf:ref}`prop-decreasing-changes-of-the-height`, {prf:ref}`cor-invariant-measure-on-the-annulus`, and
-{prf:ref}`prop-area-preserving-maps-with-zero-flux`. Some statements are formalised in part.
-{prf:ref}`cor-orbits-and-the-generating-function` is covered for periodic sequences and the form $y\,dx$, by a theorem on closed chains of
-maps of a strip in `TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean`. The examples treat the standard map for every $\varepsilon$, but
-its generating function only for $\varepsilon=0$, and shears only for single functions $h$. The formal proof of
-{prf:ref}`thm-inverse-of-a-twist-lift` is different from the one given here: it uses the intermediate value theorem on a horizontal line.
+{prf:ref}`prop-decreasing-changes-of-the-height`, and {prf:ref}`cor-invariant-measure-on-the-annulus`. Some statements are formalised in
+part. The file `GeneratingFunction.lean` of the folder `TauCeti/Geometry/Symplectic/Annulus` proves that a map of the plane of class $C^2$
+that commutes with the deck translation is exact for $y\,dx$ if its derivative has the determinant $1$ and it maps the line $y=0$ into
+itself. This is a case of {prf:ref}`prop-area-preserving-maps-with-zero-flux`. {prf:ref}`cor-orbits-and-the-generating-function` is covered
+for periodic sequences and the form $y\,dx$, by a theorem on closed chains of maps of a strip in
+`TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean`. The examples treat the standard map for every $\varepsilon$, but its generating
+function only for $\varepsilon=0$, and shears only for single functions $h$. The formal proof of {prf:ref}`thm-inverse-of-a-twist-lift` is
+different from the one given here: it uses the intermediate value theorem on a horizontal line.

@@ -7,13 +7,14 @@ For example, the twist map $(x,y)\mapsto(x+y,y)$, where the angular coordinate $
 constant invariant. The map $(x,y)\mapsto(x+y+\varepsilon\sin(2\pi x),\ y+\varepsilon\sin(2\pi x))$ preserves the area as well, and for
 $|\varepsilon|>\frac1\pi$ it has no invariant curve that goes around the annulus.
 
-An invariant curve that goes around an annulus divides it into two invariant parts, and so it is an obstacle that no orbit can cross. On an
-invariant graph the twist map acts like a homeomorphism of a circle, and it has a rotation number there. If the points are moved further the
-higher they lie, then the rotation number of a graph is at least as large as that of every invariant graph below it. If the twist map and
-its inverse are continuously differentiable and the twist is positive at every point, then the functions whose graphs are invariant are
-Lipschitz.
+An invariant curve that goes around an open annulus divides it into two invariant parts, and so it is an obstacle that no orbit can cross.
+On an invariant graph the twist map acts like a homeomorphism of a circle, and it has a rotation number there. If the points are moved
+further the higher they lie, then the rotation number of a graph is at least as large as that of every invariant graph below it. If moreover
+an area is preserved and the two graphs are disjoint, then it is larger. If the twist map and its inverse are continuously differentiable
+and the twist is positive at every point, then the functions whose graphs are invariant are Lipschitz.
 
-This page contains, as its main results, the theorem that invariant graphs of monotone twist maps are Lipschitz
+This page contains, as its main results, the theorem that disjoint invariant graphs have different rotation numbers if an area is preserved
+({prf:ref}`thm-rotation-numbers-with-an-invariant-area`); the theorem that invariant graphs of monotone twist maps are Lipschitz
 ({prf:ref}`thm-invariant-graphs-are-lipschitz`); Birkhoff's theorem for invariant domains ({prf:ref}`thm-invariant-domains-of-twist-maps`);
 and Birkhoff's theorem for invariant curves ({prf:ref}`thm-birkhoff-invariant-curve-theorem`).
 
@@ -21,10 +22,13 @@ It also contains the definition of rotational invariant curves of a map of an an
 conjugation ({prf:ref}`def-rotational-invariant-curve` and {prf:ref}`prop-parametrisations-of-rotational-invariant-curves` and
 {prf:ref}`prop-conjugation-of-rotational-invariant-curves`); invariant graphs and the maps of the line that they carry
 ({prf:ref}`def-invariant-graph` and {prf:ref}`prop-dynamics-on-an-invariant-graph`); the rotation number of an invariant graph and the rules
-for it ({prf:ref}`def-rotation-number-of-an-invariant-graph` and {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`); two lemmas
-on open sets in the plane that are used for Birkhoff's theorem ({prf:ref}`lem-vertical-segments-that-separate` and
-{prf:ref}`lem-points-accessible-from-below`); and the example of the standard map, which has no rotational invariant curve if its parameter
-is large ({prf:ref}`ex-standard-map-without-invariant-curves`).
+for it ({prf:ref}`def-rotation-number-of-an-invariant-graph` and {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`); the
+uniqueness of the invariant graph with a given irrational rotation number, if an area is preserved
+({prf:ref}`cor-invariant-graphs-with-the-same-rotation-number`), and an example that shows that this hypothesis is needed for disjoint
+graphs ({prf:ref}`ex-disjoint-graphs-with-the-same-rotation-number`); two lemmas on open sets in the plane and the Jordan curve theorem,
+which are used for Birkhoff's theorem ({prf:ref}`lem-vertical-segments-that-separate` and {prf:ref}`lem-points-accessible-from-below`, and
+{prf:ref}`thm-jordan-curve-theorem`); and the example of the standard map, which has no rotational invariant curve if its parameter is large
+({prf:ref}`ex-standard-map-without-invariant-curves`).
 
 **Conventions.** The conventions are those of [](#sec-twist-maps). In particular $\ell>0$ is the period, $T(x,y)=(x+\ell,y)$ is the deck
 translation of a strip $\mathbb{R}\times Y$, and $p\colon\mathbb{R}\times Y\to\mathbb{T}_\ell\times Y$ is the projection onto the annulus
@@ -177,20 +181,158 @@ $F^{-1}(x,\psi(x))$ is $G^{-1}(x)$. Since $\frac1\ell G^{-1}(\ell x)=E^{-1}(x)$,
 which is $-\varrho(\psi)$ by {prf:ref}`prop-rules-for-translation-numbers`(3).
 :::
 
-If $F$ is a negative twist lift of $\mathbb{R}\times J$, then the inequalities between the rotation numbers in (4) are reversed. The proof
-is the same, because $F_1(x,\,\cdot\,)$ is then decreasing.
+If $F$ is a negative twist lift of $\mathbb{R}\times J$, then the inequalities between the rotation numbers in (4) are reversed. This
+follows from (4) for $F^{-1}$ and from (5), because $F^{-1}$ is a positive twist lift
+({prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`(3)).
 
 A point $(x,y)$ with $F^q(x,y)=(x+m\ell,y)$ is called periodic of type $(m,q)$. So an invariant graph with an irrational rotation number
 contains no periodic points of $f$, and one with the rotation number $\frac mq$ contains a periodic point of type $(m,q)$.
 
+Two disjoint invariant graphs of a positive twist lift can have the same rational rotation number
+({prf:ref}`ex-disjoint-graphs-with-the-same-rotation-number`). This is impossible if an area is preserved.
+
+:::{prf:theorem} Rotation numbers and an invariant area
+:label: thm-rotation-numbers-with-an-invariant-area
+
+Let $J$ be an open interval, let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$, and let $f$ be
+the homeomorphism of the annulus $\mathbb{T}_\ell\times J$ that it induces. Suppose that $f$ preserves a measure $\nu$ on the Borel sets of
+the annulus that is finite on compact sets and positive on nonempty open sets. Let $\psi$ and $\psi'$ be two different invariant graphs of
+$F$.
+
+1. If $\psi(x)<\psi'(x)$ for all $x\in\mathbb{R}$, then $\varrho(\psi)<\varrho(\psi')$.
+1. If $\psi(x)=\psi'(x)$ for some $x\in\mathbb{R}$, then $\varrho(\psi)=\varrho(\psi')$, and this number is rational.
+:::
+
+:::{prf:proof}
+*A measure on the strip.* For $k\in\mathbb{Z}$ let $D_k=[k\ell,(k+1)\ell)\times J$. The projection $p$ maps $D_k$ bijectively onto the
+annulus, and the inverse of this map is a Borel map ({prf:ref}`thm-circle-topology`(3)). So $\mu(B)=\sum_{k\in\mathbb{Z}}\nu(p(B\cap D_k))$
+defines a measure on the Borel sets of $\mathbb{R}\times J$. Let $B$ be a Borel set on which $p$ is injective. Then the sets $p(B\cap D_k)$
+are pairwise disjoint, and $\mu(B)=\nu(p(B))$. Since $p\circ F=f\circ p$ and $p\circ T=p$, the map $p$ is also injective on $F(B)$ and on
+$T(B)$, and $p(F(B))=f(p(B))$ and $p(T(B))=p(B)$. The map $f^{-1}$ preserves $\nu$ ({prf:ref}`prop-rules-for-measure-preserving-maps`(4)),
+and so $\mu(F(B))=\mu(B)=\mu(T(B))$. These equations hold for all Borel sets $B$, because $B$ is the disjoint union of the sets $B\cap D_k$.
+The measure $\mu$ is finite on $[s,s']\times[c,c']$ for $s<s'$ in $\mathbb{R}$ and $c<c'$ in $J$, because this set meets only finitely many
+of the sets $D_k$. It is positive on nonempty open sets, because such a set contains a nonempty open set on which $p$ is injective, and $p$
+is open ({prf:ref}`thm-circle-topology`(1) and {prf:ref}`prop-open-quotient-maps`(2)).
+
+*The set between the graphs.* The complement of $\Gamma_\psi$ in the strip has two components, the set of the points above $\Gamma_\psi$ and
+the set of the points below $\Gamma_\psi$. The homeomorphism $F$ maps $\Gamma_\psi$ onto itself, so it permutes the two components, and
+since it preserves the ends, it maps each of them onto itself. The same holds for $\psi'$. So the open set
+$\Omega=\{(u,v)\in\mathbb{R}\times J:\psi(u)<v<\psi'(u)\}$ satisfies $F(\Omega)=\Omega$. We also have $T(\Omega)=\Omega$. The functions
+$\psi$ and $\psi'$ are continuous and periodic, and so their values lie in an interval $[c,c']$ with $c<c'$ in $J$. Let
+$G(x)=F_1(x,\psi(x))$ and $G'(x)=F_1(x,\psi'(x))$. These maps are strictly increasing ({prf:ref}`prop-dynamics-on-an-invariant-graph`(1)).
+
+(1) For $x\in\mathbb{R}$ let $\Omega_x$ be the set of the points of $\Omega$ whose first coordinate is less than $x$. Let $(u,v)\in\Omega$.
+By the twist condition $G(u)<F_1(u,v)<G'(u)$. So $F_1(u,v)<G'(x)$ if $u<x$, and $F_1(u,v)>G(x)$ if $u\geq x$. Hence
+
+$$
+\Omega_{G(x)}\subseteq F(\Omega_x)\subseteq\Omega_{G'(x)}\qquad\text{for all }x\in\mathbb{R}.
+$$
+
+Each of the two differences contains a nonempty open set. For let $(x,v)\in\Omega$. Then $G(x)<F_1(x,v)<G'(x)$, and there is a neighbourhood
+of $(x,v)$ in $\Omega$ whose points $z$ satisfy $G(x)<F_1(z)<G'(x)$. The images of those points $z$ whose first coordinate is less than $x$
+lie in $F(\Omega_x)$ and not in $\Omega_{G(x)}$. The images of those whose first coordinate is greater than $x$ lie in $\Omega_{G'(x)}$ and
+not in $F(\Omega_x)$.
+
+For Borel sets $A$ and $B$ in the strip such that $\mu(A\setminus B)$ and $\mu(B\setminus A)$ are finite let
+$d(A,B)=\mu(A\setminus B)-\mu(B\setminus A)$. This is the integral of the difference of the indicator functions of $A$ and $B$. So
+$d(A,C)=d(A,B)+d(B,C)$, and $d(F(A),F(B))=d(A,B)=d(T(A),T(B))$. The set of the points of $\Omega$ whose first coordinate lies in a bounded
+interval has finite measure. Therefore $d(A,B)$ is defined if each of the sets $A$ and $B$ is one of the sets $\Omega_x$ and $F(\Omega_x)$
+with $x\in\mathbb{R}$. For $x,x'\in\mathbb{R}$ let $N(x,x')=d(\Omega_{x'},\Omega_x)$. Since the differences in the two inclusions have
+positive measure, we have
+
+$$
+N(x,G(x))<d(F(\Omega_x),\Omega_x)<N(x,G'(x))\qquad\text{for all }x\in\mathbb{R}.
+$$
+
+The number in the middle does not depend on $x$. For it is equal to
+
+$$
+d(F(\Omega_x),F(\Omega_{x'}))+d(F(\Omega_{x'}),\Omega_{x'})+d(\Omega_{x'},\Omega_x),
+$$
+
+and the first and the last of these three numbers add up to $0$. Let $a$ be the number in the middle, and let $M=N(0,\ell)$. Then
+$0<M<\infty$. We have $N(x,x')+N(x',x'')=N(x,x'')$, and $N(x+\ell,x'+\ell)=N(x,x')$, because $T(\Omega_x)=\Omega_{x+\ell}$. So
+$N(x,x+\ell)=N(x,0)+N(0,\ell)+N(\ell,x+\ell)=M$, and $N(x,x+m\ell)=mM$ for all $x\in\mathbb{R}$ and $m\in\mathbb{Z}$.
+
+If one of the numbers $\varrho(\psi)$ and $\varrho(\psi')$ is irrational, then the claim is
+{prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4). Otherwise let $\varrho(\psi)=\frac mq$ and $\varrho(\psi')=\frac{m'}{q'}$
+with integers $m$, $m'$, $q\geq1$, and $q'\geq1$. By {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(2) there are
+$x,x'\in\mathbb{R}$ with $G^q(x)=x+m\ell$ and $(G')^{q'}(x')=x'+m'\ell$. We add the inequalities along the two orbits and obtain
+
+$$
+\begin{aligned}
+mM&=N(x,x+m\ell)=\sum_{i=0}^{q-1}N\bigl(G^i(x),G^{i+1}(x)\bigr)<qa,\\
+m'M&=N(x',x'+m'\ell)=\sum_{i=0}^{q'-1}N\bigl((G')^i(x'),(G')^{i+1}(x')\bigr)>q'a .
+\end{aligned}
+$$
+
+So $\varrho(\psi)<\frac aM<\varrho(\psi')$.
+
+(2) The two numbers are equal by {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(3). After an exchange of the names there is
+a point at which $\psi$ is less than $\psi'$. Let $(s,s')$ be a connected component of the open set of all $u\in\mathbb{R}$ with
+$\psi(u)<\psi'(u)$. It is a bounded interval, because the set of all $u$ with $\psi(u)=\psi'(u)$ is not empty and is invariant under the
+translation by $\ell$. Let $O$ be the set of the points of $\Omega$ whose first coordinate lies in $(s,s')$. The set $\Omega$ is the
+disjoint union of open and connected sets of this kind, and so $O$ is a connected component of $\Omega$
+({prf:ref}`prop-components-clopen-partitions`(1)).
+
+The sets $f^n(p(O))$ with $n\geq0$ have the same positive measure, and they are contained in the compact set $\mathbb{T}_\ell\times[c,c']$.
+So they are not pairwise disjoint, and since $f$ is bijective, there is $r\geq1$ such that $f^r(p(O))$ meets $p(O)$. Hence $F^r(O)$ meets
+$T^m(O)$ for some $m\in\mathbb{Z}$. Both sets are connected components of $\Omega$, and so $F^r(O)=T^m(O)$. The closure of $O$ in the strip
+contains exactly two points that lie on both graphs, namely $z=(s,\psi(s))$ and $z'=(s',\psi(s'))$. The homeomorphism $F^r$ maps the closure
+of $O$ onto the closure of $T^m(O)$ and the set $\Gamma_\psi\cap\Gamma_{\psi'}$ onto itself. So it maps the set of the two points $z$ and
+$z'$ onto the set of the two points $T^m(z)$ and $T^m(z')$. The first coordinates of $F^r(z)$ and $F^r(z')$ are $G^r(s)$ and $G^r(s')$, and
+$G^r(s)<G^r(s')$. Hence $F^r(z)=T^m(z)$, and $\varrho(\psi)=\frac mr$ by {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(2).
+:::
+
+The proof of (2) uses only that $F$ is a homeomorphism that commutes with $T$ and preserves the ends, and that $f$ preserves the measure. If
+$F$ is a negative twist lift, then the inequality in (1) is reversed, as in
+{prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4).
+
+:::{prf:corollary} Invariant graphs with the same rotation number
+:label: cor-invariant-graphs-with-the-same-rotation-number
+
+Let $J$ be an open interval, and let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$. Suppose
+that the homeomorphism of the annulus that $F$ induces preserves a measure on the Borel sets of $\mathbb{T}_\ell\times J$ that is finite on
+compact sets and positive on nonempty open sets. Then two invariant graphs of $F$ have the same rotation number if and only if they have a
+common point. For every irrational number $\alpha$ there is at most one invariant graph of $F$ with the rotation number $\alpha$.
+:::
+
+:::{prf:proof}
+Let $\psi$ and $\psi'$ be two different invariant graphs of $F$. If they have a common point, then their rotation numbers are equal and
+rational by {prf:ref}`thm-rotation-numbers-with-an-invariant-area`(2). If they have no common point, then $\psi<\psi'$ on $\mathbb{R}$ or
+$\psi>\psi'$ on $\mathbb{R}$, by the intermediate value theorem ({prf:ref}`thm-intermediate-value-order`), and their rotation numbers are
+different by {prf:ref}`thm-rotation-numbers-with-an-invariant-area`(1).
+:::
+
+:::{prf:example} Disjoint graphs with the same rotation number
+:label: ex-disjoint-graphs-with-the-same-rotation-number
+
+Let $0<\varepsilon<\frac1{2\pi}$, and let
+
+$$
+F(x,y)=\bigl(x-\varepsilon(1-\cos(2\pi x))+2\varepsilon y,\ y\bigr).
+$$
+
+This is a monotone twist map of $\mathbb{R}\times\mathbb{R}$ with the period $1$. For $F$ commutes with $T$ and preserves the height. The
+derivative of $F_1$ with respect to $x$ is $1-2\pi\varepsilon\sin(2\pi x)>0$. So $F$ is bijective
+({prf:ref}`prop-injective-continuous-maps-of-degree-one`), and since $\det DF>0$, the inverse is of class $C^1$
+({prf:ref}`cor-diffeomorphisms`). The derivative of $F_1$ with respect to $y$ is $2\varepsilon>0$.
+
+The constant functions $0$ and $1$ are invariant graphs of $F$. The points $(0,0)$ and $(\frac12,1)$ are fixed points of $F$, and so both
+graphs have the rotation number $0$ ({prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(2)). So the hypothesis on the measure
+cannot be left out in {prf:ref}`thm-rotation-numbers-with-an-invariant-area`(1), and the hypothesis that one of the rotation numbers is
+irrational cannot be left out in {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4).
+:::
+
 :::{prf:theorem} Invariant graphs are Lipschitz
 :label: thm-invariant-graphs-are-lipschitz
 
-Let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$, let $K$ be the first coordinate of $F^{-1}$, and let $\psi$
-be an invariant graph of $F$. Let $\kappa\geq0$ be a number such that
+Let $J$ be an open interval, let $F$ be a monotone twist map of $\mathbb{R}\times J$ with the period $\ell$, let $K$ be the first coordinate
+of $F^{-1}$, and let $\psi$ be an invariant graph of $F$. Let $\kappa\geq0$ be a number such that
 
 $$
-\partial_xF_1(p)\leq\kappa\,\partial_yF_1(p)\quad\text{and}\quad\partial_xK(p)\leq-\kappa\,\partial_yK(p)\qquad\text{for all }p\in\Gamma_\psi .
+\partial_xF_1(p)\leq\kappa\,\partial_yF_1(p)\quad\text{and}\quad
+\partial_xK(p)\leq-\kappa\,\partial_yK(p)\qquad\text{for all }p\in\Gamma_\psi .
 $$
 
 Then the function $\psi$ is Lipschitz with the constant $\kappa$. Such a number $\kappa$ exists for every invariant graph of $F$.
@@ -371,10 +513,11 @@ $L_\sigma$ contains the points of $B_z$ that do not belong to $V$, for $z\in\sig
 :::{prf:theorem} Birkhoff's theorem for invariant domains
 :label: thm-invariant-domains-of-twist-maps
 
-Let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$, and let $f$ be the homeomorphism of the
-annulus $\mathbb{T}_\ell\times J$ that it induces. Let $U\subseteq\mathbb{R}\times J$ be an open set with $T(U)=U$ and $F(U)=U$ such that
-$U$ and $(\mathbb{R}\times J)\setminus U$ are connected. Suppose that there are $c_0,c_1\in J$ such that $U$ contains all points of height
-less than $c_0$ and no point of height at least $c_1$. Suppose further that one of the following two conditions holds.
+Let $J$ be an open interval, let $F$ be a positive or a negative twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$,
+and let $f$ be the homeomorphism of the annulus $\mathbb{T}_\ell\times J$ that it induces. Let $U\subseteq\mathbb{R}\times J$ be an open set
+with $T(U)=U$ and $F(U)=U$ such that $U$ and $(\mathbb{R}\times J)\setminus U$ are connected. Suppose that there are $c_0,c_1\in J$ such
+that $U$ contains all points of height less than $c_0$ and no point of height at least $c_1$. Suppose further that one of the following two
+conditions holds.
 
 - (a) The map $f$ preserves a measure on the Borel sets of $\mathbb{T}_\ell\times J$ that is finite on compact sets and positive on nonempty
   open sets.
@@ -385,6 +528,11 @@ $U=\{(x,y)\in\mathbb{R}\times J:y<\varphi(x)\}$.
 :::
 
 :::{prf:proof}
+The hypotheses on $f$ and $U$ hold for $f^{-1}$ and $U$ as well: if $f$ preserves a measure, then so does $f^{-1}$
+({prf:ref}`prop-rules-for-measure-preserving-maps`(4)), and a point is non-wandering for $f$ if and only if it is non-wandering for $f^{-1}$
+({prf:ref}`prop-invariance-of-the-non-wandering-set`(2)). If $F$ is a negative twist lift, then $F^{-1}$ is a positive one
+({prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`(3)), and it induces $f^{-1}$. So we may assume that $F$ is a positive twist lift.
+
 Let $K=(\mathbb{R}\times J)\setminus U$, and let $V$ be as in {prf:ref}`lem-points-accessible-from-below`. Let $\Lambda_-$ be the union of
 the components of $U\setminus V$ that lie to the left of $V$, and let $\Lambda_+$ be the union of those that lie to the right. So $U$ is the
 disjoint union of $V$, $\Lambda_-$, and $\Lambda_+$. Since $T(U)=U$, these three sets are invariant under $T$, and their images under $p$
@@ -392,10 +540,9 @@ are disjoint.
 
 *Symmetry.* Let $R(x,y)=(-x,y)$ and $F'=R\circ F^{-1}\circ R$. This is a positive twist lift by
 {prf:ref}`prop-inverse-of-a-twist-lift-of-an-open-strip`(1), and it induces $r\circ f^{-1}\circ r$, where $r(u,y)=(-u,y)$ on the annulus.
-The hypotheses hold for $F'$ and $R(U)$ as well: in (a) one takes the image of the measure under $r$, and in (b) one uses that a point is
-non-wandering for $f$ if and only if it is non-wandering for $f^{-1}$. The map $R$ takes $V$ to the corresponding set for $R(U)$, and it
-exchanges left and right. So every statement that is proved for all $F$ and $U$ remains true if $F$ is replaced by $F^{-1}$ and left and
-right are exchanged.
+The hypotheses hold for $F'$ and $R(U)$ as well, because they hold for $f^{-1}$ and $U$. In (a) one takes the image of the measure under
+$r$. The map $R$ takes $V$ to the corresponding set for $R(U)$, and it exchanges left and right. So every statement that is proved for all
+$F$ and $U$ remains true if $F$ is replaced by $F^{-1}$ and left and right are exchanged.
 
 *Step 1: we have $F(V)\cap\Lambda_-=\emptyset$ and $F^{-1}(V)\cap\Lambda_+=\emptyset$.* By symmetry it suffices to prove the first equation.
 Suppose that $(u,v)\in V$ and that $F(u,v)$ belongs to a component $L$ of $U\setminus V$ to the left of $V$, with
@@ -415,11 +562,11 @@ $F^{-1}(O)\subseteq H'\cap F^{-1}(V)$, and by Step 1 this shows that $L'$ does n
 
 This holds for every component to the left of $V$, and therefore $F^{-1}(\Lambda_-)\subseteq\Lambda_-$. It follows that
 $F^{-n}(O)\subseteq\Lambda_-$ for all $n\geq1$, whereas $O\subseteq V$. Let $C=p(O)$. This is a nonempty open subset of $p(U)$
-({prf:ref}`thm-circle-topology`(1)). The set $f^{-n}(C)$ is contained in $p(\Lambda_-)$ for $n\geq1$, and it is disjoint from $C$, because
-$p(V)\cap p(\Lambda_-)=\emptyset$. So the points of $C$ are wandering, in contradiction to (b). For (a) we observe that the sets $f^{-n}(C)$
-with $n\geq1$ are pairwise disjoint. They all have the same positive measure, and they are contained in the compact set
-$\mathbb{T}_\ell\times[c_0,c_1]$, because the points of $U$ of height less than $c_0$ belong to $V$. This contradicts the finiteness of the
-measure on compact sets. So there is no component to the left of $V$.
+({prf:ref}`thm-circle-topology`(1) and {prf:ref}`prop-open-quotient-maps`(2)). The set $f^{-n}(C)$ is contained in $p(\Lambda_-)$ for
+$n\geq1$, and it is disjoint from $C$, because $p(V)\cap p(\Lambda_-)=\emptyset$. So the points of $C$ are wandering, in contradiction to
+(b). For (a) we observe that the sets $f^{-n}(C)$ with $n\geq1$ are pairwise disjoint. They all have the same positive measure, and they are
+contained in the compact set $\mathbb{T}_\ell\times[c_0,c_1]$, because the points of $U$ of height less than $c_0$ belong to $V$. This
+contradicts the finiteness of the measure on compact sets. So there is no component to the left of $V$.
 
 *Step 3: the function $\varphi$.* For $x\in\mathbb{R}$ let $\varphi(x)$ be the supremum of the numbers $y$ with $(x,y)\in U$. Then
 $c_0\leq\varphi(x)\leq c_1$, and so $\varphi(x)\in J$. Since $U$ is open and $U=V$, we have $U=\{(x,y):y<\varphi(x)\}$. The period of
@@ -436,18 +583,46 @@ $w\geq\varphi(u_n)$. Since $F_1(u_n,v_n)=x_n>x=F_1(u_n,w)$ and $F_1(u_n,\,\cdot\
 $(u_n,v_n)$ belongs to $K$. But $(u_n,v_n)=F^{-1}(x_n,t)$ belongs to $F^{-1}(U)=U$, a contradiction.
 :::
 
-The passage from curves to domains uses the *Jordan curve theorem*, which is given here without proof: the complement of a simple closed
-curve $\Gamma$ in the plane has exactly two connected components, one of them is bounded and the other one is unbounded, and $\Gamma$ is the
-frontier of each of them.
+The passage from curves to domains uses the Jordan curve theorem. The proof given here deduces it from the theorem for curves in the sphere,
+which is used without proof.
+
+:::{prf:theorem} Jordan curve theorem
+:label: thm-jordan-curve-theorem
+
+Let $\Gamma\subseteq\mathbb{C}$ be a set that is homeomorphic to $\mathbb{S}$. Then $\mathbb{C}\setminus\Gamma$ has exactly two connected
+components. One of them is bounded, the other one is unbounded, and $\Gamma$ is the frontier of each of them.
+:::
+
+:::{prf:proof}
+The theorem for the sphere says that the complement of a subset of the sphere $S^2$ that is homeomorphic to $\mathbb{S}$ has exactly two
+connected components, and that the subset is the frontier of each of them. This is used here without proof. The sphere is homeomorphic to
+the one-point compactification $\mathbb{C}^{+}=\mathbb{C}\cup\{\infty\}$ of the plane ({prf:ref}`thm-one-point-sphere`(2)). So
+$\mathbb{C}^{+}\setminus\Gamma$ has exactly two connected components $W$ and $W'$, where $\infty\in W'$, and $\Gamma$ is the frontier of $W$
+and of $W'$ in $\mathbb{C}^{+}$. The components are closed in $\mathbb{C}^{+}\setminus\Gamma$ ({prf:ref}`prop-connected-components`(2)), and
+so they are also open.
+
+The closure $W\cup\Gamma$ of $W$ in $\mathbb{C}^{+}$ is compact, and it does not contain $\infty$. So it is a compact subset of
+$\mathbb{C}$. Hence $W$ is bounded, and $\Gamma$ is the frontier of $W$ in $\mathbb{C}$.
+
+Let $W_\infty=W'\setminus\{\infty\}$. Since $W'$ is a neighbourhood of $\infty$, there is a number $s>0$ such that the set $N$ of all
+$z\in\mathbb{C}$ with $|z|>s$ is contained in $W_\infty$. So $W_\infty$ is unbounded. Suppose that $W_\infty$ is the union of two disjoint
+nonempty open sets $A$ and $B$. The connected set $N$ is contained in one of them, say in $A$ ({prf:ref}`prop-connected-subsets`(2)). Then
+$A\cup\{\infty\}$ and $B$ are disjoint nonempty open subsets of $\mathbb{C}^{+}$ with the union $W'$, which is impossible, because $W'$ is
+connected. So $W_\infty$ is connected. A point of $\Gamma$ belongs to the closure of $W'$ and has neighbourhoods that do not contain
+$\infty$, and so it belongs to the closure of $W_\infty$. Hence $\Gamma$ is the frontier of $W_\infty$ in $\mathbb{C}$.
+
+The sets $W$ and $W_\infty$ are connected, open, and disjoint, and their union is $\mathbb{C}\setminus\Gamma$. So they are the connected
+components of $\mathbb{C}\setminus\Gamma$ ({prf:ref}`prop-components-clopen-partitions`(1)).
+:::
 
 :::{prf:theorem} Birkhoff's theorem on invariant curves
 :label: thm-birkhoff-invariant-curve-theorem
 
-Let $F$ be a positive twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$, and let $f$ be the homeomorphism of the
-annulus $\mathbb{T}_\ell\times J$ that it induces. Suppose that $f$ preserves a measure on the Borel sets of the annulus that is finite on
-compact sets and positive on nonempty open sets, or that every point of the annulus is non-wandering for $f$. Then the rotational invariant
-curves of $f$ are exactly the sets $p(\Gamma_\psi)$, where $\psi$ is an invariant graph of $F$. If $F$ is a monotone twist map, then every
-such function $\psi$ is Lipschitz.
+Let $J$ be an open interval, let $F$ be a positive or a negative twist lift of the open strip $\mathbb{R}\times J$ with the period $\ell$,
+and let $f$ be the homeomorphism of the annulus $\mathbb{T}_\ell\times J$ that it induces. Suppose that $f$ preserves a measure on the Borel
+sets of the annulus that is finite on compact sets and positive on nonempty open sets, or that every point of the annulus is non-wandering
+for $f$. Then the rotational invariant curves of $f$ are exactly the sets $p(\Gamma_\psi)$, where $\psi$ is an invariant graph of $F$. If
+$F$ is a monotone twist map, then every such function $\psi$ is Lipschitz.
 :::
 
 :::{prf:proof}
@@ -456,20 +631,22 @@ and $\psi$ is Lipschitz for a monotone twist map by {prf:ref}`thm-invariant-grap
 of $f$. Let $\lambda$ be a strictly increasing homeomorphism of $J$ onto $(0,\infty)$. The map
 
 $$
-\kappa(\pi_\ell(x),y)=\lambda(y)\,e^{2\pi ix/\ell}
+\zeta(\pi_\ell(x),y)=\lambda(y)\,e^{2\pi ix/\ell}
 $$
 
-is a homeomorphism of the annulus $\mathbb{A}=\mathbb{T}_\ell\times J$ onto $\mathbb{C}\setminus\{0\}$. So $\Gamma=\kappa(C)$ is a simple
-closed curve in the plane. Let $W_0$ and $W_\infty$ be the bounded and the unbounded component of its complement.
+is a homeomorphism of the annulus $\mathbb{A}=\mathbb{T}_\ell\times J$ onto $\mathbb{C}\setminus\{0\}$. So $\Gamma=\zeta(C)$ is homeomorphic
+to $\mathbb{S}$. Let $W_0$ be the bounded and $W_\infty$ the unbounded component of $\mathbb{C}\setminus\Gamma$
+({prf:ref}`thm-jordan-curve-theorem`).
 
 *We have $0\in W_0$.* Suppose that $0\in W_\infty$. Let $k$ be a homeomorphism of $\mathbb{S}$ onto $C$, and let $s$ be the greatest value
-of $|\kappa(k(z))|$ for $z\in\mathbb{S}$. The set $W_\infty$ is open, connected, and unbounded. So it contains a path $\alpha$ from $0$ to a
-point $q$ with $|q|>s$. Then $(z,t)\mapsto\kappa(k(z))-\alpha(t)$ is a homotopy in $\mathbb{C}\setminus\{0\}$ from $\kappa\circ k$ to the
-map $z\mapsto\kappa(k(z))-q$. The values of the latter lie in the open disc with the centre $-q$ and the radius $|q|$. This disc is convex
-and does not contain $0$, and so the map is null-homotopic in $\mathbb{C}\setminus\{0\}$ ({prf:ref}`thm-star-convex-contractible`(2)). Hence
-$k=\kappa^{-1}\circ(\kappa\circ k)$ is null-homotopic in $\mathbb{A}$, a contradiction.
+of $|\zeta(k(z))|$ for $z\in\mathbb{S}$. The set $W_\infty$ is open, connected, and unbounded. So it contains a path $\alpha$ from $0$ to a
+point $q$ with $|q|>s$. Then $(z,t)\mapsto\zeta(k(z))-\alpha(t)$ is a homotopy in $\mathbb{C}\setminus\{0\}$ from $\zeta\circ k$ to the map
+$z\mapsto\zeta(k(z))-q$. The values of the latter lie in the open disc with the centre $-q$ and the radius $|q|$. This disc is convex and
+does not contain $0$, and so the map is null-homotopic in $\mathbb{C}\setminus\{0\}$ ({prf:ref}`thm-star-convex-contractible`(2)). Hence
+$k=\zeta^{-1}\circ(\zeta\circ k)$ is null-homotopic in $\mathbb{A}$, which is impossible by
+{prf:ref}`prop-parametrisations-of-rotational-invariant-curves`(1).
 
-*The two domains.* Let $A_-=\kappa^{-1}(W_0)$ and $A_+=\kappa^{-1}(W_\infty)$. Since $0\in W_0$ and $W_0\cup\Gamma$ is bounded, there are
+*The two domains.* Let $A_-=\zeta^{-1}(W_0)$ and $A_+=\zeta^{-1}(W_\infty)$. Since $0\in W_0$ and $W_0\cup\Gamma$ is bounded, there are
 $c_0,c_1\in J$ such that $A_-$ contains all points of height less than $c_0$ and $A_+$ contains all points of height at least $c_1$. Every
 point of $A_-$ is joined in $A_-$ to a point of height less than $c_0$: take a path in $W_0$ to $0$, and stop it at a point close to $0$
 before it reaches $0$. Every point of $A_+$ is joined in $A_+$ to a point of height greater than $c_1$, because $W_\infty$ is path-connected
@@ -479,18 +656,19 @@ $\mathbb{A}\setminus C$ onto itself. Since $F$ preserves the ends, $f$ maps some
 Let $U=p^{-1}(A_-)$. The projection $p$ is a covering map ({prf:ref}`ex-quotient-covering-maps`(1) and
 {prf:ref}`prop-covering-map-constructions`(5)). So every point of $U$ is joined in $U$ to a point of height less than $c_0$, by the lift of
 a path in $A_-$ ({prf:ref}`thm-path-lifting`(1)), and the points of height less than $c_0$ form a connected set. Hence $U$ is connected. In
-the same way $p^{-1}(A_+)$ is connected. By the Jordan curve theorem $C$ is contained in the closure of $A_+$. Since $p$ is open and
-continuous, $p^{-1}(C)$ is contained in the closure of $p^{-1}(A_+)$. So $(\mathbb{R}\times J)\setminus U=p^{-1}(C)\cup p^{-1}(A_+)$ is
-connected ({prf:ref}`prop-connected-closure`). Moreover $U$ is open, $T(U)=U$, and $F(U)=U$, because $f(A_-)=A_-$. By
-{prf:ref}`thm-invariant-domains-of-twist-maps` there is a continuous function $\varphi$ with the period $\ell$ such that $U$ is the set of
-the points below the graph of $\varphi$. The frontier of $U$ in $\mathbb{R}\times J$ is the graph $\Gamma_\varphi$. Since $C$ is the
-frontier of $A_-$ in $\mathbb{A}$ and $p$ is open and continuous, $p^{-1}(C)$ is the frontier of $U$. So $C=p(\Gamma_\varphi)$, and
-$F(\Gamma_\varphi)=\Gamma_\varphi$, because $F(U)=U$.
+the same way $p^{-1}(A_+)$ is connected. By {prf:ref}`thm-jordan-curve-theorem` $C$ is contained in the closure of $A_+$. Since $p$ is open
+({prf:ref}`thm-circle-topology`(1) and {prf:ref}`prop-open-quotient-maps`(2)) and continuous, $p^{-1}(C)$ is contained in the closure of
+$p^{-1}(A_+)$. So $(\mathbb{R}\times J)\setminus U=p^{-1}(C)\cup p^{-1}(A_+)$ is connected ({prf:ref}`prop-connected-closure`). Moreover $U$
+is open, $T(U)=U$, and $F(U)=U$, because $f(A_-)=A_-$. By {prf:ref}`thm-invariant-domains-of-twist-maps` there is a continuous function
+$\varphi$ with the period $\ell$ such that $U$ is the set of the points below the graph of $\varphi$. The frontier of $U$ in
+$\mathbb{R}\times J$ is the graph $\Gamma_\varphi$. Since $C$ is the frontier of $A_-$ in $\mathbb{A}$ and $p$ is open and continuous,
+$p^{-1}(C)$ is the frontier of $U$. So $C=p(\Gamma_\varphi)$, and $F(\Gamma_\varphi)=\Gamma_\varphi$, because $F(U)=U$.
 :::
 
 By {prf:ref}`cor-invariant-measure-on-the-annulus` the theorem applies to every monotone twist map that is exact for a form $g\,dx$ whose
-coefficient $g$ is of class $C^1$ and has a positive derivative $\partial_yg$ with the period $\ell$ in $x$. For these maps it gives a
-simple criterion for the absence of rotational invariant curves.
+coefficient $g$ is of class $C^1$ and has a positive derivative $\partial_yg$ with the period $\ell$ in $x$. By
+{prf:ref}`cor-invariant-graphs-with-the-same-rotation-number` such a map has at most one invariant graph with a given irrational rotation
+number. The theorem also gives a simple criterion for the absence of rotational invariant curves.
 
 :::{prf:example} The standard map without rotational invariant curves
 :label: ex-standard-map-without-invariant-curves
@@ -534,18 +712,20 @@ that can be reached from the fixed point along a radius, and then the points tha
 The memoir also attaches a rotation number to the curves, a notion that it ascribes to Poincaré (Sections 45 and 46, p. 88 of
 {cite}`Birkhoff1920`). If two different invariant curves have a common point, then their rotation numbers are equal and rational multiples
 of $2\pi$. If they are disjoint, then the outer one has the larger rotation number, provided that the angle of the rotation increases with
-the radius (Section 46, pp. 89–91 of {cite}`Birkhoff1920`). The invariant integral makes this inequality strict in all cases. Without an
-invariant area it is strict if one of the two numbers is irrational, as in
-{prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4). Birkhoff's book of 1927 has a shorter form of the proof for the boundary
-of an invariant domain, together with the results on rotation numbers (Chapter VIII, Section 5, pp. 221–225 of {cite}`Birkhoff1927`).
+the radius (Section 46, pp. 89–91 of {cite}`Birkhoff1920`). The invariant integral makes this inequality strict in all cases.
+{prf:ref}`thm-rotation-numbers-with-an-invariant-area` has these statements for twist lifts of open strips. Without an invariant area the
+inequality is strict if one of the two numbers is irrational, as in {prf:ref}`prop-rules-for-rotation-numbers-of-invariant-graphs`(4).
+Birkhoff's book of 1927 has a shorter form of the proof for the boundary of an invariant domain, together with the results on rotation
+numbers (Chapter VIII, Section 5, pp. 221–225 of {cite}`Birkhoff1927`).
 
-A paper of 1932 treats a whole annulus. It considers one-to-one analytic transformations of a closed annulus onto itself that preserve areas
-and turn every radial direction to its left, except possibly on the two boundary circles. It proves that an invariant curve that divides the
-annulus into two parts and is not one of the boundary circles meets every radius exactly once, and so has an equation $r=f(\theta)$ with a
-continuous function $f$ of period $2\pi$ (Sections 2 and 3, pp. 4–9 of {cite}`Birkhoff1932Curves`). The word curve has a wide meaning there.
-It stands for a closed set that divides the plane into two simply connected domains such that each of its points is on the frontier of one
-of them (p. 2 of {cite}`Birkhoff1932Curves`). A second paper of the same year states again the results for the neighbourhood of a fixed
-point, among them that the difference quotients of $f$ are bounded (p. 372 of {cite}`Birkhoff1932Regions`).
+A paper of 1932 treats a whole annulus. It considers one-to-one analytic transformations of a closed annulus onto itself that preserve the
+orientation and areas and turn every radial direction to its left, except possibly on the two boundary circles. It proves that an invariant
+curve that divides the annulus into two parts and is not one of the boundary circles meets every radius exactly once, and so has an equation
+$r=f(\theta)$ with a continuous function $f$ of period $2\pi$ (Sections 2 and 3, pp. 4–9 of {cite}`Birkhoff1932Curves`). The word curve has
+a wide meaning there. It stands for a closed set that divides the plane into two simply connected domains such that each of its points is on
+the frontier of one of them (p. 2 of {cite}`Birkhoff1932Curves`). Another paper of the same year states again the results for the
+neighbourhood of a fixed point, among them that the difference quotients of $f$ are bounded and that a number that is not a rational
+multiple of $2\pi$ is the rotation number of at most one invariant curve (p. 372 of {cite}`Birkhoff1932Regions`).
 
 Katok's paper of 1982 has the Lipschitz condition without an invariant area. It treats twist homeomorphisms of $\mathbb{T}\times[0,1]$ and
 closed invariant sets that are graphs of continuous functions on closed subsets of the circle, if a lift of the map preserves the order of
@@ -578,9 +758,9 @@ $G(x)+G^{-1}(x)=2x+\varepsilon\sin(2\pi x)$, and so the derivative of the right-
 of $G$ and $G^{-1}$ then gives more: there is no rotational invariant curve if $2\pi|\varepsilon|>\frac43$ (Section 1, p. 302, and Section
 6, pp. 306–307 of {cite}`Mather1984`). Chenciner's report of 1985 states the theorem on invariant domains for twist maps of
 $\mathbb{T}\times[0,1]$ and domains of non-wandering points, and adds that by Poincaré's recurrence theorem it applies to all invariant
-domains if the map preserves the area (§ 2, Remark 2, p. 152 of {cite}`Chenciner1985`). The Jordan curve theorem is in the textbook of
-Munkres, for simple closed curves in the sphere, from which one obtains the plane by the removal of a point outside the curve (Theorem 63.4,
-p. 390 of {cite}`Munkres2000`).
+domains if the map preserves the area (§ 2, Remark 2, p. 152 of {cite}`Chenciner1985`). The Jordan curve theorem for simple closed curves in
+the sphere, from which {prf:ref}`thm-jordan-curve-theorem` is deduced here, is in the textbook of Munkres (Theorem 63.4, p. 390 of
+{cite}`Munkres2000`).
 
 % formalisation-note
 
@@ -589,6 +769,11 @@ Rotational invariant curves are formalised in Tau Ceti, by the Tau Ceti contribu
 This covers {prf:ref}`def-rotational-invariant-curve` and {prf:ref}`prop-parametrisations-of-rotational-invariant-curves` and
 {prf:ref}`prop-conjugation-of-rotational-invariant-curves`.
 
+The Jordan curve theorem, {prf:ref}`thm-jordan-curve-theorem`, is formalised in Tau Ceti as well, in the files `Inside.lean` and
+`JordanCurve.lean` of the folder `TauCeti/Analysis/Complex/PlaneSeparation`. The bounded component is given there as the filled hull of the
+curve without the curve.
+
 Invariant graphs, their rotation numbers, and the Lipschitz condition are formalised in Tau Ceti only for the billiard map of a strictly
 convex table, the last two for a boundary curve of class $C^2$, in the files `RotationNumber.lean` and `InvariantGraph/Lipschitz.lean` of
-the folder `TauCeti/Dynamics/Billiard`. Birkhoff's theorem on invariant curves is not formalised in Tau Ceti or in Mathlib.
+the folder `TauCeti/Dynamics/Billiard`. Birkhoff's theorem on invariant curves and {prf:ref}`thm-rotation-numbers-with-an-invariant-area`
+are not formalised in Tau Ceti or in Mathlib.
