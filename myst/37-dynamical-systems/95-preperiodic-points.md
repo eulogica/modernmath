@@ -19,10 +19,11 @@ function of a map that has only finitely many periodic points of each period $n\
 
 It also contains the definition of preperiodic points ({prf:ref}`def-preperiodic-point`); their behaviour under iteration
 ({prf:ref}`prop-preperiodic-points-under-iteration`) and under semiconjugacies ({prf:ref}`prop-preperiodic-points-under-semiconjugacies`);
-the preperiods and eventual periods for iterates, images, and products ({prf:ref}`prop-rules-for-preperiods`); the preperiods and eventual
-periods of the elements of finite order of a group for the maps $x\mapsto x^d$ ({prf:ref}`prop-preperiods-of-power-maps`); the definition of
-periodic orbits ({prf:ref}`def-periodic-orbit`) and their properties ({prf:ref}`prop-periodic-orbits`); the description of the periodic
-points of period $n$ by cyclic chains of $n$ points ({prf:ref}`prop-cyclic-chains`); and examples ({prf:ref}`ex-preperiodic-points`).
+the effect of the iterates $f^{n!}$ on a finite orbit ({prf:ref}`cor-factorial-iterates-of-a-preperiodic-point`); the preperiods and
+eventual periods for iterates, images, and products ({prf:ref}`prop-rules-for-preperiods`); the preperiods and eventual periods of the
+elements of finite order of a group for the maps $x\mapsto x^d$ ({prf:ref}`prop-preperiods-of-power-maps`); the definition of periodic
+orbits ({prf:ref}`def-periodic-orbit`) and their properties ({prf:ref}`prop-periodic-orbits`); the description of the periodic points of
+period $n$ by cyclic chains of $n$ points ({prf:ref}`prop-cyclic-chains`); and examples ({prf:ref}`ex-preperiodic-points`).
 
 **Conventions.** The notation is that of [](#sec-periodic-points). In particular $\mathbb{N}=\{0,1,2,\dots\}$, $f^0$ is the identity,
 $\mathrm{Per}_n(f)$ is the set of the points $x$ with $f^n(x)=x$, $\mathrm{Per}(f)$ is the union of the sets $\mathrm{Per}_n(f)$ with
@@ -105,13 +106,12 @@ preperiod, the length of the cycle is the eventual period, and these two numbers
 :label: thm-shape-of-a-finite-orbit
 
 Let $f\colon X\to X$ be a map of a set $X$, and let $x$ be a preperiodic point of $f$ with preperiod $m$ and eventual period $p$. Let
-$i,j,k,n\in\mathbb{N}$.
+$i,j,k\in\mathbb{N}$.
 
 1. The point $f^k(x)$ is periodic if and only if $k\geq m$. In this case its minimal period is $p$.
 1. If $i\leq j$, then $f^i(x)=f^j(x)$ if and only if $i=j$, or $i\geq m$ and $p$ divides $j-i$.
 1. The forward orbit of $x$ has exactly $m+p$ points, and these are $x,f(x),\dots,f^{m+p-1}(x)$. The last $p$ of them are periodic, and the
    first $m$ are not.
-1. Let $N$ be the number of points of the forward orbit of $x$. If $k\geq N-1$ and $n\geq N$, then $f^k(x)$ is fixed by $f^{n!}$.
 :::
 
 :::{prf:proof}
@@ -126,11 +126,24 @@ $i\geq m$, then $z$ has the minimal period $p$ by (1), and $f^{j-i}(z)=z$ if and
 (3) If $i<j<m+p$ and $i\geq m$, then $0<j-i<p$. So the points $f^k(x)$ with $k<m+p$ are distinct by (2). For $k\geq m+p$ we have
 $f^k(x)=f^{k-p}(x)$ by (2), because $k-p\geq m$. By induction on $k$ every point of the forward orbit is one of the points
 $x,\dots,f^{m+p-1}(x)$. The last claim is (1).
-
-(4) By (3) we have $N=m+p$, where $p\geq1$. So $k\geq m$, and $p\leq n$ divides $n!$. Then $f^{k+n!}(x)=f^k(x)$ by (2).
 :::
 
 By (1), the eventual period of $x$ is the minimal period of each periodic point in the forward orbit of $x$.
+
+:::{prf:corollary} Factorial iterates of a preperiodic point
+:label: cor-factorial-iterates-of-a-preperiodic-point
+
+Let $f\colon X\to X$ be a map of a set $X$, let $x\in X$ be a point whose forward orbit is finite, and let $N$ be the number of its points.
+If $k\geq N$ and $n\geq N$, then $f^k(x)$ is fixed by $f^{n!}$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-finite-forward-orbits`(2) the point $x$ is preperiodic. Let $m$ be its preperiod and $p$ its eventual period. By
+{prf:ref}`thm-shape-of-a-finite-orbit`(3) we have $N=m+p$, where $p\geq1$. So $k\geq m$, and $p\leq n$ divides $n!$. Then
+$f^{k+n!}(x)=f^k(x)$ by {prf:ref}`thm-shape-of-a-finite-orbit`(2).
+:::
+
+The proof shows that the condition $k\geq N-1$ is sufficient.
 
 :::{prf:proposition} Rules for preperiods and eventual periods
 :label: prop-rules-for-preperiods

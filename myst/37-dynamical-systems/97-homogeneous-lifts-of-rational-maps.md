@@ -26,7 +26,8 @@ It also contains the definition of the resultant of two binary forms ({prf:ref}`
 computation ({prf:ref}`prop-rules-for-resultants`); the linear factors of a binary form ({prf:ref}`lem-linear-factors-of-binary-forms`); the
 definition of homogeneous lifts ({prf:ref}`def-homogeneous-lift`), their properties ({prf:ref}`prop-properties-of-homogeneous-lifts`), and
 the lifts that belong to matrices and to polynomials ({prf:ref}`prop-lifts-of-matrices-and-polynomials`); the definitions of rational maps
-({prf:ref}`def-rational-map-of-the-projective-line`) and of good reduction ({prf:ref}`def-good-reduction`); and examples
+({prf:ref}`def-rational-map-of-the-projective-line`) and of good reduction ({prf:ref}`def-good-reduction`); the norms of the values of a
+lift whose resultant has the absolute value $1$ ({prf:ref}`prop-norms-for-a-unit-resultant`); and examples
 ({prf:ref}`ex-homogeneous-lifts`).
 
 **Conventions.** Rings are commutative and have an identity element, and $\mathbb{N}=\{0,1,2,\dots\}$. For a field $K$, the *projective
@@ -233,17 +234,19 @@ because $\sigma$ is injective. The other claims are clear.
 Let $K$ be a field.
 
 1. If $g=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\operatorname{GL}_2(K)$, then $F_g=(aX+bY,cX+dY)$ is a homogeneous lift of degree $1$ with
-   $F_g(x)=gx$ for $x\in K^2$ and $\operatorname{Res}(F_g)=\det g$. Every homogeneous lift of degree $1$ is $F_g$ for exactly one
-   $g\in\operatorname{GL}_2(K)$.
+   $F_g(x)=gx$ for $x\in K^2$ and $\operatorname{Res}(F_g)=\det g$.
 1. Let $p=\sum_{i=0}^dc_it^i\in K[t]$ with $c_d\neq0$. Then $F=\bigl(\sum_{i=0}^dc_iX^iY^{d-i},\,Y^d\bigr)$ is a homogeneous lift of degree
    $d$ with $\operatorname{Res}(F)=c_d^d$. We have $F(t,1)=(p(t),1)$ for all $t\in K$, and $F(1,0)=(c_d,0)$ if $d\geq1$.
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`prop-rules-for-resultants`(5) the resultant of $(aX+bY,cX+dY)$ is $\det g$, and this is not $0$ if and only if $g$ is
-invertible ({prf:ref}`cor-invertible-matrices`(1)). (2) The resultant is $c_d^d$ by {prf:ref}`prop-rules-for-resultants`(4), and the other
-claims are clear.
+(1) By {prf:ref}`prop-rules-for-resultants`(5) the resultant of $(aX+bY,cX+dY)$ is $\det g$, and this is not $0$, because $g$ is invertible
+({prf:ref}`cor-invertible-matrices`(1)). (2) The resultant is $c_d^d$ by {prf:ref}`prop-rules-for-resultants`(4), and the other claims are
+clear.
 :::
+
+Every homogeneous lift of degree $1$ is $F_g$ for exactly one $g\in\operatorname{GL}_2(K)$: it is a pair $(aX+bY,cX+dY)$, its resultant is
+$ad-bc$ by {prf:ref}`prop-rules-for-resultants`(5), and this is not $0$.
 
 By {prf:ref}`prop-properties-of-homogeneous-lifts`(1) and (3) a homogeneous lift maps each line through the origin into one line through the
 origin.
@@ -262,8 +265,8 @@ $$
 where $F$ is a homogeneous lift of $f$.
 :::
 
-The map is well defined by {prf:ref}`prop-properties-of-homogeneous-lifts`(1), (3), and (4). By
-{prf:ref}`prop-lifts-of-matrices-and-polynomials`(1) the rational maps of degree $1$ are the maps $t\mapsto\frac{at+b}{ct+d}$ with
+The map is well defined by {prf:ref}`prop-properties-of-homogeneous-lifts`(1), (3), and (4). By the remark after
+{prf:ref}`prop-lifts-of-matrices-and-polynomials` the rational maps of degree $1$ are the maps $t\mapsto\frac{at+b}{ct+d}$ with
 $ad-bc\neq0$, and they correspond to the elements of the group $\operatorname{PGL}_2(K)$ (compare {prf:ref}`def-projective-linear-groups`).
 
 In the coordinate $t$ a rational map is a quotient of two polynomials without a common factor, and its degree is the greater one of their
@@ -392,15 +395,12 @@ estimate comes from the resultant.
 :::{prf:theorem} Growth of homogeneous lifts
 :label: thm-growth-of-homogeneous-lifts
 
-Let $K$ be a field with an absolute value $|\cdot|$, and let $F$ be a homogeneous lift of degree $d\geq1$ over $K$.
-
-1. There are real numbers $c,C>0$ with $c\,\|x\|^d\leq\|F(x)\|\leq C\,\|x\|^d$ for all $x\in K^2$.
-1. If $|\cdot|$ is non-Archimedean, all coefficients of $F_0$ and $F_1$ have an absolute value of at most $1$, and
-   $|\operatorname{Res}(F)|=1$, then $\|F(x)\|=\|x\|^d$ for all $x\in K^2$.
+Let $K$ be a field with an absolute value $|\cdot|$, and let $F$ be a homogeneous lift of degree $d\geq1$ over $K$. Then there are real
+numbers $c,C>0$ with $c\,\|x\|^d\leq\|F(x)\|\leq C\,\|x\|^d$ for all $x\in K^2$.
 :::
 
 :::{prf:proof}
-(1) If $C_0$ is the sum of the absolute values of all coefficients of a form $H$ of degree $k$, then $|H(x)|\leq C_0\|x\|^k$. This gives the
+If $C_0$ is the sum of the absolute values of all coefficients of a form $H$ of degree $k$, then $|H(x)|\leq C_0\|x\|^k$. This gives the
 second inequality. Let $A_{kj}$ be the forms in {prf:ref}`prop-properties-of-homogeneous-lifts`(2), and let $C_1>0$ be such that
 $|A_{kj}(x)|\leq C_1\|x\|^{d-1}$ for all $k$, $j$, and $x$. Then $|x_k|^{2d-1}\leq2C_1\|x\|^{d-1}\|F(x)\|$ for $k=0$ and $k=1$, and so
 
@@ -408,23 +408,41 @@ $$
 \|x\|^{2d-1}\leq2C_1\|x\|^{d-1}\|F(x)\|.
 $$
 
-For $x\neq0$ we divide by $\|x\|^{d-1}$ and obtain the first inequality with $c=\frac1{2C_1}$.
-
-(2) Let $O$ be the ring of the elements $a\in K$ with $|a|\leq1$. For a form $H$ of degree $k$ with coefficients in $O$ we have
-$|H(x)|\leq\|x\|^k$, because the absolute value is non-Archimedean. So $\|F(x)\|\leq\|x\|^d$. By {prf:ref}`thm-multiples-of-the-resultant`,
-applied to the ring $O$, in which $\operatorname{Res}(F)$ is a unit, the forms $A_{kj}$ can be chosen with coefficients in $O$. Hence
-$|x_k|^{2d-1}\leq\|x\|^{d-1}\|F(x)\|$ for both $k$, and we conclude as in (1).
+For $x\neq0$ we divide by $\|x\|^{d-1}$ and obtain the first inequality with $c=\frac1{2C_1}$. For $x=0$ both sides are $0$.
 :::
 
-Under the hypotheses of (2) the coefficients of the lift can be reduced modulo the maximal ideal of the ring of all $a\in K$ with
-$|a|\leq1$, and the result is a lift of the same degree over the residue field. This is the notion of good reduction. Its definition needs
-only a valuation ring. Let $R$ be a valuation ring of $K$ ({prf:ref}`def-valuation-ring`) with maximal ideal $\mathfrak{m}$ and residue
-field $k=R/\mathfrak{m}$. The class of $a\in R$ in $k$ is denoted by $\bar a$. A finite family of elements of $K$ is called *normalised* if
-all of its elements belong to $R$ and at least one of them is a unit of $R$. If $a_1,\dots,a_r\in K$ are not all $0$, then there is an index
-$j$ with $a_j\neq0$ and $a_i/a_j\in R$ for all $i$, by {prf:ref}`thm-valuation-of-a-valuation-ring`. So the family $(a_i/a_j)_i$ is
-normalised. If both $(a_i)_i$ and $(ca_i)_i$ with $c\in K$ are normalised, then $c$ and $c^{-1}$ belong to $R$, and so $c$ is a unit of $R$.
-In particular each point of $\mathbb{P}^1(K)$ is $[x]$ for a normalised $x\in R^2$, and the point $[\bar x]\in\mathbb{P}^1(k)$ with
-$\bar x=(\bar x_0,\bar x_1)$ depends only on $[x]$. This defines the *reduction map*
+For a non-Archimedean absolute value there is a case in which both constants are $1$.
+
+:::{prf:proposition} Norms for a lift with unit resultant
+:label: prop-norms-for-a-unit-resultant
+
+Let $K$ be a field with a non-Archimedean absolute value $|\cdot|$, and let $F$ be a homogeneous lift of degree $d\geq1$ over $K$. Suppose
+that all coefficients of $F_0$ and $F_1$ have an absolute value of at most $1$, and that $|\operatorname{Res}(F)|=1$. Then
+$\|F^n(x)\|=\|x\|^{d^n}$ for all $x\in K^2$ and $n\in\mathbb{N}$. In particular $\|F(x)\|=\|x\|^d$.
+:::
+
+:::{prf:proof}
+We prove first that $\|F(x)\|=\|x\|^d$. This is clear for $x=0$. Let $x\neq0$, and let $O$ be the ring of the elements $a\in K$ with
+$|a|\leq1$. For a form $H$ of degree $k$ with coefficients in $O$ we have $|H(x)|\leq\|x\|^k$, because the absolute value is
+non-Archimedean. So $\|F(x)\|\leq\|x\|^d$. The resultant of $F_0$ and $F_1$ is the same over $O$ and over $K$
+({prf:ref}`prop-rules-for-resultants`(1)), and it is a unit of $O$. So by {prf:ref}`thm-multiples-of-the-resultant`, applied to the ring
+$O$, there are forms $A_{kj}$ of degree $d-1$ with coefficients in $O$ such that $A_{00}F_0+A_{01}F_1=X^{2d-1}$ and
+$A_{10}F_0+A_{11}F_1=Y^{2d-1}$. Hence $|x_k|^{2d-1}\leq\|x\|^{d-1}\|F(x)\|$ for $k=0$ and $k=1$, and so
+$\|x\|^{2d-1}\leq\|x\|^{d-1}\|F(x)\|$. We divide by $\|x\|^{d-1}$ and obtain $\|x\|^d\leq\|F(x)\|$.
+
+The claim for $F^n$ follows by induction on $n$, because $F^0(x)=x$ and $F^{n+1}(x)=F(F^n(x))$ by
+{prf:ref}`thm-composition-of-homogeneous-lifts`.
+:::
+
+Under the hypotheses of {prf:ref}`prop-norms-for-a-unit-resultant` the coefficients of the lift can be reduced modulo the maximal ideal of
+the ring of all $a\in K$ with $|a|\leq1$, and the result is a lift of the same degree over the residue field. This is the notion of good
+reduction. Its definition needs only a valuation ring. Let $R$ be a valuation ring of $K$ ({prf:ref}`def-valuation-ring`) with maximal ideal
+$\mathfrak{m}$ and residue field $k=R/\mathfrak{m}$. The class of $a\in R$ in $k$ is denoted by $\bar a$. A finite family of elements of $K$
+is called *normalised* if all of its elements belong to $R$ and at least one of them is a unit of $R$. If $a_1,\dots,a_r\in K$ are not all
+$0$, then there is an index $j$ with $a_j\neq0$ and $a_i/a_j\in R$ for all $i$, by {prf:ref}`thm-valuation-of-a-valuation-ring`. So the
+family $(a_i/a_j)_i$ is normalised. If both $(a_i)_i$ and $(ca_i)_i$ with $c\in K$ are normalised, then $c$ and $c^{-1}$ belong to $R$, and
+so $c$ is a unit of $R$. In particular each point of $\mathbb{P}^1(K)$ is $[x]$ for a normalised $x\in R^2$, and the point
+$[\bar x]\in\mathbb{P}^1(k)$ with $\bar x=(\bar x_0,\bar x_1)$ depends only on $[x]$. This defines the *reduction map*
 
 $$
 \rho\colon\mathbb{P}^1(K)\to\mathbb{P}^1(k),\qquad[x]\mapsto[\bar x]\qquad\text{for normalised }x\in R^2.
@@ -529,7 +547,7 @@ space of the rational maps of degree $d$ as the complement of the zero set of th
 
 Baker and Rumely use homogeneous lifts in a paper of 2006 on points of small height. For a rational map of degree $d\geq2$ over a number
 field they take a pair of forms without a common linear factor, which is unique up to a constant factor and has a non-zero resultant (p. 632
-of {cite}`BakerRumely2006`). They prove inequalities of the form of {prf:ref}`thm-growth-of-homogeneous-lifts`(1) for each absolute value of
+of {cite}`BakerRumely2006`). They prove inequalities of the form of {prf:ref}`thm-growth-of-homogeneous-lifts` for each absolute value of
 the number field. For a non-Archimedean one the proof uses the equations in {prf:ref}`prop-properties-of-homogeneous-lifts`(2), and if the
 coefficients are integral, then the constants can be taken to be $|\operatorname{Res}(F)|$ and $1$ (Lemma 3.1 and Remark 3.2, pp. 632–633 of
 {cite}`BakerRumely2006`). They deduce that the numbers $d^{-n}\log\|F^n(x)\|$ converge for $x\neq0$, and that the canonical height of the
