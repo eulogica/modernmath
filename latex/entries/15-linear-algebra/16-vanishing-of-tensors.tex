@@ -42,8 +42,8 @@ The linear map $f_i\colon M_i\to\varinjlim M_i$ takes $x$ to the class of $\iota
 
 \begin{proposition}[Properties of direct limits]\label{prop:direct-limits-of-modules}
 \uses{def:direct-limit-of-modules}
-\source{\cite[Tags~00D5, 00D6, and~00D7]{StacksProject} (items (1) and (2)); \cite[Section~9, p.~36]{Milne2020} (items (1), (2), and (3));
-  \cite[Chapter~3, proof of Corollary~3.96, p.~86]{Clark2025Commutative} (item (4))}
+\source{\cite[24.1 to~24.3, pp.~197--199]{Wisbauer1991} and \cite[(7.7) and~(7.8), pp.~43--44]{AltmanKleiman2013} (items (1) and~(2), and so
+  item (3)); \cite[24.7, p.~200]{Wisbauer1991} and \cite[(7.3), pp.~42 and~182]{AltmanKleiman2013} (item (4))}
 Let $M$ be the direct limit of a directed system $(M_i,f_{ij})$ of modules over $I$, with the linear maps $f_i\colon M_i\to M$.
 \begin{enumerate}
 \item Let $P$ be a module, and let $h_i\colon M_i\to P$ for $i\in I$ be linear maps with $h_jf_{ij}=h_i$ for $i\leq j$. There is exactly
@@ -60,6 +60,8 @@ Let $M$ be the direct limit of a directed system $(M_i,f_{ij})$ of modules over 
 
 \begin{proof}
 \uses{prop:maps-out-of-quotient-modules}
+\source{see also \cite[Tags~00D5, 00D6, and~00D7]{StacksProject} (items (1) and~(2)), \cite[Section~9, p.~36]{Milne2020} (items (1), (2),
+  and~(3)), and \cite[Chapter~3, proof of Corollary~3.96, p.~86]{Clark2025Commutative} (item (4))}
 (1) The linear map $\bigoplus_{i\in I}M_i\to P$ with $(x_i)_{i\in I}\mapsto\sum_ih_i(x_i)$ takes $\iota_i(x)-\iota_j(f_{ij}(x))$ to
 $h_i(x)-h_j(f_{ij}(x))=0$. So it gives a linear map $h$ on the quotient by Proposition~\ref{prop:maps-out-of-quotient-modules}, and
 $hf_i=h_i$. The elements $f_i(x)$ generate $M$, so $h$ is unique.
@@ -94,8 +96,9 @@ their images. Hence $\varinjlim M_n\cong\mathbb{Q}$ by (3).
 
 \begin{theorem}[Tensor products commute with direct limits]\label{thm:tensor-products-and-direct-limits}
 \uses{def:direct-limit-of-modules, prop:direct-limits-of-modules, prop:tensor-product-of-maps, def:flat-module}
-\source{\cite[Tag~00DD]{StacksProject} and \cite[Proposition~10.2, p.~41]{Milne2020} (item (1)); \cite[Tag~05UT]{StacksProject},
-  \cite[Example~11.6, p.~45]{Milne2020}, and \cite[p.~84]{Lazard1969} (item (3), in the last work for free modules $M_i$ of finite rank)}
+\source{\cite[24.11, p.~202, with~24.3, p.~198]{Wisbauer1991} and \cite[(8.13), p.~51, with~(7.8), pp.~43--44]{AltmanKleiman2013} (items (1)
+  and~(2)); \cite[(9.19), p.~57]{AltmanKleiman2013} and \cite[p.~84]{Lazard1969} (item (3), in the second work for free modules $M_i$ of
+  finite rank)}
 Let $M$ be the direct limit of a directed system $(M_i,f_{ij})$ of modules over $I$, with the linear maps $f_i\colon M_i\to M$, and let $N$
 be a module.
 \begin{enumerate}
@@ -109,6 +112,8 @@ be a module.
 
 \begin{proof}
 \uses{prop:direct-limits-of-modules, prop:tensor-product-of-maps, thm:tensor-product-universal-property, prop:tensor-product-isomorphisms}
+\source{see also \cite[Tags~00DD and~05UT]{StacksProject} and \cite[Proposition~10.2, p.~41, and Example~11.6, p.~45]{Milne2020} (items (1)
+  and~(3))}
 (1) By Proposition~\ref{prop:tensor-product-of-maps}(2) the maps $f_{ij}\otimes\mathrm{id}_N$ form a directed system, and
 $(f_j\otimes\mathrm{id}_N)(f_{ij}\otimes\mathrm{id}_N)=f_i\otimes\mathrm{id}_N$. Let $L=\varinjlim(M_i\otimes N)$, with the linear maps
 $g_i\colon M_i\otimes N\to L$. By Proposition~\ref{prop:direct-limits-of-modules}(1) there is a linear map $\theta\colon L\to M\otimes N$
@@ -140,7 +145,8 @@ limit of modules $\mathbb{Z}$, so (3) shows again that it is flat over $\mathbb{
 
 \begin{proposition}[Tensors and finitely generated submodules]\label{prop:finitely-generated-submodules-and-tensors}
 \uses{def:tensor-product-of-modules, prop:tensor-product-of-maps}
-\source{\cite[Chapter~IV, Exercise~4(1), pp.~226 and~233]{LombardiQuitte2024} (item (2), for one tensor and one of the two factors)}
+\source{\cite[Chapter~IV, Exercise~4(1), pp.~226 and~233]{LombardiQuitte2024} (item (2), for one tensor and one of the two factors);
+  \cite[24.7, p.~200, and~24.11, p.~202]{Wisbauer1991} (the two facts on direct limits from which the items follow)}
 Let $M$ and $N$ be modules.
 \begin{enumerate}
 \item For every finite set $T\subseteq M\otimes N$ there are finitely generated submodules $M'\subseteq M$ and $N'\subseteq N$ such that $T$
@@ -206,8 +212,8 @@ Proposition~\ref{prop:tensor-product-direct-sums}.
 
 \begin{theorem}[Tensor products and arbitrary products]\label{thm:tensor-products-and-products}
 \uses{def:finitely-presented-module, def:tensor-product-of-modules, thm:tensor-product-universal-property}
-\source{\cite[Tags~059J and~059K]{StacksProject}; \cite[Theorem~L, p.~107]{Goodearl1972} (without the condition~(c), for modules over
-  any ring)}
+\source{\cite[12.9, pp.~95--96]{Wisbauer1991}; \cite[Theorem~L, p.~107]{Goodearl1972} (without the condition~(c)), both for modules over any
+  ring}
 Let $M$ be a module. For a family $(Q_a)_{a\in A}$ of modules let $\tau_M\colon M\otimes\prod_{a\in A}Q_a\to\prod_{a\in A}(M\otimes Q_a)$ be
 the linear map with $\tau_M(x\otimes(q_a)_{a\in A})=(x\otimes q_a)_{a\in A}$, and for a set $A$ let $M\otimes R^A\to M^A$ be the linear map
 that takes $x\otimes(r_a)_{a\in A}$ to $(r_ax)_{a\in A}$.
@@ -317,8 +323,9 @@ expression $\bar1\otimes2$ vanishes trivially, with $k=1$, $a_{11}=2$, and $z_1=
 
 \begin{theorem}[Equational criterion for vanishing]\label{thm:equational-criterion-for-vanishing}
 \uses{def:trivially-vanishing-tensor, prop:tensor-product-of-maps}
-\source{\cite[Chapter~IV, Lemma~4.14, p.~200]{LombardiQuitte2024} and \cite[Tag~04VX]{StacksProject}, with the two factors exchanged
-  (item (1), if $x_1,\dots,x_n$ generate $M$); \cite[Chapter~IV, Exercise~4(2), pp.~226 and~233]{LombardiQuitte2024} (item (3))}
+\source{\cite[Chapter~IV, Lemma~4.14, p.~200]{LombardiQuitte2024}, \cite[12.10, p.~97]{Wisbauer1991}, and
+  \cite[(8.21), p.~52]{AltmanKleiman2013}, in the last two works with the two factors exchanged (item (1), if $x_1,\dots,x_n$ generate $M$);
+  \cite[Chapter~IV, Exercise~4(2), pp.~226 and~233]{LombardiQuitte2024} (item (3))}
 Let $M$ and $N$ be modules, let $x_1,\dots,x_n\in M$ and $y_1,\dots,y_n\in N$, and let $M'$ be the submodule of $M$ that is generated by
 $x_1,\dots,x_n$.
 \begin{enumerate}
@@ -335,6 +342,7 @@ $x_1,\dots,x_n$.
 \begin{proof}
 \uses{thm:tensor-product-right-exact, thm:tensor-product-free-modules, thm:tensor-product-universal-property,
   prop:direct-limits-of-modules, thm:tensor-products-and-direct-limits, def:trivially-vanishing-tensor}
+\source{see also \cite[Tag~04VX]{StacksProject}}
 (1) If the expression vanishes trivially, with $z_j$ and $a_{ij}$ as in Definition~\ref{def:trivially-vanishing-tensor}, then
 \[
 \sum_{i=1}^nx_i\otimes y_i=\sum_{i=1}^n\sum_{j=1}^kx_i\otimes a_{ij}z_j=\sum_{j=1}^k\Bigl(\sum_{i=1}^na_{ij}x_i\Bigr)\otimes z_j=0
@@ -370,8 +378,8 @@ $\mathbb{Z}$ and $-2\cdot\bar1=0$ in $\mathbb{Z}/2$.
 
 \begin{proposition}[Trivial vanishing and injectivity]\label{prop:trivial-vanishing-and-injectivity}
 \uses{def:trivially-vanishing-tensor, prop:tensor-product-of-maps, def:flat-module}
-\source{\cite[Chapter~VIII, Theorem~1.11, p.~451]{LombardiQuitte2024} (item (2), without the condition~(c)); \cite[Tag~00HD]{StacksProject}
-  (item (2), the conditions~(a) and~(d))}
+\source{\cite[Chapter~VIII, Theorem~1.11, p.~451]{LombardiQuitte2024} (item (2), without the condition~(c));
+  \cite[12.16, p.~101]{Wisbauer1991} and \cite[(9.26), p.~59]{AltmanKleiman2013} (item (2), the conditions~(a) and~(d))}
 Let $N$ be a module.
 \begin{enumerate}
 \item For every module $M$ the following conditions are equivalent: (a) every expression $\sum_{i=1}^nx_i\otimes y_i$ with $x_i\in M$ and
@@ -386,6 +394,7 @@ Let $N$ be a module.
 \begin{proof}
 \uses{thm:equational-criterion-for-vanishing, thm:equational-criterion-for-flatness, prop:tensor-product-isomorphisms,
   thm:tensor-product-universal-property}
+\source{see also \cite[Tag~00HD]{StacksProject} (item (2), the conditions~(a) and~(d))}
 (1) Suppose that~(a) holds, and let $t\in M'\otimes N$ be mapped to $0$ in $M\otimes N$. We write $t=\sum_ix_i\otimes y_i$ with
 $x_i\in M'$ and $y_i\in N$. By~(a) the expression vanishes trivially. The relations $\sum_ia_{ij}x_i=0$ hold in $M'$, so
 Theorem~\ref{thm:equational-criterion-for-vanishing}(1), applied to the modules $M'$ and $N$, shows that $t=0$. This proves~(b).
@@ -406,7 +415,9 @@ sum of products is zero in $M\otimes N$, for every module $M$.
 
 \begin{proposition}[Vanishing of a product of two elements]\label{prop:vanishing-of-pure-tensors}
 \uses{def:tensor-product-of-modules, def:flat-module}
-\source{\cite[Corollary~5.13, p.~21]{ConradTensorProductsII} (item (4))}
+\source{\cite[12.11, pp.~97--98]{Wisbauer1991} and \cite[(8.16), pp.~51 and~186]{AltmanKleiman2013} (items (1) and~(2), in terms of
+  quotients of $R$); \cite[(9.28)(1), p.~59]{AltmanKleiman2013} (item (3), for $M=R$); \cite[I, 7.4.4, p.~163]{EGAI} (item (4), for
+  torsion-free modules)}
 Let $M$ and $N$ be modules, and let $x\in M$ and $y\in N$. Let $\operatorname{Ann}(x)N$ be the submodule of $N$ that is generated by the
 elements $az$ with $a\in\operatorname{Ann}(x)$ and $z\in N$.
 \begin{enumerate}
@@ -420,6 +431,7 @@ elements $az$ with $a\in\operatorname{Ann}(x)$ and $z\in N$.
 
 \begin{proof}
 \uses{thm:equational-criterion-for-vanishing, prop:localisation-flat, prop:extension-of-scalars, cor:tensor-product-vector-spaces}
+\source{see also \cite[Corollary~5.13, p.~21]{ConradTensorProductsII} (item (4))}
 (1) By Theorem~\ref{thm:equational-criterion-for-vanishing}(1) with $n=1$ we have $x\otimes y=0$ in $Rx\otimes N$ if and only if there are
 $k\geq0$, elements $z_1,\dots,z_k\in N$, and $a_1,\dots,a_k\in R$ with $y=\sum_ja_jz_j$ and $a_jx=0$ for all $j$. This means that
 $y\in\operatorname{Ann}(x)N$.
@@ -444,9 +456,12 @@ coprime. By (3), if $N$ is flat and $\operatorname{Ann}(x)=0$, then $x\otimes y=
 \history
 
 Direct limits of modules and their description by the images of the modules in the system are part of the usual theory of modules. They
-are treated in the notes of Milne \cite[Section~9, pp.~35--36]{Milne2020} and in the Stacks Project
-\cite[Tags~00D4 to~00D7]{StacksProject}, together with the fact that they commute with tensor products
-\cite[Proposition~10.2, p.~41]{Milne2020} \cite[Tag~00DD]{StacksProject}. In his notes on commutative algebra
+are treated in the books of Wisbauer \cite[24.1 to~24.3 and~24.7, pp.~197--200]{Wisbauer1991} and of Altman and Kleiman \cite[(7.1)
+to~(7.3), (7.7), and~(7.8), pp.~42--44]{AltmanKleiman2013}, in the notes of Milne \cite[Section~9, pp.~35--36]{Milne2020}, and in the Stacks
+Project \cite[Tags~00D4 to~00D7]{StacksProject}, together with the fact that they commute with tensor products
+\cite[24.11, p.~202]{Wisbauer1991} \cite[(8.13), p.~51]{AltmanKleiman2013} \cite[Proposition~10.2, p.~41]{Milne2020}
+\cite[Tag~00DD]{StacksProject}. Altman and Kleiman derive from this, and from the exactness of direct limits, that a direct limit of flat
+modules is flat \cite[(9.19), p.~57]{AltmanKleiman2013}. In his notes on commutative algebra
 Clark applies the fact that a module is the direct limit of its
 finitely generated submodules to modules without torsion \cite[Corollary~3.96, p.~86]{Clark2025Commutative}. In 1969 Lazard called it well
 known that a direct limit of free modules of finite rank is flat, and he proved the converse: every flat module, over any ring, is such a
@@ -455,7 +470,8 @@ direct limit \cite[Théorème~1.2, pp.~84--85]{Lazard1969}.
 According to Goodearl, the two equivalences of (a) and~(b) in Theorem~\ref{thm:tensor-products-and-products} are due to Lenzing, in a
 paper of 1969. Goodearl determines the modules $M$ for which the map $\tau_M$ is injective for all families of flat modules: the inclusion
 of every finitely generated submodule into $M$ has to factor through a finitely presented module
-\cite[Theorem~L and Theorem~1, p.~107]{Goodearl1972}. The Stacks Project proves Theorem~\ref{thm:tensor-products-and-products}
+\cite[Theorem~L and Theorem~1, p.~107]{Goodearl1972}. Wisbauer proves Theorem~\ref{thm:tensor-products-and-products} for modules over any
+ring, with the condition~(c) \cite[12.9, pp.~95--96]{Wisbauer1991}. The Stacks Project proves it for commutative rings
 \cite[Tags~059J and~059K]{StacksProject},
 and it has the products of Example~\ref{ex:tensor-products-and-infinite-products}(1) \cite[Tag~059I]{StacksProject}. Conrad has a similar
 example with the groups $\mathbb{Z}/p^i$ \cite[Remark~5.5, p.~27]{ConradTensorProducts}.
@@ -464,10 +480,19 @@ The criterion of Theorem~\ref{thm:equational-criterion-for-vanishing} is the nul
 constructive commutative algebra \cite[Chapter~IV, Lemma~4.14, p.~200]{LombardiQuitte2024}. In an exercise they extend it to elements
 $x_i$ that do not generate $M$ \cite[Chapter~IV, Exercise~4, p.~226]{LombardiQuitte2024}. They say that the relation
 $\sum_ix_i\otimes y_i=0$ is explained in $N$ if the expression vanishes trivially, and they prove that $N$ is flat if and only if all such
-relations are explained in $N$ \cite[Chapter~VIII, Definition~1.9 and Theorem~1.11, pp.~450--451]{LombardiQuitte2024}. In the Stacks
-Project the lemma has the two factors exchanged \cite[Tag~04VX]{StacksProject}. The fourth item of
-Proposition~\ref{prop:vanishing-of-pure-tensors} is in Conrad's notes, for elements that are not torsion elements
-\cite[Corollary~5.13, p.~21]{ConradTensorProductsII}. The notes of Clark, Conrad, and Milne have not been refereed.
+relations are explained in $N$ \cite[Chapter~VIII, Definition~1.9 and Theorem~1.11, pp.~450--451]{LombardiQuitte2024}. With the two factors
+exchanged, the lemma is also in the books of Wisbauer \cite[12.10, p.~97]{Wisbauer1991} and of Altman and Kleiman, who call it the
+equational criterion for vanishing \cite[(8.21), p.~52]{AltmanKleiman2013}, and in the Stacks Project \cite[Tag~04VX]{StacksProject}. The
+two books also characterise flat modules by the finitely generated ideals \cite[12.16, p.~101]{Wisbauer1991} \cite[(9.26),
+p.~59]{AltmanKleiman2013}.
+
+The first two items of Proposition~\ref{prop:vanishing-of-pure-tensors} express the isomorphism of $(R/I)\otimes N$ with $N/IN$ for an ideal
+$I$, which is in both books \cite[12.11, pp.~97--98]{Wisbauer1991} \cite[(8.16), pp.~51 and~186]{AltmanKleiman2013}. The third item for
+$M=R$ is an exercise in the second one \cite[(9.28)(1), p.~59]{AltmanKleiman2013}. The first part of the \emph{Éléments de géométrie
+algébrique}, of 1960, states the fourth item for the sections of modules without torsion on an integral scheme; the proof there is written
+for modules that become submodules of the field of fractions, that is, for the rank $1$ \cite[I, 7.4.4, p.~163]{EGAI}. Conrad's notes have
+it for elements that are not torsion elements \cite[Corollary~5.13, p.~21]{ConradTensorProductsII}. The notes of Clark, Conrad, and Milne
+have not been refereed.
 
 % formalisation-note
 

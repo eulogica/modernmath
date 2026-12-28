@@ -1,3 +1,7 @@
+---
+description: "The incidence algebra and the Möbius function of a partially ordered set, with Möbius inversion, inclusion and exclusion, and the case of divisibility."
+---
+
 (sec-incidence-algebras)=
 # Incidence algebras and Möbius inversion
 

@@ -587,6 +587,12 @@ homomorphisms of rings (Lemma 2.4, p. 4 of {cite}`AbramsNamPhuc2017`). In Weibel
 property, and it is recalled there that an infinite basis always determines the cardinality of all bases, with a reference to Cohn
 (Chapter I, Section 1 of {cite}`Weibel2013`).
 
+In his paper of 1962 Leavitt expresses by matrices, as in {prf:ref}`prop-reformulations-of-the-rank-conditions`(1), that a module has
+two finite bases of different lengths (p. 115 of {cite}`Leavitt1962`). He remarks that all bases of a module have the same cardinality if one of
+them is infinite (p. 113, footnote 3 of {cite}`Leavitt1962`). Wisbauer derives this (9.10, p. 70 of {cite}`Wisbauer1991`) from the inequality in
+{prf:ref}`thm-cardinality-of-bases`(1), which he proves for all direct sums of nonzero modules (8.8, p. 60 of {cite}`Wisbauer1991`), and he
+shows that nonzero commutative rings have invariant basis number (12.18, p. 103 of {cite}`Wisbauer1991`).
+
 Lorensen and Öinert write that Cohn introduced the rank condition in 1966, and that the two strong rank conditions were, as they believe,
 first formulated by Lam in 1999 (p. 2 of {cite}`LorensenOinert2026`). A ring with the rank condition is also said to have unbounded generating
 number, because of the last condition in {prf:ref}`prop-reformulations-of-the-rank-conditions`(2)
@@ -604,7 +610,10 @@ with this property, which they call left $\Pi_1$-rings and $(\pi)$-rings. Djokov
 is inherited by direct limits, and he derived the commutative case from this; the proof of the theorem on direct limits that he prints is
 due to Ribenboim (pp. 513–515 of {cite}`Djokovic1973`). He notes that his Corollary 2, which is contained in
 {prf:ref}`prop-spanning-families-of-rank-many-elements`(1), corresponds to a corollary of Orzech (p. 515 of {cite}`Djokovic1973`). The
-proof of {prf:ref}`thm-commutative-rings-orzech-property` follows theirs. Nahlus calls the rings with the property for left and for
+proof of {prf:ref}`thm-commutative-rings-orzech-property` follows theirs. Ribenboim also shows that a free module over a $(\pi)$-ring with a
+basis of $m$ elements has no free submodule with a basis of more than $m$ elements, and that $xy=1$ implies $yx=1$ in every ring that is a
+finitely generated module over a $(\pi)$-ring ((f) and (h), p. 19-03 of {cite}`Ribenboim1971`). This gives item (4) of
+{prf:ref}`prop-consequences-of-the-orzech-property` and, for the rings of matrices, that $R$ is stably finite. Nahlus calls the rings with the property for left and for
 right modules basic rings, and derives consequences such as items (2) and (3) of
 {prf:ref}`prop-consequences-of-the-orzech-property` (pp. 8–10 of {cite}`Nahlus2016`). The Stacks Project has direct proofs for
 commutative rings that surjective endomorphisms of finitely generated modules are injective and that a linear map from $R^n$ to a module

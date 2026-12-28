@@ -1,3 +1,7 @@
+---
+description: "The ℓ¹-homology of a group allows infinite sums of chains with summable coefficients. Its dual complex computes the bounded cohomology of the group."
+---
+
 (sec-l1-homology-of-groups)=
 # $\ell^1$-homology of groups
 

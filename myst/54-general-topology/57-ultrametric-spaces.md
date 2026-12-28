@@ -1,3 +1,7 @@
+---
+description: "Ultrametric spaces satisfy the strong triangle inequality: every triangle is isosceles, and all balls of positive radius are both open and closed."
+---
+
 (sec-ultrametric-spaces)=
 # Ultrametric spaces
 
