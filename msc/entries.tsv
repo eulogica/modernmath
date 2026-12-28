@@ -304,6 +304,7 @@ stem	primary	secondary	note
 17-nonassociative-rings/05-root-systems	17B22	20F55 15A63	coroots, Weyl groups (20F55), the invariant bilinear form (15A63), root pairings
 17-nonassociative-rings/06-bases-of-root-systems	17B22	20F55	simple and positive roots, the length on the Weyl group, dominant vectors
 17-nonassociative-rings/07-cartan-matrices	17B22	20F55	isomorphism, decomposition into irreducible root systems, lengths of roots
+17-nonassociative-rings/08-geck-construction	17B20	17B22	root systems (17B22)
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
@@ -758,9 +759,15 @@ stem	primary	secondary	note
 51-geometry/15-euclidean-spheres	51M04	51M05 51N20	spheres in any dimension (51M05); circles in coordinates (51N20)
 51-geometry/16-triangle-centres	51M04	51M20 51M05	simplices, their circumscribed sphere, centroid and Monge point (51M20, 51M05)
 51-geometry/17-inversion-ptolemy	51M04	51B10 51M16 26B05	inversions (51B10); Ptolemy's inequality (51M16); the derivative of an inversion (26B05)
+51-geometry/18-affine-spaces	51N10	15A03	dimension (15A03)
+51-geometry/19-affine-independence-and-barycentric-coordinates	51N10	15A03 52A20	linear independence and dimension (15A03); convex sets in dimension n (52A20)
+51-geometry/20-ceva-and-varignon	51N10	51M04	Euclidean geometry (51M04)
+51-geometry/21-homogenisation-of-affine-spaces	51N10	51A05 15A03	projective spaces (51A05); dimension (15A03)
+51-geometry/22-projective-spaces	51A05	51E20 20G40 51N15	finite projective spaces (51E20); linear groups over finite fields (20G40); projective analytic geometry (51N15)
 52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
 52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
 52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
+52-convex-and-discrete-geometry/04-convex-spaces	52A01	51N10	affine spaces (51N10)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 53-differential-geometry/02-riemannian-manifolds	53C20	53C22 57M10 58A05	complete manifolds (53C22); coverings (57M10); smooth manifolds and their charts (58A05)
 53-differential-geometry/03-conformal-hyperbolic-metrics	53C18	58J05 35J61 30F10	the Laplace--Beltrami operator (58J05); semilinear elliptic equations (35J61); compact Riemann surfaces (30F10)

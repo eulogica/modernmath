@@ -43,10 +43,12 @@
       [universal enveloping algebra](17-nonassociative-rings/04-universal-enveloping-algebras),
       which is associative.
     - >-
-      [Root systems](17-nonassociative-rings/05-root-systems) are studied here on their own:
-      the pages about them do not depend on those about Lie algebras. A
+      [Root systems](17-nonassociative-rings/05-root-systems) are studied here first on their
+      own, without Lie algebras. A
       [base](17-nonassociative-rings/06-bases-of-root-systems) divides the roots into positive
-      and negative ones.
+      and negative ones. [Geck's construction](17-nonassociative-rings/08-geck-construction)
+      attaches to every reduced root system over a field of characteristic zero a semisimple
+      Lie algebra over this field that has this root system.
   start:
     - heading: Lie algebras
       entries:
@@ -73,6 +75,9 @@
         - entry: 17-nonassociative-rings/07-cartan-matrices
           text: Cartan matrices
           about: Root systems given by matrices of integers.
+        - entry: 17-nonassociative-rings/08-geck-construction
+          text: Geck's construction
+          about: The Lie algebra of a root system, given by explicit matrices.
 17Cxx:
   title: Jordan algebras (algebras, triples and pairs)
   topics: MSC2020 subjects
