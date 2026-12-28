@@ -19,7 +19,7 @@ We use the notation of Page~\ref{sec:simplex-category-and-simplicial-operators} 
 
 \begin{definition}[Augmented simplicial objects]\label{def:augmented-simplicial-object}
 \uses{def:simplicial-object}
-\origin{\cite[Section~8.4.6]{Weibel1994}; \cite[Section~4.5, p.~66]{Riehl2014}; \cite[Tag~018F]{StacksProject}}
+\origin{\cite[Section~8.4.6]{Weibel1994}; \cite[Section~4.5, p.~66]{Riehl2014}; \cite[Tags~018F and~018H]{StacksProject}}
 Let $X$ be a simplicial object of a category $\mathcal C$. An \emph{augmentation} of $X$ is a morphism $\varepsilon\colon X_0\to X_{-1}$ to an object $X_{-1}$ of $\mathcal C$ with $\varepsilon d_0=\varepsilon d_1$ on $X_1$. We then speak of the \emph{augmented simplicial object} $\varepsilon\colon X\to X_{-1}$. A \emph{morphism} from it to an augmented simplicial object $\varepsilon'\colon Y\to Y_{-1}$ consists of a morphism $f\colon X\to Y$ of simplicial objects and a morphism $f_{-1}\colon X_{-1}\to Y_{-1}$ with $f_{-1}\varepsilon=\varepsilon'f_0$.
 
 For an object $S$ of $\mathcal C$ the \emph{constant simplicial object} $\underline S$ has $\underline S_n=S$ for all $n$, and all its operators are the identity. Let $\varepsilon\colon X\to X_{-1}$ be an augmented simplicial object. For $n\geq0$ all the composites $\varepsilon\alpha^*\colon X_n\to X_{-1}$ with $\alpha\colon[0]\to[n]$ are equal. Indeed for $a<b$ in $[n]$ the map $\gamma\colon[1]\to[n]$ with the values $a$ and $b$ gives $\varepsilon(\gamma\delta_1)^*=\varepsilon d_1\gamma^*=\varepsilon d_0\gamma^*=\varepsilon(\gamma\delta_0)^*$. We denote this composite by $\varepsilon_n$. The morphisms $\varepsilon_n$ form a morphism from $X$ to $\underline{X_{-1}}$. Every morphism from $X$ to a constant simplicial object comes from exactly one augmentation in this way.
@@ -37,6 +37,8 @@ d_1e_0&=e_{-1}\varepsilon,&d_{i+1}e_n&=e_{n-1}d_i&&(n\geq1,\ 0\leq i\leq n),\\
 \end{aligned}
 \]
 \end{definition}
+
+This extra degeneracy belongs to the first vertex. If one reverses the order of all the sets $[n]$, then it becomes an extra degeneracy that belongs to the last vertex. In weaker definitions the equations with the degeneracies $s_i$ are not required, and in stronger ones $s_0e_n=e_{n+1}e_n$ is required too.
 
 \begin{theorem}[An extra degeneracy gives a homotopy equivalence]\label{thm:extra-degeneracy-homotopy}
 \uses{def:extra-degeneracy, def:combinatorial-homotopy, def:simplicial-homotopy-equivalence}
@@ -143,7 +145,7 @@ In the category of sets, $\check C(f)_n$ is the set of the families $(x_0,\dots,
 
 \begin{proposition}[Universal property of the \v{C}ech nerve]\label{prop:cech-nerve-adjunction}
 \uses{def:cech-nerve, def:augmented-simplicial-object, def:adjunction}
-\origin{\cite[Corollary~10.1.5.8]{Kerodon}}
+\origin{\cite[Corollary~10.1.5.8]{Kerodon}; \cite[Tag~018I]{StacksProject}}
 Let $f\colon X\to S$ be a morphism as in Definition~\ref{def:cech-nerve}, and let $\varepsilon\colon Y\to Y_{-1}$ be an augmented simplicial object of $\mathcal C$. The rule $(g_n)_{n\geq-1}\mapsto(g_0,g_{-1})$ is a bijection from the set of the morphisms from $Y\to Y_{-1}$ to $\check C(f)\to S$ onto the set of the pairs of morphisms $g_0\colon Y_0\to X$ and $g_{-1}\colon Y_{-1}\to S$ with $fg_0=g_{-1}\varepsilon$.
 
 So if $\mathcal C$ has fibre products, then $f\mapsto(\check C(f)\to S)$ is a functor from the category of the morphisms of $\mathcal C$, with the commutative squares as morphisms, to the category of augmented simplicial objects of $\mathcal C$, and it is right adjoint to the functor $(Y\to Y_{-1})\mapsto(\varepsilon\colon Y_0\to Y_{-1})$.
@@ -160,7 +162,7 @@ The bijection is natural in $Y\to Y_{-1}$. So it determines the functor $f\mapst
 
 \begin{proposition}[Sections give extra degeneracies]\label{prop:cech-nerve-section}
 \uses{def:cech-nerve, def:extra-degeneracy}
-\origin{\cite[Proposition~10.1.6.14]{Kerodon}; \cite[Tag~019Z]{StacksProject}}
+\origin{\cite[Proposition~10.1.6.14]{Kerodon}; \cite[Tag~019P]{StacksProject}}
 Let $f\colon X\to S$ be a morphism as in Definition~\ref{def:cech-nerve}. The augmented simplicial object $\check C(f)\to S$ has an extra degeneracy if and only if there is a morphism $g\colon S\to X$ with $fg=\mathrm{id}_S$. For such a morphism $g$ one obtains an extra degeneracy with $e_{-1}=g$, where $e_n\colon\check C(f)_n\to\check C(f)_{n+1}$ is given by
 \[
 p_0e_n=gfp_0\qquad\text{and}\qquad p_{i+1}e_n=p_i\quad(0\leq i\leq n).
@@ -198,9 +200,9 @@ If $X$ is a group $G$, this is the standard resolution of Definition~\ref{def:st
 
 \history
 
-Goerss and Jardine define simplicial sets with an extra degeneracy and prove that such a set is homotopy equivalent to the discrete set of its components. Their example is the nerve of the category that belongs to the action of a group on itself \cite[Section~III.5]{GoerssJardine2009}. Weibel treats the augmented objects with an operator on the side of the last or of the first vertex, and attributes the exactness of their complexes to Gersten \cite[Section~8.4.6 and Exercise~8.4.6]{Weibel1994}. Riehl treats augmented simplicial objects with extra degeneracies in general categories \cite[Section~4.5]{Riehl2014}. In the Stacks project the case of a morphism with a section is treated for cosimplicial objects \cite[Tag~019Z]{StacksProject}.
+Goerss and Jardine define simplicial sets with an extra degeneracy and prove that such a set is homotopy equivalent to the discrete set of its components. Their example is the nerve of the category that belongs to the action of a group on itself \cite[Section~III.5]{GoerssJardine2009}. Weibel treats the augmented objects with an operator on the side of the last or of the first vertex, and attributes the exactness of their complexes to Gersten \cite[Section~8.4.6 and Exercise~8.4.6]{Weibel1994}. Riehl treats augmented simplicial objects with extra degeneracies in general categories \cite[Section~4.5]{Riehl2014}. The Stacks project proves that the \v{C}ech nerve of a morphism with a section is homotopy equivalent to a constant simplicial object \cite[Tag~019P]{StacksProject}, and describes the morphisms into a \v{C}ech nerve \cite[Tag~018I]{StacksProject}.
 
-Lurie uses \v{C}ech nerves of morphisms in $\infty$-categories \cite[Section~6.1.2]{Lurie2009}. In Kerodon an augmented simplicial object with an extra degeneracy is called split, and the \v{C}ech nerve of a morphism is characterised by its universal property \cite[Sections~10.1.5 and~10.1.6]{Kerodon}.
+Lurie uses \v{C}ech nerves of morphisms in $\infty$-categories \cite[Section~6.1.2]{Lurie2009}. In Kerodon an augmented simplicial object is called split if it has an extra degeneracy that also satisfies $s_0e_n=e_{n+1}e_n$, and the \v{C}ech nerve of a morphism is characterised by its universal property \cite[Sections~10.1.5 and~10.1.6]{Kerodon}.
 
 % formalisation-note
 

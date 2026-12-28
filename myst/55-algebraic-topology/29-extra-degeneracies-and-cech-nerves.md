@@ -39,6 +39,8 @@ d_1e_0&=e_{-1}\varepsilon,&d_{i+1}e_n&=e_{n-1}d_i&&(n\geq1,\ 0\leq i\leq n),\\
 $$
 :::
 
+This extra degeneracy belongs to the first vertex. If one reverses the order of all the sets $[n]$, then it becomes an extra degeneracy that belongs to the last vertex. In weaker definitions the equations with the degeneracies $s_i$ are not required, and in stronger ones $s_0e_n=e_{n+1}e_n$ is required too.
+
 :::{prf:theorem} An extra degeneracy gives a homotopy equivalence
 :label: thm-extra-degeneracy-homotopy
 
@@ -227,14 +229,15 @@ category that belongs to the action of a group on itself (Section III.5 of
 {cite}`GoerssJardine2009`). Weibel treats the augmented objects with an operator on the side of
 the last or of the first vertex, and attributes the exactness of their complexes to Gersten
 (Section 8.4.6 and Exercise 8.4.6 of {cite}`Weibel1994`). Riehl treats augmented simplicial
-objects with extra degeneracies in general categories (Section 4.5 of {cite}`Riehl2014`). In the
-Stacks project the case of a morphism with a section is treated for cosimplicial objects (Tag 019Z
-of {cite}`StacksProject`).
+objects with extra degeneracies in general categories (Section 4.5 of {cite}`Riehl2014`). The
+Stacks project proves that the Čech nerve of a morphism with a section is homotopy equivalent
+to a constant simplicial object (Tag 019P of {cite}`StacksProject`), and describes the morphisms
+into a Čech nerve (Tag 018I of {cite}`StacksProject`).
 
 Lurie uses Čech nerves of morphisms in $\infty$-categories (Section 6.1.2 of
-{cite}`Lurie2009`). In Kerodon an augmented simplicial object with an extra degeneracy is called
-split, and the Čech nerve of a morphism is characterised by its universal property (Sections
-10.1.5 and 10.1.6 of {cite}`Kerodon`).
+{cite}`Lurie2009`). In Kerodon an augmented simplicial object is called split if it has an extra
+degeneracy that also satisfies $s_0e_n=e_{n+1}e_n$, and the Čech nerve of a morphism is
+characterised by its universal property (Sections 10.1.5 and 10.1.6 of {cite}`Kerodon`).
 
 % formalisation-note
 

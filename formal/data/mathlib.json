@@ -2706,6 +2706,14 @@
    "start": 291,
    "kind": "def"
   },
+  "AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+   "line": 123,
+   "end": 128,
+   "start": 123,
+   "kind": "lemma"
+  },
   "AlgebraicTopology.map_alternatingFaceMapComplex": {
    "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
    "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
@@ -2744,6 +2752,14 @@
    "line": 54,
    "end": 56,
    "start": 53,
+   "kind": "def"
+  },
+  "AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+   "line": 133,
+   "end": 140,
+   "start": 133,
    "kind": "def"
   },
   "AlternatingMap": {

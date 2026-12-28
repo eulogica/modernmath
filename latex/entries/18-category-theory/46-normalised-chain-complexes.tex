@@ -62,7 +62,7 @@ where $a=j-1$ and $b=i$ in the second line.
 
 \begin{theorem}[Homotopies of simplicial objects give chain homotopies]\label{thm:simplicial-homotopy-chain-homotopy}
 \uses{def:alternating-face-map-complex, prop:alternating-face-map-complex, def:combinatorial-homotopy, def:chain-homotopy, def:abelian-category}
-\origin{\cite[Lemma~8.3.13]{Weibel1994}; \cite[Appendix~II, Section~1.4]{GabrielZisman1967}}
+\origin{\cite[Lemma~III.2.15]{GoerssJardine2009}; \cite[Lemma~8.3.13]{Weibel1994}; \cite[Appendix~II, Section~1.4]{GabrielZisman1967}}
 Let $f,g\colon X\to Y$ be morphisms of simplicial objects of a preadditive category, and let $(h_i)$ be a combinatorial homotopy from $f$ to $g$. The morphisms
 \[
 -\sum_{i=0}^n(-1)^ih_i\colon X_n\to Y_{n+1}\qquad(n\geq0)
@@ -132,7 +132,7 @@ For $i\geq1$ we have $d_id_0P_n=d_0d_{i+1}P_n=0$. So $(1-P_{n-1})d_0P_n=\sum_ir_
 
 \begin{lemma}[The projector is homotopic to the identity]\label{lem:normalisation-homotopy}
 \uses{lem:normalisation-projector, def:chain-homotopy}
-\origin{\cite[Satz~3.22]{DoldPuppe1961}}
+\origin{\cite[Proof of Satz~3.22, pp.~223--224]{DoldPuppe1961}}
 There are integers $c_{\theta}$, one for each $n\geq0$ and each morphism $\theta\colon[n+1]\to[n]$ of the simplex category, with the following property. Let $X$ be a simplicial object of a preadditive category, and let
 \[
 t_n=\sum_{\theta\colon[n+1]\to[n]}c_\theta\,\theta^*\colon X_n\to X_{n+1}\qquad(n\geq0).
@@ -167,17 +167,17 @@ N_n(X)=\bigcap_{i=1}^n\ker\bigl(d_i\colon X_n\to X_{n-1}\bigr),
 \]
 and let $D_n(X)$ be the sum of the images of the degeneracies $s_0,\dots,s_{n-1}\colon X_{n-1}\to X_n$.
 
-On $N_n(X)$ the differential of $K(X)$ is $d_0$. It maps $N_n(X)$ to $N_{n-1}(X)$, since $d_id_0=d_0d_{i+1}$ for all $i\geq1$. So the subobjects $N_n(X)$ form a subcomplex $N(X)$ of $K(X)$, the \emph{normalised complex} or \emph{Moore complex} of $X$. The differential maps $D_n(X)$ to $D_{n-1}(X)$. Indeed the equal morphisms $d_js_j$ and $d_{j+1}s_j$ occur in $\partial_ns_j$ with opposite signs, and each other term has the form $\pm s_ld_m$. So the subobjects $D_n(X)$ form a subcomplex $D(X)$ of $K(X)$, the \emph{degenerate part} of $K(X)$. Both are functors of $X$.
+On $N_n(X)$ the differential of $K(X)$ is $d_0$. It maps $N_n(X)$ to $N_{n-1}(X)$, since $d_id_0=d_0d_{i+1}$ for all $i\geq1$. So the subobjects $N_n(X)$ form a subcomplex $N(X)$ of $K(X)$, the \emph{normalised complex} or \emph{Moore complex} of $X$. The name Moore complex is also used for $K(X)$. The differential maps $D_n(X)$ to $D_{n-1}(X)$. Indeed the equal morphisms $d_js_j$ and $d_{j+1}s_j$ occur in $\partial_ns_j$ with opposite signs, and each other term has the form $\pm s_ld_m$. So the subobjects $D_n(X)$ form a subcomplex $D(X)$ of $K(X)$, the \emph{degenerate part} of $K(X)$. Both are functors of $X$.
 \end{definition}
 
 \begin{theorem}[Normalisation theorem]\label{thm:normalisation}
 \uses{def:normalised-chain-complex, def:chain-homotopy}
-\origin{\cite[Lemma~8.3.7 and Theorem~8.3.8]{Weibel1994}; \cite[(3.20), (3.21), Satz~3.22, and~3.24]{DoldPuppe1961}; \cite[Theorem~III.2.1 and Theorem~III.2.4]{GoerssJardine2009}; \cite[Propositions~2.5.6.17 and~2.5.6.21]{Kerodon}}
+\origin{\cite[Lemma~8.3.7 and Theorem~8.3.8]{Weibel1994}; \cite[(3.20), (3.21), Satz~3.22, and~3.24]{DoldPuppe1961}; \cite[Theorems~III.2.1, III.2.4, and~III.2.5]{GoerssJardine2009}; \cite[Remark~2.5.5.12 and Propositions~2.5.6.17 and~2.5.6.21]{Kerodon}}
 Let $X$ be a simplicial object of an abelian category.
 \begin{enumerate}
 \item We have $K(X)=N(X)\oplus D(X)$.
 \item The inclusion $N(X)\to K(X)$ and the projection $K(X)\to K(X)/D(X)$ are chain homotopy equivalences, $D(X)$ is contractible, and the composite $N(X)\to K(X)/D(X)$ is an isomorphism of complexes. The homotopy inverses and the chain homotopies can be chosen naturally in $X$. In particular the inclusion induces isomorphisms $H_n(N(X))\cong H_n(K(X))$ for all $n\geq0$.
-\item For $n\geq0$ let $N'_n(X)=\bigcap_{i=0}^{n-1}\ker(d_i\colon X_n\to X_{n-1})$. These subobjects form a subcomplex $N'(X)$ of $K(X)$ with the differentials $(-1)^nd_n$, and the composite $N'(X)\to K(X)\to K(X)/D(X)$ is an isomorphism of complexes. So $N'(X)$ and $N(X)$ are naturally isomorphic.
+\item For $n\geq0$ let $N'_n(X)=\bigcap_{i=0}^{n-1}\ker(d_i\colon X_n\to X_{n-1})$, so $N'_0(X)=X_0$. These subobjects form a subcomplex $N'(X)$ of $K(X)$ with the differentials $(-1)^nd_n$, and the composite $N'(X)\to K(X)\to K(X)/D(X)$ is an isomorphism of complexes. So $N'(X)$ and $N(X)$ are naturally isomorphic.
 \end{enumerate}
 \end{theorem}
 
@@ -205,7 +205,7 @@ Let $X$ be a simplicial object of a category $\mathcal C$ with finite coproducts
 \[
 \coprod_{\sigma\colon[n]\twoheadrightarrow[m]}N_m\to X_n
 \]
-with the components $\sigma^*\iota_m$ is an isomorphism. Here $\sigma$ runs through all monotone surjections from $[n]$ onto the sets $[m]$ with $0\leq m\leq n$. If $X$ has a splitting, it is called \emph{split}.
+with the components $\sigma^*\iota_m$ is an isomorphism. Here $\sigma$ runs through all monotone surjections from $[n]$ onto the sets $[m]$ with $0\leq m\leq n$. If $X$ has a splitting, it is called \emph{split}. In a more restrictive definition the morphisms $\iota_m$ are monomorphisms.
 \end{definition}
 
 \begin{proposition}[Examples of split simplicial objects]\label{prop:split-simplicial-objects}
@@ -263,7 +263,7 @@ So $N$ is a complex, and $\pi$ and $a$ are chain maps with $\pi a=\mathrm{id}$ a
 
 \history
 
-Dold and Puppe regard every simplicial object of an abelian category as a complex with the alternating sums of the faces as differentials \cite[Section~2.1]{DoldPuppe1961}. They define the normalised complex by the kernels of the faces $d_i$ with $i\geq1$ and prove that it is a direct summand, with the degenerate part as a complement \cite[Section~3]{DoldPuppe1961}. They attribute to Eilenberg and Mac Lane the theorem that the inclusion of the normalised complex is a homotopy equivalence, and they give a second proof with the projector $(1-s_0d_1)\cdots(1-s_{n-1}d_n)$ \cite[Satz~3.22]{DoldPuppe1961}. The exchange of the first and the last face is treated in \cite[3.24]{DoldPuppe1961}. Weibel uses the kernels of the faces $d_i$ with $i<n$ and attributes the normalised complex to Moore \cite[Section~8.3]{Weibel1994}. Goerss and Jardine compare all these complexes for simplicial abelian groups \cite[Section~III.2]{GoerssJardine2009}, and so does Lurie \cite[Sections~2.5.5 and~2.5.6]{Kerodon}.
+Dold and Puppe regard every simplicial object of an abelian category as a complex with the alternating sums of the faces as differentials \cite[Section~2.1]{DoldPuppe1961}. They define the normalised complex by the kernels of the faces $d_i$ with $i\geq1$ and prove that it is a direct summand, with the degenerate part as a complement \cite[Section~3]{DoldPuppe1961}. They attribute to Eilenberg and Mac Lane the theorem that the inclusion of the normalised complex is a homotopy equivalence, and they give a second proof with the projector $(1-s_0d_1)\cdots(1-s_{n-1}d_n)$ \cite[Satz~3.22]{DoldPuppe1961}. The exchange of the first and the last face is treated in \cite[3.24]{DoldPuppe1961}. Weibel uses the kernels of the faces $d_i$ with $i<n$ and attributes the normalised complex to Moore \cite[Section~8.3]{Weibel1994}. Goerss and Jardine compare all these complexes for simplicial abelian groups and for abelian categories \cite[Section~III.2]{GoerssJardine2009}, and so does Lurie \cite[Sections~2.5.5 and~2.5.6]{Kerodon}.
 
 Gabriel and Zisman prove that homotopic maps of simplicial sets induce homotopic maps of chain complexes \cite[Appendix~II, Section~1.4]{GabrielZisman1967}. Split simplicial objects are treated in the Stacks project \cite[Tag~017O]{StacksProject}.
 

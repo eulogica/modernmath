@@ -1,6 +1,6 @@
 \section{The Eilenberg--Steenrod axioms for homology}\label{sec:eilenberg-steenrod-axioms}
 
-A homology theory assigns modules to pairs of topological spaces such that homotopy invariance, exactness, excision, and additivity hold. These four properties are enough to compute the homology of a CW complex from its cells and from the homology of a point.
+A homology theory assigns modules to pairs of topological spaces such that homotopy invariance, exactness, excision, and additivity hold. If the homology of a point is zero in all degrees except $0$, then these properties determine the homology of every CW complex, and it can be computed from the cells and from the way in which they are attached.
 
 For example, let $h$ be a homology theory and let $S^1$ be the circle. The circle is the union of two closed arcs that meet in two points. Arcs have the same homology as a point. The axioms give an exact sequence that connects the homology of the two points, of the two arcs, and of $S^1$, and it follows that $h_n(S^1)\cong h_n(\mathrm{pt})\oplus h_{n-1}(\mathrm{pt})$ for all $n$. No chains are needed.
 
@@ -144,7 +144,7 @@ defines a map $\varrho\colon(K\setminus P)\times[0,1]\to K\setminus P$. By Propo
 
 \begin{proposition}[Homology of discs and spheres in a homology theory]\label{prop:homology-theory-spheres}
 \uses{def:homology-theory}
-\origin{\cite[Theorem~I.16.6]{EilenbergSteenrod1952}}
+\origin{\cite[Theorems~I.16.4 and~I.16.6, for ordinary theories]{EilenbergSteenrod1952}}
 Let $h$ be a homology theory, $d\geq0$, and $e\in S^d$. For all $n\in\mathbb Z$ there are isomorphisms
 \[
 \begin{aligned}
@@ -234,14 +234,14 @@ If $x\in K_j$ and $s>j/(j+1)$, then $s/(1-s)>j$, so $H_s(x,t)=x$. Hence $H$ is c
 \]
 This theorem applies to $T$ by Lemma~\ref{lem:homology-theory-cw-excision}. The homomorphism $\Phi$ is injective: if $(x_i)\neq0$ and $i$ is the smallest index with $x_i\neq0$, then the component of $\Phi((x_i))$ in $h_n(K_i)$ is $\varepsilon_ix_i\neq0$. The cokernel of $\Phi$ is $\varinjlim_ih_n(K_i)$. Since $\Phi$ is injective in every degree, the Mayer--Vietoris sequence gives an isomorphism from the cokernel of $\Phi$ onto $h_n(T)$. On $h_n(K_i)$ its composite with $h_n(T)\to h_n(K)$ is induced by the inclusion $K_i\to K$. By Step~2 this proves the first statement.
 
-\emph{Step 4. Pairs.} By the first statement the inclusions also induce isomorphisms $\varinjlim_ih_n(K_i\cap L)\to h_n(L)$. By Proposition~\ref{prop:direct-limits-of-modules} direct limits of exact sequences of modules are exact. So the second statement follows from the exact sequences of the pairs $(K_i,K_i\cap L)$ and $(K,L)$ and from the five lemma in Theorem~\ref{thm:diagram-lemmas}.
+\emph{Step 4. Pairs.} By the first statement the inclusions also induce isomorphisms $\varinjlim_ih_n(K_i\cap L)\to h_n(L)$. It follows from Proposition~\ref{prop:direct-limits-of-modules}(2) that direct limits of exact sequences of modules are exact. So the second statement follows from the exact sequences of the pairs $(K_i,K_i\cap L)$ and $(K,L)$ and from the five lemma in Theorem~\ref{thm:diagram-lemmas}.
 \end{proof}
 
 \subsection{Comparison and cellular homology}
 
 \begin{theorem}[Comparison of homology theories]\label{thm:homology-theory-comparison}
 \uses{def:homology-theory, def:cw-complex}
-\origin{\cite[Section~III.10]{EilenbergSteenrod1952}; \cite[Section~4.3, pp.~399--402]{Hatcher2002}}
+\origin{\cite[Proposition~3.19, for cohomology theories]{Hatcher2002}; \cite[Section~III.10, for ordinary theories]{EilenbergSteenrod1952}}
 Let $T\colon h\to h'$ be a morphism of homology theories. Suppose that $T\colon h_n(\mathrm{pt})\to h'_n(\mathrm{pt})$ is an isomorphism for all $n$. Then $T\colon h_n(K,L)\to h'_n(K,L)$ is an isomorphism for every CW complex $K$, every subcomplex $L$ of $K$, and all $n$.
 \end{theorem}
 
@@ -252,7 +252,7 @@ By Proposition~\ref{prop:homology-theory-spheres} the homomorphism $T$ is an iso
 
 \begin{theorem}[Cellular chain complex of an ordinary homology theory]\label{thm:homology-theory-cellular}
 \uses{def:homology-theory, def:cw-complex, def:chain-complex, thm:long-exact-homology-sequence}
-\origin{\cite[Theorem~2.35]{Hatcher2002}; \cite[Lemma~3 and its proof]{Milnor1962}}
+\origin{\cite[Theorem~2.35 and the proof of Theorem~4.59, p.~400]{Hatcher2002}; \cite[Lemma~3 and its proof]{Milnor1962}}
 Let $h$ be an ordinary homology theory with the coefficient module $M$. Let $L$ be a subcomplex of a CW complex $K$. For $n\geq-1$ let $K^n$ be the union of $L$ and of the $n$-skeleton $K_n$, with $K_{-1}=\varnothing$. For $n\geq0$ let
 \[
 D_n(K,L)=h_n(K^n,K^{n-1}),
@@ -288,7 +288,7 @@ h_n(K,L)\cong h_n(K^n,L)/\Delta_{n+1}(D_{n+1}(K,L))\cong H_n(D(K,L)).
 \]
 It is natural, since all the homomorphisms in question are natural.
 
-\emph{Proof of (3).} By (1) the module $D_n(K,\varnothing)$ is the direct sum of the parts that belong to the $n$-cells of $L$ and to the other $n$-cells. The first part is mapped isomorphically by $D_n(L,\varnothing)$, and it is mapped to zero in $D_n(K,L)$, since the characteristic map of an $n$-cell of $L$ has its image in $K^{n-1}$. The second part is mapped isomorphically onto $D_n(K,L)$. So the sequence is exact.
+\emph{Proof of (3).} By (1) the module $D_n(K,\varnothing)$ is the direct sum of the parts that belong to the $n$-cells of $L$ and to the other $n$-cells. The homomorphism $D_n(L,\varnothing)\to D_n(K,\varnothing)$ is an isomorphism onto the first part. This part is mapped to zero in $D_n(K,L)$, since the characteristic map of an $n$-cell of $L$ has its image in $K^{n-1}$. The second part is mapped isomorphically onto $D_n(K,L)$. So the sequence is exact.
 
 Let $n\geq1$ and $u\in h_n(K,L)$. By (2) $u$ is the image of some $v\in h_n(K^n,L)$. Let $z=j_n(v)$, a cycle of $D(K,L)$. We choose $z'\in D_n(K,\varnothing)=h_n(K_n,K_{n-1})$ with the image $z$. Then $\partial_nz'$ is the image of a cycle $y\in D_{n-1}(L,\varnothing)$, and the connecting homomorphism of Theorem~\ref{thm:long-exact-homology-sequence} maps the class of $z$ to the class of $y$. By the proof of (2) for the complex $L$, the cycle $y$ is the image of some $w\in h_{n-1}(L_{n-1})$, and the class of $y$ belongs to the image of $w$ in $h_{n-1}(L)$. So we need to show that $\partial u$ is the image of $w$ in $h_{n-1}(L)$.
 
@@ -301,8 +301,8 @@ For $n=0$ both homomorphisms have the target $h_{-1}(L)=0$.
 
 Eilenberg and Steenrod introduced the axioms \cite[Section~I.3]{EilenbergSteenrod1952}. Their list contains the dimension axiom, but not additivity, and excision is required there only for open sets $Z$. They derive the exact sequences of triples and the Mayer--Vietoris sequences from the axioms \cite[Sections~I.10 and~I.15]{EilenbergSteenrod1952}, compute the homology of spheres \cite[Section~I.16]{EilenbergSteenrod1952}, and prove that a homology theory on triangulable pairs is determined by its coefficient group \cite[Section~III.10]{EilenbergSteenrod1952}.
 
-Milnor added the additivity axiom, and extended the uniqueness theorem to all pairs of spaces that have the homotopy type of CW complexes. The telescope and the computation of its homology by a Mayer--Vietoris sequence are part of the proof \cite[Lemma~1]{Milnor1962}. Milnor remarks that this part does not use the dimension axiom, and refers to work of Atiyah and others on theories without it \cite[p.~338]{Milnor1962}. Hatcher develops homology theories on CW complexes and proves the comparison with cellular homology for them \cite[Sections~2.3 and~4.3]{Hatcher2002}.
+Milnor added the additivity axiom, and extended the uniqueness theorem to all pairs of spaces that have the homotopy type of CW complexes. The telescope and the computation of its homology by a Mayer--Vietoris sequence are part of the proof \cite[Lemma~1]{Milnor1962}. Milnor remarks that this part does not use the dimension axiom, and refers to work of Atiyah and others on theories without it \cite[p.~338]{Milnor1962}. Hatcher develops homology theories on CW complexes and proves the comparison with cellular homology for them \cite[Sections~2.3 and~4.3]{Hatcher2002}. The comparison of two theories by a natural transformation is proved there for cohomology theories without the dimension axiom \cite[Proposition~3.19]{Hatcher2002}.
 
 % formalisation-note
 
-In Mathlib, homology theories are defined in the file \texttt{AlgebraicTopology/EilenbergSteenrod} by Jakob Scharmberg, with values in any category that has zero morphisms and with more general sets of indices. The category of pairs of spaces and the excisive maps of pairs are defined in \texttt{Topology/Category/TopPair}. The theorem that singular homology satisfies the axioms and the consequences of the axioms are not formalised in Mathlib. The exact sequence, homotopy invariance, and excision for singular homology are formalised in Tau Ceti, in the folder \texttt{TauCeti/AlgebraicTopology}.
+In Mathlib, homology theories are defined in the file \texttt{AlgebraicTopology/EilenbergSteenrod} by Jakob Scharmberg, with values in any category that has zero morphisms and with more general sets of indices. The category of pairs of spaces and the excisive maps of pairs are defined in \texttt{Topology/Category/TopPair}. The theorem that singular homology satisfies the axioms and the consequences of the axioms are not formalised in Mathlib. The files \texttt{Basic} by Andrew Yang and \texttt{HomotopyInvariance} by Joël Riou and Fabian Odermatt in the folder \texttt{AlgebraicTopology/SingularHomology} contain two parts of that theorem, the homotopy invariance of the singular homology of spaces and the homology of a point. The exact sequence, homotopy invariance for pairs, and excision for singular homology are formalised in Tau Ceti, in the folder \texttt{TauCeti/AlgebraicTopology}.

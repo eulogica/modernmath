@@ -1726,7 +1726,7 @@ lem:normalisation-homotopy:
     match: partial
     note: >-
       A chain homotopy from the projector to the identity. That it is given by integral combinations of operators that do not
-      depend on X is not stated.
+      depend on X, and that it is natural in X, are not stated.
     checked: 2026-12-28
 
 def:normalised-chain-complex:
@@ -1782,9 +1782,9 @@ prop:dold-kan-functor:
 
 thm:dold-kan:
   - decl: [CategoryTheory.Idempotents.DoldKan.equivalence, CategoryTheory.Abelian.DoldKan.equivalence]
-    match: same
+    match: partial
     note: >-
-      The first declaration is for additive categories in which idempotents split. The second one is for abelian categories, with
+      The equivalence of categories. The first declaration is for additive categories in which idempotents split. The second one is for abelian categories, with
       the functor of the normalised complex. The explicit formulas of the isomorphisms in (2) and (3) are not part of the Lean
       statements.
     checked: 2026-12-28

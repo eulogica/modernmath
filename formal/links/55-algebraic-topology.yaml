@@ -1816,7 +1816,7 @@ def:augmented-simplicial-object:
     match: definition
     note: >-
       An augmented simplicial object is a morphism from a simplicial object to a constant one. The last declaration constructs it
-      from a morphism in degree 0.
+      from a morphism in degree 0 that has the same composite with all operators from [0] to [n].
     checked: 2026-12-28
 
 def:extra-degeneracy:
@@ -1879,6 +1879,12 @@ def:homology-theory:
     checked: 2026-12-28
 
 thm:singular-homology-axioms:
+  - decl: [TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor, AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace, AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace]
+    match: partial
+    note: >-
+      The homotopy axiom for maps of spaces, without the case of pairs, and the homology of a point, as the case of a totally
+      disconnected space.
+    checked: 2026-12-28
   - decl: [TopPair.singularHomologyδ, TopPair.singularHomology_exact_subspace, TopPair.singularHomology_exact_space, TopPair.singularHomology_exact_relative, TopPair.singularHomologyδ_naturality, TopPair.Homotopy.congr_singularHomologyMap, TopPair.isIso_singularHomologyMap_excisionMap_compl]
     source: tauceti
     match: partial
@@ -1898,7 +1904,8 @@ prop:simplicial-set-homology-properties:
   - decl: [SSet.homology₀Iso, SSetPair.homologyδ, SSetPair.homology_exact₁, SSetPair.homology_exact₂, SSetPair.homology_exact₃]
     match: partial
     note: >-
-      The first isomorphism in part (1), and the exact sequence for homology in part (3).
+      The first isomorphism in part (1), and the exact sequence for homology in part (3), for coefficients in an abelian
+      category. That the sequence is natural is not stated.
     checked: 2026-12-28
 
 thm:simplicial-set-homology-homotopy:
