@@ -1,9 +1,9 @@
 (sec-shannon-mcmillan-breiman-theorem)=
 # The Shannon–McMillan–Breiman theorem
 
-The Shannon–McMillan–Breiman theorem says that for an ergodic map that preserves a probability measure, and for almost every starting point,
-the probability of the observed sequence decreases with its length at an exponential rate, which is the entropy of the map with respect to
-the observed finite partition.
+The Shannon–McMillan–Breiman theorem says at which exponential rate the probability of an observed sequence decreases with its length: for
+an ergodic map of a probability space and almost every starting point, it is the entropy of the map with respect to the observed finite
+partition.
 
 For example, toss a coin that shows heads with the probability $\frac14$ and tails with the probability $\frac34$. In a long sequence of $n$
 tosses about a quarter are heads. So the sequence that occurs has, up to a factor $e^{o(n)}$, the probability
@@ -320,8 +320,8 @@ measure $e^{-n(h-\varepsilon)}$. So $N_n(\delta)\geq\frac{1-\delta}2e^{n(h-\vare
 $\frac1n\log N_n(\delta)$ lie between $h-\varepsilon$ and $h+\varepsilon$, for every $\varepsilon>0$.
 :::
 
-In (2) the limit does not depend on $\delta$. For the coin at the beginning of this page and any $\delta$ about $e^{0.562n}$ of the
-$2^n\approx e^{0.693n}$ sequences are enough to carry the probability $1-\delta$.
+In (2) the limit does not depend on $\delta$. For the coin at the beginning of this page and any $\delta$ with $0<\delta<1$ about
+$e^{0.562n}$ of the $2^n\approx e^{0.693n}$ sequences are enough to carry the probability $1-\delta$.
 
 (sec-smb-examples)=
 ## Examples

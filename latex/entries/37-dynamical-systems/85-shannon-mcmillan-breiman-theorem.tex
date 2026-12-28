@@ -1,8 +1,8 @@
 \section{The Shannon--McMillan--Breiman theorem}\label{sec:shannon-mcmillan-breiman-theorem}
 
-The Shannon--McMillan--Breiman theorem says that for an ergodic map that preserves a probability measure, and for almost every starting
-point, the probability of the observed sequence decreases with its length at an exponential rate, which is the entropy of the map with
-respect to the observed finite partition.
+The Shannon--McMillan--Breiman theorem says at which exponential rate the probability of an observed sequence decreases with its length: for
+an ergodic map of a probability space and almost every starting point, it is the entropy of the map with respect to the observed finite
+partition.
 
 For example, toss a coin that shows heads with the probability $\frac14$ and tails with the probability $\frac34$. In a long sequence of $n$
 tosses about a quarter are heads. So the sequence that occurs has, up to a factor $e^{o(n)}$, the probability
@@ -299,8 +299,8 @@ measure $e^{-n(h-\varepsilon)}$. So $N_n(\delta)\geq\frac{1-\delta}2e^{n(h-\vare
 $\frac1n\log N_n(\delta)$ lie between $h-\varepsilon$ and $h+\varepsilon$, for every $\varepsilon>0$.
 \end{proof}
 
-In (2) the limit does not depend on $\delta$. For the coin at the beginning of this page and any $\delta$ about $e^{0.562n}$ of the
-$2^n\approx e^{0.693n}$ sequences are enough to carry the probability $1-\delta$.
+In (2) the limit does not depend on $\delta$. For the coin at the beginning of this page and any $\delta$ with $0<\delta<1$ about
+$e^{0.562n}$ of the $2^n\approx e^{0.693n}$ sequences are enough to carry the probability $1-\delta$.
 
 \subsection{Examples}\label{sec:smb-examples}
 
@@ -309,7 +309,7 @@ examples concern maps that are not ergodic and partitions of infinite entropy.
 
 \begin{example}[Mean information]\label{ex:mean-information}
 \uses{def:information-function, def:bernoulli-shift, def:parry-measure, def:topological-markov-shift,
-  def:entropy-with-respect-to-a-partition, thm:convergence-of-the-mean-information}
+  def:entropy-with-respect-to-a-partition, def:ergodic-map, def:lebesgue-space, thm:convergence-of-the-mean-information}
 For a probability measure $m$ on a space $S^{\mathbb{N}}$ of sequences in a countable set $S$ let $m(w)$ be the measure of the set of the
 sequences that begin with the word $w$.
 \begin{enumerate}
@@ -332,7 +332,7 @@ sequences that begin with the word $w$.
 \begin{proof}
 \uses{thm:strong-law-of-large-numbers, thm:independent-variables-and-products, prop:cylinders-of-the-parry-measure,
   thm:perron-frobenius-for-irreducible-matrices, thm:entropy-of-shift-invariant-measures, thm:convergence-of-the-mean-information,
-  prop:rules-for-information-functions, def:entropy-with-respect-to-a-partition, cor:bernoulli-shifts-are-ergodic,
+  prop:rules-for-information-functions, def:entropy-with-respect-to-a-partition, def:ergodic-map, cor:bernoulli-shifts-are-ergodic,
   thm:largest-entropy-of-a-partition}
 (1) We have $m(x_0\cdots x_{n-1})=p_{x_0}\cdots p_{x_{n-1}}$, and the letters $x_k$ are independent with the distribution $\nu$
 (Theorem~\ref{thm:independent-variables-and-products}(2)). The function $a\mapsto-\log p_a$ has the integral $-\sum_ap_a\log p_a$ for $\nu$.

@@ -7,22 +7,25 @@ stationary distribution. If the letters $a$ of a Bernoulli shift have the probab
 For example, the entropy is $\log2$ for the tosses of a fair coin and $\log6$ for the throws of a fair die. So the two-sided shifts of these
 two experiments are not isomorphic modulo null sets, although their Koopman operators on $L^2$ are unitarily equivalent. In a third example
 the letters are $0$ and $1$, a $1$ is always followed by a $0$, and a $0$ is followed by another $0$ with the probability $\frac1\lambda$,
-where $\lambda$ is the golden ratio $\frac{1+\sqrt5}2$. The entropy of this stationary Markov shift is $\log\lambda$, and no shift-invariant
-probability measure on the set of the sequences without the word $11$ has a larger entropy.
+where $\lambda$ is the golden ratio $\frac{1+\sqrt5}2$. The entropy of this stationary Markov shift is $\log\lambda$, and every other
+shift-invariant probability measure on the set of the sequences without the word $11$ has a smaller entropy.
 
 This page contains, as its main results, the entropy of the Bernoulli shifts with countably many letters
 (Theorem~\ref{thm:entropy-of-bernoulli-shifts}) and with an arbitrary base
-(Theorem~\ref{thm:entropy-of-bernoulli-shifts-with-arbitrary-base}); the existence of Bernoulli shifts that are not isomorphic although
-their Koopman operators are unitarily equivalent (Corollary~\ref{cor:nonisomorphic-bernoulli-shifts}); the entropy of the Markov shifts with
-finitely many letters (Theorem~\ref{thm:measure-entropy-of-markov-shifts}) and with countably many letters, if the stationary distribution
-has finite entropy (Theorem~\ref{thm:entropy-of-markov-shifts-with-countably-many-letters}); the entropy of the Parry measure of an
-irreducible matrix with entries $0$ and $1$, which is the logarithm of the spectral radius (Theorem~\ref{thm:entropy-of-the-parry-measure});
-and the theorem that no invariant probability measure of the topological Markov shift has a larger entropy
-(Corollary~\ref{cor:largest-entropy-on-a-topological-markov-shift}).
+(Theorem~\ref{thm:entropy-of-bernoulli-shifts-with-arbitrary-base}), with an explicit formula for standard Borel bases
+(Corollary~\ref{cor:entropy-of-bernoulli-shifts-with-a-standard-borel-base}); the existence of Bernoulli shifts that are not isomorphic
+although their Koopman operators are unitarily equivalent (Corollary~\ref{cor:nonisomorphic-bernoulli-shifts}); the entropy of the Markov
+shifts with finitely many letters (Theorem~\ref{thm:measure-entropy-of-markov-shifts}) and with countably many letters
+(Theorem~\ref{thm:entropy-of-markov-shifts-with-countably-many-letters}); the entropy of the Parry measure of an irreducible matrix with
+entries $0$ and $1$, which is the logarithm of the spectral radius (Theorem~\ref{thm:entropy-of-the-parry-measure}); the theorem that no
+invariant probability measure of the topological Markov shift has a larger entropy
+(Corollary~\ref{cor:largest-entropy-on-a-topological-markov-shift}); and the theorem that no other invariant probability measure on it has
+the same entropy (Theorem~\ref{thm:uniqueness-of-the-measure-of-maximal-entropy}).
 
 It also contains the entropy with respect to a partition whose iterates are independent
 (Theorem~\ref{thm:entropy-for-independent-iterates}), the converse for finite partitions
-(Theorem~\ref{thm:partitions-with-independent-iterates}), the resulting lower bound for the entropy of the map
+(Theorem~\ref{thm:partitions-with-independent-iterates}) and for countable partitions of finite entropy
+(Corollary~\ref{cor:independent-iterates-and-finite-entropy}), the resulting lower bound for the entropy of the map
 (Proposition~\ref{prop:independent-iterates-and-the-entropy-of-the-map}), and the case of a generator
 (Corollary~\ref{cor:generators-with-independent-iterates}); the unitary equivalence of the Koopman operators
 (Proposition~\ref{prop:koopman-operators-of-bernoulli-shifts}); two one-sided Bernoulli shifts with the same entropy that are not isomorphic
@@ -95,10 +98,39 @@ By induction the left-hand side is the product of the numbers $\mu(T^{-k}(B_k))$
 products for the subsets of $\{0,\dots,n\}$. So (c) holds.
 \end{proof}
 
-Of the finite partition the proof uses only that its entropy is finite. So (a), (b), and (c) are equivalent for every countable partition
-$\xi$ with $H_\mu(\xi)<\infty$. If $H_\mu(\xi)=\infty$, then (a) and (b) hold for every map $T$, because $\xi^T_n$ refines $\xi$ for
-$n\geq1$. But (c) can fail. For the identity map the partitions $T^{-k}\xi$ are all equal to $\xi$, and they are not independent, because
-there is a set $B\in\sigma(\xi)$ with $0<\mu(B)<1$.
+A countable partition of finite entropy can be approximated by finite ones, and so the same is true for it.
+
+\begin{corollary}[Independent iterates and finite entropy]\label{cor:independent-iterates-and-finite-entropy}
+\uses{def:entropy-with-respect-to-a-partition, def:independence, def:countable-partition}
+Let $\xi$ be a countable partition of $X$ with $H_\mu(\xi)<\infty$. Then $h_\mu(T,\xi)=H_\mu(\xi)$ if and only if the partitions $T^{-k}\xi$
+with $k\in\mathbb{N}$ are independent.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:entropy-for-independent-iterates, thm:partitions-with-independent-iterates, thm:chain-rule-for-entropy,
+  thm:entropy-and-conditional-entropy, thm:conditional-entropy-decreases, prop:rules-for-the-entropy-of-a-partition,
+  cor:entropy-of-refinements, thm:independent-pi-systems, def:countable-partition}
+If the partitions are independent, then the equation holds by Theorem~\ref{thm:entropy-for-independent-iterates}. Conversely let
+$h_\mu(T,\xi)=H_\mu(\xi)$. We can assume that $\xi=(A_i)_{i\in\mathbb{N}}$. For $N\geq1$ let $\xi^{(N)}$ be the finite partition with the
+atoms $A_0,\dots,A_{N-1}$ and $\bigcup_{i\geq N}A_i$. Since $\xi^{(N)}\leq\xi$, the partitions $\xi^{(N)}\vee\xi$ and $\xi$ have the same
+entropy (Corollary~\ref{cor:entropy-of-refinements}). So the chain rule (Theorem~\ref{thm:chain-rule-for-entropy}) and
+Theorem~\ref{thm:entropy-and-conditional-entropy} give
+\[
+H_\mu(\xi^{(N)})+H_\mu(\xi\mid\xi^{(N)})=H_\mu(\xi)=h_\mu(T,\xi)\leq h_\mu(T,\xi^{(N)})+H_\mu(\xi\mid\xi^{(N)}) .
+\]
+Here $H_\mu(\xi\mid\xi^{(N)})\leq H_\mu(\xi)<\infty$ (Theorem~\ref{thm:conditional-entropy-decreases}). Hence
+$H_\mu(\xi^{(N)})\leq h_\mu(T,\xi^{(N)})$, and there is equality by Proposition~\ref{prop:rules-for-the-entropy-of-a-partition}(1). By
+Theorem~\ref{thm:partitions-with-independent-iterates} the partitions $T^{-k}\xi^{(N)}$ with $k\in\mathbb{N}$ are independent.
+
+Let $F\subseteq\mathbb{N}$ be a finite set, and let $i_k\in\mathbb{N}$ for $k\in F$. If $N$ is larger than all $i_k$, then the sets
+$A_{i_k}$ are atoms of $\xi^{(N)}$. So the measure of $\bigcap_{k\in F}T^{-k}(A_{i_k})$ is the product of the measures of these sets. For
+every $k$ the sets $T^{-k}(A_i)$ and the empty set form a $\pi$-system that generates $\sigma(T^{-k}\xi)$. Hence the partitions $T^{-k}\xi$
+are independent by Theorem~\ref{thm:independent-pi-systems}.
+\end{proof}
+
+If $H_\mu(\xi)=\infty$, then $h_\mu(T,\xi)=H_\mu(\xi)$ holds for every map $T$, because $\xi^T_n$ refines $\xi$ for $n\geq1$. But the
+partitions $T^{-k}\xi$ need not be independent. For the identity map they are all equal to $\xi$, and there is a set $B\in\sigma(\xi)$ with
+$0<\mu(B)<1$.
 
 Partitions of infinite entropy do not occur in the definition of $h_\mu(T)$. If their iterates are independent, then they give a lower bound
 for the entropy of the map all the same.
@@ -198,8 +230,37 @@ $h_m(\sigma,\theta)\leq h_m(\sigma,\theta')=h_m(\sigma,\zeta^{-1}\eta)=H_\nu(\et
 Theorem~\ref{thm:entropy-by-partitions-in-an-algebra} it follows that $h_m(\sigma)\leq s$.
 \end{proof}
 
-For example, let the base be the interval $[0,1]$ with Lebesgue measure. The partition into $N$ intervals of the length $\frac1N$ has the
-entropy $\log N$, and so the entropy of the Bernoulli shift is infinite.
+For a standard Borel base the supremum can be written down.
+
+\begin{corollary}[Entropy of Bernoulli shifts with a standard Borel base]\label{cor:entropy-of-bernoulli-shifts-with-a-standard-borel-base}
+\uses{def:bernoulli-shift, def:kolmogorov-sinai-entropy, def:standard-borel}
+Let $\nu$ be a probability measure on a standard Borel space $A$, and let $A_0$ be the countable set of the points $a\in A$ with
+$\nu(\{a\})>0$. The one-sided and the two-sided Bernoulli shift with the base $(A,\nu)$ have the entropy
+$-\sum_{a\in A_0}\nu(\{a\})\log\nu(\{a\})$ if $\nu(A_0)=1$, and they have the entropy $\infty$ if $\nu(A_0)<1$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:entropy-of-bernoulli-shifts-with-arbitrary-base, thm:chain-rule-for-entropy, thm:conditional-entropy-zero,
+  cor:entropy-of-refinements, prop:countably-generated, prop:atoms-of-measures, cor:atomless-partitions, def:entropy-of-a-partition,
+  lem:entropy-function}
+By Theorem~\ref{thm:entropy-of-bernoulli-shifts-with-arbitrary-base} we have to find the supremum $s$ of the numbers $H_\nu(\eta)$ for the
+finite partitions $\eta$ of $A$.
+
+Let $\nu(A_0)=1$, and let $\xi$ be the countable partition of $A$ into the points of $A_0$ and the null set $A\setminus A_0$. For a finite
+set $F\subseteq A_0$ the partition into the points of $F$ and the set $A\setminus F$ has at least the entropy
+$\sum_{a\in F}\varphi(\nu(\{a\}))$. So $s\geq H_\nu(\xi)$. Every measurable subset of $A$ is equal almost everywhere to a union of points of
+$A_0$. So $H_\nu(\eta\mid\xi)=0$ for every finite partition $\eta$ (Theorem~\ref{thm:conditional-entropy-zero}), and
+$H_\nu(\eta)\leq H_\nu(\xi\vee\eta)=H_\nu(\xi)$ by Corollary~\ref{cor:entropy-of-refinements} and the chain rule
+(Theorem~\ref{thm:chain-rule-for-entropy}). Hence $s=H_\nu(\xi)$.
+
+Let $\nu(A_0)<1$, let $D=A\setminus A_0$, and let $c=\nu(D)$. The measure $B\mapsto\nu(B\cap D)$ gives the measure $0$ to every point, and
+so it is atomless (Propositions~\ref{prop:countably-generated} and~\ref{prop:atoms-of-measures}(3)). By
+Corollary~\ref{cor:atomless-partitions}(1), for every $N\geq1$ the set $D$ is the union of $N$ disjoint measurable sets of the measure
+$\frac cN$ and of a null set. Together with $A_0$ they form a finite partition whose entropy is at least $N\varphi(\frac cN)=c\log\frac Nc$.
+This tends to $\infty$ for $N\to\infty$, and so $s=\infty$.
+\end{proof}
+
+For example, the Bernoulli shifts whose base is the interval $[0,1]$ with Lebesgue measure have infinite entropy.
 
 The Koopman operator does not distinguish the Bernoulli shifts. In the following proposition the condition on the dimension excludes only
 the bases in which every measurable set has the measure $0$ or $1$.
@@ -261,6 +322,7 @@ The entropy tells Bernoulli shifts apart whose Koopman operators are unitarily e
 
 \begin{corollary}[Bernoulli shifts that are not isomorphic]\label{cor:nonisomorphic-bernoulli-shifts}
 \uses{def:bernoulli-shift, def:kolmogorov-sinai-entropy, def:isomorphism-modulo-null-sets, def:koopman-operator}
+\origin{\cite[\S~3, Theorem~3 and formula~(8), pp.~863--864]{Kolmogorov1958}, with \cite[pp.~754--755]{Kolmogorov1959} (for the invariance)}
 For every $h\in(0,\infty]$ there is a two-sided Bernoulli shift $B_h$ with countably many letters and with the entropy $h$. For $h\neq h'$
 the shifts $B_h$ and $B_{h'}$ are not isomorphic modulo null sets, but their Koopman operators on $L^2$ are unitarily equivalent.
 \end{corollary}
@@ -314,7 +376,7 @@ In a Markov chain the distribution of the next letter depends on the present let
 the distribution of the chain if the letter at the time $1$ has the same distribution as the letter at the time $0$.
 
 \begin{proposition}[Markov chains and the shift]\label{prop:markov-chains-and-the-shift}
-\uses{def:markov-chain, ex:kernels, def:invariant-probability-measures}
+\uses{def:invariant-probability-measures, def:product-sigma-algebra}
 Let $S$ be a nonempty countable set, and let $\pi_a\geq0$ and $p_{ab}\geq0$ be numbers for $a,b\in S$ with $\sum_a\pi_a=1$ and with
 $\sum_bp_{ab}=1$ for every $a\in S$. There is exactly one probability measure $m$ on $S^{\mathbb{N}}$ with
 \[
@@ -390,28 +452,6 @@ H_{n+1}=\sum_{w\in S^{n+1}}m(w)H(P_{a_n})+H_n=\sum_{a\in S}\pi_aH(P_a)+H_n ,
 because the set of the sequences with $x_n=a$ has the measure $\pi_a$, by the invariance of $m$. The claim follows by induction.
 \end{proof}
 
-\begin{theorem}[Entropy of Markov shifts with countably many letters]\label{thm:entropy-of-markov-shifts-with-countably-many-letters}
-\uses{def:markov-measure, def:kolmogorov-sinai-entropy}
-Let $S$ be a nonempty countable set, and let $m$ and $\hat m$ be the one-sided and the two-sided Markov measure of $(\pi,P)$ on
-$S^{\mathbb{N}}$ and on $S^{\mathbb{Z}}$. If $-\sum_a\pi_a\log\pi_a<\infty$, then
-\[
-h_m(\sigma)=h_{\hat m}(\sigma)=-\sum_{a,b\in S}\pi_ap_{ab}\log p_{ab}\leq-\sum_{a\in S}\pi_a\log\pi_a .
-\]
-\end{theorem}
-
-\begin{proof}
-\uses{lem:entropy-of-initial-words-of-a-markov-chain, thm:entropy-of-shift-invariant-measures, cor:subadditivity-of-entropy,
-  prop:markov-chains-and-the-shift, def:entropy-of-a-partition}
-Let $H(\pi)$ and $H(P_a)$ be as in Lemma~\ref{lem:entropy-of-initial-words-of-a-markov-chain}, and let $K=\sum_a\pi_aH(P_a)$. By the lemma
-the partition according to the first two letters has the entropy $H(\pi)+K$. Both letters have the distribution $\pi$, and so this is at
-most $2H(\pi)$ (Corollary~\ref{cor:subadditivity-of-entropy}). Hence $K\leq H(\pi)<\infty$. By
-Theorem~\ref{thm:entropy-of-shift-invariant-measures} the numbers $h_m(\sigma)$ and $h_{\hat m}(\sigma)$ are the limit of the entropies of
-the partitions according to the first $n+1$ letters, divided by $n+1$. By the lemma these quotients are $\frac{H(\pi)+nK}{n+1}$, and they
-converge to $K$.
-\end{proof}
-
-For a finite set of letters the condition is always satisfied.
-
 \begin{theorem}[Entropy of Markov shifts]\label{thm:measure-entropy-of-markov-shifts}
 \uses{def:markov-measure, def:kolmogorov-sinai-entropy}
 Let $S$ be a finite nonempty set, and let $m$ be the one-sided Markov measure of $(\pi,P)$ on $S^{\mathbb{N}}$. Then
@@ -421,11 +461,77 @@ h_m(\sigma)=-\sum_{a,b\in S}\pi_ap_{ab}\log p_{ab} .
 \end{theorem}
 
 \begin{proof}
-\uses{thm:entropy-of-markov-shifts-with-countably-many-letters}
-The sum $-\sum_a\pi_a\log\pi_a$ is finite, and so this is a case of Theorem~\ref{thm:entropy-of-markov-shifts-with-countably-many-letters}.
+\uses{lem:entropy-of-initial-words-of-a-markov-chain, thm:entropy-of-shift-invariant-measures, def:entropy-of-a-partition}
+Let $H(\pi)$ and $H(P_a)$ be as in Lemma~\ref{lem:entropy-of-initial-words-of-a-markov-chain}, and let $K=\sum_a\pi_aH(P_a)$. This is the
+right-hand side, and both numbers $H(\pi)$ and $K$ are finite. By Theorem~\ref{thm:entropy-of-shift-invariant-measures} the number
+$h_m(\sigma)$ is the limit of the entropies of the partitions according to the first $n+1$ letters, divided by $n+1$. By the lemma these
+quotients are $\frac{H(\pi)+nK}{n+1}$, and they converge to $K$.
 \end{proof}
 
-By the same theorem the two-sided Markov shift of $(\pi,P)$ has the same entropy.
+The formula also holds for the two-sided Markov shift and for countably many letters. If the stationary distribution has infinite entropy,
+then the entropies of the initial words are infinite, and they have to be replaced by conditional entropies and by the entropies of finite
+partitions.
+
+\begin{theorem}[Entropy of Markov shifts with countably many letters]\label{thm:entropy-of-markov-shifts-with-countably-many-letters}
+\uses{def:markov-measure, def:kolmogorov-sinai-entropy}
+Let $S$ be a nonempty countable set, and let $m$ and $\hat m$ be the one-sided and the two-sided Markov measure of $(\pi,P)$ on
+$S^{\mathbb{N}}$ and on $S^{\mathbb{Z}}$. Then
+\[
+h_m(\sigma)=h_{\hat m}(\sigma)=-\sum_{a,b\in S}\pi_ap_{ab}\log p_{ab}\leq-\sum_{a\in S}\pi_a\log\pi_a
+\]
+in $[0,\infty]$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:entropy-of-the-two-sided-extension, prop:markov-chains-and-the-shift, def:markov-measure,
+  thm:conditional-entropy-given-a-partition, thm:chain-rule-for-entropy, thm:conditional-entropy-decreases, cor:entropy-of-refinements,
+  prop:entropy-under-measure-preserving-maps, prop:rules-for-partitions, thm:largest-entropy-of-a-partition, thm:conditional-entropy-zero,
+  thm:entropy-of-a-partition-as-a-limit, def:kolmogorov-sinai-entropy, thm:entropy-by-partitions-in-an-algebra, def:entropy-of-a-partition,
+  def:entropy-with-respect-to-a-partition}
+The first equation is Theorem~\ref{thm:entropy-of-the-two-sided-extension}. We can assume that $S\subseteq\mathbb{N}$. For $n\geq1$ let
+$\zeta_n$ be the partition of $S^{\mathbb{N}}$ according to the first $n$ letters $(x_0,\dots,x_{n-1})$, and for $N\geq1$ let $\zeta^{(N)}$
+be the finite partition $x\mapsto\min(x_0,N)$. For $a\in S$ let $H(P_a)=\sum_b\varphi(p_{ab})$ be the entropy of the row
+$P_a=(p_{ab})_{b\in S}$, and let $H_N(P_a)$ be the entropy of its image under the map $b\mapsto\min(b,N)$. Let $K=\sum_a\pi_aH(P_a)$ and
+$K_N=\sum_a\pi_aH_N(P_a)$. Since $\sum_{b<N}\varphi(p_{ab})\leq H_N(P_a)\leq H(P_a)$, the numbers $K_N$ converge to $K$ for $N\to\infty$.
+
+For a word $w=(a_0,\dots,a_{n-1})$ let $[w]$ be the set of the sequences that begin with $w$. If $m([w])>0$, then under the condition $[w]$
+the letter $x_n$ has the distribution $P_{a_{n-1}}$. The set of the sequences with $x_{n-1}=a$ has the measure $\pi_a$, by the invariance of
+$m$. So Theorem~\ref{thm:conditional-entropy-given-a-partition} gives
+\[
+H_m(\sigma^{-n}\zeta_1\mid\zeta_n)=K\qquad\text{and}\qquad H_m(\sigma^{-n}\zeta^{(N)}\mid\zeta_n)=K_N\qquad(n\geq1) .
+\]
+The first equation for $n=1$ and Theorem~\ref{thm:conditional-entropy-decreases} give $K\leq H_m(\sigma^{-1}\zeta_1)=H_m(\zeta_1)$, and this
+is the inequality in the theorem.
+
+\emph{Lower bound.} Let $\xi=\zeta^{(N)}$ and $n\geq1$. Since $\xi^\sigma_n\leq\zeta_n$, the chain rule and
+Theorem~\ref{thm:conditional-entropy-decreases} give
+\[
+H_m(\xi^\sigma_{n+1})=H_m(\xi^\sigma_n)+H_m(\sigma^{-n}\xi\mid\xi^\sigma_n)\geq H_m(\xi^\sigma_n)+K_N .
+\]
+So $H_m(\xi^\sigma_n)\geq(n-1)K_N$, and $h_m(\sigma)\geq h_m(\sigma,\xi)\geq K_N$ by Theorem~\ref{thm:entropy-of-a-partition-as-a-limit}.
+For $N\to\infty$ we get $h_m(\sigma)\geq K$.
+
+\emph{Upper bound.} We can assume that $K<\infty$. Since $\zeta_n$ refines $\zeta_1$, the chain rule given $\sigma(\zeta_1)$ says that
+$H_m(\zeta_{n+1}\mid\zeta_1)=H_m(\zeta_n\mid\zeta_1)+H_m(\sigma^{-n}\zeta_1\mid\zeta_n)$. The last term is $K$, and
+$H_m(\zeta_1\mid\zeta_1)=0$. So $H_m(\zeta_n\mid\zeta_1)=(n-1)K$ for every $n\geq1$.
+
+Let $r\geq1$, and let $\eta\leq\zeta_r$ be a finite partition, with $d$ atoms. Then $\eta^\sigma_n\leq\zeta_{n+r-1}$, and $\eta^\sigma_n$
+has $d^n$ atoms. Let $N\geq1$, and let $q_N$ be the measure of the set of the sequences with $x_0\geq N$. We write
+$H_m(\eta^\sigma_n\mid\zeta^{(N)})$ and $H_m(\eta^\sigma_n\mid\zeta_1)$ by Theorem~\ref{thm:conditional-entropy-given-a-partition} as sums
+over the values of $\min(x_0,N)$ and of $x_0$. The terms for $x_0<N$ are the same, and the entropy of $\eta^\sigma_n$ for a probability
+measure is at most $n\log d$ (Theorem~\ref{thm:largest-entropy-of-a-partition}). Hence
+\[
+\begin{aligned}
+H_m(\eta^\sigma_n\mid\zeta^{(N)})&\leq H_m(\eta^\sigma_n\mid\zeta_1)+q_N\,n\log d\\
+&\leq H_m(\zeta_{n+r-1}\mid\zeta_1)+q_N\,n\log d=(n+r-2)K+q_N\,n\log d .
+\end{aligned}
+\]
+By Corollary~\ref{cor:entropy-of-refinements} and the chain rule
+$H_m(\eta^\sigma_n)\leq H_m(\zeta^{(N)})+H_m(\eta^\sigma_n\mid\zeta^{(N)})$, and $H_m(\zeta^{(N)})\leq\log(N+1)$. We divide by $n$ and let
+$n\to\infty$, and get $h_m(\sigma,\eta)\leq K+q_N\log d$. For $N\to\infty$ we have $q_N\to0$, and so $h_m(\sigma,\eta)\leq K$. The union of
+the $\sigma$-algebras $\sigma(\zeta_r)$ with $r\geq1$ is an algebra of sets that generates the $\sigma$-algebra of $S^{\mathbb{N}}$. By
+Theorem~\ref{thm:entropy-by-partitions-in-an-algebra} it follows that $h_m(\sigma)\leq K$.
+\end{proof}
 
 \subsection{The Parry measure}\label{sec:bm-parry}
 
@@ -587,6 +693,66 @@ sets from the shifts of all sequences with the Parry measures to their restricti
 Corollary~\ref{cor:measure-entropy-is-an-isomorphism-invariant} and Theorem~\ref{thm:entropy-of-the-parry-measure}.
 \end{proof}
 
+No other invariant probability measure has this entropy. The reason is that the conditional entropy of a letter given the ones before it is
+at most $\log r(T)$ for every invariant measure, with equality only for the transition probabilities of the Parry measure.
+
+\begin{theorem}[Uniqueness of the measure of maximal entropy]\label{thm:uniqueness-of-the-measure-of-maximal-entropy}
+\uses{def:parry-measure, def:measure-of-maximal-entropy, def:topological-markov-shift}
+\source{\cite[Theorem~8.10, pp.~194--196]{Walters1982}}
+Let $T=(t_{ab})_{a,b\in A}$ be an irreducible matrix with entries in $\{0,1\}$, for a finite nonempty set $A$. The two-sided Parry measure
+of $T$ is the only measure of maximal entropy of the shift on $X_T$.
+\end{theorem}
+
+\begin{proof}
+\uses{cor:parry-measure-has-maximal-entropy, prop:markov-chain-of-an-irreducible-matrix, thm:entropy-of-markov-shifts,
+  cor:measure-entropy-is-an-isomorphism-invariant, prop:two-sided-extension-of-an-invariant-measure, thm:entropy-of-the-two-sided-extension,
+  thm:chain-rule-for-entropy, thm:conditional-entropy-decreases, prop:entropy-under-measure-preserving-maps,
+  thm:entropy-of-shift-invariant-measures, thm:conditional-entropy-given-a-partition, lem:entropy-function,
+  prop:markov-chains-and-the-shift, thm:stationary-distributions, def:irreducible-matrix, def:parry-measure, def:markov-measure}
+By Corollary~\ref{cor:parry-measure-has-maximal-entropy} it is one. Let $\lambda=r(T)$, and let $v$, $\pi$, and $P=(p_{ab})$ be as in
+Proposition~\ref{prop:markov-chain-of-an-irreducible-matrix}. Let $m'$ be a measure of maximal entropy of the shift on $X_T$. We regard it
+as an invariant measure on $A^{\mathbb{Z}}$ with $m'(X_T)=1$. Let $m$ be its image under $\rho_0$, so that $m'$ is the two-sided extension
+of $m$ (Proposition~\ref{prop:two-sided-extension-of-an-invariant-measure}). By Theorem~\ref{thm:entropy-of-the-two-sided-extension},
+Corollary~\ref{cor:measure-entropy-is-an-isomorphism-invariant}, and Theorem~\ref{thm:entropy-of-markov-shifts} we have
+$h_m(\sigma)=h_{m'}(\sigma)=\log\lambda$. For a word $w$ over $A$ let $m(w)$ be the measure of the set of the sequences in $A^{\mathbb{N}}$
+that begin with $w$, and let $wb$ be the word $w$ followed by the letter $b$. Since $m'(X_T)=1$, we have $m(w)=0$ for every word $w$ that is
+not admissible.
+
+Let $\zeta$ be the partition $x\mapsto x_0$ of $A^{\mathbb{N}}$, and for $n\geq1$ let $b_n=H_m(\sigma^{-n}\zeta\mid\zeta^\sigma_n)$. By the
+invariance of $m$ this is also the conditional entropy of $\sigma^{-n-1}\zeta$ given $\sigma^{-1}\zeta^\sigma_n$, and $\zeta^\sigma_{n+1}$
+refines $\sigma^{-1}\zeta^\sigma_n$. So $b_{n+1}\leq b_n$ by Theorem~\ref{thm:conditional-entropy-decreases}. By the chain rule
+$H_m(\zeta^\sigma_n)=H_m(\zeta)+b_1+\dots+b_{n-1}$. By Theorem~\ref{thm:entropy-of-shift-invariant-measures} this number, divided by $n$,
+converges to $h_m(\sigma)=\log\lambda$. Hence the nonincreasing sequence $(b_n)$ has the limit $\log\lambda$, and $b_n\geq\log\lambda$ for
+every $n\geq1$.
+
+Let $w$ be a word of length $n$ with $m(w)>0$ and with the last letter $a$, and let $q_b=\frac{m(wb)}{m(w)}$ for $b\in A$. If $p_{ab}=0$,
+then $t_{ab}=0$ and $q_b=0$. If $p_{ab}>0$, then Lemma~\ref{lem:entropy-function}(4) gives
+\[
+\varphi(q_b)\leq\varphi(p_{ab})-(1+\log p_{ab})(q_b-p_{ab})=-q_b\log p_{ab}+p_{ab}-q_b ,
+\]
+with equality only for $q_b=p_{ab}$, and $-\log p_{ab}=\log\lambda+\log v_a-\log v_b$. The numbers $q_b$ and the numbers $p_{ab}$ have the
+sum $1$. So the sum over $b$ is
+\[
+\sum_{b\in A}\varphi(q_b)\leq\log\lambda+\log v_a-\sum_{b\in A}q_b\log v_b ,
+\]
+with equality only if $q_b=p_{ab}$ for all $b\in A$. We multiply by $m(w)$ and take the sum over all these words $w$. On the left we get
+$b_n$ (Theorem~\ref{thm:conditional-entropy-given-a-partition}). On the right we get $\log\lambda$, because $\sum_wm(w)\log v_a$ and
+$\sum_{w,b}m(wb)\log v_b$ are the integrals of $\log v_{x_{n-1}}$ and of $\log v_{x_n}$ for $m$, which are equal by the invariance. So
+$b_n\leq\log\lambda$. Since also $b_n\geq\log\lambda$, there is equality for every $w$, that is, $m(wb)=m(w)p_{ab}$ for all $b\in A$. This
+also holds if $m(w)=0$.
+
+Let $\pi'_a$ be the measure of the set of the sequences with $x_0=a$ for $m$. By induction
+$m(a_0a_1\cdots a_n)=\pi'_{a_0}p_{a_0a_1}\cdots p_{a_{n-1}a_n}$ for all words. By Proposition~\ref{prop:markov-chains-and-the-shift} the row
+$\pi'$ is a stationary distribution of $P$. The matrix $P$ is irreducible, because $p_{ab}>0$ if and only if $t_{ab}=1$. So $\pi'=\pi$
+(Theorem~\ref{thm:stationary-distributions}(2)), and $m$ is the one-sided Parry measure by the uniqueness in
+Proposition~\ref{prop:markov-chains-and-the-shift}. Hence its two-sided extension $m'$ is the two-sided Parry measure.
+\end{proof}
+
+In the same way the one-sided Parry measure is the only invariant probability measure on $X_T^+$ with the entropy $\log r(T)$. For let $m$
+be such a measure. The sets $\{x\in A^{\mathbb{Z}}:x_n=a,\,x_{n+1}=b\}$ with $t_{ab}=0$ are null sets for its two-sided extension $\hat m$,
+and so $\hat m(X_T)=1$. By Theorem~\ref{thm:entropy-of-the-two-sided-extension} the entropy of $\hat m$ is $\log r(T)$ as well. So $\hat m$
+is the two-sided Parry measure, and its image $m$ under $\rho_0$ is the one-sided one.
+
 \subsection{Examples}\label{sec:bm-examples}
 
 With two letters all these measures and their entropies can be written down.
@@ -671,8 +837,9 @@ Bernoulli shift with an arbitrary base is finite if and only if the base has a c
 $\sigma$-algebra modulo null sets \cite[p.~105]{Walters1982}. The book of Kerr and Li determines the entropy of the Bernoulli actions of
 countable amenable groups \cite[Theorem~9.9 and the text after it, p.~201]{KerrLi2016}.
 
-The two-sided Parry measure is the only measure of maximal entropy of the shift on $X_T$. Walters's book proves this together with
-Corollary~\ref{cor:parry-measure-has-maximal-entropy}, calls the measure the Parry measure, and ascribes the theorem to Parry
+Walters's book proves Corollary~\ref{cor:parry-measure-has-maximal-entropy} and
+Theorem~\ref{thm:uniqueness-of-the-measure-of-maximal-entropy} together, by another argument for the uniqueness that uses the ergodicity of
+the Parry measure. It calls the measure the Parry measure, and ascribes the theorem to Parry
 \cite[Theorem~8.10 and the text before it, pp.~194--196]{Walters1982}; before that it treats the full shift, where the only measure of
 maximal entropy is the Bernoulli measure with equal probabilities \cite[Theorem~8.9, p.~194]{Walters1982}. Marcus states the same for the
 edge shifts of irreducible digraphs, and writes that the construction of the measure is effectively due to Shannon and the uniqueness to a
@@ -692,6 +859,6 @@ many letters in \nolinkurl{Bernoulli.lean}, Markov shifts in \nolinkurl{Markov.l
 positive right eigenvector that need not be normalised; the irreducibility is only used for the existence and the uniqueness of these data.
 For irreducible matrices the positive eigenvectors are in \nolinkurl{TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Irreducible.lean}. The
 measures of maximal entropy are defined in \nolinkurl{TauCeti/Dynamics/Entropy/Pressure/Equilibrium/Basic.lean}. The characterisation of
-independent iterates is formalised for finite partitions, and the entropy of Markov shifts for finitely many letters. The entropy of
-Bernoulli shifts with an arbitrary base, the Koopman operators of Bernoulli shifts, and
+independent iterates is formalised for finite partitions, and the entropy of Markov shifts for finitely many letters. The uniqueness of the
+measure of maximal entropy, the entropy of Bernoulli shifts with an arbitrary base, the Koopman operators of Bernoulli shifts, and
 Example~\ref{ex:one-sided-bernoulli-shifts-with-the-same-entropy} are not in these files.
