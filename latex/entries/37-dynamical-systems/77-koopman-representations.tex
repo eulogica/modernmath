@@ -1,34 +1,38 @@
 \section{Koopman representations}\label{sec:koopman-representations}
 
-The Koopman representation of a group that acts on a measure space by measure-preserving maps lets the group act on the square integrable
-functions by unitary operators: a group element moves a function by moving its argument. For example, the real line acts on the circle by
-the rotations $u\mapsto u+t$, and the function $e^{2\pi inu}$ is multiplied by the number $e^{2\pi int}$ when $u$ is replaced by $u+t$. So
-the Fourier series of a function splits the representation into representations of dimension one. Many properties of an action can be read
-off this linear picture. For a finite measure the action is ergodic if and only if the constant functions are the only fixed vectors.
+The Koopman representation of a measure-preserving action of a group is the unitary representation on the square integrable functions in
+which a group element moves a function by moving its argument. For example, the real line acts on the circle $\mathbb{R}/\mathbb{Z}$ by the
+rotations $u\mapsto u+t$, and the function $e^{2\pi inu}$ is multiplied by the number $e^{2\pi int}$ when $u$ is replaced by $u+t$. So the
+Fourier series of a function splits the representation into representations of dimension one. Many properties of an action can be read off
+this linear picture. For a finite measure the action is ergodic if and only if the constant functions are the only fixed vectors.
 
 This page contains, as its main results, the theorem that the Koopman representation of a measurable action of a locally compact group with
-a countable base is strongly continuous if the measure is s-finite (Theorem~\ref{thm:koopman-representations-of-measurable-actions}), so
-that every measurable flow which preserves such a measure defines a one-parameter group of unitary operators
-(Corollary~\ref{cor:koopman-group-of-a-flow}); the characterisations of ergodicity by fixed vectors
-(Theorem~\ref{thm:ergodicity-and-fixed-vectors}) and by convex hulls of orbits (Corollary~\ref{cor:ergodicity-and-convex-hulls}), the second
-of which follows from a mean ergodic theorem for semigroups of contractions of a Hilbert space
-(Theorem~\ref{thm:mean-ergodic-theorem-for-semigroups}); the convergence of the averaged correlations of an ergodic flow
-(Theorem~\ref{thm:averaged-correlations-of-ergodic-flows}); and the theorem that the map of an ergodic flow at the time $t\neq0$ is ergodic
-if and only if no eigenvalue $\lambda\neq0$ of the flow satisfies $\lambda t\in2\pi\mathbb{Z}$
-(Theorem~\ref{thm:time-maps-of-ergodic-flows}). It also contains the definition of the Koopman representation
-(Definition~\ref{def:koopman-representation}) and its rules (Proposition~\ref{prop:rules-for-the-koopman-representation}); measurable flows
-(Definition~\ref{def:measurable-flow}), for example all continuous flows (Proposition~\ref{prop:continuous-flows-are-measurable}); the joint
-continuity of the Koopman operators of a continuous action (Theorem~\ref{thm:koopman-operators-of-continuous-actions}); the eigenfunctions
-of an action (Definition~\ref{def:eigenfunction-of-an-action}), of an ergodic action (Theorem~\ref{thm:eigenfunctions-of-ergodic-actions}),
-and of a measurable flow (Proposition~\ref{prop:eigenvalues-of-a-measurable-flow}); and examples (Example~\ref{ex:koopman-representations}).
+a countable base is strongly continuous if the invariant measure is s-finite
+(Theorem~\ref{thm:koopman-representations-of-measurable-actions}), so that every measurable flow that preserves such a measure defines a
+one-parameter group of unitary operators (Corollary~\ref{cor:koopman-group-of-a-flow}); the characterisations of ergodicity by fixed
+vectors, for finite measures (Theorem~\ref{thm:ergodicity-and-fixed-vectors}), and by convex hulls of orbits, for probability measures
+(Corollary~\ref{cor:ergodicity-and-convex-hulls}), the second of which follows from a mean ergodic theorem for semigroups of contractions of
+a Hilbert space (Theorem~\ref{thm:mean-ergodic-theorem-for-semigroups}); the convergence of the averaged correlations of an ergodic
+measurable flow on a probability space (Theorem~\ref{thm:averaged-correlations-of-ergodic-flows}); and the theorem that the map of such a
+flow at the time $t\neq0$ is ergodic if and only if no eigenvalue $\lambda\neq0$ of the flow satisfies $\lambda t\in2\pi\mathbb{Z}$
+(Theorem~\ref{thm:time-maps-of-ergodic-flows}).
+
+It also contains the definition of the Koopman representation (Definition~\ref{def:koopman-representation}) and its rules
+(Proposition~\ref{prop:rules-for-the-koopman-representation}); measurable flows (Definition~\ref{def:measurable-flow}), for example all
+continuous flows (Proposition~\ref{prop:continuous-flows-are-measurable}); the joint continuity of the Koopman operators of a continuous
+action that preserves a locally finite and inner regular measure on a Hausdorff space
+(Theorem~\ref{thm:koopman-operators-of-continuous-actions}); the eigenfunctions of an action
+(Definition~\ref{def:eigenfunction-of-an-action}), of an ergodic action (Theorem~\ref{thm:eigenfunctions-of-ergodic-actions}), and of a
+measurable flow (Proposition~\ref{prop:eigenvalues-of-a-measurable-flow}); and examples (Example~\ref{ex:koopman-representations}).
 
 \paragraph{Conventions.} Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, almost invariant sets, and
-ergodic actions are as on Page~\ref{sec:ergodic-group-actions}. The spaces $L^p(\mu)$ consist of real or of complex functions, and $1_A$ is
-the indicator function of a set $A$. Inner products are linear in the first variable, so that $\langle f,g\rangle=\int f\,\overline g\,d\mu$
-in $L^2(\mu)$. For eigenfunctions and unitary representations the functions are complex. Topological groups are Hausdorff spaces. A
-topological space is regarded as a measurable space with its Borel sets, and products of measurable spaces have the product
-$\sigma$-algebra. As usual $\mathbb{N}=\{0,1,2,\dots\}$, and $\pi\colon\mathbb{R}\to\mathbb{T}$ is the projection onto
-$\mathbb{T}=\mathbb{R}/\mathbb{Z}$; the letter $\pi$ also denotes the Koopman representation, with an element of the group as its argument.
+ergodic actions are as on Page~\ref{sec:ergodic-group-actions}, and the Koopman operator of a single map is as on
+Page~\ref{sec:koopman-operator-mean-ergodic-theorem}. The spaces $L^p(\mu)$ consist of real or of complex functions, and $1_A$ is the
+indicator function of a set $A$. Inner products are linear in the first variable, so that $\langle f,g\rangle=\int f\,\overline g\,d\mu$ in
+$L^2(\mu)$. For eigenfunctions and unitary representations the functions are complex. Topological groups are Hausdorff spaces. A topological
+space is regarded as a measurable space with its Borel sets, and products of measurable spaces have the product $\sigma$-algebra. As usual
+$\mathbb{N}=\{0,1,2,\dots\}$, and $\pi\colon\mathbb{R}\to\mathbb{T}$ is the projection onto $\mathbb{T}=\mathbb{R}/\mathbb{Z}$; the letter
+$\pi$ also denotes the Koopman representation, with an element of the group as its argument.
 
 \subsection{Definition and rules}\label{sec:kr-definition}
 
@@ -80,12 +84,13 @@ $f\in L^2(\mu)$ is orthogonal to the constant functions if and only if $\int f\,
 For the action of the additive monoid $\mathbb{N}$ by the iterates of a map $T$ that preserves $\mu$, the operator $U_n$ is the power
 $U_T^n$ of the Koopman operator of $T$. The order of the factors in $U_sU_t=U_{ts}$ is reversed because a map acts on functions from the
 right. This is why the inverse stands in the definition of $\pi$. For commutative semigroups, such as $\mathbb{N}$ and $\mathbb{R}$, the
-order does not matter, and we shall use the operators $U_t$ there.
+order does not matter, and the operators $U_t$ themselves are used.
 
 \subsection{Continuity}\label{sec:kr-continuity}
 
-A unitary representation of a topological group is required to be strongly continuous. For the Koopman representation this holds if the
-action is continuous and the measure is regular enough, or if the action is measurable in both variables. The first case follows from the
+A unitary representation of a topological group is required to be strongly continuous. The Koopman representation has this property if the
+group acts continuously on a Hausdorff space and the measure is locally finite and inner regular. It also has it if the action is only
+measurable in both variables, for a locally compact group with a countable base and an s-finite measure. The first case follows from the
 continuity of the preimages of a set in measure.
 
 \begin{theorem}[Koopman operators of continuous actions]\label{thm:koopman-operators-of-continuous-actions}
@@ -113,11 +118,15 @@ $f'\in L^p(\mu)$ with $\|f'-f\|_p<\varepsilon$ the distance $\|U_af'-U_qf\|_p$ i
 \]
 \end{proof}
 
-If a topological group $G$ acts continuously on $X$ and preserves $\mu$, then the theorem for $P=G$ and the continuity of $g\mapsto g^{-1}$
-show that its Koopman representation is a unitary representation of $G$ in the sense of Definition~\ref{def:unitary-representation}. For
-$p=\infty$ the theorem fails: if $\lambda$ is the Haar measure on $\mathbb{T}$ and $A\subseteq\mathbb{T}$ is an arc with
-$0<\lambda(A)<\lambda(\mathbb{T})$, then the indicator functions of $A$ and of $A+u$ have the distance $1$ in $L^\infty(\lambda)$ for every
-small $u\neq0$. In many cases an action is only known to be measurable. For groups this is enough.
+If a topological group $G$ acts continuously on $X$ and preserves $\mu$, then the theorem for $P=G$ and the continuous map
+$(g,x)\mapsto g^{-1}x$ shows that its Koopman representation is a unitary representation of $G$ in the sense of
+Definition~\ref{def:unitary-representation}. For $p=\infty$ the theorem fails: if $\lambda$ is the Haar measure on $\mathbb{T}$ and
+$A\subseteq\mathbb{T}$ is an arc with $0<\lambda(A)<\lambda(\mathbb{T})$, then the indicator functions of $A$ and of $A+u$ have the distance
+$1$ in $L^\infty(\lambda)$ for every small $u\neq0$.
+
+An action is often only known to be measurable. For a locally compact group with a countable base this is enough: the averages of a square
+integrable function over subsets of the group are moved continuously by the group, and no square integrable function different from $0$ is
+orthogonal to all averages of this kind.
 
 \begin{theorem}[Koopman representations of measurable actions]\label{thm:koopman-representations-of-measurable-actions}
 \uses{def:koopman-representation, def:locally-compact-group, def:countability-axioms, def:s-finite-measure, def:product-sigma-algebra,
@@ -192,8 +201,8 @@ $\|\pi(h)1_A-1_A\|_p^p=\mu(h(A)\mathbin{\triangle}A)$ and $h(A)=(h^{-1})^{-1}(A)
 Theorem~\ref{thm:density-simple-functions}(1).
 \end{proof}
 
-Neither of the two conditions can be left out, as the first two parts of Example~\ref{ex:koopman-representations} show. We now turn to the
-case $G=\mathbb{R}$.
+Neither the condition that $\mu$ is s-finite nor the joint measurability of the action can be left out, as the first two parts of
+Example~\ref{ex:koopman-representations} show. The most important case is $G=\mathbb{R}$.
 
 \begin{definition}[Measurable flow]\label{def:measurable-flow}
 \uses{def:ergodic-action, def:product-sigma-algebra, def:borel-sets}
@@ -237,8 +246,8 @@ Theorem~\ref{thm:koopman-representations-of-measurable-actions} and Proposition~
 $U_t=\pi(-t)$. The second claim in (2) follows from (1), because $\mu(\varphi_t^{-1}(A)\cap B)=\langle U_t1_A,1_B\rangle$.
 \end{proof}
 
-By Stone's theorem (Theorem~\ref{thm:stone}) the group on the complex Hilbert space $L^2(\mu)$ has the form $U_t=e^{itA}$ for a self-adjoint
-operator $A$, which is unbounded in general. For the translations of the real line, $A$ is the operator $f\mapsto-if'$
+By Stone's theorem (Theorem~\ref{thm:stone}) the group on the complex Hilbert space $L^2(\mu)$ has the form $U_t=e^{itA}$ with a
+self-adjoint operator $A$, which is unbounded in general. For the translations of the real line, $A$ is the operator $f\mapsto-if'$
 (Example~\ref{ex:translation-group}).
 
 \subsection{Ergodicity and averages}\label{sec:kr-ergodicity}
@@ -258,12 +267,15 @@ be almost invariant. Then $U_s1_A=1_{s^{-1}(A)}=1_A$ for every $s\in S$, and $1_
 almost everywhere, and $\mu(A)=0$ or $\mu(X\setminus A)=0$. By Proposition~\ref{prop:criteria-for-ergodic-actions}(3) the action is ergodic.
 \end{proof}
 
-For infinite measures only one half remains. Let $\mathbb{R}$ act on $\mathbb{R}^2$ by $\varphi_t(x,y)=(x+t,y)$, with Lebesgue measure. The
-set of the points with $y>0$ is invariant, so the action is not ergodic. But a function in $L^2(\mathbb{R}^2)$ that is invariant under these
-translations up to null sets is $0$: its square has the same integral over all strips $[n,n+1)\times\mathbb{R}$ with $n\in\mathbb{Z}$.
+For an infinite measure and $p<\infty$ the condition on the fixed vectors does not imply ergodicity. Let $\mathbb{R}$ act on $\mathbb{R}^2$
+by $\varphi_t(x,y)=(x+t,y)$, with Lebesgue measure. The set of the points with $y>0$ is invariant, so the action is not ergodic. But $0$ is
+the only fixed vector in $L^2(\mathbb{R}^2)$, because the square of the modulus of a fixed vector has the same integral over all strips
+$[n,n+1)\times\mathbb{R}$ with $n\in\mathbb{Z}$.
 
-The mean ergodic theorem for a single map or a flow gives the projection onto the fixed vectors as a limit of averages along the orbit. For
-an arbitrary semigroup there may be no such averages, but the projection can still be found in the closed convex hull of the orbit.
+For the powers of one contraction (Theorem~\ref{thm:mean-ergodic-hilbert}) and for a one-parameter semigroup
+(Theorem~\ref{thm:mean-ergodic-semigroup}) the mean ergodic theorem gives the projection onto the fixed vectors as a limit of averages along
+the orbit. An arbitrary semigroup may have no averages of this kind, but the projection can still be found in the closed convex hull of the
+orbit.
 
 \begin{theorem}[Mean ergodic theorem for semigroups of contractions]\label{thm:mean-ergodic-theorem-for-semigroups}
 \uses{def:hilbert-space, def:operator-norm, def:convex-set, thm:closed-convex-projection}
@@ -327,10 +339,15 @@ The claim follows by taking inner products with $g$, which can be interchanged w
 \end{proof}
 
 Conversely, a measurable flow that preserves $\mu$ and has this property is ergodic: for an almost invariant set $A\in\mathcal{A}$ and
-$f=g=1_A$ the left side is $\mu(A)$ for every $T$, and so $\mu(A)=\mu(A)^2$. The averages of the correlations of one pair of sets do not say
-that the correlations themselves converge. This is the subject of Pages~\ref{sec:mixing} and~\ref{sec:weak-mixing}.
+$f=g=1_A$ the left side is $\mu(A)$ for every $T$, and so $\mu(A)=\mu(A)^2$. In the theorem positive and negative deviations of the
+correlations from their limit can cancel each other. If the numbers $\mu(\varphi_t^{-1}(A)\cap B)-\mu(A)\mu(B)$ tend to $0$ as
+$|t|\to\infty$ for all $A,B\in\mathcal{A}$, then the flow is mixing (Definition~\ref{def:mixing-action}(3)). If the averages of their
+absolute values over $[0,T]$ tend to $0$ as $T\to\infty$, then it is weakly mixing (Theorem~\ref{thm:weak-mixing-of-flows}).
 
 \subsection{Eigenfunctions}\label{sec:kr-eigenfunctions}
+
+An eigenfunction of an action is a common eigenvector of the operators $U_s$. The following definition does not require it to be square
+integrable. If the action is ergodic and the measure is finite, then it is (Theorem~\ref{thm:eigenfunctions-of-ergodic-actions}(1)).
 
 \begin{definition}[Eigenfunctions of an action]\label{def:eigenfunction-of-an-action}
 \uses{def:ergodic-action, def:almost-everywhere, def:measurable-flow}
@@ -453,7 +470,8 @@ are $0$ or of the form $2\pi k/\lambda$ with $k\in\mathbb{Z}$ and $\lambda\in\La
 \end{proof}
 
 For the flow $\varphi_t(u)=u+\pi(t)$ on $\mathbb{T}$ the eigenvalues are the numbers $2\pi n$ with $n\in\mathbb{Z}$, and $\varphi_t$ is
-ergodic if and only if $t$ is irrational. The separability in (2) is necessary.
+ergodic if and only if $t$ is irrational (see also Example~\ref{ex:translations-by-dense-subgroups}(3) and
+Proposition~\ref{prop:eigenvalues-of-linear-flows}). The separability in (2) is necessary, as the third part of the following example shows.
 
 \begin{example}[Discontinuous representations, and a flow without ergodic time maps]\label{ex:koopman-representations}
 \uses{def:koopman-representation, def:measurable-flow, def:eigenfunction-of-an-action, ex:counting-point-measures, def:haar-measure,
@@ -506,19 +524,22 @@ The operators $U_t$ of a flow go back to a note of Koopman of 1931 \cite[p.~316]
 single map, of the mean ergodic theorem, and of the eigenfunctions is told on Page~\ref{sec:koopman-operator-mean-ergodic-theorem}. Zimmer's
 book considers a locally compact group with a countable base that acts measurably on a space and preserves a finite measure. It notes that
 the operators on $L^2$ then form a measurable, and hence a continuous, unitary representation \cite[p.~21]{Zimmer1984}. It also has
-Theorem~\ref{thm:ergodicity-and-fixed-vectors} for these actions and $p=2$, with the remark that the statement is false for $\sigma$-finite
-measures \cite[Corollary~2.2.17 and the text after it, p.~22]{Zimmer1984}. Kechris uses the name Koopman representation for the actions of
-countable groups \cite[p.~66]{Kechris2010}. For one-parameter groups of unitary operators on a separable Hilbert space, a theorem of von
-Neumann of 1932 says that measurability implies strong continuity; Reed and Simon prove it \cite[Theorem~VIII.9]{ReedSimon1980}. In
-Theorem~\ref{thm:koopman-representations-of-measurable-actions} the space $L^2(\mu)$ need not be separable.
+Theorem~\ref{thm:ergodicity-and-fixed-vectors} for these actions and $p=2$, with the remark that the statement is no longer true for
+$\sigma$-finite invariant measures \cite[Corollary~2.2.17 and the text after it, p.~22]{Zimmer1984}. Kechris uses the name Koopman
+representation for the actions of countable groups \cite[p.~66]{Kechris2010}. For one-parameter groups of unitary operators on a separable
+Hilbert space, a theorem of von Neumann of 1932 says that measurability implies strong continuity; Reed and Simon prove it
+\cite[Theorem~VIII.9]{ReedSimon1980}. In Theorem~\ref{thm:koopman-representations-of-measurable-actions} the space $L^2(\mu)$ need not be
+separable.
 
 Alaoglu and Birkhoff announced in 1939 a mean ergodic theorem for semigroups. They consider a semigroup of operators of norm at most $1$ on
 a uniformly convex space, and state that the closed convex hull of every orbit contains a fixed point, namely the point of the hull that is
 nearest to the origin \cite[Theorem~2, p.~628]{AlaogluBirkhoff1939}. They also remark that for semigroups that are not commutative the hull
 can contain more than one fixed point \cite[p.~629]{AlaogluBirkhoff1939}. In a Hilbert space this cannot happen, as
-Theorem~\ref{thm:mean-ergodic-theorem-for-semigroups} shows. That a contraction of a Hilbert space and its adjoint have the same fixed
-vectors is used by Riesz and Nagy in their proof of the mean ergodic theorem for the powers of one contraction
-\cite[Section~144]{RieszNagy1990}.
+Theorem~\ref{thm:mean-ergodic-theorem-for-semigroups} shows. For the continuous unitary representations of a $\sigma$-compact locally
+compact group on a separable Hilbert space, Bergelson and Rosenblatt recall in 1988, under the name of the ergodic theorem, that the closed
+convex hull of every orbit contains exactly one fixed vector \cite[Remark~1.12, p.~71]{BergelsonRosenblatt1988}. That a contraction of a
+Hilbert space and its adjoint have the same fixed vectors is used by Riesz and Nagy in their proof of the mean ergodic theorem for the
+powers of one contraction \cite[Section~144]{RieszNagy1990}.
 
 Koopman showed that the modulus of an eigenfunction of a flow is invariant \cite[p.~318]{Koopman1931}, and von Neumann stated in 1932, for
 ergodic flows on a space of finite measure, that the eigenfunctions have constant modulus, that the eigenvalues are simple, and that they

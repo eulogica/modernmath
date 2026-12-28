@@ -1,22 +1,26 @@
 \section{Invariant measures of flows}\label{sec:invariant-measures-of-flows}
 
-A probability measure is invariant under a flow if the share of the measure in every set stays the same while the points of the space move
-with the flow. For example, let a point move on a torus along a straight line with constant velocity. The volume is invariant under this
-motion. If the components of the velocity are linearly independent over the rational numbers, then the volume is the only invariant
-probability measure, every orbit is dense, and every orbit spends in a region with a boundary of volume zero a share of its time that tends
-to the volume of the region. Such a flow is ergodic, but it is never weakly mixing.
+A probability measure is invariant under a flow if, for every set and every time, the points that the flow has carried into the set at that
+time have the same measure as the set itself. For example, let a point move on a torus along a straight line with constant velocity. The
+volume is invariant under this motion. If the components of the velocity are linearly independent over the rational numbers, then the volume
+is the only invariant probability measure, every orbit is dense, and every orbit spends in a region with a boundary of volume zero a share
+of its time that tends to the volume of the region. The flow is then ergodic for the volume, but it is not weakly mixing.
 
 This page contains, as its main results, the theorem that commuting continuous maps of a nonempty compact Hausdorff space, for example the
-maps of a flow, have a common invariant probability measure (Theorem~\ref{thm:invariant-measures-of-commuting-maps}); the theorem that
-averaging over the unit interval of time turns the measures that are invariant under the map of the flow at the time $1$ into the measures
-that are invariant under the flow (Theorem~\ref{thm:unit-time-averages}); the characterisation of the ergodic measures of a flow as extreme
-points (Theorem~\ref{thm:ergodic-measures-of-flows}); the characterisation of the uniquely ergodic flows by uniform convergence of time
-averages (Theorem~\ref{thm:unique-ergodicity-of-flows}); and the Kronecker--Weyl theorem for the linear flows on a torus
+time maps of a flow of $\mathbb{R}$, have a common invariant probability measure (Theorem~\ref{thm:invariant-measures-of-commuting-maps});
+the theorem that averaging over the unit interval of time turns the probability measures that are invariant under the map of a measurable
+flow at the time $1$ into those that are invariant under the flow (Theorem~\ref{thm:unit-time-averages}); the characterisation of the
+ergodic measures of a flow on a compact Hausdorff space as extreme points (Theorem~\ref{thm:ergodic-measures-of-flows}); the
+characterisation of the uniquely ergodic flows on compact metrizable spaces by uniform convergence of time averages
+(Theorem~\ref{thm:unique-ergodicity-of-flows}); and the Kronecker--Weyl theorem for the linear flows on a torus
 (Theorem~\ref{thm:kronecker-weyl-theorem-for-linear-flows}), with the time that an orbit spends in a set
-(Corollary~\ref{cor:time-spent-in-a-set}). It also contains the definition of the invariant measures of a flow
-(Definition~\ref{def:invariant-measures-of-a-flow}), the closedness and compactness of the set of these measures
-(Theorem~\ref{thm:set-of-invariant-measures-of-a-flow}), the definition of the linear flows (Definition~\ref{def:linear-flow}) and their
-eigenvalues (Proposition~\ref{prop:eigenvalues-of-linear-flows}), and examples (Example~\ref{ex:invariant-measures-of-flows}).
+(Corollary~\ref{cor:time-spent-in-a-set}).
+
+It also contains the definitions of the invariant probability measures of a flow (Definition~\ref{def:invariant-measures-of-a-flow}) and of
+the unit-time average of a measure (Definition~\ref{def:unit-time-average}); the closedness of the set of the invariant probability measures
+for flows on perfectly normal spaces, and its compactness if the space is moreover compact and Hausdorff
+(Theorem~\ref{thm:set-of-invariant-measures-of-a-flow}); the definition of the linear flows (Definition~\ref{def:linear-flow}) and their
+eigenvalues (Proposition~\ref{prop:eigenvalues-of-linear-flows}); and examples (Example~\ref{ex:invariant-measures-of-flows}).
 
 \paragraph{Conventions.} The conventions on invariant measures of maps are those of Page~\ref{sec:invariant-measures-of-continuous-maps}:
 $\mathcal{P}(X)$ is the set of the probability measures on a measurable space $X$, $\mathcal{P}_T(X)$ is the subset of the measures that are
@@ -32,6 +36,10 @@ Page~\ref{sec:toral-endomorphisms}.
 
 \subsection{The set of invariant measures}\label{sec:imf-set}
 
+A measure is invariant under a flow if it is invariant under each of its time maps. So the set of the invariant measures of a flow is an
+intersection of the sets that Pages~\ref{sec:invariant-measures-of-continuous-maps} and~\ref{sec:ergodic-measures-ergodic-decomposition}
+study for single maps, and most of the following theorems rest on their counterparts there.
+
 \begin{definition}[Invariant measures of a flow]\label{def:invariant-measures-of-a-flow}
 \uses{def:invariant-probability-measures, def:ergodic-action, def:topological-flow, def:measurable-flow, def:regular-measure}
 Let a monoid $M$, written additively, act on a measurable space $X$ by measurable maps $\varphi_t$ with $t\in M$, for example by the time
@@ -42,18 +50,11 @@ of $\varphi$ is
 \]
 If $X$ is a compact Hausdorff space and the maps $\varphi_t$ are continuous, then
 $\mathcal{P}^{\mathrm{r}}_\varphi(X)=\mathcal{P}_\varphi(X)\cap\mathcal{P}^{\mathrm{r}}(X)$ is the set of the regular invariant probability
-measures. The flow is \emph{uniquely ergodic} if $\mathcal{P}_\varphi(X)$ has exactly one element. For a measurable flow $\varphi$ of
-$\mathbb{R}$ and $\nu\in\mathcal{P}(X)$ the \emph{unit-time average} of $\nu$ is the measure $\overline\nu$ with
-\[
-\overline\nu(A)=\int_0^1\nu(\varphi_s^{-1}(A))\,ds
-\]
-for every measurable set $A\subseteq X$.
+measures. The action is \emph{uniquely ergodic} if $\mathcal{P}_\varphi(X)$ has exactly one element.
 \end{definition}
 
-The integrand is a measurable function of $s$ by Lemma~\ref{lem:measures-of-sections}, because the set of the pairs $(s,x)$ with
-$\varphi_s(x)\in A$ is measurable. By monotone convergence $\overline\nu$ is a measure, and $\overline\nu(X)=1$. A measure is invariant
-under a flow of $\mathbb{R}$ if it is invariant under the maps $\varphi_t$ with small $t>0$, since every $\varphi_t$ with $t>0$ is a power
-of $\varphi_{t/n}$, and $\varphi_{-t}=\varphi_t^{-1}$.
+For a flow of $\mathbb{R}$ it is enough to check small positive times: if $t>0$, then $\varphi_t$ is the $n$th iterate of $\varphi_{t/n}$
+for every $n\geq1$, and $\varphi_{-t}=\varphi_t^{-1}$.
 
 \begin{theorem}[The set of invariant measures of a flow]\label{thm:set-of-invariant-measures-of-a-flow}
 \uses{def:invariant-measures-of-a-flow, def:weak-topology-on-measures, def:perfectly-normal, def:compact-space, def:hausdorff-space,
@@ -71,8 +72,23 @@ The time maps $\varphi_t$ are continuous (Proposition~\ref{prop:time-maps}(1)). 
 (Theorem~\ref{thm:compactness-of-invariant-probability-measures}). Their intersection has the same properties.
 \end{proof}
 
+A measure that is invariant under the single map $\varphi_1$ can be made invariant under the whole flow by an average over one unit of time.
+
+\begin{definition}[Unit-time average]\label{def:unit-time-average}
+\uses{def:measurable-flow, lem:measures-of-sections, thm:integral-monotone-convergence, def:probability-space}
+Let $\varphi$ be a measurable flow on a measurable space $X$, and let $\nu\in\mathcal{P}(X)$. The \emph{unit-time average} of $\nu$ is the
+probability measure $\overline\nu$ on $X$ with
+\[
+\overline\nu(A)=\int_0^1\nu(\varphi_s^{-1}(A))\,ds
+\]
+for every measurable set $A\subseteq X$.
+\end{definition}
+
+The integrand is a measurable function of $s$ by Lemma~\ref{lem:measures-of-sections}, because the set of the pairs $(s,x)$ with
+$\varphi_s(x)\in A$ is measurable. By monotone convergence $\overline\nu$ is a measure, and $\overline\nu(X)=1$.
+
 \begin{theorem}[Unit-time averages]\label{thm:unit-time-averages}
-\uses{def:invariant-measures-of-a-flow, def:measurable-flow, def:weak-topology-on-measures, def:topological-flow}
+\uses{def:unit-time-average, def:invariant-measures-of-a-flow, def:measurable-flow, def:weak-topology-on-measures, def:topological-flow}
 Let $\varphi$ be a measurable flow on a measurable space $X$.
 \begin{enumerate}
 \item For $\nu\in\mathcal{P}(X)$ and every bounded measurable function $f\colon X\to\mathbb{R}$
@@ -89,7 +105,7 @@ Let $\varphi$ be a measurable flow on a measurable space $X$.
 
 \begin{proof}
 \uses{thm:fubini, lem:measures-of-sections, thm:simple-approximation, prop:weak-topology-on-measures, def:compact-space,
-  def:invariant-measures-of-a-flow}
+  def:invariant-measures-of-a-flow, def:unit-time-average}
 (1) For the indicator function $f=1_A$ the first equation is the definition of $\overline\nu$. So it holds for simple functions, and for a
 bounded measurable function because this is a uniform limit of simple functions (Theorem~\ref{thm:simple-approximation}). The second
 equation is Fubini's theorem (Theorem~\ref{thm:fubini}(3)).
@@ -114,8 +130,8 @@ Proposition~\ref{prop:weak-topology-on-measures}(2).
 \end{proof}
 
 For a flow of $\mathbb{R}$ on a nonempty compact Hausdorff space the theorem reduces the existence of an invariant measure to the
-Krylov--Bogolyubov theorem for the single map $\varphi_1$. The following theorem covers the flows of all commutative monoids, for example
-the flows of $\mathbb{R}^k$ and the semiflows.
+Krylov--Bogolyubov theorem (Theorem~\ref{thm:krylov-bogolyubov}) for the single map $\varphi_1$. The following theorem covers the flows of
+all commutative monoids, for example the flows of $\mathbb{R}^k$ and the semiflows.
 
 \begin{theorem}[Invariant measures of commuting maps]\label{thm:invariant-measures-of-commuting-maps}
 \uses{def:invariant-probability-measures, def:regular-measure, def:compact-space, def:hausdorff-space, def:invariant-measures-of-a-flow,
@@ -151,8 +167,8 @@ finite intersection property, and their intersection is not empty. The time maps
 commute with each other (Proposition~\ref{prop:time-maps}(1) and~(2)).
 \end{proof}
 
-Commutativity is necessary. The two constant maps of a space with two points preserve only the point mass at their respective value, and so
-they have no common invariant measure.
+Commutativity is necessary: each of the two constant maps of a space with two points into itself preserves only the point mass at its value,
+and so the two maps have no common invariant probability measure.
 
 \begin{theorem}[Ergodic measures of a flow]\label{thm:ergodic-measures-of-flows}
 \uses{def:invariant-measures-of-a-flow, def:ergodic-action, def:extreme-point, def:weak-star-topology, def:compact-space,
@@ -186,6 +202,8 @@ commutative, then the set is not empty by Theorem~\ref{thm:invariant-measures-of
 \end{proof}
 
 \subsection{Uniquely ergodic flows}\label{sec:imf-unique}
+
+The following theorem is the counterpart of Theorem~\ref{thm:unique-ergodicity-and-uniform-convergence} on single maps.
 
 \begin{theorem}[Unique ergodicity of flows and uniform convergence]\label{thm:unique-ergodicity-of-flows}
 \uses{def:invariant-measures-of-a-flow, def:topological-flow, def:compact-space, def:metrizable-space, def:ergodic-action}
@@ -227,11 +245,13 @@ If $\mathcal{P}_\varphi(X)$ has only one element, then this is an extreme point,
 Theorem~\ref{thm:ergodic-measures-of-actions-are-extreme-points}.
 \end{proof}
 
-If one time map $\varphi_t$ of a flow is uniquely ergodic, then so is the flow, because
-$\varnothing\neq\mathcal{P}_\varphi(X)\subseteq\mathcal{P}_{\varphi_t}(X)$. The converse is false, as the first part of
+If one time map $\varphi_t$ of a flow of $\mathbb{R}$ on a nonempty compact Hausdorff space is uniquely ergodic, then so is the flow,
+because $\varnothing\neq\mathcal{P}_\varphi(X)\subseteq\mathcal{P}_{\varphi_t}(X)$. The converse is false, as the first part of
 Example~\ref{ex:invariant-measures-of-flows} shows.
 
 \subsection{Linear flows on the torus}\label{sec:imf-linear}
+
+On the torus the flows whose orbits are the images of parallel straight lines can be treated completely with Fourier series.
 
 \begin{definition}[Linear flow]\label{def:linear-flow}
 \uses{def:torus, def:topological-flow, def:measurable-flow}
@@ -350,11 +370,13 @@ and~\ref{thm:unique-ergodicity-of-flows} these converge uniformly in $u$ to numb
 $\lambda(A)+\varepsilon$.
 \end{proof}
 
-The condition on the boundary is necessary. If $d\geq2$, then an orbit $A=\{\varphi_t(u):t\in\mathbb{R}\}$ is a union of countably many
-segments, so that $\lambda(A)=0$, but the orbit of $u$ spends all the time in $A$.
+The proof uses only that the flow is uniquely ergodic and that the space is compact and metrizable. For single maps see
+Proposition~\ref{prop:visits-of-uniquely-ergodic-maps}. The condition on the boundary is necessary. If $d\geq2$, then an orbit
+$A=\{\varphi_t(u):t\in\mathbb{R}\}$ is a union of countably many segments, so that $\lambda(A)=0$, but the point $u$ spends all the time in
+$A$.
 
 \begin{example}[Flows and their invariant measures]\label{ex:invariant-measures-of-flows}
-\uses{def:invariant-measures-of-a-flow, def:linear-flow, def:ergodic-map, def:uniquely-ergodic-map}
+\uses{def:invariant-measures-of-a-flow, def:unit-time-average, def:linear-flow, def:ergodic-map}
 \begin{enumerate}
 \item The flow $\varphi_t(u)=u+\pi(t)$ on $\mathbb{T}$ is uniquely ergodic, with the invariant probability measure $\lambda$. Its time map
   $\varphi_1$ is the identity, so that every probability measure is invariant under $\varphi_1$. The unit-time average of every
