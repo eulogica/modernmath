@@ -18417,6 +18417,7 @@
   "kind": "lemma",
   "line": 223,
   "labels": [
+   "thm:cohomology-of-cones",
    "thm:representable-exactness-for-triangles"
   ],
   "sha256": null,
@@ -18430,6 +18431,7 @@
   "kind": "lemma",
   "line": 209,
   "labels": [
+   "thm:cohomology-of-cones",
    "thm:representable-exactness-for-triangles"
   ],
   "sha256": null,
@@ -18443,6 +18445,7 @@
   "kind": "lemma",
   "line": 217,
   "labels": [
+   "thm:cohomology-of-cones",
    "thm:representable-exactness-for-triangles"
   ],
   "sha256": null,
@@ -18653,7 +18656,21 @@
   "kind": "def",
   "line": 811,
   "labels": [
-   "prop:chain-homotopy"
+   "prop:chain-homotopy",
+   "prop:homotopies-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapHomotopyCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 233,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -22626,6 +22643,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Pretriangulated.Triangle.isZero₃_iff_isIso₁",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 362,
+  "labels": [
+   "cor:contractible-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Pretriangulated.Triangle.rotate",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Rotate.lean",
@@ -22723,6 +22753,7 @@
   "kind": "lemma",
   "line": 493,
   "labels": [
+   "cor:contractible-cones",
    "thm:isomorphisms-of-distinguished-triangles"
   ],
   "sha256": null,
@@ -22736,6 +22767,7 @@
   "kind": "lemma",
   "line": 448,
   "labels": [
+   "cor:contractible-cones",
    "thm:isomorphisms-of-distinguished-triangles"
   ],
   "sha256": null,
@@ -22749,6 +22781,7 @@
   "kind": "lemma",
   "line": 484,
   "labels": [
+   "cor:contractible-cones",
    "thm:isomorphisms-of-distinguished-triangles"
   ],
   "sha256": null,
@@ -23012,6 +23045,45 @@
   "line": 317,
   "labels": [
    "prop:free-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Quotient.lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Quotient.lean",
+  "kind": "def",
+  "line": 241,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Quotient.lift_spec",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Quotient.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Quotient.lift_unique",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Quotient.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -27638,6 +27710,555 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CochainComplex.HomComplex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "def",
+  "line": 570,
+  "labels": [
+   "def:complex-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:complex-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.add_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "def",
+  "line": 226,
+  "labels": [
+   "def:complex-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.comp_add",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 351,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.comp_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 259,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.comp_id",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 380,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.equivHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "def",
+  "line": 796,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.fromSingleEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+  "kind": "def",
+  "line": 76,
+  "labels": [
+   "prop:complexes-of-morphisms-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.id_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.leftShiftAddEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "prop:shifts-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.map",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "def",
+  "line": 913,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 934,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.rightShiftAddEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "prop:shifts-of-complexes-of-morphisms",
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.toSingleEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+  "kind": "def",
+  "line": 187,
+  "labels": [
+   "prop:complexes-of-morphisms-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.δ_fromSingleMk",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:complexes-of-morphisms-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.δ_leftShift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "lemma",
+  "line": 418,
+  "labels": [
+   "prop:shifts-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.δ_rightShift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "lemma",
+  "line": 391,
+  "labels": [
+   "prop:shifts-of-complexes-of-morphisms",
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cochain.δ_toSingleMk",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+  "kind": "lemma",
+  "line": 175,
+  "labels": [
+   "prop:complexes-of-morphisms-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cocycle.equivHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "def",
+  "line": 694,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cocycle.equivHomShift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "def",
+  "line": 542,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cocycle.equivHomShift_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "lemma",
+  "line": 546,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cocycle.equivHomShift_comp_shift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "lemma",
+  "line": 557,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cocycle.fromSingleMk_mem_coboundaries_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+  "kind": "lemma",
+  "line": 332,
+  "labels": [
+   "prop:complexes-of-morphisms-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cocycle.fromSingleMk_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexSingle.lean",
+  "kind": "lemma",
+  "line": 292,
+  "labels": [
+   "prop:complexes-of-morphisms-in-one-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.Cocycle.shiftedHomComp_equivHomShift_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexShift.lean",
+  "kind": "lemma",
+  "line": 567,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.CohomologyClass.homAddEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "prop:complexes-of-morphisms-in-one-degree",
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.CohomologyClass.toHom_mk_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.homologyAddEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplexCohomology.lean",
+  "kind": "def",
+  "line": 268,
+  "labels": [
+   "thm:cohomology-of-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "def",
+  "line": 407,
+  "labels": [
+   "def:complex-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.δ_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 490,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.δ_comp_ofHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 754,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.δ_map",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 950,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.δ_ofHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 532,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.HomComplex.δ_ofHom_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/HomComplex.lean",
+  "kind": "lemma",
+  "line": 769,
+  "labels": [
+   "prop:composition-of-cochains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Minus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/CochainComplexMinus.lean",
+  "kind": "abbrev",
+  "line": 47,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.Plus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/CochainComplexPlus.lean",
+  "kind": "abbrev",
+  "line": 47,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.ShiftSequence.shiftIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:shift-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.acyclic_truncGE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 451,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.acyclic_truncLE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 457,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.cocycleOfDegreewiseSplit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:degreewise-split-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.exists_iso_single",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 256,
+  "labels": [
+   "thm:complexes-with-bounded-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CochainComplex.fromSingle₀Equiv",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/Single.lean",
@@ -27651,6 +28272,593 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CochainComplex.homOfDegreewiseSplit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:degreewise-split-sequence",
+   "thm:triangles-of-degreewise-split-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.homotopyEquivalences_shortComplexF_iff_of_splitting",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean",
+  "kind": "lemma",
+  "line": 228,
+  "labels": [
+   "thm:triangles-of-degreewise-split-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.homotopyEquivalences_shortComplexG_iff_of_splitting",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean",
+  "kind": "lemma",
+  "line": 235,
+  "labels": [
+   "thm:triangles-of-degreewise-split-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isGE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isIso_ιTruncLE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 292,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isIso_πTruncGE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 289,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isLE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isStrictlyGE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isStrictlyGE_mappingCone",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "thm:bounded-homotopy-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isStrictlyGE_shift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 381,
+  "labels": [
+   "thm:bounded-homotopy-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isStrictlyLE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.isoHomologyπ₀",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "abbrev",
+  "line": 788,
+  "labels": [
+   "prop:extension-of-complexes-by-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:cone-of-a-morphism-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.decomp_from",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 200,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.decomp_to",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.desc",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 374,
+  "labels": [
+   "prop:universal-property-of-the-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.descCochain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.descShortComplex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "thm:cohomology-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.ext_from",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.ext_to",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 165,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.fst",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:cone-of-a-morphism-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.homologySequenceδ_triangleh",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:cohomology-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.homotopyToZeroOfId",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "prop:universal-property-of-the-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.inl",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:cone-of-a-morphism-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.inl_descCochain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 318,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.inr",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:cone-of-a-morphism-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.inr_descCochain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 323,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 490,
+  "labels": [
+   "prop:universal-property-of-the-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.liftCochain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 428,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.liftCochain_fst",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 435,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.liftCochain_snd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 440,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.mapHomologicalComplexIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 624,
+  "labels": [
+   "prop:morphisms-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.mapOfHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "prop:morphisms-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.mapTriangleIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 347,
+  "labels": [
+   "prop:morphisms-of-cones",
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.mapTrianglehIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 360,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.quasiIso_descShortComplex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/ShortExact.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "thm:cohomology-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.shiftIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 260,
+  "labels": [
+   "prop:morphisms-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.shiftTriangleIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 291,
+  "labels": [
+   "prop:morphisms-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.snd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:cone-of-a-morphism-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:cone-of-a-morphism-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.triangleMapOfHomotopy_comm₂",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:morphisms-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.triangleMapOfHomotopy_comm₃",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "prop:morphisms-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.δ_descCochain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 341,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.mappingCone.δ_liftCochain",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "lemma",
+  "line": 456,
+  "labels": [
+   "thm:cones-and-complexes-of-morphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.minus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/CochainComplexMinus.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CochainComplex.opEquivalence",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/CochainComplexOpposite.lean",
@@ -27658,6 +28866,333 @@
   "line": 79,
   "labels": [
    "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.plus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/CochainComplexPlus.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.plus_cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "thm:bounded-homotopy-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.quasiIsoAt_ιTruncLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.quasiIsoAt_πTruncGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.quasiIso_shift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/ShiftSequence.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:shift-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.quasiIso_truncGEMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 311,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.quasiIso_truncLEMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 321,
+  "labels": [
+   "thm:cohomology-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.quasiIso_ιTruncLE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 298,
+  "labels": [
+   "thm:cohomology-of-truncations",
+   "thm:complexes-with-bounded-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.quasiIso_πTruncGE_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 295,
+  "labels": [
+   "thm:cohomology-of-truncations",
+   "thm:complexes-with-bounded-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.shiftFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:shift-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.shiftFunctorAdd'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "prop:shift-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.shortComplexTruncLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "abbrev",
+  "line": 470,
+  "labels": [
+   "prop:exact-sequences-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.shortComplexTruncLEX₃ToTruncGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "abbrev",
+  "line": 480,
+  "labels": [
+   "prop:exact-sequences-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.shortComplexTruncLE_shortExact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "lemma",
+  "line": 473,
+  "labels": [
+   "prop:exact-sequences-of-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.trianglehOfDegreewiseSplit_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean",
+  "kind": "lemma",
+  "line": 220,
+  "labels": [
+   "thm:triangles-of-degreewise-split-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "abbrev",
+  "line": 49,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncGEMap",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "abbrev",
+  "line": 85,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncGEXIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "def",
+  "line": 417,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncGEXIsoOpcycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "def",
+  "line": 439,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "abbrev",
+  "line": 45,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncLEMap",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "abbrev",
+  "line": 81,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncLEXIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "def",
+  "line": 428,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.truncLEXIsoCycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "def",
+  "line": 446,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.ιTruncLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:canonical-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CochainComplex.πTruncGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/CochainComplex.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:canonical-truncations"
   ],
   "sha256": null,
   "group": 2,
@@ -30186,6 +31721,97 @@
   "line": 62,
   "labels": [
    "def:complex-in-an-abelian-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape.Embedding.extendFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/Extend.lean",
+  "kind": "def",
+  "line": 349,
+  "labels": [
+   "prop:extension-of-complexes-by-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape.Embedding.fullyFaithfulExtendFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/Extend.lean",
+  "kind": "def",
+  "line": 368,
+  "labels": [
+   "prop:extension-of-complexes-by-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape.embeddingUpIntGE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/Basic.lean",
+  "kind": "def",
+  "line": 225,
+  "labels": [
+   "def:stupid-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape.embeddingUpIntLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/Basic.lean",
+  "kind": "def",
+  "line": 237,
+  "labels": [
+   "def:stupid-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape.embeddingUpNat",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/Basic.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "def:complexes-indexed-by-natural-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape.quotient_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Localization.lean",
+  "kind": "lemma",
+  "line": 260,
+  "labels": [
+   "thm:localisation-at-homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ComplexShape.strictUniversalPropertyFixedTargetQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Localization.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "thm:localisation-at-homotopy-equivalences"
   ],
   "sha256": null,
   "group": 2,
@@ -67276,6 +68902,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomologicalComplex.cyclesIsKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "prop:extension-of-complexes-by-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomologicalComplex.cyclesOpIso",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/Opposite.lean",
@@ -67283,6 +68922,110 @@
   "line": 320,
   "labels": [
    "prop:opposite-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "abbrev",
+  "line": 536,
+  "labels": [
+   "def:cylinder-of-a-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder.desc",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 554,
+  "labels": [
+   "thm:localisation-at-homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder.homotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 678,
+  "labels": [
+   "thm:localisation-at-homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder.homotopy₀₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 685,
+  "labels": [
+   "thm:localisation-at-homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder.map_ι₀_eq_map_ι₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "lemma",
+  "line": 690,
+  "labels": [
+   "thm:localisation-at-homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder.ι₀",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 541,
+  "labels": [
+   "def:cylinder-of-a-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder.ι₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 544,
+  "labels": [
+   "def:cylinder-of-a-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cylinder.π",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 571,
+  "labels": [
+   "def:cylinder-of-a-complex"
   ],
   "sha256": null,
   "group": 2,
@@ -67323,6 +69066,32 @@
   "labels": [
    "prop:category-of-complexes",
    "thm:abelian-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.extend",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/Extend.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "def:complexes-indexed-by-natural-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.extendHomologyIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/ExtendHomology.lean",
+  "kind": "def",
+  "line": 315,
+  "labels": [
+   "prop:extension-of-complexes-by-zero"
   ],
   "sha256": null,
   "group": 2,
@@ -67457,6 +69226,59 @@
   "line": 259,
   "labels": [
    "def:mapping-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homotopyCofiber.descEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 396,
+  "labels": [
+   "prop:universal-property-of-the-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homotopyCofiber.mapArrowIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 444,
+  "labels": [
+   "prop:morphisms-of-cones"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.isIso_quotient_map_iff_homotopyEquivalences",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "lemma",
+  "line": 338,
+  "labels": [
+   "cor:contractible-cones",
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.isIso_ιStupidTrunc_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "prop:extension-of-complexes-by-zero"
   ],
   "sha256": null,
   "group": 2,
@@ -67633,13 +69455,92 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomologicalComplex.singleObjHomologySelfIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/SingleHomology.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "thm:complexes-with-bounded-cohomology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.stupidTrunc",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:stupid-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.ιStupidTrunc",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:stupid-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.πStupidTrunc",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/StupidTrunc.lean",
+  "kind": "def",
+  "line": 232,
+  "labels": [
+   "def:stupid-truncations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homotopy",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
   "kind": "structure",
   "line": 121,
   "labels": [
-   "def:chain-homotopy"
+   "def:chain-homotopy",
+   "def:homotopy-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.add",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "prop:homotopies-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "prop:homotopies-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -67672,13 +69573,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homotopy.extendEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Embedding/ExtendHomotopy.lean",
+  "kind": "def",
+  "line": 169,
+  "labels": [
+   "prop:extension-of-complexes-by-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homotopy.homologyMap_eq",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
   "kind": "lemma",
   "line": 889,
   "labels": [
-   "prop:chain-homotopy"
+   "prop:chain-homotopy",
+   "prop:homotopies-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.map_eq_of_inverts_homotopyEquivalences",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "lemma",
+  "line": 753,
+  "labels": [
+   "thm:localisation-at-homotopy-equivalences"
   ],
   "sha256": null,
   "group": 2,
@@ -67692,6 +69620,19 @@
   "line": 152,
   "labels": [
    "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.shift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Shift.lean",
+  "kind": "def",
+  "line": 260,
+  "labels": [
+   "prop:homotopies-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -67724,13 +69665,380 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomotopyCategory",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Plus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
+  "kind": "abbrev",
+  "line": 137,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Plus.fullyFaithfulι",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
+  "kind": "abbrev",
+  "line": 147,
+  "labels": [
+   "thm:bounded-homotopy-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Plus.quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "thm:bounded-homotopy-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Plus.ι",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
+  "kind": "abbrev",
+  "line": 143,
+  "labels": [
+   "thm:bounded-homotopy-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Pretriangulated.complete_distinguished_triangle_morphism",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 438,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Pretriangulated.contractible_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 397,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Pretriangulated.distinguishedTriangles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "def",
+  "line": 384,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Pretriangulated.distinguished_cocone_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 405,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Pretriangulated.isomorphic_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 390,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.Pretriangulated.rotate_distinguished_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 429,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.distinguished_iff_iso_trianglehOfDegreewiseSplit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/DegreewiseSplit.lean",
+  "kind": "lemma",
+  "line": 248,
+  "labels": [
+   "thm:triangles-of-degreewise-split-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.homologyFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.homologyFunctorFactors",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 211,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.homotopyEquivOfIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.isZero_quotient_obj_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "cor:contractible-cones",
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.isoOfHomotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 143,
+  "labels": [
+   "thm:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.mappingConeCompTriangleh_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Triangulated.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.mappingCone_triangleh_distinguished",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean",
+  "kind": "lemma",
+  "line": 491,
+  "labels": [
+   "cor:contractible-cones",
+   "thm:homotopy-category-is-triangulated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.mem_subcategoryAcyclic_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "thm:acyclic-complexes-in-the-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.plus",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "def:bounded-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.quasiIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Localization.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "thm:acyclic-complexes-in-the-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.quasiIso_eq_trW_subcategoryAcyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "thm:acyclic-complexes-in-the-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:homotopy-category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.quotient_map_mem_quasiIso_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Localization.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "thm:acyclic-complexes-in-the-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.quotient_obj_mem_subcategoryAcyclic_iff_acyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:acyclic-complexes-in-the-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyCategory.subcategoryAcyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "thm:acyclic-complexes-in-the-homotopy-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomotopyEquiv",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
   "kind": "structure",
   "line": 692,
   "labels": [
-   "def:chain-homotopy"
+   "def:chain-homotopy",
+   "def:homotopy-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyEquiv.quasiIso_hom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "instance",
+  "line": 346,
+  "labels": [
+   "prop:homotopies-of-complexes"
   ],
   "sha256": null,
   "group": 2,
@@ -216209,6 +218517,19 @@
   "line": 352,
   "labels": [
    "thm:holley"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "homotopic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCategory.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:homotopy-category-of-complexes"
   ],
   "sha256": null,
   "group": 2,
