@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17707 | 5994 | 0 | 23701 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 17756 | 6028 | 0 | 23784 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -193,6 +193,7 @@ group.
 | `AddCircle.equivAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 512 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.equivIco` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 318 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.ergodic_add_right` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/AddCircleAdd.lean`, line 35 | `ex:eigenvalues-on-the-circle`, `ex:ergodic-maps` | Mathlib |  |
+| `AddCircle.ergodic_nsmul` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/AddCircle.lean`, line 162 | `cor:doubling-map-and-bernoulli-shift` | Mathlib |  |
 | `AddCircle.ergodic_zsmul` | Mathlib | theorem | `Mathlib/Dynamics/Ergodic/AddCircle.lean`, line 143 | `ex:eigenvalues-on-the-circle` | Mathlib |  |
 | `AddCircle.exists_norm_eq_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 199 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.exists_norm_nsmul_le` | Mathlib | lemma | `Mathlib/NumberTheory/WellApproximable.lean`, line 357 | `prop:dirichlet-returns-of-rotations` | Mathlib |  |
@@ -205,6 +206,7 @@ group.
 | `AddCircle.intervalIntegral_preimage` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/IntervalIntegral/Periodic.lean`, line 204 | `prop:integrals-of-periodic-functions` | Mathlib |  |
 | `AddCircle.isAddFundamentalDomain_of_ae_ball` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/AddCircle.lean`, line 57 | `ex:rotations-of-finite-order` | Mathlib |  |
 | `AddCircle.isAddQuotientCoveringMap_coe` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 30 | `ex:quotient-covering-maps` | Mathlib |  |
+| `AddCircle.isAddQuotientCoveringMap_nsmul_of_ne_zero` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 78 | `prop:properties-of-the-doubling-map` | Mathlib |  |
 | `AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 72 | `ex:quotient-covering-maps` | Mathlib |  |
 | `AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div` | Mathlib | lemma | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 679 | `prop:circle-torsion`, `thm:dense-or-finite-orbits` | Mathlib |  |
 | `AddCircle.le_add_order_smul_norm_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 207 | `prop:circle-torsion` | Mathlib |  |
@@ -216,7 +218,7 @@ group.
 | `AddCircle.norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 70 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.norm_half_period_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 104 | `prop:circle-metric` | Mathlib |  |
 | `AddCircle.norm_le_half_period` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 96 | `prop:circle-metric` | Mathlib |  |
-| `AddCircle.nsmul_eq_zero_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 636 | `prop:circle-torsion`, `prop:gaps-of-finite-orbits`, `thm:orbits-of-rational-rotations` | Mathlib |  |
+| `AddCircle.nsmul_eq_zero_iff` | Mathlib | theorem | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 636 | `prop:circle-torsion`, `prop:gaps-of-finite-orbits`, `thm:orbits-of-rational-rotations`, `thm:periodic-points-of-the-doubling-map` | Mathlib |  |
 | `AddCircle.openPartialHomeomorphCoe` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 445 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.pathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Instances/AddCircle/Real.lean`, line 32 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.toCircle_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 386 | `prop:rules-for-circle-rotations`, `thm:circle-isomorphism` | Mathlib |  |
@@ -1916,14 +1918,57 @@ group.
 | `Circle.isPathConnected_compl_singleton` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 305 | `prop:circle-cut-points` | Mathlib |  |
 | `Circle.isQuotientCoveringMap_zpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 498 | `ex:covering-maps` | Mathlib |  |
 | `Circle.not_isPreconnected_compl_pair` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 320 | `prop:circle-cut-points` | Mathlib |  |
-| `CircleDeg1Lift` | Mathlib | structure | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 129 | `ex:translation-number` | Mathlib |  |
-| `CircleDeg1Lift.dist_map_map_zero_lt` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 449 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift` | Mathlib | structure | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 129 | `def:monotone-degree-one-map`, `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.continuous_iff_surjective` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 481 | `prop:continuous-degree-one-maps` | Mathlib |  |
+| `CircleDeg1Lift.dist_map_map_zero_lt` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 449 | `ex:translation-number`, `prop:rules-for-degree-one-maps` | Mathlib |  |
 | `CircleDeg1Lift.dist_map_zero_translationNumber_le` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 592 | `ex:translation-number` | Mathlib |  |
-| `CircleDeg1Lift.tendsto_translationNumber` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 685 | `ex:translation-number` | Mathlib |  |
-| `CircleDeg1Lift.translationNumber` | Mathlib | def | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 550 | `ex:translation-number` | Mathlib |  |
-| `CircleDeg1Lift.translationNumber_eq_of_semiconj` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 623 | `thm:conjugate-circle-rotations` | Mathlib |  |
-| `CircleDeg1Lift.translationNumber_of_eq_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 728 | `ex:translation-number` | Mathlib |  |
-| `CircleDeg1Lift.translationNumber_translate` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 699 | `ex:translation-number`, `thm:conjugate-circle-rotations` | Mathlib |  |
+| `CircleDeg1Lift.dist_pow_map_zero_mul_translationNumber_le` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 664 | `prop:displacement-bound` | Mathlib |  |
+| `CircleDeg1Lift.exists_eq_add_translationNumber` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 798 | `thm:point-moved-by-the-translation-number` | Mathlib |  |
+| `CircleDeg1Lift.isUnit_iff_bijective` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 223 | `ex:translation-number`, `prop:continuous-degree-one-maps` | Mathlib |  |
+| `CircleDeg1Lift.iterate_mono` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 383 | `prop:rules-for-degree-one-maps` | Mathlib |  |
+| `CircleDeg1Lift.iterate_pos_eq_iff` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 519 | `prop:iterates-and-integral-translations` | Mathlib |  |
+| `CircleDeg1Lift.iterate_pos_le_iff` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 509 | `prop:iterates-and-integral-translations` | Mathlib |  |
+| `CircleDeg1Lift.iterate_pos_lt_iff` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 514 | `prop:iterates-and-integral-translations` | Mathlib |  |
+| `CircleDeg1Lift.le_iterate_pos_iff` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 524 | `prop:iterates-and-integral-translations` | Mathlib |  |
+| `CircleDeg1Lift.le_map_map_zero` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 430 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.le_translationNumber_of_add_int_le` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 718 | `prop:translation-number-and-integers` | Mathlib |  |
+| `CircleDeg1Lift.le_translationNumber_of_add_le` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 707 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.lt_iterate_pos_iff` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 528 | `prop:iterates-and-integral-translations` | Mathlib |  |
+| `CircleDeg1Lift.lt_map_of_int_lt_translationNumber` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 756 | `cor:integral-translation-numbers`, `prop:translation-number-and-integers` | Mathlib |  |
+| `CircleDeg1Lift.lt_translationNumber_of_forall_add_lt` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 787 | `cor:integral-translation-numbers`, `cor:strict-bounds-for-the-displacement` | Mathlib |  |
+| `CircleDeg1Lift.map_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 320 | `prop:rules-for-degree-one-maps` | Mathlib |  |
+| `CircleDeg1Lift.map_fract_sub_fract_eq` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 342 | `prop:rules-for-degree-one-maps` | Mathlib |  |
+| `CircleDeg1Lift.map_lt_add_floor_translationNumber_add_one` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 744 | `prop:displacement-bound` | Mathlib |  |
+| `CircleDeg1Lift.map_lt_add_translationNumber_add_one` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 751 | `prop:displacement-bound` | Mathlib |  |
+| `CircleDeg1Lift.map_lt_of_translationNumber_lt_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 738 | `cor:integral-translation-numbers`, `prop:translation-number-and-integers` | Mathlib |  |
+| `CircleDeg1Lift.map_map_zero_le` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 406 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 887 | `prop:semiconjugacies-to-an-invertible-map`, `thm:semiconjugacy-with-a-translation` | Mathlib |  |
+| `CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 832 | `thm:actions-with-equal-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.tendsto_translationNumber` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 685 | `ex:translation-number`, `thm:existence-of-the-translation-number` | Mathlib |  |
+| `CircleDeg1Lift.tendsto_translation_number₀` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 680 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.toOrderIso` | Mathlib | def | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 200 | `prop:continuous-degree-one-maps` | Mathlib |  |
+| `CircleDeg1Lift.translate` | Mathlib | def | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 257 | `def:monotone-degree-one-map` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber` | Mathlib | def | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 550 | `def:translation-number`, `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_conj_eq` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 655 | `thm:semiconjugate-maps-have-equal-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_eq_int_iff` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 807 | `cor:integral-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_eq_of_dist_bounded` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 609 | `prop:orbits-at-bounded-distance` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_eq_of_semiconj` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 623 | `prop:semiconjugacies-to-an-invertible-map`, `thm:conjugate-circle-rotations`, `thm:semiconjugate-maps-have-equal-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_eq_of_semiconjBy` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 618 | `thm:semiconjugate-maps-have-equal-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_eq_rat_iff` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 820 | `thm:rational-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_le_ceil_sub` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 735 | `prop:displacement-bound` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_le_of_le_add` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 704 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_le_of_le_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 710 | `prop:translation-number-and-integers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_lt_of_forall_lt_add` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 777 | `cor:integral-translation-numbers`, `cor:strict-bounds-for-the-displacement` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_mono` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 695 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_mul_of_commute` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 627 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_of_eq_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 728 | `ex:translation-number`, `prop:translation-number-and-integers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_of_map_pow_eq_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 765 | `cor:point-moved-by-an-integer` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_one` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 615 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_pow` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 643 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_translate` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 699 | `ex:translation-number`, `prop:rules-for-translation-numbers`, `thm:conjugate-circle-rotations` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_units_inv` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 638 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_zpow` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 650 | `prop:rules-for-translation-numbers` | Mathlib |  |
+| `CircleDeg1Lift.units_semiconj_of_translationNumber_eq` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 867 | `thm:actions-with-equal-translation-numbers` | Mathlib |  |
 | `CircleIntegrable` | Mathlib | def | `Mathlib/MeasureTheory/Integral/CircleIntegral.lean`, line 180 | `def:circle-mean` | Mathlib |  |
 | `ClassGroup` | Mathlib | def | `Mathlib/RingTheory/ClassGroup/Basic.lean`, line 91 | `def:class-group-integral-domain`, `def:ideal-class-group` | Mathlib |  |
 | `ClassGroup.equiv` | Mathlib | def | `Mathlib/RingTheory/ClassGroup/Basic.lean`, line 183 | `def:ideal-class-group` | Mathlib |  |
@@ -12305,6 +12350,7 @@ group.
 | `Real.diam_Ioc` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 739 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.diam_Ioo` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 742 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.diam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 707 | `prop:bounded-real-sets` | Mathlib |  |
+| `Real.digits` | Mathlib | def | `Mathlib/Analysis/Real/OfDigits.lean`, line 113 | `prop:binary-digits-as-itineraries` | Mathlib |  |
 | `Real.dimH_of_nonempty_interior` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffDimension.lean`, line 474 | `prop:hausdorff-dimension` | Mathlib |  |
 | `Real.dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1164 | `ex:metric-spaces` | Mathlib |  |
 | `Real.ediam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 694 | `prop:bounded-real-sets` | Mathlib |  |
@@ -12351,6 +12397,9 @@ group.
 | `Real.norm_circleAverage_le_circleAverage_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/CircleAverage.lean`, line 291 | `prop:rules-for-circle-means` | Mathlib |  |
 | `Real.norm_fourier_le_integral_norm` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 441 | `prop:fourier-rules` | Mathlib |  |
 | `Real.not_summable_one_div_natCast` | Mathlib | theorem | `Mathlib/Analysis/PSeries.lean`, line 355 | `thm:harmonic-series` | Mathlib |  |
+| `Real.ofDigits` | Mathlib | def | `Mathlib/Analysis/Real/OfDigits.lean`, line 67 | `def:binary-expansion-on-the-circle` | Mathlib |  |
+| `Real.ofDigits_digits` | Mathlib | theorem | `Mathlib/Analysis/Real/OfDigits.lean`, line 158 | `prop:binary-digits-as-itineraries` | Mathlib |  |
+| `Real.ofDigits_eq_sum_add_ofDigits` | Mathlib | theorem | `Mathlib/Analysis/Real/OfDigits.lean`, line 87 | `prop:cylinders-and-dyadic-arcs` | Mathlib |  |
 | `Real.pi_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 158 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.range_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 331 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.rank_rat_real` | Mathlib | lemma | `Mathlib/LinearAlgebra/Complex/FiniteDimensional.lean`, line 69 | `ex:reals-over-the-rationals` | Mathlib |  |
@@ -17845,17 +17894,24 @@ group.
 | `AbsoluteValue.rpow_add_le_of_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/AbsoluteValue/Rpow.lean`, line 83 | `thm:ostrowski-rational-numbers` | Tau Ceti |  |
 | `AbsoluteValue.toValuation` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/AbsoluteValue.lean`, line 90 | `prop:absolute-values-and-valuations`, `thm:absolute-values-rational-functions` | Tau Ceti |  |
 | `AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn` | Tau Ceti | theorem | `TauCeti/Analysis/Contour/Curve/UniformApproximation.lean`, line 54 | `prop:path-integral-properties` | Tau Ceti |  |
+| `AddCircle.continuous_of_lift` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Lift.lean`, line 118 | `prop:maps-induced-on-the-circle` | Tau Ceti |  |
 | `AddCircle.denseRange_add_nsmul_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 77 | `thm:circle-dense-subgroups`, `thm:dense-or-finite-orbits` | Tau Ceti |  |
 | `AddCircle.denseRange_nsmul_coe_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 71 | `thm:circle-dense-subgroups` | Tau Ceti |  |
 | `AddCircle.denseRange_nsmul_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 65 | `thm:circle-dense-subgroups` | Tau Ceti |  |
 | `AddCircle.denseRange_nsmul_xor_finite_range` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 97 | `thm:dense-or-finite-orbits` | Tau Ceti |  |
 | `AddCircle.eq_univ_of_isClosed_of_mapsTo_add` | Tau Ceti | theorem | `TauCeti/Dynamics/Rotation/Orbit.lean`, line 88 | `thm:closed-invariant-sets-of-irrational-rotations` | Tau Ceti |  |
+| `AddCircle.exists_continuous_lift` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Lift.lean`, line 126 | `thm:lifts-of-circle-homeomorphisms` | Tau Ceti |  |
+| `AddCircle.exists_forall_eq_add_of_lift` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Lift.lean`, line 135 | `prop:maps-induced-on-the-circle` | Tau Ceti |  |
+| `AddCircle.homeomorphOfLift` | Tau Ceti | def | `TauCeti/Topology/Instances/AddCircle/Lift.lean`, line 219 | `prop:maps-induced-on-the-circle` | Tau Ceti |  |
 | `AddCircle.isAddTorsion_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 694 | `ex:torsion-submodules` | Tau Ceti |  |
 | `AddCircle.isExpansiveFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Flow.lean`, line 106 | `ex:rotation-flow-is-expansive` | Tau Ceti |  |
+| `AddCircle.natCard_torsionBy` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 433 | `prop:properties-of-the-doubling-map` | Tau Ceti |  |
 | `AddCircle.ncard_range_nsmul_coe_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 497 | `thm:orbits-of-rational-rotations` | Tau Ceti |  |
+| `AddCircle.norm_nsmul_of_mul_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Group/AddCircle.lean`, line 76 | `prop:properties-of-the-doubling-map` | Tau Ceti |  |
 | `AddCircle.not_isExpansiveFlow_id` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Flow.lean`, line 117 | `cor:flow-of-the-identity-maps` | Tau Ceti |  |
 | `AddCircle.not_isExpansive_addRight` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive.lean`, line 268 | `prop:expansive-isometries` | Tau Ceti |  |
 | `AddCircle.range_nsmul_coe_rat` | Tau Ceti | theorem | `TauCeti/Algebra/AddCircle.lean`, line 485 | `prop:gaps-of-finite-orbits`, `thm:orbits-of-rational-rotations` | Tau Ceti |  |
+| `AddCircle.strictMono_or_strictAnti_of_lift` | Tau Ceti | theorem | `TauCeti/Topology/Instances/AddCircle/Lift.lean`, line 260 | `thm:lifts-of-circle-homeomorphisms` | Tau Ceti |  |
 | `AddValuation.eq_ofNorm_of_norm_eq_rpow` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 354 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.norm_eq_rpow_neg_ofNorm_of_ne_zero` | Tau Ceti | theorem | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 346 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
 | `AddValuation.ofNorm` | Tau Ceti | def | `TauCeti/RingTheory/Valuation/NormNormalization.lean`, line 195 | `prop:absolute-values-and-valuations` | Tau Ceti |  |
@@ -17979,6 +18035,19 @@ group.
 | `CategoryTheory.Sheaf.isStableUnderBaseChange_epimorphisms_types` | Tau Ceti | instance | `TauCeti/CategoryTheory/Sites/EpiMono.lean`, line 136 | `prop:topos-properties` | Tau Ceti |  |
 | `ChainComplex.projective_cycles_of_projective_homology` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Split.lean`, line 452 | `cor:acyclic-projective-contractible` | Tau Ceti |  |
 | `ChartedSpace.sigma` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Sigma.lean`, line 57 | `prop:smooth-manifold-constructions` | Tau Ceti |  |
+| `Circle.homeomorphDegree` | Tau Ceti | def | `TauCeti/Topology/Circle/Lift.lean`, line 126 | `def:orientation-preserving-circle-homeomorphism` | Tau Ceti |  |
+| `Circle.lift_add_two_pi` | Tau Ceti | theorem | `TauCeti/Topology/Circle/Lift.lean`, line 63 | `def:orientation-preserving-circle-homeomorphism` | Tau Ceti |  |
+| `Circle.strictMono_lift` | Tau Ceti | theorem | `TauCeti/Topology/Circle/Lift.lean`, line 147 | `def:orientation-preserving-circle-homeomorphism` | Tau Ceti |  |
+| `CircleDeg1Lift.exists_isMaxOn_map_sub` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 117 | `thm:point-moved-by-the-translation-number` | Tau Ceti |  |
+| `CircleDeg1Lift.exists_isMinOn_map_sub` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 110 | `thm:point-moved-by-the-translation-number` | Tau Ceti |  |
+| `CircleDeg1Lift.int_lt_translationNumber_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 139 | `cor:integral-translation-numbers` | Tau Ceti |  |
+| `CircleDeg1Lift.isUnit_ofInjective` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 95 | `prop:injective-continuous-maps-of-degree-one`, `thm:lifts-of-circle-homeomorphisms` | Tau Ceti |  |
+| `CircleDeg1Lift.iterate_add_le_iterate` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean`, line 59 | `prop:rules-for-degree-one-maps` | Tau Ceti |  |
+| `CircleDeg1Lift.iterate_eq_add_of_measurePreserving` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/InvariantMeasure.lean`, line 51 | `thm:rational-translation-number-and-invariant-measure` | Tau Ceti |  |
+| `CircleDeg1Lift.translationNumber_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 160 | `cor:integral-translation-numbers` | Tau Ceti |  |
+| `CircleDeg1Lift.translationNumber_lt_int_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 145 | `cor:integral-translation-numbers` | Tau Ceti |  |
+| `CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_left` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean`, line 70 | `prop:strict-comparison-without-continuity`, `thm:strict-comparison-of-translation-numbers` | Tau Ceti |  |
+| `CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_right` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean`, line 91 | `prop:strict-comparison-without-continuity`, `thm:strict-comparison-of-translation-numbers` | Tau Ceti |  |
 | `CliffordAlgebra.basis_eq_prod_map_sort` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/OrthogonalBasis.lean`, line 138 | `prop:clifford-exterior-isomorphism`, `thm:clifford-algebra-basis` | Tau Ceti |  |
 | `CliffordAlgebra.card_cliffordFullCover_realCliffordForm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Lipschitz/FullCover/Real/RankOne.lean`, line 50 | `ex:spin-groups-in-small-dimensions` | Tau Ceti |  |
 | `CliffordAlgebra.card_range_pinToCliffordFullCover_realCliffordForm_one_zero` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/CliffordAlgebra/Pin/LowRank/One.lean`, line 74 | `ex:spin-groups-in-small-dimensions` | Tau Ceti |  |
@@ -18110,6 +18179,7 @@ group.
 | `Continuous.exists_joined_one_mul_mul_star_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 213 | `thm:paths-projections` | Tau Ceti |  |
 | `Continuous.exists_star_mul_self_eq` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean`, line 231 | `lem:close-projections` | Tau Ceti |  |
 | `Continuous.mapsTo_nonwanderingSet` | Tau Ceti | theorem | `TauCeti/Dynamics/NonwanderingSet.lean`, line 140 | `prop:invariance-of-the-non-wandering-set` | Tau Ceti |  |
+| `Continuous.strictMono_of_injective_of_map_add_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean`, line 66 | `prop:injective-continuous-maps-of-degree-one` | Tau Ceti |  |
 | `ContinuousAlternatingMap.alternatizeUncurryFin_smulRight_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Alternating/Wedge/Uncurry.lean`, line 192 | `prop:alternating-sums-of-alternating-maps` | Tau Ceti |  |
 | `ContinuousAlternatingMap.compContinuousAlternatingMap_pairedWedge` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Alternating/Wedge/Basic.lean`, line 339 | `thm:product-of-alternating-maps` | Tau Ceti |  |
 | `ContinuousAlternatingMap.curryLeftTopological_pairedWedge` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Module/Alternating/Wedge/Basic.lean`, line 647 | `prop:contraction-of-alternating-maps` | Tau Ceti |  |
@@ -18636,7 +18706,8 @@ group.
 | `Function.forwardOrbit_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 156 | `prop:finite-forward-orbits` | Tau Ceti |  |
 | `Function.forwardOrbit_eq_insert` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 107 | `prop:finite-forward-orbits` | Tau Ceti |  |
 | `Function.isPreperiodicPt_iff_exists_iterate_add_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 77 | `prop:finite-forward-orbits` | Tau Ceti |  |
-| `Function.isPreperiodicPt_iff_finite_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 153 | `prop:finite-forward-orbits` | Tau Ceti |  |
+| `Function.isPreperiodicPt_iff_finite_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 153 | `prop:finite-forward-orbits`, `prop:finite-orbits-of-the-doubling-map` | Tau Ceti |  |
+| `Function.isPreperiodicPt_pow_iff_isOfFinOrder` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/Preperiodic.lean`, line 253 | `prop:finite-orbits-of-the-doubling-map` | Tau Ceti |  |
 | `Function.mapsTo_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 92 | `prop:flow-orbits` | Tau Ceti |  |
 | `Function.mem_forwardOrbit_iff_exists_lt_ncard` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 161 | `prop:finite-forward-orbits` | Tau Ceti |  |
 | `Function.self_mem_forwardOrbit` | Tau Ceti | theorem | `TauCeti/Dynamics/ForwardOrbit.lean`, line 79 | `prop:flow-orbits` | Tau Ceti |  |
@@ -19220,6 +19291,7 @@ group.
 | `MeasureTheory.Lp.topologicalClosure_span_compLp_toSpanSingleton_eq_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/DenseSpan.lean`, line 235 | `thm:bochner-lp` | Tau Ceti |  |
 | `MeasureTheory.Lp.uniformConvexSpace` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/UniformConvex.lean`, line 244 | `ex:uniformly-convex-spaces` | Tau Ceti |  |
 | `MeasureTheory.Measure.ae_tendsto_average_ball` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Covering/MovingBall.lean`, line 163 | `thm:bochner-lebesgue-points` | Tau Ceti |  |
+| `MeasureTheory.Measure.ergodic_shift_infinitePi_const` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Bernoulli/Shift.lean`, line 64 | `cor:doubling-map-and-bernoulli-shift` | Tau Ceti |  |
 | `MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean`, line 105 | `thm:fundamental-domains-of-properly-discontinuous-actions`, `thm:kleinian-fundamental-domain-existence` | Tau Ceti |  |
 | `MeasureTheory.Measure.isMulLeftInvariant_of_denseRange_zpow` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/TranslationStabilizer.lean`, line 111 | `cor:irrational-rotations-are-uniquely-ergodic`, `thm:rotations-with-dense-powers` | Tau Ceti |  |
 | `MeasureTheory.Measure.mconv_eq_right_of_isMulLeftInvariant` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/InvariantProbabilityMeasure.lean`, line 79 | `ex:convolutions-of-measures` | Tau Ceti |  |
@@ -19309,13 +19381,13 @@ group.
 | `MulAction.exists_dense_orbit` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitive.lean`, line 138 | `thm:dense-forward-orbits-of-maps`, `thm:dense-orbits-of-group-actions`, `thm:points-with-dense-orbits` | Tau Ceti |  |
 | `MulAction.exists_finite_transitions` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitions.lean`, line 38 | `prop:finitely-many-transition-times` | Tau Ceti |  |
 | `MulAction.exists_finite_transitions_of_metric` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitions.lean`, line 78 | `prop:finitely-many-transition-times` | Tau Ceti |  |
-| `MulAction.isGδ_setOf_dense_orbit` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitive.lean`, line 109 | `lem:dense-orbits-gdelta`, `thm:points-with-dense-orbits` | Tau Ceti |  |
+| `MulAction.isGδ_setOf_dense_orbit` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitive.lean`, line 109 | `lem:dense-orbits-gdelta`, `thm:dense-orbits-of-the-doubling-map`, `thm:points-with-dense-orbits` | Tau Ceti |  |
 | `MulAction.isTopologicallyTransitive_of_dense_orbit` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitive.lean`, line 144 | `lem:dense-orbits-gdelta`, `thm:dense-orbits-of-group-actions` | Tau Ceti |  |
 | `MulAction.orbitRel.Quotient.ball_mk` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/Orbit/Quotient.lean`, line 203 | `thm:kleinian-quotient` | Tau Ceti |  |
 | `MulAction.orbitRel.Quotient.dist_mk_mk` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/Orbit/Quotient.lean`, line 186 | `thm:kleinian-quotient` | Tau Ceti |  |
 | `MulAction.orbitRel.Quotient.dist_mk_mk_eq_infDist` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/Orbit/Quotient.lean`, line 180 | `thm:kleinian-quotient` | Tau Ceti |  |
 | `MulAction.orbitRel.Quotient.instPseudoMetricSpace` | Tau Ceti | instance | `TauCeti/Topology/MetricSpace/Orbit/Quotient.lean`, line 159 | `thm:kleinian-quotient` | Tau Ceti |  |
-| `MulAction.setOf_dense_orbit_mem_residual` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitive.lean`, line 126 | `lem:dense-orbits-gdelta`, `thm:dense-forward-orbits-of-maps`, `thm:dense-orbits-of-group-actions`, `thm:points-with-dense-orbits` | Tau Ceti |  |
+| `MulAction.setOf_dense_orbit_mem_residual` | Tau Ceti | theorem | `TauCeti/Dynamics/Transitive.lean`, line 126 | `lem:dense-orbits-gdelta`, `thm:dense-forward-orbits-of-maps`, `thm:dense-orbits-of-group-actions`, `thm:dense-orbits-of-the-doubling-map`, `thm:points-with-dense-orbits` | Tau Ceti |  |
 | `MulChar.gauss_zmod` | Tau Ceti | theorem | `TauCeti/NumberTheory/GaussSum/Canonical.lean`, line 71 | `thm:quadratic-gauss-sum` | Tau Ceti |  |
 | `MultilinearMap.alternatization_domDomCongr` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Alternating/Alternatization.lean`, line 28 | `prop:alternatisation-of-multilinear-maps` | Tau Ceti |  |
 | `MultilinearMap.apply_eq_sum_prod_repr_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Multilinear/Basis.lean`, line 32 | `prop:multilinear-maps-on-bases` | Tau Ceti |  |
@@ -22275,6 +22347,8 @@ group.
 | `TauCeti.abs_sub_div_one_sub_mul_le_pseudoHyperbolicExpr` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Triangle.lean`, line 426 | `prop:pseudo-hyperbolic-distance` | Tau Ceti |  |
 | `TauCeti.absolutelySummingOperators` | Tau Ceti | def | `TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean`, line 433 | `def:absolutely-summing-operator` | Tau Ceti |  |
 | `TauCeti.ad_mem_derivationLieAlgebra` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Derivation/Basic.lean`, line 273 | `prop:commutator-lie-algebra` | Tau Ceti |  |
+| `TauCeti.addCircleDoubleCover` | Tau Ceti | def | `TauCeti/Topology/Covering/AddCircle.lean`, line 51 | `def:doubling-map` | Tau Ceti |  |
+| `TauCeti.addOrderOf_dvd_natAbs_det_of_isPeriodicPt_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 107 | `thm:periodic-points-of-the-doubling-map` | Tau Ceti |  |
 | `TauCeti.add_apply_sub_eq_iff_sub_comp_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Cyclic.lean`, line 154 | `prop:birkhoff-sums-of-coboundaries` | Tau Ceti |  |
 | `TauCeti.admissible_of_mem_wordsOf_sftOneSided` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/FiniteType.lean`, line 181 | `prop:admissible-words`, `thm:nonempty-markov-shifts` | Tau Ceti |  |
 | `TauCeti.ae_eq_ergodicComponentKernel_of_indicator` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 105 | `thm:ergodic-decomposition` | Tau Ceti |  |
@@ -22321,6 +22395,8 @@ group.
 | `TauCeti.bijOn_I_mul_one_add_div_one_sub_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Cayley.lean`, line 322 | `thm:cayley-transform-disc` | Tau Ceti |  |
 | `TauCeti.bijOn_sub_I_div_add_I_upperHalfPlaneSet` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Cayley.lean`, line 304 | `thm:cayley-transform-disc` | Tau Ceti |  |
 | `TauCeti.bilinFormBaseChangeProdIsometry` | Tau Ceti | def | `TauCeti/LinearAlgebra/BilinearForm/BaseChange.lean`, line 628 | `prop:rules-for-tensor-products-of-forms` | Tau Ceti |  |
+| `TauCeti.binaryExpansion` | Tau Ceti | def | `TauCeti/Dynamics/Circle/BinaryExpansion.lean`, line 41 | `def:binary-expansion-on-the-circle` | Tau Ceti |  |
+| `TauCeti.binaryExpansion_surjective` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion.lean`, line 79 | `thm:binary-expansion-semiconjugacy` | Tau Ceti |  |
 | `TauCeti.birkhoffAverage_eq_of_birkhoffSum_eq_nsmul` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Cyclic.lean`, line 62 | `thm:cohomological-equation-on-cycles` | Tau Ceti |  |
 | `TauCeti.birkhoffSum_comp_sub_self_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Basic.lean`, line 61 | `prop:birkhoff-sums-of-coboundaries` | Tau Ceti |  |
 | `TauCeti.birkhoffSum_iterate_birkhoffSum` | Tau Ceti | theorem | `TauCeti/Dynamics/BirkhoffSum/Basic.lean`, line 38 | `prop:birkhoff-sums-semiconjugacies-iterates` | Tau Ceti |  |
@@ -22395,6 +22471,7 @@ group.
 | `TauCeti.continuousOn_fderiv_single_of_contDiffOn` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 344 | `thm:partial-derivatives` | Tau Ceti |  |
 | `TauCeti.continuousOn_hadamardFactor_on` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Hadamard/Convex.lean`, line 52 | `lem:hadamard` | Tau Ceti |  |
 | `TauCeti.continuousOn_integral_ballGreenKernel_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean`, line 222 | `cor:green-representation-ball` | Tau Ceti |  |
+| `TauCeti.continuous_binaryExpansion` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion.lean`, line 55 | `thm:binary-expansion-semiconjugacy` | Tau Ceti |  |
 | `TauCeti.continuous_modularCharacter` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/ModularCharacter.lean`, line 122 | `thm:modular-function` | Tau Ceti |  |
 | `TauCeti.convex_setOf_measurePreserving` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities.lean`, line 106 | `prop:set-of-invariant-probability-measures` | Tau Ceti |  |
 | `TauCeti.convex_stateSpace` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/State/Space.lean`, line 223 | `def:pure-state` | Tau Ceti |  |
@@ -22521,6 +22598,7 @@ group.
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 73 | `thm:direct-method` | Tau Ceti |  |
+| `TauCeti.exists_isPositivelyExpansive_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Toral.lean`, line 97 | `prop:properties-of-the-doubling-map` | Tau Ceti |  |
 | `TauCeti.exists_isSquare_mul_of_integerUnit_residue_not_isSquare` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/SquareClass.lean`, line 238 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.exists_isStarProjection_norm_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Approximate.lean`, line 70 | `lem:almost-projections` | Tau Ceti |  |
 | `TauCeti.exists_jointEigenvector_of_pairwise_commute` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Exists.lean`, line 100 | `thm:commuting-endomorphisms` | Tau Ceti |  |
@@ -22788,6 +22866,7 @@ group.
 | `TauCeti.isExpansiveAction_iterateMulAct_shift_nat` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/Expansive.lean`, line 70 | `prop:one-sided-shifts-are-positively-expansive` | Tau Ceti |  |
 | `TauCeti.isExpansiveAction_zpowers_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive.lean`, line 206 | `prop:expansive-constants` | Tau Ceti |  |
 | `TauCeti.isExpansiveFlow_iff_of_conjugacy` | Tau Ceti | theorem | `TauCeti/Dynamics/Expansive/Flow.lean`, line 78 | `prop:expansive-flows-and-maps` | Tau Ceti |  |
+| `TauCeti.isFactorMap_binaryExpansion` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean`, line 145 | `cor:doubling-map-and-bernoulli-shift` | Tau Ceti |  |
 | `TauCeti.isFactor_groupVonNeumannAlgebra_iff` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean`, line 102 | `thm:icc-factor` | Tau Ceti |  |
 | `TauCeti.isFinite_groupVonNeumannAlgebra` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean`, line 563 | `def:group-von-neumann-algebra`, `thm:icc-factor` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 268 | `thm:fredholm-characterisations` | Tau Ceti |  |
@@ -22934,6 +23013,7 @@ group.
 | `TauCeti.measurableSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 160 | `thm:borel-graph` | Tau Ceti |  |
 | `TauCeti.measurableSet_invariantProbabilities` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/InvariantProbabilities/Measurable.lean`, line 27 | `prop:set-of-invariant-probability-measures` | Tau Ceti |  |
 | `TauCeti.measureOrbitAverage` | Tau Ceti | def | `TauCeti/Dynamics/Ergodic/MeasureOrbitAverage.lean`, line 31 | `def:invariant-probability-measures` | Tau Ceti |  |
+| `TauCeti.measurePreserving_binaryExpansion` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean`, line 125 | `ex:infinite-coin-tossing`, `thm:binary-expansion-and-haar-measure` | Tau Ceti |  |
 | `TauCeti.measure_eq_lintegral_ergodicComponentKernel` | Tau Ceti | theorem | `TauCeti/Probability/Ergodic/Decomposition.lean`, line 113 | `thm:ergodic-decomposition` | Tau Ceti |  |
 | `TauCeti.memBMO_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 280 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.memLp_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 293 | `thm:bessel-kernel` | Tau Ceti |  |
@@ -22990,6 +23070,8 @@ group.
 | `TauCeti.natCard_PGL_fin_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ProjGenLinGroup/Card.lean`, line 86 | `ex:small-linear-groups` | Tau Ceti |  |
 | `TauCeti.natCard_SL_fin_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Card.lean`, line 159 | `ex:small-linear-groups` | Tau Ceti |  |
 | `TauCeti.natCard_algEquiv_dvd_finrank` | Tau Ceti | theorem | `TauCeti/FieldTheory/Galois/FixedField.lean`, line 843 | `thm:galois-characterisations` | Tau Ceti |  |
+| `TauCeti.natCard_fiber_addCircleDoubleCover` | Tau Ceti | theorem | `TauCeti/Topology/Covering/AddCircle.lean`, line 77 | `prop:properties-of-the-doubling-map` | Tau Ceti |  |
+| `TauCeti.natCard_fixedPoints_iterate_toralEndomorphism` | Tau Ceti | theorem | `TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean`, line 91 | `thm:periodic-points-of-the-doubling-map` | Tau Ceti |  |
 | `TauCeti.natCard_frobeniusFixedSubring_of_splits` | Tau Ceti | theorem | `TauCeti/Algebra/CharP/Frobenius/Fixed.lean`, line 257 | `thm:finite-field-subfields` | Tau Ceti |  |
 | `TauCeti.natCard_gal_X_pow_three_sub_two` | Tau Ceti | theorem | `TauCeti/FieldTheory/GaloisGroups/Cubic.lean`, line 277 | `ex:galois-groups` | Tau Ceti |  |
 | `TauCeti.natCard_linearEquiv_eq_natCard_GL` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Card.lean`, line 147 | `thm:orders-of-linear-groups` | Tau Ceti |  |
@@ -23165,6 +23247,7 @@ group.
 | `TauCeti.schattenGauge_two` | Tau Ceti | theorem | `TauCeti/Analysis/OperatorIdeal/Family/Schatten/HilbertSchmidt.lean`, line 31 | `prop:trace-norm` | Tau Ceti |  |
 | `TauCeti.scott_isomorphism` | Tau Ceti | theorem | `TauCeti/ModelTheory/Scott/Isomorphism.lean`, line 92 | `thm:scott` | Tau Ceti |  |
 | `TauCeti.self_mem_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 91 | `thm:dirichlet-domain-half-planes`, `thm:kleinian-dirichlet-domain` | Tau Ceti |  |
+| `TauCeti.semiconj_binaryExpansion` | Tau Ceti | theorem | `TauCeti/Dynamics/Circle/BinaryExpansion.lean`, line 88 | `thm:binary-expansion-semiconjugacy` | Tau Ceti |  |
 | `TauCeti.semiconj_restrictNat` | Tau Ceti | theorem | `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, line 106 | `prop:reading-from-a-coordinate` | Tau Ceti |  |
 | `TauCeti.sep_ball_hyperbolicDist_eq_eq_sphere` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean`, line 549 | `thm:poincare-disc-discs` | Tau Ceti |  |
 | `TauCeti.sep_ball_hyperbolicDist_le_eq_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean`, line 537 | `thm:poincare-disc-discs` | Tau Ceti |  |

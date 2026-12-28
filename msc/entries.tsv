@@ -530,6 +530,9 @@ stem	primary	secondary	note
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 37-dynamical-systems/45-circle-rotations	37E10	37B05 11J04	minimal maps (37B05); approximation of irrational numbers by rational numbers (11J04)
 37-dynamical-systems/46-three-gap-theorem	37E10	11J70 11K06 11B39	continued fractions (11J70); distribution of sequences modulo 1 (11K06); Fibonacci numbers (11B39)
+37-dynamical-systems/61-translation-numbers	37E45	37E10 37C25	maps of the circle (37E10); points that an iterate moves by an integer, which are the lifts of periodic points (37C25)
+37-dynamical-systems/52-rotation-numbers	37E45	37E10 37C25 37A05	maps of the circle (37E10); periodic points (37C25); invariant measures (37A05)
+37-dynamical-systems/53-doubling-map	37E10	37B10 37A05 11A63 11K16	symbolic dynamics (37B10); invariant measures (37A05); binary expansions (11A63); normal numbers (11K16)
 37-dynamical-systems/37-rectangular-lattice-tilings	37B10	03E15 52C22	continuous equivariant tilings
 37-dynamical-systems/38-asymptotic-dimension-monoids	37B02	03E15 20M30 51F30	dimension bounds for commutative actions
 37-dynamical-systems/39-strong-shift-equivalence	37B10	15B48 03D15	deciding strong shift equivalence

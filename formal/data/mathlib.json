@@ -507,6 +507,14 @@
    "start": 35,
    "kind": "theorem"
   },
+  "AddCircle.ergodic_nsmul": {
+   "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
+   "module": "Mathlib.Dynamics.Ergodic.AddCircle",
+   "line": 162,
+   "end": 163,
+   "start": 162,
+   "kind": "theorem"
+  },
   "AddCircle.ergodic_zsmul": {
    "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
    "module": "Mathlib.Dynamics.Ergodic.AddCircle",
@@ -608,6 +616,14 @@
    "line": 30,
    "end": 32,
    "start": 30,
+   "kind": "theorem"
+  },
+  "AddCircle.isAddQuotientCoveringMap_nsmul_of_ne_zero": {
+   "file": "Mathlib/Topology/Covering/AddCircle.lean",
+   "module": "Mathlib.Topology.Covering.AddCircle",
+   "line": 78,
+   "end": 82,
+   "start": 78,
    "kind": "theorem"
   },
   "AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero": {
@@ -14655,6 +14671,14 @@
    "start": 128,
    "kind": "structure"
   },
+  "CircleDeg1Lift.continuous_iff_surjective": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 481,
+   "end": 482,
+   "start": 481,
+   "kind": "theorem"
+  },
   "CircleDeg1Lift.dist_map_map_zero_lt": {
    "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
    "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
@@ -14671,6 +14695,182 @@
    "start": 592,
    "kind": "theorem"
   },
+  "CircleDeg1Lift.dist_pow_map_zero_mul_translationNumber_le": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 664,
+   "end": 666,
+   "start": 664,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.exists_eq_add_translationNumber": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 798,
+   "end": 805,
+   "start": 796,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.isUnit_iff_bijective": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 223,
+   "end": 235,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.iterate_mono": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 383,
+   "end": 384,
+   "start": 383,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.iterate_pos_eq_iff": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 519,
+   "end": 522,
+   "start": 519,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.iterate_pos_le_iff": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 509,
+   "end": 512,
+   "start": 509,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.iterate_pos_lt_iff": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 514,
+   "end": 517,
+   "start": 514,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.le_iterate_pos_iff": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 524,
+   "end": 526,
+   "start": 524,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.le_map_map_zero": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 430,
+   "end": 431,
+   "start": 430,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.le_translationNumber_of_add_int_le": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 718,
+   "end": 721,
+   "start": 718,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.le_translationNumber_of_add_le": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 707,
+   "end": 708,
+   "start": 707,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.lt_iterate_pos_iff": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 528,
+   "end": 530,
+   "start": 528,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.lt_map_of_int_lt_translationNumber": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 756,
+   "end": 757,
+   "start": 756,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.lt_translationNumber_of_forall_add_lt": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 787,
+   "end": 794,
+   "start": 787,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.map_add_int": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 320,
+   "end": 321,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.map_fract_sub_fract_eq": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 342,
+   "end": 343,
+   "start": 341,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.map_lt_add_floor_translationNumber_add_one": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 744,
+   "end": 749,
+   "start": 744,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.map_lt_add_translationNumber_add_one": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 751,
+   "end": 754,
+   "start": 751,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.map_lt_of_translationNumber_lt_int": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 738,
+   "end": 739,
+   "start": 738,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.map_map_zero_le": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 406,
+   "end": 407,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 887,
+   "end": 890,
+   "start": 884,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 832,
+   "end": 862,
+   "start": 825,
+   "kind": "theorem"
+  },
   "CircleDeg1Lift.tendsto_translationNumber": {
    "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
    "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
@@ -14678,6 +14878,30 @@
    "end": 689,
    "start": 683,
    "kind": "theorem"
+  },
+  "CircleDeg1Lift.tendsto_translation_number₀": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 680,
+   "end": 681,
+   "start": 680,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.toOrderIso": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 200,
+   "end": 208,
+   "start": 199,
+   "kind": "def"
+  },
+  "CircleDeg1Lift.translate": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 257,
+   "end": 260,
+   "start": 254,
+   "kind": "def"
   },
   "CircleDeg1Lift.translationNumber": {
    "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
@@ -14687,12 +14911,100 @@
    "start": 547,
    "kind": "def"
   },
+  "CircleDeg1Lift.translationNumber_conj_eq": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 655,
+   "end": 657,
+   "start": 654,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_eq_int_iff": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 807,
+   "end": 814,
+   "start": 807,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_eq_of_dist_bounded": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 609,
+   "end": 612,
+   "start": 609,
+   "kind": "theorem"
+  },
   "CircleDeg1Lift.translationNumber_eq_of_semiconj": {
    "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
    "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
    "line": 623,
    "end": 625,
    "start": 623,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_eq_of_semiconjBy": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 618,
+   "end": 621,
+   "start": 618,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_eq_rat_iff": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 820,
+   "end": 823,
+   "start": 820,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_le_ceil_sub": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 735,
+   "end": 736,
+   "start": 735,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_le_of_le_add": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 704,
+   "end": 705,
+   "start": 704,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_le_of_le_add_int": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 710,
+   "end": 713,
+   "start": 710,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_lt_of_forall_lt_add": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 777,
+   "end": 785,
+   "start": 777,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_mono": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 695,
+   "end": 697,
+   "start": 695,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_mul_of_commute": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 627,
+   "end": 635,
+   "start": 627,
    "kind": "theorem"
   },
   "CircleDeg1Lift.translationNumber_of_eq_add_int": {
@@ -14703,12 +15015,60 @@
    "start": 726,
    "kind": "theorem"
   },
+  "CircleDeg1Lift.translationNumber_of_map_pow_eq_add_int": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 765,
+   "end": 769,
+   "start": 762,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_one": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 615,
+   "end": 616,
+   "start": 614,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_pow": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 643,
+   "end": 647,
+   "start": 642,
+   "kind": "theorem"
+  },
   "CircleDeg1Lift.translationNumber_translate": {
    "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
    "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
    "line": 699,
    "end": 702,
    "start": 699,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_units_inv": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 638,
+   "end": 640,
+   "start": 637,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_zpow": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 650,
+   "end": 652,
+   "start": 649,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.units_semiconj_of_translationNumber_eq": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 867,
+   "end": 874,
+   "start": 864,
    "kind": "theorem"
   },
   "CircleIntegrable": {
@@ -99128,6 +99488,14 @@
    "start": 706,
    "kind": "theorem"
   },
+  "Real.digits": {
+   "file": "Mathlib/Analysis/Real/OfDigits.lean",
+   "module": "Mathlib.Analysis.Real.OfDigits",
+   "line": 113,
+   "end": 114,
+   "start": 111,
+   "kind": "def"
+  },
   "Real.dimH_of_nonempty_interior": {
    "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
    "module": "Mathlib.Topology.MetricSpace.HausdorffDimension",
@@ -99508,6 +99876,30 @@
    "line": 355,
    "end": 356,
    "start": 354,
+   "kind": "theorem"
+  },
+  "Real.ofDigits": {
+   "file": "Mathlib/Analysis/Real/OfDigits.lean",
+   "module": "Mathlib.Analysis.Real.OfDigits",
+   "line": 67,
+   "end": 68,
+   "start": 65,
+   "kind": "def"
+  },
+  "Real.ofDigits_digits": {
+   "file": "Mathlib/Analysis/Real/OfDigits.lean",
+   "module": "Mathlib.Analysis.Real.OfDigits",
+   "line": 158,
+   "end": 163,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "Real.ofDigits_eq_sum_add_ofDigits": {
+   "file": "Mathlib/Analysis/Real/OfDigits.lean",
+   "module": "Mathlib.Analysis.Real.OfDigits",
+   "line": 87,
+   "end": 96,
+   "start": 87,
    "kind": "theorem"
   },
   "Real.pi_pos": {

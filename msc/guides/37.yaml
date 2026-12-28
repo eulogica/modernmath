@@ -218,22 +218,30 @@
       formalism, geodesic flows, and strange attractors.
 37Exx:
   title: Low-dimensional dynamical systems
-  topics: rotations of the circle and the three gap theorem
+  topics: rotations of the circle, rotation numbers, and the doubling map
   description: >-
-    Low-dimensional dynamical systems in ModernMath: the orbits of the rotations of the
-    circle, and the three gap theorem on the arcs between their points.
+    Low-dimensional dynamical systems in ModernMath: homeomorphisms of the circle and their
+    rotation numbers, the three gap theorem, and the doubling map.
   about:
     - >-
       A [rotation of the circle](37-dynamical-systems/45-circle-rotations) moves every point
       by the same angle. If the angle is a rational multiple of the full turn, every orbit is
-      finite; otherwise every orbit is dense in the circle.
+      finite; otherwise every orbit is dense in the circle. By the
+      [three gap theorem](37-dynamical-systems/46-three-gap-theorem) the first points of an
+      orbit, however many are taken, cut the circle into arcs of at most three different
+      lengths.
     - >-
-      By the [three gap theorem](37-dynamical-systems/46-three-gap-theorem) the first points
-      of an orbit of a rotation, however many are taken, cut the circle into arcs of at most
-      three different lengths.
+      A homeomorphism of the circle that preserves the orientation has a
+      [rotation number](37-dynamical-systems/52-rotation-numbers), the average angle by which
+      it turns the points. It is a rational multiple of the full turn if and only if there is
+      a periodic point. To count full turns, one passes to a map of the line that commutes
+      with the translation by 1, and this map has a
+      [translation number](37-dynamical-systems/61-translation-numbers).
     - >-
-      This sub-area is also for maps of the interval, the circle, and trees, periodic orbits,
-      renormalization, homeomorphisms and flows of surfaces, twist maps, and rotation numbers.
+      The [doubling map](37-dynamical-systems/53-doubling-map) sends every point of the circle
+      to the point at twice its angle, and it acts on the binary expansion of the angle by
+      deleting the first digit. This sub-area is also for maps of the interval and of trees,
+      renormalization, homeomorphisms and flows of surfaces, and twist maps.
 37Fxx:
   title: Dynamical systems over complex numbers
   topics: Julia sets, rational maps, and the Mandelbrot set

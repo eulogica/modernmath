@@ -2287,6 +2287,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCircle.ergodic_nsmul",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "cor:doubling-map-and-bernoulli-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle.ergodic_zsmul",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Ergodic/AddCircle.lean",
@@ -2437,6 +2450,19 @@
   "line": 30,
   "labels": [
    "ex:quotient-covering-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.isAddQuotientCoveringMap_nsmul_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/AddCircle.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:properties-of-the-doubling-map"
   ],
   "sha256": null,
   "group": 2,
@@ -2595,7 +2621,8 @@
   "labels": [
    "prop:circle-torsion",
    "prop:gaps-of-finite-orbits",
-   "thm:orbits-of-rational-rotations"
+   "thm:orbits-of-rational-rotations",
+   "thm:periodic-points-of-the-doubling-map"
   ],
   "sha256": null,
   "group": 2,
@@ -24820,7 +24847,21 @@
   "kind": "structure",
   "line": 129,
   "labels": [
+   "def:monotone-degree-one-map",
    "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.continuous_iff_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 481,
+  "labels": [
+   "prop:continuous-degree-one-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -24833,7 +24874,8 @@
   "kind": "theorem",
   "line": 449,
   "labels": [
-   "ex:translation-number"
+   "ex:translation-number",
+   "prop:rules-for-degree-one-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -24853,13 +24895,344 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CircleDeg1Lift.dist_pow_map_zero_mul_translationNumber_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 664,
+  "labels": [
+   "prop:displacement-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.exists_eq_add_translationNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 798,
+  "labels": [
+   "thm:point-moved-by-the-translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.isUnit_iff_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "ex:translation-number",
+   "prop:continuous-degree-one-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.iterate_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "prop:rules-for-degree-one-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.iterate_pos_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "prop:iterates-and-integral-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.iterate_pos_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 509,
+  "labels": [
+   "prop:iterates-and-integral-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.iterate_pos_lt_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "prop:iterates-and-integral-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.le_iterate_pos_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "prop:iterates-and-integral-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.le_map_map_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.le_translationNumber_of_add_int_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 718,
+  "labels": [
+   "prop:translation-number-and-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.le_translationNumber_of_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 707,
+  "labels": [
+   "prop:rules-for-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.lt_iterate_pos_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 528,
+  "labels": [
+   "prop:iterates-and-integral-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.lt_map_of_int_lt_translationNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 756,
+  "labels": [
+   "cor:integral-translation-numbers",
+   "prop:translation-number-and-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.lt_translationNumber_of_forall_add_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 787,
+  "labels": [
+   "cor:integral-translation-numbers",
+   "cor:strict-bounds-for-the-displacement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.map_add_int",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "prop:rules-for-degree-one-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.map_fract_sub_fract_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "prop:rules-for-degree-one-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.map_lt_add_floor_translationNumber_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 744,
+  "labels": [
+   "prop:displacement-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.map_lt_add_translationNumber_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 751,
+  "labels": [
+   "prop:displacement-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.map_lt_of_translationNumber_lt_int",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 738,
+  "labels": [
+   "cor:integral-translation-numbers",
+   "prop:translation-number-and-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.map_map_zero_le",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 887,
+  "labels": [
+   "prop:semiconjugacies-to-an-invertible-map",
+   "thm:semiconjugacy-with-a-translation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 832,
+  "labels": [
+   "thm:actions-with-equal-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CircleDeg1Lift.tendsto_translationNumber",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
   "kind": "theorem",
   "line": 685,
   "labels": [
+   "ex:translation-number",
+   "thm:existence-of-the-translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.tendsto_translation_number₀",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 680,
+  "labels": [
    "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.toOrderIso",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "prop:continuous-degree-one-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translate",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "def",
+  "line": 257,
+  "labels": [
+   "def:monotone-degree-one-map"
   ],
   "sha256": null,
   "group": 2,
@@ -24872,7 +25245,47 @@
   "kind": "def",
   "line": 550,
   "labels": [
+   "def:translation-number",
    "ex:translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_conj_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 655,
+  "labels": [
+   "thm:semiconjugate-maps-have-equal-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_eq_int_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 807,
+  "labels": [
+   "cor:integral-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_eq_of_dist_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 609,
+  "labels": [
+   "prop:orbits-at-bounded-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -24885,7 +25298,114 @@
   "kind": "theorem",
   "line": 623,
   "labels": [
-   "thm:conjugate-circle-rotations"
+   "prop:semiconjugacies-to-an-invertible-map",
+   "thm:conjugate-circle-rotations",
+   "thm:semiconjugate-maps-have-equal-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_eq_of_semiconjBy",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 618,
+  "labels": [
+   "thm:semiconjugate-maps-have-equal-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_eq_rat_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 820,
+  "labels": [
+   "thm:rational-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_le_ceil_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 735,
+  "labels": [
+   "prop:displacement-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_le_of_le_add",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 704,
+  "labels": [
+   "prop:rules-for-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_le_of_le_add_int",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 710,
+  "labels": [
+   "prop:translation-number-and-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_lt_of_forall_lt_add",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 777,
+  "labels": [
+   "cor:integral-translation-numbers",
+   "cor:strict-bounds-for-the-displacement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 695,
+  "labels": [
+   "prop:rules-for-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_mul_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 627,
+  "labels": [
+   "prop:rules-for-translation-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -24898,7 +25418,47 @@
   "kind": "theorem",
   "line": 728,
   "labels": [
-   "ex:translation-number"
+   "ex:translation-number",
+   "prop:translation-number-and-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_of_map_pow_eq_add_int",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 765,
+  "labels": [
+   "cor:point-moved-by-an-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_one",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 615,
+  "labels": [
+   "prop:rules-for-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 643,
+  "labels": [
+   "prop:rules-for-translation-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -24912,7 +25472,47 @@
   "line": 699,
   "labels": [
    "ex:translation-number",
+   "prop:rules-for-translation-numbers",
    "thm:conjugate-circle-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_units_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 638,
+  "labels": [
+   "prop:rules-for-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 650,
+  "labels": [
+   "prop:rules-for-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CircleDeg1Lift.units_semiconj_of_translationNumber_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+  "kind": "theorem",
+  "line": 867,
+  "labels": [
+   "thm:actions-with-equal-translation-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -160687,6 +161287,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.digits",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/OfDigits.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "prop:binary-digits-as-itineraries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.dimH_of_nonempty_interior",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/HausdorffDimension.lean",
@@ -161281,6 +161894,45 @@
   "line": 355,
   "labels": [
    "thm:harmonic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.ofDigits",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/OfDigits.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:binary-expansion-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.ofDigits_digits",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/OfDigits.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:binary-digits-as-itineraries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.ofDigits_eq_sum_add_ofDigits",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Real/OfDigits.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:cylinders-and-dyadic-arcs"
   ],
   "sha256": null,
   "group": 2,
@@ -233161,6 +233813,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.continuous_of_lift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:maps-induced-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.denseRange_add_nsmul_iff",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
@@ -233227,6 +233892,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.exists_continuous_lift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:lifts-of-circle-homeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.exists_forall_eq_add_of_lift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:maps-induced-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.homeomorphOfLift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+  "kind": "def",
+  "line": 219,
+  "labels": [
+   "prop:maps-induced-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.isAddTorsion_rat",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AddCircle.lean",
@@ -233253,6 +233957,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AddCircle.natCard_torsionBy",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AddCircle.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "prop:properties-of-the-doubling-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AddCircle.ncard_range_nsmul_coe_rat",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AddCircle.lean",
@@ -233260,6 +233977,19 @@
   "line": 497,
   "labels": [
    "thm:orbits-of-rational-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.norm_nsmul_of_mul_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Group/AddCircle.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:properties-of-the-doubling-map"
   ],
   "sha256": null,
   "group": 2,
@@ -233300,6 +234030,19 @@
   "labels": [
    "prop:gaps-of-finite-orbits",
    "thm:orbits-of-rational-rotations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AddCircle.strictMono_or_strictAnti_of_lift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:lifts-of-circle-homeomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -234901,6 +235644,178 @@
   "line": 57,
   "labels": [
    "prop:smooth-manifold-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Circle.homeomorphDegree",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Circle/Lift.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "def:orientation-preserving-circle-homeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Circle.lift_add_two_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Circle/Lift.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "def:orientation-preserving-circle-homeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Circle.strictMono_lift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Circle/Lift.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "def:orientation-preserving-circle-homeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.exists_isMaxOn_map_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:point-moved-by-the-translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.exists_isMinOn_map_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:point-moved-by-the-translation-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.int_lt_translationNumber_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "cor:integral-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.isUnit_ofInjective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:injective-continuous-maps-of-degree-one",
+   "thm:lifts-of-circle-homeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.iterate_add_le_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:rules-for-degree-one-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.iterate_eq_add_of_measurePreserving",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/InvariantMeasure.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:rational-translation-number-and-invariant-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "cor:integral-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_lt_int_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "cor:integral-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_left",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:strict-comparison-without-continuity",
+   "thm:strict-comparison-of-translation-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_right",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:strict-comparison-without-continuity",
+   "thm:strict-comparison-of-translation-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -236616,6 +237531,19 @@
   "line": 140,
   "labels": [
    "prop:invariance-of-the-non-wandering-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Continuous.strictMono_of_injective_of_map_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:injective-continuous-maps-of-degree-one"
   ],
   "sha256": null,
   "group": 2,
@@ -243508,7 +244436,21 @@
   "kind": "theorem",
   "line": 153,
   "labels": [
-   "prop:finite-forward-orbits"
+   "prop:finite-forward-orbits",
+   "prop:finite-orbits-of-the-doubling-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Function.isPreperiodicPt_pow_iff_isOfFinOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:finite-orbits-of-the-doubling-map"
   ],
   "sha256": null,
   "group": 2,
@@ -251134,6 +252076,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.ergodic_shift_infinitePi_const",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Shift.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "cor:doubling-map-and-bernoulli-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean",
@@ -252310,6 +253265,7 @@
   "line": 109,
   "labels": [
    "lem:dense-orbits-gdelta",
+   "thm:dense-orbits-of-the-doubling-map",
    "thm:points-with-dense-orbits"
   ],
   "sha256": null,
@@ -252392,6 +253348,7 @@
    "lem:dense-orbits-gdelta",
    "thm:dense-forward-orbits-of-maps",
    "thm:dense-orbits-of-group-actions",
+   "thm:dense-orbits-of-the-doubling-map",
    "thm:points-with-dense-orbits"
   ],
   "sha256": null,
@@ -291070,6 +292027,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.addCircleDoubleCover",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Covering/AddCircle.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:doubling-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.addOrderOf_dvd_natAbs_det_of_isPeriodicPt_toralEndomorphism",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:periodic-points-of-the-doubling-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.add_apply_sub_eq_iff_sub_comp_eq",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
@@ -291664,6 +292647,32 @@
   "line": 628,
   "labels": [
    "prop:rules-for-tensor-products-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.binaryExpansion",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:binary-expansion-on-the-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.binaryExpansion_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:binary-expansion-semiconjugacy"
   ],
   "sha256": null,
   "group": 2,
@@ -292630,6 +293639,19 @@
   "line": 222,
   "labels": [
    "cor:green-representation-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.continuous_binaryExpansion",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:binary-expansion-semiconjugacy"
   ],
   "sha256": null,
   "group": 2,
@@ -294274,6 +295296,19 @@
   "line": 73,
   "labels": [
    "thm:direct-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isPositivelyExpansive_toralEndomorphism",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Expansive/Toral.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:properties-of-the-doubling-map"
   ],
   "sha256": null,
   "group": 2,
@@ -297764,6 +298799,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isFactorMap_binaryExpansion",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "cor:doubling-map-and-bernoulli-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFactor_groupVonNeumannAlgebra_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean",
@@ -299673,6 +300721,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurePreserving_binaryExpansion",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "ex:infinite-coin-tossing",
+   "thm:binary-expansion-and-haar-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measure_eq_lintegral_ergodicComponentKernel",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
@@ -300398,6 +301460,32 @@
   "line": 843,
   "labels": [
    "thm:galois-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.natCard_fiber_addCircleDoubleCover",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Covering/AddCircle.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:properties-of-the-doubling-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.natCard_fixedPoints_iterate_toralEndomorphism",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:periodic-points-of-the-doubling-map"
   ],
   "sha256": null,
   "group": 2,
@@ -302686,6 +303774,19 @@
   "labels": [
    "thm:dirichlet-domain-half-planes",
    "thm:kleinian-dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.semiconj_binaryExpansion",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:binary-expansion-semiconjugacy"
   ],
   "sha256": null,
   "group": 2,

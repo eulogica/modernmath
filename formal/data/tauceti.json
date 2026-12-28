@@ -67,6 +67,14 @@
    "start": 51,
    "kind": "theorem"
   },
+  "AddCircle.continuous_of_lift": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Lift",
+   "line": 118,
+   "end": 121,
+   "start": 117,
+   "kind": "theorem"
+  },
   "AddCircle.denseRange_add_nsmul_iff": {
    "file": "TauCeti/Dynamics/Rotation/Orbit.lean",
    "module": "TauCeti.Dynamics.Rotation.Orbit",
@@ -107,6 +115,30 @@
    "start": 86,
    "kind": "theorem"
   },
+  "AddCircle.exists_continuous_lift": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Lift",
+   "line": 126,
+   "end": 131,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "AddCircle.exists_forall_eq_add_of_lift": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Lift",
+   "line": 135,
+   "end": 140,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "AddCircle.homeomorphOfLift": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Lift",
+   "line": 219,
+   "end": 222,
+   "start": 217,
+   "kind": "def"
+  },
   "AddCircle.isAddTorsion_rat": {
    "file": "TauCeti/Algebra/AddCircle.lean",
    "module": "TauCeti.Algebra.AddCircle",
@@ -123,12 +155,28 @@
    "start": 104,
    "kind": "theorem"
   },
+  "AddCircle.natCard_torsionBy": {
+   "file": "TauCeti/Algebra/AddCircle.lean",
+   "module": "TauCeti.Algebra.AddCircle",
+   "line": 433,
+   "end": 437,
+   "start": 431,
+   "kind": "theorem"
+  },
   "AddCircle.ncard_range_nsmul_coe_rat": {
    "file": "TauCeti/Algebra/AddCircle.lean",
    "module": "TauCeti.Algebra.AddCircle",
    "line": 497,
    "end": 500,
    "start": 495,
+   "kind": "theorem"
+  },
+  "AddCircle.norm_nsmul_of_mul_norm_le": {
+   "file": "TauCeti/Analysis/Normed/Group/AddCircle.lean",
+   "module": "TauCeti.Analysis.Normed.Group.AddCircle",
+   "line": 76,
+   "end": 84,
+   "start": 74,
    "kind": "theorem"
   },
   "AddCircle.not_isExpansiveFlow_id": {
@@ -153,6 +201,14 @@
    "line": 485,
    "end": 493,
    "start": 483,
+   "kind": "theorem"
+  },
+  "AddCircle.strictMono_or_strictAnti_of_lift": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Lift.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Lift",
+   "line": 260,
+   "end": 309,
+   "start": 257,
    "kind": "theorem"
   },
   "AddValuation.eq_ofNorm_of_norm_eq_rpow": {
@@ -1141,6 +1197,110 @@
    "end": 61,
    "start": 55,
    "kind": "instance"
+  },
+  "Circle.homeomorphDegree": {
+   "file": "TauCeti/Topology/Circle/Lift.lean",
+   "module": "TauCeti.Topology.Circle.Lift",
+   "line": 126,
+   "end": 136,
+   "start": 124,
+   "kind": "def"
+  },
+  "Circle.lift_add_two_pi": {
+   "file": "TauCeti/Topology/Circle/Lift.lean",
+   "module": "TauCeti.Topology.Circle.Lift",
+   "line": 63,
+   "end": 74,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Circle.strictMono_lift": {
+   "file": "TauCeti/Topology/Circle/Lift.lean",
+   "module": "TauCeti.Topology.Circle.Lift",
+   "line": 147,
+   "end": 159,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.exists_isMaxOn_map_sub": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
+   "line": 117,
+   "end": 121,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.exists_isMinOn_map_sub": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
+   "line": 110,
+   "end": 114,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.int_lt_translationNumber_iff": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
+   "line": 139,
+   "end": 141,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.isUnit_ofInjective": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
+   "line": 95,
+   "end": 98,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.iterate_add_le_iterate": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Comparison",
+   "line": 59,
+   "end": 65,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.iterate_eq_add_of_measurePreserving": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/InvariantMeasure.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.InvariantMeasure",
+   "line": 51,
+   "end": 73,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_eq_zero_iff": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
+   "line": 160,
+   "end": 161,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_lt_int_iff": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
+   "line": 145,
+   "end": 147,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_left": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Comparison",
+   "line": 70,
+   "end": 86,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_right": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Comparison.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Comparison",
+   "line": 91,
+   "end": 109,
+   "start": 88,
+   "kind": "theorem"
   },
   "CliffordAlgebra.basis_eq_prod_map_sort": {
    "file": "TauCeti/LinearAlgebra/CliffordAlgebra/OrthogonalBasis.lean",
@@ -2188,6 +2348,14 @@
    "line": 140,
    "end": 142,
    "start": 139,
+   "kind": "theorem"
+  },
+  "Continuous.strictMono_of_injective_of_map_add_one": {
+   "file": "TauCeti/Dynamics/Circle/RotationNumber/Displacement.lean",
+   "module": "TauCeti.Dynamics.Circle.RotationNumber.Displacement",
+   "line": 66,
+   "end": 71,
+   "start": 64,
    "kind": "theorem"
   },
   "ContinuousAlternatingMap.alternatizeUncurryFin_smulRight_apply": {
@@ -6404,6 +6572,14 @@
    "line": 153,
    "end": 168,
    "start": 152,
+   "kind": "theorem"
+  },
+  "Function.isPreperiodicPt_pow_iff_isOfFinOrder": {
+   "file": "TauCeti/Dynamics/PeriodicPts/Preperiodic.lean",
+   "module": "TauCeti.Dynamics.PeriodicPts.Preperiodic",
+   "line": 253,
+   "end": 261,
+   "start": 251,
    "kind": "theorem"
   },
   "Function.mapsTo_forwardOrbit": {
@@ -11071,6 +11247,14 @@
    "line": 163,
    "end": 171,
    "start": 158,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Measure.ergodic_shift_infinitePi_const": {
+   "file": "TauCeti/Probability/Ergodic/Bernoulli/Shift.lean",
+   "module": "TauCeti.Probability.Ergodic.Bernoulli.Shift",
+   "line": 64,
+   "end": 74,
+   "start": 62,
    "kind": "theorem"
   },
   "MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul": {
@@ -35516,6 +35700,22 @@
    "start": 271,
    "kind": "theorem"
   },
+  "TauCeti.addCircleDoubleCover": {
+   "file": "TauCeti/Topology/Covering/AddCircle.lean",
+   "module": "TauCeti.Topology.Covering.AddCircle",
+   "line": 51,
+   "end": 52,
+   "start": 50,
+   "kind": "def"
+  },
+  "TauCeti.addOrderOf_dvd_natAbs_det_of_isPeriodicPt_toralEndomorphism": {
+   "file": "TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean",
+   "module": "TauCeti.Dynamics.PeriodicPts.ToralEndomorphism",
+   "line": 107,
+   "end": 113,
+   "start": 104,
+   "kind": "theorem"
+  },
   "TauCeti.add_apply_sub_eq_iff_sub_comp_eq": {
    "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
    "module": "TauCeti.Dynamics.BirkhoffSum.Cyclic",
@@ -35883,6 +36083,22 @@
    "end": 640,
    "start": 626,
    "kind": "def"
+  },
+  "TauCeti.binaryExpansion": {
+   "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+   "module": "TauCeti.Dynamics.Circle.BinaryExpansion",
+   "line": 41,
+   "end": 42,
+   "start": 40,
+   "kind": "def"
+  },
+  "TauCeti.binaryExpansion_surjective": {
+   "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+   "module": "TauCeti.Dynamics.Circle.BinaryExpansion",
+   "line": 79,
+   "end": 85,
+   "start": 78,
+   "kind": "theorem"
   },
   "TauCeti.birkhoffAverage_eq_of_birkhoffSum_eq_nsmul": {
    "file": "TauCeti/Dynamics/BirkhoffSum/Cyclic.lean",
@@ -36474,6 +36690,14 @@
    "line": 222,
    "end": 228,
    "start": 219,
+   "kind": "theorem"
+  },
+  "TauCeti.continuous_binaryExpansion": {
+   "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+   "module": "TauCeti.Dynamics.Circle.BinaryExpansion",
+   "line": 55,
+   "end": 57,
+   "start": 54,
    "kind": "theorem"
   },
   "TauCeti.continuous_modularCharacter": {
@@ -37482,6 +37706,14 @@
    "line": 73,
    "end": 88,
    "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isPositivelyExpansive_toralEndomorphism": {
+   "file": "TauCeti/Dynamics/Expansive/Toral.lean",
+   "module": "TauCeti.Dynamics.Expansive.Toral",
+   "line": 97,
+   "end": 112,
+   "start": 94,
    "kind": "theorem"
   },
   "TauCeti.exists_isSquare_mul_of_integerUnit_residue_not_isSquare": {
@@ -39623,6 +39855,14 @@
    "start": 77,
    "kind": "theorem"
   },
+  "TauCeti.isFactorMap_binaryExpansion": {
+   "file": "TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean",
+   "module": "TauCeti.Dynamics.Circle.BinaryExpansion.Haar",
+   "line": 145,
+   "end": 148,
+   "start": 142,
+   "kind": "theorem"
+  },
   "TauCeti.isFactor_groupVonNeumannAlgebra_iff": {
    "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Factor.lean",
    "module": "TauCeti.Analysis.VonNeumannAlgebra.Group.Factor",
@@ -40791,6 +41031,14 @@
    "start": 30,
    "kind": "def"
   },
+  "TauCeti.measurePreserving_binaryExpansion": {
+   "file": "TauCeti/Dynamics/Circle/BinaryExpansion/Haar.lean",
+   "module": "TauCeti.Dynamics.Circle.BinaryExpansion.Haar",
+   "line": 125,
+   "end": 140,
+   "start": 123,
+   "kind": "theorem"
+  },
   "TauCeti.measure_eq_lintegral_ergodicComponentKernel": {
    "file": "TauCeti/Probability/Ergodic/Decomposition.lean",
    "module": "TauCeti.Probability.Ergodic.Decomposition",
@@ -41237,6 +41485,22 @@
    "line": 843,
    "end": 850,
    "start": 842,
+   "kind": "theorem"
+  },
+  "TauCeti.natCard_fiber_addCircleDoubleCover": {
+   "file": "TauCeti/Topology/Covering/AddCircle.lean",
+   "module": "TauCeti.Topology.Covering.AddCircle",
+   "line": 77,
+   "end": 81,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "TauCeti.natCard_fixedPoints_iterate_toralEndomorphism": {
+   "file": "TauCeti/Dynamics/PeriodicPts/ToralEndomorphism.lean",
+   "module": "TauCeti.Dynamics.PeriodicPts.ToralEndomorphism",
+   "line": 91,
+   "end": 93,
+   "start": 87,
    "kind": "theorem"
   },
   "TauCeti.natCard_frobeniusFixedSubring_of_splits": {
@@ -42637,6 +42901,14 @@
    "line": 91,
    "end": 92,
    "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.semiconj_binaryExpansion": {
+   "file": "TauCeti/Dynamics/Circle/BinaryExpansion.lean",
+   "module": "TauCeti.Dynamics.Circle.BinaryExpansion",
+   "line": 88,
+   "end": 104,
+   "start": 87,
    "kind": "theorem"
   },
   "TauCeti.semiconj_restrictNat": {

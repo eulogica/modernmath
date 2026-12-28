@@ -3405,3 +3405,435 @@ cor:weak-specification-from-long-segments:
     note: >-
       For a pseudometric space and an arbitrary real number L.
     checked: 2026-12-27
+
+# Translation numbers, rotation numbers, and the doubling map (pages 61, 52, and 53, 28 December 2026).
+
+# 61-translation-numbers
+
+def:monotone-degree-one-map:
+  - decl: [CircleDeg1Lift, CircleDeg1Lift.translate]
+    match: definition
+    note: >-
+      An element of the structure CircleDeg1Lift is a monotone map f : ℝ → ℝ with f (x + 1) = f x + 1;
+      it need not be continuous. These maps form a monoid under composition, with the order f ≤ g of the
+      page. The set 𝓗 has no name in Mathlib: its elements are the units of the monoid
+      (Proposition~\ref{prop:continuous-degree-one-maps}(2)). The second declaration is a homomorphism from
+      Multiplicative ℝ to the group of the units, whose value at a is the map x ↦ a + x, that is, T_a. The
+      displacement has no name. A semiconjugacy is an element H with Function.Semiconj H F G, or with
+      SemiconjBy H F G in the monoid.
+    checked: 2026-12-27
+
+prop:rules-for-degree-one-maps:
+  - decl: [CircleDeg1Lift.map_add_int, CircleDeg1Lift.map_fract_sub_fract_eq,
+      CircleDeg1Lift.dist_map_map_zero_lt, CircleDeg1Lift.iterate_mono]
+    match: partial
+    note: >-
+      The first two are (1): the formula for F(x + m), and the equation f y - y = f x - x for the fractional
+      part y of x, which says that the displacement has the period 1. That compositions and iterates are
+      again such maps is the monoid structure. The third is (3) at the point 0. The fourth is the last claim
+      of (4). The bound in (2), and (3) at the other points, are not stated.
+    checked: 2026-12-27
+  - decl: CircleDeg1Lift.iterate_add_le_iterate
+    source: tauceti
+    match: partial
+    note: >-
+      This is (4), with n ≠ 0 for n ≥ 1; its last claim is the case ε = 0.
+    checked: 2026-12-27
+
+prop:iterates-and-integral-translations:
+  - decl: [CircleDeg1Lift.iterate_pos_lt_iff, CircleDeg1Lift.iterate_pos_le_iff,
+      CircleDeg1Lift.iterate_pos_eq_iff, CircleDeg1Lift.le_iterate_pos_iff, CircleDeg1Lift.lt_iterate_pos_iff]
+    match: same
+    note: >-
+      One declaration for each of the relations <, ≤, =, ≥, and >, with n : ℕ, 0 < n, and m : ℤ.
+    checked: 2026-12-27
+
+prop:continuous-degree-one-maps:
+  - decl: [CircleDeg1Lift.continuous_iff_surjective, CircleDeg1Lift.isUnit_iff_bijective,
+      CircleDeg1Lift.toOrderIso]
+    match: same
+    note: >-
+      The first is (1). The other two are (2): an element of the monoid CircleDeg1Lift is a unit, that is,
+      it has an inverse in the monoid, if and only if it is bijective, and toOrderIso is a homomorphism from
+      the group of the units to the order isomorphisms of ℝ, which are homeomorphisms by
+      OrderIso.toHomeomorph.
+    checked: 2026-12-27
+
+prop:injective-continuous-maps-of-degree-one:
+  - decl: [Continuous.strictMono_of_injective_of_map_add_one, CircleDeg1Lift.isUnit_ofInjective]
+    source: tauceti
+    match: same
+    note: >-
+      An injective continuous map f : ℝ → ℝ with f (x + 1) = f x + 1 is strictly increasing, and the element
+      CircleDeg1Lift.ofInjective of the monoid that it gives is a unit, that is, in 𝓗
+      (Proposition~\ref{prop:continuous-degree-one-maps}(2)).
+    checked: 2026-12-27
+
+thm:existence-of-the-translation-number:
+  - decl: CircleDeg1Lift.tendsto_translationNumber
+    match: same
+    note: >-
+      For every x the quotients ((f ^ n) x - x) / n converge to the number translationNumber f, which is
+      defined before as a limit along the powers of 2. The proof in Mathlib uses this subsequence; the
+      proof on the page is by the Cauchy criterion.
+    checked: 2026-12-27
+
+def:translation-number:
+  - decl: CircleDeg1Lift.translationNumber
+    match: definition
+    note: >-
+      Mathlib defines the number as the limit of (f ^ (2 ^ n)) 0 / 2 ^ n. By
+      Theorem~\ref{thm:existence-of-the-translation-number} it is the number of the page.
+    checked: 2026-12-27
+
+prop:orbits-at-bounded-distance:
+  - decl: CircleDeg1Lift.translationNumber_eq_of_dist_bounded
+    match: same
+    note: >-
+      The bound is a real number C with dist ((f ^ n) 0) ((g ^ n) 0) ≤ C for all n : ℕ.
+    checked: 2026-12-27
+
+prop:rules-for-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_translate, CircleDeg1Lift.translationNumber_one,
+      CircleDeg1Lift.translationNumber_mul_of_commute, CircleDeg1Lift.translationNumber_pow,
+      CircleDeg1Lift.translationNumber_zpow, CircleDeg1Lift.translationNumber_units_inv,
+      CircleDeg1Lift.translationNumber_mono, CircleDeg1Lift.translationNumber_le_of_le_add,
+      CircleDeg1Lift.le_translationNumber_of_add_le]
+    match: same
+    note: >-
+      The first two are (1), the third is (2), the next three are (3), where the powers with exponents in
+      ℤ are taken in the group of the units, and the last three are (4). The formula τ(T_m ∘ F) = τ(F) + m
+      is the third with the first, because T_m commutes with F; it is not stated for itself.
+    checked: 2026-12-27
+
+prop:translation-number-and-integers:
+  - decl: [CircleDeg1Lift.translationNumber_le_of_le_add_int, CircleDeg1Lift.le_translationNumber_of_add_int_le,
+      CircleDeg1Lift.translationNumber_of_eq_add_int, CircleDeg1Lift.map_lt_of_translationNumber_lt_int,
+      CircleDeg1Lift.lt_map_of_int_lt_translationNumber]
+    match: same
+    note: >-
+      The first three are (1), and the last two are (2).
+    checked: 2026-12-27
+
+cor:point-moved-by-an-integer:
+  - decl: CircleDeg1Lift.translationNumber_of_map_pow_eq_add_int
+    match: same
+    note: >-
+      The numbers p and q of the page are m : ℤ and n : ℕ with 0 < n. The map need not be continuous.
+    checked: 2026-12-27
+
+prop:displacement-bound:
+  - decl: [CircleDeg1Lift.map_lt_add_floor_translationNumber_add_one, CircleDeg1Lift.translationNumber_le_ceil_sub,
+      CircleDeg1Lift.map_lt_add_translationNumber_add_one,
+      CircleDeg1Lift.dist_pow_map_zero_mul_translationNumber_le]
+    match: partial
+    note: >-
+      The first two are (1): the right-hand inequality, and the inequality τ(F) ≤ ⌈F(x) - x⌉, which is
+      equivalent to the left-hand one. The third is one half of (2) for n = 1, F(x) < x + τ(F) + 1, and the
+      fourth is (2) at the point 0, with ≤ 1 in place of < 1. The strict bound for all x and n is not stated;
+      it follows from (1) for the map Fⁿ.
+    checked: 2026-12-27
+
+thm:semiconjugate-maps-have-equal-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_eq_of_semiconj, CircleDeg1Lift.translationNumber_eq_of_semiconjBy,
+      CircleDeg1Lift.translationNumber_conj_eq]
+    match: same
+    note: >-
+      The first two are the first claim, for the relation H ∘ F = G ∘ H of maps and for the equation in the
+      monoid. The third is the second claim, for a unit H.
+    checked: 2026-12-27
+
+thm:point-moved-by-the-translation-number:
+  - decl: CircleDeg1Lift.exists_eq_add_translationNumber
+    match: same
+    note: >-
+      For a continuous element of CircleDeg1Lift.
+    checked: 2026-12-27
+  - decl: [CircleDeg1Lift.exists_isMinOn_map_sub, CircleDeg1Lift.exists_isMaxOn_map_sub]
+    source: tauceti
+    match: related
+    note: >-
+      For a continuous element f of CircleDeg1Lift the function f x - x has a minimum and a maximum on ℝ. This
+      is the first step of the proof on the page.
+    checked: 2026-12-27
+
+cor:strict-bounds-for-the-displacement:
+  - decl: [CircleDeg1Lift.translationNumber_lt_of_forall_lt_add, CircleDeg1Lift.lt_translationNumber_of_forall_add_lt]
+    match: same
+    note: >-
+      The two claims, for a continuous element of CircleDeg1Lift and a real number z. Mathlib proves them from the
+      extreme values of the displacement and derives Theorem~\ref{thm:point-moved-by-the-translation-number} from
+      them; the page goes the other way.
+    checked: 2026-12-27
+
+cor:integral-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_eq_int_iff, CircleDeg1Lift.translationNumber_lt_of_forall_lt_add,
+      CircleDeg1Lift.map_lt_of_translationNumber_lt_int, CircleDeg1Lift.lt_translationNumber_of_forall_add_lt,
+      CircleDeg1Lift.lt_map_of_int_lt_translationNumber]
+    match: same
+    note: >-
+      The first is (1), and for m = 0 it is the last claim. The next two are the two implications of the first
+      equivalence in (2), and the last two are those of the second one. The second and the fourth hold for every
+      real number in place of m (Corollary~\ref{cor:strict-bounds-for-the-displacement}); the third and the fifth
+      do not need the continuity.
+    checked: 2026-12-27
+  - decl: [CircleDeg1Lift.translationNumber_lt_int_iff, CircleDeg1Lift.int_lt_translationNumber_iff,
+      CircleDeg1Lift.translationNumber_eq_zero_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the equivalences in (2), and the third is the last claim, each in one declaration.
+    checked: 2026-12-27
+
+thm:rational-translation-numbers:
+  - decl: CircleDeg1Lift.translationNumber_eq_rat_iff
+    match: same
+    note: >-
+      The numbers p and q of the page are m : ℤ and n : ℕ with 0 < n.
+    checked: 2026-12-27
+
+thm:strict-comparison-of-translation-numbers:
+  - decl: [CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_left,
+      CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_right]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are the cases in which the smaller and the greater map has the irrational
+      translation number.
+    checked: 2026-12-27
+
+thm:semiconjugacy-with-a-translation:
+  - decl: CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq
+    match: partial
+    note: >-
+      Two bijective elements of CircleDeg1Lift with the same translation number are semiconjugate by an
+      element of CircleDeg1Lift. If the second one is the translation by τ(F), this is the first property
+      in (1) for F in 𝓗. The page has it for all F in 𝓜, with a bound for H(x) - x. The bound and (2) are
+      not stated.
+    checked: 2026-12-27
+
+prop:strict-comparison-without-continuity:
+  - decl: [CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_left,
+      CircleDeg1Lift.translationNumber_lt_of_forall_lt_of_irrational_right]
+    source: tauceti
+    match: partial
+    note: >-
+      Tau Ceti has the first claim for two continuous maps
+      (Theorem~\ref{thm:strict-comparison-of-translation-numbers}). The case of maps that are not continuous
+      and the last claim are not stated.
+    checked: 2026-12-27
+
+thm:actions-with-equal-translation-numbers:
+  - decl: [CircleDeg1Lift.semiconj_of_group_action_of_forall_translationNumber_eq,
+      CircleDeg1Lift.units_semiconj_of_translationNumber_eq]
+    match: same
+    note: >-
+      The actions are homomorphisms from the group into the monoid CircleDeg1Lift; their values are units.
+      The second declaration is the last claim. The semiconjugacy is the same supremum over the group.
+    checked: 2026-12-27
+
+prop:semiconjugacies-to-an-invertible-map:
+  - decl: [CircleDeg1Lift.translationNumber_eq_of_semiconj, CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq]
+    match: partial
+    note: >-
+      The first is the implication from the left to the right; it holds for all G in 𝓜. The second is the
+      other implication for two bijective maps. The case of a map F that is not invertible is not stated.
+    checked: 2026-12-27
+
+# 52-rotation-numbers
+
+prop:maps-induced-on-the-circle:
+  - decl: [AddCircle.continuous_of_lift, AddCircle.homeomorphOfLift, AddCircle.exists_forall_eq_add_of_lift]
+    source: tauceti
+    match: partial
+    note: >-
+      The circle is AddCircle T; for the page T = 1. The first two are claims of (1): f is continuous if F is,
+      and f is a homeomorphism if F is continuous and strictly increasing with F(x + T) = F(x) + T. The third
+      is (2): two continuous lifts of one map differ by a constant. The existence and uniqueness of f and the
+      claim on compositions in (1), and that the constant in (2) is an integer, are not stated.
+    checked: 2026-12-27
+
+thm:lifts-of-circle-homeomorphisms:
+  - decl: [AddCircle.exists_continuous_lift, AddCircle.strictMono_or_strictAnti_of_lift,
+      CircleDeg1Lift.isUnit_ofInjective]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations together. The circle is AddCircle T; for the page T = 1. Every continuous map of
+      the circle has a continuous lift F, and a continuous lift of a homeomorphism is strictly increasing with
+      F(x + T) = F(x) + T or strictly decreasing with F(x + T) = F(x) - T. The third declaration, for F in the
+      first case and for -F in the second one, says that this map is in 𝓗. So F is a homeomorphism of ℝ.
+    checked: 2026-12-27
+
+def:orientation-preserving-circle-homeomorphism:
+  - decl: [Circle.homeomorphDegree, Circle.lift_add_two_pi, Circle.strictMono_lift]
+    source: tauceti
+    match: related
+    note: >-
+      The first is a homomorphism from the group of the homeomorphisms of the unit circle in ℂ to the group
+      {1, -1}, the degree. The second says that a continuous lift F of f through θ ↦ exp(iθ) satisfies
+      F(θ + 2π) = F(θ) + 2πd, where d is the degree of f, and the third that F is strictly increasing if
+      d = 1. So f preserves the orientation in the sense of the page if and only if its degree is 1. Tau Ceti
+      has no name for this property.
+    checked: 2026-12-27
+
+thm:rational-translation-number-and-invariant-measure:
+  - decl: CircleDeg1Lift.iterate_eq_add_of_measurePreserving
+    source: tauceti
+    match: same
+    note: >-
+      The map is a strictly increasing and continuous element of CircleDeg1Lift, hence in 𝓗. The measure is
+      invariant under the translations by all integers, which is the same as invariance under T₁. The class
+      IsOpenPosMeasure says that the measure is strictly positive.
+    checked: 2026-12-27
+
+# 53-doubling-map
+
+def:doubling-map:
+  - decl: TauCeti.addCircleDoubleCover
+    source: tauceti
+    match: definition
+    note: >-
+      The map x ↦ 2 • x of AddCircle 1 as a continuous map. The name says that it is a covering map with two
+      sheets. The dyadic points have no name.
+    checked: 2026-12-27
+
+prop:properties-of-the-doubling-map:
+  - decl: AddCircle.isAddQuotientCoveringMap_nsmul_of_ne_zero
+    match: partial
+    note: >-
+      For n ≠ 0 the map x ↦ n • x of the circle is a quotient covering map for its kernel. This contains the
+      continuity and the surjectivity of Dᵏ, for n = 2ᵏ, and it says that the points with the same image are
+      the points of a coset of the kernel. The number 2ᵏ of these points, (2), and (3) are not among it.
+    checked: 2026-12-27
+  - decl: [AddCircle.natCard_torsionBy, AddCircle.norm_nsmul_of_mul_norm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that the kernel of x ↦ n • x has n elements, which for n = 2ᵏ gives the number of the
+      preimages in (1). The second is the first claim of (2) for n = 2 and x = u - v: if n ‖x‖ is at most half
+      the period, then ‖n • x‖ = n ‖x‖. The distance d(u, v) is ‖u - v‖.
+    checked: 2026-12-27
+  - decl: [TauCeti.exists_isPositivelyExpansive_toralEndomorphism, TauCeti.natCard_fiber_addCircleDoubleCover]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is stated for the endomorphism of a torus with an integer matrix whose eigenvalues all have a
+      modulus greater than 1. For the 1 × 1 matrix (2) it is the second claim of (2), with some positive
+      constant in place of 1/4. The second is the number of the preimages of the point 0 under D in (1). The
+      claim (3) is not stated.
+    checked: 2026-12-27
+
+def:binary-expansion-on-the-circle:
+  - decl: Real.ofDigits
+    match: definition
+    note: >-
+      For a sequence a : ℕ → Fin b this is the sum of the numbers a i / b ^ (i + 1). For b = 2 it is the
+      number s(x) of the page.
+    checked: 2026-12-27
+  - decl: TauCeti.binaryExpansion
+    source: tauceti
+    match: definition
+    note: >-
+      This is the map γ: the class of Real.ofDigits x in UnitAddCircle, which is ℝ/ℤ, for x : ℕ → Fin 2.
+    checked: 2026-12-27
+
+thm:binary-expansion-semiconjugacy:
+  - decl: [TauCeti.continuous_binaryExpansion, TauCeti.binaryExpansion_surjective,
+      TauCeti.semiconj_binaryExpansion]
+    source: tauceti
+    match: same
+    note: >-
+      The three claims of the first sentence. The doubling map is written z ↦ 2 • z, and the shift is the
+      map SymbolicDynamics.FullShift.shift 1 of ℕ → Fin 2, which sends x to n ↦ x (1 + n). The last claim is
+      the third one for the iterates, by Function.Semiconj.iterate_right.
+    checked: 2026-12-27
+
+prop:cylinders-and-dyadic-arcs:
+  - decl: Real.ofDigits_eq_sum_add_ofDigits
+    match: partial
+    note: >-
+      This is the formula in (1), for digits in any base b: the sum of the series of the digits a i is the sum
+      of its first n terms plus b⁻ⁿ times the sum of the series of the digits a (i + n). For b = 2 the first
+      n terms have the sum 2⁻ⁿ k_w. The arcs in (1) and (2) are not stated.
+    checked: 2026-12-27
+
+prop:binary-digits-as-itineraries:
+  - decl: [Real.digits, Real.ofDigits_digits]
+    match: partial
+    note: >-
+      Real.digits x b i is the remainder of the integer part of x b ^ (i + 1) modulo b, an element of Fin b.
+      For b = 2 and x = t in [0, 1) this is the number in (1), with i = n. The second declaration says that a
+      number in [0, 1) is the sum of the series of its digits, which is the first claim of (2). The
+      description of the digits by the orbit under the doubling map, the second claim of (2), (3), and (4) are
+      not stated.
+    checked: 2026-12-27
+
+thm:periodic-points-of-the-doubling-map:
+  - decl: AddCircle.nsmul_eq_zero_iff
+    match: partial
+    note: >-
+      This says that the points u of the circle with N • u = 0 are the classes of k/N with 0 ≤ k < N. For
+      N = 2ⁿ - 1 these are the points in (1), because 2ⁿ u = u if and only if (2ⁿ - 1) u = 0.
+    checked: 2026-12-27
+  - decl: [TauCeti.natCard_fixedPoints_iterate_toralEndomorphism,
+      TauCeti.addOrderOf_dvd_natAbs_det_of_isPeriodicPt_toralEndomorphism]
+    source: tauceti
+    match: partial
+    note: >-
+      These are stated for the endomorphism of a torus with an integer matrix A. For the 1 × 1 matrix (2) this
+      is the doubling map, and det(1 - Aⁿ) = 1 - 2ⁿ. So the first is the number 2ⁿ - 1 in (1), and the second
+      says that the order of a point of period n divides 2ⁿ - 1, which is one implication in (2). The formula
+      for γ(w^∞) in (1), and in (2) the other implication, the minimal period, and the density, are not stated.
+    checked: 2026-12-27
+
+prop:finite-orbits-of-the-doubling-map:
+  - decl: [Function.isPreperiodicPt_iff_finite_forwardOrbit, Function.isPreperiodicPt_pow_iff_isOfFinOrder]
+    source: tauceti
+    match: general
+    note: >-
+      The first says that the forward orbit of a point under any map is finite if and only if it contains a
+      periodic point. The second says that for the map g ↦ g ^ d with d ≥ 2 of a left cancellative monoid this
+      holds if and only if g has finite order. The proposition is the case d = 2 of the circle, written
+      multiplicatively.
+    checked: 2026-12-27
+
+thm:dense-orbits-of-the-doubling-map:
+  - decl: [MulAction.isGδ_setOf_dense_orbit, MulAction.setOf_dense_orbit_mem_residual]
+    source: tauceti
+    match: partial
+    note: >-
+      For actions of a monoid by continuous maps on a second countable space, such as the action of ℕ by the
+      iterates of D. The first says that the points with a dense orbit form the intersection of a sequence of
+      open sets, which is a claim of (2). The second says that this set is residual if the action is
+      topologically transitive, and in the circle residual sets are dense; the transitivity of the doubling
+      map is not stated. The null set in (2), and (1), are not among them.
+    checked: 2026-12-27
+
+thm:binary-expansion-and-haar-measure:
+  - decl: TauCeti.measurePreserving_binaryExpansion
+    source: tauceti
+    match: same
+    note: >-
+      The measure TauCeti.fairDigits is the product of the uniform measures on Fin 2, which is β_p for
+      p = 1/2. The Haar measure of UnitAddCircle is AddCircle.haarAddCircle, a probability measure. The proof
+      in Tau Ceti compares Fourier coefficients.
+    checked: 2026-12-27
+
+cor:doubling-map-and-bernoulli-shift:
+  - decl: AddCircle.ergodic_nsmul
+    match: partial
+    note: >-
+      This contains the claim that D preserves λ: the map x ↦ n • x of the circle with n ≥ 2 is ergodic for
+      volume, and an ergodic map is measure-preserving. For the period 1 volume is the measure λ.
+    checked: 2026-12-27
+  - decl: [TauCeti.isFactorMap_binaryExpansion, MeasureTheory.Measure.ergodic_shift_infinitePi_const]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that γ is measure-preserving from β_p with p = 1/2 to λ and that γ ∘ σ = D ∘ γ almost
+      everywhere; the equation holds everywhere by Theorem~\ref{thm:binary-expansion-semiconjugacy}. The
+      second contains the claim that the shift x ↦ (n ↦ x (n + 1)) preserves β_p: it is ergodic for the
+      product of copies of one probability measure. The sets X and Y and the homeomorphism between them are
+      not stated.
+    checked: 2026-12-27

@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, invariant measures, unique ergodicity, measure-preserving actions, flows and semiflows, omega-limit sets, topological transitivity and mixing, expansive maps, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, invariant measures, unique ergodicity, measure-preserving actions, flows and semiflows, omega-limit sets, topological transitivity and mixing, expansive maps, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, rotations of the circle, and rotation numbers."
 ---
 
 (sec-about-dynamical-systems)=
@@ -31,7 +31,8 @@ keep it.
   hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
   hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
 * [37Exx Low-dimensional dynamical systems](https://modernmath.com/msc/37Exx/):
-  rotations of the circle and the three gap theorem.
+  rotations of the circle and the three gap theorem, translation numbers and rotation
+  numbers, homeomorphisms of the circle, and the doubling map.
 * [37Fxx Dynamical systems over complex numbers](https://modernmath.com/msc/37Fxx/): the
   iteration of polynomials and rational maps, Fatou and Julia sets, the Mandelbrot set,
   renormalization, quasiconformal methods, and Kleinian groups as dynamical systems.
