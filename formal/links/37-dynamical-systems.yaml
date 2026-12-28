@@ -10613,3 +10613,349 @@ thm:short-periods-on-manifolds:
       countable base of the topology is not assumed, and an integral curve is there a map with the velocity v(c(t)) at
       every t.
     checked: 2026-12-28
+
+# Twist maps of the annulus and their invariant curves (pages 115 and 127, 28 December 2026).
+
+# Twist maps of the annulus, and their invariant curves (pages 115 and 127, 28 December 2026).
+
+# 115-twist-maps
+
+def:strip-and-annulus:
+  - decl: [TauCeti.stripDeck, Homeomorph.annulusHomeomorphOfLift]
+    source: tauceti
+    match: definition
+    note: >-
+      The annulus is AddCircle ℓ × Y for every topological space Y and every real number ℓ. stripDeck ℓ m Y is
+      the translation Tᵐ, the homeomorphism (x, y) ↦ (x + mℓ, y) of ℝ × Y. annulusHomeomorphOfLift is the map of
+      the annulus that is induced by a homeomorphism F of ℝ × Y that commutes with (x, y) ↦ (x + ℓ, y). The page
+      speaks of induced maps also if F is not a homeomorphism.
+    checked: 2026-12-28
+
+prop:homeomorphisms-induced-on-the-annulus:
+  - decl: [Homeomorph.annulusHomeomorphOfLift_coe, Homeomorph.eq_annulusHomeomorphOfLift,
+      TauCeti.symm_apply_add_of_apply_add, Homeomorph.annulusHomeomorphOfLift_symm,
+      TauCeti.trans_apply_add_of_apply_add, Homeomorph.annulusHomeomorphOfLift_trans,
+      Homeomorph.annulusHomeomorphOfLift_refl, TauCeti.trans_stripDeck_apply_add_of_apply_add,
+      Homeomorph.annulusHomeomorphOfLift_trans_stripDeck]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are item (1). The first one gives the value of the induced homeomorphism at the class of
+      every point of the strip, and so at every point of the annulus; hence no other map is induced by F. The
+      second one states the uniqueness among the homeomorphisms. The next five are item (2): F⁻¹ commutes with
+      the translation and induces f⁻¹, the composition commutes with it and induces the composition, and the
+      identity induces the identity. The last two are item (3). F.trans G is the map G ∘ F. All hold for every
+      real ℓ.
+    checked: 2026-12-28
+
+prop:invariant-horizontal-lines:
+  - decl: [TauCeti.strictMono_fst_of_mapsTo_line, TauCeti.surjective_fst_apply_of_apply_add,
+      TauCeti.image_setOf_snd_eq_of_apply_add, TauCeti.snd_symm_apply_of_mapsTo_line,
+      Homeomorph.image_annulusHomeomorphOfLift_of_mapsTo_line]
+    source: tauceti
+    match: same
+    note: >-
+      The first two say that x ↦ F₁(x, y) is strictly increasing and takes every value, so it is a homeomorphism
+      of ℝ. The next two say that F maps the line onto itself and that F⁻¹ maps it into itself, and together
+      that F⁻¹ maps it onto itself. The last one is the claim on the circle. They hold for every real ℓ ≠ 0.
+    checked: 2026-12-28
+
+def:twist-lift:
+  - decl: TauCeti.IsTwistLift
+    source: tauceti
+    match: definition
+    note: >-
+      The structure is the positive twist lift, for a homeomorphism F of ℝ × Icc a b. It has no hypothesis on ℓ,
+      a, and b; the theorems that need it assume ℓ ≠ 0. The negative twist lifts have no name there. For ℓ ≠ 0
+      they are the homeomorphisms F for which F.symm is a positive twist lift, by TauCeti.isTwistLift_symm_iff.
+      The twist maps of the annulus have no name either.
+    checked: 2026-12-28
+
+def:twist-lift-of-an-open-strip:
+  - decl: TauCeti.IsOpenStripTwistLift
+    source: tauceti
+    match: definition
+    note: >-
+      The positive twist lift. F is a homeomorphism between open subsets of the plane (Mathlib's
+      OpenPartialHomeomorph) with the source and the target ℝ × J, where J is a nonempty open interval; its
+      values outside the strip have no meaning. The period is positive. The last two fields are the condition on
+      the ends. The negative twist lifts and the twist maps of the annulus have no name there.
+    checked: 2026-12-28
+
+def:monotone-twist-map:
+  - decl: TauCeti.IsMonotoneTwistMap
+    source: tauceti
+    match: definition
+    note: >-
+      The structure extends TauCeti.IsOpenStripTwistLift by the three conditions of the page: F and F⁻¹ are of
+      class C¹ on ℝ × J, and the derivative of the first coordinate with respect to y is positive there.
+    checked: 2026-12-28
+
+ex:shears:
+  - decl: [TauCeti.Examples.TwistLift.isTwistLift_shear, TauCeti.isMonotoneTwistMap_logShear,
+      TauCeti.Examples.ExactTwistMap.isMonotoneTwistMap_shiftedShear]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are cases of item (1): the shear (x, y) ↦ (x + y, y) of ℝ × [0, 1] with the period 1, and
+      the shear (x, y) ↦ (x + log y, y) of ℝ × (0, ∞) with every period, a monotone twist map. The third one is
+      item (2) for the period 1. The other shears of item (1) are not covered.
+    checked: 2026-12-28
+
+ex:standard-map:
+  - decl: [TauCeti.standardMap, TauCeti.isMonotoneTwistMap_standardMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the definition of the map as a homeomorphism of the plane, with the inverse that
+      the page gives. The second one says that it is a monotone twist map of ℝ × ℝ with the period 1.
+    checked: 2026-12-28
+
+prop:twist-lifts-restrict-to-the-open-strip:
+  - decl: TauCeti.IsTwistLift.isOpenStripTwistLift
+    source: tauceti
+    match: same
+    note: >-
+      F' is the twist lift of the closed strip, and its restriction is given as a homeomorphism F between open
+      subsets of the plane whose source and target are ℝ × (a, b) and which agrees there with F'. That F' maps
+      the open strip onto itself is part of this hypothesis, as on the page.
+    checked: 2026-12-28
+
+prop:deck-translates-of-twist-lifts:
+  - decl: [TauCeti.IsTwistLift.trans_stripDeck, TauCeti.IsOpenStripTwistLift.transHomeomorph_stripDeck,
+      TauCeti.IsMonotoneTwistMap.transHomeomorph_stripDeck]
+    source: tauceti
+    match: same
+    note: >-
+      The three cases: the closed strip, the open strip, and monotone twist maps. F.trans (stripDeck ℓ m (Icc a
+      b)) and, for an open strip, F.transHomeomorph (stripDeck ℓ m ℝ) are the composition Tᵐ ∘ F.
+    checked: 2026-12-28
+
+prop:change-of-the-height:
+  - decl: [TauCeti.openStripFiberConj, TauCeti.IsOpenStripTwistLift.openStripFiberConj,
+      TauCeti.IsMonotoneTwistMap.openStripFiberConj]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration defines the conjugate Φ ∘ F ∘ Φ⁻¹, the other two are items (1) and (2). The function
+      φ is a homeomorphism between open subsets of ℝ with the source J and the target J' that is strictly
+      increasing on J. Every strictly increasing bijection between open intervals is one. In (2) the
+      monotonicity follows from φ' > 0 and is not assumed.
+    checked: 2026-12-28
+
+thm:inverse-of-a-twist-lift:
+  - decl: [TauCeti.IsTwistLift.strictAnti_fst_symm_apply, TauCeti.isTwistLift_symm_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the monotonicity of the first coordinate of F⁻¹. The second one, applied to
+      F.symm, gives the other properties of a negative twist lift. Both hold for every real ℓ ≠ 0. The proof
+      there uses the intermediate value theorem on a horizontal line.
+    checked: 2026-12-28
+
+cor:negative-twist-lifts:
+  - decl: TauCeti.isTwistLift_symm_iff
+    source: tauceti
+    match: same
+    note: >-
+      The right-hand side of the equivalence is the definition of a negative twist lift, written out. It holds
+      for every real ℓ ≠ 0.
+    checked: 2026-12-28
+
+prop:conjugation-by-a-reversal-of-the-height:
+  - decl: [TauCeti.stripFiberConj, TauCeti.isTwistLift_symm_stripFiberConj_iff,
+      TauCeti.isTwistLift_stripFiberConj_iff]
+    source: tauceti
+    match: same
+    note: >-
+      stripFiberConj r F is I_r ∘ F ∘ I_r⁻¹. The two equivalences are those of the page. A negative twist lift
+      is written there as a homeomorphism whose inverse is a positive one, which is
+      Corollary~\ref{cor:negative-twist-lifts}. They hold for every real ℓ ≠ 0.
+    checked: 2026-12-28
+
+def:exact-map-of-the-strip:
+  - decl: TauCeti.IsExactForPrimitive
+    source: tauceti
+    match: definition
+    note: >-
+      The derivative of S is given as a linear form, which is the two equations of the page. F is a map of the
+      plane, J is any set of real numbers, and ℓ is any real number. The definition there does not ask that F is
+      differentiable or that it maps ℝ × J to itself; the theorems that need this assume it.
+    checked: 2026-12-28
+
+prop:flux-of-an-exact-map:
+  - decl: [TauCeti.IsExactForPrimitive.integral_flux_eq_zero, TauCeti.IsExactForPrimitive.eq_zero_of_flux]
+    source: tauceti
+    match: same
+    note: >-
+      The two sentences of the statement, the second one for ℓ ≠ 0. The derivative ∂ₓF₁ is the first coordinate
+      of the derivative of F in the direction (1, 0).
+    checked: 2026-12-28
+
+prop:exact-maps-and-changes-of-the-height:
+  - decl: TauCeti.IsExactForPrimitive.comp_fiber
+    source: tauceti
+    match: same
+    note: >-
+      It is stated for functions on the plane with the hypotheses on ℝ × J and ℝ × J', where J and J' can be any
+      sets of real numbers. That F is differentiable and maps ℝ × J to itself is a hypothesis, as it is in the
+      definition of the page. That φ has its values in J' is not assumed there; it makes Φ ∘ F ∘ Ψ a map of ℝ ×
+      J' to itself, as the definition of the page requires.
+    checked: 2026-12-28
+
+thm:exact-maps-preserve-area:
+  - decl: TauCeti.IsExactForPrimitive.fderiv_apply_zero_one_mul_det
+    source: tauceti
+    match: same
+    note: >-
+      It is stated for every open set J and every real ℓ. The derivative ∂_y g is the derivative of g in the
+      direction (0, 1), and the determinant is that of the derivative of F as a linear map of the plane. The
+      last sentence of the statement is the case g(x, y) = y.
+    checked: 2026-12-28
+
+thm:exact-maps-preserve-a-measure:
+  - decl: TauCeti.IsExactForPrimitive.map_withDensity_eq_self
+    source: tauceti
+    match: same
+    note: >-
+      F is a homeomorphism between open subsets of the plane with the source and the target ℝ × J. The measure
+      is the restriction of Lebesgue measure to ℝ × J with the density ∂_y g, and the conclusion is that its
+      image under F is the same measure. J is any open set, and ℓ is any real number.
+    checked: 2026-12-28
+
+prop:area-preserving-maps-with-zero-flux:
+  - decl: [TauCeti.stripGeneratingFunction, TauCeti.hasFDerivAt_stripGeneratingFunction,
+      TauCeti.contDiffAt_stripGeneratingFunction, TauCeti.stripGeneratingFunction_add_fst]
+    source: tauceti
+    match: partial
+    note: >-
+      The direction from the two conditions to exactness, for g(x, y) = y and a map F of the plane of class C²
+      that takes the line y = 0 into itself, so that the integral at the height y₀ = 0 is zero. The function
+      S(x, y) = ∫₀ʸ F₂ ∂ᵧF₁ dt then has the derivative F₂ dF₁ − y dx where det DF = 1, it is of class C¹, and it
+      has the period of F. The first declaration is this function. The other direction is
+      Theorem~\ref{thm:exact-maps-preserve-area} and Proposition~\ref{prop:flux-of-an-exact-map}.
+    checked: 2026-12-28
+
+ex:exact-twist-maps:
+  - decl: [TauCeti.Examples.ExactTwistMap.hasFDerivAt_primitive_shiftedShear_zero,
+      TauCeti.Examples.ExactTwistMap.measurePreserving_shiftedShear]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the function ½y² of item (1) for the shear (x, y) ↦ (x + y, y). The second one is
+      the invariance of the measure in item (2); that the map of this item is not exact with the period 1 is an
+      example without a name in the same file. The other shears of item (1) are not covered.
+    checked: 2026-12-28
+
+ex:exactness-of-the-standard-map:
+  - decl: [TauCeti.Examples.ExactTwistMap.isExactForPrimitive_standardMap,
+      TauCeti.Examples.TwistMapExactMeasure.measurePreserving_standardMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first one says that the standard map is exact. The existence of S is stated; the function of the page
+      is the one in the proof there. The second one is the invariance of Lebesgue measure.
+    checked: 2026-12-28
+
+prop:twist-coordinates:
+  - decl: [TauCeti.stripTwistCoord, TauCeti.IsMonotoneTwistMap.injOn_stripTwistCoord,
+      TauCeti.IsMonotoneTwistMap.isOpen_image_stripTwistCoord, TauCeti.isLocalDiffeomorphOn_stripTwistCoord,
+      IsLocalDiffeomorphOn.contMDiffOn_invFunOn]
+    source: tauceti
+    match: same
+    note: >-
+      stripTwistCoord F is the map Q. The next two declarations say that Q is injective on the strip and that
+      its image is open. The last two give the claim on the inverse map: Q is a local diffeomorphism of class Cⁿ
+      on ℝ × J if F is of class Cⁿ there with n ≥ 1 and the derivative of F₁ with respect to y is not zero, and
+      the inverse of a local diffeomorphism of class Cⁿ that is injective on an open set is of class Cⁿ on the
+      image of this set. Here n = 1.
+    checked: 2026-12-28
+
+thm:generating-function-of-a-twist-map:
+  - decl: [TauCeti.stripBandGeneratingFunction, TauCeti.stripBandGeneratingFunction_stripTwistCoord,
+      TauCeti.IsMonotoneTwistMap.hasFDerivAt_stripBandGeneratingFunction]
+    source: tauceti
+    match: same
+    note: >-
+      stripBandGeneratingFunction F J S is S ∘ Q⁻¹ on the set D, which is the second declaration, and it has a
+      constant value without a meaning outside D. The third one gives its derivative at Q(p), under the
+      hypothesis that S has the derivative of Definition~\ref{def:exact-map-of-the-strip} at the point p only.
+    checked: 2026-12-28
+
+prop:periodicity-of-the-generating-function:
+  - decl: TauCeti.IsMonotoneTwistMap.periodic_stripBandGeneratingFunction
+    source: tauceti
+    match: same
+    note: >-
+      It needs only that S has the period ℓ in x on the strip. The equation is stated for all pairs (x, X) of
+      real numbers; outside D the function has a constant value there.
+    checked: 2026-12-28
+
+cor:orbits-and-the-generating-function:
+  - decl: [TauCeti.fderiv_cyclicAction_eq_zero_iff, TauCeti.exists_equiv_periodic_of_isStripGenerating]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the form y dx and of sequences with the period N, for some N ≥ 1. The functions Sᵢ, with i
+      modulo N, generate maps Fᵢ on sets Dᵢ over sets Wᵢ (TauCeti.IsStripGenerating). The first declaration says
+      that q is a critical point of the sum of the Sᵢ(qᵢ, qᵢ₊₁) if and only if ∂₂Sᵢ₋₁(qᵢ₋₁, qᵢ) = −∂₁Sᵢ(qᵢ,
+      qᵢ₊₁) for all i. By the second one the first coordinates of the zᵢ give a bijection from the chains z with
+      zᵢ ∈ Dᵢ and Fᵢ(zᵢ) = zᵢ₊₁ onto the critical points q with (qᵢ, qᵢ₊₁) ∈ Wᵢ. For Fᵢ = F and Sᵢ = h, with the
+      strip and the set D of the page, the hypothesis holds by
+      Theorem~\ref{thm:generating-function-of-a-twist-map}. Sequences that are not periodic and other forms g dx
+      are not covered.
+    checked: 2026-12-28
+
+ex:generating-function-of-a-shear:
+  - decl: TauCeti.stripBandGeneratingFunction_affineShear
+    source: tauceti
+    match: general
+    note: >-
+      The generating function of the shear (x, y) ↦ (x + a + cy, y) of the plane is (X − x − a)²/(2c) for all
+      real a and c, where a quotient with the denominator 0 is 0. The function S is there ½cy², the one that
+      vanishes for y = 0. That the shear is a monotone twist map is not a part of the statement.
+    checked: 2026-12-28
+
+# 127-invariant-curves-of-twist-maps
+
+def:rotational-invariant-curve:
+  - decl: TauCeti.IsRotationalInvariantCurve
+    source: tauceti
+    match: definition
+    note: >-
+      The annulus is AddCircle ℓ × Y for a real number ℓ and a topological space Y, and f is any map of it to
+      itself. The homeomorphism is written from C to the circle, and the condition is on its inverse, as a map
+      from the circle to the annulus.
+    checked: 2026-12-28
+
+prop:parametrisations-of-rotational-invariant-curves:
+  - decl: [TauCeti.IsRotationalInvariantCurve.not_nullhomotopic, TauCeti.isRotationalInvariantCurve_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2). In the second one Y is a Hausdorff space, as on the page. They hold for every real ℓ.
+    checked: 2026-12-28
+
+prop:conjugation-of-rotational-invariant-curves:
+  - decl: TauCeti.isRotationalInvariantCurve_image_homeomorph_iff
+    source: tauceti
+    match: same
+    note: >-
+      The equivalence of the page, for every real ℓ.
+    checked: 2026-12-28
+
+thm:jordan-curve-theorem:
+  - decl: [TauCeti.IsJordanCurve.natCard_connectedComponents_compl_eq_two,
+      TauCeti.IsJordanCurve.connectedComponentIn_eq_filledHull_sdiff_or_compl,
+      TauCeti.isBounded_filledHull, TauCeti.IsJordanCurve.frontier_connectedComponentIn]
+    source: tauceti
+    match: same
+    note: >-
+      IsJordanCurve Γ says that Γ is homeomorphic to the unit circle. The first declaration says that the
+      complement has exactly two connected components. By the second one they are filledHull Γ \ Γ and the
+      complement of filledHull Γ, where filledHull Γ is the set of the points whose component in the complement of
+      Γ is bounded. By the third one filledHull Γ is bounded, because Γ is. So the first component is bounded,
+      and the second one is not, because the plane is not bounded. The last declaration says that Γ is the
+      frontier of each component. The page deduces the theorem from the
+      theorem for the sphere, which it quotes without proof; Tau Ceti proves both.
+    checked: 2026-12-28

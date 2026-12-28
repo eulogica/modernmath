@@ -43,7 +43,8 @@ keep it.
   metrics.
 * [37Exx Low-dimensional dynamical systems](https://modernmath.com/msc/37Exx/):
   rotations of the circle and the three gap theorem, translation numbers and rotation
-  numbers, homeomorphisms of the circle, and the doubling map.
+  numbers, homeomorphisms of the circle, twist maps of the annulus and their invariant
+  curves, and the doubling map.
 * [37Fxx Dynamical systems over complex numbers](https://modernmath.com/msc/37Fxx/): the
   iteration of polynomials and rational maps, Fatou and Julia sets, the Mandelbrot set,
   renormalization, quasiconformal methods, and Kleinian groups as dynamical systems.

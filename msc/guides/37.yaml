@@ -290,10 +290,10 @@
       hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
 37Exx:
   title: Low-dimensional dynamical systems
-  topics: rotations of the circle, rotation numbers, and the doubling map
+  topics: rotations of the circle, rotation numbers, twist maps of the annulus, and the doubling map
   description: >-
-    Low-dimensional dynamical systems in ModernMath: homeomorphisms of the circle and their
-    rotation numbers, the three gap theorem, and the doubling map.
+    Low-dimensional dynamics in ModernMath: homeomorphisms of the circle, rotation numbers,
+    the three gap theorem, twist maps of the annulus, and the doubling map.
   about:
     - >-
       A [rotation of the circle](37-dynamical-systems/45-circle-rotations) moves every point
@@ -301,19 +301,23 @@
       finite; otherwise every orbit is dense in the circle. By the
       [three gap theorem](37-dynamical-systems/46-three-gap-theorem) the first points of an
       orbit, however many are taken, cut the circle into arcs of at most three different
-      lengths.
-    - >-
-      A homeomorphism of the circle that preserves the orientation has a
+      lengths. A homeomorphism of the circle that preserves the orientation has a
       [rotation number](37-dynamical-systems/52-rotation-numbers), the average angle by which
-      it turns the points. It is a rational multiple of the full turn if and only if there is
-      a periodic point. To count full turns, one passes to a map of the line that commutes
+      it turns the points. To count full turns, one passes to a map of the line that commutes
       with the translation by 1, and this map has a
       [translation number](37-dynamical-systems/61-translation-numbers).
+    - >-
+      A [twist map](37-dynamical-systems/115-twist-maps) is a homeomorphism of an annulus that
+      preserves the two ends of the annulus and turns every radial segment to the same side.
+      If it preserves an area, then a simple closed curve that goes around the open annulus
+      and is
+      [invariant under the map](37-dynamical-systems/127-invariant-curves-of-twist-maps) is
+      the graph of a function of the angle, by a theorem of Birkhoff.
     - >-
       The [doubling map](37-dynamical-systems/53-doubling-map) sends every point of the circle
       to the point at twice its angle, and it acts on the binary expansion of the angle by
       deleting the first digit. This sub-area is also for maps of the interval and of trees,
-      renormalization, homeomorphisms and flows of surfaces, and twist maps.
+      renormalization, and homeomorphisms and flows of surfaces.
 37Fxx:
   title: Dynamical systems over complex numbers
   topics: Julia sets, rational maps, and the Mandelbrot set

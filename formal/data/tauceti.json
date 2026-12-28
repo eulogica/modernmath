@@ -9590,6 +9590,54 @@
    "start": 67,
    "kind": "theorem"
   },
+  "Homeomorph.annulusHomeomorphOfLift": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 285,
+   "end": 302,
+   "start": 282,
+   "kind": "def"
+  },
+  "Homeomorph.annulusHomeomorphOfLift_coe": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 309,
+   "end": 313,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "Homeomorph.annulusHomeomorphOfLift_refl": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 347,
+   "end": 351,
+   "start": 345,
+   "kind": "theorem"
+  },
+  "Homeomorph.annulusHomeomorphOfLift_symm": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 339,
+   "end": 343,
+   "start": 336,
+   "kind": "theorem"
+  },
+  "Homeomorph.annulusHomeomorphOfLift_trans": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 356,
+   "end": 361,
+   "start": 353,
+   "kind": "theorem"
+  },
+  "Homeomorph.annulusHomeomorphOfLift_trans_stripDeck": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 367,
+   "end": 376,
+   "start": 363,
+   "kind": "theorem"
+  },
   "Homeomorph.conjFlow": {
    "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
    "module": "TauCeti.Dynamics.Flow.Conjugacy",
@@ -9614,12 +9662,28 @@
    "start": 145,
    "kind": "theorem"
   },
+  "Homeomorph.eq_annulusHomeomorphOfLift": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 325,
+   "end": 334,
+   "start": 323,
+   "kind": "theorem"
+  },
   "Homeomorph.finrank_eq_of_chartedSpace": {
    "file": "TauCeti/Geometry/Manifold/InvarianceOfDomain.lean",
    "module": "TauCeti.Geometry.Manifold.InvarianceOfDomain",
    "line": 173,
    "end": 183,
    "start": 171,
+   "kind": "theorem"
+  },
+  "Homeomorph.image_annulusHomeomorphOfLift_of_mapsTo_line": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 380,
+   "end": 396,
+   "start": 378,
    "kind": "theorem"
   },
   "Homeomorph.image_nonwanderingSet": {
@@ -10887,6 +10951,14 @@
    "line": 116,
    "end": 120,
    "start": 114,
+   "kind": "theorem"
+  },
+  "IsLocalDiffeomorphOn.contMDiffOn_invFunOn": {
+   "file": "TauCeti/Geometry/Manifold/LocalDiffeomorph/Injective.lean",
+   "module": "TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective",
+   "line": 59,
+   "end": 70,
+   "start": 57,
    "kind": "theorem"
   },
   "IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction": {
@@ -24292,6 +24364,38 @@
    "start": 244,
    "kind": "theorem"
   },
+  "TauCeti.Examples.ExactTwistMap.hasFDerivAt_primitive_shiftedShear_zero": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.Exact.Basic",
+   "line": 140,
+   "end": 153,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.ExactTwistMap.isExactForPrimitive_standardMap": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.Exact.Basic",
+   "line": 172,
+   "end": 191,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.ExactTwistMap.isMonotoneTwistMap_shiftedShear": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.Exact.Basic",
+   "line": 88,
+   "end": 126,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.ExactTwistMap.measurePreserving_shiftedShear": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.Exact.Basic",
+   "line": 129,
+   "end": 136,
+   "start": 128,
+   "kind": "theorem"
+  },
   "TauCeti.Examples.FlowMixing.not_isTopologicallyMixing_translationFlow": {
    "file": "TauCeti/Examples/Dynamics/Flow/TopologicalMixing.lean",
    "module": "TauCeti.Examples.Dynamics.Flow.TopologicalMixing",
@@ -24418,6 +24522,22 @@
    "line": 55,
    "end": 89,
    "start": 53,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.TwistLift.isTwistLift_shear": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.TwistLift",
+   "line": 53,
+   "end": 57,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.TwistMapExactMeasure.measurePreserving_standardMap": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Measure.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.Exact.Measure",
+   "line": 32,
+   "end": 41,
+   "start": 30,
    "kind": "theorem"
   },
   "TauCeti.Examples.catCLE_vMinus": {
@@ -29868,6 +29988,54 @@
    "start": 36,
    "kind": "def"
   },
+  "TauCeti.IsExactForPrimitive": {
+   "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Dynamics.TwistMap.Exact.Basic",
+   "line": 57,
+   "end": 61,
+   "start": 54,
+   "kind": "def"
+  },
+  "TauCeti.IsExactForPrimitive.comp_fiber": {
+   "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Dynamics.TwistMap.Exact.Basic",
+   "line": 115,
+   "end": 147,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "TauCeti.IsExactForPrimitive.eq_zero_of_flux": {
+   "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Dynamics.TwistMap.Exact.Basic",
+   "line": 98,
+   "end": 106,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.IsExactForPrimitive.fderiv_apply_zero_one_mul_det": {
+   "file": "TauCeti/Dynamics/TwistMap/Exact/Area.lean",
+   "module": "TauCeti.Dynamics.TwistMap.Exact.Area",
+   "line": 50,
+   "end": 79,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "TauCeti.IsExactForPrimitive.integral_flux_eq_zero": {
+   "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+   "module": "TauCeti.Dynamics.TwistMap.Exact.Basic",
+   "line": 75,
+   "end": 92,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.IsExactForPrimitive.map_withDensity_eq_self": {
+   "file": "TauCeti/Dynamics/TwistMap/Exact/Measure.lean",
+   "module": "TauCeti.Dynamics.TwistMap.Exact.Measure",
+   "line": 52,
+   "end": 84,
+   "start": 48,
+   "kind": "theorem"
+  },
   "TauCeti.IsExpansive": {
    "file": "TauCeti/Dynamics/Expansive.lean",
    "module": "TauCeti.Dynamics.Expansive",
@@ -30844,6 +31012,30 @@
    "start": 109,
    "kind": "theorem"
   },
+  "TauCeti.IsJordanCurve.connectedComponentIn_eq_filledHull_sdiff_or_compl": {
+   "file": "TauCeti/Analysis/Complex/PlaneSeparation/Inside.lean",
+   "module": "TauCeti.Analysis.Complex.PlaneSeparation.Inside",
+   "line": 228,
+   "end": 236,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "TauCeti.IsJordanCurve.frontier_connectedComponentIn": {
+   "file": "TauCeti/Analysis/Complex/PlaneSeparation/JordanCurve.lean",
+   "module": "TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve",
+   "line": 176,
+   "end": 184,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "TauCeti.IsJordanCurve.natCard_connectedComponents_compl_eq_two": {
+   "file": "TauCeti/Analysis/Complex/PlaneSeparation/Inside.lean",
+   "module": "TauCeti.Analysis.Complex.PlaneSeparation.Inside",
+   "line": 278,
+   "end": 299,
+   "start": 275,
+   "kind": "theorem"
+  },
   "TauCeti.IsKernelCokernelPair": {
    "file": "TauCeti/CategoryTheory/Exact/KernelCokernelPair.lean",
    "module": "TauCeti.CategoryTheory.Exact.KernelCokernelPair",
@@ -31052,6 +31244,62 @@
    "start": 250,
    "kind": "theorem"
   },
+  "TauCeti.IsMonotoneTwistMap": {
+   "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Basic.lean",
+   "module": "TauCeti.Dynamics.TwistMap.OpenStrip.Basic",
+   "line": 96,
+   "end": 103,
+   "start": 93,
+   "kind": "structure"
+  },
+  "TauCeti.IsMonotoneTwistMap.hasFDerivAt_stripBandGeneratingFunction": {
+   "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+   "module": "TauCeti.Dynamics.TwistMap.GeneratingFunction",
+   "line": 69,
+   "end": 80,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMonotoneTwistMap.injOn_stripTwistCoord": {
+   "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+   "module": "TauCeti.Dynamics.TwistMap.GeneratingFunction",
+   "line": 52,
+   "end": 55,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMonotoneTwistMap.isOpen_image_stripTwistCoord": {
+   "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+   "module": "TauCeti.Dynamics.TwistMap.GeneratingFunction",
+   "line": 58,
+   "end": 62,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMonotoneTwistMap.openStripFiberConj": {
+   "file": "TauCeti/Dynamics/TwistMap/FiberConj.lean",
+   "module": "TauCeti.Dynamics.TwistMap.FiberConj",
+   "line": 141,
+   "end": 192,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMonotoneTwistMap.periodic_stripBandGeneratingFunction": {
+   "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+   "module": "TauCeti.Dynamics.TwistMap.GeneratingFunction",
+   "line": 84,
+   "end": 89,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "TauCeti.IsMonotoneTwistMap.transHomeomorph_stripDeck": {
+   "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Deck.lean",
+   "module": "TauCeti.Dynamics.TwistMap.OpenStrip.Deck",
+   "line": 73,
+   "end": 86,
+   "start": 70,
+   "kind": "theorem"
+  },
   "TauCeti.IsMostowRigid": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Mostow",
@@ -31218,6 +31466,30 @@
    "line": 1038,
    "end": 1041,
    "start": 1036,
+   "kind": "theorem"
+  },
+  "TauCeti.IsOpenStripTwistLift": {
+   "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Basic.lean",
+   "module": "TauCeti.Dynamics.TwistMap.OpenStrip.Basic",
+   "line": 70,
+   "end": 91,
+   "start": 64,
+   "kind": "structure"
+  },
+  "TauCeti.IsOpenStripTwistLift.openStripFiberConj": {
+   "file": "TauCeti/Dynamics/TwistMap/FiberConj.lean",
+   "module": "TauCeti.Dynamics.TwistMap.FiberConj",
+   "line": 94,
+   "end": 131,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "TauCeti.IsOpenStripTwistLift.transHomeomorph_stripDeck": {
+   "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Deck.lean",
+   "module": "TauCeti.Dynamics.TwistMap.OpenStrip.Deck",
+   "line": 48,
+   "end": 64,
+   "start": 45,
    "kind": "theorem"
   },
   "TauCeti.IsOperatorConcaveOn": {
@@ -31428,6 +31700,22 @@
    "start": 469,
    "kind": "theorem"
   },
+  "TauCeti.IsRotationalInvariantCurve": {
+   "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+   "module": "TauCeti.Dynamics.Annulus.RotationalInvariantCurve",
+   "line": 63,
+   "end": 70,
+   "start": 60,
+   "kind": "structure"
+  },
+  "TauCeti.IsRotationalInvariantCurve.not_nullhomotopic": {
+   "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+   "module": "TauCeti.Dynamics.Annulus.RotationalInvariantCurve",
+   "line": 84,
+   "end": 91,
+   "start": 81,
+   "kind": "theorem"
+  },
   "TauCeti.IsSphereBoundsBall": {
    "file": "TauCeti/Geometry/Manifold/Irreducible.lean",
    "module": "TauCeti.Geometry.Manifold.Irreducible",
@@ -31506,6 +31794,38 @@
    "line": 45,
    "end": 51,
    "start": 43,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTwistLift": {
+   "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Dynamics.TwistMap.TwistLift",
+   "line": 85,
+   "end": 96,
+   "start": 79,
+   "kind": "structure"
+  },
+  "TauCeti.IsTwistLift.isOpenStripTwistLift": {
+   "file": "TauCeti/Dynamics/TwistMap/OpenStrip/OfClosed.lean",
+   "module": "TauCeti.Dynamics.TwistMap.OpenStrip.OfClosed",
+   "line": 74,
+   "end": 105,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTwistLift.strictAnti_fst_symm_apply": {
+   "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Dynamics.TwistMap.TwistLift",
+   "line": 179,
+   "end": 201,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "TauCeti.IsTwistLift.trans_stripDeck": {
+   "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Dynamics.TwistMap.TwistLift",
+   "line": 204,
+   "end": 209,
+   "start": 203,
    "kind": "theorem"
   },
   "TauCeti.IsTwoUniformlySmooth.tendsto_modulusOfSmoothness_div": {
@@ -44356,6 +44676,14 @@
    "start": 30,
    "kind": "def"
   },
+  "TauCeti.contDiffAt_stripGeneratingFunction": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.GeneratingFunction",
+   "line": 147,
+   "end": 181,
+   "start": 145,
+   "kind": "theorem"
+  },
   "TauCeti.contDiffOn_one_of_hasDerivAt_single": {
    "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
    "module": "TauCeti.Analysis.Calculus.FDeriv.PartialDerivatives",
@@ -46132,6 +46460,14 @@
    "start": 59,
    "kind": "theorem"
   },
+  "TauCeti.exists_equiv_periodic_of_isStripGenerating": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.CyclicAction",
+   "line": 262,
+   "end": 293,
+   "start": 253,
+   "kind": "theorem"
+  },
   "TauCeti.exists_eventually_forall_hasDerivAt_fderiv_of_contDiffOn": {
    "file": "TauCeti/Dynamics/Flow/RestPoint.lean",
    "module": "TauCeti.Dynamics.Flow.RestPoint",
@@ -46954,6 +47290,14 @@
    "line": 658,
    "end": 679,
    "start": 654,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_cyclicAction_eq_zero_iff": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.CyclicAction",
+   "line": 170,
+   "end": 188,
+   "start": 165,
    "kind": "theorem"
   },
   "TauCeti.fderiv_flowOfLipschitz_apply_of_forall_lieBracket_eq_zero": {
@@ -47972,6 +48316,14 @@
    "start": 127,
    "kind": "lemma"
   },
+  "TauCeti.hasFDerivAt_stripGeneratingFunction": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.GeneratingFunction",
+   "line": 264,
+   "end": 300,
+   "start": 260,
+   "kind": "theorem"
+  },
   "TauCeti.hasGeometricStructure_iff_exists_isQuotientCoveringMap": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/GeometricStructure/UniversalCover.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.GeometricStructure.UniversalCover",
@@ -48447,6 +48799,14 @@
    "start": 129,
    "kind": "theorem"
   },
+  "TauCeti.image_setOf_snd_eq_of_apply_add": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 139,
+   "end": 148,
+   "start": 137,
+   "kind": "theorem"
+  },
   "TauCeti.index_sl2ZModThreeQuaternionSubgroup": {
    "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Three",
@@ -48909,6 +49269,14 @@
    "line": 73,
    "end": 122,
    "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.isBounded_filledHull": {
+   "file": "TauCeti/Analysis/Normed/Module/FilledHull.lean",
+   "module": "TauCeti.Analysis.Normed.Module.FilledHull",
+   "line": 164,
+   "end": 168,
+   "start": 162,
    "kind": "theorem"
   },
   "TauCeti.isBounded_roomsAndPassages": {
@@ -49687,6 +50055,14 @@
    "start": 876,
    "kind": "theorem"
   },
+  "TauCeti.isLocalDiffeomorphOn_stripTwistCoord": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.TwistBand",
+   "line": 177,
+   "end": 186,
+   "start": 172,
+   "kind": "theorem"
+  },
   "TauCeti.isLocalDiffeomorph_of_mfderiv_eq": {
    "file": "TauCeti/Geometry/Manifold/LocalDiffeomorph/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic",
@@ -49765,6 +50141,22 @@
    "line": 66,
    "end": 74,
    "start": 64,
+   "kind": "theorem"
+  },
+  "TauCeti.isMonotoneTwistMap_logShear": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/OpenStrip/Basic.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.OpenStrip.Basic",
+   "line": 178,
+   "end": 211,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "TauCeti.isMonotoneTwistMap_standardMap": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/OpenStrip/Basic.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.OpenStrip.Basic",
+   "line": 101,
+   "end": 138,
+   "start": 100,
    "kind": "theorem"
   },
   "TauCeti.isMostowRigid_iff": {
@@ -50007,6 +50399,22 @@
    "start": 413,
    "kind": "theorem"
   },
+  "TauCeti.isRotationalInvariantCurve_iff": {
+   "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+   "module": "TauCeti.Dynamics.Annulus.RotationalInvariantCurve",
+   "line": 152,
+   "end": 157,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.isRotationalInvariantCurve_image_homeomorph_iff": {
+   "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+   "module": "TauCeti.Dynamics.Annulus.RotationalInvariantCurve",
+   "line": 162,
+   "end": 165,
+   "start": 159,
+   "kind": "theorem"
+  },
   "TauCeti.isSemisimpleRing_of_forall_isMaximal_projective_quotient": {
    "file": "TauCeti/RingTheory/SimpleModule/InjectiveProjective.lean",
    "module": "TauCeti.RingTheory.SimpleModule.InjectiveProjective",
@@ -50085,6 +50493,30 @@
    "line": 534,
    "end": 538,
    "start": 533,
+   "kind": "theorem"
+  },
+  "TauCeti.isTwistLift_stripFiberConj_iff": {
+   "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Dynamics.TwistMap.TwistLift",
+   "line": 360,
+   "end": 362,
+   "start": 358,
+   "kind": "theorem"
+  },
+  "TauCeti.isTwistLift_symm_iff": {
+   "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Dynamics.TwistMap.TwistLift",
+   "line": 236,
+   "end": 266,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "TauCeti.isTwistLift_symm_stripFiberConj_iff": {
+   "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Dynamics.TwistMap.TwistLift",
+   "line": 345,
+   "end": 356,
+   "start": 341,
    "kind": "theorem"
   },
   "TauCeti.isTwoUniformlySmooth_strongDual_iff": {
@@ -53063,6 +53495,14 @@
    "start": 126,
    "kind": "theorem"
   },
+  "TauCeti.openStripFiberConj": {
+   "file": "TauCeti/Dynamics/TwistMap/FiberConj.lean",
+   "module": "TauCeti.Dynamics.TwistMap.FiberConj",
+   "line": 51,
+   "end": 54,
+   "start": 48,
+   "kind": "def"
+  },
   "TauCeti.orthogonalCircleCenter": {
    "file": "TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Poincare.OrthogonalCircle",
@@ -54511,6 +54951,14 @@
    "start": 64,
    "kind": "theorem"
   },
+  "TauCeti.snd_symm_apply_of_mapsTo_line": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 249,
+   "end": 253,
+   "start": 247,
+   "kind": "theorem"
+  },
   "TauCeti.soOddRootDatum": {
    "file": "TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/RootDatum.lean",
    "module": "TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum",
@@ -54631,6 +55079,14 @@
    "start": 193,
    "kind": "theorem"
   },
+  "TauCeti.standardMap": {
+   "file": "TauCeti/Examples/Dynamics/TwistMap/OpenStrip/Basic.lean",
+   "module": "TauCeti.Examples.Dynamics.TwistMap.OpenStrip.Basic",
+   "line": 45,
+   "end": 51,
+   "start": 43,
+   "kind": "def"
+  },
   "TauCeti.standardOrthogonalGroupEquiv": {
    "file": "TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/QuadraticForm.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm",
@@ -54671,6 +55127,14 @@
    "start": 389,
    "kind": "theorem"
   },
+  "TauCeti.strictMono_fst_of_mapsTo_line": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 227,
+   "end": 245,
+   "start": 225,
+   "kind": "theorem"
+  },
   "TauCeti.strictUpperTriangular": {
    "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
    "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
@@ -54685,6 +55149,70 @@
    "line": 294,
    "end": 300,
    "start": 292,
+   "kind": "def"
+  },
+  "TauCeti.stripBandGeneratingFunction": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.TwistBand",
+   "line": 218,
+   "end": 220,
+   "start": 212,
+   "kind": "def"
+  },
+  "TauCeti.stripBandGeneratingFunction_affineShear": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.TwistBand",
+   "line": 557,
+   "end": 584,
+   "start": 551,
+   "kind": "theorem"
+  },
+  "TauCeti.stripBandGeneratingFunction_stripTwistCoord": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.TwistBand",
+   "line": 230,
+   "end": 233,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "TauCeti.stripDeck": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 179,
+   "end": 180,
+   "start": 178,
+   "kind": "def"
+  },
+  "TauCeti.stripFiberConj": {
+   "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+   "module": "TauCeti.Dynamics.TwistMap.TwistLift",
+   "line": 285,
+   "end": 286,
+   "start": 283,
+   "kind": "def"
+  },
+  "TauCeti.stripGeneratingFunction": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.GeneratingFunction",
+   "line": 88,
+   "end": 89,
+   "start": 85,
+   "kind": "def"
+  },
+  "TauCeti.stripGeneratingFunction_add_fst": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.GeneratingFunction",
+   "line": 120,
+   "end": 122,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.stripTwistCoord": {
+   "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+   "module": "TauCeti.Geometry.Symplectic.Annulus.GeneratingFunction",
+   "line": 307,
+   "end": 308,
+   "start": 304,
    "kind": "def"
   },
   "TauCeti.sub_weylGroup_smul_mem_posRootCone_of_dominantIntegral": {
@@ -54767,6 +55295,14 @@
    "start": 205,
    "kind": "theorem"
   },
+  "TauCeti.surjective_fst_apply_of_apply_add": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 118,
+   "end": 135,
+   "start": 116,
+   "kind": "theorem"
+  },
   "TauCeti.surjective_inclusionInDoubleDual_iff_forall_exists_norm_apply_eq_norm": {
    "file": "TauCeti/Analysis/Normed/Module/Dual/Reflexive/NormAttaining.lean",
    "module": "TauCeti.Analysis.Normed.Module.Dual.Reflexive.NormAttaining",
@@ -54821,6 +55357,14 @@
    "line": 397,
    "end": 404,
    "start": 396,
+   "kind": "theorem"
+  },
+  "TauCeti.symm_apply_add_of_apply_add": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 163,
+   "end": 167,
+   "start": 161,
    "kind": "theorem"
   },
   "TauCeti.t2Space_doubleGlueData_iff": {
@@ -55397,6 +55941,22 @@
    "line": 107,
    "end": 112,
    "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.trans_apply_add_of_apply_add": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 211,
+   "end": 215,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "TauCeti.trans_stripDeck_apply_add_of_apply_add": {
+   "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+   "module": "TauCeti.Topology.Instances.AddCircle.Annulus",
+   "line": 219,
+   "end": 223,
+   "start": 217,
    "kind": "theorem"
   },
   "TauCeti.translationFlow": {

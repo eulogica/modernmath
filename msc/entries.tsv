@@ -600,6 +600,8 @@ stem	primary	secondary	note
 37-dynamical-systems/98-persistence-of-periodic-points	37C25	37C20 58C30 26B10	openness of the condition that all periodic points of bounded period are nondegenerate, and generic hyperbolicity by local perturbations (37C20); fixed points of maps of Banach spaces (58C30); implicit function theorem, continuation of zeros (26B10)
 37-dynamical-systems/104-periodic-orbits-of-flows	37C27	37C10	flows on topological spaces (37C10)
 37-dynamical-systems/105-limits-of-periodic-orbits	37C27	37C10 34C25	flows and their time maps (37C10); periods of the periodic solutions of ordinary differential equations (34C25)
+37-dynamical-systems/115-twist-maps	37E40	37J11 70H15	symplectic maps (37J11); generating functions of canonical transformations (70H15)
+37-dynamical-systems/127-invariant-curves-of-twist-maps	37E40	37E45 37E30	rotation numbers (37E45); homeomorphisms of the annulus (37E30)
 37-dynamical-systems/99-period-doubling	37G15	37C25 55M20	numbers of periodic points of nearby maps (37C25); the fixed-point index, defined by homology (55M20)
 37-dynamical-systems/110-hyperbolic-sets	37D05	37D20	Anosov diffeomorphisms (37D20)
 37-dynamical-systems/111-hyperbolic-splitting	37D05	37D20	Anosov diffeomorphisms (37D20)

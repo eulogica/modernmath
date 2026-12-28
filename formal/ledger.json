@@ -272233,6 +272233,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Homeomorph.annulusHomeomorphOfLift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "def",
+  "line": 285,
+  "labels": [
+   "def:strip-and-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.annulusHomeomorphOfLift_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.annulusHomeomorphOfLift_refl",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.annulusHomeomorphOfLift_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.annulusHomeomorphOfLift_trans",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.annulusHomeomorphOfLift_trans_stripDeck",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Homeomorph.conjFlow",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Conjugacy.lean",
@@ -272272,6 +272350,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Homeomorph.eq_annulusHomeomorphOfLift",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Homeomorph.finrank_eq_of_chartedSpace",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/InvarianceOfDomain.lean",
@@ -272279,6 +272370,19 @@
   "line": 173,
   "labels": [
    "cor:dimension-invariance-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Homeomorph.image_annulusHomeomorphOfLift_of_mapsTo_line",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "prop:invariant-horizontal-lines"
   ],
   "sha256": null,
   "group": 2,
@@ -274345,6 +274449,19 @@
   "line": 116,
   "labels": [
    "cor:dimension-invariance-smooth"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsLocalDiffeomorphOn.contMDiffOn_invFunOn",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LocalDiffeomorph/Injective.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:twist-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -296263,6 +296380,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Examples.ExactTwistMap.hasFDerivAt_primitive_shiftedShear_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "ex:exact-twist-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ExactTwistMap.isExactForPrimitive_standardMap",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "ex:exactness-of-the-standard-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ExactTwistMap.isMonotoneTwistMap_shiftedShear",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "ex:shears"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.ExactTwistMap.measurePreserving_shiftedShear",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "ex:exact-twist-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Examples.FlowMixing.not_isTopologicallyMixing_translationFlow",
   "source": "tauceti",
   "file": "TauCeti/Examples/Dynamics/Flow/TopologicalMixing.lean",
@@ -296465,6 +296634,32 @@
   "line": 55,
   "labels": [
    "ex:non-wandering-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.TwistLift.isTwistLift_shear",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "ex:shears"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.TwistMapExactMeasure.measurePreserving_standardMap",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/Exact/Measure.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "ex:exactness-of-the-standard-map"
   ],
   "sha256": null,
   "group": 2,
@@ -305360,6 +305555,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsExactForPrimitive",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:exact-map-of-the-strip"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExactForPrimitive.comp_fiber",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:exact-maps-and-changes-of-the-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExactForPrimitive.eq_zero_of_flux",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:flux-of-an-exact-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExactForPrimitive.fderiv_apply_zero_one_mul_det",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/Exact/Area.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:exact-maps-preserve-area"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExactForPrimitive.integral_flux_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/Exact/Basic.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:flux-of-an-exact-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsExactForPrimitive.map_withDensity_eq_self",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/Exact/Measure.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:exact-maps-preserve-a-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsExpansive",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Expansive.lean",
@@ -306951,6 +307224,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsJordanCurve.connectedComponentIn_eq_filledHull_sdiff_or_compl",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PlaneSeparation/Inside.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "thm:jordan-curve-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsJordanCurve.frontier_connectedComponentIn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PlaneSeparation/JordanCurve.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:jordan-curve-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsJordanCurve.natCard_connectedComponents_compl_eq_two",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/PlaneSeparation/Inside.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:jordan-curve-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsKernelCokernelPair",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Exact/KernelCokernelPair.lean",
@@ -307293,6 +307605,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsMonotoneTwistMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Basic.lean",
+  "kind": "structure",
+  "line": 96,
+  "labels": [
+   "def:monotone-twist-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMonotoneTwistMap.hasFDerivAt_stripBandGeneratingFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:generating-function-of-a-twist-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMonotoneTwistMap.injOn_stripTwistCoord",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:twist-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMonotoneTwistMap.isOpen_image_stripTwistCoord",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:twist-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMonotoneTwistMap.openStripFiberConj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/FiberConj.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:change-of-the-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMonotoneTwistMap.periodic_stripBandGeneratingFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/GeneratingFunction.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:periodicity-of-the-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMonotoneTwistMap.transHomeomorph_stripDeck",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Deck.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:deck-translates-of-twist-lifts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsMostowRigid",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Mostow.lean",
@@ -307561,6 +307964,45 @@
   "line": 1038,
   "labels": [
    "def:nondegenerate-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOpenStripTwistLift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Basic.lean",
+  "kind": "structure",
+  "line": 70,
+  "labels": [
+   "def:twist-lift-of-an-open-strip"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOpenStripTwistLift.openStripFiberConj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/FiberConj.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:change-of-the-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsOpenStripTwistLift.transHomeomorph_stripDeck",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/OpenStrip/Deck.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:deck-translates-of-twist-lifts"
   ],
   "sha256": null,
   "group": 2,
@@ -307907,6 +308349,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsRotationalInvariantCurve",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+  "kind": "structure",
+  "line": 63,
+  "labels": [
+   "def:rotational-invariant-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsRotationalInvariantCurve.not_nullhomotopic",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:parametrisations-of-rotational-invariant-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsSphereBoundsBall",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Irreducible.lean",
@@ -308031,6 +308499,58 @@
   "line": 45,
   "labels": [
    "prop:factors-of-mixing-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTwistLift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "structure",
+  "line": 85,
+  "labels": [
+   "def:twist-lift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTwistLift.isOpenStripTwistLift",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/OpenStrip/OfClosed.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:twist-lifts-restrict-to-the-open-strip"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTwistLift.strictAnti_fst_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:inverse-of-a-twist-lift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTwistLift.trans_stripDeck",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:deck-translates-of-twist-lifts"
   ],
   "sha256": null,
   "group": 2,
@@ -329046,6 +329566,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contDiffAt_stripGeneratingFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:area-preserving-maps-with-zero-flux"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contDiffOn_one_of_hasDerivAt_single",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
@@ -331950,6 +332483,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_equiv_periodic_of_isStripGenerating",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "cor:orbits-and-the-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_eventually_forall_hasDerivAt_fderiv_of_contDiffOn",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/RestPoint.lean",
@@ -333292,6 +333838,19 @@
   "line": 658,
   "labels": [
    "thm:green-function-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fderiv_cyclicAction_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/CyclicAction.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "cor:orbits-and-the-generating-function"
   ],
   "sha256": null,
   "group": 2,
@@ -334951,6 +335510,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasFDerivAt_stripGeneratingFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:area-preserving-maps-with-zero-flux"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasGeometricStructure_iff_exists_isQuotientCoveringMap",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/GeometricStructure/UniversalCover.lean",
@@ -335723,6 +336295,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.image_setOf_snd_eq_of_apply_add",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:invariant-horizontal-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.index_sl2ZModThreeQuaternionSubgroup",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean",
@@ -336472,6 +337057,19 @@
   "line": 73,
   "labels": [
    "thm:kleinian-thick-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isBounded_filledHull",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Module/FilledHull.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:jordan-curve-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -337747,6 +338345,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isLocalDiffeomorphOn_stripTwistCoord",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:twist-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isLocalDiffeomorph_of_mfderiv_eq",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/LocalDiffeomorph/Basic.lean",
@@ -337873,6 +338484,32 @@
   "line": 66,
   "labels": [
    "prop:mixing-of-order-zero-and-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMonotoneTwistMap_logShear",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/OpenStrip/Basic.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "ex:shears"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isMonotoneTwistMap_standardMap",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/OpenStrip/Basic.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "ex:standard-map"
   ],
   "sha256": null,
   "group": 2,
@@ -338272,6 +338909,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isRotationalInvariantCurve_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:parametrisations-of-rotational-invariant-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isRotationalInvariantCurve_image_homeomorph_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:conjugation-of-rotational-invariant-curves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isSemisimpleRing_of_forall_isMaximal_projective_quotient",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/SimpleModule/InjectiveProjective.lean",
@@ -338399,6 +339062,46 @@
   "labels": [
    "def:group-von-neumann-algebra",
    "thm:icc-factor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isTwistLift_stripFiberConj_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:conjugation-by-a-reversal-of-the-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isTwistLift_symm_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "cor:negative-twist-lifts",
+   "thm:inverse-of-a-twist-lift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isTwistLift_symm_stripFiberConj_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "prop:conjugation-by-a-reversal-of-the-height"
   ],
   "sha256": null,
   "group": 2,
@@ -343272,6 +343975,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.openStripFiberConj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/FiberConj.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "prop:change-of-the-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.orthogonalCircleCenter",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean",
@@ -345642,6 +346358,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.snd_symm_apply_of_mapsTo_line",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:invariant-horizontal-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.soOddRootDatum",
   "source": "tauceti",
   "file": "TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/RootDatum.lean",
@@ -345839,6 +346568,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.standardMap",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/TwistMap/OpenStrip/Basic.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "ex:standard-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.standardOrthogonalGroupEquiv",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/OrthogonalGroup/QuadraticForm.lean",
@@ -345905,6 +346647,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.strictMono_fst_of_mapsTo_line",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:invariant-horizontal-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.strictUpperTriangular",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
@@ -345925,6 +346680,110 @@
   "line": 294,
   "labels": [
    "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripBandGeneratingFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+  "kind": "def",
+  "line": 218,
+  "labels": [
+   "thm:generating-function-of-a-twist-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripBandGeneratingFunction_affineShear",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+  "kind": "theorem",
+  "line": 557,
+  "labels": [
+   "ex:generating-function-of-a-shear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripBandGeneratingFunction_stripTwistCoord",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/TwistBand.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:generating-function-of-a-twist-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripDeck",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "def:strip-and-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripFiberConj",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/TwistMap/TwistLift.lean",
+  "kind": "def",
+  "line": 285,
+  "labels": [
+   "prop:conjugation-by-a-reversal-of-the-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripGeneratingFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "prop:area-preserving-maps-with-zero-flux"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripGeneratingFunction_add_fst",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:area-preserving-maps-with-zero-flux"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.stripTwistCoord",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Symplectic/Annulus/GeneratingFunction.lean",
+  "kind": "def",
+  "line": 307,
+  "labels": [
+   "prop:twist-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -346061,6 +346920,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.surjective_fst_apply_of_apply_add",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:invariant-horizontal-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.surjective_inclusionInDoubleDual_iff_forall_exists_norm_apply_eq_norm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/Reflexive/NormAttaining.lean",
@@ -346148,6 +347020,19 @@
   "labels": [
    "cor:quotients-ell1-sums",
    "thm:quotient-ell1"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.symm_apply_add_of_apply_add",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
   ],
   "sha256": null,
   "group": 2,
@@ -347092,6 +347977,32 @@
   "line": 107,
   "labels": [
    "cor:trace-integral-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.trans_apply_add_of_apply_add",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.trans_stripDeck_apply_add_of_apply_add",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Instances/AddCircle/Annulus.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:homeomorphisms-induced-on-the-annulus"
   ],
   "sha256": null,
   "group": 2,
