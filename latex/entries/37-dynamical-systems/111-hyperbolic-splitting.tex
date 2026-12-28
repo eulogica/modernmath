@@ -1,20 +1,23 @@
 \section{The splitting of a hyperbolic set}\label{sec:splitting-of-a-hyperbolic-set}
 
-The stable and the unstable subspaces of a hyperbolic set of a diffeomorphism depend continuously on the point, although this is not a part
-of the definition of a hyperbolic set. Consequently their dimensions are locally constant, and the angle between the two subspaces is
-bounded from below on the whole set. For example, let $f$ be the diffeomorphism of the circle $\mathbb{R}/\mathbb{Z}$ that is given by
-$x\mapsto x+\frac1{4\pi}\sin(2\pi x)$. It has the fixed points $0$ and $\frac12$, with the derivatives $\frac32$ and $\frac12$. The two
-points together form a hyperbolic set. The unstable subspace has dimension $1$ at the first point and dimension $0$ at the second one. If a
-hyperbolic set is connected, this cannot happen.
+The splitting of a hyperbolic set of a diffeomorphism consists of the stable subspaces of the tangent spaces, which the iterates of the
+derivative contract exponentially, and of the unstable subspaces, which the iterates of its inverse contract exponentially. These subspaces
+depend continuously on the point, although the definition of a hyperbolic set does not require it. Consequently their dimensions are locally
+constant, and the angle between the two subspaces, at the points where neither of them is $0$, is bounded from below by a positive number.
 
-This page contains, as its main results, the theorem that the stable and the unstable vectors form closed subsets of the tangent bundle
-(Theorem~\ref{thm:stable-and-unstable-bundles-are-closed}), from which the continuity of the splitting follows
-(Theorem~\ref{thm:continuity-of-the-hyperbolic-splitting}); a common bound for the projections onto the two subspaces
-(Theorem~\ref{thm:bounded-projections-of-the-hyperbolic-splitting}); the extension of a hyperbolic splitting to the closure of a set
-(Theorem~\ref{thm:hyperbolic-splitting-over-the-closure}); the existence of adapted metrics, for which the stable vectors are contracted by
-the first power of the derivative and the unstable vectors by the first power of its inverse (Theorem~\ref{thm:adapted-metric}); and the
-theorem that an Anosov diffeomorphism of a manifold of positive dimension has stable and unstable vectors other than $0$ at every point
-(Theorem~\ref{thm:stable-and-unstable-directions-of-anosov-diffeomorphisms}).
+For example, let $f$ be the diffeomorphism of the circle $\mathbb{R}/\mathbb{Z}$ that is given by $x\mapsto x+\frac1{4\pi}\sin(2\pi x)$. It
+has the fixed points $0$ and $\frac12$, with the derivatives $\frac32$ and $\frac12$, and the two points together form a hyperbolic set. The
+unstable subspace has dimension $1$ at the first point and dimension $0$ at the second one. On a connected hyperbolic set the dimensions are
+constant.
+
+This page contains, as its main results, the theorem that the stable vectors of a hyperbolic set form a closed subset of the tangent bundle,
+and so do the unstable vectors (Theorem~\ref{thm:stable-and-unstable-bundles-are-closed}), from which the continuity of the splitting
+follows (Theorem~\ref{thm:continuity-of-the-hyperbolic-splitting}); a common bound for the projections onto the two subspaces
+(Theorem~\ref{thm:bounded-projections-of-the-hyperbolic-splitting}); the extension of a hyperbolic splitting over a set to the closure of
+the set (Theorem~\ref{thm:hyperbolic-splitting-over-the-closure}); the existence of adapted metrics, for which the stable vectors are
+contracted by the first power of the derivative and the unstable vectors by the first power of its inverse
+(Theorem~\ref{thm:adapted-metric}); and the theorem that an Anosov diffeomorphism of a manifold of positive dimension has stable and
+unstable vectors other than $0$ at every point (Theorem~\ref{thm:stable-and-unstable-directions-of-anosov-diffeomorphisms}).
 
 It also contains a criterion for the continuity of families of complementary subspaces of the fibres of a vector bundle
 (Theorem~\ref{thm:complementary-families-of-subspaces}) and its consequence for their dimensions
@@ -34,8 +37,9 @@ $v+w\mapsto v$ for $v\in V$ and $w\in W$.
 \subsection{Complementary families of subspaces}\label{sec:sh-complementary-families}
 
 Let the fibres of a vector bundle be direct sums of two subspaces. The two families of subspaces may depend on the point in an irregular
-way. The following theorem says that they depend continuously on it as soon as each family forms a closed set. This is not true for one
-family alone.
+way. The following theorem says that they depend continuously on it if and only if each of the two families forms a closed set. It gives the
+continuity of a hyperbolic splitting, because the stable and the unstable vectors are described by inequalities between continuous
+functions.
 
 \begin{theorem}[Complementary families of subspaces]\label{thm:complementary-families-of-subspaces}
 \uses{def:vector-bundle, def:vector-bundle-homomorphism}
@@ -89,8 +93,8 @@ $p^{-1}(O)$ cover $E$, and hence $V$ and $W$ are closed.
 \end{proof}
 
 For one family of subspaces, closedness does not imply continuity. In the product bundle $\mathbb{R}\times\mathbb{R}\to\mathbb{R}$ let
-$V_0=\mathbb{R}$ and $V_b=0$ for $b\neq0$. The union of these subspaces is closed, but the dimension is not constant near $0$. The union of
-the complementary subspaces $W_0=0$ and $W_b=\mathbb{R}$ for $b\neq0$ is not closed.
+$V_0=\mathbb{R}$ and $V_b=0$ for $b\neq0$. The union of these subspaces is closed, but the dimension of $V_b$ is not constant near $0$. The
+union of the complementary subspaces $W_0=0$ and $W_b=\mathbb{R}$ for $b\neq0$ is not closed.
 
 \begin{corollary}[Dimensions of complementary families]\label{cor:dimensions-of-complementary-families}
 \uses{def:vector-bundle, def:locally-constant}
@@ -118,6 +122,9 @@ E^u_\Lambda&=\{(x,v)\in TM:x\in\Lambda,\ v\in E^u_x\}
 \]
 are the \emph{stable bundle} and the \emph{unstable bundle} of the splitting.
 \end{definition}
+
+A limit of tangent vectors with bounded orbits need not have a bounded orbit. The following theorem describes the stable vectors by
+inequalities with constants that are the same for all vectors and all points, and such inequalities are preserved under limits.
 
 \begin{theorem}[The stable and the unstable bundle are closed]\label{thm:stable-and-unstable-bundles-are-closed}
 \uses{def:stable-and-unstable-bundle}
@@ -193,13 +200,14 @@ The two dimensions are also constant along every orbit, because $Df(x)$ maps $E^
 they are constant for every Anosov diffeomorphism of $M$.
 
 In a vector space with an inner product, two complementary subspaces can form a very small angle, and then the projection onto one of them
-along the other has a large norm. The following theorem excludes that the angles between $E^s_x$ and $E^u_x$ become arbitrarily small on a
+along the other has a large norm. By the following theorem the angles between $E^s_x$ and $E^u_x$ do not become arbitrarily small on a
 hyperbolic set.
 
 \begin{theorem}[Bounded projections]\label{thm:bounded-projections-of-the-hyperbolic-splitting}
 \uses{def:hyperbolic-set}
-Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$. For $x\in\Lambda$ let $P^s_x$ be the projection of $T_xM$ onto
-$E^s_x$ along $E^u_x$, and $P^u_x$ the projection onto $E^u_x$ along $E^s_x$. There is a number $D>0$ with the following properties.
+Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$ of a smooth manifold with a continuous Riemannian metric. For
+$x\in\Lambda$ let $P^s_x$ be the projection of $T_xM$ onto $E^s_x$ along $E^u_x$, and $P^u_x$ the projection onto $E^u_x$ along $E^s_x$.
+There is a number $D>0$ with the following properties.
 \begin{enumerate}
 \item For all $x\in\Lambda$ and $v\in T_xM$ we have $\|P^s_xv\|\leq D\|v\|$ and $\|P^u_xv\|\leq D\|v\|$.
 \item For all $x\in\Lambda$, $v\in E^s_x$, and $w\in E^u_x$ we have $\|v\|\leq D\|v+w\|$ and $\|w\|\leq D\|v+w\|$.
@@ -280,7 +288,9 @@ Theorem~\ref{thm:complementary-families-of-subspaces} applies to the vector bund
 \subsection{Adapted metrics}\label{sec:sh-adapted-metrics}
 
 If the constant $C$ of a hyperbolic splitting is greater than $1$, then the first powers of the derivative may expand some stable vectors.
-The constant depends on the metric, and there are metrics for which it is $1$. They are called \emph{adapted metrics}.
+For example, let $A$ be the linear map of $\mathbb{R}^2$ whose matrix has the rows $(\frac12,1)$ and $(0,\frac12)$. All vectors are stable
+at the fixed point $0$, but $A$ maps $(0,1)$ to $(1,\frac12)$, whose Euclidean norm is greater than $1$. The constant depends on the metric,
+and there are metrics for which it is $1$. They are called \emph{adapted metrics}.
 
 \begin{theorem}[Adapted metrics]\label{thm:adapted-metric}
 \uses{def:hyperbolic-set, def:riemannian-manifold}
@@ -345,8 +355,8 @@ all $\mu<1$ that are greater than the infimum of the rates.
 
 \subsection{Anosov diffeomorphisms}\label{sec:sh-anosov}
 
-For a hyperbolic set one of the two subspaces can be $0$ at all points, for example for an attracting fixed point. For an Anosov
-diffeomorphism of a manifold of positive dimension this is not possible.
+For a hyperbolic set one of the two subspaces can be $0$ at all points, for example for a fixed point at which all eigenvalues of the
+derivative have an absolute value less than $1$. For an Anosov diffeomorphism of a manifold of positive dimension this is not possible.
 
 \begin{theorem}[Stable and unstable directions of Anosov diffeomorphisms]\label{thm:stable-and-unstable-directions-of-anosov-diffeomorphisms}
 \uses{def:anosov-diffeomorphism}
@@ -386,24 +396,28 @@ $1$.
 
 \history
 
-In his survey of 1967 Smale required the stable and the unstable subspaces of an Anosov diffeomorphism and of a hyperbolic set to depend
-continuously on the point, and he noted that their dimensions are locally constant on a hyperbolic set, but need not be constant
-\cite[p.~759 and p.~776]{Smale1967}. The survey reports that Anosov had examples which show that the Anosov diffeomorphisms would not be an
-open set of diffeomorphisms if the splitting were required to be smooth \cite[p.~760]{Smale1967}. In the book of Arnold and Avez of 1968 the
-continuity is not a part of the definition of the diffeomorphisms of compact connected manifolds that are now called Anosov diffeomorphisms.
-The book remarks that it is easy to show that the two subspaces are uniquely determined, that their dimensions do not depend on the point,
-and that they depend continuously on it \cite[Remark~13.4, p.~56]{ArnoldAvez1968}. It requires in the definition that the two subspaces are
-not $0$ \cite[Definition~13.3, p.~55]{ArnoldAvez1968}; compare Theorem~\ref{thm:stable-and-unstable-directions-of-anosov-diffeomorphisms}.
-For the hyperbolic sets of diffeomorphisms of compact manifolds the continuity of a splitting that is only given at every point is an
-exercise in Shub's lectures of 1978 \cite[Exercise~4.1, pp.~39--40]{Shub1978}.
+In a survey of 1967 Smale required the stable and the unstable subspaces of an Anosov diffeomorphism and of a hyperbolic set to depend
+continuously on the point, and noted that their dimensions are locally constant on a hyperbolic set, but need not be constant
+\cite[p.~759 and p.~776]{Smale1967}. The survey reports that Anosov had examples which show that the Anosov diffeomorphisms of a compact
+manifold would not form an open set of diffeomorphisms if the splitting were required to be smooth \cite[p.~760]{Smale1967}. In the book of
+Arnold and Avez of 1968 the continuity is not a part of the definition of the diffeomorphisms of compact connected manifolds that are now
+called Anosov diffeomorphisms. The book remarks that it is easy to show that the two subspaces are uniquely determined, that their
+dimensions do not depend on the point, and that they depend continuously on it \cite[Remark~13.4, p.~56]{ArnoldAvez1968}. It requires in the
+definition that the two subspaces are not $0$ \cite[Definition~13.3, p.~55]{ArnoldAvez1968}, and so does Godbillon's report of November 1968
+on the work of Anosov and Smale \cite[Definition~5, p.~28]{Godbillon1971}; compare
+Theorem~\ref{thm:stable-and-unstable-directions-of-anosov-diffeomorphisms}. For the hyperbolic sets of diffeomorphisms of compact manifolds
+the continuity of a splitting that is only given at every point is an exercise in Shub's lectures of 1978
+\cite[Exercise~4.1, pp.~39--40]{Shub1978}. None of these works says who first proved the continuity.
 
-Adapted metrics go back to Mather. Smale reports in his survey that Mather had shown him how to change the norms of a vector bundle in such
-a way that the constant of a contracting automorphism becomes $1$ \cite[p.~759]{Smale1967}. In 1970 Hirsch, Palis, Pugh, and Shub defined
+For a linear map of a Euclidean space all of whose eigenvalues $\lambda_i$ satisfy $0<|\lambda_i|<1$, Smale's paper of 1963 on stable
+manifolds gives a norm of the space for which the norm of the map is less than $1$ \cite[Theorem~3.1, p.~102]{Smale1963}. For vector bundles
+the corresponding change of the norms is due to Mather: Smale's survey of 1967 reports that Mather had shown how to choose the norms so that
+the constant of a contracting automorphism becomes $1$ \cite[p.~759]{Smale1967}. In 1970 Hirsch, Palis, Pugh, and Shub defined compact
 hyperbolic sets of diffeomorphisms of compact manifolds by such a metric \cite[Section~2, p.~123]{HirschPalisPughShub1970}. Shub's lectures
 prove, also for compact manifolds, that there are a smooth Riemannian metric on the manifold and a number $\sigma<1$ such that the
 derivative and its inverse contract the stable and the unstable vectors by a factor less than $\sigma$
-\cite[Proposition~4.2, pp.~26--27]{Shub1978}. The proof adds the squares of the norms of the first $n$ images of a vector, for a large $n$.
-On this page the summands have weights, and this gives all factors that are greater than a rate of the splitting.
+\cite[Proposition~4.2, pp.~26--27]{Shub1978}. The proof adds the squares of the norms of a vector and of its first $n-1$ images, for a large
+$n$. On this page the summands have weights, and this gives all factors that are greater than a rate of the splitting.
 
 % formalisation-note
 
