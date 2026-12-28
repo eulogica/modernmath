@@ -220,4 +220,4 @@ Kashiwara and Schapira characterise the extension by its preservation of colimit
 In Mathlib, the category of elements of a functor is defined by Kim Morrison and Joël Riou in `Mathlib/CategoryTheory/Elements.lean`. Dense functors are defined by Joël Riou in `Mathlib/CategoryTheory/Functor/KanExtension/Dense.lean`, and
 `DenseIff.lean` in the same directory contains the characterisations. The density of the Yoneda embedding, the extension of functors to presheaves, and the functor $F_!$ are in
 `DenseAtYoneda.lean`, `RestrictedYoneda.lean`, and `Yoneda.lean` in that directory, by Joël Riou and Bhavik Mehta. The slices of a category of presheaves are in
-`Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean`, by Markus Himmel. The links do not cover {prf:ref}`ex-dense-functors`.
+`Mathlib/CategoryTheory/Comma/Presheaf/Basic.lean`, by Julia Himmel. The links do not cover {prf:ref}`ex-dense-functors`.

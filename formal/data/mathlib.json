@@ -9588,6 +9588,14 @@
     "0038"
    ]
   },
+  "CategoryTheory.Adjunction.strongEpi_map_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Functor/EpiMono.lean",
+   "module": "Mathlib.CategoryTheory.Functor.EpiMono",
+   "line": 234,
+   "end": 239,
+   "start": 233,
+   "kind": "theorem"
+  },
   "CategoryTheory.Adjunction.toMonad": {
    "file": "Mathlib/CategoryTheory/Monad/Adjunction.lean",
    "module": "Mathlib.CategoryTheory.Monad.Adjunction",
@@ -9627,6 +9635,14 @@
    "end": 124,
    "start": 116,
    "kind": "structure"
+  },
+  "CategoryTheory.Balanced": {
+   "file": "Mathlib/CategoryTheory/Balanced.lean",
+   "module": "Mathlib.CategoryTheory.Balanced",
+   "line": 34,
+   "end": 35,
+   "start": 33,
+   "kind": "class"
   },
   "CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan": {
    "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
@@ -9840,6 +9856,14 @@
    "start": 327,
    "kind": "lemma"
   },
+  "CategoryTheory.Congruence": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 107,
+   "end": 110,
+   "start": 105,
+   "kind": "class"
+  },
   "CategoryTheory.ConnectedComponents": {
    "file": "Mathlib/CategoryTheory/ConnectedComponents.lean",
    "module": "Mathlib.CategoryTheory.ConnectedComponents",
@@ -9903,6 +9927,30 @@
    "end": 45,
    "start": 38,
    "kind": "structure"
+  },
+  "CategoryTheory.EffectiveEpi": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 71,
+   "end": 73,
+   "start": 65,
+   "kind": "class"
+  },
+  "CategoryTheory.EffectiveEpiFamily": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 141,
+   "end": 143,
+   "start": 136,
+   "kind": "class"
+  },
+  "CategoryTheory.EffectiveEpiStruct.isColimitCoforkOfIsPullback": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 523,
+   "end": 531,
+   "start": 520,
+   "kind": "def"
   },
   "CategoryTheory.EffectiveEquivalenceRelation": {
    "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
@@ -10029,6 +10077,22 @@
    "end": 97,
    "start": 82,
    "kind": "structure"
+  },
+  "CategoryTheory.ExtremalEpi": {
+   "file": "Mathlib/CategoryTheory/ExtremalEpi.lean",
+   "module": "Mathlib.CategoryTheory.ExtremalEpi",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "class"
+  },
+  "CategoryTheory.ExtremalEpi.mk_of_hasEqualizers": {
+   "file": "Mathlib/CategoryTheory/ExtremalEpi.lean",
+   "module": "Mathlib.CategoryTheory.ExtremalEpi",
+   "line": 51,
+   "end": 57,
+   "start": 51,
+   "kind": "lemma"
   },
   "CategoryTheory.FreeMonoidalCategory": {
    "file": "Mathlib/CategoryTheory/Monoidal/Free/Basic.lean",
@@ -10310,6 +10374,14 @@
    "start": 130,
    "kind": "structure"
   },
+  "CategoryTheory.Functor.FullyFaithful.reflectsIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 55,
+   "end": 57,
+   "start": 55,
+   "kind": "lemma"
+  },
   "CategoryTheory.Functor.HasPointwiseLeftKanExtension": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
    "module": "Mathlib.CategoryTheory.Functor.KanExtension.Pointwise",
@@ -10551,6 +10623,14 @@
    "start": 69,
    "kind": "structure"
   },
+  "CategoryTheory.Functor.ReflectsIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 39,
+   "end": 41,
+   "start": 35,
+   "kind": "class"
+  },
   "CategoryTheory.Functor.RepresentableBy": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -10665,6 +10745,14 @@
    "end": 72,
    "start": 68,
    "kind": "lemma"
+  },
+  "CategoryTheory.Functor.congruence_homRel": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 113,
+   "end": 120,
+   "start": 112,
+   "kind": "instance"
   },
   "CategoryTheory.Functor.coreflective'": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
@@ -10848,6 +10936,14 @@
    "line": 111,
    "end": 116,
    "start": 108,
+   "kind": "def"
+  },
+  "CategoryTheory.Functor.homRel": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 41,
+   "end": 42,
+   "start": 40,
    "kind": "def"
   },
   "CategoryTheory.Functor.homologySequence_exact₁": {
@@ -11130,6 +11226,14 @@
    "start": 714,
    "kind": "def"
   },
+  "CategoryTheory.Functor.preservesEpimorphisms_of_adjunction": {
+   "file": "Mathlib/CategoryTheory/Functor/EpiMono.lean",
+   "module": "Mathlib.CategoryTheory.Functor.EpiMono",
+   "line": 147,
+   "end": 153,
+   "start": 146,
+   "kind": "theorem"
+  },
   "CategoryTheory.Functor.preservesFiniteColimits_tfae": {
    "file": "Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean",
    "module": "Mathlib.Algebra.Homology.ShortComplex.ExactFunctor",
@@ -11368,6 +11472,182 @@
    "start": 65,
    "kind": "class"
   },
+  "CategoryTheory.HomRel.CompClosure": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 66,
+   "end": 68,
+   "start": 65,
+   "kind": "inductive"
+  },
+  "CategoryTheory.Idempotents.Karoubi": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 42,
+   "end": 48,
+   "start": 36,
+   "kind": "structure"
+  },
+  "CategoryTheory.Idempotents.Karoubi.Biproducts.bicone": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Biproducts.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Biproducts",
+   "line": 51,
+   "end": 72,
+   "start": 48,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.Karoubi.decompId": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 257,
+   "end": 259,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.Karoubi.decomp_p": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 261,
+   "end": 263,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.Karoubi.decomposition": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Biproducts.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Biproducts",
+   "line": 122,
+   "end": 143,
+   "start": 119,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.Karoubi.karoubi_hasFiniteBiproducts": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Biproducts.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Biproducts",
+   "line": 77,
+   "end": 81,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.Karoubi.retract": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 285,
+   "end": 287,
+   "start": 283,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.fullyFaithfulToKaroubi": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 142,
+   "end": 143,
+   "start": 141,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.functorExtension": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorExtension",
+   "line": 215,
+   "end": 217,
+   "start": 212,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.functor_category_isIdempotentComplete": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorCategories",
+   "line": 61,
+   "end": 86,
+   "start": 61,
+   "kind": "instance"
+  },
+  "CategoryTheory.Idempotents.idem_of_id_sub_idem": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_hasEqualizer_of_id_and_idempotent": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 64,
+   "end": 92,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_idempotents_have_kernels": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 102,
+   "end": 112,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_of_equivalence": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 162,
+   "end": 166,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_opposite": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 181,
+   "end": 187,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_of_abelian": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 115,
+   "end": 119,
+   "start": 114,
+   "kind": "instance"
+  },
+  "CategoryTheory.Idempotents.karoubiFunctorCategoryEmbedding": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorCategories",
+   "line": 115,
+   "end": 117,
+   "start": 113,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.karoubiUniversal": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorExtension",
+   "line": 221,
+   "end": 222,
+   "start": 219,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.toKaroubi": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 137,
+   "end": 139,
+   "start": 134,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.toKaroubi_isEquivalence": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 230,
+   "end": 230,
+   "start": 229,
+   "kind": "instance"
+  },
+  "CategoryTheory.Idempotents.whiskeringLeftObjToKaroubiFullyFaithful": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorExtension",
+   "line": 257,
+   "end": 276,
+   "start": 256,
+   "kind": "def"
+  },
   "CategoryTheory.Injective": {
    "file": "Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean",
    "module": "Mathlib.CategoryTheory.Preadditive.Injective.Basic",
@@ -11418,6 +11698,14 @@
    "end": 140,
    "start": 135,
    "kind": "theorem"
+  },
+  "CategoryTheory.IsDetector": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 552,
+   "end": 553,
+   "start": 551,
+   "kind": "def"
   },
   "CategoryTheory.IsEffectiveEquivalenceRelation": {
    "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
@@ -11498,6 +11786,14 @@
    "line": 120,
    "end": 121,
    "start": 119,
+   "kind": "class"
+  },
+  "CategoryTheory.IsIdempotentComplete": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 54,
+   "end": 58,
+   "start": 52,
    "kind": "class"
   },
   "CategoryTheory.IsIso": {
@@ -11700,6 +11996,14 @@
    "start": 608,
    "kind": "theorem"
   },
+  "CategoryTheory.IsRegularMono": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 93,
+   "end": 94,
+   "start": 92,
+   "kind": "class"
+  },
   "CategoryTheory.IsSeparator": {
    "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
    "module": "Mathlib.CategoryTheory.Generator.Basic",
@@ -11805,6 +12109,38 @@
    "start": 39,
    "kind": "structure"
   },
+  "CategoryTheory.JointlyFaithful": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "structure"
+  },
+  "CategoryTheory.JointlyFaithful.jointlyReflectEpimorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 128,
+   "end": 131,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyFaithful.jointlyReflectMonomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 123,
+   "end": 126,
+   "start": 123,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyFaithful.jointlyReflectsIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 133,
+   "end": 138,
+   "start": 133,
+   "kind": "lemma"
+  },
   "CategoryTheory.JointlyMono₂": {
    "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
    "module": "Mathlib.CategoryTheory.EquivalenceRelation",
@@ -11812,6 +12148,54 @@
    "end": 40,
    "start": 38,
    "kind": "class"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 35,
+   "end": 36,
+   "start": 33,
+   "kind": "structure"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.epi": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 92,
+   "end": 98,
+   "start": 92,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.jointlyFaithful": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 105,
+   "end": 107,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsColimit": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Limits",
+   "line": 61,
+   "end": 77,
+   "start": 55,
+   "kind": "def"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsLimit": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Limits",
+   "line": 37,
+   "end": 53,
+   "start": 31,
+   "kind": "def"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.mono": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 78,
+   "end": 85,
+   "start": 78,
+   "kind": "lemma"
   },
   "CategoryTheory.Kleisli": {
    "file": "Mathlib/CategoryTheory/Monad/Kleisli.lean",
@@ -11957,6 +12341,22 @@
    "start": 38,
    "kind": "class"
   },
+  "CategoryTheory.Limits.HasImage": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 322,
+   "end": 323,
+   "start": 321,
+   "kind": "class"
+  },
+  "CategoryTheory.Limits.HasImages": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 451,
+   "end": 452,
+   "start": 450,
+   "kind": "class"
+  },
   "CategoryTheory.Limits.HasKernel": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Kernels",
@@ -12005,6 +12405,14 @@
    "start": 89,
    "kind": "abbrev"
   },
+  "CategoryTheory.Limits.HasStrongEpiMonoFactorisations": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 879,
+   "end": 880,
+   "start": 877,
+   "kind": "class"
+  },
   "CategoryTheory.Limits.HasTerminal": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Terminal",
@@ -12028,6 +12436,30 @@
    "end": 165,
    "start": 162,
    "kind": "class"
+  },
+  "CategoryTheory.Limits.IsImage": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 193,
+   "end": 195,
+   "start": 192,
+   "kind": "structure"
+  },
+  "CategoryTheory.Limits.IsImage.e_isoExt_hom": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 237,
+   "end": 237,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.IsImage.isoExt": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 224,
+   "end": 229,
+   "start": 221,
+   "kind": "def"
   },
   "CategoryTheory.Limits.IsLimit": {
    "file": "Mathlib/CategoryTheory/Limits/IsLimit.lean",
@@ -12152,6 +12584,14 @@
    "start": 73,
    "kind": "structure"
   },
+  "CategoryTheory.Limits.MonoFactorisation": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 73,
+   "end": 78,
+   "start": 72,
+   "kind": "structure"
+  },
   "CategoryTheory.Limits.Multicoequalizer.desc": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Multiequalizer",
@@ -12223,6 +12663,22 @@
    "end": 284,
    "start": 278,
    "kind": "class"
+  },
+  "CategoryTheory.Limits.StrongEpiMonoFactorisation": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 856,
+   "end": 857,
+   "start": 854,
+   "kind": "structure"
+  },
+  "CategoryTheory.Limits.StrongEpiMonoFactorisation.toMonoIsImage": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 870,
+   "end": 873,
+   "start": 868,
+   "kind": "def"
   },
   "CategoryTheory.Limits.Types.FilteredColimit.colimit_eq_iff": {
    "file": "Mathlib/CategoryTheory/Limits/Types/Filtered.lean",
@@ -12448,6 +12904,14 @@
    "start": 759,
    "kind": "instance"
   },
+  "CategoryTheory.Limits.equalizerSubobject_factors_iff": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 94,
+   "end": 99,
+   "start": 94,
+   "kind": "theorem"
+  },
   "CategoryTheory.Limits.evaluation_preservesColimit": {
    "file": "Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.lean",
    "module": "Mathlib.CategoryTheory.Limits.FunctorCategory.Basic",
@@ -12528,6 +12992,14 @@
    "start": 265,
    "kind": "theorem"
   },
+  "CategoryTheory.Limits.hasImageMapsOfHasStrongEpiImages": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 943,
+   "end": 952,
+   "start": 942,
+   "kind": "instance"
+  },
   "CategoryTheory.Limits.hasLimitsOfShape_iff_isLeftAdjoint_const": {
    "file": "Mathlib/CategoryTheory/Limits/ConeCategory.lean",
    "module": "Mathlib.CategoryTheory.Limits.ConeCategory",
@@ -12535,6 +13007,14 @@
    "end": 183,
    "start": 174,
    "kind": "theorem"
+  },
+  "CategoryTheory.Limits.hasStrongEpiImages_of_hasPullbacks_of_hasEqualizers": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 956,
+   "end": 971,
+   "start": 954,
+   "kind": "instance"
   },
   "CategoryTheory.Limits.has_colimits_of_hasCoequalizers_and_coproducts": {
    "file": "Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean",
@@ -12557,6 +13037,30 @@
    "stacks": [
     "002N"
    ]
+  },
+  "CategoryTheory.Limits.im": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 846,
+   "end": 848,
+   "start": 843,
+   "kind": "def"
+  },
+  "CategoryTheory.Limits.image.preComp": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 564,
+   "end": 568,
+   "start": 563,
+   "kind": "def"
+  },
+  "CategoryTheory.Limits.imageSubobject_comp_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 379,
+   "end": 384,
+   "start": 379,
+   "kind": "theorem"
   },
   "CategoryTheory.Limits.isBinaryBilimitOfTotal": {
    "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
@@ -12597,6 +13101,30 @@
    "end": 52,
    "start": 40,
    "kind": "lemma"
+  },
+  "CategoryTheory.Limits.kernelSubobject_comp_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 245,
+   "end": 247,
+   "start": 244,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.kernelSubobject_comp_mono": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 251,
+   "end": 253,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.kernelSubobject_factors_iff": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 154,
+   "end": 159,
+   "start": 154,
+   "kind": "theorem"
   },
   "CategoryTheory.Limits.limitCompCoyonedaIsoCone": {
    "file": "Mathlib/CategoryTheory/Limits/Types/Yoneda.lean",
@@ -12653,6 +13181,30 @@
    "end": 75,
    "start": 60,
    "kind": "def"
+  },
+  "CategoryTheory.Limits.pullback_equalizer": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 102,
+   "end": 113,
+   "start": 101,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Limits.pullback_factors_iff": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 49,
+   "end": 54,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.strongEpi_of_strongEpiMonoFactorisation": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 918,
+   "end": 922,
+   "start": 916,
+   "kind": "theorem"
   },
   "CategoryTheory.Localization.Construction.LocQuiver": {
    "file": "Mathlib/CategoryTheory/Localization/Construction.lean",
@@ -13457,6 +14009,14 @@
    "start": 522,
    "kind": "def"
   },
+  "CategoryTheory.ObjectProperty.IsCodetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 93,
+   "kind": "def"
+  },
   "CategoryTheory.ObjectProperty.IsCoseparating": {
    "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
    "module": "Mathlib.CategoryTheory.Generator.Basic",
@@ -13465,6 +14025,38 @@
    "start": 79,
    "kind": "def"
   },
+  "CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 191,
+   "end": 198,
+   "start": 191,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 89,
+   "end": 91,
+   "start": 85,
+   "kind": "def"
+  },
+  "CategoryTheory.ObjectProperty.IsDetecting.isIso_iff_of_mono": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 232,
+   "end": 244,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsDetecting.isSeparating": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 202,
+   "end": 205,
+   "start": 202,
+   "kind": "theorem"
+  },
   "CategoryTheory.ObjectProperty.IsSeparating": {
    "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
    "module": "Mathlib.CategoryTheory.Generator.Basic",
@@ -13472,6 +14064,46 @@
    "end": 77,
    "start": 73,
    "kind": "def"
+  },
+  "CategoryTheory.ObjectProperty.IsSeparating.isDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 221,
+   "end": 230,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "CategoryTheory.ObjectProperty.IsSeparating.strictMap_leftAdjoint": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 182,
+   "end": 189,
+   "start": 182,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsStrongGenerator.extremalEpi_coproductFrom": {
+   "file": "Mathlib/CategoryTheory/Generator/StrongGenerator.lean",
+   "module": "Mathlib.CategoryTheory.Generator.StrongGenerator",
+   "line": 118,
+   "end": 122,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_extremalEpi": {
+   "file": "Mathlib/CategoryTheory/Generator/StrongGenerator.lean",
+   "module": "Mathlib.CategoryTheory.Generator.StrongGenerator",
+   "line": 104,
+   "end": 116,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.isSeparating_iff_epi": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 393,
+   "end": 398,
+   "start": 393,
+   "kind": "theorem"
   },
   "CategoryTheory.Over": {
    "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
@@ -14241,6 +14873,78 @@
    "start": 314,
    "kind": "def"
   },
+  "CategoryTheory.Quotient": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 124,
+   "end": 126,
+   "start": 122,
+   "kind": "structure"
+  },
+  "CategoryTheory.Quotient.compClosure.congruence": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 231,
+   "end": 235,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Quotient.faithful_whiskeringLeft_functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 346,
+   "end": 347,
+   "start": 346,
+   "kind": "instance"
+  },
+  "CategoryTheory.Quotient.full_functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 198,
+   "end": 199,
+   "start": 198,
+   "kind": "instance"
+  },
+  "CategoryTheory.Quotient.full_whiskeringLeft_functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 342,
+   "end": 344,
+   "start": 342,
+   "kind": "instance"
+  },
+  "CategoryTheory.Quotient.functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 194,
+   "end": 196,
+   "start": 192,
+   "kind": "def"
+  },
+  "CategoryTheory.Quotient.functor_additive": {
+   "file": "Mathlib/CategoryTheory/Quotient/Preadditive.lean",
+   "module": "Mathlib.CategoryTheory.Quotient.Preadditive",
+   "line": 88,
+   "end": 93,
+   "start": 88,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 226,
+   "end": 228,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Quotient.functor_map_eq_iff": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 220,
+   "end": 224,
+   "start": 220,
+   "kind": "theorem"
+  },
   "CategoryTheory.Quotient.lift": {
    "file": "Mathlib/CategoryTheory/Quotient.lean",
    "module": "Mathlib.CategoryTheory.Quotient",
@@ -14265,6 +14969,30 @@
    "start": 258,
    "kind": "theorem"
   },
+  "CategoryTheory.Quotient.natTransLift": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 308,
+   "end": 313,
+   "start": 306,
+   "kind": "def"
+  },
+  "CategoryTheory.Quotient.natTrans_ext": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 300,
+   "end": 302,
+   "start": 300,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Quotient.preadditive": {
+   "file": "Mathlib/CategoryTheory/Quotient/Preadditive.lean",
+   "module": "Mathlib.CategoryTheory.Quotient.Preadditive",
+   "line": 63,
+   "end": 86,
+   "start": 60,
+   "kind": "def"
+  },
   "CategoryTheory.Reflective": {
    "file": "Mathlib/CategoryTheory/Adjunction/Reflective.lean",
    "module": "Mathlib.CategoryTheory.Adjunction.Reflective",
@@ -14281,6 +15009,30 @@
    "start": 50,
    "kind": "class"
   },
+  "CategoryTheory.Regular.exists_inf_pullback_eq_exists_inf": {
+   "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
+   "line": 232,
+   "end": 238,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Regular.hasStrongEpiMonoFactorisations": {
+   "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
+   "line": 154,
+   "end": 155,
+   "start": 150,
+   "kind": "instance"
+  },
+  "CategoryTheory.Regular.isRegularEpi_of_extremalEpi": {
+   "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
+   "line": 163,
+   "end": 164,
+   "start": 163,
+   "kind": "instance"
+  },
   "CategoryTheory.Regular.strongEpiMonoFactorisation": {
    "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
    "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
@@ -14296,6 +15048,22 @@
    "end": 312,
    "start": 303,
    "kind": "structure"
+  },
+  "CategoryTheory.RegularEpi.effectiveEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 471,
+   "end": 472,
+   "start": 471,
+   "kind": "lemma"
+  },
+  "CategoryTheory.RegularEpi.ofSplitEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 534,
+   "end": 538,
+   "start": 533,
+   "kind": "def"
   },
   "CategoryTheory.Retract": {
    "file": "Mathlib/CategoryTheory/Retract.lean",
@@ -15356,6 +16124,22 @@
    "start": 45,
    "kind": "structure"
   },
+  "CategoryTheory.StrongEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 52,
+   "end": 56,
+   "start": 50,
+   "kind": "class"
+  },
+  "CategoryTheory.StrongMono": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 61,
+   "end": 65,
+   "start": 58,
+   "kind": "class"
+  },
   "CategoryTheory.StructuredArrow": {
    "file": "Mathlib/CategoryTheory/Comma/StructuredArrow/Basic.lean",
    "module": "Mathlib.CategoryTheory.Comma.StructuredArrow.Basic",
@@ -15370,6 +16154,230 @@
    "line": 63,
    "end": 77,
    "start": 61,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 101,
+   "end": 102,
+   "start": 98,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.Factors": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 61,
+   "end": 70,
+   "start": 57,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.eq_of_isDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 500,
+   "end": 506,
+   "start": 500,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.existsPullbackAdj": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 756,
+   "end": 757,
+   "start": 753,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.exists_comp": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 772,
+   "end": 774,
+   "start": 772,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.exists_iso_map": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 740,
+   "end": 741,
+   "start": 738,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.factors_of_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 101,
+   "end": 104,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.functor": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 332,
+   "end": 336,
+   "start": 330,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.inf_eq_map_pullback": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 449,
+   "end": 454,
+   "start": 449,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.inf_factors": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 385,
+   "end": 391,
+   "start": 384,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.inf_pullback": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 467,
+   "end": 475,
+   "start": 466,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.isIso_iff_mk_eq_top": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 234,
+   "end": 237,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.isoOfMkEqMk": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 439,
+   "end": 442,
+   "start": 437,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.le_of_factors": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 161,
+   "end": 162,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.le_sInf": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 648,
+   "end": 653,
+   "start": 648,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.le_sSup": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 679,
+   "end": 684,
+   "start": 679,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.mapPullbackAdj": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 692,
+   "end": 693,
+   "start": 690,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.mk_eq_mk_of_comm": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 279,
+   "end": 281,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 571,
+   "end": 572,
+   "start": 569,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.pullback_comp": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 578,
+   "end": 581,
+   "start": 578,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback_id": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 574,
+   "end": 576,
+   "start": 574,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback_map_self": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 696,
+   "end": 699,
+   "start": 695,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback_top": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 259,
+   "end": 260,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.sInf_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 634,
+   "end": 645,
+   "start": 634,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.sSup_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 692,
+   "end": 704,
+   "start": 692,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.subobjectOrderIso": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 755,
+   "end": 770,
+   "start": 754,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.sup_eq_imageSubobject": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 386,
+   "end": 389,
+   "start": 386,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Subobject.«exists»": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 735,
+   "end": 736,
+   "start": 727,
    "kind": "def"
   },
   "CategoryTheory.Tor": {
@@ -15583,6 +16591,14 @@
    "start": 194,
    "kind": "def"
   },
+  "CategoryTheory.WellPowered": {
+   "file": "Mathlib/CategoryTheory/Subobject/WellPowered.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.WellPowered",
+   "line": 50,
+   "end": 51,
+   "start": 42,
+   "kind": "class"
+  },
   "CategoryTheory.Yoneda.fullyFaithful": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -15614,6 +16630,22 @@
    "end": 118,
    "start": 113,
    "kind": "theorem"
+  },
+  "CategoryTheory.balanced_of_strongEpiCategory": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 157,
+   "end": 158,
+   "start": 156,
+   "kind": "instance"
+  },
+  "CategoryTheory.balanced_opposite": {
+   "file": "Mathlib/CategoryTheory/Balanced.lean",
+   "module": "Mathlib.CategoryTheory.Balanced",
+   "line": 52,
+   "end": 55,
+   "start": 52,
+   "kind": "instance"
   },
   "CategoryTheory.coyoneda": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -15654,6 +16686,14 @@
    "end": 183,
    "start": 178,
    "kind": "def"
+  },
+  "CategoryTheory.effectiveEpi_iff_effectiveEpiFamily": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 216,
+   "end": 218,
+   "start": 216,
+   "kind": "theorem"
   },
   "CategoryTheory.endofunctorMonoidalCategory": {
    "file": "Mathlib/CategoryTheory/Monoidal/End.lean",
@@ -15703,6 +16743,14 @@
    "start": 439,
    "kind": "theorem"
   },
+  "CategoryTheory.extremalEpi_iff_strongEpi_of_hasPullbacks": {
+   "file": "Mathlib/CategoryTheory/ExtremalEpi.lean",
+   "module": "Mathlib.CategoryTheory.ExtremalEpi",
+   "line": 64,
+   "end": 77,
+   "start": 64,
+   "kind": "lemma"
+  },
   "CategoryTheory.fromSkeleton": {
    "file": "Mathlib/CategoryTheory/Skeletal.lean",
    "module": "Mathlib.CategoryTheory.Skeletal",
@@ -15725,6 +16773,14 @@
    "line": 354,
    "end": 363,
    "start": 353,
+   "kind": "theorem"
+  },
+  "CategoryTheory.hasInitial_of_isCoseparating": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 445,
+   "end": 466,
+   "start": 440,
    "kind": "theorem"
   },
   "CategoryTheory.hasLimit_of_created": {
@@ -15831,12 +16887,28 @@
    "start": 263,
    "kind": "theorem"
   },
+  "CategoryTheory.isIso_of_mono_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 128,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
   "CategoryTheory.isRegularEpiCategory_sheaf": {
    "file": "Mathlib/CategoryTheory/Sites/RegularEpi.lean",
    "module": "Mathlib.CategoryTheory.Sites.RegularEpi",
    "line": 49,
    "end": 103,
    "start": 49,
+   "kind": "lemma"
+  },
+  "CategoryTheory.isRegularEpi_iff_effectiveEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 516,
+   "end": 518,
+   "start": 516,
    "kind": "lemma"
   },
   "CategoryTheory.isRightAdjoint_iff_hasInitial_structuredArrow": {
@@ -16194,6 +17266,22 @@
    "start": 50,
    "kind": "def"
   },
+  "CategoryTheory.reflectsIsomorphisms_comp": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 64,
+   "end": 69,
+   "start": 64,
+   "kind": "instance"
+  },
+  "CategoryTheory.reflectsIsomorphisms_of_comp": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 71,
+   "end": 76,
+   "start": 71,
+   "kind": "lemma"
+  },
   "CategoryTheory.reflectsIsomorphisms_of_reflectsMonomorphisms_of_reflectsEpimorphisms": {
    "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Balanced.lean",
    "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced",
@@ -16201,6 +17289,46 @@
    "end": 37,
    "start": 31,
    "kind": "instance"
+  },
+  "CategoryTheory.regularEpiOfKernelPair": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 446,
+   "end": 452,
+   "start": 445,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPullbackFstOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 249,
+   "end": 252,
+   "start": 244,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPullbackSndOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 218,
+   "end": 242,
+   "start": 213,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPushoutFstOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 585,
+   "end": 588,
+   "start": 580,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPushoutSndOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 555,
+   "end": 578,
+   "start": 550,
+   "kind": "def"
   },
   "CategoryTheory.sheafIsAbelian": {
    "file": "Mathlib/CategoryTheory/Sites/Abelian.lean",
@@ -16258,6 +17386,38 @@
    "start": 187,
    "kind": "theorem"
   },
+  "CategoryTheory.strongEpiCategory_of_regularEpiCategory": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 690,
+   "end": 694,
+   "start": 690,
+   "kind": "instance"
+  },
+  "CategoryTheory.strongEpi_comp": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 82,
+   "end": 86,
+   "start": 80,
+   "kind": "instance"
+  },
+  "CategoryTheory.strongEpi_of_effectiveEpi": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 105,
+   "end": 110,
+   "start": 105,
+   "kind": "instance"
+  },
+  "CategoryTheory.strongEpi_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 91,
+   "end": 100,
+   "start": 88,
+   "kind": "theorem"
+  },
   "CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts": {
    "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
    "module": "Mathlib.CategoryTheory.Preadditive.Biproducts",
@@ -16273,6 +17433,14 @@
    "end": 273,
    "start": 267,
    "kind": "def"
+  },
+  "CategoryTheory.wellPowered_of_isDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 511,
+   "end": 517,
+   "start": 510,
+   "kind": "theorem"
   },
   "CategoryTheory.yoneda": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -137175,6 +138343,14 @@
    "line": 638,
    "end": 641,
    "start": 638,
+   "kind": "theorem"
+  },
+  "image_le_kernel": {
+   "file": "Mathlib/Algebra/Homology/ImageToKernel.lean",
+   "module": "Mathlib.Algebra.Homology.ImageToKernel",
+   "line": 38,
+   "end": 39,
+   "start": 38,
    "kind": "theorem"
   },
   "image_norm_le_of_norm_deriv_right_le_deriv_boundary'": {
