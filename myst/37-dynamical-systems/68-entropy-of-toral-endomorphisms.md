@@ -354,12 +354,13 @@ expansions.
 
 % history
 
-The entropy of measure-preserving maps was computed for toral automorphisms before topological entropy was defined. In a paper of 1959,
-which we have not seen, Sinai found it for automorphisms of the two-dimensional torus, with respect to the Haar measure {cite:p}`Sinai1959`.
-This is reported by Rokhlin, whose paper of 1961 adds the endomorphisms of this torus that are given by a matrix both of whose eigenvalues
-have an absolute value greater than $1$: their entropy is $\log|\det A|$ (p. 517 of {cite}`Rokhlin1961`). A note of Genis of 1961 ends with
-a theorem on the entropy of every ergodic automorphism of a torus, without a proof, and says that Sinai had proved a special case (Theorem
-4, p. 993 of {cite}`Genis1961`). Arnold and Avez state Sinai's formula for the ergodic automorphisms with determinant $1$, and the general
+The entropy of measure-preserving maps was computed for toral automorphisms before topological entropy was defined. A note of Sinai of 1959
+derives it for the ergodic automorphisms of the two-dimensional torus, with respect to the Haar measure, and gives the formula for the
+ergodic automorphisms of a torus of any dimension whose eigenvalues are all real (§ 3, pp. 769–771 of {cite}`Sinai1959`). Rokhlin's paper of
+1961 adds the endomorphisms of the two-dimensional torus that are given by a matrix both of whose eigenvalues have an absolute value greater
+than $1$: their entropy is $\log|\det A|$ (p. 517 of {cite}`Rokhlin1961`). A note of Genis of 1961 states, without a proof, that the entropy
+of every ergodic automorphism of a torus is the sum of $\log|\lambda_i|$ over the eigenvalues $\lambda_i$ with $|\lambda_i|>1$ (Theorem 4,
+p. 993 of {cite}`Genis1961`). Arnold and Avez state Sinai's formula for the ergodic automorphisms with determinant $1$, and the general
 formula, with the sum over the eigenvalues outside the unit disc, for an ergodic automorphism of a torus of any dimension whose matrix has
 distinct eigenvalues. For the latter they refer to Genis and to a correction of the proof by Abramov (Example 12.29, p. 43 of
 {cite}`ArnoldAvez1968`).
