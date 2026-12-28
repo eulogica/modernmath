@@ -233,8 +233,9 @@ are natural homeomorphisms. Fritsch found that this is false: there are no homeo
 $\Delta[1]$ and $\Delta[2]$ that are compatible with the two surjective maps
 $\Delta[2]\to\Delta[1]$ (Introduction, p. 330 of {cite}`Fritsch1969`). In 1967 Fritsch and Puppe
 gave a short proof that there is a homeomorphism that is homotopic to $|\lambda_X|$. They write
-that the first proof is in a work of Fritsch on a general class of subdivisions, and this work was
-published in 1969 (p. 508 of {cite}`FritschPuppe1967`).
+that the first proof is in a work of Fritsch on a general class of subdivisions (p. 508 of
+{cite}`FritschPuppe1967`). This work was published in two parts in 1969, and the theorem is in the
+second part (Introduction, p. 330 of {cite}`Fritsch1969`).
 
 In Lurie's text a simplicial set is called braced if the faces of its nondegenerate simplices are
 nondegenerate, and it is proved there that $\operatorname{Sd}X$ is the nerve of the category of
