@@ -305,7 +305,13 @@ and for abelian categories (Section III.2 of {cite}`GoerssJardine2009`), and so 
 
 Gabriel and Zisman prove that homotopic maps of simplicial sets induce homotopic maps of chain
 complexes (Appendix II, Section 1.4 of {cite}`GabrielZisman1967`). Split simplicial objects are
-treated in the Stacks project (Tag 017O of {cite}`StacksProject`).
+treated in the Stacks project (Tag 017O of {cite}`StacksProject`). The splitting of a simplicial
+set by its nondegenerate simplices is a form of the Eilenberg–Zilber lemma, which Gabriel and
+Zisman prove in Section II.3.1 of {cite}`GabrielZisman1967`. The splitting in
+{prf:ref}`prop-split-simplicial-objects`(4) is contained in the proof of the Dold–Kan
+correspondence by Dold and Puppe (Satz 3.6 and (3.16) of {cite}`DoldPuppe1961`), and Goerss and
+Jardine state it for simplicial abelian groups (Proposition III.2.2 of
+{cite}`GoerssJardine2009`).
 
 % formalisation-note
 
