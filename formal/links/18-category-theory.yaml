@@ -5187,3 +5187,562 @@ thm:object-of-sections:
       for the right adjoint. The other implications and the formula for
       exponentials are not stated.
     checked: 2026-12-28
+
+prop:filtered-characterisations:
+  - decl: [CategoryTheory.IsFiltered, CategoryTheory.IsFiltered.iff_cocone_nonempty, CategoryTheory.IsFiltered.sup_exists, CategoryTheory.IsFiltered.iff_nonempty_limit]
+    match: partial
+    note: >-
+      Mathlib defines filtered categories by condition (2). The second
+      declaration is the equivalence with the definition by cones here,
+      the third gives (3) from (2), and the last one is the equivalence
+      with the condition on the limit of the sets J(Di, k). That (3)
+      implies the other conditions is not stated.
+    checked: 2026-12-28
+
+prop:filtered-constructions:
+  - decl: [CategoryTheory.IsFiltered.of_isTerminal, CategoryTheory.IsFiltered.of_hasFiniteColimits, CategoryTheory.IsFiltered.under, CategoryTheory.Under.final_forget, CategoryTheory.IsFiltered.of_isRightAdjoint, CategoryTheory.IsFiltered.of_equivalence]
+    match: same
+    note: >-
+      In order: the two sentences of (1), the two claims of (3), and the
+      two sentences of (4). Part (2), on products of families, is an
+      instance without a name in the file of the first declaration.
+    checked: 2026-12-28
+
+prop:filtered-connected:
+  - decl: [CategoryTheory.IsFiltered.isConnected, CategoryTheory.Functor.final_diag_of_isFiltered]
+    match: partial
+    note: >-
+      The two consequences: a filtered category is connected, and its
+      diagonal functor to J × J is final. The equivalence with the
+      finality of the functors to the categories of finite diagrams is
+      not stated.
+    checked: 2026-12-28
+
+thm:filtered-small-subcategory:
+  - decl: [CategoryTheory.IsFiltered.filteredClosure, CategoryTheory.IsFiltered.small_fullSubcategory_filteredClosure, CategoryTheory.IsFiltered.SmallFilteredIntermediate]
+    match: same
+    note: >-
+      The first declaration is the closure of a family of objects under
+      chosen upper bounds of two objects and chosen coequalising
+      morphisms. The second says that the full subcategory on it is
+      small, for a family indexed by a small type and a category with
+      small sets of morphisms; an instance without a name says that it
+      is filtered, or empty if the family is. The third is a small
+      category equivalent to it, for the family of the values of a
+      functor.
+    checked: 2026-12-28
+
+thm:filtered-directed-set:
+  - decl: CategoryTheory.IsFiltered.exists_directed
+    match: partial
+    note: >-
+      The final functor from a directed partially ordered set. That
+      every element has only finitely many smaller ones and the second
+      sentence, on colimits, are not stated.
+    checked: 2026-12-28
+
+prop:filtered-countable-sequence:
+  - decl: [CategoryTheory.Limits.IsFiltered.sequentialFunctor, CategoryTheory.Limits.IsFiltered.sequentialFunctor_final]
+    match: partial
+    note: >-
+      Only for a filtered category that is a countable preordered set.
+    checked: 2026-12-28
+
+thm:filtered-commutation:
+  - decl: [CategoryTheory.Limits.colimitLimitToLimitColimit_isIso, CategoryTheory.isFiltered_of_nonempty_limit_colimit_to_colimit_limit]
+    match: same
+    note: >-
+      The first declaration gives (2) from (1), and the second gives (1)
+      from (3), in the form that there is some map from the limit of the
+      colimits to the colimit of the limits. That (2) implies (3) is
+      clear.
+    checked: 2026-12-28
+
+cor:filtered-commutation-algebraic:
+  - decl: CategoryTheory.Limits.filtered_colim_preservesFiniteLimits
+    match: general
+    note: >-
+      The functor U is the forgetful functor of a concrete category,
+      hence faithful; a conservative functor that preserves equalisers
+      is faithful. The declaration treats limits of one finite shape,
+      and in place of a conservative functor it asks for one that
+      reflects these limits. An instance after it, without a name, has
+      the hypotheses used here.
+    checked: 2026-12-28
+
+thm:filtered-comma-final:
+  - decl: [CategoryTheory.Functor.final_iff_isFiltered_structuredArrow, CategoryTheory.Comma.isFiltered_of_isFiltered_structuredArrow, CategoryTheory.Comma.final_fst_of_isConnected_structuredArrow, CategoryTheory.Comma.final_snd_of_isFiltered_structuredArrow, CategoryTheory.isFiltered_of_isFiltered_costructuredArrow]
+    match: same
+    note: >-
+      The first declaration is (1), the next three are (2), and the last
+      one is (3).
+    checked: 2026-12-28
+
+def:finally-small:
+  - decl: [CategoryTheory.FinallySmall, CategoryTheory.InitiallySmall, CategoryTheory.finallySmall_op_iff]
+    match: definition
+    note: >-
+      InitiallySmall is defined by an initial functor from a small
+      category; the last declaration compares it with the definition
+      here.
+    checked: 2026-12-28
+
+prop:finally-small-filtered:
+  - decl: [CategoryTheory.finallySmall_iff_exists_small_weakly_terminal_set, CategoryTheory.ObjectProperty.final_ι_iff_of_isFilteredOrEmpty, CategoryTheory.ObjectProperty.isFiltered, CategoryTheory.FinallySmall.exists_of_isFiltered]
+    match: same
+    note: >-
+      The first declaration is the equivalence. The next two say that
+      the full subcategory with the objects S is final and filtered. The
+      last one gives a small filtered category with a final functor to
+      J, if J is locally small.
+    checked: 2026-12-28
+
+thm:filtered-colimits-products:
+  - decl: CategoryTheory.Limits.Types.isIso_colimitPointwiseProductToProductColimit
+    match: same
+    checked: 2026-12-28
+
+def:eventual-range:
+  - decl: [CategoryTheory.Functor.eventualRange, CategoryTheory.Functor.mem_eventualRange_iff]
+    match: definition
+    note: >-
+      Defined for every functor to types, whether or not its domain is
+      cofiltered.
+    checked: 2026-12-28
+
+prop:eventual-range:
+  - decl: [CategoryTheory.Functor.eventualRange_mapsTo, CategoryTheory.Functor.toEventualRanges, CategoryTheory.Functor.toEventualRangesSectionsEquiv]
+    match: same
+    note: >-
+      The limit of a functor to types is given by its sections, the
+      families of elements that the maps of the functor send to each
+      other.
+    checked: 2026-12-28
+
+thm:cofiltered-finite-nonempty:
+  - decl: [nonempty_sections_of_finite_cofiltered_system, CategoryTheory.Functor.eval_section_surjective_of_surjective]
+    match: partial
+    note: >-
+      The first declaration is (1). The second is the last sentence of
+      (2), for nonempty sets. The description of the image of the
+      projection by the eventual range is not stated.
+    checked: 2026-12-28
+
+def:mittag-leffler:
+  - decl: CategoryTheory.Functor.IsMittagLeffler
+    match: definition
+    note: >-
+      Defined for every functor to types; systems of groups and modules
+      are not treated separately.
+    checked: 2026-12-28
+
+prop:mittag-leffler-characterisation:
+  - decl: [CategoryTheory.Functor.isMittagLeffler_iff_eventualRange, CategoryTheory.Functor.isMittagLeffler_iff_subset_range_comp]
+    match: same
+    note: >-
+      The equivalences of (1) with (2) and with (3). In (3) Mathlib asks
+      only that the image of F(f) lie in that of F(fg); the other
+      inclusion always holds.
+    checked: 2026-12-28
+
+prop:mittag-leffler-sufficient:
+  - decl: [CategoryTheory.Functor.isMittagLeffler_of_surjective, CategoryTheory.Functor.isMittagLeffler_of_exists_finite_range]
+    match: partial
+    note: >-
+      Parts (1) and (2). Part (3), on modules, is not stated.
+    checked: 2026-12-28
+
+prop:mittag-leffler-eventual-subsystem:
+  - decl: [CategoryTheory.Functor.surjective_toEventualRanges, CategoryTheory.Functor.toEventualRanges_nonempty]
+    match: same
+    checked: 2026-12-28
+
+prop:eventually-bijective:
+  - decl: [CategoryTheory.Functor.eval_section_injective_of_eventually_injective, CategoryTheory.Functor.eventually_injective, CategoryTheory.Functor.eval_section_surjective_of_surjective]
+    match: same
+    note: >-
+      The first declaration is (1). The other two give (2), for nonempty
+      sets F(j): an object from which on the maps are injective, and the
+      surjectivity of the projections. If one of the sets is empty in
+      (2), all of them are, because the maps are surjective.
+    checked: 2026-12-28
+
+def:reflexive-pair:
+  - decl: [CategoryTheory.IsReflexivePair, CategoryTheory.IsCoreflexivePair]
+    match: definition
+    checked: 2026-12-28
+
+prop:reflexive-pair:
+  - decl: CategoryTheory.IsKernelPair.isReflexivePair
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-28
+
+prop:walking-reflexive-pair:
+  - decl: [CategoryTheory.Limits.WalkingReflexivePair, CategoryTheory.Limits.WalkingParallelPair.inclusionWalkingReflexivePair_final, CategoryTheory.Limits.reflexiveCoequalizerIsoCoequalizer]
+    match: same
+    note: >-
+      The category, the finality of the inclusion of the parallel pair,
+      and the isomorphism of the colimit of a diagram on it with the
+      coequaliser.
+    checked: 2026-12-28
+
+def:sifted-category:
+  - decl: CategoryTheory.IsSifted
+    match: definition
+    checked: 2026-12-28
+
+prop:sifted-examples:
+  - decl: [CategoryTheory.IsFiltered.isSifted, CategoryTheory.IsSifted.isSifted_of_hasBinaryCoproducts_and_nonempty, CategoryTheory.IsSifted.prod_isSifted, CategoryTheory.IsSifted.of_final_functor_from_sifted]
+    match: partial
+    note: >-
+      Parts (2), (3), (5), and (6). Part (1) is an instance without a
+      name in the file of the second declaration. Part (4), on reflexive
+      coequalisers, is not stated.
+    checked: 2026-12-28
+
+thm:sifted-finite-products:
+  - decl: [CategoryTheory.IsSifted.colim_preservesFiniteProducts_of_isSifted, CategoryTheory.IsSifted.of_colim_preservesFiniteProducts]
+    match: same
+    note: >-
+      The two implications.
+    checked: 2026-12-28
+
+thm:flat-set-valued:
+  - decl: [CategoryTheory.Limits.isIndObject_iff, CategoryTheory.Limits.isFiltered_costructuredArrow_yoneda_iff_nonempty_preservesFiniteLimits, CategoryTheory.Functor.isCofiltered_elements]
+    match: partial
+    note: >-
+      Mathlib states the first two for presheaves; a functor F from C to
+      types is a presheaf on the opposite category of C, whose category
+      of elements is, up to opposites, that of F. For a small C the
+      first declaration is then the equivalence of (1) and (2), and the
+      second is the last sentence. The third gives one direction of it,
+      for a category C that need not be small. Condition (3) is not
+      treated, and that F preserves the finite limits that exist in C is
+      stated only for a C that has all of them.
+    checked: 2026-12-28
+
+def:representably-flat:
+  - decl: CategoryTheory.RepresentablyFlat
+    match: definition
+    checked: 2026-12-28
+
+prop:representably-flat-basic:
+  - decl: [CategoryTheory.RepresentablyFlat.of_isRightAdjoint, CategoryTheory.RepresentablyFlat.of_iso, CategoryTheory.RepresentablyFlat.comp, CategoryTheory.final_of_representablyFlat, CategoryTheory.isCofiltered_of_representablyFlat]
+    match: same
+    note: >-
+      In order, the five parts.
+    checked: 2026-12-28
+
+thm:flat-finite-limits:
+  - decl: [CategoryTheory.preservesFiniteLimits_of_flat, CategoryTheory.preservesFiniteLimits_iff_flat]
+    match: same
+    checked: 2026-12-28
+
+thm:flat-left-kan-extension:
+  - decl: [CategoryTheory.lanEvaluationIsoColim, CategoryTheory.lan_preservesFiniteLimits_of_flat, CategoryTheory.flat_iff_lan_flat, CategoryTheory.preservesFiniteLimits_iff_lan_preservesFiniteLimits]
+    match: partial
+    note: >-
+      The first declaration describes the values of a left Kan extension
+      by colimits over comma categories. The second says that F!
+      preserves finite limits if F is flat. The other two assume that C
+      has finite limits, so the converse is stated only for such a C.
+    checked: 2026-12-28
+
+def:ind-object:
+  - decl: [CategoryTheory.Limits.IndObjectPresentation, CategoryTheory.Limits.IsIndObject, CategoryTheory.Ind, CategoryTheory.Ind.inclusion, CategoryTheory.Ind.yoneda]
+    match: definition
+    note: >-
+      The objects of Ind C are the ind-objects, and its sets of
+      morphisms are replaced by isomorphic ones in the universe of those
+      of C. Pro-objects are not defined.
+    checked: 2026-12-28
+
+prop:ind-hom:
+  - decl: CategoryTheory.colimitYonedaHomEquiv
+    match: partial
+    note: >-
+      The morphisms from the colimit of the presheaves y(c_i) to any
+      presheaf G form the limit of the sets G(c_i). The description of
+      these sets for a colimit G of representable presheaves is not part
+      of it. That the ind-objects form a locally small category is an
+      instance without a name in the same file.
+    checked: 2026-12-28
+
+lem:final-presentation:
+  - decl: CategoryTheory.Presheaf.final_toCostructuredArrow_comp_pre
+    match: partial
+    note: >-
+      One implication: a colimit cone gives a final functor.
+    checked: 2026-12-28
+
+thm:ind-object-recognition:
+  - decl: CategoryTheory.Limits.isIndObject_iff
+    match: same
+    note: >-
+      The category of elements is described as the category of morphisms
+      from representable presheaves to P. If C is small, it is small,
+      and so finally small.
+    checked: 2026-12-28
+
+thm:ind-filtered-colimits:
+  - decl: CategoryTheory.Limits.isIndObject_colimit
+    match: same
+    note: >-
+      The last sentence is given by instances without names in the file
+      of the definition of Ind.
+    checked: 2026-12-28
+
+lem:ind-parallel-morphisms:
+  - decl: [CategoryTheory.nonempty_indParallelPairPresentation, CategoryTheory.Ind.exists_nonempty_arrow_mk_iso_ind_lim]
+    match: partial
+    note: >-
+      For two parallel morphisms, and for one.
+    checked: 2026-12-28
+
+thm:ind-limits:
+  - decl: [CategoryTheory.Limits.isClosedUnderLimitsOfShape_isIndObject_walkingParallelPair, CategoryTheory.Limits.isIndObject_limit_of_discrete_of_hasLimitsOfShape]
+    match: same
+    note: >-
+      Parts (1) and (2). That Ind C has finite limits, or all small
+      limits, if C has, and that the functors in the statement preserve
+      them, are instances without names in the file of the definition of
+      Ind. That small filtered colimits commute with finite limits in
+      Ind C is an instance without a name in
+      Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Indization.lean.
+    checked: 2026-12-28
+
+thm:ind-left-exact:
+  - decl: [CategoryTheory.Limits.isIndObject_iff_preservesFiniteLimits, CategoryTheory.Ind.leftExactFunctorEquivalence]
+    match: same
+    note: >-
+      The second declaration is the resulting equivalence of Ind C with
+      the category of the presheaves that send finite colimits to
+      limits.
+    checked: 2026-12-28
+
+def:kappa-filtered:
+  - decl: CategoryTheory.IsCardinalFiltered
+    match: definition
+    checked: 2026-12-28
+
+prop:kappa-filtered-characterisations:
+  - decl: CategoryTheory.isCardinalFiltered_iff
+    match: partial
+    note: >-
+      The equivalence of (1) and (2). Condition (3) is not stated.
+    checked: 2026-12-28
+
+prop:kappa-filtered-constructions:
+  - decl: [CategoryTheory.Limits.IsTerminal.isCardinalFiltered, CategoryTheory.isCardinalFiltered_pi, CategoryTheory.IsCardinalFiltered.of_final]
+    match: partial
+    note: >-
+      The first and the last claim of (1), and (2). Categories with
+      κ-small colimits and part (3), on comma categories, are not
+      treated.
+    checked: 2026-12-28
+
+thm:kappa-directed-set:
+  - decl: CategoryTheory.IsCardinalFiltered.exists_cardinal_directed
+    match: partial
+    note: >-
+      The first sentence. Its consequence for colimits is not stated.
+    checked: 2026-12-28
+
+thm:kappa-filtered-commutation:
+  - decl: CategoryTheory.Functor.isCardinalAccessible_of_isLimit
+    match: general
+    note: >-
+      A κ-small limit of κ-accessible functors from a category C to
+      types is κ-accessible. For the category C of the functors from I
+      to types and the evaluation functors at the objects of I, which
+      preserve all colimits, this limit is the functor that sends a
+      diagram to its limit, and the declaration is the statement here.
+    checked: 2026-12-28
+
+def:presentable-object:
+  - decl: [CategoryTheory.Functor.IsCardinalAccessible, CategoryTheory.Functor.IsAccessible, CategoryTheory.IsCardinalPresentable, CategoryTheory.IsPresentable, CategoryTheory.IsFinitelyPresentable]
+    match: definition
+    checked: 2026-12-28
+
+prop:presentable-factorisation:
+  - decl: [CategoryTheory.IsCardinalPresentable.mk, CategoryTheory.IsCardinalPresentable.exists_hom_of_isColimit, CategoryTheory.IsCardinalPresentable.exists_eq_of_isColimit']
+    match: partial
+    note: >-
+      The equivalence. That diagrams indexed by κ-directed sets suffice
+      is not stated.
+    checked: 2026-12-28
+
+prop:presentable-closure:
+  - decl: [CategoryTheory.isCardinalPresentable_of_isColimit, CategoryTheory.Retract.isCardinalPresentable]
+    match: partial
+    note: >-
+      Parts (1) and (2). Part (3) is not stated by itself.
+    checked: 2026-12-28
+
+thm:presentable-adjunctions:
+  - decl: CategoryTheory.Adjunction.isCardinalPresentable_leftAdjoint_obj
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-28
+
+thm:presentable-sets:
+  - decl: CategoryTheory.Types.isCardinalPresentable_iff
+    match: same
+    note: >-
+      The first sentence, from which the others follow.
+    checked: 2026-12-28
+
+def:locally-presentable:
+  - decl: [CategoryTheory.IsCardinalAccessibleCategory, CategoryTheory.IsCardinalLocallyPresentable, CategoryTheory.IsAccessibleCategory, CategoryTheory.IsLocallyPresentable, CategoryTheory.IsLocallyFinitelyPresentable]
+    match: definition
+    note: >-
+      Mathlib asks for an essentially small class of κ-presentable
+      objects in place of a set of them.
+    checked: 2026-12-28
+
+prop:canonical-presentation:
+  - decl: [CategoryTheory.ObjectProperty.IsCardinalFilteredGenerator.isPresentable_eq_retractClosure, CategoryTheory.ObjectProperty.IsCardinalFilteredGenerator.essentiallySmall_isPresentable, CategoryTheory.IsCardinalAccessibleCategory.final_toCostructuredArrow, CategoryTheory.isCardinalFilteredGenerator_isCardinalPresentable, CategoryTheory.ObjectProperty.IsCardinalFilteredGenerator.isStrongGenerator]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third is (2). In (3),
+      that the categories of κ-presentable objects over X are κ-filtered
+      and that the inclusion is dense are instances without names in the
+      file of the third declaration. The fourth declaration says that
+      the class of all κ-presentable objects has the property that the
+      definition asks of the set, and the last one says that every class
+      with this property is a strong generator, that is, that it
+      separates and that no proper subobject contains all morphisms from
+      it; such a class is detecting.
+    checked: 2026-12-28
+
+thm:presentable-detecting-set:
+  - decl: [CategoryTheory.IsCardinalLocallyPresentable.iff_exists_isStrongGenerator, CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_colimitsOfShape]
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (1) with the existence
+      of a strong generator of κ-presentable objects, that is, of a set
+      that separates and for which no proper subobject contains all
+      morphisms from it. The second says that the sets in (2) are strong
+      generators. A strong generator is detecting; that a detecting set
+      suffices is not stated.
+    checked: 2026-12-28
+
+cor:raising-index:
+  - decl: [CategoryTheory.IsCardinalLocallyPresentable.of_le, CategoryTheory.ObjectProperty.le_isCardinalPresentable]
+    match: same
+    note: >-
+      In order, the two parts.
+    checked: 2026-12-28
+
+thm:locally-presentable-transfer:
+  - decl: CategoryTheory.Adjunction.isCardinalLocallyPresentable
+    match: partial
+    note: >-
+      Only for a fully faithful functor R, which is conservative. The
+      declaration does not assume that D is cocomplete.
+    checked: 2026-12-28
+
+thm:locally-presentable-functor-category:
+  - decl: CategoryTheory.Presheaf.isStrongGenerator
+    match: partial
+    note: >-
+      A strong generator of the category of presheaves with values in a
+      category that has coproducts, pullbacks, and a strong generator.
+      The theorem itself, for a locally κ-presentable category with
+      pullbacks, and the last sentence, on representable presheaves, are
+      given by instances without names in the same file.
+    checked: 2026-12-28
+
+thm:orthogonality-reflective:
+  - decl: [CategoryTheory.MorphismProperty.isRightAdjoint_ι_isLocal, CategoryTheory.MorphismProperty.isClosedUnderCardinalFilteredColimits_isLocal, CategoryTheory.MorphismProperty.isLocallyPresentable_isLocal]
+    match: same
+    note: >-
+      Stated for a regular cardinal κ for which the domains and
+      codomains of the morphisms are κ-presentable. By
+      Corollary~\ref{cor:raising-index} there is such a κ for every set
+      of morphisms of a locally presentable category.
+    checked: 2026-12-28
+
+thm:locally-presentable-adjoint:
+  - decl: [CategoryTheory.SolutionSetCondition.of_isCardinalAccessible, CategoryTheory.isRightAdjoint_of_preservesLimits_of_solutionSetCondition]
+    match: partial
+    note: >-
+      Together they say that a continuous accessible functor from a
+      complete accessible category to an accessible one has a left
+      adjoint. The converse in (2), and (1), are not stated.
+    checked: 2026-12-28
+
+def:sharply-smaller:
+  - decl: [Cardinal.SharplyLT, Cardinal.SharplyLT.exists_cofinal, Cardinal.SharplyLT.of_exists_cofinal]
+    match: definition
+    note: >-
+      Mathlib defines the relation by the condition that the category of
+      the κ-directed ordered sets and the order embeddings is
+      λ-accessible. The other two declarations are the equivalence with
+      the definition here.
+    checked: 2026-12-28
+
+thm:sharply-smaller:
+  - decl: [Cardinal.SharplyLT.tfae, Cardinal.SharplyLT.isCardinalAccessibleCategory]
+    match: same
+    note: >-
+      The first declaration is the equivalence of the three conditions
+      and of the one that Mathlib takes as the definition. In it,
+      condition (3) is stated for categories of one size; the second
+      declaration gives it for all.
+    checked: 2026-12-28
+
+prop:sharply-smaller-examples:
+  - decl: [Cardinal.SharplyLT.trans, Cardinal.SharplyLT.succ_two_pow_of_le, Cardinal.SharplyLT.exists_of_small]
+    match: partial
+    note: >-
+      Parts (1) and (4), for one λ in the last sentence. Parts (2), (3),
+      and (5) are not stated.
+    checked: 2026-12-28
+
+thm:uniformisation:
+  - decl: [Cardinal.SharplyLT.exists_retract_of_isCardinalPresentable, CategoryTheory.ObjectProperty.ColimitOfShape.isCardinalPresentable, CategoryTheory.Retract.isCardinalPresentable, CategoryTheory.IsCardinalAccessibleCategory.uniformization_of_small]
+    match: partial
+    note: >-
+      The first three declarations are (1): a λ-presentable object is
+      such a retract, such colimits are λ-presentable, and so are their
+      retracts. The last one is (2) for functors that all go from one
+      category to another, and gives one cardinal λ.
+    checked: 2026-12-28
+
+thm:accessible-comma:
+  - decl: [CategoryTheory.Comma.isCardinalAccessibleCategory, CategoryTheory.Comma.isCardinalPresentable_iff, CategoryTheory.Comma.isAccessibleCategory]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third is (2). In (1)
+      it suffices that the category C is locally small. That the
+      projections are accessible, and the cases of the categories of
+      morphisms and of the slice categories, are instances without names
+      in the same file.
+    checked: 2026-12-28
+
+thm:accessible-solution-set:
+  - decl: [CategoryTheory.SolutionSetCondition.of_isCardinalAccessible, CategoryTheory.isRightAdjoint_of_preservesLimits_of_solutionSetCondition]
+    match: same
+    note: >-
+      The first declaration is the solution set, and the second gives
+      the left adjoint. Conversely, a functor with a left adjoint is
+      continuous.
+    checked: 2026-12-28
+
+def:pure-morphism:
+  - decl: CategoryTheory.IsCardinalPure
+    match: definition
+    checked: 2026-12-28
+
+thm:pure-morphisms:
+  - decl: [CategoryTheory.IsCardinalPure.of_postcomp, CategoryTheory.IsCardinalPure.mono, CategoryTheory.exists_colimitsOfShape_splitMonomorphisms_of_isCardinalPure, CategoryTheory.IsCardinalPure.map]
+    match: same
+    note: >-
+      The last sentence of (1), then (3), one implication of (4), and
+      (5). The rest of (1), and (2), are instances without names in the
+      same file, and they give the other implication of (4).
+    checked: 2026-12-28
