@@ -280,7 +280,7 @@ $\nu_2(X\setminus A)=\mu(X)>0$. So $\mu$ is not an extreme point.
 :::
 
 In particular an invariant probability measure is ergodic if and only if it is an extreme point of the set of all invariant probability
-measures.
+measures. For a single map this is {prf:ref}`thm-ergodic-measures-are-extreme-points`.
 
 (sec-ega-almost-invariant)=
 ## Invariant versions of almost invariant functions
@@ -877,8 +877,9 @@ with a countable base (pp. 26–28 of {cite}`Halmos1956`), and Walters states it
 
 That the ergodic probability measures of a countable group are the extreme points of the set of the invariant ones is called well known in a
 note of Varadarajan of 1962 (p. 346 of {cite}`Varadarajan1962`). Kallenberg has it for measurable actions of $\mathbb{R}^d$ on standard
-Borel spaces (Theorem 25.24(i), p. 575 of {cite}`Kallenberg2021`). {prf:ref}`thm-ergodic-measures-of-actions-are-extreme-points` needs no
-condition on the semigroup or on the space.
+Borel spaces (Theorem 25.24(i), p. 575 of {cite}`Kallenberg2021`). For a single map the history is told on
+[](#sec-ergodic-measures-ergodic-decomposition). {prf:ref}`thm-ergodic-measures-of-actions-are-extreme-points` needs no condition on the
+semigroup or on the space.
 
 The map of an ergodic flow at a given time need not be ergodic, as {prf:ref}`ex-translations-by-dense-subgroups`(3) shows. Pugh and Shub
 considered in 1971 an ergodic action of $\mathbb{R}^k$ on a space of finite measure such that $L^2$ is separable and the action on $L^2$ is
