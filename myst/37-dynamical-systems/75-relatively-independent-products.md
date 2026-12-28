@@ -195,10 +195,10 @@ The functions need not be bounded.
 :label: cor-products-of-square-integrable-functions
 
 Let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`, and let
-$f\colon X\to\mathbb{K}$ and $g\colon Y\to\mathbb{K}$ be measurable functions with $\int|f|^2\,d\mu<\infty$ and $\int|g|^2\,d\nu<\infty$.
-The function $(x,y)\mapsto f(x)g(y)$ is integrable for $\mu\otimes_Z\nu$, and for $\varrho$-almost every $z\in Z$ the functions $f$ and $g$
-are integrable for $\mu_z$ and $\nu_z$. With $f_\pi(z)=\int f\,d\mu_z$ and $g_q(z)=\int g\,d\nu_z$ for these $z$, the equations of
-{prf:ref}`thm-integrals-for-the-relatively-independent-product` hold.
+$f\colon X\to\mathbb{K}$ and $g\colon Y\to\mathbb{K}$ be measurable functions with $\int|f|^2\,d\mu<\infty$ and $\int|g|^2\,d\nu<\infty$,
+where $\mathbb{K}$ is $\mathbb{R}$ or $\mathbb{C}$. The function $(x,y)\mapsto f(x)g(y)$ is integrable for $\mu\otimes_Z\nu$, and for
+$\varrho$-almost every $z\in Z$ the functions $f$ and $g$ are integrable for $\mu_z$ and $\nu_z$. With $f_\pi(z)=\int f\,d\mu_z$ and
+$g_q(z)=\int g\,d\nu_z$ for these $z$, the equations of {prf:ref}`thm-integrals-for-the-relatively-independent-product` hold.
 :::
 
 :::{prf:proof}
@@ -216,9 +216,10 @@ $|f|$ and $|g|$. So the equations follow from the first part and the linearity o
 :::
 
 By symmetry the integral is also equal to $\int f_\pi(q(y))\,g(y)\,d\nu(y)$. For a probability measure $\mu$ the function $f_\pi\circ\pi$ is
-the conditional expectation of $f$ given $\pi$, and in the same way for $g$. So the theorem says that the integral of $f(x)g(y)$ is the
-integral of the product of the two conditional expectations, regarded as functions on the factor. For the indicator functions of measurable
-sets $A\subseteq X$ and $B\subseteq Y$ it says that
+the conditional expectation of $f$ given $\pi$, and in the same way for $g$. So
+{prf:ref}`thm-integrals-for-the-relatively-independent-product` says that the integral of $f(x)g(y)$ is the integral of the product of the
+two conditional expectations, regarded as functions on the factor. For the indicator functions of measurable sets $A\subseteq X$ and
+$B\subseteq Y$ it says that
 
 $$
 (\mu\otimes_Z\nu)(A\times B)=\int\mu_z(A)\,\nu_z(B)\,d\varrho(z) ,

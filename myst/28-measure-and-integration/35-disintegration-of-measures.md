@@ -373,11 +373,11 @@ proves that a disintegration exists for the quotient map from a compact metrisab
 p. 46 of {cite}`Dieudonne1948LebesgueNikodym`). Kallenberg remarks that the formula for integrals which corresponds to the disintegration is rarely
 stated, although it is often used (p. 854 of {cite}`Kallenberg2021`).
 
-The text follows Kallenberg (Chapters 3 and 9 of {cite}`Kallenberg2021`) and Mathlib. The examples are from Billingsley's book
-(Section 33 of {cite}`Billingsley1995`) and from the paper of Dieudonné, and the disintegration along a map is an exercise in the book of
-Kechris (Exercise 17.35 of {cite}`Kechris1995`). For kernels whose parameter lies in an arbitrary measurable space, the theorem of Radon and
-Nikodym and the existence of disintegrations are proved in Mathlib with martingales; the proof given here uses the same idea for the
-densities.
+The text follows Kallenberg (Chapters 3 and 9 of {cite}`Kallenberg2021`) and Mathlib. The examples are from Billingsley's book (Section 33
+of {cite}`Billingsley1995`) and from the paper of Dieudonné, and the disintegration along a map is, for standard Borel spaces, an exercise
+in the book of Kechris (Exercise 17.35 of {cite}`Kechris1995`). For kernels whose parameter lies in an arbitrary measurable space, the
+theorem of Radon and Nikodym and the existence of disintegrations are proved in Mathlib with martingales; the proof given here uses the same
+idea for the densities.
 
 % formalisation-note
 

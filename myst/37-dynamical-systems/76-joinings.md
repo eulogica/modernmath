@@ -200,9 +200,9 @@ $\mathcal{B}$ ({prf:ref}`prop-countably-generated`(3)), and let $X_0$ be the set
 $C\in\mathcal{C}$. It is measurable and conull. Let $x\in X_0$. The sets $B\in\mathcal{B}$ with $\kappa(x)(B)\in\{0,1\}$ form a
 $\sigma$-algebra, since the union of a sequence of null sets is a null set and a union with a conull member is conull. So this holds for all
 $B\in\mathcal{B}$. We replace $\kappa(x)$ for $x\in X\setminus X_0$ by the point mass at a fixed point of $Y$. Then $\kappa$ is still a
-regular conditional distribution, and all its values are $0$ or $1$. By {prf:ref}`thm-deterministic-kernels`(2) there is a measurable map
-$\varphi\colon X\to Y$ with $\kappa(x)=\delta_{\varphi(x)}$ for every $x$, and by {prf:ref}`prop-rules-for-conditional-distributions`(4) we
-have $y=\varphi(x)$ for $\omega$-almost every $(x,y)$. So (b) holds.
+regular conditional distribution ({prf:ref}`prop-measurable-in-pieces`(1)), and all its values are $0$ or $1$. By
+{prf:ref}`thm-deterministic-kernels`(2) there is a measurable map $\varphi\colon X\to Y$ with $\kappa(x)=\delta_{\varphi(x)}$ for every $x$,
+and by {prf:ref}`prop-rules-for-conditional-distributions`(4) we have $y=\varphi(x)$ for $\omega$-almost every $(x,y)$. So (b) holds.
 
 Let $X$ be a standard Borel space. The action on $X$ preserves $\mu$. By {prf:ref}`thm-factor-maps-of-actions-that-are-isomorphisms` the
 factor map $\varphi$ is an isomorphism modulo null sets if and only if for every $A\in\mathcal{A}$ there is $B\in\mathcal{B}$ with
