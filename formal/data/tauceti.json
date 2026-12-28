@@ -1046,6 +1046,22 @@
    "start": 134,
    "kind": "instance"
   },
+  "CategoryTheory.ShortComplex.ShortExact.quasiIso_f_iff": {
+   "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+   "module": "TauCeti.Algebra.Homology.HomologySequenceLemmas",
+   "line": 252,
+   "end": 263,
+   "start": 250,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.quasiIso_g_iff": {
+   "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+   "module": "TauCeti.Algebra.Homology.HomologySequenceLemmas",
+   "line": 282,
+   "end": 283,
+   "start": 280,
+   "kind": "lemma"
+  },
   "ChainComplex.projective_cycles_of_projective_homology": {
    "file": "TauCeti/Algebra/Homology/Split.lean",
    "module": "TauCeti.Algebra.Homology.Split",
@@ -5910,6 +5926,22 @@
    "start": 393,
    "kind": "theorem"
   },
+  "HomologicalComplex.HomologySequence.quasiIso_τ₁": {
+   "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+   "module": "TauCeti.Algebra.Homology.HomologySequenceLemmas",
+   "line": 229,
+   "end": 235,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "HomologicalComplex.HomologySequence.quasiIso_τ₂": {
+   "file": "TauCeti/Algebra/Homology/HomologySequenceLemmas.lean",
+   "module": "TauCeti.Algebra.Homology.HomologySequenceLemmas",
+   "line": 158,
+   "end": 164,
+   "start": 156,
+   "kind": "lemma"
+  },
   "HomologicalComplex.free_cycles_of_isPrincipalIdealRing": {
    "file": "TauCeti/Algebra/Homology/PrincipalIdealRing.lean",
    "module": "TauCeti.Algebra.Homology.PrincipalIdealRing",
@@ -5925,6 +5957,14 @@
    "end": 82,
    "start": 69,
    "kind": "instance"
+  },
+  "HomologicalComplex.sum_χ_smul_X_eq_sum_χ_smul_homology": {
+   "file": "TauCeti/Algebra/Homology/EulerCharacteristic/ComplexShape.lean",
+   "module": "TauCeti.Algebra.Homology.EulerCharacteristic.ComplexShape",
+   "line": 95,
+   "end": 129,
+   "start": 86,
+   "kind": "theorem"
   },
   "HomotopyGroup.bijective_hurewicz": {
    "file": "TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean",
