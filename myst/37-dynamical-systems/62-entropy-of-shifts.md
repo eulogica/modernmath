@@ -15,21 +15,23 @@ says that $1$ is not followed by $1$. Entropy does not change under a homeomorph
 alphabet, because the golden ratio is not an integer.
 
 This page contains, as its main results, the theorem that the entropy of the shift on any set of one-sided sequences over a finite alphabet
-is the upper growth rate of the number of its words ({prf:ref}`thm-entropy-and-numbers-of-words`); for one-sided and two-sided subshifts,
-and for all other sets that the shift maps into themselves, the entropy as a limit and as an infimum ({prf:ref}`thm-entropy-of-subshifts`);
-the entropy of the full shifts, the logarithm of the number of letters ({prf:ref}`thm-entropy-of-full-shifts`); the entropy of a topological
-Markov shift over a finite alphabet, the logarithm of the spectral radius of its transition matrix
-({prf:ref}`thm-entropy-of-markov-shifts`); the equality of the entropy of a subshift of finite type of one-sided or two-sided sequences with
-the upper growth rate of the number of its periodic points ({prf:ref}`thm-entropy-and-periodic-points-of-finite-type`); and the entropy
-$\log2$ of the doubling map of the circle ({prf:ref}`thm-entropy-of-the-doubling-map`).
+is the upper growth rate of the number of its words ({prf:ref}`thm-entropy-and-numbers-of-words`); for one-sided and two-sided subshifts
+over a finite alphabet, and for all other sets of sequences over a finite alphabet that the shift maps into themselves, the entropy as a
+limit and as an infimum ({prf:ref}`thm-entropy-of-subshifts`); the entropy of the full shifts, the logarithm of the number of letters
+({prf:ref}`thm-entropy-of-full-shifts`); the entropy of a topological Markov shift over a finite alphabet, the logarithm of the spectral
+radius of its transition matrix ({prf:ref}`thm-entropy-of-markov-shifts`); the equality of the entropy of a subshift of finite type of
+one-sided or two-sided sequences with the upper growth rate of the number of its periodic points
+({prf:ref}`thm-entropy-and-periodic-points-of-finite-type`); and the entropy $\log2$ of the doubling map of the circle
+({prf:ref}`thm-entropy-of-the-doubling-map`).
 
 It also contains the relations of agreement on a set of positions ({prf:ref}`def-agreement-relation`) and their classes
-({prf:ref}`prop-agreement-relations`), the fact that they give a base of the uniformity of a product of discrete spaces
-({prf:ref}`prop-agreement-and-product-uniformity`), and their dynamical entourages for shift maps
-({prf:ref}`prop-agreement-and-shift-maps`); the equality of the numbers of dynamical covers and nets for these relations with numbers of
-patterns ({prf:ref}`prop-covers-and-numbers-of-patterns`); the formula for the entropy with lower limits, and the reduction from two-sided
-to one-sided sequences ({prf:ref}`prop-entropy-of-two-sided-sequences`); the fact that a subshift over a finite alphabet that is not the
-full shift has a smaller entropy ({prf:ref}`cor-entropy-of-proper-subshifts`); the entropy of the shift maps of the full shift over a group
+({prf:ref}`prop-agreement-relations`), the fact that those for finite sets of positions form a fundamental system of entourages of the
+product uniformity of a product of discrete spaces ({prf:ref}`prop-agreement-and-product-uniformity`), and their dynamical entourages for
+shift maps ({prf:ref}`prop-agreement-and-shift-maps`); the equality of the numbers of dynamical covers and nets for these relations, for
+finite sets of positions, with numbers of patterns ({prf:ref}`prop-covers-and-numbers-of-patterns`); for sets of sequences over a finite
+alphabet the formula for the entropy with lower limits, and the reduction from two-sided to one-sided sequences
+({prf:ref}`prop-entropy-of-two-sided-sequences`); the fact that a subshift over a finite alphabet that is not the full shift has a smaller
+entropy ({prf:ref}`cor-entropy-of-proper-subshifts`); the entropy of the shift maps of the full shift over a group with a finite alphabet
 ({prf:ref}`prop-entropy-of-shift-maps-of-groups`); the spectral radius of a matrix ({prf:ref}`def-spectral-radius-of-a-matrix`), the growth
 rate of the powers of a nonnegative matrix ({prf:ref}`thm-growth-of-powers-of-nonnegative-matrices`), the Perron–Frobenius theorem for
 nonnegative matrices ({prf:ref}`thm-perron-frobenius-nonnegative`), the spectral radius of a nonnegative matrix that has an eigenvector with
@@ -149,13 +151,14 @@ last claim is the case $g=1$ and $S=\{0\}$.
 :::
 
 If $A$ is infinite, then $\mathrm{cov}_n(\sigma,A^{\mathbb{N}},E_{\{0\}})=\infty$ for all $n\geq1$, and so
-$h(\sigma,A^{\mathbb{N}})=+\infty$. The same holds for two-sided sequences. In what follows the alphabets are finite.
+$h(\sigma,A^{\mathbb{N}})=+\infty$. The same holds for two-sided sequences. In the statements that follow the alphabets are finite.
 
 (sec-entropy-and-numbers-of-words)=
 ## Entropy and numbers of words
 
-For sequences over a finite alphabet the growth rate of the numbers of covers is the same for all finite nonempty sets of positions. So the
-entropy is the growth rate for one position, and this is the growth rate of the number of words.
+For one-sided sequences over a finite alphabet the upper growth rate of the numbers of covers is the same for all sets of positions
+$\{0,\dots,c-1\}$ with $c\geq1$. So the entropy is the upper growth rate for one position, and this is the upper growth rate of the number
+of words.
 
 :::{prf:theorem} Entropy and numbers of words
 :label: thm-entropy-and-numbers-of-words
@@ -177,9 +180,13 @@ entropy $h_{\mathrm{cov}}(\sigma,F,V_c)$ is equal to the right-hand side of the 
 is the supremum of these equal numbers by {prf:ref}`prop-entropy-basic`(4).
 :::
 
-The set $F$ need not be closed, and the shift need not map $F$ into itself. For the entropy with lower limits and for two-sided sequences
-there are corresponding formulas. A two-sided sequence can be replaced by its part from the coordinate $0$ on, because a finite set of
-positions contains only finitely many negative ones, and the letters there change the number of patterns only by a bounded factor.
+The set $F$ need not be closed, and the shift need not map $F$ into itself. The formula holds also for an infinite set $A$, if the value
+$\infty$ is allowed for $|W_n(F)|$: {prf:ref}`prop-covers-and-numbers-of-patterns` does not need a finite alphabet, and the numbers
+$|W_n(F)|$ do not decrease, because every word of length $n$ of $F$ consists of the first $n$ letters of a word of length $n+1$ of $F$.
+
+For the entropy with lower limits and for two-sided sequences there are corresponding formulas. A two-sided sequence can be replaced by its
+part from the coordinate $0$ on, because a finite set of positions contains only finitely many negative ones, and the letters there change
+the number of patterns only by a bounded factor.
 
 :::{prf:proposition} Lower limits and two-sided sequences
 :label: prop-entropy-of-two-sided-sequences
@@ -212,16 +219,20 @@ $A^{\mathbb{Z}}$. So by {prf:ref}`prop-entropy-basic`(4) $h(\sigma,F)$ is the up
 $\frac1n\log|W_n(F)|$. The same holds for $\rho_0(F)$ by {prf:ref}`thm-entropy-and-numbers-of-words` and by (1).
 :::
 
-So the formula of {prf:ref}`thm-entropy-and-numbers-of-words` holds also for every set $F\subseteq A^{\mathbb{Z}}$. A two-sided subshift $X$
-and the one-sided subshift $\rho_0(X)$ that belongs to it by {prf:ref}`thm-one-sided-and-two-sided-subshifts` have the same entropy. If the
-shift maps a set of sequences into itself, then every part of a word of the set is again a word of the set. This turns the upper limit into
-a limit.
+So the formula of {prf:ref}`thm-entropy-and-numbers-of-words` holds also for every set $F\subseteq A^{\mathbb{Z}}$. Here the alphabet has to
+be finite. Let $A$ be infinite, let $a\in A$, and let $F$ be the set of all $x\in A^{\mathbb{Z}}$ with $x_n=a$ for all $n\geq0$. Then
+$\sigma(F)\subseteq F$ and $|W_n(F)|=1$ for all $n$, but $\mathrm{cov}_n(\sigma,F,E_{\{-1\}})=\infty$ for $n\geq1$ by
+{prf:ref}`prop-covers-and-numbers-of-patterns`, and so $h(\sigma,F)=+\infty$.
+
+Let $A$ be finite again. A two-sided subshift $X\subseteq A^{\mathbb{Z}}$ and the one-sided subshift $\rho_0(X)$ that belongs to it by
+{prf:ref}`thm-one-sided-and-two-sided-subshifts` have the same entropy. If the shift maps a set of sequences into itself, then every part of
+a word of the set is again a word of the set. This turns the upper limit into a limit.
 
 :::{prf:theorem} Entropy of subshifts
 :label: thm-entropy-of-subshifts
 
 Let $A$ be a finite set, and let $X$ be a subset of $A^{\mathbb{N}}$ or of $A^{\mathbb{Z}}$ with $\sigma(X)\subseteq X$, for example a
-subshift. The sequence $\bigl(\frac1n\log|W_n(X)|\bigr)_{n\geq1}$ converges, and
+subshift. The sequence $\bigl(\frac1n\log|W_n(X)|\bigr)_{n\geq1}$ converges in $[-\infty,+\infty)$, and
 
 $$
 h(\sigma,X)=h^-(\sigma,X)=\lim_{n\to\infty}\frac1n\log|W_n(X)|=\inf_{n\geq1}\frac1n\log|W_n(X)| .
@@ -338,7 +349,9 @@ is the largest absolute value of an eigenvalue of $T$ in $\mathbb{C}$.
 
 The maximum exists. The eigenvalues are the zeros of the characteristic polynomial, whose degree is $|I|\geq1$, and so there are only
 finitely many of them, and at least one ({prf:ref}`thm-eigenvalues-as-zeros`). We have $r(T)=0$ if and only if $T$ is nilpotent
-({prf:ref}`prop-nilpotent-endomorphisms`).
+({prf:ref}`prop-nilpotent-endomorphisms`). The number $r(T)$ is also the spectral radius of $T$ in the algebra of all complex matrices with
+the index set $I$, in the sense of {prf:ref}`def-spectrum`, for every norm that makes it a Banach algebra, because $\lambda1-T$ is not
+invertible if and only if $\lambda$ is an eigenvalue of $T$ ({prf:ref}`thm-eigenvalues-as-zeros`(1)).
 
 :::{prf:theorem} Growth of the powers of a nonnegative matrix
 :label: thm-growth-of-powers-of-nonnegative-matrices
@@ -512,6 +525,9 @@ number of the arrows from $i$ to $j$, and $(SR)_{ef}=T_{ef}$. So $RS=B$ and $SR=
 of the variable. So $B$ and $T$ have the same eigenvalues different from $0$ ({prf:ref}`thm-eigenvalues-as-zeros`(1)), and $r(B)=r(T)$.
 :::
 
+The one-sided edge shift of $B$, which consists of the one-sided infinite paths, has the same entropy, by the same proof with $X_T^+$ in
+place of $X_T$.
+
 A subshift of finite type is a topological Markov shift up to a change of the alphabet. So its entropy is the logarithm of a zero of a
 polynomial with integer coefficients, unless the subshift is empty.
 
@@ -625,8 +641,9 @@ $h(D,\mathbb{T})\geq\limsup_{n\to\infty}\frac1n\log(2^n-1)=\log2$ by {prf:ref}`p
 :::
 
 The entropy with lower limits is $h^-(D,\mathbb{T})=\log2$ as well, because $D$ maps $\mathbb{T}$ into itself
-({prf:ref}`thm-entropy-inf-sup`). By the power rule ({prf:ref}`thm-entropy-of-iterates`(2)) the map $u\mapsto2^ku$ of $\mathbb{T}$ has the
-entropy $k\log2$ for every $k\geq1$.
+({prf:ref}`thm-entropy-inf-sup`). The map $D$ is continuous, and so it is uniformly continuous, because $\mathbb{T}$ is compact
+({prf:ref}`thm-heine-cantor`(1)). So by the power rule ({prf:ref}`thm-entropy-of-iterates`(2)) the map $u\mapsto2^ku$ of $\mathbb{T}$ has
+the entropy $k\log2$ for every $k\geq1$.
 
 % history
 
@@ -657,13 +674,20 @@ arbitrary sets of one-sided sequences, has the form that it has in Tau Ceti.
 Perron proved in 1907 that a matrix with positive entries has a positive eigenvalue that is a simple root of the characteristic equation and
 exceeds the absolute values of all other roots. In the proof this eigenvalue is the limit of the quotients of corresponding entries of two
 successive powers of the matrix. Perron added that the theorem remains true for matrices with nonnegative entries that have a power with
-positive entries only (pp. 261–262 of {cite}`Perron1907`). Frobenius gave a proof without such limits in 1908, and stated that the greatest
-root of an arbitrary matrix with nonnegative entries is real and not negative (§ 1, p. 471, and § 4, p. 475 of {cite}`Frobenius1908`). The
-same paper shows that the greatest root of a matrix with positive entries lies between the least and the greatest sum of a row (p. 476 of
-{cite}`Frobenius1908`); for equal sums this is a case of {prf:ref}`cor-positive-eigenvectors`. A paper of Frobenius of 1912 shows that the
-equations for an eigenvector that belongs to the greatest root of a matrix with nonnegative entries have a solution whose entries are
-nonnegative and not all zero (§ 1, pp. 457–458 of {cite}`Frobenius1912`). In Walters's book {prf:ref}`thm-perron-frobenius-nonnegative` is a
-part of the Perron–Frobenius theorem (Theorem 0.16, p. 16 of {cite}`Walters1982`).
+positive entries only (pp. 261–262 of {cite}`Perron1907`). Frobenius gave a proof without such limits in 1908. The paper adds that
+considerations of continuity extend the results, with modifications, to matrices with nonnegative entries, and that the greatest root of
+such a matrix is real and not negative (§ 1, p. 471, and § 4, p. 475 of {cite}`Frobenius1908`). It also shows that the greatest root of a
+matrix with positive entries lies between the least and the greatest sum of a row (p. 476 of {cite}`Frobenius1908`); for equal sums this is
+a case of {prf:ref}`cor-positive-eigenvectors`.
+
+A second paper of Frobenius, of 1909, proves that no root of a complex matrix is greater in absolute value than the greatest real root of
+the matrix of the absolute values of its entries. So no root of a matrix with nonnegative entries is greater in absolute value than its
+greatest real root (§ 5, pp. 515–516 of {cite}`Frobenius1909`). The paper also shows that for a matrix with positive entries only the
+greatest root has an eigenvector whose entries are nonnegative (§ 5, p. 514 of {cite}`Frobenius1909`). The entries of such an eigenvector
+are positive, and so this is a case of {prf:ref}`cor-positive-eigenvectors` as well. A paper of Frobenius of 1912 shows that the equations
+for an eigenvector that belongs to the greatest root of a matrix with nonnegative entries have a solution whose entries are nonnegative and
+not all zero (§ 1, pp. 457–458 of {cite}`Frobenius1912`). In Walters's book {prf:ref}`thm-perron-frobenius-nonnegative` is a part of the
+Perron–Frobenius theorem (Theorem 0.16, p. 16 of {cite}`Walters1982`).
 
 Marcus's survey of symbolic dynamics treats subshifts of two-sided sequences over finite alphabets. It defines their entropy by the number
 of words, and gives the entropies of the golden mean shift and of the even shift (pp. 435–436 of {cite}`Marcus2023`). It states that the
@@ -694,7 +718,7 @@ The formalisation links on this page point to Tau Ceti, and to Mathlib for the d
 the entropy of a set that the map sends into itself. The entropy of shifts is in the directory `TauCeti/Dynamics/Entropy` (by the Tau Ceti
 contributors): the formula for sets of one-sided sequences in `Language.lean`, the full shifts in `FullShift.lean`, one-sided topological
 Markov shifts in `FiniteType.lean`, two-sided ones in `FiniteType/TwoSided.lean`, and the doubling map in `Doubling.lean`. These files use
-the relations of agreement in `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, the basis of the uniformity in
+the relations of agreement in `TauCeti/Dynamics/SymbolicDynamics/Basic.lean`, the fundamental system of entourages in
 `TauCeti/Topology/UniformSpace/DiscreteUniformity.lean` (by Chris Birkbeck), and the definition of the topological entropy in Mathlib, in
 the directory `Mathlib/Dynamics/TopologicalEntropy` (by Damien Thomine and Pietro Monticone). The powers of nonnegative matrices are in the
 directory `TauCeti/LinearAlgebra/Matrix/PerronFrobenius`: their growth in `Growth.lean`, the Perron–Frobenius theorem for nonnegative
