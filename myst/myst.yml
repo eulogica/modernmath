@@ -24,6 +24,9 @@ project:
     - ../references/banach-spaces.bib
     - ../references/c-star-algebras.bib
     - ../references/topological-dynamics.bib
+  # Halves the memory that mystmd needs, which grows with every page (AGENTS.md).
+  plugins:
+    - tools/compact-formulas.mjs
   numbering:
     enumerator: "%s"
   toc:
