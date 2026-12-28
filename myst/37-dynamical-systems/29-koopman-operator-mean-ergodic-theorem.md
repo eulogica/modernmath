@@ -510,7 +510,8 @@ zero, and $(fg)\circ T=cd\,fg$ almost everywhere. Hence $cd$ is an eigenvalue. T
 {prf:ref}`prop-eigenfunctions-of-measure-preserving-maps`(1).
 :::
 
-By {prf:ref}`prop-eigenfunctions-of-measure-preserving-maps`(2) the group does not depend on $p$.
+By {prf:ref}`prop-eigenfunctions-of-measure-preserving-maps`(2) the group does not depend on $p$. A map that preserves a probability measure
+is weakly mixing if and only if all its eigenfunctions are constant almost everywhere ({prf:ref}`cor-eigenvalues-of-weakly-mixing-maps`).
 
 (sec-ko-examples)=
 ## Examples
