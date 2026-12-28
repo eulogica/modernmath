@@ -110,7 +110,7 @@ All properties of entropy on this page rest on the following properties of the f
 1. The function $\varphi$ is continuous and strictly concave on $[0,\infty)$. We have $\varphi(t)\geq0$ for $0\leq t\leq1$, with equality
    only for $t\in\{0,1\}$, and $\varphi(t)\leq\frac1e$ for every $t\geq0$.
 1. We have $\varphi(st)=s\varphi(t)+t\varphi(s)$ for all $s,t\geq0$.
-1. Let $(t_i)_{i\in I}$ be a countable family of numbers $t_i\geq0$ with $s=\sum_it_i\leq1$. Then $\varphi(s)\leq\sum_i\varphi(t_i)$.
+1. We have $\varphi(s+t)\leq\varphi(s)+\varphi(t)$ for all $s,t\geq0$.
 1. For $m>0$ and $t\geq0$ we have $\varphi(t)\leq\varphi(m)-(1+\log m)(t-m)$, with equality only for $t=m$.
 :::
 
@@ -121,8 +121,8 @@ value $\frac1e$. The second statement is clear from the sign of $\log t$.
 
 (2) This is $\log(st)=\log s+\log t$ if $s,t>0$, and otherwise both sides are $0$.
 
-(3) If $s=0$, then both sides are $0$. Let $s>0$. For $t_i>0$ we have $t_i\leq s\leq1$ and hence
-$\varphi(t_i)=t_i(-\log t_i)\geq t_i(-\log s)$. The sum over $i$ is the claim.
+(3) If $s=0$ or $t=0$, then both sides are equal. For $s,t>0$ we have $\varphi(s)=-s\log s\geq-s\log(s+t)$ and $\varphi(t)\geq-t\log(s+t)$.
+The sum of these inequalities is the claim.
 
 (4) For $t>0$ let $u=\frac tm$. The difference of the right-hand side and the left-hand side is $t\log t-t\log m-t+m=m(u\log u-u+1)$. The
 derivative of $u\log u-u+1$ is $\log u$, and so this function has the value $0$ at $u=1$ and positive values at all other $u>0$. For $t=0$
@@ -246,35 +246,37 @@ $$
 and the left-hand side is $0$ if $\mu(A_i\cap B_j)=0$.
 :::
 
-Entropies are not changed by measure-preserving maps, if the $\sigma$-algebra is transported as well.
+Entropies are not changed by measure-preserving maps.
 
 :::{prf:proposition} Entropy under measure-preserving maps
 :label: prop-entropy-under-measure-preserving-maps
 
-Let $T\colon Y\to X$ be a measure-preserving map from a probability space $(Y,\mathcal{B},\nu)$ to $(X,\mathcal{A},\mu)$, let $\xi$ and
-$\eta$ be countable partitions of $X$, and let $T^{-1}(\mathcal{G})=\{T^{-1}(G):G\in\mathcal{G}\}$. Then
+Let $T\colon Y\to X$ be a measure-preserving map from a probability space $(Y,\mathcal{B},\nu)$ to $(X,\mathcal{A},\mu)$, and let $\xi$ and
+$\eta$ be countable partitions of $X$. Then
 
 $$
-\begin{aligned}
-H_\nu(T^{-1}\xi)&=H_\mu(\xi),\\
-H_\nu(T^{-1}\xi\mid T^{-1}(\mathcal{G}))&=H_\mu(\xi\mid\mathcal{G}),\\
-H_\nu(T^{-1}\xi\mid T^{-1}\eta)&=H_\mu(\xi\mid\eta) .
-\end{aligned}
+H_\nu(T^{-1}\xi)=H_\mu(\xi)\qquad\text{and}\qquad H_\nu(T^{-1}\xi\mid T^{-1}\eta)=H_\mu(\xi\mid\eta) .
 $$
 :::
 
 :::{prf:proof}
-The first equation holds because $\nu(T^{-1}(A))=\mu(A)$ for $A\in\mathcal{A}$. Let $g=\mu(A\mid\mathcal{G})$. The function $g\circ T$ is
-measurable for $T^{-1}(\mathcal{G})$, and by {prf:ref}`prop-integrals-for-derived-measures`(1) we have
+Let $A_i$ and $B_j$ be the atoms of $\xi$ and $\eta$. The entropy of $\xi$ is determined by the numbers $\mu(A_i)$, and by
+{prf:ref}`thm-conditional-entropy-given-a-partition` the conditional entropy is determined by the numbers $\mu(B_j)$ and $\mu(A_i\cap B_j)$.
+The atoms of $T^{-1}\xi$ and $T^{-1}\eta$ are the sets $T^{-1}(A_i)$ and $T^{-1}(B_j)$, and
+$T^{-1}(A_i)\cap T^{-1}(B_j)=T^{-1}(A_i\cap B_j)$. So both equations hold because $\nu(T^{-1}(A))=\mu(A)$ for every $A\in\mathcal{A}$.
+:::
+
+The same is true for the conditional entropy given a $\sigma$-algebra, if the $\sigma$-algebra is transported as well. For
+$T^{-1}(\mathcal{G})=\{T^{-1}(G):G\in\mathcal{G}\}$ we have $H_\nu(T^{-1}\xi\mid T^{-1}(\mathcal{G}))=H_\mu(\xi\mid\mathcal{G})$. To see
+this, let $A\in\mathcal{A}$ and $g=\mu(A\mid\mathcal{G})$. The function $g\circ T$ is measurable for $T^{-1}(\mathcal{G})$, and by
+{prf:ref}`prop-integrals-for-derived-measures`(1) we have
 
 $$
 \int_{T^{-1}(G)}g\circ T\,d\nu=\int_Gg\,d\mu=\mu(A\cap G)=\nu(T^{-1}(A)\cap T^{-1}(G))
 $$
 
-for $G\in\mathcal{G}$. So $g\circ T$ is the conditional probability of $T^{-1}(A)$ given $T^{-1}(\mathcal{G})$. The second equation follows
-by the same proposition, and it contains the third one, since $T^{-1}(\sigma(\eta))=\sigma(T^{-1}\eta)$
-({prf:ref}`prop-rules-for-partitions`(3)).
-:::
+for $G\in\mathcal{G}$. So $g\circ T$ is the conditional probability of $T^{-1}(A)$ given $T^{-1}(\mathcal{G})$, and the equation follows by
+the same proposition.
 
 The more is known, the less uncertainty remains. This follows from the concavity of $\varphi$.
 
@@ -667,8 +669,8 @@ On a standard Borel space every conditional entropy is a mean value of entropies
 :::{prf:theorem} Conditional entropy as an integral
 :label: thm-conditional-entropy-as-an-integral
 
-Let $x\mapsto\mu_x$ be a regular conditional probability of $\mu$ given $\mathcal{G}$, which exists if $X$ is a standard Borel space, and
-let $\xi$ be a countable partition of $X$. Then
+Let $X$ be a standard Borel space, let $x\mapsto\mu_x$ be a regular conditional probability of $\mu$ given $\mathcal{G}$, and let $\xi$ be a
+countable partition of $X$. Then
 
 $$
 H_\mu(\xi\mid\mathcal{G})=\int H_{\mu_x}(\xi)\,d\mu(x) .
@@ -676,10 +678,13 @@ $$
 :::
 
 :::{prf:proof}
-The existence is {prf:ref}`thm-existence-of-conditional-distributions`(2). For almost every $x$ we have $\mu(A\mid\mathcal{G})(x)=\mu_x(A)$
-for all of the countably many atoms $A$ of $\xi$. So the integrand in the definition of the conditional entropy is $H_{\mu_x}(\xi)$ almost
-everywhere, and this function is measurable by {prf:ref}`prop-entropy-under-a-kernel`(1).
+A regular conditional probability exists by {prf:ref}`thm-existence-of-conditional-distributions`(2). For almost every $x$ we have
+$\mu(A\mid\mathcal{G})(x)=\mu_x(A)$ for all of the countably many atoms $A$ of $\xi$. So the integrand in the definition of the conditional
+entropy is $H_{\mu_x}(\xi)$ almost everywhere, and this function is measurable by {prf:ref}`prop-entropy-under-a-kernel`(1).
 :::
+
+The standard Borel space is only needed for the existence. The formula holds with the same proof on every probability space on which a
+regular conditional probability of $\mu$ given $\mathcal{G}$ exists.
 
 (sec-ep-rokhlin-distance)=
 ## The Rokhlin distance

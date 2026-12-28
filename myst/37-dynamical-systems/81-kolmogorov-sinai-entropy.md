@@ -336,14 +336,16 @@ proves the other inequality.
 :::{prf:corollary} Entropy of periodic maps
 :label: cor-measure-entropy-of-periodic-maps
 
-If there is $p\geq1$ with $T^p(x)=x$ for almost every $x\in X$, then $h_\mu(T)=0$.
+If there is $p\geq1$ such that $T^p$ is the identity map of $X$, then $h_\mu(T)=0$.
 :::
 
 :::{prf:proof}
-The map $T^p$ is equal to the identity map almost everywhere, and so the two maps are isomorphic modulo null sets
-({prf:ref}`thm-isomorphism-by-almost-inverse-maps`, where $\varphi$ and $\psi$ are the identity map). By
-{prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant` and {prf:ref}`thm-measure-entropy-of-powers` we have $p\,h_\mu(T)=h_\mu(T^p)=0$.
+By {prf:ref}`thm-measure-entropy-of-powers` for the exponents $p$ and $0$ we have $p\,h_\mu(T)=h_\mu(T^p)=h_\mu(T^0)=0$.
 :::
+
+It is enough that $T^p(x)=x$ for almost every $x\in X$. Then $T^p$ and the identity map are isomorphic modulo null sets
+({prf:ref}`thm-isomorphism-by-almost-inverse-maps`, where $\varphi$ and $\psi$ are the identity map), and so $p\,h_\mu(T)=h_\mu(T^p)=0$ by
+{prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`.
 
 For a bijective map it does not matter whether one observes forwards or backwards in time.
 
