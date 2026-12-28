@@ -75,6 +75,9 @@ Let $E$ be a topological group. The spaces of cosets have the quotient topology 
 
 :::
 
+Every line through the origin of $\mathbb{R}^{n+1}$ meets the sphere $S^n$ in two opposite points. So the points of the space
+$\mathbb{RP}^n$ in (4) correspond to the points of the projective space $\mathbb{P}^n(\mathbb{R})$ of {prf:ref}`def-projective-space`.
+
 ## Deck transformations
 
 :::{prf:definition} Deck transformation
