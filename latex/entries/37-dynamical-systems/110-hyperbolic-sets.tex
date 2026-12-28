@@ -583,12 +583,16 @@ The definitions and most of the results on hyperbolic splittings and hyperbolic 
 contributors), in the folder \nolinkurl{TauCeti/Dynamics/HyperbolicSet}. There a manifold may be modelled on a normed space of any
 dimension, it need not be a Hausdorff space, and a hyperbolic splitting is a structure that contains its constant and its rate; it is
 defined for sets $\Lambda$ with $f(\Lambda)\subseteq\Lambda$. The file \nolinkurl{Basic.lean} has the definitions, subsets, and the identity
-map, \nolinkurl{Uniqueness.lean} has the characterisation by the growth of tangent vectors and the splitting of the inverse,
-\nolinkurl{Inverse.lean} has the powers, \nolinkurl{Union.lean} the finite unions, \nolinkurl{Conjugacy.lean} the images under conjugacies,
-\nolinkurl{MetricChange.lean} the independence of the metric, and \nolinkurl{Linear.lean} the fixed point $0$ of linear maps of inner
-product spaces. The bound of Lemma~\ref{lem:bounded-derivatives-on-compact-sets} is in
-\nolinkurl{TauCeti/Geometry/Manifold/Riemannian/DerivativeBound.lean}. The cat map, diagonal maps, and rotations of the plane are treated in
-the folder \nolinkurl{TauCeti/Examples/Dynamics/HyperbolicSet}, for sets in the plane and not for the torus. These files do not contain the
-splitting of the space by the eigenvalues of a hyperbolic linear map as a hyperbolic splitting,
-Proposition~\ref{prop:hyperbolic-sets-of-a-power}, the criterion for periodic orbits, and
+map, \nolinkurl{Uniqueness.lean} has the characterisation by the growth of tangent vectors, the uniqueness, and the splitting of the
+inverse, \nolinkurl{Inverse.lean} has the powers of the derivative and of the diffeomorphism, \nolinkurl{Union.lean} the finite unions,
+\nolinkurl{Conjugacy.lean} the images under conjugacies, \nolinkurl{MetricChange.lean} the independence of the metric, and
+\nolinkurl{Linear.lean} the fixed point $0$ of linear maps of inner product spaces. The bound of
+Lemma~\ref{lem:bounded-derivatives-on-compact-sets} is in \nolinkurl{TauCeti/Geometry/Manifold/Riemannian/DerivativeBound.lean}. For
+Theorem~\ref{thm:hyperbolic-linear-maps} the splitting of the space by the eigenvalues is in
+\nolinkurl{TauCeti/LinearAlgebra/Charpoly/SpectralSplit.lean}, and the growth of the powers and the vectors with bounded orbits are in the
+files \nolinkurl{SpectralPower.lean} and \nolinkurl{BoundedOrbit.lean} of the folder \nolinkurl{TauCeti/Analysis/Normed/Operator}; these
+files do not use hyperbolic splittings. The cat map, diagonal maps, and rotations of the plane are treated in the folder
+\nolinkurl{TauCeti/Examples/Dynamics/HyperbolicSet}, for sets in the plane and not for the torus. None of the files named here contains the
+implication from (c) to (a) in Theorem~\ref{thm:hyperbolic-linear-maps}, the lower bounds for the powers of the derivative as a statement of
+their own, Proposition~\ref{prop:hyperbolic-sets-of-a-power}, the criterion for periodic orbits, or
 Theorem~\ref{thm:hyperbolic-toral-automorphisms-are-anosov}.

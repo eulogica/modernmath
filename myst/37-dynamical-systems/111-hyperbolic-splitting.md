@@ -440,8 +440,9 @@ summands have weights, and this gives all factors that are greater than a rate o
 The results on the stable and the unstable bundle are formalised in Tau Ceti (by the Tau Ceti contributors), in the folder
 `TauCeti/Dynamics/HyperbolicSet`. The bundles and their closedness are in `Closed.lean`, the local constancy of the dimensions is in
 `Dimension.lean`, and the bounds for the projections are in `Projection.lean`. For manifolds that are modelled on spaces of infinite
-dimension the closedness is proved there as well. The criterion for families of complementary subspaces of a vector bundle is in
-`TauCeti/Topology/VectorBundle/Complementary/Projection.lean`: if both families are closed, then the projections are continuous in every
-local trivialisation, and the dimensions are locally constant. The converse of this criterion, the continuity of the splitting of a
-hyperbolic set as a statement of its own, the extension to the closure, adapted metrics, and
-{prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms` were not found in these files.
+dimension the closedness is proved there as well. The results on complementary subspaces of the fibres of a vector bundle are in the folder
+`TauCeti/Topology/VectorBundle`. In `Complementary/Projection.lean` it is proved that, if both families are closed, the projections are
+continuous in every linear local trivialisation and the dimensions are locally constant. In `ConstantRank.lean` it is proved that the images
+and the kernels of a homomorphism of constant rank have local bases that depend continuously on the point. That families with such local
+bases are closed, the continuity of the splitting of a hyperbolic set as a statement of its own, the extension to the closure, adapted
+metrics, and {prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms` were not found in these files.
