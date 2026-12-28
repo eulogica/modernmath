@@ -263,10 +263,12 @@ prove that its homology is the singular homology of the realisation, which they 
 Eilenberg (Appendix II, Section 1 of {cite}`GabrielZisman1967`). Goerss and Jardine define the
 homology of a simplicial set by the simplicial abelian group that it generates (Section I.1 of
 {cite}`GoerssJardine2009`) and compare it with the complex of the nondegenerate simplices (Section
-III.2 of {cite}`GoerssJardine2009`). Weibel (Section 8.2 of {cite}`Weibel1994`) and Lurie (Section
-2.5.5 of {cite}`Kerodon`) treat the same complexes. Hatcher proves the comparison with singular
-homology for complexes that are glued from simplices along faces (Theorem 2.27 of
-{cite}`Hatcher2002`).
+III.2 of {cite}`GoerssJardine2009`). They also give the exact cohomology sequence of a pair, for
+coefficients on which the fundamental group can act (Section VI.4 of {cite}`GoerssJardine2009`).
+Fritsch and Piccinini collect the facts on homotopy invariance in an appendix (Section A.7 of
+{cite}`FritschPiccinini1990`). Weibel (Section 8.2 of {cite}`Weibel1994`) and Lurie (Section 2.5.5
+of {cite}`Kerodon`) treat the same complexes. Hatcher proves the comparison with singular homology
+for complexes that are glued from simplices along faces (Theorem 2.27 of {cite}`Hatcher2002`).
 
 Eilenberg and Steenrod prove that the homology of a triangulated pair is determined by the axioms
 and the coefficient group (Section III.10 of {cite}`EilenbergSteenrod1952`). Milnor extends this

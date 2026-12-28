@@ -224,7 +224,10 @@ The homeomorphisms $h_X$ are not natural for all simplicial maps, as the example
 Kan introduced the subdivision of simplicial sets and the functor $\operatorname{Ex}$ in the years
 1956 and 1957. Kan's iteration of $\operatorname{Ex}$ embeds every simplicial set in a Kan
 complex. The last vertex map is a weak homotopy equivalence for every simplicial set $X$ (Section
-4.6, and p. 222 of {cite}`FritschPiccinini1990`).
+4.6, and p. 222 of {cite}`FritschPiccinini1990`). Goerss and Jardine give the details of these
+constructions (Section III.4 of {cite}`GoerssJardine2009`). Cisinski uses them to prove that the
+fibrations of the model structure on simplicial sets are the Kan fibrations (Theorem 3.1.29 of
+{cite}`Cisinski2019`).
 
 The spaces $|\operatorname{Sd}X|$ and $|X|$ are homeomorphic for every simplicial set $X$. This is
 more difficult than {prf:ref}`thm-realisation-of-subdivision`, because the homeomorphisms for the

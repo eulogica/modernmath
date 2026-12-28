@@ -272,7 +272,12 @@ Goerss and Jardine define fibrations by horns, deduce the properties of function
 the theorem on products, and give singular simplicial sets and nerves of groupoids as examples of
 Kan complexes (Sections I.3–I.5 of {cite}`GoerssJardine2009`). Hovey obtains the factorisation
 from the small object argument (Sections 2.1 and 3.2 of {cite}`Hovey1999`) and proves the theorems
-on products and on function complexes in Section 3.3 of {cite}`Hovey1999`. Lurie treats trivial
+on products and on function complexes in Section 3.3 of {cite}`Hovey1999`. Fritsch and Piccinini
+attach the simplices of a prism along horns in order to show that products with anodyne extensions
+are anodyne (Proposition 4.5.8 of {cite}`FritschPiccinini1990`). Cisinski proves that both classes
+of fibrations are closed under filtered colimits (Lemma 3.1.24 of {cite}`Cisinski2019`). Riehl and
+Verity show more generally that a quasicategory is a Kan complex if and only if its homotopy
+category is a groupoid (Corollary 1.1.15 of {cite}`RiehlVerity2022`). Lurie treats trivial
 fibrations (Section 1.5.5 of {cite}`Kerodon`) and Kan fibrations (Sections 3.1.1–3.1.3 and 3.1.8
 of {cite}`Kerodon`), and shows that the nerve of a category is a Kan complex if and only if the
 category is a groupoid (Proposition 1.3.5.2 of {cite}`Kerodon`).

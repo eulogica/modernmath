@@ -123,7 +123,7 @@ The map in (4) is surjective because every pair of simplicial maps $X\to Y$ and 
 
 \begin{proposition}[Homotopies as edges of function complexes]\label{prop:homotopy-function-complex}
 \uses{def:simplicial-homotopy, def:simplicial-function-complex, def:simplicial-connected-components}
-\origin{\cite[Lemma~I.6.1 and Corollary~I.6.2]{GoerssJardine2009}; \cite[Propositions~3.1.5.4 and~3.2.1.4]{Kerodon}}
+\origin{\cite[Section~IV.1.1, for (1) with $A=\varnothing$]{GabrielZisman1967}; \cite[Corollaries~4.5.2(ii) and~4.5.11, for (3)]{FritschPiccinini1990}; \cite[Proposition~I.5.1, Lemma~I.6.1, and Corollary~I.6.2 with its proof]{GoerssJardine2009}}
 Let $X$ and $Y$ be simplicial sets, let $A\subseteq X$ be a simplicial subset, and let $u\colon A\to Y$ be a simplicial map. Let $F_u$ be the fibre over the vertex $u$ of the restriction $\mathbf{Hom}(X,Y)\to\mathbf{Hom}(A,Y)$.
 \begin{enumerate}
 \item The vertices of $F_u$ are the simplicial maps $f\colon X\to Y$ with $f|_A=u$. The edges of $F_u$ from $f$ to $g$ are the homotopies from $f$ to $g$ relative to $A$. So $[X,Y]_u=\pi_0(F_u)$.
@@ -143,7 +143,7 @@ Let $X$ and $Y$ be simplicial sets, let $A\subseteq X$ be a simplicial subset, a
 
 \begin{theorem}[Extension and lifting of homotopies]\label{thm:simplicial-homotopy-extension}
 \uses{def:simplicial-homotopy, def:kan-fibration}
-\origin{\cite[Remark~3.1.5.3]{Kerodon}}
+\origin{\cite[Section~II.2, Proposition~4(A), with Section~II.3, Theorem~3 and Proposition~2]{Quillen1967}; \cite[Proposition~I.4.2 and Corollary~I.4.3]{GoerssJardine2009}}
 Let $A$ be a simplicial subset of a simplicial set $X$, and let $e\in\{0,1\}$.
 \begin{enumerate}
 \item Let $p\colon E\to B$ be a Kan fibration. Let $f\colon X\to E$, $\overline h\colon X\times\Delta[1]\to B$, and $h_A\colon A\times\Delta[1]\to E$ be simplicial maps such that
@@ -174,7 +174,7 @@ If $X$ and $Y$ are Kan complexes, then by Proposition~\ref{prop:homotopy-functio
 
 \begin{proposition}[Trivial fibrations and anodyne extensions as homotopy equivalences]\label{prop:trivial-fibrations-homotopy-equivalences}
 \uses{def:simplicial-homotopy-equivalence, def:simplicial-homotopy, def:kan-fibration, def:anodyne-extension}
-\origin{\cite[Corollary~1.5.5.5 and Propositions~3.1.7.10 and~3.1.7.14]{Kerodon}}
+\origin{\cite[Proposition~IV.3.1.4, for (2)]{GabrielZisman1967}; \cite[Section~II.2, Corollary to Proposition~4, for (1) and (3)]{Quillen1967}; \cite[Proposition~4.5.14(i), for (1)]{FritschPiccinini1990}; \cite[Propositions~2.4.17 and~2.4.25 and Lemma~2.4.33, with Theorem~3.1.8]{Cisinski2019}}
 \begin{enumerate}
 \item Let $p\colon E\to B$ be a trivial fibration. There is a simplicial map $s\colon B\to E$ with $ps=\mathrm{id}_B$. For every such $s$ there is a homotopy $h$ from $sp$ to $\mathrm{id}_E$ with $ph(x,t)=p(x)$ for all simplices $(x,t)$ of $E\times\Delta[1]$. So $p$ is a homotopy equivalence.
 \item Let $i\colon A\to X$ be an anodyne extension and $K$ a Kan complex. Then the map $[X,K]\to[A,K]$, $[f]\mapsto[fi]$, is bijective.
@@ -184,6 +184,7 @@ If $X$ and $Y$ are Kan complexes, then by Proposition~\ref{prop:homotopy-functio
 
 \begin{proof}
 \uses{def:kan-fibration, def:anodyne-extension, prop:simplicial-monomorphisms-saturated, thm:anodyne-factorisation, thm:function-complex-fibrations, prop:homotopy-function-complex, thm:anodyne-pushout-product, prop:simplicial-union-colimit, def:simplicial-homotopy-equivalence, def:simplicial-homotopy}
+\source{\cite[Proposition~3.1.7.14, for (2)]{Kerodon}; \cite[Lemma~2.4.33, for (3)]{Cisinski2019}}
 (1) A section $s$ exists by Proposition~\ref{prop:simplicial-monomorphisms-saturated}(4). The two ends of $E\times\Delta[1]$ are disjoint, so there is a simplicial map $E\times\partial\Delta[1]\to E$ that is $sp$ on $E\times\{0\}$ and the identity on $E\times\{1\}$. Its composite with $p$ is the restriction of $(x,t)\mapsto p(x)$. By Proposition~\ref{prop:simplicial-monomorphisms-saturated}(2) this lifting problem has a solution $h$.
 
 (2) By Theorem~\ref{thm:anodyne-factorisation}(3) the map $i$ is a monomorphism, so we may assume that it is the inclusion of a simplicial subset. By Theorem~\ref{thm:function-complex-fibrations}(4) the restriction $q\colon\mathbf{Hom}(X,K)\to\mathbf{Hom}(A,K)$ is a trivial fibration, and by Proposition~\ref{prop:homotopy-function-complex}(1) the map in question is $\pi_0(q)$. The map $q$ is surjective on vertices because it has the right lifting property with respect to $\partial\Delta[0]\to\Delta[0]$. So $\pi_0(q)$ is surjective. Let $f$ and $g$ be vertices of $\mathbf{Hom}(X,K)$ whose images have the same class. By parts (2) and (3) of Proposition~\ref{prop:homotopy-function-complex} there is an edge from $q(f)$ to $q(g)$. By the right lifting property with respect to $\partial\Delta[1]\to\Delta[1]$ it is the image of an edge from $f$ to $g$. So $\pi_0(q)$ is injective.
@@ -193,7 +194,7 @@ If $X$ and $Y$ are Kan complexes, then by Proposition~\ref{prop:homotopy-functio
 
 \begin{proposition}[Contractible Kan complexes]\label{prop:contractible-kan-complexes}
 \uses{def:simplicial-homotopy-equivalence, def:kan-fibration}
-\origin{\cite[Theorem~3.2.4.3]{Kerodon}}
+\origin{\cite[Section~4.2, Proposition~4.5.14, and Corollary~4.5.15]{FritschPiccinini1990}; \cite[Lemmas~2.4.27 and~2.4.28, with Theorem~3.1.8]{Cisinski2019}}
 The following properties of a Kan complex $K$ are equivalent.
 \begin{enumerate}
 \item $K$ is contractible.
@@ -204,6 +205,7 @@ The following properties of a Kan complex $K$ are equivalent.
 
 \begin{proof}
 \uses{def:simplicial-homotopy-equivalence, def:kan-fibration, prop:homotopy-function-complex, prop:simplicial-homotopy-composition, thm:simplicial-homotopy-extension, prop:trivial-fibrations-homotopy-equivalences}
+\source{\cite[Proposition~3.1.7.10 and proof of Theorem~3.2.4.3]{Kerodon}}
 If $K$ is contractible, then there is a simplicial map $\Delta[0]\to K$, that is, a vertex $x$, such that the constant map with value $x$ and $\mathrm{id}_K$ have the same class in $[K,K]$. So (2) follows from Proposition~\ref{prop:homotopy-function-complex}(3).
 
 Let (2) hold. For $n=0$ the property in (3) says that $K$ is not empty. Let $n\geq1$, and let $v\colon\partial\Delta[n]\to K$ be a simplicial map. By Proposition~\ref{prop:simplicial-homotopy-composition}(2) the map $v$ is homotopic to the constant map with value $x$, which has an extension to $\Delta[n]$. By Theorem~\ref{thm:simplicial-homotopy-extension}(2) the map $v$ has an extension to $\Delta[n]$ as well.
@@ -215,7 +217,7 @@ If (3) holds, then $K\to\Delta[0]$ is a homotopy equivalence by Proposition~\ref
 
 \begin{proposition}[Homotopies of continuous maps]\label{prop:topological-simplicial-homotopies}
 \uses{def:simplicial-homotopy, def:simplicial-homotopy-equivalence, def:homotopy, def:simplicial-set}
-\origin{\cite[Examples~3.1.5.5, 3.1.5.6, 3.1.7.3, 3.2.1.8, and~3.2.1.9]{Kerodon}}
+\origin{\cite[Section~VII.1.2, for (3)]{GabrielZisman1967}; \cite[Proposition~4.3.18 with its proof and Corollary~4.3.19, for (1) and (2)]{FritschPiccinini1990}}
 \begin{enumerate}
 \item Let $H\colon S\times[0,1]\to T$ be a homotopy from a continuous map $f\colon S\to T$ to a continuous map $g\colon S\to T$. For $\sigma\colon\Delta^n\to S$ and $\tau\colon[n]\to[1]$ let
   \[
@@ -242,7 +244,7 @@ So $h$ is a simplicial map. The map $\lambda(\tau)$ is constant with value $0$ i
 
 \begin{proposition}[Natural transformations and homotopies]\label{prop:natural-transformation-homotopy}
 \uses{def:simplicial-homotopy, def:simplicial-homotopy-equivalence, def:nerve-category, def:natural-transformation, def:adjunction, def:groupoid}
-\origin{\cite[Example~3.1.5.7, Proposition~3.1.7.9, and Example~3.2.4.2]{Kerodon}; \cite[Proposition~2.1]{Segal1968}}
+\origin{\cite[Proposition~2.1 with its proof, for the classifying spaces in (1)]{Segal1968}; \cite[Section~IX.3, p.~456, for (2) and for the existence in (1)]{GoerssJardine2009}; \cite[Example~8.5.2 and Lemma~8.5.3, for (3) and for equivalences in (2)]{Riehl2014}; \cite[Definition~1.6.10 and Remark~1.6.11, for (1)]{Cisinski2019}}
 Let $\mathcal C$ and $\mathcal D$ be small categories, and let $F,G\colon\mathcal C\to\mathcal D$ be functors.
 \begin{enumerate}
 \item Let $\alpha\colon F\Rightarrow G$ be a natural transformation. There is exactly one homotopy $h$ from $NF$ to $NG$ such that for every morphism $\varphi\colon x\to y$ of $\mathcal C$ the edge $h(\varphi,\mathrm{id}_{[1]})$ is the morphism $\alpha_yF(\varphi)=G(\varphi)\alpha_x\colon F(x)\to G(y)$. This is a bijection between the natural transformations $F\Rightarrow G$ and the homotopies from $NF$ to $NG$.
@@ -254,6 +256,7 @@ Let $\mathcal C$ and $\mathcal D$ be small categories, and let $F,G\colon\mathca
 
 \begin{proof}
 \uses{def:simplicial-homotopy, def:simplicial-homotopy-equivalence, def:nerve-category, prop:nerve-preorders, thm:nerve-fully-faithful, def:natural-transformation, def:adjunction, thm:adjunction-unit-counit, def:equivalence-of-categories, def:groupoid, def:special-limits, prop:simplicial-homotopy-composition}
+\source{\cite[Example~3.1.5.7, for (1), and Proposition~3.1.7.9, for (2)]{Kerodon}}
 (1) By Proposition~\ref{prop:nerve-preorders} we have $N\mathcal C\times\Delta[1]\cong N(\mathcal C\times[1])$. So by Theorem~\ref{thm:nerve-fully-faithful} the homotopies from $NF$ to $NG$ correspond bijectively to the functors $H\colon\mathcal C\times[1]\to\mathcal D$ with $H(-,0)=F$ and $H(-,1)=G$. Such a functor gives the morphisms $\alpha_x=H(\mathrm{id}_x,0\to1)\colon F(x)\to G(x)$. Every morphism of $\mathcal C\times[1]$ from $(x,0)$ to $(y,1)$ is a pair of a morphism $\varphi\colon x\to y$ and $0\to1$, and
 \[
 (\varphi,0\to1)=(\mathrm{id}_y,0\to1)\circ(\varphi,\mathrm{id}_0)=(\varphi,\mathrm{id}_1)\circ(\mathrm{id}_x,0\to1).
@@ -269,7 +272,9 @@ So $\alpha_yF(\varphi)=H(\varphi,0\to1)=G(\varphi)\alpha_x$. Hence $\alpha$ is a
 
 \history
 
-In the book by Gabriel and Zisman from 1967 a homotopy is an edge of the function complex. Two simplicial maps are called homotopic there if a finite chain of such edges, in both directions, joins them, and the resulting category is formed \cite[Sections~IV.1.1--IV.1.4]{GabrielZisman1967}. In 1968 Segal observed that a morphism of functors gives a homotopy between the maps of the classifying spaces, and deduced that the classifying space of a category that is equivalent to a point is contractible \cite[Proposition~2.1 and Section~3]{Segal1968}.
+In the book by Gabriel and Zisman from 1967 a homotopy is an edge of the function complex. Two simplicial maps are called homotopic there if a finite chain of such edges, in both directions, joins them, and the resulting category is formed \cite[Sections~IV.1.1--IV.1.4]{GabrielZisman1967}. In 1968 Segal observed that a morphism of functors gives a homotopy between the maps of the classifying spaces, and deduced that the classifying space of a category that is equivalent to a point is contractible \cite[Proposition~2.1 and Section~3]{Segal1968}. Riehl uses this argument for nerves of categories with an initial object \cite[Section~8.5]{Riehl2014}.
+
+Quillen proved in 1967 a theorem on the extension and lifting of homotopies in closed simplicial model categories, and deduced that a trivial cofibration between fibrant objects is a strong deformation retract \cite[Section~II.2, Proposition~4 and its Corollary]{Quillen1967}. Fritsch and Piccinini prove that a Kan fibration is a trivial fibration if it is a homotopy equivalence, and they obtain the criterion for contractible Kan complexes from this \cite[Proposition~4.5.14 and Corollary~4.5.15]{FritschPiccinini1990}. Cisinski proves such statements for categories of presheaves with a cylinder functor \cite[Section~2.4]{Cisinski2019}.
 
 Goerss and Jardine introduce homotopies by the prism, also relative to a simplicial subset, and prove that homotopy is an equivalence relation for maps into a Kan complex by passing to a fibre of a map of function complexes \cite[Section~I.6]{GoerssJardine2009}. Weibel defines homotopies between morphisms of simplicial objects in any category by operators, with the roles of the two ends exchanged, and compares them with maps from a product with $\Delta[1]$ \cite[Sections~8.3.11 and~8.3.12]{Weibel1994}. Lurie treats the extension and lifting of homotopies and the homotopies of continuous maps and of functors \cite[Section~3.1.5]{Kerodon}, homotopy equivalences \cite[Section~3.1.7]{Kerodon}, relative homotopies \cite[Section~3.2.1]{Kerodon}, and contractible simplicial sets \cite[Section~3.2.4]{Kerodon}.
 

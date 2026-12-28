@@ -200,10 +200,14 @@ Goerss and Jardine define the realisation as a colimit over the category of simp
 adjunction from this description, and show by means of the skeletons that the result is a CW
 complex (Section I.2 of {cite}`GoerssJardine2009`). Fritsch and Piccinini start from the unique
 representation of the points by nondegenerate simplices and interior points, and they show that
-subcomplexes correspond to simplicial subsets (Section 4.3 of {cite}`FritschPiccinini1990`). Lurie
-defines the realisation by its universal property, treats unions of faces of a simplex, and
-compares the connected components of a simplicial set with those of its realisation (Section 1.2.3
-of {cite}`Kerodon`).
+subcomplexes correspond to simplicial subsets (Section 4.3 of {cite}`FritschPiccinini1990`).
+Cisinski remarks that a functor on presheaves that preserves colimits is determined by its values
+on the representable presheaves (Remark 1.1.11 of {cite}`Cisinski2019`). Hovey compares the
+connected components of a Kan complex with the path components of its realisation (Lemma 3.4.3 of
+{cite}`Hovey1999`), and Riehl notes the comparison for all simplicial sets (Example 8.3.8 of
+{cite}`Riehl2014`). Lurie defines the realisation by its universal property, treats unions of
+faces of a simplex, and compares the connected components of a simplicial set with those of its
+realisation (Section 1.2.3 of {cite}`Kerodon`).
 
 % formalisation-note
 

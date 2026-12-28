@@ -229,10 +229,11 @@ category that belongs to the action of a group on itself (Section III.5 of
 {cite}`GoerssJardine2009`). Weibel treats the augmented objects with an operator on the side of
 the last or of the first vertex, and attributes the exactness of their complexes to Gersten
 (Section 8.4.6 and Exercise 8.4.6 of {cite}`Weibel1994`). Riehl treats augmented simplicial
-objects with extra degeneracies in general categories (Section 4.5 of {cite}`Riehl2014`). The
-Stacks project proves that the Čech nerve of a morphism with a section is homotopy equivalent
-to a constant simplicial object (Tag 019P of {cite}`StacksProject`), and describes the morphisms
-into a Čech nerve (Tag 018I of {cite}`StacksProject`).
+objects with extra degeneracies in general categories, with the example of the categories that
+have a terminal object (Section 4.5 of {cite}`Riehl2014`). The Stacks project proves that the
+Čech nerve of a morphism with a section is homotopy equivalent to a constant simplicial object
+(Tag 019P of {cite}`StacksProject`), and describes the morphisms into a Čech nerve (Tag 018I
+of {cite}`StacksProject`).
 
 Lurie uses Čech nerves of morphisms in $\infty$-categories (Section 6.1.2 of
 {cite}`Lurie2009`). In Kerodon an augmented simplicial object is called split if it has an extra

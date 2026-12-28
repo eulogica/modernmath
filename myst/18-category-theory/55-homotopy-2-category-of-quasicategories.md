@@ -251,7 +251,11 @@ $2$-category. They showed that its equivalences are the weak equivalences betwee
 in the model structure of Joyal (Proposition 3.2.9 of {cite}`RiehlVerity2015`), and later they
 extended the method to other models of $\infty$-categories. In their account the introduction of
 the homotopy $2$-category of quasicategories is credited to Joyal (Section 1.4 of
-{cite}`RiehlVerity2022`). Lurie treats the equivalences of quasicategories and their homotopy
+{cite}`RiehlVerity2022`). An introduction to this $2$-category is contained in Riehl's book
+(Section 18.1 of {cite}`Riehl2014`). Cisinski defines the equivalences by natural transformations
+that are invertible at every object, and shows that they are the homotopy equivalences with
+respect to the nerve of the walking isomorphism (Definition 1.6.10 and Remark 3.6.5 of
+{cite}`Cisinski2019`). Lurie treats the equivalences of quasicategories and their homotopy
 $2$-category in Section 4.5.1 of {cite}`Kerodon`.
 
 The second condition in {prf:ref}`thm-quasicategory-equivalences`(1) is also necessary, because

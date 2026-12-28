@@ -15013,6 +15013,14 @@
     "00ZY"
    ]
   },
+  "CategoryTheory.Preadditive.DoldKan.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.EquivalenceAdditive",
+   "line": 52,
+   "end": 63,
+   "start": 49,
+   "kind": "def"
+  },
   "CategoryTheory.Preadditive.mono_iff_cancel_zero": {
    "file": "Mathlib/CategoryTheory/Preadditive/Basic.lean",
    "module": "Mathlib.CategoryTheory.Preadditive.Basic",
@@ -28371,6 +28379,22 @@
    "end": 56,
    "start": 44,
    "kind": "theorem"
+  },
+  "DeltaGenerated": {
+   "file": "Mathlib/Topology/Category/DeltaGenerated.lean",
+   "module": "Mathlib.Topology.Category.DeltaGenerated",
+   "line": 39,
+   "end": 39,
+   "start": 38,
+   "kind": "abbrev"
+  },
+  "DeltaGenerated.coreflectorAdjunction": {
+   "file": "Mathlib/Topology/Category/DeltaGenerated.lean",
+   "module": "Mathlib.Topology.Category.DeltaGenerated",
+   "line": 66,
+   "end": 67,
+   "start": 65,
+   "kind": "abbrev"
   },
   "DeltaGeneratedSpace": {
    "file": "Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean",
@@ -122692,6 +122716,14 @@
    "end": 41,
    "start": 36,
    "kind": "def"
+  },
+  "TopCat.toDeltaGenerated": {
+   "file": "Mathlib/Topology/Category/DeltaGenerated.lean",
+   "module": "Mathlib.Topology.Category.DeltaGenerated",
+   "line": 43,
+   "end": 44,
+   "start": 41,
+   "kind": "abbrev"
   },
   "TopCat.toGeneratedByTopCat": {
    "file": "Mathlib/Topology/Convenient/Category.lean",

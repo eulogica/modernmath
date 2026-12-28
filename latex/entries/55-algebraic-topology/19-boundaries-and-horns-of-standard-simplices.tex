@@ -49,7 +49,7 @@ $(\theta\circ\varphi)^*x=\varphi^*(\theta^*x)$, which is the second claim.
 
 \begin{proposition}[Limits, colimits, monomorphisms, and epimorphisms]\label{prop:simplicial-limits-colimits}
 \uses{def:simplicial-set, def:limit, def:special-limits, def:special-morphisms}
-\origin{\cite[Section~II.1.1]{GabrielZisman1967}; \cite[Remark~1.1.0.8]{Kerodon}}
+\origin{\cite[Sections~II.1.1 and~II.3.7]{GabrielZisman1967}; \cite[Section~4.2, pp.~141--142, for (1) and~(2)]{FritschPiccinini1990}; \cite[Remark~1.1.2, for (1) and~(2)]{Cisinski2019}}
 \begin{enumerate}
 \item Every small diagram of simplicial sets has a limit and a colimit. Its $n$-simplices
   are the limit and the colimit of the sets of $n$-simplices, for every $n\geq0$.
@@ -86,7 +86,7 @@ In particular $\Delta[\varnothing]$ is empty.
 
 \begin{proposition}[Faces of a standard simplex]\label{prop:simplex-faces}
 \uses{def:simplicial-set, def:simplicial-subset, def:simplex-face, prop:simplicial-yoneda}
-\origin{\cite[Section~1.4.5]{Cisinski2019}; \cite[Exercise~1.2.3.9]{Kerodon}}
+\origin{\cite[Sections~II.3.6 and~II.5.3, for (2) and~(3)]{GabrielZisman1967}; \cite[Lemma~4.2.5(iv), for~(3)]{FritschPiccinini1990}; \cite[Section~1.4.5, for (1) and~(2)]{Cisinski2019}}
 Let $n\geq0$ and $S,T\subseteq[n]$.
 \begin{enumerate}
 \item We have $\Delta[S]\cap\Delta[T]=\Delta[S\cap T]$, and $\Delta[S]\subseteq\Delta[T]$ if and only if $S\subseteq T$.
@@ -198,7 +198,7 @@ The square in (1) is also a pullback, since this holds in every degree (Proposit
 
 \begin{theorem}[Maps out of boundaries and horns]\label{thm:boundary-horn-maps}
 \uses{def:simplicial-set, def:simplicial-object, def:simplex-face, prop:simplicial-yoneda}
-\origin{\cite[Section~II.3.9]{GabrielZisman1967}; \cite[Lemma~I.3.1 and Corollary~I.3.2]{GoerssJardine2009}; \cite[Propositions~1.1.4.13 and~1.2.4.7]{Kerodon}}
+\origin{\cite[Section~II.3.9, for~(1)]{GabrielZisman1967}; \cite[Section~4.5, p.~171, for~(2)]{FritschPiccinini1990}; \cite[Sections~I.2 and~I.3, Lemma~I.3.1, and Corollary~I.3.2]{GoerssJardine2009}}
 Let $X$ be a simplicial set and $n\geq1$. Let $f$ be a simplicial map to $X$ from a simplicial subset of $\Delta[n]$ that contains the $j$-th
 facet, and let $f_{(j)}\in X_{n-1}$ be the value of $f$ at $\delta_j\colon[n-1]\to[n]$.
 \begin{enumerate}
@@ -230,7 +230,7 @@ the injectivity in (1) and (2).
 
 \begin{proposition}[Simplicial sets as colimits of simplices]\label{prop:simplicial-set-colimit-of-simplices}
 \uses{def:simplicial-set, def:simplicial-subset, def:degenerate-simplex, def:limit, prop:simplicial-yoneda}
-\origin{\cite[Section~II.1.1]{GabrielZisman1967}; \cite[Lemma~I.2.1]{GoerssJardine2009}; \cite[Construction~1.1.3.9 and Remark~1.1.3.13]{Kerodon}}
+\origin{\cite[Section~II.1.1, for~(1)]{GabrielZisman1967}; \cite[Lemma~4.2.1, for~(1), and p.~219, for the order in~(2)]{FritschPiccinini1990}; \cite[Lemma~I.2.1, for~(1)]{GoerssJardine2009}; \cite[Proposition~1.1.8, for~(1)]{Cisinski2019}}
 Let $X$ be a simplicial set.
 \begin{enumerate}
 \item The \emph{category of simplices} of $X$ has as objects the pairs $([n],x)$ with $n\geq0$ and $x\in X_n$, and as morphisms
@@ -271,6 +271,10 @@ Goerss and Jardine define the boundary of a standard simplex and its horns by th
 as coequalisers of standard simplices. They deduce that a simplicial map out of a horn is a tuple of simplices with compatible faces, and
 they show that every simplicial set is the colimit of its simplices
 \cite[Example~I.1.7, Lemma~I.2.1, Lemma~I.3.1, and Corollary~I.3.2]{GoerssJardine2009}.
+
+Fritsch and Piccinini compute limits and colimits of simplicial sets levelwise and show that a simplicial set is the colimit of the standard simplices that belong to its simplices
+\cite[Section~4.2]{FritschPiccinini1990}. They describe a horn in a simplicial set by the family of its faces, and they consider the relation of being a face on the set of nondegenerate simplices
+\cite[pp.~171 and~219]{FritschPiccinini1990}.
 
 Cisinski writes the boundary and the horns as unions of the faces that are spanned by proper subsets of the vertices
 \cite[Section~1.4.5]{Cisinski2019}. Lurie proves the description of simplicial maps out of boundaries and out of horns, and lets the
