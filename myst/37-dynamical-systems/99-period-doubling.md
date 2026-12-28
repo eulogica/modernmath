@@ -51,9 +51,9 @@ $p_0$ of $\varphi_0$ to the fixed point $p_1$ and the orbit $\{q,\varphi_1(q)\}$
 :::
 
 A period doubling is also called a flip bifurcation. For functions of one variable it occurs, under two further conditions, if the
-derivative at a fixed point passes through $-1$. Let $f(\mu,x)$ be a function of two real variables, and write $f_\mu(x)=f(\mu,x)$. If $x_0$
-is a fixed point of $f_{\mu_0}$ with $f_{\mu_0}'(x_0)=-1$, then it is nondegenerate, and it can be continued to fixed points $\xi(\mu)$ of
-$f_\mu$ ({prf:ref}`thm-continuation-of-fixed-points`). It is degenerate as a point of period two.
+derivative at a fixed point passes through $-1$. Let $f(\mu,x)$ be a function of class $C^1$ of two real variables, and write
+$f_\mu(x)=f(\mu,x)$. If $x_0$ is a fixed point of $f_{\mu_0}$ with $f_{\mu_0}'(x_0)=-1$, then it is nondegenerate, and it can be continued
+to fixed points $\xi(\mu)$ of $f_\mu$ ({prf:ref}`thm-continuation-of-fixed-points`). It is degenerate as a point of period two.
 
 :::{prf:theorem} Period doubling in one variable
 :label: thm-flip-bifurcation
@@ -90,7 +90,7 @@ the following holds.
 :::{prf:proof}
 *Preparation.* The function $\xi$ exists by {prf:ref}`thm-continuation-of-fixed-points`, and in a neighbourhood of $(\mu_0,x_0)$ the
 equation $f(\mu,x)=x$ holds only for $x=\xi(\mu)$. By the same theorem $\xi'(\mu_0)=\frac12\partial_1f(\mu_0,x_0)$, and the formula for
-$\lambda'(\mu_0)$ follows by the chain rule. For $(\mu,y)$ near $(\mu_0,0)$ let
+$\lambda'(\mu_0)$ follows by the chain rule ({prf:ref}`thm-chain-rule-normed`). For $(\mu,y)$ near $(\mu_0,0)$ let
 
 $$
 g(\mu,y)=f(\mu,\xi(\mu)+y)-\xi(\mu)\qquad\text{and}\qquad h(\mu,y)=g(\mu,g(\mu,y))-y.
@@ -187,7 +187,14 @@ value is greater than $1$; for a point of period two the derivative of the secon
 If $s>0$, then the orbit of period two is attracting, because the derivative of $f_\mu\circ f_\mu$ on it is less than $1$ and close to $1$
 for $\mu$ near $\mu_0$, and the fixed point $\xi(\mu)$ is repelling for these parameters. If $s<0$, the orbit is repelling, and the fixed
 point is attracting. The number $s$ depends only on the function $f_{\mu_0}$, and $\lambda'(\mu_0)$ is the speed with which the derivative
-at the fixed point passes through $-1$. The condition $s\neq0$ cannot be omitted, as part (3) of the following example shows.
+at the fixed point passes through $-1$. Neither of the conditions $s\neq0$ and $\lambda'(\mu_0)\neq0$ can be omitted, as parts (3) and (4)
+of the following example show.
+
+The theorem can be applied to the iterates of the functions $f_\mu$ as well. Suppose that $x_0$ is a point of minimal period $k$ of
+$f_{\mu_0}$ and that the family of the iterates $f_\mu^k$, which are defined near $x_0$ for $\mu$ near $\mu_0$, satisfies the hypotheses at
+$(\mu_0,x_0)$. Then the points $q_-(\mu)$ and $q_+(\mu)$ of the theorem are exchanged by $f_\mu^k$, and so they belong to one orbit of
+$f_\mu$. For $\mu$ near $\mu_0$ the minimal period of these points is $2k$: it divides $2k$, but not $k$, and it is not less than $k$,
+because $f_{\mu_0}^j(x_0)\neq x_0$ for $0<j<k$. So an orbit of period $2k$ branches off from an orbit of period $k$.
 
 :::{prf:example} Period doublings on the real line
 :label: ex-period-doubling
@@ -210,15 +217,19 @@ at the fixed point passes through $-1$. The condition $s\neq0$ cannot be omitted
 
    This number decreases from $1$ to $-1$ while $a$ increases from $3$ to $1+\sqrt6$. In between the orbit of period two is attracting. At
    $a=1+\sqrt6$ the derivative of $f_a\circ f_a$ at its fixed point $q$ passes through $-1$ itself.
-1. In (1) let $2<a_1<3<a_2<1+\sqrt6$. While $a$ increases from $a_1$ to $a_2$, the family undergoes a period doubling on the interval
-   $(0,1)$: by the formulas in (1) the points of period two in this interval are $\xi(a)$ and, for $a\geq3$, the points $q$ and $q'$, which
-   depend continuously on $a$ and are both equal to $\xi(3)$ for $a=3$. These points are positive, because $q+q'$ and $qq'$ are positive,
-   and they are less than $1$, because $f_a$ exchanges them and $f_a(x)\leq0$ for $x\geq1$.
+1. In (1) let $1<a_1<3<a_2$. While $a$ increases from $a_1$ to $a_2$, the family undergoes a period doubling on the interval $(0,1)$: by the
+   formulas in (1) the points of period two in this interval are $\xi(a)$ and, for $a\geq3$, the points $q$ and $q'$, which depend
+   continuously on $a$ and are both equal to $\xi(3)$ for $a=3$. These points are positive, because $q+q'$ and $qq'$ are positive, and they
+   are less than $1$, because $f_a$ exchanges them and $f_a(x)\leq0$ for $x\geq1$.
 1. Let $f_\mu(x)=-(1+\mu)x$ on $\mathbb{R}$. At the fixed point $0$ we have $\lambda(\mu)=-(1+\mu)$. So $\lambda(0)=-1$ and
    $\lambda'(0)=-1$, but $s=0$. For $0<|\mu|<1$ the only point of period two is $0$, and for $\mu=0$ all points have period two. No orbit of
    period two branches off, although the derivative passes through $-1$. If $\mu$ runs through an interval that contains $0$, then condition
    (1) of {prf:ref}`def-period-doubling` is not satisfied for any open neighbourhood $U$ of $0$, because for $\mu=0$ all points of $U$ have
    period two, and $U$ is not compact.
+1. Let $f_\mu(x)=-(1+\mu^2)x+x^3$ on $\mathbb{R}$. At the fixed point $0$ we have $\lambda(\mu)=-(1+\mu^2)$. So $\lambda(0)=-1$ and $s=2$,
+   but $\lambda'(0)=0$, and the derivative does not pass through $-1$. We have $f_\mu(\mu)=-\mu$ and $f_\mu(-\mu)=\mu$. So for every
+   $\mu\neq0$ the points $\mu$ and $-\mu$ form an orbit of period two. As $\mu$ approaches $0$ from either side, this orbit shrinks to the
+   fixed point $0$, and it is present on both sides.
 :::
 
 (sec-pd-index)=
@@ -286,8 +297,9 @@ Let $E$ be a real normed space of finite dimension and $U\subseteq E$ an open se
 :::{prf:proof}
 For $n=0$ all claims are clear. Let $n\geq1$. We use two properties of the elements $\mu^U_A$, where $A$ is compact and $U$ is open with
 $A\subseteq U$. If $A'\subseteq A$ is compact, then $H_n(U|A)\to H_n(U|A')$ maps $\mu^U_A$ to $\mu^U_{A'}$. If $U'\subseteq U$ is open with
-$A\subseteq U'$, then $H_n(U'|A)\to H_n(U|A)$ maps $\mu^{U'}_A$ to $\mu^U_A$. Both follow from the uniqueness of $\mu_{A'}$ and $\mu_A$. The
-first property shows that the index can be computed with every compact set $A$ with $\mathrm{Fix}(f)\subseteq A\subseteq U$, that is,
+$A\subseteq U'$, then $H_n(U'|A)\to H_n(U|A)$ maps $\mu^{U'}_A$ to $\mu^U_A$. Both follow from the uniqueness of $\mu_{A'}$ and $\mu_A$,
+because $H_n(U|A)\to H_n(E|A)$ is an isomorphism for every such $A$ and $U$ ({prf:ref}`thm-excision`(1)). The first property shows that the
+index can be computed with every compact set $A$ with $\mathrm{Fix}(f)\subseteq A\subseteq U$, that is,
 
 $$
 (\mathrm{id}-f)_*(\mu^U_A)=i(f)\,\mu_0.
@@ -296,9 +308,9 @@ $$
 (1) Let $K=\mathrm{Fix}(f)$ and $K_j=K\cap V_j$. This is the complement in $K$ of the union of the other sets $V_l$, and so it is compact
 ({prf:ref}`prop-compact-sets`(2)). The inclusion of $V_j$ in $U$ maps $V_j\setminus K_j$ to $U\setminus K$. Let $\nu_j\in H_n(U|K)$ be the
 image of $\mu^{V_j}_{K_j}$. For $x\in K_j$ the image of $\nu_j$ in $H_n(E|x)$ is $\mu_x$. For $x\in K_l$ with $l\neq j$ it is $0$, because
-it comes from $H_n(V_j,V_j)=0$. So $\nu_1+\dots+\nu_r$ and $\mu^U_K$ have the same image in $H_n(E|x)$ for every $x\in K$, and they are
-equal by {prf:ref}`lem-homology-compact-subset-manifold`(2). We apply $(\mathrm{id}-f)_*$ and obtain the formula. For $r=0$ it says that
-$i(f)=0$, since $K=\emptyset$ and $H_n(U,U)=0$.
+it comes from $H_n(V_j,V_j)=0$. So $\nu_1+\dots+\nu_r$ and $\mu^U_K$ have the same image in $H_n(E|x)$ for every $x\in K$. By
+{prf:ref}`lem-homology-compact-subset-manifold`(2) their images in $H_n(E|K)$ are equal, and so they are equal. We apply $(\mathrm{id}-f)_*$
+and obtain the formula. For $r=0$ it says that $i(f)=0$, since $K=\emptyset$ and $H_n(U,U)=0$.
 
 (2) The projection $A$ of the given set to $U$ is compact. It contains $\mathrm{Fix}(h_t)$ for every $t$, and $\mathrm{Fix}(h_t)$ is closed
 in $U$, hence compact. The homotopy $(x,t)\mapsto x-h_t(x)$ maps $(U\setminus A)\times[0,1]$ to $E\setminus\{0\}$. By
@@ -340,10 +352,10 @@ $$
 f_t\colon\mathbb{R}^n\to\mathbb{R}^n,\qquad f_t(x)=x-(x_1^2+t,\,x_2,\dots,x_n).
 $$
 
-The set of the pairs $(t,x)$ with $f_t(x)=x$ is given by $x_1^2=-t$ and $x_2=\dots=x_n=0$. It is closed and bounded, and so it is compact.
-By (2) and (1) we have $i(f_{-1})=i(f_1)=0$, because $f_1$ has no fixed point. The map $f_{-1}$ has the two fixed points $e_1$ and $-e_1$,
-and $1-Df_{-1}(\pm e_1)$ is the diagonal matrix with the entries $\pm2,1,\dots,1$. By (1) and by what has been shown for linear maps and for
-the reduction to them, $0=i(f_{-1})=j(1)+j(R_1)=1+j(R_1)$.
+The set of the pairs $(t,x)$ with $f_t(x)=x$ is given by $x_1^2=-t$ and $x_2=\dots=x_n=0$. It is closed and bounded, and so it is compact
+({prf:ref}`thm-heine-borel`). By (2) and (1) we have $i(f_{-1})=i(f_1)=0$, because $f_1$ has no fixed point. The map $f_{-1}$ has the two
+fixed points $e_1$ and $-e_1$, and $1-Df_{-1}(\pm e_1)$ is the diagonal matrix with the entries $\pm2,1,\dots,1$. By (1) and by what has
+been shown for linear maps and for the reduction to them, $0=i(f_{-1})=j(1)+j(R_1)=1+j(R_1)$.
 :::
 
 If $f\colon E\to E$ is a map and $K$ is a compact set as in {prf:ref}`thm-fixed-points-in-a-compact-set`, then the number of the fixed
@@ -398,8 +410,8 @@ $2\operatorname{sgn}(\beta)=\operatorname{sgn}(\beta)-\operatorname{sgn}(\alpha)
    $z\mapsto z-z^m$ and the index $-m$ for $z\mapsto z-\overline z^m$.
 :::
 
-The next theorem says that the index does not change if the values of the map are changed by a small amount. So it tells how many fixed
-points must remain after a perturbation.
+The next theorem says that the index does not change if the values of the map are changed by a small amount. So a map whose index is not $0$
+keeps at least one fixed point after such a change.
 
 :::{prf:theorem} The index of nearby maps
 :label: thm-index-of-nearby-maps
@@ -534,10 +546,10 @@ $b_1=-b_0$, and then $2ab_0=2c$.
 :::
 
 The first formula says that for the second iterates the point $p_1$ and the two points of the new orbit have together the index of $p_0$. By
-the last two formulas $p_1$ has the opposite sign, and the points of the new orbit have the sign of $p_0$. For example, let
-$2<a_1<3<a_2<1+\sqrt6$, and consider the period doubling of the maps $x\mapsto ax(1-x)$ in {prf:ref}`ex-period-doubling`(2). Then
-$P_0=2-a_1\in(-1,0)$ and $P_1=2-a_2\in(-2,-1)$. So $1-P_0^2>0$, $1-P_1^2<0$, and $1-BA=(a_2-3)(a_2+1)>0$, and the first formula says that
-$1=-1+2$. In terms of eigenvalues the theorem has the following consequence.
+the last two formulas $p_1$ has the opposite sign, and the points of the new orbit have the sign of $p_0$. For example, let $1<a_1<3<a_2$,
+and consider the period doubling of the maps $x\mapsto ax(1-x)$ in {prf:ref}`ex-period-doubling`(2). Then $P_0=2-a_1\in(-1,1)$ and
+$P_1=2-a_2<-1$. So $1-P_0^2>0$, $1-P_1^2<0$, and $1-BA=(a_2-3)(a_2+1)>0$, and the first formula says that $1=-1+2$. In terms of eigenvalues
+the theorem has the following consequence.
 
 :::{prf:corollary} Eigenvalues at a period doubling
 :label: cor-eigenvalues-at-a-period-doubling
@@ -551,9 +563,9 @@ Let all hypotheses of {prf:ref}`thm-signs-at-a-period-doubling`(3) hold.
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`prop-signs-of-fixed-points-of-iterates`(1), applied to $P$ and to $-P$, the signs of $\det(1-P)$ and $\det(1+P)$ are
-$(-1)^a$ and $(-1)^b$, where $a$ and $b$ are the two numbers for $P$; for the real eigenvalues of $-P$ are those of $P$ with the opposite
-sign. So the claim follows from {prf:ref}`thm-signs-at-a-period-doubling`(2) and (3).
+(1) By {prf:ref}`lem-signs-of-determinants` for the exponent $1$, applied to the matrices of $P$ and $-P$, the signs of $\det(1-P)$ and
+$\det(1+P)$ are $(-1)^a$ and $(-1)^b$, where $a$ and $b$ are the two numbers for $P$; for the real eigenvalues of $-P$ are those of $P$ with
+the opposite sign. So the claim follows from {prf:ref}`thm-signs-at-a-period-doubling`(2) and (3).
 
 (2) The function $t\mapsto\det(1+Q_t)$ is continuous, and its values at $0$ and $1$ have different signs. By
 {prf:ref}`thm-intermediate-value-order` it has a zero $t$ with $0<t<1$. Then $1+Q_t$ is not injective
@@ -574,10 +586,11 @@ are different from the solution of period $2\pi$ and coincide with it for $\mu=0
 volume, of 1899, gives a name to the periodic solutions near a solution of period $T$ whose period is a multiple of $T$: solutions of the
 second kind (*du deuxième genre*). It shows that solutions of period $kT$ can branch off only if a characteristic exponent is a multiple of
 $2i\pi/(kT)$ (no. 314, pp. 201–203 of {cite}`Poincare1899`). In the case that the functional determinant has a simple zero at the critical
-value of the parameter and not all its minors of the first order vanish, the new solutions are given by a series in fractional powers of the
-parameter, and they exist if this series is real (no. 315, pp. 203–204 of {cite}`Poincare1899`). The exponent $i\pi/T$ belongs to the
-eigenvalue $-1$ of the derivative of the map that sends an initial value to the value after the time $T$, and this is the case of period
-doubling.
+value of the parameter and not all its minors of the first order vanish, all unknowns but one can be eliminated. If the equation that
+remains does not hold identically at the critical value, then the new solutions are given by a series in fractional powers of the difference
+of the parameter from this value, and they exist if the series is real (no. 315, pp. 203–204 of {cite}`Poincare1899`). The exponent $i\pi/T$
+belongs to the eigenvalue $-1$ of the derivative of the map that sends an initial value to the value after the time $T$, and this is the
+case of period doubling.
 
 According to Hopf, the index of a fixed point was in essence defined by Poincaré, following Kronecker, and its topological definition is
 contained in Brouwer's paper of 1911 (p. 493, footnote 2 of {cite}`Hopf1929`). In that paper Brouwer assigned a degree to every continuous
@@ -586,7 +599,7 @@ map from a closed orientable manifold to a manifold of the same dimension, an in
 {cite}`Brouwer1911`). Hopf defines the index of an isolated fixed point in this way, as the degree of the direction of the vector from $x$
 to $f(x)$ (§ 7, p. 514 of {cite}`Hopf1929`), which differs from the index on this page by the factor $(-1)^n$. He shows that, if maps with
 finitely many fixed points converge uniformly to $f$ near an isolated fixed point of $f$, then the sum of the indices of their fixed points
-is finally equal to the index of this point (§ 7, Hilfssatz, p. 515 of {cite}`Hopf1929`); compare {prf:ref}`thm-index-of-nearby-maps`.
+is eventually equal to the index of this point (§ 7, Hilfssatz, p. 515 of {cite}`Hopf1929`); compare {prf:ref}`thm-index-of-nearby-maps`.
 
 In 1958 Neimark applied the index to the loss of stability at the eigenvalue $-1$. He considers a map $T$ of $n$ variables that depends on a
 parameter $\mu$, and a stable fixed point of $T$ that loses its stability at $\mu=0$ because one characteristic root becomes $-1$, while the
@@ -611,12 +624,15 @@ extended the results to manifolds of arbitrary finite dimension (p. 765 of {cite
 describes the successive period doublings in families such as that of {prf:ref}`ex-period-doubling`(1), at parameters that converge at a
 geometric rate (pp. 5 and 8 of {cite}`Feigenbaum1980`).
 
-The index of $f\circ f$ is related to that of $f$ also without a family of maps. In 1972 Steinlein proved for completely continuous maps $g$
-in Banach spaces, under a condition on the fixed points of $g^s$, that the degrees of $1-g$ and $1-g^s$ are congruent modulo $p$ if $s$ is a
-power of the prime number $p$ (Satz 1, p. 176 of {cite}`Steinlein1972`). In particular the degrees of $1-g$ and $1-g\circ g$ have the same
-parity under this condition. Dold extended this in 1983 to congruences modulo $n$ for the iterates $f^n$ with arbitrary $n>1$; for prime
-numbers he also names a note of Zabreiko and Krasnosel'skii of 1971 (Theorem 1.1, p. 419 of {cite}`Dold1983Iterated`). We have not seen this
-note {cite:p}`ZabreikoKrasnoselskii1971`.
+The index of $f\circ f$ is related to that of $f$ also without a family of maps. In 1972 Steinlein considered a map $g$ from a subset of a
+Banach space to this space and a nonempty bounded open set $M$. Let $s$ be a power of a prime number $p$. If the Leray–Schauder degrees of
+$1-g$ and $1-g^s$ on $M$ at $0$ exist and $g$ maps the fixed points of $g^s$ in $M$ to points of $M$, then these degrees are congruent
+modulo $p$ (Satz 1 and footnote 2, p. 176 of {cite}`Steinlein1972`). For $s=p=2$ they have the same parity. According to Dold, a note of
+Zabreiko and Krasnosel'skii of 1971 has the congruence modulo $p$ of the indices of $f^s$ and $f^{s/p}$ for every power $s>1$ of $p$ (p. 419
+of {cite}`Dold1983Iterated`). We have not seen this note {cite:p}`ZabreikoKrasnoselskii1971`. Dold considered in 1983 maps $f$ from an open
+subset of a Euclidean neighbourhood retract to this space. For every $n>1$ for which the set of the fixed points of $f^n$ is compact, he
+proved that $n$ divides a certain sum, with signs, of indices of iterates of $f$. If $n$ is a prime number, this sum is the index of $f^n$
+minus that of $f$ (Theorem 1.1, p. 419 of {cite}`Dold1983Iterated`).
 
 The local degree that is defined by homology, its additivity, and its value at a zero with an invertible derivative are in the textbook of
 tom Dieck ((10.5.6)–(10.5.8), pp. 258–260 of {cite}`tomDieck2008`). The form of {prf:ref}`def-period-doubling` and of
