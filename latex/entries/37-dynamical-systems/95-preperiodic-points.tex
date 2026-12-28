@@ -504,10 +504,15 @@ case of this, for the semigroup of all maps of a finite set into itself.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti and, for periodic orbits, to Mathlib. In Tau Ceti the files are
-\nolinkurl{Preperiodic.lean}, \nolinkurl{Finite.lean}, \nolinkurl{PeriodicPair.lean}, \nolinkurl{Chain.lean}, and \nolinkurl{Bool.lean} of
-the directory \nolinkurl{TauCeti/Dynamics/PeriodicPts} (all by the Tau Ceti contributors), and in Mathlib the file is
-\nolinkurl{Mathlib/Dynamics/PeriodicPts/Defs.lean}, where the periodic orbit of a point is a cyclic list. Tau Ceti has no name for the
-preperiod and the eventual period. So Theorem~\ref{thm:shape-of-a-finite-orbit} and Proposition~\ref{prop:rules-for-preperiods} have no
-complete counterparts there. For the theorems on finite sets, the proofs on this page use Theorem~\ref{thm:shape-of-a-finite-orbit} where
-Tau Ceti argues directly.
+The formalisation links on this page point to Tau Ceti and to Mathlib. In Tau Ceti the files are \nolinkurl{Preperiodic.lean},
+\nolinkurl{Finite.lean}, \nolinkurl{PeriodicPair.lean}, \nolinkurl{Chain.lean}, \nolinkurl{FinRotate.lean}, and \nolinkurl{Bool.lean} of the
+directory \nolinkurl{TauCeti/Dynamics/PeriodicPts}. They are by the Tau Ceti contributors; the file \nolinkurl{FinRotate.lean} names Codex
+as its author. Mathlib defines the periodic orbit of a point as a cyclic list, in \nolinkurl{Mathlib/Dynamics/PeriodicPts/Defs.lean} (Yury
+Kudryashov). It has no definition of preperiodic points, and Tau Ceti has no name for the preperiod and the eventual period. So
+Theorem~\ref{thm:shape-of-a-finite-orbit}, Proposition~\ref{prop:rules-for-preperiods}, and Proposition~\ref{prop:preperiods-of-power-maps}
+have no complete counterparts there. The formula with the M\"obius function in Corollary~\ref{cor:number-of-periodic-orbits} is not stated
+in these files. It follows from the first formula by the M\"obius inversion in
+\nolinkurl{Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean} (Aaron Anderson). A product formula with signs, in more general rings of
+series, is in the directory \nolinkurl{TauCeti/RingTheory/NovikovSeries/OrbitZeta} (the Tau Ceti contributors);
+Theorem~\ref{thm:product-formula-for-zeta-functions} itself is not stated there. For the theorems on finite sets, the proofs on this page
+use Theorem~\ref{thm:shape-of-a-finite-orbit} where Tau Ceti argues directly.

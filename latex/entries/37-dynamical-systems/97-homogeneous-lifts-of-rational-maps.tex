@@ -540,10 +540,15 @@ $\lambda$ in the multiplicative group of the residue field. Then $n$ is $m$, $mr
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. Homogeneous lifts, with the lifts of matrices, of polynomials, and of constants, are
-in \nolinkurl{TauCeti/Dynamics/RationalMap/HomogeneousLift.lean}, and the resultants of binary forms are in
-\nolinkurl{TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean} (both by the Tau Ceti contributors). The resultant of two binary forms
-is defined there as Mathlib's resultant of the polynomials that arise for $Y=1$, with given formal degrees. The determinant in
+The formalisation links on this page point to Tau Ceti and to Mathlib. Homogeneous lifts, with the lifts of matrices, of polynomials, and of
+constants, are in \nolinkurl{TauCeti/Dynamics/RationalMap/HomogeneousLift.lean}. The resultants of binary forms are in
+\nolinkurl{BinaryForm.lean} of the directory \nolinkurl{TauCeti/RingTheory/Polynomial/Resultant}, and the file
+\nolinkurl{NonarchimedeanBounds.lean} there has estimates for the values of two forms by their resultant, for non-Archimedean absolute
+values. A family of forms without a common zero gives a map of projective spaces in
+\nolinkurl{TauCeti/LinearAlgebra/Projectivization/Forms.lean} (all by the Tau Ceti contributors). Tau Ceti defines the resultant of two
+binary forms as Mathlib's resultant of the polynomials that arise for $Y=1$, with given formal degrees, which is in
+\nolinkurl{Mathlib/RingTheory/Polynomial/Resultant/Basic.lean} (Kenny Lau, Anne Baanen, and Andrew Yang). The determinant in
 Definition~\ref{def:resultant-of-binary-forms} is the same, since the two matrices differ only by the order of the rows and of the columns,
-which is reversed in both. The maps of the projective line, the uniqueness and the composition of lifts, the bound for the number of
-periodic points, and good reduction are not in these files.
+which is reversed in both. The upper estimates in Theorem~\ref{thm:growth-of-homogeneous-lifts} are in
+\nolinkurl{Mathlib/NumberTheory/Height/MvPolynomial.lean} (Michael Stoll). The lower estimate for Archimedean absolute values, the
+uniqueness and the composition of lifts, the bound for the number of periodic points, and good reduction are not in these files.

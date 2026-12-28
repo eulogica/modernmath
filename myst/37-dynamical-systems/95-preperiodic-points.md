@@ -511,9 +511,14 @@ $r$. Some power of $a$ is then idempotent (Proposition 1.2.3, p. 12 of {cite}`Ho
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti and, for periodic orbits, to Mathlib. In Tau Ceti the files are `Preperiodic.lean`,
-`Finite.lean`, `PeriodicPair.lean`, `Chain.lean`, and `Bool.lean` of the directory `TauCeti/Dynamics/PeriodicPts` (all by the Tau Ceti
-contributors), and in Mathlib the file is `Mathlib/Dynamics/PeriodicPts/Defs.lean`, where the periodic orbit of a point is a cyclic list.
-Tau Ceti has no name for the preperiod and the eventual period. So {prf:ref}`thm-shape-of-a-finite-orbit` and
-{prf:ref}`prop-rules-for-preperiods` have no complete counterparts there. For the theorems on finite sets, the proofs on this page use
-{prf:ref}`thm-shape-of-a-finite-orbit` where Tau Ceti argues directly.
+The formalisation links on this page point to Tau Ceti and to Mathlib. In Tau Ceti the files are `Preperiodic.lean`, `Finite.lean`,
+`PeriodicPair.lean`, `Chain.lean`, `FinRotate.lean`, and `Bool.lean` of the directory `TauCeti/Dynamics/PeriodicPts`. They are by the Tau
+Ceti contributors; the file `FinRotate.lean` names Codex as its author. Mathlib defines the periodic orbit of a point as a cyclic list, in
+`Mathlib/Dynamics/PeriodicPts/Defs.lean` (Yury Kudryashov). It has no definition of preperiodic points, and Tau Ceti has no name for the
+preperiod and the eventual period. So {prf:ref}`thm-shape-of-a-finite-orbit`, {prf:ref}`prop-rules-for-preperiods`, and
+{prf:ref}`prop-preperiods-of-power-maps` have no complete counterparts there. The formula with the Möbius function in
+{prf:ref}`cor-number-of-periodic-orbits` is not stated in these files. It follows from the first formula by the Möbius inversion in
+`Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean` (Aaron Anderson). A product formula with signs, in more general rings of series, is
+in the directory `TauCeti/RingTheory/NovikovSeries/OrbitZeta` (the Tau Ceti contributors); {prf:ref}`thm-product-formula-for-zeta-functions`
+itself is not stated there. For the theorems on finite sets, the proofs on this page use {prf:ref}`thm-shape-of-a-finite-orbit` where Tau
+Ceti argues directly.

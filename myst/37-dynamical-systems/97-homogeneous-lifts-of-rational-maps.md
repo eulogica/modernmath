@@ -548,10 +548,14 @@ multiplicative group of the residue field. Then $n$ is $m$, $mr$, or $mrp$, and 
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. Homogeneous lifts, with the lifts of matrices, of polynomials, and of constants, are
-in `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`, and the resultants of binary forms are in
-`TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean` (both by the Tau Ceti contributors). The resultant of two binary forms is defined
-there as Mathlib's resultant of the polynomials that arise for $Y=1$, with given formal degrees. The determinant in
+The formalisation links on this page point to Tau Ceti and to Mathlib. Homogeneous lifts, with the lifts of matrices, of polynomials, and of
+constants, are in `TauCeti/Dynamics/RationalMap/HomogeneousLift.lean`. The resultants of binary forms are in `BinaryForm.lean` of the
+directory `TauCeti/RingTheory/Polynomial/Resultant`, and the file `NonarchimedeanBounds.lean` there has estimates for the values of two
+forms by their resultant, for non-Archimedean absolute values. A family of forms without a common zero gives a map of projective spaces in
+`TauCeti/LinearAlgebra/Projectivization/Forms.lean` (all by the Tau Ceti contributors). Tau Ceti defines the resultant of two binary forms
+as Mathlib's resultant of the polynomials that arise for $Y=1$, with given formal degrees, which is in
+`Mathlib/RingTheory/Polynomial/Resultant/Basic.lean` (Kenny Lau, Anne Baanen, and Andrew Yang). The determinant in
 {prf:ref}`def-resultant-of-binary-forms` is the same, since the two matrices differ only by the order of the rows and of the columns, which
-is reversed in both. The maps of the projective line, the uniqueness and the composition of lifts, the bound for the number of periodic
-points, and good reduction are not in these files.
+is reversed in both. The upper estimates in {prf:ref}`thm-growth-of-homogeneous-lifts` are in
+`Mathlib/NumberTheory/Height/MvPolynomial.lean` (Michael Stoll). The lower estimate for Archimedean absolute values, the uniqueness and the
+composition of lifts, the bound for the number of periodic points, and good reduction are not in these files.

@@ -542,12 +542,16 @@ The formalisation links on this page point to Mathlib and Tau Ceti. Newton's map
 and Oliver Nash), where the value at a point with non-invertible derivative is fixed as in {prf:ref}`def-newton-map`. The polynomial has
 coefficients in a ring $R$ there, and the points belong to an $R$-algebra. This is the same generality, because one can apply the
 homomorphism from $R$ to the coefficients. The proof of {prf:ref}`thm-roots-from-nilpotent-values` follows this file.
-{prf:ref}`lem-expansion-of-polynomials` is in `Mathlib/Algebra/Polynomial/Identities.lean` (Chris Hughes, Johannes Hölzl, Kim Morrison, and
-Jens Wagemaker). Mathlib uses {prf:ref}`thm-roots-from-nilpotent-values` to prove the decomposition into a semisimple and a nilpotent part
-for endomorphisms of vector spaces, in `Mathlib/LinearAlgebra/JordanChevalley.lean`. {prf:ref}`thm-monotone-iteration` is in
-`TauCeti/Dynamics/FixedPoints/Topology.lean` (the Tau Ceti contributors), in the case that $b$ is the only fixed point. The variant of the
-iteration in which the value of a fixed polynomial takes the place of the inverse of $P'(x)$ is in
+{prf:ref}`lem-expansion-of-polynomials` is in the directory `Mathlib/Algebra/Polynomial`, in the files `Taylor.lean` (Johan Commelin) and
+`Identities.lean` (Chris Hughes, Johannes Hölzl, Kim Morrison, and Jens Wagemaker). Mathlib uses {prf:ref}`thm-roots-from-nilpotent-values`
+to prove the decomposition into a semisimple and a nilpotent part for endomorphisms of vector spaces, in
+`Mathlib/LinearAlgebra/JordanChevalley.lean` (Oliver Nash). The lifting of idempotents is in `Mathlib/RingTheory/Idempotents.lean` (Andrew
+Yang), with an explicit formula in the place of the iteration. The other files are by the Tau Ceti contributors. Hensel's lemma for
+Henselian rings, which contains {prf:ref}`cor-lifting-of-simple-roots`(1), is in `TauCeti/RingTheory/Henselian/Basic.lean`.
+{prf:ref}`thm-monotone-iteration` is in `TauCeti/Dynamics/FixedPoints/Topology.lean`, in the case that $b$ is the only fixed point. The
+variant of the iteration in which the value of a fixed polynomial takes the place of the inverse of $P'(x)$ is in
 `TauCeti/Algebra/Polynomial/NewtonLift.lean`, with the estimate of {prf:ref}`thm-newton-iteration-in-complete-rings` for its distance to a
 given root. For maps between real normed spaces, `TauCeti/Analysis/NonlinearEquations/AffineCovariant.lean` has a theorem on the quadratic
 convergence of Newton's iteration near a zero with invertible derivative. This corresponds to
-{prf:ref}`thm-newton-convergence-near-a-simple-root`.
+{prf:ref}`thm-newton-convergence-near-a-simple-root`. The behaviour of Newton's map under changes of the variable and the theorems on convex
+and on quadratic polynomials are not in these files.
