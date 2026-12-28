@@ -157,9 +157,7 @@ the metric. On a space that is not compact, the property itself depends on the m
 :::
 
 :::{prf:proof}
-(1) For $z\in\mathbb{R}/\mathbb{Z}$ let $\|z\|=d(z,0)\in[0,\frac12]$, so that $d(x,y)=\|x-y\|$. If $\|z\|\leq\frac14$, then $\|2z\|=2\|z\|$.
-Let $x\neq y$ and $z=x-y$. If $\|2^nz\|\leq\frac14$ held for every $n\in\mathbb{N}$, then $\|2^nz\|=2^n\|z\|$ for every $n$, and these
-numbers are not bounded. So $d(T^n(x),T^n(y))=\|2^nz\|>\frac14$ for some $n$.
+(1) This is the second claim of {prf:ref}`prop-properties-of-the-doubling-map`(2).
 
 (2) For $x\neq y$ the numbers $|T^n(x)-T^n(y)|=2^n|x-y|$ are not bounded. Since $\arctan$ is a homeomorphism of $\mathbb{R}$ onto an open
 interval, the second metric induces the topology of $\mathbb{R}$. Let $\delta>0$. For $n\in\mathbb{Z}$ and $t=2^n$ we have

@@ -79,9 +79,11 @@ $2^nd(u,v)=d(D^n(u),D^n(v))\leq\frac14$ for all $n$, and so $u=v$.
 $D^n(W)\supseteq\pi([2^na,2^na+1])=\mathbb{T}$.
 :::
 
-By {prf:ref}`prop-properties-of-the-doubling-map`(3), for all nonempty open sets $W,W'\subseteq\mathbb{T}$ there is $n\geq1$ with
-$D^n(W)\cap W'\neq\varnothing$. So the action of the monoid $\mathbb{N}$ by the powers of $D$ is topologically transitive
-({prf:ref}`def-minimal-action`). It is not minimal, because $\{0\}$ is invariant.
+By {prf:ref}`prop-properties-of-the-doubling-map`(2) the doubling map is positively expansive with the constant $\frac14$
+({prf:ref}`def-expansive-action`). By item (3) it is topologically exact ({prf:ref}`def-topologically-exact-map`), and so it is
+topologically mixing ({prf:ref}`prop-topologically-exact-maps`). For every integer $q$ with $|q|\geq2$ the map $u\mapsto qu$ is
+topologically exact as well ({prf:ref}`ex-topologically-mixing-maps`(1)). In particular the action of the monoid $\mathbb{N}$ by the powers
+of $D$ is topologically transitive ({prf:ref}`def-minimal-action`). It is not minimal, because $\{0\}$ is invariant.
 
 (sec-dm-expansions)=
 ## Binary expansions
