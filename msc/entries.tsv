@@ -850,6 +850,11 @@ stem	primary	secondary	note
 55-algebraic-topology/16-bounded-cohomology-of-spaces	55N35	55U10 20J05 57N65	simplicial sets (55U10); bounded cohomology of groups (20J05); mapping theorem for the simplicial volume (57N65)
 55-algebraic-topology/17-simplex-category-and-simplicial-operators	55U10		finite ordinals and simplicial operators
 55-algebraic-topology/18-nondegenerate-simplices-and-skeleta	55U10		nondegenerate decomposition and skeletal attachments
+55-algebraic-topology/19-boundaries-and-horns-of-standard-simplices	55U10	18A25	faces of standard simplices and maps out of boundaries and horns; presheaves on the simplex category (18A25)
+55-algebraic-topology/20-finite-simplicial-sets-and-products	55U10	18D15	dimension, finiteness, and products; function complexes (18D15)
+55-algebraic-topology/21-nerve-of-a-category	55U10	18N50 18A05	nerves and the Segal condition (18N50)
+55-algebraic-topology/22-homotopy-category-of-a-simplicial-set	55U10	18A40 18N50	left adjoint of the nerve (18A40); connected components
+55-algebraic-topology/23-geometric-realisation-of-simplicial-sets	55U10	57Q05 18A40	realisation as a CW complex (57Q05) and as a left adjoint (18A40)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
