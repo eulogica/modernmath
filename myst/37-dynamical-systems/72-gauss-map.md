@@ -531,9 +531,11 @@ is ergodic for the infinite measure with the density $\frac1x$, and names Rényi
 
 % formalisation-note
 
-The formalisation links on this page point to `TauCeti/Dynamics/Ergodic/GaussMap.lean` in Tau Ceti (by the Tau Ceti contributors). The Lean
-code defines the Gauss map on all of $\mathbb{R}$, as the fractional part of $\frac1x$, with the value $0$ at $0$. The Gauss measure is a
-measure on $\mathbb{R}$ that is concentrated on $(0,1]$. The endpoints $0$ and $1$ are null sets, and so this measure is the image of the
-one in {prf:ref}`def-gauss-measure` under the inclusion of $[0,1)$. The code contains the invariance of the Gauss measure. It contains
-neither the ergodicity nor the consequences for the partial quotients, and so the statements that follow
-{prf:ref}`thm-invariance-of-the-gauss-measure` have no links.
+The formalisation links on this page point to Mathlib and to Tau Ceti. The Gauss map and the Gauss measure are in
+`TauCeti/Dynamics/Ergodic/GaussMap.lean` (by the Tau Ceti contributors). There the Gauss map is defined on all of $\mathbb{R}$, as the
+fractional part of $\frac1x$, with the value $0$ at $0$, and the Gauss measure is a measure on $\mathbb{R}$ that is concentrated on $(0,1]$.
+The points $0$ and $1$ are null sets for it, and so it is the image of the measure in {prf:ref}`def-gauss-measure` under the inclusion of
+$[0,1)$. The continued fractions of Mathlib are in `Mathlib/Algebra/ContinuedFractions/Computation` (by Kevin Kappelmann). The step from one
+fractional part to the next one in their expansion is the Gauss map, which has no name there. The main result of the code on the Gauss map
+is the invariance of the Gauss measure. The ergodicity and its consequences for the partial quotients are not stated in these libraries, and
+so the statements that follow {prf:ref}`thm-invariance-of-the-gauss-measure` have no links.

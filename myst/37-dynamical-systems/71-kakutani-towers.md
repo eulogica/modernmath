@@ -483,7 +483,9 @@ Petersen describe the tower over the induced transformation and towers with a ge
 The formalisation links on this page point to Tau Ceti. Towers over a map, their measure, and the return to the base are in
 `TauCeti/Dynamics/Ergodic/KakutaniTower.lean`. The tower over the induced map is in `KakutaniTower/Induced.lean`, in the same directory, and
 the isomorphism for bijective maps is in `KakutaniTower/Invertible.lean` (all by the Tau Ceti contributors). In the Lean code the tower is a
-subset of $Y\times\mathbb{N}$, the tower map is defined on all of $Y\times\mathbb{N}$, and the results on measures assume that $\nu$ is
-s-finite. The results on the tower over an induced map are formalised for finite measures. The code does not treat the converse in
-{prf:ref}`thm-invariant-measures-of-kakutani-towers`, and {prf:ref}`thm-ergodicity-of-kakutani-towers` and
-{prf:ref}`thm-kakutani-towers-and-induced-maps` have no links.
+subset of $Y\times\mathbb{N}$, and the tower map is defined on all of $Y\times\mathbb{N}$. The values of the measure of the tower and its
+invariance are stated for s-finite measures $\nu$. The tower over an induced map has the whole space $X$ as its base, with the restriction
+of $\mu$ to $A$, and the results on it are stated for finite measures $\mu$. The code treats neither the converse in
+{prf:ref}`thm-invariant-measures-of-kakutani-towers` nor the ergodicity of towers ({prf:ref}`thm-ergodicity-of-kakutani-towers`), and it
+does not define Kakutani equivalence. {prf:ref}`cor-kakutani-towers-with-large-heights`, {prf:ref}`thm-kakutani-towers-and-induced-maps`,
+and {prf:ref}`ex-kakutani-towers` have no links either.

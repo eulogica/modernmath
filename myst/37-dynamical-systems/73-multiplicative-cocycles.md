@@ -433,10 +433,12 @@ of {cite}`CornfeldSinai1989`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti. The definition of a cocycle over a map and its algebraic rules are in
-`TauCeti/Dynamics/Cocycle/Basic.lean`, the results on generators that are given almost everywhere are in `Measure.lean`, in the same
-directory, and the subadditive inequality for the growth of volumes is in `VolumeGrowth.lean`. The norms of the exterior powers are in
-`TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean` (all by the Tau Ceti contributors). In the Lean code the logarithm of $0$
-is $0$. With this value the inequality can fail for generators whose values are not invertible, and it is stated there for generators whose
+The formalisation links on this page point to Tau Ceti. The definition of a cocycle over a map, the cocycle identity, and the case of a
+constant generator are in `TauCeti/Dynamics/Cocycle/Basic.lean`. The measurability of a cocycle, and the case of values that are invertible
+almost everywhere, are in `Measure.lean`, in the same directory, and the measurability and the subadditive inequality for the growth of
+volumes are in `VolumeGrowth.lean`. The norms of the exterior powers are in
+`TauCeti/Analysis/InnerProductSpace/ExteriorPower/WedgeNorm.lean` (all by the Tau Ceti contributors), for the inner product on the exterior
+powers in `Mathlib/Analysis/InnerProductSpace/ExteriorPower.lean` (by Justus Springer). In the Lean code the logarithm of $0$ is $0$. With
+this value the subadditive inequality can fail for generators whose values are not invertible, and it is stated there for generators whose
 values are invertible almost everywhere. {prf:ref}`prop-subadditivity-of-volume-growth` holds for every generator, because $\log0=-\infty$
-on this page. The results of Section {prf:ref}`sec-mean-growth-rates-of-cocycles` have no links.
+on this page. {prf:ref}`prop-generators-outside-null-sets` and the results of [](#sec-mean-growth-rates-of-cocycles) have no links.
