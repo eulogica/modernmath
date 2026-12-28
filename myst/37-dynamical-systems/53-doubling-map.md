@@ -266,7 +266,8 @@ $n\in\mathbb{N}$. By {prf:ref}`thm-periodic-points-of-the-doubling-map`(2) this 
 finite order as well. Conversely, if $u$ has the order $2^nm$ with an odd number $m$, then $2^nu$ has the order $m$.
 :::
 
-By {prf:ref}`prop-circle-torsion`(1) the points of finite order are the points $\pi(t)$ with a rational number $t$.
+By {prf:ref}`prop-circle-torsion`(1) the points of finite order are the points $\pi(t)$ with a rational number $t$. The proposition holds
+for the maps $x\mapsto x^d$ with $d\geq2$ of every group ({prf:ref}`thm-preperiodic-points-of-power-maps`).
 
 :::{prf:theorem} Dense orbits of the doubling map
 :label: thm-dense-orbits-of-the-doubling-map
@@ -341,8 +342,10 @@ complements are countable. Every point is a null set for $\beta_{1/2}$ and for $
 {prf:ref}`thm-lebesgue-measure`(1). So $X$ and $Y$ are Borel sets of measure $1$.
 :::
 
-So the doubling map with the Haar measure and the shift with the measure $\beta_{1/2}$ are the same up to null sets. The Haar measure is not
-the only invariant probability measure of the doubling map that is strictly positive and has no point masses. Biased coins give others.
+So the doubling map with the Haar measure and the shift with the measure $\beta_{1/2}$ are the same up to null sets. In particular the
+doubling map is mixing of every order for $\lambda$ ({prf:ref}`cor-bernoulli-shifts-are-mixing-of-every-order` and
+{prf:ref}`thm-factors-and-higher-order-mixing`(1)). The Haar measure is not the only invariant probability measure of the doubling map that
+is strictly positive and has no point masses. Biased coins give others.
 
 :::{prf:proposition} Invariant measures from biased coins
 :label: prop-invariant-measures-of-the-doubling-map

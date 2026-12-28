@@ -473,7 +473,7 @@ and $\mu$ is ergodic by {prf:ref}`prop-criteria-for-ergodic-actions`(3).
 :::
 
 In (2) it is enough that, for every $s\in S$, $\varphi(sx)=s\varphi(x)$ for almost every $x\in X$. The equation for $s^{-1}(A)$ in the proof
-then holds almost everywhere.
+then holds almost everywhere. The maps in (1) are the factor maps of actions ({prf:ref}`def-factor-map-of-actions`).
 
 By the Lusin–Souslin theorem ({prf:ref}`thm-lusin-souslin`), an injective measurable map between standard Borel spaces takes measurable sets
 to measurable sets, as (2) requires.
@@ -835,6 +835,9 @@ $u\mapsto u+\pi(t)$ is ergodic if and only if the multiples of $\pi(t)$ are dens
 {prf:ref}`thm-circle-dense-subgroups`(2) this holds if and only if $t$ is irrational. Every map $u\mapsto u+\pi(t)$ preserves the Haar
 measure. So the action of $\mathbb{R}$ is ergodic by {prf:ref}`thm-one-ergodic-element`.
 :::
+
+The times $t\neq0$ for which the map of an ergodic measurable flow on a probability space is ergodic are determined by the eigenvalues of
+the flow ({prf:ref}`thm-time-maps-of-ergodic-flows`).
 
 % history
 

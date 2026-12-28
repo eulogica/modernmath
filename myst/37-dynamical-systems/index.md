@@ -13,10 +13,13 @@ in it. Permanent tags assigned in this area begin with G; items that already had
 keep it.
 
 * [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): measure-preserving,
-  conservative, and ergodic maps, Poincaré recurrence, Birkhoff sums, the mean and the
-  pointwise ergodic theorem, invariant measures of continuous maps, the ergodic
-  decomposition, unique ergodicity, toral endomorphisms, ergodic group actions, and the
-  classification of measure-preserving actions up to conjugacy and orbit equivalence.
+  conservative, and ergodic maps, the mean and the pointwise ergodic theorem, factors
+  and isomorphisms, induced maps, the Rokhlin lemma, and Kakutani towers, invariant
+  measures of continuous maps and of flows, the ergodic decomposition, unique
+  ergodicity, toral endomorphisms, mixing, Bernoulli shifts, Koopman representations,
+  weak mixing, the Kolmogorov–Sinai entropy of maps, the Gauss map, multiplicative
+  cocycles, ergodic group actions, their factors and joinings, and the classification of
+  measure-preserving actions up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
   non-wandering points of maps and flows, topological transitivity and mixing, expansive
   maps, the specification property, flows of topological groups and minimal flows, the
@@ -27,8 +30,10 @@ keep it.
   open covers and by metrics, its rules for iterates, products, and flows, and the
   entropy of shifts and of toral endomorphisms.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
-  flows and semiflows on topological spaces, fixed points and periodic points of maps,
-  and the periodic points of toral automorphisms.
+  flows and semiflows on topological spaces, flows of vector fields, time-dependent
+  fields and return maps, the variational equation, Liouville's formula and volume,
+  commuting flows, log-Lipschitz fields, fixed, periodic, and preperiodic points of
+  maps, Newton's map of a polynomial, and the periodic points of toral automorphisms.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
   hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
@@ -59,8 +64,8 @@ keep it.
   applications of dynamical systems in mechanics, physics, meteorology, biology,
   numerical analysis, control, and economics.
 * [37Pxx Arithmetic and non-Archimedean dynamical systems](https://modernmath.com/msc/37Pxx/):
-  iteration of rational and analytic maps over number fields, local fields, and finite
-  fields, height functions, periodic points, and Berkovich spaces.
+  homogeneous lifts of the rational maps of the projective line, resultants of binary
+  forms, and good reduction.
 
 Many of the groups studied here are Polish groups, the subject of pages of
 the area [Topological groups, Lie groups](#sec-about-topological-groups),
