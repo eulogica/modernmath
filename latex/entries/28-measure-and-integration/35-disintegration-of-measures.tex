@@ -298,20 +298,20 @@ $\nu=h_{*}\mu$.
 \]
   for all measurable sets $A\subseteq X$ and $C\subseteq Z$. In particular $\mu=\kappa\bullet\nu$. Two such kernels are equal at
   $\nu$-almost every $z\in Z$.
-\item Let $Z$ be a standard Borel space or, more generally, countably generated such that its measurable sets separate points. A
+\item Let $Z$ be a standard Borel space or, more generally, a countably separated measurable space. A
   probability kernel $\kappa$ from $Z$ to $X$ satisfies the condition in (1) if and only if $\mu=\kappa\bullet\nu$ and
   $\kappa(z)(h^{-1}(z))=1$ for $\nu$-almost every $z\in Z$.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-\uses{thm:existence-of-disintegrations, thm:uniqueness-of-measures, prop:integral-of-nonnegative-functions}
+\uses{thm:existence-of-disintegrations, thm:uniqueness-of-measures, prop:integral-of-nonnegative-functions, prop:countably-generated}
 (1) Let $\rho$ be the image of $\mu$ under the map $x\mapsto(h(x),x)$ from $X$ to $Z\times X$. Then
 $\rho(C\times A)=\mu(A\cap h^{-1}(C))$, and $\rho_Z=\nu$. So the kernels with the required property are the disintegrations of $\rho$ over
 $Z$ (Theorem~\ref{thm:uniqueness-of-measures}), and the claim is Theorem~\ref{thm:existence-of-disintegrations}(1).
 
 (2) The set $h^{-1}(z)$ is measurable because $\{z\}$ is measurable. Let $C_1,C_2,\dots$ be a sequence of measurable sets in $Z$ that
-generates the $\sigma$-algebra and contains the complement of each of its members. Then $\{z\}$ is the intersection of the sets $C_n$ with
+separates the points of $Z$ and contains the complement of each of its members. Then $\{z\}$ is the intersection of the sets $C_n$ with
 $z\in C_n$, for every $z\in Z$. If $\kappa$ satisfies the condition in (1), then
 $\int_{C_n}\kappa(z)(h^{-1}(C_n))\,d\nu(z)=\mu(h^{-1}(C_n))=\nu(C_n)$, and so $\kappa(z)(h^{-1}(C_n))=1$ for $\nu$-almost every
 $z\in C_n$. Therefore, for $\nu$-almost every $z$, this equation holds for every $n$ with $z\in C_n$, and then $\kappa(z)(h^{-1}(z))=1$.
@@ -370,5 +370,6 @@ The formalisation links on this page point to Mathlib, to the directory \nolinku
 \nolinkurl{RadonNikodym.lean}, \nolinkurl{CompProdEqIff.lean}, \nolinkurl{Composition/RadonNikodym.lean}, and
 \nolinkurl{Composition/AbsolutelyContinuous.lean} (by Rémy Degenne, the last one with Lorenzo Luccioli),
 \nolinkurl{Disintegration/Basic.lean} (by Yaël Dillies, Kin Yau James Wong, and Rémy Degenne),
-\nolinkurl{Disintegration/StandardBorel.lean} (by Rémy Degenne), and \nolinkurl{Disintegration/Unique.lean} (by Kexing Ying and Rémy
-Degenne).
+\nolinkurl{Disintegration/StandardBorel.lean} and \nolinkurl{CondDistrib.lean} (by Rémy Degenne), and
+\nolinkurl{Disintegration/Unique.lean} (by Kexing Ying and Rémy Degenne). One link, for Theorem~\ref{thm:disintegration-along-a-map}(2),
+points to Tau Ceti, to the file \nolinkurl{TauCeti/Dynamics/Ergodic/Action/Factor/Disintegration.lean} (by the Tau Ceti contributors).

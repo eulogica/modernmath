@@ -24,8 +24,9 @@ components of a joining are joinings as well (Theorem~\ref{thm:ergodic-component
 It also contains the definition of joinings (Definition~\ref{def:joining}) and their rules (Proposition~\ref{prop:rules-for-joinings}); the
 joinings that come from a common extension (Proposition~\ref{prop:joinings-and-common-extensions}), among them the graph joinings
 (Corollary~\ref{cor:graph-joinings}) and the relatively independent joinings of actions of groups
-(Corollary~\ref{cor:relatively-independent-joinings}); the definition of disjoint actions (Definition~\ref{def:disjoint-actions}); a lemma
-on the convergence of measures with given marginals (Lemma~\ref{lem:convergence-of-couplings}); and examples (Example~\ref{ex:joinings}).
+(Corollary~\ref{cor:relatively-independent-joinings}); the definition of disjoint actions (Definition~\ref{def:disjoint-actions}); lemmas on
+measures that live on the graph of a map (Lemma~\ref{lem:measures-on-graphs}) and on the convergence of measures with given marginals
+(Lemma~\ref{lem:convergence-of-couplings}); and examples (Example~\ref{ex:joinings}).
 
 \paragraph{Conventions.} Actions of semigroups, the preimages $s^{-1}(A)=\{x\in X:sx\in A\}$, invariant measures, and ergodic actions are as
 on Page~\ref{sec:ergodic-group-actions}, and factor maps of actions are as in Definition~\ref{def:factor-map-of-actions}. If a semigroup $S$
@@ -132,7 +133,34 @@ ergodic, then so is $\omega_\varphi$. For the identity map of $X$ one obtains th
 $x\mapsto(x,x)$.
 
 For a graph joining the second coordinate of a pair is known if the first one is known. If $Y$ is a standard Borel space, this property
-characterises the graph joinings, and it can be expressed by measurable sets alone, as in (c) of the next theorem.
+characterises the graph joinings, and it can be expressed by measurable sets alone, as in (c) of Theorem~\ref{thm:joinings-on-graphs}. We
+begin with a lemma on measures without an action.
+
+\begin{lemma}[Measures on graphs]\label{lem:measures-on-graphs}
+\uses{def:image-measure, def:countably-generated, def:almost-everywhere, def:product-sigma-algebra}
+Let $X$ and $Y$ be measurable spaces, where $Y$ is countably separated (Definition~\ref{def:countably-generated}), let $\omega$ be a measure
+on $X\times Y$, and let $\mu$ be its image under the projection to $X$. Let $\varphi$ and $\varphi'$ be measurable maps from $X$ to $Y$.
+\begin{enumerate}
+\item The measure $\omega$ is the image of $\mu$ under the map $x\mapsto(x,\varphi(x))$ if and only if $y=\varphi(x)$ for $\omega$-almost
+  every $(x,y)$.
+\item The images of $\mu$ under the maps $x\mapsto(x,\varphi(x))$ and $x\mapsto(x,\varphi'(x))$ are equal if and only if
+  $\varphi(x)=\varphi'(x)$ for $\mu$-almost every $x$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{prop:image-measures, thm:measurable-diagonal}
+(1) Let $y=\varphi(x)$ for $\omega$-almost every $(x,y)$. Then the map $(x,y)\mapsto(x,\varphi(x))$ of $X\times Y$ is equal almost
+everywhere to the identity map, and so it takes $\omega$ to $\omega$ (Proposition~\ref{prop:image-measures}(1)). It is the composite of the
+projection to $X$, which takes $\omega$ to $\mu$, and of $x\mapsto(x,\varphi(x))$. Conversely, let $\omega$ be the image of $\mu$ under
+$x\mapsto(x,\varphi(x))$. The set $\{(x,y):y=\varphi(x)\}$ is measurable (Theorem~\ref{thm:measurable-diagonal}), and it contains the image
+of this map. So its complement is a null set of $\omega$.
+
+(2) If $\varphi=\varphi'$ almost everywhere, then the images are equal by Proposition~\ref{prop:image-measures}(1). Conversely, let
+$\omega'$ be the common image. It has the image $\mu$ under the projection to $X$. So (1), applied to $\omega'$ and $\varphi'$, says that
+$y=\varphi'(x)$ for $\omega'$-almost every $(x,y)$. Since $\omega'$ is the image of $\mu$ under $x\mapsto(x,\varphi(x))$, it follows that
+$\varphi(x)=\varphi'(x)$ for $\mu$-almost every $x$ (Proposition~\ref{prop:image-measures}(3)).
+\end{proof}
 
 \begin{theorem}[Joinings on graphs]\label{thm:joinings-on-graphs}
 \uses{def:joining, cor:graph-joinings, def:factor-map-of-actions, def:isomorphism-of-actions, def:standard-borel, def:ergodic-action,
@@ -150,21 +178,19 @@ there is $B\in\mathcal{B}$ such that $\omega\big((A\times Y)\mathbin{\triangle}(
 \end{theorem}
 
 \begin{proof}
-\uses{def:joining, cor:graph-joinings, thm:existence-of-disintegrations, def:disintegration, prop:countably-generated, prop:negligible-sets,
-  prop:rules-for-integrable-functions, prop:zero-one-measure, prop:measurable-in-pieces, thm:measurable-diagonal, prop:image-measures,
-  thm:factor-maps-of-actions-that-are-isomorphisms, def:almost-everywhere, thm:uniqueness-of-measures, prop:maps-into-products,
-  def:factor-map-of-actions}
+\uses{def:joining, cor:graph-joinings, lem:measures-on-graphs, thm:existence-of-disintegrations, def:disintegration,
+  prop:countably-generated, prop:negligible-sets, prop:rules-for-integrable-functions, prop:zero-one-measure, prop:measurable-in-pieces,
+  thm:measurable-diagonal, prop:image-measures, thm:factor-maps-of-actions-that-are-isomorphisms, def:almost-everywhere,
+  prop:maps-into-products, def:factor-map-of-actions}
 A standard Borel space is countably separated (Proposition~\ref{prop:countably-generated}). So the set $\{(x,y):y=\varphi(x)\}$ is
 measurable for every measurable map $\varphi\colon X\to Y$, and so is the set of the points at which two measurable maps with values in $Y$
 agree (Theorem~\ref{thm:measurable-diagonal}).
 
-Let $\varphi$ be as in (b). For measurable sets $A$ and $B$ we have
-$\omega(A\times B)=\omega\big((A\cap\varphi^{-1}(B))\times Y\big)=\mu(A\cap\varphi^{-1}(B))$, and so $\omega$ is the image of $\mu$ under
-$x\mapsto(x,\varphi(x))$ (Theorem~\ref{thm:uniqueness-of-measures}). Its second marginal is $\varphi_{*}\mu=\nu$. Let $s\in S$. Since
-$\omega$ is invariant, we have $sy=\varphi(sx)$ for $\omega$-almost every $(x,y)$. So $\varphi(sx)=sy=s\varphi(x)$ for $\omega$-almost every
-$(x,y)$, that is, for $\mu$-almost every $x$. Hence $\varphi$ is a factor map with $\omega=\omega_\varphi$, and (b) implies (a). Conversely,
-for $\omega=\omega_\varphi$ the set $\{(x,y):y=\varphi(x)\}$ is conull, and so (a) implies (b). If $\varphi$ and $\varphi'$ are as in (b),
-then $\varphi(x)=y=\varphi'(x)$ for $\omega$-almost every $(x,y)$, and so $\varphi=\varphi'$ almost everywhere for $\mu$.
+Let $\varphi$ be as in (b). By Lemma~\ref{lem:measures-on-graphs}(1) $\omega$ is the image of $\mu$ under $x\mapsto(x,\varphi(x))$. Its
+second marginal is $\varphi_{*}\mu=\nu$. Let $s\in S$. Since $\omega$ is invariant, we have $sy=\varphi(sx)$ for $\omega$-almost every
+$(x,y)$. So $\varphi(sx)=sy=s\varphi(x)$ for $\omega$-almost every $(x,y)$, that is, for $\mu$-almost every $x$. Hence $\varphi$ is a factor
+map with $\omega=\omega_\varphi$, and (b) implies (a). By the same lemma (a) implies (b), and two maps as in (b) are equal almost everywhere
+for $\mu$.
 
 Let (b) hold. For $B\in\mathcal{B}$ and $A=\varphi^{-1}(B)$ the sets $A\times Y$ and $X\times B$ are equal almost everywhere for $\omega$.
 So (c) holds.
@@ -191,11 +217,12 @@ $\omega\big((A\times Y)\mathbin{\triangle}(X\times B)\big)$.
 A common factor of two actions gives a joining in which the two points of a pair lie over the same point of the factor.
 
 \begin{corollary}[Relatively independent joinings]\label{cor:relatively-independent-joinings}
-\uses{def:joining, def:relatively-independent-product, def:factor-map-of-actions, def:ergodic-action}
-Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$, and let $Z$ be a countably generated measurable
-space that separates points, with a measure $\varrho$. Let a group $G$ act by measurable maps on $X$, $Y$, and $Z$ such that the actions on
-$X$ and $Y$ preserve $\mu$ and $\nu$, and let $\pi$ and $q$ be factor maps from the actions on $X$ and on $Y$ to the action on $Z$. Then the
-relatively independent product $\mu\otimes_Z\nu$ over $\pi$ and $q$ is a joining of the actions on $X$ and on $Y$.
+\uses{def:joining, def:relatively-independent-product, def:factor-map-of-actions, def:ergodic-action, def:standard-borel,
+  def:countably-generated}
+Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$, and let $Z$ be a countably separated measurable
+space (Definition~\ref{def:countably-generated}) with a measure $\varrho$. Let a group $G$ act by measurable maps on $X$, $Y$, and $Z$ such
+that the actions on $X$ and $Y$ preserve $\mu$ and $\nu$, and let $\pi$ and $q$ be factor maps from the actions on $X$ and on $Y$ to the
+action on $Z$. Then the relatively independent product $\mu\otimes_Z\nu$ over $\pi$ and $q$ is a joining of the actions on $X$ and on $Y$.
 \end{corollary}
 
 \begin{proof}
@@ -264,15 +291,15 @@ the two actions be disjoint.
 \begin{enumerate}
 \item If actions of $G$ by measurable maps on standard Borel spaces $X'$ and $Y'$ with probability measures $\mu'$ and $\nu'$ are factors of
   the actions on $X$ and on $Y$, then the actions on $X'$ and $Y'$ are disjoint.
-\item If an action of $G$ by measurable maps on a countably generated measurable space $Z$ that separates points, with a probability measure
-  $\varrho$, is a factor of the action on $X$ and of the action on $Y$, then $\varrho$ is a point mass.
+\item If an action of $G$ by measurable maps on a countably separated measurable space $Z$ with a probability measure $\varrho$ is a factor
+  of the action on $X$ and of the action on $Y$, then $\varrho$ is a point mass.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \uses{def:disjoint-actions, prop:rules-for-joinings, prop:joinings-and-common-extensions, cor:relatively-independent-joinings,
-  thm:relatively-independent-product, prop:rules-for-product-measures, prop:image-measures, prop:zero-one-measure, def:standard-borel,
-  def:product-measure, prop:rules-for-factor-maps-of-actions}
+  thm:relatively-independent-product, prop:rules-for-product-measures, prop:image-measures, prop:negligible-sets, def:standard-borel,
+  def:countably-generated, def:product-measure, prop:rules-for-factor-maps-of-actions}
 (1) By Proposition~\ref{prop:rules-for-joinings}(2) it is enough to show that the actions on $X'$ and $Y$ are disjoint, since the same
 argument can then be applied to $Y$ and $Y'$. Let $\varphi$ be a factor map from the action on $X$ to the action on $X'$, and let $\omega'$
 be a joining of the actions on $X'$ and $Y$. The projection $(x',y)\mapsto x'$ is a factor map from the action on $X'\times Y$, with the
@@ -291,8 +318,10 @@ Corollary~\ref{cor:relatively-independent-joinings} the relatively independent p
 $\mu\otimes\nu$. We compute the image of this measure under the map $(x,y)\mapsto(\pi(x),q(y))$ in two ways. By
 Theorem~\ref{thm:relatively-independent-product}(3) it is the image of $\varrho$ under $z\mapsto(z,z)$, and by
 Proposition~\ref{prop:rules-for-product-measures}(2) it is $\varrho\otimes\varrho$. For a measurable set $C\subseteq Z$ the measure of
-$C\times C$ is $\varrho(C)$ in the first form and $\varrho(C)^2$ in the second one. So $\varrho$ has only the values $0$ and $1$, and it is
-a point mass by Proposition~\ref{prop:zero-one-measure}, which holds for all countably generated spaces that separate points.
+$C\times C$ is $\varrho(C)$ in the first form and $\varrho(C)^2$ in the second one. So $\varrho$ has only the values $0$ and $1$. Let
+$C_1,C_2,\dots$ be measurable sets that separate the points of $Z$, and let $D$ be the intersection of the sets $C_n$ with $\varrho(C_n)=1$
+and of the sets $Z\setminus C_n$ with $\varrho(C_n)=0$. Then $\varrho(D)=1$, and $D$ has at most one point. So $D=\{z\}$ for a point
+$z\in Z$, and $\varrho$ is the point mass at $z$.
 \end{proof}
 
 In particular, an action of a group on a standard Borel space with an invariant probability measure is disjoint from itself only if the

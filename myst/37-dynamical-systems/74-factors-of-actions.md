@@ -35,8 +35,9 @@ nonsingular actions, and ergodic actions are as on [](#sec-ergodic-group-actions
 almost invariant sets of an action of a semigroup $S$ ({prf:ref}`def-almost-invariant-sigma-algebra`). We have $\mathbb{N}=\{0,1,2,\dots\}$.
 A measurable set is conull if its complement is a null set. The image of a measure $\mu$ under a measurable map $\varphi$ is
 $\varphi_{*}\mu$, and $\delta_x$ is the point mass at $x$. Kernels are as in {prf:ref}`def-transition-kernel`. The circle group is
-$\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and $\lambda$ is its Haar measure with $\lambda(\mathbb{T})=1$. A measurable space $Z$ separates points
-if any two of its points are separated by a measurable set ({prf:ref}`def-countably-generated`).
+$\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and $\lambda$ is its Haar measure with $\lambda(\mathbb{T})=1$. A measurable space is countably
+separated if there is a sequence of measurable sets such that any two different points are separated by one of them
+({prf:ref}`def-countably-generated`). Standard Borel spaces have this property ({prf:ref}`prop-countably-generated`).
 
 (sec-fac-factor-maps)=
 ## Factor maps
@@ -79,9 +80,9 @@ on $X$ to the action on $Y$.
 1. If $\mu(X)=1$, then the constant map from $X$ to a space $\{y\}$ with one point, the measure $\delta_y$, and the action $sy=y$ is a
    factor map.
 1. Let $\mu$ be s-finite, and let $\varphi'$ be a factor map from an action of $S$ on a measure space $(X',\mu')$ with an s-finite measure
-   to an action of $S$ on $(Y',\nu')$. Then $\nu$ and $\nu'$ are s-finite, and $(x,x')\mapsto(\varphi(x),\varphi'(x'))$ is a factor map from
-   the action $s(x,x')=(sx,sx')$ on $X\times X'$, with the measure $\mu\otimes\mu'$, to the action $s(y,y')=(sy,sy')$ on $Y\times Y'$, with
-   the measure $\nu\otimes\nu'$.
+   to an action of $S$ on $(Y',\nu')$. As the images of $\mu$ and $\mu'$ the measures $\nu$ and $\nu'$ are s-finite. The map
+   $(x,x')\mapsto(\varphi(x),\varphi'(x'))$ is a factor map from the action $s(x,x')=(sx,sx')$ on $X\times X'$, with the measure
+   $\mu\otimes\mu'$, to the action $s(y,y')=(sy,sy')$ on $Y\times Y'$, with the measure $\nu\otimes\nu'$.
 1. Let $S$ act by measurable maps on a measure space $(X',\mu')$ with an s-finite measure, and let $S$ act on $X\times X'$ as in (5), with
    the measure $\mu\otimes\mu'$. If $\mu'(X')=1$, then the projection $(x,x')\mapsto x$ is a factor map to the action on $X$. If $\mu(X)=1$,
    then the projection $(x,x')\mapsto x'$ is a factor map to the action on $X'$.
@@ -402,9 +403,9 @@ measure on $X$ can nevertheless be divided into measures on the fibres.
 :::{prf:definition} Fibre measures
 :label: def-fibre-measures
 
-Let $X$ be a nonempty standard Borel space with a finite measure $\mu$. Let $Z$ be a countably generated measurable space that separates
-points, for example a standard Borel space, let $\pi\colon X\to Z$ be measurable, and let $\varrho=\pi_{*}\mu$. A family $(\mu_z)_{z\in Z}$
-of probability measures on $X$ is a family of *fibre measures* of $\mu$ over $\pi$ if $z\mapsto\mu_z$ is a kernel from $Z$ to $X$ and
+Let $X$ be a nonempty standard Borel space with a finite measure $\mu$. Let $Z$ be a countably separated measurable space, for example a
+standard Borel space, let $\pi\colon X\to Z$ be measurable, and let $\varrho=\pi_{*}\mu$. A family $(\mu_z)_{z\in Z}$ of probability
+measures on $X$ is a family of *fibre measures* of $\mu$ over $\pi$ if $z\mapsto\mu_z$ is a kernel from $Z$ to $X$ and
 
 $$
 \mu\big(A\cap\pi^{-1}(C)\big)=\int_C\mu_z(A)\,d\varrho(z)

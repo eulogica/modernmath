@@ -18,8 +18,9 @@ over the factor ({prf:ref}`thm-relatively-independent-product-and-conditional-in
 ({prf:ref}`thm-associativity-of-relatively-independent-products`); and the invariance under the actions of groups
 ({prf:ref}`thm-invariance-of-the-relatively-independent-product`).
 
-It also contains the definition ({prf:ref}`def-relatively-independent-product`); the relatively independent products over a point, over the
-whole space, and of spaces that are products themselves ({prf:ref}`ex-relatively-independent-products`); the images under maps over the base
+It also contains the definition ({prf:ref}`def-relatively-independent-product`); the computation by any disintegrations of the two measures
+({prf:ref}`prop-relatively-independent-product-from-disintegrations`); the relatively independent products over a point, over the whole
+space, and of spaces that are products themselves ({prf:ref}`ex-relatively-independent-products`); the images under maps over the base
 ({prf:ref}`thm-images-of-relatively-independent-products`); an example of a monoid for which the invariance fails
 ({prf:ref}`ex-relative-square-over-the-shift`); and the measure of the diagonal in the relatively independent product of a probability space
 with itself, which shows whether the factor map is injective up to a null set ({prf:ref}`prop-relative-square-and-diagonal`).
@@ -28,8 +29,9 @@ with itself, which shows whether the factor map is injective up to a null set ({
 measurable set is conull if its complement is a null set. The marginals of a measure on $X\times Y$ are its images under the projections to
 $X$ and to $Y$. For two maps $\pi\colon X\to Z$ and $q\colon Y\to Z$ the set $\{(x,y)\in X\times Y:\pi(x)=q(y)\}$ is called the *fibre
 product* of $X$ and $Y$ over $Z$. Fibre measures are as in {prf:ref}`def-fibre-measures`, and factor maps of actions are as in
-{prf:ref}`def-factor-map-of-actions`. A measurable space $Z$ separates points if any two of its points are separated by a measurable set
-({prf:ref}`def-countably-generated`).
+{prf:ref}`def-factor-map-of-actions`. A measurable space is countably separated if there is a sequence of measurable sets such that any two
+different points are separated by one of them ({prf:ref}`def-countably-generated`). Standard Borel spaces have this property
+({prf:ref}`prop-countably-generated`).
 
 (sec-rip-definition)=
 ## Definition and first properties
@@ -37,11 +39,10 @@ product* of $X$ and $Y$ over $Z$. Fibre measures are as in {prf:ref}`def-fibre-m
 :::{prf:definition} Relatively independent product
 :label: def-relatively-independent-product
 
-Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$. Let $Z$ be a countably generated measurable space
-that separates points, for example a standard Borel space, and let $\pi\colon X\to Z$ and $q\colon Y\to Z$ be measurable maps with
-$\pi_{*}\mu=q_{*}\nu$. Let $\varrho$ be this measure on $Z$, and let $(\mu_z)_{z\in Z}$ and $(\nu_z)_{z\in Z}$ be the fibre measures of
-$\mu$ over $\pi$ and of $\nu$ over $q$. The *relatively independent product* of $\mu$ and $\nu$ over $\pi$ and $q$ is the measure
-$\mu\otimes_Z\nu$ on $X\times Y$ with
+Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$. Let $Z$ be a countably separated measurable space,
+for example a standard Borel space, and let $\pi\colon X\to Z$ and $q\colon Y\to Z$ be measurable maps with $\pi_{*}\mu=q_{*}\nu$. Let
+$\varrho$ be this measure on $Z$, and let $(\mu_z)_{z\in Z}$ and $(\nu_z)_{z\in Z}$ be the fibre measures of $\mu$ over $\pi$ and of $\nu$
+over $q$. The *relatively independent product* of $\mu$ and $\nu$ over $\pi$ and $q$ is the measure $\mu\otimes_Z\nu$ on $X\times Y$ with
 
 $$
 (\mu\otimes_Z\nu)(D)=\int(\mu_z\otimes\nu_z)(D)\,d\varrho(z)\qquad\text{for every measurable set }D\subseteq X\times Y.
@@ -52,10 +53,34 @@ If $X=Y$, $\mu=\nu$, and $\pi=q$, it is also called the *relatively independent 
 
 The map $z\mapsto\mu_z\otimes\nu_z$ is a probability kernel from $Z$ to $X\times Y$ ({prf:ref}`thm-products-of-kernels`(1)). So the integral
 exists, and $\mu\otimes_Z\nu$ is a measure with the total mass $\varrho(Z)=\mu(X)=\nu(Y)$. It does not depend on the choice of the fibre
-measures, because two choices agree for $\varrho$-almost every $z$. In particular, by {prf:ref}`thm-disintegration-along-a-map`(2), one can
-use any two probability kernels $\kappa$ from $Z$ to $X$ and $\kappa'$ from $Z$ to $Y$ with $\mu=\int\kappa(z)\,d\varrho(z)$ and
-$\nu=\int\kappa'(z)\,d\varrho(z)$ such that $\kappa(z)(\pi^{-1}(z))=1$ and $\kappa'(z)(q^{-1}(z))=1$ for $\varrho$-almost every $z$. The
-notation does not mention the maps $\pi$ and $q$, although the measure depends on them.
+measures, because two choices agree for $\varrho$-almost every $z$. The notation does not mention the maps $\pi$ and $q$, although the
+measure depends on them.
+
+:::{prf:proposition} Computation by any disintegrations
+:label: prop-relatively-independent-product-from-disintegrations
+
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`. Let $\kappa$
+be a finite kernel from $Z$ to $X$ and $\kappa'$ a finite kernel from $Z$ to $Y$ with $\mu=\int\kappa(z)\,d\varrho(z)$ and
+$\nu=\int\kappa'(z)\,d\varrho(z)$ such that, for $\varrho$-almost every $z\in Z$, $\pi(x)=z$ for $\kappa(z)$-almost every $x\in X$ and
+$q(y)=z$ for $\kappa'(z)$-almost every $y\in Y$. Then, for every measurable set $D\subseteq X\times Y$,
+
+$$
+(\mu\otimes_Z\nu)(D)=\int\big(\kappa(z)\otimes\kappa'(z)\big)(D)\,d\varrho(z) .
+$$
+:::
+
+:::{prf:proof}
+Let $C\subseteq Z$ be measurable. We have $\kappa(z)(\pi^{-1}(C))=1_C(z)\,\kappa(z)(X)$ for almost every $z\in Z$, and the integrals over
+$Z$ are
+
+$$
+\int_C\kappa(z)(X)\,d\varrho(z)=\mu\big(\pi^{-1}(C)\big)=\varrho(C) .
+$$
+
+So $\kappa(z)(X)=1$ for almost every $z$ ({prf:ref}`prop-rules-for-integrable-functions`(5)). We change $\kappa$ on a null set and assume
+that it is a probability kernel. By {prf:ref}`thm-disintegration-along-a-map`(2) the measures $\kappa(z)$ satisfy the condition in
+{prf:ref}`def-fibre-measures`, and hence $\kappa(z)=\mu_z$ for almost every $z$. In the same way $\kappa'(z)=\nu_z$ for almost every $z$.
+:::
 
 :::{prf:example} Relatively independent products
 :label: ex-relatively-independent-products
@@ -115,8 +140,8 @@ Let $\omega=\mu\otimes_Z\nu$. For $\varrho$-almost every $z$ we have $\mu_z(\pi^
 (1) For a measurable set $A\subseteq X$ we have $\omega(A\times Y)=\int\mu_z(A)\,\nu_z(Y)\,d\varrho(z)=\int\mu_z(A)\,d\varrho(z)=\mu(A)$.
 The other marginal is computed in the same way.
 
-(2) The set $D=\{(x,y):\pi(x)\neq q(y)\}$ is measurable by {prf:ref}`thm-measurable-diagonal`, since $Z$ is countably separated
-({prf:ref}`prop-countably-generated`(1)). We have $(\mu_z\otimes\nu_z)(D)=0$ for almost every $z$, and so $\omega(D)=0$.
+(2) The set $D=\{(x,y):\pi(x)\neq q(y)\}$ is measurable by {prf:ref}`thm-measurable-diagonal`, since $Z$ is countably separated. We have
+$(\mu_z\otimes\nu_z)(D)=0$ for almost every $z$, and so $\omega(D)=0$.
 
 (4) The space $X\times Y$ is a nonempty standard Borel space. By (1) the image of $\omega$ under $(x,y)\mapsto\pi(x)$ is
 $\pi_{*}\mu=\varrho$. Let $D\subseteq X\times Y$ and $C\subseteq Z$ be measurable, and let $D'=\{(x,y)\in D:\pi(x)\in C\}$. For almost every
