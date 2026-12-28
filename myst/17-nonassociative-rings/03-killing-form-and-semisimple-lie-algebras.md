@@ -1,3 +1,7 @@
+---
+description: "The Killing form of a finite-dimensional Lie algebra and Cartan's criteria, which recognise solvable and semisimple Lie algebras in characteristic 0."
+---
+
 (sec-semisimple-lie-algebras)=
 # The Killing form and semisimple Lie algebras
 

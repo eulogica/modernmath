@@ -1,3 +1,7 @@
+---
+description: "Morrey's inequality: Sobolev functions on n-dimensional space with exponent p > n are Hölder continuous with exponent 1 − n/p, after a change on a null set."
+---
+
 (sec-morrey-inequality)=
 # Morrey's inequality
 

@@ -1,3 +1,7 @@
+---
+description: "A reproducing kernel Hilbert space is a Hilbert space of functions on which every evaluation at a point is continuous. Its kernel recovers each function."
+---
+
 (sec-reproducing-kernels)=
 # Reproducing kernel Hilbert spaces
 
