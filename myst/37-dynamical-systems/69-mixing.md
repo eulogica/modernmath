@@ -415,7 +415,8 @@ and this has the limit $\mu(A)\mu(A')\nu(B)\nu(B')$ along $\mathcal{F}$. So the 
 By induction the same holds for finitely many actions. Conversely, if the action on the product is mixing along $\mathcal{F}$, then so are
 the two actions, by {prf:ref}`thm-factors-of-mixing-actions` for the projections. For ergodicity there is no such theorem: if $T$ is a
 rotation of the circle $\mathbb{R}/\mathbb{Z}$ by an element of infinite order, then $T$ is ergodic, but $T\times T$ is not, because the
-difference of the two coordinates is an invariant function that is not constant almost everywhere.
+difference of the two coordinates is an invariant function that is not constant almost everywhere. The ergodic measures for $T\times T$ with
+the marginals of the product measure are in {prf:ref}`ex-joinings`(2).
 
 :::{prf:corollary} The diagonal action of a mixing action
 :label: cor-diagonal-action-of-a-mixing-action
@@ -429,7 +430,8 @@ This follows from {prf:ref}`thm-products-of-mixing-actions` and {prf:ref}`thm-mi
 :::
 
 An action whose diagonal action on $X\times X$ is ergodic for $\mu\otimes\mu$ is called weakly mixing. So mixing along a proper filter
-implies weak mixing, and weak mixing implies ergodicity, by {prf:ref}`prop-factors-of-ergodic-actions`(1) for a projection.
+implies weak mixing, and weak mixing implies ergodicity, by {prf:ref}`prop-factors-of-ergodic-actions`(1) for a projection. Conversely every
+weakly mixing action of a nonempty semigroup is mixing along some proper filter ({prf:ref}`thm-characterisations-of-weak-mixing`).
 
 (sec-mi-subgroups)=
 ## Powers, subgroups, and equicontinuous actions
@@ -966,7 +968,7 @@ of the set of the invariant probability measures, and it is not ergodic by {prf:
 :::
 
 That the shift in (4) and the maps $u\mapsto nu$ in (3) are topologically mixing is shown in {prf:ref}`ex-topologically-mixing-maps` without
-a measure.
+a measure. The Gauss map of the interval $[0,1)$ is mixing for the Gauss measure ({prf:ref}`thm-mixing-of-the-gauss-map`).
 
 % history
 

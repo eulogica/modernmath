@@ -465,7 +465,8 @@ For $E=X$ the formula is the last claim, since $\tau_A$ is the sum of the functi
 
 For a finite measure this contains {prf:ref}`thm-kac-formula`. The sets $\{x\in A:\tau_A(x)>k\}$ with $k\in\mathbb{N}$ are the levels of a
 tower over $A$, in which a point climbs from level to level until its orbit returns to $A$, and the theorem says that $\mu$, restricted to
-$V$, is the image of the measure of this tower under the map that takes the point over $x$ in the level $k$ to $T^k(x)$.
+$V$, is the image of the measure of this tower under the map that takes the point over $x$ in the level $k$ to $T^k(x)$. This tower is the
+Kakutani tower over the induced map; see {prf:ref}`thm-tower-over-the-induced-map`.
 
 :::{prf:corollary} The levels over a set for finite measures
 :label: cor-levels-over-a-set-for-finite-measures
@@ -543,7 +544,7 @@ A transformation that is isomorphic to an induced transformation of $\varphi$ is
 derivative of $\varphi$ is again one (Lemma 3, p. 637 of {cite}`Kakutani1943`); the reason is {prf:ref}`prop-inducing-in-steps`. Two
 transformations are called equivalent if they have a common derivative (p. 638 of {cite}`Kakutani1943`). The measures on the subsets are not
 normalised there (p. 635 of {cite}`Kakutani1943`). If they are normalised, one obtains the relation that is called Kakutani equivalence
-today; compare {prf:ref}`rem-kakutani`.
+today; see {prf:ref}`def-kakutani-equivalence`.
 
 The theorem on the mean return time is in a paper of Kac of 1947 on recurrence in stochastic processes. It says that the integral of the
 return time over a set of positive measure is $1$, for a one-to-one, ergodic, measure-preserving transformation of a space of measure one
