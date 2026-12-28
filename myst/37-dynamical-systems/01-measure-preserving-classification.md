@@ -20,6 +20,9 @@ measure-preserving bijection carries one to the other, and *orbit equivalent* if
 measure-preserving bijection carries orbits to orbits almost everywhere. The conjugacy classes
 in $\mathrm{FE}_\Gamma(X,\mu)$ are the orbits of the Polish group
 $\mathrm{Aut}(X,\mu)$ of measure-preserving transformations, acting by conjugation.
+Transformations and actions that are equal almost everywhere are identified, so that conjugacy is
+meant up to null sets; for $\Gamma=\mathbb{Z}$ it is isomorphism modulo null sets (compare
+{prf:ref}`prop-isomorphisms-given-by-borel-isomorphisms`).
 :::
 
 :::{prf:theorem} Ornstein isomorphism theorem

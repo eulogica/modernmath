@@ -34,7 +34,8 @@ the torus ({prf:ref}`lem-small-orbits-in-the-torus`); the definition of hyperbol
 ({prf:ref}`prop-eigenvalues-of-expansive-toral-maps`); the classes of periodic points modulo the image of $1-A$
 ({prf:ref}`def-class-of-a-periodic-point`), with their rules ({prf:ref}`prop-rules-for-classes-of-periodic-points`), their equidistribution
 ({prf:ref}`thm-equidistribution-of-classes`), and the signed zeta function with classes ({prf:ref}`thm-zeta-function-with-classes`); and
-examples ({prf:ref}`ex-periodic-points-of-the-cat-map` and {prf:ref}`ex-periodic-points-of-toral-endomorphisms`).
+examples ({prf:ref}`ex-periodic-points-of-the-cat-map` and {prf:ref}`ex-periodic-points-of-toral-endomorphisms`). The entropy of toral
+endomorphisms is the topic of [](#sec-entropy-of-toral-endomorphisms).
 
 **Conventions.** The notation is that of [](#sec-toral-endomorphisms): the torus $\mathbb{T}^d$ with $d\in\mathbb{N}$, the projection
 $\pi\colon\mathbb{R}^d\to\mathbb{T}^d$, the function $\|u\|$ on $\mathbb{T}^d$ and the maximum norm $\|x\|$ on $\mathbb{R}^d$, and the toral
@@ -162,7 +163,8 @@ $$
 $$
 
 where $\mu_1,\dots,\mu_d$ are the eigenvalues of $A$ with multiplicities. For if $|\mu|<1$, then $\log|1-\mu^n|\to0$, and if $|\mu|>1$, then
-$\frac1n\log|1-\mu^n|=\log|\mu|+\frac1n\log|1-\mu^{-n}|\to\log|\mu|$.
+$\frac1n\log|1-\mu^n|=\log|\mu|+\frac1n\log|1-\mu^{-n}|\to\log|\mu|$. The limit is the topological entropy of $T_A$ (see
+{prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`(2)).
 
 (sec-pt-zeta)=
 ## The zeta function
@@ -310,7 +312,7 @@ $\sigma\operatorname{tr}A=|\operatorname{tr}A|$.
 (sec-pt-matrices)=
 ## Matrices with eigenvalues inside and outside the unit disc
 
-The following lemmas on linear maps are used below for the expansiveness.
+The following lemmas on linear maps are used below for the expansiveness, and on [](#sec-entropy-of-toral-endomorphisms) for the entropy.
 
 :::{prf:lemma} Splitting by the eigenvalues
 :label: lem-splitting-by-the-eigenvalues

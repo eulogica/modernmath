@@ -4586,3 +4586,1331 @@ prop:entropy-metric:
       𝓝[>] 0. The number r_n(ε, K) is coverMincard for the relation dist p.1 p.2 ≤ ε. The supremum over the compact subsets is not
       defined there.
     checked: 2026-12-28
+
+# Toral endomorphisms and the periodic points of toral automorphisms (pages 63 and 64, 28 December 2026).
+
+# 63-toral-endomorphisms
+
+def:torus:
+  - decl: UnitAddTorus
+    match: definition
+    note: >-
+      UnitAddTorus ι is the type of the functions from ι to ℝ/ℤ, for any type ι; the page takes ι = {1, …,
+      d}. The projection π is written x ↦ fun i ↦ (x i : UnitAddCircle). For a finite ι the norm is the
+      maximum of the norms of the coordinates, which is ‖u‖ here, and the measure volume is the product of
+      the measures of the circles, which is λ.
+    checked: 2026-12-28
+
+prop:properties-of-the-torus:
+  - decl: UnitAddTorus.measurePreserving_equivPiIoc
+    match: partial
+    note: >-
+      The bijection of the torus onto the product of the intervals (a_i, a_i + 1] that inverts π preserves
+      the measure. This is the second claim of (3) in terms of the inverse map.
+    checked: 2026-12-28
+  - decl: [TauCeti.UnitAddTorus.isOpenQuotientMap_coe, TauCeti.UnitAddTorus.coe_eq_coe_iff,
+      TauCeti.norm_coe_unitAddTorus_lt, UnitAddTorus.norm_coe_pi_of_abs_le,
+      UnitAddTorus.exists_coe_pi_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the claim of (1) on π: the projection of ℝ^d onto the torus is continuous, open,
+      and surjective, and two points have the same image if and only if they differ by an integer vector.
+      The other three are the claims of (2) on the norm: ‖π(x)‖ < r if ‖x‖ < r, that is, ‖π(x)‖ ≤ ‖x‖;
+      equality if no coordinate of x has an absolute value greater than 1/2; and the existence of x with
+      π(x) = u and ‖x‖ = ‖u‖ ≤ 1/2. Compactness, the countable base, and the claims on the metric are not
+      among them.
+    checked: 2026-12-28
+
+def:toral-endomorphism:
+  - decl: [Matrix.smulVecHom, TauCeti.toralEndomorphism, TauCeti.toralAutomorphism]
+    source: tauceti
+    match: definition
+    note: >-
+      The first is the homomorphism of tori: for a matrix A with integer entries and M = ℝ/ℤ, the
+      continuous homomorphism x ↦ (k ↦ ∑ᵢ A k i • x i) from ι → M to κ → M. It is defined for matrices
+      over any R that acts on a topological commutative monoid M by continuous additive maps. The second
+      is the case of a square matrix. The third is defined for a matrix whose determinant is a unit of ℤ,
+      as an isomorphism of topological groups; by Proposition~\ref{prop:toral-automorphisms} these are the
+      bijective toral endomorphisms.
+    checked: 2026-12-28
+
+prop:rules-for-toral-endomorphisms:
+  - decl: [Matrix.smulVecHom_coe_pi, Matrix.smulVecHom_mul, Matrix.smulVecHom_one,
+      Matrix.iterate_smulVecHom, Matrix.smulVecHom_sub_apply, TauCeti.toralEndomorphism_coe_pi,
+      TauCeti.toralEndomorphism_mul, TauCeti.toralEndomorphism_one, TauCeti.iterate_toralEndomorphism]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the formula in (1), for the circles K/pℤ, where p is an element of a ring K whose
+      additive group is a topological group; that the map is a continuous homomorphism is a part of the
+      definition. The next three are (2), for an R-module with continuous operations in place of ℝ/ℤ. The
+      fifth says that the map of A − B is the difference of the maps of A and B. This gives (3): its case
+      of the matrices A + B and B is the first equation, and its case of the matrices 1 and A is the
+      second one. The last four are (1) and (2) for square matrices and the unit torus.
+    checked: 2026-12-28
+
+thm:continuous-homomorphisms-of-tori:
+  - decl: [TauCeti.circleProductCharacter_surjective, TauCeti.circleProductCharacter_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      This is the case m = 1, in multiplicative form: every continuous homomorphism of ι → Circle into
+      Circle, for a finite ι, is the map z ↦ ∏ᵢ z i ^ m i for exactly one integer vector m. Circle is the
+      group of the complex numbers of absolute value 1, which is isomorphic to ℝ/ℤ. The theorem follows
+      from this case, applied to each of the coordinates of φ, which gives the rows of A.
+    checked: 2026-12-28
+
+thm:kernel-of-a-toral-endomorphism:
+  - decl: [Matrix.quotientRangeEquivKerSmulVecHom, Matrix.coe_quotientRangeEquivKerSmulVecHom_mk,
+      Matrix.natCard_ker_smulVecHom]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the isomorphism of ℤ^d/Aℤ^d onto the kernel, the second one the formula for it, and the
+      third one the number of elements. They hold for the circles K/pℤ with p ≠ 0, where K is a field of
+      characteristic 0 with a topology for which its additive group is a topological group, and there the
+      class of v is mapped to the class of A⁻¹(pv). The page has K = ℝ and p = 1. A.smulVecHom is the
+      action of the matrix A on ι → K/pℤ, and toralEndomorphism is defined by it.
+    checked: 2026-12-28
+
+cor:number-of-points-in-the-kernel:
+  - decl: [TauCeti.natCard_ker_toralEndomorphism, TauCeti.finite_ker_toralEndomorphism_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Nat.card is 0 for an infinite set, and so the first formula holds for every A.
+    checked: 2026-12-28
+
+prop:surjective-toral-endomorphisms:
+  - decl: TauCeti.toralEndomorphism_surjective
+    source: tauceti
+    match: partial
+    note: >-
+      This is the implication from det A ≠ 0 to the surjectivity. The other one is not stated. It follows
+      from two declarations: a surjective T_A preserves the Haar measure, since it is a continuous
+      homomorphism of a compact group onto itself (AddMonoidHom.measurePreserving in Mathlib), and so det
+      A ≠ 0 (TauCeti.measurePreserving_toralEndomorphism_iff).
+    checked: 2026-12-28
+
+prop:toral-automorphisms:
+  - decl: [TauCeti.toralAutomorphism, TauCeti.coe_toralAutomorphism, TauCeti.coe_toralAutomorphism_symm,
+      TauCeti.toralEndomorphism_injective, TauCeti.natCard_ker_toralEndomorphism]
+    source: tauceti
+    match: general
+    note: >-
+      If det A is a unit of ℤ, that is, if det A = ±1, then the toral endomorphism of A is an isomorphism
+      of topological groups, and its inverse is that of the integer matrix A⁻¹. These are the first three;
+      the fourth is the injectivity alone. The last one says that the kernel has |det A| elements, with 0
+      for an infinite set. If T_A is bijective, its kernel has one element, and so |det A| = 1.
+    checked: 2026-12-28
+
+thm:toral-endomorphisms-and-haar-measure:
+  - decl: TauCeti.measurePreserving_toralEndomorphism_iff
+    source: tauceti
+    match: same
+    note: >-
+      The measure volume on UnitAddTorus ι is the Haar measure of total mass 1.
+    checked: 2026-12-28
+
+def:characters-of-the-torus:
+  - decl: [UnitAddTorus.mFourier, UnitAddTorus.mFourierCoeff]
+    match: definition
+    note: >-
+      mFourier n is defined as the product of the functions x ↦ exp(2πi n_j x_j). The Fourier coefficients
+      are defined for all functions with values in a complex normed space, as the integral of e₋ₙ(x) f(x)
+      for the product of the Haar measures of total mass 1 on the circles; for a function that is not
+      integrable the value is 0.
+    checked: 2026-12-28
+  - decl: TauCeti.UnitAddTorus.mFourier_coe_apply
+    source: tauceti
+    match: definition
+    note: >-
+      This is the formula by which the page defines eₙ: its value at π(x) is exp(2πi ⟨n, x⟩).
+    checked: 2026-12-28
+
+prop:rules-for-the-characters-of-the-torus:
+  - decl: [UnitAddTorus.mFourier_add, UnitAddTorus.mFourier_neg, UnitAddTorus.mFourier_zero,
+      UnitAddTorus.mFourier_norm, UnitAddTorus.orthonormal_mFourier]
+    match: partial
+    note: >-
+      The first three are the rules for the index in (1). The fourth one says that the supremum norm of eₙ
+      is 1. The last one contains (2), as the inner products of eₙ and e₀. The additivity in the point is
+      not among them.
+    checked: 2026-12-28
+  - decl: [UnitAddTorus.mFourier_apply_add, UnitAddTorus.norm_mFourier_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the additivity in the point and |eₙ| = 1 at every point, in (1). Together with the link to
+      Mathlib this is the whole proposition; that eₙ is continuous is a part of the definition of
+      mFourier.
+    checked: 2026-12-28
+
+prop:characters-and-homomorphisms-of-tori:
+  - decl: Matrix.mFourier_smulVecHom
+    source: tauceti
+    match: same
+    note: >-
+      A.smulVecHom UnitAddCircle is the homomorphism of tori of the matrix A, which may be rectangular.
+      The declaration gives the values of both sides at every point.
+    checked: 2026-12-28
+
+thm:fourier-series-on-the-torus:
+  - decl: [UnitAddTorus.mFourierBasis, UnitAddTorus.coe_mFourierBasis, UnitAddTorus.mFourierBasis_repr,
+      UnitAddTorus.hasSum_mFourier_series_L2, UnitAddTorus.hasSum_sq_mFourierCoeff]
+    match: same
+    note: >-
+      The first three say that the functions eₙ form a Hilbert basis and that the coordinates are the
+      Fourier coefficients, and the last two are the two formulas. The measure is the product of the Haar
+      measures of total mass 1 on the circles, which is λ.
+    checked: 2026-12-28
+
+prop:fourier-coefficients-and-toral-endomorphisms:
+  - decl: TauCeti.mFourierCoeff_comp_toralEndomorphism
+    source: tauceti
+    match: general
+    note: >-
+      The function f has values in a complex normed space and is only assumed to be almost everywhere
+      strongly measurable.
+    checked: 2026-12-28
+
+cor:fourier-coefficients-of-invariant-functions:
+  - decl: [TauCeti.mFourierCoeff_iterate_transpose_mulVec_of_comp_eq,
+      TauCeti.mFourierCoeff_transpose_mulVec_of_comp_eq]
+    source: tauceti
+    match: general
+    note: >-
+      The second one is the case k = 1. As in
+      Proposition~\ref{prop:fourier-coefficients-and-toral-endomorphisms}, f has values in a complex
+      normed space and is only assumed to be almost everywhere strongly measurable.
+    checked: 2026-12-28
+
+thm:ergodicity-and-orbits-of-characters:
+  - decl: TauCeti.ergodic_toralEndomorphism_iff
+    source: tauceti
+    match: same
+    note: >-
+      The two implications are the declarations ergodic_toralEndomorphism_of_forall_infinite and
+      not_ergodic_toralEndomorphism_of_finite. Ergodic contains the invariance of the measure, as in
+      Definition~\ref{def:ergodic-map}.
+    checked: 2026-12-28
+
+lem:fixed-vectors-of-powers-of-integer-matrices:
+  - decl: [Matrix.exists_ne_zero_pow_mulVec_eq_self_iff,
+      Matrix.exists_ne_zero_mulVec_eq_self_iff_det_one_sub_eq_zero]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the equivalence of (a) and (b), and the second one, for the matrix A^p, that of (a) and
+      (c). The entries of the matrix are in an integral domain R that is contained in an algebraically
+      closed field K of any characteristic; for the second one no field is needed.
+    checked: 2026-12-28
+
+lem:finite-orbits-of-integer-matrices:
+  - decl: Matrix.exists_ne_zero_finite_orbit_mulVec_iff
+    source: tauceti
+    match: general
+    note: >-
+      The matrix has its entries in an integral domain R that is contained in an algebraically closed
+      field K of any characteristic. The eigenvalues are the elements of the spectrum over K, and a root
+      of unity is an element μ with μ^p = 1 for some p > 0.
+    checked: 2026-12-28
+
+thm:ergodic-toral-endomorphisms:
+  - decl: TauCeti.ergodic_toralEndomorphism_iff_forall_pow_ne_one
+    source: tauceti
+    match: same
+    note: >-
+      The eigenvalues are the elements of the spectrum of the matrix over K, and that μ is not a root of
+      unity is written as μ^p ≠ 1 for all p > 0.
+    checked: 2026-12-28
+
+cor:ergodicity-and-determinants:
+  - decl: TauCeti.ergodic_toralEndomorphism_iff_det_one_sub_pow_ne_zero
+    source: tauceti
+    match: same
+    note: >-
+      The two conditions on the determinants are those of the corollary, for all p > 0.
+    checked: 2026-12-28
+
+thm:ergodic-affine-maps-of-tori:
+  - decl: [AddCircle.ergodic_zsmul_add, AddCircle.ergodic_add_right]
+    match: partial
+    note: >-
+      These are cases of dimension 1, for a circle of any length: the first one says that x ↦ nx + b is
+      ergodic if |n| ≥ 2, and the second one that x ↦ x + b is ergodic if and only if b has infinite
+      order.
+    checked: 2026-12-28
+  - decl: TauCeti.ergodic_toralEndomorphism_iff_forall_pow_ne_one
+    source: tauceti
+    match: partial
+    note: >-
+      This is the case b = 0, in which (b) and (c) together say that no eigenvalue is a root of unity.
+    checked: 2026-12-28
+
+lem:circles-of-different-lengths:
+  - decl: [AddCircle.equivAddCircle, AddCircle.homeomorphAddCircle]
+    match: partial
+    note: >-
+      The first is ψ as an isomorphism of groups and the second one as a homeomorphism, for two circles
+      K/pℤ and K/qℤ with p, q ≠ 0; the page has q = 1. The claims on the measures and on ergodic maps are
+      not among them.
+    checked: 2026-12-28
+
+cor:affine-maps-of-the-circle:
+  - decl: AddCircle.ergodic_zsmul_add
+    match: same
+    note: >-
+      AddCircle T is ℝ/Tℤ with T > 0, and volume is the Haar measure of total mass T. The case b = 0 is
+      AddCircle.ergodic_zsmul, and the declarations ergodic_nsmul and ergodic_nsmul_add are the cases of a
+      natural number n.
+    checked: 2026-12-28
+
+cor:ergodic-rotations-of-circles:
+  - decl: [AddCircle.ergodic_add_left, AddCircle.ergodic_add_right, AddCircle.denseRange_zsmul_iff,
+      AddCircle.denseRange_zsmul_coe_iff]
+    match: general
+    note: >-
+      The first two are the condition by the order, for the maps x ↦ a + x and x ↦ x + a of ℝ/pℤ; the
+      order addOrderOf a is 0 if a has infinite order. The last two say that the multiples of a are dense
+      in ℝ/pℤ if and only if a has infinite order, and if and only if a/p is irrational. So these two
+      conditions are equivalent.
+    checked: 2026-12-28
+  - decl: [AddCircle.ergodic_add_left_coe_iff, AddCircle.ergodic_vadd_iff,
+      AddCircle.addOrderOf_coe_eq_zero_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the condition that a/p is irrational; in the second one the translation is written
+      as the action of ℝ on ℝ/pℤ. The last one is the equivalence of this condition and the infinite
+      order.
+    checked: 2026-12-28
+
+thm:sets-almost-invariant-under-finite-rotations:
+  - decl: AddCircle.ae_empty_or_univ_of_tendsto_addOrderOf_sq_volume_symmDiff_zero
+    match: partial
+    note: >-
+      The declaration has the factor n_j² in place of n_j in the hypothesis, and so it assumes more. In
+      another respect it is more general: the sequence is replaced by a family of elements with a filter
+      different from the trivial one, along which the orders tend to infinity. NullMeasurableSet is the
+      property of belonging to the σ-algebra of the completion. The measure volume is the Haar measure of
+      total mass p.
+    checked: 2026-12-28
+
+cor:sets-invariant-under-finite-rotations:
+  - decl: AddCircle.ae_empty_or_univ_of_forall_vadd_ae_eq_self
+    match: general
+    note: >-
+      Here, too, the elements form a family with a filter along which the orders tend to infinity. If
+      there are elements of arbitrarily large finite order, some sequence of them has this property.
+    checked: 2026-12-28
+
+def:cat-map:
+  - decl: [TauCeti.catMap, TauCeti.catMapUnit]
+    source: tauceti
+    match: definition
+    note: >-
+      These are the matrix P, as an integer matrix and as an element of GL(2, ℤ). The map is the toral
+      endomorphism of P, and also the action of the second one on the functions from {0, 1} to a circle.
+    checked: 2026-12-28
+
+ex:cat-map:
+  - decl: [TauCeti.catMapUnit, TauCeti.det_catMap, TauCeti.charpolyRev_catMap,
+      TauCeti.norm_ne_one_of_mem_aroots_catMap, TauCeti.ergodic_toralEndomorphism_catMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first contains the inverse matrix, with the rows (1, −1) and (−1, 2). The next two are the
+      determinant and the reversed characteristic polynomial 1 − 3X + X², the fourth one says that no
+      eigenvalue has the absolute value 1, and the last one is the ergodicity. The values of the
+      eigenvalues are not among them.
+    checked: 2026-12-28
+
+ex:toral-endomorphisms:
+  - decl: [TauCeti.measurePreserving_toralEndomorphism_two_zero_zero_one,
+      TauCeti.not_injective_toralEndomorphism_two_zero_zero_one,
+      TauCeti.not_ergodic_toralEndomorphism_swap, TauCeti.toralEndomorphism_swap_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1) without the claim that the map is not ergodic. The third one is the last claim
+      of (2), on the exchange of the coordinates, and the fourth one is the formula for this map. The
+      quarter turn, (3), and (4) are not among them.
+    checked: 2026-12-28
+
+# 64-periodic-points-of-toral-automorphisms
+
+prop:periodic-points-as-a-kernel:
+  - decl: TauCeti.fixedPoints_iterate_toralEndomorphism
+    source: tauceti
+    match: same
+    note: >-
+      The points of period n are the fixed points of the n-th iterate.
+    checked: 2026-12-28
+
+thm:number-of-periodic-points-of-toral-endomorphisms:
+  - decl: [TauCeti.natCard_fixedPoints_iterate_toralEndomorphism,
+      TauCeti.finite_fixedPoints_iterate_toralEndomorphism_iff]
+    source: tauceti
+    match: same
+    note: >-
+      Nat.card is 0 for an infinite set, and so the first formula holds for every A and n.
+    checked: 2026-12-28
+  - decl: [AddCircle.nat_card_fixedPoints_generalLinearGroup_smul,
+      AddCircle.finite_ptsOfPeriod_generalLinearGroup_smul_iff]
+    source: tauceti
+    match: related
+    note: >-
+      These are the same facts for an invertible integer matrix that acts on a power of the circle ℝ/pℤ;
+      the first one is for n = 1.
+    checked: 2026-12-28
+
+prop:order-of-periodic-points:
+  - decl: [TauCeti.addOrderOf_dvd_natAbs_det_of_isPeriodicPt_toralEndomorphism,
+      TauCeti.isOfFinAddOrder_of_mem_periodicPts_toralEndomorphism]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the whole proposition: the order of u, which is 0 if it is infinite, divides the
+      absolute value of det(1 − Aⁿ). This means that det(1 − Aⁿ) u = 0, and if the determinant is not 0,
+      then the order is not 0. The second one is for all periods at once: if det(1 − Aⁿ) ≠ 0 for every n >
+      0, then every periodic point has finite order.
+    checked: 2026-12-28
+
+prop:orbits-of-points-of-finite-order:
+  - decl: TauCeti.mem_periodicPts_toralEndomorphism_of_isOfFinAddOrder
+    source: tauceti
+    match: partial
+    note: >-
+      This is the case of (2) in which the determinant is 1 or −1, for elements of any finite order; see
+      Corollary~\ref{cor:points-of-finite-order-and-toral-automorphisms}.
+    checked: 2026-12-28
+
+cor:points-of-finite-order-and-toral-automorphisms:
+  - decl: TauCeti.mem_periodicPts_toralEndomorphism_of_isOfFinAddOrder
+    source: tauceti
+    match: same
+    note: >-
+      That the determinant is 1 or −1 is written as IsUnit A.det.
+    checked: 2026-12-28
+
+thm:periodic-points-of-toral-automorphisms:
+  - decl: TauCeti.mem_periodicPts_toralEndomorphism_iff_isOfFinAddOrder
+    source: tauceti
+    match: same
+    note: >-
+      That the determinant is 1 or −1 is written as IsUnit A.det. The description of the points of finite
+      order by rational coordinates, in the text after the theorem, is for the circle
+      AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div in Mathlib.
+    checked: 2026-12-28
+  - decl: TauCeti.exists_isOfFinAddOrder_notMem_periodicPts_toralEndomorphism_two
+    source: tauceti
+    match: related
+    note: >-
+      This is the example in the text after the theorem: for the map u ↦ 2u of the circle some point of
+      finite order is not periodic.
+    checked: 2026-12-28
+
+lem:signs-of-determinants:
+  - decl: [Matrix.det_one_sub_pow_neg_of_two_lt_trace, Matrix.det_one_sub_pow_neg_of_trace_lt_neg_two,
+      Matrix.det_one_sub_pow_pos_of_trace_lt_neg_two]
+    source: tauceti
+    match: partial
+    note: >-
+      These are cases of matrices with two rows and the determinant 1, over an ordered commutative ring.
+      If tr A > 2, then a = 1 and b = 0, and det(1 − Aⁿ) is negative for every n ≠ 0. If tr A < −2, then a
+      = 0 and b = 1, and det(1 − Aⁿ) is negative for the even n ≠ 0 and positive for the odd n.
+    checked: 2026-12-28
+
+prop:signed-zeta-function:
+  - decl: [LinearMap.sum_neg_one_pow_mul_trace_exteriorPower_map,
+      LinearMap.subst_exp_eq_prod_odd_mul_inv, LinearMap.subst_exp_mul_prod_even_eq_prod_odd]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the formula ∑ₖ (−1)ᵏ tr(Λᵏf) = det(1 − f) for an endomorphism f of a finite free module
+      over a commutative ring. For f = Aⁿ it is the first formula, since Λᵏ(Aⁿ) = (ΛᵏA)ⁿ. The second one
+      is the product formula for the exponential of the alternating sums of the traces of the powers of
+      endomorphisms f₀, f₁, … of vector spaces of finite dimension over a field of characteristic 0. For
+      fₖ = ΛᵏA it is the second formula, by the first one. The third one is the same without denominators,
+      for finite free modules over a commutative ℚ-algebra. The polynomial det(1 − Xf) is written as the
+      reversed characteristic polynomial.
+    checked: 2026-12-28
+
+prop:signed-zeta-function-in-dimension-two:
+  - decl: [Matrix.subst_exp_det_one_sub_pow_mul_fin_two,
+      Matrix.coeff_subst_exp_det_one_sub_pow_fin_two_of_det_eq_one]
+    source: tauceti
+    match: general
+    note: >-
+      These are (1) and (2) for matrices over a commutative ℚ-algebra. charpolyRev is the polynomial det(1
+      − XA), which is 1 − tr(A) X + det(A) X² here. The second one gives the coefficients of the powers Xⁿ
+      with n ≠ 0; the constant coefficient of the exponential of a series without constant term is 1.
+    checked: 2026-12-28
+  - decl: [AddCircle.finsum_sign_det_id_sub_fixedPointDerivative_iterate_generalLinearGroup_smul,
+      AddCircle.subst_exp_finsum_sign_det_id_sub_fixedPointDerivative_iterate_generalLinearGroup_smul_mul,
+      AddCircle.coeff_subst_exp_finsum_sign_det_id_sub_fixedPointDerivative_iterate_generalLinearGroup_smul]
+    source: tauceti
+    match: related
+    note: >-
+      The first says, in every dimension and for an invertible integer matrix A, that the sum of the signs
+      of det(1 − D) over the fixed points of the n-th iterate, where D is the derivative of the iterate at
+      the point, is det(1 − Aⁿ), as in the text before Definition~\ref{def:signed-zeta-function}. If there
+      are infinitely many fixed points, all these signs are 0. The other two are (1) and (2) for the
+      signed counts of the periodic points of the torus of dimension 2.
+    checked: 2026-12-28
+
+def:class-of-a-periodic-point:
+  - decl: [Matrix.torsionLabel, Matrix.torsionLabel_coe_pi,
+      Matrix.torsionLabel_quotientRangeEquivKerSmulVecHom]
+    source: tauceti
+    match: definition
+    note: >-
+      The class is defined as a homomorphism on the kernel of 1 − Aⁿ on (K/pℤ)^d, by the isomorphism of
+      this kernel with ℤ^d/(1 − Aⁿ)ℤ^d. Here p ≠ 0, and K is a field of characteristic 0 with a topology
+      for which its additive group is a topological group. The second declaration is the formula by which
+      the page defines the class: if (1 − Aⁿ)t = pv with an integer vector v, then the class of the image
+      of t is the class of v.
+    checked: 2026-12-28
+
+prop:rules-for-classes-of-periodic-points:
+  - decl: [Matrix.torsionLabel_surjective, Matrix.torsionLabel_smulVecHom, Matrix.torsionLabel_mul]
+    source: tauceti
+    match: general
+    note: >-
+      These are (1), (2), and (3), in the generality of the link at
+      Definition~\ref{def:class-of-a-periodic-point}. That the class is a homomorphism is a part of the
+      definition.
+    checked: 2026-12-28
+
+thm:equidistribution-of-classes:
+  - decl: [Matrix.natCard_preimage_torsionLabel, Matrix.finsum_comp_torsionLabel]
+    source: tauceti
+    match: general
+    note: >-
+      The second one is the formula for sums of functions of the class in the text after the theorem. Both
+      hold in the generality of the link at Definition~\ref{def:class-of-a-periodic-point}.
+    checked: 2026-12-28
+
+thm:zeta-function-with-classes:
+  - decl: [AddCircle.orbitZeta_torsionLabel_eq, AddCircle.coeff_orbitZeta_torsionLabel]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the two claims for an invertible integer matrix A, over any commutative ℚ-algebra in place
+      of ℚ. The left-hand side is the exponential of the sum over the periodic orbits in the text after
+      the theorem, for representatives x i of the orbits that are given with their minimal periods d i. It
+      is an element of a Novikov ring whose exponents are the pairs of a class and an integer, where the
+      page has formal power series over the group ring. Matrices with a determinant other than ±1, and the
+      sum over the points of each period, are not in the statements.
+    checked: 2026-12-28
+
+lem:splitting-by-the-eigenvalues:
+  - decl: LinearMap.exists_isCompl_restrict_aroots_norm_le_one
+    source: tauceti
+    match: general
+    note: >-
+      The declaration is for an endomorphism of a real vector space of finite dimension. The eigenvalues
+      with multiplicities are the multiset of the complex zeros of the characteristic polynomial.
+    checked: 2026-12-28
+
+lem:growth-of-powers:
+  - decl: LinearMap.exists_norm_pow_apply_le_of_aroots
+    source: tauceti
+    match: same
+    note: >-
+      The eigenvalues are the complex zeros of the characteristic polynomial.
+    checked: 2026-12-28
+
+lem:bounded-orbits-of-matrices:
+  - decl: [LinearMap.eq_zero_of_forall_norm_pow_apply_le_of_one_lt_aroots,
+      LinearMap.eq_zero_of_forall_norm_pow_apply_le_of_hyperbolic]
+    source: tauceti
+    match: general
+    note: >-
+      These are (1) and (2) for endomorphisms of real normed spaces of finite dimension. In the second one
+      the inverse is a map g with fg = 1, and the powers of f and those of g are bounded at the vector.
+    checked: 2026-12-28
+
+thm:expanding-toral-endomorphisms:
+  - decl: TauCeti.exists_isPositivelyExpansive_toralEndomorphism
+    source: tauceti
+    match: same
+    note: >-
+      The declaration gives a positive constant for the metric ‖u − v‖, which is equivalent to the
+      definition by Proposition~\ref{prop:expansive-constants}(1). The eigenvalues are the complex zeros
+      of the characteristic polynomial.
+    checked: 2026-12-28
+
+thm:hyperbolic-toral-automorphisms-are-expansive:
+  - decl: TauCeti.exists_isExpansive_toralAutomorphism
+    source: tauceti
+    match: same
+    note: >-
+      The declaration gives a positive constant for the metric ‖u − v‖, which is equivalent to the
+      definition by Proposition~\ref{prop:expansive-constants}(1). That the determinant is 1 or −1 is
+      written as IsUnit A.det.
+    checked: 2026-12-28
+
+ex:periodic-points-of-the-cat-map:
+  - decl: [TauCeti.nat_card_fixedPoints_iterate_catMapUnit_smul, TauCeti.det_one_sub_catMap_pow,
+      TauCeti.det_one_sub_catMap_pow_neg,
+      TauCeti.natCard_fixedPoints_iterate_two_toralEndomorphism_catMap,
+      TauCeti.exists_minimalPeriod_catMapUnit_smul_eq_two,
+      TauCeti.subst_exp_two_sub_trace_catMap_pow,
+      TauCeti.mem_periodicPts_toralEndomorphism_catMap_iff,
+      TauCeti.ToralExpansiveExamples.not_isPositivelyExpansive_toralEndomorphism_catMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are (1), except for the numbers in the case n ≤ 4: the number of the points of
+      period n is the absolute value of 2 − tr(Pⁿ), also for a circle of another length; 2 − tr(Pⁿ) is
+      equal to det(1 − Pⁿ); and it is negative for n ≠ 0. The fourth one says that there are 5 points of
+      period 2, and the fifth one that some point has the minimal period 2. The sixth one is the signed
+      zeta function in (3). The last two are in (4): the periodic points are the points of finite order,
+      and the map is not positively expansive with any positive constant. The coordinates in (2), the zeta
+      function without signs, and the expansiveness, which is a case of
+      Theorem~\ref{thm:hyperbolic-toral-automorphisms-are-expansive}, are not among them.
+    checked: 2026-12-28
+
+# The entropy of shifts and of toral endomorphisms (pages 62 and 68, 28 December 2026).
+
+# Links of batch C4 (page 62-entropy-of-shifts), for formal/links/37-dynamical-systems.yaml. Each declaration was read at Tau Ceti f98bd9c3 and
+# Mathlib 9a422c5b against the statement on 28 December 2026. The last entry is for page 44: its label has an entry already, to which it is added.
+# In all of them coverEntropy T F is h(T, F) and coverEntropyInf T F is h⁻(T, F), with values in EReal; SymbolicDynamics.FullShift.shift g is σ_g in
+# additive notation, (shift g x) h = x (g + h); the alphabet α carries DiscreteUniformity; ENNReal.log 0 = ⊥.
+# The entries of links-with-proposals.yaml are taken over here; that file is not to be integrated again.
+
+# 62-entropy-of-shifts
+
+def:agreement-relation:
+  - decl: TauCeti.agreeOn
+    source: tauceti
+    match: definition
+    note: >-
+      agreeOn S is E_S, for an arbitrary set S of indices, as a set of pairs of functions G → α.
+    checked: 2026-12-28
+
+prop:agreement-relations:
+  - decl: [TauCeti.agreeOn_anti, TauCeti.isSymm_agreeOn, TauCeti.extendWord, TauCeti.extendWord_of_mem,
+      TauCeti.extendWord_mem_agreeOn_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the last claim of (1) and the symmetry of E_S. The others are (2) for a finite set S and a
+      nonempty alphabet: extendWord S w extends a map w on S by a fixed letter, its restriction to S is w, and two
+      such extensions agree on S exactly when the maps are equal. Transitivity, the formula for the union of two sets,
+      and (2) for an infinite set S are not stated.
+    checked: 2026-12-28
+
+prop:agreement-and-product-uniformity:
+  - decl: Pi.hasBasis_uniformity_of_discreteUniformity
+    source: tauceti
+    match: same
+    note: >-
+      The spaces may depend on the index, as in the proposition. The statement is that the relations E_S, for the finite sets S of
+      indices, are a basis of the filter of the entourages of the product.
+    checked: 2026-12-28
+
+prop:agreement-and-shift-maps:
+  - decl: TauCeti.dynEntourage_shift_agreeOn
+    source: tauceti
+    match: same
+    note: >-
+      The index type is an AddMonoidWithOne, that is, an additive monoid with a distinguished element 1, which need not be commutative.
+      This element is g, and the multiple (k : G) of it is g^k in the multiplicative notation of the page. S is any set.
+    checked: 2026-12-28
+  - decl: [TauCeti.dynEntourage_shift_agreeOn_singleton_zero, TauCeti.agreeOn_window_subset_dynEntourage_shift]
+    source: tauceti
+    match: partial
+    note: >-
+      The case S = {0}, and an inclusion for a set S that is contained in an interval of c consecutive positions, for which agreement on
+      n + c consecutive positions suffices. The text after the proposition has the equation for an interval, with n + c − 1 positions.
+    checked: 2026-12-28
+
+prop:covers-and-numbers-of-patterns:
+  - decl: [TauCeti.coverMincard_shift_le_languageCount, TauCeti.languageCount_le_coverMincard_shift]
+    source: tauceti
+    match: partial
+    note: >-
+      Two inequalities for a set F of one-sided sequences and the shift. If S ⊆ {0, …, c − 1} and the alphabet is
+      finite, then the least number of elements of a dynamical cover is at most the number of the words of length n +
+      c. For S = {0} and any alphabet it is at least the number of the words of length n, where languageCount F n is 0
+      if there are infinitely many of them. The equality with the number of patterns, nets, and other monoids are not
+      stated.
+    checked: 2026-12-28
+
+thm:entropy-and-numbers-of-words:
+  - decl: TauCeti.coverEntropy_shift_nat_eq_expGrowthSup
+    source: tauceti
+    match: same
+    note: >-
+      F is any set of functions ℕ → α, and α is finite and may be empty. languageCount F n is the number of the words of length n, and
+      expGrowthSup u is the upper limit of log(u n)/n in EReal.
+    checked: 2026-12-28
+
+prop:entropy-of-two-sided-sequences:
+  - decl: [TauCeti.uniformContinuous_restrictNat, TauCeti.semiconj_restrictNat]
+    source: tauceti
+    match: related
+    note: >-
+      restrictNat c is the map ρ_c from two-sided to one-sided sequences. That it is uniformly continuous and commutes with the shifts
+      gives the inequality h(σ, ρ_0(F)) ≤ h(σ, F). The equality and the lower limits are not stated for arbitrary sets.
+    checked: 2026-12-28
+
+thm:entropy-of-subshifts:
+  - decl: [Dynamics.coverEntropyInf_eq_coverEntropy, Dynamics.coverEntropy_nonneg, Dynamics.coverEntropy_empty]
+    match: partial
+    note: >-
+      General facts on a map T of a uniform space: h⁻(T, F) = h(T, F) for every set F that T maps into itself, h(T, F)
+      ≥ 0 if F is not empty, and h(T, ∅) = ⊥. They apply to one-sided and to two-sided sequences.
+    checked: 2026-12-28
+  - decl: TauCeti.coverEntropy_shift_nat_eq_expGrowthSup
+    source: tauceti
+    match: partial
+    note: >-
+      For one-sided sequences the entropy is the upper limit of the numbers log|W_n(X)|/n. That they converge to their
+      infimum, the bound log|A|, and the case of two-sided sequences are not stated.
+    checked: 2026-12-28
+
+thm:entropy-of-full-shifts:
+  - decl: [TauCeti.coverEntropy_shift_nat, TauCeti.coverEntropyInf_shift_nat, TauCeti.coverEntropy_shift_int,
+      TauCeti.coverEntropyInf_shift_int]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are for ℕ → α and the others for ℤ → α, with upper and with lower limits. The alphabet is a Fintype and
+      may be empty; then both sides are ⊥.
+    checked: 2026-12-28
+
+prop:entropy-of-shift-maps-of-groups:
+  - decl: TauCeti.coverEntropy_shift_int
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the group ℤ and of its element 1, whose index is 1.
+    checked: 2026-12-28
+
+def:spectral-radius-of-a-matrix:
+  - decl: spectralRadius
+    match: definition
+    note: >-
+      Mathlib defines the spectral radius of an element of an algebra over a normed field 𝕜 as the supremum of ‖k‖
+      over its quasi-spectrum, a number in [0, ∞]. For a complex square matrix and 𝕜 = ℂ the quasi-spectrum consists
+      of the eigenvalues and of 0, so that this number is r(T); it is 0 for an empty index set. For 𝕜 = ℝ only the
+      real eigenvalues of a real matrix count.
+    checked: 2026-12-28
+
+thm:growth-of-powers-of-nonnegative-matrices:
+  - decl: [Matrix.expGrowthSup_sum_pow_mulVec_le, Matrix.log_le_expGrowthInf_sum_pow_mulVec]
+    source: tauceti
+    match: same
+    note: >-
+      The first bounds the upper growth rate of the sums from above by the logarithm of the spectral radius over ℂ,
+      for every real matrix, where a negative sum is replaced by 0. The second bounds the lower growth rate from below
+      by the same number, for nonnegative matrices. Together they say that the limit exists and has this value. The
+      sum of the entries of a power is written as the sum of the entries of its product with the vector of ones. The
+      index set may be empty.
+    checked: 2026-12-28
+  - decl: Matrix.expGrowthSup_sum_pow_mulVec_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The equation for the upper limit, with the spectral radius over ℝ, which has the same value by
+      Theorem~\ref{thm:perron-frobenius-nonnegative}.
+    checked: 2026-12-28
+
+thm:perron-frobenius-nonnegative:
+  - decl: Matrix.exists_mulVec_eq_smul_of_nonneg
+    source: tauceti
+    match: same
+    note: >-
+      There is a real number r ≥ 0 such that spectralRadius ℂ, for T as a complex matrix, is r, and such that Tv = rv
+      for some v ≠ 0 with nonnegative entries. The index type is nonempty. The last sentence of the theorem follows at
+      once.
+    checked: 2026-12-28
+  - decl: Matrix.spectralRadius_real_eq_of_nonneg
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral radius over ℝ, that is, the largest absolute value of a real eigenvalue, is the spectral radius
+      over ℂ.
+    checked: 2026-12-28
+
+cor:positive-eigenvectors:
+  - decl: Matrix.spectralRadius_eq_of_mulVec_eq_smul
+    source: tauceti
+    match: same
+    note: >-
+      The conclusion is spectralRadius ℂ = ENNReal.ofReal r, where r is the number μ. It is not negative, because the
+      entries of Tv are not, and so this is r(T) = μ. For equal sums of the rows take the vector of ones.
+    checked: 2026-12-28
+
+thm:entropy-of-markov-shifts:
+  - decl: [TauCeti.coverEntropy_shift_sftOneSided, TauCeti.coverEntropyInf_shift_sftOneSided,
+      TauCeti.coverEntropy_shift_sftTwoSided, TauCeti.coverEntropyInf_shift_sftTwoSided,
+      Matrix.spectralRadius_real_eq_of_nonneg]
+    source: tauceti
+    match: same
+    note: >-
+      The matrix is given by a relation A : α → α → Bool, and the alphabet may be empty. The first four are the
+      entropies with upper and with lower limits. They have on the right-hand side the logarithm of the spectral radius
+      over ℝ, that is, of the largest absolute value of a real eigenvalue. By the last one this is the spectral radius
+      over ℂ, which is r(T).
+    checked: 2026-12-28
+
+ex:entropy-of-subshifts:
+  - decl: [TauCeti.FiniteTypeEntropyExamples.spectralRadius_goldenMean,
+      TauCeti.FiniteTypeEntropyExamples.sftOneSided_deadEnd]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is r(T) = (1 + √5)/2 in (1), for the spectral radius over ℝ. With
+      Theorem~\ref{thm:entropy-of-markov-shifts} it gives the entropies in (1). The second says that X_T⁺ has only one
+      element for the first matrix in (4). The other claims are not among them.
+    checked: 2026-12-28
+
+thm:entropy-of-the-doubling-map:
+  - decl: TauCeti.coverEntropy_two_nsmul_unitAddCircle
+    source: tauceti
+    match: same
+    note: >-
+      The circle is UnitAddCircle, ℝ/ℤ with its quotient norm, whose metric is that of Proposition~\ref{prop:circle-metric}. The lower
+      bound is proved with the points j/2ⁿ as dynamical nets instead of periodic points.
+    checked: 2026-12-28
+  - decl: TauCeti.coverEntropyInf_two_nsmul_unitAddCircle
+    source: tauceti
+    match: related
+    note: >-
+      The same value for the entropy with lower limits, which is in the text after the theorem.
+    checked: 2026-12-28
+
+cor:number-of-admissible-words:
+  - decl: TauCeti.languageCount_sftOneSided
+    source: tauceti
+    match: related
+    note: >-
+      If every letter has a successor, then the sum of the entries of Tⁿ is the number of the words of length n + 1 of the one-sided
+      topological Markov shift, as the text after the corollary says.
+    checked: 2026-12-28
+
+
+# 68-entropy-of-toral-endomorphisms
+
+prop:bowen-balls-of-endomorphisms:
+  - decl: [AddMonoidHom.dynEntourage_dist_lt_ball_eq_preimage_add,
+      MeasureTheory.Measure.measure_dynEntourage_dist_lt_ball, Dynamics.dynEntourage_dist_lt_ball_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The group is commutative, with the pseudometric ‖x − y‖ of a seminorm; every invariant pseudometric
+      on a commutative group has this form. The first says that y is in the Bowen ball of x if and only if
+      y − x is in that of 0, and the second one that the measures are equal; it does not need the
+      continuity of T. The last one describes the Bowen ball of 0. Groups that are not commutative, and
+      the openness, are not among them.
+    checked: 2026-12-28
+
+prop:nets-covers-and-bowen-balls:
+  - decl: [MeasureTheory.Measure.netMaxcard_dist_lt_toENNReal_le_inv_measure_dynEntourage_ball,
+      MeasureTheory.Measure.coverMincard_dist_lt_two_mul_toENNReal_le_inv_measure_dynEntourage_ball]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the first two inequalities, for commutative groups with the pseudometric ‖x − y‖ of a
+      seminorm. The inequality for the cover with the same radius is not among them.
+    checked: 2026-12-28
+
+prop:entropy-by-bowen-balls:
+  - decl: MeasureTheory.Measure.coverEntropy_le_iSup_expGrowthSup_inv_measure_dynEntourage_ball
+    source: tauceti
+    match: partial
+    note: >-
+      This is the inequality ≤, for commutative groups with the pseudometric ‖x − y‖ of a seminorm.
+      expGrowthSup u is the upper limit of the numbers (1/n) log u(n).
+    checked: 2026-12-28
+
+lem:lower-bound-for-volumes-of-bowen-balls:
+  - decl: [MeasureTheory.Measure.log_inv_det_restrict_le_expGrowthInf_measure_linearBowenBall,
+      LinearMap.exists_isCompl_restrict_aroots_norm_le_one,
+      LinearMap.algebraMap_det_eq_prod_aroots_charpoly,
+      MeasureTheory.Measure.log_inv_det_le_expGrowthInf_measure_linearBowenBall,
+      MeasureTheory.Measure.exists_mul_pow_le_measure_linearBowenBall]
+    source: tauceti
+    match: general
+    note: >-
+      The first three together give the lemma. The first is for any Haar measure on a real normed space of
+      finite dimension: if the space is the direct sum of two invariant subspaces, one with all
+      eigenvalues in the closed unit disc and one with all eigenvalues outside, then the lower limit of
+      the numbers (1/n) log vol(Bₙ) is at least −log |δ|, where δ is the determinant on the second
+      subspace. The second one says that there are such subspaces, and that the eigenvalues on the second
+      one are those outside the closed unit disc, with their multiplicities. By the third one the
+      determinant of an endomorphism is the product of the zeros of its characteristic polynomial, and so
+      |δ| is the number D of the lemma. The fourth one is the same as the first for a map in block form,
+      and the last one is the lower bound for each n, in terms of bounds for the powers on the two
+      summands.
+    checked: 2026-12-28
+
+lem:volumes-of-bowen-balls-of-matrices:
+  - decl: MeasureTheory.Measure.log_inv_det_restrict_le_expGrowthInf_measure_linearBowenBall
+    source: tauceti
+    match: partial
+    note: >-
+      This is the lower bound for the lower limit; see
+      Lemma~\ref{lem:lower-bound-for-volumes-of-bowen-balls}. The upper bound for the volumes is not in
+      it.
+    checked: 2026-12-28
+
+prop:bowen-balls-of-the-torus:
+  - decl: TauCeti.volume_bowenBall_mulVec_le_toralEndomorphism
+    source: tauceti
+    match: same
+    note: >-
+      The two sets are written as the Bowen balls of the point 0, for the metrics ‖x − y‖ on ℝ^d and on
+      the torus; see Dynamics.dynEntourage_dist_lt_ball_zero.
+    checked: 2026-12-28
+
+thm:spectral-bound-for-the-entropy:
+  - decl: TauCeti.coverEntropy_toralEndomorphism_le_sum_log_norm_aroots
+    source: tauceti
+    match: same
+    note: >-
+      coverEntropy, for the whole torus, is the topological entropy of
+      Definition~\ref{def:topological-entropy}, with values in [−∞, ∞]. The sum runs over the complex
+      zeros of the characteristic polynomial of A outside the closed unit disc, with their multiplicities.
+    checked: 2026-12-28
+
+thm:entropy-of-toral-endomorphisms:
+  - decl: TauCeti.coverEntropy_toralEndomorphism_le_sum_log_norm_aroots
+    source: tauceti
+    match: partial
+    note: >-
+      This is the inequality ≤; see Theorem~\ref{thm:spectral-bound-for-the-entropy}. The other one is not
+      in it.
+    checked: 2026-12-28
+
+# Factors and isomorphisms, induced maps, and the Rokhlin lemma (pages 65, 66, and 67, 28 December 2026).
+
+# Factors and isomorphisms modulo null sets, return times and induced maps, and the Rokhlin lemma (pages 65, 66,
+# and 67, 28 December 2026).
+
+# 65-factors-and-isomorphisms
+
+lem:conull-sets-mapped-into-themselves:
+  - decl: MeasureTheory.exists_measurableSet_mapsTo_of_ae
+    source: tauceti
+    match: same
+    note: >-
+      Measurable T and QuasiMeasurePreserving T μ μ together say that T is nonsingular for μ, because
+      QuasiMeasurePreserving asks for measurability only up to a null set. The statement about the points is a
+      predicate p that holds almost everywhere. It need not define a measurable set.
+    checked: 2026-12-28
+
+def:factor-map:
+  - decl: TauCeti.IsFactorMap
+    source: tauceti
+    match: definition
+    note: >-
+      IsFactorMap π T S μ ν says that π is measure-preserving from μ to ν and that π ∘ T = S ∘ π almost
+      everywhere for μ. The maps T and S are arbitrary maps there; the page assumes that they are measurable.
+      The measures are arbitrary, as on the page. A measure-preserving system has no name of its own.
+    checked: 2026-12-28
+
+prop:rules-for-factor-maps:
+  - decl: [TauCeti.IsFactorMap.id, TauCeti.IsFactorMap.comp, TauCeti.IsFactorMap.smul_measure,
+      TauCeti.IsFactorMap.comp_iterate_ae_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are (1), and the third is (2), with c in ℝ≥0∞. The last is the equation of (3),
+      π ∘ Tᵏ = Sᵏ ∘ π almost everywhere, for a map T with QuasiMeasurePreserving T μ μ, which need be
+      measurable only up to a null set. That π is measure-preserving, the other half of (3), is part of the
+      hypothesis.
+    checked: 2026-12-28
+
+prop:factor-maps-defined-almost-everywhere:
+  - decl: MeasureTheory.MeasurePreserving.extend_subtypeVal
+    source: tauceti
+    match: partial
+    note: >-
+      That the map φ of (2) is measure-preserving. A map between two measurable conull sets that preserves the
+      subspace measures is extended there by any measurable map, of which the constant map with the value y₀ is a
+      case. That φ satisfies the equation of a factor map is not stated, and neither is (1).
+    checked: 2026-12-28
+
+thm:factor-maps-on-invariant-sets:
+  - decl: TauCeti.isFactorMap_iff_exists_measurableSet
+    source: tauceti
+    match: same
+    note: >-
+      Measurable T and QuasiMeasurePreserving T μ μ together say that T is nonsingular for μ. The map S need not
+      be measurable there.
+    checked: 2026-12-28
+
+prop:factor-maps-of-products:
+  - decl: [TauCeti.IsFactorMap.prodMap, TauCeti.IsFactorMap.fst, TauCeti.IsFactorMap.snd,
+      TauCeti.IsFactorMap.toUnit]
+    source: tauceti
+    match: same
+    note: >-
+      The first is (1), the next two are (2), and the last is (3), where the space with one point is Unit.
+      That the images ν and ν′ of s-finite measures are s-finite is Mathlib's
+      MeasureTheory.MeasurePreserving.sfinite, which is linked at
+      Proposition~\ref{prop:rules-for-measure-preserving-maps}. For the projection to the first factor the
+      measure μ on this factor is arbitrary, while the page assumes that it is s-finite.
+    checked: 2026-12-28
+
+prop:factor-maps-of-products-with-kernels:
+  - decl: [TauCeti.IsFactorMap.snd_compProd, TauCeti.IsFactorMap.fst_compProd,
+      TauCeti.measurePreserving_compProd_of_ae, TauCeti.measurePreserving_kernel_comp_of_ae]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the two claims of (1), and the last two those of (2). The measure ρ ⊗ₘ κ is the
+      product ρ ⊗ κ of the page, and κ ∘ₘ ρ is the measure κ • ρ, whose value at B is the integral of κ(p)(B)
+      with respect to ρ.
+    checked: 2026-12-28
+
+thm:koopman-operators-of-factors:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢ, MeasureTheory.Lp.coeFn_compMeasurePreserving]
+    match: partial
+    note: >-
+      The map J as a linear isometry for 1 ≤ p ≤ ∞, and its description by representatives: J g = g ∘ φ almost
+      everywhere. The functions have values in any normed module, and φ is any measure-preserving map. The
+      equation with the operators of T and S, the range of J, and (2) are not among them.
+    checked: 2026-12-28
+
+def:isomorphism-modulo-null-sets:
+  - decl: [TauCeti.IsomorphismModNull, TauCeti.IsIsomorphicModNull]
+    source: tauceti
+    match: definition
+    note: >-
+      IsomorphismModNull T μ S ν consists of two measure-preserving maps X → Y and Y → X between the whole
+      spaces and of two conull sets, source and target, that T and S map into themselves; the two maps are
+      inverse to each other between these sets, and the first satisfies the equation on the source. The page
+      asks only for a bijection between the two sets. For nonempty spaces the two notions agree: the
+      declarations toMeasurableEquiv, measurePreserving_toMeasurableEquiv, and toMeasurableEquiv_restrict
+      give the bijection of the page, and ofMeasurableEquivRestrict extends such a bijection by constants. If
+      exactly one of the spaces is empty and the measure on the other one is zero, the maps are isomorphic
+      only in the sense of the page. IsIsomorphicModNull says that there is an isomorphism.
+    checked: 2026-12-28
+  - decl: TauCeti.Mod0MeasureIso
+    source: tauceti
+    match: related
+    note: >-
+      An isomorphism of measure spaces, without maps T and S: two measure-preserving maps that are inverse to
+      each other almost everywhere. For nonempty spaces such a pair exists if and only if the spaces are
+      isomorphic in the sense of the page (Theorem~\ref{thm:isomorphism-by-almost-inverse-maps} for the
+      identity maps).
+    checked: 2026-12-28
+
+prop:isomorphism-modulo-null-sets-is-an-equivalence-relation:
+  - decl: [TauCeti.IsIsomorphicModNull.refl, TauCeti.IsIsomorphicModNull.symm, TauCeti.IsIsomorphicModNull.trans]
+    source: tauceti
+    match: same
+    note: >-
+      For the notion IsIsomorphicModNull, which differs from the one of the page only if a space is empty (see
+      the note at Definition~\ref{def:isomorphism-modulo-null-sets}). The three spaces may lie in different
+      universes.
+    checked: 2026-12-28
+
+prop:restriction-to-a-conull-invariant-set:
+  - decl: [TauCeti.isIsomorphicModNull_restrict_of_ae_mem, TauCeti.measurePreserving_restrict_of_ae_mem]
+    source: tauceti
+    match: partial
+    note: >-
+      Both assume that T preserves μ and that μ is not zero. In the first claim the page assumes only that T is
+      measurable, and in both claims μ may be zero. If μ is zero and the set is empty, but X is not, then the two
+      maps are not isomorphic in the sense of IsIsomorphicModNull, which asks for maps between the whole spaces.
+      The subspace measure is μ.comap Subtype.val, and hMaps.restrict T s s is the restriction of T to the set.
+    checked: 2026-12-28
+
+thm:isomorphism-by-almost-inverse-maps:
+  - decl: [TauCeti.isIsomorphicModNull_iff_exists_ae, TauCeti.exists_isomorphismModNull_of_ae]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the equivalence of (a) and (b), where the two maps of (b) form a Mod0MeasureIso. It holds
+      without the condition that the spaces are not empty, because IsIsomorphicModNull contains maps between
+      the whole spaces. The second is the last claim: the isomorphism has the two given maps. Both assume that S
+      is nonsingular too, which the page does not: if T is nonsingular, this follows from (a) and from (b)
+      (Proposition~\ref{prop:images-of-invariant-measures}).
+    checked: 2026-12-28
+
+prop:ergodicity-under-isomorphism:
+  - decl: [TauCeti.IsIsomorphicModNull.ergodic_iff, TauCeti.IsIsomorphicModNull.preErgodic_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the statement, for the notion IsIsomorphicModNull, which differs from the one of the page
+      only if a space is empty (see the note at Definition~\ref{def:isomorphism-modulo-null-sets}). The second
+      is the equivalence for the condition on the invariant sets alone (PreErgodic), without measurable maps.
+    checked: 2026-12-28
+
+thm:koopman-operators-of-isomorphic-maps:
+  - decl: [MeasureTheory.Lp.compMeasurePreservingₗᵢEquiv, MeasureTheory.Lp.coeFn_compMeasurePreservingₗᵢEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      For two measure-preserving maps f from X to Y and g from Y to X with f ∘ g = id almost everywhere, the first
+      is the composition with f as a bijective linear isometry of L^p(ν) onto L^p(μ) for 1 ≤ p ≤ ∞, and the second
+      says that it takes h to h ∘ f almost everywhere. If f and g extend φ₀ and its inverse by constants, this is
+      the operator V. Its equation with the operators of T and S, (1), and the unitary equivalence in (2) are not
+      among them.
+    checked: 2026-12-28
+
+thm:atomless-measures-on-standard-borel-spaces:
+  - decl: [MeasureTheory.Measure.exists_mpModNull_equiv_unitInterval,
+      MeasureTheory.Measure.nonempty_mod0MeasureIso_of_measure_univ_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first gives two measure-preserving maps between X and the unit interval that are inverse to each
+      other almost everywhere; by Theorem~\ref{thm:isomorphism-by-almost-inverse-maps} this is an isomorphism
+      modulo null sets. The second is the last claim, more generally for finite measures with the same total
+      mass, which is not zero. NullSingletonClass says that the points are null sets, which on a standard
+      Borel space means that the measure is atomless.
+    checked: 2026-12-28
+  - decl: MeasureTheory.Measure.exists_measurable_map_eq
+    match: related
+    note: >-
+      Every probability measure on a standard Borel space, with atoms or without, is the image of Lebesgue measure
+      on the unit interval under a measurable map. There is no map in the other direction.
+    checked: 2026-12-28
+
+ex:isomorphic-and-nonisomorphic-maps:
+  - decl: TauCeti.not_isIsomorphicModNull_id_not
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for counting measure on the two truth values, where not is the exchange of the two points.
+    checked: 2026-12-28
+
+# 66-return-times-and-induced-maps
+
+def:return-time-and-induced-map:
+  - decl: [TauCeti.positiveReturnTime, TauCeti.inducedMap]
+    source: tauceti
+    match: definition
+    note: >-
+      The return time has values in ℕ∞ and is the value of Mathlib's hittingAfter for the orbit of x, with
+      visits from the time 1 on (positiveReturnTime_eq_hittingAfter). It is ⊤ if there is no visit. The
+      induced map takes x to Tⁿ(x), where n is the return time as a natural number, with n = 0 for ⊤. So it is
+      defined on the whole space and fixes the points with an infinite return time, as on the page
+      (inducedMap_eq_self_of_positiveReturnTime_eq_top).
+    checked: 2026-12-28
+
+prop:measurability-of-return-times:
+  - decl: [TauCeti.lt_positiveReturnTime_iff, TauCeti.measurable_positiveReturnTime, TauCeti.measurable_inducedMap]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the description of the points with a return time greater than k. The other two are the
+      measurability of the return time, for the σ-algebra of all subsets of ℕ∞, and of the induced map.
+    checked: 2026-12-28
+
+lem:visits-and-the-induced-map:
+  - decl: TauCeti.exists_iterate_inducedMap_eq
+    source: tauceti
+    match: partial
+    note: >-
+      It says that Tⁿ(x) is some iterate of x under the induced map if Tⁿ(x) ∈ A. Which iterate it is, namely
+      the one whose index is the number of the visits up to the time n, is not stated.
+    checked: 2026-12-28
+
+lem:return-times-and-first-visits:
+  - decl: TauCeti.measure_eq_sum_preimage_firstEntrySet_inter_add
+    source: tauceti
+    match: same
+    note: >-
+      firstEntrySet T A B n is the set Dₙ(A,B) of the page. The kth term of the sum, for k from 0 to n − 1, is
+      the measure of T⁻¹(Dₖ(A,B)) ∩ A. This is the set of the points x ∈ A whose return time is at least k + 1
+      and for which Tᵏ⁺¹(x) ∈ B.
+    checked: 2026-12-28
+
+thm:induced-maps-of-conservative-maps:
+  - decl: [MeasureTheory.Conservative.ae_mem_imp_positiveReturnTime_ne_top, TauCeti.measurePreserving_inducedMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (1), for a set in the σ-algebra of the completion of μ. The second is (2)
+      for a finite measure, for which every map that preserves it is conservative (see
+      Corollary~\ref{cor:induced-maps-for-finite-measures}). That the induced map is conservative, and (2) for
+      infinite measures, are not stated.
+    checked: 2026-12-28
+
+cor:induced-maps-for-finite-measures:
+  - decl: [TauCeti.measurePreserving_inducedMap, TauCeti.measurePreserving_inducedMap_smul]
+    source: tauceti
+    match: same
+    note: >-
+      μ.restrict A is the restriction as a measure on X. The second claim is stated without the condition
+      μ(A) > 0.
+    checked: 2026-12-28
+
+thm:ergodicity-of-induced-maps:
+  - decl: TauCeti.ergodic_inducedMap
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of (1) for a finite measure, for which every map that preserves it is conservative (see
+      Corollary~\ref{cor:induced-maps-of-ergodic-maps}). The first claim, on quasi-ergodic maps, infinite measures,
+      and the converse (2) are not treated.
+    checked: 2026-12-28
+
+cor:induced-maps-of-ergodic-maps:
+  - decl: [TauCeti.ergodic_inducedMap, TauCeti.ergodic_inducedMap_smul]
+    source: tauceti
+    match: same
+    note: >-
+      μ.restrict A is the restriction as a measure on X. The second claim is stated without the condition
+      μ(A) > 0.
+    checked: 2026-12-28
+
+thm:kac-formula:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_iUnion_preimage
+    source: tauceti
+    match: same
+    note: >-
+      The integral is that of a function with values in ℝ≥0∞.
+    checked: 2026-12-28
+
+cor:kac-formula-for-ergodic-maps:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_univ
+    source: tauceti
+    match: same
+    note: >-
+      The integral is that of a function with values in ℝ≥0∞, and the condition on A is μ(A) ≠ 0.
+    checked: 2026-12-28
+
+cor:kac-lemma:
+  - decl: [TauCeti.kac_return_time_integral, TauCeti.lintegral_positiveReturnTime_eq_one]
+    source: tauceti
+    match: same
+    note: >-
+      The first contains the three claims, for the return time as a real-valued function that is 0 where the
+      return time is infinite. The second is the value of the integral for the function with values in ℝ≥0∞.
+    checked: 2026-12-28
+
+prop:kac-formula-for-bijective-maps:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and the set on the
+      right-hand side is written as the union of the preimages of A under the iterates of the inverse, which are
+      the sets Tⁿ(A).
+    checked: 2026-12-28
+
+prop:visits-in-both-directions-of-time:
+  - decl: MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem
+    source: tauceti
+    match: partial
+    note: >-
+      For a map that preserves a finite measure, which is then conservative (see
+      Corollary~\ref{cor:visits-in-both-directions-for-finite-measures}). Conservative maps in general are not
+      treated.
+    checked: 2026-12-28
+
+cor:visits-in-both-directions-for-finite-measures:
+  - decl: [MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem_of_exists_iterate_mem,
+      MeasureTheory.MeasurePreserving.ae_exists_symm_iterate_mem,
+      MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection]
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and A may be any set in the
+      σ-algebra of the completion of μ. The first says that almost every point whose forward orbit visits A has a
+      backward orbit that visits A. For T and for its inverse these are the two inclusions between the first two
+      sets, and the third set is their union. The other two are the case in which the third set is conull
+      (IsCompleteSection): then so are the second one and the first one.
+    checked: 2026-12-28
+
+thm:measure-from-the-levels-over-a-set:
+  - decl: TauCeti.measure_eq_tsum_lt_positiveReturnTime_inter_preimage
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for a finite measure and for a set A whose forward saturation, the set V of the page, has the
+      full measure μ(X), so that μ(E ∩ V) = μ(E). The page has the formula for conservative maps, whose invariant
+      measure may be infinite, and for every measurable set A. The last claim, on the integral, is for finite
+      measures the declaration at Theorem~\ref{thm:kac-formula}.
+    checked: 2026-12-28
+
+cor:levels-over-a-set-for-finite-measures:
+  - decl: TauCeti.measure_eq_tsum_lt_positiveReturnTime_inter_preimage
+    source: tauceti
+    match: same
+    note: >-
+      The condition on A is written as μ(⋃ₙ T⁻ⁿ(A)) = μ(X), which for a finite measure says that almost every
+      orbit visits A.
+    checked: 2026-12-28
+
+cor:return-times-and-infinite-measures:
+  - decl: TauCeti.lintegral_positiveReturnTime_eq_measure_univ
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for a finite measure, for which every ergodic map is conservative. Infinite measures and the
+      claim on integrability are not treated.
+    checked: 2026-12-28
+
+# 67-rokhlin-lemma
+
+cor:towers-for-bijective-maps:
+  - decl: MeasureTheory.MeasurePreserving.exists_rokhlinTower
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions. The condition on A is
+      that for almost every x some iterate of the inverse takes x into A.
+    checked: 2026-12-28
+
+cor:towers-for-ergodic-maps:
+  - decl: Ergodic.exists_rokhlinTower
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions.
+    checked: 2026-12-28
+
+thm:separated-sets-that-meet-every-orbit:
+  - decl: MeasurableEquiv.exists_separated_completeSection
+    source: tauceti
+    match: same
+    note: >-
+      orbitSaturation A is the set of the points x with Tᵏ(x) ∈ A for some integer k. The number N may also
+      be 0 there, which gives nothing new.
+    checked: 2026-12-28
+
+thm:separated-sets-visited-by-almost-every-orbit:
+  - decl: MeasureTheory.MeasurePreserving.exists_completeSection_mul_measure_le
+    source: tauceti
+    match: partial
+    note: >-
+      For a bijective map that preserves μ and is aperiodic: there is a set A with N μ(A) ≤ μ(X) such that
+      for almost every x some Tᵏ(x) with an integer k, which may be negative, is in A. That no point of A
+      returns to A before the time N, and that the visits are infinitely many, is not in the statement. The map
+      need not be conservative there, but for μ(X) = ∞ the bound says nothing, and for a finite measure the map is
+      conservative.
+    checked: 2026-12-28
+
+prop:small-sets-visited-by-almost-every-orbit:
+  - decl: MeasureTheory.MeasurePreserving.exists_small_completeSection
+    source: tauceti
+    match: partial
+    note: >-
+      For a bijective map and a finite measure. Almost every point has some Tᵏ(x) in A with an integer k. By
+      the recurrence theorem (Theorem~\ref{thm:poincare-recurrence}) there are then infinitely many k ≥ 0 of
+      this kind for almost every x.
+    checked: 2026-12-28
+
+thm:rokhlin-lemma:
+  - decl: MeasureTheory.MeasurePreserving.exists_rokhlinTower_of_aperiodic
+    source: tauceti
+    match: same
+    note: >-
+      The map is a MeasurableEquiv, a bijection that is measurable in both directions, and CountablySeparated
+      is the condition that a sequence of measurable sets separates the points. Aperiodic has no name there: the
+      hypothesis is that the set of the points with Tʲ(x) = x has the outer measure zero for every j ≥ 1.
+    checked: 2026-12-28
