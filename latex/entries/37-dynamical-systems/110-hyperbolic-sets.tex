@@ -1,0 +1,557 @@
+\section{Hyperbolic sets}\label{sec:hyperbolic-sets}
+
+A hyperbolic set of a diffeomorphism is a compact invariant set at whose points every tangent vector is the sum of a vector that the
+iterates of the derivative contract exponentially and a vector that the iterates of the inverse derivative contract exponentially. The
+vectors of the two kinds form subspaces of the tangent spaces, the stable and the unstable subspaces. For example, the matrix with the rows
+$(2,1)$ and $(1,1)$ gives a diffeomorphism of the two-dimensional torus, the cat map. At every point its derivative is given by this matrix,
+which multiplies the vectors of one line by $\frac{3-\sqrt5}2<1$ and those of the perpendicular line by $\frac{3+\sqrt5}2>1$. So the whole
+torus is a hyperbolic set. A diffeomorphism of a compact manifold for which the whole manifold is a hyperbolic set is called an Anosov
+diffeomorphism.
+
+This page contains, as its main results, the characterisation of the stable and the unstable subspaces by the growth of tangent vectors
+(Theorem~\ref{thm:stable-and-unstable-vectors}), from which it follows that they are uniquely determined
+(Corollary~\ref{cor:uniqueness-of-the-hyperbolic-splitting}); the theorem that conjugate diffeomorphisms have corresponding hyperbolic sets
+(Theorem~\ref{thm:conjugacy-of-hyperbolic-sets}); the theorem that a periodic orbit is a hyperbolic set if and only if the derivative along
+the orbit has no eigenvalue of absolute value $1$ (Theorem~\ref{thm:hyperbolic-periodic-orbits}); and the theorem that a toral automorphism
+is an Anosov diffeomorphism if and only if its matrix has no eigenvalue of absolute value $1$
+(Theorem~\ref{thm:hyperbolic-toral-automorphisms-are-anosov}).
+
+It also contains hyperbolic linear maps (Definition~\ref{def:hyperbolic-linear-map}) with their characterisation by a splitting of the space
+and by bounded orbits (Theorem~\ref{thm:hyperbolic-linear-maps}); the definitions of hyperbolic splittings
+(Definition~\ref{def:hyperbolic-splitting}), hyperbolic sets (Definition~\ref{def:hyperbolic-set}), and Anosov diffeomorphisms
+(Definition~\ref{def:anosov-diffeomorphism}); the action of the powers of the derivative on a hyperbolic splitting
+(Proposition~\ref{prop:powers-of-the-derivative-on-a-hyperbolic-splitting}); the inverse and the powers of a diffeomorphism
+(Proposition~\ref{prop:hyperbolic-sets-of-inverses-and-powers}, and Proposition~\ref{prop:hyperbolic-sets-of-a-power} for the converse); the
+fact that only the zero vector has a bounded orbit under all powers of the derivative
+(Corollary~\ref{cor:tangent-vectors-with-bounded-orbits}); subsets and finite unions of hyperbolic sets
+(Proposition~\ref{prop:subsets-and-unions-of-hyperbolic-sets}); a bound for derivatives on compact sets
+(Lemma~\ref{lem:bounded-derivatives-on-compact-sets}); the independence of the metric (Corollary~\ref{cor:hyperbolic-sets-and-the-metric});
+hyperbolic periodic points (Definition~\ref{def:hyperbolic-periodic-point}); the hyperbolic sets of linear maps
+(Proposition~\ref{prop:hyperbolic-sets-of-linear-maps}); and examples (Example~\ref{ex:hyperbolic-sets}). The dependence of the stable and
+the unstable subspaces on the point is the topic of Page~\ref{sec:splitting-of-a-hyperbolic-set}.
+
+\paragraph{Conventions.} Smooth manifolds and their tangent bundles are those of Pages~\ref{sec:smooth-manifolds}
+and~\ref{sec:tangent-bundle-smooth-manifold}, and continuously differentiable maps and their derivatives are those of
+Definition~\ref{def:continuously-differentiable-manifolds}. A \emph{$C^1$ diffeomorphism} is a bijection $f\colon M\to N$ of smooth
+manifolds such that $f$ and $f^{-1}$ are continuously differentiable. If $M=N$, then $f^n$ is a $C^1$ diffeomorphism for every
+$n\in\mathbb{Z}$. By the chain rule $Df^{k+n}(x)=Df^k(f^n(x))\,Df^n(x)$ for $k,n\in\mathbb{Z}$ and $x\in M$, and in particular
+$Df^{-n}(f^n(x))$ is the inverse of $Df^n(x)\colon T_xM\to T_{f^n(x)}M$. A \emph{continuous Riemannian metric} on a smooth manifold $M$ is a
+Riemannian metric on the real vector bundle $TM\to M$ in the sense of Definition~\ref{def:riemannian-metric-vector-bundle}, that is, a
+family of inner products on the tangent spaces that depends continuously on the point. Its norms are denoted by $\|v\|$. The Riemannian
+metrics of Definition~\ref{def:riemannian-manifold} are continuous Riemannian metrics that are moreover smooth. Every smooth manifold has a
+continuous Riemannian metric (Theorem~\ref{thm:existence-riemannian-metric}), because it is paracompact
+(Proposition~\ref{prop:smooth-manifold-topology}(4)). The eigenvalues of an endomorphism of a real vector space of finite dimension are the
+complex zeros of its characteristic polynomial.
+
+\subsection{Hyperbolic linear maps}\label{sec:hs-linear-maps}
+
+The model of a hyperbolic set is the fixed point $0$ of a linear map whose eigenvalues do not lie on the unit circle.
+
+\begin{definition}[Hyperbolic linear map]\label{def:hyperbolic-linear-map}
+\uses{def:eigenvalue, def:characteristic-polynomial-endomorphism}
+\origin{\cite[Section~1.2, p.~750]{Smale1967}}
+Let $V$ be a real vector space of finite dimension. A linear bijection $A\colon V\to V$ is \emph{hyperbolic} if none of its eigenvalues has
+absolute value $1$.
+\end{definition}
+
+An invertible real square matrix $A$ is hyperbolic in the sense of Definition~\ref{def:hyperbolic-toral-automorphism} if and only if the map
+$x\mapsto Ax$ is hyperbolic.
+
+\begin{theorem}[Characterisations of hyperbolic linear maps]\label{thm:hyperbolic-linear-maps}
+\uses{def:hyperbolic-linear-map, def:normed-space, def:bounded-set}
+Let $V$ be a real normed space of finite dimension, and let $A\colon V\to V$ be a linear bijection. The following conditions are equivalent.
+\begin{enumerate}
+\item[(a)] The map $A$ is hyperbolic.
+\item[(b)] There are linear subspaces $S$ and $U$ of $V$ with $V=S\oplus U$, $A(S)=S$, and $A(U)=U$, and numbers $C>0$ and $0<\lambda<1$
+  such that for every $n\geq0$
+  \[
+  \|A^nv\|\leq C\lambda^n\|v\|\ \text{ for }v\in S,\qquad\|A^{-n}v\|\leq C\lambda^n\|v\|\ \text{ for }v\in U.
+  \]
+\item[(c)] If $v\in V$ and the set $\{A^nv:n\in\mathbb{Z}\}$ is bounded, then $v=0$.
+\end{enumerate}
+In this case $S$ is the set of the vectors $v\in V$ for which $\{A^nv:n\geq0\}$ is bounded, and also the set of the $v$ with $A^nv\to0$ as
+$n\to\infty$. In the same way $U$ is described by the sets $\{A^{-n}v:n\geq0\}$ and by the limits of $A^{-n}v$ as $n\to\infty$. So $S$ and
+$U$ are uniquely determined. They are the \emph{stable subspace} and the \emph{unstable subspace} of $A$.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:splitting-by-the-eigenvalues, lem:growth-of-powers, lem:existence-of-bounded-orbits}
+Let (a) hold. We choose a basis of $V$ and apply Lemma~\ref{lem:splitting-by-the-eigenvalues} to the matrix of $A$. It gives subspaces $S$
+and $U$ with $V=S\oplus U$, $A(S)\subseteq S$, and $A(U)\subseteq U$ such that the eigenvalues $\mu$ of the restriction $A|_S$ satisfy
+$|\mu|\leq1$ and those of $A|_U$ satisfy $|\mu|>1$. Since $A$ is injective and the dimensions are finite, $A(S)=S$ and $A(U)=U$. By (a) the
+eigenvalues of $A|_S$ satisfy $|\mu|<1$. The eigenvalues of the inverse of $A|_U$ are the numbers $\mu^{-1}$ for the eigenvalues $\mu$ of
+$A|_U$. So there is a number $\lambda$ with $0<\lambda<1$ that is greater than the absolute values of all eigenvalues of $A|_S$ and of
+$(A|_U)^{-1}$. Lemma~\ref{lem:growth-of-powers}, applied to these two maps, gives (b).
+
+Let (b) hold, and let $v=s+u$ with $s\in S$ and $u\in U$. Suppose that $\|A^nv\|\leq B$ for every $n\geq0$. Then $\|A^nu\|\leq B+C\|s\|$.
+Since $A^nu\in U$, we get
+\[
+\|u\|=\|A^{-n}(A^nu)\|\leq C\lambda^n\bigl(B+C\|s\|\bigr)\qquad(n\geq0),
+\]
+and so $u=0$ and $v\in S$. Conversely, if $v\in S$, then $A^nv\to0$ as $n\to\infty$, and then the set $\{A^nv:n\geq0\}$ is bounded. This is
+the description of $S$, and that of $U$ follows if we replace $A$ by $A^{-1}$ and exchange $S$ and $U$. In particular a vector $v$ as in (c)
+belongs to $S\cap U=\{0\}$. So (b) implies (c) and the last claims.
+
+If (a) does not hold, there is an eigenvalue of absolute value $1$, and by Lemma~\ref{lem:existence-of-bounded-orbits}, applied to the
+matrix of $A$, there is $v\neq0$ for which $\{A^nv:n\in\mathbb{Z}\}$ is bounded. So (c) implies (a).
+\end{proof}
+
+\subsection{Hyperbolic splittings and hyperbolic sets}\label{sec:hs-definitions}
+
+At a fixed point the derivative of a diffeomorphism is a linear map of the tangent space into itself. At other points it maps one tangent
+space to another, and eigenvalues have no meaning. Condition (b) of Theorem~\ref{thm:hyperbolic-linear-maps} still has a meaning, if the
+tangent spaces have norms.
+
+\begin{definition}[Hyperbolic splitting]\label{def:hyperbolic-splitting}
+\uses{def:smooth-manifold, thm:tangent-bundle-manifold, def:continuously-differentiable-manifolds, def:riemannian-metric-vector-bundle}
+\origin{\cite[Definition~4.1, p.~25]{Shub1978}; see also \cite[Section~1.6, p.~776]{Smale1967}}
+Let $M$ be a smooth manifold with a continuous Riemannian metric, let $f\colon M\to M$ be a $C^1$ diffeomorphism, and let
+$\Lambda\subseteq M$ be a set with $f(\Lambda)=\Lambda$. A \emph{hyperbolic splitting} of $f$ over $\Lambda$ consists of linear subspaces
+$E^s_x$ and $E^u_x$ of $T_xM$ for every $x\in\Lambda$ for which there are numbers $C>0$ and $0<\lambda<1$ such that the following holds for
+every $x\in\Lambda$.
+\begin{enumerate}
+\item[(i)] $T_xM=E^s_x\oplus E^u_x$.
+\item[(ii)] $Df(x)E^s_x=E^s_{f(x)}$ and $Df(x)E^u_x=E^u_{f(x)}$.
+\item[(iii)] For every $n\geq0$
+  \[
+  \begin{aligned}
+  \|Df^n(x)v\|&\leq C\lambda^n\|v\|&&\text{for }v\in E^s_x,\\
+  \|Df^{-n}(x)v\|&\leq C\lambda^n\|v\|&&\text{for }v\in E^u_x.
+  \end{aligned}
+  \]
+\end{enumerate}
+We say then that the splitting has the \emph{constant} $C$ and the \emph{rate} $\lambda$. The space $E^s_x$ is the \emph{stable subspace} at
+$x$, and $E^u_x$ is the \emph{unstable subspace} at $x$.
+\end{definition}
+
+The numbers $C$ and $\lambda$ do not depend on the point. Nothing is required about the way in which the subspaces depend on it.
+
+\begin{definition}[Hyperbolic set]\label{def:hyperbolic-set}
+\uses{def:hyperbolic-splitting, def:compact-space}
+\origin{\cite[Section~1.6, p.~776]{Smale1967}; \cite[Section~2, p.~123]{HirschPalisPughShub1970}; \cite[Definition~4.1, p.~25]{Shub1978}}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric. A \emph{hyperbolic set} of $f$ is a
+compact set $\Lambda\subseteq M$ with $f(\Lambda)=\Lambda$ over which $f$ has a hyperbolic splitting.
+\end{definition}
+
+The empty set is a hyperbolic set. By Corollary~\ref{cor:hyperbolic-sets-and-the-metric} below it does not depend on the metric whether a
+set is hyperbolic, and by Corollary~\ref{cor:uniqueness-of-the-hyperbolic-splitting} there is only one hyperbolic splitting over it. So we
+may speak of the stable and the unstable subspaces of a hyperbolic set. It is often a part of the definition that $E^s_x$ and $E^u_x$ depend
+continuously on $x\in\Lambda$. This follows from the other conditions; see Theorem~\ref{thm:continuity-of-the-hyperbolic-splitting}.
+
+\begin{definition}[Anosov diffeomorphism]\label{def:anosov-diffeomorphism}
+\uses{def:hyperbolic-set}
+\origin{\cite[Section~1.3, p.~759]{Smale1967}; \cite[Definition~13.3, p.~55]{ArnoldAvez1968}; \cite[Definition~4.5, p.~29]{Shub1978}}
+A $C^1$ diffeomorphism $f\colon M\to M$ of a compact smooth manifold with a continuous Riemannian metric is an \emph{Anosov diffeomorphism}
+if $M$ is a hyperbolic set of $f$.
+\end{definition}
+
+\begin{proposition}[Powers of the derivative]\label{prop:powers-of-the-derivative-on-a-hyperbolic-splitting}
+\uses{def:hyperbolic-splitting}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and let $E^s_x$ and $E^u_x$ be a
+hyperbolic splitting of $f$ over a set $\Lambda$, with the constant $C$ and the rate $\lambda$. Let $x\in\Lambda$.
+\begin{enumerate}
+\item For every $n\in\mathbb{Z}$ we have $Df^n(x)E^s_x=E^s_{f^n(x)}$ and $Df^n(x)E^u_x=E^u_{f^n(x)}$.
+\item For every $n\geq0$
+  \[
+  \begin{aligned}
+  \|Df^n(x)v\|&\geq C^{-1}\lambda^{-n}\|v\|&&\text{for }v\in E^u_x,\\
+  \|Df^{-n}(x)v\|&\geq C^{-1}\lambda^{-n}\|v\|&&\text{for }v\in E^s_x.
+  \end{aligned}
+  \]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) For $n\geq0$ this follows from condition (ii) and the chain rule by induction on $n$. For $n>0$ and $y=f^{-n}(x)$, which is a point of
+$\Lambda$, we have $Df^n(y)E^s_y=E^s_x$. The inverse of $Df^n(y)$ is $Df^{-n}(x)$, and so $Df^{-n}(x)E^s_x=E^s_y$. The same argument applies
+to the unstable subspaces.
+
+(2) Let $v\in E^u_x$ and $w=Df^n(x)v$. By (1) this is a vector in $E^u_{f^n(x)}$, and $v=Df^{-n}(f^n(x))w$. So $\|v\|\leq C\lambda^n\|w\|$
+by condition (iii). The second inequality is proved in the same way.
+\end{proof}
+
+\begin{proposition}[Inverses and powers]\label{prop:hyperbolic-sets-of-inverses-and-powers}
+\uses{def:hyperbolic-splitting, def:hyperbolic-set, def:anosov-diffeomorphism}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and let $E^s_x$ and $E^u_x$ be a
+hyperbolic splitting of $f$ over a set $\Lambda$, with the constant $C$ and the rate $\lambda$.
+\begin{enumerate}
+\item The spaces $E^u_x$ as stable and $E^s_x$ as unstable subspaces form a hyperbolic splitting of $f^{-1}$ over $\Lambda$, with the
+  constant $C$ and the rate $\lambda$.
+\item For every $k\geq1$ the spaces $E^s_x$ and $E^u_x$ form a hyperbolic splitting of $f^k$ over $\Lambda$, with the constant $C$ and the
+  rate $\lambda^k$.
+\end{enumerate}
+So a hyperbolic set of $f$ is a hyperbolic set of $f^{-1}$ and of $f^k$ for every $k\geq1$, and if $f$ is an Anosov diffeomorphism, so are
+$f^{-1}$ and $f^k$ for every $k\geq1$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:powers-of-the-derivative-on-a-hyperbolic-splitting}
+We have $f^{-1}(\Lambda)=\Lambda$ and $f^k(\Lambda)=\Lambda$. The invariance of the subspaces under $Df^{-1}$ and $Df^k$ is
+Proposition~\ref{prop:powers-of-the-derivative-on-a-hyperbolic-splitting}(1). In (1) the two inequalities of condition (iii) change their
+places. In (2) they are the inequalities of the splitting of $f$ for the exponents $kn$, because $C\lambda^{kn}=C(\lambda^k)^n$.
+\end{proof}
+
+\subsection{Growth of tangent vectors and uniqueness}\label{sec:hs-growth}
+
+The stable and the unstable subspaces are determined by the behaviour of the norms $\|Df^n(x)v\|$ as $n\to\infty$ and as $n\to-\infty$. It
+does not matter whether these norms are required to be bounded or to tend to $0$.
+
+\begin{theorem}[Stable and unstable vectors]\label{thm:stable-and-unstable-vectors}
+\uses{def:hyperbolic-splitting}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and let $E^s_x$ and $E^u_x$ be a
+hyperbolic splitting of $f$ over a set $\Lambda$. Let $x\in\Lambda$ and $v\in T_xM$.
+\begin{enumerate}
+\item The following conditions are equivalent: $v\in E^s_x$; $\|Df^n(x)v\|\to0$ as $n\to\infty$; the numbers $\|Df^n(x)v\|$ for $n\geq0$ are
+  bounded.
+\item The following conditions are equivalent: $v\in E^u_x$; $\|Df^{-n}(x)v\|\to0$ as $n\to\infty$; the numbers $\|Df^{-n}(x)v\|$ for
+  $n\geq0$ are bounded.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:powers-of-the-derivative-on-a-hyperbolic-splitting, prop:hyperbolic-sets-of-inverses-and-powers}
+Let $C$ be the constant and $\lambda$ the rate of the splitting. (1) If $v\in E^s_x$, then $\|Df^n(x)v\|\leq C\lambda^n\|v\|$ tends to $0$,
+and convergent sequences are bounded. Conversely, let $\|Df^n(x)v\|\leq B$ for every $n\geq0$, and let $v=s+u$ with $s\in E^s_x$ and
+$u\in E^u_x$. Then $\|Df^n(x)u\|\leq B+C\|s\|$ for every $n\geq0$. By
+Proposition~\ref{prop:powers-of-the-derivative-on-a-hyperbolic-splitting}(2) we get
+\[
+\|u\|\leq C\lambda^n\|Df^n(x)u\|\leq C\lambda^n\bigl(B+C\|s\|\bigr)\qquad(n\geq0),
+\]
+and so $u=0$ and $v\in E^s_x$. (2) This is (1) for the splitting of $f^{-1}$ in
+Proposition~\ref{prop:hyperbolic-sets-of-inverses-and-powers}(1).
+\end{proof}
+
+The conditions on $v$ in this theorem do not mention the splitting.
+
+\begin{corollary}[Uniqueness of the hyperbolic splitting]\label{cor:uniqueness-of-the-hyperbolic-splitting}
+\uses{def:hyperbolic-splitting}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric. Let $E^s_x$ and $E^u_x$ be a
+hyperbolic splitting of $f$ over a set $\Lambda$, and let $F^s_x$ and $F^u_x$ be a hyperbolic splitting of $f$ over a set $\Lambda'$. Then
+$E^s_x=F^s_x$ and $E^u_x=F^u_x$ for every $x\in\Lambda\cap\Lambda'$. In particular there is at most one hyperbolic splitting of $f$ over
+$\Lambda$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:stable-and-unstable-vectors}
+By Theorem~\ref{thm:stable-and-unstable-vectors} both $E^s_x$ and $F^s_x$ consist of the vectors $v\in T_xM$ for which the numbers
+$\|Df^n(x)v\|$ with $n\geq0$ are bounded. The unstable subspaces are described in the same way with $n\leq0$.
+\end{proof}
+
+\begin{corollary}[Tangent vectors with bounded orbits]\label{cor:tangent-vectors-with-bounded-orbits}
+\uses{def:hyperbolic-set}
+Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$, let $x\in\Lambda$ and $v\in T_xM$, and let the numbers
+$\|Df^n(x)v\|$ for $n\in\mathbb{Z}$ be bounded. Then $v=0$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:stable-and-unstable-vectors}
+By Theorem~\ref{thm:stable-and-unstable-vectors} the vector $v$ belongs to $E^s_x\cap E^u_x=\{0\}$.
+\end{proof}
+
+By this corollary a set is not hyperbolic if it contains a point with a tangent vector $v\neq0$ whose images under all powers of the
+derivative stay bounded.
+
+\begin{proposition}[Subsets and finite unions]\label{prop:subsets-and-unions-of-hyperbolic-sets}
+\uses{def:hyperbolic-set}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric.
+\begin{enumerate}
+\item Let $\Lambda$ be a hyperbolic set of $f$, and let $\Lambda'\subseteq\Lambda$ be a closed set with $f(\Lambda')=\Lambda'$. Then
+  $\Lambda'$ is a hyperbolic set of $f$.
+\item The union of finitely many hyperbolic sets of $f$ is a hyperbolic set of $f$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{cor:uniqueness-of-the-hyperbolic-splitting, prop:compact-sets}
+(1) The set $\Lambda'$ is compact (Proposition~\ref{prop:compact-sets}(2)), and we restrict the splitting over $\Lambda$ to the points of
+$\Lambda'$.
+
+(2) The empty set is a hyperbolic set. So it is enough to consider two hyperbolic sets $\Lambda_1$ and $\Lambda_2$, with splittings that
+have the constants $C_1$ and $C_2$ and the rates $\lambda_1$ and $\lambda_2$. The set $\Lambda=\Lambda_1\cup\Lambda_2$ is compact, and
+$f(\Lambda)=\Lambda$. By Corollary~\ref{cor:uniqueness-of-the-hyperbolic-splitting} the two splittings agree at the points of
+$\Lambda_1\cap\Lambda_2$. So together they define subspaces $E^s_x$ and $E^u_x$ for all $x\in\Lambda$. If $x\in\Lambda_i$, then
+$f(x)\in\Lambda_i$, and so condition (ii) holds. Condition (iii) holds with the constant $\max(C_1,C_2)$ and the rate
+$\max(\lambda_1,\lambda_2)$.
+\end{proof}
+
+\subsection{Conjugacy and change of the metric}\label{sec:hs-conjugacy}
+
+\begin{lemma}[Derivatives on compact sets]\label{lem:bounded-derivatives-on-compact-sets}
+\uses{def:continuously-differentiable-manifolds, def:riemannian-metric-vector-bundle, thm:tangent-bundle-manifold, def:compact-space}
+Let $M$ and $N$ be smooth manifolds with continuous Riemannian metrics, let $h\colon M\to N$ be a continuously differentiable map, and let
+$K\subseteq M$ be a compact set. There is a number $A>0$ with $\|Dh(x)v\|\leq A\|v\|$ for all $x\in K$ and $v\in T_xM$.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:riemannian-metric-comparison, thm:tangent-bundle-manifold}
+Let $p\in K$, and let $\varphi$ and $\psi$ be charts of $M$ at $p$ and of $N$ at $h(p)$. The maps $(x,v)\mapsto(x,v_\varphi)$ and
+$(y,w)\mapsto(y,w_\psi)$ are elements of the atlases of the vector bundles $TM$ and $TN$ (Theorem~\ref{thm:tangent-bundle-manifold}(2)). By
+Proposition~\ref{prop:riemannian-metric-comparison}(2) there are $c>0$ and open neighbourhoods of $p$ and $h(p)$ such that
+$|v_\varphi|\leq c\|v\|$ for the tangent vectors $v$ at points of the first one and $\|w\|\leq c\,|w_\psi|$ for the tangent vectors $w$ at
+points of the second one. The coordinate expression $G=\psi\circ h\circ\varphi^{-1}$ is continuously differentiable, and
+$(Dh(x)v)_\psi=DG(\varphi(x))v_\varphi$. Since $h$ and $DG$ are continuous, there are an open neighbourhood $W_p$ of $p$ and a number
+$A_p>0$ with $\|Dh(x)v\|\leq A_p\|v\|$ for all $x\in W_p$ and $v\in T_xM$. Finitely many of the sets $W_p$ cover $K$, and we take for $A$
+the largest of the corresponding numbers $A_p$, or $A=1$ if $K$ is empty.
+\end{proof}
+
+\begin{theorem}[Conjugacy]\label{thm:conjugacy-of-hyperbolic-sets}
+\uses{def:hyperbolic-set}
+Let $f\colon M\to M$ and $g\colon N\to N$ be $C^1$ diffeomorphisms of smooth manifolds with continuous Riemannian metrics, and let
+$h\colon M\to N$ be a $C^1$ diffeomorphism with $h\circ f=g\circ h$. If $\Lambda$ is a hyperbolic set of $f$ with the stable subspaces
+$E^s_x$ and the unstable subspaces $E^u_x$, then $h(\Lambda)$ is a hyperbolic set of $g$, and its stable and unstable subspaces at $h(x)$
+are $Dh(x)E^s_x$ and $Dh(x)E^u_x$ for every $x\in\Lambda$. Every rate of the splitting over $\Lambda$ is also a rate of the splitting over
+$h(\Lambda)$.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:bounded-derivatives-on-compact-sets, prop:compact-sets}
+The set $h(\Lambda)$ is compact (Proposition~\ref{prop:compact-sets}(3)), and $g(h(\Lambda))=h(f(\Lambda))=h(\Lambda)$. For $n\in\mathbb{Z}$
+we have $h\circ f^n=g^n\circ h$, and the chain rule gives
+\[
+Dg^n(h(x))\,Dh(x)=Dh(f^n(x))\,Df^n(x)\qquad(x\in\Lambda).
+\]
+Let $F^s_{h(x)}=Dh(x)E^s_x$ and $F^u_{h(x)}=Dh(x)E^u_x$ for $x\in\Lambda$. Since $Dh(x)$ is bijective, $T_{h(x)}N$ is the direct sum of
+these two subspaces. The equation for $n=1$ gives $Dg(h(x))F^s_{h(x)}=Dh(f(x))E^s_{f(x)}=F^s_{g(h(x))}$, and the same for the unstable
+subspaces. Let $C$ be the constant and $\lambda$ a rate of the splitting over $\Lambda$. By
+Lemma~\ref{lem:bounded-derivatives-on-compact-sets}, for $h$ on $\Lambda$ and for $h^{-1}$ on $h(\Lambda)$, there are $A,B>0$ with
+$\|Dh(x)v\|\leq A\|v\|$ and $\|v\|\leq B\|Dh(x)v\|$ for all $x\in\Lambda$ and $v\in T_xM$. For $v\in E^s_x$, $w=Dh(x)v$, and $n\geq0$ we get
+\[
+\|Dg^n(h(x))w\|\leq A\|Df^n(x)v\|\leq AC\lambda^n\|v\|\leq ABC\lambda^n\|w\| .
+\]
+The same computation with $-n$ in place of $n$ applies to $v\in E^u_x$.
+\end{proof}
+
+\begin{corollary}[Independence of the metric]\label{cor:hyperbolic-sets-and-the-metric}
+\uses{def:hyperbolic-set, def:anosov-diffeomorphism}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold, and let two continuous Riemannian metrics on $M$ be given. A set
+$\Lambda\subseteq M$ is a hyperbolic set of $f$ for the first metric if and only if it is one for the second metric, and then its stable and
+unstable subspaces and its rates are the same for both. In particular, if $f$ is an Anosov diffeomorphism for one continuous Riemannian
+metric, it is one for all of them.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:conjugacy-of-hyperbolic-sets}
+We apply Theorem~\ref{thm:conjugacy-of-hyperbolic-sets} to $N=M$ with the second metric, $g=f$, and $h=\mathrm{id}_M$.
+\end{proof}
+
+The compactness of $\Lambda$ is used here, because it implies that the norms of the two metrics at the points of $\Lambda$ differ by bounded
+factors.
+
+By Proposition~\ref{prop:hyperbolic-sets-of-inverses-and-powers} a hyperbolic set of $f$ is a hyperbolic set of the powers $f^k$. The
+converse holds for the sets that $f$ maps onto themselves.
+
+\begin{proposition}[Hyperbolic sets of a power]\label{prop:hyperbolic-sets-of-a-power}
+\uses{def:hyperbolic-set}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, let $k\geq1$, and let
+$\Lambda\subseteq M$ be a set with $f(\Lambda)=\Lambda$. If $\Lambda$ is a hyperbolic set of $f^k$, then it is a hyperbolic set of $f$, with
+the same stable and unstable subspaces.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:stable-and-unstable-vectors, lem:bounded-derivatives-on-compact-sets, prop:hyperbolic-sets-of-inverses-and-powers}
+Let $E^s_x$ and $E^u_x$ be the hyperbolic splitting of $f^k$ over $\Lambda$, with the constant $C$ and the rate $\lambda$. By
+Lemma~\ref{lem:bounded-derivatives-on-compact-sets} there is $D>0$ with $\|Df^j(x)v\|\leq D\|v\|$ for $0\leq j<k$, $x\in\Lambda$, and
+$v\in T_xM$. Let $x\in\Lambda$ and $v\in T_xM$. For $n=kq+j$ with $q\geq0$ and $0\leq j<k$ we have $f^{kq}(x)\in\Lambda$ and
+\[
+\|Df^n(x)v\|\leq D\,\|Df^{kq}(x)v\| .
+\]
+So the numbers $\|Df^n(x)v\|$ with $n\geq0$ are bounded if and only if the numbers $\|Df^{kq}(x)v\|$ with $q\geq0$ are, and by
+Theorem~\ref{thm:stable-and-unstable-vectors}, applied to $f^k$, this means that $v\in E^s_x$. The first of these conditions holds for $v$
+at the point $x$ if and only if it holds for $Df(x)v$ at the point $f(x)$. Hence $Df(x)E^s_x=E^s_{f(x)}$. If $v\in E^s_x$, then for $n=kq+j$
+as above, since $q>\frac nk-1$,
+\[
+\|Df^n(x)v\|\leq DC\lambda^q\|v\|\leq DC\lambda^{-1}\bigl(\lambda^{1/k}\bigr)^n\|v\| .
+\]
+By Proposition~\ref{prop:hyperbolic-sets-of-inverses-and-powers}(1) the same argument applies to $f^{-1}$ and the spaces $E^u_x$. So $E^s_x$
+and $E^u_x$ form a hyperbolic splitting of $f$ over $\Lambda$ with the rate $\lambda^{1/k}$.
+\end{proof}
+
+\subsection{Periodic points, linear maps, and tori}\label{sec:hs-examples}
+
+The derivative along a periodic orbit, from a point of the orbit back to this point, is a linear map of one tangent space into itself. So
+its eigenvalues have a meaning again.
+
+\begin{definition}[Hyperbolic periodic point]\label{def:hyperbolic-periodic-point}
+\uses{def:hyperbolic-linear-map, def:periodic-point, def:continuously-differentiable-manifolds}
+\origin{\cite[Section~1.2, p.~751]{Smale1967}}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold, and let $p\in M$ be a periodic point of $f$ with the minimal period
+$n\geq1$. The point $p$ is a \emph{hyperbolic periodic point} of $f$ if the linear map $Df^n(p)\colon T_pM\to T_pM$ is hyperbolic. For $n=1$
+it is also called a \emph{hyperbolic fixed point}.
+\end{definition}
+
+Every period of $p$ gives the same notion. For $k\geq1$ the map $Df^{kn}(p)$ is the $k$-th power of $Df^n(p)$, and its eigenvalues are the
+$k$-th powers of those of $Df^n(p)$.
+
+\begin{theorem}[Hyperbolic periodic orbits]\label{thm:hyperbolic-periodic-orbits}
+\uses{def:hyperbolic-periodic-point, def:hyperbolic-set, thm:hyperbolic-linear-maps}
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and let $p\in M$ be a periodic
+point of $f$ with the minimal period $n\geq1$. The orbit $\{p,f(p),\dots,f^{n-1}(p)\}$ is a hyperbolic set of $f$ if and only if $p$ is a
+hyperbolic periodic point of $f$. In this case the stable and the unstable subspaces of the orbit at $p$ are those of the linear map
+$Df^n(p)$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:hyperbolic-linear-maps, prop:hyperbolic-sets-of-inverses-and-powers, prop:subsets-and-unions-of-hyperbolic-sets,
+  prop:hyperbolic-sets-of-a-power, def:hyperbolic-set}
+Let $\Lambda$ be the orbit, and let $g=f^n$. Every point $q\in\Lambda$ is a fixed point of $g$, and we write $A_q=Dg(q)\colon T_qM\to T_qM$,
+so that $Dg^k(q)=A_q^k$ for $k\in\mathbb{Z}$. By Definition~\ref{def:hyperbolic-set} the set $\{q\}$ is a hyperbolic set of $g$ if and only
+if $A_q$ satisfies condition (b) of Theorem~\ref{thm:hyperbolic-linear-maps} for the norm of $T_qM$, and so if and only if $A_q$ is
+hyperbolic. The stable and the unstable subspaces are then those of $A_q$.
+
+If $\Lambda$ is a hyperbolic set of $f$, then it is one of $g$ with the same subspaces
+(Proposition~\ref{prop:hyperbolic-sets-of-inverses-and-powers}(2)), and so $\{p\}$ is a hyperbolic set of $g$
+(Proposition~\ref{prop:subsets-and-unions-of-hyperbolic-sets}(1)). Hence $A_p$ is hyperbolic, and the subspaces at $p$ are those of $A_p$.
+
+Conversely, let $A_p$ be hyperbolic. For $q=f^j(p)$ the equation $f^n\circ f^j=f^j\circ f^n$ and the chain rule give
+$A_q\,Df^j(p)=Df^j(p)\,A_p$. So $A_q$ has the same eigenvalues as $A_p$, and it is hyperbolic. Hence all sets $\{q\}$ with $q\in\Lambda$ are
+hyperbolic sets of $g$, and so is their union $\Lambda$ (Proposition~\ref{prop:subsets-and-unions-of-hyperbolic-sets}(2)). Since
+$f(\Lambda)=\Lambda$, the set $\Lambda$ is a hyperbolic set of $f$ by Proposition~\ref{prop:hyperbolic-sets-of-a-power}.
+\end{proof}
+
+A finite set $\Lambda\subseteq M$ with $f(\Lambda)=\Lambda$ consists of periodic points. By this theorem and
+Proposition~\ref{prop:subsets-and-unions-of-hyperbolic-sets} it is a hyperbolic set if and only if all its points are hyperbolic periodic
+points.
+
+\begin{proposition}[Hyperbolic sets of linear maps]\label{prop:hyperbolic-sets-of-linear-maps}
+\uses{def:hyperbolic-set, def:hyperbolic-linear-map, thm:hyperbolic-linear-maps, prop:tangent-space-identifications}
+Let $V$ be a real vector space of finite dimension with an inner product. We regard $V$ as a smooth manifold with $T_xV=V$ for every
+$x\in V$ (Proposition~\ref{prop:tangent-space-identifications}(2)) and take the given inner product on every tangent space. Let
+$A\colon V\to V$ be a linear bijection.
+\begin{enumerate}
+\item If $A$ is hyperbolic, then $\varnothing$ and $\{0\}$ are the only hyperbolic sets of $A$, and the stable and the unstable subspaces at
+  the point $0$ are those of the linear map $A$.
+\item If $A$ is not hyperbolic, then $\varnothing$ is the only hyperbolic set of $A$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:hyperbolic-linear-maps, thm:hyperbolic-periodic-orbits, cor:tangent-vectors-with-bounded-orbits}
+The map $A$ is a $C^1$ diffeomorphism, and $DA^n(x)=A^n$ for all $x\in V$ and $n\in\mathbb{Z}$. (1) By
+Theorem~\ref{thm:hyperbolic-periodic-orbits} the set $\{0\}$ is a hyperbolic set with the subspaces of $A$. If $\Lambda$ is a hyperbolic set
+of $A$ and $x\in\Lambda$, then the set $\{A^nx:n\in\mathbb{Z}\}$ is contained in the compact set $\Lambda$, and so it is bounded. Hence
+$x=0$ by Theorem~\ref{thm:hyperbolic-linear-maps}. (2) By Theorem~\ref{thm:hyperbolic-linear-maps} there is $v\neq0$ in $V$ for which the
+set $\{A^nv:n\in\mathbb{Z}\}$ is bounded. At every point $x\in V$ the tangent vector $v$ has the images $DA^n(x)v=A^nv$. So $x$ does not
+belong to a hyperbolic set, by Corollary~\ref{cor:tangent-vectors-with-bounded-orbits}.
+\end{proof}
+
+On a torus the same linear algebra gives diffeomorphisms for which the whole manifold is a hyperbolic set.
+
+\begin{theorem}[Hyperbolic toral automorphisms are Anosov diffeomorphisms]\label{thm:hyperbolic-toral-automorphisms-are-anosov}
+\uses{def:anosov-diffeomorphism, def:hyperbolic-set, def:hyperbolic-toral-automorphism, def:toral-endomorphism, prop:toral-automorphisms,
+  thm:hyperbolic-linear-maps, prop:properties-of-the-torus, prop:riemannian-covering-metric}
+Let $d\geq1$, and let $\mathbb{T}^d$ have the smooth structure and the Riemannian metric for which the projection
+$\pi\colon\mathbb{R}^d\to\mathbb{T}^d$ is a local isometry for the Euclidean metric of $\mathbb{R}^d$. Let $A\in M_d(\mathbb{Z})$ with
+$\det A=1$ or $\det A=-1$. The following conditions are equivalent.
+\begin{enumerate}
+\item[(a)] No eigenvalue of $A$ has absolute value $1$, that is, $T_A$ is a hyperbolic toral automorphism.
+\item[(b)] The map $T_A$ is an Anosov diffeomorphism of $\mathbb{T}^d$.
+\item[(c)] The map $T_A$ has a hyperbolic set that is not empty.
+\end{enumerate}
+In this case the stable and the unstable subspaces at the point $\pi(x)$ are the images under $D\pi(x)$ of the stable and the unstable
+subspaces of the linear map $x\mapsto Ax$ of $\mathbb{R}^d$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:hyperbolic-linear-maps, def:hyperbolic-splitting, cor:tangent-vectors-with-bounded-orbits, prop:toral-automorphisms,
+  prop:rules-for-toral-endomorphisms, prop:local-isometry-properties, prop:properties-of-the-torus, prop:riemannian-covering-metric,
+  ex:riemannian-manifolds}
+By Proposition~\ref{prop:properties-of-the-torus}(1) the torus is the quotient of $\mathbb{R}^d$ by the group $\mathbb{Z}^d$ of
+translations, which acts by isometries, freely and properly discontinuously (Example~\ref{ex:riemannian-manifolds}(1)). So the smooth
+structure and the metric exist and are unique by Proposition~\ref{prop:riemannian-covering-metric}(2). For $x\in\mathbb{R}^d$ and
+$k\in\mathbb{Z}^d$ we have $\pi(x+k)=\pi(x)$, and therefore $D\pi(x+k)=D\pi(x)$. So for $u=\pi(x)$ the linear map
+$J_u=D\pi(x)\colon\mathbb{R}^d\to T_u\mathbb{T}^d$ depends only on $u$, and it is a bijection that preserves the norms. The map $\pi$ is a
+local diffeomorphism (Proposition~\ref{prop:local-isometry-properties}(1)), and $T_A(\pi(x))=\pi(Ax)$
+(Proposition~\ref{prop:rules-for-toral-endomorphisms}(1)). So $T_A$ is continuously differentiable, and so is its inverse, which is the
+toral automorphism of the matrix $A^{-1}$ (Proposition~\ref{prop:toral-automorphisms}). By the chain rule
+\[
+DT_A^n(u)\,J_u=J_{T_A^n(u)}\,A^n\qquad(u\in\mathbb{T}^d,\ n\in\mathbb{Z}).
+\]
+
+Let (a) hold, and let $S$ and $U$ be the stable and the unstable subspace of the linear map $x\mapsto Ax$. We put $E^s_u=J_uS$ and
+$E^u_u=J_uU$. By the displayed equation the conditions of Definition~\ref{def:hyperbolic-splitting} for these spaces are those of
+Theorem~\ref{thm:hyperbolic-linear-maps}(b) for $S$ and $U$ with the Euclidean norm. So $T_A$ has a hyperbolic splitting over the compact
+space $\mathbb{T}^d$, and (b) holds, with the subspaces in the last claim. Since $\mathbb{T}^d$ is not empty, (b) implies (c).
+
+Suppose that (a) does not hold. By Theorem~\ref{thm:hyperbolic-linear-maps} there is $v\neq0$ in $\mathbb{R}^d$ for which the set
+$\{A^nv:n\in\mathbb{Z}\}$ is bounded. For every $u\in\mathbb{T}^d$ the tangent vector $J_uv$ is not $0$, and the norms
+$\|DT_A^n(u)J_uv\|=|A^nv|$ are bounded. By Corollary~\ref{cor:tangent-vectors-with-bounded-orbits} no point of the torus belongs to a
+hyperbolic set, and (c) does not hold.
+\end{proof}
+
+For $d=1$ the only matrices are $1$ and $-1$, and the conditions are not satisfied. For $d=2$ hyperbolic toral automorphisms are described
+in Proposition~\ref{prop:automorphisms-of-the-two-dimensional-torus}.
+
+\begin{example}[The cat map, isometries, and the circle]\label{ex:hyperbolic-sets}
+\uses{thm:hyperbolic-toral-automorphisms-are-anosov, def:cat-map, cor:tangent-vectors-with-bounded-orbits, thm:hyperbolic-periodic-orbits,
+  def:hyperbolic-splitting, def:hyperbolic-set, prop:subsets-and-unions-of-hyperbolic-sets}
+\begin{enumerate}
+\item Let $A$ be the matrix with the rows $(2,1)$ and $(1,1)$, so that $T_A$ is the cat map (Definition~\ref{def:cat-map}). The matrix has
+  the eigenvalue $\frac{3+\sqrt5}2$ with the eigenvector $(1+\sqrt5,2)$ and the eigenvalue $\frac{3-\sqrt5}2$ with the eigenvector
+  $(1-\sqrt5,2)$. So $T_A$ is an Anosov diffeomorphism, and at every point the unstable subspace is spanned by the image of the first vector
+  and the stable subspace by that of the second one. The product of the eigenvalues is $1$. So the splitting has the constant $1$ and the
+  rate $\frac{3-\sqrt5}2$.
+\item Let $M$ be a smooth manifold of dimension $m\geq1$ with a continuous Riemannian metric, and let $f\colon M\to M$ be a $C^1$
+  diffeomorphism with $\|Df(x)v\|=\|v\|$ for all $x\in M$ and $v\in T_xM$. Then the empty set is the only hyperbolic set of $f$, because the
+  numbers $\|Df^n(x)v\|=\|v\|$ are bounded for $n\in\mathbb{Z}$. In particular this holds for the identity of $M$, for rotations of spheres,
+  and for translations of tori.
+\item Let $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and let $f\colon\mathbb{T}\to\mathbb{T}$ be the map with $f(x+\mathbb{Z})=F(x)+\mathbb{Z}$ for
+  $F(x)=x+\frac1{4\pi}\sin(2\pi x)$. Since $F(x+1)=F(x)+1$ and $\frac12\leq F'(x)\leq\frac32$ for $x\in\mathbb{R}$, this is a $C^1$
+  diffeomorphism. Its hyperbolic sets are the four subsets of $\{0+\mathbb{Z},\frac12+\mathbb{Z}\}$. Indeed the two points are fixed points
+  with $F'(0)=\frac32$ and $F'(\frac12)=\frac12$, so they are hyperbolic, and so are finite unions. At the first point the stable subspace
+  is $0$, and at the second one the unstable subspace is $0$. Let $u$ be another point. We may assume that $u=x+\mathbb{Z}$ with
+  $0<x<\frac12$, because the map $x\mapsto1-x$ commutes with $f$. For $0<t<\frac12$ we have $t<F(t)<\frac12$. So $F^n(x)$ increases to
+  $\frac12$ and $F^{-n}(x)$ decreases to $0$ as $n\to\infty$. The derivative of $F^n$ at $x$ is the product of the numbers $F'(F^k(x))$ for
+  $0\leq k<n$, which tend to $\frac12$, and the derivative of $F^{-n}$ at $x$ is the product of the numbers $F'(F^{-k}(x))^{-1}$ for
+  $1\leq k\leq n$, which tend to $\frac23$. So both derivatives tend to $0$ as $n\to\infty$, all tangent vectors at $u$ have bounded orbits,
+  and $u$ does not belong to a hyperbolic set.
+\end{enumerate}
+\end{example}
+
+\history
+
+In a paper of 1963 on stable manifolds, Smale called a periodic point $p$ of a diffeomorphism $T$ with $T^m(p)=p$ elementary if the
+derivative of $T^m$ at $p$ has no eigenvalue of absolute value $1$ \cite[Section~4, p.~105]{Smale1963}. The paper also shows that a linear
+map of a Euclidean space all of whose eigenvalues $\lambda_i$ satisfy $0<|\lambda_i|<1$ has a norm less than $1$ for a suitable norm of the
+space \cite[Theorem~3.1, p.~102]{Smale1963}. In his survey of 1967 Smale used the word hyperbolic for linear automorphisms of vector spaces
+of finite dimension, for fixed points, and for periodic points, and he described the splitting of the space by the eigenvalues
+\cite[Section~1.2, pp.~750--751]{Smale1967}.
+
+According to the same survey, Thom had communicated the two-dimensional toral example to Smale, who showed it to Anosov in the Soviet Union
+in 1961, and in 1962 Anosov announced his theorem that the diffeomorphisms that now bear his name are structurally stable
+\cite[p.~764]{Smale1967}. Anosov's note of 1962 \cite{Anosov1962} and his monograph of 1967 on geodesic flows \cite{Anosov1967}, to which
+the survey refers for the announcement and for the proofs, were not seen for this page. The survey defines an Anosov diffeomorphism by a
+continuous splitting of the tangent bundle that is invariant under the derivative, contracted on one summand, and expanded on the other,
+shows that on a compact manifold the choice of the Riemannian metric does not matter, and calls it apparent that the diffeomorphisms of the
+torus given by hyperbolic matrices in $GL(n,\mathbb{Z})$ are Anosov diffeomorphisms \cite[Section~1.3, pp.~758--760]{Smale1967}. The book of
+Arnold and Avez calls these diffeomorphisms, for maps of class $C^2$ of compact connected manifolds, $C$-diffeomorphisms, a terminology that
+it ascribes to Anosov \cite[p.~53 and Definition~13.3, p.~55]{ArnoldAvez1968}. It requires that the two subspaces have positive dimensions,
+which do not depend on the point, but not that they depend continuously on it, and it notes that they are uniquely determined
+\cite[Remark~13.4, p.~56]{ArnoldAvez1968}.
+
+Hyperbolic sets were introduced in the same survey of Smale, in order to treat Anosov diffeomorphisms, periodic orbits, and the invariant
+Cantor sets of other examples in one theory. There they are closed invariant sets over which the tangent bundle has a continuous invariant
+splitting of this kind, and the finite ones are described as the finite unions of hyperbolic periodic orbits
+\cite[Section~1.6, pp.~775--776]{Smale1967}. Hirsch, Palis, Pugh, and Shub define hyperbolic sets in 1970 as compact sets $\Lambda$ with
+$f(\Lambda)=\Lambda$ and require that the derivative contracts and expands in one step for some Riemannian metric
+\cite[Section~2, p.~123]{HirschPalisPughShub1970}. The definition by two constants on this page is that of Shub's lectures of 1978 on
+diffeomorphisms of compact manifolds \cite[Definition~4.1, p.~25]{Shub1978}. For such diffeomorphisms the lectures contain the criteria for
+fixed points and for periodic orbits in Theorem~\ref{thm:hyperbolic-periodic-orbits} \cite[Examples~4.3 and~4.4, pp.~27--28]{Shub1978}, and
+the equivalence of (a) and (b) in Theorem~\ref{thm:hyperbolic-toral-automorphisms-are-anosov} for matrices of determinant $1$
+\cite[Example~4.6, p.~29]{Shub1978}. The origin of the characterisation of the stable and the unstable subspaces by bounded orbits was not
+traced.
+
+% formalisation-note
+
+The definitions and most of the results on hyperbolic splittings and hyperbolic sets are formalised in Tau Ceti (by the Tau Ceti
+contributors), in the folder \nolinkurl{TauCeti/Dynamics/HyperbolicSet}. There a manifold may be modelled on a normed space of any
+dimension, it need not be a Hausdorff space, and a hyperbolic splitting is a structure that contains its constant and its rate; it is
+defined for sets $\Lambda$ with $f(\Lambda)\subseteq\Lambda$. The file \nolinkurl{Basic.lean} has the definitions, subsets, and the identity
+map, \nolinkurl{Uniqueness.lean} has the characterisation by the growth of tangent vectors and the splitting of the inverse,
+\nolinkurl{Inverse.lean} has the powers, \nolinkurl{Union.lean} the finite unions, \nolinkurl{Conjugacy.lean} the images under conjugacies,
+\nolinkurl{MetricChange.lean} the independence of the metric, and \nolinkurl{Linear.lean} the fixed point $0$ of linear maps of inner
+product spaces. The bound of Lemma~\ref{lem:bounded-derivatives-on-compact-sets} is in
+\nolinkurl{TauCeti/Geometry/Manifold/Riemannian/DerivativeBound.lean}. The cat map, diagonal maps, and rotations of the plane are treated in
+the folder \nolinkurl{TauCeti/Examples/Dynamics/HyperbolicSet}, for sets in the plane and not for the torus. These files do not contain the
+splitting of the space by the eigenvalues of a hyperbolic linear map as a hyperbolic splitting,
+Proposition~\ref{prop:hyperbolic-sets-of-a-power}, the criterion for periodic orbits, and
+Theorem~\ref{thm:hyperbolic-toral-automorphisms-are-anosov}.
