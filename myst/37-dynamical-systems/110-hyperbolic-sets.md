@@ -25,9 +25,10 @@ has no eigenvalue of absolute value $1$ ({prf:ref}`thm-hyperbolic-toral-automorp
 It also contains hyperbolic linear maps ({prf:ref}`def-hyperbolic-linear-map`) with their characterisation by a splitting of the space and
 by bounded orbits ({prf:ref}`thm-hyperbolic-linear-maps`); the definitions of hyperbolic splittings ({prf:ref}`def-hyperbolic-splitting`),
 hyperbolic sets ({prf:ref}`def-hyperbolic-set`), and Anosov diffeomorphisms ({prf:ref}`def-anosov-diffeomorphism`); the action of the powers
-of the derivative on a hyperbolic splitting ({prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting`); the inverse and the powers
-of a diffeomorphism ({prf:ref}`prop-hyperbolic-sets-of-inverses-and-powers`, and {prf:ref}`prop-hyperbolic-sets-of-a-power` for the
-converse); the fact that at the points of a hyperbolic set only the zero vector has a bounded orbit under all powers of the derivative
+of the derivative on a hyperbolic splitting ({prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting` and
+{prf:ref}`prop-lower-bounds-on-a-hyperbolic-splitting`); the inverse and the powers of a diffeomorphism
+({prf:ref}`prop-hyperbolic-sets-of-inverses-and-powers`, and {prf:ref}`prop-hyperbolic-sets-of-a-power` for the converse); the fact that at
+the points of a hyperbolic set only the zero vector has a bounded orbit under all powers of the derivative
 ({prf:ref}`cor-tangent-vectors-with-bounded-orbits`); subsets and finite unions of hyperbolic sets
 ({prf:ref}`prop-subsets-and-unions-of-hyperbolic-sets`); a bound for derivatives on compact sets
 ({prf:ref}`lem-bounded-derivatives-on-compact-sets`); the fact that hyperbolic sets do not depend on the Riemannian metric
@@ -165,33 +166,43 @@ A $C^1$ diffeomorphism $f\colon M\to M$ of a compact smooth manifold with a cont
 $M$ is a hyperbolic set of $f$.
 :::
 
-Condition (iii) of {prf:ref}`def-hyperbolic-splitting` concerns the powers $Df^n(x)$ with $n\geq0$ on the stable subspaces and those with
-$n\leq0$ on the unstable subspaces. For the exponents of the other sign it gives lower bounds, by which the vectors grow exponentially.
+By condition (ii) of {prf:ref}`def-hyperbolic-splitting` the derivative carries the splitting at a point to the splitting at the image of
+the point. The same holds for all powers of the derivative.
 
 :::{prf:proposition} Powers of the derivative
 :label: prop-powers-of-the-derivative-on-a-hyperbolic-splitting
 
 Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and let $E^s_x$ and $E^u_x$ be a
-hyperbolic splitting of $f$ over a set $\Lambda$, with the constant $C$ and the rate $\lambda$. Let $x\in\Lambda$.
-
-1. For every $n\in\mathbb{Z}$ we have $Df^n(x)E^s_x=E^s_{f^n(x)}$ and $Df^n(x)E^u_x=E^u_{f^n(x)}$.
-1. For every $n\geq0$
-
-   $$
-   \begin{aligned}
-   \|Df^n(x)v\|&\geq C^{-1}\lambda^{-n}\|v\|&&\text{for }v\in E^u_x,\\
-   \|Df^{-n}(x)v\|&\geq C^{-1}\lambda^{-n}\|v\|&&\text{for }v\in E^s_x.
-   \end{aligned}
-   $$
+hyperbolic splitting of $f$ over a set $\Lambda$. For all $x\in\Lambda$ and $n\in\mathbb{Z}$ we have $Df^n(x)E^s_x=E^s_{f^n(x)}$ and
+$Df^n(x)E^u_x=E^u_{f^n(x)}$.
 :::
 
 :::{prf:proof}
-(1) For $n\geq0$ this follows from condition (ii) and the chain rule by induction on $n$. For $n>0$ and $y=f^{-n}(x)$, which is a point of
+For $n\geq0$ this follows from condition (ii) and the chain rule by induction on $n$. For $n>0$ and $y=f^{-n}(x)$, which is a point of
 $\Lambda$, we have $Df^n(y)E^s_y=E^s_x$. The inverse of $Df^n(y)$ is $Df^{-n}(x)$, and so $Df^{-n}(x)E^s_x=E^s_y$. The same argument applies
 to the unstable subspaces.
+:::
 
-(2) Let $v\in E^u_x$ and $w=Df^n(x)v$. By (1) this is a vector in $E^u_{f^n(x)}$, and $v=Df^{-n}(f^n(x))w$. So $\|v\|\leq C\lambda^n\|w\|$
-by condition (iii). The second inequality is proved in the same way.
+Condition (iii) of {prf:ref}`def-hyperbolic-splitting` concerns the powers $Df^n(x)$ with $n\geq0$ on the stable subspaces and those with
+$n\leq0$ on the unstable subspaces. For the exponents of the other sign it gives lower bounds, by which the vectors grow exponentially.
+
+:::{prf:proposition} Lower bounds for the powers of the derivative
+:label: prop-lower-bounds-on-a-hyperbolic-splitting
+
+Let $f\colon M\to M$ be a $C^1$ diffeomorphism of a smooth manifold with a continuous Riemannian metric, and let $E^s_x$ and $E^u_x$ be a
+hyperbolic splitting of $f$ over a set $\Lambda$, with the constant $C$ and the rate $\lambda$. For all $x\in\Lambda$ and $n\geq0$ we have
+
+$$
+\begin{aligned}
+\|Df^n(x)v\|&\geq C^{-1}\lambda^{-n}\|v\|&&\text{for }v\in E^u_x,\\
+\|Df^{-n}(x)v\|&\geq C^{-1}\lambda^{-n}\|v\|&&\text{for }v\in E^s_x.
+\end{aligned}
+$$
+:::
+
+:::{prf:proof}
+Let $v\in E^u_x$ and $w=Df^n(x)v$. By {prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting` this is a vector in $E^u_{f^n(x)}$,
+and $v=Df^{-n}(f^n(x))w$. So $\|v\|\leq C\lambda^n\|w\|$ by condition (iii). The second inequality is proved in the same way.
 :::
 
 :::{prf:proposition} Inverses and powers
@@ -211,8 +222,8 @@ $f^{-1}$ and $f^k$ for every $k\geq1$.
 
 :::{prf:proof}
 We have $f^{-1}(\Lambda)=\Lambda$ and $f^k(\Lambda)=\Lambda$. The invariance of the subspaces under $Df^{-1}$ and $Df^k$ is
-{prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting`(1). In (1) the two inequalities of condition (iii) change their places.
-In (2) they are the inequalities of the splitting of $f$ for the exponents $kn$, because $C\lambda^{kn}=C(\lambda^k)^n$.
+{prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting`. In (1) the two inequalities of condition (iii) change their places. In
+(2) they are the inequalities of the splitting of $f$ for the exponents $kn$, because $C\lambda^{kn}=C(\lambda^k)^n$.
 :::
 
 (sec-hs-growth)=
@@ -236,8 +247,7 @@ hyperbolic splitting of $f$ over a set $\Lambda$. Let $x\in\Lambda$ and $v\in T_
 :::{prf:proof}
 Let $C$ be the constant and $\lambda$ the rate of the splitting. (1) If $v\in E^s_x$, then $\|Df^n(x)v\|\leq C\lambda^n\|v\|$ tends to $0$,
 and convergent sequences are bounded. Conversely, let $\|Df^n(x)v\|\leq B$ for every $n\geq0$, and let $v=s+u$ with $s\in E^s_x$ and
-$u\in E^u_x$. Then $\|Df^n(x)u\|\leq B+C\|s\|$ for every $n\geq0$. By {prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting`(2)
-we get
+$u\in E^u_x$. Then $\|Df^n(x)u\|\leq B+C\|s\|$ for every $n\geq0$. By {prf:ref}`prop-lower-bounds-on-a-hyperbolic-splitting` we get
 
 $$
 \|u\|\leq C\lambda^n\|Df^n(x)u\|\leq C\lambda^n\bigl(B+C\|s\|\bigr)\qquad(n\geq0),
@@ -276,7 +286,7 @@ By {prf:ref}`thm-stable-and-unstable-vectors` the vector $v$ belongs to $E^s_x\c
 By this corollary a set is not hyperbolic if it contains a point with a tangent vector $v\neq0$ whose images under all powers of the
 derivative stay bounded. At the points of a hyperbolic set every tangent vector $v\neq0$ even grows exponentially, in the future or in the
 past. Let the splitting have the constant $C$ and the rate $\lambda$, and let $v=s+u$ with $s\in E^s_x$ and $u\in E^u_x$. By
-{prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting`(2)
+{prf:ref}`prop-lower-bounds-on-a-hyperbolic-splitting`
 
 $$
 \|Df^n(x)v\|\geq C^{-1}\lambda^{-n}\|u\|-C\lambda^n\|s\|\qquad(n\geq0),

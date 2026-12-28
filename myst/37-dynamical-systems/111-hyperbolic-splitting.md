@@ -21,7 +21,8 @@ theorem that an Anosov diffeomorphism of a manifold of positive dimension has st
 ({prf:ref}`thm-stable-and-unstable-directions-of-anosov-diffeomorphisms`).
 
 It also contains a criterion for the continuity of families of complementary subspaces of the fibres of a vector bundle
-({prf:ref}`thm-complementary-families-of-subspaces`) and its consequence for their dimensions
+({prf:ref}`thm-complementary-families-of-subspaces`), its converse and the existence of local bases
+({prf:ref}`prop-local-bases-of-complementary-families`), and its consequence for the dimensions
 ({prf:ref}`cor-dimensions-of-complementary-families`); the definition of the stable and the unstable bundle
 ({prf:ref}`def-stable-and-unstable-bundle`); and the fact that the dimensions of the stable and the unstable subspaces are locally constant
 ({prf:ref}`cor-dimensions-of-the-stable-and-unstable-subspaces`).
@@ -39,27 +40,23 @@ $w\in W$.
 ## Complementary families of subspaces
 
 Let the fibres of a vector bundle be direct sums of two subspaces. The two families of subspaces may depend on the point in an irregular
-way. The following theorem says that they depend continuously on it if and only if each of the two families forms a closed set. It gives the
-continuity of a hyperbolic splitting, because the stable and the unstable vectors are described by inequalities between continuous
-functions.
+way. The following theorem says that they depend continuously on it if each of the two families forms a closed set. The converse holds as
+well ({prf:ref}`prop-local-bases-of-complementary-families`). The theorem gives the continuity of a hyperbolic splitting, because the stable
+and the unstable vectors are described by inequalities between continuous functions.
 
 :::{prf:theorem} Complementary families of subspaces
 :label: thm-complementary-families-of-subspaces
 
-Let $p\colon E\to B$ be a real vector bundle of finite rank $m$. For every $b\in B$ let $V_b$ and $W_b$ be linear subspaces of $E_b$ with
-$E_b=V_b\oplus W_b$, and let $P_b\colon E_b\to E_b$ be the projection onto $V_b$ along $W_b$. The following conditions are equivalent.
-
-- (a) The sets $V=\bigcup_{b\in B}V_b$ and $W=\bigcup_{b\in B}W_b$ are closed in $E$.
-- (b) The map $P\colon E\to E$ that agrees with $P_b$ on $E_b$ for every $b\in B$ is a homomorphism of vector bundles.
-- (c) Every point of $B$ belongs to an open set $O$ for which there are a number $k\in\{0,\dots,m\}$ and sections $s_1,\dots,s_m$ of $p$
-  over $O$ such that for every $b\in O$ the vectors $s_1(b),\dots,s_k(b)$ are a basis of $V_b$ and the vectors $s_{k+1}(b),\dots,s_m(b)$ are
-  a basis of $W_b$.
+Let $p\colon E\to B$ be a real vector bundle of finite rank. For every $b\in B$ let $V_b$ and $W_b$ be linear subspaces of $E_b$ with
+$E_b=V_b\oplus W_b$, and let $P_b\colon E_b\to E_b$ be the projection onto $V_b$ along $W_b$. If the sets $V=\bigcup_{b\in B}V_b$ and
+$W=\bigcup_{b\in B}W_b$ are closed in $E$, then the map $P\colon E\to E$ that agrees with $P_b$ on $E_b$ for every $b\in B$ is a
+homomorphism of vector bundles.
 :::
 
 :::{prf:proof}
-Let (a) hold. Let $h$ be an element of the atlas of $p$ over an open set $O$, let $F$ be the fibre of $p$, and for $b\in O$ let
+Let $h$ be an element of the atlas of $p$ over an open set $O$, let $F$ be the fibre of $p$, and for $b\in O$ let
 $A_b=\hat h_b\circ P_b\circ\hat h_b^{-1}$, a linear map $F\to F$. We show that $b\mapsto A_b$ is a continuous map $O\to\mathcal{L}(F)$. By
-{prf:ref}`prop-vector-bundle-homomorphisms`(1) this implies (b). Let
+{prf:ref}`prop-vector-bundle-homomorphisms`(1) this implies the claim. Let
 
 $$
 \begin{aligned}
@@ -80,24 +77,41 @@ This is a closed and bounded subset of a vector space of finite dimension, and s
 {prf:ref}`thm-heine-borel`(3)). For $b\in O$ let $r_b=1+\|A_b\|$. The pair $(r_b^{-1},r_b^{-1}A_b)$ is the only element $(t,A)$ of $K$ with
 $(b,t,A)\in Z$, because $A=tA_b$ and $t+\|A\|=1$ give $tr_b=1$. So the map $O\to K$, $b\mapsto(r_b^{-1},r_b^{-1}A_b)$, has the closed graph
 $Z\cap(O\times K)$, and it is continuous by {prf:ref}`prop-closed-graph`(1). Since $r_b^{-1}>0$, also $b\mapsto A_b$ is continuous.
-
-Let (b) hold. Let $b_0\in B$, let $h$ be an element of the atlas of $p$ over an open set $O$ with $b_0\in O$, and let $e_1,\dots,e_m$ be a
-basis of $E_{b_0}$ with $e_1,\dots,e_k\in V_{b_0}$ and $e_{k+1},\dots,e_m\in W_{b_0}$. For $b\in O$ let $c_i(b)=h^{-1}(b,\hat h(e_i))$. We
-put $s_i(b)=P(c_i(b))$ for $i\leq k$ and $s_i(b)=c_i(b)-P(c_i(b))$ for $i>k$. Since $P$ is continuous
-({prf:ref}`prop-vector-bundle-homomorphisms`(2)), these are sections of $p$ over $O$ ({prf:ref}`prop-vector-bundle-fibres`(4)), and
-$s_i(b_0)=e_i$. By {prf:ref}`prop-vector-bundle-frames`(3) we may assume, after replacing $O$ by a smaller open set that contains $b_0$,
-that $s_1(b),\dots,s_m(b)$ is a basis of $E_b$ for every $b\in O$. We have $s_i(b)\in V_b$ for $i\leq k$ and $s_i(b)\in W_b$ for $i>k$. So
-$\dim V_b\geq k$ and $\dim W_b\geq m-k$. The sum of the two dimensions is $m$, and so both are equalities. This proves (c).
-
-Let (c) hold, and let $O$, $k$, and $s_1,\dots,s_m$ be as in (c). By {prf:ref}`prop-vector-bundle-frames`(1) the coefficients
-$t_1,\dots,t_m$ of $e=t_1s_1(b)+\dots+t_ms_m(b)$ are continuous functions of $e\in p^{-1}(O)$. The set $V\cap p^{-1}(O)$ is given by the
-equations $t_i=0$ for $i>k$, and $W\cap p^{-1}(O)$ by the equations $t_i=0$ for $i\leq k$. So both are closed in $p^{-1}(O)$. The open sets
-$p^{-1}(O)$ cover $E$, and hence $V$ and $W$ are closed.
 :::
 
 For one family of subspaces, closedness does not imply continuity. In the product bundle $\mathbb{R}\times\mathbb{R}\to\mathbb{R}$ let
 $V_0=\mathbb{R}$ and $V_b=0$ for $b\neq0$. The union of these subspaces is closed, but the dimension of $V_b$ is not constant near $0$. The
 union of the complementary subspaces $W_0=0$ and $W_b=\mathbb{R}$ for $b\neq0$ is not closed.
+
+:::{prf:proposition} Local bases of complementary families
+:label: prop-local-bases-of-complementary-families
+
+Let $p\colon E\to B$ be a real vector bundle of finite rank $m$. For every $b\in B$ let $V_b$ and $W_b$ be linear subspaces of $E_b$ with
+$E_b=V_b\oplus W_b$, and let $P\colon E\to E$ be the map that agrees on $E_b$ with the projection onto $V_b$ along $W_b$ for every $b\in B$.
+The following conditions are equivalent.
+
+- (a) The map $P$ is a homomorphism of vector bundles.
+- (b) Every point of $B$ belongs to an open set $O$ for which there are a number $k\in\{0,\dots,m\}$ and sections $s_1,\dots,s_m$ of $p$
+  over $O$ such that for every $b\in O$ the vectors $s_1(b),\dots,s_k(b)$ are a basis of $V_b$ and the vectors $s_{k+1}(b),\dots,s_m(b)$ are
+  a basis of $W_b$.
+
+In this case the sets $V=\bigcup_{b\in B}V_b$ and $W=\bigcup_{b\in B}W_b$ are closed in $E$.
+:::
+
+:::{prf:proof}
+Let (a) hold. Let $b_0\in B$, let $h$ be an element of the atlas of $p$ over an open set $O$ with $b_0\in O$, and let $e_1,\dots,e_m$ be a
+basis of $E_{b_0}$ with $e_1,\dots,e_k\in V_{b_0}$ and $e_{k+1},\dots,e_m\in W_{b_0}$. For $b\in O$ let $c_i(b)=h^{-1}(b,\hat h(e_i))$. We
+put $s_i(b)=P(c_i(b))$ for $i\leq k$ and $s_i(b)=c_i(b)-P(c_i(b))$ for $i>k$. Since $P$ is continuous
+({prf:ref}`prop-vector-bundle-homomorphisms`(2)), these are sections of $p$ over $O$ ({prf:ref}`prop-vector-bundle-fibres`(4)), and
+$s_i(b_0)=e_i$. By {prf:ref}`prop-vector-bundle-frames`(3) we may assume, after replacing $O$ by a smaller open set that contains $b_0$,
+that $s_1(b),\dots,s_m(b)$ is a basis of $E_b$ for every $b\in O$. We have $s_i(b)\in V_b$ for $i\leq k$ and $s_i(b)\in W_b$ for $i>k$. So
+$\dim V_b\geq k$ and $\dim W_b\geq m-k$. The sum of the two dimensions is $m$, and so both are equalities. This proves (b).
+
+Let (b) hold, and let $O$, $k$, and $s_1,\dots,s_m$ be as in (b). By {prf:ref}`prop-vector-bundle-frames`(1) the coefficients
+$t_1,\dots,t_m$ of $e=t_1s_1(b)+\dots+t_ms_m(b)$ are continuous functions of $e\in p^{-1}(O)$. The set $V\cap p^{-1}(O)$ is given by the
+equations $t_i=0$ for $i>k$, and $W\cap p^{-1}(O)$ by the equations $t_i=0$ for $i\leq k$. So both are closed in $p^{-1}(O)$. The open sets
+$p^{-1}(O)$ cover $E$, and hence $V$ and $W$ are closed. By {prf:ref}`thm-complementary-families-of-subspaces` this implies (a).
+:::
 
 :::{prf:corollary} Dimensions of complementary families
 :label: cor-dimensions-of-complementary-families
@@ -108,7 +122,9 @@ and $b\mapsto\dim W_b$ are locally constant on $B$.
 :::
 
 :::{prf:proof}
-This is contained in {prf:ref}`thm-complementary-families-of-subspaces`(c).
+By {prf:ref}`thm-complementary-families-of-subspaces` the projections onto $V_b$ along $W_b$ form a homomorphism of vector bundles. So
+condition (b) of {prf:ref}`prop-local-bases-of-complementary-families` holds, and on the set $O$ in this condition the two dimensions have
+the constant values $k$ and $m-k$, where $m$ is the rank of $p$.
 :::
 
 (sec-sh-bundles)=
@@ -165,27 +181,27 @@ $x\mapsto(x,0)$.
 :::{prf:theorem} Continuity of the hyperbolic splitting
 :label: thm-continuity-of-the-hyperbolic-splitting
 
-Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$, let $m$ be the dimension of $M$, and for $x\in\Lambda$ let
-$P^s_x\colon T_xM\to T_xM$ be the projection onto $E^s_x$ along $E^u_x$.
-
-1. The map $P^s\colon TM|_\Lambda\to TM|_\Lambda$, $(x,v)\mapsto(x,P^s_xv)$, is a homomorphism of vector bundles. In particular it is
-   continuous.
-1. Every point of $\Lambda$ has a neighbourhood $O$ that is open in $\Lambda$ and for which there are a number $k\in\{0,\dots,m\}$ and
-   continuous maps $x\mapsto(x,e_i(x))$ from $O$ to $TM$ for $i=1,\dots,m$ such that for every $x\in O$ the vectors $e_1(x),\dots,e_k(x)$
-   are a basis of $E^s_x$ and the vectors $e_{k+1}(x),\dots,e_m(x)$ are a basis of $E^u_x$.
+Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f\colon M\to M$, and for $x\in\Lambda$ let $P^s_x\colon T_xM\to T_xM$ be the
+projection onto $E^s_x$ along $E^u_x$. The map $P^s\colon TM|_\Lambda\to TM|_\Lambda$, $(x,v)\mapsto(x,P^s_xv)$, is a homomorphism of vector
+bundles. In particular it is continuous.
 :::
 
 :::{prf:proof}
 The set $\Lambda$ is compact, and so it is closed in the Hausdorff space $M$ ({prf:ref}`thm-compact-sets-hausdorff`(2)). By
 {prf:ref}`thm-stable-and-unstable-bundles-are-closed`(2) the sets $E^s_\Lambda$ and $E^u_\Lambda$ are closed in $TM$, and hence in
-$TM|_\Lambda$. So the claims are the conditions (b) and (c) of {prf:ref}`thm-complementary-families-of-subspaces` for the vector bundle
-$TM|_\Lambda\to\Lambda$. Homomorphisms of vector bundles are continuous ({prf:ref}`prop-vector-bundle-homomorphisms`(2)).
+$TM|_\Lambda$. So the first claim is {prf:ref}`thm-complementary-families-of-subspaces` for the vector bundle $TM|_\Lambda\to\Lambda$.
+Homomorphisms of vector bundles are continuous ({prf:ref}`prop-vector-bundle-homomorphisms`(2)).
 :::
 
-The projection onto $E^u_x$ along $E^s_x$ is $v\mapsto v-P^s_xv$, and so it depends continuously on $x$ as well. If the dimension of $E^s_x$
-is the same number $k$ for all $x\in\Lambda$, then $E^s_\Lambda\to\Lambda$ and $E^u_\Lambda\to\Lambda$ are vector bundles of the ranks $k$
-and $m-k$. Their linear local trivialisations over the sets $O$ in (2) are given by the coordinates with respect to the bases
-$e_1(x),\dots,e_k(x)$ and $e_{k+1}(x),\dots,e_m(x)$, which are continuous functions on the inverse image of $O$.
+The projection onto $E^u_x$ along $E^s_x$ is $v\mapsto v-P^s_xv$, and so it depends continuously on $x$ as well.
+
+The two subspaces also have local bases that depend continuously on the point. Let $m$ be the dimension of $M$. By
+{prf:ref}`prop-local-bases-of-complementary-families`, applied to the vector bundle $TM|_\Lambda\to\Lambda$, every point of $\Lambda$ has a
+neighbourhood $O$ that is open in $\Lambda$ and for which there are a number $k\in\{0,\dots,m\}$ and continuous maps $x\mapsto(x,e_i(x))$
+from $O$ to $TM$ for $i=1,\dots,m$ such that for every $x\in O$ the vectors $e_1(x),\dots,e_k(x)$ are a basis of $E^s_x$ and the vectors
+$e_{k+1}(x),\dots,e_m(x)$ are a basis of $E^u_x$. If the dimension of $E^s_x$ is the same number $k$ for all $x\in\Lambda$, then
+$E^s_\Lambda\to\Lambda$ and $E^u_\Lambda\to\Lambda$ are vector bundles of the ranks $k$ and $m-k$. Their linear local trivialisations over
+the sets $O$ are given by the coordinates with respect to these bases, which are continuous functions on the inverse image of $O$.
 
 :::{prf:corollary} Dimensions of the stable and the unstable subspaces
 :label: cor-dimensions-of-the-stable-and-unstable-subspaces
@@ -221,12 +237,12 @@ There is a number $D>0$ with the following properties.
 :::{prf:proof}
 Let $x_0\in\Lambda$, and let $\varphi$ be a chart of $M$ at $x_0$. By {prf:ref}`prop-riemannian-metric-comparison`(2) there are $c>0$ and an
 open neighbourhood $O$ of $x_0$ in the domain of $\varphi$ with $c^{-1}\|v\|\leq|v_\varphi|\leq c\|v\|$ for all $x\in O$ and $v\in T_xM$. By
-{prf:ref}`thm-continuity-of-the-hyperbolic-splitting`(1) there is a continuous map $x\mapsto A_x$ from $\Lambda\cap O$ to the space of
-linear maps of $\mathbb{R}^m$, where $m=\dim M$, with $(P^s_xv)_\varphi=A_xv_\varphi$. After a change of $O$ we may assume that the norms
-$\|A_x\|$ for $x\in\Lambda\cap O$ are bounded by a number $a$. Then $\|P^s_xv\|\leq c^2a\|v\|$ for all $x\in\Lambda\cap O$ and $v\in T_xM$.
-Finitely many of these neighbourhoods cover the compact set $\Lambda$. So there is $D_0>0$ with $\|P^s_xv\|\leq D_0\|v\|$ for all
-$x\in\Lambda$ and $v\in T_xM$. Since $P^u_xv=v-P^s_xv$, the number $D=1+D_0$ satisfies (1). For $v\in E^s_x$ and $w\in E^u_x$ we have
-$v=P^s_x(v+w)$ and $w=P^u_x(v+w)$, and (2) follows.
+{prf:ref}`thm-continuity-of-the-hyperbolic-splitting` there is a continuous map $x\mapsto A_x$ from $\Lambda\cap O$ to the space of linear
+maps of $\mathbb{R}^m$, where $m=\dim M$, with $(P^s_xv)_\varphi=A_xv_\varphi$. After a change of $O$ we may assume that the norms $\|A_x\|$
+for $x\in\Lambda\cap O$ are bounded by a number $a$. Then $\|P^s_xv\|\leq c^2a\|v\|$ for all $x\in\Lambda\cap O$ and $v\in T_xM$. Finitely
+many of these neighbourhoods cover the compact set $\Lambda$. So there is $D_0>0$ with $\|P^s_xv\|\leq D_0\|v\|$ for all $x\in\Lambda$ and
+$v\in T_xM$. Since $P^u_xv=v-P^s_xv$, the number $D=1+D_0$ satisfies (1). For $v\in E^s_x$ and $w\in E^u_x$ we have $v=P^s_x(v+w)$ and
+$w=P^u_x(v+w)$, and (2) follows.
 :::
 
 A hyperbolic splitting is defined for every set $\Lambda$ with $f(\Lambda)=\Lambda$, for example for a single orbit. The estimates pass to
@@ -270,7 +286,7 @@ that is spanned by $h^{-1}(x,a_{k+1}),\dots,h^{-1}(x,a_m)$. Then $\dim S=k$ and 
 $S$ is the limit in $TM$ of the vectors $v_j=\sum_{i\leq k}t_ih^{-1}(x_j,a_{j,i})\in E^s_{x_j}$. The numbers $\|Df^n(x_j)v_j\|$ converge to
 $\|Df^n(x)v\|$ for every $n\in\mathbb{Z}$, because the tangent map of $f^n$ and the norm on $TM$ are continuous
 ({prf:ref}`prop-riemannian-metric-continuity`(2)). So {prf:ref}`def-hyperbolic-splitting`(iii) and
-{prf:ref}`prop-powers-of-the-derivative-on-a-hyperbolic-splitting`(2) for the vectors $v_j$ give
+{prf:ref}`prop-lower-bounds-on-a-hyperbolic-splitting` for the vectors $v_j$ give
 
 $$
 \|Df^n(x)v\|\leq C\lambda^n\|v\|\quad\text{and}\quad\|v\|\leq C\lambda^n\|Df^{-n}(x)v\|\qquad(v\in S,\ n\geq0).
@@ -291,7 +307,8 @@ $T_xM=G^s_x\oplus G^u_x$, and the first inequalities are the estimates that we n
 It follows that the projections onto the stable subspaces depend continuously on $x\in\Lambda$, and that the dimensions are locally
 constant, for every hyperbolic splitting, whether or not $\Lambda$ is compact. Indeed the stable and the unstable bundle over
 $\overline\Lambda$ are closed by {prf:ref}`thm-stable-and-unstable-bundles-are-closed`(2), and
-{prf:ref}`thm-complementary-families-of-subspaces` applies to the vector bundle $TM|_{\overline\Lambda}$.
+{prf:ref}`thm-complementary-families-of-subspaces` and {prf:ref}`cor-dimensions-of-complementary-families` apply to the vector bundle
+$TM|_{\overline\Lambda}$.
 
 (sec-sh-adapted-metrics)=
 ## Adapted metrics
@@ -323,7 +340,7 @@ $$
 \langle v,w\rangle'=\sum_{j=0}^{N-1}\mu_0^{-2j}\Bigl(\langle Df^j(x)v^s,Df^j(x)w^s\rangle+\langle Df^{-j}(x)v^u,Df^{-j}(x)w^u\rangle\Bigr).
 $$
 
-The terms with $j=0$ show that this is an inner product on $T_xM$. By {prf:ref}`thm-continuity-of-the-hyperbolic-splitting`(1) the maps
+The terms with $j=0$ show that this is an inner product on $T_xM$. By {prf:ref}`thm-continuity-of-the-hyperbolic-splitting` the maps
 $v\mapsto v^s$ and $v\mapsto v^u$ are continuous on $TM|_\Lambda$, and so are the tangent maps of the powers of $f$ and the given metric. So
 $\langle\cdot,\cdot\rangle'$ is continuous, and by {prf:ref}`prop-riemannian-metric-continuity`(3) it is a Riemannian metric on the vector
 bundle $TM|_\Lambda$. Let $\|v\|'$ be its norms. For $x\in\Lambda$ and $v\in E^s_x$ we have $Df(x)v\in E^s_{f(x)}$ and
