@@ -256,14 +256,18 @@ $s,t\in I$ and $x\in E$ as soon as $\varepsilon_n<\exp(1-e^{(C+1)|I|})$.
 % history
 
 In 1898 Osgood considered one equation $y'=f(x,y)$ with a continuous function $f$ such that $|f(x,y)-f(x,y')|\leq\omega(|y-y'|)$, where
-$\omega$ is continuous with $\omega(0)=0$ and $\omega(u)>0$ for $u>0$. He proved that only one solution goes through each point if the
-integral of $1/\omega$ diverges at $0$, and named $\omega(u)=ku\log\frac1u$ among the examples (§9, pp. 343–345 of {cite}`Osgood1898`).
-Bahouri and Chemin state for a time-dependent log-Lipschitz field on $\mathbb{R}^d$, whose constant is an integrable function of the time,
-that it has a unique continuous flow of homeomorphisms, with the estimate of {prf:ref}`thm-hoelder-estimate-log-lipschitz`(1), and they
-attribute this theorem to a paper of Wolibner of 1933, which we have not seen (pp. VII-1 to VII-2 of {cite}`BahouriChemin1994`). They say
-that the velocity field of a solution of the Euler equations in the plane is of this kind if its vorticity is bounded and the gradient of
-the vorticity is integrable to some power $p$. They also construct a solution of these equations whose flow at the time $t$ is in no Hölder
-class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of {cite}`BahouriChemin1994`).
+$\omega$ is continuous with $\omega(0)=0$ and $\omega(u)>0$ for $u>0$. The paper proves that only one solution goes through each point if
+the integral of $1/\omega$ diverges at $0$, and named $\omega(u)=ku\log\frac1u$ among the examples (§9, pp. 343–345 of {cite}`Osgood1898`).
+
+In 1933 Wolibner studied the velocity field of an incompressible fluid in a plane region that is bounded by analytic curves, and showed that
+its values at two points of the distance $r\leq\frac12$ differ by at most $Hr\log\frac1r$ with a constant $H$. The paper also proves that
+the equations of the trajectories have exactly one solution for given initial values, and that two trajectories which start at a distance
+$r\leq(\frac12)^{e^{Ht}}$ have after the time $t$ a distance between $r^{e^{Ht}}$ and $r^{e^{-Ht}}$ (Propriétés I, III, and IV, pp. 701 and
+712 of {cite}`Wolibner1933`). Bahouri and Chemin attribute to Wolibner the theorem that a time-dependent log-Lipschitz field on
+$\mathbb{R}^d$, whose constant is an integrable function of the time, has a unique continuous flow of homeomorphisms, with the estimate of
+{prf:ref}`thm-hoelder-estimate-log-lipschitz`(1) (pp. VII-1 to VII-2 of {cite}`BahouriChemin1994`). They construct a solution of the Euler
+equations in the plane whose flow at the time $t$ is in no Hölder class with an exponent greater than $e^{-t}$ (Théorème 1.4, p. VII-6 of
+{cite}`BahouriChemin1994`).
 
 % formalisation-note
 

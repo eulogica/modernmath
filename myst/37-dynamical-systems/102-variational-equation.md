@@ -420,21 +420,22 @@ correspond to all vector fields.
 % history
 
 In a note of 1900 Hadamard says that Bendixson and Picard had proved, without the assumption that the equations are analytic, that the
-solutions are continuous and differentiable as functions of the constants of integration, and he gives a short proof from his course of
-1897–98. There the derivatives of the solutions solve a system of linear equations (pp. 64–66 of {cite}`Hadamard1900`). The paper of
-Bendixson of 1896 considers one equation $y'=f(x,y)$ with $f$ and $\partial f/\partial y$ continuous. It proves that the derivative of the
-solution with respect to the initial value $y_0$ is the exponential of the integral of $\partial f/\partial y$ along the solution, and that
-the derivative with respect to the initial point $x_0$ is the product of this exponential and $-f(x_0,y_0)$ (pp. 221 and 225 of
-{cite}`Bendixson1896`). These are the formulas of {prf:ref}`thm-variational-equation`(2) and (3) in dimension one. In 1919 Gronwall proved
-the differentiability of the solutions of a system with respect to a parameter with the inequality that has his name (pp. 292–295 of
+solutions are continuous and differentiable as functions of the constants of integration, and the note gives a short proof from a course of
+1897–98. There the derivatives of the solutions solve a system of linear equations (pp. 64–66 of {cite}`Hadamard1900`). The work of Picard
+is a note in the fourth volume of the lectures of Darboux on the theory of surfaces, which we have not seen. The paper of Bendixson of 1896
+considers one equation $y'=f(x,y)$ with $f$ and $\partial f/\partial y$ continuous. It proves that the derivative of the solution with
+respect to the initial value $y_0$ is the exponential of the integral of $\partial f/\partial y$ along the solution, and that the derivative
+with respect to the initial point $x_0$ is the product of this exponential and $-f(x_0,y_0)$ (pp. 221 and 225 of {cite}`Bendixson1896`).
+These are the formulas of {prf:ref}`thm-variational-equation`(2) and (3) in dimension one. In 1919 Gronwall proved the differentiability of
+the solutions of a system with respect to a parameter with the inequality that is now called Grönwall's inequality (pp. 292–295 of
 {cite}`Gronwall1919`).
 
 For fields of class $C^p$ on open subsets of Banach spaces, with $p\geq1$, Lang proves that the local flow is of class $C^p$ and that its
 derivative solves the linearised equation, by an induction that uses linear equations with parameters (Proposition 1.9, p. 76, and Theorem
-1.11, p. 79 of {cite}`Lang1999`), and he reduces parameters to initial values (p. 72 of {cite}`Lang1999`). In the book of Lee it is proved
-that a smooth vector field on a smooth manifold has a unique maximal smooth flow, whose domain is an open subset of $\mathbb{R}\times M$
-(Theorem 9.12, pp. 212–214 of {cite}`Lee2013`). For a complete vector field the domain is $\mathbb{R}\times M$, and this is the first part
-of {prf:ref}`thm-complete-fields-and-smooth-flows`.
+1.11, p. 79 of {cite}`Lang1999`), and reduces parameters to initial values (p. 72 of {cite}`Lang1999`). In the book of Lee it is proved that
+a smooth vector field on a smooth manifold has a unique maximal smooth flow, whose domain is an open subset of $\mathbb{R}\times M$ (Theorem
+9.12, pp. 212–214 of {cite}`Lee2013`). For a complete vector field the domain is $\mathbb{R}\times M$, and this is the first part of
+{prf:ref}`thm-complete-fields-and-smooth-flows`.
 
 % formalisation-note
 

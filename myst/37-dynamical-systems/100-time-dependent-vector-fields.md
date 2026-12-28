@@ -434,15 +434,15 @@ time-dependent fields on manifolds, where the evolution family has the compositi
 (Theorem 9.48, pp. 236–238 of {cite}`Lee2013`).
 
 In 1942 Nagumo considered a continuous field $f(x,y)$ on an open subset $D$ of $\mathbb{R}\times\mathbb{R}^n$ and a set $A\subseteq D$ that
-is closed in $D$. He proved that through every point of $A$ there is an integral curve that stays in $A$ for some time to the right if and
-only if every point of $A$ has points of $A$ to its right, arbitrarily near, such that the slope of the segment to them is arbitrarily near
-to the value of $f$ (Satz 1, p. 552 of {cite}`Nagumo1942`). For a field that is Lipschitz in the space variable there is only one integral
-curve through a point, and this gives the case of finite dimension of {prf:ref}`thm-nagumo-invariant-closed-sets`. Bony proved in 1969 for a
-Lipschitz field on an open subset of $\mathbb{R}^n$ that an integral curve which meets a closed set $F$ stays in $F$ if the field is
-orthogonal to all exterior normals of $F$ (Définition 2.2 and Théorème 2.1, p. 280 of {cite}`Bony1969`). For a closed subset $M$ of a Banach
-space and a bounded continuous field that is the sum of a field with a one-sided Lipschitz condition and a field with a Lipschitz condition
-for the measure of non-compactness, Herzog and Volkmann prove that condition (b) implies the existence of solutions with values in $M$
-(Theorem 1, p. 1 of {cite}`HerzogVolkmann2018`).
+is closed in $D$. The paper proves that through every point of $A$ there is an integral curve that stays in $A$ for some time to the right
+if and only if every point of $A$ has points of $A$ to its right, arbitrarily near, such that the slope of the segment to them is
+arbitrarily near to the value of $f$ (Satz 1, p. 552 of {cite}`Nagumo1942`). For a field that is Lipschitz in the space variable there is
+only one integral curve through a point, and this gives the case of finite dimension of {prf:ref}`thm-nagumo-invariant-closed-sets`. Bony
+proved in 1969 for a Lipschitz field on an open subset of $\mathbb{R}^n$ that an integral curve which meets a closed set $F$ stays in $F$ if
+the field is orthogonal to all exterior normals of $F$ (Définition 2.2 and Théorème 2.1, p. 280 of {cite}`Bony1969`). For a closed subset
+$M$ of a Banach space and a bounded continuous field that is the sum of a field with a one-sided Lipschitz condition and a field with a
+Lipschitz condition for the measure of non-compactness, Herzog and Volkmann prove that condition (b) implies the existence of solutions with
+values in $M$ (Theorem 1, p. 1 of {cite}`HerzogVolkmann2018`).
 
 % formalisation-note
 

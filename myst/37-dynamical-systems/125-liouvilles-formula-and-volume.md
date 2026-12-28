@@ -235,12 +235,12 @@ equation for the functions $\omega_t$, which are the initial function $\omega_a$
 % history
 
 Liouville considered in 1838 a system of $n$ differential equations $\frac{dx_i}{dt}=P_i(t,x_1,\dots,x_n)$ and the determinant $u$ of the
-derivatives of the solutions with respect to $n$ arbitrary constants. He proved that $\frac{du}{dt}=u\sum_i\frac{dP_i}{dx_i}$, so that $u$
-is the exponential of the integral of the sum if the constants are the initial values, and $u=1$ if moreover the sum is $0$ (pp. 347–349 of
-{cite}`Liouville1838`). Arnold and Avez show that the flow of a Hamiltonian field preserves the volume, because the divergence of the field
-is zero, and call this statement Liouville's theorem (1.8 to 1.10, pp. 3–4 of {cite}`ArnoldAvez1968`). Lee proves for an oriented Riemannian
-manifold that the flow of a smooth vector field preserves the volume if and only if the divergence of the field is zero (Proposition 16.33,
-pp. 424–425 of {cite}`Lee2013`).
+derivatives of the solutions with respect to $n$ arbitrary constants. The note proves that $\frac{du}{dt}=u\sum_i\frac{dP_i}{dx_i}$, so that
+$u$ is the exponential of the integral of the sum if the constants are the initial values, and $u=1$ if moreover the sum is $0$ (pp. 347–349
+of {cite}`Liouville1838`). Arnold and Avez show that the flow of a Hamiltonian field preserves the volume, because the divergence of the
+field is zero, and call this statement Liouville's theorem (1.8 to 1.10, pp. 3–4 of {cite}`ArnoldAvez1968`). Lee proves for an oriented
+Riemannian manifold that the flow of a smooth vector field preserves the volume if and only if the divergence of the field is zero
+(Proposition 16.33, pp. 424–425 of {cite}`Lee2013`).
 
 The weak transport equation is used where the field is less regular. For a field on a bounded domain whose first weak derivatives are
 integrable and whose divergence is bounded, and which is tangent to the boundary, DiPerna and Lions announced in 1989 the existence of a
