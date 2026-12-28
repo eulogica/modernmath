@@ -1146,7 +1146,7 @@ $M_r=\max_{j\in J_r}m_j\|v_{r,j}\|$. Put $g=g_\xi$. Then
 
 $$
 \|T_rf^\alpha\|\leq\sum_{j\in J_r}|u_j^*(f^\alpha)|\|v_{r,j}\|\leq\sum_{j\in J_r}m_j\|v_{r,j}\|\leq bM_r
-\leq H\|T_rg\|.\qedhere
+\leq H\|T_rg\|.
 $$
 :::
 
