@@ -481,8 +481,8 @@ from the existence of sets of small measure whose images cover the space (Theore
 Weiss's article of 1984 on measurable dynamics treats bijective Borel maps of standard Borel spaces without periodic points and does not fix
 a measure. It constructs a set as in {prf:ref}`thm-separated-sets-that-meet-every-orbit` in a similar way (Lemma 2, pp. 416–417 of
 {cite}`Weiss1984`). It also proves that for every prime number $p$ there is a tower of height $p$ that covers a given Borel set $A$ up to a
-set in the $\sigma$-ideal which the wandering sets generate, provided that the complement of $A$ has positive measure for every atomless
-measure for which the map and its inverse are quasi-ergodic (Theorem 1, p. 416 of {cite}`Weiss1984`).
+set in the $\sigma$-ideal which the wandering sets generate, provided that the complement of $A$ has positive measure for every nonzero
+atomless measure for which the map and its inverse are quasi-ergodic (Theorem 1, p. 416 of {cite}`Weiss1984`).
 
 There are many extensions. Ornstein and Weiss announced in 1980 a form for free nonsingular actions of countable amenable groups on a
 nonatomic Lebesgue space of finite measure, where finite sets that tile the group take the place of $\{0,1,\dots,n-1\}$ (Theorem 2, p. 161
