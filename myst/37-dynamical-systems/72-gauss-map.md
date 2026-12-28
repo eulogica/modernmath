@@ -24,9 +24,10 @@ the values of the Gauss measure on intervals ({prf:ref}`prop-values-of-the-gauss
 partial quotient ({prf:ref}`cor-gauss-measure-and-the-first-partial-quotient`), and its null sets
 ({prf:ref}`prop-null-sets-of-the-gauss-measure`); the sets of the numbers whose first partial quotients are given
 ({prf:ref}`prop-cylinders-of-the-gauss-map`), the estimate for them on which the proofs of ergodicity and mixing rest
-({prf:ref}`prop-distortion-of-the-gauss-map`), and a criterion for conull sets ({prf:ref}`lem-sets-that-meet-all-cylinders`); the arithmetic
-means of the partial quotients, which tend to infinity for almost every number ({prf:ref}`prop-arithmetic-means-of-partial-quotients`); and
-the Farey map, which induces the Gauss map on the interval $(\frac12,1]$ and preserves an infinite measure ({prf:ref}`ex-farey-map`).
+({prf:ref}`prop-distortion-of-the-gauss-map`), and a criterion for conull sets ({prf:ref}`lem-sets-with-a-proportion-of-every-cylinder`);
+the arithmetic means of the partial quotients, which tend to infinity for almost every number
+({prf:ref}`prop-arithmetic-means-of-partial-quotients`); and the Farey map, which induces the Gauss map on the interval $(\frac12,1]$ and
+preserves an infinite measure ({prf:ref}`ex-farey-map`).
 
 **Conventions.** On this page $\lambda$ is Lebesgue measure on the Borel sets of $[0,1)$, and $J$ is the set of the irrational numbers in
 $(0,1)$, whose complement in $[0,1)$ is countable and therefore a null set. The floor $\lfloor t\rfloor$ of a real number $t$ is the
@@ -282,8 +283,8 @@ $\frac1{(q_n+q_{n-1})^2}\geq\frac1{2q_n(q_n+q_{n-1})}$. Here $\frac1{q_n(q_n+q_{
 By this proposition an invariant set $B$ of positive measure takes up at least the proportion $\frac12\lambda(B)$ of every cylinder. Since
 the cylinders become arbitrarily small, the complement of $B$ must then be a null set, by the following lemma.
 
-:::{prf:lemma} Sets that meet every cylinder
-:label: lem-sets-that-meet-all-cylinders
+:::{prf:lemma} Sets with a fixed proportion of every cylinder
+:label: lem-sets-with-a-proportion-of-every-cylinder
 
 Let $B\subseteq[0,1)$ be a Borel set, and let $c>0$. Suppose that $\lambda(\Delta\cap B)\geq c\,\lambda(\Delta)$ for every cylinder
 $\Delta$, that is, for every set $\Delta$ of the irrational numbers $x\in(0,1)$ with $a_k(x)=a_k$ for $1\leq k\leq n$, where
@@ -324,7 +325,7 @@ $$
 \lambda(\Delta\cap B)=\lambda\big(\Delta\cap G^{-n}(B)\big)\geq\tfrac12\,\lambda(B)\,\lambda(\Delta).
 $$
 
-Hence $\lambda(B)=1$ by {prf:ref}`lem-sets-that-meet-all-cylinders` with $c=\frac12\lambda(B)$.
+Hence $\lambda(B)=1$ by {prf:ref}`lem-sets-with-a-proportion-of-every-cylinder` with $c=\frac12\lambda(B)$.
 
 So $\lambda(B)$ is $0$ or $1$, and therefore $\gamma(B)=0$ or $\gamma([0,1)\setminus B)=0$ by
 {prf:ref}`prop-null-sets-of-the-gauss-measure`. By {prf:ref}`thm-invariance-of-the-gauss-measure` the map $G$ preserves $\gamma$, and by
@@ -378,7 +379,7 @@ $$
 \geq\tfrac14\,\lambda(C)\,\lambda(\Delta).
 $$
 
-This holds for every $n$, and hence for all cylinders. By {prf:ref}`lem-sets-that-meet-all-cylinders` we have $\lambda(C)=1$.
+This holds for every $n$, and hence for all cylinders. By {prf:ref}`lem-sets-with-a-proportion-of-every-cylinder` we have $\lambda(C)=1$.
 
 (ii) Let $L^2(\gamma)$ be the Hilbert space of real functions ({prf:ref}`ex-hilbert-spaces`(2)), and let $Uf=f\circ G$ for
 $f\in L^2(\gamma)$. By {prf:ref}`prop-invariant-measures-and-integrals`(2) this is a linear map of $L^2(\gamma)$ into itself that preserves
@@ -398,8 +399,10 @@ so it is orthogonal to $w$. Its norm is at most $1$. By the Cauchy–Schwarz ine
 $\gamma$
 
 $$
-\big|\gamma\big(A\cap G^{-n}(B)\big)-\gamma(A)\,\gamma(B)\big|=\Big|\int g\cdot(1_B\circ G^n)\,d\gamma\Big|
-=\Big|\int(g-w)\cdot(1_B\circ G^n)\,d\gamma\Big|\leq\varepsilon .
+\begin{aligned}
+\big|\gamma\big(A\cap G^{-n}(B)\big)-\gamma(A)\,\gamma(B)\big|&=\Big|\int g\cdot(1_B\circ G^n)\,d\gamma\Big|\\
+&=\Big|\int(g-w)\cdot(1_B\circ G^n)\,d\gamma\Big|\leq\varepsilon .
+\end{aligned}
 $$
 
 This holds for every $n\geq m$, and $\varepsilon$ was arbitrary.

@@ -25,10 +25,10 @@ its measurability (Proposition~\ref{prop:measurability-of-the-gauss-map}); its r
 (Corollary~\ref{cor:gauss-measure-and-the-first-partial-quotient}), and its null sets
 (Proposition~\ref{prop:null-sets-of-the-gauss-measure}); the sets of the numbers whose first partial quotients are given
 (Proposition~\ref{prop:cylinders-of-the-gauss-map}), the estimate for them on which the proofs of ergodicity and mixing rest
-(Proposition~\ref{prop:distortion-of-the-gauss-map}), and a criterion for conull sets (Lemma~\ref{lem:sets-that-meet-all-cylinders}); the
-arithmetic means of the partial quotients, which tend to infinity for almost every number
-(Proposition~\ref{prop:arithmetic-means-of-partial-quotients}); and the Farey map, which induces the Gauss map on the interval $(\frac12,1]$
-and preserves an infinite measure (Example~\ref{ex:farey-map}).
+(Proposition~\ref{prop:distortion-of-the-gauss-map}), and a criterion for conull sets
+(Lemma~\ref{lem:sets-with-a-proportion-of-every-cylinder}); the arithmetic means of the partial quotients, which tend to infinity for almost
+every number (Proposition~\ref{prop:arithmetic-means-of-partial-quotients}); and the Farey map, which induces the Gauss map on the interval
+$(\frac12,1]$ and preserves an infinite measure (Example~\ref{ex:farey-map}).
 
 \paragraph{Conventions.} On this page $\lambda$ is Lebesgue measure on the Borel sets of $[0,1)$, and $J$ is the set of the irrational
 numbers in $(0,1)$, whose complement in $[0,1)$ is countable and therefore a null set. The floor $\lfloor t\rfloor$ of a real number $t$ is
@@ -276,7 +276,7 @@ $\frac1{(q_n+q_{n-1})^2}\geq\frac1{2q_n(q_n+q_{n-1})}$. Here $\frac1{q_n(q_n+q_{
 By this proposition an invariant set $B$ of positive measure takes up at least the proportion $\frac12\lambda(B)$ of every cylinder. Since
 the cylinders become arbitrarily small, the complement of $B$ must then be a null set, by the following lemma.
 
-\begin{lemma}[Sets that meet every cylinder]\label{lem:sets-that-meet-all-cylinders}
+\begin{lemma}[Sets with a fixed proportion of every cylinder]\label{lem:sets-with-a-proportion-of-every-cylinder}
 \uses{def:continued-fraction-expansion, prop:finite-continued-fractions, def:borel-sets, thm:lebesgue-measure}
 Let $B\subseteq[0,1)$ be a Borel set, and let $c>0$. Suppose that $\lambda(\Delta\cap B)\geq c\,\lambda(\Delta)$ for every cylinder
 $\Delta$, that is, for every set $\Delta$ of the irrational numbers $x\in(0,1)$ with $a_k(x)=a_k$ for $1\leq k\leq n$, where
@@ -311,14 +311,14 @@ $0$ or $1$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:distortion-of-the-gauss-map, lem:sets-that-meet-all-cylinders, thm:invariance-of-the-gauss-measure,
+\uses{prop:distortion-of-the-gauss-map, lem:sets-with-a-proportion-of-every-cylinder, thm:invariance-of-the-gauss-measure,
   prop:null-sets-of-the-gauss-measure, thm:ergodicity-and-invariant-sets}
 Let $B\subseteq[0,1)$ be a Borel set with $G^{-1}(B)=B$ and $\lambda(B)>0$. By Proposition~\ref{prop:distortion-of-the-gauss-map} every
 cylinder $\Delta$, with $n$ given partial quotients, satisfies
 \[
 \lambda(\Delta\cap B)=\lambda\big(\Delta\cap G^{-n}(B)\big)\geq\tfrac12\,\lambda(B)\,\lambda(\Delta).
 \]
-Hence $\lambda(B)=1$ by Lemma~\ref{lem:sets-that-meet-all-cylinders} with $c=\frac12\lambda(B)$.
+Hence $\lambda(B)=1$ by Lemma~\ref{lem:sets-with-a-proportion-of-every-cylinder} with $c=\frac12\lambda(B)$.
 
 So $\lambda(B)$ is $0$ or $1$, and therefore $\gamma(B)=0$ or $\gamma([0,1)\setminus B)=0$ by
 Proposition~\ref{prop:null-sets-of-the-gauss-measure}. By Theorem~\ref{thm:invariance-of-the-gauss-measure} the map $G$ preserves $\gamma$,
@@ -356,7 +356,7 @@ The Gauss map $G$ is mixing for the Gauss measure $\gamma$, that is, for all Bor
 \end{theorem}
 
 \begin{proof}
-\uses{prop:distortion-of-the-gauss-map, lem:sets-that-meet-all-cylinders, thm:invariance-of-the-gauss-measure,
+\uses{prop:distortion-of-the-gauss-map, lem:sets-with-a-proportion-of-every-cylinder, thm:invariance-of-the-gauss-measure,
   prop:null-sets-of-the-gauss-measure, prop:invariant-measures-and-integrals, ex:hilbert-spaces, prop:orthogonal-complement,
   prop:cauchy-schwarz, prop:measure-properties, prop:negligible-sets, def:mixing-action}
 By Theorem~\ref{thm:invariance-of-the-gauss-measure} the map $G$ preserves $\gamma$. By
@@ -372,7 +372,7 @@ $\lambda(C)=\lambda(G^{-n}(C_n))\leq2\,\lambda(C_n)$. So by the lower bound each
 \lambda(\Delta\cap C)=\lambda\big(\Delta\cap G^{-n}(C_n)\big)\geq\tfrac12\,\lambda(C_n)\,\lambda(\Delta)
 \geq\tfrac14\,\lambda(C)\,\lambda(\Delta).
 \]
-This holds for every $n$, and hence for all cylinders. By Lemma~\ref{lem:sets-that-meet-all-cylinders} we have $\lambda(C)=1$.
+This holds for every $n$, and hence for all cylinders. By Lemma~\ref{lem:sets-with-a-proportion-of-every-cylinder} we have $\lambda(C)=1$.
 
 (ii) Let $L^2(\gamma)$ be the Hilbert space of real functions (Example~\ref{ex:hilbert-spaces}(2)), and let $Uf=f\circ G$ for
 $f\in L^2(\gamma)$. By Proposition~\ref{prop:invariant-measures-and-integrals}(2) this is a linear map of $L^2(\gamma)$ into itself that
@@ -391,8 +391,10 @@ $m\in\mathbb{N}$ and $w\in H_m^\perp$ with $\|g-w\|_2<\varepsilon$. Let $n\geq m
 so it is orthogonal to $w$. Its norm is at most $1$. By the Cauchy--Schwarz inequality (Proposition~\ref{prop:cauchy-schwarz}) and the
 invariance of $\gamma$
 \[
-\big|\gamma\big(A\cap G^{-n}(B)\big)-\gamma(A)\,\gamma(B)\big|=\Big|\int g\cdot(1_B\circ G^n)\,d\gamma\Big|
-=\Big|\int(g-w)\cdot(1_B\circ G^n)\,d\gamma\Big|\leq\varepsilon .
+\begin{aligned}
+\big|\gamma\big(A\cap G^{-n}(B)\big)-\gamma(A)\,\gamma(B)\big|&=\Big|\int g\cdot(1_B\circ G^n)\,d\gamma\Big|\\
+&=\Big|\int(g-w)\cdot(1_B\circ G^n)\,d\gamma\Big|\leq\varepsilon .
+\end{aligned}
 \]
 This holds for every $n\geq m$, and $\varepsilon$ was arbitrary.
 \end{proof}
