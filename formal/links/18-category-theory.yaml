@@ -4679,3 +4679,511 @@ def:homotopy-coherent-nerve:
     note: >-
       The linearly ordered set [n] is replaced by a copy in another universe.
     checked: 2026-12-28
+
+def:vertex-group:
+  - decl: [CategoryTheory.Groupoid.vertexGroup, CategoryTheory.Groupoid.IsTotallyDisconnected, CategoryTheory.Codiscrete]
+    match: definition
+    note: >-
+      The vertex group is a group structure on the morphisms c ⟶ c. Its
+      product is the composite in diagrammatic order, so it is the
+      opposite of the group used here, and the two are isomorphic by
+      inversion. IsTotallyDisconnected asks that the domain and the
+      codomain of every morphism are equal. Codiscrete is the category
+      with one morphism between any two objects. A thin category is a
+      quiver with the property Quiver.IsThin, and the discrete groupoid is
+      the category Discrete.
+    checked: 2026-12-28
+
+prop:vertex-groups:
+  - decl: [CategoryTheory.Groupoid.vertexGroupIsomOfMap, CategoryTheory.Groupoid.vertexGroupIsomOfPath, CategoryTheory.Functor.mapVertexGroup, CategoryTheory.Groupoid.isThin_iff]
+    match: same
+    note: >-
+      The first declaration is the isomorphism given by conjugation, and
+      the second is the isomorphism along a path between two objects,
+      which is (1) for a connected groupoid. The third is (2) and the
+      fourth is (3). The product of a vertex group in Mathlib is in the
+      opposite order.
+    checked: 2026-12-28
+
+prop:codiscrete-groupoids:
+  - decl: [CategoryTheory.Codiscrete.equivFunctorToCodiscrete, CategoryTheory.Codiscrete.natIso, CategoryTheory.Codiscrete.adj, CategoryTheory.Cat.typeToCatObjectsAdj, CategoryTheory.Codiscrete.oppositeEquivalence]
+    match: partial
+    note: >-
+      The first declaration is (1). The second gives the natural
+      isomorphism of (2), whose uniqueness is not stated separately. The
+      next two are the adjunctions of (3). The last gives an equivalence
+      with the opposite category, and not an isomorphism as in (4).
+    checked: 2026-12-28
+
+def:core-of-a-category:
+  - decl: [CategoryTheory.Core, CategoryTheory.Core.inclusion]
+    match: definition
+    note: >-
+      In Mathlib the core is a structure with one field, the object of the
+      category, and its morphisms are isomorphisms. So a morphism of the
+      core is an isomorphism together with its inverse.
+    checked: 2026-12-28
+
+prop:core-of-a-category:
+  - decl: [CategoryTheory.Core.functorToCore, CategoryTheory.Core.functorToCore_inclusion, CategoryTheory.Core.functorToCore_comp_left, CategoryTheory.Functor.core, CategoryTheory.Functor.core_comp_inclusion, CategoryTheory.Iso.core, CategoryTheory.Equivalence.core, CategoryTheory.Functor.coreId, CategoryTheory.Functor.coreComp]
+    match: partial
+    note: >-
+      The first declaration is the functor of (1). The next two imply that
+      it is determined by its composite with the inclusion. The functor of
+      (2) and its equation are the next two declarations, and the two
+      after them are (3). The last two are the statements of (2) on
+      identities and composites, as natural isomorphisms whose components
+      are identities. The adjunction between small groupoids and small
+      categories is not stated.
+    checked: 2026-12-28
+
+def:subgroupoid:
+  - decl: [CategoryTheory.Subgroupoid, CategoryTheory.Subgroupoid.IsWide, CategoryTheory.Subgroupoid.IsNormal, CategoryTheory.Subgroupoid.vertexSubgroup]
+    match: definition
+    note: >-
+      A subgroupoid in Mathlib is a family of sets of morphisms that is
+      closed under inverses and composites. Its objects are those that
+      have a morphism of the family from the object to itself. This is the
+      description given after the definition here.
+    checked: 2026-12-28
+
+prop:generated-subgroupoid:
+  - decl: [CategoryTheory.Subgroupoid.mem_sInf, CategoryTheory.Subgroupoid.sInf_isNormal, CategoryTheory.Subgroupoid.generated, CategoryTheory.Subgroupoid.subset_generated, CategoryTheory.Subgroupoid.generatedNormal, CategoryTheory.Subgroupoid.generatedNormal_isNormal, CategoryTheory.Subgroupoid.IsNormal.generatedNormal_le]
+    match: partial
+    note: >-
+      The first two declarations are (1), and an unnamed instance in
+      Subgroupoid.lean gives the complete lattice. The next two are the
+      subgroupoid of (2), defined as an intersection. The last three are
+      (3). The description of the morphisms of a generated subgroupoid as
+      composites is not stated.
+    checked: 2026-12-28
+
+prop:normal-subgroupoid:
+  - decl: [CategoryTheory.Subgroupoid.IsNormal.vertexSubgroup, CategoryTheory.Subgroupoid.IsNormal.conjugation_bij, CategoryTheory.Subgroupoid.disconnect, CategoryTheory.Subgroupoid.disconnect_le, CategoryTheory.Subgroupoid.disconnect_normal, CategoryTheory.Subgroupoid.disconnect_isTotallyDisconnected]
+    match: same
+    note: >-
+      The first declaration is (1) and the second is (2). The subgroupoid
+      of the loops is called disconnect, and the last three declarations
+      are (3).
+    checked: 2026-12-28
+
+prop:subgroupoid-images:
+  - decl: [CategoryTheory.Subgroupoid.comap, CategoryTheory.Subgroupoid.isNormal_comap, CategoryTheory.Subgroupoid.ker, CategoryTheory.Subgroupoid.mem_ker_iff, CategoryTheory.Subgroupoid.ker_isNormal, CategoryTheory.Subgroupoid.map, CategoryTheory.Subgroupoid.mem_map_iff, CategoryTheory.Subgroupoid.map_le_iff_le_comap, CategoryTheory.Subgroupoid.isNormal_map]
+    match: same
+    note: >-
+      The first two declarations are (1), and the next three are (2). The
+      image is defined for a functor that is injective on objects, and the
+      next three declarations are (3). The last is (4), where the image of
+      the whole groupoid is called im.
+    checked: 2026-12-28
+
+def:free-groupoid:
+  - decl: [Quiver.FreeGroupoid, Quiver.FreeGroupoid.of]
+    match: definition
+    note: >-
+      The free groupoid is the quotient of the category of paths in the
+      symmetrification by the relation that relates a path of the form of
+      an arrow followed by its reversal with the trivial path. The second
+      declaration is the morphism of quivers from the quiver.
+    checked: 2026-12-28
+
+thm:free-groupoid:
+  - decl: [Quiver.FreeGroupoid.lift, Quiver.FreeGroupoid.lift_spec, Quiver.FreeGroupoid.lift_unique, Quiver.freeGroupoidFunctor, Quiver.freeGroupoidFunctor_id, Quiver.freeGroupoidFunctor_comp]
+    match: partial
+    note: >-
+      The first three declarations are (1). The last three are the
+      functors of (2) with their compatibility with identities and
+      composites. The adjunction with the functor to quivers is not
+      stated.
+    checked: 2026-12-28
+
+def:free-groupoid-on-category:
+  - decl: [CategoryTheory.FreeGroupoid, CategoryTheory.FreeGroupoid.homRel, CategoryTheory.FreeGroupoid.of]
+    match: definition
+    note: >-
+      The relation homRel consists of the two kinds of relations of the
+      definition, and the free groupoid is the quotient of the free
+      groupoid on the underlying quiver by it. The last declaration is the
+      functor from the category.
+    checked: 2026-12-28
+
+thm:free-groupoid-on-category:
+  - decl: [CategoryTheory.FreeGroupoid.lift, CategoryTheory.FreeGroupoid.lift_spec, CategoryTheory.FreeGroupoid.lift_unique, CategoryTheory.FreeGroupoid.liftNatIso, CategoryTheory.FreeGroupoid.strictUniversalPropertyFixedTarget, CategoryTheory.Grpd.free, CategoryTheory.Grpd.freeForgetAdjunction]
+    match: partial
+    note: >-
+      The first three declarations are (1). The fourth is (2) for natural
+      isomorphisms, and every natural transformation between functors to a
+      groupoid is one. Its uniqueness is not stated separately. The fifth
+      is the universal property behind (3), and that the functor is a
+      localisation is an unnamed instance that follows it. The last two
+      give the reflection of (4). The coreflection by the core is not
+      stated.
+    checked: 2026-12-28
+
+def:strict-initial-object:
+  - decl: [CategoryTheory.Limits.HasStrictInitialObjects, CategoryTheory.Limits.HasStrictTerminalObjects]
+    match: definition
+    note: >-
+      The classes ask that every morphism to an initial object, or from a
+      terminal object, is an isomorphism. They do not assume that such an
+      object exists.
+    checked: 2026-12-28
+
+prop:strict-initial-object:
+  - decl: [CategoryTheory.Limits.IsInitial.isIso_to, CategoryTheory.Limits.IsInitial.ofStrict, CategoryTheory.Limits.IsInitial.strict_hom_ext, CategoryTheory.Limits.initial_mono_of_strict_initial_objects, CategoryTheory.Limits.isInitialMul, CategoryTheory.Limits.hasStrictInitialObjects_of_initial_is_strict]
+    match: partial
+    note: >-
+      The first two declarations give (1). The third says that two
+      morphisms to a strict initial object are equal. It implies the
+      fourth, which is the statement on monomorphisms in (2). The fifth is
+      the isomorphism of (3), where the product is assumed to exist. The
+      last says that the initial objects are strict if this holds for one
+      of them. The pullback in (2) and the criterion (4) are not stated.
+    checked: 2026-12-28
+
+def:disjoint-coproduct:
+  - decl: [CategoryTheory.Limits.CoproductDisjoint, CategoryTheory.Limits.BinaryCoproductDisjoint]
+    match: definition
+    note: >-
+      The class asks that the coprojections of every coproduct of the
+      family are monomorphisms, and that every pullback of two different
+      coprojections is initial. It does not assert that the coproduct or
+      these pullbacks exist. The second declaration is the case of two
+      objects.
+    checked: 2026-12-28
+
+prop:monic-coprojections:
+  - decl: [CategoryTheory.Limits.isSplitEpi_pi_π, CategoryTheory.Limits.MonoCoprod.mono_of_injective, CategoryTheory.Limits.initialMonoClass_of_coproductsDisjoint]
+    match: same
+    note: >-
+      The first declaration says that the projections of a product are
+      split epimorphisms. Its attribute to_dual generates the dual
+      statement isSplitMono_sigma_ι, which is (1), for a category with
+      zero morphisms. These exist if an object is initial and terminal.
+      The second is (2), where the subset is given by an injective map
+      between the index sets and only the coproduct over the complement
+      has to exist besides the two in the statement. The third is (3).
+    checked: 2026-12-28
+
+def:distributive-category:
+  - decl: [CategoryTheory.IsCartesianDistributive, CategoryTheory.IsMonoidalLeftDistrib, CategoryTheory.IsMonoidalRightDistrib, CategoryTheory.IsMonoidalDistrib, CategoryTheory.leftDistrib]
+    match: definition
+    note: >-
+      The first declaration is the case of finite products. It asks for
+      coproducts of two objects, and an initial object is not part of the
+      assumptions. The next three are the notions for monoidal categories,
+      which are stated as the preservation of coproducts of two objects by
+      the tensor product. The last is the canonical isomorphism.
+    checked: 2026-12-28
+
+thm:distributive-category:
+  - decl: [CategoryTheory.IsCartesianDistributive.monoCoprod]
+    match: partial
+    note: >-
+      The declaration is (3) for coproducts of two objects. Mathlib does
+      not assume an initial object. Parts (1) and (2) are not stated.
+    checked: 2026-12-28
+
+prop:closed-distributive:
+  - decl: [CategoryTheory.MonoidalClosed.isMonoidalLeftDistrib, CategoryTheory.isMonoidalDistrib.of_symmetric_monoidal_closed, CategoryTheory.strict_initial, CategoryTheory.initial_mono]
+    match: partial
+    note: >-
+      The first declaration is (1) for the left side. The second is the
+      distributivity of a symmetric monoidal closed category, which
+      contains (2). The last two are (3), where the first of them only
+      assumes that the domain of the morphism is exponentiable. The
+      statement of (1) for the right side is not given for a monoidal
+      category without a symmetry.
+    checked: 2026-12-28
+
+def:van-kampen-colimit:
+  - decl: [CategoryTheory.NatTrans.Equifibered, CategoryTheory.IsUniversalColimit, CategoryTheory.IsVanKampenColimit]
+    match: definition
+    note: >-
+      The three declarations are the notions of the definition, for a
+      cocone under a diagram of any shape.
+    checked: 2026-12-28
+
+prop:van-kampen-colimit:
+  - decl: [CategoryTheory.IsVanKampenColimit.isUniversal, CategoryTheory.IsUniversalColimit.isColimit, CategoryTheory.isVanKampenColimit_of_isEmpty]
+    match: partial
+    note: >-
+      The first two declarations are (1). The third says that an initial
+      object is a van Kampen cone if the initial objects are strict, which
+      is one direction of (3). Part (2) is not stated.
+    checked: 2026-12-28
+
+def:extensive-category:
+  - decl: [CategoryTheory.FinitaryExtensive, CategoryTheory.HasPullbacksOfInclusions, CategoryTheory.BinaryCofan.isVanKampen_iff]
+    match: definition
+    note: >-
+      FinitaryExtensive asks for finite coproducts, pullbacks along
+      coprojections, and the van Kampen property of coproducts of two
+      objects. The last declaration translates this property into the
+      condition on the diagram with two squares. There is no declaration
+      for lextensive categories.
+    checked: 2026-12-28
+
+thm:extensive-category:
+  - decl: [CategoryTheory.hasStrictInitialObjects_of_finitaryPreExtensive, CategoryTheory.FinitaryExtensive.toFinitaryPreExtensive, CategoryTheory.FinitaryExtensive.mono_inl_of_isColimit, CategoryTheory.FinitaryExtensive.mono_inr_of_isColimit, CategoryTheory.FinitaryExtensive.isPullback_initial_to_binaryCofan]
+    match: partial
+    note: >-
+      The first declaration is (1), where a category with universal
+      coproducts of two objects is called finitary pre-extensive. The
+      others say that coproducts in an extensive category are universal
+      and disjoint. The converse direction of (2) is not stated.
+    checked: 2026-12-28
+
+prop:extensive-two-point:
+  - decl: [CategoryTheory.finitaryExtensive_iff_of_isTerminal]
+    match: same
+    note: >-
+      The terminal object and its coproduct with itself are arbitrary
+      choices in Mathlib.
+    checked: 2026-12-28
+
+thm:extensive-sets-spaces:
+  - decl: [CategoryTheory.types.finitaryExtensive, CategoryTheory.finitaryExtensive_TopCat]
+    match: partial
+    note: >-
+      The two declarations are the statements on sets and on topological
+      spaces. The category of finite sets is not covered.
+    checked: 2026-12-28
+
+thm:extensive-inheritance:
+  - decl: [CategoryTheory.finitaryExtensive_functor, CategoryTheory.finitaryExtensive_of_preserves_and_reflects_isomorphism, CategoryTheory.finitaryExtensive_of_reflective, CategoryTheory.types.finitaryExtensive, CategoryTheory.SheafOfTypes.finitary_extensive]
+    match: general
+    note: >-
+      The first three declarations are (1), (2), and (3). In (3) Mathlib
+      only assumes that the pullbacks that occur exist and are preserved
+      by the reflector, and it assumes the coproducts and the pullbacks
+      along coprojections of the subcategory, which exist for a reflective
+      subcategory. The last two give the examples: presheaves of sets are
+      functors to the category of sets, and the last declaration is the
+      case of sheaves of sets on a site. A Grothendieck topos is
+      equivalent to such a category, so (2) applies to it.
+    checked: 2026-12-28
+
+thm:extensive-finite-coproducts:
+  - decl: [CategoryTheory.FinitaryExtensive.isVanKampen_finiteCoproducts, CategoryTheory.FinitaryExtensive.mono_ι, CategoryTheory.FinitaryExtensive.isPullback_initial_to, CategoryTheory.FinitaryPreExtensive.hasPullbacks_of_is_coproduct, CategoryTheory.FinitaryPreExtensive.isIso_sigmaDesc_map, CategoryTheory.FinitaryPreExtensive.isPullback_sigmaDesc]
+    match: partial
+    note: >-
+      The first four declarations are (1). The last two are (2), as an
+      isomorphism and as a pullback square, and they only assume that
+      coproducts of two objects are universal. Part (3) is not stated.
+    checked: 2026-12-28
+
+def:van-kampen-square:
+  - decl: [CategoryTheory.IsPushout.IsVanKampen]
+    match: definition
+    note: >-
+      The property is stated for a pushout square and all cubes over it
+      whose back faces are pullback squares.
+    checked: 2026-12-28
+
+prop:van-kampen-square:
+  - decl: [CategoryTheory.IsPushout.isVanKampen_iff, CategoryTheory.IsPushout.IsVanKampen.mono_of_mono_left, CategoryTheory.IsPushout.IsVanKampen.isPullback_of_mono_left]
+    match: same
+    note: >-
+      The first declaration is (1). The other two are the two statements
+      of (2), and Mathlib also has the versions in which the other side is
+      a monomorphism.
+    checked: 2026-12-28
+
+thm:extensive-van-kampen-square:
+  - decl: [CategoryTheory.IsPushout.isVanKampen_inl, CategoryTheory.is_coprod_iff_isPushout]
+    match: same
+    note: >-
+      The first declaration says that every pushout of a coprojection is a
+      van Kampen square. The second describes such pushouts: a square is a
+      pushout square if and only if its last object is a coproduct of B
+      and E.
+    checked: 2026-12-28
+
+def:adhesive-category:
+  - decl: [CategoryTheory.Adhesive]
+    match: definition
+    note: >-
+      Mathlib only asks for pullbacks along monomorphisms, and not for all
+      pullbacks.
+    checked: 2026-12-28
+
+thm:adhesive-monomorphisms:
+  - decl: [CategoryTheory.Adhesive.mono_of_isPushout_of_mono_left, CategoryTheory.Adhesive.isPullback_of_isPushout_of_mono_left, CategoryTheory.Adhesive.toRegularMonoCategory]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third is (2). An unnamed
+      example after the third declaration says that adhesive categories
+      are balanced, which is (3).
+    checked: 2026-12-28
+
+thm:adhesive-examples:
+  - decl: [CategoryTheory.Type.adhesive, CategoryTheory.adhesive_functor, CategoryTheory.adhesive_over, CategoryTheory.adhesive_under, CategoryTheory.adhesive_of_reflective, CategoryTheory.SheafOfTypes.adhesive]
+    match: partial
+    note: >-
+      The first declaration is (1), the second is (2), the next two are
+      (3), and the fifth is (4). The last is the case of sheaves of sets
+      on a site. Except in (1), Mathlib assumes that the category has all
+      pullbacks and all pushouts, and not only pushouts along
+      monomorphisms.
+    checked: 2026-12-28
+
+thm:adhesive-unions:
+  - decl: [CategoryTheory.Adhesive.desc_mono_of_mono, CategoryTheory.IsPushout.desc_mono_of_isPullback, CategoryTheory.Adhesive.isColimitBinaryCofan]
+    match: partial
+    note: >-
+      The three declarations are (1). The last says that the pushout is
+      the coproduct of the two subobjects in the partially ordered set of
+      subobjects, that is, their union. Parts (2) and (3) are not stated.
+    checked: 2026-12-28
+
+cor:adhesive-pushout-product:
+  - decl: [CategoryTheory.Functor.PushoutObjObj.mono_ι_of_isPullback]
+    match: general
+    note: >-
+      The declaration is stated for a functor of two variables with values
+      in an adhesive category, under the assumption that the square of the
+      two morphisms is a pullback square of monomorphisms. The statement
+      here is the case of the functor of products. The pushout exists,
+      because it is a pushout along a monomorphism, and the square is a
+      pullback square for any two morphisms. Mathlib proves the latter in
+      an unnamed instance in the same file, which states the case of
+      products under the assumption that all pushouts exist.
+    checked: 2026-12-28
+
+def:subterminal-object:
+  - decl: [CategoryTheory.IsSubterminal]
+    match: definition
+    note: >-
+      The definition is the same.
+    checked: 2026-12-28
+
+prop:subterminal-object:
+  - decl: [CategoryTheory.IsSubterminal.mono_terminal_from, CategoryTheory.isSubterminal_of_mono_terminal_from, CategoryTheory.subterminalsEquivMonoOverTerminal, CategoryTheory.IsSubterminal.isIso_diag, CategoryTheory.isSubterminal_of_isIso_diag, CategoryTheory.Limits.IsInitial.strict_hom_ext]
+    match: partial
+    note: >-
+      The first two declarations are the equivalence of (1). The third is
+      an equivalence between the category of subterminal objects and the
+      preorder of monomorphisms to a terminal object, which gives the
+      bijection of (1) on isomorphism classes. The next two are the first
+      equivalence of (2). The last is (3), with the definition of a
+      subterminal object written out. The statement on the two projections
+      is not stated.
+    checked: 2026-12-28
+
+def:subobject-classifier:
+  - decl: [CategoryTheory.Subobject.Classifier, CategoryTheory.HasSubobjectClassifier]
+    match: definition
+    note: >-
+      In Mathlib the domain of the truth morphism is an arbitrary object,
+      and it is part of the data. It is shown to be terminal, as in the
+      first part of the next proposition. The second declaration says that
+      a subobject classifier exists.
+    checked: 2026-12-28
+
+prop:subobject-classifier:
+  - decl: [CategoryTheory.Subobject.Classifier.isTerminalΩ₀, CategoryTheory.Subobject.Classifier.uniqueUpToIso, CategoryTheory.Subobject.Classifier.truth_comp_hom, CategoryTheory.Subobject.Classifier.ofEquivalence]
+    match: partial
+    note: >-
+      The first declaration is (1). The next two are the isomorphism of
+      (2) and its compatibility with the truth morphisms, and the
+      uniqueness is not stated separately. The last is (3).
+    checked: 2026-12-28
+
+thm:subobject-classifier-representability:
+  - decl: [CategoryTheory.Subobject.Classifier.representableBy, CategoryTheory.SubobjectRepresentableBy.classifier, CategoryTheory.hasSubobjectClassifier_iff_isRepresentable]
+    match: same
+    note: >-
+      The first declaration is (1). The other two are (2), where the
+      functor of subobjects has values in types of a larger universe, and
+      representability includes that the subobjects of every object form a
+      set.
+    checked: 2026-12-28
+
+thm:subobject-classifier-monomorphisms:
+  - decl: [CategoryTheory.HasSubobjectClassifier.isRegularMonoCategory, CategoryTheory.HasSubobjectClassifier.reflectsIsomorphisms, CategoryTheory.HasSubobjectClassifier.reflectsIsomorphismsOp]
+    match: partial
+    note: >-
+      The first declaration says that every monomorphism is regular, which
+      implies (2). It is deduced from the fact that the truth morphism is
+      a regular monomorphism, and the equaliser of (1) is not stated
+      separately. The last two declarations are (3).
+    checked: 2026-12-28
+
+thm:presheaf-subobject-classifier:
+  - decl: [CategoryTheory.Presheaf.classifier, CategoryTheory.Presheaf.truth, CategoryTheory.Presheaf.χ, CategoryTheory.Presheaf.isPullback_χ_truth, CategoryTheory.Presheaf.χ_unique]
+    match: same
+    note: >-
+      The first declaration is the subobject classifier. The presheaf of
+      sieves is Functor.sieves. The next two are the truth morphism and
+      the characteristic morphism, for any monomorphism of presheaves, and
+      the last two are their properties. The sets belong to a universe
+      that is large enough for the category.
+    checked: 2026-12-28
+
+def:closed-sieve:
+  - decl: [CategoryTheory.GrothendieckTopology.IsClosed]
+    match: definition
+    note: >-
+      A sieve covers a morphism if its pullback along the morphism is a
+      covering sieve.
+    checked: 2026-12-28
+
+thm:sheaf-subobject-classifier:
+  - decl: [CategoryTheory.Subfunctor.isSheaf_iff, CategoryTheory.Functor.closedSieves, CategoryTheory.classifier_isSheaf, CategoryTheory.Sheaf.classifier, CategoryTheory.Sheaf.truth, CategoryTheory.Sheaf.χ]
+    match: same
+    note: >-
+      The first declaration is (1), where the covering sieve is the sieve
+      of all morphisms along which the section restricts to the
+      subpresheaf. The next two are (2). The last three are (3), with the
+      truth morphism and the characteristic morphism.
+    checked: 2026-12-28
+
+thm:presheaf-exponentials:
+  - decl: [CategoryTheory.FunctorToTypes.rightAdj, CategoryTheory.FunctorToTypes.adj, CategoryTheory.FunctorToTypes.monoidalClosed, CategoryTheory.Presheaf.IsSheaf.hom]
+    match: partial
+    note: >-
+      The first three declarations are (1), for covariant functors to sets
+      on any category, whose value at X is given by natural families that
+      are indexed by the morphisms from X. An unnamed instance in
+      Sites/CartesianClosed.lean says that sheaves with values in a
+      category form a Cartesian closed category if the presheaves do,
+      which gives the second statement of (2). Its exponentials are those
+      of presheaves. The last declaration says that the presheaf of
+      morphisms between the restrictions of F and G to the slice
+      categories is a sheaf if G is one. Mathlib does not identify this
+      presheaf with the exponential of the first declaration.
+    checked: 2026-12-28
+
+def:exponentiable-morphism:
+  - decl: [CategoryTheory.ExponentiableMorphism, CategoryTheory.IsExponentiable]
+    match: definition
+    note: >-
+      The pullback functor along the morphism is a chosen right adjoint of
+      the composition with it. The first declaration contains the right
+      adjoint as data, and the second says that a right adjoint exists.
+      The second assumes chosen pullback functors along all morphisms. For
+      an object, the corresponding notion is that of a closed object in
+      the monoidal structure of finite products.
+    checked: 2026-12-28
+
+prop:exponentiable-morphism:
+  - decl: [CategoryTheory.ExponentiableMorphism.id, CategoryTheory.ExponentiableMorphism.pushforwardId, CategoryTheory.ExponentiableMorphism.comp, CategoryTheory.ExponentiableMorphism.pushforwardComp]
+    match: same
+    note: >-
+      The first two declarations are (1) and the last two are (2). Mathlib
+      only assumes chosen pullback functors along the morphisms that
+      occur.
+    checked: 2026-12-28
+
+thm:object-of-sections:
+  - decl: [CategoryTheory.Over.sections, CategoryTheory.Over.toOverSectionsAdj]
+    match: partial
+    note: >-
+      The first declaration is the functor of sections, defined by the
+      pullback of the theorem. The second is its adjunction with the
+      functor that sends an object to its product with the given object,
+      for an exponentiable object. So (1) implies (2), with the formula
+      for the right adjoint. The other implications and the formula for
+      exponentials are not stated.
+    checked: 2026-12-28

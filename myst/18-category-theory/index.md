@@ -19,14 +19,13 @@ keep it.
   dense functors, special epimorphisms, images, subobjects, conservative functors,
   separating families, the Karoubi envelope, quotient categories, and lifting properties
   with weak factorisation systems.
-* [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): categories of sets,
-  relations, and automata, topoi, and ordered sets, groupoids, and groups viewed as
-  categories.
+* [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): subgroupoids and the
+  core of a category, free groupoids, distributive, extensive, and adhesive categories,
+  subobject classifiers, and elementary toposes.
 * [18Cxx Categories and theories](https://modernmath.com/msc/18Cxx/): monads and their
   algebras.
-* [18Dxx Categorical structures](https://modernmath.com/msc/18Dxx/): closed, enriched,
-  fibred, and internal categories, actions of monoidal categories, profunctors, and
-  formal category theory.
+* [18Dxx Categorical structures](https://modernmath.com/msc/18Dxx/): exponentiable
+  morphisms and locally Cartesian closed categories.
 * [18Exx Categorical algebra](https://modernmath.com/msc/18Exx/): additive and abelian
   categories, short complexes and the snake lemma, exact and quasi-abelian categories, regular and Barr-exact categories, the
   left heart of abelian Polish groups, the exact completion of the category of Polish
