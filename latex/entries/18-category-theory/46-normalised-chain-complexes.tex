@@ -211,7 +211,7 @@ with the components $\sigma^*\iota_m$ is an isomorphism. Here $\sigma$ runs thro
 
 \begin{proposition}[Examples of split simplicial objects]\label{prop:split-simplicial-objects}
 \uses{def:split-simplicial-object, def:degenerate-simplex, def:normalised-chain-complex, lem:normalisation-projector, def:additive-category}
-\origin{\cite[Tags~017R and~017V]{StacksProject}; \cite[Proposition~III.2.2]{GoerssJardine2009}}
+\origin{\cite[Tag~017R, for~(1), and Tag~017V, for~(4)]{StacksProject}}
 \begin{enumerate}
 \item Let $X$ be a simplicial set. The sets $N_m$ of the nondegenerate $m$-simplices of $X$ and their inclusions $N_m\to X_m$ form a splitting of $X$. Conversely, if $(N_m,\iota_m)$ is a splitting of $X$, then $\iota_m$ is injective, and its image is the set of the nondegenerate $m$-simplices.
 \item Let $(N_m,\iota_m)$ be a splitting of a simplicial object $X$ of $\mathcal C$, and let $F$ be a functor from $\mathcal C$ to a category $\mathcal D$ with finite coproducts. If $F$ preserves finite coproducts, then $(F(N_m),F(\iota_m))$ is a splitting of $F\circ X$.
@@ -266,7 +266,7 @@ So $N$ is a complex, and $\pi$ and $a$ are chain maps with $\pi a=\mathrm{id}$ a
 
 Dold and Puppe regard every simplicial object of an abelian category as a complex with the alternating sums of the faces as differentials \cite[Section~2.1]{DoldPuppe1961}. They define the normalised complex by the kernels of the faces $d_i$ with $i\geq1$ and prove that it is a direct summand, with the degenerate part as a complement \cite[Section~3]{DoldPuppe1961}. They attribute to Eilenberg and Mac Lane the theorem that the inclusion of the normalised complex is a homotopy equivalence, and they give a second proof with the projector $(1-s_0d_1)\cdots(1-s_{n-1}d_n)$ \cite[Satz~3.22]{DoldPuppe1961}. The exchange of the first and the last face is treated in \cite[3.24]{DoldPuppe1961}. Weibel uses the kernels of the faces $d_i$ with $i<n$ and attributes the normalised complex to Moore \cite[Section~8.3]{Weibel1994}. Goerss and Jardine compare all these complexes for simplicial abelian groups and for abelian categories \cite[Section~III.2]{GoerssJardine2009}, and so does Lurie \cite[Sections~2.5.5 and~2.5.6]{Kerodon}.
 
-Gabriel and Zisman prove that homotopic maps of simplicial sets induce homotopic maps of chain complexes \cite[Appendix~II, Section~1.4]{GabrielZisman1967}. Split simplicial objects are treated in the Stacks project \cite[Tag~017O]{StacksProject}.
+Gabriel and Zisman prove that homotopic maps of simplicial sets induce homotopic maps of chain complexes \cite[Appendix~II, Section~1.4]{GabrielZisman1967}. Split simplicial objects are treated in the Stacks project \cite[Tag~017O]{StacksProject}. The splitting of a simplicial set by its nondegenerate simplices is a form of the Eilenberg--Zilber lemma, which Gabriel and Zisman prove in \cite[Section~II.3.1]{GabrielZisman1967}. The splitting in Proposition~\ref{prop:split-simplicial-objects}(4) is contained in the proof of the Dold--Kan correspondence by Dold and Puppe \cite[Satz~3.6 and~(3.16)]{DoldPuppe1961}, and Goerss and Jardine state it for simplicial abelian groups \cite[Proposition~III.2.2]{GoerssJardine2009}.
 
 % formalisation-note
 

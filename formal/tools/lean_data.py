@@ -11,7 +11,8 @@ module re-exports nothing, so for Tau Ceti `input` also writes formal/lean/Extra
 Extract.lean with the imports of the Tau Ceti modules that hold the linked declarations
 (the `module` of each in formal/data/tauceti.json, from tools/locate.py). The output is keyed
 by the names as formal/links/ spells them: Lean prints `Foo.«structure»` as `Foo.structure`,
-and the two spellings name one declaration. `output` fails, after writing, when a linked
+and the two spellings name one declaration, while `A.«b.c»` (whose last component is `b.c`)
+and `A.b.c` are two (formal.name_parts). `output` fails, after writing, when a linked
 declaration was not found or a name that Lean read is not linked.
 
 The form of the data. `uses_linked` keeps, of the linked declarations that a declaration
@@ -34,7 +35,6 @@ declarations, with the same kind, axioms and `uses`, and the same whole lists of
 declarations that each depends on. NEW is the file in formal/data/ when it is not given.
 """
 import json
-import re
 import subprocess
 import sys
 from pathlib import Path
@@ -53,9 +53,15 @@ def linked(source):
                    for d in l["decls"]})
 
 
-def plain(name):
-    """A name as Lean prints it: without the «» that quote a component."""
-    return re.sub(r"«([^»]*)»", r"\1", name)
+def respeller(decls):
+    """name -> the spelling that formal/links/ gives to the same Lean name (formal.name_parts),
+    or name itself if none is linked: Lean's `Foo.structure` is filed under `Foo.«structure»`,
+    and `A.«b.c»` and `A.b.c` stay apart. If the links spell one name in two ways (check.py
+    reports it), the first in sorted order is used."""
+    spelling = {}
+    for d in sorted(decls):
+        spelling.setdefault(formal.name_parts(d), d)
+    return lambda name: spelling.get(formal.name_parts(name), name)
 
 
 def components(steps):
@@ -315,8 +321,7 @@ def main():
                   "lake env lean ExtractTauCeti.lean")
         return
     out = json.loads((LEAN / "out.json").read_text(encoding="utf-8"))
-    spelling = {plain(d): d for d in decls}
-    respell = lambda n: spelling.get(n, n)  # noqa: E731
+    respell = respeller(decls)
     declarations = {}
     for name, info in out["declarations"].items():
         record = {k: info[k] for k in FIELDS if k in info}

@@ -31,7 +31,9 @@
       At a point of a segment the value of a
       [convex function](52-convex-and-discrete-geometry/03-convex-functions) is at most the
       corresponding mean of its values at the end points, and Jensen's inequality extends this
-      to other means. The pages build on each other in this order.
+      to other means. A [convex space](52-convex-and-discrete-geometry/04-convex-spaces) is a
+      set whose points have such means, with the usual rules for them; no ambient vector space
+      is given, and there may be none. The other three pages build on the page on convex sets.
     - >-
       This sub-area is also for convex bodies in two, three, and more dimensions, random
       convex sets, the asymptotic theory of convex bodies, mixed volumes, and inequalities.
