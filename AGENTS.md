@@ -918,6 +918,12 @@ way upstream").
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
   page's own description or `DESCRIPTION`, always in Unicode, never TeX.
+* mystmd keeps all the pages in memory until the last one is written, and most of that memory
+  went to the HTML of the formulas. `myst/tools/compact-formulas.mjs`, a plugin of mystmd that
+  `plugins` in `myst/myst.yml` loads, keeps the HTML of each formula once and in one piece, which
+  halves the memory and changes nothing on the pages. The need still grows with every page
+  (2.4 GB for 983 pages on 28 December 2026): when a build stops with "JavaScript heap out of
+  memory", the limit is `--max-old-space-size` in `.github/workflows/build.yml`.
 * mystmd writes each formula four times (MathML and the HTML of KaTeX, in the page and again
   in the data of the theme). `myst/tools/light_pages.py`, which runs after `head_tags.py`,
   rewrites the pages of more than 2 MB so that each formula is there as MathML only, drops
