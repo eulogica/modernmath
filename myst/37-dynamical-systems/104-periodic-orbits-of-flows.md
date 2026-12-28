@@ -350,7 +350,8 @@ $m(\gamma)=1$. For an integer $k\geq1$ the *$k$-fold iterate* of $\gamma$ is the
 
 A point $x\in C$ and the period $T$ determine the trajectory $t\mapsto\varphi_t(x)$ for $0\leq t\leq T$, which begins and ends at $x$. The
 pairs $(x,T)$ and $(y,T)$ give the same closed orbit if and only if $y=\varphi_s(x)$ for some $s$. So a closed orbit is a closed trajectory
-up to the choice of its starting point. Often the set $C$ alone is called a closed orbit.
+up to the choice of its starting point. Often the set $C$ alone is called a closed orbit. For flows of class $C^1$ on manifolds,
+{prf:ref}`thm-hyperbolic-closed-orbits` says when the set $C$ is a hyperbolic set.
 
 :::{prf:proposition} Multiplicities of iterates
 :label: prop-multiplicities-of-iterates

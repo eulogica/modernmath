@@ -437,7 +437,9 @@ action $\theta$ of $X$ this field is $X$. So the two maps are inverse to each ot
 :::
 
 A smooth action of $\mathbb{R}$ is a flow in the sense of {prf:ref}`def-topological-flow`. On a compact manifold every vector field is
-complete ({prf:ref}`cor-complete-vector-fields`(2)), so the smooth actions of $\mathbb{R}$ correspond to all vector fields.
+complete ({prf:ref}`cor-complete-vector-fields`(2)), so the smooth actions of $\mathbb{R}$ correspond to all vector fields. Flows on
+manifolds that are only continuously differentiable are treated in {prf:ref}`def-continuously-differentiable-flow` and
+{prf:ref}`prop-derivatives-of-the-time-maps`.
 
 :::{prf:example} Linear fields, fields on the line, and a field with a corner
 :label: ex-variational-equation

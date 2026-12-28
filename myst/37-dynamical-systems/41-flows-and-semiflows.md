@@ -258,7 +258,8 @@ commutative.
 :::
 
 The change of time $t\mapsto ct$ multiplies the topological entropy of a flow of $\mathbb{R}$ on a nonempty compact uniform space by $|c|$
-({prf:ref}`thm-entropy-of-flows`).
+({prf:ref}`thm-entropy-of-flows`). Time changes of $C^1$ flows whose speed depends on the point are defined in
+{prf:ref}`prop-time-change-of-a-flow`.
 
 The orbit of a point is the set through which its trajectory runs.
 

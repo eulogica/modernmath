@@ -158,7 +158,8 @@ $Df(p)\colon T_pM\to T_pM$ satisfies condition (b) of {prf:ref}`thm-hyperbolic-l
 Whether a set is hyperbolic does not depend on the metric ({prf:ref}`cor-hyperbolic-sets-and-the-metric`), and there is only one hyperbolic
 splitting over it ({prf:ref}`cor-uniqueness-of-the-hyperbolic-splitting`). So we may speak of the stable and the unstable subspaces of a
 hyperbolic set. It is often a part of the definition that $E^s_x$ and $E^u_x$ depend continuously on $x\in\Lambda$. This follows from the
-other conditions (see {prf:ref}`thm-continuity-of-the-hyperbolic-splitting`).
+other conditions (see {prf:ref}`thm-continuity-of-the-hyperbolic-splitting`). For flows the direction of the flow is a third part of the
+splitting ({prf:ref}`def-hyperbolic-set-of-a-flow`).
 
 :::{prf:definition} Anosov diffeomorphism
 :label: def-anosov-diffeomorphism
@@ -547,7 +548,8 @@ with $T_A(\Lambda)=\Lambda$ is a hyperbolic set of $T_A$, for example the closur
 For $d=1$ the only matrices are $1$ and $-1$, and the conditions are not satisfied. For $d=2$ and $\det A=1$ they mean that
 $|\operatorname{tr}A|\geq3$, and for $d=2$ and $\det A=-1$ that $\operatorname{tr}A\neq0$ (see
 {prf:ref}`prop-automorphisms-of-the-two-dimensional-torus`). The growth of the tangent vectors has a counterpart for pairs of points:
-hyperbolic toral automorphisms are expansive ({prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`).
+hyperbolic toral automorphisms are expansive ({prf:ref}`thm-hyperbolic-toral-automorphisms-are-expansive`). The suspension of a hyperbolic
+toral automorphism is an Anosov flow ({prf:ref}`cor-suspensions-of-toral-automorphisms`).
 
 :::{prf:example} The cat map, isometries, and a circle map
 :label: ex-hyperbolic-sets
