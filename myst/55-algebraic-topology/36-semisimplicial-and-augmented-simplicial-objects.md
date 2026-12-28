@@ -202,7 +202,9 @@ name braced is used in Lurie's text (Section 3.3.1 of {cite}`Kerodon`).
 
 Gabriel and Zisman deduced the presentation of the simplex category from the normal form of its
 maps (Section II.2.2 of {cite}`GabrielZisman1967`). Joyal used the ordinal sum on the augmented
-simplex category to define the join of simplicial sets (Section 3.2 of {cite}`Joyal2008`). Riehl
+simplex category to define the join of simplicial sets (Section 3.2 of {cite}`Joyal2008`).
+Cisinski (Section 3.4 of {cite}`Cisinski2019`) and Riehl and Verity (Section D.2 of
+{cite}`RiehlVerity2022`) describe this monoidal structure and the join in the same way. Riehl
 treats augmented simplicial objects as functors on the augmented simplex category, and the colimit
 of a simplicial object as the coequaliser of the two faces $X_1\to X_0$ (Section 4.5 and Example
 8.3.8 of {cite}`Riehl2014`).

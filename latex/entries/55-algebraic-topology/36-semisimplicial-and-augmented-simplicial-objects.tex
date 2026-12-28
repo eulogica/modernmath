@@ -21,7 +21,7 @@ We write $\delta_i$ and $\sigma_i$ for the cofaces and codegeneracies of the sim
 
 \begin{theorem}[Presentation of the simplex category]\label{thm:simplex-category-presentation}
 \uses{def:simplex-category, def:simplex-category-generators, def:simplicial-object, prop:simplicial-identities}
-\origin{\cite[Lemma~II.2.2]{GabrielZisman1967}; \cite[Proposition~1.1.2.14 and its proof]{Kerodon}; \cite[Section~4.1, pp.~133--137, for the normal form]{FritschPiccinini1990}}
+\origin{\cite[Lemma~II.2.2 and Section~II.2.4, pp.~24--25]{GabrielZisman1967}; \cite[Section~4.1, pp.~133--137, for the normal form]{FritschPiccinini1990}; \cite[Lemma~8.1.2 and Proposition~8.1.3, for (1) and (2)]{Weibel1994}}
 \begin{enumerate}
 \item Every morphism $\theta\colon[m]\to[n]$ of $\Delta$ can be written in exactly one way as
 \[
@@ -75,7 +75,7 @@ Let $\Delta_{\mathrm{inj}}$ be the subcategory of $\Delta$ with the same objects
 
 \begin{proposition}[Semisimplicial objects and faces]\label{prop:semisimplicial-face-operators}
 \uses{def:semisimplicial-object, def:simplex-category-generators}
-\origin{\cite[Proposition~1.1.1.9]{Kerodon}}
+\origin{\cite[Definition~8.1.9 and Exercise~8.1.6]{Weibel1994}}
 Let $S_0,S_1,\dots$ be objects of a category $\mathcal C$, and let $d_i\colon S_n\to S_{n-1}$ for $0\leq i\leq n$ and $n\geq1$ be morphisms. There is a semisimplicial object with these objects and morphisms if and only if $d_id_j=d_{j-1}d_i$ on $S_n$ for $n\geq2$ and $0\leq i<j\leq n$. It is unique. A family of morphisms $S_n\to T_n$ between semisimplicial objects is a morphism if and only if it commutes with the morphisms $d_i$.
 \end{proposition}
 
@@ -94,7 +94,7 @@ For example, every nonsingular simplicial set is braced (Proposition~\ref{prop:n
 
 \begin{theorem}[Adjoining degeneracies]\label{thm:adjoining-degeneracies}
 \uses{def:semisimplicial-object, def:braced-simplicial-set, def:adjunction, def:equivalence-of-categories, def:simplicial-set}
-\origin{\cite[Construction~3.3.1.6, Propositions~3.3.1.5 and~3.3.1.7, and Corollaries~3.3.1.8--3.3.1.11]{Kerodon}; \cite[Section~4.4, pp.~165--166]{FritschPiccinini1990}}
+\origin{\cite[Section~4.4, pp.~165--166]{FritschPiccinini1990}; \cite[Exercise~8.1.5, for the construction and the adjunction in (2)]{Weibel1994}}
 Let $S$ be a semisimplicial set. Let $S^+_n$ be the set of the pairs $(p,s)$ with a monotone surjection $p\colon[n]\to[k]$ and $s\in S_k$. For a monotone map $\beta\colon[m]\to[n]$ let $\beta^*(p,s)=(q,u^*s)$, where $p\circ\beta=u\circ q$ with $q$ surjective and $u$ injective.
 \begin{enumerate}
 \item $S^+$ is a simplicial set. The map $\iota\colon S\to S^+$, $s\mapsto(\mathrm{id},s)$, is a morphism of semisimplicial sets, and it is an isomorphism from $S$ to the semisimplicial set of the nondegenerate simplices of $S^+$. In particular $S^+$ is braced.
@@ -105,6 +105,7 @@ Let $S$ be a semisimplicial set. Let $S^+_n$ be the set of the pairs $(p,s)$ wit
 
 \begin{proof}
 \uses{prop:simplex-category-image-factorisation, thm:eilenberg-zilber-lemma, def:braced-simplicial-set, def:degenerate-simplex, prop:adjoint-universal-arrows, thm:equivalence-criterion, def:semisimplicial-object, prop:degeneracy-via-elementary-degeneracies}
+\source{\cite[Propositions~3.3.1.5 and~3.3.1.7 and Corollaries~3.3.1.8--3.3.1.11]{Kerodon}}
 (1) Clearly $\mathrm{id}^*(p,s)=(p,s)$. Let $\gamma\colon[l]\to[m]$ and $\beta\colon[m]\to[n]$ be monotone maps, let $p\circ\beta=u\circ q$, and let $q\circ\gamma=v\circ r$, with $q$ and $r$ surjective and $u$ and $v$ injective. Then $\gamma^*\beta^*(p,s)=(r,v^*u^*s)$. Since $p\circ\beta\circ\gamma=(u\circ v)\circ r$ is the image factorisation, this is equal to $(\beta\circ\gamma)^*(p,s)$. So $S^+$ is a simplicial set. For an injective map $\beta$ we have $\beta^*(\mathrm{id},s)=(\mathrm{id},\beta^*s)$, so $\iota$ is a morphism of semisimplicial sets, and it is injective. For a surjective map $\beta$ we have $\beta^*(p,s)=(p\circ\beta,s)$. So $(p,s)=p^*(\mathrm{id},s)$ is degenerate if $p$ is not an identity map. Conversely, by Proposition~\ref{prop:degeneracy-via-elementary-degeneracies} a degenerate simplex is equal to $\beta^*(p',s')=(p'\circ\beta,s')$ for a surjective map $\beta$ that is not injective, and then $p'\circ\beta$ is not an identity map. So a simplex $(p,s)$ is nondegenerate if and only if $p$ is an identity map. This shows the remaining assertions.
 
 (2) Let $f_0\colon S\to Y$ be a semisimplicial map. A simplicial map $f$ with $f\circ\iota=f_0$ has $f(p,s)=f(p^*\iota(s))=p^*f_0(s)$. So there is at most one. Conversely we define $f$ by this formula. With $p\circ\beta=u\circ q$ as above,
@@ -149,7 +150,7 @@ So $[m]\oplus[n]$ is the disjoint union of the two ordered sets, where all eleme
 
 \begin{proposition}[Properties of the ordinal sum]\label{prop:ordinal-sum}
 \uses{def:ordinal-sum, def:monoidal-category, def:augmented-simplex-category}
-\origin{\cite[Section~3.2 and proof of Proposition~3.1, for (1) and (3)]{Joyal2008}}
+\origin{\cite[Section~3.4.10 and proof of Proposition~3.4.11, for (1) and (3)]{Cisinski2019}; \cite[Definitions~D.2.1 and~D.2.2, for (1) and (3)]{RiehlVerity2022}}
 \begin{enumerate}
 \item The ordinal sum is a functor $\Delta_+\times\Delta_+\to\Delta_+$. It is strictly associative with the strict unit $[-1]$. So $\Delta_+$ is a monoidal category whose associativity and unit isomorphisms are identities.
 \item A morphism $h\colon[m]\oplus[n]\to[k]$ is determined by $h\circ\lambda$ and $h\circ\rho$. For morphisms $a\colon[m]\to[k]$ and $b\colon[n]\to[k]$ there is a morphism $h$ with $h\circ\lambda=a$ and $h\circ\rho=b$ if and only if $a(s)\leq b(t)$ for all $s\in[m]$ and $t\in[n]$.
@@ -191,7 +192,7 @@ For a simplicial set $X$ the coequaliser of $d_0,d_1\colon X_1\to X_0$ is the se
 
 Weibel reports that a semi-simplicial complex in the paper of Eilenberg and Zilber from 1950 has only faces, and that the word complete was used for the complexes with degeneracies \cite[Section~8]{EilenbergZilber1950}. Since 1954 this word was often omitted, so that semi-simplicial had the meaning that simplicial has now. Weibel returned to the original meaning of the word semi-simplicial \cite[Historical Remark~8.1.10]{Weibel1994}. Fritsch and Piccinini use the name presimplicial set for a semisimplicial set. They also state that a simplicial set arises from a presimplicial set if and only if it is braced \cite[Section~4.4]{FritschPiccinini1990}. The name braced is used in Lurie's text \cite[Section~3.3.1]{Kerodon}.
 
-Gabriel and Zisman deduced the presentation of the simplex category from the normal form of its maps \cite[Section~II.2.2]{GabrielZisman1967}. Joyal used the ordinal sum on the augmented simplex category to define the join of simplicial sets \cite[Section~3.2]{Joyal2008}. Riehl treats augmented simplicial objects as functors on the augmented simplex category, and the colimit of a simplicial object as the coequaliser of the two faces $X_1\to X_0$ \cite[Section~4.5 and Example~8.3.8]{Riehl2014}.
+Gabriel and Zisman deduced the presentation of the simplex category from the normal form of its maps \cite[Section~II.2.2]{GabrielZisman1967}. Joyal used the ordinal sum on the augmented simplex category to define the join of simplicial sets \cite[Section~3.2]{Joyal2008}. Cisinski \cite[Section~3.4]{Cisinski2019} and Riehl and Verity \cite[Section~D.2]{RiehlVerity2022} describe this monoidal structure and the join in the same way. Riehl treats augmented simplicial objects as functors on the augmented simplex category, and the colimit of a simplicial object as the coequaliser of the two faces $X_1\to X_0$ \cite[Section~4.5 and Example~8.3.8]{Riehl2014}.
 
 % formalisation-note
 

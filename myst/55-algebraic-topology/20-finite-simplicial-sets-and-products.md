@@ -251,11 +251,15 @@ complexes and prove the exponential law (Section I.5 and Proposition I.5.1 of
 
 Hovey calls a simplicial set finite if it has finitely many nondegenerate simplices, and shows
 that maps out of such a simplicial set commute with the colimits of sequences (Section 3.1 and
-Lemma 3.1.2 of {cite}`Hovey1999`). Lurie treats the dimension of a simplicial set (Definition
-1.1.3.1 and Proposition 1.1.3.6 of {cite}`Kerodon`). The same work identifies the nondegenerate
-simplices of highest dimension in a product of standard simplices with shuffles (Notation 2.5.7.2
-of {cite}`Kerodon`), and proves that the finite simplicial sets are exactly the ones from which
-the maps commute with all filtered colimits (Proposition 3.6.1.9 of {cite}`Kerodon`).
+Lemma 3.1.2 of {cite}`Hovey1999`). Cisinski extends this to all filtered colimits (Corollary
+1.3.12 of {cite}`Cisinski2019`). Fritsch and Piccinini observe that the dimensions add up in a
+product (p. 160 of {cite}`FritschPiccinini1990`), and Riehl and Verity describe the nondegenerate
+simplices of highest dimension in a product of two standard simplices (Digression D.3.9 of
+{cite}`RiehlVerity2022`). Lurie treats the dimension of a simplicial set (Definition 1.1.3.1 and
+Proposition 1.1.3.6 of {cite}`Kerodon`). The same work identifies the nondegenerate simplices of
+highest dimension in a product of standard simplices with shuffles (Notation 2.5.7.2 of
+{cite}`Kerodon`), and proves that the finite simplicial sets are exactly the ones from which the
+maps commute with all filtered colimits (Proposition 3.6.1.9 of {cite}`Kerodon`).
 
 % formalisation-note
 

@@ -39,7 +39,7 @@ The objects and the $1$-morphisms form the \emph{underlying category} of $\mathc
 
 \begin{proposition}[Composition of 2-morphisms and the 2-category of categories]\label{prop:2-category-whiskering}
 \uses{def:strict-2-category, def:functor-category, def:natural-transformation, def:special-morphisms}
-\origin{\cite[Lemma~B.1.3]{RiehlVerity2022}; \cite[Example~2.2.0.4]{Kerodon}}
+\origin{\cite[Examples~3.3.12 and~3.5.4, for (2) and~(3)]{Riehl2014}; \cite[Definition~B.1.1 and Lemma~B.1.3, for~(1), and Section~B.1 and Example~A.2.7, for (2) and~(3)]{RiehlVerity2022}}
 \begin{enumerate}
 \item In a $2$-category let $\alpha\colon f\Rightarrow f'$ and $\alpha'\colon f'\Rightarrow f''$ be $2$-morphisms between $1$-morphisms $x\to y$, and let $\beta\colon g\Rightarrow g'$ and $\beta'\colon g'\Rightarrow g''$ be $2$-morphisms between $1$-morphisms $y\to z$. Then
   \[
@@ -117,7 +117,7 @@ Let (b) hold. By Theorem~\ref{thm:equivalence-criterion} the functors $f_*$ are 
 
 \begin{proposition}[Homotopy 2-category of a simplicial category]\label{prop:simplicial-category-homotopy-2-category}
 \uses{def:strict-2-category, def:simplicial-category, def:homotopy-category-simplicial-set, def:simplicial-category-homotopy, def:2-category-equivalence}
-\origin{\cite[Observation~3.1.2]{RiehlVerity2015}; \cite[Digression~1.4.2]{RiehlVerity2022}; \cite[Construction~2.4.6.16]{Kerodon}}
+\origin{\cite[Section~18.1, pp.~319--320, for (1) and~(2)]{Riehl2014}; \cite[Observation~3.1.2, for (1) and~(2)]{RiehlVerity2015}; \cite[Digression~1.4.2 and Example~A.7.10, for (1) and~(2)]{RiehlVerity2022}}
 Let $\mathcal C$ be a simplicial category.
 \begin{enumerate}
 \item There is a $2$-category $h_2\mathcal C$ with the same objects as $\mathcal C$ and with
@@ -153,7 +153,7 @@ A simplicial map $f\colon X\to Y$ between quasicategories is an \emph{equivalenc
 
 \begin{theorem}[Quasicategories and categories as 2-categories]\label{thm:quasicategory-2-category}
 \uses{def:quasicategory-2-category, prop:2-category-whiskering, def:nerve-category, def:simplicial-homotopy, prop:natural-transformation-homotopy, def:homotopy-category-simplicial-set}
-\origin{\cite[Definition~3.2.1]{RiehlVerity2015}; \cite[Proposition~1.5.3.3, Corollary~1.5.3.4, and Remarks~4.5.1.24 and~4.5.1.26]{Kerodon}; \cite[Proposition~1.27]{Joyal2008}}
+\origin{\cite[Definition~18.1.3 and Remark~18.1.6, for (1) and~(3)]{Riehl2014}; \cite[Section~3.2]{RiehlVerity2015}; \cite[Lemma~1.1.12 and proof of Proposition~1.2.11, for (1) and~(2)]{RiehlVerity2022}}
 \begin{enumerate}
 \item Let $f$, $g$, and $g'$ be simplicial maps from a quasicategory $X$ to a quasicategory $Y$. The $2$-morphisms from $f$ to $g$ in $\mathbf{QCat}_2$ are the classes $[h]$ of the homotopies $h$ from $f$ to $g$. Two homotopies from $f$ to $g$ have the same class if and only if they are homotopic relative to $X\times\partial\Delta[1]$. If $h$, $k$, and $l$ are homotopies from $f$ to $g$, from $g$ to $g'$, and from $f$ to $g'$, then $[k][h]=[l]$ if and only if there is a simplicial map $w\colon X\times\Delta[2]\to Y$ with
   \[
@@ -188,7 +188,7 @@ which by Proposition~\ref{prop:2-category-whiskering}(2) is the component at $x$
 
 \begin{theorem}[Equivalences of quasicategories]\label{thm:quasicategory-equivalences}
 \uses{def:quasicategory-2-category, def:quasicategory-isomorphism, def:walking-isomorphism, def:simplicial-homotopy-equivalence, def:equivalence-of-categories, def:nerve-category}
-\origin{\cite[Definition~4.5.1.10, Examples~4.5.1.12 and~4.5.1.13, Remarks~4.5.1.15, 4.5.1.18, and~4.5.1.20, and Proposition~4.5.1.22]{Kerodon}; \cite[Definition~1.1.23 and Remark~1.1.24]{RiehlVerity2022}}
+\origin{\cite[Corollary~15.3.9, Remark~15.3.10, and Remarks~18.1.5 and~18.1.6, for (1), (3), and~(4)]{Riehl2014}; \cite[Remark~3.2.6 and Definition~3.2.7, for (1) and~(3)]{RiehlVerity2015}; \cite[Definition~1.6.10 and Remarks~1.6.11 and~3.6.5, for (1) and~(5)]{Cisinski2019}; \cite[Definition~1.1.23, Remark~1.1.24, and Exercise~1.1.viii, for (1)--(3)]{RiehlVerity2022}}
 Let $f\colon X\to Y$ be a simplicial map between quasicategories.
 \begin{enumerate}
 \item The map $f$ is an equivalence of quasicategories if and only if there are a simplicial map $g\colon Y\to X$ and isomorphisms from $gf$ to $\mathrm{id}_X$ in the quasicategory $\mathbf{Hom}(X,X)$ and from $fg$ to $\mathrm{id}_Y$ in the quasicategory $\mathbf{Hom}(Y,Y)$. This is the case if there are simplicial maps $g\colon Y\to X$, $H\colon X\times J\to X$, and $K\colon Y\times J\to Y$ such that $H$ restricts to $gf$ and $\mathrm{id}_X$ and $K$ restricts to $fg$ and $\mathrm{id}_Y$ over the vertices $0$ and $1$ of the nerve $J$ of the walking isomorphism.
@@ -218,12 +218,13 @@ which sends a vertex $f$ to the composition with $f$. By the associativity of th
 
 \begin{proposition}[Trivial fibrations between quasicategories]\label{prop:trivial-fibration-quasicategory-equivalence}
 \uses{def:quasicategory-2-category, def:kan-fibration, def:quasicategory-isomorphism}
-\origin{\cite[Proposition~1.1.28]{RiehlVerity2022}; \cite[Proposition~4.5.4.11]{Kerodon}}
+\origin{\cite[Propositions~1.1.28 and~D.5.6]{RiehlVerity2022}}
 Let $p\colon X\to Y$ be a trivial fibration between quasicategories. Then $p$ is an equivalence of quasicategories. More precisely, there are a simplicial map $s\colon Y\to X$ with $ps=\mathrm{id}_Y$ and an isomorphism $e$ from $sp$ to $\mathrm{id}_X$ in $\mathbf{Hom}(X,X)$ whose image in $\mathbf{Hom}(X,Y)$ is the degenerate edge of $p$.
 \end{proposition}
 
 \begin{proof}
 \uses{def:quasicategory-2-category, thm:quasicategory-equivalences, prop:simplicial-monomorphisms-saturated, prop:walking-isomorphism, thm:simplicial-exponential-law, def:walking-isomorphism, def:simplicial-function-complex}
+\source{\cite[proof of Proposition~D.5.6]{RiehlVerity2022}}
 By Proposition~\ref{prop:simplicial-monomorphisms-saturated}(2) every monomorphism has the left lifting property with respect to $p$. The monomorphism $\varnothing\to Y$ and the map $\mathrm{id}_Y$ give $s$ with $ps=\mathrm{id}_Y$. The simplicial subset $P$ of $J$ that is generated by the vertices $0$ and $1$ is the coproduct of two copies of $\Delta[0]$. The simplicial map $X\times P\to X$ that is $sp$ on $X\times\{0\}$ and $\mathrm{id}_X$ on $X\times\{1\}$ and the composite $X\times J\to X\to Y$ of the projection and $p$ agree after composition with $p$, since $psp=p$. So there is a simplicial map $H\colon X\times J\to X$ that extends the first map such that $pH$ is the second map. By Theorem~\ref{thm:simplicial-exponential-law} and Proposition~\ref{prop:walking-isomorphism}(3) the restriction of $H$ to the edge $(0,1)$ of $J$ is an isomorphism $e$ in $\mathbf{Hom}(X,X)$ from $sp$ to $\mathrm{id}_X$. Its composite with $p$ is the map $(x,\varphi)\mapsto p(x)$, which is the degenerate edge of $p$. Since $ps=\mathrm{id}_Y$, the map $p$ is an equivalence by Theorem~\ref{thm:quasicategory-equivalences}(1).
 \end{proof}
 
@@ -231,7 +232,7 @@ By Theorem~\ref{thm:inner-fibration-function-complexes}(3) this applies to the r
 
 \history
 
-Joyal introduced a $2$-category of simplicial sets with the hom-categories $h(\mathbf{Hom}(X,Y))$ and used its equivalences and adjunctions to define those of quasicategories \cite[Sections~1.3 and~1.5]{Joyal2008}. Riehl and Verity developed the theory of quasicategories within this $2$-category. They showed that its equivalences are the weak equivalences between quasicategories in the model structure of Joyal \cite[Proposition~3.2.9]{RiehlVerity2015}, and later they extended the method to other models of $\infty$-categories. In their account the introduction of the homotopy $2$-category of quasicategories is credited to Joyal \cite[Section~1.4]{RiehlVerity2022}. Lurie treats the equivalences of quasicategories and their homotopy $2$-category in \cite[Section~4.5.1]{Kerodon}.
+Joyal introduced a $2$-category of simplicial sets with the hom-categories $h(\mathbf{Hom}(X,Y))$ and used its equivalences and adjunctions to define those of quasicategories \cite[Sections~1.3 and~1.5]{Joyal2008}. Riehl and Verity developed the theory of quasicategories within this $2$-category. They showed that its equivalences are the weak equivalences between quasicategories in the model structure of Joyal \cite[Proposition~3.2.9]{RiehlVerity2015}, and later they extended the method to other models of $\infty$-categories. In their account the introduction of the homotopy $2$-category of quasicategories is credited to Joyal \cite[Section~1.4]{RiehlVerity2022}. An introduction to this $2$-category is contained in Riehl's book \cite[Section~18.1]{Riehl2014}. Cisinski defines the equivalences by natural transformations that are invertible at every object, and shows that they are the homotopy equivalences with respect to the nerve of the walking isomorphism \cite[Definition~1.6.10 and Remark~3.6.5]{Cisinski2019}. Lurie treats the equivalences of quasicategories and their homotopy $2$-category in \cite[Section~4.5.1]{Kerodon}.
 
 The second condition in Theorem~\ref{thm:quasicategory-equivalences}(1) is also necessary, because every isomorphism in a quasicategory extends to a map from $J$ \cite[Corollary~1.1.16]{RiehlVerity2022}. Moreover a $2$-morphism of $\mathbf{QCat}_2$ is an isomorphism if and only if its components at all objects are isomorphisms \cite[Observation~3.2.3]{RiehlVerity2015}.
 

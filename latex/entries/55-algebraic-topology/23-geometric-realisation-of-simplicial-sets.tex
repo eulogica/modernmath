@@ -70,7 +70,7 @@ belongs to $\operatorname{Sing}(g)\circ q\circ f$, since $|f|([z,t])=[f(z),t]$. 
 
 \begin{proposition}[The realisation as a colimit]\label{prop:realisation-colimit}
 \uses{def:simplicial-set, def:limit, def:preserve-reflect-create, def:natural-transformation, prop:simplicial-set-colimit-of-simplices, prop:realisation-standard-simplex}
-\origin{\cite[Section~III.1.4]{GabrielZisman1967}; \cite[Section~I.2]{GoerssJardine2009}; \cite[Proposition~1.2.3.15 and Remark~1.2.3.16]{Kerodon}}
+\origin{\cite[Section~III.1.4]{GabrielZisman1967}; \cite[Lemma~4.3.9, for~(1)]{FritschPiccinini1990}; \cite[Section~I.2, p.~7, for~(1)]{GoerssJardine2009}; \cite[Remark~1.1.11, for~(2)]{Cisinski2019}}
 \begin{enumerate}
 \item Let $K$ be a simplicial set. The space $|K|$ is the colimit of the diagram $([n],y)\mapsto\Delta^n$, $\theta\mapsto\theta_*$ on the category of simplices of $K$, by the maps $t\mapsto[y,t]$.
 \item Let $F\colon\mathbf{sSet}\to\mathbf{Top}$ be a functor that preserves small colimits, and suppose that there are homeomorphisms $F(\Delta[n])\cong\Delta^n$ that are natural in $[n]$. Then $F$ is isomorphic to the functor $K\mapsto|K|$.
@@ -89,7 +89,7 @@ $F(K)\cong|K|$ are natural.
 
 \begin{proposition}[Realisation of a union of faces]\label{prop:realisation-unions-of-faces}
 \uses{def:simplicial-set, def:simplex-face, def:homeomorphism, def:contractible-space}
-\origin{\cite[Proposition~1.2.3.10 and Example~1.2.3.11]{Kerodon}}
+\origin{\cite[Section~III.1.5, for the boundary in~(2)]{GabrielZisman1967}; \cite[Section~4.2, Examples~1 and~2, Lemma~4.3.4, and Section~4.5, p.~170]{FritschPiccinini1990}; \cite[Section~I.2, p.~8, and Section~I.3, p.~11, for (2) and~(3)]{GoerssJardine2009}}
 For $S\subseteq[n]$ let $\Delta^S$ be the set of the $t\in\Delta^n$ with $t_i=0$ for all $i\notin S$.
 \begin{enumerate}
 \item Let $S_1,\dots,S_r\subseteq[n]$, and let $L=\Delta[S_1]\cup\dots\cup\Delta[S_r]$. The map $|L|\to\Delta^n$, $[\varphi,t]\mapsto\varphi_*(t)$ is a homeomorphism onto the subspace $\Delta^{S_1}\cup\dots\cup\Delta^{S_r}$.
@@ -113,7 +113,7 @@ $\Delta^n$ spans. For the horn, let $h_s(t)=(1-s)t+se_k$ for $0\leq s\leq1$. If 
 
 \begin{theorem}[The realisation is a CW complex]\label{thm:realisation-cw-complex}
 \uses{def:simplicial-set, def:degenerate-simplex, def:simplicial-skeleton, def:cw-complex}
-\origin{\cite[Theorem~1]{Milnor1957}; \cite[Section~III.1.5]{GabrielZisman1967}; \cite[Theorem~4.3.5 and Proposition~4.3.3]{FritschPiccinini1990}; \cite[Proposition~I.2.3]{GoerssJardine2009}; \cite[Remark~1.2.3.12]{Kerodon}}
+\origin{\cite[Theorem~1 and Lemma~3]{Milnor1957}; \cite[Section~III.1.5]{GabrielZisman1967}; \cite[Theorem~4.3.5 and Proposition~4.3.3]{FritschPiccinini1990}; \cite[Proposition~I.2.3]{GoerssJardine2009}}
 Let $K$ be a simplicial set. The space $|K|$ is a CW complex. Its $n$-cells are the sets
 \[
 e_y=\{[y,t]:t\text{ is an interior point of }\Delta^n\}
@@ -163,7 +163,7 @@ $\Phi_y(\Delta^n)$ if it contains $e_y$. So $Y$ is the image of $|L|$. By Theore
 
 \begin{proposition}[Connected components of the realisation]\label{prop:realisation-connected-components}
 \uses{def:simplicial-connected-components, def:path-connected-space, def:connected-space}
-\origin{\cite[Proposition~1.2.3.18 and Corollary~1.2.3.19]{Kerodon}}
+\origin{\cite[Corollary~1.4.13 and Theorem~4.3.5, for the openness of the path components]{FritschPiccinini1990}; \cite[Lemma~3.4.3 with its proof, for Kan complexes]{Hovey1999}; \cite[Example~8.3.8, for the bijection]{Riehl2014}}
 Let $K$ be a simplicial set. The path components of $|K|$ are open, and they are the images of the spaces $|K_c|$ for the connected components $c\in\pi_0(K)$, where $K_c$ is the simplicial subset of the simplices with vertices in $c$. So the unit $\eta_K\colon K\to\operatorname{Sing}|K|$ induces a bijection from $\pi_0(K)$ onto the set of the path components of $|K|$. The space $|K|$ is connected if and only if
 $K$ is connected.
 \end{proposition}
@@ -193,7 +193,7 @@ Kan named the realisation, as the left adjoint of the singular functor, among th
 Gabriel and Zisman obtain the singular functor and the realisation from a general construction of adjoint functors on presheaves, and they describe how the realisation of a skeleton arises by attaching simplices along their boundaries \cite[Sections~III.1.4 and~III.1.5]{GabrielZisman1967}.
 
 Goerss and Jardine define the realisation as a colimit over the category of simplices, derive the adjunction from this description, and show by means of the skeletons that the result is a CW complex \cite[Section~I.2]{GoerssJardine2009}. Fritsch and Piccinini start from the unique representation of the points by nondegenerate simplices and interior points,
-and they show that subcomplexes correspond to simplicial subsets \cite[Section~4.3]{FritschPiccinini1990}. Lurie defines the realisation by its universal property, treats unions of faces of a simplex, and compares the connected components of a simplicial set with those of its realisation \cite[Section~1.2.3]{Kerodon}.
+and they show that subcomplexes correspond to simplicial subsets \cite[Section~4.3]{FritschPiccinini1990}. Cisinski remarks that a functor on presheaves that preserves colimits is determined by its values on the representable presheaves \cite[Remark~1.1.11]{Cisinski2019}. Hovey compares the connected components of a Kan complex with the path components of its realisation \cite[Lemma~3.4.3]{Hovey1999}, and Riehl notes the comparison for all simplicial sets \cite[Example~8.3.8]{Riehl2014}. Lurie defines the realisation by its universal property, treats unions of faces of a simplex, and compares the connected components of a simplicial set with those of its realisation \cite[Section~1.2.3]{Kerodon}.
 
 % formalisation-note
 

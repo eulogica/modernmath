@@ -175,7 +175,11 @@ extended a large part of category theory to them. His lectures treat the nerve, 
 category, and the isomorphisms in a quasicategory in the first chapter (Definition 1.5,
 Propositions 1.7 and 1.14, and Definition 1.12 of {cite}`Joyal2008`). Lurie calls them
 $\infty$-categories and characterises nerves by the uniqueness of the extensions (Proposition
-1.1.2.2 and Definition 1.1.2.4 of {cite}`Lurie2009`). The elementary theory is explained in detail
+1.1.2.2 and Definition 1.1.2.4 of {cite}`Lurie2009`). Cisinski's book also speaks of
+$\infty$-categories. It characterises nerves in the same way and shows that the isomorphisms are
+the morphisms with an inverse (Proposition 1.4.13, Definition 1.5.1, and Corollary 1.6.8 of
+{cite}`Cisinski2019`). Riehl obtains products of quasicategories from the closure properties of
+lifting problems (Section 15.2 of {cite}`Riehl2014`). The elementary theory is explained in detail
 in Sections 1.3.4 and 1.4 of {cite}`Kerodon`.
 
 By a theorem of Joyal a quasicategory is a Kan complex if and only if its homotopy category is a

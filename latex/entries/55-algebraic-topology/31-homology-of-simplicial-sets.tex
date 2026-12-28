@@ -32,7 +32,7 @@ Maps of pairs induce homomorphisms of all these modules, covariant for homology 
 
 \begin{proposition}[Properties of the homology of simplicial sets]\label{prop:simplicial-set-homology-properties}
 \uses{def:simplicial-set-homology, def:simplicial-connected-components}
-\origin{\cite[Appendix~II, Sections~1.3 and~2.1, for parts of (1) and (4)]{GabrielZisman1967}; \cite[Variant~2.5.5.15, for the complex of a pair]{Kerodon}}
+\origin{\cite[Appendix~II, Sections~1.3, 2.1, and~4.2, for (1) and for the last sequence in (4) with integral coefficients]{GabrielZisman1967}; \cite[Proposition~VI.4.25, for the cohomology sequence in (3)]{GoerssJardine2009}}
 Let $X$ be a simplicial set.
 \begin{enumerate}
 \item Let $\pi_0(X)$ be the set of the connected components of $X$. The map $X_0\to\pi_0(X)$ induces isomorphisms $H_0(X;M)\cong M[\pi_0(X)]$ and $M^{\pi_0(X)}\cong H^0(X;M)$.
@@ -72,7 +72,7 @@ with the maps $c\mapsto(c,-c)$ and $(a,b)\mapsto a+b$.
 
 \begin{theorem}[Homotopy invariance for simplicial sets]\label{thm:simplicial-set-homology-homotopy}
 \uses{def:simplicial-set-homology, def:simplicial-homotopy, def:simplicial-homotopy-equivalence, def:extra-degeneracy, def:chain-homotopy}
-\origin{\cite[Appendix~II, Section~1.4]{GabrielZisman1967}; \cite[Lemma~8.3.13 and Exercise~8.4.6]{Weibel1994}; \cite[Example~2.5.5.14]{Kerodon}}
+\origin{\cite[Appendix~II, Lemmas~1.4 and~4.3, for (1)]{GabrielZisman1967}; \cite[Proposition~A.7.1 and Example~2, p.~284, for (2) and for the standard simplices, with integral coefficients]{FritschPiccinini1990}; \cite[Exercise~8.4.6(1), for (3)]{Weibel1994}}
 \begin{enumerate}
 \item Let $f,g\colon X\to Y$ be simplicial maps such that there is a homotopy from $f$ to $g$. The chain maps $f_*,g_*\colon C(X;k)\to C(Y;k)$ are chain homotopic, and $f$ and $g$ induce the same homomorphisms on $H_n(-;M)$ and $H^n(-;M)$ for all $n$.
 \item A homotopy equivalence $X\to Y$ of simplicial sets induces isomorphisms $H_n(X;M)\to H_n(Y;M)$ and $H^n(Y;M)\to H^n(X;M)$ for all $n$.
@@ -91,7 +91,7 @@ with the maps $c\mapsto(c,-c)$ and $(a,b)\mapsto a+b$.
 
 \begin{theorem}[Homology by nondegenerate simplices]\label{thm:nondegenerate-chains}
 \uses{def:simplicial-set-homology, def:degenerate-simplex, def:simplicial-dimension, def:chain-homotopy}
-\origin{\cite[Construction~2.5.5.9, Proposition~2.5.5.11, and Example~2.5.5.13]{Kerodon}; \cite[Section~III.2, pp.~145--150]{GoerssJardine2009}}
+\origin{\cite[Lemma~8.3.7 and Theorem~8.3.8, for the homology in (1)]{Weibel1994}; \cite[Theorems~III.2.1 and~III.2.5, for (1), and Section~VIII.1, formula~(1.11), for (2)]{GoerssJardine2009}}
 Let $(X,A)$ be a pair of simplicial sets. For $n\geq0$ let $N_n(X,A;M)=M[S_n]$, where $S_n$ is the set of the nondegenerate $n$-simplices of $X$ outside $A$. For $n\geq1$ let
 \[
 \partial\colon N_n(X,A;M)\to N_{n-1}(X,A;M),\qquad mx\mapsto\sum_{i}(-1)^im\,d_ix,
@@ -238,7 +238,7 @@ of the isomorphism in (1) and of the homomorphism that is induced by the map $\v
 
 \history
 
-Gabriel and Zisman define the chain complex of a simplicial set with integral coefficients and prove that its homology is the singular homology of the realisation, which they call a theorem of Eilenberg \cite[Appendix~II, Section~1]{GabrielZisman1967}. Goerss and Jardine define the homology of a simplicial set by the simplicial abelian group that it generates \cite[Section~I.1]{GoerssJardine2009} and compare it with the complex of the nondegenerate simplices \cite[Section~III.2]{GoerssJardine2009}. Weibel \cite[Section~8.2]{Weibel1994} and Lurie \cite[Section~2.5.5]{Kerodon} treat the same complexes. Hatcher proves the comparison with singular homology for complexes that are glued from simplices along faces \cite[Theorem~2.27]{Hatcher2002}.
+Gabriel and Zisman define the chain complex of a simplicial set with integral coefficients and prove that its homology is the singular homology of the realisation, which they call a theorem of Eilenberg \cite[Appendix~II, Section~1]{GabrielZisman1967}. Goerss and Jardine define the homology of a simplicial set by the simplicial abelian group that it generates \cite[Section~I.1]{GoerssJardine2009} and compare it with the complex of the nondegenerate simplices \cite[Section~III.2]{GoerssJardine2009}. They also give the exact cohomology sequence of a pair, for coefficients on which the fundamental group can act \cite[Section~VI.4]{GoerssJardine2009}. Fritsch and Piccinini collect the facts on homotopy invariance in an appendix \cite[Section~A.7]{FritschPiccinini1990}. Weibel \cite[Section~8.2]{Weibel1994} and Lurie \cite[Section~2.5.5]{Kerodon} treat the same complexes. Hatcher proves the comparison with singular homology for complexes that are glued from simplices along faces \cite[Theorem~2.27]{Hatcher2002}.
 
 Eilenberg and Steenrod prove that the homology of a triangulated pair is determined by the axioms and the coefficient group \cite[Section~III.10]{EilenbergSteenrod1952}. Milnor extends this to infinite complexes with the additivity axiom. The uniqueness theorem for all pairs of CW complexes is reduced there to simplicial complexes by the realisation of the singular simplicial set \cite[pp.~339--341]{Milnor1962}.
 

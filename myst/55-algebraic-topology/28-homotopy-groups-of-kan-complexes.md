@@ -310,7 +310,12 @@ homotopy classes of simplices with constant boundary. They construct the product
 horn, prove that it is commutative in dimensions at least two, and let the fundamental groupoid
 act on the homotopy groups (Sections I.7 and I.8 of {cite}`GoerssJardine2009`). Weibel starts from
 the homotopy relation that is given by a single simplex with two nonconstant faces
-(Lemma/Definition 8.3.1, p. 263 of {cite}`Weibel1994`).
+(Lemma/Definition 8.3.1, p. 263 of {cite}`Weibel1994`). Cisinski defines the homotopy groups by
+iterated loop spaces (Section 3.8 of {cite}`Cisinski2019`). Hovey proves that a nonempty Kan
+complex with trivial homotopy groups is contractible (Proposition 3.4.7 of {cite}`Hovey1999`). In
+the book of Fritsch and Piccinini the comparison with the homotopy groups of topological spaces
+and the criterion for homotopy equivalences are exercises (Section 4.5, Exercises 6 and 7 of
+{cite}`FritschPiccinini1990`).
 
 Lurie characterises the group structure by the condition that decides when a family of simplices
 with constant boundary is the boundary of a simplex, and treats induced homomorphisms, the

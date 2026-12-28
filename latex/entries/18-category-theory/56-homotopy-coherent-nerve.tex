@@ -34,7 +34,7 @@ The union of sets is associative, and $\{p\}\cup S=S$ for $S\in P_Q(p,q)$. So $\
 
 \begin{proposition}[Cubes in the simplicial thickening]\label{prop:simplicial-thickening-cubes}
 \uses{def:simplicial-thickening, def:simplicial-homotopy-equivalence}
-\origin{\cite[Remark~1.1.5.2]{Lurie2009}; \cite[Remark~2.4.5.4]{Kerodon}}
+\origin{\cite[Section~1, pp.~70--71, for~(2)]{CordierPorter1986}; \cite[Definition~1.1.5.1, Remark~1.1.5.2, and proof of Proposition~1.1.5.10]{Lurie2009}; \cite[Section~16.3, (16.3.5), for~(1)]{Riehl2014}}
 Let $p\leq q$ be elements of a linearly ordered set $Q$, and let $I$ be the set of the $r\in Q$ with $p<r<q$. We assume that $I$ is finite.
 \begin{enumerate}
 \item There is an isomorphism $\operatorname{Map}_{\mathfrak C[Q]}(p,q)\cong\Delta[1]^I$. It sends a chain $S_0\subseteq\dots\subseteq S_m$ to the family $(x_r)_{r\in I}$ of the monotone maps $x_r\colon[m]\to[1]$ with $x_r(i)=1$ if and only if $r\in S_i$.
@@ -63,7 +63,7 @@ Let $\mathcal C$ be a small simplicial category. The \emph{homotopy coherent ner
 
 \begin{proposition}[Simplices of low dimension]\label{prop:coherent-nerve-low-dimensions}
 \uses{def:homotopy-coherent-nerve, def:nerve-category, def:simplicial-category-homotopy, def:simplicial-category}
-\origin{\cite[Example~1.1.5.8]{Lurie2009}; \cite[Remark~2.4.3.8, Examples~2.4.3.9, 2.4.3.10, and~2.4.3.12, and Proposition~2.4.6.10]{Kerodon}}
+\origin{\cite[Section~1, pp.~72--73, for the map in~(3)]{CordierPorter1986}; \cite[Example~1.1.5.8 and the text after it]{Lurie2009}; \cite[Remark~16.3.6, for the last statement of~(3)]{Riehl2014}}
 Let $\mathcal C$ be a small simplicial category.
 \begin{enumerate}
 \item The vertices of $N_\Delta\mathcal C$ are the objects of $\mathcal C$. The edges of $N_\Delta\mathcal C$ from $x$ to $y$ are the morphisms $x\to y$ of the underlying category $\mathcal C_0$. The degenerate edge of $x$ is $1_x$.
@@ -83,7 +83,7 @@ Let $\mathcal C$ be a small simplicial category.
 
 \begin{theorem}[Extensions to a simplex of the homotopy coherent nerve]\label{thm:coherent-nerve-extensions}
 \uses{def:homotopy-coherent-nerve, prop:simplicial-thickening-cubes, def:simplex-face, def:simplicial-set}
-\origin{\cite[Proposition~2.4.5.8 and Corollaries~2.4.5.10 and~2.4.6.13]{Kerodon}}
+\origin{\cite[proof of Theorem~2.1, for horns]{CordierPorter1986}; \cite[proofs of Proposition~1.1.5.10 and Lemma~2.2.5.2, for horns, and of Theorem~2.2.5.1, for the boundary]{Lurie2009}; \cite[proof of Lemma~16.4.10, for horns]{Riehl2014}}
 Let $\mathcal C$ be a small simplicial category, and let $n\geq2$. Let $A$ be the boundary $\partial\Delta[n]$ or a horn $\Lambda_k[n]$ with $0<k<n$, and let $g\colon A\to N_\Delta\mathcal C$ be a simplicial map with the values $x_0,\dots,x_n$ on the vertices. Let $I=\{1,\dots,n-1\}$, and let $W=\operatorname{Map}_{\mathfrak C[n]}(0,n)$, which we identify with $\Delta[1]^I$. For $q\in I$ let
 \[
 C_q=\{x\in W\mid x_q=1\},\qquad D_q=\{x\in W\mid x_q=0\}.
@@ -128,12 +128,13 @@ If $S$ belongs to $D_q$ and to $D_r$, then the restrictions of $G_{[n]\setminus\
 
 \begin{theorem}[Homotopy coherent nerve of a locally Kan simplicial category]\label{thm:coherent-nerve-quasicategory}
 \uses{def:homotopy-coherent-nerve, def:simplicial-category, def:quasicategory}
-\origin{\cite[Theorem~2.1]{CordierPorter1986}; \cite[Proposition~1.1.5.10]{Lurie2009}; \cite[Theorem~2.4.5.1]{Kerodon}}
+\origin{\cite[Theorem~2.1]{CordierPorter1986}; \cite[Proposition~1.1.5.10]{Lurie2009}; \cite[Lemma~16.4.10]{Riehl2014}}
 Let $\mathcal C$ be a small simplicial category that is locally Kan. Then the homotopy coherent nerve $N_\Delta\mathcal C$ is a quasicategory.
 \end{theorem}
 
 \begin{proof}
 \uses{def:quasicategory, thm:coherent-nerve-extensions, thm:anodyne-pushout-product, def:anodyne-extension, def:simplicial-category, def:kan-fibration}
+\source{\cite[proof of Theorem~2.1]{CordierPorter1986}; \cite[proof of Proposition~1.1.5.10]{Lurie2009}}
 Let $0<k<n$, and let $g\colon\Lambda_k[n]\to N_\Delta\mathcal C$ be a simplicial map. We use the notation of Theorem~\ref{thm:coherent-nerve-extensions}. Let $Y=\Delta[1]^{I\setminus\{k\}}$, and let $B\subseteq Y$ be the simplicial subset of the simplices $y$ for which at least one component $y_q$ is a constant map. Then $W=\Delta[1]\times Y$, where the first factor belongs to the index $k$. A simplex $(t,y)$ belongs to $W_A$ if and only if $t$ is the constant map with the value $1$ or $y$ belongs to $B$. So with the vertex $\{1\}\subseteq\Delta[1]$ we have
 \[
 W_A=(\{1\}\times Y)\cup(\Delta[1]\times B).
@@ -143,7 +144,7 @@ The inclusion $\{1\}\to\Delta[1]$ is the horn inclusion $\Lambda_1[1]\to\Delta[1
 
 \begin{theorem}[Homotopy category of the homotopy coherent nerve]\label{thm:coherent-nerve-homotopy-category}
 \uses{def:homotopy-coherent-nerve, def:simplicial-category-homotopy, def:homotopy-category-simplicial-set, def:quasicategory-isomorphism, thm:coherent-nerve-quasicategory, prop:homotopic-edges}
-\origin{\cite[Proposition~2.4.6.9, for locally Kan simplicial categories]{Kerodon}}
+\origin{\cite[Warning~1.2.3.3 and Section~1.2.4, for locally Kan simplicial categories]{Lurie2009}}
 Let $\mathcal C$ be a small simplicial category.
 \begin{enumerate}
 \item There is an isomorphism of categories $h(N_\Delta\mathcal C)\cong\pi_0\mathcal C$ that is the identity on objects and sends the class of an edge $f$ to the class of the morphism $f$ of $\mathcal C_0$.
@@ -178,7 +179,7 @@ The quasicategory $N_\Delta\mathcal K$ for the Kan complexes in a universe is ca
 
 \history
 
-Vogt studied diagrams of topological spaces that commute up to coherent homotopies. Cordier described them by simplicial categories and introduced the homotopy coherent nerve in 1982 \cite[pp.~93 and~111]{Cordier1982}. The definition uses the simplicial categories $\mathfrak C[n]$, whose geometric realisations are topological categories that Leitch had considered \cite[p.~97]{Cordier1982}. The order of the sets $P_Q(p,q)$ is the one of Cordier and Lurie, and a $2$-simplex is a homotopy from $l$ to $g\circ f$ \cite[Definition~1.1.5.1 and Example~1.1.5.8]{Lurie2009}. In Kerodon the sets are ordered by reverse inclusion, so that a $2$-simplex is a homotopy from $g\circ f$ to $l$ \cite[Notation~2.4.3.1, Remark~2.4.3.6, and Example~2.4.3.10]{Kerodon}. The results of Kerodon that are cited on this page are translated into the first convention. Cordier and Porter showed in 1986 that the homotopy coherent nerve of a locally Kan simplicial category is a weak Kan complex, and they used this to simplify the proof of a theorem of Vogt on categories of homotopy coherent diagrams and to generalise it \cite[Theorems~2.1 and~4.7]{CordierPorter1986}.
+Vogt studied diagrams of topological spaces that commute up to coherent homotopies. Cordier described them by simplicial categories and introduced the homotopy coherent nerve in 1982 \cite[pp.~93 and~111]{Cordier1982}. The definition uses the simplicial categories $\mathfrak C[n]$, whose geometric realisations are topological categories that Leitch had considered \cite[p.~97]{Cordier1982}. The order of the sets $P_Q(p,q)$ is the one of Cordier and Lurie, and a $2$-simplex is a homotopy from $l$ to $g\circ f$ \cite[Definition~1.1.5.1 and Example~1.1.5.8]{Lurie2009}. In Kerodon the sets are ordered by reverse inclusion, so that a $2$-simplex is a homotopy from $g\circ f$ to $l$ \cite[Notation~2.4.3.1, Remark~2.4.3.6, and Example~2.4.3.10]{Kerodon}. With this order Kerodon contains Theorem~\ref{thm:coherent-nerve-extensions} and, for locally Kan simplicial categories, Theorem~\ref{thm:coherent-nerve-homotopy-category} \cite[Corollaries~2.4.5.10 and~2.4.6.13 and Proposition~2.4.6.9]{Kerodon}. Cordier and Porter showed in 1986 that the homotopy coherent nerve of a locally Kan simplicial category is a weak Kan complex, and they used this to simplify the proof of a theorem of Vogt on categories of homotopy coherent diagrams and to generalise it \cite[Theorems~2.1 and~4.7]{CordierPorter1986}. Riehl gives a proof with a description of $\mathfrak C$ by necklaces \cite[Section~16.4]{Riehl2014}.
 
 Lurie shows that the functor $\mathfrak C$ extends to a functor from simplicial sets to simplicial categories that is left adjoint to $N_\Delta$, and that the two functors form a Quillen equivalence. So simplicial categories and quasicategories have equivalent homotopy theories \cite[Theorem~2.2.5.1]{Lurie2009}. The quasicategory of spaces is introduced in \cite[Definition~1.2.16.1]{Lurie2009}.
 
