@@ -293,21 +293,59 @@
       string diagrams, dagger categories, and operads with their generalizations.
 18Nxx:
   title: Higher categories and homotopical algebra
-  topics: model categories, homotopies, and Reedy categories
+  topics: model categories, quasicategories, and simplicial categories
   description: >-
-    Homotopical algebra: model categories, left and right homotopies, the homotopy category of
-    a model category, and Reedy categories.
+    Homotopical algebra and higher categories: model categories, Reedy categories,
+    quasicategories, 2-categories, and simplicial categories.
   about:
     - >-
       A [model category](18-category-theory/48-model-categories) is a category with three
       classes of morphisms, the weak equivalences, the cofibrations, and the fibrations. Its
       axioms allow [homotopies](18-category-theory/49-homotopies-in-model-categories) between
-      morphisms, as for continuous maps.
+      morphisms, as for continuous maps. The
+      [homotopy category](18-category-theory/50-homotopy-category-of-a-model-category) is
+      obtained by inverting the weak equivalences.
     - >-
-      The [homotopy category](18-category-theory/50-homotopy-category-of-a-model-category) is
-      obtained by inverting the weak equivalences, and its morphisms are homotopy classes. A
-      [Reedy category](18-category-theory/51-reedy-categories), such as the category of the
-      finite ordered sets, has degrees that make induction over diagrams possible.
+      A [quasicategory](18-category-theory/52-quasicategories) is a simplicial set that behaves
+      like a category whose composition is defined up to homotopy. Quasicategories are the
+      objects of a
+      [2-category](18-category-theory/55-homotopy-2-category-of-quasicategories). Many of them
+      are obtained from [simplicial categories](18-category-theory/54-simplicial-categories) by
+      the [homotopy coherent nerve](18-category-theory/56-homotopy-coherent-nerve).
     - >-
-      This sub-area is also for 2-categories and bicategories, weak \(n\)-categories,
-      simplicial sets, localizations, \((\infty,1)\)-categories, and \(\infty\)-operads.
+      This sub-area is also for bicategories, weak \(n\)-categories, localizations, other
+      models of \((\infty,1)\)-categories, and \(\infty\)-operads.
+  start:
+    - heading: Model categories
+      entries:
+        - entry: 18-category-theory/48-model-categories
+          text: Model categories
+          about: The axioms, and the two factorisation systems.
+        - entry: 18-category-theory/49-homotopies-in-model-categories
+          text: Homotopies in model categories
+          about: Cylinder objects, path objects, and the theorem of Whitehead.
+        - entry: 18-category-theory/50-homotopy-category-of-a-model-category
+          text: The homotopy category of a model category
+          about: Localisation at the weak equivalences.
+        - entry: 18-category-theory/51-reedy-categories
+          text: Reedy categories
+          about: Induction over the degrees of a diagram.
+    - heading: Quasicategories
+      entries:
+        - entry: 18-category-theory/52-quasicategories
+          text: Quasicategories
+          about: Inner horns, nerves of categories, and isomorphisms.
+        - entry: 18-category-theory/53-inner-fibrations-and-inner-anodyne-extensions
+          text: Inner fibrations and inner anodyne extensions
+          about: Lifting problems, and the quasicategory of maps into a quasicategory.
+        - entry: 18-category-theory/55-homotopy-2-category-of-quasicategories
+          text: The homotopy 2-category of quasicategories
+          about: 2-categories, and equivalences of quasicategories.
+    - heading: Simplicial categories
+      entries:
+        - entry: 18-category-theory/54-simplicial-categories
+          text: Simplicial categories
+          about: Categories with homotopies of all dimensions between their morphisms.
+        - entry: 18-category-theory/56-homotopy-coherent-nerve
+          text: The homotopy coherent nerve
+          about: From simplicial categories to quasicategories.

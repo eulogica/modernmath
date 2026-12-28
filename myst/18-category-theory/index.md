@@ -42,7 +42,7 @@ keep it.
   categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):
   2-categories and bicategories, weak $n$-categories, model categories, their homotopy
-  categories, Reedy categories, simplicial sets,
+  categories, Reedy categories, simplicial sets, simplicial categories, quasicategories,
   localizations, $(\infty,1)$-categories, and $\infty$-operads.
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of

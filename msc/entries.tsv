@@ -344,6 +344,11 @@ stem	primary	secondary	note
 18-category-theory/49-homotopies-in-model-categories	18N40	55U35	cylinder and path objects; the theorem of Whitehead in model categories
 18-category-theory/50-homotopy-category-of-a-model-category	18N40	18E35 55U35	localisation at the weak equivalences (18E35)
 18-category-theory/51-reedy-categories	18N40	18N50 18A32	inductive arguments for diagrams; the simplex category (18N50)
+18-category-theory/52-quasicategories	18N60	18N50 55U10 55U40	inner horns, nerves, and isomorphisms in a quasicategory (18N50)
+18-category-theory/53-inner-fibrations-and-inner-anodyne-extensions	18N60	18N40 18N50 55U10	lifting properties for inner horns; pairings; function complexes
+18-category-theory/54-simplicial-categories	18N50	18D20 55U35	categories enriched over simplicial sets (18D20) and their homotopy categories
+18-category-theory/55-homotopy-2-category-of-quasicategories	18N60	18N10 18D20	2-categories and their equivalences (18N10); equivalences of quasicategories
+18-category-theory/56-homotopy-coherent-nerve	18N60	18N50 55U40	quasicategories from simplicial categories; the quasicategory of spaces
 18-category-theory/45-lifting-properties	18A32	18N40 55U35	lifting properties and weak factorisation systems; the small object argument of homotopical algebra (18N40)
 19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	

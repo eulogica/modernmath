@@ -3646,3 +3646,193 @@ prop:simplex-category-reedy:
       The Reedy structure, with the epimorphisms and the monomorphisms as the two classes. The formula for the degree of a map is
       not stated.
     checked: 2026-12-28
+
+def:quasicategory:
+  - decl: [SSet.Quasicategory]
+    match: definition
+    note: >-
+      Composites are not defined here. The 2-simplices with given faces are the structures SSet.Edge.CompStruct.
+    checked: 2026-12-28
+
+prop:quasicategory-properties:
+  - decl: [SSet.quasicategory_of_filler]
+    match: partial
+    note: >-
+      One direction of part (1): the condition on the faces implies that the simplicial set is a quasicategory. Here the
+      partial data are a simplicial map from the horn. That a Kan complex is a quasicategory is stated by an instance
+      without a name.
+    checked: 2026-12-28
+
+thm:nerve-inner-horns:
+  - decl: [CategoryTheory.Nerve.quasicategory, SSet.StrictSegal.quasicategory, SSet.StrictSegal.quasicategory']
+    match: partial
+    note: >-
+      The last statement. The second and the third declaration show that every simplicial set with the Segal condition is a
+      quasicategory. The uniqueness of the extensions and the characterisation of nerves are not stated.
+    checked: 2026-12-28
+
+def:quasicategory-isomorphism:
+  - decl: [SSet.Edge.InvStruct, SSet.Edge.InvStruct.map]
+    match: partial
+    note: >-
+      Inverse data for an edge of a simplicial set, and their image under a simplicial map. Isomorphisms in a quasicategory
+      are not defined.
+    checked: 2026-12-28
+
+def:walking-isomorphism:
+  - decl: [CategoryTheory.WalkingIso, SSet.coherentIso]
+    match: definition
+    note: >-
+      The category is the codiscrete category on a set with two elements, whose objects are called zero and one. The second
+      declaration is its nerve.
+    checked: 2026-12-28
+
+prop:quasicategory-isomorphisms:
+  - decl: [SSet.Edge.invStruct, SSet.Edge.InvStruct.invStructId, SSet.Edge.InvStruct.map]
+    match: partial
+    note: >-
+      The statement about Kan complexes in part (4), the degenerate edges in part (2), and part (3), all in terms of
+      inverse data. The category that Mathlib attaches to a Kan complex is also shown to be a groupoid there.
+    checked: 2026-12-28
+
+prop:walking-isomorphism:
+  - decl: [CategoryTheory.WalkingIso.equiv, CategoryTheory.Codiscrete.equivFun, SSet.coherentIso.invStructHom, SSet.coherentIso.invStructOfEqMapHom]
+    match: partial
+    note: >-
+      Part (1), the description of the simplices in part (2), and the first statement of part (3).
+    checked: 2026-12-28
+
+def:inner-fibration:
+  - decl: [SSet.innerFibrations, SSet.InnerFibration, SSet.innerHornInclusions]
+    match: definition
+    note: >-
+      The first declaration is the class of inner fibrations, the second one is the property of a map, and the third one is
+      the class of the inner horn inclusions.
+    checked: 2026-12-28
+
+prop:inner-fibration-closure:
+  - decl: [SSet.quasicategory_iff_innerFibration, SSet.quasicategory_iff_of_isTerminal, SSet.quasicategory_of_innerFibration]
+    match: partial
+    note: >-
+      Part (1), for the terminal simplicial set and for any terminal object, and the second statement of part (4). The
+      closure under composition, pullbacks, and retracts is derived by instances without a name.
+    checked: 2026-12-28
+
+def:inner-anodyne-extension:
+  - decl: [SSet.innerAnodyneExtensions]
+    match: definition
+    checked: 2026-12-28
+
+thm:inner-anodyne-factorisation:
+  - decl: [SSet.innerAnodyneExtensions_eq_llp_rlp, SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositions, SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositionsOfShape, SSet.innerAnodyneExtensions.horn_ι, SSet.innerAnodyneExtensions_le]
+    match: partial
+    note: >-
+      The first statement of part (2), and the first statement of part (3). The third declaration shows that sequences
+      indexed by the natural numbers suffice. The factorisations in part (1) are instances of the general small object
+      argument and are not stated separately.
+    checked: 2026-12-28
+
+def:strong-inner-anodyne-extension:
+  - decl: [SSet.strongInnerAnodyneExtensions, SSet.Subcomplex.Pairing.IsInner]
+    match: partial
+    note: >-
+      Inner pairings are defined in the same way. A strong inner anodyne extension is defined as a monomorphism whose image
+      has an inner regular pairing. By part (2) of the next theorem this is the same class.
+    checked: 2026-12-28
+
+thm:inner-pairings:
+  - decl: [SSet.strongInnerAnodyneExtensions_le_innerAnodyneExtensions, SSet.Subcomplex.Pairing.innerAnodyneExtensions, SSet.Subcomplex.Pairing.strongInnerAnodyneExtensions, SSet.strongInnerAnodyneExtensions_ι_iff]
+    match: partial
+    note: >-
+      Part (1), and the inclusion of a simplicial subset with an inner regular pairing is an inner anodyne extension. The
+      last two declarations hold by the definition of strong inner anodyne extensions in Mathlib. The description of these
+      extensions by cells, and with it part (2), is not stated.
+    checked: 2026-12-28
+
+thm:inner-anodyne-pushout-product:
+  - decl: [SSet.innerAnodyneExtensions_unionProd_ι, SSet.innerAnodyneExtensions_unionProd_ι', SSet.innerAnodyneExtensions.whiskerRight, SSet.innerAnodyneExtensions.whiskerLeft, SSet.innerAnodyneExtensions_pushoutObjObjι, SSet.innerAnodyneExtensions_pushoutObjObjι', SSet.prodStdSimplex.innerAnodyneExtensions_unionProd_ι]
+    match: same
+    note: >-
+      The first two declarations are the two cases of the theorem, and the next two are the last statement. The declarations
+      with pushoutObjObj are the same results for monomorphisms that need not be inclusions of simplicial subsets. The last
+      declaration is the case of an inner horn and a boundary.
+    checked: 2026-12-28
+
+thm:inner-fibration-function-complexes:
+  - decl: [SSet.innerFibration_pullbackObjObjπ]
+    match: partial
+    note: >-
+      The first statement of part (1), for a monomorphism A → X. Part (2) and the first two statements of part (3) are
+      instances without a name. The statements about trivial fibrations are not stated.
+    checked: 2026-12-28
+
+def:simplicial-category:
+  - decl: [CategoryTheory.SimplicialCategory, CategoryTheory.SimplicialCategory.sHom, CategoryTheory.SimplicialCategory.sHomComp, CategoryTheory.SimplicialCategory.homEquiv']
+    match: definition
+    note: >-
+      A simplicial category is a category that is enriched over simplicial sets, together with a bijection between its
+      morphisms and the vertices of the simplicial sets of morphisms. The composition is written in the opposite order.
+      Simplicial functors are the enriched functors of Mathlib.
+    checked: 2026-12-28
+
+prop:simplicial-category-levels:
+  - decl: [CategoryTheory.SimplicialCategory.sHomFunctor]
+    match: partial
+    note: >-
+      The functor in part (3).
+    checked: 2026-12-28
+
+def:strict-2-category:
+  - decl: [CategoryTheory.Bicategory, CategoryTheory.Bicategory.Strict]
+    match: definition
+    note: >-
+      A strict bicategory is a bicategory in which the associativity and the unit rules hold as equalities and the
+      structural isomorphisms are the ones given by these equalities. Mathlib uses the products of a 1-morphism and a
+      2-morphism as basic operations instead of the composition of two 2-morphisms, and it writes compositions in the
+      opposite order.
+    checked: 2026-12-28
+  - decl: CategoryTheory.StrictPseudofunctor
+    match: definition
+    note: >-
+      The 2-functors. Mathlib's strict pseudofunctors are defined between arbitrary bicategories, as the
+      pseudofunctors that preserve identities and compositions up to equality.
+    checked: 2026-12-28
+
+prop:2-category-whiskering:
+  - decl: [CategoryTheory.Cat.bicategory, CategoryTheory.Cat.bicategory.strict]
+    match: partial
+    note: >-
+      Part (2). The composition of 2-morphisms is given by the products of a functor and a natural transformation.
+    checked: 2026-12-28
+
+def:2-category-equivalence:
+  - decl: CategoryTheory.Bicategory.Equivalence
+    match: definition
+    note: >-
+      The structure belongs to a bicategory and contains the quasi-inverse, the two isomorphisms, and one of the
+      triangle identities, so it is an adjoint equivalence. The isomorphisms of the definition can always be changed
+      so that the identity holds (CategoryTheory.Bicategory.Equivalence.mkOfAdjointifyCounit).
+    checked: 2026-12-28
+
+def:quasicategory-2-category:
+  - decl: [SSet.QCat, SSet.QCat.catEnrichedOrdinaryCategory, SSet.QCat.forgetEnrichment.equiv, SSet.QCat.bicategory, SSet.QCat.strictBicategory]
+    match: partial
+    note: >-
+      The 2-category of quasicategories. The hom-categories are the homotopy categories of the function complexes, and the
+      last declaration says that the bicategory is strict. Equivalences of quasicategories are not defined separately.
+    checked: 2026-12-28
+
+def:simplicial-thickening:
+  - decl: [CategoryTheory.SimplicialThickening, CategoryTheory.SimplicialThickening.Path, CategoryTheory.SimplicialThickening.compFunctor, CategoryTheory.SimplicialThickening.functor, CategoryTheory.SimplicialThickening.functor_id, CategoryTheory.SimplicialThickening.functor_comp]
+    match: definition
+    note: >-
+      The elements of the partially ordered set P_Q(p,q) are called paths. The last two declarations say that the
+      construction is functorial. That it is a simplicial category is stated by an instance without a name.
+    checked: 2026-12-28
+
+def:homotopy-coherent-nerve:
+  - decl: [CategoryTheory.SimplicialNerve]
+    match: definition
+    note: >-
+      The linearly ordered set [n] is replaced by a copy in another universe.
+    checked: 2026-12-28

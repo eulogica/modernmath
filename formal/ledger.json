@@ -17247,6 +17247,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+  "kind": "class",
+  "line": 61,
+  "labels": [
+   "def:strict-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
@@ -17280,6 +17293,19 @@
   "line": 81,
   "labels": [
    "thm:adjoints-as-kan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Bicategory.Strict",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Bicategory/Strict/Basic.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:strict-2-category"
   ],
   "sha256": null,
   "group": 2,
@@ -23317,6 +23343,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Nerve.quasicategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/Nerve.lean",
+  "kind": "instance",
+  "line": 35,
+  "labels": [
+   "thm:nerve-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Nerve.strictSegal",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean",
@@ -26033,6 +26072,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.SimplicialCategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+  "kind": "abbrev",
+  "line": 49,
+  "labels": [
+   "def:simplicial-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialCategory.homEquiv'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:simplicial-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialCategory.sHom",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+  "kind": "abbrev",
+  "line": 58,
+  "labels": [
+   "def:simplicial-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialCategory.sHomComp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+  "kind": "abbrev",
+  "line": 61,
+  "labels": [
+   "def:simplicial-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialCategory.sHomFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+  "kind": "abbrev",
+  "line": 70,
+  "labels": [
+   "prop:simplicial-category-levels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialNerve",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "def:homotopy-coherent-nerve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.SimplicialObject",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
@@ -26469,6 +26586,84 @@
   "line": 191,
   "labels": [
    "prop:simplicial-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialThickening",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+  "kind": "structure",
+  "line": 54,
+  "labels": [
+   "def:simplicial-thickening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialThickening.Path",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+  "kind": "structure",
+  "line": 65,
+  "labels": [
+   "def:simplicial-thickening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialThickening.compFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "def:simplicial-thickening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialThickening.functor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "def:simplicial-thickening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialThickening.functor_comp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "def:simplicial-thickening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.SimplicialThickening.functor_id",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "def:simplicial-thickening"
   ],
   "sha256": null,
   "group": 2,
@@ -26965,6 +27160,32 @@
   "line": 197,
   "labels": [
    "prop:base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.WalkingIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+  "kind": "abbrev",
+  "line": 40,
+  "labels": [
+   "def:walking-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.WalkingIso.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "prop:walking-isomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -172430,6 +172651,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.Edge.CompStruct.unique",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "thm:homotopy-category-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.CompStruct.unique'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "thm:homotopy-category-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.HomotopyL.homotopyR",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:homotopic-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.HomotopyR.homotopyL",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "prop:homotopic-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.InvStruct",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
+  "kind": "structure",
+  "line": 317,
+  "labels": [
+   "def:quasicategory-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.InvStruct.map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
+  "kind": "def",
+  "line": 343,
+  "labels": [
+   "def:quasicategory-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.assoc",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "thm:homotopy-category-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.assoc'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "thm:homotopy-category-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.comp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "thm:homotopy-category-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Edge.compStruct",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "thm:homotopy-category-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.Finite",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
@@ -172713,6 +173064,19 @@
   "line": 571,
   "labels": [
    "def:homotopy-category-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.InnerFibration",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+  "kind": "class",
+  "line": 74,
+  "labels": [
+   "def:inner-fibration"
   ],
   "sha256": null,
   "group": 2,
@@ -173019,6 +173383,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.QCat",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+  "kind": "abbrev",
+  "line": 50,
+  "labels": [
+   "def:quasicategory-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.QCat.bicategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+  "kind": "instance",
+  "line": 65,
+  "labels": [
+   "def:quasicategory-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.QCat.catEnrichedOrdinaryCategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+  "kind": "instance",
+  "line": 54,
+  "labels": [
+   "def:quasicategory-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.QCat.forgetEnrichment.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:quasicategory-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.QCat.strictBicategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+  "kind": "instance",
+  "line": 69,
+  "labels": [
+   "def:quasicategory-2-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Quasicategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/Basic.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:quasicategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.RelativeMorphism",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
@@ -173149,6 +173591,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.StrictSegal.quasicategory",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictSegal.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:nerve-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.StrictSegal.quasicategory'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictSegal.lean",
+  "kind": "instance",
+  "line": 105,
+  "labels": [
+   "thm:nerve-inner-horns"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.StrictSegal.spineEquiv",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean",
@@ -173240,6 +173708,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.Subcomplex.Pairing.IsInner",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean",
+  "kind": "class",
+  "line": 88,
+  "labels": [
+   "def:strong-inner-anodyne-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.Subcomplex.Pairing.IsProper",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean",
@@ -173305,6 +173786,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.Subcomplex.Pairing.innerAnodyneExtensions",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "thm:inner-pairings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.Subcomplex.Pairing.isRegular_iff_nonempty_rankFunction",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RankNat.lean",
@@ -173325,6 +173819,19 @@
   "line": 100,
   "labels": [
    "prop:pairing-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Subcomplex.Pairing.strongInnerAnodyneExtensions",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "thm:inner-pairings"
   ],
   "sha256": null,
   "group": 2,
@@ -173799,6 +174306,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.coherentIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+  "kind": "abbrev",
+  "line": 143,
+  "labels": [
+   "def:walking-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.coherentIso.invStructHom",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "prop:walking-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.coherentIso.invStructOfEqMapHom",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+  "kind": "abbrev",
+  "line": 190,
+  "labels": [
+   "prop:walking-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.congrMapFundamentalGroupoid",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean",
@@ -174215,6 +174761,201 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.innerAnodyneExtensions",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:inner-anodyne-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions.horn_ι",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:inner-anodyne-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions.whiskerLeft",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "thm:inner-anodyne-pushout-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions.whiskerRight",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:inner-anodyne-pushout-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_eq_llp_rlp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "thm:inner-anodyne-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositions",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "thm:inner-anodyne-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositionsOfShape",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "thm:inner-anodyne-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_le",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:inner-anodyne-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_pushoutObjObjι",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "thm:inner-anodyne-pushout-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_pushoutObjObjι'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:inner-anodyne-pushout-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_unionProd_ι",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "thm:inner-anodyne-pushout-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerAnodyneExtensions_unionProd_ι'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:inner-anodyne-pushout-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerFibration_pullbackObjObjπ",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "thm:inner-fibration-function-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerFibrations",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:inner-fibration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.innerHornInclusions",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+  "kind": "inductive",
+  "line": 35,
+  "labels": [
+   "def:inner-fibration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.isColimitCoconeN",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonDegenerateSimplicesColimit.lean",
@@ -174527,6 +175268,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet.prodStdSimplex.innerAnodyneExtensions_unionProd_ι",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "thm:inner-anodyne-pushout-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SSet.prodStdSimplex.isoNerve",
   "source": "mathlib",
   "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
@@ -174742,6 +175496,58 @@
   "line": 186,
   "labels": [
    "thm:prism-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.quasicategory_iff_innerFibration",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:inner-fibration-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.quasicategory_iff_of_isTerminal",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:inner-fibration-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.quasicategory_of_filler",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/Basic.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:quasicategory-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.quasicategory_of_innerFibration",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "prop:inner-fibration-closure"
   ],
   "sha256": null,
   "group": 2,
@@ -175121,6 +175927,45 @@
   "line": 177,
   "labels": [
    "def:strong-anodyne-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.strongInnerAnodyneExtensions",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "def",
+  "line": 106,
+  "labels": [
+   "def:strong-inner-anodyne-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.strongInnerAnodyneExtensions_le_innerAnodyneExtensions",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "thm:inner-pairings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.strongInnerAnodyneExtensions_ι_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:inner-pairings"
   ],
   "sha256": null,
   "group": 2,
