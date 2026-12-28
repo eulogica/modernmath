@@ -56,7 +56,10 @@
       null sets, and by [joinings](37-dynamical-systems/76-joinings). The first return to a
       set gives an [induced map](37-dynamical-systems/66-return-times-and-induced-maps), and
       the [Rokhlin lemma](37-dynamical-systems/67-rokhlin-lemma) divides almost the whole
-      space into a tower of disjoint preimages of one set, if almost no point is periodic.
+      space into a tower of disjoint preimages of one set, if almost no point is periodic. The
+      [Kolmogorov–Sinai entropy](37-dynamical-systems/81-kolmogorov-sinai-entropy) of a map is
+      the supremum of the mean information per step that finite partitions of the space give
+      about the orbits; isomorphic maps have the same entropy.
     - >-
       A continuous map of a nonempty compact Hausdorff space into itself has an
       [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).
@@ -67,9 +70,8 @@
       [ergodic decomposition](37-dynamical-systems/58-ergodic-components-of-actions) if the
       group is countable or Polish, and they are
       [classified](37-dynamical-systems/01-measure-preserving-classification) up to conjugacy
-      or orbit equivalence. This sub-area is also for homogeneous flows, entropy, and the
-      relations of ergodic theory with number theory, probability theory, and operator
-      algebras.
+      or orbit equivalence. This sub-area is also for homogeneous flows and the relations of
+      ergodic theory with number theory, probability theory, and operator algebras.
   start:
     - heading: Measure-preserving maps
       entries:

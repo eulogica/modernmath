@@ -541,6 +541,8 @@ stem	primary	secondary	note
 37-dynamical-systems/77-koopman-representations	37A15	37A30 47D03 22D40	ergodic theorems and spectral theory (37A30); groups of linear operators (47D03); ergodic theory on groups (22D40)
 37-dynamical-systems/78-weak-mixing	37A25	37A15 37A30 37A10	actions of groups (37A15); eigenvalues and spectral theory (37A30); flows (37A10)
 37-dynamical-systems/79-invariant-measures-of-flows	37A10	37C10 37C40	dynamics induced by flows and semiflows (37C10); invariant measures (37C40)
+37-dynamical-systems/81-kolmogorov-sinai-entropy	37A35	28D20	entropy in measure theory (28D20)
+37-dynamical-systems/82-entropy-of-products-and-mixtures	37A35	37A05 28D20	ergodic components (37A05); entropy in measure theory (28D20)
 37-dynamical-systems/63-toral-endomorphisms	37A25	28D05 22D40 37D20	measure-preserving transformations (28D05); ergodic theory on groups (22D40); hyperbolic toral automorphisms (37D20)
 37-dynamical-systems/69-mixing	37A25	37A15 28D05 22D40	general groups of measure-preserving transformations and dynamical systems (37A15); measure-preserving transformations (28D05); endomorphisms and automorphisms of compact groups (22D40)
 37-dynamical-systems/70-bernoulli-shifts	37A25	37A50 37A15 28D05 60G10	independent letters (37A50); Bernoulli actions of groups (37A15); measure-preserving transformations (28D05); stationary sequences (60G10)
@@ -987,3 +989,4 @@ stem	primary	secondary	note
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
+94-information-and-communication-theory/03-entropy-of-partitions	94A17	37A35 28D20	entropy of partitions, for the entropy of maps (37A35, 28D20)

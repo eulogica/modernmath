@@ -74015,6 +74015,14 @@
    "start": 82,
    "kind": "def"
   },
+  "MeasurableSpace.comap_comp": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Basic",
+   "line": 105,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
+  },
   "MeasurableSpace.comap_generateFrom": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Basic.lean",
    "module": "Mathlib.MeasureTheory.MeasurableSpace.Basic",
@@ -74022,6 +74030,14 @@
    "end": 176,
    "start": 171,
    "kind": "theorem"
+  },
+  "MeasurableSpace.comap_prodMk": {
+   "file": "Mathlib/MeasureTheory/MeasurableSpace/Prod.lean",
+   "module": "Mathlib.MeasureTheory.MeasurableSpace.Prod",
+   "line": 78,
+   "end": 82,
+   "start": 77,
+   "kind": "lemma"
   },
   "MeasurableSpace.comp_eq_of_measurable_invariants": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Invariants.lean",
@@ -109152,6 +109168,38 @@
    "start": 632,
    "kind": "theorem"
   },
+  "Real.binEntropy": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 64,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "Real.binEntropy_eq_log_two": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 163,
+   "end": 164,
+   "start": 163,
+   "kind": "lemma"
+  },
+  "Real.binEntropy_eq_negMulLog_add_negMulLog_one_sub": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 72,
+   "end": 73,
+   "start": 72,
+   "kind": "lemma"
+  },
+  "Real.binEntropy_lt_log_two": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 140,
+   "end": 156,
+   "start": 139,
+   "kind": "lemma"
+  },
   "Real.circleAverage": {
    "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
    "module": "Mathlib.MeasureTheory.Integral.CircleAverage",
@@ -109231,6 +109279,14 @@
    "end": 1192,
    "start": 1189,
    "kind": "theorem"
+  },
+  "Real.continuous_negMulLog": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+   "line": 185,
+   "end": 186,
+   "start": 185,
+   "kind": "lemma"
   },
   "Real.continuous_rpow_const": {
    "file": "Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean",
@@ -109686,6 +109742,22 @@
    "start": 426,
    "kind": "theorem"
   },
+  "Real.mul_exp_neg_le_exp_neg_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exp",
+   "line": 219,
+   "end": 222,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "Real.mul_log_neg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+   "line": 155,
+   "end": 156,
+   "start": 155,
+   "kind": "lemma"
+  },
   "Real.mul_rpow": {
    "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
@@ -109693,6 +109765,30 @@
    "end": 483,
    "start": 476,
    "kind": "theorem"
+  },
+  "Real.negMulLog_lt_one_sub_self": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+   "line": 229,
+   "end": 231,
+   "start": 229,
+   "kind": "lemma"
+  },
+  "Real.negMulLog_mul": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+   "line": 176,
+   "end": 183,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "Real.negMulLog_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+   "line": 173,
+   "end": 174,
+   "start": 173,
+   "kind": "lemma"
   },
   "Real.nonempty_algEquiv_or": {
    "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
@@ -109757,6 +109853,14 @@
    "end": 159,
    "start": 157,
    "kind": "theorem"
+  },
+  "Real.qaryEntropy": {
+   "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.BinaryEntropy",
+   "line": 214,
+   "end": 214,
+   "start": 206,
+   "kind": "def"
   },
   "Real.range_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
@@ -109925,6 +110029,14 @@
    "end": 593,
    "start": 592,
    "kind": "theorem"
+  },
+  "Real.strictConcaveOn_negMulLog": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+   "line": 223,
+   "end": 224,
+   "start": 223,
+   "kind": "lemma"
   },
   "Real.strictConcaveOn_rpow": {
    "file": "Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean",

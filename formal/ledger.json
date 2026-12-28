@@ -119858,6 +119858,7 @@
   "kind": "theorem",
   "line": 39,
   "labels": [
+   "prop:rules-for-partitions",
    "thm:doob-dynkin-lemma"
   ],
   "sha256": null,
@@ -120568,6 +120569,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasurableSpace.comap_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:rules-for-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasurableSpace.comap_generateFrom",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/MeasurableSpace/Basic.lean",
@@ -120576,6 +120590,19 @@
   "labels": [
    "prop:induced-sigma-algebras",
    "prop:measurable-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasurableSpace.comap_prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/MeasurableSpace/Prod.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:rules-for-partitions"
   ],
   "sha256": null,
   "group": 2,
@@ -177095,6 +177122,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.binEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "ex:entropies-of-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.binEntropy_eq_log_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "ex:entropies-of-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.binEntropy_eq_negMulLog_add_negMulLog_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "ex:entropies-of-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.binEntropy_lt_log_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "ex:entropies-of-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.circleAverage",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/CircleAverage.lean",
@@ -177219,6 +177298,19 @@
   "line": 1189,
   "labels": [
    "ex:metric-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.continuous_negMulLog",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+  "kind": "lemma",
+  "line": 185,
+  "labels": [
+   "lem:entropy-function"
   ],
   "sha256": null,
   "group": 2,
@@ -177942,6 +178034,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.mul_exp_neg_le_exp_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "lem:entropy-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.mul_log_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "lem:entropy-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.mul_rpow",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
@@ -177949,6 +178067,45 @@
   "line": 476,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.negMulLog_lt_one_sub_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+  "kind": "lemma",
+  "line": 229,
+  "labels": [
+   "lem:entropy-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.negMulLog_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "lem:entropy-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.negMulLog_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "lem:entropy-function"
   ],
   "sha256": null,
   "group": 2,
@@ -178053,6 +178210,19 @@
   "line": 158,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.qaryEntropy",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/BinaryEntropy.lean",
+  "kind": "def",
+  "line": 214,
+  "labels": [
+   "thm:fano-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -178326,6 +178496,19 @@
   "line": 592,
   "labels": [
    "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.strictConcaveOn_negMulLog",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/NegMulLog.lean",
+  "kind": "lemma",
+  "line": 223,
+  "labels": [
+   "lem:entropy-function"
   ],
   "sha256": null,
   "group": 2,
@@ -276974,6 +277157,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasurableSpace.monotone_comap_finiteGeneratingLabel",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/MeasurableSpace/FiniteLabels.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "cor:one-sequence-of-partitions-for-all-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.AEFinStronglyMeasurable.exists_simpleFunc_norm_le",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/DominatedApproximation.lean",
@@ -277554,6 +277750,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.condExpCountablePartitionEntropy_comp_snd",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Kernel.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:entropy-under-a-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.coverEntropy_le_iSup_expGrowthSup_inv_measure_dynEntourage_ball",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/TopologicalEntropy/AdditiveBowen.lean",
@@ -278021,6 +278230,7 @@
   "kind": "theorem",
   "line": 66,
   "labels": [
+   "cor:entropy-of-ergodic-components",
    "thm:ergodic-decomposition",
    "thm:ergodic-decomposition-for-countable-semigroups"
   ],
@@ -278240,6 +278450,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.MeasurePreserving.measureEntropy_eq_lintegral_ergodicComponentKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Decomposition.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "cor:entropy-of-ergodic-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.MeasurePreserving.measure_iUnion_preimage_iterate_eq_measure_univ_of_isCompleteSection",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Rokhlin.lean",
@@ -278320,6 +278543,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.MeasurePreserving.tendsto_partitionEntropyRate_of_diam_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/SmallPartitions.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:entropy-by-small-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MeasurePreserving.tendsto_partitionEntropyRate_of_small_atoms",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/SmallPartitions.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:entropy-by-small-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.MeasurePreserving.withDensity_comp",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Measure/WithDensity.lean",
@@ -278353,6 +278602,32 @@
   "line": 436,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.tendsto_eLpNorm_condExp",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "thm:levy-convergence-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.tendsto_eLpNorm_condExp_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:levy-convergence-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -278499,6 +278774,19 @@
   "line": 96,
   "labels": [
    "lem:conull-sets-mapped-into-themselves-by-a-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_ae_condExp_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Martingale/Convergence.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:levy-convergence-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -281979,6 +282267,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ProbabilityTheory.Kernel.measurable_countablePartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Kernel.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "prop:entropy-under-a-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Projectivization.affineChart",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
@@ -282987,6 +283288,32 @@
   "line": 110,
   "labels": [
    "prop:convergents-of-continued-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.mul_log_sub_mul_log_ge",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "lem:entropy-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Real.negMulLog_add_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "lem:entropy-function"
   ],
   "sha256": null,
   "group": 2,
@@ -300559,6 +300886,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFactorMap.measureEntropy_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:measure-entropy-of-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFactorMap.measurePreserving_target",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
@@ -300566,6 +300906,19 @@
   "line": 131,
   "labels": [
    "prop:images-of-invariant-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFactorMap.partitionEntropyRate_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:measure-entropy-of-factors"
   ],
   "sha256": null,
   "group": 2,
@@ -301116,6 +301469,19 @@
   "line": 502,
   "labels": [
    "prop:ergodicity-under-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsomorphicModNull.measureEntropy_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Factor.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "cor:measure-entropy-is-an-isomorphism-invariant"
   ],
   "sha256": null,
   "group": 2,
@@ -303781,6 +304147,19 @@
   "line": 709,
   "labels": [
    "thm:laplace-measures-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureEntropyExamples.measureEntropy_rotation",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Dynamics/Ergodic/MeasureEntropy/Rotation.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "ex:entropy-of-affine-circle-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -320251,6 +320630,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.abs_toReal_partitionEntropyRate_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "cor:continuity-of-the-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.absolutelyContinuous_gaussMeasure",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/GaussMap.lean",
@@ -320487,6 +320879,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ae_condInformation_lt_top",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Information.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "lem:conditional-probabilities-given-a-refined-sigma-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_eq_actionComponentKernel_of_indicator",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
@@ -320637,6 +321042,19 @@
   "line": 167,
   "labels": [
    "thm:pettis-measurability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.aemeasurable_measureEntropy_kernel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:entropy-of-mixtures"
   ],
   "sha256": null,
   "group": 2,
@@ -322288,6 +322706,189 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.condAtomProb",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:conditional-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condAtomProb_sup_comap_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/ChainRule.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "lem:conditional-probabilities-given-a-refined-sigma-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:conditional-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_anti",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:conditional-entropy-along-increasing-sigma-algebras",
+   "thm:conditional-entropy-decreases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_bot",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "thm:conditional-entropy-decreases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_comap_eq_conditionalPartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:conditional-entropy-given-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_comap_le_measureEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:entropy-given-the-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_comap_le_partitionEntropyRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:entropy-given-the-preimages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_eq_lintegral_condExpKernel",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Kernel.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:conditional-entropy-as-an-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_eq_zero_of_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:conditional-entropy-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_iInf_eq_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/ReverseFiltration.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:conditional-entropy-along-decreasing-sigma-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_iSup_eq_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Filtration.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:conditional-entropy-along-increasing-sigma-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Countable.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:conditional-entropy-decreases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condExpCountablePartitionEntropy_pair",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/ChainRule/Countable.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:chain-rule-for-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.condExp_aeSMulInvariants_ae_eq_integral_actionComponentKernel",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/ComponentKernel.lean",
@@ -322308,6 +322909,123 @@
   "line": 46,
   "labels": [
    "thm:ergodic-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.condInformation_eq_top_iff",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/SupInformation/Basic.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "lem:conditional-probabilities-given-a-refined-sigma-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:conditional-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_comp_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "cor:entropy-of-refinements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_comp_of_measurePreserving",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "prop:entropy-under-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_eq_of_indepFun",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:entropy-and-independence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_eq_tsum_cond",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:conditional-entropy-given-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_future_antitone",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:entropy-and-the-future"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_le_countablePartitionEntropy_mismatchLabel",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Mismatch.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:fano-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.conditionalPartitionEntropy_pair_left_le_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Conditional.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "cor:subadditivity-of-entropy"
   ],
   "sha256": null,
   "group": 2,
@@ -322594,6 +323312,175 @@
   "line": 145,
   "labels": [
    "prop:poincare-disc-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "def:entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_comp_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "cor:entropy-of-refinements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_comp_of_measurePreserving",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "prop:entropy-under-measure-preserving-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:partitions-of-entropy-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_iteratedPartitionLabel_eq_sum",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "lem:entropy-of-iterated-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_iteratedPartitionLabel_prodMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:entropy-of-product-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_iteratedPartitionLabel_succ",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "lem:entropy-of-iterated-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_le_ofReal_log_card_of_ae",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Finite.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:largest-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_eq_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:chain-rule-for-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_eq_add_iff_indepFun",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Independence.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "cor:entropy-of-independent-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_le_add",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "cor:subadditivity-of-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_pair_of_indepFun",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "cor:entropy-of-independent-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_smul_add_smul_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Mixture.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:entropy-of-a-mixture-of-two-measures"
   ],
   "sha256": null,
   "group": 2,
@@ -325358,6 +326245,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_measure_ne_le_of_monotone",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Measure/MonotoneApproximation.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:partitions-in-an-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean",
@@ -325983,6 +326883,19 @@
   "labels": [
    "prop:matrix-division-ring",
    "prop:primitive-implications"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fano_average",
+  "source": "tauceti",
+  "file": "TauCeti/Statistics/Minimax/Fano.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "thm:fano-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -328504,6 +329417,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_negMulLog_condAtomProb_anti",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:conditional-entropy-decreases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_negMulLog_condAtomProb_le",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "thm:conditional-entropy-decreases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.integral_smul_inv_smul_sub_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean",
@@ -330888,6 +331827,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iteratedPartitionLabel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:entropy-with-respect-to-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.jacobiChar",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
@@ -332166,6 +333118,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurable_partitionEntropyRate_kernel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:entropy-of-mixtures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measurable_positiveReturnTime",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/ReturnTime.lean",
@@ -332173,6 +333138,176 @@
   "line": 172,
   "labels": [
    "prop:measurability-of-return-times"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:kolmogorov-sinai-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_iSup_fin",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:entropy-by-finite-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_iSup_of_monotone",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "cor:entropy-along-increasing-sigma-algebras",
+   "thm:entropy-by-partitions-in-an-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_iSup_of_monotone_comap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "cor:entropy-along-increasing-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_iSup_partitionEntropyRate_finiteGeneratingLabel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "cor:one-sequence-of-partitions-for-all-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_eq_zero_of_iterate_eq_id",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "cor:measure-entropy-of-periodic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_iterate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:measure-entropy-of-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_kernel_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:entropy-of-mixtures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_prodMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:measure-entropy-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_prodMap_eq_map_snd_of_measureEntropy_map_fst_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:entropy-of-joinings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_prodMap_le_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:entropy-of-joinings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_smul_add_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Mixture.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:entropy-is-affine-in-the-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measureEntropy_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:measure-entropy-of-the-inverse"
   ],
   "sha256": null,
   "group": 2,
@@ -333200,6 +334335,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.monotone_partitionEntropyRate_finiteGeneratingLabel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "cor:one-sequence-of-partitions-for-all-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.montel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/HolomorphicFunctions/Montel/Basic.lean",
@@ -333213,6 +334361,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mul_add_mul_le_countablePartitionEntropy_smul_add_smul",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Mixture.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:entropy-of-a-mixture-of-two-measures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mul_card_cuspOrbit_Gamma",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean",
@@ -333220,6 +334381,19 @@
   "line": 97,
   "labels": [
    "ex:congruence-subgroup-cusps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mul_labelEntropy_iteratedPartitionLabel_le_measureOrbitAverage",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/FiniteBlock.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:entropy-of-orbit-averages"
   ],
   "sha256": null,
   "group": 2,
@@ -334634,6 +335808,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ofReal_log_le_measureEntropy_of_ae_condDistrib",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Predecessor.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:entropy-and-uniform-fibres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.omegaLimit_singleton_eq_singleton_of_tendsto",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/OmegaLimit.lean",
@@ -334888,6 +336075,188 @@
   "line": 195,
   "labels": [
    "thm:cauchy-inequalities-polydisc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "def",
+  "line": 145,
+  "labels": [
+   "def:entropy-with-respect-to-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_comp_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Congr.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:rules-for-the-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_comp_self",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Join.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "prop:rules-for-the-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_eq_condExpCountablePartitionEntropy_future",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:entropy-and-the-future"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_eq_iff_forall",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "prop:partitions-with-maximal-entropy-rate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_iteratedPartitionLabel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:rules-for-the-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_kernel_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/KernelMixture.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:entropy-of-mixtures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_le",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:rules-for-the-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_le_add_conditionalPartitionEntropy",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/FinitePartition.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:entropy-and-conditional-entropy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_le_of_monotone_comap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/IncreasingSigmaAlgebras.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "cor:entropy-along-increasing-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_pair_le_add",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Join.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:rules-for-the-entropy-of-a-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_prodMap",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Prod.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:entropy-of-product-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_smul_add_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Mixture.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:entropy-is-affine-in-the-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partitionEntropyRate_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Iterate.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "thm:measure-entropy-of-the-inverse"
   ],
   "sha256": null,
   "group": 2,
@@ -336977,6 +338346,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.sq_sqrt_sub_sqrt_le_mul_log_sub_mul_log_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Log/MulLog.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "lem:entropy-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.squareClass_padicTwoSquareClassRep_bijective",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean",
@@ -337396,6 +338778,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_condExpCountablePartitionEntropy_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/ReverseFiltration.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:conditional-entropy-along-decreasing-sigma-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_condExpCountablePartitionEntropy_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Filtration.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:conditional-entropy-along-increasing-sigma-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_conditionalPartitionEntropy_future",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Future.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:entropy-and-the-future"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_conditionalPartitionEntropy_min",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "cor:truncated-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_countablePartitionEntropy_mismatchLabel",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/PartitionEntropy/Mismatch.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:fano-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_coverEntropyEntourage_dist_le",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
@@ -337640,6 +339087,19 @@
   "line": 73,
   "labels": [
    "ex:p-adic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_partitionEntropyRate",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/Basic.lean",
+  "kind": "theorem",
+  "line": 399,
+  "labels": [
+   "thm:entropy-of-a-partition-as-a-limit"
   ],
   "sha256": null,
   "group": 2,
