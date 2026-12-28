@@ -11,28 +11,31 @@ $v(z)=iKz$ on the complex plane is Lipschitz with the constant $K$, and all its 
 period $\frac{2\pi}K$.
 
 The minimal period can jump when periodic orbits converge, because nearby orbits may run several times along the limit orbit before they
-close up. If their minimal periods converge to a real number, and if the limit point is not a rest point, then the limit of the minimal
-periods is a multiple of the minimal period of the limit point by a positive integer.
+close up. Let periodic points of a flow on a Hausdorff space converge to a point that is not a rest point. If their minimal periods converge
+to a real number, then this number is a multiple of the minimal period of the limit point by a positive integer.
 
-This page contains, as its main results, the lower bound for periods near a compact set without rest points
-({prf:ref}`thm-periods-near-compact-sets`); the theorem that the minimal period is lower semicontinuous, if it is given the value $\infty$
-at the points that are not periodic, and that its limits at a point that is not a rest point are multiples of the minimal period of this
-point ({prf:ref}`thm-semicontinuity-of-the-minimal-period`); the theorem that limits of contractible periodic orbits are contractible, if
-the periods have a positive limit and all sufficiently small loops of the space can be contracted
-({prf:ref}`thm-limits-of-contractible-periodic-orbits`); Yorke's theorem on the periods of Lipschitz fields in inner product spaces
-({prf:ref}`thm-yorke`) and the corresponding theorem with the constant $6$ in normed spaces ({prf:ref}`thm-periods-in-normed-spaces`); and
-the theorem that the integral curves of a smooth vector field through a compact set that have a short period are constant
+This page contains, as its main results, for flows on Hausdorff spaces the lower bound for the periods near a compact set without rest
+points ({prf:ref}`thm-periods-near-compact-sets`) and the theorem that the minimal period is lower semicontinuous, if it is given the value
+$\infty$ at the points that are not periodic, and that a finite limit of the minimal periods of periodic points that converge to a point
+other than a rest point is a multiple of the minimal period of this point ({prf:ref}`thm-semicontinuity-of-the-minimal-period`); the theorem
+that in a locally path-connected and semilocally simply connected space limits of contractible periodic orbits are contractible, if the
+periods converge to a positive period of the limit point ({prf:ref}`thm-limits-of-contractible-periodic-orbits`); Yorke's theorem on the
+periods of Lipschitz fields in inner product spaces ({prf:ref}`thm-yorke`) and the corresponding theorem with the constant $6$ in normed
+spaces ({prf:ref}`thm-periods-in-normed-spaces`); and the theorem that for a smooth vector field on a manifold and a compact set there is a
+number $T_0>0$ such that the integral curves through the set with a positive period of at most $T_0$ are constant
 ({prf:ref}`thm-short-periods-on-manifolds`).
 
-It also contains the theorems on limits of periodic points, for periods that converge to a real number
+It also contains the theorems on limits of periodic points in Hausdorff spaces, for periods that converge to a real number
 ({prf:ref}`thm-limits-of-periodic-points`) and for positive periods that converge to zero
-({prf:ref}`thm-limits-of-points-with-short-periods`); the lower bound for the periods near a point that is not a rest point
-({prf:ref}`thm-periods-near-a-moving-point`) and the lemma that leads from points to compact sets
-({prf:ref}`lem-lower-bounds-on-compact-sets`); a criterion for rest points, by which every flow on a closed disc of the plane has one
-({prf:ref}`cor-rest-points-from-fixed-points-of-time-maps`); semilocally simply connected spaces
-({prf:ref}`def-semilocally-simply-connected-space`) and the homotopy of nearby loops ({prf:ref}`prop-nearby-loops-are-freely-homotopic`); a
-lemma on curves in an inner product space whose directions vary little ({prf:ref}`lem-directions-in-a-half-space`); an integral inequality
-for periodic curves in normed spaces ({prf:ref}`prop-mean-distances-on-a-periodic-curve`); the periods of the flow of a Lipschitz field
+({prf:ref}`thm-limits-of-points-with-short-periods`); the lower bound for the periods near a point of a Hausdorff space that is not a rest
+point ({prf:ref}`thm-periods-near-a-moving-point`) and the lemma that leads from points to compact sets
+({prf:ref}`lem-lower-bounds-on-compact-sets`); a criterion for rest points in compact Hausdorff spaces, by which every flow on a closed disc
+of the plane has one ({prf:ref}`cor-rest-points-from-fixed-points-of-time-maps`); a flow on a compact $T_1$ space, which shows that the
+Hausdorff axiom is needed in these statements on flows ({prf:ref}`ex-short-periods-in-a-compact-t1-space`); semilocally simply connected
+spaces ({prf:ref}`def-semilocally-simply-connected-space`) and the homotopy of nearby loops
+({prf:ref}`prop-nearby-loops-are-freely-homotopic`); a lemma on curves in an inner product space whose directions vary little
+({prf:ref}`lem-directions-in-a-half-space`); an integral inequality for periodic curves in normed spaces
+({prf:ref}`prop-mean-distances-on-a-periodic-curve`); the periods of the flow of a Lipschitz field
 ({prf:ref}`cor-periods-of-lipschitz-flows`); and examples, which show that the constant $6$ is attained
 ({prf:ref}`ex-optimal-constant-in-normed-spaces`) and how periods behave near a limit ({prf:ref}`ex-periods-of-nearby-orbits`).
 
@@ -118,14 +121,8 @@ Let $\varphi$ be a flow of $\mathbb{R}$ on a Hausdorff space $X$, and let $K\sub
 case $K=X$.
 :::
 
-In {prf:ref}`thm-limits-of-periodic-points`, {prf:ref}`thm-periods-near-a-moving-point`, and {prf:ref}`thm-periods-near-compact-sets` the
-Hausdorff axiom cannot be weakened to the $T_1$ axiom. Let $X$ be the union of the real line and a countable set $\{a_1,a_2,\dots\}$. Let
-the sets $\{a_n\}$ be open, and let the neighbourhoods of a real number $r$ be the sets that contain an interval $(r-\delta,r+\delta)$ with
-$\delta>0$ and all but finitely many points $a_n$. This is a $T_1$ space. The maps $\varphi_t$ with $\varphi_t(r)=r+t$ and
-$\varphi_t(a_n)=a_n$ form a flow on $X$, because they take a neighbourhood of $r$ of this kind to a neighbourhood of $r+t$ of this kind with
-the same $\delta$ and the same points $a_n$. The sequence $(a_n)$ converges to every real number, and all numbers are periods of $a_n$, but
-no real number is a periodic point of the flow. So the three theorems fail for $X$, the last one for every set $K$ that consists of one real
-number.
+So points with arbitrarily short positive periods cannot come arbitrarily close to a point that is not a rest point. For limits along a
+filter this is the next theorem.
 
 :::{prf:theorem} Limits of points with short periods
 :label: thm-limits-of-points-with-short-periods
@@ -199,6 +196,65 @@ a period of $x$ by {prf:ref}`thm-limits-of-periodic-points`. If $T=0$, then $x$ 
 
 Every integer $m\geq1$ occurs in (2), and $r$ need not be continuous ({prf:ref}`ex-periods-of-nearby-orbits`(2)).
 
+In the statements on flows of this and of the preceding subsection the Hausdorff axiom cannot be weakened to the $T_1$ axiom, not even for
+compact spaces. This is shown by a flow on circles that become shorter and shorter, and that converge to each point of a longer circle.
+
+:::{prf:example} Short periods in a compact $T_1$ space
+:label: ex-short-periods-in-a-compact-t1-space
+
+Let $X$ be the disjoint union of the circle $C=\mathbb{T}_1$ and of the circles $C_n=\mathbb{T}_{1/n}$ with $n\geq1$. Let a set
+$U\subseteq X$ be open if $U\cap C$ is open in $C$, if $U\cap C_n$ is open in $C_n$ for all $n\geq1$, and if $C_n\subseteq U$ for all but
+finitely many $n$ in the case that $U\cap C$ is not empty. For $t\in\mathbb{R}$ let $\varphi_t\colon X\to X$ be the map with
+$\varphi_t(\theta)=\theta+\pi_1(t)$ for $\theta\in C$ and $\varphi_t(\theta)=\theta+\pi_{1/n}(t)$ for $\theta\in C_n$.
+
+1. These open sets form a topology on $X$, and $X$ is a compact $T_1$ space. The maps $\varphi_t$ form a flow $\varphi$ of $\mathbb{R}$ on
+   $X$.
+1. The points of $C$ have the minimal period $1$, and the points of $C_n$ have the minimal period $\frac1n$. So $\varphi$ has no rest
+   points. If $c_n\in C_n$ for all $n\geq1$, then the sequence $(c_n)$ converges to every point of $C$.
+1. In {prf:ref}`thm-limits-of-periodic-points`, {prf:ref}`thm-periods-near-a-moving-point`, and
+   {prf:ref}`thm-limits-of-points-with-short-periods`, in {prf:ref}`cor-rest-points-from-fixed-points-of-time-maps`, and in both items of
+   {prf:ref}`thm-periods-near-compact-sets` and {prf:ref}`thm-semicontinuity-of-the-minimal-period` the Hausdorff axiom cannot be weakened
+   to the $T_1$ axiom: for $\varphi$ the conclusions are false.
+:::
+
+:::{prf:proof}
+(1) If the union of a family of open sets meets $C$, then one of the sets does, and so the union contains all but finitely many of the
+circles $C_n$. If the intersection of two open sets meets $C$, then both sets do, and each of them contains all but finitely many of the
+circles $C_n$. So we have a topology. The complement of a point is open, because points are closed in the circles. So $X$ is a $T_1$ space
+({prf:ref}`thm-t1-criteria`). Let an open cover of $X$ be given. Finitely many of its sets cover the circle $C$, which is compact
+({prf:ref}`thm-circle-topology`(2)), and they contain all but finitely many of the circles $C_n$. Each of the remaining circles is compact
+as well. So finitely many sets of the cover cover $X$.
+
+The equations $\varphi_0=\mathrm{id}$ and $\varphi_{s+t}=\varphi_s\circ\varphi_t$ are clear. We show that $(t,y)\mapsto\varphi_t(y)$ is
+continuous. The set $C_n$ is open in $X$, its subspace topology is that of the circle $\mathbb{T}_{1/n}$, and
+$(t,\theta)\mapsto\theta+\pi_{1/n}(t)$ is continuous on $\mathbb{R}\times C_n$. Now let $t\in\mathbb{R}$ and $\theta\in C$, and let $W$ be
+an open set that contains $\varphi_t(\theta)$. There are $\delta>0$ and a finite set $F$ of integers such that $W$ contains the arc
+$\theta+\pi_1((t-\delta,t+\delta))$ and the circles $C_n$ with $n\notin F$. Let $V$ be the union of the arc
+$\theta+\pi_1((-\frac\delta2,\frac\delta2))$ and of these circles $C_n$. This is an open set that contains $\theta$. For
+$|t'-t|<\frac\delta2$ the map $\varphi_{t'}$ takes the smaller arc into the larger one, and each circle $C_n$ into itself. So
+$\varphi_{t'}(V)\subseteq W$.
+
+(2) For $q>0$ and $\theta\in\mathbb{T}_q$ we have $\theta+\pi_q(t)=\theta$ if and only if $t\in q\mathbb{Z}$. An open set that contains a
+point of $C$ contains all but finitely many of the points $c_n$.
+
+(3) Let $\theta\in C$, and let $c_n\in C_n$ for all $n\geq1$. By (2) we have $c_n\to\theta$, the point $\theta$ is not a rest point, its
+periods are the integers, and the periods of $c_n$ are the integral multiples of $\frac1n$.
+
+The numbers $T_n=\frac1n\lfloor\frac n2\rfloor$ are periods of the points $c_n$ and converge to $\frac12$, which is not a period of
+$\theta$. So the conclusion of {prf:ref}`thm-limits-of-periodic-points` is false. The numbers $\frac1n$ are positive periods of the points
+$c_n$ and converge to $0$, but $\theta$ is not a rest point. So the conclusion of {prf:ref}`thm-limits-of-points-with-short-periods` is
+false, and there is no positive lower bound for the positive periods of the points of a neighbourhood of $\theta$. This is the opposite of
+the conclusion of {prf:ref}`thm-periods-near-a-moving-point`, and of that of {prf:ref}`thm-periods-near-compact-sets`(1) for $K=\{\theta\}$.
+The pairs $(C_n,\frac1n)$ are closed orbits ({prf:ref}`def-closed-orbit-of-a-flow`). So the conclusion of
+{prf:ref}`thm-periods-near-compact-sets`(2) is false for $K=X$. The map $\varphi_{1/n}$ has the fixed point $c_n$, but $\varphi$ has no rest
+point, in contrast to {prf:ref}`cor-rest-points-from-fixed-points-of-time-maps`.
+
+The function $r$ of {prf:ref}`thm-semicontinuity-of-the-minimal-period` has the values $r(c_n)=\frac1n$ and $r(\theta)=1$. So $\theta$
+belongs to the closure of the set $\{r\leq\frac12\}$, but not to this set, and $r$ is not lower semicontinuous
+({prf:ref}`prop-semicontinuity-criteria`(1)). The minimal periods of the points $c_n$ converge to $0$, which is not the product of
+$p_\varphi(\theta)=1$ and an integer $m\geq1$. So item (2) of the theorem is false as well.
+:::
+
 (sec-lp-contractible)=
 ## Limits of contractible periodic orbits
 
@@ -259,15 +315,16 @@ homotopic to $d$ as a path. So $c$ is freely homotopic to $d$.
 $s\mapsto\varphi_{sT}(x)$, and they are loops for all $i$ in a set of $\mathcal{F}$. Now apply (1).
 :::
 
-For a flow $\varphi$ on $X$, a point $y\in X$, and a number $S>0$ with $\varphi_S(y)=y$ let $c_{S,y}\colon\mathbb{T}_S\to X$ be the
-continuous map with $c_{S,y}(\pi_S(t))=\varphi_t(y)$ for all $t\in\mathbb{R}$ ({prf:ref}`prop-periodic-maps`(1)).
+So in a space of this kind a limit of loops that can be contracted can be contracted as well. For periodic orbits this gives the next
+theorem.
 
 :::{prf:theorem} Limits of contractible periodic orbits
 :label: thm-limits-of-contractible-periodic-orbits
 
-Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, let $\mathcal{F}$ be a proper filter on a set $I$, and let
-$x_i\to x\in X$ and $T_i\to T>0$ along $\mathcal{F}$, with $\varphi_T(x)=x$. Suppose that $T_i>0$ and $\varphi_{T_i}(x_i)=x_i$ for all $i$
-in a set of $\mathcal{F}$.
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$. For $y\in X$ and $S>0$ with $\varphi_S(y)=y$ let
+$c_{S,y}\colon\mathbb{T}_S\to X$ be the continuous map with $c_{S,y}(\pi_S(t))=\varphi_t(y)$ for all $t\in\mathbb{R}$
+({prf:ref}`prop-periodic-maps`(1)). Let $\mathcal{F}$ be a proper filter on a set $I$, and let $x_i\to x\in X$ and $T_i\to T>0$ along
+$\mathcal{F}$, with $\varphi_T(x)=x$. Suppose that $T_i>0$ and $\varphi_{T_i}(x_i)=x_i$ for all $i$ in a set of $\mathcal{F}$.
 
 1. Let $X$ be locally path-connected and semilocally simply connected, and let $j\colon X\to Y$ be a continuous map to a topological space.
    If $j\circ c_{T_i,x_i}$ is null-homotopic for all $i$ in a set of $\mathcal{F}$, then $j\circ c_{T,x}$ is null-homotopic.
@@ -297,6 +354,23 @@ apply (1) to the restriction of $\varphi$ to $U$ and to the inclusion $U\to W$.
 
 In (2) the flow need not map $W$ into itself. Every smooth manifold is strongly locally contractible, because every point has arbitrarily
 small neighbourhoods that are homeomorphic to a ball.
+
+It is enough in (2) that $X$ is locally contractible. Then the open subspace $U$ is locally contractible, and hence locally path-connected
+({prf:ref}`prop-locally-contractible-spaces`(1) and (2)). Every $y\in U$ has a neighbourhood $V\subseteq U$ for which the inclusion $V\to U$
+is null-homotopic. This inclusion induces the trivial homomorphism $\pi_1(V,y)\to\pi_1(U,y)$ ({prf:ref}`thm-fundamental-group-homotopy`(1)),
+and so every loop at $y$ in $V$ is homotopic in $U$ to the constant path. So $U$ is semilocally simply connected, and the rest of the proof
+does not change.
+
+In (1), and in {prf:ref}`prop-nearby-loops-are-freely-homotopic`, the assumption that $X$ is locally path-connected cannot be left out. For
+example, let $X\subseteq\mathbb{C}\times\mathbb{R}$ be the union of the circle $\{|z|=1\}\times\{0\}$ and of the discs
+$\{|z|\leq1\}\times\{\frac1n\}$ with $n\geq1$, and let $\varphi_t(z,s)=(e^{it}z,s)$. The second coordinate of a path in $X$ is constant,
+because it has its values in the set $\{0,1,\frac12,\frac13,\dots\}$, which contains no interval with more than one point. So a path that
+begins in the circle stays in the circle, and a path that begins in one of the discs stays in this disc. Hence $X$ is semilocally simply
+connected: small arcs of the circle and the discs can be contracted. The points $x_n=(1,\frac1n)$ converge to $x=(1,0)$, and $2\pi$ is a
+period of all these points. The map $c_{2\pi,x_n}$ is null-homotopic, since the disc is convex. But $c_{2\pi,x}$ is not null-homotopic. In a
+homotopy from $c_{2\pi,x}$ to a constant map all points would move along paths that begin in the circle, and so they would stay there. But
+the loop $s\mapsto e^{2\pi is}$ has the winding number $1$ about $0$, and it is not freely homotopic to a constant loop in
+$\mathbb{C}\setminus\{0\}$ ({prf:ref}`prop-winding-number-properties`(1) and (3)).
 
 (sec-lp-inner-product-spaces)=
 ## Lipschitz fields in inner product spaces
@@ -360,8 +434,9 @@ $$
 \|x'(s)\|\sin\angle(x'(s),x'(t))\leq\|x'(s)-x'(t)\|\leq K\|x(s)-x(t)\|
 $$
 
-for all $t\in[a,b]$. As $t\to s$, the angle $\angle(x'(s),x'(t))$ tends to $0$, and $\frac{\|x(s)-x(t)\|}{|s-t|}$ tends to $\|x'(s)\|$. So
-there is $\delta>0$ with $\angle(x'(s),x'(t))\leq\kappa|s-t|$ for all $t\in[a,b]$ with $|s-t|<\delta$.
+for all $t\in[a,b]$. As $t\to s$, the angle $\angle(x'(s),x'(t))$ tends to $0$, because $x'$ is continuous and does not vanish, and
+$\frac{\|x(s)-x(t)\|}{|s-t|}$ tends to $\|x'(s)\|>0$. Moreover $\frac{\sin\vartheta}\vartheta$ tends to $1$ as $\vartheta\to0$. Since
+$\kappa>K$, there is $\delta>0$ with $\angle(x'(s),x'(t))\leq\kappa|s-t|$ for all $t\in[a,b]$ with $|s-t|<\delta$.
 
 We claim that $\angle(x'(s),x'(t))\leq\kappa(t-s)$ for all $s\leq t$ in $[a,b]$. For a given $s$ let $t_1$ be the supremum of the numbers
 $t'\in[s,b]$ such that the inequality holds for all $t\in[s,t']$. By continuity it holds for $t=t_1$. If $t_1<b$, then for $t>t_1$ close to
@@ -479,12 +554,13 @@ $\|v(p)-v(q)\|=6\|p-q\|$ for all $p,q\in x(\mathbb{R})$. For the curve $x$ on $[
 :::
 
 :::{prf:proof}
-*Distances of the values of $y$.* The functions $f$ and $g$ have the period $1$ in $\sigma$. So $\|y(s)-y(t)\|$ depends only on $h$, and we
-may assume that $t=0$ and $s=h$ with $0\leq h<1$. For given $\alpha$ let $A\subseteq\mathbb{T}_1$ be the arc $\pi_1([0,\alpha))$. The number
-$f(\sigma+h,\alpha)-f(\sigma,\alpha)$ is $\pm1$ if exactly one of the points $\pi_1(\sigma+h)$ and $\pi_1(\sigma)$ belongs to $A$, and $0$
-otherwise. If two arcs of the length $\alpha$ in a circle of the length $1$ arise from each other by a rotation by $h$, then the set of the
-points of the one that do not belong to the other has the measure $\min(\alpha,1-\alpha,h,1-h)$. So the first case holds on a subset of
-$[0,1]$ of the measure $2\min(\alpha,1-\alpha,h,1-h)$. An integration over $\alpha$ gives
+*Distances of the values of $y$.* The functions $f$ and $g$ have the period $1$ in $\sigma$. So $\|y(s)-y(t)\|$ and $\|x(s)-x(t)\|$ depend
+only on $h$ ({prf:ref}`prop-integrals-of-periodic-functions`(1)), and we may assume that $t=0$ and $s=h$ with $0\leq h<1$. For given
+$\alpha$ let $A\subseteq\mathbb{T}_1$ be the arc $\pi_1([0,\alpha))$. The number $f(\sigma+h,\alpha)-f(\sigma,\alpha)$ is $\pm1$ if exactly
+one of the points $\pi_1(\sigma+h)$ and $\pi_1(\sigma)$ belongs to $A$, and $0$ otherwise. If two arcs of the length $\alpha$ in a circle of
+the length $1$ arise from each other by a rotation by $h$, then the set of the points of the one that do not belong to the other has the
+measure $\min(\alpha,1-\alpha,h,1-h)$. So the first case holds on a subset of $[0,1]$ of the measure $2\min(\alpha,1-\alpha,h,1-h)$. An
+integration over $\alpha$ gives
 
 $$
 \|y(h)-y(0)\|=\int_0^12\min(\alpha,1-\alpha,h,1-h)\,d\alpha=2h(1-h) .
@@ -624,9 +700,10 @@ Martelli, in a paper that appeared in 1987 {cite:p}`BusenbergMartelli1987`, and 
 inequality. In 1989 the same three authors gave an example of a differential equation on a periodic orbit of period $1$ in the space $L^1$
 of the unit square, with the Lipschitz constant $6$ {cite:p}`BusenbergFisherMartelli1989`. All this is reported by Nieuwenhuis, Robinson,
 and Steinerberger (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`). The proof with Wirtinger's inequality is written out in a
-paper of Robinson and Vidal-López of 2013, who name the paper of 1986 alone for the case of Hilbert spaces (Section 1 and Theorem 2.2 of
-{cite}`RobinsonVidalLopez2013`). The orbit in {prf:ref}`ex-optimal-constant-in-normed-spaces` has the same space, the same period, and the
-same constant as the example of 1989. Whether the two agree is not known to us.
+paper of Robinson and Vidal-López of 2013 (Theorem 2.2 of {cite}`RobinsonVidalLopez2013`), who credit the extension to Hilbert spaces to the
+paper of 1986 and do not mention Lasota and Yorke (Section 1 of {cite}`RobinsonVidalLopez2013`). The orbit in
+{prf:ref}`ex-optimal-constant-in-normed-spaces` has the same space, the same period, and the same constant as the example of 1989. Whether
+the two agree is not known to us.
 
 In a preprint of 2025 Parker and Goluskin report that Yorke's argument uses Fenchel's theorem, by which the total curvature of a smooth
 closed curve is at least $2\pi$, and a bound for the curvature by the Lipschitz constant (pp. 1–2 of {cite}`ParkerGoluskin2025`). The proof
@@ -635,9 +712,9 @@ says in effect that a closed curve on the unit sphere that is shorter than $2\pi
 {prf:ref}`prop-mean-distances-on-a-periodic-curve` and its application in {prf:ref}`thm-periods-in-normed-spaces` follow the paper of
 Nieuwenhuis, Robinson, and Steinerberger of 2014, who attribute the argument to Busenberg, Fisher, and Martelli (Section 2 of
 {cite}`NieuwenhuisRobinsonSteinerberger2014`). They show in addition that the inequality $TL\geq6$ is strict in every strictly convex Banach
-space (Theorem 2.1 and Lemma 2.2 of {cite}`NieuwenhuisRobinsonSteinerberger2014`), and ask whether equality is possible in a Banach space of
-finite dimension (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`). This paper and that of Robinson and Vidal-López are cited in
-the versions on arXiv.
+space (Theorem 2.1 and Lemma 2.2 of {cite}`NieuwenhuisRobinsonSteinerberger2014`). In 2014 they asked whether equality is possible in a
+Banach space of finite dimension (Section 1 of {cite}`NieuwenhuisRobinsonSteinerberger2014`). This paper and that of Robinson and
+Vidal-López are cited in the versions on arXiv.
 
 The argument by which the limit of periodic points with periods that tend to zero is a rest point is used in Teschl's textbook for the flow
 of a differentiable vector field. With Brouwer's theorem it is shown there that a nonempty compact set that is homeomorphic to a closed
@@ -651,11 +728,12 @@ contractible periodic orbits, and on short periods on manifolds follow Tau Ceti,
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors). The limits of periodic points and of contractible
 periodic orbits are in `Periodic/Limit.lean`, and the lower bounds near points and compact sets are in `PeriodBound.lean`, both in the
-directory `TauCeti/Dynamics/Flow`. Semilocally simply connected spaces are defined in `Basic.lean` in the directory
+directory `TauCeti/Dynamics/Flow`. The definition of semilocally simply connected spaces is in the file `Basic.lean` of the directory
 `TauCeti/AlgebraicTopology/SemilocallySimplyConnected`. The chains of open sets in the proof of
 {prf:ref}`prop-nearby-loops-are-freely-homotopic` are in `TauCeti/Topology/Homotopy/TubeNeighborhood.lean`, and that every path in a space
-as in this proposition has such a chain is in `On.lean` beside `Basic.lean`. The free homotopy of nearby loops is not stated there. Yorke's
-theorem is in Tau Ceti for inner product spaces of finite dimension (`TauCeti/Analysis/ODE/Yorke.lean`), and it is proved there by
+as in this proposition has such a chain is in `On.lean` beside `Basic.lean`. The free homotopy of nearby loops is not stated there in
+general. The case in which one of the two loops is null-homotopic is in `On.lean`, for loops that depend continuously on a parameter.
+Yorke's theorem is in Tau Ceti for inner product spaces of finite dimension (`TauCeti/Analysis/ODE/Yorke.lean`), and it is proved there by
 Wirtinger's inequality. This contains {prf:ref}`cor-periods-of-lipschitz-flows` for Hilbert spaces of finite dimension. For other normed
 spaces of finite dimension the file has a positive constant that depends on the norm, in place of $6$.
 {prf:ref}`thm-short-periods-on-manifolds` is in `TauCeti/Geometry/Manifold/Flow/ShortPeriod.lean`, for fields of class $C^1$. The criterion

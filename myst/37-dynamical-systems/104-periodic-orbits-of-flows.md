@@ -8,10 +8,10 @@ about the origin by the angle $t$ in the time $t$. Then every point other than t
 circle about the origin. For the flow $\varphi_t(z,w)=(e^{it}z,e^{i\alpha t}w)$ of $\mathbb{C}^2$ with a real number $\alpha$, a point with
 $z\neq0$ and $w\neq0$ is periodic if and only if $\alpha$ is rational.
 
-The trajectory of a periodic point that is not a rest point runs through the orbit again and again. In the course of a given positive period
-it runs through the orbit once or several times. This leads to the notion of a closed orbit, which is a periodic orbit together with one of
-its positive periods. The number of times that the orbit is run through is the multiplicity of the closed orbit. It is the quotient of the
-given period and the minimal period.
+On a $T_1$ space the trajectory of a periodic point that is not a rest point runs through the orbit again and again. In the course of a
+given positive period it runs through the orbit once or several times. This leads to the notion of a closed orbit, which is a periodic orbit
+together with one of its positive periods. The number of times that the orbit is run through is the multiplicity of the closed orbit. It is
+the quotient of the given period and the minimal period.
 
 This page contains, as its main results, the theorem that on a $T_1$ space the periods of a point that is not a rest point are the integral
 multiples of its minimal period ({prf:ref}`thm-minimal-period-of-a-flow`); the theorem that periodic orbits in $T_1$ spaces are circles
@@ -21,16 +21,18 @@ multiples of its minimal period ({prf:ref}`thm-minimal-period-of-a-flow`); the t
 the periods of a map on the plane that tends to a constant at one end ({prf:ref}`thm-periods-of-maps-with-a-constant-end`).
 
 It also contains the definition of periods and minimal periods ({prf:ref}`def-periods-of-a-flow`); the group of the periods of a point
-({prf:ref}`prop-group-of-periods`); the three kinds of orbits ({prf:ref}`cor-three-kinds-of-orbits`); the map of a circle that belongs to a
-periodic point ({prf:ref}`prop-circle-map-of-a-periodic-point`); the periods of images under equivariant maps, after a change of time, and
-in products ({prf:ref}`prop-periods-under-maps-and-changes-of-time`); the time maps on a periodic orbit
+({prf:ref}`prop-group-of-periods`); the facts that in every space the minimal period of a point is one of its periods
+({prf:ref}`prop-minimal-period-is-a-period`), and that all periods are multiples of it if it is positive
+({prf:ref}`cor-positive-minimal-periods`); the three kinds of orbits ({prf:ref}`cor-three-kinds-of-orbits`); the map of a circle that
+belongs to a point with a positive minimal period ({prf:ref}`prop-circle-map-of-a-periodic-point`); the periods of images under equivariant
+maps, after a change of time, and in products ({prf:ref}`prop-periods-under-maps-and-changes-of-time`); the time maps on a periodic orbit
 ({prf:ref}`prop-time-maps-on-a-periodic-orbit`); the definition of closed orbits, multiplicities, and iterates
-({prf:ref}`def-closed-orbit-of-a-flow`) and the rules for them ({prf:ref}`prop-multiplicities-of-iterates`); translation flows on spaces of
-maps ({prf:ref}`prop-translation-flows`), the periods of a continuous map ({prf:ref}`cor-periods-of-continuous-maps`), and the least period
-of a continuous function on the real line ({prf:ref}`cor-least-period-of-a-continuous-function`); and examples
-({prf:ref}`ex-periodic-orbits-of-flows`). Limits of periodic orbits and lower bounds for periods are the subject of
-[](#sec-limits-of-periodic-orbits). For vector fields that depend on the time and are periodic in it see
-{prf:ref}`thm-return-map-of-a-periodic-field`.
+({prf:ref}`def-closed-orbit-of-a-flow`) and the rules for them ({prf:ref}`prop-multiplicities-of-iterates`); the definition of the periods
+of a map on a vector space ({prf:ref}`def-period-of-a-map`), translation flows on spaces of maps ({prf:ref}`prop-translation-flows`), the
+periods of a continuous map ({prf:ref}`cor-periods-of-continuous-maps`), and the least period of a continuous function on the real line
+({prf:ref}`cor-least-period-of-a-continuous-function`); and examples ({prf:ref}`ex-periodic-orbits-of-flows`). Limits of periodic orbits and
+lower bounds for periods are the subject of [](#sec-limits-of-periodic-orbits). For vector fields that depend on the time and are periodic
+in it see {prf:ref}`thm-return-map-of-a-periodic-field`.
 
 **Conventions.** Flows, their time maps $\varphi_t$, and rest points are those of {prf:ref}`def-topological-flow` and
 {prf:ref}`def-flow-orbit`, and $O_\varphi(x)$ is the orbit of $x$. For $p>0$ let $\pi_p\colon\mathbb{R}\to\mathbb{T}_p$ be the projection
@@ -78,6 +80,39 @@ $\varphi_{-t}(x)=\varphi_{-t}(\varphi_t(x))=x$.
 $\varphi_t(\varphi_s(x))=\varphi_s(x)$ if and only if $\varphi_t(x)=x$.
 :::
 
+The minimal period is defined as an infimum. It is itself a period, also if the space satisfies no separation axiom.
+
+:::{prf:proposition} The minimal period is a period
+:label: prop-minimal-period-is-a-period
+
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, and let $x\in X$. Then the minimal period $p_\varphi(x)$ is a period of
+$x$.
+:::
+
+:::{prf:proof}
+The group $P_\varphi(x)$ ({prf:ref}`prop-group-of-periods`(1)) is dense in $\mathbb{R}$ or cyclic ({prf:ref}`thm-archimedean-subgroups`(1)).
+If it is dense, then $x$ has arbitrarily small positive periods, and so $p_\varphi(x)=0$, which is a period. If it is cyclic, then
+$P_\varphi(x)=c\mathbb{Z}$ with a number $c\geq0$. For $c>0$ the least positive period of $x$ is $c$. For $c=0$ there is no positive period.
+So $p_\varphi(x)=c$ in both cases.
+:::
+
+:::{prf:corollary} Positive minimal periods
+:label: cor-positive-minimal-periods
+
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, and let $x\in X$ be a point with a minimal period $p>0$. Then
+$P_\varphi(x)=p\mathbb{Z}$. So $p$ is the least positive period of $x$, and $\varphi_s(x)=\varphi_t(x)$ if and only if $s-t\in p\mathbb{Z}$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-minimal-period-is-a-period` the number $p$ is a period of $x$, and so $p\mathbb{Z}\subseteq P_\varphi(x)$
+({prf:ref}`prop-group-of-periods`(1)). Let $t\in P_\varphi(x)$, and let $n$ be the greatest integer with $np\leq t$. Then $t-np$ is a period
+of $x$ with $0\leq t-np<p$. Since $p$ is the infimum of the positive periods, $t=np$. We have $\varphi_s(x)=\varphi_t(x)$ if and only if
+$\varphi_{s-t}(x)=x$, that is, $s-t\in P_\varphi(x)$.
+:::
+
+A periodic point that is not a rest point can have the minimal period $0$ ({prf:ref}`ex-periodic-orbits-of-flows`(4)). In $T_1$ spaces this
+does not happen.
+
 :::{prf:theorem} Minimal period
 :label: thm-minimal-period-of-a-flow
 
@@ -103,10 +138,7 @@ every $T_0$ space, because the proof uses the $T_1$ axiom only for the fact that
 as well. Indeed, let $t$ be a point of the closure of $P_\varphi(x)$. Then $\varphi_t(x)$ belongs to the closure of $\{x\}$, because the
 trajectory of $x$ is continuous. Since $P_\varphi(x)$ is a group, $-t$ also belongs to its closure, and so $\varphi_{-t}(x)$ belongs to the
 closure of $\{x\}$. The homeomorphism $\varphi_t$ takes $\varphi_{-t}(x)$ to $x$ and $x$ to $\varphi_t(x)$. So $x$ belongs to the closure of
-$\{\varphi_t(x)\}$. Hence $\varphi_t(x)=x$, since $X$ is a $T_0$ space. Without a separation axiom there need not be a least positive period
-({prf:ref}`ex-periodic-orbits-of-flows`(4)). But $p_\varphi(x)$ is a period of $x$ in every space. Indeed, the group $P_\varphi(x)$ is dense
-in $\mathbb{R}$ or cyclic ({prf:ref}`thm-archimedean-subgroups`(1)). If it is dense, then $x$ has arbitrarily small positive periods, and
-$p_\varphi(x)=0$. If it is generated by a number $c\geq0$, then $p_\varphi(x)=c$.
+$\{\varphi_t(x)\}$. Hence $\varphi_t(x)=x$, since $X$ is a $T_0$ space.
 
 :::{prf:corollary} The three kinds of orbits
 :label: cor-three-kinds-of-orbits
@@ -127,8 +159,8 @@ is clear, and the three cases exclude each other.
 :::
 
 An equivariant map takes a point with the period $t$ to a point with the period $t$, but the minimal period of the image of a periodic point
-can be smaller than that of the point. If the image lies in a $T_1$ space and is not a rest point, then its minimal period is the quotient
-of the minimal period of the point by a positive integer.
+can be smaller than that of the point. If the minimal period of the image is positive, then it is the quotient of the minimal period of the
+point by a positive integer.
 
 :::{prf:proposition} Periods, equivariant maps, changes of time, and products
 :label: prop-periods-under-maps-and-changes-of-time
@@ -137,77 +169,83 @@ Let $\varphi$ and $\psi$ be flows of $\mathbb{R}$ on topological spaces $X$ and 
 
 1. Let $h\colon X\to Y$ be an equivariant map from $\varphi$ to $\psi$. Then $P_\varphi(x)\subseteq P_\psi(h(x))$, and equality holds if $h$
    is injective on $O_\varphi(x)$. So a conjugacy preserves periods and minimal periods.
-1. Let $h$ be as in (1), and let $Y$ be a $T_1$ space. If $x$ is periodic and $h(x)$ is not a rest point, then there is an integer $k\geq1$
-   with $p_\varphi(x)=k\,p_\psi(h(x))$, and every point of $O_\psi(h(x))$ is the image of exactly $k$ points of $O_\varphi(x)$.
+1. Let $h$ be as in (1), let $x$ be periodic, and let $p_\psi(h(x))>0$. Then there is an integer $k\geq1$ with
+   $p_\varphi(x)=k\,p_\psi(h(x))$, and every point of $O_\psi(h(x))$ is the image of exactly $k$ points of $O_\varphi(x)$.
 1. Let $c\neq0$ be a real number, and let $\chi$ be the flow with $\chi_t=\varphi_{ct}$. Then $P_\chi(x)=\frac1cP_\varphi(x)$ and
    $p_\chi(x)=\frac1{|c|}p_\varphi(x)$.
-1. We have $P_{\varphi\times\psi}(x,y)=P_\varphi(x)\cap P_\psi(y)$. Let $X$ and $Y$ be $T_1$ spaces, and let $x$ and $y$ be periodic points
-   that are not rest points, with the minimal periods $p$ and $q$. Then $(x,y)$ is periodic if and only if $\frac pq$ is rational. If
-   $\frac pq=\frac ab$ with coprime integers $a,b\geq1$, then $(x,y)$ has the minimal period $bp=aq$.
+1. We have $P_{\varphi\times\psi}(x,y)=P_\varphi(x)\cap P_\psi(y)$. Let $x$ and $y$ have the minimal periods $p>0$ and $q>0$. Then $(x,y)$
+   is periodic if and only if $\frac pq$ is rational. If $\frac pq=\frac ab$ with coprime integers $a,b\geq1$, then $(x,y)$ has the minimal
+   period $bp=aq$.
 :::
 
 :::{prf:proof}
 (1) If $\varphi_t(x)=x$, then $\psi_t(h(x))=h(\varphi_t(x))=h(x)$. If $h$ is injective on $O_\varphi(x)$, then $h(\varphi_t(x))=h(x)$
 implies $\varphi_t(x)=x$.
 
-(2) Let $q=p_\psi(h(x))$. The point $h(x)$ is periodic by (1), and so $q>0$ and $P_\psi(h(x))=q\mathbb{Z}$ by
-{prf:ref}`thm-minimal-period-of-a-flow`. The group $P_\varphi(x)$ is a subgroup of $q\mathbb{Z}$ that contains a positive number. So it is
-cyclic ({prf:ref}`thm-archimedean-subgroups`(1)), and $P_\varphi(x)=kq\mathbb{Z}$ with an integer $k\geq1$, and $p_\varphi(x)=kq$. Let
-$s\in\mathbb{R}$. We have $h(\varphi_t(x))=\psi_s(h(x))$ if and only if $t\in s+q\mathbb{Z}$, and two such times $t$ and $t'$ give the same
-point of $O_\varphi(x)$ if and only if $t-t'\in kq\mathbb{Z}$. So the points of $O_\varphi(x)$ with the image $\psi_s(h(x))$ are the $k$
-points $\varphi_{s+jq}(x)$ with $0\leq j<k$.
+(2) Let $q=p_\psi(h(x))$. Then $P_\psi(h(x))=q\mathbb{Z}$ ({prf:ref}`cor-positive-minimal-periods`). By (1) and
+{prf:ref}`prop-group-of-periods`(1) the set $P_\varphi(x)$ is a subgroup of $q\mathbb{Z}$, and it contains a positive number, since $x$ is
+periodic. So it is cyclic ({prf:ref}`thm-archimedean-subgroups`(1)), and $P_\varphi(x)=kq\mathbb{Z}$ with an integer $k\geq1$, and
+$p_\varphi(x)=kq$. Let $s\in\mathbb{R}$. We have $h(\varphi_t(x))=\psi_s(h(x))$ if and only if $t\in s+q\mathbb{Z}$, and two such times $t$
+and $t'$ give the same point of $O_\varphi(x)$ if and only if $t-t'\in kq\mathbb{Z}$. So the points of $O_\varphi(x)$ with the image
+$\psi_s(h(x))$ are the $k$ points $\varphi_{s+jq}(x)$ with $0\leq j<k$.
 
 (3) We have $\chi_t(x)=x$ if and only if $ct\in P_\varphi(x)$, and $P_\varphi(x)=-P_\varphi(x)$.
 
-(4) The first claim is clear. By {prf:ref}`thm-minimal-period-of-a-flow` we have $P_\varphi(x)=p\mathbb{Z}$ and $P_\psi(y)=q\mathbb{Z}$ with
-$p,q>0$. If the two groups have a common element $mp=nq\neq0$ with $m,n\in\mathbb{Z}$, then $\frac pq=\frac nm$ is rational. Let
-$\frac pq=\frac ab$ as stated. Then $mp=nq$ holds if and only if $ma=nb$, and since $a$ and $b$ are coprime, this means that $m=jb$ and
-$n=ja$ with $j\in\mathbb{Z}$. So the intersection is $bp\mathbb{Z}$.
+(4) The first claim is clear. By {prf:ref}`cor-positive-minimal-periods` we have $P_\varphi(x)=p\mathbb{Z}$ and $P_\psi(y)=q\mathbb{Z}$. If
+the two groups have a common element $mp=nq\neq0$ with $m,n\in\mathbb{Z}$, then $\frac pq=\frac nm$ is rational. Let $\frac pq=\frac ab$ as
+stated. Then $mp=nq$ holds if and only if $ma=nb$, and since $a$ and $b$ are coprime, this means that $m=jb$ and $n=ja$ with
+$j\in\mathbb{Z}$. So the intersection is $bp\mathbb{Z}$.
 :::
 
 (sec-pf-circles)=
 ## Periodic orbits as circles
 
-If a point $x$ of a $T_1$ space has the minimal period $p>0$, then $\varphi_t(x)$ depends only on the class of $t$ modulo $p$, and different
-classes give different points. So the trajectory of $x$ gives a bijection from the circle $\mathbb{T}_p$ onto the orbit.
+If a point $x$ has a minimal period $p>0$, then $\varphi_t(x)$ depends only on the class of $t$ modulo $p$. So the trajectory of $x$ gives a
+map from the circle $\mathbb{T}_p$ onto the orbit.
 
 :::{prf:proposition} Circle map of a periodic point
 :label: prop-circle-map-of-a-periodic-point
 
-Let $\varphi$ be a flow of $\mathbb{R}$ on a $T_1$ space $X$, and let $x\in X$ be a point with a minimal period $p>0$. Then there is exactly
-one map $c_0\colon\mathbb{T}_p\to X$ with $c_0(\pi_p(t))=\varphi_t(x)$ for all $t\in\mathbb{R}$. It is continuous and injective, its image
-is the orbit $O_\varphi(x)$, and $\varphi_t(c_0(\theta))=c_0(\theta+\pi_p(t))$ for all $\theta\in\mathbb{T}_p$ and $t\in\mathbb{R}$.
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, and let $x\in X$ be a point with a minimal period $p>0$. Then there is
+exactly one map $c_0\colon\mathbb{T}_p\to X$ with $c_0(\pi_p(t))=\varphi_t(x)$ for all $t\in\mathbb{R}$. It is continuous, its image is the
+orbit $O_\varphi(x)$, and $\varphi_t(c_0(\theta))=c_0(\theta+\pi_p(t))$ for all $\theta\in\mathbb{T}_p$ and $t\in\mathbb{R}$.
 :::
 
 :::{prf:proof}
-The trajectory of $x$ is continuous ({prf:ref}`prop-time-maps`(1)). We have $\varphi_s(x)=\varphi_t(x)$ if and only if $s-t\in p\mathbb{Z}$
-({prf:ref}`cor-three-kinds-of-orbits`). So the trajectory has the period $p$, and $c_0$ exists, is unique, continuous
-({prf:ref}`prop-periodic-maps`(1)), and injective. Its image is $O_\varphi(x)$. For $\theta=\pi_p(s)$ with $s\in\mathbb{R}$ both sides of
-the last equation are equal to $\varphi_{s+t}(x)$.
+The trajectory of $x$ is continuous ({prf:ref}`prop-time-maps`(1)), and $\varphi_{t+p}(x)=\varphi_t(\varphi_p(x))=\varphi_t(x)$ for all
+$t\in\mathbb{R}$, because $p$ is a period of $x$ ({prf:ref}`prop-minimal-period-is-a-period`). So $c_0$ exists, is unique, and is continuous
+({prf:ref}`prop-periodic-maps`(1)). Its image is $O_\varphi(x)$. For $\theta=\pi_p(s)$ with $s\in\mathbb{R}$ both sides of the last equation
+are equal to $\varphi_{s+t}(x)$.
 :::
 
-The next theorem says that the orbit also has the topology of the circle. On $\mathbb{T}_p$ we consider the flow $\rho$ of the rotations,
-$\rho_t(\theta)=\theta+\pi_p(t)$.
+Different points of the circle give different points of the orbit. The next theorem says this, and that in a $T_1$ space the orbit also has
+the topology of the circle.
 
 :::{prf:theorem} Periodic orbits are circles
 :label: thm-periodic-orbits-are-circles
 
-Let $\varphi$ be a flow of $\mathbb{R}$ on a $T_1$ space $X$, let $x\in X$ be a point with a minimal period $p>0$, and let
-$c_0\colon\mathbb{T}_p\to X$ be the map of {prf:ref}`prop-circle-map-of-a-periodic-point`. Then the orbit $O_\varphi(x)$ is a closed subset
-of $X$, and $c_0$ is a homeomorphism of $\mathbb{T}_p$ onto $O_\varphi(x)$. The map $c_0$ is a conjugacy from the flow $\rho$ of the
-rotations of $\mathbb{T}_p$ to the restriction of $\varphi$ to $O_\varphi(x)$.
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, let $x\in X$ be a point with a minimal period $p>0$, and let
+$c_0\colon\mathbb{T}_p\to X$ be the map of {prf:ref}`prop-circle-map-of-a-periodic-point`.
+
+1. The map $c_0$ is a bijection from $\mathbb{T}_p$ onto the orbit $O_\varphi(x)$.
+1. If $X$ is a $T_1$ space, then $O_\varphi(x)$ is a closed subset of $X$, and $c_0$ is a homeomorphism of $\mathbb{T}_p$ onto
+   $O_\varphi(x)$. So $c_0$ is then a conjugacy from the flow $\rho$ of the rotations of $\mathbb{T}_p$, which is given by
+   $\rho_t(\theta)=\theta+\pi_p(t)$, to the restriction of $\varphi$ to $O_\varphi(x)$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-circle-map-of-a-periodic-point` the map $c_0$ is continuous and injective, its image is $O_\varphi(x)$, and
+By {prf:ref}`prop-circle-map-of-a-periodic-point` the map $c_0$ is continuous, its image is $O_\varphi(x)$, and
 
 $$
 \varphi_t(c_0(\theta))=c_0(\theta+\pi_p(t))\qquad\text{for all }\theta\in\mathbb{T}_p\text{ and }t\in\mathbb{R}.
 $$
 
-We show that $c_0(A)$ is closed in $X$ for every closed set $A\subseteq\mathbb{T}_p$. Let $y\in X\setminus c_0(A)$. For $\theta\in A$ the
-set $\{(t,u)\in\mathbb{R}\times X:\varphi_t(u)=c_0(\theta)\}$ is closed, because $\varphi$ is continuous and points are closed in $X$, and
-it does not contain $(0,y)$. So there are a number $\varepsilon_\theta>0$ and an open neighbourhood $V_\theta$ of $y$ with
+(1) If $c_0(\pi_p(s))=c_0(\pi_p(t))$, then $\varphi_s(x)=\varphi_t(x)$, and so $s-t\in p\mathbb{Z}$
+({prf:ref}`cor-positive-minimal-periods`), that is, $\pi_p(s)=\pi_p(t)$.
+
+(2) We show that $c_0(A)$ is closed in $X$ for every closed set $A\subseteq\mathbb{T}_p$. Let $y\in X\setminus c_0(A)$. For $\theta\in A$
+the set $\{(t,u)\in\mathbb{R}\times X:\varphi_t(u)=c_0(\theta)\}$ is closed, because $\varphi$ is continuous and points are closed in $X$,
+and it does not contain $(0,y)$. So there are a number $\varepsilon_\theta>0$ and an open neighbourhood $V_\theta$ of $y$ with
 $\varphi_t(u)\neq c_0(\theta)$ for $|t|<\varepsilon_\theta$ and $u\in V_\theta$. The arcs
 $\theta+\pi_p((-\varepsilon_\theta,\varepsilon_\theta))$ with $\theta\in A$ are open sets that cover $A$
 ({prf:ref}`thm-circle-topology`(1)), and $A$ is compact. So finitely many of them, for the points $\theta$ of a finite set $F\subseteq A$,
@@ -216,9 +254,24 @@ for some $\eta\in A$. Then $\eta=\theta+\pi_p(t)$ with $\theta\in F$ and $|t|<\v
 $\varphi_{-t}(c_0(\eta))=c_0(\theta)$, although $c_0(\eta)\in V_\theta$. This is a contradiction. So $V$ is a neighbourhood of $y$ that does
 not meet $c_0(A)$.
 
-Hence $O_\varphi(x)=c_0(\mathbb{T}_p)$ is closed in $X$, and $c_0$ is a closed continuous bijection onto $O_\varphi(x)$, that is, a
-homeomorphism ({prf:ref}`prop-homeomorphism-criteria`). The displayed equation says that it is equivariant.
+Hence $O_\varphi(x)=c_0(\mathbb{T}_p)$ is closed in $X$, and by (1) the map $c_0$ is a closed continuous bijection onto $O_\varphi(x)$, that
+is, a homeomorphism ({prf:ref}`prop-homeomorphism-criteria`). The orbit is invariant ({prf:ref}`prop-flow-orbits`(1)), and the displayed
+equation says that $c_0$ is equivariant from $\rho$ to the restriction of $\varphi$ to it.
 :::
+
+In (2) the $T_1$ axiom is needed for the orbit to be closed. For example, add a point $y$ to the circle $\mathbb{T}_1$, let the open sets be
+the open subsets of $\mathbb{T}_1$ and the whole space, and let the rotations of the circle leave $y$ fixed. This is a flow on a $T_0$
+space, and the closure of the periodic orbit $\mathbb{T}_1$ is the whole space.
+
+But $c_0$ is a homeomorphism onto the orbit in every $T_0$ space $X$. By (2) for the restriction of $\varphi$ to $O_\varphi(x)$ it is enough
+that $O_\varphi(x)$ is a $T_1$ space. Let $S$ be the set of the $\theta\in\mathbb{T}_p$ for which $c_0(\theta)$ belongs to the closure of
+$\{x\}$. This set is closed. If $\theta=\pi_p(t)$ and $\eta$ belong to $S$, then $c_0(\theta+\eta)=\varphi_t(c_0(\eta))$ belongs to the
+closure of $\{\varphi_t(x)\}=\{c_0(\theta)\}$, and so to the closure of $\{x\}$. So $S$ contains the multiples $n\theta$ with $n\geq1$ of
+each of its elements $\theta$, and also $-\theta$. Indeed, $-\theta$ is one of these multiples if $\theta$ has finite order, and otherwise
+they are dense in $\mathbb{T}_p$ ({prf:ref}`thm-circle-dense-subgroups`(2)). Since $c_0(-\theta)$ belongs to the closure of $\{x\}$, the
+point $x=\varphi_t(c_0(-\theta))$ belongs to the closure of $\{\varphi_t(x)\}=\{c_0(\theta)\}$. Hence $c_0(\theta)=x$, because $X$ is a
+$T_0$ space. So $x$ is the only point of $O_\varphi(x)$ in the closure of $\{x\}$. The homeomorphisms $\varphi_t$ give the same for the
+other points of the orbit, and so $O_\varphi(x)$ is a $T_1$ space.
 
 In a Hausdorff space the compact orbits are exactly the periodic orbits and the rest points.
 
@@ -242,19 +295,20 @@ $O=\{\varphi_t(x):|t|\leq c\}$. In particular $\varphi_{c+1}(x)=\varphi_t(x)$ fo
 period of $x$.
 :::
 
-The Hausdorff axiom cannot be weakened to the $T_1$ axiom. Let $X$ be the set $\mathbb{R}$ with the topology whose closed sets are $X$ and
-the compact subsets of the real line. This is a $T_1$ space. It is compact, because the complement of a nonempty open set of $X$ is a
-compact subset of the real line, and every open set of $X$ is open in the real line. The translations $\varphi_t(r)=r+t$ form a flow of
-$\mathbb{R}$ on $X$. To see that $(t,r)\mapsto r+t$ is continuous, let $K$ be a compact subset of the real line, and let $r_0+t_0\notin K$.
-There is $\varepsilon>0$ for which $r_0$ does not belong to the compact set $K'=\{k-t:k\in K,\ |t-t_0|\leq\varepsilon\}$. If $r\notin K'$
-and $|t-t_0|<\varepsilon$, then $r+t\notin K$. The only orbit of this flow is $X$, which is compact, and no point is periodic.
+The orbit of a periodic point is compact in every space, and only the converse needs the Hausdorff axiom. It cannot be weakened to the $T_1$
+axiom. Let $X$ be the set $\mathbb{R}$ with the topology whose closed sets are $X$ and the compact subsets of the real line. This is a $T_1$
+space. It is compact, because the complement of a nonempty open set of $X$ is a compact subset of the real line, and every open set of $X$
+is open in the real line. The translations $\varphi_t(r)=r+t$ form a flow of $\mathbb{R}$ on $X$. To see that $(t,r)\mapsto r+t$ is
+continuous, let $K$ be a compact subset of the real line, and let $r_0+t_0\notin K$. There is $\varepsilon>0$ for which $r_0$ does not
+belong to the compact set $K'=\{k-t:k\in K,\ |t-t_0|\leq\varepsilon\}$. If $r\notin K'$ and $|t-t_0|<\varepsilon$, then $r+t\notin K$. The
+only orbit of this flow is $X$, which is compact, and no point is periodic.
 
 A time map moves the points of a periodic orbit like a rotation of the circle.
 
 :::{prf:proposition} Time maps on a periodic orbit
 :label: prop-time-maps-on-a-periodic-orbit
 
-Let $\varphi$ be a flow of $\mathbb{R}$ on a $T_1$ space $X$, let $x\in X$ be a point with a minimal period $p>0$, and let
+Let $\varphi$ be a flow of $\mathbb{R}$ on a topological space $X$, let $x\in X$ be a point with a minimal period $p>0$, and let
 $\tau\in\mathbb{R}$.
 
 1. If $\frac\tau p=\frac ab$ with coprime integers $a$ and $b\geq1$, then $x$ is a periodic point of the map $\varphi_\tau$ with the minimal
@@ -265,29 +319,33 @@ $\tau\in\mathbb{R}$.
 
 :::{prf:proof}
 We have $(\varphi_\tau)^n=\varphi_{n\tau}$ for $n\in\mathbb{N}$ ({prf:ref}`prop-time-maps`(1)). So $x$ is a fixed point of
-$(\varphi_\tau)^n$ if and only if $n\tau\in p\mathbb{Z}$ ({prf:ref}`thm-minimal-period-of-a-flow`(1)).
+$(\varphi_\tau)^n$ if and only if $n\tau\in p\mathbb{Z}$ ({prf:ref}`cor-positive-minimal-periods`).
 
 (1) We have $n\frac ab\in\mathbb{Z}$ if and only if $b$ divides $n$.
 
 (2) We have $n\tau\in p\mathbb{Z}$ only for $n=0$. The multiples $n\pi_p(\tau)$ with $n\geq1$ are dense in $\mathbb{T}_p$ by
-{prf:ref}`thm-circle-dense-subgroups`(2), and the homeomorphism of {prf:ref}`thm-periodic-orbits-are-circles` takes them to the points
-$\varphi_{n\tau}(x)$.
+{prf:ref}`thm-circle-dense-subgroups`(2). The map $c_0$ of {prf:ref}`prop-circle-map-of-a-periodic-point` is continuous with the image
+$O_\varphi(x)$. So it takes these multiples to a dense subset of the orbit, and this set consists of the points $\varphi_{n\tau}(x)$ with
+$n\geq1$.
 :::
 
 (sec-pf-closed-orbits)=
 ## Closed orbits and their multiplicities
 
-By {prf:ref}`prop-group-of-periods`(3) all points of a periodic orbit $C$ have the same periods. We call them the periods of $C$, and their
-common minimal period the minimal period of $C$.
+A point that runs through a periodic orbit for one of its positive periods $T$ returns to its starting point, but it may have been there
+before the time $T$. A closed orbit records the orbit together with $T$.
 
 :::{prf:definition} Closed orbit, multiplicity, iterate
 :label: def-closed-orbit-of-a-flow
 
-Let $\varphi$ be a flow of $\mathbb{R}$ on a $T_1$ space $X$. A *closed orbit* of $\varphi$ is a pair $\gamma=(C,T)$ of a periodic orbit $C$
-of $\varphi$ and a period $T>0$ of $C$. The set $C$ is the *support* of $\gamma$, and $T$ is the *period* of $\gamma$. Let $p$ be the
-minimal period of $C$. By {prf:ref}`thm-minimal-period-of-a-flow` the quotient $m(\gamma)=\frac Tp$ is a positive integer, the
-*multiplicity* of $\gamma$. The closed orbit $\gamma$ is *primitive* if $m(\gamma)=1$. For an integer $k\geq1$ the *$k$-fold iterate* of
-$\gamma$ is the closed orbit $\gamma^k=(C,kT)$.
+Let $\varphi$ be a flow of $\mathbb{R}$ on a $T_1$ space $X$. All points of a periodic orbit $C$ of $\varphi$ have the same periods
+({prf:ref}`prop-group-of-periods`(3)). They are called the *periods* of $C$, and the common minimal period of the points of $C$ is the
+*minimal period* of $C$.
+
+A *closed orbit* of $\varphi$ is a pair $\gamma=(C,T)$ of a periodic orbit $C$ of $\varphi$ and a period $T>0$ of $C$. The set $C$ is the
+*support* of $\gamma$, and $T$ is the *period* of $\gamma$. Let $p$ be the minimal period of $C$. By {prf:ref}`thm-minimal-period-of-a-flow`
+the quotient $m(\gamma)=\frac Tp$ is a positive integer, the *multiplicity* of $\gamma$. The closed orbit $\gamma$ is *primitive* if
+$m(\gamma)=1$. For an integer $k\geq1$ the *$k$-fold iterate* of $\gamma$ is the closed orbit $\gamma^k=(C,kT)$.
 :::
 
 A point $x\in C$ and the period $T$ determine the trajectory $t\mapsto\varphi_t(x)$ for $0\leq t\leq T$, which begins and ends at $x$. The
@@ -363,14 +421,14 @@ and it is a continuous homomorphism. The equation $c=c_0\circ r$ is clear.
 {prf:ref}`prop-circle-torsion`(2) the element $\pi_T(\frac Tm)$ generates the group of the elements $\eta$ with $m\eta=0$, and this group is
 cyclic of order $m$.
 
-(3) By {prf:ref}`prop-circle-map-of-a-periodic-point` the map $c_0$ is injective. So $c(\theta)=c(\theta')$ if and only if
+(3) By {prf:ref}`thm-periodic-orbits-are-circles`(1) the map $c_0$ is injective. So $c(\theta)=c(\theta')$ if and only if
 $r(\theta)=r(\theta')$, that is, $\theta-\theta'\in G$. If $\eta\in G$, then $c(\theta+\eta)=c(\theta)$ for all $\theta$. Conversely
 $c(\eta)=c(0)$ implies $\eta\in G$.
 
 (4) By (3) the inverse image of a point of $C$ is a coset of $G$. It has $m$ elements by (2). So $c$ is injective if and only if $m=1$.
 :::
 
-The map $c_0$ is a homeomorphism of $\mathbb{T}_p$ onto $C$ by {prf:ref}`thm-periodic-orbits-are-circles`. The homomorphism $r$ is a
+The map $c_0$ is a homeomorphism of $\mathbb{T}_p$ onto $C$ by {prf:ref}`thm-periodic-orbits-are-circles`(2). The homomorphism $r$ is a
 covering map by {prf:ref}`prop-discrete-kernel-covering`(2), because it is a quotient map ({prf:ref}`thm-compact-to-hausdorff`(2)) with a
 finite kernel. So $c$ is a covering map of $\mathbb{T}_T$ onto $C$ with $m$ sheets. For an integer $k\geq1$ the map $\mathbb{T}_{kT}\to X$
 that belongs in the same way to the iterate $\gamma^k$ and the point $x$ is the composite of $c$ with the homomorphism
@@ -381,9 +439,18 @@ $\varphi_t(x)$.
 ## Translation flows and the periods of maps
 
 The periods of a function on the real line are the periods of a point of a flow: the flow translates the argument, and the point is the
-function. For topological spaces $E$ and $X$ let $C_c(E,X)$ be the space of the continuous maps $E\to X$ with the compact-open topology
-({prf:ref}`def-compact-open-topology`). A *period* of a map $u\colon E\to X$ on a vector space $E$ is a vector $w\in E$ with $u(z+w)=u(z)$
-for all $z\in E$.
+function. The same holds for maps on a vector space.
+
+:::{prf:definition} Period of a map
+:label: def-period-of-a-map
+
+Let $E$ be a real vector space, let $X$ be a set, and let $u\colon E\to X$ be a map. A *period* of $u$ is a vector $w\in E$ with
+$u(z+w)=u(z)$ for all $z\in E$.
+:::
+
+For $E=\mathbb{R}$ and $p>0$ the maps with the period $p$ are the $p$-periodic maps of {prf:ref}`prop-periodic-maps`. For topological spaces
+$E$ and $X$ let $C(E,X)$ be the set of the continuous maps $E\to X$, and let $C_c(E,X)$ be this set with the compact-open topology
+({prf:ref}`def-compact-open-topology`).
 
 :::{prf:proposition} Translation flows
 :label: prop-translation-flows
@@ -521,9 +588,9 @@ that the orbit of $x$ is compact if and only if $x$ is periodic (3.09, p. 21 of 
 {prf:ref}`thm-compact-orbits-are-periodic` is the case of the real line. The proof above follows the same idea, which is to show with
 Baire's theorem that the image of some compact set of times under the trajectory has interior points in the orbit. For a separable locally
 compact group and an orbit that is a Hausdorff space of the second category, the book obtains from this a homeomorphism of the space of the
-cosets of the period onto the orbit (3.08, p. 21 of {cite}`GottschalkHedlund1955`). The translations of the argument on a space of
-continuous maps, with the topology of uniform convergence on compact sets, are there an example of a transformation group, for maps from a
-locally compact group to a uniform space (1.63, p. 10 of {cite}`GottschalkHedlund1955`).
+cosets of the period onto the orbit (3.08, p. 21 of {cite}`GottschalkHedlund1955`). For a locally compact group and a uniform space the
+translations of the argument on the space of the continuous maps from the group to the space, with the topology of uniform convergence on
+compact sets, form a transformation group there (1.63, p. 10 of {cite}`GottschalkHedlund1955`).
 
 The definition of the minimal period as an infimum, with the value $0$ for rest points, and the division of the orbits into fixed orbits,
 periodic orbits, and orbits that are not closed are found in the textbook of Teschl, for the flow of a vector field (p. 192 of
@@ -539,23 +606,25 @@ reparametrisation. The greatest integer $p$ for which it factors through a cover
 the zeta function gives a closed orbit the weight $\frac1p$ up to a sign (p. 371 of {cite}`HutchingsLee1999`). This integer is the
 multiplicity in {prf:ref}`def-closed-orbit-of-a-flow`.
 
-The definitions of closed orbits, multiplicities, and iterates on this page, and the statements on maps with a constant end, follow Tau
-Ceti, a library for the proof assistant Lean.
+The proposition that the minimal period is a period in every space, the definitions of closed orbits, multiplicities, and iterates on this
+page, and the statements on maps with a constant end follow Tau Ceti, a library for the proof assistant Lean.
 
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti (by the Tau Ceti contributors) and, for general facts on compact spaces and on group
 actions, to Mathlib. In Tau Ceti periods, minimal periods, and closed orbits are in the file `ClosedOrbit.lean` in the directory
 `TauCeti/Dynamics/Flow`, translation flows and the periods of maps on the plane are in `Translation.lean` there, and the homomorphisms
-between circles are in `TauCeti/Topology/Instances/AddCircle/Cover.lean`. A periodic trajectory is defined there as a point that is not a
-rest point together with a positive period, and a closed orbit as a class of periodic trajectories up to a change of the starting point. It
-is proved there that a closed orbit is determined by its support and its period, as in {prf:ref}`def-closed-orbit-of-a-flow`. The
-translation flows are defined there for locally compact topological vector spaces. Of {prf:ref}`thm-compact-orbits-are-periodic` Tau Ceti
-has the case of a compact space that is the orbit of a point whose trajectory is an open map. The open mapping theorem for group actions,
-which is proved with Baire's theorem and applies to a compact orbit in a Hausdorff space, is in
-`Mathlib/Topology/Algebra/Group/OpenMapping.lean` (by Sébastien Gouëzel), and the compactness of the image of a continuous periodic function
-is in `Mathlib/Topology/Instances/Real/Lemmas.lean` (by Johannes Hölzl and Mario Carneiro). Of {prf:ref}`thm-periodic-orbits-are-circles`
-Tau Ceti has the continuous and injective map of the circle onto the orbit. For Hausdorff spaces this map is a homeomorphism onto a closed
-set by a theorem in `Mathlib/Topology/Separation/Hausdorff.lean` (by Johannes Hölzl and Mario Carneiro). For $T_1$ spaces this is not
-formalised there. The periods of images, after a change of time, and in products, and the time maps on a periodic orbit are not formalised
-there either.
+between circles are in `TauCeti/Topology/Instances/AddCircle/Cover.lean`. Periods of maps are defined in
+`Mathlib/Algebra/Ring/Periodic.lean` (by Benjamin Davidson). That the minimal period of a point is one of its periods is proved in Tau Ceti
+for every topological space, and that all periods are multiples of a positive minimal period, for $T_1$ spaces. A periodic trajectory is
+defined there as a point that is not a rest point together with a positive period, and a closed orbit as a class of periodic trajectories up
+to a change of the starting point. It is proved there that a closed orbit is determined by its support and its period, as in
+{prf:ref}`def-closed-orbit-of-a-flow`. The translation flows are defined there for locally compact topological vector spaces. Of
+{prf:ref}`thm-compact-orbits-are-periodic` Tau Ceti has the case of a compact space that is the orbit of a point whose trajectory is an open
+map. The open mapping theorem for group actions, which is proved with Baire's theorem and applies to a compact orbit in a Hausdorff space,
+is in `Mathlib/Topology/Algebra/Group/OpenMapping.lean` (by Sébastien Gouëzel), and the compactness of the image of a continuous periodic
+function is in `Mathlib/Topology/Instances/Real/Lemmas.lean` (by Johannes Hölzl and Mario Carneiro). Of
+{prf:ref}`thm-periodic-orbits-are-circles` Tau Ceti has the first part for $T_1$ spaces. For Hausdorff spaces the map $c_0$ is a
+homeomorphism onto a closed set by a theorem in `Mathlib/Topology/Separation/Hausdorff.lean` (by Johannes Hölzl and Mario Carneiro). For
+$T_1$ spaces the second part is not formalised there. The periods of images, after a change of time, and in products, and the time maps on a
+periodic orbit are not formalised there either.
