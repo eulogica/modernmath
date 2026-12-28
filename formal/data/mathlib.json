@@ -9904,6 +9904,54 @@
     "0109"
    ]
   },
+  "CategoryTheory.Adhesive": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 290,
+   "end": 294,
+   "start": 288,
+   "kind": "class"
+  },
+  "CategoryTheory.Adhesive.desc_mono_of_mono": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 332,
+   "end": 426,
+   "start": 328,
+   "kind": "instance"
+  },
+  "CategoryTheory.Adhesive.isColimitBinaryCofan": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Subobject.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Subobject",
+   "line": 31,
+   "end": 39,
+   "start": 29,
+   "kind": "def"
+  },
+  "CategoryTheory.Adhesive.isPullback_of_isPushout_of_mono_left": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 301,
+   "end": 303,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Adhesive.mono_of_isPushout_of_mono_left": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 309,
+   "end": 311,
+   "start": 309,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Adhesive.toRegularMonoCategory": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 450,
+   "end": 458,
+   "start": 450,
+   "kind": "instance"
+  },
   "CategoryTheory.Adjunction": {
    "file": "Mathlib/CategoryTheory/Adjunction/Basic.lean",
    "module": "Mathlib.CategoryTheory.Adjunction.Basic",
@@ -10244,6 +10292,14 @@
    "start": 109,
    "kind": "theorem"
   },
+  "CategoryTheory.BinaryCofan.isVanKampen_iff": {
+   "file": "Mathlib/CategoryTheory/Limits/VanKampen.lean",
+   "module": "Mathlib.CategoryTheory.Limits.VanKampen",
+   "line": 439,
+   "end": 467,
+   "start": 439,
+   "kind": "theorem"
+  },
   "CategoryTheory.CartesianMonoidalCategory.ofChosenFiniteProducts": {
    "file": "Mathlib/CategoryTheory/Monoidal/Cartesian/Basic.lean",
    "module": "Mathlib.CategoryTheory.Monoidal.Cartesian.Basic",
@@ -10275,6 +10331,14 @@
    "end": 242,
    "start": 238,
    "kind": "instance"
+  },
+  "CategoryTheory.Cat.typeToCatObjectsAdj": {
+   "file": "Mathlib/CategoryTheory/Category/Cat/Adjunction.lean",
+   "module": "Mathlib.CategoryTheory.Category.Cat.Adjunction",
+   "line": 54,
+   "end": 63,
+   "start": 53,
+   "kind": "def"
   },
   "CategoryTheory.Category": {
    "file": "Mathlib/CategoryTheory/Category/Basic.lean",
@@ -10309,12 +10373,52 @@
    "start": 457,
    "kind": "alias"
   },
+  "CategoryTheory.Codiscrete": {
+   "file": "Mathlib/CategoryTheory/CodiscreteCategory.lean",
+   "module": "Mathlib.CategoryTheory.CodiscreteCategory",
+   "line": 43,
+   "end": 46,
+   "start": 39,
+   "kind": "structure"
+  },
+  "CategoryTheory.Codiscrete.adj": {
+   "file": "Mathlib/CategoryTheory/CodiscreteCategory.lean",
+   "module": "Mathlib.CategoryTheory.CodiscreteCategory",
+   "line": 147,
+   "end": 150,
+   "start": 145,
+   "kind": "def"
+  },
   "CategoryTheory.Codiscrete.equivFun": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveCodiscrete.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.NerveCodiscrete",
    "line": 36,
    "end": 38,
    "start": 33,
+   "kind": "def"
+  },
+  "CategoryTheory.Codiscrete.equivFunctorToCodiscrete": {
+   "file": "Mathlib/CategoryTheory/CodiscreteCategory.lean",
+   "module": "Mathlib.CategoryTheory.CodiscreteCategory",
+   "line": 140,
+   "end": 143,
+   "start": 138,
+   "kind": "def"
+  },
+  "CategoryTheory.Codiscrete.natIso": {
+   "file": "Mathlib/CategoryTheory/CodiscreteCategory.lean",
+   "module": "Mathlib.CategoryTheory.CodiscreteCategory",
+   "line": 107,
+   "end": 109,
+   "start": 105,
+   "kind": "def"
+  },
+  "CategoryTheory.Codiscrete.oppositeEquivalence": {
+   "file": "Mathlib/CategoryTheory/CodiscreteCategory.lean",
+   "module": "Mathlib.CategoryTheory.CodiscreteCategory",
+   "line": 125,
+   "end": 129,
+   "start": 124,
    "kind": "def"
   },
   "CategoryTheory.CohomologicalSpectralSequence": {
@@ -10472,6 +10576,46 @@
    "start": 90,
    "kind": "abbrev"
   },
+  "CategoryTheory.Core": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 37,
+   "end": 39,
+   "start": 35,
+   "kind": "structure"
+  },
+  "CategoryTheory.Core.functorToCore": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 91,
+   "end": 93,
+   "start": 89,
+   "kind": "def"
+  },
+  "CategoryTheory.Core.functorToCore_comp_left": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 202,
+   "end": 204,
+   "start": 202,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Core.functorToCore_inclusion": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 226,
+   "end": 227,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Core.inclusion": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 66,
+   "end": 68,
+   "start": 64,
+   "kind": "def"
+  },
   "CategoryTheory.Coreflective": {
    "file": "Mathlib/CategoryTheory/Adjunction/Reflective.lean",
    "module": "Mathlib.CategoryTheory.Adjunction.Reflective",
@@ -10614,6 +10758,14 @@
    "start": 323,
    "kind": "theorem"
   },
+  "CategoryTheory.Equivalence.core": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 238,
+   "end": 242,
+   "start": 236,
+   "kind": "def"
+  },
   "CategoryTheory.Equivalence.isEquivalence_functor": {
    "file": "Mathlib/CategoryTheory/Equivalence.lean",
    "module": "Mathlib.CategoryTheory.Equivalence",
@@ -10670,6 +10822,46 @@
    "start": 82,
    "kind": "structure"
   },
+  "CategoryTheory.ExponentiableMorphism": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/ExponentiableMorphism.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.ExponentiableMorphism",
+   "line": 42,
+   "end": 46,
+   "start": 40,
+   "kind": "class"
+  },
+  "CategoryTheory.ExponentiableMorphism.comp": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/ExponentiableMorphism.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.ExponentiableMorphism",
+   "line": 177,
+   "end": 183,
+   "start": 175,
+   "kind": "def"
+  },
+  "CategoryTheory.ExponentiableMorphism.id": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/ExponentiableMorphism.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.ExponentiableMorphism",
+   "line": 148,
+   "end": 149,
+   "start": 146,
+   "kind": "def"
+  },
+  "CategoryTheory.ExponentiableMorphism.pushforwardComp": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/ExponentiableMorphism.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.ExponentiableMorphism",
+   "line": 193,
+   "end": 197,
+   "start": 191,
+   "kind": "def"
+  },
+  "CategoryTheory.ExponentiableMorphism.pushforwardId": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/ExponentiableMorphism.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.ExponentiableMorphism",
+   "line": 156,
+   "end": 158,
+   "start": 155,
+   "kind": "def"
+  },
   "CategoryTheory.ExtremalEpi": {
    "file": "Mathlib/CategoryTheory/ExtremalEpi.lean",
    "module": "Mathlib.CategoryTheory.ExtremalEpi",
@@ -10685,6 +10877,158 @@
    "end": 57,
    "start": 51,
    "kind": "lemma"
+  },
+  "CategoryTheory.FinitaryExtensive": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 90,
+   "end": 94,
+   "start": 88,
+   "kind": "class"
+  },
+  "CategoryTheory.FinitaryExtensive.isPullback_initial_to": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 535,
+   "end": 539,
+   "start": 535,
+   "kind": "lemma"
+  },
+  "CategoryTheory.FinitaryExtensive.isPullback_initial_to_binaryCofan": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 181,
+   "end": 184,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "CategoryTheory.FinitaryExtensive.isVanKampen_finiteCoproducts": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 484,
+   "end": 489,
+   "start": 484,
+   "kind": "theorem"
+  },
+  "CategoryTheory.FinitaryExtensive.mono_inl_of_isColimit": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 173,
+   "end": 175,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "CategoryTheory.FinitaryExtensive.mono_inr_of_isColimit": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 169,
+   "end": 171,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "CategoryTheory.FinitaryExtensive.mono_ι": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 526,
+   "end": 529,
+   "start": 526,
+   "kind": "lemma"
+  },
+  "CategoryTheory.FinitaryExtensive.toFinitaryPreExtensive": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 165,
+   "end": 167,
+   "start": 165,
+   "kind": "instance"
+  },
+  "CategoryTheory.FinitaryPreExtensive.hasPullbacks_of_is_coproduct": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 492,
+   "end": 524,
+   "start": 492,
+   "kind": "lemma"
+  },
+  "CategoryTheory.FinitaryPreExtensive.isIso_sigmaDesc_map": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 576,
+   "end": 592,
+   "start": 573,
+   "kind": "instance"
+  },
+  "CategoryTheory.FinitaryPreExtensive.isPullback_sigmaDesc": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 597,
+   "end": 615,
+   "start": 594,
+   "kind": "lemma"
+  },
+  "CategoryTheory.FreeGroupoid": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 65,
+   "end": 65,
+   "start": 61,
+   "kind": "def"
+  },
+  "CategoryTheory.FreeGroupoid.homRel": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 56,
+   "end": 59,
+   "start": 53,
+   "kind": "inductive"
+  },
+  "CategoryTheory.FreeGroupoid.lift": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 123,
+   "end": 128,
+   "start": 121,
+   "kind": "def"
+  },
+  "CategoryTheory.FreeGroupoid.liftNatIso": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 185,
+   "end": 186,
+   "start": 183,
+   "kind": "def"
+  },
+  "CategoryTheory.FreeGroupoid.lift_spec": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 131,
+   "end": 136,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "CategoryTheory.FreeGroupoid.lift_unique": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 148,
+   "end": 152,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "CategoryTheory.FreeGroupoid.of": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 76,
+   "end": 79,
+   "start": 75,
+   "kind": "def"
+  },
+  "CategoryTheory.FreeGroupoid.strictUniversalPropertyFixedTarget": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 171,
+   "end": 176,
+   "start": 170,
+   "kind": "def"
   },
   "CategoryTheory.FreeMonoidalCategory": {
    "file": "Mathlib/CategoryTheory/Monoidal/Free/Basic.lean",
@@ -11215,6 +11559,14 @@
    "start": 69,
    "kind": "structure"
   },
+  "CategoryTheory.Functor.PushoutObjObj.mono_ι_of_isPullback": {
+   "file": "Mathlib/CategoryTheory/Adhesive/PushoutProduct.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.PushoutProduct",
+   "line": 38,
+   "end": 42,
+   "start": 36,
+   "kind": "theorem"
+  },
   "CategoryTheory.Functor.ReflectsIsomorphisms": {
    "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
    "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
@@ -11322,6 +11674,14 @@
    "start": 48,
    "kind": "instance"
   },
+  "CategoryTheory.Functor.closedSieves": {
+   "file": "Mathlib/CategoryTheory/Sites/Closed.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Closed",
+   "line": 163,
+   "end": 165,
+   "start": 158,
+   "kind": "def"
+  },
   "CategoryTheory.Functor.colimitIsoOfIsLeftKanExtension": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/Basic.lean",
    "module": "Mathlib.CategoryTheory.Functor.KanExtension.Basic",
@@ -11345,6 +11705,22 @@
    "end": 120,
    "start": 112,
    "kind": "instance"
+  },
+  "CategoryTheory.Functor.core": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 112,
+   "end": 112,
+   "start": 110,
+   "kind": "def"
+  },
+  "CategoryTheory.Functor.core_comp_inclusion": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 141,
+   "end": 143,
+   "start": 141,
+   "kind": "lemma"
   },
   "CategoryTheory.Functor.coreflective'": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
@@ -11778,6 +12154,14 @@
    "start": 231,
    "kind": "def"
   },
+  "CategoryTheory.Functor.mapVertexGroup": {
+   "file": "Mathlib/CategoryTheory/Groupoid/VertexGroup.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.VertexGroup",
+   "line": 78,
+   "end": 82,
+   "start": 76,
+   "kind": "def"
+  },
   "CategoryTheory.Functor.map_isIso": {
    "file": "Mathlib/CategoryTheory/Iso.lean",
    "module": "Mathlib.CategoryTheory.Iso",
@@ -11970,6 +12354,14 @@
    "start": 38,
    "kind": "def"
   },
+  "CategoryTheory.FunctorToTypes.monoidalClosed": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes",
+   "line": 74,
+   "end": 74,
+   "start": 74,
+   "kind": "instance"
+  },
   "CategoryTheory.FunctorToTypes.rightAdj": {
    "file": "Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.lean",
    "module": "Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes",
@@ -12008,6 +12400,14 @@
     "00Z4"
    ]
   },
+  "CategoryTheory.GrothendieckTopology.IsClosed": {
+   "file": "Mathlib/CategoryTheory/Sites/Closed.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Closed",
+   "line": 77,
+   "end": 78,
+   "start": 71,
+   "kind": "def"
+  },
   "CategoryTheory.GrothendieckTopology.Plus.inj_of_sep": {
    "file": "Mathlib/CategoryTheory/Sites/ConcreteSheafification.lean",
    "module": "Mathlib.CategoryTheory.Sites.ConcreteSheafification",
@@ -12040,6 +12440,62 @@
    "start": 42,
    "kind": "class"
   },
+  "CategoryTheory.Groupoid.IsTotallyDisconnected": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Basic",
+   "line": 43,
+   "end": 44,
+   "start": 42,
+   "kind": "def"
+  },
+  "CategoryTheory.Groupoid.isThin_iff": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Basic",
+   "line": 29,
+   "end": 36,
+   "start": 29,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Groupoid.vertexGroup": {
+   "file": "Mathlib/CategoryTheory/Groupoid/VertexGroup.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.VertexGroup",
+   "line": 42,
+   "end": 49,
+   "start": 40,
+   "kind": "instance"
+  },
+  "CategoryTheory.Groupoid.vertexGroupIsomOfMap": {
+   "file": "Mathlib/CategoryTheory/Groupoid/VertexGroup.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.VertexGroup",
+   "line": 59,
+   "end": 69,
+   "start": 55,
+   "kind": "def"
+  },
+  "CategoryTheory.Groupoid.vertexGroupIsomOfPath": {
+   "file": "Mathlib/CategoryTheory/Groupoid/VertexGroup.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.VertexGroup",
+   "line": 73,
+   "end": 74,
+   "start": 71,
+   "kind": "def"
+  },
+  "CategoryTheory.Grpd.free": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 288,
+   "end": 292,
+   "start": 287,
+   "kind": "def"
+  },
+  "CategoryTheory.Grpd.freeForgetAdjunction": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoidOfCategory.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoidOfCategory",
+   "line": 303,
+   "end": 307,
+   "start": 302,
+   "kind": "def"
+  },
   "CategoryTheory.HasLiftingProperty": {
    "file": "Mathlib/CategoryTheory/LiftingProperties/Basic.lean",
    "module": "Mathlib.CategoryTheory.LiftingProperties.Basic",
@@ -12056,6 +12512,14 @@
    "start": 75,
    "kind": "theorem"
   },
+  "CategoryTheory.HasPullbacksOfInclusions": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 63,
+   "end": 64,
+   "start": 62,
+   "kind": "class"
+  },
   "CategoryTheory.HasSheafify": {
    "file": "Mathlib/CategoryTheory/Sites/Sheafification.lean",
    "module": "Mathlib.CategoryTheory.Sites.Sheafification",
@@ -12071,6 +12535,38 @@
    "end": 71,
    "start": 65,
    "kind": "class"
+  },
+  "CategoryTheory.HasSubobjectClassifier": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "class"
+  },
+  "CategoryTheory.HasSubobjectClassifier.isRegularMonoCategory": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 227,
+   "end": 230,
+   "start": 212,
+   "kind": "instance"
+  },
+  "CategoryTheory.HasSubobjectClassifier.reflectsIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 235,
+   "end": 237,
+   "start": 232,
+   "kind": "instance"
+  },
+  "CategoryTheory.HasSubobjectClassifier.reflectsIsomorphismsOp": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 242,
+   "end": 245,
+   "start": 239,
+   "kind": "instance"
   },
   "CategoryTheory.HomRel.CompClosure": {
    "file": "Mathlib/CategoryTheory/Quotient.lean",
@@ -12288,6 +12784,22 @@
    "start": 112,
    "kind": "def"
   },
+  "CategoryTheory.IsCartesianDistributive": {
+   "file": "Mathlib/CategoryTheory/Distributive/Cartesian.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Cartesian",
+   "line": 58,
+   "end": 59,
+   "start": 56,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.IsCartesianDistributive.monoCoprod": {
+   "file": "Mathlib/CategoryTheory/Distributive/Cartesian.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Cartesian",
+   "line": 70,
+   "end": 77,
+   "start": 69,
+   "kind": "instance"
+  },
   "CategoryTheory.IsConnected": {
    "file": "Mathlib/CategoryTheory/IsConnected.lean",
    "module": "Mathlib.CategoryTheory.IsConnected",
@@ -12330,6 +12842,14 @@
    "end": 97,
    "start": 95,
    "kind": "class"
+  },
+  "CategoryTheory.IsExponentiable": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/ExponentiableMorphism.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.ExponentiableMorphism",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "abbrev"
   },
   "CategoryTheory.IsFiltered": {
    "file": "Mathlib/CategoryTheory/Filtered/Basic.lean",
@@ -12436,6 +12956,30 @@
    "start": 103,
    "kind": "def"
   },
+  "CategoryTheory.IsMonoidalDistrib": {
+   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Monoidal",
+   "line": 85,
+   "end": 98,
+   "start": 83,
+   "kind": "class"
+  },
+  "CategoryTheory.IsMonoidalLeftDistrib": {
+   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Monoidal",
+   "line": 71,
+   "end": 74,
+   "start": 69,
+   "kind": "class"
+  },
+  "CategoryTheory.IsMonoidalRightDistrib": {
+   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Monoidal",
+   "line": 78,
+   "end": 81,
+   "start": 76,
+   "kind": "class"
+  },
   "CategoryTheory.IsPreconnected": {
    "file": "Mathlib/CategoryTheory/IsConnected.lean",
    "module": "Mathlib.CategoryTheory.IsConnected",
@@ -12532,6 +13076,38 @@
    "start": 66,
    "kind": "structure"
   },
+  "CategoryTheory.IsPushout.IsVanKampen": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 61,
+   "end": 65,
+   "start": 57,
+   "kind": "def"
+  },
+  "CategoryTheory.IsPushout.IsVanKampen.isPullback_of_mono_left": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 262,
+   "end": 266,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "CategoryTheory.IsPushout.IsVanKampen.mono_of_mono_left": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 274,
+   "end": 279,
+   "start": 274,
+   "kind": "theorem"
+  },
+  "CategoryTheory.IsPushout.desc_mono_of_isPullback": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 431,
+   "end": 444,
+   "start": 428,
+   "kind": "instance"
+  },
   "CategoryTheory.IsPushout.epi_inl_of_epi": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic",
@@ -12571,6 +13147,22 @@
    "end": 522,
    "start": 521,
    "kind": "lemma"
+  },
+  "CategoryTheory.IsPushout.isVanKampen_iff": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 96,
+   "end": 140,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "CategoryTheory.IsPushout.isVanKampen_inl": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 222,
+   "end": 260,
+   "start": 222,
+   "kind": "theorem"
   },
   "CategoryTheory.IsPushout.of_horiz_isIso": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean",
@@ -12676,6 +13268,30 @@
    "start": 56,
    "kind": "class"
   },
+  "CategoryTheory.IsSubterminal": {
+   "file": "Mathlib/CategoryTheory/Subterminal.lean",
+   "module": "Mathlib.CategoryTheory.Subterminal",
+   "line": 45,
+   "end": 46,
+   "start": 44,
+   "kind": "def"
+  },
+  "CategoryTheory.IsSubterminal.isIso_diag": {
+   "file": "Mathlib/CategoryTheory/Subterminal.lean",
+   "module": "Mathlib.CategoryTheory.Subterminal",
+   "line": 90,
+   "end": 94,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "CategoryTheory.IsSubterminal.mono_terminal_from": {
+   "file": "Mathlib/CategoryTheory/Subterminal.lean",
+   "module": "Mathlib.CategoryTheory.Subterminal",
+   "line": 61,
+   "end": 63,
+   "start": 58,
+   "kind": "theorem"
+  },
   "CategoryTheory.IsTriangulated": {
    "file": "Mathlib/CategoryTheory/Triangulated/Triangulated.lean",
    "module": "Mathlib.CategoryTheory.Triangulated.Triangulated",
@@ -12687,6 +13303,22 @@
     "05QK"
    ]
   },
+  "CategoryTheory.IsUniversalColimit": {
+   "file": "Mathlib/CategoryTheory/Limits/VanKampen.lean",
+   "module": "Mathlib.CategoryTheory.Limits.VanKampen",
+   "line": 45,
+   "end": 48,
+   "start": 44,
+   "kind": "def"
+  },
+  "CategoryTheory.IsUniversalColimit.isColimit": {
+   "file": "Mathlib/CategoryTheory/Limits/VanKampen.lean",
+   "module": "Mathlib.CategoryTheory.Limits.VanKampen",
+   "line": 66,
+   "end": 71,
+   "start": 65,
+   "kind": "def"
+  },
   "CategoryTheory.IsUniversallyEffectiveEquivalenceRelationCategory": {
    "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
    "module": "Mathlib.CategoryTheory.EquivalenceRelation",
@@ -12694,6 +13326,22 @@
    "end": 299,
    "start": 294,
    "kind": "class"
+  },
+  "CategoryTheory.IsVanKampenColimit": {
+   "file": "Mathlib/CategoryTheory/Limits/VanKampen.lean",
+   "module": "Mathlib.CategoryTheory.Limits.VanKampen",
+   "line": 56,
+   "end": 59,
+   "start": 50,
+   "kind": "def"
+  },
+  "CategoryTheory.IsVanKampenColimit.isUniversal": {
+   "file": "Mathlib/CategoryTheory/Limits/VanKampen.lean",
+   "module": "Mathlib.CategoryTheory.Limits.VanKampen",
+   "line": 61,
+   "end": 63,
+   "start": 61,
+   "kind": "theorem"
   },
   "CategoryTheory.Iso": {
    "file": "Mathlib/CategoryTheory/Iso.lean",
@@ -12708,6 +13356,14 @@
    "stacks": [
     "0017"
    ]
+  },
+  "CategoryTheory.Iso.core": {
+   "file": "Mathlib/CategoryTheory/Core.lean",
+   "module": "Mathlib.CategoryTheory.Core",
+   "line": 153,
+   "end": 155,
+   "start": 151,
+   "kind": "def"
   },
   "CategoryTheory.IsoCat": {
    "file": "Mathlib/CategoryTheory/IsoCat.lean",
@@ -12845,6 +13501,14 @@
    "start": 44,
    "kind": "structure"
   },
+  "CategoryTheory.Limits.BinaryCoproductDisjoint": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.DisjointCoproduct",
+   "line": 147,
+   "end": 148,
+   "start": 145,
+   "kind": "abbrev"
+  },
   "CategoryTheory.Limits.Cocone": {
    "file": "Mathlib/CategoryTheory/Limits/Cones.lean",
    "module": "Mathlib.CategoryTheory.Limits.Cones",
@@ -12868,6 +13532,14 @@
    "end": 167,
    "start": 161,
    "kind": "def"
+  },
+  "CategoryTheory.Limits.CoproductDisjoint": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.DisjointCoproduct",
+   "line": 47,
+   "end": 51,
+   "start": 37,
+   "kind": "class"
   },
   "CategoryTheory.Limits.Cowedge": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/End.lean",
@@ -13013,6 +13685,22 @@
    "start": 89,
    "kind": "abbrev"
   },
+  "CategoryTheory.Limits.HasStrictInitialObjects": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 62,
+   "end": 63,
+   "start": 56,
+   "kind": "class"
+  },
+  "CategoryTheory.Limits.HasStrictTerminalObjects": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 175,
+   "end": 176,
+   "start": 169,
+   "kind": "class"
+  },
   "CategoryTheory.Limits.HasStrongEpiMonoFactorisations": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
@@ -13068,6 +13756,30 @@
    "end": 229,
    "start": 221,
    "kind": "def"
+  },
+  "CategoryTheory.Limits.IsInitial.isIso_to": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 71,
+   "end": 72,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.IsInitial.ofStrict": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 84,
+   "end": 87,
+   "start": 84,
+   "kind": "def"
+  },
+  "CategoryTheory.Limits.IsInitial.strict_hom_ext": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 74,
+   "end": 77,
+   "start": 74,
+   "kind": "theorem"
   },
   "CategoryTheory.Limits.IsLimit": {
    "file": "Mathlib/CategoryTheory/Limits/IsLimit.lean",
@@ -13191,6 +13903,14 @@
    "end": 78,
    "start": 73,
    "kind": "structure"
+  },
+  "CategoryTheory.Limits.MonoCoprod.mono_of_injective": {
+   "file": "Mathlib/CategoryTheory/Limits/MonoCoprod.lean",
+   "module": "Mathlib.CategoryTheory.Limits.MonoCoprod",
+   "line": 185,
+   "end": 187,
+   "start": 185,
+   "kind": "lemma"
   },
   "CategoryTheory.Limits.MonoFactorisation": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
@@ -13616,6 +14336,14 @@
    "start": 174,
    "kind": "theorem"
   },
+  "CategoryTheory.Limits.hasStrictInitialObjects_of_initial_is_strict": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 154,
+   "end": 158,
+   "start": 152,
+   "kind": "theorem"
+  },
   "CategoryTheory.Limits.hasStrongEpiImages_of_hasPullbacks_of_hasEqualizers": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
@@ -13670,6 +14398,22 @@
    "start": 379,
    "kind": "theorem"
   },
+  "CategoryTheory.Limits.initialMonoClass_of_coproductsDisjoint": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.DisjointCoproduct",
+   "line": 248,
+   "end": 256,
+   "start": 245,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.initial_mono_of_strict_initial_objects": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 89,
+   "end": 90,
+   "start": 89,
+   "kind": "instance"
+  },
   "CategoryTheory.Limits.isBinaryBilimitOfTotal": {
    "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
    "module": "Mathlib.CategoryTheory.Preadditive.Biproducts",
@@ -13684,6 +14428,14 @@
    "line": 80,
    "end": 87,
    "start": 78,
+   "kind": "def"
+  },
+  "CategoryTheory.Limits.isInitialMul": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrictInitial",
+   "line": 105,
+   "end": 107,
+   "start": 103,
    "kind": "def"
   },
   "CategoryTheory.Limits.isLimitConstCone": {
@@ -13709,6 +14461,14 @@
    "end": 52,
    "start": 40,
    "kind": "lemma"
+  },
+  "CategoryTheory.Limits.isSplitEpi_pi_π": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.ZeroMorphisms",
+   "line": 504,
+   "end": 506,
+   "start": 501,
+   "kind": "instance"
   },
   "CategoryTheory.Limits.kernelSubobject_comp_le": {
    "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
@@ -14117,6 +14877,14 @@
    "end": 48,
    "start": 46,
    "kind": "class"
+  },
+  "CategoryTheory.MonoidalClosed.isMonoidalLeftDistrib": {
+   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Monoidal",
+   "line": 236,
+   "end": 239,
+   "start": 235,
+   "kind": "instance"
   },
   "CategoryTheory.MorphismProperty.FunctorialFactorizationData": {
    "file": "Mathlib/CategoryTheory/MorphismProperty/Factorization.lean",
@@ -14553,6 +15321,14 @@
     "Q1442189"
    ]
   },
+  "CategoryTheory.NatTrans.Equifibered": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equifibered.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Equifibered",
+   "line": 46,
+   "end": 47,
+   "start": 38,
+   "kind": "def"
+  },
   "CategoryTheory.NatTrans.epi_iff_epi_app": {
    "file": "Mathlib/CategoryTheory/Limits/FunctorCategory/EpiMono.lean",
    "module": "Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono",
@@ -14922,12 +15698,28 @@
    "start": 105,
    "kind": "def"
   },
+  "CategoryTheory.Over.sections": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/Sections.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.Sections",
+   "line": 67,
+   "end": 70,
+   "start": 54,
+   "kind": "def"
+  },
   "CategoryTheory.Over.star": {
    "file": "Mathlib/CategoryTheory/Comma/Over/Pullback.lean",
    "module": "Mathlib.CategoryTheory.Comma.Over.Pullback",
    "line": 150,
    "end": 150,
    "start": 146,
+   "kind": "def"
+  },
+  "CategoryTheory.Over.toOverSectionsAdj": {
+   "file": "Mathlib/CategoryTheory/LocallyCartesianClosed/Sections.lean",
+   "module": "Mathlib.CategoryTheory.LocallyCartesianClosed.Sections",
+   "line": 155,
+   "end": 156,
+   "start": 153,
    "kind": "def"
   },
   "CategoryTheory.ParametrizedAdjunction.hasLiftingProperty_iff": {
@@ -15056,6 +15848,14 @@
     "00VR"
    ]
   },
+  "CategoryTheory.Presheaf.classifier": {
+   "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",
+   "module": "Mathlib.CategoryTheory.Topos.Sheaf",
+   "line": 119,
+   "end": 122,
+   "start": 117,
+   "kind": "def"
+  },
   "CategoryTheory.Presheaf.colimitOfRepresentable": {
    "file": "Mathlib/CategoryTheory/Limits/Presheaf.lean",
    "module": "Mathlib.CategoryTheory.Limits.Presheaf",
@@ -15104,6 +15904,14 @@
    "start": 121,
    "kind": "def"
   },
+  "CategoryTheory.Presheaf.isPullback_χ_truth": {
+   "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",
+   "module": "Mathlib.CategoryTheory.Topos.Sheaf",
+   "line": 83,
+   "end": 92,
+   "start": 83,
+   "kind": "lemma"
+  },
   "CategoryTheory.Presheaf.preservesColimitsOfSize_of_isLeftKanExtension": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/RestrictedYoneda.lean",
    "module": "Mathlib.CategoryTheory.Functor.KanExtension.RestrictedYoneda",
@@ -15119,6 +15927,30 @@
    "end": 192,
    "start": 187,
    "kind": "def"
+  },
+  "CategoryTheory.Presheaf.truth": {
+   "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",
+   "module": "Mathlib.CategoryTheory.Topos.Sheaf",
+   "line": 56,
+   "end": 57,
+   "start": 53,
+   "kind": "def"
+  },
+  "CategoryTheory.Presheaf.χ": {
+   "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",
+   "module": "Mathlib.CategoryTheory.Topos.Sheaf",
+   "line": 69,
+   "end": 73,
+   "start": 62,
+   "kind": "def"
+  },
+  "CategoryTheory.Presheaf.χ_unique": {
+   "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",
+   "module": "Mathlib.CategoryTheory.Topos.Sheaf",
+   "line": 95,
+   "end": 114,
+   "start": 95,
+   "kind": "lemma"
   },
   "CategoryTheory.Presieve.IsSeparated": {
    "file": "Mathlib/CategoryTheory/Sites/SheafOfTypes.lean",
@@ -15768,6 +16600,30 @@
    "end": 87,
    "start": 79,
    "kind": "lemma"
+  },
+  "CategoryTheory.Sheaf.truth": {
+   "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",
+   "module": "Mathlib.CategoryTheory.Topos.Sheaf",
+   "line": 166,
+   "end": 168,
+   "start": 164,
+   "kind": "def"
+  },
+  "CategoryTheory.Sheaf.χ": {
+   "file": "Mathlib/CategoryTheory/Topos/Sheaf.lean",
+   "module": "Mathlib.CategoryTheory.Topos.Sheaf",
+   "line": 176,
+   "end": 182,
+   "start": 170,
+   "kind": "def"
+  },
+  "CategoryTheory.SheafOfTypes.adhesive": {
+   "file": "Mathlib/CategoryTheory/Sites/LeftExact.lean",
+   "module": "Mathlib.CategoryTheory.Sites.LeftExact",
+   "line": 335,
+   "end": 337,
+   "start": 335,
+   "kind": "instance"
   },
   "CategoryTheory.SheafOfTypes.balanced": {
    "file": "Mathlib/CategoryTheory/Sites/LeftExact.lean",
@@ -17044,6 +17900,14 @@
    "start": 39,
    "kind": "def"
   },
+  "CategoryTheory.Subfunctor.isSheaf_iff": {
+   "file": "Mathlib/CategoryTheory/Sites/Subsheaf.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Subsheaf",
+   "line": 118,
+   "end": 123,
+   "start": 118,
+   "kind": "theorem"
+  },
   "CategoryTheory.Subfunctor.orderIsoSubobject": {
    "file": "Mathlib/CategoryTheory/Subfunctor/Subobject.lean",
    "module": "Mathlib.CategoryTheory.Subfunctor.Subobject",
@@ -17052,12 +17916,268 @@
    "start": 61,
    "kind": "def"
   },
+  "CategoryTheory.Subgroupoid": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 72,
+   "end": 76,
+   "start": 68,
+   "kind": "structure"
+  },
+  "CategoryTheory.Subgroupoid.IsNormal": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 303,
+   "end": 304,
+   "start": 302,
+   "kind": "structure"
+  },
+  "CategoryTheory.Subgroupoid.IsNormal.conjugation_bij": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 310,
+   "end": 317,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.IsNormal.generatedNormal_le": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 362,
+   "end": 371,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.IsNormal.vertexSubgroup": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 333,
+   "end": 335,
+   "start": 333,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.IsWide": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 283,
+   "end": 284,
+   "start": 282,
+   "kind": "structure"
+  },
+  "CategoryTheory.Subgroupoid.comap": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 382,
+   "end": 388,
+   "start": 379,
+   "kind": "def"
+  },
+  "CategoryTheory.Subgroupoid.disconnect": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 557,
+   "end": 560,
+   "start": 556,
+   "kind": "def"
+  },
+  "CategoryTheory.Subgroupoid.disconnect_isTotallyDisconnected": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 574,
+   "end": 575,
+   "start": 574,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.disconnect_le": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 562,
+   "end": 562,
+   "start": 562,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.disconnect_normal": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 564,
+   "end": 566,
+   "start": 564,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.generated": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 343,
+   "end": 344,
+   "start": 342,
+   "kind": "def"
+  },
+  "CategoryTheory.Subgroupoid.generatedNormal": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 352,
+   "end": 353,
+   "start": 351,
+   "kind": "def"
+  },
+  "CategoryTheory.Subgroupoid.generatedNormal_isNormal": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 359,
+   "end": 360,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.isNormal_comap": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 394,
+   "end": 398,
+   "start": 394,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.isNormal_map": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 507,
+   "end": 526,
+   "start": 507,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.ker": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 405,
+   "end": 406,
+   "start": 404,
+   "kind": "def"
+  },
+  "CategoryTheory.Subgroupoid.ker_isNormal": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 412,
+   "end": 413,
+   "start": 412,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.map": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 432,
+   "end": 442,
+   "start": 431,
+   "kind": "def"
+  },
+  "CategoryTheory.Subgroupoid.map_le_iff_le_comap": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 468,
+   "end": 470,
+   "start": 468,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.mem_ker_iff": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 408,
+   "end": 410,
+   "start": 408,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.mem_map_iff": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 444,
+   "end": 448,
+   "start": 444,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.mem_sInf": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 221,
+   "end": 223,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.sInf_isNormal": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 323,
+   "end": 325,
+   "start": 323,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.subset_generated": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 346,
+   "end": 349,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subgroupoid.vertexSubgroup": {
+   "file": "Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.Subgroupoid",
+   "line": 161,
+   "end": 165,
+   "start": 160,
+   "kind": "def"
+  },
   "CategoryTheory.Subobject": {
    "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
    "module": "Mathlib.CategoryTheory.Subobject.Basic",
    "line": 101,
    "end": 102,
    "start": 98,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.Classifier": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 80,
+   "end": 97,
+   "start": 67,
+   "kind": "structure"
+  },
+  "CategoryTheory.Subobject.Classifier.isTerminalΩ₀": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 134,
+   "end": 134,
+   "start": 132,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.Classifier.ofEquivalence": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 519,
+   "end": 533,
+   "start": 515,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.Classifier.representableBy": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 291,
+   "end": 299,
+   "start": 290,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.Classifier.truth_comp_hom": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 477,
+   "end": 478,
+   "start": 476,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Subobject.Classifier.uniqueUpToIso": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 482,
+   "end": 484,
+   "start": 480,
    "kind": "def"
   },
   "CategoryTheory.Subobject.Factors": {
@@ -17276,6 +18396,14 @@
    "start": 727,
    "kind": "def"
   },
+  "CategoryTheory.SubobjectRepresentableBy.classifier": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 423,
+   "end": 437,
+   "start": 421,
+   "kind": "def"
+  },
   "CategoryTheory.Tor": {
    "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
    "module": "Mathlib.CategoryTheory.Monoidal.Tor",
@@ -17423,6 +18551,14 @@
    "start": 581,
    "kind": "lemma"
   },
+  "CategoryTheory.Type.adhesive": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 446,
+   "end": 448,
+   "start": 446,
+   "kind": "instance"
+  },
   "CategoryTheory.Under": {
    "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
    "module": "Mathlib.CategoryTheory.Comma.Over.Basic",
@@ -17551,6 +18687,38 @@
    "start": 311,
    "kind": "def"
   },
+  "CategoryTheory.adhesive_functor": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 470,
+   "end": 480,
+   "start": 470,
+   "kind": "instance"
+  },
+  "CategoryTheory.adhesive_of_reflective": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 511,
+   "end": 527,
+   "start": 511,
+   "kind": "theorem"
+  },
+  "CategoryTheory.adhesive_over": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Over.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Over",
+   "line": 27,
+   "end": 29,
+   "start": 26,
+   "kind": "instance"
+  },
+  "CategoryTheory.adhesive_under": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Over.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Over",
+   "line": 32,
+   "end": 34,
+   "start": 31,
+   "kind": "instance"
+  },
   "CategoryTheory.any_functor_const_on_obj": {
    "file": "Mathlib/CategoryTheory/IsConnected.lean",
    "module": "Mathlib.CategoryTheory.IsConnected",
@@ -17582,6 +18750,14 @@
    "end": 139,
    "start": 131,
    "kind": "def"
+  },
+  "CategoryTheory.classifier_isSheaf": {
+   "file": "Mathlib/CategoryTheory/Sites/Closed.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Closed",
+   "line": 172,
+   "end": 216,
+   "start": 169,
+   "kind": "theorem"
   },
   "CategoryTheory.coyoneda": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -17687,6 +18863,46 @@
    "start": 64,
    "kind": "lemma"
   },
+  "CategoryTheory.finitaryExtensive_TopCat": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 311,
+   "end": 355,
+   "start": 311,
+   "kind": "instance"
+  },
+  "CategoryTheory.finitaryExtensive_functor": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 386,
+   "end": 390,
+   "start": 386,
+   "kind": "instance"
+  },
+  "CategoryTheory.finitaryExtensive_iff_of_isTerminal": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 193,
+   "end": 206,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "CategoryTheory.finitaryExtensive_of_preserves_and_reflects_isomorphism": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 417,
+   "end": 424,
+   "start": 417,
+   "kind": "theorem"
+  },
+  "CategoryTheory.finitaryExtensive_of_reflective": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 361,
+   "end": 384,
+   "start": 361,
+   "kind": "theorem"
+  },
   "CategoryTheory.fromSkeleton": {
    "file": "Mathlib/CategoryTheory/Skeletal.lean",
    "module": "Mathlib.CategoryTheory.Skeletal",
@@ -17743,6 +18959,22 @@
    "start": 343,
    "kind": "theorem"
   },
+  "CategoryTheory.hasStrictInitialObjects_of_finitaryPreExtensive": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 186,
+   "end": 191,
+   "start": 186,
+   "kind": "instance"
+  },
+  "CategoryTheory.hasSubobjectClassifier_iff_isRepresentable": {
+   "file": "Mathlib/CategoryTheory/Subobject/Classifier/Defs.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Classifier.Defs",
+   "line": 445,
+   "end": 453,
+   "start": 444,
+   "kind": "theorem"
+  },
   "CategoryTheory.hoFunctor.isIso_prodComparison": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.NerveAdjunction",
@@ -17758,6 +18990,14 @@
    "end": 476,
    "start": 474,
    "kind": "instance"
+  },
+  "CategoryTheory.initial_mono": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Cartesian.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Closed.Cartesian",
+   "line": 116,
+   "end": 120,
+   "start": 115,
+   "kind": "theorem"
   },
   "CategoryTheory.injective_iff_subsingleton_ext_one": {
    "file": "Mathlib/CategoryTheory/Abelian/Injective/Dimension.lean",
@@ -17831,6 +19071,14 @@
    "start": 126,
    "kind": "theorem"
   },
+  "CategoryTheory.isMonoidalDistrib.of_symmetric_monoidal_closed": {
+   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Monoidal",
+   "line": 241,
+   "end": 243,
+   "start": 241,
+   "kind": "instance"
+  },
   "CategoryTheory.isRegularEpiCategory_sheaf": {
    "file": "Mathlib/CategoryTheory/Sites/RegularEpi.lean",
    "module": "Mathlib.CategoryTheory.Sites.RegularEpi",
@@ -17879,6 +19127,30 @@
    "start": 383,
    "kind": "theorem"
   },
+  "CategoryTheory.isSubterminal_of_isIso_diag": {
+   "file": "Mathlib/CategoryTheory/Subterminal.lean",
+   "module": "Mathlib.CategoryTheory.Subterminal",
+   "line": 99,
+   "end": 102,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "CategoryTheory.isSubterminal_of_mono_terminal_from": {
+   "file": "Mathlib/CategoryTheory/Subterminal.lean",
+   "module": "Mathlib.CategoryTheory.Subterminal",
+   "line": 76,
+   "end": 79,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "CategoryTheory.isVanKampenColimit_of_isEmpty": {
+   "file": "Mathlib/CategoryTheory/Limits/VanKampen.lean",
+   "module": "Mathlib.CategoryTheory.Limits.VanKampen",
+   "line": 420,
+   "end": 431,
+   "start": 420,
+   "kind": "theorem"
+  },
   "CategoryTheory.isZero_Tor'_succ_of_projective": {
    "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
    "module": "Mathlib.CategoryTheory.Monoidal.Tor",
@@ -17894,6 +19166,14 @@
    "end": 60,
    "start": 57,
    "kind": "lemma"
+  },
+  "CategoryTheory.is_coprod_iff_isPushout": {
+   "file": "Mathlib/CategoryTheory/Adhesive/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Adhesive.Basic",
+   "line": 183,
+   "end": 220,
+   "start": 183,
+   "kind": "theorem"
   },
   "CategoryTheory.kernelCokernelCompSequence": {
    "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean",
@@ -17925,6 +19205,14 @@
    "line": 68,
    "end": 69,
    "start": 64,
+   "kind": "def"
+  },
+  "CategoryTheory.leftDistrib": {
+   "file": "Mathlib/CategoryTheory/Distributive/Monoidal.lean",
+   "module": "Mathlib.CategoryTheory.Distributive.Monoidal",
+   "line": 96,
+   "end": 98,
+   "start": 95,
    "kind": "def"
   },
   "CategoryTheory.mkInitialOfLeftAdjoint": {
@@ -18370,6 +19658,14 @@
    "start": 647,
    "kind": "instance"
   },
+  "CategoryTheory.subterminalsEquivMonoOverTerminal": {
+   "file": "Mathlib/CategoryTheory/Subterminal.lean",
+   "module": "Mathlib.CategoryTheory.Subterminal",
+   "line": 145,
+   "end": 157,
+   "start": 140,
+   "kind": "def"
+  },
   "CategoryTheory.toQuotientPaths": {
    "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
    "module": "Mathlib.CategoryTheory.PathCategory.Basic",
@@ -18377,6 +19673,14 @@
    "end": 273,
    "start": 267,
    "kind": "def"
+  },
+  "CategoryTheory.types.finitaryExtensive": {
+   "file": "Mathlib/CategoryTheory/Extensive.lean",
+   "module": "Mathlib.CategoryTheory.Extensive",
+   "line": 210,
+   "end": 283,
+   "start": 210,
+   "kind": "instance"
   },
   "CategoryTheory.wellPowered_of_isDetecting": {
    "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
@@ -104252,6 +105556,46 @@
    "start": 69,
    "kind": "abbrev"
   },
+  "Quiver.FreeGroupoid": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 61,
+   "end": 62,
+   "start": 60,
+   "kind": "def"
+  },
+  "Quiver.FreeGroupoid.lift": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 169,
+   "end": 176,
+   "start": 168,
+   "kind": "def"
+  },
+  "Quiver.FreeGroupoid.lift_spec": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 179,
+   "end": 182,
+   "start": 179,
+   "kind": "theorem"
+  },
+  "Quiver.FreeGroupoid.lift_unique": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 185,
+   "end": 197,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "Quiver.FreeGroupoid.of": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 130,
+   "end": 132,
+   "start": 129,
+   "kind": "def"
+  },
   "Quiver.HasInvolutiveReverse": {
    "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
    "module": "Mathlib.Combinatorics.Quiver.Symmetric",
@@ -104731,6 +106075,30 @@
    "end": 92,
    "start": 52,
    "kind": "def"
+  },
+  "Quiver.freeGroupoidFunctor": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 210,
+   "end": 211,
+   "start": 209,
+   "kind": "def"
+  },
+  "Quiver.freeGroupoidFunctor_comp": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 218,
+   "end": 221,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "Quiver.freeGroupoidFunctor_id": {
+   "file": "Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean",
+   "module": "Mathlib.CategoryTheory.Groupoid.FreeGroupoid",
+   "line": 213,
+   "end": 216,
+   "start": 213,
+   "kind": "theorem"
   },
   "Quiver.geodesicArborescence": {
    "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
