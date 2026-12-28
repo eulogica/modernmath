@@ -110,7 +110,7 @@ For the degeneracies let first $i<k$. Then $s_ih(x,\chi_k)=s_id_kh_{k-1}(x)=d_{k
 So $h$ is a homotopy from $f$ to $g$. The combinatorial homotopy that belongs to $h$ is $(h_i)$ again, because
 
 $$
-h(s_ix,\chi_{i+1})=d_{i+1}h_i(s_ix)=d_{i+1}s_{i+1}h_i(x)=h_i(x).\qedhere
+h(s_ix,\chi_{i+1})=d_{i+1}h_i(s_ix)=d_{i+1}s_{i+1}h_i(x)=h_i(x).
 $$
 :::
 
