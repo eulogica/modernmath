@@ -14,8 +14,9 @@ keep it.
 
 * [18Axx General theory of categories and functors](https://modernmath.com/msc/18Axx/):
   categories, functors, natural transformations, equivalences, representable functors
-  and the Yoneda lemma, limits and colimits, adjunctions, and the adjoint functor
-  theorems.
+  and the Yoneda lemma, limits and colimits, pullback squares, adjunctions, the adjoint
+  functor theorems, comma categories, final functors, ends and coends, Kan extensions,
+  and dense functors.
 * [18Bxx Special categories](https://modernmath.com/msc/18Bxx/): categories of sets,
   relations, and automata, topoi, and ordered sets, groupoids, and groups viewed as
   categories.
@@ -102,8 +103,10 @@ The left heart of the abelian Polish groups was described by Lupini {cite:p}`Lup
 and the exact completion of all Polish groups in a preprint of Lupini
 {cite:p}`LupiniExactCompletion2026` that has not been refereed.
 
-The pages on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016`, and
-those on categorical algebra and sheaves often the books of Borceux ({cite}`Borceux1994Vol2`;
+The pages on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016` and, from
+pullback squares to categories of presheaves, also those of Mac Lane {cite:p}`MacLane1998` and of
+Kashiwara and Schapira {cite:p}`KashiwaraSchapira2006`. Those on categorical algebra and sheaves
+often follow the books of Borceux ({cite}`Borceux1994Vol2`;
 {cite}`Borceux1994Vol3`). The informal treatment of size is that of Riehl (Remark 1.1.5 of
 {cite}`Riehl2016`); the seminar SGA 4 uses universes (Exposé I of
 {cite}`ArtinGrothendieckVerdier1972`). Semi-abelian categories are those of the book of Borceux

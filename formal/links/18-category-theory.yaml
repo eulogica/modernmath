@@ -2199,3 +2199,477 @@ thm:complexes-with-bounded-cohomology:
       concentrated in one degree is isomorphic to a complex given by an
       object, and the cohomology of such a complex.
     checked: 2026-12-27
+
+def:cartesian-square:
+  - decl: [CategoryTheory.IsPullback, CategoryTheory.IsPushout]
+    match: definition
+    note: >-
+      IsPullback fst snd f g is a proposition. It says that the square
+      commutes and that some limit cone, hence the one with projections
+      fst and snd, exists on it. IsPushout is the dual notion, stated
+      directly for colimit cocones.
+    checked: 2026-12-27
+
+thm:pullback-pasting:
+  - decl: [CategoryTheory.IsPullback.paste_horiz_iff, CategoryTheory.IsPullback.paste_vert_iff, CategoryTheory.IsPushout.paste_horiz_iff, CategoryTheory.IsPushout.paste_vert_iff]
+    match: same
+    note: >-
+      The four declarations give the horizontal and the vertical form for
+      pullback squares and for pushout squares. As in the theorem, one
+      square is assumed to be a pullback, or a pushout, and the other one
+      is assumed to commute.
+    checked: 2026-12-27
+
+prop:pullback-stability:
+  - decl: [CategoryTheory.IsPullback.mono_fst_of_mono, CategoryTheory.IsPullback.mono_snd_of_mono, CategoryTheory.IsPullback.isIso_fst_of_isIso, CategoryTheory.IsPullback.isIso_snd_of_isIso, CategoryTheory.IsPullback.of_horiz_isIso, CategoryTheory.IsPullback.of_vert_isIso, CategoryTheory.IsPushout.epi_inl_of_epi, CategoryTheory.IsPushout.epi_inr_of_epi, CategoryTheory.IsPushout.isIso_inl_of_isIso, CategoryTheory.IsPushout.isIso_inr_of_isIso, CategoryTheory.IsPushout.of_horiz_isIso, CategoryTheory.IsPushout.of_vert_isIso]
+    match: same
+    note: >-
+      Each item is stated for both sides of the square. The last item is
+      IsPullback.of_horiz_isIso, or of_vert_isIso, for a commutative
+      square with two parallel isomorphisms.
+    checked: 2026-12-27
+
+prop:mono-kernel-pair:
+  - decl: [CategoryTheory.mono_iff_isPullback, CategoryTheory.mono_iff_fst_eq_snd, CategoryTheory.mono_iff_isIso_fst]
+    match: same
+    note: >-
+      The three declarations give the equivalence of (1) with (2), with
+      (3), and with (4). The last two are stated for any given kernel pair
+      of f. By (2), a monomorphism has one.
+    checked: 2026-12-27
+
+def:comma-category:
+  - decl: [CategoryTheory.Comma, CategoryTheory.CommaMorphism, CategoryTheory.Comma.fst, CategoryTheory.Comma.natTrans, CategoryTheory.StructuredArrow, CategoryTheory.Arrow]
+    match: definition
+    note: >-
+      Comma L R is the comma category of two functors with the same
+      target. StructuredArrow c T is the category written c ↓ T here, a
+      comma category with a constant functor on one side. The attribute
+      to_dual generates from these declarations the second projection
+      Comma.snd and the category CostructuredArrow S c, written S ↓ c
+      here. Arrow C is the comma category of two identity functors.
+    checked: 2026-12-27
+
+def:slice-category:
+  - decl: [CategoryTheory.Over, CategoryTheory.Under, CategoryTheory.Over.forget, CategoryTheory.Under.forget, CategoryTheory.Over.map, CategoryTheory.Under.map, CategoryTheory.Over.opEquivOpUnder]
+    match: definition
+    note: >-
+      Over X and Under X are CostructuredArrow (𝟭 C) X and StructuredArrow
+      X (𝟭 C). Over.map f is the functor Σ_f. The last declaration gives
+      the duality between slices and coslices as an equivalence of
+      categories.
+    checked: 2026-12-27
+
+prop:slice-basic:
+  - decl: [CategoryTheory.Over.mkIdTerminal, CategoryTheory.Over.equivalenceOfIsTerminal, CategoryTheory.Over.iteratedSliceEquiv, CategoryTheory.Under.mkIdInitial, CategoryTheory.Under.equivalenceOfIsInitial]
+    match: partial
+    note: >-
+      Items (2) and (3) are stated as equivalences of categories and not
+      as isomorphisms. The declarations on Under give the duals of (1) and
+      (2).
+    checked: 2026-12-27
+
+prop:slice-morphisms:
+  - decl: [CategoryTheory.Over.forget_reflects_iso, CategoryTheory.Over.mono_of_mono_left, CategoryTheory.Over.mono_left_of_mono, CategoryTheory.Over.epi_of_epi_left, CategoryTheory.Over.epi_left_of_epi]
+    match: partial
+    note: >-
+      The converse in (3) is stated when the category has all pushouts,
+      while the proposition needs only a pushout of g along itself.
+    checked: 2026-12-27
+
+prop:comma-limits:
+  - decl: [CategoryTheory.Comma.coneOfPreservesIsLimit, CategoryTheory.Comma.coconeOfPreservesIsColimit, CategoryTheory.Comma.hasLimit, CategoryTheory.Comma.hasColimit, CategoryTheory.Comma.hasLimitsOfSize, CategoryTheory.Comma.hasColimitsOfSize]
+    match: same
+    note: >-
+      The first two declarations build the limit cone, or colimit cocone,
+      in the comma category from given ones for the two projections. So
+      the projections send it to the given cones, which is the statement
+      that they preserve it.
+    checked: 2026-12-27
+
+thm:slice-limits:
+  - decl: [CategoryTheory.Over.createsColimitsOfSize, CategoryTheory.Under.createsLimitsOfSize, CategoryTheory.Limits.pullbackConeEquivBinaryFan, CategoryTheory.Limits.IsLimit.pullbackConeEquivBinaryFanFunctor, CategoryTheory.Limits.IsLimit.pullbackConeEquivBinaryFanInverse, CategoryTheory.Over.ConstructProducts.conesEquiv, CategoryTheory.Over.hasFiniteLimits, CategoryTheory.Over.hasLimits]
+    match: partial
+    note: >-
+      Item (1) is createsColimitsOfSize. For (3), an equivalence between
+      pullback cones and binary fans in the slice carries limit cones to
+      limit cones in both directions. Item (2) is given only for a
+      discrete diagram, as an equivalence between cones in Over B and wide
+      pullback cones. Finite limits of the slices are deduced from finite
+      wide pullbacks, and all limits from wide pullbacks. The converse in
+      (4) is not stated.
+    checked: 2026-12-27
+
+prop:base-change:
+  - decl: [CategoryTheory.Over.pullback, CategoryTheory.Over.mapPullbackAdj, CategoryTheory.Over.pullbackId, CategoryTheory.Over.pullbackComp, CategoryTheory.Over.star, CategoryTheory.Over.forgetAdjStar, CategoryTheory.Under.pushout, CategoryTheory.Under.mapPushoutAdj]
+    match: partial
+    note: >-
+      Base change along f needs only pullbacks along f, as here. For (3),
+      Over.star is built from the comonad X × − and assumes that the
+      category has all binary products, while the proposition needs only
+      the products with c. The declarations on Under give the dual
+      statements for pushouts.
+    checked: 2026-12-27
+
+def:connected-category:
+  - decl: [CategoryTheory.IsConnected, CategoryTheory.IsPreconnected, CategoryTheory.Zag, CategoryTheory.Zigzag, CategoryTheory.ConnectedComponents]
+    match: definition
+    note: >-
+      IsPreconnected asks that every functor to a discrete category is
+      isomorphic to a constant functor, and IsConnected asks also that the
+      category is nonempty. By Proposition~\ref{prop:category-components}
+      this is the definition by zigzags. Zigzag is the equivalence
+      relation generated by morphisms, and ConnectedComponents is its
+      quotient.
+    checked: 2026-12-27
+
+prop:category-components:
+  - decl: [CategoryTheory.decomposedEquiv, CategoryTheory.ConnectedComponents.Component, CategoryTheory.any_functor_const_on_obj, CategoryTheory.IsConnected.of_any_functor_const_on_obj, CategoryTheory.isConnected_of_zigzag, CategoryTheory.exists_zigzag']
+    match: same
+    note: >-
+      The category Decomposed J is the disjoint union of the components,
+      and decomposedEquiv is its equivalence with J. That each component
+      is connected is an unnamed instance in ConnectedComponents.lean. The
+      other declarations relate connectedness to zigzags and to functors
+      with discrete values.
+    checked: 2026-12-27
+
+prop:connected-constant-diagram:
+  - decl: [CategoryTheory.Limits.Types.isColimitPUnitCocone, CategoryTheory.Limits.Types.isConnected_iff_colimit_constPUnitFunctor_iso_pUnit, CategoryTheory.Limits.Types.isConnected_iff_isColimit_pUnitCocone, CategoryTheory.Limits.isLimitConstCone, CategoryTheory.Limits.isColimitConstCocone]
+    match: partial
+    note: >-
+      Mathlib states the criterion for connectedness in (1), and both
+      parts of (2). The computation of the colimit as the set of all
+      connected components is not stated.
+    checked: 2026-12-27
+
+prop:slice-connected-limits:
+  - decl: [CategoryTheory.Over.createsLimitsOfShapeForgetOfIsConnected, CategoryTheory.Under.createsColimitsOfShapeForgetOfIsConnected, CategoryTheory.Over.hasLimitsOfShape_of_isConnected, CategoryTheory.Under.hasColimitsOfShape_of_isConnected]
+    match: same
+    note: >-
+      Mathlib proves the statement also for the projections from
+      CostructuredArrow K B and StructuredArrow B K, as unnamed instances.
+    checked: 2026-12-27
+
+def:final-functor:
+  - decl: [CategoryTheory.Functor.Final, CategoryTheory.Functor.Initial]
+    match: definition
+    note: >-
+      Final asks that StructuredArrow d F is connected for every d, and
+      Initial that CostructuredArrow F d is.
+    checked: 2026-12-27
+
+lem:hom-colimit-components:
+  - decl: [CategoryTheory.Functor.Final.zigzag_of_eqvGen_colimitTypeRel]
+    match: partial
+    note: >-
+      The declaration shows that two arrows d ⟶ F X and d ⟶ F Y with the
+      same class in the colimit are joined by a zigzag of StructuredArrow
+      d F. This is the injectivity of the bijection.
+    checked: 2026-12-27
+
+thm:final-functor-colimits:
+  - decl: [CategoryTheory.Functor.Final.coconesEquiv, CategoryTheory.Functor.Final.isColimitWhiskerEquiv, CategoryTheory.Functor.Final.colimit_pre_isIso, CategoryTheory.Functor.Final.colimitIso, CategoryTheory.Functor.Final.hasColimit_comp_iff, CategoryTheory.Functor.final_iff_isIso_colimit_pre, CategoryTheory.Functor.final_of_colimit_comp_coyoneda_iso_pUnit, CategoryTheory.Functor.Final.colimitCompCoyonedaIso, CategoryTheory.Functor.Initial.isLimitWhiskerEquiv, CategoryTheory.Functor.Initial.limitIso]
+    match: partial
+    note: >-
+      The declarations in the namespace Final deduce (2), (3), and (5)
+      from finality. The equivalence with (4) is
+      final_iff_isIso_colimit_pre, where the two categories are small with
+      objects and morphisms in one universe, and
+      final_of_colimit_comp_coyoneda_iso_pUnit deduces finality from (5).
+      For initial functors, the two linked declarations give only the
+      implication from the definition to limits.
+    checked: 2026-12-27
+
+prop:final-composition:
+  - decl: [CategoryTheory.Functor.final_comp, CategoryTheory.Functor.final_of_final_comp, CategoryTheory.Functor.final_of_comp_full_faithful, CategoryTheory.Functor.final_of_comp_full_faithful', CategoryTheory.Functor.final_iff_comp_final_full_faithful, CategoryTheory.Functor.initial_comp]
+    match: general
+    note: >-
+      The functors may lie between categories of any size. The composite F
+      ⋙ G applies F first. Item (3) is the pair of declarations
+      final_of_comp_full_faithful, for the first functor, and
+      final_of_comp_full_faithful', for the second.
+    checked: 2026-12-27
+
+prop:final-examples:
+  - decl: [CategoryTheory.Functor.final_fromPUnit_of_isTerminal, CategoryTheory.Functor.final_of_adjunction, CategoryTheory.Functor.final_of_isRightAdjoint, CategoryTheory.Functor.initial_of_adjunction, CategoryTheory.isConnected_iff_final_of_unique]
+    match: partial
+    note: >-
+      The first declaration is one implication of (1), from a terminal
+      object to finality. The next two give (2), and the last one gives
+      (3). The converse in (1) is not stated in these declarations.
+    checked: 2026-12-27
+
+thm:final-functor-filtered:
+  - decl: [CategoryTheory.Functor.final_iff_of_isFiltered, CategoryTheory.Functor.final_iff_isFiltered_structuredArrow, CategoryTheory.IsFiltered.of_final]
+    match: same
+    note: >-
+      The first declaration is the equivalence and the third is the last
+      sentence. The second gives another equivalent condition: every comma
+      category d ↓ F is filtered.
+    checked: 2026-12-27
+
+cor:final-full-subcategory:
+  - decl: [CategoryTheory.Functor.final_of_exists_of_isFiltered_of_fullyFaithful, CategoryTheory.IsFiltered.of_exists_of_isFiltered_of_fullyFaithful]
+    match: general
+    note: >-
+      Stated for every fully faithful functor to a filtered category,
+      instead of the inclusion of a full subcategory.
+    checked: 2026-12-27
+
+def:dinatural-transformation:
+  - decl: [CategoryTheory.DinatTrans, CategoryTheory.Limits.Wedge, CategoryTheory.Limits.Cowedge]
+    match: definition
+    note: >-
+      The functors are written in curried form, Cᵒᵖ ⥤ C ⥤ D. Wedges are
+      defined as multiforks of the pairs of arrows F(i, i) → F(i, j) and
+      F(j, j) → F(i, j), one pair for each morphism i ⟶ j, and cowedges as
+      multicoforks of the pairs F(j, i) → F(i, i) and F(j, i) → F(j, j).
+      They are not defined through DinatTrans.
+    checked: 2026-12-27
+
+def:end:
+  - decl: [CategoryTheory.Limits.HasEnd, CategoryTheory.Limits.end_, CategoryTheory.Limits.end_.π, CategoryTheory.Limits.HasCoend, CategoryTheory.Limits.coend, CategoryTheory.Limits.coend.ι]
+    match: definition
+    note: >-
+      HasEnd F says that the multicospan of F has a limit, and end_ F is a
+      chosen limit. A universal wedge is a term of type IsLimit c, for a
+      wedge c.
+    checked: 2026-12-27
+
+prop:ends-as-limits:
+  - decl: [CategoryTheory.Limits.multicospanIndexEnd, CategoryTheory.Limits.multispanIndexCoend]
+    match: partial
+    note: >-
+      Mathlib defines an end as the limit of this multicospan, whose shape
+      is the category in (1), and a coend as a colimit of the dual
+      multispan. So (1) holds by definition there. The other items are not
+      stated in these declarations.
+    checked: 2026-12-27
+
+prop:ends-of-sets:
+  - decl: [CategoryTheory.Limits.Types.end_, CategoryTheory.Limits.Types.wedgeIsLimit, CategoryTheory.Limits.Types.coend, CategoryTheory.Limits.Types.coendRel, CategoryTheory.Limits.Types.cowedgeIsColimit]
+    match: same
+    note: >-
+      The explicit end is a subtype of the product of the types F(j, j),
+      and the explicit coend is the quotient of the sigma type of the F(j,
+      j) by the relation coendRel. Quot takes the equivalence relation
+      generated by it.
+    checked: 2026-12-27
+
+prop:ends-parameters:
+  - decl: [CategoryTheory.Limits.end_.map, CategoryTheory.Limits.end_.map_π, CategoryTheory.Limits.endFunctor, CategoryTheory.Limits.coend.map, CategoryTheory.Limits.coend.ι_map, CategoryTheory.Limits.coendFunctor]
+    match: partial
+    note: >-
+      The declarations give the morphism of ends induced by a natural
+      transformation, and ends as a functor of F when all ends exist. A
+      functor with a parameter A gives a functor from A to the category of
+      the functors F, and composition with endFunctor then gives the end
+      with parameters.
+    checked: 2026-12-27
+
+thm:natural-transformations-end:
+  - decl: [CategoryTheory.Enriched.FunctorCategory.enrichedHom, CategoryTheory.Enriched.FunctorCategory.homEquiv]
+    match: general
+    note: >-
+      Stated for functors to an ordinary category that is enriched over a
+      monoidal category V. The V-object of natural transformations is
+      defined as the end, and its global elements 𝟙_ V ⟶ enrichedHom V F₁
+      F₂ correspond to the natural transformations. For V the category of
+      types this is the theorem.
+    checked: 2026-12-27
+
+thm:coyoneda:
+  - decl: [CategoryTheory.Profunctor.leftUnitor, CategoryTheory.Profunctor.rightUnitor]
+    match: general
+    note: >-
+      The two unit isomorphisms for the composition of profunctors. For a
+      profunctor on one side with the category with one morphism they are
+      the two parts of the lemma, and their formulas on representatives
+      are those given here. The small categories have objects and
+      morphisms in one universe on the side of the unit.
+    checked: 2026-12-27
+
+def:profunctor:
+  - decl: [CategoryTheory.Profunctor, CategoryTheory.Profunctor.id, CategoryTheory.Profunctor.comp, CategoryTheory.Functor.toProfunctor]
+    match: definition
+    note: >-
+      A profunctor from C to D is a functor C ⥤ Dᵒᵖ ⥤ Type w, which is the
+      same direction as here. The composite P.comp Q applies P first, so
+      it is Q ⊙ P here, and it uses the explicit coend of
+      Proposition~\ref{prop:ends-of-sets}. Functor.toProfunctor F is D(−,
+      F−).
+    checked: 2026-12-27
+
+thm:profunctor-composition:
+  - decl: [CategoryTheory.Profunctor.leftUnitor, CategoryTheory.Profunctor.rightUnitor, CategoryTheory.Profunctor.associator, CategoryTheory.ProfCat.bicategory]
+    match: partial
+    note: >-
+      Items (1) and (2) are the unitors and the associator. The bicategory
+      instance adds the coherence conditions, for small categories in one
+      universe. Item (3), on the profunctors of functors, is not stated in
+      these declarations.
+    checked: 2026-12-27
+
+def:kan-extension:
+  - decl: [CategoryTheory.Functor.LeftExtension, CategoryTheory.Functor.IsLeftKanExtension, CategoryTheory.Functor.RightExtension, CategoryTheory.Functor.IsRightKanExtension]
+    match: definition
+    note: >-
+      A left extension of F along L is an object of the category
+      StructuredArrow F ((whiskeringLeft C D H).obj L), and it is a left
+      Kan extension if it is initial there. A right Kan extension is a
+      terminal right extension.
+    checked: 2026-12-27
+
+prop:kan-adjunction:
+  - decl: [CategoryTheory.Functor.homEquivOfIsLeftKanExtension, CategoryTheory.Functor.homEquivOfIsRightKanExtension, CategoryTheory.Functor.leftKanExtensionUnique, CategoryTheory.Functor.lan, CategoryTheory.Functor.lanAdjunction, CategoryTheory.Functor.ran, CategoryTheory.Functor.ranAdjunction]
+    match: partial
+    note: >-
+      The declarations give the bijection and the uniqueness in (1), and
+      the two adjunctions when all the Kan extensions exist. The converse
+      in (2) and (3), from an adjoint of the restriction functor to Kan
+      extensions, is not stated in these declarations.
+    checked: 2026-12-27
+
+def:pointwise-kan-extension:
+  - decl: [CategoryTheory.Functor.LeftExtension.coconeAt, CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension, CategoryTheory.Functor.HasPointwiseLeftKanExtension, CategoryTheory.Functor.RightExtension.coneAt, CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension]
+    match: definition
+    note: >-
+      IsPointwiseLeftKanExtension asks that the cocone coconeAt Y, over
+      CostructuredArrow L Y, is a colimit for every Y.
+      HasPointwiseLeftKanExtension asks only that these colimits exist.
+    checked: 2026-12-27
+
+thm:pointwise-kan:
+  - decl: [CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.isLeftKanExtension, CategoryTheory.Functor.pointwiseLeftKanExtension, CategoryTheory.Functor.pointwiseLeftKanExtensionIsPointwiseLeftKanExtension, CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isRightKanExtension, CategoryTheory.Functor.pointwiseRightKanExtension, CategoryTheory.Functor.pointwiseRightKanExtensionIsPointwiseRightKanExtension]
+    match: same
+    note: >-
+      The functor pointwiseLeftKanExtension L F is defined by the formula
+      in (2), with chosen colimits. The last three declarations are the
+      dual statements.
+    checked: 2026-12-27
+
+cor:kan-existence:
+  - decl: [CategoryTheory.Functor.pointwiseLeftKanExtension, CategoryTheory.Functor.lanAdjunction, CategoryTheory.Functor.pointwiseRightKanExtension, CategoryTheory.Functor.ranAdjunction]
+    match: general
+    note: >-
+      The constructions assume only that the colimits, or limits, in the
+      formula exist. When the target category has all colimits of the size
+      of the comma categories, Mathlib finds these assumptions by instance
+      search.
+    checked: 2026-12-27
+
+prop:kan-fully-faithful:
+  - decl: [CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension.isIso_hom, CategoryTheory.Functor.RightExtension.IsPointwiseRightKanExtension.isIso_hom, CategoryTheory.Functor.coreflective', CategoryTheory.Functor.reflective']
+    match: same
+    note: >-
+      The first two declarations are the statement. By the other two, the
+      unit of the adjunction with left adjoint L.lan and the counit of the
+      one with right adjoint L.ran are isomorphisms when L is fully
+      faithful.
+    checked: 2026-12-27
+
+prop:adjoints-preserve-kan:
+  - decl: [CategoryTheory.Adjunction.preservesLeftKanExtension, CategoryTheory.Adjunction.preservesRightKanExtension]
+    match: same
+    note: >-
+      PreservesLeftKanExtension F L says that the composite of any left
+      Kan extension of F along L with the functor is a left Kan extension.
+    checked: 2026-12-27
+
+thm:colimits-as-kan:
+  - decl: [CategoryTheory.Functor.isColimitCoconeOfIsLeftKanExtension, CategoryTheory.Functor.colimitIsoOfIsLeftKanExtension, CategoryTheory.Functor.isLimitConeOfIsRightKanExtension, CategoryTheory.Functor.limitIsoOfIsRightKanExtension, CategoryTheory.Functor.lanCompColimIso]
+    match: partial
+    note: >-
+      The declarations give (2), in the direction from a colimit of F to a
+      colimit of its Kan extension, and the isomorphism of the two
+      colimits when both exist. Item (1) is not stated in these
+      declarations.
+    checked: 2026-12-27
+
+thm:adjoints-as-kan:
+  - decl: [CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan, CategoryTheory.Bicategory.LeftExtension.IsKan.adjunction, CategoryTheory.Bicategory.LeftExtension.IsAbsKan.adjunction, CategoryTheory.Bicategory.isLeftAdjoint_tfae]
+    match: general
+    note: >-
+      Stated for 1-morphisms of any bicategory, in the dual form of the
+      last sentence of the theorem: the right adjoint of f is an absolute
+      left Kan extension of the identity along f, and a left Kan extension
+      of the identity that f preserves is a right adjoint. The bicategory
+      of categories, functors, and natural transformations gives the
+      theorem.
+    checked: 2026-12-27
+
+def:dense-functor:
+  - decl: [CategoryTheory.Functor.IsDense, CategoryTheory.Functor.DenseAt, CategoryTheory.Functor.denseAtEquiv]
+    match: definition
+    note: >-
+      DenseAt F Y is the pointwise condition at one object, and
+      denseAtEquiv identifies it with the condition on the canonical
+      cocone. IsDense F asks it for every object.
+    checked: 2026-12-27
+
+prop:dense-characterisation:
+  - decl: [CategoryTheory.Functor.isDense_iff_nonempty_isPointwiseLeftKanExtension, CategoryTheory.Functor.isDense_iff_fullyFaithful_restrictedYoneda]
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (1) and (2). The second
+      is the equivalence of (1) and (3) for a full functor. The
+      implication from (1) to (3) is proved without this assumption, in
+      two unnamed instances of DenseIff.lean. The converse is not stated
+      for a functor that is not full.
+    checked: 2026-12-27
+
+def:presheaf-elements:
+  - decl: [CategoryTheory.Functor.Elements, CategoryTheory.CategoryOfElements.costructuredArrowYonedaEquivalence]
+    match: definition
+    note: >-
+      Functor.Elements is defined for a functor F : C ⥤ Type w. For a
+      presheaf P it is the opposite of the category ∫ P. The second
+      declaration is the equivalence of (P.Elements)ᵒᵖ with the comma
+      category CostructuredArrow yoneda P, which is stated there as an
+      equivalence and not as an isomorphism.
+    checked: 2026-12-27
+
+thm:density:
+  - decl: [CategoryTheory.Functor.Elements.isColimitYonedaCocone, CategoryTheory.Functor.Elements.isColimitShrinkYonedaCocone, CategoryTheory.denseAtYoneda]
+    match: same
+    note: >-
+      The category ∫ P is (P.Elements)ᵒᵖ in Mathlib. The first declaration
+      has presheaves with values in the universe of the hom-sets, and the
+      second allows any universe w for which the category is locally
+      w-small. The third is density at a presheaf, for the comma category
+      of the Yoneda embedding.
+    checked: 2026-12-27
+
+thm:free-cocompletion:
+  - decl: [CategoryTheory.Presheaf.isPointwiseLeftKanExtensionAlongShrinkYoneda, CategoryTheory.Presheaf.restrictedShrinkYonedaAdjunction, CategoryTheory.Presheaf.preservesColimitsOfSize_of_isLeftKanExtension, CategoryTheory.Presheaf.isLeftKanExtension_along_shrinkYoneda_iff, CategoryTheory.Presheaf.isLeftKanExtension_along_shrinkYoneda_of_preservesColimits]
+    match: partial
+    note: >-
+      The declarations give the adjunction in (2), and show that a functor
+      L from presheaves is a left Kan extension of A along the Yoneda
+      embedding if and only if it preserves colimits and extends A. The
+      equivalence of categories in (3) is not stated in these
+      declarations. The functor shrinkYoneda is the Yoneda embedding with
+      values in a universe w for which the category is locally w-small.
+    checked: 2026-12-27
+
+prop:presheaf-functoriality:
+  - decl: [CategoryTheory.Functor.lanAdjunction, CategoryTheory.Functor.ranAdjunction, CategoryTheory.Presheaf.compShrinkYonedaIsoShrinkYonedaCompLan, CategoryTheory.Presheaf.isPointwiseLeftKanExtensionLanOp, CategoryTheory.Functor.coreflective', CategoryTheory.Functor.reflective']
+    match: partial
+    note: >-
+      Items (1) and (2) are the two adjunctions, applied to F.op, and the
+      isomorphism with the Yoneda embedding. For (3), Mathlib shows that
+      the unit of the adjunction for F.op.lan and the counit of the one
+      for F.op.ran are isomorphisms. This is equivalent to the full
+      faithfulness of F_! and of F_*.
+    checked: 2026-12-27
+
+thm:slice-of-presheaves:
+  - decl: [CategoryTheory.overEquivPresheafCostructuredArrow, CategoryTheory.CostructuredArrow.toOverCompOverEquivPresheafCostructuredArrow]
+    match: same
+    note: >-
+      The category ∫ P is replaced by the equivalent comma category
+      CostructuredArrow yoneda P. The second declaration says that the
+      equivalence sends the arrows from representable presheaves to P to
+      representable presheaves.
+    checked: 2026-12-27
