@@ -14,11 +14,11 @@ $P(x)$ is nilpotent and $P'(x)$ is invertible ({prf:ref}`thm-roots-from-nilpoten
 roots along ideals of nilpotent elements ({prf:ref}`cor-lifting-of-simple-roots`), for idempotents ({prf:ref}`cor-lifting-of-idempotents`),
 and for the splitting of an element of an algebra over a field, if it is a root of a non-zero polynomial with separable irreducible factors,
 into a root of a separable polynomial and a nilpotent element ({prf:ref}`cor-separable-and-nilpotent-parts`); and the convergence of the
-iterates in an adically complete ring ({prf:ref}`thm-newton-iteration-in-complete-rings`). Its main results for fields are the convergence
-near a simple root for an absolute value ({prf:ref}`thm-newton-convergence-near-a-simple-root`); the convergence to the greatest real root
-for real polynomials with positive leading coefficient that are convex beyond this root
-({prf:ref}`thm-newton-iteration-for-convex-polynomials`); and the description of Newton's map for a quadratic polynomial with two different
-roots ({prf:ref}`thm-newton-map-of-quadratic-polynomials`).
+iterates of $x$ to a root in a ring that is complete for the powers of an ideal, if $P(x)$ belongs to the ideal and $P'(x)$ is invertible
+modulo it ({prf:ref}`thm-newton-iteration-in-complete-rings`). Its main results for fields are the convergence near a simple root for an
+absolute value ({prf:ref}`thm-newton-convergence-near-a-simple-root`); the convergence to the greatest real root for real polynomials with
+positive leading coefficient that are convex beyond this root ({prf:ref}`thm-newton-iteration-for-convex-polynomials`); and the description
+of Newton's map for a quadratic polynomial with two different roots ({prf:ref}`thm-newton-map-of-quadratic-polynomials`).
 
 It also contains the expansion of a polynomial at a point up to terms of second order ({prf:ref}`lem-expansion-of-polynomials`); the
 definition of Newton's map ({prf:ref}`def-newton-map`), its fixed points ({prf:ref}`prop-fixed-points-of-newton-maps`), and its behaviour
@@ -90,8 +90,9 @@ In both cases of the definition, $N_P(x)-x$ is a multiple of $P(x)$, which gives
 and this is $0$ if and only if $P(x)=0$.
 :::
 
-Newton's map commutes with reduction modulo an ideal, it does not change if the polynomial is multiplied by a unit, and an affine change of
-the variable conjugates it to the map of the transformed polynomial. So it is often enough to consider polynomials of a special form.
+At the points where the value of $P'$ is a unit, Newton's map commutes with reduction modulo an ideal. It does not change if the polynomial
+is multiplied by a unit, and an affine change of the variable conjugates it to the map of the transformed polynomial. So it is often enough
+to consider polynomials of a special form.
 
 :::{prf:proposition} Homomorphisms and changes of the variable
 :label: prop-transformations-of-newton-maps
@@ -366,7 +367,10 @@ fixed point $y$ with $x\leq y<b$, then $c=b$.
 
 By symmetry a continuous map $f\colon[a,b]\to[a,b]$ with $f(y)\leq y$ for all $y$ has decreasing sequences $(f^n(x))_n$, which converge to
 fixed points in $[a,x]$. The continuity cannot be omitted: the map $f$ of $[0,1]$ with $f(y)=\frac{1+2y}4$ for $y<\frac12$ and $f(y)=1$ for
-$y\geq\frac12$ has the only fixed point $1$, but the sequence $(f^n(0))_n$ converges to $\frac12$.
+$y\geq\frac12$ has the only fixed point $1$, but the sequence $(f^n(0))_n$ converges to $\frac12$. The condition that $Y$ is Dedekind
+complete cannot be omitted either. In the interval of the rational numbers $y$ with $1\leq y\leq2$ let $f(y)=\frac{2y+2}{y+2}$ for $y^2<2$
+and $f(y)=y$ for $y^2>2$. This map is continuous, because no rational number has the square $2$, and it moves no point down, but the
+sequence $(f^n(1))_n$ increases to $\sqrt2$ and has no limit in the interval.
 
 :::{prf:theorem} Newton's iteration for convex polynomials
 :label: thm-newton-iteration-for-convex-polynomials
@@ -374,8 +378,8 @@ $y\geq\frac12$ has the only fixed point $1$, but the sequence $(f^n(0))_n$ conve
 Let $P\in\mathbb{R}[X]$ be a polynomial of degree $d\geq1$ with positive leading coefficient that has a real root, and let $\xi$ be its
 greatest real root.
 
-1. If $P''(y)\geq0$ for all $y\geq\xi$, then $P'(x)>0$ for every $x>\xi$, and the sequence $(N_P^n(x))_{n\in\mathbb{N}}$ is decreasing and
-   converges to $\xi$.
+1. If $P''(y)\geq0$ for all $y\geq\xi$, then for every $x>\xi$ we have $P'(x)>0$, and the sequence $(N_P^n(x))_{n\in\mathbb{N}}$ is
+   decreasing and converges to $\xi$.
 1. If $P$ is a product of linear polynomials over $\mathbb{R}$, then the condition in (1) holds, and
 
    $$
@@ -476,8 +480,8 @@ $x\mapsto\frac12(x+\frac cx)$: it converges to $\sqrt c$ from every $x>0$ and to
    of $P$ both differ from $x$ by a nilpotent element. For $P=X^2-2$ the value $P(0)=2$ is nilpotent, and again $P'(0)=0$. This polynomial
    has no root in $A$, because the squares are $0$ and $1$.
 1. Let $A=\mathbb{Z}/100\mathbb{Z}$ and $P=X^2-X$. The elements $5$ and $6$ have the values $P(5)=20$ and $P(6)=30$, whose squares are $0$.
-   So one step of Newton's iteration leads to idempotents. The inverses of $P'(5)=9$ and $P'(6)=11$ are $89$ and $91$, and so
-   $N_P(5)=5-89\cdot20=25$ and $N_P(6)=6-91\cdot30=76$.
+   So one step of Newton's iteration leads to idempotents, by {prf:ref}`thm-newton-map-squares-errors`(2). The inverses of $P'(5)=9$ and
+   $P'(6)=11$ are $89$ and $91$, and so $N_P(5)=5-89\cdot20=25$ and $N_P(6)=6-91\cdot30=76$.
 1. Let $K$ be a field in which $2\neq0$, let $A=K[\varepsilon]/(\varepsilon^4)$, and $P=X^2-(1+\varepsilon)$. For the starting point $1$ we
    have $P(1)=-\varepsilon$ and $P(1)^4=0$. So the second iterate is a square root of $1+\varepsilon$. The iterates are
 
@@ -499,10 +503,10 @@ is in the algebra of Wallis of 1685, with the same example (Chapter 94, pp. 338�
 
 Raphson, in 1690, returned to the original equation in each step. He puts $g+x$ for the unknown, where $g$ is the known approximation, omits
 the higher powers of $x$, and solves for $x$ (pp. 1–2 of {cite}`Raphson1690`). The divisor that he obtains is the value of the derivative,
-found by algebra alone. In his preface he names Newton's method, as reported by Wallis, and says that his own has another origin and another
-process (preface of {cite}`Raphson1690`). For the equation $a^3=b$ he shows that, if $g$ is greater than the root, then the next
-approximation is smaller than $g$ and still greater than the root (Proposition I, p. 4 of {cite}`Raphson1690`). His first example is the
-square root of $2$ with the starting value $1$ (Problem I, p. 5 of {cite}`Raphson1690`).
+found by algebra alone. In his preface he names Newton's method, as reported by Wallis, and says that his own has, as he believes, another
+origin, and certainly another process (preface of {cite}`Raphson1690`). For the equation $a^3=b$ he shows that, if $g$ is greater than the
+root, then the next approximation is smaller than $g$ and still greater than the root (Proposition I, p. 4 of {cite}`Raphson1690`). His
+first example is the square root of $2$ with the starting value $1$ (Problem I, p. 5 of {cite}`Raphson1690`).
 
 Simpson published in 1740 the rule with the derivative, in the language of fluxions, for an equation of any kind with one unknown, and also
 for two equations with two unknowns. One of his examples contains the powers $x^x$ and $x^y$. He remarks that each step doubles the number
@@ -513,10 +517,10 @@ of correct places if the approximation is near the truth, and that the convergen
 Fourier examined the direction of the errors in a book that appeared in 1830. Let $f'$ and $f''$ be positive on an interval from $a$ to $b$,
 and let $f(a)<0<f(b)$. Then $b-\frac{f(b)}{f'(b)}$ lies between the root and $b$, and $a-\frac{f(a)}{f'(b)}$ lies between $a$ and the root.
 So one obtains bounds from both sides, and one step replaces the distance of the two bounds by its square, up to a factor (Book II, Articles
-6–9, pp. 165–171 of {cite}`Fourier1830`). A proof of the convergence for twice continuously differentiable functions is in textbooks of
-numerical analysis (Theorem 2.2, pp. 62–63 of {cite}`Atkinson1989`). Fourier calls the rule Newtonian (pp. 169 and 173 of
-{cite}`Fourier1830`), and Cajori ascribes it to the influence of his writings that the name Newton's method was generally adopted (p. 32 of
-{cite}`Cajori1911`).
+6–9, pp. 165–171 of {cite}`Fourier1830`). Under these conditions, and for a twice continuously differentiable function, the convergence of
+both bounds to the root is proved in Atkinson's textbook of 1989 (Theorem 2.2, pp. 62–63 of {cite}`Atkinson1989`). Fourier calls the rule
+Newtonian (pp. 169 and 173 of {cite}`Fourier1830`), and Cajori ascribes it to the influence of his writings that the name Newton's method
+was generally adopted (p. 32 of {cite}`Cajori1911`).
 
 Schröder studied in 1870 the iteration of functions of a complex variable near a fixed point. He showed that Newton's iteration converges
 near a root, quadratically for a simple root, and with an error that is multiplied by about $1-\frac1p$ in each step for a root of

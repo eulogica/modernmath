@@ -5,7 +5,8 @@ A point is preperiodic under a map if some iterate of the map sends it to a peri
 after a number of steps, the preperiod, the orbit runs round a cycle. For example, the map $x\mapsto x^2$ of the residue classes modulo $13$
 sends $2$ to $4$, then to $3$ and to $9$, and then to $3$ again, because $81\equiv3$. So the class of $2$ is not periodic, but it is
 preperiodic with preperiod $2$, and its orbit ends in a cycle with two points. Under a map of a finite set all points are preperiodic. On an
-infinite set the preperiodic points are special: those of the map $z\mapsto z^2$ of the complex numbers are $0$ and the roots of unity.
+infinite set there can be points that are not preperiodic: the preperiodic points of the map $z\mapsto z^2$ of the complex numbers are only
+$0$ and the roots of unity.
 
 This page contains, as its main results, the theorem that the preperiod and the eventual period describe a finite orbit completely
 ({prf:ref}`thm-shape-of-a-finite-orbit`); for a map of a finite set, the theorems that the images of its high iterates are the set of the
@@ -184,7 +185,7 @@ applies. For $x'=x$ the least common multiple is not $0$ if and only if $k\geq m
 (sec-pre-finite-sets)=
 ## Maps of finite sets
 
-Every point is preperiodic under a map of a finite set, and the number of the points bounds all preperiods and periods.
+Every point is preperiodic under a map of a finite set, and the number of the points bounds all preperiods and all eventual periods.
 
 :::{prf:theorem} Images of the iterates of a map of a finite set
 :label: thm-images-of-iterates-on-finite-sets
@@ -384,8 +385,8 @@ minimal period $d_i$, and so it belongs to $\mathrm{Per}_{d_ik}(f)$.
 :::{prf:corollary} Number of periodic orbits
 :label: cor-number-of-periodic-orbits
 
-Let $f\colon X\to X$ be a map of a set $X$, and let $n\geq1$ be such that $\mathrm{Per}_n(f)$ is finite. For a divisor $d$ of $n$ let $c_d$
-be the number of the periodic orbits of $f$ of length $d$. Then
+Let $f\colon X\to X$ be a map of a set $X$, and let $n\geq1$ be such that $\mathrm{Per}_n(f)$ is finite. Then $f$ has only finitely many
+periodic orbits of length $d$ for each divisor $d$ of $n$. If $c_d$ is their number, then
 
 $$
 |\mathrm{Per}_n(f)|=\sum_{d\mid n}d\,c_d
@@ -397,10 +398,13 @@ where the sums are over the positive divisors of $n$, and $\mu$ is the Möbius f
 :::
 
 :::{prf:proof}
+If $d$ divides $n$, then $\mathrm{Per}_d(f)\subseteq\mathrm{Per}_n(f)$ by {prf:ref}`prop-periodic-points`(1), and so $\mathrm{Per}_d(f)$ is
+finite. The periodic orbits of length $d$ are contained in $\mathrm{Per}_d(f)$, and they are disjoint and not empty, by
+{prf:ref}`prop-periodic-orbits`(1) and (2). So there are only finitely many of them.
+
 Choose the points $x_i$ as in {prf:ref}`thm-fixed-points-of-iterates-by-orbits`. The points of $\mathrm{Per}_n(f)$ correspond to the pairs
 $(i,j)$ such that $d_i$ divides $n$ and $0\leq j<d_i$. By {prf:ref}`prop-periodic-orbits`(1) there are $c_d$ indices $i$ with $d_i=d$. This
-gives the first formula. If $d$ divides $n$, then $\mathrm{Per}_d(f)\subseteq\mathrm{Per}_n(f)$ by {prf:ref}`prop-periodic-points`(1). So
-the first formula holds for $d$ as well, and
+gives the first formula. It holds for every divisor $d$ of $n$ in the place of $n$ as well, and
 
 $$
 \sum_{d\mid n}\mu\Bigl(\frac nd\Bigr)|\mathrm{Per}_d(f)|=\sum_{d\mid n}\mu\Bigl(\frac nd\Bigr)\sum_{e\mid d}e\,c_e
@@ -421,8 +425,8 @@ terms of the periodic orbits it is a product, like the Euler product of the Riem
 :::{prf:theorem} Product formula for the zeta function
 :label: thm-product-formula-for-zeta-functions
 
-Let $f\colon X\to X$ be a map of a set $X$ such that $\mathrm{Per}_n(f)$ is finite for every $n\geq1$. Then $f$ has only finitely many
-periodic orbits of each length. If $c_n$ is the number of those of length $n$, then the zeta function of $f$ is
+Let $f\colon X\to X$ be a map of a set $X$ such that $\mathrm{Per}_n(f)$ is finite for every $n\geq1$. Let $c_n$ be the number of the
+periodic orbits of $f$ of length $n$, which is finite by {prf:ref}`cor-number-of-periodic-orbits`. Then the zeta function of $f$ is
 
 $$
 \zeta_f(z)=\prod_{n\geq1}\frac1{(1-z^n)^{c_n}}=\prod_\gamma\frac1{1-z^{|\gamma|}},
@@ -433,8 +437,7 @@ where $\gamma$ runs through the periodic orbits of $f$. In particular the coeffi
 
 :::{prf:proof}
 The products are infinite in general. They are defined in the ring of formal power series because, for each $r$, only the finitely many
-factors with $n\leq r$, or with $|\gamma|\leq r$, have a non-zero coefficient at one of the powers $z,z^2,\dots,z^r$. The periodic orbits of
-length $n$ are contained in $\mathrm{Per}_n(f)$ by {prf:ref}`prop-periodic-orbits`(1), and so $c_n$ is finite.
+factors with $n\leq r$, or with $|\gamma|\leq r$, can have a non-zero coefficient at one of the powers $z,z^2,\dots,z^r$.
 
 Let $L(t)=\sum_{k\geq1}\frac{t^k}k$ and $E(t)=\exp(L(t))$, as formal power series with rational coefficients. Since
 $L'(t)=\sum_{k\geq1}t^{k-1}=\frac1{1-t}$, we have $(1-t)E'(t)=E(t)$. So the derivative of $(1-t)E(t)$ is $0$, and this series is equal to
@@ -491,36 +494,38 @@ allowed, whose lengths have the sum $n$. For subshifts of finite type the zeta f
 
 % history
 
-According to Silverman's lecture notes of 2010, the first result on the arithmetic of preperiodic points is a theorem of Northcott of 1950:
-a rational function of degree at least $2$ with coefficients in a number field $K$ has only finitely many preperiodic points in the
-projective line over $K$ (Theorem 15, p. 12 of {cite}`Silverman2010`). Northcott's paper was not seen.
+According to Silverman's lecture notes of 2010, the first result on the fields that are generated by preperiodic points is a theorem of
+Northcott of 1950: a rational function of degree at least $2$ with coefficients in a number field $K$ has only finitely many preperiodic
+points in the projective line over $K$ (Theorem 15, p. 12 of {cite}`Silverman2010`). Northcott's paper was not seen.
 
-Smale's survey of 1967 of differentiable dynamical systems counts periodic points orbit by orbit. For a diffeomorphism whose iterates have
-only finitely many fixed points it expresses the numbers of these fixed points by the numbers of the points of each minimal period, and
-inverts the formula, on a suggestion of Narasimhan, with the Möbius function (Propositions (4.1) and (4.2), pp. 764–765 of
+Smale's survey of 1967 of differentiable dynamical systems counts periodic points by their minimal periods. For a diffeomorphism whose
+iterates have only finitely many fixed points it expresses the numbers of these fixed points by the numbers of the points of each minimal
+period, and inverts the formula, on a suggestion of Narasimhan, with the Möbius function (Propositions (4.1) and (4.2), pp. 764–765 of
 {cite}`Smale1967`). It writes the zeta function as a product over the periodic orbits if the set of the non-wandering points is finite
 (Theorem (4.9), p. 766 of {cite}`Smale1967`). The history of the zeta function is told on [](#sec-subshifts-of-finite-type).
 
-The word prépériodique occurs in the notes of a course that Douady gave in Orsay in the first semester of the year 1983–84, written with
-Hubbard. Among the polynomials $z^2+c$ for which the critical point $0$ has a finite forward orbit they distinguish those for which $0$ is
-periodic from the strictly preperiodic case, also named after Misiurewicz, in which some iterate of $0$, but not $0$ itself, is periodic
-(Exposé IV, § 4, p. 29 of {cite}`DouadyHubbard2007`).
+The word prépériodique occurs in the notes that Douady wrote for a course of the first semester of the year 1983–84, on results that Hubbard
+and he had obtained in 1981–82 (preface, p. xi of {cite}`DouadyHubbard2007`). Among the polynomials $z^2+c$ for which the critical point $0$
+has a finite forward orbit the notes distinguish those for which $0$ is periodic from the strictly preperiodic case, also named after
+Misiurewicz, in which some iterate of $0$, but not $0$ itself, is periodic (Exposé IV, § 4, p. 29 of {cite}`DouadyHubbard2007`).
 
 In a paper of 1993 on morphisms of a variety into itself Call and Silverman recall that a point is called pre-periodic if its forward orbit
 is finite, and that this means that some iterate is periodic. To a morphism over a number field that multiplies the class of an ample
 divisor by a number greater than $1$ they attach a height function that vanishes exactly at these points, and they deduce that only finitely
-many of them are defined over the number field (Corollary 1.1.1, p. 168 of {cite}`CallSilverman1993`). A conjecture of Morton and Silverman
-says that the number of the preperiodic points over a number field $K$ of a morphism of the projective space of dimension $n\geq1$ into
-itself of degree $d\geq2$, defined over $K$, is bounded by a constant that depends only on $n$, $d$, and the degree of $K$ (Conjecture 20,
-p. 16 of {cite}`Silverman2010`). Their paper of 1994, to which Silverman's notes refer, was not seen. The notes set as exercises that the
-preperiodic points of $x\mapsto x^d$ with $d\geq2$ on a group are the elements of finite order, and that the periodic points of a map of a
-finite set form the image of each sufficiently high iterate (Exercises A and B, p. 4 of {cite}`Silverman2010`).
+many of them are defined over the number field (Corollary 1.1.1, p. 168 of {cite}`CallSilverman1993`). For affine and projective spaces they
+ascribe this finiteness to Narkiewicz and to Lewis, whose papers were not seen, and in a note added in proof they name Northcott's paper
+(pp. 168 and 205 of {cite}`CallSilverman1993`). A conjecture of Morton and Silverman says that the number of the preperiodic points over a
+number field $K$ of a morphism of the projective space of dimension $n\geq1$ into itself of degree $d\geq2$, defined over $K$, is bounded by
+a constant that depends only on $n$, $d$, and the degree of $K$ (Conjecture 20, p. 16 of {cite}`Silverman2010`). Their paper of 1994, to
+which Silverman's notes refer, was not seen. The notes set as exercises that the preperiodic points of $x\mapsto x^d$ with $d\geq2$ on a
+group are the elements of finite order, and that the periodic points of a map of a finite set form the image of each sufficiently high
+iterate (Exercises A and B, p. 4 of {cite}`Silverman2010`).
 
 The preperiod and the eventual period have a counterpart in the theory of semigroups. If an element $a$ of a semigroup has only finitely
 many powers, then the least $m\geq1$ such that $a^m=a^{m+r}$ for some $r\geq1$ is called the index of $a$, and the least such $r$ its period
 (pp. 9–12 of {cite}`Howie1995`). For the map $x\mapsto ax$ of the semigroup, the point $a$ has the preperiod $m-1$ and the eventual period
-$r$. Some power of $a$ is then idempotent (Proposition 1.2.3, p. 12 of {cite}`Howie1995`).
-{prf:ref}`thm-factorial-iterates-on-finite-sets`(2) is a case of this, for the semigroup of all maps of a finite set into itself.
+$r$. Some power of $a$ is then idempotent (Proposition 1.2.3, p. 12 of {cite}`Howie1995`). For the semigroup of all maps of a finite set
+into itself, {prf:ref}`thm-factorial-iterates-on-finite-sets`(2) names such a power and its image.
 
 % formalisation-note
 
