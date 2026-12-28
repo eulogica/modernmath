@@ -5,9 +5,9 @@ Both show what the menu of the MyST site shows, in the same four levels (menu() 
 msc/tools/pages.py, which both versions read): the areas of MSC2020, their sub-areas
 ("46Bxx Normed linear spaces and Banach spaces; Banach lattices"), the subjects ("46B20
 Geometry and structure of normed linear spaces") and the pages ("entries" in the code), by
-their titles. An area opens its introduction, or its page in the tree if it has one in
-the menu (menu_page() in msc/tools/pages.py); a subject that holds no page links to its own
-place in the tree, /msc/<code>/.
+their titles. An area and a sub-area open their pages in the tree, /msc/<code>/ (menu_page()
+in msc/tools/pages.py), with the introduction of an area on the first line under it; so does a
+subject that holds no page.
 
   * On the site, postprocess.py puts the menu in the navigation of every page (Menu.put()).
     The whole tree has about a thousand lines and there are thousands of tag pages, so the
@@ -44,8 +44,8 @@ LABELS = layout.LATEX / "_pagelabels.tex"
 
 class Menu:
     """The menu, from the tree and the page of each stem (its file name on the site). A node
-    is a dict: its title "t", its page "p" or, for a subject without pages and for an area or
-    a sub-area that opens its page in the tree (menu_page() in msc/tools/pages.py), its code
+    is a dict: its title "t", its page "p" or, for an area, a sub-area, and a subject without
+    pages, which open their pages in the tree (menu_page() in msc/tools/pages.py), its code
     "c", and its children "k"."""
 
     def __init__(self, tree, page_of_file, last=()):
@@ -53,15 +53,10 @@ class Menu:
                       {"t": f"About {layout.TITLE}", "p": page_of_file[layout.FRONT]}]
         for intro, subs in msc_pages.menu(tree):
             part = layout.part_of(intro)
-            area, code = {"t": layout.PART_TITLE[part]}, msc_pages.menu_page(part)
-            if code:
-                area |= {"c": code, "k": [{"t": "Introduction", "p": page_of_file[intro]}]}
-            else:
-                area["p"] = page_of_file[intro]
+            area = {"t": layout.PART_TITLE[part], "c": msc_pages.menu_page(part),
+                    "k": [{"t": "Introduction", "p": page_of_file[intro]}]}
             for title, subjects in subs:
-                sub, opens = {"t": title}, msc_pages.menu_page(part, title.split()[0])
-                if opens:
-                    sub["c"] = opens
+                sub = {"t": title, "c": msc_pages.menu_page(part, title.split()[0])}
                 if subjects:
                     sub["k"] = []
                 for code, stems in subjects:
@@ -71,7 +66,7 @@ class Menu:
                     else:
                         subject["c"] = code
                     sub["k"].append(subject)
-                area.setdefault("k", []).append(sub)
+                area["k"].append(sub)
             self.nodes.append(area)
         # The pages after the areas, such as the bibliography: (page, title).
         self.nodes += [{"t": title, "p": page} for page, title in last]

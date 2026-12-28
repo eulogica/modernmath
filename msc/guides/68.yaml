@@ -1,0 +1,126 @@
+# The reading guides of the area 68-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+68-XX:
+  title: Computer science
+  topics: computation, algorithms, data, and artificial intelligence
+  description: >-
+    Computer science: quantum query complexity, and computer systems, software, data, the
+    theory of computing, artificial intelligence, and algorithms.
+  about:
+    - >-
+      How many queries does an algorithm need to compute a Boolean function of its input? The
+      pages of this area treat the
+      [queries of a quantum algorithm](68-computer-science/01-quantum-query-models), which can
+      read a superposition of the bits of the input, and the
+      [number of queries](68-computer-science/02-quantum-query-complexity) that suffices for
+      every Boolean function if a small error is allowed.
+    - >-
+      This area is also for the mathematics of computers and of computation: the organization
+      of computer systems, programming languages, data structures and databases, models of
+      computation and complexity, formal languages, artificial intelligence, algorithms, and
+      the use of computers in mathematics itself.
+    - >-
+      [Automata and regular languages](03-mathematical-logic/44-automata-regular-languages)
+      and [Turing machines](03-mathematical-logic/47-turing-machines) are treated in the area
+      [Mathematical logic and foundations](03-XX), and
+      [prefix-free codes](94-information-and-communication-theory/01-prefix-free-codes) in the
+      area [Information and communication theory, circuits](94-XX).
+68Mxx:
+  title: Computer system organization
+  topics: MSC2020 subjects
+  description: >-
+    Computer system organization: the sub-area 68Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the organization of computer systems: architecture, networks and
+      protocols, distributed systems, fault tolerance, performance, and security.
+68Nxx:
+  title: Theory of software
+  topics: MSC2020 subjects
+  description: >-
+    Theory of software: the sub-area 68Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the theory of software: programming languages, logic and functional
+      programming, compilers, operating systems, and software engineering.
+68Pxx:
+  title: Theory of data
+  topics: MSC2020 subjects
+  description: >-
+    Theory of data: the sub-area 68Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the theory of data: data structures, searching and sorting,
+      databases, information retrieval, encryption, privacy, and coding.
+68Qxx:
+  title: Theory of computing
+  topics: quantum query complexity
+  description: >-
+    The theory of computing: quantum query models for Boolean functions, and the number of
+    quantum queries that suffice at small error.
+  about:
+    - >-
+      A [quantum query](68-computer-science/01-quantum-query-models) reads a bit of the input
+      at an index that can itself be in a superposition. For example, one query suffices to
+      decide whether two bits agree. The queries can be made in succession or in parallel.
+    - >-
+      The [number of queries](68-computer-science/02-quantum-query-complexity) that suffice to
+      compute any one Boolean function depends on the error that is allowed. At a fixed error
+      below one tenth it exceeds half the number of the input bits by an amount of the order
+      of the square root of this number.
+    - >-
+      This sub-area is also for circuits, complexity classes, algorithmic information theory,
+      formal languages, semantics, verification, and concurrency.
+    - >-
+      [Automata and regular languages](03-mathematical-logic/44-automata-regular-languages)
+      are treated in the area [Mathematical logic and foundations](03-XX).
+68Rxx:
+  title: Discrete mathematics in relation to computer science
+  topics: MSC2020 subjects
+  description: >-
+    Discrete mathematics in relation to computer science: the sub-area 68Rxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for discrete mathematics in relation to computer science:
+      combinatorics, satisfiability, graphs, metric embeddings, and combinatorics on words.
+68Txx:
+  title: Artificial intelligence
+  topics: learning, neural networks, reasoning, and language processing
+  description: >-
+    Learning, neural networks, reasoning, and natural language processing: the sub-area 68Txx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for artificial intelligence: learning, neural networks, pattern
+      recognition, problem solving, knowledge representation, reasoning under uncertainty,
+      robotics, machine vision, and natural language processing.
+68Uxx:
+  title: Computing methodologies and applications
+  topics: MSC2020 subjects
+  description: >-
+    Computing methodologies and applications: the sub-area 68Uxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for computing methodologies: digital topology, computer graphics,
+      computational geometry, computer-aided design, and the processing of images and texts.
+68Vxx:
+  title: Computer science support for mathematical research and practice
+  topics: MSC2020 subjects
+  description: >-
+    Computer science support for mathematical research and practice: the sub-area 68Vxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for computer support for mathematics: computer-assisted proofs, theorem
+      provers, the formalization of mathematics, mathematical knowledge management, and
+      digital libraries.
+68Wxx:
+  title: Algorithms in computer science
+  topics: MSC2020 subjects
+  description: >-
+    Algorithms in computer science: the sub-area 68Wxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for algorithms: parallel, distributed, randomized, approximation, and
+      online algorithms, symbolic computation, algorithms on strings, and the analysis of
+      algorithms.

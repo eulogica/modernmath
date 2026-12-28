@@ -109,14 +109,16 @@ thm:isometry-group-hyperbolic-plane:
     checked: 2026-12-25
 
 def:elliptic-parabolic-hyperbolic:
-  - decl: [Matrix.IsElliptic, Matrix.IsParabolic, Matrix.IsHyperbolic]
+  - decl: [Matrix.IsElliptic, Matrix.IsParabolic, Matrix.IsHyperbolic, Matrix.discr,
+      Matrix.discr_fin_two]
     match: definition
     note: >-
-      The three types are defined for 2 × 2 matrices by the sign of the
-      discriminant tr² - 4 det of the characteristic polynomial, with the
-      condition that a parabolic matrix is not scalar. Mathlib does not require a
-      positive determinant; a matrix with a negative determinant is hyperbolic there.
-    checked: 2026-12-25
+      The three types are defined for 2 × 2 matrices by the sign of the discriminant
+      of the characteristic polynomial, with the condition that a parabolic matrix
+      is not scalar. By the last declaration the discriminant is tr² - 4 det.
+      Mathlib does not require a positive determinant; a matrix with a negative
+      determinant is hyperbolic there.
+    checked: 2026-12-27
 
 thm:classification-half-plane-isometries:
   - decl: [UpperHalfPlane.isElliptic_of_exists_smul_eq_self, UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt]
@@ -126,6 +128,15 @@ thm:classification-half-plane-isometries:
       that is not scalar and has a fixed point in ℍ is elliptic, and an elliptic matrix
       g has the point fixedPt g as its only fixed point.
     checked: 2026-12-25
+  - decl: [Matrix.GeneralLinearGroup.isParabolic_conj_iff,
+      Matrix.GeneralLinearGroup.isParabolic_iff_of_upperTriangular_of_det]
+    match: partial
+    note: >-
+      One direction of item (2). Conjugate matrices are parabolic at the same time, and an
+      upper triangular matrix with determinant 1 or −1 is parabolic if and only if it is u
+      or −u, where u is the matrix upperRightHom x of z ↦ z + x for some x ≠ 0. That every
+      parabolic matrix is conjugate to an upper triangular one was not found in Mathlib.
+    checked: 2026-12-27
   - decl: [TauCeti.UpperHalfPlane.exists_eq_conj_dilation_of_two_lt_abs_trace]
     source: tauceti
     match: partial
@@ -134,6 +145,24 @@ thm:classification-half-plane-isometries:
       conjugate to the class of the matrix dilation s, which gives z ↦ exp s • z, for
       some s ≠ 0.
     checked: 2026-12-25
+  - decl: [Matrix.ProjectiveSpecialLinearGroup.isParabolic_mk_iff,
+      Matrix.ProjectiveSpecialLinearGroup.isParabolic_iff_exists_conj_upperRightHom,
+      Matrix.ProjectiveSpecialLinearGroup.mk_mul_upperRightHom_mul_inv,
+      TauCeti.UpperHalfPlane.upperRightHom_smul,
+      Matrix.ProjectiveSpecialLinearGroup.exists_rotation_eq_of_smul_I_eq_I,
+      Matrix.SpecialLinearGroup.trace_dilation]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are item (2). A matrix is parabolic if and only if its class in
+      PSL(2, ℝ) is, and this holds if and only if the class is conjugate to a translation
+      z ↦ z + x with x ≠ 0. By the third one, conjugation with a diagonal matrix
+      multiplies x by the square of its first entry. So one can take x = 1 or x = −1,
+      which is not stated. The fifth one is the normal form of item (1) for the matrices
+      that fix I. The general case follows, since SL(2, ℝ) acts transitively on ℍ. The
+      last one, tr (dilation s) = exp (s/2) + exp (−s/2), gives the formula for |tr g| in
+      item (3).
+    checked: 2026-12-27
 
 prop:hyperbolic-displacement:
   - decl: [Matrix.SpecialLinearGroup.cosh_dist_dilation_smul, Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul, Matrix.SpecialLinearGroup.dist_dilation_smul_I, Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self]

@@ -1,0 +1,204 @@
+# The reading guides of the area 13-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+13-XX:
+  title: Commutative algebra
+  topics: prime ideals, Noetherian rings, and Dedekind domains
+  description: >-
+    An introduction to commutative algebra: prime ideals, localisation, integral extensions,
+    Noetherian rings, Dedekind domains, and the Nullstellensatz.
+  about:
+    - >-
+      Commutative algebra studies commutative rings and the modules over them. An ideal is
+      [prime](13-commutative-algebra/01-prime-ideals-and-localisation) if the quotient by it
+      is an integral domain. The
+      [Krull dimension](13-commutative-algebra/07-krull-dimension-and-height) of a ring is the
+      supremum of the lengths of the chains of its prime ideals. In a
+      [Noetherian ring](13-commutative-algebra/04-noetherian-rings) every ideal is generated
+      by finitely many elements.
+    - >-
+      Many of these rings come from number theory and geometry. In a
+      [Dedekind domain](13-commutative-algebra/05-dedekind-domains) every nonzero ideal is a
+      product of prime ideals.
+      [Hilbert's Nullstellensatz](13-commutative-algebra/06-nullstellensatz) describes, over
+      an algebraically closed field, the polynomials that vanish at all common zeros of given
+      polynomials.
+13Axx:
+  title: General commutative ring theory
+  topics: prime ideals, localisation, and primary decomposition
+  description: >-
+    Commutative rings: prime and maximal ideals, the Chinese remainder theorem, local rings,
+    localisation, and primary decomposition.
+  about:
+    - >-
+      An ideal of a commutative ring is
+      [prime](13-commutative-algebra/01-prime-ideals-and-localisation) if the quotient by it
+      is an integral domain, and maximal if the quotient is a field. Localisation gives
+      inverses to chosen elements of the ring. A
+      [primary decomposition](13-commutative-algebra/02-primary-decomposition) writes an ideal
+      as an intersection of finitely many primary ideals, much as a positive integer is a
+      product of powers of primes.
+    - >-
+      This sub-area is also for graded rings, divisibility, multiplicative ideal theory,
+      methods in characteristic \(p\), invariant theory, and the combinatorics of commutative
+      rings.
+13Bxx:
+  title: Commutative ring extensions and related topics
+  topics: integral extensions and completion
+  description: >-
+    Extensions of commutative rings: integral elements, integrally closed domains, the prime
+    ideals of integral extensions, and adic completion.
+  about:
+    - >-
+      An element of a commutative ring is
+      [integral](13-commutative-algebra/03-integral-extensions) over a subring if it is a root
+      of a polynomial with coefficients in the subring and leading coefficient \(1\). The
+      [adic completion](13-commutative-algebra/09-adic-completion) of a module replaces it by
+      the compatible systems of residues modulo the powers of an ideal.
+    - >-
+      This sub-area is also for Galois theory of commutative rings, polynomials, rings of
+      fractions, and étale and flat extensions.
+13Cxx:
+  title: Theory of modules and ideals in commutative rings
+  topics: Krull dimension, flatness, and torsion
+  description: >-
+    Modules and ideals in commutative rings: Krull dimension and the height of prime ideals,
+    faithfully flat modules, and torsion and rank.
+  about:
+    - >-
+      The [Krull dimension](13-commutative-algebra/07-krull-dimension-and-height) of a
+      commutative ring is the supremum of the lengths of the chains of its prime ideals, where
+      the length counts the strict inclusions. A module is
+      [faithfully flat](13-commutative-algebra/08-faithfully-flat-modules) if tensoring with
+      it preserves and reflects exactness. The
+      [rank](13-commutative-algebra/11-torsion-and-rank-of-modules) of a module over an
+      integral domain is the largest number of linearly independent elements in it.
+    - >-
+      This sub-area is also for projective, free, and injective modules, Cohen–Macaulay
+      modules, class groups, complete intersections, and module categories.
+13Dxx:
+  title: Homological methods in commutative ring theory
+  topics: local cohomology and regular sequences
+  description: >-
+    Homological methods for commutative rings: local cohomology modules, their computation,
+    and their relation to regular sequences.
+  about:
+    - >-
+      The [local cohomology](13-commutative-algebra/101-local-cohomology) of a module with
+      respect to an ideal consists of the derived functors of the functor that takes the
+      elements killed by a power of the ideal. The number of the first nonzero local
+      cohomology module is the largest length of a regular sequence in the ideal, for finitely
+      generated modules over a Noetherian ring. The page uses
+      [Ext groups](18-category-theory/109-ext-groups) and
+      [derived functors](18-category-theory/108-k-injective-complexes-and-derived-functors).
+    - >-
+      This sub-area is also for resolutions, homological dimension, Tor and Ext, derived
+      categories, deformations, \(K\)-theory, and Hilbert functions.
+13Exx:
+  title: Chain conditions, finiteness conditions in commutative ring theory
+  topics: commutative Noetherian and Artinian rings
+  description: >-
+    Chain conditions in commutative rings: Noetherian rings, their minimal prime ideals,
+    Artinian rings, and Krull's intersection theorem.
+  about:
+    - >-
+      A commutative ring is [Noetherian](13-commutative-algebra/04-noetherian-rings) if each
+      of its ideals is generated by finitely many elements. The page about these rings treats
+      their minimal prime ideals, commutative Artinian rings, and Krull's intersection
+      theorem.
+    - >-
+      The chain conditions are defined, for modules over any ring, on the page about
+      [semisimple modules](16-associative-rings/01-semisimple-modules).
+13Fxx:
+  title: Arithmetic rings and other special commutative rings
+  topics: Dedekind domains, principal ideal domains, and the Nullstellensatz
+  description: >-
+    Special commutative rings: Dedekind domains, modules over principal ideal domains with the
+    Smith normal form, and Hilbert's Nullstellensatz.
+  about:
+    - >-
+      In a [Dedekind domain](13-commutative-algebra/05-dedekind-domains) every nonzero ideal
+      is a product of prime ideals, in one way up to their order. A finitely generated module
+      over a
+      [principal ideal domain](13-commutative-algebra/12-modules-over-principal-ideal-domains)
+      is a direct sum of modules that are generated by one element. For polynomial rings over
+      an algebraically closed field,
+      [Hilbert's Nullstellensatz](13-commutative-algebra/06-nullstellensatz) says that a
+      polynomial which vanishes at all common zeros of given polynomials has a power in the
+      ideal that they generate.
+    - >-
+      This sub-area is also for Euclidean, factorial, valuation, and excellent rings, power
+      series rings, Witt vectors, cluster algebras, and commutative rings defined by
+      combinatorial data.
+13Gxx:
+  title: Integral domains
+  topics: MSC2020 subjects
+  description: >-
+    Integral domains: the sub-area 13Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for integral domains.
+13Hxx:
+  title: Local rings and semilocal rings
+  topics: MSC2020 subjects
+  description: >-
+    Local and semilocal rings: regular, Cohen–Macaulay, and Gorenstein rings, and the theory
+    of multiplicity: the sub-area 13Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for local and semilocal rings: regular, Cohen–Macaulay, and Gorenstein
+      rings, and the theory of multiplicity.
+13Jxx:
+  title: Topological rings and modules
+  topics: MSC2020 subjects
+  description: >-
+    Topological rings and modules: the sub-area 13Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for topological rings and modules in commutative algebra: power series
+      rings, complete rings, Henselian rings, ordered rings, and real algebra.
+    - >-
+      [Adic completion](13-commutative-algebra/09-adic-completion) is treated in the sub-area
+      [13Bxx](13Bxx), and [Henselian rings](12-field-theory/13-henselian-rings) in the area
+      [Field theory and polynomials](12-XX).
+13Lxx:
+  title: Applications of logic to commutative algebra
+  topics: MSC2020 subjects
+  description: >-
+    The applications of logic to commutative algebra: the sub-area 13Lxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for the applications of logic to commutative algebra.
+13Mxx:
+  title: Finite commutative rings
+  topics: MSC2020 subjects
+  description: >-
+    Finite commutative rings: structure theory, and polynomials over them: the sub-area 13Mxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for finite commutative rings: structure theory, and polynomials over
+      them.
+13Nxx:
+  title: Differential algebra
+  topics: derivations and Kähler differentials
+  description: >-
+    Differential algebra in ModernMath: the module of Kähler differentials of an algebra,
+    which represents its derivations.
+  about:
+    - >-
+      The module of [Kähler differentials](13-commutative-algebra/10-kaehler-differentials) of
+      an algebra represents the derivations that vanish on the base ring. For a polynomial
+      ring it is free, with a basis given by the differentials of the variables.
+    - >-
+      This sub-area is also for rings of differential operators and the modules over them.
+13Pxx:
+  title: Computational aspects and applications of commutative rings
+  topics: MSC2020 subjects
+  description: >-
+    Computational aspects and applications of commutative rings: the sub-area 13Pxx of MSC2020
+    and its subjects.
+  about:
+    - >-
+      This sub-area is for computation with commutative rings: factorization of polynomials,
+      Gröbner bases, the solution of polynomial systems, computational homological algebra,
+      and applications.

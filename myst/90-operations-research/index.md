@@ -5,13 +5,20 @@ description: "Operations research, mathematical programming, the area 90-XX of M
 (sec-about-operations-research)=
 # Operations research, mathematical programming
 
-This area of [ModernMath](#sec-modernmath) is the area 90-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZG.
+This area of [ModernMath](#sec-modernmath) is the area 90-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/90-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with ZG.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/90-XX/) shows the area with
-its sub-areas and subjects. The folders and files of Mathlib on these
+* [90Bxx Operations research and management science](https://modernmath.com/msc/90Bxx/):
+  inventories, transport and logistics, networks, traffic, queues, reliability,
+  production, scheduling, decision making, marketing, and location problems.
+* [90Cxx Mathematical programming](https://modernmath.com/msc/90Cxx/): linear, integer,
+  stochastic, quadratic, semidefinite, convex, and nonlinear programming, combinatorial
+  optimization, dynamic programming, optimality conditions, and duality.
+
+The folders and files of Mathlib on these
 subjects are listed at the foot of the page.
 
 ```{toctree}

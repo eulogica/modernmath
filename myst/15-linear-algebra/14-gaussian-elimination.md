@@ -354,4 +354,7 @@ row equivalence in `ElementaryRowOperations.lean` (by Junye Ji, Joseph Qian, Vee
 `Echelon/Pivot.lean`, and `Echelon/Decomposition.lean` (by Rao Xiaojia). Mathlib records the columns of the pivots by
 a function with values in the set of columns with an additional greatest element, which stands for a row that is $0$. The centre of the
 ring of matrices is in `Mathlib/Data/Matrix/Basis.lean` (by Jalex Stark, Kim Morrison, Eric Wieser, Oliver Nash, and Wen Yang).
-The existence and the uniqueness of the reduced row echelon form are not linked.
+The existence and the uniqueness of the reduced row echelon form are not linked. That the transvections generate the special linear
+group, and a decomposition as in {prf:ref}`thm-special-linear-group-transvections`(2), are also in Tau Ceti, in the files
+`SpecialLinearGroup/Transvection.lean` (by Chris Birkbeck) and `GeneralLinearGroup/DieudonneDeterminant.lean` (by the
+Tau Ceti contributors) of the folder `TauCeti/LinearAlgebra/Matrix`.

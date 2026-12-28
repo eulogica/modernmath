@@ -1,0 +1,217 @@
+# The reading guides of the area 76-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+76-XX:
+  title: Fluid mechanics
+  topics: Navier–Stokes equations, waves, turbulence, and gas dynamics
+  description: >-
+    Fluid mechanics: inviscid and viscous fluids, stability, turbulence, gas dynamics, and
+    magnetohydrodynamics: the area 76-XX of MSC2020.
+  about:
+    - >-
+      This area is for the motion of liquids and gases: incompressible fluids with and without
+      viscosity, water waves, the Navier–Stokes equations, stability and turbulence,
+      compressible fluids and shock waves, flows in porous media, mixtures of several phases,
+      rotating fluids, plasmas, and flows in biology.
+76Axx:
+  title: Foundations, constitutive equations, rheology, hydrodynamical models of non-fluid phenomena
+  topics: MSC2020 subjects
+  description: >-
+    Foundations, constitutive equations, rheology, hydrodynamical models of non-fluid
+    phenomena: the sub-area 76Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the foundations of fluid mechanics, non-Newtonian and viscoelastic
+      fluids, liquid crystals, thin films, superfluids, and models of traffic.
+76Bxx:
+  title: Incompressible inviscid fluids
+  topics: MSC2020 subjects
+  description: >-
+    Incompressible inviscid fluids: the sub-area 76Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for incompressible fluids without viscosity: existence and regularity,
+      free surfaces, water waves, ship waves, solitary waves, capillarity, vortices, and
+      stratification.
+76Dxx:
+  title: Incompressible viscous fluids
+  topics: Navier–Stokes equations, Stokes flows, and boundary layers
+  description: >-
+    Incompressible viscous fluids: the sub-area 76Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for incompressible viscous fluids: the Navier–Stokes equations,
+      existence and regularity, Stokes flows, lubrication, boundary layers, vortices, wakes,
+      waves, and capillarity.
+76Exx:
+  title: Hydrodynamic stability
+  topics: MSC2020 subjects
+  description: >-
+    Hydrodynamic stability: the sub-area 76Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the stability of flows: shear flows, convection, rotation,
+      interfaces, geophysical and magnetohydrodynamic flows, and nonlinear effects.
+76Fxx:
+  title: Turbulence
+  topics: MSC2020 subjects
+  description: >-
+    Turbulence: the sub-area 76Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for turbulence: isotropic turbulence, the transition to turbulence,
+      shear flows, transport and mixing, boundary layers, statistical modelling, simulation,
+      and control.
+76Gxx:
+  title: General aerodynamics and subsonic flows
+  topics: MSC2020 subjects
+  description: >-
+    General aerodynamics and subsonic flows: the sub-area 76Gxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for general aerodynamics and subsonic flows.
+76Hxx:
+  title: Transonic flows
+  topics: MSC2020 subjects
+  description: >-
+    Transonic flows: the sub-area 76Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for transonic flows.
+76Jxx:
+  title: Supersonic flows
+  topics: MSC2020 subjects
+  description: >-
+    Supersonic flows: the sub-area 76Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for supersonic flows.
+76Kxx:
+  title: Hypersonic flows
+  topics: MSC2020 subjects
+  description: >-
+    Hypersonic flows: the sub-area 76Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for hypersonic flows.
+76Lxx:
+  title: Shock waves and blast waves in fluid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Shock waves and blast waves: the sub-area 76Lxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for shock waves and blast waves.
+76Mxx:
+  title: Basic methods in fluid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Basic methods in fluid mechanics: the sub-area 76Mxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for methods in fluid mechanics: finite elements, volumes, and
+      differences, spectral, vortex, and particle methods, variational, asymptotic, and
+      stochastic methods, and symmetry analysis.
+76Nxx:
+  title: Compressible fluids and gas dynamics
+  topics: MSC2020 subjects
+  description: >-
+    Compressible fluids and gas dynamics: the sub-area 76Nxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for compressible fluids and gas dynamics: the compressible
+      Navier–Stokes equations, existence and regularity, boundary layers, waves, and flow
+      control.
+76Pxx:
+  title: Rarefied gas flows, Boltzmann equation in fluid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Rarefied gases and the Boltzmann equation: the sub-area 76Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for rarefied gases and the Boltzmann equation.
+76Qxx:
+  title: Hydro- and aero-acoustics
+  topics: MSC2020 subjects
+  description: >-
+    Hydroacoustics and aeroacoustics: the sub-area 76Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for hydroacoustics and aeroacoustics.
+76Rxx:
+  title: Diffusion and convection
+  topics: MSC2020 subjects
+  description: >-
+    Diffusion, and forced and free convection: the sub-area 76Rxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for diffusion, and forced and free convection.
+76Sxx:
+  title: Flows in porous media; filtration; seepage
+  topics: MSC2020 subjects
+  description: >-
+    Flows in porous media, filtration, and seepage: the sub-area 76Sxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for flows in porous media, filtration, and seepage.
+76Txx:
+  title: Multiphase and multicomponent flows
+  topics: MSC2020 subjects
+  description: >-
+    Multiphase and multicomponent flows: the sub-area 76Txx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for flows of several phases or components: two liquids, a liquid and a
+      gas, dusty gases, suspensions, and granular flows.
+76Uxx:
+  title: Rotating fluids
+  topics: MSC2020 subjects
+  description: >-
+    Rotating fluids, geophysical flows, and Rossby waves: the sub-area 76Uxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for rotating fluids, geophysical flows, and Rossby waves.
+76Vxx:
+  title: Reaction effects in flows
+  topics: MSC2020 subjects
+  description: >-
+    Flows with chemical reactions: the sub-area 76Vxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for flows with chemical reactions.
+76Wxx:
+  title: Magnetohydrodynamics and electrohydrodynamics
+  topics: MSC2020 subjects
+  description: >-
+    Magnetohydrodynamics and electrohydrodynamics: the sub-area 76Wxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for magnetohydrodynamics and electrohydrodynamics.
+76Xxx:
+  title: Ionized gas flow in electromagnetic fields; plasmic flow
+  topics: MSC2020 subjects
+  description: >-
+    Ionized gases in electromagnetic fields, and plasmas: the sub-area 76Xxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for ionized gases in electromagnetic fields, and plasmas.
+76Yxx:
+  title: Quantum hydrodynamics and relativistic hydrodynamics
+  topics: MSC2020 subjects
+  description: >-
+    Quantum and relativistic hydrodynamics: the sub-area 76Yxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for quantum and relativistic hydrodynamics.
+76Zxx:
+  title: Biological fluid mechanics
+  topics: MSC2020 subjects
+  description: >-
+    Fluid mechanics in biology: physiological flows, and propulsion in water and in air: the
+    sub-area 76Zxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for fluid mechanics in biology: physiological flows, and propulsion in
+      water and in air.

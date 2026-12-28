@@ -1,0 +1,35 @@
+# The reading guides of the area 00-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+00-XX:
+  title: General and overarching topics; collections
+  topics: general mathematics, philosophy, and collections
+  description: >-
+    General and overarching topics: mathematics in general, its philosophy, its relation to
+    the arts, and collections: the area 00-XX of MSC2020.
+  about:
+    - >-
+      This area is for works on mathematics as a whole: recreational mathematics and
+      popularization, reference works, lists of open problems, the philosophy and the methods
+      of mathematics, its relations with literature, music, and the arts, and collections of
+      articles.
+    - >-
+      No page of ModernMath is placed in this area: a page is placed by its mathematics, and
+      the codes of this area can only be its secondary codes.
+00Axx:
+  title: General and miscellaneous specific topics
+  topics: MSC2020 subjects
+  description: >-
+    General and miscellaneous specific topics: the sub-area 00Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for mathematics in general: recreational mathematics, popularization,
+      reference works, open problems, the philosophy and the methods of mathematics,
+      mathematics and the arts, and mathematical modelling.
+00Bxx:
+  title: Conference proceedings and collections of articles
+  topics: MSC2020 subjects
+  description: >-
+    Conference proceedings and collections of articles: the sub-area 00Bxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for conference proceedings and collections of articles.
