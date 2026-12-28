@@ -410,4 +410,5 @@ matrices are in Mathlib's linear algebra, in the file `FinTwo.lean` (David Loeff
 the general linear group of $2\times2$ matrices, and the discriminant of a matrix is in
 `Mathlib/LinearAlgebra/Matrix/Charpoly/Disc.lean` (by the same author). The group of isometries, the normal form
 of hyperbolic matrices, and the formulas for the displacement are formalised in Tau Ceti (the Tau Ceti
-contributors), in its files on the upper half-plane in the folder `TauCeti/Analysis/Complex`.
+contributors), in its files on the upper half-plane in the folder `TauCeti/Analysis/Complex`. The normal form of
+parabolic matrices is also in Tau Ceti, in the file `TauCeti/Topology/Compactification/OnePoint/ProjectiveLine.lean`.

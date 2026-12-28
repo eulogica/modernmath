@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, and rotations of the circle."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, ergodic theorems, invariant measures, unique ergodicity, ergodic group actions, measure-preserving actions, flows and semiflows, omega-limit sets, topological transitivity and mixing, expansive maps, topological dynamics, universal minimal flows, symbolic dynamics, fixed points in flows, recurrence, entropy, rotations of the circle, and rotation numbers."
 ---
 
 (sec-about-dynamical-systems)=
@@ -14,14 +14,16 @@ keep it.
 
 * [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): measure-preserving,
   conservative, and ergodic maps, Poincaré recurrence, Birkhoff sums, the mean and the
-  pointwise ergodic theorem, and the classification of measure-preserving actions up to
-  conjugacy and orbit equivalence.
-* [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets of maps
-  and flows, flows of topological groups and minimal flows, the greatest ambit and the
-  universal minimal flow, extreme amenability, the Kechris–Pestov–Todorcevic
-  correspondence, universal minimal flows of many groups, subshifts and subshifts of
-  finite type, strong shift equivalence, tilings of lattice actions, asymptotic
-  dimension, recurrence, and topological entropy.
+  pointwise ergodic theorem, invariant measures of continuous maps, the ergodic
+  decomposition, unique ergodicity, ergodic group actions, and the classification of
+  measure-preserving actions up to conjugacy and orbit equivalence.
+* [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
+  non-wandering points of maps and flows, topological transitivity and mixing, expansive
+  maps, the specification property, flows of topological groups and minimal flows, the
+  greatest ambit and the universal minimal flow, extreme amenability, the
+  Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
+  subshifts and subshifts of finite type, strong shift equivalence, tilings of lattice
+  actions, asymptotic dimension, recurrence, and topological entropy.
 * [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
   flows and semiflows on topological spaces, and fixed points and periodic points of
   maps.
@@ -29,7 +31,8 @@ keep it.
   hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
   hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
 * [37Exx Low-dimensional dynamical systems](https://modernmath.com/msc/37Exx/):
-  rotations of the circle and the three gap theorem.
+  rotations of the circle and the three gap theorem, translation numbers and rotation
+  numbers, homeomorphisms of the circle, and the doubling map.
 * [37Fxx Dynamical systems over complex numbers](https://modernmath.com/msc/37Fxx/): the
   iteration of polynomials and rational maps, Fatou and Julia sets, the Mandelbrot set,
   renormalization, quasiconformal methods, and Kleinian groups as dynamical systems.
@@ -77,9 +80,9 @@ area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#s
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
 except on the pages about topological entropy, on flows and semiflows, on omega-limit sets,
-on full shifts and subshifts, and on fixed points and periodic points, which say so. A flow is a continuous action of a topological
-group on a compact space ({prf:ref}`def-flow`); on the pages about flows and semiflows and about
-omega-limit sets it is, more generally, a continuous action of a topological monoid of times
+on non-wandering points, transitivity, and mixing, on full shifts and subshifts, and on fixed points and periodic points, which say so. A flow is a continuous action of a topological
+group on a compact space ({prf:ref}`def-flow`); on the pages about flows and semiflows,
+omega-limit sets, non-wandering points, transitivity, and mixing it is, more generally, a continuous action of a topological monoid of times
 on a topological space ({prf:ref}`def-topological-flow`). Measures, measurable maps, and the words almost everywhere are
 those of the area [Measure and integration](#sec-about-measure-and-integration);
 the pages on single maps fix the rest of their notation on the page on

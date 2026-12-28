@@ -302,7 +302,8 @@ $h(w)=w$ for all $w\in C_n$. The union of the groups $C_n$ is an infinite subgro
 :::
 
 For example, the rotations of $\mathbb{T}$ by $\pi(\frac15)$ and by $\pi(\frac25)$ are not topologically conjugate, although all forward
-orbits of both maps have five points.
+orbits of both maps have five points. For the circle $\mathbb{T}$ the theorem also follows from the rules for rotation numbers
+({prf:ref}`prop-rules-for-rotation-numbers`(1) and (3)).
 
 :::{prf:example}
 :label: ex-circle-rotations

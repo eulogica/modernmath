@@ -48,13 +48,20 @@
       [pointwise ergodic theorem](37-dynamical-systems/40-pointwise-ergodic-theorem). If the
       map is ergodic, the limit is the mean value of the function over the space.
     - >-
-      The
-      [classification of measure-preserving actions](37-dynamical-systems/01-measure-preserving-classification)
-      of a group is up to conjugacy or, more coarsely, up to orbit equivalence. Some classes
-      have concrete invariants, and Borel reducibility measures the complexity of the others.
-      This sub-area is also for homogeneous flows, cocycles, mixing, entropy, and the
-      relations of ergodic theory with number theory, probability theory, and operator
-      algebras.
+      A continuous map of a nonempty compact Hausdorff space into itself has an
+      [invariant probability measure](37-dynamical-systems/54-invariant-measures-of-continuous-maps).
+      On a standard Borel space every invariant probability measure of a map is a mixture of
+      [ergodic measures](37-dynamical-systems/55-ergodic-measures), and a map with only one
+      invariant probability measure is called
+      [uniquely ergodic](37-dynamical-systems/56-unique-ergodicity). A group that preserves a
+      measure [acts ergodically](37-dynamical-systems/57-ergodic-group-actions) if the space
+      cannot be divided into two invariant sets of positive measure, and the
+      [ergodic decomposition](37-dynamical-systems/58-ergodic-components-of-actions) exists
+      for the actions of countable groups and of Polish groups. The actions that preserve a
+      measure are [classified](37-dynamical-systems/01-measure-preserving-classification) up
+      to conjugacy or orbit equivalence. This sub-area is also for homogeneous flows,
+      cocycles, mixing, entropy, and the relations of ergodic theory with number theory,
+      probability theory, and operator algebras.
   start:
     - heading: Measure-preserving maps
       entries:
@@ -78,8 +85,20 @@
         - entry: 37-dynamical-systems/40-pointwise-ergodic-theorem
           text: The pointwise ergodic theorem
           about: Convergence at almost every point.
-    - heading: Classification
+    - heading: Invariant measures and classification
       entries:
+        - entry: 37-dynamical-systems/54-invariant-measures-of-continuous-maps
+          text: Invariant measures of continuous maps
+          about: They exist on compact spaces, and form a compact convex set.
+        - entry: 37-dynamical-systems/55-ergodic-measures
+          text: Ergodic measures and the ergodic decomposition
+          about: The extreme points among the invariant measures.
+        - entry: 37-dynamical-systems/56-unique-ergodicity
+          text: Unique ergodicity
+          about: One invariant measure, uniform convergence, and equidistribution.
+        - entry: 37-dynamical-systems/57-ergodic-group-actions
+          text: Ergodic group actions
+          about: Translations, dense subgroups, and transitive actions.
         - entry: 37-dynamical-systems/01-measure-preserving-classification
           text: Classification of measure-preserving actions
           about: Up to conjugacy and orbit equivalence.
@@ -91,25 +110,34 @@
     correspondence, subshifts, and entropy, and where to start.
   about:
     - >-
-      A [flow](37-dynamical-systems/02-flows) is a continuous action of a topological group on
+      A [flow](37-dynamical-systems/02-flows) of a topological group is a continuous action on
       a compact space, and it is [minimal](37-dynamical-systems/03-minimal-flows) if every
       orbit is dense. Every topological group has a largest flow with a distinguished point of
       dense orbit, its [greatest ambit](37-dynamical-systems/04-greatest-ambit), and in it
-      lies the [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow).
-    - >-
-      For a locally compact group the universal minimal flow is large, since the group acts on
-      it freely, by [Veech's theorem](37-dynamical-systems/07-veech). For other groups it can
-      be a point, and then the group is
-      [extremely amenable](37-dynamical-systems/06-extreme-amenability). By the
-      [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
+      lies the [universal minimal flow](37-dynamical-systems/05-universal-minimal-flow). A
+      locally compact group acts on it freely, by
+      [Veech's theorem](37-dynamical-systems/07-veech). For other groups it can be a point,
+      and then the group is [extremely amenable](37-dynamical-systems/06-extreme-amenability).
+      By the [Kechris–Pestov–Todorcevic correspondence](37-dynamical-systems/11-kpt), the
       automorphism group of a countable homogeneous structure is extremely amenable exactly
       when its finite substructures have the Ramsey property.
     - >-
-      Other pages treat the [limit sets](37-dynamical-systems/42-omega-limit-sets) of maps and
-      flows, which describe the orbits for large times,
-      [subshifts](37-dynamical-systems/43-subshifts), the closed invariant sets of sequences
-      of symbols, those [of finite type](37-dynamical-systems/44-subshifts-of-finite-type),
-      which are given by finitely many forbidden words,
+      The [limit sets](37-dynamical-systems/42-omega-limit-sets) and the
+      [non-wandering points](37-dynamical-systems/47-non-wandering-points) of a map or a flow
+      describe its orbits for large times. A map is
+      [topologically transitive](37-dynamical-systems/48-topological-transitivity) if every
+      nonempty open set meets every other one after some number of steps, and
+      [mixing](37-dynamical-systems/49-topological-mixing) if it does so after every large
+      number of steps. A bijective map of a metric space is
+      [expansive](37-dynamical-systems/50-expansive-maps) if its powers move any two different
+      points apart by a fixed distance, and a map has the
+      [specification property](37-dynamical-systems/51-specification-property) if any finite
+      number of pieces of orbits can be followed closely by one orbit.
+    - >-
+      Other pages treat [subshifts](37-dynamical-systems/43-subshifts), the closed invariant
+      sets of sequences of symbols, those
+      [of finite type](37-dynamical-systems/44-subshifts-of-finite-type), which are given by
+      finitely many forbidden words,
       [strong shift equivalence](37-dynamical-systems/39-strong-shift-equivalence) of
       matrices, continuous [tilings](37-dynamical-systems/37-rectangular-lattice-tilings) of
       the orbits of lattice actions, sets of
@@ -144,8 +172,14 @@
         - entry: 37-dynamical-systems/19-ea-catalogue
           text: Extremely amenable groups
           about: A catalogue.
-    - heading: Symbolic dynamics and entropy
+    - heading: Orbits, symbolic dynamics, and entropy
       entries:
+        - entry: 37-dynamical-systems/42-omega-limit-sets
+          text: Omega-limit sets
+          about: Where an orbit goes for large times.
+        - entry: 37-dynamical-systems/48-topological-transitivity
+          text: Topological transitivity
+          about: Open sets that meet after some time, and dense orbits.
         - entry: 37-dynamical-systems/43-subshifts
           text: Full shifts and subshifts
           about: Closed invariant sets of sequences of symbols.
@@ -190,22 +224,30 @@
       formalism, geodesic flows, and strange attractors.
 37Exx:
   title: Low-dimensional dynamical systems
-  topics: rotations of the circle and the three gap theorem
+  topics: rotations of the circle, rotation numbers, and the doubling map
   description: >-
-    Low-dimensional dynamical systems in ModernMath: the orbits of the rotations of the
-    circle, and the three gap theorem on the arcs between their points.
+    Low-dimensional dynamical systems in ModernMath: homeomorphisms of the circle and their
+    rotation numbers, the three gap theorem, and the doubling map.
   about:
     - >-
       A [rotation of the circle](37-dynamical-systems/45-circle-rotations) moves every point
       by the same angle. If the angle is a rational multiple of the full turn, every orbit is
-      finite; otherwise every orbit is dense in the circle.
+      finite; otherwise every orbit is dense in the circle. By the
+      [three gap theorem](37-dynamical-systems/46-three-gap-theorem) the first points of an
+      orbit, however many are taken, cut the circle into arcs of at most three different
+      lengths.
     - >-
-      By the [three gap theorem](37-dynamical-systems/46-three-gap-theorem) the first points
-      of an orbit of a rotation, however many are taken, cut the circle into arcs of at most
-      three different lengths.
+      A homeomorphism of the circle that preserves the orientation has a
+      [rotation number](37-dynamical-systems/52-rotation-numbers), the average angle by which
+      it turns the points. It is a rational multiple of the full turn if and only if there is
+      a periodic point. To count full turns, one passes to a map of the line that commutes
+      with the translation by 1, and this map has a
+      [translation number](37-dynamical-systems/61-translation-numbers).
     - >-
-      This sub-area is also for maps of the interval, the circle, and trees, periodic orbits,
-      renormalization, homeomorphisms and flows of surfaces, twist maps, and rotation numbers.
+      The [doubling map](37-dynamical-systems/53-doubling-map) sends every point of the circle
+      to the point at twice its angle, and it acts on the binary expansion of the angle by
+      deleting the first digit. This sub-area is also for maps of the interval and of trees,
+      renormalization, homeomorphisms and flows of surfaces, and twist maps.
 37Fxx:
   title: Dynamical systems over complex numbers
   topics: Julia sets, rational maps, and the Mandelbrot set

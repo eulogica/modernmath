@@ -157,9 +157,7 @@ the metric. On a space that is not compact, the property itself depends on the m
 :::
 
 :::{prf:proof}
-(1) For $z\in\mathbb{R}/\mathbb{Z}$ let $\|z\|=d(z,0)\in[0,\frac12]$, so that $d(x,y)=\|x-y\|$. If $\|z\|\leq\frac14$, then $\|2z\|=2\|z\|$.
-Let $x\neq y$ and $z=x-y$. If $\|2^nz\|\leq\frac14$ held for every $n\in\mathbb{N}$, then $\|2^nz\|=2^n\|z\|$ for every $n$, and these
-numbers are not bounded. So $d(T^n(x),T^n(y))=\|2^nz\|>\frac14$ for some $n$.
+(1) This is the second claim of {prf:ref}`prop-properties-of-the-doubling-map`(2).
 
 (2) For $x\neq y$ the numbers $|T^n(x)-T^n(y)|=2^n|x-y|$ are not bounded. Since $\arctan$ is a homeomorphism of $\mathbb{R}$ onto an open
 interval, the second metric induces the topology of $\mathbb{R}$. Let $\delta>0$. For $n\in\mathbb{Z}$ and $t=2^n$ we have
@@ -806,14 +804,15 @@ quotient of a suspension of a subshift (Theorem 6, p. 187, and Theorem 10, p. 19
 
 The formalisation links on this page point to Tau Ceti, in the directory `TauCeti/Dynamics` (by the Tau Ceti contributors), and to Mathlib
 for the metric on sequences. Mathlib does not define expansive maps. Expansive actions on uniform spaces, expansive permutations and
-positively expansive maps with a given constant, and the results on isometries are in `Expansive.lean`. There the constants are defined for
-pseudometric spaces and for arbitrary real numbers, and the expansiveness of a bijective map is expressed by the action of the cyclic group
-that the map generates. The finite windows are in `Expansive/FiniteWindow.lean`, the expansiveness of subshifts and of the one-sided shift
-is in `SymbolicDynamics/Expansive.lean`, and expansive flows are in `Expansive/Flow.lean`, where rest points occur only in the flow of the
-identity maps. Two general facts are in the directory `TauCeti/Topology`. The one behind {prf:ref}`prop-expansive-constants`(1), on families
-of maps that separate the points of a set, is in `MetricSpace/Pseudo/Basic.lean`, and the one behind {prf:ref}`thm-finite-windows`(1), on
-families of continuous maps of a compact space, is in `UniformSpace/Compact.lean`. The metric of first differences and its uniformity
-({prf:ref}`prop-uniformity-of-first-differences`) are in `Mathlib/Topology/MetricSpace/PiNat.lean` (by Sébastien Gouëzel). Powers, products,
-submonoids with finitely many translates, compact spaces with two metrics or with a homeomorphism
-({prf:ref}`cor-expansive-actions-on-compact-spaces`), homeomorphisms of intervals, the metrizability theorem, periodic points, injective
-positively expansive maps, and the two theorems on factors and conjugates of subshifts are not in these files.
+positively expansive maps with a given constant, and the results on isometries are in `Expansive.lean` (by Claude). There the constants are
+defined for pseudometric spaces and for arbitrary real numbers, and the expansiveness of a bijective map is expressed by the action of the
+cyclic group that the map generates. The finite windows are in `Expansive/FiniteWindow.lean`, the expansiveness of subshifts and of the
+one-sided shift is in `SymbolicDynamics/Expansive.lean` (by Claude), and expansive flows are in `Expansive/Flow.lean`, where rest points
+occur only in the flow of the identity maps. Two general facts are in the directory `TauCeti/Topology`. The one behind
+{prf:ref}`prop-expansive-constants`(1), on families of maps that separate the points of a set, is in `MetricSpace/Pseudo/Basic.lean`, and
+the one behind {prf:ref}`thm-finite-windows`(1), on families of continuous maps of a compact space, is in `UniformSpace/Compact.lean`. The
+metric of first differences and its uniformity ({prf:ref}`prop-uniformity-of-first-differences`) are in
+`Mathlib/Topology/MetricSpace/PiNat.lean` (by Sébastien Gouëzel). Powers, products, submonoids with finitely many translates, compact spaces
+with two metrics or with a homeomorphism ({prf:ref}`cor-expansive-actions-on-compact-spaces`), homeomorphisms of intervals, the
+metrizability theorem, periodic points, injective positively expansive maps, and the two theorems on factors and conjugates of subshifts are
+not in these files.
