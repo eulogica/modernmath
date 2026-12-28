@@ -34,7 +34,9 @@ in it. Permanent tags assigned in this area begin with X.
   boundaries and horns, products and function complexes of simplicial sets, nerves and
   homotopy categories, the geometric realisation, Kan fibrations and anodyne extensions,
   homotopies of simplicial maps, the fundamental groupoid and the homotopy groups of a Kan
-  complex, extra degeneracies and Čech nerves, and the homology of simplicial sets.
+  complex, extra degeneracies and Čech nerves, the homology of simplicial sets, Cartesian
+  closed categories of topological spaces, abstract simplicial complexes, nonsingular
+  simplicial sets and subdivision, and semisimplicial and augmented simplicial objects.
 
 The page on homotopy groups contains the notions that the
 other pages use. The

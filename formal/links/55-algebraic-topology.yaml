@@ -1923,3 +1923,245 @@ thm:nondegenerate-chains:
       For homology and without a simplicial subset. The first three declarations are part (1), and the last one is the last
       statement in part (3).
     checked: 2026-12-28
+
+def:test-space-topology:
+  - decl: [TopologicalSpace.generatedBy, Topology.WithGeneratedByTopology, Topology.IsGeneratedBy]
+    match: definition
+    note: >-
+      The test spaces are given as a family X of spaces, and not as a class. The second declaration is the set Y with the
+      generated topology, and the third one says that Y is generated. Topologies are ordered by inclusion in the reverse way
+      in Mathlib.
+    checked: 2026-12-28
+
+prop:test-space-topology:
+  - decl: [Topology.WithGeneratedByTopology.isOpen_iff, Topology.WithGeneratedByTopology.isClosed_iff, Topology.WithGeneratedByTopology.continuous_from_iff, Topology.WithGeneratedByTopology.continuous_equiv, TopologicalSpace.generatedBy_le, TopologicalSpace.generatedBy_mono, TopologicalSpace.generatedBy_generatedBy, Topology.IsGeneratedBy.isOpen_iff, Topology.IsGeneratedBy.isClosed_iff, Topology.IsGeneratedBy.continuous_iff, Topology.IsGeneratedBy.homeomorph, Topology.IsGeneratedBy.equiv_symm_comp_continuous_iff]
+    match: partial
+    note: >-
+      All parts except part (3), which is stated by instances without a name.
+    checked: 2026-12-28
+
+prop:generated-spaces-constructions:
+  - decl: [Topology.IsGeneratedBy.coinduced, Topology.IsQuotientMap.isGeneratedBy, Quot.isGeneratedBy, Quotient.isGeneratedBy, Sum.isGeneratedBy, Sigma.isGeneratedBy, Topology.IsGeneratedBy.iSup, Topology.IsGeneratedBy.sup, IsOpen.isGeneratedBy, IsClosed.isGeneratedBy, Topology.IsOpenEmbedding.isGeneratedBy, Topology.IsClosedEmbedding.isGeneratedBy]
+    match: same
+    note: >-
+      Parts (1) to (5) in this order. The sums are the sum of two spaces and the sum of a family. The least upper bound of
+      topologies in the order of Mathlib is their intersection. The last two declarations are parts (4) and (5) for
+      embeddings.
+    checked: 2026-12-28
+
+def:generated-continuity:
+  - decl: [Topology.ContinuousGeneratedBy, Topology.ContinuousMapGeneratedBy]
+    match: definition
+    note: >-
+      The second declaration is the type of these maps.
+    checked: 2026-12-28
+
+prop:generated-continuity:
+  - decl: [Continuous.continuousGeneratedBy, Topology.ContinuousGeneratedBy.id, Topology.ContinuousGeneratedBy.comp, Topology.continuousGeneratedBy_iff, Topology.ContinuousGeneratedBy.continuousMap]
+    match: partial
+    note: >-
+      Part (1), the equivalence of the first two conditions in part (2), and part (3).
+    checked: 2026-12-28
+
+thm:generated-spaces-coreflective:
+  - decl: [GeneratedByTopCat, TopCat.toGeneratedByTopCat, GeneratedByTopCat.adj]
+    match: partial
+    note: >-
+      The category of the generated spaces, the functor in part (1), and the adjunction. That the subcategory is
+      coreflective and that it has limits and colimits are instances without a name.
+    checked: 2026-12-28
+
+thm:generated-spaces-localisation:
+  - decl: [ContinuousGeneratedByCat, ContinuousGeneratedByCat.equivalence, ContinuousGeneratedByCat.adj, TopCat.morphismPropertyWithGeneratedByTopologyEquiv]
+    match: partial
+    note: >-
+      The category of all spaces with the maps that are continuous on test spaces, its equivalence with the category of
+      generated spaces, and the class of the maps from Y with the generated topology to Y. That the functors are
+      localisations is stated by instances without a name.
+    checked: 2026-12-28
+
+def:cartesian-closed-category:
+  - decl: [CategoryTheory.MonoidalClosed]
+    match: general
+    note: >-
+      A monoidal category in which every functor A ⊗ - has a right adjoint. For a CartesianMonoidalCategory, where the
+      tensor product is the product, this is the definition here, with the factors in the opposite order.
+    checked: 2026-12-28
+
+prop:cartesian-closed-categories:
+  - decl: [CategoryTheory.cartesianClosedOfEquiv]
+    match: partial
+    note: >-
+      The first assertion of part (3).
+    checked: 2026-12-28
+  - decl: [CategoryTheory.strict_initial]
+    match: related
+    note: >-
+      Every morphism to an initial object of a Cartesian closed category is an isomorphism. This follows from the last
+      statement of part (1).
+    checked: 2026-12-28
+
+def:generated-mapping-space:
+  - decl: [Topology.ContinuousMapGeneratedBy, Topology.ContinuousMapGeneratedBy.precomp, Topology.ContinuousMapGeneratedBy.continuous_precomp, Topology.ContinuousMapGeneratedBy.continuous_iff]
+    match: partial
+    note: >-
+      The set of the maps, the maps f*, and their continuity. The topology is an instance without a name. The last
+      declaration is its universal property.
+    checked: 2026-12-28
+
+lem:generated-currying:
+  - decl: [Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_iff_uncurry, Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_dom_prod_iff, Topology.ContinuousMapGeneratedBy.curryEquiv]
+    match: partial
+    note: >-
+      Parts (2) to (4). The factors of the products are in the opposite order. The test spaces are assumed to be locally
+      compact, and their products are assumed to be generated.
+    checked: 2026-12-28
+
+thm:generated-spaces-cartesian-closed:
+  - decl: [Topology.ContinuousMapGeneratedBy.ev, Topology.ContinuousMapGeneratedBy.postcomp, Topology.ContinuousMapGeneratedBy.curryEquiv]
+    match: partial
+    note: >-
+      The evaluation, the functoriality in Z, and the bijection that shows part (1). That the two categories are Cartesian
+      closed is not stated.
+    checked: 2026-12-28
+
+def:abstract-simplicial-complex:
+  - decl: [PreAbstractSimplicialComplex, AbstractSimplicialComplex]
+    match: partial
+    note: >-
+      Complexes with vertices in a set V and complexes on V. Simplicial maps are not defined. The vertices and the facets
+      are defined for geometric simplicial complexes only.
+    checked: 2026-12-28
+
+ex:abstract-simplicial-complexes:
+  - decl: [Geometry.AbstractSimplicialComplex.ofSimpleGraph]
+    match: partial
+    note: >-
+      The complex of a graph in part (2).
+    checked: 2026-12-28
+
+prop:lattice-simplicial-complexes:
+  - decl: [PreAbstractSimplicialComplex.addSingletons, PreAbstractSimplicialComplex.map, PreAbstractSimplicialComplex.toAbstractSimplicialComplex, AbstractSimplicialComplex.toPreAbstractSimplicialComplex_injective, AbstractSimplicialComplex.toPreAbstractSimplicialComplex_le_iff, AbstractSimplicialComplex.top_toPreAbstractSimplicialComplex]
+    match: partial
+    note: >-
+      The complex with all singletons in part (2), the image of a complex in part (3), and the comparison of the two orders.
+      That the two ordered sets are complete lattices is stated by instances without a name. The remaining statements are
+      not in Mathlib.
+    checked: 2026-12-28
+
+def:geometric-simplicial-complex:
+  - decl: [Geometry.SimplicialComplex, Geometry.SimplicialComplex.space, Geometry.SimplicialComplex.vertices, Geometry.SimplicialComplex.facets]
+    match: definition
+    note: >-
+      The vector space may be a module over any ordered ring.
+    checked: 2026-12-28
+
+prop:geometric-simplicial-complexes:
+  - decl: [Geometry.SimplicialComplex.convexHull_inter_convexHull, Geometry.SimplicialComplex.disjoint_or_exists_inter_eq_convexHull, Geometry.SimplicialComplex.face_subset_face_iff, Geometry.SimplicialComplex.ofAffineIndependent, Geometry.SimplicialComplex.onFinsupp, Geometry.SimplicialComplex.ofSimpleGraph]
+    match: partial
+    note: >-
+      Parts (1), (3), and (4). The last declaration is part (4) for the complex of a graph. The realisation of an abstract
+      complex as a topological space is not defined, and part (2) is not stated.
+    checked: 2026-12-28
+
+def:nonsingular-simplicial-set:
+  - decl: [SSet.Nonsingular]
+    match: definition
+    checked: 2026-12-28
+
+prop:nonsingular-criteria:
+  - decl: [SSet.nonDegenerate_δ, SSet.Nonsingular.δ_injective, SSet.Nonsingular.injective_map, SSet.Nonsingular.iso, SSet.N.existsUnique_of_le]
+    match: partial
+    note: >-
+      Parts (2) and (3), where part (2) is stated for faces and not for all injective maps.
+    checked: 2026-12-28
+
+prop:nonsingular-permanence:
+  - decl: [SSet.Nonsingular.of_mono, SSet.Nonsingular.of_iso]
+    match: partial
+    note: >-
+      Part (1). The last statement of part (1), and part (4) for nerves, standard simplices, and products of two standard
+      simplices, are instances without a name.
+    checked: 2026-12-28
+
+prop:nonsingular-colimit:
+  - decl: [SSet.N.monoOfLE, SSet.N.map_monoOfLE, SSet.N.monoOfLE_eq_iff, SSet.N.monoOfLE_comp, SSet.N.toSemiSimplexCategory, SSet.functorN', SSet.functorN'Iso, SSet.coconeN', SSet.isColimitCoconeN']
+    match: same
+    note: >-
+      The maps θ, the functor, and the colimit cocone.
+    checked: 2026-12-28
+
+def:simplicial-subdivision:
+  - decl: [SimplexCategory.sd, SSet.sd, SSet.ex]
+    match: partial
+    note: >-
+      The subdivision of the standard simplices, the subdivision functor, and its right adjoint. The subdivision functor is
+      defined as a left Kan extension, and not by classes of pairs. The last vertex map is not defined.
+    checked: 2026-12-28
+
+thm:subdivision-adjunction:
+  - decl: [SSet.sdExAdjunction, SSet.stdSimplex.sdIso]
+    match: partial
+    note: >-
+      The adjunction in part (1), and part (2).
+    checked: 2026-12-28
+
+thm:simplex-category-presentation:
+  - decl: [SimplexCategoryGenRel, SimplexCategoryGenRel.toSimplexCategory, SimplexCategoryGenRel.exists_P_σ_P_δ_factorization, SimplexCategoryGenRel.exists_normal_form_P_σ, SimplexCategoryGenRel.IsAdmissible, SimplexCategoryGenRel.standardσ]
+    match: partial
+    note: >-
+      The category that is presented by the cofaces, the codegeneracies, and the simplicial identities, and its functor to
+      the simplex category. In this category every morphism is a composite of codegeneracies followed by cofaces, and every
+      composite of codegeneracies has a normal form. That the functor is an equivalence is not stated.
+    checked: 2026-12-28
+
+prop:monotone-maps-to-the-interval:
+  - decl: [SimplexCategory.toMk₁, SimplexCategory.toMk₁_injective, SimplexCategory.toMk₁_surjective, SimplexCategory.toMk₁Equiv, SimplexCategory.δ_comp_toMk₁_of_le, SimplexCategory.δ_comp_toMk₁_of_lt, SimplexCategory.σ_comp_toMk₁_of_le, SimplexCategory.σ_comp_toMk₁_of_lt]
+    match: same
+    note: >-
+      The map called κ_i here is toMk₁ i.
+    checked: 2026-12-28
+
+def:semisimplicial-object:
+  - decl: [SemiSimplexCategory, SemiSimplexCategory.toSimplexCategory, SemiSimplexCategory.homOfMono]
+    match: partial
+    note: >-
+      The category of the injective monotone maps, its functor to the simplex category, and the morphisms that belong to
+      monomorphisms. Semisimplicial objects are not defined.
+    checked: 2026-12-28
+
+def:augmented-simplex-category:
+  - decl: [AugmentedSimplexCategory, AugmentedSimplexCategory.inclusion]
+    match: definition
+    note: >-
+      The category is obtained from the simplex category by adding an initial object.
+    checked: 2026-12-28
+
+prop:augmented-objects-as-functors:
+  - decl: [AugmentedSimplexCategory.equivAugmentedSimplicialObject, AugmentedSimplexCategory.equivAugmentedCosimplicialObject]
+    match: same
+    note: >-
+      Stated as an equivalence of categories. The second declaration is the dual result.
+    checked: 2026-12-28
+
+def:ordinal-sum:
+  - decl: [AugmentedSimplexCategory.tensorObj, AugmentedSimplexCategory.tensorHom, AugmentedSimplexCategory.inl, AugmentedSimplexCategory.inr]
+    match: definition
+    note: >-
+      The maps called λ and ρ here are inl and inr.
+    checked: 2026-12-28
+
+prop:ordinal-sum:
+  - decl: [AugmentedSimplexCategory.tensorObj_hom_ext, AugmentedSimplexCategory.tensorHom_comp_tensorHom, AugmentedSimplexCategory.tensor_id, AugmentedSimplexCategory.inl_comp_tensorHom, AugmentedSimplexCategory.inr_comp_tensorHom, AugmentedSimplexCategory.associator]
+    match: partial
+    note: >-
+      The functoriality in part (1), and the first statement of part (2). The monoidal structure is an instance without a
+      name. Its associativity isomorphisms are given explicitly, and it is not stated that they are identities.
+    checked: 2026-12-28
+
+prop:colimit-of-a-simplicial-object:
+  - decl: [SimplexCategory.Truncated.initial_inclusion, SimplexCategory.Truncated.initial_incl]
+    match: partial
+    note: >-
+      The first statement of part (1).
+    checked: 2026-12-28

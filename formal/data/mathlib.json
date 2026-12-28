@@ -307,6 +307,38 @@
    "start": 191,
    "kind": "theorem"
   },
+  "AbstractSimplicialComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 157,
+   "end": 159,
+   "start": 153,
+   "kind": "structure"
+  },
+  "AbstractSimplicialComplex.toPreAbstractSimplicialComplex_injective": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 217,
+   "end": 219,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "AbstractSimplicialComplex.toPreAbstractSimplicialComplex_le_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 222,
+   "end": 224,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "AbstractSimplicialComplex.top_toPreAbstractSimplicialComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 259,
+   "end": 261,
+   "start": 259,
+   "kind": "lemma"
+  },
   "Acc.cutExpand": {
    "file": "Mathlib/Logic/Hydra.lean",
    "module": "Mathlib.Logic.Hydra",
@@ -3943,6 +3975,118 @@
    "line": 499,
    "end": 509,
    "start": 495,
+   "kind": "theorem"
+  },
+  "AugmentedSimplexCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Basic",
+   "line": 35,
+   "end": 35,
+   "start": 33,
+   "kind": "abbrev"
+  },
+  "AugmentedSimplexCategory.associator": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 99,
+   "end": 111,
+   "start": 98,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.equivAugmentedCosimplicialObject": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Basic",
+   "line": 54,
+   "end": 56,
+   "start": 51,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.equivAugmentedSimplicialObject": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 94,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.inclusion": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Basic",
+   "line": 43,
+   "end": 43,
+   "start": 41,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.inl": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 159,
+   "end": 160,
+   "start": 157,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.inl_comp_tensorHom": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 227,
+   "end": 249,
+   "start": 226,
+   "kind": "lemma"
+  },
+  "AugmentedSimplexCategory.inr": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 164,
+   "end": 165,
+   "start": 162,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.inr_comp_tensorHom": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 253,
+   "end": 276,
+   "start": 252,
+   "kind": "lemma"
+  },
+  "AugmentedSimplexCategory.tensorHom": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 81,
+   "end": 93,
+   "start": 80,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.tensorHom_comp_tensorHom": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 342,
+   "end": 345,
+   "start": 342,
+   "kind": "theorem"
+  },
+  "AugmentedSimplexCategory.tensorObj": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 55,
+   "end": 59,
+   "start": 54,
+   "kind": "def"
+  },
+  "AugmentedSimplexCategory.tensorObj_hom_ext": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 195,
+   "end": 223,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "AugmentedSimplexCategory.tensor_id": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Monoidal.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal",
+   "line": 347,
+   "end": 352,
+   "start": 347,
    "kind": "theorem"
   },
   "BaireMeasurableSet": {
@@ -13198,6 +13342,14 @@
    "start": 788,
    "kind": "def"
   },
+  "CategoryTheory.MonoidalClosed": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Closed.Basic",
+   "line": 47,
+   "end": 48,
+   "start": 46,
+   "kind": "class"
+  },
   "CategoryTheory.MorphismProperty.FunctorialFactorizationData": {
    "file": "Mathlib/CategoryTheory/MorphismProperty/Factorization.lean",
    "module": "Mathlib.CategoryTheory.MorphismProperty.Factorization",
@@ -16143,6 +16295,14 @@
    "start": 113,
    "kind": "theorem"
   },
+  "CategoryTheory.cartesianClosedOfEquiv": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Cartesian.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Closed.Cartesian",
+   "line": 137,
+   "end": 139,
+   "start": 131,
+   "kind": "def"
+  },
   "CategoryTheory.coyoneda": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -16784,6 +16944,14 @@
    "line": 187,
    "end": 190,
    "start": 187,
+   "kind": "theorem"
+  },
+  "CategoryTheory.strict_initial": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Closed/Cartesian.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Closed.Cartesian",
+   "line": 105,
+   "end": 110,
+   "start": 100,
    "kind": "theorem"
   },
   "CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts": {
@@ -22185,6 +22353,14 @@
    "start": 303,
    "kind": "lemma"
   },
+  "Continuous.continuousGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.ContinuousMapGeneratedBy",
+   "line": 82,
+   "end": 85,
+   "start": 82,
+   "kind": "lemma"
+  },
   "Continuous.curry_left": {
    "file": "Mathlib/Topology/Constructions/SumProd.lean",
    "module": "Mathlib.Topology.Constructions.SumProd",
@@ -22788,6 +22964,30 @@
    "end": 660,
    "start": 655,
    "kind": "theorem"
+  },
+  "ContinuousGeneratedByCat": {
+   "file": "Mathlib/Topology/Convenient/Category.lean",
+   "module": "Mathlib.Topology.Convenient.Category",
+   "line": 90,
+   "end": 95,
+   "start": 86,
+   "kind": "structure"
+  },
+  "ContinuousGeneratedByCat.adj": {
+   "file": "Mathlib/Topology/Convenient/Category.lean",
+   "module": "Mathlib.Topology.Convenient.Category",
+   "line": 203,
+   "end": 205,
+   "start": 201,
+   "kind": "def"
+  },
+  "ContinuousGeneratedByCat.equivalence": {
+   "file": "Mathlib/Topology/Convenient/Category.lean",
+   "module": "Mathlib.Topology.Convenient.Category",
+   "line": 260,
+   "end": 264,
+   "start": 258,
+   "kind": "def"
   },
   "ContinuousInf": {
    "file": "Mathlib/Topology/Order/Lattice.lean",
@@ -41107,6 +41307,110 @@
    "start": 351,
    "kind": "instance"
   },
+  "GeneratedByTopCat": {
+   "file": "Mathlib/Topology/Convenient/Category.lean",
+   "module": "Mathlib.Topology.Convenient.Category",
+   "line": 52,
+   "end": 52,
+   "start": 51,
+   "kind": "abbrev"
+  },
+  "GeneratedByTopCat.adj": {
+   "file": "Mathlib/Topology/Convenient/Category.lean",
+   "module": "Mathlib.Topology.Convenient.Category",
+   "line": 297,
+   "end": 299,
+   "start": 292,
+   "kind": "def"
+  },
+  "Geometry.AbstractSimplicialComplex.ofSimpleGraph": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.AffineIndependentUnion",
+   "line": 44,
+   "end": 60,
+   "start": 40,
+   "kind": "def"
+  },
+  "Geometry.SimplicialComplex": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 59,
+   "end": 63,
+   "start": 54,
+   "kind": "structure"
+  },
+  "Geometry.SimplicialComplex.convexHull_inter_convexHull": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 90,
+   "end": 94,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "Geometry.SimplicialComplex.disjoint_or_exists_inter_eq_convexHull": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 102,
+   "end": 110,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "Geometry.SimplicialComplex.face_subset_face_iff": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 163,
+   "end": 169,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "Geometry.SimplicialComplex.facets": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 175,
+   "end": 176,
+   "start": 174,
+   "kind": "def"
+  },
+  "Geometry.SimplicialComplex.ofAffineIndependent": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.AffineIndependentUnion",
+   "line": 70,
+   "end": 84,
+   "start": 66,
+   "kind": "def"
+  },
+  "Geometry.SimplicialComplex.ofSimpleGraph": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.AffineIndependentUnion",
+   "line": 107,
+   "end": 111,
+   "start": 102,
+   "kind": "def"
+  },
+  "Geometry.SimplicialComplex.onFinsupp": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/AffineIndependentUnion.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.AffineIndependentUnion",
+   "line": 90,
+   "end": 100,
+   "start": 86,
+   "kind": "def"
+  },
+  "Geometry.SimplicialComplex.space": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 77,
+   "end": 78,
+   "start": 76,
+   "kind": "def"
+  },
+  "Geometry.SimplicialComplex.vertices": {
+   "file": "Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SimplicialComplex.Basic",
+   "line": 139,
+   "end": 140,
+   "start": 138,
+   "kind": "def"
+  },
   "GradedAlgHom": {
    "file": "Mathlib/RingTheory/GradedAlgebra/AlgHom.lean",
    "module": "Mathlib.RingTheory.GradedAlgebra.AlgHom",
@@ -49699,6 +50003,14 @@
    "start": 81,
    "kind": "theorem"
   },
+  "IsClosed.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/OpenClosed.lean",
+   "module": "Mathlib.Topology.Convenient.OpenClosed",
+   "line": 69,
+   "end": 87,
+   "start": 69,
+   "kind": "lemma"
+  },
   "IsClosed.isGδ": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
    "module": "Mathlib.Topology.Separation.GDelta",
@@ -54403,6 +54715,14 @@
    "end": 197,
    "start": 193,
    "kind": "theorem"
+  },
+  "IsOpen.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/OpenClosed.lean",
+   "module": "Mathlib.Topology.Convenient.OpenClosed",
+   "line": 36,
+   "end": 54,
+   "start": 36,
+   "kind": "lemma"
   },
   "IsOpen.isGδ": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -96587,6 +96907,38 @@
    "start": 333,
    "kind": "def"
   },
+  "PreAbstractSimplicialComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 54,
+   "end": 59,
+   "start": 50,
+   "kind": "structure"
+  },
+  "PreAbstractSimplicialComplex.addSingletons": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 170,
+   "end": 181,
+   "start": 168,
+   "kind": "def"
+  },
+  "PreAbstractSimplicialComplex.map": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 138,
+   "end": 148,
+   "start": 134,
+   "kind": "def"
+  },
+  "PreAbstractSimplicialComplex.toAbstractSimplicialComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialComplex.Basic",
+   "line": 163,
+   "end": 166,
+   "start": 161,
+   "kind": "def"
+  },
   "PreErgodic": {
    "file": "Mathlib/Dynamics/Ergodic/Ergodic.lean",
    "module": "Mathlib.Dynamics.Ergodic.Ergodic",
@@ -102732,6 +103084,14 @@
    "start": 66,
    "kind": "def"
   },
+  "Quot.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 258,
+   "end": 260,
+   "start": 257,
+   "kind": "instance"
+  },
   "Quotient.compactSpace": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -102762,6 +103122,14 @@
    "line": 248,
    "end": 250,
    "start": 247,
+   "kind": "instance"
+  },
+  "Quotient.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 263,
+   "end": 265,
+   "start": 262,
    "kind": "instance"
   },
   "Quotient.lindelofSpace": {
@@ -106845,6 +107213,102 @@
    "start": 105,
    "kind": "def"
   },
+  "SSet.N.existsUnique_of_le": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 140,
+   "end": 145,
+   "start": 140,
+   "kind": "lemma"
+  },
+  "SSet.N.map_monoOfLE": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 157,
+   "end": 158,
+   "start": 156,
+   "kind": "lemma"
+  },
+  "SSet.N.monoOfLE": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 150,
+   "end": 151,
+   "start": 147,
+   "kind": "def"
+  },
+  "SSet.N.monoOfLE_comp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 177,
+   "end": 180,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "SSet.N.monoOfLE_eq_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 166,
+   "end": 169,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "SSet.N.toSemiSimplexCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.NonsingularColimit",
+   "line": 46,
+   "end": 50,
+   "start": 42,
+   "kind": "def"
+  },
+  "SSet.Nonsingular": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 48,
+   "end": 49,
+   "start": 44,
+   "kind": "class"
+  },
+  "SSet.Nonsingular.injective_map": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 109,
+   "end": 118,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "SSet.Nonsingular.iso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 129,
+   "end": 133,
+   "start": 126,
+   "kind": "def"
+  },
+  "SSet.Nonsingular.of_iso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 67,
+   "end": 68,
+   "start": 67,
+   "kind": "lemma"
+  },
+  "SSet.Nonsingular.of_mono": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 58,
+   "end": 65,
+   "start": 57,
+   "kind": "lemma"
+  },
+  "SSet.Nonsingular.δ_injective": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 101,
+   "end": 107,
+   "start": 101,
+   "kind": "lemma"
+  },
   "SSet.OneTruncation₂.HoRel₂": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat",
@@ -107549,6 +108013,14 @@
    "start": 66,
    "kind": "abbrev"
   },
+  "SSet.coconeN'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.NonsingularColimit",
+   "line": 68,
+   "end": 71,
+   "start": 65,
+   "kind": "def"
+  },
   "SSet.coherentIso": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.CoherentIso",
@@ -107613,6 +108085,14 @@
    "start": 101,
    "kind": "lemma"
   },
+  "SSet.ex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subdivision",
+   "line": 51,
+   "end": 52,
+   "start": 50,
+   "kind": "def"
+  },
   "SSet.exists_nonDegenerate": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
@@ -107676,6 +108156,22 @@
    "end": 104,
    "start": 99,
    "kind": "lemma"
+  },
+  "SSet.functorN'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.NonsingularColimit",
+   "line": 55,
+   "end": 56,
+   "start": 54,
+   "kind": "abbrev"
+  },
+  "SSet.functorN'Iso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.NonsingularColimit",
+   "line": 61,
+   "end": 63,
+   "start": 60,
+   "kind": "def"
   },
   "SSet.hasDimensionLE_prod": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/FiniteProd.lean",
@@ -107957,6 +108453,14 @@
    "start": 94,
    "kind": "def"
   },
+  "SSet.isColimitCoconeN'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonsingularColimit.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.NonsingularColimit",
+   "line": 75,
+   "end": 77,
+   "start": 73,
+   "kind": "def"
+  },
   "SSet.isColimitCofanNormalizedChainComplex": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
@@ -108059,6 +108563,14 @@
    "line": 56,
    "end": 57,
    "start": 55,
+   "kind": "lemma"
+  },
+  "SSet.nonDegenerate_δ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Nonsingular.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Nonsingular",
+   "line": 91,
+   "end": 99,
+   "start": 90,
    "kind": "lemma"
   },
   "SSet.normalizedChainComplex": {
@@ -108341,6 +108853,22 @@
    "start": 131,
    "kind": "lemma"
   },
+  "SSet.sd": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subdivision",
+   "line": 47,
+   "end": 48,
+   "start": 45,
+   "kind": "def"
+  },
+  "SSet.sdExAdjunction": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subdivision",
+   "line": 56,
+   "end": 58,
+   "start": 54,
+   "kind": "def"
+  },
   "SSet.skeleton": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
@@ -108515,6 +109043,14 @@
    "line": 806,
    "end": 816,
    "start": 804,
+   "kind": "def"
+  },
+  "SSet.stdSimplex.sdIso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subdivision",
+   "line": 68,
+   "end": 69,
+   "start": 66,
    "kind": "def"
   },
   "SSet.stdSimplex.subcomplex_hasDimensionLT_of_neq_top": {
@@ -108940,6 +109476,30 @@
    "end": 739,
    "start": 731,
    "kind": "instance"
+  },
+  "SemiSimplexCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/SemiSimplexCategory.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.SemiSimplexCategory",
+   "line": 33,
+   "end": 37,
+   "start": 27,
+   "kind": "structure"
+  },
+  "SemiSimplexCategory.homOfMono": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/SemiSimplexCategory.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.SemiSimplexCategory",
+   "line": 100,
+   "end": 104,
+   "start": 98,
+   "kind": "def"
+  },
+  "SemiSimplexCategory.toSimplexCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/SemiSimplexCategory.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.SemiSimplexCategory",
+   "line": 76,
+   "end": 78,
+   "start": 75,
+   "kind": "def"
   },
   "SemiconjBy.star_right": {
    "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
@@ -110603,6 +111163,14 @@
    "end": 51,
    "start": 42,
    "kind": "theorem"
+  },
+  "Sigma.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 273,
+   "end": 275,
+   "start": 272,
+   "kind": "instance"
   },
   "Sigma.locallyPathConnectedSpace": {
    "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
@@ -113533,6 +114101,22 @@
    "start": 69,
    "kind": "def"
   },
+  "SimplexCategory.Truncated.initial_incl": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Truncated.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Truncated",
+   "line": 54,
+   "end": 57,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "SimplexCategory.Truncated.initial_inclusion": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/Truncated.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.Truncated",
+   "line": 31,
+   "end": 50,
+   "start": 29,
+   "kind": "instance"
+  },
   "SimplexCategory.epi_iff_surjective": {
    "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
@@ -113605,6 +114189,14 @@
    "start": 40,
    "kind": "def"
   },
+  "SimplexCategory.sd": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Subdivision.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Subdivision",
+   "line": 40,
+   "end": 41,
+   "start": 37,
+   "kind": "def"
+  },
   "SimplexCategory.smallCategory": {
    "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
    "module": "Mathlib.AlgebraicTopology.SimplexCategory.Defs",
@@ -113612,6 +114204,38 @@
    "end": 119,
    "start": 116,
    "kind": "instance"
+  },
+  "SimplexCategory.toMk₁": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 34,
+   "end": 39,
+   "start": 31,
+   "kind": "def"
+  },
+  "SimplexCategory.toMk₁Equiv": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 157,
+   "end": 158,
+   "start": 153,
+   "kind": "def"
+  },
+  "SimplexCategory.toMk₁_injective": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 111,
+   "end": 116,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "SimplexCategory.toMk₁_surjective": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 118,
+   "end": 148,
+   "start": 118,
+   "kind": "lemma"
   },
   "SimplexCategory.toTop": {
    "file": "Mathlib/AlgebraicTopology/TopologicalSimplex.lean",
@@ -113645,12 +114269,92 @@
    "start": 233,
    "kind": "def"
   },
+  "SimplexCategory.δ_comp_toMk₁_of_le": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 66,
+   "end": 75,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "SimplexCategory.δ_comp_toMk₁_of_lt": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 77,
+   "end": 83,
+   "start": 77,
+   "kind": "lemma"
+  },
   "SimplexCategory.σ": {
    "file": "Mathlib/AlgebraicTopology/SimplexCategory/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.SimplexCategory.Basic",
    "line": 238,
    "end": 239,
    "start": 237,
+   "kind": "def"
+  },
+  "SimplexCategory.σ_comp_toMk₁_of_le": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 85,
+   "end": 95,
+   "start": 85,
+   "kind": "lemma"
+  },
+  "SimplexCategory.σ_comp_toMk₁_of_lt": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/ToMkOne.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne",
+   "line": 97,
+   "end": 109,
+   "start": 97,
+   "kind": "lemma"
+  },
+  "SimplexCategoryGenRel": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.GeneratorsRelations.Basic",
+   "line": 76,
+   "end": 77,
+   "start": 74,
+   "kind": "def"
+  },
+  "SimplexCategoryGenRel.IsAdmissible": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/NormalForms.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.GeneratorsRelations.NormalForms",
+   "line": 59,
+   "end": 63,
+   "start": 52,
+   "kind": "inductive"
+  },
+  "SimplexCategoryGenRel.exists_P_σ_P_δ_factorization": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/EpiMono.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.GeneratorsRelations.EpiMono",
+   "line": 171,
+   "end": 200,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "SimplexCategoryGenRel.exists_normal_form_P_σ": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/NormalForms.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.GeneratorsRelations.NormalForms",
+   "line": 289,
+   "end": 311,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "SimplexCategoryGenRel.standardσ": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/NormalForms.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.GeneratorsRelations.NormalForms",
+   "line": 186,
+   "end": 189,
+   "start": 183,
+   "kind": "def"
+  },
+  "SimplexCategoryGenRel.toSimplexCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplexCategory/GeneratorsRelations/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplexCategory.GeneratorsRelations.Basic",
+   "line": 251,
+   "end": 264,
+   "start": 249,
    "kind": "def"
   },
   "SimplyConnectedSpace": {
@@ -117381,6 +118085,14 @@
    "start": 63,
    "kind": "theorem"
   },
+  "Sum.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 268,
+   "end": 270,
+   "start": 267,
+   "kind": "instance"
+  },
   "Sum.locallyPathConnectedSpace": {
    "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
    "module": "Mathlib.Topology.Connected.LocallyPathConnected",
@@ -119925,12 +120637,28 @@
    "start": 42,
    "kind": "lemma"
   },
+  "TopCat.morphismPropertyWithGeneratedByTopologyEquiv": {
+   "file": "Mathlib/Topology/Convenient/Localization.lean",
+   "module": "Mathlib.Topology.Convenient.Localization",
+   "line": 42,
+   "end": 43,
+   "start": 39,
+   "kind": "def"
+  },
   "TopCat.singularHomology₀Iso": {
    "file": "Mathlib/AlgebraicTopology/SingularHomology/HomologyZero.lean",
    "module": "Mathlib.AlgebraicTopology.SingularHomology.HomologyZero",
    "line": 38,
    "end": 41,
    "start": 36,
+   "kind": "def"
+  },
+  "TopCat.toGeneratedByTopCat": {
+   "file": "Mathlib/Topology/Convenient/Category.lean",
+   "module": "Mathlib.Topology.Convenient.Category",
+   "line": 277,
+   "end": 278,
+   "start": 276,
    "kind": "def"
   },
   "TopCat.toSSet": {
@@ -121422,6 +122150,38 @@
    "start": 68,
    "kind": "def"
   },
+  "TopologicalSpace.generatedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 52,
+   "end": 53,
+   "start": 48,
+   "kind": "def"
+  },
+  "TopologicalSpace.generatedBy_generatedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 277,
+   "end": 279,
+   "start": 277,
+   "kind": "lemma"
+  },
+  "TopologicalSpace.generatedBy_le": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 118,
+   "end": 119,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "TopologicalSpace.generatedBy_mono": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 122,
+   "end": 124,
+   "start": 122,
+   "kind": "lemma"
+  },
   "TopologicalSpace.induced": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -121848,6 +122608,110 @@
    "start": 1116,
    "kind": "instance"
   },
+  "Topology.ContinuousGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.ContinuousMapGeneratedBy",
+   "line": 40,
+   "end": 41,
+   "start": 36,
+   "kind": "def"
+  },
+  "Topology.ContinuousGeneratedBy.comp": {
+   "file": "Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.ContinuousMapGeneratedBy",
+   "line": 74,
+   "end": 78,
+   "start": 74,
+   "kind": "lemma"
+  },
+  "Topology.ContinuousGeneratedBy.continuousMap": {
+   "file": "Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.ContinuousMapGeneratedBy",
+   "line": 57,
+   "end": 61,
+   "start": 55,
+   "kind": "def"
+  },
+  "Topology.ContinuousGeneratedBy.id": {
+   "file": "Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.ContinuousMapGeneratedBy",
+   "line": 70,
+   "end": 72,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "Topology.ContinuousMapGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.ContinuousMapGeneratedBy",
+   "line": 92,
+   "end": 95,
+   "start": 90,
+   "kind": "structure"
+  },
+  "Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_dom_prod_iff": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 75,
+   "end": 90,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "Topology.ContinuousMapGeneratedBy.continuousGeneratedBy_iff_uncurry": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 64,
+   "end": 73,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "Topology.ContinuousMapGeneratedBy.continuous_iff": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 55,
+   "end": 57,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "Topology.ContinuousMapGeneratedBy.continuous_precomp": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 60,
+   "end": 62,
+   "start": 59,
+   "kind": "lemma"
+  },
+  "Topology.ContinuousMapGeneratedBy.curryEquiv": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 96,
+   "end": 108,
+   "start": 94,
+   "kind": "def"
+  },
+  "Topology.ContinuousMapGeneratedBy.ev": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 120,
+   "end": 121,
+   "start": 119,
+   "kind": "def"
+  },
+  "Topology.ContinuousMapGeneratedBy.postcomp": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 130,
+   "end": 133,
+   "start": 127,
+   "kind": "def"
+  },
+  "Topology.ContinuousMapGeneratedBy.precomp": {
+   "file": "Mathlib/Topology/Convenient/HomSpace.lean",
+   "module": "Mathlib.Topology.Convenient.HomSpace",
+   "line": 45,
+   "end": 46,
+   "start": 42,
+   "kind": "def"
+  },
   "Topology.IsClosedEmbedding": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -121935,6 +122799,14 @@
    "end": 1020,
    "start": 1017,
    "kind": "theorem"
+  },
+  "Topology.IsClosedEmbedding.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/OpenClosed.lean",
+   "module": "Mathlib.Topology.Convenient.OpenClosed",
+   "line": 89,
+   "end": 94,
+   "start": 89,
+   "kind": "lemma"
   },
   "Topology.IsClosedEmbedding.isLindelof_preimage": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -122479,6 +123351,78 @@
    "start": 191,
    "kind": "lemma"
   },
+  "Topology.IsGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 134,
+   "end": 135,
+   "start": 129,
+   "kind": "class"
+  },
+  "Topology.IsGeneratedBy.coinduced": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 230,
+   "end": 234,
+   "start": 229,
+   "kind": "lemma"
+  },
+  "Topology.IsGeneratedBy.continuous_iff": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 187,
+   "end": 191,
+   "start": 187,
+   "kind": "lemma"
+  },
+  "Topology.IsGeneratedBy.equiv_symm_comp_continuous_iff": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 193,
+   "end": 201,
+   "start": 193,
+   "kind": "lemma"
+  },
+  "Topology.IsGeneratedBy.homeomorph": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 162,
+   "end": 165,
+   "start": 161,
+   "kind": "def"
+  },
+  "Topology.IsGeneratedBy.iSup": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 237,
+   "end": 240,
+   "start": 236,
+   "kind": "lemma"
+  },
+  "Topology.IsGeneratedBy.isClosed_iff": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 182,
+   "end": 185,
+   "start": 182,
+   "kind": "lemma"
+  },
+  "Topology.IsGeneratedBy.isOpen_iff": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 177,
+   "end": 180,
+   "start": 177,
+   "kind": "lemma"
+  },
+  "Topology.IsGeneratedBy.sup": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 243,
+   "end": 247,
+   "start": 242,
+   "kind": "lemma"
+  },
   "Topology.IsInducing": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -122946,6 +123890,14 @@
    "start": 798,
    "kind": "lemma"
   },
+  "Topology.IsOpenEmbedding.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/OpenClosed.lean",
+   "module": "Mathlib.Topology.Convenient.OpenClosed",
+   "line": 56,
+   "end": 61,
+   "start": 56,
+   "kind": "lemma"
+  },
   "Topology.IsOpenEmbedding.isLocalHomeomorph": {
    "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
    "module": "Mathlib.Topology.IsLocalHomeomorph",
@@ -123113,6 +124065,14 @@
    "end": 476,
    "start": 462,
    "kind": "def"
+  },
+  "Topology.IsQuotientMap.isGeneratedBy": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 251,
+   "end": 253,
+   "start": 251,
+   "kind": "lemma"
   },
   "Topology.IsQuotientMap.isQuotientCoveringMap_of_isDiscrete_ker_monoidHom": {
    "file": "Mathlib/Topology/Covering/Quotient.lean",
@@ -123841,6 +124801,54 @@
    "end": 195,
    "start": 183,
    "kind": "def"
+  },
+  "Topology.WithGeneratedByTopology": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 71,
+   "end": 72,
+   "start": 68,
+   "kind": "def"
+  },
+  "Topology.WithGeneratedByTopology.continuous_equiv": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 106,
+   "end": 111,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "Topology.WithGeneratedByTopology.continuous_from_iff": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 99,
+   "end": 103,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "Topology.WithGeneratedByTopology.isClosed_iff": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 94,
+   "end": 96,
+   "start": 94,
+   "kind": "lemma"
+  },
+  "Topology.WithGeneratedByTopology.isOpen_iff": {
+   "file": "Mathlib/Topology/Convenient/GeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.GeneratedBy",
+   "line": 89,
+   "end": 91,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "Topology.continuousGeneratedBy_iff": {
+   "file": "Mathlib/Topology/Convenient/ContinuousMapGeneratedBy.lean",
+   "module": "Mathlib.Topology.Convenient.ContinuousMapGeneratedBy",
+   "line": 47,
+   "end": 53,
+   "start": 47,
+   "kind": "lemma"
   },
   "Topology.instIsLowerProd": {
    "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
