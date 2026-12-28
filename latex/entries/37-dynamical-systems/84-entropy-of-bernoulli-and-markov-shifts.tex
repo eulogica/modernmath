@@ -15,10 +15,9 @@ This page contains, as its main results, the entropy of the Bernoulli shifts wit
 (Theorem~\ref{thm:entropy-of-bernoulli-shifts-with-arbitrary-base}); the existence of Bernoulli shifts that are not isomorphic although
 their Koopman operators are unitarily equivalent (Corollary~\ref{cor:nonisomorphic-bernoulli-shifts}); the entropy of the Markov shifts with
 finitely many letters (Theorem~\ref{thm:measure-entropy-of-markov-shifts}) and with countably many letters, if the stationary distribution
-has finite entropy (Theorem~\ref{thm:entropy-of-markov-shifts-with-countably-many-letters}); the Perron--Frobenius theorem for irreducible
-matrices (Theorem~\ref{thm:perron-frobenius-for-irreducible-matrices}); the entropy of the Parry measure of an irreducible matrix with
-entries $0$ and $1$, which is the logarithm of the spectral radius (Theorem~\ref{thm:entropy-of-the-parry-measure}); and the theorem that no
-invariant probability measure of the topological Markov shift has a larger entropy
+has finite entropy (Theorem~\ref{thm:entropy-of-markov-shifts-with-countably-many-letters}); the entropy of the Parry measure of an
+irreducible matrix with entries $0$ and $1$, which is the logarithm of the spectral radius (Theorem~\ref{thm:entropy-of-the-parry-measure});
+and the theorem that no invariant probability measure of the topological Markov shift has a larger entropy
 (Corollary~\ref{cor:largest-entropy-on-a-topological-markov-shift}).
 
 It also contains the entropy with respect to a partition whose iterates are independent
@@ -426,50 +425,12 @@ The sum $-\sum_a\pi_a\log\pi_a$ is finite, and so this is a case of Theorem~\ref
 
 By the same theorem the two-sided Markov shift of $(\pi,P)$ has the same entropy.
 
-\subsection{Positive eigenvectors of irreducible matrices}\label{sec:bm-perron-frobenius}
-
-By Theorem~\ref{thm:perron-frobenius-nonnegative} the spectral radius $r(T)$ of a nonnegative matrix $T$ is an eigenvalue, and it has an
-eigenvector with nonnegative entries. If $T$ is irreducible, then the entries of this eigenvector are positive, and it is unique up to a
-factor.
-
-\begin{theorem}[Perron--Frobenius theorem for irreducible matrices]\label{thm:perron-frobenius-for-irreducible-matrices}
-\uses{def:irreducible-matrix, def:spectral-radius-of-a-matrix, def:eigenvalue}
-Let $I$ be a finite nonempty set, and let $T$ be an irreducible nonnegative matrix with rows and columns indexed by $I$.
-\begin{enumerate}
-\item We have $r(T)>0$, and there is a vector $v\in\mathbb{R}^I$ with positive entries and $Tv=r(T)v$. Every vector $w\in\mathbb{C}^I$ with
-  $Tw=r(T)w$ is a multiple of $v$.
-\item If $w\in\mathbb{R}^I$ is a vector with nonnegative entries, $w\neq0$, and $Tw=\mu w$ for some $\mu\in\mathbb{R}$, then $\mu=r(T)$, and
-  all entries of $w$ are positive.
-\item There is a row $u$ with positive entries and $uT=r(T)u$, and it is unique up to a positive factor among the rows with positive entries
-  that are eigenvectors of $T$ from the left.
-\end{enumerate}
-\end{theorem}
-
-\begin{proof}
-\uses{thm:perron-frobenius-nonnegative, cor:positive-eigenvectors, thm:irreducible-matrix-powers, prop:irreducible-matrix-transpose,
-  def:spectral-radius-of-a-matrix}
-(2) Let $j\in I$ with $w_j>0$, and let $i\in I$. By Theorem~\ref{thm:irreducible-matrix-powers} there is $k\geq1$ with $(T^k)_{ij}>0$. So
-$\mu^kw_i=(T^kw)_i\geq(T^k)_{ij}w_j>0$, and hence $w_i>0$. All entries of $w$ are therefore positive. By
-Corollary~\ref{cor:positive-eigenvectors} we have $\mu=r(T)$, and $\mu\neq0$ because $\mu^kw_i>0$.
-
-(1) By Theorem~\ref{thm:perron-frobenius-nonnegative} there is a vector $v\neq0$ with nonnegative entries and $Tv=r(T)v$. By (2) its entries
-are positive, and $r(T)\neq0$. So $r(T)>0$. Let $w\in\mathbb{C}^I$ with $Tw=r(T)w$. Since $T$ and $r(T)$ are real, the real and the
-imaginary part of $w$ satisfy the same equation. So we can assume that $w\in\mathbb{R}^I$. Let $t$ be the smallest of the numbers
-$\frac{w_i}{v_i}$ with $i\in I$. The vector $w-tv$ has nonnegative entries, one of them is $0$, and $T(w-tv)=r(T)(w-tv)$. By (2) it is $0$,
-and so $w=tv$.
-
-(3) The transposed matrix is irreducible (Proposition~\ref{prop:irreducible-matrix-transpose}(1)), and it has the same eigenvalues as $T$.
-So (3) follows from (1) and (2) for the transposed matrix.
-\end{proof}
-
-The irreducibility cannot be omitted. For the matrix with the rows $(1,1)$ and $(0,1)$ the eigenvectors for $r(T)=1$ are the multiples of
-the first unit vector, and none of them has only positive entries.
-
 \subsection{The Parry measure}\label{sec:bm-parry}
 
 Let $T$ be an irreducible matrix with entries in $\{0,1\}$. There is a stationary Markov chain in which exactly the transitions that $T$
 allows have positive probability, and in which all allowed words of a given length with the same first and the same last letter have the
-same probability. It is found from the positive eigenvectors.
+same probability. It is found from the positive eigenvectors, which exist by the Perron--Frobenius theorem
+(Theorem~\ref{thm:perron-frobenius-for-irreducible-matrices}).
 
 \begin{proposition}[The Markov chain of an irreducible matrix]\label{prop:markov-chain-of-an-irreducible-matrix}
 \uses{def:irreducible-matrix, def:spectral-radius-of-a-matrix, thm:perron-frobenius-for-irreducible-matrices}
@@ -715,9 +676,7 @@ maximal entropy is the Bernoulli measure with equal probabilities \cite[Theorem~
 edge shifts of irreducible digraphs, and writes that the construction of the measure is effectively due to Shannon and the uniqueness to a
 paper of Parry of 1964 \cite[p.~446, with Theorem~19]{Marcus2023}. In this paper Parry considered stochastic processes with finitely many
 states and the growth rate of the number of their words of positive probability \cite[pp.~62--63]{Parry1964}; we have not seen the part on
-the measure. The history of the Perron--Frobenius theorem is told on Page~\ref{sec:topological-entropy-of-shifts}. Walters's book quotes,
-for irreducible matrices, that the largest eigenvalue is simple and has a positive eigenvector on each side
-\cite[Theorem~0.16, p.~16]{Walters1982}.
+the measure.
 
 % formalisation-note
 

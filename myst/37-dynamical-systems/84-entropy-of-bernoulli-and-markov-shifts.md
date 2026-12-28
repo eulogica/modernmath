@@ -16,10 +16,10 @@ This page contains, as its main results, the entropy of the Bernoulli shifts wit
 the existence of Bernoulli shifts that are not isomorphic although their Koopman operators are unitarily equivalent
 ({prf:ref}`cor-nonisomorphic-bernoulli-shifts`); the entropy of the Markov shifts with finitely many letters
 ({prf:ref}`thm-measure-entropy-of-markov-shifts`) and with countably many letters, if the stationary distribution has finite entropy
-({prf:ref}`thm-entropy-of-markov-shifts-with-countably-many-letters`); the Perron–Frobenius theorem for irreducible matrices
-({prf:ref}`thm-perron-frobenius-for-irreducible-matrices`); the entropy of the Parry measure of an irreducible matrix with entries $0$ and
-$1$, which is the logarithm of the spectral radius ({prf:ref}`thm-entropy-of-the-parry-measure`); and the theorem that no invariant
-probability measure of the topological Markov shift has a larger entropy ({prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`).
+({prf:ref}`thm-entropy-of-markov-shifts-with-countably-many-letters`); the entropy of the Parry measure of an irreducible matrix with
+entries $0$ and $1$, which is the logarithm of the spectral radius ({prf:ref}`thm-entropy-of-the-parry-measure`); and the theorem that no
+invariant probability measure of the topological Markov shift has a larger entropy
+({prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`).
 
 It also contains the entropy with respect to a partition whose iterates are independent ({prf:ref}`thm-entropy-for-independent-iterates`),
 the converse for partitions of finite entropy ({prf:ref}`thm-partitions-with-independent-iterates`), the resulting lower bound for the
@@ -436,50 +436,13 @@ The sum $-\sum_a\pi_a\log\pi_a$ is finite, and so this is a case of {prf:ref}`th
 
 By the same theorem the two-sided Markov shift of $(\pi,P)$ has the same entropy.
 
-(sec-bm-perron-frobenius)=
-## Positive eigenvectors of irreducible matrices
-
-By {prf:ref}`thm-perron-frobenius-nonnegative` the spectral radius $r(T)$ of a nonnegative matrix $T$ is an eigenvalue, and it has an
-eigenvector with nonnegative entries. If $T$ is irreducible, then the entries of this eigenvector are positive, and it is unique up to a
-factor.
-
-:::{prf:theorem} Perron–Frobenius theorem for irreducible matrices
-:label: thm-perron-frobenius-for-irreducible-matrices
-
-Let $I$ be a finite nonempty set, and let $T$ be an irreducible nonnegative matrix with rows and columns indexed by $I$.
-
-1. We have $r(T)>0$, and there is a vector $v\in\mathbb{R}^I$ with positive entries and $Tv=r(T)v$. Every vector $w\in\mathbb{C}^I$ with
-   $Tw=r(T)w$ is a multiple of $v$.
-1. If $w\in\mathbb{R}^I$ is a vector with nonnegative entries, $w\neq0$, and $Tw=\mu w$ for some $\mu\in\mathbb{R}$, then $\mu=r(T)$, and
-   all entries of $w$ are positive.
-1. There is a row $u$ with positive entries and $uT=r(T)u$, and it is unique up to a positive factor among the rows with positive entries
-   that are eigenvectors of $T$ from the left.
-:::
-
-:::{prf:proof}
-(2) Let $j\in I$ with $w_j>0$, and let $i\in I$. By {prf:ref}`thm-irreducible-matrix-powers` there is $k\geq1$ with $(T^k)_{ij}>0$. So
-$\mu^kw_i=(T^kw)_i\geq(T^k)_{ij}w_j>0$, and hence $w_i>0$. All entries of $w$ are therefore positive. By
-{prf:ref}`cor-positive-eigenvectors` we have $\mu=r(T)$, and $\mu\neq0$ because $\mu^kw_i>0$.
-
-(1) By {prf:ref}`thm-perron-frobenius-nonnegative` there is a vector $v\neq0$ with nonnegative entries and $Tv=r(T)v$. By (2) its entries
-are positive, and $r(T)\neq0$. So $r(T)>0$. Let $w\in\mathbb{C}^I$ with $Tw=r(T)w$. Since $T$ and $r(T)$ are real, the real and the
-imaginary part of $w$ satisfy the same equation. So we can assume that $w\in\mathbb{R}^I$. Let $t$ be the smallest of the numbers
-$\frac{w_i}{v_i}$ with $i\in I$. The vector $w-tv$ has nonnegative entries, one of them is $0$, and $T(w-tv)=r(T)(w-tv)$. By (2) it is $0$,
-and so $w=tv$.
-
-(3) The transposed matrix is irreducible ({prf:ref}`prop-irreducible-matrix-transpose`(1)), and it has the same eigenvalues as $T$. So (3)
-follows from (1) and (2) for the transposed matrix.
-:::
-
-The irreducibility cannot be omitted. For the matrix with the rows $(1,1)$ and $(0,1)$ the eigenvectors for $r(T)=1$ are the multiples of
-the first unit vector, and none of them has only positive entries.
-
 (sec-bm-parry)=
 ## The Parry measure
 
 Let $T$ be an irreducible matrix with entries in $\{0,1\}$. There is a stationary Markov chain in which exactly the transitions that $T$
 allows have positive probability, and in which all allowed words of a given length with the same first and the same last letter have the
-same probability. It is found from the positive eigenvectors.
+same probability. It is found from the positive eigenvectors, which exist by the Perron–Frobenius theorem
+({prf:ref}`thm-perron-frobenius-for-irreducible-matrices`).
 
 :::{prf:proposition} The Markov chain of an irreducible matrix
 :label: prop-markov-chain-of-an-irreducible-matrix
@@ -732,9 +695,7 @@ the Bernoulli measure with equal probabilities (Theorem 8.9, p. 194 of {cite}`Wa
 irreducible digraphs, and writes that the construction of the measure is effectively due to Shannon and the uniqueness to a paper of Parry
 of 1964 (p. 446, with Theorem 19 of {cite}`Marcus2023`). In this paper Parry considered stochastic processes with finitely many states and
 the growth rate of the number of their words of positive probability (pp. 62–63 of {cite}`Parry1964`); we have not seen the part on the
-measure. The history of the Perron–Frobenius theorem is told on [](#sec-topological-entropy-of-shifts). Walters's book quotes, for
-irreducible matrices, that the largest eigenvalue is simple and has a positive eigenvector on each side (Theorem 0.16, p. 16 of
-{cite}`Walters1982`).
+measure.
 
 % formalisation-note
 
