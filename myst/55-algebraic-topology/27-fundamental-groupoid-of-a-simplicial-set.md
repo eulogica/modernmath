@@ -270,11 +270,19 @@ describe it by generators and relations, prove that it is left adjoint to the ne
 and commutes with finite products, and deduce a theorem on amalgamated sums (Section II.7 of
 {cite}`GabrielZisman1967`). Goerss and Jardine construct the fundamental groupoid of a Kan complex
 from homotopy classes of edges, and compare several definitions of the fundamental groupoid of an
-arbitrary simplicial set (Section I.8 of {cite}`GoerssJardine2009`).
+arbitrary simplicial set (Sections I.8 and III.1 of {cite}`GoerssJardine2009`). Cordier and Porter
+form a $2$-category from a simplicially enriched category by the fundamental groupoids of its
+simplicial sets of morphisms (p. 78 of {cite}`CordierPorter1986`).
 
-Lurie treats homotopies of edges for simplicial sets with fillers of inner horns and obtains the
-homotopy category from them. For singular simplicial sets this gives the fundamental groupoid of
-the topological space (Sections 1.4.3 and 1.4.5 of {cite}`Kerodon`). The invariance under homotopy
+Boardman and Vogt proved in 1973 that the homotopy classes of edges are the morphisms of a
+category if all inner horns have fillers. They called it the fundamental category (Definition 4.8,
+Lemma 4.11, and Proposition 4.12 of {cite}`BoardmanVogt1973`). The books of Lurie (Section 1.2.3
+of {cite}`Lurie2009`), Cisinski (Section 1.6 of {cite}`Cisinski2019`), and Riehl and Verity (Lemma
+1.1.12 of {cite}`RiehlVerity2022`) give this description for $\infty$-categories.
+
+In a later text Lurie treats homotopies of edges in $\infty$-categories and obtains the homotopy
+category from them. For singular simplicial sets this gives the fundamental groupoid of the
+topological space (Sections 1.4.3 and 1.4.5 of {cite}`Kerodon`). The invariance under homotopy
 equivalences of Kan complexes is stated in Remark 3.1.7.5 of {cite}`Kerodon`.
 
 % formalisation-note

@@ -171,15 +171,19 @@ Property (3) says that the composition with $[f]$ is a bijection from the set of
 Quillen defined simplicial categories in 1967, in order to study model categories with function
 complexes. His definition is equivalent to the one that is given here, and the examples of
 simplicial sets and of the simplicial objects of a category are treated in the same place (Section
-II.1 of {cite}`Quillen1967`). The definition of Goerss and Jardine requires in addition that
-products and powers of objects with simplicial sets exist (Definition II.2.1 of
-{cite}`GoerssJardine2009`). Riehl and Verity describe simplicial categories by diagrams of
-categories with a common set of objects (Digression 1.2.4 of {cite}`RiehlVerity2022`). The term is
-also used for all simplicial objects of the category of categories, and the simplicial categories
-of this page are then called simplicially enriched categories (Warning 2.4.1.2 of
-{cite}`Kerodon`). Lurie uses simplicial categories and topological categories as models for the
-theory of $\infty$-categories and characterises the homotopy equivalences by the spaces of
-morphisms (Section 1.1.4 and Proposition 1.2.4.1 of {cite}`Lurie2009`).
+II.1 of {cite}`Quillen1967`). The simplicial category of topological spaces is introduced in
+Section II.3 of {cite}`Quillen1967`. The definition of Goerss and Jardine requires in addition
+that products and powers of objects with simplicial sets exist (Definition II.2.1 of
+{cite}`GoerssJardine2009`). Cordier and Porter call a simplicial category locally Kan if its
+simplicial sets of morphisms are Kan complexes, and they name topological spaces, Kan complexes,
+and chain complexes as examples (p. 66 of {cite}`CordierPorter1986`). Simplicial categories are
+described by diagrams of categories with a common set of objects in Section 3.6 of
+{cite}`Riehl2014` and Digression 1.2.4 of {cite}`RiehlVerity2022`. The term is also used for all
+simplicial objects of the category of categories, and the simplicial categories of this page are
+then called simplicially enriched categories (Warning 2.4.1.2 of {cite}`Kerodon`). Lurie uses
+simplicial categories and topological categories as models for the theory of $\infty$-categories
+and characterises the homotopy equivalences by the spaces of morphisms (Section 1.1.4 and
+Proposition 1.2.4.1 of {cite}`Lurie2009`).
 
 % formalisation-note
 

@@ -31,7 +31,7 @@ So a simplicial set $K$ is a Kan complex if and only if the map $K\to\Delta[0]$ 
 
 \begin{proposition}[Properties of Kan fibrations]\label{prop:kan-fibration-closure}
 \uses{def:kan-fibration, def:retract-morphism, def:opposite-simplicial-set, def:filtered}
-\origin{\cite[Examples~3.1.1.2 and~3.1.1.3 and Remarks~3.1.1.5, 3.1.1.6, and~3.1.1.8--3.1.1.11]{Kerodon}; \cite[Section~I.3, p.~10]{GoerssJardine2009}}
+\origin{\cite[Section~IV.3.1.1, for the isomorphisms, pullbacks, products, and retracts in~(2)]{GabrielZisman1967}; \cite[Section~I.3, p.~10, for~(1)]{GoerssJardine2009}; \cite[Section~1.5.7, Proposition~2.1.4, and Lemma~3.1.24, for (2) and~(4)]{Cisinski2019}}
 \begin{enumerate}
 \item A simplicial map $p\colon E\to B$ is a Kan fibration if and only if the following holds for all $n\geq1$ and $0\leq k\leq n$. Let $b\in B_n$, and let $(x_j)_{j\neq k}$ be a family of $(n-1)$-simplices of $E$, indexed by the elements $j\neq k$ of $[n]$, such that $p(x_j)=d_jb$ for all $j\neq k$ and $d_ix_j=d_{j-1}x_i$ for all $i<j$ in $[n]\setminus\{k\}$. Then there is $x\in E_n$ with $p(x)=b$ and $d_jx=x_j$ for all $j\neq k$.
 \item The class of Kan fibrations contains the isomorphisms and is closed under composition, pullbacks, products, and retracts. It is also closed under small filtered colimits in the category of the morphisms of $\mathbf{sSet}$. The same is true for the class of trivial fibrations.
@@ -53,7 +53,7 @@ So a simplicial set $K$ is a Kan complex if and only if the map $K\to\Delta[0]$ 
 
 \begin{proposition}[Monomorphisms and trivial fibrations]\label{prop:simplicial-monomorphisms-saturated}
 \uses{def:kan-fibration, def:relative-cell-complex, def:retract-morphism, def:lifting-property, def:weak-factorisation-system}
-\origin{\cite[Propositions~1.5.5.4 and~1.5.5.14 and Corollary~1.5.5.5]{Kerodon}; \cite[Section~II.3, p.~3.15]{Quillen1967}}
+\origin{\cite[Section~II.3, p.~3.15, for the second claim of~(2) and the factorisation in~(3)]{Quillen1967}; \cite[Propositions~4.5.12--4.5.14 and~4.5.17, for (2)--(4)]{FritschPiccinini1990}; \cite[Theorem~2.1.14, Lemma~3.1.1, and Proposition~3.2.2, for (1) and~(3)]{Hovey1999}; \cite[Example~2.4.5, for (1) and~(2)]{Cisinski2019}}
 Let $\mathcal I$ be the set of the boundary inclusions.
 \begin{enumerate}
 \item The class of monomorphisms of simplicial sets is closed under pushouts, coproducts, transfinite composition, and retracts. Every monomorphism of simplicial sets is a relative $\mathcal I$-cell complex.
@@ -65,6 +65,7 @@ Let $\mathcal I$ be the set of the boundary inclusions.
 
 \begin{proof}
 \uses{def:kan-fibration, prop:simplicial-limits-colimits, prop:simplicial-skeletal-filtration, thm:simplicial-skeletal-attachment, def:relative-cell-complex, prop:lifting-galois, prop:relative-cell-complexes, prop:finite-simplicial-sets, thm:finite-simplicial-sets-compact, def:permits-small-object-argument, thm:small-object-argument, cor:small-object-argument-retracts, thm:transfinite-induction}
+\source{\cite[proof of Proposition~3.2.2, for~(1)]{Hovey1999}}
 (1) By Proposition~\ref{prop:simplicial-limits-colimits} it suffices to prove the first statement for injective maps of sets. For coproducts and retracts it is clear. If $A$ is a subset of $B$ with complement $C$, then a pushout of the inclusion $A\to B$ along a map $A\to A'$ is the inclusion of $A'$ into the disjoint union of $A'$ and $C$. Let $X$ be a $\lambda$-sequence of sets with injective maps $X_\alpha\to X_{\alpha+1}$. By transfinite induction on $\beta$ (Theorem~\ref{thm:transfinite-induction}) all maps $X_\alpha\to X_\beta$ with $\alpha\leq\beta<\lambda$ are injective, and so are the maps from the $X_\alpha$ to the colimit, since two elements that become equal in the colimit are equal in some $X_\beta$.
 
 Now let $A$ be a simplicial subset of a simplicial set $X$. By Proposition~\ref{prop:simplicial-skeletal-filtration} the relative skeleta $\operatorname{sk}_{d-1}(X,A)$, for $d\geq0$, form an $\omega$-sequence that begins with $A$ and has the colimit $X$. By Theorem~\ref{thm:simplicial-skeletal-attachment} each of its maps is obtained by attaching $\mathcal I$-cells. So $A\to X$ is a relative $\mathcal I$-cell complex. Every monomorphism has this form, up to an isomorphism of its domain.
@@ -86,7 +87,7 @@ In particular, if $i\colon A\to X$ is an anodyne extension and $K$ is a Kan comp
 
 \begin{theorem}[Factorisation into an anodyne extension and a Kan fibration]\label{thm:anodyne-factorisation}
 \uses{def:anodyne-extension, def:kan-fibration, def:relative-cell-complex, def:retract-morphism, def:weak-factorisation-system, def:opposite-simplicial-set}
-\origin{\cite[Proposition~3.1.8.1, Corollary~3.1.8.2, Definition~3.1.2.1, and Remark~3.1.2.3]{Kerodon}; \cite[Section~IV.3.2]{GabrielZisman1967}; \cite[Theorem~2.1.14, Lemma~3.1.1, and Definition~3.2.1]{Hovey1999}}
+\origin{\cite[Sections~IV.2.1 and~IV.3.2, for (3) and~(4)]{GabrielZisman1967}; \cite[Theorem~2.1.14, Corollary~2.1.15, Lemma~3.1.1, and Section~3.2]{Hovey1999}; \cite[Propositions~2.1.9 and~3.1.2, for (1) and~(2)]{Cisinski2019}}
 Let $\mathcal J$ be the set of the horn inclusions.
 \begin{enumerate}
 \item There is a functorial factorisation of the simplicial maps $f$ as $f=pi$, where $i$ is a relative $\mathcal J$-cell complex and $p$ is a Kan fibration. The anodyne extensions and the Kan fibrations form a weak factorisation system.
@@ -98,6 +99,7 @@ Let $\mathcal J$ be the set of the horn inclusions.
 
 \begin{proof}
 \uses{def:anodyne-extension, prop:finite-simplicial-sets, thm:finite-simplicial-sets-compact, def:permits-small-object-argument, thm:small-object-argument, cor:small-object-argument-retracts, prop:simplicial-monomorphisms-saturated, prop:kan-fibration-closure}
+\source{\cite[proofs of Theorem~2.1.14 and Corollary~2.1.15]{Hovey1999}}
 The class of Kan fibrations is $\operatorname{rlp}(\mathcal J)$, and the class of anodyne extensions is $\operatorname{llp}(\operatorname{rlp}(\mathcal J))$. The horns are finite by Proposition~\ref{prop:finite-simplicial-sets}, so $\mathcal J$ permits the small object argument with respect to $\omega$ by Theorem~\ref{thm:finite-simplicial-sets-compact}. Now (1) is Theorem~\ref{thm:small-object-argument}, and (2) is Corollary~\ref{cor:small-object-argument-retracts}.
 
 The class of monomorphisms contains $\mathcal J$ and has the closure properties in (2), by Proposition~\ref{prop:simplicial-monomorphisms-saturated}(1). So it contains the anodyne extensions. The second statement in (3) holds because $p$ is a Kan fibration if and only if $p^{\mathrm{op}}$ is, by Proposition~\ref{prop:kan-fibration-closure}(4). For (4) we apply the factorisation in (1) to the map $X\to\Delta[0]$.
@@ -107,7 +109,7 @@ The class of monomorphisms contains $\mathcal J$ and has the closure properties 
 
 \begin{proposition}[Filling a prism]\label{prop:prism-horn-filtration}
 \uses{def:simplicial-set, thm:prism-filtration, def:anodyne-extension}
-\origin{\cite[Section~IV.2.1.1]{GabrielZisman1967}; \cite[Section~I.4, proof of Proposition~4.2]{GoerssJardine2009}; \cite[Lemma~3.1.2.12]{Kerodon}}
+\origin{\cite[Section~IV.2.1.1]{GabrielZisman1967}; \cite[Section~4.5, proof of Proposition~4.5.8, step~(1)]{FritschPiccinini1990}; \cite[Lemma~3.3.3 with its proof]{Hovey1999}; \cite[Section~I.4, proof of Proposition~I.4.2]{GoerssJardine2009}}
 Let $n\geq0$ and $Q=(\partial\Delta[n]\times\Delta[1])\cup(\Delta[n]\times\{0\})$, a simplicial subset of $\Delta[n]\times\Delta[1]$. Let $h_0,\dots,h_n$ be the nondegenerate $(n+1)$-simplices of $\Delta[n]\times\Delta[1]$, in the order of Theorem~\ref{thm:prism-filtration}, and let $R_i=Q\cup\langle h_i\rangle\cup\langle h_{i+1}\rangle\cup\dots\cup\langle h_n\rangle$ for $0\leq i\leq n+1$. Then
 \[
 Q=R_{n+1}\subseteq R_n\subseteq\dots\subseteq R_0=\Delta[n]\times\Delta[1],
@@ -125,6 +127,7 @@ is a pushout. In particular the inclusions of $(\partial\Delta[n]\times\Delta[1]
 
 \begin{proof}
 \uses{thm:prism-filtration, prop:boundary-union-of-facets, prop:simplicial-union-colimit, def:anodyne-extension, prop:lifting-closure, thm:anodyne-factorisation, prop:opposite-standard-simplices}
+\source{\cite[proof of Proposition~4.5.8, step~(1)]{FritschPiccinini1990}}
 We have $R_0=\Delta[n]\times\Delta[1]$ by Theorem~\ref{thm:prism-filtration}(2). We recall that $h_i(t)=(t,0)$ for $t\leq i$ and $h_i(t)=(t-1,1)$ for $t>i$. The map $h_i\colon[n+1]\to[n]\times[1]$ is injective, so the simplicial map $h_i\colon\Delta[n+1]\to\Delta[n]\times\Delta[1]$ is a monomorphism with image $\langle h_i\rangle$. By Proposition~\ref{prop:simplicial-union-colimit}(1) it is enough to show that the inverse image $A$ of $R_{i+1}$ under this map is $\Lambda_i[n+1]$. We show that $A$ contains the $j$-th facet of $\Delta[n+1]$, that is, that $d_jh_i$ belongs to $R_{i+1}$, for all $j\neq i$, but not for $j=i$. Then the claim follows from Proposition~\ref{prop:boundary-union-of-facets}.
 
 If $j<i$, then no vertex of $d_jh_i$ has the first coordinate $j$. If $j>i+1$, then no vertex of $d_jh_i$ has the first coordinate $j-1$. In both cases $d_jh_i$ belongs to $\partial\Delta[n]\times\Delta[1]$. If $j=i+1\leq n$, then $d_{i+1}h_i=d_{i+1}h_{i+1}$ belongs to $\langle h_{i+1}\rangle$. If $j=i+1=n+1$, then $d_{n+1}h_n$ belongs to $\Delta[n]\times\{0\}$.
@@ -186,7 +189,7 @@ It is an anodyne extension by Theorem~\ref{thm:anodyne-generators}. So $\langle 
 
 \begin{theorem}[Kan fibrations and function complexes]\label{thm:function-complex-fibrations}
 \uses{def:kan-fibration, def:anodyne-extension, def:simplicial-function-complex, def:simplicial-subset}
-\origin{\cite[Proposition~I.5.2 and Corollary~I.5.3]{GoerssJardine2009}; \cite[Theorems~3.1.3.1 and~3.1.3.5 and Corollaries~3.1.3.2--3.1.3.4 and~3.1.3.6]{Kerodon}; \cite[Section~IV.3.1]{GabrielZisman1967}; \cite[Theorem~3.3.1]{Hovey1999}}
+\origin{\cite[Section~IV.3.1, for (3) and~(4)]{GabrielZisman1967}; \cite[Theorem~3.3.1, for~(1)]{Hovey1999}; \cite[Proposition~I.5.2, Corollary~I.5.3, Theorem~I.11.2, and Proposition~I.11.5]{GoerssJardine2009}; \cite[Corollaries~3.1.6 and~3.1.7, for~(1) and for anodyne extensions in~(2)]{Cisinski2019}}
 Let $A$ be a simplicial subset of a simplicial set $X$, and let $p\colon E\to B$ be a simplicial map. Consider the simplicial map
 \[
 \rho\colon\mathbf{Hom}(X,E)\longrightarrow\mathbf{Hom}(A,E)\times_{\mathbf{Hom}(A,B)}\mathbf{Hom}(X,B)
@@ -202,6 +205,7 @@ that is given by the restriction to $A$ and the composition with $p$.
 
 \begin{proof}
 \uses{def:kan-fibration, def:anodyne-extension, thm:anodyne-pushout-product, prop:pushout-product-lifting, def:pushout-product, thm:simplicial-exponential-law, prop:simplicial-union-colimit, prop:simplicial-monomorphisms-saturated}
+\source{\cite[proof of Proposition~I.5.2]{GoerssJardine2009}}
 The map $\rho$ is the pullback-hom of the inclusion $A\to X$ and $p$, for the product and $\mathbf{Hom}$. By Theorem~\ref{thm:simplicial-exponential-law} and Proposition~\ref{prop:pushout-product-lifting} an inclusion $C\to D$ of a simplicial subset has the left lifting property with respect to $\rho$ if and only if the inclusion
 \[
 (A\times D)\cup(X\times C)\longrightarrow X\times D
@@ -230,7 +234,7 @@ These coordinates are nonnegative with sum $1$, and one of those with $j\neq k$ 
 
 \begin{proposition}[Nerves that are Kan complexes]\label{prop:nerve-groupoid-kan}
 \uses{def:nerve-category, def:simplicial-set, def:groupoid}
-\origin{\cite[Proposition~1.3.5.2]{Kerodon}; \cite[Lemma~I.3.5]{GoerssJardine2009}}
+\origin{\cite[Lemma~I.3.5, for groupoids]{GoerssJardine2009}; \cite[Proposition~1.1.6, Corollary~1.1.15, and Section~1.1, p.~7]{RiehlVerity2022}}
 The nerve $N\mathcal C$ of a small category $\mathcal C$ is a Kan complex if and only if $\mathcal C$ is a groupoid.
 \end{proposition}
 
@@ -251,7 +255,7 @@ and we cancel $f_{01}$. For $k=3$ we have $f_{23}f_{02}=f_{03}=f_{13}f_{01}=f_{2
 
 Gabriel and Zisman introduced anodyne extensions in 1967, as the elements of the smallest class of monomorphisms that contains the horn inclusions and is closed under retracts, pushouts, coproducts, and countable composition. They proved that the three classes of Theorem~\ref{thm:anodyne-generators} generate the same class and that products behave as in Theorem~\ref{thm:anodyne-pushout-product} \cite[Sections~IV.2.1 and~IV.2.2]{GabrielZisman1967}. In their book Kan fibrations are defined by the lifting property with respect to all anodyne extensions \cite[Section~IV.3.1]{GabrielZisman1967}. In the same year Quillen built the model category of simplicial sets on the same lifting properties. The cofibrations in this category are the injective maps, and the trivial cofibrations are the anodyne extensions \cite[Section~II.3, p.~3.15]{Quillen1967}.
 
-Goerss and Jardine define fibrations by horns, deduce the properties of function complexes from the theorem on products, and give singular simplicial sets and nerves of groupoids as examples of Kan complexes \cite[Sections~I.3--I.5]{GoerssJardine2009}. Hovey obtains the factorisation from the small object argument \cite[Sections~2.1 and~3.2]{Hovey1999} and proves the theorems on products and on function complexes in \cite[Section~3.3]{Hovey1999}. Lurie treats trivial fibrations \cite[Section~1.5.5]{Kerodon} and Kan fibrations \cite[Sections~3.1.1--3.1.3 and~3.1.8]{Kerodon}, and shows that the nerve of a category is a Kan complex if and only if the category is a groupoid \cite[Proposition~1.3.5.2]{Kerodon}.
+Goerss and Jardine define fibrations by horns, deduce the properties of function complexes from the theorem on products, and give singular simplicial sets and nerves of groupoids as examples of Kan complexes \cite[Sections~I.3--I.5]{GoerssJardine2009}. Hovey obtains the factorisation from the small object argument \cite[Sections~2.1 and~3.2]{Hovey1999} and proves the theorems on products and on function complexes in \cite[Section~3.3]{Hovey1999}. Fritsch and Piccinini attach the simplices of a prism along horns in order to show that products with anodyne extensions are anodyne \cite[Proposition~4.5.8]{FritschPiccinini1990}. Cisinski proves that both classes of fibrations are closed under filtered colimits \cite[Lemma~3.1.24]{Cisinski2019}. Riehl and Verity show more generally that a quasicategory is a Kan complex if and only if its homotopy category is a groupoid \cite[Corollary~1.1.15]{RiehlVerity2022}. Lurie treats trivial fibrations \cite[Section~1.5.5]{Kerodon} and Kan fibrations \cite[Sections~3.1.1--3.1.3 and~3.1.8]{Kerodon}, and shows that the nerve of a category is a Kan complex if and only if the category is a groupoid \cite[Proposition~1.3.5.2]{Kerodon}.
 
 % formalisation-note
 

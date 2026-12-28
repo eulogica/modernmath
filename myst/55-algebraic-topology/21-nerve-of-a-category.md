@@ -232,11 +232,14 @@ it is nondegenerate if and only if it is injective (Corollary II.4.3 and Section
 
 Cisinski states the characterisation by the spines of the standard simplices, as the
 Grothendieck–Segal condition, and describes the simplicial maps from an arbitrary simplicial set
-to a nerve (Remark 1.4.8, Section 1.4.10, and Proposition 1.4.11 of {cite}`Cisinski2019`). Lurie
-describes the faces and degeneracies of a nerve (Remarks 1.3.1.7–1.3.1.11 of {cite}`Kerodon`),
-proves that the nerve is fully faithful (Proposition 1.3.3.1 of {cite}`Kerodon`), and
-characterises nerves by spines (Corollary 1.5.7.9 of {cite}`Kerodon`). The same book treats
-coskeletal simplicial sets and gives nerves as examples (Section 3.5.3 of {cite}`Kerodon`).
+to a nerve (Remark 1.4.8, Section 1.4.10, and Proposition 1.4.11 of {cite}`Cisinski2019`). The
+faces and degeneracies of a nerve are written out in Section 1.1.2 of {cite}`Lurie2009`, and Riehl
+notes that a simplex of a nerve is degenerate if and only if one of its morphisms is an identity
+(proof of Lemma 17.2.5 of {cite}`Riehl2014`). In a later text Lurie describes the faces and
+degeneracies again (Remarks 1.3.1.7–1.3.1.11 of {cite}`Kerodon`), proves that the nerve is fully
+faithful (Proposition 1.3.3.1 of {cite}`Kerodon`), and characterises nerves by spines (Corollary
+1.5.7.9 of {cite}`Kerodon`). The same book treats coskeletal simplicial sets and gives nerves as
+examples (Section 3.5.3 of {cite}`Kerodon`).
 
 % formalisation-note
 
