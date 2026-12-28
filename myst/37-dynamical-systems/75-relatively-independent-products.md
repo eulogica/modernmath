@@ -5,31 +5,31 @@ The relatively independent product of two probability spaces over a common facto
 point of the factor is chosen, and then, independently of each other, one point of the fibre over it in each of the two spaces. For example,
 let two dice be thrown in such a way that the results have the same parity and are otherwise independent. Then each of the $18$ pairs of
 numbers of the same parity has the probability $\frac1{18}$. If the factor consists of a single point, one obtains the product of the two
-measures. If a group acts on the two spaces and on the factor, then the relatively independent product is invariant under the action on
-pairs. So two actions of a group on standard Borel spaces with a common factor have a common extension in which the two maps to the factor
-agree up to null sets.
+measures. The construction needs measures on the fibres, and these exist for finite measures on standard Borel spaces. Let a group act on
+two such spaces and preserve the measures, and let the two actions have a common factor. Then the relatively independent product over this
+factor is invariant under the action on pairs. So the two actions have a common extension in which the two maps to the factor agree up to
+null sets.
 
 This page contains, as its main results, the description of the relatively independent product by its marginals and its fibre measures
 ({prf:ref}`thm-relatively-independent-product`); the integrals of products of functions
-({prf:ref}`thm-integrals-for-the-relatively-independent-product`); the theorem that the relatively independent product is the only measure
-with the given marginals that lives on the fibre product and makes the two coordinates conditionally independent over the factor
-({prf:ref}`thm-relatively-independent-product-and-conditional-independence`); the associative law
+({prf:ref}`thm-integrals-for-the-relatively-independent-product`); the theorem that the relatively independent product of two probability
+spaces is the only measure with the given marginals that lives on the fibre product and makes the two coordinates conditionally independent
+over the factor ({prf:ref}`thm-relatively-independent-product-and-conditional-independence`); the associative law
 ({prf:ref}`thm-associativity-of-relatively-independent-products`); and the invariance under the actions of groups
 ({prf:ref}`thm-invariance-of-the-relatively-independent-product`).
 
 It also contains the definition ({prf:ref}`def-relatively-independent-product`); the relatively independent products over a point, over the
 whole space, and of spaces that are products themselves ({prf:ref}`ex-relatively-independent-products`); the images under maps over the base
 ({prf:ref}`thm-images-of-relatively-independent-products`); an example of a monoid for which the invariance fails
-({prf:ref}`ex-relative-square-over-the-shift`); and the measure of the diagonal in the relatively independent product of a space with
-itself, which shows whether the factor map is an isomorphism ({prf:ref}`prop-relative-square-and-diagonal`).
+({prf:ref}`ex-relative-square-over-the-shift`); and the measure of the diagonal in the relatively independent product of a probability space
+with itself, which shows whether the factor map is injective up to a null set ({prf:ref}`prop-relative-square-and-diagonal`).
 
-**Conventions.** On this page $X$ and $Y$ are nonempty standard Borel spaces with finite measures $\mu$ and $\nu$, and $Z$ is a countably
-generated measurable space that separates points ({prf:ref}`def-countably-generated`), for example a standard Borel space. The maps
-$\pi\colon X\to Z$ and $q\colon Y\to Z$ are measurable with $\pi_{*}\mu=q_{*}\nu$, and this measure on $Z$ is $\varrho$. So $\mu$, $\nu$,
-and $\varrho$ have the same total mass. The fibre measures of $\mu$ over $\pi$ are $\mu_z$, and those of $\nu$ over $q$ are $\nu_z$
-({prf:ref}`def-fibre-measures`). The image of a measure $\mu$ under a map $\eta$ is $\eta_{*}\mu$, and $\delta_x$ is the point mass at $x$.
-The set $\{(x,y)\in X\times Y:\pi(x)=q(y)\}$ is called the *fibre product* of $X$ and $Y$ over $Z$. The marginals of a measure on
-$X\times Y$ are its images under the projections to $X$ and to $Y$.
+**Conventions.** The image of a measure $\mu$ under a measurable map $\eta$ is $\eta_{*}\mu$, and $\delta_x$ is the point mass at $x$. A
+measurable set is conull if its complement is a null set. The marginals of a measure on $X\times Y$ are its images under the projections to
+$X$ and to $Y$. For two maps $\pi\colon X\to Z$ and $q\colon Y\to Z$ the set $\{(x,y)\in X\times Y:\pi(x)=q(y)\}$ is called the *fibre
+product* of $X$ and $Y$ over $Z$. Fibre measures are as in {prf:ref}`def-fibre-measures`, and factor maps of actions are as in
+{prf:ref}`def-factor-map-of-actions`. A measurable space $Z$ separates points if any two of its points are separated by a measurable set
+({prf:ref}`def-countably-generated`).
 
 (sec-rip-definition)=
 ## Definition and first properties
@@ -37,7 +37,11 @@ $X\times Y$ are its images under the projections to $X$ and to $Y$.
 :::{prf:definition} Relatively independent product
 :label: def-relatively-independent-product
 
-The *relatively independent product* of $\mu$ and $\nu$ over $\pi$ and $q$ is the measure $\mu\otimes_Z\nu$ on $X\times Y$ with
+Let $X$ and $Y$ be nonempty standard Borel spaces with finite measures $\mu$ and $\nu$. Let $Z$ be a countably generated measurable space
+that separates points, for example a standard Borel space, and let $\pi\colon X\to Z$ and $q\colon Y\to Z$ be measurable maps with
+$\pi_{*}\mu=q_{*}\nu$. Let $\varrho$ be this measure on $Z$, and let $(\mu_z)_{z\in Z}$ and $(\nu_z)_{z\in Z}$ be the fibre measures of
+$\mu$ over $\pi$ and of $\nu$ over $q$. The *relatively independent product* of $\mu$ and $\nu$ over $\pi$ and $q$ is the measure
+$\mu\otimes_Z\nu$ on $X\times Y$ with
 
 $$
 (\mu\otimes_Z\nu)(D)=\int(\mu_z\otimes\nu_z)(D)\,d\varrho(z)\qquad\text{for every measurable set }D\subseteq X\times Y.
@@ -47,16 +51,54 @@ If $X=Y$, $\mu=\nu$, and $\pi=q$, it is also called the *relatively independent 
 :::
 
 The map $z\mapsto\mu_z\otimes\nu_z$ is a probability kernel from $Z$ to $X\times Y$ ({prf:ref}`thm-products-of-kernels`(1)). So the integral
-exists, and $\mu\otimes_Z\nu$ is a measure with the total mass $\varrho(Z)=\mu(X)$. It does not depend on the choice of the fibre measures,
-because two choices agree for $\varrho$-almost every $z$. In particular, by {prf:ref}`thm-disintegration-along-a-map`(2), one can use any
-two probability kernels $\kappa$ from $Z$ to $X$ and $\kappa'$ from $Z$ to $Y$ with $\mu=\int\kappa(z)\,d\varrho(z)$ and
+exists, and $\mu\otimes_Z\nu$ is a measure with the total mass $\varrho(Z)=\mu(X)=\nu(Y)$. It does not depend on the choice of the fibre
+measures, because two choices agree for $\varrho$-almost every $z$. In particular, by {prf:ref}`thm-disintegration-along-a-map`(2), one can
+use any two probability kernels $\kappa$ from $Z$ to $X$ and $\kappa'$ from $Z$ to $Y$ with $\mu=\int\kappa(z)\,d\varrho(z)$ and
 $\nu=\int\kappa'(z)\,d\varrho(z)$ such that $\kappa(z)(\pi^{-1}(z))=1$ and $\kappa'(z)(q^{-1}(z))=1$ for $\varrho$-almost every $z$. The
 notation does not mention the maps $\pi$ and $q$, although the measure depends on them.
+
+:::{prf:example} Relatively independent products
+:label: ex-relatively-independent-products
+
+In (1) and (2) let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`.
+
+1. If $Z$ has only one point and $\mu(X)=\nu(Y)=1$, then $\mu\otimes_Z\nu=\mu\otimes\nu$.
+1. If $X=Y=Z$, $\mu=\nu$, and $\pi$ and $q$ are the identity map, then $\mu\otimes_Z\mu$ is the image of $\mu$ under the map
+   $x\mapsto(x,x)$. More generally, if $Y=Z$ and $q$ is the identity map, then $\mu\otimes_Z\varrho$ is the image of $\mu$ under the map
+   $x\mapsto(x,\pi(x))$.
+1. Let $Z$, $V$, and $W$ be nonempty standard Borel spaces, let $\varrho$ be a finite measure on $Z$, and let $\vartheta$ and $\vartheta'$
+   be probability measures on $V$ and $W$. The relatively independent product of $\varrho\otimes\vartheta$ and $\varrho\otimes\vartheta'$
+   over the projections of $Z\times V$ and $Z\times W$ to $Z$ is the image of $\varrho\otimes(\vartheta\otimes\vartheta')$ under the map
+   $(z,(v,w))\mapsto((z,v),(z,w))$.
+1. Let $X=Y=\{1,\dots,6\}$ with the uniform measure, and let $\pi=q$ be the map to $Z=\{0,1\}$ that takes a number to its remainder modulo
+   $2$. Then $\mu\otimes_Z\mu$ has the value $\frac1{18}$ at every pair of numbers of the same parity and the value $0$ at the other pairs.
+:::
+
+:::{prf:proof}
+(1) If $Z=\{c\}$, then $\varrho=\delta_c$, $\mu_c=\mu$, and $\nu_c=\nu$ ({prf:ref}`ex-fibre-measures`(1)).
+
+(2) Let $Y=Z$, and let $q$ be the identity map. Then $\nu=\varrho$, and $\nu_z=\delta_z$ for almost every $z$
+({prf:ref}`ex-fibre-measures`(2)). For measurable $A\subseteq X$ and $B\subseteq Z$ we obtain
+$(\mu\otimes_Z\varrho)(A\times B)=\int_B\mu_z(A)\,d\varrho(z)=\mu(A\cap\pi^{-1}(B))$. This is the measure of $A\times B$ for the image of
+$\mu$ under $x\mapsto(x,\pi(x))$. So the two finite measures are equal ({prf:ref}`thm-uniqueness-of-measures`). The first claim is the case
+in which $\pi$ is the identity map as well.
+
+(3) The fibre measures are $\delta_z\otimes\vartheta$ and $\delta_z\otimes\vartheta'$ ({prf:ref}`ex-fibre-measures`(3)). By
+{prf:ref}`prop-rules-for-product-measures`(2) the product of these two measures is the image of $\vartheta\otimes\vartheta'$ under
+$(v,w)\mapsto((z,v),(z,w))$, and the integral over $z$ is the image of $\varrho\otimes(\vartheta\otimes\vartheta')$ by the definition of the
+product measure.
+
+(4) We have $\varrho(\{0\})=\varrho(\{1\})=\frac12$, and $\mu_z$ is the uniform measure on the three numbers with the remainder $z$. So the
+value at a pair of numbers with the remainder $z$ is $\frac12\cdot\frac13\cdot\frac13=\frac1{18}$.
+:::
+
+The next theorem says how the relatively independent product lies over the two spaces and over the factor.
 
 :::{prf:theorem} Marginals and fibre measures
 :label: thm-relatively-independent-product
 
-Let $\mu$, $\nu$, $\pi$, $q$, and $\varrho$ be as in the conventions of this page.
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`, and let
+$\mu_z$ and $\nu_z$ be the fibre measures.
 
 1. The marginals of $\mu\otimes_Z\nu$ are $\mu$ and $\nu$.
 1. We have $\pi(x)=q(y)$ for $(\mu\otimes_Z\nu)$-almost every $(x,y)\in X\times Y$.
@@ -93,13 +135,16 @@ $(x,y)\mapsto\pi(x)$, which takes $\omega$ to $\varrho$ by (4), and of $z\mapsto
 
 By (2) the fibre product is a measurable set with a null set as its complement, and so $\mu\otimes_Z\nu$ can also be regarded as a measure
 on the fibre product. By (1), (2), and (4) the coordinate projections of $X\times Y$ and the map $(x,y)\mapsto\pi(x)$ are measure-preserving
-maps onto $X$, $Y$, and $Z$, and the two composites $X\times Y\to X\to Z$ and $X\times Y\to Y\to Z$ are equal almost everywhere.
+maps to $X$, $Y$, and $Z$, and the two composites $X\times Y\to X\to Z$ and $X\times Y\to Y\to Z$ are equal almost everywhere.
+
+Integrals for $\mu\otimes_Z\nu$ can be computed on the factor.
 
 :::{prf:theorem} Integrals of products of functions
 :label: thm-integrals-for-the-relatively-independent-product
 
-Let $f\colon X\to\mathbb{K}$ and $g\colon Y\to\mathbb{K}$ be bounded measurable functions, where $\mathbb{K}$ is $\mathbb{R}$ or
-$\mathbb{C}$, and let $f_\pi(z)=\int f\,d\mu_z$ and $g_q(z)=\int g\,d\nu_z$ for $z\in Z$. Then
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`, and let
+$\mu_z$ and $\nu_z$ be the fibre measures. Let $f\colon X\to\mathbb{K}$ and $g\colon Y\to\mathbb{K}$ be bounded measurable functions, where
+$\mathbb{K}$ is $\mathbb{R}$ or $\mathbb{C}$, and let $f_\pi(z)=\int f\,d\mu_z$ and $g_q(z)=\int g\,d\nu_z$ for $z\in Z$. Then
 
 $$
 \int f(x)\,g(y)\,d(\mu\otimes_Z\nu)(x,y)=\int f_\pi(z)\,g_q(z)\,d\varrho(z)=\int f(x)\,g_q(\pi(x))\,d\mu(x) .
@@ -133,9 +178,10 @@ explained by the following theorem.
 :::{prf:theorem} Conditional independence over the factor
 :label: thm-relatively-independent-product-and-conditional-independence
 
-Let $\mu(X)=1$, and let $\omega$ be a probability measure on $X\times Y$ with the marginals $\mu$ and $\nu$ such that $\pi(x)=q(y)$ for
-$\omega$-almost every $(x,y)$. On the probability space $(X\times Y,\omega)$ the coordinate maps $(x,y)\mapsto x$ and $(x,y)\mapsto y$ are
-conditionally independent given the map $(x,y)\mapsto\pi(x)$ if and only if $\omega=\mu\otimes_Z\nu$.
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, and $q\colon Y\to Z$ be as in {prf:ref}`def-relatively-independent-product`, and let $\mu(X)=1$. Let
+$\omega$ be a probability measure on $X\times Y$ with the marginals $\mu$ and $\nu$ such that $\pi(x)=q(y)$ for $\omega$-almost every
+$(x,y)$. On the probability space $(X\times Y,\omega)$ the coordinate maps $(x,y)\mapsto x$ and $(x,y)\mapsto y$ are conditionally
+independent given the map $(x,y)\mapsto\pi(x)$ if and only if $\omega=\mu\otimes_Z\nu$.
 :::
 
 :::{prf:proof}
@@ -155,48 +201,17 @@ $A\times B$, and so they are equal by {prf:ref}`thm-uniqueness-of-measures`. Con
 {prf:ref}`thm-relatively-independent-product`(4).
 :::
 
-:::{prf:example} Relatively independent products
-:label: ex-relatively-independent-products
-
-1. If $Z$ has only one point and $\mu(X)=\nu(Y)=1$, then $\mu\otimes_Z\nu=\mu\otimes\nu$.
-1. If $X=Y=Z$, $\mu=\nu$, and $\pi$ and $q$ are the identity map, then $\mu\otimes_Z\mu$ is the image of $\mu$ under the map
-   $x\mapsto(x,x)$. More generally, if $Y=Z$ and $q$ is the identity map, then $\mu\otimes_Z\varrho$ is the image of $\mu$ under the map
-   $x\mapsto(x,\pi(x))$.
-1. Let $Z$, $V$, and $W$ be nonempty standard Borel spaces, let $\varrho$ be a finite measure on $Z$, and let $\vartheta$ and $\vartheta'$
-   be probability measures on $V$ and $W$. The relatively independent product of $\varrho\otimes\vartheta$ and $\varrho\otimes\vartheta'$
-   over the projections of $Z\times V$ and $Z\times W$ to $Z$ is the image of $\varrho\otimes(\vartheta\otimes\vartheta')$ under the map
-   $(z,(v,w))\mapsto((z,v),(z,w))$.
-1. Let $X=Y=\{1,\dots,6\}$ with the uniform measure, and let $\pi=q$ be the map to $Z=\{0,1\}$ that takes a number to its remainder modulo
-   $2$. Then $\mu\otimes_Z\mu$ has the value $\frac1{18}$ at every pair of numbers of the same parity and the value $0$ at the other pairs.
-:::
-
-:::{prf:proof}
-(1) If $Z=\{c\}$, then $\varrho=\delta_c$, $\mu_c=\mu$, and $\nu_c=\nu$ ({prf:ref}`ex-fibre-measures`(1)).
-
-(2) Let $Y=Z$, and let $q$ be the identity map. Then $\nu=\varrho$, and $\nu_z=\delta_z$ for almost every $z$
-({prf:ref}`ex-fibre-measures`(2)). For measurable $A\subseteq X$ and $B\subseteq Z$ we obtain
-$(\mu\otimes_Z\varrho)(A\times B)=\int_B\mu_z(A)\,d\varrho(z)=\mu(A\cap\pi^{-1}(B))$. This is the measure of $A\times B$ for the image of
-$\mu$ under $x\mapsto(x,\pi(x))$. So the two finite measures are equal ({prf:ref}`thm-uniqueness-of-measures`). The first claim is the case
-in which $\pi$ is the identity map as well.
-
-(3) The fibre measures are $\delta_z\otimes\vartheta$ and $\delta_z\otimes\vartheta'$ ({prf:ref}`ex-fibre-measures`(3)). The product of
-these two measures is the image of $\vartheta\otimes\vartheta'$ under $(v,w)\mapsto((z,v),(z,w))$, and the integral over $z$ is the image of
-$\varrho\otimes(\vartheta\otimes\vartheta')$ by the definition of the product measure.
-
-(4) We have $\varrho(\{0\})=\varrho(\{1\})=\frac12$, and $\mu_z$ is the uniform measure on the three numbers with the remainder $z$. So the
-value at a pair of numbers with the remainder $z$ is $\frac12\cdot\frac13\cdot\frac13=\frac1{18}$.
-:::
-
 (sec-rip-functoriality)=
 ## Maps over the base and associativity
 
-The construction is compatible with maps between the extensions of $Z$.
+The construction is compatible with maps between the extensions of $Z$, and it can be iterated.
 
 :::{prf:theorem} Images under maps over the base
 :label: thm-images-of-relatively-independent-products
 
-Let $X'$ and $Y'$ be nonempty standard Borel spaces, and let $\pi'\colon X'\to Z$, $q'\colon Y'\to Z$, $\eta\colon X\to X'$, and
-$\theta\colon Y\to Y'$ be measurable maps with $\pi'\circ\eta=\pi$ and $q'\circ\theta=q$. Then the relatively independent product
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, and $q\colon Y\to Z$ be as in {prf:ref}`def-relatively-independent-product`. Let $X'$ and $Y'$ be
+nonempty standard Borel spaces, and let $\pi'\colon X'\to Z$, $q'\colon Y'\to Z$, $\eta\colon X\to X'$, and $\theta\colon Y\to Y'$ be
+measurable maps with $\pi'\circ\eta=\pi$ and $q'\circ\theta=q$. Then the relatively independent product
 $(\eta_{*}\mu)\otimes_Z(\theta_{*}\nu)$ over $\pi'$ and $q'$ is the image of $\mu\otimes_Z\nu$ under the map
 $(x,y)\mapsto(\eta(x),\theta(y))$.
 :::
@@ -216,10 +231,10 @@ second coordinates give the same maps to $Z$ up to null sets.
 :::{prf:theorem} Associativity
 :label: thm-associativity-of-relatively-independent-products
 
-Let $W$ be a nonempty standard Borel space with a finite measure $\xi$, and let $r\colon W\to Z$ be a measurable map with
-$r_{*}\xi=\varrho$. The map $((x,y),w)\mapsto(x,(y,w))$ takes the relatively independent product $(\mu\otimes_Z\nu)\otimes_Z\xi$ over the
-maps $(x,y)\mapsto\pi(x)$ and $r$ to the relatively independent product $\mu\otimes_Z(\nu\otimes_Z\xi)$ over the maps $\pi$ and
-$(y,w)\mapsto q(y)$.
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`. Let $W$ be a
+nonempty standard Borel space with a finite measure $\xi$, and let $r\colon W\to Z$ be a measurable map with $r_{*}\xi=\varrho$. The map
+$((x,y),w)\mapsto(x,(y,w))$ takes the relatively independent product $(\mu\otimes_Z\nu)\otimes_Z\xi$ over the maps $(x,y)\mapsto\pi(x)$ and
+$r$ to the relatively independent product $\mu\otimes_Z(\nu\otimes_Z\xi)$ over the maps $\pi$ and $(y,w)\mapsto q(y)$.
 :::
 
 :::{prf:proof}
@@ -232,12 +247,17 @@ these products to the second one by {prf:ref}`prop-rules-for-product-measures`(1
 (sec-rip-actions)=
 ## Actions of groups
 
+Let a group act on $X$, $Y$, and $Z$ such that $\pi$ and $q$ are factor maps. If the actions on $X$ and $Y$ preserve the measures, then an
+element $g$ of the group takes $\mu_z$ and $\nu_z$ to $\mu_{gz}$ and $\nu_{gz}$. So, up to null sets, it only permutes the products
+$\mu_z\otimes\nu_z$ of which $\mu\otimes_Z\nu$ is composed.
+
 :::{prf:theorem} Invariance under the action of a group
 :label: thm-invariance-of-the-relatively-independent-product
 
-Let a group $G$ act by measurable maps on $X$, $Y$, and $Z$ such that the actions on $X$ and $Y$ preserve $\mu$ and $\nu$, and let $\pi$ and
-$q$ be factor maps from these actions to the action on $Z$, for the measure $\varrho$. Then the action $g(x,y)=(gx,gy)$ of $G$ on
-$X\times Y$ preserves $\mu\otimes_Z\nu$.
+Let $\mu$, $\nu$, $\pi\colon X\to Z$, $q\colon Y\to Z$, and $\varrho$ be as in {prf:ref}`def-relatively-independent-product`. Let a group
+$G$ act by measurable maps on $X$, $Y$, and $Z$ such that the actions on $X$ and $Y$ preserve $\mu$ and $\nu$, and let $\pi$ and $q$ be
+factor maps from these actions to the action on $Z$, for the measure $\varrho$. Then the action $g(x,y)=(gx,gy)$ of $G$ on $X\times Y$
+preserves $\mu\otimes_Z\nu$.
 :::
 
 :::{prf:proof}
@@ -253,10 +273,11 @@ $$
 
 So the action of $G$ on $X\times Y$ with the measure $\mu\otimes_Z\nu$ is an extension of the actions on $X$ and on $Y$, and the two factor
 maps to the action on $Z$ that it has through $X$ and through $Y$ are equal almost everywhere. If $\mu$ and $\nu$ are ergodic for $G$, then
-$\mu\otimes_Z\nu$ need not be ergodic. If $Z$ has only one point, then it is the product $\mu\otimes\nu$, and the product of two ergodic
-actions need not be ergodic, as the exchange of the points of $\{0,1\}$ shows, for the uniform measure and $\mu=\nu$.
+$\mu\otimes_Z\nu$ need not be ergodic, even if $Z$ has only one point. For example, let the group with two elements exchange the two points
+of $X=Y=\{0,1\}$ with the uniform measure. This action is ergodic, but the set $\{(0,0),(1,1)\}$ is invariant and has the measure $\frac12$
+for the product measure.
 
-The theorem fails for monoids.
+The theorem fails for monoids, even for the iterates of a map that preserves a probability measure.
 
 :::{prf:example} The relatively independent square over the shift
 :label: ex-relative-square-over-the-shift
@@ -283,12 +304,14 @@ $z\mapsto(z,z)$. For this measure almost every pair $(x,y)$ satisfies $x=y$, and
 Hence the image is not equal to $\omega$.
 :::
 
-The relatively independent square shows how far the factor map is from being an isomorphism.
+The relatively independent square consists of pairs of points with the same image in the factor. The measure of the pairs of equal points
+shows how far the factor map is from being injective.
 
 :::{prf:proposition} The relatively independent square and the diagonal
 :label: prop-relative-square-and-diagonal
 
-Let $\mu(X)=1$, let $\omega=\mu\otimes_Z\mu$ be the relatively independent square of $\mu$ over $\pi$, and let $\Delta=\{(x,x):x\in X\}$.
+Let $\mu$, $\pi\colon X\to Z$, and $\varrho$ be as in {prf:ref}`def-fibre-measures`, and let $\mu(X)=1$. Let $\omega=\mu\otimes_Z\mu$ be the
+relatively independent square of $\mu$ over $\pi$, and let $\Delta=\{(x,x):x\in X\}$.
 
 1. $\displaystyle\omega(\Delta)=\int\mu_{\pi(x)}(\{x\})\,d\mu(x)$.
 1. We have $\omega(\Delta)=1$ if and only if $\pi$ is injective on a conull set.
@@ -318,8 +341,9 @@ uniform distribution on a set with $n$ elements. A measure on $X$ without atoms 
 $\frac1n$ in the second one.
 :::
 
-If $Z$ is a standard Borel space and a semigroup acts on $X$ and $Z$ such that $\pi$ is a factor map from a nonsingular action, then the
-condition in (2) says that $\pi$ is an isomorphism modulo null sets ({prf:ref}`thm-factor-maps-of-actions-that-are-isomorphisms`).
+Let $Z$ be a standard Borel space, and let a semigroup act by measurable maps on $X$ and $Z$ such that the action on $X$ is nonsingular and
+$\pi$ is a factor map. Then the condition in (2) says that $\pi$ is an isomorphism modulo null sets
+({prf:ref}`thm-factor-maps-of-actions-that-are-isomorphisms`).
 
 % history
 
@@ -332,19 +356,23 @@ Hahn and Banach (Lemma I.2, pp. 5–6 of {cite}`Furstenberg1967`). So a common e
 Furstenberg and Katznelson used the relatively independent product in 1978 in their proof of the multiple recurrence theorem for commuting
 maps. They call it the fibre product, and with its help they define relatively weakly mixing extensions, for the actions of a countable
 commutative group (pp. 276–277 of {cite}`FurstenbergKatznelson1978`). For conditional product measures, in which a measure on a product of
-copies of the factor takes the place of the measure on the factor, they refer to Furstenberg's paper of 1977 on the theorem of Szemerédi
-{cite:p}`Furstenberg1977` (p. 279 of {cite}`FurstenbergKatznelson1978`). The survey of Furstenberg, Katznelson, and Ornstein has the
-relatively independent square of a map that preserves a probability measure (p. 542 of {cite}`FurstenbergKatznelsonOrnstein1982`).
+copies of the factor takes the place of the measure on the factor, they refer to Furstenberg's paper of 1977 on the ergodic behaviour of
+diagonal measures {cite:p}`Furstenberg1977`, which we have not seen (p. 279 of {cite}`FurstenbergKatznelson1978`). The article of
+Furstenberg, Katznelson, and Ornstein on the theorem of Szemerédi has the relatively independent square of a map that preserves a
+probability measure (p. 542 of {cite}`FurstenbergKatznelsonOrnstein1982`).
 
 Furstenberg's book of 1981 has a section on relative products, for probability measures on compact metric spaces (Chapter 5, Section 5, pp.
 110–115 of {cite}`Furstenberg1981`). It contains the formula for the integral of a product of two square integrable functions, which
-characterises the measure (Proposition 5.10), the fibre measures (Proposition 5.12), the associative law, the independence of the choice of
-isomorphic spaces (Proposition 5.13), and the invariance under a commutative group (Proposition 5.14). It also explains that the events of
-the two spaces become independent conditioned upon the factor. In the theory of joinings the measure is called the relatively independent
-joining over the common factor (Section 3.1 of {cite}`delaRue2006Introduction`) (pp. 41–42 of {cite}`HostKra2018`). The examples over a
-point and over the whole space are in these two works (Section 3.2 of {cite}`delaRue2006Introduction`) (p. 42 of {cite}`HostKra2018`).
-Glasner, Host, and Rudolph computed the measure of the diagonal, as in {prf:ref}`prop-relative-square-and-diagonal`(3), for two ergodic
-joinings of ergodic maps (Lemma 1, p. 134 of {cite}`GlasnerHostRudolph1992`).
+characterises the measure (Proposition 5.10), the agreement of the two maps to the factor (Proposition 5.11), the fibre measures
+(Proposition 5.12), the associative law, the independence of the choice of isomorphic spaces (Proposition 5.13), and the invariance under a
+commutative group (Proposition 5.14). It also explains that the events of the two spaces become independent conditioned upon the factor. In
+the theory of joinings the measure is called the relatively independent joining over the common factor (Section 3.1 of
+{cite}`delaRue2006Introduction`) (pp. 41–42 of {cite}`HostKra2018`). The examples over a point and over the whole space are in these two
+works (Section 3.2 of {cite}`delaRue2006Introduction`) (p. 42 of {cite}`HostKra2018`). Glasner, Host, and Rudolph consider two ergodic
+joinings of ergodic maps of $X$ and $Y$, form their relatively independent product over $Y$, and take its image in $X\times X$. They prove
+that the diagonal has positive measure for this image if and only if the two joinings are equal and their fibre measures over $Y$ are
+uniform distributions on $r$ points, and that this measure is then $\frac1r$ (Lemma 1, p. 134 of {cite}`GlasnerHostRudolph1992`).
+{prf:ref}`prop-relative-square-and-diagonal`(3) is the corresponding statement for extensions.
 
 % formalisation-note
 
