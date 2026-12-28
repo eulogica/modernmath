@@ -1,26 +1,26 @@
 (sec-gauss-map)=
 # The Gauss map
 
-The Gauss map takes a number $x$ with $0<x<1$ to the fractional part of $\frac1x$, and it takes $0$ to $0$. It removes the first partial
-quotient from the continued fraction expansion of $x$, and it is ergodic for the Gauss measure, the probability measure on $[0,1)$ with the
-density $\frac1{(1+x)\log2}$. So the ergodic theorem describes the partial quotients of almost every number. For example, the number
-$x=\sqrt2-1$ satisfies $\frac1x=2+x$. It is a fixed point of the Gauss map, and all its partial quotients after the first one, which is $0$,
-are equal to $2$. For almost every number, in contrast, the proportion of the partial quotients that are equal to $2$ is
+The Gauss map takes a number between $0$ and $1$ to the fractional part of its reciprocal. It removes the first partial quotient from the
+continued fraction expansion of the number, and it is ergodic for the Gauss measure, the probability measure on $[0,1)$ with the density
+$\frac1{(1+x)\log2}$. So the ergodic theorem describes the partial quotients of almost every number. For example, the number $x=\sqrt2-1$
+satisfies $\frac1x=2+x$. So it is a fixed point of the Gauss map, and all its partial quotients are equal to $2$, if the integer part $0$ is
+not counted. For almost every number, in contrast, the proportion of the partial quotients that are equal to $2$ is
 $\log_2\frac98\approx0.17$.
 
 This page contains, as its main results, the invariance of the Gauss measure under the Gauss map
 ({prf:ref}`thm-invariance-of-the-gauss-measure`); the ergodicity of the Gauss map ({prf:ref}`thm-ergodicity-of-the-gauss-map`), with the
-uniqueness of the Gauss measure among the absolutely continuous invariant measures ({prf:ref}`cor-uniqueness-of-the-gauss-measure`); the
-frequencies of the partial quotients of almost every number ({prf:ref}`thm-frequencies-of-partial-quotients`); Khinchin's theorem on the
-geometric means of the partial quotients ({prf:ref}`thm-khinchin-constant`); and Lévy's theorem on the growth of the denominators of the
-convergents ({prf:ref}`thm-levy-constant`).
+uniqueness of the Gauss measure, up to a constant factor, among the absolutely continuous invariant measures
+({prf:ref}`cor-uniqueness-of-the-gauss-measure`); the frequencies of the partial quotients of almost every number
+({prf:ref}`thm-frequencies-of-partial-quotients`); Khinchin's theorem on the geometric means of the partial quotients
+({prf:ref}`thm-khinchin-constant`); and Lévy's theorem on the growth of the denominators of the convergents ({prf:ref}`thm-levy-constant`).
 
 It also contains the definitions of the Gauss map ({prf:ref}`def-gauss-map`) and of the Gauss measure ({prf:ref}`def-gauss-measure`); the
 inverse branches of the Gauss map ({prf:ref}`prop-inverse-branches-of-the-gauss-map`); its relation to continued fractions
-({prf:ref}`prop-gauss-map-and-continued-fractions`); the comparison of the Gauss measure with Lebesgue measure
-({prf:ref}`prop-values-of-the-gauss-measure`); the sets of numbers whose first partial quotients are given
+({prf:ref}`prop-gauss-map-and-continued-fractions`); the values of the Gauss measure on intervals and its comparison with Lebesgue measure
+({prf:ref}`prop-values-of-the-gauss-measure`); the sets of the numbers whose first partial quotients are given
 ({prf:ref}`prop-cylinders-of-the-gauss-map`), and the estimate for them on which the proof of ergodicity rests
-({prf:ref}`prop-distortion-of-the-gauss-map`); the arithmetic means of the partial quotients
+({prf:ref}`prop-distortion-of-the-gauss-map`); the arithmetic means of the partial quotients, which tend to infinity for almost every number
 ({prf:ref}`prop-arithmetic-means-of-partial-quotients`); and the Farey map, which induces the Gauss map on the interval $(\frac12,1]$ and
 preserves an infinite measure ({prf:ref}`ex-farey-map`).
 
@@ -29,8 +29,9 @@ $(0,1)$, whose complement in $[0,1)$ is countable and therefore a null set. The 
 greatest integer that is at most $t$, $\log$ is the natural logarithm, and $\log_2t=\frac{\log t}{\log2}$. For $x\in[0,1)$ let
 $\alpha_k(x)$, $a_k(x)$, $p_k(x)$, $q_k(x)$, and $\delta_k(x)$ be the numbers that belong to the continued fraction expansion of $x$ by
 {prf:ref}`def-continued-fraction-expansion`. So $a_0(x)=0$, the numbers $a_k(x)$ with $k\geq1$ are positive integers, and they are defined
-for every $k$ if and only if $x$ is irrational ({prf:ref}`prop-finite-continued-fractions`). The terms invariant measure and ergodic are
-those of {prf:ref}`def-measure-preserving-map` and {prf:ref}`def-ergodic-map`.
+for every $k$ if and only if $x$ is irrational ({prf:ref}`prop-finite-continued-fractions`). The number $a_0(x)=0$ is not counted among the
+first partial quotients of $x$. The terms invariant measure and ergodic are those of {prf:ref}`def-measure-preserving-map` and
+{prf:ref}`def-ergodic-map`.
 
 (sec-gauss-map-and-continued-fractions)=
 ## The map and continued fractions
@@ -44,6 +45,9 @@ $$
 G(x)=\frac1x-\Big\lfloor\frac1x\Big\rfloor\quad\text{for }0<x<1,\qquad G(0)=0 .
 $$
 :::
+
+For $0<x<1$ the integer part of $\frac1x$ is the partial quotient $a_1(x)$, and so the definition says that $x=\frac1{a_1(x)+G(x)}$. On the
+set of the points $x$ with a given value $a_1(x)=a$ the Gauss map is therefore injective, and $y\mapsto\frac1{a+y}$ is the inverse map.
 
 :::{prf:proposition} Inverse branches
 :label: prop-inverse-branches-of-the-gauss-map
@@ -59,8 +63,9 @@ $$
 (1) We have $\frac1x=a+y>1$ and $0\leq y<1$. (2) If $0<x<1$ and $a=\lfloor\frac1x\rfloor$, then $a\geq1$ and $\frac1x=a+G(x)$. So the points
 $x\in(0,1)$ with $G(x)=y$ are of the form $\frac1{a+y}$, and by (1) all these numbers have the property, except $\frac11=1$ in the case
 $y=0$. Moreover $G(0)=0$. (3) For every integer $a\geq1$ the map $G$ is equal to the continuous function $x\mapsto\frac1x-a$ on the interval
-$(\frac1{a+1},\frac1a]\cap(0,1)$. So $G$ is measurable by {prf:ref}`prop-measurable-in-pieces`(1). If $x\neq0$, then $\frac1x$ and $G(x)$
-differ by an integer, and so $G(x)$ is rational if and only if $x$ is.
+$(\frac1{a+1},\frac1a]\cap(0,1)$, and these intervals and $\{0\}$ cover $[0,1)$. So $G$ is measurable by
+{prf:ref}`prop-measurable-in-pieces`(1). If $x\neq0$, then $\frac1x$ and $G(x)$ differ by an integer, and so $G(x)$ is rational if and only
+if $x$ is.
 :::
 
 :::{prf:proposition} The Gauss map and continued fractions
@@ -98,12 +103,16 @@ $$
 This is the second formula, since $q_n\geq1$ and $q_{n-1}\geq0$.
 :::
 
-So if $x$ has the partial quotients $0,a_1,a_2,a_3,\dots$, then $G(x)$ has the partial quotients $0,a_2,a_3,\dots$. The set of the fixed
-points of $G$ consists of $0$ and of the numbers $x_a=\frac12\big(\sqrt{a^2+4}-a\big)$ with integers $a\geq1$, which are the positive
-solutions of $x=\frac1{a+x}$ and have the partial quotients $0,a,a,a,\dots$.
+So if $x$ has the expansion $0,a_1,a_2,a_3,\dots$, then $G(x)$ has the expansion $0,a_2,a_3,\dots$. The fixed points of $G$ are $0$ and the
+numbers $x_a=\frac12\big(\sqrt{a^2+4}-a\big)$ with integers $a\geq1$, which are the positive solutions of $x=\frac1{a+x}$ and have the
+expansion $0,a,a,a,\dots$.
 
 (sec-gauss-measure)=
 ## The Gauss measure
+
+Lebesgue measure is not invariant under the Gauss map: the set $G^{-1}([0,\frac12))$ contains the intervals $(\frac23,1)$,
+$(\frac25,\frac12)$, $(\frac27,\frac13)$, and $(\frac29,\frac14)$, whose lengths have the sum $\frac{641}{1260}>\frac12$. A measure with the
+same null sets is invariant.
 
 :::{prf:definition} Gauss measure
 :label: def-gauss-measure
@@ -123,15 +132,24 @@ $$
    particular $\gamma$ is a probability measure.
 1. We have $\frac1{2\log2}\lambda(B)\leq\gamma(B)\leq\frac1{\log2}\lambda(B)$ for every Borel set $B\subseteq[0,1)$. So $\gamma$ and
    $\lambda$ have the same null sets.
+1. For every integer $r\geq1$ the set $I_r=\{y\in(0,1):\lfloor\frac1y\rfloor=r\}$ has the Gauss measure
+   $\gamma(I_r)=\log_2\big(1+\frac1{r(r+2)}\big)$.
 :::
 
 :::{prf:proof}
 (1) The function $x\mapsto\log(1+x)$ has the derivative $\frac1{1+x}$, and {prf:ref}`thm-second-fundamental-theorem-of-calculus`(1) applies.
 For $s=0$ and $t=1$ the value is $1$. (2) The density has values between $\frac1{2\log2}$ and $\frac1{\log2}$, and
-{prf:ref}`prop-rules-for-densities`(1) applies.
+{prf:ref}`prop-rules-for-densities`(1) applies. (3) The set $I_r$ consists of the points $y\in(0,1)$ with $\frac1{r+1}<y\leq\frac1r$. So by
+(1)
+
+$$
+\gamma(I_r)=\log_2\frac{1+\frac1r}{1+\frac1{r+1}}=\log_2\frac{(r+1)^2}{r(r+2)},
+$$
+
+and $(r+1)^2=r(r+2)+1$.
 :::
 
-By (2), almost every number for $\gamma$ is the same as almost every number for Lebesgue measure.
+By (2) a statement holds for almost every number with respect to $\gamma$ if and only if it does so with respect to Lebesgue measure.
 
 :::{prf:theorem} Invariance of the Gauss measure
 :label: thm-invariance-of-the-gauss-measure
@@ -155,6 +173,9 @@ generates the Borel sets of $[0,1)$, and $\gamma$ is finite. The claim follows w
 
 (sec-gauss-map-ergodicity)=
 ## Ergodicity
+
+The proof that $G$ is ergodic compares an invariant set with the sets of the numbers whose first $n$ partial quotients are given. The
+iterate $G^n$ stretches each of these small sets over the whole interval, and it does so almost evenly.
 
 :::{prf:proposition} Numbers with given first partial quotients
 :label: prop-cylinders-of-the-gauss-map
@@ -200,7 +221,9 @@ $q_0,q_1,\dots,q_n$ do not decrease ({prf:ref}`prop-convergents-of-continued-fra
 the second one because $\lambda(\Delta)\leq q_n^{-2}$.
 :::
 
-On $\Delta$ the map $G^n$ changes the proportions of sets only by a factor that is bounded independently of $n$ and of $\Delta$.
+We call the sets $\Delta$ of this proposition, for all $n\in\mathbb{N}$ and all $a_1,\dots,a_n$, the cylinders of the Gauss map. On a
+cylinder with $n$ given partial quotients the map $G^n$ changes the proportions of sets only by a factor that is bounded independently of
+$n$ and of the cylinder.
 
 :::{prf:proposition} Bounded distortion
 :label: prop-distortion-of-the-gauss-map
@@ -226,6 +249,9 @@ Since $0\leq q_{n-1}\leq q_n$, the integrand is at most $\frac1{q_n^2}\leq\frac2
 $\frac1{(q_n+q_{n-1})^2}\geq\frac1{2q_n(q_n+q_{n-1})}$. Here $\frac1{q_n(q_n+q_{n-1})}=\lambda(\Delta)$.
 :::
 
+By this proposition an invariant set $B$ of positive measure takes up at least the proportion $\frac12\lambda(B)$ of every cylinder. Since
+the cylinders become arbitrarily small, the complement of $B$ must then be a null set.
+
 :::{prf:theorem} Ergodicity of the Gauss map
 :label: thm-ergodicity-of-the-gauss-map
 
@@ -234,20 +260,22 @@ $0$ or $1$.
 :::
 
 :::{prf:proof}
-Let $B\subseteq[0,1)$ be a Borel set with $G^{-1}(B)=B$, and let $E=[0,1)\setminus B$. We show that $\lambda(E)\lambda(B)=0$. We call the
-sets $\Delta$ of {prf:ref}`prop-cylinders-of-the-gauss-map`, for all $n\in\mathbb{N}$ and all $a_1,\dots,a_n$, cylinders. By
-{prf:ref}`prop-distortion-of-the-gauss-map` every cylinder satisfies
+Let $B\subseteq[0,1)$ be a Borel set with $G^{-1}(B)=B$, and let $E=[0,1)\setminus B$. We show that $\lambda(E)\lambda(B)=0$. By
+{prf:ref}`prop-distortion-of-the-gauss-map` every cylinder $\Delta$, with $n$ given partial quotients, satisfies
 
 $$
 \lambda(\Delta\cap B)=\lambda\big(\Delta\cap G^{-n}(B)\big)\geq\tfrac12\,\lambda(\Delta)\,\lambda(B).
 $$
 
 Let $\varepsilon>0$. By {prf:ref}`thm-regularity-metrizable`(1) there is an open subset $U$ of $[0,1)$ with $E\subseteq U$ and
-$\lambda(U\setminus E)<\varepsilon$. For $x\in J$ let $\Delta_n(x)$ be the cylinder of the numbers in $J$ whose partial quotients
-$a_1,\dots,a_n$ are the same as those of $x$. By {prf:ref}`prop-cylinders-of-the-gauss-map` it is contained in an interval of length at most
-$2^{1-n}$ that contains $x$. So for $x\in U\cap J$ there is a least $n\in\mathbb{N}$ with $\Delta_n(x)\subseteq U$. Let $\mathcal{D}$ be the
-family of these cylinders $\Delta_n(x)$ for all $x\in U\cap J$. It is countable, its union is $U\cap J$, and two different members are
-disjoint, because of two cylinders with a common point one contains the other one. Hence
+$\lambda(U\setminus E)<\varepsilon$. We divide $U\cap J$ into cylinders. For $x\in J$ and $n\in\mathbb{N}$ let $\Delta_n(x)$ be the cylinder
+of the numbers in $J$ whose partial quotients $a_1,\dots,a_n$ are the same as those of $x$. By {prf:ref}`prop-cylinders-of-the-gauss-map` it
+is contained in an interval of length at most $2^{1-n}$ that contains $x$. So for $x\in U\cap J$ there is a least $n\in\mathbb{N}$ with
+$\Delta_n(x)\subseteq U$, which we denote by $n(x)$. Let $\mathcal{D}$ be the family of the cylinders $\Delta_{n(x)}(x)$ for all
+$x\in U\cap J$. There are only countably many cylinders, and the union of $\mathcal{D}$ is $U\cap J$. Two different members of $\mathcal{D}$
+are disjoint: if $z$ is a common point of the members that belong to $x$ and $y$, and if $n(x)\leq n(y)$, then
+$\Delta_{n(x)}(y)=\Delta_{n(x)}(z)=\Delta_{n(x)}(x)\subseteq U$, and so $n(y)=n(x)$ by the choice of $n(y)$, and the two members are equal.
+Hence
 
 $$
 \lambda(U\cap B)=\sum_{\Delta\in\mathcal{D}}\lambda(\Delta\cap B)\geq\tfrac12\,\lambda(B)\sum_{\Delta\in\mathcal{D}}\lambda(\Delta)
@@ -279,7 +307,10 @@ The Gauss map has many other invariant probability measures, for example the poi
 (sec-gauss-map-partial-quotients)=
 ## The partial quotients of almost every number
 
-In the rest of the page, almost every number is meant for Lebesgue measure on $(0,1)$.
+If $x$ is irrational, then $a_k(x)=\lfloor\frac1{G^{k-1}(x)}\rfloor$ for every $k\geq1$. So the mean of a function of the first $n$ partial
+quotients of $x$ is an average along the orbit of $x$ under $G$, and each of the following theorems is an application of the pointwise
+ergodic theorem to a suitable function. Almost every number is meant for Lebesgue measure on $(0,1)$, or, which is the same, for the Gauss
+measure.
 
 :::{prf:theorem} Frequencies of the partial quotients
 :label: thm-frequencies-of-partial-quotients
@@ -292,16 +323,11 @@ $$
 :::
 
 :::{prf:proof}
-Let $x\in J$. By {prf:ref}`prop-gauss-map-and-continued-fractions`(1) we have $a_k(x)=r$ if and only if $G^{k-1}(x)$ is in the set $I_r$ of
-the points of $(0,1)$ with $\frac1{r+1}<y\leq\frac1r$. By {prf:ref}`thm-ergodicity-of-the-gauss-map` and {prf:ref}`cor-frequency-of-visits`
-the frequency of these $k$ converges for almost every $x$ to
-
-$$
-\gamma(I_r)=\log_2\frac{1+\frac1r}{1+\frac1{r+1}}=\log_2\frac{(r+1)^2}{r(r+2)}=\log_2\Big(1+\frac1{r(r+2)}\Big),
-$$
-
-where the exceptional set is a null set for Lebesgue measure as well ({prf:ref}`prop-values-of-the-gauss-measure`). The union of the
-exceptional sets for all $r$ is a null set.
+Let $x\in J$ and $r\geq1$. By {prf:ref}`prop-gauss-map-and-continued-fractions`(1) we have $a_k(x)=r$ if and only if $G^{k-1}(x)$ is in the
+set $I_r$ of {prf:ref}`prop-values-of-the-gauss-measure`(3). The numbers $k-1$ run through $0,\dots,n-1$. So by
+{prf:ref}`thm-ergodicity-of-the-gauss-map` and {prf:ref}`cor-frequency-of-visits` the frequency converges to
+$\gamma(I_r)=\log_2\big(1+\frac1{r(r+2)}\big)$ for all $x$ outside a null set of $\gamma$, which is a null set for Lebesgue measure as well
+({prf:ref}`prop-values-of-the-gauss-measure`(2)). The union of the exceptional sets for all $r$ is a null set.
 :::
 
 So about $41.5$ per cent of the partial quotients of almost every number are equal to $1$, about $17$ per cent are equal to $2$, and about
@@ -320,17 +346,17 @@ and the infinite product converges to a finite number.
 :::
 
 :::{prf:proof}
-Let $f(y)=\log\lfloor\frac1y\rfloor$ for $0<y<1$ and $f(0)=0$. This function is nonnegative and has the value $\log r$ on the set $I_r$ in
-the proof of {prf:ref}`thm-frequencies-of-partial-quotients`. So
+Let $f(y)=\log\lfloor\frac1y\rfloor$ for $0<y<1$ and $f(0)=0$. This function is nonnegative and has the value $\log r$ on the set $I_r$ of
+{prf:ref}`prop-values-of-the-gauss-measure`(3). So
 
 $$
 \int f\,d\gamma=\sum_{r\geq1}\log r\,\log_2\Big(1+\frac1{r(r+2)}\Big)\leq\frac1{\log2}\sum_{r\geq1}\frac{\log r}{r^2}<\infty ,
 $$
 
-since $\log(1+u)\leq u$ for $u\geq0$ and $\log r\leq2\sqrt r$. For $x\in J$ we have $\log a_k(x)=f(G^{k-1}(x))$ by
-{prf:ref}`prop-gauss-map-and-continued-fractions`(1). By {prf:ref}`thm-ergodicity-of-the-gauss-map` and
+since $\log(1+u)\leq u$ for $u\geq0$ and $\log r\leq2\sqrt r$. In particular $f$ is integrable. For $x\in J$ we have
+$\log a_k(x)=f(G^{k-1}(x))$ by {prf:ref}`prop-gauss-map-and-continued-fractions`(1). By {prf:ref}`thm-ergodicity-of-the-gauss-map` and
 {prf:ref}`thm-birkhoff-theorem-for-ergodic-maps` the means $\frac1n\sum_{k=1}^n\log a_k(x)$ converge for almost every $x$ to the integral,
-and this number is the sum of the numbers $\log_2r\,\log\big(1+\frac1{r(r+2)}\big)$, that is, $\log K$.
+and $\int f\,d\gamma=\sum_{r\geq1}\log_2r\,\log\big(1+\frac1{r(r+2)}\big)=\log K$.
 :::
 
 The value of the constant is $K=2.685\dots$.
@@ -343,7 +369,7 @@ For almost every $x\in(0,1)$ we have $\frac1n\big(a_1(x)+\dots+a_n(x)\big)\to\in
 
 :::{prf:proof}
 Let $g(y)=\lfloor\frac1y\rfloor$ for $0<y<1$ and $g(0)=0$. Since $\log_2$ is concave, $\log_2(1+u)\geq u$ for $0\leq u\leq1$. With the
-values $\gamma(I_r)$ in the proof of {prf:ref}`thm-frequencies-of-partial-quotients` we obtain
+values $\gamma(I_r)$ of {prf:ref}`prop-values-of-the-gauss-measure`(3) we obtain
 
 $$
 \int g\,d\gamma=\sum_{r\geq1}r\,\log_2\Big(1+\frac1{r(r+2)}\Big)\geq\sum_{r\geq1}\frac1{r+2}=\infty .
@@ -366,8 +392,11 @@ as $n\to\infty$.
 :::
 
 :::{prf:proof}
-Let $f(y)=-\log y$ for $0<y<1$ and $f(0)=0$. For $j\in\mathbb{N}$ the function $\frac{y^{j+1}}{(j+1)^2}-\frac{y^{j+1}\log y}{j+1}$ is
-bounded on $(0,1)$ and has the derivative $-y^j\log y\geq0$. So by {prf:ref}`thm-fundamental-theorem-for-improper-integrals`(1) and (2)
+Let $f(y)=-\log y$ for $0<y<1$ and $f(0)=0$. We compute $c=\int f\,d\gamma$, apply the ergodic theorem to $f$, whose averages along the
+orbit of $x$ are the numbers $-\frac1n\log\delta_{n-1}(x)$, and compare $\delta_{n-1}(x)$ with $\frac1{q_n(x)}$.
+
+For $j\in\mathbb{N}$ the function $\frac{y^{j+1}}{(j+1)^2}-\frac{y^{j+1}\log y}{j+1}$ is bounded on $(0,1)$ and has the derivative
+$-y^j\log y\geq0$. So by {prf:ref}`thm-fundamental-theorem-for-improper-integrals`(1) and (2)
 
 $$
 \int_0^1-y^j\log y\,dy=\frac1{(j+1)^2}.
@@ -375,28 +404,33 @@ $$
 
 In particular $f$ is integrable for $\lambda$, and for $\gamma$ as well, because the density of $\gamma$ is bounded. For $m\geq1$ and
 $0<y<1$ the sum $s_m(y)=\sum_{j=0}^{m-1}(-y)^j=\frac{1-(-y)^m}{1+y}$ satisfies $|s_m(y)|\leq2$, and it converges to $\frac1{1+y}$ for
-$m\to\infty$. By {prf:ref}`thm-dominated-convergence` and {prf:ref}`ex-zeta-at-two`
+$m\to\infty$. So we can integrate $f\,s_m$ term by term and let $m\to\infty$, by {prf:ref}`thm-dominated-convergence` with the bound $2f$.
+With {prf:ref}`ex-zeta-at-two` we obtain
 
 $$
 \begin{aligned}
-\log2\int f\,d\gamma&=\int_0^1\frac{-\log y}{1+y}\,dy=\sum_{j=0}^\infty\frac{(-1)^j}{(j+1)^2}\\
+c\log2&=\int_0^1\frac{-\log y}{1+y}\,dy=\sum_{j=0}^\infty\frac{(-1)^j}{(j+1)^2}\\
 &=\sum_{r=1}^\infty\frac1{r^2}-2\sum_{r=1}^\infty\frac1{(2r)^2}=\frac{\pi^2}6-\frac{\pi^2}{12}=\frac{\pi^2}{12}.
 \end{aligned}
 $$
 
-Let $c=\int f\,d\gamma=\frac{\pi^2}{12\log2}$. By {prf:ref}`thm-ergodicity-of-the-gauss-map` and
-{prf:ref}`thm-birkhoff-theorem-for-ergodic-maps` almost every $x\in J$ satisfies $\frac1n\sum_{k=0}^{n-1}f(G^k(x))\to c$. Let $x$ be such a
-number, and let $n\geq1$. By {prf:ref}`prop-gauss-map-and-continued-fractions`(2) the sum is $-\log\delta_{n-1}(x)$, and so
-$\frac1n\log\delta_{n-1}(x)\to-c$.
+By {prf:ref}`thm-ergodicity-of-the-gauss-map` and {prf:ref}`thm-birkhoff-theorem-for-ergodic-maps` almost every $x\in J$ satisfies
+$\frac1n\sum_{k=0}^{n-1}f(G^k(x))\to c$. Let $x$ be such a number, and let $n\geq1$. By {prf:ref}`prop-gauss-map-and-continued-fractions`(2)
+the sum is $-\log\delta_{n-1}(x)$, and so $\frac1n\log\delta_{n-1}(x)\to-c$.
 
-By {prf:ref}`prop-convergents-of-continued-fractions`(3) we have $q_n\delta_{n-1}+q_{n-1}\delta_n=1$ for the numbers that belong to $x$, and
-$\delta_n<\delta_{n-1}$ and $q_{n-1}\leq q_n$ by parts (2) and (4) of the same proposition. So $\frac12<q_n\delta_{n-1}\leq1$, and
-$|\log q_n+\log\delta_{n-1}|\leq\log2$. This proves the first claim. Finally $\big|x-\frac{p_n}{q_n}\big|=\frac{\delta_n}{q_n}$, and
-$\frac1n\log\delta_n-\frac1n\log q_n\to-2c$.
+We write $\delta_k$, $p_k$, and $q_k$ for the numbers that belong to $x$. By {prf:ref}`prop-convergents-of-continued-fractions`(3) we have
+$q_n\delta_{n-1}+q_{n-1}\delta_n=1$, and $\delta_n<\delta_{n-1}$ and $q_{n-1}\leq q_n$ by parts (2) and (4) of the same proposition. So
+$\frac12<q_n\delta_{n-1}\leq1$, and $|\log q_n+\log\delta_{n-1}|\leq\log2$. This proves the first claim. Finally
+$\big|x-\frac{p_n}{q_n}\big|=\frac{\delta_n}{q_n}$, and $\frac1n\log\delta_n-\frac1n\log q_n\to-2c$.
 :::
+
+With $c=\frac{\pi^2}{12\log2}$ we have $e^{2c}\approx10.7$. So for almost every number each further partial quotient improves the
+approximation by the convergents, in the long-term mean, by a little more than one decimal place.
 
 (sec-farey-map)=
 ## The Farey map
+
+The Gauss map is induced by a map with only two branches, which takes $r$ steps where the Gauss map removes a partial quotient $r$.
 
 :::{prf:example} The Farey map
 :label: ex-farey-map
@@ -453,34 +487,47 @@ partial quotients is less than $x$. He writes that he has found by very simple a
 infinite $n$, and that he did not succeed in determining the difference for large finite values of $n$ (pp. 371–372 of {cite}`Gauss1917`).
 The limit is the Gauss measure of the interval $[0,x]$.
 
-The proof of this formula was given by Kuzmin at the congress of Bologna in 1928 (note 1, p. 178 of {cite}`Levy1929`). The printed version
-of his lecture has the bound $O(e^{-c\sqrt n})$ for the difference, where $c>0$ is a constant (p. 89 of {cite}`Kuzmin1932`). He notes that
-the densities $\frac a{1+x}$ with a constant $a$ are reproduced by the recursion for the densities of the successive remainders (p. 84 of
-{cite}`Kuzmin1932`). This is the invariance in {prf:ref}`thm-invariance-of-the-gauss-measure`. Lévy found another proof independently, with
-a geometric rate of convergence (pp. 184–188 of {cite}`Levy1929`), and he proved in the same paper that for almost every number the
-frequency of every partial quotient is the one in {prf:ref}`thm-frequencies-of-partial-quotients` (pp. 190–192 of {cite}`Levy1929`).
-
-Khinchin proved in 1935 that for almost every number the means of $f(a_1),\dots,f(a_n)$ converge to the expected limit for every nonnegative
-function $f$ with $f(r)=O(r^{1-\delta})$ for some $\delta>0$ (p. 368 of {cite}`Khintchine1935Kettenbruch`); the case $f=\log$ is
-{prf:ref}`thm-khinchin-constant` (p. 376 of {cite}`Khintchine1935Kettenbruch`). His paper contains the lengths in
-{prf:ref}`prop-cylinders-of-the-gauss-map`(2) and estimates for the sets of numbers with given partial quotients (pp. 366–367 of
-{cite}`Khintchine1935Kettenbruch`). He then showed that $q_n^{1/n}$ converges to an absolute constant for almost every number (p. 283 of
-{cite}`Khintchine1936`), and Lévy found the value $e^{\pi^2/(12\log2)}$ of this constant (note 5, p. 289 of {cite}`Levy1936`).
-
-Knopp proved in 1926 that a measurable set of irrational numbers in $(0,1)$ has measure $0$ or $1$ if, for every irrational number $x$ in
+In 1926 Knopp proved that a measurable set of irrational numbers in $(0,1)$ has measure $0$ or $1$ if, for every irrational number $x$ in
 $(0,1)$, it contains either all or none of the numbers whose expansions arise from that of $x$ by the removal of finitely many partial
 quotients at the beginning (Satz 11, p. 421 of {cite}`Knopp1926`). These are the numbers $G^k(x)$ with $k\in\mathbb{N}$, and the sets are
-the invariant sets of the Gauss map. Ryll-Nardzewski, who credits this theorem to Knopp, proved it by the density theorem in 1951, showed
-that the Gauss measure is, up to a constant factor, the only finite absolutely continuous invariant measure, and derived the theorems of
-Lévy and Khinchin on the partial quotients from the ergodic theorem. He attributes the definition of the map as a transformation of the
-irrational numbers, and the proposal to study its ergodic properties, to Marczewski, and the proposition on arithmetic means to Hartman (pp.
-74–78 of {cite}`RyllNardzewski1951`).
+the invariant sets of the Gauss map. So this is the ergodicity in {prf:ref}`thm-ergodicity-of-the-gauss-map`, without the language of
+ergodic theory.
 
-The proof of ergodicity by the inequalities of {prf:ref}`prop-distortion-of-the-gauss-map`, and Lévy's theorem as a consequence of the
-ergodic theorem, are in Billingsley's book, where $\log q_n$ is compared with a Birkhoff sum by means of the convergents of the numbers
-$G^k(x)$ (pp. 319–324 of {cite}`Billingsley1995`). Walters's book has the invariance and derives the frequencies of the partial quotients
-from the ergodic theorem (p. 24 of {cite}`Walters1982`). The survey of Nicol and Petersen states that the Farey map is ergodic for the
-infinite measure with the density $\frac1x$ (p. 10 of {cite}`NicolPetersen2023`).
+The formula of Gauss was proved by Kuzmin at the congress of Bologna in 1928 (note 1, p. 178 of {cite}`Levy1929`). The printed version of
+his lecture, of 1932, has the bound $O(e^{-c\sqrt n})$ for the difference, where $c>0$ is a constant (p. 89 of {cite}`Kuzmin1932`). It
+contains the remark that the densities $\frac a{1+x}$ with a constant $a$ are reproduced by the recursion for the densities of the
+successive remainders (p. 84 of {cite}`Kuzmin1932`), which is the invariance in {prf:ref}`thm-invariance-of-the-gauss-measure`, and the
+theorem that no other Riemann integrable functions have this property (p. 89 of {cite}`Kuzmin1932`). Lévy found another proof of the formula
+independently, with a geometric rate of convergence (pp. 186–188 of {cite}`Levy1929`). He proved in the same paper that for almost every
+number the frequency of every partial quotient is the one in {prf:ref}`thm-frequencies-of-partial-quotients`, and that every finite block of
+partial quotients has the frequency given by the Gauss measure (pp. 190–192 of {cite}`Levy1929`).
+
+Khinchin, who signed his papers on this subject as Khintchine, proved in 1935 that for almost every number the means of
+$f(a_1),\dots,f(a_n)$ converge to the expected limit for every nonnegative function $f$ with $f(r)=O(r^{1-\delta})$ for some $\delta>0$ (p.
+368 of {cite}`Khintchine1935Kettenbruch`); the case $f=\log$ is {prf:ref}`thm-khinchin-constant` (p. 376 of
+{cite}`Khintchine1935Kettenbruch`). His paper contains the lengths in {prf:ref}`prop-cylinders-of-the-gauss-map`(2) and the bounds $\frac12$
+and $2$ of {prf:ref}`prop-distortion-of-the-gauss-map`, for the density of the later remainder when the first partial quotients are given
+(pp. 366–367 of {cite}`Khintchine1935Kettenbruch`). In 1936 he showed that $q_n^{1/n}$ converges to an absolute constant for almost every
+number (p. 283 of {cite}`Khintchine1936`), and Lévy, whom he had informed of this result by a letter, found the value $e^{\pi^2/(12\log2)}$
+of the constant (note 5, p. 289 of {cite}`Levy1936`).
+
+Doeblin's paper of 1940, which was written about two years earlier, treats the partial quotients of a random number as a chain with complete
+connections, that is, as a random process in which the law of each term depends on all the earlier ones. He proves the formula of Gauss
+again, where he uses that its law is an invariant measure of this chain, and adds a central limit theorem and a law of the iterated
+logarithm for the sums $f(a_1)+\dots+f(a_n)$ with a bounded function $f$ that is not constant (pp. 353–360 of {cite}`Doeblin1940`).
+Ryll-Nardzewski applied ergodic theory to continued fractions in a paper of 1951. He proves the theorem of Knopp by the density theorem and
+the invariance of the Gauss measure, notes that the Gauss measure is, up to a constant factor, the only finite absolutely continuous
+invariant measure, and derives the theorems of Lévy and Khinchin on the partial quotients from the ergodic theorem. He attributes the
+definition of the map as a transformation of the irrational numbers, and the proposal to study its ergodic properties, to Marczewski, and
+the proposition on arithmetic means to Hartman (pp. 74–78 of {cite}`RyllNardzewski1951`).
+
+Billingsley's book proves the ergodicity by the inequalities of {prf:ref}`prop-distortion-of-the-gauss-map` for intervals $B$, and derives
+Lévy's theorem from the ergodic theorem, where $\log q_n$ is compared with a Birkhoff sum by means of the convergents of the numbers
+$G^k(x)$ (pp. 319–324 of {cite}`Billingsley1995`). The proof on this page uses the product formula of
+{prf:ref}`prop-gauss-map-and-continued-fractions`(2) instead. Walters's book states the invariance and says that the frequencies of the
+partial quotients follow from the ergodic theorem (p. 24 of {cite}`Walters1982`). The survey of Nicol and Petersen states that the Farey map
+is ergodic for the infinite measure with the density $\frac1x$, and names Rényi and Parry for this result (p. 10 of
+{cite}`NicolPetersen2023`).
 
 % formalisation-note
 
