@@ -146,7 +146,7 @@ In the category of sets every injective map $C\to A$ is a coprojection, since $A
 {prf:ref}`thm-extensive-van-kampen-square`.
 
 For the second part, pullbacks in $\mathcal C^{\mathcal A}$ are computed objectwise by {prf:ref}`prop-limits-functor-categories`. A morphism is a monomorphism if and only if its kernel pair consists of identities ({prf:ref}`prop-mono-kernel-pair`). So a morphism
-of $\mathcal C^{\mathcal A}$ is a monomorphism if and only if all its components are. By the same proposition, pushouts along monomorphisms exist and are computed objectwise. So for a cube over such a pushout, a face is a pushout square or a pullback square if and only if its
+of $\mathcal C^{\mathcal A}$ is a monomorphism if and only if all its components are. By {prf:ref}`prop-limits-functor-categories` again, pushouts along monomorphisms exist and are computed objectwise. So for a cube over such a pushout, a face is a pushout square or a pullback square if and only if its
 values at all objects of $\mathcal A$ are. Here the top face is considered only if the back faces are pullback squares. Then one of its sides is a pullback of a monomorphism, so its pushout is computed objectwise too. The condition of
 {prf:ref}`def-van-kampen-square` holds for the values.
 

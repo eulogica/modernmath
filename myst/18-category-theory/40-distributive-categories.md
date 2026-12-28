@@ -91,7 +91,7 @@ More generally, a monoidal category in which any two objects have a coproduct is
 morphism $(B\otimes A)+(C\otimes A)\to(B+C)\otimes A$ is an isomorphism, and *distributive* if it has both properties.
 :::
 
-A category with finite products is monoidal with $\otimes=\times$. Since $A\times B\cong B\times A$, all three notions of the second part then agree with the first one. The morphism $\delta_{A,B,C}$ is an isomorphism if and only if $A\times(B+C)$ is a coproduct of
+A category with finite products and finite coproducts is monoidal with $\otimes=\times$. Since $A\times B\cong B\times A$, all three notions of the second part then agree with the first one. The morphism $\delta_{A,B,C}$ is an isomorphism if and only if $A\times(B+C)$ is a coproduct of
 $A\times B$ and $A\times C$ with the coprojections $1_A\times i$ and $1_A\times j$.
 
 :::{prf:theorem} Initial objects and coprojections of a distributive category

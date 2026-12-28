@@ -179,7 +179,7 @@ $\mathcal H$. Then $\tau=F\nu$ for a morphism $\nu\colon x\to x'$ of $\mathcal N
 $g\tau g^{-1}=F(h\nu h^{-1})$ belongs to $F(\mathcal N)$.
 :::
 
-Every normal subgroupoid is a kernel, by the next theorem. In contrast to groups, a functor with trivial kernel need not be injective: the functor from the discrete groupoid on two objects to the trivial group is an example.
+Every normal subgroupoid of a small groupoid is a kernel, by the next theorem. In contrast to groups, a functor with trivial kernel need not be injective: the functor from the discrete groupoid on two objects to the trivial group is an example.
 
 :::{prf:theorem} Quotient by a normal subgroupoid
 :label: thm-quotient-groupoid

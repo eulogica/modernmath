@@ -193,7 +193,7 @@ is an isomorphism.
 \end{theorem}
 
 \begin{proof}
-\uses{def:extensive-category, prop:van-kampen-colimit, thm:extensive-category, thm:pullback-pasting}
+\uses{def:extensive-category, def:van-kampen-colimit, prop:van-kampen-colimit, thm:extensive-category, thm:pullback-pasting}
 The first part is proved by induction on the number $n$ of members of the family $A_1,\dots,A_n$. For $n=0$ the coproduct is a strict initial object by Theorem~\ref{thm:extensive-category}, and it is a van Kampen cone by Proposition~\ref{prop:van-kampen-colimit}. For $n=1$
 the coprojection is an isomorphism, and both conditions in Definition~\ref{def:van-kampen-colimit} say that $\lambda_1'$ is an isomorphism. Let $n\geq2$, let $A'$ be the coproduct of $A_1,\dots,A_{n-1}$, and let $A=A'+A_n$. The coprojections $A_l\to A$ with $l<n$ are
 composites $A_l\to A'\to A$. So they have pullbacks along all morphisms, by the induction hypothesis and Theorem~\ref{thm:pullback-pasting}. Let $h\colon Z\to A$ be a morphism, and let $u_l\colon X_l\to Z$ and $a_l\colon X_l\to A_l$ be morphisms such that the squares
@@ -250,11 +250,11 @@ holds for $C$. Since the coproduct $B+C$ is universal, $A\times(B+C)$ is a copro
 \source{\cite[Example~3.8]{LackSobocinski2005}, for pointed sets}
 \begin{enumerate}
 \item Let $\mathcal C$ be an extensive category with a terminal object. By Definition~\ref{def:extensive-category}, applied to $1+1$, a morphism $Z\to1+1$ is the same as a decomposition of $Z$ as a coproduct of two objects, up to isomorphisms of the two members. For a
-  topological space $Z$, these are the decompositions of $Z$ into two disjoint open subsets. So a nonempty space $Z$ is connected if and only if there are exactly two continuous maps $Z\to\{0,1\}$.
+  topological space $Z$, these are the decompositions of $Z$ into two disjoint open subsets. So a nonempty space $Z$ is connected if and only if there are exactly two continuous maps from $Z$ to the discrete space $\{0,1\}$.
 \item By Theorem~\ref{thm:extensive-sets-spaces} and Proposition~\ref{prop:extensive-distributive}, the category of topological spaces is distributive.
 \item In the categories of pointed sets, of groups, and of vector spaces over a field, the initial object is terminal, and it is not strict. So these categories are not extensive.
 \item Let $L$ be a partially ordered set with finite least upper bounds, regarded as a category. The coproduct of $a$ and $a$ is $a$, with identities as coprojections. If $L$ is extensive, then this coproduct is disjoint, so every element $a$ is the smallest one. So a
-  distributive lattice with more than one element is a distributive category that is not extensive.
+  distributive lattice with a smallest and a largest element, and with more than one element, is a distributive category that is not extensive.
 \end{enumerate}
 \end{example}
 

@@ -249,11 +249,11 @@ holds for $C$. Since the coproduct $B+C$ is universal, $A\times(B+C)$ is a copro
 :label: ex-extensive-categories
 
 1. Let $\mathcal C$ be an extensive category with a terminal object. By {prf:ref}`def-extensive-category`, applied to $1+1$, a morphism $Z\to1+1$ is the same as a decomposition of $Z$ as a coproduct of two objects, up to isomorphisms of the two members. For a
-   topological space $Z$, these are the decompositions of $Z$ into two disjoint open subsets. So a nonempty space $Z$ is connected if and only if there are exactly two continuous maps $Z\to\{0,1\}$.
+   topological space $Z$, these are the decompositions of $Z$ into two disjoint open subsets. So a nonempty space $Z$ is connected if and only if there are exactly two continuous maps from $Z$ to the discrete space $\{0,1\}$.
 1. By {prf:ref}`thm-extensive-sets-spaces` and {prf:ref}`prop-extensive-distributive`, the category of topological spaces is distributive.
 1. In the categories of pointed sets, of groups, and of vector spaces over a field, the initial object is terminal, and it is not strict. So these categories are not extensive.
 1. Let $L$ be a partially ordered set with finite least upper bounds, regarded as a category. The coproduct of $a$ and $a$ is $a$, with identities as coprojections. If $L$ is extensive, then this coproduct is disjoint, so every element $a$ is the smallest one. So a
-   distributive lattice with more than one element is a distributive category that is not extensive.
+   distributive lattice with a smallest and a largest element, and with more than one element, is a distributive category that is not extensive.
 :::
 
 % history
