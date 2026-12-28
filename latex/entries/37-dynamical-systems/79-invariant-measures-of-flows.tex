@@ -12,10 +12,10 @@ the theorem that averaging over the unit interval of time turns the probability 
 flow at the time $1$ into those that are invariant under the flow (Theorem~\ref{thm:unit-time-averages}); the characterisation of the
 ergodic measures of a flow on a compact Hausdorff space as extreme points (Theorem~\ref{thm:ergodic-measures-of-flows}); the
 characterisation of the uniquely ergodic flows on compact metrizable spaces by uniform convergence of time averages
-(Theorem~\ref{thm:unique-ergodicity-of-flows}); and the Kronecker--Weyl theorem for the linear flows on a torus
+(Theorem~\ref{thm:unique-ergodicity-of-flows}), with the share of the time that an orbit of such a flow spends in a set
+(Corollary~\ref{cor:time-spent-in-a-set}); and the Kronecker--Weyl theorem for the linear flows on a torus
 (Theorem~\ref{thm:kronecker-weyl-theorem-for-linear-flows}), with Kronecker's theorem on dense orbits
-(Corollary~\ref{cor:kronecker-theorem-for-linear-flows}) and with the time that an orbit spends in a set
-(Corollary~\ref{cor:time-spent-in-a-set}).
+(Corollary~\ref{cor:kronecker-theorem-for-linear-flows}).
 
 It also contains the definitions of the invariant probability measures of a flow (Definition~\ref{def:invariant-measures-of-a-flow}) and of
 the unit-time average of a measure (Definition~\ref{def:unit-time-average}); the closedness of the set of the invariant probability measures
@@ -99,8 +99,9 @@ Let $\varphi$ be a measurable flow on a measurable space $X$.
 \item If $\nu\in\mathcal{P}(X)$ is invariant under the time map $\varphi_1$, then $\overline\nu$ is invariant under the flow. If $\nu$ is
   invariant under the flow, then $\overline\nu=\nu$. So the map $\nu\mapsto\overline\nu$ sends $\mathcal{P}_{\varphi_1}(X)$ onto
   $\mathcal{P}_\varphi(X)$.
-\item If $X$ is a topological space and $\varphi$ is a flow of $\mathbb{R}$ in the sense of Definition~\ref{def:topological-flow}, then the
-  map $\nu\mapsto\overline\nu$ of $\mathcal{P}(X)$ into itself is continuous for the weak topology.
+\item Let $X$ be a topological space, and let $\varphi$ be a flow of $\mathbb{R}$ in the sense of Definition~\ref{def:topological-flow}. If
+  $f\colon X\to\mathbb{R}$ is bounded and continuous, then so is the function $x\mapsto\int_0^1f(\varphi_s(x))\,ds$. The map
+  $\nu\mapsto\overline\nu$ of $\mathcal{P}(X)$ into itself is continuous for the weak topology.
 \end{enumerate}
 \end{theorem}
 
@@ -120,12 +121,12 @@ $\varphi_s^{-1}(\varphi_t^{-1}(A))=\varphi_{s+t}^{-1}(A)$, and hence
 If $\nu$ is invariant under the flow, then $h$ is constant with the value $\nu(A)$, and $\overline\nu(A)=\nu(A)$. Such a measure is also
 invariant under $\varphi_1$, and so it is in the image of $\mathcal{P}_{\varphi_1}(X)$.
 
-(3) Let $f\colon X\to\mathbb{R}$ be bounded and continuous, and let $\overline f(x)=\int_0^1f(\varphi_s(x))\,ds$. By (1) we have
-$\int f\,d\overline\nu=\int\overline f\,d\nu$. We show that $\overline f$ is continuous. Let $x\in X$ and $\varepsilon>0$. The function
-$(s,y)\mapsto f(\varphi_s(y))$ is continuous. So every $s\in[0,1]$ has an open neighbourhood $I_s$, and $x$ has an open neighbourhood $V_s$,
-with $|f(\varphi_r(y))-f(\varphi_s(x))|<\varepsilon$ for all $r\in I_s$ and $y\in V_s$. Finitely many of the sets $I_s$ cover $[0,1]$. Let
-$V$ be the intersection of the corresponding sets $V_s$. For $y\in V$ and $r\in[0,1]$ we have
-$|f(\varphi_r(y))-f(\varphi_r(x))|<2\varepsilon$, and so $|\overline f(y)-\overline f(x)|\leq2\varepsilon$. Therefore the function
+(3) Let $f\colon X\to\mathbb{R}$ be bounded and continuous, and let $\overline f(x)=\int_0^1f(\varphi_s(x))\,ds$. This function is bounded.
+To show that it is continuous, let $x\in X$ and $\varepsilon>0$. The function $(s,y)\mapsto f(\varphi_s(y))$ is continuous. So every
+$s\in[0,1]$ has an open neighbourhood $I_s$, and $x$ has an open neighbourhood $V_s$, with $|f(\varphi_r(y))-f(\varphi_s(x))|<\varepsilon$
+for all $r\in I_s$ and $y\in V_s$. Finitely many of the sets $I_s$ cover $[0,1]$. Let $V$ be the intersection of the corresponding sets
+$V_s$. For $y\in V$ and $r\in[0,1]$ we have $|f(\varphi_r(y))-f(\varphi_r(x))|<2\varepsilon$, and so
+$|\overline f(y)-\overline f(x)|\leq2\varepsilon$. By (1) and the continuity of $\overline f$ the function
 $\nu\mapsto\int f\,d\overline\nu=\int\overline f\,d\nu$ on $\mathcal{P}(X)$ is continuous for every such $f$, and the claim follows from
 Proposition~\ref{prop:weak-topology-on-measures}(2).
 \end{proof}
@@ -215,24 +216,29 @@ $\int f\,d\mu$, and $\mu$ is ergodic for the flow.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:invariant-measures-of-commuting-maps, thm:set-of-regular-invariant-measures, thm:fubini, prop:compact-cluster-points,
-  prop:invariance-of-regular-measures, thm:measures-determined-by-continuous-functions, thm:ergodic-measures-of-actions-are-extreme-points}
-All Borel probability measures on $X$ are regular, and so $\mathcal{P}(X)=\mathcal{P}^{\mathrm{r}}(X)$ is compact for the weak* topology,
-and $\mathcal{P}_\varphi(X)$ is not empty (Theorems~\ref{thm:set-of-regular-invariant-measures}
-and~\ref{thm:invariant-measures-of-commuting-maps}). For $T>0$ and $x\in X$ let $\nu_{T,x}(A)$ be $\frac1T$ times the length of the set of
-the $t\in[0,T]$ with $\varphi_t(x)\in A$. This defines a Borel probability measure on $X$ with
-$\int f\,d\nu_{T,x}=\frac1T\int_0^Tf(\varphi_t(x))\,dt$ for every bounded Borel function $f$. For $s\geq0$
-\[
-\int f\circ\varphi_s\,d\nu_{T,x}-\int f\,d\nu_{T,x}=\frac1T\int_T^{T+s}f(\varphi_t(x))\,dt-\frac1T\int_0^sf(\varphi_t(x))\,dt
-\]
-has absolute value at most $\frac{2s}T\sup|f|$.
+\uses{thm:invariant-measures-of-commuting-maps, thm:unit-time-averages, thm:averages-with-a-constant-limit, thm:fubini,
+  thm:measures-determined-by-continuous-functions, thm:ergodic-measures-of-actions-are-extreme-points}
+All Borel probability measures on $X$ are regular, and so $\mathcal{P}_\varphi(X)=\mathcal{P}^{\mathrm{r}}_\varphi(X)$ is not empty
+(Theorem~\ref{thm:invariant-measures-of-commuting-maps}).
 
-Let the flow be uniquely ergodic with the invariant probability measure $\mu$, and let $f\colon X\to\mathbb{R}$ be continuous. Suppose that
-the averages of $f$ do not converge uniformly to $\int f\,d\mu$. Then there are $\varepsilon>0$, numbers $T_n\to\infty$, and points
-$x_n\in X$ with $|\int f\,d\nu_n-\int f\,d\mu|\geq\varepsilon$ for $\nu_n=\nu_{T_n,x_n}$. The sequence $(\nu_n)$ has a cluster point
-$\nu\in\mathcal{P}(X)$. By the estimate above, $\int g\circ\varphi_s\,d\nu=\int g\,d\nu$ for every continuous $g$ and every $s\geq0$. So
-$\nu$ is invariant under $\varphi_s$ for $s\geq0$ (Proposition~\ref{prop:invariance-of-regular-measures}), and also under the inverse maps
-$\varphi_{-s}$. Hence $\nu=\mu$, in contradiction to $|\int f\,d\nu-\int f\,d\mu|\geq\varepsilon$.
+Let the flow be uniquely ergodic with the invariant probability measure $\mu$, let $f\colon X\to\mathbb{R}$ be continuous, and let
+$\overline f(x)=\int_0^1f(\varphi_s(x))\,ds$, which is a continuous function (Theorem~\ref{thm:unit-time-averages}(3)). If a probability
+measure $\nu$ is invariant under $\varphi_1$, then its unit-time average is invariant under the flow
+(Theorem~\ref{thm:unit-time-averages}(2)), and so it is $\mu$. By Theorem~\ref{thm:unit-time-averages}(1) this means that
+$\int\overline f\,d\nu=\int f\,d\mu$. So Theorem~\ref{thm:averages-with-a-constant-limit} for the map $\varphi_1$ and the function
+$\overline f$ says that, as the integer $N$ tends to infinity,
+\[
+\frac1N\sum_{k=0}^{N-1}\overline f(\varphi_k(x))=\frac1N\int_0^Nf(\varphi_t(x))\,dt\to\int f\,d\mu
+\]
+uniformly for $x\in X$. For real $T\geq1$ let $N$ be the integer with $N\leq T<N+1$. Then
+\[
+\begin{aligned}
+\Big|\frac1T\int_0^Tf(\varphi_t(x))\,dt-\frac1N\int_0^Nf(\varphi_t(x))\,dt\Big|
+&\leq\Big(\frac{T-N}T+\Big(\frac1N-\frac1T\Big)N\Big)\sup|f|\\
+&=\frac{2(T-N)}T\,\sup|f|\leq\frac2T\,\sup|f| .
+\end{aligned}
+\]
+So the averages over $[0,T]$ converge uniformly to $\int f\,d\mu$ as $T\to\infty$.
 
 Conversely let the averages of every continuous function $f$ converge uniformly to a constant $c(f)$, and let
 $\mu\in\mathcal{P}_\varphi(X)$. By Fubini's theorem
@@ -245,6 +251,32 @@ measure $\mu$.
 If $\mathcal{P}_\varphi(X)$ has only one element, then this is an extreme point, and it is ergodic by
 Theorem~\ref{thm:ergodic-measures-of-actions-are-extreme-points}.
 \end{proof}
+
+\begin{corollary}[Time spent in a set]\label{cor:time-spent-in-a-set}
+\uses{def:invariant-measures-of-a-flow, def:topological-flow, def:interior-closure, def:compact-space, def:metrizable-space}
+Let $\varphi$ be a uniquely ergodic flow of $\mathbb{R}$ on a compact metrizable space $X$, let $\mu$ be its invariant probability measure,
+and let $A\subseteq X$ be a Borel set with $\mu(\partial A)=0$. For $x\in X$ and $T>0$ let $\ell_T(x)$ be the length of the set
+$\{t\in[0,T]:\varphi_t(x)\in A\}$. Then
+\[
+\frac{\ell_T(x)}T\to\mu(A)\qquad\text{as }T\to\infty,
+\]
+uniformly for $x\in X$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:unique-ergodicity-of-flows, thm:integral-monotone-convergence}
+Let $U$ be the interior and $F$ the closure of $A$, so that $\mu(U)=\mu(A)=\mu(F)$, and let $\varepsilon>0$. There is a sequence of
+continuous functions $0\leq g_1\leq g_2\leq\cdots$ that converges to $1_U$ at every point, namely $g_m(x)=\min(1,m\varrho(x,X\setminus U))$
+for a metric $\varrho$ that defines the topology of $X$ if $U\neq X$, and $g_m=1$ if $U=X$. By monotone convergence
+(Theorem~\ref{thm:integral-monotone-convergence}) there is $m$ with $\int g_m\,d\mu>\mu(U)-\varepsilon$. The same construction for the open
+set $X\setminus F$ gives a continuous function $h\geq1_F$ with $\int h\,d\mu<\mu(F)+\varepsilon$. Since $g_m\leq1_A\leq h$, the number
+$\ell_T(x)/T$ lies between the averages of $g_m$ and of $h$ over $[0,T]$ along the orbit of $x$. By
+Theorem~\ref{thm:unique-ergodicity-of-flows} these converge uniformly in $x$ to numbers in the interval between $\mu(A)-\varepsilon$ and
+$\mu(A)+\varepsilon$.
+\end{proof}
+
+For single maps see Proposition~\ref{prop:visits-of-uniquely-ergodic-maps}. The condition on the boundary is necessary; for an example see
+the text after Theorem~\ref{thm:kronecker-weyl-theorem-for-linear-flows}.
 
 If one time map $\varphi_t$ of a flow of $\mathbb{R}$ on a nonempty compact Hausdorff space is uniquely ergodic, then so is the flow,
 because $\varnothing\neq\mathcal{P}_\varphi(X)\subseteq\mathcal{P}_{\varphi_t}(X)$. The converse is false, as the first part of
@@ -271,7 +303,7 @@ translations, and so they preserve the Haar measure $\lambda$.
 Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v\in\mathbb{R}^d$, where $d\geq1$.
 \begin{enumerate}
 \item For $k\in\mathbb{Z}^d$ the character $e_k$ is an eigenfunction for the eigenvalue $2\pi\langle k,v\rangle$. A real number is an
-  eigenvalue of $\varphi$ with an eigenfunction in $L^2(\lambda)$ if and only if it is of this form.
+  eigenvalue of $\varphi$ if and only if it is of this form.
 \item The flow $\varphi$ is not weakly mixing for $\lambda$.
 \item For $t\in\mathbb{R}$ the time map $\varphi_t$ is ergodic for $\lambda$ if and only if $t\langle k,v\rangle\notin\mathbb{Z}$ for every
   $k\in\mathbb{Z}^d$ with $k\neq0$.
@@ -279,26 +311,21 @@ Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v\in\mathb
 \end{proposition}
 
 \begin{proof}
-\uses{prop:rules-for-the-characters-of-the-torus, thm:fourier-series-on-the-torus, prop:eigenvalues-of-a-measurable-flow,
-  cor:eigenfunctions-of-weakly-mixing-flows, thm:ergodicity-and-invariant-functions, prop:invariant-measures-and-integrals}
-(1) We have $e_k(u+\pi(tv))=e^{2\pi i\langle k,v\rangle t}e_k(u)$ by Proposition~\ref{prop:rules-for-the-characters-of-the-torus}(1). If
-$\kappa$ is an eigenvalue with an eigenfunction $f\in L^2(\lambda)$ and $\kappa\neq2\pi\langle k,v\rangle$ for every $k$, then $f$ is
-orthogonal to all characters by Proposition~\ref{prop:eigenvalues-of-a-measurable-flow}(2), and so $f=0$ by
-Theorem~\ref{thm:fourier-series-on-the-torus}. This is a contradiction.
+\uses{prop:rules-for-the-characters-of-the-torus, thm:fourier-series-on-the-torus, prop:bounded-eigenfunctions,
+  prop:eigenvalues-of-a-measurable-flow, cor:eigenfunctions-of-weakly-mixing-flows, thm:ergodic-affine-maps-of-tori}
+(1) We have $e_k(u+\pi(tv))=e^{2\pi i\langle k,v\rangle t}e_k(u)$ by Proposition~\ref{prop:rules-for-the-characters-of-the-torus}(1). Let
+$\kappa$ be an eigenvalue. It has an eigenfunction $f\in L^2(\lambda)$ (Proposition~\ref{prop:bounded-eigenfunctions}). If
+$\kappa\neq2\pi\langle k,v\rangle$ for every $k$, then $f$ is orthogonal to all characters by
+Proposition~\ref{prop:eigenvalues-of-a-measurable-flow}(2), and so $f=0$ by Theorem~\ref{thm:fourier-series-on-the-torus}. This is a
+contradiction.
 
 (2) For $k\neq0$ the eigenfunction $e_k$ has the integral $0$ and the modulus $1$
 (Proposition~\ref{prop:rules-for-the-characters-of-the-torus}), and so it is not constant almost everywhere. By
 Corollary~\ref{cor:eigenfunctions-of-weakly-mixing-flows} the flow is not weakly mixing.
 
-(3) If $t\langle k,v\rangle\in\mathbb{Z}$ for some $k\neq0$, then $e_k\circ\varphi_t=e_k$, and $\varphi_t$ is not ergodic
-(Theorem~\ref{thm:ergodicity-and-invariant-functions}(1)). Otherwise let $f\in L^2(\lambda)$ with $f\circ\varphi_t=f$. The Fourier
-coefficients satisfy
-\[
-\widehat f(k)=\int f\,\overline{e_k}\,d\lambda=\int(f\circ\varphi_t)\,\overline{(e_k\circ\varphi_t)}\,d\lambda
-=e^{-2\pi it\langle k,v\rangle}\,\widehat f(k),
-\]
-and so $\widehat f(k)=0$ for every $k\neq0$. By Theorem~\ref{thm:fourier-series-on-the-torus} the function $f$ is constant almost
-everywhere, and $\varphi_t$ is ergodic by Theorem~\ref{thm:ergodicity-and-invariant-functions}(3).
+(3) The map $\varphi_t$ is the affine map $u\mapsto T_I(u)+\pi(tv)$ with the identity matrix $I$. Its determinant is $1$, its only
+eigenvalue is $1$, and $e_k(\pi(tv))=e^{2\pi it\langle k,v\rangle}$. So the claim is the case $A=I$ and $b=\pi(tv)$ of
+Theorem~\ref{thm:ergodic-affine-maps-of-tori}.
 \end{proof}
 
 \begin{theorem}[Kronecker--Weyl theorem for linear flows]\label{thm:kronecker-weyl-theorem-for-linear-flows}
@@ -342,6 +369,11 @@ converge uniformly to a constant as well. By Theorem~\ref{thm:unique-ergodicity-
 By Theorem~\ref{thm:invariant-functions-of-ergodic-actions} the flow is not ergodic.
 \end{proof}
 
+If the conditions of the theorem hold and $A\subseteq\mathbb{T}^d$ is a Borel set whose boundary has the Haar measure $0$, then every orbit
+spends in $A$ a share of its time that tends to $\lambda(A)$, uniformly for all starting points, by Corollary~\ref{cor:time-spent-in-a-set}.
+The condition on the boundary is necessary. If $d\geq2$, then an orbit $A=\{\varphi_t(u):t\in\mathbb{R}\}$ is a union of countably many
+segments, so that $\lambda(A)=0$, but the point $u$ spends all the time in $A$.
+
 \begin{corollary}[Kronecker's theorem for linear flows]\label{cor:kronecker-theorem-for-linear-flows}
 \uses{def:linear-flow, def:dense}
 Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\dots,v_d)$, where $d\geq1$, and let $u\in\mathbb{T}^d$. The
@@ -365,35 +397,6 @@ $e_k(\varphi_t(u))=e^{2\pi i\langle k,v\rangle t}e_k(u)$, and it is not constant
 
 The condition does not depend on the point $u$. So the orbits of a linear flow are all dense, or none of them is. In the first case the half
 orbits $\{\varphi_t(u):t\geq0\}$ are dense as well, as the proof shows.
-
-\begin{corollary}[Time spent in a set]\label{cor:time-spent-in-a-set}
-\uses{def:linear-flow, def:interior-closure}
-Let $\varphi$ be the linear flow on $\mathbb{T}^d$ with the velocity $v=(v_1,\dots,v_d)$, where $d\geq1$ and $v_1,\dots,v_d$ are linearly
-independent over $\mathbb{Q}$, and let $A\subseteq\mathbb{T}^d$ be a Borel set whose boundary has the Haar measure $0$. Let $\ell_T(u)$ be
-the length of the set $\{t\in[0,T]:\varphi_t(u)\in A\}$. Then
-\[
-\frac{\ell_T(u)}T\to\lambda(A)\qquad\text{as }T\to\infty,
-\]
-uniformly for $u\in\mathbb{T}^d$.
-\end{corollary}
-
-\begin{proof}
-\uses{thm:kronecker-weyl-theorem-for-linear-flows, thm:unique-ergodicity-of-flows, thm:integral-monotone-convergence}
-Let $U$ be the interior and $F$ the closure of $A$, so that $\lambda(U)=\lambda(A)=\lambda(F)$, and let $\varepsilon>0$. There is a sequence
-of continuous functions $0\leq g_1\leq g_2\leq\cdots$ that converges to $1_U$ at every point, namely
-$g_m(u)=\min(1,m\varrho(u,\mathbb{T}^d\setminus U))$ for a metric $\varrho$ that defines the topology of the torus if $U\neq\mathbb{T}^d$,
-and $g_m=1$ if $U=\mathbb{T}^d$. By monotone convergence (Theorem~\ref{thm:integral-monotone-convergence}) there is $m$ with
-$\int g_m\,d\lambda>\lambda(U)-\varepsilon$. The same construction for the open set $\mathbb{T}^d\setminus F$ gives a continuous function
-$h\geq1_F$ with $\int h\,d\lambda<\lambda(F)+\varepsilon$. Since $g_m\leq1_A\leq h$, the number $\ell_T(u)/T$ lies between the averages of
-$g_m$ and of $h$ over $[0,T]$ along the orbit of $u$. By Theorems~\ref{thm:kronecker-weyl-theorem-for-linear-flows}
-and~\ref{thm:unique-ergodicity-of-flows} these converge uniformly in $u$ to numbers in the interval between $\lambda(A)-\varepsilon$ and
-$\lambda(A)+\varepsilon$.
-\end{proof}
-
-The proof uses only that the flow is uniquely ergodic and that the space is compact and metrizable. For single maps see
-Proposition~\ref{prop:visits-of-uniquely-ergodic-maps}. The condition on the boundary is necessary. If $d\geq2$, then an orbit
-$A=\{\varphi_t(u):t\in\mathbb{R}\}$ is a union of countably many segments, so that $\lambda(A)=0$, but the point $u$ spends all the time in
-$A$.
 
 \begin{example}[Flows and their invariant measures]\label{ex:invariant-measures-of-flows}
 \uses{def:invariant-measures-of-a-flow, def:unit-time-average, def:linear-flow, def:ergodic-map}
@@ -438,21 +441,24 @@ considers a point that moves uniformly along a straight line in a space whose co
 linear relation with integral coefficients between the components of the velocity, then the share of the time which the point spends in a
 region is, in the limit, the volume of the region \cite[Satz~5, pp.~319--320]{Weyl1916}. For the discrete analogue, the multiples of a
 vector, Weyl refers to Kronecker's paper of 1884 \cite{Kronecker1884} for the weaker statement that the points are dense
-\cite[p.~319]{Weyl1916}. In 1932 Hopf used Fourier series to show that certain linear flows on a torus are ergodic
-\cite[p.~98]{Hopf1932TimeAverage}, and in another note of the same year he gave the linear flows on the torus of dimension two with an
-irrational quotient of the velocities as examples of ergodic flows that are not mixing, a remark that he credits to Poincaré
-\cite[p.~206]{Hopf1932Transitivity}. Von~Neumann treated the linear flows on the torus of dimension $n$ in his paper of the same year. If
-the components of the velocity are independent, then the numbers $\langle k,v\rangle$ with $k\in\mathbb{Z}^n$ are, up to a normalisation,
-the eigenvalues, the eigenvalue $0$ is simple, and the flow is ergodic; von~Neumann ascribes the discovery of this behaviour to Weyl
-\cite[pp.~629--630]{vonNeumann1932Operatorenmethode}.
+\cite[p.~319]{Weyl1916}. In 1932 Hopf showed with Fourier series that the linear flow on the torus of dimension $n$ is ergodic if the
+components of the velocity are linearly independent \cite[p.~98]{Hopf1932TimeAverage}, and in another note of the same year he gave the
+linear flows on the torus of dimension two with an irrational quotient of the velocities as examples of ergodic flows that are not mixing, a
+remark that he credits to Poincaré \cite[p.~206]{Hopf1932Transitivity}. Von~Neumann treated the linear flows on the torus of dimension $n$
+in his paper of the same year. If the components of the velocity are independent, then the numbers $\langle k,v\rangle$ with
+$k\in\mathbb{Z}^n$ are, up to a normalisation, the eigenvalues, the eigenvalue $0$ is simple, and the flow is ergodic; von~Neumann calls the
+flow well known and ascribes its discovery to Weyl \cite[pp.~629--630]{vonNeumann1932Operatorenmethode}.
 
 The general theory of invariant measures began with flows and not with single maps. Kryloff and Bogoliouboff proved that every limit of the
 time averages of a normalised measure under a flow on a compact metric space is invariant
 \cite[\S~2, Theorem~I, p.~92]{KryloffBogoliouboff1937}, and their note of 1936 observes that the invariant measures form a compact convex
 set \cite[pp.~708--709]{KryloffBogoliouboff1936} and calls its extreme points transitive \cite[pp.~709--710]{KryloffBogoliouboff1936}. The
 memoir of 1937 also introduces the flows with only one normalised invariant measure, and shows that the time averages of every continuous
-function then converge at every point to its integral \cite[\S~2, Theorem~XV, pp.~107--108]{KryloffBogoliouboff1937}. The uniform
-convergence, and the fact that it characterises these systems, are in Oxtoby's survey of 1952, for homeomorphisms
+function then converge at every point to its integral \cite[\S~2, Theorem~XV, pp.~107--108]{KryloffBogoliouboff1937}. As an example it gives
+the flows on the torus of dimension two with the equations $d\varphi/dt=f_1(\varphi,\theta)$ and $d\theta/dt=f_2(\varphi,\theta)$, if the
+functions $f_1$ and $f_2$ are positive and periodic and satisfy a Lipschitz condition, and if the rotation number is irrational
+\cite[p.~109]{KryloffBogoliouboff1937}. For constant functions these are the linear flows with two positive velocities and an irrational
+quotient. The uniform convergence, and the fact that it characterises these systems, are in Oxtoby's survey of 1952, for homeomorphisms
 \cite[(5.1) to~(5.3), pp.~123--124]{Oxtoby1952}. The history for single maps is told on
 Pages~\ref{sec:invariant-measures-of-continuous-maps} and~\ref{sec:unique-ergodicity}.
 

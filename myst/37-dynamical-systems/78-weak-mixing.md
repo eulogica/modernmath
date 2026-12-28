@@ -13,11 +13,12 @@ of the products with all ergodic actions on probability spaces, for all nonempty
 ({prf:ref}`thm-characterisations-of-weak-mixing`); the characterisations by finite-dimensional invariant spaces of functions
 ({prf:ref}`thm-weak-mixing-and-finite-dimensional-subspaces`) and, for commutative semigroups, by eigenfunctions
 ({prf:ref}`thm-weak-mixing-and-eigenfunctions`), with the case of a single map ({prf:ref}`cor-eigenvalues-of-weakly-mixing-maps`); the
-characterisation of the weakly mixing maps by means of correlations and by sets of density zero ({prf:ref}`thm-weak-mixing-of-maps`), which
-rests on the Koopman–von Neumann lemma ({prf:ref}`lem-koopman-von-neumann`); the theorem that a measurable flow is weakly mixing if and only
-if the time means of the absolute values of the centred correlations tend to $0$ ({prf:ref}`thm-weak-mixing-of-flows`), with the
-characterisation by eigenfunctions ({prf:ref}`cor-eigenfunctions-of-weakly-mixing-flows`); and the theorem that a measurable flow is weakly
-mixing if and only if all its maps at times $t\neq0$ are ergodic ({prf:ref}`thm-time-maps-of-weakly-mixing-flows`).
+characterisations of the weakly mixing maps by means of correlations and by sets of density zero ({prf:ref}`thm-weak-mixing-of-maps` and
+{prf:ref}`cor-mixing-outside-density-zero`), which rest on the Koopman–von Neumann lemma ({prf:ref}`lem-koopman-von-neumann`); the theorem
+that a measurable flow is weakly mixing if and only if the time means of the absolute values of the centred correlations tend to $0$
+({prf:ref}`thm-weak-mixing-of-flows`), with the characterisation by eigenfunctions ({prf:ref}`cor-eigenfunctions-of-weakly-mixing-flows`);
+and the theorem that a measurable flow is weakly mixing if and only if all its maps at times $t\neq0$ are ergodic
+({prf:ref}`thm-time-maps-of-weakly-mixing-flows`).
 
 It also contains the definition of weak mixing ({prf:ref}`def-weakly-mixing-action`); the theorem that weak mixing implies ergodicity
 ({prf:ref}`thm-weak-mixing-implies-ergodicity`); factors ({prf:ref}`thm-factors-of-weakly-mixing-actions`) and products
@@ -77,7 +78,8 @@ the following semigroups. No description needs a condition on the probability sp
   $|\mu(A\cap T^{-k}(B))-\mu(A)\,\mu(B)|$, or $|\mu(\varphi_t^{-1}(A)\cap B)-\mu(A)\,\mu(B)|$ for a flow $\varphi$, tend to $0$ for all
   events $A$ and $B$ ({prf:ref}`thm-weak-mixing-of-maps` and {prf:ref}`thm-weak-mixing-of-flows`).
 - *Sets of density zero*, for single maps: $\mu(A\cap T^{-n}(B))$ tends to $\mu(A)\,\mu(B)$ as $n$ tends to infinity outside a set of
-  density zero that may depend on $A$ and $B$ ({prf:ref}`thm-weak-mixing-of-maps`).
+  density zero that may depend on $A$ and $B$ ({prf:ref}`thm-weak-mixing-of-maps`). If $L^2(\mu)$ is separable, then one such set serves all
+  pairs of events ({prf:ref}`cor-mixing-outside-density-zero`(2)).
 
 :::{prf:theorem} Weak mixing implies ergodicity
 :label: thm-weak-mixing-implies-ergodicity
@@ -225,9 +227,9 @@ By induction the diagonal action on $X^n$ is weakly mixing for every $n\geq1$ if
 :::{prf:corollary} Equicontinuous actions are not weakly mixing
 :label: cor-equicontinuous-actions-are-not-weakly-mixing
 
-Let $X$ be a separable metric space, let $\mu$ be a Borel probability measure on $X$, and let a nonempty semigroup $S$ act on $X$ by Borel
-maps such that the action preserves $\mu$. Suppose that the maps $x\mapsto sx$ with $s\in S$ form an equicontinuous family, for example that
-all of them are isometric. If the action is weakly mixing for $\mu$, then $\mu$ is a point mass.
+Let $X$ be a separable metric space, let $\mu$ be a Borel probability measure on $X$, and let a nonempty semigroup $S$ act on $X$ such that
+the action preserves $\mu$. Suppose that the maps $x\mapsto sx$ with $s\in S$ form an equicontinuous family, for example that all of them
+are isometric. If the action is weakly mixing for $\mu$, then $\mu$ is a point mass.
 :::
 
 :::{prf:proof}
@@ -283,11 +285,11 @@ kernel is invariant as well. So $K=T_k^*T_k$ commutes with all operators $U_s$. 
 ({prf:ref}`prop-hilbert-schmidt-norm`(3)), and hence it is compact ({prf:ref}`thm-hilbert-schmidt-singular-values`). Its eigenspaces for
 eigenvalues different from $0$ have finite dimension ({prf:ref}`thm-compact-self-adjoint-spectral-theorem`(2)), and they are invariant under
 the operators $U_s$. By assumption they consist of constant functions. Eigenspaces for different eigenvalues are orthogonal, and the sum of
-all eigenspaces is dense. So every function $f$ with $\int f\,d\mu=0$, being orthogonal to the constant functions, lies in the kernel of
-$K$, which is also the kernel of $T_k$ ({prf:ref}`prop-hilbert-adjoint`(5)). The function $h=T_k1$ satisfies $U_sh=T_kU_s1=h$, and so the
-line $\mathbb{C}h$ is invariant and $h$ is a constant $c$. Hence $T_kf=c\int f\,d\mu$ for every $f\in L^2(\mu)$. This is also the integral
-operator of the constant kernel $c$, and so $k=c$ almost everywhere ({prf:ref}`thm-hilbert-schmidt-integral-operators`(2)). By
-{prf:ref}`thm-ergodicity-and-fixed-vectors` the diagonal action is ergodic.
+all eigenspaces is dense (parts (1) and (4) of the same theorem). So every function $f$ with $\int f\,d\mu=0$, being orthogonal to the
+constant functions, lies in the kernel of $K$, which is also the kernel of $T_k$ ({prf:ref}`prop-hilbert-adjoint`(5)). The function $h=T_k1$
+satisfies $U_sh=T_kU_s1=h$, and so the line $\mathbb{C}h$ is invariant and $h$ is a constant $c$. Hence $T_kf=c\int f\,d\mu$ for every
+$f\in L^2(\mu)$. This is also the integral operator of the constant kernel $c$, and so $k=c$ almost everywhere
+({prf:ref}`thm-hilbert-schmidt-integral-operators`(2)). By {prf:ref}`thm-ergodicity-and-fixed-vectors` the diagonal action is ergodic.
 :::
 
 The restriction of the operators $U_s$ to a finite-dimensional invariant subspace is a finite-dimensional unitary representation. Groups
@@ -364,9 +366,9 @@ everywhere by {prf:ref}`thm-ergodicity-and-invariant-functions`(1).
 ## Means of correlations
 
 For a single map the filter in {prf:ref}`thm-characterisations-of-weak-mixing` can be made explicit: it can be taken to consist of the sets
-whose complements have density zero. The following lemma on sequences compares convergence outside a set of density zero with the
-convergence of means. The *density-zero ideal* $\mathcal{Z}$ is the family of the sets $J\subseteq\mathbb{N}$ with
-$|J\cap\{0,\dots,n-1\}|/n\to0$ as $n\to\infty$ ({prf:ref}`def-density-zero-ideal`).
+whose complements have density zero ({prf:ref}`cor-mixing-outside-density-zero`(1)). The following lemma on sequences compares convergence
+outside a set of density zero with the convergence of means. The *density-zero ideal* $\mathcal{Z}$ is the family of the sets
+$J\subseteq\mathbb{N}$ with $|J\cap\{0,\dots,n-1\}|/n\to0$ as $n\to\infty$ ({prf:ref}`def-density-zero-ideal`).
 
 :::{prf:lemma} Koopman–von Neumann lemma
 :label: lem-koopman-von-neumann
@@ -397,6 +399,9 @@ $|J_m\cap\{0,\dots,n-1\}|\leq\frac nm$ for all $n\geq n_m$. Let $J$ be the union
 If $n_m<n\leq n_{m+1}$, then $J\cap\{0,\dots,n-1\}\subseteq J_m\cap\{0,\dots,n-1\}$ has at most $\frac nm$ elements. So $J\in\mathcal{Z}$.
 If $k\geq n_m$ and $k\notin J$, then $n_l\leq k<n_{l+1}$ for some $l\geq m$ and $k\notin J_l$, and hence $a_k<\frac1l\leq\frac1m$.
 :::
+
+For sequences that are not bounded (c) does not imply (a). Let $a_n=n$ if $n$ is a power of $2$, and $a_n=0$ otherwise. The powers of $2$
+form a set in $\mathcal{Z}$, but for $n=2^m+1$ the mean $\frac1n\sum_{k=0}^{n-1}a_k$ is at least $\frac{2^m}{2^m+1}\geq\frac12$.
 
 :::{prf:theorem} Weakly mixing maps
 :label: thm-weak-mixing-of-maps
@@ -434,10 +439,41 @@ $\varepsilon$. Hence the action of $\mathbb{N}$ by the iterates of $T$ satisfies
 {prf:ref}`thm-characterisations-of-weak-mixing`.
 :::
 
-So $T$ is weakly mixing if and only if the action of $\mathbb{N}$ by its iterates is mixing along the filter of the sets whose complements
-belong to $\mathcal{Z}$. Indeed, if (c) holds and $\varepsilon>0$, then the numbers $n$ with
-$|\mu(A\cap T^{-n}(B))-\mu(A)\mu(B)|\geq\varepsilon$ belong to the union of $J$ and a finite set, and the converse is contained in
-{prf:ref}`thm-characterisations-of-weak-mixing`, because this filter is proper.
+:::{prf:corollary} Mixing outside a set of density zero
+:label: cor-mixing-outside-density-zero
+
+Let $T\colon X\to X$ preserve the measure $\mu$ of a probability space $(X,\mathcal{A},\mu)$.
+
+1. The map $T$ is weakly mixing if and only if the action of $\mathbb{N}$ by its iterates is mixing along the filter of the sets whose
+   complements belong to $\mathcal{Z}$.
+1. Let $L^2(\mu)$ be separable. The map $T$ is weakly mixing if and only if there is a set $J\in\mathcal{Z}$ such that for all
+   $A,B\in\mathcal{A}$ the numbers $\mu(A\cap T^{-n}(B))$ tend to $\mu(A)\,\mu(B)$ as $n$ tends to infinity outside $J$.
+:::
+
+:::{prf:proof}
+(1) The filter is proper, because $\mathbb{N}\notin\mathcal{Z}$. So if the action is mixing along it, then the action is weakly mixing
+({prf:ref}`thm-characterisations-of-weak-mixing`), and hence so is $T$ ({prf:ref}`thm-ergodic-maps-as-actions`). Conversely let $T$ be
+weakly mixing, and let $A,B\in\mathcal{A}$ and $\varepsilon>0$. For the set $J$ in {prf:ref}`thm-weak-mixing-of-maps`(c) the numbers $n$
+with $|\mu(A\cap T^{-n}(B))-\mu(A)\mu(B)|\geq\varepsilon$ belong to the union of $J$ and a finite set, and so they form a set in
+$\mathcal{Z}$.
+
+(2) If there is such a set $J$, then $T$ is weakly mixing by {prf:ref}`thm-weak-mixing-of-maps`(c). Conversely let $T$ be weakly mixing. The
+set of the indicator functions is a separable subspace of $L^2(\mu)$ ({prf:ref}`thm-separable-metric-spaces`), and
+$\|1_A-1_B\|_2^2=\mu(A\mathbin{\triangle}B)$. So there are $A_1,A_2,\dots\in\mathcal{A}$ such that for every $A\in\mathcal{A}$ and every
+$\varepsilon>0$ there is $i$ with $\mu(A\mathbin{\triangle}A_i)<\varepsilon$. Let
+
+$$
+a_n=\sum_{i,j\geq1}2^{-i-j}\,\big|\mu(A_i\cap T^{-n}(A_j))-\mu(A_i)\,\mu(A_j)\big|\leq1 .
+$$
+
+The means over $k<n$ of each summand tend to $0$ by {prf:ref}`thm-weak-mixing-of-maps`(b). The sum over the pairs with $i+j>m$ is at most
+$\varepsilon$ for all $n$ if $m$ is large. So the means of the sequence $(a_n)$ tend to $0$, and by {prf:ref}`lem-koopman-von-neumann` there
+is $J\in\mathcal{Z}$ with $a_n\to0$ as $n$ tends to infinity outside $J$. Then $\mu(A_i\cap T^{-n}(A_j))$ tends to $\mu(A_i)\mu(A_j)$
+outside $J$ for all $i$ and $j$. Let $A,B\in\mathcal{A}$ and $\varepsilon>0$, and choose $i$ and $j$ with
+$\mu(A\mathbin{\triangle}A_i)<\varepsilon$ and $\mu(B\mathbin{\triangle}A_j)<\varepsilon$. Since $T$ preserves $\mu$, the numbers
+$\mu(A\cap T^{-n}(B))$ and $\mu(A_i\cap T^{-n}(A_j))$ differ by less than $2\varepsilon$ for every $n$, and so do $\mu(A)\mu(B)$ and
+$\mu(A_i)\mu(A_j)$. Hence $|\mu(A\cap T^{-n}(B))-\mu(A)\mu(B)|<5\varepsilon$ for all large $n$ outside $J$.
+:::
 
 :::{prf:proposition} Powers of weakly mixing maps
 :label: prop-powers-of-weakly-mixing-maps
@@ -649,33 +685,38 @@ mixing, but he could not prove it (p. 206 of {cite}`Hopf1932Transitivity`); an e
 be. In the same year Koopman and von Neumann proved for flows on a space of finite measure without nonconstant eigenfunctions that
 $m(\varphi_t(M)\cap N)$ tends to $m(M)\,m(N)/m(\Omega)$ if $t$ tends to infinity outside a set of times of density zero, which is the same
 for all pairs of sets $M$ and $N$ (Theorem I, p. 256 of {cite}`KoopmanVonNeumann1932`). Their proof uses the means of the squares of the
-correlations, as in {prf:ref}`prop-time-means-of-correlations`(b), and passes from these to sets of density zero (pp. 256–257 of
-{cite}`KoopmanVonNeumann1932`). Von Neumann expected that the flows without nonconstant eigenfunctions are the general case (p. 631 of
-{cite}`vonNeumann1932Operatorenmethode`).
+correlations, as in {prf:ref}`prop-time-means-of-correlations`(b), and passes from these to sets of density zero (pp. 257–259 of
+{cite}`KoopmanVonNeumann1932`). According to the survey of Bergelson and Gorodnik this paper introduced the weakly mixing systems, under the
+name of systems with continuous spectrum (p. 3 of {cite}`BergelsonGorodnik2004`). Von Neumann expected that the flows without nonconstant
+eigenfunctions are the general case (p. 631 of {cite}`vonNeumann1932Operatorenmethode`).
 
-For single maps, Bergelson and Gorodnik report that by the time of Hopf's book of 1937 {cite:p}`Hopf1937`, which we have not seen, it was
-known that the convergence of the means, the convergence outside a set of density zero, the ergodicity of the square, the ergodicity of the
-products with all ergodic maps, and the absence of nonconstant eigenfunctions are equivalent for bijective maps (p. 3, with Theorem 1.1 of
-{cite}`BergelsonGorodnik2004`). The existence of weakly mixing maps that are not mixing follows from two theorems on the size of these
-classes. In the group of the bijective measure-preserving maps of a nonatomic standard probability space, with the strong operator topology
-for the Koopman operators, the weakly mixing maps form a residual set, as Halmos proved in 1944 {cite:p}`Halmos1944`, and the mixing maps
-form a set of the first category, as Rokhlin proved in 1948 {cite:p}`Rokhlin1948`; the book of Eisner, Farkas, Haase, and Nagel reports both
-results (Remark 9.14, p. 173 of {cite}`EisnerFarkasHaaseNagel2015`). A paper of Maruyama of 1949 on stationary processes in continuous time
-has an example. It calls a process weakly mixing if the means of the squares of the centred correlations tend to $0$ (p. 56 of
-{cite}`Maruyama1949`), and proves that a normal process, that is, a Gaussian one, is weakly mixing if and only if its spectral distribution
-functions are continuous (Theorem 9(i), p. 58 of {cite}`Maruyama1949`). A normal process whose spectral distribution function is the Cantor
-function of the interval from $-\pi$ to $\pi$ is weakly mixing, but not mixing (Theorem 11, p. 59 of {cite}`Maruyama1949`). A map with this
-property was constructed by Chacon with a stacking method in a paper of 1969 {cite:p}`Chacon1969`, which we have not seen and which the book
-of the four authors reports (Remark 9.14, p. 173 of {cite}`EisnerFarkasHaaseNagel2015`).
+The same survey reports that by the time of Hopf's book of 1937 {cite:p}`Hopf1937`, which we have not seen, the following conditions were
+known to be equivalent: the convergence of the means, the convergence outside a set of density zero, the ergodicity of the square, the
+ergodicity of the products with all ergodic systems, and the absence of nonconstant eigenfunctions. For convenience it formulates them for
+bijective maps (p. 3, with Theorem 1.1 of {cite}`BergelsonGorodnik2004`). The existence of weakly mixing maps that are not mixing follows
+from two theorems on the size of these classes. In the group of the bijective measure-preserving maps of a nonatomic standard probability
+space, with the strong operator topology for the Koopman operators, the weakly mixing maps form a residual set, as Halmos proved in 1944
+{cite:p}`Halmos1944`, and the mixing maps form a set of the first category, as Rokhlin proved in 1948 {cite:p}`Rokhlin1948`; the book of
+Eisner, Farkas, Haase, and Nagel reports both results (Remark 9.14, p. 173 of {cite}`EisnerFarkasHaaseNagel2015`). A paper of Maruyama of
+1949 on stationary processes in continuous time has an example. It calls a process weakly mixing if the means of the squares of the centred
+correlations tend to $0$ (p. 56 of {cite}`Maruyama1949`), and proves that a normal process, that is, a Gaussian one, is weakly mixing if and
+only if its spectral distribution functions are continuous (Theorem 9(i), p. 58 of {cite}`Maruyama1949`). A normal process whose spectral
+distribution function is the Cantor function of the interval from $-\pi$ to $\pi$ is weakly mixing, but not mixing (Theorem 11, p. 59 of
+{cite}`Maruyama1949`). The paper says that most of the results of its first six sections, to which these belong, are from a paper in
+Japanese of 1947 {cite:p}`Maruyama1947`, which we have not seen (p. 45, footnote 1 of {cite}`Maruyama1949`), and that the results, which it
+proves for continuous time, are easily modified for integral time (p. 46 of {cite}`Maruyama1949`). A map with this property was also
+constructed by Chacon with a stacking method in a paper of 1969 {cite:p}`Chacon1969`, which we have not seen and which the book of the four
+authors reports (Remark 9.14, p. 173 of {cite}`EisnerFarkasHaaseNagel2015`).
 
 Halmos's lectures of 1956 define weakly mixing maps by the condition (b) of {prf:ref}`thm-weak-mixing-of-maps`, for bijective maps, and
 state the equivalence with the convergence outside a set of density zero (p. 38 of {cite}`Halmos1956`). Their mixing theorem says that a map
 is weakly mixing if and only if the number $1$ is a simple eigenvalue and the only one, and also if and only if the Cartesian square of the
 map is ergodic (p. 39 of {cite}`Halmos1956`). Walters's book has the lemma for sequences and the characterisations of
 {prf:ref}`thm-weak-mixing-of-maps` for all measure-preserving maps of a probability space (Theorems 1.20, 1.21, and 1.24, pp. 43–47 of
-{cite}`Walters1982`). In the book of Eisner, Farkas, Haase, and Nagel the condition (c) of this theorem is the definition (Definition 9.13,
-p. 173 of {cite}`EisnerFarkasHaaseNagel2015`). The book calls {prf:ref}`lem-koopman-von-neumann`, in a form for sequences in Banach spaces,
-the Koopman–von Neumann lemma (Lemma 9.16, pp. 174–175 of {cite}`EisnerFarkasHaaseNagel2015`). It proves the characterisation by eigenvalues
+{cite}`Walters1982`), and also {prf:ref}`cor-mixing-outside-density-zero`(2) (Theorem 1.22, p. 45 of {cite}`Walters1982`). In the book of
+Eisner, Farkas, Haase, and Nagel the condition (c) of {prf:ref}`thm-weak-mixing-of-maps` is the definition (Definition 9.13, p. 173 of
+{cite}`EisnerFarkasHaaseNagel2015`). The book calls {prf:ref}`lem-koopman-von-neumann`, in a form for sequences in Banach spaces, the
+Koopman–von Neumann lemma (Lemma 9.16, pp. 174–175 of {cite}`EisnerFarkasHaaseNagel2015`). It proves the characterisation by eigenvalues
 with an integral operator, as is done here (Theorem 9.25, pp. 180–181 of {cite}`EisnerFarkasHaaseNagel2015`), and it shows that the ergodic
 rotations of nontrivial compact groups are not weakly mixing with the function that is used in {prf:ref}`ex-weakly-mixing-actions`(2)
 (Corollary 9.24, p. 180 of {cite}`EisnerFarkasHaaseNagel2015`).
@@ -694,13 +735,13 @@ subrepresentations other than the constant functions (Theorem 1.6 and the text b
 refers to a paper of Moore of 1966 {cite:p}`Moore1966` for the equivalence of the last two conditions for every locally compact group that
 has a countable base and is not compact (Remark 1.7, p. 5 of {cite}`BergelsonGorodnik2004`). We have seen neither of these two papers.
 Bergelson and Rosenblatt defined weak mixing in 1988 for the continuous unitary representations of a $\sigma$-compact locally compact group
-on a separable Hilbert space by means of an invariant mean on the weakly almost periodic functions (Definition 1.1, p. 66 of
-{cite}`BergelsonRosenblatt1988`). They proved that it holds if and only if finitely many coefficients can be made small by one element of
-the group, and also if and only if there is no nontrivial finite-dimensional subrepresentation (Corollary 1.6 and Theorem 1.9, pp. 69–70 of
-{cite}`BergelsonRosenblatt1988`), and that every representation of a minimally almost periodic group without fixed vectors other than $0$ is
-weakly mixing (Theorem 3.2, p. 76 of {cite}`BergelsonRosenblatt1988`). Their list of equivalent conditions for actions on a probability
-space contains the ergodicity of the diagonal action (Theorem 4.1, p. 78 of {cite}`BergelsonRosenblatt1988`). The book of Kerr and Li has,
-for actions of discrete groups, the equivalence of nine conditions, among which are the conditions (b) and (d) of
+on a separable infinite-dimensional Hilbert space by means of an invariant mean on the weakly almost periodic functions (p. 65, and
+Definition 1.1, p. 66 of {cite}`BergelsonRosenblatt1988`). They proved that it holds if and only if finitely many coefficients can be made
+small by one element of the group, and also if and only if there is no nontrivial finite-dimensional subrepresentation (Corollary 1.6 and
+Theorem 1.9, pp. 69–70 of {cite}`BergelsonRosenblatt1988`), and that every representation of a minimally almost periodic group without fixed
+vectors other than $0$ is weakly mixing (Theorem 3.2, p. 76 of {cite}`BergelsonRosenblatt1988`). Their list of equivalent conditions for
+actions on a probability space contains the ergodicity of the diagonal action (Theorem 4.1, p. 78 of {cite}`BergelsonRosenblatt1988`). The
+book of Kerr and Li has, for actions of discrete groups, the equivalence of nine conditions, among which are the conditions (b) and (d) of
 {prf:ref}`thm-characterisations-of-weak-mixing` and the condition of {prf:ref}`thm-weak-mixing-and-finite-dimensional-subspaces` (Theorem
 2.25, pp. 33–34 of {cite}`KerrLi2016`), and it remarks that every ergodic action of a minimally almost periodic group is weakly mixing
 (Remark 2.29, p. 36 of {cite}`KerrLi2016`). For countable groups the survey of Bergelson and Gorodnik also characterises weak mixing by
