@@ -63,7 +63,8 @@ $$
 The right-hand side tends to $\|f'(t)\|$. Every limit point of the difference quotients of $u$ is therefore at most $\|f'(t)\|$, and so is their lower limit. Since $\|f'(t)\|\le K\|f(t)\|+\varepsilon$, the lower limit is at most $Ku(t)+\varepsilon$. {prf:ref}`lem-gronwall-scalar`, applied to $u$, gives $u(t)\le G(\delta,K,\varepsilon,t-a)$.
 :::
 
-An estimate for a field with a Lipschitz constant that depends on the time is {prf:ref}`prop-comparison-with-integral-curves`.
+An estimate for a field with a Lipschitz constant that depends on the time is {prf:ref}`prop-comparison-with-integral-curves`. An estimate
+for log-Lipschitz fields is {prf:ref}`lem-log-lipschitz-comparison`.
 
 % history
 

@@ -159,6 +159,8 @@ $$
 and this is the last claim.
 :::
 
+The bracket of two complete vector fields is zero if and only if their flows commute ({prf:ref}`thm-commuting-flows-on-manifolds`).
+
 If $\varphi=(x_1,\dots,x_n)$ is a chart with the domain $U$, the vector fields $\frac\partial{\partial x_1},\dots,\frac\partial{\partial x_n}$ on $U$ have constant components. So their brackets are $0$, which expresses the symmetry of second derivatives.
 
 :::{prf:definition} Related vector fields
