@@ -400,9 +400,10 @@ its $n$ terms is greater than this number.
 :::
 
 By the Poincaré recurrence theorem there are infinitely many $k$ with $\mu(A\cap T^{-k}(A))>0$ if $\mu(A)>0$. The theorem says how often,
-and how large, these intersections are. The bound $\mu(A)^2$ cannot be improved in general: for some maps, called mixing, the measures
-$\mu(A\cap T^{-k}(A))$ converge to $\mu(A)^2$ for every $A$. A set $S\subseteq\mathbb{N}$ that, for some $n$, meets every set of $n$
-consecutive elements of $\mathbb{N}$ is called syndetic in $\mathbb{N}$; compare {prf:ref}`def-syndetic-set` for subsets of $\mathbb{Z}$.
+and how large, these intersections are. The bound $\mu(A)^2$ cannot be improved in general: for some maps, called mixing
+({prf:ref}`def-mixing-action`), the measures $\mu(A\cap T^{-k}(A))$ converge to $\mu(A)^2$ for every $A$. A set $S\subseteq\mathbb{N}$ that,
+for some $n$, meets every set of $n$ consecutive elements of $\mathbb{N}$ is called syndetic in $\mathbb{N}$; compare
+{prf:ref}`def-syndetic-set` for subsets of $\mathbb{Z}$.
 
 (sec-ko-eigenfunctions)=
 ## Eigenfunctions
