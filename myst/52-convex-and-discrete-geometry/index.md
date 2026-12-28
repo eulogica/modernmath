@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, and Jensen's inequality."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets and convex hulls, Carathéodory's theorem, Radon's theorem, and Helly's theorem, convex functions, Jensen's inequality, and convex spaces."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -12,8 +12,9 @@ their primary codes. Each sub-area below links to its page in the
 in it. Permanent tags assigned in this area begin with W.
 
 * [52Axx General convexity](https://modernmath.com/msc/52Axx/): convex sets and convex
-  hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, and convex functions
-  with Jensen's inequality.
+  hulls, Carathéodory's theorem, Radon's theorem, Helly's theorem, convex functions with
+  Jensen's inequality, and convex spaces, in which convex combinations are given without an
+  ambient vector space.
 * [52Bxx Polytopes and polyhedra](https://modernmath.com/msc/52Bxx/): faces, symmetries,
   and diagrams, lattice polytopes, shellability, dissections and valuations, and
   isoperimetric problems.
