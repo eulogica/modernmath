@@ -706,7 +706,8 @@ For $F=X$ this is a bound for the number of all points $x$ with $T^n(x)=x$. It s
 otherwise $h(T,X)=+\infty$ ({prf:ref}`prop-entropy-on-sets-that-are-not-totally-bounded`). The inequality can be strict. The map
 $x\mapsto2x$ of $\mathbb{R}$ is expansive for the metric $|x-y|$ ({prf:ref}`ex-expansive-maps`(2)), and its only periodic point is $0$. So
 for $F=[0,1]$ we have $p_n(F)=1$ for all $n$, and the left-hand side is $0$, but $h(T,F)=\log2$ by
-{prf:ref}`ex-entropy-depends-on-the-metric`(1).
+{prf:ref}`ex-entropy-depends-on-the-metric`(1). For a toral endomorphism whose matrix has no eigenvalue of absolute value $1$ the numbers
+$\frac1n\log p_n(X)$ converge to the entropy ({prf:ref}`cor-entropy-and-periodic-points-of-toral-endomorphisms`(2)).
 
 (sec-entropy-and-lipschitz-maps)=
 ## Lipschitz maps

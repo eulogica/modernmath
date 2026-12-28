@@ -140,6 +140,9 @@ If all entries of $A^k$ are positive, then the condition of {prf:ref}`thm-irredu
 same number $k$.
 :::
 
+The largest absolute value of an eigenvalue of a nonnegative matrix with finitely many rows is itself an eigenvalue
+({prf:ref}`thm-perron-frobenius-nonnegative`).
+
 :::{prf:example} Matrices of directed cycles
 :label: ex-irreducible-matrices
 

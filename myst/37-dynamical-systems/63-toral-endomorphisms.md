@@ -598,8 +598,8 @@ matrix $A=(1)$ the latter is ergodic if and only if $e^{2\pi ina/p}\neq1$ for al
 irrational.
 :::
 
-For the circle $\mathbb{T}$ see also {prf:ref}`ex-eigenvalues-on-the-circle`, which determines the eigenvalues of the maps $u\mapsto nu$ and
-of the irrational rotations, too. The rotations of infinite order are even uniquely ergodic
+For the circle $\mathbb{T}$ see also {prf:ref}`ex-eigenvalues-on-the-circle`, which also determines the eigenvalues of the irrational
+rotations and of the maps $u\mapsto nu$ with $|n|\geq2$. The rotations of infinite order are even uniquely ergodic
 ({prf:ref}`cor-irrational-rotations-are-uniquely-ergodic`).
 
 The affine maps of $\mathbb{T}_p$ that are neither rotations nor covered by {prf:ref}`cor-affine-maps-of-the-circle` are not ergodic. The
@@ -655,7 +655,8 @@ Hence $\widehat f(k)=0$ for all $k\neq0$, and $f$ is constant almost everywhere.
 :::
 
 It is not enough that the numbers $n_j\,\mu\bigl((w_j+C)\mathbin{\triangle}C\bigr)$ are bounded. If $C$ is an arc of $\mathbb{T}$ that is
-neither a null set nor the complement of one, and $w_j=\pi(\frac1j)$, then these numbers are equal to $2$ for all large $j$.
+neither a null set nor the complement of one, and $w_j=\pi(\frac1j)$, then $n_j\,\lambda\bigl((w_j+C)\mathbin{\triangle}C\bigr)=2$ for all
+large $j$.
 
 :::{prf:corollary} Sets that are invariant under rotations of finite order
 :label: cor-sets-invariant-under-finite-rotations

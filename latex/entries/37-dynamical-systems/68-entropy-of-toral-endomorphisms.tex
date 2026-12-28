@@ -40,7 +40,7 @@ measure for every invariant measure. If the whole group has measure $1$, the rec
 the radius, the number of Bowen balls that are needed to cover the group.
 
 \begin{proposition}[Bowen balls of endomorphisms]\label{prop:bowen-balls-of-endomorphisms}
-\uses{def:topological-group, def:metric-topology}
+\uses{def:topological-group, def:metric-topology, def:borel-sets}
 Let $G$ be a topological group with the identity element $e$ whose topology is induced by a metric $\varrho$ with
 $\varrho(gx,gy)=\varrho(x,y)$ for all $g,x,y\in G$. Let $T\colon G\to G$ be a homomorphism, let $r>0$ and $n\in\mathbb{N}$, and for $x\in G$
 let
@@ -334,6 +334,9 @@ $d\log|m|=0$.
 are the solutions of the equation, and two eigenvalues of absolute value $1$.
 \end{proof}
 
+For the doubling map of the circle, the case $m=2$ and $d=1$ of (2), Theorem~\ref{thm:entropy-of-the-doubling-map} has a proof by binary
+expansions.
+
 \history
 
 The entropy of measure-preserving maps was computed for toral automorphisms before topological entropy was defined. In a paper of 1959,
@@ -341,10 +344,10 @@ which we have not seen, Sinai found it for automorphisms of the two-dimensional 
 This is reported by Rokhlin, whose paper of 1961 adds the endomorphisms of this torus that are given by a matrix both of whose eigenvalues
 have an absolute value greater than $1$: their entropy is $\log|\det A|$ \cite[p.~517]{Rokhlin1961}. A note of Genis of 1961 ends with a
 theorem on the entropy of every ergodic automorphism of a torus, without a proof, and says that Sinai had proved a special case
-\cite[Theorem~4, p.~993]{Genis1961}; in the copy that we have read the formula itself is cut off. Arnold and Avez state Sinai's formula for
-the ergodic automorphisms with determinant $1$, and the general formula, with the sum over the eigenvalues outside the unit disc, for an
-ergodic automorphism of a torus of any dimension whose matrix has distinct eigenvalues. For the latter they refer to Genis and to a
-correction of the proof by Abramov \cite[Example~12.29, p.~43]{ArnoldAvez1968}.
+\cite[Theorem~4, p.~993]{Genis1961}. Arnold and Avez state Sinai's formula for the ergodic automorphisms with determinant $1$, and the
+general formula, with the sum over the eigenvalues outside the unit disc, for an ergodic automorphism of a torus of any dimension whose
+matrix has distinct eigenvalues. For the latter they refer to Genis and to a correction of the proof by Abramov \cite[Example~12.29,
+p.~43]{ArnoldAvez1968}.
 
 Adler, Konheim, and McAndrew, who introduced topological entropy in 1965, computed it for the automorphisms of the two-dimensional torus
 whose matrix has two linearly independent real eigenvectors. They cover the plane by parallelograms with sides parallel to these
