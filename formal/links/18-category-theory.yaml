@@ -1578,6 +1578,118 @@ thm:monoidal-coherence:
       endpoints.
     checked: 2026-12-26
 
+def:lifting-property:
+  - decl: [CategoryTheory.HasLiftingProperty, CategoryTheory.MorphismProperty.llp, CategoryTheory.MorphismProperty.rlp]
+    match: definition
+    note: >-
+      The last two declarations are the classes llp(I) and rlp(I) for a class I of morphisms.
+    checked: 2026-12-27
+
+prop:lifting-galois:
+  - decl: [CategoryTheory.HasLiftingProperty.iff_op, CategoryTheory.MorphismProperty.le_llp_iff_le_rlp, CategoryTheory.MorphismProperty.antitone_llp, CategoryTheory.MorphismProperty.antitone_rlp, CategoryTheory.MorphismProperty.le_llp_rlp, CategoryTheory.MorphismProperty.rlp_llp_rlp, CategoryTheory.MorphismProperty.llp_rlp_llp, CategoryTheory.MorphismProperty.llp_of_isIso, CategoryTheory.MorphismProperty.rlp_of_isIso]
+    match: partial
+    note: >-
+      In the order of the statement. The inclusion of I in rlp(llp(I)) and the last sentence of part (4) are not stated separately.
+    checked: 2026-12-27
+
+prop:lifting-adjunction:
+  - decl: [CategoryTheory.Adjunction.hasLiftingProperty_iff]
+    match: same
+    note: >-
+      In Mathlib G is the left adjoint and F the right adjoint.
+    checked: 2026-12-27
+
+def:retract-morphism:
+  - decl: [CategoryTheory.Retract, CategoryTheory.RetractArrow, CategoryTheory.MorphismProperty.IsStableUnderRetracts]
+    match: definition
+    note: >-
+      A retract of a morphism is a retract in the category of arrows.
+    checked: 2026-12-27
+
+def:transfinite-composition:
+  - decl: [CategoryTheory.TransfiniteCompositionOfShape, CategoryTheory.MorphismProperty.TransfiniteCompositionOfShape, CategoryTheory.MorphismProperty.transfiniteCompositions, CategoryTheory.MorphismProperty.IsStableUnderTransfiniteComposition]
+    match: definition
+    note: >-
+      The index is a well-ordered set J with a least element in place of an ordinal, and the definition is a structure, which contains
+      the functor on J and the colimit cocone.
+    checked: 2026-12-27
+
+prop:lifting-closure:
+  - decl: [CategoryTheory.MorphismProperty.isStableUnderTransfiniteCompositionOfShape_llp, CategoryTheory.MorphismProperty.llp_isStableUnderCobaseChange, CategoryTheory.MorphismProperty.llp_isStableUnderCoproductsOfShape, CategoryTheory.MorphismProperty.llp_isStableUnderRetracts, CategoryTheory.MorphismProperty.rlp_isMultiplicative, CategoryTheory.MorphismProperty.rlp_isStableUnderBaseChange, CategoryTheory.MorphismProperty.rlp_isStableUnderProductsOfShape, CategoryTheory.MorphismProperty.rlp_isStableUnderRetracts]
+    match: same
+    note: >-
+      In the order of the statement. The first four declarations are the properties of llp(I), the others those of rlp(I).
+    checked: 2026-12-27
+
+prop:retract-argument:
+  - decl: [CategoryTheory.RetractArrow.ofLeftLiftingProperty, CategoryTheory.RetractArrow.ofRightLiftingProperty]
+    match: same
+    note: >-
+      The declarations construct the diagrams, whose morphisms between the domains or between the codomains are identities.
+    checked: 2026-12-27
+
+def:weak-factorisation-system:
+  - decl: [CategoryTheory.MorphismProperty.IsWeakFactorizationSystem, CategoryTheory.MorphismProperty.FunctorialFactorizationData]
+    match: definition
+    note: >-
+      The second declaration is a functorial factorisation into a morphism of a first class and one of a second class.
+    checked: 2026-12-27
+
+prop:weak-factorisation-criterion:
+  - decl: [CategoryTheory.MorphismProperty.IsWeakFactorizationSystem.mk', CategoryTheory.MorphismProperty.llp_eq_of_le_llp_of_hasFactorization_of_isStableUnderRetracts, CategoryTheory.MorphismProperty.rlp_eq_of_le_rlp_of_hasFactorization_of_isStableUnderRetracts]
+    match: partial
+    note: >-
+      The case of two classes that are closed under retracts. The description of llp(R) and rlp(L) by retracts is not stated in general.
+    checked: 2026-12-27
+
+def:relative-cell-complex:
+  - decl: [HomotopicalAlgebra.AttachCells, HomotopicalAlgebra.RelativeCellComplex]
+    match: definition
+    note: >-
+      The second declaration allows a different family of cells at every step, and its index is a well-ordered set.
+    checked: 2026-12-27
+
+prop:relative-cell-complexes:
+  - decl: [CategoryTheory.MorphismProperty.transfiniteCompositions_pushouts_coproducts_le_llp_rlp]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-27
+
+def:permits-small-object-argument:
+  - decl: [CategoryTheory.MorphismProperty.IsCardinalForSmallObjectArgument, CategoryTheory.MorphismProperty.HasSmallObjectArgument]
+    match: definition
+    note: >-
+      Mathlib asks only for the colimits that the construction needs, and that the functor Hom(A,-) preserves the colimits of the
+      sequences in question.
+    checked: 2026-12-27
+
+thm:small-object-argument:
+  - decl: [CategoryTheory.SmallObject.functorialFactorizationData, CategoryTheory.SmallObject.relativeCellComplexιObj, CategoryTheory.SmallObject.rlp_πObj]
+    match: same
+    note: >-
+      The factorisation, the structure of a relative cell complex on its first morphism, and the lifting property of the second one.
+    checked: 2026-12-27
+
+cor:small-object-argument-retracts:
+  - decl: [CategoryTheory.MorphismProperty.llp_rlp_of_hasSmallObjectArgument]
+    match: partial
+    note: >-
+      Part (1), without the statement on the domain of g.
+    checked: 2026-12-27
+
+def:pushout-product:
+  - decl: [CategoryTheory.Functor.PushoutObjObj, CategoryTheory.Functor.PullbackObjObj]
+    match: definition
+    note: >-
+      The structures contain a pushout and a pullback, for bifunctors F and G. Their fields ι and π are the two morphisms.
+    checked: 2026-12-27
+
+prop:pushout-product-lifting:
+  - decl: [CategoryTheory.ParametrizedAdjunction.hasLiftingProperty_iff]
+    match: same
+    checked: 2026-12-27
+
 def:short-complex:
   - decl: [CategoryTheory.ShortComplex, CategoryTheory.ShortComplex.Hom, CategoryTheory.ShortComplex.opEquiv, CategoryTheory.ShortComplex.Exact, CategoryTheory.ShortComplex.ShortExact]
     match: definition
@@ -3603,3 +3715,967 @@ thm:slice-of-presheaves:
       equivalence sends the arrows from representable presheaves to P to
       representable presheaves.
     checked: 2026-12-27
+
+def:strong-epimorphism:
+  - decl: [CategoryTheory.StrongEpi, CategoryTheory.StrongMono, CategoryTheory.ExtremalEpi, CategoryTheory.IsRegularMono]
+    match: definition
+    note: >-
+      StrongEpi asks for an epimorphism with the left lifting property
+      with respect to every monomorphism, which is condition (1).
+      ExtremalEpi is condition (2) for an epimorphism. IsRegularMono says
+      that the morphism is an equaliser of some pair. Extremal
+      monomorphisms have no declaration of their own.
+    checked: 2026-12-27
+
+def:effective-epimorphism:
+  - decl: [CategoryTheory.EffectiveEpiFamily, CategoryTheory.EffectiveEpi, CategoryTheory.effectiveEpi_iff_effectiveEpiFamily]
+    match: definition
+    note: >-
+      Both classes assert that the data of the structures
+      EffectiveEpiFamilyStruct and EffectiveEpiStruct exist: a morphism
+      out of B for each compatible family, with its equations and its
+      uniqueness. The third declaration says that a morphism is an
+      effective epimorphism if and only if the family with this single
+      member is effective epimorphic.
+    checked: 2026-12-27
+
+prop:epimorphism-hierarchy:
+  - decl: [CategoryTheory.RegularEpi.ofSplitEpi, CategoryTheory.RegularEpi.effectiveEpi, CategoryTheory.strongEpi_of_effectiveEpi, CategoryTheory.isIso_of_mono_of_strongEpi]
+    match: partial
+    note: >-
+      The first three declarations are (1), (2), and (3). Part (4) is an
+      unnamed instance in ExtremalEpi.lean. The last declaration is part
+      (5) for strong epimorphisms. For extremal epimorphisms, (5) is the
+      defining condition applied to the factorisation of f as f after the
+      identity, and Mathlib does not state it separately.
+    checked: 2026-12-27
+
+thm:regular-effective:
+  - decl: [CategoryTheory.isRegularEpi_iff_effectiveEpi, CategoryTheory.EffectiveEpiStruct.isColimitCoforkOfIsPullback, CategoryTheory.regularEpiOfKernelPair]
+    match: same
+    note: >-
+      The first declaration is the equivalence of (1) and (2), for a
+      morphism whose pullback along itself exists. The second is the
+      implication from (2) to (3), for any kernel pair, and the third is
+      the implication from (3) to (1).
+    checked: 2026-12-27
+
+prop:strong-epi-calculus:
+  - decl: [CategoryTheory.strongEpi_comp, CategoryTheory.strongEpi_of_strongEpi]
+    match: partial
+    note: >-
+      The two declarations are (1) and (2). Part (3), on extremal
+      epimorphisms, is not stated.
+    checked: 2026-12-27
+
+prop:strong-extremal:
+  - decl: [CategoryTheory.ExtremalEpi.mk_of_hasEqualizers, CategoryTheory.extremalEpi_iff_strongEpi_of_hasPullbacks]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). In Mathlib an extremal
+      epimorphism is an epimorphism by definition, as here.
+    checked: 2026-12-27
+
+prop:special-epi-stability:
+  - decl: [CategoryTheory.regularOfIsPushoutSndOfRegular, CategoryTheory.regularOfIsPushoutFstOfRegular, CategoryTheory.regularOfIsPullbackSndOfRegular, CategoryTheory.regularOfIsPullbackFstOfRegular]
+    match: partial
+    note: >-
+      These declarations are the statements on regular epimorphisms in a
+      pushout square and on regular monomorphisms in a pullback square,
+      for each of the two sides of the square. The statements on strong
+      epimorphisms and strong monomorphisms are not covered.
+    checked: 2026-12-27
+
+prop:adjoints-special-epi:
+  - decl: [CategoryTheory.Functor.preservesEpimorphisms_of_adjunction, CategoryTheory.Adjunction.strongEpi_map_of_strongEpi]
+    match: partial
+    note: >-
+      The first declaration is the statement on epimorphisms and the
+      second the one on strong epimorphisms, with the preservation of
+      epimorphisms and monomorphisms as assumptions, which hold for
+      adjoint functors. The dual statements are generated from them.
+      Regular epimorphisms and regular monomorphisms are not covered.
+    checked: 2026-12-27
+
+def:balanced-category:
+  - decl: [CategoryTheory.Balanced]
+    match: definition
+    note: >-
+      The class asks that every morphism that is a monomorphism and an
+      epimorphism is an isomorphism.
+    checked: 2026-12-27
+
+prop:balanced-categories:
+  - decl: [CategoryTheory.balanced_of_strongEpiCategory, CategoryTheory.strongEpiCategory_of_regularEpiCategory, CategoryTheory.balanced_opposite]
+    match: partial
+    note: >-
+      The first declaration is one implication of (2), without the
+      assumption on pullbacks. The first two together are part (3) for
+      epimorphisms. The third says that the opposite of a balanced
+      category is balanced. The characterisation (1) and the converse in
+      (2) are not stated.
+    checked: 2026-12-27
+
+def:image:
+  - decl: [CategoryTheory.Limits.MonoFactorisation, CategoryTheory.Limits.IsImage, CategoryTheory.Limits.HasImage, CategoryTheory.Limits.HasImages]
+    match: definition
+    note: >-
+      In a MonoFactorisation of f, the object is I, the monomorphism is m,
+      and the other morphism is e. IsImage gives, for every other
+      factorisation, a morphism between the intermediate objects that is
+      compatible with the two monomorphisms.
+    checked: 2026-12-27
+
+prop:image-basic:
+  - decl: [CategoryTheory.Limits.IsImage.isoExt, CategoryTheory.Limits.IsImage.e_isoExt_hom, CategoryTheory.Limits.image.preComp, CategoryTheory.Limits.imageSubobject_comp_of_strongEpi]
+    match: partial
+    note: >-
+      The first two declarations are the isomorphism of (1) and its
+      compatibility with e. The morphism s of (4) is image.preComp, and
+      that it is a monomorphism is an unnamed instance. The last
+      declaration says that the two images are the same subobject if the
+      morphism f is a strong epimorphism. It assumes that the category has
+      strong epi-mono factorisations. Part (2) is not stated. For (3),
+      Mathlib shows that e is an epimorphism if the category has
+      equalisers.
+    checked: 2026-12-27
+
+def:strong-epi-mono-factorisation:
+  - decl: [CategoryTheory.Limits.StrongEpiMonoFactorisation, CategoryTheory.Limits.HasStrongEpiMonoFactorisations]
+    match: definition
+    note: >-
+      The structure extends MonoFactorisation by the condition that e is a
+      strong epimorphism. The class asks for such a factorisation of every
+      morphism.
+    checked: 2026-12-27
+
+thm:strong-epi-mono-factorisation:
+  - decl: [CategoryTheory.Limits.StrongEpiMonoFactorisation.toMonoIsImage, CategoryTheory.Limits.strongEpi_of_strongEpiMonoFactorisation, CategoryTheory.Limits.hasImageMapsOfHasStrongEpiImages, CategoryTheory.Limits.im]
+    match: partial
+    note: >-
+      The first two declarations are (1). The third gives the morphism h
+      of (2) for the chosen images in a category whose images are strong
+      epi-mono factorisations, and not for two single morphisms with such
+      factorisations. The last declaration is the functor of (3), from the
+      arrow category to the category.
+    checked: 2026-12-27
+
+prop:images-strong:
+  - decl: [CategoryTheory.Limits.hasStrongEpiImages_of_hasPullbacks_of_hasEqualizers]
+    match: partial
+    note: >-
+      The declaration says that, in a category with images, pullbacks, and
+      equalisers, the morphism e of every chosen image is a strong
+      epimorphism. This is the main part of (2). Part (1) is not stated.
+    checked: 2026-12-27
+
+thm:regular-factorisation:
+  - decl: [CategoryTheory.Regular.strongEpiMonoFactorisation, CategoryTheory.Regular.hasStrongEpiMonoFactorisations]
+    match: partial
+    note: >-
+      The factorisation is part (1), through the coequaliser of the kernel
+      pair. Mathlib assumes that a regular category has all finite limits.
+      The definition used here asks for less. The stability of images
+      under pullback in (2) is not stated.
+    checked: 2026-12-27
+
+cor:regular-strong-extremal:
+  - decl: [CategoryTheory.Regular.isRegularEpi_of_extremalEpi, CategoryTheory.strongEpi_of_effectiveEpi]
+    match: partial
+    note: >-
+      The first declaration says that every extremal epimorphism of a
+      regular category is regular, where Mathlib assumes all finite
+      limits. The implications in the other direction hold in every
+      category. The statements on composites are not given for regular
+      epimorphisms.
+    checked: 2026-12-27
+
+def:subobject:
+  - decl: [CategoryTheory.Subobject, CategoryTheory.Subobject.Factors, CategoryTheory.WellPowered]
+    match: definition
+    note: >-
+      Subobject X is the set of isomorphism classes of the preorder
+      MonoOver X of monomorphisms with codomain X. The relation Factors is
+      the one of the definition. WellPowered is stated for a universe w,
+      and asks that the subobjects of every object form a w-small type.
+    checked: 2026-12-27
+
+prop:subobject-order:
+  - decl: [CategoryTheory.Subobject.mk_eq_mk_of_comm, CategoryTheory.Subobject.isoOfMkEqMk, CategoryTheory.Subobject.isIso_iff_mk_eq_top, CategoryTheory.Subobject.subobjectOrderIso, CategoryTheory.Subobject.factors_of_le, CategoryTheory.Subobject.le_of_factors]
+    match: same
+    note: >-
+      The first two declarations are the two directions of (1), and the
+      third is (2). The fourth is the isomorphism of ordered sets of (3),
+      with the subobjects below a given one as an interval. The last two
+      are the two directions of (4), where the condition is needed only
+      for the inclusion of the smaller subobject.
+    checked: 2026-12-27
+
+prop:subobject-pullback:
+  - decl: [CategoryTheory.Subobject.pullback, CategoryTheory.Limits.pullback_factors_iff, CategoryTheory.Subobject.pullback_id, CategoryTheory.Subobject.pullback_comp, CategoryTheory.Subobject.functor, CategoryTheory.Subobject.inf_eq_map_pullback, CategoryTheory.Subobject.inf_factors, CategoryTheory.Subobject.inf_pullback, CategoryTheory.Subobject.pullback_top, CategoryTheory.Subobject.mapPullbackAdj, CategoryTheory.Subobject.pullback_map_self]
+    match: same
+    note: >-
+      The first two declarations are (1). The next three are (2), where
+      the functor has values in sets and the order is part of
+      Subobject.pullback. The next two are (3), and the two after them are
+      (4). The last two are (5), where Subobject.map is the composition
+      with a monomorphism.
+    checked: 2026-12-27
+
+thm:subobject-images:
+  - decl: ["CategoryTheory.Subobject.«exists»", CategoryTheory.Subobject.existsPullbackAdj, CategoryTheory.Subobject.exists_comp, CategoryTheory.Subobject.exists_iso_map]
+    match: partial
+    note: >-
+      The direct image is Subobject.exists. The adjunction is (1), the
+      third declaration is the first equation of (2), and the last is (4).
+      The statements of (3) on unions and intersections follow from the
+      adjunction and are not given separately.
+    checked: 2026-12-27
+
+thm:subobject-frobenius-reciprocity:
+  - decl: [CategoryTheory.Regular.exists_inf_pullback_eq_exists_inf]
+    match: partial
+    note: >-
+      The declaration is part (2). Mathlib assumes that a regular category
+      has all finite limits. Part (1), the base change for direct images,
+      is not stated for a regular category.
+    checked: 2026-12-27
+
+prop:subobject-lattice:
+  - decl: [CategoryTheory.Subobject.sInf_le, CategoryTheory.Subobject.le_sInf, CategoryTheory.Subobject.le_sSup, CategoryTheory.Subobject.sSup_le, CategoryTheory.Subobject.sup_eq_imageSubobject]
+    match: partial
+    note: >-
+      Intersections are constructed from wide pullbacks, and unions from
+      images and coproducts, as in (1) and (2). Mathlib assumes that these
+      limits, or images and coproducts, exist in the whole category, and
+      that the category is well-powered. The complete lattice in Mathlib
+      is an unnamed instance that also assumes images and coproducts. Part
+      (3) needs only limits.
+    checked: 2026-12-27
+
+prop:special-subobjects:
+  - decl: [CategoryTheory.Limits.equalizerSubobject_factors_iff, CategoryTheory.Limits.pullback_equalizer, CategoryTheory.Limits.kernelSubobject_comp_le, CategoryTheory.Limits.kernelSubobject_comp_mono, image_le_kernel, CategoryTheory.Limits.kernelSubobject_factors_iff]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the next two are the
+      inequality and the equality for kernels in (2). The fifth says that
+      the image of f lies below the kernel of g if the composite is zero.
+      The converse is not stated. It follows from the last declaration.
+      Mathlib needs only zero morphisms where the statement has a zero
+      object.
+    checked: 2026-12-27
+
+def:conservative-functor:
+  - decl: [CategoryTheory.Functor.ReflectsIsomorphisms, CategoryTheory.JointlyReflectIsomorphisms, CategoryTheory.JointlyFaithful]
+    match: definition
+    note: >-
+      The first declaration is the notion for one functor, and the other
+      two are those for a family of functors, which may have different
+      codomains.
+    checked: 2026-12-27
+
+prop:conservative-basic:
+  - decl: [CategoryTheory.Functor.FullyFaithful.reflectsIsomorphisms, CategoryTheory.reflectsIsomorphisms_comp, CategoryTheory.reflectsIsomorphisms_of_comp, CategoryTheory.JointlyFaithful.jointlyReflectMonomorphisms, CategoryTheory.JointlyFaithful.jointlyReflectEpimorphisms, CategoryTheory.JointlyFaithful.jointlyReflectsIsomorphisms]
+    match: same
+    note: >-
+      The first declaration is (1), and the next two are (2). The last
+      three are (3) and (4).
+    checked: 2026-12-27
+
+thm:conservative-reflects:
+  - decl: [CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsLimit, CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsColimit, CategoryTheory.JointlyReflectIsomorphisms.jointlyFaithful, CategoryTheory.JointlyReflectIsomorphisms.mono, CategoryTheory.JointlyReflectIsomorphisms.epi]
+    match: partial
+    note: >-
+      The first two declarations are the implication of (1) that needs a
+      proof. The third is (2) for equalisers, and the form with
+      coequalisers is not stated. The last two are (3), where only the
+      pullback or the pushout of the given morphism along itself has to
+      exist and to be preserved.
+    checked: 2026-12-27
+
+def:separating-family:
+  - decl: [CategoryTheory.ObjectProperty.IsSeparating, CategoryTheory.ObjectProperty.IsDetecting, CategoryTheory.ObjectProperty.IsCoseparating, CategoryTheory.ObjectProperty.IsCodetecting, CategoryTheory.IsSeparator, CategoryTheory.IsDetector]
+    match: definition
+    note: >-
+      A class of objects is given in Mathlib by a property of objects.
+      IsSeparating is the condition in its contrapositive form: morphisms
+      that agree on all the objects of the class are equal. The
+      declarations IsCoseparator and IsCodetector are the dual notions for
+      one object.
+    checked: 2026-12-27
+
+prop:detecting-separating:
+  - decl: [CategoryTheory.ObjectProperty.IsDetecting.isSeparating, CategoryTheory.ObjectProperty.IsSeparating.isDetecting, CategoryTheory.ObjectProperty.IsDetecting.isIso_iff_of_mono]
+    match: partial
+    note: >-
+      The first two declarations are (1) and (2). The third gives the
+      implication of (3) for a detecting class, in every category. The
+      converse in (3) is not stated.
+    checked: 2026-12-27
+
+prop:separating-coproduct:
+  - decl: [CategoryTheory.ObjectProperty.isSeparating_iff_epi, CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_extremalEpi, CategoryTheory.ObjectProperty.IsStrongGenerator.extremalEpi_coproductFrom]
+    match: partial
+    note: >-
+      The first declaration is (1). The other two are the two directions
+      of (2) for strong generators, which Mathlib defines as separating
+      classes such that no proper subobject contains all the morphisms
+      from the objects of the class. In a category with equalisers a
+      detecting class is a strong generator, and Mathlib does not relate
+      the two notions.
+    checked: 2026-12-27
+
+thm:detecting-well-powered:
+  - decl: [CategoryTheory.wellPowered_of_isDetecting, CategoryTheory.Subobject.eq_of_isDetecting]
+    match: same
+    note: >-
+      The category is locally w-small and the detecting class is w-small,
+      for a universe w. The second declaration is the last sentence of the
+      theorem.
+    checked: 2026-12-27
+
+thm:coseparating-initial:
+  - decl: [CategoryTheory.hasInitial_of_isCoseparating]
+    match: same
+    note: >-
+      The hypotheses are stated for a universe w: the category is locally
+      w-small and well-powered, has all limits of size w, and has a
+      w-small coseparating class.
+    checked: 2026-12-27
+
+prop:separating-adjoint:
+  - decl: [CategoryTheory.ObjectProperty.IsSeparating.strictMap_leftAdjoint, CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). Here strictMap is the class of
+      the images of the objects under the functor.
+    checked: 2026-12-27
+
+def:split-idempotent:
+  - decl: [CategoryTheory.IsIdempotentComplete, CategoryTheory.Retract]
+    match: definition
+    note: >-
+      The class IsIdempotentComplete asks for a splitting of every
+      idempotent. Retract is the structure formed by the two morphisms i
+      and r and their equation.
+    checked: 2026-12-27
+
+prop:split-idempotent:
+  - decl: [CategoryTheory.Idempotents.isIdempotentComplete_iff_hasEqualizer_of_id_and_idempotent, CategoryTheory.Idempotents.isIdempotentComplete_iff_opposite]
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (1) and (2) for all
+      idempotents of a category at once. The second is the last statement
+      of the proposition. The equivalence for one idempotent and the
+      statements on coequalisers and on uniqueness are not given.
+    checked: 2026-12-27
+
+prop:idempotents-additive:
+  - decl: [CategoryTheory.Idempotents.idem_of_id_sub_idem, CategoryTheory.Idempotents.isIdempotentComplete_iff_idempotents_have_kernels, CategoryTheory.Idempotents.isIdempotentComplete_of_abelian]
+    match: partial
+    note: >-
+      The first declaration is the first statement of (1). The other two
+      are the last two statements of (2). The equivalence for one
+      idempotent in (2) and the biproduct of (3) are not stated in these
+      declarations.
+    checked: 2026-12-27
+
+def:karoubi-envelope:
+  - decl: [CategoryTheory.Idempotents.Karoubi, CategoryTheory.Idempotents.toKaroubi]
+    match: definition
+    note: >-
+      An object of Karoubi C is an object of C with an idempotent, and a
+      morphism f satisfies the same equation as here. The functor J is
+      toKaroubi C.
+    checked: 2026-12-27
+
+thm:karoubi-envelope:
+  - decl: [CategoryTheory.Idempotents.fullyFaithfulToKaroubi, CategoryTheory.Idempotents.Karoubi.decompId, CategoryTheory.Idempotents.Karoubi.decomp_p, CategoryTheory.Idempotents.Karoubi.retract, CategoryTheory.Idempotents.toKaroubi_isEquivalence, CategoryTheory.Idempotents.isIdempotentComplete_iff_of_equivalence]
+    match: same
+    note: >-
+      The first declaration is (1), and the next three are (2). Part (3)
+      is an unnamed instance in Karoubi.lean. The last two declarations
+      give the two directions of (4): idempotent completeness is invariant
+      under equivalences of categories.
+    checked: 2026-12-27
+
+thm:karoubi-universal:
+  - decl: [CategoryTheory.Idempotents.karoubiUniversal, CategoryTheory.Idempotents.functorExtension, CategoryTheory.Idempotents.whiskeringLeftObjToKaroubiFullyFaithful]
+    match: partial
+    note: >-
+      The first declaration is an equivalence between the two functor
+      categories whose inverse is isomorphic to the composition with J,
+      and that this composition is an equivalence is an unnamed instance.
+      The third is (2). The extension of a functor in Mathlib restricts to
+      the given functor up to an isomorphism, and not with an equality as
+      in (1).
+    checked: 2026-12-27
+
+prop:karoubi-functor-category:
+  - decl: [CategoryTheory.Idempotents.functor_category_isIdempotentComplete, CategoryTheory.Idempotents.karoubiFunctorCategoryEmbedding]
+    match: same
+    note: >-
+      The first declaration is (1). The second is the functor of (2), and
+      that it is full and faithful is stated in two unnamed instances.
+    checked: 2026-12-27
+
+prop:karoubi-additive:
+  - decl: [CategoryTheory.Idempotents.Karoubi.karoubi_hasFiniteBiproducts, CategoryTheory.Idempotents.Karoubi.Biproducts.bicone, CategoryTheory.Idempotents.Karoubi.decomposition]
+    match: same
+    note: >-
+      The first two declarations are the biproducts of (1), for finite
+      families. The addition of morphisms and the additivity of J are
+      unnamed instances in Karoubi.lean. The third declaration is (2),
+      where the second summand is called the complement of the first.
+    checked: 2026-12-27
+
+def:congruence:
+  - decl: [CategoryTheory.Congruence, CategoryTheory.Quotient, CategoryTheory.Quotient.functor]
+    match: definition
+    note: >-
+      A family of relations on the sets of morphisms is a HomRel. Mathlib
+      defines the quotient category for any HomRel, as the quotient by the
+      congruence that it generates. For a congruence this is the category
+      of the definition.
+    checked: 2026-12-27
+
+prop:generated-congruence:
+  - decl: [CategoryTheory.HomRel.CompClosure, CategoryTheory.Quotient.compClosure.congruence, CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen]
+    match: partial
+    note: >-
+      The relation CompClosure relates the composites of related morphisms
+      with the same morphisms on the two sides. The second declaration
+      says that the equivalence relation generated by it is a congruence,
+      and the third that two morphisms are related by it if and only if
+      the quotient functor identifies them. That it is the smallest
+      congruence containing the given relation is not stated.
+    checked: 2026-12-27
+
+thm:quotient-universal:
+  - decl: [CategoryTheory.Quotient.full_functor, CategoryTheory.Quotient.functor_map_eq_iff, CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen, CategoryTheory.Quotient.lift, CategoryTheory.Quotient.lift_spec, CategoryTheory.Quotient.lift_unique, CategoryTheory.Quotient.natTransLift, CategoryTheory.Quotient.natTrans_ext, CategoryTheory.Quotient.full_whiskeringLeft_functor, CategoryTheory.Quotient.faithful_whiskeringLeft_functor]
+    match: same
+    note: >-
+      The first three declarations are (1), for a congruence and for any
+      relation. The next three are (2), and the two after them are (3).
+      The last two say that the composition with the quotient functor is
+      full and faithful.
+    checked: 2026-12-27
+
+prop:functor-congruence:
+  - decl: [CategoryTheory.Functor.homRel, CategoryTheory.Functor.congruence_homRel, CategoryTheory.Quotient.lift, CategoryTheory.Quotient.lift_unique]
+    match: same
+    note: >-
+      The first two declarations are the relation and the proof that it is
+      a congruence. The functor on the quotient is Quotient.lift applied
+      to this relation. Three unnamed instances at the end of
+      Quotient.lean say that it is faithful, that it is full if F is full,
+      and that it is an equivalence if F is full and essentially
+      surjective.
+    checked: 2026-12-27
+
+prop:quotient-additive:
+  - decl: [CategoryTheory.Quotient.preadditive, CategoryTheory.Quotient.functor_additive]
+    match: partial
+    note: >-
+      Mathlib starts from a congruence that is compatible with addition,
+      and not from an ideal. The two declarations are the preadditive
+      structure on the quotient and the additivity of the quotient
+      functor. The correspondence with ideals in (1), the last sentence of
+      (2), and part (3) are not stated.
+    checked: 2026-12-27
+
+def:alternating-face-map-complex:
+  - decl: [AlgebraicTopology.alternatingFaceMapComplex, AlgebraicTopology.alternatingCofaceMapComplex]
+    match: definition
+    note: >-
+      Both are defined as functors.
+    checked: 2026-12-28
+
+prop:alternating-face-map-complex:
+  - decl: [AlgebraicTopology.AlternatingFaceMapComplex.d_squared, AlgebraicTopology.alternatingFaceMapComplex, AlgebraicTopology.map_alternatingFaceMapComplex]
+    match: same
+    note: >-
+      The first declaration is part (1), the second one is the functor of part (2), and the last one is part (3). An instance
+      without a name says that the functor is additive.
+    checked: 2026-12-28
+
+thm:simplicial-homotopy-chain-homotopy:
+  - decl: [CategoryTheory.SimplicialObject.Homotopy.toChainHomotopy, CategoryTheory.SimplicialObject.Homotopy.map_homology_eq]
+    match: same
+    note: >-
+      The second declaration is the statement on homology, for every preadditive category in which complexes have homology.
+    checked: 2026-12-28
+
+lem:normalisation-projector:
+  - decl: [AlgebraicTopology.DoldKan.PInfty, AlgebraicTopology.DoldKan.HigherFacesVanish.of_P, AlgebraicTopology.DoldKan.σ_comp_PInfty, AlgebraicTopology.DoldKan.decomposition_Q, AlgebraicTopology.DoldKan.PInfty_f_idem, AlgebraicTopology.DoldKan.PInfty_f_naturality]
+    match: partial
+    note: >-
+      Mathlib defines the projector as a composite of endomorphisms of the complex that is finite in every degree, and not by the
+      product formula. The declarations contain the equations in (1), the first formula in (2), the idempotence in (3), and the
+      naturality in (4). By the uniqueness in (3) the projector is the one of this lemma.
+    checked: 2026-12-28
+
+lem:normalisation-homotopy:
+  - decl: [AlgebraicTopology.DoldKan.homotopyPInftyToId]
+    match: partial
+    note: >-
+      A chain homotopy from the projector to the identity. That it is given by integral combinations of operators that do not
+      depend on X, and that it is natural in X, are not stated.
+    checked: 2026-12-28
+
+def:normalised-chain-complex:
+  - decl: [AlgebraicTopology.normalizedMooreComplex, AlgebraicTopology.inclusionOfMooreComplex]
+    match: definition
+    note: >-
+      The complex N(X) and its inclusion. Mathlib does not define the degenerate part D(X).
+    checked: 2026-12-28
+
+thm:normalisation:
+  - decl: [AlgebraicTopology.DoldKan.homotopyEquivNormalizedMooreComplexAlternatingFaceMapComplex, AlgebraicTopology.DoldKan.splitMonoInclusionOfMooreComplexMap]
+    match: partial
+    note: >-
+      The inclusion of N(X) is a chain homotopy equivalence and has a left inverse. The degenerate part, the quotient by it, and
+      part (3) are not formalised.
+    checked: 2026-12-28
+
+def:split-simplicial-object:
+  - decl: [CategoryTheory.SimplicialObject.Splitting]
+    match: definition
+    note: >-
+      The condition is that a cofan is a colimit, so finite coproducts are not assumed to exist.
+    checked: 2026-12-28
+
+prop:split-simplicial-objects:
+  - decl: [SSet.splitting, CategoryTheory.SimplicialObject.Splitting.map]
+    match: partial
+    note: >-
+      The first statement of part (1), and part (2).
+    checked: 2026-12-28
+
+prop:split-nondegenerate-complex:
+  - decl: [CategoryTheory.SimplicialObject.Splitting.nondegComplex, CategoryTheory.SimplicialObject.Splitting.toNondegComplex, CategoryTheory.SimplicialObject.Splitting.fromNondegComplex, CategoryTheory.SimplicialObject.Splitting.homotopyEquivNondegComplex]
+    match: partial
+    note: >-
+      Part (1), with the projector of Mathlib, for preadditive categories.
+    checked: 2026-12-28
+
+def:dold-kan-functor:
+  - decl: [AlgebraicTopology.DoldKan.Γ₀, AlgebraicTopology.DoldKan.Γ₀.Obj.Termwise.mapMono]
+    match: definition
+    note: >-
+      The second declaration is the morphism that belongs to a monotone injection.
+    checked: 2026-12-28
+
+prop:dold-kan-functor:
+  - decl: [AlgebraicTopology.DoldKan.Γ₀, AlgebraicTopology.DoldKan.Γ₀.splitting, AlgebraicTopology.DoldKan.Γ₀.Obj.mapMono_on_summand_id]
+    match: same
+    note: >-
+      The first declaration is part (1), and the second one is part (2). The last one describes the action of a monotone injection
+      on the summand of the identity. For the cofaces this is part (3).
+    checked: 2026-12-28
+
+thm:dold-kan:
+  - decl: [CategoryTheory.Idempotents.DoldKan.equivalence, CategoryTheory.Abelian.DoldKan.equivalence]
+    match: partial
+    note: >-
+      The equivalence of categories. The first declaration is for additive categories in which idempotents split. The second one is for abelian categories, with
+      the functor of the normalised complex. The explicit formulas of the isomorphisms in (2) and (3) are not part of the Lean
+      statements.
+    checked: 2026-12-28
+
+def:model-category:
+  - decl: [HomotopicalAlgebra.ModelCategory, HomotopicalAlgebra.trivialCofibrations, HomotopicalAlgebra.trivialFibrations]
+    match: definition
+    note: >-
+      The category has finite limits and finite colimits, and the factorisations are only required to exist.
+    checked: 2026-12-28
+
+prop:model-structure-factorisation-systems:
+  - decl: [HomotopicalAlgebra.ModelCategory.mk']
+    match: partial
+    note: >-
+      A model structure is constructed from two weak factorisation systems and the two-out-of-three property. That the weak
+      equivalences are closed under retracts is not an assumption there. The other direction is contained in instances
+      without a name.
+    checked: 2026-12-28
+
+cor:model-category-lifting:
+  - decl: [HomotopicalAlgebra.fibrations_llp, HomotopicalAlgebra.trivialCofibrations_rlp, HomotopicalAlgebra.trivialFibrations_llp, HomotopicalAlgebra.cofibrations_rlp, HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations, HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations, HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations, HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations]
+    match: partial
+    note: >-
+      The first four declarations describe the classes by lifting properties, and the last four are the closure under
+      coproducts and under products. The closure under composition, pushouts, and pullbacks is stated by instances without a
+      name.
+    checked: 2026-12-28
+
+prop:opposite-model-category:
+  - decl: [HomotopicalAlgebra.fibrations_op, HomotopicalAlgebra.cofibrations_op, HomotopicalAlgebra.weakEquivalences_op]
+    match: partial
+    note: >-
+      The three classes of the opposite category. The model structure itself is an instance without a name.
+    checked: 2026-12-28
+
+prop:slice-model-category:
+  - decl: [HomotopicalAlgebra.ModelCategory.over, HomotopicalAlgebra.ModelCategory.under]
+    match: same
+    checked: 2026-12-28
+
+prop:transport-model-structure:
+  - decl: [HomotopicalAlgebra.ModelCategory.transport]
+    match: same
+    checked: 2026-12-28
+
+prop:joyal-trick:
+  - decl: [HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrick, HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrickDual]
+    match: same
+    note: >-
+      The second declaration is the dual statement.
+    checked: 2026-12-28
+
+def:cofibrant-fibrant-object:
+  - decl: [HomotopicalAlgebra.IsCofibrant, HomotopicalAlgebra.IsFibrant, HomotopicalAlgebra.CofibrantObject, HomotopicalAlgebra.FibrantObject, HomotopicalAlgebra.BifibrantObject]
+    match: definition
+    note: >-
+      The last three declarations are the full subcategories.
+    checked: 2026-12-28
+
+prop:cofibrant-fibrant-objects:
+  - decl: [HomotopicalAlgebra.isCofibrant_of_cofibration, HomotopicalAlgebra.isFibrant_of_fibration, HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution, HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution_map, HomotopicalAlgebra.CofibrantObject.HoCat.weakEquivalence_resolutionMap_iff, HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution, HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution_map, HomotopicalAlgebra.FibrantObject.HoCat.weakEquivalence_resolutionMap_iff, HomotopicalAlgebra.CofibrantObject.exists_bifibrant]
+    match: partial
+    note: >-
+      The first statements of (1) and (2), the existence of the replacements in (3), and (4) for replacements that are chosen
+      once and for all, where the two declarations on resolutionMap are its last statement. The last declaration says that a
+      cofibrant object has a fibrant replacement that is bifibrant. The statements on coproducts, products, and weak
+      equivalences are instances without a name.
+    checked: 2026-12-28
+
+prop:brown-factorisation:
+  - decl: [HomotopicalAlgebra.CofibrantBrownFactorization, HomotopicalAlgebra.CofibrantBrownFactorization.mk', HomotopicalAlgebra.FibrantBrownFactorization, HomotopicalAlgebra.FibrantBrownFactorization.mk']
+    match: same
+    note: >-
+      The structures contain the factorisations, and the other two declarations construct one from a factorisation of a morphism
+      out of a coproduct or into a product.
+    checked: 2026-12-28
+
+def:cylinder-path-object:
+  - decl: [HomotopicalAlgebra.Cylinder, HomotopicalAlgebra.Cylinder.IsGood, HomotopicalAlgebra.Cylinder.IsVeryGood, HomotopicalAlgebra.PathObject, HomotopicalAlgebra.PathObject.IsGood, HomotopicalAlgebra.PathObject.IsVeryGood]
+    match: definition
+    checked: 2026-12-28
+
+prop:cylinder-objects:
+  - decl: [HomotopicalAlgebra.Cylinder.exists_very_good, HomotopicalAlgebra.Cylinder.symm, HomotopicalAlgebra.Cylinder.trans, HomotopicalAlgebra.PathObject.exists_very_good, HomotopicalAlgebra.PathObject.symm, HomotopicalAlgebra.PathObject.trans]
+    match: partial
+    note: >-
+      Parts (1), (3), and (4). The statements in (2), and those on good cylinder objects and good path objects in (3) and
+      (4), are instances without a name.
+    checked: 2026-12-28
+
+def:homotopy-model-category:
+  - decl: [HomotopicalAlgebra.Cylinder.LeftHomotopy, HomotopicalAlgebra.LeftHomotopyRel, HomotopicalAlgebra.LeftHomotopyClass, HomotopicalAlgebra.PathObject.RightHomotopy, HomotopicalAlgebra.RightHomotopyRel, HomotopicalAlgebra.RightHomotopyClass]
+    match: definition
+    note: >-
+      The sets of classes are defined there as quotients by the relation, for all objects. Homotopy equivalences are not
+      defined there.
+    checked: 2026-12-28
+
+prop:homotopy-relations:
+  - decl: [HomotopicalAlgebra.LeftHomotopyRel.exists_good_cylinder, HomotopicalAlgebra.LeftHomotopyRel.exists_very_good_cylinder, HomotopicalAlgebra.LeftHomotopyRel.postcomp, HomotopicalAlgebra.LeftHomotopyRel.precomp, HomotopicalAlgebra.LeftHomotopyRel.equivalence, HomotopicalAlgebra.Cylinder.LeftHomotopy.weakEquivalence_iff, HomotopicalAlgebra.RightHomotopyRel.exists_good_pathObject, HomotopicalAlgebra.RightHomotopyRel.exists_very_good_pathObject, HomotopicalAlgebra.RightHomotopyRel.precomp, HomotopicalAlgebra.RightHomotopyRel.postcomp, HomotopicalAlgebra.RightHomotopyRel.equivalence, HomotopicalAlgebra.PathObject.RightHomotopy.weakEquivalence_iff]
+    match: same
+    checked: 2026-12-28
+
+prop:left-right-homotopy:
+  - decl: [HomotopicalAlgebra.LeftHomotopyRel.rightHomotopy, HomotopicalAlgebra.RightHomotopyRel.leftHomotopy, HomotopicalAlgebra.leftHomotopyRel_iff_rightHomotopyRel, HomotopicalAlgebra.LeftHomotopyRel.leftHomotopy, HomotopicalAlgebra.RightHomotopyRel.rightHomotopy]
+    match: same
+    checked: 2026-12-28
+
+prop:covering-homotopy-model:
+  - decl: [HomotopicalAlgebra.Cylinder.LeftHomotopy.covering_homotopy, HomotopicalAlgebra.PathObject.RightHomotopy.homotopy_extension]
+    match: same
+    checked: 2026-12-28
+
+prop:weak-equivalences-homotopy-classes:
+  - decl: [HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_fibration_of_weakEquivalence, HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_weakEquivalence, HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_cofibration_of_weakEquivalence, HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_weakEquivalence]
+    match: same
+    checked: 2026-12-28
+
+thm:whitehead-model-categories:
+  - decl: [HomotopicalAlgebra.LeftHomotopyClass.whitehead, HomotopicalAlgebra.RightHomotopyClass.whitehead]
+    match: partial
+    note: >-
+      A weak equivalence between bifibrant objects has a homotopy inverse. The converse is not stated.
+    checked: 2026-12-28
+
+prop:homotopic-morphisms-localisation:
+  - decl: [HomotopicalAlgebra.LeftHomotopyRel.factorsThroughLocalization, HomotopicalAlgebra.RightHomotopyRel.factorsThroughLocalization, HomotopicalAlgebra.CofibrantObject.factorsThroughLocalization, HomotopicalAlgebra.FibrantObject.factorsThroughLocalization, HomotopicalAlgebra.BifibrantObject.inverts_iff_factors]
+    match: partial
+    note: >-
+      The first two declarations are the case of the whole category. The next two are the case of the right homotopies
+      between cofibrant objects and of the left homotopies between fibrant objects. The last one contains the case of the
+      bifibrant objects.
+    checked: 2026-12-28
+
+def:bifibrant-homotopy-category:
+  - decl: [HomotopicalAlgebra.BifibrantObject.homRel, HomotopicalAlgebra.BifibrantObject.HoCat, HomotopicalAlgebra.BifibrantObject.toHoCat]
+    match: definition
+    checked: 2026-12-28
+
+thm:bifibrant-localisation:
+  - decl: [HomotopicalAlgebra.BifibrantObject.strictUniversalPropertyFixedTargetToHoCat, HomotopicalAlgebra.BifibrantObject.inverts_iff_factors]
+    match: same
+    note: >-
+      The second declaration says that a functor inverts the weak equivalences if and only if it takes homotopic morphisms to the
+      same morphism.
+    checked: 2026-12-28
+
+thm:homotopy-category-replacements:
+  - decl: [HomotopicalAlgebra.BifibrantObject.localizerMorphism, HomotopicalAlgebra.BifibrantObject.ιCofibrantObjectLocalizerMorphism, HomotopicalAlgebra.BifibrantObject.ιFibrantObjectLocalizerMorphism, HomotopicalAlgebra.CofibrantObject.localizerMorphism, HomotopicalAlgebra.FibrantObject.localizerMorphism, HomotopicalAlgebra.CofibrantObject.HoCat.adj]
+    match: partial
+    note: >-
+      The inclusion functors as morphisms of categories with weak equivalences. That they induce equivalences of the
+      localisations is stated by instances without a name. The last declaration is an adjunction between the categories of
+      homotopy classes of cofibrant and of bifibrant objects. The equivalence with the category of homotopy classes of
+      bifibrant objects is not stated separately.
+    checked: 2026-12-28
+
+thm:homotopy-category-morphisms:
+  - decl: [HomotopicalAlgebra.bijective_leftHomotopyClassToHom, HomotopicalAlgebra.bijective_rightHomotopyClassToHom, HomotopicalAlgebra.map_surjective_of_isLocalization, HomotopicalAlgebra.LeftHomotopyRel.iff_map_eq, HomotopicalAlgebra.RightHomotopyRel.iff_map_eq]
+    match: same
+    note: >-
+      The localisation functor is an arbitrary localisation at the weak equivalences.
+    checked: 2026-12-28
+
+cor:homotopy-category-locally-small:
+  - decl: [HomotopicalAlgebra.locallySmall_of_isLocalization]
+    match: partial
+    note: >-
+      The second statement, for every localisation at the weak equivalences.
+    checked: 2026-12-28
+
+def:reedy-category:
+  - decl: [HomotopicalAlgebra.ReedyStructure, HomotopicalAlgebra.ReedyStructure.degHom]
+    match: definition
+    note: >-
+      The category is not assumed to be small. The second declaration is the degree of a morphism.
+    checked: 2026-12-28
+
+prop:reedy-factorisation-minimal:
+  - decl: [HomotopicalAlgebra.ReedyStructure.degHom_le, HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left, HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right, HomotopicalAlgebra.ReedyStructure.prop₁_of_degHom_eq_deg_right, HomotopicalAlgebra.ReedyStructure.prop₂_of_degHom_eq_deg_left, HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left, HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right, HomotopicalAlgebra.ReedyStructure.degHom_eq]
+    match: partial
+    note: >-
+      The inequality in (1), the statements of (2) with one direction of each equivalence, and (3). The declaration degHom_eq
+      computes the degree from an arbitrary factorisation of the kind in the definition, which gives the other directions of
+      (2). The case of equality in (1) is not stated.
+    checked: 2026-12-28
+
+prop:reedy-isomorphisms:
+  - decl: [HomotopicalAlgebra.ReedyStructure.prop₁_of_iso, HomotopicalAlgebra.ReedyStructure.prop₂_of_iso, HomotopicalAlgebra.ReedyStructure.skeletal, HomotopicalAlgebra.ReedyStructure.identities_of_prop₁_of_eq, HomotopicalAlgebra.ReedyStructure.deg_eq_of_iso]
+    match: partial
+    note: >-
+      An isomorphism belongs to both classes, it does not change the degree, and the category is skeletal. That a morphism of
+      both classes is an identity, and that every isomorphism is one, follows from these declarations, but it is not stated.
+    checked: 2026-12-28
+
+prop:reedy-opposite-product:
+  - decl: [HomotopicalAlgebra.ReedyStructure.op]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-28
+
+prop:simplex-category-reedy:
+  - decl: [SimplexCategory.reedyStructure]
+    match: partial
+    note: >-
+      The Reedy structure, with the epimorphisms and the monomorphisms as the two classes. The formula for the degree of a map is
+      not stated.
+    checked: 2026-12-28
+
+def:quasicategory:
+  - decl: [SSet.Quasicategory]
+    match: definition
+    note: >-
+      Composites are not defined here. The 2-simplices with given faces are the structures SSet.Edge.CompStruct.
+    checked: 2026-12-28
+
+prop:quasicategory-properties:
+  - decl: [SSet.quasicategory_of_filler]
+    match: partial
+    note: >-
+      One direction of part (1): the condition on the faces implies that the simplicial set is a quasicategory. Here the
+      partial data are a simplicial map from the horn. That a Kan complex is a quasicategory is stated by an instance
+      without a name.
+    checked: 2026-12-28
+
+thm:nerve-inner-horns:
+  - decl: [CategoryTheory.Nerve.quasicategory, SSet.StrictSegal.quasicategory, SSet.StrictSegal.quasicategory']
+    match: partial
+    note: >-
+      The last statement. The second and the third declaration show that every simplicial set with the Segal condition is a
+      quasicategory. The uniqueness of the extensions and the characterisation of nerves are not stated.
+    checked: 2026-12-28
+
+def:quasicategory-isomorphism:
+  - decl: [SSet.Edge.InvStruct, SSet.Edge.InvStruct.map]
+    match: partial
+    note: >-
+      Inverse data for an edge of a simplicial set, and their image under a simplicial map. Isomorphisms in a quasicategory
+      are not defined.
+    checked: 2026-12-28
+
+def:walking-isomorphism:
+  - decl: [CategoryTheory.WalkingIso, SSet.coherentIso]
+    match: definition
+    note: >-
+      The category is the codiscrete category on a set with two elements, whose objects are called zero and one. The second
+      declaration is its nerve.
+    checked: 2026-12-28
+
+prop:quasicategory-isomorphisms:
+  - decl: [SSet.Edge.invStruct, SSet.Edge.InvStruct.invStructId, SSet.Edge.InvStruct.map]
+    match: partial
+    note: >-
+      The statement about Kan complexes in part (4), the degenerate edges in part (2), and part (3), all in terms of
+      inverse data. The category that Mathlib attaches to a Kan complex is also shown to be a groupoid there.
+    checked: 2026-12-28
+
+prop:walking-isomorphism:
+  - decl: [CategoryTheory.WalkingIso.equiv, CategoryTheory.Codiscrete.equivFun, SSet.coherentIso.invStructHom, SSet.coherentIso.invStructOfEqMapHom]
+    match: partial
+    note: >-
+      Part (1), the description of the simplices in part (2), and the first statement of part (3).
+    checked: 2026-12-28
+
+def:inner-fibration:
+  - decl: [SSet.innerFibrations, SSet.InnerFibration, SSet.innerHornInclusions]
+    match: definition
+    note: >-
+      The first declaration is the class of inner fibrations, the second one is the property of a map, and the third one is
+      the class of the inner horn inclusions.
+    checked: 2026-12-28
+
+prop:inner-fibration-closure:
+  - decl: [SSet.quasicategory_iff_innerFibration, SSet.quasicategory_iff_of_isTerminal, SSet.quasicategory_of_innerFibration]
+    match: partial
+    note: >-
+      Part (1), for the terminal simplicial set and for any terminal object, and the second statement of part (4). The
+      closure under composition, pullbacks, and retracts is derived by instances without a name.
+    checked: 2026-12-28
+
+def:inner-anodyne-extension:
+  - decl: [SSet.innerAnodyneExtensions]
+    match: definition
+    checked: 2026-12-28
+
+thm:inner-anodyne-factorisation:
+  - decl: [SSet.innerAnodyneExtensions_eq_llp_rlp, SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositions, SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositionsOfShape, SSet.innerAnodyneExtensions.horn_ι, SSet.innerAnodyneExtensions_le]
+    match: partial
+    note: >-
+      The first statement of part (2), and the first statement of part (3). The third declaration shows that sequences
+      indexed by the natural numbers suffice. The factorisations in part (1) are instances of the general small object
+      argument and are not stated separately.
+    checked: 2026-12-28
+
+def:strong-inner-anodyne-extension:
+  - decl: [SSet.strongInnerAnodyneExtensions, SSet.Subcomplex.Pairing.IsInner]
+    match: partial
+    note: >-
+      Inner pairings are defined in the same way. A strong inner anodyne extension is defined as a monomorphism whose image
+      has an inner regular pairing. By part (2) of the next theorem this is the same class.
+    checked: 2026-12-28
+
+thm:inner-pairings:
+  - decl: [SSet.strongInnerAnodyneExtensions_le_innerAnodyneExtensions, SSet.Subcomplex.Pairing.innerAnodyneExtensions, SSet.Subcomplex.Pairing.strongInnerAnodyneExtensions, SSet.strongInnerAnodyneExtensions_ι_iff]
+    match: partial
+    note: >-
+      Part (1), and the inclusion of a simplicial subset with an inner regular pairing is an inner anodyne extension. The
+      last two declarations hold by the definition of strong inner anodyne extensions in Mathlib. The description of these
+      extensions by cells, and with it part (2), is not stated.
+    checked: 2026-12-28
+
+thm:inner-anodyne-pushout-product:
+  - decl: [SSet.innerAnodyneExtensions_unionProd_ι, SSet.innerAnodyneExtensions_unionProd_ι', SSet.innerAnodyneExtensions.whiskerRight, SSet.innerAnodyneExtensions.whiskerLeft, SSet.innerAnodyneExtensions_pushoutObjObjι, SSet.innerAnodyneExtensions_pushoutObjObjι', SSet.prodStdSimplex.innerAnodyneExtensions_unionProd_ι]
+    match: same
+    note: >-
+      The first two declarations are the two cases of the theorem, and the next two are the last statement. The declarations
+      with pushoutObjObj are the same results for monomorphisms that need not be inclusions of simplicial subsets. The last
+      declaration is the case of an inner horn and a boundary.
+    checked: 2026-12-28
+
+thm:inner-fibration-function-complexes:
+  - decl: [SSet.innerFibration_pullbackObjObjπ]
+    match: partial
+    note: >-
+      The first statement of part (1), for a monomorphism A → X. Part (2) and the first two statements of part (3) are
+      instances without a name. The statements about trivial fibrations are not stated.
+    checked: 2026-12-28
+
+def:simplicial-category:
+  - decl: [CategoryTheory.SimplicialCategory, CategoryTheory.SimplicialCategory.sHom, CategoryTheory.SimplicialCategory.sHomComp, CategoryTheory.SimplicialCategory.homEquiv']
+    match: definition
+    note: >-
+      A simplicial category is a category that is enriched over simplicial sets, together with a bijection between its
+      morphisms and the vertices of the simplicial sets of morphisms. The composition is written in the opposite order.
+      Simplicial functors are the enriched functors of Mathlib.
+    checked: 2026-12-28
+
+prop:simplicial-category-levels:
+  - decl: [CategoryTheory.SimplicialCategory.sHomFunctor]
+    match: partial
+    note: >-
+      The functor in part (3).
+    checked: 2026-12-28
+
+def:strict-2-category:
+  - decl: [CategoryTheory.Bicategory, CategoryTheory.Bicategory.Strict]
+    match: definition
+    note: >-
+      A strict bicategory is a bicategory in which the associativity and the unit rules hold as equalities and the
+      structural isomorphisms are the ones given by these equalities. Mathlib uses the products of a 1-morphism and a
+      2-morphism as basic operations instead of the composition of two 2-morphisms, and it writes compositions in the
+      opposite order.
+    checked: 2026-12-28
+  - decl: CategoryTheory.StrictPseudofunctor
+    match: definition
+    note: >-
+      The 2-functors. Mathlib's strict pseudofunctors are defined between arbitrary bicategories, as the
+      pseudofunctors that preserve identities and compositions up to equality.
+    checked: 2026-12-28
+
+prop:2-category-whiskering:
+  - decl: [CategoryTheory.Cat.bicategory, CategoryTheory.Cat.bicategory.strict]
+    match: partial
+    note: >-
+      Part (2). The composition of 2-morphisms is given by the products of a functor and a natural transformation.
+    checked: 2026-12-28
+
+def:2-category-equivalence:
+  - decl: CategoryTheory.Bicategory.Equivalence
+    match: definition
+    note: >-
+      The structure belongs to a bicategory and contains the quasi-inverse, the two isomorphisms, and one of the
+      triangle identities, so it is an adjoint equivalence. The isomorphisms of the definition can always be changed
+      so that the identity holds (CategoryTheory.Bicategory.Equivalence.mkOfAdjointifyCounit).
+    checked: 2026-12-28
+
+def:quasicategory-2-category:
+  - decl: [SSet.QCat, SSet.QCat.catEnrichedOrdinaryCategory, SSet.QCat.forgetEnrichment.equiv, SSet.QCat.bicategory, SSet.QCat.strictBicategory]
+    match: partial
+    note: >-
+      The 2-category of quasicategories. The hom-categories are the homotopy categories of the function complexes, and the
+      last declaration says that the bicategory is strict. Equivalences of quasicategories are not defined separately.
+    checked: 2026-12-28
+
+def:simplicial-thickening:
+  - decl: [CategoryTheory.SimplicialThickening, CategoryTheory.SimplicialThickening.Path, CategoryTheory.SimplicialThickening.compFunctor, CategoryTheory.SimplicialThickening.functor, CategoryTheory.SimplicialThickening.functor_id, CategoryTheory.SimplicialThickening.functor_comp]
+    match: definition
+    note: >-
+      The elements of the partially ordered set P_Q(p,q) are called paths. The last two declarations say that the
+      construction is functorial. That it is a simplicial category is stated by an instance without a name.
+    checked: 2026-12-28
+
+def:homotopy-coherent-nerve:
+  - decl: [CategoryTheory.SimplicialNerve]
+    match: definition
+    note: >-
+      The linearly ordered set [n] is replaced by a copy in another universe.
+    checked: 2026-12-28

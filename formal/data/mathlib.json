@@ -2570,6 +2570,166 @@
    "start": 924,
    "kind": "def"
   },
+  "AlgebraicTopology.AlternatingFaceMapComplex.d_squared": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 74,
+   "end": 115,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.HigherFacesVanish.of_P": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Projections.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Projections",
+   "line": 94,
+   "end": 98,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.PInfty": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/PInfty.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.PInfty",
+   "line": 54,
+   "end": 57,
+   "start": 53,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.PInfty_f_idem": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/PInfty.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.PInfty",
+   "line": 94,
+   "end": 95,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.PInfty_f_naturality": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/PInfty.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.PInfty",
+   "line": 81,
+   "end": 83,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.decomposition_Q": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Decomposition",
+   "line": 54,
+   "end": 80,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.homotopyEquivNormalizedMooreComplexAlternatingFaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.HomotopyEquivalence",
+   "line": 82,
+   "end": 90,
+   "start": 79,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.homotopyPInftyToId": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.HomotopyEquivalence",
+   "line": 65,
+   "end": 76,
+   "start": 62,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.splitMonoInclusionOfMooreComplexMap": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Normalized.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Normalized",
+   "line": 115,
+   "end": 121,
+   "start": 114,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 319,
+   "end": 320,
+   "start": 315,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀.Obj.Termwise.mapMono": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 91,
+   "end": 97,
+   "start": 88,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀.Obj.mapMono_on_summand_id": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 267,
+   "end": 270,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.DoldKan.Γ₀.splitting": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.FunctorGamma",
+   "line": 224,
+   "end": 234,
+   "start": 223,
+   "kind": "def"
+  },
+  "AlgebraicTopology.DoldKan.σ_comp_PInfty": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Degeneracies",
+   "line": 122,
+   "end": 125,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.alternatingCofaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 341,
+   "end": 343,
+   "start": 339,
+   "kind": "def"
+  },
+  "AlgebraicTopology.alternatingFaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 160,
+   "end": 162,
+   "start": 158,
+   "kind": "def"
+  },
+  "AlgebraicTopology.inclusionOfMooreComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 294,
+   "end": 295,
+   "start": 291,
+   "kind": "def"
+  },
+  "AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+   "line": 123,
+   "end": 128,
+   "start": 123,
+   "kind": "lemma"
+  },
+  "AlgebraicTopology.map_alternatingFaceMapComplex": {
+   "file": "Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.AlternatingFaceMapComplex",
+   "line": 192,
+   "end": 198,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "AlgebraicTopology.normalizedMooreComplex": {
+   "file": "Mathlib/AlgebraicTopology/MooreComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.MooreComplex",
+   "line": 158,
+   "end": 160,
+   "start": 149,
+   "kind": "def"
+  },
   "AlgebraicTopology.singularChainComplexFunctor": {
    "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
@@ -2592,6 +2752,14 @@
    "line": 54,
    "end": 56,
    "start": 53,
+   "kind": "def"
+  },
+  "AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+   "line": 133,
+   "end": 140,
+   "start": 133,
    "kind": "def"
   },
   "AlternatingMap": {
@@ -9008,6 +9176,14 @@
     "Q318737"
    ]
   },
+  "CategoryTheory.Abelian.DoldKan.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/Equivalence.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.Equivalence",
+   "line": 166,
+   "end": 167,
+   "start": 164,
+   "kind": "def"
+  },
   "CategoryTheory.Abelian.Ext": {
    "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
    "module": "Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic",
@@ -9638,6 +9814,14 @@
    "start": 40,
    "kind": "def"
   },
+  "CategoryTheory.Adjunction.hasLiftingProperty_iff": {
+   "file": "Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean",
+   "module": "Mathlib.CategoryTheory.LiftingProperties.Adjunction",
+   "line": 96,
+   "end": 102,
+   "start": 95,
+   "kind": "theorem"
+  },
   "CategoryTheory.Adjunction.homEquiv": {
    "file": "Mathlib/CategoryTheory/Adjunction/Basic.lean",
    "module": "Mathlib.CategoryTheory.Adjunction.Basic",
@@ -9780,6 +9964,14 @@
     "0038"
    ]
   },
+  "CategoryTheory.Adjunction.strongEpi_map_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Functor/EpiMono.lean",
+   "module": "Mathlib.CategoryTheory.Functor.EpiMono",
+   "line": 234,
+   "end": 239,
+   "start": 233,
+   "kind": "theorem"
+  },
   "CategoryTheory.Adjunction.toMonad": {
    "file": "Mathlib/CategoryTheory/Monad/Adjunction.lean",
    "module": "Mathlib.CategoryTheory.Monad.Adjunction",
@@ -9812,6 +10004,30 @@
    "start": 32,
    "kind": "def"
   },
+  "CategoryTheory.Arrow.AugmentedCechNerve.extraDegeneracy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 365,
+   "end": 387,
+   "start": 364,
+   "kind": "def"
+  },
+  "CategoryTheory.Arrow.augmentedCechNerve": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 69,
+   "end": 72,
+   "start": 67,
+   "kind": "def"
+  },
+  "CategoryTheory.Arrow.cechNerve": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 52,
+   "end": 55,
+   "start": 50,
+   "kind": "def"
+  },
   "CategoryTheory.Aut": {
    "file": "Mathlib/CategoryTheory/Endomorphism.lean",
    "module": "Mathlib.CategoryTheory.Endomorphism",
@@ -9820,6 +10036,22 @@
    "start": 116,
    "kind": "structure"
   },
+  "CategoryTheory.Balanced": {
+   "file": "Mathlib/CategoryTheory/Balanced.lean",
+   "module": "Mathlib.CategoryTheory.Balanced",
+   "line": 34,
+   "end": 35,
+   "start": 33,
+   "kind": "class"
+  },
+  "CategoryTheory.Bicategory": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Basic",
+   "line": 61,
+   "end": 129,
+   "start": 52,
+   "kind": "class"
+  },
   "CategoryTheory.Bicategory.Adjunction.isAbsoluteLeftKan": {
    "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
    "module": "Mathlib.CategoryTheory.Bicategory.Kan.Adjunction",
@@ -9827,6 +10059,14 @@
    "end": 75,
    "start": 46,
    "kind": "def"
+  },
+  "CategoryTheory.Bicategory.Equivalence": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Adjunction/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Adjunction.Basic",
+   "line": 242,
+   "end": 252,
+   "start": 241,
+   "kind": "structure"
   },
   "CategoryTheory.Bicategory.LeftExtension.IsAbsKan.adjunction": {
    "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
@@ -9843,6 +10083,14 @@
    "end": 101,
    "start": 78,
    "kind": "def"
+  },
+  "CategoryTheory.Bicategory.Strict": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Strict/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Strict.Basic",
+   "line": 43,
+   "end": 58,
+   "start": 40,
+   "kind": "class"
   },
   "CategoryTheory.Bicategory.isLeftAdjoint_tfae": {
    "file": "Mathlib/CategoryTheory/Bicategory/Kan/Adjunction.lean",
@@ -9867,6 +10115,22 @@
    "end": 222,
    "start": 219,
    "kind": "abbrev"
+  },
+  "CategoryTheory.Cat.bicategory": {
+   "file": "Mathlib/CategoryTheory/Category/Cat.lean",
+   "module": "Mathlib.CategoryTheory.Category.Cat",
+   "line": 227,
+   "end": 236,
+   "start": 226,
+   "kind": "instance"
+  },
+  "CategoryTheory.Cat.bicategory.strict": {
+   "file": "Mathlib/CategoryTheory/Category/Cat.lean",
+   "module": "Mathlib.CategoryTheory.Category.Cat",
+   "line": 239,
+   "end": 242,
+   "start": 238,
+   "kind": "instance"
   },
   "CategoryTheory.Category": {
    "file": "Mathlib/CategoryTheory/Category/Basic.lean",
@@ -10040,6 +10304,14 @@
    "start": 327,
    "kind": "lemma"
   },
+  "CategoryTheory.Congruence": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 107,
+   "end": 110,
+   "start": 105,
+   "kind": "class"
+  },
   "CategoryTheory.ConnectedComponents": {
    "file": "Mathlib/CategoryTheory/ConnectedComponents.lean",
    "module": "Mathlib.CategoryTheory.ConnectedComponents",
@@ -10103,6 +10375,30 @@
    "end": 45,
    "start": 38,
    "kind": "structure"
+  },
+  "CategoryTheory.EffectiveEpi": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 71,
+   "end": 73,
+   "start": 65,
+   "kind": "class"
+  },
+  "CategoryTheory.EffectiveEpiFamily": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 141,
+   "end": 143,
+   "start": 136,
+   "kind": "class"
+  },
+  "CategoryTheory.EffectiveEpiStruct.isColimitCoforkOfIsPullback": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 523,
+   "end": 531,
+   "start": 520,
+   "kind": "def"
   },
   "CategoryTheory.EffectiveEquivalenceRelation": {
    "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
@@ -10229,6 +10525,22 @@
    "end": 97,
    "start": 82,
    "kind": "structure"
+  },
+  "CategoryTheory.ExtremalEpi": {
+   "file": "Mathlib/CategoryTheory/ExtremalEpi.lean",
+   "module": "Mathlib.CategoryTheory.ExtremalEpi",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "class"
+  },
+  "CategoryTheory.ExtremalEpi.mk_of_hasEqualizers": {
+   "file": "Mathlib/CategoryTheory/ExtremalEpi.lean",
+   "module": "Mathlib.CategoryTheory.ExtremalEpi",
+   "line": 51,
+   "end": 57,
+   "start": 51,
+   "kind": "lemma"
   },
   "CategoryTheory.FreeMonoidalCategory": {
    "file": "Mathlib/CategoryTheory/Monoidal/Free/Basic.lean",
@@ -10510,6 +10822,14 @@
    "start": 130,
    "kind": "structure"
   },
+  "CategoryTheory.Functor.FullyFaithful.reflectsIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 55,
+   "end": 57,
+   "start": 55,
+   "kind": "lemma"
+  },
   "CategoryTheory.Functor.HasPointwiseLeftKanExtension": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/Pointwise.lean",
    "module": "Mathlib.CategoryTheory.Functor.KanExtension.Pointwise",
@@ -10735,6 +11055,30 @@
    "start": 41,
    "kind": "class"
   },
+  "CategoryTheory.Functor.PullbackObjObj": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/PullbackObjObj.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.PullbackObjObj",
+   "line": 323,
+   "end": 336,
+   "start": 319,
+   "kind": "structure"
+  },
+  "CategoryTheory.Functor.PushoutObjObj": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/PullbackObjObj.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.PullbackObjObj",
+   "line": 73,
+   "end": 84,
+   "start": 69,
+   "kind": "structure"
+  },
+  "CategoryTheory.Functor.ReflectsIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 39,
+   "end": 41,
+   "start": 35,
+   "kind": "class"
+  },
   "CategoryTheory.Functor.RepresentableBy": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -10849,6 +11193,14 @@
    "end": 72,
    "start": 68,
    "kind": "lemma"
+  },
+  "CategoryTheory.Functor.congruence_homRel": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 113,
+   "end": 120,
+   "start": 112,
+   "kind": "instance"
   },
   "CategoryTheory.Functor.coreflective'": {
    "file": "Mathlib/CategoryTheory/Functor/KanExtension/Adjunction.lean",
@@ -11032,6 +11384,14 @@
    "line": 111,
    "end": 116,
    "start": 108,
+   "kind": "def"
+  },
+  "CategoryTheory.Functor.homRel": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 41,
+   "end": 42,
+   "start": 40,
    "kind": "def"
   },
   "CategoryTheory.Functor.homologySequence_exact₁": {
@@ -11322,6 +11682,14 @@
    "start": 714,
    "kind": "def"
   },
+  "CategoryTheory.Functor.preservesEpimorphisms_of_adjunction": {
+   "file": "Mathlib/CategoryTheory/Functor/EpiMono.lean",
+   "module": "Mathlib.CategoryTheory.Functor.EpiMono",
+   "line": 147,
+   "end": 153,
+   "start": 146,
+   "kind": "theorem"
+  },
   "CategoryTheory.Functor.preservesFiniteColimits_tfae": {
    "file": "Mathlib/Algebra/Homology/ShortComplex/ExactFunctor.lean",
    "module": "Mathlib.Algebra.Homology.ShortComplex.ExactFunctor",
@@ -11528,6 +11896,22 @@
    "start": 42,
    "kind": "class"
   },
+  "CategoryTheory.HasLiftingProperty": {
+   "file": "Mathlib/CategoryTheory/LiftingProperties/Basic.lean",
+   "module": "Mathlib.CategoryTheory.LiftingProperties.Basic",
+   "line": 47,
+   "end": 49,
+   "start": 43,
+   "kind": "class"
+  },
+  "CategoryTheory.HasLiftingProperty.iff_op": {
+   "file": "Mathlib/CategoryTheory/LiftingProperties/Basic.lean",
+   "module": "Mathlib.CategoryTheory.LiftingProperties.Basic",
+   "line": 76,
+   "end": 77,
+   "start": 75,
+   "kind": "theorem"
+  },
   "CategoryTheory.HasSheafify": {
    "file": "Mathlib/CategoryTheory/Sites/Sheafification.lean",
    "module": "Mathlib.CategoryTheory.Sites.Sheafification",
@@ -11543,6 +11927,190 @@
    "end": 71,
    "start": 65,
    "kind": "class"
+  },
+  "CategoryTheory.HomRel.CompClosure": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 66,
+   "end": 68,
+   "start": 65,
+   "kind": "inductive"
+  },
+  "CategoryTheory.Idempotents.DoldKan.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/EquivalencePseudoabelian.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.EquivalencePseudoabelian",
+   "line": 95,
+   "end": 96,
+   "start": 92,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.Karoubi": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 42,
+   "end": 48,
+   "start": 36,
+   "kind": "structure"
+  },
+  "CategoryTheory.Idempotents.Karoubi.Biproducts.bicone": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Biproducts.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Biproducts",
+   "line": 51,
+   "end": 72,
+   "start": 48,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.Karoubi.decompId": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 257,
+   "end": 259,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.Karoubi.decomp_p": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 261,
+   "end": 263,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.Karoubi.decomposition": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Biproducts.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Biproducts",
+   "line": 122,
+   "end": 143,
+   "start": 119,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.Karoubi.karoubi_hasFiniteBiproducts": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Biproducts.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Biproducts",
+   "line": 77,
+   "end": 81,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.Karoubi.retract": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 285,
+   "end": 287,
+   "start": 283,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.fullyFaithfulToKaroubi": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 142,
+   "end": 143,
+   "start": 141,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.functorExtension": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorExtension",
+   "line": 215,
+   "end": 217,
+   "start": 212,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.functor_category_isIdempotentComplete": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorCategories",
+   "line": 61,
+   "end": 86,
+   "start": 61,
+   "kind": "instance"
+  },
+  "CategoryTheory.Idempotents.idem_of_id_sub_idem": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_hasEqualizer_of_id_and_idempotent": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 64,
+   "end": 92,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_idempotents_have_kernels": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 102,
+   "end": 112,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_of_equivalence": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 162,
+   "end": 166,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_iff_opposite": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 181,
+   "end": 187,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Idempotents.isIdempotentComplete_of_abelian": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 115,
+   "end": 119,
+   "start": 114,
+   "kind": "instance"
+  },
+  "CategoryTheory.Idempotents.karoubiFunctorCategoryEmbedding": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorCategories",
+   "line": 115,
+   "end": 117,
+   "start": 113,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.karoubiUniversal": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorExtension",
+   "line": 221,
+   "end": 222,
+   "start": 219,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.toKaroubi": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 137,
+   "end": 139,
+   "start": 134,
+   "kind": "def"
+  },
+  "CategoryTheory.Idempotents.toKaroubi_isEquivalence": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Karoubi.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Karoubi",
+   "line": 230,
+   "end": 230,
+   "start": 229,
+   "kind": "instance"
+  },
+  "CategoryTheory.Idempotents.whiskeringLeftObjToKaroubiFullyFaithful": {
+   "file": "Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.FunctorExtension",
+   "line": 257,
+   "end": 276,
+   "start": 256,
+   "kind": "def"
   },
   "CategoryTheory.Injective": {
    "file": "Mathlib/CategoryTheory/Preadditive/Injective/Basic.lean",
@@ -11594,6 +12162,14 @@
    "end": 140,
    "start": 135,
    "kind": "theorem"
+  },
+  "CategoryTheory.IsDetector": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 552,
+   "end": 553,
+   "start": 551,
+   "kind": "def"
   },
   "CategoryTheory.IsEffectiveEquivalenceRelation": {
    "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
@@ -11674,6 +12250,14 @@
    "line": 120,
    "end": 121,
    "start": 119,
+   "kind": "class"
+  },
+  "CategoryTheory.IsIdempotentComplete": {
+   "file": "Mathlib/CategoryTheory/Idempotents/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Idempotents.Basic",
+   "line": 54,
+   "end": 58,
+   "start": 52,
    "kind": "class"
   },
   "CategoryTheory.IsIso": {
@@ -11876,6 +12460,14 @@
    "start": 608,
    "kind": "theorem"
   },
+  "CategoryTheory.IsRegularMono": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 93,
+   "end": 94,
+   "start": 92,
+   "kind": "class"
+  },
   "CategoryTheory.IsSeparator": {
    "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
    "module": "Mathlib.CategoryTheory.Generator.Basic",
@@ -11981,6 +12573,38 @@
    "start": 39,
    "kind": "structure"
   },
+  "CategoryTheory.JointlyFaithful": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "structure"
+  },
+  "CategoryTheory.JointlyFaithful.jointlyReflectEpimorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 128,
+   "end": 131,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyFaithful.jointlyReflectMonomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 123,
+   "end": 126,
+   "start": 123,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyFaithful.jointlyReflectsIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 133,
+   "end": 138,
+   "start": 133,
+   "kind": "lemma"
+  },
   "CategoryTheory.JointlyMono₂": {
    "file": "Mathlib/CategoryTheory/EquivalenceRelation.lean",
    "module": "Mathlib.CategoryTheory.EquivalenceRelation",
@@ -11988,6 +12612,54 @@
    "end": 40,
    "start": 38,
    "kind": "class"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 35,
+   "end": 36,
+   "start": 33,
+   "kind": "structure"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.epi": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 92,
+   "end": 98,
+   "start": 92,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.jointlyFaithful": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 105,
+   "end": 107,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsColimit": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Limits",
+   "line": 61,
+   "end": 77,
+   "start": 55,
+   "kind": "def"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.jointlyReflectsLimit": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Limits",
+   "line": 37,
+   "end": 53,
+   "start": 31,
+   "kind": "def"
+  },
+  "CategoryTheory.JointlyReflectIsomorphisms.mono": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Jointly.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly",
+   "line": 78,
+   "end": 85,
+   "start": 78,
+   "kind": "lemma"
   },
   "CategoryTheory.Kleisli": {
    "file": "Mathlib/CategoryTheory/Monad/Kleisli.lean",
@@ -12133,6 +12805,22 @@
    "start": 38,
    "kind": "class"
   },
+  "CategoryTheory.Limits.HasImage": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 322,
+   "end": 323,
+   "start": 321,
+   "kind": "class"
+  },
+  "CategoryTheory.Limits.HasImages": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 451,
+   "end": 452,
+   "start": 450,
+   "kind": "class"
+  },
   "CategoryTheory.Limits.HasKernel": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Kernels",
@@ -12181,6 +12869,14 @@
    "start": 89,
    "kind": "abbrev"
   },
+  "CategoryTheory.Limits.HasStrongEpiMonoFactorisations": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 879,
+   "end": 880,
+   "start": 877,
+   "kind": "class"
+  },
   "CategoryTheory.Limits.HasTerminal": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Terminal",
@@ -12204,6 +12900,30 @@
    "end": 165,
    "start": 162,
    "kind": "class"
+  },
+  "CategoryTheory.Limits.IsImage": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 193,
+   "end": 195,
+   "start": 192,
+   "kind": "structure"
+  },
+  "CategoryTheory.Limits.IsImage.e_isoExt_hom": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 237,
+   "end": 237,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.IsImage.isoExt": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 224,
+   "end": 229,
+   "start": 221,
+   "kind": "def"
   },
   "CategoryTheory.Limits.IsLimit": {
    "file": "Mathlib/CategoryTheory/Limits/IsLimit.lean",
@@ -12328,6 +13048,14 @@
    "start": 73,
    "kind": "structure"
   },
+  "CategoryTheory.Limits.MonoFactorisation": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 73,
+   "end": 78,
+   "start": 72,
+   "kind": "structure"
+  },
   "CategoryTheory.Limits.Multicoequalizer.desc": {
    "file": "Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean",
    "module": "Mathlib.CategoryTheory.Limits.Shapes.Multiequalizer",
@@ -12399,6 +13127,22 @@
    "end": 284,
    "start": 278,
    "kind": "class"
+  },
+  "CategoryTheory.Limits.StrongEpiMonoFactorisation": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 856,
+   "end": 857,
+   "start": 854,
+   "kind": "structure"
+  },
+  "CategoryTheory.Limits.StrongEpiMonoFactorisation.toMonoIsImage": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 870,
+   "end": 873,
+   "start": 868,
+   "kind": "def"
   },
   "CategoryTheory.Limits.Types.FilteredColimit.colimit_eq_iff": {
    "file": "Mathlib/CategoryTheory/Limits/Types/Filtered.lean",
@@ -12624,6 +13368,14 @@
    "start": 759,
    "kind": "instance"
   },
+  "CategoryTheory.Limits.equalizerSubobject_factors_iff": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 94,
+   "end": 99,
+   "start": 94,
+   "kind": "theorem"
+  },
   "CategoryTheory.Limits.evaluation_preservesColimit": {
    "file": "Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.lean",
    "module": "Mathlib.CategoryTheory.Limits.FunctorCategory.Basic",
@@ -12704,6 +13456,14 @@
    "start": 265,
    "kind": "theorem"
   },
+  "CategoryTheory.Limits.hasImageMapsOfHasStrongEpiImages": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 943,
+   "end": 952,
+   "start": 942,
+   "kind": "instance"
+  },
   "CategoryTheory.Limits.hasLimitsOfShape_iff_isLeftAdjoint_const": {
    "file": "Mathlib/CategoryTheory/Limits/ConeCategory.lean",
    "module": "Mathlib.CategoryTheory.Limits.ConeCategory",
@@ -12711,6 +13471,14 @@
    "end": 183,
    "start": 174,
    "kind": "theorem"
+  },
+  "CategoryTheory.Limits.hasStrongEpiImages_of_hasPullbacks_of_hasEqualizers": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 956,
+   "end": 971,
+   "start": 954,
+   "kind": "instance"
   },
   "CategoryTheory.Limits.has_colimits_of_hasCoequalizers_and_coproducts": {
    "file": "Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean",
@@ -12733,6 +13501,30 @@
    "stacks": [
     "002N"
    ]
+  },
+  "CategoryTheory.Limits.im": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 846,
+   "end": 848,
+   "start": 843,
+   "kind": "def"
+  },
+  "CategoryTheory.Limits.image.preComp": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 564,
+   "end": 568,
+   "start": 563,
+   "kind": "def"
+  },
+  "CategoryTheory.Limits.imageSubobject_comp_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 379,
+   "end": 384,
+   "start": 379,
+   "kind": "theorem"
   },
   "CategoryTheory.Limits.isBinaryBilimitOfTotal": {
    "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
@@ -12773,6 +13565,30 @@
    "end": 52,
    "start": 40,
    "kind": "lemma"
+  },
+  "CategoryTheory.Limits.kernelSubobject_comp_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 245,
+   "end": 247,
+   "start": 244,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.kernelSubobject_comp_mono": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 251,
+   "end": 253,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.kernelSubobject_factors_iff": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 154,
+   "end": 159,
+   "start": 154,
+   "kind": "theorem"
   },
   "CategoryTheory.Limits.limitCompCoyonedaIsoCone": {
    "file": "Mathlib/CategoryTheory/Limits/Types/Yoneda.lean",
@@ -12829,6 +13645,30 @@
    "end": 75,
    "start": 60,
    "kind": "def"
+  },
+  "CategoryTheory.Limits.pullback_equalizer": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 102,
+   "end": 113,
+   "start": 101,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Limits.pullback_factors_iff": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 49,
+   "end": 54,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Limits.strongEpi_of_strongEpiMonoFactorisation": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Images.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Images",
+   "line": 918,
+   "end": 922,
+   "start": 916,
+   "kind": "theorem"
   },
   "CategoryTheory.Localization.Construction.LocQuiver": {
    "file": "Mathlib/CategoryTheory/Localization/Construction.lean",
@@ -13126,6 +13966,14 @@
    "start": 788,
    "kind": "def"
   },
+  "CategoryTheory.MorphismProperty.FunctorialFactorizationData": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/Factorization.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.Factorization",
+   "line": 130,
+   "end": 139,
+   "start": 128,
+   "kind": "structure"
+  },
   "CategoryTheory.MorphismProperty.HasLeftCalculusOfFractions": {
    "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean",
    "module": "Mathlib.CategoryTheory.Localization.CalculusOfFractions",
@@ -13141,6 +13989,54 @@
    "end": 204,
    "start": 196,
    "kind": "class"
+  },
+  "CategoryTheory.MorphismProperty.HasSmallObjectArgument": {
+   "file": "Mathlib/CategoryTheory/SmallObject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.Basic",
+   "line": 87,
+   "end": 89,
+   "start": 83,
+   "kind": "class"
+  },
+  "CategoryTheory.MorphismProperty.IsCardinalForSmallObjectArgument": {
+   "file": "Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.IsCardinalForSmallObjectArgument",
+   "line": 75,
+   "end": 84,
+   "start": 71,
+   "kind": "class"
+  },
+  "CategoryTheory.MorphismProperty.IsStableUnderRetracts": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/Retract.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.Retract",
+   "line": 33,
+   "end": 34,
+   "start": 30,
+   "kind": "class"
+  },
+  "CategoryTheory.MorphismProperty.IsStableUnderTransfiniteComposition": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.TransfiniteComposition",
+   "line": 302,
+   "end": 305,
+   "start": 299,
+   "kind": "class"
+  },
+  "CategoryTheory.MorphismProperty.IsWeakFactorizationSystem": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/WeakFactorizationSystem.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.WeakFactorizationSystem",
+   "line": 38,
+   "end": 41,
+   "start": 35,
+   "kind": "class"
+  },
+  "CategoryTheory.MorphismProperty.IsWeakFactorizationSystem.mk'": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/WeakFactorizationSystem.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.WeakFactorizationSystem",
+   "line": 47,
+   "end": 55,
+   "start": 47,
+   "kind": "lemma"
   },
   "CategoryTheory.MorphismProperty.LeftFraction": {
    "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean",
@@ -13262,6 +14158,30 @@
    "start": 874,
    "kind": "def"
   },
+  "CategoryTheory.MorphismProperty.TransfiniteCompositionOfShape": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.TransfiniteComposition",
+   "line": 56,
+   "end": 58,
+   "start": 54,
+   "kind": "structure"
+  },
+  "CategoryTheory.MorphismProperty.antitone_llp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 125,
+   "end": 126,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.antitone_rlp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 122,
+   "end": 123,
+   "start": 122,
+   "kind": "lemma"
+  },
   "CategoryTheory.MorphismProperty.equivalenceLeftFractionRel": {
    "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean",
    "module": "Mathlib.CategoryTheory.Localization.CalculusOfFractions",
@@ -13278,6 +14198,94 @@
    "start": 932,
    "kind": "lemma"
   },
+  "CategoryTheory.MorphismProperty.isStableUnderTransfiniteCompositionOfShape_llp": {
+   "file": "Mathlib/CategoryTheory/SmallObject/TransfiniteCompositionLifting.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.TransfiniteCompositionLifting",
+   "line": 255,
+   "end": 263,
+   "start": 255,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.le_llp_iff_le_rlp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 101,
+   "end": 104,
+   "start": 101,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.le_llp_rlp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 111,
+   "end": 112,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.llp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 34,
+   "end": 35,
+   "start": 32,
+   "kind": "def"
+  },
+  "CategoryTheory.MorphismProperty.llp_eq_of_le_llp_of_hasFactorization_of_isStableUnderRetracts": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.RetractArgument",
+   "line": 54,
+   "end": 60,
+   "start": 54,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.llp_isStableUnderCobaseChange": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 60,
+   "end": 63,
+   "start": 60,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.llp_isStableUnderCoproductsOfShape": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 85,
+   "end": 90,
+   "start": 85,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.llp_isStableUnderRetracts": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 50,
+   "end": 53,
+   "start": 50,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.llp_of_isIso": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 42,
+   "end": 44,
+   "start": 42,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.llp_rlp_llp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 119,
+   "end": 120,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.llp_rlp_of_hasSmallObjectArgument": {
+   "file": "Mathlib/CategoryTheory/SmallObject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.Basic",
+   "line": 126,
+   "end": 129,
+   "start": 121,
+   "kind": "lemma"
+  },
   "CategoryTheory.MorphismProperty.map_eq_iff_postcomp": {
    "file": "Mathlib/CategoryTheory/Localization/CalculusOfFractions.lean",
    "module": "Mathlib.CategoryTheory.Localization.CalculusOfFractions",
@@ -13292,6 +14300,86 @@
    "line": 961,
    "end": 973,
    "start": 961,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.rlp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 39,
+   "end": 40,
+   "start": 37,
+   "kind": "def"
+  },
+  "CategoryTheory.MorphismProperty.rlp_eq_of_le_rlp_of_hasFactorization_of_isStableUnderRetracts": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.RetractArgument",
+   "line": 62,
+   "end": 68,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.rlp_isMultiplicative": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 78,
+   "end": 83,
+   "start": 78,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.rlp_isStableUnderBaseChange": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 66,
+   "end": 69,
+   "start": 66,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.rlp_isStableUnderProductsOfShape": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 94,
+   "end": 99,
+   "start": 94,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.rlp_isStableUnderRetracts": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 55,
+   "end": 58,
+   "start": 55,
+   "kind": "instance"
+  },
+  "CategoryTheory.MorphismProperty.rlp_llp_rlp": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 115,
+   "end": 116,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.rlp_of_isIso": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/LiftingProperty.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.LiftingProperty",
+   "line": 46,
+   "end": 48,
+   "start": 46,
+   "kind": "lemma"
+  },
+  "CategoryTheory.MorphismProperty.transfiniteCompositions": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/TransfiniteComposition.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.TransfiniteComposition",
+   "line": 343,
+   "end": 345,
+   "start": 340,
+   "kind": "def"
+  },
+  "CategoryTheory.MorphismProperty.transfiniteCompositions_pushouts_coproducts_le_llp_rlp": {
+   "file": "Mathlib/CategoryTheory/SmallObject/TransfiniteCompositionLifting.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.TransfiniteCompositionLifting",
+   "line": 289,
+   "end": 291,
+   "start": 289,
    "kind": "lemma"
   },
   "CategoryTheory.NatIso.ofComponents": {
@@ -13377,12 +14465,28 @@
    "start": 266,
    "kind": "def"
   },
+  "CategoryTheory.Nerve.quasicategory": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/Nerve.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.Nerve",
+   "line": 35,
+   "end": 35,
+   "start": 33,
+   "kind": "instance"
+  },
   "CategoryTheory.Nerve.strictSegal": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.StrictSegal",
    "line": 524,
    "end": 532,
    "start": 522,
+   "kind": "def"
+  },
+  "CategoryTheory.ObjectProperty.IsCodetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 93,
    "kind": "def"
   },
   "CategoryTheory.ObjectProperty.IsCoseparating": {
@@ -13393,6 +14497,38 @@
    "start": 79,
    "kind": "def"
   },
+  "CategoryTheory.ObjectProperty.IsCoseparating.strictMap_rightAdjoint": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 191,
+   "end": 198,
+   "start": 191,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 89,
+   "end": 91,
+   "start": 85,
+   "kind": "def"
+  },
+  "CategoryTheory.ObjectProperty.IsDetecting.isIso_iff_of_mono": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 232,
+   "end": 244,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsDetecting.isSeparating": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 202,
+   "end": 205,
+   "start": 202,
+   "kind": "theorem"
+  },
   "CategoryTheory.ObjectProperty.IsSeparating": {
    "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
    "module": "Mathlib.CategoryTheory.Generator.Basic",
@@ -13400,6 +14536,46 @@
    "end": 77,
    "start": 73,
    "kind": "def"
+  },
+  "CategoryTheory.ObjectProperty.IsSeparating.isDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 221,
+   "end": 230,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "CategoryTheory.ObjectProperty.IsSeparating.strictMap_leftAdjoint": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 182,
+   "end": 189,
+   "start": 182,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsStrongGenerator.extremalEpi_coproductFrom": {
+   "file": "Mathlib/CategoryTheory/Generator/StrongGenerator.lean",
+   "module": "Mathlib.CategoryTheory.Generator.StrongGenerator",
+   "line": 118,
+   "end": 122,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.IsStrongGenerator.mk_of_exists_extremalEpi": {
+   "file": "Mathlib/CategoryTheory/Generator/StrongGenerator.lean",
+   "module": "Mathlib.CategoryTheory.Generator.StrongGenerator",
+   "line": 104,
+   "end": 116,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ObjectProperty.isSeparating_iff_epi": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 393,
+   "end": 398,
+   "start": 393,
+   "kind": "theorem"
   },
   "CategoryTheory.Over": {
    "file": "Mathlib/CategoryTheory/Comma/Over/Basic.lean",
@@ -13601,6 +14777,14 @@
    "end": 150,
    "start": 146,
    "kind": "def"
+  },
+  "CategoryTheory.ParametrizedAdjunction.hasLiftingProperty_iff": {
+   "file": "Mathlib/CategoryTheory/LiftingProperties/ParametrizedAdjunction.lean",
+   "module": "Mathlib.CategoryTheory.LiftingProperties.ParametrizedAdjunction",
+   "line": 161,
+   "end": 169,
+   "start": 161,
+   "kind": "lemma"
   },
   "CategoryTheory.Paths": {
    "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
@@ -14161,6 +15345,78 @@
    "start": 314,
    "kind": "def"
   },
+  "CategoryTheory.Quotient": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 124,
+   "end": 126,
+   "start": 122,
+   "kind": "structure"
+  },
+  "CategoryTheory.Quotient.compClosure.congruence": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 231,
+   "end": 235,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Quotient.faithful_whiskeringLeft_functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 346,
+   "end": 347,
+   "start": 346,
+   "kind": "instance"
+  },
+  "CategoryTheory.Quotient.full_functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 198,
+   "end": 199,
+   "start": 198,
+   "kind": "instance"
+  },
+  "CategoryTheory.Quotient.full_whiskeringLeft_functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 342,
+   "end": 344,
+   "start": 342,
+   "kind": "instance"
+  },
+  "CategoryTheory.Quotient.functor": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 194,
+   "end": 196,
+   "start": 192,
+   "kind": "def"
+  },
+  "CategoryTheory.Quotient.functor_additive": {
+   "file": "Mathlib/CategoryTheory/Quotient/Preadditive.lean",
+   "module": "Mathlib.CategoryTheory.Quotient.Preadditive",
+   "line": 88,
+   "end": 93,
+   "start": 88,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Quotient.functor_homRel_eq_compClosure_eqvGen": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 226,
+   "end": 228,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Quotient.functor_map_eq_iff": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 220,
+   "end": 224,
+   "start": 220,
+   "kind": "theorem"
+  },
   "CategoryTheory.Quotient.lift": {
    "file": "Mathlib/CategoryTheory/Quotient.lean",
    "module": "Mathlib.CategoryTheory.Quotient",
@@ -14185,6 +15441,30 @@
    "start": 258,
    "kind": "theorem"
   },
+  "CategoryTheory.Quotient.natTransLift": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 308,
+   "end": 313,
+   "start": 306,
+   "kind": "def"
+  },
+  "CategoryTheory.Quotient.natTrans_ext": {
+   "file": "Mathlib/CategoryTheory/Quotient.lean",
+   "module": "Mathlib.CategoryTheory.Quotient",
+   "line": 300,
+   "end": 302,
+   "start": 300,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Quotient.preadditive": {
+   "file": "Mathlib/CategoryTheory/Quotient/Preadditive.lean",
+   "module": "Mathlib.CategoryTheory.Quotient.Preadditive",
+   "line": 63,
+   "end": 86,
+   "start": 60,
+   "kind": "def"
+  },
   "CategoryTheory.Reflective": {
    "file": "Mathlib/CategoryTheory/Adjunction/Reflective.lean",
    "module": "Mathlib.CategoryTheory.Adjunction.Reflective",
@@ -14201,6 +15481,30 @@
    "start": 50,
    "kind": "class"
   },
+  "CategoryTheory.Regular.exists_inf_pullback_eq_exists_inf": {
+   "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
+   "line": 232,
+   "end": 238,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Regular.hasStrongEpiMonoFactorisations": {
+   "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
+   "line": 154,
+   "end": 155,
+   "start": 150,
+   "kind": "instance"
+  },
+  "CategoryTheory.Regular.isRegularEpi_of_extremalEpi": {
+   "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
+   "line": 163,
+   "end": 164,
+   "start": 163,
+   "kind": "instance"
+  },
   "CategoryTheory.Regular.strongEpiMonoFactorisation": {
    "file": "Mathlib/CategoryTheory/RegularCategory/Basic.lean",
    "module": "Mathlib.CategoryTheory.RegularCategory.Basic",
@@ -14216,6 +15520,54 @@
    "end": 312,
    "start": 303,
    "kind": "structure"
+  },
+  "CategoryTheory.RegularEpi.effectiveEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 471,
+   "end": 472,
+   "start": 471,
+   "kind": "lemma"
+  },
+  "CategoryTheory.RegularEpi.ofSplitEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 534,
+   "end": 538,
+   "start": 533,
+   "kind": "def"
+  },
+  "CategoryTheory.Retract": {
+   "file": "Mathlib/CategoryTheory/Retract.lean",
+   "module": "Mathlib.CategoryTheory.Retract",
+   "line": 26,
+   "end": 31,
+   "start": 24,
+   "kind": "structure"
+  },
+  "CategoryTheory.RetractArrow": {
+   "file": "Mathlib/CategoryTheory/Retract.lean",
+   "module": "Mathlib.CategoryTheory.Retract",
+   "line": 121,
+   "end": 121,
+   "start": 108,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.RetractArrow.ofLeftLiftingProperty": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.RetractArgument",
+   "line": 34,
+   "end": 39,
+   "start": 32,
+   "kind": "def"
+  },
+  "CategoryTheory.RetractArrow.ofRightLiftingProperty": {
+   "file": "Mathlib/CategoryTheory/MorphismProperty/RetractArgument.lean",
+   "module": "Mathlib.CategoryTheory.MorphismProperty.RetractArgument",
+   "line": 43,
+   "end": 48,
+   "start": 41,
+   "kind": "def"
   },
   "CategoryTheory.Sheaf": {
    "file": "Mathlib/CategoryTheory/Sites/Sheaf.lean",
@@ -15041,6 +16393,54 @@
    "start": 97,
    "kind": "theorem"
   },
+  "CategoryTheory.SimplicialCategory": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialCategory.Basic",
+   "line": 49,
+   "end": 49,
+   "start": 46,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialCategory.homEquiv'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialCategory.Basic",
+   "line": 65,
+   "end": 66,
+   "start": 63,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialCategory.sHom": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialCategory.Basic",
+   "line": 58,
+   "end": 58,
+   "start": 57,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialCategory.sHomComp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialCategory.Basic",
+   "line": 61,
+   "end": 61,
+   "start": 60,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialCategory.sHomFunctor": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialCategory.Basic",
+   "line": 70,
+   "end": 70,
+   "start": 69,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialNerve": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialNerve",
+   "line": 188,
+   "end": 203,
+   "start": 183,
+   "kind": "def"
+  },
   "CategoryTheory.SimplicialObject": {
    "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
@@ -15049,6 +16449,110 @@
    "start": 46,
    "kind": "abbrev"
   },
+  "CategoryTheory.SimplicialObject.Augmented": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 388,
+   "end": 389,
+   "start": 386,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 73,
+   "end": 84,
+   "start": 69,
+   "kind": "structure"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 173,
+   "end": 223,
+   "start": 170,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopyEquiv": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 411,
+   "end": 434,
+   "start": 408,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.map": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 96,
+   "end": 99,
+   "start": 93,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 125,
+   "end": 126,
+   "start": 124,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_comp_hom": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 141,
+   "end": 141,
+   "start": 140,
+   "kind": "lemma"
+  },
+  "CategoryTheory.SimplicialObject.Homotopy": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Homotopy",
+   "line": 51,
+   "end": 66,
+   "start": 47,
+   "kind": "structure"
+  },
+  "CategoryTheory.SimplicialObject.Homotopy.map_homology_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy",
+   "line": 172,
+   "end": 175,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "CategoryTheory.SimplicialObject.Homotopy.postcomp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Homotopy",
+   "line": 131,
+   "end": 147,
+   "start": 129,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Homotopy.precomp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Homotopy",
+   "line": 151,
+   "end": 167,
+   "start": 149,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Homotopy.refl": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Homotopy",
+   "line": 80,
+   "end": 98,
+   "start": 78,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Homotopy.toChainHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/ChainHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy",
+   "line": 157,
+   "end": 170,
+   "start": 155,
+   "kind": "def"
+  },
   "CategoryTheory.SimplicialObject.IsCoskeletal": {
    "file": "Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialObject.Coskeletal",
@@ -15056,6 +16560,86 @@
    "end": 59,
    "start": 55,
    "kind": "class"
+  },
+  "CategoryTheory.SimplicialObject.Splitting": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Split.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Split",
+   "line": 211,
+   "end": 218,
+   "start": 207,
+   "kind": "structure"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.fromNondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 254,
+   "end": 256,
+   "start": 250,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.homotopyEquivNondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 295,
+   "end": 300,
+   "start": 291,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.map": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Split.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Split",
+   "line": 300,
+   "end": 306,
+   "start": 297,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.nondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 165,
+   "end": 182,
+   "start": 159,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.Splitting.toNondegComplex": {
+   "file": "Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean",
+   "module": "Mathlib.AlgebraicTopology.DoldKan.SplitSimplicialObject",
+   "line": 246,
+   "end": 248,
+   "start": 242,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.augment": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 490,
+   "end": 502,
+   "start": 488,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.cechNerveAdjunction": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 158,
+   "end": 169,
+   "start": 157,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.SimplicialObject.cechNerveEquiv": {
+   "file": "Mathlib/AlgebraicTopology/CechNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.CechNerve",
+   "line": 142,
+   "end": 153,
+   "start": 140,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialObject.const": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialObject/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialObject.Basic",
+   "line": 383,
+   "end": 384,
+   "start": 382,
+   "kind": "abbrev"
   },
   "CategoryTheory.SimplicialObject.isCoskeletal_iff_isIso": {
    "file": "Mathlib/AlgebraicTopology/SimplicialObject/Coskeletal.lean",
@@ -15129,6 +16713,54 @@
    "start": 189,
    "kind": "theorem"
   },
+  "CategoryTheory.SimplicialThickening": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialNerve",
+   "line": 54,
+   "end": 56,
+   "start": 52,
+   "kind": "structure"
+  },
+  "CategoryTheory.SimplicialThickening.Path": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialNerve",
+   "line": 65,
+   "end": 71,
+   "start": 60,
+   "kind": "structure"
+  },
+  "CategoryTheory.SimplicialThickening.compFunctor": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialNerve",
+   "line": 114,
+   "end": 117,
+   "start": 110,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialThickening.functor": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialNerve",
+   "line": 152,
+   "end": 163,
+   "start": 147,
+   "kind": "def"
+  },
+  "CategoryTheory.SimplicialThickening.functor_comp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialNerve",
+   "line": 173,
+   "end": 179,
+   "start": 173,
+   "kind": "lemma"
+  },
+  "CategoryTheory.SimplicialThickening.functor_id": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialNerve.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialNerve",
+   "line": 166,
+   "end": 170,
+   "start": 166,
+   "kind": "lemma"
+  },
   "CategoryTheory.SingleObj.groupoid": {
    "file": "Mathlib/CategoryTheory/SingleObj.lean",
    "module": "Mathlib.CategoryTheory.SingleObj",
@@ -15155,6 +16787,30 @@
    "end": 117,
    "start": 114,
    "kind": "def"
+  },
+  "CategoryTheory.SmallObject.functorialFactorizationData": {
+   "file": "Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.IsCardinalForSmallObjectArgument",
+   "line": 480,
+   "end": 488,
+   "start": 477,
+   "kind": "def"
+  },
+  "CategoryTheory.SmallObject.relativeCellComplexιObj": {
+   "file": "Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.IsCardinalForSmallObjectArgument",
+   "line": 342,
+   "end": 351,
+   "start": 341,
+   "kind": "def"
+  },
+  "CategoryTheory.SmallObject.rlp_πObj": {
+   "file": "Mathlib/CategoryTheory/SmallObject/IsCardinalForSmallObjectArgument.lean",
+   "module": "Mathlib.CategoryTheory.SmallObject.IsCardinalForSmallObjectArgument",
+   "line": 434,
+   "end": 435,
+   "start": 434,
+   "kind": "lemma"
   },
   "CategoryTheory.SolutionSetCondition": {
    "file": "Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean",
@@ -15204,6 +16860,30 @@
    "start": 45,
    "kind": "structure"
   },
+  "CategoryTheory.StrictPseudofunctor": {
+   "file": "Mathlib/CategoryTheory/Bicategory/Functor/StrictPseudofunctor.lean",
+   "module": "Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor",
+   "line": 42,
+   "end": 46,
+   "start": 39,
+   "kind": "structure"
+  },
+  "CategoryTheory.StrongEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 52,
+   "end": 56,
+   "start": 50,
+   "kind": "class"
+  },
+  "CategoryTheory.StrongMono": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 61,
+   "end": 65,
+   "start": 58,
+   "kind": "class"
+  },
   "CategoryTheory.StructuredArrow": {
    "file": "Mathlib/CategoryTheory/Comma/StructuredArrow/Basic.lean",
    "module": "Mathlib.CategoryTheory.Comma.StructuredArrow.Basic",
@@ -15218,6 +16898,230 @@
    "line": 63,
    "end": 77,
    "start": 61,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 101,
+   "end": 102,
+   "start": 98,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.Factors": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 61,
+   "end": 70,
+   "start": 57,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.eq_of_isDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 500,
+   "end": 506,
+   "start": 500,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.existsPullbackAdj": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 756,
+   "end": 757,
+   "start": 753,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.exists_comp": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 772,
+   "end": 774,
+   "start": 772,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.exists_iso_map": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 740,
+   "end": 741,
+   "start": 738,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.factors_of_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 101,
+   "end": 104,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.functor": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 332,
+   "end": 336,
+   "start": 330,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.inf_eq_map_pullback": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 449,
+   "end": 454,
+   "start": 449,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.inf_factors": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 385,
+   "end": 391,
+   "start": 384,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.inf_pullback": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 467,
+   "end": 475,
+   "start": 466,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.isIso_iff_mk_eq_top": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 234,
+   "end": 237,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.isoOfMkEqMk": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 439,
+   "end": 442,
+   "start": 437,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.le_of_factors": {
+   "file": "Mathlib/CategoryTheory/Subobject/FactorThru.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.FactorThru",
+   "line": 161,
+   "end": 162,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.le_sInf": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 648,
+   "end": 653,
+   "start": 648,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.le_sSup": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 679,
+   "end": 684,
+   "start": 679,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.mapPullbackAdj": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 692,
+   "end": 693,
+   "start": 690,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.mk_eq_mk_of_comm": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 279,
+   "end": 281,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 571,
+   "end": 572,
+   "start": 569,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.pullback_comp": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 578,
+   "end": 581,
+   "start": 578,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback_id": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 574,
+   "end": 576,
+   "start": 574,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback_map_self": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 696,
+   "end": 699,
+   "start": 695,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.pullback_top": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 259,
+   "end": 260,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.sInf_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 634,
+   "end": 645,
+   "start": 634,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.sSup_le": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 692,
+   "end": 704,
+   "start": 692,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Subobject.subobjectOrderIso": {
+   "file": "Mathlib/CategoryTheory/Subobject/Lattice.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Lattice",
+   "line": 755,
+   "end": 770,
+   "start": 754,
+   "kind": "def"
+  },
+  "CategoryTheory.Subobject.sup_eq_imageSubobject": {
+   "file": "Mathlib/CategoryTheory/Subobject/Limits.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Limits",
+   "line": 386,
+   "end": 389,
+   "start": 386,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Subobject.«exists»": {
+   "file": "Mathlib/CategoryTheory/Subobject/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.Basic",
+   "line": 735,
+   "end": 736,
+   "start": 727,
    "kind": "def"
   },
   "CategoryTheory.Tor": {
@@ -15235,6 +17139,14 @@
    "end": 55,
    "start": 50,
    "kind": "def"
+  },
+  "CategoryTheory.TransfiniteCompositionOfShape": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Preorder/TransfiniteCompositionOfShape.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Preorder.TransfiniteCompositionOfShape",
+   "line": 47,
+   "end": 57,
+   "start": 43,
+   "kind": "structure"
   },
   "CategoryTheory.Triangulated.Octahedron": {
    "file": "Mathlib/CategoryTheory/Triangulated/Triangulated.lean",
@@ -15439,6 +17351,30 @@
    "start": 194,
    "kind": "def"
   },
+  "CategoryTheory.WalkingIso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CoherentIso",
+   "line": 40,
+   "end": 40,
+   "start": 39,
+   "kind": "abbrev"
+  },
+  "CategoryTheory.WalkingIso.equiv": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CoherentIso",
+   "line": 120,
+   "end": 129,
+   "start": 118,
+   "kind": "def"
+  },
+  "CategoryTheory.WellPowered": {
+   "file": "Mathlib/CategoryTheory/Subobject/WellPowered.lean",
+   "module": "Mathlib.CategoryTheory.Subobject.WellPowered",
+   "line": 50,
+   "end": 51,
+   "start": 42,
+   "kind": "class"
+  },
   "CategoryTheory.Yoneda.fullyFaithful": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -15470,6 +17406,22 @@
    "end": 118,
    "start": 113,
    "kind": "theorem"
+  },
+  "CategoryTheory.balanced_of_strongEpiCategory": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 157,
+   "end": 158,
+   "start": 156,
+   "kind": "instance"
+  },
+  "CategoryTheory.balanced_opposite": {
+   "file": "Mathlib/CategoryTheory/Balanced.lean",
+   "module": "Mathlib.CategoryTheory.Balanced",
+   "line": 52,
+   "end": 55,
+   "start": 52,
+   "kind": "instance"
   },
   "CategoryTheory.coyoneda": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -15510,6 +17462,14 @@
    "end": 183,
    "start": 178,
    "kind": "def"
+  },
+  "CategoryTheory.effectiveEpi_iff_effectiveEpiFamily": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 216,
+   "end": 218,
+   "start": 216,
+   "kind": "theorem"
   },
   "CategoryTheory.endofunctorMonoidalCategory": {
    "file": "Mathlib/CategoryTheory/Monoidal/End.lean",
@@ -15559,6 +17519,14 @@
    "start": 439,
    "kind": "theorem"
   },
+  "CategoryTheory.extremalEpi_iff_strongEpi_of_hasPullbacks": {
+   "file": "Mathlib/CategoryTheory/ExtremalEpi.lean",
+   "module": "Mathlib.CategoryTheory.ExtremalEpi",
+   "line": 64,
+   "end": 77,
+   "start": 64,
+   "kind": "lemma"
+  },
   "CategoryTheory.fromSkeleton": {
    "file": "Mathlib/CategoryTheory/Skeletal.lean",
    "module": "Mathlib.CategoryTheory.Skeletal",
@@ -15581,6 +17549,14 @@
    "line": 354,
    "end": 363,
    "start": 353,
+   "kind": "theorem"
+  },
+  "CategoryTheory.hasInitial_of_isCoseparating": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 445,
+   "end": 466,
+   "start": 440,
    "kind": "theorem"
   },
   "CategoryTheory.hasLimit_of_created": {
@@ -15687,12 +17663,28 @@
    "start": 263,
    "kind": "theorem"
   },
+  "CategoryTheory.isIso_of_mono_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 128,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
   "CategoryTheory.isRegularEpiCategory_sheaf": {
    "file": "Mathlib/CategoryTheory/Sites/RegularEpi.lean",
    "module": "Mathlib.CategoryTheory.Sites.RegularEpi",
    "line": 49,
    "end": 103,
    "start": 49,
+   "kind": "lemma"
+  },
+  "CategoryTheory.isRegularEpi_iff_effectiveEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 516,
+   "end": 518,
+   "start": 516,
    "kind": "lemma"
   },
   "CategoryTheory.isRightAdjoint_iff_hasInitial_structuredArrow": {
@@ -16050,6 +18042,22 @@
    "start": 50,
    "kind": "def"
   },
+  "CategoryTheory.reflectsIsomorphisms_comp": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 64,
+   "end": 69,
+   "start": 64,
+   "kind": "instance"
+  },
+  "CategoryTheory.reflectsIsomorphisms_of_comp": {
+   "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Basic",
+   "line": 71,
+   "end": 76,
+   "start": 71,
+   "kind": "lemma"
+  },
   "CategoryTheory.reflectsIsomorphisms_of_reflectsMonomorphisms_of_reflectsEpimorphisms": {
    "file": "Mathlib/CategoryTheory/Functor/ReflectsIso/Balanced.lean",
    "module": "Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced",
@@ -16057,6 +18065,46 @@
    "end": 37,
    "start": 31,
    "kind": "instance"
+  },
+  "CategoryTheory.regularEpiOfKernelPair": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 446,
+   "end": 452,
+   "start": 445,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPullbackFstOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 249,
+   "end": 252,
+   "start": 244,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPullbackSndOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 218,
+   "end": 242,
+   "start": 213,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPushoutFstOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 585,
+   "end": 588,
+   "start": 580,
+   "kind": "def"
+  },
+  "CategoryTheory.regularOfIsPushoutSndOfRegular": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 555,
+   "end": 578,
+   "start": 550,
+   "kind": "def"
   },
   "CategoryTheory.sheafIsAbelian": {
    "file": "Mathlib/CategoryTheory/Sites/Abelian.lean",
@@ -16114,6 +18162,38 @@
    "start": 187,
    "kind": "theorem"
   },
+  "CategoryTheory.strongEpiCategory_of_regularEpiCategory": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.RegularMono",
+   "line": 690,
+   "end": 694,
+   "start": 690,
+   "kind": "instance"
+  },
+  "CategoryTheory.strongEpi_comp": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 82,
+   "end": 86,
+   "start": 80,
+   "kind": "instance"
+  },
+  "CategoryTheory.strongEpi_of_effectiveEpi": {
+   "file": "Mathlib/CategoryTheory/EffectiveEpi/Basic.lean",
+   "module": "Mathlib.CategoryTheory.EffectiveEpi.Basic",
+   "line": 105,
+   "end": 110,
+   "start": 105,
+   "kind": "instance"
+  },
+  "CategoryTheory.strongEpi_of_strongEpi": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.StrongEpi",
+   "line": 91,
+   "end": 100,
+   "start": 88,
+   "kind": "theorem"
+  },
   "CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts": {
    "file": "Mathlib/CategoryTheory/Preadditive/Biproducts.lean",
    "module": "Mathlib.CategoryTheory.Preadditive.Biproducts",
@@ -16129,6 +18209,14 @@
    "end": 273,
    "start": 267,
    "kind": "def"
+  },
+  "CategoryTheory.wellPowered_of_isDetecting": {
+   "file": "Mathlib/CategoryTheory/Generator/Basic.lean",
+   "module": "Mathlib.CategoryTheory.Generator.Basic",
+   "line": 511,
+   "end": 517,
+   "start": 510,
+   "kind": "theorem"
   },
   "CategoryTheory.yoneda": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -43985,6 +46073,966 @@
    "line": 126,
    "end": 131,
    "start": 125,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.AttachCells": {
+   "file": "Mathlib/AlgebraicTopology/RelativeCellComplex/AttachCells.lean",
+   "module": "Mathlib.AlgebraicTopology.RelativeCellComplex.AttachCells",
+   "line": 45,
+   "end": 65,
+   "start": 42,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.BifibrantObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Bifibrant",
+   "line": 172,
+   "end": 172,
+   "start": 171,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.BifibrantObject.HoCat": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 68,
+   "end": 68,
+   "start": 67,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.BifibrantObject.homRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 44,
+   "end": 45,
+   "start": 43,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.inverts_iff_factors": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 97,
+   "end": 117,
+   "start": 97,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.BifibrantObject.localizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 484,
+   "end": 487,
+   "start": 483,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.strictUniversalPropertyFixedTargetToHoCat": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 122,
+   "end": 132,
+   "start": 119,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.toHoCat": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 73,
+   "end": 73,
+   "start": 70,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.ιCofibrantObjectLocalizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 492,
+   "end": 496,
+   "start": 490,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.BifibrantObject.ιFibrantObjectLocalizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 501,
+   "end": 505,
+   "start": 499,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.CofibrantBrownFactorization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 48,
+   "end": 53,
+   "start": 42,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.CofibrantBrownFactorization.mk'": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 72,
+   "end": 80,
+   "start": 68,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.CofibrantObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Bifibrant",
+   "line": 45,
+   "end": 45,
+   "start": 44,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.adj": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 431,
+   "end": 446,
+   "start": 430,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 127,
+   "end": 133,
+   "start": 127,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.exists_resolution_map": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 157,
+   "end": 162,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.HoCat.weakEquivalence_resolutionMap_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 177,
+   "end": 180,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.exists_bifibrant": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 239,
+   "end": 249,
+   "start": 239,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 104,
+   "end": 116,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.CofibrantObject.localizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CofibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy",
+   "line": 281,
+   "end": 284,
+   "start": 279,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.Cylinder": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 132,
+   "end": 133,
+   "start": 130,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.Cylinder.IsGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 169,
+   "end": 170,
+   "start": 167,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.Cylinder.IsVeryGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 173,
+   "end": 175,
+   "start": 172,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.Cylinder.LeftHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 113,
+   "end": 114,
+   "start": 110,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.Cylinder.LeftHomotopy.covering_homotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 177,
+   "end": 183,
+   "start": 172,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.Cylinder.LeftHomotopy.weakEquivalence_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 137,
+   "end": 142,
+   "start": 137,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.Cylinder.exists_very_good": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 253,
+   "end": 256,
+   "start": 253,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.Cylinder.symm": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 145,
+   "end": 147,
+   "start": 143,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.Cylinder.trans": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Cylinder.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Cylinder",
+   "line": 262,
+   "end": 272,
+   "start": 260,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.FibrantBrownFactorization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 96,
+   "end": 101,
+   "start": 90,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.FibrantBrownFactorization.mk'": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BrownLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BrownLemma",
+   "line": 120,
+   "end": 128,
+   "start": 116,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.FibrantObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Bifibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Bifibrant",
+   "line": 102,
+   "end": 102,
+   "start": 101,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 129,
+   "end": 135,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.HoCat.exists_resolution_map": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 159,
+   "end": 164,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.HoCat.weakEquivalence_resolutionMap_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 179,
+   "end": 182,
+   "start": 178,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 106,
+   "end": 118,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.FibrantObject.localizerMorphism": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy",
+   "line": 282,
+   "end": 285,
+   "start": 280,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.IsCofibrant": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 35,
+   "end": 35,
+   "start": 34,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.IsFibrant": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 82,
+   "end": 82,
+   "start": 81,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 289,
+   "end": 290,
+   "start": 287,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_fibration_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 126,
+   "end": 148,
+   "start": 126,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass.postcomp_bijective_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 150,
+   "end": 164,
+   "start": 150,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyClass.whitehead": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 227,
+   "end": 231,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 192,
+   "end": 193,
+   "start": 191,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 261,
+   "end": 265,
+   "start": 261,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.exists_good_cylinder": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 227,
+   "end": 230,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.exists_very_good_cylinder": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 232,
+   "end": 247,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 204,
+   "end": 214,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.iff_map_eq": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 129,
+   "end": 134,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.leftHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 107,
+   "end": 110,
+   "start": 104,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.postcomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 221,
+   "end": 225,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.precomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/LeftHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.LeftHomotopy",
+   "line": 267,
+   "end": 281,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.LeftHomotopyRel.rightHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 46,
+   "end": 60,
+   "start": 44,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ModelCategory": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Basic",
+   "line": 43,
+   "end": 60,
+   "start": 40,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrick": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.JoyalTrick",
+   "line": 42,
+   "end": 64,
+   "start": 38,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ModelCategory.hasLiftingProperty_of_joyalTrickDual": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/JoyalTrick.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.JoyalTrick",
+   "line": 70,
+   "end": 91,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ModelCategory.mk'": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Basic",
+   "line": 118,
+   "end": 149,
+   "start": 115,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ModelCategory.over": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Over.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Over",
+   "line": 223,
+   "end": 225,
+   "start": 223,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.ModelCategory.transport": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Transport.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Transport",
+   "line": 41,
+   "end": 73,
+   "start": 34,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ModelCategory.under": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Over.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Over",
+   "line": 227,
+   "end": 229,
+   "start": 227,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.PathObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 134,
+   "end": 135,
+   "start": 132,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.PathObject.IsGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 171,
+   "end": 172,
+   "start": 169,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.PathObject.IsVeryGood": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 175,
+   "end": 177,
+   "start": 174,
+   "kind": "class"
+  },
+  "HomotopicalAlgebra.PathObject.RightHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 115,
+   "end": 116,
+   "start": 112,
+   "kind": "abbrev"
+  },
+  "HomotopicalAlgebra.PathObject.RightHomotopy.homotopy_extension": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 179,
+   "end": 185,
+   "start": 174,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.PathObject.RightHomotopy.weakEquivalence_iff": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 139,
+   "end": 144,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.PathObject.exists_very_good": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 255,
+   "end": 258,
+   "start": 255,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.PathObject.symm": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 147,
+   "end": 149,
+   "start": 145,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.PathObject.trans": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/PathObject.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.PathObject",
+   "line": 264,
+   "end": 273,
+   "start": 262,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ReedyStructure": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 46,
+   "end": 54,
+   "start": 39,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 129,
+   "end": 129,
+   "start": 125,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_comp_le_left": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 161,
+   "end": 165,
+   "start": 161,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_comp_le_right": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 167,
+   "end": 171,
+   "start": 167,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_eq": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 131,
+   "end": 135,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_le": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 142,
+   "end": 151,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_le_deg_left": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 153,
+   "end": 155,
+   "start": 153,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.degHom_le_deg_right": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 157,
+   "end": 159,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.deg_eq_of_iso": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 201,
+   "end": 205,
+   "start": 201,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.identities_of_prop₁_of_eq": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 87,
+   "end": 90,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.op": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 65,
+   "end": 73,
+   "start": 63,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₁_of_degHom_eq_deg_right": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 180,
+   "end": 185,
+   "start": 180,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₁_of_iso": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 208,
+   "end": 212,
+   "start": 208,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₂_of_degHom_eq_deg_left": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 173,
+   "end": 178,
+   "start": 173,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.prop₂_of_iso": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 215,
+   "end": 216,
+   "start": 215,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.ReedyStructure.skeletal": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.Basic",
+   "line": 219,
+   "end": 223,
+   "start": 219,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RelativeCellComplex": {
+   "file": "Mathlib/AlgebraicTopology/RelativeCellComplex/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.RelativeCellComplex.Basic",
+   "line": 51,
+   "end": 56,
+   "start": 47,
+   "kind": "structure"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 292,
+   "end": 293,
+   "start": 290,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_cofibration_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 172,
+   "end": 194,
+   "start": 172,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass.precomp_bijective_of_weakEquivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 196,
+   "end": 210,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyClass.whitehead": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 212,
+   "end": 223,
+   "start": 212,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 194,
+   "end": 195,
+   "start": 193,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.equivalence": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 263,
+   "end": 267,
+   "start": 263,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.exists_good_pathObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 229,
+   "end": 232,
+   "start": 229,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.exists_very_good_pathObject": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 234,
+   "end": 249,
+   "start": 234,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.factorsThroughLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 206,
+   "end": 216,
+   "start": 206,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.iff_map_eq": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 122,
+   "end": 127,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.leftHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 74,
+   "end": 88,
+   "start": 72,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.postcomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 269,
+   "end": 284,
+   "start": 269,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.precomp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/RightHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.RightHomotopy",
+   "line": 223,
+   "end": 227,
+   "start": 223,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.RightHomotopyRel.rightHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 115,
+   "end": 118,
+   "start": 112,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.bijective_leftHomotopyClassToHom": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 111,
+   "end": 114,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.bijective_rightHomotopyClassToHom": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 69,
+   "end": 109,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.cofibrations_op": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 195,
+   "end": 195,
+   "start": 195,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.cofibrations_rlp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 159,
+   "end": 161,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.fibrations_llp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 113,
+   "end": 115,
+   "start": 113,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.fibrations_op": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 168,
+   "end": 168,
+   "start": 168,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.isCofibrant_of_cofibration": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 47,
+   "end": 52,
+   "start": 47,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.isFibrant_of_fibration": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/IsCofibrant.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.IsCofibrant",
+   "line": 95,
+   "end": 100,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.isStableUnderCoproductsOfShape_cofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 182,
+   "end": 185,
+   "start": 182,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderCoproductsOfShape_trivialCofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 139,
+   "end": 142,
+   "start": 139,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderProductsOfShape_fibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 144,
+   "end": 147,
+   "start": 144,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.isStableUnderProductsOfShape_trivialFibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 187,
+   "end": 190,
+   "start": 187,
+   "kind": "instance"
+  },
+  "HomotopicalAlgebra.leftHomotopyRel_iff_rightHomotopyRel": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Homotopy",
+   "line": 100,
+   "end": 102,
+   "start": 100,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.locallySmall_of_isLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/BifibrantObjectHomotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.BifibrantObjectHomotopy",
+   "line": 547,
+   "end": 551,
+   "start": 547,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.map_surjective_of_isLocalization": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/FundamentalLemma.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.FundamentalLemma",
+   "line": 116,
+   "end": 120,
+   "start": 116,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.trivialCofibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 139,
+   "end": 139,
+   "start": 138,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.trivialCofibrations_rlp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 117,
+   "end": 119,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.trivialFibrations": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 113,
+   "end": 113,
+   "start": 112,
+   "kind": "def"
+  },
+  "HomotopicalAlgebra.trivialFibrations_llp": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/Instances.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.Instances",
+   "line": 155,
+   "end": 157,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "HomotopicalAlgebra.weakEquivalences_op": {
+   "file": "Mathlib/AlgebraicTopology/ModelCategory/CategoryWithCofibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.ModelCategory.CategoryWithCofibrations",
+   "line": 222,
+   "end": 222,
+   "start": 222,
    "kind": "lemma"
   },
   "Homotopy": {
@@ -105189,6 +108237,110 @@
    "start": 32,
    "kind": "abbrev"
   },
+  "SSet.Augmented.StandardSimplex.extraDegeneracy": {
+   "file": "Mathlib/AlgebraicTopology/ExtraDegeneracy.lean",
+   "module": "Mathlib.AlgebraicTopology.ExtraDegeneracy",
+   "line": 274,
+   "end": 310,
+   "start": 273,
+   "kind": "def"
+  },
+  "SSet.Edge.CompStruct.unique": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 96,
+   "end": 104,
+   "start": 91,
+   "kind": "def"
+  },
+  "SSet.Edge.CompStruct.unique'": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 109,
+   "end": 115,
+   "start": 106,
+   "kind": "def"
+  },
+  "SSet.Edge.HomotopyL.homotopyR": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 82,
+   "end": 84,
+   "start": 81,
+   "kind": "def"
+  },
+  "SSet.Edge.HomotopyR.homotopyL": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 87,
+   "end": 89,
+   "start": 86,
+   "kind": "def"
+  },
+  "SSet.Edge.InvStruct": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CompStruct",
+   "line": 317,
+   "end": 323,
+   "start": 313,
+   "kind": "structure"
+  },
+  "SSet.Edge.InvStruct.invStructId": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CompStruct",
+   "line": 329,
+   "end": 332,
+   "start": 327,
+   "kind": "def"
+  },
+  "SSet.Edge.InvStruct.map": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CompStruct",
+   "line": 343,
+   "end": 346,
+   "start": 341,
+   "kind": "def"
+  },
+  "SSet.Edge.assoc": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 61,
+   "end": 68,
+   "start": 59,
+   "kind": "def"
+  },
+  "SSet.Edge.assoc'": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 72,
+   "end": 79,
+   "start": 70,
+   "kind": "def"
+  },
+  "SSet.Edge.comp": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 47,
+   "end": 49,
+   "start": 45,
+   "kind": "def"
+  },
+  "SSet.Edge.compStruct": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/CompStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.CompStruct",
+   "line": 55,
+   "end": 57,
+   "start": 51,
+   "kind": "def"
+  },
+  "SSet.Edge.invStruct": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.FundamentalGroupoid",
+   "line": 76,
+   "end": 76,
+   "start": 74,
+   "kind": "def"
+  },
   "SSet.Finite": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Finite.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Finite",
@@ -105204,6 +108356,102 @@
    "end": 53,
    "start": 41,
    "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 234,
+   "end": 235,
+   "start": 232,
+   "kind": "def"
+  },
+  "SSet.FundamentalGroupoid.desc": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 291,
+   "end": 292,
+   "start": 289,
+   "kind": "def"
+  },
+  "SSet.FundamentalGroupoid.desc_map_homMk": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 299,
+   "end": 301,
+   "start": 298,
+   "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid.functor_ext": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 336,
+   "end": 341,
+   "start": 336,
+   "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid.homMk": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 260,
+   "end": 261,
+   "start": 259,
+   "kind": "def"
+  },
+  "SSet.FundamentalGroupoid.homMk_comp_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.FundamentalGroupoid",
+   "line": 167,
+   "end": 172,
+   "start": 167,
+   "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyL": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.FundamentalGroupoid",
+   "line": 155,
+   "end": 160,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid.homMk_eq_iff_nonempty_homotopyR": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.FundamentalGroupoid",
+   "line": 162,
+   "end": 165,
+   "start": 162,
+   "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid.homMk_surjective": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.FundamentalGroupoid",
+   "line": 141,
+   "end": 146,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid.hom_rec": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 272,
+   "end": 280,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "SSet.FundamentalGroupoid.natIsoMk": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 327,
+   "end": 332,
+   "start": 324,
+   "kind": "def"
+  },
+  "SSet.FundamentalGroupoid.natTransMk": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 313,
+   "end": 322,
+   "start": 310,
+   "kind": "def"
   },
   "SSet.HasDimensionLE": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Dimension.lean",
@@ -105229,6 +108477,30 @@
    "start": 49,
    "kind": "def"
   },
+  "SSet.Homotopy.chainComplexMap": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance",
+   "line": 90,
+   "end": 93,
+   "start": 86,
+   "kind": "def"
+  },
+  "SSet.Homotopy.congr_homologyMap": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomotopyInvariance.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance",
+   "line": 100,
+   "end": 103,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "SSet.Homotopy.toSimplicialObjectHomotopy": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homotopy",
+   "line": 71,
+   "end": 147,
+   "start": 67,
+   "kind": "def"
+  },
   "SSet.HomotopyCategory": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat",
@@ -105244,6 +108516,14 @@
    "end": 572,
    "start": 570,
    "kind": "def"
+  },
+  "SSet.InnerFibration": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.InnerFibration",
+   "line": 74,
+   "end": 75,
+   "start": 72,
+   "kind": "class"
   },
   "SSet.IsConnected": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
@@ -105277,6 +108557,22 @@
    "start": 41,
    "kind": "lemma"
   },
+  "SSet.KanComplex.iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
+   "line": 83,
+   "end": 100,
+   "start": 78,
+   "kind": "lemma"
+  },
+  "SSet.KanComplex.isoCatFundamentalGroupoid": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/FundamentalGroupoid.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.FundamentalGroupoid",
+   "line": 108,
+   "end": 118,
+   "start": 105,
+   "kind": "def"
+  },
   "SSet.OneTruncation₂.HoRel₂": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat",
@@ -105301,6 +108597,238 @@
    "start": 205,
    "kind": "abbrev"
   },
+  "SSet.PtSimplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 37,
+   "end": 39,
+   "start": 35,
+   "kind": "abbrev"
+  },
+  "SSet.PtSimplex.MulStruct": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 204,
+   "end": 213,
+   "start": 197,
+   "kind": "structure"
+  },
+  "SSet.PtSimplex.MulStruct.assoc": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 450,
+   "end": 455,
+   "start": 444,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.MulStruct.assoc'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 463,
+   "end": 468,
+   "start": 457,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.MulStruct.exists_left_inverse": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 539,
+   "end": 560,
+   "start": 539,
+   "kind": "lemma"
+  },
+  "SSet.PtSimplex.MulStruct.mulOneEqOfOneMulEq": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 494,
+   "end": 496,
+   "start": 492,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.MulStruct.nonempty": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 516,
+   "end": 537,
+   "start": 516,
+   "kind": "lemma"
+  },
+  "SSet.PtSimplex.MulStruct.oneMulEqOfMulOneEq": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 488,
+   "end": 490,
+   "start": 486,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.MulStruct.oneMulEqSymm": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 482,
+   "end": 484,
+   "start": 480,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.MulStruct.oneMulEqTrans": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 509,
+   "end": 512,
+   "start": 506,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.RelStruct": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 114,
+   "end": 122,
+   "start": 110,
+   "kind": "structure"
+  },
+  "SSet.PtSimplex.RelStruct.refl": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 131,
+   "end": 146,
+   "start": 129,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.relStructCastSuccEquivMulStruct": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 275,
+   "end": 285,
+   "start": 272,
+   "kind": "def"
+  },
+  "SSet.PtSimplex.relStructSuccEquivMulStruct": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex/MulStruct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct",
+   "line": 290,
+   "end": 301,
+   "start": 287,
+   "kind": "def"
+  },
+  "SSet.QCat": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.StrictBicategory",
+   "line": 50,
+   "end": 50,
+   "start": 48,
+   "kind": "abbrev"
+  },
+  "SSet.QCat.bicategory": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.StrictBicategory",
+   "line": 65,
+   "end": 66,
+   "start": 64,
+   "kind": "instance"
+  },
+  "SSet.QCat.catEnrichedOrdinaryCategory": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.StrictBicategory",
+   "line": 54,
+   "end": 57,
+   "start": 52,
+   "kind": "instance"
+  },
+  "SSet.QCat.forgetEnrichment.equiv": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.StrictBicategory",
+   "line": 61,
+   "end": 62,
+   "start": 59,
+   "kind": "def"
+  },
+  "SSet.QCat.strictBicategory": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictBicategory.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.StrictBicategory",
+   "line": 69,
+   "end": 70,
+   "start": 68,
+   "kind": "instance"
+  },
+  "SSet.Quasicategory": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.Basic",
+   "line": 40,
+   "end": 43,
+   "start": 35,
+   "kind": "class"
+  },
+  "SSet.RelativeMorphism": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 41,
+   "end": 44,
+   "start": 38,
+   "kind": "structure"
+  },
+  "SSet.RelativeMorphism.Homotopy": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 89,
+   "end": 94,
+   "start": 85,
+   "kind": "structure"
+  },
+  "SSet.RelativeMorphism.Homotopy.postcomp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 144,
+   "end": 149,
+   "start": 142,
+   "kind": "def"
+  },
+  "SSet.RelativeMorphism.Homotopy.precomp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 153,
+   "end": 161,
+   "start": 151,
+   "kind": "def"
+  },
+  "SSet.RelativeMorphism.Homotopy.refl": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 108,
+   "end": 109,
+   "start": 106,
+   "kind": "def"
+  },
+  "SSet.RelativeMorphism.HomotopyClass": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 116,
+   "end": 117,
+   "start": 115,
+   "kind": "def"
+  },
+  "SSet.RelativeMorphism.HomotopyClass.postcomp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 164,
+   "end": 169,
+   "start": 163,
+   "kind": "def"
+  },
+  "SSet.RelativeMorphism.HomotopyClass.precomp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/RelativeMorphism.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.RelativeMorphism",
+   "line": 179,
+   "end": 185,
+   "start": 178,
+   "kind": "def"
+  },
+  "SSet.S.IsUniquelyCodimOneFace": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/IsUniquelyCodimOneFace.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.IsUniquelyCodimOneFace",
+   "line": 39,
+   "end": 40,
+   "start": 38,
+   "kind": "def"
+  },
   "SSet.StrictSegal.isCoskeletal": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Coskeletal.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Coskeletal",
@@ -105308,6 +108836,22 @@
    "end": 236,
    "start": 233,
    "kind": "theorem"
+  },
+  "SSet.StrictSegal.quasicategory": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictSegal.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.StrictSegal",
+   "line": 38,
+   "end": 102,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "SSet.StrictSegal.quasicategory'": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/StrictSegal.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.StrictSegal",
+   "line": 105,
+   "end": 106,
+   "start": 104,
+   "kind": "instance"
   },
   "SSet.StrictSegal.spineEquiv": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/StrictSegal.lean",
@@ -105349,6 +108893,102 @@
    "start": 65,
    "kind": "def"
   },
+  "SSet.Subcomplex.Pairing": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing",
+   "line": 57,
+   "end": 65,
+   "start": 52,
+   "kind": "structure"
+  },
+  "SSet.Subcomplex.Pairing.AncestralRel": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing",
+   "line": 95,
+   "end": 96,
+   "start": 94,
+   "kind": "def"
+  },
+  "SSet.Subcomplex.Pairing.IsInner": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing",
+   "line": 88,
+   "end": 92,
+   "start": 87,
+   "kind": "class"
+  },
+  "SSet.Subcomplex.Pairing.IsProper": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing",
+   "line": 74,
+   "end": 76,
+   "start": 71,
+   "kind": "class"
+  },
+  "SSet.Subcomplex.Pairing.IsRegular": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Pairing.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing",
+   "line": 106,
+   "end": 107,
+   "start": 104,
+   "kind": "class"
+  },
+  "SSet.Subcomplex.Pairing.RankFunction.filtration": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RelativeCellComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RelativeCellComplex",
+   "line": 127,
+   "end": 128,
+   "start": 124,
+   "kind": "def"
+  },
+  "SSet.Subcomplex.Pairing.RankFunction.isPushout": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RelativeCellComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RelativeCellComplex",
+   "line": 558,
+   "end": 582,
+   "start": 558,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.Pairing.RankFunction.relativeCellComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RelativeCellComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RelativeCellComplex",
+   "line": 598,
+   "end": 622,
+   "start": 594,
+   "kind": "def"
+  },
+  "SSet.Subcomplex.Pairing.innerAnodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 132,
+   "end": 144,
+   "start": 132,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.Pairing.isRegular_iff_nonempty_rankFunction": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RankNat.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RankNat",
+   "line": 96,
+   "end": 98,
+   "start": 96,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.Pairing.isRegular_iff_nonempty_weakRankFunction": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/RankNat.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RankNat",
+   "line": 100,
+   "end": 102,
+   "start": 100,
+   "kind": "lemma"
+  },
+  "SSet.Subcomplex.Pairing.strongInnerAnodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 116,
+   "end": 120,
+   "start": 116,
+   "kind": "lemma"
+  },
   "SSet.Subcomplex.mem_degenerate_iff": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
@@ -105379,6 +109019,46 @@
    "line": 161,
    "end": 163,
    "start": 161,
+   "kind": "lemma"
+  },
+  "SSet.Truncated.Edge.CompStruct.nonempty_iff": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 392,
+   "end": 394,
+   "start": 387,
+   "kind": "lemma"
+  },
+  "SSet.Truncated.FundamentalGroupoid.isoCatFreeGroupoid": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 70,
+   "end": 72,
+   "start": 68,
+   "kind": "def"
+  },
+  "SSet.Truncated.HomotopicL.refl": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 179,
+   "end": 179,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "SSet.Truncated.HomotopicL.symm": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 184,
+   "end": 186,
+   "start": 181,
+   "kind": "lemma"
+  },
+  "SSet.Truncated.HomotopicL.trans": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 191,
+   "end": 193,
+   "start": 188,
    "kind": "lemma"
   },
   "SSet.Truncated.HomotopyCategory": {
@@ -105437,6 +109117,38 @@
    "start": 279,
    "kind": "def"
   },
+  "SSet.Truncated.HomotopyCategory₂": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 283,
+   "end": 285,
+   "start": 280,
+   "kind": "structure"
+  },
+  "SSet.Truncated.HomotopyCategory₂.homMk_eq_iff_homotopicL": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 335,
+   "end": 337,
+   "start": 335,
+   "kind": "lemma"
+  },
+  "SSet.Truncated.HomotopyCategory₂.homMk_surjective": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 333,
+   "end": 333,
+   "start": 329,
+   "kind": "lemma"
+  },
+  "SSet.Truncated.homotopicL_iff_homotopicR": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/TwoTruncated.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.TwoTruncated",
+   "line": 232,
+   "end": 234,
+   "start": 229,
+   "kind": "theorem"
+  },
   "SSet.Truncated.liftOfStrictSegal": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/NerveAdjunction.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.NerveAdjunction",
@@ -105444,6 +109156,94 @@
    "end": 183,
    "start": 177,
    "kind": "def"
+  },
+  "SSet.anodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic",
+   "line": 76,
+   "end": 76,
+   "start": 69,
+   "kind": "def"
+  },
+  "SSet.anodyneExtensions.horn_ι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic",
+   "line": 89,
+   "end": 92,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions.whiskerLeft": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 136,
+   "end": 140,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions.whiskerRight": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 130,
+   "end": 134,
+   "start": 130,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions_eq_llp_rlp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic",
+   "line": 85,
+   "end": 87,
+   "start": 85,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions_eq_retracts_transfiniteCompositions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic",
+   "line": 114,
+   "end": 117,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions_eq_retracts_transfiniteCompositionsOfShape": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic",
+   "line": 119,
+   "end": 123,
+   "start": 119,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions_pushoutObjObjι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 98,
+   "end": 106,
+   "start": 98,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions_pushoutObjObjι'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 108,
+   "end": 114,
+   "start": 108,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions_unionProd_ι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 118,
+   "end": 122,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "SSet.anodyneExtensions_unionProd_ι'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 124,
+   "end": 128,
+   "start": 124,
+   "kind": "lemma"
   },
   "SSet.boundary": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
@@ -105467,6 +109267,54 @@
    "line": 48,
    "end": 52,
    "start": 48,
+   "kind": "lemma"
+  },
+  "SSet.chainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic",
+   "line": 69,
+   "end": 70,
+   "start": 66,
+   "kind": "abbrev"
+  },
+  "SSet.coherentIso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CoherentIso",
+   "line": 143,
+   "end": 143,
+   "start": 141,
+   "kind": "abbrev"
+  },
+  "SSet.coherentIso.invStructHom": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CoherentIso",
+   "line": 183,
+   "end": 186,
+   "start": 181,
+   "kind": "def"
+  },
+  "SSet.coherentIso.invStructOfEqMapHom": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CoherentIso",
+   "line": 190,
+   "end": 195,
+   "start": 188,
+   "kind": "abbrev"
+  },
+  "SSet.congrMapFundamentalGroupoid": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Homotopy",
+   "line": 154,
+   "end": 156,
+   "start": 151,
+   "kind": "def"
+  },
+  "SSet.congrMapFundamentalGroupoid_hom_app_mk": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Homotopy",
+   "line": 158,
+   "end": 160,
+   "start": 158,
    "kind": "lemma"
   },
   "SSet.degenerate": {
@@ -105499,6 +109347,14 @@
    "line": 118,
    "end": 131,
    "start": 118,
+   "kind": "lemma"
+  },
+  "SSet.fibration_pullbackObjObjπ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 73,
+   "end": 96,
+   "start": 73,
    "kind": "lemma"
   },
   "SSet.finite_iSup_iff": {
@@ -105613,6 +109469,30 @@
    "start": 608,
    "kind": "def"
   },
+  "SSet.homology": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic",
+   "line": 126,
+   "end": 126,
+   "start": 124,
+   "kind": "abbrev"
+  },
+  "SSet.homology₀Iso": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/HomologyZero.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero",
+   "line": 102,
+   "end": 105,
+   "start": 100,
+   "kind": "def"
+  },
+  "SSet.homotopyEquivNormalizedChainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 88,
+   "end": 90,
+   "start": 87,
+   "kind": "def"
+  },
   "SSet.horn": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Horn",
@@ -105635,6 +109515,14 @@
    "line": 230,
    "end": 235,
    "start": 230,
+   "kind": "lemma"
+  },
+  "SSet.horn.IsCompatible.exists_lift": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations",
+   "line": 149,
+   "end": 155,
+   "start": 149,
    "kind": "lemma"
   },
   "SSet.horn.hom_ext'": {
@@ -105669,6 +109557,126 @@
    "start": 147,
    "kind": "lemma"
   },
+  "SSet.innerAnodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 44,
+   "end": 44,
+   "start": 39,
+   "kind": "def"
+  },
+  "SSet.innerAnodyneExtensions.horn_ι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 57,
+   "end": 61,
+   "start": 57,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions.whiskerLeft": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 134,
+   "end": 138,
+   "start": 134,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions.whiskerRight": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 128,
+   "end": 132,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_eq_llp_rlp": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 53,
+   "end": 55,
+   "start": 53,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 89,
+   "end": 92,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_eq_retracts_transfiniteCompositionsOfShape": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 94,
+   "end": 98,
+   "start": 94,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_le": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 63,
+   "end": 66,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_pushoutObjObjι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 96,
+   "end": 104,
+   "start": 96,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_pushoutObjObjι'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 106,
+   "end": 112,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_unionProd_ι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 116,
+   "end": 120,
+   "start": 116,
+   "kind": "lemma"
+  },
+  "SSet.innerAnodyneExtensions_unionProd_ι'": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 122,
+   "end": 126,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "SSet.innerFibration_pullbackObjObjπ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 73,
+   "end": 94,
+   "start": 73,
+   "kind": "lemma"
+  },
+  "SSet.innerFibrations": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.InnerFibration",
+   "line": 68,
+   "end": 68,
+   "start": 65,
+   "kind": "def"
+  },
+  "SSet.innerHornInclusions": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.InnerFibration",
+   "line": 35,
+   "end": 37,
+   "start": 33,
+   "kind": "inductive"
+  },
   "SSet.isColimitCoconeN": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/NonDegenerateSimplicesColimit.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.NonDegenerateSimplicesColimit",
@@ -105677,12 +109685,36 @@
    "start": 94,
    "kind": "def"
   },
+  "SSet.isColimitCofanNormalizedChainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 169,
+   "end": 173,
+   "start": 166,
+   "kind": "def"
+  },
   "SSet.isColimitCoforkπ₀": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/PiZero.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.PiZero",
    "line": 129,
    "end": 138,
    "start": 127,
+   "kind": "def"
+  },
+  "SSet.isZero_homology_of_hasDimensionLT": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 254,
+   "end": 258,
+   "start": 254,
+   "kind": "lemma"
+  },
+  "SSet.mapFundamentalGroupoid": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/FundamentalGroupoid/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Basic",
+   "line": 356,
+   "end": 358,
+   "start": 353,
    "kind": "def"
   },
   "SSet.mapπ₀": {
@@ -105709,6 +109741,38 @@
    "start": 155,
    "kind": "lemma"
   },
+  "SSet.modelCategoryQuillen.I": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations",
+   "line": 42,
+   "end": 43,
+   "start": 40,
+   "kind": "def"
+  },
+  "SSet.modelCategoryQuillen.J": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "def"
+  },
+  "SSet.modelCategoryQuillen.fibration_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations",
+   "line": 93,
+   "end": 95,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "SSet.modelCategoryQuillen.fibrations_eq": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations",
+   "line": 83,
+   "end": 83,
+   "start": 83,
+   "kind": "lemma"
+  },
   "SSet.nonDegenerate": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Degenerate.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Degenerate",
@@ -105724,6 +109788,14 @@
    "end": 57,
    "start": 55,
    "kind": "lemma"
+  },
+  "SSet.normalizedChainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Nondegenerate.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate",
+   "line": 45,
+   "end": 46,
+   "start": 42,
+   "kind": "def"
   },
   "SSet.opFunctor": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Op.lean",
@@ -105781,12 +109853,28 @@
    "start": 66,
    "kind": "lemma"
   },
+  "SSet.prodStdSimplex.anodyneExtensions_unionProd_ι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 62,
+   "end": 64,
+   "start": 62,
+   "kind": "lemma"
+  },
   "SSet.prodStdSimplex.exists_nonDegenerate_max_dim": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/ProdStdSimplex.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.ProdStdSimplex",
    "line": 252,
    "end": 266,
    "start": 252,
+   "kind": "lemma"
+  },
+  "SSet.prodStdSimplex.innerAnodyneExtensions_unionProd_ι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.PushoutProduct",
+   "line": 58,
+   "end": 64,
+   "start": 58,
    "kind": "lemma"
   },
   "SSet.prodStdSimplex.isoNerve": {
@@ -105835,6 +109923,22 @@
    "line": 114,
    "end": 121,
    "start": 114,
+   "kind": "lemma"
+  },
+  "SSet.prodStdSimplex.pairing": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/UnionProd.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.UnionProd",
+   "line": 652,
+   "end": 664,
+   "start": 650,
+   "kind": "def"
+  },
+  "SSet.prodStdSimplex.strongAnodyneExtensions_unionProd_ι": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct",
+   "line": 58,
+   "end": 60,
+   "start": 58,
    "kind": "lemma"
   },
   "SSet.prodStdSimplex₁.filtration": {
@@ -105909,6 +110013,38 @@
    "start": 186,
    "kind": "lemma"
   },
+  "SSet.quasicategory_iff_innerFibration": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.InnerFibration",
+   "line": 80,
+   "end": 84,
+   "start": 80,
+   "kind": "lemma"
+  },
+  "SSet.quasicategory_iff_of_isTerminal": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.InnerFibration",
+   "line": 87,
+   "end": 93,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "SSet.quasicategory_of_filler": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.Basic",
+   "line": 58,
+   "end": 69,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "SSet.quasicategory_of_innerFibration": {
+   "file": "Mathlib/AlgebraicTopology/Quasicategory/InnerFibration.lean",
+   "module": "Mathlib.AlgebraicTopology.Quasicategory.InnerFibration",
+   "line": 96,
+   "end": 101,
+   "start": 95,
+   "kind": "lemma"
+  },
   "SSet.relativeCellComplexOfMono": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Skeleton.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Skeleton",
@@ -105923,6 +110059,14 @@
    "line": 391,
    "end": 414,
    "start": 391,
+   "kind": "lemma"
+  },
+  "SSet.rlp_monomorphisms": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/CategoryWithFibrations.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations",
+   "line": 131,
+   "end": 136,
+   "start": 131,
    "kind": "lemma"
   },
   "SSet.skeleton": {
@@ -105955,6 +110099,14 @@
    "line": 293,
    "end": 294,
    "start": 291,
+   "kind": "def"
+  },
+  "SSet.splitting": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Splitting.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Splitting",
+   "line": 37,
+   "end": 49,
+   "start": 34,
    "kind": "def"
   },
   "SSet.stdSimplex": {
@@ -106109,6 +110261,46 @@
    "start": 166,
    "kind": "def"
   },
+  "SSet.strongAnodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic",
+   "line": 131,
+   "end": 132,
+   "start": 125,
+   "kind": "def"
+  },
+  "SSet.strongAnodyneExtensions_le_anodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Basic",
+   "line": 177,
+   "end": 181,
+   "start": 177,
+   "kind": "lemma"
+  },
+  "SSet.strongInnerAnodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 106,
+   "end": 107,
+   "start": 100,
+   "kind": "def"
+  },
+  "SSet.strongInnerAnodyneExtensions_le_innerAnodyneExtensions": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 156,
+   "end": 160,
+   "start": 156,
+   "kind": "lemma"
+  },
+  "SSet.strongInnerAnodyneExtensions_ι_iff": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Inner.Basic",
+   "line": 122,
+   "end": 130,
+   "start": 122,
+   "kind": "lemma"
+  },
   "SSet.subcomplex_le_horn_iff": {
    "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
    "module": "Mathlib.AlgebraicTopology.SimplicialSet.Horn",
@@ -106195,6 +110387,54 @@
    "line": 113,
    "end": 115,
    "start": 111,
+   "kind": "def"
+  },
+  "SSetPair.chainComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 200,
+   "end": 201,
+   "start": 195,
+   "kind": "abbrev"
+  },
+  "SSetPair.homology": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 299,
+   "end": 299,
+   "start": 297,
+   "kind": "abbrev"
+  },
+  "SSetPair.homology_exact₁": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 367,
+   "end": 369,
+   "start": 365,
+   "kind": "lemma"
+  },
+  "SSetPair.homology_exact₂": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 373,
+   "end": 375,
+   "start": 371,
+   "kind": "lemma"
+  },
+  "SSetPair.homology_exact₃": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 379,
+   "end": 381,
+   "start": 377,
+   "kind": "lemma"
+  },
+  "SSetPair.homologyδ": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homology/Relative.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative",
+   "line": 351,
+   "end": 353,
+   "start": 349,
    "kind": "def"
   },
   "SameRay": {
@@ -111084,6 +115324,14 @@
    "end": 130,
    "start": 117,
    "kind": "lemma"
+  },
+  "SimplexCategory.reedyStructure": {
+   "file": "Mathlib/AlgebraicTopology/Reedy/SimplexCategory.lean",
+   "module": "Mathlib.AlgebraicTopology.Reedy.SimplexCategory",
+   "line": 42,
+   "end": 57,
+   "start": 40,
+   "kind": "def"
   },
   "SimplexCategory.smallCategory": {
    "file": "Mathlib/AlgebraicTopology/SimplexCategory/Defs.lean",
@@ -117213,6 +121461,14 @@
    "start": 57,
    "kind": "lemma"
   },
+  "TopCat.Homotopy.toSSet": {
+   "file": "Mathlib/Topology/Homotopy/TopCat/ToSSet.lean",
+   "module": "Mathlib.Topology.Homotopy.TopCat.ToSSet",
+   "line": 38,
+   "end": 43,
+   "start": 36,
+   "kind": "def"
+  },
   "TopCat.Presheaf": {
    "file": "Mathlib/Topology/Sheaves/Presheaf.lean",
    "module": "Mathlib.Topology.Sheaves.Presheaf",
@@ -117444,6 +121700,78 @@
    "end": 90,
    "start": 79,
    "kind": "def"
+  },
+  "TopPair.HomologyPretheory": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 53,
+   "end": 64,
+   "start": 51,
+   "kind": "structure"
+  },
+  "TopPair.HomologyPretheory.HasDimensionAxiom": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 337,
+   "end": 338,
+   "start": 335,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.HasExcisionIso": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 195,
+   "end": 197,
+   "start": 192,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.HasPairSequence": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 245,
+   "end": 258,
+   "start": 243,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.Hom": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 72,
+   "end": 83,
+   "start": 70,
+   "kind": "structure"
+  },
+  "TopPair.HomologyPretheory.IsAdditive": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 217,
+   "end": 219,
+   "start": 216,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.IsEilenbergSteenrod": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 358,
+   "end": 360,
+   "start": 356,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.IsExtraordinaryEilenbergSteenrod": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 300,
+   "end": 309,
+   "start": 298,
+   "kind": "class"
+  },
+  "TopPair.HomologyPretheory.IsHomotopyInvariant": {
+   "file": "Mathlib/AlgebraicTopology/EilenbergSteenrod.lean",
+   "module": "Mathlib.AlgebraicTopology.EilenbergSteenrod",
+   "line": 172,
+   "end": 174,
+   "start": 170,
+   "kind": "class"
   },
   "TopologicalAbelianization": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -136663,6 +140991,14 @@
    "line": 638,
    "end": 641,
    "start": 638,
+   "kind": "theorem"
+  },
+  "image_le_kernel": {
+   "file": "Mathlib/Algebra/Homology/ImageToKernel.lean",
+   "module": "Mathlib.Algebra.Homology.ImageToKernel",
+   "line": 38,
+   "end": 39,
+   "start": 38,
    "kind": "theorem"
   },
   "image_norm_le_of_norm_deriv_right_le_deriv_boundary'": {
