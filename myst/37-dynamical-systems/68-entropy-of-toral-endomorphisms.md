@@ -349,6 +349,9 @@ $d\log|m|=0$.
 the solutions of the equation, and two eigenvalues of absolute value $1$.
 :::
 
+For the doubling map of the circle, the case $m=2$ and $d=1$ of (2), {prf:ref}`thm-entropy-of-the-doubling-map` has a proof by binary
+expansions.
+
 % history
 
 The entropy of measure-preserving maps was computed for toral automorphisms before topological entropy was defined. In a paper of 1959,
@@ -356,10 +359,10 @@ which we have not seen, Sinai found it for automorphisms of the two-dimensional 
 This is reported by Rokhlin, whose paper of 1961 adds the endomorphisms of this torus that are given by a matrix both of whose eigenvalues
 have an absolute value greater than $1$: their entropy is $\log|\det A|$ (p. 517 of {cite}`Rokhlin1961`). A note of Genis of 1961 ends with
 a theorem on the entropy of every ergodic automorphism of a torus, without a proof, and says that Sinai had proved a special case (Theorem
-4, p. 993 of {cite}`Genis1961`); in the copy that we have read the formula itself is cut off. Arnold and Avez state Sinai's formula for the
-ergodic automorphisms with determinant $1$, and the general formula, with the sum over the eigenvalues outside the unit disc, for an ergodic
-automorphism of a torus of any dimension whose matrix has distinct eigenvalues. For the latter they refer to Genis and to a correction of
-the proof by Abramov (Example 12.29, p. 43 of {cite}`ArnoldAvez1968`).
+4, p. 993 of {cite}`Genis1961`). Arnold and Avez state Sinai's formula for the ergodic automorphisms with determinant $1$, and the general
+formula, with the sum over the eigenvalues outside the unit disc, for an ergodic automorphism of a torus of any dimension whose matrix has
+distinct eigenvalues. For the latter they refer to Genis and to a correction of the proof by Abramov (Example 12.29, p. 43 of
+{cite}`ArnoldAvez1968`).
 
 Adler, Konheim, and McAndrew, who introduced topological entropy in 1965, computed it for the automorphisms of the two-dimensional torus
 whose matrix has two linearly independent real eigenvectors. They cover the plane by parallelograms with sides parallel to these
