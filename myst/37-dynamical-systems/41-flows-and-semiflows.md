@@ -361,7 +361,8 @@ $k<n$. So the forward orbit has exactly $n$ points, and $n=N$.
 :::
 
 The points $x,f(x),\dots,f^{N-1}(x)$ in (3) are distinct, since the set that they form has $N$ elements. A point with a finite forward orbit
-is also called *preperiodic*, or eventually periodic.
+is also called *preperiodic*, or eventually periodic. The preperiod and the eventual period of such a point are in
+{prf:ref}`def-preperiodic-point`, and {prf:ref}`thm-shape-of-a-finite-orbit` describes its orbit.
 
 (sec-flow-semiconjugacies)=
 ## Semiconjugacies

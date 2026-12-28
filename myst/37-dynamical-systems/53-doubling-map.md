@@ -266,7 +266,8 @@ $n\in\mathbb{N}$. By {prf:ref}`thm-periodic-points-of-the-doubling-map`(2) this 
 finite order as well. Conversely, if $u$ has the order $2^nm$ with an odd number $m$, then $2^nu$ has the order $m$.
 :::
 
-By {prf:ref}`prop-circle-torsion`(1) the points of finite order are the points $\pi(t)$ with a rational number $t$.
+By {prf:ref}`prop-circle-torsion`(1) the points of finite order are the points $\pi(t)$ with a rational number $t$. The proposition holds
+for the maps $x\mapsto x^d$ with $d\geq2$ of every group ({prf:ref}`thm-preperiodic-points-of-power-maps`).
 
 :::{prf:theorem} Dense orbits of the doubling map
 :label: thm-dense-orbits-of-the-doubling-map
