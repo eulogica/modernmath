@@ -682,16 +682,23 @@ Tau Ceti.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, whose files are by the Tau Ceti contributors. The persistence of fixed points is in
-`TauCeti/Dynamics/FixedPoints/Persistence.lean`, and the persistence of periodic points is in
+The formalisation links on this page point to Tau Ceti and to Mathlib. The files of Tau Ceti are by the Tau Ceti contributors. The
+persistence of fixed points is in `TauCeti/Dynamics/FixedPoints/Persistence.lean`, and the persistence of periodic points is in
 `TauCeti/Dynamics/PeriodicPts/Persistence.lean`. There the derivative of a map at a point at which it is not differentiable is $0$, and the
-statements for one period and for all periods up to a bound are separate theorems. Nondegenerate fixed points are defined for maps of
-manifolds in `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, by the condition that the derivative fixes no nonzero tangent vector. In
-finite dimensions this is {prf:ref}`def-nondegenerate-fixed-point`. This file also has the isolation of nondegenerate fixed points and the
-derivatives and signs along periodic orbits, and `Parametric/FixedPoint.lean` in the same directory has the continuation in families. The
-iterates of a map that is perturbed near one point of an orbit are treated in `LocalPerturbation.lean`, and the perturbations of
-{prf:ref}`thm-removing-eigenvalues-of-absolute-value-one` in `NondegeneratePerturbation.lean`, both in `TauCeti/Dynamics/PeriodicPts`. The
-second file has a general linear map $B$ in the place of the multiplication by $t$. It proves that the prescribed powers of the derivative
-do not have the eigenvalue $1$, and it does not treat the other eigenvalues of absolute value $1$. The comparison of iterates is in
-`TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, and the signs of the determinants are in
-`TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`. {prf:ref}`cor-persistence-of-a-periodic-orbit` is not in these files.
+statements for one period and for all periods up to a bound are separate theorems. The theorems on nondegenerate periodic points are proved
+there in finite dimensions, while {prf:ref}`thm-nondegeneracy-of-periodic-points-is-preserved` is about Banach spaces. Nondegenerate fixed
+points are defined for maps of manifolds in `TauCeti/Geometry/Manifold/MFDeriv/FixedPoint.lean`, by the condition that the derivative fixes
+no nonzero tangent vector. In finite dimensions this is {prf:ref}`def-nondegenerate-fixed-point`. This file also has the isolation of
+nondegenerate fixed points and the derivatives and signs along periodic orbits, and `Parametric/FixedPoint.lean` in the same directory has
+the continuation in families. The iterates of a map that is perturbed near one point of an orbit are treated in `LocalPerturbation.lean`,
+and the perturbations of {prf:ref}`thm-removing-eigenvalues-of-absolute-value-one` in `NondegeneratePerturbation.lean`, both in
+`TauCeti/Dynamics/PeriodicPts`. The second file has a general linear map $B$ in the place of the multiplication by $t$. It proves that the
+prescribed powers of the derivative do not have the eigenvalue $1$, and it does not treat the eigenvalues of absolute value $1$ that are not
+roots of unity. The comparison of iterates and the closeness of $\varphi\circ\psi$ to $\varphi$ are in
+`TauCeti/Analysis/Calculus/FDeriv/Perturbation.lean`, the finiteness of compact sets of nondegenerate fixed points in normed spaces of any
+dimension follows from a theorem in `Equiv.lean` in the same directory, and the signs of the determinants are in
+`TauCeti/LinearAlgebra/Matrix/Charpoly/DetSign.lean`. The links to Mathlib lead to the derivative of an iterate at a fixed point in
+`Mathlib/Analysis/Calculus/FDeriv/Comp.lean`, to a theorem on isolated zeros in `Equiv.lean` in the same directory (both by Jeremy Avigad,
+Sébastien Gouëzel, and Yury Kudryashov), and to the invertibility of $1-ab$ and $1-ba$ in `Mathlib/Algebra/Algebra/Spectrum/Basic.lean` (by
+Jireh Loreaux). The inequality in {prf:ref}`prop-nondegenerate-fixed-points-are-isolated`(1),
+{prf:ref}`prop-nondegenerate-periodic-orbits`(3), and {prf:ref}`cor-persistence-of-a-periodic-orbit` are not in these files.

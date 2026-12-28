@@ -599,10 +599,13 @@ tom Dieck ((10.5.6)–(10.5.8), pp. 258–260 of {cite}`tomDieck2008`). The form
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, whose files are by the Tau Ceti contributors. The fixed-point index is in
-`TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex/Basic.lean`. There it is defined for all continuous maps on an open set,
-with the value $0$ if the set of fixed points is not compact, and the space $E$ belongs to the lowest universe. The stability of the index
-is in `Perturbation.lean` in the same directory. The periodic points of local perturbations are counted in
+The formalisation links on this page point to Tau Ceti, whose files are by the Tau Ceti contributors. The fixed-point index is in the
+directory `TauCeti/AlgebraicTopology/Singular/LocalHomology/FixedPointIndex`. In `Basic.lean` it is defined for all continuous maps on an
+open set, with the value $0$ if the set of fixed points is not compact, and the space $E$ belongs to the lowest universe. This file has the
+additivity for two open sets, the homotopy invariance, the sum of the signs, and the indices on the real line. The additivity for finitely
+many open sets is in `Retract.lean`, for the index on Euclidean neighbourhood retracts, and the stability of the index is in
+`Perturbation.lean`. The degrees of the powers of $z$ and of their conjugates in {prf:ref}`ex-fixed-point-indices`(4) are in `Winding.lean`
+in the directory `TauCeti/AlgebraicTopology/Singular/LocalHomology`. The periodic points of local perturbations are counted in
 `TauCeti/Dynamics/PeriodicPts/FixedPointIndex.lean`, and `TauCeti/Dynamics/PeriodicPts/PeriodDoubling.lean` contains the definition of a
 period doubling and the formulas for the signs. {prf:ref}`thm-flip-bifurcation` and {prf:ref}`cor-eigenvalues-at-a-period-doubling` are not
 in these files.
