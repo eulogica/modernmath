@@ -37818,6 +37818,14 @@
    "start": 128,
    "kind": "def"
   },
+  "GenContFract.IntFractPair.succ_nth_stream_eq_some_iff": {
+   "file": "Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean",
+   "module": "Mathlib.Algebra.ContinuedFractions.Computation.Translations",
+   "line": 87,
+   "end": 92,
+   "start": 84,
+   "kind": "theorem"
+  },
   "GenContFract.compExactValue_correctness_of_stream_eq_some": {
    "file": "Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean",
    "module": "Mathlib.Algebra.ContinuedFractions.Computation.CorrectnessTerminating",
@@ -66686,6 +66694,14 @@
    "start": 423,
    "kind": "instance"
   },
+  "MeasureTheory.Lp.coeFn_compMeasurePreserving": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 653,
+   "end": 655,
+   "start": 653,
+   "kind": "theorem"
+  },
   "MeasureTheory.Lp.compMeasurePreserving_continuous": {
    "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean",
    "module": "Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving",
@@ -67642,6 +67658,14 @@
    "start": 64,
    "kind": "lemma"
   },
+  "MeasureTheory.Measure.exists_measurable_map_eq": {
+   "file": "Mathlib/Probability/Kernel/Representation.lean",
+   "module": "Mathlib.Probability.Kernel.Representation",
+   "line": 125,
+   "end": 129,
+   "start": 125,
+   "kind": "theorem"
+  },
   "MeasureTheory.Measure.exists_positive_of_not_mutuallySingular": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
    "module": "Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue",
@@ -68167,6 +68191,14 @@
    "line": 260,
    "end": 262,
    "start": 260,
+   "kind": "lemma"
+  },
+  "MeasureTheory.Measure.map_infinitePi_infinitePi_of_inj": {
+   "file": "Mathlib/Probability/Independence/InfinitePi.lean",
+   "module": "Mathlib.Probability.Independence.InfinitePi",
+   "line": 141,
+   "end": 147,
+   "start": 141,
    "kind": "lemma"
   },
   "MeasureTheory.Measure.map_map": {
@@ -95499,6 +95531,14 @@
    "start": 195,
    "kind": "lemma"
   },
+  "ProbabilityTheory.condDistrib_self": {
+   "file": "Mathlib/Probability/Kernel/CondDistrib.lean",
+   "module": "Mathlib.Probability.Kernel.CondDistrib",
+   "line": 201,
+   "end": 202,
+   "start": 201,
+   "kind": "lemma"
+  },
   "ProbabilityTheory.condExpKernel": {
    "file": "Mathlib/Probability/Kernel/Condexp.lean",
    "module": "Mathlib.Probability.Kernel.Condexp",
@@ -108677,6 +108717,14 @@
    "end": 74,
    "start": 69,
    "kind": "lemma"
+  },
+  "Subgroup.exists_finiteIndex_of_leftCoset_cover": {
+   "file": "Mathlib/GroupTheory/CosetCover.lean",
+   "module": "Mathlib.GroupTheory.CosetCover",
+   "line": 204,
+   "end": 215,
+   "start": 200,
+   "kind": "theorem"
   },
   "Subgroup.exists_finset_card_le_mul": {
    "file": "Mathlib/GroupTheory/Schreier.lean",

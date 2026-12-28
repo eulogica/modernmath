@@ -217,7 +217,8 @@ Let $T\colon X\to X$ be nonsingular for $\mu$, and let $A\in\mathcal{A}$.
 
 \begin{proof}
 \uses{thm:conservative-criteria, thm:induced-maps-of-conservative-maps, thm:ergodicity-and-invariant-sets, prop:nonsingular-maps,
-  prop:negligible-sets, prop:measurable-maps, def:return-time-and-induced-map, def:ergodic-map, def:restriction-of-measure}
+  prop:negligible-sets, prop:measurable-maps, def:return-time-and-induced-map, def:ergodic-map, def:restriction-of-measure,
+  prop:measurability-of-return-times}
 (1) If $T$ is conservative, then almost every point of $A$ returns to $A$ by Theorem~\ref{thm:conservative-criteria}(c). The map $T_A$ takes
 $A$ into itself. So if $N\in\mathcal{A}$ and $\mu(A\cap N)=0$, then $A\cap T_A^{-1}(N)$ is contained in the union of the sets
 $T^{-m}(A\cap N)$ with $m\in\mathbb{N}$, which are null sets (Proposition~\ref{prop:nonsingular-maps}(1)), and $T_A$ is nonsingular for
@@ -449,7 +450,8 @@ For $E=X$ the formula is the last claim, since $\tau_A$ is the sum of the functi
 
 For a finite measure this contains Theorem~\ref{thm:kac-formula}. The sets $\{x\in A:\tau_A(x)>k\}$ with $k\in\mathbb{N}$ are the levels of
 a tower over $A$, in which a point climbs from level to level until its orbit returns to $A$, and the theorem says that $\mu$, restricted to
-$V$, is the image of the measure of this tower under the map that takes the point over $x$ in the level $k$ to $T^k(x)$.
+$V$, is the image of the measure of this tower under the map that takes the point over $x$ in the level $k$ to $T^k(x)$. This tower is the
+Kakutani tower over the induced map; see Theorem~\ref{thm:tower-over-the-induced-map}.
 
 \begin{corollary}[The levels over a set for finite measures]\label{cor:levels-over-a-set-for-finite-measures}
 \uses{def:return-time-and-induced-map, def:measure-preserving-map, def:almost-everywhere}
@@ -519,15 +521,15 @@ In (2) the integral of the return time is $\sum_{k\geq1}k\,2^{-k-1}=1$, as Kac's
 \history
 
 Kakutani's paper of 1943 defines the transformation that an invertible, measure-preserving, conservative, and ergodic transformation of a
-$\sigma$-finite measure space induces on a set of positive measure, and states that it is ergodic and preserves the measure
-\cite[\S~3, pp.~636--637]{Kakutani1943}. In that paper a transformation $\varphi$ is called ergodic if for all sets $A$ and $B$ of positive
-measure some image $\varphi^n(A)$ with $n\geq1$ meets $B$ in a set of positive measure, and this includes that $\varphi$ is conservative
+$\sigma$-finite measure space induces on a set of positive measure, and states that it is ergodic and preserves the measure \cite[\S~3,
+pp.~636--637]{Kakutani1943}. In that paper a transformation $\varphi$ is called ergodic if for all sets $A$ and $B$ of positive measure some
+image $\varphi^n(A)$ with $n\geq1$ meets $B$ in a set of positive measure, and this includes that $\varphi$ is conservative
 \cite[p.~636]{Kakutani1943}. The paper gives definitions and results and leaves the details to another occasion \cite[p.~635]{Kakutani1943}.
 A transformation that is isomorphic to an induced transformation of $\varphi$ is called a derivative of $\varphi$, and a derivative of a
 derivative of $\varphi$ is again one \cite[Lemma~3, p.~637]{Kakutani1943}; the reason is Proposition~\ref{prop:inducing-in-steps}. Two
 transformations are called equivalent if they have a common derivative \cite[p.~638]{Kakutani1943}. The measures on the subsets are not
 normalised there \cite[p.~635]{Kakutani1943}. If they are normalised, one obtains the relation that is called Kakutani equivalence today;
-compare Remark~\ref{rem:kakutani}.
+see Definition~\ref{def:kakutani-equivalence}.
 
 The theorem on the mean return time is in a paper of Kac of 1947 on recurrence in stochastic processes. It says that the integral of the
 return time over a set of positive measure is $1$, for a one-to-one, ergodic, measure-preserving transformation of a space of measure one

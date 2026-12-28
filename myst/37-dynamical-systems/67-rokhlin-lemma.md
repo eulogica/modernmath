@@ -50,7 +50,9 @@ The sets $B,T^{-1}(B),\dots,T^{-(n-1)}(B)$ are pairwise disjoint if and only if 
 $T^{-i}(B)\cap T^{-(i+j)}(B)=T^{-i}(B\cap T^{-j}(B))$. In other words, no point of $B$ returns to $B$ at one of the times $1,\dots,n-1$. The
 map $T$ takes each level except the first one, $B$, into the level before it. If $T$ is bijective with a measurable inverse, then the levels
 are also the sets $B_0,T(B_0),\dots,T^{n-1}(B_0)$ with $B_0=T^{-(n-1)}(B)$. So for these maps it makes no difference whether towers are
-formed with preimages or with images. If $T$ preserves $\mu$, then all levels have the measure $\mu(B)$, and $n\,\mu(B)\leq\mu(X)$.
+formed with preimages or with images. If $T$ preserves $\mu$, then all levels have the measure $\mu(B)$, and $n\,\mu(B)\leq\mu(X)$. A
+Kakutani tower ({prf:ref}`def-kakutani-tower`) is a different notion: it is a new space over a given map, and its height can vary from point
+to point.
 
 :::{prf:proposition} Aperiodic maps
 :label: prop-aperiodic-maps
@@ -481,8 +483,8 @@ from the existence of sets of small measure whose images cover the space (Theore
 Weiss's article of 1984 on measurable dynamics treats bijective Borel maps of standard Borel spaces without periodic points and does not fix
 a measure. It constructs a set as in {prf:ref}`thm-separated-sets-that-meet-every-orbit` in a similar way (Lemma 2, pp. 416–417 of
 {cite}`Weiss1984`). It also proves that for every prime number $p$ there is a tower of height $p$ that covers a given Borel set $A$ up to a
-set in the $\sigma$-ideal which the wandering sets generate, provided that the complement of $A$ has positive measure for every atomless
-measure for which the map and its inverse are quasi-ergodic (Theorem 1, p. 416 of {cite}`Weiss1984`).
+set in the $\sigma$-ideal which the wandering sets generate, provided that the complement of $A$ has positive measure for every nonzero
+atomless measure for which the map and its inverse are quasi-ergodic (Theorem 1, p. 416 of {cite}`Weiss1984`).
 
 There are many extensions. Ornstein and Weiss announced in 1980 a form for free nonsingular actions of countable amenable groups on a
 nonatomic Lebesgue space of finite measure, where finite sets that tile the group take the place of $\{0,1,\dots,n-1\}$ (Theorem 2, p. 161
