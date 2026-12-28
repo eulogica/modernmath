@@ -263,6 +263,10 @@ space $(\Phi_0)^0$ has dimension $n$ too. It contains $\Phi$, so it is equal to 
 {prf:ref}`prop-dual-annihilator-rules`(1). If $V$ has finite dimension, so have all its quotients and all subspaces of $V^*$.
 :::
 
+By (2) the one-dimensional subspaces of $V^*$ correspond to the subspaces $H$ of $V$ with $\dim(V/H)=1$, which are the kernels of the
+nonzero functionals. So the points of the projective space $\mathbb{P}(V^*)$ correspond to the hyperplanes of $\mathbb{P}(V)$
+({prf:ref}`def-projective-subspace`).
+
 The equation $(\Phi_0)^0=\Phi$ for the span $\Phi$ of finitely many functionals says that a functional which is $0$ at the common zeros of
 $f_1,\dots,f_n$ is a linear combination of $f_1,\dots,f_n$. This is a part of {prf:ref}`lem-span-functionals`, where the field is that of
 the real or of the complex numbers. The equation can fail for a subspace of infinite dimension. Let $V$ have an infinite basis
