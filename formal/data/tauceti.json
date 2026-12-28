@@ -2566,6 +2566,46 @@
    "start": 109,
    "kind": "theorem"
   },
+  "Combinatorics.IsHJBound": {
+   "file": "TauCeti/Combinatorics/HalesJewett.lean",
+   "module": "TauCeti.Combinatorics.HalesJewett",
+   "line": 64,
+   "end": 65,
+   "start": 62,
+   "kind": "def"
+  },
+  "Combinatorics.IsHJBound.mono": {
+   "file": "TauCeti/Combinatorics/HalesJewett.lean",
+   "module": "TauCeti.Combinatorics.HalesJewett",
+   "line": 90,
+   "end": 97,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "Combinatorics.IsVdWBound": {
+   "file": "TauCeti/Combinatorics/VanDerWaerden.lean",
+   "module": "TauCeti.Combinatorics.VanDerWaerden",
+   "line": 59,
+   "end": 61,
+   "start": 56,
+   "kind": "def"
+  },
+  "Combinatorics.exists_isHJBound": {
+   "file": "TauCeti/Combinatorics/HalesJewett.lean",
+   "module": "TauCeti.Combinatorics.HalesJewett",
+   "line": 101,
+   "end": 106,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "Combinatorics.exists_isVdWBound": {
+   "file": "TauCeti/Combinatorics/VanDerWaerden.lean",
+   "module": "TauCeti.Combinatorics.VanDerWaerden",
+   "line": 112,
+   "end": 117,
+   "start": 111,
+   "kind": "theorem"
+  },
   "CompletelyPositiveMap.comp": {
    "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order",
@@ -6934,12 +6974,76 @@
    "start": 54,
    "kind": "theorem"
   },
+  "Graph.Connected.isBond_edgeCut_iff": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bond.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Bond",
+   "line": 76,
+   "end": 105,
+   "start": 74,
+   "kind": "theorem"
+  },
   "Graph.IsBipartition.exists_perfectMatching_decomposition": {
    "file": "TauCeti/Combinatorics/Graph/Matching/Regular.lean",
    "module": "TauCeti.Combinatorics.Graph.Matching.Regular",
    "line": 140,
    "end": 185,
    "start": 137,
+   "kind": "theorem"
+  },
+  "Graph.IsBridge.componentCount_deleteEdges": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic",
+   "line": 244,
+   "end": 282,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "Graph.IsLink.deleteEdgeComponentMap_eq_iff": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic",
+   "line": 171,
+   "end": 197,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "Graph.IsLink.isBridge_iff_connectedComponentOf_deleteEdges_ne": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic",
+   "line": 201,
+   "end": 206,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "Graph.Reachable.edgeCut_nonempty": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/EdgeCut/Basic.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic",
+   "line": 143,
+   "end": 147,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "Graph.deleteEdgeComponentMap": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic",
+   "line": 151,
+   "end": 153,
+   "start": 150,
+   "kind": "def"
+  },
+  "Graph.deleteEdgeComponentMap_surjective": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/Basic.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic",
+   "line": 165,
+   "end": 167,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "Graph.isBridge_ofSimpleGraph_iff": {
+   "file": "TauCeti/Combinatorics/Graph/Connectivity/Bridge/OfSimpleGraph.lean",
+   "module": "TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph",
+   "line": 50,
+   "end": 57,
+   "start": 45,
    "kind": "theorem"
   },
   "HasFDerivAt.clm_inverse_of_completeSpace": {
@@ -7689,6 +7793,14 @@
    "start": 67,
    "kind": "theorem"
   },
+  "IncidenceAlgebra.sum_Iic_sum_Iic_mu_mul": {
+   "file": "TauCeti/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+   "module": "TauCeti.Combinatorics.Enumerative.IncidenceAlgebra",
+   "line": 113,
+   "end": 118,
+   "start": 111,
+   "kind": "theorem"
+  },
   "InnerProductSpace.HarmonicOnNhd.analyticOnNhd": {
    "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Analytic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Analytic",
@@ -8311,6 +8423,14 @@
    "line": 91,
    "end": 94,
    "start": 89,
+   "kind": "theorem"
+  },
+  "IsSemireal.exists_linearOrder": {
+   "file": "TauCeti/Algebra/Order/Ring/Ordering/Semireal.lean",
+   "module": "TauCeti.Algebra.Order.Ring.Ordering.Semireal",
+   "line": 34,
+   "end": 38,
+   "start": 33,
    "kind": "theorem"
   },
   "IsSemisimpleRing.exists_mul_mul_eq_self": {
@@ -11377,6 +11497,22 @@
    "start": 154,
    "kind": "theorem"
   },
+  "Matroid.delete_eRk_eq": {
+   "file": "TauCeti/Combinatorics/Matroid/Minor/Rank.lean",
+   "module": "TauCeti.Combinatorics.Matroid.Minor.Rank",
+   "line": 50,
+   "end": 53,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "Matroid.eRk_contract_add_eRk": {
+   "file": "TauCeti/Combinatorics/Matroid/Minor/Rank.lean",
+   "module": "TauCeti.Combinatorics.Matroid.Minor.Rank",
+   "line": 78,
+   "end": 85,
+   "start": 76,
+   "kind": "lemma"
+  },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Perfect",
@@ -12322,6 +12458,38 @@
    "line": 49,
    "end": 55,
    "start": 47,
+   "kind": "theorem"
+  },
+  "Nat.Partition.Dominates": {
+   "file": "TauCeti/Combinatorics/Enumerative/Partition/Dominance.lean",
+   "module": "TauCeti.Combinatorics.Enumerative.Partition.Dominance",
+   "line": 70,
+   "end": 72,
+   "start": 63,
+   "kind": "def"
+  },
+  "Nat.Partition.card_conjugate_parts": {
+   "file": "TauCeti/Combinatorics/Enumerative/Partition/Conjugate.lean",
+   "module": "TauCeti.Combinatorics.Enumerative.Partition.Conjugate",
+   "line": 206,
+   "end": 209,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "Nat.Partition.card_filter_lt_rowLen_conjugate": {
+   "file": "TauCeti/Combinatorics/Enumerative/Partition/Conjugate.lean",
+   "module": "TauCeti.Combinatorics.Enumerative.Partition.Conjugate",
+   "line": 214,
+   "end": 220,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "Nat.Partition.sup_conjugate_parts": {
+   "file": "TauCeti/Combinatorics/Enumerative/Partition/Conjugate.lean",
+   "module": "TauCeti.Combinatorics.Enumerative.Partition.Conjugate",
+   "line": 224,
+   "end": 227,
+   "start": 222,
    "kind": "theorem"
   },
   "NonUnitalAlgHom.continuous_of_nonUnitalJacobson_eq_bot": {
@@ -14284,6 +14452,30 @@
    "start": 258,
    "kind": "theorem"
   },
+  "Quiver.Path.exists_nodup_addWeight_le": {
+   "file": "TauCeti/Combinatorics/Quiver/Path/LoopErasure.lean",
+   "module": "TauCeti.Combinatorics.Quiver.Path.LoopErasure",
+   "line": 35,
+   "end": 57,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "Quiver.StronglyConnectedComponent.instPartialOrder": {
+   "file": "TauCeti/Combinatorics/Quiver/StronglyConnectedComponent.lean",
+   "module": "TauCeti.Combinatorics.Quiver.StronglyConnectedComponent",
+   "line": 76,
+   "end": 82,
+   "start": 74,
+   "kind": "instance"
+  },
+  "Quiver.StronglyConnectedComponent.mk_le_mk": {
+   "file": "TauCeti/Combinatorics/Quiver/StronglyConnectedComponent.lean",
+   "module": "TauCeti.Combinatorics.Quiver.StronglyConnectedComponent",
+   "line": 87,
+   "end": 89,
+   "start": 84,
+   "kind": "theorem"
+  },
   "RankCondition.of_ringHom": {
    "file": "TauCeti/LinearAlgebra/InvariantBasisNumber.lean",
    "module": "TauCeti.LinearAlgebra.InvariantBasisNumber",
@@ -15068,6 +15260,30 @@
    "start": 59,
    "kind": "def"
   },
+  "SemistandardYoungTableau.content": {
+   "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+   "module": "TauCeti.Combinatorics.Young.Kostka",
+   "line": 73,
+   "end": 74,
+   "start": 70,
+   "kind": "def"
+  },
+  "SemistandardYoungTableau.eq_highestWeight_of_content_eq_rowLen": {
+   "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+   "module": "TauCeti.Combinatorics.Young.Kostka",
+   "line": 164,
+   "end": 181,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "SemistandardYoungTableau.le_entry": {
+   "file": "TauCeti/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "TauCeti.Combinatorics.Young.SemistandardTableau",
+   "line": 61,
+   "end": 66,
+   "start": 59,
+   "kind": "theorem"
+  },
   "Set.Countable.exists_polishSpace_forall_isClopen": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.BooleanSubalgebra",
@@ -15636,6 +15852,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "SimpleGraph.Copy.cliqueNum_le": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Clique/Basic.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Clique.Basic",
+   "line": 140,
+   "end": 143,
+   "start": 138,
+   "kind": "theorem"
+  },
   "SimpleGraph.IsBipartite.isTotallyUnimodular_incMatrix": {
    "file": "TauCeti/Combinatorics/SimpleGraph/IncMatrix/TotallyUnimodular.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.IncMatrix.TotallyUnimodular",
@@ -15660,12 +15884,52 @@
    "start": 259,
    "kind": "theorem"
   },
+  "SimpleGraph.Subgraph.IsMatching.encard_verts": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Matching.Basic",
+   "line": 203,
+   "end": 210,
+   "start": 202,
+   "kind": "theorem"
+  },
   "SimpleGraph.Subgraph.IsMatching.ncard_le_ncard_biUnion_neighborSet": {
    "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
    "module": "TauCeti.Combinatorics.SimpleGraph.Matching.Basic",
    "line": 340,
    "end": 345,
    "start": 338,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Subgraph.IsMatching.ncard_verts": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Matching/Basic.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Matching.Basic",
+   "line": 214,
+   "end": 219,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_le_chromaticNumber_mul_indepNum": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Coloring/IndepNum.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Coloring.IndepNum",
+   "line": 48,
+   "end": 52,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "SimpleGraph.indepNum_add_vertexCoverNum_eq_enatCard": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/VertexCover.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.VertexCover",
+   "line": 201,
+   "end": 220,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBipartite_iff_forall_isCycle_even_length": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Bipartite",
+   "line": 336,
+   "end": 342,
+   "start": 335,
    "kind": "theorem"
   },
   "SimpleGraph.isTotallyUnimodular_incMatrix_iff": {
@@ -18916,12 +19180,84 @@
    "start": 83,
    "kind": "structure"
   },
+  "TauCeti.ConvexSubgroup.closure_le": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 253,
+   "end": 254,
+   "start": 250,
+   "kind": "theorem"
+  },
+  "TauCeti.ConvexSubgroup.closure_singleton_pow": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 517,
+   "end": 531,
+   "start": 511,
+   "kind": "theorem"
+  },
+  "TauCeti.ConvexSubgroup.le_maxAvoid": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 453,
+   "end": 460,
+   "start": 450,
+   "kind": "theorem"
+  },
+  "TauCeti.ConvexSubgroup.le_total": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 377,
+   "end": 390,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "TauCeti.ConvexSubgroup.maxAvoid": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 428,
+   "end": 436,
+   "start": 424,
+   "kind": "def"
+  },
+  "TauCeti.ConvexSubgroup.mem_maxAvoid_iff": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 440,
+   "end": 443,
+   "start": 438,
+   "kind": "theorem"
+  },
   "TauCeti.ConvexSubgroup.mulArchimedean_iff_forall_eq_bot_or_eq_top": {
    "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
    "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
    "line": 566,
    "end": 568,
    "start": 564,
+   "kind": "theorem"
+  },
+  "TauCeti.ConvexSubgroup.quotientIsOrderedMonoid": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 621,
+   "end": 630,
+   "start": 620,
+   "kind": "instance"
+  },
+  "TauCeti.ConvexSubgroup.quotientLinearOrder": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 599,
+   "end": 601,
+   "start": 595,
+   "kind": "instance"
+  },
+  "TauCeti.ConvexSubgroup.quotient_le_iff": {
+   "file": "TauCeti/Algebra/Order/Group/ConvexSubgroup.lean",
+   "module": "TauCeti.Algebra.Order.Group.ConvexSubgroup",
+   "line": 606,
+   "end": 618,
+   "start": 603,
    "kind": "theorem"
   },
   "TauCeti.CuntzLE": {
@@ -19020,6 +19356,70 @@
    "start": 70,
    "kind": "def"
   },
+  "TauCeti.Design.IsTwoDesign": {
+   "file": "TauCeti/Combinatorics/Design/Basic.lean",
+   "module": "TauCeti.Combinatorics.Design.Basic",
+   "line": 89,
+   "end": 95,
+   "start": 86,
+   "kind": "structure"
+  },
+  "TauCeti.Design.IsTwoDesign.card_blocks_mul": {
+   "file": "TauCeti/Combinatorics/Design/Basic.lean",
+   "module": "TauCeti.Combinatorics.Design.Basic",
+   "line": 208,
+   "end": 224,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "TauCeti.Design.IsTwoDesign.card_blocks_through_eq_replication": {
+   "file": "TauCeti/Combinatorics/Design/Basic.lean",
+   "module": "TauCeti.Combinatorics.Design.Basic",
+   "line": 184,
+   "end": 187,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "TauCeti.Design.IsTwoDesign.isSymmetricDesign_iff": {
+   "file": "TauCeti/Combinatorics/Design/Basic.lean",
+   "module": "TauCeti.Combinatorics.Design.Basic",
+   "line": 408,
+   "end": 418,
+   "start": 407,
+   "kind": "theorem"
+  },
+  "TauCeti.Design.IsTwoDesign.rank_incMatrix": {
+   "file": "TauCeti/Combinatorics/Design/Basic.lean",
+   "module": "TauCeti.Combinatorics.Design.Basic",
+   "line": 378,
+   "end": 403,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "TauCeti.Design.IsTwoDesign.replication_mul_sub_one": {
+   "file": "TauCeti/Combinatorics/Design/Basic.lean",
+   "module": "TauCeti.Combinatorics.Design.Basic",
+   "line": 190,
+   "end": 198,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.Design.isSymmetricDesign_of_projectivePlane": {
+   "file": "TauCeti/Combinatorics/Design/ProjectivePlane.lean",
+   "module": "TauCeti.Combinatorics.Design.ProjectivePlane",
+   "line": 54,
+   "end": 68,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "TauCeti.Design.nonempty_projectivePlane_of_isSymmetricDesign": {
+   "file": "TauCeti/Combinatorics/Design/ProjectivePlane.lean",
+   "module": "TauCeti.Combinatorics.Design.ProjectivePlane",
+   "line": 73,
+   "end": 113,
+   "start": 70,
+   "kind": "theorem"
+  },
   "TauCeti.Divisor.degree_principal": {
    "file": "TauCeti/FieldTheory/FunctionField/Divisor/ProductFormula.lean",
    "module": "TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula",
@@ -19027,6 +19427,14 @@
    "end": 256,
    "start": 248,
    "kind": "theorem"
+  },
+  "TauCeti.DominanceOrder.partitionPartialOrder": {
+   "file": "TauCeti/Combinatorics/Enumerative/Partition/Dominance.lean",
+   "module": "TauCeti.Combinatorics.Enumerative.Partition.Dominance",
+   "line": 129,
+   "end": 133,
+   "start": 127,
+   "kind": "instance"
   },
   "TauCeti.DoubleCentralizerStrict": {
    "file": "TauCeti/Analysis/CStarAlgebra/Multiplier/Strict/Topology.lean",
@@ -23338,6 +23746,22 @@
    "line": 194,
    "end": 240,
    "start": 184,
+   "kind": "theorem"
+  },
+  "TauCeti.HasRieszInterpolation.exists_decomposition_sum": {
+   "file": "TauCeti/Algebra/Order/Group/DimensionGroup/Basic.lean",
+   "module": "TauCeti.Algebra.Order.Group.DimensionGroup.Basic",
+   "line": 147,
+   "end": 167,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "TauCeti.HasRieszInterpolation.of_semilatticeSup": {
+   "file": "TauCeti/Algebra/Order/Group/DimensionGroup/Basic.lean",
+   "module": "TauCeti.Algebra.Order.Group.DimensionGroup.Basic",
+   "line": 119,
+   "end": 121,
+   "start": 118,
    "kind": "theorem"
   },
   "TauCeti.HasStableRangeLE": {
@@ -30804,6 +31228,14 @@
    "start": 212,
    "kind": "theorem"
   },
+  "TauCeti.StandardYoungTableau": {
+   "file": "TauCeti/Combinatorics/Young/StandardTableau/Basic.lean",
+   "module": "TauCeti.Combinatorics.Young.StandardTableau.Basic",
+   "line": 36,
+   "end": 44,
+   "start": 34,
+   "kind": "structure"
+  },
   "TauCeti.StarHomotopyEquiv.unitizationKZeroEquiv": {
    "file": "TauCeti/Analysis/CStarAlgebra/Homotopy/KTheory.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory",
@@ -35524,6 +35956,22 @@
    "start": 119,
    "kind": "theorem"
   },
+  "TauCeti.card_kneserStar": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado",
+   "line": 69,
+   "end": 87,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "TauCeti.card_le_of_isIndepSet_kneserGraph": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado",
+   "line": 94,
+   "end": 114,
+   "start": 91,
+   "kind": "theorem"
+  },
   "TauCeti.card_rootsOfUnity_dvd": {
    "file": "TauCeti/RingTheory/RootsOfUnity/Basic.lean",
    "module": "TauCeti.RingTheory.RootsOfUnity.Basic",
@@ -35762,6 +36210,14 @@
    "line": 133,
    "end": 155,
    "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.coeff_diagramSchurPoly": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+   "line": 199,
+   "end": 207,
+   "start": 196,
    "kind": "theorem"
   },
   "TauCeti.commutant_groupVonNeumannAlgebra": {
@@ -36212,6 +36668,30 @@
    "start": 223,
    "kind": "theorem"
   },
+  "TauCeti.diagramKostkaNumber": {
+   "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+   "module": "TauCeti.Combinatorics.Young.Kostka",
+   "line": 227,
+   "end": 228,
+   "start": 225,
+   "kind": "def"
+  },
+  "TauCeti.diagramKostkaNumber_rowLen": {
+   "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+   "module": "TauCeti.Combinatorics.Young.Kostka",
+   "line": 249,
+   "end": 255,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "TauCeti.diagramSchurPoly": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+   "line": 183,
+   "end": 184,
+   "start": 180,
+   "kind": "def"
+  },
   "TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential": {
    "file": "TauCeti/Analysis/Convex/Subgradient/Image.lean",
    "module": "TauCeti.Analysis.Convex.Subgradient.Image",
@@ -36322,6 +36802,14 @@
    "line": 159,
    "end": 164,
    "start": 157,
+   "kind": "theorem"
+  },
+  "TauCeti.dominates_of_kostkaNumber_ne_zero": {
+   "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+   "module": "TauCeti.Combinatorics.Young.Kostka",
+   "line": 295,
+   "end": 303,
+   "start": 293,
    "kind": "theorem"
   },
   "TauCeti.doubleGlueData": {
@@ -37492,6 +37980,14 @@
    "start": 231,
    "kind": "def"
   },
+  "TauCeti.fwdDiff_iter_pow_apply_zero": {
+   "file": "TauCeti/Algebra/Group/ForwardDiff.lean",
+   "module": "TauCeti.Algebra.Group.ForwardDiff",
+   "line": 215,
+   "end": 231,
+   "start": 212,
+   "kind": "theorem"
+  },
   "TauCeti.gauss_quadraticChar_zmod": {
    "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean",
    "module": "TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.GaussSum",
@@ -38415,6 +38911,14 @@
    "start": 286,
    "kind": "theorem"
   },
+  "TauCeti.indepNum_kneserGraph": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado",
+   "line": 119,
+   "end": 129,
+   "start": 116,
+   "kind": "theorem"
+  },
   "TauCeti.index_sl2ZModThreeQuaternionSubgroup": {
    "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/ZMod/Three.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Three",
@@ -39119,6 +39623,14 @@
    "start": 146,
    "kind": "theorem"
   },
+  "TauCeti.isIndepSet_kneserStar": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado",
+   "line": 61,
+   "end": 65,
+   "start": 60,
+   "kind": "theorem"
+  },
   "TauCeti.isIrreducible_blockRepresentation": {
    "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
    "module": "TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation",
@@ -39527,6 +40039,14 @@
    "start": 362,
    "kind": "theorem"
   },
+  "TauCeti.isSymmetric_diagramSchurPoly": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Symmetric.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric",
+   "line": 142,
+   "end": 146,
+   "start": 139,
+   "kind": "theorem"
+  },
   "TauCeti.isTorsionFreeKleinian_bianchiGamma": {
    "file": "TauCeti/NumberTheory/Bianchi/Kleinian.lean",
    "module": "TauCeti.NumberTheory.Bianchi.Kleinian",
@@ -39750,6 +40270,14 @@
    "end": 57,
    "start": 53,
    "kind": "theorem"
+  },
+  "TauCeti.kneserStar": {
+   "file": "TauCeti/Combinatorics/SimpleGraph/Kneser/ErdosKoRado.lean",
+   "module": "TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "def"
   },
   "TauCeti.koszulSymmetricCategory": {
    "file": "TauCeti/Algebra/Homology/Monoidal/Braiding.lean",
@@ -42359,6 +42887,14 @@
    "start": 169,
    "kind": "theorem"
   },
+  "TauCeti.sum_le_sum_take_rowLens_of_diagramKostkaNumber_ne_zero": {
+   "file": "TauCeti/Combinatorics/Young/Kostka.lean",
+   "module": "TauCeti.Combinatorics.Young.Kostka",
+   "line": 260,
+   "end": 267,
+   "start": 257,
+   "kind": "theorem"
+  },
   "TauCeti.sum_quadraticChar_add_mul_add": {
    "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
    "module": "TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
@@ -42381,6 +42917,14 @@
    "line": 317,
    "end": 321,
    "start": 315,
+   "kind": "theorem"
+  },
+  "TauCeti.summable_norm_catalan_mul_pow": {
+   "file": "TauCeti/Analysis/SpecificLimits/Catalan.lean",
+   "module": "TauCeti.Analysis.SpecificLimits.Catalan",
+   "line": 39,
+   "end": 50,
+   "start": 38,
    "kind": "theorem"
   },
   "TauCeti.summable_of_forall_hasSum_strongDual_indicator": {
@@ -42725,6 +43269,14 @@
    "line": 107,
    "end": 112,
    "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.tsum_catalan_mul_pow_sq_mul_add_one": {
+   "file": "TauCeti/Analysis/SpecificLimits/Catalan.lean",
+   "module": "TauCeti.Analysis.SpecificLimits.Catalan",
+   "line": 56,
+   "end": 73,
+   "start": 54,
    "kind": "theorem"
   },
   "TauCeti.unitBallSummation": {

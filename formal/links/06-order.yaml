@@ -1,6 +1,185 @@
 # Formalisations of statements of the area Order, lattices, ordered algebraic structures (06-XX)
 # (see formal/README.md).
 
+# 01 Partially ordered groups
+
+def:po-group:
+  - decl: [MulLeftMono, MulRightMono, IsOrderedMonoid, Submonoid.oneLE]
+    match: definition
+    note: >-
+      Mathlib has no name for this notion. A partially ordered group is a group with a partial order for
+      which the first two classes hold: the multiplication from the left and the multiplication from the
+      right preserve ≤. For commutative groups they are combined in the class IsOrderedMonoid. The last
+      declaration is the positive cone. Lattice-ordered and totally ordered groups have the structure of
+      a lattice or a linear order instead of the partial order.
+    checked: 2026-12-28
+
+thm:po-positive-cone:
+  - decl: [PartialOrder.ofSubmonoid, PartialOrder.ofSubmonoid_le_iff, IsOrderedMonoid.ofSubmonoid,
+      Submonoid.IsMulPointed.oneLE]
+    match: partial
+    note: >-
+      The declarations are for abelian groups, where the condition on conjugates is always satisfied. A
+      submonoid M is called pointed if M ∩ M⁻¹ = {1}. The first three declarations are the order that
+      belongs to a pointed submonoid, with a ≤ b if and only if b/a ∈ M, and its compatibility with the
+      multiplication. By the last one the positive cone is pointed.
+    checked: 2026-12-28
+
+prop:directed:
+  - decl: [Submonoid.IsMulSpanning.oneLE, LinearOrder.ofSubmonoid]
+    match: partial
+    note: >-
+      The declarations are the second equivalence, for abelian groups. A submonoid M is called spanning
+      if every element of the group belongs to M or to M⁻¹. By the first declaration the positive cone
+      of a total order is spanning, and the second one is the total order that belongs to a pointed and
+      spanning submonoid. Directed groups are not included.
+    checked: 2026-12-28
+
+lem:po-inverse:
+  - decl: [inv_le_inv_iff, isGLB_inv', isLUB_inv']
+    match: general
+    note: >-
+      A preorder suffices. The last two declarations are for an arbitrary set in the place of {g, h}: an
+      element is the least upper bound of the set if and only if its inverse is the greatest lower bound
+      of the set of the inverses, and dually.
+    checked: 2026-12-28
+
+# 02 Bi-orderable groups
+
+def:bi-order:
+  - decl: [MulLeftStrictMono, MulRightStrictMono]
+    match: partial
+    note: >-
+      A bi-ordered group is a group with a linear order for which these two classes hold: the
+      multiplication from the left and the multiplication from the right preserve the relation <.
+      Mathlib has no name for this combination, and none for groups that admit a bi-order.
+    checked: 2026-12-28
+
+prop:bi-order-cone:
+  - decl: [LinearOrder.ofSubmonoid, IsOrderedMonoid.ofSubmonoid, Submonoid.IsMulPointed.oneLE,
+      Submonoid.IsMulSpanning.oneLE]
+    match: partial
+    note: >-
+      The declarations are for abelian groups, and the cone contains the identity, so it is M = P ∪ {1}.
+      The condition on P says that M ∩ M⁻¹ = {1} (M is pointed) and that every element belongs to M or
+      to M⁻¹ (M is spanning). The first two declarations are the order that belongs to M, and the last
+      two say that the positive cone of an order has these properties.
+    checked: 2026-12-28
+
+prop:bi-order-properties:
+  - decl: [mul_lt_mul_of_lt_of_lt, pow_left_strictMono]
+    match: partial
+    note: >-
+      The first declaration is (1). By the second one the map g ↦ gⁿ is strictly increasing for every
+      natural number n ≠ 0. This gives (3), and (2) is the case h = 1. The parts (4) and (5) are not
+      included.
+    checked: 2026-12-28
+
+# 03 Archimedean ordered groups
+
+def:archimedean:
+  - decl: MulArchimedean
+    match: definition
+    note: >-
+      The class is for commutative monoids with a partial order. It says that for all x and all y > 1
+      there is a natural number n with x ≤ yⁿ. Then x < yⁿ⁺¹ in an ordered group, so the condition is
+      the same as on the page. By Lemma~\ref{lem:archimedean-abelian} every group with an Archimedean
+      bi-order is commutative.
+    checked: 2026-12-28
+
+lem:halving:
+  - decl: exists_pow_lt_of_one_lt
+    match: partial
+    note: >-
+      The declaration is for commutative groups, and for every exponent n in the place of 2. It assumes
+      that there is an element between any two elements a < b. In an ordered group this is true if and
+      only if there is no least positive element, which is not a part of the declaration.
+    checked: 2026-12-28
+
+thm:holder:
+  - decl: [Archimedean.exists_orderAddMonoidHom_real_injective, MulArchimedean.comap, Real.instArchimedean]
+    match: partial
+    note: >-
+      The first declaration is an injective homomorphism of ordered groups to ℝ for every Archimedean
+      totally ordered abelian group. The converse follows from the other two, with the second one in its
+      additive form: ℝ is Archimedean, and a group with a strictly increasing homomorphism to an
+      Archimedean group is Archimedean. That an Archimedean bi-ordered group is commutative, which is
+      Lemma~\ref{lem:archimedean-abelian}, is not included.
+    checked: 2026-12-28
+
+# 04 Convex subgroups and Hahn's embedding theorem
+
+def:convex-subgroup:
+  - decl: TauCeti.ConvexSubgroup
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for groups with a partial order. The condition is stated with ≤ instead of <,
+      which makes no difference. Convex jumps have no name there.
+    checked: 2026-12-28
+
+prop:convex-chain:
+  - decl: [TauCeti.ConvexSubgroup.le_total, TauCeti.ConvexSubgroup.closure_singleton_pow,
+      TauCeti.ConvexSubgroup.closure_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), for total orders that are invariant under multiplication from the
+      left. The other two give (3) for abelian ordered groups and n > 0: the least convex subgroup that
+      contains gⁿ is also the least one that contains g. The part (2) is not included.
+    checked: 2026-12-28
+
+prop:convex-quotient:
+  - decl: [TauCeti.ConvexSubgroup.quotientLinearOrder, TauCeti.ConvexSubgroup.quotient_le_iff,
+      TauCeti.ConvexSubgroup.quotientIsOrderedMonoid]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the total order of the quotient and its compatibility with the
+      multiplication, for abelian groups. By the second one the class of a is less than or equal to the
+      class of b if and only if b⁻¹a ≤ 1 or b⁻¹a ∈ C. The assertion on the subgroups between C and G is
+      not included.
+    checked: 2026-12-28
+
+prop:archimedean-no-convex:
+  - decl: TauCeti.ConvexSubgroup.mulArchimedean_iff_forall_eq_bot_or_eq_top
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is the equivalence for abelian groups.
+    checked: 2026-12-28
+
+def:skeleton:
+  - decl: FiniteMulArchimedeanClass
+    match: partial
+    note: >-
+      The type is written multiplicatively, and FiniteArchimedeanClass is its additive form. Its
+      elements are the classes of the elements ≠ 0, where g and h belong to the same class if |g| ≤ n|h|
+      and |h| ≤ n|g| for some n. Two elements have the same value if and only if they belong to the same
+      class, so this is the spine, but with the reversed order: larger elements have smaller classes.
+      The ribs are not defined.
+    checked: 2026-12-28
+  - decl: [TauCeti.ConvexSubgroup.maxAvoid, TauCeti.ConvexSubgroup.le_maxAvoid,
+      TauCeti.ConvexSubgroup.mem_maxAvoid_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the value of an element γ ≠ 1 of an abelian ordered group. By the second
+      one it is the largest convex subgroup that does not contain γ, and by the third one its elements
+      are the ones whose Archimedean class is greater than the class of γ. The covers and the ribs are
+      not defined.
+    checked: 2026-12-28
+
+def:hahn-group:
+  - decl: [HahnSeries, HahnSeries.lt_iff]
+    match: partial
+    note: >-
+      A Hahn series is a function from Γ to R with well-ordered support, and the second declaration is
+      the order, in which the least element where two series differ decides. So this is the Hahn group
+      for the reversed order of Γ, in the case in which all groups R_γ are equal to one ordered group R.
+      Different groups for different γ are not included.
+    checked: 2026-12-28
+
 thm:hahn:
   - decl: hahnEmbedding_isOrderedAddMonoid
     match: partial
@@ -11,6 +190,128 @@ thm:hahn:
       says that the coefficients at γ can be taken in the rational span of the
       rib R_γ.
     checked: 2026-11-29
+
+# 05 Lattice-ordered groups
+
+lem:l-group-powers:
+  - decl: pow_two_semiclosed
+    match: partial
+    note: >-
+      The declaration is the first assertion for n = 2.
+    checked: 2026-12-28
+
+lem:disjoint-commute:
+  - decl: inf_mul_sup
+    match: partial
+    note: >-
+      The declaration says that (g ⊓ h)(g ⊔ h) = gh for all g and h in an abelian lattice-ordered group.
+      For g ⊓ h = 1 this is the last equality. That g and h commute is not included.
+    checked: 2026-12-28
+
+lem:l-group-distributive:
+  - decl: [CommGroup.toDistribLattice, mul_sup, sup_mul, mul_inf, inf_mul, inv_sup, inv_inf]
+    match: partial
+    note: >-
+      The first declaration is the distributive lattice, for abelian groups. The other ones are the
+      rules for products and inverses for two elements, in every lattice-ordered group. The supremum of
+      an infinite family is not included, except for the inverses, for which it is part of
+      Lemma~\ref{lem:po-inverse}.
+    checked: 2026-12-28
+
+prop:positive-negative-parts:
+  - decl: [oneLePart_mul_leOnePart, one_le_mabs, oneLePart_inf_leOnePart_eq_one, oneLePart_div_leOnePart,
+      mabs_mul_le]
+    match: partial
+    note: >-
+      The first two declarations are (1) without the condition for |g| = 1, and the next two are (2).
+      They are for all lattice-ordered groups. The last one says that |fg| ≤ |f||g| in an abelian group.
+      In this case it is stronger than the last inequality of (5). The other assertions of (5), and (3)
+      and (4), are not included.
+    checked: 2026-12-28
+
+lem:riesz:
+  - decl: [TauCeti.HasRieszInterpolation.exists_decomposition_sum, TauCeti.HasRieszInterpolation.of_semilatticeSup]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the lemma for abelian groups, written additively. The first one is for
+      partially ordered groups with the interpolation property of Riesz, and by the second one every
+      lattice has this property.
+    checked: 2026-12-28
+
+# 06 Ordered rings
+
+def:po-ring:
+  - decl: IsOrderedRing
+    match: definition
+    note: >-
+      The class is for associative rings with 1, and it requires 0 ≤ 1. The order can be partial or
+      total. The positive cone is Subsemiring.nonneg, and O-rings have no name.
+    checked: 2026-12-28
+
+thm:ring-positive-cone:
+  - decl: [IsOrderedRing.ofSubsemiring, Subsemiring.IsPointed.nonneg, Subsemiring.IsSpanning.nonneg]
+    match: partial
+    note: >-
+      The declarations are for associative rings with 1, and the cone S is a subsemiring, so it contains
+      1. The first one is the direction from a cone with S ∩ −S = {0} to the order. The other two say
+      that the positive cone has this property and that S ∪ −S is the whole ring if the order is total.
+    checked: 2026-12-28
+
+prop:rule-of-signs:
+  - decl: [mul_nonneg, mul_nonneg_of_nonpos_of_nonpos, mul_nonpos_of_nonneg_of_nonpos,
+      mul_nonpos_of_nonpos_of_nonneg, mul_self_nonneg, pos_iff_pos_of_mul_pos, IsOrderedRing.toCharZero]
+    match: partial
+    note: >-
+      The first five declarations are the rule of signs and its consequence for squares, and the next
+      one is the last assertion. By the last declaration an ordered ring ≠ 0 with 1 has characteristic
+      0. That the additive group is torsion-free is part of Proposition~\ref{prop:bi-order-properties}.
+    checked: 2026-12-28
+
+lem:strict-order:
+  - decl: [IsOrderedRing.toIsStrictOrderedRing, IsStrictOrderedRing.noZeroDivisors]
+    match: partial
+    note: >-
+      The declarations are for associative rings with 1. By the first one the order of a partially
+      ordered ring ≠ 0 without zero divisors is strict, and by the second one a ring with a strict total
+      order has no zero divisors. This is the second assertion for these rings. In the first assertion
+      only the positive cone has no zero divisors, and this is not included.
+    checked: 2026-12-28
+
+thm:domain-orderable:
+  - decl: IsSemireal.exists_linearOrder
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is one direction for commutative fields: if −1 is not a sum of squares, then the
+      field has a total order that makes it an ordered field. In a commutative field the even products
+      are the squares of the elements ≠ 0, and a sum of such squares vanishes if and only if −1 is a sum
+      of squares.
+    checked: 2026-12-28
+
+def:archimedean-ring:
+  - decl: [Archimedean, archimedean_iff_nat_lt]
+    match: definition
+    note: >-
+      The class Archimedean is a property of the additive monoid. The second declaration is the
+      condition for ordered fields.
+    checked: 2026-12-28
+
+thm:archimedean-ring:
+  - decl: [Real.nonemptyOrderRingHom, OrderRingHom.subsingleton]
+    match: partial
+    note: >-
+      The declarations are for commutative ordered fields: an Archimedean one has a homomorphism of
+      ordered rings to ℝ, and there is only one. Zero rings and rings that are not fields are not
+      included.
+    checked: 2026-12-28
+
+cor:archimedean-ring-rigid:
+  - decl: OrderRingIso.eq_refl
+    match: partial
+    note: >-
+      The declaration is the first assertion for Archimedean ordered fields.
+    checked: 2026-12-28
 
 # 08 Incidence algebras and Möbius inversion
 
@@ -79,6 +380,15 @@ thm:order-moebius-inversion:
       The declarations are the direction from the sums to the inversion formula in (1) and in (2). The
       first one is for sets with a least element, and the second one is for sets with a greatest element.
     checked: 2026-12-23
+  - decl: IncidenceAlgebra.sum_Iic_sum_Iic_mu_mul
+    source: tauceti
+    match: partial
+    note: >-
+      This is the direction from the inversion formula to the sums in (1): if f is given by the
+      inversion formula, then g is the sum function of f. It is for functions with values in a ring. The
+      order has finite intervals, and the sets of the elements below an element are finite, but no least
+      element is required.
+    checked: 2026-12-28
 
 thm:moebius-function-product:
   - decl: [IncidenceAlgebra.mu_prod_mu, IncidenceAlgebra.eulerChar_prod]

@@ -4176,6 +4176,22 @@
    "start": 398,
    "kind": "def"
   },
+  "Archimedean": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Defs",
+   "line": 35,
+   "end": 38,
+   "start": 33,
+   "kind": "class"
+  },
+  "Archimedean.exists_orderAddMonoidHom_real_injective": {
+   "file": "Mathlib/Basic/Real/Embedding.lean",
+   "module": "Mathlib.Basic.Real.Embedding",
+   "line": 239,
+   "end": 247,
+   "start": 239,
+   "kind": "theorem"
+  },
   "ArchimedeanClass.FiniteElement": {
    "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
    "module": "Mathlib.Algebra.Order.Ring.StandardPart",
@@ -22931,6 +22947,14 @@
    "start": 143,
    "kind": "def"
   },
+  "CommGroup.toDistribLattice": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 122,
+   "end": 131,
+   "start": 118,
+   "kind": "def"
+  },
   "CommRing.orzechProperty": {
    "file": "Mathlib/RingTheory/FiniteType.lean",
    "module": "Mathlib.RingTheory.FiniteType",
@@ -37359,6 +37383,14 @@
    "start": 288,
    "kind": "theorem"
   },
+  "FiniteMulArchimedeanClass": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Class.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Class",
+   "line": 719,
+   "end": 719,
+   "start": 702,
+   "kind": "abbrev"
+  },
   "Finpartition": {
    "file": "Mathlib/Order/Partition/Finpartition.lean",
    "module": "Mathlib.Order.Partition.Finpartition",
@@ -46967,6 +46999,14 @@
    "end": 904,
    "start": 889,
    "kind": "instance"
+  },
+  "HahnSeries.lt_iff": {
+   "file": "Mathlib/RingTheory/HahnSeries/Lex.lean",
+   "module": "Mathlib.RingTheory.HahnSeries.Lex",
+   "line": 43,
+   "end": 45,
+   "start": 43,
+   "kind": "theorem"
   },
   "HarmonicAt.analyticAt": {
    "file": "Mathlib/Analysis/Complex/Harmonic/Analytic.lean",
@@ -59905,6 +59945,54 @@
    "start": 230,
    "kind": "class"
   },
+  "IsOrderedMonoid": {
+   "file": "Mathlib/Algebra/Order/Monoid/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Defs",
+   "line": 36,
+   "end": 39,
+   "start": 34,
+   "kind": "class"
+  },
+  "IsOrderedMonoid.ofSubmonoid": {
+   "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Group.Cone",
+   "line": 56,
+   "end": 60,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "IsOrderedRing": {
+   "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Defs",
+   "line": 64,
+   "end": 65,
+   "start": 62,
+   "kind": "class"
+  },
+  "IsOrderedRing.ofSubsemiring": {
+   "file": "Mathlib/Algebra/Order/Ring/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Cone",
+   "line": 33,
+   "end": 39,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "IsOrderedRing.toCharZero": {
+   "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Defs",
+   "line": 185,
+   "end": 185,
+   "start": 183,
+   "kind": "theorem"
+  },
+  "IsOrderedRing.toIsStrictOrderedRing": {
+   "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Defs",
+   "line": 107,
+   "end": 110,
+   "start": 106,
+   "kind": "instance"
+  },
   "IsPGroup": {
    "file": "Mathlib/GroupTheory/PGroup.lean",
    "module": "Mathlib.GroupTheory.PGroup",
@@ -61698,6 +61786,14 @@
    "end": 330,
    "start": 324,
    "kind": "theorem"
+  },
+  "IsStrictOrderedRing.noZeroDivisors": {
+   "file": "Mathlib/Algebra/Order/Ring/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Defs",
+   "line": 141,
+   "end": 146,
+   "start": 140,
+   "kind": "instance"
   },
   "IsStrictlyPositive.of_le": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
@@ -67489,6 +67585,14 @@
    "end": 48,
    "start": 44,
    "kind": "theorem"
+  },
+  "LinearOrder.ofSubmonoid": {
+   "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Group.Cone",
+   "line": 67,
+   "end": 71,
+   "start": 62,
+   "kind": "def"
   },
   "LinearOrder.toBiheytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -89683,6 +89787,22 @@
    "start": 563,
    "kind": "def"
   },
+  "MulArchimedean": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Defs",
+   "line": 43,
+   "end": 46,
+   "start": 40,
+   "kind": "class"
+  },
+  "MulArchimedean.comap": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+   "line": 45,
+   "end": 50,
+   "start": 44,
+   "kind": "lemma"
+  },
   "MulArchimedeanClass.mulArchimedean_of_mk_eq_mk": {
    "file": "Mathlib/Algebra/Order/Archimedean/Class.lean",
    "module": "Mathlib.Algebra.Order.Archimedean.Class",
@@ -89811,6 +89931,22 @@
    "start": 307,
    "kind": "lemma"
   },
+  "MulLeftMono": {
+   "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Defs",
+   "line": 130,
+   "end": 131,
+   "start": 125,
+   "kind": "abbrev"
+  },
+  "MulLeftStrictMono": {
+   "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Defs",
+   "line": 164,
+   "end": 165,
+   "start": 159,
+   "kind": "abbrev"
+  },
   "MulOpposite.invariantBasisNumber_iff": {
    "file": "Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.InvariantBasisNumber",
@@ -89826,6 +89962,22 @@
    "end": 67,
    "start": 56,
    "kind": "theorem"
+  },
+  "MulRightMono": {
+   "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Defs",
+   "line": 138,
+   "end": 139,
+   "start": 133,
+   "kind": "abbrev"
+  },
+  "MulRightStrictMono": {
+   "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Defs.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Defs",
+   "line": 172,
+   "end": 173,
+   "start": 167,
+   "kind": "abbrev"
   },
   "MultilinearMap": {
    "file": "Mathlib/LinearAlgebra/Multilinear/Basic.lean",
@@ -95214,6 +95366,22 @@
    "start": 217,
    "kind": "lemma"
   },
+  "OrderRingHom.subsingleton": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Hom.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Hom",
+   "line": 30,
+   "end": 42,
+   "start": 28,
+   "kind": "instance"
+  },
+  "OrderRingIso.eq_refl": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Hom.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Hom",
+   "line": 59,
+   "end": 60,
+   "start": 59,
+   "kind": "theorem"
+  },
   "OrderTopology": {
    "file": "Mathlib/Topology/Order/Basic.lean",
    "module": "Mathlib.Topology.Order.Basic",
@@ -99006,6 +99174,22 @@
    "end": 70,
    "start": 60,
    "kind": "lemma"
+  },
+  "PartialOrder.ofSubmonoid": {
+   "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Group.Cone",
+   "line": 39,
+   "end": 44,
+   "start": 36,
+   "kind": "def"
+  },
+  "PartialOrder.ofSubmonoid_le_iff": {
+   "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Group.Cone",
+   "line": 48,
+   "end": 49,
+   "start": 47,
+   "kind": "theorem"
   },
   "PartitionOfUnity": {
    "file": "Mathlib/Topology/PartitionOfUnity.lean",
@@ -109935,6 +110119,14 @@
    "start": 939,
    "kind": "theorem"
   },
+  "Real.instArchimedean": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Real/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+   "line": 30,
+   "end": 34,
+   "start": 30,
+   "kind": "instance"
+  },
   "Real.instCompleteSpace": {
    "file": "Mathlib/Topology/UniformSpace/Real.lean",
    "module": "Mathlib.Topology.UniformSpace.Real",
@@ -110038,6 +110230,14 @@
    "end": 483,
    "start": 476,
    "kind": "theorem"
+  },
+  "Real.nonemptyOrderRingHom": {
+   "file": "Mathlib/Algebra/Order/Archimedean/Real/Hom.lean",
+   "module": "Mathlib.Algebra.Order.Archimedean.Real.Hom",
+   "line": 32,
+   "end": 34,
+   "start": 30,
+   "kind": "instance"
   },
   "Real.nonempty_algEquiv_or": {
    "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
@@ -123473,6 +123673,22 @@
    "start": 90,
    "kind": "structure"
   },
+  "Submonoid.IsMulPointed.oneLE": {
+   "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Group.Cone",
+   "line": 27,
+   "end": 28,
+   "start": 26,
+   "kind": "theorem"
+  },
+  "Submonoid.IsMulSpanning.oneLE": {
+   "file": "Mathlib/Algebra/Order/Group/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Group.Cone",
+   "line": 31,
+   "end": 32,
+   "start": 30,
+   "kind": "theorem"
+  },
   "Submonoid.isOpen_units": {
    "file": "Mathlib/Topology/Algebra/Group/Units.lean",
    "module": "Mathlib.Topology.Algebra.Group.Units",
@@ -123480,6 +123696,14 @@
    "end": 35,
    "start": 29,
    "kind": "lemma"
+  },
+  "Submonoid.oneLE": {
+   "file": "Mathlib/Algebra/Order/Monoid/Submonoid.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Submonoid",
+   "line": 69,
+   "end": 72,
+   "start": 67,
+   "kind": "def"
   },
   "Submonoid.units_isCompact": {
    "file": "Mathlib/Topology/Algebra/Group/Units.lean",
@@ -123568,6 +123792,22 @@
    "end": 496,
    "start": 492,
    "kind": "def"
+  },
+  "Subsemiring.IsPointed.nonneg": {
+   "file": "Mathlib/Algebra/Order/Ring/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Cone",
+   "line": 25,
+   "end": 26,
+   "start": 25,
+   "kind": "theorem"
+  },
+  "Subsemiring.IsSpanning.nonneg": {
+   "file": "Mathlib/Algebra/Order/Ring/Cone.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Cone",
+   "line": 28,
+   "end": 29,
+   "start": 28,
+   "kind": "theorem"
   },
   "Subspace.dualAnnihilator_dualCoannihilator_eq": {
    "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
@@ -144073,6 +144313,14 @@
    "start": 671,
    "kind": "theorem"
   },
+  "exists_pow_lt_of_one_lt": {
+   "file": "Mathlib/Algebra/Order/Group/DenselyOrdered.lean",
+   "module": "Mathlib.Algebra.Order.Group.DenselyOrdered",
+   "line": 112,
+   "end": 122,
+   "start": 111,
+   "kind": "theorem"
+  },
   "exists_prime_orderOf_dvd_card'": {
    "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
    "module": "Mathlib.GroupTheory.Perm.Cycle.Type",
@@ -146176,6 +146424,14 @@
    "start": 227,
    "kind": "theorem"
   },
+  "inf_mul": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 64,
+   "end": 66,
+   "start": 63,
+   "kind": "lemma"
+  },
   "inf_mul_sup": {
    "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
    "module": "Mathlib.Algebra.Order.Group.Lattice",
@@ -147011,6 +147267,30 @@
    "end": 1093,
    "start": 1064,
    "kind": "theorem"
+  },
+  "inv_inf": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 83,
+   "end": 83,
+   "start": 83,
+   "kind": "lemma"
+  },
+  "inv_le_inv_iff": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Basic",
+   "line": 228,
+   "end": 230,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "inv_sup": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 81,
+   "end": 81,
+   "start": 81,
+   "kind": "lemma"
   },
   "invariantBasisNumber_iff_matrix": {
    "file": "Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean",
@@ -148144,6 +148424,14 @@
    "start": 33,
    "kind": "theorem"
   },
+  "isGLB_inv'": {
+   "file": "Mathlib/Algebra/Order/Group/Pointwise/Bounds.lean",
+   "module": "Mathlib.Algebra.Order.Group.Pointwise.Bounds",
+   "line": 110,
+   "end": 111,
+   "start": 109,
+   "kind": "theorem"
+  },
   "isGenericPoint_iff_specializes": {
    "file": "Mathlib/Topology/Sober.lean",
    "module": "Mathlib.Topology.Sober",
@@ -148345,6 +148633,14 @@
    "line": 102,
    "end": 104,
    "start": 101,
+   "kind": "theorem"
+  },
+  "isLUB_inv'": {
+   "file": "Mathlib/Algebra/Order/Group/Pointwise/Bounds.lean",
+   "module": "Mathlib.Algebra.Order.Group.Pointwise.Bounds",
+   "line": 98,
+   "end": 99,
+   "start": 97,
    "kind": "theorem"
   },
   "isLUB_of_mem_closure": {
@@ -151908,6 +152204,14 @@
    "start": 45,
    "kind": "def"
   },
+  "mul_inf": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 59,
+   "end": 61,
+   "start": 58,
+   "kind": "lemma"
+  },
   "mul_kstar_le_self": {
    "file": "Mathlib/Algebra/Order/Kleene.lean",
    "module": "Mathlib.Algebra.Order.Kleene",
@@ -151915,6 +152219,62 @@
    "end": 182,
    "start": 181,
    "kind": "theorem"
+  },
+  "mul_lt_mul_of_lt_of_lt": {
+   "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Basic",
+   "line": 148,
+   "end": 150,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "mul_nonneg": {
+   "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+   "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+   "line": 70,
+   "end": 70,
+   "start": 70,
+   "kind": "alias"
+  },
+  "mul_nonneg_of_nonpos_of_nonpos": {
+   "file": "Mathlib/Algebra/Order/Ring/Unbundled/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Unbundled.Basic",
+   "line": 84,
+   "end": 87,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "mul_nonpos_of_nonneg_of_nonpos": {
+   "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+   "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+   "line": 72,
+   "end": 73,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "mul_nonpos_of_nonpos_of_nonneg": {
+   "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+   "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+   "line": 79,
+   "end": 80,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "mul_self_nonneg": {
+   "file": "Mathlib/Algebra/Order/Ring/Unbundled/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Unbundled.Basic",
+   "line": 630,
+   "end": 631,
+   "start": 630,
+   "kind": "lemma"
+  },
+  "mul_sup": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 49,
+   "end": 51,
+   "start": 47,
+   "kind": "lemma"
   },
   "multilinearCurryLeftEquiv": {
    "file": "Mathlib/LinearAlgebra/Multilinear/Curry.lean",
@@ -152864,6 +153224,14 @@
    "start": 24,
    "kind": "def"
   },
+  "one_le_mabs": {
+   "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
+   "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+   "line": 107,
+   "end": 110,
+   "start": 107,
+   "kind": "lemma"
+  },
   "orderBornology": {
    "file": "Mathlib/Topology/Order/Bornology.lean",
    "module": "Mathlib.Topology.Order.Bornology",
@@ -153216,6 +153584,14 @@
    "start": 48,
    "kind": "theorem"
   },
+  "pos_iff_pos_of_mul_pos": {
+   "file": "Mathlib/Algebra/Order/GroupWithZero/Basic.lean",
+   "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+   "line": 88,
+   "end": 90,
+   "start": 88,
+   "kind": "theorem"
+  },
   "pow_card_eq_one'": {
    "file": "Mathlib/GroupTheory/OrderOfElement.lean",
    "module": "Mathlib.GroupTheory.OrderOfElement",
@@ -153231,6 +153607,22 @@
    "end": 610,
    "start": 604,
    "kind": "theorem"
+  },
+  "pow_left_strictMono": {
+   "file": "Mathlib/Algebra/Order/Monoid/Unbundled/Pow.lean",
+   "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Pow",
+   "line": 149,
+   "end": 149,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "pow_two_semiclosed": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 95,
+   "end": 100,
+   "start": 91,
+   "kind": "lemma"
   },
   "preCantorSet": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -155535,6 +155927,14 @@
    "end": 283,
    "start": 279,
    "kind": "theorem"
+  },
+  "sup_mul": {
+   "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
+   "module": "Mathlib.Algebra.Order.Group.Lattice",
+   "line": 54,
+   "end": 56,
+   "start": 53,
+   "kind": "lemma"
   },
   "supportDiscreteWithin_iff_locallyFiniteWithin": {
    "file": "Mathlib/Topology/LocallyFinsupp.lean",
