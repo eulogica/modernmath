@@ -39,7 +39,7 @@ keep it.
   cohomology sequence, the normalised chain complexes of simplicial objects, the Dold–Kan
   correspondence, the homotopy category of complexes with its mapping cones,
   complexes of morphisms, truncations, triangulated categories, derived categories,
-  derived functors, and Ext groups.
+  derived functors, Ext groups, tensor products of complexes, and spectral sequences.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal
   categories.
 * [18Nxx Higher categories and homotopical algebra](https://modernmath.com/msc/18Nxx/):

@@ -223,6 +223,7 @@ stem	primary	secondary	note
 13-commutative-algebra/07-krull-dimension-and-height	13C15		prime chains and the Krull height theorems
 13-commutative-algebra/08-faithfully-flat-modules	13C11		criteria for flatness and faithful flatness
 13-commutative-algebra/11-torsion-and-rank-of-modules	13C12	13G05 13B30	integral domains (13G05); localisation (13B30)
+13-commutative-algebra/101-local-cohomology	13D45	13C15 18G15	power torsion, regular sequences (13C15), and Ext modules (18G15)
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/12-modules-over-principal-ideal-domains	13F10	13C10 15A21 20K25	projective and free modules (13C10); canonical forms (15A21); direct sums of abelian groups (20K25)
@@ -350,6 +351,8 @@ stem	primary	secondary	note
 18-category-theory/107-derived-categories	18G80	18G35	localisation at quasi-isomorphisms, triangulated structure, truncations, bounded derived categories
 18-category-theory/108-k-injective-complexes-and-derived-functors	18G80	18G05 18G10	K-injective resolutions, factorisations and liftings, right derived functors
 18-category-theory/109-ext-groups	18G15	18G80 18G05	Ext in abelian categories, classification of extensions, long exact sequences
+18-category-theory/110-total-complexes	18G35	18G15 18M05	double complexes, tensor products of complexes, balance of Tor, and the Künneth formula
+18-category-theory/111-spectral-sequences	18G40	18G10 18G80	spectral objects, filtered complexes, double complexes, and composites of derived functors
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
 18-category-theory/48-model-categories	18N40	18A32 55U35	model structures and their factorisation systems (18A32); abstract homotopy theory (55U35)
 18-category-theory/49-homotopies-in-model-categories	18N40	55U35	cylinder and path objects; the theorem of Whitehead in model categories
