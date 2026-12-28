@@ -29,8 +29,9 @@ in it. Permanent tags assigned in this area begin with X.
   spectral sequences in algebraic topology, among them the Serre spectral sequence, the
   Adams spectral sequence, and the Eilenberg–Moore spectral sequence.
 * [55Uxx Applied homological algebra and category theory in algebraic topology](https://modernmath.com/msc/55Uxx/):
-  the simplex category with its simplicial operators, and nondegenerate simplices and
-  skeleta of simplicial sets.
+  the simplex category with its simplicial operators, nondegenerate simplices and skeleta,
+  boundaries and horns, products and function complexes of simplicial sets, nerves and
+  homotopy categories, and the geometric realisation.
 
 The page on homotopy groups contains the notions that the
 other pages use. The
