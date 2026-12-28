@@ -1,57 +1,61 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving actions, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving and ergodic maps, Poincaré recurrence, measure-preserving actions, flows and semiflows, omega-limit sets, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
 # Dynamical systems and ergodic theory
 
-This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat the classification of
-measure-preserving actions, in the sub-area 37Axx Ergodic theory, and, in the
-sub-area 37Bxx Topological dynamics, the topological dynamics of topological
-groups, with an emphasis on universal minimal flows, and the topological entropy
-of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, the
-fixed points and periodic points of maps. Permanent tags assigned in this area
-begin with G; items that already had a tag keep it.
+This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the Mathematics
+Subject Classification. Its pages are grouped by the sub-areas of MSC2020 that hold
+their primary codes. Each sub-area below links to its page in the
+[tree of ModernMath](https://modernmath.com/msc/37-XX/), with its subjects and the pages
+in it. Permanent tags assigned in this area begin with G; items that already had a tag
+keep it.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the [tree of ModernMath](https://modernmath.com/msc/37-XX/) shows the area with
-its sub-areas and subjects. *37Axx Ergodic theory* treats the
-[classification of measure-preserving actions](#sec-measure-preserving-classification)
-up to conjugacy and orbit equivalence, measured by Borel reducibility. *37Bxx Topological dynamics* introduces
-[flows](#sec-flows), [minimal flows](#sec-minimal),
-[the greatest ambit](#sec-ambit), [the universal minimal flow](#sec-umf),
-[extremely amenable groups](#sec-ea), whose universal minimal flow is a point,
-and [Veech's theorem](#sec-veech) for locally compact groups. It turns to
-natural examples of extremely amenable groups, from concentration of measure
-in [the Gromov–Milman theorem](#sec-gromov-milman) and from
-[Pestov's theorems](#sec-pestov) on groups of homeomorphisms and
-automorphisms, continues with
-[the universal minimal flow of $S_\infty$](#sec-glasner-weiss), and treats
-[the Kechris–Pestov–Todorcevic correspondence](#sec-kpt) between extreme
-amenability and structural Ramsey theory. It describes the
-[metrizable universal minimal flows](#sec-metrizable) of Polish groups,
-computes universal minimal flows by [order expansions](#sec-kpt-umf) and by
-[maximal chains](#sec-maximal-chains), studies those of the homeomorphism
-groups of [zero-dimensional spaces](#sec-zero-dim) and of
-[continua](#sec-continua), and treats
-[the semigroup structure of the greatest ambit](#sec-semigroup) and
-[discrete groups](#sec-discrete). It ends with groups from analysis and
-operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue),
-[groups of continuous maps](#sec-maps-transformations),
-[automorphism groups of C\*-algebras](#sec-operator-algebras), and
-[inductive limits of compact Lie groups](#sec-inductive-limits), and closes
-with the Borel complexity of
-[topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
-[the topological entropy of maps of uniform spaces](#sec-topological-entropy), followed by the universal minimal
-flows of [groups of measurable maps and of measure-space transformations](#sec-measurable-umf)
-and of [wreath products](#sec-wreath-umf).
-Three more pages treat the
-[fixed points of elements of finite order](#sec-torsion-fixed-points) in flows, with groups that have no free
-action on a compact space, minimal flows with [meagre orbits](#sec-meagre-orbits) and what they say on the
-universal minimal flow, and [topological and Bohr recurrence](#sec-bohr-recurrence) of sets of integers.
-*37Cxx Smooth dynamical systems: general theory* treats the
-[fixed points and periodic points of maps of sets](#sec-periodic-points).
+* [37Axx Ergodic theory](https://modernmath.com/msc/37Axx/): measure-preserving,
+  conservative, and ergodic maps, Poincaré recurrence, and the classification of
+  measure-preserving actions up to conjugacy and orbit equivalence.
+* [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets of maps
+  and flows, flows of topological groups and minimal flows, the greatest ambit and the
+  universal minimal flow, extreme amenability, the Kechris–Pestov–Todorcevic
+  correspondence, universal minimal flows of many groups, subshifts and strong shift
+  equivalence, tilings of lattice actions, asymptotic dimension, recurrence, and
+  topological entropy.
+* [37Cxx Smooth dynamical systems: general theory](https://modernmath.com/msc/37Cxx/):
+  flows and semiflows on topological spaces, and fixed points and periodic points of
+  maps.
+* [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
+  hyperbolic sets, invariant manifolds, uniformly, nonuniformly, and partially
+  hyperbolic systems, thermodynamic formalism, geodesic flows, and strange attractors.
+* [37Exx Low-dimensional dynamical systems](https://modernmath.com/msc/37Exx/): maps of
+  the interval, the circle, and trees, periodic orbits, renormalization, homeomorphisms
+  and flows of surfaces, twist maps, and rotation numbers.
+* [37Fxx Dynamical systems over complex numbers](https://modernmath.com/msc/37Fxx/): the
+  iteration of polynomials and rational maps, Fatou and Julia sets, the Mandelbrot set,
+  renormalization, quasiconformal methods, and Kleinian groups as dynamical systems.
+* [37Gxx Local and nonlocal bifurcation theory for dynamical systems](https://modernmath.com/msc/37Gxx/):
+  normal forms, bifurcations of singular points, limit cycles, and attractors, and
+  symmetries.
+* [37Hxx Random dynamical systems](https://modernmath.com/msc/37Hxx/): generation,
+  random iteration, Lyapunov exponents, bifurcation, and stability.
+* [37Jxx Dynamical aspects of finite-dimensional Hamiltonian and Lagrangian systems](https://modernmath.com/msc/37Jxx/):
+  symplectic maps, fixed and periodic points, bifurcation, stability, complete
+  integrability and obstructions to it, and relations with algebra and geometry.
+* [37Kxx Dynamical system aspects of infinite-dimensional Hamiltonian and Lagrangian systems](https://modernmath.com/msc/37Kxx/):
+  integrable hierarchies, inverse scattering, solitons, and relations with algebraic
+  geometry and Lie algebras.
+* [37Lxx Infinite-dimensional dissipative dynamical systems](https://modernmath.com/msc/37Lxx/):
+  nonlinear semigroups, bifurcation, stability, inertial manifolds, attractors and their
+  dimensions, invariant measures, and lattice dynamics.
+* [37Mxx Approximation methods and numerical treatment of dynamical systems](https://modernmath.com/msc/37Mxx/):
+  simulation, time series, integrators, and the computation of bifurcations, invariant
+  manifolds, attractors, and entropy.
+* [37Nxx Applications of dynamical systems](https://modernmath.com/msc/37Nxx/):
+  applications of dynamical systems in mechanics, physics, meteorology, biology,
+  numerical analysis, control, and economics.
+* [37Pxx Arithmetic and non-Archimedean dynamical systems](https://modernmath.com/msc/37Pxx/):
+  iteration of rational and analytic maps over number fields, local fields, and finite
+  fields, height functions, periodic points, and Berkovich spaces.
 
 Many of the groups studied here are Polish groups, the subject of pages of
 the area [Topological groups, Lie groups](#sec-about-topological-groups),
@@ -72,8 +76,14 @@ area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#s
 [Algebraic topology](#sec-about-algebraic-topology).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except on the pages about topological entropy and on fixed points and periodic
-points, which say so. Actions
+except on the pages about topological entropy, on flows and semiflows, on omega-limit sets, and
+on fixed points and periodic points, which say so. A flow is a continuous action of a topological
+group on a compact space ({prf:ref}`def-flow`); on the pages about flows and semiflows and about
+omega-limit sets it is, more generally, a continuous action of a topological monoid of times
+on a topological space ({prf:ref}`def-topological-flow`). Measures, measurable maps, and the words almost everywhere are
+those of the area [Measure and integration](#sec-about-measure-and-integration);
+the pages on single maps fix the rest of their notation on the page on
+[measure-preserving maps](#sec-measure-preserving-maps). Actions
 are left actions. Which uniform structure of a group is called left and which right is
 a matter of convention; the names used here are fixed in {prf:ref}`def-ruc`.
 
@@ -104,7 +114,10 @@ results in 2005 by a correspondence with structural Ramsey theory {cite:p}`KPT20
 Melleray, and Tsankov proved in 2017 that a metrizable universal minimal flow of a Polish group
 has a comeagre orbit {cite:p}`BYMT2017`.
 
-In ergodic theory Halmos asked in 1956 when two measure-preserving transformations are conjugate
+Ergodic theory grew out of mechanics as well. Poincaré proved the recurrence theorem in 1890, for
+solutions of differential equations that preserve a volume (§ 8, pp. 69–73 of {cite}`Poincare1890TroisCorps`), and
+Birkhoff and Smith introduced ergodic transformations in 1928, under the name metrically transitive
+(p. 365 of {cite}`BirkhoffSmith1928`). Halmos asked in 1956 when two measure-preserving transformations are conjugate
 {cite:p}`Halmos1956`. Foreman, Rudolph, and Weiss showed in 2011 that conjugacy of ergodic
 transformations is not Borel {cite:p}`ForemanRudolphWeiss2011`. The coarser relation of orbit
 equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy was defined in

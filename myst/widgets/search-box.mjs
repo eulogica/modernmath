@@ -1,7 +1,7 @@
 // The search box of ModernMath on the front page of the MyST site; the menu of every
 // page links to the search page, /search/. The box loads /search/search.js, the search
 // that every view of ModernMath shares (written by latex/tools/search.py); without it,
-// the box sends its query to the search page. myst/tools/site_map.py puts this widget
+// the box opens the search page without sending the words to the host. myst/tools/site_map.py puts this widget
 // where the line "% search-of-modernmath" stands in index.md.
 
 const SITE = "https://modernmath.com";
@@ -17,11 +17,17 @@ export default {
     form.className = "mm-search mm-search-front";
     form.action = SITE + "/search/";
     form.setAttribute("role", "search");
-    form.innerHTML = `<style>${CSS}</style><input type="search" name="q" ` +
+    form.innerHTML = `<style>${CSS}</style><input type="search" ` +
       `placeholder="Search ModernMath: a title, a tag, Theorem 18A40.1.3, a page, an area, 46B20… (/)" ` +
       `aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">`;
     el.appendChild(form);
     const input = form.querySelector("input");
+    form.addEventListener("submit", (event) => {
+      if (window.MMSearch && input.dataset.mmSearch) return;
+      event.preventDefault();
+      const query = input.value.trim();
+      location.href = form.action + (query ? "#q=" + encodeURIComponent(query) : "");
+    });
     if (window.MMSearch) { window.MMSearch.attach(input, {}); return; }
     if (!document.getElementById("mm-search-script")) {
       const s = document.createElement("script");

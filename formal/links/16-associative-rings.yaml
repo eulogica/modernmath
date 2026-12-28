@@ -468,6 +468,13 @@ def:central-simple:
     checked: 2026-12-25
 
 thm:skolem-noether:
+  - decl: [AlgEquiv.eq_linearEquivConjAlgEquiv, LinearEquiv.conjAlgEquiv_ext_iff']
+    match: partial
+    note: >-
+      The case of the algebra of all endomorphisms of a vector space V over k: every isomorphism from End(V) to End(W) is the conjugation
+      by a linear isomorphism from V to W, which is unique up to a unit of k. V may have infinite dimension. This gives the statement on
+      the automorphisms of Mₙ(k), in terms of linear maps. Other central simple algebras are not covered.
+    checked: 2026-12-27
   - decl: [TauCeti.exists_unit_conj_of_algEquiv, TauCeti.skolemNoether, Matrix.ProjGenLinGroup.innerAut_bijective]
     source: tauceti
     match: partial
@@ -616,6 +623,28 @@ prop:regular-j-semisimple:
       statement, and that the endomorphism ring of an infinite-dimensional
       vector space is not semisimple, are not among these declarations.
     checked: 2026-12-25
+
+ex:radicals:
+  - decl: [TwoSidedIdeal.jacobson_matrix, TwoSidedIdeal.matrix_jacobson_bot,
+      Ring.jacobson_polynomial_eq_bot_of_jacobson_eq_bot]
+    match: partial
+    note: >-
+      The second declaration is (3), and the first one is the same statement for the
+      radical of any two-sided ideal in the place of the ideal 0. By the last one,
+      the polynomial ring in one variable over a J-semisimple commutative ring is
+      J-semisimple. If we apply it several times, we get (4) for polynomial rings in
+      finitely many variables over a field. The other rings of (4), and the
+      statements (1) and (2), are not among these declarations.
+    checked: 2026-12-27
+  - decl: TauCeti.Ring.jacobson_eq_bot_of_infinite_setOf_isMaximal
+    source: tauceti
+    match: partial
+    note: >-
+      A commutative Noetherian ring with infinitely many maximal ideals is
+      J-semisimple if every nonzero prime ideal is maximal. The ring ℤ has these
+      properties, which is the first statement of (1). The statement on simple rings
+      was not found in the two libraries.
+    checked: 2026-12-27
 
 prop:algebraic-radical:
   - decl: [IsAlgebraic.exists_isIdempotentElem_aeval_mul_ne_zero, Submodule.le_jacobson_iff_forall_isIdempotentElem_eq_zero_of_isAlgebraic, TauCeti.Ring.mem_jacobson_of_forall_isNilpotent_mul]

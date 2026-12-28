@@ -32,14 +32,13 @@ def stem_of(file):
 
 
 def intro_of(area):
-    """The introduction of an area: its own page or, if the area opens its page in the tree of
-    ModernMath, the first line under it."""
-    return area["file"] if "file" in area else area["children"][0]["file"]
+    """The introduction of an area, the first line under it."""
+    return area["children"][0]["file"]
 
 
 def groups_of(area):
     """The sub-areas of an area."""
-    return [n for n in area.get("children", []) if "file" not in n]
+    return area["children"][1:]
 
 
 class MenuTest(unittest.TestCase):
@@ -75,28 +74,24 @@ class MenuTest(unittest.TestCase):
         self.assertEqual([intro_of(a) for a in self.areas],
                          [layout.myst_rel(s)[len("myst/"):] for s in intros])
 
-    def test_an_area_opens_its_introduction_or_its_page_in_the_tree(self):
-        opened = {}
+    def test_an_area_opens_its_page_in_the_tree_with_its_introduction_first_under_it(self):
         for area in self.areas:
             part = intro_of(area).split("/")[0]
-            if "url" in area:
-                opened[f"{part[:2]}-XX"] = area["url"]
-                self.assertEqual(area["title"], layout.PART_TITLE[part])
-                self.assertEqual(area["children"][0], {"title": "Introduction", "file": f"{part}/index.md"})
-        self.assertEqual(opened, {c: f"https://modernmath.com/msc/{c}/" for c in pages.AREA_LAYOUT})
+            self.assertEqual((area["title"], area["url"]),
+                             (layout.PART_TITLE[part], f"https://modernmath.com/msc/{part[:2]}-XX/"))
+            self.assertEqual(area["children"][0], {"title": "Introduction", "file": f"{part}/index.md"})
 
-    def test_the_sub_areas_of_such_an_area_are_all_there_and_open_their_pages(self):
+    def test_the_sub_areas_of_an_area_are_all_there_and_open_their_pages(self):
         for area in self.areas:
-            code = f"{intro_of(area)[:2]}-XX"
-            groups = groups_of(area)
-            if "url" in area:
-                self.assertEqual([(g["title"], g["url"]) for g in groups],
-                                 [(pages.class_title(self.tree, c), f"https://modernmath.com/msc/{c}/")
-                                  for c in self.tree.children[code]])
-                for group, c in zip(groups, self.tree.children[code]):
-                    self.assertEqual("children" in group, bool(self.tree.entries_under(c)), c)
-            else:
-                self.assertFalse([g for g in groups if "url" in g])
+            codes, groups = self.tree.children[f"{intro_of(area)[:2]}-XX"], groups_of(area)
+            self.assertEqual([(g["title"], g["url"]) for g in groups],
+                             [(pages.class_title(self.tree, c), f"https://modernmath.com/msc/{c}/") for c in codes])
+            for group, c in zip(groups, codes):
+                self.assertEqual("children" in group, bool(self.tree.entries_under(c)), c)
+
+    def test_the_strands_of_the_sources_have_the_titles_of_the_sub_areas(self):
+        for stem, title in layout.strands():
+            self.assertEqual(title, pages.class_title(self.tree, title.split()[0]), stem)
 
     def test_a_sub_area_lists_every_subject_of_msc2020_under_it_in_order(self):
         for area in self.areas:

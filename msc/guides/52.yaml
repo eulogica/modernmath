@@ -1,0 +1,63 @@
+# The reading guides of the area 52-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+52-XX:
+  title: Convex and discrete geometry
+  topics: convex sets, Helly's theorem, and Jensen's inequality
+  description: >-
+    Convex geometry in ModernMath: convex sets and hulls, the theorems of Carathéodory, Radon,
+    and Helly, convex functions, and Jensen's inequality.
+  about:
+    - >-
+      A subset of a real vector space is
+      [convex](52-convex-and-discrete-geometry/01-convex-sets) if it contains the segment
+      between any two of its points. The theorems of
+      [Carathéodory, Radon, and Helly](52-convex-and-discrete-geometry/02-caratheodory-radon-helly)
+      describe how convex sets depend on the dimension of the space, and a
+      [convex function](52-convex-and-discrete-geometry/03-convex-functions) is one whose
+      graph lies on or below its chords.
+52Axx:
+  title: General convexity
+  topics: convex sets, Helly's theorem, and convex functions
+  description: >-
+    General convexity: convex sets and hulls, the theorems of Carathéodory, Radon, and Helly,
+    and convex functions with Jensen's inequality.
+  about:
+    - >-
+      Intersections of [convex sets](52-convex-and-discrete-geometry/01-convex-sets) are
+      convex, so every set has a convex hull, the smallest convex set that contains it. By
+      [Carathéodory's theorem](52-convex-and-discrete-geometry/02-caratheodory-radon-helly)
+      every point of the convex hull of a set in a space of dimension \(d\) is a convex
+      combination of at most \(d+1\) points of the set.
+    - >-
+      At a point of a segment the value of a
+      [convex function](52-convex-and-discrete-geometry/03-convex-functions) is at most the
+      corresponding mean of its values at the end points, and Jensen's inequality extends this
+      to other means. A [convex space](52-convex-and-discrete-geometry/04-convex-spaces) is a
+      set whose points have such means, with the usual rules for them; no ambient vector space
+      is given, and there may be none. The other three pages build on the page on convex sets.
+    - >-
+      This sub-area is also for convex bodies in two, three, and more dimensions, random
+      convex sets, the asymptotic theory of convex bodies, mixed volumes, and inequalities.
+52Bxx:
+  title: Polytopes and polyhedra
+  topics: MSC2020 subjects
+  description: >-
+    Polytopes and polyhedra: the sub-area 52Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for polytopes and polyhedra: faces, symmetries, and diagrams, lattice
+      polytopes, shellability, dissections and valuations, and isoperimetric problems.
+52Cxx:
+  title: Discrete geometry
+  topics: MSC2020 subjects
+  description: >-
+    Discrete geometry: the sub-area 52Cxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for discrete geometry: lattices and convex bodies, packings and
+      coverings, tilings and quasicrystals, rigidity, circle packings, arrangements, and
+      oriented matroids.
+    - >-
+      [Tilings](05-combinatorics/52-tiles-and-tilings) in a discrete setting are treated in
+      the area [Combinatorics](05-XX), and
+      [lattice points in convex sets](11-number-theory/29-lattice-points-in-convex-sets) in
+      the area [Number theory](11-XX).

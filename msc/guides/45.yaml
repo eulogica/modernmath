@@ -1,0 +1,157 @@
+# The reading guides of the area 45-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
+45-XX:
+  title: Integral equations
+  topics: Fredholm, Volterra, and nonlinear integral equations
+  description: >-
+    Integral equations: linear, Fredholm, Volterra, singular, and nonlinear integral
+    equations, and integral operators: the area 45-XX of MSC2020.
+  about:
+    - >-
+      In an integral equation the unknown function stands under an integral. This area is for
+      the linear equations, among them those named after Fredholm and Volterra, for singular
+      and nonlinear equations, and for integro-differential equations. It is also for the
+      approximation and the qualitative behaviour of the solutions, for abstract and random
+      integral equations, and for integral operators.
+    - >-
+      [Compact operators and the Fredholm alternative](47-operator-theory/03-compact-operators)
+      are treated in the area [Operator theory](47-XX).
+45Axx:
+  title: Linear integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Linear integral equations: the sub-area 45Axx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for linear integral equations.
+45Bxx:
+  title: Fredholm integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Fredholm integral equations: the sub-area 45Bxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Fredholm integral equations.
+45Cxx:
+  title: Eigenvalue problems for integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Eigenvalue problems for integral equations: the sub-area 45Cxx of MSC2020 and its
+    subjects.
+  about:
+    - >-
+      This sub-area is for eigenvalue problems for integral equations.
+45Dxx:
+  title: Volterra integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Volterra integral equations: the sub-area 45Dxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for Volterra integral equations.
+45Exx:
+  title: Singular integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Singular integral equations: the sub-area 45Exx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for singular integral equations: equations with kernels of Cauchy type,
+      and equations of convolution type, such as those of Abel, Toeplitz, and Wiener–Hopf
+      type.
+45Fxx:
+  title: Systems of linear integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Systems of linear integral equations, singular or not, and dual and triple equations: the
+    sub-area 45Fxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for systems of linear integral equations, singular or not, and dual and
+      triple equations.
+45Gxx:
+  title: Nonlinear integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Nonlinear integral equations and systems of them, singular or not: the sub-area 45Gxx of
+    MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for nonlinear integral equations and systems of them, singular or not.
+45Hxx:
+  title: Integral equations with miscellaneous special kernels
+  topics: MSC2020 subjects
+  description: >-
+    Integral equations with special kernels: the sub-area 45Hxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for integral equations with special kernels.
+45Jxx:
+  title: Integro-ordinary differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Integro-ordinary differential equations: the sub-area 45Jxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for integro-ordinary differential equations.
+45Kxx:
+  title: Integro-partial differential equations
+  topics: MSC2020 subjects
+  description: >-
+    Integro-partial differential equations: the sub-area 45Kxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for integro-partial differential equations.
+45Lxx:
+  title: Theoretical approximation of solutions to integral equations
+  topics: MSC2020 subjects
+  description: >-
+    The theoretical approximation of the solutions of integral equations: the sub-area 45Lxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for the theoretical approximation of the solutions of integral
+      equations.
+45Mxx:
+  title: Qualitative behavior of solutions to integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Qualitative behavior of solutions to integral equations: the sub-area 45Mxx of MSC2020 and
+    its subjects.
+  about:
+    - >-
+      This sub-area is for the qualitative behaviour of the solutions of integral equations:
+      asymptotics, stability, and periodic and positive solutions.
+45Nxx:
+  title: Abstract integral equations, integral equations in abstract spaces
+  topics: MSC2020 subjects
+  description: >-
+    Abstract integral equations, and integral equations in abstract spaces: the sub-area 45Nxx
+    of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for abstract integral equations, and integral equations in abstract
+      spaces.
+45Pxx:
+  title: Integral operators
+  topics: MSC2020 subjects
+  description: >-
+    Integral operators: the sub-area 45Pxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for integral operators.
+45Qxx:
+  title: Inverse problems for integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Inverse problems for integral equations: the sub-area 45Qxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for inverse problems for integral equations.
+45Rxx:
+  title: Random integral equations
+  topics: MSC2020 subjects
+  description: >-
+    Random integral equations: the sub-area 45Rxx of MSC2020 and its subjects.
+  about:
+    - >-
+      This sub-area is for random integral equations.

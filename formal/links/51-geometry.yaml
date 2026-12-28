@@ -109,14 +109,16 @@ thm:isometry-group-hyperbolic-plane:
     checked: 2026-12-25
 
 def:elliptic-parabolic-hyperbolic:
-  - decl: [Matrix.IsElliptic, Matrix.IsParabolic, Matrix.IsHyperbolic]
+  - decl: [Matrix.IsElliptic, Matrix.IsParabolic, Matrix.IsHyperbolic, Matrix.discr,
+      Matrix.discr_fin_two]
     match: definition
     note: >-
-      The three types are defined for 2 × 2 matrices by the sign of the
-      discriminant tr² - 4 det of the characteristic polynomial, with the
-      condition that a parabolic matrix is not scalar. Mathlib does not require a
-      positive determinant; a matrix with a negative determinant is hyperbolic there.
-    checked: 2026-12-25
+      The three types are defined for 2 × 2 matrices by the sign of the discriminant
+      of the characteristic polynomial, with the condition that a parabolic matrix
+      is not scalar. By the last declaration the discriminant is tr² - 4 det.
+      Mathlib does not require a positive determinant; a matrix with a negative
+      determinant is hyperbolic there.
+    checked: 2026-12-27
 
 thm:classification-half-plane-isometries:
   - decl: [UpperHalfPlane.isElliptic_of_exists_smul_eq_self, UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt]
@@ -126,6 +128,15 @@ thm:classification-half-plane-isometries:
       that is not scalar and has a fixed point in ℍ is elliptic, and an elliptic matrix
       g has the point fixedPt g as its only fixed point.
     checked: 2026-12-25
+  - decl: [Matrix.GeneralLinearGroup.isParabolic_conj_iff,
+      Matrix.GeneralLinearGroup.isParabolic_iff_of_upperTriangular_of_det]
+    match: partial
+    note: >-
+      One direction of item (2). Conjugate matrices are parabolic at the same time, and an
+      upper triangular matrix with determinant 1 or −1 is parabolic if and only if it is u
+      or −u, where u is the matrix upperRightHom x of z ↦ z + x for some x ≠ 0. That every
+      parabolic matrix is conjugate to an upper triangular one was not found in Mathlib.
+    checked: 2026-12-27
   - decl: [TauCeti.UpperHalfPlane.exists_eq_conj_dilation_of_two_lt_abs_trace]
     source: tauceti
     match: partial
@@ -134,6 +145,24 @@ thm:classification-half-plane-isometries:
       conjugate to the class of the matrix dilation s, which gives z ↦ exp s • z, for
       some s ≠ 0.
     checked: 2026-12-25
+  - decl: [Matrix.ProjectiveSpecialLinearGroup.isParabolic_mk_iff,
+      Matrix.ProjectiveSpecialLinearGroup.isParabolic_iff_exists_conj_upperRightHom,
+      Matrix.ProjectiveSpecialLinearGroup.mk_mul_upperRightHom_mul_inv,
+      TauCeti.UpperHalfPlane.upperRightHom_smul,
+      Matrix.ProjectiveSpecialLinearGroup.exists_rotation_eq_of_smul_I_eq_I,
+      Matrix.SpecialLinearGroup.trace_dilation]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are item (2). A matrix is parabolic if and only if its class in
+      PSL(2, ℝ) is, and this holds if and only if the class is conjugate to a translation
+      z ↦ z + x with x ≠ 0. By the third one, conjugation with a diagonal matrix
+      multiplies x by the square of its first entry. So one can take x = 1 or x = −1,
+      which is not stated. The fifth one is the normal form of item (1) for the matrices
+      that fix I. The general case follows, since SL(2, ℝ) acts transitively on ℍ. The
+      last one, tr (dilation s) = exp (s/2) + exp (−s/2), gives the formula for |tr g| in
+      item (3).
+    checked: 2026-12-27
 
 prop:hyperbolic-displacement:
   - decl: [Matrix.SpecialLinearGroup.cosh_dist_dilation_smul, Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul, Matrix.SpecialLinearGroup.dist_dilation_smul_I, Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self]
@@ -1159,17 +1188,18 @@ prop:cartesian-coordinates:
     checked: 2026-12-26
 
 def:euclidean-lines:
-  - decl: [AffineSubspace, AffineSubspace.direction, AffineSubspace.SSameSide, AffineSubspace.SOppSide, affineSegment, Wbtw, Sbtw, midpoint, Collinear, AffineIndependent, affineIndependent_iff_linearIndependent_vsub]
+  - decl: [AffineSubspace, AffineSubspace.direction, AffineSubspace.toNormedAddTorsor, AffineSubspace.SSameSide, AffineSubspace.SOppSide, affineSegment, Wbtw, Sbtw, midpoint, Collinear, AffineIndependent, affineIndependent_iff_linearIndependent_vsub]
     match: definition
     note: >-
-      In Mathlib the empty set is an affine subspace too. The lines are the affine subspaces
-      whose direction has dimension 1, and the line through a and b is line[ℝ, a, b], the
-      affine span of these points. Wbtw ℝ a p b says that p lies between a and b, and Sbtw ℝ
-      a p b that it lies strictly between them. The sides SSameSide and SOppSide are defined
-      for every affine subspace. The last theorem is the condition on the differences by
-      which the page defines affine independence. Rays and hyperplanes have no definition of
-      their own in these files.
-    checked: 2026-12-26
+      In Mathlib the empty set is an affine subspace too. The third declaration says that a
+      nonempty affine subspace is itself a Euclidean affine space over its direction. The
+      lines are the affine subspaces whose direction has dimension 1, and the line through a
+      and b is line[ℝ, a, b], the affine span of these points. Wbtw ℝ a p b says that p lies
+      between a and b, and Sbtw ℝ a p b that it lies strictly between them. The sides
+      SSameSide and SOppSide are defined for every affine subspace. The last theorem is the
+      condition on the differences by which the page defines affine independence. Rays and
+      hyperplanes have no definition of their own in these files.
+    checked: 2026-12-27
 
 prop:affine-combinations:
   - decl: [Finset.affineCombination, Finset.affineCombination_eq_weightedVSubOfPoint_vadd_of_sum_eq_one, affineCombination_mem_affineSpan, eq_affineCombination_of_mem_affineSpan_of_fintype, affineSpan, affineSpan_le, affineIndependent_iff_eq_of_fintype_affineCombination_eq]
@@ -1701,3 +1731,686 @@ thm:ptolemy:
       between A and C and strictly between B and D, which is written with angles equal to π.
       The other implication of item (2) was not found in Mathlib at this commit.
     checked: 2026-12-25
+
+def:projective-space:
+  - decl:
+      - Projectivization
+      - Projectivization.mk
+      - Projectivization.mk_eq_mk_iff'
+      - Projectivization.equivSubmodule
+    match: definition
+    note: >-
+      Mathlib defines the projective space of a vector space over a skew field as the set of the classes of nonzero vectors up to
+      nonzero factors. The last declaration identifies it with the set of the one-dimensional subspaces, which is the definition of
+      this page. The dimension of the projective space and homogeneous coordinates with respect to a basis are not defined there.
+    checked: 2026-12-27
+
+prop:projective-maps:
+  - decl:
+      - Projectivization.map
+      - Projectivization.map_mk
+      - Projectivization.map_injective
+      - Projectivization.map_id
+      - Projectivization.map_comp
+    match: partial
+    note: >-
+      Parts (1) and (2), for semilinear maps over skew fields; injectivity is stated for a homomorphism of skew fields that has an
+      inverse, which covers linear maps. The criterion for bijectivity and part (3) are not included.
+    checked: 2026-12-27
+  - decl:
+      - Projectivization.submodule_map
+      - LinearEquiv.mapProjectivization
+      - Projectivization.map_smul_eq_map
+      - TauCeti.exists_smul_eq_of_map_eq_of_map_eq_of_map_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that the map takes a point, as a subspace, to its image. The second one is the bijection that is given
+      by a bijective semilinear map. The third one is the easy implication of part (3): cf and f give the same map. The last one
+      contains the converse for V = K^2 over a field: two injective linear maps on K^2 whose maps agree at the three points [0,1],
+      [1,1], and [1,0] differ only by a nonzero factor. The converse for other spaces V is not included.
+    checked: 2026-12-27
+
+def:projective-subspace:
+  - decl:
+      - Projectivization.Subspace
+      - Submodule.projectivization
+      - Submodule.mk_mem_projectivization_iff
+      - Projectivization.IsCollinear
+    match: definition
+    note: >-
+      Mathlib defines a subspace as a set of points that contains [v+w] with [v] and [w] if v+w is not 0. The second declaration takes
+      a linear subspace U to P(U), and by the first theorem of this section every subspace has this form. A set of points is collinear
+      if it is contained in a subspace whose linear subspace has dimension at most 2. Dimensions, planes, and hyperplanes are not
+      defined there.
+    checked: 2026-12-27
+
+thm:projective-subspaces-and-linear-subspaces:
+  - decl:
+      - Projectivization.Subspace.submodule
+      - Projectivization.Subspace.mem_submodule_iff
+      - Projectivization.Subspace.span
+      - Projectivization.Subspace.gi
+      - Projectivization.Subspace.mem_span
+      - Projectivization.Subspace.span_eq_sInf
+      - Projectivization.Subspace.span_union
+      - Projectivization.Subspace.span_coe
+    match: partial
+    note: >-
+      The first two declarations are part (1), as an isomorphism of ordered sets, and with it the equivalence of the first two
+      conditions in part (2). The others are the span as the smallest subspace that contains a set, the closure operator, and the span
+      of a union, in part (3). The condition on the lines through two points in part (2), the formula for the span as a sum, and part (4)
+      are not included.
+    checked: 2026-12-27
+  - decl:
+      - Projectivization.preservesLines_map
+    source: tauceti
+    match: partial
+    note: >-
+      From part (4), for the span of two points and for injective semilinear maps with a surjective homomorphism of skew fields: a
+      point is in the span of two points if and only if its image is in the span of their images.
+    checked: 2026-12-27
+
+def:independent-points-and-frames:
+  - decl:
+      - Projectivization.Independent
+      - Projectivization.independent_iff
+    match: partial
+    note: >-
+      Independent families of points, defined by one choice of vectors; by the next proposition this is the definition of this page. Frames
+      are not defined in Mathlib.
+    checked: 2026-12-27
+
+prop:independent-points:
+  - decl:
+      - Projectivization.independent_iff
+      - Projectivization.independent_iff_iSupIndep
+      - Projectivization.independent_pair_iff_ne
+      - Projectivization.dependent_pair_iff_eq
+      - Projectivization.isCollinear_pair
+    match: partial
+    note: >-
+      The second declaration is part (2): no point is in the span of the others. The next two are the statement on two points in
+      part (4), and the last one says that two points are collinear. Parts (3) and (5), and the statements on three and four points, are
+      not included.
+    checked: 2026-12-27
+  - decl:
+      - Projectivization.independent_mk_iff
+      - Projectivization.independent_map_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The two statements of part (1), over skew fields.
+    checked: 2026-12-27
+
+thm:projective-dimension-formula:
+  - decl:
+      - Submodule.finrank_sup_add_finrank_inf_eq
+    match: partial
+    note: >-
+      Part (1) for the corresponding linear subspaces, over skew fields: their dimensions are larger by 1. The dimension formula is
+      not stated for projective subspaces.
+    checked: 2026-12-27
+  - decl:
+      - Submodule.inf_ne_bot_of_finrank_lt
+      - LinearMap.finrank_inf_ker_add_one_of_apply_ne_zero
+      - Submodule.exists_linearIndependent_iInf_ker_eq
+      - Submodule.isLeast_card_iInf_ker_eq
+    source: tauceti
+    match: partial
+    note: >-
+      Statements on linear subspaces. The first declaration gives the common point in part (2). The second one is part (3), where the
+      hyperplane is the kernel of a linear form. The last two are part (4), over fields: a linear subspace of codimension m is the
+      common kernel of m linearly independent linear forms, and of no smaller number of linear forms.
+    checked: 2026-12-27
+
+thm:veblen-young-axiom:
+  - decl:
+      - Projectivization.isCollinear_pair
+      - Projectivization.line_unique
+      - Projectivization.card_of_finrank_two
+    match: partial
+    note: >-
+      For part (1): two points are on a line, there is only one line through two different points, and a projective line over a finite
+      field with q elements has q+1 points. The list of the points, the number for infinite fields, and part (3), the axiom of Veblen
+      and Young, are not included.
+    checked: 2026-12-27
+  - decl:
+      - Projectivization.finrank_submodule_sup_submodule
+      - Projectivization.isCollinear_triple_iff_submodule_le_sup
+      - Projectivization.meet_unique
+    source: tauceti
+    match: partial
+    note: >-
+      For part (1): the span of two different points is a line, and it consists of the points that are collinear with them. The last
+      declaration is the first statement of part (2): two different lines have at most one common point.
+    checked: 2026-12-27
+
+prop:orthogonality-and-vector-product:
+  - decl:
+      - Projectivization.orthogonal
+      - Projectivization.orthogonal_mk
+      - Projectivization.orthogonal_comm
+      - Projectivization.exists_not_self_orthogonal
+      - Projectivization.mk_eq_mk_iff_crossProduct_eq_zero
+      - Projectivization.cross
+      - Projectivization.cross_mk_of_ne
+      - Projectivization.cross_orthogonal_left
+      - Projectivization.cross_orthogonal_right
+      - Configuration.ofField.eq_or_eq_of_orthogonal
+    match: partial
+    note: >-
+      Orthogonal points, with the symmetry in part (1) and the fact that no point is orthogonal to all points; and from part (2) that
+      the vector product is 0 only for equal points, that otherwise it is orthogonal to both points, and, by the last declaration, that
+      no other point is orthogonal to both. The orthogonal subspaces in part (1), the lines in part (2), and part (3) are not included.
+      The plane over a field is an instance of Mathlib's projective planes, which is linked at the theorem on the projective plane over
+      a field.
+    checked: 2026-12-27
+  - decl:
+      - TauCeti.Hyperplane
+      - TauCeti.Hyperplane.mem_submodule_mk
+      - TauCeti.Hyperplane.submodule_injective
+      - TauCeti.Hyperplane.finrank_submodule_add_one
+    source: tauceti
+    match: partial
+    note: >-
+      From part (1): the set of the points that are orthogonal to a point p is a hyperplane, and it determines p. That every hyperplane
+      has this form is not stated in these declarations.
+    checked: 2026-12-27
+
+thm:number-of-projective-subspaces:
+  - decl:
+      - Projectivization.card
+      - Projectivization.card''
+      - Projectivization.card_of_finrank
+    match: partial
+    note: >-
+      The number of points in part (1): the last declaration gives the sum of the powers of q, and the first two compare the number of
+      points with the number of vectors. Subspaces of higher dimension are not counted.
+    checked: 2026-12-27
+  - decl:
+      - TauCeti.card_submodule_finrank_eq_gaussianBinomial
+      - TauCeti.card_submodule_le_finrank_eq_gaussianBinomial
+      - TauCeti.gaussianBinomial_symm
+      - TauCeti.gaussianBinomial_mul_prod_pow_sub_pow
+      - TauCeti.gaussianBinomial_eq_prod_div
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration counts the linear subspaces of dimension k of a finite vector space over a finite skew field, and the
+      second one counts those that contain a given linear subspace. Projective subspaces are not mentioned there: parts (1) and (3)
+      follow with the bijection between projective and linear subspaces, if k is replaced by d+1. The third declaration is part (2)
+      for the Gaussian binomial coefficients, and the last two are product formulas for these coefficients.
+    checked: 2026-12-27
+
+thm:projective-linear-group-on-frames:
+  - decl:
+      - Projectivization.generalLinearGroup_smul_def
+      - Projectivization.smul_mk
+      - Projectivization.generalLinearGroup_is_two_pretransitive
+      - Projectivization.PGL.mk_smul_mk
+    match: partial
+    note: >-
+      From part (1): the action of the general linear group and of the projective linear group of matrices on the points, and the
+      transitivity for two different points, for spaces of any dimension. The statement on longer independent families, and parts (2)
+      to (5) on frames, are not included. Mathlib has the faithful action of PSL.
+    checked: 2026-12-27
+  - decl:
+      - TauCeti.Projectivization.forall_smul_eq_iff_exists_smul
+      - Projectivization.instIsMultiplyPretransitiveGLThree
+      - Projectivization.stabilizer_eq_center
+      - OnePoint.existsUnique_pgl_smul_zero_one_infty_eq
+      - OnePoint.instIsMultiplyPretransitivePGL
+      - TauCeti.exists_smul_eq_of_map_eq_of_map_eq_of_map_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration says that a group element that acts linearly fixes every point if and only if it acts as a scalar. This is the
+      faithful action in part (1). The next four are part (4) for V = K^2: the general linear group of size 2 takes any three different
+      points to any three different points, and the matrices that fix three different points are the scalar ones; in the same way, with
+      the projective line as the field and one further point, exactly one element of PGL(2,K) takes 0, 1, and infinity to three given
+      different points. The last one is the uniqueness in part (3) for V = K^2 and one frame of the line. Parts (2), (3), and (5) for
+      higher dimensions are not included.
+    checked: 2026-12-27
+
+ex:small-projective-spaces:
+  - decl:
+      - OnePoint.equivProjectivization
+      - OnePoint.equivProjectivization_apply_coe
+      - OnePoint.equivProjectivization_apply_infinity
+      - OnePoint.smul_some_eq_ite
+      - OnePoint.smul_infty_eq_ite
+    match: partial
+    note: >-
+      Part (3): the identification of the projective line with the field and one further point, and the action of the invertible matrices
+      by fractional linear maps, without the uniqueness for three points and without the number for five elements. The other parts are not
+      included.
+    checked: 2026-12-27
+  - decl:
+      - OnePoint.existsUnique_pgl_smul_zero_one_infty_eq
+    source: tauceti
+    match: partial
+    note: >-
+      From part (3): exactly one element of PGL(2,K) takes 0, 1, and infinity to three given different points.
+    checked: 2026-12-27
+
+def:affine-space:
+  - decl: AddTorsor
+    match: definition
+    note: >-
+      AddTorsor V P is the notion of the page for the additive group of V: an
+      action of V on P, written v +ᵥ p, and differences q -ᵥ p with
+      (q -ᵥ p) +ᵥ p = q and (v +ᵥ p) -ᵥ p = v. The class contains that P is not
+      empty. It is stated for any additive group; the module structure of V is a
+      separate assumption in the files on affine spaces. The dimension is not
+      part of it.
+    checked: 2026-12-27
+
+def:affine-map:
+  - decl: [AffineMap, AffineMap.map_vadd, AffineMap.linear_apply_vsub, AffineEquiv]
+    match: definition
+    note: >-
+      An AffineMap is a map with a linear map, its field linear, that satisfies the
+      equation of the page. On the page the linear part is not part of the data; it
+      is unique because the space is not empty. An AffineEquiv is a bijection with a
+      linear equivalence and the same equation; an affine automorphism is one from P
+      to P.
+    checked: 2026-12-27
+
+prop:linear-parts-of-affine-maps:
+  - decl: [AffineMap.ext_linear, AffineMap.mk', AffineMap.comp, AffineMap.linear_injective_iff, AffineMap.linear_surjective_iff, AffineMap.linear_bijective_iff, AffineEquiv.ofBijective, AffineEquiv.linear_symm, AffineMap.vsub_linear, AffineMap.linear_eq_zero_iff_exists_const]
+    match: partial
+    note: >-
+      In this order: uniqueness in (1) and the construction of an affine map from a
+      linear map and one value; (2), where the linear part of the composition is
+      part of the definition; (3); and (4). The last declaration is the last statement
+      in (4). The equivalence in (4) for two maps f and h is not stated there; it follows
+      from the last two declarations, because the linear part of h -ᵥ f is the difference
+      of the linear parts.
+    checked: 2026-12-27
+
+thm:affine-group:
+  - decl: [TauCeti.affineEquivSemidirectProductMulEquiv, TauCeti.affineEquivSemidirectProductMulEquiv_left, TauCeti.affineEquivSemidirectProductMulEquiv_right, TauCeti.affineEquivSemidirectProductMulEquiv_symm_apply, TauCeti.affineEquivStabilizerMulEquiv, TauCeti.affineEquivStabilizerMulEquiv_apply, AffineEquiv.linearHom_surjective, AffineEquiv.ker_linearHom, AffineEquiv.constVAddHom_injective, AffineEquiv.mul_constVAdd_mul_inv]
+    source: tauceti
+    match: same
+    note: >-
+      The ten declarations together are the theorem, for a module over any ring and any
+      base point; none of them states all of it. The first four are (3): the isomorphism
+      with the semidirect product, its two components, and its inverse, with the additive
+      group of V written multiplicatively. The next two are (2): the isomorphism, and
+      that it takes an automorphism to its linear part. The last four are (1): the
+      homomorphism to the linear automorphisms is surjective, its kernel is the set of
+      the translations, the homomorphism from V to the translations is injective, and
+      the formula for the conjugate of a translation. The group of the affine
+      automorphisms and the two homomorphisms are defined in Mathlib.
+    checked: 2026-12-27
+  - decl: [AffineEquiv.linearHom, AffineEquiv.constVAddHom]
+    match: partial
+    note: >-
+      The two homomorphisms of (1), from the affine automorphisms to the linear
+      automorphisms and from V to the translations. The surjectivity of the first, its
+      kernel, the injectivity of the second, the formula for f ∘ τ_v ∘ f⁻¹, (2), and (3)
+      are not in this list.
+    checked: 2026-12-27
+
+def:affine-subspace:
+  - decl: [AffineSubspace, AffineSubspace.direction, AffineSubspace.Parallel, AffineSubspace.dim]
+    match: definition
+    note: >-
+      AffineSubspace has the condition of the page, r • (p₁ -ᵥ p₂) +ᵥ p₃ ∈ S, and
+      admits the empty set, which is ⊥. The direction is the span of all differences.
+      Two subspaces are parallel if one is the image of the other under a
+      translation. The dimension is the rank of the direction as a cardinal, over any
+      ring, and it is ⊥ for the empty subspace, which has no dimension on the page.
+    checked: 2026-12-27
+
+prop:affine-subspaces-and-directions:
+  - decl: [AffineSubspace.direction_mk', AffineSubspace.coe_direction_eq_vsub_set_right, AffineSubspace.mk'_eq, AffineSubspace.toAddTorsor, AffineSubspace.le_of_direction_le, AffineSubspace.direction_le, AffineSubspace.eq_iff_direction_eq_of_mem, AffineSubspace.coe_iInf, AffineSubspace.direction_iInf_of_mem, AffineSubspace.parallel_iff_direction_eq_and_eq_bot_iff_eq_bot, AffineSubspace.Parallel.equivalence]
+    match: partial
+    note: >-
+      In this order: (1), (2), (3), and (4). AffineSubspace.mk' p W is the set p + W
+      of the page. Not in this list are the last statement in (4), that parallel
+      subspaces are equal or disjoint, and (5).
+    checked: 2026-12-27
+
+prop:affine-span:
+  - decl: [affineSpan, AffineSubspace.affineSpan_eq_sInf, affineSpan_le, AffineSubspace.span_empty, direction_affineSpan, vectorSpan_eq_span_vsub_set_right, AffineSubspace.mk'_eq, affineSpan_mono, AffineSubspace.affineSpan_coe, AffineSubspace.span_iUnion, AffineMap.eqOn_affineSpan]
+    match: same
+    note: >-
+      The affine span is defined in Mathlib as the union of the translates p + W with
+      p in the set, where W is generated by all differences; the second declaration
+      says that it is the intersection of the page. The others are, in this order,
+      (1), (2), (3), and (4). In (1), affineSpan_le says that the affine span is the
+      least affine subspace that contains X, the next two are the span of the empty set
+      and the direction, and mk'_eq, for the affine span and with the generators of the
+      direction in vectorSpan_eq_span_vsub_set_right, is the equality aff(X) = p + W. In
+      (3) the span of the union is the supremum of the affine spans, which is by
+      definition the affine span of their union.
+    checked: 2026-12-27
+
+prop:images-of-affine-subspaces:
+  - decl: [AffineSubspace.map, AffineSubspace.map_direction, AffineSubspace.map_span, AffineSubspace.comap, AffineSubspace.direction_comap]
+    match: partial
+    note: >-
+      The first two declarations are the first statement in (1), the third is (2),
+      and the last two are (3), with the hypothesis that the preimage is not empty.
+      The statement in (1) on parallel subspaces is not in this list.
+    checked: 2026-12-27
+
+thm:two-affine-subspaces:
+  - decl: [AffineSubspace.direction_inf_of_mem, AffineSubspace.direction_sup, AffineSubspace.direction_sup_eq_sup_direction, AffineSubspace.sup_direction_lt_of_nonempty_of_inter_empty, AffineSubspace.inter_nonempty_of_nonempty_of_sup_direction_eq_top, AffineSubspace.inter_eq_singleton_of_nonempty_of_isCompl]
+    match: partial
+    note: >-
+      The first declaration is the direction of the intersection in (1), and the next two
+      are (2). The fourth says that for disjoint subspaces the direction of the affine span
+      is larger than U + W, which with (2) is one half of the criterion in (1). The last
+      two are the first and the last statement in (3). The criterion itself and the
+      dimension formulas in (4) are not in this list.
+    checked: 2026-12-27
+  - decl: AffineSubspace.subsingleton_inter_of_disjoint_direction
+    source: tauceti
+    match: partial
+    note: >-
+      The second statement in (3): two affine subspaces have at most one common point
+      if the intersection of their directions is 0.
+    checked: 2026-12-27
+
+ex:linear-systems-and-affine-subspaces:
+  - decl: [Submodule.exists_linearIndependent_iInf_ker_eq, Submodule.isLeast_card_iInf_ker_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for linear subspaces, that is, for systems with b = 0: a linear subspace
+      of codimension m of a vector space over a field is the common kernel of m linear
+      forms, and of no smaller number of linear forms. Items (1) and (2), and affine
+      subspaces in (3), are not there.
+    checked: 2026-12-27
+
+def:affine-combination:
+  - decl: [Finset.affineCombination, Finset.weightedVSub, Finset.affineCombination_eq_weightedVSubOfPoint_vadd_of_sum_eq_one, Finset.weightedVSub_eq_weightedVSubOfPoint_of_sum_eq_zero]
+    match: definition
+    note: >-
+      The first two are (1) and (2) for weights on a finite set of indices. Both are
+      defined for all weights with an arbitrarily chosen point, and by the two
+      theorems every point o gives the same result if the sum of the weights is 1 or
+      0.
+    checked: 2026-12-27
+
+prop:affine-combinations-and-affine-maps:
+  - decl: [Finset.weightedVSub_vadd_affineCombination, Finset.affineCombination_vsub, Finset.weightedVSub_const_smul, mem_affineSpan_iff_eq_affineCombination, mem_vectorSpan_iff_eq_weightedVSub, Finset.map_affineCombination]
+    match: partial
+    note: >-
+      The three equations in (1), the two statements in (3), and one direction of (5):
+      an affine map preserves affine combinations. The theorem on the affine span is for
+      a ring that is not zero. Affine combinations of affine combinations (2), the
+      criterion (4), and in (5) the converse and the equation for the linear part are
+      not in this list.
+    checked: 2026-12-27
+
+def:affinely-independent-family:
+  - decl: AffineIndependent
+    match: definition
+    note: >-
+      The condition is stated for the finite sets of indices and weights on them, which
+      is the same as weights that are 0 for all but finitely many indices.
+    checked: 2026-12-27
+
+prop:criteria-for-affine-independence:
+  - decl: [affineIndependent_iff_linearIndependent_vsub, affineIndependent_iff_indicator_eq_of_affineCombination_eq, AffineIndependent.comp_embedding, AffineIndependent.of_comp, AffineMap.affineIndependent_iff, AffineIndependent.eq_zero_of_affineCombination_mem_affineSpan, affineCombination_mem_affineSpan_image, AffineIndependent.mem_affineSpan_iff, AffineIndependent.injective, AffineIndependent.inf_affineSpan_eq_affineSpan_inter]
+    match: same
+    note: >-
+      The first two theorems are (1) and (2), the next three are (3), and the last five
+      are (4) in the order of the statement.
+    checked: 2026-12-27
+  - decl: AffineBasis.mem_affineSpan_image_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement in (4) for a finite affine basis, with the barycentric
+      coordinates of the point as the weights.
+    checked: 2026-12-27
+
+def:affine-basis:
+  - decl: [AffineBasis, AffineBasis.coord, AffineBasis.sum_coord_apply_eq_one, AffineBasis.affineCombination_coord_eq_self]
+    match: definition
+    note: >-
+      AffineBasis is a family that is affinely independent and has the whole space as
+      its affine span. The coordinate functions are defined by the basis of
+      differences, as in Theorem thm:barycentric-coordinates(1). That they are weights
+      with the sum 1 which give the point is stated for finite families.
+    checked: 2026-12-27
+
+prop:affine-independence-and-dimension:
+  - decl: [finrank_vectorSpan_range_le, affineIndependent_iff_finrank_vectorSpan_eq, exists_subset_affineIndependent_affineSpan_eq_top, exists_affineIndependent, AffineBasis.exists_affineBasis, AffineBasis.exists_affine_subbasis, AffineBasis.card_eq_finrank_add_one, AffineIndependent.affineSpan_eq_top_iff_card_eq_finrank_add_one, Collinear, Coplanar, collinear_iff_not_affineIndependent, finrank_vectorSpan_le_iff_not_affineIndependent, Collinear.affineSpan_eq_of_ne]
+    match: partial
+    note: >-
+      Over a division ring. The first two theorems are (1), the next four are (2) for
+      X = P or A empty, the next two are (3) for finite dimension, where the second one
+      starts from affine independence, and the others are (4), with the last but one for
+      four points and dimension 2. The general form of (2) with A and X, the formula
+      in (3) for infinite dimension, and that n + 1 points whose affine span is P are
+      affinely independent are not stated in this form; the last one follows from the
+      second theorem.
+    checked: 2026-12-27
+
+thm:barycentric-coordinates:
+  - decl: [AffineBasis.basisOf, AffineBasis.basisOf_apply, affineIndependent_iff_linearIndependent_vsub, affineSpan_singleton_union_vadd_eq_top_of_span_eq_top, AffineBasis.coord_apply, AffineBasis.coord, AffineIndependent.map', AffineMap.ext_on]
+    match: partial
+    note: >-
+      The differences of an affine basis as a basis in (1), and by the next two theorems
+      the converse, in two parts: affine independence, and the affine span P; the first
+      statement in (2) and the coordinates as affine maps; and in (3) the uniqueness and
+      the affine independence of the image of an affinely independent family under an
+      injective map. The formula for the coordinates and the last statement in (1), the
+      existence of the affine map in (3), and the criteria for injective and surjective
+      maps are not in this list.
+    checked: 2026-12-27
+  - decl: [AffineBasis.exists_affineEquiv_apply_eq, AffineBasis.coord_apply_of_forall_apply_eq, AffineIndependent.exists_continuousAffineMap_eqOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence in (3) if the second family is an affine basis as well: there is an
+      affine isomorphism that takes the first basis to the second, and an affine map
+      with these values preserves the coordinates. By the last theorem the affine map
+      exists, and is continuous, for arbitrary values in a topological vector space if P
+      is a finite-dimensional normed affine space over a complete, nontrivially normed
+      field; the points need not span P.
+    checked: 2026-12-27
+
+thm:matrices-of-barycentric-coordinates:
+  - decl: [AffineBasis.toMatrix, AffineBasis.toMatrix_row_sum_one, AffineBasis.affineIndependent_of_toMatrix_right_inv, AffineBasis.affineSpan_eq_top_of_toMatrix_left_inv, AffineBasis.toMatrix_vecMul_coords, AffineBasis.toMatrix_mul_toMatrix, AffineBasis.isUnit_toMatrix_iff, AffineBasis.det_smul_coords_eq_cramer_coords]
+    match: partial
+    note: >-
+      The matrix has the coordinates of the points as its rows, as on the page. The
+      theorems give the first statement in (1); in (2) that a right or left inverse
+      implies affine independence or the affine span P, the equation for the
+      coordinates, the products of the two matrices, and the criterion for families
+      with the index set of the basis; and the equation in (3) for an affine basis (q_i).
+      The criteria with the rows of M, the equation in (3) for other families, and (4)
+      are not in this list.
+    checked: 2026-12-27
+  - decl: [AffineBasis.toMatrix_update, AffineBasis.det_toMatrix_update, TauCeti.affineIndependent_iff_det_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The equation in (3) for an affine basis (q_i), with the matrix of the family in
+      which one point is replaced by x, and the last statement in (4) for n = 2 with the
+      determinant of the differences.
+    checked: 2026-12-27
+
+def:simplices-in-affine-spaces:
+  - decl: [Affine.Simplex, Affine.Simplex.face, Affine.Simplex.faceOpposite, Affine.Simplex.closedInterior, Affine.Simplex.interior]
+    match: definition
+    note: >-
+      closedInterior is the closed simplex. The interior is defined by weights strictly
+      between 0 and 1. For n ≥ 1 it is the open simplex of the page, but for n = 0 it is
+      empty, while the open simplex is the vertex. Both are defined for partially
+      ordered rings.
+    checked: 2026-12-27
+
+prop:closed-and-open-simplices:
+  - decl: [Affine.Simplex.closedInterior_sdiff_interior, Affine.Simplex.affineCombination_mem_closedInterior_face_iff_nonneg, Affine.Simplex.affineCombination_mem_interior_face_iff_pos, Affine.Simplex.closedInterior_map, Affine.Simplex.interior_map, Affine.Simplex.convexHull_eq_closedInterior]
+    match: partial
+    note: >-
+      The first theorem is the last statement in (1), and the next two describe the
+      points of the closed and the open simplex of a face by the weights; for the open
+      simplex the face has at least two vertices. The two theorems with map are (2) for
+      injective affine maps, and the last theorem is (3). The decomposition of the
+      closed simplex into the open simplices of all faces and (4) are not in this list.
+    checked: 2026-12-27
+  - decl: [Geometry.SimplicialComplex.exists_mem_faces_subset_mem_intrinsicInterior, Geometry.SimplicialComplex.eq_of_mem_intrinsicInterior, AffineIndependent.mem_intrinsicInterior_convexHull_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement in (1) for the simplices of a geometric simplicial complex in
+      a real normed space: a point of a simplex is in the open simplex of exactly one
+      face. The open simplex is there the intrinsic interior of the convex hull, and by
+      the last theorem it consists of the affine combinations with positive weights.
+    checked: 2026-12-27
+
+def:midpoint-and-centroid:
+  - decl: [midpoint, Finset.centroid]
+    match: partial
+    note: >-
+      The first is the midpoint, over any ring in which 2 is invertible. The second is
+      the centroid only over division rings. It is defined for every finite set of
+      indices, with the inverse of the number of elements as the weight, and is the
+      centroid of this page if that number is not 0 in the division ring.
+    checked: 2026-12-27
+
+prop:properties-of-centroids:
+  - decl: [Affine.Simplex.centroid_vsub_eq, Affine.Simplex.eq_centroid_iff_sum_vsub_eq_zero, Affine.Simplex.centroid_map, AffineMap.map_midpoint, midpoint_eq_iff, midpoint_vsub_midpoint, midpoint_eq_midpoint_iff_vsub_eq_vsub]
+    match: partial
+    note: >-
+      The first two theorems are (1), the equation divided by n and the
+      characterisation, for the vertices of a simplex over a division ring of
+      characteristic 0. The third is (2) for such a simplex and an injective map, and
+      the fourth is (2) for two points. The last three are (4): the
+      first of them says that z is the midpoint of x and y if and only if the reflection
+      in z takes x to y, the others are the difference of two midpoints and the
+      criterion for equal midpoints. Item (3) was not found.
+    checked: 2026-12-27
+  - decl: Finset.centroid_vsub_eq_smul_sum_vsub
+    source: tauceti
+    match: partial
+    note: >-
+      The equation in (1), divided by n, for any finite nonempty family, over division
+      rings of characteristic 0.
+    checked: 2026-12-27
+
+thm:medians-of-a-simplex:
+  - decl: [Affine.Simplex.median, Affine.Simplex.centroid_mem_median, Affine.Simplex.point_vsub_centroid_eq_smul_vsub, Affine.Simplex.eq_centroid_of_forall_mem_median, Affine.Simplex.faceOppositeCentroid_vsub_faceOppositeCentroid, Affine.Simplex.medial, Affine.Simplex.affineSpan_range_medial]
+    match: partial
+    note: >-
+      For division rings of characteristic 0. The second to fourth declarations are in
+      (1): the centroid is on all medians, the second equation, and the centroid is the
+      only point on all medians, while the page says this for any two of them. The last
+      three are the first two statements in (3); medial is the simplex of the points
+      g_i. The parallel medians in (2) and the last statement in (3) are not in this
+      list.
+    checked: 2026-12-27
+
+prop:lines-through-the-vertices-of-a-simplex:
+  - decl: [AffineIndependent.exists_affineCombination_eq_smul_eq, AffineIndependent.exists_affineCombination_eq_smul_eq_of_fintype]
+    match: partial
+    note: >-
+      One direction of (2), over any ring: a common point of the lines is an affine
+      combination of the family with the weights described there. The second theorem is
+      for finite families. The converse was not found.
+    checked: 2026-12-27
+
+thm:concurrent-lines-in-a-triangle:
+  - decl: [Affine.Triangle.prod_eq_prod_one_sub_of_mem_line_point_lineMap, Affine.Triangle.prod_div_one_sub_eq_one_of_mem_line_point_lineMap]
+    match: partial
+    note: >-
+      The equation in (1) for lines with a common point, first as an equation of two
+      products, over commutative rings without zero divisors, and then as a product of
+      quotients, over fields and if no r_i is 0. The case of parallel lines, the
+      converse, the formula for the common point in (2), and item (3) were not found.
+    checked: 2026-12-27
+  - decl: [Affine.Triangle.prod_dist_eq_prod_dist_of_mem_line_of_mem_line, Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line]
+    match: related
+    note: >-
+      The equation for lines with a common point, with distances in place of the
+      coefficients.
+    checked: 2026-12-27
+
+thm:midpoints-of-the-sides-of-a-quadrilateral:
+  - decl: [midpoint_midpoint_midpoint_rotate, midpoint_midpoint_midpoint_comm, midpoint_vsub_midpoint_same_left, midpoint_vsub_midpoint_same_right]
+    match: partial
+    note: >-
+      The first two say that the midpoint of m₁ and m₃ is that of m₂ and m₄, and that
+      it is the midpoint of the midpoints of p₁, p₃ and of p₂, p₄. This is (2) without
+      the centroid of the four points. The last two are the formulas in (1), up to the
+      order of the points in a pair. The items (3) and (4) were not found.
+    checked: 2026-12-27
+
+def:homogenisation-of-an-affine-space:
+  - decl: [Homogenization, Homogenization.ofPoint, Homogenization.ofVector, Homogenization.weight]
+    match: definition
+    note: >-
+      Homogenization R P is the product V × R together with an arbitrary point of
+      P as the origin. On the page the elements are pairs of a map from P to V and a
+      weight, and no origin is chosen; item (1) of the theorem on the structure gives
+      an isomorphism with V × R for every point, which is compatible with the two
+      embeddings. ofPoint is p ↦ p̂, an affine map, and ofVector is v ↦ v̄, a linear
+      map. weight is defined as the extension of the constant map 1; on the page it is
+      the second member of the pair.
+    checked: 2026-12-27
+
+thm:universal-property-of-the-homogenisation:
+  - decl: [Homogenization.ofPoint_linear, Homogenization.ofVector_injective, Homogenization.ofPoint_injective, Homogenization.ofVector_vsub, Homogenization.span_range_ofPoint, Homogenization.induction_of_point, Homogenization.weight_eq_zero_iff, Homogenization.weight_eq_one_iff, Homogenization.ofVector_ofPoint_cases, Homogenization.hom_ext, Homogenization.lift, Homogenization.lift_apply_ofPoint, Homogenization.lift_apply_ofVector, Homogenization.liftₗ, Homogenization.toProd]
+    match: partial
+    note: >-
+      The first six declarations give item (1) without the isomorphism with V × R.
+      induction_of_point says that the map from V × R is surjective for every point o,
+      and toProd is the isomorphism if P is the module V and o = 0. The next two
+      are the first sentence of item (2), and ofVector_ofPoint_cases is its second
+      sentence over a division ring, without the uniqueness of the point. hom_ext and
+      lift, which is an additive equivalence between the affine maps from P to W and the
+      linear maps, give item (4); liftₗ is the version that is linear over a ring acting
+      on W. Missing are item (3) on sums of multiples of points, the formula for F in
+      item (4) at an arbitrary element, and item (5).
+    checked: 2026-12-27
+  - decl: [ContinuousAffineMap.homogenize, ContinuousAffineMap.homogenize_apply, ContinuousAffineMap.homogenize_apply_one]
+    match: related
+    source: tauceti
+    note: >-
+      For topological modules V and W and a continuous affine map g from V to W these
+      declarations define the linear map (x, t) ↦ L(x) + t g(0) on V × R, where L is the
+      linear part, and show that its value at (x, 1) is g(x). This is the extension of
+      item (4) for P = V and the origin 0. The universal property is not stated there.
+    checked: 2026-12-27
+
+thm:homogenisation-of-affine-maps:
+  - decl: [Homogenization.map, Homogenization.map_apply_ofPoint, Homogenization.map_apply_ofVector, Homogenization.weight_map, Homogenization.map_id, Homogenization.map_comp, "Homogenization.map_injective'", Homogenization.map_injective, Homogenization.map_surjective, Homogenization.congr]
+    match: partial
+    note: >-
+      The first six declarations are item (1). map_injective' says that f ↦ f̂ is
+      injective, which is a part of item (2). map_injective and map_surjective are the
+      first sentence of item (3), and congr gives the linear equivalence that belongs to
+      an affine equivalence. Missing are that every linear map which preserves the
+      weight comes from an affine map, the isomorphism of the affine group with the
+      group of the linear automorphisms that preserve the weight, and item (4).
+    checked: 2026-12-27
+
+thm:projective-completion-of-an-affine-space:
+  - decl: [OnePoint.equivProjectivization, OnePoint.equivProjectivization_apply_coe, OnePoint.equivProjectivization_apply_infinity]
+    match: partial
+    note: >-
+      Item (1) for the affine space P = K over a division ring K, if its homogenisation
+      is identified with K² as in item (1) of the theorem on the structure. The elements
+      t of K and one further point ∞ correspond to the points [t, 1] and [1, 0] of the
+      projective line. Affine spaces of other dimensions, items (2) and (3), and the
+      affine structure in item (4) are not there.
+    checked: 2026-12-27
+  - decl: [Projectivization.affineOpen, Projectivization.mk_mem_affineOpen_iff, Projectivization.affineChart, Projectivization.affineChart_source, Projectivization.affineChart_target, Projectivization.affineChart_mk, Projectivization.affineChart_symm_apply]
+    match: partial
+    source: tauceti
+    note: >-
+      A special case of the bijection in items (1) and (4): for a field K the points of
+      the projective space of K^(n+1) whose i-th homogeneous coordinate is not 0
+      correspond to the points z of K^n, and the inverse map inserts 1 in the place i.
+      The affine structure, arbitrary affine spaces and hyperplanes, item (2) on
+      subspaces, and item (3) on the affine group are not there.
+    checked: 2026-12-27
