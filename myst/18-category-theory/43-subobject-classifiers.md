@@ -219,7 +219,10 @@ For a set $T$ the functor $T'\mapsto T'\times T$ on sets preserves colimits, bec
 colimits. By {prf:ref}`thm-density` every presheaf $H$ is a colimit of the presheaves $yX$, indexed by the category of elements $\int H$ with objects $(X,a)$. Using the Yoneda lemma, {prf:ref}`thm-yoneda`, one obtains bijections
 
 $$
-\mathrm{Hom}(H\times G,F)\cong\lim_{(X,a)}\mathrm{Hom}(yX\times G,F)=\lim_{(X,a)}F^G(X)\cong\lim_{(X,a)}\mathrm{Hom}(yX,F^G)\cong\mathrm{Hom}(H,F^G)
+\begin{aligned}
+\mathrm{Hom}(H\times G,F)&\cong\lim_{(X,a)}\mathrm{Hom}(yX\times G,F)=\lim_{(X,a)}F^G(X)\\
+&\cong\lim_{(X,a)}\mathrm{Hom}(yX,F^G)\cong\mathrm{Hom}(H,F^G)
+\end{aligned}
 $$
 
 that are natural in $H$. So $F\mapsto F^G$ is right adjoint to $H\mapsto H\times G$.

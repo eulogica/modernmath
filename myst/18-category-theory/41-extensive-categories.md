@@ -245,7 +245,7 @@ Let $A$, $B$, and $C$ be objects. The square with the sides $1_A\times i\colon A
 holds for $C$. Since the coproduct $B+C$ is universal, $A\times(B+C)$ is a coproduct of $A\times B$ and $A\times C$ with the coprojections $1_A\times i$ and $1_A\times j$.
 :::
 
-:::{prf:example} Maps to a two-point space, and categories that are not extensive
+:::{prf:example} Connected spaces, and categories that are not extensive
 :label: ex-extensive-categories
 
 1. Let $\mathcal C$ be an extensive category with a terminal object. By {prf:ref}`def-extensive-category`, applied to $1+1$, a morphism $Z\to1+1$ is the same as a decomposition of $Z$ as a coproduct of two objects, up to isomorphisms of the two members. For a
