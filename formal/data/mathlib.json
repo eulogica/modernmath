@@ -66686,6 +66686,14 @@
    "start": 423,
    "kind": "instance"
   },
+  "MeasureTheory.Lp.coeFn_compMeasurePreserving": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 653,
+   "end": 655,
+   "start": 653,
+   "kind": "theorem"
+  },
   "MeasureTheory.Lp.compMeasurePreserving_continuous": {
    "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean",
    "module": "Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving",
@@ -67641,6 +67649,14 @@
    "end": 78,
    "start": 64,
    "kind": "lemma"
+  },
+  "MeasureTheory.Measure.exists_measurable_map_eq": {
+   "file": "Mathlib/Probability/Kernel/Representation.lean",
+   "module": "Mathlib.Probability.Kernel.Representation",
+   "line": 125,
+   "end": 129,
+   "start": 125,
+   "kind": "theorem"
   },
   "MeasureTheory.Measure.exists_positive_of_not_mutuallySingular": {
    "file": "Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean",
