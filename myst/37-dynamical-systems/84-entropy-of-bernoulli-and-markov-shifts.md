@@ -46,7 +46,7 @@ Countable partitions $\xi_0,\xi_1,\dots$ are independent if the $\sigma$-algebra
 by a countable set, which is finite and not empty unless something else is said, and vectors are columns, unless they are called rows. The
 letter $T$ also denotes nonnegative matrices; the map is then the shift $\sigma$.
 
-(sec-bm-independent)=
+(sec-ebm-independent)=
 ## Independent iterates
 
 The entropy of the iterated partition $\xi^T_n$ is at most $n\,H_\mu(\xi)$. It is equal to this number if every observation is independent
@@ -167,7 +167,7 @@ then $h_\mu(T)=h_\mu(T,\xi)$ by {prf:ref}`thm-kolmogorov-sinai-theorem` or {prf:
 $h_\mu(T,\xi)=H_\mu(\xi)$ by {prf:ref}`thm-entropy-for-independent-iterates`.
 :::
 
-(sec-bm-bernoulli)=
+(sec-ebm-bernoulli)=
 ## Bernoulli shifts
 
 In a Bernoulli shift the letters are independent, and if there are only countably many letters, then the letter at the time $0$ gives a
@@ -366,7 +366,7 @@ $\varphi^{-1}$ take null sets to null sets, there is $x\in X_0$ for which $x$ ha
 $Y_0$. This is a contradiction.
 :::
 
-(sec-bm-markov)=
+(sec-ebm-markov)=
 ## Markov measures
 
 In a Markov chain the distribution of the next letter depends on the present letter, but not on the letters before it. The shift preserves
@@ -546,7 +546,7 @@ generates the $\sigma$-algebra of $S^{\mathbb{N}}$. By {prf:ref}`thm-entropy-by-
 $h_m(\sigma)\leq K$.
 :::
 
-(sec-bm-parry)=
+(sec-ebm-parry)=
 ## The Parry measure
 
 Let $T$ be an irreducible matrix with entries in $\{0,1\}$. There is a stationary Markov chain in which exactly the transitions that $T$
@@ -775,16 +775,20 @@ of $T$ is the only measure of maximal entropy of the shift on $X_T^+$.
 :::
 
 :::{prf:proof}
-The topological entropy of the shift on $X_T^+$ is $\log r(T)$ ({prf:ref}`thm-entropy-of-markov-shifts`), and the one-sided Parry measure
-has this entropy by {prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`. So it is a measure of maximal entropy. Let $m$ be a
-measure of maximal entropy as well. We regard it as an invariant measure on $A^{\mathbb{N}}$ with $m(X_T^+)=1$. Let $\hat m$ be its
-two-sided extension ({prf:ref}`prop-two-sided-extension-of-an-invariant-measure`). The sets $\{x\in A^{\mathbb{Z}}:x_n=a,\,x_{n+1}=b\}$ with
-$t_{ab}=0$ are null sets for $\hat m$, and so $\hat m(X_T)=1$. By {prf:ref}`thm-entropy-of-the-two-sided-extension` the entropy of $\hat m$
-is $\log r(T)$ as well. So $\hat m$ is the two-sided Parry measure by {prf:ref}`thm-uniqueness-of-the-measure-of-maximal-entropy`, and its
-image $m$ under $\rho_0$ is the one-sided one.
+The topological entropy of the shift is $\log r(T)$ on $X_T^+$ and on $X_T$ ({prf:ref}`thm-entropy-of-markov-shifts`), and the one-sided
+Parry measure has this entropy by {prf:ref}`cor-largest-entropy-on-a-topological-markov-shift`. So it is a measure of maximal entropy. Let
+$m$ be a measure of maximal entropy as well. We regard it as an invariant measure on $A^{\mathbb{N}}$ with $m(X_T^+)=1$. This does not
+change the entropy ({prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`), because the identity map of $X_T^+$ is an isomorphism
+modulo null sets. Let $\hat m$ be the two-sided extension of $m$. Its image under $\rho_n$ is $m$ for every $n\in\mathbb{Z}$
+({prf:ref}`prop-two-sided-extension-of-an-invariant-measure`). So the countably many sets $\{x\in A^{\mathbb{Z}}:x_n=a,\,x_{n+1}=b\}$ with
+$n\in\mathbb{Z}$ and $t_{ab}=0$ are null sets for $\hat m$, and $\hat m(X_T)=1$. By {prf:ref}`thm-entropy-of-the-two-sided-extension` the
+entropy of $\hat m$ is $\log r(T)$ as well, and its restriction to $X_T$ has the same entropy, again by
+{prf:ref}`cor-measure-entropy-is-an-isomorphism-invariant`. So $\hat m$ is the two-sided Parry measure by
+{prf:ref}`thm-uniqueness-of-the-measure-of-maximal-entropy`. This is the two-sided extension of the one-sided Parry measure
+({prf:ref}`def-parry-measure` and {prf:ref}`def-markov-measure`), and so its image $m$ under $\rho_0$ is the one-sided Parry measure.
 :::
 
-(sec-bm-examples)=
+(sec-ebm-examples)=
 ## Examples
 
 With two letters all these measures and their entropies can be written down.
@@ -848,10 +852,12 @@ capacity is the logarithm of the eigenvalue, and the transition probabilities ar
 Whether the two-sided Bernoulli shifts with two and with three letters of equal probability are isomorphic was an open question of ergodic
 theory, which Ornstein ascribes to the lectures of Halmos (p. 338 of {cite}`Ornstein1970`). That the Koopman operators of any two Bernoulli
 shifts are unitarily equivalent was known in 1943, according to Walters, whose book indicates a proof by an orthonormal basis of the kind
-that is used on this page (pp. 65–66 of {cite}`Walters1982`). Kolmogorov answered the question in 1958 with the entropy, for which the note
-gives the value $-\sum p_i\log p_i$ for countably many letters and every value in $(0,\infty]$, for shifts that all have a countable
-Lebesgue spectrum (§ 3, pp. 863–864 of {cite}`Kolmogorov1958`). The proof that this number is an invariant of these shifts was completed in
-1959 (pp. 754–755 of {cite}`Kolmogorov1959`); compare the History of [](#sec-kolmogorov-sinai-entropy).
+that is used on this page (pp. 65–66 of {cite}`Walters1982`). Kolmogorov's note of 1958 answers a more general question in the negative with
+the entropy: whether all automorphisms with a countable Lebesgue spectrum are isomorphic modulo null sets (p. 861 of
+{cite}`Kolmogorov1958`). Its examples are two-sided Bernoulli shifts with countably many letters, which all have such a spectrum. Their
+entropy is $-\sum p_i\log p_i$, and it takes every value in $(0,\infty]$ (§ 3, pp. 863–864 of {cite}`Kolmogorov1958`). For two and for three
+letters of equal probability it is $\log2$ and $\log3$ (p. 338 of {cite}`Ornstein1970`). The proof that this number is an invariant of these
+shifts was completed in 1959 (pp. 754–755 of {cite}`Kolmogorov1959`); compare the History of [](#sec-kolmogorov-sinai-entropy).
 
 In 1959 Meshalkin proved that two-sided Bernoulli shifts with finitely many letters and with the same entropy are isomorphic if all
 probabilities of both have the form $p^{-k}$ with integers $k$ and one integer $p$. The example of the paper has the probabilities
