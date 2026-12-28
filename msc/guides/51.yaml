@@ -1,11 +1,16 @@
 # The reading guides of the area 51-XX of MSC2020, its sub-areas, and some of its subjects (msc/README.md, "The guides").
 51-XX:
   title: Geometry
-  topics: Euclidean geometry and the hyperbolic plane
+  topics: affine, projective, Euclidean, and hyperbolic geometry
   description: >-
-    An introduction to geometry: Euclidean affine spaces, triangles, circles, inversion, and
-    the hyperbolic plane with its lines, triangles, and isometries.
+    An introduction to geometry: affine and projective spaces, Euclidean triangles and circles,
+    and the hyperbolic plane with its lines, triangles, and isometries.
   about:
+    - >-
+      An [affine space](51-geometry/18-affine-spaces) consists of points on which the vectors
+      of a vector space act as translations. The points of a
+      [projective space](51-geometry/22-projective-spaces) are the one-dimensional subspaces of
+      a vector space, and any two lines of a projective plane meet.
     - >-
       In a [Euclidean affine space](51-geometry/13-euclidean-affine-spaces) the difference of
       any two points is a vector of an inner product space, which gives lengths and angles.
@@ -20,17 +25,23 @@
       isometries lead to [polygons with paired sides](51-geometry/12-side-pairings).
 51Axx:
   title: Linear incidence geometry
-  topics: MSC2020 subjects
+  topics: projective spaces
   description: >-
-    Linear incidence geometry: the sub-area 51Axx of MSC2020 and its subjects.
+    The projective spaces of vector spaces: points, lines, and other subspaces, the dimension
+    formula, frames, and the numbers of subspaces over finite fields.
   about:
     - >-
-      This sub-area is for linear incidence geometry: projective and affine geometries, their
-      automorphisms and dualities, configuration theorems, Desarguesian and other planes,
-      translation planes, and polar geometry.
+      The points of a [projective space](51-geometry/22-projective-spaces) are the
+      one-dimensional subspaces of a vector space, and the linear subspaces of higher dimension
+      give its lines, planes, and other subspaces. The dimension formula shows that any two
+      lines of a projective plane meet. A frame of a projective space of dimension \(n\) is a
+      list of \(n+2\) points such that any \(n+1\) of them are independent. For any two frames
+      exactly one projective linear map takes the first to the second.
     - >-
-      [Projective planes](05-combinatorics/51-projective-planes) are treated in the area
-      [Combinatorics](05-XX).
+      This sub-area is also for affine geometries, automorphisms and dualities, configuration
+      theorems, Desarguesian and other planes, translation planes, and polar geometry.
+      [Projective planes](05-combinatorics/51-projective-planes) that are given by points and
+      lines without a vector space are treated in the area [Combinatorics](05-XX).
 51Bxx:
   title: Nonlinear incidence geometry
   topics: MSC2020 subjects
@@ -203,14 +214,31 @@
           about: Groups from polygons.
 51Nxx:
   title: Analytic and descriptive geometry
-  topics: MSC2020 subjects
+  topics: affine spaces and barycentric coordinates
   description: >-
-    Analytic and descriptive geometry: the sub-area 51Nxx of MSC2020 and its subjects.
+    Affine spaces: affine maps and subspaces, barycentric coordinates, midpoints and centroids,
+    the theorems of Ceva and Varignon, and the homogenisation.
   about:
     - >-
-      This sub-area is for analytic and descriptive geometry: affine, projective, and
-      Euclidean analytic geometry, the geometry of classical groups, and questions of
-      classical algebraic geometry.
+      An [affine space](51-geometry/18-affine-spaces) is a set of points on which the vectors
+      of a vector space act as translations, so that for any two points exactly one vector
+      takes the first to the second. No point is distinguished. More generally, the pages
+      treat affine spaces over modules over a ring, and say where a field is needed.
+    - >-
+      An affine combination of points is a sum of multiples of the points whose coefficients
+      have the sum \(1\). If every point is an affine combination of given points in exactly one
+      way, the coefficients are its
+      [barycentric coordinates](51-geometry/19-affine-independence-and-barycentric-coordinates).
+      [Ceva's theorem](51-geometry/20-ceva-and-varignon) says when three lines that join the
+      vertices of a triangle to points on the opposite sides, which may be extended, have a
+      common point or are parallel. The
+      [homogenisation](51-geometry/21-homogenisation-of-affine-spaces) of an affine space is a
+      module that contains its points and its vectors, and affine maps become linear maps of
+      this module.
+    - >-
+      This sub-area is also for projective and Euclidean analytic geometry, the geometry of
+      classical groups, and questions of classical algebraic geometry. Euclidean affine spaces
+      are treated in the sub-area [Real and complex geometry](51Mxx).
 51Pxx:
   title: Classical or axiomatic geometry and physics
   topics: MSC2020 subjects
