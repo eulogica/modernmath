@@ -213,9 +213,9 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes, triangulated and derived categories, derived functors, and Ext
+  topics: chain complexes, the Dold–Kan correspondence, derived categories, and Ext groups
   description: >-
-    Homological algebra: chain complexes, long exact sequences, triangulated categories,
+    Homological algebra: chain complexes, the Dold–Kan correspondence, triangulated and
     derived categories, derived functors, and Ext groups.
   about:
     - >-
@@ -238,8 +238,11 @@
       compute its morphisms and the derived functors, and its morphisms between shifted
       objects are the [Ext groups](18-category-theory/109-ext-groups).
     - >-
-      This sub-area is also for homological dimension, simplicial modules, spectral
-      sequences, and nonabelian homological algebra.
+      A simplicial object of an abelian category has a
+      [normalised complex](18-category-theory/46-normalised-chain-complexes), which determines
+      it by the [Dold–Kan correspondence](18-category-theory/47-dold-kan-correspondence).
+      This sub-area is also for homological dimension, spectral sequences, and nonabelian
+      homological algebra.
   start:
     - heading: Complexes and their cohomology
       entries:
@@ -252,6 +255,9 @@
         - entry: 18-category-theory/106-truncations-of-complexes
           text: Truncations of complexes
           about: Bounded complexes, and stupid and canonical truncations.
+        - entry: 18-category-theory/47-dold-kan-correspondence
+          text: The Dold–Kan correspondence
+          about: Simplicial objects of an abelian category as chain complexes.
     - heading: Triangulated categories
       entries:
         - entry: 18-category-theory/24-triangulated-categories

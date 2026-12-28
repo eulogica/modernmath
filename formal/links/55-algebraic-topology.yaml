@@ -1810,3 +1810,115 @@ prop:singular-kan:
     source: tauceti
     match: same
     checked: 2026-12-27
+
+def:augmented-simplicial-object:
+  - decl: [CategoryTheory.SimplicialObject.Augmented, CategoryTheory.SimplicialObject.const, CategoryTheory.SimplicialObject.augment]
+    match: definition
+    note: >-
+      An augmented simplicial object is a morphism from a simplicial object to a constant one. The last declaration constructs it
+      from a morphism in degree 0 that has the same composite with all operators from [0] to [n].
+    checked: 2026-12-28
+
+def:extra-degeneracy:
+  - decl: [CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy]
+    match: definition
+    note: >-
+      The morphism in degree −1 is called s′.
+    checked: 2026-12-28
+
+thm:extra-degeneracy-homotopy:
+  - decl: [CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.map, CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_, CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.section_comp_hom, CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopy]
+    match: partial
+    note: >-
+      Parts (1), (2), and (3).
+    checked: 2026-12-28
+
+prop:extra-degeneracy-contraction:
+  - decl: [CategoryTheory.SimplicialObject.Augmented.ExtraDegeneracy.homotopyEquiv]
+    match: partial
+    note: >-
+      The homotopy equivalence from the alternating face map complex to the complex in degree 0. The exactness of the augmented
+      complex is not stated.
+    checked: 2026-12-28
+
+prop:extra-degeneracy-nerve:
+  - decl: [SSet.Augmented.StandardSimplex.extraDegeneracy]
+    match: partial
+    note: >-
+      The case of the standard simplices.
+    checked: 2026-12-28
+
+def:cech-nerve:
+  - decl: [CategoryTheory.Arrow.cechNerve, CategoryTheory.Arrow.augmentedCechNerve]
+    match: definition
+    note: >-
+      The iterated fibre products are wide pullbacks.
+    checked: 2026-12-28
+
+prop:cech-nerve-adjunction:
+  - decl: [CategoryTheory.SimplicialObject.cechNerveEquiv, CategoryTheory.SimplicialObject.cechNerveAdjunction]
+    match: partial
+    note: >-
+      Both are stated for categories in which the iterated fibre products of all morphisms exist, and not for a single morphism.
+    checked: 2026-12-28
+
+prop:cech-nerve-section:
+  - decl: [CategoryTheory.Arrow.AugmentedCechNerve.extraDegeneracy]
+    match: partial
+    note: >-
+      The construction of the extra degeneracy from a section. The converse is contained in the definition of an extra degeneracy.
+    checked: 2026-12-28
+
+def:homology-theory:
+  - decl: [TopPair.HomologyPretheory, TopPair.HomologyPretheory.Hom, TopPair.HomologyPretheory.IsHomotopyInvariant, TopPair.HomologyPretheory.HasPairSequence, TopPair.HomologyPretheory.HasExcisionIso, TopPair.HomologyPretheory.IsAdditive, TopPair.HomologyPretheory.IsExtraordinaryEilenbergSteenrod, TopPair.HomologyPretheory.HasDimensionAxiom, TopPair.HomologyPretheory.IsEilenbergSteenrod]
+    match: definition
+    note: >-
+      The first two declarations are the functors with the boundary maps and their morphisms, with values in any category with
+      zero morphisms and with any shape of complexes as indices. The following ones are the axioms. A pair of spaces is an
+      embedding. The dimension axiom is stated for theories that are indexed by the natural numbers.
+    checked: 2026-12-28
+
+thm:singular-homology-axioms:
+  - decl: [TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor, AlgebraicTopology.isZero_singularHomologyFunctor_of_totallyDisconnectedSpace, AlgebraicTopology.singularHomologyFunctorZeroOfTotallyDisconnectedSpace]
+    match: partial
+    note: >-
+      The homotopy axiom for maps of spaces, without the case of pairs, and the homology of a point, as the case of a totally
+      disconnected space.
+    checked: 2026-12-28
+  - decl: [TopPair.singularHomologyδ, TopPair.singularHomology_exact_subspace, TopPair.singularHomology_exact_space, TopPair.singularHomology_exact_relative, TopPair.singularHomologyδ_naturality, TopPair.Homotopy.congr_singularHomologyMap, TopPair.isIso_singularHomologyMap_excisionMap_compl]
+    source: tauceti
+    match: partial
+    note: >-
+      The exactness, homotopy, and excision axioms.
+    checked: 2026-12-28
+
+def:simplicial-set-homology:
+  - decl: [SSet.chainComplex, SSet.homology, SSetPair.chainComplex, SSetPair.homology]
+    match: definition
+    note: >-
+      Homology only, with coefficients in an object of a preadditive category with coproducts. A pair is a monomorphism of
+      simplicial sets. Mathlib defines the singular chain complex of a space by the singular simplicial set.
+    checked: 2026-12-28
+
+prop:simplicial-set-homology-properties:
+  - decl: [SSet.homology₀Iso, SSetPair.homologyδ, SSetPair.homology_exact₁, SSetPair.homology_exact₂, SSetPair.homology_exact₃]
+    match: partial
+    note: >-
+      The first isomorphism in part (1), and the exact sequence for homology in part (3), for coefficients in an abelian
+      category. That the sequence is natural is not stated.
+    checked: 2026-12-28
+
+thm:simplicial-set-homology-homotopy:
+  - decl: [SSet.Homotopy.chainComplexMap, SSet.Homotopy.congr_homologyMap]
+    match: partial
+    note: >-
+      Part (1), for homology.
+    checked: 2026-12-28
+
+thm:nondegenerate-chains:
+  - decl: [SSet.normalizedChainComplex, SSet.isColimitCofanNormalizedChainComplex, SSet.homotopyEquivNormalizedChainComplex, SSet.isZero_homology_of_hasDimensionLT]
+    match: partial
+    note: >-
+      For homology and without a simplicial subset. The first three declarations are part (1), and the last one is the last
+      statement in part (3).
+    checked: 2026-12-28

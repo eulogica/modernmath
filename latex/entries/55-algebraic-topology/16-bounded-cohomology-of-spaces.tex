@@ -121,9 +121,9 @@ For $n\ge0$ let $[n]=\{0,1,\dots,n\}$ with its order. Maps $[m]\to[n]$ are assum
 Homotopy of simplicial maps with values in a Kan complex is an equivalence relation. A simplicial map $f$ induces a continuous map $|f|$, and a continuous map $f\colon X\to Y$ induces a simplicial map $\operatorname{Sing}f\colon\operatorname{Sing}X\to\operatorname{Sing}Y$.
 
 \begin{proposition}[Singular simplicial sets and realisations]\label{prop:singular-simplicial-set}
-\uses{def:simplicial-set, def:cw-complex, def:homotopy-groups, thm:realisation-singular-adjunction, thm:realisation-cw-complex, prop:singular-kan, prop:prism-horn-filtration}
+\uses{def:simplicial-set, def:cw-complex, def:homotopy-groups, thm:realisation-singular-adjunction, thm:realisation-cw-complex, prop:singular-kan, prop:prism-horn-filtration, thm:homology-of-realisation}
 \source{\cite[Propositions~I.2.2 and~I.2.3, Lemma~I.3.3, Proposition~I.4.2, Corollary~I.4.3, Proposition~I.11.1, Theorems~I.11.4 and~II.1.10, and Proposition~III.2.16]{GoerssJardine2009}}
-Parts (3) and (5) of the following facts are given here without proof. Part~(1) is Proposition~\ref{prop:singular-kan}, part~(2) is contained in Theorems~\ref{thm:realisation-cw-complex} and~\ref{thm:realisation-singular-adjunction}, and part~(4) is a case of Proposition~\ref{prop:prism-horn-filtration}.
+Part~(3) of the following facts is given here without proof. Part~(1) is Proposition~\ref{prop:singular-kan}, part~(2) is contained in Theorems~\ref{thm:realisation-cw-complex} and~\ref{thm:realisation-singular-adjunction}, part~(4) is a case of Proposition~\ref{prop:prism-horn-filtration}, and part~(5) is contained in Theorem~\ref{thm:homology-of-realisation}.
 \begin{enumerate}
 \item For every space $X$ the simplicial set $\operatorname{Sing}X$ is a Kan complex.
 \item For every simplicial set $K$ the space $|K|$ is a CW complex. Let $K$ be a simplicial set and $X$ a space. The simplicial maps $q\colon K\to\operatorname{Sing}X$ correspond bijectively to the continuous maps $p\colon|K|\to X$ by the formula $p(y,t)=q(y)(t)$. In particular the identity map of $|K|$ corresponds to a simplicial map $\eta_K\colon K\to\operatorname{Sing}|K|$, and the identity map of $\operatorname{Sing}X$ to a continuous map $\varepsilon_X\colon|\operatorname{Sing}X|\to X$. If $q$ corresponds to $p$, then $q=\operatorname{Sing}(p)\circ\eta_K$.

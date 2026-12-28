@@ -36,7 +36,8 @@ keep it.
   and Grothendieck toposes.
 * [18Gxx Homological algebra in category theory, derived categories and functors](https://modernmath.com/msc/18Gxx/):
   chain complexes and their homology, complexes in an abelian category and the long exact
-  cohomology sequence, the homotopy category of complexes with its mapping cones,
+  cohomology sequence, the normalised chain complexes of simplicial objects, the Dold–Kan
+  correspondence, the homotopy category of complexes with its mapping cones,
   complexes of morphisms, truncations, triangulated categories, derived categories,
   derived functors, and Ext groups.
 * [18Mxx Monoidal categories and operads](https://modernmath.com/msc/18Mxx/): monoidal

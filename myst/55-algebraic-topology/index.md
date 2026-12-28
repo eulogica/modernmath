@@ -14,7 +14,8 @@ in it. Permanent tags assigned in this area begin with X.
 * [55Mxx Classical topics in algebraic topology](https://modernmath.com/msc/55Mxx/): the
   Borsuk–Ulam theorem.
 * [55Nxx Homology and cohomology theories in algebraic topology](https://modernmath.com/msc/55Nxx/):
-  singular homology, and the bounded cohomology of spaces.
+  singular homology, the Eilenberg–Steenrod axioms for homology theories, and the bounded
+  cohomology of spaces.
 * [55Pxx Homotopy theory](https://modernmath.com/msc/55Pxx/): homotopy equivalences and
   contractible spaces, H-spaces, infinite loop spaces, and equivariant CW complexes.
 * [55Qxx Homotopy groups](https://modernmath.com/msc/55Qxx/): the fundamental groupoid
@@ -32,8 +33,8 @@ in it. Permanent tags assigned in this area begin with X.
   the simplex category with its simplicial operators, nondegenerate simplices and skeleta,
   boundaries and horns, products and function complexes of simplicial sets, nerves and
   homotopy categories, the geometric realisation, Kan fibrations and anodyne extensions,
-  homotopies of simplicial maps, and the fundamental groupoid and the homotopy groups of a
-  Kan complex.
+  homotopies of simplicial maps, the fundamental groupoid and the homotopy groups of a Kan
+  complex, extra degeneracies and Čech nerves, and the homology of simplicial sets.
 
 The page on homotopy groups contains the notions that the
 other pages use. The
