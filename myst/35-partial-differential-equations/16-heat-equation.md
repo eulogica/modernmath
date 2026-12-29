@@ -206,7 +206,7 @@ $$
 &=\int_{\mathbb{R}^n}\bigl(1-e^{-2t|\xi|^2}\bigr)|\widehat{u_0}|^2\,d\xi=\|u_0\|_2^2-\|u(t)\|_2^2.
 \end{aligned}
 $$
-The inequality in (1) follows from $\|\nabla u(t)\|_2^2=\int|\xi|^2e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ and $re^{-2tr}\le\frac1{2et}$ for $r\ge0$. In (2) the same computation is done with $|\xi|^2|\widehat{u_0}|^2$ in the place of $|\widehat{u_0}|^2$. For $u_0\in H^1(\mathbb{R}^n)$ this function is integrable, and its integral is $\|\nabla u_0\|_2^2$, by the same theorem. (3) follows from $\|u(t)\|_2^2=\int e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ by dominated convergence.
+The inequality in (1) follows from $\|\nabla u(t)\|_2^2=\int|\xi|^2e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ and $re^{-2tr}\le\frac1{2et}$ for $r\ge0$. In (2) the same computation is done with $|\xi|^2|\widehat{u_0}|^2$ in the place of $|\widehat{u_0}|^2$. For $u_0\in H^1(\mathbb{R}^n)$ this function is integrable, and its integral is $\|\nabla u_0\|_2^2$, by {prf:ref}`thm-fourier-tempered`(2) and (3) and Plancherel's theorem. (3) follows from $\|u(t)\|_2^2=\int e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ by dominated convergence.
 :::
 
 :::{prf:theorem} Behaviour for large times
