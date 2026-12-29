@@ -28,7 +28,7 @@ $A\in\mathbb{R}^{m\times n}$, and $P(A,b)=\{x\in\mathbb{R}^n:Ax\le b\}$ (Definit
 
 \begin{definition}[Linear programs]\label{def:linear-program}
 \uses{def:linear-inequality-system, def:polyhedron}
-\source{\cite[Section~4.3, pp.~146--147]{BoydVandenberghe2004}; \cite[Section~2, p.~4]{vonStengel2024}}
+\origin{\cite[Section~4.3, pp.~146--147]{BoydVandenberghe2004}; \cite[Section~2, p.~4]{vonStengel2024}}
 A \emph{linear program} is the problem to maximise, or to minimise, a linear function $x\mapsto c\cdot x$ on a polyhedron that is given by finitely many linear inequalities and equations. The points of
 the polyhedron are the \emph{feasible} points, and the program is \emph{feasible} if there is one. The \emph{value} of the program is the supremum, or the infimum, of $c\cdot x$ over the feasible points; it
 belongs to $[-\infty,\infty]$. The program is \emph{unbounded} if it is feasible and its value is infinite. An \emph{optimal solution} is a feasible point at which $c\cdot x$ is equal to the
@@ -40,7 +40,7 @@ $-c\cdot x$, with the opposite value.
 
 \begin{definition}[Dual program]\label{def:dual-linear-program}
 \uses{def:linear-program}
-\source{\cite[Section~2, p.~4]{vonStengel2024} (for $Ax\le b$, $x\ge0$); \cite[Section~5.2.1, pp.~224--225]{BoydVandenberghe2004} (for $Ax=b$, $x\ge0$ and for $Ax\le b$, as minimum problems)}
+\origin{\cite[Section~2, p.~4]{vonStengel2024} (for $Ax\le b$, $x\ge0$); \cite[Section~5.2.1, pp.~224--225]{BoydVandenberghe2004} (for $Ax=b$, $x\ge0$ and for $Ax\le b$, as minimum problems)}
 Let $A\in\mathbb{R}^{m\times n}$, $b\in\mathbb{R}^m$, and $c\in\mathbb{R}^n$, and let $M\subseteq\{1,\dots,m\}$ and $N\subseteq\{1,\dots,n\}$. Consider the linear program to
 \[
 \begin{aligned}
@@ -70,7 +70,7 @@ following.
 
 \begin{proposition}[Dual of the dual program, and reduction to inequalities]\label{prop:dual-of-the-dual-program}
 \uses{def:dual-linear-program}
-\source{\cite[Section~5.2.1, p.~225]{BoydVandenberghe2004} (item (1), for special forms)}
+\origin{\cite[Section~5.2.1, p.~225]{BoydVandenberghe2004} (item (1), for special forms)}
 Consider the two programs of Definition~\ref{def:dual-linear-program}.
 \begin{enumerate}
 \item The dual program, written as the problem to maximise $-b\cdot y$, has a dual program that is the primal program, written as the problem to minimise
@@ -94,7 +94,7 @@ By (2) it suffices to prove many statements for programs with the constraints $A
 
 \begin{theorem}[Optimal solutions and vertices]\label{thm:optimal-solutions-of-linear-programs}
 \uses{def:linear-program, def:face-of-a-polyhedron}
-\source{\cite[p.~7]{Kaibel2011} (item (1), for polyhedra with a vertex)}
+\origin{\cite[p.~7]{Kaibel2011} (item (1), for polyhedra with a vertex)}
 Let $A\in\mathbb{R}^{m\times n}$, $b\in\mathbb{R}^m$, and $c\in\mathbb{R}^n$.
 \begin{enumerate}
 \item Suppose that $P=P(A,b)$ is not empty and that $c\cdot x$ is bounded above on $P$. Then there is an optimal solution of the program to maximise $c\cdot x$ on $P$. The set of the optimal solutions is a
@@ -123,7 +123,7 @@ A polyhedron without vertices is for example a half-plane in $\mathbb{R}^2$; the
 
 \begin{proposition}[Weak duality]\label{prop:weak-duality-of-linear-programs}
 \uses{def:dual-linear-program}
-\source{\cite[Section~2, pp.~4--5]{vonStengel2024}; \cite[Section~5.2.2, p.~225]{BoydVandenberghe2004}}
+\origin{\cite[Section~2, pp.~4--5]{vonStengel2024}; \cite[Section~5.2.2, p.~225]{BoydVandenberghe2004}}
 Let $x$ be a feasible point of the primal program and $y$ a feasible point of the dual program of Definition~\ref{def:dual-linear-program}. Then
 \[
 b\cdot y-c\cdot x=\sum_{i=1}^my_i(b_i-a_i\cdot x)+\sum_{j=1}^nx_j\bigl((A^{\mathsf T}y)_j-c_j\bigr),
@@ -139,7 +139,7 @@ $b\cdot y\le b\cdot y'$ for every feasible point $y'$ of the dual program.
 
 \begin{theorem}[Duality theorem of linear programming]\label{thm:duality-of-linear-programs}
 \uses{def:dual-linear-program}
-\source{\cite[Theorem~1, p.~5]{vonStengel2024}; \cite[Section~5.2.4, p.~227]{BoydVandenberghe2004}}
+\origin{\cite[Theorem~1, p.~5]{vonStengel2024}; \cite[Section~5.2.4, p.~227]{BoydVandenberghe2004}}
 Suppose that one of the two programs of Definition~\ref{def:dual-linear-program} is feasible and has a finite value, or that both programs are feasible. Then both programs have optimal solutions, and
 \[
 \max_xc\cdot x=\min_yb\cdot y,
@@ -161,7 +161,7 @@ Proposition~\ref{prop:weak-duality-of-linear-programs}.
 
 \begin{corollary}[Values of the two programs]\label{cor:values-of-dual-linear-programs}
 \uses{def:dual-linear-program}
-\source{\cite[Section~5.2.4, p.~227]{BoydVandenberghe2004}}
+\origin{\cite[Section~5.2.4, p.~227]{BoydVandenberghe2004}}
 Exactly one of the following holds for the two programs of Definition~\ref{def:dual-linear-program}, and each case occurs.
 \begin{enumerate}
 \item[(a)] Both programs have optimal solutions, and their values are equal and finite.
@@ -180,7 +180,7 @@ and $(0,-1,1)$.
 
 \begin{theorem}[Complementary slackness]\label{thm:complementary-slackness}
 \uses{def:dual-linear-program}
-\source{\cite[Section~7, p.~17]{vonStengel2024}; \cite[Section~5.5.2, pp.~242--243]{BoydVandenberghe2004}}
+\origin{\cite[Section~7, p.~17]{vonStengel2024}; \cite[Section~5.5.2, pp.~242--243]{BoydVandenberghe2004}}
 Let $x$ and $y$ be feasible points of the primal and of the dual program of Definition~\ref{def:dual-linear-program}. Both are optimal solutions if and only if
 \[
 y_i(b_i-a_i\cdot x)=0\qquad\text{and}\qquad x_j\bigl((A^{\mathsf T}y)_j-c_j\bigr)=0
@@ -201,7 +201,7 @@ Definition~\ref{def:kkt-multipliers} at any optimal solution $x$.
 
 \begin{theorem}[Strict complementarity]\label{thm:strict-complementarity}
 \uses{def:dual-linear-program}
-\source{\cite[Proposition~10, p.~17]{vonStengel2024} (for the constraints $Ax\le b$, $x\ge0$)}
+\origin{\cite[Proposition~10, p.~17]{vonStengel2024} (for the constraints $Ax\le b$, $x\ge0$)}
 Suppose that there are $x\in\mathbb{R}^n$ with $Ax\le b$ and $y\in\mathbb{R}^m$ with $A^{\mathsf T}y=c$ and $y\ge0$. Then the programs to maximise $c\cdot x$ under $Ax\le b$ and to minimise $b\cdot y$ under $A^{\mathsf T}y=c$, $y\ge0$ have
 optimal solutions $x$ and $y$ such that for every $i$ exactly one of the numbers $b_i-a_i\cdot x$ and $y_i$ is positive.
 \end{theorem}
@@ -226,7 +226,7 @@ is worth buying.
 
 \begin{theorem}[Dependence on the right-hand side, and shadow prices]\label{thm:shadow-prices}
 \uses{def:dual-linear-program, def:finitely-generated-cone}
-\source{\cite[Section~5.6, pp.~249--252]{BoydVandenberghe2004} (the inequality in (2) and the derivative in (3), for convex programs)}
+\origin{\cite[Section~5.6, pp.~249--252]{BoydVandenberghe2004} (the inequality in (2) and the derivative in (3), for convex programs)}
 Let $A\in\mathbb{R}^{m\times n}$ and $c\in\mathbb{R}^n$ such that $D=\{y\in\mathbb{R}^m:A^{\mathsf T}y=c,\ y\ge0\}$ is not empty. Let $B$ be the set of the $b\in\mathbb{R}^m$ for which $Ax\le b$ is solvable, and for $b\in B$ let
 $v(b)$ be the maximum of $c\cdot x$ under $Ax\le b$.
 \begin{enumerate}
@@ -291,7 +291,7 @@ So more than one additional unit of the first resource is of no use.
 
 \begin{example}[The transport problem]\label{ex:transport-problem}
 \uses{thm:optimal-solutions-of-linear-programs, thm:complementary-slackness, prop:faces-of-a-polyhedron, thm:vertices-of-a-polyhedron, thm:total-unimodularity-of-incidence-matrices, thm:hoffman-kruskal-theorem, thm:birkhoff-von-neumann}
-\source{\cite[pp.~16--18]{Schrijver2005}}
+\origin{\cite[pp.~16--18]{Schrijver2005}}
 Let $r,s\ge1$. A product is available at $r$ places in the amounts $p_1,\dots,p_r\ge0$ and is needed at $s$ places in the amounts $q_1,\dots,q_s\ge0$, where $\sum_ip_i=\sum_jq_j$. The transport of one unit from $i$ to $j$ costs $c_{ij}\in\mathbb{R}$. The
 \emph{transport problem} is to
 \[

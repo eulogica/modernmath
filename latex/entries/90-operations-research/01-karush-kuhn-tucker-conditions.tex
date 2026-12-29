@@ -32,7 +32,7 @@ Page~\ref{sec:linear-inequalities-and-farkas-lemma}.
 
 \begin{definition}[Nonlinear program]\label{def:nonlinear-program}
 \uses{def:differentiability-normed-spaces, def:convex-function}
-\source{\cite[Section~1, p.~483]{KuhnTucker1951} (for the maximum of a function on a part of the orthant $x\ge0$)}
+\origin{\cite[Section~1, p.~483]{KuhnTucker1951} (for the maximum of a function on a part of the orthant $x\ge0$)}
 Let $U\subseteq\mathbb{R}^n$ be open, and let $f$, $g_1,\dots,g_m$, and $h_1,\dots,h_p$ be functions of class $C^1$ from $U$ to $\mathbb{R}$, with $m,p\ge0$. The corresponding \emph{nonlinear program} is the
 problem to minimise $f(x)$ under the constraints
 \[
@@ -49,7 +49,7 @@ treated on Page~\ref{sec:linear-programming-duality}.
 
 \begin{definition}[Tangent cone, linearised cone, and critical cone]\label{def:tangent-cone-and-linearised-cone}
 \uses{def:nonlinear-program, def:gradient-on-a-hilbert-space}
-\source{\cite[Section~1, pp.~289--290]{BertsekasOzdaglar2002}}
+\origin{\cite[Section~1, pp.~289--290]{BertsekasOzdaglar2002}}
 Let $x\in S$. The \emph{tangent cone} $T_S(x)$ is the set of all $d\in\mathbb{R}^n$ for which there are $x_k\in S$ and $t_k>0$ with $t_k\to0$ and $(x_k-x)/t_k\to d$. The
 \emph{linearised cone} $L(x)$ is the set of all $d\in\mathbb{R}^n$ with
 \[
@@ -62,7 +62,7 @@ The tangent cone depends only on the set $S$, but the linearised cone depends on
 
 \begin{proposition}[Tangent cone and local minimisers]\label{prop:tangent-cone-and-local-minimisers}
 \uses{def:tangent-cone-and-linearised-cone}
-\source{\cite[Section~1, pp.~289--290]{BertsekasOzdaglar2002}}
+\origin{\cite[Section~1, pp.~289--290]{BertsekasOzdaglar2002}}
 Let $x\in S$.
 \begin{enumerate}
 \item The set $T_S(x)$ is closed, contains $0$, and contains $\lambda d$ for all $d\in T_S(x)$ and $\lambda>0$. Moreover $T_S(x)\subseteq L(x)$.
@@ -85,7 +85,7 @@ $\ge0$ for all large $k$, which proves (2).
 
 \begin{definition}[Karush--Kuhn--Tucker multipliers]\label{def:kkt-multipliers}
 \uses{def:nonlinear-program, def:gradient-on-a-hilbert-space}
-\source{\cite[Section~5.5.3, pp.~243--244]{BoydVandenberghe2004}; \cite[Theorem~1, p.~484]{KuhnTucker1951}}
+\origin{\cite[Section~5.5.3, pp.~243--244]{BoydVandenberghe2004}; \cite[Theorem~1, p.~484]{KuhnTucker1951}}
 The \emph{Lagrangian function} of the program is
 \[
 \ell(x,\lambda,\mu)=f(x)+\sum_{i=1}^m\lambda_ig_i(x)+\sum_{j=1}^p\mu_jh_j(x)\qquad(x\in U,\ \lambda\in\mathbb{R}^m,\ \mu\in\mathbb{R}^p).
@@ -106,7 +106,7 @@ and all summands $-\lambda_i\nabla g_i(x)\cdot d$ are $\ge0$. So the critical co
 
 \begin{proposition}[Multipliers and the linearised cone]\label{prop:kkt-multipliers-and-the-linearised-cone}
 \uses{def:kkt-multipliers, def:tangent-cone-and-linearised-cone}
-\source{\cite[Section~1, p.~290]{BertsekasOzdaglar2002}}
+\origin{\cite[Section~1, p.~290]{BertsekasOzdaglar2002}}
 Let $x\in S$. There are Karush--Kuhn--Tucker multipliers at $x$ if and only if $\nabla f(x)\cdot d\ge0$ for all $d\in L(x)$.
 \end{proposition}
 
@@ -126,7 +126,7 @@ excludes this is called a constraint qualification.
 
 \begin{definition}[Constraint qualifications]\label{def:constraint-qualifications}
 \uses{def:tangent-cone-and-linearised-cone, def:vector-space-basis}
-\source{\cite[Section~1, pp.~290--291, and p.~317]{BertsekasOzdaglar2002}; \cite[Section~5.2.3, p.~226]{BoydVandenberghe2004}}
+\origin{\cite[Section~1, pp.~290--291, and p.~317]{BertsekasOzdaglar2002}; \cite[Section~5.2.3, p.~226]{BoydVandenberghe2004}}
 Let $x\in S$.
 \begin{enumerate}
 \item The \emph{linear independence condition} holds at $x$ if the vectors $\nabla g_i(x)$ with $i\in I(x)$ and $\nabla h_1(x),\dots,\nabla h_p(x)$ are linearly independent.
@@ -180,7 +180,7 @@ $F(t,w(t))=F(0,0)=h(x)$, and $w'(0)=-(BB^{\mathsf T})^{-1}Bd=0$. The curve $\gam
 
 \begin{theorem}[Tangent cone under a constraint qualification]\label{thm:tangent-cone-under-constraint-qualifications}
 \uses{def:constraint-qualifications}
-\source{\cite[Section~1, pp.~290--291]{BertsekasOzdaglar2002}}
+\origin{\cite[Section~1, pp.~290--291]{BertsekasOzdaglar2002}}
 Let $x\in S$. The Abadie condition $T_S(x)=L(x)$ holds at $x$ in each of the following cases.
 \begin{enumerate}
 \item The Mangasarian--Fromovitz condition holds at $x$, for example because the linear independence condition holds.
@@ -209,7 +209,7 @@ $d\in T_S(x)$, because this set is closed.
 
 \begin{theorem}[Karush--Kuhn--Tucker theorem]\label{thm:karush-kuhn-tucker}
 \uses{def:kkt-multipliers, def:constraint-qualifications}
-\source{\cite[Section~1, pp.~289--291]{BertsekasOzdaglar2002}; \cite[Theorem~1, p.~484]{KuhnTucker1951} (with a similar constraint qualification)}
+\origin{\cite[Section~1, pp.~289--291]{BertsekasOzdaglar2002}; \cite[Theorem~1, p.~484]{KuhnTucker1951} (with a similar constraint qualification)}
 Let $\bar x$ be a local minimiser of the nonlinear program, and suppose that the Abadie condition holds at $\bar x$, for example because of one of the conditions in
 Theorem~\ref{thm:tangent-cone-under-constraint-qualifications}. Then there are $\lambda\in\mathbb{R}^m$ and $\mu\in\mathbb{R}^p$ with $\lambda\ge0$, with $\lambda_ig_i(\bar x)=0$ for $1\le i\le m$, and with
 \[
@@ -225,7 +225,7 @@ Proposition~\ref{prop:kkt-multipliers-and-the-linearised-cone}.
 
 \begin{theorem}[Fritz John conditions]\label{thm:fritz-john-conditions}
 \uses{def:nonlinear-program, def:gradient-on-a-hilbert-space}
-\source{\cite[Proposition~2.1, p.~295]{BertsekasOzdaglar2002} (with additional properties of the multipliers)}
+\origin{\cite[Proposition~2.1, p.~295]{BertsekasOzdaglar2002} (with additional properties of the multipliers)}
 Let $\bar x$ be a local minimiser of the nonlinear program. Then there are numbers $\lambda_0,\dots,\lambda_m\ge0$ and real numbers $\mu_1,\dots,\mu_p$, not all of them $0$, with $\lambda_ig_i(\bar x)=0$ for $1\le i\le m$ and
 \[
 \lambda_0\nabla f(\bar x)+\sum_{i=1}^m\lambda_i\nabla g_i(\bar x)+\sum_{j=1}^p\mu_j\nabla h_j(\bar x)=0.
@@ -262,7 +262,7 @@ For the last claim, $\Lambda(\bar x)\ne\emptyset$ by Theorem~\ref{thm:karush-kuh
 
 \begin{theorem}[Sufficiency for convex programs]\label{thm:kkt-conditions-for-convex-programs}
 \uses{def:kkt-multipliers, def:constraint-qualifications}
-\source{\cite[Section~5.5.3, p.~244]{BoydVandenberghe2004}; \cite[Proposition~27.21]{BauschkeCombettes2017}; \cite[Theorem~2, p.~485]{KuhnTucker1951}}
+\origin{\cite[Section~5.5.3, p.~244]{BoydVandenberghe2004}; \cite[Proposition~27.21]{BauschkeCombettes2017}; \cite[Theorem~2, p.~485]{KuhnTucker1951}}
 Let the program be convex, and let $\bar x\in S$.
 \begin{enumerate}
 \item If the Karush--Kuhn--Tucker conditions hold at $\bar x$, then $\bar x$ is a minimiser of the program.
@@ -325,7 +325,7 @@ We divide by $t_\nu^2$. For $\nu\to\infty$ we obtain $\frac12d\cdot Hd\le0$, a c
 
 \begin{example}[Minimisers without multipliers, and curvature]\label{ex:kkt-conditions-can-fail}
 \uses{thm:karush-kuhn-tucker, thm:fritz-john-conditions, thm:set-of-kkt-multipliers, thm:second-order-kkt-conditions}
-\source{\cite[pp.~483--484]{KuhnTucker1951} (item (1))}
+\origin{\cite[pp.~483--484]{KuhnTucker1951} (item (1))}
 The hypotheses of the theorems cannot be omitted, and the functions $g_i$ matter in the conditions of the second order.
 \begin{enumerate}
 \item Minimise $-x_1$ on $\mathbb{R}^2$ under the constraints $x_2-(1-x_1)^3\le0$ and $-x_2\le0$. The feasible points satisfy $x_1\le1$, and so $\bar x=(1,0)$ is the only minimiser. The gradients of
@@ -343,7 +343,7 @@ The hypotheses of the theorems cannot be omitted, and the functions $g_i$ matter
 
 \begin{example}[Projection onto the simplex, and water filling]\label{ex:projection-on-the-simplex}
 \uses{thm:kkt-conditions-for-convex-programs, thm:second-order-criterion-for-convexity}
-\source{\cite[Example~5.2, p.~245]{BoydVandenberghe2004} (item (2))}
+\origin{\cite[Example~5.2, p.~245]{BoydVandenberghe2004} (item (2))}
 Let $n\ge1$, and let $\Delta$ be the set of the $x\in\mathbb{R}^n$ with $x\ge0$ and $\sum_ix_i=1$. We consider convex programs with the feasible set $\Delta$. All constraints are affine, so by
 Theorem~\ref{thm:kkt-conditions-for-convex-programs} the minimisers are the points at which the Karush--Kuhn--Tucker conditions hold. Let $\lambda_i$ be the multiplier of $-x_i\le0$, and let $\mu$ be
 the multiplier of $\sum_ix_i-1=0$.

@@ -30,7 +30,7 @@ $S+T=\{s+t:s\in S,\ t\in T\}$.
 
 \begin{definition}[Polyhedra and polytopes]\label{def:polyhedron}
 \uses{def:linear-inequality-system, def:convex-hull, def:affine-subspace, prop:affine-span}
-\source{\cite[pp.~2--4]{Kaibel2011}}
+\origin{\cite[pp.~2--4]{Kaibel2011}}
 A \emph{polyhedron} in $\mathbb{R}^n$ is a set of the form
 \[
 P(A,b)=\{x\in\mathbb{R}^n:Ax\le b\}
@@ -44,7 +44,7 @@ $\mathbb{R}^n$ is a polyhedron, with $m=0$, and so is every affine subspace.
 
 \begin{proposition}[Operations on polyhedra]\label{prop:operations-on-polyhedra}
 \uses{def:polyhedron}
-\source{\cite[pp.~4, 7]{Kaibel2011}}
+\origin{\cite[pp.~4, 7]{Kaibel2011}}
 Let $P,P'\subseteq\mathbb{R}^n$ and $Q\subseteq\mathbb{R}^k$ be polyhedra, and let $f\colon\mathbb{R}^n\to\mathbb{R}^k$ be an affine map.
 \begin{enumerate}
 \item The preimage $f^{-1}(Q)$ and the sets $P\cap P'$ and $P\times Q$ are polyhedra.
@@ -70,7 +70,7 @@ $\bigl(\sum_s\lambda_ss,\sum_{s'}\mu_{s'}s'\bigr)=\sum_{s,s'}\lambda_s\mu_{s'}(s
 
 \begin{definition}[Faces]\label{def:face-of-a-polyhedron}
 \uses{def:polyhedron}
-\source{\cite[pp.~5--6]{Kaibel2011}}
+\origin{\cite[pp.~5--6]{Kaibel2011}}
 Let $P\subseteq\mathbb{R}^n$ be a polyhedron. An inequality $c\cdot x\le\delta$ with $c\in\mathbb{R}^n$ and $\delta\in\mathbb{R}$ is \emph{valid} for $P$ if it holds for all $x\in P$. A \emph{face} of $P$ is a set
 of the form $P\cap\{x:c\cdot x=\delta\}$, where $c\cdot x\le\delta$ is valid for $P$. A point $v$ is a \emph{vertex} of $P$ if $\{v\}$ is a face of $P$. An \emph{edge} is a
 face of dimension $1$. If $P$ is nonempty, a \emph{facet} is a nonempty face of dimension $\dim P-1$.
@@ -81,7 +81,7 @@ takes its maximum on $P$.
 
 \begin{proposition}[Faces and inequalities]\label{prop:faces-of-a-polyhedron}
 \uses{def:face-of-a-polyhedron}
-\source{\cite[pp.~5--6]{Kaibel2011}}
+\origin{\cite[pp.~5--6]{Kaibel2011}}
 Let $P=P(A,b)$ be a nonempty polyhedron in $\mathbb{R}^n$, where $A$ has $m$ rows. For $I\subseteq\{1,\dots,m\}$ let $P_I$ be the set of the $x\in P$ with $a_i\cdot x=b_i$ for all $i\in I$. For a
 nonempty set $F\subseteq P$ let $I(F)$ be the set of the $i$ with $a_i\cdot x=b_i$ for all $x\in F$.
 \begin{enumerate}
@@ -125,7 +125,7 @@ $z=\bar x-s(x-\bar x)$ belongs to $P$, because $a_i\cdot z=b_i$ for $i\in I$. We
 
 \begin{theorem}[Vertices of a polyhedron]\label{thm:vertices-of-a-polyhedron}
 \uses{def:face-of-a-polyhedron, def:extreme-point}
-\source{\cite[Theorem~13, p.~6]{Kaibel2011}}
+\origin{\cite[Theorem~13, p.~6]{Kaibel2011}}
 Let $P=P(A,b)\subseteq\mathbb{R}^n$ with $A\in\mathbb{R}^{m\times n}$, let $v\in P$, and let $I=\{i:a_i\cdot v=b_i\}$. The following are equivalent.
 \begin{enumerate}
 \item[(a)] The point $v$ is a vertex of $P$.
@@ -150,7 +150,7 @@ subsets of $\{1,\dots,m\}$ with $n$ elements.
 
 \begin{theorem}[Existence of vertices]\label{thm:existence-of-vertices}
 \uses{def:face-of-a-polyhedron}
-\source{\cite[pp.~5--6]{Kaibel2011} (for the minimal nonempty faces of a polyhedron that contains no line)}
+\origin{\cite[pp.~5--6]{Kaibel2011} (for the minimal nonempty faces of a polyhedron that contains no line)}
 Let $P=P(A,b)\subseteq\mathbb{R}^n$ be nonempty. The following are equivalent.
 \begin{enumerate}
 \item[(a)] The polyhedron $P$ has a vertex.
@@ -175,7 +175,7 @@ Proposition~\ref{prop:faces-of-a-polyhedron}(4) it has a smaller dimension than 
 
 \begin{theorem}[Minkowski--Weyl theorem]\label{thm:minkowski-weyl}
 \uses{def:polyhedron, def:finitely-generated-cone}
-\source{\cite[Theorem~8, p.~4]{Kaibel2011}}
+\origin{\cite[Theorem~8, p.~4]{Kaibel2011}}
 A set $P\subseteq\mathbb{R}^n$ is a polyhedron if and only if there are finite sets $S,T\subseteq\mathbb{R}^n$ with
 \[
 P=\operatorname{conv}(S)+\operatorname{cone}(T).
@@ -200,7 +200,7 @@ $x=\sum_{s\in S}\lambda_ss+\sum_{t\in T}\mu_tt$ with coefficients $\ge0$ and $\s
 
 \begin{corollary}[Polytopes and their vertices]\label{cor:polytope-convex-hull-of-vertices}
 \uses{def:polyhedron, def:face-of-a-polyhedron}
-\source{\cite[Theorem~7.79]{AliprantisBorder2006}; \cite[Theorem~15, p.~7]{Kaibel2011}}
+\origin{\cite[Theorem~7.79]{AliprantisBorder2006}; \cite[Theorem~15, p.~7]{Kaibel2011}}
 Let $n\ge0$.
 \begin{enumerate}
 \item A subset of $\mathbb{R}^n$ is a polytope if and only if it is a bounded polyhedron.
@@ -232,7 +232,7 @@ The second part is the elementary case of the Krein--Milman theorem (Theorem~\re
 
 \begin{proposition}[Recession cone and lineality space]\label{prop:recession-cone-of-a-polyhedron}
 \uses{def:polyhedron, def:finitely-generated-cone, def:face-of-a-polyhedron}
-\source{\cite[Theorems~10, 11, and~15, pp.~5--7]{Kaibel2011}}
+\origin{\cite[Theorems~10, 11, and~15, pp.~5--7]{Kaibel2011}}
 Let $P=P(A,b)\subseteq\mathbb{R}^n$ be nonempty. The \emph{recession cone} $\operatorname{rec}P$ is the set of the $u\in\mathbb{R}^n$ with $x+tu\in P$ for all $x\in P$ and all $t\ge0$. The
 \emph{lineality space} of $P$ is $\operatorname{rec}P\cap(-\operatorname{rec}P)$.
 \begin{enumerate}
@@ -267,7 +267,7 @@ $c\cdot v\ge c\cdot x>\delta$, although $v\in Q$, a contradiction.
 
 \begin{theorem}[Facets and irredundant systems]\label{thm:facets-and-irredundant-systems}
 \uses{def:face-of-a-polyhedron}
-\source{\cite[Theorem~14, p.~6]{Kaibel2011}}
+\origin{\cite[Theorem~14, p.~6]{Kaibel2011}}
 Let $P=P(A,b)\subseteq\mathbb{R}^n$ be a polyhedron of dimension $n$, and suppose that the system $Ax\le b$ is \emph{irredundant}, that is, that the set of solutions becomes larger if
 any one of the inequalities is omitted.
 \begin{enumerate}

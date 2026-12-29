@@ -46,7 +46,7 @@ $D^2q(x)(h,k)=\langle h,k\rangle$.
 
 \begin{theorem}[First-order criterion for convexity]\label{thm:first-order-criterion-for-convexity}
 \uses{def:gradient-on-a-hilbert-space, def:convex-function, def:strictly-convex-function}
-\source{\cite[Propositions~17.7 and~17.10]{BauschkeCombettes2017}; \cite[Theorems~2.1.2 and~2.1.3]{Nesterov2004}; \cite[Section~3.1.3,
+\origin{\cite[Propositions~17.7 and~17.10]{BauschkeCombettes2017}; \cite[Theorems~2.1.2 and~2.1.3]{Nesterov2004}; \cite[Section~3.1.3,
 pp.~69--70]{BoydVandenberghe2004}}
 Let $U\subseteq E$ be open and convex, and let $f\colon U\to\mathbb{R}$ be differentiable. The following are equivalent.
 \begin{enumerate}
@@ -84,7 +84,7 @@ $C\subseteq U$ is a minimiser of $f$ on $C$ if and only if $\langle\nabla f(x),y
 
 \begin{theorem}[Second-order criterion for convexity]\label{thm:second-order-criterion-for-convexity}
 \uses{def:gradient-on-a-hilbert-space, def:convex-function, def:strictly-convex-function, def:positive-definite-matrix}
-\source{\cite[Propositions~17.7 and~17.10]{BauschkeCombettes2017}; \cite[Theorem~2.1.4]{Nesterov2004}; \cite[Section~3.1.4,
+\origin{\cite[Propositions~17.7 and~17.10]{BauschkeCombettes2017}; \cite[Theorem~2.1.4]{Nesterov2004}; \cite[Section~3.1.4,
 p.~71]{BoydVandenberghe2004}}
 Let $U\subseteq E$ be open and convex, and let $f\colon U\to\mathbb{R}$ be twice differentiable at every point of $U$.
 \begin{enumerate}
@@ -109,7 +109,7 @@ The converse of (2) is false. The function $x\mapsto x^4$ on $\mathbb{R}$ is str
 
 \begin{definition}[Strongly convex function]\label{def:strongly-convex-function}
 \uses{def:convex-function, def:hilbert-space}
-\source{\cite[Definition~10.7]{BauschkeCombettes2017}}
+\origin{\cite[Definition~10.7]{BauschkeCombettes2017}}
 Let $C\subseteq E$ be convex and $\mu\ge0$. A function $f\colon C\to\mathbb{R}$ is \emph{$\mu$-strongly convex} if
 \[
 f((1-t)x+ty)\le(1-t)f(x)+tf(y)-\tfrac\mu2\,t(1-t)\|x-y\|^2
@@ -121,7 +121,7 @@ For $\mu=0$ this is convexity. A strongly convex function is strictly convex. Th
 
 \begin{theorem}[Criteria for strong convexity]\label{thm:criteria-for-strong-convexity}
 \uses{def:strongly-convex-function, def:gradient-on-a-hilbert-space}
-\source{\cite[Proposition~10.8]{BauschkeCombettes2017}; \cite[Theorems~2.1.9 and~2.1.11]{Nesterov2004}; \cite[Section~9.1.2,
+\origin{\cite[Proposition~10.8]{BauschkeCombettes2017}; \cite[Theorems~2.1.9 and~2.1.11]{Nesterov2004}; \cite[Section~9.1.2,
 pp.~459--460]{BoydVandenberghe2004}}
 Let $C\subseteq E$ be convex, $f\colon C\to\mathbb{R}$ a function, and $\mu\ge0$.
 \begin{enumerate}
@@ -162,7 +162,7 @@ f(x)-f(y)\le-\langle v,h\rangle-\tfrac\mu2\|h\|^2\le\|v\|\,\|h\|-\tfrac\mu2\|h\|
 
 \begin{theorem}[Minimiser of a strongly convex function]\label{thm:minimiser-of-a-strongly-convex-function}
 \uses{def:strongly-convex-function, def:semicontinuous}
-\source{\cite[Corollary~11.17]{BauschkeCombettes2017}; \cite[Theorem~2.1.8]{Nesterov2004}}
+\origin{\cite[Corollary~11.17]{BauschkeCombettes2017}; \cite[Theorem~2.1.8]{Nesterov2004}}
 Let $C\subseteq E$ be nonempty, closed, and convex, let $\mu>0$, and let $f\colon C\to\mathbb{R}$ be lower semicontinuous and $\mu$-strongly convex. Then $f$ has exactly one minimiser $\bar x$ on $C$, and
 \[
 f(x)\ge f(\bar x)+\tfrac\mu2\|x-\bar x\|^2\qquad\text{for all }x\in C.
@@ -200,7 +200,7 @@ existence of the projection onto a closed convex set (Theorem~\ref{thm:closed-co
 
 \begin{lemma}[Functions with a Lipschitz gradient]\label{lem:descent-lemma}
 \uses{def:gradient-on-a-hilbert-space, def:lipschitz-map}
-\source{\cite[Theorem~18.15]{BauschkeCombettes2017}}
+\origin{\cite[Theorem~18.15]{BauschkeCombettes2017}}
 Let $U\subseteq E$ be open and convex, and let $f\colon U\to\mathbb{R}$ be differentiable. If $\nabla f$ is $L$-Lipschitz on $U$, then
 \[
 \bigl|f(y)-f(x)-\langle\nabla f(x),y-x\rangle\bigr|\le\tfrac L2\|y-x\|^2\qquad\text{for all }x,y\in U.
@@ -219,7 +219,7 @@ follows if we replace $f$ by $-f$.
 
 \begin{theorem}[Baillon--Haddad theorem]\label{thm:baillon-haddad}
 \uses{def:gradient-on-a-hilbert-space, def:convex-function, def:lipschitz-map}
-\source{\cite[Theorem~18.15 and Corollary~18.17]{BauschkeCombettes2017}; \cite[Theorem~2.1]{BauschkeCombettes2010}; \cite[Theorem~2.1.5]{Nesterov2004}}
+\origin{\cite[Propositions~9.b and~10.b, pp.~289--292]{Moreau1965} (the equivalence of (a) and (c), for $L=1$); \cite[Theorem~18.15 and Corollary~18.17]{BauschkeCombettes2017}; \cite[Theorem~2.1]{BauschkeCombettes2010}; \cite[Theorem~2.1.5]{Nesterov2004}}
 Let $f\colon E\to\mathbb{R}$ be convex and differentiable, and let $L>0$. The following are equivalent.
 \begin{enumerate}
 \item[(a)] The gradient $\nabla f$ is $L$-Lipschitz on $E$.
@@ -255,7 +255,7 @@ The hypothesis that $f$ is convex cannot be omitted. The function $f(x)=-\frac12
 
 \begin{proposition}[Operations that preserve convexity]\label{prop:operations-on-convex-functions}
 \uses{def:convex-function}
-\source{\cite[Section~3.2, pp.~79--90]{BoydVandenberghe2004}; \cite[Proposition~8.35]{BauschkeCombettes2017} (item (4))}
+\origin{\cite[Section~3.2, pp.~79--90]{BoydVandenberghe2004}; \cite[Proposition~8.35]{BauschkeCombettes2017} (item (4))}
 Let $C$ be a convex subset of a real vector space $V$, and let $V'$ be a real vector space.
 \begin{enumerate}
 \item If $f$ and $g$ are convex on $C$ and $\alpha,\beta\ge0$, then $\alpha f+\beta g$ is convex on $C$. If $(f_i)_{i\in I}$ is a nonempty family of convex functions on $C$ and
@@ -297,7 +297,7 @@ matrix $X$ is a convex function of $X$.
 
 \begin{theorem}[Convex functions are locally Lipschitz]\label{thm:convex-functions-are-locally-lipschitz}
 \uses{def:convex-function, def:lipschitz-map, def:normed-space}
-\source{\cite[Theorem~8.38 and Corollary~8.39]{BauschkeCombettes2017} (for Hilbert spaces)}
+\origin{\cite[Theorem~8.38 and Corollary~8.39]{BauschkeCombettes2017} (for Hilbert spaces)}
 Let $X$ be a real normed space, $U\subseteq X$ an open convex set, and $f\colon U\to\mathbb{R}$ a convex function.
 \begin{enumerate}
 \item If $r>0$ and $f\le M$ on the open ball $B(a,2r)\subseteq U$, then $f$ is Lipschitz on $B(a,r)$ with the constant $\frac2r(M-f(a))$.
@@ -330,7 +330,7 @@ open set.
 
 \begin{proposition}[Differentiable quasiconvex functions]\label{prop:differentiable-quasiconvex-functions}
 \uses{def:convex-functional, def:gradient-on-a-hilbert-space}
-\source{\cite[Section~3.4.3, p.~99]{BoydVandenberghe2004}}
+\origin{\cite[Section~3.4.3, p.~99]{BoydVandenberghe2004}}
 Let $U\subseteq E$ be open and convex, and let $f\colon U\to\mathbb{R}$ be differentiable. The function $f$ is quasiconvex if and only if
 \[
 \langle\nabla f(x),y-x\rangle\le0\qquad\text{for all }x,y\in U\text{ with }f(y)\le f(x).
@@ -352,7 +352,7 @@ function $x^3$ on $\mathbb{R}$ is quasiconvex, and its derivative vanishes at $0
 
 \begin{example}[Quadratic functions and the logarithm of a sum of exponentials]\label{ex:convex-functions-of-several-variables}
 \uses{thm:second-order-criterion-for-convexity, thm:criteria-for-strong-convexity, thm:baillon-haddad, prop:rules-for-hermitian-matrices}
-\source{\cite[Sections~3.1.4 and~3.1.5, pp.~71--74]{BoydVandenberghe2004}}
+\origin{\cite[Sections~3.1.4 and~3.1.5, pp.~71--74]{BoydVandenberghe2004}}
 We consider functions on $\mathbb{R}^n$.
 \begin{enumerate}
 \item Let $Q\in\mathbb{R}^{n\times n}$ be symmetric, let $b\in\mathbb{R}^n$, and let $q(x)=\frac12x\cdot Qx-b\cdot x$. Then $\nabla q(x)=Qx-b$ and $\nabla^2q(x)=Q$. So $q$ is convex if and only if
@@ -371,7 +371,7 @@ We consider functions on $\mathbb{R}^n$.
 
 \begin{example}[The logarithm of the determinant]\label{ex:convexity-of-the-log-determinant}
 \uses{thm:first-order-criterion-for-convexity, thm:convex-derivative, def:positive-definite-matrix, thm:square-root-of-a-positive-semidefinite-matrix, prop:rules-for-hermitian-matrices, prop:rules-for-positive-semidefinite-matrices}
-\source{\cite[Section~3.1.5, p.~74]{BoydVandenberghe2004}}
+\origin{\cite[Section~3.1.5, p.~74]{BoydVandenberghe2004}}
 Let $P$ be the set of the positive definite matrices in the space of the real symmetric $n\times n$ matrices, with $n\ge1$. It is convex. It is also open: if $X\in P$ and
 $c>0$ is the least value of $h\cdot Xh$ for $\|h\|=1$, then $X+H\in P$ for all symmetric $H$ with $|h\cdot Hh|<c$ for $\|h\|=1$. The function
 $f(X)=-\log\det X$ is strictly convex on $P$. In fact, let $X,Y\in P$ with $X\ne Y$, let $H=Y-X$, and let $R$ be the square root of $X$. The matrix $M=R^{-1}HR^{-1}$ is symmetric
@@ -395,9 +395,10 @@ differentiable in a weaker sense \cite[Section~17.2]{BauschkeCombettes2017}. Nes
 Theorem~\ref{thm:first-order-criterion-for-convexity}(b) as the definition of a convex function of class $C^1$, and he derives it from three requirements that a class
 of functions should satisfy if a point with vanishing gradient is to be a minimiser \cite[pp.~51--53]{Nesterov2004}.
 
-According to Bauschke and Combettes, Baillon and Haddad proved in 1977 that the gradient of a convex function on a Hilbert space is $L$-Lipschitz only if it satisfies the
-stronger inequality (e) of Theorem~\ref{thm:baillon-haddad}. Bauschke and Combettes gave a short proof in 2010, with further equivalent conditions, and they point out that
-an earlier theorem of Moreau contains a part of it \cite[Theorem~2.1 and Remark~2.2]{BauschkeCombettes2010}. The proof on this page is the one of Nesterov
+Moreau proved in 1965 that a lower semicontinuous convex function on a Hilbert space has a gradient that does not increase distances if and only if its difference from
+$\frac12\|\cdot\|^2$ is convex \cite[Propositions~9.b and~10.b, pp.~289--292]{Moreau1965}. This is the equivalence of (a) and (c) in Theorem~\ref{thm:baillon-haddad} for $L=1$. According to Bauschke
+and Combettes, Baillon and Haddad proved in 1977 that a Lipschitz gradient satisfies the stronger inequality (e). Bauschke and Combettes gave a short proof in 2010, with further
+equivalent conditions, and compared the theorem with the one of Moreau \cite[Theorem~2.1 and Remark~2.2]{BauschkeCombettes2010}. The proof on this page is the one of Nesterov
 \cite[Theorem~2.1.5]{Nesterov2004}.
 
 % formalisation-note

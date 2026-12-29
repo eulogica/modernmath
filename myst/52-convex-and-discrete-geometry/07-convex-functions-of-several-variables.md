@@ -422,12 +422,15 @@ definition of a convex function of class $C^1$, and he derives it from three req
 class of functions should satisfy if a point with vanishing gradient is to be a minimiser (pp.
 51–53 of {cite}`Nesterov2004`).
 
-According to Bauschke and Combettes, Baillon and Haddad proved in 1977 that the gradient of a
-convex function on a Hilbert space is $L$-Lipschitz only if it satisfies the stronger inequality
-(e) of {prf:ref}`thm-baillon-haddad`. Bauschke and Combettes gave a short proof in 2010, with
-further equivalent conditions, and they point out that an earlier theorem of Moreau contains a
-part of it (Theorem 2.1 and Remark 2.2 of {cite}`BauschkeCombettes2010`). The proof on this page
-is the one of Nesterov (Theorem 2.1.5 of {cite}`Nesterov2004`).
+Moreau proved in 1965 that a lower semicontinuous convex function on a Hilbert space has a
+gradient that does not increase distances if and only if its difference from $\frac12\|\cdot\|^2$
+is convex (Propositions 9.b and 10.b, pp. 289–292 of {cite}`Moreau1965`). This is the equivalence
+of (a) and (c) in {prf:ref}`thm-baillon-haddad` for $L=1$. According to Bauschke and Combettes,
+Baillon and Haddad proved in 1977 that a Lipschitz gradient satisfies the stronger inequality (e).
+Bauschke and Combettes gave a short proof in 2010, with further equivalent conditions, and
+compared the theorem with the one of Moreau (Theorem 2.1 and Remark 2.2 of
+{cite}`BauschkeCombettes2010`). The proof on this page is the one of Nesterov (Theorem 2.1.5 of
+{cite}`Nesterov2004`).
 
 % formalisation-note
 

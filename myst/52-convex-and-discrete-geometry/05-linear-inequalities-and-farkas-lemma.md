@@ -325,11 +325,12 @@ of 1936, and its idea goes back to work of Fourier in the early nineteenth centu
 to {prf:ref}`cor-strict-linear-inequalities` is an exercise in the lecture notes of Schrijver, who
 names it after Motzkin (Exercise 2.19 of {cite}`Schrijver2017`).
 
-Von Stengel compares the alternatives for homogeneous systems with the duality theorem of linear
-programming and with the minimax theorem for games {cite:p}`vonStengel2024`. He attributes the
-first part of {prf:ref}`thm-gordan-stiemke-tucker` to Tucker, and the other two parts to Gordan
-and to Stiemke, whose paper of 1915 contains a proof of Gordan's theorem as well (pp. 3, 9–10, 15
-of {cite}`vonStengel2024`).
+Gordan proved part (2) of {prf:ref}`thm-gordan-stiemke-tucker` for real coefficients in 1873, by
+induction on the number of the equations (pp. 23–27 of {cite}`Gordan1873`). Stiemke proved part
+(3) in 1915, by induction on the number of the unknowns, and he deduced part (2) from it (pp.
+340–342 of {cite}`Stiemke1915`). Von Stengel attributes part (1) to Tucker, and he compares the
+three alternatives with the duality theorem of linear programming and with the minimax theorem for
+games (pp. 3, 9–10, 15 of {cite}`vonStengel2024`).
 
 % formalisation-note
 
