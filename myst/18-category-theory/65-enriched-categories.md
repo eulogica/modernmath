@@ -259,17 +259,7 @@ In general a natural transformation of the underlying functors need not be $\mat
 :::{prf:proposition} Opposite of an enriched category
 :label: prop-enriched-opposite
 
-Let $\mathcal V$ have a *braiding*, that is, a natural isomorphism with components $c_{X,Y}\colon X\otimes Y\to Y\otimes X$ such that
-
-$$
-\begin{aligned}
-\lambda_X\,c_{X,I}&=\rho_X,\qquad\rho_X\,c_{I,X}=\lambda_X,\\
-\alpha\,c_{X,Y\otimes Z}\,\alpha&=(1\otimes c_{X,Z})\,\alpha\,(c_{X,Y}\otimes1),\\
-\alpha^{-1}\,c_{X\otimes Y,Z}\,\alpha^{-1}&=(c_{X,Z}\otimes1)\,\alpha^{-1}\,(1\otimes c_{Y,Z}).
-\end{aligned}
-$$
-
-For a $\mathcal V$-category $\mathcal A$ there is a $\mathcal V$-category $\mathcal A^{\mathrm{op}}$ with the same objects, the hom-objects $\mathcal A^{\mathrm{op}}(x,y)=\mathcal A(y,x)$, the identities $j_x$, and the composition
+Let $\mathcal V$ be a braided monoidal category with the braiding $c$. For a $\mathcal V$-category $\mathcal A$ there is a $\mathcal V$-category $\mathcal A^{\mathrm{op}}$ with the same objects, the hom-objects $\mathcal A^{\mathrm{op}}(x,y)=\mathcal A(y,x)$, the identities $j_x$, and the composition
 
 $$
 \mathcal A(z,y)\otimes\mathcal A(y,x)\xrightarrow{c}\mathcal A(y,x)\otimes\mathcal A(z,y)\xrightarrow{M}\mathcal A(z,x).
@@ -279,7 +269,7 @@ If $\mathcal V$ is locally small, then $(\mathcal A^{\mathrm{op}})_0=(\mathcal A
 :::
 
 :::{prf:proof}
-The unit equations hold because $Mc(j\otimes1)=M(1\otimes j)c_{I,X}=\rho_Xc_{I,X}=\lambda_X$ for $X=\mathcal A(y,x)$, and similarly $Mc(1\otimes j)=\lambda_Xc_{X,I}=\rho_X$. For the associativity let $A=\mathcal A(w,z)$, $B=\mathcal A(z,y)$, and $C=\mathcal A(y,x)$. By the naturality of $c$ and the associativity of $M$,
+By {prf:ref}`prop-braiding-equations`(1) we have $\lambda_Xc_{X,I}=\rho_X$ and $\rho_Xc_{I,X}=\lambda_X$. The unit equations hold because $Mc(j\otimes1)=M(1\otimes j)c_{I,X}=\rho_Xc_{I,X}=\lambda_X$ for $X=\mathcal A(y,x)$, and similarly $Mc(1\otimes j)=\lambda_Xc_{X,I}=\rho_X$. For the associativity let $A=\mathcal A(w,z)$, $B=\mathcal A(z,y)$, and $C=\mathcal A(y,x)$. By the naturality of $c$ and the associativity of $M$,
 
 $$
 \begin{aligned}
@@ -289,7 +279,7 @@ Mc\,(1\otimes Mc)\,\alpha&=M(M\otimes1)(c_{B,C}\otimes1)\,c_{A,B\otimes C}\,\alp
 \end{aligned}
 $$
 
-The third equation for $c$, applied to $A$, $C$, and $B$, and the fourth, applied to $A$, $B$, and $C$, show that
+The first hexagon identity for $A$, $C$, and $B$ and the second one for $A$, $B$, and $C$ show that
 
 $$
 \begin{aligned}
