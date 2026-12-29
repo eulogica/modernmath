@@ -32,7 +32,6 @@ Composition with an epimorphism does not change the image of a morphism. So if $
 
 \begin{theorem}[Rules for pseudo-elements]\label{thm:rules-for-pseudo-elements}
 \uses{def:pseudo-element, def:exact-sequence}
-\origin{\cite[Section~1.9]{Borceux1994Vol2}}
 Let $f\colon A\to B$ and $g\colon B\to C$ be morphisms of $\mathcal A$.
 \begin{enumerate}
 \item The morphism $f$ is zero if and only if $f(x)=0$ for all $x\in^*A$.
@@ -57,7 +56,6 @@ A morphism is pseudo-equal to a zero morphism if and only if it is zero, because
 
 \begin{proposition}[Differences]\label{prop:differences-of-pseudo-elements}
 \uses{def:pseudo-element}
-\origin{\cite[Section~1.9]{Borceux1994Vol2}}
 Let $f\colon A\to B$ be a morphism of $\mathcal A$, and let $x,y\in^*A$ with $f(x)=f(y)$. There is $z\in^*A$ with $f(z)=0$ such that for every morphism $g\colon A\to D$ we have $g(z)=g(x)$ if $g(y)=0$, and $g(z)=g(y)$ if $g(x)=0$.
 \end{proposition}
 
@@ -68,7 +66,6 @@ Let $x$ and $y$ be represented by $x\colon X\to A$ and $y\colon Y\to A$. There a
 
 \begin{proposition}[Pseudo-elements of a pullback]\label{prop:pseudo-elements-of-pullbacks}
 \uses{def:pseudo-element, def:special-limits}
-\origin{\cite[Section~1.9]{Borceux1994Vol2}}
 Let $P$ be the pullback of $f\colon A\to C$ and $g\colon B\to C$, with the projections $p_A$ and $p_B$. For all $x\in^*A$ and $y\in^*B$ with $f(x)=g(y)$ there is $z\in^*P$ with $p_A(z)=x$ and $p_B(z)=y$.
 \end{proposition}
 
@@ -91,7 +88,7 @@ The pseudo-element $z$ of Proposition~\ref{prop:pseudo-elements-of-pullbacks} is
 
 \history
 
-Borceux treats pseudo-elements and uses them to prove the diagram lemmas \cite[Section~1.9]{Borceux1994Vol2}. Bergman mentions the generalised members of Mac Lane's book and embedding theorems as two ways to chase elements in a general abelian category \cite[Section~1]{Bergman2012}. A counterexample in Mathlib, on which Example~\ref{ex:pseudo-elements}(3) is modelled, was written to correct the assertion that the pseudo-element of a pullback is unique. Its documentation credits a discussion on MathOverflow.
+Borceux works with pseudo-elements \cite[Section~1.9]{Borceux1994Vol2} and uses them to prove the diagram lemmas \cite[Section~1.10]{Borceux1994Vol2}. The rules on this page are the ones in the file of Mathlib on pseudo-elements, which refers to this book. Bergman mentions the generalised members of Mac Lane's book and embedding theorems as two ways to chase elements in a general abelian category \cite[Section~1]{Bergman2012}. A counterexample in Mathlib, on which Example~\ref{ex:pseudo-elements}(3) is modelled, was written to correct the assertion that the pseudo-element of a pullback is unique. Its documentation credits a discussion on MathOverflow.
 
 % formalisation-note
 

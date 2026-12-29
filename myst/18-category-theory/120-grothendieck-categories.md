@@ -217,7 +217,7 @@ By AB 5) and Zorn's lemma there is also a maximal subobject $C$ of $I$ with $C\c
 
 % history
 
-Grothendieck proved in 1957 that an abelian category with a generator that satisfies AB 5) has enough injective objects, by a construction that repeats a pushout along all subobjects of the generator transfinitely often (\S1.10 of {cite}`Grothendieck1957`). He used it to define the cohomology of sheaves by derived functors. The Stacks Project gives this construction in a functorial form (Tag 079H of {cite}`StacksProject`).
+Grothendieck proved in 1957 that an abelian category with a generator that satisfies AB 5) has enough injective objects, by a construction that repeats a pushout along all subobjects of the generator transfinitely often (\S1.10 of {cite}`Grothendieck1957`). The paper uses it to define the cohomology of sheaves by derived functors. The Stacks Project gives this construction in a functorial form (Tag 079H of {cite}`StacksProject`).
 
 Gabriel's thesis develops the theory of these categories, under the name of categories with generators and exact inductive limits. It contains injective envelopes, for which it refers to Eckmann and Schopf in the case of modules, the category of left exact functors on a small abelian category, and the theory of quotient categories (Chapitres II and III of {cite}`Gabriel1962`). Freyd's book of 1964 defines a Grothendieck category as a complete, well-powered abelian category with the property AB 5), so that a generator is an additional condition there (Section 5.2, p. 111 of {cite}`Freyd1964`). It proves the existence of injective envelopes with a generator in three ways, and notes that the generator is necessary (Section 6.2, pp. 126–131 of {cite}`Freyd1964`).
 

@@ -87,7 +87,10 @@ Let $F\colon\mathcal C\to\mathcal D$ be left adjoint to $G\colon\mathcal D\to\ma
 (1) Let $\eta$ be the unit of the adjunction. The bijection is $\Phi(h)=G(h)\eta_X$ for $h\colon FX\to Y$. If $G$ is $k$-linear, then $\Phi$ is a homomorphism of $k$-modules. By the naturality of $\eta$ we have $\Phi(F(f))=\eta_{X'}f$ for $f\colon X\to X'$. So
 
 $$
-\Phi(F(r_1f_1+r_2f_2))=\eta_{X'}(r_1f_1+r_2f_2)=r_1\Phi(F(f_1))+r_2\Phi(F(f_2))=\Phi(r_1F(f_1)+r_2F(f_2)),
+\begin{aligned}
+\Phi(F(r_1f_1+r_2f_2))&=\eta_{X'}(r_1f_1+r_2f_2)\\
+&=r_1\Phi(F(f_1))+r_2\Phi(F(f_2))=\Phi(r_1F(f_1)+r_2F(f_2)),
+\end{aligned}
 $$
 
 and $F$ is $k$-linear, since $\Phi$ is injective. The converse is dual.

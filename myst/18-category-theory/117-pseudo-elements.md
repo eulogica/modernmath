@@ -88,7 +88,7 @@ The pseudo-element $z$ of {prf:ref}`prop-pseudo-elements-of-pullbacks` is not un
 
 % history
 
-Borceux treats pseudo-elements and uses them to prove the diagram lemmas (Section 1.9 of {cite}`Borceux1994Vol2`). Bergman mentions the generalised members of Mac Lane's book and embedding theorems as two ways to chase elements in a general abelian category (Section 1 of {cite}`Bergman2012`). A counterexample in Mathlib, on which {prf:ref}`ex-pseudo-elements`(3) is modelled, was written to correct the assertion that the pseudo-element of a pullback is unique. Its documentation credits a discussion on MathOverflow.
+Borceux works with pseudo-elements (Section 1.9 of {cite}`Borceux1994Vol2`) and uses them to prove the diagram lemmas (Section 1.10 of {cite}`Borceux1994Vol2`). The rules on this page are the ones in the file of Mathlib on pseudo-elements, which refers to this book. Bergman mentions the generalised members of Mac Lane's book and embedding theorems as two ways to chase elements in a general abelian category (Section 1 of {cite}`Bergman2012`). A counterexample in Mathlib, on which {prf:ref}`ex-pseudo-elements`(3) is modelled, was written to correct the assertion that the pseudo-element of a pullback is unique. Its documentation credits a discussion on MathOverflow.
 
 % formalisation-note
 

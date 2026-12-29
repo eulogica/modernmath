@@ -68,7 +68,10 @@ Let $0\to A'\to A\to A''\to0$ be an exact sequence in $\mathcal A$.
 (1) For every object $B$ the sequence
 
 $$
-\mathrm{Ext}^{n-1}(A',B)\to\mathrm{Ext}^n(A'',B)\to\mathrm{Ext}^n(A,B)\to\mathrm{Ext}^n(A',B)\to\mathrm{Ext}^{n+1}(A'',B)
+\begin{aligned}
+\mathrm{Ext}^{n-1}(A',B)&\to\mathrm{Ext}^n(A'',B)\to\mathrm{Ext}^n(A,B)\\
+&\to\mathrm{Ext}^n(A',B)\to\mathrm{Ext}^{n+1}(A'',B)
+\end{aligned}
 $$
 
 is exact. If two of the terms with a common neighbour vanish, then so does the neighbour, and this gives the three inequalities.
@@ -169,15 +172,11 @@ The equivalence of (1) and (2) follows from {prf:ref}`thm-characterisations-of-p
 
 Let $\mathcal A$ be a hereditary abelian category, and let $X$ and $Y$ be complexes in $\mathcal A$.
 
-1. Suppose that $X$ is bounded or that countable coproducts exist and are exact in $\mathcal A$. Then there is an isomorphism in $\mathrm D(\mathcal A)$
-
-   $$
-   X\cong\bigoplus_{n\in\mathbb Z}H^n(X)[-n].
-   $$
+1. The complex $X$ is isomorphic in $\mathrm D(\mathcal A)$ to the complex with the objects $H^n(X)$ and with zero differentials. If $X$ is bounded, then this complex is the finite direct sum $\bigoplus_nH^n(X)[-n]$.
 1. If $X$ and $Y$ are bounded, then there is an isomorphism of abelian groups
 
    $$
-   \mathrm{Hom}_{\mathrm D(\mathcal A)}(X,Y)\cong\bigoplus_{n\in\mathbb Z}\mathcal A\bigl(H^n(X),H^n(Y)\bigr)\oplus\bigoplus_{n\in\mathbb Z}\mathrm{Ext}^1\bigl(H^n(X),H^{n-1}(Y)\bigr).
+   \mathrm{Hom}_{\mathrm D(\mathcal A)}(X,Y)\cong\bigoplus_{n\in\mathbb Z}\Bigl(\mathcal A\bigl(H^n(X),H^n(Y)\bigr)\oplus\mathrm{Ext}^1\bigl(H^n(X),H^{n-1}(Y)\bigr)\Bigr).
    $$
 
 :::
@@ -189,7 +188,7 @@ $$
 0\to X^{n-1}\xrightarrow{u}E\to H^n(X)\to0
 $$
 
-under the epimorphism $X^{n-1}\to B^n$. This means that there is a morphism $v\colon E\to Z^n(X)$ that is compatible with $X^{n-1}\to B^n$ and with the identity of $H^n(X)$. Let $C_n$ be the complex with the differential $u\colon X^{n-1}\to E$ in the degrees $n-1$ and $n$ and with zero objects in the other degrees. It has the cohomology $H^n(X)$ in degree $n$, and it has no other cohomology. The epimorphism $E\to H^n(X)$ gives a quasi-isomorphism $C_n\to H^n(X)[-n]$. The identity of $X^{n-1}$ and the morphism $E\to Z^n(X)\to X^n$ give a morphism of complexes $C_n\to X$, which induces an isomorphism on $H^n$. Only finitely many of the objects $C_n$ are needed if $X$ is bounded, since it suffices to use the integers $n$ with $H^n(X)\neq0$. The direct sum of these complexes $C_n$ has quasi-isomorphisms to $X$ and to $\bigoplus_nH^n(X)[-n]$, because cohomology commutes with the direct sum.
+under the epimorphism $X^{n-1}\to B^n$. This means that there is a morphism $v\colon E\to Z^n(X)$ that is compatible with $X^{n-1}\to B^n$ and with the identity of $H^n(X)$. Let $C_n$ be the complex with the differential $u\colon X^{n-1}\to E$ in the degrees $n-1$ and $n$ and with zero objects in the other degrees. It has the cohomology $H^n(X)$ in degree $n$, and it has no other cohomology. The epimorphism $E\to H^n(X)$ gives a quasi-isomorphism $C_n\to H^n(X)[-n]$. The identity of $X^{n-1}$ and the morphism $E\to Z^n(X)\to X^n$ give a morphism of complexes $C_n\to X$, which induces an isomorphism on $H^n$. In every degree at most two of the complexes $C_n$ are not zero, and so their direct sum $C$ exists. Its cohomology is the direct sum of the cohomology of the complexes $C_n$. So the morphism $C\to X$ is a quasi-isomorphism. The morphisms $C_n\to H^n(X)[-n]$ give a quasi-isomorphism from $C$ to the complex with the objects $H^n(X)$ and with zero differentials.
 
 (2) By (1) we can assume that $X=\bigoplus_mA_m[-m]$ and $Y=\bigoplus_nB_n[-n]$ with finitely many nonzero objects $A_m=H^m(X)$ and $B_n=H^n(Y)$. We have $\mathrm{Hom}_{\mathrm D(\mathcal A)}(A_m[-m],B_n[-n])=\mathrm{Ext}^{m-n}(A_m,B_n)$. This group is zero unless $m-n\in\{0,1\}$.
 :::
@@ -198,7 +197,7 @@ under the epimorphism $X^{n-1}\to B^n$. This means that there is a morphism $v\c
 :label: ex-homological-dimension
 
 1. The category of vector spaces over a field is semisimple.
-1. Subgroups of free abelian groups are free. So $\mathbf{Ab}$ is hereditary, and its global dimension is $1$, because $\mathrm{Ext}^1(\mathbb Z/2,\mathbb Z)\neq0$. Every bounded complex of abelian groups is isomorphic in the derived category to the direct sum of its shifted cohomology groups. This isomorphism is not natural, since by {prf:ref}`thm-complexes-in-hereditary-categories`(2) there are nonzero morphisms that are zero on cohomology.
+1. Subgroups of free abelian groups are free. So $\mathbf{Ab}$ is hereditary, and its global dimension is $1$, because $\mathrm{Ext}^1(\mathbb Z/2,\mathbb Z)\neq0$. Every complex of abelian groups is isomorphic in the derived category to its cohomology, considered as a complex with zero differentials. This isomorphism is not natural, since by {prf:ref}`thm-complexes-in-hereditary-categories`(2) there are nonzero morphisms that are zero on cohomology.
 1. Let $\mathcal A$ be the category of finite abelian groups. It has no nonzero projective object ({prf:ref}`ex-projective-objects`), but its global dimension is $1$. An extension of finite abelian groups is finite, and so the groups $\mathrm{Ext}^1$ of $\mathcal A$ and of $\mathbf{Ab}$ agree. Hence the functors $\mathrm{Ext}^1(A,-)$ are right exact on $\mathcal A$, and $\mathcal A$ is hereditary. Every nonzero object has the projective dimension $1$.
 1. The $\mathbb Z/4$-module $\mathbb Z/2$ has infinite projective dimension. It is not projective, since it is not a direct summand of a free module. In the exact sequence $0\to\mathbb Z/2\to\mathbb Z/4\to\mathbb Z/2\to0$ the module in the middle is projective. So $d=\operatorname{pd}(\mathbb Z/2)$ satisfies $d=d+1$ and $d\ge1$ by {prf:ref}`thm-projective-dimension-and-exact-sequences`(2), and $d=\infty$.
 

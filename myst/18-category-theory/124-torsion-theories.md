@@ -85,7 +85,7 @@ $$
 (3) By the proof of (2) the map $\mathcal A(T',t(X))\to\mathcal A(T',X)$ is bijective for $T'\in\mathcal T$. The second statement is dual.
 :::
 
-We say that a torsion theory *has canonical sequences* if every object has a short exact sequence as in {prf:ref}`thm-canonical-sequence-of-a-torsion-theory`. The object $t(X)$ is the *torsion subobject* of $X$. Many authors include this condition in the definition of a torsion theory, or of a *torsion pair*. {prf:ref}`thm-characterisation-of-torsion-classes` shows that it is satisfied in most categories of interest.
+We say that a torsion theory *has canonical sequences* if every object has a short exact sequence as in {prf:ref}`thm-canonical-sequence-of-a-torsion-theory`. The object $t(X)$ is the *torsion subobject* of $X$. This condition is often a part of the definition of a torsion theory, which is then also called a *torsion pair*. {prf:ref}`thm-characterisation-of-torsion-classes` shows that it is satisfied in most categories of interest.
 
 :::{prf:theorem} Torsion theories and idempotent radicals
 :label: thm-torsion-theories-and-idempotent-radicals

@@ -1,7 +1,7 @@
 (sec-gabriel-popescu-theorem)=
 # The Gabriel–Popescu theorem and embeddings into modules
 
-The Gabriel–Popescu theorem describes every Grothendieck category as a full subcategory of a category of modules. If $G$ is a generator and $R$ is its ring of endomorphisms, then the functor $\mathrm{Hom}(G,-)$ to the right $R$-modules is full and faithful, and it has an exact left adjoint. With projective generators one also obtains the theorem of Freyd and Mitchell, that every small abelian category has a full, faithful, and exact functor to a category of modules.
+The Gabriel–Popescu theorem describes every Grothendieck category as a full subcategory of a category of modules. If $G$ is a generator and $R$ is its ring of endomorphisms, then the functor $\mathrm{Hom}(G,-)$ to the right $R$-modules is full and faithful, and it has an exact left adjoint. With projective generators one also obtains the Freyd–Mitchell embedding theorem, by which every small abelian category has a full, faithful, and exact functor to a category of modules.
 
 This page contains the following statements.
 
@@ -9,7 +9,7 @@ This page contains the following statements.
 * {prf:ref}`lem-monomorphisms-and-tensor-products-with-a-generator` and {prf:ref}`thm-gabriel-popescu` are the Gabriel–Popescu theorem and its main step.
 * {prf:ref}`cor-grothendieck-categories-as-reflective-subcategories` characterises Grothendieck categories, and {prf:ref}`cor-injective-objects-and-gabriel-popescu` is about injective objects.
 * {prf:ref}`thm-projective-generators-and-modules` treats projective generators, and {prf:ref}`cor-categories-of-modules` characterises the categories of modules.
-* {prf:ref}`thm-embedding-into-modules` constructs embeddings into modules from the opposite of a Grothendieck category. Together with ind-objects it gives a proof of the theorem of Freyd and Mitchell ({prf:ref}`thm-freyd-mitchell`).
+* {prf:ref}`thm-embedding-into-modules` constructs embeddings into modules from the opposite of a Grothendieck category. Together with ind-objects it gives a proof of the Freyd–Mitchell embedding theorem ({prf:ref}`thm-freyd-mitchell`).
 * {prf:ref}`cor-embedding-of-sets-of-objects` is the version for sets of objects of a large abelian category.
 * {prf:ref}`ex-gabriel-popescu` contains examples.
 
@@ -21,7 +21,7 @@ $$
 
 to the category of right $R$-modules, with $h_G(G)=R$. For an object $X$ and a set $I$ let $X^{(I)}$ be the coproduct of copies of $X$ indexed by $I$. A generator of an abelian category is an object $G$ such that for every subobject $U\neq X$ of an object $X$ there is a morphism $G\to X$ that does not factor through $U$ ({prf:ref}`def-grothendieck-axioms`). If $\mathcal A$ has small coproducts, then $G$ is a generator if and only if the morphism $G^{(\mathcal A(G,X))}\to X$ with the components $x\in\mathcal A(G,X)$ is an epimorphism for every object $X$. It is also equivalent that $h_G$ is faithful, which means that $G$ is a separator.
 
-## The theorem of Gabriel and Popescu
+## The Gabriel–Popescu theorem
 
 :::{prf:theorem} Tensor products with an object
 :label: thm-tensor-products-with-an-object
@@ -148,7 +148,7 @@ is bijective for every $X\in S$ and every object $Y$ of $\mathcal A$.
 By {prf:ref}`cor-injective-coseparator` there is an injective coseparator $E$ in $\mathcal A$. For every $X\in S$ the morphism $X\to E^{\mathcal A(X,E)}$ with the components $f\in\mathcal A(X,E)$ is a monomorphism. Let $I$ be the disjoint union of the sets $\mathcal A(X,E)$ for $X\in S$, together with one further element. The product $E^I$ exists by {prf:ref}`thm-basic-properties-of-grothendieck-categories`(3). It is injective, and it is a coseparator. For every $X\in S$ there is a monomorphism $X\to E^I$. So $P=E^I$ is a projective generator of $\mathcal A^{\mathrm{op}}$, because in an abelian category a separator is a generator. In $\mathcal A^{\mathrm{op}}$ there are epimorphisms $P\to X$ for $X\in S$. The functor $H=h_P$ has the stated properties by {prf:ref}`thm-projective-generators-and-modules`.
 :::
 
-The theorem of Freyd and Mitchell ({prf:ref}`thm-freyd-mitchell`) follows, because the opposite of a small abelian category is a full subcategory of a Grothendieck category of ind-objects with an exact inclusion functor ({prf:ref}`thm-ind-objects-of-an-abelian-category`).
+The Freyd–Mitchell embedding theorem ({prf:ref}`thm-freyd-mitchell`) follows, because the opposite of a small abelian category is a full subcategory of a Grothendieck category of ind-objects with an exact inclusion functor ({prf:ref}`thm-ind-objects-of-an-abelian-category`).
 
 :::{prf:corollary} Embedding of sets of objects
 :label: cor-embedding-of-sets-of-objects

@@ -37,7 +37,7 @@ The multiplication of matrices is associative, because composition in $\mathcal 
 Matrices of the same size can be added, and composition is bilinear since it is bilinear in $\mathcal C$. So $\mathrm{Mat}(\mathcal C)$ is preadditive, or $k$-linear, and $J$ has the stated properties. The empty sequence is a zero object, because its only endomorphism is $0$. Let $A=(A_1,\dots,A_n)$ and $B=(B_1,\dots,B_m)$, and let $D=(A_1,\dots,A_n,B_1,\dots,B_m)$ be the concatenation. The block matrices
 
 $$
-\begin{pmatrix}1_A\\0\end{pmatrix}\colon A\to D,\qquad\begin{pmatrix}0\\1_B\end{pmatrix}\colon B\to D,\qquad\begin{pmatrix}1_A&0\end{pmatrix}\colon D\to A,\qquad\begin{pmatrix}0&1_B\end{pmatrix}\colon D\to B
+\begin{pmatrix}1_A\\0\end{pmatrix}\colon A\to D,\quad\begin{pmatrix}0\\1_B\end{pmatrix}\colon B\to D,\quad\begin{pmatrix}1_A&0\end{pmatrix}\colon D\to A,\quad\begin{pmatrix}0&1_B\end{pmatrix}\colon D\to B
 $$
 
 satisfy the equations of {prf:ref}`def-matrix-of-a-morphism`. So $D$ is a direct sum of $A$ and $B$, and the category is additive. The first part of (2) follows by induction.
@@ -60,7 +60,10 @@ We choose a direct sum of $FA_1,\dots,FA_n$ in $\mathcal D$ for every sequence, 
 Let $G$ and $H$ be additive functors from $\mathrm{Mat}(\mathcal C)$ to $\mathcal D$, and let $\alpha\colon GJ\to HJ$ be a natural transformation. By {prf:ref}`thm-additive-envelope` the object $A=(A_1,\dots,A_n)$ is a direct sum of the $JA_j$, with injections $s_j$ and projections $p_j$. If $\tau\colon G\to H$ is a natural transformation that extends $\alpha$, then $\tau_AG(s_j)=H(s_j)\alpha_{A_j}$ for all $j$. Hence $\tau_A=\sum_jH(s_j)\alpha_{A_j}G(p_j)$, and so $\tau$ is unique. We define $\tau_A$ by this formula. For a morphism $f$ from $A$ to $B=(B_1,\dots,B_m)$, where $s_i'$ and $p_i'$ are the injections and projections of $B$, we have
 
 $$
-H(f)\tau_A=\sum_{i,j}H(s_i')H(Jf_{ij})\alpha_{A_j}G(p_j)=\sum_{i,j}H(s_i')\alpha_{B_i}G(Jf_{ij})G(p_j)=\tau_BG(f).
+\begin{aligned}
+H(f)\tau_A&=\sum_{i,j}H(s_i')H(Jf_{ij})\alpha_{A_j}G(p_j)\\
+&=\sum_{i,j}H(s_i')\alpha_{B_i}G(Jf_{ij})G(p_j)=\tau_BG(f).
+\end{aligned}
 $$
 
 So $\tau$ is natural, and $\tau_{JA}=\alpha_A$. This shows that composition with $J$ is full and faithful. So it is an equivalence by {prf:ref}`thm-equivalence-criterion`.
@@ -125,7 +128,10 @@ The *additive Karoubi envelope* of $\mathcal C$ is the Karoubi envelope $\mathrm
 (2) By {prf:ref}`thm-karoubi-universal` composition with the canonical functor is an equivalence from the category of functors $\mathrm{Kar}(\mathrm{Mat}(\mathcal C))\to\mathcal D$ to the category of functors $\mathrm{Mat}(\mathcal C)\to\mathcal D$. A functor $G$ on the Karoubi envelope is additive if its restriction to $\mathrm{Mat}(\mathcal C)$ is. Indeed, let $f$ and $g$ be morphisms $(X,e)\to(X',e')$. The object $(X,e)$ is a retract of $X$, with $i\colon(X,e)\to X$ and $r\colon X\to(X,e)$ and $ri=1$, and similarly $(X',e')$ with $i'$ and $r'$. Then $i'fr$ and $i'gr$ are morphisms of $\mathrm{Mat}(\mathcal C)$, and
 
 $$
-G(f+g)=G(r')G(i'fr+i'gr)G(i)=G(r')\bigl(G(i'fr)+G(i'gr)\bigr)G(i)=G(f)+G(g).
+\begin{aligned}
+G(f+g)&=G(r')G(i'fr+i'gr)G(i)\\
+&=G(r')\bigl(G(i'fr)+G(i'gr)\bigr)G(i)=G(f)+G(g).
+\end{aligned}
 $$
 
 So the equivalence restricts to the additive functors. We combine it with {prf:ref}`thm-universal-property-of-the-additive-envelope`.
