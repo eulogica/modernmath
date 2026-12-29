@@ -1233,3 +1233,201 @@ ex:not-submanifolds:
       image is dense and not closed. That the image is not an embedded submanifold, and the
       other examples, are not in these declarations.
     checked: 2026-12-29
+
+def:smooth-vector-bundle:
+  - decl: [ContMDiffVectorBundle, ContMDiffSection]
+    match: definition
+    note: >-
+      Vector bundles of class C^n whose fibre is a normed space over a nontrivially normed
+      field, and their sections of class C^n over the whole base. The atlas is part of the
+      data, the coordinate changes between its elements are of class C^n, and the base may
+      have a boundary. Sections over open subsets and homomorphisms are expressed there by
+      the predicates ContMDiffOn and ContMDiff.
+    checked: 2026-12-29
+  - decl: Bundle.Trivialization.mem_maximalAtlas_contMDiffFiberwiseLinear_iff
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2): a linear local trivialisation belongs to the maximal atlas of class C^n if and
+      only if its coordinate changes with all elements of the given atlas, in both directions,
+      are of class C^n.
+    checked: 2026-12-29
+
+prop:total-space-smooth-vector-bundle:
+  - decl: [Bundle.TotalSpace.isManifold, Bundle.contMDiff_proj, Bundle.Trivialization.contMDiffAt_section_iff, Bundle.contMDiffAt_section_iff]
+    match: partial
+    note: >-
+      The smooth structure on the total space in (2), the smoothness of the projection, and the
+      first claim of (4): a section is of class C^n as a map to the total space if and only if
+      its component in a local trivialisation is. The Hausdorff property and the countable base
+      of the total space, and the uniqueness of the structure, are not in these declarations.
+    checked: 2026-12-29
+  - decl: [Bundle.isSubmersion_proj, Bundle.Trivialization.contMDiffAt_section_iff_of_mem_maximalAtlas]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says in (3) that the projection is a submersion. The second is (1) for sections:
+      every element of the maximal atlas can be used to test their smoothness.
+    checked: 2026-12-29
+
+thm:smooth-vector-bundle-from-trivialisations:
+  - decl: [VectorPrebundle.contMDiffVectorBundle, VectorBundleCore.instContMDiffVectorBundle]
+    match: partial
+    note: >-
+      The existence in (1) and in (2), for class C^n and normed spaces as fibres over a
+      nontrivially normed field. In the first the sets with the bijections are given, and in
+      the second only the coordinate changes. The two uniqueness claims are not in these
+      declarations.
+    checked: 2026-12-29
+
+prop:smooth-sections-frames:
+  - decl: [IsLocalFrameOn, contMDiffOn_iff_localFrameCoeff]
+    match: partial
+    note: >-
+      The first is the definition of a smooth frame in (2). The second is the last claim of (2),
+      for the frame that belongs to an element of the atlas and a basis of the fibre.
+    checked: 2026-12-29
+  - decl: [IsLocalFrameOn.trivialization_mem_maximalAtlas, Bundle.Trivialization.isLocalFrameOn_symm_of_mem_maximalAtlas, IsLocalFrameOn.contMDiffOn_coeff, IsLocalFrameOn.exists_of_linearIndependent]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the correspondence in (2) between smooth frames and smooth local
+      trivialisations, and with U = M they give (3). The third says that the coefficients of a
+      smooth section in a smooth frame are smooth. The fourth is (4) if the given sections form
+      a basis at the point.
+    checked: 2026-12-29
+
+prop:existence-smooth-sections:
+  - decl: [ContMDiffSection.exists_apply_eq_isCompact_tsupport_subset, ContMDiffSection.exists_eventuallyEq_isCompact_tsupport_subset]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (2). The second is (1) for a compact set A, and there the extension has
+      compact support. They hold for class C^n with n ≤ ∞. The case of a closed set A is not in
+      these declarations.
+    checked: 2026-12-29
+
+prop:smooth-bundle-homomorphisms:
+  - decl: ContMDiff.clm_bundle_apply
+    match: partial
+    note: >-
+      The first claim of (3), for a family of continuous linear maps between the fibres that is
+      a section of class C^n of the bundle of linear maps.
+    checked: 2026-12-29
+
+thm:operations-smooth-vector-bundles:
+  - decl: [Bundle.Prod.contMDiffVectorBundle, ContMDiffVectorBundle.continuousLinearMap, ContMDiffVectorBundle.continuousAlternatingMap, ContMDiffVectorBundle.pullback, ContMDiff.continuousAlternatingMap_bundle_apply]
+    match: partial
+    note: >-
+      The first three are the sums, the bundles of linear maps, and the bundles of alternating
+      maps in (1), and the fourth is the pullback in (2). The last one is one direction of the
+      criterion in (3): the values of a smooth family of alternating maps on smooth sections are
+      smooth. All are for class C^n.
+    checked: 2026-12-29
+  - decl: [ContMDiffVectorBundle.tensorProduct, Bundle.Pullback.contMDiff_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The tensor products in (1). The second says that a map into the total space of f^*E is of
+      class C^n if and only if its two components are. That the total space is a closed embedded
+      submanifold of the product is not in these declarations.
+    checked: 2026-12-29
+
+prop:tangent-cotangent-bundle:
+  - decl: TangentBundle.contMDiffVectorBundle
+    match: partial
+    note: >-
+      The first claim of (1): the tangent bundle of a manifold of class C^(n+1) is a vector
+      bundle of class C^n.
+    checked: 2026-12-29
+  - decl: TauCeti.CotangentBundle
+    source: tauceti
+    match: partial
+    note: >-
+      The definition of the cotangent bundle in (3), as the total space of the bundle of the
+      continuous linear functionals on the tangent spaces.
+    checked: 2026-12-29
+
+thm:tensoriality:
+  - decl: [TensorialAt.pointwise, TensorialAt.mkHom, TensorialAt.mkHom_apply]
+    match: partial
+    note: >-
+      Part (1) for k = 1, at one point x: an additive operation on sections that are
+      differentiable at x, and that is compatible with the multiplication by functions which are
+      differentiable at x, depends only on the value of the section at x, and it is given there
+      by a continuous linear map. The file has a version for two arguments. The smoothness in
+      (2) and (3) is not in these declarations.
+    checked: 2026-12-29
+
+def:smooth-subbundle:
+  - decl: TauCeti.HasLocalContMDiffSubbundleFrames
+    source: tauceti
+    match: definition
+    note: >-
+      A family of subspaces of the fibres that has frames of class C^n near every point, which
+      is the criterion in part (1) of the theorem on subbundles. The rank is the number of
+      elements of the index set of the frames.
+    checked: 2026-12-29
+
+thm:smooth-subbundles:
+  - decl: [TauCeti.HasLocalContMDiffSubbundleFrames.contMDiffVectorBundle, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiff_totalSpace_inclusion, TauCeti.isSmoothEmbedding_totalSpace_subbundle, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiffVectorBundle_quotientPrebundle, TauCeti.HasLocalContMDiffSubbundleFrames.contMDiff_totalSpace_mkQ, TauCeti.hasLocalContMDiffSubbundleFrames_ker]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are the claims on D in (2) without the uniqueness: the subbundle is a
+      vector bundle with the subspace topology, and its inclusion is smooth and a smooth
+      embedding. The next two are the claims on E/D in (2) without the uniqueness, and the last
+      one is the claim on the kernel in (3), for class C^n. The image in (3) is not in these
+      declarations.
+    checked: 2026-12-29
+
+thm:smooth-bundle-metrics:
+  - decl: Bundle.ContMDiffRiemannianMetric
+    match: definition
+    note: >-
+      The definition of a smooth metric for real vector bundles of class C^n, as a family of
+      continuous bilinear forms.
+    checked: 2026-12-29
+  - decl: [TauCeti.nonempty_contMDiffRiemannianMetric, ContMDiffAt.gramSchmidtNormed_bundle, TauCeti.exists_isLocalFrameOn_orthonormal]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1) for real vector bundles, for class C^n with n ≤ ∞ over Hausdorff
+      σ-compact manifolds. The second is the smoothness of the Gram–Schmidt process in (2), and
+      the third gives orthonormal frames near every point. Metrics on complex vector bundles
+      are not in these declarations.
+    checked: 2026-12-29
+
+cor:smooth-complements:
+  - decl: [ContMDiff.exists_contMDiff_clm_bundle_rightInverse, TauCeti.exists_fin_spanning_contMDiffSection]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first claim of (2), for real vector bundles over Hausdorff σ-compact
+      manifolds. The second is the main step of (3) in another form: over a compact manifold
+      finitely many smooth sections span every fibre of a real vector bundle.
+    checked: 2026-12-29
+
+prop:normal-bundle:
+  - decl: [TauCeti.SmoothEmbedding.tangentRangeContMDiffVectorBundle, TauCeti.SmoothEmbedding.normalSpaceContMDiffVectorBundle, TauCeti.SmoothEmbedding.orthogonalNormalBundleDiffeomorph, TauCeti.SmoothEmbedding.normalBundleDiffeomorphOfLevel, Manifold.IsSubmersion.contMDiffVectorBundle_ker_mfderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      For a smooth embedding the first two say that the tangent spaces form a subbundle, and
+      that the normal spaces form a vector bundle; the third compares the normal bundle with the
+      orthogonal complements. The fourth is the last claim of (2), on regular values, and the
+      fifth is the first claim of (3). The normal bundle of a preimage of a submanifold of
+      positive dimension, and (4), are not in these declarations.
+    checked: 2026-12-29
+
+ex:smooth-vector-bundles:
+  - decl: [TauCeti.exists_linearIndependent_contMDiff_sphere_tangentFrame, TauCeti.instIsContMDiffMoebiusCore, Projectivization.isContMDiff_twistCore]
+    source: tauceti
+    match: partial
+    note: >-
+      The first contains (1): the unit spheres of dimension 0, 1, 3, and 7 have smooth frames of
+      the tangent bundle. The second is the smoothness of the Möbius bundle in (3), and the
+      third, for k = −1, is the tautological line bundle in (4) with the coordinate changes
+      between the standard charts of the projective space. The other claims are not in these
+      declarations.
+    checked: 2026-12-29

@@ -6488,6 +6488,14 @@
    "start": 149,
    "kind": "theorem"
   },
+  "Bundle.Prod.contMDiffVectorBundle": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 670,
+   "end": 680,
+   "start": 669,
+   "kind": "instance"
+  },
   "Bundle.Pullback": {
    "file": "Mathlib/Data/Bundle.lean",
    "module": "Mathlib.Data.Bundle",
@@ -6551,6 +6559,14 @@
    "end": 623,
    "start": 613,
    "kind": "def"
+  },
+  "Bundle.Trivialization.contMDiffAt_section_iff": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 576,
+   "end": 582,
+   "start": 574,
+   "kind": "theorem"
   },
   "Bundle.Trivialization.contMDiffOn_section_baseSet_iff": {
    "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
@@ -29121,6 +29137,14 @@
    "start": 204,
    "kind": "def"
   },
+  "ContMDiff.clm_bundle_apply": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Hom.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Hom",
+   "line": 338,
+   "end": 343,
+   "start": 335,
+   "kind": "lemma"
+  },
   "ContMDiff.codRestrict_sphere": {
    "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
    "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
@@ -29152,6 +29176,14 @@
    "end": 632,
    "start": 631,
    "kind": "theorem"
+  },
+  "ContMDiff.continuousAlternatingMap_bundle_apply": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContinuousAlternatingMap.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap",
+   "line": 408,
+   "end": 414,
+   "start": 405,
+   "kind": "lemma"
   },
   "ContMDiff.iff_comp_isImmersion": {
    "file": "Mathlib/Geometry/Manifold/Immersion.lean",
@@ -29263,6 +29295,38 @@
    "line": 393,
    "end": 394,
    "start": 393,
+   "kind": "instance"
+  },
+  "ContMDiffVectorBundle": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 316,
+   "end": 320,
+   "start": 312,
+   "kind": "class"
+  },
+  "ContMDiffVectorBundle.continuousAlternatingMap": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContinuousAlternatingMap.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap",
+   "line": 134,
+   "end": 136,
+   "start": 134,
+   "kind": "instance"
+  },
+  "ContMDiffVectorBundle.continuousLinearMap": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Hom.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Hom",
+   "line": 131,
+   "end": 133,
+   "start": 131,
+   "kind": "instance"
+  },
+  "ContMDiffVectorBundle.pullback": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Pullback",
+   "line": 38,
+   "end": 45,
+   "start": 36,
    "kind": "instance"
   },
   "ContextFreeGrammar": {
@@ -61739,6 +61803,14 @@
    "end": 120,
    "start": 99,
    "kind": "theorem"
+  },
+  "IsLocalFrameOn": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/LocalFrame.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.LocalFrame",
+   "line": 129,
+   "end": 132,
+   "start": 124,
+   "kind": "structure"
   },
   "IsLocalHomeomorph": {
    "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
@@ -129720,6 +129792,30 @@
    "start": 210,
    "kind": "theorem"
   },
+  "TensorialAt.mkHom": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tensoriality.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tensoriality",
+   "line": 186,
+   "end": 208,
+   "start": 184,
+   "kind": "def"
+  },
+  "TensorialAt.mkHom_apply": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tensoriality.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tensoriality",
+   "line": 210,
+   "end": 213,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "TensorialAt.pointwise": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tensoriality.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tensoriality",
+   "line": 133,
+   "end": 165,
+   "start": 131,
+   "kind": "lemma"
+  },
   "TestFunction": {
    "file": "Mathlib/Analysis/Distribution/TestFunction.lean",
    "module": "Mathlib.Analysis.Distribution.TestFunction",
@@ -138307,6 +138403,14 @@
    "start": 743,
    "kind": "instance"
   },
+  "VectorBundleCore.instContMDiffVectorBundle": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 631,
+   "end": 636,
+   "start": 629,
+   "kind": "instance"
+  },
   "VectorBundleCore.localTriv": {
    "file": "Mathlib/Topology/VectorBundle/Basic.lean",
    "module": "Mathlib.Topology.VectorBundle.Basic",
@@ -138450,6 +138554,14 @@
    "end": 837,
    "start": 818,
    "kind": "structure"
+  },
+  "VectorPrebundle.contMDiffVectorBundle": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 733,
+   "end": 743,
+   "start": 732,
+   "kind": "theorem"
   },
   "VectorPrebundle.toFiberBundle": {
    "file": "Mathlib/Topology/VectorBundle/Basic.lean",
@@ -145017,6 +145129,14 @@
    "end": 64,
    "start": 62,
    "kind": "theorem"
+  },
+  "contMDiffOn_iff_localFrameCoeff": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/LocalFrame.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.LocalFrame",
+   "line": 526,
+   "end": 530,
+   "start": 524,
+   "kind": "lemma"
   },
   "contMDiffOn_iff_of_mem_maximalAtlas": {
    "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",

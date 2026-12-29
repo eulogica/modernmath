@@ -742,6 +742,38 @@
    "start": 531,
    "kind": "theorem"
   },
+  "Bundle.Pullback.contMDiff_iff": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Pullback.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Pullback",
+   "line": 138,
+   "end": 145,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "Bundle.Trivialization.contMDiffAt_section_iff_of_mem_maximalAtlas": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/MaximalAtlas.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas",
+   "line": 488,
+   "end": 494,
+   "start": 486,
+   "kind": "theorem"
+  },
+  "Bundle.Trivialization.isLocalFrameOn_symm_of_mem_maximalAtlas": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/FrameTrivialization.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization",
+   "line": 511,
+   "end": 524,
+   "start": 508,
+   "kind": "theorem"
+  },
+  "Bundle.Trivialization.mem_maximalAtlas_contMDiffFiberwiseLinear_iff": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/MaximalAtlas.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas",
+   "line": 332,
+   "end": 351,
+   "start": 329,
+   "kind": "theorem"
+  },
   "Bundle.isSubmersion_proj": {
    "file": "TauCeti/Geometry/Manifold/VectorBundle/Submersion.lean",
    "module": "TauCeti.Geometry.Manifold.VectorBundle.Submersion",
@@ -2958,6 +2990,14 @@
    "start": 180,
    "kind": "theorem"
   },
+  "ContMDiff.exists_contMDiff_clm_bundle_rightInverse": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Hom/Splitting.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Hom.Splitting",
+   "line": 46,
+   "end": 86,
+   "start": 45,
+   "kind": "theorem"
+  },
   "ContMDiff.isImmersion_of_injective_mfderiv": {
    "file": "TauCeti/Geometry/Manifold/Immersion/Differential.lean",
    "module": "TauCeti.Geometry.Manifold.Immersion.Differential",
@@ -2980,6 +3020,14 @@
    "line": 89,
    "end": 93,
    "start": 88,
+   "kind": "theorem"
+  },
+  "ContMDiffAt.gramSchmidtNormed_bundle": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/GramSchmidt.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt",
+   "line": 140,
+   "end": 146,
+   "start": 138,
    "kind": "theorem"
   },
   "ContMDiffMap.cutoffExtend": {
@@ -3046,12 +3094,28 @@
    "start": 360,
    "kind": "theorem"
   },
+  "ContMDiffSection.exists_eventuallyEq_isCompact_tsupport_subset": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Section/Extension.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Section.Extension",
+   "line": 496,
+   "end": 510,
+   "start": 493,
+   "kind": "theorem"
+  },
   "ContMDiffSection.instModuleContMDiffMap": {
    "file": "TauCeti/Geometry/Manifold/VectorBundle/Section/Module.lean",
    "module": "TauCeti.Geometry.Manifold.VectorBundle.Section.Module",
    "line": 69,
    "end": 75,
    "start": 68,
+   "kind": "instance"
+  },
+  "ContMDiffVectorBundle.tensorProduct": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/TensorProduct.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.TensorProduct",
+   "line": 182,
+   "end": 183,
+   "start": 179,
    "kind": "instance"
   },
   "Continuous.exists_joined_one_mul_mul_star_eq": {
@@ -8313,6 +8377,30 @@
    "start": 114,
    "kind": "theorem"
   },
+  "IsLocalFrameOn.contMDiffOn_coeff": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/FrameTrivialization.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization",
+   "line": 419,
+   "end": 442,
+   "start": 417,
+   "kind": "theorem"
+  },
+  "IsLocalFrameOn.exists_of_linearIndependent": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/FrameTrivialization.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization",
+   "line": 373,
+   "end": 415,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "IsLocalFrameOn.trivialization_mem_maximalAtlas": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/FrameTrivialization.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization",
+   "line": 341,
+   "end": 363,
+   "start": 338,
+   "kind": "theorem"
+  },
   "IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction": {
    "file": "TauCeti/Analysis/Variational/FirstVariation.lean",
    "module": "TauCeti.Analysis.Variational.FirstVariation",
@@ -10143,6 +10231,14 @@
    "line": 370,
    "end": 378,
    "start": 367,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersion.contMDiffVectorBundle_ker_mfderiv": {
+   "file": "TauCeti/Geometry/Manifold/Distribution/Submersion.lean",
+   "module": "TauCeti.Geometry.Manifold.Distribution.Submersion",
+   "line": 159,
+   "end": 166,
+   "start": 153,
    "kind": "theorem"
   },
   "Manifold.IsSubmersion.contMDiff_comp_iff": {
@@ -14275,6 +14371,14 @@
    "end": 110,
    "start": 103,
    "kind": "theorem"
+  },
+  "Projectivization.isContMDiff_twistCore": {
+   "file": "TauCeti/Geometry/Manifold/Projectivization/LineBundle.lean",
+   "module": "TauCeti.Geometry.Manifold.Projectivization.LineBundle",
+   "line": 273,
+   "end": 277,
+   "start": 271,
+   "kind": "instance"
   },
   "Projectivization.isSmoothEmbedding_projector": {
    "file": "TauCeti/Geometry/Manifold/Projectivization/Projector.lean",
@@ -19436,6 +19540,14 @@
    "start": 603,
    "kind": "theorem"
   },
+  "TauCeti.CotangentBundle": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Cotangent/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic",
+   "line": 105,
+   "end": 107,
+   "start": 102,
+   "kind": "abbrev"
+  },
   "TauCeti.CuntzLE": {
    "file": "TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence",
@@ -23882,6 +23994,46 @@
    "line": 434,
    "end": 439,
    "start": 432,
+   "kind": "theorem"
+  },
+  "TauCeti.HasLocalContMDiffSubbundleFrames": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Subbundle.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Subbundle",
+   "line": 250,
+   "end": 252,
+   "start": 244,
+   "kind": "def"
+  },
+  "TauCeti.HasLocalContMDiffSubbundleFrames.contMDiffVectorBundle": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Subbundle.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Subbundle",
+   "line": 336,
+   "end": 357,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "TauCeti.HasLocalContMDiffSubbundleFrames.contMDiffVectorBundle_quotientPrebundle": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Quotient.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Quotient",
+   "line": 395,
+   "end": 401,
+   "start": 394,
+   "kind": "theorem"
+  },
+  "TauCeti.HasLocalContMDiffSubbundleFrames.contMDiff_totalSpace_inclusion": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Subbundle.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Subbundle",
+   "line": 361,
+   "end": 378,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "TauCeti.HasLocalContMDiffSubbundleFrames.contMDiff_totalSpace_mkQ": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Quotient.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Quotient",
+   "line": 428,
+   "end": 450,
+   "start": 427,
    "kind": "theorem"
   },
   "TauCeti.HasMinMaxLowerBound.exists_singularValue_le_compression": {
@@ -31468,12 +31620,44 @@
    "start": 48,
    "kind": "theorem"
   },
+  "TauCeti.SmoothEmbedding.normalBundleDiffeomorphOfLevel": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/NormalSpace/VectorBundle/LevelTrivialization.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.LevelTrivialization",
+   "line": 53,
+   "end": 83,
+   "start": 49,
+   "kind": "def"
+  },
+  "TauCeti.SmoothEmbedding.normalSpaceContMDiffVectorBundle": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/NormalSpace/VectorBundle/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic",
+   "line": 403,
+   "end": 418,
+   "start": 401,
+   "kind": "theorem"
+  },
+  "TauCeti.SmoothEmbedding.orthogonalNormalBundleDiffeomorph": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/NormalSpace/VectorBundle/Orthogonal.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Orthogonal",
+   "line": 82,
+   "end": 101,
+   "start": 74,
+   "kind": "def"
+  },
   "TauCeti.SmoothEmbedding.range_mfderiv_eq_ker_mfderiv_of_regularLevel": {
    "file": "TauCeti/Geometry/Manifold/RegularValue/Embedding.lean",
    "module": "TauCeti.Geometry.Manifold.RegularValue.Embedding",
    "line": 53,
    "end": 63,
    "start": 50,
+   "kind": "theorem"
+  },
+  "TauCeti.SmoothEmbedding.tangentRangeContMDiffVectorBundle": {
+   "file": "TauCeti/Geometry/Manifold/SmoothEmbedding/NormalSpace/VectorBundle/TangentSubbundle.lean",
+   "module": "TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.TangentSubbundle",
+   "line": 96,
+   "end": 103,
+   "start": 94,
    "kind": "theorem"
   },
   "TauCeti.SpinPolarizationData.cliffordEquivEnd": {
@@ -37484,6 +37668,14 @@
    "start": 59,
    "kind": "theorem"
   },
+  "TauCeti.exists_fin_spanning_contMDiffSection": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Section/FiniteSpan.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteSpan",
+   "line": 45,
+   "end": 78,
+   "start": 43,
+   "kind": "theorem"
+  },
   "TauCeti.exists_finset_dirichletDomain_inter_eq": {
    "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
    "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Basic",
@@ -37684,6 +37876,14 @@
    "start": 50,
    "kind": "theorem"
   },
+  "TauCeti.exists_isLocalFrameOn_orthonormal": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/GramSchmidt.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt",
+   "line": 219,
+   "end": 233,
+   "start": 217,
+   "kind": "theorem"
+  },
   "TauCeti.exists_isManifold_transverseFiberProduct_isSmoothEmbedding": {
    "file": "TauCeti/Geometry/Manifold/FiberProduct/Manifold.lean",
    "module": "TauCeti.Geometry.Manifold.FiberProduct.Manifold",
@@ -37754,6 +37954,14 @@
    "line": 119,
    "end": 197,
    "start": 107,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_linearIndependent_contMDiff_sphere_tangentFrame": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Sphere/Parallelizable.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Sphere.Parallelizable",
+   "line": 381,
+   "end": 389,
+   "start": 377,
    "kind": "theorem"
   },
   "TauCeti.exists_linearIndependent_smul_mem_span": {
@@ -38876,6 +39084,14 @@
    "start": 125,
    "kind": "theorem"
   },
+  "TauCeti.hasLocalContMDiffSubbundleFrames_ker": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/ConstantRank.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.ConstantRank",
+   "line": 120,
+   "end": 128,
+   "start": 117,
+   "kind": "theorem"
+  },
   "TauCeti.hasRNP_iff_finite_measures": {
    "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/Universal.lean",
    "module": "TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Universal",
@@ -39269,6 +39485,14 @@
    "line": 359,
    "end": 361,
    "start": 357,
+   "kind": "instance"
+  },
+  "TauCeti.instIsContMDiffMoebiusCore": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Moebius/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Moebius.Basic",
+   "line": 48,
+   "end": 51,
+   "start": 47,
    "kind": "instance"
   },
   "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
@@ -40381,6 +40605,14 @@
    "line": 515,
    "end": 522,
    "start": 512,
+   "kind": "theorem"
+  },
+  "TauCeti.isSmoothEmbedding_totalSpace_subbundle": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Subbundle.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Subbundle",
+   "line": 957,
+   "end": 970,
+   "start": 954,
    "kind": "theorem"
   },
   "TauCeti.isSolvable_upperTriangular": {
@@ -41589,6 +41821,14 @@
    "line": 407,
    "end": 426,
    "start": 401,
+   "kind": "theorem"
+  },
+  "TauCeti.nonempty_contMDiffRiemannianMetric": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Riemannian/Existence.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence",
+   "line": 85,
+   "end": 114,
+   "start": 82,
    "kind": "theorem"
   },
   "TauCeti.nonempty_dihedralGroup_mulEquiv_weylGroup": {

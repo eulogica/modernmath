@@ -951,6 +951,7 @@ stem	primary	secondary	note
 58-global-analysis/04-smooth-partitions-of-unity	58A05	57R40 57R42 57R12	embeddings (57R40) and immersions (57R42) in differential topology; smooth approximations (57R12)
 58-global-analysis/05-vector-fields-integral-curves	58A05	57R25 37C10 34A12	vector fields (57R25); flows induced by ordinary differential equations (37C10); initial value problems, existence and uniqueness of solutions (34A12)
 58-global-analysis/07-submanifolds	58A05	57R40 58C25	embeddings in differential topology (57R40); differentiable maps on manifolds (58C25)
+58-global-analysis/08-smooth-vector-bundles	58A05	57R22 55R25	topology of vector bundles and fibre bundles in differential topology (57R22); sphere bundles and vector bundles in algebraic topology (55R25)
 58-global-analysis/06-submersions-and-constant-rank	58C25	57R35 58A05	differentiable mappings in differential topology (57R35); foundations of differentiable manifolds (58A05)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
 60-probability/02-conditional-expectation	60A10	28A25 28B05	integrals of functions with values in a Banach space (28B05)
