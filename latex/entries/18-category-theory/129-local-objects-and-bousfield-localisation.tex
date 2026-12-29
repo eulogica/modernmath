@@ -17,7 +17,7 @@ We enlarge the universe so that the arrows between two objects form a set in all
 
 \begin{definition}[Local objects and local equivalences]\label{def:local-object}
 \uses{def:category, def:hom-functors}
-\origin{\cite[Section~2.5]{Krause2010}}
+\origin{\cite[Section~2.5]{Krause2010}, for local objects}
 Let $\mathcal C$ be a category. An arrow $s\colon Y\to Y'$ and an object $Z$ of $\mathcal C$ are \emph{orthogonal} if the map
 \[
 \mathcal C(Y',Z)\longrightarrow\mathcal C(Y,Z),\qquad g\mapsto gs,
@@ -51,7 +51,7 @@ Assertion (1) is the definition, and (2) follows from the corresponding properti
 
 \begin{theorem}[Local objects and reflective subcategories]\label{thm:local-objects-and-reflective-subcategories}
 \uses{def:local-object, def:adjunction, def:unit-counit, def:full-faithful, def:categorical-localisation}
-\origin{\cite[Proposition~2.5.2 and Corollaries~2.5.3 and~2.5.4]{Krause2010}}
+\origin{\cite[Proposition~2.5.2 and Corollaries~2.5.3 and~2.5.4]{Krause2010}, for (2) and~(3); \cite[Example~3.5.2]{Krause2010}, for (1) and categories with coproducts}
 Let $F\colon\mathcal C\to\mathcal D$ be left adjoint to a fully faithful functor $G\colon\mathcal D\to\mathcal C$ with unit $\eta$. Let $P$ be the class of the objects $GY$ for the objects $Y$ of $\mathcal D$.
 \begin{enumerate}
 \item An arrow of $\mathcal C$ is a $P$-local equivalence if and only if $F$ inverts it. For example, all arrows $\eta_X\colon X\to GFX$ are $P$-local equivalences.
@@ -110,7 +110,7 @@ Conversely, let $X$ be $W$-local. The functor $\mathcal C(-,X)\colon\mathcal C^{
 
 \begin{theorem}[Existence of Bousfield localisations]\label{thm:existence-of-bousfield-localisations}
 \uses{def:local-object, def:categorical-localisation, def:adjunction, def:reflective-subcategory}
-\origin{\cite[Proposition~3.2.3, for a calculus of left fractions]{Krause2010}}
+\origin{\cite[Proposition~3.2.3]{Krause2010}, for the equivalence of (1) and~(2) and a calculus of left fractions}
 Let $L\colon\mathcal C\to\mathcal D$ be a localisation at a class $W$ of arrows. The following conditions are equivalent.
 \begin{enumerate}
 \item The functor $L$ has a right adjoint.
@@ -133,7 +133,7 @@ by $L(u)$ and by Proposition~\ref{prop:morphisms-to-local-objects}, which are na
 
 \begin{theorem}[Localisations as endofunctors]\label{thm:localisation-endofunctors}
 \uses{def:functor, def:natural-transformation, def:adjunction, def:unit-counit, def:reflective-subcategory}
-\origin{\cite[Propositions~2.4.1 and~2.6.1]{Krause2010}}
+\origin{\cite[Propositions~2.4.1 and~2.6.1]{Krause2010}, without condition~(3)}
 Let $T\colon\mathcal C\to\mathcal C$ be a functor, and let $\eta\colon1_{\mathcal C}\to T$ be a natural transformation. The following conditions are equivalent.
 \begin{enumerate}
 \item We have $T\eta=\eta T$, and this natural transformation $T\to T^2$ is an isomorphism.
@@ -164,7 +164,7 @@ Suppose that (2) holds. We may assume that $T=GF$ and that $\eta$ is the unit. B
 
 \history
 
-The characterisation of the localisations with a right adjoint is contained in the work of Gabriel and Zisman on the calculus of fractions, to which Krause refers \cite[Propositions~2.3.1 and~2.6.1 and Section~2.11]{Krause2010}. The name refers to Bousfield, who studied localisations of the category of spectra with respect to homology theories in 1979. Krause explains that in stable homotopy theory it is common to regard localisations as endofunctors, and that this is the origin of the term Bousfield localisation \cite[Section~4.17]{Krause2010}. The statements on local objects on this page follow Krause's survey, in which most of them are proved for classes with a calculus of left fractions \cite[Sections~2.3 to~2.6 and~3.2]{Krause2010}.
+The characterisation of the localisations with a right adjoint is contained in the work of Gabriel and Zisman on the calculus of fractions, to which Krause refers \cite[Proposition~2.3.1 and Section~2.11]{Krause2010}. The name refers to Bousfield, who studied localisations of the category of spectra with respect to homology theories in 1979. Krause explains that in stable homotopy theory it is common to regard localisations as endofunctors, as in the work of Bousfield, and that this explains the term Bousfield localisation \cite[Section~4.17]{Krause2010}. The statements on local objects on this page follow Krause's survey \cite[Sections~2.3 to~2.6 and~3.2]{Krause2010}. The survey proves the statements on the arrows into local objects and on the existence of a right adjoint for classes with a calculus of left fractions.
 
 % formalisation-note
 

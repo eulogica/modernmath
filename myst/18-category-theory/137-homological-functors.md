@@ -146,7 +146,7 @@ Let $\mathcal A$ be an abelian category.
 
 % history
 
-Verdier introduces these functors under the name cohomological functors (Chapter II, Definition 1.1.5 of {cite}`Verdier1996`), and Krause uses the same name (Section 4.4 of {cite}`Krause2010`). The Stacks Project calls a covariant functor homological and a contravariant functor cohomological (Tag 0147 of {cite}`StacksProject`). This page follows that usage. Both Verdier and the Stacks Project define the long exact sequence with the notation $H^n(X)=H(X[n])$.
+Verdier introduces these functors under the name cohomological functors (Chapter II, Definition 1.1.5 of {cite}`Verdier1996`), and Krause and Yekutieli use the same name (Section 4.4 of {cite}`Krause2010`), (Definition 5.2.5 of {cite}`Yekutieli2020`). The Stacks Project calls a covariant functor homological and a contravariant functor cohomological (Tag 0147 of {cite}`StacksProject`). This page follows that usage. Both Verdier and the Stacks Project define the long exact sequence with the notation $H^n(X)=H(X[n])$.
 
 Krause uses weak kernels to show that the coherent functors on a triangulated category, the cokernels of natural transformations between functors $\mathcal C(-,X)$, form an abelian category (Lemma A.2 of {cite}`Krause2010`).
 

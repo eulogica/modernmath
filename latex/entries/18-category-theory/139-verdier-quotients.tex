@@ -102,6 +102,7 @@ The functor $L$ is triangulated by construction. By Proposition~\ref{prop:proper
 
 \begin{definition}[Verdier quotient]\label{def:verdier-quotient}
 \uses{def:arrows-with-cone-in-a-subcategory, def:categorical-localisation, thm:localisation-of-triangulated-categories, thm:arrows-with-cone-in-a-subcategory}
+\origin{\cite[Chapter~II, Section~2.2.10]{Verdier1996}}
 \source{see also \cite[Section~4.6]{Krause2010} and \cite[Tag~05RI]{StacksProject}}
 Let $\mathcal S$ be a triangulated subcategory of a triangulated category $\mathcal C$. The \emph{Verdier quotient} $\mathcal C/\mathcal S$ is the localisation of $\mathcal C$ at the class $W_{\mathcal S}$, with the structure of a triangulated category of Theorem~\ref{thm:localisation-of-triangulated-categories}. The localisation functor $Q\colon\mathcal C\to\mathcal C/\mathcal S$ is called the \emph{quotient functor}.
 \end{definition}
@@ -110,8 +111,8 @@ For the existence of $\mathcal C/\mathcal S$ as a category with small hom-sets w
 
 \begin{theorem}[Properties of Verdier quotients]\label{thm:properties-of-verdier-quotients}
 \uses{def:verdier-quotient, def:triangulated-subcategory, def:triangulated-functor, def:homological-functor, prop:kernels-are-thick-subcategories}
-\origin{\cite[Chapter~II, Corollary~2.2.11]{Verdier1996}}
-\source{see also \cite[Proposition~4.6.2]{Krause2010} and \cite[Tags~05RJ and~05RK]{StacksProject}}
+\origin{\cite[Chapter~II, Corollary~2.2.11]{Verdier1996}, for (2)--(4)}
+\source{\cite[Proposition~4.6.2]{Krause2010}; see also \cite[Tags~05RJ and~05RK]{StacksProject}}
 Let $\mathcal S$ be a triangulated subcategory of a triangulated category $\mathcal C$ with the quotient functor $Q\colon\mathcal C\to\mathcal C/\mathcal S$.
 \begin{enumerate}
 \item An arrow $f$ of $\mathcal C$ satisfies $Q(f)=0$ if and only if $f$ factors through an object of $\mathcal S$.
@@ -132,7 +133,7 @@ Let $\mathcal S$ be a triangulated subcategory of a triangulated category $\math
 
 \begin{theorem}[Quotients of subcategories]\label{thm:quotients-of-subcategories}
 \uses{def:verdier-quotient, def:triangulated-subcategory, thm:triangulated-structure-of-a-subcategory, def:full-faithful, thm:properties-of-verdier-quotients}
-\origin{\cite[Chapter~II, Proposition~2.3.5]{Verdier1996}}
+\origin{\cite[Chapter~II, Proposition~2.3.5]{Verdier1996}, for (1) and~(2)}
 \source{see also \cite[Lemma~4.7.1]{Krause2010}}
 Let $\mathcal A$ and $\mathcal B$ be triangulated subcategories of a triangulated category $\mathcal C$, and let $J\colon\mathcal A/(\mathcal A\cap\mathcal B)\to\mathcal C/\mathcal B$ be the functor that is induced by the inclusion of $\mathcal A$.
 \begin{enumerate}
@@ -142,7 +143,7 @@ Let $\mathcal A$ and $\mathcal B$ be triangulated subcategories of a triangulate
   \item For every element $s\colon X\to Y$ of $W_{\mathcal B}$ with $X\in\mathcal A$ there is an arrow $b\colon Y\to Z$ with $Z\in\mathcal A$ and $bs\in W_{\mathcal A\cap\mathcal B}$.
   \end{enumerate}
 \item If the conditions in (1) hold, then $J$ is fully faithful. The same is true under the dual condition that every arrow $A\to B$ with $A\in\mathcal A$ and $B\in\mathcal B$ factors through an object of $\mathcal A\cap\mathcal B$.
-\item If the conditions in (1) hold and for every object $X$ of $\mathcal C$ there is an arrow $X\to A$ in $W_{\mathcal B}$ with $A\in\mathcal A$, then $J$ is an equivalence.
+\item If for every object $X$ of $\mathcal C$ there is an arrow $X\to A$ in $W_{\mathcal B}$ with $A\in\mathcal A$, then $J$ is an equivalence.
 \end{enumerate}
 \end{theorem}
 
@@ -154,15 +155,15 @@ Assume (b), and let $u\colon B\to X$ be an arrow with $B\in\mathcal B$ and $X\in
 
 (2) An arrow of $\mathcal A$ belongs to the class $W_{\mathcal A\cap\mathcal B}$ of the category $\mathcal A$ if and only if it belongs to $W_{\mathcal B}$, by Theorem~\ref{thm:arrows-with-cone-in-a-subcategory}(2) for the inclusion. Let $L$ and $Q$ be the quotient functors of $\mathcal A$ and $\mathcal C$, so that $JL$ is isomorphic to the restriction of $Q$. For objects $X$ and $Y$ of $\mathcal A$ let $\varphi\colon QX\to QY$ be an arrow. It is $Q(s)^{-1}Q(f)$ with $f\colon X\to Y'$ and $s\colon Y\to Y'$ in $W_{\mathcal B}$. By (b) there is an arrow $b\colon Y'\to Z$ with $Z\in\mathcal A$ and $bs\in W_{\mathcal A\cap\mathcal B}$. So $\varphi=Q(bs)^{-1}Q(bf)$ is in the image of $J$. Hence $J$ is full. Let $f\colon X\to Y$ be an arrow of $\mathcal A$ with $Q(f)=0$. There is an element $s\colon Y\to Y'$ of $W_{\mathcal B}$ with $sf=0$, and an arrow $b$ as in (b) for $s$. Then $bsf=0$ and $bs\in W_{\mathcal A\cap\mathcal B}$ show that $L(f)=0$. Since every arrow of $\mathcal A/(\mathcal A\cap\mathcal B)$ is isomorphic to an arrow $L(f)$ and $J$ is additive, $J$ is faithful. The second assertion follows by duality from Theorem~\ref{thm:opposite-triangulated-category}.
 
-(3) The hypothesis implies that $J$ is essentially surjective. So the assertion follows from (2) and Theorem~\ref{thm:equivalence-criterion}.
+(3) The hypothesis implies that $J$ is essentially surjective. It also implies condition (b) in (1). For let $s\colon X\to Y$ be as in (b), and let $b\colon Y\to Z$ be an element of $W_{\mathcal B}$ with $Z\in\mathcal A$. Then $bs$ belongs to $W_{\mathcal B}$ by Theorem~\ref{thm:arrows-with-cone-in-a-subcategory}(3), and it is an arrow of $\mathcal A$. So it belongs to $W_{\mathcal A\cap\mathcal B}$, as in the proof of (2). The assertion follows from (2) and Theorem~\ref{thm:equivalence-criterion}.
 \end{proof}
 
 \begin{example}[Verdier quotients]\label{ex:verdier-quotients}
-\uses{def:verdier-quotient, thm:derived-category-and-homotopy-category, thm:acyclic-complexes-in-the-homotopy-category, thm:quotients-of-subcategories, thm:universal-property-of-truncations, thm:properties-of-verdier-quotients, ex:generators-of-derived-categories, def:bounded-derived-categories}
+\uses{def:verdier-quotient, thm:derived-category-and-homotopy-category, thm:acyclic-complexes-in-the-homotopy-category, thm:quotients-of-subcategories, thm:universal-property-of-truncations, thm:bounded-homotopy-categories, thm:properties-of-verdier-quotients, ex:generators-of-derived-categories, def:bounded-derived-categories}
 Let $\mathcal A$ be an abelian category.
 \begin{enumerate}
 \item Let $\mathcal N$ be the thick subcategory of the acyclic complexes in $\mathrm K(\mathcal A)$. The class $W_{\mathcal N}$ consists of the quasi-isomorphisms by Theorem~\ref{thm:acyclic-complexes-in-the-homotopy-category}(1). So $\mathrm D(\mathcal A)=\mathrm K(\mathcal A)/\mathcal N$.
-\item Let $X$ be an acyclic complex, let $Y$ be a complex with $Y^k=0$ for all $k<n$, and let $f\colon X\to Y$ be a morphism of $\mathrm K(\mathcal A)$. By Theorem~\ref{thm:universal-property-of-truncations}(2) $f$ factors through $\tau^{\ge n}X$, which is acyclic and bounded below. So Theorem~\ref{thm:quotients-of-subcategories} shows that the functor $\mathrm K^+(\mathcal A)/(\mathcal N\cap\mathrm K^+(\mathcal A))\to\mathrm D(\mathcal A)$ is fully faithful. Its values are, up to isomorphism, the objects of $\mathrm D^+(\mathcal A)$.
+\item Let $X$ be an acyclic complex, let $Y$ be a complex with $Y^k=0$ for all $k<n$, and let $f\colon X\to Y$ be a morphism of $\mathrm K(\mathcal A)$. By Theorem~\ref{thm:universal-property-of-truncations}(2) $f$ factors through $\tau^{\ge n}X$, which is acyclic and bounded below. The complexes that are homotopy equivalent to a bounded below complex form a triangulated subcategory of $\mathrm K(\mathcal A)$ by Theorem~\ref{thm:bounded-homotopy-categories}(2), and the inclusion of $\mathrm K^+(\mathcal A)$ into it is an equivalence. So Theorem~\ref{thm:quotients-of-subcategories} for this subcategory shows that the functor $\mathrm K^+(\mathcal A)/(\mathcal N\cap\mathrm K^+(\mathcal A))\to\mathrm D(\mathcal A)$ is fully faithful. Its values are, up to isomorphism, the objects of $\mathrm D^+(\mathcal A)$.
 \end{enumerate}
 \end{example}
 

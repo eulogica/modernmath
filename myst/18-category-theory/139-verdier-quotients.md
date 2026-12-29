@@ -138,7 +138,7 @@ Let $\mathcal A$ and $\mathcal B$ be triangulated subcategories of a triangulate
    1. Every arrow $B\to A$ with $B\in\mathcal B$ and $A\in\mathcal A$ factors through an object of $\mathcal A\cap\mathcal B$.
    1. For every element $s\colon X\to Y$ of $W_{\mathcal B}$ with $X\in\mathcal A$ there is an arrow $b\colon Y\to Z$ with $Z\in\mathcal A$ and $bs\in W_{\mathcal A\cap\mathcal B}$.
 1. If the conditions in (1) hold, then $J$ is fully faithful. The same is true under the dual condition that every arrow $A\to B$ with $A\in\mathcal A$ and $B\in\mathcal B$ factors through an object of $\mathcal A\cap\mathcal B$.
-1. If the conditions in (1) hold and for every object $X$ of $\mathcal C$ there is an arrow $X\to A$ in $W_{\mathcal B}$ with $A\in\mathcal A$, then $J$ is an equivalence.
+1. If for every object $X$ of $\mathcal C$ there is an arrow $X\to A$ in $W_{\mathcal B}$ with $A\in\mathcal A$, then $J$ is an equivalence.
 
 :::
 
@@ -149,7 +149,7 @@ Assume (b), and let $u\colon B\to X$ be an arrow with $B\in\mathcal B$ and $X\in
 
 (2) An arrow of $\mathcal A$ belongs to the class $W_{\mathcal A\cap\mathcal B}$ of the category $\mathcal A$ if and only if it belongs to $W_{\mathcal B}$, by {prf:ref}`thm-arrows-with-cone-in-a-subcategory`(2) for the inclusion. Let $L$ and $Q$ be the quotient functors of $\mathcal A$ and $\mathcal C$, so that $JL$ is isomorphic to the restriction of $Q$. For objects $X$ and $Y$ of $\mathcal A$ let $\varphi\colon QX\to QY$ be an arrow. It is $Q(s)^{-1}Q(f)$ with $f\colon X\to Y'$ and $s\colon Y\to Y'$ in $W_{\mathcal B}$. By (b) there is an arrow $b\colon Y'\to Z$ with $Z\in\mathcal A$ and $bs\in W_{\mathcal A\cap\mathcal B}$. So $\varphi=Q(bs)^{-1}Q(bf)$ is in the image of $J$. Hence $J$ is full. Let $f\colon X\to Y$ be an arrow of $\mathcal A$ with $Q(f)=0$. There is an element $s\colon Y\to Y'$ of $W_{\mathcal B}$ with $sf=0$, and an arrow $b$ as in (b) for $s$. Then $bsf=0$ and $bs\in W_{\mathcal A\cap\mathcal B}$ show that $L(f)=0$. Since every arrow of $\mathcal A/(\mathcal A\cap\mathcal B)$ is isomorphic to an arrow $L(f)$ and $J$ is additive, $J$ is faithful. The second assertion follows by duality from {prf:ref}`thm-opposite-triangulated-category`.
 
-(3) The hypothesis implies that $J$ is essentially surjective. So the assertion follows from (2) and {prf:ref}`thm-equivalence-criterion`.
+(3) The hypothesis implies that $J$ is essentially surjective. It also implies condition (b) in (1). For let $s\colon X\to Y$ be as in (b), and let $b\colon Y\to Z$ be an element of $W_{\mathcal B}$ with $Z\in\mathcal A$. Then $bs$ belongs to $W_{\mathcal B}$ by {prf:ref}`thm-arrows-with-cone-in-a-subcategory`(3), and it is an arrow of $\mathcal A$. So it belongs to $W_{\mathcal A\cap\mathcal B}$, as in the proof of (2). The assertion follows from (2) and {prf:ref}`thm-equivalence-criterion`.
 :::
 
 :::{prf:example} Verdier quotients
@@ -158,7 +158,7 @@ Assume (b), and let $u\colon B\to X$ be an arrow with $B\in\mathcal B$ and $X\in
 Let $\mathcal A$ be an abelian category.
 
 1. Let $\mathcal N$ be the thick subcategory of the acyclic complexes in $\mathrm K(\mathcal A)$. The class $W_{\mathcal N}$ consists of the quasi-isomorphisms by {prf:ref}`thm-acyclic-complexes-in-the-homotopy-category`(1). So $\mathrm D(\mathcal A)=\mathrm K(\mathcal A)/\mathcal N$.
-1. Let $X$ be an acyclic complex, let $Y$ be a complex with $Y^k=0$ for all $k<n$, and let $f\colon X\to Y$ be a morphism of $\mathrm K(\mathcal A)$. By {prf:ref}`thm-universal-property-of-truncations`(2) $f$ factors through $\tau^{\ge n}X$, which is acyclic and bounded below. So {prf:ref}`thm-quotients-of-subcategories` shows that the functor $\mathrm K^+(\mathcal A)/(\mathcal N\cap\mathrm K^+(\mathcal A))\to\mathrm D(\mathcal A)$ is fully faithful. Its values are, up to isomorphism, the objects of $\mathrm D^+(\mathcal A)$.
+1. Let $X$ be an acyclic complex, let $Y$ be a complex with $Y^k=0$ for all $k<n$, and let $f\colon X\to Y$ be a morphism of $\mathrm K(\mathcal A)$. By {prf:ref}`thm-universal-property-of-truncations`(2) $f$ factors through $\tau^{\ge n}X$, which is acyclic and bounded below. The complexes that are homotopy equivalent to a bounded below complex form a triangulated subcategory of $\mathrm K(\mathcal A)$ by {prf:ref}`thm-bounded-homotopy-categories`(2), and the inclusion of $\mathrm K^+(\mathcal A)$ into it is an equivalence. So {prf:ref}`thm-quotients-of-subcategories` for this subcategory shows that the functor $\mathrm K^+(\mathcal A)/(\mathcal N\cap\mathrm K^+(\mathcal A))\to\mathrm D(\mathcal A)$ is fully faithful. Its values are, up to isomorphism, the objects of $\mathrm D^+(\mathcal A)$.
 
 :::
 

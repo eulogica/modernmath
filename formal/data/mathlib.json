@@ -17511,6 +17511,14 @@
    "start": 353,
    "kind": "def"
   },
+  "CategoryTheory.Functor.leftDerived_ext": {
+   "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
+   "module": "Mathlib.CategoryTheory.Functor.Derived.LeftDerived",
+   "line": 92,
+   "end": 95,
+   "start": 92,
+   "kind": "lemma"
+  },
   "CategoryTheory.Functor.leftDerived_map_eq": {
    "file": "Mathlib/CategoryTheory/Abelian/LeftDerived.lean",
    "module": "Mathlib.CategoryTheory.Abelian.LeftDerived",
@@ -18150,6 +18158,14 @@
    "end": 365,
    "start": 361,
    "kind": "def"
+  },
+  "CategoryTheory.Functor.rightDerived_ext": {
+   "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+   "module": "Mathlib.CategoryTheory.Functor.Derived.RightDerived",
+   "line": 92,
+   "end": 95,
+   "start": 92,
+   "kind": "lemma"
   },
   "CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits": {
    "file": "Mathlib/CategoryTheory/Sites/Pullback.lean",
@@ -22839,6 +22855,14 @@
    "start": 303,
    "kind": "def"
   },
+  "CategoryTheory.Localization.liftNatIso": {
+   "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+   "module": "Mathlib.CategoryTheory.Localization.Predicate",
+   "line": 359,
+   "end": 362,
+   "start": 355,
+   "kind": "def"
+  },
   "CategoryTheory.Localization.lift₂": {
    "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
    "module": "Mathlib.CategoryTheory.Localization.Bifunctor",
@@ -22878,6 +22902,14 @@
    "end": 41,
    "start": 37,
    "kind": "def"
+  },
+  "CategoryTheory.Localization.natTrans_ext": {
+   "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+   "module": "Mathlib.CategoryTheory.Localization.Predicate",
+   "line": 288,
+   "end": 292,
+   "start": 288,
+   "kind": "theorem"
   },
   "CategoryTheory.Localization.natTrans₂_ext": {
    "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
@@ -23198,6 +23230,22 @@
    "end": 104,
    "start": 100,
    "kind": "def"
+  },
+  "CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison": {
+   "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+   "module": "Mathlib.CategoryTheory.Localization.DerivabilityStructure.PointwiseRightDerived",
+   "line": 64,
+   "end": 68,
+   "start": 57,
+   "kind": "def"
+  },
+  "CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison_fac": {
+   "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+   "module": "Mathlib.CategoryTheory.Localization.DerivabilityStructure.PointwiseRightDerived",
+   "line": 71,
+   "end": 76,
+   "start": 70,
+   "kind": "lemma"
   },
   "CategoryTheory.MarkovCategory": {
    "file": "Mathlib/CategoryTheory/MarkovCategory/Basic.lean",
@@ -26164,12 +26212,12 @@
    "start": 100,
    "kind": "instance"
   },
-  "CategoryTheory.ObjectProperty.monotone_triangEnvelopeIter": {
+  "CategoryTheory.ObjectProperty.monotone'_triangEnvelopeIter": {
    "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
    "module": "Mathlib.CategoryTheory.Triangulated.Generators",
-   "line": 100,
-   "end": 103,
-   "start": 100,
+   "line": 105,
+   "end": 110,
+   "start": 105,
    "kind": "lemma"
   },
   "CategoryTheory.ObjectProperty.prop_X₂_of_exact": {
@@ -63901,6 +63949,14 @@
    "end": 147,
    "start": 145,
    "kind": "abbrev"
+  },
+  "HomotopyCategory.Plus.isRightDerivabilityStructure": {
+   "file": "Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean",
+   "module": "Mathlib.Algebra.Homology.DerivedCategory.DerivabilityStructureInjectives",
+   "line": 312,
+   "end": 314,
+   "start": 312,
+   "kind": "instance"
   },
   "HomotopyCategory.Plus.quotient": {
    "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",

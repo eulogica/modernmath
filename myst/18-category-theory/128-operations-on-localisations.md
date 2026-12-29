@@ -263,7 +263,7 @@ Let $\sim$ be a congruence on a category $\mathcal C$ with the quotient functor 
    $$
 
    Then $L(f_0)=L(f_1)$.
-1. Let $F\colon\mathcal C\to\mathcal D$ be a full and essentially surjective functor that inverts $W$. Suppose that any two arrows $f_0,f_1$ with $F(f_0)=F(f_1)$ satisfy the first or the second condition in (3). Then $F$ is a localisation at $W$.
+1. Let $F\colon\mathcal C\to\mathcal D$ be a full and essentially surjective functor that inverts $W$. Suppose that any two parallel arrows $f_0,f_1$ with $F(f_0)=F(f_1)$ satisfy the first or the second condition in (3). Then $F$ is a localisation at $W$.
 
 :::
 
@@ -282,7 +282,7 @@ Let $\sim$ be a congruence on a category $\mathcal C$ with the quotient functor 
 
 1. Let $\mathcal A$ be an abelian category. By {prf:ref}`thm-localisation-at-homotopy-equivalences` the homotopy category $\mathrm K(\mathcal A)$ is the localisation of the category $\mathrm C(\mathcal A)$ of complexes at the homotopy equivalences. The proof uses the cylinder of a complex, as in {prf:ref}`thm-localisation-and-quotient-categories`(3). Every homotopy equivalence is a quasi-isomorphism. So {prf:ref}`thm-localisation-in-steps` says that the derived category $\mathrm D(\mathcal A)$ is also the localisation of $\mathrm K(\mathcal A)$ at the quasi-isomorphisms. This is {prf:ref}`thm-derived-category-and-homotopy-category`(1).
 1. Let $S$ be a multiplicatively closed subset of a commutative ring $R$. The functor $M\mapsto S^{-1}M$ from $R$-modules to $S^{-1}R$-modules is left adjoint to the restriction of scalars, which is fully faithful. By {prf:ref}`thm-localisation-by-adjoint-functors` it is the localisation of the category of $R$-modules at the homomorphisms $M\to M'$ that induce an isomorphism $S^{-1}M\to S^{-1}M'$.
-1. The identities are needed in {prf:ref}`thm-localisation-of-products`. If $W_1$ is empty, then $W_1\times W_2$ is empty, and the localisation at $W_1\times W_2$ does not invert the elements of $W_2$.
+1. The identities are needed in {prf:ref}`thm-localisation-of-products`. If $W_1$ is empty, then $W_1\times W_2$ is empty, and the localisation at $W_1\times W_2$ does not invert the arrow $(1_X,s)$ for an object $X$ of $\mathcal C_1$ and an element $s$ of $W_2$ that is not an isomorphism.
 1. {prf:ref}`thm-localisation-of-products` does not hold for infinite products. For $n\ge1$ let $\mathcal C_n$ be the category with the objects $0,1,\dots,n$ whose arrows that are not identities are $s_k\colon k-1\to k$ for odd $k$ and $s_k\colon k\to k-1$ for even $k$, with $1\le k\le n$. Let $W_n$ be the class of all arrows of $\mathcal C_n$. The localisation $\mathcal D_n$ of $\mathcal C_n$ at $W_n$ has exactly one arrow between any two objects. So $\prod_n\mathcal D_n$ has an arrow from $(0)_n$ to $(n)_n$. But in the localisation of $\prod_n\mathcal C_n$ at $\prod_nW_n$ there is no such arrow. For an arrow that is represented by a path with $m$ steps changes each coordinate by at most $m$.
 
 :::
@@ -293,4 +293,4 @@ Gabriel and Zisman constructed the localisation of a category at an arbitrary cl
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises these results in the directory `Mathlib/CategoryTheory/Localization`, in the files `Composition.lean`, `Equivalence.lean`, `Opposite.lean`, `Prod.lean`, `Pi.lean`, `Bifunctor.lean`, `Adjunction.lean`, `FiniteProducts.lean`, `LocalizerMorphism.lean`, `Quotient.lean`, and `OfQuotient.lean`. Mathlib states {prf:ref}`thm-localisation-by-adjoint-functors` for the class of all arrows that the left adjoint inverts. The additive structure in {prf:ref}`cor-localisation-of-additive-categories` is constructed in Mathlib for classes with a calculus of left fractions. The links do not cover {prf:ref}`lem-criterion-for-localisations` and the examples.
+In Mathlib, Joël Riou formalises these results in the directory `Mathlib/CategoryTheory/Localization`, in the files `Composition.lean`, `Equivalence.lean`, `Opposite.lean`, `Prod.lean`, `Pi.lean`, `Bifunctor.lean`, `Adjunction.lean`, `FiniteProducts.lean`, `LocalizerMorphism.lean`, `Quotient.lean`, `OfQuotient.lean`, and `CalculusOfFractions/OfAdjunction.lean`. Mathlib proves that a left adjoint is a localisation if the right adjoint is fully faithful, but not the converse in {prf:ref}`thm-localisation-by-adjoint-functors`. The additive structure in {prf:ref}`cor-localisation-of-additive-categories` is constructed in Mathlib for classes with a calculus of left fractions. The links do not cover {prf:ref}`lem-criterion-for-localisations` and the examples.

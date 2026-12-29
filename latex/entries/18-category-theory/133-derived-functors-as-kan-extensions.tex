@@ -16,7 +16,7 @@ We use the notation of Pages~\ref{sec:localisation-of-categories} and~\ref{sec:k
 
 \begin{definition}[Derived functors along a localisation]\label{def:derived-functor-along-a-localisation}
 \uses{def:categorical-localisation, def:kan-extension, def:pointwise-kan-extension}
-\origin{\cite[pp.~1--2]{Maltsiniotis2007}; see also \cite[Definition~5.6.1]{RadulescuBanu2009}}
+\origin{\cite[pp.~1--2]{Maltsiniotis2007}; see also \cite[Definition~5.6.1]{RadulescuBanu2009} and \cite[Definition~8.3.1 and Remark~8.3.34]{Yekutieli2020}}
 Let $L\colon\mathcal C\to\mathcal D$ be a localisation at a class $W$ of arrows, and let $F\colon\mathcal C\to\mathcal E$ be a functor. A \emph{right derived functor} of $F$ with respect to $L$ is a left Kan extension $(\mathrm RF,\xi)$ of $F$ along $L$. So $\mathrm RF\colon\mathcal D\to\mathcal E$ is a functor and $\xi\colon F\to\mathrm RF\,L$ is a natural transformation, and for every functor $G\colon\mathcal D\to\mathcal E$ and every natural transformation $\zeta\colon F\to GL$ there is a unique natural transformation $\sigma\colon\mathrm RF\to G$ with $\sigma L\circ\xi=\zeta$. A \emph{left derived functor} of $F$ is a right Kan extension $(\mathrm LF,\xi)$ of $F$ along $L$, with $\xi\colon\mathrm LF\,L\to F$.
 
 A derived functor is \emph{absolute} if every functor $H\colon\mathcal E\to\mathcal E'$ preserves it, and \emph{pointwise} if it is a pointwise Kan extension. Let $L'\colon\mathcal C'\to\mathcal D'$ be a localisation. A \emph{total right derived functor} of a functor $\Phi\colon\mathcal C\to\mathcal C'$ is a right derived functor $\mathcal D\to\mathcal D'$ of $L'\Phi$, and a \emph{total left derived functor} of $\Phi$ is a left derived functor of $L'\Phi$.
@@ -26,7 +26,7 @@ The derived functors in Definition~\ref{def:right-derived-functor} are the total
 
 \begin{proposition}[Basic properties of derived functors]\label{prop:basic-properties-of-derived-functors}
 \uses{def:derived-functor-along-a-localisation, def:adjunction}
-\source{\cite[Propositions~8.3.2 and~8.3.3]{Yekutieli2020}, for the uniqueness}
+\source{\cite[Propositions~8.3.2 and~8.3.29]{Yekutieli2020}, for the uniqueness}
 Let $L\colon\mathcal C\to\mathcal D$ be a localisation at a class $W$ of arrows.
 \begin{enumerate}
 \item Let $(\mathrm RF,\xi)$ and $(\mathrm R'F,\xi')$ be right derived functors of $F\colon\mathcal C\to\mathcal E$. There is a unique isomorphism $\sigma\colon\mathrm RF\to\mathrm R'F$ with $\sigma L\circ\xi=\xi'$.
@@ -42,6 +42,7 @@ The transformation $\mathrm R\tau$ in (2) is the one that corresponds to $\zeta=
 
 \begin{theorem}[Functors that invert the arrows]\label{thm:derived-functors-of-functors-that-invert}
 \uses{def:derived-functor-along-a-localisation}
+\source{\cite[Section~5.6]{RadulescuBanu2009}, for the values}
 Let $L\colon\mathcal C\to\mathcal D$ be a localisation at a class $W$ of arrows, and let $G\colon\mathcal D\to\mathcal E$ be a functor. Then $G$ with the identity $1\colon GL\to GL$ is a right derived functor and a left derived functor of $GL$, and both are pointwise and absolute. In particular, let $F\colon\mathcal C\to\mathcal E$ be a functor that inverts $W$. A pair $(\mathrm RF,\xi)$ of a functor $\mathrm RF\colon\mathcal D\to\mathcal E$ and a natural transformation $\xi\colon F\to\mathrm RF\,L$ is a right derived functor of $F$ if and only if $\xi$ is an isomorphism.
 \end{theorem}
 
@@ -88,6 +89,7 @@ Let $(Z,u)$ be an object of $L\downarrow LX$. We have to show that the category 
 
 \begin{theorem}[Composition of derived functors]\label{thm:composition-of-derived-functors}
 \uses{def:derived-functor-along-a-localisation}
+\source{see also \cite[Tag~05T2]{StacksProject}, for triangulated categories}
 Let $L_1\colon\mathcal C_1\to\mathcal D_1$ and $L_2\colon\mathcal C_2\to\mathcal D_2$ be localisations, and let $F\colon\mathcal C_1\to\mathcal C_2$ and $G\colon\mathcal C_2\to\mathcal E$ be functors. Suppose that $F$ has a total right derived functor $\mathrm RF\colon\mathcal D_1\to\mathcal D_2$ with $\xi^F\colon L_2F\to\mathrm RF\,L_1$, and that $G$ and $GF$ have right derived functors $\mathrm RG$ and $\mathrm R(GF)$ with $\xi^G\colon G\to\mathrm RG\,L_2$ and $\xi^{GF}\colon GF\to\mathrm R(GF)L_1$. There is a unique natural transformation
 \[
 \theta\colon\mathrm R(GF)\longrightarrow\mathrm RG\circ\mathrm RF\qquad\text{with}\qquad\theta_{L_1X}\,\xi^{GF}_X=\mathrm RG(\xi^F_X)\,\xi^G_{FX}
@@ -131,7 +133,7 @@ The equation $\epsilon'\mathrm LF\,\mathrm LF(\eta')=1$ follows dually from the 
 
 \begin{definition}[Derived functors of two variables]\label{def:derived-functors-of-two-variables}
 \uses{def:derived-functor-along-a-localisation, thm:localisation-of-products}
-\source{\cite[Section~15]{Shulman2006}, for functors with deformations}
+\source{\cite[Section~15]{Shulman2006}, for functors with deformations; see also \cite[Definitions~9.3.8 and~9.3.14]{Yekutieli2020}, for triangulated functors}
 For $j=1,2$ let $L_j\colon\mathcal C_j\to\mathcal D_j$ be a localisation at a class $W_j$ of arrows that contains all identities. A \emph{left derived functor} of a functor $F\colon\mathcal C_1\times\mathcal C_2\to\mathcal E$ of two variables is a left derived functor of $F$ with respect to the localisation $L_1\times L_2$ at $W_1\times W_2$ (Theorem~\ref{thm:localisation-of-products}). So it is a functor $\mathrm LF\colon\mathcal D_1\times\mathcal D_2\to\mathcal E$ with a natural transformation
 \[
 \xi_{X_1,X_2}\colon\mathrm LF(L_1X_1,L_2X_2)\longrightarrow F(X_1,X_2),
@@ -143,13 +145,13 @@ through which every natural transformation $G(L_1X_1,L_2X_2)\to F(X_1,X_2)$ for 
 \uses{def:derived-functor-along-a-localisation, def:right-derived-functor, lem:criterion-for-localisations, thm:colimits-as-kan, prop:final-examples, thm:existence-of-right-derived-functors, def:initial-terminal}
 \begin{enumerate}
 \item Let $F\colon\mathcal A\to\mathcal B$ be an additive functor between abelian categories, and suppose that $\mathcal A$ has enough injectives. By Theorem~\ref{thm:existence-of-right-derived-functors} the functor $\gamma\,\mathrm K(F)$ on $\mathrm K^+(\mathcal A)$ has a right derived functor $\mathrm RF$. It is absolute. For let $H$ be a functor on $\mathrm D^+(\mathcal B)$. The composite $H\gamma\,\mathrm K(F)$ inverts all quasi-isomorphisms between bounded below complexes of injective objects, since these are homotopy equivalences. So the argument for the existence of $\mathrm RF$ applies to $H\gamma\,\mathrm K(F)$, and it gives the functor $H\,\mathrm RF$.
-\item Let $\mathcal C$ be a category with an initial object $\varnothing$ and a terminal object $*$, and let $W$ be the class of all arrows. The functor $\mathcal C\to\mathbf 1$ to the category with one arrow is a localisation at $W$. For let $F\colon\mathcal C\to\mathcal E$ invert all arrows. The isomorphisms $F(\varnothing)\to F(X)$ are natural in $X$, and so $F$ is isomorphic to a constant functor. A right derived functor of $F\colon\mathcal C\to\mathcal E$ is a colimit of $F$. Since $*$ is terminal, it is the object $F(*)$. A left derived functor of $F$ is a limit of $F$, which is $F(\varnothing)$.
+\item Let $\mathcal C$ be a category with an initial object $\varnothing$ and a terminal object $*$, and let $W$ be the class of all arrows. The functor $\mathcal C\to\mathbf 1$ to the category with one arrow is a localisation at $W$. For let $F\colon\mathcal C\to\mathcal E$ invert all arrows. The isomorphisms $F(\varnothing)\to F(X)$ are natural in $X$, and so $F$ is isomorphic to a constant functor. A natural transformation between constant functors on $\mathcal C$ is a single arrow, because every object receives an arrow from $\varnothing$. A right derived functor of $F\colon\mathcal C\to\mathcal E$ is a colimit of $F$. Since $*$ is terminal, it is the object $F(*)$. A left derived functor of $F$ is a limit of $F$, which is $F(\varnothing)$.
 \end{enumerate}
 \end{example}
 
 \history
 
-In the introduction to the thesis, Verdier recalls the construction of the derived functors of an additive functor by injective resolutions. The introduction explains why the complexes in homological algebra are determined only up to quasi-isomorphism, and why derived functors should therefore be functors between derived categories \cite[Introduction]{Verdier1996}. Maltsiniotis states the universal property of the derived functors of a functor on a category with a class of arrows as a Kan extension along the localisation. The same paper uses absolute derived functors in a formal proof of Quillen's theorem that an adjunction between model categories induces an adjunction of the total derived functors, without the construction of the derived functors by resolutions \cite{Maltsiniotis2007}. R\u{a}dulescu-Banu defines total derived functors as Kan extensions and proves existence and adjunction theorems with approximations \cite[Sections~5.6 to~5.8]{RadulescuBanu2009}. Shulman compares derived functors with homotopy limits and enriched homotopy theory, and treats functors of several variables \cite{Shulman2006}. The Stacks Project uses another definition for a multiplicative system, in which the value of the derived functor is a colimit that is required to be essentially constant \cite[Tag~05S9]{StacksProject}. Yekutieli treats derived functors for categories with a class of arrows and for triangulated categories \cite[Sections~8.2 to~8.4]{Yekutieli2020}.
+In the introduction to the thesis, Verdier recalls the construction of the derived functors of an additive functor by injective resolutions. The introduction explains why the complexes in homological algebra are determined only up to quasi-isomorphism, and why derived functors should therefore be functors between derived categories \cite[Introduction]{Verdier1996}. Maltsiniotis states the universal property of the derived functors of a functor on a category with a class of arrows as a Kan extension along the localisation. The same paper uses absolute derived functors in a formal proof of Quillen's theorem that an adjunction between model categories induces an adjunction of the total derived functors, without the construction of the derived functors by resolutions \cite{Maltsiniotis2007}. R\u{a}dulescu-Banu defines total derived functors as Kan extensions and proves existence and adjunction theorems with approximations \cite[Sections~5.6 to~5.8]{RadulescuBanu2009}. Shulman compares derived functors with homotopy limits and enriched homotopy theory, and treats functors of several variables \cite{Shulman2006}. The Stacks Project uses another definition for a multiplicative system, in which the value of the derived functor is a colimit that is required to be essentially constant \cite[Tag~05S9]{StacksProject}. Yekutieli treats derived functors for categories with a class of arrows and for triangulated categories \cite[Sections~8.3 and~8.4]{Yekutieli2020}.
 
 % formalisation-note
 

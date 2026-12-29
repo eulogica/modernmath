@@ -18,7 +18,8 @@ We use the notation of Page~\ref{sec:triangulated-categories}. We identify a ful
 
 \begin{definition}[Triangulated subcategory and thick subcategory]\label{def:triangulated-subcategory}
 \uses{def:pretriangulated-category, def:retract-morphism}
-\source{see also \cite[Section~4.5]{Krause2010} and \cite[Chapter~II, Sections~2.1.5--2.1.6]{Verdier1996}}
+\origin{\cite[Chapter~II, Sections~2.1.5--2.1.6]{Verdier1996}}
+\source{see also \cite[Section~4.5]{Krause2010} and \cite[Definition~5.3.19]{Yekutieli2020}}
 Let $\mathcal C$ be a pretriangulated category. A \emph{triangulated subcategory} of $\mathcal C$ is a full subcategory $\mathcal S$ with the following properties.
 \begin{enumerate}
 \item It contains the zero objects, and every object that is isomorphic to an object of $\mathcal S$ belongs to $\mathcal S$.
@@ -32,6 +33,7 @@ A retract $X$ of an object $Y$ of a pretriangulated category is a direct summand
 
 \begin{theorem}[Triangulated structure of a subcategory]\label{thm:triangulated-structure-of-a-subcategory}
 \uses{def:triangulated-subcategory, def:triangulated-functor, def:triangulated-category}
+\origin{\cite[Chapter~II, Section~2.1.5]{Verdier1996}, for (3)}
 \source{\cite[Tag~05QX]{StacksProject}; see also \cite[Section~4.5]{Krause2010}}
 Let $\mathcal S$ be a triangulated subcategory of a pretriangulated category $\mathcal C$.
 \begin{enumerate}
@@ -106,7 +108,7 @@ The class $\mathcal P*\mathcal Q$ is closed under isomorphisms, and it does not 
 \begin{theorem}[Properties of the product by extensions]\label{thm:extension-product-is-associative}
 \uses{def:extension-product, def:triangulated-category, def:retract-morphism}
 \origin{\cite[Lemma~1.3.10]{BeilinsonBernsteinDeligne1982}, for (1)}
-\source{\cite[Lemma~2.2.1]{BondalVandenBergh2003} and \cite[Tags~0FX1--0FX3]{StacksProject}}
+\source{\cite[Section~2.2]{BondalVandenBergh2003} and \cite[Tags~0FX1--0FX3]{StacksProject}}
 Let $\mathcal P$, $\mathcal Q$, and $\mathcal R$ be classes of objects of a pretriangulated category $\mathcal C$. Let $\mathrm{smd}(\mathcal P)$ be the class of all retracts of objects of $\mathcal P$.
 \begin{enumerate}
 \item If $\mathcal C$ is a triangulated category, then $(\mathcal P*\mathcal Q)*\mathcal R=\mathcal P*(\mathcal Q*\mathcal R)$.
@@ -136,7 +138,8 @@ Let $\mathcal P$ be a class of objects of a pretriangulated category $\mathcal C
 
 \begin{theorem}[Smallest thick subcategory]\label{thm:thick-closure}
 \uses{def:generation-in-steps, def:triangulated-subcategory, def:triangulated-category}
-\source{\cite[Section~2.2]{BondalVandenBergh2003} and \cite[Tags~0FX4 and~0ATG]{StacksProject}}
+\origin{\cite[Section~2.2]{BondalVandenBergh2003}}
+\source{see also \cite[Tags~0FX4 and~0ATG]{StacksProject}}
 Let $\mathcal P$ be a class of objects of a triangulated category $\mathcal C$.
 \begin{enumerate}
 \item We have $\langle\mathcal P\rangle_k\subseteq\langle\mathcal P\rangle_{k+1}$ and $\mathrm{smd}(\langle\mathcal P\rangle_j*\langle\mathcal P\rangle_k)=\langle\mathcal P\rangle_{j+k}$ for all $j,k\ge1$.
@@ -166,7 +169,8 @@ Let $\mathcal C$ be a triangulated category. A class $\mathcal P$ of objects of 
 
 \begin{proposition}[Comparison of generators]\label{prop:classical-generators-are-strong}
 \uses{def:classical-and-strong-generators, def:triangulated-functor, prop:kernels-are-thick-subcategories}
-\source{\cite[Tags~09SK and~0FXA]{StacksProject}, for (2) and~(3); see also \cite[Section~3.1.1]{Rouquier2008}}
+\origin{\cite[Section~2.1]{BondalVandenBergh2003}, for (2); \cite[Section~3.1.1]{Rouquier2008}, for (3)}
+\source{see also \cite[Tags~09SL and~0FXA]{StacksProject}, for (2) and~(3), and \cite[Proposition~5.3.22]{Yekutieli2020}, for (4)}
 Let $\mathcal C$ be a triangulated category.
 \begin{enumerate}
 \item Every strong generator is a classical generator.
@@ -199,10 +203,10 @@ Let $\mathcal C$ be a triangulated category.
 
 \history
 
-Verdier defines full triangulated subcategories and calls such a subcategory saturated if it contains the direct summands of its objects \cite[Chapter~II, Sections~2.1.5--2.1.6]{Verdier1996}. Bondal and Van den Bergh use the name epaisse, and they report that Rickard proved the equivalence of this condition with an earlier definition by Verdier \cite[Section~2.1]{BondalVandenBergh2003}. Krause calls such subcategories thick, and notes that the kernel of an exact functor is an example \cite[Section~4.5]{Krause2010}. The Stacks Project explains the different names \cite[Tag~05RB]{StacksProject}.
+Verdier defines full triangulated subcategories and calls such a subcategory saturated if it contains the direct summands of its objects \cite[Chapter~II, Sections~2.1.5--2.1.6]{Verdier1996}. Bondal and Van den Bergh use the name epaisse, and they report that Rickard proved the equivalence of this condition with an earlier definition by Verdier \cite[Section~2.1]{BondalVandenBergh2003}. Krause calls such subcategories thick, and notes that the kernel of an exact functor is an example \cite[Section~4.5]{Krause2010}. Yekutieli uses the name saturated for the same condition \cite[Definition~5.3.19]{Yekutieli2020}. The Stacks Project explains the different names \cite[Tag~05RB]{StacksProject}.
 
 Beilinson, Bernstein, and Deligne introduce the product of classes of objects by extensions, and they prove that it is associative \cite[Lemma~1.3.10]{BeilinsonBernsteinDeligne1982}. Bondal and Van den Bergh define strong generators with this product \cite[Definition~2.2.3]{BondalVandenBergh2003}. They show that the bounded derived category of coherent sheaves on a smooth proper variety has a strong generator. Rouquier defines the dimension of a triangulated category as the smallest integer $d$ for which there is an object $G$ with $\langle G\rangle_{d+1}=\mathcal C$ \cite[Definition~3.1]{Rouquier2008}.
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises triangulated subcategories in \nolinkurl{Mathlib/CategoryTheory/Triangulated/Subcategory.lean}. The file contains also the product by extensions. Generators are in \nolinkurl{Generators.lean} by Justus Springer in the same directory. The first step of the generation has the index $0$ in Mathlib and the index $1$ on this page. The operations of Proposition~\ref{prop:operations-on-triangulated-subcategories}, with the intersection of two subcategories, are instances without names in \nolinkurl{Subcategory.lean}. The links do not cover this proposition, parts (2)--(4) of Proposition~\ref{prop:classical-generators-are-strong}, and the examples.
+In Mathlib, Joël Riou formalises triangulated subcategories in \nolinkurl{Mathlib/CategoryTheory/Triangulated/Subcategory.lean}. The file contains also the product by extensions. Generators are in \nolinkurl{Generators.lean} by Justus Springer in the same directory. The first step of the generation has the index $0$ in Mathlib and the index $1$ on this page. The operations of Proposition~\ref{prop:operations-on-triangulated-subcategories}, with the intersection of two subcategories, are instances without names in \nolinkurl{Subcategory.lean}. The links do not cover this proposition, part~(1) of Proposition~\ref{prop:kernels-are-thick-subcategories}, parts (2)--(4) of Proposition~\ref{prop:classical-generators-are-strong}, and the examples.

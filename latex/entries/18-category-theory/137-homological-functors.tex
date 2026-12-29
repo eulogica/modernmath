@@ -27,7 +27,8 @@ So a contravariant functor $H$ is cohomological if and only if $H(Z)\to H(Y)\to 
 
 \begin{proposition}[Operations on homological functors]\label{prop:operations-on-homological-functors}
 \uses{def:homological-functor, def:triangulated-functor, def:exact-functor-abelian, def:additive-category}
-\source{\cite[Chapter~II, Remark~1.2.7]{Verdier1996}, for (1)}
+\origin{\cite[Chapter~II, Remark~1.2.7]{Verdier1996}, for (1)}
+\source{\cite[Tag~05QZ]{StacksProject}, for (3)}
 Let $H\colon\mathcal C\to\mathcal A$ be a functor from a pretriangulated category to an abelian category.
 \begin{enumerate}
 \item If $H$ is homological, then $H$ is additive.
@@ -38,7 +39,7 @@ Let $H\colon\mathcal C\to\mathcal A$ be a functor from a pretriangulated categor
 \end{proposition}
 
 \begin{proof}
-\uses{def:homological-functor, prop:sums-in-pretriangulated-categories, prop:additive-structure-unique, prop:shifts-of-distinguished-triangles, def:exact-functor-abelian, prop:properties-of-triangulated-functors}
+\uses{def:homological-functor, prop:sums-in-pretriangulated-categories, prop:split-distinguished-triangles, prop:additive-structure-unique, prop:shifts-of-distinguished-triangles, def:exact-functor-abelian, prop:properties-of-triangulated-functors}
 (1) The triangle $0\to0\to0\to0[1]$ is distinguished, and so the composite of two identities of $H(0)$ is zero. Hence $H(0)$ is a zero object, and $H$ maps zero arrows to zero arrows. For objects $X$ and $Z$ with the biproduct $Y$, the inclusions $f$ and $s$, and the projections $r$ and $g$, the triangle $X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{0}X[1]$ is distinguished. We have $H(r)H(f)=1$, $H(g)H(s)=1$, and $H(r)H(s)=0$. The arrow $q=1-H(f)H(r)-H(s)H(g)$ satisfies $H(g)q=0$ and $H(r)q=0$. The arrow $H(f)$ is a monomorphism, and so $q=H(f)t$ by exactness. Then $t=H(r)q=0$. So $H(Y)$ is a biproduct of $H(X)$ and $H(Z)$, and $H$ is additive by Proposition~\ref{prop:additive-structure-unique}.
 
 (2) The first assertion is clear. The second follows from Proposition~\ref{prop:shifts-of-distinguished-triangles}, because the signs do not change kernels and images.
@@ -50,7 +51,8 @@ Let $H\colon\mathcal C\to\mathcal A$ be a functor from a pretriangulated categor
 
 \begin{theorem}[Long exact sequence]\label{thm:long-exact-sequence-of-a-homological-functor}
 \uses{def:homological-functor, def:exact-sequence, def:triangles-in-a-shifted-category}
-\source{\cite[Chapter~II, Definition~1.1.5]{Verdier1996} and \cite[Tag~0147]{StacksProject}}
+\origin{\cite[Chapter~II, Section~1.1.5]{Verdier1996}}
+\source{see also \cite[Tag~0148]{StacksProject} and \cite[Proposition~5.2.6]{Yekutieli2020}}
 Let $H\colon\mathcal C\to\mathcal A$ be a homological functor, and let $T=(X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1])$ be a distinguished triangle. For $n\in\mathbb Z$ let
 \[
 \delta^n=H(d_{1,n,X}^{-1}\,h[n])\colon H^n(Z)\to H^{n+1}(X).
@@ -73,6 +75,7 @@ is exact, since the sign of $-f[1]$ does not change its kernel and its image. By
 
 \begin{proposition}[Criteria from the long exact sequence]\label{prop:criteria-from-long-exact-sequences}
 \uses{thm:long-exact-sequence-of-a-homological-functor, def:special-morphisms}
+\origin{\cite[Chapter~II, Proposition~2.1.17]{Verdier1996}, for (3)}
 In the situation of Theorem~\ref{thm:long-exact-sequence-of-a-homological-functor} let $n$ be an integer.
 \begin{enumerate}
 \item The arrow $H^n(f)$ is an epimorphism if and only if $H^n(g)=0$, and it is a monomorphism if and only if $\delta^{n-1}=0$.
@@ -88,7 +91,8 @@ Assertions (1) and (2) follow from the exactness of the sequence. If all arrows 
 
 \begin{theorem}[Functors represented by an object]\label{thm:representable-functors-are-homological}
 \uses{def:homological-functor, def:morphisms-of-degree-n, def:hom-functors, thm:long-exact-sequence-of-a-homological-functor, prop:composition-of-morphisms-of-degree-n}
-\source{\cite[Tag~0149]{StacksProject}; see also \cite[Chapter~II, Proposition~1.2.1]{Verdier1996}}
+\origin{\cite[Chapter~II, Proposition~1.2.1]{Verdier1996}}
+\source{see also \cite[Tag~0149]{StacksProject} and \cite[Proposition~5.2.7]{Yekutieli2020}}
 Let $W$ be an object of a pretriangulated category $\mathcal C$, and let $T=(X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1])$ be a distinguished triangle.
 \begin{enumerate}
 \item The functor $\mathcal C(W,-)$ to the category of abelian groups is homological. Its long exact sequence for $T$ is
@@ -111,7 +115,7 @@ Let $W$ be an object of a pretriangulated category $\mathcal C$, and let $T=(X\x
 
 \begin{proposition}[Weak kernels and monomorphisms]\label{prop:weak-kernels-in-triangulated-categories}
 \uses{def:pretriangulated-category, def:special-morphisms, prop:sums-in-pretriangulated-categories}
-\source{\cite[proof of Lemma~A.2]{Krause2010}, for the weak kernels in~(1)}
+\source{\cite[proof of Lemma~A.2]{Krause2010}, for the weak kernels in~(1); \cite[proof of Tag~05QU]{StacksProject}, for monomorphisms in~(2)}
 A \emph{weak kernel} of an arrow $g\colon Y\to Z$ in a preadditive category is an arrow $f\colon X\to Y$ with $gf=0$ such that every arrow $u\colon W\to Y$ with $gu=0$ is of the form $u=fv$ for some arrow $v$, which need not be unique. A \emph{weak cokernel} is a weak kernel in the opposite category. Let $X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1]$ be a distinguished triangle in a pretriangulated category $\mathcal C$.
 \begin{enumerate}
 \item The arrow $f$ is a weak kernel of $g$, and $g$ is a weak cokernel of $f$. So every arrow of $\mathcal C$ has a weak kernel and a weak cokernel.
@@ -139,7 +143,7 @@ Let $\mathcal A$ be an abelian category.
 
 \history
 
-Verdier introduces these functors under the name cohomological functors \cite[Chapter~II, Definition~1.1.5]{Verdier1996}, and Krause uses the same name \cite[Section~4.4]{Krause2010}. The Stacks Project calls a covariant functor homological and a contravariant functor cohomological \cite[Tag~0147]{StacksProject}. This page follows that usage. Both Verdier and the Stacks Project define the long exact sequence with the notation $H^n(X)=H(X[n])$.
+Verdier introduces these functors under the name cohomological functors \cite[Chapter~II, Definition~1.1.5]{Verdier1996}, and Krause and Yekutieli use the same name \cite[Section~4.4]{Krause2010}, \cite[Definition~5.2.5]{Yekutieli2020}. The Stacks Project calls a covariant functor homological and a contravariant functor cohomological \cite[Tag~0147]{StacksProject}. This page follows that usage. Both Verdier and the Stacks Project define the long exact sequence with the notation $H^n(X)=H(X[n])$.
 
 Krause uses weak kernels to show that the coherent functors on a triangulated category, the cokernels of natural transformations between functors $\mathcal C(-,X)$, form an abelian category \cite[Lemma~A.2]{Krause2010}.
 

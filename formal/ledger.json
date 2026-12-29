@@ -29678,6 +29678,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.leftDerived_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.leftDerived_map_eq",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/LeftDerived.lean",
@@ -30723,6 +30736,19 @@
   "line": 364,
   "labels": [
    "thm:higher-derived-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.rightDerived_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "thm:adjunction-of-derived-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -38288,6 +38314,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Localization.liftNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+  "kind": "def",
+  "line": 359,
+  "labels": [
+   "thm:properties-of-verdier-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Localization.lift₂",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Localization/Bifunctor.lean",
@@ -38347,6 +38386,19 @@
   "line": 40,
   "labels": [
    "thm:linear-structures-on-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Localization.natTrans_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/Predicate.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "thm:properties-of-verdier-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -38867,6 +38919,32 @@
   "line": 103,
   "labels": [
    "def:localiser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison_fac",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "thm:derived-functors-from-derivability-structures"
   ],
   "sha256": null,
   "group": 2,
@@ -43638,11 +43716,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "CategoryTheory.ObjectProperty.monotone_triangEnvelopeIter",
+  "decl": "CategoryTheory.ObjectProperty.monotone'_triangEnvelopeIter",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Triangulated/Generators.lean",
   "kind": "lemma",
-  "line": 100,
+  "line": 105,
   "labels": [
    "thm:thick-closure"
   ],
@@ -45193,7 +45271,8 @@
   "kind": "lemma",
   "line": 543,
   "labels": [
-   "prop:split-distinguished-triangles"
+   "prop:split-distinguished-triangles",
+   "prop:sums-in-pretriangulated-categories"
   ],
   "sha256": null,
   "group": 2,
@@ -73326,6 +73405,7 @@
   "kind": "def",
   "line": 33,
   "labels": [
+   "ex:t-structures",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -73417,6 +73497,7 @@
   "kind": "lemma",
   "line": 89,
   "labels": [
+   "ex:t-structures",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -73456,6 +73537,7 @@
   "kind": "lemma",
   "line": 106,
   "labels": [
+   "ex:t-structures",
    "thm:truncations-in-the-derived-category"
   ],
   "sha256": null,
@@ -104427,6 +104509,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomotopyCategory.Plus.isRightDerivabilityStructure",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean",
+  "kind": "instance",
+  "line": 312,
+  "labels": [
+   "ex:derivability-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomotopyCategory.Plus.quotient",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean",
@@ -104682,6 +104777,7 @@
   "kind": "lemma",
   "line": 69,
   "labels": [
+   "ex:verdier-quotients",
    "thm:acyclic-complexes-in-the-homotopy-category"
   ],
   "sha256": null,

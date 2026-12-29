@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21088 | 5957 | 0 | 27045 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 21095 | 5957 | 0 | 27052 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -2287,6 +2287,7 @@ group.
 | `CategoryTheory.Functor.leftDerived` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/LeftDerived.lean`, line 108 | `def:left-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.leftDerivedToHomotopyCategory` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/LeftDerived.lean`, line 67 | `def:left-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.leftDerivedZeroIsoSelf` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/LeftDerived.lean`, line 356 | `thm:properties-of-left-derived-functors` | Mathlib |  |
+| `CategoryTheory.Functor.leftDerived_ext` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/Derived/LeftDerived.lean`, line 92 | `thm:adjunction-of-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.leftDerived_map_eq` | Mathlib | theorem | `Mathlib/CategoryTheory/Abelian/LeftDerived.lean`, line 159 | `thm:properties-of-left-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.leftDerived₂` | Mathlib | def | `Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTwo.lean`, line 73 | `def:derived-functors-of-two-variables` | Mathlib |  |
 | `CategoryTheory.Functor.leftDerived₂Lift` | Mathlib | def | `Mathlib/CategoryTheory/Functor/Derived/LeftDerivedTwo.lean`, line 104 | `def:derived-functors-of-two-variables` | Mathlib |  |
@@ -2367,6 +2368,7 @@ group.
 | `CategoryTheory.Functor.rightDerivedNatTrans_id` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean`, line 116 | `prop:basic-properties-of-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.rightDerivedUnique` | Mathlib | abbrev | `Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean`, line 137 | `prop:basic-properties-of-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.rightDerivedZeroIsoSelf` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/RightDerived.lean`, line 364 | `thm:higher-derived-functors` | Mathlib |  |
+| `CategoryTheory.Functor.rightDerived_ext` | Mathlib | lemma | `Mathlib/CategoryTheory/Functor/Derived/RightDerived.lean`, line 92 | `thm:adjunction-of-derived-functors` | Mathlib |  |
 | `CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits` | Mathlib | instance | `Mathlib/CategoryTheory/Sites/Pullback.lean`, line 98 | `prop:direct-inverse-image` | Mathlib |  |
 | `CategoryTheory.Functor.surjective_toEventualRanges` | Mathlib | theorem | `Mathlib/CategoryTheory/CofilteredSystem.lean`, line 260 | `prop:mittag-leffler-eventual-subsystem` | Mathlib |  |
 | `CategoryTheory.Functor.toEventualRanges` | Mathlib | def | `Mathlib/CategoryTheory/CofilteredSystem.lean`, line 244 | `prop:eventual-range` | Mathlib |  |
@@ -2947,11 +2949,13 @@ group.
 | `CategoryTheory.Localization.isGroupoid` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 491 | `prop:groupoid-completion` | Mathlib |  |
 | `CategoryTheory.Localization.isoUniqFunctor` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 467 | `prop:equivalence-of-categorical-localisations` | Mathlib |  |
 | `CategoryTheory.Localization.lift` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 306 | `thm:properties-of-verdier-quotients` | Mathlib |  |
+| `CategoryTheory.Localization.liftNatIso` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 359 | `thm:properties-of-verdier-quotients` | Mathlib |  |
 | `CategoryTheory.Localization.lift₂` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Bifunctor.lean`, line 107 | `cor:functors-of-two-variables-and-localisation` | Mathlib |  |
 | `CategoryTheory.Localization.lift₂NatTrans` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Bifunctor.lean`, line 165 | `cor:functors-of-two-variables-and-localisation` | Mathlib |  |
 | `CategoryTheory.Localization.lift₃` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Trifunctor.lean`, line 91 | `cor:functors-of-two-variables-and-localisation` | Mathlib |  |
 | `CategoryTheory.Localization.lift₄` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Quadrifunctor.lean`, line 92 | `cor:functors-of-two-variables-and-localisation` | Mathlib |  |
 | `CategoryTheory.Localization.linear` | Mathlib | def | `Mathlib/CategoryTheory/Localization/Linear.lean`, line 40 | `thm:linear-structures-on-localisations` | Mathlib |  |
+| `CategoryTheory.Localization.natTrans_ext` | Mathlib | theorem | `Mathlib/CategoryTheory/Localization/Predicate.lean`, line 288 | `thm:properties-of-verdier-quotients` | Mathlib |  |
 | `CategoryTheory.Localization.natTrans₂_ext` | Mathlib | theorem | `Mathlib/CategoryTheory/Localization/Bifunctor.lean`, line 181 | `cor:functors-of-two-variables-and-localisation` | Mathlib |  |
 | `CategoryTheory.Localization.preadditive` | Mathlib | def | `Mathlib/CategoryTheory/Localization/CalculusOfFractions/Preadditive.lean`, line 309 | `cor:localisation-of-additive-categories` | Mathlib |  |
 | `CategoryTheory.Localization.preservesFiniteProducts` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/FiniteProducts.lean`, line 120 | `thm:finite-products-in-localisations` | Mathlib |  |
@@ -2992,6 +2996,8 @@ group.
 | `CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_functorial_resolutions` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfFunctorialResolutions.lean`, line 124 | `cor:functorial-resolutions-and-derivability` | Mathlib |  |
 | `CategoryTheory.LocalizerMorphism.isRightDerivabilityStructure_of_isLocalizedEquivalence` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/DerivabilityStructure/OfLocalizedEquivalences.lean`, line 116 | `prop:operations-on-derivability-structures` | Mathlib |  |
 | `CategoryTheory.LocalizerMorphism.localizedFunctor` | Mathlib | def | `Mathlib/CategoryTheory/Localization/LocalizerMorphism.lean`, line 103 | `def:localiser` | Mathlib |  |
+| `CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison` | Mathlib | def | `Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean`, line 64 | `thm:derived-functors-from-derivability-structures` | Mathlib |  |
+| `CategoryTheory.LocalizerMorphism.rightDerivedFunctorComparison_fac` | Mathlib | lemma | `Mathlib/CategoryTheory/Localization/DerivabilityStructure/PointwiseRightDerived.lean`, line 71 | `thm:derived-functors-from-derivability-structures` | Mathlib |  |
 | `CategoryTheory.MarkovCategory` | Mathlib | class | `Mathlib/CategoryTheory/MarkovCategory/Basic.lean`, line 54 | `def:markov-category` | Mathlib |  |
 | `CategoryTheory.MarkovCategory.eq_discard` | Mathlib | theorem | `Mathlib/CategoryTheory/MarkovCategory/Basic.lean`, line 66 | `prop:markov-categories-basic` | Mathlib |  |
 | `CategoryTheory.MarkovCategory.isTerminalUnit` | Mathlib | def | `Mathlib/CategoryTheory/MarkovCategory/Basic.lean`, line 70 | `prop:markov-categories-basic` | Mathlib |  |
@@ -3358,7 +3364,7 @@ group.
 | `CategoryTheory.ObjectProperty.monoModSerre` | Mathlib | def | `Mathlib/CategoryTheory/Abelian/SerreClass/MorphismProperty.lean`, line 54 | `def:morphisms-modulo-a-serre-class` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.monoModSerre_iff` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/SerreClass/MorphismProperty.lean`, line 73 | `prop:morphisms-modulo-a-serre-class` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.monoidalι` | Mathlib | instance | `Mathlib/CategoryTheory/Monoidal/Subcategory.lean`, line 103 | `prop:constructions-of-monoidal-categories` | Mathlib |  |
-| `CategoryTheory.ObjectProperty.monotone_triangEnvelopeIter` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Generators.lean`, line 100 | `thm:thick-closure` | Mathlib |  |
+| `CategoryTheory.ObjectProperty.monotone'_triangEnvelopeIter` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Generators.lean`, line 105 | `thm:thick-closure` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.prop_X₂_of_exact` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/SerreClass/Basic.lean`, line 62 | `prop:properties-of-serre-classes` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.prop_iff_of_shortExact` | Mathlib | lemma | `Mathlib/CategoryTheory/Abelian/SerreClass/Basic.lean`, line 57 | `def:serre-class` | Mathlib |  |
 | `CategoryTheory.ObjectProperty.rightOrthogonal` | Mathlib | def | `Mathlib/CategoryTheory/ObjectProperty/Orthogonal.lean`, line 40 | `def:orthogonal-subcategories`, `thm:orthogonals-are-thick` | Mathlib |  |
@@ -3477,7 +3483,7 @@ group.
 | `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₁₂` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 122 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₂₃` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 135 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.comp_distTriang_mor_zero₃₁` | Mathlib | theorem | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 146 | `lem:successive-arrows-in-distinguished-triangles` | Mathlib |  |
-| `CategoryTheory.Pretriangulated.exists_iso_binaryBiproduct_of_distTriang` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 543 | `prop:split-distinguished-triangles` | Mathlib |  |
+| `CategoryTheory.Pretriangulated.exists_iso_binaryBiproduct_of_distTriang` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 543 | `prop:split-distinguished-triangles`, `prop:sums-in-pretriangulated-categories` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.isIso₁_of_isIso₂₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 493 | `cor:contractible-cones`, `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.isIso₂_of_isIso₁₃` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 448 | `cor:contractible-cones`, `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
 | `CategoryTheory.Pretriangulated.isIso₃_of_isIso₁₂` | Mathlib | lemma | `Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean`, line 484 | `cor:contractible-cones`, `thm:isomorphisms-of-distinguished-triangles` | Mathlib |  |
@@ -5626,17 +5632,17 @@ group.
 | `DerivedCategory.Q` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 96 | `def:derived-category` | Mathlib |  |
 | `DerivedCategory.Q_map_eq_of_homotopy` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 285 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
 | `DerivedCategory.Qh` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 109 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
-| `DerivedCategory.TStructure.t` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 33 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.TStructure.t` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 33 | `ex:t-structures`, `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.exists_iso_Q_obj_of_isGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 172 | `thm:bounded-derived-categories` | Mathlib |  |
 | `DerivedCategory.exists_iso_Q_obj_of_isGE_of_isLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 177 | `thm:bounded-derived-categories` | Mathlib |  |
 | `DerivedCategory.exists_iso_Q_obj_of_isLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 167 | `thm:bounded-derived-categories` | Mathlib |  |
 | `DerivedCategory.exists_iso_singleFunctor_obj_of_isGE_of_isLE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 186 | `thm:objects-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.homologyFunctor` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 35 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.homologyFunctorFactors` | Mathlib | def | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 40 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
-| `DerivedCategory.isGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 89 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.isGE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 89 | `ex:t-structures`, `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.isIso_Q_map_iff_quasiIso` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Basic.lean`, line 281 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.isIso_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/HomologySequence.lean`, line 86 | `thm:cohomology-in-the-derived-category` | Mathlib |  |
-| `DerivedCategory.isLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 106 | `thm:truncations-in-the-derived-category` | Mathlib |  |
+| `DerivedCategory.isLE_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/TStructure.lean`, line 106 | `ex:t-structures`, `thm:truncations-in-the-derived-category` | Mathlib |  |
 | `DerivedCategory.left_fac` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 68 | `thm:derived-category-and-homotopy-category` | Mathlib |  |
 | `DerivedCategory.left_fac_of_isStrictlyGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 112 | `prop:fractions-with-bounds` | Mathlib |  |
 | `DerivedCategory.left_fac_of_isStrictlyLE_of_isStrictlyGE` | Mathlib | lemma | `Mathlib/Algebra/Homology/DerivedCategory/Fractions.lean`, line 162 | `prop:fractions-with-bounds` | Mathlib |  |
@@ -8008,6 +8014,7 @@ group.
 | `HomotopyCategory` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 49 | `def:homotopy-category-of-complexes` | Mathlib |  |
 | `HomotopyCategory.Plus` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 137 | `def:bounded-complexes` | Mathlib |  |
 | `HomotopyCategory.Plus.fullyFaithfulι` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 147 | `thm:bounded-homotopy-categories` | Mathlib |  |
+| `HomotopyCategory.Plus.isRightDerivabilityStructure` | Mathlib | instance | `Mathlib/Algebra/Homology/DerivedCategory/DerivabilityStructureInjectives.lean`, line 312 | `ex:derivability-structures` | Mathlib |  |
 | `HomotopyCategory.Plus.quotient` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 173 | `thm:bounded-homotopy-categories` | Mathlib |  |
 | `HomotopyCategory.Plus.ι` | Mathlib | abbrev | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 143 | `thm:bounded-homotopy-categories` | Mathlib |  |
 | `HomotopyCategory.Pretriangulated.complete_distinguished_triangle_morphism` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Pretriangulated.lean`, line 438 | `thm:homotopy-category-is-triangulated` | Mathlib |  |
@@ -8027,7 +8034,7 @@ group.
 | `HomotopyCategory.mem_subcategoryAcyclic_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 52 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
 | `HomotopyCategory.plus` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory/Plus.lean`, line 87 | `def:bounded-complexes` | Mathlib |  |
 | `HomotopyCategory.quasiIso` | Mathlib | def | `Mathlib/Algebra/Homology/Localization.lean`, line 101 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
-| `HomotopyCategory.quasiIso_eq_trW_subcategoryAcyclic` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 69 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
+| `HomotopyCategory.quasiIso_eq_trW_subcategoryAcyclic` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 69 | `ex:verdier-quotients`, `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
 | `HomotopyCategory.quotient` | Mathlib | def | `Mathlib/Algebra/Homology/HomotopyCategory.lean`, line 67 | `def:homotopy-category-of-complexes` | Mathlib |  |
 | `HomotopyCategory.quotient_map_mem_quasiIso_iff` | Mathlib | lemma | `Mathlib/Algebra/Homology/Localization.lean`, line 110 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |
 | `HomotopyCategory.quotient_obj_mem_subcategoryAcyclic_iff_acyclic` | Mathlib | lemma | `Mathlib/Algebra/Homology/HomotopyCategory/Acyclic.lean`, line 63 | `thm:acyclic-complexes-in-the-homotopy-category` | Mathlib |  |

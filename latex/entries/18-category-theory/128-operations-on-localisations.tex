@@ -38,6 +38,7 @@ Let $W$ be a class of arrows of a category $\mathcal C$, and let $L\colon\mathca
 
 \begin{proposition}[Equivalences and opposite categories]\label{prop:localisations-and-equivalences}
 \uses{def:categorical-localisation, def:equivalence-of-categories, def:opposite-category}
+\origin{\cite[Proposition~6.1.5]{Yekutieli2020}, for (3) and multiplicatively closed classes}
 Let $W$ be a class of arrows of a category $\mathcal C$, and let $L\colon\mathcal C\to\mathcal D$ be a functor.
 \begin{enumerate}
 \item Let $L$ be a localisation at $W$. If $E\colon\mathcal D\to\mathcal D'$ is an equivalence of categories, then every functor $L'\cong EL$ is a localisation at $W$.
@@ -158,7 +159,7 @@ by the naturality of $\alpha$ and a triangle identity for $\eta$ and $\epsilon$.
 
 \begin{theorem}[Localisation by adjoint functors]\label{thm:localisation-by-adjoint-functors}
 \uses{def:categorical-localisation, def:adjunction, def:full-faithful, def:unit-counit}
-\origin{\cite[Proposition~2.3.1]{Krause2010}}
+\origin{\cite[Proposition~2.3.1]{Krause2010}, for the equivalence of (1), (2), and~(3)}
 Let $F\colon\mathcal C\to\mathcal D$ be left adjoint to $G\colon\mathcal D\to\mathcal C$ with unit $\eta$ and counit $\epsilon$. The following conditions are equivalent.
 \begin{enumerate}
 \item The functor $G$ is fully faithful.
@@ -197,6 +198,7 @@ The diagonal functor $\Delta\colon\mathcal C\to\mathcal C^J$ is left adjoint to 
 
 \begin{corollary}[Localisation of additive categories]\label{cor:localisation-of-additive-categories}
 \uses{def:categorical-localisation, def:additive-category}
+\source{see also \cite[Theorem~6.3.1]{Yekutieli2020}, for classes with a calculus of fractions}
 Let $\mathcal C$ be an additive category, and let $W$ be a class of arrows of $\mathcal C$ that contains all identities, such that $s\oplus s'\in W$ for all $s,s'\in W$. If $L\colon\mathcal C\to\mathcal D$ is a localisation at $W$, then $\mathcal D$ is an additive category, and $L$ is an additive functor.
 \end{corollary}
 
@@ -251,7 +253,7 @@ Let $\sim$ be a congruence on a category $\mathcal C$ with the quotient functor 
   p_0\sigma=p_1\sigma=1_Y,\qquad\sigma\in W,\qquad p_0h=f_0,\qquad p_1h=f_1 .
   \]
   Then $L(f_0)=L(f_1)$.
-\item Let $F\colon\mathcal C\to\mathcal D$ be a full and essentially surjective functor that inverts $W$. Suppose that any two arrows $f_0,f_1$ with $F(f_0)=F(f_1)$ satisfy the first or the second condition in (3). Then $F$ is a localisation at $W$.
+\item Let $F\colon\mathcal C\to\mathcal D$ be a full and essentially surjective functor that inverts $W$. Suppose that any two parallel arrows $f_0,f_1$ with $F(f_0)=F(f_1)$ satisfy the first or the second condition in (3). Then $F$ is a localisation at $W$.
 \end{enumerate}
 \end{theorem}
 
@@ -271,7 +273,7 @@ Let $\sim$ be a congruence on a category $\mathcal C$ with the quotient functor 
 \begin{enumerate}
 \item Let $\mathcal A$ be an abelian category. By Theorem~\ref{thm:localisation-at-homotopy-equivalences} the homotopy category $\mathrm K(\mathcal A)$ is the localisation of the category $\mathrm C(\mathcal A)$ of complexes at the homotopy equivalences. The proof uses the cylinder of a complex, as in Theorem~\ref{thm:localisation-and-quotient-categories}(3). Every homotopy equivalence is a quasi-isomorphism. So Theorem~\ref{thm:localisation-in-steps} says that the derived category $\mathrm D(\mathcal A)$ is also the localisation of $\mathrm K(\mathcal A)$ at the quasi-isomorphisms. This is Theorem~\ref{thm:derived-category-and-homotopy-category}(1).
 \item Let $S$ be a multiplicatively closed subset of a commutative ring $R$. The functor $M\mapsto S^{-1}M$ from $R$-modules to $S^{-1}R$-modules is left adjoint to the restriction of scalars, which is fully faithful. By Theorem~\ref{thm:localisation-by-adjoint-functors} it is the localisation of the category of $R$-modules at the homomorphisms $M\to M'$ that induce an isomorphism $S^{-1}M\to S^{-1}M'$.
-\item The identities are needed in Theorem~\ref{thm:localisation-of-products}. If $W_1$ is empty, then $W_1\times W_2$ is empty, and the localisation at $W_1\times W_2$ does not invert the elements of $W_2$.
+\item The identities are needed in Theorem~\ref{thm:localisation-of-products}. If $W_1$ is empty, then $W_1\times W_2$ is empty, and the localisation at $W_1\times W_2$ does not invert the arrow $(1_X,s)$ for an object $X$ of $\mathcal C_1$ and an element $s$ of $W_2$ that is not an isomorphism.
 \item Theorem~\ref{thm:localisation-of-products} does not hold for infinite products. For $n\ge1$ let $\mathcal C_n$ be the category with the objects $0,1,\dots,n$ whose arrows that are not identities are $s_k\colon k-1\to k$ for odd $k$ and $s_k\colon k\to k-1$ for even $k$, with $1\le k\le n$. Let $W_n$ be the class of all arrows of $\mathcal C_n$. The localisation $\mathcal D_n$ of $\mathcal C_n$ at $W_n$ has exactly one arrow between any two objects. So $\prod_n\mathcal D_n$ has an arrow from $(0)_n$ to $(n)_n$. But in the localisation of $\prod_n\mathcal C_n$ at $\prod_nW_n$ there is no such arrow. For an arrow that is represented by a path with $m$ steps changes each coordinate by at most $m$.
 \end{enumerate}
 \end{example}
@@ -282,4 +284,4 @@ Gabriel and Zisman constructed the localisation of a category at an arbitrary cl
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises these results in the directory \nolinkurl{Mathlib/CategoryTheory/Localization}, in the files \texttt{Composition.lean}, \texttt{Equivalence.lean}, \texttt{Opposite.lean}, \texttt{Prod.lean}, \texttt{Pi.lean}, \texttt{Bifunctor.lean}, \texttt{Adjunction.lean}, \texttt{FiniteProducts.lean}, \texttt{LocalizerMorphism.lean}, \texttt{Quotient.lean}, and \texttt{OfQuotient.lean}. Mathlib states Theorem~\ref{thm:localisation-by-adjoint-functors} for the class of all arrows that the left adjoint inverts. The additive structure in Corollary~\ref{cor:localisation-of-additive-categories} is constructed in Mathlib for classes with a calculus of left fractions. The links do not cover Lemma~\ref{lem:criterion-for-localisations} and the examples.
+In Mathlib, Joël Riou formalises these results in the directory \nolinkurl{Mathlib/CategoryTheory/Localization}, in the files \texttt{Composition.lean}, \texttt{Equivalence.lean}, \texttt{Opposite.lean}, \texttt{Prod.lean}, \texttt{Pi.lean}, \texttt{Bifunctor.lean}, \texttt{Adjunction.lean}, \texttt{FiniteProducts.lean}, \texttt{LocalizerMorphism.lean}, \texttt{Quotient.lean}, \texttt{OfQuotient.lean}, and \nolinkurl{CalculusOfFractions/OfAdjunction.lean}. Mathlib proves that a left adjoint is a localisation if the right adjoint is fully faithful, but not the converse in Theorem~\ref{thm:localisation-by-adjoint-functors}. The additive structure in Corollary~\ref{cor:localisation-of-additive-categories} is constructed in Mathlib for classes with a calculus of left fractions. The links do not cover Lemma~\ref{lem:criterion-for-localisations} and the examples.

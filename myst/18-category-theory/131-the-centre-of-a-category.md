@@ -111,7 +111,7 @@ Let $k$ be a commutative ring, let $\mathcal C$ be a $k$-linear category, and le
 
 % history
 
-The centre of a category appears in work on Hochschild cohomology and on the representation theory of finite groups in a graded form. Krause and Ye report that Buchweitz and Flenner made the first systematic use of the graded centre of a triangulated category, and that Linckelmann studied it for stable and derived categories of blocks of finite groups. The elements of degree $n$ of the graded centre are natural transformations from the identity functor to the $n$-th power of the shift. Krause and Ye study the homomorphisms from the graded centre of a triangulated category to the graded centres of its subcategories and quotients, and they show that the centre of a ring $R$ acts on the category of $R$-modules and on its derived category (Sections 1 to 3 of {cite}`KrauseYe2011`).
+The centre of a category appears in work on Hochschild cohomology and on the representation theory of finite groups in a graded form. Krause and Ye report that Buchweitz and Flenner made the first systematic use of the graded centre of a triangulated category, and that Linckelmann studied it for stable and derived categories of blocks of finite groups. The elements of degree $n$ of the graded centre are natural transformations from the identity functor to the $n$-th power of the shift. Krause and Ye study the homomorphisms from the graded centre of a triangulated category to the graded centres of its subcategories and quotients, and they show that the centre of a ring $R$ acts on the category of finitely generated $R$-modules and on its bounded derived category (Sections 1 to 3 of {cite}`KrauseYe2011`).
 
 % formalisation-note
 

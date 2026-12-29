@@ -32,6 +32,7 @@ Let $F$ and $F'$ be functors that commute with shifts, with the commutation stru
 
 \begin{theorem}[The shift by one]\label{thm:commutation-with-a-single-shift}
 \uses{def:functor-commuting-with-shifts}
+\origin{\cite[Chapter~I, Propositions~1.5.2 and~1.5.10 and Remark~1.5.8]{Verdier1996}}
 Let $\mathcal C$ and $\mathcal D$ be categories with integer shifts, and let $F,F'\colon\mathcal C\to\mathcal D$ be functors.
 \begin{enumerate}
 \item For every natural isomorphism $c\colon FS_1\to S_1F$ there is exactly one commutation structure on $F$ with $c_1=c$.
@@ -50,6 +51,7 @@ For a family of natural isomorphisms $c_n\colon FS_n\to S_nF$ with $(eF)c_0=Fe$ 
 
 \begin{proposition}[Operations on commutation structures]\label{prop:operations-on-commutation-structures}
 \uses{def:functor-commuting-with-shifts, def:full-faithful}
+\origin{\cite[Chapter~I, Definition~1.2.6]{Verdier1996}, for the composite in~(1)}
 Let $\mathcal C$, $\mathcal D$, and $\mathcal E$ be categories with integer shifts.
 \begin{enumerate}
 \item The identity functor commutes with shifts, with the identities as commutation structure. Let $F\colon\mathcal C\to\mathcal D$ and $G\colon\mathcal D\to\mathcal E$ commute with shifts, with the structures $b$ and $c$. The natural isomorphisms $(c_nF)(Gb_n)\colon GFS_n\to S_nGF$ form a commutation structure on $GF$. If $\tau\colon F\to F'$ and $\sigma\colon G\to G'$ commute with shifts, then so do $G\tau\colon GF\to GF'$ and $\sigma F\colon GF\to G'F$. Composites and inverses of natural transformations that commute with shifts commute with shifts.
@@ -78,7 +80,7 @@ For example, a full subcategory that contains with $X$ also all objects isomorph
 
 \begin{theorem}[Adjoint functors and shifts]\label{thm:adjoint-functors-and-shifts}
 \uses{def:functor-commuting-with-shifts, def:adjunction, def:unit-counit}
-\source{\cite[Lemma~4.2.1]{Krause2010}, for exact functors; see also \cite[Tag~0A8D]{StacksProject}}
+\source{\cite[Lemma~4.2.1]{Krause2010}, for exact functors; see also \cite[Tag~0A8D]{StacksProject} and \cite[Lemma~8.4.2]{Yekutieli2020}, for equivalences}
 Let $\mathcal C$ and $\mathcal D$ be categories with integer shifts, and let $F\colon\mathcal C\to\mathcal D$ be left adjoint to $G\colon\mathcal D\to\mathcal C$ with unit $\eta$ and counit $\varepsilon$.
 \begin{enumerate}
 \item Let $c$ and $b$ be commutation structures on $F$ and $G$. The unit $\eta$ commutes with shifts if and only if $\varepsilon$ commutes with shifts.
@@ -120,6 +122,7 @@ Every equivalence is left adjoint to a quasi-inverse by Proposition~\ref{prop:ad
 
 \begin{theorem}[Shifts on localisations and quotient categories]\label{thm:induced-shifts}
 \uses{def:functor-commuting-with-shifts, def:categorical-localisation, def:congruence, thm:quotient-universal, def:additive-category, def:linear-category}
+\source{see also \cite[Propositions~6.3.8 and~6.3.9]{Yekutieli2020}, for classes with a calculus of fractions}
 Let $\mathcal C$ be a category with an integer shift. Let $L\colon\mathcal C\to\mathcal D$ be a localisation at a class $W$ of arrows such that $f[n]\in W$ for all $f\in W$ and $n\in\mathbb Z$, or let $L$ be the quotient functor for a congruence $\sim$ on $\mathcal C$ such that $f\sim g$ implies $f[n]\sim g[n]$ for all $n\in\mathbb Z$.
 \begin{enumerate}
 \item There are an integer shift on $\mathcal D$ and a commutation structure on $L$. If $\mathcal D$ has two integer shifts and $L$ has commutation structures for both, then there is exactly one commutation structure on the identity functor of $\mathcal D$, with these shifts on the source and the target, for which the identity of $L$ commutes with shifts.
@@ -174,6 +177,7 @@ By the dual statement a left derived functor of a functor that commutes with shi
 
 \begin{proposition}[Shift on the opposite category]\label{prop:shift-on-the-opposite-category}
 \uses{def:integer-shift-of-category, def:opposite-category, def:functor-commuting-with-shifts}
+\origin{\cite[Chapter~I, Sections~1.3.9 and~1.4.8]{Verdier1996}}
 Let $\mathcal C$ be a category with an integer shift. The functors $S_n'=(S_{-n})^{\mathrm{op}}$ on $\mathcal C^{\mathrm{op}}$ form an integer shift with the natural isomorphisms $(e^{-1})^{\mathrm{op}}\colon S_0'\to1$ and
 \[
 (d_{-m,-n}^{-1})^{\mathrm{op}}\colon S_{m+n}'\longrightarrow S_n'S_m'.
@@ -192,6 +196,7 @@ The shift on $(\mathcal C^{\mathrm{op}})^{\mathrm{op}}$ is the shift of $\mathca
 
 \begin{definition}[Morphisms of degree $n$]\label{def:morphisms-of-degree-n}
 \uses{def:integer-shift-of-category}
+\origin{\cite[Chapter~I, Section~1.3.2 and Definition~1.3.8]{Verdier1996}}
 Let $\mathcal C$ be a category with an integer shift, and let $n$ be an integer. A \emph{morphism of degree $n$} from $X$ to $Y$ is an arrow $f\colon X\to Y[n]$ of $\mathcal C$. We write
 \[
 \mathcal C^n(X,Y)=\mathcal C(X,Y[n]).
@@ -207,6 +212,7 @@ For the derived category of an abelian category these are the elements of the Ex
 
 \begin{proposition}[Composition of morphisms of degree $n$]\label{prop:composition-of-morphisms-of-degree-n}
 \uses{def:morphisms-of-degree-n, def:additive-category, def:linear-category, prop:shift-on-the-opposite-category}
+\origin{\cite[Chapter~I, Proposition~1.3.2]{Verdier1996}, for the associativity in~(1)}
 Let $\mathcal C$ be a category with an integer shift.
 \begin{enumerate}
 \item The composition of morphisms of all degrees is associative, and the identities are neutral elements. The map $\mathcal C(X,Y)\to\mathcal C^0(X,Y)$, $f\mapsto e_Y^{-1}f$, is bijective and compatible with composition. For arrows $f$ and $g$ of $\mathcal C$ and morphisms $a$ of degree $n$ we have $a\bullet f=af$ and $g\bullet a=g[n]\,a$.
@@ -272,6 +278,7 @@ The second equation follows from $(eF)c_0=Fe$. Assertion (2) follows from the de
 
 \begin{definition}[Functors of two variables]\label{def:functor-of-two-variables-commuting-with-shifts}
 \uses{def:functor-commuting-with-shifts, def:additive-category}
+\source{see also \cite[Chapter~I, Section~1.6.6]{Verdier1996}, for the sign}
 Let $\mathcal C_1$, $\mathcal C_2$, and $\mathcal D$ be categories with integer shifts, where $\mathcal D$ is preadditive and has additive shift functors. A functor $G\colon\mathcal C_1\times\mathcal C_2\to\mathcal D$ \emph{commutes with shifts in both variables} if it is equipped with isomorphisms
 \[
 a_m\colon G(X_1[m],X_2)\to G(X_1,X_2)[m],\qquad b_n\colon G(X_1,X_2[n])\to G(X_1,X_2)[n]
@@ -315,7 +322,7 @@ where $G(f,g)$ is the arrow $G(X_1,X_2)\to G(Y_1[m],Y_2[n])$. In the same way $G
 
 \history
 
-Verdier considers categories with an action of a group and functors that are compatible with the actions, and takes the case of the integers for triangulated categories \cite[Chapter~I, Section~1.2]{Verdier1996}. In later texts a functor between categories with a translation functor is only equipped with an isomorphism for the translation by one, for example in the definitions of Yekutieli \cite[Section~5.1]{Yekutieli2020} and of the Stacks Project \cite[Tag~014V]{StacksProject}. This is the same notion, as this page shows. For exact functors between triangulated categories Krause states that an adjoint of an exact functor is exact, and refers to a book of Neeman for the proof \cite[Lemma~4.2.1]{Krause2010}. The proof in the Stacks Project begins with the compatibility with the translation \cite[Tag~0A8D]{StacksProject}.
+Verdier considers categories with an action of a group and functors that are compatible with the actions, and takes the case of the integers for triangulated categories \cite[Chapter~I, Section~1.2, and Chapter~II, Definitions~1.1.1 and~1.1.3]{Verdier1996}. Verdier also allows signs in the compatibility, for functors of several variables. In later texts a functor between categories with a translation functor is only equipped with an isomorphism for the translation by one, for example in the definitions of Yekutieli \cite[Section~5.1]{Yekutieli2020} and of the Stacks Project \cite[Tag~014V]{StacksProject}. Verdier proves that this is the same notion \cite[Chapter~I, Proposition~1.5.14]{Verdier1996}. For exact functors between triangulated categories Krause states that an adjoint of an exact functor is exact, and refers to a book of Neeman for the proof \cite[Lemma~4.2.1]{Krause2010}. The proof in the Stacks Project begins with the compatibility with the translation \cite[Tag~0A8D]{StacksProject}.
 
 % formalisation-note
 

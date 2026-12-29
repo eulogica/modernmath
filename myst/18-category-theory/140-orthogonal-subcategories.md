@@ -130,7 +130,7 @@ Let $X'\to X\to X''\xrightarrow{h}X'[1]$ be as in (2), and let $Y'\to Y\to Y''\t
 
 Verdier proves that the quotient functor induces bijections on the arrows to objects of the right orthogonal (Chapter II, Proposition 2.3.3 of {cite}`Verdier1996`). Krause lists conditions that are equivalent to the existence of a right adjoint of the inclusion, and studies the localisation triangle (Sections 4.8 to 4.11 of {cite}`Krause2010`). These sections treat localisations as endofunctors of a triangulated category.
 
-A subcategory whose inclusion has a right adjoint is called right admissible in the Stacks Project, and a subcategory whose inclusion has a left adjoint is called left admissible (Tag 0FXD of {cite}`StacksProject`).
+A triangulated subcategory whose inclusion has a right adjoint is called right admissible in the Stacks Project, and a triangulated subcategory whose inclusion has a left adjoint is called left admissible (Tag 0FXD of {cite}`StacksProject`).
 
 % formalisation-note
 

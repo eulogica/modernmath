@@ -19,7 +19,8 @@ We use the notation of Page~\ref{sec:triangulated-categories} for shifts and tri
 
 \begin{proposition}[Sums and products of triangles]\label{prop:sums-in-pretriangulated-categories}
 \uses{def:pretriangulated-category, def:additive-category, def:special-limits}
-\source{\cite[Tags~05QS and~0CRG]{StacksProject}, for additive categories}
+\origin{\cite[Chapter~II, Corollary~1.2.6]{Verdier1996}, for (1)}
+\source{\cite[Tags~05QT, 0CRG, and~05QS]{StacksProject}, for additive categories}
 Let $\mathcal C$ be a pretriangulated category.
 \begin{enumerate}
 \item The category $\mathcal C$ is additive. More precisely, let $X$ and $Z$ be objects of $\mathcal C$, and let $X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{0}X[1]$ be a distinguished triangle. Then there are arrows $r\colon Y\to X$ and $s\colon Z\to Y$ such that $Y$ with $f$, $s$, $r$, and $g$ is a biproduct of $X$ and $Z$.
@@ -43,6 +44,7 @@ Let $\mathcal C$ be a pretriangulated category.
 
 \begin{proposition}[Shifts of distinguished triangles]\label{prop:shifts-of-distinguished-triangles}
 \uses{def:pretriangulated-category, prop:rotation-of-triangles}
+\origin{\cite[Chapter~II, Remark~1.1.2]{Verdier1996}, for (2)}
 Let $T=(X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1])$ be a triangle in a preadditive category with an integer shift. For $n\in\mathbb Z$ let $T[n]$ be the triangle
 \[
 X[n]\xrightarrow{(-1)^nf[n]}Y[n]\xrightarrow{(-1)^ng[n]}Z[n]\xrightarrow{(-1)^n\kappa_{n,X}\,h[n]}X[n][1],
@@ -55,7 +57,7 @@ where $\kappa_{n,X}=d_{n,1,X}\,d_{1,n,X}^{-1}\colon X[1][n]\to X[n][1]$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:integer-shift-of-category, prop:rotation-of-triangles, def:pretriangulated-category, def:triangles-in-a-shifted-category, thm:commutation-with-a-single-shift}
+\uses{def:integer-shift-of-category, prop:rotation-of-triangles, def:pretriangulated-category, def:triangles-in-a-shifted-category}
 (1) The isomorphisms $\kappa_n\colon S_nS_1\to S_1S_n$ satisfy
 \[
 (S_1e)\,\kappa_0=eS_1,\qquad(S_1d_{m,n})\,\kappa_{m+n}=(\kappa_nS_m)(S_n\kappa_m)(d_{m,n}S_1),
@@ -134,6 +136,7 @@ Let $F\colon\mathcal C\to\mathcal D$ be a triangulated functor between pretriang
 
 \begin{theorem}[Opposite of a triangulated category]\label{thm:opposite-triangulated-category}
 \uses{def:pretriangulated-category, def:triangulated-category, prop:shift-on-the-opposite-category, def:triangulated-functor, def:integer-shift-of-category}
+\origin{\cite[Chapter~II, Section~1.1.7]{Verdier1996}, for (1) and~(2); see also \cite[Section~1.1.1]{BeilinsonBernsteinDeligne1982}}
 Let $\mathcal C$ be a pretriangulated category. For a triangle $T=(X\xrightarrow{f}Y\xrightarrow{g}Z\xrightarrow{h}X[1])$ in $\mathcal C$ let $T^{\mathrm{op}}$ be the triangle
 \[
 Z\xrightarrow{\;g\;}Y\xrightarrow{\;f\;}X\xrightarrow{\;h'\;}Z[-1]\qquad\text{with}\qquad h'=\eta_X^{-1}\,h[-1]\colon Z[-1]\to X
@@ -178,7 +181,8 @@ The triangle with the arrows $b[1]$, $a[1]$, and $-(w_fk_g)[1]$ is isomorphic to
 \subsection{Extensions of triangulated functors}
 
 \begin{proposition}[Criterion for triangulated extensions]\label{prop:extensions-of-triangulated-functors}
-\uses{def:triangulated-functor, def:functor-commuting-with-shifts, def:derived-functor-along-a-localisation, def:derivability-structure}
+\uses{def:triangulated-functor, def:functor-commuting-with-shifts, def:derived-functor-along-a-localisation, def:derivability-structure, def:resolutions-for-localisers}
+\source{see also \cite[Theorem~8.4.9]{Yekutieli2020}, for triangulated subcategories}
 Let $\mathcal C$, $\mathcal D$, and $\mathcal E$ be pretriangulated categories, let $L\colon\mathcal C\to\mathcal D$ and $F\colon\mathcal C\to\mathcal E$ be triangulated functors, and let $G\colon\mathcal D\to\mathcal E$ be a functor that commutes with shifts, with a natural transformation $\xi\colon F\to GL$ that commutes with shifts.
 \begin{enumerate}
 \item Suppose that for every arrow $u$ of $\mathcal D$ there is a distinguished triangle $T=(X\xrightarrow{f}Y\to Z\to X[1])$ in $\mathcal C$ such that $u$ is isomorphic to $L(f)$ and $\xi_X$, $\xi_Y$, and $\xi_Z$ are isomorphisms. Then $G$ is triangulated.
@@ -204,10 +208,10 @@ Let $\mathcal C$, $\mathcal D$, and $\mathcal E$ be pretriangulated categories, 
 
 \history
 
-Verdier defines exact functors between triangulated categories as graded functors that preserve distinguished triangles \cite[Chapter~II, Definition~1.1.3]{Verdier1996}. The Stacks Project uses the names exact functor and triangulated functor \cite[Tag~014V]{StacksProject}, and Yekutieli uses the second \cite[Definition~5.2.1]{Yekutieli2020}. Krause proves that an adjoint of an exact functor is exact, for both adjoints \cite[Lemma~4.2.1]{Krause2010}.
+Verdier defines exact functors between triangulated categories as graded functors that preserve distinguished triangles \cite[Chapter~II, Definition~1.1.3]{Verdier1996}. The Stacks Project uses the names exact functor and triangulated functor \cite[Tag~014V]{StacksProject}, and Yekutieli uses the second \cite[Definition~5.2.1]{Yekutieli2020}. Krause states that an adjoint of an exact functor is exact, for both adjoints, and refers to a book of Neeman for the proof \cite[Lemma~4.2.1]{Krause2010}.
 
-Different sign conventions are in use for the opposite of a triangulated category. Yekutieli discusses the problem for the homotopy category of complexes, and transports the triangulated structure from the homotopy category of the opposite category \cite[Section~5.6]{Yekutieli2020}. The convention on this page has no signs, and the opposite of the opposite category is the given triangulated category.
+Verdier defines the opposite of a triangulated category \cite[Chapter~II, Section~1.1.7]{Verdier1996}. The convention on this page is the same. It has no signs, and the opposite of the opposite category is the given triangulated category. Beilinson, Bernstein, and Deligne use this triangulated structure for arguments by duality \cite[Section~1.1.1]{BeilinsonBernsteinDeligne1982}. Other sign conventions are in use. Yekutieli describes a structure with a sign in the third arrow, and explains the difficulty of comparing it with the homotopy category of complexes \cite[Section~5.6 and Remark~5.6.12]{Yekutieli2020}. For this category Yekutieli transports the triangulated structure from the homotopy category of the opposite category.
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises triangulated functors in \nolinkurl{Mathlib/CategoryTheory/Triangulated/Functor.lean} and the shift of triangles in \nolinkurl{TriangleShift.lean} in the same directory. The directory \texttt{Opposite} contains the triangulated structure of the opposite category, by Riou, Sophie Morel, and Justus Springer, and \texttt{Adjunction.lean} by Riou and Morel is about adjoint functors. The criterion for derived functors is in the files \texttt{RightDerivedTriangulated.lean} and \texttt{DerivesTriangulated.lean}. The links do not cover part~(3) of Proposition~\ref{prop:sums-in-pretriangulated-categories} and the examples.
+In Mathlib, Joël Riou formalises triangulated functors in \nolinkurl{Mathlib/CategoryTheory/Triangulated/Functor.lean} and the shift of triangles in \nolinkurl{TriangleShift.lean} in the same directory. The directory \texttt{Opposite} contains the triangulated structure of the opposite category, by Riou, Sophie Morel, and Justus Springer, and \texttt{Adjunction.lean} by Riou and Morel is about adjoint functors. The criterion for derived functors is in the files \texttt{RightDerivedTriangulated.lean} and \texttt{DerivesTriangulated.lean}. The links do not cover the statement on coproducts in part~(2) and part~(3) of Proposition~\ref{prop:sums-in-pretriangulated-categories}, and the examples.

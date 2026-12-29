@@ -164,7 +164,7 @@ Suppose that (2) holds. We may assume that $T=GF$ and that $\eta$ is the unit. B
 
 % history
 
-The characterisation of the localisations with a right adjoint is contained in the work of Gabriel and Zisman on the calculus of fractions, to which Krause refers (Propositions 2.3.1 and 2.6.1 and Section 2.11 of {cite}`Krause2010`). The name refers to Bousfield, who studied localisations of the category of spectra with respect to homology theories in 1979. Krause explains that in stable homotopy theory it is common to regard localisations as endofunctors, and that this is the origin of the term Bousfield localisation (Section 4.17 of {cite}`Krause2010`). The statements on local objects on this page follow Krause's survey, in which most of them are proved for classes with a calculus of left fractions (Sections 2.3 to 2.6 and 3.2 of {cite}`Krause2010`).
+The characterisation of the localisations with a right adjoint is contained in the work of Gabriel and Zisman on the calculus of fractions, to which Krause refers (Proposition 2.3.1 and Section 2.11 of {cite}`Krause2010`). The name refers to Bousfield, who studied localisations of the category of spectra with respect to homology theories in 1979. Krause explains that in stable homotopy theory it is common to regard localisations as endofunctors, as in the work of Bousfield, and that this explains the term Bousfield localisation (Section 4.17 of {cite}`Krause2010`). The statements on local objects on this page follow Krause's survey (Sections 2.3 to 2.6 and 3.2 of {cite}`Krause2010`). The survey proves the statements on the arrows into local objects and on the existence of a right adjoint for classes with a calculus of left fractions.
 
 % formalisation-note
 
