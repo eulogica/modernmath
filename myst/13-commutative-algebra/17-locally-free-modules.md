@@ -404,7 +404,6 @@ For example, every projective module of rank one over a polynomial ring $k[X_1,\
 :::{prf:example} Locally free modules that are not free
 :label: ex-locally-free-modules
 
-
 1. Let $B=\mathbb{Z}[\sqrt{-5}]$, and let $\mathfrak{p}=(2,1+\sqrt{-5})$ and $\mathfrak{q}=(3,1+\sqrt{-5})$. By
    {prf:ref}`ex-dedekind-domains` $\mathfrak{p}^2=(2)$ and $\mathfrak{p}\mathfrak{q}=(1+\sqrt{-5})$, and $\mathfrak{p}$ is not principal. So
    the class of $\mathfrak{p}$ in $\operatorname{Pic}(B)$ has order $2$, by {prf:ref}`thm-picard-group-of-a-domain`, and $\mathfrak{p}$ is a

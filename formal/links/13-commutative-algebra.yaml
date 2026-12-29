@@ -2507,13 +2507,13 @@ thm:rees-algebra:
     match: partial
     note: >-
       The first three declarations are the statements of (1) on the Rees algebra, for every
-      family of generators of I, on the extended Rees algebra, and on the associated graded
-      ring, as the surjectivity of a homomorphism from a polynomial ring. The next three are
-      the first two isomorphisms of (2). The seventh is the step in the proof of (4) that the
-      product of elements of exact orders r and s has the exact order r + s, and the last is (4)
-      for any filtration by ideals with intersection 0, with the graded ring of the filtration.
-      The quotient by t⁻¹ − 1 in (2), and the extended Rees algebra and the graded modules in
-      (3), are not covered.
+      family of generators of I, on the extended Rees algebra, with all elements of I as
+      generators, and on the associated graded ring, as the surjectivity of a homomorphism from
+      a polynomial ring. The next three are the first two isomorphisms of (2). The seventh is
+      the step in the proof of (4) that the product of elements of exact orders r and s has the
+      exact order r + s, and the last is (4) for any filtration by ideals with intersection 0,
+      with the graded ring of the filtration. The quotient by t⁻¹ − 1 in (2), and the extended
+      Rees algebra and the graded modules in (3), are not covered.
     checked: 2026-12-29
 
 ex:graded-rings:
