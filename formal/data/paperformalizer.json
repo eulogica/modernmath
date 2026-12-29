@@ -3,6 +3,38 @@
  "commit": "bb588eeb0e0e33dbae9a941716b0f7b05ad21adf",
  "note": "Where the declarations linked in formal/links/ are in the source of PaperFormalizerToolkit at this commit, for the links to them; ModernMath copies none of their code.",
  "declarations": {
+  "GaleStewartGame.Game": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Game/Games.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Game.Games",
+   "line": 29,
+   "end": 31,
+   "start": 27,
+   "kind": "structure"
+  },
+  "GaleStewartGame.Game.IsDetermined": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Game/Games.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Game.Games",
+   "line": 141,
+   "end": 141,
+   "start": 140,
+   "kind": "def"
+  },
+  "GaleStewartGame.Strategy": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Game/Strategies.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Game.Strategies",
+   "line": 135,
+   "end": 135,
+   "start": 134,
+   "kind": "def"
+  },
+  "GaleStewartGame.borel_determinacy": {
+   "file": "Toolkit/Foundations/BorelDeterminacy/Proof/BorelDeterminacy.lean",
+   "module": "Toolkit.Foundations.BorelDeterminacy.Proof.BorelDeterminacy",
+   "line": 184,
+   "end": 189,
+   "start": 182,
+   "kind": "theorem"
+  },
   "Papers.ComplexityPolishSubgroups20261115.BorelHierarchy.IsDelta": {
    "file": "Papers/ComplexityPolishSubgroups20261115/Foundations/BorelOperations.lean",
    "module": "Papers.ComplexityPolishSubgroups20261115.Foundations.BorelOperations",
@@ -218,6 +250,14 @@
    "end": 19,
    "start": 16,
    "kind": "lemma"
+  },
+  "Papers.ComplexityPolishSubgroups20261115.wadge_lemma": {
+   "file": "Papers/ComplexityPolishSubgroups20261115/Helpers/WadgeGame.lean",
+   "module": "Papers.ComplexityPolishSubgroups20261115.Helpers.WadgeGame",
+   "line": 147,
+   "end": 161,
+   "start": 145,
+   "kind": "theorem"
   },
   "Papers.PedersenFellMooreRanks.AbelianUnitaryDual.characterHomeomorph": {
    "file": "Papers/PedersenFellMooreRanks/Helpers/AbelianUnitaryDual.lean",

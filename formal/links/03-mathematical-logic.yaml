@@ -6899,6 +6899,38 @@ def:complete-set:
       name there.
     checked: 2026-12-29
 
+def:games:
+  - decl: [GaleStewartGame.Game, GaleStewartGame.Strategy, GaleStewartGame.Game.IsDetermined]
+    source: paperformalizer
+    match: definition
+    note: >-
+      A game is given by a tree of permitted plays, on any set of moves,
+      and by a set of infinite plays, for which the first player wins. The
+      game G(A) here is the case of the full tree on the natural numbers.
+      The code is adapted from Manthe's formalisation of Borel
+      determinacy.
+    checked: 2026-12-29
+
+thm:borel-determinacy:
+  - decl: GaleStewartGame.borel_determinacy
+    source: paperformalizer
+    match: general
+    note: >-
+      For games with a Borel payoff set on any pruned tree, with moves in
+      any set, countable or not. The code is adapted from Manthe's
+      formalisation of the theorem.
+    checked: 2026-12-29
+
+thm:wadge-lemma:
+  - decl: Papers.ComplexityPolishSubgroups20261115.wadge_lemma
+    source: paperformalizer
+    match: same
+    note: >-
+      With A and B exchanged: either B is the preimage of A under a
+      continuous map, or the complement of A is the preimage of B under
+      one. The proof uses Borel determinacy, which the library proves.
+    checked: 2026-12-29
+
 thm:wadge-complete:
   - decl: [Papers.ComplexityPolishSubgroups20261115.kechris_wadge_completeness, Papers.ComplexityPolishSubgroups20261115.KechrisWadgeCompleteness]
     source: paperformalizer
