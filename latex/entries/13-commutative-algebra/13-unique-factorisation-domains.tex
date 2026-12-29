@@ -412,12 +412,13 @@ integer.
 
 \begin{theorem}[Kaplansky's criterion]\label{thm:kaplansky-ufd-criterion}
 \uses{def:unique-factorisation-domain, def:irreducible-and-prime-elements, def:prime-ideal}
-\source{\cite[Theorem~15.1, pp.~307--308]{Clark2025Commutative}}
+\source{\cite[Exercise~37.3, p.~368]{Warner1993}}
 An integral domain $A$ is a unique factorisation domain if and only if every nonzero prime ideal of $A$ contains a prime element.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:ufd-prime-elements, prop:irreducible-and-prime-elements, thm:prime-disjoint-from-multiplicative-set}
+\source{see also \cite[Theorem~15.1, pp.~307--308]{Clark2025Commutative}}
 Let $A$ be a unique factorisation domain, and let $\mathfrak{p}$ be a nonzero prime ideal. A nonzero element of $\mathfrak{p}$ is not
 invertible, so it is a product of prime elements by Theorem~\ref{thm:ufd-prime-elements}. As $\mathfrak{p}$ is prime, it contains one of
 them.
@@ -495,7 +496,7 @@ $A$ (Proposition~\ref{prop:prime-ideal-quotients}(3)). This is $(a)$, so $a$ is 
 \begin{example}[Rings with and without unique factorisation]\label{ex:rings-that-are-not-factorial}
 \uses{def:unique-factorisation-domain, def:irreducible-and-prime-elements}
 \origin{\cite[Theorem~1, p.~143]{Nagata1957Factorization} (a more general form of item (2))}
-\source{\cite[p.~310]{Clark2025Commutative} (the factorisations of $6$ in item (1))}
+\source{\cite[Section~VIII.7, p.~411]{Knapp2016a} (item (1))}
 \begin{enumerate}
 \item In $\mathbb{Z}[\sqrt{-5}\,]$ the elements $2$, $3$, $1+\sqrt{-5}$, and $1-\sqrt{-5}$ are irreducible, no two of them are associated, and
   none of them is prime. So $6=2\cdot3=(1+\sqrt{-5})(1-\sqrt{-5})$ has two essentially different factorisations, and $\mathbb{Z}[\sqrt{-5}\,]$ is
@@ -565,15 +566,16 @@ Nagata published Theorem~\ref{thm:nagata-ufd}(2) for Noetherian rings in 1957 an
 $k[X_1,\dots,X_n]/(X_1^2+\cdots+X_n^2)$ is a unique factorisation domain if $n\geq5$ and $k$ is a field whose characteristic is not $2$. A step
 of this proof is a theorem that contains Example~\ref{ex:rings-that-are-not-factorial}(2) \cite[Theorem~1, p.~143]{Nagata1957Factorization}.
 
-The definitions, the theorem on principal ideal domains, and the results on polynomials follow the books of Hungerford
-\cite[Sections~III.3 and~III.6, pp.~135--141 and~157--165]{Hungerford1980} and Knapp \cite[Chapter~VIII, Sections~4 and~5]{Knapp2016a}, with that
-of Rotman for Gauss's lemma \cite[Theorem~A-3.134]{Rotman2015} and that of Bandini, Gianni, and Sbarra for greatest common divisors
-\cite[Section~1.6, pp.~18--19]{BandiniGianniSbarra2024}. The criterion by prime ideals of height one and Nagata's lemma are in the book of
-Matsumura, together with a criterion by least common multiples and chains of principal ideals \cite[Theorems~20.1, 20.2, and~20.5,
-pp.~161--164]{Matsumura1986}, and in the Stacks Project \cite[Tags~0AFT and~0AFU]{StacksProject}. The lecture notes of Clark contain the
-criterion by greatest common divisors, Eisenstein's criterion for prime ideals of an integral domain, Theorem~\ref{thm:kaplansky-ufd-criterion},
-which they attribute to Kaplansky, and Nagata's lemma without the assumption that the ring is Noetherian \cite[Chapter~15,
-pp.~307--322 and~341--343]{Clark2025Commutative}. They have not been refereed.
+The definitions, the theorem on principal ideal domains, and the results on polynomials follow the books of Hungerford \cite[Sections~III.3
+and~III.6, pp.~135--141 and~157--165]{Hungerford1980} and Knapp \cite[Chapter~VIII, Sections~4 and~5]{Knapp2016a}, with that of Rotman for
+Gauss's lemma \cite[Theorem~A-3.134]{Rotman2015} and that of Bandini, Gianni, and Sbarra for greatest common divisors \cite[Section~1.6,
+pp.~18--19]{BandiniGianniSbarra2024}. The criterion by prime ideals of height one and Nagata's lemma are in the book of Matsumura, together with
+a criterion by least common multiples and chains of principal ideals \cite[Theorems~20.1, 20.2, and~20.5, pp.~161--164]{Matsumura1986}, and in
+the Stacks Project \cite[Tags~0AFT and~0AFU]{StacksProject}. Theorem~\ref{thm:kaplansky-ufd-criterion} is an exercise with hints in the book of
+Warner \cite[Exercise~37.3, p.~368]{Warner1993}. The lecture notes of Clark contain the criterion by greatest common divisors, Eisenstein's
+criterion for prime ideals of an integral domain, Theorem~\ref{thm:kaplansky-ufd-criterion}, which they attribute to Kaplansky, and Nagata's
+lemma without the assumption that the ring is Noetherian \cite[Chapter~15, pp.~307--322 and~341--343]{Clark2025Commutative}. They have not been
+refereed.
 
 % formalisation-note
 

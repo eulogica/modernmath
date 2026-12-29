@@ -546,10 +546,11 @@ common divisors (Section 1.6, pp. 18–19 of {cite}`BandiniGianniSbarra2024`). T
 prime ideals of height one and Nagata's lemma are in the book of Matsumura, together with a
 criterion by least common multiples and chains of principal ideals (Theorems 20.1, 20.2, and 20.5,
 pp. 161–164 of {cite}`Matsumura1986`), and in the Stacks Project (Tags 0AFT and 0AFU of
-{cite}`StacksProject`). The lecture notes of Clark contain the criterion by greatest common
-divisors, Eisenstein's criterion for prime ideals of an integral domain,
-{prf:ref}`thm-kaplansky-ufd-criterion`, which they attribute to Kaplansky, and Nagata's lemma
-without the assumption that the ring is Noetherian (Chapter 15, pp. 307–322 and 341–343 of
+{cite}`StacksProject`). {prf:ref}`thm-kaplansky-ufd-criterion` is an exercise with hints in the
+book of Warner (Exercise 37.3, p. 368 of {cite}`Warner1993`). The lecture notes of Clark contain
+the criterion by greatest common divisors, Eisenstein's criterion for prime ideals of an integral
+domain, {prf:ref}`thm-kaplansky-ufd-criterion`, which they attribute to Kaplansky, and Nagata's
+lemma without the assumption that the ring is Noetherian (Chapter 15, pp. 307–322 and 341–343 of
 {cite}`Clark2025Commutative`). They have not been refereed.
 
 % formalisation-note

@@ -160,8 +160,9 @@ of $S^{-1}M$ of the fractions $x/s$ with $x\in L$ and $s\in S$.
 
 1. If $L$ and $L'$ are submodules of $M$ and $(L_i)_{i\in I}$ is a family of submodules, then
    $$
-   S^{-1}(L\cap L')=S^{-1}L\cap S^{-1}L',\qquad S^{-1}\Bigl(\sum_{i\in I}L_i\Bigr)=\sum_{i\in I}S^{-1}L_i,\qquad S^{-1}(M/L)\cong S^{-1}M/S^{-1}L.
+   S^{-1}(L\cap L')=S^{-1}L\cap S^{-1}L',\qquad S^{-1}\Bigl(\sum_{i\in I}L_i\Bigr)=\sum_{i\in I}S^{-1}L_i,
    $$
+   and $S^{-1}(M/L)\cong S^{-1}M/S^{-1}L$.
    If $I$ is an ideal of $A$, then $S^{-1}(IM)=(S^{-1}I)(S^{-1}M)$.
 1. Every $S^{-1}A$-submodule $P$ of $S^{-1}M$ is of this form: $P=S^{-1}(\varphi^{-1}(P))$. For a submodule $L$ of $M$ the submodule
    $\varphi^{-1}(S^{-1}L)$ consists of the $x\in M$ such that $sx\in L$ for some $s\in S$.

@@ -189,11 +189,11 @@ ideal $A$. For $h=f_ig_j$ the $A_h$-modules $M_h$ and $N_h$ are localisations of
 {prf:ref}`thm-module-localisation-tensor-product`(2) and {prf:ref}`prop-hom-and-module-localisation`, for the finitely presented module
 $M$,
 $$
-(M\oplus N)_h\cong M_h\oplus N_h,\qquad(M\otimes N)_h\cong M_h\otimes_{A_h}N_h,\qquad\operatorname{Hom}_A(M,N)_h\cong\operatorname{Hom}_{A_h}(M_h,N_h).
+(M\oplus N)_h\cong M_h\oplus N_h,\qquad(M\otimes N)_h\cong M_h\otimes_{A_h}N_h,
 $$
-These modules have bases with $m'+n'$, $m'n'$, and $m'n'$ elements, the second one by {prf:ref}`thm-tensor-product-free-modules`(2), and the
-third one because a linear map $(A_h)^{m'}\to(A_h)^{n'}$ is given by a matrix. The same isomorphisms, with $\mathfrak{p}$ in place of $h$, give
-the ranks at $\mathfrak{p}$. For $N=A$ we get the statement on $M^*$.
+and $\operatorname{Hom}_A(M,N)_h\cong\operatorname{Hom}_{A_h}(M_h,N_h)$. These modules have bases with $m'+n'$, $m'n'$, and $m'n'$ elements, the
+second one by {prf:ref}`thm-tensor-product-free-modules`(2), and the third one because a linear map $(A_h)^{m'}\to(A_h)^{n'}$ is given by a
+matrix. The same isomorphisms, with $\mathfrak{p}$ in place of $h$, give the ranks at $\mathfrak{p}$. For $N=A$ we get the statement on $M^*$.
 
 (3) The elements $\varphi(f_i)$ generate the ideal $B$. Let $B_i=B_{\varphi(f_i)}$. It is an algebra over $A_{f_i}$. By
 {prf:ref}`thm-module-localisation-tensor-product`(1) and {prf:ref}`prop-extension-of-scalars`(2)
