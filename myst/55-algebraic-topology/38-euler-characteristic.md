@@ -9,7 +9,7 @@ This page contains the following statements.
 
 * {prf:ref}`def-euler-characteristic` introduces the Euler characteristic of a space and of a pair of spaces. {prf:ref}`prop-euler-characteristic-properties` contains its homotopy invariance, its computation with coefficients in a field, and its behaviour for pairs and unions.
 * {prf:ref}`thm-euler-characteristic-cw-complexes` computes it for finite CW complexes by counting cells.
-* {prf:ref}`lem-bundles-over-cubes` shows that fibre bundles over discs are trivial. It is used in {prf:ref}`thm-euler-characteristic-fibre-bundles`, which says that the Euler characteristic of a fibre bundle is the product of those of the base and the fibre. {prf:ref}`cor-euler-characteristic-products-coverings` treats products and finite coverings.
+* {prf:ref}`lem-bundles-over-cubes` shows that fibre bundles over discs are trivial, and {prf:ref}`lem-bundles-over-punctured-cells` describes a fibre bundle over a CW complex near a cell. They are used in {prf:ref}`thm-euler-characteristic-fibre-bundles`, which says that the Euler characteristic of a fibre bundle is the product of those of the base and the fibre. {prf:ref}`cor-euler-characteristic-products-coverings` treats products and finite coverings.
 * {prf:ref}`ex-euler-characteristics` contains the values for spheres, projective spaces, tori, graphs, lens spaces, and surfaces, and {prf:ref}`cor-euler-polyhedron-formula` is Euler's formula for convex polyhedra.
 * {prf:ref}`thm-simplicial-approximation` approximates continuous maps between simplicial complexes by simplicial maps. It is the main step in the proof of the Lefschetz fixed point theorem ({prf:ref}`thm-lefschetz-fixed-point-theorem`), which has consequences for free actions of finite groups ({prf:ref}`cor-free-actions-euler-characteristic`).
 * {prf:ref}`thm-euler-characteristic-order-complex` interprets the values of the Möbius function of a partially ordered set as Euler characteristics.
@@ -110,6 +110,30 @@ $$
 Let $m(x)=\min_{i\in I}(x_i-a_i/N)$ for $x\in Q_a$. The map $r\colon Q_a\to A\cap Q_a$ that subtracts $m(x)$ from the coordinates $x_i$ with $i\in I$ and does not change the other coordinates is continuous, and it is the identity on $A\cap Q_a$. So the first part of the proof applies to $A$ and $A'=Q_a$.
 :::
 
+:::{prf:lemma} Fibre bundles over punctured cells
+:label: lem-bundles-over-punctured-cells
+
+Let $B$ be a CW complex, $A$ a subcomplex, and $e_1,\dots,e_r$ the cells of $B$ outside $A$, with the characteristic maps $\Phi_i\colon D^{n_i}\to B$. Suppose that the sets $e_1,\dots,e_r$ are open in $B$. Let $U=B\setminus\{\Phi_1(0),\dots,\Phi_r(0)\}$, and let $p\colon E\to B$ be a fibre bundle with fibre $F$.
+
+1. There are continuous maps $\Psi_i\colon D^{n_i}\times F\to E$ that map $\{x\}\times F$ homeomorphically onto the fibre over $\Phi_i(x)$ for every $x\in D^{n_i}$. The map $\Psi_i$ restricts to a homeomorphism of $\mathring D^{n_i}\times F$ onto $p^{-1}(e_i)$.
+1. The inclusion $p^{-1}(A)\to p^{-1}(U)$ is a homotopy equivalence.
+
+:::
+
+:::{prf:proof}
+(1) By {prf:ref}`lem-bundles-over-cubes` the pullback $\Phi_i^*E\to D^{n_i}$ is trivial. The composite of a homeomorphism $D^{n_i}\times F\to\Phi_i^*E$ over $D^{n_i}$ with the canonical map $\Phi_i^*E\to E$ has the first property. The second property follows because $\Phi_i$ maps $\mathring D^{n_i}$ homeomorphically onto $e_i$.
+
+(2) Let $Y$ be the topological sum of $A$ and of the discs $D^{n_1},\dots,D^{n_r}$, and let $q\colon Y\to B$ be given by the inclusion of $A$ and by the maps $\Phi_i$. The inclusion of the closed set $A$ and the maps $\Phi_i$ are proper by {prf:ref}`prop-proper-map-examples`(1) and (3), since $B$ is a Hausdorff space. A finite union of closed sets is closed, so $q$ is proper as well. Let $\widetilde Y$ be the topological sum of $p^{-1}(A)$ and of the spaces $D^{n_i}\times F$, and let $\widetilde q\colon\widetilde Y\to E$ be given by the inclusion and by the maps $\Psi_i$. This is the canonical map of the pullback of $E$ along $q$. Let $W\subseteq B$ be an open set over which $p$ is trivial. By {prf:ref}`prop-pullback-bundles`(3) the part of $\widetilde q$ over $W$ can be identified with the map
+
+$$
+q^{-1}(W)\times F\to W\times F,\qquad(y,v)\mapsto(q(y),v).
+$$
+
+For every space $Z$ its product with $\mathrm{id}_Z$ is closed, because $q$ is proper. Since the sets $p^{-1}(W)$ form an open covering of $E$, the map $\widetilde q\times\mathrm{id}_Z$ is closed. In particular $\widetilde q\times\mathrm{id}_{[0,1]}$ is a closed continuous surjection onto $E\times[0,1]$, and so is its restriction to the inverse image of $p^{-1}(U)\times[0,1]$ as a map to this set. Hence this restriction is a quotient map.
+
+For $x\in D^{n_i}\setminus\{0\}$ and $s\in[0,1]$ let $\rho_s(x)=(1-s+s/|x|)x$. The part of $\widetilde Y$ over $U$ consists of $p^{-1}(A)$ and of the sets $(D^{n_i}\setminus\{0\})\times F$. It has the homotopy that is constant on $p^{-1}(A)$ and maps $((x,v),s)$ to $(\rho_s(x),v)$. This homotopy is compatible with $\widetilde q$. Indeed $\widetilde q$ is injective on the union of the sets $(\mathring D^{n_i}\setminus\{0\})\times F$, the image of this union is disjoint from $p^{-1}(A)$, and the points $(x,v)$ with $|x|=1$ do not move. So we obtain a continuous homotopy $p^{-1}(U)\times[0,1]\to p^{-1}(U)$ that starts with the identity, is constant on $p^{-1}(A)$, and ends with a map to $p^{-1}(A)$.
+:::
+
 :::{prf:theorem} Euler characteristic of fibre bundles
 :label: thm-euler-characteristic-fibre-bundles
 
@@ -123,27 +147,13 @@ $$
 :::{prf:proof}
 *Products with spheres.* We show first that $\chi(S^m\times F)=(1+(-1)^m)\chi(F)$ for $m\geq-1$. For $m=-1$ the space is empty. For $m\geq0$ let $u=(0,\dots,0,1)\in S^m$. The open sets $(S^m\setminus\{u\})\times F$ and $(S^m\setminus\{-u\})\times F$ are homotopy equivalent to $F$, and their intersection is homotopy equivalent to $S^{m-1}\times F$. So {prf:ref}`prop-euler-characteristic-properties`(4) gives $\chi(S^m\times F)=2\chi(F)-\chi(S^{m-1}\times F)$, and the assertion follows by induction.
 
-*Induction on the number of cells.* For a set $T\subseteq B$ let $E_T=p^{-1}(T)$. If $B$ is empty, then $E$ is empty and the assertion holds. Otherwise let $e$ be a cell of $B$ of the largest dimension $n$ that occurs, with the characteristic map $\Phi\colon D^n\to B$. The union $A$ of the other cells is a subcomplex. By induction $E_A$ is of finite homological type and $\chi(E_A)=\chi(A)\chi(F)$. The set $e=\Phi(\mathring D^n)$ is open in $B$. Let $o=\Phi(0)$ and $U=B\setminus\{o\}$. Then $E$ is the union of the open sets $E_e$ and $E_U$.
-
-By {prf:ref}`lem-bundles-over-cubes` the pullback $\Phi^*E\to D^n$ of the fibre bundle is trivial. So there is a continuous map $\Psi\colon D^n\times F\to E$ such that $\Psi(x,\cdot)$ is a homeomorphism from $F$ onto the fibre over $\Phi(x)$ for every $x\in D^n$. Since $\Phi$ maps $\mathring D^n$ homeomorphically onto $e$, the map $\Psi$ gives homeomorphisms
+*Induction on the number of cells.* For a set $T\subseteq B$ let $E_T=p^{-1}(T)$. If $B$ is empty, then $E$ is empty and the assertion holds. Otherwise let $e$ be a cell of $B$ of the largest dimension $n$ that occurs, with the characteristic map $\Phi\colon D^n\to B$. The union $A$ of the other cells is a subcomplex. By induction $E_A$ is of finite homological type and $\chi(E_A)=\chi(A)\chi(F)$. The set $e=\Phi(\mathring D^n)$ is open in $B$. Let $U=B\setminus\{\Phi(0)\}$. Then $E$ is the union of the open sets $E_e$ and $E_U$. By {prf:ref}`lem-bundles-over-punctured-cells` the space $E_U$ is homotopy equivalent to $E_A$, and there are homeomorphisms
 
 $$
-\mathring D^n\times F\to E_e\qquad\text{and}\qquad(\mathring D^n\setminus\{0\})\times F\to E_{e\setminus\{o\}}=E_e\cap E_U.
+\mathring D^n\times F\to E_e\qquad\text{and}\qquad(\mathring D^n\setminus\{0\})\times F\to E_e\cap E_U.
 $$
 
-So $E_e$ is homotopy equivalent to $F$, and $E_e\cap E_U$ is homotopy equivalent to $S^{n-1}\times F$.
-
-*The inclusion $E_A\to E_U$ is a homotopy equivalence.* Let $q\colon A\sqcup D^n\to B$ be given by the inclusion of $A$ and by $\Phi$. It is a continuous surjection from a compact space to a Hausdorff space, so it is proper ({prf:ref}`prop-proper-map-examples`(3)). Let $\widetilde q\colon E_A\sqcup(D^n\times F)\to E$ be given by the inclusion and by $\Psi$. The space on the left is the pullback of $E$ along $q$. Let $W\subseteq B$ be an open set over which $p$ is trivial. By {prf:ref}`prop-pullback-bundles`(3) the part of $\widetilde q$ over $W$ can be identified with the map
-
-$$
-q^{-1}(W)\times F\to W\times F,\qquad(y,v)\mapsto(q(y),v).
-$$
-
-For every space $Z$ its product with $\mathrm{id}_Z$ is closed, because $q$ is proper. Since the sets $E_W$ form an open covering of $E$, the map $\widetilde q\times\mathrm{id}_Z$ is closed for every $Z$. In particular $\widetilde q\times\mathrm{id}_{[0,1]}$ and its restriction to the part over $E_U\times[0,1]$ are closed continuous surjections, hence quotient maps.
-
-For $x\in D^n\setminus\{0\}$ and $s\in[0,1]$ let $\rho_s(x)=(1-s+s/|x|)x$. The homotopy of $E_A\sqcup((D^n\setminus\{0\})\times F)$ that is constant on $E_A$ and maps $((x,v),s)$ to $(\rho_s(x),v)$ is compatible with $\widetilde q$, because $\widetilde q$ is injective on $(\mathring D^n\setminus\{0\})\times F$ with an image disjoint from $E_A$, and the points $(x,v)$ with $|x|=1$ do not move. So it induces a continuous homotopy $H\colon E_U\times[0,1]\to E_U$ that starts with the identity, is constant on $E_A$, and ends with a map to $E_A$. Hence $E_A\to E_U$ is a homotopy equivalence.
-
-*Conclusion.* By {prf:ref}`prop-euler-characteristic-properties`(4) the space $E$ is of finite homological type, and
+So $E_e$ is homotopy equivalent to $F$, and $E_e\cap E_U$ is homotopy equivalent to $S^{n-1}\times F$. By {prf:ref}`prop-euler-characteristic-properties`(4) the space $E$ is of finite homological type, and
 
 $$
 \chi(E)=\chi(E_U)+\chi(E_e)-\chi(E_e\cap E_U)=\chi(A)\chi(F)+\chi(F)-(1+(-1)^{n-1})\chi(F).
