@@ -138,14 +138,19 @@ then $Z(t)=U(t,s)Z(s)=X(t)X(s)^{-1}Z(s)$, which is $X(t)C$ with $C=X(s)^{-1}Z(s)
 :::{prf:theorem} Liouville's formula
 :label: thm-liouville-formula-linear
 
-Let $A\colon I\to M_n(\mathbb{K})$ be continuous on an interval $I$, and let $U$ be the propagator of $x'=A(t)x$. Then
+Let $I$ be an interval, let $A\colon I\to M_n(\mathbb{K})$ be continuous, and let $U$ be the propagator of $x'=A(t)x$. Then
 
 $$
 \det U(t,s)=\exp\Bigl(\int_s^t\operatorname{tr}A(r)\,dr\Bigr)\qquad\text{for all }s,t\in I .
 $$
 
-If $X\colon I\to M_n(\mathbb{K})$ satisfies $X'=A(t)X$, then $\det X(t)=\det X(s)\,\exp\bigl(\int_s^t\operatorname{tr}A(r)\,dr\bigr)$. So
-$\det X$ vanishes everywhere on $I$ or nowhere.
+If $X\colon I\to M_n(\mathbb{K})$ satisfies $X'=A(t)X$, then
+
+$$
+\det X(t)=\det X(s)\,\exp\Bigl(\int_s^t\operatorname{tr}A(r)\,dr\Bigr)\qquad\text{for all }s,t\in I,
+$$
+
+so $\det X$ vanishes everywhere on $I$ or nowhere.
 :::
 
 :::{prf:proof}
@@ -384,7 +389,7 @@ Let $E\neq\{0\}$, $A,B\in B(E)$, and $c\in\mathbb{R}$.
    $\|x\|_2=\bigl(\sum_i|x_i|^2\bigr)^{1/2}$ the logarithmic norms are
 
    $$
-   \mu_1(A)=\max_j\Bigl(\operatorname{Re}a_{jj}+\sum_{i\neq j}|a_{ij}|\Bigr),\qquad
+   \mu_1(A)=\max_j\Bigl(\operatorname{Re}a_{jj}+\sum_{i\neq j}|a_{ij}|\Bigr),\quad
    \mu_\infty(A)=\max_i\Bigl(\operatorname{Re}a_{ii}+\sum_{j\neq i}|a_{ij}|\Bigr),
    $$
 
@@ -429,9 +434,10 @@ $x'=A(t)x$.
 1. If $x\colon I\to E$ solves $x'=A(t)x+b(t)$, then for all $s,t\in I$ with $s\le t$
 
    $$
-   \|x(t)\|\le\exp\Bigl(\int_s^t\mu(A(r))\,dr\Bigr)\|x(s)\|+\int_s^t\exp\Bigl(\int_r^t\mu(A(q))\,dq\Bigr)\|b(r)\|\,dr .
+   \|x(t)\|\le e^{M(t,s)}\|x(s)\|+\int_s^te^{M(t,r)}\|b(r)\|\,dr,
    $$
 
+   where $M(t,r)=\int_r^t\mu(A(q))\,dq$.
 1. We have $\|U(t,s)\|\le\exp\bigl(\int_s^t\mu(A(r))\,dr\bigr)$ for $s\le t$, and $\|U(t,s)\|\le\exp\bigl|\int_s^t\|A(r)\|\,dr\bigr|$ for
    all $s,t\in I$.
 1. Let $E=\mathbb{K}^n$ and $A\in M_n(\mathbb{K})$. Then $\operatorname{Re}\lambda\le\mu(A)$ for every eigenvalue $\lambda\in\mathbb{C}$
@@ -446,7 +452,7 @@ $$
 \frac{\|x(t+h)\|-\|x(t)\|}h\le\frac{\|1+hA(t)\|-1}h\,\|x(t)\|+\|b(t)\|+\frac{\|R(h)\|}h ,
 $$
 
-and the upper limit of the left-hand side is at most $\mu(A(t))\|x(t)\|+\|b(t)\|$. Let $M(t)=\int_s^t\mu(A(r))\,dr$ and
+and the upper limit of the left-hand side is at most $\mu(A(t))\|x(t)\|+\|b(t)\|$. Fix $s$, and let $M(t)=M(t,s)$ and
 
 $$
 \varphi(t)=e^{-M(t)}\|x(t)\|-\int_s^te^{-M(r)}\|b(r)\|\,dr\qquad(t\in I,\ t\ge s).
@@ -460,7 +466,7 @@ e^{-M(t)}\bigl(\mu(A(t))\|x(t)\|+\|b(t)\|\bigr)-\mu(A(t))e^{-M(t)}\|x(t)\|-e^{-M
 $$
 
 By {prf:ref}`lem-right-derivative-sign` we have $\varphi(t)\le\varphi(s)=\|x(s)\|$. Multiplication by $e^{M(t)}$ gives the claim, since
-$M(t)-M(r)=\int_r^t\mu(A(q))\,dq$.
+$M(t)-M(r)=M(t,r)$.
 
 (2) The first bound is (1) with $b=0$ and $x(t)=U(t,s)x_0$. It gives the second one for $s\le t$, since $\mu(A(r))\le\|A(r)\|$. If $x$
 solves $x'=A(t)x$, then $y(t)=x(-t)$ solves $y'=-A(-t)y$, and $\mu(-A(-t))\le\|A(-t)\|$. This gives the second bound for $t<s$.
@@ -625,3 +631,11 @@ Kapela and Zgliczyński write that the logarithmic norm was introduced in 1958 b
 the proof of {prf:ref}`thm-growth-bound-logarithmic-norm` (Lemma 13 of {cite}`DavydovJafarpourBullo2022`). We have not seen the works of
 Dahlquist, Lozinskii, and Coppel. Teschl's book is cited in the preliminary version that its author has posted, and the last two articles
 in the versions on arXiv.
+
+% formalisation-note
+
+The propagator, its rules, Liouville's formula, and variation of constants are formalised in Tau Ceti by the Tau Ceti contributors, in the
+files `Propagator.lean`, `Propagator/Liouville.lean`, and `VariationOfConstants.lean` of the folder `Analysis/ODE`. The coefficient is
+there an integrable function, and the solutions are those of the integral equation. Tau Ceti also has the logarithmic norm in normed
+algebras, the exponential of a Metzler matrix, and the derivative of the Wronskian for equations of order two. The form and the growth of
+the exponential of a matrix, the formulas for logarithmic norms, and equations of order $n$ are not linked.
