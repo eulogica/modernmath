@@ -236,6 +236,7 @@ img.emblem{width:auto;height:auto;max-width:100%;max-height:200px;margin:.4em 1e
   border:1px solid;white-space:nowrap;vertical-align:.08em}
 .lean-flag.prov-mathlib{background:#eef3fb;color:#1f4a7a;border-color:#a9c1e0}
 .lean-flag.prov-tauceti{background:#f4effb;color:#4a2f7a;border-color:#c6b4e2}
+.lean-flag.prov-paperformalizer{background:#eef7f2;color:#1f5a3c;border-color:#a8d0ba}
 .lean-flag.prov-modernmath{background:#fbf6ea;color:#6b4a0f;border-color:#dfc68a}
 .lean-flag.review-done{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
 .lean-flag.review-none{background:#fff3e6;color:#8a4b00;border-color:#efbf87}

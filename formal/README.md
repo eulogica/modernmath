@@ -27,7 +27,7 @@ use to point to the code and to draw the proof trees. The site shows them:
 
 | Path | What it is |
 |---|---|
-| `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence; and ModernMath's own library (`modernmath`), read from this repository |
+| `sources.yaml` | the libraries (Mathlib, Tau Ceti, PaperFormalizerToolkit) and lists used, each pinned to a commit, with its licence; and ModernMath's own library (`modernmath`), read from this repository |
 | `links/<area>.yaml` | for statements of the pages of an area, the declarations that formalise them, checked by hand |
 | `data/<source>.json` | where the linked declarations of Mathlib (`mathlib.json`) and Tau Ceti (`tauceti.json`) are at the pinned commit: file, module and lines, for the links to their source; their kind; Mathlib's `@[wikidata]` and `@[stacks]` tags; and the pages of Mathlib's lists of theorems that name them (`tools/locate.py`). No code, docstring or file notice: those stay in the library |
 | `data/<source>-lean.json` | what Lean itself says about them (`mathlib-lean.json`, `tauceti-lean.json`): kind, axioms, dependencies (`lean/Extract.lean`; "What Lean says of the declarations" below) |
@@ -378,7 +378,22 @@ is added to `sources.yaml` with `kind: lean`, its repository, commit, licence an
 the patterns of its documentation and source links. Its links name it in
 `source:`, and `tools/locate.py <checkout> <source>` reads where its declarations are.
 The Lean extraction reads Mathlib and Tau Ceti only, for now. As for these, nothing of the
-library is copied into ModernMath; say its licence in `sources.yaml` all the same.
+library is copied into ModernMath; say its licence in `sources.yaml` all the same. Give the
+library a line in `PROVENANCE` in `tools/formal.py`, the words of its flag on the sites. Its
+links do not count as formalised, and certify no result, unless `COUNTING_SOURCES` there
+names it, which only the editor decides.
+
+[PaperFormalizerToolkit](https://github.com/eulogica/PaperFormalizerToolkit)
+(`source: paperformalizer`) is such a library. It comes third: link to it only when neither
+Mathlib nor Tau Ceti has the statement. Some of its proofs assume published theorems, as
+axioms or as hypotheses, so before linking read what its report of axioms
+(`modernmath/formal/axioms/REPORT.md` in that repository) says of the declaration, and name
+in the note every axiom but Lean's three and every theorem that is a hypothesis. Its place
+is read from a checkout at the commit pinned in `sources.yaml`:
+
+    git clone https://github.com/eulogica/PaperFormalizerToolkit p
+    git -C p checkout <commit in formal/sources.yaml>
+    python3 formal/tools/locate.py p paperformalizer
 
 ## Credits and licences
 

@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
 
 import status  # noqa: E402
+sys.path.insert(0, str(ROOT / "formal" / "tools"))
+import formal  # noqa: E402
 
 TYPES = {"Book": "book", "Paper": "article", "Preprint": "misc", "Manuscript": "unpublished",
          "StacksProject": "misc"}
@@ -46,6 +48,26 @@ class KindOf(unittest.TestCase):
         types = status.bib_types()
         for key in status.REFERENCE_WORKS:
             self.assertIn(types.get(key), status.PREPRINT_TYPES)
+
+
+class SourcesOfLinks(unittest.TestCase):
+    """Which libraries certify a result (formal/README.md, "Other libraries")."""
+
+    def test_the_toolkit_is_shown_and_certifies_nothing(self):
+        link = [dict(source="paperformalizer", match="same")]
+        self.assertIsNone(formal.status(link))
+        self.assertEqual(formal.status(link + [dict(source="tauceti", match="partial")]), "partial")
+
+    def test_every_lean_library_has_the_words_of_its_flag(self):
+        for name, src in formal.sources().items():
+            if src.get("kind") in ("lean", "native"):
+                self.assertIn(name, formal.PROVENANCE)
+
+    def test_a_library_without_documentation_pages_is_read_at_its_source(self):
+        src = formal.sources()["paperformalizer"]
+        self.assertNotIn("docs", src)
+        url = formal.source_url(src, dict(file="Toolkit/A.lean", line=3, start=2, end=5))
+        self.assertEqual(url, f"{src['repository']}/blob/{src['commit']}/Toolkit/A.lean#L2-L5")
 
 
 if __name__ == "__main__":

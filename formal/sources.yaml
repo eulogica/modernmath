@@ -45,6 +45,26 @@ tauceti:
   docs: https://taucetiproject.github.io/TauCeti/docs/find/#doc/{decl}
   source: https://github.com/TauCetiProject/TauCeti/blob/{commit}/{file}#L{line}-L{end}
 
+paperformalizer:
+  name: PaperFormalizerToolkit
+  about: a Lean library with formalisations of research papers by Martino Lupini and coauthors, and of results that they use
+  kind: lean
+  # The third library, after Mathlib and Tau Ceti: a statement is linked to it only when
+  # neither of them has it. Its links are shown but do not certify a result (formal.py,
+  # COUNTING_SOURCES): some of its proofs assume published theorems as axioms or hypotheses,
+  # and the note of a link says which. It builds on another Mathlib than the one above.
+  repository: https://github.com/eulogica/PaperFormalizerToolkit
+  # The commit whose linked declarations Lean's #print axioms has read
+  # (modernmath/formal/axioms/REPORT.md in that repository).
+  commit: bb588eeb0e0e33dbae9a941716b0f7b05ad21adf
+  date: 2026-12-29
+  lean: leanprover/lean4:v4.33.0
+  mathlib: db584cd6d46c92f209a44c0f1c829460d327499d
+  licence: Apache License 2.0
+  licence_url: https://github.com/eulogica/PaperFormalizerToolkit/blob/bb588eeb0e0e33dbae9a941716b0f7b05ad21adf/LICENSE
+  copyright: each file's own notice, in the source file that every declaration links to
+  source: https://github.com/eulogica/PaperFormalizerToolkit/blob/{commit}/{file}#L{line}-L{end}
+
 modernmath:
   name: ModernMath
   about: ModernMath's own Lean library (formal/lean), written for the encyclopaedia and meant, after revision, for Mathlib or for Tau Ceti

@@ -59,6 +59,9 @@ PROVENANCE = {
                 "mathematics, whose maintainers review its code before it is merged"),
     "tauceti": ("Tau Ceti", "imported from Tau Ceti, a library downstream of Mathlib written by "
                 "AI contributors and checked by machine, which ModernMath accepts without review"),
+    "paperformalizer": ("PaperFormalizerToolkit", "from PaperFormalizerToolkit, a library with "
+                        "formalisations of research papers, checked by Lean but not reviewed by "
+                        "ModernMath: such a link does not certify a result"),
     "modernmath": ("ModernMath", "native to ModernMath: written for the encyclopaedia, in "
                    "formal/lean, and meant, after revision, for Mathlib or for Tau Ceti"),
 }
