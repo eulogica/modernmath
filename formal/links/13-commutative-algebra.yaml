@@ -1797,24 +1797,28 @@ thm:local-cohomology-and-flat-modules:
 
 # 13-unique-factorisation-domains
 def:irreducible-and-prime-elements:
-  - decl: [Irreducible, Prime, Associated, dvd_dvd_iff_associated, IsRelPrime]
+  - decl: [Irreducible, Prime, Associated, dvd_dvd_iff_associated, IsRelPrime, isGCDMonoid_iff_exists_gcd]
     match: definition
     note: >-
       Irreducible and Associated are defined for monoids, and Prime for commutative
       monoids with zero. Associated elements differ by an invertible factor, and the
       fourth declaration compares this with divisibility in both directions. Two
-      elements are IsRelPrime if every common divisor is invertible. Mathlib has
-      greatest common divisors as a chosen operation, in the class GCDMonoid.
+      elements are IsRelPrime if every common divisor is invertible. The class GCDMonoid
+      has greatest common divisors as a chosen operation, and IsGCDMonoid only their
+      existence, as the last declaration says.
     checked: 2026-12-29
 
 prop:irreducible-and-prime-elements:
-  - decl: [Ideal.span_singleton_prime, Prime.irreducible, prime_factors_unique]
+  - decl: [Ideal.span_singleton_prime, Associates.isAtom_iff, Prime.irreducible, prime_factors_unique,
+      mul_eq_mul_prime_prod]
     match: partial
     note: >-
-      The first statement of (1), and (2) and (3). In (3) both factorisations consist of
-      prime elements; prime_factors_irreducible is the case of one irreducible element.
-      The description of irreducible elements by maximal principal ideals and (4) are
-      not part of the declarations.
+      The first and the third declaration are the first statement of (1), and (2). The second
+      is the other statement of (1) for the classes of associated elements, ordered by
+      divisibility, in place of the principal ideals: the irreducible classes are the minimal
+      ones different from the class of 1. In (3), the fourth declaration, both factorisations
+      consist of prime elements; prime_factors_irreducible is the case of one irreducible
+      element. The last declaration is (4), with a further factor a in the product.
     checked: 2026-12-29
 
 def:unique-factorisation-domain:
@@ -1845,24 +1849,31 @@ thm:ufd-prime-elements:
 
 prop:factorisation-in-pids:
   - decl: [PrincipalIdealRing.to_uniqueFactorizationMonoid, PrincipalIdealRing.isMaximal_of_irreducible,
-      IsBezout.span_gcd, IsBezout.gcd_eq_sum, Finset.gcd_eq_sum_mul]
+      IsBezout.span_gcd, IsBezout.gcd_dvd_left, IsBezout.dvd_gcd, IsBezout.gcd_eq_sum, Finset.gcd_eq_sum_mul]
     match: partial
     note: >-
-      Items (2) and (3). The declarations on greatest common divisors are for rings in
-      which finitely generated ideals are principal: the first two of them for two
-      elements, and the last for a finite family. For (1) Mathlib has the Euclidean
-      division, as an instance of EuclideanDomain for polynomials over a field.
+      Items (2) and (3). IsBezout.gcd x y is a generator of the ideal (x, y), if this ideal is
+      principal; the third to the sixth declaration say this, that it is a greatest common
+      divisor, and Bézout's identity for two elements. The last one is the identity for a
+      finite family, in rings in which finitely generated ideals are principal. For (1)
+      Mathlib has the Euclidean division, as an instance of EuclideanDomain for polynomials
+      over a field.
     checked: 2026-12-29
 
 prop:gcd-in-ufds:
-  - decl: [UniqueFactorizationMonoid.toGCDMonoid, gcd_mul_left',
-      IsFractionRing.exists_reduced_fraction, IsFractionRing.num_den_unique, ufm_of_decomposition_of_wfDvdMonoid]
+  - decl: [UniqueFactorizationMonoid.dvd_iff_emultiplicity_le, UniqueFactorizationMonoid.toGCDMonoid,
+      gcd_mul_left', IsRelPrime.dvd_of_dvd_mul_left, IsFractionRing.exists_reduced_fraction,
+      IsFractionRing.num_den_unique, ufm_of_decomposition_of_wfDvdMonoid]
     match: partial
     note: >-
-      The existence of greatest common divisors in (1), the first statement of (2), the
-      fractions of (3), for unique factorisation domains, and one direction of (4): the
-      last declaration is for monoids in which every divisor of a product is a product
-      of divisors of the factors. The formulas with the exponents are not part of the declarations.
+      From (1) the criterion for divisibility, by the multiplicities of the prime elements,
+      and the existence of greatest common divisors; then the two statements of (2), and the
+      fractions of (3), for unique factorisation domains. The last declaration is one
+      direction of (4), for monoids in which every divisor of a product is a product of
+      divisors of the factors; the other direction is toGCDMonoid, with the chain condition,
+      which is part of the class UniqueFactorizationMonoid. The formulas for the greatest
+      common divisor and the least common multiple with the exponents are not part of the
+      declarations.
     checked: 2026-12-29
 
 def:content-of-a-polynomial:
@@ -1894,11 +1905,16 @@ thm:factors-over-the-fraction-field:
     checked: 2026-12-29
 
 thm:polynomial-rings-over-ufds:
-  - decl: [Polynomial.uniqueFactorizationMonoid, MvPolynomial.uniqueFactorizationMonoid]
-    match: partial
+  - decl: [Polynomial.uniqueFactorizationMonoid, Polynomial.prime_C_iff, Irreducible.isPrimitive,
+      Polynomial.IsPrimitive.irreducible_iff_irreducible_map_fraction_map, MvPolynomial.uniqueFactorizationMonoid]
+    match: same
     note: >-
-      The first statement of (1), and (2) for every set of variables. The list of the
-      prime elements in (1) is not part of the declarations.
+      The first declaration is the first statement of (1), and the last is (2) for every set
+      of variables. The other three give the list of the prime elements in (1), since prime
+      and irreducible elements are the same in a unique factorisation domain: a constant is
+      prime if and only if it is prime in A, an irreducible polynomial of positive degree is
+      primitive, and a primitive polynomial of positive degree is irreducible if and only if
+      it is irreducible over the field of fractions.
     checked: 2026-12-29
 
 prop:eisenstein-criterion:
@@ -1921,7 +1937,8 @@ thm:kaplansky-ufd-criterion:
   - decl: UniqueFactorizationMonoid.iff_exists_prime_mem_of_isPrime
     match: same
     note: >-
-      For integral domains, as on the page.
+      Stated for commutative semirings that are domains, which include the integral domains of
+      the page.
     checked: 2026-12-29
 
 thm:ufd-height-one-primes:
@@ -1963,41 +1980,65 @@ def:module-of-fractions:
     checked: 2026-12-29
 
 prop:module-of-fractions-universal-property:
-  - decl: [LocalizedModule.lift, IsLocalizedModule.lift, IsLocalizedModule.lift_unique, IsLocalizedModule.map]
+  - decl: [IsLocalizedModule.eq_zero_iff, IsLocalizedModule.subsingleton_iff, LocalizedModule.lift,
+      IsLocalizedModule.lift, IsLocalizedModule.lift_unique, LinearMap.extendScalarsOfIsLocalization,
+      IsLocalizedModule.map, IsLocalizedModule.map_id, IsLocalizedModule.map_comp']
     match: partial
     note: >-
-      The extension of a linear map to the module of fractions in (2), with its uniqueness,
-      and the map S⁻¹f of (3). The vanishing criteria of (1) and the structure of an
-      S⁻¹A-module in (2) are not part of these declarations.
+      The first two declarations are the vanishing criteria of (1). In the second one the
+      element s may depend on the element of M; a version with one s for a finitely generated
+      module was not found. The next four are, from (2), the extension of a linear map to the
+      module of fractions with its uniqueness, and the fact that A-linear maps between
+      S⁻¹A-modules are S⁻¹A-linear. The last three are (3); IsLocalizedModule.map is itself
+      linear in f, which contains the formula for sums. The structure of an S⁻¹A-module on N
+      in (2) is not part of the declarations.
     checked: 2026-12-29
 
 thm:exactness-of-module-localisation:
   - decl: [LocalizedModule.map_exact, IsLocalizedModule.map_exact, IsLocalizedModule.map_injective,
       IsLocalizedModule.map_surjective, LinearMap.localized'_ker_eq_ker_localizedMap,
-      LinearMap.localized'_range_eq_range_localizedMap]
+      LinearMap.localized'_range_eq_range_localizedMap, localizedQuotientEquiv]
     match: same
     note: >-
       The first is for the construction, the others for the predicate IsLocalizedModule. The
-      statement on the cokernel is given for the image; the localisation of a quotient is
-      localizedQuotientEquiv.
+      statement on the cokernel is given by the last two: the localisation of the image is the
+      image, and the localisation of a quotient is the quotient of the localisations.
     checked: 2026-12-29
 
 thm:module-localisation-tensor-product:
-  - decl: [LocalizedModule.equivTensorProduct, isLocalizedModule_iff_isBaseChange]
+  - decl: [LocalizedModule.equivTensorProduct, isLocalizedModule_iff_isBaseChange,
+      IsLocalization.moduleTensorEquiv, IsLocalizedModule.liftOfLE]
     match: partial
     note: >-
-      Item (1). The second declaration says that a linear map to an S⁻¹A-module is a
-      localisation if and only if it is an extension of scalars. Items (2) and (3) are not
-      part of the declarations.
+      The first two declarations are the isomorphism in (1); the second says that a linear
+      map to an S⁻¹A-module is a localisation if and only if it is an extension of scalars.
+      The third compares, for (2), the tensor products over S⁻¹A and over A of two
+      S⁻¹A-modules; that the tensor product of two localisations is a localisation of M ⊗ N
+      is an instance without a name. The last is the map from S⁻¹M to T⁻¹M in (3), and that
+      it is a localisation with respect to T is also an instance without a name.
+    checked: 2026-12-29
+  - decl: [IsLocalization.restrictScalars_baseChange_eq_map, IsLocalizedModule.directSum]
+    source: tauceti
+    match: partial
+    note: >-
+      The naturality in (1), and the statement on direct sums in (2).
     checked: 2026-12-29
 
 prop:submodules-of-modules-of-fractions:
-  - decl: [Submodule.localized'gi, Submodule.localized'_inf, Submodule.localized'_iSup, localizedQuotientEquiv]
+  - decl: [Submodule.localized'_inf, Submodule.localized'_iSup, localizedQuotientEquiv, Submodule.localized'_smul,
+      Submodule.localized'gi, Module.Finite.of_isLocalizedModule]
     match: partial
     note: >-
-      From (1) the statements on intersections, sums, and quotients. The first declaration
-      is a Galois insertion between the submodules of M and those of the localisation,
-      which contains the first statement of (2). Items (3) and (4) are not covered.
+      The first four declarations are the statements of (1), in this order. The fifth is a
+      Galois insertion between the submodules of M and those of the localisation, which
+      contains the first statement of (2). The last is (3) for finitely generated modules.
+      Localisations of Noetherian and Artinian modules are not covered.
+    checked: 2026-12-29
+  - decl: [Submodule.map_mem_localized'_iff, IsLocalizedModule.annihilator_eq_map]
+    source: tauceti
+    match: partial
+    note: >-
+      The last statement of (2), and (4).
     checked: 2026-12-29
 
 lem:kernels-and-finite-presentation:
@@ -2008,38 +2049,57 @@ lem:kernels-and-finite-presentation:
     checked: 2026-12-29
 
 prop:hom-and-module-localisation:
-  - decl: Module.FinitePresentation.linearEquivMap
-    match: partial
+  - decl: [IsLocalizedModule.mapExtendScalars, Module.Finite.exists_smul_of_comp_eq_of_isLocalizedModule,
+      Module.FinitePresentation.linearEquivMapExtendScalars]
+    match: same
     note: >-
-      The isomorphism for finitely presented modules. The injectivity for finitely
-      generated modules is not part of the declaration.
+      The first declaration is the linear map that takes f to S⁻¹f, and the map of the page
+      is its extension to the localisation. The second is the injectivity for a finitely
+      generated module M: if two linear maps g₁ and g₂ from M to N agree after the
+      localisation of N, then sg₁ = sg₂ for some s in S. The third is the isomorphism for
+      finitely presented modules.
     checked: 2026-12-29
 
 thm:local-properties-of-modules:
   - decl: [Module.eq_zero_of_localization_maximal, Module.subsingleton_of_localization_maximal,
-      exact_of_localized_maximal, injective_of_localized_maximal, surjective_of_localized_maximal,
-      bijective_of_localized_maximal, Submodule.le_of_localization_maximal]
-    match: partial
+      exact_of_localized_maximal, LinearMap.eq_of_localization_maximal, injective_of_localized_maximal,
+      surjective_of_localized_maximal, bijective_of_localized_maximal, Submodule.le_of_localization_maximal,
+      IsLocalizedModule.map_exact, IsLocalizedModule.map_injective, IsLocalizedModule.map_surjective,
+      Submodule.localized'gi]
+    match: same
     note: >-
-      The four items, in the direction from the maximal ideals to the ring. The other
-      direction is the exactness of localisation.
+      The first eight declarations are the four items, in the direction from the maximal
+      ideals to the ring; the fourth says that two linear maps are equal if all their
+      localisations are, which contains the statement on the map 0. The other four are the
+      other direction, for every localisation; the last one contains the fact that
+      localisation preserves inclusions of submodules. So the maximal ideals may be replaced
+      by all prime ideals.
     checked: 2026-12-29
 
 prop:flatness-is-local:
-  - decl: [Module.Flat.of_isLocalizedModule, Module.flat_of_localized_maximal]
+  - decl: [Module.Flat.of_isLocalizedModule, Module.flat_of_localized_maximal, Module.flat_iff_of_isLocalization]
     match: same
     note: >-
       The first is the last statement of the proposition, and it gives (2) from (1). The
-      second is the step from (3) to (1).
+      second is the step from (3) to (1), where the localisations are assumed to be flat
+      over the ring A itself. By the third declaration this is the same as flatness over the
+      localised ring.
     checked: 2026-12-29
 
 prop:modules-on-a-cover:
-  - decl: [exact_of_localized_span, bijective_of_localized_span, Module.Finite.of_localizationSpan,
-      Module.FinitePresentation.of_localizationSpan, Module.flat_of_localized_span]
+  - decl: [exact_of_localized_span, injective_of_localized_span, surjective_of_localized_span,
+      bijective_of_localized_span, Module.Finite.of_localizationSpan,
+      Module.FinitePresentation.of_localizationSpan, Module.flat_of_localized_span,
+      Module.flat_iff_of_isLocalization, IsLocalizedModule.map_exact,
+      Module.Finite.of_isLocalizedModule, Module.Flat.of_isLocalizedModule]
     match: partial
     note: >-
-      The four items, in the direction from the cover to the module. The cover is a set of
-      elements, finite or not, that generates the unit ideal.
+      The first seven declarations are the four items in the direction from the cover to the
+      module. The cover is a set of elements, finite or not, that generates the unit ideal.
+      In the seventh the localisations are flat over the ring A itself, and by the eighth
+      this is the same as flatness over the localised ring. The last three are the other
+      direction in (1), (2), and (4). In (3) the other direction is an instance without a
+      name.
     checked: 2026-12-29
 
 def:support-of-a-module:
@@ -2051,19 +2111,21 @@ def:support-of-a-module:
     checked: 2026-12-29
 
 prop:support-and-exact-sequences:
-  - decl: [Module.mem_support_iff_exists_annihilator, Module.support_eq_empty_iff, Module.mem_support_mono,
-      Module.support_of_exact]
+  - decl: [Module.mem_support_iff_exists_annihilator, Module.annihilator_le_of_mem_support,
+      Module.mem_support_mono, Module.support_eq_empty_iff, Module.support_of_exact]
     match: partial
     note: >-
-      Items (1) and (2). Items (3) and (4) are not part of the declarations.
+      Items (1) and (2). Items (3) and (4) were not found.
     checked: 2026-12-29
 
 prop:support-of-finitely-generated-modules:
-  - decl: [Module.support_eq_zeroLocus, Module.support_quotient]
+  - decl: [Module.support_eq_zeroLocus, Module.isClosed_support, Module.support_of_algebra, Module.support_quotient]
     match: partial
     note: >-
-      The first equality of (1), and the first equality of (3). The support of a tensor
-      product was not found in Mathlib.
+      Item (1), and the first equality of (3). The third declaration says that the support of
+      an A-algebra B is the set of the prime ideals that contain the kernel of A → B; for
+      B = A/I this is V(I). The support of a tensor product in (2) was not found in Mathlib
+      or Tau Ceti.
     checked: 2026-12-29
 
 prop:isomorphisms-near-a-prime:
@@ -2093,25 +2155,51 @@ def:composition-factors-of-a-module:
       A composition series in Mathlib is a finite chain in a lattice in which each element
       covers the one before it. For the lattice of the submodules of M the head has to be 0
       and the last term M. Equivalent series have a bijection between their steps with
-      isomorphic factors. The multiplicities of simple modules are not defined.
+      isomorphic factors.
+    checked: 2026-12-29
+  - decl: [TauCeti.IsCompositionFactorAt, TauCeti.compositionMultiplicity, TauCeti.jordanHolderMultiplicity,
+      TauCeti.compositionMultiplicity_eq_jordanHolderMultiplicity]
+    source: tauceti
+    match: definition
+    note: >-
+      The multiplicity of a module in a composition series is the number of the factors
+      isomorphic to it. For Noetherian and Artinian modules jordanHolderMultiplicity is this
+      number for a chosen series, and the last declaration says that it does not depend on
+      the series.
+    checked: 2026-12-29
+
+lem:composition-series-of-submodules:
+  - decl: TauCeti.jordanHolderMultiplicity_eq_submodule_add_quotient
+    source: tauceti
+    match: related
+    note: >-
+      A consequence of (1) and (2): the multiplicity of a simple module in M is the sum of its
+      multiplicities in N and in M/N. The two composition series of the lemma are not part of
+      the statement.
     checked: 2026-12-29
 
 thm:jordan-holder-modules:
-  - decl: CompositionSeries.jordan_holder
-    match: partial
+  - decl: [CompositionSeries.jordan_holder, LTSeries.exists_relSeries_covBy_and_head_eq_bot_and_last_eq_bot,
+      isFiniteLength_iff_exists_compositionSeries, isFiniteLength_iff_isNoetherian_isArtinian]
+    match: same
     note: >-
-      Item (1), for all lattices with a notion of isomorphic steps (JordanHolderLattice). The
-      submodules of a module form such a lattice. Item (2) is not part of the declaration.
+      The first declaration is (1), for all lattices with a notion of isomorphic steps
+      (JordanHolderLattice); the submodules of a module form such a lattice. The second is
+      (2), for bounded partial orders in which both < and > are well founded. By the last two
+      this holds for the submodules of a module that has a composition series.
     checked: 2026-12-29
 
 def:length-of-a-module:
-  - decl: [Module.length, Module.length_compositionSeries, IsFiniteLength]
+  - decl: [Module.length, Module.length_compositionSeries, IsFiniteLength,
+      isFiniteLength_iff_exists_compositionSeries, Module.length_ne_top_iff]
     match: definition
     note: >-
       Mathlib defines the length as the Krull dimension of the lattice of submodules, that is,
       by chains of submodules, with values in the natural numbers and infinity. The second
       declaration says that it is the number of steps of every composition series.
-      IsFiniteLength is defined by induction with simple quotients.
+      IsFiniteLength is defined by induction with simple quotients. By the last two
+      declarations it means that there is a composition series, and that the length is not
+      infinite.
     checked: 2026-12-29
 
 prop:length-and-chains:
@@ -2130,28 +2218,42 @@ prop:additivity-of-length:
     match: partial
     note: >-
       The formula of (1), and the last statement of (4), for injective maps of Artinian
-      modules and for surjective maps of Noetherian modules. The multiplicities in (1) and
-      the items (2) and (3) are not covered.
+      modules and for surjective maps of Noetherian modules.
+    checked: 2026-12-29
+  - decl: [TauCeti.jordanHolderMultiplicity_eq_add_of_exact, LinearMap.length_quotient_range_eq_length_ker,
+      TauCeti.length_add_length_eq_length_add_length_of_exact, TauCeti.length_add_length_add_length_eq_of_exact]
+    source: tauceti
+    match: partial
+    note: >-
+      The multiplicities in (1), the equality of the lengths in (4), and the cases n = 4 and
+      n = 6 of (2), without the assumption that the lengths are finite. The general case of
+      (2), and (3), are not covered.
     checked: 2026-12-29
 
 prop:length-and-dimension:
   - decl: [Module.length_eq_rank, Module.length_eq_finrank, IsSemisimpleModule.finite_tfae,
-      IsLocalRing.length_restrictScalars]
-    match: partial
+      Module.length_eq_of_surjective, IsLocalRing.length_restrictScalars]
+    match: same
     note: >-
-      Item (1), over division rings; the third declaration compares the finiteness
-      conditions for semisimple modules, which include the vector spaces. The last one
-      compares the lengths over two local rings, and with a field as the first ring it
-      contains (3). Item (2) is not covered.
+      The first three declarations are (1), over division rings; the third compares the
+      finiteness conditions for semisimple modules, which include the vector spaces. By the
+      fourth the length does not change if the ring is replaced by a quotient that acts on the
+      module; for A/𝔪 this and the first declaration give (2). The last one compares the
+      lengths over two local rings, and with the field k as the first ring it gives (3).
     checked: 2026-12-29
 
 thm:finite-length-and-support:
-  - decl: Module.isFiniteLength_iff_supportDim_le_zero
+  - decl: [Module.isFiniteLength_iff_supportDim_le_zero, TauCeti.isArtinianRing_quotient_annihilator,
+      TauCeti.isFiniteLength_of_isTorsionBySet, TauCeti.isFiniteLength_of_finite]
     source: tauceti
     match: partial
     note: >-
-      The equivalence of (1) and (3), with the condition that the support has dimension at
-      most 0. The conditions (2), (4), and (5) are not part of the declaration.
+      The first declaration is the equivalence of (1) and (3), with the condition that the
+      support has dimension at most 0. The second and the third are the equivalence of (1) and
+      (5), for every commutative ring; in the third a finitely generated module is
+      annihilated by an ideal with an Artinian quotient. The last is the last statement of
+      the theorem, for modules over any Artinian ring. The conditions (2) and (4), and the
+      description of the support, are not covered.
     checked: 2026-12-29
 
 prop:length-and-localisation:
@@ -2160,6 +2262,16 @@ prop:length-and-localisation:
     match: partial
     note: >-
       Item (1). The multiplicities of the composition factors in (2) are not covered.
+    checked: 2026-12-29
+
+thm:finite-length-decomposition:
+  - decl: MaximalSpectrum.toPiLocalizationEquiv
+    match: partial
+    note: >-
+      The case M = A: a commutative semiring whose prime spectrum is discrete is isomorphic to
+      the product of its localisations at the maximal ideals. For Artinian rings the spectrum
+      is discrete by an instance without a name. The statement for modules, and the one on the
+      composition factors and the lengths, were not found.
     checked: 2026-12-29
 
 def:indecomposable-module:
@@ -2172,17 +2284,22 @@ def:indecomposable-module:
     checked: 2026-12-29
 
 prop:fitting-lemma:
-  - decl: LinearMap.eventually_isCompl_ker_pow_range_pow
+  - decl: [LinearMap.eventually_isCompl_ker_pow_range_pow, LinearMap.isCompl_iSup_ker_pow_iInf_range_pow]
     match: partial
     note: >-
-      The decomposition in (1), for all sufficiently large powers of the endomorphism of a
-      Noetherian and Artinian module, without the bound by the length.
+      The decomposition in (1), for a Noetherian and Artinian module: first for all
+      sufficiently large powers of the endomorphism, without the bound by the length, and then
+      for the union of the kernels and the intersection of the images of all powers.
     checked: 2026-12-29
-  - decl: [TauCeti.IsIndecomposableModule.isNilpotent_or_bijective, TauCeti.isLocalRing_end_of_isIndecomposable]
+  - decl: [LinearMap.mapsTo_iSup_ker_pow, LinearMap.mapsTo_iInf_range_pow,
+      LinearMap.isNilpotent_restrict_iSup_ker_pow, LinearMap.bijective_restrict_iInf_range_pow,
+      TauCeti.IsIndecomposableModule.isNilpotent_or_bijective, TauCeti.isLocalRing_end_of_isIndecomposable]
     source: tauceti
     match: partial
     note: >-
-      Items (2) and (3). Item (3) is the statement that the ring of endomorphisms is local.
+      The first four declarations are the other statements of (1), for the union of the kernels
+      and the intersection of the images of all powers. The last two are (2) and (3); (3) is
+      the statement that the ring of endomorphisms is local.
     checked: 2026-12-29
 
 thm:krull-schmidt:
@@ -2201,8 +2318,16 @@ def:graded-ring:
     note: >-
       A grading of a ring is a family of subgroups or submodules, indexed by an additive
       monoid, with the type class GradedRing. The last declaration is for modules, where the
-      components are given as separate groups. Shifted modules are not part of the
-      declarations.
+      components are given as separate groups.
+    checked: 2026-12-29
+  - decl: [TauCeti.InternalGrading, TauCeti.InternalGrading.shift, LinearMap.IsHomogeneous]
+    source: tauceti
+    match: definition
+    note: >-
+      The decomposition of a module as a direct sum of submodules, the shifted grading, whose
+      component of degree p is the component of degree p + c, and homogeneous linear maps of
+      degree q. That the graded ring acts with the right degrees is a separate condition,
+      SetLike.GradedSMul.
     checked: 2026-12-29
 
 prop:homogeneous-submodules:
@@ -2213,18 +2338,30 @@ prop:homogeneous-submodules:
     note: >-
       The first declaration is the definition by homogeneous components. The others are the
       statements for ideals: the generation by homogeneous elements in (1), sums,
-      intersections, and products in (2), and the radical in (3), for linearly ordered
-      cancellative monoids of degrees. Submodules, homogeneous maps, and annihilators are not
-      covered.
+      intersections, and products in (2), and the radical in (3). For the radical the degrees
+      are in a linearly ordered cancellative monoid.
+    checked: 2026-12-29
+  - decl: [TauCeti.InternalGrading.isHomogeneous_span_of_gradedSMul, TauCeti.InternalGrading.quotient,
+      TauCeti.InternalGrading.mem_quotient_piece_iff, LinearMap.IsHomogeneous.isHomogeneous_ker,
+      LinearMap.IsHomogeneous.isHomogeneous_range]
+    source: tauceti
+    match: partial
+    note: >-
+      For graded modules: from (1), a submodule that is generated by homogeneous elements is
+      homogeneous, and the grading of the quotient by a homogeneous submodule; from (2), the
+      kernels and the images of homogeneous maps. Sums, intersections, and annihilators of
+      homogeneous submodules are not covered.
     checked: 2026-12-29
 
 prop:homogeneous-prime-ideals:
-  - decl: [Ideal.IsHomogeneous.isPrime_iff, Ideal.homogeneousCore, Ideal.IsPrime.homogeneousCore]
+  - decl: [Ideal.IsHomogeneous.isPrime_iff, Ideal.homogeneousCore, Ideal.homogeneousCore'_eq_sSup,
+      Ideal.IsPrime.homogeneousCore]
     match: partial
     note: >-
-      Items (1) and (2), for linearly ordered cancellative monoids of degrees. The
-      homogeneous core of an ideal is the ideal that its homogeneous elements generate. Item
-      (3) was not found.
+      Items (1) and (2). The homogeneous core of an ideal is the ideal that its homogeneous
+      elements generate, and the third declaration says that it is the greatest homogeneous
+      ideal contained in it. The two statements on prime ideals are for linearly ordered
+      cancellative monoids of degrees. Item (3) was not found.
     checked: 2026-12-29
 
 lem:homogeneous-prime-avoidance:
@@ -2239,29 +2376,35 @@ lem:homogeneous-prime-avoidance:
     checked: 2026-12-29
 
 lem:graded-nakayama:
-  - decl: TauCeti.GradedAlgebra.adjoin_eq_top_of_irrelevant_le
+  - decl: [TauCeti.InternalGrading.subsingleton_of_positive_smul_top_eq_top,
+      TauCeti.InternalGrading.eq_top_of_piece_le_sup_positive_smul_top,
+      TauCeti.InternalGrading.isHomogeneous_span_of_gradedSMul]
     source: tauceti
-    match: related
+    match: partial
     note: >-
-      A consequence for algebras: homogeneous elements of positive degree that generate the
-      ideal of the elements of positive degree modulo its square generate the ring over its
-      degree-zero part. The lemma for graded modules was not found.
+      The first declaration is (1) and the second is (2), for gradings by the integers of a
+      ring that need not be commutative, where the components of positive degree take the place
+      of S₊. The third says that homogeneous elements generate a homogeneous submodule; with
+      (2) it gives (3) in the direction from M/S₊M to M. Item (3) is not stated separately.
     checked: 2026-12-29
 
 thm:noetherian-graded-rings:
-  - decl: [GradedRing.GradeZero.isNoetherianRing, GradedAlgebra.exists_finset_adjoin_eq_top_and_homogeneous_ne_zero]
+  - decl: [GradedRing.GradeZero.isNoetherianRing, Algebra.FiniteType.isNoetherianRing,
+      GradedAlgebra.exists_finset_adjoin_eq_top_and_homogeneous_ne_zero]
     match: partial
     note: >-
-      Two steps in (2) and (3): the degree-zero part of a Noetherian ring is Noetherian, and
-      an algebra of finite type over its degree-zero part is generated by finitely many
-      homogeneous elements of degrees different from 0.
+      Two implications in (2): the degree-zero part of a Noetherian ring is Noetherian, and an
+      algebra of finite type over a Noetherian ring is Noetherian. The last declaration is a
+      step in (3): an algebra of finite type over its degree-zero part is generated by finitely
+      many homogeneous elements of degrees different from 0.
     checked: 2026-12-29
-  - decl: [TauCeti.GradedAlgebra.adjoin_eq_top_of_irrelevant_le, TauCeti.GradedAlgebra.moduleFinite_gradedPiece_of_finiteType]
+  - decl: [TauCeti.GradedAlgebra.adjoin_eq_top_of_irrelevant_le, TauCeti.GradedModule.gradedPiecesFinite]
     source: tauceti
     match: partial
     note: >-
-      The step in (1) from the generators of the ideal to those of the algebra, with a weaker
-      hypothesis, and the first statement of (3) for the module S itself.
+      The first declaration is the step in (1) from the generators of the ideal to those of the
+      algebra, with a weaker hypothesis. The second is (3), where the components are finitely
+      generated over any ring over which S₀ is a finitely generated module.
     checked: 2026-12-29
 
 def:homogeneous-localisation:
@@ -2284,7 +2427,9 @@ prop:homogeneous-localisation:
   - decl: [HomogeneousLocalization.isLocalRing, HomogeneousLocalization.Away.isLocalization_mul]
     match: partial
     note: >-
-      Items (2) and (3). In (3) the degree of g may be 0.
+      The first statement of (2), and (3) for rings graded by the natural numbers, where the
+      degree of g may be 0. The description of the maximal ideal in (2), and (4), are not
+      covered.
     checked: 2026-12-29
   - decl: TauCeti.GradedAlgebra.isInternal_awayGrading
     source: tauceti
@@ -2294,12 +2439,14 @@ prop:homogeneous-localisation:
     checked: 2026-12-29
 
 thm:primes-of-a-homogeneous-localisation:
-  - decl: [AlgebraicGeometry.ProjIsoSpecTopComponent.toSpec_bijective, AlgebraicGeometry.projIsoSpecTopComponent]
+  - decl: [AlgebraicGeometry.ProjIsoSpecTopComponent.toSpec_bijective, AlgebraicGeometry.projIsoSpecTopComponent,
+      AlgebraicGeometry.ProjIsoSpecTopComponent.FromSpec.mem_carrier_iff_of_mem]
     match: partial
     note: >-
       For rings graded by the natural numbers: the map is a bijection, and a homeomorphism,
       from the points of the projective spectrum at which f does not vanish to the prime
-      spectrum. The inverse map is defined by the condition in the last statement.
+      spectrum. The last declaration is the last statement, for the prime ideal that the inverse
+      map gives.
     checked: 2026-12-29
 
 def:veronese-subring:
@@ -2347,20 +2494,35 @@ thm:rees-algebra:
   - decl: [adjoin_monomial_eq_reesAlgebra, reesAlgebra.fg, isNoetherianRing_reesAlgebra_quotient]
     match: partial
     note: >-
-      The first equality of (1), with all elements of the ideal as generators, and the finite
+      The first statement of (1), with all elements of the ideal as generators, and the finite
       generation for a finitely generated ideal. The last declaration is a form of (3) for the
       quotient of the Rees algebra that is isomorphic to the associated graded ring. That the
       Rees algebra of a Noetherian ring is Noetherian is an instance without a name.
     checked: 2026-12-29
-  - decl: [Ideal.ReesQuotient.equivAssociatedGraded, Ideal.adjoin_eq_extendedReesAlgebra,
+  - decl: [reesAlgebra.adjoin_range_monomialDegreeOne_eq_top, Ideal.adjoin_eq_extendedReesAlgebra,
+      Ideal.AssociatedGraded.mvPolynomialHom_surjective, Ideal.ReesQuotient.equivAssociatedGraded,
       Ideal.extendedReesAlgebra.toAssociatedGraded_surjective, Ideal.extendedReesAlgebra.ker_toAssociatedGraded,
-      Ideal.AssociatedGraded.mul_notMem_pow_succ]
+      Ideal.AssociatedGraded.mul_notMem_pow_succ, TauCeti.AlgFiltration.isDomain_of_isDomain_associatedGraded]
     source: tauceti
     match: partial
     note: >-
-      The first two isomorphisms of (2), generators of the extended Rees algebra as in (1), and
-      the step in the proof of (4) that the product of elements of exact orders r and s has the
-      exact order r + s. The quotient by t⁻¹ − 1 and the graded modules in (3) are not covered.
+      The first three declarations are the statements of (1) on the Rees algebra, for every
+      family of generators of I, on the extended Rees algebra, and on the associated graded
+      ring, as the surjectivity of a homomorphism from a polynomial ring. The next three are
+      the first two isomorphisms of (2). The seventh is the step in the proof of (4) that the
+      product of elements of exact orders r and s has the exact order r + s, and the last is (4)
+      for any filtration by ideals with intersection 0, with the graded ring of the filtration.
+      The quotient by t⁻¹ − 1 in (2), and the extended Rees algebra and the graded modules in
+      (3), are not covered.
+    checked: 2026-12-29
+
+ex:graded-rings:
+  - decl: [MvPolynomial.weightedGradedAlgebra, MvPolynomial.weightedHomogeneousSubmodule_fg]
+    match: partial
+    note: >-
+      From (1): the grading of a polynomial ring by weights of the variables, and the fact that
+      its components are finitely generated if there are finitely many variables and all weights
+      are positive. The other items are not covered.
     checked: 2026-12-29
 
 # 17-locally-free-modules
@@ -2374,13 +2536,16 @@ lem:flat-modules-over-local-rings:
 thm:locally-free-modules:
   - decl: [Module.finitePresentation_of_projective, Module.Flat.projective_of_finitePresentation,
       Module.projective_of_localization_maximal, Module.FinitePresentation.exists_free_localizedModule_powers,
-      Module.FinitePresentation.of_finite_of_flat_of_rankAtStalk_constant]
+      Module.Free.away_of_finite_of_flat_of_rankAtStalk_constant,
+      Module.FinitePresentation.of_finite_of_flat_of_rankAtStalk_constant, Module.freeLocus_eq_univ]
     match: partial
     note: >-
-      The equivalence of (1) and (2), the step from (3) to (1), and the freeness on a
-      neighbourhood of a prime ideal as in the step from (3) to (4). The last declaration is a
-      case of (5), for flat modules of constant rank. Mathlib has no definition of locally free
-      modules of finite rank.
+      The first three declarations are the equivalence of (1) and (2), and the step from (3) to
+      (1). The fourth is the freeness on a neighbourhood of a prime ideal, as in the step from
+      (3) to (4). The next two are the steps from (5) to (4) and to (2) for flat modules with
+      the same rank at all maximal ideals. The last one is the last statement of the theorem,
+      for finitely generated flat modules. A definition of locally free modules of finite rank
+      over a ring was not found in Mathlib at this commit.
     checked: 2026-12-29
 
 prop:free-locus:
@@ -2401,14 +2566,27 @@ def:rank-of-a-locally-free-module:
     checked: 2026-12-29
 
 prop:rank-of-locally-free-modules:
-  - decl: [Module.isLocallyConstant_rankAtStalk, Module.rankAtStalk_prod, Module.rankAtStalk_tensorProduct,
-      Module.rankAtStalk_baseChange, Module.bijective_of_surjective_of_rankAtStalk_eq]
+  - decl: [Module.isLocallyConstant_rankAtStalk, Module.rankAtStalk_eq_of_le_of_finite_of_flat,
+      Module.rankAtStalk_prod, Module.rankAtStalk_tensorProduct, Module.rankAtStalk_baseChange,
+      Module.bijective_of_surjective_of_rankAtStalk_eq, Ideal.finrank_fiber_eq_rankAtStalk,
+      Ideal.finrank_fiber_eq_finrank]
     match: partial
     note: >-
-      The first statement of (1), the ranks of direct sums and tensor products in (2), and the
-      rank in (3), for finitely generated flat modules. The last declaration is (4), where
-      equal ranks at the maximal ideals are enough. The modules of linear maps in (2) and item
-      (5) are not covered.
+      For finitely generated flat modules. The first two declarations are the first statement of
+      (1), and the equality of the ranks at two prime ideals of which one contains the other;
+      this gives (1) for integral domains and local rings. Then come the ranks of direct sums
+      and tensor products in (2), the rank in (3), and (4), where equal ranks at the maximal
+      ideals are enough. The last two give the rank in (5): over an integral domain the rank at
+      every prime ideal is the finite rank of M. The modules of linear maps in (2), and the
+      injectivity in (5), are not covered.
+    checked: 2026-12-29
+  - decl: [PrimeSpectrum.connectedSpace_iff_forall_exists_rankAtStalk_eq, TauCeti.Module.rankAtStalk_dual]
+    source: tauceti
+    match: partial
+    note: >-
+      From (1): the prime spectrum of a nonzero ring is connected if and only if the rank of
+      every finitely generated projective module is constant. From (2): the dual of a finitely
+      generated projective module has the same rank as the module.
     checked: 2026-12-29
 
 def:invertible-module:
@@ -2419,14 +2597,19 @@ def:invertible-module:
     checked: 2026-12-29
 
 thm:invertible-modules:
-  - decl: [Module.Invertible.left, Module.Invertible.linearEquivDual, Module.Invertible.toModuleEnd_bijective,
-      Module.Invertible.of_localized_maximal]
+  - decl: [Module.Invertible.left, Module.Invertible.exists_finset_free_localization,
+      Module.Invertible.of_isLocalization, Module.Invertible.of_localized_maximal,
+      Module.Invertible.linearEquivDual, Module.Invertible.toModuleEnd_bijective]
     match: partial
     note: >-
-      The step from (2) to (1), the step from (4) to (1), and the two last statements: a module
-      N as in (2) is the dual of M, and every endomorphism is the multiplication by exactly one
-      element. That invertible modules are finitely generated and projective is an instance
-      without a name.
+      The first declaration is the step from (2) to (1). The second is the step from (1) to (3)
+      without the rank: finitely many elements generate the unit ideal, and the localisations of
+      M at them are free. The third says that localisations of invertible modules are
+      invertible, as in the step from (1) to (4), and the fourth is the step from (4) to (1).
+      The last two are the two last statements: if M ⊗ N ≅ A, each of the two modules is the
+      dual of the other, and every endomorphism is the multiplication by exactly one element.
+      That invertible modules are finitely generated and projective is an instance without a
+      name.
     checked: 2026-12-29
   - decl: Module.invertible_iff_rankAtStalk_eq_one
     source: tauceti
@@ -2456,37 +2639,52 @@ prop:picard-group:
     checked: 2026-12-29
 
 thm:picard-group-of-a-domain:
-  - decl: [Submodule.projective_of_isUnit, Submodule.tensorEquivMul, Submodule.ker_unitsToPic, ClassGroup.equivPic]
+  - decl: [Submodule.projective_of_isUnit, Submodule.tensorEquivMul, Submodule.ker_unitsToPic,
+      ClassGroup.mk_eq_mk, Module.Invertible.exists_linearEquiv_ideal, ClassGroup.equivPic]
     match: partial
     note: >-
-      The invertible fractional ideals are treated as the invertible submodules of an algebra.
-      The first declaration is a step in (1), the second is (2) for two invertible ideals, and
-      the last is the isomorphism in (4). Item (3) is not stated separately.
+      The first three declarations treat the invertible fractional ideals as the invertible
+      submodules of an algebra. The first is a step in (1), and the second is (2) for two
+      invertible ideals. The third and the fourth give the first statement of (3) for
+      invertible fractional ideals: two of them have the same class if and only if they
+      differ by a nonzero factor in K. The fifth is the second statement of (3), without the
+      remark that the ideal is an invertible fractional ideal, and the last is the
+      isomorphism in (4).
     checked: 2026-12-29
-  - decl: Ideal.moduleInvertible_of_ne_bot
+  - decl: [Ideal.moduleInvertible_of_ne_bot, Module.Invertible.exists_linearEquiv_nonZeroDivisors,
+      ClassGroup.equivPic_mk]
     source: tauceti
     match: partial
     note: >-
       From (1), for ideals of the domain: a nonzero projective ideal is an invertible module.
+      From (3): an invertible module is isomorphic to a nonzero ideal. From (4): the
+      isomorphism takes the class of an invertible fractional ideal I to the class of the
+      module I.
     checked: 2026-12-29
 
 prop:picard-group-of-a-ufd:
-  - decl: [CommRing.Pic, GCDMonoid]
-    match: related
+  - decl: [IsGCDMonoid.subsingleton_classGroup, ClassGroup.isPrincipal_coeSubmodule_of_isUnit,
+      ClassGroup.equivPic, isGCDMonoid_iff_exists_gcd]
+    match: same
     note: >-
-      Mathlib has the statement on the Picard group for integral domains with greatest common
-      divisors, as an instance without a name in the file on the Picard group. The two
-      declarations are the notions in it.
+      The first declaration says that the class group is trivial, the second that every
+      invertible fractional ideal is then principal, and the third that the class group is
+      isomorphic to the Picard group. The last one says that the hypothesis IsGCDMonoid is
+      the existence of a greatest common divisor for any two elements. That the Picard group
+      is trivial is also an instance without a name.
     checked: 2026-12-29
 
 ex:locally-free-modules:
   - decl: [TauCeti.NumberField.SqrtNegFive.primeAboveTwo, TauCeti.NumberField.SqrtNegFive.primeAboveTwo.not_isPrincipal,
       TauCeti.NumberField.SqrtNegFive.primeAboveTwo.rankAtStalk_eq_one,
-      TauCeti.NumberField.SqrtNegFive.primeAboveTwo.prodEquiv]
+      TauCeti.NumberField.SqrtNegFive.primeAboveTwo.prodEquiv, IsIdempotentElem.projective_smul_top,
+      Module.rankAtStalk_smul_top]
     source: tauceti
     match: partial
     note: >-
       From (1): the ideal is not principal, it has rank one at every prime ideal, and the direct
       sum of two copies of it is free with a basis of two elements. That it is projective is an
-      instance without a name. Items (2) and (3) are not covered.
+      instance without a name. From (2), with M = A in the last two declarations: Ae is
+      projective, and its rank at 𝔭 is 0 if e is in 𝔭, and otherwise that of A. Item (3) is not
+      covered.
     checked: 2026-12-29

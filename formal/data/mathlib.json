@@ -3385,6 +3385,14 @@
    "start": 179,
    "kind": "instance"
   },
+  "AlgebraicGeometry.ProjIsoSpecTopComponent.FromSpec.mem_carrier_iff_of_mem": {
+   "file": "Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean",
+   "module": "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme",
+   "line": 302,
+   "end": 313,
+   "start": 302,
+   "kind": "theorem"
+  },
   "AlgebraicGeometry.ProjIsoSpecTopComponent.toSpec_bijective": {
    "file": "Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean",
    "module": "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme",
@@ -4831,6 +4839,14 @@
    "end": 31,
    "start": 28,
    "kind": "def"
+  },
+  "Associates.isAtom_iff": {
+   "file": "Mathlib/RingTheory/ChainOfDivisors.lean",
+   "module": "Mathlib.RingTheory.ChainOfDivisors",
+   "line": 45,
+   "end": 62,
+   "start": 45,
+   "kind": "theorem"
   },
   "AugmentedSimplexCategory": {
    "file": "Mathlib/AlgebraicTopology/SimplexCategory/Augmented/Basic.lean",
@@ -24478,6 +24494,14 @@
    "start": 875,
    "kind": "def"
   },
+  "ClassGroup.isPrincipal_coeSubmodule_of_isUnit": {
+   "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+   "module": "Mathlib.RingTheory.ClassGroup.Basic",
+   "line": 385,
+   "end": 389,
+   "start": 384,
+   "kind": "theorem"
+  },
   "ClassGroup.mk": {
    "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
    "module": "Mathlib.RingTheory.ClassGroup.Basic",
@@ -24493,6 +24517,14 @@
    "end": 258,
    "start": 256,
    "kind": "def"
+  },
+  "ClassGroup.mk_eq_mk": {
+   "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+   "module": "Mathlib.RingTheory.ClassGroup.Basic",
+   "line": 125,
+   "end": 129,
+   "start": 125,
+   "kind": "theorem"
   },
   "Classical.allZFSetDefinable": {
    "file": "Mathlib/SetTheory/ZFC/Basic.lean",
@@ -49030,14 +49062,6 @@
    "start": 172,
    "kind": "def"
   },
-  "GCDMonoid": {
-   "file": "Mathlib/Algebra/GCDMonoid/Basic.lean",
-   "module": "Mathlib.Algebra.GCDMonoid.Basic",
-   "line": 317,
-   "end": 333,
-   "start": 313,
-   "kind": "class"
-  },
   "GaloisCoinsertion": {
    "file": "Mathlib/Order/GaloisConnection/Defs.lean",
    "module": "Mathlib.Order.GaloisConnection.Defs",
@@ -55660,6 +55684,22 @@
    "start": 27,
    "kind": "lemma"
   },
+  "Ideal.finrank_fiber_eq_finrank": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
+   "line": 389,
+   "end": 396,
+   "start": 389,
+   "kind": "lemma"
+  },
+  "Ideal.finrank_fiber_eq_rankAtStalk": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
+   "line": 385,
+   "end": 387,
+   "start": 384,
+   "kind": "lemma"
+  },
   "Ideal.height": {
    "file": "Mathlib/RingTheory/Ideal/Height.lean",
    "module": "Mathlib.RingTheory.Ideal.Height",
@@ -55706,6 +55746,14 @@
    "end": 175,
    "start": 169,
    "kind": "def"
+  },
+  "Ideal.homogeneousCore'_eq_sSup": {
+   "file": "Mathlib/RingTheory/GradedAlgebra/Homogeneous/Ideal.lean",
+   "module": "Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal",
+   "line": 449,
+   "end": 459,
+   "start": 449,
+   "kind": "theorem"
   },
   "Ideal.homogeneous_span": {
    "file": "Mathlib/RingTheory/GradedAlgebra/Homogeneous/Ideal.lean",
@@ -57885,6 +57933,14 @@
    "start": 209,
    "kind": "lemma"
   },
+  "Irreducible.isPrimitive": {
+   "file": "Mathlib/RingTheory/Polynomial/Content.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Content",
+   "line": 66,
+   "end": 74,
+   "start": 65,
+   "kind": "theorem"
+  },
   "Irreducible.natDegree_dvd_iff_dvd_X_pow_card_pow_sub_X": {
    "file": "Mathlib/FieldTheory/Finite/Extension.lean",
    "module": "Mathlib.FieldTheory.Finite.Extension",
@@ -58409,6 +58465,22 @@
    "line": 257,
    "end": 259,
    "start": 257,
+   "kind": "theorem"
+  },
+  "IsBezout.dvd_gcd": {
+   "file": "Mathlib/RingTheory/PrincipalIdealDomain.lean",
+   "module": "Mathlib.RingTheory.PrincipalIdealDomain",
+   "line": 197,
+   "end": 200,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "IsBezout.gcd_dvd_left": {
+   "file": "Mathlib/RingTheory/PrincipalIdealDomain.lean",
+   "module": "Mathlib.RingTheory.PrincipalIdealDomain",
+   "line": 190,
+   "end": 191,
+   "start": 190,
    "kind": "theorem"
   },
   "IsBezout.gcd_eq_sum": {
@@ -61096,6 +61168,14 @@
    "start": 284,
    "kind": "theorem"
   },
+  "IsGCDMonoid.subsingleton_classGroup": {
+   "file": "Mathlib/RingTheory/UniqueFactorizationDomain/ClassGroup.lean",
+   "module": "Mathlib.RingTheory.UniqueFactorizationDomain.ClassGroup",
+   "line": 122,
+   "end": 128,
+   "start": 120,
+   "kind": "instance"
+  },
   "IsGalois": {
    "file": "Mathlib/FieldTheory/Galois/Basic.lean",
    "module": "Mathlib.FieldTheory.Galois.Basic",
@@ -62512,6 +62592,14 @@
    "start": 64,
    "kind": "theorem"
   },
+  "IsLocalization.moduleTensorEquiv": {
+   "file": "Mathlib/RingTheory/Localization/BaseChange.lean",
+   "module": "Mathlib.RingTheory.Localization.BaseChange",
+   "line": 135,
+   "end": 137,
+   "start": 133,
+   "kind": "def"
+  },
   "IsLocalization.orderIsoOfPrime": {
    "file": "Mathlib/RingTheory/Localization/Ideal.lean",
    "module": "Mathlib.RingTheory.Localization.Ideal",
@@ -62568,6 +62656,14 @@
    "start": 912,
    "kind": "def"
   },
+  "IsLocalizedModule.liftOfLE": {
+   "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+   "module": "Mathlib.Algebra.Module.LocalizedModule.Basic",
+   "line": 1148,
+   "end": 1149,
+   "start": 1148,
+   "kind": "def"
+  },
   "IsLocalizedModule.lift_rank_eq": {
    "file": "Mathlib/LinearAlgebra/Dimension/Localization.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.Localization",
@@ -62592,6 +62688,22 @@
    "start": 1213,
    "kind": "def"
   },
+  "IsLocalizedModule.mapExtendScalars": {
+   "file": "Mathlib/RingTheory/Localization/Module.lean",
+   "module": "Mathlib.RingTheory.Localization.Module",
+   "line": 271,
+   "end": 272,
+   "start": 271,
+   "kind": "def"
+  },
+  "IsLocalizedModule.map_comp'": {
+   "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+   "module": "Mathlib.Algebra.Module.LocalizedModule.Basic",
+   "line": 1307,
+   "end": 1311,
+   "start": 1306,
+   "kind": "theorem"
+  },
   "IsLocalizedModule.map_exact": {
    "file": "Mathlib/Algebra/Module/LocalizedModule/Exact.lean",
    "module": "Mathlib.Algebra.Module.LocalizedModule.Exact",
@@ -62599,6 +62711,14 @@
    "end": 58,
    "start": 54,
    "kind": "theorem"
+  },
+  "IsLocalizedModule.map_id": {
+   "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+   "module": "Mathlib.Algebra.Module.LocalizedModule.Basic",
+   "line": 1238,
+   "end": 1241,
+   "start": 1237,
+   "kind": "lemma"
   },
   "IsLocalizedModule.map_injective": {
    "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
@@ -64745,6 +64865,14 @@
    "end": 149,
    "start": 148,
    "kind": "def"
+  },
+  "IsRelPrime.dvd_of_dvd_mul_left": {
+   "file": "Mathlib/Algebra/Divisibility/Units.lean",
+   "module": "Mathlib.Algebra.Divisibility.Units",
+   "line": 246,
+   "end": 247,
+   "start": 246,
+   "kind": "theorem"
   },
   "IsRetrocompact": {
    "file": "Mathlib/Topology/Constructible.lean",
@@ -67207,6 +67335,14 @@
    "end": 134,
    "start": 132,
    "kind": "lemma"
+  },
+  "LTSeries.exists_relSeries_covBy_and_head_eq_bot_and_last_eq_bot": {
+   "file": "Mathlib/Order/RelSeries.lean",
+   "module": "Mathlib.Order.RelSeries",
+   "line": 988,
+   "end": 1003,
+   "start": 988,
+   "kind": "theorem"
   },
   "Lagrange.eq_interpolate_iff": {
    "file": "Mathlib/LinearAlgebra/Lagrange.lean",
@@ -70786,6 +70922,14 @@
    "start": 613,
    "kind": "theorem"
   },
+  "LinearMap.eq_of_localization_maximal": {
+   "file": "Mathlib/RingTheory/LocalProperties/Submodule.lean",
+   "module": "Mathlib.RingTheory.LocalProperties.Submodule",
+   "line": 103,
+   "end": 109,
+   "start": 103,
+   "kind": "theorem"
+  },
   "LinearMap.eventually_isCompl_ker_pow_range_pow": {
    "file": "Mathlib/RingTheory/Artinian/Module.lean",
    "module": "Mathlib.RingTheory.Artinian.Module",
@@ -70809,6 +70953,14 @@
    "end": 108,
    "start": 106,
    "kind": "theorem"
+  },
+  "LinearMap.extendScalarsOfIsLocalization": {
+   "file": "Mathlib/RingTheory/Localization/Module.lean",
+   "module": "Mathlib.RingTheory.Localization.Module",
+   "line": 213,
+   "end": 216,
+   "start": 212,
+   "kind": "def"
   },
   "LinearMap.finrank_maxGenEigenspace_eq": {
    "file": "Mathlib/LinearAlgebra/Eigenspace/Zero.lean",
@@ -70928,6 +71080,14 @@
    "line": 287,
    "end": 296,
    "start": 287,
+   "kind": "theorem"
+  },
+  "LinearMap.isCompl_iSup_ker_pow_iInf_range_pow": {
+   "file": "Mathlib/RingTheory/Artinian/Module.lean",
+   "module": "Mathlib.RingTheory.Artinian.Module",
+   "line": 317,
+   "end": 322,
+   "start": 314,
    "kind": "theorem"
   },
   "LinearMap.isNilpotent_trace_of_isNilpotent": {
@@ -78300,6 +78460,17 @@
    "end": 212,
    "start": 211,
    "kind": "theorem"
+  },
+  "MaximalSpectrum.toPiLocalizationEquiv": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 767,
+   "end": 770,
+   "start": 763,
+   "kind": "def",
+   "stacks": [
+    "00JA"
+   ]
   },
   "MeasCat": {
    "file": "Mathlib/MeasureTheory/Category/MeasCat.lean",
@@ -92205,6 +92376,14 @@
    "start": 30,
    "kind": "theorem"
   },
+  "Module.Finite.exists_smul_of_comp_eq_of_isLocalizedModule": {
+   "file": "Mathlib/Algebra/Module/FinitePresentation.lean",
+   "module": "Mathlib.Algebra.Module.FinitePresentation",
+   "line": 432,
+   "end": 444,
+   "start": 432,
+   "kind": "lemma"
+  },
   "Module.Finite.left": {
    "file": "Mathlib/FieldTheory/Tower.lean",
    "module": "Mathlib.FieldTheory.Tower",
@@ -92212,6 +92391,14 @@
    "end": 49,
    "start": 40,
    "kind": "theorem"
+  },
+  "Module.Finite.of_isLocalizedModule": {
+   "file": "Mathlib/RingTheory/Localization/Finiteness.lean",
+   "module": "Mathlib.RingTheory.Localization.Finiteness",
+   "line": 170,
+   "end": 174,
+   "start": 170,
+   "kind": "lemma"
   },
   "Module.Finite.of_localizationSpan": {
    "file": "Mathlib/RingTheory/Localization/Finiteness.lean",
@@ -92296,12 +92483,12 @@
    "start": 193,
    "kind": "lemma"
   },
-  "Module.FinitePresentation.linearEquivMap": {
+  "Module.FinitePresentation.linearEquivMapExtendScalars": {
    "file": "Mathlib/Algebra/Module/FinitePresentation.lean",
    "module": "Mathlib.Algebra.Module.FinitePresentation",
-   "line": 637,
-   "end": 639,
-   "start": 632,
+   "line": 659,
+   "end": 663,
+   "start": 654,
    "kind": "def"
   },
   "Module.FinitePresentation.of_finite_of_flat_of_rankAtStalk_constant": {
@@ -92485,6 +92672,14 @@
     "058D"
    ]
   },
+  "Module.Free.away_of_finite_of_flat_of_rankAtStalk_constant": {
+   "file": "Mathlib/RingTheory/Flat/LocallyFree.lean",
+   "module": "Mathlib.RingTheory.Flat.LocallyFree",
+   "line": 39,
+   "end": 65,
+   "start": 37,
+   "kind": "theorem"
+  },
   "Module.Invertible": {
    "file": "Mathlib/RingTheory/PicardGroup.lean",
    "module": "Mathlib.RingTheory.PicardGroup",
@@ -92492,6 +92687,22 @@
    "end": 78,
    "start": 75,
    "kind": "class"
+  },
+  "Module.Invertible.exists_finset_free_localization": {
+   "file": "Mathlib/RingTheory/PicardGroup.lean",
+   "module": "Mathlib.RingTheory.PicardGroup",
+   "line": 378,
+   "end": 397,
+   "start": 370,
+   "kind": "theorem"
+  },
+  "Module.Invertible.exists_linearEquiv_ideal": {
+   "file": "Mathlib/RingTheory/PicardGroup.lean",
+   "module": "Mathlib.RingTheory.PicardGroup",
+   "line": 898,
+   "end": 904,
+   "start": 896,
+   "kind": "theorem"
   },
   "Module.Invertible.left": {
    "file": "Mathlib/RingTheory/PicardGroup.lean",
@@ -92508,6 +92719,14 @@
    "end": 145,
    "start": 144,
    "kind": "def"
+  },
+  "Module.Invertible.of_isLocalization": {
+   "file": "Mathlib/RingTheory/PicardGroup.lean",
+   "module": "Mathlib.RingTheory.PicardGroup",
+   "line": 358,
+   "end": 361,
+   "start": 358,
+   "kind": "theorem"
   },
   "Module.Invertible.of_localized_maximal": {
    "file": "Mathlib/RingTheory/LocalProperties/Invertible.lean",
@@ -92671,6 +92890,14 @@
    "end": 868,
    "start": 867,
    "kind": "def"
+  },
+  "Module.annihilator_le_of_mem_support": {
+   "file": "Mathlib/RingTheory/Support.lean",
+   "module": "Mathlib.RingTheory.Support",
+   "line": 93,
+   "end": 96,
+   "start": 93,
+   "kind": "lemma"
   },
   "Module.associatedPrimes.minimalPrimes_annihilator_subset_associatedPrimes": {
    "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Localization.lean",
@@ -92855,6 +93082,14 @@
    "start": 88,
    "kind": "lemma"
   },
+  "Module.flat_iff_of_isLocalization": {
+   "file": "Mathlib/RingTheory/Flat/Localization.lean",
+   "module": "Mathlib.RingTheory.Flat.Localization",
+   "line": 56,
+   "end": 59,
+   "start": 56,
+   "kind": "theorem"
+  },
   "Module.flat_of_localized_maximal": {
    "file": "Mathlib/RingTheory/Flat/Localization.lean",
    "module": "Mathlib.RingTheory.Flat.Localization",
@@ -92886,6 +93121,14 @@
    "end": 46,
    "start": 44,
    "kind": "def"
+  },
+  "Module.freeLocus_eq_univ": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
+   "line": 156,
+   "end": 159,
+   "start": 156,
+   "kind": "lemma"
   },
   "Module.freeLocus_eq_univ_iff": {
    "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
@@ -92936,6 +93179,14 @@
    "line": 108,
    "end": 110,
    "start": 108,
+   "kind": "lemma"
+  },
+  "Module.isClosed_support": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Module.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Module",
+   "line": 45,
+   "end": 48,
+   "start": 45,
    "kind": "lemma"
   },
   "Module.isLocallyConstant_rankAtStalk": {
@@ -93002,6 +93253,14 @@
    "start": 37,
    "kind": "lemma"
   },
+  "Module.length_eq_of_surjective": {
+   "file": "Mathlib/RingTheory/Length.lean",
+   "module": "Mathlib.RingTheory.Length",
+   "line": 134,
+   "end": 140,
+   "start": 134,
+   "kind": "theorem"
+  },
   "Module.length_eq_one_iff": {
    "file": "Mathlib/RingTheory/Length.lean",
    "module": "Mathlib.RingTheory.Length",
@@ -93024,6 +93283,14 @@
    "line": 47,
    "end": 49,
    "start": 47,
+   "kind": "lemma"
+  },
+  "Module.length_ne_top_iff": {
+   "file": "Mathlib/RingTheory/Length.lean",
+   "module": "Mathlib.RingTheory.Length",
+   "line": 92,
+   "end": 102,
+   "start": 92,
    "kind": "lemma"
   },
   "Module.lift_rank_mul_lift_rank_of_field_isLocalization": {
@@ -93115,6 +93382,14 @@
    "line": 319,
    "end": 332,
    "start": 319,
+   "kind": "lemma"
+  },
+  "Module.rankAtStalk_eq_of_le_of_finite_of_flat": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
+   "line": 340,
+   "end": 348,
+   "start": 340,
    "kind": "lemma"
   },
   "Module.rankAtStalk_prod": {
@@ -93242,6 +93517,14 @@
    "stacks": [
     "00L2"
    ]
+  },
+  "Module.support_of_algebra": {
+   "file": "Mathlib/RingTheory/Support.lean",
+   "module": "Mathlib.RingTheory.Support",
+   "line": 136,
+   "end": 142,
+   "start": 136,
+   "kind": "lemma"
   },
   "Module.support_of_exact": {
    "file": "Mathlib/RingTheory/Support.lean",
@@ -94903,6 +95186,22 @@
      "Hilbert's Nullstellensatz"
     ]
    ]
+  },
+  "MvPolynomial.weightedGradedAlgebra": {
+   "file": "Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean",
+   "module": "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+   "line": 696,
+   "end": 699,
+   "start": 694,
+   "kind": "def"
+  },
+  "MvPolynomial.weightedHomogeneousSubmodule_fg": {
+   "file": "Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean",
+   "module": "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+   "line": 157,
+   "end": 161,
+   "start": 157,
+   "kind": "lemma"
   },
   "MvPolynomial.zeroLocus": {
    "file": "Mathlib/RingTheory/Nullstellensatz.lean",
@@ -127711,6 +128010,14 @@
    "start": 137,
    "kind": "theorem"
   },
+  "Submodule.localized'_smul": {
+   "file": "Mathlib/Algebra/Module/LocalizedModule/Submodule.lean",
+   "module": "Mathlib.Algebra.Module.LocalizedModule.Submodule",
+   "line": 204,
+   "end": 207,
+   "start": 204,
+   "kind": "lemma"
+  },
   "Submodule.localized'gi": {
    "file": "Mathlib/Algebra/Module/LocalizedModule/Submodule.lean",
    "module": "Mathlib.Algebra.Module.LocalizedModule.Submodule",
@@ -137912,6 +138219,14 @@
    "wikidata": [
     "Q1052579"
    ]
+  },
+  "UniqueFactorizationMonoid.dvd_iff_emultiplicity_le": {
+   "file": "Mathlib/RingTheory/UniqueFactorizationDomain/Multiplicity.lean",
+   "module": "Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity",
+   "line": 202,
+   "end": 217,
+   "start": 202,
+   "kind": "lemma"
   },
   "UniqueFactorizationMonoid.factors_unique": {
    "file": "Mathlib/RingTheory/UniqueFactorizationDomain/Basic.lean",
@@ -151347,6 +151662,14 @@
    "start": 106,
    "kind": "theorem"
   },
+  "injective_of_localized_span": {
+   "file": "Mathlib/RingTheory/LocalProperties/Exactness.lean",
+   "module": "Mathlib.RingTheory.LocalProperties.Exactness",
+   "line": 197,
+   "end": 200,
+   "start": 197,
+   "kind": "theorem"
+  },
   "injective_stoneCechUnit_of_t35Space": {
    "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
    "module": "Mathlib.Topology.Separation.CompletelyRegular",
@@ -153297,6 +153620,14 @@
    "line": 35,
    "end": 39,
    "start": 33,
+   "kind": "theorem"
+  },
+  "isGCDMonoid_iff_exists_gcd": {
+   "file": "Mathlib/Algebra/GCDMonoid/Basic.lean",
+   "module": "Mathlib.Algebra.GCDMonoid.Basic",
+   "line": 1349,
+   "end": 1352,
+   "start": 1349,
    "kind": "theorem"
   },
   "isGLB_inv'": {
@@ -157126,6 +157457,14 @@
    "start": 45,
    "kind": "def"
   },
+  "mul_eq_mul_prime_prod": {
+   "file": "Mathlib/RingTheory/Prime.lean",
+   "module": "Mathlib.RingTheory.Prime",
+   "line": 36,
+   "end": 55,
+   "start": 33,
+   "kind": "theorem"
+  },
   "mul_inf": {
    "file": "Mathlib/Algebra/Order/Group/Lattice.lean",
    "module": "Mathlib.Algebra.Order.Group.Lattice",
@@ -160919,6 +161258,14 @@
    "line": 111,
    "end": 114,
    "start": 111,
+   "kind": "theorem"
+  },
+  "surjective_of_localized_span": {
+   "file": "Mathlib/RingTheory/LocalProperties/Exactness.lean",
+   "module": "Mathlib.RingTheory.LocalProperties.Exactness",
+   "line": 202,
+   "end": 205,
+   "start": 202,
    "kind": "theorem"
   },
   "szemeredi_regularity": {

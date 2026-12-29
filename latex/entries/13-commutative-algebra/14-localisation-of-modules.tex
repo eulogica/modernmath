@@ -521,13 +521,19 @@ a cover in one lemma \cite[Tag~00EO]{StacksProject}.
 
 The formalisation links to Mathlib on this page point to files on modules of fractions, in the directory
 \nolinkurl{Mathlib/Algebra/Module/LocalizedModule}, \nolinkurl{Basic.lean} and \nolinkurl{Exact.lean} (by Andrew Yang and Jujian Zhang) and
-\nolinkurl{Submodule.lean} (by Andrew Yang); to \nolinkurl{Mathlib/RingTheory/Localization/BaseChange.lean} (by Andrew Yang and Jujian Zhang), on
-tensor products; to \nolinkurl{Mathlib/Algebra/Module/FinitePresentation.lean} and \nolinkurl{Mathlib/RingTheory/Support.lean} (by Andrew Yang);
-and, on local properties, to \nolinkurl{Mathlib/RingTheory/LocalProperties/Submodule.lean} (by Andrew Yang and David Swinarski),
-\nolinkurl{Exactness.lean} and \nolinkurl{FinitePresentation.lean} in the same directory (by Sihan Su, Yongle Hu, and Yi Song),
+\nolinkurl{Submodule.lean} (by Andrew Yang); to \nolinkurl{Mathlib/RingTheory/Localization/Module.lean} (by Junyan Xu and Anne Baanen), on
+linear maps between modules over a ring of fractions; to \nolinkurl{Mathlib/RingTheory/Localization/BaseChange.lean} (by Andrew Yang and
+Jujian Zhang), on tensor products; to \nolinkurl{Mathlib/Algebra/Module/FinitePresentation.lean}, \nolinkurl{Mathlib/RingTheory/Support.lean},
+and \nolinkurl{Mathlib/RingTheory/Spectrum/Prime/Module.lean} (by Andrew Yang); and, on local properties, to
+\nolinkurl{Mathlib/RingTheory/LocalProperties/Submodule.lean} (by Andrew Yang and David Swinarski), \nolinkurl{Exactness.lean} and
+\nolinkurl{FinitePresentation.lean} in the same directory (by Sihan Su, Yongle Hu, and Yi Song),
 \nolinkurl{Mathlib/RingTheory/Localization/Finiteness.lean} (by Christian Merten), \nolinkurl{Mathlib/RingTheory/Flat/Localization.lean} (by
 Junyan Xu), and \nolinkurl{Mathlib/RingTheory/Flat/Stability.lean} (by Christian Merten). Mathlib has the construction of this page,
 \texttt{LocalizedModule}, and a predicate, \texttt{IsLocalizedModule}: a linear map $f\colon M\to M'$ satisfies it if the elements of $S$ act
-bijectively on $M'$, if every element of $M'$ has the form $s^{-1}f(x)$, and if $f(x)=f(y)$ implies $sx=sy$ for some $s\in S$. Most results are
-stated for this predicate, over commutative semirings if subtraction is not used. A cover is there a set of elements, finite or not, that
-generates the unit ideal. The formula for the support of a tensor product was not found in Mathlib at this commit.
+bijectively on $M'$, if every element of $M'$ has the form $s^{-1}f(x)$, and if $f(x)=f(y)$ implies $sx=sy$ for some $s\in S$. Most results
+are stated for this predicate, over commutative semirings if subtraction is not used. A cover is there a set of elements, finite or not, that
+generates the unit ideal. Other links point to Tau Ceti: to files in the directory \nolinkurl{TauCeti/Algebra/Module/LocalizedModule},
+\nolinkurl{BaseChange.lean} and \nolinkurl{DirectSum.lean} (by the Tau Ceti contributors), on tensor products and direct sums, and
+\nolinkurl{Submodule.lean} (by the Tau Ceti contributors, Axel Delaval, Jie Xu, and Shitan Xu); and to
+\nolinkurl{TauCeti/RingTheory/Localization/Annihilator.lean} (by the Tau Ceti contributors). The formula for the support of a tensor product
+was not found in Mathlib or Tau Ceti at these commits.

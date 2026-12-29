@@ -103,7 +103,8 @@ $b\in P$, and the one that is in $P$ is in $P^*$. By (1) $P^*$ is prime.
 $P^*=P$. The minimal prime ideals of $S$ are the ones that are minimal over the homogeneous ideal $0$.
 \end{proof}
 
-The proofs use that the degrees are ordered, and the statements are false for gradings by other groups (Example~\ref{ex:graded-rings}(4)).
+The proofs use that the degrees are ordered. The statements can fail for gradings by groups with elements of finite order, for example by
+$\mathbb{Z}/2$ (Example~\ref{ex:graded-rings}(4)).
 
 \begin{proposition}[Associated prime ideals of graded modules]\label{prop:associated-primes-of-graded-modules}
 \uses{def:graded-ring, def:associated-prime-ideal, prop:homogeneous-submodules}
@@ -220,13 +221,15 @@ than all $e_j$.
 \source{\cite[Section~9.1, Proposition~5 and Definition~6, p.~406]{Bosch2013Algebraic} (for the powers of one element); \cite[2.2.1, p.~23,
   and 2.2.7, p.~25]{EGAII} (for rings graded by $\mathbb{N}$)}
 Let $S$ be a graded ring, $M$ a graded $S$-module, and $T$ a multiplicative set of homogeneous elements of $S$. For $n\in\mathbb{Z}$ let
-$(T^{-1}M)_n$ be the set of the fractions $x/t$ with $t\in T$ and $x$ homogeneous of degree $n+\deg t$. By
-Proposition~\ref{prop:homogeneous-localisation} this makes $T^{-1}S$ a graded ring and $T^{-1}M$ a graded $T^{-1}S$-module.
+$(T^{-1}M)_n$ be the set of the fractions $x/t$ with $t\in T$ and $x$ homogeneous of degree $n+\deg t$.
 
-If $f\in S$ is homogeneous, then $S_{(f)}$ and $M_{(f)}$ are the components of degree $0$ of $S_f$ and $M_f$. If $P$ is a prime ideal of $S$,
-then $S_{(P)}$ and $M_{(P)}$ are the components of degree $0$ of $T^{-1}S$ and $T^{-1}M$ for the set $T$ of the homogeneous elements of
-$S\setminus P$. The rings $S_{(f)}$ and $S_{(P)}$ are the \emph{homogeneous localisations} of $S$ at $f$ and at $P$.
+If $f\in S$ is homogeneous, then $S_{(f)}=(T^{-1}S)_0$ and $M_{(f)}=(T^{-1}M)_0$ for the set $T=\{1,f,f^2,\dots\}$. If $P$ is a prime ideal of
+$S$, then $S_{(P)}=(T^{-1}S)_0$ and $M_{(P)}=(T^{-1}M)_0$ for the set $T$ of the homogeneous elements of $S\setminus P$. We call $S_{(f)}$ and
+$S_{(P)}$ the \emph{homogeneous localisations} of $S$ at $f$ and at $P$.
 \end{definition}
+
+By Proposition~\ref{prop:homogeneous-localisation}(1) the sets $(T^{-1}S)_n$ make $T^{-1}S$ a graded ring, and the sets $(T^{-1}M)_n$ make $T^{-1}M$ a graded
+$T^{-1}S$-module. So $S_{(f)}$ and $S_{(P)}$ are rings, and $M_{(f)}$ and $M_{(P)}$ are modules over them.
 
 For example, for $S=k[X_0,\dots,X_r]$ over a field $k$ the ring $S_{(X_0)}$ consists of the fractions $a/X_0^m$ with $a$ homogeneous of degree
 $m$. It is the polynomial ring $k[X_1/X_0,\dots,X_r/X_0]$.
@@ -494,14 +497,21 @@ Theorem~\ref{thm:rees-algebra}(2) is close to the one in the book of Matsumura \
 The formalisation links to Mathlib on this page point to files in the directory \nolinkurl{Mathlib/RingTheory/GradedAlgebra}:
 \nolinkurl{Basic.lean} (by Eric Wieser, Kevin Buzzard, Jujian Zhang, and Fangming Li), \nolinkurl{Homogeneous/Submodule.lean},
 \nolinkurl{Homogeneous/Ideal.lean}, \nolinkurl{Radical.lean}, and \nolinkurl{HomogeneousLocalization.lean} (by Jujian Zhang and Eric Wieser),
-\nolinkurl{Noetherian.lean} (by Fangming Li), and \nolinkurl{FiniteType.lean} (by Kevin Buzzard, Harald Carlens, Andrew Yang, and Jujian Zhang);
-to \nolinkurl{Mathlib/Algebra/GradedMonoid.lean} (by Eric Wieser) and \nolinkurl{Mathlib/Algebra/Module/GradedModule.lean} (by Jujian Zhang); to
-\nolinkurl{Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean} (by Jujian Zhang and Andrew Yang); and to
-\nolinkurl{Mathlib/RingTheory/ReesAlgebra.lean} (by Andrew Yang). In Mathlib the degrees are in an arbitrary additive monoid, and a grading of a
-ring is a family of subgroups or submodules with the type class \texttt{GradedRing}. The results on prime ideals and radicals are stated there
-for linearly ordered cancellative monoids of degrees, so they hold for the gradings by $\mathbb{Z}$ of this page. Other links point to Tau Ceti:
-to files in the directory \nolinkurl{TauCeti/RingTheory/GradedAlgebra} on Nakayama's lemma, on finiteness, on rings of fractions, and on Veronese
-subrings, to \nolinkurl{TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean} on homogeneous prime avoidance, and to files in the
-directories \nolinkurl{TauCeti/RingTheory/ReesAlgebra} and \nolinkurl{TauCeti/RingTheory/Ideal} on the Rees algebra and the associated graded
-ring of an ideal. The statement that the minimal prime ideals of a graded ring are homogeneous was not found in Mathlib or Tau Ceti at these
-commits.
+\nolinkurl{Noetherian.lean} (by Fangming Li), and \nolinkurl{FiniteType.lean} (by Kevin Buzzard, Harald Carlens, Andrew Yang, and Jujian
+Zhang); to \nolinkurl{Mathlib/Algebra/GradedMonoid.lean} (by Eric Wieser) and \nolinkurl{Mathlib/Algebra/Module/GradedModule.lean} (by Jujian
+Zhang); to \nolinkurl{Mathlib/RingTheory/FiniteType.lean} (by Johan Commelin); to
+\nolinkurl{Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean} (by Antoine Chambert-Loir and María Inés de Frutos-Fernández), on
+polynomial rings with weights; to \nolinkurl{Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean} (by Jujian Zhang and Andrew Yang); and
+to \nolinkurl{Mathlib/RingTheory/ReesAlgebra.lean} (by Andrew Yang). In Mathlib the degrees are in an arbitrary additive monoid, and a grading
+of a ring is a family of subgroups or submodules with the type class \texttt{GradedRing}. The results on prime ideals and radicals are stated
+there for linearly ordered cancellative monoids of degrees, so they hold for the gradings by $\mathbb{Z}$ of this page. Other links point to
+Tau Ceti, to files by the Tau Ceti contributors if no other authors are named: on graded modules, \nolinkurl{Internal.lean},
+\nolinkurl{Shift.lean}, \nolinkurl{Span.lean}, \nolinkurl{Quotient.lean}, \nolinkurl{Nakayama.lean}, and \nolinkurl{Finite.lean} in the
+directory \nolinkurl{TauCeti/Algebra/Module/GradedModule}, and \nolinkurl{TauCeti/LinearAlgebra/Graded/LinearMap.lean}; on graded algebras,
+\nolinkurl{Nakayama.lean}, \nolinkurl{Localization/Away.lean}, and \nolinkurl{Subalgebra.lean}, \nolinkurl{Finite.lean}, and
+\nolinkurl{Basic.lean} in the subdirectory \nolinkurl{Veronese}, in the directory \nolinkurl{TauCeti/RingTheory/GradedAlgebra}; on homogeneous
+prime avoidance, \nolinkurl{TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean} (by Axel Delaval, Jie Xu, and Shitan Xu); and, on the
+Rees algebra and the associated graded ring of an ideal, \nolinkurl{Grading.lean}, \nolinkurl{Extended.lean}, and
+\nolinkurl{AssociatedGraded.lean} in the directory \nolinkurl{TauCeti/RingTheory/ReesAlgebra},
+\nolinkurl{TauCeti/RingTheory/Ideal/AssociatedGraded.lean}, and \nolinkurl{TauCeti/RingTheory/FilteredAlgebra/AssociatedGraded/Domain.lean}.
+The statement that the minimal prime ideals of a graded ring are homogeneous was not found in Mathlib or Tau Ceti at these commits.

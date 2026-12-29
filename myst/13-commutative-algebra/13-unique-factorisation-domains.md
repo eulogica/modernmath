@@ -232,9 +232,10 @@ divide all coefficients of $f$. Let $A$ be a unique factorisation domain. A *con
 common divisor of its coefficients.
 :::
 
-The content is determined up to association. If $f$ is nonzero, then $f=c(f)f_1$, and $f_1$ is primitive by
-{prf:ref}`prop-gcd-in-ufds`(2). A polynomial over a unique factorisation domain is primitive if and only if its content is
-invertible. Monic polynomials are primitive over every integral domain. For $a\in A$ the element $a\,c(f)$ is a content of $af$.
+The content is determined up to association. If $f$ is nonzero, then $f=c(f)f_1$, and $f_1$ is primitive: by
+{prf:ref}`prop-gcd-in-ufds`(2) and induction on the number of the coefficients, $c(f)$ times a greatest common divisor of the
+coefficients of $f_1$ is a greatest common divisor of those of $f$. A polynomial over a unique factorisation domain is primitive if and only
+if its content is invertible. Monic polynomials are primitive over every integral domain. For $a\in A$ the element $a\,c(f)$ is a content of $af$.
 
 :::{prf:lemma} Gauss's lemma
 :label: lem-gauss-lemma-polynomials
@@ -302,7 +303,6 @@ Let $A$ be a unique factorisation domain with field of fractions $K$.
 :::
 
 :::{prf:proof}
-  prop:irreducible-and-prime-elements}
 (1) Prime elements of $A$ are prime in $A[X]$ by {prf:ref}`lem-gauss-lemma-polynomials`(1). Let $f$ be a primitive polynomial of positive
 degree that is irreducible in $K[X]$. It is a prime element of $K[X]$ by {prf:ref}`prop-factorisation-in-pids`. If $f$ divides $gh$ in
 $A[X]$, then it divides $g$ or $h$ in $K[X]$, and so also in $A[X]$, by {prf:ref}`thm-factors-over-the-fraction-field`(2). So $f$ is a
@@ -437,7 +437,6 @@ Let $A$ be an integral domain and $S$ a multiplicative set in $A$ with $0\notin 
 :::
 
 :::{prf:proof}
-  prop:prime-ideal-quotients}
 Since $0\notin S$, we may regard $A$ as a subring of $S^{-1}A$, and $S^{-1}A$ as a subring of $K$
 ({prf:ref}`thm-localisation-universal-property`).
 
@@ -480,7 +479,6 @@ $A$ ({prf:ref}`prop-prime-ideal-quotients`(3)). This is $(a)$, so $a$ is a prime
 :::
 
 :::{prf:proof}
-  cor:noetherian-permanence, prop:prime-ideal-quotients}
 (1) The norm $N(a+b\sqrt{-5})=a^2+5b^2$ is multiplicative, because it is the product of the number and its complex conjugate. So an element
 of norm $1$ is invertible, and conversely an invertible element has norm $1$, so it is $1$ or $-1$. The norms of the four elements are $4$,
 $9$, $6$, and $6$. If one of them were a product of two elements that are not invertible, then one factor would have the norm $2$ or $3$. But
@@ -522,14 +520,18 @@ variable is subtracted from the polynomial $XY-ZW$.
 
 Gauss proved in the *Disquisitiones arithmeticae* that a product of two monic polynomials with
 rational coefficients cannot have only integer coefficients if some coefficient of the two factors
-is not an integer (Article 42 of {cite}`Gauss1801`). Cox quotes this article, says that it is what
-is now called Gauss's lemma, and describes how Gauss used it for the irreducibility of the
-polynomial $X^{p-1}+\cdots+X+1$ for a prime number $p$ (p. 2 of {cite}`Cox2009Eisenstein`). The
-criterion of {prf:ref}`prop-eisenstein-criterion` is in a paper of Eisenstein of 1850, for the
-prime numbers and for the prime elements of the ring $\mathbb{Z}[\sqrt{-1}\,]$. Schönemann had
-published a more general criterion in 1846, which contains the one for prime numbers. Both applied
-it to the polynomial $X^{p-1}+\cdots+X+1$. Cox describes the two papers and the complaint of
-Schönemann that he had not been mentioned (pp. 9–10 and 16–17 of {cite}`Cox2009Eisenstein`).
+is not an integer (Article 42, p. 37 of {cite}`Gauss1801`). Cox says that this is what is now
+called Gauss's lemma, and describes how Gauss used it for the irreducibility of the polynomial
+$X^{p-1}+\cdots+X+1$ for a prime number $p$ (p. 2 of {cite}`Cox2009Eisenstein`). Eisenstein
+published the criterion of {prf:ref}`prop-eisenstein-criterion` in 1850, for monic polynomials
+with coefficients in $\mathbb{Z}$ or in $\mathbb{Z}[\sqrt{-1}\,]$ and a prime number or a prime
+element of the second ring, and applied it to the same polynomial after the substitution $X=Z+1$
+(pp. 166–167 of {cite}`Eisenstein1850Lemniscate`). Schönemann had proved in 1846 that, for a prime
+number $p$ and an integer $a$, the polynomial $(X-a)^n+pF(X)$ is irreducible modulo $p^2$ if $X-a$
+does not divide $F$ modulo $p$. With $a=0$ this contains the criterion for monic polynomials over
+$\mathbb{Z}$, and with $a=1$ he applied it to $X^{p-1}+\cdots+X+1$ (§ 61, p. 100 of
+{cite}`Schoenemann1846Moduln`). Cox describes the two papers and the complaint of Schönemann that
+he had not been mentioned (pp. 9–10 and 16–17 of {cite}`Cox2009Eisenstein`).
 
 Nagata published {prf:ref}`thm-nagata-ufd`(2) for Noetherian rings in 1957 and proved it with
 prime ideals of height one (Lemmas 1 and 2, pp. 143–144 of {cite}`Nagata1957Factorization`). With
@@ -541,37 +543,37 @@ step of this proof is a theorem that contains {prf:ref}`ex-rings-that-are-not-fa
 The definitions, the theorem on principal ideal domains, and the results on polynomials follow the
 books of Hungerford (Sections III.3 and III.6, pp. 135–141 and 157–165 of {cite}`Hungerford1980`)
 and Knapp (Chapter VIII, Sections 4 and 5 of {cite}`Knapp2016a`), with that of Rotman for Gauss's
-lemma (Theorem A-3.134 of {cite}`Rotman2015`) and that of Bandini, Gianni, and Sbarra for greatest
-common divisors (Section 1.6, pp. 18–19 of {cite}`BandiniGianniSbarra2024`). The criterion by
-prime ideals of height one and Nagata's lemma are in the book of Matsumura, together with a
-criterion by least common multiples and chains of principal ideals (Theorems 20.1, 20.2, and 20.5,
-pp. 161–164 of {cite}`Matsumura1986`), and in the Stacks Project (Tags 0AFT and 0AFU of
-{cite}`StacksProject`). {prf:ref}`thm-kaplansky-ufd-criterion` is an exercise with hints in the
-book of Warner (Exercise 37.3, p. 368 of {cite}`Warner1993`). The lecture notes of Clark contain
-the criterion by greatest common divisors, Eisenstein's criterion for prime ideals of an integral
-domain, {prf:ref}`thm-kaplansky-ufd-criterion`, which they attribute to Kaplansky, and Nagata's
-lemma without the assumption that the ring is Noetherian (Chapter 15, pp. 307–322 and 341–343 of
+lemma (Lemmas A-3.131 and A-3.132, pp. 108–109 of {cite}`Rotman2015`) and that of Bandini, Gianni,
+and Sbarra for greatest common divisors (Section 1.6, pp. 18–19 of
+{cite}`BandiniGianniSbarra2024`). The criterion by prime ideals of height one and Nagata's lemma
+are in the book of Matsumura, together with a criterion by least common multiples and chains of
+principal ideals (Theorems 20.1, 20.2, and 20.5, pp. 161–164 of {cite}`Matsumura1986`), and in the
+Stacks Project (Tags 0AFT and 0AFU of {cite}`StacksProject`).
+{prf:ref}`thm-kaplansky-ufd-criterion` is an exercise with hints in the book of Warner (Exercise
+37.3, p. 368 of {cite}`Warner1993`). The lecture notes of Clark contain the criterion by greatest
+common divisors, Eisenstein's criterion for prime ideals of an integral domain,
+{prf:ref}`thm-kaplansky-ufd-criterion`, which they attribute to Kaplansky, and Nagata's lemma
+without the assumption that the ring is Noetherian (Chapter 15, pp. 307–322 and 341–343 of
 {cite}`Clark2025Commutative`). They have not been refereed.
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to files on divisibility, `Mathlib/Algebra/Group/Irreducible/Defs.lean` (by
-Johannes Hölzl, Jens Wagemaker, and Yaël Dillies), `Mathlib/Algebra/Prime/Defs.lean`,
-`Mathlib/Algebra/Divisibility/Units.lean`, `Mathlib/Algebra/GroupWithZero/Associated.lean`, and
-`Mathlib/Algebra/GCDMonoid/Basic.lean` (by Johannes Hölzl and Jens Wagemaker), and `Mathlib/RingTheory/Ideal/Maximal.lean`
-(by Kenny Lau, Chris Hughes, and Mario Carneiro); on unique factorisation, in the directory
-`Mathlib/RingTheory/UniqueFactorizationDomain`, `Defs.lean`, `Basic.lean`, `Ideal.lean`, and
-`GCDMonoid.lean` (by Johannes Hölzl, Jens Wagemaker, and Aaron Anderson), and `Kaplansky.lean` (by Riccardo Brasca and Emilie
-Uthaiwat); `Mathlib/RingTheory/PrincipalIdealDomain.lean` (by Chris Hughes and Morenikeji Neri); on polynomials, in the directory
-`Mathlib/RingTheory/Polynomial`, `Content.lean` and `GaussLemma.lean` (by Aaron Anderson), `Basic.lean`
-and `UniqueFactorization.lean` (by Kenny Lau), `Eisenstein/Criterion.lean` (by Chris Hughes and Antoine Chambert-Loir), and
-`RationalRoot.lean` (by Anne Baanen); and on prime ideals of height one and rings of fractions,
-`Mathlib/RingTheory/Ideal/UFD.lean` (by Yongle Hu), `Mathlib/GroupTheory/MonoidLocalization/UniqueFactorization.lean` (by
-Yongle Hu and Junyan Xu), and `Mathlib/RingTheory/Localization/NumDen.lean` (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia
-Livingston, and Anne Baanen). Mathlib defines unique factorisation for a commutative monoid with zero in which nonzero elements can be cancelled,
-`UniqueFactorizationMonoid`: strict divisibility is well founded, and an element is irreducible if and only if it is prime. For the
-multiplicative monoid of an integral domain this is condition (3) of {prf:ref}`thm-ufd-prime-elements`, and the equivalence with (2) and with
-the definition of this page is proved in `Basic.lean`. The lemma of {prf:ref}`thm-nagata-ufd`(2) is there for the powers of one
-prime element of a Noetherian domain; a version for a general multiplicative set was not found in Mathlib at this commit. The link to Tau Ceti
-(by the Tau Ceti contributors) points to `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, on the ring
-$\mathbb{Z}[\sqrt{-5}\,]$.
+The formalisation links to Mathlib on this page point to files on divisibility, `Mathlib/Algebra/Group/Irreducible/Defs.lean` (by Johannes
+Hölzl, Jens Wagemaker, and Yaël Dillies), `Mathlib/Algebra/Prime/Defs.lean`, `Mathlib/Algebra/GroupWithZero/Associated.lean`, and
+`Mathlib/Algebra/GCDMonoid/Basic.lean` (by Johannes Hölzl and Jens Wagemaker), `Mathlib/Algebra/Divisibility/Units.lean` (by Jeremy Avigad,
+Leonardo de Moura, Floris van Doorn, Amelia Livingston, Yury Kudryashov, Neil Strickland, and Aaron Anderson), `Mathlib/RingTheory/Prime.lean`
+(by Chris Hughes), `Mathlib/RingTheory/ChainOfDivisors.lean` (by Anne Baanen and Paul Lezeau), and `Mathlib/RingTheory/Ideal/Maximal.lean` (by
+Kenny Lau, Chris Hughes, and Mario Carneiro); on unique factorisation, in the directory `Mathlib/RingTheory/UniqueFactorizationDomain`,
+`Defs.lean`, `Basic.lean`, `Ideal.lean`, `Multiplicity.lean`, and `GCDMonoid.lean` (by Johannes Hölzl, Jens Wagemaker, and Aaron Anderson),
+and `Kaplansky.lean` (by Riccardo Brasca and Emilie Uthaiwat); `Mathlib/RingTheory/PrincipalIdealDomain.lean` (by Chris Hughes and Morenikeji
+Neri); on polynomials, in the directory `Mathlib/RingTheory/Polynomial`, `Content.lean` and `GaussLemma.lean` (by Aaron Anderson),
+`Basic.lean` and `UniqueFactorization.lean` (by Kenny Lau), `Eisenstein/Criterion.lean` (by Chris Hughes and Antoine Chambert-Loir), and
+`RationalRoot.lean` (by Anne Baanen); and on prime ideals of height one and rings of fractions, `Mathlib/RingTheory/Ideal/UFD.lean` (by Yongle
+Hu), `Mathlib/GroupTheory/MonoidLocalization/UniqueFactorization.lean` (by Yongle Hu and Junyan Xu), and
+`Mathlib/RingTheory/Localization/NumDen.lean` (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and Anne Baanen). Mathlib
+defines unique factorisation for a commutative monoid with zero in which nonzero elements can be cancelled, `UniqueFactorizationMonoid`:
+strict divisibility is well founded, and an element is irreducible if and only if it is prime. For the multiplicative monoid of an integral
+domain this is condition (3) of {prf:ref}`thm-ufd-prime-elements`, and the equivalence with (2) and with the definition of this page is proved
+in `Basic.lean`. The lemma of {prf:ref}`thm-nagata-ufd`(2) is there for the powers of one prime element of a Noetherian domain; a version for
+a general multiplicative set was not found in Mathlib at this commit. The link to Tau Ceti (by the Tau Ceti contributors) points to
+`TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, on the ring $\mathbb{Z}[\sqrt{-5}\,]$.

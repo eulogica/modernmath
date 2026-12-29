@@ -25,7 +25,7 @@ in Definition~\ref{def:flat-module}, and finitely presented modules as in Defini
 
 \begin{definition}[Locally free module]\label{def:locally-free-module}
 \uses{def:module-of-fractions}
-\source{\cite[(13.49), p.~82]{AltmanKleiman2013}; \cite[Section~4.4, Definition~2, p.~136]{Bosch2013Algebraic}}
+\source{\cite[(13.49), p.~82]{AltmanKleiman2013}; \cite[Section~4.4, Definition~2, p.~133]{Bosch2013Algebraic}}
 A module $M$ is \emph{locally free of finite rank} if there are $f_1,\dots,f_r\in A$ that generate the ideal $A$ such that the $A_{f_i}$-module
 $M_{f_i}$ has a finite basis for $i=1,\dots,r$.
 \end{definition}
@@ -61,7 +61,7 @@ Let $M$ be finitely generated. Choose $x_1,\dots,x_n\in M$ whose classes are a b
 \begin{theorem}[Locally free and projective modules]\label{thm:locally-free-modules}
 \uses{def:locally-free-module, def:projective-module, def:flat-module, def:finitely-presented-module}
 \source{\cite[(13.51), p.~83]{AltmanKleiman2013}; \cite[Theorem~7.12, p.~52]{Matsumura1986} (projective modules and localisations);
-  \cite[Section~4.4, Proposition~3, p.~136]{Bosch2013Algebraic} (items (2) to (4))}
+  \cite[Section~4.4, Proposition~3, p.~133]{Bosch2013Algebraic} (items (2) to (4))}
 For a module $M$ the following are equivalent.
 \begin{enumerate}
 \item $M$ is finitely generated and projective.
@@ -288,16 +288,17 @@ $1$.
 \subsection{The Picard group}\label{sec:picard-group}
 
 \begin{definition}[Picard group]\label{def:picard-group}
-\uses{def:invertible-module, prop:picard-group}
+\uses{def:invertible-module}
 \source{\cite[p.~166]{Matsumura1986}; \cite[Definition~3.1.1, p.~20]{Weibel2013}; \cite[(25.22), pp.~155--156]{AltmanKleiman2013}}
 The \emph{Picard group} $\operatorname{Pic}(A)$ is the set of the isomorphism classes $[M]$ of the invertible $A$-modules, with the
-multiplication $[M][N]=[M\otimes N]$. It is an abelian group, by Proposition~\ref{prop:picard-group}(1).
+multiplication $[M][N]=[M\otimes N]$.
 \end{definition}
 
-The isomorphism classes form a set, because every invertible module is finitely generated and hence isomorphic to a quotient of $A^n$ for some $n$.
+The isomorphism classes form a set, because every invertible module is finitely generated and hence isomorphic to a quotient of $A^n$ for some
+$n$. By Proposition~\ref{prop:picard-group}(1) the multiplication is well defined and makes $\operatorname{Pic}(A)$ an abelian group.
 
 \begin{proposition}[Properties of the Picard group]\label{prop:picard-group}
-\uses{def:invertible-module, def:extension-of-scalars, def:local-ring}
+\uses{def:picard-group, def:invertible-module, def:extension-of-scalars, def:local-ring}
 \source{\cite[Proposition~3.2, p.~20]{Weibel2013} (items (1) and (2)); \cite[(13.53), p.~83]{AltmanKleiman2013} (item (3))}
 \begin{enumerate}
 \item If $M$ and $N$ are invertible modules, then so are $M\otimes N$ and $M^*$. The multiplication $[M][N]=[M\otimes N]$ is well defined, and it
@@ -394,7 +395,7 @@ Corollary~\ref{cor:dedekind-fractional-ideals}.
 \end{proof}
 
 \begin{proposition}[Unique factorisation domains]\label{prop:picard-group-of-a-ufd}
-\uses{def:picard-group, def:unique-factorisation-domain, def:greatest-common-divisor}
+\uses{def:picard-group, def:unique-factorisation-domain, def:irreducible-and-prime-elements}
 \source{\cite[(25.12), p.~154]{AltmanKleiman2013}}
 Let $A$ be an integral domain in which any two elements have a greatest common divisor, for example a unique factorisation domain. Then every
 invertible fractional ideal of $A$ is principal, and $\operatorname{Pic}(A)$ is trivial.
@@ -473,23 +474,27 @@ and~11]{Kleiman2005Picard}. For the ring $A$ the corresponding objects are the i
 Lemma~\ref{lem:flat-modules-over-local-rings}, with its proof by the equational criterion, and the statement that the free locus is open are
 taken from the book of Matsumura \cite[pp.~28, 51--52, 80, and~166]{Matsumura1986}. Theorem~\ref{thm:locally-free-modules} follows the books of
 Altman and Kleiman and of Bosch \cite[(13.49)--(13.53), pp.~82--83, and (25.12)--(25.22), pp.~154--156]{AltmanKleiman2013} \cite[Section~4.4,
-p.~136]{Bosch2013Algebraic}. The properties of the rank and of the Picard group follow the first chapter of the book of Weibel \cite[Section~I.3,
+p.~133]{Bosch2013Algebraic}. The properties of the rank and of the Picard group follow the first chapter of the book of Weibel \cite[Section~I.3,
 pp.~20--23, with the exercises on pp.~17--19]{Weibel2013}. The Grothendieck group of a ring, which is formed from the finitely generated
 projective modules, is on another page (\ref{sec:grothendieck-group-of-a-ring}).
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to \nolinkurl{Mathlib/RingTheory/LocalRing/Module.lean} (by Andrew Yang), on flat modules
-over local rings; to \nolinkurl{Mathlib/RingTheory/Flat/EquationalCriterion.lean} (by Mitchell Lee and Junyan Xu),
-\nolinkurl{Mathlib/Algebra/Module/FinitePresentation.lean} and
-\nolinkurl{Mathlib/RingTheory/Localization/Free.lean} (by Andrew Yang), and \nolinkurl{Mathlib/RingTheory/LocalProperties/Projective.lean}
-(by Andrew Yang and David Swinarski), on projective modules; to \nolinkurl{Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean} (by Andrew Yang), on
-the free locus and the rank; to \nolinkurl{Mathlib/RingTheory/Flat/LocallyFree.lean} and
-\nolinkurl{Mathlib/RingTheory/LocalProperties/Invertible.lean} (by Yongle Hu), on modules of constant rank; and to
-\nolinkurl{Mathlib/RingTheory/PicardGroup.lean} (by Junyan Xu), on invertible modules and the Picard group. Mathlib defines the rank
-\texttt{Module.rankAtStalk} for every module, as the rank of the localisation, with the value $0$ if this has no finite basis. Invertible modules
-are defined there over commutative semirings, by the condition of this page, and the Picard group is the group of the invertible elements in the
-monoid of the isomorphism classes of all modules in one universe. A definition of locally free modules by a cover was not found in Mathlib at
-this commit. Other links point to Tau Ceti, to \nolinkurl{TauCeti/RingTheory/PicardGroup/RankOne.lean}, on invertible modules as projective
-modules of rank one, and to \nolinkurl{TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/Projective.lean}, on the ideal
-$(2,1+\sqrt{-5})$.
+The formalisation links to Mathlib on this page point to \nolinkurl{Mathlib/RingTheory/LocalRing/Module.lean} (by Andrew Yang), on flat
+modules over local rings; to \nolinkurl{Mathlib/RingTheory/Flat/EquationalCriterion.lean} (by Mitchell Lee and Junyan Xu),
+\nolinkurl{Mathlib/Algebra/Module/FinitePresentation.lean} and \nolinkurl{Mathlib/RingTheory/Localization/Free.lean} (by Andrew Yang), and
+\nolinkurl{Mathlib/RingTheory/LocalProperties/Projective.lean} (by Andrew Yang and David Swinarski), on projective modules; to
+\nolinkurl{Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean} (by Andrew Yang), on the free locus and the rank; to
+\nolinkurl{Mathlib/RingTheory/Flat/LocallyFree.lean} and \nolinkurl{Mathlib/RingTheory/LocalProperties/Invertible.lean} (by Yongle Hu), on
+modules of constant rank; to \nolinkurl{Mathlib/RingTheory/PicardGroup.lean} (by Junyan Xu), on invertible modules and the Picard group; and,
+on the class group of an integral domain, to \nolinkurl{Mathlib/RingTheory/ClassGroup/Basic.lean} (by Anne Baanen),
+\nolinkurl{Mathlib/RingTheory/UniqueFactorizationDomain/ClassGroup.lean} (by Boris Bilich, Alexei Piskunov, and Jonathan Shneyer), and
+\nolinkurl{Mathlib/Algebra/GCDMonoid/Basic.lean} (by Johannes Hölzl and Jens Wagemaker). Mathlib defines the rank \texttt{Module.rankAtStalk}
+for every module, as the rank of the localisation, with the value $0$ if this has no finite basis. Invertible modules are defined there over
+commutative semirings, by the condition of this page, and the Picard group is the group of the invertible elements in the monoid of the
+isomorphism classes of all modules in one universe. A definition of locally free modules over a ring by a cover was not found in Mathlib at
+this commit. Other links point to Tau Ceti, to files by the Tau Ceti contributors: in the directory
+\nolinkurl{TauCeti/RingTheory/PicardGroup}, \nolinkurl{RankOne.lean}, on invertible modules as projective modules of rank one, and
+\nolinkurl{ClassGroup.lean}; \nolinkurl{TauCeti/RingTheory/Spectrum/Prime/Rank/Decomposition.lean} and
+\nolinkurl{TauCeti/LinearAlgebra/Dual/Rank.lean}, on the rank; \nolinkurl{TauCeti/RingTheory/Idempotents/Module.lean}; and
+\nolinkurl{TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/Projective.lean}, on the ideal $(2,1+\sqrt{-5})$.

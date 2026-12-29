@@ -38,7 +38,6 @@ $M=0$. The annihilator of an $A$-module $M$ is $\operatorname{Ann}(M)$, its supp
 :::
 
 :::{prf:proof}
-  prop:prime-ideal-quotients}
 (1) If $M$ is simple and $x\neq0$, then the submodule $Rx$ is not $0$, so $Rx=M$. Conversely, if every nonzero element generates $M$ and $N\neq0$ is
 a submodule, then a nonzero $x\in N$ gives $M=Rx\subseteq N$.
 
@@ -61,9 +60,8 @@ and itself, and it is not $0$.
 
 Two composition series $0=M_0\subsetneq\dots\subsetneq M_n=M$ and $0=N_0\subsetneq\dots\subsetneq N_m=N$ of modules $M$ and $N$ are
 *equivalent* if $m=n$ and there is a permutation $\sigma$ of $\{1,\dots,n\}$ such that $M_i/M_{i-1}\cong N_{\sigma(i)}/N_{\sigma(i)-1}$ for
-all $i$. The factors of a composition series of $M$ are the *composition factors* of $M$. The *multiplicity* of a simple module $E$ is
-the number of the $i$ with $M_i/M_{i-1}\cong E$. By {prf:ref}`thm-jordan-holder-modules` the composition factors, up to isomorphism, and their
-multiplicities do not depend on the composition series.
+all $i$. The factors of a composition series of $M$ are the *composition factors* of $M$. The *multiplicity* of a simple module $E$ in
+the series is the number of the $i$ with $M_i/M_{i-1}\cong E$.
 :::
 
 :::{prf:lemma} Composition series of submodules and quotients
@@ -120,6 +118,9 @@ quotient $L_k/L_{k-1}$ have composition series, for $k=1,\dots,r$. The inverse i
 $L_k/L_{k-1}$ form a chain from $L_{k-1}$ to $L_k$ with simple factors. These chains together are a composition series of $M$ that contains all
 $L_k$. By (1) it has $n$ factors, so $r\leq n$.
 :::
+
+By (1) the composition factors of $M$, up to isomorphism, and their multiplicities do not depend on the composition series. So we speak of the
+multiplicity of a simple module in $M$.
 
 (sec-length-of-a-module)=
 ## The length
@@ -233,8 +234,6 @@ length.
 :::
 
 :::{prf:proof}
-  prop:prime-ideal-quotients, prop:minimal-primes, prop:minimal-primes-are-associated, thm:prime-filtration, thm:commutative-artinian-rings,
-  cor:noetherian-permanence}
 By {prf:ref}`prop-support-of-finitely-generated-modules`(1) the support of $M$ consists of the prime ideals that contain
 $\operatorname{Ann}(M)$.
 
@@ -283,7 +282,6 @@ Let $S$ be a multiplicative set in $A$ and $M$ an $A$-module.
 :::
 
 :::{prf:proof}
-  prop:length-and-chains, prop:additivity-of-length}
 (1) Let $P_0\subsetneq\dots\subsetneq P_r$ be a chain of $S^{-1}A$-submodules of $S^{-1}M$, and let $L_i$ be the inverse image of $P_i$ in $M$. Then
 $P_i=S^{-1}L_i$ ({prf:ref}`prop-submodules-of-modules-of-fractions`(2)), so $L_0\subsetneq\dots\subsetneq L_r$ is a chain with strict
 inclusions. The statement follows from {prf:ref}`prop-length-and-chains`(1).
@@ -309,8 +307,6 @@ $\ell_A(M)=\sum_{\mathfrak{m}\in\operatorname{Supp}M}\ell_{A_{\mathfrak{m}}}(M_{
 :::
 
 :::{prf:proof}
-  prop:support-of-finitely-generated-modules, thm:exactness-of-module-localisation, thm:local-properties-of-modules,
-  thm:module-localisation-tensor-product, prop:module-of-fractions-universal-property, thm:jordan-holder-modules}
 Let $A/\mathfrak{m}_1,\dots,A/\mathfrak{m}_n$ be the factors of a composition series of $M$. By
 {prf:ref}`prop-support-and-exact-sequences`(2) and {prf:ref}`prop-support-of-finitely-generated-modules`(1) we have
 $\operatorname{Supp}M=\{\mathfrak{m}_1,\dots,\mathfrak{m}_n\}$. Let $\mathfrak{m}\in\operatorname{Supp}M$. As in the proof of
@@ -462,13 +458,17 @@ exchange of summands are taken from his book (Section 3.4, pp. 110–115 of {cit
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to `Mathlib/RingTheory/SimpleModule/Basic.lean` (by Aaron Anderson);
-`Mathlib/Order/JordanHolder.lean` (by Chris Hughes), which proves the Jordan–Hölder theorem for lattices with a relation of
-isomorphism between intervals; `Mathlib/RingTheory/FiniteLength.lean` (by Junyan Xu); `Mathlib/RingTheory/Length.lean` (by
-Andrew Yang); `Mathlib/RingTheory/LocalRing/Length.lean` (by Thomas Browning); `Mathlib/RingTheory/Artinian/Module.lean` (by
-Chris Hughes); and `Mathlib/RingTheory/Noetherian/Orzech.lean` (by Mario Carneiro and Kevin Buzzard). In Mathlib the length is an
-element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules, and the predicate `IsFiniteLength` is
-defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple has it. Some links point to Tau Ceti: the
-results on the support and on localisations to the files `Support.lean` and `Localization.lean` in the directory
-`TauCeti/RingTheory/Length`, and the Krull–Schmidt theorem with Fitting's lemma to the files `Indecomposable.lean`,
-`Existence.lean`, and `Uniqueness.lean` in `TauCeti/RingTheory/KrullSchmidt`. The decomposition of a module of
-finite length into its localisations was not found in Mathlib or Tau Ceti at these commits.
+`Mathlib/Order/JordanHolder.lean` (by Chris Hughes), which proves the Jordan–Hölder theorem for lattices with a relation of isomorphism
+between intervals; `Mathlib/Order/RelSeries.lean` (by Jujian Zhang and Fangming Li), on the refinement of chains;
+`Mathlib/RingTheory/FiniteLength.lean` (by Junyan Xu); `Mathlib/RingTheory/Length.lean` (by Andrew Yang);
+`Mathlib/RingTheory/LocalRing/Length.lean` (by Thomas Browning); `Mathlib/RingTheory/Artinian/Module.lean` (by Chris Hughes);
+`Mathlib/RingTheory/Noetherian/Orzech.lean` (by Mario Carneiro and Kevin Buzzard); and `Mathlib/RingTheory/Spectrum/Prime/Topology.lean` (by
+Johan Commelin), on the decomposition of a ring into its localisations. In Mathlib the length is an element of $\mathbb{N}\cup\{\infty\}$,
+defined as the greatest length of a chain of submodules, and the predicate `IsFiniteLength` is defined by induction: the zero module has it,
+and so has $M$ if a submodule $N$ with $M/N$ simple has it. Other links point to Tau Ceti, to files by the Tau Ceti contributors: on the
+multiplicities of the composition factors, `Multiplicity.lean` and `Additivity.lean` in the directory `TauCeti/RingTheory/CompositionSeries`;
+on exact sequences, on the support, and on localisations, `TauCeti/RingTheory/Length.lean`, and `Support.lean` and `Localization.lean` in the
+directory `TauCeti/RingTheory/Length`; on Artinian rings, `TauCeti/RingTheory/Artinian/FiniteLength.lean`; and, on Fitting's lemma and the
+Krull–Schmidt theorem, `TauCeti/LinearAlgebra/End/Fitting/Basic.lean`, and `Indecomposable.lean`, `Existence.lean`, and `Uniqueness.lean` in
+`TauCeti/RingTheory/KrullSchmidt`. The decomposition of a module of finite length into its localisations was found in Mathlib for Artinian
+rings as modules over themselves. The statement for modules was not found in Mathlib or Tau Ceti at these commits.

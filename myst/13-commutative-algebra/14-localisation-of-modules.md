@@ -128,7 +128,6 @@ Let $M$ and $N$ be modules.
 :::
 
 :::{prf:proof}
-  prop:tensor-product-direct-sums, thm:primes-of-a-localisation}
 (1) If $a/s=b/t$, then $(a/s)(x/1)=(b/t)(x/1)$, so $(a/s,x)\mapsto ax/s$ is well defined, and it is bilinear. So the linear map exists. It is
 $S^{-1}A$-linear. In the other direction, the elements of $S$ act bijectively on $S^{-1}A\otimes M$. So the map $x\mapsto1\otimes x$ of $M$ extends to
 $S^{-1}M$ by {prf:ref}`prop-module-of-fractions-universal-property`(2), and the extension takes $x/s$ to $\frac1s\otimes x$. The two maps are
@@ -277,7 +276,6 @@ The same statements are true with all prime ideals instead of the maximal ideals
 :::
 
 :::{prf:proof}
-  prop:submodules-of-modules-of-fractions}
 Localisation at any prime ideal preserves exactness and inclusions, by {prf:ref}`thm-exactness-of-module-localisation`. So we have only to prove
 the implications from the maximal ideals to $A$.
 
@@ -336,7 +334,6 @@ Let $f_1,\dots,f_r\in A$ generate the ideal $A$, and let $M$ be a module.
 :::
 
 :::{prf:proof}
-  lem:kernels-and-finite-presentation, prop:flatness-is-local, prop:submodules-of-modules-of-fractions}
 All properties pass from $M$ to the modules $M_{f_i}$: for (1) and (3) this follows from {prf:ref}`thm-exactness-of-module-localisation`, for (2)
 from {prf:ref}`prop-submodules-of-modules-of-fractions`(3), and for (4) from {prf:ref}`prop-flatness-is-local`. We prove the converse
 statements.
@@ -383,7 +380,6 @@ Let $M$ be a module.
 :::
 
 :::{prf:proof}
-  prop:submodules-of-modules-of-fractions, thm:module-localisation-tensor-product, thm:primes-of-a-localisation}
 (1) We have $M_{\mathfrak{p}}\neq0$ if and only if there is $x\in M$ with $x/1\neq0$, that is, with $ux\neq0$ for all $u\notin\mathfrak{p}$. This
 means that $\operatorname{Ann}(x)\subseteq\mathfrak{p}$. If $\operatorname{Supp}M=\varnothing$, then $M=0$ by
 {prf:ref}`thm-local-properties-of-modules`(1).
@@ -410,8 +406,6 @@ Let $M$ and $N$ be finitely generated modules, and let $I$ be an ideal of $A$.
 :::
 
 :::{prf:proof}
-  prop:extension-of-scalars, thm:nakayama, thm:localisation-at-a-prime, prop:support-and-exact-sequences, prop:zariski-closed-sets,
-  thm:tensor-product-free-modules}
 (1) By {prf:ref}`prop-module-of-fractions-universal-property`(1) $M_{\mathfrak{p}}=0$ if and only if $sM=0$ for some
 $s\notin\mathfrak{p}$, that is, if and only if $\operatorname{Ann}(M)$ is not contained in $\mathfrak{p}$.
 
@@ -442,7 +436,6 @@ Let $\mathfrak{p}$ be a prime ideal of $A$, and let $f\colon M\to N$ be linear.
 :::
 
 :::{prf:proof}
-  lem:kernels-and-finite-presentation, prop:hom-and-module-localisation}
 (1) The cokernel $C$ of $f$ is finitely generated, and $C_{\mathfrak{p}}=0$. By {prf:ref}`prop-module-of-fractions-universal-property`(1)
 there is $g\notin\mathfrak{p}$ with $gC=0$. So $C_g=0$, and $f_g$ is surjective.
 
@@ -500,14 +493,18 @@ $\mathbb{Q}/\mathbb{Z}$ ((12.1)–(12.25), pp. 72–76, and (13.26)–(13.50), p
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to files on modules of fractions, in the directory
-`Mathlib/Algebra/Module/LocalizedModule`, `Basic.lean` and `Exact.lean` (by Andrew Yang and Jujian Zhang) and
-`Submodule.lean` (by Andrew Yang); to `Mathlib/RingTheory/Localization/BaseChange.lean` (by Andrew Yang and Jujian Zhang), on
-tensor products; to `Mathlib/Algebra/Module/FinitePresentation.lean` and `Mathlib/RingTheory/Support.lean` (by Andrew Yang);
-and, on local properties, to `Mathlib/RingTheory/LocalProperties/Submodule.lean` (by Andrew Yang and David Swinarski),
+`Mathlib/Algebra/Module/LocalizedModule`, `Basic.lean` and `Exact.lean` (by Andrew Yang and Jujian Zhang) and `Submodule.lean` (by Andrew
+Yang); to `Mathlib/RingTheory/Localization/Module.lean` (by Junyan Xu and Anne Baanen), on linear maps between modules over a ring of
+fractions; to `Mathlib/RingTheory/Localization/BaseChange.lean` (by Andrew Yang and Jujian Zhang), on tensor products; to
+`Mathlib/Algebra/Module/FinitePresentation.lean`, `Mathlib/RingTheory/Support.lean`, and `Mathlib/RingTheory/Spectrum/Prime/Module.lean` (by
+Andrew Yang); and, on local properties, to `Mathlib/RingTheory/LocalProperties/Submodule.lean` (by Andrew Yang and David Swinarski),
 `Exactness.lean` and `FinitePresentation.lean` in the same directory (by Sihan Su, Yongle Hu, and Yi Song),
-`Mathlib/RingTheory/Localization/Finiteness.lean` (by Christian Merten), `Mathlib/RingTheory/Flat/Localization.lean` (by
-Junyan Xu), and `Mathlib/RingTheory/Flat/Stability.lean` (by Christian Merten). Mathlib has the construction of this page,
-`LocalizedModule`, and a predicate, `IsLocalizedModule`: a linear map $f\colon M\to M'$ satisfies it if the elements of $S$ act
-bijectively on $M'$, if every element of $M'$ has the form $s^{-1}f(x)$, and if $f(x)=f(y)$ implies $sx=sy$ for some $s\in S$. Most results are
-stated for this predicate, over commutative semirings if subtraction is not used. A cover is there a set of elements, finite or not, that
-generates the unit ideal. The formula for the support of a tensor product was not found in Mathlib at this commit.
+`Mathlib/RingTheory/Localization/Finiteness.lean` (by Christian Merten), `Mathlib/RingTheory/Flat/Localization.lean` (by Junyan Xu), and
+`Mathlib/RingTheory/Flat/Stability.lean` (by Christian Merten). Mathlib has the construction of this page, `LocalizedModule`, and a predicate,
+`IsLocalizedModule`: a linear map $f\colon M\to M'$ satisfies it if the elements of $S$ act bijectively on $M'$, if every element of $M'$ has
+the form $s^{-1}f(x)$, and if $f(x)=f(y)$ implies $sx=sy$ for some $s\in S$. Most results are stated for this predicate, over commutative
+semirings if subtraction is not used. A cover is there a set of elements, finite or not, that generates the unit ideal. Other links point to
+Tau Ceti: to files in the directory `TauCeti/Algebra/Module/LocalizedModule`, `BaseChange.lean` and `DirectSum.lean` (by the Tau Ceti
+contributors), on tensor products and direct sums, and `Submodule.lean` (by the Tau Ceti contributors, Axel Delaval, Jie Xu, and Shitan Xu);
+and to `TauCeti/RingTheory/Localization/Annihilator.lean` (by the Tau Ceti contributors). The formula for the support of a tensor product was
+not found in Mathlib or Tau Ceti at these commits.

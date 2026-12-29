@@ -5679,7 +5679,8 @@
   "kind": "theorem",
   "line": 182,
   "labels": [
-   "cor:noetherian-permanence"
+   "cor:noetherian-permanence",
+   "thm:noetherian-graded-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -6886,6 +6887,19 @@
   "line": 179,
   "labels": [
    "thm:algebraic-closure-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicGeometry.ProjIsoSpecTopComponent.FromSpec.mem_carrier_iff_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:primes-of-a-homogeneous-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -9250,6 +9264,19 @@
   "line": 30,
   "labels": [
    "def:irreducible-and-prime-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Associates.isAtom_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ChainOfDivisors.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:irreducible-and-prime-elements"
   ],
   "sha256": null,
   "group": 2,
@@ -40863,7 +40890,21 @@
   "kind": "def",
   "line": 876,
   "labels": [
+   "prop:picard-group-of-a-ufd",
    "thm:picard-group-of-a-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClassGroup.isPrincipal_coeSubmodule_of_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "prop:picard-group-of-a-ufd"
   ],
   "sha256": null,
   "group": 2,
@@ -40890,6 +40931,19 @@
   "line": 257,
   "labels": [
    "def:ideal-class-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClassGroup.mk_eq_mk",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:picard-group-of-a-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -44181,8 +44235,7 @@
   "kind": "def",
   "line": 429,
   "labels": [
-   "def:picard-group",
-   "prop:picard-group-of-a-ufd"
+   "def:picard-group"
   ],
   "sha256": null,
   "group": 2,
@@ -80278,19 +80331,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "GCDMonoid",
-  "source": "mathlib",
-  "file": "Mathlib/Algebra/GCDMonoid/Basic.lean",
-  "kind": "class",
-  "line": 317,
-  "labels": [
-   "prop:picard-group-of-a-ufd"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "GaloisCoinsertion",
   "source": "mathlib",
   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
@@ -91046,6 +91086,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.finrank_fiber_eq_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+  "kind": "lemma",
+  "line": 389,
+  "labels": [
+   "prop:rank-of-locally-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.finrank_fiber_eq_rankAtStalk",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+  "kind": "lemma",
+  "line": 385,
+  "labels": [
+   "prop:rank-of-locally-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.height",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Height.lean",
@@ -91103,6 +91169,19 @@
   "file": "Mathlib/RingTheory/GradedAlgebra/Homogeneous/Ideal.lean",
   "kind": "def",
   "line": 171,
+  "labels": [
+   "prop:homogeneous-prime-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.homogeneousCore'_eq_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/GradedAlgebra/Homogeneous/Ideal.lean",
+  "kind": "theorem",
+  "line": 449,
   "labels": [
    "prop:homogeneous-prime-ideals"
   ],
@@ -94582,6 +94661,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Irreducible.isPrimitive",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Content.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:polynomial-rings-over-ufds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Irreducible.natDegree_dvd_iff_dvd_X_pow_card_pow_sub_X",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Finite/Extension.lean",
@@ -95359,6 +95451,32 @@
   "line": 257,
   "labels": [
    "cor:rank-and-extension-of-scalars"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsBezout.dvd_gcd",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PrincipalIdealDomain.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:factorisation-in-pids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsBezout.gcd_dvd_left",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PrincipalIdealDomain.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:factorisation-in-pids"
   ],
   "sha256": null,
   "group": 2,
@@ -99716,6 +99834,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsGCDMonoid.subsingleton_classGroup",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/UniqueFactorizationDomain/ClassGroup.lean",
+  "kind": "instance",
+  "line": 122,
+  "labels": [
+   "prop:picard-group-of-a-ufd"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsGalois",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
@@ -101960,6 +102091,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLocalization.moduleTensorEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/BaseChange.lean",
+  "kind": "def",
+  "line": 135,
+  "labels": [
+   "thm:module-localisation-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLocalization.orderIsoOfPrime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Localization/Ideal.lean",
@@ -102035,6 +102179,7 @@
   "labels": [
    "ex:extension-of-scalars",
    "prop:localisation-flat",
+   "prop:module-of-fractions-universal-property",
    "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
@@ -102049,6 +102194,19 @@
   "line": 916,
   "labels": [
    "prop:module-of-fractions-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalizedModule.liftOfLE",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+  "kind": "def",
+  "line": 1148,
+  "labels": [
+   "thm:module-localisation-tensor-product"
   ],
   "sha256": null,
   "group": 2,
@@ -102094,13 +102252,54 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLocalizedModule.mapExtendScalars",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Module.lean",
+  "kind": "def",
+  "line": 271,
+  "labels": [
+   "prop:hom-and-module-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalizedModule.map_comp'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+  "kind": "theorem",
+  "line": 1307,
+  "labels": [
+   "prop:module-of-fractions-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLocalizedModule.map_exact",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/LocalizedModule/Exact.lean",
   "kind": "theorem",
   "line": 55,
   "labels": [
-   "thm:exactness-of-module-localisation"
+   "prop:modules-on-a-cover",
+   "thm:exactness-of-module-localisation",
+   "thm:local-properties-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalizedModule.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+  "kind": "lemma",
+  "line": 1238,
+  "labels": [
+   "prop:module-of-fractions-universal-property"
   ],
   "sha256": null,
   "group": 2,
@@ -102113,7 +102312,8 @@
   "kind": "theorem",
   "line": 1244,
   "labels": [
-   "thm:exactness-of-module-localisation"
+   "thm:exactness-of-module-localisation",
+   "thm:local-properties-of-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -102126,7 +102326,8 @@
   "kind": "theorem",
   "line": 1255,
   "labels": [
-   "thm:exactness-of-module-localisation"
+   "thm:exactness-of-module-localisation",
+   "thm:local-properties-of-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -102165,6 +102366,7 @@
   "kind": "lemma",
   "line": 1373,
   "labels": [
+   "prop:module-of-fractions-universal-property",
    "prop:properties-of-torsion-submodules"
   ],
   "sha256": null,
@@ -105557,6 +105759,19 @@
   "line": 149,
   "labels": [
    "def:irreducible-and-prime-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsRelPrime.dvd_of_dvd_mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Divisibility/Units.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "prop:gcd-in-ufds"
   ],
   "sha256": null,
   "group": 2,
@@ -109536,6 +109751,19 @@
   "line": 133,
   "labels": [
    "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LTSeries.exists_relSeries_covBy_and_head_eq_bot_and_last_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Order/RelSeries.lean",
+  "kind": "theorem",
+  "line": 988,
+  "labels": [
+   "thm:jordan-holder-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -115351,6 +115579,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.eq_of_localization_maximal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LocalProperties/Submodule.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "thm:local-properties-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.eventually_isCompl_ker_pow_range_pow",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Artinian/Module.lean",
@@ -115384,6 +115625,19 @@
   "line": 106,
   "labels": [
    "cor:linear-complements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.extendScalarsOfIsLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Module.lean",
+  "kind": "def",
+  "line": 213,
+  "labels": [
+   "prop:module-of-fractions-universal-property"
   ],
   "sha256": null,
   "group": 2,
@@ -115582,6 +115836,19 @@
   "line": 287,
   "labels": [
    "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isCompl_iSup_ker_pow_iInf_range_pow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Artinian/Module.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "prop:fitting-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -127551,6 +127818,19 @@
   "line": 211,
   "labels": [
    "prop:matroid-one-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MaximalSpectrum.toPiLocalizationEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "def",
+  "line": 767,
+  "labels": [
+   "thm:finite-length-decomposition"
   ],
   "sha256": null,
   "group": 2,
@@ -149952,6 +150232,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Finite.exists_smul_of_comp_eq_of_isLocalizedModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/FinitePresentation.lean",
+  "kind": "lemma",
+  "line": 432,
+  "labels": [
+   "prop:hom-and-module-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Finite.left",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Tower.lean",
@@ -149959,6 +150252,20 @@
   "line": 46,
   "labels": [
    "thm:tower-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Finite.of_isLocalizedModule",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Finiteness.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "prop:modules-on-a-cover",
+   "prop:submodules-of-modules-of-fractions"
   ],
   "sha256": null,
   "group": 2,
@@ -150096,11 +150403,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Module.FinitePresentation.linearEquivMap",
+  "decl": "Module.FinitePresentation.linearEquivMapExtendScalars",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/FinitePresentation.lean",
   "kind": "def",
-  "line": 637,
+  "line": 659,
   "labels": [
    "prop:hom-and-module-localisation"
   ],
@@ -150311,7 +150618,8 @@
   "kind": "theorem",
   "line": 119,
   "labels": [
-   "prop:flatness-is-local"
+   "prop:flatness-is-local",
+   "prop:modules-on-a-cover"
   ],
   "sha256": null,
   "group": 2,
@@ -150383,6 +150691,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Free.away_of_finite_of_flat_of_rankAtStalk_constant",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/LocallyFree.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:locally-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Invertible",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/PicardGroup.lean",
@@ -150390,6 +150711,32 @@
   "line": 77,
   "labels": [
    "def:invertible-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Invertible.exists_finset_free_localization",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PicardGroup.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "thm:invertible-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Invertible.exists_linearEquiv_ideal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PicardGroup.lean",
+  "kind": "theorem",
+  "line": 898,
+  "labels": [
+   "thm:picard-group-of-a-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -150414,6 +150761,19 @@
   "file": "Mathlib/RingTheory/PicardGroup.lean",
   "kind": "def",
   "line": 145,
+  "labels": [
+   "thm:invertible-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Invertible.of_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PicardGroup.lean",
+  "kind": "theorem",
+  "line": 358,
   "labels": [
    "thm:invertible-modules"
   ],
@@ -150676,6 +151036,19 @@
   "line": 868,
   "labels": [
    "def:jacobson-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.annihilator_le_of_mem_support",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Support.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:support-and-exact-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -150970,6 +151343,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.flat_iff_of_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Flat/Localization.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:flatness-is-local",
+   "prop:modules-on-a-cover"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.flat_of_localized_maximal",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Flat/Localization.lean",
@@ -151016,6 +151403,19 @@
   "line": 45,
   "labels": [
    "prop:free-locus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.freeLocus_eq_univ",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "thm:locally-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -151095,6 +151495,19 @@
   "line": 108,
   "labels": [
    "prop:linear-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.isClosed_support",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Module.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "prop:support-of-finitely-generated-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -151205,6 +151618,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.length_eq_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Length.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:length-and-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.length_eq_one_iff",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Length.lean",
@@ -151238,6 +151664,19 @@
   "line": 47,
   "labels": [
    "prop:length-and-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.length_ne_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Length.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "def:length-of-a-module"
   ],
   "sha256": null,
   "group": 2,
@@ -151382,6 +151821,19 @@
   "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
   "kind": "lemma",
   "line": 319,
+  "labels": [
+   "prop:rank-of-locally-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.rankAtStalk_eq_of_le_of_finite_of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean",
+  "kind": "lemma",
+  "line": 340,
   "labels": [
    "prop:rank-of-locally-free-modules"
   ],
@@ -151578,6 +152030,19 @@
   "file": "Mathlib/RingTheory/Support.lean",
   "kind": "lemma",
   "line": 216,
+  "labels": [
+   "prop:support-of-finitely-generated-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.support_of_algebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Support.lean",
+  "kind": "lemma",
+  "line": 136,
   "labels": [
    "prop:support-of-finitely-generated-modules"
   ],
@@ -154232,6 +154697,32 @@
   "labels": [
    "cor:nullstellensatz-correspondence",
    "thm:nullstellensatz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.weightedGradedAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean",
+  "kind": "def",
+  "line": 696,
+  "labels": [
+   "ex:graded-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.weightedHomogeneousSubmodule_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "ex:graded-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -172249,7 +172740,8 @@
   "kind": "theorem",
   "line": 257,
   "labels": [
-   "thm:factors-over-the-fraction-field"
+   "thm:factors-over-the-fraction-field",
+   "thm:polynomial-rings-over-ufds"
   ],
   "sha256": null,
   "group": 2,
@@ -172588,7 +173080,8 @@
   "kind": "theorem",
   "line": 685,
   "labels": [
-   "lem:gauss-lemma-polynomials"
+   "lem:gauss-lemma-polynomials",
+   "thm:polynomial-rings-over-ufds"
   ],
   "sha256": null,
   "group": 2,
@@ -207122,13 +207615,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.localized'_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/LocalizedModule/Submodule.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:submodules-of-modules-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.localized'gi",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/LocalizedModule/Submodule.lean",
   "kind": "def",
   "line": 87,
   "labels": [
-   "prop:submodules-of-modules-of-fractions"
+   "prop:submodules-of-modules-of-fractions",
+   "thm:local-properties-of-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -223641,6 +224148,19 @@
   "labels": [
    "def:unique-factorisation-domain",
    "thm:ufd-prime-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniqueFactorizationMonoid.dvd_iff_emultiplicity_le",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/UniqueFactorizationDomain/Multiplicity.lean",
+  "kind": "lemma",
+  "line": 202,
+  "labels": [
+   "prop:gcd-in-ufds"
   ],
   "sha256": null,
   "group": 2,
@@ -245180,6 +245700,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "injective_of_localized_span",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LocalProperties/Exactness.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:modules-on-a-cover"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "injective_stoneCechUnit_of_t35Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
@@ -248222,8 +248755,10 @@
   "kind": "theorem",
   "line": 85,
   "labels": [
+   "def:length-of-a-module",
    "prop:chain-conditions",
-   "thm:hopkins-levitzki"
+   "thm:hopkins-levitzki",
+   "thm:jordan-holder-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -248238,7 +248773,8 @@
   "labels": [
    "prop:chain-conditions",
    "prop:length-and-chains",
-   "thm:hopkins-levitzki"
+   "thm:hopkins-levitzki",
+   "thm:jordan-holder-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -248252,6 +248788,20 @@
   "line": 35,
   "labels": [
    "prop:fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isGCDMonoid_iff_exists_gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/GCDMonoid/Basic.lean",
+  "kind": "theorem",
+  "line": 1349,
+  "labels": [
+   "def:irreducible-and-prime-elements",
+   "prop:picard-group-of-a-ufd"
   ],
   "sha256": null,
   "group": 2,
@@ -251811,7 +252361,8 @@
   "kind": "def",
   "line": 309,
   "labels": [
-   "prop:submodules-of-modules-of-fractions"
+   "prop:submodules-of-modules-of-fractions",
+   "thm:exactness-of-module-localisation"
   ],
   "sha256": null,
   "group": 2,
@@ -254408,6 +254959,19 @@
   "line": 49,
   "labels": [
    "def:function-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mul_eq_mul_prime_prod",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Prime.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "prop:irreducible-and-prime-elements"
   ],
   "sha256": null,
   "group": 2,
@@ -260542,6 +261106,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "surjective_of_localized_span",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LocalProperties/Exactness.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:modules-on-a-cover"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "szemeredi_regularity",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean",
@@ -266274,6 +266851,19 @@
   "line": 57,
   "labels": [
    "prop:smooth-manifold-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ClassGroup.equivPic_mk",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/PicardGroup/ClassGroup.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "thm:picard-group-of-a-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -275918,6 +276508,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.AssociatedGraded.mvPolynomialHom_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Ideal/AssociatedGraded.lean",
+  "kind": "theorem",
+  "line": 846,
+  "labels": [
+   "thm:rees-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.FG.isAssociatedPrime_iff",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Ideal/AssociatedPrime/Basic.lean",
@@ -276952,6 +277555,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsIdempotentElem.projective_smul_top",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Idempotents/Module.lean",
+  "kind": "theorem",
+  "line": 644,
+  "labels": [
+   "ex:locally-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsInvariant.apply_mem_iff",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/Basic.lean",
@@ -277090,6 +277706,45 @@
   "line": 91,
   "labels": [
    "thm:first-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsLocalization.restrictScalars_baseChange_eq_map",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/LocalizedModule/BaseChange.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:module-localisation-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsLocalizedModule.annihilator_eq_map",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Localization/Annihilator.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:submodules-of-modules-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsLocalizedModule.directSum",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/LocalizedModule/DirectSum.lean",
+  "kind": "instance",
+  "line": 27,
+  "labels": [
+   "thm:module-localisation-tensor-product"
   ],
   "sha256": null,
   "group": 2,
@@ -278667,6 +279322,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.IsHomogeneous",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Graded/LinearMap.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "def:graded-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsHomogeneous.isHomogeneous_ker",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Internal.lean",
+  "kind": "theorem",
+  "line": 592,
+  "labels": [
+   "prop:homogeneous-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsHomogeneous.isHomogeneous_range",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Internal.lean",
+  "kind": "theorem",
+  "line": 616,
+  "labels": [
+   "prop:homogeneous-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.IsOrthoᵢ.sesqExteriorPower_exteriorPower",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean",
@@ -278844,6 +279538,19 @@
   "line": 256,
   "labels": [
    "prop:rank-zero-and-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.bijective_restrict_iInf_range_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:fitting-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -279321,6 +280028,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.isNilpotent_restrict_iSup_ker_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:fitting-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.isPerfPair_mul_compr₂_dualBaseChange",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Algebra/Frobenius/Coalgebra/Transport.lean",
@@ -279408,6 +280128,45 @@
   "line": 310,
   "labels": [
    "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.length_quotient_range_eq_length_ker",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Length.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:additivity-of-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.mapsTo_iInf_range_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:fitting-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.mapsTo_iSup_ker_pow",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "prop:fitting-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -283498,6 +284257,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.Invertible.exists_linearEquiv_nonZeroDivisors",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/PicardGroup/ClassGroup.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:picard-group-of-a-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.IsTorsion.of_injective",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
@@ -283700,6 +284472,19 @@
   "line": 246,
   "labels": [
    "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.rankAtStalk_smul_top",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Spectrum/Prime/Rank/Decomposition.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "ex:locally-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -286382,6 +287167,19 @@
   "line": 382,
   "labels": [
    "prop:p-adic-integers-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PrimeSpectrum.connectedSpace_iff_forall_exists_rankAtStalk_eq",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Spectrum/Prime/Rank/Decomposition.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:rank-of-locally-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -291516,6 +292314,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Submodule.map_mem_localized'_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/LocalizedModule/Submodule.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:submodules-of-modules-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Submodule.map_orthogonalBilin_flip_orthogonalBilin_eq_topologicalClosure",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakDual/Annihilator.lean",
@@ -292742,6 +293553,19 @@
   "line": 85,
   "labels": [
    "ex:solvable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AlgFiltration.isDomain_of_isDomain_associatedGraded",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/FilteredAlgebra/AssociatedGraded/Domain.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:rees-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -302016,7 +302840,6 @@
   "kind": "theorem",
   "line": 63,
   "labels": [
-   "lem:graded-nakayama",
    "thm:noetherian-graded-rings"
   ],
   "sha256": null,
@@ -302089,19 +302912,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.GradedAlgebra.moduleFinite_gradedPiece_of_finiteType",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/GradedAlgebra/FiniteType.lean",
-  "kind": "theorem",
-  "line": 215,
-  "labels": [
-   "thm:noetherian-graded-rings"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.GradedAlgebra.module_finite_veronese_of_finiteType",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/GradedAlgebra/Veronese/Finite.lean",
@@ -302135,6 +302945,19 @@
   "line": 127,
   "labels": [
    "def:veronese-subring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GradedModule.gradedPiecesFinite",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Finite.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:noetherian-graded-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -304030,6 +304853,98 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.InternalGrading",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Internal.lean",
+  "kind": "structure",
+  "line": 141,
+  "labels": [
+   "def:graded-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.InternalGrading.eq_top_of_piece_le_sup_positive_smul_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Nakayama.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "lem:graded-nakayama"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.InternalGrading.isHomogeneous_span_of_gradedSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Span.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "lem:graded-nakayama",
+   "prop:homogeneous-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.InternalGrading.mem_quotient_piece_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Quotient.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "prop:homogeneous-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.InternalGrading.quotient",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Quotient.lean",
+  "kind": "def",
+  "line": 259,
+  "labels": [
+   "prop:homogeneous-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.InternalGrading.shift",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Shift.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:graded-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.InternalGrading.subsingleton_of_positive_smul_top_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Nakayama.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "lem:graded-nakayama"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsAF",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/AF/Basic.lean",
@@ -304233,6 +305148,19 @@
   "line": 430,
   "labels": [
    "lem:completely-monotone-differences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsCompositionFactorAt",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:composition-factors-of-a-module"
   ],
   "sha256": null,
   "group": 2,
@@ -307201,6 +308129,19 @@
   "line": 122,
   "labels": [
    "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.rankAtStalk_dual",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Dual/Rank.lean",
+  "kind": "theorem",
+  "line": 29,
+  "labels": [
+   "prop:rank-of-locally-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -323138,6 +324079,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.compositionMultiplicity",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+  "kind": "def",
+  "line": 143,
+  "labels": [
+   "def:composition-factors-of-a-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.compositionMultiplicity_eq_jordanHolderMultiplicity",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "def:composition-factors-of-a-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.conjTranspose_dftMatrix_mul_dftMatrix",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
@@ -327859,6 +328826,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isArtinianRing_quotient_annihilator",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Artinian/FiniteLength.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:finite-length-and-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isBarrier_log_norm_sub",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
@@ -328336,6 +329316,32 @@
   "line": 102,
   "labels": [
    "thm:icc-factor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isFiniteLength_of_finite",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Artinian/FiniteLength.lean",
+  "kind": "theorem",
+  "line": 34,
+  "labels": [
+   "thm:finite-length-and-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isFiniteLength_of_isTorsionBySet",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Artinian/FiniteLength.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:finite-length-and-support"
   ],
   "sha256": null,
   "group": 2,
@@ -329509,6 +330515,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.jordanHolderMultiplicity",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+  "kind": "def",
+  "line": 216,
+  "labels": [
+   "def:composition-factors-of-a-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jordanHolderMultiplicity_eq_add_of_exact",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/CompositionSeries/Additivity.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:additivity-of-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jordanHolderMultiplicity_eq_submodule_add_quotient",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/CompositionSeries/Additivity.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "lem:composition-series-of-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.kInjectiveReplacement",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
@@ -329880,6 +330925,32 @@
   "line": 99,
   "labels": [
    "ex:elliptic-curve-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.length_add_length_add_length_eq_of_exact",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Length.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "prop:additivity-of-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.length_add_length_eq_length_add_length_of_exact",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Length.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "prop:additivity-of-length"
   ],
   "sha256": null,
   "group": 2,
@@ -341673,6 +342744,19 @@
   "labels": [
    "prop:smooth-bump-functions",
    "thm:tangent-vectors-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "reesAlgebra.adjoin_range_monomialDegreeOne_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/ReesAlgebra/Grading.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "thm:rees-algebra"
   ],
   "sha256": null,
   "group": 2,

@@ -98,6 +98,7 @@ NAMED = {
     "Perron's method": "the name of a method for the Dirichlet problem; the word after the name is also one for writings",
     "right Ore": "a domain is right Ore",
     "is McDuff": "a factor is McDuff",
+    "is Eisenstein": "a polynomial is Eisenstein at a prime number",
     "weakly Lindelöf determined": "the name of a class of Banach spaces",
     "Eberlein and Corson compacta": "the names of two classes of compact spaces",
     "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",

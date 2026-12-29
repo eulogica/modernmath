@@ -59,12 +59,11 @@ and itself, and it is not $0$.
 
 \begin{definition}[Composition factors]\label{def:composition-factors-of-a-module}
 \uses{def:chain-conditions}
-\source{\cite[Section~3.3, pp.~108--109]{Jacobson1989}; \cite[(19.1), p.~112]{AltmanKleiman2013}}
+\source{\cite[Section~3.3, pp.~105 and~108--110]{Jacobson1989}; \cite[(19.1), p.~112]{AltmanKleiman2013}}
 Two composition series $0=M_0\subsetneq\dots\subsetneq M_n=M$ and $0=N_0\subsetneq\dots\subsetneq N_m=N$ of modules $M$ and $N$ are
 \emph{equivalent} if $m=n$ and there is a permutation $\sigma$ of $\{1,\dots,n\}$ such that $M_i/M_{i-1}\cong N_{\sigma(i)}/N_{\sigma(i)-1}$ for
-all $i$. The factors of a composition series of $M$ are the \emph{composition factors} of $M$. The \emph{multiplicity} of a simple module $E$ is
-the number of the $i$ with $M_i/M_{i-1}\cong E$. By Theorem~\ref{thm:jordan-holder-modules} the composition factors, up to isomorphism, and their
-multiplicities do not depend on the composition series.
+all $i$. The factors of a composition series of $M$ are the \emph{composition factors} of $M$. The \emph{multiplicity} of a simple module $E$ in
+the series is the number of the $i$ with $M_i/M_{i-1}\cong E$.
 \end{definition}
 
 \begin{lemma}[Composition series of submodules and quotients]\label{lem:composition-series-of-submodules}
@@ -126,6 +125,9 @@ quotient $L_k/L_{k-1}$ have composition series, for $k=1,\dots,r$. The inverse i
 $L_k/L_{k-1}$ form a chain from $L_{k-1}$ to $L_k$ with simple factors. These chains together are a composition series of $M$ that contains all
 $L_k$. By (1) it has $n$ factors, so $r\leq n$.
 \end{proof}
+
+By (1) the composition factors of $M$, up to isomorphism, and their multiplicities do not depend on the composition series. So we speak of the
+multiplicity of a simple module in $M$.
 
 \subsection{The length}\label{sec:length-of-a-module}
 
@@ -480,12 +482,19 @@ to all groups with operators \cite[p.~115]{Jacobson1989}. Fitting's lemma and th
 
 The formalisation links to Mathlib on this page point to \nolinkurl{Mathlib/RingTheory/SimpleModule/Basic.lean} (by Aaron Anderson);
 \nolinkurl{Mathlib/Order/JordanHolder.lean} (by Chris Hughes), which proves the Jordan--Hölder theorem for lattices with a relation of
-isomorphism between intervals; \nolinkurl{Mathlib/RingTheory/FiniteLength.lean} (by Junyan Xu); \nolinkurl{Mathlib/RingTheory/Length.lean} (by
-Andrew Yang); \nolinkurl{Mathlib/RingTheory/LocalRing/Length.lean} (by Thomas Browning); \nolinkurl{Mathlib/RingTheory/Artinian/Module.lean} (by
-Chris Hughes); and \nolinkurl{Mathlib/RingTheory/Noetherian/Orzech.lean} (by Mario Carneiro and Kevin Buzzard). In Mathlib the length is an
-element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules, and the predicate \texttt{IsFiniteLength} is
-defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple has it. Some links point to Tau Ceti: the
-results on the support and on localisations to the files \nolinkurl{Support.lean} and \nolinkurl{Localization.lean} in the directory
-\nolinkurl{TauCeti/RingTheory/Length}, and the Krull--Schmidt theorem with Fitting's lemma to the files \nolinkurl{Indecomposable.lean},
-\nolinkurl{Existence.lean}, and \nolinkurl{Uniqueness.lean} in \nolinkurl{TauCeti/RingTheory/KrullSchmidt}. The decomposition of a module of
-finite length into its localisations was not found in Mathlib or Tau Ceti at these commits.
+isomorphism between intervals; \nolinkurl{Mathlib/Order/RelSeries.lean} (by Jujian Zhang and Fangming Li), on the refinement of chains;
+\nolinkurl{Mathlib/RingTheory/FiniteLength.lean} (by Junyan Xu); \nolinkurl{Mathlib/RingTheory/Length.lean} (by Andrew Yang);
+\nolinkurl{Mathlib/RingTheory/LocalRing/Length.lean} (by Thomas Browning); \nolinkurl{Mathlib/RingTheory/Artinian/Module.lean} (by Chris
+Hughes); \nolinkurl{Mathlib/RingTheory/Noetherian/Orzech.lean} (by Mario Carneiro and Kevin Buzzard); and
+\nolinkurl{Mathlib/RingTheory/Spectrum/Prime/Topology.lean} (by Johan Commelin), on the decomposition of a ring into its localisations. In
+Mathlib the length is an element of $\mathbb{N}\cup\{\infty\}$, defined as the greatest length of a chain of submodules, and the predicate
+\texttt{IsFiniteLength} is defined by induction: the zero module has it, and so has $M$ if a submodule $N$ with $M/N$ simple has it. Other
+links point to Tau Ceti, to files by the Tau Ceti contributors: on the multiplicities of the composition factors,
+\nolinkurl{Multiplicity.lean} and \nolinkurl{Additivity.lean} in the directory \nolinkurl{TauCeti/RingTheory/CompositionSeries}; on exact
+sequences, on the support, and on localisations, \nolinkurl{TauCeti/RingTheory/Length.lean}, and \nolinkurl{Support.lean} and
+\nolinkurl{Localization.lean} in the directory \nolinkurl{TauCeti/RingTheory/Length}; on Artinian rings,
+\nolinkurl{TauCeti/RingTheory/Artinian/FiniteLength.lean}; and, on Fitting's lemma and the Krull--Schmidt theorem,
+\nolinkurl{TauCeti/LinearAlgebra/End/Fitting/Basic.lean}, and \nolinkurl{Indecomposable.lean}, \nolinkurl{Existence.lean}, and
+\nolinkurl{Uniqueness.lean} in \nolinkurl{TauCeti/RingTheory/KrullSchmidt}. The decomposition of a module of finite length into its
+localisations was found in Mathlib for Artinian rings as modules over themselves. The statement for modules was not found in Mathlib or Tau
+Ceti at these commits.

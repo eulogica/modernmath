@@ -75,9 +75,6 @@ In that case $M_{\mathfrak{p}}$ is a free $A_{\mathfrak{p}}$-module with a finit
 :::
 
 :::{prf:proof}
-  lem:flat-modules-over-local-rings, prop:isomorphisms-near-a-prime, prop:modules-on-a-cover, prop:hom-and-module-localisation,
-  thm:module-localisation-tensor-product, thm:commutative-rings-orzech-property, thm:local-properties-of-modules, cor:maximal-ideals-exist,
-  thm:primes-of-a-localisation, def:locally-free-module}
 (1) implies (2). By {prf:ref}`prop-projective-modules-are-direct-summands`(3) there are a module $Q$ and an isomorphism
 $M\oplus Q\cong A^n$. So $M$ is flat, by {prf:ref}`prop-flat-modules`(3). The projections make $Q$ a quotient of $A^n$, so that $Q$ is
 finitely generated, and $M$ the quotient of $A^n$ by a submodule that is isomorphic to $Q$. So $M$ is finitely presented, by
@@ -132,7 +129,6 @@ $A_f$-module $M_f$ is projective. In particular $U=\operatorname{Spec}A$ if and 
 :::
 
 :::{prf:proof}
-  thm:primes-of-a-localisation}
 Let $\mathfrak{p}\in U$. As in the proof of {prf:ref}`thm-locally-free-modules` we have $M_{\mathfrak{p}}\cong(A^n)_{\mathfrak{p}}$ for some
 $n$, and there is $g\in A\setminus\mathfrak{p}$ with $M_g\cong(A_g)^n$, by {prf:ref}`prop-isomorphisms-near-a-prime`(3). For
 $\mathfrak{q}\in D(g)$ the module $M_{\mathfrak{q}}$ is a localisation of $M_g$, by {prf:ref}`thm-module-localisation-tensor-product`(3), so
@@ -175,8 +171,6 @@ Let $M$ and $N$ be locally free of finite rank.
 :::
 
 :::{prf:proof}
-  thm:tensor-product-free-modules, prop:extension-of-scalars, thm:commutative-rings-orzech-property, thm:local-properties-of-modules,
-  prop:local-ring-criterion, def:locally-free-module}
 (1) The function is locally constant by (5) of {prf:ref}`thm-locally-free-modules`. So the set of the prime ideals at which it has a given
 value is open, and so is its complement, the union of the sets for the other values. By {prf:ref}`thm-clopen-sets-and-idempotents` the set is
 $D(e)$ for an idempotent $e$. If $0$ and $1$ are the only idempotents, it is empty or equal to $\operatorname{Spec}A$, so the function is
@@ -240,7 +234,6 @@ In that case every module $N$ as in (2) is isomorphic to $M^*$, and every endomo
 :::
 
 :::{prf:proof}
-  thm:module-localisation-tensor-product, prop:hom-and-module-localisation, thm:local-properties-of-modules, cor:maximal-ideals-exist}
 (1) implies (2), with $N=M^*$.
 
 (2) implies (3). Let $u\colon M\otimes N\to A$ be an isomorphism, and let $u\bigl(\sum_{i=1}^rx_i\otimes y_i\bigr)=1$. By
@@ -288,10 +281,11 @@ $1$.
 :label: def-picard-group
 
 The *Picard group* $\operatorname{Pic}(A)$ is the set of the isomorphism classes $[M]$ of the invertible $A$-modules, with the
-multiplication $[M][N]=[M\otimes N]$. It is an abelian group, by {prf:ref}`prop-picard-group`(1).
+multiplication $[M][N]=[M\otimes N]$.
 :::
 
-The isomorphism classes form a set, because every invertible module is finitely generated and hence isomorphic to a quotient of $A^n$ for some $n$.
+The isomorphism classes form a set, because every invertible module is finitely generated and hence isomorphic to a quotient of $A^n$ for some
+$n$. By {prf:ref}`prop-picard-group`(1) the multiplication is well defined and makes $\operatorname{Pic}(A)$ an abelian group.
 
 :::{prf:proposition} Properties of the Picard group
 :label: prop-picard-group
@@ -305,7 +299,6 @@ The isomorphism classes form a set, because every invertible module is finitely 
 :::
 
 :::{prf:proof}
-  thm:local-properties-of-modules, prop:rank-of-locally-free-modules, thm:exactness-of-module-localisation}
 (1) By {prf:ref}`prop-tensor-product-isomorphisms`
 $(M\otimes N)\otimes(M^*\otimes N^*)\cong(M\otimes M^*)\otimes(N\otimes N^*)\cong A\otimes A\cong A$. So $M\otimes N$ is invertible, by
 {prf:ref}`thm-invertible-modules`, and so is $M^*$, since $M^*\otimes M\cong A$. Isomorphic modules have isomorphic tensor products, so the
@@ -345,7 +338,6 @@ Let $A$ be an integral domain with field of fractions $K$.
 :::
 
 :::{prf:proof}
-  thm:invertible-modules, thm:exactness-of-module-localisation, thm:module-localisation-tensor-product, cor:dedekind-fractional-ideals}
 First, let $I$ be a nonzero fractional ideal, and let $\varphi\colon I\to K$ be linear. Then there is exactly one $y\in K$ with $\varphi(z)=yz$
 for all $z\in I$. Indeed, let $d\in A$ be nonzero with $dI\subseteq A$, and let $z,z'\in I$ be nonzero. Then
 $dz\,\varphi(z')=\varphi(dzz')=dz'\,\varphi(z)$, so $\varphi(z)/z$ does not depend on $z$.
@@ -412,8 +404,6 @@ For example, every projective module of rank one over a polynomial ring $k[X_1,\
 :::{prf:example} Locally free modules that are not free
 :label: ex-locally-free-modules
 
-  prop:rank-of-locally-free-modules, thm:locally-free-modules, prop:flatness-is-local, thm:clopen-sets-and-idempotents, thm:chinese-remainder,
-  ex:dedekind-domains, thm:picard-group-of-a-domain}
 
 1. Let $B=\mathbb{Z}[\sqrt{-5}]$, and let $\mathfrak{p}=(2,1+\sqrt{-5})$ and $\mathfrak{q}=(3,1+\sqrt{-5})$. By
    {prf:ref}`ex-dedekind-domains` $\mathfrak{p}^2=(2)$ and $\mathfrak{p}\mathfrak{q}=(1+\sqrt{-5})$, and $\mathfrak{p}$ is not principal. So
@@ -469,7 +459,7 @@ objects are the invertible modules.
 statement that the free locus is open are taken from the book of Matsumura (pp. 28, 51–52, 80, and
 166 of {cite}`Matsumura1986`). {prf:ref}`thm-locally-free-modules` follows the books of Altman and
 Kleiman and of Bosch ((13.49)–(13.53), pp. 82–83, and (25.12)–(25.22), pp. 154–156 of
-{cite}`AltmanKleiman2013`) (Section 4.4, p. 136 of {cite}`Bosch2013Algebraic`). The properties of
+{cite}`AltmanKleiman2013`) (Section 4.4, p. 133 of {cite}`Bosch2013Algebraic`). The properties of
 the rank and of the Picard group follow the first chapter of the book of Weibel (Section I.3, pp.
 20–23, with the exercises on pp. 17–19 of {cite}`Weibel2013`). The Grothendieck group of a ring,
 which is formed from the finitely generated projective modules, is on another page
@@ -477,17 +467,20 @@ which is formed from the finitely generated projective modules, is on another pa
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to `Mathlib/RingTheory/LocalRing/Module.lean` (by Andrew Yang), on flat modules
-over local rings; to `Mathlib/RingTheory/Flat/EquationalCriterion.lean` (by Mitchell Lee and Junyan Xu),
-`Mathlib/Algebra/Module/FinitePresentation.lean` and
-`Mathlib/RingTheory/Localization/Free.lean` (by Andrew Yang), and `Mathlib/RingTheory/LocalProperties/Projective.lean`
-(by Andrew Yang and David Swinarski), on projective modules; to `Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean` (by Andrew Yang), on
-the free locus and the rank; to `Mathlib/RingTheory/Flat/LocallyFree.lean` and
-`Mathlib/RingTheory/LocalProperties/Invertible.lean` (by Yongle Hu), on modules of constant rank; and to
-`Mathlib/RingTheory/PicardGroup.lean` (by Junyan Xu), on invertible modules and the Picard group. Mathlib defines the rank
-`Module.rankAtStalk` for every module, as the rank of the localisation, with the value $0$ if this has no finite basis. Invertible modules
-are defined there over commutative semirings, by the condition of this page, and the Picard group is the group of the invertible elements in the
-monoid of the isomorphism classes of all modules in one universe. A definition of locally free modules by a cover was not found in Mathlib at
-this commit. Other links point to Tau Ceti, to `TauCeti/RingTheory/PicardGroup/RankOne.lean`, on invertible modules as projective
-modules of rank one, and to `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/Projective.lean`, on the ideal
-$(2,1+\sqrt{-5})$.
+The formalisation links to Mathlib on this page point to `Mathlib/RingTheory/LocalRing/Module.lean` (by Andrew Yang), on flat modules over
+local rings; to `Mathlib/RingTheory/Flat/EquationalCriterion.lean` (by Mitchell Lee and Junyan Xu),
+`Mathlib/Algebra/Module/FinitePresentation.lean` and `Mathlib/RingTheory/Localization/Free.lean` (by Andrew Yang), and
+`Mathlib/RingTheory/LocalProperties/Projective.lean` (by Andrew Yang and David Swinarski), on projective modules; to
+`Mathlib/RingTheory/Spectrum/Prime/FreeLocus.lean` (by Andrew Yang), on the free locus and the rank; to
+`Mathlib/RingTheory/Flat/LocallyFree.lean` and `Mathlib/RingTheory/LocalProperties/Invertible.lean` (by Yongle Hu), on modules of constant
+rank; to `Mathlib/RingTheory/PicardGroup.lean` (by Junyan Xu), on invertible modules and the Picard group; and, on the class group of an
+integral domain, to `Mathlib/RingTheory/ClassGroup/Basic.lean` (by Anne Baanen),
+`Mathlib/RingTheory/UniqueFactorizationDomain/ClassGroup.lean` (by Boris Bilich, Alexei Piskunov, and Jonathan Shneyer), and
+`Mathlib/Algebra/GCDMonoid/Basic.lean` (by Johannes Hölzl and Jens Wagemaker). Mathlib defines the rank `Module.rankAtStalk` for every module,
+as the rank of the localisation, with the value $0$ if this has no finite basis. Invertible modules are defined there over commutative
+semirings, by the condition of this page, and the Picard group is the group of the invertible elements in the monoid of the isomorphism
+classes of all modules in one universe. A definition of locally free modules over a ring by a cover was not found in Mathlib at this commit.
+Other links point to Tau Ceti, to files by the Tau Ceti contributors: in the directory `TauCeti/RingTheory/PicardGroup`, `RankOne.lean`, on
+invertible modules as projective modules of rank one, and `ClassGroup.lean`; `TauCeti/RingTheory/Spectrum/Prime/Rank/Decomposition.lean` and
+`TauCeti/LinearAlgebra/Dual/Rank.lean`, on the rank; `TauCeti/RingTheory/Idempotents/Module.lean`; and
+`TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/Projective.lean`, on the ideal $(2,1+\sqrt{-5})$.

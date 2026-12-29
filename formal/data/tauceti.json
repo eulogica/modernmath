@@ -1742,6 +1742,14 @@
    "start": 55,
    "kind": "instance"
   },
+  "ClassGroup.equivPic_mk": {
+   "file": "TauCeti/RingTheory/PicardGroup/ClassGroup.lean",
+   "module": "TauCeti.RingTheory.PicardGroup.ClassGroup",
+   "line": 33,
+   "end": 48,
+   "start": 31,
+   "kind": "theorem"
+  },
   "CliffordAlgebra.basis_eq_prod_map_sort": {
    "file": "TauCeti/LinearAlgebra/CliffordAlgebra/OrthogonalBasis.lean",
    "module": "TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis",
@@ -7638,6 +7646,14 @@
    "start": 408,
    "kind": "theorem"
   },
+  "Ideal.AssociatedGraded.mvPolynomialHom_surjective": {
+   "file": "TauCeti/RingTheory/Ideal/AssociatedGraded.lean",
+   "module": "TauCeti.RingTheory.Ideal.AssociatedGraded",
+   "line": 846,
+   "end": 860,
+   "start": 844,
+   "kind": "theorem"
+  },
   "Ideal.FG.isAssociatedPrime_iff": {
    "file": "TauCeti/RingTheory/Ideal/AssociatedPrime/Basic.lean",
    "module": "TauCeti.RingTheory.Ideal.AssociatedPrime.Basic",
@@ -8273,6 +8289,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "IsIdempotentElem.projective_smul_top": {
+   "file": "TauCeti/RingTheory/Idempotents/Module.lean",
+   "module": "TauCeti.RingTheory.Idempotents.Module",
+   "line": 644,
+   "end": 646,
+   "start": 642,
+   "kind": "theorem"
+  },
   "IsInvariant.apply_mem_iff": {
    "file": "TauCeti/Dynamics/Flow/Basic.lean",
    "module": "TauCeti.Dynamics.Flow.Basic",
@@ -8360,6 +8384,30 @@
    "end": 105,
    "start": 88,
    "kind": "theorem"
+  },
+  "IsLocalization.restrictScalars_baseChange_eq_map": {
+   "file": "TauCeti/Algebra/Module/LocalizedModule/BaseChange.lean",
+   "module": "TauCeti.Algebra.Module.LocalizedModule.BaseChange",
+   "line": 307,
+   "end": 314,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "IsLocalizedModule.annihilator_eq_map": {
+   "file": "TauCeti/RingTheory/Localization/Annihilator.lean",
+   "module": "TauCeti.RingTheory.Localization.Annihilator",
+   "line": 65,
+   "end": 87,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "IsLocalizedModule.directSum": {
+   "file": "TauCeti/Algebra/Module/LocalizedModule/DirectSum.lean",
+   "module": "TauCeti.Algebra.Module.LocalizedModule.DirectSum",
+   "line": 27,
+   "end": 37,
+   "start": 26,
+   "kind": "instance"
   },
   "IsMIntegralCurveOn.eqOn_maximalIntegralCurve": {
    "file": "TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean",
@@ -9321,6 +9369,30 @@
    "start": 73,
    "kind": "def"
   },
+  "LinearMap.IsHomogeneous": {
+   "file": "TauCeti/LinearAlgebra/Graded/LinearMap.lean",
+   "module": "TauCeti.LinearAlgebra.Graded.LinearMap",
+   "line": 95,
+   "end": 96,
+   "start": 93,
+   "kind": "def"
+  },
+  "LinearMap.IsHomogeneous.isHomogeneous_ker": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Internal.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Internal",
+   "line": 592,
+   "end": 596,
+   "start": 591,
+   "kind": "theorem"
+  },
+  "LinearMap.IsHomogeneous.isHomogeneous_range": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Internal.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Internal",
+   "line": 616,
+   "end": 630,
+   "start": 614,
+   "kind": "theorem"
+  },
   "LinearMap.IsOrthoᵢ.sesqExteriorPower_exteriorPower": {
    "file": "TauCeti/LinearAlgebra/ExteriorPower/SesquilinearForm.lean",
    "module": "TauCeti.LinearAlgebra.ExteriorPower.SesquilinearForm",
@@ -9431,6 +9503,14 @@
    "line": 256,
    "end": 259,
    "start": 254,
+   "kind": "theorem"
+  },
+  "LinearMap.bijective_restrict_iInf_range_pow": {
+   "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.End.Fitting.Basic",
+   "line": 65,
+   "end": 74,
+   "start": 62,
    "kind": "theorem"
   },
   "LinearMap.card_quotient_range_eq_card_quotient_span_det": {
@@ -9721,6 +9801,14 @@
    "start": 135,
    "kind": "theorem"
   },
+  "LinearMap.isNilpotent_restrict_iSup_ker_pow": {
+   "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.End.Fitting.Basic",
+   "line": 51,
+   "end": 55,
+   "start": 48,
+   "kind": "theorem"
+  },
   "LinearMap.isPerfPair_mul_compr₂_dualBaseChange": {
    "file": "TauCeti/Algebra/Algebra/Frobenius/Coalgebra/Transport.lean",
    "module": "TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport",
@@ -9775,6 +9863,30 @@
    "line": 310,
    "end": 314,
    "start": 309,
+   "kind": "theorem"
+  },
+  "LinearMap.length_quotient_range_eq_length_ker": {
+   "file": "TauCeti/RingTheory/Length.lean",
+   "module": "TauCeti.RingTheory.Length",
+   "line": 186,
+   "end": 192,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "LinearMap.mapsTo_iInf_range_pow": {
+   "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.End.Fitting.Basic",
+   "line": 43,
+   "end": 46,
+   "start": 42,
+   "kind": "theorem"
+  },
+  "LinearMap.mapsTo_iSup_ker_pow": {
+   "file": "TauCeti/LinearAlgebra/End/Fitting/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.End.Fitting.Basic",
+   "line": 36,
+   "end": 40,
+   "start": 35,
    "kind": "theorem"
   },
   "LinearMap.mem_isometryGroup_iff": {
@@ -12284,6 +12396,14 @@
    "start": 137,
    "kind": "theorem"
   },
+  "Module.Invertible.exists_linearEquiv_nonZeroDivisors": {
+   "file": "TauCeti/RingTheory/PicardGroup/ClassGroup.lean",
+   "module": "TauCeti.RingTheory.PicardGroup.ClassGroup",
+   "line": 52,
+   "end": 60,
+   "start": 50,
+   "kind": "theorem"
+  },
   "Module.IsTorsion.of_injective": {
    "file": "TauCeti/Algebra/Module/Torsion/Basic.lean",
    "module": "TauCeti.Algebra.Module.Torsion.Basic",
@@ -12410,6 +12530,14 @@
    "line": 246,
    "end": 253,
    "start": 244,
+   "kind": "theorem"
+  },
+  "Module.rankAtStalk_smul_top": {
+   "file": "TauCeti/RingTheory/Spectrum/Prime/Rank/Decomposition.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Prime.Rank.Decomposition",
+   "line": 79,
+   "end": 90,
+   "start": 77,
    "kind": "theorem"
   },
   "MonoidAlgebra.isUnit_iff_exists_single": {
@@ -14050,6 +14178,14 @@
    "line": 382,
    "end": 383,
    "start": 380,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.connectedSpace_iff_forall_exists_rankAtStalk_eq": {
+   "file": "TauCeti/RingTheory/Spectrum/Prime/Rank/Decomposition.lean",
+   "module": "TauCeti.RingTheory.Spectrum.Prime.Rank.Decomposition",
+   "line": 133,
+   "end": 153,
+   "start": 129,
    "kind": "theorem"
   },
   "ProjectiveSpectrum.exists_homogeneous_mem_notMem_of_finset": {
@@ -17196,6 +17332,14 @@
    "start": 123,
    "kind": "theorem"
   },
+  "Submodule.map_mem_localized'_iff": {
+   "file": "TauCeti/Algebra/Module/LocalizedModule/Submodule.lean",
+   "module": "TauCeti.Algebra.Module.LocalizedModule.Submodule",
+   "line": 251,
+   "end": 254,
+   "start": 248,
+   "kind": "theorem"
+  },
   "Submodule.map_orthogonalBilin_flip_orthogonalBilin_eq_topologicalClosure": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakDual/Annihilator.lean",
    "module": "TauCeti.Analysis.LocallyConvex.WeakDual.Annihilator",
@@ -17946,6 +18090,14 @@
    "line": 85,
    "end": 87,
    "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.AlgFiltration.isDomain_of_isDomain_associatedGraded": {
+   "file": "TauCeti/RingTheory/FilteredAlgebra/AssociatedGraded/Domain.lean",
+   "module": "TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Domain",
+   "line": 77,
+   "end": 81,
+   "start": 75,
    "kind": "theorem"
   },
   "TauCeti.Algebra.deg_sq": {
@@ -23668,14 +23820,6 @@
    "start": 46,
    "kind": "theorem"
   },
-  "TauCeti.GradedAlgebra.moduleFinite_gradedPiece_of_finiteType": {
-   "file": "TauCeti/RingTheory/GradedAlgebra/FiniteType.lean",
-   "module": "TauCeti.RingTheory.GradedAlgebra.FiniteType",
-   "line": 215,
-   "end": 229,
-   "start": 212,
-   "kind": "theorem"
-  },
   "TauCeti.GradedAlgebra.module_finite_veronese_of_finiteType": {
    "file": "TauCeti/RingTheory/GradedAlgebra/Veronese/Finite.lean",
    "module": "TauCeti.RingTheory.GradedAlgebra.Veronese.Finite",
@@ -23699,6 +23843,14 @@
    "end": 128,
    "start": 126,
    "kind": "def"
+  },
+  "TauCeti.GradedModule.gradedPiecesFinite": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Finite.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Finite",
+   "line": 92,
+   "end": 102,
+   "start": 89,
+   "kind": "theorem"
   },
   "TauCeti.GroupCompositionSeries": {
    "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
@@ -24860,6 +25012,62 @@
    "start": 303,
    "kind": "def"
   },
+  "TauCeti.InternalGrading": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Internal.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Internal",
+   "line": 141,
+   "end": 145,
+   "start": 133,
+   "kind": "structure"
+  },
+  "TauCeti.InternalGrading.eq_top_of_piece_le_sup_positive_smul_top": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Nakayama.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Nakayama",
+   "line": 128,
+   "end": 162,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "TauCeti.InternalGrading.isHomogeneous_span_of_gradedSMul": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Span.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Span",
+   "line": 32,
+   "end": 45,
+   "start": 30,
+   "kind": "theorem"
+  },
+  "TauCeti.InternalGrading.mem_quotient_piece_iff": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Quotient.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Quotient",
+   "line": 287,
+   "end": 290,
+   "start": 285,
+   "kind": "theorem"
+  },
+  "TauCeti.InternalGrading.quotient": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Quotient.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Quotient",
+   "line": 259,
+   "end": 272,
+   "start": 257,
+   "kind": "def"
+  },
+  "TauCeti.InternalGrading.shift": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Shift.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Shift",
+   "line": 52,
+   "end": 66,
+   "start": 50,
+   "kind": "def"
+  },
+  "TauCeti.InternalGrading.subsingleton_of_positive_smul_top_eq_top": {
+   "file": "TauCeti/Algebra/Module/GradedModule/Nakayama.lean",
+   "module": "TauCeti.Algebra.Module.GradedModule.Nakayama",
+   "line": 165,
+   "end": 176,
+   "start": 164,
+   "kind": "theorem"
+  },
   "TauCeti.IsAF": {
    "file": "TauCeti/Analysis/CStarAlgebra/AF/Basic.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.AF.Basic",
@@ -24987,6 +25195,14 @@
    "end": 446,
    "start": 426,
    "kind": "lemma"
+  },
+  "TauCeti.IsCompositionFactorAt": {
+   "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+   "module": "TauCeti.RingTheory.CompositionSeries.Multiplicity",
+   "line": 93,
+   "end": 95,
+   "start": 91,
+   "kind": "def"
   },
   "TauCeti.IsConsistentScheme": {
    "file": "TauCeti/Analysis/Semigroups/LaxEquivalence.lean",
@@ -26802,6 +27018,14 @@
    "line": 122,
    "end": 126,
    "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.Module.rankAtStalk_dual": {
+   "file": "TauCeti/LinearAlgebra/Dual/Rank.lean",
+   "module": "TauCeti.LinearAlgebra.Dual.Rank",
+   "line": 29,
+   "end": 36,
+   "start": 27,
    "kind": "theorem"
   },
   "TauCeti.MonoidAlgebra.subsingleton_of_infinite_group": {
@@ -36548,6 +36772,22 @@
    "start": 219,
    "kind": "theorem"
   },
+  "TauCeti.compositionMultiplicity": {
+   "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+   "module": "TauCeti.RingTheory.CompositionSeries.Multiplicity",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "def"
+  },
+  "TauCeti.compositionMultiplicity_eq_jordanHolderMultiplicity": {
+   "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+   "module": "TauCeti.RingTheory.CompositionSeries.Multiplicity",
+   "line": 221,
+   "end": 226,
+   "start": 220,
+   "kind": "theorem"
+  },
   "TauCeti.conjTranspose_dftMatrix_mul_dftMatrix": {
    "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
    "module": "TauCeti.Analysis.Fourier.ZMod.Matrix",
@@ -39447,6 +39687,14 @@
    "start": 43,
    "kind": "theorem"
   },
+  "TauCeti.isArtinianRing_quotient_annihilator": {
+   "file": "TauCeti/RingTheory/Artinian/FiniteLength.lean",
+   "module": "TauCeti.RingTheory.Artinian.FiniteLength",
+   "line": 68,
+   "end": 87,
+   "start": 67,
+   "kind": "theorem"
+  },
   "TauCeti.isBarrier_log_norm_sub": {
    "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Barrier",
@@ -39741,6 +39989,22 @@
    "line": 102,
    "end": 138,
    "start": 99,
+   "kind": "theorem"
+  },
+  "TauCeti.isFiniteLength_of_finite": {
+   "file": "TauCeti/RingTheory/Artinian/FiniteLength.lean",
+   "module": "TauCeti.RingTheory.Artinian.FiniteLength",
+   "line": 34,
+   "end": 36,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "TauCeti.isFiniteLength_of_isTorsionBySet": {
+   "file": "TauCeti/RingTheory/Artinian/FiniteLength.lean",
+   "module": "TauCeti.RingTheory.Artinian.FiniteLength",
+   "line": 58,
+   "end": 65,
+   "start": 54,
    "kind": "theorem"
   },
   "TauCeti.isFinite_groupVonNeumannAlgebra": {
@@ -40455,6 +40719,30 @@
    "start": 39,
    "kind": "theorem"
   },
+  "TauCeti.jordanHolderMultiplicity": {
+   "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
+   "module": "TauCeti.RingTheory.CompositionSeries.Multiplicity",
+   "line": 216,
+   "end": 218,
+   "start": 212,
+   "kind": "def"
+  },
+  "TauCeti.jordanHolderMultiplicity_eq_add_of_exact": {
+   "file": "TauCeti/RingTheory/CompositionSeries/Additivity.lean",
+   "module": "TauCeti.RingTheory.CompositionSeries.Additivity",
+   "line": 152,
+   "end": 163,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "TauCeti.jordanHolderMultiplicity_eq_submodule_add_quotient": {
+   "file": "TauCeti/RingTheory/CompositionSeries/Additivity.lean",
+   "module": "TauCeti.RingTheory.CompositionSeries.Additivity",
+   "line": 124,
+   "end": 142,
+   "start": 120,
+   "kind": "theorem"
+  },
   "TauCeti.kInjectiveReplacement": {
    "file": "TauCeti/Algebra/Homology/DerivedCategory/KInjective.lean",
    "module": "TauCeti.Algebra.Homology.DerivedCategory.KInjective",
@@ -40685,6 +40973,22 @@
    "line": 99,
    "end": 111,
    "start": 96,
+   "kind": "theorem"
+  },
+  "TauCeti.length_add_length_add_length_eq_of_exact": {
+   "file": "TauCeti/RingTheory/Length.lean",
+   "module": "TauCeti.RingTheory.Length",
+   "line": 471,
+   "end": 485,
+   "start": 466,
+   "kind": "theorem"
+  },
+  "TauCeti.length_add_length_eq_length_add_length_of_exact": {
+   "file": "TauCeti/RingTheory/Length.lean",
+   "module": "TauCeti.RingTheory.Length",
+   "line": 419,
+   "end": 431,
+   "start": 417,
    "kind": "theorem"
   },
   "TauCeti.length_weylCoxeterSystem_eq": {
@@ -47889,6 +48193,14 @@
    "end": 324,
    "start": 315,
    "kind": "def"
+  },
+  "reesAlgebra.adjoin_range_monomialDegreeOne_eq_top": {
+   "file": "TauCeti/RingTheory/ReesAlgebra/Grading.lean",
+   "module": "TauCeti.RingTheory.ReesAlgebra.Grading",
+   "line": 313,
+   "end": 334,
+   "start": 311,
+   "kind": "theorem"
   },
   "spectrum.map_exp": {
    "file": "TauCeti/Analysis/Normed/Algebra/Exponential/Spectrum.lean",
