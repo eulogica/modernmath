@@ -1786,3 +1786,62 @@ thm:markov-property-of-brownian-motion:
       This is the independence in (1), with the σ-algebra of the values up to
       the time a. Items (2) and (3) are not in Mathlib.
     checked: 2026-12-27
+
+def:exchangeable-event:
+  - decl: [TauCeti.Probability.exchangeableSigma, TauCeti.Probability.mem_exchangeableSigma_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      This is the σ-algebra of the exchangeable sets of item (1) for the index set ℕ, and the
+      characterisation of its members: measurable sets that are equal to their preimages under
+      x ↦ (x(π n)) for every permutation π of ℕ that moves only finitely many numbers. The events of
+      item (2) are the members of its preimage under the map ω ↦ (X n ω).
+    checked: 2026-12-29
+
+prop:tail-events-are-exchangeable:
+  - decl: [TauCeti.Probability.tailProcess_le_comap_exchangeableSigma,
+      TauCeti.Probability.pathTail_le_exchangeableSigma]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (2) for a sequence that is indexed by ℕ, and the second one is its
+      case for the coordinates of the space of all sequences. That the exchangeable sets form a
+      σ-algebra is part of the definition there.
+    checked: 2026-12-29
+
+thm:hewitt-savage:
+  - decl: [TauCeti.Probability.hewittSavage_trivial_of_iIndep,
+      TauCeti.Probability.exists_measurableSet_exchangeableSigma_ae_eq,
+      TauCeti.Probability.exchangeableSigma_trivial_of_infinitePi]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the theorem for the index set ℕ and for exchangeable sets, and the third
+      one is the same for the product measure itself. By the second one a set that is invariant up to
+      null sets is equal almost everywhere to an exchangeable set, so that the two together give the
+      theorem for sequences. Other infinite sets of indices are not treated.
+    checked: 2026-12-29
+
+ex:exchangeable-events:
+  - decl: TauCeti.Probability.pathTail_lt_exchangeableSigma
+    source: tauceti
+    match: related
+    note: >-
+      The declaration says that for sequences in every space with a nontrivial σ-algebra there are
+      exchangeable sets that are not in the tail σ-algebra. Its example is the set of the sequences that
+      visit a given set finitely often and an even number of times, and not the one of item (2).
+    checked: 2026-12-29
+
+thm:bounded-differences-inequality:
+  - decl: [ProbabilityTheory.iIndepFun.hasSubgaussianMGF_of_bounded_differences,
+      ProbabilityTheory.iIndepFun.measureReal_sub_integral_ge_le_of_bounded_differences,
+      ProbabilityTheory.iIndepFun.measureReal_abs_sub_integral_ge_le_of_bounded_differences]
+    source: tauceti
+    match: same
+    note: >-
+      The three declarations are the sub-Gaussian bound with the parameter D/4, the first inequality, and
+      the third one. The second inequality is the first one for the function -f. The variables form a family
+      with a finite index set, they need only be measurable almost everywhere, and D may be zero, where the
+      bounds of the probabilities say nothing. The boundedness of the function is
+      TauCeti.abs_sub_le_of_bounded_differences.
+    checked: 2026-12-29

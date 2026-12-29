@@ -2395,3 +2395,11 @@ ex:small-classical-groups:
       and only if it is the matrix of a unit quaternion. The other statements are not among
       the declarations.
     checked: 2026-12-27
+
+prop:fc-centre:
+  - decl: Subgroup.index_centralizer_eq_ncard
+    match: partial
+    note: >-
+      The first assertion of (1). In Mathlib the index of a subgroup and the number of elements of a
+      set are natural numbers, and they are 0 in the infinite case.
+    checked: 2026-12-29

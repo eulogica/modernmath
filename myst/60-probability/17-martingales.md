@@ -8,14 +8,16 @@ at which one stops, and it gives bounds for the largest value of the process in 
 
 This page contains, as its main results, Doob's decomposition of a process into a martingale and a predictable process
 ({prf:ref}`thm-doob-decomposition`); the theorems on optional stopping ({prf:ref}`thm-optional-stopping`) and on optional sampling
-({prf:ref}`thm-optional-sampling`); Doob's maximal inequality ({prf:ref}`thm-doob-maximal-inequality`) and his inequality for the
-norms in Lebesgue spaces ({prf:ref}`thm-doob-lp-inequality`); and the Azuma–Hoeffding inequality for martingales with bounded
-differences ({prf:ref}`thm-azuma-hoeffding-inequality`).
+({prf:ref}`thm-optional-sampling`); Doob's maximal inequality ({prf:ref}`thm-doob-maximal-inequality`) and his inequality for the norms in
+Lebesgue spaces ({prf:ref}`thm-doob-lp-inequality`); the Azuma–Hoeffding inequality for martingales with bounded differences
+({prf:ref}`thm-azuma-hoeffding-inequality`); and the bounded differences inequality for functions of independent random variables
+({prf:ref}`thm-bounded-differences-inequality`).
 
 It also contains the definition of martingales ({prf:ref}`def-martingale`) with their elementary rules
 ({prf:ref}`prop-rules-for-martingales`) and first examples ({prf:ref}`ex-martingales`); martingale transforms
-({prf:ref}`prop-martingale-transforms`); the ruin problem for a random walk ({prf:ref}`ex-gamblers-ruin`); and a random walk
-that is stopped at an unbounded time and changes its expectation ({prf:ref}`ex-stopping-a-random-walk-at-one`).
+({prf:ref}`prop-martingale-transforms`); the ruin problem for a random walk ({prf:ref}`ex-gamblers-ruin`); a random walk that is stopped at
+an unbounded time and changes its expectation ({prf:ref}`ex-stopping-a-random-walk-at-one`); and the number of boxes that remain empty if
+balls are thrown into them at random ({prf:ref}`ex-empty-boxes`).
 
 **Conventions.** On this page $(\Omega,\mathcal{F},P)$ is a probability space, and the set $T$ of times is
 $\mathbb{N}=\{0,1,2,\dots\}$ or $[0,\infty)$. A filtration $(\mathcal{F}_t)_{t\in T}$ is fixed ({prf:ref}`def-filtration`), and
@@ -281,13 +283,11 @@ Let $T=\mathbb{N}$, let $N\in\mathbb{N}$, and let $r>0$.
    $$
    r\,P(B)\leq\mathbb{E}(1_BX_N)\leq\mathbb{E}(\max(X_N,0)).
    $$
-
 1. Let $M$ be a martingale with values in $V$, and let $p\geq1$. Then
 
    $$
    r^pP\big(\max_{n\leq N}\|M_n\|\geq r\big)\leq\mathbb{E}(\|M_N\|^p).
    $$
-
 1. If $X$ is a supermartingale with $X_n\geq0$ for every $n$, then $r\,P(\sup_nX_n\geq r)\leq\mathbb{E}(X_0)$.
 :::
 
@@ -381,6 +381,94 @@ For $t=4x/D$ the right side is $e^{-2x^2/D}$. For $x=0$ the claim is trivial. Th
 for $-M$.
 :::
 
+The next inequality, which is also called McDiarmid's inequality, concerns a function of independent random variables that need not be a
+sum. It is useful if a change of one of the variables has only a small influence on the value of the function.
+
+:::{prf:theorem} Bounded differences inequality
+:label: thm-bounded-differences-inequality
+
+Let $n\geq1$, and let $X_1,\dots,X_n$ be independent random variables on a probability space, where $X_k$ has values in a measurable space
+$S_k$. Let $f\colon S_1\times\dots\times S_n\to\mathbb{R}$ be measurable for the product $\sigma$-algebra, and let $c_1,\dots,c_n\geq0$ be
+real numbers with the following property: for every $k$, if the points $x$ and $y$ of $S_1\times\dots\times S_n$ satisfy $x_i=y_i$ for all
+$i\neq k$, then $|f(x)-f(y)|\leq c_k$. Let $D=\sum_{k=1}^nc_k^2$ be positive. Then the random variable $Y=f(X_1,\dots,X_n)$ is bounded, the
+variable $Y-\mathbb{E}(Y)$ is sub-Gaussian with the parameter $D/4$, and for all $r\geq0$
+
+$$
+\begin{gathered}
+P\big(Y-\mathbb{E}(Y)\geq r\big)\leq e^{-2r^2/D},\qquad P\big(Y-\mathbb{E}(Y)\leq-r\big)\leq e^{-2r^2/D},\\
+P\big(|Y-\mathbb{E}(Y)|\geq r\big)\leq2e^{-2r^2/D}.
+\end{gathered}
+$$
+:::
+
+:::{prf:proof}
+We can pass from a point $y$ of $S_1\times\dots\times S_n$ to a point $x$ by changing one coordinate at a time. So $|f(x)-f(y)|\leq
+c_1+\dots+c_n$ for all $x$ and $y$. Hence $f$ is bounded, and so is $Y$. Let $\mu_k$ be the distribution of $X_k$. By
+{prf:ref}`thm-independent-variables-and-products`(1) the distribution of $(X_1,\dots,X_n)$ is the product of $\mu_1,\dots,\mu_n$.
+
+Let $f_n=f$, and for $k=n,n-1,\dots,1$ define a function $f_{k-1}$ on $S_1\times\dots\times S_{k-1}$ by
+
+$$
+f_{k-1}(x_1,\dots,x_{k-1})=\int f_k(x_1,\dots,x_{k-1},s)\,d\mu_k(s).
+$$
+
+These functions are bounded and measurable ({prf:ref}`lem-measures-of-sections`, applied to $f_k$ plus a constant). The function $f_0$ is a
+constant, which is $\int f\,d(\mu_1\otimes\dots\otimes\mu_n)=\mathbb{E}(Y)$ by {prf:ref}`thm-partial-integration`(3) and
+{prf:ref}`prop-integrable-for-derived-measures`(1). If two points of $S_1\times\dots\times S_k$ differ only in the coordinate with the index
+$j\leq k$, then the values of $f_k$ at them differ by at most $c_j$. This holds for $k=n$, and it passes from $f_k$ to $f_{k-1}$, because
+the values of $f_{k-1}$ are integrals of values of $f_k$ for a probability measure.
+
+Let $t$ be a real number, let $1\leq k\leq n$, and fix $x_1,\dots,x_{k-1}$. The function $g(s)=f_k(x_1,\dots,x_{k-1},s)$ is a random
+variable on the probability space $(S_k,\mu_k)$. Any two of its values differ by at most $c_k$, so all of them lie in one closed interval of
+the length $c_k$. Its expectation is $f_{k-1}(x_1,\dots,x_{k-1})$. So {prf:ref}`lem-hoeffding-lemma` gives
+
+$$
+\int e^{t(f_k(x_1,\dots,x_{k-1},s)-f_{k-1}(x_1,\dots,x_{k-1}))}\,d\mu_k(s)\leq e^{t^2c_k^2/8}.
+$$
+
+Let $m_k$ be the integral of $e^{t(f_k-f_0)}$ for the product of the measures $\mu_1,\dots,\mu_k$, and let $m_0=1$. We multiply the last
+inequality by $e^{t(f_{k-1}(x_1,\dots,x_{k-1})-f_0)}$ and integrate over $x_1,\dots,x_{k-1}$. By {prf:ref}`thm-partial-integration`(3) this
+gives $m_k\leq e^{t^2c_k^2/8}m_{k-1}$. By induction
+
+$$
+\mathbb{E}\big(e^{t(Y-\mathbb{E}(Y))}\big)=m_n\leq e^{t^2D/8}.
+$$
+
+So $Y-\mathbb{E}(Y)$ is sub-Gaussian with the parameter $D/4$. The first and the third inequality are
+{prf:ref}`prop-rules-for-sub-gaussian-variables`(5) for the parameter $c=D/4$, since $\frac{r^2}{2c}=\frac{2r^2}D$. The second one is the
+first one for the function $-f$, which satisfies the hypothesis with the same numbers $c_k$.
+:::
+
+If $D=0$, then $f$ is constant. For intervals $S_k=[a_k,b_k]$ and $f(x)=x_1+\dots+x_n$ one can take $c_k=b_k-a_k$, and the theorem gives the
+same bounds as Hoeffding's inequality ({prf:ref}`thm-hoeffding-inequality`). For $0\leq k\leq n$ let $M_k=f_k(X_1,\dots,X_k)$ with the
+functions $f_k$ of the proof, and let $M_k=Y$ for $k>n$. These random variables form a martingale for the filtration of the
+$\sigma$-algebras generated by the $X_i$ with $i\leq k$, and $M_0=\mathbb{E}(Y)$. For given values of $X_1,\dots,X_{k-1}$ the difference
+$M_k-M_{k-1}$ lies in an interval of the length $c_k$, but this interval depends on the given values. If one uses only that $-c_k\leq
+M_k-M_{k-1}\leq c_k$, then {prf:ref}`thm-azuma-hoeffding-inequality` gives the weaker bound $e^{-r^2/(2D)}$ in place of $e^{-2r^2/D}$.
+
+:::{prf:example} Empty boxes
+:label: ex-empty-boxes
+
+Let $n,m\geq1$ be integers. Let $n$ balls be thrown independently into $m$ boxes, such that each ball falls into each box with the
+probability $\frac1m$, and let $Y$ be the number of the boxes that remain empty. Then $\mathbb{E}(Y)=m\big(1-\frac1m\big)^n$, and for all
+$r\geq0$
+
+$$
+P\big(|Y-\mathbb{E}(Y)|\geq r\big)\leq2e^{-2r^2/n} .
+$$
+:::
+
+:::{prf:proof}
+Let $X_k\in\{1,\dots,m\}$ be the box of the ball with the number $k$. The box $j$ remains empty if $X_k\neq j$ for all $k$, and this has the
+probability $\big(1-\frac1m\big)^n$. The sum over $j$ is the expectation. We have $Y=f(X_1,\dots,X_n)$ for the function
+$f(x)=m-|\{x_1,\dots,x_n\}|$. Let $x$ and $y$ differ only in the coordinate $k$, and let $d$ be the number of elements of the set
+$\{x_i:i\neq k\}=\{y_i:i\neq k\}$. Then $f(x)$ and $f(y)$ belong to $\{m-d,m-d-1\}$, and so they differ by at most $1$. Therefore
+{prf:ref}`thm-bounded-differences-inequality` applies with $c_k=1$ for all $k$, so that $D=n$.
+:::
+
+The indicator functions of the events that the single boxes remain empty are not independent for $m\geq2$, because the boxes cannot all
+remain empty. So the example is not a case of Hoeffding's inequality for these $m$ variables.
+
 % history
 
 Kallenberg reports that martingales were introduced by Bernstein in 1927 and 1937, in order to replace the independence in the limit
@@ -396,11 +484,21 @@ Hoeffding remarked in 1963 that the inequality for sums of bounded independent v
 remains true for martingales (p. 18 of {cite}`Hoeffding1963`). Azuma proved the bound for the moment generating function in 1967, for
 martingales whose differences are bounded, and derived from it theorems on the growth of weighted sums (p. 358 of {cite}`Azuma1967`).
 
+The idea to write a function of independent random variables as a sum of martingale differences, and to use exponential inequalities for
+martingales, was applied before 1989 by Yurinskii, by Maurey, by Milman and Schechtman, and by Shamir and Spencer, according to Boucheron,
+Lugosi, and Massart. They report that the bounded differences inequality was first stated explicitly, with many applications, in a survey by
+McDiarmid {cite:p}`McDiarmid1989`, and that it is often called McDiarmid's inequality (pp. 207–208 of {cite}`BoucheronLugosiMassart2013`).
+We have not seen the survey. They describe the proof by martingales in their introduction (pp. 3–4 of {cite}`BoucheronLugosiMassart2013`),
+and they give another one, which uses the subadditivity of the entropy (Theorem 6.2, pp. 171–172 of {cite}`BoucheronLugosiMassart2013`). The
+proof on this page is the first of the two, written with integrals over the single variables.
+
 The text follows Kallenberg (Chapter 9 of {cite}`Kallenberg2021`) and Williams (Chapters 10, 12, and 14 of {cite}`Williams1991`).
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability`: the files
-`Martingale/Basic.lean` and `Martingale/OptionalStopping.lean` (by Kexing Ying, the first one with Rémy Degenne),
-`Martingale/Centering.lean` and `Martingale/OptionalSampling.lean` (by Rémy Degenne), and
-`Moments/SubGaussian.lean` (by Rémy Degenne).
+The formalisation links on this page point to Mathlib, to the directory `Mathlib/Probability`: the files `Martingale/Basic.lean` and
+`Martingale/OptionalStopping.lean` (by Kexing Ying, the first one with Rémy Degenne), `Martingale/Centering.lean` and
+`Martingale/OptionalSampling.lean` (by Rémy Degenne), and `Moments/SubGaussian.lean` (by Rémy Degenne). The links of the bounded differences
+inequality point to Tau Ceti, to the file `TauCeti/Probability/McDiarmid/Independent.lean`, which rests on the file `Basic.lean` of the same
+directory (both by Codex, the second one after a file by Cameron Freer). The proof there also integrates over one variable at a time, first
+for variables with the same distribution. The general case follows from this one by means of independent copies of the whole product.

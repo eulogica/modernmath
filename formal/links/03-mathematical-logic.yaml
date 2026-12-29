@@ -6835,3 +6835,63 @@ thm:trees-with-a-branch-are-complete-analytic:
       ordinal. It is another way to see that the set of the well-founded trees is not analytic. The code does not
       draw this conclusion.
     checked: 2026-12-29
+
+def:amenable-group:
+  - decl: [TauCeti.Amenable, TauCeti.amenable_iff_exists_invariantContent_of_regular]
+    source: tauceti
+    match: definition
+    note: >-
+      Tau Ceti defines amenable topological groups by means on bounded functions. The second
+      declaration is the description by left invariant finitely additive probability measures, for
+      the Borel sets of a locally compact group and with the condition that they vanish on the null
+      sets of a Haar measure. For a discrete group with the counting measure all sets are Borel sets
+      and only the empty set is null, so this is the definition of the page.
+    checked: 2026-12-29
+
+def:folner:
+  - decl: [TauCeti.HasFoelnerSets, TauCeti.hasFoelnerSets_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The Følner condition, for groups that need not be countable. The definition says that a filter
+      of Mathlib is nontrivial, and the theorem gives the condition with finite sets. The Reiter
+      condition has no name of its own; compare the links of the next theorem.
+    checked: 2026-12-29
+
+thm:reiter-folner-amenable:
+  - decl: [TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt, TauCeti.amenable_iff_exists_finset]
+    source: tauceti
+    match: partial
+    note: >-
+      For groups with the discrete topology that need not be countable. The Reiter condition in the
+      first declaration asks for functions with finite support, for which the sum over the finite set
+      of group elements is small. The step from functions whose support may be infinite to functions
+      with finite support is not formalised.
+    checked: 2026-12-29
+
+ex:amenable-groups:
+  - decl: [TauCeti.Amenable.of_finite, TauCeti.Amenable.of_commGroup, TauCeti.Amenable.prod]
+    source: tauceti
+    match: partial
+    note: >-
+      Finite groups, all commutative groups, and products of two amenable groups are amenable, for
+      topological groups. For discrete groups TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt gives
+      the Reiter condition for functions with finite support.
+    checked: 2026-12-29
+
+prop:f2-not-amenable:
+  - decl: TauCeti.not_amenable_freeGroup
+    source: tauceti
+    match: general
+    note: For free groups with at least two generators.
+    checked: 2026-12-29
+
+lem:free-part-full:
+  - decl: TauCeti.Probability.measurePreserving_infinitePi_comp_inv_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The invariance of the product measure, for an action of a group on the set of coordinates and
+      for an arbitrary probability measure on the factors. That the free part has measure 1 is not
+      formalised.
+    checked: 2026-12-29

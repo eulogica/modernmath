@@ -11486,3 +11486,270 @@ thm:entropy-of-time-maps-of-measurable-flows:
       time map of the flow for the time 1, they give the case of an integer t. The case of a real number t, and flows, are not in the
       code.
     checked: 2026-12-29
+
+def:pmp-actions:
+  - decl: [TauCeti.IsIsomorphicModNullSMul]
+    source: tauceti
+    match: partial
+    note: >-
+      The code states only the relation that is called conjugacy here, and in greater generality, for actions of a type M by
+      scalar multiplication on two measurable spaces with measures: there are factor maps in both directions that are inverse to
+      each other almost everywhere. The space of actions with its topology, free ergodic actions as a subspace, and orbit
+      equivalence are not in the code.
+    checked: 2026-12-29
+
+def:spread-tuples:
+  - decl: [TauCeti.mixingConfigurations, TauCeti.tendsto_mixingConfigurations_iff]
+    source: tauceti
+    match: related
+    note: >-
+      The filter of the tuples of a topological group for which the elements formed from the inverse of one entry and
+      another entry leave every compact set, and the criterion for a family of tuples to tend along this filter. For a
+      discrete group it becomes the filter of spread tuples if every entry of a tuple is replaced by its inverse. There
+      is no name for single spread tuples or for sequences that tend to infinity.
+    checked: 2026-12-29
+
+lem:correlations-and-distances-of-sets:
+  - decl: [TauCeti.MeasureTheory.abs_toReal_iInter_sub_le_sum_toReal_symmDiff, TauCeti.abs_prod_sub_prod_le_sum_abs_sub]
+    source: tauceti
+    match: related
+    note: >-
+      The two estimates from which the lemma is put together. The measures of two finite intersections differ by at most
+      the sum of the measures of the symmetric differences, and two finite products of real numbers of absolute value at
+      most one differ by at most the sum of the distances of the factors. The preimages under maps that preserve the
+      measure are not mentioned.
+    checked: 2026-12-29
+
+prop:mixing-on-a-generating-algebra:
+  - decl: [TauCeti.IsMixingOfOrderSMul.of_isSetRing, TauCeti.isMixingOfOrderSMul_iff_preimage]
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (b) to (a), for topological groups and finite invariant measures, with a generating ring of
+      sets in the place of the pi-system. The definition there uses the images of the sets, and the second declaration
+      translates it into preimages. The dense families, the functions, and the sequences are not there.
+    checked: 2026-12-29
+
+prop:mixing-of-factors-and-products:
+  - decl: [TauCeti.IsFactorMapSMul.isMixingOfOrderSMul, TauCeti.MixingAlong.prod]
+    source: tauceti
+    match: partial
+    note: >-
+      Mixing of order k passes to factors, which gives one direction of (1), and the product of two actions that are
+      mixing along the same filter is mixing along it, which is the other direction for two factors and order one.
+      Infinite products, products for the higher orders, and unions of factors are not there.
+    checked: 2026-12-29
+
+prop:mixing-of-infinite-subgroups:
+  - decl: [TauCeti.mixingAlong_map_iff, TauCeti.MixingAlong.weakMixingSMul]
+    source: tauceti
+    match: related
+    note: >-
+      An action through a homomorphism is mixing along a filter if and only if the given action is mixing along the
+      image of the filter, and mixing along a proper filter implies weak mixing. These are the two steps for (3) and
+      for order one in (1). Finite kernels, subgroups of finite index, and the higher orders are not treated.
+    checked: 2026-12-29
+
+prop:mixing-by-koopman-coefficients:
+  - decl: TauCeti.mixingAlong_iff_tendsto_integral_mul
+    source: tauceti
+    match: related
+    note: >-
+      Mixing along a filter is equivalent to the convergence of the integrals for all pairs of real square integrable
+      functions. This is the equivalence of (a) and (b) for real functions, without the unitary representation. The
+      conditions for functions with integral zero, for a single function, and for a dense family are not there.
+    checked: 2026-12-29
+
+ex:mixing-of-group-actions:
+  - decl: [TauCeti.Probability.isMixingOfOrderSMul_arrowAction_self_infinitePi_const, TauCeti.Examples.Ledrappier.not_isMixingOfOrderVAdd_two]
+    source: tauceti
+    match: partial
+    note: >-
+      The Bernoulli action of a group is mixing of every order, a part of (1), and Ledrappier's action of the group of
+      pairs of integers is not mixing of order two, a part of (3). The subgroups, the action through a quotient in (2),
+      and the products are not there.
+    checked: 2026-12-29
+
+def:gaussian-action:
+  - decl: [TauCeti.IsIsonormal, TauCeti.IsIsonormal.ae_eq_add]
+    source: tauceti
+    match: related
+    note: >-
+      Condition (a) of the definition without a group. A family of random variables indexed by a real inner product space
+      is isonormal if it is a Gaussian process with mean zero whose covariance is the inner product. The second
+      declaration is the linearity of such a family up to null sets. The action of a group, the condition that relates it
+      to the orthogonal representation, and the generation of the sigma-algebra are not there.
+    checked: 2026-12-29
+
+thm:gaussian-action-of-an-orthogonal-representation:
+  - decl: [TauCeti.exists_isIsonormal, TauCeti.map_eq_of_isGaussianProcess]
+    source: tauceti
+    match: related
+    note: >-
+      The two facts about Gaussian processes from which the theorem is proved. Every real Hilbert space has an isonormal
+      family on some probability space, and two Gaussian processes with the same means and covariances have the same law.
+      The action of a group and the isomorphism of two Gaussian actions are not there.
+    checked: 2026-12-29
+
+thm:koopman-representation-of-a-gaussian-action:
+  - decl: [TauCeti.IsIsonormal.integral_wickPower_mul]
+    source: tauceti
+    match: related
+    note: >-
+      The integral of the product of the Wick powers of order n and m of two variables of an isonormal family is zero for
+      different orders, and it is n factorial times the n-th power of the inner product for equal orders. This is the
+      formula for the inner products of the images of the n-fold tensor powers of real vectors, up to the factor n
+      factorial, which comes from another normalisation. The density of these
+      functions and the unitary operator between the sum of the symmetric powers and the space of square integrable
+      functions are not there.
+    checked: 2026-12-29
+
+def:partition-along-a-finite-set:
+  - decl: [TauCeti.orbitLabel]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for a label with values in an arbitrary set and for the action of a monoid: the map that sends a point to
+      the family of the labels of its translates by the elements of a finite set. The sigma-algebra generated by all
+      translates and the generating partitions for the action of a group are not there.
+    checked: 2026-12-29
+
+lem:partitions-along-finite-sets:
+  - decl: [TauCeti.countablePartitionEntropy_orbitLabel_image_mulRight]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), for the action of a monoid in which one element preserves the measure: the entropy along a finite set does
+      not change if the set is multiplied from the right by this element. The rules for joins and products of finite sets
+      and the inequalities are not there in this form.
+    checked: 2026-12-29
+
+lem:shearer-inequality-for-partitions:
+  - decl: [TauCeti.mul_labelEntropy_le_sum_labelEntropy_restrict]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for finite partitions. The code treats an arbitrary finite family of labels with values in finite sets,
+      which need not be the translates of one label, and it assumes that every index of the family lies in at least k of the
+      given sets of indices. Partitions with infinitely many parts are not covered.
+    checked: 2026-12-29
+
+def:entropy-of-an-amenable-group-action:
+  - decl: [TauCeti.partitionEntropyRate, TauCeti.measureEntropy]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a single map, which corresponds to the group of the integers. The entropy with respect to a label is the
+      infimum of the averages over the intervals from 0 to n, and not over all finite sets, and the entropy of the map is
+      the supremum over the labels with values in the natural numbers and finite entropy.
+    checked: 2026-12-29
+
+prop:properties-of-the-entropy-of-an-amenable-group-action:
+  - decl: [TauCeti.measureEntropy_prodMap]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4) for single maps: the entropy of the product of two maps that preserve probability measures is the sum of
+      their entropies. Actions of groups are not treated.
+    checked: 2026-12-29
+
+prop:entropy-of-bernoulli-actions-of-amenable-groups:
+  - decl: [TauCeti.measureEntropy_bernoulliShift_twoSided]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the group of the integers with a countable alphabet: the entropy of the two-sided Bernoulli shift is the
+      entropy of the law of one coordinate.
+    checked: 2026-12-29
+
+def:pinsker-algebra-of-an-action:
+  - decl: [TauCeti.pinsker]
+    source: tauceti
+    match: partial
+    note: >-
+      The Pinsker sigma-algebra of a single map that preserves a probability measure. Completely positive entropy and
+      actions of groups are not part of the declaration.
+    checked: 2026-12-29
+
+prop:properties-of-the-pinsker-algebra-of-an-action:
+  - decl: [TauCeti.measurableSet_pinsker_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For a single map: a measurable set belongs to the Pinsker sigma-algebra if and only if the partition into the set and
+      its complement has entropy zero for the map. Since the library defines the sigma-algebra as the one generated by these
+      sets, this is the first assertion of item (1) for the group of the integers.
+    checked: 2026-12-29
+
+lem:decreasing-sigma-algebras-modulo-null-sets:
+  - decl: [MeasureTheory.MemLp.tendsto_eLpNorm_condExp_iInf]
+    source: tauceti
+    match: partial
+    note: >-
+      This is item (2) in a more general form, for a finite measure, for functions with values in a Banach space, and for the
+      Lebesgue spaces with an arbitrary finite exponent. Item (1) on sets that are equal almost everywhere to sets in each of the
+      sigma-algebras is not there as a statement of its own.
+    checked: 2026-12-29
+
+def:natural-extension:
+  - decl: [TauCeti.naturalExtensionHistories, TauCeti.naturalExtensionForward, TauCeti.naturalExtensionProjection]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the space of histories, the invertible map on it, and the projection to the present, for a map of an arbitrary set. There is
+      no name for a natural extension in the sense of item (2). Its defining condition, that the past positions generate all measurable sets
+      up to null sets, occurs as a hypothesis of the theorems on uniqueness.
+    checked: 2026-12-29
+
+thm:natural-extension:
+  - decl: [TauCeti.standardBorelSpace_naturalExtensionSpace, TauCeti.naturalExtensionEquiv, TauCeti.existsUnique_naturalExtensionHistoryLaw,
+      TauCeti.iSup_naturalExtensionHistoryEvents, TauCeti.exists_isFactorMap_naturalExtension,
+      TauCeti.ae_eq_of_naturalExtensionProjection_comp, TauCeti.isIsomorphicModNull_naturalExtension,
+      TauCeti.isIsomorphicModNull_of_naturalExtension]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) is there in full. Of item (2) there are the existence and the uniqueness of the factor map and the direction that an extension
+      whose past generates all measurable sets is isomorphic modulo null sets to the space of histories. Of item (3) there is the
+      isomorphism of two such extensions, but not that it can be chosen over the given map and is then unique.
+    checked: 2026-12-29
+
+prop:invariants-of-the-natural-extension:
+  - decl: [TauCeti.measureEntropy_naturalExtension]
+    source: tauceti
+    match: partial
+    note: >-
+      This is item (2) for the space of histories. The approximation of sets, ergodicity, and mixing are not there.
+    checked: 2026-12-29
+
+ex:natural-extensions:
+  - decl: [TauCeti.measurePreserving_twoSidedPathHistory, TauCeti.naturalExtensionForward_twoSidedPathHistory,
+      TauCeti.measurePreserving_naturalExtensionOfEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations identify the two-sided shift with an invariant measure with the space of histories of the one-sided shift,
+      which is item (1). The third one is item (2), that an invertible map is its own natural extension. The space of histories of the
+      doubling map as a group is not there.
+    checked: 2026-12-29
+
+def:virtual-conjugacy:
+  - decl: [TauCeti.IsIsomorphicModNullSMul, TauCeti.IsIsomorphicModNullSMul.refl, TauCeti.IsIsomorphicModNullSMul.symm, TauCeti.IsIsomorphicModNullSMul.trans]
+    source: tauceti
+    match: related
+    note: >-
+      The code defines when two actions of one set or group on two measure spaces are isomorphic modulo null sets, and proves that this
+      relation is reflexive, symmetric, and transitive. This is the case H = K = G with the identity isomorphism. Subgroups of finite
+      index and isomorphisms between them do not occur in the code.
+    checked: 2026-12-29
+
+ex:binary-shift-and-its-square:
+  - decl: [TauCeti.measureEntropy_bernoulliShift_twoSided, TauCeti.measureEntropy_iterate, TauCeti.IsIsomorphicModNull.measureEntropy_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The code gives the entropy of the two-sided Bernoulli shift with a countable set of letters, the entropy of the powers of a map with
+      nonnegative exponents, and the invariance of the entropy under isomorphisms modulo null sets. From these it follows that the binary
+      shift and its square are not isomorphic, which is a part of item (1), and the entropies in item (2). The virtual conjugacy and the
+      other two items are not in the code.
+    checked: 2026-12-29
