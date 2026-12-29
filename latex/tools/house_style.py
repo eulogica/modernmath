@@ -100,6 +100,7 @@ NAMED = {
     "is McDuff": "a factor is McDuff",
     "weakly Lindelöf determined": "the name of a class of Banach spaces",
     "Eberlein and Corson compacta": "the names of two classes of compact spaces",
+    "Schrödinger and Dirac operators": "the names of two classes of differential operators",
     "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",
     "Low in the Borel hierarchy": "the adjective, which is also the surname of an author",
     "Bell state": "the name of each of four states of two qubits; the word after the name is also a verb",
