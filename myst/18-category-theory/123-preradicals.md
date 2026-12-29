@@ -170,7 +170,7 @@ For a preradical $r$ of $\mathcal A$ the following conditions are equivalent.
 
 % history
 
-The paper by Fernández-Alonso, Magaña, Sandoval-Miranda, and Santiago-Vargas extends the operations on preradicals of module categories to arbitrary abelian categories. It treats the product, the colon under the name of coproduct, and the duality of {prf:ref}`prop-duality-of-preradicals` (Section 3 of {cite}`FernandezAlonsoMaganaSandovalMirandaSantiagoVargas2025`).
+The paper by Fernández-Alonso, Magaña, Sandoval-Miranda, and Santiago-Vargas extends the operations on preradicals of module categories to arbitrary abelian categories. It treats the product, the colon under the name of coproduct, and the duality of {prf:ref}`prop-duality-of-preradicals` (Section 3 of {cite}`FernandezAlonsoMaganaSandovalMirandaSantiagoVargas2025`). It also shows that a join of idempotent preradicals is idempotent, and that a meet of radicals is a radical (Propositions 7.8 and 7.12 of {cite}`FernandezAlonsoMaganaSandovalMirandaSantiagoVargas2025`).
 
 % formalisation-note
 

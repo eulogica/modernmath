@@ -174,7 +174,7 @@ So a statement about a diagram in an abelian category that is indexed by a set c
 
 % history
 
-For the theorem on Grothendieck categories the Stacks Project refers to the work of Popescu and Gabriel. This page follows the proof given there, which goes back to a presentation by Kuhn (Tag 0F5R of {cite}`StacksProject`).
+For the theorem on Grothendieck categories the Stacks Project refers to the work of Popescu and Gabriel. This page follows the proof given there, which goes back to a presentation by Kuhn (Tag 0F5R of {cite}`StacksProject`). Beke uses the theorem to show that Grothendieck categories are the locally presentable abelian categories with exact filtered colimits (Proposition 3.10 of {cite}`Beke2000`).
 
 That a cocomplete abelian category with a small projective generator is a category of modules is an exercise in Freyd's book, which deduces Pontryagin's duality between discrete and compact abelian groups from it (Exercises 4-F and 4-G of {cite}`Freyd1964`). The theorem on full embeddings for projective generators is credited there to Mitchell, and the book ends with the theorem that every small abelian category has a full and exact embedding into a category of modules (Theorems 4.44 and 7.34 of {cite}`Freyd1964`). The proof in the book embeds the small category into the opposite of its category of left exact functors to abelian groups. By {prf:ref}`thm-ind-objects-of-an-abelian-category` this is the category of ind-objects that is used here.
 

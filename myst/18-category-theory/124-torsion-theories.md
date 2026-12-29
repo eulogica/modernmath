@@ -164,7 +164,7 @@ A Grothendieck category is well-powered and has small coproducts. By {prf:ref}`t
 
 % history
 
-Torsion theories in abelian categories were introduced by Dickson in 1966 as a generalisation of the torsion and torsion-free abelian groups. The characterisations of torsion classes by orthogonality and by closure properties are credited to that work (Theorem 2.2 of {cite}`TattarTreffinger2023`). Tattar transfers the basic results to quasi-abelian and to pre-abelian categories, with the correspondence to idempotent radicals (Section 2 of {cite}`Tattar2021`). The proofs on this page follow the same pattern. The connection with quotient categories is contained in the results of Gabriel on localising subcategories (Chapitre III, Sections 2 and 4 of {cite}`Gabriel1962`).
+Torsion theories in abelian categories were introduced by Dickson in 1966 as a generalisation of the torsion and torsion-free abelian groups. The characterisations of torsion classes by orthogonality and by closure properties are credited to that work (Theorem 2.2 of {cite}`TattarTreffinger2023`). Tattar transfers the basic results to quasi-abelian and to pre-abelian categories, with the correspondence to idempotent radicals (Section 2 of {cite}`Tattar2021`). The proofs on this page follow the same pattern. The connection with quotient categories is contained in the results of Gabriel on localising subcategories (Chapitre III, Sections 2 and 4 of {cite}`Gabriel1962`). Psaroudakis and Vitória state it for torsion theories, and use it to classify recollements of abelian categories (Sections 3 and 4 of {cite}`PsaroudakisVitoria2014`).
 
 % formalisation-note
 
