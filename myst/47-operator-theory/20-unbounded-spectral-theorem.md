@@ -225,7 +225,7 @@ by dominated convergence, because the integrand is at most $4t^2$. By {prf:ref}`
 
 (3) Let $SA\subseteq AS$. For $\lambda\in\mathbb{C}\setminus\mathbb{R}$ we have $S(\lambda-A)\subseteq(\lambda-A)S$, and so $R(\lambda,A)S=SR(\lambda,A)$. By the density that was shown in the previous proof, $S$ commutes with $g(A)$ for all $g\in C_0(\mathbb{R})$. If $B$ is open, then $1_B$ is the
 pointwise limit of functions in $C_0(\mathbb{R})$ with values in $[0,1]$. So $S$ commutes with $E(B)$ by {prf:ref}`thm-spectral-integral-rules`(2). The Borel sets $B$ for which $S$ commutes with $E(B)$ form a system that is closed under complements and
-under countable unions of pairwise disjoint sets. It contains the open sets, and the intersection of two open sets is open. So it contains all Borel sets.
+under countable unions of pairwise disjoint sets. It contains the open sets, and the intersection of two open sets is open. So it contains all Borel sets ({prf:ref}`thm-pi-lambda`).
 
 Now let $S$ commute with all $E(B)$, and let $x\in D(f(A))$. Then $\mu_{Sx}(B)=\|SE(B)x\|^2\leq\|S\|^2\mu_x(B)$ for every $B$. So $Sx\in D(f(A))$. Let $f_n$ be simple functions with $|f_n|\leq|f|$ and $f_n\to f$. Then
 $Sf(A)x=\lim_nSf_n(A)x=\lim_nf_n(A)Sx=f(A)Sx$. For $f(t)=t$ this is $SA\subseteq AS$.
@@ -392,7 +392,7 @@ Let $A$ be a self-adjoint operator on $H$. The following are equivalent:
 - (a) $R(\lambda,A)$ is compact for some $\lambda\in\rho(A)$;
 - (b) $R(\lambda,A)$ is compact for every $\lambda\in\rho(A)$;
 - (c) $\sigma_{ess}(A)=\emptyset$;
-- (d) $H$ has an orthonormal basis $(e_i)_{i\in I}$ with $Ae_i=\lambda_ie_i$ and real numbers $\lambda_i$ such that $\{i:|\lambda_i|\leq r\}$ is finite for every $r>0$.
+- (d) $H$ has an orthonormal basis $(e_j)_{j\in I}$ with $Ae_j=\lambda_je_j$ and real numbers $\lambda_j$ such that $\{j:|\lambda_j|\leq r\}$ is finite for every $r>0$.
 :::
 
 :::{prf:proof}
@@ -403,7 +403,7 @@ Let $A$ be a self-adjoint operator on $H$. The following are equivalent:
 (c)$\Rightarrow$(d): The spectrum consists of isolated points, and it is closed. So $\sigma(A)\cap[-r,r]$ is finite for every $r>0$, and $\sigma(A)$ is countable. Since $E_A(\mathbb{R}\setminus\sigma(A))=0$, the space $H$ is the Hilbert sum of the eigenspaces $E_A(\{\lambda\})H$ with $\lambda\in\sigma(A)$, and
 they have finite dimension. Orthonormal bases of these spaces form together the required basis.
 
-(d)$\Rightarrow$(a): We have $R(i,A)e_i=(i-\lambda_i)^{-1}e_i$ for all $i\in I$. For $r>0$ let $K_r$ be the operator of finite rank that agrees with $R(i,A)$ on the vectors $e_i$ with $|\lambda_i|\leq r$ and maps the others to $0$. Then $\|R(i,A)-K_r\|\leq1/r$. So $R(i,A)$ is compact.
+(d)$\Rightarrow$(a): We have $R(i,A)e_j=(i-\lambda_j)^{-1}e_j$ for all $j\in I$. For $r>0$ let $K_r$ be the operator of finite rank that agrees with $R(i,A)$ on the vectors $e_j$ with $|\lambda_j|\leq r$ and maps the others to $0$. Then $\|R(i,A)-K_r\|\leq1/r$. So $R(i,A)$ is compact.
 :::
 
 A self-adjoint operator $A$ is *bounded below* if there is $\gamma\in\mathbb{R}$ with $\langle Ax,x\rangle\geq\gamma\|x\|^2$ for all $x\in D(A)$. By {prf:ref}`prop-spectral-measure-spectrum`(5) this means that $\sigma(A)\subseteq[\gamma,\infty)$ for some $\gamma$.
@@ -470,15 +470,20 @@ momentum and $\frac12P^2$ the kinetic energy of a particle of mass $1$ on a line
 % history
 
 The spectral theorem for bounded self-adjoint operators goes back to Hilbert's work of 1906 on
-quadratic forms in infinitely many variables. Its history is described in the entry on the
-spectral theorem for normal operators. Unbounded operators with their adjoints, the difference
-between symmetric and self-adjoint operators, and the spectral theorem for the latter are due to
-von Neumann {cite:p}`vonNeumann1929Operators`. The operators of quantum mechanics are of this
-kind. Stone obtained similar results at the same time, and his book {cite:p}`Stone1932` made the
-theory widely known. The historical note of Bourbaki {cite:p}`Bourbaki2023Spectral` describes this
-development, and mentions that Halmos put the emphasis on multiplication operators. According to
-the same note, Weyl showed in 1909 that the essential spectra of two bounded quadratic forms agree
-if their difference is compact.
+quadratic forms in infinitely many variables. Its history is described on
+[](#sec-spectral-theorem). Von Neumann's paper of 1929 extended the theorem to unbounded
+self-adjoint operators, and the operators of quantum mechanics are of this kind. The paper credits
+E. Schmidt with the notion of a self-adjoint operator, and with the insight that exactly these
+operators among the symmetric ones have a spectral measure (p. 62 of
+{cite}`vonNeumann1929Operators`). Stone obtained similar results at the same time, and his book
+{cite:p}`Stone1932` made the theory widely known. The historical note of Bourbaki
+{cite:p}`Bourbaki2023Spectral` describes this development and the earlier work on unbounded
+operators, above all that of Carleman of 1923, and mentions that Halmos put the emphasis on
+multiplication operators. According to the same note, Weyl showed in 1909 that the essential
+spectra of two bounded quadratic forms agree if their difference is compact. According to the
+notes of Schmüdgen, the min-max principle was first stated by Fischer for spaces of finite
+dimension, and Courant and Weyl discovered its use in applications (Section 12.5 of
+{cite}`Schmudgen2012`).
 
 The criterion for self-adjointness, the multiplication form, and the bounded functions of $A$ are
 in Chapter VIII of Reed and Simon {cite:p}`ReedSimon1980`. Our presentation of the integrals and

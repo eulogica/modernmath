@@ -12,6 +12,7 @@ This page contains the following statements.
 * {prf:ref}`lem-dyadic-contour`: Cauchy's theorem and Cauchy's formula for these contours.
 * {prf:ref}`def-holomorphic-functional-calculus`: the element $f(a)$.
 * {prf:ref}`thm-holomorphic-functional-calculus`: the map $f\mapsto f(a)$ is a continuous homomorphism.
+* {prf:ref}`def-holomorphic-germs`: germs of holomorphic functions at a compact set.
 * {prf:ref}`thm-holomorphic-calculus-uniqueness`: it is the only one that maps the function $z$ to $a$.
 * {prf:ref}`prop-holomorphic-calculus-contours`: circles and other contours.
 * {prf:ref}`thm-holomorphic-spectral-mapping`: the spectral mapping theorem, also for the parts of the spectrum of an operator.
@@ -62,8 +63,8 @@ Let $K\subseteq U\subseteq\mathbb{C}$, where $K$ is compact and $U$ is open, and
    $$
 1. Let $S_n(K)\subseteq U$, and let $g\colon U\setminus K\to E$ be holomorphic. Then
    $\int_{\Gamma_m(K)}g(z)\,dz=\int_{\Gamma_n(K)}g(z)\,dz$ for all $m\geq n$.
-1. Let $Q$ be a closed square whose corners have integral real and imaginary parts, let $K$ be contained in the interior of $Q$, and let
-   $g\colon\mathbb{C}\setminus K\to E$ be holomorphic. Then $\int_{\Gamma_n(K)}g(z)\,dz=\int_{\partial Q}g(z)\,dz$ for all $n\geq0$.
+1. Let $Q$ be a closed square with sides parallel to the axes whose corners have integral real and imaginary parts, let $K$ be contained in
+   the interior of $Q$, and let $g\colon\mathbb{C}\setminus K\to E$ be holomorphic. Then $\int_{\Gamma_n(K)}g(z)\,dz=\int_{\partial Q}g(z)\,dz$ for all $n\geq0$.
 :::
 
 :::{prf:proof}
@@ -182,9 +183,17 @@ Indeed the integrand has a primitive on $\mathbb{C}\setminus\{0\}$ if $k\neq m$.
 functions $1$ and $z$. The claim on polynomials follows. Finally $q\cdot(1/q)=1$ gives $q(a)(1/q)(a)=1$.
 :::
 
+:::{prf:definition} Germs of holomorphic functions
+:label: def-holomorphic-germs
+
 Let $K\subseteq\mathbb{C}$ be compact. We consider the functions that are holomorphic on an open set containing $K$, and we identify two of them
 if they agree on a neighbourhood of $K$. Sums and products are defined, and we get an algebra $\mathcal{O}(K)$ with unit, the algebra of the
 *germs* of holomorphic functions at $K$. If $\sigma(a)\subseteq K$, then $f(a)$ is defined for $f\in\mathcal{O}(K)$.
+
+Let $L$ be a subset of $K$ that is open and closed in $K$. Then $L$ and $K\setminus L$ are compact, so there are disjoint open sets $U_1\supseteq L$
+and $U_2\supseteq K\setminus L$. We write $1_L\in\mathcal{O}(K)$ for the germ of the function that is $1$ on $U_1$ and $0$ on $U_2$. It does not depend
+on the choice of the two sets.
+:::
 
 :::{prf:theorem} Uniqueness
 :label: thm-holomorphic-calculus-uniqueness
@@ -361,7 +370,8 @@ $\operatorname{Log}z_0$, and so it tends to $1/z_0$ as $z\to z_0$.
 
 1. Let $0$ lie in the unbounded component of $\mathbb{C}\setminus\sigma(a)$. Then there is $b\in A$ with $\exp(b)=a$ that commutes with every
    element that commutes with $a$. So for every $n\geq1$ the element $c=\exp(b/n)$ satisfies $c^n=a$.
-1. Let $\sigma(a)\cap(-\infty,0]=\emptyset$. Then $b=\operatorname{Log}(a)$ is the only element of $A$ with $\exp(b)=a$ and
+1. Let $\sigma(a)\cap(-\infty,0]=\emptyset$, and let $\operatorname{Log}$ be the principal logarithm on $\mathbb{C}\setminus(-\infty,0]$, that is,
+   $e^{\operatorname{Log}z}=z$ and $|\operatorname{Im}\operatorname{Log}z|<\pi$. Then $b=\operatorname{Log}(a)$ is the only element of $A$ with $\exp(b)=a$ and
    $\sigma(b)\subseteq\{z:|\operatorname{Im}z|<\pi\}$. If $\sigma(a)\subseteq(0,\infty)$, then for every $n\geq1$ there is exactly one $c\in A$ with $c^n=a$ and
    $\sigma(c)\subseteq(0,\infty)$.
 :::
@@ -399,14 +409,11 @@ $\exp(nd)=\exp(d)^n=a$. So $nd=b$, and $c'=\exp(d)=c$.
 (sec-hfc-decomposition)=
 ## Decomposition along the spectrum
 
-Let $K$ be a subset of $\sigma(a)$ that is open and closed in $\sigma(a)$. Then $K$ and $\sigma(a)\setminus K$ are compact, so there are disjoint open sets
-$U_1\supseteq K$ and $U_2\supseteq\sigma(a)\setminus K$. Let $1_K\in\mathcal{O}(\sigma(a))$ be the germ of the function that is $1$ on $U_1$ and $0$ on
-$U_2$. It does not depend on the choice of the two sets.
-
 :::{prf:theorem} Riesz idempotents
 :label: thm-riesz-idempotents
 
-For a subset $K$ of $\sigma(a)$ that is open and closed in $\sigma(a)$ let $e_K=1_K(a)$.
+For a subset $K$ of $\sigma(a)$ that is open and closed in $\sigma(a)$ let $e_K=1_K(a)$, with the germ $1_K\in\mathcal{O}(\sigma(a))$ of
+{prf:ref}`def-holomorphic-germs`.
 
 1. The element $e_K$ is idempotent, and it commutes with every element of $A$ that commutes with $a$. We have $e_{\sigma(a)}=1$,
    $e_{K\cap L}=e_Ke_L$, and $e_{K\cup L}=e_K+e_L-e_Ke_L$ for all such sets $K$ and $L$.
@@ -427,8 +434,8 @@ $K\neq\emptyset$, and then $e_K\neq0$. If $e_K=e_L$, then $e_{K\setminus L}=e_K(
 consists of the sides of $\Gamma_n(K)$ and of those of $\Gamma_n(L)$. For large $n$ we also have $1_K=1$ on $S_n(K)$ and $1_K=0$ on $S_n(L)$. So the integral that defines $1_K(a)$ is the
 integral of $R_a$ over $\Gamma_n(K)$. The second claim is {prf:ref}`prop-holomorphic-calculus-contours`(2) for the constant function $1$.
 
-(4) The set $eAe=\{x\in A:ex=xe=x\}$ for $e=e_K$ is a closed subalgebra with unit $e$. Let $\lambda\in\mathbb{C}\setminus K$. We can choose the set $U_1$ so that it does not contain
-$\lambda$. Let $h$ be the function that is $1/(\lambda-z)$ on $U_1$ and $0$ on $U_2$. Then $h\cdot1_K=h$ and $h\cdot(\lambda-z)=1_K$. So $h(a)\in eAe$, and
+(4) The set $eAe=\{x\in A:ex=xe=x\}$ for $e=e_K$ is a closed subalgebra with unit $e$. Let $\lambda\in\mathbb{C}\setminus K$. There are disjoint open sets
+$U_1\supseteq K$ and $U_2\supseteq\sigma(a)\setminus K$ with $\lambda\notin U_1$. Let $h$ be the function that is $1/(\lambda-z)$ on $U_1$ and $0$ on $U_2$. Then $h\cdot1_K=h$ and $h\cdot(\lambda-z)=1_K$. So $h(a)\in eAe$, and
 $h(a)$ is the inverse of $\lambda e-ae$ in $eAe$. Hence the spectrum of $ae$ in $eAe$ is contained in $K$.
 
 Conversely, suppose that $\lambda\in K$ and that $\lambda e-ae$ has an inverse $x$ in $eAe$. Let $e'=1-e=e_{\sigma(a)\setminus K}$. If $e'\neq0$, then by what we have proved $\lambda e'-ae'$ has an inverse
@@ -562,13 +569,15 @@ homomorphism. He notes that for finite matrices these projections were introduce
 1879 (p. 238 and Theorem 9 of {cite}`Lorch1942`).
 
 The textbooks define $f(a)$ by curves with winding number $1$ around the points of the spectrum,
-and they use the general form of Cauchy's theorem and Runge's theorem (Chapter 10 of
-{cite}`Rudin1991`; Section VII.4 of {cite}`Conway1990`; Section 6.4 of {cite}`Davidson2025`). This
-page uses the sides of small squares, so that Cauchy's theorem for rectangles is sufficient, and
-it proves the uniqueness theorem with Riemann sums. Conway treats the isolated points of the
-spectrum (Section VII.6 of {cite}`Conway1990`). In his book the agreement with the continuous
-functional calculus is part of the theorem on normal elements (Section VIII.2 of
-{cite}`Conway1990`).
+and they use the general form of Cauchy's theorem (Section 6.4 of {cite}`Davidson2025`). Rudin and
+Conway also use Runge's theorem (Chapter 10 of {cite}`Rudin1991`; Section VII.4 of
+{cite}`Conway1990`). This page uses the sides of small squares, so that Cauchy's theorem for
+rectangles is sufficient, and it proves the uniqueness theorem with Riemann sums. No source was
+read for {prf:ref}`def-dyadic-contour`, {prf:ref}`lem-dyadic-contour`, and
+{prf:ref}`prop-holomorphic-calculus-contours`, which were written for this page. Conway treats the
+isolated points of the spectrum (Section VII.6 of {cite}`Conway1990`). In his book the agreement
+with the continuous functional calculus is part of the theorem on normal elements (Section VIII.2
+of {cite}`Conway1990`).
 
 % formalisation-note
 

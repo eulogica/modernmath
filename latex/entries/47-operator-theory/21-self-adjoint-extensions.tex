@@ -178,7 +178,7 @@ The function $t\mapsto(t-i)/(t+i)$ maps the real line bijectively onto the unit 
 
 \begin{theorem}[Cayley transform]\label{thm:cayley-transform}
 \uses{def:unbounded-self-adjoint,def:closed-operator}
-\source{\cite[Theorem~13.5 and Corollaries~13.6 and~13.7]{Schmudgen2012}, \cite[Theorems~8.2--8.4]{Weidmann1980}, \cite[Theorem~13.19]{Rudin1991}}
+\source{\cite[Theorem~13.5 and Corollaries~13.6 and~13.7]{Schmudgen2012}, \cite[Theorems~8.2--8.5]{Weidmann1980}, \cite[Theorem~13.19]{Rudin1991}}
 \begin{enumerate}
 \item Let $T$ be a symmetric operator on $H$. There is exactly one linear map $U_T$ from the range of $T+i$ onto the range of $T-i$ with
   \[
@@ -298,7 +298,7 @@ By Proposition~\ref{prop:deficiency-indices-constant}(3) a symmetric operator th
 
 \begin{theorem}[Friedrichs extension]\label{thm:friedrichs-extension}
 \uses{def:essentially-self-adjoint}
-\source{\cite[Theorem~10.17]{Schmudgen2012}, \cite[Theorem~5.38]{Weidmann1980} (for the existence and the lower bound)}
+\source{\cite[Theorem~10.17]{Schmudgen2012}, \cite[Theorem~5.38]{Weidmann1980} (for the existence, the lower bound, and the uniqueness)}
 Let $T$ be a symmetric operator on $H$, and let $\gamma\in\mathbb{R}$ with $\langle Tx,x\rangle\geq\gamma\|x\|^2$ for all $x\in D(T)$. Let $Q$ be the set of all $x\in H$ for which there are $x_n\in D(T)$ with $x_n\to x$ and $\langle T(x_n-x_m),x_n-x_m\rangle\to0$ for $n,m\to\infty$. Then the restriction $T_F$ of $T^*$ to $D(T^*)\cap Q$ is a self-adjoint extension of $T$, and $\langle T_Fx,x\rangle\geq\gamma\|x\|^2$ for all
 $x\in D(T_F)$. It is the only self-adjoint extension of $T$ whose domain is contained in $Q$.
 \end{theorem}
@@ -329,7 +329,7 @@ $A'\subseteq T_F$, and $A'=T_F$ by Proposition~\ref{prop:essentially-self-adjoin
 \subsection{Examples}\label{sec:sae-examples}
 
 \begin{example}[Momentum on an interval]\label{ex:momentum-interval}
-\uses{thm:von-neumann-extensions,ex:parts-spectrum-differentiation}
+\uses{thm:von-neumann-extensions,ex:parts-spectrum-differentiation,thm:spectrum-symmetric-operators,prop:essentially-self-adjoint}
 \source{\cite[Examples~1.4, 1.5, 3.2, and~13.1]{Schmudgen2012}}
 On $H=L^2([0,1])$ let $W$ be the space of the absolutely continuous functions $u$ with $u'\in L^2([0,1])$, and let $Tu=-iu'$ with the domain $\{u\in W:u(0)=u(1)=0\}$. This operator is closed (Example~\ref{ex:parts-spectrum-differentiation}) and densely defined. For $u,w\in W$ integration by parts gives
 \[
@@ -351,7 +351,7 @@ self-adjoint, there is $w\in D(A)\setminus D(T)$. By (B) we have $|w(1)|=|w(0)|$
 \end{example}
 
 \begin{example}[Momentum on a half-line]\label{ex:momentum-half-line}
-\uses{thm:von-neumann-extensions,thm:spectrum-symmetric-operators,thm:sobolev-one-variable}
+\uses{thm:von-neumann-extensions,thm:spectrum-symmetric-operators,thm:sobolev-one-variable,ex:momentum-operator-line}
 \source{\cite[Examples~1.6, 2.5, and~3.2]{Schmudgen2012}}
 On $H=L^2((0,\infty))$ let $Tu=-iu'$ with the domain $\{u\in W^{1,2}((0,\infty)):u(0)=0\}$. By Theorem~\ref{thm:sobolev-one-variable} the functions in $W^{1,2}((0,\infty))$ are continuous on $[0,\infty)$ and absolutely continuous on compact intervals, and $u\mapsto u(0)$ is continuous for the norm of $W^{1,2}$. So $T$ is closed. If $u,w\in W^{1,2}((0,\infty))$, then
 $u\overline w$ and $(u\overline w)'=u'\overline w+u\overline{w'}$ are integrable. So $u\overline w$ has a limit at $\infty$, which is $0$, and
@@ -361,12 +361,12 @@ $u\overline w$ and $(u\overline w)'=u'\overline w+u\overline{w'}$ are integrable
 Hence $T$ is symmetric, and its adjoint extends $w\mapsto-iw'$ on $W^{1,2}((0,\infty))$. Conversely, if $w\in D(T^*)$ and $z=T^*w$, then $\langle-i\varphi',w\rangle=\langle\varphi,z\rangle$ for all smooth functions $\varphi$ with compact support in $(0,\infty)$. This means that $iz$ is the weak derivative of $w$. So $w\in W^{1,2}((0,\infty))$ and $T^*w=-iw'$.
 
 The solutions $ce^{i\lambda x}$ of $-iw'=\lambda w$ belong to $L^2((0,\infty))$ for $\operatorname{Im}\lambda>0$, and for $\operatorname{Im}\lambda<0$ only if $c=0$. So $n_+(T)=1$ and $n_-(T)=0$. By Theorems~\ref{thm:von-neumann-extensions} and~\ref{thm:spectrum-symmetric-operators} the operator $T$ has no self-adjoint extension, it has no symmetric extension other than $T$, and
-$\sigma(T)=\{\lambda:\operatorname{Im}\lambda\leq0\}$. So there is no self-adjoint momentum operator for a particle on a half-line. On the whole line there is exactly one (Example~\ref{ex:momentum-operator-line}).
+$\sigma(T)=\{\lambda:\operatorname{Im}\lambda\leq0\}$. So there is no self-adjoint momentum operator for a particle on a half-line. On the whole line $-i\,d/dx$ is self-adjoint with the domain $W^{1,2}(\mathbb{R})$ (Example~\ref{ex:momentum-operator-line}).
 \end{example}
 
 \begin{example}[Second derivative on a half-line]\label{ex:second-derivative-half-line}
-\uses{thm:von-neumann-extensions,thm:friedrichs-extension,ex:momentum-half-line,ex:momentum-operator-line}
-\origin{the extensions with a boundary condition at $0$ are a standard example; the proof is written for this page}
+\uses{thm:von-neumann-extensions,thm:friedrichs-extension,thm:double-adjoint,prop:essentially-self-adjoint,ex:momentum-half-line,ex:momentum-operator-line}
+\source{\cite[Examples~14.7 and~14.9]{Schmudgen2012} (with boundary triplets)}
 On $H=L^2((0,\infty))$ let $W^{2,2}$ be the space of the functions $u$ with $u,u',u''\in L^2((0,\infty))$. Let $Tu=-u''$ with the domain $\{u\in W^{2,2}:u(0)=u'(0)=0\}$. By formula (H) of Example~\ref{ex:momentum-half-line}, for $u,w\in W^{2,2}$
 \[
 \langle-u'',w\rangle-\langle u,-w''\rangle=u'(0)\overline{w(0)}-u(0)\overline{w'(0)}.\tag{S}
@@ -392,11 +392,11 @@ eigenvector of $A_\alpha$ for the eigenvalue $-\kappa^2<0$. So a self-adjoint ex
 
 \history
 
-Von Neumann \cite{vonNeumann1929Operators} introduced the transform $U_T$, which is named after Cayley, and the deficiency indices (\emph{Defektindizes}). He proved that the extensions correspond to isometries between the deficiency subspaces, and he called self-adjoint operators hypermaximal, since a symmetric operator can be maximal without being
+Von Neumann \cite{vonNeumann1929Operators} introduced the transform $U_T$, which is named after Cayley, and the deficiency indices (\emph{Defektindizes}). He proved that the extensions correspond to isometries between the deficiency subspaces, and he called self-adjoint operators hypermaximal, a notion that he credits to E.~Schmidt. A symmetric operator can be maximal without being
 self-adjoint, as the momentum on a half-line shows. In the paper \cite{vonNeumann1932Adjungierte} he described adjoints by means of graphs, as in the proof of Theorem~\ref{thm:double-adjoint}.
 
 According to the notes of Schm\"udgen \cite{Schmudgen2012}, von Neumann conjectured that an operator that is bounded below has a self-adjoint extension with the same lower bound, and proofs were given by Stone in his book \cite{Stone1932} and by Friedrichs. The other proofs follow Schm\"udgen and
-Weidmann \cite{Weidmann1980}, and the theorem on the four possible spectra is in the book of Conway \cite{Conway1990}. The Cayley transform is also treated by Rudin \cite{Rudin1991}, and Reed and Simon \cite{ReedSimon1980} explain essential self-adjointness.
+Weidmann \cite{Weidmann1980}, except the one for the second derivative on a half-line, which was written for this page: Schm\"udgen obtains the extensions from the general theory of boundary triplets \cite[Section~14.4]{Schmudgen2012}. The the theorem on the four possible spectra is in the book of Conway \cite{Conway1990}. The Cayley transform is also treated by Rudin \cite{Rudin1991}, and Reed and Simon \cite{ReedSimon1980} explain essential self-adjointness.
 
 % formalisation-note
 

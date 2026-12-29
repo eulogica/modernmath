@@ -16440,3 +16440,4 @@ K09W cor:energy-functional-semilinear
 K09X ex:critical-growth-functional
 K09Y prop:bounded-transform
 K09Z cor:essentially-self-adjoint-real-point
+K0A0 def:holomorphic-germs

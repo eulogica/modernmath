@@ -14,7 +14,7 @@ This page contains the following statements.
 * {prf:ref}`thm-superposition-growth-necessary`: the growth condition is necessary if the measure has no atoms.
 * {prf:ref}`ex-superposition-atoms`: measures with atoms.
 * {prf:ref}`thm-superposition-differentiability`: continuous differentiability from $L^p$ to $L^q$ for $q<p$.
-* {prf:ref}`thm-superposition-affine`: for $q\geq p$ only affine functions $f(x,\cdot)$ give differentiable operators.
+* {prf:ref}`thm-superposition-affine`: for $q\geq p$ and measures without atoms only affine functions $f(x,\cdot)$ give differentiable operators.
 * {prf:ref}`ex-superposition-sine`: the sine.
 * {prf:ref}`prop-superposition-continuous-functions`: spaces of continuous functions.
 * {prf:ref}`thm-superposition-sobolev`: Sobolev spaces.
@@ -73,7 +73,7 @@ By (1) the operator $N_f$ acts on classes of measurable functions that are equal
 Let $1\leq p,q<\infty$, let $a\in L^q$ and $b\geq0$, and let $f$ be a Carathéodory function with
 
 $$
-|f(x,s)|\leq a(x)+b\,|s|^{p/q}\qquad\text{for almost every }x\in X\text{ and all }s\in\mathbb{R}.\tag{G}
+|f(x,s)|\leq a(x)+b\,|s|^{p/q}\qquad\text{for almost every }x\in X\text{ and all }s\in\mathbb{R}.
 $$
 
 Then $N_f$ maps $L^p$ into $L^q$, with $\|N_f(u)\|_q\leq\|a\|_q+b\,\|u\|_p^{p/q}$, and $N_f\colon L^p\to L^q$ is continuous.
@@ -109,7 +109,7 @@ $\|N_f(u_n)\|_q^q=\int g_n^q\,d\mu\to0$ by dominated convergence, a contradictio
 :::{prf:theorem} Necessity of the growth condition
 :label: thm-superposition-growth-necessary
 
-Let $\mu$ be atomless and $1\leq p,q<\infty$. Let $f$ be a Carathéodory function with $N_f(u)\in L^q$ for every $u\in L^p$. Then there are $a\in L^q$ and $b\geq0$ such that (G) holds. In particular $N_f$ maps bounded subsets of $L^p$ to bounded subsets of $L^q$.
+Let $\mu$ be atomless and $1\leq p,q<\infty$. Let $f$ be a Carathéodory function with $N_f(u)\in L^q$ for every $u\in L^p$. Then there are $a\in L^q$ and $b\geq0$ such that $|f(x,s)|\leq a(x)+b\,|s|^{p/q}$ for almost every $x$ and all $s$. In particular $N_f$ maps bounded subsets of $L^p$ to bounded subsets of $L^q$.
 :::
 
 :::{prf:proof}
@@ -141,14 +141,14 @@ $$
 $$
 
 The functions $a_k1_{X_k}$ increase to $a_\infty(x)=\sup_i\bigl(g(x,r_i)-c\,|r_i|^p\bigr)$. So $\int a_\infty\,d\mu\leq M$ by monotone convergence ({prf:ref}`thm-integral-monotone-convergence`), and $a_\infty$ is finite almost everywhere. Since $g(x,\cdot)$ is continuous, $g(x,s)\leq a_\infty(x)+c\,|s|^p$ for all $s\in\mathbb{R}$. As $q\geq1$, this gives $|f(x,s)|\leq a_\infty(x)^{1/q}+c^{1/q}|s|^{p/q}$, which
-is (G) with $a=a_\infty^{1/q}\in L^q$ and $b=c^{1/q}$. The last claim is the estimate in {prf:ref}`thm-superposition-continuity`.
+is the claim with $a=a_\infty^{1/q}\in L^q$ and $b=c^{1/q}$. The last claim is the estimate in {prf:ref}`thm-superposition-continuity`.
 :::
 
 :::{prf:example} Measures with atoms
 :label: ex-superposition-atoms
 
 Let $\mu$ be the counting measure on $\mathbb{N}=\{1,2,\dots\}$, and let $f(n,s)=n\max(|s|-1,0)$. If $u\in\ell^p$, then $|u(n)|\leq1$ for all but finitely many $n$, so $N_f(u)$ has only finitely many values different from $0$. Hence $N_f$ maps $\ell^p$ into $\ell^q$ for all $1\leq p,q<\infty$, and it is continuous by {prf:ref}`thm-superposition-automatic-continuity`. But the
-function $u_n=2\cdot1_{\{n\}}$ satisfies $\|u_n\|_p=2$ and $\|N_f(u_n)\|_q=n$. So $N_f$ is not bounded on the ball of radius $2$, and there are no $a$ and $b$ as in (G).
+function $u_n=2\cdot1_{\{n\}}$ satisfies $\|u_n\|_p=2$ and $\|N_f(u_n)\|_q=n$. So $N_f$ is not bounded on the ball of radius $2$, and there are no $a$ and $b$ as in {prf:ref}`thm-superposition-growth-necessary`.
 :::
 
 (sec-spo-differentiability)=
@@ -195,7 +195,7 @@ $$
 For $u=0$ this shows that $N_f(h)\in L^q$ for every $h\in L^p$, since $f(\cdot,0)$ and $f_s(x,0)h$ belong to $L^q$. For every $u$ we have $S(u,h)\to0$ as $h\to0$ in $L^p$, because $N_{f_s}$ is continuous at $u$. So $N_f$ is differentiable at $u$ with the derivative $M(N_{f_s}(u))$. The derivative is a continuous function of $u$, as the composition of the continuous map $N_{f_s}$ and the operator $M$.
 :::
 
-For $q\geq p$ there is no such theorem, however smooth and bounded $f$ is.
+For $q\geq p$ and measures without atoms there is no such theorem, however smooth and bounded $f$ is.
 
 :::{prf:theorem} Differentiability forces affine functions
 :label: thm-superposition-affine
@@ -277,7 +277,7 @@ Let $\Omega\subseteq\mathbb{R}^n$ be open and $1\leq p<\infty$. Let $g\colon\mat
 :::{prf:proof}
 Let $|g'|\leq L$.
 
-(1) The formula for the gradient is the chain rule ({prf:ref}`lem-weak-chain-rule`). Since $|g(u)|\leq|g(0)|+L|u|$ and $|g'(u)\nabla u|\leq L|\nabla u|$, both functions belong to $L^p$.
+(1) This is a case of {prf:ref}`thm-piecewise-chain-rule`, with the empty set as the set of the exceptional points.
 
 (2) Let $u_k\to u$ in $W^{1,p}(\Omega)$. Then $\|g(u_k)-g(u)\|_p\leq L\|u_k-u\|_p\to0$. Moreover
 
@@ -374,13 +374,12 @@ continuous for the weak convergence.
 (sec-spo-sobolev-functionals)=
 ## Functionals on Sobolev spaces
 
-Let $\Omega\subseteq\mathbb{R}^n$ be a non-empty bounded open set with Lebesgue measure. On $H^1_0(\Omega)$ ({prf:ref}`def-sobolev-zero-boundary`) functionals that are far from convex can be weakly continuous, because the inclusion into $L^p(\Omega)$ is compact for small $p$. We put $2^*=\frac{2n}{n-2}$ if $n\geq3$, as in {prf:ref}`def-sobolev-conjugate-exponent`, and
-$2^*=\infty$ if $n\leq2$.
+On the space $H^1_0(\Omega)$ of a bounded open set $\Omega\subseteq\mathbb{R}^n$ ({prf:ref}`def-sobolev-zero-boundary`) functionals that are far from convex can be weakly continuous, because the inclusion into $L^p(\Omega)$ is compact for small $p$. The bound for $p$ is the critical exponent $2^*$ of {prf:ref}`def-sobolev-conjugate-exponent`.
 
 :::{prf:theorem} Subcritical growth
 :label: thm-integral-functionals-subcritical
 
-Let $1<p<2^*$, and let $f$ be a Carathéodory function on $\Omega\times\mathbb{R}$ with (H), where $a\in L^{p'}(\Omega)$ and $b\geq0$. Let $F(x,s)=\int_0^sf(x,t)\,dt$, and let $\Phi(u)=\int_\Omega F(x,u)\,dx$ for $u\in H^1_0(\Omega)$.
+Let $\Omega\subseteq\mathbb{R}^n$ be a non-empty bounded open set. Let $2^*=\frac{2n}{n-2}$ if $n\geq3$, and $2^*=\infty$ if $n\leq2$. Let $1<p<2^*$, and let $f$ be a Carathéodory function on $\Omega\times\mathbb{R}$ with $|f(x,s)|\leq a(x)+b\,|s|^{p-1}$ for almost every $x\in\Omega$ and all $s\in\mathbb{R}$, where $a\in L^{p'}(\Omega)$ and $b\geq0$. Let $F(x,s)=\int_0^sf(x,t)\,dt$, and let $\Phi(u)=\int_\Omega F(x,u)\,dx$ for $u\in H^1_0(\Omega)$.
 
 1. The functional $\Phi$ is defined and continuously differentiable on $H^1_0(\Omega)$, and $D\Phi(u)v=\int_\Omega f(x,u)\,v\,dx$.
 1. If $u_k\rightharpoonup u$ in $H^1_0(\Omega)$, then $\Phi(u_k)\to\Phi(u)$, and $D\Phi(u_k)\to D\Phi(u)$ in the norm of $H^{-1}(\Omega)$.
@@ -401,7 +400,7 @@ $\|D\Phi(u_k)-D\Phi(u)\|\leq\|\iota\|\,\|N_f(u_k)-N_f(u)\|_{p'}$ by Hölder's in
 :::{prf:corollary} Energy functional of a semilinear equation
 :label: cor-energy-functional-semilinear
 
-Let $p$, $f$, and $\Phi$ be as in {prf:ref}`thm-integral-functionals-subcritical`, and let
+Let $\Omega\subseteq\mathbb{R}^n$ be a non-empty bounded open set, let $p$, $f$, and $F$ be as in {prf:ref}`thm-integral-functionals-subcritical`, and let
 
 $$
 J(u)=\frac12\int_\Omega|\nabla u|^2\,dx-\int_\Omega F(x,u)\,dx\qquad\text{for }u\in H^1_0(\Omega).
@@ -435,7 +434,7 @@ For example, let $n\leq3$ and $h\in L^{4/3}(\Omega)$. The equation $-\Delta u=h-
 :::{prf:example} The critical exponent
 :label: ex-critical-growth-functional
 
-Let $n\geq3$, $p=2^*$, and $f(x,s)=|s|^{p-2}s$. The inclusion of $H^1_0(\Omega)$ in $L^p(\Omega)$ is bounded ({prf:ref}`cor-sobolev-embeddings`(2)). So the functional $\Phi(u)=\frac1p\int_\Omega|u|^p\,dx$ on $H^1_0(\Omega)$ is still continuously differentiable, with $D\Phi(u)v=\int_\Omega|u|^{p-2}uv\,dx$, by the proof of
+Let $\Omega\subseteq\mathbb{R}^n$ be a non-empty bounded open set, where $n\geq3$, let $p=2^*=\frac{2n}{n-2}$, and let $f(x,s)=|s|^{p-2}s$. The inclusion of $H^1_0(\Omega)$ in $L^p(\Omega)$ is bounded ({prf:ref}`cor-sobolev-embeddings`(2)). So the functional $\Phi(u)=\frac1p\int_\Omega|u|^p\,dx$ on $H^1_0(\Omega)$ is still continuously differentiable, with $D\Phi(u)v=\int_\Omega|u|^{p-2}uv\,dx$, by the proof of
 {prf:ref}`thm-integral-functionals-subcritical`(1). But (2) and (3) of that theorem fail.
 
 Let $x_0\in\Omega$, and let $\varphi\neq0$ be a function in $C_c^\infty(\mathbb{R}^n)$ that vanishes outside the unit ball. For large $k$ the functions $u_k(x)=k^{(n-2)/2}\varphi(k(x-x_0))$ belong to $H^1_0(\Omega)$. The substitution $y=k(x-x_0)$ gives
@@ -453,10 +452,10 @@ $|D\Phi(u_k)v|\leq\sup|v|\int_\Omega|u_k|^{p-1}\,dx\to0$, so $\ell=0$. But then 
 
 % history
 
-The operators are named after Nemytskii. Ekeland (p. 337 of {cite}`Ekeland1974`) quotes the
-continuity theorem from a book of Krasnoselskii on topological methods for non-linear integral
-equations. Ambrosetti and Arcoya {cite:p}`AmbrosettiArcoya2011` state the theorems on continuity
-and differentiability for bounded domains, and also that a superposition operator from $L^p$ to
+Superposition operators are also called Nemytskii operators, for example by Ambrosetti and Arcoya
+(Section 1.2.2 of {cite}`AmbrosettiArcoya2011`). Ekeland (p. 337 of {cite}`Ekeland1974`) quotes
+the continuity theorem from a book of Krasnoselskii on topological methods for non-linear integral
+equations. Ambrosetti and Arcoya state the theorems on continuity and differentiability for bounded domains, and also that a superposition operator from $L^p$ to
 $L^q$ is always continuous and that differentiability on $L^2$ forces affine functions. Väth
 {cite:p}`Vath2006` sketches a proof of the automatic continuity for ideal spaces, a class of
 spaces of measurable functions that contains the Lebesgue spaces. Marcus and Mizel
@@ -467,6 +466,12 @@ Barbu {cite:p}`Barbu2010` treats functionals $\int g(x,u)\,dx$ whose integrands 
 have the value $\infty$, and determines their subdifferentials. Semilinear elliptic equations are
 studied by means of the energy functional in the books of Ambrosetti and Arcoya and of Quittner
 and Souplet {cite:p}`QuittnerSouplet2019`.
+
+No source was read for {prf:ref}`thm-superposition-growth-necessary`, for
+{prf:ref}`thm-integral-functionals-lp`, for the necessity of convexity in
+{prf:ref}`thm-integral-functionals-convexity`, and for {prf:ref}`ex-superposition-atoms`,
+{prf:ref}`ex-superposition-sine`, and {prf:ref}`ex-critical-growth-functional`. Their proofs were
+written for this page, and so was the proof of {prf:ref}`cor-energy-functional-semilinear`.
 
 % formalisation-note
 

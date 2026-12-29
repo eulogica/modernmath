@@ -384,7 +384,7 @@ $$
 Hence $T$ is symmetric, and its adjoint extends $w\mapsto-iw'$ on $W^{1,2}((0,\infty))$. Conversely, if $w\in D(T^*)$ and $z=T^*w$, then $\langle-i\varphi',w\rangle=\langle\varphi,z\rangle$ for all smooth functions $\varphi$ with compact support in $(0,\infty)$. This means that $iz$ is the weak derivative of $w$. So $w\in W^{1,2}((0,\infty))$ and $T^*w=-iw'$.
 
 The solutions $ce^{i\lambda x}$ of $-iw'=\lambda w$ belong to $L^2((0,\infty))$ for $\operatorname{Im}\lambda>0$, and for $\operatorname{Im}\lambda<0$ only if $c=0$. So $n_+(T)=1$ and $n_-(T)=0$. By {prf:ref}`thm-von-neumann-extensions` and {prf:ref}`thm-spectrum-symmetric-operators` the operator $T$ has no self-adjoint extension, it has no symmetric extension other than $T$, and
-$\sigma(T)=\{\lambda:\operatorname{Im}\lambda\leq0\}$. So there is no self-adjoint momentum operator for a particle on a half-line. On the whole line there is exactly one ({prf:ref}`ex-momentum-operator-line`).
+$\sigma(T)=\{\lambda:\operatorname{Im}\lambda\leq0\}$. So there is no self-adjoint momentum operator for a particle on a half-line. On the whole line $-i\,d/dx$ is self-adjoint with the domain $W^{1,2}(\mathbb{R})$ ({prf:ref}`ex-momentum-operator-line`).
 :::
 
 :::{prf:example} Second derivative on a half-line
@@ -421,16 +421,19 @@ eigenvector of $A_\alpha$ for the eigenvalue $-\kappa^2<0$. So a self-adjoint ex
 
 Von Neumann {cite:p}`vonNeumann1929Operators` introduced the transform $U_T$, which is named after
 Cayley, and the deficiency indices (*Defektindizes*). He proved that the extensions correspond to
-isometries between the deficiency subspaces, and he called self-adjoint operators hypermaximal,
-since a symmetric operator can be maximal without being self-adjoint, as the momentum on a
-half-line shows. In the paper {cite:p}`vonNeumann1932Adjungierte` he described adjoints by means
-of graphs, as in the proof of {prf:ref}`thm-double-adjoint`.
+isometries between the deficiency subspaces, and he called self-adjoint operators hypermaximal, a
+notion that he credits to E. Schmidt. A symmetric operator can be maximal without being
+self-adjoint, as the momentum on a half-line shows. In the paper
+{cite:p}`vonNeumann1932Adjungierte` he described adjoints by means of graphs, as in the proof of
+{prf:ref}`thm-double-adjoint`.
 
 According to the notes of Schmüdgen {cite:p}`Schmudgen2012`, von Neumann conjectured that an
 operator that is bounded below has a self-adjoint extension with the same lower bound, and proofs
 were given by Stone in his book {cite:p}`Stone1932` and by Friedrichs. The other proofs follow
-Schmüdgen and Weidmann {cite:p}`Weidmann1980`, and the theorem on the four possible spectra is
-in the book of Conway {cite:p}`Conway1990`. The Cayley transform is also treated by Rudin
+Schmüdgen and Weidmann {cite:p}`Weidmann1980`, except the one for the second derivative on a
+half-line, which was written for this page: Schmüdgen obtains the extensions from the general
+theory of boundary triplets (Section 14.4 of {cite}`Schmudgen2012`). The theorem on the
+four possible spectra is in the book of Conway {cite:p}`Conway1990`. The Cayley transform is also treated by Rudin
 {cite:p}`Rudin1991`, and Reed and Simon {cite:p}`ReedSimon1980` explain essential
 self-adjointness.
 
