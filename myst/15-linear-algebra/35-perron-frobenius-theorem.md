@@ -496,7 +496,7 @@ obtained this root as the limit of the quotients of corresponding entries of two
 powers, and remarked that the theorem remains true for nonnegative matrices with a positive power
 (Section 5, pp. 259–262 of {cite}`Perron1907`). The books of Gantmacher and Schaefer attribute the
 theorem to him (Vol. 2, Chapter XIII, Section 2, p. 53 of {cite}`Gantmacher1959`; Chapter I,
-Section 6, p. 20 of {cite}`Schaefer1974`). In a paper of 1912 Frobenius refers to two papers of
+Section 6, p. 19 of {cite}`Schaefer1974`). In a paper of 1912 Frobenius refers to two papers of
 his own, of 1908 and 1909, in which he had developed the properties of positive matrices and
 carried them over to nonnegative ones by limits (p. 456 of {cite}`Frobenius1912`). The paper of
 1912 introduces irreducible matrices. It shows that the greatest nonnegative root $r$ of the
@@ -523,11 +523,12 @@ of {cite}`LevinPeres2017`).
 
 % formalisation-note
 
-The definitions of irreducible and of primitive matrices are in Mathlib, in the file
-`Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`. The other links point to Tau Ceti (by the Tau Ceti contributors). There the
-theorems for nonnegative, for positive, and for irreducible matrices, the comparison of spectral radii, the eigenvalues and the powers of
-primitive matrices, and the criterion for nonnegative inverses are in the directory
-`TauCeti/LinearAlgebra/Matrix/PerronFrobenius`. The spectral radius in these files is the one of the matrix over the complex
+The definitions of irreducible and of primitive matrices are in Mathlib, in the file `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`,
+and the fact that a matrix and its transpose have the same spectral radius is in `Mathlib/Analysis/Matrix/Spectrum.lean`. The other links
+point to Tau Ceti (by the Tau Ceti contributors). There the theorems for nonnegative, for positive, and for irreducible matrices, the
+comparison of spectral radii, the eigenvalues and the powers of primitive matrices, and the criterion for nonnegative inverses are in the
+directory `TauCeti/LinearAlgebra/Matrix/PerronFrobenius`. The spectral radius in these files is the one of the matrix over the complex
 numbers, with values in $[0,\infty]$. The exponentials of matrices with nonnegative entries off the diagonal are in the file
-`TauCeti/Analysis/Matrix/Exponential/Metzler.lean`. No declaration was found for the cyclic form in
+`TauCeti/Analysis/Matrix/Exponential/Metzler.lean`, and a criterion for the inverse of a difference of two matrices is in
+`TauCeti/Analysis/Matrix/WeakRegularSplitting.lean`. No declaration was found for the cyclic form in
 {prf:ref}`thm-eigenvalues-on-the-spectral-circle`(3) or for the criterion by determinants in {prf:ref}`thm-nonnegative-inverses`.

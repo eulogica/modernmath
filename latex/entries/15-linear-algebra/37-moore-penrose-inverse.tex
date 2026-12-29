@@ -39,7 +39,8 @@ $A$ is $\operatorname{im}A=\{Ax:x\in\mathbb{C}^n\}$.
 
 \begin{theorem}[Penrose equations]\label{thm:penrose-equations}
 \uses{thm:singular-value-decomposition, def:hermitian-matrix}
-\source{\cite[Section~9.7, (9.7.11), p.~636, and Problem~27, p.~655]{Atkinson1989}; \cite[Problem~19.3, p.~412]{Higham1996}}
+\source{\cite[Section~9.7, (9.7.11), p.~636, and Problem~27, p.~655]{Atkinson1989} (for real matrices);
+\cite[Problem~19.3, p.~412]{Higham1996} (for real matrices)}
 For every $A\in M_{m,n}(\mathbb{C})$ there is exactly one matrix $X\in M_{n,m}(\mathbb{C})$ with
 \[
 AXA=A,\qquad XAX=X,\qquad(AX)^*=AX,\qquad(XA)^*=XA.
@@ -64,8 +65,8 @@ $X=XAX=(YA)X=Y(AX)=YAY=Y$.
 
 \begin{definition}[Moore--Penrose inverse]\label{def:moore-penrose-inverse}
 \uses{thm:penrose-equations}
-\source{\cite[Section~19.1, p.~392, and Problem~19.3, p.~412]{Higham1996}; \cite[6.68, p.~221]{Axler2024} (an equivalent definition, by
-  the inverse of the restriction of $A$ to $(\ker A)^\perp$)}
+\source{\cite[Section~19.1, p.~392, and Problem~19.3, p.~412]{Higham1996} (for real matrices); \cite[6.68, p.~221]{Axler2024} (an
+  equivalent definition, by the inverse of the restriction of $A$ to $(\ker A)^\perp$)}
 The matrix $X$ in Theorem~\ref{thm:penrose-equations} is the \emph{Moore--Penrose inverse} or \emph{pseudoinverse} $A^+$ of $A$.
 \end{definition}
 
@@ -103,7 +104,7 @@ decomposition of $A^+$ with the diagonal entries $s_r(A)^{-1}\geq\dots\geq s_1(A
 
 \begin{proposition}[Rules]\label{prop:rules-for-the-moore-penrose-inverse}
 \uses{def:moore-penrose-inverse, def:hermitian-matrix, def:positive-definite-matrix}
-\source{\cite[Problem~19.3, p.~412]{Higham1996} (the first equation in (1))}
+\source{\cite[Problem~19.3, p.~412]{Higham1996} (the first equation in (1), for real matrices)}
 Let $A\in M_{m,n}(\mathbb{C})$.
 \begin{enumerate}
 \item We have $(A^+)^+=A$ and $(A^*)^+=(A^+)^*$. If $A$ is real, then $A^+$ is real. For $\lambda\in\mathbb{C}$ with $\lambda\neq0$ we have
@@ -139,7 +140,7 @@ of $D$, and then $f(H)=Vf(D)V^*=H^+$. The other statements are clear.
 
 \begin{proposition}[Full rank]\label{prop:full-rank-factorisation}
 \uses{def:moore-penrose-inverse, def:rank-of-a-matrix}
-\source{\cite[Section~19.1, p.~392, and Section~20.1, p.~416]{Higham1996} (items (1) and (2))}
+\source{\cite[Section~19.1, p.~392, and Section~20.1, p.~416]{Higham1996} (items (1) and (2), for real matrices)}
 Let $A\in M_{m,n}(\mathbb{C})$ have the rank $r$.
 \begin{enumerate}
 \item If $r=n$, then $A^*A$ is invertible, $A^+=(A^*A)^{-1}A^*$, and $A^+A=1_n$.
@@ -195,6 +196,9 @@ orthogonal projection onto $\ker A$, so $\ker A=\{(1_n-A^+A)z:z\in\mathbb{C}^n\}
 (4) The squares of the two norms are the sums of $\|Ax_j-b_j\|^2$ and of $\|x_j\|^2$ over the columns $x_j$ of $X$ and $b_j$ of $B$. So (2)
 and (3) apply to each column.
 \end{proof}
+
+The vectors $x$ in (2) are also the solutions of the \emph{normal equations} $A^*Ax=A^*b$, that is, the vectors with $A^*(b-Ax)=0$ (compare
+Proposition~\ref{prop:least-squares}).
 
 \begin{proposition}[The equation $AXB=C$]\label{prop:matrix-equation-axb}
 \uses{def:moore-penrose-inverse}
@@ -384,8 +388,7 @@ numbers are $(s_1^2-s_r^2)/(s_1^2+s_r^2)$. For a smaller $w$ the second number i
 \end{proof}
 
 \begin{example}[Vectors, a line, and a discontinuity]\label{ex:moore-penrose-inverse}
-\uses{def:moore-penrose-inverse, prop:full-rank-factorisation, thm:linear-systems-and-the-moore-penrose-inverse,
-cor:continuity-of-the-moore-penrose-inverse}
+\uses{def:moore-penrose-inverse, prop:full-rank-factorisation, thm:linear-systems-and-the-moore-penrose-inverse, cor:continuity-of-the-moore-penrose-inverse}
 \begin{enumerate}
 \item For $v\in\mathbb{C}^n$ with $v\neq0$ we have $v^+=v^*/\|v\|^2$ by Proposition~\ref{prop:full-rank-factorisation}(1). For
   $u\in\mathbb{C}^m$ and $v\in\mathbb{C}^n$ with $u,v\neq0$ the matrix $uv^*$ of rank $1$ has
@@ -421,5 +424,7 @@ Rall contains 1776 works that were published up to 1976 \cite[Section~19.9, p.~4
 The links point to files of Tau Ceti (by the Tau Ceti contributors). The directory
 \nolinkurl{TauCeti/Analysis/InnerProductSpace} contains the four equations as a relation between two linear maps of inner product spaces,
 the uniqueness, the definition by the singular values, and the rules for adjoints. The directory \nolinkurl{TauCeti/Analysis/Matrix}
-contains the case of positive semidefinite real matrices. No declaration was found for the least squares property, for
-Theorem~\ref{thm:pseudoinverse-of-a-product}, for the regularisation, for the perturbation bounds, or for the iteration.
+contains the case of positive semidefinite real matrices. The least squares solutions, with the one of least norm, are in the directory
+\nolinkurl{LeastSquares} of \nolinkurl{TauCeti/Analysis/InnerProductSpace}, and the regularisation is in
+\nolinkurl{TauCeti/Analysis/InverseProblems/Tikhonov.lean}, both without the Moore--Penrose inverse. No declaration was found for
+Theorem~\ref{thm:pseudoinverse-of-a-product}, for the perturbation bounds, or for the iteration.

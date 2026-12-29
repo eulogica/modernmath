@@ -201,6 +201,9 @@ orthogonal projection onto $\ker A$, so $\ker A=\{(1_n-A^+A)z:z\in\mathbb{C}^n\}
 and (3) apply to each column.
 :::
 
+The vectors $x$ in (2) are also the solutions of the *normal equations* $A^*Ax=A^*b$, that is, the vectors with $A^*(b-Ax)=0$ (compare
+{prf:ref}`prop-least-squares`).
+
 :::{prf:proposition} The equation $AXB=C$
 :label: prop-matrix-equation-axb
 
@@ -410,8 +413,6 @@ numbers are $(s_1^2-s_r^2)/(s_1^2+s_r^2)$. For a smaller $w$ the second number i
 :::{prf:example} Vectors, a line, and a discontinuity
 :label: ex-moore-penrose-inverse
 
-cor:continuity-of-the-moore-penrose-inverse}
-
 1. For $v\in\mathbb{C}^n$ with $v\neq0$ we have $v^+=v^*/\|v\|^2$ by {prf:ref}`prop-full-rank-factorisation`(1). For
    $u\in\mathbb{C}^m$ and $v\in\mathbb{C}^n$ with $u,v\neq0$ the matrix $uv^*$ of rank $1$ has
 
@@ -452,5 +453,7 @@ bibliography on pseudoinverses by Nashed and Rall contains 1776 works that were 
 The links point to files of Tau Ceti (by the Tau Ceti contributors). The directory
 `TauCeti/Analysis/InnerProductSpace` contains the four equations as a relation between two linear maps of inner product spaces,
 the uniqueness, the definition by the singular values, and the rules for adjoints. The directory `TauCeti/Analysis/Matrix`
-contains the case of positive semidefinite real matrices. No declaration was found for the least squares property, for
-{prf:ref}`thm-pseudoinverse-of-a-product`, for the regularisation, for the perturbation bounds, or for the iteration.
+contains the case of positive semidefinite real matrices. The least squares solutions, with the one of least norm, are in the directory
+`LeastSquares` of `TauCeti/Analysis/InnerProductSpace`, and the regularisation is in `TauCeti/Analysis/InverseProblems/Tikhonov.lean`, both
+without the Moore–Penrose inverse. No declaration was found for {prf:ref}`thm-pseudoinverse-of-a-product`, for the perturbation bounds, or
+for the iteration.

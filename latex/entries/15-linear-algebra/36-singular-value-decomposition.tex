@@ -172,7 +172,7 @@ $Q=VV'^*$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:singular-value-decomposition, thm:ky-fan-maximum-principle, prop:trace-of-a-product, thm:uniqueness-of-singular-vectors}
+\uses{thm:singular-value-decomposition, thm:ky-fan-maximum-principle, cor:singular-values-eigenvalues, prop:trace-of-a-product, thm:uniqueness-of-singular-vectors}
 Let $B=\sum_{i\leq p}s_i(B)u'_iv_i'^*$, and let $E_k=\sum_{i\leq k}u'_iv_i'^*$ for $k\leq p$. With $s_{p+1}(B)=0$ we have
 $B=\sum_{k\leq p}(s_k(B)-s_{k+1}(B))E_k$. Moreover $\operatorname{tr}(E_k^*A)=\sum_{i\leq k}u_i'^*Av'_i$, and the absolute value of this
 number is at most $s_1(A)+\dots+s_k(A)$ by Theorem~\ref{thm:ky-fan-maximum-principle}(1). So
@@ -184,7 +184,7 @@ and $\operatorname{tr}(B^*PAQ)=\operatorname{tr}(V'T^{\mathsf T}SV'^*)=\operator
 \end{proof}
 
 \begin{definition}[Unitarily invariant norm]\label{def:unitarily-invariant-norm}
-\source{\cite[Section~2]{Moslehian2012}; \cite[Section~7]{Stewart1993}}
+\source{\cite[Section~2]{Moslehian2012} (for square matrices); \cite[Section~7]{Stewart1993}}
 A norm $N$ on the complex vector space $M_{m,n}(\mathbb{C})$ is \emph{unitarily invariant} if $N(PAQ)=N(A)$ for all
 $A\in M_{m,n}(\mathbb{C})$ and all unitary matrices $P\in M_m(\mathbb{C})$ and $Q\in M_n(\mathbb{C})$. A norm $g$ on $\mathbb{R}^p$ is
 \emph{symmetric} if $g(\varepsilon_1a_{\pi(1)},\dots,\varepsilon_pa_{\pi(p)})=g(a)$ for all $a\in\mathbb{R}^p$, all permutations $\pi$ of
@@ -198,7 +198,8 @@ a symmetric norm on $\mathbb{R}^p$.
 
 \begin{theorem}[Unitarily invariant norms and symmetric norms]\label{thm:unitarily-invariant-norms}
 \uses{def:unitarily-invariant-norm, def:finite-dimensional-singular-values, def:ky-fan-norm}
-\source{\cite[Section~7]{Stewart1993} (item (1)); \cite[Section~3]{Moslehian2012} (item (2))}
+\source{\cite[Section~7]{Stewart1993} (in (1), that every unitarily invariant norm comes from a symmetric norm);
+\cite[Section~3]{Moslehian2012} (item (2), for square matrices)}
 \begin{enumerate}
 \item If $g$ is a symmetric norm on $\mathbb{R}^p$, then $N_g(A)=g(s_1(A),\dots,s_p(A))$ is a unitarily invariant norm on
   $M_{m,n}(\mathbb{C})$. The map $g\mapsto N_g$ is a bijection from the set of the symmetric norms on $\mathbb{R}^p$ to the set of the
@@ -211,8 +212,7 @@ a symmetric norm on $\mathbb{R}^p$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:singular-value-decomposition, thm:uniqueness-of-singular-vectors, cor:ky-fan-norms, prop:approximation-numbers,
-cor:norming-functionals}
+\uses{thm:singular-value-decomposition, thm:uniqueness-of-singular-vectors, cor:ky-fan-norms, prop:approximation-numbers, cor:singular-values-eigenvalues, cor:norming-functionals}
 \emph{A comparison.} Let $g$ be a symmetric norm on $\mathbb{R}^p$, and let $a,b\in\mathbb{R}^p$ with $a_1\geq\dots\geq a_p\geq0$ and
 $b_1\geq\dots\geq b_p\geq0$ such that $a_1+\dots+a_k\leq b_1+\dots+b_k$ for all $k\leq p$. We show $g(a)\leq g(b)$. Let
 $g'(c)=\max\{\sum_ia_i'c_i:g(a')\leq1\}$ be the dual norm on $\mathbb{R}^p$. It is symmetric, $\sum_ia'_ic_i\leq g(a')g'(c)$, and
@@ -242,6 +242,10 @@ norm, by Corollary~\ref{cor:ky-fan-norms}(1) and Theorem~\ref{thm:uniqueness-of-
 place of $B$ and $XAY$ in place of $A$ satisfy the first condition in (2).
 \end{proof}
 
+For operators between Hilbert spaces and symmetric gauge functions, compare Ky Fan's dominance theorem in
+Theorem~\ref{thm:gauge-operator-ideal}(2) with item (2). The comparison at the beginning of the proof is the analogue of
+Lemma~\ref{lem:weak-majorisation}(1) for norms on $\mathbb{R}^p$.
+
 \begin{theorem}[Lidskii--Wielandt inequality]\label{thm:lidskii-wielandt}
 \uses{def:hermitian-matrix, thm:finite-dimensional-spectral-theorem}
 Let $A,B\in M_n(\mathbb{C})$ be Hermitian, and let $i_1,\dots,i_k$ be pairwise different elements of $\{1,\dots,n\}$. Then
@@ -269,7 +273,7 @@ For $i_j=j$ this is Theorem~\ref{thm:sums-of-largest-eigenvalues}(3).
 \begin{theorem}[Perturbation of singular values]\label{thm:perturbation-of-singular-values}
 \uses{def:finite-dimensional-singular-values, def:unitarily-invariant-norm, def:ky-fan-norm}
 \origin{\cite[Satz~I, (3), p.~445]{Weyl1912} (the first inequality in (1), for integral operators with symmetric kernels)}
-\source{\cite[Theorem~1.9, p.~329]{DavidsonSzarek2001} (item (3))}
+\source{\cite[Section~3]{Moslehian2012} (the first inequality in (1), for square matrices)}
 Let $A,B\in M_{m,n}(\mathbb{C})$.
 \begin{enumerate}
 \item We have $s_{i+j-1}(A+B)\leq s_i(A)+s_j(B)$ for all $i,j\geq1$, and $|s_i(A)-s_i(B)|\leq\|A-B\|$ for all $i$.
@@ -286,8 +290,8 @@ N\big(\operatorname{diag}(s_1(A)-s_1(B),\dots,s_p(A)-s_p(B))\big)\leq N(A-B).
 \end{theorem}
 
 \begin{proof}
-\uses{prop:approximation-numbers, thm:lidskii-wielandt, prop:hermitian-dilation, thm:unitarily-invariant-norms, prop:singular-vectors-and-norms}
-\source{see also \cite[Section~3, Theorems~1 and~2, p.~3]{Stewart1990SVD} (the operator norm and the Frobenius norm)}
+\uses{prop:approximation-numbers, cor:singular-values-eigenvalues, thm:lidskii-wielandt, prop:hermitian-dilation, thm:unitarily-invariant-norms, prop:singular-vectors-and-norms}
+\source{see also \cite[Section~2, Theorems~1 and~2, p.~3]{Stewart1990SVD} (the operator norm and the Frobenius norm)}
 (1) This is Proposition~\ref{prop:approximation-numbers}(2).
 
 (2) Let $\hat A$, $\hat B$, and $\hat A-\hat B$ be the Hermitian dilations of $A$, $B$, and $A-B$
@@ -319,8 +323,8 @@ N(A-B)\geq N(A-A_k)=N\big(\operatorname{diag}(s_{k+1},\dots,s_p,0,\dots,0)\big).
 \end{theorem}
 
 \begin{proof}
-\uses{prop:approximation-numbers, thm:unitarily-invariant-norms, prop:orthogonal-projection, prop:trace-of-a-product}
-\source{see also \cite[Section~4, Theorem~3, p.~5]{Stewart1990SVD} (the Frobenius norm)}
+\uses{prop:approximation-numbers, cor:singular-values-eigenvalues, thm:unitarily-invariant-norms, prop:orthogonal-projection, prop:trace-of-a-product}
+\source{see also \cite[Section~3, Theorem~3, p.~5]{Stewart1990SVD} (the Frobenius norm)}
 (1) We have $A-A_k=\sum_{k<i\leq p}s_iu_iv_i^*$. After a permutation of the columns of $U$ and $V$ we can apply
 Theorem~\ref{thm:singular-value-decomposition}(2), so the singular values of $A-A_k$ are $s_{k+1},\dots,s_p$ and zeros. Let $B$ have rank
 at most $k$, so that $s_{k+1}(B)=0$. By Proposition~\ref{prop:approximation-numbers}(2) $s_{i+k}(A)\leq s_i(A-B)+s_{k+1}(B)=s_i(A-B)$ for
@@ -519,25 +523,25 @@ A_1=s_1(A)u_1v_1^*=\frac32\begin{pmatrix}1&1\\3&3\end{pmatrix},
 \history
 
 Stewart describes the early history. Beltrami published the decomposition for real square matrices in 1873, and Jordan in 1874
-\cite[Sections~2 and~3]{Stewart1993}. The decomposition is in many textbooks, for example \cite[Section~7.2,
-Theorem~7.5, p.~478]{Atkinson1989} and \cite[7.70, p.~273]{Axler2024}. Sylvester gave an iterative method in 1889
-\cite[Section~4]{Stewart1993}. In 1907 Schmidt treated integral operators, and proved that the partial sums of the expansion are the best
-approximations by sums of products of functions of one variable \cite[Section~18, pp.~467--470]{Schmidt1907},
-\cite[Section~5]{Stewart1993}. In 1912 Weyl proved the first inequality in Theorem~\ref{thm:perturbation-of-singular-values}(1) for the
-singular values of integral operators with symmetric kernels \cite[Satz~I, pp.~445--446]{Weyl1912}, \cite[Section~6]{Stewart1993}, and
-derived the result of Schmidt from it \cite[Satz~II and~III, pp.~446--447]{Weyl1912}. Autonne extended the decomposition to complex
-matrices in 1913. Eckart and Young extended it to rectangular matrices in papers of 1936 and 1939, and found Schmidt's approximation
-theorem again \cite[Section~7]{Stewart1993}. The matrix $\hat A$ of Proposition~\ref{prop:hermitian-dilation} is in Jordan's paper
-\cite[Section~3]{Stewart1993}.
+\cite[Sections~2 and~3]{Stewart1993}. The decomposition is in many textbooks (for example \cite[Section~7.2, Theorem~7.5,
+p.~478]{Atkinson1989} and \cite[7.70, p.~273]{Axler2024}). Sylvester gave an iterative method in 1889 \cite[Section~4]{Stewart1993}. In
+1907 Schmidt treated integral operators, and proved that the partial sums of the expansion are the best approximations by sums of products
+of functions of one variable \cite[Section~18, pp.~467--470]{Schmidt1907}, \cite[Section~5]{Stewart1993}. In 1912 Weyl proved the first
+inequality in Theorem~\ref{thm:perturbation-of-singular-values}(1) for the singular values of integral operators with symmetric kernels
+\cite[Satz~I, pp.~445--446]{Weyl1912}, \cite[Section~6]{Stewart1993}, and derived the result of Schmidt from it \cite[Satz~II and~III,
+pp.~446--447]{Weyl1912}. Ky Fan proved the inequality for square matrices in a paper of 1951 \cite[Section~3]{Moslehian2012}. Autonne
+extended the decomposition to complex matrices in 1913. Eckart and Young extended it to rectangular matrices in papers of 1936 and 1939,
+and found Schmidt's approximation theorem again \cite[Section~7]{Stewart1993}. The matrix $\hat A$ of
+Proposition~\ref{prop:hermitian-dilation} is in Jordan's paper \cite[Section~3]{Stewart1993}.
 
-Von Neumann proved the trace inequality in 1937 \cite[p.~303]{Mirsky1975} and used it to describe the unitarily invariant norms
-\cite[Section~7]{Stewart1993}. The proof above by the maximum principle of Ky Fan is different from Mirsky's proof, which uses doubly
-stochastic matrices \cite[pp.~304--305]{Mirsky1975}. The equivalence in Theorem~\ref{thm:unitarily-invariant-norms}(2) is a theorem of Ky
-Fan of 1951, and the nearest unitary matrix was determined by Ky Fan and Hoffman in 1955 \cite[Section~3]{Moslehian2012}. The orthogonal
-Procrustes problem comes from factor analysis in statistics, and was solved by Green in 1952 and by Schönemann in 1966
-\cite[Section~7]{Stewart1993}. Mirsky proved Theorem~\ref{thm:perturbation-of-singular-values}(3) and
-Theorem~\ref{thm:best-approximation-by-matrices-of-rank-k}(1) for all unitarily invariant norms in 1960 \cite[Sections~3 and~4,
-pp.~3--5]{Stewart1990SVD}, \cite[Theorem~1.9, p.~329]{DavidsonSzarek2001}. Wedin's theorem is of 1972 \cite[Section~7,
+Von Neumann proved the trace inequality in 1937 \cite[p.~303]{Mirsky1975}, and in the same year he described the unitarily invariant norms
+by symmetric gauge functions \cite[Section~7]{Stewart1993}. The proof above by the maximum principle of Ky Fan is different from Mirsky's
+proof, which uses doubly stochastic matrices \cite[pp.~304--305]{Mirsky1975}. The equivalence in
+Theorem~\ref{thm:unitarily-invariant-norms}(2) is a theorem of Ky Fan of 1951, and the nearest unitary matrix was determined by Ky Fan and
+Hoffman in 1955 \cite[Section~3]{Moslehian2012}. The orthogonal Procrustes problem comes from factor analysis in statistics, and was solved
+by Green in 1952 and by Schönemann in 1966 \cite[Section~7]{Stewart1993}. Mirsky proved
+Theorem~\ref{thm:perturbation-of-singular-values}(3) and Theorem~\ref{thm:best-approximation-by-matrices-of-rank-k}(1) for all unitarily
+invariant norms in 1960 \cite[Sections~2 and~3, pp.~3--5]{Stewart1990SVD}. Wedin's theorem is of 1972 \cite[Section~7,
 pp.~10--11]{Stewart1990SVD}, and Bhatia and Kittaneh prove related bounds for the singular vectors \cite[Theorem~3,
 p.~277]{BhatiaKittaneh1988}. The reduction to bidiagonal form is the first phase of an algorithm that goes back to a paper of Golub and
 Kahan of 1965 \cite[Section~6-11, pp.~300--302]{Hager1988}, \cite[Section~7]{Stewart1993}.
@@ -546,10 +550,10 @@ Kahan of 1965 \cite[Section~6-11, pp.~300--302]{Hager1988}, \cite[Section~7]{Ste
 
 Mathlib contains the singular values of a linear map between finite-dimensional inner product spaces, in the file
 \nolinkurl{SingularValues.lean} of the directory \nolinkurl{Mathlib/Analysis/InnerProductSpace}. The other links point to files of Tau Ceti
-(by the Tau Ceti contributors). The decomposition for square matrices and the classification by singular values are in the file
-\nolinkurl{SingularValues.lean} of \nolinkurl{TauCeti/Analysis/Matrix}, and the best approximation in the operator norm and in the
-Frobenius norm is in \nolinkurl{EckartYoung.lean} there. The directory \nolinkurl{TauCeti/Analysis/InnerProductSpace} contains the
-dilation, the unitarily invariant seminorms with their symmetric gauges, and Wedin's theorem. Tau Ceti also contains forms of the trace
-inequality, the unitary polar factor as a nearest unitary matrix, and the reflections that map a given vector to a multiple of a basis
-vector. No declaration was found for the Lidskii--Wielandt inequality, for item (3) of Theorem~\ref{thm:perturbation-of-singular-values}
-for general norms, or for the reduction to bidiagonal form.
+(by the Tau Ceti contributors). In the directory \nolinkurl{TauCeti/Analysis/Matrix} the decomposition is in the file
+\nolinkurl{SingularValues/Decomposition.lean}, the classification by singular values in \nolinkurl{SingularValues.lean}, and the best
+approximation in the operator norm and in the Frobenius norm in \nolinkurl{EckartYoung.lean}. The directory
+\nolinkurl{TauCeti/Analysis/InnerProductSpace} contains the dilation, the unitarily invariant seminorms with their symmetric gauges, and
+Wedin's theorem. Tau Ceti also contains forms of the trace inequality, the unitary polar factor as a nearest unitary matrix, and the
+reflections that map a given vector to a multiple of a basis vector. No declaration was found for the Lidskii--Wielandt inequality, for
+item (3) of Theorem~\ref{thm:perturbation-of-singular-values} for general norms, or for the reduction to bidiagonal form.

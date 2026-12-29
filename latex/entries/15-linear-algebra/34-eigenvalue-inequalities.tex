@@ -96,14 +96,14 @@ $\dim M=n-k+1$, then $\dim M+\dim P_k=n+1$, so there is a unit vector $x\in M\ca
 one.
 \end{proof}
 
-The statement on $\lambda_1(A)$ is a case of Theorem~\ref{thm:rayleigh-quotient}. For singular values there are similar formulas
+The statement on $\lambda_1(A)$ follows from Theorem~\ref{thm:rayleigh-quotient}. For singular values there are similar formulas
 (Theorem~\ref{thm:singular-values-min-max}).
 
 \begin{theorem}[Weyl's inequalities]\label{thm:weyl-eigenvalue-inequalities}
 \uses{thm:finite-dimensional-spectral-theorem, def:positive-definite-matrix, def:operator-norm}
 \origin{\cite[Satz~I, p.~445]{Weyl1912} (item (1), for the positive eigenvalues of integral operators with symmetric kernels)}
-\source{\cite[Theorem~1.6, p.~326]{DavidsonSzarek2001} (item (3)); \cite[Vol.~1, Chapter~X, Theorem~15, p.~325]{Gantmacher1959} (item (4),
-for quadratic forms)}
+\source{\cite[Theorem~1.6, p.~326]{DavidsonSzarek2001} (the last inequality in (3));
+\cite[Vol.~1, Chapter~X, Theorem~15, p.~325]{Gantmacher1959} (item (4), for quadratic forms)}
 Let $A,B\in M_n(\mathbb{C})$ be Hermitian, and let $1\leq i,j,k\leq n$.
 \begin{enumerate}
 \item If $i+j\leq n+1$, then $\lambda_{i+j-1}(A+B)\leq\lambda_i(A)+\lambda_j(B)$.
@@ -173,7 +173,8 @@ positive semidefinite, and its rank is at most $1$.
 
 \begin{theorem}[Hoffman--Wielandt inequality]\label{thm:hoffman-wielandt}
 \uses{thm:schur-triangular-form, thm:finite-dimensional-spectral-theorem}
-\source{\cite[Theorem~1.8, p.~328]{DavidsonSzarek2001} (item (1)); \cite[Theorem~9.3, p.~595]{Atkinson1989} (for real symmetric matrices)}
+\source{\cite[Theorem~1.8, p.~328]{DavidsonSzarek2001} (the first inequality in (1)); \cite[Theorem~9.3, p.~595]{Atkinson1989} (the first
+inequality in (2), for real symmetric matrices)}
 \begin{enumerate}
 \item Let $A,B\in M_n(\mathbb{C})$ be normal, with the eigenvalues $\alpha_1,\dots,\alpha_n$ and $\beta_1,\dots,\beta_n$, repeated
   according to their multiplicities. Then there are permutations $\sigma$ and $\tau$ of $\{1,\dots,n\}$ with
@@ -442,8 +443,10 @@ The spectral theorem for symmetric maps and Hermitian matrices, with the eigenva
 \nolinkurl{Rayleigh.lean} in \nolinkurl{Mathlib/Analysis/InnerProductSpace} contains the fact that the greatest value of the Rayleigh
 quotient is an eigenvalue. The other links point to files of Tau Ceti (by the Tau Ceti contributors). The directory
 \nolinkurl{TauCeti/Analysis/Matrix} contains the triangular form with the eigenvalues in any order, the interlacing theorem, the
-perturbations of small rank, the derivative of a simple eigenvalue of a family of Hermitian matrices, and the Hoffman--Wielandt inequality
-for Hermitian matrices. The directory \nolinkurl{TauCeti/Analysis/InnerProductSpace} contains the min-max theorem, Weyl's inequalities, the
-Hoffman--Wielandt inequality for normal maps, and Theorem~\ref{thm:sums-of-largest-eigenvalues}. No declaration was found for the
-Bauer--Fike theorem, for the residual bounds, for simple eigenvalues of matrices that are not Hermitian, or for the factors $\theta_k$ in
-Theorem~\ref{thm:eigenvalues-of-congruent-matrices}.
+perturbations of small rank, the derivative of a simple eigenvalue of a family of Hermitian matrices, the Hoffman--Wielandt inequality for
+Hermitian matrices, and Sylvester's law of inertia for the signature. The directory \nolinkurl{TauCeti/Analysis/InnerProductSpace} contains
+the min-max theorem, Weyl's inequalities, the Hoffman--Wielandt inequality for normal maps, Theorem~\ref{thm:sums-of-largest-eigenvalues},
+and, in \nolinkurl{Spectral/KatoTemple.lean}, a bound for an eigenvalue by the square of the residual. The Bauer--Fike theorem and its form
+for residuals are in \nolinkurl{TauCeti/Analysis/Normed/Operator/BauerFike.lean}, and the fact that simple zeros of a polynomial depend
+smoothly on the coefficients is in \nolinkurl{TauCeti/Analysis/Polynomial/SimpleRoots}. No declaration was found for the derivative of a
+simple eigenvalue of a matrix that is not Hermitian, or for the factors $\theta_k$ in Theorem~\ref{thm:eigenvalues-of-congruent-matrices}.

@@ -100,7 +100,7 @@ $\dim M=n-k+1$, then $\dim M+\dim P_k=n+1$, so there is a unit vector $x\in M\ca
 one.
 :::
 
-The statement on $\lambda_1(A)$ is a case of {prf:ref}`thm-rayleigh-quotient`. For singular values there are similar formulas
+The statement on $\lambda_1(A)$ follows from {prf:ref}`thm-rayleigh-quotient`. For singular values there are similar formulas
 ({prf:ref}`thm-singular-values-min-max`).
 
 :::{prf:theorem} Weyl's inequalities
@@ -471,8 +471,10 @@ The spectral theorem for symmetric maps and Hermitian matrices, with the eigenva
 `Rayleigh.lean` in `Mathlib/Analysis/InnerProductSpace` contains the fact that the greatest value of the Rayleigh
 quotient is an eigenvalue. The other links point to files of Tau Ceti (by the Tau Ceti contributors). The directory
 `TauCeti/Analysis/Matrix` contains the triangular form with the eigenvalues in any order, the interlacing theorem, the
-perturbations of small rank, the derivative of a simple eigenvalue of a family of Hermitian matrices, and the Hoffman–Wielandt inequality
-for Hermitian matrices. The directory `TauCeti/Analysis/InnerProductSpace` contains the min-max theorem, Weyl's inequalities, the
-Hoffman–Wielandt inequality for normal maps, and {prf:ref}`thm-sums-of-largest-eigenvalues`. No declaration was found for the
-Bauer–Fike theorem, for the residual bounds, for simple eigenvalues of matrices that are not Hermitian, or for the factors $\theta_k$ in
-{prf:ref}`thm-eigenvalues-of-congruent-matrices`.
+perturbations of small rank, the derivative of a simple eigenvalue of a family of Hermitian matrices, the Hoffman–Wielandt inequality for
+Hermitian matrices, and Sylvester's law of inertia for the signature. The directory `TauCeti/Analysis/InnerProductSpace` contains the
+min-max theorem, Weyl's inequalities, the Hoffman–Wielandt inequality for normal maps, {prf:ref}`thm-sums-of-largest-eigenvalues`, and, in
+`Spectral/KatoTemple.lean`, a bound for an eigenvalue by the square of the residual. The Bauer–Fike theorem and its form for residuals are
+in `TauCeti/Analysis/Normed/Operator/BauerFike.lean`, and the fact that simple zeros of a polynomial depend smoothly on the coefficients is
+in `TauCeti/Analysis/Polynomial/SimpleRoots`. No declaration was found for the derivative of a simple eigenvalue of a matrix that is not
+Hermitian, or for the factors $\theta_k$ in {prf:ref}`thm-eigenvalues-of-congruent-matrices`.

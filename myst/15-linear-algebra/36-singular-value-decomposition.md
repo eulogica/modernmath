@@ -219,7 +219,6 @@ a symmetric norm on $\mathbb{R}^p$.
 :::
 
 :::{prf:proof}
-cor:norming-functionals}
 *A comparison.* Let $g$ be a symmetric norm on $\mathbb{R}^p$, and let $a,b\in\mathbb{R}^p$ with $a_1\geq\dots\geq a_p\geq0$ and
 $b_1\geq\dots\geq b_p\geq0$ such that $a_1+\dots+a_k\leq b_1+\dots+b_k$ for all $k\leq p$. We show $g(a)\leq g(b)$. Let
 $g'(c)=\max\{\sum_ia_i'c_i:g(a')\leq1\}$ be the dual norm on $\mathbb{R}^p$. It is symmetric, $\sum_ia'_ic_i\leq g(a')g'(c)$, and
@@ -250,6 +249,10 @@ norm, by {prf:ref}`cor-ky-fan-norms`(1) and {prf:ref}`thm-uniqueness-of-singular
 (3) By {prf:ref}`prop-approximation-numbers`(3) $s_i(XAY)\leq\|X\|\,s_i(A)\,\|Y\|$ for all $i$. So the matrix $\|X\|\,\|Y\|\,A$ in
 place of $B$ and $XAY$ in place of $A$ satisfy the first condition in (2).
 :::
+
+For operators between Hilbert spaces and symmetric gauge functions, compare Ky Fan's dominance theorem in
+{prf:ref}`thm-gauge-operator-ideal`(2) with item (2). The comparison at the beginning of the proof is the analogue of
+{prf:ref}`lem-weak-majorisation`(1) for norms on $\mathbb{R}^p$.
 
 :::{prf:theorem} Lidskii–Wielandt inequality
 :label: thm-lidskii-wielandt
@@ -544,21 +547,23 @@ the $2n-1$ numbers $d_i$ and $f_i$.
 
 Stewart describes the early history. Beltrami published the decomposition for real square matrices
 in 1873, and Jordan in 1874 (Sections 2 and 3 of {cite}`Stewart1993`). The decomposition is in
-many textbooks, for example (Section 7.2, Theorem 7.5, p. 478 of {cite}`Atkinson1989`) and 7.70,
-p. 273 of {cite}`Axler2024`. Sylvester gave an iterative method in 1889 (Section 4 of
+many textbooks (for example Section 7.2, Theorem 7.5, p. 478 of {cite}`Atkinson1989` and 7.70,
+p. 273 of {cite}`Axler2024`). Sylvester gave an iterative method in 1889 (Section 4 of
 {cite}`Stewart1993`). In 1907 Schmidt treated integral operators, and proved that the partial sums
 of the expansion are the best approximations by sums of products of functions of one variable
 (Section 18, pp. 467–470 of {cite}`Schmidt1907`; Section 5 of {cite}`Stewart1993`). In 1912 Weyl
 proved the first inequality in {prf:ref}`thm-perturbation-of-singular-values`(1) for the singular
 values of integral operators with symmetric kernels (Satz I, pp. 445–446 of {cite}`Weyl1912`;
 Section 6 of {cite}`Stewart1993`), and derived the result of Schmidt from it (Satz II and III, pp.
-446–447 of {cite}`Weyl1912`). Autonne extended the decomposition to complex matrices in 1913.
+446–447 of {cite}`Weyl1912`). Ky Fan proved the inequality for square matrices in a paper of 1951
+(Section 3 of {cite}`Moslehian2012`). Autonne extended the decomposition to complex matrices in 1913.
 Eckart and Young extended it to rectangular matrices in papers of 1936 and 1939, and found
 Schmidt's approximation theorem again (Section 7 of {cite}`Stewart1993`). The matrix $\hat A$ of
 {prf:ref}`prop-hermitian-dilation` is in Jordan's paper (Section 3 of {cite}`Stewart1993`).
 
-Von Neumann proved the trace inequality in 1937 (p. 303 of {cite}`Mirsky1975`) and used it to
-describe the unitarily invariant norms (Section 7 of {cite}`Stewart1993`). The proof above by the
+Von Neumann proved the trace inequality in 1937 (p. 303 of {cite}`Mirsky1975`), and in the same
+year he described the unitarily invariant norms by symmetric gauge functions (Section 7 of
+{cite}`Stewart1993`). The proof above by the
 maximum principle of Ky Fan is different from Mirsky's proof, which uses doubly stochastic
 matrices (pp. 304–305 of {cite}`Mirsky1975`). The equivalence in
 {prf:ref}`thm-unitarily-invariant-norms`(2) is a theorem of Ky Fan of 1951, and the nearest
@@ -567,8 +572,7 @@ The orthogonal Procrustes problem comes from factor analysis in statistics, and 
 Green in 1952 and by Schönemann in 1966 (Section 7 of {cite}`Stewart1993`). Mirsky proved
 {prf:ref}`thm-perturbation-of-singular-values`(3) and
 {prf:ref}`thm-best-approximation-by-matrices-of-rank-k`(1) for all unitarily invariant norms in
-1960 (Sections 3 and 4, pp. 3–5 of {cite}`Stewart1990SVD`; Theorem 1.9, p. 329 of
-{cite}`DavidsonSzarek2001`). Wedin's theorem is of 1972 (Section 7, pp. 10–11 of
+1960 (Sections 2 and 3, pp. 3–5 of {cite}`Stewart1990SVD`). Wedin's theorem is of 1972 (Section 7, pp. 10–11 of
 {cite}`Stewart1990SVD`), and Bhatia and Kittaneh prove related bounds for the singular vectors
 (Theorem 3, p. 277 of {cite}`BhatiaKittaneh1988`). The reduction to bidiagonal form is the first
 phase of an algorithm that goes back to a paper of Golub and Kahan of 1965 (Section 6-11, pp.
@@ -578,10 +582,10 @@ phase of an algorithm that goes back to a paper of Golub and Kahan of 1965 (Sect
 
 Mathlib contains the singular values of a linear map between finite-dimensional inner product spaces, in the file
 `SingularValues.lean` of the directory `Mathlib/Analysis/InnerProductSpace`. The other links point to files of Tau Ceti
-(by the Tau Ceti contributors). The decomposition for square matrices and the classification by singular values are in the file
-`SingularValues.lean` of `TauCeti/Analysis/Matrix`, and the best approximation in the operator norm and in the
-Frobenius norm is in `EckartYoung.lean` there. The directory `TauCeti/Analysis/InnerProductSpace` contains the
-dilation, the unitarily invariant seminorms with their symmetric gauges, and Wedin's theorem. Tau Ceti also contains forms of the trace
-inequality, the unitary polar factor as a nearest unitary matrix, and the reflections that map a given vector to a multiple of a basis
-vector. No declaration was found for the Lidskii–Wielandt inequality, for item (3) of {prf:ref}`thm-perturbation-of-singular-values`
-for general norms, or for the reduction to bidiagonal form.
+(by the Tau Ceti contributors). In the directory `TauCeti/Analysis/Matrix` the decomposition is in the file
+`SingularValues/Decomposition.lean`, the classification by singular values in `SingularValues.lean`, and the best approximation in the
+operator norm and in the Frobenius norm in `EckartYoung.lean`. The directory `TauCeti/Analysis/InnerProductSpace` contains the dilation,
+the unitarily invariant seminorms with their symmetric gauges, and Wedin's theorem. Tau Ceti also contains forms of the trace inequality,
+the unitary polar factor as a nearest unitary matrix, and the reflections that map a given vector to a multiple of a basis vector. No
+declaration was found for the Lidskii–Wielandt inequality, for item (3) of {prf:ref}`thm-perturbation-of-singular-values` for general
+norms, or for the reduction to bidiagonal form.

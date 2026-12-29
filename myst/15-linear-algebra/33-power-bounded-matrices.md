@@ -4,9 +4,9 @@
 A square matrix of complex numbers is power-bounded if its powers form a bounded set. This holds if and only if no eigenvalue has an
 absolute value greater than $1$ and every eigenvalue of absolute value $1$ has as many independent eigenvectors as its multiplicity. For
 example, the powers of the matrix with the rows $(1,1)$ and $(0,1)$ have the entry $k$ in the right upper corner and are not bounded,
-although $1$ is the only eigenvalue. The powers of the matrix with the rows $(1,1)$ and $(0,0)$ are all equal. The same condition decides
-whether all solutions of a linear recurrence with constant coefficients are bounded, and whether small errors in the steps of such a
-recurrence remain small.
+although $1$ is the only eigenvalue. The powers with positive exponents of the matrix with the rows $(1,1)$ and $(0,0)$ are all equal. The
+same condition decides whether all solutions of a linear recurrence with constant coefficients are bounded, and whether small errors in the
+steps of such a recurrence remain small.
 
 This page contains the following statements.
 
@@ -408,8 +408,9 @@ where $K(A)=\infty$ if $r(A)>1$.
 :::
 
 :::{prf:proof}
-(1) For the first inequality let $p(A)<\infty$. Then $r(A)\leq1$, since $r(A)^k\leq\|A^k\|$. For $|z|>1$ we have $r(z^{-1}A)<1$, so
-{prf:ref}`thm-powers-tending-to-zero` gives $(z-A)^{-1}=\sum_{k\geq0}z^{-k-1}A^k$. Hence
+(1) For the first inequality let $p(A)<\infty$. Then $r(A)\leq1$, since $r(A)^k\leq\|A^k\|$ for all $k$
+({prf:ref}`lem-norm-close-to-the-spectral-radius`(1)). For $|z|>1$ we have $r(z^{-1}A)<1$, so {prf:ref}`thm-powers-tending-to-zero`
+gives $(z-A)^{-1}=\sum_{k\geq0}z^{-k-1}A^k$. Hence
 $\|(z-A)^{-1}\|\leq p(A)\sum_{k\geq0}|z|^{-k-1}=p(A)/(|z|-1)$.
 
 For the second inequality let $K=K(A)<\infty$. Then $r(A)\leq1$. Let $k\geq0$, let $u,v\in\mathbb{C}^n$ be unit vectors, and let
@@ -432,9 +433,9 @@ $$
 
 The supremum over $u$ and $v$ is $\|A^k\|$, by {prf:ref}`prop-cauchy-schwarz`.
 
-(2) Let $N=J_n(0)$, let $\gamma\geq1$, and let $A=\gamma N$. The matrix $N$ maps the unit vectors $e_1,\dots,e_n$ to $0,e_1,\dots,e_{n-1}$.
-So $\|N^j\|=1$ for $0\leq j<n$ and $N^n=0$. Hence $p(A)=\gamma^{n-1}$, and $(z-A)^{-1}=\sum_{0\leq j<n}\gamma^jz^{-j-1}N^j$ for $z\neq0$.
-It follows that
+(2) Let $N$ be the Jordan block $J_n(0)$ of {prf:ref}`thm-rational-canonical-form`, let $\gamma\geq1$, and let $A=\gamma N$. The matrix $N$
+maps the unit vectors $e_1,\dots,e_n$ to $0,e_1,\dots,e_{n-1}$. So $\|N^j\|=1$ for $0\leq j<n$ and $N^n=0$. Hence $p(A)=\gamma^{n-1}$, and
+$(z-A)^{-1}=\sum_{0\leq j<n}\gamma^jz^{-j-1}N^j$ for $z\neq0$. It follows that
 
 $$
 K(A)\leq\sum_{0\leq j<n}\gamma^js_j,\qquad s_j=\sup_{\rho>1}(\rho-1)\rho^{-j-1}.
@@ -485,8 +486,8 @@ corresponding numbers $M_A$, and let $q$ be the greatest of the $q_A$. If $\math
    entries in the right upper corner are $100$, $100$, $75$, $50$ for $k=1,2,3,4$. So powers that tend to $0$ may be large at the beginning.
 1. For $j\geq1$ let $A_j$ be the matrix in (1) for $a=1-\frac1j$ and $b=1$. Every $A_j$ is power-bounded, and $A_j^k\to0$ for
    $k\to\infty$. But the entry of $A_j^j$ in the right upper corner is $j(1-\frac1j)^{j-1}\geq j/e$. So the set of the $A_j$ has no common
-   bound for all powers. The set of the $A_j$ and their limit is compact, but the limit has the eigenvalue $1$. So in
-   {prf:ref}`cor-uniformly-power-bounded-families`(2) the condition $r(A)<1$ for all $A\in\mathcal F$ cannot be replaced by $r(A)\leq1$.
+   bound for all powers. So in {prf:ref}`cor-uniformly-power-bounded-families`(2) it cannot be omitted that $\mathcal F$ is compact. If
+   the limit of the matrices $A_j$ is added, then the set is compact, but the limit has the eigenvalue $1$.
 1. The recurrence $u(k+2)=2u(k+1)-u(k)$ has the characteristic polynomial $(X-1)^2$ and the unbounded solution $u(k)=k$. The recurrence
    $u(k+2)=-4u(k+1)+5u(k)$ has the characteristic polynomial $(X-1)(X+5)$, and $u(k)=1+\varepsilon(-5)^k$ is a solution for every
    $\varepsilon$. So the constant solution $1$ is not stable: the absolute value of an error in the initial values is multiplied by $5$ in
@@ -519,8 +520,9 @@ later improvements, due to Morton, Miller, Strang, Laptev, Tadmor, LeVeque, Tref
 Spijker (p. 136 of {cite}`WegertTrefethen1994`). LeVeque and Trefethen proved the inequality with
 the constant $2en$, by an argument with a contour integral that is used here and that they
 describe as essentially the one of Tadmor, and gave the matrices of
-{prf:ref}`thm-kreiss-matrix-theorem`(2) (Sections 2 and 3 of {cite}`LeVequeTrefethen1983`). They
-remark that the factor $2$ is probably unnecessary. This follows from the estimate in
+{prf:ref}`thm-kreiss-matrix-theorem`(2) (Sections 1 to 3 of {cite}`LeVequeTrefethen1983`). They
+remark that the factor $2$ is probably unnecessary (Section 3 of
+{cite}`LeVequeTrefethen1983`). This follows from the estimate in
 {prf:ref}`lem-arc-length-of-a-rational-function`, which is due to Spijker (Theorem 1, p. 133 of
 {cite}`WegertTrefethen1994`). Wegert and Trefethen proved an analogous inequality for the length
 on the sphere and related both to the needle problem of Buffon: the length of a curve is a mean
@@ -534,5 +536,8 @@ series in a normed ring is in `Mathlib/Analysis/SpecificLimits/Normed.lean`, and
 proof of {prf:ref}`thm-perturbed-recurrences` is in `Mathlib/Analysis/ODE/DiscreteGronwall.lean`. The equivalence of (1) and
 (4) in {prf:ref}`thm-powers-tending-to-zero` and a uniform bound for the powers of a real matrix are in
 `TauCeti/Analysis/Matrix/SpectralPower.lean`, and the solutions of a linear recurrence with constant coefficients are described in
-`TauCeti/Algebra/LinearRecurrence/ClosedForm.lean`, both by the Tau Ceti contributors. No declaration was found for the root
+`TauCeti/Algebra/LinearRecurrence/ClosedForm.lean`. The index of an eigenvalue is in
+`TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, and the minimal polynomial of a companion matrix is in
+`TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`. The notion of a power-bounded element of a ring with a topology is in
+`TauCeti/RingTheory/Huber/PowerBounded.lean`. These five files are by the Tau Ceti contributors. No declaration was found for the root
 condition, for the characterisations of power-bounded matrices, or for the Kreiss matrix theorem.
