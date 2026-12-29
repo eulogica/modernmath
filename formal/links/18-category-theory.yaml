@@ -7430,3 +7430,881 @@ ex:actions-of-monoidal-categories:
       The action of a monoidal category on itself, the action of the
       endofunctors, and a monoid as a module over itself.
     checked: 2026-12-29
+
+def:flat-object:
+  - decl: CategoryTheory.ObjectProperty.Monoidal.flat
+    match: definition
+    checked: 2026-12-29
+
+prop:flat-objects:
+  - decl: [CategoryTheory.Abelian.HasFunctorialFlatResolution, CategoryTheory.Abelian.HasFunctorialFlatResolution.mk]
+    match: partial
+    note: >-
+      The condition in (3), as the existence of a functorial epimorphism
+      from a flat object. Statement (1) consists of instances without
+      names in the same file, and (2) is not there.
+    checked: 2026-12-29
+
+def:linear-category:
+  - decl: [CategoryTheory.Linear, CategoryTheory.Functor.Linear]
+    match: definition
+    note: >-
+      In Mathlib a linear category is a preadditive category with module
+      structures on the groups of morphisms, for a semiring of scalars.
+      A linear functor is compatible with the scalars, and additivity is
+      the separate condition Functor.Additive.
+    checked: 2026-12-29
+
+prop:linear-structures-and-the-centre:
+  - decl: [CategoryTheory.Linear.toCatCenter, CategoryTheory.Linear.ofRingMorphism]
+    match: partial
+    note: >-
+      The two maps in (2). Mathlib does not state that they are inverse
+      to each other. The ring structure in (1) is the one of the
+      endomorphisms of the identity functor, and its commutativity is an
+      instance without a name.
+    checked: 2026-12-29
+
+prop:linear-functors:
+  - decl: [CategoryTheory.Functor.linear_iff, CategoryTheory.Functor.linear_of_iso, CategoryTheory.Functor.linear_of_full_essSurj_comp, CategoryTheory.Equivalence.inverseLinear, CategoryTheory.Functor.ratLinear, CategoryTheory.Functor.additive_of_iso, CategoryTheory.Functor.additive_of_full_essSurj_comp, CategoryTheory.Equivalence.inverse_additive]
+    match: same
+    note: >-
+      The first declaration is (1), the second is the second half of
+      (2), the next two are (3), and the fifth is (4). The last three
+      are the parts of (2) and (3) on additivity, which is a separate
+      condition in Mathlib. Composites are an instance without a name in
+      the same file.
+    checked: 2026-12-29
+
+prop:additive-adjoint-functors:
+  - decl: [CategoryTheory.Adjunction.right_adjoint_additive, CategoryTheory.Adjunction.left_adjoint_additive, CategoryTheory.Adjunction.homAddEquiv, CategoryTheory.Functor.additive_of_preserves_binary_products]
+    match: partial
+    note: >-
+      The first three declarations are (1) for the integers. Statement
+      (2) follows from the last one.
+    checked: 2026-12-29
+
+thm:functors-that-preserve-kernels:
+  - decl: [CategoryTheory.Functor.preservesBinaryProducts_of_preservesKernels, CategoryTheory.Functor.preservesFiniteLimits_of_preservesKernels, CategoryTheory.Functor.preservesFiniteColimits_of_preservesCokernels, CategoryTheory.Functor.additive_of_preserves_binary_products]
+    match: same
+    note: >-
+      Mathlib requires that the functor preserves the kernels that
+      exist, and it assumes zero objects in both categories for the
+      statement on finite limits.
+    checked: 2026-12-29
+
+prop:constructions-of-linear-categories:
+  - decl: [CategoryTheory.Linear.oppositeCategory, CategoryTheory.Linear.fullSubcategory, CategoryTheory.Functor.fullSubcategoryInclusionLinear, CategoryTheory.functorCategoryLinear, CategoryTheory.Monad.algebraPreadditive, CategoryTheory.Comonad.coalgebraPreadditive, CategoryTheory.Endofunctor.algebraPreadditive, CategoryTheory.Endofunctor.coalgebraPreadditive]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the fourth is (2). The
+      others are (4) for preadditive categories instead of linear ones.
+      Statement (3) is there for preadditive categories, by instances
+      without names in the file Preadditive/Comma.lean.
+    checked: 2026-12-29
+
+thm:free-linear-category:
+  - decl: [CategoryTheory.Free, CategoryTheory.categoryFree, CategoryTheory.Free.embedding, CategoryTheory.Free.lift, CategoryTheory.Free.lift_linear, CategoryTheory.Free.embeddingLiftIso, CategoryTheory.Free.ext, CategoryTheory.Free.liftUnique]
+    match: partial
+    note: >-
+      The first three declarations are the category and the functor. The
+      others are the universal property for categories in the same
+      universes, where uniqueness is stated up to a natural isomorphism.
+      The last sentence of (2) is there only for natural isomorphisms.
+    checked: 2026-12-29
+
+thm:linear-yoneda:
+  - decl: [CategoryTheory.linearYoneda, CategoryTheory.full_linearYoneda, CategoryTheory.faithful_linearYoneda, CategoryTheory.whiskering_linearYoneda]
+    match: partial
+    note: >-
+      The functor in (2), which is full and faithful. Its values are
+      functors to modules on the opposite category. The isomorphism in
+      (1) is not stated for modules, and the linearity and the
+      preservation of limits in (2) are not stated.
+    checked: 2026-12-29
+
+prop:matrices-of-morphisms:
+  - decl: [CategoryTheory.Limits.biproduct.matrix, CategoryTheory.Limits.biproduct.components, CategoryTheory.Limits.biproduct.matrixEquiv, CategoryTheory.Biprod.ofComponents_eq, CategoryTheory.Biprod.ofComponents_comp]
+    match: partial
+    note: >-
+      The bijection in (1) for finite families, and the rule for the
+      composition in (2) for two summands. The rule for longer sums is
+      the composition of matrices in the category of
+      Definition~\ref{def:additive-envelope}.
+    checked: 2026-12-29
+
+thm:recognition-of-direct-sums:
+  - decl: [CategoryTheory.Limits.isBilimitOfTotal, CategoryTheory.Limits.IsBilimit.total, CategoryTheory.Limits.isBilimitOfIsLimit, CategoryTheory.Limits.isBilimitOfIsColimit, CategoryTheory.Limits.BinaryBicone.isBilimitOfKernelInl, CategoryTheory.Limits.BinaryBicone.isBilimitOfCokernelSnd, CategoryTheory.Limits.BinaryBicone.isLimitSndKernelFork, CategoryTheory.Limits.BinaryBicone.isColimitInlCokernelCofork, CategoryTheory.Limits.isBilimitBinaryBiconeOfIsSplitMonoOfCokernel, CategoryTheory.Limits.isBilimitBinaryBiconeOfIsSplitEpiOfKernel]
+    match: same
+    note: >-
+      The first four declarations are (1), the next four are (2), and
+      the last two are (3). In Mathlib a direct sum is a family of
+      injections and projections that is a limit cone and a colimit
+      cone.
+    checked: 2026-12-29
+
+thm:gaussian-elimination:
+  - decl: [CategoryTheory.Biprod.unipotentUpper, CategoryTheory.Biprod.unipotentLower, CategoryTheory.Biprod.gaussian', CategoryTheory.Biprod.gaussian, CategoryTheory.Biprod.isoElim', CategoryTheory.Biprod.isoElim]
+    match: partial
+    note: >-
+      Statement (1), where the formula for the remaining entry is in the
+      definition of the third declaration, and the last sentence of (2).
+      Mathlib does not state that the matrix is invertible if and only
+      if the remaining entry is. Its matrices have the indices in the
+      other order.
+    checked: 2026-12-29
+
+prop:columns-of-invertible-matrices:
+  - decl: [CategoryTheory.Biprod.column_nonzero_of_iso, CategoryTheory.Biproduct.column_nonzero_of_iso']
+    match: partial
+    note: >-
+      The statement on columns for an isomorphism, for two summands and
+      for finite families.
+    checked: 2026-12-29
+
+thm:addition-from-biproducts:
+  - decl: [CategoryTheory.SemiadditiveOfBinaryBiproducts.addCommMonoidHomOfHasBinaryBiproducts, CategoryTheory.SemiadditiveOfBinaryBiproducts.add_eq_right_addition, CategoryTheory.SemiadditiveOfBinaryBiproducts.add_eq_left_addition, CategoryTheory.SemiadditiveOfBinaryBiproducts.add_comp, CategoryTheory.SemiadditiveOfBinaryBiproducts.comp_add, CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts]
+    match: partial
+    note: >-
+      The existence of the addition in (1) and its formulas. The last
+      declaration is the uniqueness for structures of a preadditive
+      category. Statement (2) is not in Mathlib.
+    checked: 2026-12-29
+
+thm:commutative-group-objects-and-additive-categories:
+  - decl: [CategoryTheory.Preadditive.toCommGrp, CategoryTheory.Preadditive.commGrpEquivalence]
+    match: partial
+    note: >-
+      The equivalence of an additive category with the category of its
+      commutative group objects in (1). Statement (2) is not there.
+    checked: 2026-12-29
+
+def:additive-envelope:
+  - decl: [CategoryTheory.Mat_, CategoryTheory.Mat_.embedding]
+    match: definition
+    note: >-
+      The objects are families indexed by finite types instead of
+      sequences.
+    checked: 2026-12-29
+
+thm:additive-envelope:
+  - decl: [CategoryTheory.Mat_.hasFiniteBiproducts, CategoryTheory.Mat_.isoBiproductEmbedding]
+    match: partial
+    note: >-
+      The first declaration says that finite direct sums exist, and the
+      second is the first sentence of (2). The preadditive structure and
+      the properties of the embedding are instances without names in the
+      same file. Statement (3) is not there.
+    checked: 2026-12-29
+
+thm:universal-property-of-the-additive-envelope:
+  - decl: [CategoryTheory.Mat_.lift, CategoryTheory.Mat_.embeddingLiftIso, CategoryTheory.Mat_.liftUnique, CategoryTheory.Mat_.ext]
+    match: partial
+    note: >-
+      The extension of a functor to an additive category in the same
+      universes, and its uniqueness up to a natural isomorphism. The
+      equivalence of categories of functors is not stated.
+    checked: 2026-12-29
+
+prop:additive-envelopes-and-functors:
+  - decl: [CategoryTheory.Functor.mapMat_, CategoryTheory.Functor.mapMatId, CategoryTheory.Functor.mapMatComp]
+    match: partial
+    note: >-
+      The functor in (1) and its compatibility with identities and
+      composites. Statement (2) is not there.
+    checked: 2026-12-29
+
+cor:characterisation-of-the-additive-envelope:
+  - decl: CategoryTheory.Mat_.equivalenceSelfOfHasFiniteBiproducts
+    match: partial
+    note: >-
+      One direction of the last sentence, for categories whose morphisms
+      lie in the universe below that of the objects.
+    checked: 2026-12-29
+
+thm:matrices-over-a-ring:
+  - decl: [CategoryTheory.Mat, CategoryTheory.Mat.equivalenceSingleObj]
+    match: partial
+    note: >-
+      The category of matrices and its equivalence with the additive
+      envelope of a ring. Mathlib uses finite types instead of natural
+      numbers, and the opposite ring because of its order of
+      composition, and the equivalence is stated for rings in the lowest
+      universe. The comparison with free modules is not there.
+    checked: 2026-12-29
+
+def:homotopy-of-morphisms-of-arrows:
+  - decl: [CategoryTheory.Arrow.LeftHomotopy, CategoryTheory.Arrow.RightHomotopy, CategoryTheory.Arrow.leftHomotopic, CategoryTheory.Arrow.rightHomotopic]
+    match: definition
+    checked: 2026-12-29
+
+prop:homotopies-of-morphisms-of-arrows:
+  - decl: [CategoryTheory.Arrow.LeftHomotopy.equivSubZero, CategoryTheory.Arrow.RightHomotopy.equivSubZero, CategoryTheory.Arrow.RightHomotopy.add, CategoryTheory.Arrow.RightHomotopy.compLeft, CategoryTheory.Arrow.RightHomotopy.compRight, CategoryTheory.Arrow.leftHomotopy_congruence, CategoryTheory.Arrow.rightHomotopy_congruence]
+    match: same
+    note: >-
+      The declarations on the addition and on composites also exist for
+      left homotopies.
+    checked: 2026-12-29
+
+def:freyd-category:
+  - decl: [CategoryTheory.Preadditive.RightFreyd, CategoryTheory.Preadditive.RightFreyd.quotient, CategoryTheory.Preadditive.RightFreyd.functor]
+    match: definition
+    checked: 2026-12-29
+
+thm:freyd-category-basic:
+  - decl: [CategoryTheory.Preadditive.RightFreyd.quotient_map_eq_iff, CategoryTheory.Preadditive.RightFreyd.epi_of_isIso_right, CategoryTheory.Preadditive.RightFreyd.Candidate.cokernelCofork, CategoryTheory.Preadditive.RightFreyd.Candidate.isColimitCokernelCofork]
+    match: partial
+    note: >-
+      The second declaration is (2), and the last two are (3). The
+      preadditive structure and the properties of the embedding in (1)
+      are instances without names in the same file, and direct sums are
+      not there. Statement (4) is not there.
+    checked: 2026-12-29
+
+def:weak-kernel:
+  - decl: [CategoryTheory.Limits.HasWeakKernel, CategoryTheory.Limits.HasWeakKernels, CategoryTheory.Limits.weakKernel, CategoryTheory.Limits.weakKernel.ι, CategoryTheory.Limits.weakKernel.lift, CategoryTheory.Limits.weakKernel.lift_ι]
+    match: definition
+    note: >-
+      The definition is by weak limits, for categories with zero
+      morphisms. The third declaration chooses a weak kernel, and the
+      last two are its property.
+    checked: 2026-12-29
+
+lem:kernels-in-a-normal-category:
+  - decl: [CategoryTheory.NonPreadditiveAbelian.monoIsKernelOfCokernel, CategoryTheory.NonPreadditiveAbelian.epiIsCokernelOfKernel, CategoryTheory.NormalMonoCategory.hasEqualizers, CategoryTheory.NormalEpiCategory.hasCoequalizers, CategoryTheory.NormalEpiCategory.mono_of_zero_kernel, CategoryTheory.NormalMonoCategory.epi_of_zero_cokernel]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next two are (2), and the
+      last two are the sufficient conditions in (3).
+    checked: 2026-12-29
+
+def:normal-category:
+  - decl: CategoryTheory.NonPreadditiveAbelian
+    match: definition
+    note: >-
+      Mathlib gives no name to a normal category, and this class is used
+      to construct the addition.
+    checked: 2026-12-29
+
+thm:normal-categories-are-abelian:
+  - decl: [CategoryTheory.NonPreadditiveAbelian.preadditive, CategoryTheory.NonPreadditiveAbelian.abelian, CategoryTheory.Abelian.nonPreadditiveAbelian]
+    match: partial
+    note: >-
+      The construction of the addition, the abelian category that it
+      defines, and the converse. The uniqueness of the addition is
+      linked at Theorem~\ref{thm:addition-from-biproducts}.
+    checked: 2026-12-29
+
+prop:criterion-for-abelian-categories:
+  - decl: [CategoryTheory.Abelian.ofCoimageImageComparisonIsIso, CategoryTheory.Abelian.AbelianStruct, CategoryTheory.Abelian.mk', CategoryTheory.Abelian.epiIsCokernelOfKernel, CategoryTheory.Abelian.monoIsKernelOfCokernel]
+    match: same
+    note: >-
+      The second and the third declaration are the sufficiency of (2),
+      and the last two are the necessity of (3). Mathlib defines abelian
+      categories by a condition like (3), and the first declaration is
+      the sufficiency of the definition by coimages and images.
+    checked: 2026-12-29
+
+thm:subobjects-and-quotient-objects:
+  - decl: CategoryTheory.Abelian.subobjectIsoSubobjectOp
+    match: same
+    note: >-
+      The isomorphism of ordered sets. The lattice of subobjects is an
+      instance without a name in the file Subobject/Lattice.lean.
+    checked: 2026-12-29
+
+prop:kernels-in-the-opposite-category:
+  - decl: [CategoryTheory.kernelOpOp, CategoryTheory.cokernelOpOp, CategoryTheory.imageOpOp, CategoryTheory.ShortComplex.exact_op_iff]
+    match: same
+    checked: 2026-12-29
+
+thm:categories-of-functors-are-abelian:
+  - decl: [CategoryTheory.Abelian.functorCategoryAbelian, CategoryTheory.Abelian.FunctorCategory.coimageObjIso, CategoryTheory.Abelian.FunctorCategory.imageObjIso]
+    match: partial
+    note: >-
+      Statement (1) and the pointwise images. Exactness at every object
+      in (2) and the case of additive functors are not there.
+    checked: 2026-12-29
+
+thm:transfer-of-abelian-categories:
+  - decl: [CategoryTheory.abelianOfAdjunction, CategoryTheory.abelianOfEquivalence, CategoryTheory.AbelianOfAdjunction.hasKernels, CategoryTheory.AbelianOfAdjunction.hasCokernels]
+    match: partial
+    note: >-
+      The first declaration is (2) for a functor F to an abelian
+      category with a left exact left adjoint G that preserves zero
+      morphisms, and with any isomorphism from the composite of F and G
+      to the identity. The second is (3). Statement (1) without an
+      adjunction and the exactness of the functors are not there.
+    checked: 2026-12-29
+
+def:pseudo-element:
+  - decl: [CategoryTheory.Abelian.PseudoEqual, CategoryTheory.Abelian.Pseudoelement, CategoryTheory.Abelian.Pseudoelement.pseudoApply]
+    match: definition
+    checked: 2026-12-29
+
+thm:pseudo-elements-and-subobjects:
+  - decl: [CategoryTheory.Abelian.Pseudoelement.setoid, CategoryTheory.Abelian.Pseudoelement.ModuleCat.eq_range_of_pseudoequal]
+    match: partial
+    note: >-
+      The first declaration says that pseudo-equality is an equivalence
+      relation, and the second is one direction of the first sentence
+      for modules.
+    checked: 2026-12-29
+
+thm:rules-for-pseudo-elements:
+  - decl: [CategoryTheory.Abelian.Pseudoelement.eq_zero_iff, CategoryTheory.Abelian.Pseudoelement.pseudo_injective_of_mono, CategoryTheory.Abelian.Pseudoelement.zero_of_map_zero, CategoryTheory.Abelian.Pseudoelement.mono_of_zero_of_map_zero, CategoryTheory.Abelian.Pseudoelement.pseudo_surjective_of_epi, CategoryTheory.Abelian.Pseudoelement.epi_of_pseudo_surjective, CategoryTheory.Abelian.Pseudoelement.pseudo_exact_of_exact, CategoryTheory.Abelian.Pseudoelement.exact_of_pseudo_exact]
+    match: same
+    note: >-
+      The first declaration is (1), the next three are (2), the two
+      after them are (3), and the last two are (4).
+    checked: 2026-12-29
+
+prop:differences-of-pseudo-elements:
+  - decl: CategoryTheory.Abelian.Pseudoelement.sub_of_eq_image
+    match: partial
+    note: >-
+      Mathlib states only the first of the two properties of z.
+    checked: 2026-12-29
+
+prop:pseudo-elements-of-pullbacks:
+  - decl: CategoryTheory.Abelian.Pseudoelement.pseudo_pullback
+    match: same
+    checked: 2026-12-29
+
+def:simple-object:
+  - decl: [CategoryTheory.Simple, CategoryTheory.simple_iff_subobject_isSimpleOrder]
+    match: definition
+    note: >-
+      Mathlib defines simple objects by the condition that a
+      monomorphism to the object is an isomorphism if and only if it is
+      not zero. The second declaration is the comparison with the
+      definition by subobjects.
+    checked: 2026-12-29
+
+prop:characterisations-of-simple-objects:
+  - decl: [CategoryTheory.isIso_of_mono_of_ne_zero, CategoryTheory.isIso_of_epi_of_ne_zero, CategoryTheory.simple_of_cosimple, CategoryTheory.indecomposable_of_simple, CategoryTheory.subobject_simple_iff_isAtom]
+    match: partial
+    note: >-
+      The first three declarations are (1), the fourth is (2), and the
+      last one is the first sentence of (3).
+    checked: 2026-12-29
+
+thm:schurs-lemma-in-abelian-categories:
+  - decl: [CategoryTheory.mono_of_ne_zero_from_simple, CategoryTheory.epi_of_ne_zero_to_simple, CategoryTheory.isIso_of_hom_simple, CategoryTheory.isIso_iff_ne_zero]
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2).
+      Statement (3) is an instance without a name in the file
+      Preadditive/Schur.lean.
+    checked: 2026-12-29
+
+cor:schurs-lemma-over-algebraically-closed-fields:
+  - decl: [CategoryTheory.endomorphism_simple_eq_smul_id, CategoryTheory.finrank_endomorphism_simple_eq_one, CategoryTheory.finrank_hom_simple_simple_eq_one_iff, CategoryTheory.finrank_hom_simple_simple_eq_zero_iff, CategoryTheory.finrank_hom_simple_simple]
+    match: same
+    note: >-
+      The declarations on two simple objects assume that the space of
+      morphisms between them has finite dimension as well, and the last
+      one assumes it for all pairs of objects.
+    checked: 2026-12-29
+
+def:hom-orthogonal-family:
+  - decl: CategoryTheory.HomOrthogonal
+    match: definition
+    checked: 2026-12-29
+
+thm:matrices-for-hom-orthogonal-families:
+  - decl: [CategoryTheory.HomOrthogonal.matrixDecomposition, CategoryTheory.HomOrthogonal.matrixDecompositionAddEquiv, CategoryTheory.HomOrthogonal.matrixDecomposition_id, CategoryTheory.HomOrthogonal.matrixDecomposition_comp, CategoryTheory.HomOrthogonal.matrixDecompositionLinearEquiv]
+    match: same
+    note: >-
+      The sums are given by functions from a finite set to the index
+      set, and m(i) is the number of elements in the fibre over i.
+    checked: 2026-12-29
+
+cor:multiplicities-in-hom-orthogonal-families:
+  - decl: CategoryTheory.HomOrthogonal.equiv_of_iso
+    match: partial
+    note: >-
+      The first statement, for rings of endomorphisms with the invariant
+      basis number property. The case of simple objects follows from the
+      instance that says that their rings of endomorphisms are division
+      rings.
+    checked: 2026-12-29
+
+def:noetherian-object:
+  - decl: [CategoryTheory.IsNoetherianObject, CategoryTheory.IsArtinianObject, CategoryTheory.Noetherian, CategoryTheory.Artinian, CategoryTheory.isNoetherianObject_iff_monotone_chain_condition, CategoryTheory.isArtinianObject_iff_antitone_chain_condition]
+    match: definition
+    note: >-
+      Mathlib defines the conditions by the well-foundedness of the
+      order on the subobjects, and the last two declarations are the
+      comparison with chains.
+    checked: 2026-12-29
+
+thm:extensions-of-noetherian-objects:
+  - decl: [CategoryTheory.isNoetherianObject_of_mono, CategoryTheory.isArtinianObject_of_mono]
+    match: partial
+    note: >-
+      Subobjects of Noetherian and of Artinian objects have the same
+      property. The other parts are not there.
+    checked: 2026-12-29
+
+prop:simple-subobjects-of-artinian-objects:
+  - decl: [CategoryTheory.exists_simple_subobject, CategoryTheory.simpleSubobject]
+    match: partial
+    note: >-
+      The statement on Artinian objects.
+    checked: 2026-12-29
+
+def:exact-colimits-of-a-shape:
+  - decl: [CategoryTheory.HasExactColimitsOfShape, CategoryTheory.HasExactLimitsOfShape]
+    match: definition
+    note: >-
+      The definition of exact limits is direct, and not by the opposite
+      category.
+    checked: 2026-12-29
+
+prop:exact-colimits-basic:
+  - decl: [CategoryTheory.hasExactColimitsOfShape_of_preservesMono, CategoryTheory.hasExactColimitsOfShape_of_final, CategoryTheory.hasExactColimitsOfShape_discrete_finite]
+    match: same
+    note: >-
+      The first declaration is (1), the second is (3), and the third is
+      (2).
+    checked: 2026-12-29
+
+thm:equivalent-forms-of-ab5:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.mono_of_isColimit_monoOver, CategoryTheory.IsGrothendieckAbelian.subobjectMk_of_isColimit_eq_iSup]
+    match: partial
+    note: >-
+      For a Grothendieck category, a filtered colimit of subobjects of
+      an object is a subobject, and it is the union of these subobjects.
+      The equivalence of the conditions is not there.
+    checked: 2026-12-29
+
+thm:kernels-of-morphisms-into-filtered-colimits:
+  - decl: CategoryTheory.Limits.IsColimit.mono_ι_app_of_isFiltered
+    match: partial
+    note: >-
+      The first assertion of (2).
+    checked: 2026-12-29
+
+thm:ab5-implies-ab4:
+  - decl: [CategoryTheory.AB4.of_AB5, CategoryTheory.CountableAB4.of_countableAB5]
+    match: partial
+    note: >-
+      The first declaration is (1), and the second is (2). Statement (3)
+      is not there.
+    checked: 2026-12-29
+
+thm:exact-colimits-and-homology:
+  - decl: [CategoryTheory.Limits.colim.exact_mapShortComplex, CategoryTheory.Limits.colim.map_mono', CategoryTheory.Limits.colim.map_epi']
+    match: partial
+    note: >-
+      Statement (1), and the corresponding statements on monomorphisms
+      and epimorphisms.
+    checked: 2026-12-29
+
+thm:exact-colimits-are-universal:
+  - decl: [CategoryTheory.Limits.IsColimit.pullbackOfHasExactColimitsOfShape, CategoryTheory.Limits.IsColimit.pullback_hom_ext, CategoryTheory.Limits.IsColimit.pullback_zero_ext]
+    match: same
+    note: >-
+      The first declaration is (1), and the last one is (2).
+    checked: 2026-12-29
+
+thm:exact-colimits-in-functor-and-sheaf-categories:
+  - decl: [CategoryTheory.Adjunction.hasExactColimitsOfShape, CategoryTheory.Sheaf.hasExactColimitsOfShape, CategoryTheory.Sheaf.ab5ofSize]
+    match: same
+    note: >-
+      The first declaration is (2), and the others are (3). Statement
+      (1) is an instance without a name in the file
+      Abelian/GrothendieckAxioms/FunctorCategory.lean.
+    checked: 2026-12-29
+
+thm:basic-properties-of-grothendieck-categories:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.wellPowered, CategoryTheory.IsGrothendieckAbelian.hasLimits, CategoryTheory.IsGrothendieckAbelian.ab4OfSize, CategoryTheory.IsGrothendieckAbelian.of_equivalence]
+    match: partial
+    note: >-
+      The declarations are the first sentence of (2), and (3), (4), and
+      (5). The definition of a Grothendieck category in Mathlib is by a
+      separator.
+    checked: 2026-12-29
+
+cor:adjoints-between-grothendieck-categories:
+  - decl: CategoryTheory.isLeftAdjoint_of_preservesColimits_of_isSeparating
+    match: partial
+    note: >-
+      The sufficient condition in (1), as the special adjoint functor
+      theorem for a cocomplete category that is well-copowered and has a
+      small separating set. Statement (2) is not there.
+    checked: 2026-12-29
+
+thm:constructions-of-grothendieck-categories:
+  - decl: CategoryTheory.Sheaf.isGrothendieckAbelian_of_essentiallySmall
+    match: partial
+    note: >-
+      Statement (4) for sheaves with values in a Grothendieck category
+      on an essentially small site. The case of a small site is an
+      instance without a name in the same file, and the case of modules
+      over a ring in (3) is one in the file
+      Algebra/Category/ModuleCat/AB.lean.
+    checked: 2026-12-29
+
+thm:ind-objects-of-an-abelian-category:
+  - decl: [CategoryTheory.Limits.isGrothendieckAbelian_ind, CategoryTheory.Ind.yoneda, CategoryTheory.Ind.yoneda.fullyFaithful, CategoryTheory.Ind.isSeparating_range_yoneda, CategoryTheory.Ind.leftExactFunctorEquivalence, AddCommGrpCat.leftExactFunctorForgetEquivalence]
+    match: partial
+    note: >-
+      The first declaration is the first sentence. The next two are the
+      functor from the category to its ind-objects, which is full and
+      faithful, and which preserves limits and finite colimits by
+      instances without names, and the fourth one says that its values
+      form a separating set. The last two compare ind-objects with left
+      exact functors to sets, and these with left exact functors to
+      abelian groups.
+    checked: 2026-12-29
+
+thm:morphisms-into-kappa-filtered-colimits:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.IsPresentable.injectivity₀, CategoryTheory.IsGrothendieckAbelian.IsPresentable.injectivity, CategoryTheory.IsGrothendieckAbelian.IsPresentable.surjectivity, CategoryTheory.IsGrothendieckAbelian.preservesColimit_coyoneda_obj_of_mono]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last two are (2).
+    checked: 2026-12-29
+
+thm:baer-criterion-in-grothendieck-categories:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.generatingMonomorphisms, CategoryTheory.IsGrothendieckAbelian.generatingMonomorphisms_rlp, CategoryTheory.IsGrothendieckAbelian.llp_rlp_monomorphisms]
+    match: general
+    note: >-
+      A morphism has the right lifting property with respect to all
+      monomorphisms if it has this property for the inclusions of the
+      subobjects of a generator. The statement is the case of the
+      morphism from an object to 0.
+    checked: 2026-12-29
+
+thm:functorial-injective-embeddings:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.monoMapFactorizationDataRlp, CategoryTheory.IsGrothendieckAbelian.enoughInjectives]
+    match: partial
+    note: >-
+      The first declaration factors every morphism functorially, and the
+      second states the existence of injective embeddings.
+    checked: 2026-12-29
+
+cor:injective-coseparator:
+  - decl: [CategoryTheory.Abelian.has_injective_coseparator, CategoryTheory.IsGrothendieckAbelian.hasExt]
+    match: partial
+    note: >-
+      The first declaration gives an injective coseparator for a
+      category with limits, enough injective objects, and a separator.
+      The second is the last statement of (2).
+    checked: 2026-12-29
+
+thm:tensor-products-with-an-object:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.tensorObj, CategoryTheory.IsGrothendieckAbelian.tensorObjPreadditiveCoyonedaObjAdjunction]
+    match: partial
+    note: >-
+      The functor and the adjunction, for a Grothendieck category.
+    checked: 2026-12-29
+
+lem:monomorphisms-and-tensor-products-with-a-generator:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.GabrielPopescuAux.kernel_ι_d_comp_d, CategoryTheory.IsGrothendieckAbelian.GabrielPopescuAux.exists_d_comp_eq_d]
+    match: partial
+    note: >-
+      The first declaration contains the main step of the proof, a
+      comparison of two kernels. The second is an extension property for
+      injective objects, which Mathlib uses in place of this lemma.
+    checked: 2026-12-29
+
+thm:gabriel-popescu:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.full, CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.preservesInjectiveObjects, CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.preservesFiniteLimits]
+    match: same
+    note: >-
+      The first declaration says that the functor in (1) is full, and it
+      is faithful because its object is a separator. So the counit of
+      the adjunction is an isomorphism. The second declaration is not a
+      part of the theorem, and the last one is (2).
+    checked: 2026-12-29
+
+cor:injective-objects-and-gabriel-popescu:
+  - decl: CategoryTheory.IsGrothendieckAbelian.GabrielPopescu.preservesInjectiveObjects
+    match: partial
+    note: >-
+      One direction.
+    checked: 2026-12-29
+
+thm:projective-generators-and-modules:
+  - decl: [CategoryTheory.Abelian.preadditiveCoyonedaObj_map_surjective, CategoryTheory.Abelian.full_comp_preadditiveCoyonedaObj]
+    match: partial
+    note: >-
+      Statement (2). The exactness in (1) is linked at
+      Theorem~\ref{thm:projective-objects-in-abelian-categories}.
+    checked: 2026-12-29
+
+thm:embedding-into-modules:
+  - decl: [CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.EmbeddingRing, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.faithful_embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.full_embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.preservesFiniteLimits_embedding, CategoryTheory.Abelian.IsGrothendieckAbelian.OppositeModuleEmbedding.preservesFiniteColimits_embedding]
+    match: partial
+    note: >-
+      The set of objects is given by a full functor from a nonempty
+      small category, and the composite with the embedding is full. So
+      the bijection is there only for two objects of the set.
+    checked: 2026-12-29
+
+def:serre-class:
+  - decl: [CategoryTheory.ObjectProperty.IsSerreClass, CategoryTheory.ObjectProperty.prop_iff_of_shortExact]
+    match: definition
+    checked: 2026-12-29
+
+prop:properties-of-serre-classes:
+  - decl: CategoryTheory.ObjectProperty.prop_X₂_of_exact
+    match: partial
+    note: >-
+      Statement (1). The inverse image in (3) is an instance without a
+      name in the file Abelian/SerreClass/Basic.lean.
+    checked: 2026-12-29
+
+def:morphisms-modulo-a-serre-class:
+  - decl: [CategoryTheory.ObjectProperty.monoModSerre, CategoryTheory.ObjectProperty.epiModSerre, CategoryTheory.ObjectProperty.isoModSerre]
+    match: definition
+    checked: 2026-12-29
+
+prop:morphisms-modulo-a-serre-class:
+  - decl: [CategoryTheory.ObjectProperty.monoModSerre_iff, CategoryTheory.ObjectProperty.epiModSerre_iff, CategoryTheory.ObjectProperty.isoModSerre_iff, CategoryTheory.ObjectProperty.exists_isoModSerre_comp_eq_zero_iff, CategoryTheory.ObjectProperty.exists_comp_isoModSerre_eq_zero_iff]
+    match: same
+    note: >-
+      The first three declarations unfold the definition, and the last
+      two are (3). The closure under composition, the property for two
+      out of three morphisms, and the stability under pullbacks and
+      pushouts are instances without names in the file
+      Abelian/SerreClass/MorphismProperty.lean.
+    checked: 2026-12-29
+
+thm:quotient-by-a-serre-class:
+  - decl: [CategoryTheory.ObjectProperty.SerreClassLocalization.abelian, CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteLimits, CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteColimits, CategoryTheory.ObjectProperty.SerreClassLocalization.map_eq_zero_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.isZero_obj_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.mono_map_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.epi_map_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.isIso_map_iff]
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2), and
+      the last three are (3). The statements are for an arbitrary
+      additive localisation functor to a preadditive category. That the
+      localised category has such an addition is given by instances
+      without names in the file
+      Localization/CalculusOfFractions/Preadditive.lean.
+    checked: 2026-12-29
+
+thm:universal-property-of-the-quotient-category:
+  - decl: [CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteLimits_comp_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.preservesFiniteColimits_comp_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.exactFunctor_comp_iff, CategoryTheory.ObjectProperty.SerreClassLocalization.whiskeringLeft, CategoryTheory.ObjectProperty.SerreClassLocalization.fullyFaithfulWhiskeringLeft, CategoryTheory.ObjectProperty.SerreClassLocalization.essImage_whiskeringLeft]
+    match: partial
+    note: >-
+      The first three declarations are (2), and the others are (1) as a
+      description of the category of exact functors. Statement (3) is
+      not there.
+    checked: 2026-12-29
+
+thm:quotients-and-fully-faithful-adjoints:
+  - decl: [CategoryTheory.Abelian.isLocalization_isoModSerre_kernel_of_leftAdjoint, CategoryTheory.Abelian.isoModSerre_kernel_eq_inverseImage_isomorphisms, CategoryTheory.Abelian.isoModSerre_kernel_eq_isLocal_of_rightAdjoint]
+    match: same
+    note: >-
+      The first declaration says that the exact functor is a
+      localisation at the isomorphisms modulo its kernel.
+    checked: 2026-12-29
+
+def:preradical:
+  - decl: [CategoryTheory.Abelian.Preradical, CategoryTheory.Abelian.Preradical.r, CategoryTheory.Abelian.Preradical.ι, CategoryTheory.Abelian.Preradical.IsIdempotent, CategoryTheory.Abelian.Preradical.isRadical, CategoryTheory.Abelian.Radical]
+    match: definition
+    note: >-
+      Mathlib defines a radical by the colon of the preradical with
+      itself. The comparison with the condition on this page is linked
+      at Theorem~\ref{thm:product-and-colon-of-preradicals}. The two
+      classes of objects are not there.
+    checked: 2026-12-29
+
+def:product-and-colon-of-preradicals:
+  - decl: [CategoryTheory.Abelian.Preradical.colon, CategoryTheory.Abelian.Preradical.isPullback_colon, CategoryTheory.Abelian.Preradical.isPullback_colon_obj, CategoryTheory.Abelian.Preradical.toColon]
+    match: partial
+    note: >-
+      The colon. The product is not defined.
+    checked: 2026-12-29
+
+thm:product-and-colon-of-preradicals:
+  - decl: [CategoryTheory.Abelian.Preradical.isIso_toColon_iff, CategoryTheory.Abelian.Preradical.isRadical_iff_isIso, CategoryTheory.Abelian.Preradical.isRadical_iff_isZero]
+    match: partial
+    note: >-
+      Statement (2) without the part on idempotent preradicals.
+    checked: 2026-12-29
+
+def:torsion-theory:
+  - decl: [CategoryTheory.Abelian.TorsionTheory, CategoryTheory.Abelian.IsTorsionClass, CategoryTheory.Abelian.IsTorsionFreeClass]
+    match: definition
+    checked: 2026-12-29
+
+prop:orthogonal-classes:
+  - decl: [CategoryTheory.Abelian.TorsionTheory.generated_by, CategoryTheory.Abelian.TorsionTheory.cogenerated_by, CategoryTheory.Abelian.TorsionTheory.isTorsionClass, CategoryTheory.Abelian.TorsionTheory.isTorsionFreeClass]
+    match: partial
+    note: >-
+      The torsion theories in (1), and one half of (2) in the last two
+      declarations. The closure properties in (3) are instances without
+      names in the same file.
+    checked: 2026-12-29
+
+thm:characterisation-of-torsion-classes:
+  - decl: [CategoryTheory.Abelian.isTorsionClass_iff_of_wellPowered, CategoryTheory.Abelian.isTorsionFreeClass_iff_of_wellPowered, CategoryTheory.ObjectProperty.leftOrthogonal_rightOrthogonal_eq_self, CategoryTheory.ObjectProperty.rightOrthogonal_cokernel_sSup]
+    match: partial
+    note: >-
+      The first two declarations are the first sentence and its dual,
+      and the third one is the main step of the proof. The last one says
+      that the quotient of an object by its largest torsion subobject is
+      torsion-free. The canonical short exact sequence is not stated.
+    checked: 2026-12-29
+
+def:projective-object:
+  - decl: [CategoryTheory.Projective, CategoryTheory.EnoughProjectives, CategoryTheory.ProjectivePresentation, CategoryTheory.Injective, CategoryTheory.EnoughInjectives, CategoryTheory.InjectivePresentation]
+    match: definition
+    checked: 2026-12-29
+
+thm:characterisations-of-projective-objects:
+  - decl: [CategoryTheory.Projective.projective_iff_preservesEpimorphisms_coyoneda_obj, CategoryTheory.projective_iff_llp_epimorphisms_of_isZero, CategoryTheory.projective_iff_llp_epimorphisms_zero, CategoryTheory.injective_iff_rlp_monomorphisms_of_isZero, CategoryTheory.injective_iff_rlp_monomorphisms_zero]
+    match: partial
+    note: >-
+      The first declaration is (1), and the others are (2) for a zero
+      object, together with the dual statement. Statement (3) is not
+      there.
+    checked: 2026-12-29
+
+thm:projective-objects-in-abelian-categories:
+  - decl: [CategoryTheory.preservesHomology_preadditiveCoyonedaObj_of_projective, CategoryTheory.preservesFiniteColimits_preadditiveCoyonedaObj_of_projective, CategoryTheory.projective_of_preservesFiniteColimits_preadditiveCoyonedaObj, CategoryTheory.preservesHomology_preadditiveYonedaObj_of_injective, CategoryTheory.preservesFiniteColimits_preadditiveYonedaObj_of_injective, CategoryTheory.injective_of_preservesFiniteColimits_preadditiveYonedaObj]
+    match: partial
+    note: >-
+      The equivalence of (1), (2), and (3), and the dual statement.
+      Condition (4) on splitting is not there. The values of the
+      functors are modules over the ring of endomorphisms.
+    checked: 2026-12-29
+
+prop:closure-properties-of-projective-objects:
+  - decl: [CategoryTheory.Retract.projective, CategoryTheory.Projective.iso_iff, CategoryTheory.Projective.zero_projective]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third is the last part
+      of (2) for a zero object. Coproducts are instances without names
+      in the file Preadditive/Projective/Basic.lean.
+    checked: 2026-12-29
+
+thm:projective-objects-and-adjoint-functors:
+  - decl: [CategoryTheory.Functor.preservesProjectiveObjects_of_adjunction_of_preservesEpimorphisms, CategoryTheory.Functor.preservesEpimorphisms_of_adjunction_of_preservesProjectiveObjects, CategoryTheory.Adjunction.projective_of_map_projective, CategoryTheory.Adjunction.mapProjectivePresentation, CategoryTheory.Equivalence.map_projective_iff, CategoryTheory.Equivalence.enoughProjectives_iff, CategoryTheory.Functor.preservesInjectiveObjects_of_adjunction_of_preservesMonomorphisms, CategoryTheory.Functor.preservesMonomorphisms_of_adjunction_of_preservesInjectiveObjects]
+    match: partial
+    note: >-
+      The first two declarations are (1) and (2), the third is (3), and
+      the fourth is a part of (4). The next two are the statement on
+      equivalences. The last two are the dual statements of (1) and (2).
+    checked: 2026-12-29
+
+thm:epimorphisms-with-injective-kernel:
+  - decl: [CategoryTheory.Abelian.epiWithInjectiveKernel, CategoryTheory.Abelian.epiWithInjectiveKernel_iff, CategoryTheory.Abelian.epiWithInjectiveKernel_of_iso, CategoryTheory.Abelian.epiWithInjectiveKernel_iff_of_isZero, CategoryTheory.Abelian.epiWithInjectiveKernel.hasLiftingProperty]
+    match: partial
+    note: >-
+      The equivalence of (1) and (2), the lifting property, and the
+      closure properties for composites and retracts as instances
+      without names.
+    checked: 2026-12-29
+
+def:internally-projective-object:
+  - decl: [CategoryTheory.InternallyProjective, CategoryTheory.isInternallyProjective]
+    match: definition
+    note: >-
+      In Mathlib the internal Hom functor of P is right adjoint to the
+      tensor product with P on the left.
+    checked: 2026-12-29
+
+prop:internally-projective-objects:
+  - decl: CategoryTheory.InternallyProjective.ofRetract
+    match: partial
+    note: >-
+      The statement on retracts in (1).
+    checked: 2026-12-29
+
+def:projective-resolution-of-an-object:
+  - decl: [CategoryTheory.ProjectiveResolution, CategoryTheory.InjectiveResolution]
+    match: definition
+    checked: 2026-12-29
+
+thm:comparison-of-projective-resolutions:
+  - decl: [CategoryTheory.ProjectiveResolution.lift, CategoryTheory.ProjectiveResolution.liftHomotopy, CategoryTheory.ProjectiveResolution.homotopyEquiv, CategoryTheory.InjectiveResolution.desc, CategoryTheory.InjectiveResolution.descHomotopy, CategoryTheory.InjectiveResolution.homotopyEquiv]
+    match: partial
+    note: >-
+      The first three declarations are for projective resolutions, and
+      the others are for injective resolutions. Mathlib assumes in (1)
+      that both complexes are resolutions by projective objects.
+      Statement (2) is there.
+    checked: 2026-12-29
+
+cor:functor-of-projective-resolutions:
+  - decl: [CategoryTheory.projectiveResolutions, CategoryTheory.ProjectiveResolution.iso, CategoryTheory.ProjectiveResolution.iso_hom_naturality, CategoryTheory.ProjectiveResolution.of, CategoryTheory.injectiveResolutions]
+    match: partial
+    note: >-
+      The functor and its comparison with other resolutions. Mathlib
+      does not state that it is fully faithful.
+    checked: 2026-12-29
+
+def:left-derived-functors:
+  - decl: [CategoryTheory.Functor.leftDerived, CategoryTheory.Functor.leftDerivedToHomotopyCategory, CategoryTheory.Functor.fromLeftDerivedZero]
+    match: definition
+    note: >-
+      Acyclic objects are not defined there.
+    checked: 2026-12-29
+
+thm:properties-of-left-derived-functors:
+  - decl: [CategoryTheory.ProjectiveResolution.isoLeftDerivedObj, CategoryTheory.Functor.isZero_leftDerived_obj_projective_succ, CategoryTheory.Functor.leftDerived_map_eq, CategoryTheory.Functor.leftDerivedZeroIsoSelf]
+    match: partial
+    note: >-
+      The second declaration is a part of (1), and the last one is a
+      part of (3). The long exact sequence is not there.
+    checked: 2026-12-29
+
+prop:left-derived-functors-and-natural-transformations:
+  - decl: [CategoryTheory.NatTrans.leftDerived, CategoryTheory.NatTrans.leftDerived_id, CategoryTheory.NatTrans.leftDerived_comp]
+    match: partial
+    note: >-
+      The first sentence of (1).
+    checked: 2026-12-29
+
+def:projective-dimension:
+  - decl: [CategoryTheory.projectiveDimension, CategoryTheory.HasProjectiveDimensionLT, CategoryTheory.HasProjectiveDimensionLE, CategoryTheory.injectiveDimension, CategoryTheory.HasInjectiveDimensionLT, CategoryTheory.HasInjectiveDimensionLE]
+    match: definition
+    checked: 2026-12-29
+
+thm:characterisations-of-projective-dimension:
+  - decl: [CategoryTheory.hasProjectiveDimensionLT_iff, CategoryTheory.projective_iff_hasProjectiveDimensionLT_one, CategoryTheory.projective_iff_subsingleton_ext_one, CategoryTheory.hasProjectiveDimensionLT_of_enoughInjectives]
+    match: partial
+    note: >-
+      The first declaration is the description of the dimension by Ext
+      groups, and the next two are the last sentence. The last one is
+      the implication from (2) to (1) for a category with enough
+      injectives.
+    checked: 2026-12-29
+
+thm:projective-dimension-and-exact-sequences:
+  - decl: [CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₂_le_sup, CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₃_le_sup, CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₁_succ_le_sup, CategoryTheory.ShortComplex.ShortExact.projectiveDimension_X₃_eq_succ_of_not_projective]
+    match: same
+    note: >-
+      The first three declarations are (1), where the third inequality
+      is written with successors, and the last one is (2). The
+      corresponding statements on injective dimensions are in the file
+      Abelian/Injective/Dimension.lean.
+    checked: 2026-12-29
+
+prop:projective-dimension-of-direct-sums:
+  - decl: CategoryTheory.Retract.projectiveDimension_le
+    match: partial
+    note: >-
+      The first sentence. The statement on direct sums of two objects is
+      an instance without a name.
+    checked: 2026-12-29
+
+thm:projective-dimension-and-resolutions:
+  - decl: [CategoryTheory.ObjectProperty.hasFiniteResolutionOfLength, CategoryTheory.ObjectProperty.hasFiniteResolutionOfLength.iff_hasProjectiveDimensionLE]
+    match: partial
+    note: >-
+      The first sentence of (2). Mathlib defines a resolution of finite
+      length by successive short exact sequences.
+    checked: 2026-12-29
+
+thm:global-dimension-and-quotients-of-a-generator:
+  - decl: ModuleCat.hasInjectiveDimensionLT_iff_quotients
+    match: partial
+    note: >-
+      Statement (1) for modules over a ring and the ring as the
+      generator. The global dimension is not defined in Mathlib.
+    checked: 2026-12-29
