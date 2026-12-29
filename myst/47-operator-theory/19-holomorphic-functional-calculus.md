@@ -13,7 +13,7 @@ This page contains the following statements.
 * {prf:ref}`def-holomorphic-functional-calculus`: the element $f(a)$.
 * {prf:ref}`thm-holomorphic-functional-calculus`: the map $f\mapsto f(a)$ is a continuous homomorphism.
 * {prf:ref}`def-holomorphic-germs`: germs of holomorphic functions at a compact set.
-* {prf:ref}`thm-holomorphic-calculus-uniqueness`: it is the only one that maps the function $z$ to $a$.
+* {prf:ref}`thm-holomorphic-calculus-uniqueness`: the map $f\mapsto f(a)$ is the only continuous homomorphism that maps $1$ to $1$ and the function $z$ to $a$.
 * {prf:ref}`prop-holomorphic-calculus-contours`: circles and other contours.
 * {prf:ref}`thm-holomorphic-spectral-mapping`: the spectral mapping theorem, also for the parts of the spectrum of an operator.
 * {prf:ref}`thm-holomorphic-calculus-composition`: composition of functions.
