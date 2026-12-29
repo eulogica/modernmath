@@ -1780,6 +1780,18 @@ def:transition-function:
       declarations are the Chapman–Kolmogorov equation for the powers of one
       kernel, that is, for a homogeneous transition function with the times in ℕ.
     checked: 2026-12-29
+  - decl: [TauCeti.Probability.propagator,
+      TauCeti.Probability.propagator_self,
+      TauCeti.Probability.propagator_mul_propagator,
+      TauCeti.Probability.propagator_mem_rowStochastic]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of continuous time on a finite set S, for a transition function
+      that comes from rates: if Q(t) is a matrix of rates that depends
+      continuously on t, then the matrices P(s, t) with s ≤ t are stochastic, and
+      they satisfy (1) and (2). In general they are not homogeneous.
+    checked: 2026-12-29
 
 def:markov-process:
   - decl: [TauCeti.Probability.IsMarkovChain,
@@ -1789,8 +1801,8 @@ def:markov-process:
     note: >-
       This is the case T = ℕ with a homogeneous transition function pₙ = κⁿ. The
       definition asks for the property for one step, and the second declaration
-      gives it for any number of steps. Continuous time was not found in Mathlib
-      or in Tau Ceti at these commits.
+      gives it for any number of steps. A definition of Markov processes in
+      continuous time was not found in Mathlib or in Tau Ceti at these commits.
     checked: 2026-12-29
 
 prop:extended-markov-property:
@@ -1824,41 +1836,54 @@ thm:existence-of-markov-processes:
     checked: 2026-12-29
 
 thm:independent-increments-and-markov-processes:
-  - decl: [MeasureTheory.Measure.additiveWalk_comp,
+  - decl: [MeasureTheory.Adapted.indep_comap_shift_sub,
+      MeasureTheory.Measure.additiveWalk_comp,
       TauCeti.Probability.hasLaw_markovChainLaw_partialSums]
     source: tauceti
     match: partial
     note: >-
-      A part of (1) for T = ℕ: the sums of independent random variables with the
-      same distribution, which start at a point, form a Markov process with the
-      transition function of (1). The first declaration is the composition of two
-      such kernels.
+      The first is the Markov property of (1) in terms of the increments, also in
+      continuous time: under the hypothesis of (1) the process of all increments
+      after the time s is independent of ℱₛ. The other two are for T = ℕ: the
+      composition of two kernels of (1), and that the sums of independent random
+      variables with the same distribution, which start at a point, form a Markov
+      process with this transition function. Items (2) and (3) are not among the
+      declarations.
     checked: 2026-12-29
 
 ex:poisson-and-gaussian-transition-functions:
-  - decl: ProbabilityTheory.gaussianReal_conv_gaussianReal
+  - decl: [ProbabilityTheory.poissonMeasure_conv_poissonMeasure,
+      ProbabilityTheory.gaussianReal_conv_gaussianReal]
     match: partial
     note: >-
-      This is the convolution of two normal distributions on ℝ, from which (3)
-      follows for d = 1.
+      These are the convolutions of two Poisson distributions and of two normal
+      distributions on ℝ, from which (2), and (3) for d = 1, follow.
     checked: 2026-12-29
-  - decl: TauCeti.Probability.additiveWalk_poissonMeasure_comp
+  - decl: [TauCeti.Probability.additiveWalk_poissonMeasure_comp,
+      TauCeti.Probability.multivariateGaussian_conv_multivariateGaussian,
+      TauCeti.heatKernel_convolution_heatKernel]
     source: tauceti
     match: partial
     note: >-
-      This is the Chapman–Kolmogorov equation in (2).
+      The first is the Chapman–Kolmogorov equation in (2). The second gives
+      N(0, sC) ∗ N(0, tC) = N(0, (s+t)C) in (3) for every d, also if C is
+      singular. The third is the integral formula in (3), for the kernel
+      Kₜ(x) = exp(−|x|²/(4t)) / √(4πt)ᵈ, so that gₜ is this kernel at the time
+      t/2.
     checked: 2026-12-29
 
 thm:canonical-markov-processes:
   - decl: [ProbabilityTheory.Kernel.markovChainKernel,
+      MeasureTheory.Measure.markovChainLaw_eq_comp,
       TauCeti.Probability.IsMarkovChain.condExp_processShift,
       MeasureTheory.Measure.condExp_shift_iterate_markovChainLaw]
     source: tauceti
     match: partial
     note: >-
-      The case T = ℕ. The first declaration is the kernel x ↦ Pₓ of (1), the
-      second is (2) for any Markov process, and the third is (2) for the
-      coordinates.
+      The case T = ℕ. The first declaration is the kernel x ↦ Pₓ of (1), and the
+      second is the formula for the law with any initial distribution as an
+      integral of the Pₓ. The third is (2) for any Markov process, and the fourth
+      is (2) for the coordinates.
     checked: 2026-12-29
 
 prop:strong-markov-property-countable-times:
@@ -1885,16 +1910,17 @@ prop:invariant-distributions-and-stationary-processes:
 def:usual-hypotheses:
   - decl: [MeasureTheory.Filtration.IsComplete,
       MeasureTheory.Filtration.IsRightContinuous]
-    match: definition
+    match: partial
     note: >-
-      The two conditions are separate classes in Mathlib. The times can be the
-      elements of any preordered set for the first one and of any partially
-      ordered set for the second one.
+      The two conditions of the usual hypotheses are separate classes in Mathlib.
+      The times can be the elements of any preordered set for the first one and of
+      any partially ordered set for the second one. Together with the next link
+      they give the whole definition.
     checked: 2026-12-29
   - decl: [MeasureTheory.Filtration.nullAugment,
       MeasureTheory.Filtration.rightCont_nullAugment_apply]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       The usual augmentation of ℱ is ℱ.rightCont.nullAugment P. The second
       declaration says that the order of the two steps does not matter.
@@ -1939,14 +1965,16 @@ lem:reversed-submartingales:
     checked: 2026-12-29
 
 thm:maximal-inequalities-continuous-time:
-  - decl: [MeasureTheory.Submartingale.rpow_mul_measure_le_iSup_le_setIntegral_posPart,
+  - decl: [MeasureTheory.Submartingale.mul_measure_le_iSup_le_integral_posPart,
+      MeasureTheory.Submartingale.mul_measure_le_iSup_le_setIntegral,
       MeasureTheory.Martingale.rpow_mul_measure_le_iSup_eNorm_le_setLIntegral]
     source: tauceti
     match: partial
     note: >-
-      The first gives, with p = 1, the bound of r P(B) by 𝔼(Xₜ⁺) in (1), and the
-      second is (2), also for martingales with values in a Banach space. The
-      bound by 𝔼(Xₜ; B) and item (3) are not among the declarations.
+      The first is the bound of r P(B) by 𝔼(Xₜ⁺) in (1). The second is the bound by
+      𝔼(Xₜ; B), for submartingales with values ≥ 0. The third is (2), also for
+      martingales with values in a Banach space. The bound by 𝔼(Xₜ; B) for all
+      submartingales and item (3) are not among the declarations.
     checked: 2026-12-29
 
 thm:lp-inequality-continuous-time:
@@ -1981,26 +2009,85 @@ prop:martingales-and-bounded-stopping-times:
     checked: 2026-12-29
 
 prop:absorption-of-supermartingales-at-zero:
-  - decl: MeasureTheory.Martingale.ae_terminal_pos_imp_forall_pos
+  - decl: [MeasureTheory.Martingale.ae_terminal_pos_imp_forall_pos,
+      MeasureTheory.Martingale.ae_terminal_pos_imp_exists_pos_forall_le]
     source: tauceti
     match: partial
     note: >-
       The case of martingales with continuous paths and values ≥ 0, for one time
-      t: if X_t > 0, then X_s > 0 for all s ≤ t, almost surely.
+      t: if X_t > 0, then X_s > 0 for all s ≤ t, almost surely. By the second
+      declaration the path has even a positive lower bound on [0, t].
     checked: 2026-12-29
 
 ex:exit-of-brownian-motion-from-an-interval:
   - decl: [ProbabilityTheory.IsBrownianReal.ae_hittingAfter_compl_Ioo_ne_top,
       ProbabilityTheory.IsBrownianReal.measureReal_eval_hittingAfter_compl_Ioo_eq_right,
       ProbabilityTheory.IsBrownianReal.measureReal_eval_hittingAfter_compl_Ioo_eq_left,
-      ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo]
+      ProbabilityTheory.IsBrownianReal.integral_hittingAfter_compl_Ioo,
+      ProbabilityTheory.IsBrownianReal.ae_hittingAfter_singleton_ne_top]
     source: tauceti
     match: partial
     note: >-
       The time τ is almost surely finite, the two probabilities, and the mean of
-      τ, for a Brownian motion that starts at any point of the interval. The
-      formula for 𝔼(exp(−λτ)) and the claims on the first visit of b are not among
-      the declarations.
+      τ, for a Brownian motion that starts at any point of the interval. The last
+      declaration says that τ_b is almost surely finite. The formula for
+      𝔼(exp(−λτ)) and 𝔼(τ_b) = ∞ are not among the declarations.
+    checked: 2026-12-29
+
+# 24-feller-processes
+
+thm:strong-continuity-of-feller-semigroups:
+  - decl: [TauCeti.Semigroups.StronglyContinuousSemigroup.smul_sub_generator_bijective,
+      TauCeti.Semigroups.ContractionSemigroup.generator_resolvent_eq,
+      TauCeti.Semigroups.ContractionSemigroup.resolvent_apply,
+      TauCeti.Semigroups.ContractionSemigroup.resolvent_norm_le,
+      TauCeti.Semigroups.ContractionSemigroup.isMDissipative_generator,
+      TauCeti.Semigroups.IsMDissipative.tendsto_smul_resolvent_apply_atTop]
+    source: tauceti
+    match: partial
+    note: >-
+      These are the claims of (2) for any strongly continuous contraction
+      semigroup on a real Banach space, except that R_λ f ≥ 0 for f ≥ 0: λ − A is
+      bijective, its inverse is the integral, its norm is at most 1/λ, and, by the
+      last two declarations, λ R_λ f → f. Item (1) is not among the declarations.
+    checked: 2026-12-29
+
+ex:generators-of-feller-processes:
+  - decl: [TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_generator,
+      TauCeti.Semigroups.StronglyContinuousSemigroup.ofBounded_domain_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The claim on the generator in (2), for any bounded operator A on a Banach
+      space: the semigroup t ↦ exp(tA) has the generator A, and its domain is the
+      whole space. In (2) this is used for A = λ(κ − 1). Items (1) and (3) are not
+      among the declarations.
+    checked: 2026-12-29
+
+thm:strong-markov-property-of-feller-processes:
+  - decl: [MeasureTheory.Adapted.indep_comap_shift_sub_rightCont,
+      MeasureTheory.IsStoppingTime.hasLaw_restrict_stoppedValue_add_const_sub_stoppedValue]
+    source: tauceti
+    match: partial
+    note: >-
+      The case of right-continuous processes with stationary independent
+      increments, for example of Brownian motion. By the first declaration the
+      increments after the time s are independent of ℱₛ₊. By the second one, for
+      the filtration (ℱₜ₊), the process (X(τ+t) − X(τ))ₜ is on {τ < ∞} independent
+      of the past of τ, and it has the law of (Xₜ − X₀)ₜ.
+    checked: 2026-12-29
+
+cor:blumenthal-zero-one-law:
+  - decl: [MeasureTheory.Filtration.rightCont_natural_le_nullAugment_of_indep_shift,
+      ProbabilityTheory.IsBrownianReal.rightCont_natural_le_nullAugment,
+      TauCeti.Probability.IsFilteredPoissonProcess.rightCont_natural_le_nullAugment]
+    source: tauceti
+    match: partial
+    note: >-
+      For a real process whose increments after the time s are independent of ℱₛ₊
+      every event of ℱₛ₊ differs only by a null set from an event of ℱₛ. For s = 0
+      and X₀ = x almost surely this is the corollary. The last two declarations are
+      the cases of Brownian motion and of Poisson processes.
     checked: 2026-12-29
 
 # 25-poisson-process
@@ -2020,19 +2107,23 @@ def:poisson-process:
     checked: 2026-12-29
 
 thm:poisson-process-from-waiting-times:
-  - decl: [TauCeti.Probability.count_increments_iff_iIndepFun_toReal_occurrenceGap,
-      TauCeti.Probability.IsFilteredPoissonProcess.exists_isSimpleCountingPath_version,
-      TauCeti.Probability.exists_isFilteredPoissonProcess]
+  - decl: [TauCeti.Probability.le_renewalCountNat_iff,
+      TauCeti.Probability.measureReal_renewalCountNat_eq_of_expMeasure,
+      TauCeti.Probability.isFilteredPoissonProcess_renewalCountNat_of_expMeasure,
+      TauCeti.Probability.IsFilteredPoissonProcess.exists_isSimpleCountingPath_version]
     source: tauceti
     match: partial
     note: >-
-      The first contains (2), for the random measure whose mass on [0, t] is Nₜ.
-      The second is (3), and the third is the existence of a Poisson process with
-      any rate. The formula in (1) is not among the declarations.
+      The first says that n ≤ Nₜ if and only if T_n ≤ t, where the sums T_n tend to
+      ∞. The second is the distribution of Nₜ, which contains P(Nₜ = 0) in (1). The
+      third is (2), and the last is (3). The formula with the volume in (1) is not
+      among the declarations.
     checked: 2026-12-29
 
 thm:waiting-times-of-poisson-processes:
   - decl: [TauCeti.Probability.count_increments_iff_iIndepFun_toReal_occurrenceGap,
+      ProbabilityTheory.HasIndepIncrements.isFilteredPoissonProcess_natural_natCast,
+      TauCeti.Probability.IsFilteredPoissonProcess.hasIndepIncrements,
       TauCeti.Probability.measurable_countingPathMeasure,
       TauCeti.Probability.countingPathMeasure_Iic,
       TauCeti.Probability.ae_count_le_add_one_of_hasLaw_sub_poissonMeasure,
@@ -2041,9 +2132,38 @@ thm:waiting-times-of-poisson-processes:
     match: same
     note: >-
       The first is the equivalence, written for a random measure M whose mass on
-      [0, t] is Nₜ. By the next two there is such a random measure for every
-      counting process. Its occurrence times are T₁, T₂, …, and its gaps are the
-      waiting times. The last two are the unit jumps and the distribution of Tₙ.
+      [0, t] is Nₜ, and with independent increments in place of the independence of
+      the past; the next two show that this is the same. By the fourth and the fifth
+      there is such a random measure for every counting process. Its occurrence
+      times are T₁, T₂, …, and its gaps are the waiting times. The last two are the
+      unit jumps and the distribution of Tₙ.
+    checked: 2026-12-29
+
+thm:jump-times-of-poisson-processes-given-their-number:
+  - decl: [ProbabilityTheory.iIndepFun.hasLaw_cond_sum_poissonMeasure,
+      TauCeti.Probability.map_eval_multinomialMeasure,
+      TauCeti.Probability.map_orderStatistics_pi_uniformMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that independent Poisson variables with a given sum have a
+      multinomial distribution, and the second that its marginals are binomial.
+      For Nₛ and Nₜ − Nₛ, where 0 < t, this is (2). The third is the second
+      equality in (1) for t = 1. The first equality in (1) is not among the
+      declarations.
+    checked: 2026-12-29
+
+thm:counting-processes-with-independent-increments:
+  - decl: [TauCeti.Probability.IsPoissonRandomMeasure.hasIndepIncrements_nat_count,
+      TauCeti.Probability.IsPoissonRandomMeasure.hasLaw_nat_count_sub]
+    source: tauceti
+    match: related
+    note: >-
+      For a Poisson random measure on [0, ∞) with any locally finite intensity Λ the
+      numbers Nₜ of the points in (0, t] have independent increments, and Nₜ − Nₛ
+      has the Poisson distribution with the parameter Λ((s, t]). So the mean
+      function is t ↦ Λ((0, t]). Item (1), and the change of time in (2), are not
+      among the declarations.
     checked: 2026-12-29
 
 thm:counting-processes-with-stationary-independent-increments:
@@ -2080,44 +2200,78 @@ thm:poisson-processes-and-compensated-martingales:
     checked: 2026-12-29
 
 thm:strong-markov-property-of-poisson-processes:
-  - decl: ProbabilityTheory.HasIndepIncrements.measure_inter_stoppedValue_sub_preimage_eq_mul_of_hasLaw_poissonMeasure
+  - decl: [MeasureTheory.IsStoppingTime.hasLaw_stoppedValue_add_const_sub_stoppedValue,
+      MeasureTheory.IsStoppingTime.indep_stoppedValue_add_const_sub_stoppedValue,
+      TauCeti.Probability.IsFilteredPoissonProcess.rightCont,
+      TauCeti.Probability.IsFilteredPoissonProcess.indep_comap_shift_rightCont,
+      TauCeti.Probability.IsFilteredPoissonProcess.shift,
+      TauCeti.Probability.IsFilteredPoissonProcess.identDistrib]
     source: tauceti
-    match: partial
+    match: general
     note: >-
-      This concerns one increment N(τ+t) − N(τ) and the stopping times of the
-      natural filtration: it is independent of the past of τ and has the Poisson
-      distribution with the parameter λt.
+      The first two are the theorem for any right-continuous process with
+      stationary increments that are independent of the past: the process
+      (N(τ+t) − N(τ))ₜ has the law of the increments and is independent of the past
+      of τ. The other four show that a Poisson process satisfies the hypotheses for
+      the filtration (ℱₜ₊) and that the law is the one of N. A process with this law
+      has independent increments with the same Poisson distributions as N. The
+      values on the null set {τ = ∞} are chosen differently.
     checked: 2026-12-29
 
 thm:superposition-of-poisson-processes:
   - decl: [ProbabilityTheory.HasIndepIncrements.add_and_hasLaw_sub_poissonMeasure_smul_nnvolume,
-      TauCeti.Probability.isPoissonRandomMeasure_sum]
+      TauCeti.Probability.isPoissonRandomMeasure_sum,
+      TauCeti.Probability.IsPoissonRandomMeasure.ae_forall_singleton_le_one_smul_nnvolume]
     source: tauceti
     match: partial
     note: >-
       The first is (1) for two processes, and the second is (1) for the random
-      measures of the jumps of countably many processes. Items (2) and (3) are
-      not among the declarations.
+      measures of the jumps of countably many processes. The third says that almost
+      surely no point has a mass larger than 1; for the sum of these random
+      measures this is (2). Item (3) is not among the declarations.
     checked: 2026-12-29
 
 thm:thinning-of-poisson-processes:
-  - decl: [TauCeti.Probability.IsPoissonRandomMeasure.exists_categorical_thinning_const,
+  - decl: [TauCeti.Probability.IsPoissonRandomMeasure.iIndepFun_nat_count_prod,
+      TauCeti.Probability.IsPoissonRandomMeasure.hasIndepIncrements_nat_count_prod,
+      TauCeti.Probability.IsPoissonRandomMeasure.hasLaw_nat_count_prod_sub_smul_nnvolume,
+      TauCeti.Probability.IsPoissonRandomMeasure.exists_categorical_thinning_const,
       ProbabilityTheory.HasIndepIncrements.exists_bernoulli_thinning_of_hasLaw_poissonMeasure]
     source: tauceti
     match: partial
     note: >-
-      The marks are attached there by a probability kernel that is constructed in
-      the proof, and not by a given sequence (Zₙ). The first is the statement for
-      Poisson random measures and countably many classes, and the second is the
-      one for Poisson processes and two classes.
+      The first three are the theorem for a Poisson random measure on [0, ∞) × E
+      with the intensity λℓ ⊗ ν, where ℓ is Lebesgue measure: the numbers of the
+      points in (0, t] × Eᵢ are independent processes with independent increments,
+      which have Poisson distributions with the rates λν(Eᵢ). That the points
+      (T_n, Z_n) form such a random measure is not among the declarations. In the
+      last two the marks are attached by a probability kernel that is constructed
+      in the proof, and not by a given sequence (Zₙ).
     checked: 2026-12-29
 
 thm:limit-theorems-for-poisson-processes:
-  - decl: ProbabilityTheory.HasIndepIncrements.ae_tendsto_div_of_hasLaw_poissonMeasure
+  - decl: [ProbabilityTheory.HasIndepIncrements.ae_tendsto_div_of_hasLaw_poissonMeasure,
+      TauCeti.Probability.tendstoInDistribution_renewalCountNat_sub_div,
+      TauCeti.Probability.identDistrib_renewalCountNat_of_isFilteredPoissonProcess]
     source: tauceti
     match: partial
     note: >-
-      This is (1).
+      The first is (1). The second is the central limit theorem for the number of
+      the renewals up to the time t, for independent waiting times with the same
+      distribution; for exponential waiting times it is (3), and by the third
+      declaration every Poisson process with values in ℕ has the law of such a
+      process. Item (2) is not among the declarations.
+    checked: 2026-12-29
+
+ex:interval-between-jumps-around-a-given-time:
+  - decl: [TauCeti.Probability.hasLaw_renewalExcess_expMeasure,
+      TauCeti.Probability.indepFun_renewalExcess_renewalUnusedTail_history_of_expMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first says that Rₜ has the exponential distribution with the rate λ. By
+      the second one Rₜ is independent of (Nₛ) for s ≤ t, and so of Aₜ. The
+      distribution of Aₜ and the mean length are not among the declarations.
     checked: 2026-12-29
 
 # 26-compound-poisson-processes
@@ -2158,13 +2312,14 @@ thm:increments-of-compound-poisson-processes:
 prop:martingales-of-compound-poisson-processes:
   - decl: [TauCeti.Probability.integral_id_compoundPoissonMeasure,
       TauCeti.Probability.covariance_compoundPoissonMeasure,
+      TauCeti.Probability.integrable_exp_mul_compoundPoissonMeasure,
       TauCeti.Probability.mgf_compoundPoissonMeasure]
     source: tauceti
     match: partial
     note: >-
-      They are the mean in (1), the variance in (2), and the formula for the
-      exponential in (3), for the distribution of Xₜ at one time t. The
-      martingales are not among the declarations.
+      They are the mean in (1), the variance in (2), and, by the last two, the
+      formula for the exponential in (3), for the distribution of Xₜ at one time t.
+      The martingales are not among the declarations.
     checked: 2026-12-29
 
 prop:sums-of-compound-poisson-processes:
@@ -2204,15 +2359,19 @@ thm:existence-of-poisson-random-measures:
 
 thm:integrals-with-respect-to-poisson-random-measures:
   - decl: [MeasureTheory.Measure.lintegral_intensity,
+      TauCeti.Probability.IsPoissonRandomMeasure.hasLaw_poissonLaw,
+      MeasureTheory.Measure.join_poissonLaw,
       TauCeti.Probability.IsPoissonRandomMeasure.laplaceFunctional_eq_expNeg,
       TauCeti.Probability.isPoissonRandomMeasure_of_laplaceFunctional]
     source: tauceti
     match: partial
     note: >-
-      The first gives the mean in (1), the second is the other formula of (1),
-      and the third is (4) under the hypothesis that the formula holds for all
-      measurable functions with values in [0, ∞]. Items (2) and (3) are not among
-      the declarations.
+      The first is the mean in (1) for any random measure, with the integral with
+      respect to its mean measure A ↦ 𝔼(ξ(A)). By the next two this measure is μ
+      for a Poisson random measure. The fourth is the other formula of (1), and the
+      last is (4) under the hypothesis that the formula holds for all measurable
+      functions with values in [0, ∞]. Items (2) and (3) are not among the
+      declarations.
     checked: 2026-12-29
 
 thm:images-of-poisson-random-measures:
@@ -2229,14 +2388,41 @@ thm:images-of-poisson-random-measures:
       point.
     checked: 2026-12-29
 
-ex:ruin-probability:
-  - decl: [TauCeti.Probability.ruinProb,
-      TauCeti.Probability.ruinProb_le_exp]
+thm:jumps-of-compound-poisson-processes:
+  - decl: [TauCeti.Probability.isPoissonRandomMeasure_renewalArrivalMeasure_of_expMeasure,
+      TauCeti.Probability.IsPoissonRandomMeasure.compProd_optionalTupleMarking]
     source: tauceti
     match: partial
     note: >-
-      This is the estimate in (1) for sums of independent random variables with
-      the same distribution. Ruin can occur only at the time of a claim, and at
-      these times X_t − ct is such a sum with the terms Yₙ − cWₙ, where the Wₙ
-      are the waiting times.
+      A part of (1). By the first declaration the sum of the point masses at the
+      T_n is a Poisson random measure with the intensity λℓ. By the second one it
+      becomes a Poisson random measure with the intensity λℓ ⊗ ν if marks with the
+      distribution ν are attached to its points by a probability kernel, on a larger
+      probability space. The formula for Xₜ and item (2) are not among the
+      declarations.
+    checked: 2026-12-29
+
+cor:splitting-of-compound-poisson-processes:
+  - decl: TauCeti.Probability.IsPoissonRandomMeasure.iIndepFun_nat_count_prod
+    source: tauceti
+    match: related
+    note: >-
+      For a Poisson random measure on [0, ∞) × E and disjoint sets Bᵢ in E the
+      processes of the numbers of the points in (0, t] × Bᵢ are independent. The
+      corollary is about the sums of the heights of the jumps, not about their
+      numbers.
+    checked: 2026-12-29
+
+ex:ruin-probability:
+  - decl: [TauCeti.Probability.ruinProb,
+      TauCeti.Probability.ruinProb_le_exp,
+      TauCeti.Probability.integral_neg_of_mgf_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the estimate in (1) for sums of independent random
+      variables with the same distribution. Ruin can occur only at the time of a
+      claim, and at these times X_t − ct is such a sum with the terms Yₙ − cWₙ,
+      where the Wₙ are the waiting times. By the third one the mean of such a term
+      is negative if there is a number ρ as in (1); this is the first claim of (2).
     checked: 2026-12-29

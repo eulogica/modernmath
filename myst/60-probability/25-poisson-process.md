@@ -463,7 +463,8 @@ respect to $(\mathcal{G}_t)$.
 
 Let $A\in\mathcal{G}_0$ and $0=t_0<t_1<\dots<t_k$. For every $j$ the increment $N'_{t_j}-N'_{t_{j-1}}$ is independent of
 $\mathcal{G}_{t_{j-1}}$, which contains $A$ and the earlier increments. So $1_A$ and these $k$ increments are independent. Hence $A$ is
-independent of all events that depend on finitely many of the variables $N'_t$, and so $\mathcal{G}_0$ is independent of $N'$.
+independent of all events that depend on finitely many of the variables $N'_t$. These events form a $\pi$-system, and so $\mathcal{G}_0$
+is independent of $N'$ by {prf:ref}`thm-independent-pi-systems`.
 :::
 
 For $\tau=T_n$ the theorem says that the process starts anew at every jump. By
@@ -647,8 +648,11 @@ from the beginning {cite:p}`LastPenrose2018`.
 % formalisation-note
 
 The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. The Poisson processes with respect to a
-filtration, their paths, their jump times, and their martingales are in the directory `TauCeti/Probability/Process/Poisson`. The waiting
-times, the superposition, and the thinning are treated for random measures, in the directory `TauCeti/Probability/PointProcess/Poisson`. A
-Poisson process there has real values, and nothing is required of its paths; the statements on waiting times are written for the random
-measure whose mass on $[0,t]$ is $N_t$. The distribution of the jump times for a given number of jumps, the processes with a general mean
-function, and the characterisation by the compensated process were not found there.
+filtration, their paths, their jump times, and their martingales are in the directory `TauCeti/Probability/Process/Poisson`. The
+construction from exponential waiting times, the interval around a given time, and the central limit theorem are in the directory
+`TauCeti/Probability/Renewal`, and the strong Markov property is in `TauCeti/Probability/Independence`, for all right-continuous processes
+with stationary independent increments. The characterisation by the waiting times, the superposition, and the thinning are treated for
+random measures, in the directory `TauCeti/Probability/PointProcess/Poisson`. A Poisson process with respect to a filtration has real
+values there, and nothing is required of its paths; the statements on waiting times are written for the random measure whose mass on
+$[0,t]$ is $N_t$. The joint distribution of the jump times for a given number of jumps, the characterisation of the processes with a
+general mean function, and the characterisation by the compensated process were not found there.

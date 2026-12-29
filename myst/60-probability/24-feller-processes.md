@@ -16,7 +16,7 @@ processes with continuous paths in $\mathbb{R}^d$ belong to elliptic differentia
 It also contains the definitions ({prf:ref}`def-feller-semigroup`); the kernels of a Feller semigroup
 ({prf:ref}`prop-kernels-of-feller-semigroups`); the continuity in the norm ({prf:ref}`thm-strong-continuity-of-feller-semigroups`); the
 generators of the uniform motion, of the Poisson process, and of Brownian motion ({prf:ref}`ex-generators-of-feller-processes`); cores of
-generators ({prf:ref}`prop-cores-of-generators`); and the zero–one law of Blumenthal ({prf:ref}`cor-blumenthal-zero-one-law`).
+generators ({prf:ref}`prop-cores-of-generators`); and the zero-one law of Blumenthal ({prf:ref}`cor-blumenthal-zero-one-law`).
 
 **Conventions.** The letter $S$ stands for a nonempty locally compact Hausdorff space with a countable base, with its Borel sets. The
 Banach space $C_0(S)$ consists of the continuous functions $f\colon S\to\mathbb{R}$ that vanish at infinity, with the norm
@@ -272,11 +272,12 @@ $f_n\to f$ and $Af_n\to\overline Af$, and so $D(A)$ and $(\lambda-A)(D(A))$ are 
 $T_tf(x)\leq T_t(f^+)(x)\leq\|f^+\|=f(x)$ for all $t\geq0$, and hence $Af(x)=\lim_{t\to0}(T_tf(x)-f(x))/t\leq0$.
 
 Conversely, suppose the three conditions. By (1) and {prf:ref}`thm-lumer-phillips`(2) $A$ is closable, and $\overline A$ is the generator
-of a contraction semigroup $T$. Let $\lambda>0$ and $R_\lambda=(\lambda-\overline A)^{-1}$. We show that $R_\lambda g\geq0$ for
-$g\in C_0(S)$ with $g\geq0$. Let $f=R_\lambda g$, let $f_n\in D(A)$ with $f_n\to f$ and $Af_n\to\overline Af$, and suppose that
-$m=\inf_Sf<0$. For large $n$ also $m_n=\inf_Sf_n<0$, and there is a point $x_n$ with $f_n(x_n)=m_n$. The positive maximum principle for
-$-f_n$ and $x_n$ gives $Af_n(x_n)\geq0$. So $(\lambda f_n-Af_n)(x_n)\leq\lambda m_n\to\lambda m<0$. But $\lambda f_n-Af_n$ converges
-uniformly to $\lambda f-\overline Af=g\geq0$. This is a contradiction.
+of a contraction semigroup $T$. By {prf:ref}`thm-semigroup-resolvent` $R_\lambda=(\lambda-\overline A)^{-1}$ is a bounded operator on
+$C_0(S)$ for every $\lambda>0$. We show that $R_\lambda g\geq0$ for $g\in C_0(S)$ with $g\geq0$. Let $f=R_\lambda g$, let $f_n\in D(A)$
+with $f_n\to f$ and $Af_n\to\overline Af$, and suppose that $m=\inf_Sf<0$. For large $n$ also $m_n=\inf_Sf_n<0$, and there is a point
+$x_n$ with $f_n(x_n)=m_n$. The positive maximum principle for $-f_n$ and $x_n$ gives $Af_n(x_n)\geq0$. So
+$(\lambda f_n-Af_n)(x_n)\leq\lambda m_n\to\lambda m<0$. But $\lambda f_n-Af_n$ converges uniformly to $\lambda f-\overline Af=g\geq0$.
+This is a contradiction.
 
 So the operators $R_\lambda$ preserve the nonnegative functions. By {prf:ref}`cor-semigroup-exponential-formula` $T_tg$ is, for $t>0$, the
 limit of $(I-\frac tn\overline A)^{-n}g=(\frac nt)^n(R_{n/t})^ng$ for $n\to\infty$. Hence $T_tg\geq0$ for $g\geq0$. Since $\|T_t\|\leq1$,
@@ -393,7 +394,7 @@ holds for all measurable sets, and by linearity and uniform limits for all bound
 and $F(\omega)=f(\omega(t))$ we get the Markov property with respect to $(\mathcal{F}_{t+})$.
 :::
 
-:::{prf:corollary} Blumenthal's zero–one law
+:::{prf:corollary} Blumenthal's zero-one law
 :label: cor-blumenthal-zero-one-law
 
 Let $X$ be a right-continuous Feller process with values in $S$ and with $P(X_0=x)=1$ for a point $x\in S$, and let $(\mathcal{F}_t)$ be
@@ -460,10 +461,14 @@ $|M_{\min(\tau,t)}|\leq2\|f\|+\tau\|Af\|$ and $\tau$ is almost surely finite, do
 $p_tf-f=\int_0^tp_sg\,ds$ for all $t\geq0$, and {prf:ref}`prop-generator-orbits`(3) gives the claim.
 :::
 
-For the next theorem let $p$ be a Feller transition function on $S$ with the generator $A$, and let $\varrho$ be a metric that defines the
-topology of $S$. For every $x\in S$ let $X^x$ be a Feller process with the transition function $p$ and $X^x_0=x$ whose paths are right
-continuous and have left limits. It exists by {prf:ref}`thm-existence-of-markov-processes` and {prf:ref}`thm-paths-of-feller-processes`.
-For $h>0$ let
+The next theorem describes the generator by the behaviour of the process until it leaves a small ball around its starting point.
+
+:::{prf:theorem} Dynkin's characteristic operator
+:label: thm-characteristic-operator
+
+Let $p$ be a Feller transition function on $S$ with the generator $A$, and let $\varrho$ be a metric that defines the topology of $S$. For
+every $x\in S$ let $X^x$ be a Feller process with the transition function $p$ and $X^x_0=x$ whose paths are right continuous and have left
+limits; it exists by {prf:ref}`thm-existence-of-markov-processes` and {prf:ref}`thm-paths-of-feller-processes`. For $h>0$ let
 
 $$
 \tau^x_h=\inf\{t\geq0:\varrho(X^x_t,x)>h\}
@@ -472,9 +477,6 @@ $$
 be the first time at which $X^x$ leaves the closed ball with the centre $x$ and the radius $h$. This is a stopping time of the
 right-continuous filtration of $X^x$ ({prf:ref}`thm-hitting-times`(3)). The point $x$ is called *absorbing* if $p_t(x)=\delta_x$ for all
 $t\geq0$.
-
-:::{prf:theorem} Dynkin's characteristic operator
-:label: thm-characteristic-operator
 
 1. Let $x\in S$ be absorbing. Then $Af(x)=0$ for all $f\in D(A)$.
 1. Let $x\in S$ be not absorbing. Then $0<\mathbb{E}(\tau^x_h)<\infty$ for all sufficiently small $h>0$, and for all $f\in D(A)$
@@ -520,8 +522,8 @@ $f(x)=\sup_Sf\geq0$, then the quotients in (2) are at most $0$. By {prf:ref}`thm
 :label: thm-continuous-feller-processes
 
 Let $p$ be a Feller transition function on $\mathbb{R}^d$ whose generator $A$ is defined on the space $C_c^\infty(\mathbb{R}^d)$ of the
-infinitely differentiable functions with compact support. For $x\in\mathbb{R}^d$ let $X^x$ be as above. The following conditions are
-equivalent.
+infinitely differentiable functions with compact support. For $x\in\mathbb{R}^d$ let $X^x$ be a Feller process with the transition
+function $p$ and $X^x_0=x$ whose paths are right continuous and have left limits. The following conditions are equivalent.
 
 - (a) For every $x\in\mathbb{R}^d$ almost all paths of $X^x$ are continuous.
 - (b) The operator $A$ is *local* on $C_c^\infty(\mathbb{R}^d)$: if $f\in C_c^\infty(\mathbb{R}^d)$ is $0$ in a neighbourhood of a point
@@ -538,9 +540,10 @@ for all $f\in C_c^\infty(\mathbb{R}^d)$ and $x\in\mathbb{R}^d$.
 :::
 
 :::{prf:proof}
-*(a) implies (b).* Let $f=0$ in the ball with the centre $x$ and the radius $h_0$. If $x$ is absorbing, then $Af(x)=0$. Otherwise, for
-$0<h<h_0$ almost surely $|X^x_{\tau_h}-x|=h$ by continuity, and so $f(X^x_{\tau_h})=0=f(x)$. By {prf:ref}`thm-characteristic-operator`
-$Af(x)=0$.
+*(a) implies (b).* We use {prf:ref}`thm-characteristic-operator` with the Euclidean metric and write $\tau_h$ for $\tau^x_h$. Let $f=0$ in
+the ball with the centre $x$ and the radius $h_0$. If $x$ is absorbing, then $Af(x)=0$. Otherwise, for small $h\in(0,h_0)$ the time
+$\tau_h$ is almost surely finite and $|X^x_{\tau_h}-x|=h$ by continuity, and so $f(X^x_{\tau_h})=0=f(x)$. By
+{prf:ref}`thm-characteristic-operator`(2) $Af(x)=0$.
 
 *(b) implies (a).* Let $\varepsilon>0$ and $R>0$. For $z\in\mathbb{R}^d$ there is a function $f\in C_c^\infty(\mathbb{R}^d)$ with
 $0\leq f\leq1$ that is $0$ on the open ball $B(z,\varepsilon)$ and $1$ at all points $y$ with $|y|\leq R$ and $|y-z|\geq2\varepsilon$. For
@@ -617,11 +620,21 @@ Markov processes. Feller's papers of 1952 and 1954 on diffusions of one dimensio
 By the same notes the positive maximum principle appeared first in a work of Itô of 1957, and {prf:ref}`prop-cores-of-generators`(2) is
 due to Watanabe in 1968. Kinney showed in 1953 that every Feller process has a version with right-continuous paths that have left limits.
 The strong Markov property of Feller processes was proved independently by Dynkin and Yushkevich in 1956 and by Blumenthal in 1957, after
-special cases of Doob, Hunt, and Ray, and Blumenthal's paper also contains his zero–one law. A version of
+special cases of Doob, Hunt, and Ray, and Blumenthal's paper also contains his zero-one law. A version of
 {prf:ref}`thm-continuous-feller-processes` is in a paper of Dynkin of 1956 (p. 869 of {cite}`Kallenberg2021`). We have not read these
 papers for this page, except Hunt's, who proves the strong Markov property for the Brownian motion and for processes with stationary
 independent increments (Theorem 2.5, p. 297, and Section 3.1, p. 300 of {cite}`Hunt1956`).
 
-The text follows Kallenberg (Chapter 17 of {cite}`Kallenberg2021`). The proofs of {prf:ref}`thm-strong-continuity-of-feller-semigroups`
-and of the implication from (b) to (a) in {prf:ref}`thm-continuous-feller-processes` are different: the first one uses the Riesz
-representation theorem and the second one a bound for the probability of a jump in a short time.
+The text follows Kallenberg (Chapter 17 of {cite}`Kallenberg2021`). The proofs of {prf:ref}`thm-strong-continuity-of-feller-semigroups`(1)
+and of the implication from (b) to (a) in {prf:ref}`thm-continuous-feller-processes` are different. Kallenberg gets the strong continuity
+from the Yosida approximation of the generator (Lemma 17.7, pp. 372–373 of {cite}`Kallenberg2021`). Here it is shown directly for the
+functions $R_\lambda f$; as in his book, the Riesz representation theorem gives the density of these functions. For the implication from
+(b) to (a) he uses Dynkin's formula (p. 385 of {cite}`Kallenberg2021`), and the proof on this page a bound for the probability of a jump
+in a short time.
+
+% formalisation-note
+
+The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. Feller semigroups and Feller processes were
+not found there or in Mathlib. The links concern strongly continuous contraction semigroups on Banach spaces, in the directory
+`TauCeti/Analysis/Semigroups`, and right-continuous processes with independent increments, with Brownian motion and Poisson processes as
+special cases, in the directory `TauCeti/Probability`.

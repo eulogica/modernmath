@@ -693,5 +693,6 @@ wider sense, for random measures on general spaces (p. 153 of {cite}`LastPenrose
 The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. The compound Poisson distributions are in
 the directory `TauCeti/Probability/Distributions/CompoundPoisson`, and the Poisson random measures are in the directory
 `TauCeti/Probability/PointProcess/Poisson`. The mean of an integral with respect to a random measure is in the directory
-`TauCeti/Probability/RandomMeasure`, and the bound for the probability of ruin is in `TauCeti/Probability/Ruin`. The compound Poisson
-processes themselves, with their increments, their jumps, and their generators, were not found there.
+`TauCeti/Probability/RandomMeasure`, and the bound for the probability of ruin is in `TauCeti/Probability/Ruin`. The random measure of the
+jump times is in the directory `TauCeti/Probability/Renewal`. The compound Poisson processes themselves, with the independence of their
+increments, the reconstruction from the random measure of their jumps, and their generators, were not found there.

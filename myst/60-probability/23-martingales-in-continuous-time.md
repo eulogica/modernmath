@@ -80,8 +80,10 @@ martingale we apply this to $X$ and $-X$.
 :::
 
 For a stopping time $\tau$ of the filtration $(\mathcal{F}_{t+})$ let $\mathcal{F}_{\tau+}$ be the $\sigma$-algebra of its past with
-respect to $(\mathcal{F}_{t+})$. By {prf:ref}`prop-rules-for-stopping-times`(1) a map $\tau\colon\Omega\to[0,\infty]$ is such a stopping
-time if and only if $\{\tau<t\}\in\mathcal{F}_t$ for every $t>0$. Every stopping time of $(\mathcal{F}_t)$ is one of $(\mathcal{F}_{t+})$,
+respect to $(\mathcal{F}_{t+})$. A map $\tau\colon\Omega\to[0,\infty]$ is such a stopping time if and only if $\{\tau<t\}\in\mathcal{F}_t$
+for every $t>0$. This follows from {prf:ref}`prop-rules-for-stopping-times`(1) for the right-continuous filtration $(\mathcal{F}_{t+})$,
+because $\{\tau<t\}$ is the union of the events $\{\tau\leq t-1/m\}$ with $1/m\leq t$, and for a stopping time of $(\mathcal{F}_{t+})$
+these belong to $\mathcal{F}_{(t-1/m)+}\subseteq\mathcal{F}_t$. Every stopping time of $(\mathcal{F}_t)$ is one of $(\mathcal{F}_{t+})$,
 and then $\mathcal{F}_\tau\subseteq\mathcal{F}_{\tau+}$.
 
 :::{prf:lemma} Dyadic approximation of stopping times
@@ -306,12 +308,13 @@ $$
 :::
 
 :::{prf:proof}
-Let $D$ and $F_1\subseteq F_2\subseteq\cdots$ be as in the proof of {prf:ref}`thm-maximal-inequalities-continuous-time`(1), with
-$0\in F_1$. If $X_{s_i}<a$ and $X_{t_i}>b$ at a point of $\Omega$, then by right continuity the same inequalities hold at points of $D$
-slightly to the right of $s_i$ and $t_i$, or at $t_k=t$ itself. So we may take all times in $D$, and $U_t(X;a,b)$ is the limit of the
-numbers $U_k$ that are defined in the same way with times in $F_k$. These are random variables, they increase with $k$, and
-$(b-a)\,\mathbb{E}(U_k)\leq\mathbb{E}((X_t-a)^+)-\mathbb{E}((X_0-a)^+)$ by {prf:ref}`thm-upcrossing-inequality`. The claim follows by
-monotone convergence.
+Let $D$ be the set that consists of $t$ and the rational numbers in $[0,t]$, and let $F_1\subseteq F_2\subseteq\cdots$ be finite sets with
+the union $D$ and with $0,t\in F_1$. If $X_{s_i}<a$ and $X_{t_i}>b$ at a point of $\Omega$, then by right continuity the same inequalities
+hold at points of $D$ slightly to the right of $s_i$ and $t_i$, or at $t_k=t$ itself. So we may take all times in $D$, and $U_t(X;a,b)$ is
+the limit of the numbers $U_k$ that are defined in the same way with times in $F_k$. These are random variables, and they increase with
+$k$. The number $U_k$ is at most the number of upcrossings of $[a,b]$ in {prf:ref}`def-upcrossings`, where the values $a$ and $b$ are
+allowed. So $(b-a)\,\mathbb{E}(U_k)\leq\mathbb{E}((X_t-a)^+)-\mathbb{E}((X_0-a)^+)$ by {prf:ref}`thm-upcrossing-inequality`. The claim
+follows by monotone convergence.
 :::
 
 :::{prf:theorem} Convergence of submartingales in continuous time
@@ -566,6 +569,6 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. Mathlib d
 filtrations in the file `Mathlib/Probability/Process/Filtration.lean` (by Kexing Ying and Rémy Degenne). All other links are to Tau Ceti,
 to files by the Tau Ceti contributors. The usual augmentation and the approximation of stopping times are in the directory
 `TauCeti/Probability/Process`. Reversed time, the inequalities for the supremum, optional sampling, and the behaviour at zero are in the
-directory `TauCeti/Probability/Martingale`. The exit of a Brownian motion from an interval is in the directory
-`TauCeti/Probability/BrownianMotion`. The regularisation of submartingales, the upcrossing inequality, and the theorems on convergence for
-$t\to\infty$ were not found in these libraries for continuous time.
+directory `TauCeti/Probability/Martingale`. The exit of a Brownian motion from an interval and its first visit of a point are in the
+directory `TauCeti/Probability/BrownianMotion`. The regularisation of submartingales, the upcrossing inequality, and the theorems on
+convergence for $t\to\infty$ were not found in these libraries for continuous time.

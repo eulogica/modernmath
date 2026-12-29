@@ -580,14 +580,21 @@ measure $P_x$ for every state $x$, was developed systematically by Dynkin; the s
 Bachelier, and Doob proved it in 1945 in a special case (p. 862 of {cite}`Kallenberg2021`). Hunt wrote in 1956 that he had nowhere found
 it discussed with rigour, and he proved it for the Brownian motion (p. 294 and Theorem 2.5, p. 297 of {cite}`Hunt1956`).
 
-The text follows Kallenberg (Chapter 11 of {cite}`Kallenberg2021`).
+The text follows Kallenberg (Chapter 11 of {cite}`Kallenberg2021`). The martingales in {prf:ref}`prop-martingales-of-markov-processes` are
+well known for chains. Meyn and Tweedie define the harmonic functions $h$ of a chain by $p_1h=h$ and note that this is the martingale
+property of $h(X_n)$, and they use the martingale in (3) for the central limit theorem (pp. 414 and 434 of {cite}`MeynTweedie1993`).
 
 % formalisation-note
 
-The formalisation links on this page concern the case $T=\mathbb{N}$ with a homogeneous transition function, that is, with the powers of
-one kernel. Tau Ceti treats this case for any measurable space of states, in files by the Tau Ceti contributors. Most of them are in the
-directory `TauCeti/Probability/MarkovChain`; its subdirectory `Filtered` contains the Markov property for a general filtration and the
-strong Markov property. Two links point to Mathlib: the Chapman–Kolmogorov equation for the powers of a kernel is in the file `Comp.lean`
-of the directory `Mathlib/Probability/Kernel/Composition` (by Rémy Degenne and Etienne Marion), and the convolution of two normal
-distributions is in the file `Gaussian/Real.lean` of the directory `Mathlib/Probability/Distributions` (by Lorenzo Luccioli, Rémy Degenne,
-and Alexander Bentkamp). Transition functions and Markov processes in continuous time were not found in these libraries.
+Most formalisation links on this page concern the case $T=\mathbb{N}$ with a homogeneous transition function, that is, with the powers of
+one kernel. There are three exceptions: the transition function of a family of time-dependent rates on a finite set, the independence of
+the increments after a given time in {prf:ref}`thm-independent-increments-and-markov-processes`(1), and the convolutions in
+{prf:ref}`ex-poisson-and-gaussian-transition-functions`. Tau Ceti treats the case $T=\mathbb{N}$ for any measurable space of states, in
+files by the Tau Ceti contributors. Most of them are in the directory `TauCeti/Probability/MarkovChain`; its subdirectory `Filtered`
+contains the Markov property for a general filtration and the strong Markov property, and its file `Propagator.lean` the time-dependent
+rates. The independence of the increments is in the directory `TauCeti/Probability/Independence`. The links to Mathlib concern the
+Chapman–Kolmogorov equation for the powers of a kernel, in the file `Comp.lean` of the directory `Mathlib/Probability/Kernel/Composition`
+(by Rémy Degenne and Etienne Marion), and the convolutions of two normal distributions and of two Poisson distributions, in the files
+`Gaussian/Real.lean` (by Lorenzo Luccioli, Rémy Degenne, and Alexander Bentkamp) and `Poisson/Basic.lean` (by Josha Dekker, Etienne
+Marion, and Hanzhang Cheng) of the directory `Mathlib/Probability/Distributions`. A definition of Markov processes in continuous time was
+not found in these libraries.

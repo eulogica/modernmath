@@ -405,7 +405,7 @@ with respect to $(\mathcal{F}_{t+})$.
 \begin{proof}
 \uses{thm:poisson-processes-and-compensated-martingales, prop:martingales-of-poisson-processes, thm:optional-sampling-continuous-time,
   prop:rules-for-stopping-times, prop:adapted-progressive-predictable, prop:measurability-of-stopped-processes,
-  cor:independence-characteristic-functions, thm:dominated-convergence, thm:pull-out-property}
+  cor:independence-characteristic-functions, thm:dominated-convergence, thm:pull-out-property, thm:independent-pi-systems}
 By Theorem~\ref{thm:poisson-processes-and-compensated-martingales} the process $N$ is a Poisson process with respect to
 $(\mathcal{F}_{t+})$. So we can assume that $(\mathcal{F}_t)$ is right continuous. Then $\mathcal{F}_{\tau+}=\mathcal{F}_\tau$. For $t\geq0$
 the map $\tau+t$ is a stopping time by Proposition~\ref{prop:rules-for-stopping-times}(2). Let $\mathcal{G}_t$ be the $\sigma$-algebra of
@@ -437,7 +437,8 @@ respect to $(\mathcal{G}_t)$.
 
 Let $A\in\mathcal{G}_0$ and $0=t_0<t_1<\dots<t_k$. For every $j$ the increment $N'_{t_j}-N'_{t_{j-1}}$ is independent of
 $\mathcal{G}_{t_{j-1}}$, which contains $A$ and the earlier increments. So $1_A$ and these $k$ increments are independent. Hence $A$ is
-independent of all events that depend on finitely many of the variables $N'_t$, and so $\mathcal{G}_0$ is independent of $N'$.
+independent of all events that depend on finitely many of the variables $N'_t$. These events form a $\pi$-system, and so $\mathcal{G}_0$ is
+independent of $N'$ by Theorem~\ref{thm:independent-pi-systems}.
 \end{proof}
 
 For $\tau=T_n$ the theorem says that the process starts anew at every jump. By
@@ -562,7 +563,7 @@ Corollary~\ref{cor:convergence-in-distribution-characteristic-functions}.
 
 \begin{example}[The interval around a given time]\label{ex:interval-between-jumps-around-a-given-time}
 \uses{def:poisson-process, thm:waiting-times-of-poisson-processes, thm:layer-cake, cor:independence-criteria}
-\source{\cite[Exercise~2.6.5, p.~104]{Durrett2019} (the distribution of $A_t$)}
+\source{\cite[Problems~23.3 and~23.4, p.~309]{Billingsley1995}; \cite[Exercise~2.6.5, p.~104]{Durrett2019} (the distribution of $A_t$)}
 Let $N$ be a Poisson process with the rate $\lambda>0$, and let $t>0$. Let $A_t=t-T_{N_t}$ be the time that has passed since the last jump
 before or at the time $t$, or since the time $0$ if there is no such jump. Let $R_t=T_{N_t+1}-t$ be the time until the next jump. For
 $0\leq a\leq t$ and $r\geq0$ the event $A_t\geq a$, $R_t>r$ means that there is no jump in $(t-a,t+r]$. So
@@ -614,7 +615,10 @@ spaces from the beginning \cite{LastPenrose2018}.
 
 The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. The Poisson processes with respect to a
 filtration, their paths, their jump times, and their martingales are in the directory \nolinkurl{TauCeti/Probability/Process/Poisson}. The
-waiting times, the superposition, and the thinning are treated for random measures, in the directory
-\nolinkurl{TauCeti/Probability/PointProcess/Poisson}. A Poisson process there has real values, and nothing is required of its paths; the
-statements on waiting times are written for the random measure whose mass on $[0,t]$ is $N_t$. The distribution of the jump times for a
-given number of jumps, the processes with a general mean function, and the characterisation by the compensated process were not found there.
+construction from exponential waiting times, the interval around a given time, and the central limit theorem are in the directory
+\nolinkurl{TauCeti/Probability/Renewal}, and the strong Markov property is in \nolinkurl{TauCeti/Probability/Independence}, for all
+right-continuous processes with stationary independent increments. The characterisation by the waiting times, the superposition, and the
+thinning are treated for random measures, in the directory \nolinkurl{TauCeti/Probability/PointProcess/Poisson}. A Poisson process with
+respect to a filtration has real values there, and nothing is required of its paths; the statements on waiting times are written for the
+random measure whose mass on $[0,t]$ is $N_t$. The joint distribution of the jump times for a given number of jumps, the characterisation of
+the processes with a general mean function, and the characterisation by the compensated process were not found there.

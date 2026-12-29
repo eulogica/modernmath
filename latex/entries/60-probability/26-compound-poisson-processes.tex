@@ -249,6 +249,7 @@ So the sequences $(Y_n)$ and $(T_n)$ are independent, and $N$ is a function of $
 
 \begin{proposition}[Sums and linear images]\label{prop:sums-of-compound-poisson-processes}
 \uses{def:compound-poisson-process, def:image-measure}
+\source{\cite[Lemma~7.1, pp.~147--148]{Kallenberg2021} (the characteristic functions, which give the distributions at one time)}
 \begin{enumerate}
 \item Let $X^1,\dots,X^k$ be independent compound Poisson processes with values in $\mathbb{R}^d$ and with the Lévy measures
   $\Pi_1,\dots,\Pi_k$. Then $X^1+\dots+X^k$ is, up to a null set, a compound Poisson process with the Lévy measure $\Pi_1+\dots+\Pi_k$.
@@ -521,6 +522,8 @@ is the meaning of the Lévy measure.
 
 \begin{corollary}[Splitting by the heights of the jumps]\label{cor:splitting-of-compound-poisson-processes}
 \uses{def:compound-poisson-process, thm:characterisation-of-compound-poisson-processes}
+\source{\cite[Theorem~5.2, p.~39]{LastPenrose2018} (for the random measure of the jumps); see also \cite[Theorem~5.8 and Corollary~5.9,
+  pp.~43--44]{LastPenrose2018} (for marks with countably many values, and for the thinning)}
 Let $X$ be a compound Poisson process with the Lévy measure $\Pi$, and let $B_1,B_2,\dots$ be a finite or infinite sequence of disjoint
 Borel sets with the union $\mathbb{R}^d_*$. Let $X^i_t$ be the sum of the heights of those jumps of $X$ in $(0,t]$ whose heights lie in
 $B_i$. Then, up to null sets, $X^1,X^2,\dots$ are independent compound Poisson processes, the Lévy measure of $X^i$ is
@@ -650,4 +653,6 @@ The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti
 directory \nolinkurl{TauCeti/Probability/Distributions/CompoundPoisson}, and the Poisson random measures are in the directory
 \nolinkurl{TauCeti/Probability/PointProcess/Poisson}. The mean of an integral with respect to a random measure is in the directory
 \nolinkurl{TauCeti/Probability/RandomMeasure}, and the bound for the probability of ruin is in \nolinkurl{TauCeti/Probability/Ruin}. The
-compound Poisson processes themselves, with their increments, their jumps, and their generators, were not found there.
+random measure of the jump times is in the directory \nolinkurl{TauCeti/Probability/Renewal}. The compound Poisson processes themselves,
+with the independence of their increments, the reconstruction from the random measure of their jumps, and their generators, were not found
+there.
