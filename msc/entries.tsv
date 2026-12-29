@@ -936,6 +936,9 @@ stem	primary	secondary	note
 55-algebraic-topology/34-abstract-simplicial-complexes	55U05	05E45 55U10	abstract and geometric simplicial complexes; order complexes and nerves of coverings (05E45)
 55-algebraic-topology/35-nonsingular-simplicial-sets-and-subdivision	55U10	55U05	nonsingular simplicial sets, the subdivision, and its right adjoint; barycentric subdivision (55U05)
 55-algebraic-topology/36-semisimplicial-and-augmented-simplicial-objects	55U10	18N50 18M05	variants of the simplex category (18N50); the ordinal sum as a monoidal structure (18M05)
+55-algebraic-topology/37-simplicial-homology	55U10	55N10 55U15	comparison with singular homology (55N10); chain complexes and acyclic carriers (55U15)
+55-algebraic-topology/38-euler-characteristic	55N10	55M20 57Q05 55R10 06A07	the Lefschetz fixed point theorem (55M20); numbers of cells (57Q05); fibre bundles (55R10); Möbius functions of partially ordered sets (06A07)
+55-algebraic-topology/39-cup-and-cap-products	55N45	55N10 55U25 55R10	singular cohomology (55N10); Künneth formula (55U25); cohomology of fibre bundles (55R10)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
@@ -945,6 +948,8 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/07-hyperbolic-manifolds	57N16	53C20 22E40 57M10 30F40	curvature and completeness (53C20); discrete groups of isometries (22E40); universal coverings (57M10); Kleinian groups (30F40)
 57-manifolds-and-cell-complexes/08-rigidity-and-volume	57K32	53C24 57N16 57K30 20F34	rigidity (53C24); hyperbolic manifolds of higher dimension (57N16); Haken manifolds (57K30); fundamental groups (20F34)
 57-manifolds-and-cell-complexes/09-fixed-group-volume-spectrum	57N65	20J06 03D78 57R19	simplicial volume with prescribed fundamental group
+57-manifolds-and-cell-complexes/10-seifert-van-kampen-theorem	57M05	55Q05 20F05 57K10	the fundamental group and the fundamental groupoid (55Q05); presentations of groups (20F05); torus knots (57K10)
+57-manifolds-and-cell-complexes/11-classification-of-covering-spaces	57M10	55Q05 57M15 20E05	the fundamental group (55Q05); coverings of graphs (57M15) and free groups (20E05)
 58-global-analysis/01-smooth-manifolds	58A05	57R55	differentiable structures in differential topology (57R55)
 58-global-analysis/02-smooth-maps-diffeomorphisms	58A05	58C25 57R50	differentiable maps on manifolds (58C25); diffeomorphisms in differential topology (57R50)
 58-global-analysis/03-tangent-bundle	58A05	58C20 58C15 57R22	differentiation on manifolds (58C20); the inverse function theorem (58C15); vector bundles in differential topology (57R22)
