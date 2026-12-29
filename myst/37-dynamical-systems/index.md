@@ -19,7 +19,8 @@ keep it.
   ergodicity, toral endomorphisms, mixing, Bernoulli shifts, Koopman representations,
   weak mixing, the Kolmogorov–Sinai entropy of maps, generating partitions, the entropy
   of Bernoulli and Markov shifts, the Shannon–McMillan–Breiman theorem, the Gauss map,
-  multiplicative cocycles, skew products, special flows with their entropy, K-systems, the
+  multiplicative cocycles, skew products, special flows with their entropy, mixing special
+  flows over translations of a torus, circular systems and their Kakutani equivalence, K-systems, the
   group of automorphisms of a probability space and Borel classes in it, ergodic group
   actions, their factors and joinings, and the classification of measure-preserving actions up to conjugacy and orbit equivalence.
 * [37Bxx Topological dynamics](https://modernmath.com/msc/37Bxx/): limit sets and
@@ -27,7 +28,8 @@ keep it.
   maps, the specification property, flows of topological groups and minimal flows, the
   greatest ambit and the universal minimal flow, extreme amenability, the
   Kechris–Pestov–Todorcevic correspondence, universal minimal flows of many groups,
-  subshifts and subshifts of finite type, strong shift equivalence, tilings of lattice
+  subshifts and subshifts of finite type, strong shift equivalence, words with group
+  actions that are attached to a tree, tilings of lattice
   actions, asymptotic dimension, recurrence, and topological entropy, its computation by
   open covers and by metrics, its rules for iterates, products, and flows, and the
   entropy of shifts and of toral endomorphisms.
@@ -37,12 +39,14 @@ keep it.
   commuting flows, log-Lipschitz fields, periodic orbits of flows, their limits, and
   lower bounds for their periods, fixed, periodic, and preperiodic points of maps,
   Newton's map of a polynomial, the persistence of nondegenerate fixed points and
-  periodic points, and the periodic points of toral automorphisms.
+  periodic points, the periodic points of toral automorphisms, periodic
+  vector fields and suspensions on tori, and the real-analytic diffeomorphisms of tori,
+  their circular systems, and the complexity of their isomorphism.
 * [37Dxx Dynamical systems with hyperbolic behavior](https://modernmath.com/msc/37Dxx/):
   hyperbolic sets of diffeomorphisms, hyperbolic periodic orbits, Anosov diffeomorphisms
   and toral automorphisms, the continuity of the hyperbolic splitting, adapted metrics,
-  hyperbolic sets of flows, hyperbolic closed orbits, time changes, Anosov flows, and
-  suspensions.
+  hyperbolic sets of flows, hyperbolic closed orbits, time changes, Anosov flows,
+  suspensions, and Kolmogorov skew products over toral automorphisms.
 * [37Exx Low-dimensional dynamical systems](https://modernmath.com/msc/37Exx/):
   rotations of the circle and the three gap theorem, translation numbers and rotation
   numbers, homeomorphisms of the circle, twist maps of the annulus and their invariant

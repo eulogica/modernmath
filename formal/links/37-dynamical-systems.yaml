@@ -11486,3 +11486,50 @@ thm:entropy-of-time-maps-of-measurable-flows:
       time map of the flow for the time 1, they give the case of an integer t. The case of a real number t, and flows, are not in the
       code.
     checked: 2026-12-29
+
+prop:periodic-field-of-a-path-of-diffeomorphisms:
+  - decl: [TauCeti.eulerianField, TauCeti.contMDiff_eulerianField, TauCeti.timeDependentFlowOf_eulerianField, TauCeti.eulerianField_eq_of_coe_eq_timeDependentFlowOf, TauCeti.timeDependentFlowOf_add_period]
+    source: tauceti
+    match: partial
+    note: >-
+      The code treats families of diffeomorphisms of a manifold that are smooth in the time and the point, without
+      a condition of periodicity. It defines the velocity field of such a family, shows that the field is jointly
+      of class C^m if the family is of class C^(m+1) and its inverses are of class C^m (the classes may also be the
+      real-analytic one), that the time-dependent flow of the field is the family, and that a field is the velocity
+      field of the time maps of its flow. By the last declaration the flow of a field that is periodic in the time
+      continues after one more period as the condition (c) of the definition of suspension paths says. That the
+      field of a suspension path is periodic, the bijection of item (2), the converse in item (3), and the condition
+      on the divergence are not stated there.
+    checked: 2026-12-29
+
+lem:real-analytic-structure-of-a-mapping-torus:
+  - decl: [TauCeti.instIsManifoldQuotient, TauCeti.SmoothMappingTorus.isLocalDiffeomorph_uncurry_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      The mapping torus of a diffeomorphism of class C^n of a locally compact Hausdorff manifold is a manifold of
+      class C^n, and the projection of the product with the line is a local diffeomorphism of this class. The class
+      may be the real-analytic one, and this case contains item (1), but with the product of the line and the
+      manifold in the place of the Euclidean space. The criterion of item (2) is not stated there.
+    checked: 2026-12-29
+
+prop:suspension-by-a-path-of-diffeomorphisms:
+  - decl: [TauCeti.SmoothMappingTorus.congrFamily, TauCeti.SmoothMappingTorus.mapFamily_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4) without the flow: a family of diffeomorphisms whose value at the time t+1 is related to the value at
+      the time t as in the definition of suspension paths induces a diffeomorphism of mapping tori. The family and
+      its inverses are jointly of class C^n, and the class may be the real-analytic one. For the path of the page
+      the second mapping torus is that of the identity, which is the product with a circle; this product is not
+      mentioned there.
+    checked: 2026-12-29
+
+lem:analytic-trivialisation-of-a-mapping-torus:
+  - decl: TauCeti.SmoothMappingTorus.congrDiffeotopy
+    source: tauceti
+    match: related
+    note: >-
+      Diffeomorphisms that are joined by a smooth isotopy have diffeomorphic mapping tori. The real-analytic case,
+      in which the isotopy cannot be constant near its ends, and the condition on the Haar measure are not treated.
+    checked: 2026-12-29

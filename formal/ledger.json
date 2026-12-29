@@ -321101,6 +321101,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SmoothMappingTorus.congrDiffeotopy",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Isotopy.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "lem:analytic-trivialisation-of-a-mapping-torus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.congrFamily",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "prop:suspension-by-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SmoothMappingTorus.contMDiff_uncurry_flow",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
@@ -321198,7 +321224,21 @@
   "kind": "theorem",
   "line": 387,
   "labels": [
+   "lem:real-analytic-structure-of-a-mapping-torus",
    "prop:mapping-torus-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.mapFamily_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:suspension-by-a-path-of-diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -331232,6 +331272,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contMDiff_eulerianField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contMDiff_globalFlow_uncurry",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
@@ -333687,6 +333740,32 @@
   "labels": [
    "thm:ergodic-affine-maps-of-tori",
    "thm:ergodic-toral-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerianField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerianField_eq_of_coe_eq_timeDependentFlowOf",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -338021,6 +338100,7 @@
   "kind": "instance",
   "line": 281,
   "labels": [
+   "lem:real-analytic-structure-of-a-mapping-torus",
    "prop:mapping-torus-of-a-diffeomorphism"
   ],
   "sha256": null,
@@ -349376,6 +349456,32 @@
   "line": 103,
   "labels": [
    "def:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowOf_add_period",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Periodic.lean",
+  "kind": "theorem",
+  "line": 768,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowOf_eulerianField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,

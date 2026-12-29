@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19513 | 7680 | 0 | 27193 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 19513 | 7688 | 0 | 27201 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -24565,6 +24565,8 @@ group.
 | `TauCeti.SlStd.pinnedLieEquiv_lieBasis_f` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean`, line 152 | `ex:geck-type-a` | Tau Ceti |  |
 | `TauCeti.SlStd.pinnedLieEquiv_lieBasis_h` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/SpecialLinear/StandardCarrier/Serre.lean`, line 133 | `ex:geck-type-a` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus` | Tau Ceti | abbrev | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 289 | `prop:mapping-torus-of-a-diffeomorphism` | Tau Ceti |  |
+| `TauCeti.SmoothMappingTorus.congrDiffeotopy` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Instances/MappingTorus/Isotopy.lean`, line 177 | `lem:analytic-trivialisation-of-a-mapping-torus` | Tau Ceti |  |
+| `TauCeti.SmoothMappingTorus.congrFamily` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean`, line 311 | `prop:suspension-by-a-path-of-diffeomorphisms` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.contMDiff_uncurry_flow` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 591 | `prop:suspension-of-a-diffeomorphism` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.exists_flow_ne` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 512 | `prop:suspension-of-a-diffeomorphism` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.flow` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 471 | `prop:suspension-of-a-diffeomorphism` | Tau Ceti |  |
@@ -24572,7 +24574,8 @@ group.
 | `TauCeti.SmoothMappingTorus.flow_one_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 529 | `prop:suspension-of-a-diffeomorphism` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.instCompactSpace` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 378 | `prop:mapping-torus-of-a-diffeomorphism` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.isClosedEmbedding_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 704 | `prop:invariant-sets-of-a-suspension` | Tau Ceti |  |
-| `TauCeti.SmoothMappingTorus.isLocalDiffeomorph_uncurry_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 387 | `prop:mapping-torus-of-a-diffeomorphism` | Tau Ceti |  |
+| `TauCeti.SmoothMappingTorus.isLocalDiffeomorph_uncurry_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 387 | `lem:real-analytic-structure-of-a-mapping-torus`, `prop:mapping-torus-of-a-diffeomorphism` | Tau Ceti |  |
+| `TauCeti.SmoothMappingTorus.mapFamily_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean`, line 149 | `prop:suspension-by-a-path-of-diffeomorphisms` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.mfderiv_flow_mfderiv_uncurry_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorField/MappingTorus/Linearization.lean`, line 131 | `thm:hyperbolic-sets-of-suspensions` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.mfderiv_uncurry_mk_add_intCast` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorField/MappingTorus/Linearization.lean`, line 119 | `thm:hyperbolic-sets-of-suspensions` | Tau Ceti |  |
 | `TauCeti.SmoothMappingTorus.mk_eq_mk_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/MappingTorus.lean`, line 328 | `prop:mapping-torus-of-a-diffeomorphism` | Tau Ceti |  |
@@ -25340,6 +25343,7 @@ group.
 | `TauCeti.contDiff_timeDependentFlow` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 280 | `thm:smooth-dependence-on-parameters`, `thm:variational-equation` | Tau Ceti |  |
 | `TauCeti.contDiff_timeDependentFlow_apply` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Variational.lean`, line 292 | `thm:variational-equation` | Tau Ceti |  |
 | `TauCeti.contMDiff_coe_sphereTangentEquiv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Basic.lean`, line 174 | `prop:tangent-bundle-sphere` | Tau Ceti |  |
+| `TauCeti.contMDiff_eulerianField` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Eulerian.lean`, line 188 | `prop:periodic-field-of-a-path-of-diffeomorphisms` | Tau Ceti |  |
 | `TauCeti.contMDiff_globalFlow_uncurry` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean`, line 216 | `thm:complete-fields-and-smooth-flows` | Tau Ceti |  |
 | `TauCeti.continuousAt_powerMean_zero` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 368 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.continuousOn_fderiv_single_of_contDiffOn` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean`, line 344 | `thm:partial-derivatives` | Tau Ceti |  |
@@ -25528,6 +25532,8 @@ group.
 | `TauCeti.ergodic_toralEndomorphism_iff` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/Ergodic.lean`, line 211 | `thm:ergodicity-and-orbits-of-characters` | Tau Ceti |  |
 | `TauCeti.ergodic_toralEndomorphism_iff_det_one_sub_pow_ne_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/RootOfUnity.lean`, line 77 | `cor:ergodicity-and-determinants` | Tau Ceti |  |
 | `TauCeti.ergodic_toralEndomorphism_iff_forall_pow_ne_one` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/ToralEndomorphism/RootOfUnity.lean`, line 55 | `thm:ergodic-affine-maps-of-tori`, `thm:ergodic-toral-endomorphisms` | Tau Ceti |  |
+| `TauCeti.eulerianField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Flow/Eulerian.lean`, line 74 | `prop:periodic-field-of-a-path-of-diffeomorphisms` | Tau Ceti |  |
+| `TauCeti.eulerianField_eq_of_coe_eq_timeDependentFlowOf` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Eulerian.lean`, line 249 | `prop:periodic-field-of-a-path-of-diffeomorphisms` | Tau Ceti |  |
 | `TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl` | Tau Ceti | theorem | `TauCeti/Topology/VectorBundle/ClosedComplementRank.lean`, line 131 | `cor:dimensions-of-complementary-families` | Tau Ceti |  |
 | `TauCeti.eventually_flowOfLipschitz_comm_of_lieBracket_eventuallyEq_zero` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 155 | `cor:commutation-near-a-point` | Tau Ceti |  |
 | `TauCeti.eventually_gt_of_deriv_deriv_neg` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 205 | `thm:higher-derivative-test` | Tau Ceti |  |
@@ -25859,7 +25865,7 @@ group.
 | `TauCeti.inner_indicatorConstLp_koopmanGroup` | Tau Ceti | theorem | `TauCeti/Dynamics/Ergodic/Action/Koopman.lean`, line 444 | `prop:rules-for-the-koopman-representation` | Tau Ceti |  |
 | `TauCeti.instContractibleSpaceUniversalGSpace` | Tau Ceti | instance | `TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean`, line 36 | `thm:homology-aspherical-spaces` | Tau Ceti |  |
 | `TauCeti.instGradedAlgebraGradedTensorGrading` | Tau Ceti | instance | `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`, line 359 | `def:graded-tensor-product`, `thm:clifford-algebra-orthogonal-sum` | Tau Ceti |  |
-| `TauCeti.instIsManifoldQuotient` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Quotient.lean`, line 281 | `prop:mapping-torus-of-a-diffeomorphism` | Tau Ceti |  |
+| `TauCeti.instIsManifoldQuotient` | Tau Ceti | instance | `TauCeti/Geometry/Manifold/Instances/Quotient.lean`, line 281 | `lem:real-analytic-structure-of-a-mapping-torus`, `prop:mapping-torus-of-a-diffeomorphism` | Tau Ceti |  |
 | `TauCeti.instSeparatingDualOfLocallyConvexSpace` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Separation.lean`, line 63 | `cor:separating-dual` | Tau Ceti |  |
 | `TauCeti.integrableOn_cexp_neg_mul_smul_ofReal_of_ae_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/LaplaceTransform/Landau.lean`, line 186 | `thm:landau-laplace` | Tau Ceti |  |
 | `TauCeti.integrable_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 138 | `thm:bessel-kernel` | Tau Ceti |  |
@@ -26727,6 +26733,8 @@ group.
 | `TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 226 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.thickPart` | Tau Ceti | def | `TauCeti/Topology/MetricSpace/ThickPart.lean`, line 43 | `def:kleinian-thick-part`, `def:thick-part` | Tau Ceti |  |
 | `TauCeti.timeDependentFlow` | Tau Ceti | def | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 103 | `def:evolution-family` | Tau Ceti |  |
+| `TauCeti.timeDependentFlowOf_add_period` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Periodic.lean`, line 768 | `prop:periodic-field-of-a-path-of-diffeomorphisms` | Tau Ceti |  |
+| `TauCeti.timeDependentFlowOf_eulerianField` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Eulerian.lean`, line 232 | `prop:periodic-field-of-a-path-of-diffeomorphisms` | Tau Ceti |  |
 | `TauCeti.timeDependentFlow_add_period` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 48 | `prop:suspension-of-a-time-dependent-field`, `thm:return-map-of-a-periodic-field` | Tau Ceti |  |
 | `TauCeti.timeDependentFlow_add_period_right` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Periodic/Basic.lean`, line 59 | `thm:return-map-of-a-periodic-field` | Tau Ceti |  |
 | `TauCeti.timeDependentFlow_eq_integral` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/TimeDependent.lean`, line 191 | `thm:evolution-family` | Tau Ceti |  |
