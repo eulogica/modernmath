@@ -129,7 +129,11 @@
       form its unitary dual. In a [Moore group](22-topological-groups/23-moore-groups) all of
       them are finite-dimensional, as in abelian and in compact groups. The way in which their
       dimensions drop in a limit is measured by the
-      [Fell and Pedersen ranks](22-topological-groups/24-ranks-moore-groups).
+      [Fell and Pedersen ranks](22-topological-groups/24-ranks-moore-groups). The
+      [regular representation](22-topological-groups/33-regular-representation-and-disjointness)
+      moves the square-summable functions on the group. Every countably infinite group also has
+      a representation whose coefficients tend to 0 at infinity and which has no part in
+      common with the regular one.
     - >-
       This sub-area is also for group algebras, induced representations, duality theorems,
       rigidity, and Kazhdan's property (T).

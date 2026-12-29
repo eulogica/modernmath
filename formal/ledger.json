@@ -41192,6 +41192,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContIntertwiningMap",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Continuous/Basic.lean",
+  "kind": "structure",
+  "line": 97,
+  "labels": [
+   "def:representation-of-the-group-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContMDiff",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
@@ -197419,6 +197432,7 @@
   "kind": "theorem",
   "line": 963,
   "labels": [
+   "prop:fc-centre",
    "prop:number-of-conjugates",
    "thm:class-equation"
   ],
@@ -262138,6 +262152,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContIntertwiningMap.adjoint",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/Basic.lean",
+  "kind": "def",
+  "line": 248,
+  "labels": [
+   "def:representation-of-the-group-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContMDiff.continuous_diffeomorphWeakWhitney",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Diffeomorphism/Topology.lean",
@@ -262307,6 +262334,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContRepresentation.IsUnitary",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/Basic.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:representation-of-the-group-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContRepresentation.IsUnitary.exists_mem_closedConvexHull_mem_invariants",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Continuous/Unitary/OrbitConvexHull.lean",
@@ -262314,6 +262354,58 @@
   "line": 47,
   "labels": [
    "thm:mean-ergodic-theorem-for-semigroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.hilbertSum",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/HilbertSum.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:representation-of-the-group-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.induced",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/Induced.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "def:induced-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.isUnitary_hilbertSum",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/HilbertSum.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "def:representation-of-the-group-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContRepresentation.isUnitary_induced",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/Induced.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "def:induced-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -278877,6 +278969,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.PosSemidef.tendsto_inner_gnsRepresentation_cofinite",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/Unitary/PositiveDefinite.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:mixing-representations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.ProjGenLinGroup.detClass",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/ProjGenLinGroup/Determinant.lean",
@@ -281937,6 +282042,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.commute_leftRegular_rightRegular",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/RightRegular.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:rules-for-the-regular-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.condExpCountablePartitionEntropy_comp_snd",
   "source": "tauceti",
   "file": "TauCeti/InformationTheory/CondExpPartitionEntropy/Kernel.lean",
@@ -282150,6 +282268,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Measure.isUnitary_leftRegular",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LeftRegular/Basic.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "def:regular-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.isUnitary_rightRegular",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/RightRegular.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "def:regular-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Measure.isWeaklyMixing_compHom_mulLeft_iff",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/WeakMixing/Rescale.lean",
@@ -282222,6 +282366,32 @@
   "line": 287,
   "labels": [
    "thm:weak-mixing-and-eigenfunctions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.leftRegular",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LeftRegular/Basic.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:regular-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.leftRegular_countHilbertBasis",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/LeftRegular/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:rules-for-the-regular-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -282353,6 +282523,32 @@
   "line": 199,
   "labels": [
    "thm:products-of-mixing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rightRegular",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/RightRegular.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:regular-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Measure.rightRegular_countHilbertBasis",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Continuous/RightRegular.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:rules-for-the-regular-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -282840,6 +283036,7 @@
   "kind": "theorem",
   "line": 349,
   "labels": [
+   "lem:decreasing-sigma-algebras-modulo-null-sets",
    "thm:levy-convergence-theorem"
   ],
   "sha256": null,
@@ -286988,6 +287185,45 @@
   "line": 27,
   "labels": [
    "prop:entropy-under-a-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.iIndepFun.hasSubgaussianMGF_of_bounded_differences",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/McDiarmid/Independent.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "thm:bounded-differences-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.iIndepFun.measureReal_abs_sub_integral_ge_le_of_bounded_differences",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/McDiarmid/Independent.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:bounded-differences-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ProbabilityTheory.iIndepFun.measureReal_sub_integral_ge_le_of_bounded_differences",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/McDiarmid/Independent.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:bounded-differences-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -293792,7 +294028,8 @@
   "kind": "class",
   "line": 216,
   "labels": [
-   "def:amenable-discrete-group"
+   "def:amenable-discrete-group",
+   "def:amenable-group"
   ],
   "sha256": null,
   "group": 2,
@@ -293805,6 +294042,7 @@
   "kind": "instance",
   "line": 90,
   "labels": [
+   "ex:amenable-groups",
    "thm:amenable-permanence"
   ],
   "sha256": null,
@@ -293819,6 +294057,19 @@
   "line": 96,
   "labels": [
    "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.of_finite",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Finite.lean",
+  "kind": "instance",
+  "line": 259,
+  "labels": [
+   "ex:amenable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -293871,6 +294122,19 @@
   "line": 240,
   "labels": [
    "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.prod",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Prod.lean",
+  "kind": "instance",
+  "line": 113,
+  "labels": [
+   "ex:amenable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -297160,6 +297424,7 @@
   "kind": "theorem",
   "line": 330,
   "labels": [
+   "ex:mixing-of-group-actions",
    "thm:ledrappier-example"
   ],
   "sha256": null,
@@ -303633,6 +303898,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasFoelnerSets",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Foelner.lean",
+  "kind": "abbrev",
+  "line": 225,
+  "labels": [
+   "def:folner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasGeometricStructure",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/GeometricStructure/Basic.lean",
@@ -307159,6 +307437,7 @@
   "kind": "theorem",
   "line": 281,
   "labels": [
+   "prop:mixing-of-factors-and-products",
    "thm:factors-and-higher-order-mixing"
   ],
   "sha256": null,
@@ -308126,7 +308405,8 @@
   "kind": "theorem",
   "line": 94,
   "labels": [
-   "cor:measure-entropy-is-an-isomorphism-invariant"
+   "cor:measure-entropy-is-an-isomorphism-invariant",
+   "ex:binary-shift-and-its-square"
   ],
   "sha256": null,
   "group": 2,
@@ -308204,7 +308484,9 @@
   "kind": "def",
   "line": 103,
   "labels": [
-   "def:isomorphism-of-actions"
+   "def:isomorphism-of-actions",
+   "def:pmp-actions",
+   "def:virtual-conjugacy"
   ],
   "sha256": null,
   "group": 2,
@@ -308230,6 +308512,7 @@
   "kind": "theorem",
   "line": 245,
   "labels": [
+   "def:virtual-conjugacy",
    "prop:isomorphism-of-actions-is-an-equivalence-relation"
   ],
   "sha256": null,
@@ -308243,6 +308526,7 @@
   "kind": "theorem",
   "line": 250,
   "labels": [
+   "def:virtual-conjugacy",
    "prop:isomorphism-of-actions-is-an-equivalence-relation"
   ],
   "sha256": null,
@@ -308256,6 +308540,7 @@
   "kind": "theorem",
   "line": 256,
   "labels": [
+   "def:virtual-conjugacy",
    "prop:isomorphism-of-actions-is-an-equivalence-relation"
   ],
   "sha256": null,
@@ -308270,6 +308555,45 @@
   "line": 83,
   "labels": [
    "def:isomorphism-of-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsonormal",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Malliavin/Isonormal.lean",
+  "kind": "structure",
+  "line": 113,
+  "labels": [
+   "def:gaussian-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsonormal.ae_eq_add",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Malliavin/Isonormal.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "def:gaussian-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsIsonormal.integral_wickPower_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Malliavin/WickPower.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:koopman-representation-of-a-gaussian-action"
   ],
   "sha256": null,
   "group": 2,
@@ -308820,6 +309144,19 @@
   "line": 80,
   "labels": [
    "def:mixing-of-higher-order-for-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsMixingOfOrderSMul.of_isSetRing",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "prop:mixing-on-a-generating-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -311449,6 +311786,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.MeasureTheory.abs_toReal_iInter_sub_le_sum_toReal_symmDiff",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/OuterMeasure/SymmDiff.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "lem:correlations-and-distances-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MeasureTheory.campanatoSeminormPow",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
@@ -311719,6 +312069,7 @@
   "kind": "theorem",
   "line": 297,
   "labels": [
+   "prop:mixing-of-factors-and-products",
    "thm:products-of-mixing-actions"
   ],
   "sha256": null,
@@ -311746,6 +312097,7 @@
   "line": 314,
   "labels": [
    "cor:diagonal-action-of-a-mixing-action",
+   "prop:mixing-of-infinite-subgroups",
    "thm:characterisations-of-weak-mixing"
   ],
   "sha256": null,
@@ -316933,6 +317285,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.exchangeableSigma",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Sigma.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:exchangeable-event"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.exchangeableSigma_trivial_of_infinitePi",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/HewittSavage.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "thm:hewitt-savage"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.exists_measurableSet_exchangeableSigma_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Ergodic.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:hewitt-savage"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.fixedSpace",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/FixedSpace.lean",
@@ -316966,6 +317357,19 @@
   "line": 638,
   "labels": [
    "prop:markov-chains-and-the-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.hewittSavage_trivial_of_iIndep",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/HewittSavage.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:hewitt-savage"
   ],
   "sha256": null,
   "group": 2,
@@ -317030,6 +317434,7 @@
   "kind": "theorem",
   "line": 137,
   "labels": [
+   "ex:mixing-of-group-actions",
    "thm:reindexing-actions-are-mixing-of-every-order"
   ],
   "sha256": null,
@@ -317124,6 +317529,32 @@
   "line": 439,
   "labels": [
    "prop:markov-chains-and-the-shift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.measurePreserving_infinitePi_comp_inv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Ergodic/Bernoulli/Action.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "lem:free-part-full"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.mem_exchangeableSigma_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Sigma.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "def:exchangeable-event"
   ],
   "sha256": null,
   "group": 2,
@@ -317234,6 +317665,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.pathTail_le_exchangeableSigma",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/Sigma.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:tail-events-are-exchangeable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.pathTail_lt_exchangeableSigma",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Exchangeability/PathSpace/Exchangeable/TailStrict.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "ex:exchangeable-events"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.smulInvariantMeasure_infinitePi_const_of_reindex",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ergodic/Bernoulli/Mixing/Basic.lean",
@@ -317241,6 +317698,19 @@
   "line": 109,
   "labels": [
    "thm:mixing-of-reindexing-actions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.tailProcess_le_comap_exchangeableSigma",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/DeFinetti/ExchangeableSigma/Process.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:tail-events-are-exchangeable"
   ],
   "sha256": null,
   "group": 2,
@@ -321101,6 +321571,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.SmoothMappingTorus.congrDiffeotopy",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Isotopy.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "lem:analytic-trivialisation-of-a-mapping-torus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.congrFamily",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "prop:suspension-by-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SmoothMappingTorus.contMDiff_uncurry_flow",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus.lean",
@@ -321198,7 +321694,21 @@
   "kind": "theorem",
   "line": 387,
   "labels": [
+   "lem:real-analytic-structure-of-a-mapping-torus",
    "prop:mapping-torus-of-a-diffeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SmoothMappingTorus.mapFamily_mk",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Instances/MappingTorus/Map.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:suspension-by-a-path-of-diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -328500,6 +329010,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.abs_prod_sub_prod_le_sum_abs_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Ring/ProdSubProd.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "lem:correlations-and-distances-of-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.abs_sub_div_one_sub_mul_le_pseudoHyperbolicExpr",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/Triangle.lean",
@@ -328835,6 +329358,19 @@
   "line": 123,
   "labels": [
    "thm:disintegration-along-a-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ae_eq_of_naturalExtensionProjection_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Universal.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:natural-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -329225,7 +329761,21 @@
   "kind": "theorem",
   "line": 298,
   "labels": [
-   "thm:amenable-folner"
+   "thm:amenable-folner",
+   "thm:reiter-folner-amenable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.amenable_iff_exists_invariantContent_of_regular",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/HaarContent.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "def:amenable-group"
   ],
   "sha256": null,
   "group": 2,
@@ -329238,7 +329788,8 @@
   "kind": "theorem",
   "line": 255,
   "labels": [
-   "thm:amenable-folner"
+   "thm:amenable-folner",
+   "thm:reiter-folner-amenable"
   ],
   "sha256": null,
   "group": 2,
@@ -329317,6 +329868,19 @@
   "line": 99,
   "labels": [
    "lem:stampacchia-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.apply_countHilbertBasis_eq_rightRegular",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "prop:canonical-trace-of-a-group-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -331232,6 +331796,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contMDiff_eulerianField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contMDiff_globalFlow_uncurry",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/IntegralCurve/GlobalFlow.lean",
@@ -331565,6 +332142,19 @@
   "line": 67,
   "labels": [
    "lem:entropy-of-initial-words-of-a-markov-chain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.countablePartitionEntropy_orbitLabel_image_mulRight",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/MeasureEntropy/OrbitLabel.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "lem:partitions-along-finite-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -333693,6 +334283,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eulerianField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eulerianField_eq_of_coe_eq_timeDependentFlowOf",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eventually_finrank_eq_of_isClosed_of_isCompl",
   "source": "tauceti",
   "file": "TauCeti/Topology/VectorBundle/ClosedComplementRank.lean",
@@ -333818,6 +334434,19 @@
   "line": 114,
   "labels": [
    "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.existsUnique_naturalExtensionHistoryLaw",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/HistoryLaw.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "thm:natural-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -334410,6 +335039,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_isFactorMap_naturalExtension",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Universal.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_isFlowOn_of_logLipschitzWith",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LogLipschitz.lean",
@@ -334430,6 +335072,19 @@
   "line": 366,
   "labels": [
    "thm:integral-curves-of-log-lipschitz-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isIsonormal",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Malliavin/Isonormal.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:gaussian-action-of-an-orthogonal-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -336455,7 +337110,8 @@
   "kind": "theorem",
   "line": 543,
   "labels": [
-   "def:group-von-neumann-algebra"
+   "def:group-von-neumann-algebra",
+   "prop:canonical-trace-of-a-group-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -337106,6 +337762,19 @@
   "line": 264,
   "labels": [
    "prop:area-preserving-maps-with-zero-flux"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasFoelnerSets_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Foelner.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "def:folner"
   ],
   "sha256": null,
   "group": 2,
@@ -337856,6 +338525,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iSup_naturalExtensionHistoryEvents",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Space.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.iUnion_smul_dirichletDomain",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -338021,6 +338703,7 @@
   "kind": "instance",
   "line": 281,
   "labels": [
+   "lem:real-analytic-structure-of-a-mapping-torus",
    "prop:mapping-torus-of-a-diffeomorphism"
   ],
   "sha256": null,
@@ -339700,6 +340383,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isIsomorphicModNull_naturalExtension",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isIsomorphicModNull_of_naturalExtension",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isIsomorphicModNull_restrict_of_ae_mem",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
@@ -340044,7 +340753,8 @@
   "kind": "theorem",
   "line": 178,
   "labels": [
-   "def:mixing-of-higher-order-for-actions"
+   "def:mixing-of-higher-order-for-actions",
+   "prop:mixing-on-a-generating-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -340270,6 +340980,19 @@
   "line": 121,
   "labels": [
    "rem:universal-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isNormalFunctional_groupVonNeumannTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 529,
+  "labels": [
+   "prop:canonical-trace-of-a-group-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -340689,6 +341412,7 @@
   "line": 534,
   "labels": [
    "def:group-von-neumann-algebra",
+   "prop:canonical-trace-of-a-group-von-neumann-algebra",
    "thm:icc-factor"
   ],
   "sha256": null,
@@ -342201,6 +342925,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.map_eq_of_isGaussianProcess",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/RandomField/GaussianField.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:gaussian-action-of-an-orthogonal-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.map_prodMap_relativeIndependentJoining",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/Action/Factor/RelativeProduct.lean",
@@ -342352,6 +343089,7 @@
   "line": 96,
   "labels": [
    "def:pinsker-sigma-algebra",
+   "prop:properties-of-the-pinsker-algebra-of-an-action",
    "prop:properties-of-the-pinsker-sigma-algebra"
   ],
   "sha256": null,
@@ -342456,6 +343194,7 @@
   "kind": "def",
   "line": 184,
   "labels": [
+   "def:entropy-of-an-amenable-group-action",
    "def:kolmogorov-sinai-entropy"
   ],
   "sha256": null,
@@ -342482,6 +343221,8 @@
   "kind": "theorem",
   "line": 63,
   "labels": [
+   "ex:binary-shift-and-its-square",
+   "prop:entropy-of-bernoulli-actions-of-amenable-groups",
    "thm:entropy-of-bernoulli-shifts"
   ],
   "sha256": null,
@@ -342630,6 +343371,7 @@
   "kind": "theorem",
   "line": 150,
   "labels": [
+   "ex:binary-shift-and-its-square",
    "thm:entropy-of-time-maps-of-measurable-flows",
    "thm:measure-entropy-of-powers"
   ],
@@ -342688,6 +343430,7 @@
   "kind": "theorem",
   "line": 64,
   "labels": [
+   "prop:invariants-of-the-natural-extension",
    "thm:entropy-of-shift-invariant-measures",
    "thm:entropy-of-the-two-sided-extension"
   ],
@@ -342715,6 +343458,7 @@
   "kind": "theorem",
   "line": 252,
   "labels": [
+   "prop:properties-of-the-entropy-of-an-amenable-group-action",
    "thm:measure-entropy-of-products"
   ],
   "sha256": null,
@@ -342907,6 +343651,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.measurePreserving_naturalExtensionOfEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Invertible.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "ex:natural-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.measurePreserving_restrict_of_ae_mem",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/IsomorphicModNull.lean",
@@ -342966,6 +343723,19 @@
   "line": 181,
   "labels": [
    "ex:toral-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.measurePreserving_twoSidedPathHistory",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "ex:natural-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -343753,6 +344523,7 @@
   "kind": "theorem",
   "line": 181,
   "labels": [
+   "prop:mixing-by-koopman-coefficients",
    "thm:mixing-and-square-integrable-functions"
   ],
   "sha256": null,
@@ -343792,7 +344563,8 @@
   "kind": "theorem",
   "line": 132,
   "labels": [
-   "prop:mixing-along-other-filters"
+   "prop:mixing-along-other-filters",
+   "prop:mixing-of-infinite-subgroups"
   ],
   "sha256": null,
   "group": 2,
@@ -343805,7 +344577,8 @@
   "kind": "def",
   "line": 64,
   "labels": [
-   "def:mixing-of-higher-order-for-actions"
+   "def:mixing-of-higher-order-for-actions",
+   "def:spread-tuples"
   ],
   "sha256": null,
   "group": 2,
@@ -343910,6 +344683,19 @@
   "line": 154,
   "labels": [
    "thm:entropy-of-orbit-averages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mul_labelEntropy_le_sum_labelEntropy_restrict",
+  "source": "tauceti",
+  "file": "TauCeti/InformationTheory/LabelEntropy/Shearer.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "lem:shearer-inequality-for-partitions"
   ],
   "sha256": null,
   "group": 2,
@@ -344139,14 +344925,67 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.naturalExtensionEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Space.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "thm:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.naturalExtensionForward",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Space.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.naturalExtensionForward_twoSidedPathHistory",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/TwoSidedShift.lean",
   "kind": "theorem",
   "line": 124,
   "labels": [
+   "ex:natural-extensions",
    "thm:entropy-of-shift-invariant-measures",
    "thm:entropy-of-the-two-sided-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.naturalExtensionHistories",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Space.lean",
+  "kind": "def",
+  "line": 30,
+  "labels": [
+   "def:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.naturalExtensionProjection",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Space.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:natural-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -344512,6 +345351,19 @@
   "line": 363,
   "labels": [
    "thm:commutative-unique-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_apply_one_sq_eq_tsum_groupVonNeumannCoeff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:canonical-trace-of-a-group-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -344980,7 +345832,8 @@
   "kind": "theorem",
   "line": 40,
   "labels": [
-   "cor:amenable-solvable-free"
+   "cor:amenable-solvable-free",
+   "prop:f2-not-amenable"
   ],
   "sha256": null,
   "group": 2,
@@ -345689,6 +346542,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.orbitLabel",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/OrbitWindow.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:partition-along-a-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.orthogonalCircleCenter",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean",
@@ -345760,6 +346626,7 @@
   "kind": "def",
   "line": 145,
   "labels": [
+   "def:entropy-of-an-amenable-group-action",
    "def:entropy-with-respect-to-a-partition"
   ],
   "sha256": null,
@@ -346169,6 +347036,7 @@
   "kind": "def",
   "line": 38,
   "labels": [
+   "def:pinsker-algebra-of-an-action",
    "def:pinsker-sigma-algebra"
   ],
   "sha256": null,
@@ -348308,6 +349176,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.standardBorelSpace_naturalExtensionSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/NaturalExtension/Space.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:natural-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.standardMap",
   "source": "tauceti",
   "file": "TauCeti/Examples/Dynamics/TwistMap/OpenStrip/Basic.lean",
@@ -349120,6 +350001,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_mixingConfigurations_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Ergodic/Action/Mixing/Order.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "def:spread-tuples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_netEntropyEntourage_dist_le",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Entropy/Topological/Metric.lean",
@@ -349376,6 +350270,32 @@
   "line": 103,
   "labels": [
    "def:evolution-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowOf_add_period",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Periodic.lean",
+  "kind": "theorem",
+  "line": 768,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.timeDependentFlowOf_eulerianField",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Flow/Eulerian.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:periodic-field-of-a-path-of-diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,
