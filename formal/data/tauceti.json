@@ -1190,6 +1190,46 @@
    "start": 75,
    "kind": "def"
   },
+  "CategoryTheory.Abelian.globalDimension": {
+   "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+   "module": "TauCeti.CategoryTheory.Abelian.GlobalDimension",
+   "line": 35,
+   "end": 36,
+   "start": 33,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.globalDimension_def": {
+   "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+   "module": "TauCeti.CategoryTheory.Abelian.GlobalDimension",
+   "line": 39,
+   "end": 39,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Abelian.globalDimension_eq_bot_iff": {
+   "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+   "module": "TauCeti.CategoryTheory.Abelian.GlobalDimension",
+   "line": 64,
+   "end": 66,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Abelian.globalDimension_eq_iSup_injectiveDimension": {
+   "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+   "module": "TauCeti.CategoryTheory.Abelian.GlobalDimension",
+   "line": 69,
+   "end": 83,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Abelian.globalDimension_le_iff_hasProjectiveDimensionLE": {
+   "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+   "module": "TauCeti.CategoryTheory.Abelian.GlobalDimension",
+   "line": 53,
+   "end": 55,
+   "start": 52,
+   "kind": "theorem"
+  },
   "CategoryTheory.Adjunction.fullyFaithfulKleisliComparison": {
    "file": "TauCeti/CategoryTheory/Monad/KleisliComparison.lean",
    "module": "TauCeti.CategoryTheory.Monad.KleisliComparison",

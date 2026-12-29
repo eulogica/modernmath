@@ -8308,3 +8308,25 @@ thm:global-dimension-and-quotients-of-a-generator:
       Statement (1) for modules over a ring and the ring as the
       generator. The global dimension is not defined in Mathlib.
     checked: 2026-12-29
+
+def:global-dimension:
+  - decl: [CategoryTheory.Abelian.globalDimension, CategoryTheory.Abelian.globalDimension_eq_bot_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The code defines the global dimension as the supremum of the
+      projective dimensions of the objects, which is the same number by
+      the proposition on the characterisations of the global dimension.
+      Semisimple and hereditary categories are not defined there.
+    checked: 2026-12-29
+
+prop:global-dimension:
+  - decl: [CategoryTheory.Abelian.globalDimension_def, CategoryTheory.Abelian.globalDimension_eq_iSup_injectiveDimension, CategoryTheory.Abelian.globalDimension_le_iff_hasProjectiveDimensionLE]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the two formulas, and the third one
+      is the bound by a natural number n in terms of the projective
+      dimensions of all objects. The statement on short exact sequences
+      is not covered.
+    checked: 2026-12-29
