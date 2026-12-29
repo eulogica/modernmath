@@ -2688,3 +2688,136 @@ ex:locally-free-modules:
       projective, and its rank at 𝔭 is 0 if e is in 𝔭, and otherwise that of A. Item (3) is not
       covered.
     checked: 2026-12-29
+
+thm:dimension-and-transcendence-degree:
+  - decl: [TauCeti.ringKrullDim_eq_toNat_trdeg, TauCeti.finiteRingKrullDim_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (1), with the transcendence degree of the algebra A itself, which is that of its
+      field of fractions; the declaration TauCeti.ringKrullDim_eq_toNat_trdeg_of_isFractionRing in the
+      same file uses the field of fractions. Part (2) follows from the declarations that are linked from the next two
+      statements, but it was not found as one declaration.
+    checked: 2026-12-29
+  - decl: MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite
+    match: partial
+    note: >-
+      This is part (3): for a Noetherian ring R and n variables the polynomial ring has dimension
+      dim R + n.
+    checked: 2026-12-29
+
+cor:height-in-finitely-generated-domains:
+  - decl: [Ideal.height_add_ringKrullDim_quotient_of_finiteType, TauCeti.height_eq_ringKrullDim_of_isMaximal]
+    source: tauceti
+    match: partial
+    note: >-
+      These are parts (1) and (3), for finitely generated algebras with an irreducible spectrum, which need
+      not be integral domains. Part (2) follows from part (1).
+    checked: 2026-12-29
+
+def:catenary-ring:
+  - decl: [TauCeti.Excellence.IsCatenary, TauCeti.Order.IsCatenary]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition for the ordered set of the prime ideals. Instead of the existence of a saturated
+      chain from 𝔭 to 𝔮 it demands that the lengths of all chains from 𝔭 to 𝔮 are bounded. For
+      Noetherian rings, where heights are finite, both conditions always hold.
+    checked: 2026-12-29
+
+cor:finitely-generated-algebras-are-catenary:
+  - decl: [TauCeti.Excellence.IsUniversallyCatenary.isCatenary_of_essFiniteType,
+      TauCeti.Excellence.isUniversallyCatenary_of_isDomain_of_krullDimLE_one]
+    source: tauceti
+    match: partial
+    note: >-
+      By the second declaration a field is universally catenary, and by the first one every
+      localisation of a finitely generated algebra over a universally catenary ring is
+      catenary. This is the first sentence of part (2). Part (1) and the formula for the length of the
+      saturated chains were not found as declarations.
+    checked: 2026-12-29
+
+prop:dimension-and-algebraic-independence:
+  - decl: [AlgebraicIndependent.natCard_le_ringKrullDim, TauCeti.exists_algebraicIndependent_of_le_ringKrullDim,
+      TauCeti.finiteRingKrullDim_of_finiteType]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is part (1). By the second one, a set of generators of an algebra of
+      dimension at least n contains n algebraically independent elements; with n = dim A, which is finite by
+      the third one, this is part (2).
+    checked: 2026-12-29
+
+prop:dimension-of-localisations:
+  - decl: TauCeti.ringKrullDim_localization_away
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (1).
+    checked: 2026-12-29
+
+prop:dimension-of-quotients-of-affine-domains:
+  - decl: ringKrullDim_quotient_add_one_of_mem_nonZeroDivisors
+    match: partial
+    note: >-
+      For a nonzerodivisor r of a Noetherian ring R that lies in a prime ideal of height dim R, the
+      declaration gives dim R/(r) + 1 = dim R. In a finitely generated domain over a field all maximal ideals have
+      this height, so this contains the second statement of part (1).
+    checked: 2026-12-29
+  - decl: Algebra.Presentation.dimension_le_height_of_isMaximal
+    source: tauceti
+    match: related
+    note: >-
+      The case of a polynomial ring in part (2), for maximal ideals instead of components: every maximal ideal of
+      an algebra with m generators and c relations over a field has height at least m - c.
+    checked: 2026-12-29
+
+prop:dimension-of-tensor-products:
+  - decl: TauCeti.ringKrullDim_tensorProduct_of_isNoetherianRing_of_finiteType
+    source: tauceti
+    match: partial
+    note: >-
+      This contains part (1). Only one of the two algebras has to be finitely generated, and the other one is a
+      Noetherian ring; the zero rings are allowed. Part (2) was not found.
+    checked: 2026-12-29
+
+cor:dimension-and-base-field:
+  - decl: [TauCeti.ringKrullDim_tensorProduct_field_of_finiteType,
+      Ideal.ringKrullDim_quotient_tensorProduct_of_mem_minimalPrimes]
+    source: tauceti
+    match: general
+    note: >-
+      The second declaration is for every finitely generated algebra A: a minimal prime ideal 𝔭 of K ⊗ A satisfies
+      dim (K ⊗ A)/𝔭 = dim A/(𝔭 ∩ A). If A is an integral domain, then 𝔭 ∩ A = 0, because this
+      intersection is a minimal prime ideal of A (Ideal.comap_includeRight_mem_minimalPrimes).
+    checked: 2026-12-29
+
+prop:heights-in-integral-extensions:
+  - decl: [TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul, Ideal.height_le_height_under_of_isIntegral,
+      Ideal.height_eq_height_of_isIntegral_of_isIntegrallyClosed, Ideal.height_eq_height_under_of_isIntegral_of_finiteType]
+    source: tauceti
+    match: general
+    note: >-
+      The first statement of part (1) is the first declaration for the rings A/𝔭 and B/𝔮. In the declaration for part (2)
+      only the localisation of A at 𝔭 has to be integrally closed, and B is a torsion-free algebra
+      over the integral domain A.
+    checked: 2026-12-29
+
+thm:generic-freeness:
+  - decl: [Module.freeLocus_mem_nhds_bot, Module.exists_flat_localizedModule_away_of_finiteType]
+    source: tauceti
+    match: partial
+    note: >-
+      The integral domain A need not be Noetherian, but the conclusion is weaker: there is a nonzero a such that
+      M_a is flat over A_a, and there is an open neighbourhood of the generic point such that the
+      localisations of M at all prime ideals in it are free. That M_a itself is free for some a was not
+      found.
+    checked: 2026-12-29
+
+ex:two-by-three-matrices:
+  - decl: [MvPolynomial.determinantalIdeal, MvPolynomial.determinantalIdeal_le_iff]
+    match: related
+    note: >-
+      The ideal generated by the minors of a given size of a matrix of variables. The declarations do not
+      contain the dimension.
+    checked: 2026-12-29
