@@ -518,5 +518,6 @@ polynomial rings; `DedekindDomain/IntegralClosure.lean` (by Kenji Nakagawa, Anne
 The file `Mathlib/Algebra/QuadraticAlgebra/Integral.lean` is by Xavier Roblot. The files by the Tau Ceti contributors are in the directory
 `TauCeti/RingTheory`, in particular `SerreCondition/Normal.lean`, with the criterion of Serre for Noetherian rings;
 `Japanese.lean` and `UniversallyJapanese.lean`, on the finiteness of integral closures; and `Conductor.lean`. The
-decomposition of a Noetherian normal ring into a product of normal domains, the normality of rings of invariants, and the criterion of Grauert and
-Remmert were not found in Mathlib or Tau Ceti at these commits.
+file `TauCeti/Algebra/Bialgebra/ComoduleAlgebra/IntegrallyClosed.lean` is on the normality of rings of invariants. The decomposition of
+a Noetherian normal ring into a product of normal domains and the criterion of Grauert and Remmert were not found in Mathlib or Tau Ceti at these
+commits.

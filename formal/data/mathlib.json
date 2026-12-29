@@ -59426,6 +59426,14 @@
    "start": 214,
    "kind": "theorem"
   },
+  "Ideal.exists_finset_card_eq_height_of_isNoetherianRing": {
+   "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+   "module": "Mathlib.RingTheory.Ideal.KrullsHeightTheorem",
+   "line": 338,
+   "end": 350,
+   "start": 336,
+   "kind": "lemma"
+  },
   "Ideal.exists_ideal_le_liesOver_of_le": {
    "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
    "module": "Mathlib.RingTheory.Ideal.GoingDown",
@@ -65632,6 +65640,14 @@
    "start": 414,
    "kind": "theorem"
   },
+  "IsIntegralClosure.isNoetherianRing": {
+   "file": "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.IntegralClosure",
+   "line": 168,
+   "end": 170,
+   "start": 165,
+   "kind": "theorem"
+  },
   "IsIntegralCurve": {
    "file": "Mathlib/Analysis/ODE/Basic.lean",
    "module": "Mathlib.Analysis.ODE.Basic",
@@ -66365,6 +66381,14 @@
    "end": 85,
    "start": 73,
    "kind": "theorem"
+  },
+  "IsLocalRing.spanFinrank_maximalIdeal_eq_finrank_cotangentSpace": {
+   "file": "Mathlib/Algebra/Module/SpanRankOperations.lean",
+   "module": "Mathlib.Algebra.Module.SpanRankOperations",
+   "line": 91,
+   "end": 93,
+   "start": 91,
+   "kind": "lemma"
   },
   "IsLocalization": {
    "file": "Mathlib/RingTheory/Localization/Defs.lean",
@@ -97717,6 +97741,14 @@
    "start": 103,
    "kind": "lemma"
   },
+  "Module.ringKrullDim_quotient_add_one_of_mem_nonZeroDivisors": {
+   "file": "Mathlib/RingTheory/KrullDimension/Regular.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Regular",
+   "line": 131,
+   "end": 135,
+   "start": 129,
+   "kind": "lemma"
+  },
   "Module.subsingleton_of_localization_maximal": {
    "file": "Mathlib/RingTheory/LocalProperties/Submodule.lean",
    "module": "Mathlib.RingTheory.LocalProperties.Submodule",
@@ -97735,6 +97767,76 @@
    "stacks": [
     "00L1"
    ]
+  },
+  "Module.supportDim": {
+   "file": "Mathlib/RingTheory/KrullDimension/Module.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Module",
+   "line": 33,
+   "end": 34,
+   "start": 32,
+   "kind": "def"
+  },
+  "Module.supportDim_add_length_eq_supportDim_of_isRegular": {
+   "file": "Mathlib/RingTheory/KrullDimension/Regular.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Regular",
+   "line": 183,
+   "end": 194,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "Module.supportDim_eq_ringKrullDim_quotient_annihilator": {
+   "file": "Mathlib/RingTheory/KrullDimension/Module.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Module",
+   "line": 50,
+   "end": 53,
+   "start": 50,
+   "kind": "lemma"
+  },
+  "Module.supportDim_le_of_injective": {
+   "file": "Mathlib/RingTheory/KrullDimension/Module.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Module",
+   "line": 70,
+   "end": 73,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "Module.supportDim_le_of_surjective": {
+   "file": "Mathlib/RingTheory/KrullDimension/Module.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Module",
+   "line": 75,
+   "end": 78,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "Module.supportDim_le_supportDim_quotSMulTop_succ": {
+   "file": "Mathlib/RingTheory/KrullDimension/Regular.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Regular",
+   "line": 142,
+   "end": 144,
+   "start": 139,
+   "kind": "theorem",
+   "stacks": [
+    "0B52"
+   ]
+  },
+  "Module.supportDim_quotSMulTop_succ_eq_of_notMem_minimalPrimes_of_mem_maximalIdeal": {
+   "file": "Mathlib/RingTheory/KrullDimension/Regular.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Regular",
+   "line": 152,
+   "end": 156,
+   "start": 151,
+   "kind": "theorem",
+   "stacks": [
+    "0B52"
+   ]
+  },
+  "Module.supportDim_quotSMulTop_succ_eq_supportDim": {
+   "file": "Mathlib/RingTheory/KrullDimension/Regular.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Regular",
+   "line": 158,
+   "end": 160,
+   "start": 158,
+   "kind": "theorem"
   },
   "Module.support_eq_empty_iff": {
    "file": "Mathlib/RingTheory/Support.lean",
@@ -99369,6 +99471,22 @@
    "start": 191,
    "kind": "theorem"
   },
+  "MvPolynomial.determinantalIdeal": {
+   "file": "Mathlib/RingTheory/MvPolynomial/DeterminantalIdeal.lean",
+   "module": "Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "def"
+  },
+  "MvPolynomial.determinantalIdeal_le_iff": {
+   "file": "Mathlib/RingTheory/MvPolynomial/DeterminantalIdeal.lean",
+   "module": "Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal",
+   "line": 97,
+   "end": 100,
+   "start": 96,
+   "kind": "theorem"
+  },
   "MvPolynomial.eq_of_eval_eq_on_gl": {
    "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/MvPolynomial.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.MvPolynomial",
@@ -99391,6 +99509,14 @@
    "line": 85,
    "end": 88,
    "start": 83,
+   "kind": "theorem"
+  },
+  "MvPolynomial.isIntegral_iff_isIntegral_coeff": {
+   "file": "Mathlib/RingTheory/Polynomial/IsIntegral.lean",
+   "module": "Mathlib.RingTheory.Polynomial.IsIntegral",
+   "line": 189,
+   "end": 245,
+   "start": 189,
    "kind": "theorem"
   },
   "MvPolynomial.isMaximal_iff_eq_vanishingIdeal_singleton": {
@@ -99416,6 +99542,14 @@
    "end": 401,
    "start": 391,
    "kind": "theorem"
+  },
+  "MvPolynomial.ringKrullDim_of_isNoetherianRing_of_finite": {
+   "file": "Mathlib/RingTheory/KrullDimension/Polynomial.lean",
+   "module": "Mathlib.RingTheory.KrullDimension.Polynomial",
+   "line": 121,
+   "end": 133,
+   "start": 119,
+   "kind": "lemma"
   },
   "MvPolynomial.uniqueFactorizationMonoid": {
    "file": "Mathlib/RingTheory/Polynomial/UniqueFactorization.lean",
@@ -99487,6 +99621,14 @@
    "end": 90,
    "start": 86,
    "kind": "theorem"
+  },
+  "MvPowerSeries.isNoetherianRing": {
+   "file": "Mathlib/RingTheory/MvPowerSeries/Equiv.lean",
+   "module": "Mathlib.RingTheory.MvPowerSeries.Equiv",
+   "line": 221,
+   "end": 225,
+   "start": 221,
+   "kind": "instance"
   },
   "MvRatFunc.rank_eq_max_lift": {
    "file": "Mathlib/FieldTheory/MvRatFunc/Rank.lean",
@@ -110766,6 +110908,14 @@
    "start": 268,
    "kind": "instance"
   },
+  "Polynomial.Monic.irreducible_iff_irreducible_map_fraction_map": {
+   "file": "Mathlib/RingTheory/Polynomial/GaussLemma.lean",
+   "module": "Mathlib.RingTheory.Polynomial.GaussLemma",
+   "line": 146,
+   "end": 176,
+   "start": 144,
+   "kind": "theorem"
+  },
   "Polynomial.Separable": {
    "file": "Mathlib/FieldTheory/Separable.lean",
    "module": "Mathlib.FieldTheory.Separable",
@@ -110820,6 +110970,14 @@
    "start": 29,
    "kind": "lemma"
   },
+  "Polynomial.coeff_mul_invOneSubPow_eq_hilbertPoly_eval": {
+   "file": "Mathlib/RingTheory/Polynomial/HilbertPoly.lean",
+   "module": "Mathlib.RingTheory.Polynomial.HilbertPoly",
+   "line": 176,
+   "end": 201,
+   "start": 171,
+   "kind": "theorem"
+  },
   "Polynomial.content": {
    "file": "Mathlib/RingTheory/Polynomial/Content.lean",
    "module": "Mathlib.RingTheory.Polynomial.Content",
@@ -110842,6 +111000,14 @@
    "line": 837,
    "end": 844,
    "start": 837,
+   "kind": "theorem"
+  },
+  "Polynomial.existsUnique_hilbertPoly": {
+   "file": "Mathlib/RingTheory/Polynomial/HilbertPoly.lean",
+   "module": "Mathlib.RingTheory.Polynomial.HilbertPoly",
+   "line": 206,
+   "end": 217,
+   "start": 203,
    "kind": "theorem"
   },
   "Polynomial.exists_monic_aeval_eq_zero_forall_mem_of_mem_map": {
@@ -110911,6 +111077,17 @@
    "start": 61,
    "kind": "theorem"
   },
+  "Polynomial.isIntegral_coeff_of_dvd": {
+   "file": "Mathlib/RingTheory/Polynomial/IsIntegral.lean",
+   "module": "Mathlib.RingTheory.Polynomial.IsIntegral",
+   "line": 63,
+   "end": 73,
+   "start": 62,
+   "kind": "lemma",
+   "stacks": [
+    "00H6"
+   ]
+  },
   "Polynomial.isNoetherianRing": {
    "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
    "module": "Mathlib.RingTheory.Polynomial.Basic",
@@ -110925,6 +111102,14 @@
      "Hilbert's basis theorem"
     ]
    ]
+  },
+  "Polynomial.natDegree_hilbertPoly_of_ne_zero": {
+   "file": "Mathlib/RingTheory/Polynomial/HilbertPoly.lean",
+   "module": "Mathlib.RingTheory.Polynomial.HilbertPoly",
+   "line": 278,
+   "end": 288,
+   "start": 278,
+   "kind": "theorem"
   },
   "Polynomial.natSepDegree_eq_of_splits": {
    "file": "Mathlib/FieldTheory/SeparableDegree.lean",
@@ -116522,6 +116707,14 @@
    "line": 51,
    "end": 56,
    "start": 49,
+   "kind": "theorem"
+  },
+  "QuadraticAlgebra.isIntegral_iff": {
+   "file": "Mathlib/Algebra/QuadraticAlgebra/Integral.lean",
+   "module": "Mathlib.Algebra.QuadraticAlgebra.Integral",
+   "line": 93,
+   "end": 97,
+   "start": 91,
    "kind": "theorem"
   },
   "QuadraticForm": {
@@ -154820,6 +155013,14 @@
    "start": 545,
    "kind": "theorem"
   },
+  "fwdDiff_choose": {
+   "file": "Mathlib/Algebra/Group/ForwardDiff.lean",
+   "module": "Mathlib.Algebra.Group.ForwardDiff",
+   "line": 178,
+   "end": 180,
+   "start": 178,
+   "kind": "lemma"
+  },
   "gauge": {
    "file": "Mathlib/Analysis/Convex/Gauge.lean",
    "module": "Mathlib.Analysis.Convex.Gauge",
@@ -165040,6 +165241,14 @@
    "end": 558,
    "start": 557,
    "kind": "alias"
+  },
+  "shift_eq_sum_fwdDiff_iter": {
+   "file": "Mathlib/Algebra/Group/ForwardDiff.lean",
+   "module": "Mathlib.Algebra.Group.ForwardDiff",
+   "line": 165,
+   "end": 170,
+   "start": 161,
+   "kind": "theorem"
   },
   "sigNeg": {
    "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",

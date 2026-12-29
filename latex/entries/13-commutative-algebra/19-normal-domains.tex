@@ -482,7 +482,8 @@ $x=y=0$. The inclusion $A/\mathfrak{c}\to\overline{A}/\mathfrak{c}$ is the inclu
 \end{example}
 
 \begin{example}[The quadratic cone]\label{ex:quadratic-cone}
-\uses{prop:subrings-of-normal-domains, def:unique-factorisation-domain, def:irreducible-and-prime-elements, thm:normality-and-height-one-primes}
+\uses{prop:subrings-of-normal-domains, def:unique-factorisation-domain, def:irreducible-and-prime-elements, thm:normality-and-height-one-primes,
+  thm:krull-principal-ideal-theorem}
 \source{\cite[Exercise~I.3.17(b), p.~23]{Hartshorne1977}; \cite[Chapter~2, Section~5.1, p.~124]{Shafarevich2013}}
 The ring $A=k[X,Y,Z]/(XY-Z^2)$ is a normal domain, but it is not a unique factorisation domain. It is a free $k[X,Y]$-module with the basis
 $1,Z$. So the homomorphism $A\to k[U,V]$ with $X\mapsto U^2$, $Y\mapsto V^2$, and $Z\mapsto UV$ is injective, because $1$ and $UV$ are linearly
@@ -536,5 +537,6 @@ polynomial rings; \nolinkurl{DedekindDomain/IntegralClosure.lean} (by Kenji Naka
 The file \nolinkurl{Mathlib/Algebra/QuadraticAlgebra/Integral.lean} is by Xavier Roblot. The files by the Tau Ceti contributors are in the directory
 \nolinkurl{TauCeti/RingTheory}, in particular \nolinkurl{SerreCondition/Normal.lean}, with the criterion of Serre for Noetherian rings;
 \nolinkurl{Japanese.lean} and \nolinkurl{UniversallyJapanese.lean}, on the finiteness of integral closures; and \nolinkurl{Conductor.lean}. The
-decomposition of a Noetherian normal ring into a product of normal domains, the normality of rings of invariants, and the criterion of Grauert and
-Remmert were not found in Mathlib or Tau Ceti at these commits.
+file \nolinkurl{TauCeti/Algebra/Bialgebra/ComoduleAlgebra/IntegrallyClosed.lean} is on the normality of rings of invariants. The decomposition of
+a Noetherian normal ring into a product of normal domains and the criterion of Grauert and Remmert were not found in Mathlib or Tau Ceti at these
+commits.

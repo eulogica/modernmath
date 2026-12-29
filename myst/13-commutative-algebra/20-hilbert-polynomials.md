@@ -120,8 +120,8 @@ length by {prf:ref}`thm-finite-length-and-support`. If $S_0$ is a field, then $H
 :::{prf:proposition} Exact sequences and multiplication by a homogeneous element
 :label: prop-hilbert-functions-and-exact-sequences
 
-1. If $0\to M_1\to M_2\to\dots\to M_s\to0$ is an exact sequence of finitely generated graded $S$-modules and homogeneous maps of degree $0$,
-   then $\sum_{i=1}^s(-1)^ih_{M_i}(t)=0$.
+1. Let $M_1,\dots,M_s$ be finitely generated graded $S$-modules, and let $0\to M_1\to\dots\to M_s\to0$ be an exact sequence whose maps are
+   homogeneous of degree $0$. Then $\sum_{i=1}^s(-1)^ih_{M_i}(t)=0$.
 1. For $d\in\mathbb{Z}$ we have $h_{M(d)}(t)=t^{-d}h_M(t)$.
 1. Let $x\in S$ be homogeneous of degree $d\geq0$, and let $K=\{m\in M:xm=0\}$. Then $K$ and $xM$ are homogeneous submodules of $M$, and
    $$
@@ -369,11 +369,12 @@ $\dim(S/\mathfrak{p}_j)=d-i$. There are only finitely many, and at least one, an
 $S_1\subseteq\mathfrak{p}_j$ implies $S/\mathfrak{p}_j=k$ and $d-i=0$. A vector space $V$ over an infinite field is not the union of finitely
 many subspaces $V_1,\dots,V_s$ that are different from $V$. Indeed, otherwise we omit superfluous subspaces, and then $s\geq2$. We take
 $v\in V_1$ that is in no $V_j$ with $j\neq1$, and $w\in V\setminus V_1$. For two different $\lambda\in k$ the vectors $w+\lambda v$ are in the
-same $V_j$, which then contains $v$ and $w$, a contradiction. So there is $y_{i+1}\in S_1$ that is in none of the $\mathfrak{p}_j$. A prime ideal
-that contains $I$ and $y_{i+1}$ contains a prime ideal that is minimal over $I$, and it is different from all $\mathfrak{p}_j$. So
-$\dim S/(y_1,\dots,y_{i+1})<d-i$. On the other hand this ring has the quotient $D/y_{i+1}D$ with $D=S/\mathfrak{p}_1$, and the class of $y_{i+1}$
-in $D$ is not $0$ and not invertible. So its dimension is at least $d-i-1$ by {prf:ref}`prop-ring-krull-dimension-quotients`
-and {prf:ref}`prop-dimension-of-quotients-of-affine-domains`(1).
+same $V_j$, which then contains $v$ and $w$, a contradiction. So there is $y_{i+1}\in S_1$ that is in none of the $\mathfrak{p}_j$. Let
+$\mathfrak{P}$ be a prime ideal that contains $I$ and $y_{i+1}$. It contains a prime ideal $\mathfrak{p}$ that is minimal over $I$. If
+$\mathfrak{p}$ is one of the $\mathfrak{p}_j$, then $\mathfrak{P}\neq\mathfrak{p}$ and $\dim(S/\mathfrak{P})<\dim(S/\mathfrak{p})=d-i$. Otherwise
+$\dim(S/\mathfrak{P})\leq\dim(S/\mathfrak{p})<d-i$. So $\dim S/(y_1,\dots,y_{i+1})<d-i$. On the other hand this ring has the quotient
+$D/y_{i+1}D$ with $D=S/\mathfrak{p}_1$, and the class of $y_{i+1}$ in $D$ is not $0$ and not invertible. So its dimension is at least $d-i-1$ by
+{prf:ref}`prop-ring-krull-dimension-quotients` and {prf:ref}`prop-dimension-of-quotients-of-affine-domains`(1).
 
 For $i=d$ the module $S/(y_1,\dots,y_d)S$ has dimension $0$. So it has finite length over $k$ by {prf:ref}`thm-hilbert-polynomial`(3), that
 is, finitely many homogeneous elements of $S$ generate it over $k$. Let $B=k[y_1,\dots,y_d]$, which is graded by $\mathbb{N}$ with
@@ -522,6 +523,8 @@ The formalisation links on this page point to files of Mathlib and Tau Ceti. In 
 of $p/(1-t)^d$, and `Mathlib/RingTheory/KrullDimension/Module.lean` (by Nailin Guan) contains the dimension of modules. The files by
 the Tau Ceti contributors are `TauCeti/Algebra/Module/GradedModule/HilbertSerre.lean`, with the theorem of Hilbert and Serre for
 modules over standard graded algebras over an Artinian ring; `HilbertSeries.lean` and the directory `HilbertSeries` in
-`TauCeti/RingTheory/GradedAlgebra`, on polynomial rings and regular sequences; and
-`TauCeti/RingTheory/MvPolynomial/Groebner/Homogeneous.lean`, on initial ideals. The equality of the pole order and the dimension, and
-the degree of a graded module, were not found in Mathlib or Tau Ceti at these commits.
+`TauCeti/RingTheory/GradedAlgebra`, on polynomial rings and regular sequences;
+`TauCeti/RingTheory/MvPolynomial/Groebner/Homogeneous.lean`, on initial ideals;
+`TauCeti/RingTheory/MvPolynomial/ToricIdeal/HilbertSeries.lean`, on algebras of monoids; and
+`TauCeti/RingTheory/NoetherNormalization.lean`, on finite extensions of polynomial rings in linear forms. The equality of the pole
+order and the dimension, and the degree of a graded module, were not found in Mathlib or Tau Ceti at these commits.

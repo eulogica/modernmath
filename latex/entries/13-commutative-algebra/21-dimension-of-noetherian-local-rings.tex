@@ -210,8 +210,8 @@ only if they generate an $\mathfrak{m}$-primary ideal.
 
 \begin{proposition}[Quotients by elements of the maximal ideal]\label{prop:quotients-by-elements-of-the-maximal-ideal}
 \uses{def:system-of-parameters, def:dimension-of-a-module, def:regular-sequence}
-\source{\cite[Theorem~14.1(i), p.~105]{Matsumura1986} (item (1)) and \cite[Corollary~11.18, p.~122]{AtiyahMacdonald1969} (item (2)), both for
-$M=A$; \cite[Theorem~2.5.15, p.~72]{Liu2002} (item (2) for $M=A$)}
+\source{\cite[Theorem~14.1(i), p.~105]{Matsumura1986} (item (1) for $M=A$); \cite[Corollary~11.18, p.~122]{AtiyahMacdonald1969} (item (2) for
+$M=A$, if $x$ is not a zero divisor); \cite[Theorem~2.5.15, p.~72]{Liu2002} (item (2) for $M=A$, if $x$ is in no minimal prime ideal)}
 Let $M\neq0$, and let $x_1,\dots,x_r\in\mathfrak{m}$.
 \begin{enumerate}
 \item We have $\dim M/(x_1,\dots,x_r)M\geq\dim M-r$. Equality holds if and only if $x_1,\dots,x_r$ is part of a system of parameters of $M$.
@@ -465,7 +465,7 @@ $n\to\infty$.
 \end{proof}
 
 \begin{proposition}[Multiplicity of a hypersurface]\label{prop:multiplicity-of-hypersurfaces}
-\uses{def:multiplicity-of-an-ideal, def:hilbert-samuel-function}
+\uses{def:multiplicity-of-an-ideal, def:hilbert-samuel-function, def:rees-algebra}
 \source{\cite[Example~5.5.4, p.~336, and Corollary~5.5.9, p.~337]{GreuelPfister2008} (for the localisation of the polynomial ring)}
 Let $k$ be a field and $r\geq1$. Let $B$ be the localisation of $k[X_1,\dots,X_r]$ at the maximal ideal $(X_1,\dots,X_r)$, or the ring
 $k[[X_1,\dots,X_r]]$, and let $\mathfrak{n}=(X_1,\dots,X_r)$ be the maximal ideal of $B$.
@@ -553,7 +553,8 @@ Fernandes, and Marc Robin) and \nolinkurl{Mathlib/RingTheory/MvPowerSeries/Equiv
 rings of power series.
 
 The files by the Tau Ceti contributors are \nolinkurl{HilbertSamuel.lean} and \nolinkurl{SystemOfParameters.lean} in
-\nolinkurl{TauCeti/RingTheory/LocalRing}, \nolinkurl{TauCeti/RingTheory/Ideal/HilbertSamuel.lean}, \nolinkurl{TauCeti/RingTheory/Length.lean},
-\nolinkurl{Fiber.lean} and \nolinkurl{PowerSeries.lean} in \nolinkurl{TauCeti/RingTheory/KrullDimension}, and \nolinkurl{Noetherian.lean} and
+\nolinkurl{TauCeti/RingTheory/LocalRing}, \nolinkurl{TauCeti/RingTheory/Ideal/HilbertSamuel.lean},
+\nolinkurl{TauCeti/RingTheory/MvPowerSeries/HilbertSamuel.lean}, \nolinkurl{TauCeti/RingTheory/Length.lean}, \nolinkurl{Fiber.lean},
+\nolinkurl{PowerSeries.lean}, and \nolinkurl{Regular.lean} in \nolinkurl{TauCeti/RingTheory/KrullDimension}, and \nolinkurl{Noetherian.lean} and
 \nolinkurl{LocalRing.lean} in \nolinkurl{TauCeti/RingTheory/AdicCompletion}. The equality of the dimension and the degree of the Hilbert--Samuel
 polynomial, and the multiplicity of a local ring, were not found in Mathlib or Tau Ceti at these commits.

@@ -523,7 +523,8 @@ Fernandes, and Marc Robin) and `Mathlib/RingTheory/MvPowerSeries/Equiv.lean` (by
 rings of power series.
 
 The files by the Tau Ceti contributors are `HilbertSamuel.lean` and `SystemOfParameters.lean` in
-`TauCeti/RingTheory/LocalRing`, `TauCeti/RingTheory/Ideal/HilbertSamuel.lean`, `TauCeti/RingTheory/Length.lean`,
-`Fiber.lean` and `PowerSeries.lean` in `TauCeti/RingTheory/KrullDimension`, and `Noetherian.lean` and
+`TauCeti/RingTheory/LocalRing`, `TauCeti/RingTheory/Ideal/HilbertSamuel.lean`,
+`TauCeti/RingTheory/MvPowerSeries/HilbertSamuel.lean`, `TauCeti/RingTheory/Length.lean`, `Fiber.lean`,
+`PowerSeries.lean`, and `Regular.lean` in `TauCeti/RingTheory/KrullDimension`, and `Noetherian.lean` and
 `LocalRing.lean` in `TauCeti/RingTheory/AdicCompletion`. The equality of the dimension and the degree of the Hilbert–Samuel
 polynomial, and the multiplicity of a local ring, were not found in Mathlib or Tau Ceti at these commits.

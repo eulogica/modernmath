@@ -2757,7 +2757,7 @@ prop:dimension-of-localisations:
     checked: 2026-12-29
 
 prop:dimension-of-quotients-of-affine-domains:
-  - decl: ringKrullDim_quotient_add_one_of_mem_nonZeroDivisors
+  - decl: Module.ringKrullDim_quotient_add_one_of_mem_nonZeroDivisors
     match: partial
     note: >-
       For a nonzerodivisor r of a Noetherian ring R that lies in a prime ideal of height dim R, the
@@ -2770,6 +2770,14 @@ prop:dimension-of-quotients-of-affine-domains:
     note: >-
       The case of a polynomial ring in part (2), for maximal ideals instead of components: every maximal ideal of
       an algebra with m generators and c relations over a field has height at least m - c.
+    checked: 2026-12-29
+
+cor:dimension-of-hypersurfaces:
+  - decl: UniqueFactorizationMonoid.isPrincipal_of_height_eq_one
+    match: related
+    note: >-
+      The step of part (1) in which a prime ideal of height one of a unique factorisation domain is principal.
+      The dimensions of the quotients are not contained in it.
     checked: 2026-12-29
 
 prop:dimension-of-tensor-products:
@@ -2812,6 +2820,18 @@ thm:generic-freeness:
       M_a is flat over A_a, and there is an open neighbourhood of the generic point such that the
       localisations of M at all prime ideals in it are free. That M_a itself is free for some a was not
       found.
+    checked: 2026-12-29
+
+thm:dimension-of-the-general-fibre:
+  - decl: [AlgebraicGeometry.Scheme.Hom.topologicalKrullDim_eq_iSup_height_add_fiber,
+      AlgebraicGeometry.Scheme.Hom.topologicalKrullDim_eq_add_of_fiber]
+    source: tauceti
+    match: related
+    note: >-
+      For a morphism X → Y of schemes that are locally of finite type over a field, dim X is the supremum over
+      the points y of Y of the dimension of the closure of y plus the dimension of the fibre over y. If all
+      fibres have the dimension d, then dim X = dim Y + d. That the dimension of the fibres is constant on a
+      nonempty open set was not found.
     checked: 2026-12-29
 
 ex:two-by-three-matrices:
@@ -2887,7 +2907,16 @@ prop:subrings-of-normal-domains:
     match: related
     note: >-
       Integral closedness descends along faithfully flat homomorphisms A → B. The proof uses
-      bB ∩ A = bA, the condition in part (2). Direct summands and rings of invariants were not found.
+      bB ∩ A = bA, the condition in part (2). Direct summands were not found.
+    checked: 2026-12-29
+  - decl: TauCeti.ComoduleAlgebra.isIntegrallyClosed_coinvariants
+    source: tauceti
+    match: partial
+    note: >-
+      The counterpart of part (3) for the action of an affine monoid scheme: the ring of invariants of a
+      comodule algebra over a flat bialgebra is integrally closed if the algebra is an integrally closed
+      domain. An action of a finite group corresponds to a coaction of its algebra of functions. The actions
+      of infinite abstract groups are not contained in it.
     checked: 2026-12-29
 
 thm:normality-and-height-one-primes:
@@ -3030,6 +3059,14 @@ prop:dimension-of-modules:
       The first sentence of part (1), and the inequalities dim M' ≤ dim M and dim M'' ≤ dim M of
       part (2).
     checked: 2026-12-29
+  - decl: Order.krullDim_union_of_isUpperSet
+    source: tauceti
+    match: related
+    note: >-
+      The dimension of the union of two upper sets of an ordered set is the larger one of their dimensions.
+      Part (2) for an exact sequence follows from this, because the support of M is the union of the supports
+      of M' and M''.
+    checked: 2026-12-29
 
 def:hilbert-function:
   - decl: TauCeti.GradedModule.hilbertSerre
@@ -3100,6 +3137,27 @@ prop:hilbert-series-of-complete-intersections:
       ring of coefficients in place of the lengths. The second one gives the factor ∏(1 − t^{a_i}) of
       part (3) for a weakly regular sequence of homogeneous elements in a graded algebra over a field
       with components of finite dimension. The dimension and the degree in part (3) were not found.
+    checked: 2026-12-29
+
+ex:veronese-and-segre-rings:
+  - decl: [TauCeti.exists_mk_finrank_gradeBy_eq_mul_invOneSubPow, TauCeti.exists_card_closure_eq_hilbertPoly_eval]
+    source: tauceti
+    match: related
+    note: >-
+      The Hilbert series and the Hilbert polynomial of the algebra of a commutative monoid that is generated
+      by finitely many elements of degree one: the series is p/(1 − t)^r with a polynomial p. The rings of this
+      example are such algebras. Their Hilbert functions and degrees are not computed there.
+    checked: 2026-12-29
+
+prop:degree-and-rank:
+  - decl: TauCeti.exists_linear_normalization_of_finite
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1): let A ≠ 0 be a finite algebra over the image of a polynomial ring over an infinite field, with
+      the images x_1, …, x_n of the variables. Then there are d = dim A linear combinations of the x_i with
+      coefficients in the field that are algebraically independent and over which A is a finitely generated
+      module. No grading is needed. The rank and the degree in part (2) were not found.
     checked: 2026-12-29
 
 prop:hilbert-function-and-initial-ideal:
@@ -3200,6 +3258,12 @@ prop:quotients-by-elements-of-the-maximal-ideal:
       For M = A: if x, x_2, …, x_d is a system of parameters of A, then the classes of x_2, …, x_d are a
       system of parameters of A/xA.
     checked: 2026-12-29
+  - decl: Module.supportDim_le_supportDim_quotient_add_length
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality of part (1) for M and r elements of the maximal ideal.
+    checked: 2026-12-29
 
 cor:heights-and-numbers-of-generators:
   - decl: [ringKrullDim_le_spanFinrank_maximalIdeal,
@@ -3264,11 +3328,17 @@ prop:dimension-of-the-completion:
     checked: 2026-12-29
 
 prop:multiplicity-of-hypersurfaces:
+  - decl: MvPowerSeries.localQuotientHilbertSamuel_bot_eq_choose
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the length in part (1), for the ring of formal power series. The localisation of the
+      polynomial ring, the graded ring, and part (2) are not contained in it.
+    checked: 2026-12-29
   - decl: Ideal.localQuotientHilbertSamuel_map_algebraMap_atPrime_pointToPoint
     source: tauceti
     match: related
     note: >-
       The Hilbert–Samuel function of a quotient of the local ring of affine space at a rational point as
-      the dimension of a quotient of the polynomial ring. The formulas of this proposition were not
-      found.
+      the dimension of a quotient of the polynomial ring. The formula of part (2) was not found.
     checked: 2026-12-29

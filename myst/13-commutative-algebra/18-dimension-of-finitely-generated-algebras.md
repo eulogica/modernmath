@@ -493,9 +493,10 @@ of bounded rank is at the beginning of the book of Bruns and Vetter (Proposition
 The formalisation links on this page point mostly to files by the Tau Ceti contributors in the directory `TauCeti/RingTheory`:
 `KrullDimension/FiniteType.lean`, `KrullDimension/Integral.lean`, and `KrullDimension/Equidimensional.lean`, on
 dimensions and heights; `Catenary.lean`, `UniversallyCatenary.lean`, and `CohenMacaulay/Catenary.lean`, on catenary
-rings; and `Spectrum/Prime/GenericFreeness.lean`. Three links point to files of Mathlib in the directory
-`Mathlib/RingTheory`: `KrullDimension/Polynomial.lean` (by Jingting Wang, Sihan Su, Yi Song, and Christian Merten),
-`KrullDimension/Regular.lean` (by Nailin Guan and Yongle Hu), and `MvPolynomial/DeterminantalIdeal.lean` (by Jiabai Wang). In
-both libraries the dimension of a ring is an element of $\mathbb{N}\cup\{\pm\infty\}$, and it is $-\infty$ for the zero ring. The statements on
-the components of tensor products of two integral domains, on the dimension of intersections, and on the dimension of the general fibre were not
-found in Mathlib or Tau Ceti at these commits.
+rings; and `Spectrum/Prime/GenericFreeness.lean`. The file `TauCeti/AlgebraicGeometry/Fibers/TotalDimension.lean` is on the
+dimensions of the fibres of morphisms of schemes. Four links point to files of Mathlib in the directory `Mathlib/RingTheory`:
+`KrullDimension/Polynomial.lean` (by Jingting Wang, Sihan Su, Yi Song, and Christian Merten), `KrullDimension/Regular.lean`
+(by Nailin Guan and Yongle Hu), `Ideal/UFD.lean` (by Yongle Hu), and `MvPolynomial/DeterminantalIdeal.lean` (by Jiabai Wang).
+In both libraries the dimension of a ring is an element of $\mathbb{N}\cup\{\pm\infty\}$, and it is $-\infty$ for the zero ring. The statements
+on the components of tensor products of two integral domains and on the dimension of intersections, and the constancy of the dimension of the
+fibres on a nonempty open set, were not found in Mathlib or Tau Ceti at these commits.
