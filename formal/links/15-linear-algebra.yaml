@@ -5469,3 +5469,55 @@ ex:lipschitz-groups-of-degenerate-forms:
       polar form is nondegenerate, except for the sum of two hyperbolic planes over a field
       with two elements. This exception is the form in (3).
     checked: 2026-12-27
+
+def:power-bounded-matrix:
+  - decl: spectralRadius
+    match: definition
+    note: >-
+      The spectral radius of an element of an algebra over a normed field, with values in
+      [0, ∞]. For a complex matrix with at least one row it is the greatest absolute value of
+      an eigenvalue. The other notions of the definition are not among the declarations.
+    checked: 2026-12-29
+
+thm:powers-tending-to-zero:
+  - decl: [summable_geometric_of_norm_lt_one, mul_neg_geom_series, geom_series_mul_neg]
+    match: partial
+    note: >-
+      In a complete normed ring the powers of an element of norm less than 1 are summable, and
+      their sum is the inverse of 1 − x. This is the step from (2) to (3) and the formula for
+      the inverse, for a norm that is given.
+    checked: 2026-12-29
+  - decl: Matrix.isTopologicallyNilpotent_iff_spectralRadius_lt_one
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (4). A topologically nilpotent matrix is one whose powers
+      tend to 0.
+    checked: 2026-12-29
+  - decl: [Matrix.isTopologicallyNilpotent_iff_spectralRadius_map_lt_one,
+      Matrix.exists_norm_pow_mulVec_le_of_aroots]
+    source: tauceti
+    match: related
+    note: >-
+      Versions for real matrices. By the second one, the powers of a real matrix whose complex
+      eigenvalues have absolute values less than r are bounded by a multiple of rᵏ.
+    checked: 2026-12-29
+
+thm:bounded-solutions-of-a-recurrence:
+  - decl: LinearRecurrence.isSolution_iff_exists_eq_sum_eval_mul_pow
+    source: tauceti
+    match: related
+    note: >-
+      The solutions are the sums of P(k)θᵏ over the zeros θ of the characteristic polynomial,
+      where the degree of the polynomial P is less than the multiplicity of θ, if the
+      characteristic polynomial splits and its constant coefficient is not 0. The growth of the
+      solutions can be read off this formula.
+    checked: 2026-12-29
+
+thm:perturbed-recurrences:
+  - decl: discrete_gronwall
+    match: related
+    note: >-
+      The inequality u(k) ≤ (u(0) + Σ b(j)) exp(Σ c(j)) for real numbers with u(k+1) ≤ (1 +
+      c(k))u(k) + b(k), which is the last step of the proof of (1).
+    checked: 2026-12-29

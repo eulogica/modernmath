@@ -245,6 +245,7 @@ stem	primary	secondary	note
 15-linear-algebra/24-gershgorin-circle-theorem	15A42	15A18 15B48	eigenvalues (15A18); matrices with a positivity condition (15B48)
 15-linear-algebra/29-hessenberg-matrices-and-determinants	15A15	15A18 65F40 68W30	characteristic polynomials (15A18); numerical computation of determinants (65F40); algebraic algorithms (68W30)
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
+15-linear-algebra/33-power-bounded-matrices	15A60	39A06 65F35	linear recurrences (39A06); norms and condition numbers in numerical linear algebra (65F35)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
 15-linear-algebra/30-sesquilinear-forms	15A63	11E39	Hermitian forms (11E39)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
