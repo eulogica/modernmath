@@ -670,7 +670,7 @@ $\rho(z,z_j)-\rho(z',z_j)\geq\rho(z,z')-2\varepsilon$. So $\|s(z)-s(z')\|_\infty
 {prf:ref}`thm-cube-operator-planes`, with $k_0=1$ and $V=\mathbb{C}$, we get
 
 $$
-\log d_{\mathrm{cb}}(E_{s(z)},E_{s(z')})=L\,\|s(z)-s(z')\|_\infty=\rho(z,z').\qedhere
+\log d_{\mathrm{cb}}(E_{s(z)},E_{s(z')})=L\,\|s(z)-s(z')\|_\infty=\rho(z,z').
 $$
 :::
 
