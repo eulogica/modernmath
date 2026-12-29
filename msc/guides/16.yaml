@@ -36,7 +36,7 @@
   topics: semisimple modules and the Wedderburn–Artin theorem
   description: >-
     Modules over associative rings: simple and semisimple modules, the Wedderburn–Artin
-    theorem, the density theorem, and invariant basis number.
+    theorem, the density theorem, invariant basis number, and flat modules.
   about:
     - >-
       The modules of a ring are its representations. A module is
@@ -52,14 +52,19 @@
       vector spaces. The [quotient](16-associative-rings/28-quotient-modules-and-projections)
       of a module by a submodule is on a page of its own.
     - >-
-      This sub-area is also for bimodules, ideals, projective, flat, and injective modules,
+      A module is [flat](16-associative-rings/31-flat-modules) if the tensor product with it
+      preserves injective maps, or, equivalently, if every linear relation in the module
+      follows from linear relations in the ring. The page defines the tensor product over an
+      associative ring, and it shows when a finitely generated flat module is projective.
+    - >-
+      This sub-area is also for bimodules, ideals, projective and injective modules,
       the decomposition of modules into direct sums, and module categories.
 16Exx:
   title: Homological methods in associative algebras
-  topics: von Neumann regular and unit-regular rings
+  topics: von Neumann regular rings and global dimension
   description: >-
-    Homological methods for associative rings in ModernMath: von Neumann regular rings,
-    unit-regular rings, and separative exchange rings.
+    Homological methods for associative rings: von Neumann regular and unit-regular rings,
+    separative exchange rings, and projective and global dimension.
   about:
     - >-
       In a [von Neumann regular ring](16-associative-rings/04-regular-rings) every element has
@@ -70,7 +75,12 @@
       [separative](16-associative-rings/23-separative-exchange-rings) if its finitely
       generated projective modules satisfy a weak form of cancellation.
     - >-
-      This sub-area is also for resolutions, homological dimension, \(K\)-theory, Tor and Ext,
+      The [projective dimension](16-associative-rings/33-global-dimension) of a module is the
+      least length of a resolution by projective modules, and the global dimension of a ring
+      is the supremum of these numbers over all its modules. For a semiprimary ring it can be
+      read off from the simple modules.
+    - >-
+      This sub-area is also for \(K\)-theory, Tor and Ext,
       derived categories, Hochschild and cyclic homology, and hereditary rings.
 16Gxx:
   title: Representation theory of associative rings and algebras

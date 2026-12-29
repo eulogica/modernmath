@@ -15093,6 +15093,14 @@
    "start": 75,
    "kind": "theorem"
   },
+  "CategoryTheory.HasProjectiveDimensionLT": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 48,
+   "end": 51,
+   "start": 43,
+   "kind": "class"
+  },
   "CategoryTheory.HasPullbacksOfInclusions": {
    "file": "Mathlib/CategoryTheory/Extensive.lean",
    "module": "Mathlib.CategoryTheory.Extensive",
@@ -20324,6 +20332,14 @@
    "start": 27,
    "kind": "lemma"
   },
+  "CategoryTheory.Retract.projectiveDimension_le": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 278,
+   "end": 285,
+   "start": 278,
+   "kind": "lemma"
+  },
   "CategoryTheory.RetractArrow": {
    "file": "Mathlib/CategoryTheory/Retract.lean",
    "module": "Mathlib.CategoryTheory.Retract",
@@ -20538,6 +20554,38 @@
    "line": 86,
    "end": 91,
    "start": 85,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₁": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 216,
+   "end": 224,
+   "start": 216,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₂": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 195,
+   "end": 203,
+   "start": 191,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₃": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 205,
+   "end": 214,
+   "start": 205,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₃_iff": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 226,
+   "end": 229,
+   "start": 226,
    "kind": "lemma"
   },
   "CategoryTheory.ShortComplex.ShortExact.homology_exact₁": {
@@ -23186,6 +23234,14 @@
    "start": 343,
    "kind": "theorem"
   },
+  "CategoryTheory.hasProjectiveDimensionLT_iff": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 87,
+   "end": 91,
+   "start": 87,
+   "kind": "lemma"
+  },
   "CategoryTheory.hasStrictInitialObjects_of_finitaryPreExtensive": {
    "file": "Mathlib/CategoryTheory/Extensive.lean",
    "module": "Mathlib.CategoryTheory.Extensive",
@@ -23836,6 +23892,22 @@
    "stacks": [
     "001K"
    ]
+  },
+  "CategoryTheory.projectiveDimension": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 268,
+   "end": 269,
+   "start": 267,
+   "kind": "def"
+  },
+  "CategoryTheory.projectiveDimension_le_iff": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Dimension",
+   "line": 298,
+   "end": 300,
+   "start": 298,
+   "kind": "lemma"
   },
   "CategoryTheory.projectiveResolution": {
    "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
@@ -50194,6 +50266,38 @@
    "line": 242,
    "end": 250,
    "start": 241,
+   "kind": "theorem"
+  },
+  "Group.IsVirtuallyCyclic": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 47,
+   "end": 48,
+   "start": 45,
+   "kind": "class"
+  },
+  "Group.IsVirtuallyCyclic.exists_isCyclic_and_finiteIndex_and_normal": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 65,
+   "end": 68,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Group.IsVirtuallyCyclic.of_injective": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 88,
+   "end": 91,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "Group.IsVirtuallyCyclic.of_surjective": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.VirtuallyCyclic",
+   "line": 80,
+   "end": 84,
+   "start": 77,
    "kind": "theorem"
   },
   "Group.Presentation": {
@@ -92580,6 +92684,14 @@
    "line": 279,
    "end": 286,
    "start": 270,
+   "kind": "def"
+  },
+  "MonoidAlgebra.opRingEquiv": {
+   "file": "Mathlib/Algebra/MonoidAlgebra/Opposite.lean",
+   "module": "Mathlib.Algebra.MonoidAlgebra.Opposite",
+   "line": 33,
+   "end": 40,
+   "start": 28,
    "kind": "def"
   },
   "MonoidAlgebra.single_mul_single": {

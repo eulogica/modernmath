@@ -268,11 +268,13 @@ stem	primary	secondary	note
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
 15-linear-algebra/28-totally-unimodular-matrices	15B36	15B48 05C50 90C10	totally nonnegative matrices (15B48); incidence matrices of digraphs (05C50); integer programming (90C10)
 16-associative-rings/28-quotient-modules-and-projections	16D10	16D70	direct sums and complements (16D70)
-16-associative-rings/29-invariant-basis-number	16D40	16P40 15A03	noetherian rings (16P40); bases and rank (15A03)
+16-associative-rings/29-invariant-basis-number	16D40	16P40 15A03 20C07	noetherian rings (16P40); bases and rank (15A03); group rings of infinite groups (20C07)
+16-associative-rings/31-flat-modules	16D40	16E30 18G15	Tor over associative rings (16E30); Ext and Tor (18G15)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
 16-associative-rings/04-regular-rings	16E50		
+16-associative-rings/33-global-dimension	16E10	18G20 16D40 16G10	homological dimension in abelian categories (18G20); projective modules (16D40); representations of Artinian rings (16G10)
 16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
 16-associative-rings/06-unit-regular	16E50	16U60 16D70	
 16-associative-rings/23-separative-exchange-rings	16E50	16D70 16U60	
@@ -411,6 +413,7 @@ stem	primary	secondary	note
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
 20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
 20-group-theory/18-homology-of-groups	20J06	20J05 18G15	bar resolution, low degrees, induced modules, finite groups
+20-group-theory/37-cohomological-dimension	20J05	20E08 20F65 43A07	groups acting on trees (20E08); geometric group theory (20F65); amenable groups (43A07)
 20-group-theory/19-bounded-cohomology-of-groups	20J06	43A07 46M18	relatively injective modules, strong resolutions; amenable groups (43A07)
 20-group-theory/20-l1-homology-of-groups	20J06	43A07 46M18	duality with bounded cohomology, degree one, amenable normal subgroups (43A07)
 20-group-theory/21-quasimorphisms	20J06	20E05 20F12 37E45	free groups (20E05), commutators (20F12), translation numbers (37E45)
@@ -426,6 +429,7 @@ stem	primary	secondary	note
 20-group-theory/33-unitary-orthogonal-and-symplectic-groups	20H20	15A63 11E57	bilinear and Hermitian forms (15A63); classical groups (11E57)
 20-group-theory/29-finite-group-representations	20C05		subrepresentations, regular representations, duality, and averaging
 20-group-theory/30-finite-group-characters	20C15		complex characters and row orthogonality
+20-group-theory/38-flatness-of-group-von-neumann-algebras	20C07	46L10 16D40 20J05 43A07	von Neumann algebras (46L10); flat modules (16D40); homological methods in group theory (20J05); amenable groups (43A07)
 20-group-theory/34-effective-homology-seminorms	20J06	03D78 03D25	computable upper bounds on group homology
 20-group-theory/35-prescribing-group-homology	20J06	20F05 55N10	prescribed homology of finitely presented groups
 20-group-theory/36-universal-embeddings-bounded-cohomology	20J06	20F05 20F65	isometric embeddings in bounded cohomology
@@ -708,6 +712,7 @@ stem	primary	secondary	note
 46-functional-analysis/36-von-neumann-tensor-products	46L10	46L06	
 46-functional-analysis/37-type-i-von-neumann	46L10		
 46-functional-analysis/38-traces-von-neumann	46L10	46L51	
+46-functional-analysis/153-matrices-over-von-neumann-algebras	46L10	16E60 16D40	semihereditary rings (16E60); projective modules (16D40)
 46-functional-analysis/39-factors	46L36	46L10 46L55	
 46-functional-analysis/40-compact-operators	46L05	47B07	
 46-functional-analysis/75-symmetric-operator-ideals	46L52	47B10 46B80 46B20	symmetric ideals of compact operators; under 46L so that it follows Hilbert spaces and compact operators

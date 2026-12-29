@@ -25731,6 +25731,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.HasProjectiveDimensionLT",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "class",
+  "line": 48,
+  "labels": [
+   "def:projective-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.HasPullbacksOfInclusions",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Extensive.lean",
@@ -34100,6 +34113,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Retract.projectiveDimension_le",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 278,
+  "labels": [
+   "prop:projective-dimension-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.RetractArrow",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Retract.lean",
@@ -34452,6 +34478,59 @@
   "line": 86,
   "labels": [
    "def:class-of-an-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₁",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 216,
+  "labels": [
+   "prop:projective-dimension-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₂",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "prop:projective-dimension-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₃",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 205,
+  "labels": [
+   "prop:projective-dimension-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.hasProjectiveDimensionLT_X₃_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 226,
+  "labels": [
+   "prop:projective-dimension-and-exact-sequences",
+   "thm:characterisation-of-projective-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -38769,6 +38848,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.hasProjectiveDimensionLT_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "thm:characterisation-of-projective-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.hasStrictInitialObjects_of_finitaryPreExtensive",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Extensive.lean",
@@ -39831,6 +39923,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.projectiveDimension",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "def",
+  "line": 268,
+  "labels": [
+   "def:projective-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.projectiveDimension_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Dimension.lean",
+  "kind": "lemma",
+  "line": 298,
+  "labels": [
+   "thm:characterisation-of-projective-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.projectiveResolution",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
@@ -39850,6 +39968,7 @@
   "kind": "lemma",
   "line": 143,
   "labels": [
+   "thm:characterisation-of-projective-dimension",
    "thm:projective-objects-and-ext"
   ],
   "sha256": null,
@@ -82160,6 +82279,58 @@
   "line": 242,
   "labels": [
    "prop:derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsVirtuallyCyclic",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+  "kind": "class",
+  "line": 47,
+  "labels": [
+   "def:virtually-cyclic-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsVirtuallyCyclic.exists_isCyclic_and_finiteIndex_and_normal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:virtually-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsVirtuallyCyclic.of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:virtually-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsVirtuallyCyclic.of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/VirtuallyCyclic.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:virtually-cyclic-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -150507,6 +150678,19 @@
   "line": 279,
   "labels": [
    "prop:group-algebra-bialgebra-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidAlgebra.opRingEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/MonoidAlgebra/Opposite.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "prop:group-rings-of-amenable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -263236,6 +263420,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CategoryTheory.Equivalence.globalDimension_eq",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Abelian/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:global-dimension-and-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "CategoryTheory.Equivalence.mapDerivedCategory",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/DerivedCategory/Equivalence.lean",
@@ -263243,6 +263440,19 @@
   "line": 34,
   "labels": [
    "thm:exact-functors-and-derived-categories"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.Equivalence.projectiveDimension_functor_obj",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Ext/Equivalence.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:global-dimension-and-equivalences"
   ],
   "sha256": null,
   "group": 2,
@@ -263686,6 +263896,19 @@
   "labels": [
    "cor:dimension-shifting",
    "prop:classes-of-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.hasFlatDimensionLT_X₃_iff",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/Flat/Dimension.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "prop:flat-dimension-and-tor"
   ],
   "sha256": null,
   "group": 2,
@@ -280713,6 +280936,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.Basis.balancedTensorProductEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Basis.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "prop:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean",
@@ -287373,6 +287609,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "StarSubalgebra.mem_centralizer_centralizer_piLpMatrix_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/MatrixAmplification.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:matrices-over-a-von-neumann-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "StarSubalgebra.mem_centralizer_piLpMatrix_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/MatrixAmplification.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:matrices-over-a-von-neumann-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "StarSubalgebra.piLpMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/MatrixAmplification.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:matrices-over-a-von-neumann-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "StrongDual.bipolar_eq_closedAbsConvexHull",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
@@ -290638,6 +290913,110 @@
   "line": 380,
   "labels": [
    "lem:augmentation-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Basic.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct.assoc",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Associator.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "prop:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct.lid",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Unit.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "prop:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct.liftEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Basic.lean",
+  "kind": "def",
+  "line": 214,
+  "labels": [
+   "prop:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct.map_comp",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Basic.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct.rid",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Unit.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "prop:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct.tensorProductEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Commutative.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "prop:tensor-product-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.BalancedTensorProduct.tmul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/TensorProduct/Balanced/Basic.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:tensor-product-over-an-associative-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -299592,6 +299971,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.GTree.isFreeGroup_of_stabilizer_eq_bot",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/GTree/QuotientGraphOfGroups.lean",
+  "kind": "theorem",
+  "line": 994,
+  "labels": [
+   "prop:trees-with-finite-stabilisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.GabaiMeyerhoffMilleyTheorem",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Weeks.lean",
@@ -302016,6 +302408,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFaithful.matrixTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Trace/Matrix/Basic.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:traces-of-matrices-over-a-von-neumann-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFunctionField.ratFunc",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
@@ -302914,6 +303319,19 @@
   "line": 43,
   "labels": [
    "def:one-step-scheme"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsTrace.isTrace_matrixTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Trace/Matrix/Basic.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:traces-of-matrices-over-a-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -304526,6 +304944,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ModCat.Flat.projective_of_isFinitelyPresentedFunctor",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/Flat/Factorization.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "cor:finitely-presented-flat-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModCat.HasFlatDimensionLT",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/Flat/Dimension.lean",
+  "kind": "class",
+  "line": 123,
+  "labels": [
+   "def:flat-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModCat.flatDimension",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/Flat/Dimension.lean",
+  "kind": "def",
+  "line": 333,
+  "labels": [
+   "def:flat-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModCat.hasFlatDimensionLE_tfae",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/Flat/Dimension.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:flat-dimension-and-tor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModCat.hasProjectiveDimensionLE_iff_isZero_tor",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/LeftPerfect/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:global-dimension-from-tor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ModCat.isVonNeumannRegularCategory_iff_forall_flat",
   "source": "tauceti",
   "file": "TauCeti/CategoryTheory/Preadditive/ModCat/VonNeumannRegular.lean",
@@ -304697,6 +305180,111 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Module.BalancedFlat",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Basic.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "def:flat-module-over-an-associative-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.BalancedFlat.directSum_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Closure.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:sums-and-summands-of-flat-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.BalancedFlat.isZero_balancedTor_succ",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Tor.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:flatness-and-tor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.BalancedFlat.of_retract",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Closure.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:sums-and-summands-of-flat-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.balancedFlat_iff_equational_criterion",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Basic.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:equational-criterion-over-associative-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.balancedFlat_iff_of_exact",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Closure.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:flat-modules-in-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.balancedFlat_lazard_tfae",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Lazard.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "cor:finitely-presented-flat-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Module.balancedFlat_tfae",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Flat/Balanced/Tor.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:flatness-and-tor",
+   "thm:equational-criterion-over-associative-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Module.equiv_pi_prod_pi_quotient_span_pow",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Module/DiscreteValuationRing/Basic.lean",
@@ -304717,6 +305305,45 @@
   "line": 122,
   "labels": [
    "prop:properties-of-torsion-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MonoidAlgebra.ker_augmentation_eq_span_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/MonoidAlgebra/Exactness.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "lem:augmentation-ideal-of-a-finitely-generated-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MonoidAlgebra.ker_augmentation_eq_span_of_closure_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/MonoidAlgebra/Exactness.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "lem:augmentation-ideal-of-a-finitely-generated-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MonoidAlgebra.ker_augmentation_fg_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/MonoidAlgebra/Exactness.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "lem:augmentation-ideal-of-a-finitely-generated-group"
   ],
   "sha256": null,
   "group": 2,
@@ -312012,6 +312639,19 @@
   "line": 70,
   "labels": [
    "def:weakly-lower-semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SerreGraph.IsTree.existsUnique_isReduced",
+  "source": "tauceti",
+  "file": "TauCeti/Combinatorics/Graph/Serre/Tree.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "lem:paths-without-backtracking-in-a-tree"
   ],
   "sha256": null,
   "group": 2,
@@ -323419,6 +324059,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.globalDimension",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GlobalDimension.lean",
+  "kind": "abbrev",
+  "line": 99,
+  "labels": [
+   "def:global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalDimension_eq_bot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "def:global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalDimension_eq_one_of_isDedekindDomain",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "ex:global-dimension-of-principal-ideal-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalDimension_eq_projectiveDimension_quotient_jacobson",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GlobalDimension/Semiprimary.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:global-dimension-and-nilpotent-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalDimension_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:global-dimension-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalDimension_matrix",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Morita/GlobalDimension.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:global-dimension-and-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalDimension_mulOpposite",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GlobalDimension/MulOpposite.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "cor:left-and-right-global-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.gnsUniversalRepresentation",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/GNS/Universal.lean",
@@ -323453,6 +324184,32 @@
   "line": 175,
   "labels": [
    "thm:congruent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.groupAlgebraToVonNeumannAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "prop:transpose-on-a-group-von-neumann-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.groupAlgebraToVonNeumannAlgebra_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean",
+  "kind": "theorem",
+  "line": 590,
+  "labels": [
+   "prop:transpose-on-a-group-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -326368,6 +327125,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isOfTypeFL_multiplicative_int",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/FinitenessConditions/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "prop:cohomological-dimension-of-free-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isOfTypeFL_of_forall_mem_zpowers",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/FinitenessConditions/Basic.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:cohomological-dimension-of-free-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isOfTypeFP_of_invertible",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/FinitenessConditions/Basic.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "prop:cohomological-dimension-of-finite-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isOpenPosMeasure_riemannianVolume",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Support.lean",
@@ -327551,6 +328347,19 @@
   "line": 86,
   "labels": [
    "lem:translation-invariant-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.matrixTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/CStarAlgebra/Trace/Matrix/Basic.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "prop:traces-of-matrices-over-a-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -336036,6 +336845,7 @@
   "kind": "theorem",
   "line": 51,
   "labels": [
+   "prop:matrices-over-a-von-neumann-algebra",
    "prop:vn-projection-lattice"
   ],
   "sha256": null,
@@ -336114,6 +336924,7 @@
   "kind": "theorem",
   "line": 60,
   "labels": [
+   "prop:matrices-over-a-von-neumann-algebra",
    "prop:vn-projection-lattice"
   ],
   "sha256": null,
@@ -336213,6 +337024,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "VonNeumannAlgebra.starProjection_ker_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Polar.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:kernels-of-matrices-over-a-von-neumann-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "VonNeumannAlgebra.starProjection_topologicalClosure_iSup_mem",
   "source": "tauceti",
   "file": "TauCeti/Analysis/VonNeumannAlgebra/Projection/Basic.lean",
@@ -336220,6 +337044,19 @@
   "line": 204,
   "labels": [
    "prop:vn-projection-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "VonNeumannAlgebra.starProjection_topologicalClosure_range_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/VonNeumannAlgebra/Polar.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:matrices-over-a-von-neumann-algebra"
   ],
   "sha256": null,
   "group": 2,
