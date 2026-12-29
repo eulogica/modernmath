@@ -295,7 +295,7 @@ The inequality compares values at different times, and it has to: see item (5) o
 
 1. The coefficient $c$ has to be bounded below in {prf:ref}`thm-parabolic-weak-maximum-principle`(3). On $\Omega=(0,\pi)$ the function $u(x,t)=t\sin x$ vanishes on $\partial_p\Omega_T$, it is positive in $\Omega_T$, and it satisfies $\partial_tu-\partial_x^2u+cu=0$ with $c(x,t)=-1-\frac1t$.
 1. In {prf:ref}`thm-parabolic-strong-maximum-principle` the matrix $A$ cannot be only positive semidefinite. For $A=0$, $b=0$, and $c=0$ the function $u(x,t)=-|x|^2$ satisfies $Pu=\partial_tu=0$, and it attains its maximum $0$ only at the points $(0,t)$.
-1. The strong maximum principle says nothing about later times. Let $n=1$ and $\Omega=(1,2)$. The function $u$ with $u(x,t)=h_t(x)$ for $t>0$ and $u(x,t)=0$ for $t\le0$ is a classical solution of the heat equation on $\Omega\times\mathbb{R}$, because all derivatives of $h_t(x)$ tend to $0$ as $t\to0$, uniformly for $x\ge1$. It attains its minimum $0$ for all $t\le0$, and it is positive for $t>0$. So both cases in {prf:ref}`cor-parabolic-positivity` occur.
+1. The strong maximum principle says nothing about later times. Let $n=1$ and $\Omega=(1,2)$. The function $u$ with $u(x,t)=h_t(x)$ for $t>0$ and $u(x,t)=0$ for $t\le0$ is a classical solution of the heat equation on $\Omega\times\mathbb{R}$, because all derivatives of $h_t(x)$ tend to $0$ as $t\to0$, uniformly for $x\ge1$ ({prf:ref}`prop-heat-kernel`(4)). It attains its minimum $0$ for all $t\le0$, and it is positive for $t>0$. So both cases in {prf:ref}`cor-parabolic-positivity` occur.
 1. On unbounded sets a bound for the growth is needed in the weak maximum principle. The solution $u$ of {prf:ref}`ex-tychonoff-heat-equation` vanishes for $t=0$, and it is not $0$.
 1. There is no Harnack inequality between two points at the same time. For $n=1$, $a>0$, and $u(x,t)=h_t(x+a)$ we have $u(0,t)/u(1,t)=e^{(2a+1)/(4t)}$, which is not bounded for $a\to\infty$.
 
@@ -305,11 +305,11 @@ The inequality compares values at different times, and it has to: see item (5) o
 
 According to Rivière, the weak maximum principle for parabolic equations was known at the
 beginning of the 1950s, and Nirenberg proved the strong one in 1953 {cite:p}`Riviere2022`.
-Friedman derived from Nirenberg's work a theorem on the derivative of a solution at a boundary
-point where it has a maximum, for balls in space and time, and applied it to uniqueness for the
-Neumann problem {cite:p}`Friedman1958`. He notes that Výborný had also proved such a theorem. The
-corresponding results for elliptic equations are described on
-[](#sec-classical-maximum-principles).
+Friedman extended to parabolic equations a theorem of Hopf and of Oleinik on the derivative of a
+solution at a boundary point where it has a maximum, for balls in space and time. With Nirenberg's
+principle he applied it to uniqueness for the Neumann problem {cite:p}`Friedman1958`. He notes that
+Výborný had also proved such a theorem. The corresponding results for elliptic equations are
+described on [](#sec-classical-maximum-principles).
 
 The uniqueness theorem for solutions that grow at most like $e^{A|x|^2}$ is due to Tychonoff, in a
 paper of 1935, as Lin reports {cite:p}`Lin2011`. For non-negative solutions Widder proved in 1944,
@@ -323,9 +323,9 @@ smooth coefficients {cite:p}`Aronson1968`.
 
 Harnack's inequality for non-negative solutions of the heat equation, between points at different
 times, was found by Pini and by Hadamard, independently of each other, in 1954, as Kassmann writes
-in a survey {cite:p}`Kassmann2007`. The paper of Pini contains, for a cylinder in one space
-variable, a theorem on monotone sequences of solutions that corresponds to Harnack's second
-theorem on harmonic functions {cite:p}`Pini1954`. Kassmann also reports that Li and Yau proved
+in a survey {cite:p}`Kassmann2007`. The paper of Pini contains, for domains in one space variable
+between two curves, a theorem on monotone sequences of solutions that corresponds to Harnack's
+second theorem on harmonic functions {cite:p}`Pini1954`. Kassmann also reports that Li and Yau proved
 differential versions of the inequality on manifolds in 1986. The book of Han contains the maximum
 principles for $\partial_t-\Delta+c$, the gradient estimate, and the differential Harnack
 inequality, with a proof by cut-off functions and the maximum principle {cite:p}`Han2011`. The
@@ -335,4 +335,4 @@ example in the book of Quittner and Souplet {cite:p}`QuittnerSouplet2019`.
 
 % formalisation-note
 
-The weak maximum principle with the comparison principle and the bounds, and the uniqueness of solutions of Gaussian growth in one space variable, are formalised in Tau Ceti (by the Tau Ceti contributors), in the files `NonDivergence.lean` and `Tychonoff.lean` of the folder `Parabolic` in `TauCeti/Analysis/PDE/MaximumPrinciple`. The strong maximum principle, the representation of non-negative solutions, and Harnack's inequality for parabolic equations were not found in Tau Ceti or Mathlib at the commits linked here.
+The weak maximum principle with the comparison principle and the bounds, and the uniqueness of solutions of Gaussian growth in one space variable, are formalised in Tau Ceti (by the Tau Ceti contributors), in the files `NonDivergence.lean`, `Tychonoff.lean`, and `WholeSpace.lean` of the folder `Parabolic` in `TauCeti/Analysis/PDE/MaximumPrinciple`. The strong maximum principle for the heat equation and the comparison for semilinear equations are formalised there on Riemannian manifolds, in the folder `TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple`. The strong maximum principle for other operators, the representation of non-negative solutions, and Harnack's inequality for parabolic equations were not found in Tau Ceti or Mathlib at the commits linked here.

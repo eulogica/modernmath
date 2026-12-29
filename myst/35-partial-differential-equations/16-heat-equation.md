@@ -199,14 +199,14 @@ Let $u_0\in L^2(\mathbb{R}^n)$ and $u(t)=h_t*u_0$ for $t>0$, and let $u(0)=u_0$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-heat-kernel`(2) and {prf:ref}`prop-fourier-rules`(3) we have $\widehat{u(t)}(\xi)=e^{-t|\xi|^2}\,\widehat{u_0}(\xi)$ if $u_0$ is also integrable, and then for all $u_0\in L^2(\mathbb{R}^n)$, because both sides depend continuously on $u_0$ in $L^2$. The derivative $\partial_ju(t)$ has the Fourier transform $i\xi_j\,\widehat{u(t)}$, and $\partial_tu(t)=\Delta u(t)$ has the Fourier transform $-|\xi|^2\,\widehat{u(t)}$, by the same argument applied to the derivatives of the kernel. So Plancherel's theorem ({prf:ref}`thm-fourier-plancherel`) and Tonelli's theorem give
+By {prf:ref}`prop-heat-kernel`(2) and {prf:ref}`prop-fourier-rules`(3) we have $\widehat{u(t)}(\xi)=e^{-t|\xi|^2}\,\widehat{u_0}(\xi)$ if $u_0$ is also integrable, and then for all $u_0\in L^2(\mathbb{R}^n)$, because both sides depend continuously on $u_0$ in $L^2$. The derivatives of $u(t)$ belong to $L^2(\mathbb{R}^n)$ by {prf:ref}`thm-heat-equation-smoothing`, and they are weak derivatives too. So $\partial_ju(t)$ has the Fourier transform $i\xi_j\,\widehat{u(t)}$, and $\partial_tu(t)=\Delta u(t)$ has the Fourier transform $-|\xi|^2\,\widehat{u(t)}$ ({prf:ref}`thm-fourier-tempered`(2) and (3)). So Plancherel's theorem ({prf:ref}`thm-fourier-plancherel`) and Tonelli's theorem give
 $$
 \begin{aligned}
 2\int_0^t\|\nabla u(s)\|_2^2\,ds&=\int_{\mathbb{R}^n}|\widehat{u_0}|^2\int_0^t2|\xi|^2e^{-2s|\xi|^2}\,ds\,d\xi\\
 &=\int_{\mathbb{R}^n}\bigl(1-e^{-2t|\xi|^2}\bigr)|\widehat{u_0}|^2\,d\xi=\|u_0\|_2^2-\|u(t)\|_2^2.
 \end{aligned}
 $$
-The inequality in (1) follows from $\|\nabla u(t)\|_2^2=\int|\xi|^2e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ and $re^{-2tr}\le\frac1{2et}$ for $r\ge0$. In (2) the same computation is done with $|\xi|^2|\widehat{u_0}|^2$ in the place of $|\widehat{u_0}|^2$, which is integrable for $u_0\in H^1(\mathbb{R}^n)$. (3) follows from $\|u(t)\|_2^2=\int e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ by dominated convergence.
+The inequality in (1) follows from $\|\nabla u(t)\|_2^2=\int|\xi|^2e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ and $re^{-2tr}\le\frac1{2et}$ for $r\ge0$. In (2) the same computation is done with $|\xi|^2|\widehat{u_0}|^2$ in the place of $|\widehat{u_0}|^2$. For $u_0\in H^1(\mathbb{R}^n)$ this function is integrable, and its integral is $\|\nabla u_0\|_2^2$, by the same theorem. (3) follows from $\|u(t)\|_2^2=\int e^{-2t|\xi|^2}|\widehat{u_0}|^2\,d\xi$ by dominated convergence.
 :::
 
 :::{prf:theorem} Behaviour for large times
@@ -410,4 +410,4 @@ a bounded smooth boundary {cite:p}`Brezis2011`.
 
 % formalisation-note
 
-The heat kernel and its properties are formalised in Tau Ceti (by the Tau Ceti contributors), in `TauCeti/Analysis/PDE/HeatKernel/Basic.lean` and in other files of this folder. They contain the initial value problem for bounded functions and for functions in $L^p$ with $p<\infty$, the estimates of the derivatives, and, in the folder `DuhamelPotential`, the inhomogeneous equation. The behaviour for large times, the interior estimates, and the two examples were not found in Tau Ceti or Mathlib at the commits linked here.
+The heat kernel and its properties are formalised in Tau Ceti (by the Tau Ceti contributors), in `TauCeti/Analysis/PDE/HeatKernel/Basic.lean` and in other files of this folder. They contain the initial value problem for bounded functions and for functions in $L^p$ with $p<\infty$, the estimates of the derivatives, and, in the folder `DuhamelPotential`, the inhomogeneous equation. The inhomogeneous equation with given initial values is also in the folder `TauCeti/Analysis/PDE/Parabolic/Holder`. That the backward equation on an interval admits no bound for the solution by its data is in `TauCeti/Analysis/PDE/Parabolic/SeparatedSolution.lean`. The behaviour for large times, the interior estimates, and the solutions with the initial values zero were not found in Tau Ceti or Mathlib at the commits linked here.

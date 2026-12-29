@@ -275,9 +275,9 @@
   about:
     - >-
       The [eigenvalues of the Laplacian](35-partial-differential-equations/15-eigenvalues-of-the-laplacian)
-      on a bounded set are the squares of the frequencies of a vibrating membrane. The
+      on a bounded set are proportional to the squares of the frequencies of a vibrating membrane. The
       eigenfunctions form an orthonormal basis, and the eigenvalues are minima and maxima of a
-      quotient of two integrals. The first eigenvalue is the best constant in
+      quotient of two integrals. The first eigenvalue gives the best constant in
       [Poincaré's inequality](46-functional-analysis/97-sobolev-spaces). The solutions of the
       [heat equation](35-partial-differential-equations/18-heat-equation-on-bounded-domains)
       are series of eigenfunctions.

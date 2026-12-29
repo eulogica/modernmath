@@ -274285,6 +274285,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCoercive.exists_hasWeakLineDerivOn_gelfandDual_ae_eq_realOperator_expShift_formSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/Autonomous.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:neumann-heat-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCoercive.formGenerator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
@@ -274324,6 +274337,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCoercive.hasSum_formSemigroup_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "thm:neumann-heat-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoercive.hasSum_inner_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:dirichlet-eigenfunction-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoercive.hasSum_mul_inner_mul_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:dirichlet-eigenfunction-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoercive.hasSum_mul_inner_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:dirichlet-eigenfunction-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCoercive.isMDissipative_formGenerator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
@@ -274344,6 +274409,19 @@
   "line": 174,
   "labels": [
    "thm:coercive-form-semigroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCoercive.mem_range_iff_summable_mul_inner_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:dirichlet-eigenfunction-basis"
   ],
   "sha256": null,
   "group": 2,
@@ -292107,6 +292185,46 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.CompactFormPair.eigenvalue_eq_iSup_iInf_rayleigh",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:dirichlet-eigenvalues-min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CompactFormPair.isLeast_rayleigh_inclusion_mem_orthogonal_span",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:dirichlet-eigenvalues-min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CompactFormPair.mem_formEigenspace_iff_of_isMinOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Form/Kernel.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "cor:poincare-optimal-constant",
+   "thm:dirichlet-eigenvalues-min-max"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CompletedProjectiveTensor",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/TensorProduct/Completion.lean",
@@ -293378,6 +293496,19 @@
   "line": 74,
   "labels": [
    "def:energy-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.EvolutionSpace.existsUnique_ae_timeDeriv_add_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/SolutionOperator.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "thm:neumann-heat-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -300415,6 +300546,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasWeakLineDerivOn.exists_memLp_hasWeakLineDerivOn_of_gelfandDual_of_symm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/TimeRegularity.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "prop:dirichlet-heat-strong-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Leibniz.lean",
@@ -300454,6 +300598,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasWeakLineDerivOn.norm_sq_add_mul_integral_le_of_gelfandDual",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/EnergyEstimate/Basic.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:dirichlet-heat-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasWeakLineDerivOn.norm_sq_le_of_gelfandDual",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/GelfandTriple.lean",
@@ -300474,6 +300631,19 @@
   "line": 592,
   "labels": [
    "prop:vector-sobolev-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakLineDerivOn.tendsto_integral_norm_sub_sq_and_tendstoUniformlyOn_of_galerkin_eigenbasis",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/Galerkin/Eigenbasis.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:dirichlet-heat-existence"
   ],
   "sha256": null,
   "group": 2,
@@ -303846,6 +304016,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Manifold.heat_supersolution_eq_zero_of_zero_at_later_time",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple/Strong/Parabolic.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "thm:parabolic-strong-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.heat_supersolution_positive_at_later_time",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple/Strong/Parabolic.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "cor:parabolic-positivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Manifold.integral_divergence_eq_zero",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Basic.lean",
@@ -303932,6 +304128,19 @@
   "line": 129,
   "labels": [
    "prop:laplace-beltrami-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.le_of_deriv_sub_laplaceBeltrami_sub_mvfderiv_sub_le_of_lipschitzOnWith_of_le_parabolicBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple/Parabolic.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:semilinear-parabolic-comparison"
   ],
   "sha256": null,
   "group": 2,
@@ -305818,6 +306027,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_lt_add_of_isCompact_lowerOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Strong.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:maximum-principle-first-eigenvalue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_lowerOrder",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Strong.lean",
@@ -305942,6 +306164,19 @@
   "line": 85,
   "labels": [
    "cor:smooth-weak-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_contDiffOn_ae_eq_of_energyFormH1_eq_mul_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Smooth.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:dirichlet-eigenfunctions-regular"
   ],
   "sha256": null,
   "group": 2,
@@ -306378,6 +306613,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.ae_eq_zero_of_forall_setIntegral_mul_boxSineMode_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "ex:dirichlet-eigenvalues-boxes-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.ae_le_of_hasWeakLineDerivOn_gelfandDual_energyFormH1",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/WeakSolution.lean",
@@ -306450,6 +306698,32 @@
   "line": 301,
   "labels": [
    "lem:contact-set-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.boxSineMode_eq_zero_of_mem_frontier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "ex:dirichlet-eigenvalues-boxes-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.contDiff_boxSineMode",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "ex:dirichlet-eigenvalues-boxes-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -307493,7 +307767,8 @@
   "kind": "theorem",
   "line": 335,
   "labels": [
-   "cor:dirichlet-fredholm-alternative"
+   "cor:dirichlet-fredholm-alternative",
+   "cor:eigenfunction-expansion-dirichlet"
   ],
   "sha256": null,
   "group": 2,
@@ -307761,6 +308036,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_value_ae_eq_and_energyFormH1_eq_of_laplacian_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/ClassicalSolution.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "prop:dirichlet-eigenfunctions-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_value_ae_eq_cos_and_energyFormH1_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
@@ -307826,6 +308114,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.finiteDimensional_eigenspace_dirichletSolutionOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 578,
+  "labels": [
+   "thm:dirichlet-eigenfunction-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.finiteDimensional_ker_energyFormH1L0_of_garding",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
@@ -307846,6 +308147,19 @@
   "line": 662,
   "labels": [
    "ex:dirichlet-eigenvalues-boxes-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.finrank_eigenspace_mixedSolutionOperator_laplacian_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Mixed/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:neumann-eigenvalues"
   ],
   "sha256": null,
   "group": 2,
@@ -308074,6 +308388,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.inner_sineHilbertBasis_eq_exp_mul_of_hasWeakLineDerivOn_gelfandDual",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/SineSeries.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "ex:heat-equation-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.isCompactOperator_dirichletSolutionOperator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Spectrum/Basic.lean",
@@ -308178,6 +308505,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.isLeast_rayleigh_meanZero_mixedEigenvalue_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:neumann-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.isMinOn_iff_mixedSolutionL_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
@@ -308250,6 +308590,19 @@
   "line": 136,
   "labels": [
    "ex:torsion-function-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.laplacian_boxSineMode",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "ex:dirichlet-eigenvalues-boxes-balls"
   ],
   "sha256": null,
   "group": 2,
@@ -308360,6 +308713,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.le_of_deriv_sub_iteratedDeriv_two_le_of_sub_le_mul_exp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/Tychonoff.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "thm:heat-equation-growth-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.le_of_deriv_sub_sum_mul_fderiv_fderiv_add_fderiv_add_mul_le_of_le_parabolicBoundary",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/NonDivergence.lean",
@@ -308367,6 +308733,19 @@
   "line": 317,
   "labels": [
    "cor:parabolic-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.le_of_hasWeakLineDerivOn_gelfandDual_energyFormH1",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/WeakSolution.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:dirichlet-heat-maximum-principle"
   ],
   "sha256": null,
   "group": 2,
@@ -308620,19 +308999,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.PDE.nonpos_of_deriv_le_iteratedDeriv_two_of_le_mul_exp",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/Tychonoff.lean",
-  "kind": "theorem",
-  "line": 214,
-  "labels": [
-   "thm:heat-equation-growth-uniqueness"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.PDE.norm_mixedSolutionL_sub_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
@@ -308705,6 +309071,19 @@
   "line": 208,
   "labels": [
    "ex:holder-scaling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.not_exists_forall_norm_le_mul_norm_of_sub_energyFormH1_eq_zero_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/SeparatedSolution.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "ex:backward-heat-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -308893,6 +309272,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.setIntegral_boxSineMode_mul_boxSineMode_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+  "kind": "theorem",
+  "line": 566,
+  "labels": [
+   "ex:dirichlet-eigenvalues-boxes-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.setIntegral_norm_gradient_sq_le_add_of_frozen",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/ConstantCoefficientDecay.lean",
@@ -308926,6 +309318,19 @@
   "line": 125,
   "labels": [
    "thm:elliptic-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.sineHilbertBasis_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Interval/SineBasis.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "ex:heat-equation-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -309011,6 +309416,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.value_nonpos_of_energyFormH1_nonpos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Weak.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:maximum-principle-first-eigenvalue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.volume_ball_le_setLIntegral_upperContactSet_of_wkpLoc",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean",
@@ -309044,6 +309462,32 @@
   "line": 179,
   "labels": [
    "thm:squares-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParabolicC2HolderSpace.euclideanCauchySolutionBUC_apply_slabMk_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/Holder/UniformlyContinuousData.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "thm:inhomogeneous-heat-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ParabolicC2HolderSpace.euclideanParabolicOperatorL_euclideanCauchySolutionBUCRestrictL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/Holder/UniformlyContinuousData.lean",
+  "kind": "theorem",
+  "line": 832,
+  "labels": [
+   "thm:inhomogeneous-heat-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -320756,6 +321200,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.coeFn_fourier_heatSemigroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Fourier.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "ex:backward-heat-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coeFn_integralOperatorL2",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean",
@@ -321100,7 +321557,8 @@
   "kind": "theorem",
   "line": 134,
   "labels": [
-   "thm:heat-equation-continuous-data"
+   "thm:heat-equation-continuous-data",
+   "thm:heat-equation-integrable-data"
   ],
   "sha256": null,
   "group": 2,
@@ -321205,6 +321663,19 @@
   "line": 222,
   "labels": [
    "cor:green-representation-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.continuous_heatCauchyPotential",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/CauchyPotential.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "thm:heat-equation-continuous-data"
   ],
   "sha256": null,
   "group": 2,
@@ -321864,6 +322335,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eLpNorm_heatKernel_convolution_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/OffDiagonal.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:heat-equation-smoothing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eLpNorm_heatKernel_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/HeatKernel/Basic.lean",
@@ -321871,19 +322355,6 @@
   "line": 307,
   "labels": [
    "prop:heat-kernel"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.eLpNorm_heatSemigroup_top_le",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/PDE/HeatKernel/Smoothing.lean",
-  "kind": "theorem",
-  "line": 133,
-  "labels": [
-   "thm:heat-equation-smoothing"
   ],
   "sha256": null,
   "group": 2,
@@ -322498,6 +322969,19 @@
   "line": 130,
   "labels": [
    "thm:rational-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_eLpNorm_iteratedFDeriv_heatKernel_convolution_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Smoothing.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:heat-equation-smoothing"
   ],
   "sha256": null,
   "group": 2,
@@ -324687,7 +325171,8 @@
   "kind": "theorem",
   "line": 415,
   "labels": [
-   "thm:heat-equation-continuous-data"
+   "thm:heat-equation-continuous-data",
+   "thm:heat-equation-integrable-data"
   ],
   "sha256": null,
   "group": 2,
@@ -324714,6 +325199,19 @@
   "line": 131,
   "labels": [
    "prop:disc-moebius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasFDerivAt_heatKernel_convolution_uncurry",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/HeatEquation.lean",
+  "kind": "theorem",
+  "line": 602,
+  "labels": [
+   "thm:heat-equation-continuous-data"
   ],
   "sha256": null,
   "group": 2,
@@ -325163,6 +325661,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.heatInitialDataL_heatSolutionL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/Holder/HeatEquation.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:inhomogeneous-heat-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.heatKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/HeatKernel/Basic.lean",
@@ -325602,6 +326113,19 @@
   "line": 138,
   "labels": [
    "thm:bessel-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integrable_heatKernel_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/GaussWeierstrass.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:heat-equation-continuous-data"
   ],
   "sha256": null,
   "group": 2,
@@ -327583,6 +328107,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iteratedFDeriv_heatKernel_eq_rpow_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Derivatives.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:heat-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.jacobiChar",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
@@ -328155,6 +328692,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.lintegral_eHomogeneousSobolevNorm_heatSemigroup_sq_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/HomogeneousSobolev.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:heat-equation-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lintegral_eLpNorm_hilbertSchmidtNorm_sq_eq_of_hasWeakFDerivOn_heatSemigroup",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/HeatKernel/GradientEnergy.lean",
@@ -328384,6 +328934,19 @@
   "line": 237,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.memLp_iteratedFDeriv_heatKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/Bounds.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "prop:heat-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -329452,6 +330015,21 @@
   "line": 185,
   "labels": [
    "thm:inhomogeneous-heat-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_heatKernel_convolution_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/ApproximateIdentity.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:heat-equation-order-mass",
+   "thm:heat-equation-continuous-data",
+   "thm:heat-equation-integrable-data"
   ],
   "sha256": null,
   "group": 2,
@@ -332264,6 +332842,19 @@
   "line": 65,
   "labels": [
    "thm:harnack-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendstoUniformly_heatKernel_convolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/HeatKernel/ApproximateIdentity.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:heat-equation-integrable-data"
   ],
   "sha256": null,
   "group": 2,

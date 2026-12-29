@@ -1,7 +1,7 @@
 (sec-eigenvalues-of-the-laplacian)=
 # Eigenvalues of the Laplacian
 
-The eigenvalues of the Laplacian on a bounded open set $\Omega$ with boundary values zero are the numbers $\lambda$ for which the equation $-\Delta u=\lambda u$ has a solution $u\ne0$ that vanishes on the boundary. They form a sequence $0<\lambda_1\le\lambda_2\le\cdots$ that tends to infinity, and the solutions give an orthonormal basis of $L^2(\Omega)$. The eigenvalues are the squares of the frequencies of a vibrating membrane with a fixed boundary, and they are the rates at which heat leaves a body whose surface is kept at the temperature zero. Each of them is a minimum of maxima of the quotient $\int_\Omega|\nabla u|^2\,dx/\int_\Omega u^2\,dx$. So they can be compared for different sets: a larger set has smaller eigenvalues. The first eigenvalue is the best constant in Poincaré's inequality, its eigenfunctions have no zeros if $\Omega$ is connected, and it is the threshold for the maximum principle.
+The eigenvalues of the Laplacian on a bounded open set $\Omega$ with boundary values zero are the numbers $\lambda$ for which the equation $-\Delta u=\lambda u$ has a solution $u\ne0$ that vanishes on the boundary. They form a sequence $0<\lambda_1\le\lambda_2\le\cdots$ that tends to infinity, and the solutions give an orthonormal basis of $L^2(\Omega)$. The eigenvalues are proportional to the squares of the frequencies of a vibrating membrane with a fixed boundary, and they are the rates at which heat leaves a body whose surface is kept at the temperature zero. Each of them is a minimum of maxima of the quotient $\int_\Omega|\nabla u|^2\,dx/\int_\Omega u^2\,dx$. So they can be compared for different sets: a larger set has smaller eigenvalues. The first eigenvalue gives the best constant in Poincaré's inequality, its eigenfunctions have no zeros if $\Omega$ is connected, and it is the threshold for the maximum principle.
 
 This page contains:
 
@@ -205,13 +205,13 @@ In item (2) the set $V$ has to be connected: if $U$ is a ball and $V$ is the uni
 
 ## Positive solutions
 
+:::{prf:theorem} Maximum principle below the first eigenvalue
+:label: thm-maximum-principle-first-eigenvalue
+
 For $u\in H^1(\Omega)$ and $\lambda\in\mathbb{R}$ we write $-\Delta u-\lambda u\ge0$ if $u$ is a weak supersolution in the sense of {prf:ref}`def-weak-subsolution`, that is, if
 $$
 \int_\Omega\nabla u\cdot\nabla v\,dx-\lambda\int_\Omega uv\,dx\ge0\qquad\text{for all }v\in H^1_0(\Omega)\text{ with }v\ge0.
 $$
-
-:::{prf:theorem} Maximum principle below the first eigenvalue
-:label: thm-maximum-principle-first-eigenvalue
 
 1. Let $\lambda\in\mathbb{R}$. We have $\lambda<\lambda_1$ if and only if every $u\in H^1(\Omega)$ with $-\Delta u-\lambda u\ge0$ and $u\ge0$ on $\partial\Omega$ satisfies $u\ge0$ almost everywhere on $\Omega$.
 1. Let $\Omega$ be connected and $\lambda<\lambda_1$, and let $u\in H^1(\Omega)$ satisfy $-\Delta u-\lambda u\ge0$ and $u\ge0$ on $\partial\Omega$. Then $u=0$ almost everywhere, or the essential infimum of $u$ over every ball with closure in $\Omega$ is positive.
@@ -279,7 +279,7 @@ For example, on the unit disc the function $f(x)=1-|x|^2$ satisfies $-\Delta f/f
 
 ## Nodal domains
 
-Let $u$ be an eigenfunction. The connected components of the open set $\{x\in\Omega:u(x)\ne0\}$ are the *nodal domains* of $u$.
+The zeros of an eigenfunction divide $\Omega$ into connected open sets. The next lemma prepares a bound for their number.
 
 :::{prf:lemma} Restriction to a component
 :label: lem-components-positivity-set
@@ -294,7 +294,7 @@ Let $P$ be the set where $u>0$. The components of $P$ are open, because $\mathbb
 :::{prf:theorem} Courant's bound for the number of nodal domains
 :label: thm-courant-nodal-domains
 
-Let $u$ be an eigenfunction for the eigenvalue $\lambda$ on $\Omega$.
+Let $u$ be an eigenfunction for the eigenvalue $\lambda$ on $\Omega$. The *nodal domains* of $u$ are the connected components of the open set $\{x\in\Omega:u(x)\ne0\}$.
 
 1. If $G$ is a nodal domain of $u$, then $\lambda=\lambda_1(G)$, and the restriction of $u$ to $G$ is an eigenfunction for $\lambda_1(G)$.
 1. The number of nodal domains of $u$ is at most the number of the indices $j$ with $\lambda_j(\Omega)\le\lambda$.
@@ -321,7 +321,7 @@ Let $\Omega$ be a bounded Lipschitz domain.
 
 1. There are numbers $0=\mu_1\le\mu_2\le\cdots$ with $\mu_k\to\infty$ and an orthonormal basis $(\psi_k)$ of $L^2(\Omega)$ such that $\psi_k$ is a Neumann eigenfunction for $\mu_k$. The Neumann eigenvalues are the numbers $\mu_k$, and the eigenspace of $\mu$ is the span of the functions $\psi_k$ with $\mu_k=\mu$. The number of $k$ with $\mu_k=0$ is the number of the connected components of $\Omega$. {prf:ref}`thm-dirichlet-eigenvalues-min-max` holds for $\mu_k$, $\psi_k$, and $H^1(\Omega)$ in the place of $\lambda_k$, $\varphi_k$, and $H^1_0(\Omega)$. We write $\mu_k(\Omega)$ for $\mu_k$.
 1. We have $\mu_k(\Omega)\le\lambda_k(\Omega)$ for all $k$.
-1. Let $1<c<\sqrt2$. For small $\delta>0$ the square $Q=(0,1)^2$ contains a rectangle $P$ with the sides $c$ and $\delta$, and $\mu_2(P)\le\pi^2/c^2<\pi^2=\mu_2(Q)$. So Neumann eigenvalues do not decrease when the set grows.
+1. Let $1<c<\sqrt2$. For small $\delta>0$ the square $Q=(0,1)^2$ contains a rectangle $P$ with the sides $c$ and $\delta$, and $\mu_2(P)\le\pi^2/c^2<\pi^2=\mu_2(Q)$. So Neumann eigenvalues can increase when the set grows.
 
 :::
 
@@ -332,6 +332,8 @@ Let $\Omega$ be a bounded Lipschitz domain.
 
 (3) A segment of length $c$ on the diagonal of $Q$, with the centre of $Q$ as its midpoint, is a compact subset of $Q$. So the rectangle $P$ with this segment as its axis and the other side $\delta$ is contained in $Q$ for small $\delta$. Let $s\in(0,c)$ be the coordinate on $P$ in the direction of the segment. The function $u=\cos(\pi s/c)$ is orthogonal to the constant functions on $P$, and $R(u)=\pi^2/c^2$. So $\mu_2(P)\le\pi^2/c^2$ by the first item of the principle. On $Q$ the functions $\cos(m_1\pi x_1)\cos(m_2\pi x_2)$ with integers $m_1,m_2\ge0$ are Neumann eigenfunctions for $\pi^2(m_1^2+m_2^2)$, because their normal derivatives vanish on the sides ({prf:ref}`prop-natural-boundary-condition`). By {prf:ref}`ex-neumann-eigenvalues-interval` and (1) the functions $\cos(m\pi t)$ with $m\ge0$ are orthogonal in $L^2(0,1)$, and the only function in this space that is orthogonal to all of them is $0$. So the same holds for their products on $Q$, by the argument in {prf:ref}`ex-dirichlet-eigenvalues-boxes-balls`(1). Hence the Neumann eigenvalues of $Q$ are the numbers $\pi^2(m_1^2+m_2^2)$, and $\mu_2(Q)=\pi^2$.
 :::
+
+If $\Omega$ is connected, then $\mu_1=0$ is a simple eigenvalue, and $\mu_2$ is the number $\mu$ of {prf:ref}`thm-neumann-second-eigenvalue`.
 
 ## Expansions in eigenfunctions
 
@@ -387,10 +389,10 @@ combinations of the first eigenfunctions, a claim made in a footnote of the book
 Hilbert, and give simple counterexamples.
 
 The relation between the first eigenvalue and the maximum principle is used in the theory of
-semilinear elliptic equations. The book of Ambrosetti and Arcoya proves it together with the
-simplicity of the first eigenvalue, for equations with a weight function
+semilinear elliptic equations. The book of Ambrosetti and Arcoya states it without proof, together
+with the simplicity of the first eigenvalue, for equations with a weight function
 {cite:p}`AmbrosettiArcoya2011`.
 
 % formalisation-note
 
-The sequence of the Dirichlet eigenvalues with a basis of eigenfunctions, the minimum-maximum principle, the comparison of the eigenvalues of two sets, and the eigenvalues of a box are formalised in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/Analysis/PDE/Spectrum`. The Neumann eigenvalues are in its folder `Mixed`, as a case of problems with the boundary values zero on a part of the boundary. The properties of the first eigenfunction, the maximum principle below the first eigenvalue, Barta's inequality, and Courant's theorem were not found in Tau Ceti or Mathlib at the commits linked here.
+The sequence of the Dirichlet eigenvalues with a basis of eigenfunctions, the minimum-maximum principle, the comparison of the eigenvalues of two sets, and the eigenvalues of a box are formalised in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/Analysis/PDE/Spectrum`. The Neumann eigenvalues are in its folder `Mixed`, as a case of problems with the boundary values zero on a part of the boundary. Expansions in eigenvectors and the minimum-maximum principle for forms on abstract Hilbert spaces are in the folder `TauCeti/Analysis/InnerProductSpace/Variational`. The maximum principle for coercive forms and the strong maximum principle for weak solutions, from which a part of {prf:ref}`thm-maximum-principle-first-eigenvalue` follows, are in the folder `MaximumPrinciple` in `TauCeti/Analysis/PDE`. The properties of the first eigenfunction, Barta's inequality, and Courant's theorem were not found in Tau Ceti or Mathlib at the commits linked here.

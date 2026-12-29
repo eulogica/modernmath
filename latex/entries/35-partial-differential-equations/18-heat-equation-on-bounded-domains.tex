@@ -134,7 +134,7 @@ The right-hand side is bounded by a number that does not depend on $\delta$ and 
 
 \begin{theorem}[Maximum principle for weak solutions]\label{thm:dirichlet-heat-maximum-principle}
 \uses{def:weak-solution-heat-equation, thm:dirichlet-heat-existence, def:heat-kernel}
-\origin{\cite[Theorem~10.3, p.~333]{Brezis2011} (items (1) and (2) for $f=0$ and boundaries of class $C^\infty$); \cite[Proposition~48.4*(e), p.~544]{QuittnerSouplet2019} (item (4)); \cite[(2.8)]{GrebenkovNguyen2013} (items (3) and (4) for the heat kernel, without proof)}
+\origin{\cite[Theorem~10.3, p.~333]{Brezis2011} (items (1) and (2) for $f=0$ and boundaries of class $C^\infty$); \cite[(48.9a) in the proof of Proposition~48.4*, p.~544]{QuittnerSouplet2019} (item (4)); \cite[(2.8)]{GrebenkovNguyen2013} (items (3) and (4) for the heat kernel, without proof)}
 Let $u$ be the weak solution for $u_0\in L^2(\Omega)$ and $f\in L^2(0,T;L^2(\Omega))$. Inequalities between functions on $\Omega$ hold almost everywhere.
 \begin{enumerate}
 \item If $u_0\le m$ and $f(t)\le F$ for almost every $t$ with numbers $m,F\ge0$, then $u(t)\le m+tF$ for all $t\in[0,T]$.
@@ -240,7 +240,7 @@ For example, $\lambda_k$ grows like $k^2$ for an interval (Example~\ref{ex:diric
 
 \begin{theorem}[Smoothing and smoothness up to the boundary]\label{thm:dirichlet-heat-smoothing}
 \uses{thm:dirichlet-heat-existence, def:heat-equation-solution, def:boundary-class-ck}
-\origin{\cite[Theorems~10.1 and~10.2(c) and Corollary~10.5, pp.~326--334]{Brezis2011} (for boundaries of class $C^\infty$, without the necessity in item (4)); \cite[Theorems~3.3.5 and~3.3.6, pp.~77--79]{Han2011} (items (2) to (4) for intervals, without the necessity in item (4))}
+\origin{\cite[Theorems~10.1 and~10.2(c), Remark~4, and Corollary~10.5, pp.~326--334]{Brezis2011} (for boundaries of class $C^\infty$); \cite[Theorems~3.3.5 and~3.3.6, pp.~77--79]{Han2011} (items (2) to (4) for intervals)}
 Let $u_0\in L^2(\Omega)$ and $u(t)=S(t)u_0$.
 \begin{enumerate}
 \item As a function with values in $H^1_0(\Omega)$, $u$ is infinitely differentiable on $(0,\infty)$. For $j\ge0$ and $t>0$ the derivative $u^{(j)}(t)$ is $\Delta^ju(t)=\sum_k(-\lambda_k)^je^{-\lambda_kt}\langle u_0,\varphi_k\rangle\varphi_k$, and
@@ -311,7 +311,7 @@ and $\lambda_1<\lambda_2$. If $u_0\ge0$ does not vanish almost everywhere, then 
 
 \begin{theorem}[The heat equation with an insulated boundary]\label{thm:neumann-heat-equation}
 \uses{def:weak-solution-heat-equation, prop:neumann-eigenvalues, def:mean-value, def:connected-space}
-\origin{\cite[Remark~2, p.~330]{Brezis2011} (existence and uniqueness, as a remark); \cite[Proposition~48.4*(f), p.~544]{QuittnerSouplet2019} (item (3))}
+\origin{\cite[Remark~2, p.~330]{Brezis2011} (existence and uniqueness, for boundaries of class $C^\infty$, as a remark)}
 Let $\Omega$ be a bounded Lipschitz domain, let $0=\mu_1\le\mu_2\le\cdots$ be its Neumann eigenvalues, and let $(\psi_k)$ be an orthonormal basis of eigenfunctions as in Proposition~\ref{prop:neumann-eigenvalues}(1). Let $u_0\in L^2(\Omega)$.
 \begin{enumerate}
 \item There is exactly one weak solution $u$ on $[0,\infty)$ of the heat equation with $\nabla u\cdot\nu=0$ on the boundary and $u(0)=u_0$. It is $u(t)=\sum_ke^{-\mu_kt}\langle u_0,\psi_k\rangle\,\psi_k$.
@@ -403,4 +403,4 @@ Kotschwar writes that the technique with the energy quotient and logarithmic con
 
 % formalisation-note
 
-Existence, uniqueness, and the energy identity for weak solutions with the boundary values zero are formalised in Tau Ceti (by the Tau Ceti contributors), for uniformly elliptic operators with coefficients that depend on $x$ and $t$, in the file \texttt{DirichletProblem.lean} of the folder \texttt{TauCeti/Analysis/PDE/Parabolic}. The expansion in eigenfunctions is in \texttt{Semigroup.lean} in the same folder. The maximum principle is in \texttt{MaximumPrinciple/Parabolic/WeakSolution.lean} in \texttt{TauCeti/Analysis/PDE}. The heat kernel of a bounded set, the smoothness of the solutions, and backward uniqueness were not found in Tau Ceti or Mathlib at the commits linked here.
+Existence, uniqueness, and the energy identity for weak solutions with the boundary values zero are formalised in Tau Ceti (by the Tau Ceti contributors), for uniformly elliptic operators with coefficients that depend on $x$ and $t$, in the file \texttt{DirichletProblem.lean} of the folder \texttt{TauCeti/Analysis/PDE/Parabolic}. The expansion in eigenfunctions is in \texttt{Semigroup.lean} in the same folder, and the one for an interval is in \texttt{SineSeries.lean}. Theorems on evolution equations in abstract Hilbert spaces, which apply to the insulated boundary too, are in \texttt{SolutionOperator.lean}, \texttt{Autonomous.lean}, and \texttt{TimeRegularity.lean} there. The maximum principle is in \texttt{MaximumPrinciple/Parabolic/WeakSolution.lean} in \texttt{TauCeti/Analysis/PDE}. The heat kernel of a bounded set, the smoothness of the solutions, and backward uniqueness were not found in Tau Ceti or Mathlib at the commits linked here.

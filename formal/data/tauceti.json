@@ -7985,6 +7985,14 @@
    "start": 235,
    "kind": "theorem"
   },
+  "IsCoercive.exists_hasWeakLineDerivOn_gelfandDual_ae_eq_realOperator_expShift_formSemigroup": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/Autonomous.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.Autonomous",
+   "line": 168,
+   "end": 202,
+   "start": 157,
+   "kind": "theorem"
+  },
   "IsCoercive.formGenerator": {
    "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
    "module": "TauCeti.Analysis.Semigroups.Generation.Form",
@@ -8009,6 +8017,38 @@
    "start": 125,
    "kind": "theorem"
   },
+  "IsCoercive.hasSum_formSemigroup_apply": {
+   "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
+   "module": "TauCeti.Analysis.Semigroups.Generation.Form",
+   "line": 314,
+   "end": 319,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "IsCoercive.hasSum_inner_smul": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion",
+   "line": 152,
+   "end": 156,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "IsCoercive.hasSum_mul_inner_mul_inner": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion",
+   "line": 160,
+   "end": 167,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "IsCoercive.hasSum_mul_inner_sq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion",
+   "line": 171,
+   "end": 172,
+   "start": 169,
+   "kind": "theorem"
+  },
   "IsCoercive.isMDissipative_formGenerator": {
    "file": "TauCeti/Analysis/Semigroups/Generation/Form.lean",
    "module": "TauCeti.Analysis.Semigroups.Generation.Form",
@@ -8023,6 +8063,14 @@
    "line": 174,
    "end": 183,
    "start": 171,
+   "kind": "theorem"
+  },
+  "IsCoercive.mem_range_iff_summable_mul_inner_sq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/EigenExpansion.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion",
+   "line": 135,
+   "end": 142,
+   "start": 133,
    "kind": "theorem"
   },
   "IsCompact.exists_mapClusterPt_of_comp": {
@@ -18900,6 +18948,30 @@
    "start": 145,
    "kind": "theorem"
   },
+  "TauCeti.CompactFormPair.eigenvalue_eq_iSup_iInf_rayleigh": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Interlacing",
+   "line": 135,
+   "end": 168,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.CompactFormPair.isLeast_rayleigh_inclusion_mem_orthogonal_span": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Interlacing.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Interlacing",
+   "line": 104,
+   "end": 127,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.CompactFormPair.mem_formEigenspace_iff_of_isMinOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Form/Kernel.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Form.Kernel",
+   "line": 357,
+   "end": 381,
+   "start": 353,
+   "kind": "theorem"
+  },
   "TauCeti.CompletedProjectiveTensor": {
    "file": "TauCeti/Analysis/Normed/Module/TensorProduct/Completion.lean",
    "module": "TauCeti.Analysis.Normed.Module.TensorProduct.Completion",
@@ -19683,6 +19755,14 @@
    "end": 75,
    "start": 72,
    "kind": "abbrev"
+  },
+  "TauCeti.EvolutionSpace.existsUnique_ae_timeDeriv_add_eq": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/SolutionOperator.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.SolutionOperator",
+   "line": 223,
+   "end": 252,
+   "start": 217,
+   "kind": "theorem"
   },
   "TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff": {
    "file": "TauCeti/Analysis/PDE/Parabolic/InitialValue.lean",
@@ -23988,6 +24068,14 @@
    "start": 324,
    "kind": "theorem"
   },
+  "TauCeti.HasWeakLineDerivOn.exists_memLp_hasWeakLineDerivOn_of_gelfandDual_of_symm": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/TimeRegularity.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.TimeRegularity",
+   "line": 380,
+   "end": 428,
+   "start": 367,
+   "kind": "theorem"
+  },
   "TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul": {
    "file": "TauCeti/Analysis/Sobolev/Leibniz.lean",
    "module": "TauCeti.Analysis.Sobolev.Leibniz",
@@ -24012,6 +24100,14 @@
    "start": 613,
    "kind": "theorem"
   },
+  "TauCeti.HasWeakLineDerivOn.norm_sq_add_mul_integral_le_of_gelfandDual": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/EnergyEstimate/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.EnergyEstimate.Basic",
+   "line": 176,
+   "end": 235,
+   "start": 166,
+   "kind": "theorem"
+  },
   "TauCeti.HasWeakLineDerivOn.norm_sq_le_of_gelfandDual": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/GelfandTriple.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple",
@@ -24026,6 +24122,14 @@
    "line": 592,
    "end": 611,
    "start": 588,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakLineDerivOn.tendsto_integral_norm_sub_sq_and_tendstoUniformlyOn_of_galerkin_eigenbasis": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/Galerkin/Eigenbasis.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.Galerkin.Eigenbasis",
+   "line": 113,
+   "end": 159,
+   "start": 100,
    "kind": "theorem"
   },
   "TauCeti.HolderSpace.nnHolderNorm_le_interpolate": {
@@ -26092,6 +26196,22 @@
    "start": 376,
    "kind": "theorem"
   },
+  "TauCeti.Manifold.heat_supersolution_eq_zero_of_zero_at_later_time": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple/Strong/Parabolic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Strong.Parabolic",
+   "line": 452,
+   "end": 476,
+   "start": 451,
+   "kind": "theorem"
+  },
+  "TauCeti.Manifold.heat_supersolution_positive_at_later_time": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple/Strong/Parabolic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Strong.Parabolic",
+   "line": 434,
+   "end": 447,
+   "start": 431,
+   "kind": "theorem"
+  },
   "TauCeti.Manifold.integral_divergence_eq_zero": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic",
@@ -26146,6 +26266,14 @@
    "line": 129,
    "end": 133,
    "start": 127,
+   "kind": "theorem"
+  },
+  "TauCeti.Manifold.le_of_deriv_sub_laplaceBeltrami_sub_mvfderiv_sub_le_of_lipschitzOnWith_of_le_parabolicBoundary": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple/Parabolic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Parabolic",
+   "line": 168,
+   "end": 207,
+   "start": 160,
    "kind": "theorem"
   },
   "TauCeti.Manifold.le_of_le_laplaceBeltrami_of_laplaceBeltrami_le": {
@@ -27300,6 +27428,14 @@
    "start": 91,
    "kind": "def"
   },
+  "TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_lt_add_of_isCompact_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Strong.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Strong",
+   "line": 346,
+   "end": 375,
+   "start": 340,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_lowerOrder": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Strong.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Strong",
@@ -27378,6 +27514,14 @@
    "line": 85,
    "end": 138,
    "start": 73,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.exists_contDiffOn_ae_eq_of_energyFormH1_eq_mul_inner": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Smooth.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Smooth",
+   "line": 151,
+   "end": 171,
+   "start": 141,
    "kind": "theorem"
   },
   "TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_and_norm_le_of_locallyLipschitz_fderiv_graph": {
@@ -27644,6 +27788,14 @@
    "start": 452,
    "kind": "theorem"
   },
+  "TauCeti.PDE.ae_eq_zero_of_forall_setIntegral_mul_boxSineMode_eq_zero": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Box",
+   "line": 385,
+   "end": 414,
+   "start": 382,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.ae_le_of_hasWeakLineDerivOn_gelfandDual_energyFormH1": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/WeakSolution.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WeakSolution",
@@ -27690,6 +27842,22 @@
    "line": 301,
    "end": 323,
    "start": 297,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.boxSineMode_eq_zero_of_mem_frontier": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Box",
+   "line": 245,
+   "end": 254,
+   "start": 244,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.contDiff_boxSineMode": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Box",
+   "line": 237,
+   "end": 242,
+   "start": 236,
    "kind": "theorem"
   },
   "TauCeti.PDE.continuousOn_preciseRepresentative_drift": {
@@ -28492,6 +28660,14 @@
    "start": 89,
    "kind": "theorem"
   },
+  "TauCeti.PDE.exists_value_ae_eq_and_energyFormH1_eq_of_laplacian_eq": {
+   "file": "TauCeti/Analysis/PDE/ClassicalSolution.lean",
+   "module": "TauCeti.Analysis.PDE.ClassicalSolution",
+   "line": 287,
+   "end": 314,
+   "start": 283,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.exists_value_ae_eq_cos_and_energyFormH1_eq": {
    "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
    "module": "TauCeti.Analysis.PDE.Spectrum.Interval.Basic",
@@ -28532,6 +28708,14 @@
    "start": 523,
    "kind": "theorem"
   },
+  "TauCeti.PDE.finiteDimensional_eigenspace_dirichletSolutionOperator": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Basic",
+   "line": 578,
+   "end": 586,
+   "start": 577,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.finiteDimensional_ker_energyFormH1L0_of_garding": {
    "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
    "module": "TauCeti.Analysis.PDE.FredholmAlternative",
@@ -28546,6 +28730,14 @@
    "line": 662,
    "end": 678,
    "start": 653,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.finrank_eigenspace_mixedSolutionOperator_laplacian_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Mixed/Multiplicity.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Mixed.Multiplicity",
+   "line": 110,
+   "end": 121,
+   "start": 107,
    "kind": "theorem"
   },
   "TauCeti.PDE.finrank_ker_flip_energyFormH1L0_eq_of_garding": {
@@ -28684,6 +28876,14 @@
    "start": 91,
    "kind": "theorem"
   },
+  "TauCeti.PDE.inner_sineHilbertBasis_eq_exp_mul_of_hasWeakLineDerivOn_gelfandDual": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/SineSeries.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.SineSeries",
+   "line": 75,
+   "end": 96,
+   "start": 69,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.isCompactOperator_dirichletSolutionOperator": {
    "file": "TauCeti/Analysis/PDE/Spectrum/Basic.lean",
    "module": "TauCeti.Analysis.PDE.Spectrum.Basic",
@@ -28748,6 +28948,14 @@
    "start": 930,
    "kind": "theorem"
   },
+  "TauCeti.PDE.isLeast_rayleigh_meanZero_mixedEigenvalue_one": {
+   "file": "TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.SecondEigenvalue",
+   "line": 348,
+   "end": 355,
+   "start": 343,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.isMinOn_iff_mixedSolutionL_eq": {
    "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
    "module": "TauCeti.Analysis.PDE.MixedProblem",
@@ -28794,6 +29002,14 @@
    "line": 136,
    "end": 142,
    "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.laplacian_boxSineMode": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Box",
+   "line": 257,
+   "end": 294,
+   "start": 256,
    "kind": "theorem"
   },
   "TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow": {
@@ -28860,12 +29076,28 @@
    "start": 189,
    "kind": "theorem"
   },
+  "TauCeti.PDE.le_of_deriv_sub_iteratedDeriv_two_le_of_sub_le_mul_exp": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/Tychonoff.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Tychonoff",
+   "line": 265,
+   "end": 283,
+   "start": 261,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.le_of_deriv_sub_sum_mul_fderiv_fderiv_add_fderiv_add_mul_le_of_le_parabolicBoundary": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/NonDivergence.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.NonDivergence",
    "line": 317,
    "end": 363,
    "start": 311,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_of_hasWeakLineDerivOn_gelfandDual_energyFormH1": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/WeakSolution.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WeakSolution",
+   "line": 226,
+   "end": 270,
+   "start": 216,
    "kind": "theorem"
   },
   "TauCeti.PDE.le_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_le_frontier_of_norm_le_mul": {
@@ -29020,14 +29252,6 @@
    "start": 234,
    "kind": "theorem"
   },
-  "TauCeti.PDE.nonpos_of_deriv_le_iteratedDeriv_two_of_le_mul_exp": {
-   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Parabolic/Tychonoff.lean",
-   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Tychonoff",
-   "line": 214,
-   "end": 259,
-   "start": 210,
-   "kind": "theorem"
-  },
   "TauCeti.PDE.norm_mixedSolutionL_sub_le": {
    "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
    "module": "TauCeti.Analysis.PDE.MixedProblem",
@@ -29074,6 +29298,14 @@
    "line": 208,
    "end": 224,
    "start": 197,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.not_exists_forall_norm_le_mul_norm_of_sub_energyFormH1_eq_zero_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/SeparatedSolution.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.SeparatedSolution",
+   "line": 332,
+   "end": 348,
+   "start": 325,
    "kind": "theorem"
   },
   "TauCeti.PDE.not_exists_forall_setIntegral_gradient_mul_gradient_eq_Ioo_zero_one": {
@@ -29188,6 +29420,14 @@
    "start": 340,
    "kind": "theorem"
   },
+  "TauCeti.PDE.setIntegral_boxSineMode_mul_boxSineMode_eq_zero": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Box.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Box",
+   "line": 566,
+   "end": 584,
+   "start": 561,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.setIntegral_norm_gradient_sq_le_add_of_frozen": {
    "file": "TauCeti/Analysis/PDE/Regularity/ConstantCoefficientDecay.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.ConstantCoefficientDecay",
@@ -29210,6 +29450,14 @@
    "line": 125,
    "end": 154,
    "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.sineHilbertBasis_ae_eq": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Interval/SineBasis.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Interval.SineBasis",
+   "line": 138,
+   "end": 146,
+   "start": 136,
    "kind": "theorem"
   },
   "TauCeti.PDE.slitSolution": {
@@ -29260,6 +29508,14 @@
    "start": 80,
    "kind": "theorem"
   },
+  "TauCeti.PDE.value_nonpos_of_energyFormH1_nonpos": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Weak.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Weak",
+   "line": 143,
+   "end": 166,
+   "start": 140,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.volume_ball_le_setLIntegral_upperContactSet_of_wkpLoc": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev",
@@ -29282,6 +29538,22 @@
    "line": 179,
    "end": 187,
    "start": 176,
+   "kind": "theorem"
+  },
+  "TauCeti.ParabolicC2HolderSpace.euclideanCauchySolutionBUC_apply_slabMk_zero": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/Holder/UniformlyContinuousData.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.Holder.UniformlyContinuousData",
+   "line": 448,
+   "end": 460,
+   "start": 446,
+   "kind": "theorem"
+  },
+  "TauCeti.ParabolicC2HolderSpace.euclideanParabolicOperatorL_euclideanCauchySolutionBUCRestrictL": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/Holder/UniformlyContinuousData.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.Holder.UniformlyContinuousData",
+   "line": 832,
+   "end": 863,
+   "start": 829,
    "kind": "theorem"
   },
   "TauCeti.PiTensorProduct.ext_tprod_tmul_tprod": {
@@ -36436,6 +36708,14 @@
    "start": 536,
    "kind": "theorem"
   },
+  "TauCeti.coeFn_fourier_heatSemigroup": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/Fourier.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.Fourier",
+   "line": 96,
+   "end": 105,
+   "start": 94,
+   "kind": "theorem"
+  },
   "TauCeti.coeFn_integralOperatorL2": {
    "file": "TauCeti/MeasureTheory/Function/Lp/Operator/Integral/L2.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2",
@@ -36714,6 +36994,14 @@
    "line": 222,
    "end": 228,
    "start": 219,
+   "kind": "theorem"
+  },
+  "TauCeti.continuous_heatCauchyPotential": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/CauchyPotential.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.CauchyPotential",
+   "line": 376,
+   "end": 385,
+   "start": 374,
    "kind": "theorem"
   },
   "TauCeti.continuous_modularCharacter": {
@@ -37116,20 +37404,20 @@
    "start": 58,
    "kind": "def"
   },
+  "TauCeti.eLpNorm_heatKernel_convolution_le": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/OffDiagonal.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.OffDiagonal",
+   "line": 68,
+   "end": 78,
+   "start": 65,
+   "kind": "theorem"
+  },
   "TauCeti.eLpNorm_heatKernel_le": {
    "file": "TauCeti/Analysis/PDE/HeatKernel/Basic.lean",
    "module": "TauCeti.Analysis.PDE.HeatKernel.Basic",
    "line": 307,
    "end": 353,
    "start": 305,
-   "kind": "theorem"
-  },
-  "TauCeti.eLpNorm_heatSemigroup_top_le": {
-   "file": "TauCeti/Analysis/PDE/HeatKernel/Smoothing.lean",
-   "module": "TauCeti.Analysis.PDE.HeatKernel.Smoothing",
-   "line": 133,
-   "end": 143,
-   "start": 131,
    "kind": "theorem"
   },
   "TauCeti.eLpNorm_hilbertSchmidtNorm_le_of_hasWeakFDerivOn_heatSemigroup": {
@@ -37506,6 +37794,14 @@
    "line": 130,
    "end": 148,
    "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_eLpNorm_iteratedFDeriv_heatKernel_convolution_le": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/Smoothing.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.Smoothing",
+   "line": 180,
+   "end": 191,
+   "start": 176,
    "kind": "theorem"
   },
   "TauCeti.exists_eLpNorm_iteratedFDeriv_le_of_ae_eq_heatSemigroup_of_le": {
@@ -38868,6 +39164,14 @@
    "start": 127,
    "kind": "lemma"
   },
+  "TauCeti.hasFDerivAt_heatKernel_convolution_uncurry": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/HeatEquation.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.HeatEquation",
+   "line": 602,
+   "end": 623,
+   "start": 599,
+   "kind": "theorem"
+  },
   "TauCeti.hasGeometricStructure_iff_exists_isQuotientCoveringMap": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/GeometricStructure/UniversalCover.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.GeometricStructure.UniversalCover",
@@ -39139,6 +39443,14 @@
    "end": 121,
    "start": 118,
    "kind": "def"
+  },
+  "TauCeti.heatInitialDataL_heatSolutionL": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/Holder/HeatEquation.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.Holder.HeatEquation",
+   "line": 108,
+   "end": 123,
+   "start": 105,
+   "kind": "theorem"
   },
   "TauCeti.heatKernel": {
    "file": "TauCeti/Analysis/PDE/HeatKernel/Basic.lean",
@@ -39413,6 +39725,14 @@
    "line": 138,
    "end": 141,
    "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.integrable_heatKernel_sub": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/GaussWeierstrass.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.GaussWeierstrass",
+   "line": 135,
+   "end": 142,
+   "start": 133,
    "kind": "theorem"
   },
   "TauCeti.integralClosure.henselianLocalRing": {
@@ -40623,6 +40943,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "TauCeti.iteratedFDeriv_heatKernel_eq_rpow_smul": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/Derivatives.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.Derivatives",
+   "line": 108,
+   "end": 124,
+   "start": 105,
+   "kind": "theorem"
+  },
   "TauCeti.jacobiChar": {
    "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
    "module": "TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.Char",
@@ -40975,6 +41303,14 @@
    "start": 67,
    "kind": "theorem"
   },
+  "TauCeti.lintegral_eHomogeneousSobolevNorm_heatSemigroup_sq_eq": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/HomogeneousSobolev.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.HomogeneousSobolev",
+   "line": 182,
+   "end": 193,
+   "start": 178,
+   "kind": "theorem"
+  },
   "TauCeti.lintegral_eLpNorm_hilbertSchmidtNorm_sq_eq_of_hasWeakFDerivOn_heatSemigroup": {
    "file": "TauCeti/Analysis/PDE/HeatKernel/GradientEnergy.lean",
    "module": "TauCeti.Analysis.PDE.HeatKernel.GradientEnergy",
@@ -41117,6 +41453,14 @@
    "line": 237,
    "end": 268,
    "start": 234,
+   "kind": "theorem"
+  },
+  "TauCeti.memLp_iteratedFDeriv_heatKernel": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/Bounds.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.Bounds",
+   "line": 393,
+   "end": 399,
+   "start": 391,
    "kind": "theorem"
   },
   "TauCeti.mem_absolutelySummingOperators_one_iff": {
@@ -41773,6 +42117,14 @@
    "line": 185,
    "end": 196,
    "start": 183,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_heatKernel_convolution_le": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/ApproximateIdentity.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity",
+   "line": 116,
+   "end": 121,
+   "start": 114,
    "kind": "theorem"
   },
   "TauCeti.norm_heatSemigroup_of_nonneg": {
@@ -43493,6 +43845,14 @@
    "line": 65,
    "end": 96,
    "start": 62,
+   "kind": "theorem"
+  },
+  "TauCeti.tendstoUniformly_heatKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/HeatKernel/ApproximateIdentity.lean",
+   "module": "TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity",
+   "line": 190,
+   "end": 207,
+   "start": 188,
    "kind": "theorem"
   },
   "TauCeti.tendsto_atTop_of_monotone_of_not_bddAbove": {
