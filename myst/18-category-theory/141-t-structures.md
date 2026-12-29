@@ -204,4 +204,4 @@ Parra and Vitória describe the t-structure of a torsion theory (Section 5.1 of 
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises t-structures in the directory `Mathlib/CategoryTheory/Triangulated/TStructure`. The structure is defined with two families of subcategories that are indexed by the integers. The truncation functors in Mathlib are $\tau^{<n}$ and $\tau^{\ge n}$. The links do not cover {prf:ref}`thm-t-structure-of-a-torsion-theory` and part (2) of {prf:ref}`ex-t-structures`.
+In Mathlib, Joël Riou formalises t-structures in the directory `Mathlib/CategoryTheory/Triangulated/TStructure`. The structure is defined with two families of subcategories that are indexed by the integers. The truncation functors in Mathlib are $\tau^{<n}$ and $\tau^{\ge n}$. The subcategories $\mathcal C^+$, $\mathcal C^-$, and $\mathcal C^b$ are triangulated by instances without names in `TruncLTGE.lean`. The links do not cover {prf:ref}`prop-bounded-objects-of-a-t-structure`, {prf:ref}`thm-t-structure-of-a-torsion-theory`, and part (2) of {prf:ref}`ex-t-structures`.
