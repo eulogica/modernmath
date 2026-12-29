@@ -357,5 +357,6 @@ Watrous {cite:p}`Watrous2018`, and Wilde {cite:p}`Wilde2013` treat the same subj
 Tau Ceti, by the Tau Ceti contributors, defines the two partial traces of matrices and proves their rules in the file
 `TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean`. The results on purifications correspond to results on the factorisations $A^*A$ of a positive semidefinite
 matrix, in `TauCeti/Analysis/Matrix/GramFactorization.lean` and `TauCeti/Analysis/Matrix/GramFactorization/Uniqueness.lean`. That $AB$ and $BA$ have the same
-eigenvalues different from $0$ is in Mathlib, in `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, by Kim Morrison. Reduced states, and the theorem that there is no
-signalling, were not found in either library.
+eigenvalues different from $0$ is in Mathlib, in `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, by Kim Morrison. The file
+`TauCeti/Analysis/Matrix/Entropy.lean` of Tau Ceti proves that the von Neumann entropy of a density matrix is at most the sum of the entropies of its
+two partial traces, the reduced states. The theorem that there is no signalling was not found in either library.
