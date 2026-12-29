@@ -216,6 +216,7 @@ stem	primary	secondary	note
 12-field-theory/11-non-archimedean-absolute-values	12J05	12J10 12J25	complete fields and locally compact fields with a non-Archimedean absolute value (12J10, 12J25)
 12-field-theory/12-p-adic-numbers	12J25	11S80	arithmetic of the field of p-adic numbers (11S80)
 12-field-theory/13-henselian-rings	12J10	13J15 11S05 12J25	Henselian local rings (13J15); equations over the p-adic numbers (11S05)
+12-field-theory/14-transcendence-degree	12F20		
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/16-graded-rings-and-modules	13A02	13A30 13E05	Rees algebras and associated graded rings (13A30); Noetherian graded rings (13E05)
