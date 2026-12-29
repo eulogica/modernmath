@@ -149,7 +149,7 @@ TOPIC = {
     "54Exx": "math.GN", "54Fxx": "math.GN", "54Gxx": "math.GN", "54Hxx": "math.GN",
     "55Mxx": "math.AT", "55Nxx": "math.AT", "55Pxx": "math.AT", "55Qxx": "math.AT", "55Rxx": "math.AT", "55Uxx": "math.AT",
     "57Kxx": "math.GT", "57Mxx": "math.GT", "57Nxx": "math.GT", "57Qxx": "math.GT",
-    "58Axx": "math.DG",
+    "58Axx": "math.DG", "58Cxx": "math.DG",
     "60Axx": "math.PR", "60Bxx": "math.PR", "60Exx": "math.PR",
     "60Fxx": "math.PR", "60Gxx": "math.PR", "60Jxx": "math.PR",
     "62Cxx": "math.ST",

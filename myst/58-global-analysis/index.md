@@ -19,8 +19,9 @@ in it. Permanent tags assigned in this area begin with ZC.
   differentiability, and geometric structures, quantum groups, and noncommutative
   geometry.
 * [58Cxx Calculus on manifolds; nonlinear operators](https://modernmath.com/msc/58Cxx/):
-  mappings between manifolds, implicit function theorems, fixed-point theorems,
-  integration, spectral theory, and supermanifolds.
+  submersions and the constant rank theorem, and further mappings between manifolds,
+  implicit function theorems, fixed-point theorems, integration, spectral theory, and
+  supermanifolds.
 * [58Dxx Spaces and manifolds of mappings (including nonlinear versions of 46Exx)](https://modernmath.com/msc/58Dxx/):
   groups of diffeomorphisms, embeddings and immersions, manifolds of metrics, measures
   on spaces of maps, evolution equations, and moduli problems.

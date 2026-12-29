@@ -72911,6 +72911,30 @@
    "start": 67,
    "kind": "structure"
   },
+  "Manifold.IsSubmersion": {
+   "file": "Mathlib/Geometry/Manifold/Submersion.lean",
+   "module": "Mathlib.Geometry.Manifold.Submersion",
+   "line": 554,
+   "end": 556,
+   "start": 542,
+   "kind": "def"
+  },
+  "Manifold.IsSubmersion.prodMap": {
+   "file": "Mathlib/Geometry/Manifold/Submersion.lean",
+   "module": "Mathlib.Geometry.Manifold.Submersion",
+   "line": 644,
+   "end": 649,
+   "start": 642,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersionAt": {
+   "file": "Mathlib/Geometry/Manifold/Submersion.lean",
+   "module": "Mathlib.Geometry.Manifold.Submersion",
+   "line": 172,
+   "end": 174,
+   "start": 160,
+   "kind": "def"
+  },
   "Manifold.metrizableSpace": {
    "file": "Mathlib/Geometry/Manifold/Metrizable.lean",
    "module": "Mathlib.Geometry.Manifold.Metrizable",

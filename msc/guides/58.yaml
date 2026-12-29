@@ -52,15 +52,20 @@
       geometric structures, quantum groups, and noncommutative geometry.
 58Cxx:
   title: Calculus on manifolds; nonlinear operators
-  topics: MSC2020 subjects
+  topics: submersions and the constant rank theorem
   description: >-
-    Calculus on manifolds; nonlinear operators: the sub-area 58Cxx of MSC2020 and its
-    subjects.
+    Calculus on manifolds: submersions, local sections, the constant rank theorem, and smooth
+    maps on quotients.
   about:
     - >-
-      This sub-area is for calculus on manifolds: mappings between manifolds, implicit
-      function theorems, fixed-point theorems, integration, spectral theory, and
-      supermanifolds.
+      In suitable charts, a smooth map whose derivatives have the same rank at all points is a
+      linear map. The page on
+      [submersions and the constant rank theorem](58-global-analysis/06-submersions-and-constant-rank)
+      proves this. It also shows that a submersion has smooth local sections, and that a
+      surjective submersion determines the smooth structure of its target.
+    - >-
+      This sub-area is also for implicit function theorems, fixed-point theorems, integration,
+      and spectral theory on manifolds, and for supermanifolds.
 58Dxx:
   title: Spaces and manifolds of mappings (including nonlinear versions of 46Exx)
   topics: MSC2020 subjects

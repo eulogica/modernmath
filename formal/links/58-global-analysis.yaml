@@ -953,3 +953,125 @@ ex:vector-fields:
       that are not complete, and the flow exp(tA)x for a general A, are not in these
       declarations.
     checked: 2026-12-25
+
+def:rank-regular-points:
+  - decl: [Manifold.IsSubmersionAt, Manifold.IsSubmersion]
+    match: partial
+    note: >-
+      Submersions of class C^n between manifolds over a nontrivially normed field. They are
+      defined by the local form of cor:local-form-submersion(c), with an unspecified
+      complement, and not by the derivative. For manifolds of finite dimension without
+      boundary the two definitions agree by that corollary. The rank of a map, regular
+      points, and regular values were not found in Mathlib at this commit.
+    checked: 2026-12-29
+  - decl: [TauCeti.mfderivRank, TauCeti.IsRegularPoint, TauCeti.IsRegularValue]
+    source: tauceti
+    match: definition
+    note: >-
+      The rank is the dimension of the image of the derivative, a point is regular if the
+      derivative there is surjective, and a value is regular if all points of its fibre are.
+      The definitions are for arbitrary maps: where the map is not differentiable, the
+      derivative is 0.
+    checked: 2026-12-29
+
+prop:rank-semicontinuous:
+  - decl: [TauCeti.isOpen_setOf_le_mfderivRank, TauCeti.isRegularPoint_iff_mfderivRank_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is (1), for maps of class C¹. The second says that the regular points are the
+      points at which the rank is the dimension of the target, so that (2) for regular points
+      follows from (1). Part (3) was not found.
+    checked: 2026-12-29
+
+thm:constant-rank:
+  - decl: ContMDiffOn.exists_openPartialHomeomorph_comp_eq_mfderiv_comp
+    source: tauceti
+    match: partial
+    note: >-
+      For a map of class C^n, n ≥ 1, between manifolds over ℝ or ℂ without boundary, where the
+      target may be modelled on a Banach space: if the rank near a point is at most the rank at
+      the point, there are charts centred at the point and at its image in which the map is its
+      derivative at the point. The normal form of the page follows by a choice of bases of the
+      model spaces, and the charts onto cubes by restriction. These two steps are not in the
+      declaration.
+    checked: 2026-12-29
+
+cor:local-form-submersion:
+  - decl: [ContMDiffOn.isSubmersionAtOfComplement_of_surjective_mfderiv, Manifold.IsSubmersionAtOfComplement.exists_domChart_of_codChart, Manifold.IsSubmersionAt.surjective_mfderiv]
+    source: tauceti
+    match: general
+    note: >-
+      For maps of class C^n, n ≥ 1, between manifolds of finite dimension over ℝ or ℂ, where
+      the source has no boundary (in the second also the target). The first says that (a)
+      implies (c), the second that (c) implies (b), and the third that (c) implies (a). The
+      projection is written as the first component of a linear isomorphism of the model
+      space of the source onto a product of the model space of the target and a complement.
+    checked: 2026-12-29
+
+thm:submersion-local-sections:
+  - decl: [Manifold.IsSubmersionAt.exists_contMDiffOn_section, Manifold.IsSubmersion.isOpenMap]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is one direction of (1): there is a local section of class C^n through a point
+      at which the map is a submersion. The second is the first claim of (2). The source has no
+      boundary, and no countable base is assumed. That a point on a local section is regular,
+      and (3), were not found.
+    checked: 2026-12-29
+  - decl: IsOpenMap.isQuotientMap
+    match: partial
+    note: >-
+      The second claim of (2): a continuous open surjective map is a quotient map.
+    checked: 2026-12-29
+
+thm:submersion-quotient:
+  - decl: [Manifold.IsSubmersion.contMDiff_comp_iff, Manifold.IsSubmersion.existsUnique_contMDiff_comp_eq, TauCeti.mfderivRank_comp_of_surjective]
+    source: tauceti
+    match: general
+    note: >-
+      For surjective submersions of class C^n between manifolds over a nontrivially normed
+      field, whose source has no boundary, and maps of class C^m with m ≤ n. The first is (1).
+      The second is the existence, the uniqueness, and the smoothness of g in (2). The third
+      says that the ranks of g ∘ π at p and of g at π(p) are equal if the derivative of π at p
+      is surjective.
+    checked: 2026-12-29
+
+cor:submersion-quotient-unique:
+  - decl: [Manifold.IsSubmersion.exists_diffeomorph_comp_eq, ChartedSpace.exists_diffeomorph_apply_eq_self_of_isSubmersion]
+    source: tauceti
+    match: general
+    note: >-
+      The two parts, for submersions of class C^n between manifolds over a nontrivially normed
+      field, whose source has no boundary. In (1) the uniqueness of g is not stated. It holds
+      because the first map is surjective. In (2) the identity is a diffeomorphism between any
+      two topologies and atlases on the set for which the map is a submersion.
+    checked: 2026-12-29
+
+prop:submersion-operations:
+  - decl: Manifold.IsSubmersion.prodMap
+    match: partial
+    note: >-
+      Part (2), for submersions of class C^n between manifolds over a nontrivially normed field.
+    checked: 2026-12-29
+  - decl: [Manifold.IsSubmersion.comp, Manifold.IsSubmersion.of_comp, TauCeti.ManifoldTotalSpace.isSubmersion_proj]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1), for manifolds of finite dimension over ℝ or ℂ without boundary. The
+      third is (3) for the projection of a fibre bundle of class C^n whose total space has the
+      smooth structure given by the trivialisations.
+    checked: 2026-12-29
+
+ex:submersions:
+  - decl: [Manifold.isSubmersion_fst, Bundle.isSubmersion_proj, TauCeti.ComplexProjectiveSpace.isSubmersion_mk]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the projection of a product onto its first factor in (1). The second is the
+      projection of a smooth vector bundle, which contains the case of the tangent bundle. The
+      third says that the projection of the sphere of dimension 2n + 1 onto the complex
+      projective space of dimension n is a submersion. For n = 1 this is the map of (4) up to a
+      diffeomorphism of the target with the sphere of dimension 2. The other examples are not in
+      these declarations.
+    checked: 2026-12-29

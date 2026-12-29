@@ -742,6 +742,14 @@
    "start": 531,
    "kind": "theorem"
   },
+  "Bundle.isSubmersion_proj": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/Submersion.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.Submersion",
+   "line": 174,
+   "end": 175,
+   "start": 173,
+   "kind": "theorem"
+  },
   "CFC.continuousOn_rpow_prod": {
    "file": "TauCeti/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog.lean",
    "module": "TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog",
@@ -1732,6 +1740,14 @@
    "line": 452,
    "end": 453,
    "start": 450,
+   "kind": "theorem"
+  },
+  "ChartedSpace.exists_diffeomorph_apply_eq_self_of_isSubmersion": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Diffeomorph.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Diffeomorph",
+   "line": 122,
+   "end": 128,
+   "start": 119,
    "kind": "theorem"
   },
   "ChartedSpace.sigma": {
@@ -2990,12 +3006,28 @@
    "start": 191,
    "kind": "theorem"
   },
+  "ContMDiffOn.exists_openPartialHomeomorph_comp_eq_mfderiv_comp": {
+   "file": "TauCeti/Geometry/Manifold/ConstantRank/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.ConstantRank.Basic",
+   "line": 228,
+   "end": 244,
+   "start": 224,
+   "kind": "theorem"
+  },
   "ContMDiffOn.isImmersionAt_iff_injective_mfderiv": {
    "file": "TauCeti/Geometry/Manifold/Immersion/Differential.lean",
    "module": "TauCeti.Geometry.Manifold.Immersion.Differential",
    "line": 271,
    "end": 280,
    "start": 268,
+   "kind": "theorem"
+  },
+  "ContMDiffOn.isSubmersionAtOfComplement_of_surjective_mfderiv": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Split.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Split",
+   "line": 285,
+   "end": 293,
+   "start": 282,
    "kind": "theorem"
   },
   "ContMDiffSection.exists_apply_eq_isCompact_tsupport_subset": {
@@ -10071,6 +10103,86 @@
    "line": 354,
    "end": 358,
    "start": 352,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersion.comp": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Split.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Split",
+   "line": 370,
+   "end": 378,
+   "start": 367,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersion.contMDiff_comp_iff": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Basic",
+   "line": 619,
+   "end": 623,
+   "start": 617,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersion.existsUnique_contMDiff_comp_eq": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Basic",
+   "line": 628,
+   "end": 633,
+   "start": 625,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersion.exists_diffeomorph_comp_eq": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Diffeomorph.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Diffeomorph",
+   "line": 101,
+   "end": 112,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersion.isOpenMap": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Basic",
+   "line": 581,
+   "end": 585,
+   "start": 579,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersion.of_comp": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Split.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Split",
+   "line": 344,
+   "end": 355,
+   "start": 341,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersionAt.exists_contMDiffOn_section": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Basic",
+   "line": 552,
+   "end": 555,
+   "start": 549,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersionAt.surjective_mfderiv": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Basic",
+   "line": 431,
+   "end": 433,
+   "start": 430,
+   "kind": "theorem"
+  },
+  "Manifold.IsSubmersionAtOfComplement.exists_domChart_of_codChart": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Basic",
+   "line": 409,
+   "end": 426,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "Manifold.isSubmersion_fst": {
+   "file": "TauCeti/Geometry/Manifold/Submersion/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Submersion.Basic",
+   "line": 126,
+   "end": 128,
+   "start": 125,
    "kind": "theorem"
   },
   "Matrix.GeneralLinearGroup.commutator_eq_ker_det": {
@@ -18980,6 +19092,14 @@
    "start": 198,
    "kind": "theorem"
   },
+  "TauCeti.ComplexProjectiveSpace.isSubmersion_mk": {
+   "file": "TauCeti/Geometry/Manifold/Instances/ComplexProjectiveSpace/Hopf/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Basic",
+   "line": 155,
+   "end": 158,
+   "start": 153,
+   "kind": "theorem"
+  },
   "TauCeti.ConflationClass": {
    "file": "TauCeti/CategoryTheory/Exact/ExactStructure.lean",
    "module": "TauCeti.CategoryTheory.Exact.ExactStructure",
@@ -25500,6 +25620,22 @@
    "start": 168,
    "kind": "theorem"
   },
+  "TauCeti.IsRegularPoint": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue",
+   "line": 122,
+   "end": 123,
+   "start": 119,
+   "kind": "def"
+  },
+  "TauCeti.IsRegularValue": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue",
+   "line": 128,
+   "end": 129,
+   "start": 126,
+   "kind": "def"
+  },
   "TauCeti.IsRiemannianManifold.dist_eq_toReal_riemannianEDist": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Distance.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Distance",
@@ -26235,6 +26371,14 @@
    "end": 1179,
    "start": 1168,
    "kind": "def"
+  },
+  "TauCeti.ManifoldTotalSpace.isSubmersion_proj": {
+   "file": "TauCeti/Geometry/Manifold/FiberBundle/Submersion.lean",
+   "module": "TauCeti.Geometry.Manifold.FiberBundle.Submersion",
+   "line": 74,
+   "end": 77,
+   "start": 73,
+   "kind": "theorem"
   },
   "TauCeti.Matrix.ProjectiveSpecialLinearGroup.isSolvable_fin_two_iff": {
    "file": "TauCeti/LinearAlgebra/Matrix/SpecialLinearGroup/Solvable.lean",
@@ -39887,6 +40031,14 @@
    "start": 37,
    "kind": "instance"
   },
+  "TauCeti.isOpen_setOf_le_mfderivRank": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Rank.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Rank",
+   "line": 281,
+   "end": 284,
+   "start": 280,
+   "kind": "theorem"
+  },
   "TauCeti.isOpen_unitsPrincipal": {
    "file": "TauCeti/NumberTheory/Padics/PrincipalUnits.lean",
    "module": "TauCeti.NumberTheory.Padics.PrincipalUnits",
@@ -39997,6 +40149,14 @@
    "line": 415,
    "end": 426,
    "start": 413,
+   "kind": "theorem"
+  },
+  "TauCeti.isRegularPoint_iff_mfderivRank_eq": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Rank.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Rank",
+   "line": 133,
+   "end": 136,
+   "start": 130,
    "kind": "theorem"
   },
   "TauCeti.isSemisimpleRing_of_forall_isMaximal_projective_quotient": {
@@ -40877,6 +41037,22 @@
    "line": 58,
    "end": 70,
    "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.mfderivRank": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Rank.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Rank",
+   "line": 91,
+   "end": 92,
+   "start": 87,
+   "kind": "def"
+  },
+  "TauCeti.mfderivRank_comp_of_surjective": {
+   "file": "TauCeti/Geometry/Manifold/RegularValue/Rank.lean",
+   "module": "TauCeti.Geometry.Manifold.RegularValue.Rank",
+   "line": 168,
+   "end": 174,
+   "start": 166,
    "kind": "theorem"
   },
   "TauCeti.mfderiv_coe_circleRotationField": {
