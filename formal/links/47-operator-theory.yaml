@@ -2603,3 +2603,123 @@ ex:not-operator-monotone:
       × 2 matrices, although the square is operator convex. The other exponents,
       the exponential function, and the cube are not treated.
     checked: 2026-12-26
+
+# 18-parts-of-the-spectrum
+
+def:parts-of-the-spectrum:
+  - decl: [LinearPMap.pointSpectrum, LinearPMap.continuousSpectrum,
+      LinearPMap.residualSpectrum]
+    source: tauceti
+    match: definition
+    note: >-
+      For partially defined operators on a topological vector space. The point
+      spectrum is the set of the numbers λ for which λ - T is not injective, and
+      the other two sets are given by the density of the range as here.
+    checked: 2026-12-29
+
+def:approximate-point-spectrum:
+  - decl: ContinuousLinearMap.approximatePointSpectrum
+    source: tauceti
+    match: partial
+    note: >-
+      Only for bounded operators, and as the set of the λ for which λ - T is not
+      bounded below, the second condition of
+      Proposition~\ref{prop:decomposition-of-the-spectrum}(2). A compression
+      spectrum was not found.
+    checked: 2026-12-29
+
+prop:decomposition-of-the-spectrum:
+  - decl: [LinearPMap.IsClosed.spectrum_eq_union,
+      LinearPMap.disjoint_pointSpectrum_continuousSpectrum,
+      LinearPMap.disjoint_pointSpectrum_residualSpectrum,
+      LinearPMap.disjoint_continuousSpectrum_residualSpectrum,
+      LinearPMap.mem_continuousSpectrum_iff_not_isClosed_range]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for a closed partially defined operator on a Banach space.
+    checked: 2026-12-29
+  - decl: [ContinuousLinearMap.notMem_approximatePointSpectrum_iff,
+      ContinuousLinearMap.mem_approximatePointSpectrum_of_hasEigenvalue,
+      ContinuousLinearMap.approximatePointSpectrum_subset_spectrum]
+    source: tauceti
+    match: partial
+    note: >-
+      For bounded operators: part of (2), and the inclusions of the point
+      spectrum in the approximate point spectrum and of this set in the spectrum.
+    checked: 2026-12-29
+
+thm:boundary-of-the-spectrum:
+  - decl: [ContinuousLinearMap.isClosed_approximatePointSpectrum,
+      ContinuousLinearMap.frontier_spectrum_subset_approximatePointSpectrum]
+    source: tauceti
+    match: partial
+    note: >-
+      The approximate point spectrum is closed and contains the boundary of the
+      spectrum, for bounded operators on a real or complex Banach space.
+    checked: 2026-12-29
+
+prop:spectrum-of-the-adjoint:
+  - decl: ContinuousLinearMap.spectrum_precomp
+    source: tauceti
+    match: partial
+    note: >-
+      The equality σ(T') = σ(T) of part (1), for bounded operators.
+    checked: 2026-12-29
+  - decl: LinearPMap.conj_mem_pointSpectrum_adjoint_iff_not_denseRange
+    source: tauceti
+    match: partial
+    note: >-
+      The description of the eigenvalues of T* in part (2): the conjugate of λ is
+      an eigenvalue of T* if and only if the range of λ - T is not dense.
+    checked: 2026-12-29
+
+prop:spectrum-normal-operators:
+  - decl: IsStarNormal.notMem_spectrum_of_forall_mul_norm_le
+    source: tauceti
+    match: partial
+    note: >-
+      For a bounded normal operator T, a number λ for which λ - T is bounded below
+      does not belong to the spectrum.
+    checked: 2026-12-29
+  - decl: [IsSelfAdjoint.residualSpectrum_eq_empty,
+      IsSelfAdjoint.spectrum_eq_union,
+      IsSelfAdjoint.spectrum_subset_im_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For a densely defined self-adjoint operator, bounded or not: the spectrum
+      is real, and it is the union of the point spectrum and the continuous
+      spectrum.
+    checked: 2026-12-29
+
+thm:polynomials-parts-spectrum:
+  - decl: [spectrum.map_polynomial_aeval_of_nonempty,
+      Module.End.aeval_apply_of_hasEigenvector]
+    match: related
+    note: >-
+      The spectral mapping theorem for polynomials and the whole spectrum, and
+      the inclusion of p(σ_p(T)) in σ_p(p(T)) in the form of an equation for
+      eigenvectors. The theorem for the parts of the spectrum was not found.
+    checked: 2026-12-29
+
+ex:parts-spectrum-shifts:
+  - decl: [lp.rightShift, lp.leftShift,
+      lp.spectrum_leftShift_eq_spectrum_rightShift]
+    source: tauceti
+    match: related
+    note: >-
+      The two shifts on ℓ^p, and the equality of the spectra of the shifts for
+      conjugate exponents by duality. The spectra are not computed there.
+    checked: 2026-12-29
+
+ex:parts-spectrum-multiplication:
+  - decl: [MeasureTheory.Lp.spectrum_maximalMultiplication,
+      MeasureTheory.Lp.mem_resolventSet_maximalMultiplication_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The spectrum of the multiplication operator with its maximal domain is the
+      essential range, for a σ-finite measure and 1 ≤ p ≤ ∞. The parts of the
+      spectrum were not found.
+    checked: 2026-12-29

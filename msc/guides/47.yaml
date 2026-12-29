@@ -40,9 +40,12 @@
       [operator monotone](47-operator-theory/07-operator-monotone-functions) if, applied to
       self-adjoint operators, it preserves their order; not every increasing function does.
     - >-
-      This sub-area is also for the spectrum and the numerical range, invariant subspaces,
-      dilations, hypercyclic operators, scattering, perturbation theory, functional calculus,
-      and operator inequalities.
+      The spectrum of an operator has
+      [several parts](47-operator-theory/18-parts-of-the-spectrum): eigenvalues, approximate
+      eigenvalues, and numbers for which the range is not dense.
+    - >-
+      This sub-area is also for the numerical range, invariant subspaces, dilations,
+      hypercyclic operators, scattering, perturbation theory, and operator inequalities.
 47Bxx:
   title: Special classes of linear operators
   topics: compact, Hilbert–Schmidt, and trace-class operators
