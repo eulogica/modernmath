@@ -409,7 +409,7 @@ intersection of closed sets with hypersurfaces is a part of Theorem 2* in Sectio
 chapter of Mumford's lectures (Chapter I, Section 7 of {cite}`Mumford1999`), which also gives the
 dimension, and an exercise of Hartshorne (Exercise I.3.7 of {cite}`Hartshorne1977`). In
 Shafarevich's book the dimension of a projective variety is described by the linear subspaces that
-do not meet it, and it is deduced that any two curves in the projective plane meet (Chapter 1,
+do not meet it, and it is proved there that any two curves in the projective plane meet (Chapter 1,
 Section 6.2, p. 71 of {cite}`Shafarevich2013One`).
 
 The rigidity lemma and its consequences for abelian varieties are given as here by Vakil (Section
