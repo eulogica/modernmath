@@ -347,9 +347,9 @@ ex:cardinal-b-splines:
       random variables that are uniformly distributed on (0, 1]; for k = 0 the values at 0 and 1
       are different. The first two declarations say that the distributions are convolution powers and
       have these densities. The third one is the last formula of the example, for k ≥ 1. The
-      others say that M_k is continuous for k ≥ 1, that its integral is 1, and that it is 0 outside
-      (0, k + 1). The recurrence, the derivatives, and the values at the integers are not among
-      the declarations.
+      others say that the integral of M_k is 1 and that, for k ≥ 1, M_k is continuous and is 0
+      outside (0, k + 1). The recurrence, the derivatives, and the values at the integers are not
+      among the declarations.
     checked: 2026-12-29
 
 # 06-spline-interpolation

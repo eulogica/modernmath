@@ -400,5 +400,7 @@ a book by Lyche and Mørken (Theorem 10.5 of {cite}`LycheMorken2026`); Powell ha
 
 The formalisation links on this page point to Mathlib and to the Tau Ceti library. Mathlib defines the number of sign changes of a finite list in `Mathlib/Data/List/SignVariations.lean` (by Tomaz Mascarenhas). The Tau Ceti library
 has the functions $M_k$ of {prf:ref}`ex-cardinal-b-splines` as densities of sums of independent random variables that are uniformly distributed on $(0,1]$, with their formula in terms of truncated powers, in
-`TauCeti/Probability/Distributions/IrwinHall/PDF.lean` (by Codex). Splines and B-splines with arbitrary knots and Marsden's identity were not found in the two libraries at the commits used here. The Bernstein polynomials of {prf:ref}`ex-bernstein-polynomials-as-b-splines` are in `Mathlib/RingTheory/Polynomial/Bernstein.lean` (by
+`TauCeti/Probability/Distributions/IrwinHall/PDF.lean` (by Codex), and a multiple of the B-spline of degree $1$ with three knots $a<c<b$ as the density of the triangular distribution, in
+`TauCeti/Probability/Distributions/Triangular/Basic.lean` (by the Tau Ceti contributors). Spaces of splines, B-splines of every degree with arbitrary knots, and Marsden's identity were not found in the two libraries at the commits used here.
+The Bernstein polynomials of {prf:ref}`ex-bernstein-polynomials-as-b-splines` are in `Mathlib/RingTheory/Polynomial/Bernstein.lean` (by
 Kim Morrison).

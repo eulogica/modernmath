@@ -419,5 +419,5 @@ with parameters given by the chord lengths (Section VIII.13 of {cite}`Buss2003`)
 
 The formalisation links on this page point to Mathlib and to the Tau Ceti library. Mathlib has the theorem that strictly diagonally dominant matrices are invertible, in `Mathlib/LinearAlgebra/Matrix/Gershgorin.lean` (by Xavier Roblot). The Tau Ceti library has formulas for the
 error of interpolation at different points and of Hermite interpolation, in the files `TauCeti/Analysis/Polynomial/InterpolationError.lean` and `TauCeti/Analysis/Calculus/HermiteInterpolation.lean`, and Runge's example, with a formula for the error and a bound from below for the product in it, in the folder
-`TauCeti/Analysis/Polynomial/Runge` (all by the Tau Ceti contributors). Splines, the Schoenberg–Whitney theorem, and the
+`TauCeti/Analysis/Polynomial/Runge` (all by the Tau Ceti contributors). Interpolation by splines, the Schoenberg–Whitney theorem, and the
 elimination for tridiagonal systems were not found in Mathlib or in the Tau Ceti library at the commits used here.

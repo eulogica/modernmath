@@ -352,6 +352,6 @@ coefficient of $x^n$ in the polynomial that interpolates at $n+1$ nodes, and the
 `TauCeti/Analysis/Calculus/HermiteInterpolation.lean`, and Rolle's theorem with multiplicities in `TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean` (all by the Tau Ceti contributors).
 
 Mathlib has the divided difference of order $1$, also for two equal nodes, under the name `dslope` in `Mathlib/Analysis/Calculus/DSlope.lean` (by Yury Kudryashov). The Tau Ceti library has the rule for products, the
-continuity in the two nodes, and the Hermite–Genocchi formula for this order in the folder `TauCeti/Analysis/Calculus/DSlope` (by Chris Birkbeck and the Tau Ceti contributors), and divided differences of every order for entire functions
-in `TauCeti/Analysis/Complex/DivByMonic.lean` (by the Tau Ceti contributors). Divided differences of higher order for functions of a real variable and the Hermite–Genocchi formula for $n\ge2$ were not found in the two libraries at the
-commits used here.
+continuity in the two nodes, and the Hermite–Genocchi formula for this order in the folder `TauCeti/Analysis/Calculus/DSlope` (by Chris Birkbeck and the Tau Ceti contributors). The same folder has the Newton form for nodes that are all equal,
+with iterates of `dslope` as divided differences. Divided differences of every order for entire functions are in `TauCeti/Analysis/Complex/DivByMonic.lean` (by the Tau Ceti contributors). Divided differences of higher order
+at arbitrary nodes for functions of a real variable and the Hermite–Genocchi formula for $n\ge2$ were not found in the two libraries at the commits used here.
