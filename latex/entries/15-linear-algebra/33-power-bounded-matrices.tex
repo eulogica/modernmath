@@ -376,8 +376,7 @@ The bound is attained by $q(z)=z^n$, whose values run $n$ times round a circle.
 
 \begin{theorem}[Kreiss matrix theorem]\label{thm:kreiss-matrix-theorem}
 \uses{def:operator-norm, def:power-bounded-matrix, def:characteristic-polynomial-endomorphism}
-\source{\cite[Theorem~3, p.~136]{WegertTrefethen1994} (item (1)); see also \cite[Section~2 and Theorem~1]{LeVequeTrefethen1983} (item (2),
-and item (1) with the constant $2en$)}
+\source{\cite[Theorem~3, p.~136]{WegertTrefethen1994} (item (1))}
 Let $\|\cdot\|$ be the Euclidean norm on $\mathbb{C}^n$ and its operator norm on $M_n(\mathbb{C})$. For $A\in M_n(\mathbb{C})$ let
 \[
 p(A)=\sup_{k\geq0}\|A^k\|,\qquad K(A)=\sup_{|z|>1}\,(|z|-1)\,\|(z-A)^{-1}\|,
@@ -392,7 +391,8 @@ where $K(A)=\infty$ if $r(A)>1$.
 
 \begin{proof}
 \uses{lem:arc-length-of-a-rational-function, thm:powers-tending-to-zero, prop:cauchy-schwarz, cor:invertible-matrices}
-\source{\cite[p.~136 and p.~137]{WegertTrefethen1994} (item (1)); \cite[Section~2]{LeVequeTrefethen1983} (item (2))}
+\source{\cite[p.~136 and p.~137]{WegertTrefethen1994} (item (1)); see also \cite[Section~2 and Theorem~1]{LeVequeTrefethen1983} (item (2),
+and item (1) with the constant $2en$)}
 (1) For the first inequality let $p(A)<\infty$. Then $r(A)\leq1$, since $r(A)^k\leq\|A^k\|$. For $|z|>1$ we have $r(z^{-1}A)<1$, so
 Theorem~\ref{thm:powers-tending-to-zero} gives $(z-A)^{-1}=\sum_{k\geq0}z^{-k-1}A^k$. Hence
 $\|(z-A)^{-1}\|\leq p(A)\sum_{k\geq0}|z|^{-k-1}=p(A)/(|z|-1)$.
@@ -485,10 +485,10 @@ pp.~346--353]{Higham1996}.
 The root condition belongs to the theory of multistep methods for the numerical solution of ordinary differential equations. Atkinson
 proves that such a method is stable if and only if its polynomial satisfies this condition \cite[Theorem~6.7, pp.~398--400]{Atkinson1989}.
 
-The Kreiss matrix theorem was published by Kreiss in 1962 \cite[p.~136]{WegertTrefethen1994}. LeVeque and Trefethen report, with
-reference to Tadmor, that the bound of the original proof grows very fast with the size of the matrix, while Tadmor obtained a bound that
-is linear in the size \cite[Section~1]{LeVequeTrefethen1983}. Wegert and Trefethen list the later improvements, due to Morton, Miller,
-Strang, Laptev, Tadmor, LeVeque, Trefethen, Smith, and Spijker \cite[p.~136]{WegertTrefethen1994}. LeVeque and Trefethen proved the
+The Kreiss matrix theorem was published by Kreiss in 1962 \cite[p.~136]{WegertTrefethen1994}. In a report of 1983 LeVeque and Trefethen
+say, with reference to Tadmor, that the bound of the original proof grows very fast with the size of the matrix, while Tadmor obtained a
+bound that is linear in the size \cite[Section~1]{LeVequeTrefethen1983}. Wegert and Trefethen list the later improvements, due to Morton,
+Miller, Strang, Laptev, Tadmor, LeVeque, Trefethen, Smith, and Spijker \cite[p.~136]{WegertTrefethen1994}. LeVeque and Trefethen proved the
 inequality with the constant $2en$, by an argument with a contour integral that is used here and that they describe as essentially the one
 of Tadmor, and gave the matrices of Theorem~\ref{thm:kreiss-matrix-theorem}(2) \cite[Sections~2 and~3]{LeVequeTrefethen1983}. They remark
 that the factor $2$ is probably unnecessary. This follows from the estimate in Lemma~\ref{lem:arc-length-of-a-rational-function}, which is

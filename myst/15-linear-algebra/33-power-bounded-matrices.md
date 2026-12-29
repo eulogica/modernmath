@@ -512,19 +512,20 @@ ordinary differential equations. Atkinson proves that such a method is stable if
 polynomial satisfies this condition (Theorem 6.7, pp. 398–400 of {cite}`Atkinson1989`).
 
 The Kreiss matrix theorem was published by Kreiss in 1962 (p. 136 of {cite}`WegertTrefethen1994`).
-LeVeque and Trefethen report, with reference to Tadmor, that the bound of the original proof grows
-very fast with the size of the matrix, while Tadmor obtained a bound that is linear in the size
-(Section 1 of {cite}`LeVequeTrefethen1983`). Wegert and Trefethen list the later improvements, due
-to Morton, Miller, Strang, Laptev, Tadmor, LeVeque, Trefethen, Smith, and Spijker (p. 136 of
-{cite}`WegertTrefethen1994`). LeVeque and Trefethen proved the inequality with the constant $2en$,
-by an argument with a contour integral that is used here and that they describe as essentially the
-one of Tadmor, and gave the matrices of {prf:ref}`thm-kreiss-matrix-theorem`(2) (Sections 2 and 3
-of {cite}`LeVequeTrefethen1983`). They remark that the factor $2$ is probably unnecessary. This
-follows from the estimate in {prf:ref}`lem-arc-length-of-a-rational-function`, which is due to
-Spijker (Theorem 1, p. 133 of {cite}`WegertTrefethen1994`). Wegert and Trefethen proved an
-analogous inequality for the length on the sphere and related both to the needle problem of
-Buffon: the length of a curve is a mean value of the numbers of its intersections with lines, or
-with great circles (pp. 133–135 of {cite}`WegertTrefethen1994`).
+In a report of 1983 LeVeque and Trefethen say, with reference to Tadmor, that the bound of the
+original proof grows very fast with the size of the matrix, while Tadmor obtained a bound that is
+linear in the size (Section 1 of {cite}`LeVequeTrefethen1983`). Wegert and Trefethen list the
+later improvements, due to Morton, Miller, Strang, Laptev, Tadmor, LeVeque, Trefethen, Smith, and
+Spijker (p. 136 of {cite}`WegertTrefethen1994`). LeVeque and Trefethen proved the inequality with
+the constant $2en$, by an argument with a contour integral that is used here and that they
+describe as essentially the one of Tadmor, and gave the matrices of
+{prf:ref}`thm-kreiss-matrix-theorem`(2) (Sections 2 and 3 of {cite}`LeVequeTrefethen1983`). They
+remark that the factor $2$ is probably unnecessary. This follows from the estimate in
+{prf:ref}`lem-arc-length-of-a-rational-function`, which is due to Spijker (Theorem 1, p. 133 of
+{cite}`WegertTrefethen1994`). Wegert and Trefethen proved an analogous inequality for the length
+on the sphere and related both to the needle problem of Buffon: the length of a curve is a mean
+value of the numbers of its intersections with lines, or with great circles (pp. 133–135 of
+{cite}`WegertTrefethen1994`).
 
 % formalisation-note
 

@@ -269,8 +269,7 @@ For $i_j=j$ this is Theorem~\ref{thm:sums-of-largest-eigenvalues}(3).
 \begin{theorem}[Perturbation of singular values]\label{thm:perturbation-of-singular-values}
 \uses{def:finite-dimensional-singular-values, def:unitarily-invariant-norm, def:ky-fan-norm}
 \origin{\cite[Satz~I, (3), p.~445]{Weyl1912} (the first inequality in (1), for integral operators with symmetric kernels)}
-\source{\cite[Theorem~1.9, p.~329]{DavidsonSzarek2001} (item (3)); \cite[Section~3, Theorems~1 and~2, p.~3]{Stewart1990SVD} (item (3) for
-the operator norm and the Frobenius norm)}
+\source{\cite[Theorem~1.9, p.~329]{DavidsonSzarek2001} (item (3))}
 Let $A,B\in M_{m,n}(\mathbb{C})$.
 \begin{enumerate}
 \item We have $s_{i+j-1}(A+B)\leq s_i(A)+s_j(B)$ for all $i,j\geq1$, and $|s_i(A)-s_i(B)|\leq\|A-B\|$ for all $i$.
@@ -288,6 +287,7 @@ N\big(\operatorname{diag}(s_1(A)-s_1(B),\dots,s_p(A)-s_p(B))\big)\leq N(A-B).
 
 \begin{proof}
 \uses{prop:approximation-numbers, thm:lidskii-wielandt, prop:hermitian-dilation, thm:unitarily-invariant-norms, prop:singular-vectors-and-norms}
+\source{see also \cite[Section~3, Theorems~1 and~2, p.~3]{Stewart1990SVD} (the operator norm and the Frobenius norm)}
 (1) This is Proposition~\ref{prop:approximation-numbers}(2).
 
 (2) Let $\hat A$, $\hat B$, and $\hat A-\hat B$ be the Hermitian dilations of $A$, $B$, and $A-B$
@@ -306,7 +306,6 @@ last statement is the case of the Frobenius norm.
 \begin{theorem}[Best approximation of given rank]\label{thm:best-approximation-by-matrices-of-rank-k}
 \uses{thm:singular-value-decomposition, def:unitarily-invariant-norm}
 \origin{\cite[Section~18, pp.~467--470]{Schmidt1907} (for integral operators with continuous real kernels and the mean square)}
-\source{\cite[Section~4, Theorem~3, p.~5]{Stewart1990SVD} (for the Frobenius norm)}
 Let $A=USV^*$ be a singular value decomposition of $A\in M_{m,n}(\mathbb{C})$ with the singular vectors $u_i$ and $v_i$, let $s_i=s_i(A)$,
 let $0\leq k\leq p$, and let $A_k=\sum_{i\leq k}s_iu_iv_i^*$.
 \begin{enumerate}
@@ -321,6 +320,7 @@ N(A-B)\geq N(A-A_k)=N\big(\operatorname{diag}(s_{k+1},\dots,s_p,0,\dots,0)\big).
 
 \begin{proof}
 \uses{prop:approximation-numbers, thm:unitarily-invariant-norms, prop:orthogonal-projection, prop:trace-of-a-product}
+\source{see also \cite[Section~4, Theorem~3, p.~5]{Stewart1990SVD} (the Frobenius norm)}
 (1) We have $A-A_k=\sum_{k<i\leq p}s_iu_iv_i^*$. After a permutation of the columns of $U$ and $V$ we can apply
 Theorem~\ref{thm:singular-value-decomposition}(2), so the singular values of $A-A_k$ are $s_{k+1},\dots,s_p$ and zeros. Let $B$ have rank
 at most $k$, so that $s_{k+1}(B)=0$. By Proposition~\ref{prop:approximation-numbers}(2) $s_{i+k}(A)\leq s_i(A-B)+s_{k+1}(B)=s_i(A-B)$ for
@@ -400,7 +400,7 @@ $\tilde M$.
 
 \begin{theorem}[Wedin's theorem on singular subspaces]\label{thm:wedin-singular-subspaces}
 \uses{thm:singular-value-decomposition, def:orthogonal-projection}
-\source{\cite[Section~7, Theorem~4, pp.~10--11]{Stewart1990SVD} (a form of (2)); see also \cite[Theorem~3, p.~277]{BhatiaKittaneh1988}}
+\source{see also \cite[Theorem~3, p.~277]{BhatiaKittaneh1988} (related bounds)}
 Let $A=USV^*$ and $B=\tilde U\tilde S\tilde V^*$ be singular value decompositions of $A,B\in M_{m,n}(\mathbb{C})$, let $1\leq k\leq p$, and
 suppose that there are real numbers $a\geq0$ and $d>0$ with
 \[
@@ -417,6 +417,7 @@ $R=(A-B)V_1$, and $R'=(A-B)^*U_1$.
 
 \begin{proof}
 \uses{prop:singular-vectors-and-norms, prop:orthogonal-projection, prop:hermitian-dilation}
+\source{see also \cite[Section~7, Theorem~4, pp.~10--11]{Stewart1990SVD} (a form of (2))}
 Let $S_1$ be the diagonal matrix with the entries $s_1(A),\dots,s_k(A)$. Then $AV_1=U_1S_1$ and $A^*U_1=V_1S_1$. Let $P'=1_m-P$,
 $Q'=1_n-Q$, and $B'=P'B$. By the singular value decomposition of $B$ we have $P'B=BQ'=P'BQ'$, and $\|B'\|=s_{k+1}(B)\leq a$. Hence
 \[
