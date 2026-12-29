@@ -428,7 +428,7 @@ notes of Schmüdgen, the method of graphs, which gives {prf:ref}`thm-double-adjo
 in von Neumann's paper {cite:p}`vonNeumann1932Adjungierte` on adjoints (Section 3.6 of
 {cite}`Schmudgen2012`).
 
-According to the notes of Schmüdgen {cite:p}`Schmudgen2012`, von Neumann conjectured that an
+According to the notes of Schmüdgen (Section 12.5 of {cite}`Schmudgen2012`), von Neumann conjectured that an
 operator that is bounded below has a self-adjoint extension with the same lower bound, and proofs
 were given by Stone in his book {cite:p}`Stone1932` and by Friedrichs. The other proofs follow
 Schmüdgen and Weidmann {cite:p}`Weidmann1980`, except the one for the second derivative on a

@@ -476,7 +476,7 @@ self-adjoint operators, and the operators of quantum mechanics are of this kind.
 E. Schmidt with the notion of a self-adjoint operator, and with the insight that exactly these
 operators among the symmetric ones have a spectral measure (p. 62 of
 {cite}`vonNeumann1929Operators`). According to the historical note of Bourbaki
-{cite:p}`Bourbaki2023Spectral`, Stone obtained similar results at the same time, and his book
+(pp. V.524–V.527 of {cite}`Bourbaki2023Spectral`), Stone obtained similar results at the same time, and his book
 {cite:p}`Stone1932` helped to make the theory widely known. The note also describes the earlier work on unbounded
 operators, above all that of Carleman of 1923, and mentions that Halmos put the emphasis on
 multiplication operators. According to the same note, Weyl showed in 1909 that the essential
