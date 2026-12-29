@@ -79,7 +79,7 @@ Let $\mathcal C$ and $\mathcal D$ be pretriangulated categories. The functor $F$
 
 \begin{proposition}[Properties of triangulated functors]\label{prop:properties-of-triangulated-functors}
 \uses{def:triangulated-functor, def:functor-commuting-with-shifts, def:full-faithful, def:additive-category}
-\source{\cite[Tags~05QY, 05SQ, and~014Y]{StacksProject}, for (1), (2), and~(4)}
+\source{\cite[Tags~014Y, 05QY, and~05SQ]{StacksProject}, for (1), (2), and the first assertion of~(4)}
 Let $\mathcal C$, $\mathcal D$, and $\mathcal E$ be pretriangulated categories, and let $F\colon\mathcal C\to\mathcal D$ and $G\colon\mathcal D\to\mathcal E$ be functors that commute with shifts.
 \begin{enumerate}
 \item The identity functor is triangulated. If $F$ and $G$ are triangulated, then so is $GF$.
@@ -204,8 +204,8 @@ Let $\mathcal C$, $\mathcal D$, and $\mathcal E$ be pretriangulated categories, 
 
 Verdier defines exact functors between triangulated categories as graded functors that preserve distinguished triangles \cite[Chapter~II, Definition~1.1.3]{Verdier1996}. The Stacks Project uses the names exact functor and triangulated functor \cite[Tag~014V]{StacksProject}, and Yekutieli uses the second \cite[Definition~5.2.1]{Yekutieli2020}. Krause proves that an adjoint of an exact functor is exact, for both adjoints \cite[Lemma~4.2.1]{Krause2010}.
 
-Different sign conventions are in use for the opposite of a triangulated category. Yekutieli discusses the problem for the homotopy category of complexes, and he transports the triangulated structure from the homotopy category of the opposite category \cite[Section~5.6]{Yekutieli2020}. The convention on this page has no signs, and the opposite of the opposite category is the given triangulated category.
+Different sign conventions are in use for the opposite of a triangulated category. Yekutieli discusses the problem for the homotopy category of complexes, and transports the triangulated structure from the homotopy category of the opposite category \cite[Section~5.6]{Yekutieli2020}. The convention on this page has no signs, and the opposite of the opposite category is the given triangulated category.
 
 % formalisation-note
 
-In Mathlib, Joël Riou formalises triangulated functors in \nolinkurl{Mathlib/CategoryTheory/Triangulated/Functor.lean} and the shift of triangles in \nolinkurl{TriangleShift.lean} in the same directory. The directory \texttt{Opposite} contains the triangulated structure of the opposite category, by Riou and Sophie Morel, and \texttt{Adjunction.lean} by the same authors is about adjoint functors. The criterion for derived functors is in the files \texttt{RightDerivedTriangulated.lean} and \texttt{DerivesTriangulated.lean}. The links do not cover part~(3) of Proposition~\ref{prop:sums-in-pretriangulated-categories} and the examples.
+In Mathlib, Joël Riou formalises triangulated functors in \nolinkurl{Mathlib/CategoryTheory/Triangulated/Functor.lean} and the shift of triangles in \nolinkurl{TriangleShift.lean} in the same directory. The directory \texttt{Opposite} contains the triangulated structure of the opposite category, by Riou, Sophie Morel, and Justus Springer, and \texttt{Adjunction.lean} by Riou and Morel is about adjoint functors. The criterion for derived functors is in the files \texttt{RightDerivedTriangulated.lean} and \texttt{DerivesTriangulated.lean}. The links do not cover part~(3) of Proposition~\ref{prop:sums-in-pretriangulated-categories} and the examples.

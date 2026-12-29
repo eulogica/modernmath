@@ -1,0 +1,138 @@
+\section{Orthogonal subcategories}\label{sec:orthogonal-subcategories}
+
+The right orthogonal of a class of objects consists of the objects to which there are no non-zero arrows from objects of the class. For a triangulated subcategory, the objects of the right orthogonal are the local objects for the Verdier quotient. If the quotient functor has a right adjoint, then every object is part of a distinguished triangle with one object in the subcategory and one object in its orthogonal. An example is the triangle that is given by a K-injective resolution of a complex.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:orthogonal-subcategories} introduces orthogonals, and Theorem~\ref{thm:orthogonals-are-thick} shows that they are thick subcategories.
+\item Theorem~\ref{thm:orthogonals-and-local-objects} compares orthogonals with local objects and describes the arrows of the Verdier quotient.
+\item Theorem~\ref{thm:bousfield-localisation-of-triangulated-categories} characterises the triangulated subcategories for which the inclusion or the quotient functor has a right adjoint. Theorem~\ref{thm:localisation-triangle} is about the triangle that is defined by these adjoints.
+\item Example~\ref{ex:orthogonal-subcategories} is about K-injective complexes and rational localisation.
+\end{itemize}
+
+We use the notation of Pages~\ref{sec:triangulated-categories} and~\ref{sec:verdier-quotients}. We identify a full subcategory with its class of objects.
+
+\begin{definition}[Orthogonals]\label{def:orthogonal-subcategories}
+\uses{def:additive-category}
+\source{see also \cite[Tag~0FXB]{StacksProject} and \cite[Section~4.8]{Krause2010}}
+Let $\mathcal P$ be a class of objects of an additive category $\mathcal C$. The \emph{right orthogonal} $\mathcal P^\perp$ consists of the objects $Y$ with $\mathcal C(X,Y)=0$ for all $X\in\mathcal P$. The \emph{left orthogonal} ${}^\perp\mathcal P$ consists of the objects $X$ with $\mathcal C(X,Y)=0$ for all $Y\in\mathcal P$.
+\end{definition}
+
+\begin{theorem}[Orthogonals are thick subcategories]\label{thm:orthogonals-are-thick}
+\uses{def:orthogonal-subcategories, def:triangulated-subcategory, def:pretriangulated-category}
+\source{\cite[Tags~0CQQ, 0H0M, and~0FXC]{StacksProject}; see also \cite[Section~4.8]{Krause2010}}
+Let $\mathcal P$ be a class of objects of a pretriangulated category $\mathcal C$ with $X[n]\in\mathcal P$ for all $X\in\mathcal P$ and $n\in\mathbb Z$.
+\begin{enumerate}
+\item The orthogonals $\mathcal P^\perp$ and ${}^\perp\mathcal P$ are thick subcategories of $\mathcal C$.
+\item Let $X\xrightarrow{f}Y\xrightarrow{g}Z\to X[1]$ be a distinguished triangle. The object $Z$ belongs to $\mathcal P^\perp$ if and only if the map $\mathcal C(P,X)\to\mathcal C(P,Y)$, $u\mapsto fu$, is bijective for all $P\in\mathcal P$. The object $X$ belongs to ${}^\perp\mathcal P$ if and only if the map $\mathcal C(Z,P)\to\mathcal C(Y,P)$, $u\mapsto ug$, is bijective for all $P\in\mathcal P$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:orthogonal-subcategories, thm:representable-functors-are-homological, prop:kernels-are-thick-subcategories, prop:operations-on-triangulated-subcategories, thm:opposite-triangulated-category, prop:criteria-from-long-exact-sequences, prop:composition-of-morphisms-of-degree-n}
+It suffices to prove the assertions on $\mathcal P^\perp$, because the others follow by duality from Theorem~\ref{thm:opposite-triangulated-category}. For $P\in\mathcal P$ the groups $\mathcal C(P,Y[n])$ and $\mathcal C(P[-n],Y)$ are isomorphic. So $\mathcal P^\perp$ is the intersection of the kernels of the homological functors $\mathcal C(P,-)$ with $P\in\mathcal P$, and this is a thick subcategory by Propositions~\ref{prop:kernels-are-thick-subcategories} and~\ref{prop:operations-on-triangulated-subcategories}. The condition in (2) on all objects $P[-n]$ says that the maps $\mathcal C(P,X[n])\to\mathcal C(P,Y[n])$ are bijective for all $n$, and by Proposition~\ref{prop:criteria-from-long-exact-sequences}(3) this means that $\mathcal C(P,Z[n])=0$ for all $n$.
+\end{proof}
+
+\begin{theorem}[Orthogonals and local objects]\label{thm:orthogonals-and-local-objects}
+\uses{def:orthogonal-subcategories, def:arrows-with-cone-in-a-subcategory, def:local-object, def:verdier-quotient, def:triangulated-subcategory}
+\origin{\cite[Chapter~II, Proposition~2.3.3]{Verdier1996}}
+\source{\cite[Lemma~4.8.1]{Krause2010}}
+Let $\mathcal S$ be a triangulated subcategory of a pretriangulated category $\mathcal C$.
+\begin{enumerate}
+\item The $W_{\mathcal S}$-local objects are the objects of $\mathcal S^\perp$, and the $W_{\mathcal S}$-colocal objects are the objects of ${}^\perp\mathcal S$.
+\item Let $\mathcal C$ be a triangulated category with the quotient functor $Q\colon\mathcal C\to\mathcal C/\mathcal S$. The map
+  \[
+  \mathcal C(X,Y)\longrightarrow(\mathcal C/\mathcal S)(QX,QY),\qquad f\mapsto Q(f),
+  \]
+  is bijective if $Y\in\mathcal S^\perp$ or $X\in{}^\perp\mathcal S$. In particular, the restrictions of $Q$ to $\mathcal S^\perp$ and to ${}^\perp\mathcal S$ are fully faithful.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:orthogonal-subcategories, thm:arrows-with-cone-in-a-subcategory, thm:orthogonals-are-thick, prop:morphisms-to-local-objects, def:local-object, thm:opposite-triangulated-category, thm:representable-functors-are-homological}
+(1) Let $Y\in\mathcal S^\perp$ and let $s\colon X\to X'$ be an element of $W_{\mathcal S}$. In a distinguished triangle $X\xrightarrow{s}X'\to S\to X[1]$ we have $S\in\mathcal S$, and the long exact sequence for $\mathcal C(-,Y)$ shows that $\mathcal C(X',Y)\to\mathcal C(X,Y)$ is bijective. Conversely, let $Y$ be $W_{\mathcal S}$-local and let $S\in\mathcal S$. The arrow $S\to0$ belongs to $W_{\mathcal S}$, and so $\mathcal C(S,Y)\cong\mathcal C(0,Y)=0$. The second assertion is dual to the first one.
+
+(2) This follows from (1) and Proposition~\ref{prop:morphisms-to-local-objects} for $\mathcal C$ and for $\mathcal C^{\mathrm{op}}$.
+\end{proof}
+
+\begin{theorem}[Bousfield localisation of triangulated categories]\label{thm:bousfield-localisation-of-triangulated-categories}
+\uses{def:orthogonal-subcategories, def:verdier-quotient, def:triangulated-subcategory, def:adjunction, def:equivalence-of-categories, thm:existence-of-bousfield-localisations}
+\source{\cite[Proposition~4.9.1]{Krause2010} and \cite[Tags~0CQR and~0CQS]{StacksProject}}
+Let $\mathcal S$ be a triangulated subcategory of a triangulated category $\mathcal C$, and let $Q\colon\mathcal C\to\mathcal C/\mathcal S$ be the quotient functor.
+\begin{enumerate}
+\item The objects $X$ of $\mathcal C$ for which there is a distinguished triangle $X'\to X\to X''\to X'[1]$ with $X'\in\mathcal S$ and $X''\in\mathcal S^\perp$ form a triangulated subcategory of $\mathcal C$.
+\item If this subcategory is $\mathcal C$, then $\mathcal S$ is thick and $\mathcal S={}^\perp(\mathcal S^\perp)$.
+\item If $\mathcal S$ is thick, then the following conditions are equivalent.
+  \begin{enumerate}
+  \item The inclusion $\mathcal S\to\mathcal C$ has a right adjoint.
+  \item For every object $X$ of $\mathcal C$ there is a distinguished triangle as in (1).
+  \item The quotient functor $Q$ has a right adjoint. In other words, $Q$ is a Bousfield localisation.
+  \item The restriction of $Q$ to $\mathcal S^\perp$ is an equivalence $\mathcal S^\perp\to\mathcal C/\mathcal S$.
+  \item The inclusion $\mathcal S^\perp\to\mathcal C$ has a left adjoint, and $\mathcal S={}^\perp(\mathcal S^\perp)$.
+  \end{enumerate}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:orthogonal-subcategories, thm:orthogonals-are-thick, thm:orthogonals-and-local-objects, def:pretriangulated-category, thm:arrows-with-cone-in-a-subcategory, thm:existence-of-bousfield-localisations, thm:properties-of-verdier-quotients, prop:adjoint-universal-arrows, def:triangulated-subcategory, thm:representable-functors-are-homological, prop:weak-kernels-in-triangulated-categories}
+(1) By Theorem~\ref{thm:orthogonals-are-thick}(2) the condition on $X$ means that there is an arrow $X'\to X$ with $X'\in\mathcal S$ such that $\mathcal C(S,X')\to\mathcal C(S,X)$ is bijective for all $S\in\mathcal S$. The class of these objects contains the zero objects, and it is closed under isomorphisms and shifts. Let $X_1\xrightarrow{f}X_2\to X_3\to X_1[1]$ be a distinguished triangle such that $X_1$ and $X_2$ satisfy the condition. There is an arrow $f'\colon X_1'\to X_2'$ that is compatible with $f$. We complete it to a distinguished triangle $X_1'\to X_2'\to X_3'\to X_1'[1]$, and there is a morphism of distinguished triangles with an arrow $X_3'\to X_3$. We have $X_3'\in\mathcal S$. The long exact sequences for $\mathcal C(S,-)$ and the five lemma show that $\mathcal C(S,X_3')\to\mathcal C(S,X_3)$ is bijective for all $S\in\mathcal S$. By rotation the class satisfies the third condition of Definition~\ref{def:triangulated-subcategory}.
+
+(2) The inclusion $\mathcal S\subseteq{}^\perp(\mathcal S^\perp)$ is clear. Let $X\in{}^\perp(\mathcal S^\perp)$ and take a triangle as in (1). The arrow $X\to X''$ is zero. By Proposition~\ref{prop:weak-kernels-in-triangulated-categories}, applied to the rotated triangle, the arrow $X''\to X'[1]$ has a left inverse. As $\mathcal C(X'[1],X'')=0$, this left inverse is zero, and so $X''=0$ and $X\cong X'\in\mathcal S$. The left orthogonal is thick by Theorem~\ref{thm:orthogonals-are-thick}.
+
+(3) Assume (a). Let $\theta\colon\varGamma X\to X$ be the counit at $X$, and let $\varGamma X\xrightarrow{\theta}X\to X''\to(\varGamma X)[1]$ be a distinguished triangle. For $S\in\mathcal S$ the map $\mathcal C(S,\varGamma X)\to\mathcal C(S,X)$ is bijective, and so $X''\in\mathcal S^\perp$ by Theorem~\ref{thm:orthogonals-are-thick}(2). This proves (b). Conversely, if (b) holds, then the arrow $X'\to X$ is universal among the arrows from objects of $\mathcal S$ to $X$ by the same theorem. So (a) follows from Proposition~\ref{prop:adjoint-universal-arrows}.
+
+Assume (b). The arrow $X\to X''$ belongs to $W_{\mathcal S}$ by Theorem~\ref{thm:arrows-with-cone-in-a-subcategory}(1), and $X''$ is $W_{\mathcal S}$-local by Theorem~\ref{thm:orthogonals-and-local-objects}. So (c) follows from Theorem~\ref{thm:existence-of-bousfield-localisations}.
+
+Assume (c). By Theorem~\ref{thm:existence-of-bousfield-localisations} the right adjoint of $Q$ is an equivalence from $\mathcal C/\mathcal S$ to the full subcategory $\mathcal S^\perp$ of the $W_{\mathcal S}$-local objects. The composite of this equivalence with $Q$ is isomorphic to the identity by the counit, and (d) follows.
+
+Assume (d), and let $G\colon\mathcal C/\mathcal S\to\mathcal S^\perp$ be a quasi-inverse. For $X\in\mathcal C$ and $Y\in\mathcal S^\perp$ we have
+\[
+\mathcal C(GQX,Y)\cong(\mathcal C/\mathcal S)(QX,QY)\cong\mathcal C(X,Y)
+\]
+by Theorem~\ref{thm:orthogonals-and-local-objects}(2). So $GQ$ is left adjoint to the inclusion of $\mathcal S^\perp$. If $X\in{}^\perp(\mathcal S^\perp)$, then these groups are zero for $Y=GQX$. So $GQX=0$ and $QX=0$. Since $\mathcal S$ is thick, $X\in\mathcal S$ by Theorem~\ref{thm:properties-of-verdier-quotients}(2). This proves (e).
+
+Assume (e). Let $\eta\colon X\to LX$ be the unit at $X$ and let $X'\to X\xrightarrow{\eta}LX\to X'[1]$ be a distinguished triangle. For $Y\in\mathcal S^\perp$ the map $\mathcal C(LX,Y)\to\mathcal C(X,Y)$ is bijective, and so $X'\in{}^\perp(\mathcal S^\perp)=\mathcal S$ by Theorem~\ref{thm:orthogonals-are-thick}(2) for the class $\mathcal S^\perp$. This proves (b).
+\end{proof}
+
+\begin{theorem}[Localisation triangle]\label{thm:localisation-triangle}
+\uses{thm:bousfield-localisation-of-triangulated-categories, def:triangulated-functor, def:verdier-quotient, def:orthogonal-subcategories}
+\source{\cite[Propositions~4.11.1 and~4.11.2]{Krause2010}}
+Let $\mathcal S$ be a thick subcategory of a triangulated category $\mathcal C$ that satisfies the conditions of Theorem~\ref{thm:bousfield-localisation-of-triangulated-categories}(3). Let $\varGamma\colon\mathcal C\to\mathcal S$ be the right adjoint of the inclusion with the counit $\theta$, and let $L\colon\mathcal C\to\mathcal S^\perp$ be the left adjoint of the inclusion with the unit $\eta$.
+\begin{enumerate}
+\item For every object $X$ of $\mathcal C$ there is a unique arrow $\delta_X\colon LX\to(\varGamma X)[1]$ for which
+  \[
+  \varGamma X\xrightarrow{\;\theta_X\;}X\xrightarrow{\;\eta_X\;}LX\xrightarrow{\;\delta_X\;}(\varGamma X)[1]
+  \]
+  is a distinguished triangle. The arrow $\delta_X$ is natural in $X$.
+\item For every distinguished triangle $X'\to X\to X''\to X'[1]$ with $X'\in\mathcal S$ and $X''\in\mathcal S^\perp$ there is a unique isomorphism to the triangle in (1) that is the identity on $X$.
+\item The functors $\varGamma$ and $L$ are triangulated for the commutation structures for which $\theta$ and $\eta$ commute with shifts.
+\item The composite $\mathcal S\to\mathcal C\to\mathcal C/\mathcal S^\perp$ is an equivalence.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:bousfield-localisation-of-triangulated-categories, thm:orthogonals-are-thick, def:pretriangulated-category, thm:adjoints-of-triangulated-functors, thm:adjoint-functors-and-shifts, thm:opposite-triangulated-category, thm:triangulated-structure-of-a-subcategory, prop:adjoint-universal-arrows}
+Let $X'\to X\to X''\xrightarrow{h}X'[1]$ be as in (2), and let $Y'\to Y\to Y''\to Y'[1]$ be a triangle of the same form for an object $Y$. For every arrow $f\colon X\to Y$ there are unique arrows $f'$ and $f''$ for which the first two squares commute, because $X'\to X$ and $X\to X''$ have the universal properties of the counit and the unit by Theorem~\ref{thm:orthogonals-are-thick}(2). There is a morphism of distinguished triangles $(f',f,c)$, and we have $c=f''$ by the uniqueness of $f''$. So $(f',f,f'')$ is a morphism of distinguished triangles. This shows that the third arrow is natural. For $f=1_X$ the arrows $f'$ and $f''$ are isomorphisms. As a triangle of this form exists for every $X$, we may replace $X'$ by $\varGamma X$ and $X''$ by $LX$. The case $f=1_X$ for two triangles with the same first two arrows shows that $\delta_X$ is unique. This proves (1) and (2).
+
+(3) The inclusions of $\mathcal S$ and $\mathcal S^\perp$ are triangulated functors. So the assertion follows from Theorem~\ref{thm:adjoints-of-triangulated-functors}.
+
+(4) The subcategory $\mathcal S^\perp$ is thick, and for every object $X$ there is a distinguished triangle whose first object belongs to $\mathcal S={}^\perp(\mathcal S^\perp)$ and whose second object is $X$ and whose third object belongs to $\mathcal S^\perp$. In $\mathcal C^{\mathrm{op}}$ this is condition (b) of Theorem~\ref{thm:bousfield-localisation-of-triangulated-categories}(3) for the thick subcategory $(\mathcal S^\perp)^{\mathrm{op}}$, whose right orthogonal is $\mathcal S^{\mathrm{op}}$. So the assertion is condition (d).
+\end{proof}
+
+\begin{example}[Orthogonal subcategories]\label{ex:orthogonal-subcategories}
+\uses{thm:bousfield-localisation-of-triangulated-categories, thm:localisation-triangle, def:k-injective-complex, thm:morphisms-to-k-injective-complexes, ex:verdier-quotients, thm:exact-functors-and-derived-categories, thm:cohomology-of-cones, thm:acyclic-complexes-in-the-homotopy-category}
+\begin{enumerate}
+\item Let $\mathcal A$ be an abelian category and let $\mathcal N$ be the subcategory of the acyclic complexes in $\mathrm K(\mathcal A)$. The objects of $\mathcal N^\perp$ are the K-injective complexes, and the objects of ${}^\perp\mathcal N$ are the K-projective complexes. The conditions of Theorem~\ref{thm:bousfield-localisation-of-triangulated-categories}(3) say that every complex has a K-injective resolution $X\to I$. In this case the K-injective complexes form a triangulated category that is equivalent to $\mathrm D(\mathcal A)$, and $L$ maps a complex to its K-injective resolution.
+\item Let $\mathcal S$ be the subcategory of $\mathrm D(\mathbb Z)$ of the complexes of abelian groups whose cohomology groups are torsion groups. For a complex $X$ the kernel and the cokernel of $H^n(X)\to H^n(X)\otimes\mathbb Q$ are torsion groups. So the third object of a distinguished triangle with the first arrow $X\to X\otimes\mathbb Q$ belongs to $\mathcal S$. The exact functor $-\otimes\mathbb Q$ to rational vector spaces is left adjoint to the exact inclusion, and the same holds for the functors on the derived categories. So a complex of rational vector spaces belongs to $\mathcal S^\perp$. Hence $LX=X\otimes\mathbb Q$, and $\mathrm D(\mathbb Z)/\mathcal S$ is equivalent to $\mathrm D(\mathbb Q)$.
+\end{enumerate}
+\end{example}
+
+\history
+
+Verdier proves that the quotient functor induces bijections on the arrows to objects of the right orthogonal \cite[Chapter~II, Proposition~2.3.3]{Verdier1996}. Krause lists the equivalent conditions of Theorem~\ref{thm:bousfield-localisation-of-triangulated-categories} and studies the localisation triangle \cite[Sections~4.8 to~4.11]{Krause2010}. These sections treat localisations as endofunctors of a triangulated category.
+
+A subcategory that satisfies the conditions of Theorem~\ref{thm:bousfield-localisation-of-triangulated-categories} is called right admissible in the Stacks Project, and a subcategory with the dual property is called left admissible \cite[Tag~0FXD]{StacksProject}.
+
+% formalisation-note
+
+In Mathlib, Joël Riou formalises orthogonals of triangulated subcategories and their relation to local objects in \nolinkurl{Mathlib/CategoryTheory/Triangulated/Orthogonal.lean}. The links do not cover Theorems~\ref{thm:bousfield-localisation-of-triangulated-categories} and~\ref{thm:localisation-triangle} and the examples.
