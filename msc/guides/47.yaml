@@ -42,7 +42,10 @@
     - >-
       The spectrum of an operator has
       [several parts](47-operator-theory/18-parts-of-the-spectrum): eigenvalues, approximate
-      eigenvalues, and numbers for which the range is not dense.
+      eigenvalues, and numbers for which the range is not dense. The
+      [holomorphic functional calculus](47-operator-theory/19-holomorphic-functional-calculus)
+      defines \(f(T)\) by an integral around the spectrum, and it splits an operator into parts
+      when the spectrum is not connected.
     - >-
       This sub-area is also for the numerical range, invariant subspaces, dilations,
       hypercyclic operators, scattering, perturbation theory, and operator inequalities.

@@ -2723,3 +2723,140 @@ ex:parts-spectrum-multiplication:
       essential range, for a σ-finite measure and 1 ≤ p ≤ ∞. The parts of the
       spectrum were not found.
     checked: 2026-12-29
+
+# 19-holomorphic-functional-calculus
+
+def:holomorphic-functional-calculus:
+  - decl: [TauCeti.holomorphicCalculusOn, TauCeti.holomorphicCalculus,
+      TauCeti.holomorphicCalculus_ofFun_eq_integral]
+    source: tauceti
+    match: definition
+    note: >-
+      A homomorphism on the algebra of germs of holomorphic functions at the
+      spectrum. The theorem gives it as the integral over any cycle that has the
+      winding number 1 around the points of the spectrum and is null-homologous
+      in the open set.
+    checked: 2026-12-29
+
+thm:holomorphic-functional-calculus:
+  - decl: [TauCeti.holomorphicCalculusOn,
+      TauCeti.holomorphicCalculusOn_polynomial,
+      TauCeti.holomorphicCalculusOn_div_polynomial,
+      TauCeti.continuous_holomorphicCalculusOn]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is a homomorphism of complex algebras by its type.
+      Continuity is stated for the compact-open topology, which is the topology
+      of uniform convergence on compact sets.
+    checked: 2026-12-29
+
+thm:holomorphic-calculus-uniqueness:
+  - decl: [AlgHom.eq_holomorphicCalculus_of_forall_continuous,
+      TauCeti.existsUnique_holomorphicCalculus]
+    source: tauceti
+    match: partial
+    note: >-
+      The case K = σ(b), with the same proof by Riemann sums.
+    checked: 2026-12-29
+
+prop:holomorphic-calculus-contours:
+  - decl: TauCeti.holomorphicCalculus_ofFun_eq_integral
+    source: tauceti
+    match: related
+    note: >-
+      The integral over a cycle that has the winding number 1 around all points
+      of the spectrum. Part (1) and circles around a part of the spectrum were
+      not found in this form.
+    checked: 2026-12-29
+
+thm:holomorphic-spectral-mapping:
+  - decl: [TauCeti.isUnit_holomorphicCalculus_iff,
+      TauCeti.holomorphicCalculus_ringInverse,
+      TauCeti.spectrum_holomorphicCalculus]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2).
+    checked: 2026-12-29
+
+thm:holomorphic-calculus-composition:
+  - decl: [TauCeti.holomorphicCalculus_comp,
+      TauCeti.holomorphicCalculus_ofFun_comp]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is for germs, the second one for functions.
+    checked: 2026-12-29
+
+prop:holomorphic-calculus-power-series:
+  - decl: [TauCeti.hasSum_holomorphicCalculus_of_hasFPowerSeriesOnBall,
+      TauCeti.holomorphicCalculus_ofScalarsSum]
+    source: tauceti
+    match: partial
+    note: >-
+      The series converges to f(a). Absolute convergence is not part of the
+      statement.
+    checked: 2026-12-29
+
+prop:holomorphic-calculus-homomorphisms:
+  - decl: [Commute.holomorphicCalculus_right,
+      ContinuousAlgHom.map_holomorphicCalculus]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-29
+
+cor:holomorphic-logarithms:
+  - decl: NormedSpace.exp_log_of_norm_sub_one_lt_one
+    source: tauceti
+    match: related
+    note: >-
+      The logarithm of an element x with ‖x - 1‖ < 1, by the power series.
+    checked: 2026-12-29
+
+thm:riesz-idempotents:
+  - decl: [TauCeti.rieszIdempotent,
+      TauCeti.isIdempotentElem_rieszIdempotent,
+      Commute.rieszIdempotent_right, TauCeti.rieszIdempotent_top,
+      TauCeti.rieszIdempotent_inf, TauCeti.rieszIdempotent_sup,
+      TauCeti.rieszIdempotent_eq_zero_iff, TauCeti.rieszIdempotent_injective,
+      TauCeti.rieszIdempotent_eq_integral,
+      TauCeti.spectrum_compress_rieszIdempotent]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1), (2), and (4). For (3) there is only the integral of χ times the
+      resolvent over a cycle around the whole spectrum, where χ is the function
+      that is 1 near K and 0 near the rest of the spectrum.
+    checked: 2026-12-29
+
+thm:decomposition-along-the-spectrum:
+  - decl: [ContinuousLinearMap.isTopCompl_range_rieszIdempotent_range_rieszIdempotent_compl,
+      Commute.range_rieszIdempotent_mem_invtSubmodule,
+      TauCeti.spectrum_compress_rieszIdempotent]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), and the spectrum of the compression of T to the range of the
+      idempotent, in the corner of the algebra. The rest of (2) and part (3) were
+      not found.
+    checked: 2026-12-29
+
+prop:isolated-spectral-points:
+  - decl: [TauCeti.rieszIdempotent_eq_iff,
+      TauCeti.spectralRadius_sub_mul_rieszIdempotent_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The spectral radius in (1), and a characterisation of the idempotent of an
+      isolated point.
+    checked: 2026-12-29
+  - decl: IsCompactOperator.exists_forall_range_rieszIdempotent_eq_ker_pow
+    source: tauceti
+    match: partial
+    note: >-
+      For a compact operator and μ ≠ 0 the range of the idempotent is the kernel
+      of a power of T - μ, and its kernel is the range of this power.
+    checked: 2026-12-29

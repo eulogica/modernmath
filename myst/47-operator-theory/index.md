@@ -13,8 +13,8 @@ in it. Permanent tags assigned in this area begin with K.
 
 * [47Axx General theory of linear operators](https://modernmath.com/msc/47Axx/):
   invertible operators and one-sided inverses, Fredholm operators and their index,
-  tensor products of operators on Hilbert spaces, operator monotone functions, and the
-  parts of the spectrum.
+  tensor products of operators on Hilbert spaces, operator monotone functions, the
+  parts of the spectrum, and the holomorphic functional calculus.
 * [47Bxx Special classes of linear operators](https://modernmath.com/msc/47Bxx/):
   operators on Hilbert spaces, compact operators with the Fredholm alternative,
   approximation numbers, Hilbert–Schmidt operators, trace-class operators, Schatten

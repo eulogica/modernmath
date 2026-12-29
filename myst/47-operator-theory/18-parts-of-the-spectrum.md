@@ -133,17 +133,14 @@ For the next statement recall that the adjoint of $T\in B(X)$ is the operator $T
 :label: prop-spectrum-of-the-adjoint
 
 1. Let $T\in B(X)$. Then $\sigma(T')=\sigma(T)$ and $\sigma_{com}(T)=\sigma_p(T')$. In particular
-
-$$
-  \sigma_r(T)\subseteq\sigma_p(T')\subseteq\sigma_p(T)\cup\sigma_r(T).
-$$
-
+   $$
+   \sigma_r(T)\subseteq\sigma_p(T')\subseteq\sigma_p(T)\cup\sigma_r(T).
+   $$
 1. Let $T$ be a closed densely defined operator on a Hilbert space $H$. Then $\sigma(T^*)=\{\bar\lambda:\lambda\in\sigma(T)\}$ and
    $\sigma_{com}(T)=\{\lambda:\bar\lambda\in\sigma_p(T^*)\}$, and $R(\bar\lambda,T^*)=R(\lambda,T)^*$ for $\lambda\in\rho(T)$. In particular
-
-$$
-  \sigma_r(T)\subseteq\{\lambda:\bar\lambda\in\sigma_p(T^*)\}\subseteq\sigma_p(T)\cup\sigma_r(T).
-$$
+   $$
+   \sigma_r(T)\subseteq\{\lambda:\bar\lambda\in\sigma_p(T^*)\}\subseteq\sigma_p(T)\cup\sigma_r(T).
+   $$
 :::
 
 :::{prf:proof}
