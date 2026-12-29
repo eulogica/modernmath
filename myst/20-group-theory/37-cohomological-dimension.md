@@ -37,7 +37,7 @@ representatives of the orbits of $G$ in $S$, and $G_s$ is the stabiliser of $s\i
 $G$-sets $G/G_s$ with $s\in R$, and $k[S]\cong\bigoplus_{s\in R}k[G/G_s]$.
 
 The projective dimension $\operatorname{pd}_B(M)$ of a module $M$ over a ring $B$ is the one of {prf:ref}`def-global-dimension-of-a-ring`.
-Results on projective modules and on projective dimensions that are stated for right modules are used here for left modules as well.
+Results on projective modules and on projective dimensions that are stated for right modules are used here for left modules as well. There are enough projective modules ({prf:ref}`prop-free-resolutions`). So, for $n\in\mathbb{N}$, $\operatorname{pd}_B(M)\leq n$ if and only if $M$ has a projective resolution $P$ with $P_i=0$ for all $i>n$ ({prf:ref}`thm-projective-dimension-and-resolutions`(2)), which is used below without further mention.
 Dimensions are elements of the ordered set $\{-\infty\}\cup\mathbb{N}\cup\{\infty\}$, where $\mathbb{N}$ contains $0$, the supremum of the
 empty set is $-\infty$, and $\pm\infty+1=\pm\infty$.
 

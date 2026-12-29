@@ -33,7 +33,9 @@ the basis $S$, with the action of $G$ that permutes the basis. If $R$ is a set o
 $s\in S$, then $S$ is isomorphic to the disjoint union of the $G$-sets $G/G_s$ with $s\in R$, and $k[S]\cong\bigoplus_{s\in R}k[G/G_s]$.
 
 The projective dimension $\operatorname{pd}_B(M)$ of a module $M$ over a ring $B$ is the one of Definition~\ref{def:global-dimension-of-a-ring}. Results on projective modules and on projective dimensions that are stated for right modules
-are used here for left modules as well. Dimensions are elements of the ordered set $\{-\infty\}\cup\mathbb{N}\cup\{\infty\}$, where $\mathbb{N}$ contains $0$, the supremum of the empty
+are used here for left modules as well. There are enough projective modules (Proposition~\ref{prop:free-resolutions}). So, for
+$n\in\mathbb{N}$, $\operatorname{pd}_B(M)\leq n$ if and only if $M$ has a projective resolution $P$ with $P_i=0$ for all $i>n$
+(Theorem~\ref{thm:projective-dimension-and-resolutions}(2)), which is used below without further mention. Dimensions are elements of the ordered set $\{-\infty\}\cup\mathbb{N}\cup\{\infty\}$, where $\mathbb{N}$ contains $0$, the supremum of the empty
 set is $-\infty$, and $\pm\infty+1=\pm\infty$.
 
 \paragraph{Left and right modules.} Since $k$ is commutative, the $k$-linear map $\iota\colon kG\to kG$ with $\iota(g)=g^{-1}$ for $g\in G$ satisfies $\iota(ab)=\iota(b)\iota(a)$, and $\iota\circ\iota$ is the
@@ -70,7 +72,7 @@ $kG$-module $M$ with $H^i(G;M)\neq0$, and it does not change if right modules ar
 \end{proposition}
 
 \begin{proof}
-\uses{thm:group-homology-resolutions, def:projective-dimension, thm:characterisations-of-projective-dimension}
+\uses{thm:group-homology-resolutions, def:projective-dimension, thm:characterisations-of-projective-dimension, thm:projective-dimension-and-resolutions}
 By Theorem~\ref{thm:group-homology-resolutions}(3) we have $H^i(G;M)\cong\mathrm{Ext}^i_{kG}(k,M)$ for all $i$ and $M$. So the equivalence of (1) and (2) is
 Definition~\ref{def:projective-dimension}, and the equivalence of (1) and (3) is Theorem~\ref{thm:characterisations-of-projective-dimension}, for the module $k$ over $kG$. The isomorphism between the category of left and the category of right modules in the Conventions
 maps projective resolutions of the left module $k$ to projective resolutions of the right module $k$, and conversely. So these modules have the same projective dimension, and (1) is equivalent to (4).
@@ -93,7 +95,7 @@ Let $H$ be a subgroup of a group $G$, and let $k$ be a nonzero commutative ring.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:cohomological-dimension-and-cohomology, thm:projective-dimension-and-exact-sequences, prop:projective-dimension-of-direct-sums, prop:projective-modules-are-direct-summands, prop:tor-ext, def:induced-module, thm:shapiro-lemma, thm:group-homology-resolutions}
+\uses{prop:cohomological-dimension-and-cohomology, thm:projective-dimension-and-resolutions, thm:projective-dimension-and-exact-sequences, prop:projective-dimension-of-direct-sums, prop:projective-modules-are-direct-summands, prop:tor-ext, def:induced-module, thm:shapiro-lemma, thm:group-homology-resolutions}
 As a left $kH$-module, $kG$ is free, and any set of representatives of the right cosets $Hg$ is a basis. As a right $kH$-module it is free with any set of representatives of the left cosets $gH$ as a basis. By
 Proposition~\ref{prop:projective-modules-are-direct-summands}(2) a projective module is a direct summand of a free module. So every projective $kG$-module is projective as a $kH$-module. Conversely, the functor $kG\otimes_{kH}-$ maps projective $kH$-modules
 to projective $kG$-modules, and it is exact.
@@ -135,7 +137,7 @@ Let $G$ be a group, and let $k\to k'$ be a homomorphism of nonzero commutative r
 \end{proposition}
 
 \begin{proof}
-\uses{prop:projective-modules-are-direct-summands}
+\uses{prop:projective-modules-are-direct-summands, thm:projective-dimension-and-resolutions}
 Suppose that $\operatorname{cd}_k(G)\leq n$ with $n\in\mathbb{N}$. Then there is an exact sequence
 \[
 0\to P_n\to\cdots\to P_0\to k\to0
@@ -157,7 +159,7 @@ Let $G$ be a group and $k$ a nonzero commutative ring.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:cohomological-dimension-of-subgroups, prop:cohomological-dimension-and-cohomology, prop:projective-modules-are-direct-summands, thm:cauchy-prime-order, ex:homology-cyclic-groups}
+\uses{prop:cohomological-dimension-of-subgroups, prop:cohomological-dimension-and-cohomology, thm:characterisations-of-projective-dimension, prop:projective-modules-are-direct-summands, thm:cauchy-prime-order, ex:homology-cyclic-groups}
 (1) We have $\operatorname{cd}_k(G)=0$ if and only if the $kG$-module $k$ is projective. If $k$ is projective, then the surjective homomorphism $\varepsilon\colon kG\to k$ has a right inverse $s$ by Proposition~\ref{prop:projective-modules-are-direct-summands}(2), and $e=s(1)=\sum_ga_gg$ is an element of
 $kG$ with $\varepsilon(e)=1$ and $ge=e$ for all $g\in G$. So all coefficients of $e$ are equal to one element $a$ of $k$. As $e\neq0$, and as only finitely many coefficients of $e$ are nonzero, $G$ is finite, and $1=\varepsilon(e)=a|G|$. Conversely, let $G$ be finite and $|G|$ invertible in $k$. Then
 the $k$-linear map $k\to kG$ with $1\mapsto|G|^{-1}\sum_{g\in G}g$ is a homomorphism of $kG$-modules and a right inverse of $\varepsilon$. So $k$ is a direct summand of $kG$, and it is projective.
@@ -170,7 +172,7 @@ Proposition~\ref{prop:cohomological-dimension-of-subgroups}(2). If $k=\mathbb{Z}
 \end{proof}
 
 \begin{example}[Free abelian groups]\label{ex:cohomological-dimension-of-free-abelian-groups}
-\uses{def:cohomological-dimension, prop:cohomological-dimension-and-cohomology, prop:cohomological-dimension-of-subgroups, thm:group-homology-resolutions, def:mapping-cone, prop:mapping-cone, thm:long-exact-homology-sequence}
+\uses{def:cohomological-dimension, thm:projective-dimension-and-resolutions, prop:cohomological-dimension-and-cohomology, prop:cohomological-dimension-of-subgroups, thm:group-homology-resolutions, def:mapping-cone, prop:mapping-cone, thm:long-exact-homology-sequence}
 \origin{\cite[Section~VIII.2, Example~5, p.~185]{Brown1982} (for $k=\mathbb{Z}$)}
 We have $\operatorname{cd}_k(\mathbb{Z}^n)=n$ for every $n\in\mathbb{N}$ and every nonzero commutative ring $k$. More precisely, let $G=\mathbb{Z}^n$, written multiplicatively. We show by induction on $n$ that the trivial $kG$-module $k$ has a resolution $P$ by free modules $P_i$ of the rank
 $\binom ni$ with $d(P_i)\subseteq I_GP_{i-1}$ for all $i\geq1$. Then $P_i=0$ for $i>n$, so $\operatorname{cd}_k(G)\leq n$. Moreover, a homomorphism of $kG$-modules from $P_{i-1}$ to the trivial module $k$ vanishes on $I_GP_{i-1}$, so all differentials of $\mathrm{Hom}_G(P,k)$ are zero, and
