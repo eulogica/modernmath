@@ -5521,3 +5521,95 @@ thm:perturbed-recurrences:
       The inequality u(k) ≤ (u(0) + Σ b(j)) exp(Σ c(j)) for real numbers with u(k+1) ≤ (1 +
       c(k))u(k) + b(k), which is the last step of the proof of (1).
     checked: 2026-12-29
+
+thm:schur-triangular-form:
+  - decl: [Matrix.exists_unitary_isUpperTriangular_diag_iff, Matrix.exists_unitary_isUpperTriangular]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1): a tuple is the diagonal of an upper triangular matrix U*AU with
+      U unitary if and only if it lists the zeros of the characteristic polynomial with their
+      multiplicities. Part (2) is not among them.
+    checked: 2026-12-29
+
+thm:min-max-eigenvalues:
+  - decl: LinearMap.IsSymmetric.hasEigenvalue_iSup_of_finiteDimensional
+    match: related
+    note: >-
+      The supremum of the Rayleigh quotient of a symmetric map of a finite-dimensional space
+      different from 0 is an eigenvalue.
+    checked: 2026-12-29
+  - decl: [LinearMap.IsSymmetric.eigenvalues_eq_iSup_iInf_re_inner,
+      LinearMap.IsSymmetric.exists_unit_vector_re_inner_le_eigenvalue,
+      LinearMap.IsSymmetric.exists_submodule_forall_unit_eigenvalue_le_re_inner]
+    source: tauceti
+    match: partial
+    note: >-
+      The first formula, for symmetric maps of a finite-dimensional real or complex inner
+      product space. The last two declarations are its two halves and show that the maximum is
+      attained. The second formula is not among the declarations.
+    checked: 2026-12-29
+
+thm:weyl-eigenvalue-inequalities:
+  - decl: [LinearMap.IsSymmetric.eigenvalues_add_le, LinearMap.IsSymmetric.le_eigenvalues_add,
+      LinearMap.IsSymmetric.abs_eigenvalues_sub_le_opNorm, LinearMap.IsSymmetric.eigenvalue_mono]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1), (2), the second statement of (3), and (4), for symmetric maps of
+      a finite-dimensional real or complex inner product space and with indices that begin with
+      0. The first statement of (3) is the case j = n of (2) and the case j = 1 of (1).
+    checked: 2026-12-29
+
+thm:cauchy-interlacing:
+  - decl: [Matrix.IsHermitian.interlaces_eigenvalues₀_conjTranspose_mul_mul,
+      Matrix.IsHermitian.interlaces_eigenvalues₀_submatrix]
+    source: tauceti
+    match: same
+    note: >-
+      The two declarations are the statements for V*AV and for principal submatrices.
+    checked: 2026-12-29
+
+cor:low-rank-eigenvalue-interlacing:
+  - decl: [Matrix.IsHermitian.eigenvalues₀_le_of_rank_sub_le, LinearMap.IsSymmetric.eigenvalue_mono]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the second inequality, where the difference of the two Hermitian
+      matrices has rank at most r and need not be positive semidefinite. The last one is the
+      first inequality.
+    checked: 2026-12-29
+
+thm:hoffman-wielandt:
+  - decl: [TauCeti.exists_perm_sum_sq_le_and_le,
+      Matrix.IsHermitian.sum_sq_eigenvalues₀_sub_le_frobenius_norm_sub_sq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and the second one is the first inequality of (2). The
+      second inequality of (2) is not among the declarations.
+    checked: 2026-12-29
+
+thm:simple-eigenvalues-are-holomorphic:
+  - decl: [Matrix.contDiffAt_eigenvalues₀, Matrix.IsHermitian.hasDerivAt_eigenvalues₀_add_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      For families of Hermitian matrices over a real normed space. A simple eigenvalue is as
+      smooth as the family, also in the sense of real analytic functions, and its derivative in
+      the direction B is u*Bu for a unit eigenvector u. The page has no condition on the matrices.
+    checked: 2026-12-29
+
+thm:sums-of-largest-eigenvalues:
+  - decl: [LinearMap.IsSymmetric.isGreatest_sum_re_inner_apply_self,
+      LinearMap.IsSymmetric.sum_re_inner_apply_self_le_sum_eigenvalues,
+      LinearMap.IsSymmetric.sum_re_inner_apply_self_eq_sum_eigenvalues,
+      LinearMap.IsSymmetric.prefixSum_eigenvalues_add_le,
+      LinearMap.IsSymmetric.sum_map_re_inner_apply_self_le_sum_map_eigenvalues]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), the next two are (2) for any orthonormal family or basis in
+      place of the unit vectors, and the last two are the inequalities in (3) and (4). The
+      equality for k = n in (3) is not among the declarations.
+    checked: 2026-12-29
