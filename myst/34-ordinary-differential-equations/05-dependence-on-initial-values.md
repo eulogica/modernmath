@@ -179,7 +179,8 @@ Lipschitz on $N$.
 
 It follows from (2) that the right end point of $J(s,x,p)$ is a lower semicontinuous function of $(s,x,p)$, and that the left end point is
 upper semicontinuous. They need not be continuous, as {prf:ref}`ex-dependence-on-initial-values`(2) shows. The number $\delta$ in (1)
-depends on the length of the interval $I$. The theorem says nothing about the solutions on an unbounded interval of times.
+depends on the length of the interval $I$. The theorem says nothing about the solutions on an unbounded interval of times; this is the
+subject of [](#sec-stability-of-equilibria).
 
 :::{prf:corollary} The flow of an autonomous equation
 :label: cor-flow-of-an-autonomous-equation

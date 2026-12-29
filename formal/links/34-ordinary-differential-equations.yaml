@@ -471,3 +471,82 @@ ex:damped-oscillator:
       are eigenvectors for −ω², and solutions are unique. The equation with
       friction was not found.
     checked: 2026-12-29
+
+def:stability-of-equilibria:
+  - decl: [TauCeti.IsLyapunovStable, TauCeti.IsAsymptoticallyStable,
+      TauCeti.IsGloballyAsymptoticallyStable, TauCeti.IsExponentiallyStable]
+    source: tauceti
+    match: definition
+    note: >-
+      The four notions for a field f : E → E on a whole normed space, without a
+      hypothesis on f: near the point every initial value has a solution on
+      [0, ∞), and the condition holds for every such solution. For a locally
+      Lipschitz field the solutions are unique, and the notions are those of the
+      page. The constant C may be any real number there.
+    checked: 2026-12-29
+  - decl: Flow.stableSet
+    source: tauceti
+    match: definition
+    note: >-
+      The basin of attraction of a point under a flow of ℝ on a topological space.
+      The page also has solutions that do not exist for all times.
+    checked: 2026-12-29
+
+prop:basin-of-attraction:
+  - decl: Flow.isInvariant_stableSet
+    source: tauceti
+    match: partial
+    note: >-
+      Only the invariance in (1), for a flow on a topological space and without
+      the hypothesis of stability.
+    checked: 2026-12-29
+
+prop:stability-of-linear-systems:
+  - decl: [TauCeti.isAsymptoticallyStable_const_smul_iff, TauCeti.isExponentiallyStable_const_smul_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2) only for multiples of the identity: in a normed space different
+      from 0 the equilibrium 0 of x' = ax is asymptotically stable, or
+      exponentially stable, if and only if a < 0.
+    checked: 2026-12-29
+
+thm:lasalle-invariance-principle:
+  - decl: [Flow.apply_flow_eq_of_mapClusterPt_of_antitone, Flow.exists_tendsto_atTop_of_antitone]
+    source: tauceti
+    match: partial
+    note: >-
+      For a flow of ℝ on a topological space and a continuous function that
+      decreases along the orbit of y, the function is constant along the orbit of
+      every cluster point of the forward orbit of y. If the space is compact and
+      Hausdorff and there are only finitely many such points, the orbit
+      converges. The page has solutions in a compact forward invariant set, which
+      need not exist for all negative times, and the set M.
+    checked: 2026-12-29
+
+thm:lyapunov-matrix-equation:
+  - decl: [ContinuousLinearMap.hasLyapunovForm_iff_forall_eq_zero_of_apply_eq_neg_smul_of_apply_eq_smul,
+      ContinuousLinearMap.finrank_pointSpectralSubspace_Iio_eq_card_filter_aroots]
+    source: tauceti
+    match: partial
+    note: >-
+      A symmetric form S with c‖v‖² ≤ ⟪S(Av), v⟫ and c > 0 exists if and only if A
+      has no eigenvalue on the imaginary axis, and then S has as many negative
+      eigenvalues as A has eigenvalues with negative real parts. With S = −P this
+      contains the equivalence of (1) and (2). The solution for a given Q, its
+      uniqueness, and the integral were not found.
+    checked: 2026-12-29
+
+thm:stability-by-linearisation:
+  - decl: [ContinuousLinearMap.setOf_exists_isIntegralCurveOn_mapsTo_closedBall_eq_image,
+      ContinuousLinearMap.tendsto_of_isIntegralCurveOn_mapsTo_closedBall]
+    source: tauceti
+    match: partial
+    note: >-
+      For y' = Ay + N(y) in a Banach space, where the linear part has an
+      exponential dichotomy with a projection P and N has a small Lipschitz
+      constant on a ball: the initial values near 0 whose solutions stay near 0
+      form a graph over the range of P, and these solutions tend to 0. For P = 1
+      this gives the asymptotic stability in (1). The exponential estimate, its
+      converse, and the instability in (2) were not found.
+    checked: 2026-12-29
