@@ -22,7 +22,8 @@ in it. Permanent tags assigned in this area begin with Z6.
 
 **Conventions.** Functions are complex-valued. The Fourier coefficients of a function $f$
 with the period $2\pi$ are $\hat f(n)=\frac1{2\pi}\int_{-\pi}^\pi f(t)\,e^{-int}\,dt$
-({prf:ref}`def-fourier-series`), and the Fourier transform of an integrable function $f$ on $\mathbb{R}^n$ is
+({prf:ref}`def-fourier-series`), and the Fourier transform of an integrable
+function $f$ on $\mathbb{R}^n$ is
 $\hat f(\eta)=(2\pi)^{-n/2}\int_{\mathbb{R}^n}e^{-ix\cdot\eta}f(x)\,dx$
 ({prf:ref}`def-fourier-transform-l1`).
 

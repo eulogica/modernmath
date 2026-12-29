@@ -36,14 +36,14 @@
       the mean, with Parseval's identity, the uniqueness of the coefficients, and their decay
       for smooth functions. The page on
       [convergence at a point](42-harmonic-analysis/03-pointwise-convergence-fourier-series)
-      treats the Dirichlet kernel, the theorems of Dini and of Dirichlet and Jordan,
+      treats the Dirichlet kernel, Dini's criterion, the Dirichlet–Jordan theorem,
       divergence, and the Gibbs phenomenon. The page on
-      [summability](42-harmonic-analysis/04-summability-fourier-series) has the theorem of
-      Fejér and the Poisson integral.
+      [summability](42-harmonic-analysis/04-summability-fourier-series) has Fejér's theorem
+      and the Poisson integral.
     - >-
-      Fourier used these series for the
+      The same series give the solutions of the
       [heat equation](35-partial-differential-equations/19-heat-equation-fourier-series),
-      which is treated in the area [Partial differential equations](35-XX).
+      in the area [Partial differential equations](35-XX).
     - >-
       The [Stockwell transform](42-harmonic-analysis/01-stockwell-transform) modulates like
       the short-time Fourier transform, and dilates its window like the wavelet transform. Its
@@ -71,8 +71,8 @@
     - >-
       The [orthogonal polynomials](42-harmonic-analysis/05-orthogonal-polynomials) of a measure
       on the real line satisfy a recurrence with three terms, and their zeros are real and
-      simple. The page treats the general theory and the polynomials of Legendre, Chebyshev,
-      Hermite, and Laguerre.
+      simple. The page treats the general theory, the Legendre polynomials, the Chebyshev
+      polynomials, the Hermite polynomials, and the Laguerre polynomials.
     - >-
       This sub-area is also for other systems of orthogonal functions, for frames, for
       completeness, and for wavelets.

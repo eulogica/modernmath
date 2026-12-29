@@ -18,13 +18,13 @@ This page contains:
 
 \begin{definition}[Orthogonal polynomials]\label{def:orthogonal-polynomials}
 \uses{def:lebesgue-space}
-\source{\cite[Theorem~4.2, p.~209]{Atkinson1989} (for a weight)}
+\origin{\cite[Theorem~4.2, p.~209]{Atkinson1989} (for a weight)}
 A sequence $(q_n)_{n\ge0}$ of polynomials is a \emph{sequence of orthogonal polynomials} for $\mu$ if $q_n$ has the degree $n$ for every $n\ge0$ and $\langle q_n,q_k\rangle=0$ for $n\ne k$. It is \emph{orthonormal} if moreover $\|q_n\|=1$ for every $n$.
 \end{definition}
 
 \begin{theorem}[Existence and uniqueness]\label{thm:existence-orthogonal-polynomials}
 \uses{def:orthogonal-polynomials}
-\source{\cite[Theorems~4.2 and~4.3, with the corollary, pp.~209 and~212--213]{Atkinson1989}; \cite[Theorem~12.1, p.~136]{Powell1981} (for weights)}
+\origin{\cite[Theorems~4.2 and~4.3, with the corollary, pp.~209 and~212--213]{Atkinson1989}; \cite[Theorem~12.1, p.~136]{Powell1981} (for weights)}
 \begin{enumerate}
 \item There is exactly one sequence $(p_n)$ of monic orthogonal polynomials for $\mu$. The coefficients of $p_n$ are real. There is exactly one orthonormal sequence $(\varphi_n)$ of orthogonal polynomials with positive leading coefficients, and $\varphi_n=p_n/\|p_n\|$.
 \item Let $(q_n)$ be a sequence of orthogonal polynomials for $\mu$, and let $n\ge0$. Then $q_0,\dots,q_n$ is a basis of $\mathcal{P}_n$, and $\langle q_n,r\rangle=0$ for all $r\in\mathcal{P}_{n-1}$.
@@ -47,7 +47,7 @@ From now on, $p_n$ and $\varphi_n$ are the polynomials of Theorem~\ref{thm:exist
 
 \begin{proposition}[Extremal property]\label{prop:extremal-property-orthogonal-polynomials}
 \uses{thm:existence-orthogonal-polynomials}
-\source{\cite[Section~4.5, pp.~216--217]{Atkinson1989} (item (2), for a weight and continuous $f$)}
+\origin{\cite[Section~4.5, pp.~216--217]{Atkinson1989} (item (2), for a weight and continuous $f$)}
 Let $n\ge0$.
 \begin{enumerate}
 \item If $q$ is a monic polynomial of degree $n$, then $\|q\|\ge\|p_n\|$, with equality only for $q=p_n$.
@@ -66,7 +66,7 @@ Let $n\ge0$.
 
 \begin{theorem}[Three-term recurrence]\label{thm:three-term-recurrence}
 \uses{thm:existence-orthogonal-polynomials}
-\source{\cite[Theorem~11.3, pp.~131--132]{Powell1981}; \cite[Theorem~4.5, p.~214]{Atkinson1989}; \cite[Proposition~4.2.1, p.~108]{PasturShcherbina2011} (for weights)}
+\origin{\cite[Theorem~11.3, pp.~131--132]{Powell1981}; \cite[Theorem~4.5, p.~214]{Atkinson1989}; \cite[Proposition~4.2.1, p.~108]{PasturShcherbina2011} (for weights)}
 For $n\ge0$ let
 \[
 a_n=\frac1{\|p_n\|^2}\int x\,p_n(x)^2\,d\mu(x),\qquad b_{n+1}=\frac{\|p_{n+1}\|^2}{\|p_n\|^2}>0,
@@ -101,7 +101,7 @@ The polynomials $(-1)^np_n(-x)$ are monic of degree $n$, and they are pairwise o
 
 \begin{theorem}[Christoffel--Darboux formula]\label{thm:christoffel-darboux}
 \uses{thm:three-term-recurrence}
-\source{\cite[Theorem~4.6, p.~216]{Atkinson1989}; \cite[Proposition~4.2.1(iv), p.~108]{PasturShcherbina2011} (for weights); \cite[Theorem~2.18, p.~30]{DamanikPushnitskiSimon2008} (for matrix-valued measures)}
+\origin{\cite[Theorem~4.6, p.~216]{Atkinson1989}; \cite[Proposition~4.2.1(iv), p.~108]{PasturShcherbina2011} (for weights); \cite[Theorem~2.18, p.~30]{DamanikPushnitskiSimon2008} (for matrix-valued measures)}
 Let $n\ge0$. For $x,y\in\mathbb{C}$ with $x\ne y$ we have
 \[
 \sum_{k=0}^n\varphi_k(x)\varphi_k(y)=\sqrt{b_{n+1}}\;\frac{\varphi_{n+1}(x)\varphi_n(y)-\varphi_n(x)\varphi_{n+1}(y)}{x-y},
@@ -129,7 +129,7 @@ We let $y\to x$ and obtain the second formula.
 
 \begin{theorem}[Zeros]\label{thm:zeros-orthogonal-polynomials}
 \uses{thm:existence-orthogonal-polynomials}
-\source{\cite[Theorem~4.4, p.~213]{Atkinson1989}; \cite[Theorem~12.2, p.~137]{Powell1981} (for weights)}
+\origin{\cite[Theorem~4.4, p.~213]{Atkinson1989}; \cite[Theorem~12.2, p.~137]{Powell1981} (for weights)}
 For $n\ge1$ the polynomial $p_n$ has $n$ different zeros. They are real, and they are interior points of $I$.
 \end{theorem}
 
@@ -140,7 +140,7 @@ Let $x_1,\dots,x_m$ be the interior points of $I$ at which $p_n$ changes its sig
 
 \begin{theorem}[Interlacing of the zeros]\label{thm:interlacing-orthogonal-polynomials}
 \uses{thm:zeros-orthogonal-polynomials}
-\source{\cite[Corollary~2.24 with Remark~2, p.~33]{DamanikPushnitskiSimon2008} (for matrix-valued measures)}
+\origin{\cite[Corollary~2.24 with Remark~2, p.~33]{DamanikPushnitskiSimon2008} (for matrix-valued measures)}
 Let $n\ge1$. Then $p_n$ and $p_{n+1}$ have no common zero, and between two consecutive zeros of $p_{n+1}$ there is exactly one zero of $p_n$.
 \end{theorem}
 
@@ -151,7 +151,7 @@ Let $x_0<x_1<\dots<x_n$ be the zeros of $p_{n+1}$ (Theorem~\ref{thm:zeros-orthog
 
 \begin{proposition}[Jacobi matrix]\label{prop:jacobi-matrix-orthogonal-polynomials}
 \uses{thm:three-term-recurrence, def:characteristic-polynomial-endomorphism}
-\source{\cite[Theorem~2.22, p.~32]{DamanikPushnitskiSimon2008} (for matrix-valued measures)}
+\origin{\cite[Theorem~2.22, p.~32]{DamanikPushnitskiSimon2008} (for matrix-valued measures)}
 For $n\ge1$ let $J_n$ be the real symmetric $n\times n$ matrix with the diagonal entries $a_0,\dots,a_{n-1}$, with the entries $\sqrt{b_1},\dots,\sqrt{b_{n-1}}$ next to the diagonal on both sides, and with all other entries $0$. Then $p_n(z)=\det(zI_n-J_n)$ for $z\in\mathbb{C}$, where $I_n$ is the identity matrix. So the eigenvalues of $J_n$ are the zeros of $p_n$. If $\lambda$ is a zero of $p_n$, then $(\varphi_0(\lambda),\dots,\varphi_{n-1}(\lambda))^{\mathsf T}$ is an eigenvector of $J_n$ for $\lambda$.
 \end{proposition}
 
@@ -166,7 +166,7 @@ Let $p_n(\lambda)=0$ and $v=(\varphi_0(\lambda),\dots,\varphi_{n-1}(\lambda))^{\
 
 \begin{theorem}[Completeness]\label{thm:completeness-orthogonal-polynomials}
 \uses{thm:existence-orthogonal-polynomials, def:orthonormal-basis}
-\source{\cite[Theorem~4.7, p.~217]{Atkinson1989} (for a weight on a bounded interval and continuous functions)}
+\origin{\cite[Theorem~4.7, p.~217]{Atkinson1989} (for a weight on a bounded interval and continuous functions)}
 Suppose that $\int e^{c|x|}\,d\mu(x)<\infty$ for some $c>0$. This is the case, for example, if $I$ is bounded. Then $(\varphi_n)_{n\ge0}$ is an orthonormal basis of $L^2(\mu)$. So for every $f\in L^2(\mu)$
 \[
 f=\sum_{n=0}^\infty\langle f,\varphi_n\rangle\,\varphi_n\ \text{ in }L^2(\mu),\qquad\|f\|^2=\sum_{n=0}^\infty|\langle f,\varphi_n\rangle|^2.
@@ -190,7 +190,7 @@ If $I$ is bounded, one can also use the Weierstrass approximation theorem (Theor
 
 \begin{theorem}[Legendre polynomials]\label{thm:legendre-polynomials}
 \uses{def:orthogonal-polynomials}
-\source{\cite[Sections~15.11, 15.13, 15.14, and~15.21, pp.~303--309]{WhittakerWatson1920} (the integrals in item (1), and items (2) and (3)); \cite[Chapter~IV, Problem~21(b), p.~121]{ReedSimon1980} (item (4))}
+\origin{\cite[Sections~15.11, 15.13, 15.14, and~15.21, pp.~303--309]{WhittakerWatson1920} (the integrals in item (1), and items (2) and (3)); \cite[Chapter~IV, Problem~21(b), p.~121]{ReedSimon1980} (item (4))}
 For $n\ge0$ let
 \[
 P_n(x)=\frac1{2^n\,n!}\,\frac{d^n}{dx^n}(x^2-1)^n.
@@ -228,7 +228,7 @@ We multiply $p_{n+1}=xp_n-b_np_{n-1}$ (Theorem~\ref{thm:three-term-recurrence}) 
 
 \begin{theorem}[Chebyshev polynomials as orthogonal polynomials]\label{thm:chebyshev-polynomials-orthogonal}
 \uses{def:chebyshev-polynomials, def:orthogonal-polynomials, thm:three-term-recurrence}
-\source{\cite[Section~4.4, p.~211]{Atkinson1989} (item (1)); \cite[Example~12.13(3), p.~97]{MeiseVogt1997}}
+\origin{\cite[Section~4.4, p.~211]{Atkinson1989} (item (1)); \cite[Example~12.13(3), p.~97]{MeiseVogt1997}}
 Let $w(x)=(1-x^2)^{-1/2}$ on $(-1,1)$, and let $T_n$ be the Chebyshev polynomials (Definition~\ref{def:chebyshev-polynomials}).
 \begin{enumerate}
 \item The polynomials $T_n$ are orthogonal polynomials for the weight $w$. The integral $\int_{-1}^1T_n(x)^2\,w(x)\,dx$ is $\pi$ for $n=0$ and $\frac\pi2$ for $n\ge1$. The monic orthogonal polynomials are $1$ and $2^{1-n}T_n$ for $n\ge1$. In Theorem~\ref{thm:three-term-recurrence} we have $a_n=0$ for all $n$, $b_1=\frac12$, and $b_n=\frac14$ for $n\ge2$.
@@ -247,7 +247,7 @@ The substitution $x=\cos\theta$ gives $\int_{-1}^1h(x)\,w(x)\,dx=\int_0^\pi h(\c
 
 \begin{theorem}[Hermite polynomials]\label{thm:hermite-polynomials}
 \uses{def:orthogonal-polynomials}
-\source{\cite[Example~12.13(2) and Corollary~14.9, pp.~96 and~123]{MeiseVogt1997} (items (1) and (3)); \cite[Section~5.1, p.~129]{PasturShcherbina2011} (the recurrence)}
+\origin{\cite[Example~12.13(2) and Corollary~14.9, pp.~96 and~123]{MeiseVogt1997} (items (1) and (3)); \cite[Section~5.1, p.~129]{PasturShcherbina2011} (the recurrence)}
 For $n\ge0$ let
 \[
 H_n(x)=(-1)^n\,e^{x^2}\,\frac{d^n}{dx^n}e^{-x^2}.
@@ -280,7 +280,7 @@ This is $0$ if the degree of $q$ is less than $n$. For $q=H_n$ the derivative is
 
 \begin{theorem}[Laguerre polynomials]\label{thm:laguerre-polynomials}
 \uses{def:orthogonal-polynomials}
-\source{\cite[Equations~(4.4.15) and~(4.4.25), pp.~211--212 and~215]{Atkinson1989} (items (1) and (2) without the differential equation)}
+\origin{\cite[Equations~(4.4.15) and~(4.4.25), pp.~211--212 and~215]{Atkinson1989} (items (1) and (2) without the differential equation)}
 For $n\ge0$ let
 \[
 L_n(x)=\frac{e^x}{n!}\,\frac{d^n}{dx^n}\bigl(x^n\,e^{-x}\bigr)=\sum_{k=0}^n\binom nk\,\frac{(-1)^k}{k!}\,x^k.
