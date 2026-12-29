@@ -11857,6 +11857,14 @@
    "start": 238,
    "kind": "def"
   },
+  "MeasureTheory.VectorMeasure.regularSubmodule.integral_dualEquiv_symm": {
+   "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Dual.lean",
+   "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual",
+   "line": 262,
+   "end": 264,
+   "start": 259,
+   "kind": "theorem"
+  },
   "MeasureTheory.VectorMeasure.regularSubmodule.norm_def": {
    "file": "TauCeti/MeasureTheory/VectorMeasure/RegularSubmodule.lean",
    "module": "TauCeti.MeasureTheory.VectorMeasure.RegularSubmodule",
@@ -15252,6 +15260,30 @@
    "start": 369,
    "kind": "instance"
   },
+  "Seminorm.IsSymmetricGauge": {
+   "file": "TauCeti/Analysis/Convex/Majorization.lean",
+   "module": "TauCeti.Analysis.Convex.Majorization",
+   "line": 679,
+   "end": 681,
+   "start": 677,
+   "kind": "structure"
+  },
+  "Seminorm.IsSymmetricGauge.apply_le_of_abs_le": {
+   "file": "TauCeti/Analysis/Convex/Majorization.lean",
+   "module": "TauCeti.Analysis.Convex.Majorization",
+   "line": 735,
+   "end": 737,
+   "start": 733,
+   "kind": "theorem"
+  },
+  "Seminorm.IsSymmetricGauge.map_abs": {
+   "file": "TauCeti/Analysis/Convex/Majorization.lean",
+   "module": "TauCeti.Analysis.Convex.Majorization",
+   "line": 740,
+   "end": 742,
+   "start": 739,
+   "kind": "theorem"
+  },
   "SeminormFamily.frechetSeminorm": {
    "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
    "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
@@ -15282,6 +15314,38 @@
    "line": 61,
    "end": 66,
    "start": 59,
+   "kind": "theorem"
+  },
+  "SeparationQuotient.instLattice": {
+   "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+   "module": "TauCeti.Topology.Algebra.SeparationQuotient.Lattice",
+   "line": 71,
+   "end": 78,
+   "start": 69,
+   "kind": "instance"
+  },
+  "SeparationQuotient.instTopologicalLattice": {
+   "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+   "module": "TauCeti.Topology.Algebra.SeparationQuotient.Lattice",
+   "line": 80,
+   "end": 81,
+   "start": 80,
+   "kind": "instance"
+  },
+  "SeparationQuotient.mk_inf": {
+   "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+   "module": "TauCeti.Topology.Algebra.SeparationQuotient.Lattice",
+   "line": 55,
+   "end": 57,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "SeparationQuotient.mk_sup": {
+   "file": "TauCeti/Topology/Algebra/SeparationQuotient/Lattice.lean",
+   "module": "TauCeti.Topology.Algebra.SeparationQuotient.Lattice",
+   "line": 50,
+   "end": 52,
+   "start": 49,
    "kind": "theorem"
   },
   "Set.Countable.exists_polishSpace_forall_isClopen": {
@@ -24764,6 +24828,38 @@
    "start": 63,
    "kind": "def"
   },
+  "TauCeti.IsArchimedeanOrderUnit.isOrderUnitNorm": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 265,
+   "end": 273,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "TauCeti.IsArchimedeanOrderUnit.normedAddCommGroup": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 223,
+   "end": 229,
+   "start": 221,
+   "kind": "abbrev"
+  },
+  "TauCeti.IsArchimedeanOrderUnit.orderUnitSeminorm_eq_zero_iff": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 214,
+   "end": 219,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "TauCeti.IsArchimedeanOrderUnit.orderUnitSeminorm_le_iff": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 206,
+   "end": 211,
+   "start": 204,
+   "kind": "theorem"
+  },
   "TauCeti.IsBarrier": {
    "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Barrier",
@@ -24947,6 +25043,14 @@
    "end": 39,
    "start": 36,
    "kind": "def"
+  },
+  "TauCeti.IsEuclideanNeighborhoodRetract": {
+   "file": "TauCeti/Topology/EuclideanNeighborhoodRetract.lean",
+   "module": "TauCeti.Topology.EuclideanNeighborhoodRetract",
+   "line": 252,
+   "end": 254,
+   "start": 250,
+   "kind": "class"
   },
   "TauCeti.IsFactorMap.ergodic": {
    "file": "TauCeti/Dynamics/Ergodic/Factor.lean",
@@ -25426,6 +25530,54 @@
    "line": 366,
    "end": 368,
    "start": 365,
+   "kind": "theorem"
+  },
+  "TauCeti.IsOrderUnit": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 107,
+   "end": 108,
+   "start": 105,
+   "kind": "structure"
+  },
+  "TauCeti.IsOrderUnitNorm": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 257,
+   "end": 259,
+   "start": 253,
+   "kind": "structure"
+  },
+  "TauCeti.IsOrderUnitNorm.continuous_of_monotone": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 485,
+   "end": 487,
+   "start": 483,
+   "kind": "theorem"
+  },
+  "TauCeti.IsOrderUnitNorm.norm_map": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 417,
+   "end": 422,
+   "start": 415,
+   "kind": "theorem"
+  },
+  "TauCeti.IsOrderUnitNorm.norm_map_le": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 466,
+   "end": 474,
+   "start": 460,
+   "kind": "theorem"
+  },
+  "TauCeti.IsOrderUnitNorm.opNorm_eq_norm_apply": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 498,
+   "end": 502,
+   "start": 495,
    "kind": "theorem"
   },
   "TauCeti.IsPartialIsometry": {
@@ -26699,6 +26851,14 @@
    "end": 102,
    "start": 96,
    "kind": "theorem"
+  },
+  "TauCeti.NeighborhoodRetraction": {
+   "file": "TauCeti/Topology/EuclideanNeighborhoodRetract.lean",
+   "module": "TauCeti.Topology.EuclideanNeighborhoodRetract",
+   "line": 58,
+   "end": 66,
+   "start": 54,
+   "kind": "structure"
   },
   "TauCeti.NormedContDiffMapSupportedIn.continuousLinearEquiv": {
    "file": "TauCeti/Analysis/Distribution/TestFunction/Banach.lean",
@@ -29884,6 +30044,54 @@
    "start": 73,
    "kind": "theorem"
   },
+  "TauCeti.RealRMK.negPart": {
+   "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+   "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed",
+   "line": 205,
+   "end": 207,
+   "start": 202,
+   "kind": "def"
+  },
+  "TauCeti.RealRMK.negPart_apply_of_nonneg": {
+   "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+   "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed",
+   "line": 238,
+   "end": 247,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "TauCeti.RealRMK.posPart": {
+   "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+   "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed",
+   "line": 160,
+   "end": 161,
+   "start": 156,
+   "kind": "def"
+  },
+  "TauCeti.RealRMK.posPart_apply_le_of_le": {
+   "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+   "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed",
+   "line": 197,
+   "end": 199,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "TauCeti.RealRMK.posPart_apply_of_nonneg": {
+   "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+   "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed",
+   "line": 188,
+   "end": 193,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "TauCeti.RealRMK.posPart_sub_negPart_apply": {
+   "file": "TauCeti/MeasureTheory/Integral/RieszMarkovKakutani/Signed.lean",
+   "module": "TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed",
+   "line": 215,
+   "end": 217,
+   "start": 214,
+   "kind": "theorem"
+  },
   "TauCeti.RelationalConfiguration": {
    "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
    "module": "TauCeti.ModelTheory.RelationalConfiguration.Basic",
@@ -31580,6 +31788,14 @@
    "start": 81,
    "kind": "structure"
   },
+  "TauCeti.SymmetricGauge.apply_le_sum": {
+   "file": "TauCeti/Analysis/OperatorIdeal/SymmetricGauge/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Basic",
+   "line": 156,
+   "end": 158,
+   "start": 155,
+   "kind": "theorem"
+  },
   "TauCeti.SymmetricGauge.enorm_le_opGauge": {
    "file": "TauCeti/Analysis/OperatorIdeal/Family/SymmetricGauge.lean",
    "module": "TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge",
@@ -31602,6 +31818,14 @@
    "line": 203,
    "end": 208,
    "start": 202,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricGauge.iSup_le_apply": {
+   "file": "TauCeti/Analysis/OperatorIdeal/SymmetricGauge/Basic.lean",
+   "module": "TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Basic",
+   "line": 151,
+   "end": 153,
+   "start": 150,
    "kind": "theorem"
   },
   "TauCeti.SymmetricGauge.opGauge": {
@@ -35740,6 +35964,14 @@
    "start": 506,
    "kind": "theorem"
   },
+  "TauCeti.banachMazurDist": {
+   "file": "TauCeti/Analysis/Normed/Module/BanachMazur.lean",
+   "module": "TauCeti.Analysis.Normed.Module.BanachMazur",
+   "line": 69,
+   "end": 70,
+   "start": 66,
+   "kind": "def"
+  },
   "TauCeti.besselKernel": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
@@ -36570,6 +36802,14 @@
    "line": 68,
    "end": 74,
    "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.dense_setOf_exists_norm_apply_eq_norm": {
+   "file": "TauCeti/Analysis/Normed/Module/Dual/BishopPhelps.lean",
+   "module": "TauCeti.Analysis.Normed.Module.Dual.BishopPhelps",
+   "line": 326,
+   "end": 338,
+   "start": 324,
    "kind": "theorem"
   },
   "TauCeti.deriv_deriv_nonneg_of_isLocalMin": {
@@ -39959,6 +40199,14 @@
    "start": 393,
    "kind": "theorem"
   },
+  "TauCeti.isOrderUnitNorm_continuousMap_one": {
+   "file": "TauCeti/Analysis/Normed/Order/OrderUnit.lean",
+   "module": "TauCeti.Analysis.Normed.Order.OrderUnit",
+   "line": 397,
+   "end": 401,
+   "start": 395,
+   "kind": "theorem"
+  },
   "TauCeti.isPartialIsometry_iff_isStarProjection_mul_star_self": {
    "file": "TauCeti/Algebra/Star/PartialIsometry.lean",
    "module": "TauCeti.Algebra.Star.PartialIsometry",
@@ -40399,6 +40647,14 @@
    "start": 431,
    "kind": "theorem"
   },
+  "TauCeti.le_iff_forall_monotone_dual_le": {
+   "file": "TauCeti/Analysis/Convex/Cone/PositiveDual.lean",
+   "module": "TauCeti.Analysis.Convex.Cone.PositiveDual",
+   "line": 48,
+   "end": 56,
+   "start": 45,
+   "kind": "theorem"
+  },
   "TauCeti.le_setAverage_ball_of_laplacian_nonneg": {
    "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
@@ -40573,6 +40829,14 @@
    "line": 240,
    "end": 243,
    "start": 238,
+   "kind": "theorem"
+  },
+  "TauCeti.lowerSemicontinuous_iSup_nhds": {
+   "file": "TauCeti/Topology/Semicontinuity/Basic.lean",
+   "module": "TauCeti.Topology.Semicontinuity.Basic",
+   "line": 46,
+   "end": 52,
+   "start": 45,
    "kind": "theorem"
   },
   "TauCeti.lowerSemicontinuous_norm_comp_toWeakSpace_symm": {
@@ -41461,6 +41725,14 @@
    "line": 142,
    "end": 146,
    "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.not_countable_of_mem_residual": {
+   "file": "TauCeti/Topology/Baire/Perfect.lean",
+   "module": "TauCeti.Topology.Baire.Perfect",
+   "line": 58,
+   "end": 60,
+   "start": 57,
    "kind": "theorem"
   },
   "TauCeti.not_ergodic_id_count": {
