@@ -64,8 +64,8 @@ $X=XAX=(YA)X=Y(AX)=YAY=Y$.
 
 \begin{definition}[Moore--Penrose inverse]\label{def:moore-penrose-inverse}
 \uses{thm:penrose-equations}
-\source{\cite[Section~19.1, p.~392, and Problem~19.3, p.~412]{Higham1996}; \cite[6.68, p.~221]{Axler2024} (by
-  Proposition~\ref{prop:geometry-of-the-moore-penrose-inverse}(2))}
+\source{\cite[Section~19.1, p.~392, and Problem~19.3, p.~412]{Higham1996}; \cite[6.68, p.~221]{Axler2024} (an equivalent definition, by
+  the inverse of the restriction of $A$ to $(\ker A)^\perp$)}
 The matrix $X$ in Theorem~\ref{thm:penrose-equations} is the \emph{Moore--Penrose inverse} or \emph{pseudoinverse} $A^+$ of $A$.
 \end{definition}
 
@@ -117,7 +117,7 @@ Let $A\in M_{m,n}(\mathbb{C})$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:penrose-equations, thm:finite-dimensional-spectral-theorem}
+\uses{thm:penrose-equations, thm:finite-dimensional-spectral-theorem, thm:singular-value-decomposition}
 (1) The four equations for $X$ and $A$ are symmetric in $A$ and $X$, so $(A^+)^+=A$. If $A=USV^*$ is a singular value decomposition, then
 $A^*=VS^{\mathsf T}U^*$ is one, and $(A^*)^+=U(S^{\mathsf T})^+V^*=(VS^+U^*)^*$. For real $A$ the matrices $U$ and $V$ can be chosen real
 (Theorem~\ref{thm:singular-value-decomposition}(3)). The last statement is clear from the equations.
@@ -384,7 +384,8 @@ numbers are $(s_1^2-s_r^2)/(s_1^2+s_r^2)$. For a smaller $w$ the second number i
 \end{proof}
 
 \begin{example}[Vectors, a line, and a discontinuity]\label{ex:moore-penrose-inverse}
-\uses{def:moore-penrose-inverse, thm:linear-systems-and-the-moore-penrose-inverse, cor:continuity-of-the-moore-penrose-inverse}
+\uses{def:moore-penrose-inverse, prop:full-rank-factorisation, thm:linear-systems-and-the-moore-penrose-inverse,
+cor:continuity-of-the-moore-penrose-inverse}
 \begin{enumerate}
 \item For $v\in\mathbb{C}^n$ with $v\neq0$ we have $v^+=v^*/\|v\|^2$ by Proposition~\ref{prop:full-rank-factorisation}(1). For
   $u\in\mathbb{C}^m$ and $v\in\mathbb{C}^n$ with $u,v\neq0$ the matrix $uv^*$ of rank $1$ has

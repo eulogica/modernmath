@@ -410,6 +410,8 @@ numbers are $(s_1^2-s_r^2)/(s_1^2+s_r^2)$. For a smaller $w$ the second number i
 :::{prf:example} Vectors, a line, and a discontinuity
 :label: ex-moore-penrose-inverse
 
+cor:continuity-of-the-moore-penrose-inverse}
+
 1. For $v\in\mathbb{C}^n$ with $v\neq0$ we have $v^+=v^*/\|v\|^2$ by {prf:ref}`prop-full-rank-factorisation`(1). For
    $u\in\mathbb{C}^m$ and $v\in\mathbb{C}^n$ with $u,v\neq0$ the matrix $uv^*$ of rank $1$ has
 
