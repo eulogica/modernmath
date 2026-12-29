@@ -43,15 +43,17 @@
       characteristic \(p\), invariant theory, and the combinatorics of commutative rings.
 13Bxx:
   title: Commutative ring extensions and related topics
-  topics: integral extensions, localisation of modules, and completion
+  topics: integral extensions, normal domains, localisation, and completion
   description: >-
     Extensions of commutative rings: integral elements, the prime ideals of integral
-    extensions, localisation of modules, and adic completion.
+    extensions, normal domains, localisation of modules, and adic completion.
   about:
     - >-
       An element of a commutative ring is
       [integral](13-commutative-algebra/03-integral-extensions) over a subring if it is a root
-      of a polynomial with coefficients in the subring and leading coefficient \(1\). The
+      of a polynomial with coefficients in the subring and leading coefficient \(1\). An
+      integral domain is [normal](13-commutative-algebra/19-normal-domains) if it contains all
+      elements of its field of fractions that are integral over it. The
       [localisation of a module](13-commutative-algebra/14-localisation-of-modules) consists
       of fractions, and it preserves exact sequences. The
       [adic completion](13-commutative-algebra/09-adic-completion) of a module replaces it by
@@ -69,7 +71,15 @@
     - >-
       The [Krull dimension](13-commutative-algebra/07-krull-dimension-and-height) of a
       commutative ring is the supremum of the lengths of the chains of its prime ideals, where
-      the length counts the strict inclusions. A module is
+      the length counts the strict inclusions. For an integral domain that is a finitely
+      generated algebra over a field, it is the
+      [transcendence degree](13-commutative-algebra/18-dimension-of-finitely-generated-algebras)
+      of the field of fractions. For a
+      [Noetherian local ring](13-commutative-algebra/21-dimension-of-noetherian-local-rings) it
+      is the least number of elements of the maximal ideal that generate an ideal with a
+      quotient of finite length.
+    - >-
+      A module is
       [faithfully flat](13-commutative-algebra/08-faithfully-flat-modules) if tensoring with
       it preserves and reflects exactness. The
       [rank](13-commutative-algebra/11-torsion-and-rank-of-modules) of a module over an
@@ -80,13 +90,42 @@
     - >-
       This sub-area is also for injective modules, Cohen–Macaulay modules, class groups of
       divisors, complete intersections, and module categories.
+  start:
+    - heading: Dimension
+      entries:
+        - entry: 13-commutative-algebra/07-krull-dimension-and-height
+          text: Krull dimension and height
+          about: Chains of prime ideals, and Krull's height theorem.
+        - entry: 13-commutative-algebra/18-dimension-of-finitely-generated-algebras
+          text: Dimension of finitely generated algebras
+          about: Dimension and transcendence degree, quotients, and fibres.
+        - entry: 13-commutative-algebra/21-dimension-of-noetherian-local-rings
+          text: Dimension of Noetherian local rings
+          about: Systems of parameters, Hilbert–Samuel polynomials, and multiplicities.
+    - heading: Modules
+      entries:
+        - entry: 13-commutative-algebra/08-faithfully-flat-modules
+          text: Faithfully flat modules
+          about: Modules whose tensor products preserve and reflect exactness.
+        - entry: 13-commutative-algebra/11-torsion-and-rank-of-modules
+          text: Torsion and rank of modules
+          about: Modules over integral domains.
+        - entry: 13-commutative-algebra/17-locally-free-modules
+          text: Locally free modules
+          about: Finitely generated projective modules, and the Picard group.
 13Dxx:
   title: Homological methods in commutative ring theory
-  topics: local cohomology and regular sequences
+  topics: Hilbert polynomials, local cohomology, and regular sequences
   description: >-
-    Homological methods for commutative rings: local cohomology modules, their computation,
-    and their relation to regular sequences.
+    Homological methods for commutative rings: Hilbert functions and polynomials of graded
+    modules, and local cohomology with its relation to regular sequences.
   about:
+    - >-
+      The Hilbert function of a graded module gives the lengths of its components. Over a
+      polynomial ring over a field its values in large degrees are those of a polynomial, the
+      [Hilbert polynomial](13-commutative-algebra/20-hilbert-polynomials), if the module is
+      finitely generated. The degree of the polynomial is one less than the dimension of the
+      module, unless the polynomial is zero.
     - >-
       The [local cohomology](13-commutative-algebra/101-local-cohomology) of a module with
       respect to an ideal consists of the derived functors of the functor that takes the
@@ -97,7 +136,7 @@
       [derived functors](18-category-theory/108-k-injective-complexes-and-derived-functors).
     - >-
       This sub-area is also for resolutions, homological dimension, Tor and Ext, derived
-      categories, deformations, \(K\)-theory, and Hilbert functions.
+      categories, deformations, and \(K\)-theory.
 13Exx:
   title: Chain conditions, finiteness conditions in commutative ring theory
   topics: commutative Noetherian and Artinian rings, and modules of finite length

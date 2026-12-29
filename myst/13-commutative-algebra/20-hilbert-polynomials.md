@@ -512,7 +512,8 @@ defines the degree of a projective algebraic set by the leading coefficient of t
 polynomial (p. 52 of {cite}`Hartshorne1977`). In the book of Greuel and Pfister the Hilbert series
 of an ideal is computed from the initial ideal (Section 5.2, pp. 319–322 of
 {cite}`GreuelPfister2008`). Matsumura uses Hilbert functions of associated graded rings to develop
-the dimension theory of local rings (Section 13, pp. 92–102 of {cite}`Matsumura1986`).
+the dimension theory of local rings (Section 13, pp. 92–102 of {cite}`Matsumura1986`), which is
+the subject of [](#sec-dimension-of-noetherian-local-rings).
 
 % formalisation-note
 

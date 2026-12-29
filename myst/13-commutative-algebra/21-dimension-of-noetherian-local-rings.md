@@ -489,11 +489,12 @@ Let $k$ be a field.
 
 Matsumura attributes the dimension theory of Noetherian rings to Krull, with the notion of a
 regular local ring and the methods of localisation and completion (Introduction, pp. ix–x, and p.
-92 of {cite}`Matsumura1986`). In an article of 1938 on the dimension theory of local rings Krull
-studied the associated graded ring $\operatorname{gr}_{\mathfrak{m}}(A)$, which is a polynomial
-ring over the residue field modulo a homogeneous ideal (p. 97 of {cite}`Matsumura1986`). He proved
-the height theorem by an induction on the number of the generators, without the Hilbert–Samuel
-function (p. 100 of {cite}`Matsumura1986`).
+92 of {cite}`Matsumura1986`). In an article of 1938 on the dimension theory of local rings
+{cite:p}`Krull1938` Krull studied the associated graded ring
+$\operatorname{gr}_{\mathfrak{m}}(A)$, which is a polynomial ring over the residue field modulo a
+homogeneous ideal (p. 97 of {cite}`Matsumura1986`). He proved the height theorem by an induction
+on the number of the generators, without the Hilbert–Samuel function (p. 100 of
+{cite}`Matsumura1986`).
 
 According to Matsumura, Chevalley initiated the theory of the multiplicities of local rings in the
 1940s and applied it to the intersection of algebraic varieties, and Samuel simplified it in 1951
