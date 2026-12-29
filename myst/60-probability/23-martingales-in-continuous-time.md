@@ -556,7 +556,9 @@ Lebesgue spaces, and as the first general exposition of the theory (p. 860 of {c
 The text follows Kallenberg (Chapter 9 of {cite}`Kallenberg2021`). The direct proof of the uniform integrability in
 {prf:ref}`lem-reversed-submartingales` takes the place of a decomposition of the submartingale in Kallenberg's proof. Pham's book on
 stochastic control lists the theorems for right-continuous martingales with left limits without proofs (Section 1.1.4 of
-{cite}`Pham2009`).
+{cite}`Pham2009`). Durrett computes the probabilities and the expectation in {prf:ref}`ex-exit-of-brownian-motion-from-an-interval` in the
+same way, and leaves the formula for $\mathbb{E}(e^{-\lambda\tau})$ as an exercise that uses the strong Markov property (Theorems 7.5.3
+and 7.5.5, pp. 376–377, and Exercise 7.5.3, p. 379 of {cite}`Durrett2019`).
 
 % formalisation-note
 

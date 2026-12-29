@@ -594,6 +594,7 @@ uniform motion with the velocity $a$.
 \begin{example}[Ruin of an insurance company]\label{ex:ruin-probability}
 \uses{def:compound-poisson-process, prop:martingales-of-compound-poisson-processes, thm:maximal-inequalities-continuous-time,
   thm:limit-theorems-for-poisson-processes, thm:strong-law-of-large-numbers, thm:rules-for-gamma-distributions}
+\source{\cite[Example~2.6.11, pp.~100--101]{Durrett2019} (the model with $\lambda=1$, and the ruin for large claims in item (2))}
 An insurance company has the capital $x\geq0$ at the time $0$ and receives premiums at the constant rate $c>0$. The claims arrive at the
 jump times of a Poisson process $N$ with the rate $\lambda>0$, and their amounts $Y_1,Y_2,\dots$ are positive, independent of each other and
 of $N$, and have the same distribution. The capital at the time $t$ is $x+ct-X_t$, where $X_t=\sum_{n\leq N_t}Y_n$. Ruin is the event that

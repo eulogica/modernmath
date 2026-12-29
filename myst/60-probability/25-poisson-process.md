@@ -633,6 +633,10 @@ Kallenberg's book on processes with jumps at random times whose compensator is n
 Jacod, for the extension to processes with marks (Theorem 15.17, p. 337, and p. 867 of {cite}`Kallenberg2021`). The direct proof on this
 page uses only the definition of a martingale and approximation by step functions.
 
+Hunt proved the strong Markov property for the Brownian motion in 1956, and described the changes that are needed for processes with
+stationary independent increments (Theorem 2.5, p. 297, and Section 3.1, p. 300 of {cite}`Hunt1956`). The proof of
+{prf:ref}`thm-strong-markov-property-of-poisson-processes` on this page uses optional sampling instead.
+
 The definition by Poisson increments, the construction from exponential waiting times, and the characterisations by stationary independent
 increments follow Billingsley (Section 23 of {cite}`Billingsley1995`) and Durrett (Section 3.7 of {cite}`Durrett2019`). The formula in
 {prf:ref}`thm-poisson-process-from-waiting-times`(1), from which this page derives both the independence of the increments and the uniform

@@ -488,6 +488,7 @@ continuity $X_t(\omega)=0$ for all $t\geq s$.
 
 \begin{example}[Exit of Brownian motion from an interval]\label{ex:exit-of-brownian-motion-from-an-interval}
 \uses{def:brownian-motion, prop:martingales-of-brownian-motion, thm:optional-sampling-continuous-time, thm:reflection-principle}
+\source{\cite[Theorems~7.5.3 and~7.5.5, pp.~376--377, and Exercise~7.5.3, p.~379]{Durrett2019}}
 Let $B$ be a Brownian motion whose paths are all continuous, let $a<0<b$, and let $\tau=\inf\{t\geq0:B_t\notin(a,b)\}$ be the first time at
 which $B$ leaves the interval $(a,b)$. Then $\tau$ is almost surely finite, and
 \[
@@ -538,6 +539,9 @@ first general exposition of the theory \cite[p.~860]{Kallenberg2021}. We have no
 The text follows Kallenberg \cite[Chapter~9]{Kallenberg2021}. The direct proof of the uniform integrability in
 Lemma~\ref{lem:reversed-submartingales} takes the place of a decomposition of the submartingale in Kallenberg's proof. Pham's book on
 stochastic control lists the theorems for right-continuous martingales with left limits without proofs \cite[Section~1.1.4]{Pham2009}.
+Durrett computes the probabilities and the expectation in Example~\ref{ex:exit-of-brownian-motion-from-an-interval} in the same way, and
+leaves the formula for $\mathbb{E}(e^{-\lambda\tau})$ as an exercise that uses the strong Markov property \cite[Theorems~7.5.3 and~7.5.5,
+pp.~376--377, and Exercise~7.5.3, p.~379]{Durrett2019}.
 
 % formalisation-note
 

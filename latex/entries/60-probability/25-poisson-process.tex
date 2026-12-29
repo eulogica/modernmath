@@ -395,6 +395,8 @@ and~\ref{prop:usual-augmentation}(3) the process $N_t-\lambda t$ is a martingale
 
 \begin{theorem}[Strong Markov property of Poisson processes]\label{thm:strong-markov-property-of-poisson-processes}
 \uses{def:poisson-process, def:stopping-time}
+\source{\cite[Theorem~2.5, p.~297, and Section~3.1, p.~300]{Hunt1956} (for processes with stationary independent increments, with other
+  assumptions on the random time)}
 Let $N$ be a Poisson process with the rate $\lambda$ with respect to $(\mathcal{F}_t)$, and let $\tau$ be a stopping time of the filtration
 $(\mathcal{F}_{t+})$ that is finite almost surely. Let $N'_t=N_{\tau+t}-N_\tau$ on $\{\tau<\infty\}$ and $N'_t=0$ on $\{\tau=\infty\}$. Then
 $N'$ is a Poisson process with the rate $\lambda$, and it is independent of the $\sigma$-algebra $\mathcal{F}_{\tau+}$ of the past of $\tau$
@@ -560,6 +562,7 @@ Corollary~\ref{cor:convergence-in-distribution-characteristic-functions}.
 
 \begin{example}[The interval around a given time]\label{ex:interval-between-jumps-around-a-given-time}
 \uses{def:poisson-process, thm:waiting-times-of-poisson-processes, thm:layer-cake, cor:independence-criteria}
+\source{\cite[Exercise~2.6.5, p.~104]{Durrett2019} (the distribution of $A_t$)}
 Let $N$ be a Poisson process with the rate $\lambda>0$, and let $t>0$. Let $A_t=t-T_{N_t}$ be the time that has passed since the last jump
 before or at the time $t$, or since the time $0$ if there is no such jump. Let $R_t=T_{N_t+1}-t$ be the time until the next jump. For
 $0\leq a\leq t$ and $r\geq0$ the event $A_t\geq a$, $R_t>r$ means that there is no jump in $(t-a,t+r]$. So
@@ -595,6 +598,10 @@ The characterisation by a martingale in Theorem~\ref{thm:poisson-processes-and-c
 Kallenberg's book on processes with jumps at random times whose compensator is not random. He names Watanabe, for a paper of 1964, and
 Jacod, for the extension to processes with marks \cite[Theorem~15.17, p.~337, and p.~867]{Kallenberg2021}. The direct proof on this page
 uses only the definition of a martingale and approximation by step functions.
+
+Hunt proved the strong Markov property for the Brownian motion in 1956, and described the changes that are needed for processes with
+stationary independent increments \cite[Theorem~2.5, p.~297, and Section~3.1, p.~300]{Hunt1956}. The proof of
+Theorem~\ref{thm:strong-markov-property-of-poisson-processes} on this page uses optional sampling instead.
 
 The definition by Poisson increments, the construction from exponential waiting times, and the characterisations by stationary independent
 increments follow Billingsley \cite[Section~23]{Billingsley1995} and Durrett \cite[Section~3.7]{Durrett2019}. The formula in
