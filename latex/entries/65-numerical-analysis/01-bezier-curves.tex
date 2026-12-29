@@ -338,10 +338,16 @@ Bernstein polynomials but related to them \cite[p.~399]{Agoston2005}. Bernstein 
 
 Buss proves the properties of the Bernstein polynomials, the formula for the derivative, de Casteljau's algorithm, the subdivision, and the elevation of the degree \cite[Sections~VII.6 to~VII.9]{Buss2003}. He states the variation diminishing property for lines and planes and sketches a proof by repeated subdivision in an
 exercise \cite[p.~168 and Exercise~VII.9]{Buss2003}. De Boor obtains such a property for all splines from the insertion of knots \cite[Section~13]{deBoor1993}; the case of Bézier curves is contained in it because of Example~\ref{ex:bernstein-polynomials-as-b-splines}. The proof on this page uses Descartes' rule of signs.
+De Boor deduces from his theorem that a spline function is convex if its control polygon is convex; Corollary~\ref{cor:convex-control-polygon} treats control points in the plane that are the vertices of a convex polygon.
+
+For real polynomials a bound for the distance to the control polygon by second differences is in a paper of Nairn, Peters, and Lutterkort of 1999, according to Li, Peters, and Roulier, who deduce from it a bound for curves with the constant
+$\frac1{2n}\lfloor\frac n2\rfloor\lceil\frac n2\rceil$ and the factor $4^{-k}$ after $k$ subdivisions \cite[Lemma~6.1, p.~13]{LiPetersRoulier2013}, \cite{NairnPetersLutterkort1999}. For even $n$ this constant is the number $\frac n8$ of Theorem~\ref{thm:control-polygon-distance}, and for
+odd $n$ it is smaller.
 
 Agoston develops the same theory a second time with multiaffine maps \cite[Section~11.5.2]{Agoston2005}; see Page~\ref{sec:b-spline-curves}.
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib. The Bernstein polynomials, their derivatives, and their linear independence are in \nolinkurl{Mathlib/RingTheory/Polynomial/Bernstein.lean} (by Kim Morrison). Descartes' rule of signs is in
-\nolinkurl{Mathlib/Algebra/Polynomial/RuleOfSigns.lean} (by Alex Meiburg). Bézier curves and de Casteljau's algorithm were not found in Mathlib or in the Tau Ceti library at the commits used here.
+\nolinkurl{Mathlib/Algebra/Polynomial/RuleOfSigns.lean} (by Alex Meiburg). In Mathlib a Bézier curve appears as the Bernstein approximation of a continuous map on $[0,1]$ that has the
+control points as its values at the points $\frac in$, in \nolinkurl{Mathlib/Analysis/SpecialFunctions/Bernstein.lean} (by Kim Morrison). De Casteljau's algorithm was not found in Mathlib or in the Tau Ceti library at the commits used here.

@@ -398,6 +398,7 @@ a book by Lyche and Mørken (Theorem 10.5 of {cite}`LycheMorken2026`); Powell ha
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, which defines the number of sign changes of a finite list in `Mathlib/Data/List/SignVariations.lean` (by Tomaz Mascarenhas). A search for splines, B-splines, truncated powers,
-and Marsden's identity found nothing in Mathlib and in the Tau Ceti library at the commits used here. The Bernstein polynomials of {prf:ref}`ex-bernstein-polynomials-as-b-splines` are in `Mathlib/RingTheory/Polynomial/Bernstein.lean` (by
+The formalisation links on this page point to Mathlib and to the Tau Ceti library. Mathlib defines the number of sign changes of a finite list in `Mathlib/Data/List/SignVariations.lean` (by Tomaz Mascarenhas). The Tau Ceti library
+has the functions $M_k$ of {prf:ref}`ex-cardinal-b-splines` as densities of sums of independent random variables that are uniformly distributed on $(0,1]$, with their formula in terms of truncated powers, in
+`TauCeti/Probability/Distributions/IrwinHall/PDF.lean` (by Codex). Splines and B-splines with arbitrary knots and Marsden's identity were not found in the two libraries at the commits used here. The Bernstein polynomials of {prf:ref}`ex-bernstein-polynomials-as-b-splines` are in `Mathlib/RingTheory/Polynomial/Bernstein.lean` (by
 Kim Morrison).

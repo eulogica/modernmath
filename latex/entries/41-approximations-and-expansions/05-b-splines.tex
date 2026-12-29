@@ -22,7 +22,7 @@ $1$.
 \subsection{Spaces of splines}\label{sec:spaces-of-splines}
 
 \begin{definition}[Splines]\label{def:spline}
-\origin{\cite[Section~3.4 (with $m_j=1$) and (21.17), p.~257]{Powell1981}}
+\origin{\cite[Section~3.4]{Powell1981} (for $m_j=1$); \cite[(21.17), p.~257]{Powell1981} (for $m_j\le k$); \cite[Theorem~6]{deBoor1993}}
 Let $a<b$, let $a<\xi_1<\dots<\xi_r<b$ with $r\ge0$, and let $m_1,\dots,m_r$ be integers with $1\le m_j\le k+1$. Let $\xi_0=a$ and $\xi_{r+1}=b$. A \emph{spline of degree $k$} on $[a,b]$ with the inner knots $\xi_j$ of the multiplicities
 $m_j$ is a function $s\colon[a,b]\to\mathbb{R}$ with the following properties.
 \begin{enumerate}
@@ -123,7 +123,7 @@ and for $t_i=t_{i+k}$ we have $N_{i,k-1}=0$. So the sum is $(y-x)\sum_i\psi_{i,k
 
 \begin{corollary}[Partition of unity and averages of knots]\label{cor:b-spline-partition-of-unity}
 \uses{def:b-spline}
-\origin{\cite[(4.6)--(4.8)]{deBoor1993}; \cite[Theorem~20.1 and (21.19)]{Powell1981}}
+\origin{\cite[(4.6)--(4.8)]{deBoor1993}; \cite[Theorem~20.1]{Powell1981} (for the first formula and simple knots)}
 Let $t$ be a knot sequence. Then $\sum_iN_{i,k}(x)=1$ for all $x\in\mathbb{R}$. If $k\ge1$, then
 \[
 \sum_{i\in\mathbb{Z}}t_i^*\,N_{i,k}(x)=x\qquad\text{with}\quad t_i^*=\frac{t_{i+1}+\dots+t_{i+k}}k.
@@ -187,7 +187,8 @@ $N_{i,k}$ is a spline on $[a,b]$ in the sense of Definition~\ref{def:spline}, an
 
 \begin{theorem}[Derivatives and integrals]\label{thm:b-spline-derivative}
 \uses{def:b-spline}
-\origin{\cite[(10.3)--(10.5)]{deBoor1993}; \cite[Theorem~VIII.8, p.~221]{Buss2003} and \cite[Exercises~19.3 and~19.8]{Powell1981} (for the derivative and for the integral)}
+\origin{\cite[(10.3)--(10.5)]{deBoor1993}; \cite[Theorem~VIII.8, p.~221]{Buss2003} and \cite[Exercise~19.3]{Powell1981} (for the derivative);
+  \cite[(22.40), p.~275]{Powell1981} (for the integral)}
 Let $t$ be a knot sequence.
 \begin{enumerate}
 \item Let $k\ge1$, let $(c_i)_{i\in\mathbb{Z}}$ be real numbers, and let $s=\sum_ic_iN_{i,k}$. The derivative of $s$ from the right is
@@ -335,13 +336,14 @@ index $j$ is larger for a larger point $x$. Hence $S^-(s(x_1),\dots,s(x_r))\le S
 
 \begin{theorem}[Zeros of a spline]\label{thm:spline-zeros}
 \uses{def:b-spline}
-\origin{\cite[Theorem~19.1]{Powell1981} (for simple knots); see also \cite[Theorem~10.5]{LycheMorken2026}}
+\origin{\cite[Theorem~19.1]{Powell1981} (for simple knots)}
 Let $t$ be a knot sequence, let $l\le m$, let $c_l,\dots,c_m$ be real numbers, and let $s=\sum_{i=l}^mc_iN_{i,k}$. Suppose that $s$ is not identically $0$ on any of the intervals $(t_j,t_{j+1})$ with $t_l\le t_j<t_{j+1}\le t_{m+k+1}$, and that there is
 such an interval. Then $s$ has at most $m-l$ different zeros in the open interval $(t_l,t_{m+k+1})$.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:b-spline-support, thm:spline-sign-changes, def:number-of-sign-changes}
+\source{see also \cite[Theorem~10.5]{LycheMorken2026} (for knots with multiplicities)}
 Let $e=\sum_{i=l}^mN_{i,k}$. We show that $e(x)>0$ for $t_l<x<t_{m+k+1}$. Let $j$ be the index with $t_j\le x<t_{j+1}$. Then $j\le m+k$. If $t_{j-k}=x$, then $l<j-k\le m$, and $N_{j-k,k}(x)=1$ by Proposition~\ref{prop:b-spline-support}(3).
 Otherwise $t_{j-k}<x$. Let $i_0\ge j-k$ be the largest index with $t_{i_0}<x$. For $j-k\le i\le i_0$ we have $t_i<x<t_{i+k+1}$, so $N_{i,k}(x)>0$. Since $l\le i_0$, $j-k\le m$, and $l\le m$, one of these indices lies between $l$ and $m$.
 
@@ -356,7 +358,7 @@ $r\le m-l$ by Theorem~\ref{thm:spline-sign-changes}.
 
 \begin{example}[Bernstein polynomials]\label{ex:bernstein-polynomials-as-b-splines}
 \uses{def:b-spline, thm:marsden-identity, def:bernstein-polynomials, cor:b-spline-smoothness}
-\origin{\cite[(3.5)--(3.7)]{deBoor1993}; see also \cite[Theorem~2.5]{LycheMorken2026}}
+\origin{\cite[(3.5)--(3.7)]{deBoor1993}}
 Let $t_0=\dots=t_k=0$ and $t_{k+1}=\dots=t_{2k+1}=1$. Then
 \[
 N_{i,k}(x)=\binom kix^i(1-x)^{k-i}\qquad(0\le i\le k,\ 0\le x<1).
@@ -409,6 +411,7 @@ a book by Lyche and Mørken \cite[Theorem~10.5]{LycheMorken2026}; Powell has the
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, which defines the number of sign changes of a finite list in \nolinkurl{Mathlib/Data/List/SignVariations.lean} (by Tomaz Mascarenhas). A search for splines, B-splines, truncated powers,
-and Marsden's identity found nothing in Mathlib and in the Tau Ceti library at the commits used here. The Bernstein polynomials of Example~\ref{ex:bernstein-polynomials-as-b-splines} are in \nolinkurl{Mathlib/RingTheory/Polynomial/Bernstein.lean} (by
+The formalisation links on this page point to Mathlib and to the Tau Ceti library. Mathlib defines the number of sign changes of a finite list in \nolinkurl{Mathlib/Data/List/SignVariations.lean} (by Tomaz Mascarenhas). The Tau Ceti library
+has the functions $M_k$ of Example~\ref{ex:cardinal-b-splines} as densities of sums of independent random variables that are uniformly distributed on $(0,1]$, with their formula in terms of truncated powers, in
+\nolinkurl{TauCeti/Probability/Distributions/IrwinHall/PDF.lean} (by Codex). Splines and B-splines with arbitrary knots and Marsden's identity were not found in the two libraries at the commits used here. The Bernstein polynomials of Example~\ref{ex:bernstein-polynomials-as-b-splines} are in \nolinkurl{Mathlib/RingTheory/Polynomial/Bernstein.lean} (by
 Kim Morrison).

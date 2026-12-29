@@ -43,7 +43,7 @@ $gh$ vanishes on $T$.
 :::
 
 :::{prf:proof}
-By the product rule $(gh)^{(j)}=\sum_{i=0}^j\binom jig^{(i)}h^{(j-i)}$ at every node at which $g$ and $h$ are $j$ times differentiable. This proves the last claim.
+By the product rule and induction on $j$, $(gh)^{(j)}=\sum_{i=0}^j\binom jig^{(i)}h^{(j-i)}$ at every node at which $g$ and $h$ are $j$ times differentiable. This proves the last claim.
 
 Let $z$ be a real number and $m\ge1$. A polynomial $p$ of degree at most $N$ is equal to its Taylor polynomial $\sum_{j=0}^N\frac{p^{(j)}(z)}{j!}(x-z)^j$ ({prf:ref}`prop-taylor-polynomial-derivatives`(1)). So $p$ is divisible
 by $(x-z)^m$ if and only if $p^{(j)}(z)=0$ for $0\le j<m$. Let $z_1,\dots,z_r$ be the different nodes. The polynomials $(x-z_k)^{m(z_k)}$ have no common zeros, so a polynomial is divisible by all of
@@ -153,7 +153,7 @@ f[t_2]&f[t_1,t_2]&f[t_0,t_1,t_2]\\
 f[t_3]&f[t_2,t_3]&f[t_1,t_2,t_3]&f[t_0,t_1,t_2,t_3]
 \end{array}\right.
 $$
-and the numbers at the ends of its rows are the coefficients of the Newton form. If another node is added, one computes one more row.
+and the numbers at the ends of its rows are the coefficients of the Newton form. If another node is added at the end that is equal to the last one or different from all others, one computes one more row.
 
 (sec-divided-difference-mean-value)=
 ## Mean value theorem and error of interpolation
@@ -347,7 +347,11 @@ the cubic polynomials of {prf:ref}`ex-cubic-hermite-interpolation` are in Atkins
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to the Tau Ceti library. In Mathlib the file `Mathlib/LinearAlgebra/Lagrange.lean` (by Kenny Lau and Wrenna Robson) has the formula for the leading coefficient of
-an interpolating polynomial and the recurrence for interpolating polynomials, both for different nodes. The Tau Ceti library has Hermite interpolation in `TauCeti/LinearAlgebra/HermiteInterpolation.lean`, its error in
-`TauCeti/Analysis/Calculus/HermiteInterpolation.lean`, and Rolle's theorem with multiplicities in `TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean` (all by the Tau Ceti contributors). A definition of divided differences and
-the Hermite–Genocchi formula were not found in the two libraries at the commits used here.
+The formalisation links on this page point to Mathlib and to the Tau Ceti library. In Mathlib the file `Mathlib/LinearAlgebra/Lagrange.lean` (by Kenny Lau and Wrenna Robson) has the formula for the
+coefficient of $x^n$ in the polynomial that interpolates at $n+1$ nodes, and the recurrence for interpolating polynomials, both for different nodes. The Tau Ceti library has Hermite interpolation in `TauCeti/LinearAlgebra/HermiteInterpolation.lean`, its error in
+`TauCeti/Analysis/Calculus/HermiteInterpolation.lean`, and Rolle's theorem with multiplicities in `TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean` (all by the Tau Ceti contributors).
+
+Mathlib has the divided difference of order $1$, also for two equal nodes, under the name `dslope` in `Mathlib/Analysis/Calculus/DSlope.lean` (by Yury Kudryashov). The Tau Ceti library has the rule for products, the
+continuity in the two nodes, and the Hermite–Genocchi formula for this order in the folder `TauCeti/Analysis/Calculus/DSlope` (by Chris Birkbeck and the Tau Ceti contributors), and divided differences of every order for entire functions
+in `TauCeti/Analysis/Complex/DivByMonic.lean` (by the Tau Ceti contributors). Divided differences of higher order for functions of a real variable and the Hermite–Genocchi formula for $n\ge2$ were not found in the two libraries at the
+commits used here.

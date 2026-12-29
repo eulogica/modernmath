@@ -210,18 +210,65 @@ thm:hermite-interpolation:
     match: general
     note: >-
       Over a field in which the factorials of the orders of the prescribed derivatives are not 0.
-      The first declaration is the linear map that sends a polynomial of degree less than the
+      The nodes are given as different points with multiplicities. The first declaration is the linear map that sends a polynomial of degree less than the
       sum of the multiplicities to its derivatives at the nodes, and the second one says that
       it is bijective.
+    checked: 2026-12-29
+
+def:divided-difference:
+  - decl: [dslope, dslope_of_ne, dslope_same]
+    match: partial
+    note: >-
+      The divided difference of order 1, for functions on a whole nontrivially normed field with
+      values in a normed space: dslope f a b is f[a, b], that is, the difference quotient for a ≠ b
+      and the derivative for a = b. The value for a = b is 0 if f is not differentiable at a. For a
+      real function and n nodes equal to a, f[a, …, a, b] is the value at b of the n-th iterate of
+      g ↦ dslope g a.
+    checked: 2026-12-29
+  - decl: TauCeti.partialDivByMonic
+    source: tauceti
+    match: partial
+    note: >-
+      Divided differences of every order for entire functions of several complex variables, taken
+      in one variable. For a monic polynomial P with the zeros t₀, …, tₙ₋₁, counted with
+      multiplicities, the declaration is the function z ↦ f[t₀, …, tₙ₋₁, z]. It is defined by
+      repeated divided differences of order 1. Functions of a real variable are not covered.
     checked: 2026-12-29
 
 prop:divided-difference-properties:
   - decl: Lagrange.coeff_eq_sum
     match: partial
     note: >-
-      The formula of (4), for the leading coefficient of a polynomial over a field in terms of
-      its values at different nodes. Divided differences are not defined there, and (1), (2),
-      and (3) are not part of the declaration.
+      The formula of (4), for n + 1 different nodes in a field: the sum is the coefficient of xⁿ in
+      a polynomial of degree at most n, in terms of its values at the nodes. Divided differences
+      are not defined there, and (1), (2), and (3) are not part of the declaration.
+    checked: 2026-12-29
+  - decl: HasFPowerSeriesAt.iterate_dslope_apply_eq_coeff
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for a function with a power series at t: the n-th iterate of g ↦ dslope g t, applied
+      to f, has at t the coefficient of order n of the power series as its value.
+    checked: 2026-12-29
+
+thm:newton-form:
+  - decl: TauCeti.sum_add_pow_sub_smul_iterate_dslope
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which all nodes are equal to a, for functions on a nontrivially normed field with
+      values in a normed space. The divided differences are the iterates of g ↦ dslope g a, where
+      dslope g a b is g[a, b]. The declaration contains the Newton form and the formula for the
+      error.
+    checked: 2026-12-29
+  - decl: [TauCeti.partialModByMonic_add_smul_partialDivByMonic, TauCeti.iterate_partialDeriv_partialModByMonic_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The second formula for entire functions and any nodes in ℂ, which are the zeros of a monic
+      polynomial P: f is the sum of a polynomial of degree less than the degree of P in one
+      variable and of the product of P with a divided difference of f. The Newton form of the
+      polynomial is not among the declarations.
     checked: 2026-12-29
 
 thm:divided-difference-recurrence:
@@ -229,7 +276,7 @@ thm:divided-difference-recurrence:
     match: partial
     note: >-
       The recurrence for the interpolating polynomials, for different nodes in a field. The
-      recurrence for the divided differences follows if one compares the leading coefficients.
+      recurrence for the divided differences follows if one compares the coefficients of xⁿ.
       Equal nodes are not covered.
     checked: 2026-12-29
 
@@ -239,7 +286,8 @@ lem:rolle-with-multiplicities:
     match: partial
     note: >-
       For derivatives within an interval t. The point ξ is only known to belong to t, while the
-      lemma has it strictly between the smallest and the largest node.
+      lemma has it strictly between the smallest and the largest node. It can be an end point of t,
+      and in Lean the derivative is 0 by convention at a point where it does not exist.
     checked: 2026-12-29
 
 thm:hermite-interpolation-error:
@@ -251,6 +299,36 @@ thm:hermite-interpolation-error:
       The theorem of the page needs the last derivative only in (a, b), and it has ξ in (a, b).
     checked: 2026-12-29
 
+thm:divided-difference-leibniz:
+  - decl: TauCeti.dslope_mul
+    source: tauceti
+    match: partial
+    note: >-
+      The case n = 1, where dslope f a b is f[a, b], for two functions on a nontrivially normed
+      field that are differentiable at a and have values in a normed algebra. The page needs the
+      derivatives only for a = b. Divided differences of higher order are not covered.
+    checked: 2026-12-29
+
+thm:hermite-genocchi:
+  - decl: TauCeti.dslope_eq_integral_deriv
+    source: tauceti
+    match: partial
+    note: >-
+      The case n = 1, where dslope f c w is f[c, w], also for c = w. The function is defined on ℝ or
+      ℂ, has values in a complete normed space, and is continuously differentiable on an open set
+      that contains the segment from c to w. The formula for n ≥ 2 was not found.
+    checked: 2026-12-29
+
+cor:divided-difference-continuity:
+  - decl: TauCeti.continuousOn_dslope_prod
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for n = 1, where dslope f c w is f[c, w], for a function with values in a normed space
+      that is continuously differentiable on an open subset of ℝ or ℂ. The end points of an
+      interval are not covered. Item (2) is not part of the declaration.
+    checked: 2026-12-29
+
 # 05-b-splines
 def:number-of-sign-changes:
   - decl: List.signVariations
@@ -260,14 +338,51 @@ def:number-of-sign-changes:
       functions on a set of real numbers are not covered.
     checked: 2026-12-29
 
-# 06-spline-interpolation
-thm:piecewise-polynomial-interpolation:
-  - decl: [TauCeti.exists_sub_linear_interpolation_eq, TauCeti.exists_sub_eval_eq_hermite]
+ex:cardinal-b-splines:
+  - decl: [TauCeti.Probability.irwinHallMeasure_succ, TauCeti.Probability.irwinHallMeasure_eq_withDensity, TauCeti.Probability.irwinHallPDFReal_eq, TauCeti.Probability.continuous_irwinHallPDFReal, TauCeti.Probability.integral_irwinHallPDFReal, TauCeti.Probability.irwinHallPDFReal_of_nonpos, TauCeti.Probability.irwinHallPDFReal_of_natCast_le]
     source: tauceti
     match: partial
     note: >-
-      The formulas for the error on one interval: the first one for linear interpolation, that is,
-      m = 1 in (1), and the second one for Hermite interpolation, which contains (2). The
-      functions on the whole interval and the bounds for the maximum of the error are not among
+      The function M_k is irwinHallPDFReal (k + 1), the density of the sum of k + 1 independent
+      random variables that are uniformly distributed on (0, 1]; for k = 0 the values at 0 and 1
+      are different. The first two declarations say that the distributions are convolution powers and
+      have these densities. The third one is the last formula of the example, for k ≥ 1. The
+      others say that M_k is continuous for k ≥ 1, that its integral is 1, and that it is 0 outside
+      (0, k + 1). The recurrence, the derivatives, and the values at the integers are not among
       the declarations.
+    checked: 2026-12-29
+
+# 06-spline-interpolation
+prop:tridiagonal-elimination:
+  - decl: det_ne_zero_of_sum_row_lt_diag
+    match: partial
+    note: >-
+      The existence and uniqueness of the solution, for every matrix over a normed field in which
+      the diagonal entry of each row is greater in absolute value than the sum of the absolute
+      values of the other ones. The conclusion is that the determinant is not 0. The recurrences,
+      the bounds for βᵢ and γᵢ, and the number of operations are not part of the declaration.
+    checked: 2026-12-29
+
+thm:piecewise-polynomial-interpolation:
+  - decl: [TauCeti.exists_sub_eval_interpolate_eq, TauCeti.exists_sub_eval_eq_hermite]
+    source: tauceti
+    match: partial
+    note: >-
+      The formulas for the error on one interval: the first one for the interpolation at different
+      points, that is, for (1) with any m, and the second one for Hermite interpolation, which
+      contains (2). The functions on the whole interval, their continuity and derivatives, and the
+      bounds for the maximum of the error are not among the declarations.
+    checked: 2026-12-29
+
+ex:runge:
+  - decl: [TauCeti.rungeFunction, TauCeti.rungeFunction_sub_eval_interpolate, TauCeti.pow_div_le_prod_abs_sub_div_sqrt_prod_equispaced]
+    source: tauceti
+    match: partial
+    note: >-
+      The function is 1/(1 + 25x²) on [−1, 1], which is the function of the example for the variable
+      5x. The second declaration is a formula for the error of its interpolation at any different real
+      points, with the product ω of the factors x − xⱼ. The third one is the bound
+      (7/5)ⁿ/(1352n²) ≤ |ω(1 − 1/n)|/(26·|ω(i/5)|) for the n + 1 equally spaced points. For odd n the
+      two give the exponential growth of the error at 1 − 1/n. This conclusion, the limit of the
+      logarithms, and the bound for the splines are not among the declarations.
     checked: 2026-12-29

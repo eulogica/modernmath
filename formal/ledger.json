@@ -241609,7 +241609,8 @@
   "kind": "theorem",
   "line": 110,
   "labels": [
-   "prop:bernstein-moments"
+   "prop:bernstein-moments",
+   "prop:bezier-curve-geometry"
   ],
   "sha256": null,
   "group": 2,
@@ -241635,7 +241636,47 @@
   "kind": "def",
   "line": 139,
   "labels": [
-   "def:bernstein-polynomials"
+   "def:bernstein-polynomials",
+   "def:bezier-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinApproximation.apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "def:bezier-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinApproximation.apply_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:bezier-curve-geometry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinApproximation.apply_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:bezier-curve-geometry"
   ],
   "sha256": null,
   "group": 2,
@@ -241683,32 +241724,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "bernsteinPolynomial.eval_at_0",
-  "source": "mathlib",
-  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
-  "kind": "theorem",
-  "line": 85,
-  "labels": [
-   "prop:bezier-curve-geometry"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "bernsteinPolynomial.eval_at_1",
-  "source": "mathlib",
-  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
-  "kind": "theorem",
-  "line": 91,
-  "labels": [
-   "prop:bezier-curve-geometry"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "bernsteinPolynomial.flip",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
@@ -241735,19 +241750,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "bernsteinPolynomial.sum",
-  "source": "mathlib",
-  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
-  "kind": "theorem",
-  "line": 273,
-  "labels": [
-   "prop:bezier-curve-geometry"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "bernsteinPolynomial.sum_smul",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
@@ -241755,6 +241757,19 @@
   "line": 284,
   "labels": [
    "prop:bernstein-moments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernstein_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:bezier-curve-geometry"
   ],
   "sha256": null,
   "group": 2,
@@ -246873,6 +246888,7 @@
   "kind": "theorem",
   "line": 63,
   "labels": [
+   "prop:tridiagonal-elimination",
    "thm:strictly-diagonally-dominant-matrices"
   ],
   "sha256": null,
@@ -247384,7 +247400,21 @@
   "kind": "def",
   "line": 41,
   "labels": [
+   "def:divided-difference",
    "prop:differentiable-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dslope_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/DSlope.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "def:divided-difference"
   ],
   "sha256": null,
   "group": 2,
@@ -247397,6 +247427,7 @@
   "kind": "theorem",
   "line": 45,
   "labels": [
+   "def:divided-difference",
    "prop:differentiable-continuous"
   ],
   "sha256": null,
@@ -284489,6 +284520,7 @@
   "kind": "theorem",
   "line": 68,
   "labels": [
+   "prop:divided-difference-properties",
    "prop:zero-factorisation"
   ],
   "sha256": null,
@@ -329433,6 +329465,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.continuous_irwinHallPDFReal",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "ex:cardinal-b-splines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.count_increments_iff_iIndepFun_toReal_occurrenceGap",
   "source": "tauceti",
   "file": "TauCeti/Probability/PointProcess/Poisson/Interarrival.lean",
@@ -329577,6 +329622,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Probability.integral_irwinHallPDFReal",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "ex:cardinal-b-splines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Probability.integral_neg_of_mgf_eq_one",
   "source": "tauceti",
   "file": "TauCeti/Probability/Ruin/AdjustmentCoefficient.lean",
@@ -329584,6 +329642,71 @@
   "line": 56,
   "labels": [
    "ex:ruin-probability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.irwinHallMeasure_eq_withDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "ex:cardinal-b-splines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.irwinHallMeasure_succ",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/IrwinHall/Basic.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "ex:cardinal-b-splines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.irwinHallPDFReal_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "ex:cardinal-b-splines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.irwinHallPDFReal_of_natCast_le",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "ex:cardinal-b-splines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Probability.irwinHallPDFReal_of_nonpos",
+  "source": "tauceti",
+  "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "ex:cardinal-b-splines"
   ],
   "sha256": null,
   "group": 2,
@@ -342515,6 +342638,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.continuousOn_dslope_prod",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DSlope/Continuous.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "cor:divided-difference-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.continuousOn_fderiv_single_of_contDiffOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
@@ -343370,6 +343506,32 @@
   "line": 61,
   "labels": [
    "ex:smooth-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dslope_eq_integral_deriv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DSlope/Integral.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:hermite-genocchi"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dslope_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DSlope/Basic.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:divided-difference-leibniz"
   ],
   "sha256": null,
   "group": 2,
@@ -345684,19 +345846,7 @@
   "kind": "theorem",
   "line": 42,
   "labels": [
-   "thm:interpolation-error"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.exists_sub_linear_interpolation_eq",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/Polynomial/InterpolationError.lean",
-  "kind": "theorem",
-  "line": 65,
-  "labels": [
+   "thm:interpolation-error",
    "thm:piecewise-polynomial-interpolation"
   ],
   "sha256": null,
@@ -351128,6 +351278,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iterate_partialDeriv_partialModByMonic_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/DivByMonic.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "thm:newton-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.iteratedFDeriv_heatKernel_eq_rpow_smul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/HeatKernel/Derivatives.lean",
@@ -354504,6 +354667,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.partialDivByMonic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/DivByMonic.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "def:divided-difference"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.partialModByMonic_add_smul_partialDivByMonic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/DivByMonic.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:newton-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.pathConnectedSpace_cellAttachment",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean",
@@ -354956,6 +355145,19 @@
   "line": 1047,
   "labels": [
    "prop:dual-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.pow_div_le_prod_abs_sub_div_sqrt_prod_equispaced",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/Runge/Equispaced.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "ex:runge"
   ],
   "sha256": null,
   "group": 2,
@@ -355755,6 +355957,32 @@
   "line": 161,
   "labels": [
    "thm:eigenvalues-of-circulant-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.rungeFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/Runge/Basic.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "ex:runge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.rungeFunction_sub_eval_interpolate",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/Runge/Basic.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "ex:runge"
   ],
   "sha256": null,
   "group": 2,
@@ -357168,6 +357396,19 @@
   "line": 45,
   "labels": [
    "ex:tensor-products-of-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sum_add_pow_sub_smul_iterate_dslope",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DSlope/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:newton-form"
   ],
   "sha256": null,
   "group": 2,

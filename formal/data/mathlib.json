@@ -148988,6 +148988,30 @@
    "start": 136,
    "kind": "def"
   },
+  "bernsteinApproximation.apply": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 158,
+   "end": 160,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "bernsteinApproximation.apply_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 167,
+   "end": 168,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "bernsteinApproximation.apply_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 163,
+   "end": 164,
+   "start": 162,
+   "kind": "theorem"
+  },
   "bernsteinApproximation_uniform": {
    "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
@@ -149012,22 +149036,6 @@
    "start": 134,
    "kind": "theorem"
   },
-  "bernsteinPolynomial.eval_at_0": {
-   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
-   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
-   "line": 85,
-   "end": 89,
-   "start": 85,
-   "kind": "theorem"
-  },
-  "bernsteinPolynomial.eval_at_1": {
-   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
-   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
-   "line": 91,
-   "end": 97,
-   "start": 91,
-   "kind": "theorem"
-  },
   "bernsteinPolynomial.flip": {
    "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
    "module": "Mathlib.RingTheory.Polynomial.Bernstein",
@@ -149044,20 +149052,20 @@
    "start": 262,
    "kind": "theorem"
   },
-  "bernsteinPolynomial.sum": {
-   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
-   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
-   "line": 273,
-   "end": 278,
-   "start": 273,
-   "kind": "theorem"
-  },
   "bernsteinPolynomial.sum_smul": {
    "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
    "module": "Mathlib.RingTheory.Polynomial.Bernstein",
    "line": 284,
    "end": 318,
    "start": 284,
+   "kind": "theorem"
+  },
+  "bernstein_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Bernstein.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+   "line": 72,
+   "end": 76,
+   "start": 71,
    "kind": "theorem"
   },
   "biUnion_associatedPrimes_eq_zero_divisors": {
@@ -152577,6 +152585,14 @@
    "end": 42,
    "start": 39,
    "kind": "def"
+  },
+  "dslope_of_ne": {
+   "file": "Mathlib/Analysis/Calculus/DSlope.lean",
+   "module": "Mathlib.Analysis.Calculus.DSlope",
+   "line": 51,
+   "end": 53,
+   "start": 51,
+   "kind": "theorem"
   },
   "dslope_same": {
    "file": "Mathlib/Analysis/Calculus/DSlope.lean",

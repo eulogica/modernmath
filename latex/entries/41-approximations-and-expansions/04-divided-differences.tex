@@ -40,8 +40,8 @@ $gh$ vanishes on $T$.
 \end{lemma}
 
 \begin{proof}
-\uses{def:hermite-interpolation, prop:taylor-polynomial-derivatives, cor:product-rule}
-By the product rule $(gh)^{(j)}=\sum_{i=0}^j\binom jig^{(i)}h^{(j-i)}$ at every node at which $g$ and $h$ are $j$ times differentiable. This proves the last claim.
+\uses{def:hermite-interpolation, prop:taylor-polynomial-derivatives, prop:derivative-rules}
+By the product rule and induction on $j$, $(gh)^{(j)}=\sum_{i=0}^j\binom jig^{(i)}h^{(j-i)}$ at every node at which $g$ and $h$ are $j$ times differentiable. This proves the last claim.
 
 Let $z$ be a real number and $m\ge1$. A polynomial $p$ of degree at most $N$ is equal to its Taylor polynomial $\sum_{j=0}^N\frac{p^{(j)}(z)}{j!}(x-z)^j$ (Proposition~\ref{prop:taylor-polynomial-derivatives}(1)). So $p$ is divisible
 by $(x-z)^m$ if and only if $p^{(j)}(z)=0$ for $0\le j<m$. Let $z_1,\dots,z_r$ be the different nodes. The polynomials $(x-z_k)^{m(z_k)}$ have no common zeros, so a polynomial is divisible by all of
@@ -102,7 +102,7 @@ So $f[t]=f(t)$, and $f[s,t]=\frac{f(t)-f(s)}{t-s}$ for $s\ne t$.
 \begin{theorem}[Newton form of the interpolating polynomial]\label{thm:newton-form}
 \uses{def:divided-difference}
 \origin{\cite[Theorems~5.2 and~5.5]{Powell1981}; \cite[(3.2.9), p.~140, and (3.2.11), p.~143]{Atkinson1989} (for different nodes);
-  see also \cite[(1), p.~46, and (19), p.~50]{deBoor2005}}
+  see also \cite[(1), p.~47, and (16), p.~50]{deBoor2005}}
 Let $T=(t_0,\dots,t_n)$ be a sequence of nodes in $I$, and let $f\colon I\to\mathbb{R}$ be admissible for $T$. The polynomial in $\mathcal P_n$ that interpolates $f$ at $T$ is
 \[
 p(x)=\sum_{k=0}^nf[t_0,\dots,t_k]\,\prod_{i=0}^{k-1}(x-t_i).
@@ -115,7 +115,7 @@ f(x)-p(x)=f[t_0,\dots,t_n,x]\,\prod_{i=0}^n(x-t_i).
 
 \begin{proof}
 \uses{def:divided-difference, thm:hermite-interpolation, lem:polynomials-vanishing-on-nodes}
-\source{\cite[pp.~46--50]{deBoor2005}}
+\source{\cite[pp.~47--50]{deBoor2005}}
 For $0\le k\le n$ let $p_k\in\mathcal P_k$ be the polynomial that interpolates $f$ at $(t_0,\dots,t_k)$. For $k\ge1$ both $p_k$ and $p_{k-1}$ interpolate $f$ at $(t_0,\dots,t_{k-1})$, so $p_k-p_{k-1}$ is divisible by
 $\prod_{i<k}(x-t_i)$ (Lemma~\ref{lem:polynomials-vanishing-on-nodes}). As its degree is at most $k$, we have $p_k-p_{k-1}=c\prod_{i<k}(x-t_i)$ with a number $c$. This number is the coefficient of $x^k$ in $p_k$, which is
 $f[t_0,\dots,t_k]$. Moreover, $p_0=f(t_0)=f[t_0]$. The sum of these equations is the first formula.
@@ -126,7 +126,7 @@ formula.
 
 \begin{theorem}[Recurrence for divided differences]\label{thm:divided-difference-recurrence}
 \uses{def:divided-difference}
-\origin{\cite[Theorem~5.3]{Powell1981}; \cite[(3.2.7), p.~139]{Atkinson1989} (for different nodes); \cite[p.~56]{deBoor2005}}
+\origin{\cite[Theorem~5.3]{Powell1981} and \cite[(3.2.7), p.~139]{Atkinson1989} (for different nodes); \cite[p.~56]{deBoor2005}}
 Let $n\ge1$, let $(t_0,\dots,t_n)$ be a sequence of nodes in $I$ with $t_0\ne t_n$, and let $f$ be admissible for it. Then
 \[
 f[t_0,\dots,t_n]=\frac{f[t_1,\dots,t_n]-f[t_0,\dots,t_{n-1}]}{t_n-t_0}.
@@ -134,7 +134,7 @@ f[t_0,\dots,t_n]=\frac{f[t_1,\dots,t_n]-f[t_0,\dots,t_{n-1}]}{t_n-t_0}.
 \end{theorem}
 
 \begin{proof}
-\uses{def:divided-difference, thm:hermite-interpolation, def:hermite-interpolation, cor:product-rule}
+\uses{def:divided-difference, thm:hermite-interpolation, def:hermite-interpolation, prop:derivative-rules}
 \source{\cite[Theorem~5.3]{Powell1981} (for different nodes)}
 Let $q$ and $r$ be the polynomials in $\mathcal P_{n-1}$ that interpolate $f$ at $(t_0,\dots,t_{n-1})$ and at $(t_1,\dots,t_n)$, and let
 \[
@@ -159,7 +159,7 @@ f[t_2]&f[t_1,t_2]&f[t_0,t_1,t_2]\\
 f[t_3]&f[t_2,t_3]&f[t_1,t_2,t_3]&f[t_0,t_1,t_2,t_3]
 \end{array}\right.
 \]
-and the numbers at the ends of its rows are the coefficients of the Newton form. If another node is added, one computes one more row.
+and the numbers at the ends of its rows are the coefficients of the Newton form. If another node is added at the end that is equal to the last one or different from all others, one computes one more row.
 
 \subsection{Mean value theorem and error of interpolation}\label{sec:divided-difference-mean-value}
 
@@ -171,6 +171,7 @@ all equal, then there is a point $\xi$ with $g^{(n)}(\xi)=0$ strictly between th
 
 \begin{proof}
 \uses{def:hermite-interpolation, thm:rolle}
+\source{see also \cite[Section~8, pp.~60--61]{deBoor2005} (for the zeros of the derivative)}
 We may assume that $a$ is the smallest and $b$ is the largest node. We show by induction on $k$ for $0\le k\le n-1$ that $g^{(k)}$ vanishes on a sequence of $n+1-k$ points of $[a,b]$ that are not all equal. For $k=0$ this is the
 assumption. Let $k\le n-1$, let the claim hold for $k$, and let $z_1<\dots<z_r$ be the different points in the sequence for $k$, with the multiplicities $m_1,\dots,m_r$. Then $r\ge2$. By Rolle's theorem
 (Theorem~\ref{thm:rolle}) $g^{(k+1)}$ has a zero in each of the intervals $(z_i,z_{i+1})$. Moreover, $g^{(k+1)}$ vanishes to the order $m_i-1$ at $z_i$, that is, on the sequence in which $z_i$ appears $m_i-1$ times. Together these
@@ -330,6 +331,7 @@ If $f$ is of class $C^4$ on $[a,b]$, then Theorem~\ref{thm:hermite-interpolation
 
 \begin{example}[The function $\frac1{c-x}$]\label{ex:divided-differences-of-a-reciprocal}
 \uses{thm:divided-difference-leibniz, thm:newton-form, prop:divided-difference-properties}
+\origin{\cite[(38) and~(39), p.~59]{deBoor2005}}
 Let $c\in\mathbb{R}\setminus I$ and $f(x)=\frac1{c-x}$. Then
 \[
 f[t_0,\dots,t_n]=\prod_{i=0}^n\frac1{c-t_i}
@@ -359,7 +361,11 @@ the cubic polynomials of Example~\ref{ex:cubic-hermite-interpolation} are in Atk
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to the Tau Ceti library. In Mathlib the file \nolinkurl{Mathlib/LinearAlgebra/Lagrange.lean} (by Kenny Lau and Wrenna Robson) has the formula for the leading coefficient of
-an interpolating polynomial and the recurrence for interpolating polynomials, both for different nodes. The Tau Ceti library has Hermite interpolation in \nolinkurl{TauCeti/LinearAlgebra/HermiteInterpolation.lean}, its error in
-\nolinkurl{TauCeti/Analysis/Calculus/HermiteInterpolation.lean}, and Rolle's theorem with multiplicities in \nolinkurl{TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean} (all by the Tau Ceti contributors). A definition of divided differences and
-the Hermite--Genocchi formula were not found in the two libraries at the commits used here.
+The formalisation links on this page point to Mathlib and to the Tau Ceti library. In Mathlib the file \nolinkurl{Mathlib/LinearAlgebra/Lagrange.lean} (by Kenny Lau and Wrenna Robson) has the formula for the
+coefficient of $x^n$ in the polynomial that interpolates at $n+1$ nodes, and the recurrence for interpolating polynomials, both for different nodes. The Tau Ceti library has Hermite interpolation in \nolinkurl{TauCeti/LinearAlgebra/HermiteInterpolation.lean}, its error in
+\nolinkurl{TauCeti/Analysis/Calculus/HermiteInterpolation.lean}, and Rolle's theorem with multiplicities in \nolinkurl{TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean} (all by the Tau Ceti contributors).
+
+Mathlib has the divided difference of order $1$, also for two equal nodes, under the name \nolinkurl{dslope} in \nolinkurl{Mathlib/Analysis/Calculus/DSlope.lean} (by Yury Kudryashov). The Tau Ceti library has the rule for products, the
+continuity in the two nodes, and the Hermite--Genocchi formula for this order in the folder \nolinkurl{TauCeti/Analysis/Calculus/DSlope} (by Chris Birkbeck and the Tau Ceti contributors), and divided differences of every order for entire functions
+in \nolinkurl{TauCeti/Analysis/Complex/DivByMonic.lean} (by the Tau Ceti contributors). Divided differences of higher order for functions of a real variable and the Hermite--Genocchi formula for $n\ge2$ were not found in the two libraries at the
+commits used here.

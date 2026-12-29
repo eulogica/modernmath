@@ -35388,6 +35388,14 @@
    "start": 78,
    "kind": "theorem"
   },
+  "TauCeti.Probability.continuous_irwinHallPDFReal": {
+   "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+   "module": "TauCeti.Probability.Distributions.IrwinHall.PDF",
+   "line": 95,
+   "end": 98,
+   "start": 93,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.count_increments_iff_iIndepFun_toReal_occurrenceGap": {
    "file": "TauCeti/Probability/PointProcess/Poisson/Interarrival.lean",
    "module": "TauCeti.Probability.PointProcess.Poisson.Interarrival",
@@ -35476,12 +35484,60 @@
    "start": 112,
    "kind": "theorem"
   },
+  "TauCeti.Probability.integral_irwinHallPDFReal": {
+   "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+   "module": "TauCeti.Probability.Distributions.IrwinHall.PDF",
+   "line": 218,
+   "end": 224,
+   "start": 217,
+   "kind": "theorem"
+  },
   "TauCeti.Probability.integral_neg_of_mgf_eq_one": {
    "file": "TauCeti/Probability/Ruin/AdjustmentCoefficient.lean",
    "module": "TauCeti.Probability.Ruin.AdjustmentCoefficient",
    "line": 56,
    "end": 79,
    "start": 55,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.irwinHallMeasure_eq_withDensity": {
+   "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+   "module": "TauCeti.Probability.Distributions.IrwinHall.PDF",
+   "line": 188,
+   "end": 205,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.irwinHallMeasure_succ": {
+   "file": "TauCeti/Probability/Distributions/IrwinHall/Basic.lean",
+   "module": "TauCeti.Probability.Distributions.IrwinHall.Basic",
+   "line": 73,
+   "end": 75,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.irwinHallPDFReal_eq": {
+   "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+   "module": "TauCeti.Probability.Distributions.IrwinHall.PDF",
+   "line": 67,
+   "end": 73,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.irwinHallPDFReal_of_natCast_le": {
+   "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+   "module": "TauCeti.Probability.Distributions.IrwinHall.PDF",
+   "line": 174,
+   "end": 185,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "TauCeti.Probability.irwinHallPDFReal_of_nonpos": {
+   "file": "TauCeti/Probability/Distributions/IrwinHall/PDF.lean",
+   "module": "TauCeti.Probability.Distributions.IrwinHall.PDF",
+   "line": 77,
+   "end": 91,
+   "start": 75,
    "kind": "theorem"
   },
   "TauCeti.Probability.isFilteredPoissonProcess_renewalCountNat_of_expMeasure": {
@@ -43380,6 +43436,14 @@
    "start": 366,
    "kind": "theorem"
   },
+  "TauCeti.continuousOn_dslope_prod": {
+   "file": "TauCeti/Analysis/Calculus/DSlope/Continuous.lean",
+   "module": "TauCeti.Analysis.Calculus.DSlope.Continuous",
+   "line": 106,
+   "end": 143,
+   "start": 104,
+   "kind": "theorem"
+  },
   "TauCeti.continuousOn_fderiv_single_of_contDiffOn": {
    "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
    "module": "TauCeti.Analysis.Calculus.FDeriv.PartialDerivatives",
@@ -43907,6 +43971,22 @@
    "end": 73,
    "start": 58,
    "kind": "def"
+  },
+  "TauCeti.dslope_eq_integral_deriv": {
+   "file": "TauCeti/Analysis/Calculus/DSlope/Integral.lean",
+   "module": "TauCeti.Analysis.Calculus.DSlope.Integral",
+   "line": 45,
+   "end": 57,
+   "start": 42,
+   "kind": "theorem"
+  },
+  "TauCeti.dslope_mul": {
+   "file": "TauCeti/Analysis/Calculus/DSlope/Basic.lean",
+   "module": "TauCeti.Analysis.Calculus.DSlope.Basic",
+   "line": 122,
+   "end": 130,
+   "start": 120,
+   "kind": "theorem"
   },
   "TauCeti.dyadicCeilTime": {
    "file": "TauCeti/Probability/Process/StoppingApproximation.lean",
@@ -45322,14 +45402,6 @@
    "line": 42,
    "end": 59,
    "start": 37,
-   "kind": "theorem"
-  },
-  "TauCeti.exists_sub_linear_interpolation_eq": {
-   "file": "TauCeti/Analysis/Polynomial/InterpolationError.lean",
-   "module": "TauCeti.Analysis.Polynomial.InterpolationError",
-   "line": 65,
-   "end": 100,
-   "start": 61,
    "kind": "theorem"
   },
   "TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn": {
@@ -48655,6 +48727,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "TauCeti.iterate_partialDeriv_partialModByMonic_eq_zero": {
+   "file": "TauCeti/Analysis/Complex/DivByMonic.lean",
+   "module": "TauCeti.Analysis.Complex.DivByMonic",
+   "line": 464,
+   "end": 468,
+   "start": 463,
+   "kind": "theorem"
+  },
   "TauCeti.iteratedFDeriv_heatKernel_eq_rpow_smul": {
    "file": "TauCeti/Analysis/PDE/HeatKernel/Derivatives.lean",
    "module": "TauCeti.Analysis.PDE.HeatKernel.Derivatives",
@@ -50727,6 +50807,22 @@
    "start": 194,
    "kind": "theorem"
   },
+  "TauCeti.partialDivByMonic": {
+   "file": "TauCeti/Analysis/Complex/DivByMonic.lean",
+   "module": "TauCeti.Analysis.Complex.DivByMonic",
+   "line": 82,
+   "end": 83,
+   "start": 78,
+   "kind": "def"
+  },
+  "TauCeti.partialModByMonic_add_smul_partialDivByMonic": {
+   "file": "TauCeti/Analysis/Complex/DivByMonic.lean",
+   "module": "TauCeti.Analysis.Complex.DivByMonic",
+   "line": 95,
+   "end": 97,
+   "start": 94,
+   "kind": "theorem"
+  },
   "TauCeti.pathConnectedSpace_cellAttachment": {
    "file": "TauCeti/AlgebraicTopology/Homotopy/CellAttachment.lean",
    "module": "TauCeti.AlgebraicTopology.Homotopy.CellAttachment",
@@ -51005,6 +51101,14 @@
    "line": 1047,
    "end": 1049,
    "start": 1045,
+   "kind": "theorem"
+  },
+  "TauCeti.pow_div_le_prod_abs_sub_div_sqrt_prod_equispaced": {
+   "file": "TauCeti/Analysis/Polynomial/Runge/Equispaced.lean",
+   "module": "TauCeti.Analysis.Polynomial.Runge.Equispaced",
+   "line": 226,
+   "end": 255,
+   "start": 221,
    "kind": "theorem"
   },
   "TauCeti.powerMean": {
@@ -51493,6 +51597,22 @@
    "line": 161,
    "end": 166,
    "start": 159,
+   "kind": "theorem"
+  },
+  "TauCeti.rungeFunction": {
+   "file": "TauCeti/Analysis/Polynomial/Runge/Basic.lean",
+   "module": "TauCeti.Analysis.Polynomial.Runge.Basic",
+   "line": 57,
+   "end": 58,
+   "start": 55,
+   "kind": "def"
+  },
+  "TauCeti.rungeFunction_sub_eval_interpolate": {
+   "file": "TauCeti/Analysis/Polynomial/Runge/Basic.lean",
+   "module": "TauCeti.Analysis.Polynomial.Runge.Basic",
+   "line": 90,
+   "end": 111,
+   "start": 87,
    "kind": "theorem"
   },
   "TauCeti.schattenGauge": {
@@ -52357,6 +52477,14 @@
    "line": 45,
    "end": 56,
    "start": 43,
+   "kind": "theorem"
+  },
+  "TauCeti.sum_add_pow_sub_smul_iterate_dslope": {
+   "file": "TauCeti/Analysis/Calculus/DSlope/Basic.lean",
+   "module": "TauCeti.Analysis.Calculus.DSlope.Basic",
+   "line": 108,
+   "end": 118,
+   "start": 104,
    "kind": "theorem"
   },
   "TauCeti.sum_fderiv_chartFlux_eq_chartVolumeDensity_mul_divergence": {

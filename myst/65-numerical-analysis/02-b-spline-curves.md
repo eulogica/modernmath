@@ -317,16 +317,19 @@ These points have the distances $\frac23=0.666\ldots$ and $\frac{11}{24}\sqrt2=0
 
 % history
 
-The definition of B-splines by a recurrence made them popular, according to Buss, who names de Boor, Cox, and Mansfield (p. 200 of {cite}`Buss2003`; {cite}`deBoor1972`; {cite}`Cox1972`). Buss and Agoston present B-spline curves with a view to computer graphics
+B-splines became popular after their recurrence was found, according to Buss, who names de Boor, Cox, and Mansfield (p. 200 of {cite}`Buss2003`; {cite}`deBoor1972`; {cite}`Cox1972`). Buss and Agoston present B-spline curves with a view to computer graphics
 (Chapter VIII of {cite}`Buss2003`; Section 11.5 of {cite}`Agoston2005`).
 
-The word “blossom” for the polar form was introduced by Ramshaw, according to Agoston (p. 420 of {cite}`Agoston2005`; {cite}`Ramshaw1989`). Buss writes that the use of blossoms by Seidel is based on the work of de Casteljau and of Ramshaw (pp. 220–221 of {cite}`Buss2003`). Buss proves that the control points are values of the
+The word “blossom” for the polar form was introduced by Ramshaw in a paper of 1988, according to Agoston (p. 420 of {cite}`Agoston2005`; {cite}`Ramshaw1988`). For the computation of the polar form by de Casteljau's algorithm Agoston refers to a later paper of Ramshaw (p. 469 of {cite}`Agoston2005`; {cite}`Ramshaw1989`). Buss writes that the use of blossoms by Seidel is based on the work of de Casteljau and of Ramshaw (pp. 220–221 of {cite}`Buss2003`). Buss proves that the control points are values of the
 blossom with the help of de Boor's algorithm (Theorem VIII.6 of {cite}`Buss2003`); here it is deduced from Marsden's identity, and the algorithm follows from it.
 
 Agoston states the variation diminishing property with a reference to a paper of Lane and Riesenfeld (p. 430 of {cite}`Agoston2005`; {cite}`LaneRiesenfeld1983`). De Boor proves it by the insertion of knots (Section 13 of {cite}`deBoor1993`).
 
 The algorithm that cuts off the corners of a polygon was proposed by Chaikin, and Riesenfeld observed that the limit curves are quadratic B-spline curves, according to Agoston (pp. 464–465 of {cite}`Agoston2005`; {cite}`Chaikin1974`). De Boor describes the subdivision by repeated averages for every degree
-(Algorithm 12 of {cite}`deBoor1993`). A draft of a book by Lyche and Mørken has an estimate for the distance between a spline and its control polygon for general knots (Theorem 9.18 of {cite}`LycheMorken2026`).
+(Algorithm 12 of {cite}`deBoor1993`).
+
+For general knots de Boor bounds the distance between a spline and its control polygon by the supremum of the second derivative times the square of the largest distance of two neighbouring knots, with a constant that he does not specify (Section 11, Corollary (11.2) of {cite}`deBoor1993`). A
+draft of a book by Lyche and Mørken has a similar estimate (Theorem 9.18 of {cite}`LycheMorken2026`).
 
 % formalisation-note
 

@@ -413,9 +413,11 @@ spline for the nodes at the integers and its norm (p. 323 and pp. 216–218 of {
 for unevenly spaced points (p. 321 of {cite}`Powell1981`). The bound of {prf:ref}`thm-cubic-spline-convergence` depends on the ratio $\rho$ of the distances.
 
 Atkinson attributes the example of the function $\frac1{1+x^2}$ to Runge. He reports that the interpolating polynomials diverge for $3.64<|x|<5$, and he refers to a book of Isaacson and Keller for the proof (pp. 158–159 of {cite}`Atkinson1989`). Buss describes the interpolation of points by spline curves
-with parameters given by the chord lengths (Section VIII.13 of {cite}`Buss2003`).
+with parameters given by the chord lengths (Section VIII.13 of {cite}`Buss2003`). Lyche and Mørken compare uniform, chord length, and centripetal parameters (Section 6.2.4 of {cite}`LycheMorken2026`).
 
 % formalisation-note
 
-The formalisation links on this page point to the Tau Ceti library. It has formulas for the error of linear interpolation and of Hermite interpolation, in the files `TauCeti/Analysis/Polynomial/InterpolationError.lean` and `TauCeti/Analysis/Calculus/HermiteInterpolation.lean` (by the Tau Ceti contributors). Splines, the Schoenberg–Whitney theorem, and the
+The formalisation links on this page point to Mathlib and to the Tau Ceti library. Mathlib has the theorem that strictly diagonally dominant matrices are invertible, in `Mathlib/LinearAlgebra/Matrix/Gershgorin.lean` (by Xavier Roblot). The Tau Ceti library has formulas for the
+error of interpolation at different points and of Hermite interpolation, in the files `TauCeti/Analysis/Polynomial/InterpolationError.lean` and `TauCeti/Analysis/Calculus/HermiteInterpolation.lean`, and Runge's example, with a formula for the error and a bound from below for the product in it, in the folder
+`TauCeti/Analysis/Polynomial/Runge` (all by the Tau Ceti contributors). Splines, the Schoenberg–Whitney theorem, and the
 elimination for tridiagonal systems were not found in Mathlib or in the Tau Ceti library at the commits used here.

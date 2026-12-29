@@ -27,7 +27,7 @@ For given real numbers $y_0,\dots,y_n$ let $\delta_i=(y_{i+1}-y_i)/h_i$. The lim
 
 \begin{theorem}[Schoenberg--Whitney theorem]\label{thm:schoenberg-whitney}
 \uses{def:b-spline}
-\origin{\cite[Theorem~19.4]{Powell1981} (for simple knots); see also \cite[Theorem~10.6]{LycheMorken2026}}
+\origin{\cite[Theorem~19.4]{Powell1981} (for simple knots)}
 Let $k,n\ge0$, let $t_0\le\dots\le t_{n+k+1}$ be real numbers with $t_i<t_{i+k+1}$ for $0\le i\le n$, and let $x_0<\dots<x_n$ be real numbers. The following are equivalent:
 \begin{enumerate}
 \item[(a)] for all real numbers $y_0,\dots,y_n$ there is exactly one linear combination $s=\sum_{j=0}^nc_jN_{j,k}$ with $s(x_i)=y_i$ for $0\le i\le n$;
@@ -37,7 +37,7 @@ Let $k,n\ge0$, let $t_0\le\dots\le t_{n+k+1}$ be real numbers with $t_i<t_{i+k+1
 
 \begin{proof}
 \uses{prop:b-spline-support, cor:b-spline-partition-of-unity, cor:b-spline-smoothness, thm:spline-zeros}
-\source{see also \cite[Theorem~10.6]{LycheMorken2026}}
+\source{see also \cite[Theorem~10.6]{LycheMorken2026} (for knots with multiplicities)}
 The two forms of~(b) are equivalent by Proposition~\ref{prop:b-spline-support}. Condition~(a) says that the matrix $A=(N_{j,k}(x_i))_{i,j}$ is invertible.
 
 Suppose that $N_{i,k}(x_i)=0$ for some $i$. If $x_i\ge t_{i+k+1}$, then $N_{j,k}(x_l)=0$ for $j\le i\le l$, since $x_l\ge x_i\ge t_{j+k+1}$. So the first $i+1$ columns of $A$ have nonzero entries only in the first $i$ rows, and they are linearly
@@ -70,7 +70,7 @@ $y_0,\dots,y_n$ there is exactly one spline of degree $k$ on $[a,b]$ with these 
 \subsection{Cubic splines}\label{sec:cubic-splines}
 
 \begin{definition}[Interpolating cubic splines]\label{def:cubic-spline-interpolant}
-\origin{\cite[pp.~166--171]{Atkinson1989}; \cite[Section~18.3]{Powell1981}}
+\origin{\cite[pp.~166--171, and Problem~38, p.~192]{Atkinson1989} and \cite[Section~18.3]{Powell1981} (for items (1), (2), and (4))}
 Let $y_0,\dots,y_n$ be real numbers. A \emph{cubic spline with the nodes} $x_0,\dots,x_n$ is a function $s\colon[a,b]\to\mathbb{R}$ of class $C^2$ that is equal to a polynomial of degree at most $3$ on every interval $[x_i,x_{i+1}]$. It
 \emph{interpolates} the values $y_i$ if $s(x_i)=y_i$ for $0\le i\le n$. An interpolating cubic spline is called
 \begin{enumerate}
@@ -115,7 +115,7 @@ This gives~(2). For~(3) let $|e_i|$ be the maximum. If $1\le i\le n-1$, then $2q
 
 \begin{theorem}[Existence and uniqueness of interpolating cubic splines]\label{thm:cubic-spline-interpolation}
 \uses{def:cubic-spline-interpolant}
-\origin{\cite[pp.~167--171]{Atkinson1989} and \cite[Sections~18.2 and~18.3]{Powell1981} (for items (1), (2), and (4))}
+\origin{\cite[pp.~167--171, and Problem~38, p.~192]{Atkinson1989} and \cite[Sections~18.2 and~18.3]{Powell1981} (for items (1), (2), and (4))}
 Let $y_0,\dots,y_n$ be real numbers.
 \begin{enumerate}
 \item For all $\alpha,\beta\in\mathbb{R}$ there is exactly one complete cubic spline with the slopes $\alpha$ and $\beta$ that interpolates the values $y_i$.
@@ -345,7 +345,7 @@ So a change of one value $y_j$ changes the spline at the distance $r$ from the p
 
 \begin{definition}[Interpolating spline curves]\label{def:interpolating-spline-curve}
 \uses{def:cubic-spline-interpolant}
-\origin{\cite[Section~VIII.13, pp.~229--232]{Buss2003} (for equally spaced parameters and chord lengths); see also \cite[Section~6.2.4]{LycheMorken2026}}
+\origin{\cite[Section~VIII.13, pp.~229--232]{Buss2003} (for equally spaced parameters and chord lengths); \cite[p.~191]{Buss2003} (for centripetal parameters)}
 Let $P_0,\dots,P_n$ be points in $\mathbb{R}^d$ with $P_i\ne P_{i+1}$ for $0\le i<n$, and let $0\le e\le1$. The parameters $u_0<\dots<u_n$ are defined by
 \[
 u_0=0,\qquad u_{i+1}=u_i+|P_{i+1}-P_i|^e\quad(0\le i<n).
@@ -423,9 +423,11 @@ spline for the nodes at the integers and its norm \cite[p.~323 and pp.~216--218]
 for unevenly spaced points \cite[p.~321]{Powell1981}. The bound of Theorem~\ref{thm:cubic-spline-convergence} depends on the ratio $\rho$ of the distances.
 
 Atkinson attributes the example of the function $\frac1{1+x^2}$ to Runge. He reports that the interpolating polynomials diverge for $3.64<|x|<5$, and he refers to a book of Isaacson and Keller for the proof \cite[pp.~158--159]{Atkinson1989}. Buss describes the interpolation of points by spline curves
-with parameters given by the chord lengths \cite[Section~VIII.13]{Buss2003}.
+with parameters given by the chord lengths \cite[Section~VIII.13]{Buss2003}. Lyche and Mørken compare uniform, chord length, and centripetal parameters \cite[Section~6.2.4]{LycheMorken2026}.
 
 % formalisation-note
 
-The formalisation links on this page point to the Tau Ceti library. It has formulas for the error of linear interpolation and of Hermite interpolation, in the files \nolinkurl{TauCeti/Analysis/Polynomial/InterpolationError.lean} and \nolinkurl{TauCeti/Analysis/Calculus/HermiteInterpolation.lean} (by the Tau Ceti contributors). Splines, the Schoenberg--Whitney theorem, and the
+The formalisation links on this page point to Mathlib and to the Tau Ceti library. Mathlib has the theorem that strictly diagonally dominant matrices are invertible, in \nolinkurl{Mathlib/LinearAlgebra/Matrix/Gershgorin.lean} (by Xavier Roblot). The Tau Ceti library has formulas for the
+error of interpolation at different points and of Hermite interpolation, in the files \nolinkurl{TauCeti/Analysis/Polynomial/InterpolationError.lean} and \nolinkurl{TauCeti/Analysis/Calculus/HermiteInterpolation.lean}, and Runge's example, with a formula for the error and a bound from below for the product in it, in the folder
+\nolinkurl{TauCeti/Analysis/Polynomial/Runge} (all by the Tau Ceti contributors). Splines, the Schoenberg--Whitney theorem, and the
 elimination for tridiagonal systems were not found in Mathlib or in the Tau Ceti library at the commits used here.
