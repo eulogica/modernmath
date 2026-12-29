@@ -809,6 +809,7 @@ stem	primary	secondary	note
 47-operator-theory/16-schatten-classes	47B10	47L20 47B06	symmetric gauge functions and ideals (47L20); the Dixmier trace
 47-operator-theory/17-operator-ideals-banach-spaces	47B10	47L20 46B28 47B06	nuclear and absolutely summing operators (47B10); s-numbers (47B06)
 47-operator-theory/20-unbounded-spectral-theorem	47B25	47B15 81Q10	spectral measures on the line, functional calculus (47B15), essential spectrum, the min-max principle; momentum and kinetic energy (81Q10)
+47-operator-theory/21-self-adjoint-extensions	47B25	47B02 34L40	deficiency indices, the Cayley transform, the Friedrichs extension; first and second derivatives on intervals and half-lines (34L40)
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)

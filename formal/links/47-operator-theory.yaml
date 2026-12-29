@@ -2954,13 +2954,14 @@ prop:spectral-measure-spectrum:
     checked: 2026-12-29
 
 thm:weyl-criterion:
-  - decl: IsSelfAdjoint.add_of_isRelativelyBounded
+  - decl: [IsSelfAdjoint.add_of_isRelativelyCompact,
+      IsSelfAdjoint.isCompactOperator_resolvent_add_sub_of_isRelativelyCompact]
     source: tauceti
     match: related
     note: >-
-      The theorem of Kato and Rellich on self-adjoint perturbations with relative bound less
-      than 1, which contains the claim in (3) that A + K is self-adjoint. The essential
-      spectrum is not there.
+      The sum of a self-adjoint and a relatively compact symmetric operator is self-adjoint,
+      which contains the first claim of (3), and the difference of the resolvents is
+      compact. The essential spectrum is not there.
     checked: 2026-12-29
 
 prop:self-adjoint-compact-resolvent:
@@ -2983,4 +2984,103 @@ ex:spectral-measure-multiplication:
       Diagonal operators for any orthonormal basis: they are self-adjoint if the numbers are
       real, and the points of the resolvent set are those with a positive distance to the
       diagonal entries.
+    checked: 2026-12-29
+
+# 21-self-adjoint-extensions
+
+thm:double-adjoint:
+  - decl: [LinearPMap.dense_adjoint_domain,
+      LinearPMap.isClosable_of_dense_adjoint_domain,
+      LinearPMap.adjoint_adjoint_eq_closure]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) and the first claim of (2).
+    checked: 2026-12-29
+
+def:essentially-self-adjoint:
+  - decl: LinearPMap.HasCore
+    match: partial
+    note: >-
+      Cores of partially defined operators. Self-adjoint extensions and essentially
+      self-adjoint operators have no names of their own.
+    checked: 2026-12-29
+
+prop:essentially-self-adjoint:
+  - decl: [LinearPMap.eq_of_le_of_isFormalAdjoint,
+      LinearPMap.adjoint_anti,
+      LinearPMap.deficiencySubspace_eq_bot_iff_denseRange]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), the step from T ⊆ S to S* ⊆ T* in (1), and the equivalence of (c) and (d)
+      in (3).
+    checked: 2026-12-29
+
+def:deficiency-indices:
+  - decl: [LinearPMap.deficiencySubspace,
+      LinearPMap.mem_deficiencySubspace_iff_adjoint]
+    source: tauceti
+    match: partial
+    note: >-
+      The deficiency subspaces, defined as orthogonal complements of ranges, and their
+      description as kernels. The deficiency indices have no name of their own.
+    checked: 2026-12-29
+
+prop:deficiency-indices-constant:
+  - decl: [LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_pos,
+      LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), as the existence of isometric isomorphisms between the deficiency subspaces
+      at two points of the same half-plane.
+    checked: 2026-12-29
+
+thm:spectrum-symmetric-operators:
+  - decl: [LinearPMap.IsFormalAdjoint.spectrum_alternatives,
+      LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_spectrum_subset]
+    source: tauceti
+    match: partial
+    note: >-
+      The four alternatives, without the deficiency indices that decide between them, and
+      the last claim.
+    checked: 2026-12-29
+
+thm:cayley-transform:
+  - decl: [LinearPMap.cayley, LinearPMap.IsFormalAdjoint.norm_cayley_apply,
+      IsSelfAdjoint.cayley_mem_unitary]
+    source: tauceti
+    match: partial
+    note: >-
+      The Cayley transform of an operator with -i in the resolvent set. It is isometric for
+      symmetric operators and unitary for self-adjoint operators.
+    checked: 2026-12-29
+
+thm:friedrichs-extension:
+  - decl: [LinearPMap.friedrichsExtension,
+      LinearPMap.isSelfAdjoint_friedrichsExtension,
+      LinearPMap.le_friedrichsExtension,
+      LinearPMap.mul_norm_sq_le_re_inner_friedrichsExtension,
+      LinearPMap.eq_friedrichsExtension_of_isSelfAdjoint]
+    source: tauceti
+    match: partial
+    note: >-
+      The extension is the operator given by the closure of the form ⟨Tx, y⟩. It is
+      self-adjoint with the same lower bound, and it is the only self-adjoint extension with
+      domain in the completion for this form. The description as a restriction of T* is not
+      there.
+    checked: 2026-12-29
+
+ex:momentum-half-line:
+  - decl: [TauCeti.halfLineMomentum,
+      TauCeti.finrank_ker_subScalar_neg_I_adjoint_halfLineMomentum,
+      TauCeti.ker_subScalar_I_adjoint_halfLineMomentum_eq_bot,
+      TauCeti.not_isSelfAdjoint_of_halfLineMomentum_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The operator iℏ d/dx, with the opposite sign, on the smooth functions with compact
+      support in the half-line: its deficiency subspaces, and that it has no self-adjoint
+      extension.
     checked: 2026-12-29

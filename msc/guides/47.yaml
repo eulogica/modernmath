@@ -73,7 +73,9 @@
       [unbounded](47-operator-theory/05-unbounded-operators), operator is given on a subspace,
       its domain. The
       [spectral theorem](47-operator-theory/20-unbounded-spectral-theorem) describes the
-      self-adjoint operators among them as multiplication operators.
+      self-adjoint operators among them as multiplication operators, and a symmetric operator
+      can have many
+      [self-adjoint extensions](47-operator-theory/21-self-adjoint-extensions) or none.
     - >-
       This sub-area is also for normal and subnormal operators, composition operators,
       Toeplitz and Hankel operators, Jacobi operators, and other particular classes.
