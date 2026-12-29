@@ -1495,6 +1495,151 @@ thm:line-bundles-on-projective-space:
       total spaces, and the bundle in (3) was not found.
     checked: 2026-12-29
 
+# 11-complete-varieties
+
+def:complete-variety:
+  - decl: [AlgebraicGeometry.IsProper]
+    match: related
+    note: >-
+      The corresponding notion for a morphism of schemes: it is separated, locally of finite type, and
+      universally closed. For a variety over k the last condition is the one in the
+      definition, with schemes in the place of the varieties Y.
+    checked: 2026-12-29
+
+thm:main-theorem-of-elimination-theory:
+  - decl: [AlgebraicGeometry.Proj.isProper_toSpecCoeff, AlgebraicGeometry.Proj.universallyClosed_toSpecCoeff]
+    source: tauceti
+    match: related
+    note: >-
+      For a graded algebra of finite type over a commutative ring R whose part of degree 0 is integral over
+      R the projective spectrum is proper over R, and in particular universally closed. For
+      the polynomial ring this is the counterpart of (2) for schemes. Mathlib has the same statement over the part of
+      degree 0, as an instance without a name. The proof uses valuation rings. The formulation (1) with
+      systems of equations was not found.
+    checked: 2026-12-29
+
+prop:permanence-of-complete-varieties:
+  - decl: [AlgebraicGeometry.IsProper.comp_iff, AlgebraicGeometry.IsProper.of_comp]
+    match: related
+    note: >-
+      The counterparts for proper morphisms of schemes: composites with a proper morphism, which give closed
+      subschemes and products, and the statement that a morphism from a proper scheme to
+      a separated one is proper, and hence closed, as in (3).
+    checked: 2026-12-29
+  - decl: [AlgebraicGeometry.IsProper.of_comp_surjective]
+    source: tauceti
+    match: related
+    note: >-
+      The counterpart of the second half of (3) for schemes: if a scheme that is universally closed over the base maps onto a
+      separated scheme that is locally of finite type, then the latter is proper.
+    checked: 2026-12-29
+
+ex:common-zeros-of-forms:
+  - decl: [Polynomial.resultant_eq_zero_iff]
+    match: related
+    note: >-
+      The resultant of two polynomials in one variable over a field, as the determinant of
+      the Sylvester matrix, is 0 if and only if the polynomials are not both 0 and not coprime. Item (3) is the
+      version for homogeneous polynomials in two variables, which also sees a common zero at infinity.
+    checked: 2026-12-29
+  - decl: [MvPolynomial.binaryResultant, MvPolynomial.IsHomogeneous.eq_zero_of_eval_eq_zero_of_binaryResultant_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The resultant of two homogeneous polynomials in two variables, and one direction of (3), over
+      commutative rings without zero divisors: if the resultant is not 0, then there is no common zero. The items (1) and (2) are not covered.
+    checked: 2026-12-29
+
+prop:regular-functions-on-complete-varieties:
+  - decl: [AlgebraicGeometry.isIntegral_appTop_of_universallyClosed, AlgebraicGeometry.isField_of_universallyClosed,
+      AlgebraicGeometry.finite_appTop_of_universallyClosed]
+    match: related
+    note: >-
+      The counterparts for schemes. The global functions on a scheme that is universally closed over an affine scheme are
+      integral over the ring of the base. For an integral scheme that is universally closed and of finite type over a
+      field K they form a finite field extension of K, which is K itself if K is algebraically closed.
+    checked: 2026-12-29
+  - decl: [AlgebraicGeometry.Scheme.Hom.subsingleton_of_isAffine_of_universallyClosed]
+    source: tauceti
+    match: related
+    note: >-
+      The counterpart of (3) for schemes: a connected scheme over a field that is affine and universally closed
+      has at most one point.
+    checked: 2026-12-29
+
+thm:rigidity-lemma:
+  - decl: [TauCeti.AlgebraicGeometry.eq_snd_comp_lift_comp_of_isIntegral]
+    source: tauceti
+    match: related
+    note: >-
+      The rigidity lemma for schemes over a field: X is proper, X × Y is integral, Z is
+      separated, and the points x₀ and y₀ are rational. On this page X and Y can be reducible, but they are connected.
+    checked: 2026-12-29
+
+def:abelian-variety:
+  - decl: [TauCeti.AlgebraicGeometry.AbelianVariety]
+    source: tauceti
+    match: related
+    note: >-
+      Abelian varieties over a field as group schemes that are proper and geometrically integral.
+      On this page the field is algebraically closed, and varieties are sets of points with their regular functions.
+    checked: 2026-12-29
+
+thm:complete-algebraic-groups:
+  - decl: [TauCeti.AlgebraicGeometry.isMonHom_of_one_hom, TauCeti.AlgebraicGeometry.grpObj_eq_of_one_eq]
+    source: tauceti
+    match: related
+    note: >-
+      The counterparts of (1) and (3) for proper geometrically integral group schemes over a field.
+    checked: 2026-12-29
+  - decl: [AlgebraicGeometry.isCommMonObj_of_isProper_of_geometricallyIntegral]
+    match: related
+    note: >-
+      The counterpart of (2): a proper geometrically integral group scheme over a field is commutative.
+    checked: 2026-12-29
+
+thm:chow-lemma:
+  - decl: [TauCeti.AlgebraicGeometry.exists_chowModification_of_finite_irreducibleComponents,
+      TauCeti.AlgebraicGeometry.exists_projectiveModification]
+    source: tauceti
+    match: related
+    note: >-
+      Chow's lemma for separated schemes of finite type over a commutative ring, with finitely many
+      irreducible components, by the same construction: a surjective modification with a closed embedding in the product with a
+      projective space that is also immersed in the projective space, and a projective scheme if the given one is proper over a Noetherian ring.
+    checked: 2026-12-29
+
+def:classical-topology:
+  - decl: [TauCeti.SchemePointTopology.topology]
+    source: tauceti
+    match: related
+    note: >-
+      The topology on the points of a scheme with values in a topological ring, defined as the finest topology for which
+      the affine charts are continuous. For a scheme of finite type over ℂ and the ring ℂ this is the counterpart of the classical topology.
+    checked: 2026-12-29
+
+prop:classical-topology:
+  - decl: [TauCeti.SchemePointTopology.continuous_map, TauCeti.SchemePointTopology.isClosedEmbedding_of_isClosedImmersion,
+      TauCeti.SchemePointTopology.pointsProdHomeomorphOfIsPullback, TauCeti.SchemePointTopology.t2Space_of_isSeparated,
+      TauCeti.SchemePointTopology.compactSpace_of_isProjectiveOver]
+    source: tauceti
+    match: related
+    note: >-
+      The counterparts for the points of schemes with values in a topological field: continuity of
+      morphisms, closed subschemes, products, the Hausdorff property of separated schemes, and the compactness of
+      projective schemes, if the points of projective spaces form compact spaces.
+    checked: 2026-12-29
+
+thm:complete-complex-varieties:
+  - decl: [TauCeti.SchemePointTopology.compactSpace_of_isProper]
+    source: tauceti
+    match: related
+    note: >-
+      The counterpart of one direction for schemes: over an algebraically closed topological field for which the points of
+      projective spaces form compact spaces, for example ℂ, the points of a proper scheme form a compact space. This is also deduced from Chow's
+      lemma. The converse was not found.
+    checked: 2026-12-29
+
 # 10-segre-and-veronese-embeddings
 
 def:segre-map:
