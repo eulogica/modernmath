@@ -192,7 +192,7 @@ Let $\mathcal J$ be a small category for which $\mathcal A$ has exact colimits o
 
 % history
 
-Grothendieck stated the axioms AB 4) and AB 5) in the form of conditions on monomorphisms and on subobjects (\S1.5 of {cite}`Grothendieck1957`). Gabriel's thesis states the equivalence of the first three conditions of {prf:ref}`thm-equivalent-forms-of-ab5` for categories with generators and inductive limits (Chapitre I, Section 6, Proposition 6 of {cite}`Gabriel1962`). Freyd's book of 1964 uses the distributivity of intersections over unions of linearly ordered families of subobjects, and mentions the equivalent condition on inverse images (Section 5.2, p. 111 of {cite}`Freyd1964`). In the Stacks Project AB 5) is defined by the exactness of filtered colimits (Tag 079B of {cite}`StacksProject`).
+Grothendieck stated the axioms AB 4) and AB 5) in the form of conditions on monomorphisms and on subobjects (Section 1.5 of {cite}`Grothendieck1957`). Gabriel's thesis states the equivalence of the first three conditions of {prf:ref}`thm-equivalent-forms-of-ab5` for categories with generators and inductive limits (Chapitre I, Section 6, Proposition 6 of {cite}`Gabriel1962`). Freyd's book of 1964 uses the distributivity of intersections over unions of linearly ordered families of subobjects, and mentions the equivalent condition on inverse images (Section 5.2, p. 111 of {cite}`Freyd1964`). In the Stacks Project AB 5) is defined by the exactness of filtered colimits (Tag 079B of {cite}`StacksProject`).
 
 % formalisation-note
 

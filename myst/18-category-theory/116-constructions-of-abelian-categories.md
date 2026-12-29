@@ -166,7 +166,7 @@ Let $\mathcal A$ be an abelian category, and let $\mathcal D$ be an additive cat
 
 % history
 
-Freyd's book of 1964 defines abelian categories by the conditions of {prf:ref}`def-normal-category`, without an addition, and constructs the addition from the axioms (Chapter 2 of {cite}`Freyd1964`). The appendix of the book discusses the origin of this idea (Appendix of {cite}`Freyd1964`). Grothendieck's definition of 1957 starts from an additive category and requires the canonical morphism from the coimage to the image to be an isomorphism (\S1.4 of {cite}`Grothendieck1957`). The Stacks Project proves the transfer of the property to a category $\mathcal D$ by a left exact functor $L$ with a right adjoint $R$ and an isomorphism $LR\cong1$, and uses it for categories of sheaves (Lemma 12.7.4 of {cite}`StacksProject`).
+Freyd's book of 1964 defines abelian categories by the conditions of {prf:ref}`def-normal-category`, without an addition, and constructs the addition from the axioms (Chapter 2 of {cite}`Freyd1964`). The appendix of the book discusses the origin of this idea (Appendix of {cite}`Freyd1964`). Grothendieck's definition of 1957 starts from an additive category and requires the canonical morphism from the coimage to the image to be an isomorphism (Section 1.4 of {cite}`Grothendieck1957`). The Stacks Project proves the transfer of the property to a category $\mathcal D$ by a left exact functor $L$ with a right adjoint $R$ and an isomorphism $LR\cong1$, and uses it for categories of sheaves (Lemma 12.7.4 of {cite}`StacksProject`).
 
 % formalisation-note
 

@@ -7782,7 +7782,7 @@ thm:matrices-for-hom-orthogonal-families:
     match: same
     note: >-
       The sums are given by functions from a finite set to the index
-      set, and m(i) is the number of elements in the fibre over $i$.
+      set, and m(i) is the number of elements in the fibre over i.
     checked: 2026-12-29
 
 cor:multiplicities-in-hom-orthogonal-families:
