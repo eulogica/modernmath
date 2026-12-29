@@ -1420,6 +1420,15 @@ prop:linear-subspaces-and-projections:
       morphism and the description of its fibres are not covered.
     checked: 2026-12-29
 
+ex:projective-varieties:
+  - decl: TauCeti.PuncturedAffineSpace.not_isAffine_puncturedPlane
+    source: tauceti
+    match: related
+    note: >-
+      The statement in (3) that the punctured plane is not affine, for schemes over any nonzero commutative
+      ring. The other statements are not covered.
+    checked: 2026-12-29
+
 # 09-algebraic-varieties
 
 def:prevariety:

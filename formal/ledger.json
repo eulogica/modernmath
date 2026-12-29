@@ -331934,7 +331934,8 @@
   "kind": "theorem",
   "line": 193,
   "labels": [
-   "ex:affine-varieties"
+   "ex:affine-varieties",
+   "ex:projective-varieties"
   ],
   "sha256": null,
   "group": 2,
