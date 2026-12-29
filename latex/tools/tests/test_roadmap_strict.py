@@ -409,7 +409,7 @@ class PolishTrialAndStatuses(unittest.TestCase):
             readmes = list(Path(tmp).glob("*/*/README.md"))
             self.assertEqual(len(roots), 1)
             self.assertEqual(len(readmes), 13)
-            self.assertIn("229 sections", output)
+            self.assertIn("235 sections", output)
             self.assertTrue(any("PolishGroups" in p.read_text(encoding="utf-8") for p in readmes))
 
     def test_strict_partial_trial_fails_without_losing_output(self):

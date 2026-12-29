@@ -3,8 +3,8 @@
   title: Computer science
   topics: computation, algorithms, data, and artificial intelligence
   description: >-
-    Computer science: quantum query complexity, distances of words, and computer systems, software, data, the
-    theory of computing, artificial intelligence, and algorithms.
+    Computer science: quantum queries, distances of words, computer systems, software, data,
+    the theory of computing, artificial intelligence, and algorithms.
   about:
     - >-
       How many queries does an algorithm need to compute a Boolean function of its input? The
@@ -81,8 +81,8 @@
   title: Discrete mathematics in relation to computer science
   topics: distances of words
   description: >-
-    Combinatorics on words: the insertion-deletion distance, common subsequences, and
-    matchings of words, and other discrete mathematics in relation to computer science.
+    Combinatorics on words: the insertion-deletion distance and common subsequences, and
+    other discrete mathematics in relation to computer science.
   about:
     - >-
       The [insertion-deletion distance](68-computer-science/04-insertion-deletion-distance) of
