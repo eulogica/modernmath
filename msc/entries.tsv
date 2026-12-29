@@ -267,6 +267,7 @@ stem	primary	secondary	note
 15-linear-algebra/32-pin-and-spin-groups	15A66	20H20 11E88	groups of matrices over fields (20H20); Clifford algebras of quadratic spaces (11E88)
 15-linear-algebra/23-positive-definite-matrices	15B57	15A63 15B48	Hermitian forms (15A63); positive matrices (15B48)
 15-linear-algebra/26-stochastic-matrices	15B51	15A15 15B48	permanents (15A15); nonnegative matrices (15B48)
+15-linear-algebra/35-perron-frobenius-theorem	15B48	15A18 47B65	eigenvalues (15A18); positive operators (47B65)
 15-linear-algebra/27-circulant-and-hadamard-matrices	15B34	15B05 05B20	circulant matrices (15B05); combinatorial aspects of matrices (05B20)
 15-linear-algebra/28-totally-unimodular-matrices	15B36	15B48 05C50 90C10	totally nonnegative matrices (15B48); incidence matrices of digraphs (05C50); integer programming (90C10)
 16-associative-rings/28-quotient-modules-and-projections	16D10	16D70	direct sums and complements (16D70)
