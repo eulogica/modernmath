@@ -295,10 +295,10 @@
           about: Fibred categories and pseudofunctors.
 18Exx:
   title: Categorical algebra
-  topics: abelian, exact, and regular categories, and localisation
+  topics: abelian, exact, and Grothendieck categories, torsion theories, and localisation
   description: >-
-    Categorical algebra: abelian, exact, quasi-abelian, and regular categories, their left
-    hearts and exact completions, and localisation of categories.
+    Categorical algebra: additive, abelian, exact, and regular categories, Grothendieck
+    categories, quotients by Serre classes, torsion theories, and localisation.
   about:
     - >-
       In an additive category the morphisms between two objects form an abelian group, and
@@ -312,6 +312,30 @@
       [quasi-abelian](18-category-theory/13-quasi-abelian-categories).
       [Regular and Barr-exact categories](18-category-theory/14-regular-categories) recapture
       the exactness properties of abelian categories without addition.
+    - >-
+      Preadditive categories are rings with several objects. A
+      [linear category](18-category-theory/112-linear-categories) has modules, and morphisms
+      between direct sums are [matrices](18-category-theory/113-matrices-of-morphisms). The
+      [additive envelope](18-category-theory/114-additive-envelopes) adds direct sums to a
+      preadditive category, and the [Freyd category](18-category-theory/115-freyd-categories)
+      adds cokernels.
+    - >-
+      Categories of functors and suitable subcategories of an abelian category
+      [are abelian](18-category-theory/116-constructions-of-abelian-categories). Diagrams in an
+      abelian category can be chased with
+      [pseudo-elements](18-category-theory/117-pseudo-elements), and its
+      [simple objects](18-category-theory/118-simple-objects) are those without proper
+      subobjects. If filtered [colimits are exact](18-category-theory/119-exact-colimits) and
+      there is a generator, then the category is a
+      [Grothendieck category](18-category-theory/120-grothendieck-categories). By the
+      [Gabriel–Popescu theorem](18-category-theory/121-gabriel-popescu-theorem) it is a
+      reflective subcategory of a category of modules.
+    - >-
+      The objects of a [Serre class](18-category-theory/122-serre-classes) become zero in a
+      quotient of the abelian category. A [preradical](18-category-theory/123-preradicals)
+      chooses a subobject of every object, and a
+      [torsion theory](18-category-theory/124-torsion-theories) divides every object into a
+      torsion subobject and a torsion-free quotient.
     - >-
       The abelian Polish groups form a quasi-abelian category, whose
       [left heart](18-category-theory/15-left-heart-polish) consists of groups with a Polish
@@ -333,6 +357,15 @@
         - entry: 18-category-theory/102-snake-lemma
           text: The snake lemma
           about: The snake lemma, the five lemma, and the nine lemma.
+        - entry: 18-category-theory/116-constructions-of-abelian-categories
+          text: Constructions of abelian categories
+          about: Functors, subcategories, and transfer along adjunctions.
+        - entry: 18-category-theory/117-pseudo-elements
+          text: Pseudo-elements
+          about: Diagram chases in an abelian category.
+        - entry: 18-category-theory/118-simple-objects
+          text: Simple objects and objects of finite length
+          about: The lemma of Schur and composition series.
         - entry: 18-category-theory/12-exact-categories
           text: Exact categories
           about: Short exact sequences in additive categories that need not be abelian.
@@ -342,6 +375,40 @@
         - entry: 18-category-theory/14-regular-categories
           text: Regular and exact categories
           about: Exactness without addition.
+    - heading: Linear and additive categories
+      entries:
+        - entry: 18-category-theory/112-linear-categories
+          text: Linear categories and their modules
+          about: Rings with several objects.
+        - entry: 18-category-theory/113-matrices-of-morphisms
+          text: Matrices of morphisms
+          about: Direct sums and Gaussian elimination.
+        - entry: 18-category-theory/114-additive-envelopes
+          text: Additive envelopes
+          about: Formal direct sums and direct summands.
+        - entry: 18-category-theory/115-freyd-categories
+          text: Freyd categories
+          about: Formal cokernels and finitely presented functors.
+    - heading: Grothendieck categories and torsion
+      entries:
+        - entry: 18-category-theory/119-exact-colimits
+          text: Exact colimits
+          about: The axioms on infinite direct sums and filtered colimits.
+        - entry: 18-category-theory/120-grothendieck-categories
+          text: Grothendieck categories
+          about: Injective objects, envelopes, and ind-objects.
+        - entry: 18-category-theory/121-gabriel-popescu-theorem
+          text: The Gabriel–Popescu theorem
+          about: Embeddings into categories of modules.
+        - entry: 18-category-theory/122-serre-classes
+          text: Serre classes and quotient categories
+          about: Quotients of abelian categories.
+        - entry: 18-category-theory/123-preradicals
+          text: Preradicals
+          about: Functorial subobjects and their products.
+        - entry: 18-category-theory/124-torsion-theories
+          text: Torsion theories
+          about: Torsion and torsion-free objects.
     - heading: Localisation
       entries:
         - entry: 18-category-theory/22-localisation-of-categories
@@ -373,10 +440,10 @@
       frames and locales.
 18Gxx:
   title: Homological algebra in category theory, derived categories and functors
-  topics: chain complexes, the Dold–Kan correspondence, derived categories, and spectral sequences
+  topics: chain complexes, derived categories and functors, homological dimension, and spectral sequences
   description: >-
-    Homological algebra: chain complexes, the Dold–Kan correspondence, triangulated and
-    derived categories, derived functors, Ext groups, and spectral sequences.
+    Homological algebra: chain complexes, triangulated and derived categories, derived
+    functors, Ext groups, homological dimension, and spectral sequences.
   about:
     - >-
       In a [chain complex](18-category-theory/21-chain-complexes) the composite of any two
@@ -404,11 +471,16 @@
       cohomology of a filtered complex, of a double complex, or of a composite of derived
       functors in successive steps.
     - >-
+      Maps from a [projective object](18-category-theory/125-projective-objects) lift along
+      epimorphisms. Projective resolutions define the
+      [left derived functors](18-category-theory/126-left-derived-functors) of an additive
+      functor, and the length of the shortest resolution of an object is its
+      [projective dimension](18-category-theory/127-homological-dimension).
+    - >-
       A simplicial object of an abelian category has a
       [normalised complex](18-category-theory/46-normalised-chain-complexes), which determines
       it by the [Dold–Kan correspondence](18-category-theory/47-dold-kan-correspondence).
-      This sub-area is also for homological dimension and nonabelian
-      homological algebra.
+      This sub-area is also for nonabelian homological algebra.
   start:
     - heading: Complexes and their cohomology
       entries:
@@ -446,6 +518,17 @@
         - entry: 18-category-theory/109-ext-groups
           text: Ext groups
           about: Extensions, long exact sequences, and computation by resolutions.
+    - heading: Resolutions and dimension
+      entries:
+        - entry: 18-category-theory/125-projective-objects
+          text: Projective and injective objects
+          about: Lifting properties, and behaviour under adjoint functors.
+        - entry: 18-category-theory/126-left-derived-functors
+          text: Resolutions and left derived functors
+          about: The horseshoe lemma and long exact sequences.
+        - entry: 18-category-theory/127-homological-dimension
+          text: Homological dimension
+          about: Projective and global dimension, and hereditary categories.
     - heading: Double complexes and spectral sequences
       entries:
         - entry: 18-category-theory/110-total-complexes
