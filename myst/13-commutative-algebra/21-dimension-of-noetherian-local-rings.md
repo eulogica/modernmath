@@ -211,7 +211,11 @@ Let $M\neq0$, and let $x_1,\dots,x_r\in\mathfrak{m}$.
 
 :::{prf:proof}
 (1) Put $N=M/(x_1,\dots,x_r)M$. It is not $0$ by {prf:ref}`thm-nakayama`. Let $y_1,\dots,y_s$ be a system of parameters of $N$, with
-$s=\dim N$. Then $M/(x_1,\dots,x_r,y_1,\dots,y_s)M$ has finite length, so $\dim M\leq r+s$ by {prf:ref}`thm-dimension-theorem`. If equality
+$s=\dim N$. Then the module
+$$
+N/(y_1,\dots,y_s)N\cong M/(x_1,\dots,x_r,y_1,\dots,y_s)M
+$$
+has finite length, so $\dim M\leq r+s$ by {prf:ref}`thm-dimension-theorem`. If equality
 holds, then the elements $x_1,\dots,x_r$ and $y_1,\dots,y_s$ together are a system of parameters of $M$. Conversely let $x_1,\dots,x_d$ be a
 system of parameters of $M$, where $d=\dim M$. Then $N/(x_{r+1},\dots,x_d)N$ has finite length, so $\dim N\leq d-r$.
 
