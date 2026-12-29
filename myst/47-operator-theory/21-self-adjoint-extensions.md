@@ -423,9 +423,10 @@ Von Neumann {cite:p}`vonNeumann1929Operators` introduced the transform $U_T$, wh
 Cayley, and the deficiency indices (*Defektindizes*). He proved that the extensions correspond to
 isometries between the deficiency subspaces, and he called self-adjoint operators hypermaximal, a
 notion that he credits to E. Schmidt. A symmetric operator can be maximal without being
-self-adjoint, as the momentum on a half-line shows. In the paper
-{cite:p}`vonNeumann1932Adjungierte` he described adjoints by means of graphs, as in the proof of
-{prf:ref}`thm-double-adjoint`.
+self-adjoint, as the momentum on a half-line shows. According to the
+notes of Schmüdgen, the method of graphs, which gives {prf:ref}`thm-double-adjoint`, was developed
+in von Neumann's paper {cite:p}`vonNeumann1932Adjungierte` on adjoints (Section 3.6 of
+{cite}`Schmudgen2012`).
 
 According to the notes of Schmüdgen {cite:p}`Schmudgen2012`, von Neumann conjectured that an
 operator that is bounded below has a self-adjoint extension with the same lower bound, and proofs
