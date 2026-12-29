@@ -315,6 +315,14 @@
    "start": 62,
    "kind": "theorem"
   },
+  "AlgHom.eq_holomorphicCalculus_of_forall_continuous": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Unique.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Unique",
+   "line": 114,
+   "end": 133,
+   "start": 110,
+   "kind": "theorem"
+  },
   "Algebra.GrothendieckAddGroup.exists_eq_sub_of": {
    "file": "TauCeti/RingTheory/GrothendieckRing.lean",
    "module": "TauCeti.RingTheory.GrothendieckRing",
@@ -2782,6 +2790,30 @@
    "start": 111,
    "kind": "theorem"
   },
+  "Commute.holomorphicCalculus_right": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 336,
+   "end": 341,
+   "start": 335,
+   "kind": "theorem"
+  },
+  "Commute.range_rieszIdempotent_mem_invtSubmodule": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 364,
+   "end": 369,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "Commute.rieszIdempotent_right": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 199,
+   "end": 202,
+   "start": 198,
+   "kind": "theorem"
+  },
   "CompletelyPositiveMap.comp": {
    "file": "TauCeti/Analysis/CStarAlgebra/CompletelyPositiveMap/Order.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order",
@@ -3358,6 +3390,14 @@
    "start": 53,
    "kind": "theorem"
   },
+  "ContinuousAlgHom.map_holomorphicCalculus": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 413,
+   "end": 418,
+   "start": 412,
+   "kind": "theorem"
+  },
   "ContinuousAlternatingMap.alternatizeUncurryFin_smulRight_apply": {
    "file": "TauCeti/Analysis/Normed/Module/Alternating/Wedge/Uncurry.lean",
    "module": "TauCeti.Analysis.Normed.Module.Alternating.Wedge.Uncurry",
@@ -3692,6 +3732,22 @@
    "line": 149,
    "end": 151,
    "start": 148,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.approximatePointSpectrum": {
+   "file": "TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum",
+   "line": 41,
+   "end": 43,
+   "start": 39,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.approximatePointSpectrum_subset_spectrum": {
+   "file": "TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum",
+   "line": 100,
+   "end": 114,
+   "start": 99,
    "kind": "theorem"
   },
   "ContinuousLinearMap.borelCalculus": {
@@ -4054,6 +4110,14 @@
    "start": 251,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.frontier_spectrum_subset_approximatePointSpectrum": {
+   "file": "TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum",
+   "line": 143,
+   "end": 164,
+   "start": 142,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.gelfandDual": {
    "file": "TauCeti/Analysis/InnerProductSpace/GelfandTriple.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.GelfandTriple",
@@ -4262,6 +4326,14 @@
    "start": 310,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.isClosed_approximatePointSpectrum": {
+   "file": "TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum",
+   "line": 127,
+   "end": 140,
+   "start": 126,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.isClosed_range_of_finite_coker": {
    "file": "TauCeti/Analysis/Fredholm/ClosedRange.lean",
    "module": "TauCeti.Analysis.Fredholm.ClosedRange",
@@ -4390,6 +4462,14 @@
    "start": 371,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.isTopCompl_range_rieszIdempotent_range_rieszIdempotent_compl": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 390,
+   "end": 393,
+   "start": 386,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.kato_temple": {
    "file": "TauCeti/Analysis/InnerProductSpace/Spectral/KatoTemple.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.Spectral.KatoTemple",
@@ -4516,6 +4596,14 @@
    "line": 308,
    "end": 324,
    "start": 307,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.mem_approximatePointSpectrum_of_hasEigenvalue": {
+   "file": "TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum",
+   "line": 88,
+   "end": 97,
+   "start": 87,
    "kind": "theorem"
   },
   "ContinuousLinearMap.mem_traceClass_of_hasSum_rankOne": {
@@ -4660,6 +4748,14 @@
    "line": 269,
    "end": 274,
    "start": 268,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.notMem_approximatePointSpectrum_iff": {
+   "file": "TauCeti/Analysis/Normed/Operator/ApproximatePointSpectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.ApproximatePointSpectrum",
+   "line": 69,
+   "end": 85,
+   "start": 67,
    "kind": "theorem"
   },
   "ContinuousLinearMap.nuclearENorm": {
@@ -4973,6 +5069,14 @@
    "end": 112,
    "start": 109,
    "kind": "def"
+  },
+  "ContinuousLinearMap.spectrum_precomp": {
+   "file": "TauCeti/Analysis/Normed/Module/Dual/Spectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Module.Dual.Spectrum",
+   "line": 43,
+   "end": 55,
+   "start": 40,
+   "kind": "theorem"
   },
   "ContinuousLinearMap.stableSubspace": {
    "file": "TauCeti/Analysis/ODE/Linear.lean",
@@ -5326,6 +5430,30 @@
    "start": 244,
    "kind": "def"
   },
+  "ContinuousMap.contDiff_comp_prodMk": {
+   "file": "TauCeti/Analysis/Calculus/ContinuousMap/Family.lean",
+   "module": "TauCeti.Analysis.Calculus.ContinuousMap.Family",
+   "line": 114,
+   "end": 118,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "ContinuousMap.contDiff_postcomp": {
+   "file": "TauCeti/Analysis/Calculus/ContinuousMap/Local.lean",
+   "module": "TauCeti.Analysis.Calculus.ContinuousMap.Local",
+   "line": 197,
+   "end": 200,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_comp_prodMk": {
+   "file": "TauCeti/Analysis/Calculus/ContinuousMap/Family.lean",
+   "module": "TauCeti.Analysis.Calculus.ContinuousMap.Family",
+   "line": 54,
+   "end": 57,
+   "start": 50,
+   "kind": "theorem"
+  },
   "ContinuousMap.exists_apply_eq_of_homotopic_id": {
    "file": "TauCeti/AlgebraicTopology/Singular/LefschetzNumber/FixedPoint.lean",
    "module": "TauCeti.AlgebraicTopology.Singular.LefschetzNumber.FixedPoint",
@@ -5340,6 +5468,14 @@
    "line": 192,
    "end": 195,
    "start": 189,
+   "kind": "theorem"
+  },
+  "ContinuousMap.hasFDerivAt_comp_prodMk": {
+   "file": "TauCeti/Analysis/Calculus/ContinuousMap/Family.lean",
+   "module": "TauCeti.Analysis.Calculus.ContinuousMap.Family",
+   "line": 67,
+   "end": 91,
+   "start": 64,
    "kind": "theorem"
   },
   "ContinuousMap.lefschetzNumber": {
@@ -7990,6 +8126,14 @@
    "start": 101,
    "kind": "def"
   },
+  "HilbertBasis.diagonalPMap": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Diagonal.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal",
+   "line": 137,
+   "end": 159,
+   "start": 134,
+   "kind": "def"
+  },
   "HilbertBasis.existsUnique_columnOperator_eq": {
    "file": "TauCeti/Analysis/InnerProductSpace/HilbertSchmidt/Columns.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Columns",
@@ -8030,12 +8174,28 @@
    "start": 182,
    "kind": "theorem"
   },
+  "HilbertBasis.isSelfAdjoint_diagonalPMap": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Diagonal.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal",
+   "line": 538,
+   "end": 540,
+   "start": 536,
+   "kind": "theorem"
+  },
   "HilbertBasis.lift_mk_eq": {
    "file": "TauCeti/Analysis/InnerProductSpace/HilbertBasis/Dimension.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension",
    "line": 291,
    "end": 293,
    "start": 288,
+   "kind": "theorem"
+  },
+  "HilbertBasis.mem_resolventSet_diagonalPMap_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Diagonal.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal",
+   "line": 110,
+   "end": 125,
+   "start": 108,
    "kind": "theorem"
   },
   "HilbertBasis.range_columnOperator": {
@@ -9049,6 +9209,14 @@
    "start": 124,
    "kind": "theorem"
   },
+  "IsCompactOperator.exists_forall_range_rieszIdempotent_eq_ker_pow": {
+   "file": "TauCeti/Analysis/Normed/Operator/Compact/SpectralProjection.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Compact.SpectralProjection",
+   "line": 48,
+   "end": 80,
+   "start": 43,
+   "kind": "theorem"
+  },
   "IsCompactOperator.exists_norm_le_mul_norm_add_mul_norm": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Compact.Ehrling",
@@ -9649,12 +9817,156 @@
    "start": 75,
    "kind": "theorem"
   },
+  "IsSelfAdjoint.add_of_isRelativelyCompact": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/RelativeCompact.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.RelativeCompact",
+   "line": 153,
+   "end": 156,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.cayley_mem_unitary": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Cayley/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Cayley.Basic",
+   "line": 85,
+   "end": 88,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.eq_spectralPVM_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic",
+   "line": 582,
+   "end": 594,
+   "start": 578,
+   "kind": "theorem"
+  },
   "IsSelfAdjoint.existsUnique_isUnitary_complexGenerator_eq_I_smul": {
    "file": "TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean",
    "module": "TauCeti.Analysis.Semigroups.Group.Stone.Unbounded",
    "line": 106,
    "end": 111,
    "start": 104,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.exists_hilbertBasis_forall_apply_eq_smul_of_hasCompactResolvent": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Eigenbasis.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis",
+   "line": 137,
+   "end": 157,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.hasCompactResolvent_iff_isCompactOperator_resolvent": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/CompactResolvent.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent",
+   "line": 75,
+   "end": 79,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.inner_resolvent_apply_eq_integral": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic",
+   "line": 194,
+   "end": 213,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.intertwines_iff_forall_commute_spectralPVM_proj": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic",
+   "line": 347,
+   "end": 359,
+   "start": 344,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.isCompactOperator_resolvent_add_sub_of_isRelativelyCompact": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/RelativeCompact.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.RelativeCompact",
+   "line": 161,
+   "end": 165,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.isGLB_spectralBottom": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Bottom",
+   "line": 271,
+   "end": 276,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.norm_resolvent_le_of_spectrum_gap": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Gap.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Gap",
+   "line": 82,
+   "end": 97,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.realSpectrum_nonempty": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Spectral/Bottom.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Bottom",
+   "line": 201,
+   "end": 209,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.residualSpectrum_eq_empty": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SpectrumParts",
+   "line": 68,
+   "end": 73,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.smul_sub_bijective": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 690,
+   "end": 693,
+   "start": 686,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.spectralIntegral_ofReal_spectralPVM": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralIntegral",
+   "line": 78,
+   "end": 93,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.spectralPVM_proj_eq_zero_of_forall_mem_resolventSet": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic",
+   "line": 363,
+   "end": 377,
+   "start": 361,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.spectralPVM_toPMap_top": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic",
+   "line": 599,
+   "end": 616,
+   "start": 596,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.spectrum_eq_union": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SpectrumParts",
+   "line": 77,
+   "end": 79,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.spectrum_subset_im_eq_zero": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Resolvent.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent",
+   "line": 85,
+   "end": 89,
+   "start": 84,
    "kind": "theorem"
   },
   "IsSemiprimaryRing.isSemisimpleRing_iff_forall_eq_zero_of_forall_mul_mul_eq_zero": {
@@ -9712,6 +10024,14 @@
    "end": 218,
    "start": 178,
    "kind": "instance"
+  },
+  "IsStarNormal.notMem_spectrum_of_forall_mul_norm_le": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Adjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Adjoint",
+   "line": 247,
+   "end": 260,
+   "start": 245,
+   "kind": "theorem"
   },
   "IsStarProjection.exists_joined_one_mul_mul_star_eq_of_norm_sub_lt_one": {
    "file": "TauCeti/Analysis/CStarAlgebra/Projection/Perturbation.lean",
@@ -11585,6 +11905,78 @@
    "start": 69,
    "kind": "theorem"
   },
+  "LinearPMap.IsClosed.spectrum_eq_union": {
+   "file": "TauCeti/Analysis/Normed/Operator/Resolvent/Spectrum/Parts.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.Resolvent.Spectrum.Parts",
+   "line": 39,
+   "end": 49,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.abs_im_mul_norm_le_norm_smul_sub": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 479,
+   "end": 484,
+   "start": 478,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_deficiencySubspace_eq_bot_and_deficiencySubspace_eq_bot": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SymmetricSpectrum",
+   "line": 200,
+   "end": 212,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.isSelfAdjoint_iff_spectrum_subset": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SymmetricSpectrum",
+   "line": 270,
+   "end": 277,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.isSelfAdjoint_of_surjective_smul_sub": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 829,
+   "end": 834,
+   "start": 826,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_neg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Deficiency.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Deficiency",
+   "line": 183,
+   "end": 188,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.nonempty_linearIsometryEquiv_deficiencySubspace_of_im_pos": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Deficiency.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Deficiency",
+   "line": 173,
+   "end": 178,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.norm_cayley_apply": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Cayley/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Cayley.Basic",
+   "line": 63,
+   "end": 69,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "LinearPMap.IsFormalAdjoint.spectrum_alternatives": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SymmetricSpectrum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SymmetricSpectrum",
+   "line": 257,
+   "end": 266,
+   "start": 254,
+   "kind": "theorem"
+  },
   "LinearPMap.IsResolventAt": {
    "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
    "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic",
@@ -11592,6 +11984,22 @@
    "end": 78,
    "start": 63,
    "kind": "structure"
+  },
+  "LinearPMap.adjoint_adjoint_eq_closure": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint",
+   "line": 172,
+   "end": 176,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "LinearPMap.adjoint_anti": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjointMaximal.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal",
+   "line": 36,
+   "end": 40,
+   "start": 35,
+   "kind": "theorem"
   },
   "LinearPMap.analyticOnNhd_resolvent": {
    "file": "TauCeti/Analysis/Normed/Operator/Resolvent/Analytic.lean",
@@ -11617,6 +12025,94 @@
    "start": 209,
    "kind": "theorem"
   },
+  "LinearPMap.cayley": {
+   "file": "TauCeti/Analysis/Normed/Operator/LinearPMap/Cayley.lean",
+   "module": "TauCeti.Analysis.Normed.Operator.LinearPMap.Cayley",
+   "line": 77,
+   "end": 78,
+   "start": 73,
+   "kind": "def"
+  },
+  "LinearPMap.conj_mem_pointSpectrum_adjoint_iff_not_denseRange": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SpectrumParts.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SpectrumParts",
+   "line": 45,
+   "end": 49,
+   "start": 43,
+   "kind": "theorem"
+  },
+  "LinearPMap.continuousSpectrum": {
+   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean",
+   "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts",
+   "line": 69,
+   "end": 72,
+   "start": 67,
+   "kind": "def"
+  },
+  "LinearPMap.deficiencySubspace": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 548,
+   "end": 549,
+   "start": 544,
+   "kind": "def"
+  },
+  "LinearPMap.deficiencySubspace_eq_bot_iff_denseRange": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 586,
+   "end": 590,
+   "start": 584,
+   "kind": "theorem"
+  },
+  "LinearPMap.dense_adjoint_domain": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint",
+   "line": 137,
+   "end": 155,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "LinearPMap.disjoint_continuousSpectrum_residualSpectrum": {
+   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean",
+   "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts",
+   "line": 106,
+   "end": 108,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "LinearPMap.disjoint_pointSpectrum_continuousSpectrum": {
+   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean",
+   "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts",
+   "line": 96,
+   "end": 98,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "LinearPMap.disjoint_pointSpectrum_residualSpectrum": {
+   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean",
+   "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts",
+   "line": 101,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "LinearPMap.eq_friedrichsExtension_of_isSelfAdjoint": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Basic",
+   "line": 492,
+   "end": 505,
+   "start": 489,
+   "kind": "theorem"
+  },
+  "LinearPMap.eq_of_le_of_isFormalAdjoint": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjointMaximal.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal",
+   "line": 43,
+   "end": 47,
+   "start": 42,
+   "kind": "theorem"
+  },
   "LinearPMap.eq_of_le_of_mem_resolventSet": {
    "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
    "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic",
@@ -11632,6 +12128,14 @@
    "end": 95,
    "start": 76,
    "kind": "theorem"
+  },
+  "LinearPMap.friedrichsExtension": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Basic",
+   "line": 419,
+   "end": 421,
+   "start": 417,
+   "kind": "def"
   },
   "LinearPMap.hasSum_resolvent": {
    "file": "TauCeti/Analysis/Normed/Operator/Resolvent/NeumannSeries.lean",
@@ -11657,6 +12161,14 @@
    "start": 77,
    "kind": "theorem"
   },
+  "LinearPMap.isClosable_of_dense_adjoint_domain": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SubmoduleAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint",
+   "line": 166,
+   "end": 168,
+   "start": 163,
+   "kind": "theorem"
+  },
   "LinearPMap.isClosed_of_mem_resolventSet": {
    "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Characterization.lean",
    "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Characterization",
@@ -11673,6 +12185,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "LinearPMap.isSelfAdjoint_friedrichsExtension": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Basic",
+   "line": 473,
+   "end": 477,
+   "start": 472,
+   "kind": "theorem"
+  },
   "LinearPMap.isSelfAdjoint_iff_exists_isUnitary_complexGenerator_eq_I_smul": {
    "file": "TauCeti/Analysis/Semigroups/Group/Stone/Unbounded.lean",
    "module": "TauCeti.Analysis.Semigroups.Group.Stone.Unbounded",
@@ -11680,6 +12200,54 @@
    "end": 124,
    "start": 113,
    "kind": "theorem"
+  },
+  "LinearPMap.le_friedrichsExtension": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Basic",
+   "line": 480,
+   "end": 487,
+   "start": 479,
+   "kind": "theorem"
+  },
+  "LinearPMap.mem_continuousSpectrum_iff_not_isClosed_range": {
+   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean",
+   "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts",
+   "line": 141,
+   "end": 149,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "LinearPMap.mem_deficiencySubspace_iff_adjoint": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/SelfAdjoint.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint",
+   "line": 579,
+   "end": 582,
+   "start": 577,
+   "kind": "theorem"
+  },
+  "LinearPMap.mul_norm_sq_le_re_inner_friedrichsExtension": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/Friedrichs/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.Friedrichs.Basic",
+   "line": 508,
+   "end": 512,
+   "start": 507,
+   "kind": "theorem"
+  },
+  "LinearPMap.pointSpectrum": {
+   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean",
+   "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts",
+   "line": 57,
+   "end": 58,
+   "start": 55,
+   "kind": "def"
+  },
+  "LinearPMap.residualSpectrum": {
+   "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/SpectrumParts.lean",
+   "module": "TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts",
+   "line": 76,
+   "end": 78,
+   "start": 74,
+   "kind": "def"
   },
   "LinearPMap.resolvent": {
    "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
@@ -11720,6 +12288,14 @@
    "end": 347,
    "start": 341,
    "kind": "theorem"
+  },
+  "LinearPMap.spectralPVM": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/ProjValMeasure/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic",
+   "line": 159,
+   "end": 161,
+   "start": 155,
+   "kind": "def"
   },
   "LinearPMap.spectrum": {
    "file": "TauCeti/Topology/Algebra/Module/LinearPMap/Resolvent/Basic.lean",
@@ -14529,6 +15105,14 @@
    "start": 97,
    "kind": "theorem"
   },
+  "MeasureTheory.AEStronglyMeasurable.apply_of_forall_of_continuousAt": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/Caratheodory.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory",
+   "line": 76,
+   "end": 95,
+   "start": 73,
+   "kind": "theorem"
+  },
   "MeasureTheory.Adapted.indep_comap_shift_sub": {
    "file": "TauCeti/Probability/Independence/Filtration.lean",
    "module": "TauCeti.Probability.Independence.Filtration",
@@ -14809,12 +15393,28 @@
    "start": 100,
    "kind": "theorem"
   },
+  "MeasureTheory.Lp.mem_resolventSet_maximalMultiplication_iff": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Spectrum.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.Spectrum",
+   "line": 309,
+   "end": 333,
+   "start": 306,
+   "kind": "theorem"
+  },
   "MeasureTheory.Lp.norm_fourierMultiplierCLM_toLp_le": {
    "file": "TauCeti/Analysis/Fourier/L2Multiplier/Basic.lean",
    "module": "TauCeti.Analysis.Fourier.L2Multiplier.Basic",
    "line": 194,
    "end": 199,
    "start": 192,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.spectrum_maximalMultiplication": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/MaximalMultiplication/Spectrum.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.Spectrum",
+   "line": 377,
+   "end": 383,
+   "start": 373,
    "kind": "theorem"
   },
   "MeasureTheory.Lp.strongDualEquiv": {
@@ -15111,6 +15711,14 @@
    "line": 436,
    "end": 440,
    "start": 433,
+   "kind": "theorem"
+  },
+  "MeasureTheory.StronglyMeasurable.apply_of_forall_of_continuousAt": {
+   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/Caratheodory.lean",
+   "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory",
+   "line": 54,
+   "end": 71,
+   "start": 51,
    "kind": "theorem"
   },
   "MeasureTheory.Submartingale.eLpNorm_iSup_ofReal_le": {
@@ -35652,12 +36260,108 @@
    "start": 90,
    "kind": "structure"
   },
+  "TauCeti.ProjValMeasure.add_le_spectralIntegral_add": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 660,
+   "end": 676,
+   "start": 658,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.adjoint_spectralIntegral": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 809,
+   "end": 821,
+   "start": 806,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.dense_spectralIntegral_domain": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 291,
+   "end": 294,
+   "start": 290,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.existsUnique_spectralIntegral": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 953,
+   "end": 969,
+   "start": 946,
+   "kind": "theorem"
+  },
   "TauCeti.ProjValMeasure.hasSum_proj_of_pairwise_disjoint": {
    "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Basic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic",
    "line": 535,
    "end": 574,
    "start": 532,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.inner_spectralIntegral_apply": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 356,
+   "end": 377,
+   "start": 353,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.integral": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Integral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Integral",
+   "line": 240,
+   "end": 261,
+   "start": 236,
+   "kind": "def"
+  },
+  "TauCeti.ProjValMeasure.integral_ofSimpleFunc": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Integral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Integral",
+   "line": 285,
+   "end": 288,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.isClosed_spectralIntegral": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 837,
+   "end": 845,
+   "start": 835,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.isSelfAdjoint_spectralIntegral_ofReal": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 939,
+   "end": 944,
+   "start": 937,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.mem_spectralIntegral_domain_iff_integrable_norm_sq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 235,
+   "end": 239,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.norm_integral_le": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/Integral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Integral",
+   "line": 398,
+   "end": 401,
+   "start": 396,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.norm_sq_spectralIntegral_apply": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 300,
+   "end": 322,
+   "start": 298,
    "kind": "theorem"
   },
   "TauCeti.ProjValMeasure.proj_union": {
@@ -35674,6 +36378,30 @@
    "line": 242,
    "end": 246,
    "start": 240,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.spectralIntegral": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral",
+   "line": 176,
+   "end": 196,
+   "start": 171,
+   "kind": "def"
+  },
+  "TauCeti.ProjValMeasure.spectralIntegral_apply_mem_spectralIntegral_domain_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral/Mul.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul",
+   "line": 36,
+   "end": 46,
+   "start": 34,
+   "kind": "theorem"
+  },
+  "TauCeti.ProjValMeasure.spectralIntegral_apply_spectralIntegral_apply": {
+   "file": "TauCeti/Analysis/InnerProductSpace/ProjValMeasure/SpectralIntegral/Mul.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul",
+   "line": 50,
+   "end": 65,
+   "start": 48,
    "kind": "theorem"
   },
   "TauCeti.ProjValMeasure.tendsto_integral_apply_filter_of_dominated_convergence": {
@@ -40380,6 +41108,14 @@
    "start": 301,
    "kind": "def"
   },
+  "TauCeti.W1p.contDiffComp_mem_w1p0Submodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 412,
+   "end": 445,
+   "start": 409,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.continuousOn_preciseRepresentative": {
    "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.InteriorMorrey",
@@ -43396,6 +44132,14 @@
    "start": 374,
    "kind": "theorem"
   },
+  "TauCeti.continuous_holomorphicCalculusOn": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 231,
+   "end": 263,
+   "start": 228,
+   "kind": "theorem"
+  },
   "TauCeti.continuous_modularCharacter": {
    "file": "TauCeti/MeasureTheory/Group/ModularCharacter.lean",
    "module": "TauCeti.MeasureTheory.Group.ModularCharacter",
@@ -44402,6 +45146,14 @@
    "line": 138,
    "end": 143,
    "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.existsUnique_holomorphicCalculus": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Unique.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Unique",
+   "line": 158,
+   "end": 167,
+   "start": 153,
    "kind": "theorem"
   },
   "TauCeti.existsUnique_localHomologyRestriction_eq_of_isCompact": {
@@ -45620,6 +46372,14 @@
    "start": 69,
    "kind": "theorem"
   },
+  "TauCeti.finrank_ker_subScalar_neg_I_adjoint_halfLineMomentum": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/HalfLineMomentum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.HalfLineMomentum",
+   "line": 444,
+   "end": 447,
+   "start": 442,
+   "kind": "theorem"
+  },
   "TauCeti.finrank_mul_finrank_centralizer_of_isSimpleRing_tensorProduct_mulOpposite": {
    "file": "TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean",
    "module": "TauCeti.Algebra.CentralSimple.Centralizer.Basic",
@@ -45963,6 +46723,14 @@
    "end": 48,
    "start": 38,
    "kind": "theorem"
+  },
+  "TauCeti.halfLineMomentum": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/HalfLineMomentum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.HalfLineMomentum",
+   "line": 132,
+   "end": 133,
+   "start": 130,
+   "kind": "def"
   },
   "TauCeti.halfSpaceGreenKernel": {
    "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
@@ -46572,6 +47340,14 @@
    "start": 264,
    "kind": "theorem"
   },
+  "TauCeti.hasSum_holomorphicCalculus_of_hasFPowerSeriesOnBall": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.PowerSeries",
+   "line": 90,
+   "end": 96,
+   "start": 87,
+   "kind": "theorem"
+  },
   "TauCeti.hasSum_of_forall_hasSum_strongDual_indicator": {
    "file": "TauCeti/Analysis/Normed/Module/OrliczPettis.lean",
    "module": "TauCeti.Analysis.Normed.Module.OrliczPettis",
@@ -46813,6 +47589,78 @@
    "line": 87,
    "end": 92,
    "start": 85,
+   "kind": "theorem"
+  },
+  "TauCeti.holomorphicCalculus": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 276,
+   "end": 278,
+   "start": 274,
+   "kind": "def"
+  },
+  "TauCeti.holomorphicCalculusOn": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 168,
+   "end": 184,
+   "start": 166,
+   "kind": "def"
+  },
+  "TauCeti.holomorphicCalculusOn_div_polynomial": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 506,
+   "end": 513,
+   "start": 504,
+   "kind": "theorem"
+  },
+  "TauCeti.holomorphicCalculusOn_polynomial": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 188,
+   "end": 192,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "TauCeti.holomorphicCalculus_comp": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Composition.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Composition",
+   "line": 52,
+   "end": 86,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "TauCeti.holomorphicCalculus_ofFun_comp": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Composition.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Composition",
+   "line": 90,
+   "end": 102,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.holomorphicCalculus_ofFun_eq_integral": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Basic.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic",
+   "line": 289,
+   "end": 299,
+   "start": 287,
+   "kind": "theorem"
+  },
+  "TauCeti.holomorphicCalculus_ofScalarsSum": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/PowerSeries.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.PowerSeries",
+   "line": 108,
+   "end": 120,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.holomorphicCalculus_ringInverse": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum",
+   "line": 68,
+   "end": 70,
+   "start": 65,
    "kind": "theorem"
   },
   "TauCeti.homBoundary_surjective": {
@@ -47855,6 +48703,14 @@
    "start": 295,
    "kind": "theorem"
   },
+  "TauCeti.isIdempotentElem_rieszIdempotent": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 105,
+   "end": 107,
+   "start": 105,
+   "kind": "theorem"
+  },
   "TauCeti.isImmersion_figureEight": {
    "file": "TauCeti/Geometry/Symplectic/Lagrangian/FigureEight.lean",
    "module": "TauCeti.Geometry.Symplectic.Lagrangian.FigureEight",
@@ -48503,6 +49359,14 @@
    "start": 182,
    "kind": "theorem"
   },
+  "TauCeti.isUnit_holomorphicCalculus_iff": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum",
+   "line": 60,
+   "end": 63,
+   "start": 59,
+   "kind": "theorem"
+  },
   "TauCeti.isUnit_propagator": {
    "file": "TauCeti/Analysis/ODE/Propagator.lean",
    "module": "TauCeti.Analysis.ODE.Propagator",
@@ -48757,6 +49621,14 @@
    "line": 71,
    "end": 85,
    "start": 70,
+   "kind": "theorem"
+  },
+  "TauCeti.ker_subScalar_I_adjoint_halfLineMomentum_eq_bot": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/HalfLineMomentum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.HalfLineMomentum",
+   "line": 285,
+   "end": 305,
+   "start": 282,
    "kind": "theorem"
   },
   "TauCeti.ker_vanKampenLift": {
@@ -50439,6 +51311,14 @@
    "start": 260,
    "kind": "theorem"
   },
+  "TauCeti.not_isSelfAdjoint_of_halfLineMomentum_le": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LinearPMap/HalfLineMomentum.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LinearPMap.HalfLineMomentum",
+   "line": 451,
+   "end": 457,
+   "start": 449,
+   "kind": "theorem"
+  },
   "TauCeti.not_isSmooth_eZero": {
    "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
    "module": "TauCeti.SetTheory.Descriptive.EZero",
@@ -51407,6 +52287,70 @@
    "start": 225,
    "kind": "theorem"
   },
+  "TauCeti.rieszIdempotent": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 99,
+   "end": 100,
+   "start": 96,
+   "kind": "def"
+  },
+  "TauCeti.rieszIdempotent_eq_iff": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 328,
+   "end": 358,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "TauCeti.rieszIdempotent_eq_integral": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 113,
+   "end": 124,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.rieszIdempotent_eq_zero_iff": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 235,
+   "end": 240,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "TauCeti.rieszIdempotent_inf": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 135,
+   "end": 137,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.rieszIdempotent_injective": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 249,
+   "end": 255,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "TauCeti.rieszIdempotent_sup": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 144,
+   "end": 147,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "TauCeti.rieszIdempotent_top": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 131,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem"
+  },
   "TauCeti.ringInverse_propagator": {
    "file": "TauCeti/Analysis/ODE/Propagator.lean",
    "module": "TauCeti.Analysis.ODE.Propagator",
@@ -52135,12 +53079,36 @@
    "start": 283,
    "kind": "theorem"
   },
+  "TauCeti.spectralRadius_sub_mul_rieszIdempotent_eq_zero": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 300,
+   "end": 312,
+   "start": 298,
+   "kind": "theorem"
+  },
   "TauCeti.spectrum_circulant": {
    "file": "TauCeti/Analysis/Fourier/ZMod/Matrix.lean",
    "module": "TauCeti.Analysis.Fourier.ZMod.Matrix",
    "line": 170,
    "end": 175,
    "start": 168,
+   "kind": "theorem"
+  },
+  "TauCeti.spectrum_compress_rieszIdempotent": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Riesz.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz",
+   "line": 291,
+   "end": 296,
+   "start": 289,
+   "kind": "theorem"
+  },
+  "TauCeti.spectrum_holomorphicCalculus": {
+   "file": "TauCeti/Analysis/Normed/Algebra/HolomorphicFunctionalCalculus/Spectrum.lean",
+   "module": "TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum",
+   "line": 75,
+   "end": 77,
+   "start": 72,
    "kind": "theorem"
   },
   "TauCeti.sphereTangentEquiv": {
@@ -57464,6 +58432,14 @@
    "line": 77,
    "end": 84,
    "start": 74,
+   "kind": "theorem"
+  },
+  "lp.spectrum_leftShift_eq_spectrum_rightShift": {
+   "file": "TauCeti/Analysis/Normed/Lp/Shift.lean",
+   "module": "TauCeti.Analysis.Normed.Lp.Shift",
+   "line": 680,
+   "end": 683,
+   "start": 678,
    "kind": "theorem"
   },
   "lp.surjective_inclusionInDoubleDual": {

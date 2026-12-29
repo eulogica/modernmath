@@ -76494,6 +76494,14 @@
    "start": 228,
    "kind": "theorem"
   },
+  "LipschitzWith.compLp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 775,
+   "end": 778,
+   "start": 773,
+   "kind": "def"
+  },
   "LipschitzWith.completion_extension": {
    "file": "Mathlib/Topology/MetricSpace/Completion.lean",
    "module": "Mathlib.Topology.MetricSpace.Completion",
@@ -76516,6 +76524,14 @@
    "line": 191,
    "end": 192,
    "start": 190,
+   "kind": "theorem"
+  },
+  "LipschitzWith.continuous_compLp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 809,
+   "end": 811,
+   "start": 809,
    "kind": "theorem"
   },
   "LipschitzWith.coordinate": {
@@ -76636,6 +76652,14 @@
    "line": 187,
    "end": 189,
    "start": 187,
+   "kind": "theorem"
+  },
+  "LipschitzWith.norm_compLp_le": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 799,
+   "end": 802,
+   "start": 799,
    "kind": "theorem"
   },
   "LipschitzWith.prodMk": {
@@ -96080,6 +96104,14 @@
    "line": 308,
    "end": 309,
    "start": 308,
+   "kind": "theorem"
+  },
+  "Module.End.aeval_apply_of_hasEigenvector": {
+   "file": "Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean",
+   "module": "Mathlib.LinearAlgebra.Eigenspace.Minpoly",
+   "line": 54,
+   "end": 62,
+   "start": 54,
    "kind": "theorem"
   },
   "Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil": {
