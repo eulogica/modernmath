@@ -325,8 +325,7 @@ the assertion follows from that on the second pair.
 (sec-cra-five-torus)=
 ## The five-dimensional torus
 
-:::{prf:theorem} Complexity for real-analytic diffeomorphisms of the five-dimensional
-torus
+:::{prf:theorem} Complexity for real-analytic diffeomorphisms of the five-dimensional torus
 :label: thm-complexity-for-analytic-diffeomorphisms-of-the-five-torus
 
 Let $\mathcal{C}$ be one of the classes $\mathcal{K}$ and $\mathcal{M}$ of {prf:ref}`def-kolmogorov-and-mixing-classes-on-the-five-torus`.

@@ -608,8 +608,7 @@ Then one of the following holds.
   $\omega\otimes\lambda$.
 :::
 
-:::{prf:theorem} Special flows over hyperbolic automorphisms of the two-dimensional
-torus
+:::{prf:theorem} Special flows over hyperbolic automorphisms of the two-dimensional torus
 :label: thm-special-flow-over-a-toral-automorphism-is-bernoulli
 
 Let $A\in M_2(\mathbb{Z})$ be a hyperbolic matrix with $\det A=1$ or $\det A=-1$, and let $\varphi\colon\mathbb{T}^2\to(0,\infty)$ be a
