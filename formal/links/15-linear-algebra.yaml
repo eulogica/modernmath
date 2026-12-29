@@ -5846,3 +5846,59 @@ thm:reduction-to-bidiagonal-form:
       This is the step of the proof that a reflection maps a given vector to a multiple of a basis
       vector. For the bidiagonal form itself no declaration was found.
     checked: 2026-12-29
+
+# 37-moore-penrose-inverse
+
+thm:penrose-equations:
+  - decl: [LinearMap.IsMoorePenroseInverse, LinearMap.IsMoorePenroseInverse.unique,
+      LinearMap.isMoorePenroseInverse_moorePenroseInverse, LinearMap.isMoorePenroseInverse_iff_eq_moorePenroseInverse]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the existence and the uniqueness, for linear maps between inner product
+      spaces of finite dimension over ℝ or ℂ. The formula for X is the next link.
+    checked: 2026-12-29
+  - decl: LinearMap.moorePenroseInverse_apply
+    source: tauceti
+    match: partial
+    note: >-
+      This is the formula A⁺y = ∑ sᵢ⁻²⟨y, Avᵢ⟩vᵢ, where the terms with sᵢ = 0 are 0. With uᵢ = sᵢ⁻¹Avᵢ it
+      is A⁺ = VS⁺U*, for the basis of right singular vectors that is chosen in the definition. The
+      theorem is for every singular value decomposition.
+    checked: 2026-12-29
+
+def:moore-penrose-inverse:
+  - decl: LinearMap.moorePenroseInverse
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is the formula in terms of the singular values and the right singular vectors, for
+      linear maps between inner product spaces of finite dimension over ℝ or ℂ.
+    checked: 2026-12-29
+
+prop:rules-for-the-moore-penrose-inverse:
+  - decl: [LinearMap.moorePenroseInverse_moorePenroseInverse, LinearMap.moorePenroseInverse_adjoint,
+      Matrix.commute_covariancePseudoInverse, Matrix.posSemidef_covariancePseudoInverse]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the first two equations in (1). The last two say for a real
+      positive semidefinite matrix H that H⁺ commutes with H and is positive semidefinite, as in (4).
+      Items (2) and (3) are not among them.
+    checked: 2026-12-29
+
+prop:full-rank-factorisation:
+  - decl: [LinearMap.moorePenroseInverse_comp_of_injective, LinearMap.comp_moorePenroseInverse_of_surjective]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the last equation in (1) and the last equation in (2).
+    checked: 2026-12-29
+
+ex:moore-penrose-inverse:
+  - decl: Matrix.covariancePseudoInverse_vecMulVec_self
+    source: tauceti
+    match: partial
+    note: >-
+      This is the formula in (1) for the pseudoinverse of vv* with a real vector v, including v = 0.
+    checked: 2026-12-29
