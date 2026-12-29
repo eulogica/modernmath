@@ -499,6 +499,7 @@ stem	primary	secondary	note
 28-measure-and-integration/36-isodiametric-inequality	28A75	28A78 52A40	Hausdorff measures (28A78); inequalities for convex sets and the symmetrisation of sets (52A40)
 28-measure-and-integration/28-differentiation-of-measures	28A15	28A75 11K60 46G05	covering theorems (28A75); Diophantine approximation (11K60); functions with values in Banach spaces (46G05)
 28-measure-and-integration/37-area-formula	28A75	26B15 49Q15	the change of variables and surface integrals (26B15); geometric measure theory (49Q15)
+28-measure-and-integration/38-coarea-formula	28A75	26B15 49Q15	integrals in several variables over level sets (26B15); geometric measure theory (49Q15)
 28-measure-and-integration/29-weak-convergence-of-measures	28A33	60B10 46E27	probability measures (60B10); measures as functionals on spaces of functions (46E27)
 28-measure-and-integration/30-tight-sets-of-measures	28A33	60B10 60B05 54E35	probability measures (60B10, 60B05); metrics on spaces of measures (54E35)
 28-measure-and-integration/31-spaces-of-measures-giry-monad	28A33	18C15 60A10	monads (18C15); probability measures (60A10)

@@ -3812,3 +3812,101 @@ cor:surface-measure-is-hausdorff-measure:
       a sphere of any radius. For the boundary of a Lipschitz domain the
       library uses the Hausdorff measure from the start.
     checked: 2026-12-29
+
+def:coarea-factor:
+  - decl: [LinearMap.normDet, LinearMap.normDet_sq]
+    match: related
+    note: >-
+      The Jacobian of a linear map. The coarea factor is the Jacobian of the
+      adjoint map, and it has no name of its own in Mathlib at this commit.
+    checked: 2026-12-29
+
+prop:properties-of-coarea-factors:
+  - decl: [LinearMap.normDet_adjoint_eq_normDet_comp_subtype, LinearMap.normDet_adjoint_eq_zero_iff,
+      ContinuousLinearMap.continuous_normDet_adjoint, ContinuousLinearMap.normDet_adjoint_le_norm_pow,
+      LinearMap.normDet_adjoint, ContinuousLinearMap.normDet_adjoint_eq_norm]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), the claims of (1), the case of spaces of the same dimension in
+      (2), and the case of a linear functional.
+    checked: 2026-12-29
+
+prop:coarea-formula-for-linear-maps:
+  - decl: [LinearMap.lintegral_euclideanHausdorffMeasure_inter_preimage_singleton,
+      LinearMap.lintegral_setLIntegral_preimage_singleton]
+    source: tauceti
+    match: same
+    note: >-
+      The formula for a measurable set, and for the integral of a nonnegative
+      measurable function.
+    checked: 2026-12-29
+
+lem:eilenberg-inequality:
+  - decl: [LipschitzOnWith.exists_measurable_hausdorffMeasure_inter_preimage_le,
+      LipschitzOnWith.lintegral_hausdorffMeasure_inter_preimage_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for the Hausdorff measures without a normalisation and maps to
+      a real normed space of finite dimension, with another constant.
+    checked: 2026-12-29
+
+lem:measurability-of-level-sets:
+  - decl: [LocallyLipschitzOn.aemeasurable_euclideanHausdorffMeasure_inter_preimage,
+      LocallyLipschitzOn.ae_nullMeasurableSet_restrict_preimage,
+      LocallyLipschitzOn.ae_euclideanHausdorffMeasure_inter_preimage_eq_zero_of_volume_eq_zero]
+    source: tauceti
+    match: same
+    note: >-
+      The three claims, in this order: the measure of the level sets, the level
+      sets, and null sets.
+    checked: 2026-12-29
+
+lem:coarea-formula-at-regular-points:
+  - decl: MeasureTheory.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv
+    source: tauceti
+    match: general
+    note: >-
+      For any map that is differentiable with a surjective derivative at the
+      points of a measurable set. No Lipschitz condition is needed.
+    checked: 2026-12-29
+
+thm:coarea-formula:
+  - decl: LocallyLipschitzOn.lintegral_euclideanHausdorffMeasure_inter_preimage_eq_lintegral_normDet_adjoint_fderiv
+    source: tauceti
+    match: same
+    note: >-
+      For a locally Lipschitz map on an open subset of a Euclidean space and a
+      measurable subset.
+    checked: 2026-12-29
+
+thm:integration-over-level-sets:
+  - decl: [LocallyLipschitzOn.lintegral_normDet_adjoint_fderiv_mul_eq_lintegral_setLIntegral_fiber,
+      LocallyLipschitzOn.integral_normDet_adjoint_fderiv_smul_eq_integral_setIntegral_fiber,
+      LocallyLipschitzOn.ae_integrableOn_fiber]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the case of nonnegative functions. The other two are the
+      case of an integrable function, with values in a normed space.
+    checked: 2026-12-29
+
+cor:almost-every-level-set:
+  - decl: [LocallyLipschitzOn.ae_euclideanHausdorffMeasure_sdiff_setOf_regular_inter_preimage_eq_zero,
+      LipschitzOnWith.ae_euclideanHausdorffMeasure_inter_preimage_lt_top]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), and the finiteness in (2) for one set of finite measure.
+    checked: 2026-12-29
+
+cor:layers-of-lipschitz-functions:
+  - decl: MeasureTheory.volume_preimage_inter_setOf_fderiv_ne_zero
+    source: tauceti
+    match: related
+    note: >-
+      The volume of the part of the preimage of a measurable set of numbers on
+      which the derivative is not 0, as an integral over the level sets, for
+      any real-valued function on a Euclidean space.
+    checked: 2026-12-29

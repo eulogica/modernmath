@@ -56,7 +56,9 @@
       ball has the largest volume among the sets of its diameter, and with the right
       constant the Hausdorff measure of dimension n on Euclidean space is Lebesgue measure.
       The [area formula](28-measure-and-integration/37-area-formula) computes the measure of
-      the image of a Lipschitz map as the integral of a Jacobian.
+      the image of a Lipschitz map as the integral of a Jacobian, and the
+      [coarea formula](28-measure-and-integration/38-coarea-formula) computes an integral by
+      integrals over the level sets of a Lipschitz map.
   start:
     - heading: Measures
       entries:

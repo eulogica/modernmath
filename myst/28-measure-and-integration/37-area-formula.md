@@ -447,12 +447,13 @@ and he deduced a formula for the transformation of double integrals (§6, Satz I
 of {cite}`Rademacher1919`).
 
 The area formula for Lipschitz maps with multiplicities is a theorem in Federer's book of 1969,
-with the lemma on the approximation by linear maps (3.2.2–3.2.5 of {cite}`Federer1969`). Evans and
-Gariepy follow lectures of Hardt, whose proof goes back to Federer (p. 142 of
-{cite}`EvansGariepy2015`). The proof on this page, with the map $x\mapsto(f(x),\varepsilon x)$ for
-the critical points, is close to theirs (Section 3.3 of {cite}`EvansGariepy2015`). Maggi treats
-the critical points in another way: the image of a small ball about such a point lies near a disc
-of smaller dimension, and has small measure (Theorem 8.7 of {cite}`Maggi2012`).
+with the lemma on the approximation by linear maps (3.2.2–3.2.5 of {cite}`Federer1969`). He writes
+that his way to deal with the critical points, by the map $x\mapsto(f(x),\varepsilon x)$, is new
+(p. 207 of {cite}`Federer1969`). Evans and Gariepy follow lectures of Hardt, whose proof goes back
+to Federer (p. 142 of {cite}`EvansGariepy2015`). The proof on this page is close to theirs
+(Section 3.3 of {cite}`EvansGariepy2015`). Maggi treats the critical points in another way: the
+image of a small ball about such a point lies near a disc of smaller dimension, and has small
+measure (Theorem 8.7 of {cite}`Maggi2012`).
 
 Fremlin proves the formula for injective maps on measurable sets that have a derivative relative
 to the set at every point, and he computes with it the normalised Hausdorff measure of a sphere
