@@ -657,6 +657,18 @@ stem	primary	secondary	note
 46-functional-analysis/70-banach-lattices	46B42	46A40 47A10 47B60 47B65 47D06	after ordered Banach spaces, which it uses
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
 46-functional-analysis/74-projective-banach-lattices	46B42	46E05 46M10 54C55	
+46-functional-analysis/163-atoms-and-characters-of-banach-lattices	46B42	46A40	
+46-functional-analysis/164-absolute-sums-of-banach-lattices	46B42	46B10 46B45	
+46-functional-analysis/165-projectivity-constants-of-finite-sums	46B42	46M10	
+46-functional-analysis/166-projectivity-constants-of-countable-sums	46B42	46B45 46M10	
+46-functional-analysis/167-renormings-of-sums-of-banach-lattices	46B42	46B03	
+46-functional-analysis/168-weighted-am-spaces-and-projectivity	46B42	46E05 46M10 54C55	
+46-functional-analysis/169-ideals-and-bands-of-projective-banach-lattices	46B42	46A40	
+46-functional-analysis/170-copies-of-l1-in-projective-banach-lattices	46B42	46B03	
+46-functional-analysis/171-retractions-of-ideals-of-projective-banach-lattices	46B42	46M10	
+46-functional-analysis/172-renormings-and-projectivity-of-banach-lattices	46B42	46B03 46E05 46M10 54C55	
+46-functional-analysis/173-sharp-constants-for-retractions-of-ideals	46B42	46E05 54C55	
+46-functional-analysis/174-order-continuous-functionals-on-banach-lattices	46B42	28C15 46A40 46E27	
 46-functional-analysis/20-hilbert-spaces	46C05		
 46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
@@ -841,7 +853,7 @@ stem	primary	secondary	note
 54-general-topology/88-semicontinuous-functions	54C30	26A15 54D30	semicontinuous functions with values in the real numbers or a linearly ordered set (54C30, 26A15); least values on compact sets (54D30)
 54-general-topology/101-locally-finite-support	54C30	06F20 14C25 54B40	functions with locally finite support (54C30); lattice-ordered groups of such functions (06F20); algebraic cycles (14C25); the sheaf of these functions (54B40)
 54-general-topology/89-set-valued-maps	54C60	54C65 54C20	upper and lower hemicontinuous set-valued maps (54C60); continuous selections (54C65); extension and lifting of continuous maps (54C20)
-54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
+54-general-topology/16-bases-countability	54D70	54A25 54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65); the countable chain condition (54A25)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
 54-general-topology/19-t0-t1-spaces	54D10	54B15	specialisation and inseparable points, T0, R0 and T1 spaces (54D10); the separation quotient (54B15)

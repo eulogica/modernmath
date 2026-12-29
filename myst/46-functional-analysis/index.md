@@ -20,7 +20,8 @@ keep it.
   normed and Banach spaces, dual spaces, weak topologies, and reflexivity, Schauder
   bases and their critical ideals, the classical spaces, the structure of subspaces,
   uniform convexity, type and cotype, Asplund spaces and the Radon–Nikodým property,
-  nonseparable spaces, tensor norms, and Banach lattices.
+  nonseparable spaces, tensor norms, and Banach lattices, with free and projective ones,
+  their sums, ideals, and renormings.
 * [46Cxx Inner product spaces and their generalizations, Hilbert spaces](https://modernmath.com/msc/46Cxx/):
   Hilbert spaces, and finite-dimensional inner product spaces.
 * [46Exx Linear function spaces and their duals](https://modernmath.com/msc/46Exx/):
