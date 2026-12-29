@@ -423,5 +423,6 @@ They are in the library Tau Ceti (by the Tau Ceti contributors), in the director
 `LinearizedCone.lean`, the multipliers in `KKTMultiplier.lean`, the definitions of the conditions on the constraints in `ConstraintQualification.lean`, their
 consequence for the tangent cone in `MangasarianFromovitz.lean`, the Fritz John conditions in `FritzJohn.lean`, the set of multipliers in `Gauvin.lean`, and the
 sufficient condition of the second order in `SecondOrderSufficient.lean`. The functions are defined on a whole normed space, which for some of the theorems is complete, and they are differentiable only as far as it is needed. The
-sufficiency of the conditions for convex programs is in `TauCeti/Analysis/Convex/KKT.lean`, with subgradients. The Slater condition and the necessary condition of the second order were not found in
+sufficiency of the conditions for convex programs is in `TauCeti/Analysis/Convex/KKT.lean`, with subgradients. The curves of {prf:ref}`lem-curves-in-a-level-set` are in
+`TauCeti/Analysis/Calculus/TangentCone/LevelSet.lean`, for maps between Banach spaces. The Slater condition and the necessary condition of the second order were not found in
 either library.

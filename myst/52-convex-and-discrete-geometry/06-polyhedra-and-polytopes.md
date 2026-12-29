@@ -354,7 +354,7 @@ with the vertices and not with cones (Section 2.2 of {cite}`Schrijver2017`).
 
 % formalisation-note
 
-Mathlib has no definition of a polyhedron at this commit. In its directory `Mathlib/Analysis/Convex` there are exposed and extreme subsets, in `Exposed.lean` and `Extreme.lean` (by Yaël Dillies and Bhavik Mehta), the
+A definition of a polyhedron was not found in Mathlib at this commit. In the directory `Mathlib/Analysis/Convex` there are exposed and extreme subsets, in `Exposed.lean` and `Extreme.lean` (by Yaël Dillies and Bhavik Mehta), the
 Krein–Milman theorem, in `KreinMilman.lean` (by Yaël Dillies), and the extreme points of the set of doubly stochastic matrices, in `Birkhoff.lean` (by Bhavik Mehta). The faces of this page are the
 exposed subsets there.
 
