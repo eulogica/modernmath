@@ -99,7 +99,7 @@ Let $\mathcal A$ be an abelian category, and let $f\colon A\to B$ be a morphism 
 \end{proposition}
 
 \begin{proof}
-\uses{def:abelian-category, thm:abelian-properties, def:exact-sequence}
+\uses{def:abelian-category, thm:abelian-properties, def:exact-sequence, thm:subobjects-and-quotient-objects}
 The first two assertions follow from the definitions. So the image of $f^{\mathrm{op}}$ is the coimage of $f$, which is isomorphic to the image of $f$. Let $f\colon A\to B$ and $g\colon B\to C$ with $gf=0$. The sequence is exact if and only if the image of $f$ is the kernel of $g$. By Theorem~\ref{thm:subobjects-and-quotient-objects} this holds if and only if $B\to\mathrm{coker}(f)$ and $B\to\mathrm{coim}(g)$ are the same quotient object, and this means that the sequence of the opposite morphisms is exact.
 \end{proof}
 
@@ -161,7 +161,7 @@ Let $\mathcal A$ be an abelian category, and let $\mathcal D$ be an additive cat
 \end{proof}
 
 \begin{example}[Abelian categories from algebra]\label{ex:constructions-of-abelian-categories}
-\uses{thm:full-abelian-subcategories, thm:categories-of-functors-are-abelian, thm:transfer-of-abelian-categories, prop:criterion-for-abelian-categories, thm:category-of-modules-over-a-linear-category, thm:abelian-freyd-categories, prop:chain-conditions}
+\uses{thm:abelian-sheaves-site, thm:full-abelian-subcategories, thm:categories-of-functors-are-abelian, thm:transfer-of-abelian-categories, prop:criterion-for-abelian-categories, thm:category-of-modules-over-a-linear-category, thm:abelian-freyd-categories, prop:chain-conditions}
 \begin{enumerate}
 \item Let $\mathcal C$ be a small $k$-linear category. By Theorem~\ref{thm:categories-of-functors-are-abelian}(3) the category of right modules over $\mathcal C$ is abelian. For a category with one object this is the category of modules over a ring.
 \item Let $R$ be a right Noetherian ring. Submodules, quotient modules, and finite direct sums of finitely generated right $R$-modules are finitely generated. So the finitely generated right $R$-modules form an abelian category by Theorem~\ref{thm:full-abelian-subcategories}. In the same way the torsion abelian groups and the finite abelian groups form abelian categories.
