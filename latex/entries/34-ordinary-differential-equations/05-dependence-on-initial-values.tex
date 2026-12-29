@@ -31,6 +31,7 @@ $D_xf$ and $D_pf$ are the partial derivatives with respect to $x$ and $p$ (Theor
 
 \begin{definition}[General solution]\label{def:general-solution-ode}
 \uses{def:maximal-solution-ode, thm:maximal-solution-ode}
+\source{\cite[Section~2.4]{Teschl2012} (for $E=\mathbb{R}^n$, without parameters)}
 Let $\Lambda$ be a topological space, whose points are called parameters, let $D\subseteq\mathbb{R}\times E\times\Lambda$ be open, and let $f\colon D\to E$ be continuous. The field $f$ is \emph{locally Lipschitz in the state} if every point of $D$ has a
 neighbourhood $V\subseteq D$ and a number $K\ge0$ with $\|f(t,x,p)-f(t,y,p)\|\le K\|x-y\|$ for all $(t,x,p),(t,y,p)\in V$.
 
@@ -174,7 +175,7 @@ Let $D\subseteq\mathbb{R}\times E$ be open, and let $f\colon D\to E$ be continuo
 \end{theorem}
 
 \begin{proof}
-\uses{thm:continuity-of-the-general-solution, thm:mean-value-inequality-normed, thm:gronwall, def:gronwall-bound, thm:variation-of-constants-linear, prop:rules-propagator, thm:chain-rule-normed, lem:continuous-curves, prop:rules-for-solutions-ode, thm:maximal-solution-ode, def:compact-space}
+\uses{thm:continuity-of-the-general-solution, thm:mean-value-inequality-normed, thm:gronwall, def:gronwall-bound, thm:variation-of-constants-linear, prop:rules-propagator, thm:chain-rule-normed, lem:continuous-curves, prop:rules-for-solutions-ode, thm:maximal-solution-ode, def:maximal-solution-ode, def:compact-space}
 The field $f$ is locally Lipschitz in the state, as was shown after Definition~\ref{def:maximal-solution-ode}. Let $(s_0,x_0)\in D$, let $\bar x(t)=\Phi(t,s_0,x_0)$, let $I$ be a compact interval with $s_0\in I\subseteq J(s_0,x_0)$, and let $\ell$ be its length. Let $A(t)=D_xf(t,\bar x(t))$ for $t\in J(s_0,x_0)$, and let $U$ be the
 propagator of $\xi'=A(t)\xi$. Let $M$ and $c$ be bounds of $\|A(t)\|$ and $\|U(t,r)\|$ for $r,t\in I$. Let $0<\varepsilon\le1$. Since $D_xf$ is continuous and $I$ is compact, there is $\eta>0$ such that
 \[
@@ -337,6 +338,7 @@ In the coordinates $(\tau,y)$ the equation $x'=f(x)$ is $\tau'=1$, $y'=0$, and t
 
 \begin{corollary}[First integrals near a regular point]\label{cor:first-integrals-near-a-regular-point}
 \uses{def:maximal-solution-ode, def:higher-frechet-derivatives, def:vector-space-basis}
+\source{see also \cite[Section~6.6]{Teschl2012}}
 Let $O\subseteq E$ be open and let $f\colon O\to E$ be locally Lipschitz.
 \begin{enumerate}
 \item Let $W\subseteq O$ be open and let $g\colon W\to\mathbb{R}$ be of class $C^1$. The function $g$ is constant along every solution of $x'=f(x)$ with values in $W$ if and only if $Dg(x)f(x)=0$ for all $x\in W$. In this case $g$ is called a \emph{first integral} of $f$ on $W$.
@@ -389,7 +391,7 @@ So $w'(r)=D_x\Phi(t,r,y(r))g(r)$ is continuous. By Lemma~\ref{lem:continuous-cur
 If $y$ is a solution of the perturbed equation $y'=f(t,y)+h(t,y)$, then $g(r)=h(r,y(r))$, and the formula is an integral equation for $y$. If $f(t,x)=A(t)x$ is linear, then $D_x\Phi(t,r,x)=U(t,r)$ is the propagator, and the formula becomes that of Theorem~\ref{thm:variation-of-constants-linear}(1).
 
 \begin{example}[Sharp bounds and counterexamples]\label{ex:dependence-on-initial-values}
-\uses{def:general-solution-ode, cor:flow-of-an-autonomous-equation}
+\uses{def:general-solution-ode, cor:flow-of-an-autonomous-equation, lem:approximate-solutions-ode}
 \begin{enumerate}
 \item Let $E=\mathbb{R}$, let $K>0$, and let $\delta,\varepsilon\ge0$. The solution $x(t)=0$ of $x'=Kx$ and the solution
   \[
@@ -419,8 +421,9 @@ The estimate for two approximate solutions and the theorem on the continuity of 
 initial state and on parameters \cite[Theorems~3.4 and~3.5]{Khalil2002}. His proof uses a tube around the given solution, and the proof of Theorem~\ref{thm:continuity-of-the-general-solution} follows it, for Banach spaces and with a variable initial time. Hirsch, Smale, and Devaney treat autonomous equations with a right-hand side of
 class $C^1$, and they prove that the derivative of the flow in the state solves the variational equation \cite[Sections~17.3, 17.4, and~17.6]{HirschSmaleDevaney2004}.
 
-Teschl obtains the derivatives of higher order by the induction that is used in Theorem~\ref{thm:higher-derivatives-of-the-general-solution}, with the equation for the solution and its derivative together \cite[Theorems~2.8 to~2.11]{Teschl2012}. Lang proves the theorem for local flows in Banach spaces and extends it to the whole domain of the flow
-of an autonomous equation \cite[Chapter~IV, \S~1]{Lang1999}. The proof of the straightening theorem is that of Teschl \cite[Lemma~6.2]{Teschl2012}. Hirsch, Smale, and Devaney use the same coordinates for equations in the plane under the name flow box \cite[Section~10.2]{HirschSmaleDevaney2004}.
+Teschl writes the solution as a function of the time, the initial time, and the initial value \cite[Section~2.4]{Teschl2012}. He obtains the derivatives of higher order by the induction that is used in Theorem~\ref{thm:higher-derivatives-of-the-general-solution}, with the equation for the solution and its derivative together \cite[Theorems~2.8 to~2.11]{Teschl2012}. Lang proves the theorem for local flows in Banach spaces and extends it to the whole domain of the flow
+of an autonomous equation \cite[Chapter~IV, \S~1]{Lang1999}. The proof of the straightening theorem is that of Teschl \cite[Lemma~6.2]{Teschl2012}. Hirsch, Smale, and Devaney use the same coordinates for equations in the plane under the name flow box \cite[Section~10.2]{HirschSmaleDevaney2004}. Teschl calls a function whose derivative along the field vanishes a constant of motion \cite[Section~6.6]{Teschl2012}. The description of all first integrals near a regular point is derived
+here from the straightening theorem, and the examples at the end of the page are computed here.
 
 Liouville considered in 1838 the determinant $u$ of the derivatives of the solutions of a system $x_i'=P_i$ with respect to the constants on which they depend, and he found that $u'=u\sum_i\partial P_i/\partial x_i$ \cite[pp.~347--349]{Liouville1838}. This is the formula of Theorem~\ref{thm:liouville-formula-flow}(1). Hirsch, Smale, and Devaney call the
 formula for the derivative of the volume Liouville's theorem and apply it to the Lorenz system \cite[Section~14.2]{HirschSmaleDevaney2004}.
@@ -430,7 +433,8 @@ not seen. Their article is cited here in the version on arXiv, and Teschl's book
 
 % formalisation-note
 
-The estimate for approximate solutions is formalised in Mathlib by Yury Kudryashov, in the file \nolinkurl{Analysis/ODE/Gronwall.lean}. The other linked results are in Tau Ceti, by the Tau Ceti contributors. They concern mostly the equations on a whole
-Banach space with one Lipschitz constant, whose solutions exist for all times: the flow is in \nolinkurl{Dynamics/Flow/OfLipschitz.lean}, the derivatives with respect to the initial values are in the folder
-\nolinkurl{Analysis/ODE}, and Liouville's formula is in \nolinkurl{Dynamics/Flow/Volume.lean}. The straightening theorem is formalised there for spaces of finite dimension. No formal version of the
-Alekseev--Gr\"obner formula and of the corollary on first integrals was found.
+The estimate for approximate solutions is formalised in Mathlib by Yury Kudryashov, in the file \nolinkurl{Analysis/ODE/Gronwall.lean}. The other linked results are in Tau Ceti, by the Tau Ceti contributors. They are of two kinds. The first are
+for equations on a whole Banach space with one Lipschitz constant, whose solutions exist for all times: the flow is in \nolinkurl{Dynamics/Flow/OfLipschitz.lean}, the derivatives with respect to the initial values are in the folder
+\nolinkurl{Analysis/ODE}, and Liouville's formula is in \nolinkurl{Dynamics/Flow/Volume.lean}. The second are for the maximal integral curves of a continuously differentiable vector field on a manifold, for example on an open subset of a Banach space: the domain of the flow and its
+differentiability are in \nolinkurl{Geometry/Manifold/IntegralCurve/Flow.lean}, and the functions that are constant along the curves are in \nolinkurl{Geometry/Manifold/IntegralCurve/Monotone.lean}. The straightening theorem is formalised for spaces of finite dimension. No formal version of the
+Alekseev--Gr\"obner formula was found.

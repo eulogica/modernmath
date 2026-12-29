@@ -12,8 +12,7 @@ and one eigenvalue with a positive real part makes it unstable. The first method
 
 This page contains the following statements.
 
-- {prf:ref}`def-stability-of-equilibria`: stable, asymptotically stable, exponentially stable, and unstable equilibria, and the basin of
-  attraction.
+- {prf:ref}`def-stability-of-equilibria`: equilibria, forward invariant sets, the kinds of stability, and the basin of attraction.
 - {prf:ref}`prop-basin-of-attraction`: the basin is open, connected, and invariant.
 - {prf:ref}`prop-stability-of-linear-systems`: the stability of linear systems.
 - {prf:ref}`def-lyapunov-function` and {prf:ref}`prop-sublevel-sets-forward-invariant`: Lyapunov functions, and forward invariant sublevel
@@ -29,16 +28,16 @@ This page contains the following statements.
 
 **Conventions.** On this page $O\subseteq\mathbb{R}^n$ is an open set and $f\colon O\to\mathbb{R}^n$ is locally Lipschitz. For $x\in O$
 let $t\mapsto\varphi_t(x)$ be the maximal solution of $x'=f(x)$ with $\varphi_0(x)=x$, and let $J(x)$ be its open interval
-({prf:ref}`cor-flow-of-an-autonomous-equation`). A point $x_*\in O$ is an *equilibrium* if $f(x_*)=0$, that is, if $\varphi_t(x_*)=x_*$
-for all $t$. A set $S\subseteq O$ is *forward invariant* if $[0,\infty)\subseteq J(x)$ and $\varphi_t(x)\in S$ for all $x\in S$ and
-$t\ge0$. We write $|x|$ for the Euclidean norm, $\langle x,y\rangle$ for the inner product, and $\overline{B}(x,r)$ for the closed ball.
+({prf:ref}`cor-flow-of-an-autonomous-equation`). We write $|x|$ for the Euclidean norm, $\langle x,y\rangle$ for the inner product, and
+$\overline{B}(x,r)$ for the closed ball.
 
 ## Stable equilibria
 
-:::{prf:definition} Stability, basin of attraction
+:::{prf:definition} Equilibrium, stability, basin of attraction
 :label: def-stability-of-equilibria
 
-Let $x_*\in O$ be an equilibrium of $x'=f(x)$.
+A point $x_*\in O$ is an *equilibrium* of $x'=f(x)$ if $f(x_*)=0$, that is, if $\varphi_t(x_*)=x_*$ for all $t$. A set $S\subseteq O$ is
+*forward invariant* if $[0,\infty)\subseteq J(x)$ and $\varphi_t(x)\in S$ for all $x\in S$ and $t\ge0$. Let $x_*\in O$ be an equilibrium.
 
 1. The equilibrium is *stable* if every neighbourhood $U\subseteq O$ of $x_*$ contains a neighbourhood $V$ of $x_*$ such that
    $[0,\infty)\subseteq J(x)$ and $\varphi_t(x)\in U$ for all $x\in V$ and $t\ge0$. Otherwise it is *unstable*.
@@ -443,9 +442,10 @@ version that its author has posted.
 
 % formalisation-note
 
-The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The notions of stability are defined there for vector fields
-on a whole normed space and without uniqueness of the solutions, in the file `Analysis/ODE/LyapunovStability/Basic.lean`. The file
-`Dynamics/Flow/Lyapunov.lean` has the step of the invariance principle in which the function is constant on the orbits of the limit
-points. Symmetric forms that increase along the solutions of a linear system are in the folder `Analysis/InnerProductSpace/LyapunovForm`,
-and the solutions near a hyperbolic equilibrium are studied in `Analysis/ODE/LyapunovPerron`. No formal version of Lyapunov's stability
-theorem and of Chetaev's theorem was found.
+The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The notions of stability are defined there for vector fields on
+a whole normed space and without uniqueness of the solutions, in the file `Analysis/ODE/LyapunovStability/Basic.lean`. The file
+`Dynamics/Flow/Lyapunov.lean` has the step of the invariance principle in which the function is constant on the orbits of the limit points.
+Symmetric forms that increase along the solutions of a linear system are in the folder `Analysis/InnerProductSpace/LyapunovForm`, the files
+`LinearAlgebra/Matrix/SylvesterMap.lean` and `Analysis/Matrix/Exponential/Sylvester.lean` have the equation $AX-XB=C$ for matrices, and the
+solutions near a hyperbolic equilibrium are studied in `Analysis/ODE/LyapunovPerron`. No formal version of Lyapunov's stability theorem and
+of Chetaev's theorem was found.

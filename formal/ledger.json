@@ -101869,6 +101869,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsMIntegralCurve.periodic_xor_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean",
+  "kind": "lemma",
+  "line": 270,
+  "labels": [
+   "prop:autonomous-solutions-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsMIntegralCurveOn",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean",
@@ -156137,6 +156150,7 @@
   "kind": "theorem",
   "line": 520,
   "labels": [
+   "prop:commuting-coefficients-propagator",
    "thm:exponential-sum"
   ],
   "sha256": null,
@@ -157717,6 +157731,32 @@
   "line": 119,
   "labels": [
    "prop:numbering-prefixes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ODE.hasDerivWithinAt_picard_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+  "kind": "lemma",
+  "line": 485,
+  "labels": [
+   "prop:rules-for-solutions-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ODE.picard_eq_of_hasDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+  "kind": "lemma",
+  "line": 503,
+  "labels": [
+   "prop:rules-for-solutions-ode"
   ],
   "sha256": null,
   "group": 2,
@@ -242972,6 +243012,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "image_le_of_liminf_slope_right_lt_deriv_boundary'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:comparison-principle-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "image_norm_le_of_norm_deriv_right_le_deriv_boundary'",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
@@ -246436,6 +246489,32 @@
   "line": 169,
   "labels": [
    "thm:stone-cech-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIntegralCurveOn_comp_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Transform.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:autonomous-solutions-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIntegralCurveOn_comp_mul_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Transform.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:rules-for-solutions-ode"
   ],
   "sha256": null,
   "group": 2,
@@ -267041,6 +267120,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.exists_localStableGraph_of_contDiffAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/LyapunovPerron/VectorField.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "thm:stability-by-linearisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.exists_localUnstableGraph_of_contDiffAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/LyapunovPerron/VectorField.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "thm:stability-by-linearisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.exists_norm_compCkHolderOn₂OfIsLipschitzDomain_apply_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
@@ -267048,6 +267153,19 @@
   "line": 437,
   "labels": [
    "prop:holder-space-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.exists_norm_exp_smul_le_of_aeval_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ExponentialDichotomy/Hyperbolic.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:stability-of-linear-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -267114,6 +267232,19 @@
   "line": 147,
   "labels": [
    "thm:right-inverse-complemented-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.exp_apply_eq_cos_smul_add_sin_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/Exponential.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:real-normal-forms-planar"
   ],
   "sha256": null,
   "group": 2,
@@ -268024,6 +268155,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.norm_le_of_isIntegralCurveOn_of_bounded",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/LyapunovPerron/Basic.lean",
+  "kind": "theorem",
+  "line": 867,
+  "labels": [
+   "thm:stability-by-linearisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.norm_rTensorCompletion_apply_of_adjoint_comp_self",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/TensorProduct/Completion.lean",
@@ -268390,19 +268534,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "ContinuousLinearMap.setOf_exists_isIntegralCurveOn_mapsTo_closedBall_eq_image",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/ODE/LyapunovPerron/Local.lean",
-  "kind": "theorem",
-  "line": 447,
-  "labels": [
-   "thm:stability-by-linearisation"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "ContinuousLinearMap.singularValue",
   "source": "tauceti",
   "file": "TauCeti/Analysis/OperatorIdeal/ApproximationNumber/Basic.lean",
@@ -268611,6 +268742,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.stableSubspace_eq_ker_aeval",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ExponentialDichotomy/StableSubspace.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:stable-and-unstable-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.summingENorm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/AbsolutelySumming/Basic.lean",
@@ -268787,19 +268931,6 @@
   "line": 189,
   "labels": [
    "thm:regularisation-distributions"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "ContinuousLinearMap.tendsto_of_isIntegralCurveOn_mapsTo_closedBall",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/ODE/LyapunovPerron/Local.lean",
-  "kind": "theorem",
-  "line": 423,
-  "labels": [
-   "thm:stability-by-linearisation"
   ],
   "sha256": null,
   "group": 2,
@@ -269041,6 +269172,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.unstableSubspace_eq_ker_aeval",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/ExponentialDichotomy/StableSubspace.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:stable-and-unstable-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMapWOT.continuous_ofPointwiseConvergenceCLM",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakOperatorTopology.lean",
@@ -269193,6 +269337,19 @@
   "line": 482,
   "labels": [
    "prop:distributions-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousOn.propagator_ofReal_smul_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "prop:commuting-coefficients-propagator"
   ],
   "sha256": null,
   "group": 2,
@@ -272207,6 +272364,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Flow.continuousOn_levelCrossingTime",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LevelCrossing.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "lem:decreasing-norm-linear-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Flow.continuous_lpKoopman_apply",
   "source": "tauceti",
   "file": "TauCeti/Dynamics/Flow/LpKoopman.lean",
@@ -272425,6 +272595,32 @@
   "line": 80,
   "labels": [
    "prop:flows-with-a-time-coordinate-are-proper"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.levelCrossingTime",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LevelCrossing.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "lem:decreasing-norm-linear-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Flow.levelCrossingTime_flow",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/LevelCrossing.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "lem:decreasing-norm-linear-flow"
   ],
   "sha256": null,
   "group": 2,
@@ -274935,6 +275131,19 @@
   "line": 115,
   "labels": [
    "thm:idempotents-projections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsIntegralCurveOn.dist_le_mul_exp_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Gronwall/IntegralCurve.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "lem:uniform-local-solutions"
   ],
   "sha256": null,
   "group": 2,
@@ -279052,6 +279261,7 @@
   "kind": "theorem",
   "line": 148,
   "labels": [
+   "thm:lyapunov-matrix-equation",
    "thm:solvability-of-sylvester-equation"
   ],
   "sha256": null,
@@ -279196,6 +279406,19 @@
   "line": 135,
   "labels": [
    "ex:small-linear-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.det_exp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/MatrixExponential.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:commuting-coefficients-propagator"
   ],
   "sha256": null,
   "group": 2,
@@ -279867,6 +280090,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Matrix.mul_eq_mul_iff_forall_exp_smul_mul_eq_mul_exp_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/MatrixExponential.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "thm:differentiable-conjugacy-linear-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Matrix.mul_permMatrixHom_apply",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Permutation.lean",
@@ -280227,6 +280463,19 @@
   "line": 73,
   "labels": [
    "thm:solvability-of-sylvester-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.sylvesterMap_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Matrix/Exponential/Sylvester.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:lyapunov-matrix-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -282925,19 +283174,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "ODE.contDiff_globalSolution",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/ODE/InitialCondition.lean",
-  "kind": "theorem",
-  "line": 219,
-  "labels": [
-   "thm:higher-derivatives-of-the-general-solution"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "ODE.contDiff_one_nonautonomousSolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/VariationalEquation.lean",
@@ -282997,32 +283233,6 @@
   "line": 83,
   "labels": [
    "cor:global-solutions-ode"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "ODE.exists_contDiffOn_localFlow",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/ODE/LocalFlow.lean",
-  "kind": "theorem",
-  "line": 42,
-  "labels": [
-   "thm:higher-derivatives-of-the-general-solution"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "ODE.exists_contDiffOn_picard_solution",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/ODE/SmoothParameter.lean",
-  "kind": "theorem",
-  "line": 172,
-  "labels": [
-   "cor:sensitivity-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -302540,6 +302750,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFlowOn.map_withDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/Volume.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:liouville-formula-flow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFunctionField.ratFunc",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
@@ -304076,6 +304299,19 @@
   "line": 210,
   "labels": [
    "cor:irreducible-lie-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LinearEquation.linearIndependent_iff_wronskian_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Complex/Wronskian.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:wronskian-of-solutions"
   ],
   "sha256": null,
   "group": 2,
@@ -321072,6 +321308,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.completeOrbitSet",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/LyapunovStability/CompleteOrbit.lean",
+  "kind": "def",
+  "line": 27,
+  "labels": [
+   "thm:lasalle-invariance-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.completeSpace_of_isPretransitive_isom",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Homogeneous.lean",
@@ -321241,6 +321490,21 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contMDiffOn_maximalIntegralCurve",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Flow.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "cor:sensitivity-equation",
+   "thm:differentiability-of-the-general-solution",
+   "thm:higher-derivatives-of-the-general-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contMDiff_coe_sphereTangentEquiv",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Sphere/Basic.lean",
@@ -321248,6 +321512,19 @@
   "line": 174,
   "labels": [
    "prop:tangent-bundle-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.continuousAt_maximalIntegralCurve",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Flow.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "thm:continuity-of-the-general-solution"
   ],
   "sha256": null,
   "group": 2,
@@ -322129,6 +322406,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eqOn_mul_of_wronskian_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/SecondOrder/Linear.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:wronskian-of-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eqOn_odeMaximalSolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Maximal.lean",
@@ -322136,6 +322426,33 @@
   "line": 301,
   "labels": [
    "thm:maximal-solution-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eqOn_of_forall_mem_eq_picard_of_lipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "cor:global-solutions-ode",
+   "thm:linear-ode-global-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eqOn_of_iteratedDeriv_eq_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/SecondOrder/Linear.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:linear-equations-of-order-n"
   ],
   "sha256": null,
   "group": 2,
@@ -322299,19 +322616,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.eq_propagator_apply",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/ODE/Propagator.lean",
-  "kind": "theorem",
-  "line": 245,
-  "labels": [
-   "thm:linear-ode-global-solutions"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.eq_propagator_apply_add_integral",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/VariationOfConstants.lean",
@@ -322320,6 +322624,19 @@
   "labels": [
    "thm:linear-ode-global-solutions",
    "thm:variation-of-constants-linear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_propagator_apply_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "prop:rules-propagator"
   ],
   "sha256": null,
   "group": 2,
@@ -322475,6 +322792,7 @@
   "kind": "theorem",
   "line": 390,
   "labels": [
+   "cor:bounded-solutions-ode",
    "thm:solutions-leave-compact-sets"
   ],
   "sha256": null,
@@ -322488,6 +322806,7 @@
   "kind": "theorem",
   "line": 363,
   "labels": [
+   "cor:bounded-solutions-ode",
    "thm:solutions-leave-compact-sets"
   ],
   "sha256": null,
@@ -322613,6 +322932,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_contDiffOn_iteratedDeriv_eq_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/SecondOrder/Linear.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:linear-equations-of-order-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_contMDiffMap_isProperMap_nonneg",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Exhaustion.lean",
@@ -322620,6 +322952,20 @@
   "line": 94,
   "labels": [
    "prop:smooth-exhaustion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_continuousOn_forall_mem_eq_picard_of_lipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/NonlinearCaratheodory/Interval.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "cor:global-solutions-ode",
+   "thm:linear-ode-global-solutions"
   ],
   "sha256": null,
   "group": 2,
@@ -322704,6 +323050,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_eq_hasDerivAt_of_hasDerivWithinAt_Icc",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Gluing.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "prop:rules-for-solutions-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_finset_dirichletDomain_inter_eq",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
@@ -322750,6 +323109,19 @@
   "line": 311,
   "labels": [
    "thm:end-homogeneous-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_forall_mem_Ioo_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt_and_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/UniformTime.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "lem:uniform-local-solutions"
   ],
   "sha256": null,
   "group": 2,
@@ -323303,6 +323675,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_norm_exp_smul_le_of_re_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/Exponential/Spectrum.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:growth-of-the-matrix-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_norm_exp_smul_le_of_re_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Algebra/Exponential/Spectrum.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:growth-of-the-matrix-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/DifferenceQuotient.lean",
@@ -323736,6 +324134,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.finite_setOf_sum_eval_mul_exp_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Exp/ExponentialPolynomial.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "lem:exponential-polynomials-independent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.finitelyRepresentable_doubleDual",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Module/Dual/LocalReflexivity.lean",
@@ -323912,6 +324323,19 @@
   "line": 188,
   "labels": [
    "thm:dirichlet-problem-barriers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.forall_mvfderiv_apply_eq_zero_iff_forall_isMIntegralCurveOn",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Monotone.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "cor:first-integrals-near-a-regular-point"
   ],
   "sha256": null,
   "group": 2,
@@ -324159,6 +324583,19 @@
   "line": 92,
   "labels": [
    "ex:small-linear-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.globalSolution_timeDependentSuspension",
+  "source": "tauceti",
+  "file": "TauCeti/Dynamics/Flow/TimeDependent.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:rules-for-solutions-ode"
   ],
   "sha256": null,
   "group": 2,
@@ -324888,6 +325325,19 @@
   "line": 131,
   "labels": [
    "prop:disc-moebius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasDerivWithinAt_ite_Ico",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Gluing.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:rules-for-solutions-ode"
   ],
   "sha256": null,
   "group": 2,
@@ -326806,7 +327256,8 @@
   "kind": "theorem",
   "line": 206,
   "labels": [
-   "ex:blow-up-ode"
+   "ex:blow-up-ode",
+   "ex:dependence-on-initial-values"
   ],
   "sha256": null,
   "group": 2,
@@ -327225,6 +327676,20 @@
   "line": 38,
   "labels": [
    "prop:riemannian-manifold-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isOpen_maximalIntegralCurveFlowDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Flow.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "cor:flow-of-an-autonomous-equation",
+   "thm:continuity-of-the-general-solution"
   ],
   "sha256": null,
   "group": 2,
@@ -328472,6 +328937,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mapClusterPt_atTop_maximalIntegralCurve",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Flow.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "thm:lasalle-invariance-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.map_add_atBot_eq",
   "source": "tauceti",
   "file": "TauCeti/Order/Filter/AtTopBot/Group.lean",
@@ -328518,6 +328996,20 @@
   "line": 402,
   "labels": [
    "def:tensor-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.maximalIntegralCurve_add",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Flow.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "cor:flow-of-an-autonomous-equation",
+   "prop:autonomous-solutions-ode"
   ],
   "sha256": null,
   "group": 2,
@@ -328765,6 +329257,20 @@
   "line": 112,
   "labels": [
    "prop:projective-action-on-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_maximalIntegralCurveInterval_maximalIntegralCurve_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/IntegralCurve/Flow.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "cor:flow-of-an-autonomous-equation",
+   "prop:autonomous-solutions-ode"
   ],
   "sha256": null,
   "group": 2,
@@ -330739,6 +331245,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.prodMk_odeMaximalSolution_mem_of_mem_odeMaximalInterval",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Maximal.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "thm:maximal-solution-ode"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.productMap_bijective_of_constantCompositum_eq_top",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/ConstantExtension/TensorProduct.lean",
@@ -330779,19 +331298,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.propagator_apply_eq_add_integral",
-  "source": "tauceti",
-  "file": "TauCeti/Analysis/ODE/Propagator.lean",
-  "kind": "theorem",
-  "line": 233,
-  "labels": [
-   "thm:linear-ode-global-solutions"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.propagator_comp_propagator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/ODE/Propagator.lean",
@@ -330812,6 +331318,32 @@
   "line": 394,
   "labels": [
    "prop:commuting-coefficients-propagator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator_const_eq_one_add_of_mul_self_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 475,
+  "labels": [
+   "prop:real-normal-forms-planar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.propagator_eq_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/ODE/Propagator.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:rules-propagator"
   ],
   "sha256": null,
   "group": 2,
@@ -332775,7 +333307,8 @@
   "kind": "theorem",
   "line": 214,
   "labels": [
-   "ex:blow-up-ode"
+   "ex:blow-up-ode",
+   "ex:dependence-on-initial-values"
   ],
   "sha256": null,
   "group": 2,

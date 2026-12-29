@@ -8,7 +8,7 @@ the linear equation have negative real parts, the solutions of the original equa
 
 This page contains the following statements.
 \begin{itemize}
-\item Definition~\ref{def:stability-of-equilibria}: stable, asymptotically stable, exponentially stable, and unstable equilibria, and the basin of attraction.
+\item Definition~\ref{def:stability-of-equilibria}: equilibria, forward invariant sets, the kinds of stability, and the basin of attraction.
 \item Proposition~\ref{prop:basin-of-attraction}: the basin is open, connected, and invariant.
 \item Proposition~\ref{prop:stability-of-linear-systems}: the stability of linear systems.
 \item Definition~\ref{def:lyapunov-function} and Proposition~\ref{prop:sublevel-sets-forward-invariant}: Lyapunov functions, and forward invariant sublevel sets.
@@ -20,16 +20,15 @@ This page contains the following statements.
 \item Example~\ref{ex:critical-cases-of-stability} and Example~\ref{ex:pendulum-with-friction}: cases in which the linearisation does not decide, and the pendulum.
 \end{itemize}
 
-\paragraph{Conventions.} On this page $O\subseteq\mathbb{R}^n$ is an open set and $f\colon O\to\mathbb{R}^n$ is locally Lipschitz. For $x\in O$ let $t\mapsto\varphi_t(x)$ be the maximal solution of $x'=f(x)$ with $\varphi_0(x)=x$, and let $J(x)$ be its open interval (Corollary~\ref{cor:flow-of-an-autonomous-equation}). A
-point $x_*\in O$ is an \emph{equilibrium} if $f(x_*)=0$, that is, if $\varphi_t(x_*)=x_*$ for all $t$. A set $S\subseteq O$ is \emph{forward invariant} if $[0,\infty)\subseteq J(x)$ and $\varphi_t(x)\in S$ for all $x\in S$ and $t\ge0$. We write $|x|$ for the Euclidean norm, $\langle x,y\rangle$ for the inner product, and
+\paragraph{Conventions.} On this page $O\subseteq\mathbb{R}^n$ is an open set and $f\colon O\to\mathbb{R}^n$ is locally Lipschitz. For $x\in O$ let $t\mapsto\varphi_t(x)$ be the maximal solution of $x'=f(x)$ with $\varphi_0(x)=x$, and let $J(x)$ be its open interval (Corollary~\ref{cor:flow-of-an-autonomous-equation}). We write $|x|$ for the Euclidean norm, $\langle x,y\rangle$ for the inner product, and
 $\overline{B}(x,r)$ for the closed ball.
 
 \subsection{Stable equilibria}\label{sec:stable-equilibria}
 
-\begin{definition}[Stability, basin of attraction]\label{def:stability-of-equilibria}
+\begin{definition}[Equilibrium, stability, basin of attraction]\label{def:stability-of-equilibria}
 \uses{cor:flow-of-an-autonomous-equation}
 \source{\cite[Section~6.5]{Teschl2012}; \cite[Definition~4.1]{Khalil2002}; \cite[Section~9.2]{HirschSmaleDevaney2004} (basin of attraction)}
-Let $x_*\in O$ be an equilibrium of $x'=f(x)$.
+A point $x_*\in O$ is an \emph{equilibrium} of $x'=f(x)$ if $f(x_*)=0$, that is, if $\varphi_t(x_*)=x_*$ for all $t$. A set $S\subseteq O$ is \emph{forward invariant} if $[0,\infty)\subseteq J(x)$ and $\varphi_t(x)\in S$ for all $x\in S$ and $t\ge0$. Let $x_*\in O$ be an equilibrium.
 \begin{enumerate}
 \item The equilibrium is \emph{stable} if every neighbourhood $U\subseteq O$ of $x_*$ contains a neighbourhood $V$ of $x_*$ such that $[0,\infty)\subseteq J(x)$ and $\varphi_t(x)\in U$ for all $x\in V$ and $t\ge0$. Otherwise it is \emph{unstable}.
 \item The \emph{basin of attraction} of $x_*$ is the set of all $x\in O$ with $[0,\infty)\subseteq J(x)$ and $\varphi_t(x)\to x_*$ as $t\to\infty$.
@@ -98,7 +97,7 @@ Let $x_*\in W$ be an equilibrium. The function $V$ is a \emph{Lyapunov function}
 By the chain rule $\frac d{dt}V(\varphi_t(x))=\dot V(\varphi_t(x))$ for all $t$ with $\varphi_t(x)\in W$. So one can compute $\dot V$ without knowing the solutions, and $V$ does not increase along a solution as long as the solution stays in a set where $\dot V\le0$.
 
 \begin{proposition}[Forward invariant sublevel sets]\label{prop:sublevel-sets-forward-invariant}
-\uses{def:lyapunov-function, def:compact-space, def:interior-closure}
+\uses{def:lyapunov-function, def:stability-of-equilibria, def:compact-space, def:interior-closure}
 \source{\cite[Section~6.6]{Teschl2012}; \cite[Section~4.1]{Khalil2002}}
 Let $W\subseteq O$ be open, let $V\colon W\to\mathbb{R}$ be of class $C^1$, let $N\subseteq W$ be compact, and let $c\in\mathbb{R}$. Suppose that $\dot V\le0$ on $N$ and that $V>c$ on the boundary of $N$. Then $S=\{x\in N:V(x)\le c\}$ is compact and forward invariant.
 \end{proposition}
@@ -111,7 +110,7 @@ Theorem~\ref{thm:solutions-leave-compact-sets}(3).
 \end{proof}
 
 \begin{theorem}[LaSalle's invariance principle]\label{thm:lasalle-invariance-principle}
-\uses{def:lyapunov-function, def:limit-set, def:compact-space}
+\uses{def:lyapunov-function, def:stability-of-equilibria, def:limit-set, def:compact-space}
 \origin{\cite[Theorem~4.4]{Khalil2002}; see also \cite[Theorem~1]{LaSalle1960}}
 Let $S\subseteq O$ be compact, nonempty, and forward invariant, and let $V\colon W\to\mathbb{R}$ be a function of class $C^1$ on an open set $W$ with $S\subseteq W\subseteq O$ and $\dot V\le0$ on $S$. Let $M$ be the set of all $x\in S$ with $J(x)=\mathbb{R}$ such that
 \[
@@ -159,7 +158,7 @@ $\varphi_t(x)\to x_*$ as $t\to\infty$.
 
 \begin{corollary}[Estimate of the basin]\label{cor:estimate-of-the-basin}
 \uses{def:lyapunov-function, def:stability-of-equilibria, def:compact-space}
-\origin{\cite[Section~9.2, ``Lasalle's Invariance Principle'']{HirschSmaleDevaney2004}}
+\origin{\cite[Section~9.2, ``Lasalle's Invariance Principle'']{HirschSmaleDevaney2004} (for a compact positively invariant neighbourhood)}
 Let $V\colon W\to\mathbb{R}$ be of class $C^1$ on an open set $W\subseteq O$, let $N\subseteq W$ be compact, and let $c\in\mathbb{R}$ such that $\dot V\le0$ on $N$ and $V>c$ on the boundary of $N$. Let $S=\{x\in N:V(x)\le c\}$, and suppose that $x_*\in S$ is an equilibrium and that no other solution $x\colon\mathbb{R}\to S$ of $x'=f(x)$ satisfies $\dot V(x(t))=0$ for
 all $t\in\mathbb{R}$. Then $S$ is contained in the basin of attraction of $x_*$.
 \end{corollary}
@@ -333,5 +332,6 @@ The estimate of the basin and the pendulum are taken from the textbook of Hirsch
 % formalisation-note
 
 The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The notions of stability are defined there for vector fields on a whole normed space and without uniqueness of the solutions, in the file \nolinkurl{Analysis/ODE/LyapunovStability/Basic.lean}. The file
-\nolinkurl{Dynamics/Flow/Lyapunov.lean} has the step of the invariance principle in which the function is constant on the orbits of the limit points. Symmetric forms that increase along the solutions of a linear system are in the folder \nolinkurl{Analysis/InnerProductSpace/LyapunovForm}, and the solutions
+\nolinkurl{Dynamics/Flow/Lyapunov.lean} has the step of the invariance principle in which the function is constant on the orbits of the limit points. Symmetric forms that increase along the solutions of a linear system are in the folder \nolinkurl{Analysis/InnerProductSpace/LyapunovForm}, the files \nolinkurl{LinearAlgebra/Matrix/SylvesterMap.lean} and
+\nolinkurl{Analysis/Matrix/Exponential/Sylvester.lean} have the equation $AX-XB=C$ for matrices, and the solutions
 near a hyperbolic equilibrium are studied in \nolinkurl{Analysis/ODE/LyapunovPerron}. No formal version of Lyapunov's stability theorem and of Chetaev's theorem was found.

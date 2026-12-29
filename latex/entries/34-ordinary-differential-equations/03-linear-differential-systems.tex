@@ -231,6 +231,7 @@ integral of the trace, by Liouville's formula.
 
 \begin{lemma}[Independence of exponential polynomials]\label{lem:exponential-polynomials-independent}
 \uses{def:vector-space-basis}
+\source{see also \cite[Theorem~3.7]{Teschl2012}}
 Let $\lambda_1,\dots,\lambda_k$ be different complex numbers, and let $J$ be an interval. The functions $t\mapsto t^ie^{\lambda_jt}$ on $J$, for
 $i\ge0$ and $1\le j\le k$, are linearly independent over $\mathbb{C}$.
 \end{lemma}
@@ -246,7 +247,7 @@ of $J$. So its coefficients are zero.
 \end{proof}
 
 \begin{theorem}[The form of the exponential of a matrix]\label{thm:form-of-the-matrix-exponential}
-\uses{def:banach-exponential, def:generalised-eigenspace, def:eigenvalue}
+\uses{def:banach-exponential, def:generalised-eigenspace, def:eigenvalue, thm:rational-canonical-form}
 \source{\cite[Section~3.2]{Teschl2012} (with the Jordan normal form)}
 Let $A\in M_n(\mathbb{C})$ have the different eigenvalues $\lambda_1,\dots,\lambda_k$. Then $\mathbb{C}^n$ is the direct sum of the generalised
 eigenspaces $G_{\lambda_1}(A),\dots,G_{\lambda_k}(A)$. Let $P_j$ be the projection onto $G_{\lambda_j}(A)$ along the sum of the others, and let
@@ -260,8 +261,9 @@ $m_j\ge1$ be the least integer with $(A-\lambda_j)^{m_j}P_j=0$.
 \item The functions $t^ie^{\lambda_jt}$, for $1\le j\le k$ and $0\le i<m_j$, form a basis of the space of functions on $\mathbb{R}$ that is spanned
   by the entries of $e^{tA}$. So the components of the solutions of $x'=Ax$ are linear combinations of these functions, and each of the functions
   is needed for this.
-\item The number $m_j$ is the size of the largest Jordan block for $\lambda_j$ in the Jordan normal form of $A$. For a Jordan block $J_e(\lambda)$ the
-  entry of $e^{tJ_e(\lambda)}$ in the row $p$ and the column $q$ is $e^{\lambda t}t^{q-p}/(q-p)!$ if $p\le q$, and $0$ if $p>q$.
+\item The number $m_j$ is the size of the largest Jordan block for $\lambda_j$ in the Jordan normal form of $A$
+  (Theorem~\ref{thm:rational-canonical-form}(5)), whose blocks $J_e(\lambda)$ have the ones above the diagonal. For such a block the entry of
+  $e^{tJ_e(\lambda)}$ in the row $p$ and the column $q$ is $e^{\lambda t}t^{q-p}/(q-p)!$ if $p\le q$, and $0$ if $p>q$.
 \item If $A$ is real, then the components of the real solutions of $x'=Ax$ are real linear combinations of the functions $t^ie^{at}\cos(bt)$ and
   $t^ie^{at}\sin(bt)$, where $a+\mathrm{i}b$ is one of the $\lambda_j$ and $0\le i<m_j$.
 \end{enumerate}
@@ -343,8 +345,6 @@ this is the case if $\omega(A)<0$, and it is not the case if $\omega(A)>0$. For 
 Let $A$ be real. If $x$ is a complex solution, then $\operatorname{Re}x$ and $\operatorname{Im}x$ are real solutions. So all solutions tend to $0$, or
 are bounded, if all real ones do.
 \end{proof}
-
-A matrix $A$ with $\omega(A)<0$ is called a \emph{Hurwitz matrix}.
 
 \subsection{Bounds with the logarithmic norm}\label{sec:bounds-with-the-logarithmic-norm}
 
@@ -452,6 +452,7 @@ $\beta\neq0$. For such $t>0$ part~(1) gives $e^{at}\|x(0)\|\le e^{t\mu(A)}\|x(0)
 
 \begin{proposition}[Systems with nonnegative solutions]\label{prop:nonnegative-solutions-metzler}
 \uses{def:propagator-linear-ode, def:banach-exponential}
+\origin{\cite[Section~1]{WeissMargaliot2021} (item (1) for open intervals, without proof)}
 A matrix $(a_{ij})\in M_n(\mathbb{R})$ is a \emph{Metzler matrix} if $a_{ij}\ge0$ for all $i\neq j$.
 \begin{enumerate}
 \item Let $A\colon I\to M_n(\mathbb{R})$ be continuous on an interval $I$, and let $U$ be the propagator of $x'=A(t)x$. All entries of $U(t,s)$ are
@@ -580,18 +581,25 @@ The first part of the page follows the usual course of the textbooks: global sol
 \cite[Theorems~3.9 and~3.10]{Teschl2012}, \cite[Theorems~7.3.3 and~7.3.11]{AhmadAmbrosetti2015}, variation of constants
 \cite[Theorem~3.12]{Teschl2012}, and the behaviour of the solutions of an autonomous system for large times
 \cite[Theorem~3.4 and Corollaries~3.5 and~3.6]{Teschl2012}. The books treat systems in $\mathbb{R}^n$. The proofs are given here for operators on a Banach
-space where this needs no other argument.
+space where this needs no other argument. Teschl derives the independence of the functions $t^ie^{\lambda_jt}$ from the dimension of the space of
+solutions of an equation of order $n$ \cite[Theorem~3.7]{Teschl2012}. The proof of Lemma~\ref{lem:exponential-polynomials-independent} uses the
+generalised eigenspaces of the derivation instead.
 
 Kapela and Zgliczyński write that the logarithmic norm was introduced in 1958 by Dahlquist and by Lozinskii, independently of each other
 \cite[Section~3]{KapelaZgliczynski2009}. They prove that the limit exists and that the quotients are monotone \cite[Lemma~5]{KapelaZgliczynski2009}.
 Davydov, Jafarpour, and Bullo list the logarithmic norms of real matrices for several norms \cite[Table~III]{DavydovJafarpourBullo2022} and quote from a
 book of Coppel the differential inequality for the norm of a solution that is used in the proof of
 Theorem~\ref{thm:growth-bound-logarithmic-norm} \cite[Lemma~13]{DavydovJafarpourBullo2022}. We have not seen the works of Dahlquist, Lozinskii, and
-Coppel. Teschl's book is cited in the preliminary version that its author has posted, and the last two articles in the versions on arXiv.
+Coppel. Weiss and Margaliot recall, without a proof, that the solutions of $x'=A(t)x$ with nonnegative initial values stay nonnegative if and only if
+$A(t)$ is a Metzler matrix at every time \cite[Section~1]{WeissMargaliot2021}. Teschl's book is cited in the preliminary version that its author has
+posted, and the last three articles in the versions on arXiv.
 
 % formalisation-note
 
 The propagator, its rules, Liouville's formula, and variation of constants are formalised in Tau Ceti by the Tau Ceti contributors. They are in the folder
 \nolinkurl{Analysis/ODE}. The coefficient is there an integrable function, and the solutions are those of the integral
-equation. Tau Ceti also has the logarithmic norm in normed algebras, the exponential of a Metzler matrix, and the derivative of the Wronskian for equations of order two. The form and the growth of the exponential of a
-matrix, the formulas for logarithmic norms, and equations of order $n$ are not linked.
+equation. Tau Ceti also has the exponential bound for an element of a Banach algebra whose spectrum lies in a left half-plane, the logarithmic norm in
+normed algebras, the exponential of a Metzler matrix, the equation $x''=q(t)x$, and the Wronskian for equations of order two. That the exponential of a sum
+of two commuting elements is the product of the exponentials is in Mathlib, in the file \nolinkurl{Analysis/Normed/Algebra/Exponential.lean} by Anatole
+Dedecker, Eric Wieser, and Yuyang Zhao. The form of the exponential of a matrix, the formulas for the three logarithmic norms, and the equations of
+order $n>2$ are not linked.

@@ -590,11 +590,14 @@ tube around the given solution, and the proof of {prf:ref}`thm-continuity-of-the
 a variable initial time. Hirsch, Smale, and Devaney treat autonomous equations with a right-hand side of class $C^1$, and they prove that
 the derivative of the flow in the state solves the variational equation (Sections 17.3, 17.4, and 17.6 of {cite}`HirschSmaleDevaney2004`).
 
-Teschl obtains the derivatives of higher order by the induction that is used in {prf:ref}`thm-higher-derivatives-of-the-general-solution`,
-with the equation for the solution and its derivative together (Theorems 2.8 to 2.11 of {cite}`Teschl2012`). Lang proves the theorem for
-local flows in Banach spaces and extends it to the whole domain of the flow of an autonomous equation (Chapter IV, § 1 of
-{cite}`Lang1999`). The proof of the straightening theorem is that of Teschl (Lemma 6.2 of {cite}`Teschl2012`). Hirsch, Smale, and Devaney
-use the same coordinates for equations in the plane under the name flow box (Section 10.2 of {cite}`HirschSmaleDevaney2004`).
+Teschl writes the solution as a function of the time, the initial time, and the initial value (Section 2.4 of {cite}`Teschl2012`). He
+obtains the derivatives of higher order by the induction that is used in {prf:ref}`thm-higher-derivatives-of-the-general-solution`, with the
+equation for the solution and its derivative together (Theorems 2.8 to 2.11 of {cite}`Teschl2012`). Lang proves the theorem for local flows
+in Banach spaces and extends it to the whole domain of the flow of an autonomous equation (Chapter IV, § 1 of {cite}`Lang1999`). The proof
+of the straightening theorem is that of Teschl (Lemma 6.2 of {cite}`Teschl2012`). Hirsch, Smale, and Devaney use the same coordinates for
+equations in the plane under the name flow box (Section 10.2 of {cite}`HirschSmaleDevaney2004`). Teschl calls a function whose derivative
+along the field vanishes a constant of motion (Section 6.6 of {cite}`Teschl2012`). The description of all first integrals near a regular
+point is derived here from the straightening theorem, and the examples at the end of the page are computed here.
 
 Liouville considered in 1838 the determinant $u$ of the derivatives of the solutions of a system $x_i'=P_i$ with respect to the constants
 on which they depend, and he found that $u'=u\sum_i\partial P_i/\partial x_i$ (pp. 347–349 of {cite}`Liouville1838`). This is the formula
@@ -609,8 +612,10 @@ arXiv, and Teschl's book in the preliminary version that its author has posted.
 % formalisation-note
 
 The estimate for approximate solutions is formalised in Mathlib by Yury Kudryashov, in the file `Analysis/ODE/Gronwall.lean`. The other
-linked results are in Tau Ceti, by the Tau Ceti contributors. They concern mostly the equations on a whole Banach space with one Lipschitz
-constant, whose solutions exist for all times: the flow is in `Dynamics/Flow/OfLipschitz.lean`, the derivatives with respect to the
-initial values are in the folder `Analysis/ODE`, and Liouville's formula is in `Dynamics/Flow/Volume.lean`. The straightening theorem is
-formalised there for spaces of finite dimension. No formal version of the Alekseev–Gröbner formula and of the corollary on first integrals
-was found.
+linked results are in Tau Ceti, by the Tau Ceti contributors. They are of two kinds. The first are for equations on a whole Banach space
+with one Lipschitz constant, whose solutions exist for all times: the flow is in `Dynamics/Flow/OfLipschitz.lean`, the derivatives with
+respect to the initial values are in the folder `Analysis/ODE`, and Liouville's formula is in `Dynamics/Flow/Volume.lean`. The second are
+for the maximal integral curves of a continuously differentiable vector field on a manifold, for example on an open subset of a Banach
+space: the domain of the flow and its differentiability are in `Geometry/Manifold/IntegralCurve/Flow.lean`, and the functions that are
+constant along the curves are in `Geometry/Manifold/IntegralCurve/Monotone.lean`. The straightening theorem is formalised for spaces of
+finite dimension. No formal version of the Alekseev–Gröbner formula was found.

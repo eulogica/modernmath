@@ -472,5 +472,6 @@ For matrices of size two Mathlib has the characteristic polynomial and the discr
 `LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean` by David Loeffler the words hyperbolic, parabolic, and elliptic refer to the sign of
 the discriminant, and not to the real parts of the eigenvalues. The stable and the unstable subspace, their dimensions, and the
 decomposition of the space for a hyperbolic matrix are formalised in Tau Ceti by the Tau Ceti contributors. The files are
-`Analysis/ODE/Linear.lean` and `Analysis/ODE/ExponentialDichotomy/StableSubspace.lean`. The classification of linear flows up to conjugacy
-was not found there.
+`Analysis/ODE/Linear.lean` and `Analysis/ODE/ExponentialDichotomy/StableSubspace.lean`. That two matrices are similar if and only if their
+flows are linearly conjugate follows from a theorem in `Analysis/Normed/Algebra/MatrixExponential.lean`. The classification of linear flows
+up to conjugacy by homeomorphisms was not found there.

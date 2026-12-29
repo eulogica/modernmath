@@ -62453,6 +62453,14 @@
    "start": 74,
    "kind": "def"
   },
+  "IsMIntegralCurve.periodic_xor_injective": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique",
+   "line": 270,
+   "end": 287,
+   "start": 269,
+   "kind": "lemma"
+  },
   "IsMIntegralCurveOn": {
    "file": "Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean",
    "module": "Mathlib.Geometry.Manifold.IntegralCurve.Basic",
@@ -97166,6 +97174,22 @@
    "line": 119,
    "end": 125,
    "start": 118,
+   "kind": "lemma"
+  },
+  "ODE.hasDerivWithinAt_picard_Icc": {
+   "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+   "module": "Mathlib.Analysis.ODE.PicardLindelof",
+   "line": 485,
+   "end": 499,
+   "start": 483,
+   "kind": "lemma"
+  },
+  "ODE.picard_eq_of_hasDerivAt": {
+   "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+   "module": "Mathlib.Analysis.ODE.PicardLindelof",
+   "line": 503,
+   "end": 513,
+   "start": 501,
    "kind": "lemma"
   },
   "ODE_solution_unique": {
@@ -149940,6 +149964,14 @@
    "start": 38,
    "kind": "theorem"
   },
+  "image_le_of_liminf_slope_right_lt_deriv_boundary'": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 75,
+   "end": 107,
+   "start": 65,
+   "kind": "theorem"
+  },
   "image_norm_le_of_norm_deriv_right_le_deriv_boundary'": {
    "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
    "module": "Mathlib.Analysis.Calculus.MeanValue",
@@ -152130,6 +152162,22 @@
    "line": 169,
    "end": 184,
    "start": 169,
+   "kind": "lemma"
+  },
+  "isIntegralCurveOn_comp_add": {
+   "file": "Mathlib/Analysis/ODE/Transform.lean",
+   "module": "Mathlib.Analysis.ODE.Transform",
+   "line": 46,
+   "end": 54,
+   "start": 46,
+   "kind": "lemma"
+  },
+  "isIntegralCurveOn_comp_mul_ne_zero": {
+   "file": "Mathlib/Analysis/ODE/Transform.lean",
+   "module": "Mathlib.Analysis.ODE.Transform",
+   "line": 114,
+   "end": 130,
+   "start": 114,
    "kind": "lemma"
   },
   "isIntegral_algHom_iff": {

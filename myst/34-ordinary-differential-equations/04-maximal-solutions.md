@@ -323,7 +323,7 @@ $\bigl||y|-|z|\bigr|\le|y-z|$. Let $\beta$ be the right end point of the interva
 $u=\|x\|$ satisfies
 
 $$
-\frac{u(t+h)-u(t)}h\le\Bigl\|\frac{x(t+h)-x(t)}h\Bigr\|\to\|f(t,x(t))\|\le g(t,u(t))\qquad(h\downarrow0).
+\frac{u(t+\eta)-u(t)}\eta\le\Bigl\|\frac{x(t+\eta)-x(t)}\eta\Bigr\|\to\|f(t,x(t))\|\le g(t,u(t))\qquad(\eta\downarrow0).
 $$
 
 By {prf:ref}`thm-comparison-principle-ode`, applied on compact subintervals, $\|x(t)\|\le\rho(t)$ for all $t\in[s,\min\{b,\beta\})$.
@@ -383,7 +383,7 @@ $b=\min\{s+T,\sup I\}$.
 :::{prf:example} Blow-up after a finite time
 :label: ex-blow-up-ode
 
-Let $E=\mathbb{R}$. All fields in this example are polynomials, so they are locally Lipschitz.
+Let $E=\mathbb{R}$. The fields in (1), (2), and (3) are polynomials, so they are locally Lipschitz.
 
 1. Let $x_0>0$. The maximal solution of $x'=x^2$ with $x(0)=x_0$ is $x(t)=x_0/(1-x_0t)$ on $(-\infty,1/x_0)$. So the length of the time
    for which the solution exists after $0$ depends on $x_0$, and it tends to $0$ as $x_0\to\infty$.
@@ -468,19 +468,21 @@ The values $f(t,\gamma(t))=\gamma'(t)$ of this field are not bounded for $t\to1$
 % history
 
 The passage from local solutions to a maximal one, the criterion for an extension of a solution, and the global solutions of equations of
-linear growth follow Sections 2.4 and 2.6 of Teschl's textbook {cite:p}`Teschl2012`. The statements there concern $\mathbb{R}^n$. The
-proofs of this page use a time of existence that is common to all initial points in a compact set, and they apply to Banach spaces.
-Hirsch, Smale, and Devaney prove for autonomous equations with a continuously differentiable right-hand side that a solution that ends at
-a finite time does not stay in a compact set, and they give the example $x'=1+x^2$ (Section 17.4 of {cite}`HirschSmaleDevaney2004`).
+linear growth follow Teschl's textbook (Section 2.6 of {cite}`Teschl2012`). The statements there concern $\mathbb{R}^n$. The proofs of this
+page use a time of existence that is common to all initial points in a compact set, and they apply to Banach spaces. Teschl finds such a
+time for the initial points near a given one (Theorem 2.9 of {cite}`Teschl2012`). Hirsch, Smale, and Devaney prove for autonomous equations
+with a continuously differentiable right-hand side that a solution that ends at a finite time does not stay in a compact set, and they give
+the example $x'=1+x^2$ (Section 17.4 of {cite}`HirschSmaleDevaney2004`).
 
 The comparison principle is proved by Teschl for differentiable functions (Theorem 1.3 of {cite}`Teschl2012`). Khalil calls it the
 comparison lemma, and he assumes only an inequality for the upper right derivative, so that it applies to the norm of a solution (Lemma
-3.4 of {cite}`Khalil2002`).
+3.4 of {cite}`Khalil2002`). In two examples he bounds a solution in this way by the solution of a scalar equation, and he concludes that it
+exists for all later times (Examples 3.8 and 3.9 of {cite}`Khalil2002`).
 
 Dahmen and Glöckner recall that the bounded maximal solutions in a space of finite dimension are defined for all times and that this fails
 in Banach spaces. They write that Dieudonné gave in 1950 examples in the space of the sequences that converge to $0$, for equations that
 depend on the time and are locally Lipschitz, and they construct a smooth vector field on a Hilbert space with a bounded maximal solution
-that ends after a finite time {cite:p}`DahmenGlockner2015`. Their curve, like the one of
+that ends after a finite time (the theorem of the Introduction of {cite}`DahmenGlockner2015`). Their curve, like the one of
 {prf:ref}`ex-bounded-solution-without-continuation`, leads from one vector of an orthonormal basis to the next. We have not seen the
 article of Dieudonné. Teschl's book is cited in the preliminary version that its author has posted.
 
@@ -489,6 +491,10 @@ article of Dieudonné. Teschl's book is cited in the preliminary version that it
 Uniqueness, the maximal solution, and the fact that it leaves the compact sets are formalised in Tau Ceti by the Tau Ceti contributors, in
 the files `Analysis/ODE/ExistUnique.lean` and `Analysis/ODE/Maximal.lean`, for a field on an open subset of $\mathbb{R}\times E$ with a
 Banach space $E$. The first of these files also names Axel Delaval, Zhiyuan Zhang, and Leheng Chen as authors. The solution of an equation
-with a globally Lipschitz field and the logistic equation are in `Analysis/ODE/GlobalSolution.lean` and `Analysis/ODE/Logistic.lean`. The
-comparison principle in the form of {prf:ref}`thm-comparison-principle-ode` and the two examples of solutions that end are not linked,
-except for the logistic equation.
+with a globally Lipschitz field and the logistic equation are in `Analysis/ODE/GlobalSolution.lean` and `Analysis/ODE/Logistic.lean`, and
+the equation on any interval, with a Lipschitz constant that depends on the time, is in `Analysis/ODE/NonlinearCaratheodory/Interval.lean`.
+Mathlib has the integral equation, in the file `Analysis/ODE/PicardLindelof.lean` by Yury Kudryashov and Winston Yin. The translation and
+the reversal of the time are in `Analysis/ODE/Transform.lean` by Winston Yin. An integral curve on the whole line is injective or periodic,
+as his file `Geometry/Manifold/IntegralCurve/ExistUnique.lean` shows. A comparison of two functions by their right derivatives is in the
+file `Analysis/Calculus/MeanValue.lean` by Sébastien Gouëzel and Yury Kudryashov. The comparison principle is linked only for a strict
+differential inequality. Of the two examples of solutions that end only the logistic equation is linked.

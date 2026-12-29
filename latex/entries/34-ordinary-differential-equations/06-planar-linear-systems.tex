@@ -236,7 +236,7 @@ $|e^{rA}x|_A<1$, and so $\tau_A(x)<r$.
 \end{proof}
 
 \begin{theorem}[Conjugacy of sinks]\label{thm:conjugacy-of-linear-sinks}
-\uses{def:hyperbolic-matrix, def:semiconjugacy-of-flows}
+\uses{def:hyperbolic-matrix, def:semiconjugacy-of-flows, lem:decreasing-norm-linear-flow}
 \origin{\cite[Proposition~1.4.5]{FisherHasselblatt2019}; \cite[Section~4.2]{HirschSmaleDevaney2004} (for $n=2$)}
 Let $A,B\in M_n(\mathbb{R})$ be sinks. The flows of $A$ and $B$ are conjugate. With the notation of Lemma~\ref{lem:decreasing-norm-linear-flow}, a conjugacy $h\colon\mathbb{R}^n\to\mathbb{R}^n$ is given by $h(0)=0$ and
 \[
@@ -359,4 +359,4 @@ Exercises~6 to~9]{HirschSmaleDevaney2004}. Fisher and Hasselblatt construct the 
 
 For matrices of size two Mathlib has the characteristic polynomial and the discriminant $T^2-4d$, in the files \nolinkurl{LinearAlgebra/Matrix/Charpoly/Coeff.lean} and \nolinkurl{LinearAlgebra/Matrix/Charpoly/Disc.lean}. In the file \nolinkurl{LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean} by David Loeffler the words hyperbolic, parabolic, and elliptic
 refer to the sign of the discriminant, and not to the real parts of the eigenvalues. The stable and the unstable subspace, their dimensions, and the decomposition of the space for a hyperbolic matrix are formalised in Tau Ceti by the Tau Ceti contributors. The files are \nolinkurl{Analysis/ODE/Linear.lean} and
-\nolinkurl{Analysis/ODE/ExponentialDichotomy/StableSubspace.lean}. The classification of linear flows up to conjugacy was not found there.
+\nolinkurl{Analysis/ODE/ExponentialDichotomy/StableSubspace.lean}. That two matrices are similar if and only if their flows are linearly conjugate follows from a theorem in \nolinkurl{Analysis/Normed/Algebra/MatrixExponential.lean}. The classification of linear flows up to conjugacy by homeomorphisms was not found there.
