@@ -8,14 +8,14 @@ dimension $1$: its quotient by the class of $X$ has length $2$, and the length o
 
 This page contains a lemma on quotients of finite length ({prf:ref}`lem-quotients-of-finite-length`); Hilbert–Samuel functions
 ({prf:ref}`def-hilbert-samuel-function`), their polynomials ({prf:ref}`thm-hilbert-samuel-polynomial`), and exact sequences
-({prf:ref}`prop-hilbert-samuel-polynomials-and-exact-sequences`); the dimension theorem ({prf:ref}`thm-dimension-theorem`); systems of
-parameters ({prf:ref}`def-system-of-parameters`), the dimension of quotients
-({prf:ref}`prop-quotients-by-elements-of-the-maximal-ideal`), and numbers of generators
-({prf:ref}`cor-heights-and-numbers-of-generators`); the dimension of the source, the target, and the fibre of a local homomorphism
-({prf:ref}`thm-dimension-of-the-closed-fibre`); completions and rings of power series ({prf:ref}`lem-noetherian-power-series-rings`,
-{prf:ref}`cor-dimension-of-polynomial-and-power-series-rings`, and {prf:ref}`prop-dimension-of-the-completion`); the multiplicity
-({prf:ref}`def-multiplicity-of-an-ideal` and {prf:ref}`prop-properties-of-the-multiplicity`); and the local rings of hypersurfaces
-({prf:ref}`prop-multiplicity-of-hypersurfaces`) with further examples ({prf:ref}`ex-parameters-and-multiplicities`).
+({prf:ref}`prop-hilbert-samuel-polynomials-and-exact-sequences`); the dimension theorem ({prf:ref}`thm-dimension-theorem`); systems of parameters
+({prf:ref}`def-system-of-parameters`), the dimension of quotients ({prf:ref}`prop-quotients-by-elements-of-the-maximal-ideal`), and numbers of
+generators ({prf:ref}`cor-heights-and-numbers-of-generators`), with regular local rings ({prf:ref}`def-regular-local-ring`); the dimension of the
+source, the target, and the fibre of a local homomorphism ({prf:ref}`thm-dimension-of-the-closed-fibre`); completions and rings of power series
+({prf:ref}`lem-noetherian-power-series-rings`, {prf:ref}`cor-dimension-of-polynomial-and-power-series-rings`, and
+{prf:ref}`prop-dimension-of-the-completion`); the multiplicity ({prf:ref}`def-multiplicity-of-an-ideal` and
+{prf:ref}`prop-properties-of-the-multiplicity`); and the local rings of hypersurfaces ({prf:ref}`prop-multiplicity-of-hypersurfaces`) with further
+examples ({prf:ref}`ex-parameters-and-multiplicities`).
 
 **Conventions.** Rings on this page are commutative with $1$. Unless something else is said, $A$ is a Noetherian local ring
 ({prf:ref}`def-local-ring`) with the maximal ideal $\mathfrak{m}$ and the residue field $\kappa=A/\mathfrak{m}$, and $M$ is a finitely
@@ -234,7 +234,7 @@ claim.
 :label: cor-heights-and-numbers-of-generators
 
 1. The least number of generators of $\mathfrak{m}$ is $\dim_{\kappa}(\mathfrak{m}/\mathfrak{m}^2)$, and
-   $\dim A\leq\dim_{\kappa}(\mathfrak{m}/\mathfrak{m}^2)$. If equality holds, then $A$ is called a *regular local ring*.
+   $\dim A\leq\dim_{\kappa}(\mathfrak{m}/\mathfrak{m}^2)$.
 1. Let $R$ be a Noetherian ring and $\mathfrak{p}$ a prime ideal of $R$ of height $r$. There are $a_1,\dots,a_r\in\mathfrak{p}$ such that
    $\mathfrak{p}$ is minimal over $(a_1,\dots,a_r)$. For all such elements and for $0\leq i\leq r$ the prime ideal $\mathfrak{p}/(a_1,\dots,a_i)$
    of $R/(a_1,\dots,a_i)$ has the height $r-i$.
@@ -253,6 +253,13 @@ This ideal is contained in only one prime ideal of $R_{\mathfrak{p}}$. So $\math
 of parameters of $R_{\mathfrak{p}}$ ({prf:ref}`lem-quotients-of-finite-length`). The localisation of $R/(a_1,\dots,a_i)$ at
 $\mathfrak{p}/(a_1,\dots,a_i)$ is $R_{\mathfrak{p}}/(a_1/1,\dots,a_i/1)$ ({prf:ref}`thm-exactness-of-module-localisation`), and its dimension
 is $r-i$ by {prf:ref}`prop-quotients-by-elements-of-the-maximal-ideal`(1).
+:::
+
+:::{prf:definition} Regular local rings
+:label: def-regular-local-ring
+
+The Noetherian local ring $A$ is *regular* if $\dim_{\kappa}(\mathfrak{m}/\mathfrak{m}^2)=\dim A$, that is, if $\mathfrak{m}$ is generated
+by a system of parameters of $A$.
 :::
 
 (sec-fibres-power-series-and-completions)=
@@ -311,8 +318,9 @@ Let $R$ be a Noetherian ring.
 let $J_i$ be the set of the $a\in R$ for which $J$ contains a power series of the form $aX^i+(\text{terms of higher degree})$. These are ideals
 of $R$ with $J_i\subseteq J_{i+1}$. So there is $s$ with $J_i=J_s$ for all $i\geq s$. For $0\leq i\leq s$ let $a_{i1},\dots,a_{im}$ generate
 $J_i$, with the same $m$ for all $i$, and choose $f_{ij}\in J$ of the form $a_{ij}X^i+(\text{terms of higher degree})$. We claim that the
-$f_{ij}$ generate $J$. Let $f\in J$. We subtract a linear combination of the $f_{0j}$ with coefficients in $R$ from $f$, then one of the
-$f_{1j}$, and so on, and get $g=\sum_{i<s,\,j}c_{ij}f_{ij}$ with $f-g\in J\cap X^sR[[X]]$. The coefficient of $X^s$ in $f-g$ is in $J_s$. So
+$f_{ij}$ generate $J$. Let $f\in J$. We subtract a linear combination of the $f_{0j}$ with coefficients in $R$ from $f$, then a linear
+combination of the $f_{1j}$ from the result, and so on up to the $f_{s-1,j}$. This gives $g=\sum_{i<s,\,j}c_{ij}f_{ij}$ with $c_{ij}\in R$ and
+$f-g\in J\cap X^sR[[X]]$. The coefficient of $X^s$ in $f-g$ is in $J_s$. So
 there are $b_{0j}\in R$ with $f-g-\sum_jb_{0j}f_{sj}\in J\cap X^{s+1}R[[X]]$. Since $J_{s+1}=J_s$, there are $b_{1j}\in R$ with
 $f-g-\sum_j(b_{0j}+b_{1j}X)f_{sj}\in J\cap X^{s+2}R[[X]]$. We continue in this way and get
 $f=g+\sum_j\bigl(\sum_{\nu\geq0}b_{\nu j}X^{\nu}\bigr)f_{sj}$.
@@ -333,7 +341,7 @@ Let $R\neq0$ be a Noetherian ring and $n\geq0$. Then
 $$
 \dim R[X_1,\dots,X_n]=\dim R[[X_1,\dots,X_n]]=\dim R+n,
 $$
-where both sides are $\infty$ if $\dim R=\infty$.
+where all three are $\infty$ if $\dim R=\infty$.
 :::
 
 :::{prf:proof}
@@ -483,8 +491,8 @@ Let $k$ be a field.
    ideal $(z)$, and $\dim(A/zA)=2$. The element $x$ is not in $(z)$, so $\dim(A/xA)=1$, although $xz=0$. The elements $y$ and $x+z$ are a system
    of parameters, because $x^2=x(x+z)$ and $z^2=z(x+z)$, so that $(y,x+z)$ contains $\mathfrak{m}^2$. By
    {prf:ref}`prop-properties-of-the-multiplicity`(2) only the prime ideal $\mathfrak{p}=(z)$ contributes to $e(A)$. Since
-   $A_{\mathfrak{p}}$ is a field and $A/\mathfrak{p}\cong k[X,Y]_{(X,Y)}$, we get $e(A)=1$. But $A$ is not regular, since
-   $\dim_k(\mathfrak{m}/\mathfrak{m}^2)=3$.
+   $A_{\mathfrak{p}}$ is a field and $A/\mathfrak{p}\cong k[X,Y]_{(X,Y)}$, we get $e(A)=1$. But $A$ is not regular
+   ({prf:ref}`def-regular-local-ring`), since $\dim_k(\mathfrak{m}/\mathfrak{m}^2)=3$.
 1. The inequality in {prf:ref}`thm-dimension-of-the-closed-fibre`(1) can be strict. Let $A=k[X,Y]_{(X,Y)}$ and $B=k[X,Z]_{(X,Z)}$, and let
    $A\to B$ be the local homomorphism of $k$-algebras with $X\mapsto X$ and $Y\mapsto XZ$. Then $\mathfrak{m}B=XB$, and
    $B/\mathfrak{m}B\cong k[Z]_{(Z)}$ has dimension $1$. So $\dim A+\dim(B/\mathfrak{m}B)=3$, but $\dim B=2$. In particular $B$ is not flat over
@@ -495,12 +503,24 @@ Let $k$ be a field.
 
 Matsumura attributes the dimension theory of Noetherian rings to Krull, with the notion of a
 regular local ring and the methods of localisation and completion (Introduction, pp. ix–x, and p.
-92 of {cite}`Matsumura1986`). In an article of 1938 on the dimension theory of local rings
-{cite:p}`Krull1938` Krull studied the associated graded ring
-$\operatorname{gr}_{\mathfrak{m}}(A)$, which is a polynomial ring over the residue field modulo a
-homogeneous ideal (p. 97 of {cite}`Matsumura1986`). He proved the height theorem by an induction
-on the number of the generators, without the Hilbert–Samuel function (p. 100 of
-{cite}`Matsumura1986`).
+92 of {cite}`Matsumura1986`). In an article of 1938 on the dimension theory of local rings Krull
+proved again a result of an earlier work of his: the height of $\mathfrak{m}$ is finite, and it is at most
+$r$ if $r$ elements generate an $\mathfrak{m}$-primary ideal (Satz 7, p. 210 of
+{cite}`Krull1938`). To an ideal of $A$ he assigned the ideal of the initial forms of its elements
+in a polynomial ring over the residue field, and he proved that both ideals have the same
+dimension (p. 205, and Satz 8, p. 210 of {cite}`Krull1938`). For the ideal $0$ the quotient by the
+ideal of the initial forms is the associated graded ring $\operatorname{gr}_{\mathfrak{m}}(A)$ (p.
+97 of {cite}`Matsumura1986`). Krull proved the height theorem by an induction on the number of the
+generators, without the Hilbert–Samuel function (p. 100 of {cite}`Matsumura1986`).
+
+In 1943 Chevalley studied Noetherian local rings that contain an infinite field over which the
+residue field is finite. He defined the dimension as the least number of generators of an
+$\mathfrak{m}$-primary ideal, called such generators a system of parameters, and proved that the
+completion has the same dimension (Section III, Definition 2 and Proposition 2, p. 701 of
+{cite}`Chevalley1943`). He called the ring regular if $\mathfrak{m}$ is generated by a system of
+parameters (Section III, Definition 3, p. 704 of {cite}`Chevalley1943`). For complete rings
+without zero divisors he defined the multiplicity with respect to a system of parameters (Section
+IV, Theorem 2 and Definition 1, pp. 706–707 of {cite}`Chevalley1943`).
 
 According to Matsumura, Chevalley initiated the theory of the multiplicities of local rings in the
 1940s and applied it to the intersection of algebraic varieties, and Samuel simplified it in 1951
@@ -532,17 +552,19 @@ the height theorem (Theorem 2.5.15, p. 72 of {cite}`Liu2002`).
 
 % formalisation-note
 
-The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib,
-`Mathlib/RingTheory/KrullDimension/Regular.lean` (by Nailin Guan and Yongle Hu) contains the dimension of quotients of modules,
-`Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean` (by Wanyi He, Jiedong Jiang, Christian Merten, Jingting Wang, Andrew Yang, and
-Shouxin Zhang) the bounds by numbers of generators, `Mathlib/RingTheory/KrullDimension/Polynomial.lean` (by Jingting Wang, Sihan Su, Yi
-Song, and Christian Merten) the dimension of polynomial rings, `Mathlib/RingTheory/PowerSeries/Ideal.lean` (by Riccardo Brasca, Anthony
-Fernandes, and Marc Robin) and `Mathlib/RingTheory/MvPowerSeries/Equiv.lean` (by Bingyu Xia and Wenrong Zou) the Noetherian property of
-rings of power series.
+The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib, the directory `Mathlib/RingTheory`
+contains `KrullDimension/Regular.lean` (by Nailin Guan and Yongle Hu), on the dimension of quotients of modules;
+`Ideal/KrullsHeightTheorem.lean` (by Wanyi He, Jiedong Jiang, Christian Merten, Jingting Wang, Andrew Yang, and Shouxin Zhang), on
+numbers of generators and on the heights in fibres; `Ideal/Height.lean` (by the same authors except Christian Merten);
+`Ideal/GoingDown.lean` (by Christian Merten, Yi Song, and Sihan Su), on flat algebras; `RegularLocalRing/Defs.lean` (by Nailin
+Guan), on regular local rings; `KrullDimension/Polynomial.lean` (by Jingting Wang, Sihan Su, Yi Song, and Christian Merten), on
+polynomial rings; `MvPowerSeries/Equiv.lean` (by Bingyu Xia and Wenrong Zou), on rings of power series; and `Support.lean` (by
+Andrew Yang), on the support of modules. The file `Mathlib/Algebra/Module/SpanRankOperations.lean` (by Nailin Guan) is on least
+numbers of generators.
 
-The files by the Tau Ceti contributors are `HilbertSamuel.lean` and `SystemOfParameters.lean` in
-`TauCeti/RingTheory/LocalRing`, `TauCeti/RingTheory/Ideal/HilbertSamuel.lean`,
-`TauCeti/RingTheory/MvPowerSeries/HilbertSamuel.lean`, `TauCeti/RingTheory/Length.lean`, `Fiber.lean`,
-`PowerSeries.lean`, and `Regular.lean` in `TauCeti/RingTheory/KrullDimension`, and `Noetherian.lean` and
-`LocalRing.lean` in `TauCeti/RingTheory/AdicCompletion`. The equality of the dimension and the degree of the Hilbert–Samuel
-polynomial, and the multiplicity of a local ring, were not found in Mathlib or Tau Ceti at these commits.
+The files by the Tau Ceti contributors are in the directory `TauCeti/RingTheory`: `HilbertSamuel.lean` in `LocalRing`, `Ideal`,
+`MvPolynomial`, and `MvPowerSeries`, on the Hilbert–Samuel function; `Secant.lean` in `KrullDimension` and
+`SystemOfParameters.lean` in `LocalRing`, on systems of parameters; `Regular.lean` and `PowerSeries.lean` in `KrullDimension`;
+`Length.lean` and `Length/Support.lean`; `Regular/AssociatedGraded.lean`, on associated graded rings; and `Noetherian.lean` and
+`LocalRing.lean` in `AdicCompletion`. The equality of the dimension and the degree of the Hilbert–Samuel polynomial, and the
+multiplicity of a local ring, were not found in Mathlib or Tau Ceti at these commits.

@@ -160,6 +160,7 @@ $k[X,Y]/(Y^2-f)$ is a normal domain. Its dimension is $1$, so it is a Dedekind d
 
 \begin{proposition}[Subrings of normal domains]\label{prop:subrings-of-normal-domains}
 \uses{def:normal-ring}
+\source{\cite[Chapter~2, Section~5.1, pp.~126--127]{Shafarevich2013} (item (3), for a finite group that acts on a normal affine variety)}
 Let $B$ be a normal domain, and let $A$ be a subring of $B$ with field of fractions $K$, a subfield of the field of fractions of $B$.
 \begin{enumerate}
 \item If $B\cap K=A$, then $A$ is normal.
@@ -308,8 +309,8 @@ dB\subseteq A[\theta]=A+A\theta+\dots+A\theta^{n-1}.
 
 \begin{proof}
 \uses{thm:primitive-element, prop:integral-minimal-polynomial, prop:separable-polynomials, thm:galois-characterisations,
-  thm:simple-algebraic-extension, prop:vandermonde-determinant, thm:cramers-rule, cor:integral-closure-is-a-ring, cor:noetherian-permanence,
-  thm:finite-extensions}
+  thm:simple-algebraic-extension, prop:vandermonde-determinant, thm:cramers-rule, cor:integral-closure-is-a-ring, prop:chain-conditions,
+  cor:noetherian-permanence, thm:finite-extensions}
 (1) By Theorem~\ref{thm:primitive-element} there is an element $\eta$ with $L=K(\eta)$. Multiplying an equation
 $\eta^m+c_1\eta^{m-1}+\dots+c_m=0$ with $c_i\in K$ by $a^m$, where $a\in A$ is a nonzero common denominator of the $c_i$, we see that
 $\theta=a\eta$ is integral over $A$. Also $L=K(\theta)$. The minimal polynomial $h$ of $\theta$ has coefficients in $A$ by
@@ -331,14 +332,15 @@ $\sigma_i(b)$. All of them are integral over $A$, so $\delta c_j$ is integral ov
 well. Since $dc_j\in K$, we have $dc_j\in A$. Hence $db\in A[\theta]$.
 
 (2) By~(1) the $A$-module $B\cong dB$ is isomorphic to a submodule of the finitely generated $A$-module $A[\theta]$, so it is finitely generated
-by Corollary~\ref{cor:noetherian-permanence}. By the same corollary the ring $B$ is Noetherian. It is integrally closed in $L$ by
-Corollary~\ref{cor:integral-closure-is-a-ring}(3), and $L$ is its field of fractions, since every element of $L$ becomes integral over $A$ after
-multiplication by a nonzero element of $A$, as in~(1).
+by Proposition~\ref{prop:chain-conditions}(1) and~(4). By Corollary~\ref{cor:noetherian-permanence}(3) the ring $B$ is Noetherian. It is
+integrally closed in $L$ by Corollary~\ref{cor:integral-closure-is-a-ring}(3), and $L$ is its field of fractions, since every element of $L$
+becomes integral over $A$ after multiplication by a nonzero element of $A$, as in~(1).
 \end{proof}
 
 \begin{theorem}[Finiteness of the normalisation]\label{thm:finiteness-of-normalisation}
 \uses{def:normalisation-and-conductor, def:normal-ring}
-\source{\cite[Lemma~4.1.26 and Proposition~4.1.27, p.~121]{Liu2002}; \cite[Theorem~3.5.10, p.~240]{GreuelPfister2008} (over perfect fields);
+\source{\cite[Lemma~4.1.26 and Proposition~4.1.27, p.~121]{Liu2002}; \cite[Theorem~3.5.10, p.~240]{GreuelPfister2008} (for $L=K$; the proof is
+for perfect fields);
 \cite[Theorem~I.3.9A, p.~20]{Hartshorne1977}}
 Let $A$ be a finitely generated $k$-algebra that is an integral domain, let $K$ be its field of fractions, and let $L$ be a finite extension of
 $K$. Then the integral closure $B$ of $A$ in $L$ is a finitely generated $A$-module. So $B$ is a finitely generated $k$-algebra and a normal
@@ -348,7 +350,7 @@ domain with $\dim B=\dim A$. In particular this holds for the normalisation of $
 \begin{proof}
 \uses{thm:noether-normalisation, cor:integral-closure-is-a-ring, thm:polynomial-rings-over-ufds, prop:integrally-closed-domains,
   thm:hilbert-basis, thm:finiteness-of-integral-closure-separable, prop:separable-polynomials, thm:separable-generation,
-  thm:algebraic-closure-existence, thm:algebraic-generation, cor:noetherian-permanence, cor:integral-chains,
+  thm:algebraic-closure-existence, thm:algebraic-generation, prop:chain-conditions, cor:noetherian-permanence, cor:integral-chains,
   def:algebraically-independent-elements}
 By Theorem~\ref{thm:noether-normalisation} there are algebraically independent elements $y_1,\dots,y_d$ of $A$ over $k$ such that $A$ is a
 finitely generated module over $P=k[y_1,\dots,y_d]$. Let $Q=k(y_1,\dots,y_d)$ be the field of fractions of $P$. The ring $A$ is integral over
@@ -404,7 +406,7 @@ Let $A$ be an integral domain with normalisation $\overline{A}$ and conductor $\
 \end{proposition}
 
 \begin{proof}
-\uses{prop:normalisation, cor:noetherian-permanence, prop:principal-open-sets}
+\uses{prop:normalisation, prop:chain-conditions, prop:principal-open-sets}
 (1) Let $a\in\mathfrak{c}$ and $b\in\overline{A}$. Then $ab\in A$ and $ab\overline{A}\subseteq a\overline{A}\subseteq A$, so $ab\in\mathfrak{c}$.
 Sums of elements of $\mathfrak{c}$ are in $\mathfrak{c}$. If $J$ is an ideal of $\overline{A}$ with $J\subseteq A$ and $a\in J$, then
 $a\overline{A}\subseteq J\subseteq A$, so $a\in\mathfrak{c}$.
@@ -484,7 +486,7 @@ $x=y=0$. The inclusion $A/\mathfrak{c}\to\overline{A}/\mathfrak{c}$ is the inclu
 \begin{example}[The quadratic cone]\label{ex:quadratic-cone}
 \uses{prop:subrings-of-normal-domains, def:unique-factorisation-domain, def:irreducible-and-prime-elements, thm:normality-and-height-one-primes,
   thm:krull-principal-ideal-theorem}
-\source{\cite[Exercise~I.3.17(b), p.~23]{Hartshorne1977}; \cite[Chapter~2, Section~5.1, p.~124]{Shafarevich2013}}
+\source{\cite[Exercise~I.3.17(b), p.~23]{Hartshorne1977}; \cite[Chapter~2, Section~5.1, pp.~124 and~127]{Shafarevich2013}}
 The ring $A=k[X,Y,Z]/(XY-Z^2)$ is a normal domain, but it is not a unique factorisation domain. It is a free $k[X,Y]$-module with the basis
 $1,Z$. So the homomorphism $A\to k[U,V]$ with $X\mapsto U^2$, $Y\mapsto V^2$, and $Z\mapsto UV$ is injective, because $1$ and $UV$ are linearly
 independent over $k[U^2,V^2]$. Its image is the ring $A'$ of the polynomials in which only monomials of even degree occur. The polynomials with
@@ -521,7 +523,7 @@ to Nagata the discovery that the normalisation of a Noetherian integral domain n
 pp.~240--241]{GreuelPfister2008}.
 
 The criterion of Grauert and Remmert is the basis of an algorithm for the normalisation of finitely generated algebras. According to the preface
-of the book of Greuel and Pfister, de Jong rediscovered the criterion \cite[pp.~XI--XII]{GreuelPfister2008}. If $J$ is as in
+of the book of Greuel and Pfister, de Jong rediscovered the criterion \cite[p.~XI]{GreuelPfister2008}. If $J$ is as in
 Theorem~\ref{thm:grauert-remmert-criterion} and $A$ is not normal, then the ring $\{x\in K:xJ\subseteq J\}$ is a larger ring between $A$ and its
 normalisation, and the process is repeated with this ring; it ends if the normalisation is a finitely generated $A$-module \cite[Section~3.6,
 pp.~244--249]{GreuelPfister2008}. The normality of the quadratic cone and of similar quadrics is an exercise in the book of Hartshorne
@@ -532,11 +534,16 @@ normal varieties in the book of Shafarevich \cite[Chapter~2, Section~5.1, p.~124
 
 The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib, the directory \nolinkurl{Mathlib/RingTheory} contains
 \nolinkurl{Polynomial/GaussLemma.lean} (by Aaron Anderson) and \nolinkurl{Polynomial/IsIntegral.lean} (by Andrew Yang), on monic factors and
-polynomial rings; \nolinkurl{DedekindDomain/IntegralClosure.lean} (by Kenji Nakagawa, Anne Baanen, and Filippo A. E. Nuccio) and
-\nolinkurl{Discriminant.lean} (by Riccardo Brasca), on separable extensions; and \nolinkurl{LocalProperties/IntegrallyClosed.lean} (by Yongle Hu).
-The file \nolinkurl{Mathlib/Algebra/QuadraticAlgebra/Integral.lean} is by Xavier Roblot. The files by the Tau Ceti contributors are in the directory
-\nolinkurl{TauCeti/RingTheory}, in particular \nolinkurl{SerreCondition/Normal.lean}, with the criterion of Serre for Noetherian rings;
-\nolinkurl{Japanese.lean} and \nolinkurl{UniversallyJapanese.lean}, on the finiteness of integral closures; and \nolinkurl{Conductor.lean}. The
-file \nolinkurl{TauCeti/Algebra/Bialgebra/ComoduleAlgebra/IntegrallyClosed.lean} is on the normality of rings of invariants. The decomposition of
-a Noetherian normal ring into a product of normal domains and the criterion of Grauert and Remmert were not found in Mathlib or Tau Ceti at these
-commits.
+polynomial rings; \nolinkurl{IntegralClosure/Algebra/Basic.lean} (by Kenny Lau), \nolinkurl{IntegralClosure/IntegrallyClosed.lean} (by Anne Baanen),
+and \nolinkurl{Localization/Integral.lean} (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and Anne Baanen), on integral closures;
+and \nolinkurl{DedekindDomain/IntegralClosure.lean} (by Kenji Nakagawa, Anne Baanen, and Filippo A. E. Nuccio) and \nolinkurl{Discriminant.lean} (by
+Riccardo Brasca), on separable extensions. The file \nolinkurl{Mathlib/FieldTheory/PrimitiveElement.lean} is by Thomas Browning and Patrick Lutz, and
+\nolinkurl{Mathlib/Algebra/QuadraticAlgebra/Integral.lean} is by Xavier Roblot.
+
+The files by the Tau Ceti contributors are mostly in the directory \nolinkurl{TauCeti/RingTheory}, in particular
+\nolinkurl{SerreCondition/Normal.lean}, with the criterion of Serre for Noetherian rings; \nolinkurl{Japanese.lean} and
+\nolinkurl{UniversallyJapanese.lean}, on the finiteness of integral closures; and \nolinkurl{Conductor.lean} and \nolinkurl{IntegralOrder/Basic.lean},
+on the conductor. In \nolinkurl{TauCeti/AlgebraicGeometry}, the files \nolinkurl{IrreducibleOfConnectedDomainStalk.lean} and
+\nolinkurl{Scheme/Normal.lean} are on normal schemes, and \nolinkurl{TauCeti/Algebra/Bialgebra/ComoduleAlgebra/IntegrallyClosed.lean} is on the
+normality of rings of invariants. The decomposition of a Noetherian normal ring into a product of normal domains, the universal property of the
+normalisation, and the criterion of Grauert and Remmert were not found in Mathlib or Tau Ceti at these commits.

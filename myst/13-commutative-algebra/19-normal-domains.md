@@ -310,9 +310,9 @@ $\sigma_i(b)$. All of them are integral over $A$, so $\delta c_j$ is integral ov
 well. Since $dc_j\in K$, we have $dc_j\in A$. Hence $db\in A[\theta]$.
 
 (2) By (1) the $A$-module $B\cong dB$ is isomorphic to a submodule of the finitely generated $A$-module $A[\theta]$, so it is finitely generated
-by {prf:ref}`cor-noetherian-permanence`. By the same corollary the ring $B$ is Noetherian. It is integrally closed in $L$ by
-{prf:ref}`cor-integral-closure-is-a-ring`(3), and $L$ is its field of fractions, since every element of $L$ becomes integral over $A$ after
-multiplication by a nonzero element of $A$, as in (1).
+by {prf:ref}`prop-chain-conditions`(1) and (4). By {prf:ref}`cor-noetherian-permanence`(3) the ring $B$ is Noetherian. It is
+integrally closed in $L$ by {prf:ref}`cor-integral-closure-is-a-ring`(3), and $L$ is its field of fractions, since every element of $L$
+becomes integral over $A$ after multiplication by a nonzero element of $A$, as in (1).
 :::
 
 :::{prf:theorem} Finiteness of the normalisation
@@ -499,7 +499,7 @@ Noetherian integral domain need not be a finitely generated module (Remark 3.5.1
 
 The criterion of Grauert and Remmert is the basis of an algorithm for the normalisation of
 finitely generated algebras. According to the preface of the book of Greuel and Pfister, de Jong
-rediscovered the criterion (pp. XI–XII of {cite}`GreuelPfister2008`). If $J$ is as in
+rediscovered the criterion (p. XI of {cite}`GreuelPfister2008`). If $J$ is as in
 {prf:ref}`thm-grauert-remmert-criterion` and $A$ is not normal, then the ring $\{x\in
 K:xJ\subseteq J\}$ is a larger ring between $A$ and its normalisation, and the process is repeated
 with this ring; it ends if the normalisation is a finitely generated $A$-module (Section 3.6, pp.
@@ -511,13 +511,18 @@ normal varieties in the book of Shafarevich (Chapter 2, Section 5.1, p. 124 of
 
 % formalisation-note
 
-The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib, the directory `Mathlib/RingTheory` contains
-`Polynomial/GaussLemma.lean` (by Aaron Anderson) and `Polynomial/IsIntegral.lean` (by Andrew Yang), on monic factors and
-polynomial rings; `DedekindDomain/IntegralClosure.lean` (by Kenji Nakagawa, Anne Baanen, and Filippo A. E. Nuccio) and
-`Discriminant.lean` (by Riccardo Brasca), on separable extensions; and `LocalProperties/IntegrallyClosed.lean` (by Yongle Hu).
-The file `Mathlib/Algebra/QuadraticAlgebra/Integral.lean` is by Xavier Roblot. The files by the Tau Ceti contributors are in the directory
-`TauCeti/RingTheory`, in particular `SerreCondition/Normal.lean`, with the criterion of Serre for Noetherian rings;
-`Japanese.lean` and `UniversallyJapanese.lean`, on the finiteness of integral closures; and `Conductor.lean`. The
-file `TauCeti/Algebra/Bialgebra/ComoduleAlgebra/IntegrallyClosed.lean` is on the normality of rings of invariants. The decomposition of
-a Noetherian normal ring into a product of normal domains and the criterion of Grauert and Remmert were not found in Mathlib or Tau Ceti at these
-commits.
+The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib, the directory `Mathlib/RingTheory`
+contains `Polynomial/GaussLemma.lean` (by Aaron Anderson) and `Polynomial/IsIntegral.lean` (by Andrew Yang), on monic factors and
+polynomial rings; `IntegralClosure/Algebra/Basic.lean` (by Kenny Lau), `IntegralClosure/IntegrallyClosed.lean` (by Anne Baanen),
+and `Localization/Integral.lean` (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and Anne Baanen), on integral
+closures; and `DedekindDomain/IntegralClosure.lean` (by Kenji Nakagawa, Anne Baanen, and Filippo A. E. Nuccio) and
+`Discriminant.lean` (by Riccardo Brasca), on separable extensions. The file `Mathlib/FieldTheory/PrimitiveElement.lean` is by
+Thomas Browning and Patrick Lutz, and `Mathlib/Algebra/QuadraticAlgebra/Integral.lean` is by Xavier Roblot.
+
+The files by the Tau Ceti contributors are mostly in the directory `TauCeti/RingTheory`, in particular
+`SerreCondition/Normal.lean`, with the criterion of Serre for Noetherian rings; `Japanese.lean` and `UniversallyJapanese.lean`, on
+the finiteness of integral closures; and `Conductor.lean` and `IntegralOrder/Basic.lean`, on the conductor. In
+`TauCeti/AlgebraicGeometry`, the files `IrreducibleOfConnectedDomainStalk.lean` and `Scheme/Normal.lean` are on normal schemes,
+and `TauCeti/Algebra/Bialgebra/ComoduleAlgebra/IntegrallyClosed.lean` is on the normality of rings of invariants. The
+decomposition of a Noetherian normal ring into a product of normal domains, the universal property of the normalisation, and the
+criterion of Grauert and Remmert were not found in Mathlib or Tau Ceti at these commits.

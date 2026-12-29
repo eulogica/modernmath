@@ -465,9 +465,10 @@ prime ideals have the same length follows the book of Greuel and Pfister, which 
 maximal chains in finite extensions (Lemma 3.3.14, pp. 228–229, and Theorem 3.5.1, pp. 235–236 of
 {cite}`GreuelPfister2008`). Matsumura proves the equality of dimension and transcendence degree
 without normalisation (Theorem 5.6, pp. 34–35 of {cite}`Matsumura1986`). Atiyah and Macdonald show
-with Hilbert functions that the local rings at all points of an irreducible variety over an
-algebraically closed field have the dimension that is defined by the transcendence degree (Theorem
-11.25, pp. 124–125 of {cite}`AtiyahMacdonald1969`).
+with the normalisation lemma, and with the dimension theorem for local rings, that the local rings
+at all points of an irreducible variety over an algebraically closed field have the dimension that
+is defined by the transcendence degree (Theorem 11.25, pp. 124–125 of
+{cite}`AtiyahMacdonald1969`).
 
 According to the book of Matsumura, Nagata found the first Noetherian ring that is not catenary in
 1956 (p. 31 of {cite}`Matsumura1986`). A Noetherian ring over which all finitely generated
@@ -491,12 +492,16 @@ of bounded rank is at the beginning of the book of Bruns and Vetter (Proposition
 % formalisation-note
 
 The formalisation links on this page point mostly to files by the Tau Ceti contributors in the directory `TauCeti/RingTheory`:
-`KrullDimension/FiniteType.lean`, `KrullDimension/Integral.lean`, and `KrullDimension/Equidimensional.lean`, on
-dimensions and heights; `Catenary.lean`, `UniversallyCatenary.lean`, and `CohenMacaulay/Catenary.lean`, on catenary
-rings; and `Spectrum/Prime/GenericFreeness.lean`. The file `TauCeti/AlgebraicGeometry/Fibers/TotalDimension.lean` is on the
-dimensions of the fibres of morphisms of schemes. Four links point to files of Mathlib in the directory `Mathlib/RingTheory`:
-`KrullDimension/Polynomial.lean` (by Jingting Wang, Sihan Su, Yi Song, and Christian Merten), `KrullDimension/Regular.lean`
-(by Nailin Guan and Yongle Hu), `Ideal/UFD.lean` (by Yongle Hu), and `MvPolynomial/DeterminantalIdeal.lean` (by Jiabai Wang).
-In both libraries the dimension of a ring is an element of $\mathbb{N}\cup\{\pm\infty\}$, and it is $-\infty$ for the zero ring. The statements
-on the components of tensor products of two integral domains and on the dimension of intersections, and the constancy of the dimension of the
-fibres on a nonempty open set, were not found in Mathlib or Tau Ceti at these commits.
+`FiniteType.lean`, `Integral.lean`, `Quotient.lean`, and `Equidimensional.lean` in `KrullDimension`, and `Ideal/Height.lean`, on
+dimensions and heights; `UniversallyCatenary.lean`, `Catenary.lean`, and `CohenMacaulay/Catenary.lean`, on catenary rings; and
+`Spectrum/Prime/GenericFreeness.lean`. The file `TauCeti/Order/Catenary.lean` is on catenary ordered sets,
+`TauCeti/Topology/KrullDimension/ClosedCover.lean` on the dimension of a space and of its irreducible components, and
+`TauCeti/AlgebraicGeometry/Fibers/TotalDimension.lean` on the dimensions of the fibres of morphisms of schemes.
+
+The links to Mathlib point to files in the directory `Mathlib/RingTheory`: `KrullDimension/Polynomial.lean` (by Jingting Wang,
+Sihan Su, Yi Song, and Christian Merten), `KrullDimension/Regular.lean` (by Nailin Guan and Yongle Hu), `Ideal/Height.lean` (by
+Wanyi He, Jiedong Jiang, Jingting Wang, Andrew Yang, and Shouxin Zhang), `Ideal/KrullsHeightTheorem.lean` (by the same authors and
+Christian Merten), `Ideal/UFD.lean` (by Yongle Hu), and `MvPolynomial/DeterminantalIdeal.lean` (by Jiabai Wang). In both libraries
+the dimension of a ring is an element of $\mathbb{N}\cup\{\pm\infty\}$, and it is $-\infty$ for the zero ring. The statements on
+the components of tensor products of two integral domains and on the dimension of intersections, and the constancy of the
+dimension of the fibres on a nonempty open set, were not found in Mathlib or Tau Ceti at these commits.

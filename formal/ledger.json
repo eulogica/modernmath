@@ -5778,6 +5778,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Algebra.HasGoingDown.of_flat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
+  "kind": "instance",
+  "line": 153,
+  "labels": [
+   "thm:dimension-of-the-closed-fibre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Algebra.HasGoingUp.of_isIntegral",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/HasGoingUp.lean",
@@ -6398,7 +6411,8 @@
   "line": 243,
   "labels": [
    "prop:discriminant-integral-closure",
-   "prop:discriminant-rules"
+   "prop:discriminant-rules",
+   "thm:finiteness-of-integral-closure-separable"
   ],
   "sha256": null,
   "group": 2,
@@ -6426,7 +6440,8 @@
   "line": 128,
   "labels": [
    "prop:discriminant-integral-closure",
-   "thm:discriminant-embeddings"
+   "thm:discriminant-embeddings",
+   "thm:finiteness-of-integral-closure-separable"
   ],
   "sha256": null,
   "group": 2,
@@ -7116,19 +7131,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "AlgebraicIndependent.iff_transcendental_adjoin_image",
-  "source": "mathlib",
-  "file": "Mathlib/RingTheory/AlgebraicIndependent/Transcendental.lean",
-  "kind": "theorem",
-  "line": 194,
-  "labels": [
-   "lem:algebraic-independence-criteria"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "AlgebraicIndependent.isTranscendenceBasis_of_trdeg_le_of_finite",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
@@ -7149,6 +7151,45 @@
   "line": 333,
   "labels": [
    "prop:algebraic-dependence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicIndependent.matroid_isBase_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "thm:existence-of-transcendence-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicIndependent.matroid_spanning_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "thm:existence-of-transcendence-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicIndependent.mono",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/Defs.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "lem:algebraic-independence-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -72320,6 +72361,8 @@
   "kind": "theorem",
   "line": 208,
   "labels": [
+   "cor:finitely-generated-extensions-of-perfect-fields",
+   "thm:finiteness-of-integral-closure-separable",
    "thm:primitive-element"
   ],
   "sha256": null,
@@ -73394,19 +73437,6 @@
   "line": 458,
   "labels": [
    "prop:freiman-no-wraparound"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "FinTrdeg",
-  "source": "mathlib",
-  "file": "Mathlib/FieldTheory/FinTrdeg.lean",
-  "kind": "class",
-  "line": 29,
-  "labels": [
-   "prop:finitely-generated-field-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -97164,6 +97194,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.eq_span_singleton_of_height_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Height.lean",
+  "kind": "lemma",
+  "line": 501,
+  "labels": [
+   "cor:dimension-of-hypersurfaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.eq_top_of_norm_lt_one",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
@@ -97400,13 +97443,54 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.height_eq_height_add_of_liesOver_of_hasGoingDown",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+  "kind": "lemma",
+  "line": 485,
+  "labels": [
+   "thm:dimension-of-the-closed-fibre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.height_le_card_of_mem_minimalPrimes_span_finset",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
   "kind": "lemma",
   "line": 237,
   "labels": [
+   "cor:heights-and-numbers-of-generators",
+   "prop:dimension-of-quotients-of-affine-domains",
    "thm:krull-height-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.height_le_height_add_encard_of_subset",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+  "kind": "lemma",
+  "line": 402,
+  "labels": [
+   "cor:heights-and-numbers-of-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.height_le_height_add_of_liesOver",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+  "kind": "lemma",
+  "line": 448,
+  "labels": [
+   "thm:dimension-of-the-closed-fibre"
   ],
   "sha256": null,
   "group": 2,
@@ -100532,6 +100616,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IntermediateField.algebraicIndependent_adjoin_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/AlgebraicClosure.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "lem:algebraic-independence-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IntermediateField.exists_algHom_of_adjoin_splits",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Extension.lean",
@@ -100630,6 +100727,19 @@
   "line": 260,
   "labels": [
    "thm:galois-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.isAlgebraic_adjoin_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/AlgebraicClosure.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:algebraic-dependence"
   ],
   "sha256": null,
   "group": 2,
@@ -100825,6 +100935,19 @@
   "line": 243,
   "labels": [
    "thm:linearly-disjoint-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.transcendental_adjoin_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/AlgebraicClosure.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "lem:algebraic-independence-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -107168,6 +107291,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsIntegrallyClosed.integralClosure_eq_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:normalisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsIntegrallyClosed.isIntegral_iff",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
@@ -107187,7 +107323,6 @@
   "kind": "theorem",
   "line": 69,
   "labels": [
-   "def:normal-ring",
    "prop:integrally-closed-domains"
   ],
   "sha256": null,
@@ -108208,6 +108343,19 @@
   "line": 31,
   "labels": [
    "def:local-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalRing.maximalIdeal_height_eq_ringKrullDim",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Height.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:dimension-of-the-closed-fibre"
   ],
   "sha256": null,
   "group": 2,
@@ -112178,6 +112326,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsRegularLocalRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RegularLocalRing/Defs.lean",
+  "kind": "class",
+  "line": 52,
+  "labels": [
+   "def:regular-local-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsRegularLocalRing.iff_finrank_cotangentSpace",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RegularLocalRing/Defs.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "def:regular-local-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsRelPrime",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Divisibility/Units.lean",
@@ -114212,6 +114386,19 @@
   "line": 172,
   "labels": [
    "def:transcendence-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsTranscendenceBasis.algebraMap_comp",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:transcendence-degree-of-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -133532,6 +133719,7 @@
   "kind": "lemma",
   "line": 772,
   "labels": [
+   "prop:algebraic-dependence",
    "thm:matroid-closure-properties"
   ],
   "sha256": null,
@@ -134120,6 +134308,7 @@
   "kind": "lemma",
   "line": 537,
   "labels": [
+   "prop:algebraic-dependence",
    "prop:matroid-finitary-circuits"
   ],
   "sha256": null,
@@ -134356,7 +134545,8 @@
   "kind": "theorem",
   "line": 963,
   "labels": [
-   "prop:matroid-spanning-sets"
+   "prop:matroid-spanning-sets",
+   "thm:existence-of-transcendence-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -159137,6 +159327,7 @@
   "kind": "lemma",
   "line": 174,
   "labels": [
+   "prop:dimension-of-modules",
    "prop:support-and-exact-sequences"
   ],
   "sha256": null,
@@ -159150,6 +159341,7 @@
   "kind": "theorem",
   "line": 249,
   "labels": [
+   "lem:quotients-of-finite-length",
    "prop:support-of-finitely-generated-modules"
   ],
   "sha256": null,
@@ -161829,6 +162021,7 @@
   "line": 121,
   "labels": [
    "cor:dimension-of-polynomial-and-power-series-rings",
+   "prop:hilbert-series-of-complete-intersections",
    "thm:dimension-and-transcendence-degree"
   ],
   "sha256": null,
@@ -249497,6 +249690,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_adjoin_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/SeparablyGenerated.lean",
+  "kind": "lemma",
+  "line": 265,
+  "labels": [
+   "thm:existence-of-separating-transcendence-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_essFiniteType",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/SeparablyGenerated.lean",
@@ -249516,6 +249722,7 @@
   "kind": "lemma",
   "line": 312,
   "labels": [
+   "cor:finitely-generated-extensions-of-perfect-fields",
    "thm:existence-of-separating-transcendence-bases"
   ],
   "sha256": null,
@@ -250919,6 +251126,19 @@
   "labels": [
    "cor:zariski-lemma",
    "thm:nullstellensatz-jacobson-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finite_of_isTranscendenceBasis",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/FinTrdeg.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:finitely-generated-field-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -254071,7 +254291,8 @@
   "line": 223,
   "labels": [
    "cor:integral-closure-is-a-ring",
-   "def:integral-element"
+   "def:integral-element",
+   "def:normalisation-and-conductor"
   ],
   "sha256": null,
   "group": 2,
@@ -254085,6 +254306,34 @@
   "line": 234,
   "labels": [
    "thm:dedekind-integral-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integralClosure.isFractionRing_of_finite_extension",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Integral.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "prop:normalisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integralClosure.isIntegrallyClosedOfFiniteExtension",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:normalisation",
+   "thm:finiteness-of-integral-closure-separable",
+   "thm:finiteness-of-normalisation"
   ],
   "sha256": null,
   "group": 2,
@@ -256969,6 +257218,19 @@
   "line": 220,
   "labels": [
    "prop:integral-quotients-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIntegral_of_smul_mem_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:grauert-remmert-criterion"
   ],
   "sha256": null,
   "group": 2,
@@ -271089,6 +271351,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "trdeg_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/AlgebraicIndependent/Transcendental.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:transcendence-degree-in-towers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "trdeg_le_of_surjective",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/AlgebraicIndependent/Basic.lean",
@@ -271096,6 +271371,19 @@
   "line": 354,
   "labels": [
    "prop:transcendence-degree-of-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trdeg_lt_aleph0",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/FinTrdeg.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:finitely-generated-field-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -272899,19 +273187,6 @@
   "line": 117,
   "labels": [
    "prop:fields-with-only-trivial-valuations"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Algebra.Presentation.dimension_le_height_of_isMaximal",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/KrullDimension/Presentation.lean",
-  "kind": "theorem",
-  "line": 59,
-  "labels": [
-   "prop:dimension-of-quotients-of-affine-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -286422,6 +286697,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.exists_mem_minimalPrimes_height_map_quotientMk_eq",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Quotient.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "prop:dimension-of-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.extendedReesAlgebra",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/ReesAlgebra/Extended.lean",
@@ -286467,20 +286755,11 @@
   "kind": "theorem",
   "line": 527,
   "labels": [
-   "cor:height-in-finitely-generated-domains"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Ideal.height_eq_height_add_height_map_quotientMk_of_hasGoingDown",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/KrullDimension/Fiber.lean",
-  "kind": "theorem",
-  "line": 248,
-  "labels": [
-   "thm:dimension-of-the-closed-fibre"
+   "cor:dimension-of-hypersurfaces",
+   "cor:finitely-generated-algebras-are-catenary",
+   "cor:height-in-finitely-generated-domains",
+   "prop:dimension-of-localisations",
+   "prop:dimension-of-quotients-of-affine-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -286513,13 +286792,14 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "Ideal.height_le_height_add_height_map_quotientMk",
+  "decl": "Ideal.height_eq_one_of_mem_minimalPrimes_span_singleton",
   "source": "tauceti",
-  "file": "TauCeti/RingTheory/KrullDimension/Fiber.lean",
+  "file": "TauCeti/RingTheory/Ideal/Height.lean",
   "kind": "theorem",
-  "line": 204,
+  "line": 123,
   "labels": [
-   "thm:dimension-of-the-closed-fibre"
+   "cor:dimension-of-hypersurfaces",
+   "prop:dimension-of-quotients-of-affine-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -286533,6 +286813,19 @@
   "line": 85,
   "labels": [
    "prop:heights-in-integral-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ideal.height_map_quotientMk_le",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Quotient.lean",
+  "kind": "theorem",
+  "line": 390,
+  "labels": [
+   "prop:dimension-of-localisations"
   ],
   "sha256": null,
   "group": 2,
@@ -286637,7 +286930,8 @@
   "kind": "instance",
   "line": 237,
   "labels": [
-   "lem:noetherian-power-series-rings"
+   "lem:noetherian-power-series-rings",
+   "prop:dimension-of-the-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -286775,6 +287069,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.ringKrullDim_quotient_eq_toNat_trdeg_residueField",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/FiniteType.lean",
+  "kind": "theorem",
+  "line": 553,
+  "labels": [
+   "cor:finitely-generated-algebras-are-catenary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.ringKrullDim_quotient_tensorProduct_of_mem_minimalPrimes",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/KrullDimension/Equidimensional.lean",
@@ -286808,6 +287115,19 @@
   "line": 62,
   "labels": [
    "prop:subtractive-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ideal.topologicalKrullDim_zeroLocus",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Quotient.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "cor:finitely-generated-algebras-are-catenary"
   ],
   "sha256": null,
   "group": 2,
@@ -288140,6 +288460,7 @@
   "kind": "theorem",
   "line": 82,
   "labels": [
+   "cor:intersection-over-height-one-primes",
    "thm:normality-and-height-one-primes"
   ],
   "sha256": null,
@@ -298239,6 +298560,7 @@
   "line": 33,
   "labels": [
    "lem:quotients-of-finite-length",
+   "thm:dimension-theorem",
    "thm:finite-length-and-support"
   ],
   "sha256": null,
@@ -298324,13 +298646,27 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.ringKrullDim_quotient_le_supportDim_of_mem_support",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Module.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:dimension-of-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.supportDim_le_supportDim_quotient_add_length",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/KrullDimension/Regular.lean",
   "kind": "theorem",
   "line": 142,
   "labels": [
-   "prop:quotients-by-elements-of-the-maximal-ideal"
+   "prop:quotients-by-elements-of-the-maximal-ideal",
+   "thm:dimension-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -298540,6 +298876,19 @@
   "line": 100,
   "labels": [
    "prop:polarisation-over-commutative-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MvPolynomial.height_eq_natCard_of_isMaximal",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/FiniteType.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "prop:multiplicity-of-hypersurfaces"
   ],
   "sha256": null,
   "group": 2,
@@ -301072,6 +301421,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.exists_int_eval_hilbertPoly_map_intCast",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/HilbertPoly.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:hilbert-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.exists_isRoot_addVal_eval_eq",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean",
@@ -301080,6 +301442,19 @@
   "labels": [
    "thm:hensel-lemma",
    "thm:henselian-valued-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.exists_map_eq_factorial_nsmul_hilbertPoly",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/HilbertPoly.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "thm:hilbert-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -301471,6 +301846,19 @@
   "line": 133,
   "labels": [
    "prop:rank-of-locally-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PrimeSpectrum.krullDim_Icc",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Catenary.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "cor:finitely-generated-algebras-are-catenary"
   ],
   "sha256": null,
   "group": 2,
@@ -302857,6 +303245,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "RingHom.injective_iff_ringKrullDim_le_of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Basic.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:transcendence-degree-of-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "RingHom.isEquiv_comap_valuation_iff_isNontrivial",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Valuation/ValuativeRel/Henselian.lean",
@@ -302916,6 +303317,32 @@
   "line": 85,
   "labels": [
    "thm:automatic-continuity-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RingTheory.Sequence.IsRegular.isSecant",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:quotients-by-elements-of-the-maximal-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RingTheory.Sequence.IsWeaklyRegular.associatedGradedEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Regular/AssociatedGraded.lean",
+  "kind": "def",
+  "line": 194,
+  "labels": [
+   "prop:multiplicity-of-hypersurfaces"
   ],
   "sha256": null,
   "group": 2,
@@ -307514,6 +307941,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subring.isIntegrallyClosedIn_comap",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "instance",
+  "line": 267,
+  "labels": [
+   "prop:subrings-of-normal-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subring.le_conductor_iff",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Conductor.lean",
@@ -308574,6 +309014,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Algebra.conductor_eq_map",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Conductor.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:conductor-and-normal-locus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.conductor_eq_top_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Conductor.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:conductor-and-normal-locus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Algebra.deg_sq",
   "source": "tauceti",
   "file": "TauCeti/Algebra/CentralSimple/Degree.lean",
@@ -308608,6 +309074,19 @@
   "line": 323,
   "labels": [
    "thm:maximal-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Algebra.mem_conductor_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Conductor.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "def:normalisation-and-conductor"
   ],
   "sha256": null,
   "group": 2,
@@ -308706,6 +309185,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.AlgebraicGeometry.existsUnique_mem_irreducibleComponents_of_unique_minimalPrime_stalk",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/IrreducibleOfConnectedDomainStalk.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "prop:normal-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AlgebraicGeometry.isNormalScheme_Spec_iff",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/Scheme/Normal.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "def:normal-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.AlgebraicGeometry.isNormalScheme_Spec_iff_forall_localization",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicGeometry/Scheme/Normal.lean",
@@ -308713,6 +309218,19 @@
   "line": 162,
   "labels": [
    "def:normal-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AlgebraicGeometry.isOpen_of_mem_irreducibleComponents_of_unique_minimalPrime_stalk",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicGeometry/IrreducibleOfConnectedDomainStalk.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "prop:normal-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -311350,7 +311868,8 @@
   "kind": "theorem",
   "line": 159,
   "labels": [
-   "ex:integral-extensions"
+   "ex:integral-extensions",
+   "ex:normalisation-of-curves-and-surfaces"
   ],
   "sha256": null,
   "group": 2,
@@ -311376,7 +311895,8 @@
   "kind": "theorem",
   "line": 121,
   "labels": [
-   "ex:integral-extensions"
+   "ex:integral-extensions",
+   "ex:normalisation-of-curves-and-surfaces"
   ],
   "sha256": null,
   "group": 2,
@@ -318509,6 +319029,7 @@
   "kind": "theorem",
   "line": 115,
   "labels": [
+   "ex:hilbert-functions-that-are-not-polynomials",
    "prop:hilbert-series-of-complete-intersections"
   ],
   "sha256": null,
@@ -318581,6 +319102,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.GradedModule.eq_add_of_exact_of_eventually_eval_length",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Length.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:properties-of-the-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.GradedModule.exists_hilbertSeries_mul_one_sub_X_pow",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Module/GradedModule/HilbertSerre.lean",
@@ -318613,6 +319147,7 @@
   "kind": "theorem",
   "line": 92,
   "labels": [
+   "def:hilbert-function",
    "thm:noetherian-graded-rings"
   ],
   "sha256": null,
@@ -318626,7 +319161,6 @@
   "kind": "theorem",
   "line": 482,
   "labels": [
-   "def:hilbert-function",
    "thm:hilbert-polynomial",
    "thm:hilbert-serre"
   ],
@@ -318655,6 +319189,32 @@
   "line": 588,
   "labels": [
    "thm:hilbert-serre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GradedModule.length_piece_eq_add_of_exact",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Length.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:hilbert-functions-and-exact-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GradedModule.length_piece_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Finite.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "def:hilbert-function"
   ],
   "sha256": null,
   "group": 2,
@@ -320485,6 +321045,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IntegralOrder.IsOrder.colon_integralClosure_ne_bot",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/IntegralOrder/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:conductor-and-normal-locus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.InteriorTensor.innerForm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/CStarAlgebra/Module/InteriorTensor/Form.lean",
@@ -320766,6 +321339,19 @@
   "labels": [
    "lem:graded-nakayama",
    "prop:homogeneous-submodules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.InternalGrading.length_ker_piece_add_length_piece_add",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/GradedModule/Length.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:hilbert-functions-and-exact-sequences"
   ],
   "sha256": null,
   "group": 2,
@@ -321424,6 +322010,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFractionRing.isSeparablyGenerated_polynomial",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Separable/FractionRing/Polynomial.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:transcendence-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsFractionRing.isTranscendenceBasis_algebraMap_X",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Separable/FractionRing/Polynomial.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "ex:transcendence-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsFunctionField.ratFunc",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
@@ -321626,6 +322238,7 @@
   "kind": "theorem",
   "line": 47,
   "labels": [
+   "prop:normality-of-polynomial-rings",
    "prop:subrings-of-normal-domains"
   ],
   "sha256": null,
@@ -322426,6 +323039,59 @@
   "line": 471,
   "labels": [
    "thm:riemannian-manifold-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsSecant",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
+  "kind": "structure",
+  "line": 107,
+  "labels": [
+   "def:system-of-parameters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsSecant.exists_append",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "def:system-of-parameters",
+   "prop:quotients-by-elements-of-the-maximal-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsSecant.length_le_supportDim",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:quotients-by-elements-of-the-maximal-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsSecant.supportDim_add_length_eq",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:dimension-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -324735,7 +325401,8 @@
   "kind": "theorem",
   "line": 71,
   "labels": [
-   "cor:dimension-of-polynomial-and-power-series-rings"
+   "cor:dimension-of-polynomial-and-power-series-rings",
+   "prop:multiplicity-of-hypersurfaces"
   ],
   "sha256": null,
   "group": 2,
@@ -325886,6 +326553,19 @@
   "line": 59,
   "labels": [
    "def:catenary-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Order.IsCatenary.krullDim_Icc_eq_length",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Catenary.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "cor:finitely-generated-algebras-are-catenary"
   ],
   "sha256": null,
   "group": 2,
@@ -332766,19 +333446,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.Ring.IsN1.exists_isIntegrallyClosed_localization_away",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/Japanese.lean",
-  "kind": "theorem",
-  "line": 517,
-  "labels": [
-   "prop:conductor-and-normal-locus"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.Ring.IsUniversallyJapanese.isJapanese",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/UniversallyJapanese.lean",
@@ -334907,6 +335574,19 @@
   "labels": [
    "cor:clifford-algebra-hyperbolic-ring",
    "thm:clifford-algebra-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SplitAlgebra.comap_map_eq_self",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/SplitAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:subrings-of-normal-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -342384,6 +343064,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.algebraicIndependent_iff_forall_transcendental_adjoin",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/IntermediateField/Adjoin/AlgebraicIndependent.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "lem:algebraic-independence-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.amenable_iff_exists_boundedContinuousFunction_mean",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Amenable/Discrete.lean",
@@ -342860,6 +343553,32 @@
   "line": 628,
   "labels": [
    "prop:rules-for-tensor-products-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.binomialPolynomialBasis",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Binomial/Basis.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "lem:numerical-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.binomialPolynomialBasis_apply",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Binomial/Basis.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "lem:numerical-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -346635,6 +347354,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_isSecant_supportDim_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:dimension-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_isSliceChart_inter_of_span_tangentConeAt_sup_eq_top",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/TransverseIntersection.lean",
@@ -347676,6 +348408,7 @@
   "kind": "theorem",
   "line": 170,
   "labels": [
+   "cor:finitely-generated-algebras-are-catenary",
    "prop:dimension-and-algebraic-independence",
    "thm:dimension-and-transcendence-degree"
   ],
@@ -347840,6 +348573,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.finrank_homogeneousSubmodule_eq_multichoose",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/Finrank.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:hilbert-series-of-complete-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.finrank_iSup_eq_sum_finrank_of_iSupIndep",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Dimension/DirectSum.lean",
@@ -347847,6 +348593,19 @@
   "line": 72,
   "labels": [
    "prop:rank-of-submodules-and-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finrank_map_weightedHomogeneousSubmodule_toricIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/MvPolynomial/ToricIdeal/HilbertFunction.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "ex:veronese-and-segre-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -350657,19 +351416,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.isAlgebraic_of_trdeg_le",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
-  "kind": "theorem",
-  "line": 96,
-  "labels": [
-   "thm:transcendence-degree-in-towers"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Cohomology.lean",
@@ -351587,6 +352333,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isIntegrallyClosed_of_satisfiesSerreR_one_of_satisfiesSerreS_two",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/SerreCondition/Normal.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:normality-and-height-one-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isIrreducible_blockRepresentation",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
@@ -352378,6 +353137,20 @@
   "line": 343,
   "labels": [
    "thm:submersion-local-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSecant_iff_supportDim_add_length_eq",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/Secant.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "def:system-of-parameters",
+   "prop:quotients-by-elements-of-the-maximal-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -353306,6 +354079,19 @@
   "line": 482,
   "labels": [
    "thm:mean-value-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.leadingCoeff_ringChoose_X",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Binomial/Basis.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "lem:numerical-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -357367,20 +358153,8 @@
   "labels": [
    "cor:integral-chains",
    "prop:heights-in-integral-extensions",
-   "prop:normalisation"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.ringKrullDim_eq_ringKrullDim_add_ringKrullDim_quotient_map_maximalIdeal",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/KrullDimension/Fiber.lean",
-  "kind": "theorem",
-  "line": 383,
-  "labels": [
-   "thm:dimension-of-the-closed-fibre"
+   "prop:normalisation",
+   "thm:finiteness-of-normalisation"
   ],
   "sha256": null,
   "group": 2,
@@ -357393,20 +358167,9 @@
   "kind": "theorem",
   "line": 251,
   "labels": [
-   "thm:dimension-and-transcendence-degree"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.ringKrullDim_le_ringKrullDim_add_ringKrullDim_quotient_map_maximalIdeal",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/KrullDimension/Fiber.lean",
-  "kind": "theorem",
-  "line": 352,
-  "labels": [
-   "thm:dimension-of-the-closed-fibre"
+   "prop:transcendence-degree-of-domains",
+   "thm:dimension-and-transcendence-degree",
+   "thm:dimension-of-the-general-fibre"
   ],
   "sha256": null,
   "group": 2,
@@ -359618,6 +360381,33 @@
   "line": 42,
   "labels": [
    "prop:weak-infinite-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.topologicalKrullDim_eq_iSup_irreducibleComponents",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/KrullDimension/ClosedCover.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "cor:finitely-generated-algebras-are-catenary",
+   "prop:dimension-of-localisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.topologicalKrullDim_inter_eq_of_finiteType",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/KrullDimension/FiniteType.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "prop:dimension-of-localisations"
   ],
   "sha256": null,
   "group": 2,

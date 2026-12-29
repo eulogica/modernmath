@@ -134,7 +134,7 @@ In particular $h_{M/xM}(t)=(1-t^d)h_M(t)$ if the multiplication by $x$ is inject
 \end{proposition}
 
 \begin{proof}
-\uses{prop:additivity-of-length, prop:homogeneous-submodules, cor:noetherian-permanence}
+\uses{prop:additivity-of-length, prop:homogeneous-submodules, prop:chain-conditions}
 (1) For every $n$ the sequence of the components of degree $n$ is an exact sequence of $S_0$-modules of finite length. So the claim is
 Proposition~\ref{prop:additivity-of-length}(2).
 
@@ -245,7 +245,8 @@ by Proposition~\ref{prop:hilbert-functions-and-exact-sequences}(3). Hence $\delt
 
 \begin{theorem}[Hilbert polynomial]\label{thm:hilbert-polynomial}
 \uses{def:hilbert-function, def:dimension-of-a-module, lem:numerical-polynomials}
-\origin{\cite[Section~IV, pp.~509--512 and~520]{Hilbert1890}}
+\origin{\cite[Section~IV, pp.~509--512 and~520]{Hilbert1890} (for quotients of polynomial rings over a field by homogeneous ideals; the degree
+in (3) only for the ideals of algebraic sets, with an indication of the proof)}
 \source{\cite[Corollary to Theorem~13.2, p.~95]{Matsumura1986}; \cite[Corollary~11.2, p.~117]{AtiyahMacdonald1969}; \cite[Corollary~5.1.5,
 p.~317, and Theorem~5.3.7, p.~326]{GreuelPfister2008}; \cite[Theorem~I.7.5, pp.~51--52]{Hartshorne1977}}
 Let $S$ be standard graded, and let $M\neq0$ have the dimension $d$.
@@ -527,9 +528,10 @@ the quotient ring. He proved that it is a polynomial in $R$ of degree less than 
 the characteristic function of the ideal \cite[Section~IV, pp.~509--511]{Hilbert1890}. His proof uses his theorem that the chain of the systems
 of linear equations for the relations between the generators, the relations between these relations, and so on, is finite. He showed that the
 polynomial has integral values at all integers and wrote it as a combination of the polynomials $\binom{R}{i}$ with integral coefficients
-\cite[pp.~511--512]{Hilbert1890}. He also stated that the degree of the polynomial is the dimension of the algebraic set of the common zeros, and
-that its last coefficient is the order of this set \cite[p.~520]{Hilbert1890}. One of his examples is the twisted cubic, with the polynomial
-$1+3R$ \cite[p.~519]{Hilbert1890}. In an article of 1951, announced in 1947, Samuel extended the theorem to homogeneous ideals in polynomial
+\cite[pp.~511--512]{Hilbert1890}. For the ideal of all forms that vanish on a given algebraic set in a projective space he also stated that the
+degree of the polynomial is the dimension of the set, and that its last coefficient is the order of the set; he only indicated the proof, by
+induction on the number of variables \cite[p.~520]{Hilbert1890}. One of his examples is the twisted cubic, with the polynomial $1+3R$
+\cite[p.~519]{Hilbert1890}. In an article of 1951, announced in 1947, Samuel extended the theorem to homogeneous ideals in polynomial
 rings over Artinian rings, with the length in place of the dimension of vector spaces \cite[Chapitre~I, Théorème~8, pp.~173--174, and
 Bibliographie, p.~204]{Samuel1951Multiplicite}.
 
@@ -542,13 +544,19 @@ pp.~319--322]{GreuelPfister2008}. Matsumura uses Hilbert functions of associated
 
 % formalisation-note
 
-The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib,
-\nolinkurl{Mathlib/RingTheory/Polynomial/HilbertPoly.lean} (by Fangming Li and Jujian Zhang) defines the polynomial that gives the coefficients
-of $p/(1-t)^d$, and \nolinkurl{Mathlib/RingTheory/KrullDimension/Module.lean} (by Nailin Guan) contains the dimension of modules. The files by
-the Tau Ceti contributors are \nolinkurl{TauCeti/Algebra/Module/GradedModule/HilbertSerre.lean}, with the theorem of Hilbert and Serre for
-modules over standard graded algebras over an Artinian ring; \nolinkurl{HilbertSeries.lean} and the directory \nolinkurl{HilbertSeries} in
-\nolinkurl{TauCeti/RingTheory/GradedAlgebra}, on polynomial rings and regular sequences;
-\nolinkurl{TauCeti/RingTheory/MvPolynomial/Groebner/Homogeneous.lean}, on initial ideals;
-\nolinkurl{TauCeti/RingTheory/MvPolynomial/ToricIdeal/HilbertSeries.lean}, on algebras of monoids; and
-\nolinkurl{TauCeti/RingTheory/NoetherNormalization.lean}, on finite extensions of polynomial rings in linear forms. The equality of the pole
-order and the dimension, and the degree of a graded module, were not found in Mathlib or Tau Ceti at these commits.
+The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib, \nolinkurl{Mathlib/RingTheory/Polynomial/HilbertPoly.lean}
+(by Fangming Li and Jujian Zhang) defines the polynomial that gives the coefficients of $p/(1-t)^d$. The files \nolinkurl{KrullDimension/Module.lean}
+(by Nailin Guan) and \nolinkurl{Support.lean} (by Andrew Yang) in \nolinkurl{Mathlib/RingTheory} contain the dimension and the support of modules,
+\nolinkurl{KrullDimension/Polynomial.lean} (by Jingting Wang, Sihan Su, Yi Song, and Christian Merten) the dimension of polynomial rings, and
+\nolinkurl{Ideal/AssociatedPrime/Finiteness.lean} (by Jinzhao Pan) the filtrations of modules with quotients $A/\mathfrak{p}$. The file
+\nolinkurl{Mathlib/Algebra/Group/ForwardDiff.lean} (by Giulio Caflisch, David Loeffler, Yu Shao, Weijie Jiang, and BeiBei Xiong) is on differences of
+functions.
+
+The files by the Tau Ceti contributors are \nolinkurl{HilbertSerre.lean}, with the theorem of Hilbert and Serre for modules over standard graded
+algebras over an Artinian ring, \nolinkurl{Finite.lean}, and \nolinkurl{Length.lean} in \nolinkurl{TauCeti/Algebra/Module/GradedModule};
+\nolinkurl{HilbertSeries.lean} and the directory \nolinkurl{HilbertSeries} in \nolinkurl{TauCeti/RingTheory/GradedAlgebra}, on polynomial rings and
+regular sequences; in \nolinkurl{TauCeti/RingTheory/MvPolynomial} the file \nolinkurl{Finrank.lean}, on forms of a given degree, the file
+\nolinkurl{Groebner/Homogeneous.lean}, on initial ideals, and the directory \nolinkurl{ToricIdeal}, on algebras of monoids;
+\nolinkurl{Binomial/Basis.lean} and \nolinkurl{HilbertPoly.lean} in \nolinkurl{TauCeti/RingTheory/Polynomial}; and
+\nolinkurl{TauCeti/RingTheory/NoetherNormalization.lean}, on finite extensions of polynomial rings in linear forms. The equality of the pole order and
+the dimension, and the degree of a graded module, were not found in Mathlib or Tau Ceti at these commits.

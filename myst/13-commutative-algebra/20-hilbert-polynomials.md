@@ -501,10 +501,11 @@ sufficiently large $R$, and he called this polynomial the characteristic functio
 systems of linear equations for the relations between the generators, the relations between these
 relations, and so on, is finite. He showed that the polynomial has integral values at all integers
 and wrote it as a combination of the polynomials $\binom{R}{i}$ with integral coefficients (pp.
-511–512 of {cite}`Hilbert1890`). He also stated that the degree of the polynomial is the dimension
-of the algebraic set of the common zeros, and that its last coefficient is the order of this set
-(p. 520 of {cite}`Hilbert1890`). One of his examples is the twisted cubic, with the polynomial
-$1+3R$ (p. 519 of {cite}`Hilbert1890`). In an article of 1951, announced in 1947, Samuel extended
+511–512 of {cite}`Hilbert1890`). For the ideal of all forms that vanish on a given algebraic set
+in a projective space he also stated that the degree of the polynomial is the dimension of the
+set, and that its last coefficient is the order of the set; he only indicated the proof, by
+induction on the number of variables (p. 520 of {cite}`Hilbert1890`). One of his examples is the
+twisted cubic, with the polynomial $1+3R$ (p. 519 of {cite}`Hilbert1890`). In an article of 1951, announced in 1947, Samuel extended
 the theorem to homogeneous ideals in polynomial rings over Artinian rings, with the length in
 place of the dimension of vector spaces (Chapitre I, Théorème 8, pp. 173–174, and Bibliographie,
 p. 204 of {cite}`Samuel1951Multiplicite`).
@@ -522,12 +523,18 @@ the subject of [](#sec-dimension-of-noetherian-local-rings).
 % formalisation-note
 
 The formalisation links on this page point to files of Mathlib and Tau Ceti. In Mathlib,
-`Mathlib/RingTheory/Polynomial/HilbertPoly.lean` (by Fangming Li and Jujian Zhang) defines the polynomial that gives the coefficients
-of $p/(1-t)^d$, and `Mathlib/RingTheory/KrullDimension/Module.lean` (by Nailin Guan) contains the dimension of modules. The files by
-the Tau Ceti contributors are `TauCeti/Algebra/Module/GradedModule/HilbertSerre.lean`, with the theorem of Hilbert and Serre for
-modules over standard graded algebras over an Artinian ring; `HilbertSeries.lean` and the directory `HilbertSeries` in
-`TauCeti/RingTheory/GradedAlgebra`, on polynomial rings and regular sequences;
-`TauCeti/RingTheory/MvPolynomial/Groebner/Homogeneous.lean`, on initial ideals;
-`TauCeti/RingTheory/MvPolynomial/ToricIdeal/HilbertSeries.lean`, on algebras of monoids; and
-`TauCeti/RingTheory/NoetherNormalization.lean`, on finite extensions of polynomial rings in linear forms. The equality of the pole
-order and the dimension, and the degree of a graded module, were not found in Mathlib or Tau Ceti at these commits.
+`Mathlib/RingTheory/Polynomial/HilbertPoly.lean` (by Fangming Li and Jujian Zhang) defines the polynomial that gives the
+coefficients of $p/(1-t)^d$. The files `KrullDimension/Module.lean` (by Nailin Guan) and `Support.lean` (by Andrew Yang) in
+`Mathlib/RingTheory` contain the dimension and the support of modules, `KrullDimension/Polynomial.lean` (by Jingting Wang, Sihan
+Su, Yi Song, and Christian Merten) the dimension of polynomial rings, and `Ideal/AssociatedPrime/Finiteness.lean` (by Jinzhao Pan)
+the filtrations of modules with quotients $A/\mathfrak{p}$. The file `Mathlib/Algebra/Group/ForwardDiff.lean` (by Giulio Caflisch,
+David Loeffler, Yu Shao, Weijie Jiang, and BeiBei Xiong) is on differences of functions.
+
+The files by the Tau Ceti contributors are `HilbertSerre.lean`, with the theorem of Hilbert and Serre for modules over standard
+graded algebras over an Artinian ring, `Finite.lean`, and `Length.lean` in `TauCeti/Algebra/Module/GradedModule`;
+`HilbertSeries.lean` and the directory `HilbertSeries` in `TauCeti/RingTheory/GradedAlgebra`, on polynomial rings and regular
+sequences; in `TauCeti/RingTheory/MvPolynomial` the file `Finrank.lean`, on forms of a given degree, the file
+`Groebner/Homogeneous.lean`, on initial ideals, and the directory `ToricIdeal`, on algebras of monoids; `Binomial/Basis.lean` and
+`HilbertPoly.lean` in `TauCeti/RingTheory/Polynomial`; and `TauCeti/RingTheory/NoetherNormalization.lean`, on finite extensions of
+polynomial rings in linear forms. The equality of the pole order and the dimension, and the degree of a graded module, were not
+found in Mathlib or Tau Ceti at these commits.

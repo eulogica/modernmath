@@ -25,7 +25,7 @@ indeterminates, $K[X_i:i\in I]$ is the polynomial ring; each of its elements con
 
 \begin{definition}[Algebraic independence]\label{def:algebraically-independent-elements}
 \uses{def:algebraic-element}
-\source{\cite[Section~8.12, pp.~514--515]{Jacobson1989}; \cite[Definition~VI.1.1, p.~311]{Hungerford1980}}
+\source{\cite[Section~8.12, pp.~514--516]{Jacobson1989}; \cite[Definition~VI.1.1, p.~311, and p.~314]{Hungerford1980}}
 Let $A\neq0$ be an algebra over a field $K$. A family $(x_i)_{i\in I}$ of elements of $A$ is \emph{algebraically independent} over $K$ if the
 homomorphism of $K$-algebras
 \[
@@ -313,6 +313,8 @@ because the empty set is its only transcendence basis.
 
 \begin{theorem}[Existence of separating transcendence bases]\label{thm:existence-of-separating-transcendence-bases}
 \uses{def:separating-transcendence-basis, def:separable-extension}
+\origin{\cite[Theorem~10, p.~379, and Theorem~16, p.~385]{MacLane1939} (item (b), without the choice of the basis among the given generators);
+\cite[Theorem~1, p.~372]{MacLane1939} (item (a) in prime characteristic, credited there to two works of 1938)}
 \source{\cite[Theorem~8.39, (3) to~(1), pp.~528--529, and Corollary, p.~529]{Jacobson1989}; \cite[Theorem~26.2 and the remark after it,
 pp.~199--200]{Matsumura1986}}
 Let $L=K(x_1,\dots,x_n)$ be a finitely generated extension of a field $K$. Suppose that one of the following holds.
@@ -417,10 +419,12 @@ Steinitz also proved that every field between $K$ and a simple transcendental ex
 transcendental extension of $K$. He called this the theorem of Lüroth, and he left open whether the same holds for purely transcendental
 extensions of higher transcendence degree \cite[\S~24, pp.~302--303]{Steinitz1910}. This theorem is not proved here.
 
-Jacobson attributes the criterion with $p$th powers for the existence of separating transcendence bases to Mac Lane, and the consequence for
-perfect fields to F. K. Schmidt, as an earlier result \cite[Section~8.15, p.~529]{Jacobson1989}. In the paper of Mac Lane of 1939 the condition
-(b) of Theorem~\ref{thm:existence-of-separating-transcendence-bases} is shown to be equivalent to the property that every finitely generated
-intermediate field has a separating transcendence basis \cite[Theorem~10, p.~379, and Theorem~16, p.~385]{MacLane1939}. An extension with this
+Jacobson attributes the criterion with $p$th powers for the existence of separating transcendence bases to Mac Lane \cite[Section~8.15,
+p.~529]{Jacobson1989}. In the paper of Mac Lane of 1939 the condition (b) of Theorem~\ref{thm:existence-of-separating-transcendence-bases} is
+shown to be equivalent to the property that every finitely generated intermediate field has a separating transcendence basis
+\cite[Theorem~10, p.~379, and Theorem~16, p.~385]{MacLane1939}. According to Mac Lane, the earliest result on such bases is that of F. K. Schmidt
+for function fields of one variable over a perfect field, and the case of all finitely generated extensions of a perfect field was obtained
+independently by van der Waerden and by Albert and Mac Lane, in works of 1938 \cite[Theorem~1, p.~372, and p.~373]{MacLane1939}. An extension with this
 property is called separable, also if it is not algebraic \cite[Definition~8.4, p.~529]{Jacobson1989}. For finitely generated extensions
 Matsumura characterises it by tensor products \cite[Theorem~26.2, p.~199]{Matsumura1986}. Linear disjointness is treated on
 Page~\ref{sec:linearly-disjoint-submodules}.
@@ -432,14 +436,19 @@ Stacks Project proves directly that the algebraic closure of $K$ in a finitely g
 
 % formalisation-note
 
-The formalisation links on this page point to files of Mathlib: \nolinkurl{Defs.lean}, \nolinkurl{Basic.lean}, \nolinkurl{Transcendental.lean}, and
-\nolinkurl{TranscendenceBasis.lean} (by Chris Hughes) in the directory \nolinkurl{Mathlib/RingTheory/AlgebraicIndependent};
-\nolinkurl{Mathlib/FieldTheory/IntermediateField/Adjoin/Algebra.lean} (by Thomas Browning and Patrick Lutz) and
-\nolinkurl{Mathlib/FieldTheory/FinTrdeg.lean} (by Aaron Liu), on finitely generated extensions; and
-\nolinkurl{Mathlib/FieldTheory/SeparablyGenerated.lean} (by Andrew Yang, Christian Merten, and Junyan Xu) and
-\nolinkurl{Mathlib/FieldTheory/TranscendentalSeparable.lean} (by Nailin Guan), on separating transcendence bases. Two links point to
-\nolinkurl{TauCeti/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean} and \nolinkurl{TauCeti/FieldTheory/AlgebraicClosure.lean}, by the
-Tau Ceti contributors. Mathlib works with families in a commutative algebra over a commutative ring, and most of its theorems need that the
-algebra has no zero divisors. Its transcendence degree is the supremum of the cardinalities of the algebraically independent subsets. The
-statement that every intermediate field of a finitely generated extension is finitely generated, and the description of finitely generated
-extensions of a perfect field by one equation, were not found in Mathlib or Tau Ceti at these commits.
+The formalisation links on this page point mostly to files of Mathlib: \nolinkurl{Defs.lean}, \nolinkurl{Basic.lean}, \nolinkurl{Transcendental.lean},
+and \nolinkurl{TranscendenceBasis.lean} (by Chris Hughes) and \nolinkurl{AlgebraicClosure.lean} (by Junyan Xu) in the directory
+\nolinkurl{Mathlib/RingTheory/AlgebraicIndependent}; \nolinkurl{Circuit.lean} and \nolinkurl{Closure.lean} (by Peter Nelson) in the directory
+\nolinkurl{Mathlib/Combinatorics/Matroid}, on closures in matroids; \nolinkurl{Mathlib/RingTheory/Algebraic/Integral.lean} (by Johan Commelin), on
+algebraic elements; and, in the directory \nolinkurl{Mathlib/FieldTheory}, \nolinkurl{PrimitiveElement.lean} and
+\nolinkurl{IntermediateField/Adjoin/Algebra.lean} (by Thomas Browning and Patrick Lutz) and \nolinkurl{FinTrdeg.lean} (by Aaron Liu), on finitely
+generated extensions, and \nolinkurl{SeparablyGenerated.lean} (by Andrew Yang, Christian Merten, and Junyan Xu) and
+\nolinkurl{TranscendentalSeparable.lean} (by Nailin Guan), on separating transcendence bases. The files by the Tau Ceti contributors are
+\nolinkurl{AlgebraicClosure.lean}, \nolinkurl{IntermediateField/Adjoin/AlgebraicIndependent.lean}, and
+\nolinkurl{Separable/FractionRing/Polynomial.lean} in the directory \nolinkurl{TauCeti/FieldTheory}, and \nolinkurl{Basic.lean} and
+\nolinkurl{FiniteType.lean} in the directory \nolinkurl{TauCeti/RingTheory/KrullDimension}.
+
+Mathlib works with families in a commutative algebra over a commutative ring, and most of its theorems need that the algebra has no zero divisors. Its
+transcendence degree is the supremum of the cardinalities of the algebraically independent subsets. A name for purely transcendental extensions, the
+statement that every intermediate field of a finitely generated extension is finitely generated, and the description of a finitely generated extension
+of a perfect field as the field of fractions of a ring $K[X_1,\dots,X_{r+1}]/(f)$ were not found in Mathlib or Tau Ceti at these commits.

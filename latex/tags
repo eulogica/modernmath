@@ -16448,3 +16448,4 @@ N0A2 sec:hilbert-functions-examples
 N0A3 prop:hilbert-function-and-initial-ideal
 N0A4 ex:hilbert-functions-that-are-not-polynomials
 N0A5 ex:veronese-and-segre-rings
+N0A6 def:regular-local-ring

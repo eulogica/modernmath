@@ -2672,6 +2672,17 @@
     "00HV"
    ]
   },
+  "Algebra.HasGoingDown.of_flat": {
+   "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
+   "module": "Mathlib.RingTheory.Ideal.GoingDown",
+   "line": 153,
+   "end": 160,
+   "start": 151,
+   "kind": "instance",
+   "stacks": [
+    "00HS"
+   ]
+  },
   "Algebra.HasGoingUp.of_isIntegral": {
    "file": "Mathlib/RingTheory/Ideal/HasGoingUp.lean",
    "module": "Mathlib.RingTheory.Ideal.HasGoingUp",
@@ -3524,14 +3535,6 @@
    "start": 332,
    "kind": "theorem"
   },
-  "AlgebraicIndependent.iff_transcendental_adjoin_image": {
-   "file": "Mathlib/RingTheory/AlgebraicIndependent/Transcendental.lean",
-   "module": "Mathlib.RingTheory.AlgebraicIndependent.Transcendental",
-   "line": 194,
-   "end": 198,
-   "start": 194,
-   "kind": "theorem"
-  },
   "AlgebraicIndependent.isTranscendenceBasis_of_trdeg_le_of_finite": {
    "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
@@ -3546,6 +3549,30 @@
    "line": 333,
    "end": 340,
    "start": 333,
+   "kind": "theorem"
+  },
+  "AlgebraicIndependent.matroid_isBase_iff": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+   "line": 301,
+   "end": 302,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "AlgebraicIndependent.matroid_spanning_iff": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+   "line": 353,
+   "end": 356,
+   "start": 353,
+   "kind": "theorem"
+  },
+  "AlgebraicIndependent.mono": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/Defs.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.Defs",
+   "line": 126,
+   "end": 128,
+   "start": 126,
    "kind": "theorem"
   },
   "AlgebraicIndependent.sumElim_iff": {
@@ -44711,14 +44738,6 @@
    "start": 454,
    "kind": "lemma"
   },
-  "FinTrdeg": {
-   "file": "Mathlib/FieldTheory/FinTrdeg.lean",
-   "module": "Mathlib.FieldTheory.FinTrdeg",
-   "line": 29,
-   "end": 30,
-   "start": 27,
-   "kind": "class"
-  },
   "Finite.instDiscreteTopology": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -59418,6 +59437,14 @@
    "start": 392,
    "kind": "theorem"
   },
+  "Ideal.eq_span_singleton_of_height_eq_one": {
+   "file": "Mathlib/RingTheory/Ideal/Height.lean",
+   "module": "Mathlib.RingTheory.Ideal.Height",
+   "line": 501,
+   "end": 509,
+   "start": 501,
+   "kind": "lemma"
+  },
   "Ideal.eq_top_of_norm_lt_one": {
    "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
    "module": "Mathlib.Analysis.Normed.Ring.Units",
@@ -59562,6 +59589,17 @@
    "start": 37,
    "kind": "def"
   },
+  "Ideal.height_eq_height_add_of_liesOver_of_hasGoingDown": {
+   "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+   "module": "Mathlib.RingTheory.Ideal.KrullsHeightTheorem",
+   "line": 485,
+   "end": 510,
+   "start": 479,
+   "kind": "lemma",
+   "stacks": [
+    "00ON"
+   ]
+  },
   "Ideal.height_le_card_of_mem_minimalPrimes_span_finset": {
    "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
    "module": "Mathlib.RingTheory.Ideal.KrullsHeightTheorem",
@@ -59569,6 +59607,25 @@
    "end": 242,
    "start": 237,
    "kind": "lemma"
+  },
+  "Ideal.height_le_height_add_encard_of_subset": {
+   "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+   "module": "Mathlib.RingTheory.Ideal.KrullsHeightTheorem",
+   "line": 402,
+   "end": 407,
+   "start": 400,
+   "kind": "lemma"
+  },
+  "Ideal.height_le_height_add_of_liesOver": {
+   "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+   "module": "Mathlib.RingTheory.Ideal.KrullsHeightTheorem",
+   "line": 448,
+   "end": 477,
+   "start": 441,
+   "kind": "lemma",
+   "stacks": [
+    "00OM"
+   ]
   },
   "Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes": {
    "file": "Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
@@ -61527,6 +61584,14 @@
    "start": 659,
    "kind": "lemma"
   },
+  "IntermediateField.algebraicIndependent_adjoin_iff": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/AlgebraicClosure.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure",
+   "line": 140,
+   "end": 142,
+   "start": 140,
+   "kind": "theorem"
+  },
   "IntermediateField.exists_algHom_of_adjoin_splits": {
    "file": "Mathlib/FieldTheory/Extension.lean",
    "module": "Mathlib.FieldTheory.Extension",
@@ -61589,6 +61654,14 @@
    "line": 260,
    "end": 264,
    "start": 260,
+   "kind": "theorem"
+  },
+  "IntermediateField.isAlgebraic_adjoin_iff": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/AlgebraicClosure.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure",
+   "line": 120,
+   "end": 122,
+   "start": 120,
    "kind": "theorem"
   },
   "IntermediateField.isAlgebraic_adjoin_iff_isAlgebraic": {
@@ -61718,6 +61791,14 @@
    "line": 243,
    "end": 247,
    "start": 241,
+   "kind": "theorem"
+  },
+  "IntermediateField.transcendental_adjoin_iff": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/AlgebraicClosure.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure",
+   "line": 132,
+   "end": 134,
+   "start": 132,
    "kind": "theorem"
   },
   "IntervalIntegrable": {
@@ -65688,6 +65769,14 @@
    "start": 75,
    "kind": "theorem"
   },
+  "IsIntegrallyClosed.integralClosure_eq_bot_iff": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IntegrallyClosed",
+   "line": 318,
+   "end": 320,
+   "start": 318,
+   "kind": "theorem"
+  },
   "IsIntegrallyClosed.isIntegral_iff": {
    "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
    "module": "Mathlib.RingTheory.IntegralClosure.IntegrallyClosed",
@@ -66349,6 +66438,14 @@
    "end": 33,
    "start": 30,
    "kind": "def"
+  },
+  "IsLocalRing.maximalIdeal_height_eq_ringKrullDim": {
+   "file": "Mathlib/RingTheory/Ideal/Height.lean",
+   "module": "Mathlib.RingTheory.Ideal.Height",
+   "line": 263,
+   "end": 266,
+   "start": 261,
+   "kind": "theorem"
   },
   "IsLocalRing.mem_maximalIdeal": {
    "file": "Mathlib/RingTheory/LocalRing/MaximalIdeal/Basic.lean",
@@ -68800,6 +68897,25 @@
    "start": 43,
    "kind": "class"
   },
+  "IsRegularLocalRing": {
+   "file": "Mathlib/RingTheory/RegularLocalRing/Defs.lean",
+   "module": "Mathlib.RingTheory.RegularLocalRing.Defs",
+   "line": 52,
+   "end": 54,
+   "start": 49,
+   "kind": "class",
+   "stacks": [
+    "00KU"
+   ]
+  },
+  "IsRegularLocalRing.iff_finrank_cotangentSpace": {
+   "file": "Mathlib/RingTheory/RegularLocalRing/Defs.lean",
+   "module": "Mathlib.RingTheory.RegularLocalRing.Defs",
+   "line": 76,
+   "end": 78,
+   "start": 76,
+   "kind": "lemma"
+  },
   "IsRelPrime": {
    "file": "Mathlib/Algebra/Divisibility/Units.lean",
    "module": "Mathlib.Algebra.Divisibility.Units",
@@ -70071,6 +70187,14 @@
    "end": 174,
    "start": 171,
    "kind": "def"
+  },
+  "IsTranscendenceBasis.algebraMap_comp": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
+   "line": 136,
+   "end": 149,
+   "start": 136,
+   "kind": "lemma"
   },
   "IsTranscendenceBasis.cardinalMk_eq": {
    "file": "Mathlib/RingTheory/AlgebraicIndependent/TranscendenceBasis.lean",
@@ -153915,6 +154039,17 @@
    "start": 57,
    "kind": "theorem"
   },
+  "exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_adjoin_eq_top": {
+   "file": "Mathlib/FieldTheory/SeparablyGenerated.lean",
+   "module": "Mathlib.FieldTheory.SeparablyGenerated",
+   "line": 265,
+   "end": 277,
+   "start": 256,
+   "kind": "lemma",
+   "stacks": [
+    "0H71"
+   ]
+  },
   "exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_essFiniteType": {
    "file": "Mathlib/FieldTheory/SeparablyGenerated.lean",
    "module": "Mathlib.FieldTheory.SeparablyGenerated",
@@ -154812,6 +154947,14 @@
    "stacks": [
     "0CY7"
    ]
+  },
+  "finite_of_isTranscendenceBasis": {
+   "file": "Mathlib/FieldTheory/FinTrdeg.lean",
+   "module": "Mathlib.FieldTheory.FinTrdeg",
+   "line": 71,
+   "end": 75,
+   "start": 71,
+   "kind": "theorem"
   },
   "finrank_euclideanSpace_fin": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -156812,6 +156955,22 @@
    "start": 229,
    "kind": "theorem"
   },
+  "integralClosure.isFractionRing_of_finite_extension": {
+   "file": "Mathlib/RingTheory/Localization/Integral.lean",
+   "module": "Mathlib.RingTheory.Localization.Integral",
+   "line": 443,
+   "end": 445,
+   "start": 441,
+   "kind": "theorem"
+  },
+  "integralClosure.isIntegrallyClosedOfFiniteExtension": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IntegrallyClosed",
+   "line": 368,
+   "end": 371,
+   "start": 367,
+   "kind": "theorem"
+  },
   "integralClosure_idem": {
    "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
    "module": "Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic",
@@ -158636,6 +158795,14 @@
    "line": 220,
    "end": 233,
    "start": 216,
+   "kind": "theorem"
+  },
+  "isIntegral_of_smul_mem_submodule": {
+   "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.Algebra.Basic",
+   "line": 99,
+   "end": 129,
+   "start": 97,
    "kind": "theorem"
   },
   "isIntegral_trans": {
@@ -167424,12 +167591,28 @@
    "start": 546,
    "kind": "theorem"
   },
+  "trdeg_eq_zero_iff": {
+   "file": "Mathlib/RingTheory/AlgebraicIndependent/Transcendental.lean",
+   "module": "Mathlib.RingTheory.AlgebraicIndependent.Transcendental",
+   "line": 90,
+   "end": 95,
+   "start": 90,
+   "kind": "theorem"
+  },
   "trdeg_le_of_surjective": {
    "file": "Mathlib/RingTheory/AlgebraicIndependent/Basic.lean",
    "module": "Mathlib.RingTheory.AlgebraicIndependent.Basic",
    "line": 354,
    "end": 356,
    "start": 354,
+   "kind": "theorem"
+  },
+  "trdeg_lt_aleph0": {
+   "file": "Mathlib/FieldTheory/FinTrdeg.lean",
+   "module": "Mathlib.FieldTheory.FinTrdeg",
+   "line": 61,
+   "end": 62,
+   "start": 61,
    "kind": "theorem"
   },
   "trdeg_lt_aleph0_of_finiteType": {
