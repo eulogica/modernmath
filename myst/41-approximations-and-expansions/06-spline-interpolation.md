@@ -417,5 +417,5 @@ with parameters given by the chord lengths (Section VIII.13 of {cite}`Buss2003`)
 
 % formalisation-note
 
-The formalisation links on this page point to the Tau Ceti library. It has the error of linear interpolation, in the file `TauCeti/Analysis/Polynomial/InterpolationError.lean` (by the Tau Ceti contributors). Splines, the Schoenberg–Whitney theorem, and the
+The formalisation links on this page point to the Tau Ceti library. It has formulas for the error of linear interpolation and of Hermite interpolation, in the files `TauCeti/Analysis/Polynomial/InterpolationError.lean` and `TauCeti/Analysis/Calculus/HermiteInterpolation.lean` (by the Tau Ceti contributors). Splines, the Schoenberg–Whitney theorem, and the
 elimination for tridiagonal systems were not found in Mathlib or in the Tau Ceti library at the commits used here.

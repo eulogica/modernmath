@@ -115955,6 +115955,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Lagrange.coeff_eq_sum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "prop:divided-difference-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Lagrange.eq_interpolate_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Lagrange.lean",
@@ -115975,6 +115988,19 @@
   "line": 299,
   "labels": [
    "thm:lagrange-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Lagrange.interpolate_eq_add_interpolate_erase",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+  "kind": "theorem",
+  "line": 440,
+  "labels": [
+   "thm:divided-difference-recurrence"
   ],
   "sha256": null,
   "group": 2,
@@ -125011,6 +125037,19 @@
   "line": 737,
   "labels": [
    "prop:splitting-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.signVariations",
+  "source": "mathlib",
+  "file": "Mathlib/Data/List/SignVariations.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:number-of-sign-changes"
   ],
   "sha256": null,
   "group": 2,
@@ -179884,6 +179923,19 @@
   "line": 269,
   "labels": [
    "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.roots_countP_pos_le_signVariations",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/RuleOfSigns.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "lem:descartes-rule-of-signs"
   ],
   "sha256": null,
   "group": 2,
@@ -241609,7 +241661,8 @@
   "kind": "theorem",
   "line": 128,
   "labels": [
-   "thm:bernstein-derivatives"
+   "thm:bernstein-derivatives",
+   "thm:bezier-curve-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -241622,7 +241675,73 @@
   "kind": "theorem",
   "line": 134,
   "labels": [
-   "thm:bernstein-derivatives"
+   "thm:bernstein-derivatives",
+   "thm:bezier-curve-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.eval_at_0",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:bezier-curve-geometry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.eval_at_1",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:bezier-curve-geometry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.flip",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:bernstein-basis-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.linearIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:bernstein-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bernsteinPolynomial.sum",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:bezier-curve-geometry"
   ],
   "sha256": null,
   "group": 2,
@@ -299757,6 +299876,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.all_jets_vanish_iff_dvd",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/HermiteInterpolation.lean",
+  "kind": "theorem",
+  "line": 812,
+  "labels": [
+   "lem:polynomials-vanishing-on-nodes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.charpoly_companion",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
@@ -299951,6 +300083,32 @@
   "line": 80,
   "labels": [
    "prop:extensions-of-henselian-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.ordinaryHermiteJet",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/HermiteInterpolation.lean",
+  "kind": "def",
+  "line": 209,
+  "labels": [
+   "thm:hermite-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.ordinaryHermiteJet_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/HermiteInterpolation.lean",
+  "kind": "theorem",
+  "line": 910,
+  "labels": [
+   "thm:hermite-interpolation"
   ],
   "sha256": null,
   "group": 2,
@@ -344957,6 +345115,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_iteratedDerivWithin_eq_zero_of_continuousOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "lem:rolle-with-multiplicities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_jointEigenvector_of_pairwise_commute",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Exists.lean",
@@ -345493,6 +345664,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_sub_eval_eq_hermite",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/HermiteInterpolation.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:hermite-interpolation-error",
+   "thm:piecewise-polynomial-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_sub_eval_interpolate_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Polynomial/InterpolationError.lean",
@@ -345500,6 +345685,19 @@
   "line": 42,
   "labels": [
    "thm:interpolation-error"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_sub_linear_interpolation_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Polynomial/InterpolationError.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:piecewise-polynomial-interpolation"
   ],
   "sha256": null,
   "group": 2,

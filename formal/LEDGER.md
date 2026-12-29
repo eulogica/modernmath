@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20645 | 7200 | 0 | 27845 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20654 | 7206 | 0 | 27860 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -8886,8 +8886,10 @@ group.
 | `LSeries_one_eq_riemannZeta` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/Dirichlet.lean`, line 312 | `ex:zeta-half-plane` | Mathlib |  |
 | `LSeries_smul` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/Linearity.lean`, line 133 | `thm:dirichlet-series-convolution` | Mathlib |  |
 | `LTSeries.exists_relSeries_covBy_and_head_eq_bot_and_last_eq_bot` | Mathlib | theorem | `Mathlib/Order/RelSeries.lean`, line 988 | `thm:jordan-holder-modules` | Mathlib |  |
+| `Lagrange.coeff_eq_sum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Lagrange.lean`, line 490 | `prop:divided-difference-properties` | Mathlib |  |
 | `Lagrange.eq_interpolate_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Lagrange.lean`, line 375 | `thm:lagrange-interpolation` | Mathlib |  |
 | `Lagrange.interpolate` | Mathlib | def | `Mathlib/LinearAlgebra/Lagrange.lean`, line 299 | `thm:lagrange-interpolation` | Mathlib |  |
+| `Lagrange.interpolate_eq_add_interpolate_erase` | Mathlib | theorem | `Mathlib/LinearAlgebra/Lagrange.lean`, line 440 | `thm:divided-difference-recurrence` | Mathlib |  |
 | `Language` | Mathlib | def | `Mathlib/Computability/Language.lean`, line 67 | `def:formal-language` | Mathlib |  |
 | `Language.IsContextFree` | Mathlib | def | `Mathlib/Computability/ContextFreeGrammar.lean`, line 251 | `def:context-free-grammar` | Mathlib |  |
 | `Language.IsContextFree.reverse` | Mathlib | theorem | `Mathlib/Computability/ContextFreeGrammar.lean`, line 354 | `thm:context-free-reversal` | Mathlib |  |
@@ -9576,6 +9578,7 @@ group.
 | `LipschitzWith.weaken` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 170 | `prop:lipschitz-maps` | Mathlib |  |
 | `List.flatten_splitWrtComposition` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 793 | `prop:splitting-words` | Mathlib |  |
 | `List.map_length_splitWrtComposition` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 737 | `prop:splitting-words` | Mathlib |  |
+| `List.signVariations` | Mathlib | def | `Mathlib/Data/List/SignVariations.lean`, line 50 | `def:number-of-sign-changes` | Mathlib |  |
 | `List.splitWrtComposition` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 707 | `prop:splitting-words` | Mathlib |  |
 | `List.splitWrtComposition_flatten` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 800 | `prop:splitting-words` | Mathlib |  |
 | `Lists` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 69 | `def:hereditarily-finite-list` | Mathlib |  |
@@ -13771,6 +13774,7 @@ group.
 | `Polynomial.prime_C_iff` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Basic.lean`, line 685 | `lem:gauss-lemma-polynomials`, `thm:polynomial-rings-over-ufds` | Mathlib |  |
 | `Polynomial.rootMultiplicity_expand_pow` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/Expand.lean`, line 290 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.rootMultiplicity_le_one_of_separable` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 269 | `prop:separable-polynomials` | Mathlib |  |
+| `Polynomial.roots_countP_pos_le_signVariations` | Mathlib | theorem | `Mathlib/Algebra/Polynomial/RuleOfSigns.lean`, line 345 | `lem:descartes-rule-of-signs` | Mathlib |  |
 | `Polynomial.separable_iff_derivative_ne_zero` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 299 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.separable_map` | Mathlib | theorem | `Mathlib/FieldTheory/Separable.lean`, line 311 | `prop:separable-polynomials` | Mathlib |  |
 | `Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Basic.lean`, line 869 | `prop:kernels-of-coprime-polynomials` | Mathlib |  |
@@ -18489,8 +18493,13 @@ group.
 | `bernstein.variance` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Bernstein.lean`, line 115 | `prop:bernstein-moments` | Mathlib |  |
 | `bernsteinApproximation` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Bernstein.lean`, line 139 | `def:bernstein-polynomials` | Mathlib |  |
 | `bernsteinApproximation_uniform` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Bernstein.lean`, line 183 | `thm:bernstein-approximation` | Mathlib |  |
-| `bernsteinPolynomial.derivative_succ` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 128 | `thm:bernstein-derivatives` | Mathlib |  |
-| `bernsteinPolynomial.derivative_zero` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 134 | `thm:bernstein-derivatives` | Mathlib |  |
+| `bernsteinPolynomial.derivative_succ` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 128 | `thm:bernstein-derivatives`, `thm:bezier-curve-derivatives` | Mathlib |  |
+| `bernsteinPolynomial.derivative_zero` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 134 | `thm:bernstein-derivatives`, `thm:bezier-curve-derivatives` | Mathlib |  |
+| `bernsteinPolynomial.eval_at_0` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 85 | `prop:bezier-curve-geometry` | Mathlib |  |
+| `bernsteinPolynomial.eval_at_1` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 91 | `prop:bezier-curve-geometry` | Mathlib |  |
+| `bernsteinPolynomial.flip` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 77 | `prop:bernstein-basis-identities` | Mathlib |  |
+| `bernsteinPolynomial.linearIndependent` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 269 | `thm:bernstein-basis` | Mathlib |  |
+| `bernsteinPolynomial.sum` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 273 | `prop:bezier-curve-geometry` | Mathlib |  |
 | `bernsteinPolynomial.sum_smul` | Mathlib | theorem | `Mathlib/RingTheory/Polynomial/Bernstein.lean`, line 284 | `prop:bernstein-moments` | Mathlib |  |
 | `biUnion_associatedPrimes_eq_zero_divisors` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean`, line 233 | `prop:associated-primes` | Mathlib |  |
 | `biUnion_connectedComponent_pathComponent_eq` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 333 | `prop:path-components` | Mathlib |  |
@@ -22934,6 +22943,7 @@ group.
 | `Polynomial.Monic.exists_countP_roots_mem_ball_eq_rootMultiplicity` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean`, line 228 | `thm:eigenvalues-in-separated-gershgorin-discs` | Tau Ceti |  |
 | `Polynomial.Monic.exists_rel_roots_norm_sub_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/ContinuityOfRoots/Basic.lean`, line 243 | `thm:eigenvalues-in-separated-gershgorin-discs` | Tau Ceti |  |
 | `Polynomial.addGaussValuation` | Tau Ceti | def | `TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`, line 54 | `thm:gauss-extension` | Tau Ceti |  |
+| `Polynomial.all_jets_vanish_iff_dvd` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/HermiteInterpolation.lean`, line 812 | `lem:polynomials-vanishing-on-nodes` | Tau Ceti |  |
 | `Polynomial.charpoly_companion` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 187 | `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.companion` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 102 | `prop:powers-of-companion-matrices`, `thm:rational-canonical-form` | Tau Ceti |  |
 | `Polynomial.companion_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`, line 109 | `thm:rational-canonical-form` | Tau Ceti |  |
@@ -22949,6 +22959,8 @@ group.
 | `Polynomial.natCard_gal_dvd_factorial_natDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/GaloisGroups/Degree.lean`, line 80 | `prop:galois-group-roots` | Tau Ceti |  |
 | `Polynomial.natCast_mul_ncard_monicIrreduciblesOfDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible/Count.lean`, line 115 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `Polynomial.norm_coeff_mul_pow_le_norm_coeff_zero_of_irreducible` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Unbundled/SpectralNorm/Irreducible.lean`, line 80 | `prop:extensions-of-henselian-fields` | Tau Ceti |  |
+| `Polynomial.ordinaryHermiteJet` | Tau Ceti | def | `TauCeti/LinearAlgebra/HermiteInterpolation.lean`, line 209 | `thm:hermite-interpolation` | Tau Ceti |  |
+| `Polynomial.ordinaryHermiteJet_bijective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/HermiteInterpolation.lean`, line 910 | `thm:hermite-interpolation` | Tau Ceti |  |
 | `Polynomial.separable_X_pow_card_pow_sub_X` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Polynomial.lean`, line 64 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `Polynomial.sum_divisors_mul_ncard_monicIrreduciblesOfDegree` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Irreducible/Count.lean`, line 71 | `thm:irreducible-polynomials-finite-fields` | Tau Ceti |  |
 | `PositiveContinuousLinearMap.denseRange_gnsNonUnitalStarAlgHom_gnsNonUnitalVector` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/GNS/Unitization/Basic.lean`, line 207 | `thm:gns` | Tau Ceti |  |
@@ -26392,6 +26404,7 @@ group.
 | `TauCeti.exists_isSmoothEmbedding_of_finrankSubspaceCharts` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LinearSlice.lean`, line 349 | `thm:adapted-charts` | Tau Ceti |  |
 | `TauCeti.exists_isSquare_mul_of_integerUnit_residue_not_isSquare` | Tau Ceti | theorem | `TauCeti/NumberTheory/LocalField/SquareClass.lean`, line 238 | `thm:squares-p-adic` | Tau Ceti |  |
 | `TauCeti.exists_isStarProjection_norm_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Projection/Approximate.lean`, line 70 | `lem:almost-projections` | Tau Ceti |  |
+| `TauCeti.exists_iteratedDerivWithin_eq_zero_of_continuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean`, line 212 | `lem:rolle-with-multiplicities` | Tau Ceti |  |
 | `TauCeti.exists_jointEigenvector_of_pairwise_commute` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Exists.lean`, line 100 | `thm:commuting-endomorphisms` | Tau Ceti |  |
 | `TauCeti.exists_le_mul_div_rpow_mul_add_mul_rpow_of_le_mul_add` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/DecayIteration.lean`, line 119 | `lem:decay-iteration` | Tau Ceti |  |
 | `TauCeti.exists_linearIndependent_contMDiff_sphere_tangentFrame` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sphere/Parallelizable.lean`, line 381 | `ex:smooth-vector-bundles` | Tau Ceti |  |
@@ -26433,7 +26446,9 @@ group.
 | `TauCeti.exists_smul_eq_of_map_eq_of_map_eq_of_map_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/MarkedLine.lean`, line 436 | `prop:projective-maps`, `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `TauCeti.exists_starAlgHom_multiplicityMatrix_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/FiniteDimensional/MultiplicityMatrix/Basic.lean`, line 696 | `thm:finite-dimensional` | Tau Ceti |  |
 | `TauCeti.exists_strictMono_norm_sum_range_le_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Module/Bases/WeaklyNull.lean`, line 108 | `thm:basic-sequences-exist` | Tau Ceti |  |
+| `TauCeti.exists_sub_eval_eq_hermite` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/HermiteInterpolation.lean`, line 102 | `thm:hermite-interpolation-error`, `thm:piecewise-polynomial-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_sub_eval_interpolate_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/InterpolationError.lean`, line 42 | `thm:interpolation-error` | Tau Ceti |  |
+| `TauCeti.exists_sub_linear_interpolation_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Polynomial/InterpolationError.lean`, line 65 | `thm:piecewise-polynomial-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/AubinLions/WholeSpace.lean`, line 193 | `thm:aubin-lions-whole-space` | Tau Ceti |  |
 | `TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 136 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_atTop_of_setOf_mapClusterPt_subset` | Tau Ceti | theorem | `TauCeti/Topology/OmegaLimit.lean`, line 98 | `cor:convergence-to-a-totally-disconnected-set` | Tau Ceti |  |

@@ -1,0 +1,45 @@
+# Formalisations of statements of the area Numerical analysis (65-XX)
+# (see formal/README.md).
+
+# 01-bezier-curves
+prop:bernstein-basis-identities:
+  - decl: bernsteinPolynomial.flip
+    match: partial
+    note: >-
+      The identity (1), for polynomials over a commutative ring. The identities (2) and (3) are
+      not part of the declaration.
+    checked: 2026-12-29
+
+thm:bernstein-basis:
+  - decl: bernsteinPolynomial.linearIndependent
+    match: partial
+    note: >-
+      The linear independence, over the rational numbers. The two formulas for the change of the
+      basis are not part of the declaration.
+    checked: 2026-12-29
+
+prop:bezier-curve-geometry:
+  - decl: [bernsteinPolynomial.eval_at_0, bernsteinPolynomial.eval_at_1, bernsteinPolynomial.sum]
+    match: partial
+    note: >-
+      The facts on the polynomials that the proof uses: their values at 0 and 1, and their sum,
+      over a commutative ring. The curves are not among the declarations.
+    checked: 2026-12-29
+
+thm:bezier-curve-derivatives:
+  - decl: [bernsteinPolynomial.derivative_succ, bernsteinPolynomial.derivative_zero]
+    match: partial
+    note: >-
+      The first derivatives of the Bernstein polynomials, over a commutative ring. The formula of
+      the theorem for r = 1 follows from them. The curves and the higher derivatives are not among
+      the declarations.
+    checked: 2026-12-29
+
+lem:descartes-rule-of-signs:
+  - decl: Polynomial.roots_countP_pos_le_signVariations
+    match: general
+    note: >-
+      For a polynomial over an ordered commutative ring. The roots are counted with their
+      multiplicities, and the sign changes are those of the list of the coefficients without the
+      zeros.
+    checked: 2026-12-29

@@ -1,0 +1,336 @@
+\section{B-spline curves}\label{sec:b-spline-curves}
+
+A B-spline curve is a curve that consists of polynomial pieces and is described by a sequence of control points and a sequence of knots. A change of one control point changes only a few of the pieces, and the pieces fit together smoothly
+without further conditions. Bézier curves are a special case, and every B-spline curve can be divided into Bézier curves.
+
+This page contains:
+\begin{itemize}
+\item B-spline curves (Definition~\ref{def:b-spline-curve}) and their first properties (Proposition~\ref{prop:b-spline-curve-geometry});
+\item polar forms of polynomials (Definition~\ref{def:polar-form-of-a-polynomial} and Theorem~\ref{thm:polar-form-of-a-polynomial}), and the control points as values of polar forms (Theorem~\ref{thm:control-points-as-polar-values});
+\item de Boor's algorithm (Theorem~\ref{thm:de-boor-algorithm}), the curve at a knot of full multiplicity (Proposition~\ref{prop:b-spline-curve-full-knots}), and the Bézier form of the segments
+  (Corollary~\ref{cor:bezier-form-of-b-spline-segments});
+\item the variation diminishing property (Corollary~\ref{cor:b-spline-curve-variation-diminishing}) and the elevation of the degree (Proposition~\ref{prop:b-spline-degree-elevation});
+\item curves with equally spaced knots: the distance to the control polygon (Proposition~\ref{prop:uniform-control-polygon-distance}), subdivision (Theorem~\ref{thm:uniform-subdivision}), and cubic curves
+  (Example~\ref{ex:uniform-cubic-b-spline-curves}).
+\end{itemize}
+
+\paragraph{Conventions.} Let $d\ge1$ and $k\ge1$, and let $|\cdot|$ be the Euclidean norm on $\mathbb{R}^d$. The letter $t=(t_i)_{i\in\mathbb{Z}}$ denotes a knot sequence, and $N_{i,k}$ are its B-splines of degree $k$ (Definition~\ref{def:b-spline}). The space of the real
+polynomials of degree at most $k$ is $\mathcal P_k$. A map $p\colon\mathbb{R}\to\mathbb{R}^d$ is called a polynomial map of degree at most $k$ if its coordinates belong to $\mathcal P_k$. We write $e_0=1,e_1,\dots,e_k$ for the elementary symmetric polynomials in $x_1,\dots,x_k$. In a list
+of arguments $x^{\langle r\rangle}$ means that $x$ appears $r$ times.
+
+\subsection{Curves with control points and knots}\label{sec:b-spline-curves-definition}
+
+\begin{definition}[B-spline curve]\label{def:b-spline-curve}
+\uses{def:b-spline}
+\origin{\cite[pp.~200 and~214]{Buss2003}; \cite[p.~411]{Agoston2005}}
+Let $(d_i)_{i\in\mathbb{Z}}$ be points of $\mathbb{R}^d$. The \emph{B-spline curve} of degree $k$ with the knots $t_i$ and the \emph{control points} $d_i$ is the map
+\[
+c\colon\mathbb{R}\to\mathbb{R}^d,\qquad c(x)=\sum_{i\in\mathbb{Z}}N_{i,k}(x)\,d_i .
+\]
+If $t_j<t_{j+1}$, the restriction of $c$ to $[t_j,t_{j+1})$ is called a \emph{segment} of $c$. A B-spline curve \emph{with the control points} $d_0,\dots,d_n$, where $n\ge k$, is the restriction of $c$ to an interval $[t_k,t_{n+1}]$ with $t_k<t_{k+1}$ and $t_n<t_{n+1}$. Its value at $t_{n+1}$ is
+understood as the limit of $c$ from the left. The curve $c$ is \emph{closed} if there are $m\ge1$ and $T>0$ with $t_{i+m}=t_i+T$ and $d_{i+m}=d_i$ for all $i$.
+\end{definition}
+
+On $[t_k,t_{n+1})$ the curve depends only on $d_0,\dots,d_n$, by Proposition~\ref{prop:b-spline-support}. For a closed curve $N_{i+m,k}(x+T)=N_{i,k}(x)$, so $c(x+T)=c(x)$ for all $x$. By Example~\ref{ex:bernstein-polynomials-as-b-splines} the B-spline curve on $[0,1]$ with the knots
+$t_0=\dots=t_k=0$ and $t_{k+1}=\dots=t_{2k+1}=1$ is the Bézier curve with the same control points.
+
+\begin{proposition}[Local control, convex hull, and smoothness]\label{prop:b-spline-curve-geometry}
+\uses{def:b-spline-curve, def:convex-hull, def:affine-map}
+\origin{\cite[Theorems~11.5.1.4 and~11.5.1.5, pp.~411 and~417]{Agoston2005} (items (1), (2), and (4)); \cite[Theorem~VIII.2, p.~213]{Buss2003} (item (4))}
+Let $c$ be the B-spline curve with the control points $d_i$.
+\begin{enumerate}
+\item If the point $d_i$ is replaced by another one, then $c$ changes only on $[t_i,t_{i+k+1})$.
+\item For $t_j\le x<t_{j+1}$ the point $c(x)$ belongs to the convex hull of the $k+1$ points $d_{j-k},\dots,d_j$.
+\item If $\varphi\colon\mathbb{R}^d\to\mathbb{R}^e$ is an affine map, then $\varphi\circ c$ is the B-spline curve with the same knots and the control points $\varphi(d_i)$.
+\item If $z\in\mathbb{R}$ appears exactly $m$ times among the knots, with $1\le m\le k$, then $c$ is $k-m$ times continuously differentiable near $z$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:b-spline-curve, prop:b-spline-support, cor:b-spline-partition-of-unity, thm:convex-hull-combinations, prop:affine-combinations-and-affine-maps, cor:b-spline-smoothness}
+Part~(1) follows from Proposition~\ref{prop:b-spline-support}(2). By the same proposition only $N_{j-k,k},\dots,N_{j,k}$ can be different from $0$ on $[t_j,t_{j+1})$, and all B-splines are at least $0$. Their sum is $1$ (Corollary~\ref{cor:b-spline-partition-of-unity}). So $c(x)$ is a convex combination of
+$d_{j-k},\dots,d_j$, and~(2) and~(3) follow from Theorem~\ref{thm:convex-hull-combinations} and Proposition~\ref{prop:affine-combinations-and-affine-maps}(5). (4) Near $z$ only finitely many $N_{i,k}$ are not $0$. If $z$ is one of the knots of $N_{i,k}$, it appears at most $m$ times among them, and
+$N_{i,k}$ is $k-m$ times continuously differentiable near $z$ by Corollary~\ref{cor:b-spline-smoothness}(2). Otherwise $N_{i,k}$ is a polynomial near $z$.
+\end{proof}
+
+\subsection{Polar forms}\label{sec:polar-forms-of-curves}
+
+\begin{definition}[Polar form]\label{def:polar-form-of-a-polynomial}
+\origin{\cite[Theorem~11.5.2.1, p.~419]{Agoston2005}; \cite[Section~VIII.6, p.~218]{Buss2003}}
+Let $p\colon\mathbb{R}\to\mathbb{R}^d$ be a polynomial map of degree at most $k$. A \emph{polar form} or \emph{blossom} of $p$ of degree $k$ is a map $F\colon\mathbb{R}^k\to\mathbb{R}^d$ that is symmetric in its $k$ variables, is affine in each variable if the other ones are fixed, and
+satisfies $F(x,\dots,x)=p(x)$ for all $x\in\mathbb{R}$.
+\end{definition}
+
+\begin{theorem}[Existence and uniqueness of the polar form]\label{thm:polar-form-of-a-polynomial}
+\uses{def:polar-form-of-a-polynomial}
+\origin{\cite[Theorem~11.5.2.1, p.~419]{Agoston2005} (for (1), and for (2) in another form)}
+Let $p\colon\mathbb{R}\to\mathbb{R}^d$ be a polynomial map of degree at most $k$.
+\begin{enumerate}
+\item There is exactly one polar form $F$ of $p$ of degree $k$. If $p(x)=\sum_{j=0}^k\binom kjx^ja_j$ with $a_0,\dots,a_k\in\mathbb{R}^d$, then
+  \[
+  F(x_1,\dots,x_k)=\sum_{j=0}^ke_j(x_1,\dots,x_k)\,a_j .
+  \]
+\item For $x\ne y$ we have $p'(x)=\dfrac k{y-x}\,\bigl(F(x^{\langle k-1\rangle},y)-F(x^{\langle k\rangle})\bigr)$.
+\item The polar form of $p$ of degree $k+1$ is
+  \[
+  G(x_1,\dots,x_{k+1})=\frac1{k+1}\sum_{r=1}^{k+1}F(x_1,\dots,x_{r-1},x_{r+1},\dots,x_{k+1}).
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:polar-form-of-a-polynomial}
+(1) The polynomials $e_j$ are symmetric and affine in each variable, and $e_j(x,\dots,x)=\binom kjx^j$. So the given map is a polar form. Let $F$ be any polar form. By induction on the number of variables a map that is affine in each variable has the form $\sum_S\bigl(\prod_{r\in S}x_r\bigr)a_S$, where $S$ runs
+over the subsets of $\{1,\dots,k\}$, and the coefficients $a_S\in\mathbb{R}^d$ are determined by the map. Since $F$ is symmetric, $a_S$ depends only on the number $j$ of the elements of $S$. So $F=\sum_je_ja_j$, and $p(x)=\sum_j\binom kjx^ja_j$ determines the coefficients $a_j$.
+
+(2) Since $F$ is affine in the last variable, the difference on the right-hand side is $(y-x)$ times the partial derivative of $F$ with respect to the last variable at $(x,\dots,x)$. By symmetry all $k$ partial derivatives of $F$ at this point are equal, and their sum is $p'(x)$ by the chain rule. (3) The map $G$ is
+symmetric and affine in each variable, and $G(x,\dots,x)=p(x)$. So the claim follows from~(1), for the degree $k+1$.
+\end{proof}
+
+\begin{theorem}[Control points as values of the polar form]\label{thm:control-points-as-polar-values}
+\uses{def:b-spline-curve, def:bezier-curve, def:polar-form-of-a-polynomial}
+\origin{\cite[Theorem~VIII.6, p.~219]{Buss2003} (item (2)); \cite[Theorem~11.5.2.5, p.~422]{Agoston2005} (item (3))}
+\begin{enumerate}
+\item If $p$ is a polynomial map of degree at most $k$ with the polar form $F$, then for all $x\in\mathbb{R}$
+  \[
+  p(x)=\sum_{i\in\mathbb{Z}}N_{i,k}(x)\,F(t_{i+1},\dots,t_{i+k}).
+  \]
+\item Let $c$ be the B-spline curve with the control points $d_i$, let $t_j<t_{j+1}$, and let $F_j$ be the polar form of the polynomial map that is equal to $c$ on $[t_j,t_{j+1})$. Then
+  \[
+  d_i=F_j(t_{i+1},\dots,t_{i+k})\qquad(j-k\le i\le j).
+  \]
+\item Let $p$ be as in~(1), and let $u<v$. The control points of $p$ as a Bézier curve of degree $k$ over $[u,v]$ are $F(u^{\langle k-i\rangle},v^{\langle i\rangle})$ for $0\le i\le k$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:marsden-identity, thm:polar-form-of-a-polynomial, cor:b-spline-smoothness, ex:bernstein-polynomials-as-b-splines, def:bezier-curve, thm:bernstein-basis}
+(1) We compare the coefficients of $y^{k-j}$ in Marsden's identity (Theorem~\ref{thm:marsden-identity}) and get
+\[
+\binom kjx^j=\sum_{i\in\mathbb{Z}}e_j(t_{i+1},\dots,t_{i+k})\,N_{i,k}(x)\qquad(0\le j\le k).
+\]
+So the claim follows from Theorem~\ref{thm:polar-form-of-a-polynomial}(1). (2) By~(1) $\sum_iN_{i,k}(x)\,d_i=\sum_iN_{i,k}(x)\,F_j(t_{i+1},\dots,t_{i+k})$ for $t_j\le x<t_{j+1}$. Only the terms with $j-k\le i\le j$ contribute, and their coefficients are unique (Corollary~\ref{cor:b-spline-smoothness}(1)).
+(3) Let $\tilde p(x)=p(u+x(v-u))$. Its polar form is $F(u+x_1(v-u),\dots,u+x_k(v-u))$. We apply~(1) to $\tilde p$ and to the knots $t_0=\dots=t_k=0$ and $t_{k+1}=\dots=t_{2k+1}=1$. For $0\le x<1$ the B-splines $N_{0,k},\dots,N_{k,k}$ are the polynomials $B_{0,k},\dots,B_{k,k}$ (Example~\ref{ex:bernstein-polynomials-as-b-splines}), and
+$t_{i+1},\dots,t_{i+k}$ are $k-i$ zeros and $i$ ones. So the points $F(u^{\langle k-i\rangle},v^{\langle i\rangle})$ are the control points, which are unique (Theorem~\ref{thm:bernstein-basis}).
+\end{proof}
+
+\begin{theorem}[De Boor's algorithm]\label{thm:de-boor-algorithm}
+\uses{def:b-spline-curve, def:polar-form-of-a-polynomial}
+\origin{\cite[Theorems~VIII.4 and~VIII.5, pp.~214--215]{Buss2003} and \cite[Theorem~11.5.2.10, p.~426]{Agoston2005} (for $c(x)$)}
+Let $c$ be the B-spline curve with the control points $d_i$, and let $t_j\le x<t_{j+1}$. Let $d_i^0=d_i$ for $j-k\le i\le j$, and for $1\le r\le k$ and $j-k+r\le i\le j$ let
+\[
+d_i^r=(1-\alpha_i^r)\,d_{i-1}^{r-1}+\alpha_i^r\,d_i^{r-1},\qquad\alpha_i^r=\frac{x-t_i}{t_{i+k+1-r}-t_i}.
+\]
+Then $0\le\alpha_i^r\le1$, and $d_i^r=F_j(t_{i+1},\dots,t_{i+k-r},x^{\langle r\rangle})$ with the polar form $F_j$ of Theorem~\ref{thm:control-points-as-polar-values}(2). In particular, $c(x)=d_j^k$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:control-points-as-polar-values, def:polar-form-of-a-polynomial}
+\source{\cite[Theorem~11.5.2.10, p.~426]{Agoston2005}}
+For the given indices $t_i\le t_j\le x<t_{j+1}\le t_{i+k+1-r}$, so $\alpha_i^r$ is defined and lies in $[0,1]$. The formula for $d_i^r$ holds for $r=0$ by Theorem~\ref{thm:control-points-as-polar-values}(2). Let it hold for $r-1$. Then
+\[
+d_{i-1}^{r-1}=F_j(t_i,t_{i+1},\dots,t_{i+k-r},x^{\langle r-1\rangle}),\qquad d_i^{r-1}=F_j(t_{i+1},\dots,t_{i+k-r},t_{i+k+1-r},x^{\langle r-1\rangle}).
+\]
+The arguments differ only in $t_i$ and $t_{i+k+1-r}$, and $x=(1-\alpha_i^r)\,t_i+\alpha_i^r\,t_{i+k+1-r}$. Since $F_j$ is symmetric and affine in each variable, the formula for $d_i^r$ follows. For $r=k$ and $i=j$ it is $d_j^k=F_j(x,\dots,x)=c(x)$.
+\end{proof}
+
+For the knots $t_0=\dots=t_k=0$ and $t_{k+1}=\dots=t_{2k+1}=1$ and $j=k$ all numbers $\alpha_i^r$ are equal to $x$, and this is de Casteljau's algorithm (Theorem~\ref{thm:de-casteljau-algorithm}).
+
+\subsection{Knots of full multiplicity and Bézier segments}\label{sec:bezier-segments}
+
+\begin{proposition}[Knots of full multiplicity]\label{prop:b-spline-curve-full-knots}
+\uses{def:b-spline-curve}
+Let $c$ be the B-spline curve with the control points $d_i$, and let $t_{i+1}=\dots=t_{i+k}=z$.
+\begin{enumerate}
+\item If $z<t_{i+k+1}$, then $c(z)=d_i$, and the derivative of $c$ from the right at $z$ is $\dfrac k{t_{i+k+1}-z}\,(d_{i+1}-d_i)$.
+\item If $t_i<z$, then $c(x)\to d_i$ and $c'(x)\to\dfrac k{z-t_i}\,(d_i-d_{i-1})$ as $x\to z$ from the left.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:control-points-as-polar-values, thm:polar-form-of-a-polynomial}
+(1) Let $j=i+k$, so that $t_j=z<t_{j+1}$. By Theorem~\ref{thm:control-points-as-polar-values}(2) $d_i=F_j(z^{\langle k\rangle})$ and $d_{i+1}=F_j(z^{\langle k-1\rangle},t_{i+k+1})$. So the claim follows from Theorem~\ref{thm:polar-form-of-a-polynomial}(2) with $x=z$ and $y=t_{i+k+1}$. (2) Here we use the segment on
+$[t_i,t_{i+1})$, that is, $j=i$. We have $d_i=F_i(z^{\langle k\rangle})$ and $d_{i-1}=F_i(t_i,z^{\langle k-1\rangle})$, and the claim follows in the same way with $y=t_i$.
+\end{proof}
+
+So a B-spline curve with the control points $d_0,\dots,d_n$ on $[t_k,t_{n+1}]$, for which $t_1=\dots=t_k$ and $t_{n+1}=\dots=t_{n+k}$, begins at $d_0$ and ends at $d_n$, and its tangents there are the first and the last edge of the control polygon, if these points are different.
+
+\begin{corollary}[Bézier form of the segments]\label{cor:bezier-form-of-b-spline-segments}
+\uses{def:b-spline-curve, def:bezier-curve, def:polar-form-of-a-polynomial, thm:knot-insertion}
+\origin{\cite[p.~227]{Buss2003} (item (3)); \cite[p.~430]{Agoston2005} (item (3))}
+Let $c$ be the B-spline curve with the control points $d_i$, let $t_j<t_{j+1}$, and let $u=t_j$ and $v=t_{j+1}$.
+\begin{enumerate}
+\item The segment of $c$ on $[u,v)$ is the Bézier curve over $[u,v]$ with the control points $F_j(u^{\langle k-i\rangle},v^{\langle i\rangle})$ for $0\le i\le k$, where $F_j$ is as in Theorem~\ref{thm:control-points-as-polar-values}(2).
+\item If $t_{j-k+1}=u$ and $t_{j+k}=v$, these are the points $d_{j-k},\dots,d_j$.
+\item In the general case one obtains the situation of~(2) from the given knots and control points, without a change of $c$, if $u$ and $v$ are inserted as knots by Theorem~\ref{thm:knot-insertion} until each of them appears at least $k$ times. The control points after the insertion of a knot are points on the segments
+  $[d_{i-1},d_i]$ that join neighbouring control points before the insertion.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{thm:control-points-as-polar-values, thm:knot-insertion}
+Part~(1) is Theorem~\ref{thm:control-points-as-polar-values}(3) for the segment. (2) Let $0\le i\le k$. The knots $t_{j-k+i+1},\dots,t_{j+i}$ are $k-i$ times $u$ and $i$ times $v$. So $d_{j-k+i}=F_j(u^{\langle k-i\rangle},v^{\langle i\rangle})$ by Theorem~\ref{thm:control-points-as-polar-values}(2). Part~(3) follows from
+Theorem~\ref{thm:knot-insertion}, applied to the coordinates of $c$, because the numbers $\omega_i$ in that theorem lie in $[0,1]$.
+\end{proof}
+
+\begin{corollary}[Variation diminishing property]\label{cor:b-spline-curve-variation-diminishing}
+\uses{def:b-spline-curve, def:number-of-sign-changes}
+\origin{\cite[Section~13]{deBoor1993} (for plane curves given by the graph of a spline); \cite[Theorem~11.5.2.17, p.~430]{Agoston2005} (stated for intersections with planes)}
+Let $c$ be the B-spline curve with the control points $d_i$, and let $\ell\colon\mathbb{R}^d\to\mathbb{R}$ be an affine function. Then $S^-(\ell\circ c)\le S^-\bigl((\ell(d_i))_{i\in\mathbb{Z}}\bigr)$. For a curve with the control points $d_0,\dots,d_n$ on $[t_k,t_{n+1}]$ we have
+$S^-(\ell\circ c)\le S^-(\ell(d_0),\dots,\ell(d_n))$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:b-spline-curve-geometry, thm:spline-sign-changes, def:number-of-sign-changes}
+By Proposition~\ref{prop:b-spline-curve-geometry}(3) $\ell\circ c=\sum_i\ell(d_i)N_{i,k}$, so the first claim is Theorem~\ref{thm:spline-sign-changes}. For the second one we replace $\ell(d_i)$ by $0$ for $i<0$ and for $i>n$. This does not change the function on $[t_k,t_{n+1})$, and the value at $t_{n+1}$ is a limit
+from the left.
+\end{proof}
+
+So a hyperplane is crossed by the curve at most as often as by the control polygon.
+
+\begin{proposition}[Degree elevation]\label{prop:b-spline-degree-elevation}
+\uses{def:b-spline-curve, def:polar-form-of-a-polynomial}
+\origin{\cite[Section~VIII.10, p.~227]{Buss2003} (for the multiplicities)}
+Let $c$ be a B-spline curve of degree $k$ with the knot sequence $t$ in which no knot appears more than $k$ times. Let $\hat t$ be the knot sequence in which every knot of $t$ appears once more than in $t$, and let $\hat N_{i,k+1}$ be the B-splines of degree $k+1$ for $\hat t$. There are unique points $\hat d_i$ with
+$c=\sum_i\hat N_{i,k+1}\,\hat d_i$. If $\hat t_j<\hat t_{j+1}$, if $F$ is the polar form of degree $k$ of the polynomial map that is equal to $c$ on $[\hat t_j,\hat t_{j+1})$, and if $j-k-1\le i\le j$, then
+\[
+\hat d_i=\frac1{k+1}\sum_{r=1}^{k+1}F(\hat t_{i+1},\dots,\hat t_{i+r-1},\hat t_{i+r+1},\dots,\hat t_{i+k+1}).
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{prop:b-spline-curve-geometry, thm:curry-schoenberg, cor:b-spline-smoothness, thm:control-points-as-polar-values, thm:polar-form-of-a-polynomial, def:spline}
+Let $z$ be a knot that appears $m$ times in $t$. Near $z$ the curve $c$ is $k-m=(k+1)-(m+1)$ times continuously differentiable (Proposition~\ref{prop:b-spline-curve-geometry}(4)). So on an interval $[\hat t_l,\hat t_{n+1}]$ with $\hat t_l<\hat t_{l+1}$, $\hat t_n<\hat t_{n+1}$, and $n\ge l$ the coordinates of $c$ are splines of degree
+$k+1$ with the inner knots of $\hat t$ and their multiplicities, which are at most $k+1$. By Theorem~\ref{thm:curry-schoenberg} for the degree $k+1$ they are on $[\hat t_l,\hat t_{n+1})$ unique linear combinations of $\hat N_{l-k-1,k+1},\dots,\hat N_{n,k+1}$. If the interval becomes larger, the coefficients do not change, because they
+are determined on each interval $[\hat t_j,\hat t_{j+1})$ (Corollary~\ref{cor:b-spline-smoothness}(1)). So the points $\hat d_i$ exist and are unique. The formula is Theorem~\ref{thm:control-points-as-polar-values}(2) for the degree $k+1$, with the polar form of Theorem~\ref{thm:polar-form-of-a-polynomial}(3).
+\end{proof}
+
+\subsection{Equally spaced knots}\label{sec:uniform-b-spline-curves}
+
+\begin{proposition}[Distance to the control polygon]\label{prop:uniform-control-polygon-distance}
+\uses{def:b-spline-curve}
+Let $h>0$ and $t_i=hi$ for all $i$, and let $\tau_i=h\bigl(i+\frac{k+1}2\bigr)$. Let $c$ be the B-spline curve with the control points $d_i$, let $P\colon\mathbb{R}\to\mathbb{R}^d$ be the continuous map with $P(\tau_i)=d_i$ that is affine on each interval $[\tau_{i-1},\tau_i]$, and let
+$M=\sup_i|d_{i+1}-2d_i+d_{i-1}|<\infty$. Then
+\[
+|c(x)-P(x)|\le\frac{k+1}{24}\,M\qquad(x\in\mathbb{R}).
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{def:b-spline-curve, cor:b-spline-partition-of-unity, prop:b-spline-support, thm:control-points-as-polar-values, thm:polar-form-of-a-polynomial, thm:jensen-ordered-field}
+We may assume $h=1$. The number $\tau_i$ is the mean of $t_{i+1},\dots,t_{i+k}$, so $\sum_i\tau_iN_{i,k}(x)=x$ by Corollary~\ref{cor:b-spline-partition-of-unity}. For $k=1$ we have $\tau_i=t_{i+1}$ and $c(\tau_i)=d_i$, and $c$ is affine between the knots, so $c=P$. Let $k\ge2$. Then
+\[
+\sum_{r=1}^kt_{i+r}^2=k\tau_i^2+\sum_{r=1}^k\Bigl(r-\frac{k+1}2\Bigr)^2=k\tau_i^2+\frac{k(k^2-1)}{12}
+\]
+and hence
+\[
+e_2(t_{i+1},\dots,t_{i+k})=\frac12\Bigl(k^2\tau_i^2-\sum_{r=1}^kt_{i+r}^2\Bigr)=\binom k2\Bigl(\tau_i^2-\frac{k+1}{12}\Bigr).
+\]
+The polar form of $x^2$ is $\binom k2^{-1}e_2$. So $\sum_i\tau_i^2N_{i,k}(x)=x^2+\frac{k+1}{12}$ by Theorem~\ref{thm:control-points-as-polar-values}(1).
+
+Let $e\in\mathbb{R}^d$ with $|e|=1$, and let $g(x)=\langle e,P(x)\rangle$. Let $Q\colon\mathbb{R}\to\mathbb{R}$ be the continuous function with $Q(\tau_i)=\frac12M\tau_i^2$ that is affine between these points. The second differences of its values are $M$. So the functions $H=Q+g$ and $H=Q-g$ are convex, and
+$\sum_iN_{i,k}(x)H(\tau_i)\ge H(x)$ by Jensen's inequality (Theorem~\ref{thm:jensen-ordered-field}). This gives
+\[
+|\langle e,c(x)-P(x)\rangle|\le\sum_iN_{i,k}(x)\,Q(\tau_i)-Q(x)\le\frac M2\Bigl(x^2+\frac{k+1}{12}\Bigr)-\frac M2\,x^2=\frac{k+1}{24}\,M,
+\]
+since $Q(x)\ge\frac12Mx^2$. The claim follows because $e$ is arbitrary.
+\end{proof}
+
+\begin{theorem}[Subdivision for equally spaced knots]\label{thm:uniform-subdivision}
+\uses{def:b-spline-curve}
+\origin{\cite[Algorithm~12]{deBoor1993} (item (1), in the form of~(2)); \cite[pp.~464--465]{Agoston2005} (for $k=2$, without proof)}
+Let $h>0$, and let $c$ be the B-spline curve with the knots $t_i=hi$ and the control points $d_i$.
+\begin{enumerate}
+\item The curve $c$ is also the B-spline curve with the knots $\frac h2i$ and the control points
+  \[
+  d'_l=2^{-k}\sum_{i\in\mathbb{Z}}\binom{k+1}{l-2i}\,d_i\qquad(l\in\mathbb{Z}),
+  \]
+  where $\binom{k+1}r=0$ if $r<0$ or $r>k+1$.
+\item Let $q_{2i}^0=q_{2i+1}^0=d_i$ and $q_l^r=\frac12(q_{l-1}^{r-1}+q_l^{r-1})$ for $1\le r\le k$. Then $d'_l=q_l^k$.
+\item Let $k\ge2$, and let $M=\sup_i|d_{i+1}-2d_i+d_{i-1}|<\infty$. Then $|d'_{l+1}-2d'_l+d'_{l-1}|\le\frac M4$ for all $l$. If the step from $(d_i)$ to $(d'_l)$ is repeated $m$ times, and if $P_m$ is the map $P$ of Proposition~\ref{prop:uniform-control-polygon-distance} for the control points that result and the knots $2^{-m}hi$, then
+  \[
+  |c(x)-P_m(x)|\le\frac{k+1}{24}\,4^{-m}\,M\qquad(x\in\mathbb{R}).
+  \]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:b-spline-curve, ex:cardinal-b-splines, prop:uniform-control-polygon-distance}
+(1) Let $M_k$ be the B-spline with the knots $0,1,\dots,k+1$ of Example~\ref{ex:cardinal-b-splines}, also for $k=0$. We show that
+\[
+M_k(x)=2^{-k}\sum_{r=0}^{k+1}\binom{k+1}r\,M_k(2x-r).
+\]
+For $k=0$ this is clear. Let the formula hold for $k-1$. By the integral formula of that example
+\[
+\begin{aligned}
+M_k(x)&=\int_{x-1}^xM_{k-1}(u)\,du=2^{1-k}\sum_{r=0}^k\binom kr\int_{x-1}^xM_{k-1}(2u-r)\,du\\
+&=2^{-k}\sum_{r=0}^k\binom kr\int_{2x-r-2}^{2x-r}M_{k-1}(v)\,dv\\
+&=2^{-k}\sum_{r=0}^k\binom kr\bigl(M_k(2x-r)+M_k(2x-r-1)\bigr),
+\end{aligned}
+\]
+and the formula for $k$ follows from $\binom kr+\binom k{r-1}=\binom{k+1}r$. The B-splines for the knots $hi$ and $\frac h2i$ are $M_k(\frac xh-i)$ and $M_k(\frac{2x}h-i)$. So
+\[
+c(x)=\sum_iM_k\bigl(\tfrac xh-i\bigr)\,d_i=2^{-k}\sum_i\sum_{r=0}^{k+1}\binom{k+1}r\,M_k\bigl(\tfrac{2x}h-2i-r\bigr)\,d_i,
+\]
+and we collect the terms with $2i+r=l$.
+
+(2) By induction on $r$ we get $q_l^r=2^{-r}\sum_i\binom{r+1}{l-2i}d_i$: for $r=0$ only the index $i$ with $l-2i\in\{0,1\}$ contributes, and the step is the same identity for the binomial coefficients.
+
+(3) We have $(1-X)^2(1+X)^{k+1}=(1+X)^{k-1}(1-X^2)^2$. So the coefficients satisfy
+\[
+\binom{k+1}r-2\binom{k+1}{r-1}+\binom{k+1}{r-2}=\binom{k-1}r-2\binom{k-1}{r-2}+\binom{k-1}{r-4},
+\]
+and with $r=l-2i$ we get
+\[
+d'_l-2d'_{l-1}+d'_{l-2}=2^{-k}\sum_{i\in\mathbb{Z}}\binom{k-1}{l-2i}\,(d_i-2d_{i-1}+d_{i-2}).
+\]
+Since $k\ge2$, the sum of the numbers $\binom{k-1}r$ over all even $r$, or over all odd $r$, is $2^{k-2}$. So the norm of the right-hand side is at most $2^{-k}\,2^{k-2}M=\frac M4$. The last claim follows from~(1) and Proposition~\ref{prop:uniform-control-polygon-distance}.
+\end{proof}
+
+For $k=2$ the new points are $d'_{2i}=\frac34d_{i-1}+\frac14d_i$ and $d'_{2i+1}=\frac14d_{i-1}+\frac34d_i$. They divide every edge $[d_{i-1},d_i]$ of the polygon in the ratios $1:3$ and $3:1$. So the corners of the polygon are cut off. This is \emph{Chaikin's algorithm}, and by~(3) its polygons converge to the quadratic B-spline curve. For
+$k=3$ we get $d'_{2i}=\frac18(d_{i-2}+6d_{i-1}+d_i)$ and $d'_{2i+1}=\frac12(d_{i-1}+d_i)$.
+
+\begin{example}[Cubic curves with the integers as knots]\label{ex:uniform-cubic-b-spline-curves}
+\uses{def:b-spline-curve, thm:control-points-as-polar-values, cor:bezier-form-of-b-spline-segments, thm:strictly-diagonally-dominant-matrices, thm:bezier-curve-derivatives}
+\origin{\cite[(11.82), p.~415]{Agoston2005} (for the matrix)}
+Let $k=3$ and $t_i=i$ for all $i$. On $[j,j+1)$ the curve depends on the points $q_r=d_{j-3+r}$ with $0\le r\le3$. We have $q_0=F_j(j-2,j-1,j)$, $q_1=F_j(j-1,j,j+1)$, $q_2=F_j(j,j+1,j+2)$, and $q_3=F_j(j+1,j+2,j+3)$. Since $F_j$ is affine in each variable, the control points of the segment as a Bézier curve are
+\[
+\begin{aligned}
+F_j(j,j,j)&=\tfrac16(q_0+4q_1+q_2),&\qquad F_j(j,j,j+1)&=\tfrac13(2q_1+q_2),\\
+F_j(j,j+1,j+1)&=\tfrac13(q_1+2q_2),&\qquad F_j(j+1,j+1,j+1)&=\tfrac16(q_1+4q_2+q_3).
+\end{aligned}
+\]
+For example, $F_j(j,j,j+1)$ is the value at $\frac13$ of the affine map $[0,1]\to\mathbb{R}^d$ from $F_j(j-1,j,j+1)$ to $F_j(j+2,j,j+1)$, and $F_j(j,j,j)$ is the midpoint of $F_j(j-1,j,j)=\frac13(q_0+2q_1)$ and $F_j(j+1,j,j)$. In terms of $s=x-j$ this means
+\[
+c(j+s)=\tfrac16\bigl((1-s)^3q_0+(3s^3-6s^2+4)\,q_1+(-3s^3+3s^2+3s+1)\,q_2+s^3q_3\bigr).
+\]
+
+Let points $p_0,\dots,p_{m-1}$ with $m\ge1$ be given, and let $p_{i+m}=p_i$ for all $i\in\mathbb{Z}$. There is exactly one closed curve of this kind, with $d_{i+m}=d_i$, that satisfies $c(i)=p_i$ for all $i$. Indeed, the conditions are
+\[
+d_{i-3}+4d_{i-2}+d_{i-1}=6p_i\qquad(0\le i<m)
+\]
+with indices modulo $m$, and the matrix of this system of $m$ equations for $m$ points is strictly diagonally dominant for $m\ge3$ (Theorem~\ref{thm:strictly-diagonally-dominant-matrices}(1)). For $m=2$ its diagonal entries are $4$ and the others $2$, and for $m=1$ it is the number $6$.
+
+Let $d=2$ and $m=4$, and let the control points be $(1,0)$, $(0,1)$, $(-1,0)$, $(0,-1)$ in turn. The two neighbours of each point have the sum $0$. So $c(j)=\frac23d_{j-2}$ and
+\[
+c\bigl(j+\tfrac12\bigr)=\tfrac1{48}(d_{j-3}+23d_{j-2}+23d_{j-1}+d_j)=\tfrac{11}{24}(d_{j-2}+d_{j-1}).
+\]
+These points have the distances $\frac23=0.666\ldots$ and $\frac{11}{24}\sqrt2=0.648\ldots$ from the origin. So the closed curve is close to a circle about the origin, but it does not lie on one.
+\end{example}
+
+\history
+
+The definition of B-splines by a recurrence made them popular, according to Buss, who names de Boor, Cox, and Mansfield \cite[p.~200]{Buss2003}, \cite{deBoor1972}, \cite{Cox1972}. Buss and Agoston present B-spline curves with a view to computer graphics
+\cite[Chapter~VIII]{Buss2003}, \cite[Section~11.5]{Agoston2005}.
+
+The word ``blossom'' for the polar form was introduced by Ramshaw, according to Agoston \cite[p.~420]{Agoston2005}, \cite{Ramshaw1989}. Buss writes that the use of blossoms by Seidel is based on the work of de Casteljau and of Ramshaw \cite[pp.~220--221]{Buss2003}. Buss proves that the control points are values of the
+blossom with the help of de Boor's algorithm \cite[Theorem~VIII.6]{Buss2003}; here it is deduced from Marsden's identity, and the algorithm follows from it.
+
+Agoston states the variation diminishing property with a reference to a paper of Lane and Riesenfeld \cite[p.~430]{Agoston2005}, \cite{LaneRiesenfeld1983}. De Boor proves it by the insertion of knots \cite[Section~13]{deBoor1993}.
+
+The algorithm that cuts off the corners of a polygon was proposed by Chaikin, and Riesenfeld observed that the limit curves are quadratic B-spline curves, according to Agoston \cite[pp.~464--465]{Agoston2005}, \cite{Chaikin1974}. De Boor describes the subdivision by repeated averages for every degree
+\cite[Algorithm~12]{deBoor1993}. A draft of a book by Lyche and Mørken has an estimate for the distance between a spline and its control polygon for general knots \cite[Theorem~9.18]{LycheMorken2026}.
+
+% formalisation-note
+
+B-spline curves, polar forms of polynomials of one variable, and de Boor's algorithm were not found in Mathlib or in the Tau Ceti library at the commits used here. So this page has no formalisation links.

@@ -17284,6 +17284,14 @@
    "start": 53,
    "kind": "def"
   },
+  "Polynomial.all_jets_vanish_iff_dvd": {
+   "file": "TauCeti/LinearAlgebra/HermiteInterpolation.lean",
+   "module": "TauCeti.LinearAlgebra.HermiteInterpolation",
+   "line": 812,
+   "end": 821,
+   "start": 809,
+   "kind": "theorem"
+  },
   "Polynomial.charpoly_companion": {
    "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean",
    "module": "TauCeti.LinearAlgebra.Matrix.Charpoly.Companion",
@@ -17402,6 +17410,22 @@
    "line": 80,
    "end": 115,
    "start": 77,
+   "kind": "theorem"
+  },
+  "Polynomial.ordinaryHermiteJet": {
+   "file": "TauCeti/LinearAlgebra/HermiteInterpolation.lean",
+   "module": "TauCeti.LinearAlgebra.HermiteInterpolation",
+   "line": 209,
+   "end": 212,
+   "start": 207,
+   "kind": "def"
+  },
+  "Polynomial.ordinaryHermiteJet_bijective": {
+   "file": "TauCeti/LinearAlgebra/HermiteInterpolation.lean",
+   "module": "TauCeti.LinearAlgebra.HermiteInterpolation",
+   "line": 910,
+   "end": 913,
+   "start": 908,
    "kind": "theorem"
   },
   "Polynomial.separable_X_pow_card_pow_sub_X": {
@@ -44948,6 +44972,14 @@
    "start": 68,
    "kind": "theorem"
   },
+  "TauCeti.exists_iteratedDerivWithin_eq_zero_of_continuousOn": {
+   "file": "TauCeti/Analysis/Calculus/LocalExtr/Rolle.lean",
+   "module": "TauCeti.Analysis.Calculus.LocalExtr.Rolle",
+   "line": 212,
+   "end": 245,
+   "start": 207,
+   "kind": "theorem"
+  },
   "TauCeti.exists_jointEigenvector_of_pairwise_commute": {
    "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Exists.lean",
    "module": "TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists",
@@ -45276,12 +45308,28 @@
    "start": 103,
    "kind": "theorem"
   },
+  "TauCeti.exists_sub_eval_eq_hermite": {
+   "file": "TauCeti/Analysis/Calculus/HermiteInterpolation.lean",
+   "module": "TauCeti.Analysis.Calculus.HermiteInterpolation",
+   "line": 102,
+   "end": 160,
+   "start": 97,
+   "kind": "theorem"
+  },
   "TauCeti.exists_sub_eval_interpolate_eq": {
    "file": "TauCeti/Analysis/Polynomial/InterpolationError.lean",
    "module": "TauCeti.Analysis.Polynomial.InterpolationError",
    "line": 42,
    "end": 59,
    "start": 37,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_sub_linear_interpolation_eq": {
+   "file": "TauCeti/Analysis/Polynomial/InterpolationError.lean",
+   "module": "TauCeti.Analysis.Polynomial.InterpolationError",
+   "line": 65,
+   "end": 100,
+   "start": 61,
    "kind": "theorem"
   },
   "TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn": {

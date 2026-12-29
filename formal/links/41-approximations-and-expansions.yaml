@@ -192,3 +192,82 @@ thm:error-of-the-trapezoidal-rule:
       derivative is continuous. The formula of (1) is not among the
       declarations.
     checked: 2026-12-26
+
+# 04-divided-differences
+lem:polynomials-vanishing-on-nodes:
+  - decl: Polynomial.all_jets_vanish_iff_dvd
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim, for polynomials over a field and nodes with multiplicities. The vanishing
+      is expressed by Hasse derivatives, which are the derivatives divided by j! over the real
+      numbers. The claim on the product of two functions is not part of the declaration.
+    checked: 2026-12-29
+
+thm:hermite-interpolation:
+  - decl: [Polynomial.ordinaryHermiteJet, Polynomial.ordinaryHermiteJet_bijective]
+    source: tauceti
+    match: general
+    note: >-
+      Over a field in which the factorials of the orders of the prescribed derivatives are not 0.
+      The first declaration is the linear map that sends a polynomial of degree less than the
+      sum of the multiplicities to its derivatives at the nodes, and the second one says that
+      it is bijective.
+    checked: 2026-12-29
+
+prop:divided-difference-properties:
+  - decl: Lagrange.coeff_eq_sum
+    match: partial
+    note: >-
+      The formula of (4), for the leading coefficient of a polynomial over a field in terms of
+      its values at different nodes. Divided differences are not defined there, and (1), (2),
+      and (3) are not part of the declaration.
+    checked: 2026-12-29
+
+thm:divided-difference-recurrence:
+  - decl: Lagrange.interpolate_eq_add_interpolate_erase
+    match: partial
+    note: >-
+      The recurrence for the interpolating polynomials, for different nodes in a field. The
+      recurrence for the divided differences follows if one compares the leading coefficients.
+      Equal nodes are not covered.
+    checked: 2026-12-29
+
+lem:rolle-with-multiplicities:
+  - decl: TauCeti.exists_iteratedDerivWithin_eq_zero_of_continuousOn
+    source: tauceti
+    match: partial
+    note: >-
+      For derivatives within an interval t. The point ξ is only known to belong to t, while the
+      lemma has it strictly between the smallest and the largest node.
+    checked: 2026-12-29
+
+thm:hermite-interpolation-error:
+  - decl: TauCeti.exists_sub_eval_eq_hermite
+    source: tauceti
+    match: partial
+    note: >-
+      For a function of class C^(n+1) on the closed interval [a, b], with a point ξ in [a, b].
+      The theorem of the page needs the last derivative only in (a, b), and it has ξ in (a, b).
+    checked: 2026-12-29
+
+# 05-b-splines
+def:number-of-sign-changes:
+  - decl: List.signVariations
+    match: partial
+    note: >-
+      The number of sign changes of a finite list, where zeros are left out. Infinite families and
+      functions on a set of real numbers are not covered.
+    checked: 2026-12-29
+
+# 06-spline-interpolation
+thm:piecewise-polynomial-interpolation:
+  - decl: [TauCeti.exists_sub_linear_interpolation_eq, TauCeti.exists_sub_eval_eq_hermite]
+    source: tauceti
+    match: partial
+    note: >-
+      The formulas for the error on one interval: the first one for linear interpolation, that is,
+      m = 1 in (1), and the second one for Hermite interpolation, which contains (2). The
+      functions on the whole interval and the bounds for the maximum of the error are not among
+      the declarations.
+    checked: 2026-12-29

@@ -71139,6 +71139,14 @@
    "start": 988,
    "kind": "theorem"
   },
+  "Lagrange.coeff_eq_sum": {
+   "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+   "module": "Mathlib.LinearAlgebra.Lagrange",
+   "line": 490,
+   "end": 496,
+   "start": 490,
+   "kind": "theorem"
+  },
   "Lagrange.eq_interpolate_iff": {
    "file": "Mathlib/LinearAlgebra/Lagrange.lean",
    "module": "Mathlib.LinearAlgebra.Lagrange",
@@ -71154,6 +71162,14 @@
    "end": 308,
    "start": 295,
    "kind": "def"
+  },
+  "Lagrange.interpolate_eq_add_interpolate_erase": {
+   "file": "Mathlib/LinearAlgebra/Lagrange.lean",
+   "module": "Mathlib.LinearAlgebra.Lagrange",
+   "line": 440,
+   "end": 451,
+   "start": 440,
+   "kind": "theorem"
   },
   "Language": {
    "file": "Mathlib/Computability/Language.lean",
@@ -76709,6 +76725,14 @@
    "end": 739,
    "start": 735,
    "kind": "theorem"
+  },
+  "List.signVariations": {
+   "file": "Mathlib/Data/List/SignVariations.lean",
+   "module": "Mathlib.Data.List.SignVariations",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "def"
   },
   "List.splitWrtComposition": {
    "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
@@ -110813,6 +110837,21 @@
    "end": 276,
    "start": 269,
    "kind": "theorem"
+  },
+  "Polynomial.roots_countP_pos_le_signVariations": {
+   "file": "Mathlib/Algebra/Polynomial/RuleOfSigns.lean",
+   "module": "Mathlib.Algebra.Polynomial.RuleOfSigns",
+   "line": 345,
+   "end": 358,
+   "start": 343,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "100",
+     "Descartes Rule of Signs"
+    ]
+   ]
   },
   "Polynomial.separable_iff_derivative_ne_zero": {
    "file": "Mathlib/FieldTheory/Separable.lean",
@@ -148971,6 +149010,46 @@
    "line": 134,
    "end": 136,
    "start": 134,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.eval_at_0": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 85,
+   "end": 89,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.eval_at_1": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 91,
+   "end": 97,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.flip": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 77,
+   "end": 79,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.linearIndependent": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 269,
+   "end": 271,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "bernsteinPolynomial.sum": {
+   "file": "Mathlib/RingTheory/Polynomial/Bernstein.lean",
+   "module": "Mathlib.RingTheory.Polynomial.Bernstein",
+   "line": 273,
+   "end": 278,
+   "start": 273,
    "kind": "theorem"
   },
   "bernsteinPolynomial.sum_smul": {

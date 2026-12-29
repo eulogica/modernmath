@@ -633,6 +633,9 @@ stem	primary	secondary	note
 41-approximations-and-expansions/01-approximation-by-polynomials	41A10	41A36 41A50	approximation by positive operators (41A36); best approximation, Chebyshev systems (41A50)
 41-approximations-and-expansions/02-peak-functions	41A35	28A25 41A10	integrals with respect to a measure (28A25); approximation by polynomials (41A10)
 41-approximations-and-expansions/03-trapezoidal-rule	41A55	65D30 26D15	numerical integration (65D30); inequalities for integrals (26D15)
+41-approximations-and-expansions/04-divided-differences	41A05	65D05	Hermite interpolation; numerical interpolation, Newton's form (65D05)
+41-approximations-and-expansions/05-b-splines	41A15	65D07	spline approximation; numerical computation with splines, insertion of knots (65D07)
+41-approximations-and-expansions/06-spline-interpolation	41A15	41A05 65D05 65D07	spline approximation; interpolation (41A05); numerical interpolation, tridiagonal systems (65D05); numerical computation with splines (65D07)
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 43-abstract-harmonic-analysis/02-convolution-of-measures	43A10	28C10 43A05 60B15	invariant measures (28C10); measures on groups (43A05); products of independent random elements of a group (60B15)
@@ -1031,6 +1034,8 @@ stem	primary	secondary	note
 60-probability/21-brownian-motion	60J65	60G15 60G17	Gaussian processes (60G15); properties of the paths (60G17)
 60-probability/22-markov-processes	60J25	60J35	transition functions (60J35)
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
+65-numerical-analysis/01-bezier-curves	65D17	41A10	computer-aided design; the Bernstein basis of the polynomials (41A10)
+65-numerical-analysis/02-b-spline-curves	65D17	41A15 65D07	computer-aided design; spline functions (41A15); numerical computation with splines, subdivision (65D07)
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 90-operations-research/01-karush-kuhn-tucker-conditions	90C46	90C30	optimality conditions with multipliers; nonlinear programs (90C30)
