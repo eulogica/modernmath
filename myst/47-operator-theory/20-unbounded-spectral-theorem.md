@@ -291,8 +291,10 @@ $$
 For $\varepsilon>0$ let
 
 $$
-f_\varepsilon(t)=\frac1{2\pi i}\int_a^b\Bigl(\frac1{s-i\varepsilon-t}-\frac1{s+i\varepsilon-t}\Bigr)ds=\frac1\pi\int_a^b\frac{\varepsilon\,ds}{(s-t)^2+\varepsilon^2}
-=\frac1\pi\Bigl(\arctan\frac{b-t}\varepsilon-\arctan\frac{a-t}\varepsilon\Bigr).
+\begin{aligned}
+f_\varepsilon(t)&=\frac1{2\pi i}\int_a^b\Bigl(\frac1{s-i\varepsilon-t}-\frac1{s+i\varepsilon-t}\Bigr)ds=\frac1\pi\int_a^b\frac{\varepsilon\,ds}{(s-t)^2+\varepsilon^2}\\
+&=\frac1\pi\Bigl(\arctan\frac{b-t}\varepsilon-\arctan\frac{a-t}\varepsilon\Bigr).
+\end{aligned}
 $$
 
 The integrand is a function of $s\in[a,b]$ that is Lipschitz uniformly in $t\in\mathbb{R}$. So the Riemann sums converge uniformly in $t$, and $f_\varepsilon(A)$ is the integral of the operators $\frac1{2\pi i}(R(s-i\varepsilon,A)-R(s+i\varepsilon,A))$. We have $0\leq f_\varepsilon\leq1$. For $\varepsilon\downarrow0$ the functions converge to $1$ on $(a,b)$, to $\frac12$ at $a$ and $b$, and to $0$ elsewhere. The claim follows from {prf:ref}`thm-spectral-integral-rules`(2).

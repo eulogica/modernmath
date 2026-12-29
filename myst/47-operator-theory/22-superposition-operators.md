@@ -213,10 +213,13 @@ Let $E$ be a set of finite measure, $w=T1_E$, $s\in\mathbb{R}$, and $\varepsilon
 $T(s1_{B_i})=s1_{B_i}w$,
 
 $$
-\int_E|\tilde f(x,s)-sw|^q\,d\mu=\sum_{i=1}^m\int_{B_i}|\tilde f(x,s)-sw|^q\,d\mu\leq\sum_{i=1}^m\varepsilon^q|s|^q\mu(B_i)^{q/p}\leq\varepsilon^q|s|^q\mu(E)^{q/p},
+\begin{aligned}
+\int_E|\tilde f(x,s)-sw|^q\,d\mu&=\sum_{i=1}^m\int_{B_i}|\tilde f(x,s)-sw|^q\,d\mu\\
+&\leq m\,\varepsilon^q|s|^q\Bigl(\frac{\mu(E)}m\Bigr)^{q/p}\leq\varepsilon^q|s|^q\mu(E)^{q/p},
+\end{aligned}
 $$
 
-because $m\cdot m^{-q/p}\leq1$. As $\varepsilon$ is arbitrary, $\tilde f(x,s)=sw(x)$ for almost every $x\in E$. The case $s=1$ gives $w=\tilde f(x,1)$ almost everywhere on $E$. Let $b(x)=\tilde f(x,1)$. Since $X$ is a countable union of sets of finite measure, $\tilde f(x,s)=b(x)s$ for almost every $x\in X$ and all $s\in\mathbb{Q}$, hence for all $s\in\mathbb{R}$ by continuity. Moreover
+because $p\leq q$. As $\varepsilon$ is arbitrary, $\tilde f(x,s)=sw(x)$ for almost every $x\in E$. The case $s=1$ gives $w=\tilde f(x,1)$ almost everywhere on $E$. Let $b(x)=\tilde f(x,1)$. Since $X$ is a countable union of sets of finite measure, $\tilde f(x,s)=b(x)s$ for almost every $x\in X$ and all $s\in\mathbb{Q}$, hence for all $s\in\mathbb{R}$ by continuity. Moreover
 $T1_B=b1_B$ if $\mu(B)<\infty$.
 
 For $c>0$ let $B$ be a set with $0<\mu(B)<\infty$ on which $|b|\geq c$. Then $c\,\mu(B)^{1/q}\leq\|b1_B\|_q\leq\|T\|\,\mu(B)^{1/p}$. If $p=q$, this gives $c\leq\|T\|$. So $|b|\leq\|T\|$ almost everywhere, and $b\in L^\infty$. If $p<q$, then $B$ contains sets of every measure $t\in(0,\mu(B))$ ({prf:ref}`thm-values-of-atomless-measures`), so $c\leq\|T\|\,t^{1/p-1/q}$ for all these $t$, which is
@@ -341,7 +344,10 @@ $m\in\mathbb{N}$ the function $g_m=g1_{E\cap\{|g|\leq m\}}$ belongs to $L^2$, an
 *Step 2.* Let $s,t\in\mathbb{Q}$, and let $u_k=\bigl(\frac{s+t}2+\frac{s-t}2r_k\bigr)1_E$. This function has the values $s$ and $t$ on $E$. The functions in the dual $L^{p'}$ of $L^p$, or $L^\infty$ if $p=1$ ({prf:ref}`thm-lp-duals`), are integrable on $E$. So $u_k\rightharpoonup\frac{s+t}21_E$ in $L^p$ by Step 1. Moreover
 
 $$
-\int_EF(x,u_k)\,d\mu=\int_E\Bigl(\frac{1+r_k}2F(x,s)+\frac{1-r_k}2F(x,t)\Bigr)\,d\mu\longrightarrow\int_E\frac{F(x,s)+F(x,t)}2\,d\mu ,
+\begin{aligned}
+\int_EF(x,u_k)\,d\mu&=\int_E\Bigl(\frac{1+r_k}2F(x,s)+\frac{1-r_k}2F(x,t)\Bigr)\,d\mu\\
+&\longrightarrow\int_E\frac{F(x,s)+F(x,t)}2\,d\mu ,
+\end{aligned}
 $$
 
 again by Step 1, because $F(\cdot,s)$ and $F(\cdot,t)$ are integrable on $E$. Outside $E$ all these functions are $0$. So (d) gives
@@ -435,7 +441,10 @@ Let $n\geq3$, $p=2^*$, and $f(x,s)=|s|^{p-2}s$. The inclusion of $H^1_0(\Omega)$
 Let $x_0\in\Omega$, and let $\varphi\neq0$ be a function in $C_c^\infty(\mathbb{R}^n)$ that vanishes outside the unit ball. For large $k$ the functions $u_k(x)=k^{(n-2)/2}\varphi(k(x-x_0))$ belong to $H^1_0(\Omega)$. The substitution $y=k(x-x_0)$ gives
 
 $$
-\|\nabla u_k\|_2=\|\nabla\varphi\|_2,\qquad\|u_k\|_p=\|\varphi\|_p,\qquad\|u_k\|_2=\tfrac1k\|\varphi\|_2,\qquad\int_\Omega|u_k|^{p-1}\,dx=k^{-(n-2)/2}\int|\varphi|^{p-1}\,dy .
+\begin{aligned}
+\|\nabla u_k\|_2&=\|\nabla\varphi\|_2,&\|u_k\|_p&=\|\varphi\|_p,\\
+\|u_k\|_2&=\tfrac1k\|\varphi\|_2,&\int_\Omega|u_k|^{p-1}\,dx&=k^{-(n-2)/2}\int|\varphi|^{p-1}\,dy .
+\end{aligned}
 $$
 
 So $u_k\to0$ in $L^2(\Omega)$ and $(\nabla u_k)$ is bounded in $L^2$. Hence $u_k\rightharpoonup0$ in $H^1_0(\Omega)$ ({prf:ref}`prop-sobolev-weak-limits`(2)), while $\Phi(u_k)=\frac1p\|\varphi\|_p^p$ does not tend to $\Phi(0)=0$. Suppose that a subsequence of $(D\Phi(u_k))$ converges to $\ell$ in $H^{-1}(\Omega)$. For $v\in C_c^\infty(\Omega)$ we have

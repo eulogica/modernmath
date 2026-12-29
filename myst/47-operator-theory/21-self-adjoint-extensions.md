@@ -234,8 +234,10 @@ $$
 Let $T$ be a symmetric operator on $H$. For a linear isometry $V$ from a closed subspace $D(V)$ of $N_i(T)$ into $N_{-i}(T)$ let $T_V$ be the restriction of $T^*$ to
 
 $$
-D(T_V)=\{x+u+Vu:x\in D(\overline T),\ u\in D(V)\},\qquad\text{so that}\quad T_V(x+u+Vu)=\overline Tx+iu-iVu.
+D(T_V)=\{x+u+Vu:x\in D(\overline T),\ u\in D(V)\},
 $$
+
+so that $T_V(x+u+Vu)=\overline Tx+iu-iVu$.
 
 1. The map $V\mapsto T_V$ is a bijection from the set of these isometries onto the set of the closed symmetric operators $S$ on $H$ with $T\subseteq S$.
 1. The deficiency subspace $N_i(T_V)$ is the orthogonal complement of $D(V)$ in $N_i(T)$, and $N_{-i}(T_V)$ is the orthogonal complement of the range of $V$ in $N_{-i}(T)$. In particular $T_V$ is self-adjoint if and only if $V$ is a unitary operator from $N_i(T)$ onto $N_{-i}(T)$.
@@ -274,7 +276,10 @@ Let $T$ be a symmetric operator on $H$, and let $C$ be a conjugation on $H$ with
 Let $\lambda\in\mathbb{C}\setminus\mathbb{R}$ and $y\in N_\lambda(T)$. For $x\in D(T)$ we have
 
 $$
-\langle Tx,Cy\rangle=\langle y,CTx\rangle=\langle y,TCx\rangle=\langle T^*y,Cx\rangle=\langle\lambda y,Cx\rangle=\langle x,C(\lambda y)\rangle=\langle x,\overline\lambda Cy\rangle.
+\begin{aligned}
+\langle Tx,Cy\rangle&=\langle y,CTx\rangle=\langle y,TCx\rangle=\langle T^*y,Cx\rangle\\
+&=\langle\lambda y,Cx\rangle=\langle x,C(\lambda y)\rangle=\langle x,\overline\lambda Cy\rangle.
+\end{aligned}
 $$
 
 So $Cy\in N_{\overline\lambda}(T)$. Hence $C$ maps $N_i(T)$ into $N_{-i}(T)$ and $N_{-i}(T)$ into $N_i(T)$. Since $C^2=I$, these maps are bijective, and $C$ maps orthonormal bases to orthonormal bases.
@@ -325,7 +330,7 @@ $A'\subseteq T_F$, and $A'=T_F$ by {prf:ref}`prop-essentially-self-adjoint`(2).
 On $H=L^2([0,1])$ let $W$ be the space of the absolutely continuous functions $u$ with $u'\in L^2([0,1])$, and let $Tu=-iu'$ with the domain $\{u\in W:u(0)=u(1)=0\}$. This operator is closed ({prf:ref}`ex-parts-spectrum-differentiation`) and densely defined. For $u,w\in W$ integration by parts gives
 
 $$
-\langle-iu',w\rangle-\langle u,-iw'\rangle=-i\int_0^1(u\overline w)'\,dx=-i\bigl(u(1)\overline{w(1)}-u(0)\overline{w(0)}\bigr).\tag{B}
+\langle-iu',w\rangle-\langle u,-iw'\rangle=-i\bigl(u(1)\overline{w(1)}-u(0)\overline{w(0)}\bigr).\tag{B}
 $$
 
 So $T$ is symmetric.
@@ -367,10 +372,10 @@ $\sigma(T)=\{\lambda:\operatorname{Im}\lambda\leq0\}$. So there is no self-adjoi
 On $H=L^2((0,\infty))$ let $W^{2,2}$ be the space of the functions $u$ with $u,u',u''\in L^2((0,\infty))$. Let $Tu=-u''$ with the domain $\{u\in W^{2,2}:u(0)=u'(0)=0\}$. By formula (H) of {prf:ref}`ex-momentum-half-line`, for $u,w\in W^{2,2}$
 
 $$
-\langle-u'',w\rangle-\langle u,-w''\rangle=u'(0)\overline{w(0)}-u(0)\overline{w'(0)},\qquad\langle Tu,u\rangle=\|u'\|^2\geq0\text{ for }u\in D(T).\tag{S}
+\langle-u'',w\rangle-\langle u,-w''\rangle=u'(0)\overline{w(0)}-u(0)\overline{w'(0)}.\tag{S}
 $$
 
-So $T$ is symmetric and bounded below by $0$, and it commutes with the conjugation $u\mapsto\overline u$.
+For $u\in D(T)$ formula (H) also gives $\langle Tu,u\rangle=\|u'\|^2\geq0$. So $T$ is symmetric and bounded below by $0$, and it commutes with the conjugation $u\mapsto\overline u$.
 
 *The adjoint* is $T^*w=-w''$ with the domain $W^{2,2}$. By (S) it extends this operator. Let $w\in D(T^*)$ and $z=T^*w$. With test functions we see that $-z$ is the second weak derivative $w''$ of $w$. We extend $w+z$ by $0$ to a function $g\in L^2(\mathbb{R})$. By {prf:ref}`ex-momentum-operator-line` there is
 $v\in W^{2,2}(\mathbb{R})$ with $v-v''=g$. The function $h=w-v$ on $(0,\infty)$ satisfies $h''=h$. So $(e^{-x}(h'+h))'=0$, and $h'+h=ae^x$ for a constant $a$. Then $(e^xh)'=ae^{2x}$, and $h=\frac a2e^x+be^{-x}$ for a constant $b$. Since $h\in L^2((0,\infty))$, we get $a=0$. So $w=v+be^{-x}\in W^{2,2}$. Moreover $T$ is closed: the domain of $\overline T=T^{**}$ consists of functions
