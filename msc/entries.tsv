@@ -974,5 +974,6 @@ stem	primary	secondary	note
 62-statistics/01-posterior-distributions-and-decisions	62C10	62C20 62F15 62B15	minimax procedures (62C20); posterior distributions (62F15); comparison of experiments (62B15)
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
+81-quantum-theory/01-quantum-states	81P16	47B65 46N50 15B57	states as positive operators (47B65); quantum physics (46N50); Hermitian and unitary matrices, Pauli matrices (15B57)
 94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
 94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance

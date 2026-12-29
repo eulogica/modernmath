@@ -1,0 +1,88 @@
+# Formalisations of statements of the area Quantum theory (81-XX)
+# (see formal/README.md).
+
+# 01-quantum-states
+
+prop:trace-positive-products:
+  - decl: Matrix.PosSemidef.dotProduct_mulVec_zero_iff
+    match: partial
+    note: >-
+      This is (1), for matrices over a star-ordered ring. That the trace of the
+      product of two positive semidefinite matrices is at least 0, and is 0 only
+      if the product is 0, was not found in Mathlib at this commit.
+    checked: 2026-12-29
+
+thm:density-operators-functionals:
+  - decl: CStarMatrix.existsUnique_trace_mul_eq
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for matrices over a commutative semiring. The condition on
+      R for the functional to be positive was not found in Mathlib or Tau Ceti
+      at these commits.
+    checked: 2026-12-29
+
+thm:extreme-density-operators:
+  - decl: [CStarMatrix.vectorFunctional_mem_stateSpace,
+      CStarMatrix.vectorFunctional_mem_extremePoints_stateSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The two say that the functional given by a unit vector is a state of the
+      algebra of matrices and is pure. The converse, and the statements on
+      density operators themselves, were not found in Mathlib or Tau Ceti at
+      these commits.
+    checked: 2026-12-29
+
+def:pauli-matrices:
+  - decl: [TauCeti.pauli, TauCeti.pauli_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      The declaration is the map that sends r to the matrix with the entries of
+      the definition; the three matrices are its values at the standard basis.
+    checked: 2026-12-29
+
+prop:pauli-matrices:
+  - decl: [TauCeti.pauli_mul_pauli, TauCeti.pauli_mul_self,
+      TauCeti.pauli_mul_sub_mul_pauli, TauCeti.isHermitian_pauli,
+      TauCeti.pauli_injective, TauCeti.exists_pauli_eq_iff,
+      TauCeti.trace_pauli_mul_pauli, TauCeti.det_pauli]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are (1), the next three are (2), and the last one is the
+      determinant in (4) for t = 0. The expansion in (3) and the eigenvalues in
+      (4) were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+thm:rotations-bloch-ball:
+  - decl: [TauCeti.pauliRotation_eq_iff,
+      TauCeti.pauliRotation_mem_specialOrthogonalGroup,
+      TauCeti.pauliRotationHom, TauCeti.pauliRotation_eq_one_iff,
+      TauCeti.SU2.toSO3, TauCeti.SU2.toSO3_eq_one_iff,
+      TauCeti.SU2.toSO3_surjective, TauCeti.SU2.coe_toSO3_torusHom]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1), the next five are (3), and the last one is the
+      rotation in (2) for the third coordinate axis. The formula in (2) for any
+      axis was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2026-12-29
+
+prop:von-neumann-equation:
+  - decl: [TauCeti.hamiltonianPropagator_const,
+      TauCeti.hamiltonianPropagator_mem_unitary,
+      TauCeti.hamiltonianPropagator_add,
+      TauCeti.hasDerivAt_hamiltonianPropagator,
+      TauCeti.eq_hamiltonianPropagator_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      These concern the operators U(t) in (1), also for a Hamiltonian that
+      depends continuously on the time: the exponential for a constant one, that
+      U(t) is unitary, the composition of two of them, and the equation that U
+      satisfies, with the uniqueness of its solutions. The equation for the
+      density operator in (2) was not found in Mathlib or Tau Ceti at these
+      commits.
+    checked: 2026-12-29

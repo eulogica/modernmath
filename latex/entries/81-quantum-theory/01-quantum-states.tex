@@ -1,0 +1,435 @@
+\section{Density operators and quantum states}\label{sec:density-operators}
+
+A \emph{density operator} on a finite-dimensional complex Hilbert space is a positive operator with trace $1$. In quantum theory the states of a
+system with this Hilbert space are described by density operators, and the mean value of an observable $A$ in the state $\rho$ is the trace of
+$\rho A$. For example, the orthogonal projection onto the line spanned by a unit vector is a density operator, and so is $n^{-1}I$ on a space
+of dimension $n$. The density operators form a compact convex set, whose extreme points are the projections onto lines. In dimension $2$
+this set is a ball in a space of dimension $3$, and conjugation by a unitary matrix is a rotation of the ball.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:density-operator}: density operators, pure states, and mixed states.
+\item Proposition~\ref{prop:trace-positive-products}: the trace of a product of two positive operators.
+\item Theorem~\ref{thm:density-operators-functionals}: density operators and the states of the C*-algebra $B(H)$.
+\item Proposition~\ref{prop:same-pure-state}: when two unit vectors give the same pure state.
+\item Theorem~\ref{thm:extreme-density-operators}: the extreme points of the set of density operators.
+\item Proposition~\ref{prop:purity-density-operator}: the trace of the square of a density operator.
+\item Theorem~\ref{thm:ensembles-density-operator}: all ways to write a density operator as a mixture of pure states.
+\item Definition~\ref{def:pauli-matrices} and Proposition~\ref{prop:pauli-matrices}: the Pauli matrices and their rules.
+\item Theorem~\ref{thm:bloch-ball}: the density operators on $\mathbb{C}^2$ form a ball.
+\item Example~\ref{ex:bloch-vectors}: the points of the ball that belong to some pure states.
+\item Theorem~\ref{thm:rotations-bloch-ball}: unitary matrices and rotations of the ball.
+\item Proposition~\ref{prop:von-neumann-equation}: how a state changes with time.
+\end{itemize}
+
+Throughout, $H$ is a complex Hilbert space of finite dimension $n\geq1$, whose inner product is linear in the first variable, $B(H)$ is the
+algebra of the linear maps $H\to H$, and $\operatorname{tr}$ is the trace. For $x,y\in H$ the operator $\theta_{x,y}$ is given by
+$\theta_{x,y}z=\langle z,y\rangle x$ (Definition~\ref{def:rank-one-operator}); in the notation of physics it is $|x\rangle\langle y|$. If $v$ is
+a unit vector, then $\theta_{v,v}$ is the orthogonal projection onto $\mathbb{C}v$. The rules of Proposition~\ref{prop:rank-one-operators} for
+these operators, the formulas $\operatorname{tr}\theta_{x,y}=\langle x,y\rangle$ and $\operatorname{tr}(ST)=\operatorname{tr}(TS)$
+(Corollary~\ref{cor:spectral-invariants}, Proposition~\ref{prop:trace-of-a-product}), and hence $\operatorname{tr}(T\theta_{x,y})=\langle
+Tx,y\rangle$, are used without further mention.
+
+\begin{definition}[Density operators]\label{def:density-operator}
+\uses{def:positive-operator, def:rank-one-operator, cor:spectral-invariants}
+\origin{\cite[Theorem~2.5, p.~101]{NielsenChuang2010}; \cite[Definition~2.5, p.~62]{Watrous2018}}
+A \emph{density operator} on $H$, or a \emph{state} of $H$, is a positive operator $\rho\in B(H)$ with $\operatorname{tr}\rho=1$. The set of
+these operators is denoted by $D(H)$. For $H=\mathbb{C}^n$ the elements of $D(H)$ are also called \emph{density matrices}. For a unit
+vector $v\in H$ the operator $\theta_{v,v}$ is the \emph{pure state} given by $v$. A state that is not of this form is a \emph{mixed state}. The
+number $\operatorname{tr}(\rho A)$ is the \emph{expectation} of $A\in B(H)$ in the state $\rho$; for $\rho=\theta_{v,v}$ it is $\langle
+Av,v\rangle$. The state $n^{-1}I$ is the \emph{maximally mixed state}.
+\end{definition}
+
+The operator $\theta_{v,v}$ is a density operator, because it is positive and has the trace $\langle v,v\rangle=1$. If $n=1$, then $I$ is the
+only density operator, and it is a pure state.
+
+\begin{proposition}[Trace of a product of positive operators]\label{prop:trace-positive-products}
+\uses{def:positive-operator, def:matrix-trace}
+Let $A,B\in B(H)$ be positive.
+\begin{enumerate}
+\item If $x\in H$ and $\langle Ax,x\rangle=0$, then $Ax=0$.
+\item The number $\operatorname{tr}(AB)$ is real and at least $0$. It is $0$ if and only if $AB=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:cauchy-schwarz, thm:finite-dimensional-spectral-theorem, cor:spectral-invariants, prop:rank-one-operators}
+(1) The form $(x,y)\mapsto\langle Ax,y\rangle$ is a semi-inner product, so $|\langle Ax,y\rangle|^2\leq\langle Ax,x\rangle\langle Ay,y\rangle$ for
+all $x,y\in H$ by the Cauchy--Schwarz inequality (Proposition~\ref{prop:cauchy-schwarz}). If $\langle Ax,x\rangle=0$, then $Ax$ is orthogonal to
+every $y$.
+
+(2) By Theorem~\ref{thm:finite-dimensional-spectral-theorem} there are an orthonormal basis $e_1,\dots,e_n$ of $H$ and real numbers $a_i$ with
+$A=\sum_ia_i\theta_{e_i,e_i}$, and $a_i=\langle Ae_i,e_i\rangle\geq0$. So $\operatorname{tr}(AB)=\operatorname{tr}(BA)=\sum_ia_i\langle
+Be_i,e_i\rangle\geq0$. If this sum is $0$, then for each $i$ either $a_i=0$, or $\langle Be_i,e_i\rangle=0$ and $Be_i=0$ by (1). Hence
+$BA=\sum_ia_i\theta_{Be_i,e_i}=0$, and $AB=(BA)^*=0$. The converse is clear.
+\end{proof}
+
+\begin{theorem}[Density operators as states of $B(H)$]\label{thm:density-operators-functionals}
+\uses{def:density-operator, def:state}
+\origin{\cite[Sections~3 and~4]{vonNeumann1927Probability}, as translated in \cite[Section~3.3, pp.~89--92]{Duncan2025}}
+For $R\in B(H)$ let $f_R\colon B(H)\to\mathbb{C}$ be the linear functional $f_R(A)=\operatorname{tr}(RA)$.
+\begin{enumerate}
+\item The map $R\mapsto f_R$ is a linear bijection of $B(H)$ onto the space of all linear functionals on $B(H)$.
+\item The functional $f_R$ is positive if and only if $R\geq0$. It is a state of the C*-algebra $B(H)$ if and only if $R$ is a density operator.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:trace-positive-products, prop:hilbert-positive-operators, prop:rank-one-operators, cor:spectral-invariants, prop:rayleigh-norm}
+(1) The map is linear, and both spaces have dimension $n^2$. It is injective, because $f_R(\theta_{x,y})=\langle Rx,y\rangle$ for all $x,y\in H$, so
+that $f_R=0$ only for $R=0$.
+
+(2) If $R\geq0$, then $f_R(A)\geq0$ for all $A\geq0$ by Proposition~\ref{prop:trace-positive-products}. If $f_R$ is positive, then $\langle
+Rx,x\rangle=f_R(\theta_{x,x})\geq0$ for all $x\in H$, so $R\geq0$ by Proposition~\ref{prop:hilbert-positive-operators}(1). Let now $f_R$ be
+positive. We show that $\|f_R\|=\operatorname{tr}R$. Write $R=\sum_i\theta_{u_i,u_i}$ (Corollary~\ref{cor:spectral-invariants}(3)). For
+$A\in B(H)$ we get
+\[
+|f_R(A)|=\Bigl|\sum_i\langle Au_i,u_i\rangle\Bigr|\leq\|A\|\sum_i\|u_i\|^2=\|A\|\operatorname{tr}R ,
+\]
+and equality holds for $A=I$. So $f_R$ is a state if and only if $R\geq0$ and $\operatorname{tr}R=1$.
+\end{proof}
+
+So a state $\rho$ is determined by the expectations of all operators, and even by those of the self-adjoint ones, since these span $B(H)$. The
+functional that belongs to a unit vector $v$ is the vector state $A\mapsto\langle Av,v\rangle$.
+
+\begin{proposition}[Equal and orthogonal pure states]\label{prop:same-pure-state}
+\uses{def:density-operator}
+\origin{\cite[Section~4]{vonNeumann1927Probability}, as translated in \cite[Section~3.4, p.~95]{Duncan2025};
+  \cite[equation~(2.13), p.~64]{Watrous2018}}
+Let $v,w\in H$ be unit vectors.
+\begin{enumerate}
+\item We have $\theta_{v,v}=\theta_{w,w}$ if and only if $w=cv$ for some $c\in\mathbb{C}$ with $|c|=1$.
+\item We have $0\leq\operatorname{tr}(\theta_{v,v}\theta_{w,w})=|\langle v,w\rangle|^2\leq1$. The value $1$ is taken if and only if
+  $\theta_{v,v}=\theta_{w,w}$, and the value $0$ if and only if $\theta_{v,v}\theta_{w,w}=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:trace-positive-products, prop:rank-one-operators, prop:cauchy-schwarz}
+(1) If $w=cv$ with $|c|=1$, then $\theta_{w,w}=|c|^2\theta_{v,v}=\theta_{v,v}$. Conversely, if the two operators are equal, then
+$w=\theta_{w,w}w=\theta_{v,v}w=\langle w,v\rangle v$, and $|\langle w,v\rangle|=\|w\|=1$.
+
+(2) We have $\operatorname{tr}(\theta_{v,v}\theta_{w,w})=\langle\theta_{v,v}w,w\rangle=|\langle v,w\rangle|^2$. By the Cauchy--Schwarz inequality this
+is at most $1$. If it is $1$, then $\|w-\langle w,v\rangle v\|^2=1-|\langle w,v\rangle|^2=0$, and (1) applies. The converse holds because
+$\theta_{v,v}^2=\theta_{v,v}$ has trace $1$. The last claim is Proposition~\ref{prop:trace-positive-products}(2).
+\end{proof}
+
+\begin{theorem}[Extreme points of the set of states]\label{thm:extreme-density-operators}
+\uses{def:density-operator, def:extreme-point, def:pure-state}
+\origin{\cite[Section~4]{vonNeumann1927Probability}, as translated in \cite[Section~3.4, pp.~92--95]{Duncan2025};
+  \cite[Section~2.1.2, p.~64]{Watrous2018}}
+\begin{enumerate}
+\item The set $D(H)$ is convex and compact in the finite-dimensional space $B(H)$.
+\item For every $\rho\in D(H)$ there are an orthonormal basis $e_1,\dots,e_n$ of $H$ and numbers $p_1,\dots,p_n\geq0$ with $\sum_ip_i=1$ and
+  $\rho=\sum_ip_i\theta_{e_i,e_i}$. The $p_i$ are the eigenvalues of $\rho$, with their multiplicities. So every state is a convex combination of
+  at most $\dim H$ pure states.
+\item The extreme points of $D(H)$ are the pure states.
+\item The state $A\mapsto\operatorname{tr}(\rho A)$ of the C*-algebra $B(H)$ is pure if and only if $\rho$ is a pure state.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:finite-dimensional-spectral-theorem, cor:spectral-invariants, prop:heine-borel-normed, prop:trace-positive-products,
+  thm:density-operators-functionals, prop:hilbert-adjoint, prop:hilbert-positive-operators}
+(2) This is Theorem~\ref{thm:finite-dimensional-spectral-theorem} for $\rho$: the eigenvalues of a positive operator are at least $0$, and their sum
+is $\operatorname{tr}\rho=1$.
+
+(1) A convex combination of positive operators is positive, and the trace is linear. So $D(H)$ is convex. It is closed, because it is given by the
+conditions $\rho^*=\rho$, $\operatorname{tr}\rho=1$, and $\langle\rho x,x\rangle\geq0$ for all $x\in H$. For $\rho$ as in (2) and $x\in H$ we have
+$\|\rho x\|^2=\sum_ip_i^2|\langle x,e_i\rangle|^2\leq\|x\|^2$, so $\|\rho\|\leq1$, and $D(H)$ is bounded. Hence it is compact
+(Proposition~\ref{prop:heine-borel-normed}).
+
+(3) Let $v$ be a unit vector and $\theta_{v,v}=t\sigma+(1-t)\tau$ with $\sigma,\tau\in D(H)$ and $0<t<1$. If $x\in H$ is orthogonal to $v$, then
+$0=\langle\theta_{v,v}x,x\rangle=t\langle\sigma x,x\rangle+(1-t)\langle\tau x,x\rangle$, and both terms are at least $0$. So
+$\langle\sigma x,x\rangle=0$, and $\sigma x=0$ by Proposition~\ref{prop:trace-positive-products}(1). The range of the self-adjoint operator $\sigma$
+is orthogonal to its kernel, so it is contained in $\mathbb{C}v$. Hence $\sigma=c\,\theta_{v,v}$ for some number $c$, and
+$c=\operatorname{tr}\sigma=1$. In the same way $\tau=\theta_{v,v}$. So $\theta_{v,v}$ is an extreme point. Conversely, let $\rho\in D(H)$ be
+an extreme point, and write it as in (2). Some $p_j$ is not $0$. If $p_j<1$, then
+\[
+\rho=p_j\theta_{e_j,e_j}+(1-p_j)\sigma,\qquad\sigma=\sum_{i\neq j}\frac{p_i}{1-p_j}\,\theta_{e_i,e_i}\in D(H),
+\]
+and $\sigma\neq\theta_{e_j,e_j}$, because $\sigma e_j=0$. This contradicts the choice of $\rho$. So $p_j=1$, and $\rho=\theta_{e_j,e_j}$.
+
+(4) By Theorem~\ref{thm:density-operators-functionals} the map $\rho\mapsto f_\rho$ is an affine bijection of $D(H)$ onto the set of the states of
+$B(H)$, so it maps the extreme points of the first set onto those of the second. Now apply (3).
+\end{proof}
+
+\begin{proposition}[Trace of the square of a state]\label{prop:purity-density-operator}
+\uses{def:density-operator}
+\origin{\cite[Exercise~2.71, p.~103]{NielsenChuang2010}}
+For $\rho\in D(H)$ we have $n^{-1}\leq\operatorname{tr}(\rho^2)\leq1$. The upper bound is attained if and only if $\rho$ is a pure state, and the
+lower bound if and only if $\rho=n^{-1}I$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:extreme-density-operators}
+Write $\rho=\sum_ip_i\theta_{e_i,e_i}$ as in Theorem~\ref{thm:extreme-density-operators}(2), so that $\operatorname{tr}(\rho^2)=\sum_ip_i^2$. Since
+$0\leq p_i\leq1$, we have $\sum_ip_i^2\leq\sum_ip_i=1$, and equality holds only if all $p_i$ are $0$ or $1$. Then exactly one of them is $1$, and
+$\rho$ is pure. Conversely $\operatorname{tr}(\theta_{v,v}^2)=\operatorname{tr}\theta_{v,v}=1$ for every unit vector $v$. Moreover
+$\sum_i(p_i-n^{-1})^2=\sum_ip_i^2-n^{-1}$, which gives the lower bound and the case of equality.
+\end{proof}
+
+A mixed state is a mixture of pure states in many ways. The following theorem describes all of them. An \emph{ensemble} is a finite family of
+unit vectors $v_1,\dots,v_k$ of $H$ with weights $p_1,\dots,p_k\geq0$ such that $\sum_ip_i=1$; its density operator is $\sum_ip_i\theta_{v_i,v_i}$.
+
+\begin{theorem}[Ensembles with the same density operator]\label{thm:ensembles-density-operator}
+\uses{def:density-operator, def:unitary-matrix}
+\origin{\cite[Theorem~2.6, p.~103]{NielsenChuang2010}}
+\source{\cite[Theorem~2.6, pp.~103--105]{NielsenChuang2010}; see also \cite[Theorem~2.12, p.~72]{Watrous2018}}
+\begin{enumerate}
+\item Let $x_1,\dots,x_k$ and $y_1,\dots,y_k$ be vectors of $H$. Then $\sum_i\theta_{x_i,x_i}=\sum_j\theta_{y_j,y_j}$ if and only if there is a
+  unitary $k\times k$ matrix $(u_{ji})$ with $y_j=\sum_iu_{ji}x_i$ for $j=1,\dots,k$.
+\item Let $(p_i,v_i)_{i\leq k}$ and $(q_j,w_j)_{j\leq l}$ be ensembles in $H$, let $m=\max\{k,l\}$, and put $\sqrt{p_i}\,v_i=0$ for $k<i\leq m$ and
+  $\sqrt{q_j}\,w_j=0$ for $l<j\leq m$. The two ensembles have the same density operator if and only if there is a unitary $m\times m$ matrix
+  $(u_{ji})$ with $\sqrt{q_j}\,w_j=\sum_iu_{ji}\sqrt{p_i}\,v_i$ for $j=1,\dots,m$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:rank-one-operators, prop:hilbert-adjoint, prop:extension-of-isometries, prop:matrices-of-isometries}
+(2) follows from (1). To prove (1), let $e_1,\dots,e_k$ be the standard basis of $\mathbb{C}^k$, and let $S,T\colon\mathbb{C}^k\to H$ be the linear
+maps with $Te_i=x_i$ and $Se_j=y_j$. Then $T=\sum_i\theta_{x_i,e_i}$, so $TT^*=\sum_i\theta_{x_i,x_i}$, and in the same way
+$SS^*=\sum_j\theta_{y_j,y_j}$.
+
+Suppose that $TT^*=SS^*$. For $h\in H$ we have $\|T^*h\|^2=\langle TT^*h,h\rangle=\langle SS^*h,h\rangle=\|S^*h\|^2$. So $T^*h\mapsto S^*h$ is a
+well-defined linear isometry of the range of $T^*$ into $\mathbb{C}^k$. By Proposition~\ref{prop:extension-of-isometries} there is a unitary
+operator $V$ on $\mathbb{C}^k$ with $VT^*=S^*$, and hence $S=TV^*$. Let $u_{ji}=\langle V^*e_j,e_i\rangle$. The matrix $(u_{ji})$ is the
+transpose of the matrix of the unitary operator $V^*$, so it is unitary. Finally $y_j=TV^*e_j=\sum_iu_{ji}Te_i=\sum_iu_{ji}x_i$.
+
+Conversely, if $y_j=\sum_iu_{ji}x_i$ with a unitary matrix $(u_{ji})$, then
+\[
+\sum_j\theta_{y_j,y_j}=\sum_{i,l}\Bigl(\sum_ju_{ji}\overline{u_{jl}}\Bigr)\theta_{x_i,x_l}=\sum_i\theta_{x_i,x_i}. \qedhere
+\]
+\end{proof}
+
+The rest of the page is about dimension $2$, the case of a \emph{qubit}. For $r=(r_1,r_2,r_3)$ and $s=(s_1,s_2,s_3)$ in $\mathbb{R}^3$ let $r\cdot
+s=r_1s_1+r_2s_2+r_3s_3$ be the scalar product, $|r|=\sqrt{r\cdot r}$ the length, and
+\[
+r\times s=(r_2s_3-r_3s_2,\;r_3s_1-r_1s_3,\;r_1s_2-r_2s_1)
+\]
+the vector product. It is orthogonal to $r$ and $s$, and $(r\times s)\times r=(r\cdot r)s-(r\cdot s)r$.
+
+\begin{definition}[Pauli matrices]\label{def:pauli-matrices}
+\uses{}
+\origin{\cite[Figure~2.2, p.~65, and Exercise~2.60, p.~90]{NielsenChuang2010}}
+The \emph{Pauli matrices} are
+\[
+\sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+\sigma_2=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\qquad
+\sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+For $r\in\mathbb{R}^3$ let
+\[
+\sigma(r)=r_1\sigma_1+r_2\sigma_2+r_3\sigma_3=\begin{pmatrix}r_3&r_1-ir_2\\r_1+ir_2&-r_3\end{pmatrix}.
+\]
+\end{definition}
+
+\begin{proposition}[Rules for the Pauli matrices]\label{prop:pauli-matrices}
+\uses{def:pauli-matrices, def:matrix-trace}
+\origin{\cite[Exercises~2.40 to~2.43, pp.~77--78, and Exercise~2.60, p.~90]{NielsenChuang2010}}
+Let $r,s\in\mathbb{R}^3$.
+\begin{enumerate}
+\item We have $\sigma(r)\sigma(s)=(r\cdot s)I+i\,\sigma(r\times s)$. In particular $\sigma(r)^2=|r|^2I$, $\sigma(r)\sigma(s)-\sigma(s)\sigma(r)=
+  2i\,\sigma(r\times s)$, and $\sigma_1\sigma_2=i\sigma_3$, $\sigma_2\sigma_3=i\sigma_1$, $\sigma_3\sigma_1=i\sigma_2$. The Pauli matrices are
+  self-adjoint and unitary.
+\item The map $r\mapsto\sigma(r)$ is a linear bijection of $\mathbb{R}^3$ onto the real vector space of the self-adjoint $2\times2$ matrices with
+  trace $0$, and $\operatorname{tr}(\sigma(r)\sigma(s))=2\,r\cdot s$.
+\item Let $\sigma_0=I$. Then $\sigma_0,\sigma_1,\sigma_2,\sigma_3$ is a basis of $M_2(\mathbb{C})$, and
+  $A=\frac12\sum_{j=0}^3\operatorname{tr}(A\sigma_j)\sigma_j$ for all $A\in M_2(\mathbb{C})$. The coefficients are real if and only if $A$ is
+  self-adjoint.
+\item For $t\in\mathbb{R}$ the matrix $tI+\sigma(r)$ has the determinant $t^2-|r|^2$ and the eigenvalues $t+|r|$ and $t-|r|$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{cor:spectral-invariants}
+(1) Both sides of the first equation are bilinear in $r$ and $s$, so it is enough to check it for the vectors of the standard basis. This means that
+$\sigma_j^2=I$ for all $j$, that $\sigma_1\sigma_2=i\sigma_3$, $\sigma_2\sigma_3=i\sigma_1$, and $\sigma_3\sigma_1=i\sigma_2$, and that the
+products in the other order are the negatives of these. The first four equations are computed directly, and the others follow by taking adjoints.
+The rest follows, because $r\times r=0$ and $r\times s=-s\times r$.
+
+(2) A self-adjoint matrix with trace $0$ has the form $\begin{pmatrix}a&\bar b\\b&-a\end{pmatrix}$ with $a\in\mathbb{R}$ and $b\in\mathbb{C}$. It is
+$\sigma(r)$ for $r=(\operatorname{Re}b,\operatorname{Im}b,a)$ and for no other $r$. The trace is computed from (1), since
+$\operatorname{tr}\sigma(r\times s)=0$.
+
+(3) By (1) and (2), $\operatorname{tr}(\sigma_j\sigma_k)$ is $2$ for $j=k$ and $0$ for $j\neq k$. So the four matrices are linearly
+independent, and they form a basis of the space $M_2(\mathbb{C})$ of dimension $4$. If $A=\sum_ka_k\sigma_k$, then
+$\operatorname{tr}(A\sigma_j)=2a_j$. The adjoint of $A$ is $\sum_k\overline{a_k}\sigma_k$, so $A$ is self-adjoint if and only if the $a_k$ are real.
+
+(4) The determinant is $(t+r_3)(t-r_3)-(r_1-ir_2)(r_1+ir_2)=t^2-|r|^2$. The two eigenvalues have the product $t^2-|r|^2$ and the sum $2t$, so they are
+$t+|r|$ and $t-|r|$.
+\end{proof}
+
+\begin{theorem}[The ball of the states of a qubit]\label{thm:bloch-ball}
+\uses{def:density-operator, def:pauli-matrices}
+\origin{\cite[Exercise~2.72, p.~105]{NielsenChuang2010}}
+For $r\in\mathbb{R}^3$ let $\rho_r=\frac12(I+\sigma(r))$.
+\begin{enumerate}
+\item The map $r\mapsto\rho_r$ is an affine homeomorphism of the closed unit ball $\{r\in\mathbb{R}^3:|r|\leq1\}$ onto $D(\mathbb{C}^2)$. Its inverse maps
+  $\rho$ to the vector with the coordinates $\operatorname{tr}(\rho\sigma_1)$, $\operatorname{tr}(\rho\sigma_2)$, $\operatorname{tr}(\rho\sigma_3)$,
+  the \emph{Bloch vector} of $\rho$.
+\item If $|r|\leq1$, then the eigenvalues of $\rho_r$ are $\frac12(1+|r|)$ and $\frac12(1-|r|)$. So $\rho_r$ is pure if and only if $|r|=1$, and it
+  is maximally mixed if and only if $r=0$.
+\item If $|r|\leq1$ and $|s|\leq1$, then $\operatorname{tr}(\rho_r\rho_s)=\frac12(1+r\cdot s)$. So if $v$ and $w$ are unit vectors whose pure states have
+  the Bloch vectors $r$ and $s$, then $|\langle v,w\rangle|^2=\frac12(1+r\cdot s)$, and $v$ and $w$ are orthogonal if and only if $s=-r$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:pauli-matrices, prop:same-pure-state, thm:extreme-density-operators, cor:spectral-invariants}
+By Proposition~\ref{prop:pauli-matrices}(3) the self-adjoint $2\times2$ matrices with trace $1$ are exactly the matrices $\rho_r$ with
+$r\in\mathbb{R}^3$, and the coordinates of $r$ are the numbers $\operatorname{tr}(\rho_r\sigma_j)$. By part (4) of the same proposition, $\rho_r$ has the
+eigenvalues $\frac12(1\pm|r|)$. A self-adjoint matrix is positive if and only if its eigenvalues are at least $0$. So $\rho_r\geq0$ if and only if
+$|r|\leq1$. This gives (1), since the map and its inverse are continuous. A state is pure if and only if its eigenvalues are $1$ and $0$
+(Theorem~\ref{thm:extreme-density-operators}), and it is $\frac12I$ if and only if they are equal. This gives (2). For (3) expand the product with
+Proposition~\ref{prop:pauli-matrices}(2), and use Proposition~\ref{prop:same-pure-state}(2). If $r\cdot s=-1$ for unit vectors $r$ and $s$, then
+$|r+s|^2=0$.
+\end{proof}
+
+The sphere $|r|=1$, whose points are the pure states, is called the \emph{Bloch sphere}, and the ball the \emph{Bloch ball}.
+
+\begin{example}[Bloch vectors of some pure states]\label{ex:bloch-vectors}
+\uses{thm:bloch-ball, thm:ensembles-density-operator}
+\origin{\cite[Section~1.2, p.~15, and equations~(2.162) to~(2.165), p.~103]{NielsenChuang2010}}
+Let $v=(a,b)\in\mathbb{C}^2$ be a unit vector. Then $\theta_{v,v}$ has the matrix $\begin{pmatrix}|a|^2&a\bar b\\\bar ab&|b|^2\end{pmatrix}$, so its
+Bloch vector $r$ is given by
+\[
+r_1+ir_2=2\bar ab,\qquad r_3=|a|^2-|b|^2 .
+\]
+For $a=\cos\frac\vartheta2$ and $b=e^{i\varphi}\sin\frac\vartheta2$ with $\vartheta,\varphi\in\mathbb{R}$ this is the point
+\[
+r=(\sin\vartheta\cos\varphi,\,\sin\vartheta\sin\varphi,\,\cos\vartheta)
+\]
+with the spherical coordinates $\vartheta$ and $\varphi$. The vectors
+$e_1=(1,0)$ and $e_2=(0,1)$ give the poles $(0,0,1)$ and $(0,0,-1)$, the vectors $\frac1{\sqrt2}(e_1\pm e_2)$ give $(\pm1,0,0)$, and
+$\frac1{\sqrt2}(e_1\pm ie_2)$ give $(0,\pm1,0)$. Each of these three pairs, with the weights $\frac12$ and $\frac12$, is an ensemble with the density
+operator $\frac12I$, since the sum of the two Bloch vectors is $0$. The unitary matrix of Theorem~\ref{thm:ensembles-density-operator} that leads from
+the first pair to the second has the entries $u_{11}=u_{12}=u_{21}=\frac1{\sqrt2}$ and $u_{22}=-\frac1{\sqrt2}$.
+\end{example}
+
+The next theorem says that a change of the state $\rho$ to $U\rho U^*$, where $U$ is unitary, is a rotation of the Bloch ball. For a unit vector
+$a\in\mathbb{R}^3$ and $t\in\mathbb{R}$ let
+\[
+R_{a,t}\,r=\cos t\;r+(1-\cos t)(a\cdot r)\,a+\sin t\;a\times r\qquad(r\in\mathbb{R}^3).
+\]
+It is the rotation about the axis $a$ through the angle $t$: it fixes $a$, and if $b$ is a unit vector orthogonal to $a$, then $b$ and $a\times b$
+form an orthonormal basis of the plane orthogonal to $a$, and $R_{a,t}b=\cos t\,b+\sin t\,a\times b$.
+
+\begin{theorem}[Unitary matrices as rotations]\label{thm:rotations-bloch-ball}
+\uses{thm:bloch-ball, def:unitary-matrix, def:banach-exponential}
+\origin{\cite[Exercises~4.5, 4.6, and~4.8, p.~175]{NielsenChuang2010}}
+\begin{enumerate}
+\item For every unitary $2\times2$ matrix $U$ there is exactly one real $3\times3$ matrix $R_U$ with
+  $U\sigma(r)U^*=\sigma(R_Ur)$ for all $r\in\mathbb{R}^3$. It is orthogonal with determinant $1$, and $U\rho_rU^*=\rho_{R_Ur}$ for $|r|\leq1$.
+\item If $a\in\mathbb{R}^3$ is a unit vector and $t\in\mathbb{R}$, then the matrix
+  \[
+  U_{a,t}=\exp\Bigl(-\frac{it}2\,\sigma(a)\Bigr)=\cos\frac t2\;I-i\sin\frac t2\;\sigma(a)
+  \]
+  is unitary with determinant $1$, and $R_{U_{a,t}}=R_{a,t}$ is the rotation about $a$ through the angle $t$.
+\item The map $U\mapsto R_U$ is a homomorphism of the group of the unitary $2\times2$ matrices onto $\operatorname{SO}_3(\mathbb{R})$, and its kernel
+  consists of the matrices $cI$ with $|c|=1$. Its restriction to $\operatorname{SU}_2(\mathbb{C})$ is a homomorphism onto
+  $\operatorname{SO}_3(\mathbb{R})$ with the kernel $\{I,-I\}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:pauli-matrices, prop:exponential-involution, def:classical-groups, prop:unitary-conjugation}
+(1) The matrix $U\sigma(r)U^*$ is self-adjoint, and it has trace $0$. So by Proposition~\ref{prop:pauli-matrices}(2) it is $\sigma(R_Ur)$ for exactly
+one vector $R_Ur$, which depends linearly on $r$. Conjugation by $U$ is multiplicative. Applied to the equation
+$\sigma(r)\sigma(s)=(r\cdot s)I+i\,\sigma(r\times s)$ it gives
+\[
+(R_Ur\cdot R_Us)I+i\,\sigma(R_Ur\times R_Us)=(r\cdot s)I+i\,\sigma(R_U(r\times s)).
+\]
+Taking traces shows that $R_Ur\cdot R_Us=r\cdot s$, so $R_U$ is orthogonal, and then $R_Ur\times R_Us=R_U(r\times s)$. The determinant of $R_U$ is the
+scalar product of $R_Ue_1\times R_Ue_2=R_U(e_1\times e_2)=R_Ue_3$ with $R_Ue_3$, which is $1$. The last claim is clear.
+
+(2) Let $N=\sigma(a)$. Since $N^2=I$, the even powers of $N$ are $I$ and the odd ones $N$, and the series of the exponential function gives the second
+expression for $U=U_{a,t}$. The matrix $U$ is unitary by Proposition~\ref{prop:exponential-involution}(2), and by
+Proposition~\ref{prop:pauli-matrices}(4), applied to $N$, it has the eigenvalues $e^{-it/2}$ and $e^{it/2}$, whose product is $1$. Let
+$c=\cos\frac t2$, $s=\sin\frac t2$, and $A=\sigma(r)$. Then
+\[
+UAU^*=(cI-isN)A(cI+isN)=c^2A+ics\,(AN-NA)+s^2NAN .
+\]
+Here $AN-NA=2i\,\sigma(r\times a)=-2i\,\sigma(a\times r)$, so the second term is $2cs\,\sigma(a\times r)$. Moreover $NA=(a\cdot r)I+i\,\sigma(a\times r)$, and
+$a\times r$ is orthogonal to $a$, so
+\[
+NAN=(a\cdot r)N-\sigma((a\times r)\times a)=(a\cdot r)N-\sigma(r-(a\cdot r)a)=2(a\cdot r)N-A .
+\]
+Since $c^2-s^2=\cos t$, $2s^2=1-\cos t$, and $2cs=\sin t$, we get $UAU^*=\sigma(R_{a,t}r)$.
+
+(3) From $(UV)A(UV)^*=U(VAV^*)U^*$ we get $R_{UV}=R_UR_V$. If $R_U=I$, then $U$ commutes with the Pauli matrices, and so with all of
+$M_2(\mathbb{C})$ by Proposition~\ref{prop:pauli-matrices}(3). Hence $U=cI$ for a number $c$, and $|c|=1$. Conversely these matrices are in the kernel.
+The determinant of $cI$ is $c^2$, so $cI$ is in $\operatorname{SU}_2(\mathbb{C})$ only for $c=1$ and $c=-1$. By (2) it remains to show that every
+$R\in\operatorname{SO}_3(\mathbb{R})$ is one of the matrices $R_{a,t}$. We have
+\[
+\det(R-I)=\det(R-RR^{\mathsf t})=\det(R)\det(I-R^{\mathsf t})=\det(I-R)=-\det(R-I),
+\]
+so $\det(R-I)=0$, and there is a unit vector $a$ with $Ra=a$. The orthogonal matrix $R$ maps the plane orthogonal to $a$ onto itself. Let $b$ be a unit
+vector in this plane. Then $b$, $a\times b$, $a$ is an orthonormal basis of $\mathbb{R}^3$, and the restriction of $R$ to the plane is orthogonal and has
+determinant $1$. So there is $t\in\mathbb{R}$ with $Rb=\cos t\,b+\sin t\,a\times b$ and $R(a\times b)=-\sin t\,b+\cos t\,a\times b$. Since
+$a\times(a\times b)=-b$, the map $R_{a,t}$ has the same values at $b$, $a\times b$, and $a$, and $R=R_{a,t}$.
+\end{proof}
+
+The homomorphism from $\operatorname{SU}_2(\mathbb{C})$ onto $\operatorname{SO}_3(\mathbb{R})$ is also described with quaternions in
+Example~\ref{ex:spin-groups-in-small-dimensions}(3).
+
+The time evolution of a system that does not interact with others is given by a self-adjoint operator $h\in B(H)$, its \emph{Hamiltonian}. The units
+are chosen so that the reduced Planck constant is $1$. For $S,T\in B(H)$ let $[S,T]=ST-TS$.
+
+\begin{proposition}[Time evolution of a state]\label{prop:von-neumann-equation}
+\uses{def:density-operator, def:banach-exponential, thm:bloch-ball}
+\origin{\cite[Section~2.2.2, pp.~82--83, and equation~(2.139), p.~99]{NielsenChuang2010}}
+Let $h\in B(H)$ be self-adjoint, let $\rho\in D(H)$, and let $U(t)=\exp(-ith)$ and $\rho(t)=U(t)\rho U(t)^*$ for $t\in\mathbb{R}$.
+\begin{enumerate}
+\item The operators $U(t)$ are unitary, and $U(s+t)=U(s)U(t)$ for $s,t\in\mathbb{R}$. Each $\rho(t)$ is a density operator with the same eigenvalues as
+  $\rho$. If $\rho=\theta_{v,v}$ for a unit vector $v$, then $\rho(t)=\theta_{v(t),v(t)}$ with $v(t)=U(t)v$, and $v(t)$ satisfies the
+  \emph{Schrödinger equation} $i\,v'(t)=h\,v(t)$.
+\item The function $t\mapsto\rho(t)$ satisfies the \emph{von Neumann equation} $i\,\rho'(t)=[h,\rho(t)]$, and it is the only differentiable
+  function from $\mathbb{R}$ to $B(H)$ with this property and with the value $\rho$ at $0$.
+\item The function $t\mapsto\rho(t)$ is constant if and only if $h\rho=\rho h$.
+\item Let $H=\mathbb{C}^2$ and $h=\frac\omega2\sigma(a)$ with $\omega\in\mathbb{R}$ and a unit vector $a\in\mathbb{R}^3$. If $\rho$ has the Bloch vector $r$, then
+  $\rho(t)$ has the Bloch vector $R_{a,\omega t}r$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:exponential-sum, thm:exponential-derivative, prop:exponential-involution, prop:hilbert-positive-operators,
+  thm:rotations-bloch-ball, prop:rank-one-operators}
+(1) The first two claims are Proposition~\ref{prop:exponential-involution}(2) and Theorem~\ref{thm:exponential-sum}(1). So $\rho(t)$ is positive, and it is
+similar to $\rho$, so it has the same eigenvalues and the same trace. We have $U(t)\theta_{v,v}U(t)^*=\theta_{U(t)v,U(t)v}$. By
+Theorem~\ref{thm:exponential-derivative}(1) the derivative of $U$ is $U'(t)=-ihU(t)=-iU(t)h$, which gives the equation for $v(t)$.
+
+(2) Since $U(t)^*=\exp(ith)$, the product rule gives $\rho'(t)=-ih\rho(t)+i\rho(t)h$. Let $\tau\colon\mathbb{R}\to B(H)$ be differentiable
+with $\tau(0)=\rho$ and $i\tau'=[h,\tau]$. The derivative of $\exp(ith)\tau(t)\exp(-ith)$ is
+\[
+\exp(ith)\bigl(ih\tau(t)+\tau'(t)-i\tau(t)h\bigr)\exp(-ith)=0 .
+\]
+So this function has the constant value $\rho$, and $\tau(t)=U(t)\rho U(t)^*=\rho(t)$.
+
+(3) If the function is constant, then its derivative $-i[h,\rho]$ at $0$ is $0$. If $h\rho=\rho h$, then $\rho$ commutes with $U(t)$, and
+$\rho(t)=\rho$.
+
+(4) Here $U(t)=U_{a,\omega t}$ in the notation of Theorem~\ref{thm:rotations-bloch-ball}.
+\end{proof}
+
+\history
+
+In a paper of 1927 von Neumann derives from assumptions on expectations that a statistical ensemble of systems is described by a positive operator $U$:
+the expectation of an observable $S$ is, up to a constant factor, the trace of $SU$. He also shows that the ensembles that cannot be obtained by mixing two different ones are those for
+which $U$ is a multiple of the projection onto a line \cite[Sections~3 and~4]{vonNeumann1927Probability}, \cite[Sections~3.3 and~3.4]{Duncan2025}.
+According to Nielsen and Chuang, and to Watrous, Landau introduced density operators independently in the same year \cite{Landau1927},
+\cite[p.~119]{NielsenChuang2010}, \cite[Section~2.5, p.~122]{Watrous2018}.
+
+The description of all ensembles with a given density operator was first pointed out by Schrödinger in 1936 \cite{Schrodinger1936}, and it was found again and extended by
+Jaynes and by Hughston, Jozsa, and Wootters in 1993 \cite{HughstonJozsaWootters1993}, as Nielsen and Chuang report \cite[p.~119]{NielsenChuang2010}.
+
+The proofs of this page are arranged for it. Nielsen and Chuang \cite{NielsenChuang2010} and Watrous \cite{Watrous2018} treat the same subjects in the
+language of quantum information.
+
+% formalisation-note
+
+Tau Ceti, by the Tau Ceti contributors, treats the matrices $\sigma(r)$ in \texttt{TauCeti/LinearAlgebra/Matrix/Pauli.lean}, and in
+\texttt{TauCeti/RepresentationTheory/SU2/Adjoint.lean} the homomorphism from the unitary $2\times2$ matrices onto $\operatorname{SO}_3(\mathbb{R})$ with its
+kernel. The file \texttt{TauCeti/Analysis/CStarAlgebra/HamiltonianPropagator.lean} contains the solution of the Schrödinger equation, also for a
+Hamiltonian that depends on the time. That the vector states of the algebra of matrices are pure is proved in
+\texttt{TauCeti/Analysis/CStarAlgebra/Matrix/VectorState.lean}.

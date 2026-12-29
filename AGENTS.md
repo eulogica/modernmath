@@ -84,7 +84,7 @@ within a sub-area, put the page after the pages it relies on. If its sub-area
 has no strand yet, add one, in order. If its area has no folder yet, add the area:
 its folders, `part.tex`, an introduction in both versions (in the form that all
 introductions have: "The pages of areas, sub-areas and subjects"), a line in
-`layout.PARTS` with the first free tag block (the first of `ZL`-`ZZ` that `PARTS`
+`layout.PARTS` with the first free tag block (the first of `ZM`-`ZZ` that `PARTS`
 does not give yet; the areas 00, 01 and 97 get none: see "Permanent tags"), and
 its `\input` line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`,
 both in the order of MSC2020. Add the page's line to `msc/entries.tsv`: from it the build
@@ -674,15 +674,15 @@ way upstream").
   second one there. A block, once given, is never given to another area, and the
   blocks `0`-`8` to none: `tags.py check` fails on an area registered twice, on a
   block that is malformed, reserved or given to two areas, and on tags in a block
-  that no area owns (as when an area is given a new block). Only the 15 blocks
-  `ZL`-`ZZ` are free, for the 16 areas of MSC2020 that have none, so they are given
+  that no area owns (as when an area is given a new block). Only the 14 blocks
+  `ZM`-`ZZ` are free, for the 15 areas of MSC2020 that have none, so they are given
   by this rule. The areas 00 (General and overarching topics), 01 (History and
   biography) and 97 (Mathematics education) get no block and no folder: a page is
   placed by its mathematics, so its primary code is never in these three areas,
   though one of their codes can be a secondary code, and what concerns ModernMath as
-  a whole belongs in the front matter. Each of the other 13 (45, 70, 74, 76,
-  78, 80, 81, 82, 83, 85, 86, 92 and 93) gets the first free block, in the order
-  `ZL`, `ZM`, ..., when the area is added with its first page or its introduction,
+  a whole belongs in the front matter. Each of the other 12 (45, 70, 74, 76,
+  78, 80, 82, 83, 85, 86, 92 and 93) gets the first free block, in the order
+  `ZM`, `ZN`, ..., when the area is added with its first page or its introduction,
   and not before. The last two blocks are then left for areas whose block fills
   up. Tags assigned before
   2 December 2026 begin with
