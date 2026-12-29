@@ -11,7 +11,7 @@ This page contains the following statements.
 * {prf:ref}`thm-euler-characteristic-cw-complexes` computes it for finite CW complexes by counting cells.
 * {prf:ref}`lem-bundles-over-cubes` shows that fibre bundles over discs are trivial. It is used in {prf:ref}`thm-euler-characteristic-fibre-bundles`, which says that the Euler characteristic of a fibre bundle is the product of those of the base and the fibre. {prf:ref}`cor-euler-characteristic-products-coverings` treats products and finite coverings.
 * {prf:ref}`ex-euler-characteristics` contains the values for spheres, projective spaces, tori, graphs, lens spaces, and surfaces, and {prf:ref}`cor-euler-polyhedron-formula` is Euler's formula for convex polyhedra.
-* {prf:ref}`thm-simplicial-approximation` approximates continuous maps between simplicial complexes by simplicial maps. It is the main step in the proof of the fixed point theorem of Lefschetz ({prf:ref}`thm-lefschetz-fixed-point-theorem`), which has consequences for free actions of finite groups ({prf:ref}`cor-free-actions-euler-characteristic`).
+* {prf:ref}`thm-simplicial-approximation` approximates continuous maps between simplicial complexes by simplicial maps. It is the main step in the proof of the Lefschetz fixed point theorem ({prf:ref}`thm-lefschetz-fixed-point-theorem`), which has consequences for free actions of finite groups ({prf:ref}`cor-free-actions-euler-characteristic`).
 * {prf:ref}`thm-euler-characteristic-order-complex` interprets the values of the Möbius function of a partially ordered set as Euler characteristics.
 
 The rank of an abelian group $H$ is the dimension of the vector space $H\otimes_{\mathbb Z}\mathbb Q$. The unit ball and the unit sphere in $\mathbb R^n$ are $D^n$ and $S^{n-1}$, where $S^{-1}=\varnothing$, and $\mathring D^n=D^n\setminus S^{n-1}$. The number of the elements of a finite set $S$ is $|S|$, and $|K|$ is the realisation of a simplicial complex $K$. In a simplicial complex the empty set is not a simplex.
@@ -121,9 +121,9 @@ $$
 :::
 
 :::{prf:proof}
-*Products with spheres.* We show first that $\chi(S^m\times F)=(1+(-1)^m)\chi(F)$ for $m\geq-1$. For $m=-1$ the space is empty. For $m\geq0$ let $N$ and $S$ be the points $\pm(0,\dots,0,1)$ of $S^m$. The open sets $(S^m\setminus\{N\})\times F$ and $(S^m\setminus\{S\})\times F$ are homotopy equivalent to $F$, and their intersection is homotopy equivalent to $S^{m-1}\times F$. So {prf:ref}`prop-euler-characteristic-properties`(4) gives $\chi(S^m\times F)=2\chi(F)-\chi(S^{m-1}\times F)$, and the assertion follows by induction.
+*Products with spheres.* We show first that $\chi(S^m\times F)=(1+(-1)^m)\chi(F)$ for $m\geq-1$. For $m=-1$ the space is empty. For $m\geq0$ let $u=(0,\dots,0,1)\in S^m$. The open sets $(S^m\setminus\{u\})\times F$ and $(S^m\setminus\{-u\})\times F$ are homotopy equivalent to $F$, and their intersection is homotopy equivalent to $S^{m-1}\times F$. So {prf:ref}`prop-euler-characteristic-properties`(4) gives $\chi(S^m\times F)=2\chi(F)-\chi(S^{m-1}\times F)$, and the assertion follows by induction.
 
-*Induction on the number of cells.* For a set $S\subseteq B$ let $E_S=p^{-1}(S)$. If $B$ is empty, then $E$ is empty and the assertion holds. Otherwise let $e$ be a cell of $B$ of the largest dimension $n$ that occurs, with the characteristic map $\Phi\colon D^n\to B$. The union $A$ of the other cells is a subcomplex. By induction $E_A$ is of finite homological type and $\chi(E_A)=\chi(A)\chi(F)$. The set $e=\Phi(\mathring D^n)$ is open in $B$. Let $o=\Phi(0)$ and $U=B\setminus\{o\}$. Then $E$ is the union of the open sets $E_e$ and $E_U$.
+*Induction on the number of cells.* For a set $T\subseteq B$ let $E_T=p^{-1}(T)$. If $B$ is empty, then $E$ is empty and the assertion holds. Otherwise let $e$ be a cell of $B$ of the largest dimension $n$ that occurs, with the characteristic map $\Phi\colon D^n\to B$. The union $A$ of the other cells is a subcomplex. By induction $E_A$ is of finite homological type and $\chi(E_A)=\chi(A)\chi(F)$. The set $e=\Phi(\mathring D^n)$ is open in $B$. Let $o=\Phi(0)$ and $U=B\setminus\{o\}$. Then $E$ is the union of the open sets $E_e$ and $E_U$.
 
 By {prf:ref}`lem-bundles-over-cubes` the pullback $\Phi^*E\to D^n$ of the fibre bundle is trivial. So there is a continuous map $\Psi\colon D^n\times F\to E$ such that $\Psi(x,\cdot)$ is a homeomorphism from $F$ onto the fibre over $\Phi(x)$ for every $x\in D^n$. Since $\Phi$ maps $\mathring D^n$ homeomorphically onto $e$, the map $\Psi$ gives homeomorphisms
 
@@ -216,7 +216,9 @@ Let $d\geq1$, and let $P\subseteq\mathbb R^d$ be a bounded set with nonempty int
 
 (2) This is (1) for $d=3$.
 
-(3) The closure of an edge is a segment with two end points, which are vertices. So $qV=2E$. We show that every edge $e$ belongs to the closures of exactly two faces. Let $x\in e$, and let $H$ be the plane through $x$ that is orthogonal to $e$. Near $x$ the set $P$ is given by the inequalities $f_i\leq c_i$ with $i\in I(x)$, and these functions are constant in the direction of $e$. So near $x$ the set $P\cap H$ is a plane sector with the apex $x$ and with nonempty interior. This sector does not contain a line through $x$, since otherwise a function $f_i$ with $i\in I(x)$ would be constant on two different lines through $x$ and all these functions would agree up to positive factors, so that $x$ would belong to a face. Hence the sector is bounded by two different rays, and they belong to the two faces whose closures contain $e$. So $pF=2E$. A polygon has at least three edges, so $p\geq3$. A plane that separates a vertex from the other vertices and is sufficiently close to it intersects $P$ in a polygon, whose vertices correspond to the edges at this vertex. So $q\geq3$. By (2) we have $\frac{2E}q-E+\frac{2E}p=2$, that is,
+(3) The closure of an edge is a segment whose two end points are vertices. So $qV=2E$. We use that a polygon has at least three edges and at least three vertices. In particular $p\geq3$. We show that every edge $e$ belongs to the closures of exactly two faces, which gives $pF=2E$. Let $x\in e$ and $I=I(x)$, and let $H$ be the plane through $x$ that is orthogonal to $e$. Near $x$ the set $P$ is given by the inequalities $f_i\leq c_i$ with $i\in I$. These functions are constant in the direction of $e$, and $x$ is the only point of $H$ in which all of them have the value $c_i$. So near $x$ the set $P\cap H$ agrees with a closed convex cone in $H$ with the apex $x$ and with nonempty interior. This cone does not contain a line through $x$, since on such a line all functions $f_i$ with $i\in I$ would be constant. Hence its boundary consists of two rays that do not lie on a line. An open face different from $e$ whose closure contains $e$ is the interior of $P$ or a face, and it meets $H$ near $x$ in the interior of the cone or in one of the two rays without $x$. So there are exactly two such faces.
+
+Let $v$ be a vertex and $I=I(v)$, and let $C$ be the set of the $u\in\mathbb R^3$ with $f_i(u)\leq0$ for all $i\in I$. Then $C$ has a nonempty interior, and near $v$ the set $P$ agrees with $v+C$. Let $f=\sum_{i\in I}f_i$. If $u\in C$ and $f(u)=0$, then $f_i(u)=0$ for all $i\in I$, and $u=0$. So $f$ is negative on $C\setminus\{0\}$, and $Q=\{u\in C:f(u)=-1\}$ is a compact convex set with nonempty interior in the plane $\{f=-1\}$. It is a polygon. The points $v+su$ with small $s>0$ belong to an edge of $P$ if and only if $u$ is a vertex of $Q$. So the number $q$ of the edges at $v$ is the number of the vertices of $Q$. So $q\geq3$. By (2) we have $\frac{2E}q-E+\frac{2E}p=2$, that is,
 
 $$
 \frac1p+\frac1q=\frac12+\frac1E.
@@ -260,7 +262,7 @@ The $r$ summands with $u=v$ are zero, and the others have a norm of at most $\de
 
 Let $t\in|K^{(m)}|$, let $c$ be the support of $t$, and let $x$ be the support of $f(h_m(t))$. For $v\in c$ we have $t\in T_v$, so $f(h_m(t))\in\operatorname{st}(g(v))$, that is, $g(v)\in x$. Hence $g(c)\subseteq x$ is a simplex of $L$. Since every simplex $c$ is the support of a point, $g$ is a simplicial map. Moreover $|g|(t)$ has the support $g(c)$, so it belongs to $|x|$.
 
-Now let $g$ be any simplicial map with the property in (2), and let $H(t,r)=(1-r)f(h_m(t))+r|g|(t)$. This point belongs to $|x|$ if $x$ is a simplex such that $|x|$ contains $f(h_m(t))$ and $|g|(t)$. The images of $f\circ h_m$ and $|g|$ are compact. So they are contained in $|L_0|$ for a finite subcomplex $L_0$ of $L$ ({prf:ref}`thm-realisation-simplicial-complex`(3) and {prf:ref}`prop-cw-basic`(2)), and the supports of $H(t,r)$ belong to $L_0$ as well, because they are unions of the supports of these two points and thus have vertices in $L_0$; we may enlarge $L_0$ so that it contains the finitely many simplices of $L$ whose vertices are vertices of $L_0$. On $|L_0|$ the topology is the subspace topology of $\mathbb R^{V(L_0)}$, so $H$ is continuous.
+Now let $g$ be any simplicial map with the property in (2), and let $H(t,r)=(1-r)f(h_m(t))+r|g|(t)$. This point belongs to $|x|$ if $x$ is a simplex such that $|x|$ contains $f(h_m(t))$ and $|g|(t)$. The images of $f\circ h_m$ and $|g|$ are compact. So there is a finite set $W$ of vertices of $L$ that contains the supports of all points of these images ({prf:ref}`thm-realisation-simplicial-complex`(3) and {prf:ref}`prop-cw-basic`(2)). Let $L_0$ be the finite subcomplex of the simplices of $L$ whose vertices belong to $W$. The support of $H(t,r)$ is a subset of $x$ and of $W$, so $H(t,r)\in|L_0|$. On $|L_0|$ the topology is the subspace topology of $\mathbb R^{V(L_0)}$, so $H$ is continuous.
 :::
 
 :::{prf:theorem} Lefschetz fixed point theorem
@@ -281,7 +283,7 @@ Suppose that $X$ is homeomorphic to $|K|$ for a finite abstract simplicial compl
 :::
 
 :::{prf:proof}
-(1) We may assume that $X=|K|$. Let $d$ be the Euclidean metric, and let $\gamma$ be the minimum of the continuous function $t\mapsto d(t,f(t))$ on the compact space $|K|$, which is positive. By {prf:ref}`thm-simplicial-approximation`(1) there is an $m$ such that the sets $h_m(|x|)$ for the simplices $x$ of $J=K^{(m)}$ have diameters less than $\gamma/2$. Let $f'=h_m^{-1}\circ f\circ h_m$, which is a continuous map $|J|\to|J|$ with $L(f')=L(f)$. By part (2) of the same theorem there are an $l$ and a simplicial map $g\colon J^{(l)}\to J$ such that the map $\varphi=|g|\circ h_l^{-1}\colon|J|\to|J|$, where $h_l\colon|J^{(l)}|\to|J|$, is homotopic to $f'$ and has the property that for every $s\in|J|$ the points $f'(s)$ and $\varphi(s)$ belong to $|x|$ for some $x\in J$. Homotopic maps induce the same homomorphisms on homology, so $L(f)=L(\varphi)$.
+(1) We may assume that $X=|K|$ and that $X$ is not empty. Let $d$ be the Euclidean metric, and let $\gamma$ be the minimum of the continuous function $t\mapsto d(t,f(t))$ on the compact space $|K|$, which is positive. By {prf:ref}`thm-simplicial-approximation`(1) there is an $m$ such that the sets $h_m(|x|)$ for the simplices $x$ of $J=K^{(m)}$ have diameters less than $\gamma/2$. Let $f'=h_m^{-1}\circ f\circ h_m$, which is a continuous map $|J|\to|J|$ with $L(f')=L(f)$. By part (2) of the same theorem there are an $l$ and a simplicial map $g\colon J^{(l)}\to J$ such that the map $\varphi=|g|\circ h_l^{-1}\colon|J|\to|J|$, where $h_l\colon|J^{(l)}|\to|J|$, is homotopic to $f'$ and has the property that for every $s\in|J|$ the points $f'(s)$ and $\varphi(s)$ belong to $|x|$ for some $x\in J$. Homotopic maps induce the same homomorphisms on homology, so $L(f)=L(\varphi)$.
 
 We show that $\varphi(|x|)\cap|x|=\varnothing$ for every simplex $x$ of $J$. Otherwise there is an $s\in|x|$ with $\varphi(s)\in|x|$. Then $d(h_m(s),h_m(\varphi(s)))<\gamma/2$ and $d(h_m(\varphi(s)),h_m(f'(s)))<\gamma/2$. Since $h_m(f'(s))=f(h_m(s))$, the distance of $h_m(s)$ from its image under $f$ is less than $\gamma$, which is a contradiction.
 
@@ -358,15 +360,15 @@ For example, let $P$ be the set of all subsets of a set with $n\geq1$ elements. 
 % history
 
 According to Wilson, Euler stated the formula $V-E+F=2$ for polyhedra in a letter to Goldbach in
-1750. His proof of 1752 had a gap, and Legendre gave a valid proof in 1794. Cauchy proved the
-formula in 1813 by topological arguments. Lhuilier found polyhedra for which it is false. He
-obtained the number $0$ for polyhedra in the form of a ring, and the number $2-2g$ for surfaces
-with $g$ tunnels {cite:p}`Wilson1999`. Burde and Zieschang report that Descartes had already found
-a theorem on the angles of a polyhedron from which Euler's formula can be derived, that Cayley,
-Listing, and Jordan recognised its topological nature in the 1860s, and that Schläfli extended it
-to convex polytopes of all dimensions in 1852 with a gap in the formulation
-{cite:p}`BurdeZieschang1999`. The connection with homology goes back to Poincaré, as tom Dieck
-notes {cite:p}`tomDieck2008`. The proof of Euler's formula in
+1750. Two years later he produced a proof that had a gap, and Legendre gave a valid proof in 1794.
+Cauchy proved the formula in 1813 by topological arguments. Lhuilier found polyhedra for which it
+is false. He obtained the number $0$ for polyhedra in the form of a ring, and the number $2-2g$
+for polyhedral surfaces with $g$ tunnels {cite:p}`Wilson1999`. Burde and Zieschang report that
+Descartes had already found a theorem on the angles of a polyhedron from which Euler's formula can
+be derived, that Cayley and Listing in 1861 and Jordan in 1866 recognised its topological nature,
+and that Schläfli extended it in 1852 to convex polytopes of all dimensions, with gaps in the
+formulation {cite:p}`BurdeZieschang1999`. The connection with homology goes back to Poincaré, as
+tom Dieck notes {cite:p}`tomDieck2008`. The proof of Euler's formula in
 {prf:ref}`cor-euler-polyhedron-formula` uses the solid polyhedron and not its surface, so that it
 works in all dimensions with the contractibility of convex sets as the only topological input.
 
