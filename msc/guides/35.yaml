@@ -3,8 +3,8 @@
   title: Partial differential equations
   topics: elliptic equations, the heat equation, and maximum principles
   description: >-
-    An introduction to elliptic partial differential equations and the heat equation: weak
-    solutions, maximum principles, regularity, boundary value problems, and eigenvalues.
+    Elliptic partial differential equations and the heat equation: weak solutions, maximum
+    principles, regularity, boundary value problems, and eigenvalues.
   about:
     - >-
       Most pages of this area treat linear elliptic equations of second order, such as the
@@ -43,7 +43,7 @@
   topics: maximum principles, Hölder continuity, and Harnack's inequality
   description: >-
     Properties of solutions of elliptic and parabolic equations: maximum principles, Harnack's
-    inequality, Hölder continuity, and Schauder estimates, and where to start.
+    inequality, Hölder continuity, and Schauder estimates.
   about:
     - >-
       A [maximum principle](35-partial-differential-equations/04-classical-maximum-principles)
@@ -208,7 +208,7 @@
   topics: the heat equation, its kernel, and boundary value problems
   description: >-
     The heat equation on the whole space and on bounded sets: the heat kernel, existence,
-    uniqueness, smoothing, and the behaviour for large times, and where to start.
+    uniqueness, smoothing, and the behaviour for large times.
   about:
     - >-
       The [heat equation](35-partial-differential-equations/16-heat-equation) is the model of a

@@ -26,8 +26,8 @@
   title: Basic linear algebra
   topics: vector spaces, determinants, eigenvalues, singular values, and tensor algebra
   description: >-
-    Basic linear algebra: bases, matrices, determinants, eigenvalues, singular values,
-    bilinear and quadratic forms, tensor products, and exterior algebra, and where to start.
+    Basic linear algebra: bases, matrices, determinants, eigenvalues, singular values, bilinear
+    and quadratic forms, tensor products, and exterior algebra.
   about:
     - >-
       A [basis](15-linear-algebra/01-bases-and-dimension) of a vector space is a set of
@@ -119,8 +119,8 @@
   title: Special matrices
   topics: positive definite, nonnegative, stochastic, and Hadamard matrices
   description: >-
-    Special matrices: Hermitian and positive definite, permutation, stochastic, nonnegative,
-    circulant, Hadamard, totally unimodular, and totally nonnegative matrices.
+    Special matrices: Hermitian, positive definite, permutation, stochastic, nonnegative,
+    circulant, Hadamard, totally unimodular, and totally nonnegative.
   about:
     - >-
       A square matrix is [positive definite](15-linear-algebra/23-positive-definite-matrices)
