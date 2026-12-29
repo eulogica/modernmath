@@ -419,5 +419,6 @@ The formalisation links on this page point to Mathlib, to the file `Mathlib/Anal
 Gouëzel) and, for the measurability of the derivatives, to `LineDeriv/Measurable.lean` (by the same author) and `FDeriv/Measurable.lean` (by Sébastien Gouëzel and Yury Kudryashov) in the same directory. The bounds for the norms of the derivatives are in `LineDeriv/Basic.lean` (by Sébastien Gouëzel) and
 `FDeriv/Basic.lean` (by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov) there, and the extension of Lipschitz maps is in
 `Mathlib/Analysis/Normed/Module/FiniteDimension.lean` (by Sébastien Gouëzel). Other links point to
-Tau Ceti, to the files `Calculus/Rademacher.lean`, `Calculus/FDeriv/InfDist.lean`, `Sobolev/WeakDeriv/Lipschitz.lean`, and `Sobolev/W1p/LevelSet.lean` in the directory
-`TauCeti/Analysis` and to `TauCeti/Geometry/Manifold/Riemannian/Gradient/DistanceToSet.lean` (by the Tau Ceti contributors). The proof in Mathlib is the one of this page.
+Tau Ceti (by the Tau Ceti contributors). There the files `Calculus/Rademacher.lean` and `Calculus/FDeriv/InfDist.lean`, and the files on Sobolev functions
+`Sobolev/WeakDeriv/Lipschitz.lean` and `Sobolev/W1p/LevelSet.lean`, are in the directory `TauCeti/Analysis`. The gradient of the distance to a set is also treated in
+`TauCeti/Geometry/Manifold/Riemannian/Gradient/DistanceToSet.lean`. The proof in Mathlib is the one of this page.
