@@ -7354,6 +7354,7 @@
   "kind": "instance",
   "line": 914,
   "labels": [
+   "thm:regular-functions-on-principal-open-subsets",
    "thm:sections-of-the-structure-sheaf"
   ],
   "sha256": null,
@@ -7381,32 +7382,6 @@
   "line": 926,
   "labels": [
    "thm:sections-of-the-structure-sheaf"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_injective",
-  "source": "mathlib",
-  "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
-  "kind": "theorem",
-  "line": 420,
-  "labels": [
-   "thm:regular-functions-on-principal-open-subsets"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_surjective",
-  "source": "mathlib",
-  "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
-  "kind": "theorem",
-  "line": 485,
-  "labels": [
-   "thm:regular-functions-on-principal-open-subsets"
   ],
   "sha256": null,
   "group": 2,

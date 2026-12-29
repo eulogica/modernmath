@@ -3692,24 +3692,6 @@
    "start": 924,
    "kind": "def"
   },
-  "AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_injective": {
-   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
-   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
-   "line": 420,
-   "end": 434,
-   "start": 420,
-   "kind": "theorem",
-   "exported": false
-  },
-  "AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_surjective": {
-   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
-   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
-   "line": 485,
-   "end": 506,
-   "start": 485,
-   "kind": "theorem",
-   "exported": false
-  },
   "AlgebraicGeometry.UniversallyOpen": {
    "file": "Mathlib/AlgebraicGeometry/Morphisms/UniversallyOpen.lean",
    "module": "Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen",

@@ -1088,8 +1088,7 @@ def:affine-variety:
 
 thm:regular-functions-on-principal-open-subsets:
   - decl: [AlgebraicGeometry.IsAffineOpen.isLocalization_basicOpen,
-      AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_injective,
-      AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_surjective]
+      AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen]
     match: related
     note: >-
       The analogue for schemes: the sections of the structure sheaf of Spec R on D(f) are the ring

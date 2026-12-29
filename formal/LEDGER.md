@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20704 | 7271 | 0 | 27975 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 20702 | 7271 | 0 | 27973 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -579,11 +579,9 @@ group.
 | `AlgebraicGeometry.Scheme.isBasis_affineOpens` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/AffineScheme.lean`, line 302 | `prop:properties-of-prevarieties` | Mathlib |  |
 | `AlgebraicGeometry.Spec.homEquivAlgHom` | Mathlib | def | `Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean`, line 608 | `thm:affine-varieties-and-reduced-algebras` | Mathlib |  |
 | `AlgebraicGeometry.Spec.structureSheaf` | Mathlib | def | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 884 | `def:structure-sheaf` | Mathlib |  |
-| `AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen` | Mathlib | instance | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 914 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
+| `AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen` | Mathlib | instance | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 914 | `thm:regular-functions-on-principal-open-subsets`, `thm:sections-of-the-structure-sheaf` | Mathlib |  |
 | `AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk` | Mathlib | instance | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 906 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
 | `AlgebraicGeometry.StructureSheaf.globalSectionsIso` | Mathlib | def | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 926 | `thm:sections-of-the-structure-sheaf` | Mathlib |  |
-| `AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_injective` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 420 | `thm:regular-functions-on-principal-open-subsets` | Mathlib |  |
-| `AlgebraicGeometry.StructureSheaf.toBasicOpenₗ_surjective` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/StructureSheaf.lean`, line 485 | `thm:regular-functions-on-principal-open-subsets` | Mathlib |  |
 | `AlgebraicGeometry.UniversallyOpen` | Mathlib | class | `Mathlib/AlgebraicGeometry/Morphisms/UniversallyOpen.lean`, line 42 | `thm:products-of-prevarieties` | Mathlib |  |
 | `AlgebraicGeometry.ext_of_isDominant` | Mathlib | lemma | `Mathlib/AlgebraicGeometry/Morphisms/Separated.lean`, line 375 | `prop:permanence-of-varieties` | Mathlib |  |
 | `AlgebraicGeometry.finite_appTop_of_universallyClosed` | Mathlib | theorem | `Mathlib/AlgebraicGeometry/Morphisms/Proper.lean`, line 159 | `prop:regular-functions-on-complete-varieties`, `thm:regular-functions-on-projective-varieties` | Mathlib |  |
