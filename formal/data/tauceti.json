@@ -366,6 +366,110 @@
    "start": 114,
    "kind": "theorem"
   },
+  "AlgebraicGeometry.IsProper.of_comp_surjective": {
+   "file": "TauCeti/AlgebraicGeometry/Morphisms/Proper.lean",
+   "module": "TauCeti.AlgebraicGeometry.Morphisms.Proper",
+   "line": 70,
+   "end": 75,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "AlgebraicGeometry.IsSeparated.pushout_desc_iff": {
+   "file": "TauCeti/AlgebraicGeometry/Gluing/Separated.lean",
+   "module": "TauCeti.AlgebraicGeometry.Gluing.Separated",
+   "line": 48,
+   "end": 92,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "AlgebraicGeometry.Proj.exists_isClosedImmersion_finite_product": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Products.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Products",
+   "line": 110,
+   "end": 118,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "AlgebraicGeometry.Proj.isClosedImmersion_segre": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Segre.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Segre",
+   "line": 535,
+   "end": 547,
+   "start": 534,
+   "kind": "instance"
+  },
+  "AlgebraicGeometry.Proj.isProper_toSpecCoeff": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Proper.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper",
+   "line": 97,
+   "end": 98,
+   "start": 94,
+   "kind": "instance"
+  },
+  "AlgebraicGeometry.Proj.segre": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Segre.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Segre",
+   "line": 217,
+   "end": 222,
+   "start": 216,
+   "kind": "def"
+  },
+  "AlgebraicGeometry.Proj.segre_preimage_basicOpen": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Segre.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Segre",
+   "line": 496,
+   "end": 514,
+   "start": 494,
+   "kind": "theorem"
+  },
+  "AlgebraicGeometry.Proj.symmetricAlgebraAut": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/LinearAction.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction",
+   "line": 122,
+   "end": 129,
+   "start": 120,
+   "kind": "def"
+  },
+  "AlgebraicGeometry.Proj.universallyClosed_toSpecCoeff": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Proper.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper",
+   "line": 86,
+   "end": 92,
+   "start": 84,
+   "kind": "instance"
+  },
+  "AlgebraicGeometry.Proj.veroneseIso": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Veronese.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Veronese",
+   "line": 207,
+   "end": 213,
+   "start": 203,
+   "kind": "def"
+  },
+  "AlgebraicGeometry.Scheme.Hom.exists_isAffineOpen_superset_of_isImmersion_proj": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/FiniteSet.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FiniteSet",
+   "line": 220,
+   "end": 229,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "AlgebraicGeometry.Scheme.Hom.subsingleton_of_isAffine_of_universallyClosed": {
+   "file": "TauCeti/AlgebraicGeometry/Morphisms/Proper.lean",
+   "module": "TauCeti.AlgebraicGeometry.Morphisms.Proper",
+   "line": 87,
+   "end": 116,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "AlgebraicGeometry.Scheme.bijective_baseRingToGlobalSections_of_isAlgClosed_of_isReduced_of_connectedSpace": {
+   "file": "TauCeti/AlgebraicGeometry/Geometrically/GlobalSections.lean",
+   "module": "TauCeti.AlgebraicGeometry.Geometrically.GlobalSections",
+   "line": 143,
+   "end": 150,
+   "start": 141,
+   "kind": "theorem"
+  },
   "AlternatingMap.apply_pos_of_orientation_eq": {
    "file": "TauCeti/LinearAlgebra/Orientation/Basis.lean",
    "module": "TauCeti.LinearAlgebra.Orientation.Basis",
@@ -2780,6 +2884,14 @@
    "line": 112,
    "end": 117,
    "start": 111,
+   "kind": "theorem"
+  },
+  "CommHopfAlgCat.irreducibleSpace_primeSpectrum_of_connectedSpace": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Connected/Irreducible.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Connected.Irreducible",
+   "line": 67,
+   "end": 84,
+   "start": 64,
    "kind": "theorem"
   },
   "CompletelyPositiveMap.comp": {
@@ -8625,12 +8737,28 @@
    "start": 97,
    "kind": "theorem"
   },
+  "Ideal.homogenization": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Homogenization.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Homogenization",
+   "line": 68,
+   "end": 70,
+   "start": 65,
+   "kind": "def"
+  },
   "Ideal.isLocalRing_quotient_pow": {
    "file": "TauCeti/RingTheory/Ideal/Quotient/Totient.lean",
    "module": "TauCeti.RingTheory.Ideal.Quotient.Totient",
    "line": 56,
    "end": 65,
    "start": 54,
+   "kind": "theorem"
+  },
+  "Ideal.isLocalization_away_basicOpenQuotientMap": {
+   "file": "TauCeti/RingTheory/MvPolynomial/BasicOpenIdeal.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.BasicOpenIdeal",
+   "line": 194,
+   "end": 201,
+   "start": 191,
    "kind": "theorem"
   },
   "Ideal.isMaximal_under_of_finiteType": {
@@ -8657,12 +8785,28 @@
    "start": 70,
    "kind": "instance"
   },
+  "Ideal.mem_homogenization_iff_of_isHomogeneous": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Homogenization.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Homogenization",
+   "line": 87,
+   "end": 91,
+   "start": 85,
+   "kind": "theorem"
+  },
   "Ideal.mem_primaryComponent_span_singleton_iff": {
    "file": "TauCeti/Algebra/Module/Torsion/PrimaryComponent.lean",
    "module": "TauCeti.Algebra.Module.Torsion.PrimaryComponent",
    "line": 324,
    "end": 327,
    "start": 323,
+   "kind": "theorem"
+  },
+  "Ideal.mem_zeroLocus_basicOpenIdeal_iff": {
+   "file": "TauCeti/RingTheory/MvPolynomial/BasicOpenIdeal.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.BasicOpenIdeal",
+   "line": 209,
+   "end": 223,
+   "start": 205,
    "kind": "theorem"
   },
   "Ideal.moduleInvertible_of_ne_bot": {
@@ -15812,6 +15956,22 @@
    "start": 95,
    "kind": "theorem"
   },
+  "MvPolynomial.IsHomogeneous.eq_zero_of_eval_eq_zero_of_binaryResultant_ne_zero": {
+   "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+   "module": "TauCeti.RingTheory.Polynomial.Resultant.BinaryForm",
+   "line": 277,
+   "end": 283,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "MvPolynomial.binaryResultant": {
+   "file": "TauCeti/RingTheory/Polynomial/Resultant/BinaryForm.lean",
+   "module": "TauCeti.RingTheory.Polynomial.Resultant.BinaryForm",
+   "line": 94,
+   "end": 95,
+   "start": 90,
+   "kind": "def"
+  },
   "MvPolynomial.ker_eval": {
    "file": "TauCeti/RingTheory/MvPolynomial/Ideal.lean",
    "module": "TauCeti.RingTheory.MvPolynomial.Ideal",
@@ -15842,6 +16002,30 @@
    "line": 49,
    "end": 55,
    "start": 47,
+   "kind": "theorem"
+  },
+  "MvPolynomial.zariskiClosure": {
+   "file": "TauCeti/RingTheory/MvPolynomial/ZariskiClosure.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.ZariskiClosure",
+   "line": 77,
+   "end": 82,
+   "start": 74,
+   "kind": "def"
+  },
+  "MvPolynomial.zariskiClosure_apply": {
+   "file": "TauCeti/RingTheory/MvPolynomial/ZariskiClosure.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.ZariskiClosure",
+   "line": 85,
+   "end": 86,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "MvPolynomial.zariskiClosure_isClosed_iff": {
+   "file": "TauCeti/RingTheory/MvPolynomial/ZariskiClosure.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.ZariskiClosure",
+   "line": 95,
+   "end": 97,
+   "start": 94,
    "kind": "theorem"
   },
   "Nat.Partition.Dominates": {
@@ -17708,6 +17892,14 @@
    "start": 106,
    "kind": "theorem"
   },
+  "ProjectiveSpectrum.mem_radical_of_zeroLocus_subset": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic",
+   "line": 564,
+   "end": 573,
+   "start": 562,
+   "kind": "theorem"
+  },
   "Projectivization.affineChart": {
    "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
    "module": "TauCeti.LinearAlgebra.Projectivization.AffineChart",
@@ -17778,6 +17970,14 @@
    "line": 72,
    "end": 76,
    "start": 71,
+   "kind": "theorem"
+  },
+  "Projectivization.iUnion_affineOpen": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/AffineChart.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.AffineChart",
+   "line": 96,
+   "end": 97,
+   "start": 95,
    "kind": "theorem"
   },
   "Projectivization.independent_map_iff": {
@@ -17868,6 +18068,14 @@
    "start": 105,
    "kind": "theorem"
   },
+  "Projectivization.leftInvOn_linearProjection_veroneseLocalInverse": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Veronese.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Veronese",
+   "line": 456,
+   "end": 467,
+   "start": 453,
+   "kind": "theorem"
+  },
   "Projectivization.map_smul_eq_map": {
    "file": "TauCeti/LinearAlgebra/Projectivization/Basic.lean",
    "module": "TauCeti.LinearAlgebra.Projectivization.Basic",
@@ -17892,12 +18100,28 @@
    "start": 84,
    "kind": "theorem"
   },
+  "Projectivization.preimage_veronese_complexProjectiveZeroLocus_veroneseLinearForm": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Veronese.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Veronese",
+   "line": 516,
+   "end": 525,
+   "start": 514,
+   "kind": "theorem"
+  },
   "Projectivization.preservesLines_map": {
    "file": "TauCeti/LinearAlgebra/Projectivization/Collineation.lean",
    "module": "TauCeti.LinearAlgebra.Projectivization.Collineation",
    "line": 45,
    "end": 53,
    "start": 43,
+   "kind": "theorem"
+  },
+  "Projectivization.range_veronese": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Veronese.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Veronese",
+   "line": 475,
+   "end": 512,
+   "start": 473,
    "kind": "theorem"
   },
   "Projectivization.rayTransitionProbability_eq_one_iff": {
@@ -17954,6 +18178,22 @@
    "line": 319,
    "end": 324,
    "start": 316,
+   "kind": "theorem"
+  },
+  "Projectivization.veronese": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Veronese.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Veronese",
+   "line": 379,
+   "end": 384,
+   "start": 377,
+   "kind": "def"
+  },
+  "Projectivization.veronese_injective": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Veronese.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Veronese",
+   "line": 395,
+   "end": 421,
+   "start": 394,
    "kind": "theorem"
   },
   "ProperCone.leftIdeal": {
@@ -21556,6 +21796,22 @@
    "start": 306,
    "kind": "theorem"
   },
+  "TauCeti.AdditiveGroup.frobeniusHom": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/AdditiveGroup/Frobenius.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Frobenius",
+   "line": 174,
+   "end": 178,
+   "start": 172,
+   "kind": "def"
+  },
+  "TauCeti.AdditiveGroup.groupScheme": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/AdditiveGroup/Scheme.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Scheme",
+   "line": 128,
+   "end": 130,
+   "start": 124,
+   "kind": "def"
+  },
   "TauCeti.AdjointableMap": {
    "file": "TauCeti/Analysis/CStarAlgebra/Module/Adjointable.lean",
    "module": "TauCeti.Analysis.CStarAlgebra.Module.Adjointable",
@@ -21916,6 +22172,30 @@
    "start": 213,
    "kind": "def"
   },
+  "TauCeti.AlgebraicGeometry.AbelianVariety": {
+   "file": "TauCeti/AlgebraicGeometry/AbelianVariety/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.AbelianVariety.Basic",
+   "line": 78,
+   "end": 86,
+   "start": 70,
+   "kind": "structure"
+  },
+  "TauCeti.AlgebraicGeometry.UnitCocycle.exists_isInvertible_iso_twist": {
+   "file": "TauCeti/AlgebraicGeometry/LineBundle/Cocycle.lean",
+   "module": "TauCeti.AlgebraicGeometry.LineBundle.Cocycle",
+   "line": 353,
+   "end": 369,
+   "start": 351,
+   "kind": "theorem"
+  },
+  "TauCeti.AlgebraicGeometry.UnitCocycle.ofOpens": {
+   "file": "TauCeti/AlgebraicGeometry/LineBundle/Cocycle.lean",
+   "module": "TauCeti.AlgebraicGeometry.LineBundle.Cocycle",
+   "line": 411,
+   "end": 457,
+   "start": 409,
+   "kind": "def"
+  },
   "TauCeti.AlgebraicGeometry.WeilDivisor.coeff_fractionalIdealDivisor": {
    "file": "TauCeti/AlgebraicGeometry/WeilDivisor/FractionalIdealDivisor/Basic.lean",
    "module": "TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic",
@@ -21939,6 +22219,62 @@
    "end": 103,
    "start": 96,
    "kind": "lemma"
+  },
+  "TauCeti.AlgebraicGeometry.eq_snd_comp_lift_comp_of_isIntegral": {
+   "file": "TauCeti/AlgebraicGeometry/Rigidity/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.Rigidity.Basic",
+   "line": 105,
+   "end": 147,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "TauCeti.AlgebraicGeometry.exists_chowModification_of_finite_irreducibleComponents": {
+   "file": "TauCeti/AlgebraicGeometry/Chow.lean",
+   "module": "TauCeti.AlgebraicGeometry.Chow",
+   "line": 130,
+   "end": 163,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.AlgebraicGeometry.exists_projectiveModification": {
+   "file": "TauCeti/AlgebraicGeometry/Chow.lean",
+   "module": "TauCeti.AlgebraicGeometry.Chow",
+   "line": 188,
+   "end": 195,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "TauCeti.AlgebraicGeometry.grpObj_eq_of_one_eq": {
+   "file": "TauCeti/AlgebraicGeometry/Rigidity/GroupScheme.lean",
+   "module": "TauCeti.AlgebraicGeometry.Rigidity.GroupScheme",
+   "line": 235,
+   "end": 239,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "TauCeti.AlgebraicGeometry.isMonHom_of_one_hom": {
+   "file": "TauCeti/AlgebraicGeometry/Rigidity/GroupScheme.lean",
+   "module": "TauCeti.AlgebraicGeometry.Rigidity.GroupScheme",
+   "line": 218,
+   "end": 222,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "TauCeti.AlgebraicGeometry.projectiveLine.polynomialChartι": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveLine/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic",
+   "line": 405,
+   "end": 406,
+   "start": 404,
+   "kind": "def"
+  },
+  "TauCeti.AlgebraicGeometry.projectiveLine.polynomialCover": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/ProjectiveLine/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic",
+   "line": 523,
+   "end": 526,
+   "start": 521,
+   "kind": "def"
   },
   "TauCeti.AlmostComplexStructure.exists_wedgePow_kahlerForm_apply_ne_zero": {
    "file": "TauCeti/Analysis/InnerProductSpace/HodgeStar/Kahler/TopPower.lean",
@@ -23596,6 +23932,14 @@
    "start": 189,
    "kind": "theorem"
   },
+  "TauCeti.DenseCompactification.projectiveClosure": {
+   "file": "TauCeti/AlgebraicGeometry/Compactification/ProjectiveClosure.lean",
+   "module": "TauCeti.AlgebraicGeometry.Compactification.ProjectiveClosure",
+   "line": 71,
+   "end": 88,
+   "start": 63,
+   "kind": "def"
+  },
   "TauCeti.DerivedCategory.Bounded.Qh": {
    "file": "TauCeti/Algebra/Homology/DerivedCategory/Bounded/Localization.lean",
    "module": "TauCeti.Algebra.Homology.DerivedCategory.Bounded.Localization",
@@ -24450,6 +24794,22 @@
    "line": 192,
    "end": 196,
    "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteTypeCommHopfAlgCat.rationalComponentMap_eq_one_iff": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Connected/ComponentGroup/Group.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Group",
+   "line": 207,
+   "end": 215,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteTypeCommHopfAlgCat.rationalComponentMap_surjective": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Connected/ComponentGroup/Group.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Group",
+   "line": 199,
+   "end": 202,
+   "start": 198,
    "kind": "theorem"
   },
   "TauCeti.FinitelyRepresentable": {
@@ -27812,6 +28172,22 @@
    "start": 69,
    "kind": "def"
   },
+  "TauCeti.GeneralLinear.geometricallyConnectedCommHopfAlgProperty_coordinateHopfAlgebra": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/SmoothConnected.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected",
+   "line": 60,
+   "end": 68,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "TauCeti.GeneralLinear.groupScheme": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Scheme.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme",
+   "line": 90,
+   "end": 92,
+   "start": 86,
+   "kind": "def"
+  },
   "TauCeti.GeneralizedLimit": {
    "file": "TauCeti/Analysis/Normed/Order/GeneralizedLimit.lean",
    "module": "TauCeti.Analysis.Normed.Order.GeneralizedLimit",
@@ -27979,6 +28355,14 @@
    "end": 144,
    "start": 141,
    "kind": "theorem"
+  },
+  "TauCeti.GroupScheme.Gm": {
+   "file": "TauCeti/AlgebraicGeometry/GroupScheme/MultiplicativeGroup.lean",
+   "module": "TauCeti.AlgebraicGeometry.GroupScheme.MultiplicativeGroup",
+   "line": 53,
+   "end": 55,
+   "start": 51,
+   "kind": "abbrev"
   },
   "TauCeti.HasApproximationProperty": {
    "file": "TauCeti/Analysis/Normed/Module/ApproximationProperty/Basic.lean",
@@ -28707,6 +29091,22 @@
    "end": 213,
    "start": 209,
    "kind": "def"
+  },
+  "TauCeti.HopfAlgebra.identityComponentHopfIdeal": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Connected/Comultiplication.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Connected.Comultiplication",
+   "line": 212,
+   "end": 226,
+   "start": 210,
+   "kind": "def"
+  },
+  "TauCeti.HopfAlgebra.isNormal_identityComponentHopfIdeal": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Connected/Normal.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Connected.Normal",
+   "line": 188,
+   "end": 227,
+   "start": 186,
+   "kind": "theorem"
   },
   "TauCeti.Huber.IsPowerBounded": {
    "file": "TauCeti/RingTheory/Huber/PowerBounded.lean",
@@ -32364,6 +32764,14 @@
    "start": 301,
    "kind": "def"
   },
+  "TauCeti.Orthogonal.groupScheme": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Orthogonal/Basic.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Orthogonal.Basic",
+   "line": 96,
+   "end": 96,
+   "start": 95,
+   "kind": "abbrev"
+  },
   "TauCeti.PDE.CaccioppoliAbove": {
    "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/DeGiorgiClass.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.LocalBoundedness.DeGiorgiClass",
@@ -35924,6 +36332,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "TauCeti.PuncturedAffineSpace.not_isAffine_puncturedPlane": {
+   "file": "TauCeti/AlgebraicGeometry/Cohomology/PuncturedPlane.lean",
+   "module": "TauCeti.AlgebraicGeometry.Cohomology.PuncturedPlane",
+   "line": 193,
+   "end": 198,
+   "start": 191,
+   "kind": "theorem"
+  },
   "TauCeti.QuadraticForm.polarBilin_weightedSumSquares": {
    "file": "TauCeti/LinearAlgebra/QuadraticForm/Standard.lean",
    "module": "TauCeti.LinearAlgebra.QuadraticForm.Standard",
@@ -36635,6 +37051,62 @@
    "end": 209,
    "start": 198,
    "kind": "theorem"
+  },
+  "TauCeti.SchemePointTopology.compactSpace_of_isProjectiveOver": {
+   "file": "TauCeti/Topology/Algebra/PointTopology/Scheme/Projective/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.PointTopology.Scheme.Projective.Basic",
+   "line": 156,
+   "end": 165,
+   "start": 153,
+   "kind": "instance"
+  },
+  "TauCeti.SchemePointTopology.compactSpace_of_isProper": {
+   "file": "TauCeti/Topology/Algebra/PointTopology/Scheme/Proper.lean",
+   "module": "TauCeti.Topology.Algebra.PointTopology.Scheme.Proper",
+   "line": 155,
+   "end": 158,
+   "start": 152,
+   "kind": "instance"
+  },
+  "TauCeti.SchemePointTopology.continuous_map": {
+   "file": "TauCeti/Topology/Algebra/PointTopology/Scheme/Functoriality.lean",
+   "module": "TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality",
+   "line": 122,
+   "end": 130,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "TauCeti.SchemePointTopology.isClosedEmbedding_of_isClosedImmersion": {
+   "file": "TauCeti/Topology/Algebra/PointTopology/Scheme/ClosedImmersion.lean",
+   "module": "TauCeti.Topology.Algebra.PointTopology.Scheme.ClosedImmersion",
+   "line": 127,
+   "end": 130,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.SchemePointTopology.pointsProdHomeomorphOfIsPullback": {
+   "file": "TauCeti/Topology/Algebra/PointTopology/Scheme/FiberProduct.lean",
+   "module": "TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct",
+   "line": 392,
+   "end": 396,
+   "start": 389,
+   "kind": "def"
+  },
+  "TauCeti.SchemePointTopology.t2Space_of_isSeparated": {
+   "file": "TauCeti/Topology/Algebra/PointTopology/Scheme/Separation.lean",
+   "module": "TauCeti.Topology.Algebra.PointTopology.Scheme.Separation",
+   "line": 131,
+   "end": 144,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "TauCeti.SchemePointTopology.topology": {
+   "file": "TauCeti/Topology/Algebra/PointTopology/Scheme/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.PointTopology.Scheme.Basic",
+   "line": 192,
+   "end": 195,
+   "start": 188,
+   "kind": "def"
   },
   "TauCeti.Semigroups.ContractionSemigroup": {
    "file": "TauCeti/Analysis/Semigroups/Basic.lean",
@@ -38076,6 +38548,14 @@
    "start": 154,
    "kind": "def"
   },
+  "TauCeti.SymmetricAlgebra.homogeneousSubmoduleLinearEquivTwistingSheafTop": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/TwistingSheaf/GlobalSections.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.GlobalSections",
+   "line": 210,
+   "end": 216,
+   "start": 207,
+   "kind": "def"
+  },
   "TauCeti.SymmetricAlgebra.map_homogeneousSubmodule_equivMvPolynomial": {
    "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/BasisComparison.lean",
    "module": "TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison",
@@ -38100,12 +38580,28 @@
    "start": 58,
    "kind": "theorem"
   },
+  "TauCeti.SymmetricAlgebra.nonempty_iso_twistingSheaf_iff_eq": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/Picard.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Picard",
+   "line": 218,
+   "end": 223,
+   "start": 215,
+   "kind": "theorem"
+  },
   "TauCeti.SymmetricAlgebra.span_range_ι_pow": {
    "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/Powers.lean",
    "module": "TauCeti.LinearAlgebra.SymmetricAlgebra.Powers",
    "line": 44,
    "end": 86,
    "start": 42,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricAlgebra.twistingSheaf_top_eq_zero_of_neg": {
+   "file": "TauCeti/AlgebraicGeometry/ProjectiveSpectrum/TwistingSheaf/GlobalSections.lean",
+   "module": "TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.GlobalSections",
+   "line": 150,
+   "end": 161,
+   "start": 147,
    "kind": "theorem"
   },
   "TauCeti.SymmetricGauge": {
@@ -43180,6 +43676,14 @@
    "start": 219,
    "kind": "theorem"
   },
+  "TauCeti.complexProjectiveZeroLocus": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/ZeroLocus.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.ZeroLocus",
+   "line": 85,
+   "end": 87,
+   "start": 81,
+   "kind": "def"
+  },
   "TauCeti.compositionMultiplicity": {
    "file": "TauCeti/RingTheory/CompositionSeries/Multiplicity.lean",
    "module": "TauCeti.RingTheory.CompositionSeries.Multiplicity",
@@ -44330,6 +44834,14 @@
    "line": 93,
    "end": 110,
    "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.eval_veroneseMonomials_veroneseLinearForm": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Veronese.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Veronese",
+   "line": 336,
+   "end": 361,
+   "start": 333,
    "kind": "theorem"
   },
   "TauCeti.eventually_gt_of_deriv_deriv_neg": {
@@ -47654,6 +48166,14 @@
    "end": 86,
    "start": 83,
    "kind": "theorem"
+  },
+  "TauCeti.isDomain_tensorProduct_of_isAlgClosed": {
+   "file": "TauCeti/RingTheory/TensorProduct/IsDomain.lean",
+   "module": "TauCeti.RingTheory.TensorProduct.IsDomain",
+   "line": 175,
+   "end": 207,
+   "start": 173,
+   "kind": "instance"
   },
   "TauCeti.isEmpty_equiv_blockRepresentation": {
    "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",

@@ -1229,10 +1229,10 @@ cor:projective-nullstellensatz-correspondence:
     checked: 2026-12-29
 
 def:quasi-projective-variety:
-  - decl: AlgebraicGeometry.Proj
+  - decl: AlgebraicGeometry.Proj.toLocallyRingedSpace
     match: related
     note: >-
-      The projective spectrum of a graded ring as a scheme. Its sections are the functions that
+      The projective spectrum of a graded ring as a locally ringed space; Mathlib also has it as a scheme. Its sections are the functions that
       are locally fractions of homogeneous elements of the same degree, with values in
       homogeneous localisations.
     checked: 2026-12-29
