@@ -343,9 +343,16 @@ stem	primary	secondary	note
 18-category-theory/62-presentable-objects	18C35	18A30	filtered colimits for a regular cardinal; presentable objects
 18-category-theory/63-locally-presentable-categories	18C35	18A30 18A40	detecting sets of presentable objects, orthogonality classes, adjoint functor theorem
 18-category-theory/64-accessible-categories	18C35	18A25 03E75	sharply smaller cardinals (03E75), comma categories, pure morphisms
+18-category-theory/77-algebras-of-an-endofunctor	18C15	18C50	algebras and coalgebras of an endofunctor, initial algebras, inductive types
+18-category-theory/78-monoids-in-monoidal-categories	18C40	18M05	monoids and comonoids in monoidal categories; monads and rings as examples
+18-category-theory/80-commutative-monoids-in-braided-categories	18C40	18M15	commutative monoids in braided categories, tensor products of monoids, Eckmann–Hilton argument
+18-category-theory/92-group-objects	18C40	18M05 14L15	group objects, actions, normal subgroups, and ring objects; group schemes (14L15)
 18-category-theory/44-locally-cartesian-closed-categories	18D15	18B25 18A25	exponentiable morphisms, dependent products
+18-category-theory/82-closed-monoidal-categories	18D15	18D20 18M05	internal homs, enrichment of a closed category in itself, functor categories
+18-category-theory/83-exponential-ideals	18D15	18A40 18M05	reflective subcategories closed under exponentials, Frobenius reciprocity
 18-category-theory/65-enriched-categories	18D20	18M05 18N10	enriched functors and transformations, change of the monoidal category, underlying categories
 18-category-theory/66-enriched-functor-categories	18D20	18A25 18A30	objects of natural transformations as ends, conical limits
+18-category-theory/94-actions-of-monoidal-categories	18D25	18M05 18C15	actions of monoidal categories, modules over monoids, enrichment from a closed action
 18-category-theory/67-fibred-categories	18D30	18N10	Cartesian morphisms, fibres, 2-category of categories over a base
 18-category-theory/68-grothendieck-construction	18D30	18A25 18N10	pseudofunctors and fibred categories, lax colimits
 18-category-theory/11-abelian-categories	18E10	18E05 18E20	Freyd–Mitchell under embedding theorems
@@ -358,6 +365,19 @@ stem	primary	secondary	note
 18-category-theory/23-calculus-of-fractions	18E35		left and right calculi of fractions
 18-category-theory/101-short-complexes	18E10	18G35	homology of a pair of composable morphisms, generalised elements, splittings
 18-category-theory/102-snake-lemma	18E10	18G35	five lemma, snake lemma, nine lemma, pullbacks and pushouts of exact sequences
+18-category-theory/112-linear-categories	18E05	18A25 16D90	linear functors, free linear categories, modules over a linear category
+18-category-theory/113-matrices-of-morphisms	18E05	18G35	matrices, direct sums, Gaussian elimination, semiadditive categories
+18-category-theory/114-additive-envelopes	18E05	16D40	category of matrices, additive Karoubi envelope, projectivisation
+18-category-theory/115-freyd-categories	18E05	18E10	Freyd category, weak kernels, finitely presented functors
+18-category-theory/116-constructions-of-abelian-categories	18E10	18A25	normal categories, categories of functors, abelian subcategories, transfer along adjunctions
+18-category-theory/117-pseudo-elements	18E10	18G35	pseudo-elements and their rules for diagram chases
+18-category-theory/118-simple-objects	18E10	16D60 16P20 16P40	simple objects, the lemma of Schur, noetherian and artinian objects (16P40, 16P20)
+18-category-theory/119-exact-colimits	18E10	18A30	exact filtered colimits, the axioms AB 4) and AB 5)
+18-category-theory/120-grothendieck-categories	18E10	18G05	ind-objects, criterion of Baer, injective embeddings and envelopes (18G05)
+18-category-theory/121-gabriel-popescu-theorem	18E10	16D90 18A40	quotients of categories of modules, projective generators, embeddings into modules
+18-category-theory/122-serre-classes	18E35	18E10 18A40	Serre classes, quotient categories, localising classes
+18-category-theory/123-preradicals	18E40	16S90	preradicals, radicals, product and colon
+18-category-theory/124-torsion-theories	18E40	16S90	torsion classes, torsion theories, hereditary torsion theories
 18-category-theory/17-sheaves-on-spaces	18F20	54B40	
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
@@ -375,7 +395,21 @@ stem	primary	secondary	note
 18-category-theory/109-ext-groups	18G15	18G80 18G05	Ext in abelian categories, classification of extensions, long exact sequences
 18-category-theory/110-total-complexes	18G35	18G15 18M05	double complexes, tensor products of complexes, balance of Tor, and the Künneth formula
 18-category-theory/111-spectral-sequences	18G40	18G10 18G80	spectral objects, filtered complexes, double complexes, and composites of derived functors
+18-category-theory/125-projective-objects	18G05	18E10	projective and injective objects, lifting properties, internally projective objects
+18-category-theory/126-left-derived-functors	18G10	18G05 18E10	projective resolutions, the horseshoe lemma, left derived functors
+18-category-theory/127-homological-dimension	18G20	18G15 16E10	projective, injective, and global dimension; hereditary categories
 18-category-theory/25-monoidal-categories	18M05		monoidal structures and coherence
+18-category-theory/84-monoidal-adjunctions	18M05	18A40	oplax monoidal functors, doctrinal adjunction, transport of monoidal structures
+18-category-theory/79-braided-monoidal-categories	18M15	18M05	braidings, symmetric monoidal categories, braided functors
+18-category-theory/81-drinfeld-centre	18M15	18M05	half-braidings and the centre of a monoidal category
+18-category-theory/85-cartesian-monoidal-categories	18M05	18A30	monoidal structures from finite products; comonoids and copying
+18-category-theory/86-additive-monoidal-categories	18M05	18E05	scalars, additive and linear monoidal categories, tensor products of cokernels
+18-category-theory/87-graded-objects	18M05	18A30	graded objects, sign rule, graded monoids
+18-category-theory/88-day-convolution	18M05	18D15 18A40	convolution of functors as a Kan extension, closed structure, presheaves
+18-category-theory/89-pushout-product-of-morphisms	18M05	18N40 55U35	pushout products, Smith ideals; model categories of morphisms (18N40)
+18-category-theory/90-dual-objects	18M10	18M05	duals and rigid categories
+18-category-theory/91-hopf-monoids	18M15	16T05 18C40	bimonoids and Hopf monoids in braided categories; Hopf algebras (16T05)
+18-category-theory/93-markov-categories	18M35	60A05 18M05	copy-discard categories, Markov categories, deterministic morphisms; foundations of probability (60A05)
 18-category-theory/69-bicategories	18N10	18M05	unitors and coherence of units, monoidal categories as bicategories, opposites and products
 18-category-theory/70-pseudofunctors	18N10	18C15 18A25	lax functors, transformations, modifications, Yoneda lemma, monads in a bicategory
 18-category-theory/71-coherence-for-bicategories	18N10	18N20 18M05	free bicategories, coherence and strictification
