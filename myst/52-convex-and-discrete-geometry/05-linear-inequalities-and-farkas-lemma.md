@@ -17,7 +17,7 @@ This page contains the following statements.
 * {prf:ref}`thm-farkas-lemma`: Farkas's lemma, on the nonnegative solutions of $Ax=b$.
 * {prf:ref}`cor-affine-farkas-lemma`: the consequences of a system that has a solution.
 * {prf:ref}`cor-strict-linear-inequalities`: systems with strict inequalities.
-* {prf:ref}`thm-gordan-stiemke-tucker`: homogeneous systems, and the alternatives of Gordan and of Stiemke.
+* {prf:ref}`thm-gordan-stiemke-tucker`: alternatives for homogeneous systems, with Gordan's theorem and Stiemke's theorem.
 * {prf:ref}`def-finitely-generated-cone`: finitely generated cones, polyhedral cones, and dual cones.
 * {prf:ref}`lem-conic-caratheodory`: Carathéodory's theorem for cones.
 * {prf:ref}`thm-finitely-generated-cones-are-polyhedral`: finitely generated cones are the polyhedral cones.
