@@ -531,13 +531,13 @@ value of the numbers of its intersections with lines, or with great circles (pp.
 
 % formalisation-note
 
-The spectral radius of an element of an algebra is defined in `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, the geometric
-series in a normed ring is in `Mathlib/Analysis/SpecificLimits/Normed.lean`, and an inequality of the kind that is used in the
-proof of {prf:ref}`thm-perturbed-recurrences` is in `Mathlib/Analysis/ODE/DiscreteGronwall.lean`. The equivalence of (1) and
-(4) in {prf:ref}`thm-powers-tending-to-zero` and a uniform bound for the powers of a real matrix are in
+The spectral radius of an element of an algebra is defined in `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, the geometric series in a
+normed ring is in `Mathlib/Analysis/SpecificLimits/Normed.lean`, and an inequality of the kind that is used in the proof of
+{prf:ref}`thm-perturbed-recurrences` is in `Mathlib/Analysis/ODE/DiscreteGronwall.lean`. The equivalence of (1) and (4) in
+{prf:ref}`thm-powers-tending-to-zero` and a uniform bound for the powers of a real matrix are in
 `TauCeti/Analysis/Matrix/SpectralPower.lean`, and the solutions of a linear recurrence with constant coefficients are described in
 `TauCeti/Algebra/LinearRecurrence/ClosedForm.lean`. The index of an eigenvalue is in
 `TauCeti/LinearAlgebra/Matrix/JordanBlock/Polynomial.lean`, and the minimal polynomial of a companion matrix is in
-`TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`. The notion of a power-bounded element of a ring with a topology is in
+`TauCeti/LinearAlgebra/Matrix/Charpoly/Companion.lean`. Power-bounded elements of a ring with a topology are defined in
 `TauCeti/RingTheory/Huber/PowerBounded.lean`. These five files are by the Tau Ceti contributors. No declaration was found for the root
 condition, for the characterisations of power-bounded matrices, or for the Kreiss matrix theorem.

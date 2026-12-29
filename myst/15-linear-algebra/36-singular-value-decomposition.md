@@ -580,12 +580,11 @@ phase of an algorithm that goes back to a paper of Golub and Kahan of 1965 (Sect
 
 % formalisation-note
 
-Mathlib contains the singular values of a linear map between finite-dimensional inner product spaces, in the file
-`SingularValues.lean` of the directory `Mathlib/Analysis/InnerProductSpace`. The other links point to files of Tau Ceti
-(by the Tau Ceti contributors). In the directory `TauCeti/Analysis/Matrix` the decomposition is in the file
-`SingularValues/Decomposition.lean`, the classification by singular values in `SingularValues.lean`, and the best approximation in the
-operator norm and in the Frobenius norm in `EckartYoung.lean`. The directory `TauCeti/Analysis/InnerProductSpace` contains the dilation,
-the unitarily invariant seminorms with their symmetric gauges, and Wedin's theorem. Tau Ceti also contains forms of the trace inequality,
-the unitary polar factor as a nearest unitary matrix, and the reflections that map a given vector to a multiple of a basis vector. No
-declaration was found for the Lidskii–Wielandt inequality, for item (3) of {prf:ref}`thm-perturbation-of-singular-values` for general
-norms, or for the reduction to bidiagonal form.
+Mathlib contains the singular values of a linear map between finite-dimensional inner product spaces, in the file `SingularValues.lean` of
+the directory `Mathlib/Analysis/InnerProductSpace`. The other links point to files of Tau Ceti (by the Tau Ceti contributors). The
+decomposition is in the directory `SingularValues` of `TauCeti/Analysis/Matrix`, the classification by singular values is in the file
+`SingularValues.lean` there, and the best approximation in the operator norm and in the Frobenius norm is in `EckartYoung.lean`. The
+directory `TauCeti/Analysis/InnerProductSpace` contains the dilation, the unitarily invariant seminorms with their symmetric gauges, and
+Wedin's theorem. Tau Ceti also contains forms of the trace inequality, the unitary polar factor as a nearest unitary matrix, and the
+reflections that map a given vector to a multiple of a basis vector. No declaration was found for the Lidskii–Wielandt inequality, for item
+(3) of {prf:ref}`thm-perturbation-of-singular-values` for general norms, or for the reduction to bidiagonal form.
